@@ -1,10 +1,186 @@
-<!DOCTYPE html>
-<html>
+<!doctype html>
+<html lang="en">
 <head>
-    <title>Physics Hub</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#05080e">
+  <meta name="description" content="Explore physics with AP® course guides, interactive examples of core concepts, and links to The Feynman Lectures on Physics at Caltech.">
+  <title>Physics Hub</title>
+  <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
+  <link rel="preload" as="image" href="assets/earth.webp">
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
 </head>
 <body>
-    <h1>Welcome to Physics Hub!</h1>
-    <p>My physics learning website.</p>
+  <svg xmlns="http://www.w3.org/2000/svg" width="0" height="0" class="symbols" aria-hidden="true">
+    <symbol id="arrow" viewBox="0 0 24 24"><path d="M3 12h17m-7-7 7 7-7 7"/></symbol>
+    <symbol id="external" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></symbol>
+    <symbol id="search" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="7.5"/><path d="m16 16 5 5"/></symbol>
+    <symbol id="bookmark" viewBox="0 0 24 24"><path d="M6.8 3h10.4A1.8 1.8 0 0 1 19 4.8v15.6a.6.6 0 0 1-.96.48L12 16.5l-6.04 4.38a.6.6 0 0 1-.96-.48V4.8A1.8 1.8 0 0 1 6.8 3Z"/></symbol>
+    <symbol id="cross" viewBox="0 0 24 24"><path d="M6 6l12 12M6 18 18 6"/></symbol>
+    <symbol id="menu" viewBox="0 0 24 24"><path d="M3 8h18M3 16h18"/></symbol>
+    <symbol id="chevron" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+  </svg>
+
+  <a class="skip" href="#main">Skip to content</a>
+  <div class="sky" aria-hidden="true"></div>
+  <header class="header">
+    <div class="wrap header-row">
+      <a href="#home" class="brand">
+        <img src="assets/mark.svg" width="41" height="41" alt="">Physics Hub
+      </a>
+      <nav aria-label="Main" id="navigation">
+        <a href="#home" aria-current="page">Home</a>
+        <a href="#bookmarks" class="js-only">Bookmarks</a>
+        <button type="button" data-open="about" class="js-only">About</button>
+      </nav>
+      <button type="button" class="search-trigger js-only" data-open="finder" aria-label="Search Physics Hub">
+        <svg class="icon" aria-hidden="true"><use href="#search"/></svg>
+        <span>Search</span><kbd>⌘ K</kbd>
+      </button>
+      <button type="button" class="menu-trigger js-only" aria-label="Menu" aria-expanded="false" aria-controls="navigation">
+        <svg class="icon" aria-hidden="true"><use href="#menu"/></svg>
+      </button>
+    </div>
+  </header>
+
+  <main id="main" class="wrap" tabindex="-1">
+    <section id="home" class="page">
+      <div class="intro">
+        <h1>Explore <em>physics.</em></h1>
+        <p>From the swing of a pendulum to the quantum world.</p>
+      </div>
+
+      <div class="cards">
+        <article class="card ap">
+          <a href="#ap-physics" class="card-link">
+            <div class="cover"><img src="assets/cradle.webp" width="1056" height="480" alt=""></div>
+            <div class="card-body">
+              <h2>AP<sup>®</sup> Physics</h2>
+              <p>Compare topics and exam formats across all four AP® Physics courses.</p>
+              <span class="cta">Browse courses <svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></span>
+            </div>
+          </a>
+        </article>
+        <article class="card fundamentals">
+          <a href="#fundamentals" class="card-link">
+            <div class="cover"><img src="assets/prism.webp" width="1056" height="481" alt=""></div>
+            <div class="card-body">
+              <h2>Fundamentals of Physics</h2>
+              <p>Explore forces, waves, and light with six interactive examples.</p>
+              <span class="cta">Explore topics <svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></span>
+            </div>
+          </a>
+        </article>
+        <article class="card feynman">
+          <a href="#feynman" class="card-link">
+            <div class="cover"><img src="assets/atom.webp" width="1056" height="480" alt=""></div>
+            <div class="card-body">
+              <h2>Feynman Lecture of Physics</h2>
+              <p>Read Richard Feynman’s classic Caltech lectures in three volumes.</p>
+              <span class="cta">View lectures <svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></span>
+            </div>
+          </a>
+        </article>
+      </div>
+    </section>
+
+    <section id="ap-physics" class="page inner ap">
+      <a class="back" href="#home"><svg class="icon" aria-hidden="true"><use href="#arrow"/></svg>Home</a>
+      <h1>AP<sup>®</sup> Physics</h1>
+      <p class="lead">Choose a course to see its units and exam format on the College Board website. Physics 1 and 2 use algebra. Both Physics C courses use calculus.</p>
+      <div class="list">
+        <a href="https://apstudents.collegeboard.org/courses/ap-physics-1-algebra-based" class="resource" data-key="physics-1">
+          <strong>AP® Physics 1</strong>
+          <span>Motion, forces, energy, momentum, rotation, oscillations, and fluids.</span>
+        </a>
+        <a href="https://apstudents.collegeboard.org/courses/ap-physics-2-algebra-based" class="resource" data-key="physics-2">
+          <strong>AP® Physics 2</strong>
+          <span>Heat, electric and magnetic fields, circuits, waves, optics, and modern physics.</span>
+        </a>
+        <a href="https://apstudents.collegeboard.org/courses/ap-physics-c-mechanics" class="resource" data-key="mechanics">
+          <strong>AP® Physics C: Mechanics</strong>
+          <span>Use derivatives and integrals to study motion, work, collisions, and rotation.</span>
+        </a>
+        <a href="https://apstudents.collegeboard.org/courses/ap-physics-c-electricity-and-magnetism" class="resource" data-key="electricity">
+          <strong>AP® Physics C: Electricity and Magnetism</strong>
+          <span>Electric forces, potential, capacitance, circuits, magnetic fields, and induction.</span>
+        </a>
+      </div>
+    </section>
+
+    <section id="fundamentals" class="page inner fundamentals">
+      <a class="back" href="#home"><svg class="icon" aria-hidden="true"><use href="#arrow"/></svg>Home</a>
+      <h1>Fundamentals of Physics</h1>
+      <p class="lead">Pick a question, make a prediction, then move the slider to test it.</p>
+      <div class="list" id="experiments"></div>
+      <noscript>Enable JavaScript to use the interactive examples.</noscript>
+    </section>
+
+    <section id="feynman" class="page inner feynman">
+      <a class="back" href="#home"><svg class="icon" aria-hidden="true"><use href="#arrow"/></svg>Home</a>
+      <h1>The Feynman Lectures on Physics</h1>
+      <p class="lead">Richard P. Feynman, Robert B. Leighton, and Matthew Sands. Choose a volume to open its table of contents in Caltech’s online edition.</p>
+      <div class="list">
+        <a href="https://www.feynmanlectures.caltech.edu/I_toc.html" class="resource" data-key="volume-1">
+          <strong>Volume I · Mechanics, radiation, and heat</strong>
+          <span>Begin with atoms and follow the ideas of motion and energy through light and sound.</span>
+        </a>
+        <a href="https://www.feynmanlectures.caltech.edu/II_toc.html" class="resource" data-key="volume-2">
+          <strong>Volume II · Electromagnetism and matter</strong>
+          <span>See how charges create fields and how those fields affect the materials around us.</span>
+        </a>
+        <a href="https://www.feynmanlectures.caltech.edu/III_toc.html" class="resource" data-key="volume-3">
+          <strong>Volume III · Quantum mechanics</strong>
+          <span>Explore interference, probability amplitudes, spin, and the structure of atoms.</span>
+        </a>
+      </div>
+    </section>
+
+    <section id="bookmarks" class="page inner js-only">
+      <a class="back" href="#home"><svg class="icon" aria-hidden="true"><use href="#arrow"/></svg>Home</a>
+      <h1>Bookmarks</h1>
+      <p class="lead" id="storage-hint">Saved in this browser on this device.</p>
+      <div class="list" id="saved"></div>
+      <div class="empty">
+        <svg class="icon" aria-hidden="true"><use href="#bookmark"/></svg>
+        <h2>No bookmarks yet</h2>
+        <p>Use the bookmark icon to save a section, course, example, or volume here.</p>
+        <a href="#home" class="cta">Explore physics <svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="wrap">
+    <span>© 2026 Physics Hub</span>
+    <button type="button" class="js-only" data-open="about">Credits &amp; copyright</button>
+    <noscript>AP® is a trademark registered by the College Board, which is not affiliated with, and does not endorse, this site.</noscript>
+  </footer>
+
+  <dialog id="about" aria-labelledby="about-title">
+    <div class="dialog-head">
+      <h2 id="about-title">About Physics Hub</h2>
+      <button aria-label="Close" type="button" data-close><svg class="icon" aria-hidden="true"><use href="#cross"/></svg></button>
+    </div>
+    <div class="about-copy">
+      <p>Physics Hub is an independent study site. Use it to find a course, try a physics problem, or go straight to a lecture. Bookmarks stay in your browser.</p>
+      <h3>Credits &amp; copyright</h3>
+      <p>© 2026 Physics Hub for original site content. Linked materials belong to their respective rights holders.</p>
+      <p>AP® is a trademark registered by the College Board, which is not affiliated with, and does not endorse, this site.</p>
+      <p><a href="https://www.feynmanlectures.caltech.edu/">The Feynman Lectures on Physics</a> by Richard P. Feynman, Robert B. Leighton, and Matthew Sands is available through the California Institute of Technology.</p>
+      <p>Illustrations were created with AI. The atom is a symbolic model. <a href="assets/fonts/inter-OFL.txt">Inter</a> and <a href="assets/fonts/instrument-serif-OFL.txt">Instrument Serif</a> are used under the SIL Open Font License.</p>
+    </div>
+  </dialog>
+
+  <dialog id="finder" aria-label="Search Physics Hub">
+    <div class="dialog-head">
+      <svg class="icon" aria-hidden="true"><use href="#search"/></svg>
+      <input type="text" role="searchbox" inputmode="search" id="query" autofocus autocomplete="off" aria-label="Search courses, topics, and lectures" placeholder="Search courses, topics, and lectures">
+      <button aria-label="Close" type="button" data-close><svg class="icon" aria-hidden="true"><use href="#cross"/></svg></button>
+    </div>
+    <div id="results"></div>
+    <span class="sr-only" id="result-count" role="status"></span>
+  </dialog>
+  <span class="sr-only" id="announcement" role="status"></span>
 </body>
 </html>
