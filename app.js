@@ -1,0 +1,326 @@
+'use strict';
+
+const $ = selector => document.querySelector(selector);
+const all = selector => [...document.querySelectorAll(selector)];
+
+function icon(name) {
+  return `<svg class="icon" aria-hidden="true"><use href="#${name}"/></svg>`;
+}
+
+// Each example changes one physical quantity and holds the others fixed.
+const experiments = [
+  {
+    id: 'force', title: 'Force and acceleration',
+    question: 'How fast will a 2 kg cart speed up?',
+    explanation: 'The acceleration of the cart is the net force divided by its mass. Double the force and its velocity changes twice as quickly. With zero net force, a moving cart keeps its velocity.',
+    formula: 'a = F / m', input: 'Net force', unit: 'N', min: 0, max: 24, start: 10,
+    result: 'Acceleration', calculate: force => force / 2, resultUnit: 'm/s²'
+  },
+  {
+    id: 'energy', title: 'Kinetic energy',
+    question: 'What happens to a ball’s energy when you double its speed?',
+    explanation: 'A 0.5 kg ball moving at 4 m/s has 4 joules of kinetic energy. Try 8 m/s. Because speed is squared, the ball now has four times as much kinetic energy.',
+    formula: 'K = ½mv²', input: 'Speed', unit: 'm/s', min: 0, max: 20, start: 4,
+    result: 'Kinetic energy', calculate: speed => 0.25 * speed ** 2, resultUnit: 'J'
+  },
+  {
+    id: 'waves', title: 'Sound waves',
+    question: 'Why do higher notes have shorter wavelengths?',
+    explanation: 'In air where sound travels at 343 m/s, each cycle of a higher frequency sound takes less time. The wave travels a shorter distance during that cycle. Try doubling the frequency from 220 to 440 Hz.',
+    formula: 'λ = v / f', input: 'Frequency', unit: 'Hz', min: 110, max: 880, step: 10, start: 220,
+    result: 'Wavelength', calculate: frequency => 343 / frequency, resultUnit: 'm'
+  },
+  {
+    id: 'optics', title: 'Refraction of light',
+    question: 'How much does a ray bend as it enters glass from air?',
+    explanation: 'Measure both angles from the line perpendicular to the surface. Light travels more slowly in glass, so the ray bends toward that line. Here the refractive indices are 1 for air and 1.5 for glass.',
+    formula: 'n₁ sin θ₁ = n₂ sin θ₂', input: 'Incident angle', unit: '°', min: 0, max: 85, start: 45,
+    result: 'Refracted angle', calculate: angle => Math.asin(Math.sin(angle * Math.PI / 180) / 1.5) * 180 / Math.PI,
+    resultUnit: '°'
+  },
+  {
+    id: 'circuits', title: 'Electric circuits',
+    question: 'How does resistance affect current?',
+    explanation: 'Connect a resistor across an ideal 6 V battery. More resistance means less charge flows each second. For an ohmic resistor at constant temperature, doubling the resistance halves the current.',
+    formula: 'I = V / R', input: 'Resistance', unit: 'Ω', min: 2, max: 60, start: 12,
+    result: 'Current', calculate: resistance => 6 / resistance, resultUnit: 'A'
+  },
+  {
+    id: 'heat', title: 'Heat and temperature',
+    question: 'How much energy does it take to warm a cup of water?',
+    explanation: 'Start with 250 g of water at 20 °C. Each gram takes about 4.18 J to warm by one degree Celsius. Assume no heat escapes to the cup or the room.',
+    formula: 'Q = mc ΔT', input: 'Final temperature', unit: '°C', min: 20, max: 95, start: 40,
+    result: 'Heat added', calculate: temperature => 250 * 4.18 * (temperature - 20) / 1000, resultUnit: 'kJ'
+  }
+];
+
+function quantity(n, unit) {
+  return `${Number(n.toFixed(2))}${unit === '°' ? '' : ' '}${unit}`;
+}
+
+for (const example of experiments) {
+  const details = document.createElement('details');
+  details.name = 'topics';
+  const id = `slider-${example.id}`;
+  details.innerHTML = `
+    <summary class="resource" data-key="${example.id}">
+      <strong>${example.title}</strong>
+      <span>${example.question}</span>
+      ${icon('chevron')}
+    </summary>
+    <div class="lab">
+      <p>${example.explanation}</p>
+      <div class="experiment">
+        <span class="equation">${example.formula}</span>
+        <output for="${id}" aria-label="${example.result}"></output>
+        <input type="range" id="${id}" min="${example.min}" max="${example.max}" step="${example.step || 1}" value="${example.start}">
+        <label for="${id}">${example.input} <span aria-hidden="true"></span></label>
+      </div>
+    </div>`;
+  const input = details.querySelector('input');
+  function update() {
+    const value = input.valueAsNumber;
+    const display = quantity(value, example.unit);
+    input.setAttribute('aria-valuetext', display);
+    details.querySelector('label span').textContent = display;
+    details.querySelector('output').value = quantity(example.calculate(value), example.resultUnit);
+  }
+  update();
+  input.addEventListener('input', update);
+  details.addEventListener('toggle', () => {
+    if (details.open) details.scrollIntoView({block: 'nearest'});
+  });
+  $('#experiments').append(details);
+}
+
+// Cards and rows provide a single index for the search and bookmark lists.
+const pages = all('.page');
+const items = new Map();
+const storageKey = 'physics-hub:bookmarks';
+let saved = new Set();
+function storageWarning() {
+  $('#storage-hint').textContent = 'Browser storage is unavailable. Changes will last until you reload this tab.';
+}
+try {
+  const ids = JSON.parse(localStorage.getItem(storageKey) || '[]');
+  if (Array.isArray(ids)) saved = new Set(ids);
+} catch {
+  storageWarning();
+}
+
+function bookmarkButton(item) {
+  const button = document.createElement('button');
+  button.type = 'button';
+  button.className = 'save';
+  button.dataset.save = item.key;
+  button.innerHTML = icon('bookmark');
+  button.setAttribute('aria-label', `Bookmark ${item.title}`);
+  button.addEventListener('click', () => {
+    const removing = saved.has(item.key);
+    if (removing) saved.delete(item.key);
+    else saved.add(item.key);
+    try {
+      localStorage.setItem(storageKey, JSON.stringify([...saved]));
+    } catch {
+      storageWarning();
+    }
+    $('#announcement').textContent = item.title + (removing ? ' removed from bookmarks' : ' added to bookmarks');
+    if (!$('#bookmarks').hidden) {
+      const next = button.closest('.row').nextElementSibling || button.closest('.row').previousElementSibling;
+      button.closest('.row').remove();
+      (next?.querySelector('button') || $('.empty a')).focus();
+    }
+    updateButtons();
+  });
+  return button;
+}
+
+function updateButtons() {
+  for (const button of all('[data-save]')) {
+    const active = saved.has(button.dataset.save);
+    button.setAttribute('aria-pressed', active);
+    button.title = active ? 'Remove bookmark' : 'Add bookmark';
+  }
+}
+
+for (const link of all('.card-link, .resource')) {
+  const isCard = link.classList.contains('card-link');
+  const section = isCard ? document.getElementById(link.hash.slice(1)) : link.closest('.page');
+  const key = isCard ? section.id : link.dataset.key;
+  const external = !isCard && link.tagName === 'A';
+  const item = {
+    key, external,
+    title: link.querySelector('h2, strong').textContent,
+    theme: [...section.classList].find(name => !['page', 'inner'].includes(name)),
+    group: isCard ? 'Section' : section.querySelector('h1').textContent,
+    url: isCard || external ? link.getAttribute('href') : '#fundamentals/' + key,
+    keywords: link.querySelector('p, span').textContent
+  };
+  items.set(key, item);
+  if (isCard) {
+    link.parentElement.append(bookmarkButton(item));
+  } else {
+    if (external) link.insertAdjacentHTML('beforeend', icon('external'));
+    const resource = external ? link : link.parentElement;
+    const row = document.createElement('div');
+    row.className = 'row';
+    resource.replaceWith(row);
+    row.append(resource, bookmarkButton(item));
+  }
+}
+updateButtons();
+
+function itemLink(item, className) {
+  const link = document.createElement('a');
+  link.className = className + ' ' + item.theme;
+  link.href = item.url;
+  link.innerHTML = `<strong></strong><span></span>${icon(item.external ? 'external' : 'arrow')}`;
+  link.querySelector('strong').textContent = item.title;
+  link.querySelector('span').textContent = item.group;
+  return link;
+}
+
+function renderBookmarks() {
+  const rows = [];
+  for (const key of saved) {
+    const item = items.get(key);
+    if (!item) continue;
+    const row = document.createElement('div');
+    row.className = 'row ' + item.theme;
+    row.append(itemLink(item, 'resource'), bookmarkButton(item));
+    rows.push(row);
+  }
+  $('#saved').replaceChildren(...rows);
+  updateButtons();
+}
+
+const menu = $('.menu-trigger');
+function showMenu(open) {
+  menu.setAttribute('aria-expanded', open);
+  menu.innerHTML = icon(open ? 'cross' : 'menu');
+  $('#navigation').classList.toggle('open', open);
+  if (open) $('#navigation a').focus({preventScroll: true});
+}
+menu.addEventListener('click', () => showMenu(menu.getAttribute('aria-expanded') !== 'true'));
+document.addEventListener('click', event => {
+  if ($('#navigation').classList.contains('open') && !event.composedPath().includes(menu)) showMenu(false);
+});
+document.addEventListener('focusin', event => {
+  if ($('#navigation').classList.contains('open') && !event.target.closest('nav, .menu-trigger')) showMenu(false);
+});
+
+$('.skip').addEventListener('click', event => {
+  event.preventDefault();
+  $('#main').focus();
+});
+
+function navigate(focusPage) {
+  const [route, topic] = location.hash.slice(1).split('/');
+  const page = pages.find(section => section.id === route) || $('#home');
+  for (const section of pages) section.hidden = section !== page;
+  for (const link of all('nav a')) {
+    if (link.hash === '#' + page.id) link.setAttribute('aria-current', 'page');
+    else link.removeAttribute('aria-current');
+  }
+  if (page.id === 'bookmarks') renderBookmarks();
+  document.title = page.id === 'home' ? 'Physics Hub' : page.querySelector('h1').textContent + ' · Physics Hub';
+  $('.sky').classList.toggle('dim', page.id !== 'home');
+  if (focusPage) $('#main').focus({preventScroll: true});
+  window.scrollTo(0, 0);
+  if (page.id === 'fundamentals' && topic) {
+    const summary = all('summary').find(element => element.dataset.key === topic);
+    if (summary) {
+      summary.parentElement.open = true;
+      summary.focus({preventScroll: true});
+      summary.parentElement.scrollIntoView({block: 'nearest'});
+    }
+  }
+}
+window.addEventListener('hashchange', () => navigate(true));
+document.addEventListener('click', event => {
+  const link = event.target.closest('a');
+  if (link?.hash && link.hash === location.hash && !event.metaKey && !event.ctrlKey) {
+    event.preventDefault();
+    navigate(true);
+  }
+});
+navigate(false);
+
+const finder = $('#finder');
+const query = $('#query');
+const results = $('#results');
+const normalize = text => text.toLowerCase().replace(/®/g, '').replace(/[^a-z0-9]+/g, ' ').trim();
+
+function search() {
+  const terms = normalize(query.value).split(' ');
+  const matches = [...items.values()].filter(item => {
+    if (!terms[0]) return item.group === 'Section';
+    const content = normalize([item.title, item.group, item.keywords].join(' '));
+    return terms.every(term => content.includes(term));
+  });
+  // Prefer a topic named in the query to a passing mention in a course description.
+  function titleMatch(item) {
+    const title = normalize(item.title);
+    return terms.filter(term => title.includes(term)).length;
+  }
+  matches.sort((a, b) => titleMatch(b) - titleMatch(a));
+  results.replaceChildren(...matches.map(item => itemLink(item, 'result')));
+  $('#result-count').textContent = `${matches.length} results`;
+  if (!matches.length) {
+    const p = document.createElement('p');
+    p.textContent = 'No matches. Try “energy”, “optics”, or “quantum”.';
+    results.append(p);
+  }
+  results.scrollTop = 0;
+}
+function openDialog(dialog) {
+  if ($('dialog[open]')) return;
+  if ($('#navigation').classList.contains('open')) {
+    showMenu(false);
+    menu.focus();
+  }
+  if (dialog === finder) {
+    query.value = '';
+    search();
+  }
+  dialog.showModal();
+  dialog.scrollTop = 0;
+}
+
+for (const button of all('[data-open]')) {
+  button.addEventListener('click', () => openDialog(document.getElementById(button.dataset.open)));
+}
+for (const dialog of all('dialog')) {
+  dialog.querySelector('[data-close]').addEventListener('click', () => dialog.close());
+  dialog.addEventListener('click', event => {
+    if (event.target !== dialog) return;
+    const rect = dialog.getBoundingClientRect();
+    if (event.clientX < rect.left || event.clientX > rect.right ||
+        event.clientY < rect.top || event.clientY > rect.bottom) dialog.close();
+  });
+}
+query.addEventListener('input', search);
+results.addEventListener('click', event => {
+  const link = event.target.closest('a');
+  if (!link) return;
+  finder.close();
+});
+finder.addEventListener('keydown', event => {
+  if (event.key === 'Enter' && event.target === query) results.querySelector('a')?.click();
+  if (!['ArrowUp', 'ArrowDown'].includes(event.key)) return;
+  event.preventDefault();
+  const choices = [query, ...all('#results a')];
+  const i = choices.indexOf(document.activeElement);
+  choices[(i + (event.key === 'ArrowUp' ? -1 : 1) + choices.length) % choices.length].focus();
+});
+if (!/Mac|iPhone|iPad/.test(navigator.platform)) $('kbd').textContent = 'Ctrl K';
+document.addEventListener('keydown', event => {
+  if ((event.metaKey || event.ctrlKey) && event.key.toLowerCase() === 'k') {
+    event.preventDefault();
+    openDialog(finder);
+  }
+  if (event.key === 'Escape' && $('#navigation').classList.contains('open')) {
+    showMenu(false);
+    menu.focus();
+  }
+});
