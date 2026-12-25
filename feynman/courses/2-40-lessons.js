@@ -35,6 +35,17 @@ Feynman.add('2-40', 'lessons', [
    {
     "body": "<p>Manometers, dams, buoyancy, atmospheres, hydraulic systems, and rotating free surfaces all begin with local pressure balance and carefully declared boundary values.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/2-40T-05-14.webp\" alt=\"Hydrostatic Pressure · pressure is isotropic at rest and increases with depth to balance weight\"></button><figcaption>Opposing pressure faces and a conservative body force produce the hydrostatic gradient.</figcaption></figure>",
     "heading": "Applications"
+   },
+   {
+    "body": "<p>Water in a cylindrical bucket has settled into uniform rotation at <span class=\"fl-inline\">\\Omega=4.0\\,\\mathrm{rad/s}</span>. The bucket radius is 0.20 m. How high is the free surface at the rim relative to the center?</p><p>In the rotating frame the fluid is at rest. Pressure increases radially outward to balance the centrifugal force and decreases upward to balance gravity. Along the atmospheric surface these changes must cancel.</p><span class=\"fl-display\">dp=\\rho\\Omega^2 r\\,dr-\\rho g\\,dz=0.</span><p>Integrate from the center to radius <span class=\"fl-inline\">r</span>.</p><span class=\"fl-display\">z(r)-z(0)=\\frac{\\Omega^2r^2}{2g}.</span><p>With <span class=\"fl-inline\">g=9.8\\,\\mathrm{m/s^2}</span> this gives a 0.0327 m rise, or about 3.3 cm. The density cancels because the two body forces on the same volume are both proportional to its mass.</p>",
+    "heading": "Worked example - The surface of a spinning bucket",
+    "kind": "example"
+   },
+   {
+    "body": "<p>If no water spills and the center stays covered, has the rim risen 3.3 cm above the original flat level? Use conservation of volume.</p>",
+    "heading": "Self-check",
+    "kind": "check",
+    "answer": "<p>The center has fallen too. Averaging <span class=\"fl-inline\">r^2</span> over the circular area gives <span class=\"fl-inline\">\\int_0^R r^2(2\\pi r)\\,dr/(\\pi R^2)=R^2/2</span>. The original level lies halfway between the new center and rim heights. The rim rises by about 1.6 cm.</p>"
    }
   ]
  },
@@ -74,6 +85,17 @@ Feynman.add('2-40', 'lessons', [
    {
     "body": "<p>Euler and continuity equations provide the starting model for nozzles, waves, potential flow, atmospheric approximations, vortex dynamics, and the outer flow beyond thin viscous layers.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/2-40T-06-14.webp\" alt=\"Euler Flow · continuity accelerates a constricted stream while Bernoulli tracks energy\"></button><figcaption>A parcel samples local time change and spatial velocity gradients through the material derivative.</figcaption></figure>",
     "heading": "Applications"
+   },
+   {
+    "body": "<p>Near a stagnation point let <span class=\"fl-inline\">v_x=ax</span> and <span class=\"fl-inline\">v_y=-ay</span>, with <span class=\"fl-inline\">a=2.0\\,\\mathrm{s^{-1}}</span>. A droplet marking the fluid starts at <span class=\"fl-inline\">(0.010,0.040)</span> m. What happens during its first 0.35 s?</p><p>The divergence is <span class=\"fl-inline\">a-a=0</span>, consistent with constant density. Following the droplet requires the local velocity at its changing position. Separate the two differential equations and integrate.</p><span class=\"fl-display\">x=x_0 e^{at},\\qquad y=y_0 e^{-at}.</span><p>At 0.35 s its coordinates are about <span class=\"fl-inline\">(0.0201,0.0199)</span> m. Its path turns because it moves through a field that varies with position. A second time derivative gives <span class=\"fl-inline\">\\mathbf a_{\\rm parcel}=a^2(x,y)</span> even though each fixed point has time-independent velocity.</p>",
+    "heading": "Worked example - A parcel in a steady stagnation flow",
+    "kind": "example"
+   },
+   {
+    "body": "<p>What simple product of the two coordinates stays fixed? Can a droplet that starts at positive <span class=\"fl-inline\">x</span> and positive <span class=\"fl-inline\">y</span> ever reach the stagnation point in this model?</p>",
+    "heading": "Self-check",
+    "kind": "check",
+    "answer": "<p>Multiplying the two solutions cancels their exponential factors, so <span class=\"fl-inline\">xy=x_0y_0</span> is a positive constant. The path is a hyperbola. It cannot pass through the origin, where the product would have to vanish.</p>"
    }
   ]
  },
@@ -113,6 +135,17 @@ Feynman.add('2-40', 'lessons', [
    {
     "body": "<p>Venturi meters, pitot tubes, tank discharge, siphons, aerodynamic outer flow, and pressure-speed diagnostics use Bernoulli only after its streamline and loss assumptions are audited.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/2-40T-08-13.webp\" alt=\"Bernoulli Streamline · continuity accelerates a constricted stream while Bernoulli tracks energy\"></button><figcaption>Pressure, kinetic, and potential energy per mass exchange along a steady streamline.</figcaption></figure><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/2-40T-08-14.webp\" alt=\"Flow Energy Map · continuity accelerates a constricted stream while Bernoulli tracks energy\"></button><figcaption>A stream-tube energy map separates pressure work, kinetic energy, potential energy, and real losses.</figcaption></figure>",
     "heading": "Applications"
+   },
+   {
+    "body": "<p>An ideal steady siphon draws water from a broad open reservoir. Its open outlet is 2.0 m below the reservoir surface and its crest is 3.0 m above it. The tube has constant area. Find the gauge pressure at the crest, neglecting losses.</p><p>The pressure is atmospheric at both the still reservoir surface and the free jet. Bernoulli along a connecting streamline gives <span class=\"fl-inline\">v^2/(2g)=2.0</span> m. Continuity gives the same speed at the crest. Refer height to the reservoir surface.</p><span class=\"fl-display\">\\frac{p_{\\rm crest}-p_{\\rm atm}}{\\rho g}=-3.0\\,\\mathrm m-\\frac{v^2}{2g}=-5.0\\,\\mathrm m.</span><p>Thus the crest gauge pressure is about <span class=\"fl-inline\">-49</span> kPa, corresponding to roughly 52 kPa absolute at an atmospheric pressure of 101 kPa. The liquid must remain continuous for this argument to apply.</p>",
+    "heading": "Worked example - The low pressure at a siphon crest",
+    "kind": "example"
+   },
+   {
+    "body": "<p>Raise the crest by 1.0 m with inlet and outlet levels unchanged. What happens to the ideal speed and the absolute crest pressure? Why is there a limit to this procedure?</p>",
+    "heading": "Self-check",
+    "kind": "check",
+    "answer": "<p>The outlet drop still fixes the speed, so it remains about 6.3 m/s. The extra meter lowers the crest pressure by another 9.8 kPa to about 42 kPa absolute. Vapor formation can interrupt the liquid column if the pressure approaches the vapor pressure.</p>"
    }
   ]
  },
@@ -152,6 +185,17 @@ Feynman.add('2-40', 'lessons', [
    {
     "body": "<p>Vortices, drains, lifting airfoils, rotating cylinders, superfluid circulation, and electromagnetic analogies all depend on separating local curl from global circulation.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/2-40T-10-16.webp\" alt=\"Circulation Loop · circulation measures loop-integrated velocity; vorticity forms oriented lines\"></button><figcaption>Contractible and core-enclosing loops distinguish zero local curl from global circulation.</figcaption></figure>",
     "heading": "Applications"
+   },
+   {
+    "body": "<p>A fluid moves along <span class=\"fl-inline\">x</span> with <span class=\"fl-inline\">v_x=Sy</span> and <span class=\"fl-inline\">v_y=0</span>. A counterclockwise rectangular path spans <span class=\"fl-inline\">0\\le x\\le L</span> and <span class=\"fl-inline\">0\\le y\\le h</span>. Calculate the circulation directly and compare it with the vorticity flux.</p><p>The vertical legs have no velocity component along the path. The bottom has zero velocity, and along the top the path runs toward decreasing <span class=\"fl-inline\">x</span>. Only that last contribution survives.</p><span class=\"fl-display\">\\Gamma=\\int_L^0 Sh\\,dx=-SLh.</span><p>The curl has <span class=\"fl-inline\">z</span> component <span class=\"fl-inline\">\\partial_x v_y-\\partial_y v_x=-S</span>. Its flux through the upward-oriented area is again <span class=\"fl-inline\">-SLh</span>. For <span class=\"fl-inline\">S=3\\,\\mathrm{s^{-1}}</span>, <span class=\"fl-inline\">L=2</span> m and <span class=\"fl-inline\">h=0.50</span> m the result is <span class=\"fl-inline\">-3\\,\\mathrm{m^2/s}</span>. The negative sign records a clockwise tendency.</p>",
+    "heading": "Worked example - Circulation around a rectangular strip of shear flow",
+    "kind": "example"
+   },
+   {
+    "body": "<p>Add a uniform velocity <span class=\"fl-inline\">U</span> in the positive <span class=\"fl-inline\">x</span> direction. How do the top and bottom contributions change, and does the circulation change?</p>",
+    "heading": "Self-check",
+    "kind": "check",
+    "answer": "<p>The bottom now contributes <span class=\"fl-inline\">UL</span> and the top gives <span class=\"fl-inline\">-(U+Sh)L</span>. The uniform contributions cancel on the closed path. The circulation stays at <span class=\"fl-inline\">-SLh</span>, consistent with the zero curl of a constant velocity field.</p>"
    }
   ]
  },
@@ -191,6 +235,17 @@ Feynman.add('2-40', 'lessons', [
    {
     "body": "<p>Wake vortices, tornado intensification, vortex rings, propeller tips, geophysical rotation, and ideal-fluid numerical methods use vortex-line transport as their organizing picture.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/2-40T-12-21.webp\" alt=\"Vortex Lines · circulation measures loop-integrated velocity; vorticity forms oriented lines\"></button><figcaption>Material vortex tubes advect, tilt, stretch, and conserve flux in ideal flow.</figcaption></figure>",
     "heading": "Applications"
+   },
+   {
+    "body": "<p>Suppose a smooth inviscid incompressible flow locally has <span class=\"fl-inline\">\\mathbf v=(Sz,0,\\Omega y)</span> at one instant. Find the direction in which a short material line initially parallel to <span class=\"fl-inline\">z</span> begins to tilt. Then calculate the rate of change of the actual vorticity carried by the fluid.</p><p>The upper end of a line of length <span class=\"fl-inline\">\\ell</span> has an extra <span class=\"fl-inline\">x</span> velocity <span class=\"fl-inline\">S\\ell</span>. Its initial angular rate toward <span class=\"fl-inline\">x</span> is <span class=\"fl-inline\">S</span>. For a vortex line the initial direction must first be obtained from the curl.</p><span class=\"fl-display\">\\boldsymbol\\omega=\\nabla\\times\\mathbf v=(\\Omega,S,0).</span><p>The material vorticity rate follows from the derivative of velocity along this direction.</p><span class=\"fl-display\">\\frac{D\\boldsymbol\\omega}{Dt}=(\\Omega\\partial_x+S\\partial_y)\\mathbf v=(0,0,S\\Omega).</span><p>A new out-of-plane component develops. Because this change is perpendicular to the starting vorticity, the magnitude is stationary at that instant even though the direction changes.</p>",
+    "heading": "Worked example - Tilting a vortex without changing its initial length",
+    "kind": "example"
+   },
+   {
+    "body": "<p>If <span class=\"fl-inline\">S=3\\,\\mathrm{s^{-1}}</span> and <span class=\"fl-inline\">\\Omega=4\\,\\mathrm{s^{-1}}</span>, what are the initial magnitude and the instantaneous angular rate of turning of the vorticity vector?</p>",
+    "heading": "Self-check",
+    "kind": "check",
+    "answer": "<p>The initial magnitude is <span class=\"fl-inline\">\\sqrt{4^2+3^2}=5\\,\\mathrm{s^{-1}}</span>. Its perpendicular rate of change has magnitude <span class=\"fl-inline\">12\\,\\mathrm{s^{-2}}</span>. Dividing by the vector length gives a turning rate of <span class=\"fl-inline\">12/5=2.4\\,\\mathrm{rad/s}</span>. These are instantaneous values for the specified velocity field.</p>"
    }
   ]
  },
