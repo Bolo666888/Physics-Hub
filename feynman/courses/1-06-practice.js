@@ -129,7 +129,8 @@ Feynman.add('1-06', 'practice', {
     "<i>σ/(nA)</i>",
     "<i>nA/σ</i>",
     "<i>A/(nσ)</i>"
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-12",
@@ -140,7 +141,8 @@ Feynman.add('1-06', 'practice', {
     "It is the geometric slab area remaining after nuclei are removed.",
     "It is an effective area that quantifies interaction probability and need not be a literal hard-sphere area.",
     "It is the number of collisions divided by time and therefore has units of inverse seconds."
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-13",
@@ -151,7 +153,8 @@ Feynman.add('1-06', 'practice', {
     "Exactly half of all finite sequences must average below <i>3.5</i>.",
     "The most probable single result is <i>3.5</i>.",
     "A sufficiently accurate die can land halfway between <i>3</i> and <i>4</i>."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-14",
@@ -162,7 +165,8 @@ Feynman.add('1-06', 'practice', {
     "<i>30</i>",
     "<i>12</i>",
     "<i>2<sup>6</sup>=64</i>"
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-15",
@@ -173,7 +177,8 @@ Feynman.add('1-06', 'practice', {
     "Paths with even length versus paths with odd length.",
     "Paths with probability <i>p</i> versus paths with probability <i>1-p</i>.",
     "Paths ending in success after <i>k-1</i> prior successes versus ending in failure after <i>k</i> prior successes."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-16",
@@ -184,7 +189,8 @@ Feynman.add('1-06', 'practice', {
     "<i>3/16</i>",
     "<i>C(4,3)/2<sup>4</sup>=1/4</i>",
     "<i>3/4</i>"
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-17",
@@ -195,7 +201,8 @@ Feynman.add('1-06', 'practice', {
     "<i>C(n,k)p<sup>k</sup>(1-p)<sup>n-k</sup></i>",
     "<i>p<sup>k</sup>(1-p)<sup>n-k</sup></i>",
     "<i>np(1-p)</i>"
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-18",
@@ -206,7 +213,8 @@ Feynman.add('1-06', 'practice', {
     "The success probability must be <i>1/2</i>.",
     "The trials must alternate success and failure.",
     "A fixed number of independent two-outcome trials share a common success probability."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-19",

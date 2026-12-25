@@ -102,7 +102,7 @@ Feynman.add('1-06', 'answers', {
  "MCQ-11": {
   "answer": "A",
   "page": 5,
-  "why": "<p>Effective shadow area <i>nσ</i> divided by slab area <i>A</i> is dimensionless.</p>",
+  "why": "<p>For an incident projectile distributed uniformly over the face of the slab, one nucleus contributes a small collision probability <span class=\"fl-inline\">\\sigma/A</span>. With overlaps negligible, the contributions add.</p><span class=\"fl-display\">P_{\\rm coll}\\simeq n\\frac{\\sigma}{A}.</span><p>The units cancel. If the estimate approaches one, repeated encounters and overlaps require a model beyond the thin-target approximation.</p>",
   "other": {
    "B": "<p>Dividing by <i>n</i> makes more nuclei reduce the collision chance.</p>",
    "C": "<p>Its dimensions are area squared rather than dimensionless probability.</p>",
@@ -112,7 +112,7 @@ Feynman.add('1-06', 'answers', {
  "MCQ-12": {
   "answer": "C",
   "page": 5,
-  "why": "<p>Cross section summarizes interaction likelihood and can include quantum scattering effects.</p>",
+  "why": "<p>In a thin target the collision fraction is approximately the number of nuclei per unit area times <span class=\"fl-inline\">\\sigma</span>. Thus a measured fraction <span class=\"fl-inline\">f</span> gives</p><span class=\"fl-display\">\\sigma\\simeq\\frac{fA}{n}.</span><p>Its units are area, but the inferred value can depend on incident energy or the type of interaction being counted, even for the same nucleus.</p>",
   "other": {
    "A": "<p>Cross section itself has area units; multiplying it by areal number density gives a dimensionless probability in the thin limit.</p>",
    "B": "<p>It is not the unused remainder of the macroscopic slab.</p>",
@@ -122,7 +122,7 @@ Feynman.add('1-06', 'answers', {
  "MCQ-13": {
   "answer": "A",
   "page": 5,
-  "why": "<p>Expectation is an ensemble average and need not itself be an attainable outcome.</p>",
+  "why": "<p>Each face contributes its numerical value weighted by probability <span class=\"fl-inline\">1/6</span>. Pairing opposite values makes the sum quick to evaluate.</p><span class=\"fl-display\">E[X]=\\frac{(1+6)+(2+5)+(3+4)}6</span><span class=\"fl-display\">=\\frac{21}6=3.5.</span><p>A long series can have a mean near this value even though every individual roll gives an integer.</p>",
   "other": {
    "B": "<p>No exact statement about every finite collection follows.</p>",
    "C": "<p>Each face of a fair die has equal probability; <i>3.5</i> is not an outcome.</p>",
@@ -132,7 +132,7 @@ Feynman.add('1-06', 'answers', {
  "MCQ-14": {
   "answer": "A",
   "page": 5,
-  "why": "<p>Choose the two head positions: <i>6!/(2!4!)=15</i>.</p>",
+  "why": "<p>Mark the two positions that contain heads. There are six choices for the first mark and five for the second. Interchanging the labels on the marks leaves the same sequence.</p><span class=\"fl-display\">\\binom62=\\frac{6\\cdot5}{2!}=15.</span><p>The remaining four positions are forced to be tails.</p>",
   "other": {
    "B": "<p>This resembles an ordered product rather than a combination count.</p>",
    "C": "<p>It undercounts the placements of two heads.</p>",
@@ -142,7 +142,7 @@ Feynman.add('1-06', 'answers', {
  "MCQ-15": {
   "answer": "D",
   "page": 5,
-  "why": "<p>Every path to <i>k</i> successes ends by adding a success to <i>k-1</i> or a failure to <i>k</i>.</p>",
+  "why": "<p>Separate the paths by their final result. A final success needs <span class=\"fl-inline\">k-1</span> earlier successes. A final failure needs <span class=\"fl-inline\">k</span>. Every path belongs to exactly one class, so the counts add.</p><span class=\"fl-display\">\\binom nk=\\binom{n-1}{k-1}+\\binom{n-1}k.</span><p>For <span class=\"fl-inline\">n=4</span>, <span class=\"fl-inline\">k=2</span> this counts three paths of each type.</p>",
   "other": {
    "A": "<p>The identity distinguishes the last trial, not whether the first two match.</p>",
    "B": "<p>Parity is not the recursion's path split.</p>",
@@ -152,7 +152,7 @@ Feynman.add('1-06', 'answers', {
  "MCQ-16": {
   "answer": "C",
   "page": 5,
-  "why": "<p>Four sequences contain three heads, each with probability <i>1/16</i>, for <i>4/16=1/4</i>.</p>",
+  "why": "<p>Exactly three heads leave one tail, which can occupy any of four positions. Each ordered sequence of four independent fair tosses has probability <span class=\"fl-inline\">2^{-4}</span>.</p><span class=\"fl-display\">P(K=3)=\\binom43\\,2^{-4}</span><span class=\"fl-display\">=\\frac4{16}=\\frac14.</span><p>Counting just HHHT would miss the three other possible positions of the tail.</p>",
   "other": {
    "A": "<p>It counts only one ordering.</p>",
    "B": "<p>There are four, not three, placements of the single tail.</p>",
@@ -162,7 +162,7 @@ Feynman.add('1-06', 'answers', {
  "MCQ-17": {
   "answer": "B",
   "page": 6,
-  "why": "<p>The binomial coefficient counts arrangements and the powers give each arrangement's probability.</p>",
+  "why": "<p>Independence gives a factor <span class=\"fl-inline\">p</span> for each success and <span class=\"fl-inline\">1-p</span> for each failure. There are <span class=\"fl-inline\">\\binom nk</span> disjoint ways to place the successes, each with the same weight.</p><span class=\"fl-display\">P(K=k)=\\binom nk p^k(1-p)^{n-k}.</span><p>Summing over all counts gives <span class=\"fl-inline\">(p+1-p)^n=1</span>, as required.</p>",
   "other": {
    "A": "<p>It gives every trial success probability <i>p</i>, even the failures.</p>",
    "C": "<p>This is the probability of one specified ordering and omits how many orderings exist.</p>",
@@ -172,7 +172,7 @@ Feynman.add('1-06', 'answers', {
  "MCQ-18": {
   "answer": "D",
   "page": 6,
-  "why": "<p>Fixed <i>n</i>, two outcomes, independence, and constant <i>p</i> are the core conditions.</p>",
+  "why": "<p>To use a binomial count, fix the number of trials and classify each as a success or failure. Independence lets us multiply the trial probabilities. A common <span class=\"fl-inline\">p</span> gives all sequences with the same success count the same weight. For instance, both SF and FS have probability <span class=\"fl-inline\">p(1-p)</span>.</p>",
   "other": {
    "A": "<p><i>np</i> is an expectation, not a required observed integer.</p>",
    "B": "<p>A binomial model allows any <i>0≤ p≤1</i>.</p>",
