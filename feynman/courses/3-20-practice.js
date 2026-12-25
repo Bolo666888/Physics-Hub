@@ -730,13 +730,15 @@ Feynman.add('3-20', 'practice', {
    "id": "FRQ-19",
    "page": 18,
    "title": "Classical limit without classical paths",
-   "prompt": "<p>A narrow wavepacket moves in a smooth potential, and its centroid initially follows Newton-like equations.</p><p><b>(a) (3 points)</b> List the precise expectation equations that hold without approximation.</p><p><b>(b) (3 points)</b> State the additional condition needed to replace ⟨ <i>V'(x)</i>⟩ by <i>V'(</i>⟨ <i>x</i>⟩<i>)</i>.</p><p><b>(c) (3 points)</b> Explain how packet spreading can eventually invalidate the approximation.</p><p><b>(d) (3 points)</b> Design three simultaneous observations that would test centroid motion, spreading, and nonclassical interference separately.</p>"
+   "prompt": "<p>A narrow wavepacket moves in a smooth potential, and its centroid initially follows Newton-like equations.</p><p><b>(a) (3 points)</b> List the precise expectation equations that hold without approximation.</p><p><b>(b) (3 points)</b> State the additional condition needed to replace ⟨ <i>V'(x)</i>⟩ by <i>V'(</i>⟨ <i>x</i>⟩<i>)</i>.</p><p><b>(c) (3 points)</b> Explain how packet spreading can eventually invalidate the approximation.</p><p><b>(d) (3 points)</b> Design three simultaneous observations that would test centroid motion, spreading, and nonclassical interference separately.</p>",
+   "section": "7"
   },
   {
    "id": "FRQ-20",
    "page": 18,
    "title": "Operator functions and basis choice",
-   "prompt": "<p>An observable A has orthonormal eigenstates <i>|a<sub>n</sub></i>⟩ and nondegenerate eigenvalues <i>a<sub>n</sub></i>. A second operator is defined as <i>B=A<sup>2</sup>+3A</i>.</p><p><b>(a) (3 points)</b> Determine the eigenvectors and eigenvalues of B from those of A.</p><p><b>(b) (3 points)</b> Write the matrix of B in the A-eigenbasis and explain why it is diagonal.</p><p><b>(c) (3 points)</b> Compute ⟨ <i>B</i>⟩ for <i>|ψ</i>⟩<i>=Σ<sub>n</sub>c<sub>n</sub>|a<sub>n</sub></i>⟩ and compare it with ⟨ <i>A</i>⟩<i><sup>2</sup>+3</i>⟨ <i>A</i>⟩.</p><p><b>(d) (3 points)</b> Explain what changes if two different <i>a<sub>n</sub></i> values yield the same value of <i>a<sub>n</sub><sup>2</sup>+3a<sub>n</sub></i>.</p>"
+   "prompt": "<p>An observable A has orthonormal eigenstates <i>|a<sub>n</sub></i>⟩ and nondegenerate eigenvalues <i>a<sub>n</sub></i>. A second operator is defined as <i>B=A<sup>2</sup>+3A</i>.</p><p><b>(a) (3 points)</b> Determine the eigenvectors and eigenvalues of B from those of A.</p><p><b>(b) (3 points)</b> Write the matrix of B in the A-eigenbasis and explain why it is diagonal.</p><p><b>(c) (3 points)</b> Compute ⟨ <i>B</i>⟩ for <i>|ψ</i>⟩<i>=Σ<sub>n</sub>c<sub>n</sub>|a<sub>n</sub></i>⟩ and compare it with ⟨ <i>A</i>⟩<i><sup>2</sup>+3</i>⟨ <i>A</i>⟩.</p><p><b>(d) (3 points)</b> Explain what changes if two different <i>a<sub>n</sub></i> values yield the same value of <i>a<sub>n</sub><sup>2</sup>+3a<sub>n</sub></i>.</p>",
+   "section": "1"
   }
  ]
 });
