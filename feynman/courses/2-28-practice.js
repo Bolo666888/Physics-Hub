@@ -681,31 +681,36 @@ Feynman.add('2-28', 'practice', {
    "id": "FRQ-12",
    "page": 16,
    "title": "Advanced and retarded solutions",
-   "prompt": "<p>A field is written as a weighted sum of retarded and advanced solutions.</p><p><b>(a) (3 points)</b> Define the physical system, identify the controlling principle, and state the assumptions.</p><p><b>(b) (3 points)</b> Develop the governing relation from field, momentum, energy, or wave equations rather than quoting it.</p><p><b>(c) (3 points)</b> Apply the relation to the stated situation and interpret the sign, scale, or divergence.</p><p><b>(d) (3 points)</b> Analyze the proposed change, state what survives, and give one independent diagnostic.</p>"
+   "prompt": "<p>For a linear wave equation consider the field <span class=\"fl-inline\">F=wF_{\\rm ret}+(1-w)F_{\\rm adv}</span> from the same localized source.</p><p><b>(a) (3 points)</b> Explain why this combination satisfies the same local equation.</p><p><b>(b) (3 points)</b> Identify the source times entering each contribution at distance <span class=\"fl-inline\">r</span>.</p><p><b>(c) (3 points)</b> Compare their temporal boundary conditions.</p><p><b>(d) (3 points)</b> What would a global absorber model have to demonstrate to yield an effectively causal response?</p>",
+   "section": "5"
   },
   {
    "id": "FRQ-13",
    "page": 16,
    "title": "Mass renormalization",
-   "prompt": "<p>The shell radius is taken small while observed mass is held fixed.</p><p><b>(a) (3 points)</b> Define the physical system, identify the controlling principle, and state the assumptions.</p><p><b>(b) (3 points)</b> Develop the governing relation from field, momentum, energy, or wave equations rather than quoting it.</p><p><b>(c) (3 points)</b> Apply the relation to the stated situation and interpret the sign, scale, or divergence.</p><p><b>(d) (3 points)</b> Analyze the proposed change, state what survives, and give one independent diagnostic.</p>"
+   "prompt": "<p>A thin shell of radius <span class=\"fl-inline\">R</span> and charge <span class=\"fl-inline\">q</span> has electromagnetic inertia <span class=\"fl-inline\">q^2/(6\\pi\\epsilon_0Rc^2)</span>. Its observed low-speed mass is held fixed.</p><p><b>(a) (3 points)</b> Distinguish the bare parameter from the observed mass.</p><p><b>(b) (3 points)</b> Determine the radius dependence required of the bare parameter.</p><p><b>(c) (3 points)</b> Identify which self-force terms remain as <span class=\"fl-inline\">R</span> shrinks.</p><p><b>(d) (3 points)</b> Explain why this procedure alone does not describe a quantum electron.</p>",
+   "section": "4"
   },
   {
    "id": "FRQ-14",
    "page": 17,
    "title": "Charge-sign reversal",
-   "prompt": "<p>Compare otherwise identical positive and negative slowly moving shells.</p><p><b>(a) (3 points)</b> Define the physical system, identify the controlling principle, and state the assumptions.</p><p><b>(b) (3 points)</b> Develop the governing relation from field, momentum, energy, or wave equations rather than quoting it.</p><p><b>(c) (3 points)</b> Apply the relation to the stated situation and interpret the sign, scale, or divergence.</p><p><b>(d) (3 points)</b> Analyze the proposed change, state what survives, and give one independent diagnostic.</p>"
+   "prompt": "<p>Two otherwise identical spherical shells have charges <span class=\"fl-inline\">+q</span> and <span class=\"fl-inline\">-q</span> and the same small velocity <span class=\"fl-inline\">\\mathbf v</span>.</p><p><b>(a) (3 points)</b> State how their self-fields enter energy and momentum.</p><p><b>(b) (3 points)</b> Reverse the charge and track both fields.</p><p><b>(c) (3 points)</b> Compare the two field energies and coefficients of inertia.</p><p><b>(d) (3 points)</b> Reverse velocity alone and repeat the momentum comparison.</p>",
+   "section": "2"
   },
   {
    "id": "FRQ-15",
    "page": 17,
    "title": "Finite-size correction hierarchy",
-   "prompt": "<p>A smooth charge distribution has size <i>a</i> and slowly varying motion.</p><p><b>(a) (3 points)</b> Define the physical system, identify the controlling principle, and state the assumptions.</p><p><b>(b) (3 points)</b> Develop the governing relation from field, momentum, energy, or wave equations rather than quoting it.</p><p><b>(c) (3 points)</b> Apply the relation to the stated situation and interpret the sign, scale, or divergence.</p><p><b>(d) (3 points)</b> Analyze the proposed change, state what survives, and give one independent diagnostic.</p>"
+   "prompt": "<p>A smooth extended charge has characteristic size <span class=\"fl-inline\">R</span> and acceleration <span class=\"fl-inline\">\\mathbf a(t)</span> varying on a time scale <span class=\"fl-inline\">T</span>.</p><p><b>(a) (3 points)</b> Identify the small parameter for a local derivative expansion.</p><p><b>(b) (3 points)</b> Compare the magnitudes of the inertial, reaction and next finite-size terms.</p><p><b>(c) (3 points)</b> Take the limit <span class=\"fl-inline\">R\\to0</span> at fixed smooth motion.</p><p><b>(d) (3 points)</b> If <span class=\"fl-inline\">T=100R/c</span>, estimate the size of the next correction. What fails at <span class=\"fl-inline\">T\\sim R/c</span>?</p>",
+   "section": "4"
   },
   {
    "id": "FRQ-16",
    "page": 17,
    "title": "Yukawa Green function",
-   "prompt": "<p>A static scalar field obeys <i>(</i> ∇ <i><sup>2</sup>-μ<sup>2</sup>)φ=-gδ<sup>(3)</sup>(</i> <b><i>r</i></b> <i>)</i>.</p><p><b>(a) (3 points)</b> Define the physical system, identify the controlling principle, and state the assumptions.</p><p><b>(b) (3 points)</b> Develop the governing relation from field, momentum, energy, or wave equations rather than quoting it.</p><p><b>(c) (3 points)</b> Apply the relation to the stated situation and interpret the sign, scale, or divergence.</p><p><b>(d) (3 points)</b> Analyze the proposed change, state what survives, and give one independent diagnostic.</p>"
+   "prompt": "<p>A static scalar field satisfies <span class=\"fl-inline\">(\\nabla^2-\\mu^2)\\phi=-g\\delta^{(3)}(\\mathbf r)</span> with <span class=\"fl-inline\">\\mu&gt;0</span>.</p><p><b>(a) (3 points)</b> Give the symmetry and boundary conditions for an isolated source.</p><p><b>(b) (3 points)</b> Solve the equation for <span class=\"fl-inline\">r&gt;0</span> using <span class=\"fl-inline\">u=r\\phi</span>.</p><p><b>(c) (3 points)</b> Fix the coefficient at the origin and identify the range.</p><p><b>(d) (3 points)</b> Let <span class=\"fl-inline\">\\mu</span> approach zero at fixed <span class=\"fl-inline\">r&gt;0</span>. What survives?</p>",
+   "section": "6"
   },
   {
    "id": "FRQ-17",
