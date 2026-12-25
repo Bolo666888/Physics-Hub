@@ -102,7 +102,7 @@ Feynman.add('2-29', 'answers', {
  "MCQ-21": {
   "answer": "B",
   "page": 13,
-  "why": "<p>The eigenvalues then lie on the unit circle.</p>"
+  "why": "<p>Let <span class=\"fl-inline\">t=\\operatorname{Tr}M</span>. A real matrix with determinant one has characteristic polynomial <span class=\"fl-inline\">\\lambda^2-t\\lambda+1</span>. When <span class=\"fl-inline\">|t|&lt;2</span> its two distinct roots are conjugates of modulus one. Repeating the cell advances phase while keeping the orbit bounded.</p>"
  },
  "MCQ-22": {
   "answer": "D",
@@ -227,7 +227,7 @@ Feynman.add('2-29', 'answers', {
  "MCQ-46": {
   "answer": "B",
   "page": 27,
-  "why": "<p>The eigenvalues then lie on the unit circle. In the changed situation, Repeated amplitudes grow rather than remain bounded.</p>"
+  "why": "<p>The eigenvalues are real and reciprocal. A component along the eigenvector with <span class=\"fl-inline\">|\\lambda|&gt;1</span> grows as <span class=\"fl-inline\">|\\lambda|^N</span> after <span class=\"fl-inline\">N</span> cells. Exactly aligned initial conditions can instead decay. At equality the repeated-root case needs a separate test.</p>"
  },
  "MCQ-47": {
   "answer": "D",

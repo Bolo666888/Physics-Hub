@@ -235,13 +235,14 @@ Feynman.add('2-29', 'practice', {
   {
    "id": "MCQ-21",
    "page": 8,
-   "prompt": "<p>What linear stability test applies to a unit-determinant transverse cell matrix?</p>",
+   "prompt": "<p>For a real two-by-two transverse cell matrix <span class=\"fl-inline\">M</span> with determinant one, which strict inequality identifies the interior of the stable oscillatory region?</p>",
    "choices": [
     "<i>|TrM|&gt;20</i>.",
     "<i>|TrM|&lt;2</i>.",
     "The matrix has zero determinant.",
     "<i>M</i> must be the identity only."
-   ]
+   ],
+   "section": "7"
   },
   {
    "id": "MCQ-22",
@@ -522,13 +523,14 @@ Feynman.add('2-29', 'practice', {
   {
    "id": "MCQ-46",
    "page": 13,
-   "prompt": "<p>What does violation imply in the linear model?</p>",
+   "prompt": "<p>A transverse transfer matrix has determinant one and <span class=\"fl-inline\">|\\operatorname{Tr}M|&gt;2</span>. What does this imply about repeated motion in the linear model?</p>",
    "choices": [
-    "The altered condition has no consequence in the stated model.",
-    "Repeated amplitudes grow rather than remain bounded.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
-    "The chapter's governing relation cannot address this case at all."
-   ]
+    "Every initial state returns exactly after two cells.",
+    "A growing direction exists, so generic initial conditions lead to exponential growth.",
+    "Both eigenvalues must have magnitude less than one.",
+    "All displacements grow only linearly with cell number."
+   ],
+   "section": "7"
   },
   {
    "id": "MCQ-47",

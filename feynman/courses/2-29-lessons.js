@@ -308,11 +308,11 @@ Feynman.add('2-29', 'lessons', [
     "body": "<p>How can alternating a focusing quadrupole with a defocusing quadrupole yield net focusing in both transverse planes?</p>"
    },
    {
-    "body": "<p>Near the axis, a quadrupole field is linear in displacement. It focuses one transverse coordinate while defocusing the orthogonal one. A sequence separated by drifts is described by linear transfer matrices; stability requires bounded repeated motion.</p><span class=\"fl-display\">M_\\mathrm{cell}=M_D M_\\mathrm{drift}M_F M_\\mathrm{drift},\\quad|\\operatorname{Tr} M_\\mathrm{cell}|&lt;2</span>",
+    "body": "<p>Near the axis, a quadrupole field is linear in displacement. It focuses one transverse coordinate while defocusing the orthogonal one. A sequence separated by drifts is described by linear transfer matrices. For a periodic channel, ask whether repeated application of a cell keeps the ray height and slope bounded. For a real two-by-two cell matrix of determinant one, the interior of the stable oscillatory region satisfies</p><span class=\"fl-display\">M_\\mathrm{cell}=M_D M_\\mathrm{drift}M_F M_\\mathrm{drift},\\quad|\\operatorname{Tr} M_\\mathrm{cell}|&lt;2</span>",
     "heading": "Building the model"
    },
    {
-    "body": "<p>A particle entering the focusing element with displacement receives an inward kick and reaches the defocusing element closer to the axis, so the outward kick is weaker. In the orthogonal plane the first element defocuses, increasing displacement before the second element focuses, so the later inward kick is stronger. Thin-lens matrices make this asymmetry quantitative. Repeating cells is stable when eigenvalues lie on the unit circle, equivalent to the trace condition for a unit-determinant two-by-two matrix.</p>",
+    "body": "<p>A particle entering the focusing element with displacement receives an inward kick and reaches the defocusing element closer to the axis, so the outward kick is weaker. In the orthogonal plane the first element defocuses, increasing displacement before the second element focuses, so the later inward kick is stronger. Thin-lens matrices make this asymmetry quantitative.</p><p>Let <span class=\"fl-inline\">t=\\operatorname{Tr}M</span> for one cell in one transverse plane. Its determinant is one, so its eigenvalues obey</p><span class=\"fl-display\">\\lambda^2-t\\lambda+1=0</span><p>For <span class=\"fl-inline\">|t|&lt;2</span> they are a distinct conjugate pair <span class=\"fl-inline\">e^{\\pm i\\mu}</span> with <span class=\"fl-inline\">2\\cos\\mu=t</span>. Each cell advances the phase by <span class=\"fl-inline\">\\mu</span>, and the amplitudes remain bounded. For <span class=\"fl-inline\">|t|&gt;2</span> the eigenvalues are real and reciprocal. One has magnitude greater than one, so any initial displacement with a component along its eigenvector grows exponentially.</p><p>At <span class=\"fl-inline\">t=\\pm2</span> the two eigenvalues coincide. A repeated eigenvalue on the unit circle can hide a shear. Inspect the matrix itself at that boundary. Test both transverse planes before calling the entire lattice stable.</p>",
     "heading": "Derivation"
    },
    {
@@ -346,6 +346,17 @@ Feynman.add('2-29', 'lessons', [
     "heading": "Self-check",
     "kind": "check",
     "answer": "<p>The first kick is now <span class=\"fl-inline\">+2.0\\,\\mathrm{mrad}</span>, increasing the height to 3.0 mm after the drift. The focusing kick is <span class=\"fl-inline\">-3.0\\,\\mathrm{mrad}</span>. The final slope is again <span class=\"fl-inline\">-1.0\\,\\mathrm{mrad}</span>, but the ray exits at 3.0 mm instead of 1.0 mm. The different heights give different downstream crossings.</p>"
+   },
+   {
+    "kind": "example",
+    "heading": "Worked example - Two cells with the same trace",
+    "body": "<p>Compare an identity cell with a drift of length <span class=\"fl-inline\">L</span>. Both have determinant one and trace two. What happens to an initial ray with height <span class=\"fl-inline\">x_0</span> and slope <span class=\"fl-inline\">x'_0</span> after <span class=\"fl-inline\">N</span> passes?</p><p>The identity returns both coordinates unchanged. In a drift, the slope stays fixed and each pass adds <span class=\"fl-inline\">Lx'_0</span> to the height. Repeated multiplication gives</p><span class=\"fl-display\">\\begin{pmatrix}1&amp;L\\\\0&amp;1\\end{pmatrix}^{\\!N}=\\begin{pmatrix}1&amp;NL\\\\0&amp;1\\end{pmatrix}</span><p>For <span class=\"fl-inline\">L=0.50\\,\\mathrm m</span> and <span class=\"fl-inline\">x'_0=2.0\\,\\mathrm{mrad}</span>, the ray shifts by <span class=\"fl-inline\">1.0\\,\\mathrm{mm}</span> per pass. After 100 passes the shift is <span class=\"fl-inline\">0.10\\,\\mathrm m</span>. The drift therefore has unbounded linear growth for rays with nonzero slope even though both eigenvalues are one.</p>"
+   },
+   {
+    "kind": "check",
+    "heading": "Self-check",
+    "body": "<p>A cell with trace <span class=\"fl-inline\">-2</span> maps every pair <span class=\"fl-inline\">(x,x')</span> to <span class=\"fl-inline\">(-x,-x')</span>. What happens after 101 passes? Does a trace of <span class=\"fl-inline\">-2</span> alone imply that result?</p>",
+    "answer": "<p>This particular matrix is <span class=\"fl-inline\">-I</span>, so two passes give the identity. After 101 passes the signs are reversed and both absolute values are unchanged. A negative drift matrix <span class=\"fl-inline\">-\\left(\\begin{smallmatrix}1&amp;L\\\\0&amp;1\\end{smallmatrix}\\right)</span> has the same trace but adds a shear. Its powers can grow linearly for a ray with nonzero slope.</p>"
    }
   ]
  },
