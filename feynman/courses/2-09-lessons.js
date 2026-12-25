@@ -12,7 +12,7 @@ Feynman.add('2-09', 'lessons', [
     "heading": "Fair-weather field, potential, and sign"
    },
    {
-    "body": "<p><b>Problem.</b> Potential rises <i>120 V</i> over <i>1.0 m</i> upward. Find <i>E<sub>z</sub></i>.</p><p><b>Solution.</b> <i>E<sub>z</sub>=-Δ V/Δ z=-120 V m<sup>−1</sup></i>, so the field points downward.</p><p><b>Interpretation and check.</b> The sign follows the chosen upward coordinate. Check units, sign, and whether the assumed field, current, or parcel property is local or global.</p>",
+    "body": "<p><b>Problem.</b> Moving <span class=\"fl-inline\">1.0\\,\\mathrm m</span> upward in fair-weather air raises the potential by <span class=\"fl-inline\">120\\,\\mathrm V</span>. Take <span class=\"fl-inline\">+z</span> upward. Find the average vertical electric field.</p><p><b>Solution.</b> The relation <span class=\"fl-inline\">dV=-\\mathbf E\\cdot d\\boldsymbol\\ell</span> gives the potential change when moving along a path. On this vertical path only <span class=\"fl-inline\">E_z</span> enters, so</p><span class=\"fl-display\">\\overline E_z=-\\frac{\\Delta V}{\\Delta z}=-120\\,\\mathrm{V/m}.</span><p>The negative component means the field points downward. A positive test charge would be pushed toward lower potential. Reversing the path changes both differences in the ratio and leaves the field unchanged.</p>",
     "heading": "Worked Example 1 - Field sign",
     "kind": "example"
    },
@@ -21,7 +21,7 @@ Feynman.add('2-09', 'lessons', [
     "heading": "Why a grounded person does not span the undisturbed air voltage"
    },
    {
-    "body": "<p><b>Problem.</b> Why is <i>(100 V m<sup>−1</sup>)(1.8 m)</i> not the voltage across a grounded person's body?</p><p><b>Solution.</b> The person changes the boundary-value problem and becomes nearly equipotential with ground.</p><p><b>Interpretation and check.</b> The multiplication describes the air field before insertion, not the conductor after insertion.</p>",
+    "body": "<p><b>Problem.</b> Undisturbed air has a downward field of <span class=\"fl-inline\">100\\,\\mathrm{V/m}</span>. What potential difference exists between two points separated vertically by <span class=\"fl-inline\">1.8\\,\\mathrm m</span>? Why does that calculation change when a grounded person occupies the space?</p><p><b>Solution.</b> Before insertion, the higher point is above the lower one in potential by</p><span class=\"fl-display\">V_{\\rm high}-V_{\\rm low}=(100\\,\\mathrm{V/m})(1.8\\,\\mathrm m)=180\\,\\mathrm V.</span><p>Now model the person as a grounded conductor in electrostatic equilibrium. Mobile charge redistributes on the surface, changing the surrounding field. The conductor is nearly at ground potential throughout, so the original two-point difference in empty air cannot be assigned to the head and feet.</p>",
     "heading": "Worked Example 2 - Undisturbed body voltage",
     "kind": "example"
    },
@@ -30,7 +30,7 @@ Feynman.add('2-09', 'lessons', [
     "heading": "Measuring a field that the instrument perturbs"
    },
    {
-    "body": "<p><b>Problem.</b> A shielded plate of area <i>0.020 m<sup>2</sup></i> changes charge by <i>18 pC</i>. Estimate normal field.</p><p><b>Solution.</b> <i>E=Δ Q/(ε<sub>0</sub>A)≈102 V m<sup>−1</sup></i>.</p><p><b>Interpretation and check.</b> Geometry and shielding calibration determine the sign.</p>",
+    "body": "<p><b>Problem.</b> A field mill alternately shields and exposes a plate of area <span class=\"fl-inline\">0.020\\,\\mathrm{m^2}</span>. The measured charge change has magnitude <span class=\"fl-inline\">18\\,\\mathrm{pC}</span>. Estimate the normal field in the ideal flat-plate limit.</p><p><b>Solution.</b> Just outside a conductor, <span class=\"fl-inline\">E_n=\\sigma/\\epsilon_0</span>. If shielding removes the field on the sensing face, then exposing it changes the surface charge density by about <span class=\"fl-inline\">|\\Delta Q|/A</span>. Convert the charge to <span class=\"fl-inline\">18\\times10^{-12}\\,\\mathrm C</span>.</p><span class=\"fl-display\">|E_n|\\simeq\\frac{|\\Delta Q|}{\\epsilon_0 A}\\simeq102\\,\\mathrm{V/m}.</span><p>The plate normal and the measured sign of the charge change set the direction. In a real instrument, edge fields and incomplete shielding change the effective area and require calibration.</p>",
     "heading": "Worked Example 3 - Field-mill charge",
     "kind": "example"
    },
@@ -39,7 +39,7 @@ Feynman.add('2-09', 'lessons', [
     "heading": "Vertical profile and ionospheric potential"
    },
    {
-    "body": "<p><b>Problem.</b> Approximate a field that falls linearly from <i>100 V m<sup>−1</sup></i> at ground to zero at <i>8.0 km</i>. Find potential rise.</p><p><b>Solution.</b> The area of the triangle is <i>(1/2)(100)(8000)=4.0×10<sup>5</sup> V</i>.</p><p><b>Interpretation and check.</b> A decreasing profile yields hundreds of kilovolts without constant field to high altitude.</p>",
+    "body": "<p><b>Problem.</b> A downward electric field decreases linearly in magnitude from <span class=\"fl-inline\">100\\,\\mathrm{V/m}</span> at ground level to zero at height <span class=\"fl-inline\">8.0\\,\\mathrm{km}</span>. Find the potential rise.</p><p><b>Solution.</b> With <span class=\"fl-inline\">z</span> upward, <span class=\"fl-inline\">E_z</span> is negative. The potential rise is the area under <span class=\"fl-inline\">-E_z</span> against height. The graph is a triangle of base <span class=\"fl-inline\">8000\\,\\mathrm m</span> and height <span class=\"fl-inline\">100\\,\\mathrm{V/m}</span>.</p><span class=\"fl-display\">\\Delta V=-\\int_0^H E_z\\,dz=\\tfrac12(8000)(100)\\,\\mathrm V=4.0\\times10^5\\,\\mathrm V.</span><p>The mean field magnitude is only <span class=\"fl-inline\">50\\,\\mathrm{V/m}</span>. Extending the ground-level value through the whole column would overestimate the rise by a factor of two.</p>",
     "heading": "Worked Example 4 - Column potential",
     "kind": "example"
    },
@@ -64,7 +64,7 @@ Feynman.add('2-09', 'lessons', [
     "heading": "Atmospheric Ohm's law"
    },
    {
-    "body": "<p><b>Problem.</b> For <i>J=2.0 pA m<sup>−2</sup></i> and <i>E=100 V m<sup>−1</sup></i>, estimate <i>κ</i>.</p><p><b>Solution.</b> <i>κ=J/E=2.0×10<sup>−14</sup> S m<sup>−1</sup></i>.</p><p><b>Interpretation and check.</b> Air is a very weak but nonzero conductor.</p>",
+    "body": "<p><b>Problem.</b> A fair-weather current density has magnitude <span class=\"fl-inline\">2.0\\,\\mathrm{pA/m^2}</span> where the field magnitude is <span class=\"fl-inline\">100\\,\\mathrm{V/m}</span>. Estimate the local conductivity <span class=\"fl-inline\">\\kappa</span>.</p><p><b>Solution.</b> Assuming a local ohmic response, <span class=\"fl-inline\">\\mathbf J=\\kappa\\mathbf E</span>. The current density equals <span class=\"fl-inline\">2.0\\times10^{-12}\\,\\mathrm{A/m^2}</span>, so</p><span class=\"fl-display\">\\kappa=\\frac{J}{E}=\\frac{2.0\\times10^{-12}}{100}\\,\\mathrm{S/m}=2.0\\times10^{-14}\\,\\mathrm{S/m}.</span><p>An ampere per volt is a siemens, leaving one inverse metre. The tiny conductivity accounts for how a large voltage gradient can coexist with a very small current per square metre.</p>",
     "heading": "Worked Example 5 - Conductivity",
     "kind": "example"
    },
