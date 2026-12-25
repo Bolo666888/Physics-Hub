@@ -372,32 +372,62 @@ Feynman.add('3-01', 'answers', {
  "MCQ-38": {
   "answer": "D",
   "page": 32,
-  "why": "<p>Near-field curvature and finite slit width violate assumptions used to obtain <i>Δ x=λ L/d</i>. In this item, that rule applies to The interference of electron waves because the complete event and the stated apparatus condition match the model rather than a different measurement arrangement.</p><p>For equal amplitudes the predicted minima can reach zero and <i>V=1</i>. If either amplitude vanishes, <i>V=0</i> and the formula becomes a one-path probability. Increasing momentum shortens <i>λ</i> and therefore reduces fringe spacing at fixed geometry.</p>"
+  "why": "<p>The familiar estimate sets the path difference between slit centers to <span class=\"fl-inline\">dx/L</span>. In the near field, points <span class=\"fl-inline\">x'</span> across a finite aperture have different propagation distances <span class=\"fl-inline\">\\sqrt{L^2+(x-x')^2}</span>. Even the paraxial expansion retains a quadratic phase,</p><span class=\"fl-display\">kR\\simeq kL+\\frac{k(x-x')^2}{2L}.</span><p>Sum these complex contributions over the apertures before squaring. Dropping the <span class=\"fl-inline\">x'^2</span> term requires an additional far-field approximation.</p>",
+  "other": {
+   "A": "<p>The center-to-center spacing law assumes a far-field geometry near the axis.</p>",
+   "B": "<p>Width and separation set different features of the pattern. Substituting one for the other omits propagation across each slit.</p>",
+   "C": "<p>The phase differences between aperture points are precisely what the near-field calculation needs.</p>"
+  }
  },
  "MCQ-39": {
   "answer": "D",
   "page": 32,
-  "why": "<p>The far-field spacing is proportional to de Broglie wavelength. In this item, that rule applies to The interference of electron waves because the complete event and the stated apparatus condition match the model rather than a different measurement arrangement.</p><p>For equal amplitudes the predicted minima can reach zero and <i>V=1</i>. If either amplitude vanishes, <i>V=0</i> and the formula becomes a one-path probability. Increasing momentum shortens <i>λ</i> and therefore reduces fringe spacing at fixed geometry.</p>"
+  "why": "<p>The de Broglie wavelength is <span class=\"fl-inline\">\\lambda=h/p</span>. At fixed slit separation <span class=\"fl-inline\">d</span> and screen distance <span class=\"fl-inline\">L</span>, compare the two far-field spacings.</p><span class=\"fl-display\">\\frac{\\Delta x'}{\\Delta x}=\\frac{hL/(2pd)}{hL/(pd)}=\\frac12.</span><p>For example, a spacing of <span class=\"fl-inline\">40\\,\\mu\\mathrm m</span> becomes <span class=\"fl-inline\">20\\,\\mu\\mathrm m</span>.</p>",
+  "other": {
+   "A": "<p>The spacing is proportional to wavelength. It does not scale as the square of momentum.</p>",
+   "B": "<p>Doubling momentum halves the de Broglie wavelength.</p>",
+   "C": "<p>The geometry is fixed, but the wavelength entering the phase difference has changed.</p>"
+  }
  },
  "MCQ-40": {
   "answer": "A",
   "page": 33,
-  "why": "<p>The two-phasor formula maps the added phase directly to a cosine cross term. In this item, that rule applies to The interference of electron waves because the complete event and the stated apparatus condition match the model rather than a different measurement arrangement.</p><p>For equal amplitudes the predicted minima can reach zero and <i>V=1</i>. If either amplitude vanishes, <i>V=0</i> and the formula becomes a one-path probability. Increasing momentum shortens <i>λ</i> and therefore reduces fringe spacing at fixed geometry.</p>"
+  "why": "<p>For equal path contributions <span class=\"fl-inline\">1/2</span> and <span class=\"fl-inline\">e^{i\\alpha}/2</span> to one output, the click probability is</p><span class=\"fl-display\">P=\\tfrac14|1+e^{i\\alpha}|^2=\\cos^2(\\alpha/2).</span><p>Increasing the phase from zero to <span class=\"fl-inline\">\\pi</span> switches this output from bright to dark. The response repeats after <span class=\"fl-inline\">2\\pi</span>, so a phase-sensitive device can convert a field change into a change of count rate.</p>",
+  "other": {
+   "B": "<p>The cosine squared stays between zero and one at all phase settings.</p>",
+   "C": "<p>Applying the same phase to every route leaves all relative phases unchanged.</p>",
+   "D": "<p>The single-arm intensities in the example both remain <span class=\"fl-inline\">1/4</span> as the combined signal changes.</p>"
+  }
  },
  "MCQ-41": {
   "answer": "A",
   "page": 34,
-  "why": "<p>The two-ket model is a controlled simplification of a much larger physical record space. In this item, that rule applies to Watching the electrons because the complete event and the stated apparatus condition match the model rather than a different measurement arrangement.</p><p>Identical record states give full coherence; orthogonal record states give an incoherent sum. Intermediate overlap gives reduced visibility bounded by the available path distinguishability. Summing probabilities over all screen positions remains normalized because the joint evolution preserves norm.</p>"
+  "why": "<p>The relevant overlap concerns <b>all</b> unobserved records. If route <span class=\"fl-inline\">j</span> leaves a product state <span class=\"fl-inline\">|D_j\\rangle|E_j\\rangle</span> of detector and environment, the interference term contains</p><span class=\"fl-display\">\\langle D_1|D_2\\rangle\\langle E_1|E_2\\rangle.</span><p>An unobserved recoil can suppress interference even on a trial without a detector click. A realistic model must distinguish efficiencies, noise and correlations in the selected sample.</p>",
+  "other": {
+   "B": "<p>A missed click can coexist with an environmental state that distinguishes the routes.</p>",
+   "C": "<p>Efficiency describes which events are registered. Coherence depends on distinguishability of the complete states.</p>",
+   "D": "<p>Unobserved environmental states still enter the joint-state norm.</p>"
+  }
  },
  "MCQ-42": {
   "answer": "B",
   "page": 34,
-  "why": "<p>The record overlap multiplies the two-path cross term. In this item, that rule applies to Watching the electrons because the complete event and the stated apparatus condition match the model rather than a different measurement arrangement.</p><p>Identical record states give full coherence; orthogonal record states give an incoherent sum. Intermediate overlap gives reduced visibility bounded by the available path distinguishability. Summing probabilities over all screen positions remains normalized because the joint evolution preserves norm.</p>"
+  "why": "<p>For equal magnitudes <span class=\"fl-inline\">a</span> and overlap <span class=\"fl-inline\">s=\\langle D_1|D_2\\rangle</span>, a relative phase scan gives extrema <span class=\"fl-inline\">P_{\\max,\\min}=2a^2(1\\pm|s|)</span>. Thus</p><span class=\"fl-display\">\\mathcal V=\\frac{P_{\\max}-P_{\\min}}{P_{\\max}+P_{\\min}}=|s|.</span><p>Identical records give unit visibility, orthogonal records give zero, and <span class=\"fl-inline\">|s|=1/2</span> gives half contrast.</p>",
+  "other": {
+   "A": "<p>This reverses the limiting cases. Identical markers retain full coherence.</p>",
+   "C": "<p>The cross term is linear in the overlap. At <span class=\"fl-inline\">r=1/2</span> a squared rule would predict only one quarter.</p>",
+   "D": "<p>Orthogonal records can remove the entire cross term even with balanced path intensities.</p>"
+  }
  },
  "MCQ-43": {
   "answer": "D",
   "page": 35,
-  "why": "<p>Projection in a superposition basis recombines marker amplitudes conditionally without changing the electron marginal. In this item, that rule applies to Watching the electrons because the complete event and the stated apparatus condition match the model rather than a different measurement arrangement.</p><p>Identical record states give full coherence; orthogonal record states give an incoherent sum. Intermediate overlap gives reduced visibility bounded by the available path distinguishability. Summing probabilities over all screen positions remains normalized because the joint evolution preserves norm.</p>"
+  "why": "<p>For orthogonal route markers project onto <span class=\"fl-inline\">(|D_1\\rangle\\pm|D_2\\rangle)/\\sqrt2</span>. The joint densities for the two selected outcomes are</p><span class=\"fl-display\">P_\\pm(x)=\\tfrac12|\\phi_1(x)\\pm\\phi_2(x)|^2.</span><p>The cross terms have opposite signs. Their sum is <span class=\"fl-inline\">|\\phi_1|^2+|\\phi_2|^2</span>, so sorting reveals complementary fringes without changing the unsorted screen distribution.</p>",
+  "other": {
+   "A": "<p>The minus sign exchanges maxima and minima of the two selected patterns.</p>",
+   "B": "<p>Sorting changes which joint events are compared. Summing over all outcomes returns the original screen counts.</p>",
+   "C": "<p>A projected marker outcome can receive amplitudes from both routes, so the selected events can interfere.</p>"
+  }
  },
  "MCQ-44": {
   "answer": "B",

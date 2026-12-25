@@ -447,68 +447,74 @@ Feynman.add('3-01', 'practice', {
   {
    "id": "MCQ-38",
    "page": 15,
-   "prompt": "<p>The screen is moved into the near field and each slit has appreciable width. Which statement correctly limits the simple spacing formula <i>Δ x=λ L/d</i>?</p>",
+   "prompt": "<p>A screen is moved into the near field of two appreciably wide slits. How should the estimate <span class=\"fl-inline\">\\Delta x=\\lambda L/d</span> be reconsidered?</p>",
    "choices": [
-    "Keep <i>Δ x=λ L/d</i> exactly because quantum formulas are independent of distance regime and aperture shape.",
-    "Delete the single-slit envelope but retain only the two slit-center rays in the near field, for the complete recorded event in this run.",
-    "Replace the path amplitudes by exclusive probabilities solely because the screen is closer, under the stated preparation and detector settings.",
-    "Use exact or Fresnel propagation and integrate over each finite aperture; the simple paraxial center-to-center spacing formula is no longer sufficient."
-   ]
+    "Treat it as exact for arbitrary distances and slit widths.",
+    "Replace the slit separation by the slit width.",
+    "Add the intensities of all aperture points without their phases.",
+    "Integrate the propagated amplitudes over each aperture using a suitable near-field or exact model."
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-39",
    "page": 15,
-   "prompt": "<p>The electron momentum doubles at fixed <i>L</i> and <i>d</i>. Which check predicts the new far-field fringe spacing?</p>",
+   "prompt": "<p>A beam’s electron momentum doubles at fixed screen distance <span class=\"fl-inline\">L</span> and slit separation <span class=\"fl-inline\">d</span>. What happens to the small-angle far-field fringe spacing?</p>",
    "choices": [
-    "Spacing doubles because a larger momentum gives a larger matter-wave wavelength, for the complete recorded event in this run.",
-    "Spacing is unchanged because momentum changes only arrival time, not spatial phase.",
-    "Spacing falls by a factor of four because fringe distance is proportional to kinetic energy.",
-    "Because <i>λ=h/p</i>, doubling <i>p</i> halves <i>λ</i> and therefore halves <i>Δ x</i> at fixed geometry."
-   ]
+    "It quadruples.",
+    "It doubles.",
+    "It stays fixed.",
+    "It halves."
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-40",
    "page": 15,
    "prompt": "<p>A coherent transport device adds a controlled phase to only one arm. Which phase-engineering conclusion follows from the two-phasor derivation?</p>",
    "choices": [
-    "A controllable one-arm phase changes the relative phase and shifts output probabilities periodically, enabling field or transport sensing.",
-    "Only the common phase of both arms can be measured; a phase confined to one arm is unobservable.",
-    "The device must first determine which arm each electron used, then add the two route probabilities.",
-    "A phase shifter changes detector probabilities only if it also changes the total source intensity."
-   ]
+    "A phase in one arm modulates the output periodically.",
+    "Output probabilities grow without bound as the phase increases.",
+    "The phase can change counts only if it is applied equally to both arms.",
+    "The one-arm intensities alone specify the output."
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-41",
    "page": 16,
    "prompt": "<p>A real path detector has many environmental degrees of freedom and imperfect efficiency. Which statement correctly identifies the boundary of the two-record model?</p>",
    "choices": [
-    "Replace the two ideal record kets by a model including efficiency, recoil, noise, and environmental overlaps; the overlap principle still organizes the cross terms.",
-    "Treat every inefficient detector as producing perfectly orthogonal records, so visibility must always be exactly zero, for this experiment's declared coherent alternatives.",
-    "Ignore environmental states because only a displayed detector value can distinguish paths, within the approximation named in the question.",
-    "Attribute any residual visibility entirely to consciousness rather than record overlap and phase noise, for the complete recorded event in this run."
-   ]
+    "Include the detector and environmental states, along with the probability of each recorded outcome.",
+    "Treat every missed click as proof that the two route states are identical.",
+    "Identify visibility with detector efficiency in every setup.",
+    "Ignore a recoil record unless a person reads it."
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-42",
    "page": 16,
-   "prompt": "<p>The record overlap is changed continuously from one to zero while path amplitudes stay balanced. Which endpoint check must the visibility satisfy?</p>",
+   "prompt": "<p>With otherwise ideal balanced paths, let the marker overlap magnitude <span class=\"fl-inline\">r</span> decrease from one to zero. What happens to fringe visibility?</p>",
    "choices": [
-    "Visibility stays one because the electron path amplitudes themselves remain balanced, within the approximation named in the question.",
-    "Balanced visibility goes from one at identical records to zero at orthogonal records, with intermediate value <i>|</i>⟨ <i>D<sub>1</sub>|D<sub>2</sub></i>⟩<i>|</i>.",
-    "Visibility jumps discontinuously from one to zero for any overlap smaller than one, for the complete recorded event in this run.",
-    "Orthogonal records double the visibility because they create two separately countable fringe patterns, under the stated preparation and detector settings."
-   ]
+    "<span class=\"fl-inline\">\\mathcal V=1-r</span>",
+    "<span class=\"fl-inline\">\\mathcal V=r</span>",
+    "<span class=\"fl-inline\">\\mathcal V=r^2</span>",
+    "<span class=\"fl-inline\">\\mathcal V=1</span> throughout"
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-43",
    "page": 16,
-   "prompt": "<p>The marker is measured in a superposition basis and the data are sorted by that outcome. Which quantum-eraser prediction transfers from the overlap argument?</p>",
+   "prompt": "<p>Orthogonal route markers are measured in the equal sum and difference basis. The coherent electron data are sorted by the two results. What pattern is expected for balanced paths?</p>",
    "choices": [
-    "Every marker subset recovers the same fringe phase, so adding them also restores unconditional fringes.",
-    "Choosing the eraser basis later changes the already recorded unsorted screen distribution, under the stated preparation and detector settings.",
-    "Sorting can work only if the original path-marker states were nonorthogonal, for this experiment's declared coherent alternatives.",
-    "The sorted marker outcomes can show complementary fringe and antifringe patterns, while their unsorted sum remains fringe-free."
-   ]
+    "Both subsets have maxima at the same locations.",
+    "Sorting restores fringes in the sum of all screen hits.",
+    "Neither subset can exhibit fringes.",
+    "The subsets can show complementary fringes that cancel in their sum."
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-44",
