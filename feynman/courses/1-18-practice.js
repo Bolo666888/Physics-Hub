@@ -644,7 +644,8 @@ Feynman.add('1-18', 'practice', {
    "id": "FRQ-16",
    "page": 18,
    "title": "Ballistic pendulum as rotation",
-   "prompt": "<p>A <i>0.020 kg</i> pellet moving at <i>200 m s<sup>−1</sup></i> embeds in the end of a light <i>1.00 m</i> rod pivoted at the other end. A <i>0.80 kg</i> point mass is already attached at the rod end.</p><p><b>(a)</b> Find initial angular momentum about the pivot just before impact. <b>(3 points)</b></p><p><b>(b)</b> Find the combined moment of inertia and angular speed just after impact. <b>(3 points)</b></p><p><b>(c)</b> Find the maximum rise angle using energy conservation after the collision. <b>(3 points)</b></p><p><b>(d)</b> Explain why angular momentum is used during impact but mechanical energy is used only during the subsequent swing. <b>(3 points)</b></p>"
+   "prompt": "<p>A light rigid rod of length <span class=\"fl-inline\">1.00\\,\\mathrm m</span> hangs vertically at rest from a frictionless pivot with a <span class=\"fl-inline\">0.80\\,\\mathrm{kg}</span> point mass at the lower end. A horizontal <span class=\"fl-inline\">0.020\\,\\mathrm{kg}</span> pellet moving at <span class=\"fl-inline\">200\\,\\mathrm{m/s}</span> embeds in that end. Use <span class=\"fl-inline\">g=9.80\\,\\mathrm{m/s^2}</span> and neglect air resistance.</p><p><b>(a)</b> Find initial angular momentum about the pivot just before impact. <b>(3 points)</b></p><p><b>(b)</b> Find the combined moment of inertia and angular speed just after impact. <b>(3 points)</b></p><p><b>(c)</b> Find the maximum rise angle using energy conservation after the collision. <b>(3 points)</b></p><p><b>(d)</b> Explain why angular momentum is used during impact but mechanical energy is used only during the subsequent swing. <b>(3 points)</b></p>",
+   "section": "4"
   },
   {
    "id": "FRQ-17",

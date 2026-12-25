@@ -608,7 +608,8 @@ Feynman.add('1-20', 'practice', {
    "id": "FRQ-10",
    "page": 18,
    "title": "Slow gyroscope precession",
-   "prompt": "<p>A wheel has <i>M=2.0 kg</i>, pivot-center distance <i>d=0.30 m</i>, spin inertia <i>I<sub>s</sub>=0.080 kg m<sup>2</sup></i>, and spin speed <i>150 rad s<sup>−1</sup></i>.</p><p><b>(a)</b> Find spin angular momentum. <b>(3 points)</b></p><p><b>(b)</b> Find gravitational torque magnitude for a horizontal axle. <b>(3 points)</b></p><p><b>(c)</b> Find slow-precession rate. <b>(3 points)</b></p><p><b>(d)</b> Predict changes from reversing spin and from doubling spin speed; state the approximation. <b>(3 points)</b></p>"
+   "prompt": "<p>A wheel has <i>M=2.0 kg</i>, pivot-center distance <i>d=0.30 m</i>, spin inertia <i>I<sub>s</sub>=0.080 kg m<sup>2</sup></i>, and spin speed <i>150 rad s<sup>−1</sup></i>. Use <span class=\"fl-inline\">g=9.80\\,\\mathrm{m/s^2}</span>.</p><p><b>(a)</b> Find spin angular momentum. <b>(3 points)</b></p><p><b>(b)</b> Find gravitational torque magnitude for a horizontal axle. <b>(3 points)</b></p><p><b>(c)</b> Find slow-precession rate. <b>(3 points)</b></p><p><b>(d)</b> Predict changes from reversing spin and from doubling spin speed; state the approximation. <b>(3 points)</b></p>",
+   "section": "3"
   },
   {
    "id": "FRQ-11",
@@ -656,7 +657,8 @@ Feynman.add('1-20', 'practice', {
    "id": "FRQ-18",
    "page": 19,
    "title": "Constrained nonprincipal rotor",
-   "prompt": "<p>An asymmetric rotor has the values of FRQ-14 and is constrained to maintain <b><i>ω</i></b><i>=(1,2,0) rad s<sup>−1</sup></i> in its body frame.</p><p><b>(a)</b> Find <b><i>L</i></b> and show misalignment. <b>(3 points)</b></p><p><b>(b)</b> Use the transport theorem to derive required torque. <b>(3 points)</b></p><p><b>(c)</b> Calculate torque and power. <b>(3 points)</b></p><p><b>(d)</b> Explain the bearing-load and dynamic-balancing significance. <b>(3 points)</b></p>"
+   "prompt": "<p>An asymmetric rotor has principal moments <span class=\"fl-inline\">(2,3,5)\\,\\mathrm{kg\\,m^2}</span>. It is constrained to maintain angular velocity <span class=\"fl-inline\">\\boldsymbol\\omega=(1,2,0)\\,\\mathrm{rad/s}</span> in the corresponding body axes.</p><p><b>(a)</b> Find <b><i>L</i></b> and show misalignment. <b>(3 points)</b></p><p><b>(b)</b> Use the transport theorem to derive required torque. <b>(3 points)</b></p><p><b>(c)</b> Calculate torque and power. <b>(3 points)</b></p><p><b>(d)</b> Explain the bearing-load and dynamic-balancing significance. <b>(3 points)</b></p>",
+   "section": "4"
   },
   {
    "id": "FRQ-19",

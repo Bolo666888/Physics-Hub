@@ -566,7 +566,8 @@ Feynman.add('1-16', 'practice', {
    "id": "FRQ-03",
    "page": 15,
    "title": "Twin signals and simultaneity",
-   "prompt": "<p>For the itinerary in FRQ-02, Earth emits one numbered light pulse per Earth year.</p><p><b>(a) [3 points]</b> Calculate the recession and approach Doppler factors.</p><p><b>(b) [3 points]</b> Use a light-cone equation to find the Earth emission time of the pulse received at turnaround.</p><p><b>(c) [3 points]</b> Show how the outbound and inbound reception intervals account for the full Earth pulse sequence.</p><p><b>(d) [3 points]</b> Calculate the traveler's simultaneity-assignment jump for Earth at turnaround and explain why no Earth clock physically jumps.</p>"
+   "prompt": "<p>A traveler goes to a star <span class=\"fl-inline\">8.00</span> light-years from Earth in the Earth frame, turns around almost instantly and returns. Both legs are at speed <span class=\"fl-inline\">0.80c</span>. Starting at departure, Earth sends one numbered light pulse per Earth year.</p><p><b>(a) [3 points]</b> Calculate the recession and approach Doppler factors.</p><p><b>(b) [3 points]</b> Use a light-cone equation to find the Earth emission time of the pulse received at turnaround.</p><p><b>(c) [3 points]</b> Show how the outbound and inbound reception intervals account for the full Earth pulse sequence.</p><p><b>(d) [3 points]</b> Calculate the traveler's simultaneity-assignment jump for Earth at turnaround and explain why no Earth clock physically jumps.</p>",
+   "section": "2"
   },
   {
    "id": "FRQ-04",
