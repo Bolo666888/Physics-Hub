@@ -681,25 +681,29 @@ Feynman.add('2-33', 'practice', {
    "id": "FRQ-12",
    "page": 16,
    "title": "Graded transition",
-   "prompt": "<p>Index changes continuously over a distance comparable with several wavelengths.</p><p><b>(a) (3 points)</b> Declare the interface geometry, polarization basis, wave convention, material assumptions, and requested observable.</p><p><b>(b) (3 points)</b> Derive the phase-matching, boundary-condition, Fresnel-amplitude, power-flux, or evanescent-wave relation.</p><p><b>(c) (3 points)</b> Apply the result and interpret sign, phase, reflectance, transmittance, absorption, or penetration.</p><p><b>(d) (3 points)</b> Change one condition, predict the outcome, and give an independent energy or limiting-case check.</p>"
+   "prompt": "<p>Light at normal incidence travels from index <span class=\"fl-inline\">1</span> to <span class=\"fl-inline\">1.50</span> through a nonmagnetic transition of gradually varying index <span class=\"fl-inline\">n(z)</span>.</p><p><b>(a) (3 points)</b> Model the transition by thin steps and estimate the reflection amplitude from a small change <span class=\"fl-inline\">\\Delta n</span>.</p><p><b>(b) (3 points)</b> Explain why the phase of each return matters.</p><p><b>(c) (3 points)</b> Compare with an abrupt air–glass boundary and state a condition favoring small reflection.</p><p><b>(d) (3 points)</b> Find a single-layer quarter-wave alternative for vacuum wavelength <span class=\"fl-inline\">600\\,\\mathrm{nm}</span>.</p>",
+   "section": "4"
   },
   {
    "id": "FRQ-13",
    "page": 17,
    "title": "Complex metal reflectance",
-   "prompt": "<p>Air meets a semi-infinite metal of index <i>n+iκ</i>.</p><p><b>(a) (3 points)</b> Declare the interface geometry, polarization basis, wave convention, material assumptions, and requested observable.</p><p><b>(b) (3 points)</b> Derive the phase-matching, boundary-condition, Fresnel-amplitude, power-flux, or evanescent-wave relation.</p><p><b>(c) (3 points)</b> Apply the result and interpret sign, phase, reflectance, transmittance, absorption, or penetration.</p><p><b>(d) (3 points)</b> Change one condition, predict the outcome, and give an independent energy or limiting-case check.</p>"
+   "prompt": "<p>Air meets a thick nonmagnetic metal of index <span class=\"fl-inline\">\\widetilde n_2=n+i\\kappa</span> at normal incidence. Use one fixed electric direction and <span class=\"fl-inline\">e^{i(kz-\\omega t)}</span>.</p><p><b>(a) (3 points)</b> Find the complex electric reflection amplitude.</p><p><b>(b) (3 points)</b> Derive the real reflectance.</p><p><b>(c) (3 points)</b> Calculate reflected and absorbed fractions for <span class=\"fl-inline\">n=0.20</span> and <span class=\"fl-inline\">\\kappa=3.0</span>, then take the large-<span class=\"fl-inline\">\\kappa</span> limit at fixed <span class=\"fl-inline\">n</span>.</p><p><b>(d) (3 points)</b> Replace air by a transparent incident medium of real index <span class=\"fl-inline\">n_1</span>.</p>",
+   "section": "5"
   },
   {
    "id": "FRQ-14",
    "page": 17,
    "title": "Absorption versus delivery",
-   "prompt": "<p>Two materials have strong microscopic loss, but one is impedance matched by a coating.</p><p><b>(a) (3 points)</b> Declare the interface geometry, polarization basis, wave convention, material assumptions, and requested observable.</p><p><b>(b) (3 points)</b> Derive the phase-matching, boundary-condition, Fresnel-amplitude, power-flux, or evanescent-wave relation.</p><p><b>(c) (3 points)</b> Apply the result and interpret sign, phase, reflectance, transmittance, absorption, or penetration.</p><p><b>(d) (3 points)</b> Change one condition, predict the outcome, and give an independent energy or limiting-case check.</p>"
+   "prompt": "<p>Two opaque samples have the same large internal attenuation coefficient. A bare face reflects <span class=\"fl-inline\">88\\%</span> of incident power, while a lossless matching layer on the other sample lowers reflection to <span class=\"fl-inline\">8\\%</span>. Neglect scattering.</p><p><b>(a) (3 points)</b> Distinguish entrance reflection from propagation loss.</p><p><b>(b) (3 points)</b> Compute the absorbed fractions and the ratio of deposited powers at equal illumination.</p><p><b>(c) (3 points)</b> Explain the effect of the matching layer.</p><p><b>(d) (3 points)</b> Describe how resonant critical coupling could produce nearly complete absorption in a one-port design.</p>",
+   "section": "5"
   },
   {
    "id": "FRQ-15",
    "page": 17,
    "title": "Metal phase response",
-   "prompt": "<p>A complex reflection amplitude has known magnitude and argument.</p><p><b>(a) (3 points)</b> Declare the interface geometry, polarization basis, wave convention, material assumptions, and requested observable.</p><p><b>(b) (3 points)</b> Derive the phase-matching, boundary-condition, Fresnel-amplitude, power-flux, or evanescent-wave relation.</p><p><b>(c) (3 points)</b> Apply the result and interpret sign, phase, reflectance, transmittance, absorption, or penetration.</p><p><b>(d) (3 points)</b> Change one condition, predict the outcome, and give an independent energy or limiting-case check.</p>"
+   "prompt": "<p>A metal has electric reflection coefficient <span class=\"fl-inline\">r=0.80e^{i\\pi/3}</span>. The interface is at <span class=\"fl-inline\">z=0</span> and the incident field is proportional to <span class=\"fl-inline\">e^{ikz}</span> in the transparent incident medium, with common time factor <span class=\"fl-inline\">e^{-i\\omega t}</span>.</p><p><b>(a) (3 points)</b> Separate the power fraction and phase.</p><p><b>(b) (3 points)</b> Derive the standing-wave pattern of the squared electric amplitude.</p><p><b>(c) (3 points)</b> Compare with a second metal having <span class=\"fl-inline\">r=0.80</span> and locate the relative shift of the pattern.</p><p><b>(d) (3 points)</b> Describe an interferometric measurement of the phase difference.</p>",
+   "section": "5"
   },
   {
    "id": "FRQ-16",
