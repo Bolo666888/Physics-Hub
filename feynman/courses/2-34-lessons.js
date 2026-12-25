@@ -445,22 +445,22 @@ Feynman.add('2-34', 'lessons', [
     "kind": "example"
    },
    {
-    "body": "<p><b>Problem.</b> List the allowed component values for <i>j=1/2</i>.</p><p><b>Plan.</b> Use <i>m<sub>j</sub>=-j,...,j</i>.</p><p><b>Solution.</b> <i>m<sub>j</sub>=±1/2</i>, so <i>J<sub>z</sub>=±</i>ℏ<i>/2</i> and there are two states.</p><p><b>Interpretation.</b> Component values are discrete along any chosen axis.</p><p><b>Verification.</b> <i>2j+1=2</i>.</p><p><b>Extension.</b> Compare <i>J<sub>z</sub><sup>max</sup></i> with <i>|</i> <b><i>J</i></b> <i>|</i>.</p>",
+    "body": "<p><b>Problem.</b> List the allowed <span class=\"fl-inline\">J_z</span> values for <span class=\"fl-inline\">j=1/2</span>. How large is the maximum projection compared with the angular-momentum magnitude?</p><p><b>Solution.</b> Start at <span class=\"fl-inline\">m_j=-j</span> and increase by one until <span class=\"fl-inline\">+j</span>. The two allowed projections are <span class=\"fl-inline\">-\\hbar/2</span> and <span class=\"fl-inline\">+\\hbar/2</span>.</p><span class=\"fl-display\">|\\mathbf J|=\\hbar\\sqrt{j(j+1)}=\\frac{\\sqrt3}{2}\\hbar,\\qquad \\frac{J_{z,\\max}}{|\\mathbf J|}=\\frac1{\\sqrt3}.</span><p><b>Check.</b> There are <span class=\"fl-inline\">2j+1=2</span> states for any chosen measurement axis. In either <span class=\"fl-inline\">z</span> eigenstate the remaining squared components sum to <span class=\"fl-inline\">J^2-J_z^2=\\hbar^2/2</span>.</p>",
     "heading": "Worked Example 9 - Spin-one-half state count",
     "kind": "example"
    },
    {
-    "body": "<p><b>Problem.</b> Find <i>|</i> <b><i>J</i></b> <i>|</i> for <i>j=3/2</i>.</p><p><b>Plan.</b> Use <i>J<sup>2</sup>=j(j+1)</i>ℏ<i><sup>2</sup></i>.</p><p><b>Solution.</b> <i>|</i> <b><i>J</i></b> <i>|=√(15)</i>ℏ<i>/2</i>, whereas the largest component is <i>3</i>ℏ<i>/2</i>.</p><p><b>Interpretation.</b> No finite-j component reaches the full magnitude.</p><p><b>Verification.</b> The magnitude exceeds the maximum component.</p><p><b>Extension.</b> Take the large-j ratio.</p>",
+    "body": "<p><b>Problem.</b> Compare the magnitude and largest component of angular momentum for <span class=\"fl-inline\">j=3/2</span>. How does the comparison change at large <span class=\"fl-inline\">j</span>?</p><p><b>Solution.</b> The eigenvalues of <span class=\"fl-inline\">J^2</span> and <span class=\"fl-inline\">J_z</span> give</p><span class=\"fl-display\">|\\mathbf J|=\\sqrt{\\tfrac32\\cdot\\tfrac52}\\,\\hbar=\\tfrac{\\sqrt{15}}2\\hbar,\\qquad J_{z,\\max}=\\tfrac32\\hbar.</span><p>Their projection-to-magnitude ratio is <span class=\"fl-inline\">3/\\sqrt{15}=\\sqrt{3/5}</span>.</p><p><b>Extension.</b> For any <span class=\"fl-inline\">j&gt;0</span> the ratio is <span class=\"fl-inline\">\\sqrt{j/(j+1)}</span>. It stays below one at finite <span class=\"fl-inline\">j</span> and tends to one as <span class=\"fl-inline\">j</span> increases.</p>",
     "heading": "Worked Example 10 - Angular-momentum magnitude",
     "kind": "example"
    },
    {
-    "body": "<p><b>Problem.</b> A level has <i>j=1</i>, positive <i>g</i>, and field <i>B</i>.</p><p><b>Plan.</b> List <i>m<sub>j</sub>=-1,0,1</i> and use the linear energy formula.</p><p><b>Solution.</b> The energies are <i>-gμ<sub>B</sub>B</i>, <i>0</i>, and <i>+gμ<sub>B</sub>B</i>.</p><p><b>Interpretation.</b> The original level splits into three equally spaced sublevels.</p><p><b>Verification.</b> The spacing is <i>gμ<sub>B</sub>B</i>.</p><p><b>Extension.</b> Reverse <i>B</i> and identify the reordered states.</p>",
+    "body": "<p><b>Problem.</b> A level has <span class=\"fl-inline\">j=1</span> and positive <span class=\"fl-inline\">g</span>. Find its linear Zeeman energies and identify the lowest state when the field is reversed along a fixed axis.</p><p><b>Solution.</b> For the electron convention <span class=\"fl-inline\">\\mu_z=-g\\mu_Bm_j</span> and <span class=\"fl-inline\">U=-\\mu_zB_z</span>. Writing <span class=\"fl-inline\">\\Delta=g\\mu_BB_z</span>, the shifts in <span class=\"fl-inline\">m_j=-1,0,1</span> order are</p><span class=\"fl-display\">(U_{-1},U_0,U_{+1})=(-\\Delta,0,\\Delta).</span><p>With <span class=\"fl-inline\">B_z&gt;0</span> the lowest state is <span class=\"fl-inline\">m_j=-1</span>. Reversal sends <span class=\"fl-inline\">\\Delta</span> to <span class=\"fl-inline\">-\\Delta</span>, making <span class=\"fl-inline\">m_j=+1</span> lowest.</p><p><b>Check.</b> The spacing magnitude <span class=\"fl-inline\">g\\mu_B|B_z|</span> is unchanged by reversal and all three shifts vanish at zero field.</p>",
     "heading": "Worked Example 11 - Zeeman multiplet",
     "kind": "example"
    },
    {
-    "body": "<p><b>Problem.</b> Compare a Zeeman spacing with thermal energy.</p><p><b>Plan.</b> Form the dimensionless ratio.</p><p><b>Solution.</b> The competition is measured by <i>gμ<sub>B</sub>B/(k<sub>B</sub>T)</i>.</p><p><b>Interpretation.</b> Strong fields or low temperatures produce larger population imbalance.</p><p><b>Verification.</b> The ratio is dimensionless.</p><p><b>Extension.</b> Predict the weak-field high-temperature trend of paramagnetism.</p>",
+    "body": "<p><b>Problem.</b> Compare a Zeeman spacing with thermal energy. Predict the weak-field temperature dependence for independent spin-half moments.</p><p><b>Solution.</b> For <span class=\"fl-inline\">g,B&gt;0</span> let <span class=\"fl-inline\">x=g\\mu_B B/(k_BT)</span>. The upper-to-lower population ratio is <span class=\"fl-inline\">e^{-x}</span>. Each moment has projection magnitude <span class=\"fl-inline\">\\mu=g\\mu_B/2</span>, so the mean moment along the field is</p><span class=\"fl-display\">\\langle\\mu_z\\rangle=\\mu\\frac{1-e^{-x}}{1+e^{-x}}=\\mu\\tanh(x/2).</span><p><b>Check.</b> At <span class=\"fl-inline\">x\\ll1</span>, <span class=\"fl-inline\">\\tanh(x/2)\\simeq x/2</span>, giving <span class=\"fl-inline\">\\langle\\mu_z\\rangle\\simeq\\mu^2B/(k_BT)</span>. The susceptibility varies as <span class=\"fl-inline\">1/T</span>. At <span class=\"fl-inline\">x\\gg1</span> the mean approaches <span class=\"fl-inline\">\\mu</span>.</p>",
     "heading": "Worked Example 12 - Thermal scale",
     "kind": "example"
    },
@@ -501,16 +501,16 @@ Feynman.add('2-34', 'lessons', [
     "answer": "<p><b>Answer.</b> The classical proof assumes a continuous, unrestricted momentum integral and purely orbital coupling. Atomic spectra and spin can depend on the field. Their statistical sum cannot in general be made field independent by that translation.</p>"
    },
    {
-    "body": "<p><b>Question.</b> How many substates belong to one <i>j</i> multiplet?</p>",
+    "body": "<p><b>Question.</b> How many substates belong to one <span class=\"fl-inline\">j</span> multiplet?</p>",
     "heading": "Concept Check 7",
     "kind": "check",
-    "answer": "<p><b>Answer.</b> There are <i>2j+1</i> values <i>m<sub>j</sub>=-j,-j+1,...,j</i>.</p>"
+    "answer": "<p><b>Answer.</b> Counting in unit steps from <span class=\"fl-inline\">-j</span> to <span class=\"fl-inline\">+j</span> gives <span class=\"fl-inline\">2j</span> intervals and <span class=\"fl-inline\">2j+1</span> values. For example, <span class=\"fl-inline\">j=3/2</span> has four projections, <span class=\"fl-inline\">m_j=-3/2,-1/2,1/2,3/2</span>.</p>"
    },
    {
     "body": "<p><b>Question.</b> What determines the lowest Zeeman energy for electron moments?</p>",
     "heading": "Concept Check 8",
     "kind": "check",
-    "answer": "<p><b>Answer.</b> The magnetic moment aligns with <i>B</i>; because electron moment is opposite <b><i>J</i></b>, this can correspond to negative <i>m<sub>j</sub></i> for positive <i>gB</i>.</p>"
+    "answer": "<p><b>Answer.</b> Minimize <span class=\"fl-inline\">-\\mu_zB_z</span>. The magnetic moment favors alignment with the field. Since <span class=\"fl-inline\">\\mu_z=-g\\mu_Bm_j</span>, a positive <span class=\"fl-inline\">gB_z</span> puts the lowest energy at <span class=\"fl-inline\">m_j=-j</span>.</p>"
    }
   ]
  },
