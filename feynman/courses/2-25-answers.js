@@ -2,81 +2,81 @@ Feynman.add('2-25', 'answers', {
  "MCQ-01": {
   "answer": "C",
   "page": 5,
-  "why": "<p>Transformation behavior, not the number of entries, defines the object. It matches the declared metric and units, transforms with the required character, and answers the exact question.</p>",
+  "why": "<p>Test the same quantity in a second inertial frame. For a boost along <span class=\"fl-inline\">x</span>, the temporal and longitudinal components must mix in the prescribed way, with the transverse components unchanged.</p><span class=\"fl-display\">A'^0=\\gamma(A^0-\\beta A^1)</span><span class=\"fl-display\">A'^1=\\gamma(A^1-\\beta A^0)</span><p>Knowing four numbers in one frame alone gives no information about this test.</p>",
   "other": {
-   "A": "<p>Four-vector components generally change between frames. It therefore fails a transformation, sign, dimensional, limiting-case, source-compatibility, or frame-interpretation check.</p>",
-   "B": "<p>Any four unrelated numbers can satisfy that description. It therefore fails a transformation, sign, dimensional, limiting-case, source-compatibility, or frame-interpretation check.</p>",
-   "D": "<p>That is insufficient because the time component must mix correctly under boosts. It therefore fails a transformation, sign, dimensional, limiting-case, source-compatibility, or frame-interpretation check.</p>"
+   "A": "<p>Four-vector components generally change between frames.</p>",
+   "B": "<p>Any four unrelated numbers can satisfy that description.</p>",
+   "D": "<p>That is insufficient because the time component must mix correctly under boosts.</p>"
   }
  },
  "MCQ-02": {
   "answer": "D",
   "page": 5,
-  "why": "<p>A standard boost mixes only time and the parallel spatial coordinate. It matches the declared metric and units, transforms with the required character, and answers the exact question.</p>",
+  "why": "<p>Resolve the spatial displacement into components along and across the frame velocity. A pure boost along <span class=\"fl-inline\">x</span> acts in the <span class=\"fl-inline\">ct,x</span> plane. The two axes transverse to it satisfy <span class=\"fl-inline\">y'=y</span> and <span class=\"fl-inline\">z'=z</span>.</p>",
   "other": {
-   "A": "<p>Those are precisely the coordinates that mix. It therefore fails a transformation, sign, dimensional, limiting-case, source-compatibility, or frame-interpretation check.</p>",
-   "B": "<p>Time changes under a nonzero boost. It therefore fails a transformation, sign, dimensional, limiting-case, source-compatibility, or frame-interpretation check.</p>",
-   "C": "<p>That would describe no transformation. It therefore fails a transformation, sign, dimensional, limiting-case, source-compatibility, or frame-interpretation check.</p>"
+   "A": "<p>Those are precisely the coordinates that mix.</p>",
+   "B": "<p>Time changes under a nonzero boost.</p>",
+   "C": "<p>That would describe no transformation.</p>"
   }
  },
  "MCQ-03": {
   "answer": "A",
   "page": 6,
-  "why": "<p>This factor follows from interval preservation. It matches the declared metric and units, transforms with the required character, and answers the exact question.</p>",
+  "why": "<p>Put <span class=\"fl-inline\">\\beta=v/c</span>. The boost leaves the interval invariant only when <span class=\"fl-inline\">\\gamma^2(1-\\beta^2)=1</span>. The positive root gives <span class=\"fl-inline\">\\gamma=1</span> at rest and grows as <span class=\"fl-inline\">v</span> approaches <span class=\"fl-inline\">c</span>.</p>",
   "other": {
-   "B": "<p>This diverges in the wrong limit and is not the boost factor. It therefore fails a transformation, sign, dimensional, limiting-case, source-compatibility, or frame-interpretation check.</p>",
-   "C": "<p>The sign is Euclidean rather than Lorentzian. It therefore fails a transformation, sign, dimensional, limiting-case, source-compatibility, or frame-interpretation check.</p>",
-   "D": "<p>The square root and reciprocal are missing. It therefore fails a transformation, sign, dimensional, limiting-case, source-compatibility, or frame-interpretation check.</p>"
+   "B": "<p>The factor <span class=\"fl-inline\">c/v</span> is undefined at rest, where the frames should coincide.</p>",
+   "C": "<p>At <span class=\"fl-inline\">0.8c</span> this gives <span class=\"fl-inline\">\\sqrt{1.64}</span>, whereas interval preservation requires <span class=\"fl-inline\">5/3</span>. It also stays finite as <span class=\"fl-inline\">v</span> approaches <span class=\"fl-inline\">c</span>.</p>",
+   "D": "<p>The square root and reciprocal are missing.</p>"
   }
  },
  "MCQ-04": {
   "answer": "B",
   "page": 6,
-  "why": "<p>Proper time gives the same worldline parameter for every inertial description. It matches the declared metric and units, transforms with the required character, and answers the exact question.</p>",
+  "why": "<p>Differentiating a four-vector preserves its transformation law if every observer divides by the same increment. The proper time <span class=\"fl-inline\">d\\tau</span> of a massive particle is such an increment. A lab time interval <span class=\"fl-inline\">dt=\\gamma\\,d\\tau</span> depends on the observer.</p>",
   "other": {
-   "A": "<p>It is generally nonzero. It therefore fails a transformation, sign, dimensional, limiting-case, source-compatibility, or frame-interpretation check.</p>",
-   "C": "<p>Time has units and can be combined with <i>c</i>. It therefore fails a transformation, sign, dimensional, limiting-case, source-compatibility, or frame-interpretation check.</p>",
-   "D": "<p>Three-velocity is measurable but frame dependent. It therefore fails a transformation, sign, dimensional, limiting-case, source-compatibility, or frame-interpretation check.</p>"
+   "A": "<p>It is generally nonzero.</p>",
+   "C": "<p>Time has units and can be combined with <i>c</i>.</p>",
+   "D": "<p>Three-velocity is measurable but frame dependent.</p>"
   }
  },
  "MCQ-05": {
   "answer": "A",
   "page": 7,
-  "why": "<p>It is <i>dx<sup>μ</sup>/dτ</i>. It matches the declared metric and units, transforms with the required character, and answers the exact question.</p>",
+  "why": "<p>For a massive particle <span class=\"fl-inline\">dt/d\\tau=\\gamma</span>. Differentiating all four coordinates along the worldline introduces this same factor in both time and space components.</p><span class=\"fl-display\">U^\\mu=\\frac{dx^\\mu}{dt}\\frac{dt}{d\\tau}=\\gamma(c,\\mathbf v)</span>",
   "other": {
-   "B": "<p>The time component cannot vanish for a massive particle. It therefore fails a transformation, sign, dimensional, limiting-case, source-compatibility, or frame-interpretation check.</p>",
-   "C": "<p>This uses coordinate time rather than proper time. It therefore fails a transformation, sign, dimensional, limiting-case, source-compatibility, or frame-interpretation check.</p>",
-   "D": "<p>The components do not share units in SI. It therefore fails a transformation, sign, dimensional, limiting-case, source-compatibility, or frame-interpretation check.</p>"
+   "B": "<p>The time component cannot vanish for a massive particle.</p>",
+   "C": "<p>This uses coordinate time rather than proper time.</p>",
+   "D": "<p>The components do not share units in SI.</p>"
   }
  },
  "MCQ-06": {
   "answer": "D",
   "page": 7,
-  "why": "<p>Substitution gives <i>γ<sup>2</sup>(c<sup>2</sup>-v<sup>2</sup>)=c<sup>2</sup></i>. It matches the declared metric and units, transforms with the required character, and answers the exact question.</p>",
+  "why": "<p>Lowering the spatial indices changes their signs in the chosen metric. Contract with the original four-velocity and cancel the speed dependence.</p><span class=\"fl-display\">U^\\mu U_\\mu=\\gamma^2(c^2-v^2)=c^2</span><p>The value is the same as in the instantaneous rest frame.</p>",
   "other": {
-   "A": "<p>The invariant cannot depend on frame through gamma. It therefore fails a transformation, sign, dimensional, limiting-case, source-compatibility, or frame-interpretation check.</p>",
-   "B": "<p>Zero applies to null propagation, not massive four-velocity. It therefore fails a transformation, sign, dimensional, limiting-case, source-compatibility, or frame-interpretation check.</p>",
-   "C": "<p>That is frame dependent. It therefore fails a transformation, sign, dimensional, limiting-case, source-compatibility, or frame-interpretation check.</p>"
+   "A": "<p>The invariant cannot depend on frame through gamma.</p>",
+   "B": "<p>Zero applies to null propagation, not massive four-velocity.</p>",
+   "C": "<p>That is frame dependent.</p>"
   }
  },
  "MCQ-07": {
   "answer": "B",
   "page": 8,
-  "why": "<p>All components then have momentum units. It matches the declared metric and units, transforms with the required character, and answers the exact question.</p>",
+  "why": "<p>Multiply <span class=\"fl-inline\">U^\\mu=\\gamma(c,\\mathbf v)</span> by the invariant mass. The first entry is <span class=\"fl-inline\">\\gamma mc=E/c</span> and the spatial entries are <span class=\"fl-inline\">\\gamma m\\mathbf v=\\mathbf p</span>. Every entry has units of momentum.</p>",
   "other": {
-   "A": "<p>The spatial entries are dimensionless rather than momentum. It therefore fails a transformation, sign, dimensional, limiting-case, source-compatibility, or frame-interpretation check.</p>",
-   "C": "<p>Three-velocity is not momentum and the transformation is wrong. It therefore fails a transformation, sign, dimensional, limiting-case, source-compatibility, or frame-interpretation check.</p>",
-   "D": "<p>The components have mismatched SI units. It therefore fails a transformation, sign, dimensional, limiting-case, source-compatibility, or frame-interpretation check.</p>"
+   "A": "<p>The spatial entries are dimensionless rather than momentum.</p>",
+   "C": "<p>Three-velocity is not momentum and the transformation is wrong.</p>",
+   "D": "<p>The components have mismatched SI units.</p>"
   }
  },
  "MCQ-08": {
   "answer": "D",
   "page": 8,
-  "why": "<p>It is the squared Minkowski length of four-momentum. It matches the declared metric and units, transforms with the required character, and answers the exact question.</p>",
+  "why": "<p>The invariant square is <span class=\"fl-inline\">P^\\mu P_\\mu=m^2c^2</span>. Subtract the spatial momentum squared from <span class=\"fl-inline\">(E/c)^2</span> and multiply through by <span class=\"fl-inline\">c^2</span>.</p><span class=\"fl-display\">E^2-p^2c^2=m^2c^4</span><p>At zero momentum the positive-energy root is the rest energy.</p>",
   "other": {
-   "A": "<p>This is not the invariant quadratic relation. It therefore fails a transformation, sign, dimensional, limiting-case, source-compatibility, or frame-interpretation check.</p>",
-   "B": "<p>Momentum contributes away from the rest frame. It therefore fails a transformation, sign, dimensional, limiting-case, source-compatibility, or frame-interpretation check.</p>",
-   "C": "<p>The spatial sign is wrong. It therefore fails a transformation, sign, dimensional, limiting-case, source-compatibility, or frame-interpretation check.</p>"
+   "A": "<p>The product <span class=\"fl-inline\">(E-pc)(E+pc)</span> is constant. The two factors can each change under a boost.</p>",
+   "B": "<p>Momentum contributes away from the rest frame.</p>",
+   "C": "<p>The spatial sign is wrong.</p>"
   }
  },
  "MCQ-09": {

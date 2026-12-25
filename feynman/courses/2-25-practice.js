@@ -9,29 +9,32 @@ Feynman.add('2-25', 'practice', {
     "It contains exactly four measured numbers in one frame.",
     "Its components transform by the Lorentz four-vector rule.",
     "Its spatial components form an ordinary vector."
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-02",
    "page": 6,
-   "prompt": "<p>For an <i>x</i>-directed boost, which coordinates remain unchanged?</p>",
+   "prompt": "<p>Under a nonzero pure Lorentz boost along the <span class=\"fl-inline\">x</span> axis, which coordinates of every event remain unchanged?</p>",
    "choices": [
-    "<i>ct</i> and <i>x</i>",
-    "<i>ct</i> and <i>y</i>",
+    "<span class=\"fl-inline\">ct</span> and <span class=\"fl-inline\">x</span>",
+    "<span class=\"fl-inline\">ct</span> and <span class=\"fl-inline\">y</span>",
     "All four coordinates.",
-    "<i>y</i> and <i>z</i>"
-   ]
+    "<span class=\"fl-inline\">y</span> and <span class=\"fl-inline\">z</span>"
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-03",
    "page": 6,
-   "prompt": "<p>What is <i>γ</i> for speed <i>v</i>?</p>",
+   "prompt": "<p>Which Lorentz factor corresponds to a speed <span class=\"fl-inline\">0\\le v&lt;c</span>?</p>",
    "choices": [
-    "<i>γ=(1-v<sup>2</sup>/c<sup>2</sup>)<sup>−1/2</sup></i>",
-    "<i>γ=c/v</i>",
-    "<i>γ=(1+v<sup>2</sup>/c<sup>2</sup>)<sup>1/2</sup></i>",
-    "<i>γ=1-v<sup>2</sup>/c<sup>2</sup></i>"
-   ]
+    "<span class=\"fl-inline\">\\gamma=(1-v^2/c^2)^{-1/2}</span>",
+    "<span class=\"fl-inline\">\\gamma=c/v</span>",
+    "<span class=\"fl-inline\">\\gamma=(1+v^2/c^2)^{1/2}</span>",
+    "<span class=\"fl-inline\">\\gamma=1-v^2/c^2</span>"
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-04",
@@ -42,51 +45,56 @@ Feynman.add('2-25', 'practice', {
     "It is not invariant between inertial frames.",
     "Time has no units.",
     "Spatial velocity cannot be measured."
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-05",
    "page": 7,
-   "prompt": "<p>Which expression is the four-velocity for <i>x<sup>μ</sup>=(ct,</i> <b><i>x</i></b> <i>)</i>?</p>",
+   "prompt": "<p>In SI, which expression is the four-velocity of a massive particle with <span class=\"fl-inline\">x^\\mu=(ct,\\mathbf x)</span> and three-velocity <span class=\"fl-inline\">\\mathbf v</span>?</p>",
    "choices": [
-    "<i>U<sup>μ</sup>=γ(c,</i> <b><i>v</i></b> <i>)</i>",
-    "<i>U<sup>μ</sup>=(0,</i> <b><i>v</i></b> <i>)</i>",
-    "<i>U<sup>μ</sup>=(c,</i> <b><i>v</i></b> <i>)</i>",
-    "<i>U<sup>μ</sup>=γ(1,</i> <b><i>v</i></b> <i>)</i>"
-   ]
+    "<span class=\"fl-inline\">U^\\mu=\\gamma(c,\\mathbf v)</span>",
+    "<span class=\"fl-inline\">U^\\mu=(0,\\mathbf v)</span>",
+    "<span class=\"fl-inline\">U^\\mu=(c,\\mathbf v)</span>",
+    "<span class=\"fl-inline\">U^\\mu=\\gamma(1,\\mathbf v)</span>"
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-06",
    "page": 7,
-   "prompt": "<p>What is <i>U<sup>μ</sup> U<sub>μ</sub></i> with signature <i>+---</i>?</p>",
+   "prompt": "<p>For a massive particle, what is <span class=\"fl-inline\">U^\\mu U_\\mu</span> with metric signature <span class=\"fl-inline\">(+,-,-,-)</span>?</p>",
    "choices": [
-    "<i>γ c<sup>2</sup></i>",
+    "<span class=\"fl-inline\">\\gamma c^2</span>",
     "Zero for every massive particle.",
-    "<i>v<sup>2</sup></i>",
-    "<i>c<sup>2</sup></i>"
-   ]
+    "<span class=\"fl-inline\">v^2</span>",
+    "<span class=\"fl-inline\">c^2</span>"
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-07",
    "page": 7,
-   "prompt": "<p>Which four quantities form four-momentum?</p>",
+   "prompt": "<p>Using <span class=\"fl-inline\">x^0=ct</span> in SI, which four quantities form the four-momentum?</p>",
    "choices": [
-    "<i>(E/c,</i> <b><i>v</i></b> <i>/c)</i>",
-    "<i>(E/c,</i> <b><i>p</i></b> <i>)</i>",
-    "<i>(mc,</i> <b><i>v</i></b> <i>)</i>",
-    "<i>(E,</i> <b><i>p</i></b> <i>)</i>"
-   ]
+    "<span class=\"fl-inline\">(E/c,\\mathbf v/c)</span>",
+    "<span class=\"fl-inline\">(E/c,\\mathbf p)</span>",
+    "<span class=\"fl-inline\">(mc,\\mathbf v)</span>",
+    "<span class=\"fl-inline\">(E,\\mathbf p)</span>"
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-08",
    "page": 7,
-   "prompt": "<p>What invariant follows from <i>P<sup>μ</sup>=(E/c,</i> <b><i>p</i></b> <i>)</i>?</p>",
+   "prompt": "<p>What invariant follows from <span class=\"fl-inline\">P^\\mu=(E/c,\\mathbf p)</span> with <span class=\"fl-inline\">p=|\\mathbf p|</span>?</p>",
    "choices": [
-    "<i>E-pc=mc<sup>2</sup></i>",
-    "<i>E<sup>2</sup>=m<sup>2</sup>c<sup>4</sup></i> in every frame.",
-    "<i>E<sup>2</sup>+p<sup>2</sup>c<sup>2</sup>=m<sup>2</sup>c<sup>4</sup></i>",
-    "<i>E<sup>2</sup>-p<sup>2</sup>c<sup>2</sup>=m<sup>2</sup>c<sup>4</sup></i>"
-   ]
+    "<span class=\"fl-inline\">E-pc=mc^2</span>",
+    "<span class=\"fl-inline\">E^2=m^2c^4</span> in every frame.",
+    "<span class=\"fl-inline\">E^2+p^2c^2=m^2c^4</span>",
+    "<span class=\"fl-inline\">E^2-p^2c^2=m^2c^4</span>"
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-09",
