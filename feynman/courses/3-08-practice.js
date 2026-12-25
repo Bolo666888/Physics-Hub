@@ -216,7 +216,7 @@ Feynman.add('3-08', 'practice', {
    "choices": [
     "<i>sin<sup>2</sup>(At/</i>ℏ<i>)</i>",
     "<i>sin<sup>2</sup>(2At/</i>ℏ<i>)</i>",
-    "<i>e<sup>−2At/</sup></i><sup>ℏ</sup>",
+    "<span class=\"fl-inline\">e^{-2At/\\hbar}</span>",
     "Zero at every time."
    ]
   },
@@ -402,9 +402,9 @@ Feynman.add('3-08', 'practice', {
    "prompt": "<p>For constant <i>H</i>, what finite-time map follows?</p>",
    "choices": [
     "<i>I+iHt/</i>ℏ.",
-    "<i>U(t)=e<sup>−iHt/</sup></i><sup>ℏ</sup>",
+    "<i>U(t)=</i><span class=\"fl-inline\">e^{-iHt/\\hbar}</span>",
     "<i>H<sup>2</sup>t</i>.",
-    "<i>e<sup>−iIt/</sup></i><sup>ℏ</sup> independent of <i>H</i>."
+    "<span class=\"fl-inline\">e^{-iIt/\\hbar}</span> independent of <i>H</i>."
    ]
   },
   {
