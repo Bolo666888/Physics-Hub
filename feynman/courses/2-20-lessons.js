@@ -80,10 +80,10 @@ Feynman.add('2-20', 'lessons', [
     "answer": "<p><b>Answer.</b> No. It must also satisfy both divergence constraints and the first-order curl relations connecting electric and magnetic fields. The wave equation alone loses polarization, sign, and field-ratio information.</p>"
    },
    {
-    "body": "<p><b>Question.</b> A wave has phase <i>kx+ω t</i>. Which way does it travel?</p>",
+    "body": "<p><b>Question.</b> A plane wave has phase <span class=\"fl-inline\">kx+\\omega t</span> with <span class=\"fl-inline\">k,\\omega&gt;0</span>. Which way do its crests travel?</p>",
     "heading": "Concept Check 2",
     "kind": "check",
-    "answer": "<p><b>Answer.</b> Toward negative <i>x</i>. Holding phase fixed gives <i>dx/dt=-ω/k=-c</i> in vacuum.</p>"
+    "answer": "<p><b>Answer.</b> Follow a point of constant phase. When time advances by <span class=\"fl-inline\">\\Delta t</span>, its position must change so that <span class=\"fl-inline\">k\\Delta x+\\omega\\Delta t=0</span>. Therefore</p><span class=\"fl-display\">\\frac{\\Delta x}{\\Delta t}=-\\frac{\\omega}{k}.</span><p>A crest travels toward decreasing <span class=\"fl-inline\">x</span>. For an electromagnetic wave in vacuum <span class=\"fl-inline\">\\omega=ck</span>, giving velocity <span class=\"fl-inline\">-c</span>. Replacing the plus sign in the phase with a minus reverses that direction.</p>"
    }
   ]
  },
@@ -129,7 +129,7 @@ Feynman.add('2-20', 'lessons', [
     "body": "<p><b>Question.</b> Can two waves occupy the same region without colliding like material objects?</p>",
     "heading": "Concept Check 3",
     "kind": "check",
-    "answer": "<p><b>Answer.</b> Yes. Linear fields superpose. Detectors respond to their sum, and quadratic energy measurements can show interference cross terms.</p>"
+    "answer": "<p><b>Answer.</b> Yes. In a linear medium the sum of two field solutions is also a solution. For the electric contribution to the energy, squaring the total field gives</p><span class=\"fl-display\">|\\mathbf E_1+\\mathbf E_2|^2=E_1^2+E_2^2+2\\mathbf E_1\\cdot\\mathbf E_2.</span><p>The cross term explains how coherent waves can reinforce or cancel at a detector. This interference during overlap is consistent with each pulse continuing through the other in a linear medium.</p>"
    }
   ]
  },
@@ -163,7 +163,7 @@ Feynman.add('2-20', 'lessons', [
     "body": "<p><b>Question.</b> Does a vivid picture become scientifically useful merely by being intuitive?</p>",
     "heading": "Concept Check 4",
     "kind": "check",
-    "answer": "<p><b>Answer.</b> No. Its mappings, limits, quantitative predictions, and consistency with established laws and measurements must be stated and tested.</p>"
+    "answer": "<p><b>Answer.</b> No. A useful picture links its features to measurable quantities. For example, a drawing of a traveling electric field should predict which of two separated probes records a crest first and the delay between them. In vacuum the predicted delay along the propagation direction is the separation divided by <span class=\"fl-inline\">c</span>. A picture that gets that order wrong fails a direct test.</p>"
    }
   ]
  },

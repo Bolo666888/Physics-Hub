@@ -54,10 +54,10 @@ Feynman.add('2-19', 'lessons', [
     "heading": "Integration by parts and the boundary ledger"
    },
    {
-    "body": "<p><b>Question.</b> May one set the coefficients of <i>η</i> and <i>(d(η)/dt)</i> separately to zero?</p>",
+    "body": "<p><b>Question.</b> If the first variation of the action vanishes, may one set the coefficients of <span class=\"fl-inline\">\\eta</span> and <span class=\"fl-inline\">\\dot\\eta</span> separately to zero?</p>",
     "heading": "Concept Check 3",
     "kind": "check",
-    "answer": "<p><b>Answer.</b> No. The two functions are linked. Integrate by parts so only the arbitrary undifferentiated variation remains.</p>"
+    "answer": "<p><b>Answer.</b> No. Choosing the path variation <span class=\"fl-inline\">\\eta(t)</span> also fixes its derivative. In a fixed-endpoint problem, integrate the derivative term by parts. The boundary term <span class=\"fl-inline\">[B\\eta]_{t_1}^{t_2}</span> vanishes and</p><span class=\"fl-display\">\\int_{t_1}^{t_2}(A\\eta+B\\dot\\eta)\\,dt</span><span class=\"fl-display\">=\\int_{t_1}^{t_2}(A-\\dot B)\\eta\\,dt.</span><p>Since the interior variation is arbitrary, <span class=\"fl-inline\">A-\\dot B=0</span>. A constant nonzero <span class=\"fl-inline\">B</span> with <span class=\"fl-inline\">A=0</span> already shows why demanding <span class=\"fl-inline\">B=0</span> would be too strong.</p>"
    },
    {
     "body": "<p>How does the global action condition become a local differential law? After integration by parts, the first variation is an integral of an arbitrary test function times one residual. Fixed-endpoint stationarity requires that residual to vanish at every interior time.</p><p><b>Derivation route.</b> Combine the terms multiplying <i>η</i>, invoke the fundamental lemma of the calculus of variations, and repeat for each generalized coordinate. The central relation is</p><span class=\"fl-display\">\\frac d{dt}\\left(\\frac{\\partial L}{\\partial \\dot q}\\right)-\\frac{\\partial L}{\\partial q}=0</span><p><b>Physical meaning.</b> The canonical momentum <i>p=∂ L/∂(d(q)/dt)</i> changes according to the generalized force <i>∂ L/∂ q</i>.</p><p><b>Evidence and verification.</b> For <i>L=T-V</i> in Cartesian coordinates, this equation becomes Newton's second law for a conservative force.</p><p><b>Model boundary.</b> The equation holds on smooth interior segments. Discontinuities, corners, impulses, or singular potentials require matching conditions or distributional treatment. <b>Reasoning hazard:</b> Reversing the two terms changes the sign convention only if done consistently; mixing signs between derivation and force definition creates a false dynamics.</p>",
@@ -240,7 +240,7 @@ Feynman.add('2-19', 'lessons', [
     "body": "<p><b>Question.</b> Does minimum Joule heating apply to every nonequilibrium conductor?</p>",
     "heading": "Concept Check 7",
     "kind": "check",
-    "answer": "<p><b>Answer.</b> No. It requires carefully stated linear-response, steady-state, material, and boundary constraints. Nonlinear or far-from-equilibrium systems need separate analysis.</p>"
+    "answer": "<p><b>Answer.</b> No. Consider two equal Ohmic resistors in parallel with a fixed total current <span class=\"fl-inline\">I</span>. Sending <span class=\"fl-inline\">I/2+x</span> through one and <span class=\"fl-inline\">I/2-x</span> through the other preserves charge balance. Their total power is</p><span class=\"fl-display\">P=R(I/2+x)^2+R(I/2-x)^2</span><span class=\"fl-display\">=RI^2/2+2Rx^2.</span><p>The steady equal split minimizes heating among those allowed currents. If the current constraint is dropped, zero current trivially wins. Nonlinear materials or time-dependent driving require a separate argument.</p>"
    }
   ]
  },
