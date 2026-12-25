@@ -375,68 +375,74 @@ Feynman.add('3-01', 'practice', {
   {
    "id": "MCQ-32",
    "page": 13,
-   "prompt": "<p>The wave source becomes broadband and the two routes acquire rapidly varying relative phases. Which limitation predicts the change in the time-averaged pattern?</p>",
+   "prompt": "<p>A broadband source and a path delay give rapidly varying relative phases that sample the phase circle nearly uniformly during an exposure. What happens to the time-averaged wave intensity?</p>",
    "choices": [
-    "Every frequency component produces maxima at the same positions, so visibility remains exactly one.",
-    "The varying relative phase averages the cross term toward zero, so the measured pattern approaches <i>I<sub>1</sub>+I<sub>2</sub></i>.",
-    "The average intensity vanishes everywhere because positive and negative field values cancel before detection.",
-    "Broadening the spectrum converts each continuous wave detection into a classical bullet impact."
-   ]
+    "Both route intensities average to zero.",
+    "It approaches <span class=\"fl-inline\">I_1+I_2</span> as the cross term averages away.",
+    "It approaches the fully constructive value at every position.",
+    "The phase spread increases visibility above one."
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-33",
    "page": 13,
-   "prompt": "<p>The relative phase is uniformly randomized over many runs. Which independent check gives the averaged intensity?</p>",
+   "prompt": "<p>Two wave paths have equal magnitude <span class=\"fl-inline\">A</span> and a uniformly random relative phase. What is the average intensity in units where one path gives <span class=\"fl-inline\">A^2</span>?</p>",
    "choices": [
-    "The average is <i>4A<sup>2</sup></i> because every run may be replaced by its constructive phase.",
-    "The average is zero because destructive phases cancel constructive intensities, within the approximation named in the question.",
-    "The average is <i>A<sup>2</sup></i> because two paths must share one conserved one-path intensity.",
-    "The cosine cross term averages to zero, leaving ⟨ <i>I</i>⟩<i>=I<sub>1</sub>+I<sub>2</sub>=2A<sup>2</sup></i> for equal paths."
-   ]
+    "<span class=\"fl-inline\">0</span>",
+    "<span class=\"fl-inline\">A^2</span>",
+    "<span class=\"fl-inline\">4A^2</span>",
+    "<span class=\"fl-inline\">2A^2</span>"
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-34",
    "page": 14,
    "prompt": "<p>A single-electron experiment has discrete clicks but the same two-route phase geometry. Which part of the classical-wave calculation transfers, and which physical interpretation must change?</p>",
    "choices": [
-    "Transfer continuous division of electron charge between both routes and reassemble it at a click, within the approximation named in the question.",
-    "Keep only the one-route intensities because discrete events forbid interference between alternatives, for the complete recorded event in this run.",
-    "Use classical wave amplitude but omit the Born rule, since a detector click has no probability distribution, under the stated preparation and detector settings.",
-    "Transfer field-amplitude addition and the absolute-square cross term, but interpret the result as probabilities for discrete electron clicks rather than continuous energy density."
-   ]
+    "Interpret the electron as depositing a continuous fraction of its charge in every fringe.",
+    "Discard the interference term because a click is localized.",
+    "Add click probabilities first, then square their sum to find the wave intensity.",
+    "Keep the amplitude calculation and interpret its normalized square as the probability of a discrete detection."
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-35",
    "page": 14,
-   "prompt": "<p>Mechanical vibration shifts the relative slit phase by an uncontrolled amount during the long exposure. Which limitation predicts what happens to the electron fringes?</p>",
+   "prompt": "<p>Vibration changes the relative slit phase randomly during a long exposure. Several different phase shifts occur. What can happen to the accumulated electron pattern?</p>",
    "choices": [
-    "Fringe positions remain sharp because mechanical vibration affects only classical objects, not electron amplitudes, for the complete recorded event in this run.",
-    "Every electron is deflected to the same new maximum, so the whole pattern translates rigidly despite random vibration.",
-    "The random phase shifts average down the cross term and reduce visibility even though one electron is present at a time.",
-    "Visibility increases because sampling more random phases fills in only the bright fringes, for this experiment's declared coherent alternatives."
-   ]
+    "The phase noise sharpens all the fringes.",
+    "The click rate must become zero.",
+    "Averaging differently shifted patterns can reduce visibility.",
+    "Visibility can fall only when multiple electrons collide."
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-36",
    "page": 14,
-   "prompt": "<p>The electron emission rate is reduced by a factor of one hundred without changing energy spread or geometry. Which consistency check predicts the normalized fringe pattern?</p>",
+   "prompt": "<p>In the independent-electron regime the emission rate is reduced by 100 at unchanged geometry, wavelength and coherence. Assume negligible background. Which prediction follows for a fixed exposure time?</p>",
    "choices": [
-    "Fringe spacing becomes one hundred times larger because fewer electrons occupy the apparatus, under the stated preparation and detector settings.",
-    "Visibility becomes zero because isolated electrons need partners with which to interfere, for this experiment's declared coherent alternatives.",
-    "The normalized probability at every screen bin is divided by one hundred after renormalization, within the approximation named in the question.",
-    "Fringe locations and normalized visibility stay the same; only the time required to accumulate a given statistical precision increases."
-   ]
+    "The fringe spacing increases by 100.",
+    "Relative visibility falls to one hundredth of its old value.",
+    "The normalized distribution becomes uniform.",
+    "Expected counts fall by 100 while the underlying normalized pattern is unchanged."
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-37",
    "page": 15,
-   "prompt": "<p>An electron microscope changes an electrostatic phase along one coherent route. Which application of the single-electron reasoning predicts the measured shift?</p>",
+   "prompt": "<p>An electron microscope adds a uniform electrostatic phase to one coherent route without changing its amplitude magnitude. What predicts the displacement of the fringes?</p>",
    "choices": [
-    "The phase is global because it appears in one arm, so no recombination probability can change.",
-    "The added one-arm phase shifts the relative phasor angle and therefore translates the recombination fringes or output probabilities.",
-    "The electrostatic field can change only the emission rate and never the electron wavelength or phase.",
-    "Each electron follows a revealed classical path, making the unused arm irrelevant to the output."
-   ]
+    "Changes in the separate one-arm probabilities alone.",
+    "The added relative phase in the interference term.",
+    "A common phase that multiplies the complete state.",
+    "A compulsory change in the total number of electrons."
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-38",

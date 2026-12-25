@@ -312,32 +312,62 @@ Feynman.add('3-01', 'answers', {
  "MCQ-32": {
   "answer": "B",
   "page": 27,
-  "why": "<p>Broad bandwidth shortens coherence and samples many phase differences during the average. In this item, that rule applies to An experiment with waves because the complete event and the stated apparatus condition match the model rather than a different measurement arrangement.</p><p>Equal in-phase contributions give four times either one-slit intensity, while opposite-phase contributions give zero. Averaging uniformly over an uncontrolled relative phase makes the cosine term vanish, recovering <i>I<sub>1</sub>+I<sub>2</sub></i>. Integrating over the full pattern respects the incident power after diffraction geometry is included.</p>"
+  "why": "<p>For fixed route magnitudes, the interference term is proportional to <span class=\"fl-inline\">\\operatorname{Re}\\langle e^{i\\delta}\\rangle</span>. If a long exposure samples phases whose unit phasors nearly cancel, this average is small. The individual route intensities remain, so the time-averaged pattern approaches their sum.</p>",
+  "other": {
+   "A": "<p>The individual intensities are nonnegative and do not depend on the relative phase.</p>",
+   "C": "<p>Full reinforcement everywhere would require aligned phasors throughout the measurement.</p>",
+   "D": "<p>Visibility is the difference of two nonnegative extrema divided by their sum, so it cannot exceed one.</p>"
+  }
  },
  "MCQ-33": {
   "answer": "D",
   "page": 28,
-  "why": "<p>Uniform phase gives ⟨<i>cosδ</i>⟩<i>=0</i>. In this item, that rule applies to An experiment with waves because the complete event and the stated apparatus condition match the model rather than a different measurement arrangement.</p><p>Equal in-phase contributions give four times either one-slit intensity, while opposite-phase contributions give zero. Averaging uniformly over an uncontrolled relative phase makes the cosine term vanish, recovering <i>I<sub>1</sub>+I<sub>2</sub></i>. Integrating over the full pattern respects the incident power after diffraction geometry is included.</p>"
+  "why": "<p>For equal route magnitudes <span class=\"fl-inline\">A</span>, the instantaneous intensity is <span class=\"fl-inline\">2A^2(1+\\cos\\delta)</span>. Average over uniformly distributed phase.</p><span class=\"fl-display\">\\langle I\\rangle=\\frac1{2\\pi}\\int_0^{2\\pi}2A^2(1+\\cos\\delta)\\,d\\delta=2A^2.</span><p>The same result comes from averaging the four phases <span class=\"fl-inline\">0,\\pi/2,\\pi,3\\pi/2</span>, which give <span class=\"fl-inline\">4A^2,2A^2,0,2A^2</span>.</p>",
+  "other": {
+   "A": "<p>Averaging the complex field first and then squaring can falsely predict zero. The sensor averages intensity.</p>",
+   "B": "<p>The two paths each retain their own contribution after averaging.</p>",
+   "C": "<p>This is the peak value for aligned phases. A uniform phase distribution also samples destructive interference.</p>"
+  }
  },
  "MCQ-34": {
   "answer": "D",
   "page": 29,
-  "why": "<p>The algebraic superposition structure transfers while the ontology of a classical material wave does not. In this item, that rule applies to An experiment with waves because the complete event and the stated apparatus condition match the model rather than a different measurement arrangement.</p><p>Equal in-phase contributions give four times either one-slit intensity, while opposite-phase contributions give zero. Averaging uniformly over an uncontrolled relative phase makes the cosine term vanish, recovering <i>I<sub>1</sub>+I<sub>2</sub></i>. Integrating over the full pattern respects the incident power after diffraction geometry is included.</p>"
+  "why": "<p>The same identity <span class=\"fl-inline\">|a+b|^2=|a|^2+|b|^2+2\\operatorname{Re}(a^*b)</span> applies to both systems. For a classical wave the square can represent intensity. For electrons the normalized result gives a probability per detector bin, estimated by counting localized events.</p>",
+  "other": {
+   "A": "<p>The distribution is built from many detected electrons. Individual events need not deposit charge in all bins.</p>",
+   "B": "<p>A localized final event can receive contributions from indistinguishable routes.</p>",
+   "C": "<p>Probabilities have already lost the relative phase that creates the interference term.</p>"
+  }
  },
  "MCQ-35": {
   "answer": "C",
   "page": 29,
-  "why": "<p>Stable geometry is a coherence condition; vibration can wash out an ensemble pattern without inter-electron interactions. In this item, that rule applies to An experiment with electrons because the complete event and the stated apparatus condition match the model rather than a different measurement arrangement.</p><p>Closing either slit must recover the corresponding one-slit distribution. The both-open probability stays nonnegative and normalized despite its cross term. Reducing source intensity changes the time required to build the histogram, not the normalized fringe locations or visibility when coherence is maintained.</p>"
+  "why": "<p>A random shift <span class=\"fl-inline\">\\xi</span> changes the relative phase to <span class=\"fl-inline\">\\delta+\\xi</span>. Averaging independent trials multiplies the fringe amplitude by <span class=\"fl-inline\">|\\langle e^{i\\xi}\\rangle|</span>. Equal sampling of shifts <span class=\"fl-inline\">0</span> and <span class=\"fl-inline\">\\pi</span> gives zero contrast. Smaller phase fluctuations typically give partial loss even with a single electron in flight.</p>",
+  "other": {
+   "A": "<p>The average of unit phasors has magnitude at most one. Combining misaligned patterns cannot increase ideal contrast.</p>",
+   "B": "<p>A phase change can redistribute clicks between bins while leaving the total event rate unchanged.</p>",
+   "D": "<p>The shifts can vary from trial to trial even when only one electron is present.</p>"
+  }
  },
  "MCQ-36": {
   "answer": "D",
   "page": 30,
-  "why": "<p>Flux changes the trial rate, not the per-electron preparation or amplitude law. In this item, that rule applies to An experiment with electrons because the complete event and the stated apparatus condition match the model rather than a different measurement arrangement.</p><p>Closing either slit must recover the corresponding one-slit distribution. The both-open probability stays nonnegative and normalized despite its cross term. Reducing source intensity changes the time required to build the histogram, not the normalized fringe locations or visibility when coherence is maintained.</p>"
+  "why": "<p>For source rate <span class=\"fl-inline\">r</span> and fixed detection probability <span class=\"fl-inline\">P_j</span> per emitted electron, the expected bin rate is <span class=\"fl-inline\">rP_j</span>. Reducing <span class=\"fl-inline\">r</span> by a factor of 100 multiplies every bin rate by <span class=\"fl-inline\">0.01</span>. Normalizing by the total rate cancels that factor, so the ideal fringe spacing and visibility stay fixed.</p>",
+  "other": {
+   "A": "<p>Fringe positions depend on wavelength and geometry. The time between emissions does not set the wavelength.</p>",
+   "B": "<p>The visibility ratio scales both its numerator and denominator by the same count factor.</p>",
+   "C": "<p>Fewer counts make an observed pattern noisier. They do not force its expected shape to become uniform.</p>"
+  }
  },
  "MCQ-37": {
   "answer": "B",
   "page": 31,
-  "why": "<p>Only relative phase changes the cross term; an electrostatic phase can be calibrated from the pattern shift. In this item, that rule applies to An experiment with electrons because the complete event and the stated apparatus condition match the model rather than a different measurement arrangement.</p><p>Closing either slit must recover the corresponding one-slit distribution. The both-open probability stays nonnegative and normalized despite its cross term. Reducing source intensity changes the time required to build the histogram, not the normalized fringe locations or visibility when coherence is maintained.</p>"
+  "why": "<p>Let the original phase difference on the screen be <span class=\"fl-inline\">\\delta(x)=Kx</span>. A phase plate adding <span class=\"fl-inline\">\\alpha</span> to the second arm changes the maximum condition to</p><span class=\"fl-display\">Kx+\\alpha=2\\pi n,\\qquad \\Delta x=-\\alpha/K.</span><p>A shift of <span class=\"fl-inline\">\\pi</span> therefore interchanges maxima and minima. The magnitude in each arm can stay fixed.</p>",
+  "other": {
+   "A": "<p>The absolute squares of the individual amplitudes can remain unchanged throughout the shift.</p>",
+   "C": "<p>A common phase cancels in the final absolute square. Only one arm was modified here.</p>",
+   "D": "<p>A shift redistributes intensity across the screen and need not change the total rate.</p>"
+  }
  },
  "MCQ-38": {
   "answer": "D",
