@@ -53,7 +53,8 @@ Feynman.add('1-18', 'practice', {
     "<i>3 m</i>.",
     "<i>6 m</i>.",
     "<i>2 m</i>."
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-06",
@@ -86,7 +87,8 @@ Feynman.add('1-18', 'practice', {
     "center-of-mass translational energy plus kinetic energy relative to the center of mass.",
     "angular momentum plus force impulse.",
     "only rotational energy, regardless of translation."
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-09",
@@ -119,7 +121,8 @@ Feynman.add('1-18', 'practice', {
     "<i>2.0 m s<sup>−1</sup></i>.",
     "<i>0.080 m s<sup>−1</sup></i>.",
     "<i>5.4 m s<sup>−1</sup></i>."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-12",
@@ -141,7 +144,8 @@ Feynman.add('1-18', 'practice', {
     "<i>v<sub>x</sub>=-ω y, v<sub>y</sub>=ω x</i>.",
     "<i>v<sub>x</sub>=ω y, v<sub>y</sub>=-ω x</i>.",
     "<i>v<sub>x</sub>=-ω x, v<sub>y</sub>=-ω y</i>."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-14",
@@ -185,7 +189,8 @@ Feynman.add('1-18', 'practice', {
     "<i>10 N·m</i>.",
     "<i>20.5 N·m</i>.",
     "<i>0</i>."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-18",
@@ -207,7 +212,8 @@ Feynman.add('1-18', 'practice', {
     "zero net force and zero torque.",
     "nonzero net force and nonzero torque.",
     "zero net force and generally nonzero torque."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-20",
@@ -218,7 +224,8 @@ Feynman.add('1-18', 'practice', {
     "It must be zero.",
     "It doubles whenever the origin moves.",
     "It becomes undefined."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-21",
@@ -240,7 +247,8 @@ Feynman.add('1-18', 'practice', {
     "<i>P=τω</i>.",
     "<i>P=Iα<sup>2</sup></i>.",
     "<i>P=τθ</i>."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-23",
@@ -262,7 +270,8 @@ Feynman.add('1-18', 'practice', {
     "<i>0.33 rad·s<sup>−2</sup></i>.",
     "<i>8.0 rad·s<sup>−2</sup></i>.",
     "<i>3.0 rad·s<sup>−2</sup></i>."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-25",

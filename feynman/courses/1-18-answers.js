@@ -42,7 +42,7 @@ Feynman.add('1-18', 'answers', {
  "MCQ-05": {
   "answer": "D",
   "page": 4,
-  "why": "<p><i>X=[(2m)(0)+m(6)]/(3m)=2 m</i>, closer to the heavier mass at the origin.</p><p><b>Reasoning checkpoint:</b> A weighted average must lie between endpoints and shift toward the larger weight.</p>",
+  "why": "<p>Multiply each coordinate by its mass, then divide the total by the combined mass <span class=\"fl-inline\">3m</span>. The object at the origin contributes to the denominator even though its position term is zero.</p><span class=\"fl-display\">X=\\frac{2m(0)+m(6\\,\\mathrm m)}{3m}=2\\,\\mathrm m.</span><p>The result is closer to the heavier object. About this point the two mass moments balance.</p>",
   "other": {
    "A": "<p>Four meters would place the average closer to the lighter mass, contrary to mass weighting.</p>",
    "B": "<p>Three meters is the unweighted midpoint and ignores that the mass at zero is twice as heavy.</p>",
@@ -72,7 +72,7 @@ Feynman.add('1-18', 'answers', {
  "MCQ-08": {
   "answer": "B",
   "page": 5,
-  "why": "<p>Writing each velocity as center-of-mass velocity plus relative velocity makes the cross term vanish by the CM definition.</p><p><b>Reasoning checkpoint:</b> The separation is translational kinetic energy plus all kinetic energy measured in the CM frame.</p>",
+  "why": "<p>Split each velocity as <span class=\"fl-inline\">\\mathbf v_i=\\mathbf V+\\mathbf u_i</span>, where <span class=\"fl-inline\">\\mathbf V</span> is the center-of-mass velocity. The relative momenta sum to zero, so the cross term in the kinetic energy vanishes.</p><span class=\"fl-display\">\\sum_i m_i\\mathbf u_i=\\mathbf0</span><span class=\"fl-display\">K=\\tfrac12 MV^2+\\sum_i\\tfrac12m_i u_i^2.</span><p>The second term can include rotation, vibration and other internal motion.</p>",
   "other": {
    "A": "<p>Potential energy is not part of the kinetic-energy decomposition, and torque is not an energy term.</p>",
    "C": "<p>Angular momentum and impulse have different dimensions and cannot be added as kinetic-energy pieces.</p>",
@@ -102,7 +102,7 @@ Feynman.add('1-18', 'answers', {
  "MCQ-11": {
   "answer": "B",
   "page": 6,
-  "why": "<p><i>v=rω=(0.40)(5.0)=2.0 m s<sup>−1</sup></i>.</p><p><b>Reasoning checkpoint:</b> Radians are dimensionless, so radius times angular rate has speed units.</p>",
+  "why": "<p>At fixed distance <span class=\"fl-inline\">r</span> from the axis, an angular change <span class=\"fl-inline\">d\\theta</span> sweeps arc length <span class=\"fl-inline\">r\\,d\\theta</span>. Divide by elapsed time.</p><span class=\"fl-display\">v=r|\\omega|</span><span class=\"fl-display\">=(0.40\\,\\mathrm m)(5.0\\,\\mathrm{s^{-1}})</span><span class=\"fl-display\">=2.0\\,\\mathrm{m/s}.</span><p>The radian measures a ratio of lengths, so the product has speed units.</p>",
   "other": {
    "A": "<p>Dividing <i>5.0</i> by <i>0.40</i> gives <i>12.5</i>, but the arc relation requires multiplication.</p>",
    "C": "<p>This divides radius by angular speed and has no kinematic basis.</p>",
@@ -122,7 +122,7 @@ Feynman.add('1-18', 'answers', {
  "MCQ-13": {
   "answer": "B",
   "page": 6,
-  "why": "<p>An infinitesimal positive rotation gives <i>dx=-y,dθ</i>, <i>dy=x,dθ</i>, yielding the stated velocity.</p><p><b>Reasoning checkpoint:</b> Check tangency with <b><i>r</i></b><i>·</i><b><i>v</i></b><i>=0</i> and check the direction at <i>(r,0)</i>.</p>",
+  "why": "<p>For counterclockwise rotation write <span class=\"fl-inline\">x=r\\cos\\theta</span> and <span class=\"fl-inline\">y=r\\sin\\theta</span> with fixed <span class=\"fl-inline\">r</span>. Differentiating gives</p><span class=\"fl-display\">v_x=-r\\omega\\sin\\theta=-\\omega y</span><span class=\"fl-display\">v_y=r\\omega\\cos\\theta=\\omega x.</span><p>At a point on the positive <span class=\"fl-inline\">x</span> axis this predicts upward motion, checking the sign.</p>",
   "other": {
    "A": "<p>These components point radially outward, not tangent to a circle.</p>",
    "C": "<p>This is the velocity for the opposite, clockwise sign convention.</p>",
@@ -162,7 +162,7 @@ Feynman.add('1-18', 'answers', {
  "MCQ-17": {
   "answer": "B",
   "page": 7,
-  "why": "<p>Perpendicular application gives <i>τ=rF=(0.50)(20)=10 N·m</i>.</p><p><b>Reasoning checkpoint:</b> Perpendicular force makes the sine factor one.</p>",
+  "why": "<p>The magnitude of a moment equals the force times its perpendicular distance from the axis. A perpendicular force here has the full radius as its lever arm.</p><span class=\"fl-display\">|\\tau|=rF\\sin90^\\circ</span><span class=\"fl-display\">=(0.50\\,\\mathrm m)(20\\,\\mathrm N)=10\\,\\mathrm{N\\,m}.</span><p>At the same radius a force along the radius would have zero torque.</p>",
   "other": {
    "A": "<p>Forty results from dividing force by radius, which is not the torque formula.</p>",
    "C": "<p>Adding force and distance is dimensionally meaningless.</p>",
@@ -182,7 +182,7 @@ Feynman.add('1-18', 'answers', {
  "MCQ-19": {
   "answer": "D",
   "page": 7,
-  "why": "<p>The pair contributes zero total force and a torque equal to one force times separation of the lines.</p><p><b>Reasoning checkpoint:</b> A couple is the clean counterexample to \"zero force means no rotation.\"</p>",
+  "why": "<p>A force <span class=\"fl-inline\">\\mathbf F</span> at point 1 and <span class=\"fl-inline\">-\\mathbf F</span> at point 2 add to zero. Their moments about a common origin add to</p><span class=\"fl-display\">\\boldsymbol\\tau=(\\mathbf r_1-\\mathbf r_2)\\times\\mathbf F.</span><p>Its magnitude is <span class=\"fl-inline\">Fd</span>, where <span class=\"fl-inline\">d</span> is the perpendicular separation of their lines of action. The couple can turn the body without accelerating its center of mass.</p>",
   "other": {
    "A": "<p>Equal opposite forces cancel net force rather than producing one.</p>",
    "B": "<p>Separated lines of action prevent their torques from canceling; a couple is designed to twist.</p>",
@@ -192,7 +192,7 @@ Feynman.add('1-18', 'answers', {
  "MCQ-20": {
   "answer": "A",
   "page": 8,
-  "why": "<p>Shifting origin changes total torque by a term proportional to net force; when net force is zero, that term vanishes.</p><p><b>Reasoning checkpoint:</b> Establish force balance before using a convenient torque origin in equilibrium.</p>",
+  "why": "<p>Shift the origin by <span class=\"fl-inline\">\\mathbf d</span>. Each force then has moment arm <span class=\"fl-inline\">\\mathbf r_i-\\mathbf d</span>, so the summed torque changes by</p><span class=\"fl-display\">\\boldsymbol\\tau'-\\boldsymbol\\tau=-\\mathbf d\\times\\sum_i\\mathbf F_i.</span><p>The given zero resultant makes this correction vanish. A force couple shows that the common torque can still be nonzero.</p>",
   "other": {
    "B": "<p>Origin independence does not imply the common torque value is zero.</p>",
    "C": "<p>No universal doubling follows from an origin shift.</p>",
@@ -212,7 +212,7 @@ Feynman.add('1-18', 'answers', {
  "MCQ-22": {
   "answer": "B",
   "page": 8,
-  "why": "<p>Since <i>dW=τ dθ</i>, differentiation gives <i>P=dW/dt=τω</i>.</p><p><b>Reasoning checkpoint:</b> Power is the rate of work, so multiply generalized force by generalized velocity.</p>",
+  "why": "<p>The small amount of work done by a fixed-axis torque is <span class=\"fl-inline\">dW=\\tau\\,d\\theta</span>. Divide by the time interval to obtain the instantaneous power.</p><span class=\"fl-display\">P=\\frac{dW}{dt}=\\tau\\frac{d\\theta}{dt}=\\tau\\omega.</span><p>A braking torque gives negative power when it opposes the rotation.</p>",
   "other": {
    "A": "<p>Dividing torque by angular speed does not give power dimensions.</p>",
    "C": "<p><i>Iα<sup>2</sup></i> does not represent instantaneous mechanical power.</p>",
@@ -232,7 +232,7 @@ Feynman.add('1-18', 'answers', {
  "MCQ-24": {
   "answer": "D",
   "page": 9,
-  "why": "<p><i>α=τ/I=6.0/2.0=3.0 rad·s<sup>−2</sup></i>.</p><p><b>Reasoning checkpoint:</b> Check that <i>N·m/(kg·m<sup>2</sup>)=s<sup>−2</sup></i>.</p>",
+  "why": "<p>For a rigid wheel rotating about its fixed symmetry axis, <span class=\"fl-inline\">L=I\\omega</span> with constant <span class=\"fl-inline\">I</span>. Differentiate to get <span class=\"fl-inline\">\\tau=I\\alpha</span>, then solve.</p><span class=\"fl-display\">\\alpha=\\frac{6.0\\,\\mathrm{N\\,m}}{2.0\\,\\mathrm{kg\\,m^2}}</span><span class=\"fl-display\">=3.0\\,\\mathrm{rad/s^2}.</span><p>A newton-meter divided by a kilogram-meter squared leaves inverse seconds squared, as required for angular acceleration.</p>",
   "other": {
    "A": "<p>Multiplying <i>Iτ</i> produces <i>12</i> but not the required acceleration.</p>",
    "B": "<p>This is approximately <i>I/τ</i>, the reciprocal of the correct relation.</p>",
