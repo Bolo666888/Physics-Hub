@@ -604,19 +604,22 @@ Feynman.add('3-07', 'practice', {
    "id": "FRQ-01",
    "page": 14,
    "title": "Exact stationary phase",
-   "prompt": "<p>A closed system is prepared in one nondegenerate energy eigenstate of a time-independent Hamiltonian.</p><p><b>(a) (3 points)</b> Relate the eigenvalue to the time phase and, for an exactly resting atom, to <i>Mc<sup>2</sup>=</i>ℏ<i>ω</i>.</p><p><b>(b) (3 points)</b> Solve the one-component Schrödinger equation rather than citing its answer.</p><p><b>(c) (3 points)</b> Prove a time-independent expectation value is fixed and explain why exact <i>p=0</i> is delocalized.</p><p><b>(d) (3 points)</b> Add <i>AI</i> and separate the resulting global phase from any measurable energy difference.</p>"
+   "prompt": "<p>A closed system is prepared in one nondegenerate energy eigenstate of a time-independent Hamiltonian.</p><p><b>(a) (3 points)</b> Relate the eigenvalue to the time phase and, for an exactly resting atom, to <i>Mc<sup>2</sup>=</i>ℏ<i>ω</i>.</p><p><b>(b) (3 points)</b> Solve the one-component Schrödinger equation rather than citing its answer.</p><p><b>(c) (3 points)</b> Prove a time-independent expectation value is fixed and explain why exact <i>p=0</i> is delocalized.</p><p><b>(d) (3 points)</b> Add <i>AI</i> and separate the resulting global phase from any measurable energy difference.</p>",
+   "section": "1"
   },
   {
    "id": "FRQ-02",
    "page": 14,
    "title": "Two-energy quantum beat",
-   "prompt": "<p>A prepared state is <i>a|E<sub>1</sub></i>⟩<i>+b|E<sub>2</sub></i>⟩, and an observable has a nonzero off-diagonal matrix element.</p><p><b>(a) (3 points)</b> Normalize the prepared state explicitly as <i>|a|<sup>2</sup>+|b|<sup>2</sup>=1</i>, state the coherence condition, and identify the off-diagonal observable element required for a beat.</p><p><b>(b) (3 points)</b> Expand the full expectation value and display both conjugate cross terms.</p><p><b>(c) (3 points)</b> Extract the beat frequency and prove a common energy offset cancels.</p><p><b>(d) (3 points)</b> Average over an uncontrolled initial relative phase and identify which terms disappear.</p>"
+   "prompt": "<p>A prepared state is <i>a|E<sub>1</sub></i>⟩<i>+b|E<sub>2</sub></i>⟩, and an observable has a nonzero off-diagonal matrix element.</p><p><b>(a) (3 points)</b> Normalize the prepared state explicitly as <i>|a|<sup>2</sup>+|b|<sup>2</sup>=1</i>, state the coherence condition, and identify the off-diagonal observable element required for a beat.</p><p><b>(b) (3 points)</b> Expand the full expectation value and display both conjugate cross terms.</p><p><b>(c) (3 points)</b> Extract the beat frequency and prove a common energy offset cancels.</p><p><b>(d) (3 points)</b> Average over an uncontrolled initial relative phase and identify which terms disappear.</p>",
+   "section": "1"
   },
   {
    "id": "FRQ-03",
    "page": 14,
    "title": "Finite lifetime and linewidth",
-   "prompt": "<p>An excited atomic level decays radiatively with characteristic lifetime <i>τ</i>.</p><p><b>(a) (3 points)</b> Identify the closed atom-plus-field system and the open excited-atom subsystem.</p><p><b>(b) (3 points)</b> Write a decaying amplitude whose absolute square has lifetime <i>τ</i>.</p><p><b>(c) (3 points)</b> Fourier-analyze its time dependence to obtain the characteristic frequency and energy widths.</p><p><b>(d) (3 points)</b> Take the infinite-lifetime limit and compare lifetime, collision, and inhomogeneous broadening.</p>"
+   "prompt": "<p>An excited atomic level decays radiatively with characteristic lifetime <i>τ</i>.</p><p><b>(a) (3 points)</b> Identify the closed atom-plus-field system and the open excited-atom subsystem.</p><p><b>(b) (3 points)</b> Write a decaying amplitude whose absolute square has lifetime <i>τ</i>.</p><p><b>(c) (3 points)</b> Fourier-analyze its time dependence to obtain the characteristic frequency and energy widths.</p><p><b>(d) (3 points)</b> Take the infinite-lifetime limit and compare lifetime, collision, and inhomogeneous broadening.</p>",
+   "section": "1"
   },
   {
    "id": "FRQ-04",
