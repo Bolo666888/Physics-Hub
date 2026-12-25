@@ -95,6 +95,9 @@ function inspect(value, where) {
   // Imported arrows can join their left operand, even making a word in neutron decay.
   for (const [, expression] of legacy.matchAll(/<i>(.*?)<\/i>/gs)) {
     const math = expression.replace(/<[^>]*>/g, '');
+    // Distinguish products of mechanical units from comma-separated coordinates.
+    assert.doesNotMatch(expression, /(?:\d|\))\s+(?:rad,s|kg,m|N,m)\b|\bm<sup>2<\/sup>,s<sup>|^N,m\/\(kg,m/,
+      where + ' comma in a unit product');
     assert.doesNotMatch(math, /(?:\b(?!narrow\b)[a-zA-Z]|[\d)])arrow(?=\s*[-+a-zA-Z0-9√])|\bnarrow\s+p\s*\+/,
       where + ' broken transition arrow');
   }
