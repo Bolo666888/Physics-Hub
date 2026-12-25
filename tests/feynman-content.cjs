@@ -79,6 +79,12 @@ function inspect(value, where) {
   const prose = legacy.replace(/<[^>]*>/g, '');
   assert.doesNotMatch(prose, /[_^]/, where + ' unrendered index or power');
   assert.doesNotMatch(prose, /\b(?:a\s*bla|n\s+abla)\s*[·×]/i, where + ' broken nabla operator');
+  // Imported arrows can join their left operand, even making a word in neutron decay.
+  for (const [, expression] of legacy.matchAll(/<i>(.*?)<\/i>/gs)) {
+    const math = expression.replace(/<[^>]*>/g, '');
+    assert.doesNotMatch(math, /(?:\b(?!narrow\b)[a-zA-Z]|[\d)])arrow(?=\s*[-+a-zA-Z0-9√])|\bnarrow\s+p\s*\+/,
+      where + ' broken transition arrow');
+  }
   assert.doesNotMatch(legacy, /<\/su[bp]>(?:\s|<\/?[ib]>)*<sub>|<\/sup>(?:\s|<\/?[ib]>)*<sup>/,
     where + ' split index or exponent');
   assert.doesNotMatch(legacy, /<\/i><\/b>\s*<i>(?:̂|-hat)|\w-tilde|<sub>direct-sum<\/sub>/,
