@@ -242,42 +242,82 @@ Feynman.add('2-01', 'answers', {
  "MCQ-25": {
   "answer": "C",
   "page": 20,
-  "why": "<p>Choose the surface normal by curling the fingers of your right hand along the loop. With that convention the emf is</p><span class=\"fl-display\">\\oint_C\\mathbf E\\cdot d\\boldsymbol\\ell=-\\frac{d\\Phi_B}{dt}.</span><p>A nonzero answer means electric forces can do net work on a charge carried around this stationary loop.</p>"
+  "why": "<p>Choose the surface normal by curling the fingers of your right hand along the loop. With that convention the emf is</p><span class=\"fl-display\">\\oint_C\\mathbf E\\cdot d\\boldsymbol\\ell=-\\frac{d\\Phi_B}{dt}.</span><p>A nonzero answer means electric forces can do net work on a charge carried around this stationary loop.</p>",
+  "other": {
+   "A": "<p>Magnetic flux divided by area is an average normal field in teslas. Electric circulation has units of volts.</p>",
+   "B": "<p>A large steady flux gives zero induced circulation. The minus sign belongs to the rate of change of flux.</p>",
+   "D": "<p>Integrating in time gives webers times seconds. A volt equals a weber divided by a second.</p>"
+  }
  },
  "MCQ-26": {
   "answer": "D",
   "page": 21,
-  "why": "<p>For a uniform field the linked flux is <span class=\"fl-inline\">\\Phi_B=BA\\cos\\theta</span>. The field, area and angle are all constant here. Its derivative vanishes even if the flux is large. The units also distinguish the two quantities since one weber per second is a volt.</p>"
+  "why": "<p>For a stationary loop, Faraday's law uses the total signed flux. Throughout the stated interval,</p><span class=\"fl-display\">\\mathcal E=-\\frac{d\\Phi_B}{dt}=-\\frac{d}{dt}(0.20\\,\\mathrm{Wb})=0.</span><p>A uniform field of fixed direction and strength would suffice, but only constant total flux is needed. Local field variations can cancel in the integral. No information is given about switching before or after the interval.</p>",
+  "other": {
+   "A": "<p>The numerator of the average emf uses the change in flux. Dividing the constant value <span class=\"fl-inline\">0.20\\,\\mathrm{Wb}</span> by <span class=\"fl-inline\">2.0\\,\\mathrm s</span> treats it as a change from zero.</p>",
+   "B": "<p>The number 0.20 describes flux in webers. A voltage of this size would require a change of <span class=\"fl-inline\">0.20\\,\\mathrm{Wb}</span> per second.</p>",
+   "C": "<p>Multiplying flux by the interval gives <span class=\"fl-inline\">0.40\\,\\mathrm{Wb\\,s}</span>, which has the wrong units for an emf.</p>"
+  }
  },
  "MCQ-27": {
   "answer": "C",
   "page": 21,
-  "why": "<p>Take outward, toward you, as positive. The corresponding positive traversal is counterclockwise. Since <span class=\"fl-inline\">d\\Phi_B/dt&gt;0</span>, Faraday's law gives negative emf. The resulting clockwise current creates a field into the page, opposing the increase.</p>"
+  "why": "<p>Take outward, toward you, as positive. The corresponding positive traversal is counterclockwise. Since <span class=\"fl-inline\">d\\Phi_B/dt&gt;0</span>, Faraday's law gives negative emf. The resulting clockwise current creates a field into the page, opposing the increase.</p>",
+  "other": {
+   "A": "<p>This current would indeed make a field toward you, reinforcing the growth that caused the induced current.</p>",
+   "B": "<p>The clockwise sense is right, but curling the fingers clockwise puts the thumb away from you.</p>",
+   "D": "<p>A counterclockwise current would produce a field toward you. It cannot give the proposed inward field.</p>"
+  }
  },
  "MCQ-28": {
   "answer": "B",
   "page": 22,
-  "why": "<p>The outward flux is positive but falling, so <span class=\"fl-inline\">-d\\Phi_B/dt</span> is positive. A counterclockwise current reinforces the outward field and slows the loss of flux. Lenz's law concerns the change in the flux.</p>"
+  "why": "<p>The outward flux is positive but falling, so <span class=\"fl-inline\">-d\\Phi_B/dt</span> is positive. A counterclockwise current reinforces the outward field and slows the loss of flux. Lenz's law concerns the change in the flux.</p>",
+  "other": {
+   "A": "<p>Clockwise current would produce a field away from you and assist the decrease. A passive induced response opposes the change.</p>",
+   "C": "<p>Changing the magnitude of an outward flux is enough to induce a current. The flux need never pass through zero.</p>",
+   "D": "<p>An outward field that is growing gives the opposite current to an outward field that is weakening.</p>"
+  }
  },
  "MCQ-29": {
   "answer": "D",
   "page": 23,
-  "why": "<p>Ampère's law fixes the circulation at <span class=\"fl-inline\">\\mu_0 I</span> for an oriented loop linking the steady current once. A circle centered on a long straight wire has a constant tangential field by symmetry, so</p><span class=\"fl-display\">B(2\\pi r)=\\mu_0 I.</span>"
+  "why": "<p>Ampère's law fixes the circulation at <span class=\"fl-inline\">\\mu_0 I</span> for an oriented loop linking the steady current once. A circle centered on a long straight wire has a constant tangential field by symmetry, so</p><span class=\"fl-display\">B(2\\pi r)=\\mu_0 I.</span>",
+  "other": {
+   "A": "<p>The same circulation is spread over a longer path at larger radius. The field magnitude therefore falls as <span class=\"fl-inline\">1/r</span>.</p>",
+   "B": "<p>Since <span class=\"fl-inline\">B</span> falls as <span class=\"fl-inline\">1/r</span>, dividing by another <span class=\"fl-inline\">r</span> gives a ratio proportional to <span class=\"fl-inline\">1/r^2</span>.</p>",
+   "C": "<p>Multiplying the inverse-radius field by <span class=\"fl-inline\">r^2</span> leaves a factor proportional to <span class=\"fl-inline\">r</span>.</p>"
+  }
  },
  "MCQ-30": {
   "answer": "A",
   "page": 23,
-  "why": "<p>The enclosed current fixes the same circulation for both paths. Doubling the radius doubles the length over which the field contributes. The tangential field must therefore halve. In this geometry the field spreads around a circumference.</p>"
+  "why": "<p>The enclosed current fixes the same circulation for both paths. Doubling the radius doubles the length over which the field contributes. The tangential field must therefore halve. In this geometry the field spreads around a circumference.</p>",
+  "other": {
+   "B": "<p>Inverse-square scaling would make the circulation on the larger circle half as large even though it encloses the same current.</p>",
+   "C": "<p>Equal fields on paths of different lengths would give unequal circulations.</p>",
+   "D": "<p>Doubling both field and circumference would quadruple the circulation without a change in enclosed current.</p>"
+  }
  },
  "MCQ-31": {
   "answer": "B",
   "page": 24,
-  "why": "<p>The wire cuts one spanning surface and carries <span class=\"fl-inline\">I=dQ/dt</span>. The other surface slips between the plates, where <span class=\"fl-inline\">\\Phi_E=Q/\\epsilon_0</span> in the ideal vacuum model. Both give the same magnetic circulation because</p><span class=\"fl-display\">\\epsilon_0\\frac{d\\Phi_E}{dt}=\\frac{dQ}{dt}=I.</span>"
+  "why": "<p>The wire cuts one spanning surface and carries <span class=\"fl-inline\">I=dQ/dt</span>. The other surface slips between the plates, where <span class=\"fl-inline\">\\Phi_E=Q/\\epsilon_0</span> in the ideal vacuum model. Both give the same magnetic circulation because</p><span class=\"fl-display\">\\epsilon_0\\frac{d\\Phi_E}{dt}=\\frac{dQ}{dt}=I.</span>",
+  "other": {
+   "A": "<p>An ideal vacuum gap has no conducting path between the plates. Electrons moving in the leads supply the changing surface charges.</p>",
+   "C": "<p>Flux divided by a length has units of potential. The current needs a time derivative and the factor <span class=\"fl-inline\">\\epsilon_0</span>.</p>",
+   "D": "<p>Static surface charge produces electric flux but has zero rate of change, so it supplies no displacement current.</p>"
+  }
  },
  "MCQ-32": {
   "answer": "C",
   "page": 25,
-  "why": "<p>In the gap there is no conduction current, but the rising plate charge increases the electric field. A circular path between the plates encloses changing electric flux, giving</p><span class=\"fl-display\">\\oint\\mathbf B\\cdot d\\boldsymbol\\ell=\\mu_0\\epsilon_0\\frac{d\\Phi_E}{dt}.</span><p>Once charging stops this contribution vanishes.</p>"
+  "why": "<p>In the gap there is no conduction current, but the rising plate charge increases the electric field. A circular path between the plates encloses changing electric flux, giving</p><span class=\"fl-display\">\\oint\\mathbf B\\cdot d\\boldsymbol\\ell=\\mu_0\\epsilon_0\\frac{d\\Phi_E}{dt}.</span><p>Once charging stops this contribution vanishes.</p>",
+  "other": {
+   "A": "<p>A changing electric flux contributes to the circulation even when no charged particle crosses the gap.</p>",
+   "B": "<p>Two capacitors can have the same charge at one instant and different charging currents. Their flux derivatives can differ.</p>",
+   "D": "<p>Once charging ends and the electric field becomes steady, the displacement-current contribution vanishes.</p>"
+  }
  },
  "MCQ-33": {
   "answer": "A",
