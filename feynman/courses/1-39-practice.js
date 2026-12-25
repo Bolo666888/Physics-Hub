@@ -604,13 +604,15 @@ Feynman.add('1-39', 'practice', {
    "id": "FRQ-01",
    "page": 16,
    "title": "Piston derivation",
-   "prompt": "<p>An isotropic monatomic gas of number density <i>n</i> strikes a wall elastically.</p><p><b>(a) (3 points)</b> Derive the collision flux for molecules with one positive normal speed <i>v<sub>x</sub></i>.</p><p><b>(b) (3 points)</b> Multiply by impulse to obtain their pressure contribution.</p><p><b>(c) (3 points)</b> Generalize to a velocity distribution and isotropy.</p><p><b>(d) (3 points)</b> State three assumptions that could fail in a real gas.</p>"
+   "prompt": "<p>An isotropic monatomic gas of total number density <span class=\"fl-inline\">n</span> strikes a fixed wall elastically. In one speed class of density <span class=\"fl-inline\">n_s</span> the normal velocities are <span class=\"fl-inline\">+s</span> and <span class=\"fl-inline\">-s</span> in equal proportions, with <span class=\"fl-inline\">+s</span> toward the wall.</p><p><b>(a) (3 points)</b> Derive this class’s collision rate per unit wall area.</p><p><b>(b) (3 points)</b> Multiply by the impulse per collision to obtain its pressure contribution.</p><p><b>(c) (3 points)</b> Generalize to a distribution of normal velocities and use isotropy.</p><p><b>(d) (3 points)</b> State three assumptions that could fail in a real gas.</p>",
+   "section": "2"
   },
   {
    "id": "FRQ-02",
    "page": 16,
    "title": "Numerical pressure audit",
-   "prompt": "<p>Helium has <i>n=2.5×10<sup>25</sup> m<sup>−3</sup></i>, <i>m=6.64×10<sup>−27</sup> kg</i>, and <i>v<sub>rms</sub>=1360 m s<sup>−1</sup></i>.</p><p><b>(a) (3 points)</b> Calculate pressure from kinetic theory.</p><p><b>(b) (3 points)</b> Calculate mean translational kinetic energy.</p><p><b>(c) (3 points)</b> Infer temperature.</p><p><b>(d) (3 points)</b> Check pressure with <i>P=nkT</i> and comment on rounding.</p>"
+   "prompt": "<p>Helium has <i>n=2.5×10<sup>25</sup> m<sup>−3</sup></i>, <i>m=6.64×10<sup>−27</sup> kg</i>, and <i>v<sub>rms</sub>=1360 m s<sup>−1</sup></i>.</p><p><b>(a) (3 points)</b> Calculate pressure from kinetic theory.</p><p><b>(b) (3 points)</b> Calculate mean translational kinetic energy.</p><p><b>(c) (3 points)</b> Infer temperature.</p><p><b>(d) (3 points)</b> Check pressure with <i>P=nkT</i> and comment on rounding.</p>",
+   "section": "2"
   },
   {
    "id": "FRQ-03",
