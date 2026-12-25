@@ -153,18 +153,20 @@ Feynman.add('2-32', 'practice', {
     "<i>n+κ</i>.",
     "<i>κ<sup>2</sup>-n<sup>2</sup></i>.",
     "<i>2nκ</i>."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-14",
    "page": 6,
-   "prompt": "<p>What is additive in the simple molecular mixture model?</p>",
+   "prompt": "<p>With nonreacting molecular species at number densities <span class=\"fl-inline\">N_s</span> and volume polarizabilities <span class=\"fl-inline\">\\alpha_s</span>, which quantity adds directly in the common local-field model?</p>",
    "choices": [
     "The refractive indexes directly.",
     "The phase velocities directly.",
     "<i>Σ<sub>s</sub>N<sub>s</sub>α<sub>s</sub></i>.",
     "The skin depths directly."
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-15",
@@ -175,7 +177,8 @@ Feynman.add('2-32', 'practice', {
     "Maxwell equations forbid mixtures.",
     "Number density has no meaning.",
     "Every mixture must behave as vacuum."
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-16",
@@ -186,7 +189,8 @@ Feynman.add('2-32', 'practice', {
     "<i>σ<sub>0</sub>=m/(Ne<sup>2</sup>τ)</i>.",
     "<i>σ<sub>0</sub>=Neτ</i>.",
     "<i>σ<sub>0</sub>=0</i> for every metal."
-   ]
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-17",
@@ -197,40 +201,44 @@ Feynman.add('2-32', 'practice', {
     "<i>σ(ω)=1/σ<sub>0</sub></i> always.",
     "<i>σ(ω)=σ<sub>0</sub>/(1-iωτ)</i>.",
     "It must be real at every frequency."
-   ]
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-18",
    "page": 7,
-   "prompt": "<p>How is conduction current grouped into effective permittivity?</p>",
+   "prompt": "<p>Under <span class=\"fl-inline\">e^{-i\\omega t}</span>, how is the conduction current <span class=\"fl-inline\">\\mathbf J=\\sigma\\mathbf E</span> grouped with vacuum displacement current into an effective relative permittivity?</p>",
    "choices": [
     "<i>ε<sub>r</sub>=1-iε<sub>0</sub>ω/σ</i>.",
     "<i>ε<sub>r</sub>=σ+ω</i>.",
     "<i>ε<sub>r</sub>=0</i> for every conductor.",
     "<i>ε<sub>r</sub>=1+iσ/(ε<sub>0</sub>ω)</i>."
-   ]
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-19",
    "page": 7,
-   "prompt": "<p>What is the Drude plasma frequency?</p>",
+   "prompt": "<p>For free electrons of density <span class=\"fl-inline\">N</span>, mass <span class=\"fl-inline\">m</span> and charge <span class=\"fl-inline\">-e</span> with a fixed positive background, what is the unscreened Drude plasma angular frequency?</p>",
    "choices": [
     "<i>ω<sub>p</sub>=Ne/(mε<sub>0</sub>)</i>.",
     "<i>ω<sub>p</sub>=√(Ne<sup>2</sup>/(mε<sub>0</sub>))</i>.",
     "<i>ω<sub>p</sub>=√(mε<sub>0</sub>/(Ne<sup>2</sup>))</i>.",
     "<i>ω<sub>p</sub>=1/τ</i> always."
-   ]
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-20",
    "page": 7,
-   "prompt": "<p>What is good-conductor skin depth?</p>",
+   "prompt": "<p>In a nonmagnetic good conductor at low enough frequency for real, nearly constant conductivity <span class=\"fl-inline\">\\sigma</span>, what is the field skin depth?</p>",
    "choices": [
     "<i>δ=√(2/(μ<sub>0</sub>σω))</i>.",
     "<i>δ=μ<sub>0</sub>σω</i>.",
     "<i>δ=√(μ<sub>0</sub>σω/2)</i>.",
     "<i>δ=c/ω<sub>p</sub></i> in every regime."
-   ]
+   ],
+   "section": "7"
   },
   {
    "id": "MCQ-21",
@@ -241,7 +249,8 @@ Feynman.add('2-32', 'practice', {
     "<i>e<sup>+z/δ</sup></i> in a passive half-space.",
     "<i>z/δ</i> without an exponential.",
     "It remains constant."
-   ]
+   ],
+   "section": "7"
   },
   {
    "id": "MCQ-22",
@@ -252,29 +261,32 @@ Feynman.add('2-32', 'practice', {
     "<i>ωτ&lt;&lt;1</i> and <i>σ&gt;&gt;ε<sub>0</sub>ω</i>.",
     "<i>σ=0</i>.",
     "<i>ω=ω<sub>p</sub></i> exactly."
-   ]
+   ],
+   "section": "7"
   },
   {
    "id": "MCQ-23",
    "page": 8,
-   "prompt": "<p>What is collisionless Drude permittivity?</p>",
+   "prompt": "<p>Ignoring bound electrons, what is the collisionless Drude permittivity at positive angular frequency?</p>",
    "choices": [
     "<i>ε<sub>r</sub> ≈ 1-ω<sub>p</sub><sup>2</sup>/ω<sup>2</sup></i>.",
     "<i>ε<sub>r</sub> ≈ 1+ω<sub>p</sub><sup>2</sup>/ω<sup>2</sup></i>.",
     "<i>ε<sub>r</sub>=σω</i>.",
     "<i>ε<sub>r</sub>=-1</i> at every frequency."
-   ]
+   ],
+   "section": "7"
   },
   {
    "id": "MCQ-24",
    "page": 8,
-   "prompt": "<p>What happens ideally for <i>ω&lt;ω<sub>p</sub></i> without damping?</p>",
+   "prompt": "<p>In a lossless, nonmagnetic free-electron half-space, what happens to a transverse electromagnetic wave with <span class=\"fl-inline\">0&lt;\\omega&lt;\\omega_p</span>?</p>",
    "choices": [
     "It propagates exactly as in vacuum.",
     "The metal must supply gain.",
     "Penetration is infinite.",
     "The bulk transverse wave is evanescent because permittivity is negative."
-   ]
+   ],
+   "section": "7"
   },
   {
    "id": "MCQ-25",
@@ -285,7 +297,8 @@ Feynman.add('2-32', 'practice', {
     "Maxwell equations stop applying.",
     "Carrier density is always zero.",
     "Damping and bound-electron or interband response make permittivity complex."
-   ]
+   ],
+   "section": "7"
   },
   {
    "id": "MCQ-26",
@@ -434,145 +447,158 @@ Feynman.add('2-32', 'practice', {
   {
    "id": "MCQ-38",
    "page": 11,
-   "prompt": "<p>What is the real part?</p>",
+   "prompt": "<p>If a nonmagnetic material has <span class=\"fl-inline\">\\widetilde n=n+i\\kappa</span> with real <span class=\"fl-inline\">n,\\kappa</span> and <span class=\"fl-inline\">\\epsilon_r=\\widetilde n^2</span>, what is the real part of <span class=\"fl-inline\">\\epsilon_r</span>?</p>",
    "choices": [
-    "The altered condition has no consequence in the stated model.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
-    "The chapter's governing relation cannot address this case at all.",
+    "<span class=\"fl-inline\">n^2+\\kappa^2</span>.",
+    "<span class=\"fl-inline\">2n\\kappa</span>.",
+    "<span class=\"fl-inline\">(n-\\kappa)^2</span>.",
     "<i>n<sup>2</sup>-κ<sup>2</sup></i>."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-39",
    "page": 11,
-   "prompt": "<p>Which index function is proportional to the sum?</p>",
+   "prompt": "<p>For an isotropic nonmagnetic mixture in the Lorentz local-field model, which function of the complex index is proportional to <span class=\"fl-inline\">\\sum_s N_s\\alpha_s</span>?</p>",
    "choices": [
-    "The altered condition has no consequence in the stated model.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
+    "<span class=\"fl-inline\">\\widetilde n</span> itself.",
+    "<span class=\"fl-inline\">(\\widetilde n^2+2)/(\\widetilde n^2-1)</span>.",
     "<i>(ñ<sup>2</sup>-1)/(ñ<sup>2</sup>+2)</i>.",
-    "The chapter's governing relation cannot address this case at all."
-   ]
+    "<span class=\"fl-inline\">\\widetilde n^2+1</span>."
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-40",
    "page": 11,
-   "prompt": "<p>What data pattern suggests failure?</p>",
+   "prompt": "<p>For known number densities at a fixed temperature and optical frequency, what observation would challenge the hypothesis of concentration-independent molecular polarizabilities?</p>",
    "choices": [
     "Inferred component polarizability changes systematically with concentration.",
-    "The altered condition has no consequence in the stated model.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
-    "The chapter's governing relation cannot address this case at all."
-   ]
+    "The refractive index differs from the vacuum value at finite density.",
+    "The Lorentz–Lorenz function follows the predicted density-weighted sum within uncertainty.",
+    "The measured index itself varies nonlinearly when the additive index function is linear."
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-41",
    "page": 12,
-   "prompt": "<p>What happens when collision time increases?</p>",
+   "prompt": "<p>What happens to the Drude dc conductivity if the collision time <span class=\"fl-inline\">\\tau</span> increases at fixed density, mass and carrier charge?</p>",
    "choices": [
-    "The altered condition has no consequence in the stated model.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
-    "The chapter's governing relation cannot address this case at all.",
+    "It decreases inversely with <span class=\"fl-inline\">\\tau</span>.",
+    "It stays fixed because the charge and mass have not changed.",
+    "It falls to zero as collisions become less frequent.",
     "The dc conductivity increases."
-   ]
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-42",
    "page": 12,
-   "prompt": "<p>What is its low-frequency limit?</p>",
+   "prompt": "<p>At <span class=\"fl-inline\">\\omega\\tau\\ll1</span>, what is the leading term of the Drude conductivity in the <span class=\"fl-inline\">e^{-i\\omega t}</span> convention?</p>",
    "choices": [
-    "The altered condition has no consequence in the stated model.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
+    "<span class=\"fl-inline\">\\sigma\\simeq i\\sigma_0/(\\omega\\tau)</span>.",
+    "<span class=\"fl-inline\">\\sigma\\simeq-i\\sigma_0\\omega\\tau</span> with zero real part.",
     "<i>σ(ω) ≈ σ<sub>0</sub></i>.",
-    "The chapter's governing relation cannot address this case at all."
-   ]
+    "<span class=\"fl-inline\">\\sigma\\simeq0</span> because the driving frequency is small."
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-43",
    "page": 12,
-   "prompt": "<p>What must change with the opposite time convention?</p>",
+   "prompt": "<p>A metal's response is converted from <span class=\"fl-inline\">e^{-i\\omega t}</span> to <span class=\"fl-inline\">e^{+i\\omega t}</span> while keeping the real fields fixed. What changes in the complex coefficients?</p>",
    "choices": [
     "The imaginary signs of conductivity and permittivity change consistently.",
-    "The altered condition has no consequence in the stated model.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
-    "The chapter's governing relation cannot address this case at all."
-   ]
+    "The real conductivity changes sign and a passive material supplies power.",
+    "Only the magnetic permeability is conjugated.",
+    "The carrier charge must reverse and the relaxation time becomes negative."
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-44",
    "page": 12,
-   "prompt": "<p>How does quadrupling carrier density change it?</p>",
+   "prompt": "<p>In the free-electron model, how does quadrupling the carrier number density affect the unscreened plasma frequency at fixed mass?</p>",
    "choices": [
-    "The altered condition has no consequence in the stated model.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
-    "The chapter's governing relation cannot address this case at all.",
+    "It quadruples the frequency.",
+    "It halves the frequency.",
+    "It leaves the frequency unchanged because the carrier mass is fixed.",
     "It doubles the plasma frequency."
-   ]
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-45",
    "page": 12,
-   "prompt": "<p>What happens when frequency quadruples?</p>",
+   "prompt": "<p>Holding conductivity and permeability fixed in the good-conductor regime, what happens to the skin depth when frequency quadruples?</p>",
    "choices": [
-    "The altered condition has no consequence in the stated model.",
+    "It becomes one quarter as large.",
     "Skin depth is halved.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
-    "The chapter's governing relation cannot address this case at all."
-   ]
+    "It doubles.",
+    "It stays fixed because conductivity is fixed."
+   ],
+   "section": "7"
   },
   {
    "id": "MCQ-46",
    "page": 13,
-   "prompt": "<p>How does intensity vary?</p>",
+   "prompt": "<p>In a uniform good conductor the field amplitude varies as <span class=\"fl-inline\">e^{-z/\\delta}</span>. Which factor describes the time-averaged inward intensity relative to its surface value?</p>",
    "choices": [
-    "The altered condition has no consequence in the stated model.",
+    "<span class=\"fl-inline\">e^{-z/\\delta}</span>.",
     "<i>e<sup>−2z/δ</sup></i>.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
-    "The chapter's governing relation cannot address this case at all."
-   ]
+    "<span class=\"fl-inline\">e^{-z/(2\\delta)}</span>.",
+    "<span class=\"fl-inline\">1-z/\\delta</span> at all depths."
+   ],
+   "section": "7"
   },
   {
    "id": "MCQ-47",
    "page": 13,
-   "prompt": "<p>Which current dominates Ampere-Maxwell law?</p>",
+   "prompt": "<p>Under <span class=\"fl-inline\">\\omega\\tau\\ll1</span> and <span class=\"fl-inline\">\\sigma\\gg\\epsilon_0\\omega</span> with vacuum background permittivity, which current dominates the Ampère–Maxwell equation?</p>",
    "choices": [
-    "The altered condition has no consequence in the stated model.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
-    "The chapter's governing relation cannot address this case at all.",
+    "Vacuum displacement current.",
+    "They always have equal magnitude.",
+    "Neither, since the total current in a good conductor must vanish.",
     "Conduction current."
-   ]
+   ],
+   "section": "7"
   },
   {
    "id": "MCQ-48",
    "page": 13,
-   "prompt": "<p>What occurs far above plasma frequency?</p>",
+   "prompt": "<p>In the collisionless free-electron approximation without a bound background, what happens to <span class=\"fl-inline\">\\epsilon_r</span> far above <span class=\"fl-inline\">\\omega_p</span>?</p>",
    "choices": [
-    "The altered condition has no consequence in the stated model.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
-    "The chapter's governing relation cannot address this case at all.",
+    "It approaches zero from below.",
+    "It becomes increasingly large and negative.",
+    "It tends to <span class=\"fl-inline\">-1</span>.",
     "<i>ε<sub>r</sub></i> tends to one."
-   ]
+   ],
+   "section": "7"
   },
   {
    "id": "MCQ-49",
    "page": 13,
-   "prompt": "<p>What changes well above plasma frequency?</p>",
+   "prompt": "<p>In that same lossless free-electron model, what is predicted well above the plasma frequency?</p>",
    "choices": [
-    "The altered condition has no consequence in the stated model.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
+    "The field remains evanescent at every frequency.",
+    "The effective permittivity stays negative and decreases indefinitely.",
     "The free-electron model permits propagation and approaches transparency.",
-    "The chapter's governing relation cannot address this case at all."
-   ]
+    "The lossless carriers absorb all incident energy within one skin depth."
+   ],
+   "section": "7"
   },
   {
    "id": "MCQ-50",
    "page": 13,
-   "prompt": "<p>What should be evaluated near the edge?</p>",
+   "prompt": "<p>What response should be used to calculate the reflectance of an actual metal near its plasma edge?</p>",
    "choices": [
     "The full complex permittivity rather than only the collisionless formula.",
-    "The altered condition has no consequence in the stated model.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
-    "The chapter's governing relation cannot address this case at all."
-   ]
+    "The dc conductivity alone, independent of frequency.",
+    "Only the real part of the collisionless index even in the presence of absorption.",
+    "The low-frequency skin depth with the dc value of the conductivity."
+   ],
+   "section": "7"
   },
   {
    "id": "FRQ-01",

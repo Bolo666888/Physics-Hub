@@ -62,67 +62,67 @@ Feynman.add('2-32', 'answers', {
  "MCQ-13": {
   "answer": "D",
   "page": 9,
-  "why": "<p>Squaring gives n squared minus kappa squared plus two i n kappa.</p>"
+  "why": "<p>Expanding the complex square gives <span class=\"fl-inline\">(n+i\\kappa)^2=n^2-\\kappa^2+2in\\kappa</span>. The imaginary part is the real coefficient of <span class=\"fl-inline\">i</span>, namely <span class=\"fl-inline\">2n\\kappa</span>. The two equal cross terms account for the factor of two.</p>"
  },
  "MCQ-14": {
   "answer": "C",
   "page": 9,
-  "why": "<p>Molecular polarization contributions add before nonlinear conversion to index.</p>"
+  "why": "<p>In the simple model the species see a common local field and retain their individual molecular responses. Adding their dipoles per volume gives <span class=\"fl-inline\">\\mathbf P=\\epsilon_0(\\sum_sN_s\\alpha_s)\\mathbf E_{\\rm loc}</span>. Self-consistency with the macroscopic field is applied after this sum.</p>"
  },
  "MCQ-15": {
   "answer": "A",
   "page": 10,
-  "why": "<p>Additivity requires persistent molecular identities and an adequate local-field model.</p>"
+  "why": "<p>The mixture law assumes that each component retains a definite molecular polarizability and shares the same local-field prescription. Reactions can form different species. Solvation or alignment can also change the response of molecules that retain their chemical identities.</p>"
  },
  "MCQ-16": {
   "answer": "A",
   "page": 10,
-  "why": "<p>Steady drift is force times relaxation time divided by mass, and current supplies a second charge.</p>"
+  "why": "<p>In steady field the Drude drag <span class=\"fl-inline\">m\\mathbf v_d/\\tau</span> balances <span class=\"fl-inline\">q\\mathbf E</span>. Then <span class=\"fl-inline\">\\mathbf J=Nq\\mathbf v_d=(Nq^2\\tau/m)\\mathbf E</span>. For electrons <span class=\"fl-inline\">q^2=e^2</span>. Longer momentum relaxation times permit larger drift.</p>"
  },
  "MCQ-17": {
   "answer": "C",
   "page": 11,
-  "why": "<p>Solving the relaxation equation gives the stated denominator.</p>"
+  "why": "<p>In a harmonic field the velocity equation becomes <span class=\"fl-inline\">m(1/\\tau-i\\omega)\\mathbf v=q\\mathbf E</span>. Multiply by <span class=\"fl-inline\">Nq</span> and divide by the coefficient of velocity. Factoring out <span class=\"fl-inline\">1/\\tau</span> gives <span class=\"fl-inline\">\\sigma(\\omega)=\\sigma_0/(1-i\\omega\\tau)</span>.</p>"
  },
  "MCQ-18": {
   "answer": "D",
   "page": 11,
-  "why": "<p>Under the stated convention, group current with minus i omega epsilon zero E in Ampere-Maxwell law.</p>"
+  "why": "<p>The current in Ampère's law includes <span class=\"fl-inline\">\\sigma\\mathbf E-i\\omega\\epsilon_0\\mathbf E</span>. To represent this by <span class=\"fl-inline\">-i\\omega\\epsilon_0\\epsilon_r\\mathbf E</span>, divide the coefficient by <span class=\"fl-inline\">-i\\omega\\epsilon_0</span>. The result is <span class=\"fl-inline\">\\epsilon_r=1+i\\sigma/(\\epsilon_0\\omega)</span>.</p>"
  },
  "MCQ-19": {
   "answer": "B",
   "page": 12,
-  "why": "<p>Collective electron inertia and electric restoring force set the squared-frequency scale.</p>"
+  "why": "<p>Displacing an electron cloud relative to a fixed positive background creates a restoring electric field proportional to <span class=\"fl-inline\">Ne x/\\epsilon_0</span>. The force per electron is <span class=\"fl-inline\">-Ne^2x/\\epsilon_0</span>. Comparing its acceleration with <span class=\"fl-inline\">-\\omega_p^2x</span> gives <span class=\"fl-inline\">\\omega_p^2=Ne^2/(m\\epsilon_0)</span>.</p>"
  },
  "MCQ-20": {
   "answer": "A",
   "page": 12,
-  "why": "<p>The low-frequency conductor wave equation gives inverse-square-root scaling.</p>"
+  "why": "<p>For a nonmagnetic good conductor with nearly real conductivity, neglect displacement current. With <span class=\"fl-inline\">e^{i(kz-\\omega t)}</span> this gives <span class=\"fl-inline\">k^2\\simeq i\\mu_0\\sigma\\omega</span>. The decaying root is <span class=\"fl-inline\">(1+i)\\sqrt{\\mu_0\\sigma\\omega/2}</span>. Its imaginary part is <span class=\"fl-inline\">1/\\delta</span>.</p>"
  },
  "MCQ-21": {
   "answer": "A",
   "page": 13,
-  "why": "<p>The passive propagation root attenuates the wave.</p>"
+  "why": "<p>A wave with <span class=\"fl-inline\">k=(1+i)/\\delta</span> has spatial factor <span class=\"fl-inline\">e^{iz/\\delta}e^{-z/\\delta}</span>. The first factor has magnitude one. At one skin depth the field magnitude falls to <span class=\"fl-inline\">1/e</span> of its value just inside the conductor.</p>"
  },
  "MCQ-22": {
   "answer": "B",
   "page": 13,
-  "why": "<p>Carriers must respond collisionally and conduction current must dominate displacement current.</p>"
+  "why": "<p>For <span class=\"fl-inline\">\\omega\\tau\\ll1</span> the Drude current is nearly in phase with the field and <span class=\"fl-inline\">\\sigma\\simeq\\sigma_0</span>. For <span class=\"fl-inline\">\\sigma\\gg\\epsilon_0\\omega</span> this current greatly exceeds vacuum displacement current. Both assumptions enter the simple nonmagnetic skin-depth formula.</p>"
  },
  "MCQ-23": {
   "answer": "A",
   "page": 14,
-  "why": "<p>Free-electron inertia produces a negative inverse-frequency-squared contribution.</p>"
+  "why": "<p>For <span class=\"fl-inline\">\\omega\\tau\\gg1</span> the Drude conductivity approaches <span class=\"fl-inline\">iNe^2/(m\\omega)</span>. Substitution into <span class=\"fl-inline\">\\epsilon_r=1+i\\sigma/(\\epsilon_0\\omega)</span> gives two factors of <span class=\"fl-inline\">i</span>. The free carriers contribute <span class=\"fl-inline\">-\\omega_p^2/\\omega^2</span> to the relative permittivity.</p>"
  },
  "MCQ-24": {
   "answer": "D",
   "page": 14,
-  "why": "<p>With positive permeability, negative real permittivity gives imaginary wave number.</p>"
+  "why": "<p>Below the plasma frequency, <span class=\"fl-inline\">1-\\omega_p^2/\\omega^2&lt;0</span>. The transverse dispersion <span class=\"fl-inline\">k^2=(\\omega^2-\\omega_p^2)/c^2</span> then gives imaginary <span class=\"fl-inline\">k</span>. The physical solution in the half-space decays away from the surface despite the absence of dissipative heating.</p>"
  },
  "MCQ-25": {
   "answer": "D",
   "page": 15,
-  "why": "<p>Loss smooths the ideal sign crossing and other electrons add response.</p>"
+  "why": "<p>In the ideal collisionless model the permittivity switches sign at a well-defined frequency. Collisions introduce an imaginary part, and bound-electron transitions contribute additional dispersion and loss. The measured reflectance then need not change abruptly at the bare plasma frequency.</p>"
  },
  "MCQ-26": {
   "answer": "B",
@@ -187,67 +187,67 @@ Feynman.add('2-32', 'answers', {
  "MCQ-38": {
   "answer": "D",
   "page": 23,
-  "why": "<p>Squaring gives n squared minus kappa squared plus two i n kappa. In the changed situation, <i>n<sup>2</sup>-κ<sup>2</sup></i>.</p>"
+  "why": "<p>The pure imaginary term contributes a real negative square because <span class=\"fl-inline\">i^2=-1</span>. Hence <span class=\"fl-inline\">\\operatorname{Re}\\epsilon_r=n^2-\\kappa^2</span>. The sum <span class=\"fl-inline\">n^2+\\kappa^2</span> would result from multiplying by the complex conjugate.</p>"
  },
  "MCQ-39": {
   "answer": "C",
   "page": 23,
-  "why": "<p>Molecular polarization contributions add before nonlinear conversion to index. In the changed situation, <i>(ñ<sup>2</sup>-1)/(ñ<sup>2</sup>+2)</i>.</p>"
+  "why": "<p>Write <span class=\"fl-inline\">A=\\sum_sN_s\\alpha_s</span>. The local-field equation gives <span class=\"fl-inline\">\\chi=A/(1-A/3)</span>. Insert <span class=\"fl-inline\">\\chi=\\widetilde n^2-1</span> and solve for <span class=\"fl-inline\">A/3</span>. The additive index function follows even when the individual indices do not add.</p>"
  },
  "MCQ-40": {
   "answer": "A",
   "page": 24,
-  "why": "<p>Additivity requires persistent molecular identities and an adequate local-field model. In the changed situation, Inferred component polarizability changes systematically with concentration.</p>"
+  "why": "<p>Use the measured index to infer <span class=\"fl-inline\">3(\\widetilde n^2-1)/(\\widetilde n^2+2)</span> at several compositions. After subtracting the known component's contribution and dividing by the other density, a significant systematic trend in the inferred polarizability contradicts the model.</p>"
  },
  "MCQ-41": {
   "answer": "D",
   "page": 24,
-  "why": "<p>Steady drift is force times relaxation time divided by mass, and current supplies a second charge. In the changed situation, The dc conductivity increases.</p>"
+  "why": "<p>The field accelerates carriers for a longer average time before their directed momentum relaxes. Since <span class=\"fl-inline\">\\sigma_0=Ne^2\\tau/m</span>, doubling <span class=\"fl-inline\">\\tau</span> doubles the dc conductivity and halves the resistivity.</p>"
  },
  "MCQ-42": {
   "answer": "C",
   "page": 25,
-  "why": "<p>Solving the relaxation equation gives the stated denominator. In the changed situation, <i>σ(ω) ≈ σ<sub>0</sub></i>.</p>"
+  "why": "<p>The expansion is <span class=\"fl-inline\">\\sigma_0(1+i\\omega\\tau+\\cdots)</span>. Collisions relax momentum on a time short compared with the field cycle. The current therefore follows the field closely and the leading conductivity is real.</p>"
  },
  "MCQ-43": {
   "answer": "A",
   "page": 26,
-  "why": "<p>Under the stated convention, group current with minus i omega epsilon zero E in Ampere-Maxwell law. In the changed situation, The imaginary signs of conductivity and permittivity change consistently.</p>"
+  "why": "<p>The phasors are conjugated. Both <span class=\"fl-inline\">\\sigma</span> and <span class=\"fl-inline\">\\epsilon_r</span> change the sign of their imaginary parts, and the explicit factor <span class=\"fl-inline\">+i</span> in the conversion formula becomes <span class=\"fl-inline\">-i</span>. The cycle-averaged heat production is unchanged.</p>"
  },
  "MCQ-44": {
   "answer": "D",
   "page": 26,
-  "why": "<p>Collective electron inertia and electric restoring force set the squared-frequency scale. In the changed situation, It doubles the plasma frequency.</p>"
+  "why": "<p>The restoring force per electron at a given displacement scales with <span class=\"fl-inline\">N</span>, hence the square of the frequency scales with <span class=\"fl-inline\">N</span>. Taking the square root of four gives a factor of two.</p>"
  },
  "MCQ-45": {
   "answer": "B",
   "page": 27,
-  "why": "<p>The low-frequency conductor wave equation gives inverse-square-root scaling. In the changed situation, Skin depth is halved.</p>"
+  "why": "<p>Skin depth varies as <span class=\"fl-inline\">\\omega^{-1/2}</span>. Multiplying ordinary frequency by four also multiplies angular frequency by four, so the field falls to <span class=\"fl-inline\">1/e</span> in half the original distance.</p>"
  },
  "MCQ-46": {
   "answer": "B",
   "page": 27,
-  "why": "<p>The passive propagation root attenuates the wave. In the changed situation, <i>e<sup>−2z/δ</sup></i>.</p>"
+  "why": "<p>Electric and magnetic field amplitudes both acquire the same decay factor. Their product in the time-averaged Poynting flux falls as <span class=\"fl-inline\">e^{-2z/\\delta}</span>. At <span class=\"fl-inline\">z=\\delta</span> the intensity fraction is about <span class=\"fl-inline\">0.135</span>.</p>"
  },
  "MCQ-47": {
   "answer": "D",
   "page": 28,
-  "why": "<p>Carriers must respond collisionally and conduction current must dominate displacement current. In the changed situation, Conduction current.</p>"
+  "why": "<p>The conduction amplitude is <span class=\"fl-inline\">\\sigma|E|</span> and the displacement amplitude is <span class=\"fl-inline\">\\omega\\epsilon_0|E|</span>. Their ratio is <span class=\"fl-inline\">\\sigma/(\\epsilon_0\\omega)\\gg1</span>. This is a relative estimate, so displacement current need not vanish exactly.</p>"
  },
  "MCQ-48": {
   "answer": "D",
   "page": 29,
-  "why": "<p>Free-electron inertia produces a negative inverse-frequency-squared contribution. In the changed situation, <i>ε<sub>r</sub></i> tends to one.</p>"
+  "why": "<p>The field changes so rapidly that the displacement of a free carrier at fixed field shrinks as <span class=\"fl-inline\">\\omega^{-2}</span>. The correction <span class=\"fl-inline\">-\\omega_p^2/\\omega^2</span> becomes small. Thus <span class=\"fl-inline\">\\epsilon_r</span> approaches one from below.</p>"
  },
  "MCQ-49": {
   "answer": "C",
   "page": 29,
-  "why": "<p>With positive permeability, negative real permittivity gives imaginary wave number. In the changed situation, The free-electron model permits propagation and approaches transparency.</p>"
+  "why": "<p>For <span class=\"fl-inline\">\\omega&gt;\\omega_p</span>, <span class=\"fl-inline\">k^2</span> is positive, so the bulk supports traveling waves. Far above the edge the index approaches one, which also reduces reflection at a vacuum interface. Real materials can have additional absorption bands.</p>"
  },
  "MCQ-50": {
   "answer": "A",
   "page": 30,
-  "why": "<p>Loss smooths the ideal sign crossing and other electrons add response. In the changed situation, The full complex permittivity rather than only the collisionless formula.</p>"
+  "why": "<p>Use the complex <span class=\"fl-inline\">\\epsilon_r(\\omega)</span> including damping and relevant bound transitions. Choose the passive root for <span class=\"fl-inline\">\\widetilde n</span> and apply the boundary conditions. At normal incidence from vacuum for a nonmagnetic half-space this gives</p><span class=\"fl-display\">\\mathcal R=\\left|\\frac{1-\\widetilde n}{1+\\widetilde n}\\right|^2.</span>"
  },
  "FRQ-01": {
   "page": 31,
