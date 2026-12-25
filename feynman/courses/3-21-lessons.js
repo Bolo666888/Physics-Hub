@@ -236,7 +236,7 @@ Feynman.add('3-21', 'lessons', [
     "heading": "Building the model"
    },
    {
-    "body": "<p>Pairing does not mean two tiny electrons orbit each other as a compact molecule; the pair size may exceed interparticle spacing and pairs overlap. Opposite momenta and correlated spins can create a bosonic collective degree of freedom. A state with a coherent phase gradient carries current. Resistance-free persistence depends on the gap and collective rigidity, not on an absence of all collisions.</p>",
+    "body": "<p>A conventional pair can correlate opposite momenta in a spin singlet. Two charges <span class=\"fl-inline\">-e</span> add to <span class=\"fl-inline\">-2e</span> even when their spin projections cancel. The pair size can exceed the mean distance between electrons, so many pairs overlap. The electronic state remains antisymmetric under electron exchange while the collective pair field can share a phase.</p><p>Take <span class=\"fl-inline\">\\rho_s</span> in pair-density units. Inserting the gauge-invariant velocity into the charge current gives</p><span class=\"fl-display\">\\mathbf J=\\frac{q\\rho_s}{m}(\\hbar\\nabla\\theta-q\\mathbf A).</span><p>A uniform phase gradient in a gauge with <span class=\"fl-inline\">\\mathbf A=0</span> can sustain a steady current. The excitation gap and collective rigidity suppress ordinary relaxation at subcritical currents. A phase slip can still let a finite ring leave a metastable state.</p>",
     "heading": "Derivation"
    },
    {
@@ -270,6 +270,12 @@ Feynman.add('3-21', 'lessons', [
     "heading": "Self-check",
     "kind": "check",
     "answer": "<p>The same current must be carried by half as many pairs per volume, so the speed doubles. The energy per pair quadruples while the number halves. Total kinetic energy and kinetic inductance therefore both double.</p>"
+   },
+   {
+    "heading": "Self-check - Which way do the pairs move?",
+    "kind": "check",
+    "body": "<p>At a point where <span class=\"fl-inline\">\\mathbf A=0</span>, the phase increases toward positive <span class=\"fl-inline\">x</span> with slope <span class=\"fl-inline\">k&gt;0</span>. What are the directions of pair motion and conventional current? If the slope doubles below the critical limit, how do the current and flow energy density change at fixed pair density?</p>",
+    "answer": "<p>The velocity <span class=\"fl-inline\">v_x=\\hbar k/m</span> points toward positive <span class=\"fl-inline\">x</span>. With pair charge <span class=\"fl-inline\">-2e</span>, <span class=\"fl-inline\">J_x=-2e\\rho_s v_x</span> points toward negative <span class=\"fl-inline\">x</span>. Doubling <span class=\"fl-inline\">k</span> doubles the current magnitude but quadruples the energy density <span class=\"fl-inline\">m\\rho_s v_x^2/2</span>.</p>"
    }
   ]
  },
@@ -286,7 +292,7 @@ Feynman.add('3-21', 'lessons', [
     "heading": "Building the model"
    },
    {
-    "body": "<p>Taking curl removes the phase gradient in a vortex-free simply connected region: ∇ <i>×</i> <b><i>v</i></b> <i>=-(q/m)</i> <b><i>B</i></b>. With <b><i>J</i></b> <i>=ρ<sub>s</sub>q</i> <b><i>v</i></b>, this gives ∇ <i>×</i> <b><i>J</i></b> <i>=-ρ<sub>s</sub>q<sup>2</sup></i> <b><i>B</i></b> <i>/m</i>. Combining with ∇ <i>×</i> <b><i>B</i></b> <i>=μ<sub>0</sub></i> <b><i>J</i></b> and ∇ <i>·</i> <b><i>B</i></b> <i>=0</i> produces the penetration equation. The official chapter may use a symbol proportional to inverse penetration length; here <i>λ<sub>L</sub></i> is explicitly a length.</p>",
+    "body": "<p>Take the curl of <span class=\"fl-inline\">m\\mathbf v=\\hbar\\nabla\\theta-q\\mathbf A</span> where the phase is smooth and the pair density is uniform. The curl of the gradient vanishes. Multiplying by <span class=\"fl-inline\">\\rho_s q</span> after dividing by <span class=\"fl-inline\">m</span> gives</p><span class=\"fl-display\">\\nabla\\times\\mathbf J=-\\frac{\\rho_s q^2}{m}\\mathbf B.</span><p>No choice of constant phase is needed for this step. In magnetostatics <span class=\"fl-inline\">\\nabla\\times\\mathbf B=\\mu_0\\mathbf J</span>. Curl again and use <span class=\"fl-inline\">\\nabla\\cdot\\mathbf B=0</span>.</p><span class=\"fl-display\">-\\nabla^2\\mathbf B=\\mu_0\\nabla\\times\\mathbf J.</span><p>The two minus signs yield the positive inverse-square coefficient in the penetration equation. Here <span class=\"fl-inline\">\\lambda_L</span> denotes a length. For a half-space the growing exponential is excluded by the bulk boundary condition.</p>",
     "heading": "Derivation"
    },
    {
@@ -320,6 +326,12 @@ Feynman.add('3-21', 'lessons', [
     "heading": "Self-check",
     "kind": "check",
     "answer": "<p>Here <span class=\"fl-inline\">a/\\lambda_L=0.10</span>, giving <span class=\"fl-inline\">1/\\cosh(0.10)\\simeq0.995</span>. A film thin compared with the penetration depth can admit nearly the full parallel field even while remaining superconducting. The geometry leaves no point deep within a screened bulk.</p>"
+   },
+   {
+    "heading": "Self-check - Finding a penetration depth",
+    "kind": "check",
+    "body": "<p>In a thick half-space the field at <span class=\"fl-inline\">x=90\\,\\mathrm{nm}</span> is one-eighth of its surface value. Infer <span class=\"fl-inline\">\\lambda_L</span> and the field fraction at <span class=\"fl-inline\">180\\,\\mathrm{nm}</span> under the same conditions.</p>",
+    "answer": "<p>The profile gives <span class=\"fl-inline\">e^{-90\\,\\mathrm{nm}/\\lambda_L}=1/8</span>. Taking logarithms yields <span class=\"fl-inline\">\\lambda_L=(90\\,\\mathrm{nm})/\\ln8\\simeq43.3\\,\\mathrm{nm}</span>. Doubling the depth squares the original fraction, giving <span class=\"fl-inline\">1/64</span>.</p>"
    }
   ]
  },
@@ -336,7 +348,7 @@ Feynman.add('3-21', 'lessons', [
     "heading": "Building the model"
    },
    {
-    "body": "<p>From <i>m</i> <b><i>v</i></b> <i>=</i>ℏ ∇ <i>θ-q</i> <b><i>A</i></b>, integrate around a closed material path. Single-valuedness supplies <i>∮</i> ∇ <i>θ· d</i> <b><i>l</i></b> <i>=2π n</i>, and Stokes' theorem gives <i>∮</i> <b><i>A</i></b> <i>· d</i> <b><i>l</i></b> <i>=Φ</i>. If the chosen contour lies where supercurrent is negligible, the circulation term vanishes and flux is quantized. Otherwise fluxoid, rather than bare flux, is the exactly quantized combination.</p>",
+    "body": "<p>Choose a contour on which the order parameter remains nonzero and a surface normal consistent with the traversal. The phase need only return modulo <span class=\"fl-inline\">2\\pi</span>, so <span class=\"fl-inline\">\\hbar\\oint\\nabla\\theta\\cdot d\\mathbf l=nh</span>. Stokes' theorem supplies <span class=\"fl-inline\">\\oint\\mathbf A\\cdot d\\mathbf l=\\Phi</span>. Dividing the integrated momentum equation by <span class=\"fl-inline\">q</span> gives the fluxoid</p><span class=\"fl-display\">\\Phi+\\frac{m}{q}\\oint\\mathbf v\\cdot d\\mathbf l=\\frac{nh}{q}.</span><p>The signed <span class=\"fl-inline\">n</span> tracks the chosen phase winding. For electron pairs the allowed spacing is <span class=\"fl-inline\">h/(2e)</span> in magnitude. Bare flux approaches these quantized values when the contour runs deep enough that the mechanical contribution vanishes. In a thin ring the current term can be substantial.</p>",
     "heading": "Derivation"
    },
    {
@@ -370,6 +382,12 @@ Feynman.add('3-21', 'lessons', [
     "heading": "Self-check",
     "kind": "check",
     "answer": "<p>The external field supplies half of the required fluxoid. The current becomes <span class=\"fl-inline\">\\Phi_0/(4L_g)</span>, producing an additional <span class=\"fl-inline\">\\Phi_0/4</span> of magnetic flux. The total flux is <span class=\"fl-inline\">3\\Phi_0/4</span>. Adding <span class=\"fl-inline\">L_kI=\\Phi_0/4</span> recovers the quantized fluxoid.</p>"
+   },
+   {
+    "heading": "Self-check - Equal energy, opposite currents",
+    "kind": "check",
+    "body": "<p>A ring of total inductance <span class=\"fl-inline\">L</span> obeys <span class=\"fl-inline\">I_N=(N\\Phi_0-\\Phi_{\\rm ext})/L</span>. Use the positive flux label <span class=\"fl-inline\">N</span>. At <span class=\"fl-inline\">\\Phi_{\\rm ext}=\\Phi_0/2</span>, compare the <span class=\"fl-inline\">N=0</span> and <span class=\"fl-inline\">N=1</span> currents and their stored energies. Which branch becomes lower if the applied flux increases slightly?</p>",
+    "answer": "<p>The currents are <span class=\"fl-inline\">-\\Phi_0/(2L)</span> and <span class=\"fl-inline\">+\\Phi_0/(2L)</span>. Both give <span class=\"fl-inline\">LI_N^2/2=\\Phi_0^2/(8L)</span>. On increasing the applied flux, the magnitude decreases for <span class=\"fl-inline\">N=1</span> and increases for <span class=\"fl-inline\">N=0</span>. The <span class=\"fl-inline\">N=1</span> branch becomes lower in energy, though switching can still require crossing a barrier.</p>"
    }
   ]
  },
@@ -386,7 +404,7 @@ Feynman.add('3-21', 'lessons', [
     "heading": "Building the model"
    },
    {
-    "body": "<p>The current identifies <b><i>v</i></b> <i>=(</i>ℏ ∇ <i>θ-q</i> <b><i>A</i></b> <i>)/m</i>. The imaginary part controls density transport; the real part controls phase evolution. Differentiating the velocity and using electromagnetic definitions gives Lorentz force plus the density-gradient correction Q. The convective derivative follows a moving fluid element rather than a fixed point. Additional interaction or compressibility terms can supply an equation of state.</p>",
+    "body": "<p>Put <span class=\"fl-inline\">R=\\sqrt\\rho</span> and <span class=\"fl-inline\">\\mathbf v=(\\hbar\\nabla\\theta-q\\mathbf A)/m</span>. The imaginary part of the wave equation gives</p><span class=\"fl-display\">\\partial_t R+\\mathbf v\\cdot\\nabla R=-\\tfrac12 R\\,\\nabla\\cdot\\mathbf v.</span><p>Multiply by <span class=\"fl-inline\">2R</span> and substitute <span class=\"fl-inline\">2R\\nabla R=\\nabla\\rho</span>. The resulting equation <span class=\"fl-inline\">\\partial_t\\rho+\\mathbf v\\cdot\\nabla\\rho=-\\rho\\,\\nabla\\cdot\\mathbf v</span> is exactly the continuity equation above.</p><p>The real part controls phase evolution. Its gradient supplies the acceleration following a moving element, including a force from spatial changes in <span class=\"fl-inline\">Q</span>. In an interacting model, a density-dependent chemical potential supplies an additional force and sets the compressibility.</p>",
     "heading": "Derivation"
    },
    {
@@ -424,6 +442,12 @@ Feynman.add('3-21', 'lessons', [
     "heading": "Self-check",
     "kind": "check",
     "answer": "<p>At <span class=\"fl-inline\">x=a</span> the acceleration is proportional to <span class=\"fl-inline\">1/a^3</span>, so it falls by a factor of eight. At a fixed nonzero <span class=\"fl-inline\">x</span> it scales as <span class=\"fl-inline\">1/a^4</span> and falls by a factor of sixteen. The first comparison moves the observation point too.</p>"
+   },
+   {
+    "heading": "Self-check - A flow that speeds up without changing in time",
+    "kind": "check",
+    "body": "<p>In a one-dimensional steady channel let <span class=\"fl-inline\">v(x)=v_0(1+x/L)</span> for <span class=\"fl-inline\">x\\ge0</span>, with <span class=\"fl-inline\">v_0,L&gt;0</span> and entrance density <span class=\"fl-inline\">\\rho_0</span>. Use continuity to find the density and the convective derivative to find the acceleration at <span class=\"fl-inline\">x=L</span>.</p>",
+    "answer": "<p>Steady continuity makes <span class=\"fl-inline\">\\rho v=\\rho_0v_0</span>, so <span class=\"fl-inline\">\\rho(x)=\\rho_0/(1+x/L)</span> and the density at <span class=\"fl-inline\">L</span> is <span class=\"fl-inline\">\\rho_0/2</span>. Although <span class=\"fl-inline\">\\partial_t v=0</span>, a moving element samples different speeds. At <span class=\"fl-inline\">L</span> the acceleration is <span class=\"fl-inline\">v\\,dv/dx=2v_0^2/L</span>.</p>"
    }
   ]
  },
