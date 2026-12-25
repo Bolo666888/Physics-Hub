@@ -709,19 +709,22 @@ Feynman.add('1-46', 'practice', {
    "id": "FRQ-16",
    "page": 17,
    "title": "Simulation audit",
-   "prompt": "<p><b>(a) (3 points)</b> List four time series or statistics needed to distinguish drift from equilibrium diffusion.</p><p><b>(b) (3 points)</b> State equilibrium tests for a numerical ratchet model.</p><p><b>(c) (3 points)</b> Explain what goes wrong if damping is added without noise.</p><p><b>(d) (3 points)</b> Design a control that identifies a hidden temperature or chemical gradient.</p>"
+   "prompt": "<p>A simulation appears to show a ratchet rotating steadily.</p><p><b>(a) (3 points)</b> Specify at least four statistics that distinguish mean rotation from diffusion.</p><p><b>(b) (3 points)</b> Give equilibrium tests at equal bath temperatures and zero load.</p><p><b>(c) (3 points)</b> Explain the error of adding damping without noise.</p><p><b>(d) (3 points)</b> Design a control for a hidden thermal or chemical drive and describe its predicted outcome.</p>",
+   "section": "2"
   },
   {
    "id": "FRQ-17",
    "page": 17,
    "title": "Driven Brownian motor",
-   "prompt": "<p><b>(a) (3 points)</b> Name three resources that can drive a Brownian motor.</p><p><b>(b) (3 points)</b> Explain why a static asymmetric potential plus one equilibrium bath is insufficient.</p><p><b>(c) (3 points)</b> A fuel cycle supplies <i>25kT</i> and delivers <i>15kT</i> of work. Find ledger efficiency and remaining free-energy loss.</p><p><b>(d) (3 points)</b> State what must be measured to claim complete thermodynamic consistency.</p>"
+   "prompt": "<p>Consider a molecular motor in a thermal environment.</p><p><b>(a) (3 points)</b> Name three possible maintained driving resources.</p><p><b>(b) (3 points)</b> Explain why a static asymmetric potential in one equilibrium bath is insufficient.</p><p><b>(c) (3 points)</b> At fixed <span class=\"fl-inline\">T</span>, a cycle consumes chemical free energy <span class=\"fl-inline\">25k_BT</span> and delivers <span class=\"fl-inline\">15k_BT</span> in mechanical work. Find the efficiency and remaining free-energy budget. Assume no other useful output or storage.</p><p><b>(d) (3 points)</b> State how to check the full thermodynamic accounting experimentally.</p>",
+   "section": "2"
   },
   {
    "id": "FRQ-18",
    "page": 17,
    "title": "Retarded fields and low-entropy past",
-   "prompt": "<p><b>(a) (3 points)</b> Explain why retarded fields are usually selected in radiation problems.</p><p><b>(b) (3 points)</b> Explain why Maxwell's equations do not by themselves provide the thermodynamic arrow.</p><p><b>(c) (3 points)</b> Contrast a local equilibrium fluctuation origin of current order with a low-entropy past.</p><p><b>(d) (3 points)</b> State what new astronomical observations imply in the lecture's argument.</p>"
+   "prompt": "<p><b>(a) (3 points)</b> Explain the boundary conditions behind using retarded fields in a radiation problem.</p><p><b>(b) (3 points)</b> Explain why Maxwell's equations alone do not select a thermodynamic arrow.</p><p><b>(c) (3 points)</b> Compare a small local fluctuation out of equilibrium with a common low-entropy past as explanations for present order.</p><p><b>(d) (3 points)</b> In the lecture's argument, how could observations beyond the region already examined discriminate between these pictures?</p>",
+   "section": "5"
   },
   {
    "id": "FRQ-19",
