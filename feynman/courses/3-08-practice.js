@@ -3,57 +3,62 @@ Feynman.add('3-08', 'practice', {
   {
    "id": "MCQ-01",
    "page": 4,
-   "prompt": "<p>For a preparation <i>|ψ</i>⟩ and outcome test <i>|φ</i>⟩, which ordered inner product is the transition amplitude?</p>",
+   "prompt": "<p>For preparation <span class=\"fl-inline\">|\\psi\\rangle</span> and a test of outcome <span class=\"fl-inline\">|\\phi\\rangle</span>, which ordered inner product gives the transition amplitude?</p>",
    "choices": [
-    "⟨<i>ψ|φ</i>⟩ without conjugation",
-    "<i>|</i>⟨<i>φ|ψ</i>⟩<i>|</i>",
-    "⟨<i>φ|ψ</i>⟩",
-    "⟨<i>ψ|ψ</i>⟩<i>+</i>⟨<i>φ|φ</i>⟩"
-   ]
+    "<span class=\"fl-inline\">\\langle\\psi|\\phi\\rangle</span>",
+    "<span class=\"fl-inline\">|\\langle\\phi|\\psi\\rangle|</span>",
+    "<span class=\"fl-inline\">\\langle\\phi|\\psi\\rangle</span>",
+    "<span class=\"fl-inline\">\\langle\\psi|\\psi\\rangle+\\langle\\phi|\\phi\\rangle</span>"
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-02",
    "page": 4,
-   "prompt": "<p>What is the norm of a normalized ket?</p>",
+   "prompt": "<p>What is the squared norm of a normalized ket?</p>",
    "choices": [
-    "⟨<i>ψ|ψ</i>⟩<i>=1</i>",
+    "<span class=\"fl-inline\">\\langle\\psi|\\psi\\rangle=1</span>",
     "It equals an arbitrary complex phase.",
     "It must be zero because bras and kets cancel.",
     "It equals the Hilbert-space dimension."
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-03",
    "page": 4,
    "prompt": "<p>Which relation expresses completeness of an orthonormal discrete basis?</p>",
    "choices": [
-    "<i>Σ<sub>i</sub>|i</i>⟩<i>=I</i>",
-    "<i>Σ<sub>i</sub>|i</i>⟩⟨ <i>i|=I</i>",
-    "<i>Σ<sub>i</sub></i>⟨ <i>i|i</i>⟩<i>=1</i> for every dimension",
-    "<i>|i</i>⟩⟨ <i>j|=0</i> for all indices"
-   ]
+    "<span class=\"fl-inline\">\\sum_i|i\\rangle=I</span>",
+    "<span class=\"fl-inline\">\\sum_i|i\\rangle\\langle i|=I</span>",
+    "<span class=\"fl-inline\">\\sum_i\\langle i|i\\rangle=1</span> in every dimension",
+    "<span class=\"fl-inline\">|i\\rangle\\langle j|=0</span> for all indices"
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-04",
    "page": 4,
-   "prompt": "<p>If <i>C<sub>i</sub>=</i>⟨ <i>i|ψ</i>⟩, what is the probability of basis outcome <i>i</i>?</p>",
+   "prompt": "<p>For a normalized state, let <span class=\"fl-inline\">C_i=\\langle i|\\psi\\rangle</span> in an orthonormal basis. Which expression gives the probability of outcome <span class=\"fl-inline\">i</span>?</p>",
    "choices": [
-    "<i>C<sub>i</sub><sup>2</sup></i> even when complex",
-    "<i>C<sub>i</sub></i>",
-    "<i>1-C<sub>i</sub></i>",
-    "<i>|C<sub>i</sub>|<sup>2</sup></i>"
-   ]
+    "<span class=\"fl-inline\">C_i^2</span>",
+    "<span class=\"fl-inline\">C_i</span>",
+    "<span class=\"fl-inline\">1-C_i</span>",
+    "<span class=\"fl-inline\">|C_i|^2</span>"
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-05",
    "page": 5,
-   "prompt": "<p>For component columns <i>C</i> and <i>D</i>, which inner product is correct?</p>",
+   "prompt": "<p>The prepared ket <span class=\"fl-inline\">|\\psi\\rangle</span> has column <span class=\"fl-inline\">C</span> and the tested ket <span class=\"fl-inline\">|\\phi\\rangle</span> has column <span class=\"fl-inline\">D</span>. What is <span class=\"fl-inline\">\\langle\\phi|\\psi\\rangle</span> for general complex components?</p>",
    "choices": [
-    "<i>D<sup>T</sup>C</i> in every complex problem",
-    "<i>C</i><sup>†</sup> <i>D</i> with no change in meaning",
-    "<i>D</i><sup>†</sup> <i>C=Σ<sub>i</sub>D<sub>i</sub><sup>*</sup>C<sub>i</sub></i>",
-    "<i>Σ<sub>i</sub>|D<sub>i</sub>C<sub>i</sub>|</i>"
-   ]
+    "<span class=\"fl-inline\">D^{\\mathsf T}C</span>",
+    "<span class=\"fl-inline\">C^\\dagger D</span>",
+    "<span class=\"fl-inline\">D^\\dagger C=\\sum_i D_i^*C_i</span>",
+    "<span class=\"fl-inline\">\\sum_i|D_iC_i|</span>"
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-06",
@@ -278,57 +283,62 @@ Feynman.add('3-08', 'practice', {
   {
    "id": "MCQ-26",
    "page": 9,
-   "prompt": "<p>If the preparation and tested outcome are exchanged, what is the new amplitude?</p>",
+   "prompt": "<p>If <span class=\"fl-inline\">\\langle\\phi|\\psi\\rangle</span> is the initial overlap, what is the amplitude when the preparation and tested outcome are exchanged?</p>",
    "choices": [
-    "The same amplitude rather than its conjugate.",
-    "⟨<i>ψ|φ</i>⟩<i>=</i>⟨<i>φ|ψ</i>⟩<i><sup>*</sup></i>",
+    "It is always the unchanged original amplitude.",
+    "<span class=\"fl-inline\">\\langle\\psi|\\phi\\rangle=\\langle\\phi|\\psi\\rangle^*</span>",
     "The negative of the amplitude for every pair of states.",
     "A real number independent of the states."
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-27",
    "page": 9,
-   "prompt": "<p>A ket is multiplied by <i>e<sup>iα</sup></i>. What happens to its norm?</p>",
+   "prompt": "<p>A normalized ket is multiplied by <span class=\"fl-inline\">e^{i\\alpha}</span> with real <span class=\"fl-inline\">\\alpha</span>. What happens to its norm?</p>",
    "choices": [
     "It remains one.",
     "It doubles.",
-    "It acquires the phase <i>e<sup>iα</sup></i>.",
+    "It acquires the phase <span class=\"fl-inline\">e^{i\\alpha}</span>.",
     "It becomes zero."
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-28",
    "page": 9,
-   "prompt": "<p>When <i>Σ<sub>i</sub>|i</i>⟩⟨ <i>i|</i> acts on an arbitrary ket <i>|ψ</i>⟩, which reconstructed expression results?</p>",
+   "prompt": "<p>When the complete projector sum <span class=\"fl-inline\">\\sum_i|i\\rangle\\langle i|</span> acts on <span class=\"fl-inline\">|\\psi\\rangle</span>, which reconstruction results?</p>",
    "choices": [
     "Only the largest basis component survives.",
     "The ket becomes the identity operator.",
     "Every component is replaced by its absolute square.",
-    "<i>|ψ</i>⟩<i>=Σ<sub>i</sub>|i</i>⟩⟨ <i>i|ψ</i>⟩"
-   ]
+    "<span class=\"fl-inline\">|\\psi\\rangle=\\sum_i|i\\rangle\\langle i|\\psi\\rangle</span>"
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-29",
    "page": 9,
-   "prompt": "<p>A unitary basis change is made. What happens to the component list?</p>",
+   "prompt": "<p>A state and a fixed physical measurement are rewritten in another orthonormal basis. What happens to the components and probabilities?</p>",
    "choices": [
-    "It changes, while correctly computed probabilities for a specified physical measurement remain invariant.",
-    "It remains numerically identical.",
+    "Components can change while the probabilities for the specified measurement stay invariant.",
+    "The components must be numerically identical.",
     "It becomes a basis-independent list of probabilities.",
     "It loses normalization."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-30",
    "page": 10,
-   "prompt": "<p>All components happen to be real. Which simplification is allowed?</p>",
+   "prompt": "<p>For two real component columns <span class=\"fl-inline\">C,D</span> in an orthonormal basis, which simplification is justified?</p>",
    "choices": [
-    "The Hermitian rule may be discarded permanently.",
-    "The transpose must be replaced by an absolute value.",
-    "The overlap becomes independent of component order.",
-    "The conjugation becomes numerically invisible, though the Hermitian-inner-product rule remains the reason."
-   ]
+    "Transpose alone will now work after any later complex basis change.",
+    "Every component can be replaced by its magnitude.",
+    "Real component columns must be mutually orthogonal.",
+    "<span class=\"fl-inline\">D^\\dagger C</span> can be evaluated as <span class=\"fl-inline\">D^{\\mathsf T}C</span> for these columns."
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-31",

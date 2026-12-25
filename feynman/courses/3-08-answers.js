@@ -2,7 +2,7 @@ Feynman.add('3-08', 'answers', {
  "MCQ-01": {
   "answer": "C",
   "page": 3,
-  "why": "<p>The outcome bra acts on the prepared ket in that order.</p>",
+  "why": "<p>The preparation supplies the ket on the right. Testing a normalized outcome <span class=\"fl-inline\">|\\phi\\rangle</span> supplies its bra on the left, so the complex amplitude is <span class=\"fl-inline\">\\langle\\phi|\\psi\\rangle</span>. A definite outcome in the same state gives unit amplitude, while an orthogonal outcome gives zero.</p>",
   "other": {
    "A": "<p>The reversed overlap is generally the complex conjugate.</p>",
    "B": "<p>This is a magnitude, not the complex amplitude.</p>",
@@ -12,7 +12,7 @@ Feynman.add('3-08', 'answers', {
  "MCQ-02": {
   "answer": "A",
   "page": 3,
-  "why": "<p>Normalization gives unit self-overlap.</p>",
+  "why": "<p>The squared norm is the self-overlap. In an orthonormal basis it is a sum of nonnegative real terms,</p><span class=\"fl-display\">\\|\\psi\\|^2=\\langle\\psi|\\psi\\rangle=\\sum_i|C_i|^2.</span><p>Normalization sets this sum to one. The norm is the nonnegative square root and is also one, independent of the basis dimension.</p>",
   "other": {
    "B": "<p>A norm is real and phase independent.</p>",
    "C": "<p>A nonzero state cannot have zero norm.</p>",
@@ -22,7 +22,7 @@ Feynman.add('3-08', 'answers', {
  "MCQ-03": {
   "answer": "B",
   "page": 3,
-  "why": "<p>The sum of basis projectors acts as the identity.</p>",
+  "why": "<p>The operator <span class=\"fl-inline\">|i\\rangle\\langle i|</span> keeps only component <span class=\"fl-inline\">i</span>. Apply the sum of these projectors to any basis ket <span class=\"fl-inline\">|j\\rangle</span>. Orthonormality gives</p><span class=\"fl-display\">\\sum_i |i\\rangle\\langle i|j\\rangle=\\sum_i |i\\rangle\\delta_{ij}=|j\\rangle.</span><p>The sum acts as the identity on every basis ket, hence on every state in the space.</p>",
   "other": {
    "A": "<p>Kets alone cannot form the identity operator.</p>",
    "C": "<p>The sum equals the dimension, not generally one.</p>",
@@ -32,7 +32,7 @@ Feynman.add('3-08', 'answers', {
  "MCQ-04": {
   "answer": "D",
   "page": 4,
-  "why": "<p>The Born rule uses the absolute square.</p>",
+  "why": "<p>The coefficient <span class=\"fl-inline\">C_i=\\langle i|\\psi\\rangle</span> is an amplitude. Multiply by its complex conjugate to obtain <span class=\"fl-inline\">P_i=C_i^*C_i=|C_i|^2</span>. For <span class=\"fl-inline\">C_i=i/2</span> the probability is <span class=\"fl-inline\">1/4</span> and the ordinary square would incorrectly give <span class=\"fl-inline\">-1/4</span>.</p>",
   "other": {
    "A": "<p>A plain square can be complex.</p>",
    "B": "<p>An amplitude is not itself a probability.</p>",
@@ -42,7 +42,7 @@ Feynman.add('3-08', 'answers', {
  "MCQ-05": {
   "answer": "C",
   "page": 4,
-  "why": "<p>The bra associated with the first state conjugates its components.</p>",
+  "why": "<p>To form <span class=\"fl-inline\">\\langle\\phi|\\psi\\rangle</span>, convert the tested state’s column <span class=\"fl-inline\">D</span> into a row and conjugate it. Then</p><span class=\"fl-display\">\\langle\\phi|\\psi\\rangle=D^\\dagger C=\\sum_iD_i^* C_i.</span><p>As a check, choosing <span class=\"fl-inline\">D=C</span> produces the nonnegative squared norm.</p>",
   "other": {
    "A": "<p>Transpose alone misses conjugation.</p>",
    "B": "<p>This reverses the ordered amplitude.</p>",
@@ -252,7 +252,7 @@ Feynman.add('3-08', 'answers', {
  "MCQ-26": {
   "answer": "B",
   "page": 11,
-  "why": "<p>Conjugate symmetry fixes the reversed amplitude.</p>",
+  "why": "<p>Swapping the two states conjugates the overlap. If the original value is <span class=\"fl-inline\">(1+i)/2</span>, the new one is <span class=\"fl-inline\">(1-i)/2</span>. Both absolute squares are <span class=\"fl-inline\">1/2</span>, but the amplitudes have different phases.</p>",
   "other": {
    "A": "<p>Reversal conjugates an ordered complex overlap.</p>",
    "C": "<p>No universal minus sign follows.</p>",
@@ -262,7 +262,7 @@ Feynman.add('3-08', 'answers', {
  "MCQ-27": {
   "answer": "A",
   "page": 12,
-  "why": "<p>The bra acquires the conjugate phase, so the factors cancel.</p>",
+  "why": "<p>Multiplying the ket by <span class=\"fl-inline\">e^{i\\alpha}</span> changes the bra by <span class=\"fl-inline\">e^{-i\\alpha}</span>. In the resulting overlap,</p><span class=\"fl-display\">\\langle\\psi'|\\psi'\\rangle=e^{-i\\alpha}e^{i\\alpha}\\langle\\psi|\\psi\\rangle=1.</span><p>The state is still normalized for every real <span class=\"fl-inline\">\\alpha</span>.</p>",
   "other": {
    "B": "<p>A ket phase and bra conjugate phase cancel.</p>",
    "C": "<p>Norm is phase invariant.</p>",
@@ -272,7 +272,7 @@ Feynman.add('3-08', 'answers', {
  "MCQ-28": {
   "answer": "D",
   "page": 12,
-  "why": "<p>Completeness reconstructs the ket from projection components.</p>",
+  "why": "<p>Each bra produces the coefficient <span class=\"fl-inline\">\\langle i|\\psi\\rangle</span>, and multiplying by the corresponding ket restores its direction. For example, components <span class=\"fl-inline\">(1,i)/\\sqrt2</span> reconstruct <span class=\"fl-inline\">(|1\\rangle+i|2\\rangle)/\\sqrt2</span>. Replacing them by the probabilities <span class=\"fl-inline\">(1/2,1/2)</span> would lose the relative phase.</p>",
   "other": {
    "A": "<p>Completeness reconstructs every component.</p>",
    "B": "<p>The result is a ket, not an operator.</p>",
@@ -282,7 +282,7 @@ Feynman.add('3-08', 'answers', {
  "MCQ-29": {
   "answer": "A",
   "page": 13,
-  "why": "<p>Components are coordinates tied to the basis.</p>",
+  "why": "<p>Under a passive unitary change the component columns of the state and the detector both transform. If they are <span class=\"fl-inline\">C</span> and <span class=\"fl-inline\">D</span>, respectively, then</p><span class=\"fl-display\">(UD)^\\dagger(UC)=D^\\dagger U^\\dagger U C=D^\\dagger C.</span><p>Hence a change in the coordinate lists need not produce any change in measured probabilities.</p>",
   "other": {
    "B": "<p>Coordinates change under a basis rotation.</p>",
    "C": "<p>Components are not intrinsic probabilities.</p>",
@@ -292,11 +292,11 @@ Feynman.add('3-08', 'answers', {
  "MCQ-30": {
   "answer": "D",
   "page": 13,
-  "why": "<p>Real entries are a special case of the complex formula.</p>",
+  "why": "<p>For real components, <span class=\"fl-inline\">D_i^*=D_i</span> and hence <span class=\"fl-inline\">D^\\dagger C=D^{\\mathsf T}C</span>. Negative signs still matter. The real columns <span class=\"fl-inline\">(1,1)/\\sqrt2</span> and <span class=\"fl-inline\">(1,-1)/\\sqrt2</span> have zero overlap, although their component magnitudes coincide.</p>",
   "other": {
    "A": "<p>The complex rule remains conceptually required.</p>",
    "B": "<p>Absolute values destroy phase information.</p>",
-   "C": "<p>Order remains conjugate related.</p>"
+   "C": "<p>A real unit column has overlap one with itself. Reality alone places no orthogonality constraint on two vectors.</p>"
   }
  },
  "MCQ-31": {
