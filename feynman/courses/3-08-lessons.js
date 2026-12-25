@@ -35,6 +35,17 @@ Feynman.add('3-08', 'lessons', [
    {
     "body": "<p>Complex state vectors organize polarization, spin, molecular levels, interferometers, quantum information, and every basis-dependent amplitude table.</p><p><b>Transfer task.</b> Starting from Amplitudes and vectors, change one apparatus setting or one model parameter in this application: Complex state vectors organize polarization, spin, molecular levels, interferometers, quantum information, and every basis-dependent amplitude table. Predict first which amplitude or matrix element changes, then which probability changes, and finally which recorded frequency would reveal it. This sequence turns the section into a reusable method rather than an isolated formula.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/3-08T-05-20.webp\" alt=\"State Vectors · basis 1 · basis 2 · state vector · components · complex amplitudes · a ket is an abstract vector; basis amplitudes are its coordinates\"></button><figcaption>Complex state vectors, rays, bras, and ordered projection amplitudes.</figcaption></figure>",
     "heading": "Applications"
+   },
+   {
+    "body": "<p>Two normalized preparation vectors obey <span class=\"fl-inline\">\\langle a|b\\rangle=(1+i)/2</span>. A perfect filter for <span class=\"fl-inline\">|a\\rangle</span> is placed in the beam. What fraction of particles from <span class=\"fl-inline\">|b\\rangle</span> also passes it? Construct the part of <span class=\"fl-inline\">|b\\rangle</span> that the filter removes.</p><p>The transmission probability is the squared length of the projection onto <span class=\"fl-inline\">a</span>.</p><span class=\"fl-display\">|\\langle a|b\\rangle|^2=|1+i|^2/4=1/2.</span><p>Subtract the parallel component to get <span class=\"fl-inline\">|r\\rangle=|b\\rangle-|a\\rangle(1+i)/2</span>. Its overlap with <span class=\"fl-inline\">a</span> vanishes, and its squared norm is <span class=\"fl-inline\">1-1/2=1/2</span>. Thus <span class=\"fl-inline\">\\sqrt2\\,|r\\rangle</span> is a normalized state that this filter rejects with certainty. The original <span class=\"fl-inline\">|b\\rangle</span> has a component in both channels.</p>",
+    "heading": "Worked example - Can a filter distinguish two nonorthogonal states perfectly?",
+    "kind": "example"
+   },
+   {
+    "body": "<p>Could an ideal lossless device first send <span class=\"fl-inline\">|a\\rangle</span> and <span class=\"fl-inline\">|b\\rangle</span> into two orthogonal states of the full apparatus with certainty? Use the inner product.</p>",
+    "heading": "Self-check",
+    "kind": "check",
+    "answer": "<p>A unitary device preserves <span class=\"fl-inline\">\\langle Ua|Ub\\rangle=\\langle a|b\\rangle</span>. The initial overlap is nonzero, while orthogonal records would have zero overlap. No unitary mapping with the apparatus initially in the same state can implement that perfect deterministic separation.</p>"
    }
   ]
  },
@@ -74,6 +85,17 @@ Feynman.add('3-08', 'lessons', [
    {
     "body": "<p>Basis resolution underlies matrix mechanics, spectral decomposition, numerical diagonalization, quantum tomography, and changes between position, momentum, spin, and molecular-orbital descriptions.</p><p><b>Transfer task.</b> Starting from Resolving state vectors, change one apparatus setting or one model parameter in this application: Basis resolution underlies matrix mechanics, spectral decomposition, numerical diagonalization, quantum tomography, and changes between position, momentum, spin, and molecular-orbital descriptions. Predict first which amplitude or matrix element changes, then which probability changes, and finally which recorded frequency would reveal it. This sequence turns the section into a reusable method rather than an isolated formula.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/3-08T-07-18.webp\" alt=\"Basis Resolution · state · Resolution · sum of projections · completeness reconstructs a state from its projections on an orthonormal basis\"></button><figcaption>A complete basis resolves one abstract ket into coordinate amplitudes and reconstructs it.</figcaption></figure>",
     "heading": "Applications"
+   },
+   {
+    "body": "<p>In a three-dimensional space a proposed resolution of the identity uses <span class=\"fl-inline\">|u\\rangle=(|1\\rangle+|2\\rangle)/\\sqrt2</span> and <span class=\"fl-inline\">|v\\rangle=(|1\\rangle-|2\\rangle)/\\sqrt2</span>. Apply it to <span class=\"fl-inline\">|\\psi\\rangle=(|1\\rangle+i|2\\rangle+2|3\\rangle)/\\sqrt6</span>.</p><p>The two overlaps are <span class=\"fl-inline\">(1+i)/\\sqrt{12}</span> and <span class=\"fl-inline\">(1-i)/\\sqrt{12}</span>. Adding their squared magnitudes gives <span class=\"fl-inline\">1/3</span>, although the input was normalized. Reconstruct the vector carried by those outcomes.</p><span class=\"fl-display\">|u\\rangle\\langle u|\\psi\\rangle+|v\\rangle\\langle v|\\psi\\rangle=\\frac{|1\\rangle+i|2\\rangle}{\\sqrt6}.</span><p>The omitted <span class=\"fl-inline\">|3\\rangle</span> component has probability <span class=\"fl-inline\">4/6=2/3</span>. The pair is orthonormal and complete only within its own two-dimensional span. Adding the third projector restores the full identity.</p>",
+    "heading": "Worked example - Diagnosing a missing basis vector",
+    "kind": "example"
+   },
+   {
+    "body": "<p>If a device discards the third channel and keeps the other two coherent, what normalized state describes the transmitted particles? What was the success probability?</p>",
+    "heading": "Self-check",
+    "kind": "check",
+    "answer": "<p>The surviving vector has norm <span class=\"fl-inline\">\\sqrt{1/3}</span>. Dividing by it gives <span class=\"fl-inline\">(|1\\rangle+i|2\\rangle)/\\sqrt2</span>. This normalization describes the survivors. The probability of entering that ensemble remains <span class=\"fl-inline\">1/3</span> of the original beam.</p>"
    }
   ]
  },
@@ -113,6 +135,17 @@ Feynman.add('3-08', 'lessons', [
    {
     "body": "<p>Model-space choice controls atomic structure, molecular chemistry, condensed-matter approximations, quantum-field calculations, and scalable quantum simulation.</p><p><b>Transfer task.</b> Starting from What are the base states of the world?, change one apparatus setting or one model parameter in this application: Model-space choice controls atomic structure, molecular chemistry, condensed-matter approximations, quantum-field calculations, and scalable quantum simulation. Predict first which amplitude or matrix element changes, then which probability changes, and finally which recorded frequency would reveal it. This sequence turns the section into a reusable method rather than an isolated formula.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/3-08T-09-17.webp\" alt=\"Base States World · world state · particles fields apparatus · configuration occupation outcome · a useful basis is a complete list of mutually exclusive alternatives\"></button><figcaption>Useful bases change with degrees of freedom, energy scale, and experimental question.</figcaption></figure>",
     "heading": "Applications"
+   },
+   {
+    "body": "<p>Two two-level systems have joint state <span class=\"fl-inline\">(|00\\rangle+|11\\rangle)/\\sqrt2</span>. Could it be written as one state of A multiplied by one state of B? Try the most general product <span class=\"fl-inline\">(a|0\\rangle+b|1\\rangle)(c|0\\rangle+d|1\\rangle)</span>.</p><p>Matching coefficients requires</p><span class=\"fl-display\">ac=bd=1/\\sqrt2,\\qquad ad=bc=0.</span><p>The first condition requires all four numbers to be nonzero, contradicting the second. The state is entangled. In the product basis each subsystem separately gives equal probabilities for zero and one, while their joint results agree on every trial.</p>",
+    "heading": "Worked example - Recognizing when separate state descriptions fail",
+    "kind": "example"
+   },
+   {
+    "body": "<p>A source instead chooses <span class=\"fl-inline\">|00\\rangle</span> or <span class=\"fl-inline\">|11\\rangle</span> by a fair coin. What measurement distinguishes that mixture from the coherent state?</p>",
+    "heading": "Self-check",
+    "kind": "check",
+    "answer": "<p>Analyze both systems in the <span class=\"fl-inline\">|\\pm\\rangle=(|0\\rangle\\pm|1\\rangle)/\\sqrt2</span> basis. The coherent state becomes <span class=\"fl-inline\">(|++\\rangle+|--\\rangle)/\\sqrt2</span> and still gives perfect agreement. Each product preparation in the mixture gives independent equal chances in this basis, so agreement occurs half the time.</p>"
    }
   ]
  },
@@ -152,6 +185,17 @@ Feynman.add('3-08', 'lessons', [
    {
     "body": "<p>Propagators describe gates, scattering, spectroscopy, control pulses, molecular dynamics, and the reconstruction of histories through intermediate completeness relations.</p><p><b>Transfer task.</b> Starting from How states change with time, change one apparatus setting or one model parameter in this application: Propagators describe gates, scattering, spectroscopy, control pulses, molecular dynamics, and the reconstruction of histories through intermediate completeness relations. Predict first which amplitude or matrix element changes, then which probability changes, and finally which recorded frequency would reveal it. This sequence turns the section into a reusable method rather than an isolated formula.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/3-08T-11-16.webp\" alt=\"Time Evolution · state Hamiltonian derivative new state · the Hamiltonian converts present amplitudes into their rates of change\"></button><figcaption>Unitary propagators compose through intermediate times and preserve inner products.</figcaption></figure>",
     "heading": "Applications"
+   },
+   {
+    "body": "<p>A pulse <span class=\"fl-inline\">A</span> swaps two basis vectors, while a pulse <span class=\"fl-inline\">B</span> multiplies only the second by <span class=\"fl-inline\">i</span>. The system starts in <span class=\"fl-inline\">(|1\\rangle+|2\\rangle)/\\sqrt2</span>. Find the final state when <span class=\"fl-inline\">A</span> acts first, and determine how to recover the input for every initial state.</p><p>The swap leaves this particular input unchanged. The phase pulse then gives <span class=\"fl-inline\">(|1\\rangle+i|2\\rangle)/\\sqrt2</span>. The total evolution is <span class=\"fl-inline\">U=BA</span>. A lossless reversal has to undo the last pulse before the first.</p><span class=\"fl-display\">U^\\dagger=A^\\dagger B^\\dagger,\\qquad U^\\dagger U=A^\\dagger B^\\dagger BA=I.</span><p>Here <span class=\"fl-inline\">B^\\dagger</span> multiplies the second component by <span class=\"fl-inline\">-i</span> and <span class=\"fl-inline\">A^\\dagger=A</span>. The operator proof shows the procedure restores every input, including ones for which the initial swap makes an observable difference.</p>",
+    "heading": "Worked example - Reversing a sequence of two pulses",
+    "kind": "example"
+   },
+   {
+    "body": "<p>What if the same two inverse operations are applied in the original chronological order to the specified final state? Would the result differ just by a common phase?</p>",
+    "heading": "Self-check",
+    "kind": "check",
+    "answer": "<p>Swapping first gives <span class=\"fl-inline\">(i|1\\rangle+|2\\rangle)/\\sqrt2</span>. The inverse phase pulse produces <span class=\"fl-inline\">i(|1\\rangle-|2\\rangle)/\\sqrt2</span>. Its overlap with the initial equal sum is zero. The incorrect order changed a relative phase and is detectable.</p>"
    }
   ]
  },
@@ -191,6 +235,17 @@ Feynman.add('3-08', 'lessons', [
    {
     "body": "<p>Hamiltonian matrices are the engine of coupled-level dynamics, tight-binding models, quantum chemistry, lattice physics, numerical propagation, and quantum-computing gates.</p><p><b>Transfer task.</b> Starting from The Hamiltonian matrix, change one apparatus setting or one model parameter in this application: Hamiltonian matrices are the engine of coupled-level dynamics, tight-binding models, quantum chemistry, lattice physics, numerical propagation, and quantum-computing gates. Predict first which amplitude or matrix element changes, then which probability changes, and finally which recorded frequency would reveal it. This sequence turns the section into a reusable method rather than an isolated formula.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/3-08T-13-18.webp\" alt=\"Hamiltonian Matrix · Hamiltonian H · diagonal energies · Eigenstates · fixed phase modes · off-diagonal elements couple basis states; eigenvectors define stationary states\"></button><figcaption>A Hermitian Hamiltonian matrix generates infinitesimal amplitude flow.</figcaption></figure>",
     "heading": "Applications"
+   },
+   {
+    "body": "<p>Two states have equal diagonal energies set to zero and a real coupling <span class=\"fl-inline\">H_{12}=H_{21}=J&gt;0</span>. At one instant <span class=\"fl-inline\">C_1=1/\\sqrt2</span> and <span class=\"fl-inline\">C_2=i/\\sqrt2</span>. Which population begins to grow?</p><p>The evolution equations give <span class=\"fl-inline\">\\dot C_1=-iJC_2/\\hbar</span> and <span class=\"fl-inline\">\\dot C_2=-iJC_1/\\hbar</span>. To differentiate a probability, differentiate both factors of <span class=\"fl-inline\">C_1^*C_1</span>.</p><span class=\"fl-display\">\\begin{aligned}\\dot P_1&amp;=2\\operatorname{Re}(C_1^*\\dot C_1)\\\\&amp;=\\frac{2J}{\\hbar}\\operatorname{Im}(C_1^*C_2)=\\frac J\\hbar.\\end{aligned}</span><p>The second population falls at exactly the same rate. Hermiticity makes these transfers balance. Equal populations can carry a nonzero probability current because the rate also depends on the relative phase.</p>",
+    "heading": "Worked example - Following the flow of probability between two components",
+    "kind": "example"
+   },
+   {
+    "body": "<p>Change only the second component from <span class=\"fl-inline\">i/\\sqrt2</span> to <span class=\"fl-inline\">1/\\sqrt2</span>. What happens to the initial rate? Will transfer start later under this same constant Hamiltonian?</p>",
+    "heading": "Self-check",
+    "kind": "check",
+    "answer": "<p>The imaginary part of <span class=\"fl-inline\">C_1^*C_2</span> vanishes, so the instantaneous transfer is zero. Here the equal real superposition is also an eigenvector with energy <span class=\"fl-inline\">J</span>. It accumulates a common phase and its populations remain fixed for all times.</p>"
    }
   ]
  },
@@ -230,6 +285,17 @@ Feynman.add('3-08', 'lessons', [
    {
     "body": "<p>The inversion doublet supplies the conceptual foundation for the ammonia maser, molecular beam separation, driven two-level resonance, and many tunneling doublets.</p><p><b>Transfer task.</b> Starting from The ammonia molecule, change one apparatus setting or one model parameter in this application: The inversion doublet supplies the conceptual foundation for the ammonia maser, molecular beam separation, driven two-level resonance, and many tunneling doublets. Predict first which amplitude or matrix element changes, then which probability changes, and finally which recorded frequency would reveal it. This sequence turns the section into a reusable method rather than an isolated formula.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/3-08T-15-23.webp\" alt=\"Ammonia Two State · umbrella coordinate · energy · symmetric / antisymmetric pair · tunneling between two molecular configurations creates a two-state Hamiltonian\"></button><figcaption>Localized ammonia configurations combine into split stationary states and oscillate coherently.</figcaption></figure>",
     "heading": "Applications"
+   },
+   {
+    "body": "<p>In the two-state ammonia model, configurations 1 and 2 have opposite dipoles <span class=\"fl-inline\">+d</span> and <span class=\"fl-inline\">-d</span>. A molecule begins in configuration 1. How does its mean dipole vary if the symmetric and antisymmetric energies are <span class=\"fl-inline\">E_0-A</span> and <span class=\"fl-inline\">E_0+A</span>?</p><p>The localized state is an equal sum of the two energy states. Factoring out the common phase, the relative phase evolves at angular frequency <span class=\"fl-inline\">2A/\\hbar</span>. Transforming back gives probabilities <span class=\"fl-inline\">\\cos^2(At/\\hbar)</span> and <span class=\"fl-inline\">\\sin^2(At/\\hbar)</span>.</p><span class=\"fl-display\">\\langle d(t)\\rangle=d(P_1-P_2)=d\\cos(2At/\\hbar).</span><p>The dipole first vanishes at <span class=\"fl-inline\">\\pi\\hbar/(4A)</span> and reaches <span class=\"fl-inline\">-d</span> at <span class=\"fl-inline\">\\pi\\hbar/(2A)</span>. A zero average at the first instant means equal configuration probabilities. A configuration measurement still gives a definite signed value in this model.</p>",
+    "heading": "Worked example - Predicting a dipole signal from an inversion doublet",
+    "kind": "example"
+   },
+   {
+    "body": "<p>Would the same signal emerge from an ensemble prepared half in each localized configuration without a shared phase? Explain using linearity of ensemble averages.</p>",
+    "heading": "Self-check",
+    "kind": "check",
+    "answer": "<p>Molecules starting in configuration 2 give the opposite signal <span class=\"fl-inline\">-d\\cos(2At/\\hbar)</span>. Averaging equal numbers cancels it at all times. The localized populations of the mixture stay equal even though a molecule prepared in a known configuration shows inversion oscillations.</p>"
    }
   ]
  },
