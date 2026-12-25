@@ -152,7 +152,7 @@ Feynman.add('3-09', 'answers', {
  "MCQ-16": {
   "answer": "D",
   "page": 8,
-  "why": "<p>Time integration of a rectangular sinusoid yields a sinc-squared response.</p>",
+  "why": "<p>For a weak rectangular pulse the amplitude is proportional to a time integral. Divide by its value at resonance to get</p><span class=\"fl-display\">\\frac1T\\int_0^T e^{-i\\Delta t}dt=e^{-ix}\\frac{\\sin x}{x},\\qquad x=\\Delta T/2.</span><p>Taking the squared modulus removes the phase. At <span class=\"fl-inline\">x=0</span> the continuous limit is one.</p>",
   "other": {
    "A": "<p>Hyperbolic growth is not coherent phase cancellation.</p>",
    "B": "<p>A delta function is only an infinite-time idealization.</p>",
@@ -162,7 +162,7 @@ Feynman.add('3-09', 'answers', {
  "MCQ-17": {
   "answer": "C",
   "page": 8,
-  "why": "<p>Longer coherent integration allows more detuned phase cancellation.</p>",
+  "why": "<p>The weak rectangular-pulse response first vanishes on either side when <span class=\"fl-inline\">|\\Delta|T/2=\\pi</span>. The angular-frequency separation of these zeros is <span class=\"fl-inline\">4\\pi/T</span>, so doubling the pulse length halves this width.</p>",
   "other": {
    "A": "<p>This reverses time-frequency scaling.</p>",
    "B": "<p>Finite duration cannot produce an ideal delta line.</p>",
@@ -172,17 +172,17 @@ Feynman.add('3-09', 'answers', {
  "MCQ-18": {
   "answer": "D",
   "page": 9,
-  "why": "<p>Detuning rotates the interaction phase during the pulse.</p>",
+  "why": "<p>Two equal contributions separated by <span class=\"fl-inline\">\\tau</span> have relative phase <span class=\"fl-inline\">\\Delta\\tau</span>. When that phase reaches <span class=\"fl-inline\">\\pi</span>, they cancel. On resonance the phase stays fixed and all corresponding contributions add with the same sign.</p>",
   "other": {
    "A": "<p>Finite pulses possess a range of frequencies.</p>",
-   "B": "<p>No borrowing explanation is needed.</p>",
+   "B": "<p>The drive supplies energy. Cancellation follows directly from integrating the time-dependent amplitude.</p>",
    "C": "<p>Unitary evolution preserves norm.</p>"
   }
  },
  "MCQ-19": {
   "answer": "B",
   "page": 9,
-  "why": "<p>The finite-time resonance kernel selects spectral weight near the energy gap.</p>",
+  "why": "<p>For weak radiation the line samples a narrow band of the spectrum. If spectral intensity <span class=\"fl-inline\">I_\\omega</span> is smooth across that band, it can be evaluated at <span class=\"fl-inline\">\\omega_0</span> in the line integral.</p><span class=\"fl-display\">W_{\\rm abs}\\propto |\\langle u|d|l\\rangle|^2 I_\\omega(\\omega_0).</span><p>Here <span class=\"fl-inline\">d</span> is the dipole component along the polarization.</p>",
   "other": {
    "A": "<p>Far-detuned components largely cancel.</p>",
    "C": "<p>The relevant quantity is an off-diagonal transition dipole.</p>",
@@ -192,7 +192,7 @@ Feynman.add('3-09', 'answers', {
  "MCQ-20": {
   "answer": "C",
   "page": 9,
-  "why": "<p>Hermitian interaction gives conjugate reverse amplitudes of equal magnitude.</p>",
+  "why": "<p>The dipole component <span class=\"fl-inline\">d</span> is Hermitian. Reversing the transition conjugates its matrix element,</p><span class=\"fl-display\">\\langle l|d|u\\rangle=\\langle u|d|l\\rangle^*.</span><p>Both squared magnitudes are equal. For a pair of nondegenerate states in the same radiation field the stimulated rates per available molecule therefore match.</p>",
   "other": {
    "A": "<p>Both directions use the light-matter interaction.</p>",
    "B": "<p>A driven upper state can emit coherently.</p>",
@@ -402,7 +402,7 @@ Feynman.add('3-09', 'answers', {
  "MCQ-41": {
   "answer": "C",
   "page": 17,
-  "why": "<p>Pulse spectrum is the Fourier transform of its time envelope.</p>",
+  "why": "<p>In weak excitation the amplitude is the Fourier transform of the pulse envelope. For an ideal Gaussian proportional to <span class=\"fl-inline\">e^{-t^2/(2\\sigma^2)}</span>, the amplitude scales as <span class=\"fl-inline\">e^{-\\sigma^2\\Delta^2/2}</span> and the probability as <span class=\"fl-inline\">e^{-\\sigma^2\\Delta^2}</span>. Abrupt rectangular edges produce the usual sidelobes.</p>",
   "other": {
    "A": "<p>Pulse shape changes its Fourier transform.</p>",
    "B": "<p>Finite duration cannot give an exact delta.</p>",
@@ -412,7 +412,7 @@ Feynman.add('3-09', 'answers', {
  "MCQ-42": {
   "answer": "B",
   "page": 17,
-  "why": "<p>The interaction time halves, so <i>1/T</i> doubles.</p>",
+  "why": "<p>For cavity length <span class=\"fl-inline\">L</span> along the beam, the transit time is <span class=\"fl-inline\">T=L/v</span>. At fixed length the width scales as <span class=\"fl-inline\">1/T=v/L</span>. Doubling the speed therefore doubles the transit-time contribution.</p>",
   "other": {
    "A": "<p>Width scales inversely with time.</p>",
    "C": "<p>Interaction time has changed.</p>",
@@ -422,7 +422,7 @@ Feynman.add('3-09', 'answers', {
  "MCQ-43": {
   "answer": "B",
   "page": 18,
-  "why": "<p>Less time is available for phasors to wind and cancel.</p>",
+  "why": "<p>At fixed detuning the phase spread is <span class=\"fl-inline\">|\\Delta|T</span>. Shortening the pulse keeps the contributions nearer alignment across the central lobe. Larger detunings are then required to reach its first zeros, even as the peak probability falls for fixed weak drive.</p>",
   "other": {
    "A": "<p>Shorter time means poorer resolution.</p>",
    "C": "<p>There is less phasor cancellation.</p>",
@@ -432,7 +432,7 @@ Feynman.add('3-09', 'answers', {
  "MCQ-44": {
   "answer": "C",
   "page": 18,
-  "why": "<p>Perturbative rate is linear in intensity.</p>",
+  "why": "<p>Holding the transition dipole and populations fixed, <span class=\"fl-inline\">W_{\\rm abs}\\propto I_\\omega(\\omega_0)</span>. Doubling the intensity doubles the weak-field rate. Quadrupling would correspond to doubling the field amplitude under the same conditions.</p>",
   "other": {
    "A": "<p>Rate is linear in intensity.</p>",
    "B": "<p>Spectral intensity enters directly.</p>",
@@ -442,7 +442,7 @@ Feynman.add('3-09', 'answers', {
  "MCQ-45": {
   "answer": "A",
   "page": 19,
-  "why": "<p>Opposite stimulated rates balance.</p>",
+  "why": "<p>With equal nonzero stimulated rates <span class=\"fl-inline\">W</span> per molecule, the net number of photons added per time is <span class=\"fl-inline\">W(N_u-N_l)</span>. Equal populations give zero net gain even though both individual rates are nonzero. This balance excludes spontaneous emission.</p>",
   "other": {
    "B": "<p>Equal opposite rates cancel in the net.</p>",
    "C": "<p>Gain needs upper excess.</p>",

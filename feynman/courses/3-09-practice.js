@@ -183,24 +183,26 @@ Feynman.add('3-09', 'practice', {
   {
    "id": "MCQ-16",
    "page": 7,
-   "prompt": "<p>In the weak finite-pulse limit, which frequency envelope appears?</p>",
+   "prompt": "<p>For a weak rectangular pulse of duration <span class=\"fl-inline\">T</span>, which normalized transition-probability envelope appears as detuning varies?</p>",
    "choices": [
     "<i>cosh<sup>2</sup>(Δ T)</i>",
     "<i>δ(Δ)</i> for every finite <i>T</i>",
     "<i>1+Δ<sup>2</sup>T<sup>2</sup></i>",
     "<i>[sin(Δ T/2)/(Δ T/2)]<sup>2</sup></i>"
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-17",
    "page": 7,
-   "prompt": "<p>How does the central finite-time linewidth scale?</p>",
+   "prompt": "<p>How does the width of the central lobe of the weak rectangular-pulse response scale with its duration <span class=\"fl-inline\">T</span>?</p>",
    "choices": [
     "Approximately as <i>T</i>.",
     "It is exactly zero for every nonzero <i>T</i>.",
     "Approximately as <i>1/T</i>.",
     "It depends only on <i>E<sub>0</sub></i>, not duration."
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-18",
@@ -211,18 +213,20 @@ Feynman.add('3-09', 'practice', {
     "Energy conservation is temporarily violated and then repaired.",
     "The molecule loses normalization off resonance.",
     "Successive amplitude contributions acquire changing phase and partly cancel."
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-19",
    "page": 7,
-   "prompt": "<p>In weak broadband radiation, what determines the absorption rate at the line?</p>",
+   "prompt": "<p>For a weak broadband field with a smooth spectrum across a narrow transition, what sets the absorption rate per molecule in the lower level at fixed polarization?</p>",
    "choices": [
     "Total intensity at all frequencies with equal weight.",
     "Spectral intensity at <i>ω<sub>0</sub></i> times the squared transition-dipole magnitude.",
     "The permanent parity-state dipole alone.",
     "The absolute molecular energy <i>E<sub>0</sub></i> squared."
-   ]
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-20",
@@ -233,7 +237,8 @@ Feynman.add('3-09', 'practice', {
     "Stimulated emission is forbidden in a two-state molecule.",
     "The same dipole coupling governs both reverse processes.",
     "Their rates can never depend on population."
-   ]
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-21",
@@ -473,13 +478,14 @@ Feynman.add('3-09', 'practice', {
   {
    "id": "MCQ-41",
    "page": 12,
-   "prompt": "<p>The rectangular pulse is replaced by a smooth Gaussian envelope. What changes?</p>",
+   "prompt": "<p>In the weak-drive limit a rectangular pulse is replaced by a smooth Gaussian envelope. What changes in the detuning dependence of the transition probability?</p>",
    "choices": [
     "It remains sinc-squared with identical sidelobes.",
     "It becomes a delta function for every finite pulse.",
     "The detailed spectral envelope becomes approximately Gaussian rather than sinc-squared.",
     "It becomes a growing hyperbolic response."
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-42",
@@ -490,40 +496,44 @@ Feynman.add('3-09', 'practice', {
     "It roughly doubles.",
     "It is unchanged.",
     "It narrows by a factor of four."
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-43",
    "page": 12,
-   "prompt": "<p>The interaction is shortened substantially. What happens to off-resonant cancellation?</p>",
+   "prompt": "<p>Shorten a weak rectangular interaction at fixed field amplitude. What happens to cancellation in the central part of the normalized detuning response?</p>",
    "choices": [
     "The response narrows because less time is available.",
     "It becomes less complete, broadening the response.",
     "Detuned amplitudes cancel more completely.",
     "The intrinsic gap <i>2A</i> doubles."
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-44",
    "page": 12,
-   "prompt": "<p>The spectral intensity at resonance doubles in the unsaturated regime. What happens?</p>",
+   "prompt": "<p>The spectral intensity across a narrow resonance doubles with unchanged populations in the unsaturated regime. What happens to the absorption rate?</p>",
    "choices": [
     "It quadruples.",
     "It is unchanged.",
     "The absorption rate doubles.",
     "It is halved because field amplitude grows."
-   ]
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-45",
    "page": 13,
-   "prompt": "<p>Upper and lower populations are equal. What is the net stimulated gain?</p>",
+   "prompt": "<p>For a nondegenerate two-level transition in a nonzero resonant field, upper and lower populations are equal. What is the net stimulated gain?</p>",
    "choices": [
     "Zero, although transitions occur both ways.",
     "Maximum positive absorption.",
     "Maximum gain.",
     "No stimulated transitions occur in either direction."
-   ]
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-46",
