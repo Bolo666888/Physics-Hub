@@ -49,7 +49,7 @@ Feynman.add('3-15', 'practice', {
    "page": 5,
    "prompt": "<p>Which ordered-region ansatz correctly allows two identical magnons to scatter at contact?</p>",
    "choices": [
-    "Only <i>e<sup>ik</sup><sub>1</sub><sup>x</sup><sub>m</sub><sup>+ik</sup><sub>2</sub><sup>x</sup><sub>n</sub></i>, with permanently named magnons.",
+    "Only <span class=\"fl-inline\">e^{ik_1 x_m +ik_2 x_n}</span>, with permanently named magnons.",
     "An antisymmetric difference fixed by Pauli exclusion.",
     "A sum of the two momentum assignments with independent coefficients whose ratio is fixed by the adjacency equation.",
     "An equal-weight sum imposed before the contact equation is evaluated, regardless of momentum, total wave number, or the shared exchange bond."

@@ -566,7 +566,7 @@ Feynman.add('3-14', 'practice', {
    "id": "FRQ-03",
    "page": 14,
    "title": "Intrinsic activation",
-   "prompt": "<p>A nondegenerate semiconductor with gap <i>E<sub>g</sub></i> is measured at two temperatures.</p><p><b>(a) (3 points)</b> State the intrinsic equilibrium relation between n and p and write <i>n<sub>i</sub>(T)=CT<sup>3/2</sup>e<sup>−E</sup><sub>g</sub><sup>/(2kT)</sup></i> for fixed gap.</p><p><b>(b) (3 points)</b> Derive the ratio of intrinsic densities at two specified temperatures so the unknown prefactor C cancels.</p><p><b>(c) (3 points)</b> Describe the linearized graph whose slope determines <i>E<sub>g</sub></i>, including which logarithmic temperature factor must be removed.</p><p><b>(d) (3 points)</b> If the band gap depends appreciably on temperature, show where <i>E<sub>g</sub>(T)</i> enters the density ratio and explain why one constant-slope fit fails.</p>"
+   "prompt": "<p>A nondegenerate semiconductor with gap <i>E<sub>g</sub></i> is measured at two temperatures.</p><p><b>(a) (3 points)</b> State the intrinsic equilibrium relation between n and p and write <i>n<sub>i</sub>(T)=CT<sup>3/2</sup></i><span class=\"fl-inline\">e^{-E_g /(2kT)}</span> for fixed gap.</p><p><b>(b) (3 points)</b> Derive the ratio of intrinsic densities at two specified temperatures so the unknown prefactor C cancels.</p><p><b>(c) (3 points)</b> Describe the linearized graph whose slope determines <i>E<sub>g</sub></i>, including which logarithmic temperature factor must be removed.</p><p><b>(d) (3 points)</b> If the band gap depends appreciably on temperature, show where <i>E<sub>g</sub>(T)</i> enters the density ratio and explain why one constant-slope fit fails.</p>"
   },
   {
    "id": "FRQ-04",

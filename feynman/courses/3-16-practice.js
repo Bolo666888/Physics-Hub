@@ -60,9 +60,9 @@ Feynman.add('3-16', 'practice', {
    "page": 5,
    "prompt": "<p>Under the chapter convention, which expression is the momentum amplitude?</p>",
    "choices": [
-    "<i>∫|ψ(x)|<sup>2</sup>e<sup>−ipx/</sup></i><sup>ℏ</sup><i>dx</i>.",
-    "<i>∫ e<sup>+ipx/</sup></i><sup>ℏ</sup><i>ψ(x)dp</i>.",
-    "<i>φ(p)=∫ e<sup>−ipx/</sup></i><sup>ℏ</sup><i>ψ(x)dx</i>.",
+    "<i>∫|ψ(x)|<sup>2</sup></i><span class=\"fl-inline\">e^{-ipx/\\hbar}</span><i>dx</i>.",
+    "<i>∫ </i><span class=\"fl-inline\">e^{+ipx/\\hbar}</span><i>ψ(x)dp</i>.",
+    "<i>φ(p)=∫ </i><span class=\"fl-inline\">e^{-ipx/\\hbar}</span><i>ψ(x)dx</i>.",
     "<i>ψ(p)</i> with no basis transformation."
    ]
   },
@@ -91,7 +91,7 @@ Feynman.add('3-16', 'practice', {
   {
    "id": "MCQ-09",
    "page": 5,
-   "prompt": "<p>What does multiplying <i>ψ(x)</i> by <i>e<sup>ip</sup><sub>0</sub><sup>x/</sup></i><sup>ℏ</sup> do?</p>",
+   "prompt": "<p>What does multiplying <i>ψ(x)</i> by <span class=\"fl-inline\">e^{ip_0 x/\\hbar}</span> do?</p>",
    "choices": [
     "It translates the packet in position by <i>p<sub>0</sub></i>.",
     "It shifts the momentum distribution by <i>p<sub>0</sub></i>.",
@@ -203,9 +203,9 @@ Feynman.add('3-16', 'practice', {
    "page": 7,
    "prompt": "<p>What time dependence belongs to a stationary energy <i>E</i>?</p>",
    "choices": [
-    "<i>e<sup>+Et/</sup></i><sup>ℏ</sup> with exponential growth.",
-    "<i>e<sup>−ixt/</sup></i><sup>ℏ</sup>.",
-    "<i>e<sup>−iEt/</sup></i><sup>ℏ</sup>.",
+    "<span class=\"fl-inline\">e^{+Et/\\hbar}</span> with exponential growth.",
+    "<span class=\"fl-inline\">e^{-ixt/\\hbar}</span>.",
+    "<span class=\"fl-inline\">e^{-iEt/\\hbar}</span>.",
     "A real cosine only for every state."
    ]
   },
@@ -291,8 +291,8 @@ Feynman.add('3-16', 'practice', {
    "page": 9,
    "prompt": "<p>In <i>i</i>ℏ<i>∂<sub>t</sub>ψ=-K∂<sub>x</sub><sup>2</sup>ψ</i> with <i>K&gt;0</i>, replace the left coefficient <i>i</i>ℏ by a positive real constant <i>C</i>. What happens to a Fourier mode?</p>",
    "choices": [
-    "It grows as <i>e<sup>+(K/C)k</sup><sub>2</sub><sup>t</sup></i>; this is backward diffusion, not smoothing.",
-    "It decays as <i>e<sup>−(K/C)k</sup><sub>2</sub><sup>t</sup></i>.",
+    "It grows as <span class=\"fl-inline\">e^{+(K/C)k^2t}</span>; this is backward diffusion, not smoothing.",
+    "It decays as <span class=\"fl-inline\">e^{-(K/C)k^2t}</span>.",
     "It keeps constant magnitude by unitarity.",
     "It becomes relativistic because the coefficient is real."
    ]
