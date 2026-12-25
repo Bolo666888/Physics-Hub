@@ -2,81 +2,81 @@ Feynman.add('2-20', 'answers', {
  "MCQ-01": {
   "answer": "D",
   "page": 5,
-  "why": "<p>Homogeneous Maxwell equations admit waves fixed by initial and boundary data. This choice respects the stated domain, propagation convention, vector constraint, and physical scaling. It answers the exact question rather than merely naming a related wave quantity.</p>",
+  "why": "<p>In the region of interest set <span class=\"fl-inline\">\\rho=0</span> and <span class=\"fl-inline\">\\mathbf j=\\mathbf0</span>. The curl laws still allow changing fields. For instance, a pulse launched earlier can cross the region after its source has switched off. Its history enters through the initial or boundary data.</p>",
   "other": {
-   "A": "<p>Traveling vacuum fields are allowed. It therefore reverses a characteristic sign, confuses amplitude with intensity, violates transversality or dimensions, or treats a special approximation as a universal Maxwell result.</p>",
-   "B": "<p>Zero is only one homogeneous solution. It therefore reverses a characteristic sign, confuses amplitude with intensity, violates transversality or dimensions, or treats a special approximation as a universal Maxwell result.</p>",
-   "C": "<p>The term describes the local domain, not all history. It therefore reverses a characteristic sign, confuses amplitude with intensity, violates transversality or dimensions, or treats a special approximation as a universal Maxwell result.</p>"
+   "A": "<p>Traveling vacuum fields are allowed.</p>",
+   "B": "<p>Zero is only one homogeneous solution.</p>",
+   "C": "<p>The term describes the local domain, not all history.</p>"
   }
  },
  "MCQ-02": {
   "answer": "D",
   "page": 5,
-  "why": "<p>With no current, Maxwell-Ampère law couples magnetic curl to changing electric field. This choice respects the stated domain, propagation convention, vector constraint, and physical scaling. It answers the exact question rather than merely naming a related wave quantity.</p>",
+  "why": "<p>With <span class=\"fl-inline\">\\mathbf j=0</span>, the magnetic curl law in vacuum becomes</p><span class=\"fl-display\">\\nabla\\times\\mathbf B=\\mu_0\\epsilon_0\\partial_t\\mathbf E</span><span class=\"fl-display\">=c^{-2}\\partial_t\\mathbf E.</span><p>The displacement term remains. Dropping it would remove the coupling that sustains a moving wave.</p>",
   "other": {
-   "A": "<p>Magnetic divergence is zero. It therefore reverses a characteristic sign, confuses amplitude with intensity, violates transversality or dimensions, or treats a special approximation as a universal Maxwell result.</p>",
-   "B": "<p>Faraday's law has a minus sign. It therefore reverses a characteristic sign, confuses amplitude with intensity, violates transversality or dimensions, or treats a special approximation as a universal Maxwell result.</p>",
-   "C": "<p>That explicitly includes a charge source. It therefore reverses a characteristic sign, confuses amplitude with intensity, violates transversality or dimensions, or treats a special approximation as a universal Maxwell result.</p>"
+   "A": "<p>Magnetic divergence is zero.</p>",
+   "B": "<p>Faraday's law has a minus sign.</p>",
+   "C": "<p>That explicitly includes a charge source.</p>"
   }
  },
  "MCQ-03": {
   "answer": "D",
   "page": 6,
-  "why": "<p>It converts the curl of Faraday's law into a Laplacian after zero divergence is used. This choice respects the stated domain, propagation convention, vector constraint, and physical scaling. It answers the exact question rather than merely naming a related wave quantity.</p>",
+  "why": "<p>Faraday's law already contains one curl. Applying a second curl produces</p><span class=\"fl-display\">\\nabla\\times(\\nabla\\times\\mathbf E)</span><span class=\"fl-display\">=\\nabla(\\nabla\\cdot\\mathbf E)-\\nabla^2\\mathbf E.</span><p>In vacuum without charge the first term on the right vanishes. The minus sign in front of the Laplacian then cancels the minus sign in Faraday's law.</p>",
   "other": {
-   "A": "<p>The operations and dimensions do not match. It therefore reverses a characteristic sign, confuses amplitude with intensity, violates transversality or dimensions, or treats a special approximation as a universal Maxwell result.</p>",
-   "B": "<p>Divergence of a curl is zero. It therefore reverses a characteristic sign, confuses amplitude with intensity, violates transversality or dimensions, or treats a special approximation as a universal Maxwell result.</p>",
-   "C": "<p>The sign and divergence term are missing. It therefore reverses a characteristic sign, confuses amplitude with intensity, violates transversality or dimensions, or treats a special approximation as a universal Maxwell result.</p>"
+   "A": "<p>The operations and dimensions do not match.</p>",
+   "B": "<p>Divergence of a curl is zero.</p>",
+   "C": "<p>The sign and divergence term are missing.</p>"
   }
  },
  "MCQ-04": {
   "answer": "B",
   "page": 6,
-  "why": "<p>The second-order equation loses polarization, field-ratio, and direction-sign information. This choice respects the stated domain, propagation convention, vector constraint, and physical scaling. It answers the exact question rather than merely naming a related wave quantity.</p>",
+  "why": "<p>Consider <span class=\"fl-inline\">\\mathbf E=\\hat{\\mathbf x}F(x-ct)</span> for a smooth nonconstant <span class=\"fl-inline\">F</span>. Every component solves the wave equation, yet <span class=\"fl-inline\">\\nabla\\cdot\\mathbf E=F'(x-ct)</span> violates vacuum Gauss's law somewhere. A candidate field pair must satisfy both first-order curl relations as well as both divergence conditions.</p>",
   "other": {
-   "A": "<p>Electric and magnetic fields are vector waves. It therefore reverses a characteristic sign, confuses amplitude with intensity, violates transversality or dimensions, or treats a special approximation as a universal Maxwell result.</p>",
-   "C": "<p>They do in source-free vacuum. It therefore reverses a characteristic sign, confuses amplitude with intensity, violates transversality or dimensions, or treats a special approximation as a universal Maxwell result.</p>",
-   "D": "<p>It contains a second time derivative. It therefore reverses a characteristic sign, confuses amplitude with intensity, violates transversality or dimensions, or treats a special approximation as a universal Maxwell result.</p>"
+   "A": "<p>Electric and magnetic fields are vector waves.</p>",
+   "C": "<p>They do in source-free vacuum.</p>",
+   "D": "<p>It contains a second time derivative.</p>"
   }
  },
  "MCQ-05": {
   "answer": "B",
   "page": 7,
-  "why": "<p>Zero divergence and the curl law make the longitudinal component constant in space and time. This choice respects the stated domain, propagation convention, vector constraint, and physical scaling. It answers the exact question rather than merely naming a related wave quantity.</p>",
+  "why": "<p>With no <span class=\"fl-inline\">y</span> or <span class=\"fl-inline\">z</span> dependence, the divergence and longitudinal magnetic curl relations reduce to</p><span class=\"fl-display\">\\partial_x E_x=0,\\qquad \\partial_t E_x=c^2(\\nabla\\times\\mathbf B)_x=0.</span><p>Both derivatives vanish. Any longitudinal electric field is a constant background. The oscillating wave is transverse.</p>",
   "other": {
-   "A": "<p>That would generally violate zero divergence. It therefore reverses a characteristic sign, confuses amplitude with intensity, violates transversality or dimensions, or treats a special approximation as a universal Maxwell result.</p>",
-   "C": "<p>Zero spatial derivative forbids this. It therefore reverses a characteristic sign, confuses amplitude with intensity, violates transversality or dimensions, or treats a special approximation as a universal Maxwell result.</p>",
-   "D": "<p>Both dynamic longitudinal components vanish. It therefore reverses a characteristic sign, confuses amplitude with intensity, violates transversality or dimensions, or treats a special approximation as a universal Maxwell result.</p>"
+   "A": "<p>That would generally violate zero divergence.</p>",
+   "C": "<p>Zero spatial derivative forbids this.</p>",
+   "D": "<p>The two dynamic longitudinal components vanish independently. Maxwell's equations do not tie the constant longitudinal backgrounds to each other.</p>"
   }
  },
  "MCQ-06": {
   "answer": "B",
   "page": 7,
-  "why": "<p>The curl equations put the magnetic field perpendicular to both propagation and electric field. This choice respects the stated domain, propagation convention, vector constraint, and physical scaling. It answers the exact question rather than merely naming a related wave quantity.</p>",
+  "why": "<p>Use the right-handed coordinate axes. For a single vacuum wave traveling along <span class=\"fl-inline\">+x</span>,</p><span class=\"fl-display\">\\mathbf B=\\frac{1}{c}\\hat{\\mathbf x}\\times(E_y\\hat{\\mathbf y})</span><span class=\"fl-display\">=\\frac{E_y}{c}\\hat{\\mathbf z}.</span><p>The magnetic component reverses when <span class=\"fl-inline\">E_y</span> changes sign. Their cross product always sends energy along <span class=\"fl-inline\">+x</span> when the fields are nonzero.</p>",
   "other": {
-   "A": "<p>The longitudinal dynamic component vanishes. It therefore reverses a characteristic sign, confuses amplitude with intensity, violates transversality or dimensions, or treats a special approximation as a universal Maxwell result.</p>",
-   "C": "<p>A time-varying electric plane wave requires a magnetic field. It therefore reverses a characteristic sign, confuses amplitude with intensity, violates transversality or dimensions, or treats a special approximation as a universal Maxwell result.</p>",
-   "D": "<p>That would be parallel to the electric field. It therefore reverses a characteristic sign, confuses amplitude with intensity, violates transversality or dimensions, or treats a special approximation as a universal Maxwell result.</p>"
+   "A": "<p>The longitudinal dynamic component vanishes.</p>",
+   "C": "<p>A time-varying electric plane wave requires a magnetic field.</p>",
+   "D": "<p>That would be parallel to the electric field.</p>"
   }
  },
  "MCQ-07": {
   "answer": "B",
   "page": 8,
-  "why": "<p>A fixed argument satisfies <i>x=ct+constant</i>. This choice respects the stated domain, propagation convention, vector constraint, and physical scaling. It answers the exact question rather than merely naming a related wave quantity.</p>",
+  "why": "<p>Take a recognizable feature of <span class=\"fl-inline\">f</span> at argument <span class=\"fl-inline\">\\xi_0</span>. At later times that feature satisfies <span class=\"fl-inline\">x-ct=\\xi_0</span>, hence</p><span class=\"fl-display\">x(t)=\\xi_0+ct.</span><p>Its slope in a plot of position versus time is <span class=\"fl-inline\">+c</span>. The shape translates without stretching.</p>",
   "other": {
-   "A": "<p>That corresponds to <i>x+ct</i>. It therefore reverses a characteristic sign, confuses amplitude with intensity, violates transversality or dimensions, or treats a special approximation as a universal Maxwell result.</p>",
-   "C": "<p>Its features change position with time. It therefore reverses a characteristic sign, confuses amplitude with intensity, violates transversality or dimensions, or treats a special approximation as a universal Maxwell result.</p>",
-   "D": "<p>The dimensions and fixed-phase condition give speed <i>c</i>. It therefore reverses a characteristic sign, confuses amplitude with intensity, violates transversality or dimensions, or treats a special approximation as a universal Maxwell result.</p>"
+   "A": "<p>That corresponds to <i>x+ct</i>.</p>",
+   "C": "<p>Its features change position with time.</p>",
+   "D": "<p>The dimensions and fixed-phase condition give speed <i>c</i>.</p>"
   }
  },
  "MCQ-08": {
   "answer": "A",
   "page": 8,
-  "why": "<p>A fixed argument gives <i>dx/dt=-c</i>. This choice respects the stated domain, propagation convention, vector constraint, and physical scaling. It answers the exact question rather than merely naming a related wave quantity.</p>",
+  "why": "<p>Follow the crest initially at <span class=\"fl-inline\">x_0</span>. Since the argument <span class=\"fl-inline\">x+ct</span> must stay equal to <span class=\"fl-inline\">x_0</span>, its new position is <span class=\"fl-inline\">x_0-ct</span>. After a time <span class=\"fl-inline\">\\Delta t</span> the crest has moved <span class=\"fl-inline\">c\\Delta t</span> toward negative <span class=\"fl-inline\">x</span>.</p>",
   "other": {
-   "B": "<p>The fixed-feature motion is definite. It therefore reverses a characteristic sign, confuses amplitude with intensity, violates transversality or dimensions, or treats a special approximation as a universal Maxwell result.</p>",
-   "C": "<p>This is a one-dimensional profile. It therefore reverses a characteristic sign, confuses amplitude with intensity, violates transversality or dimensions, or treats a special approximation as a universal Maxwell result.</p>",
-   "D": "<p>That requires <i>x-ct</i>. It therefore reverses a characteristic sign, confuses amplitude with intensity, violates transversality or dimensions, or treats a special approximation as a universal Maxwell result.</p>"
+   "B": "<p>The fixed-feature motion is definite.</p>",
+   "C": "<p>This is a one-dimensional profile.</p>",
+   "D": "<p>That requires <i>x-ct</i>.</p>"
   }
  },
  "MCQ-09": {

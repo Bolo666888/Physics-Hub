@@ -9,7 +9,8 @@ Feynman.add('2-20', 'practice', {
     "All electric and magnetic fields must vanish everywhere.",
     "No source has ever existed anywhere.",
     "The local region has zero charge and current, but nonzero fields may enter from earlier sources or boundaries."
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-02",
@@ -20,7 +21,8 @@ Feynman.add('2-20', 'practice', {
     "∇ <i>×</i> <b><i>E</i></b> <i>=∂</i> <b><i>B</i></b> <i>/∂ t</i>",
     "∇ <i>·</i> <b><i>E</i></b> <i>=ρ/ε<sub>0</sub></i> with nonzero <i>ρ</i>",
     "∇ <i>×</i> <b><i>B</i></b> <i>=c<sup>−2</sup>∂</i> <b><i>E</i></b> <i>/∂ t</i>"
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-03",
@@ -31,7 +33,8 @@ Feynman.add('2-20', 'practice', {
     "∇ <i>·(</i> ∇ <i>×</i> <b><i>E</i></b> <i>)=</i> ∇ <i><sup>2</sup></i> <b><i>E</i></b>",
     "∇ <i>×(</i> ∇ <i>×</i> <b><i>E</i></b> <i>)=</i> ∇ <i><sup>2</sup></i> <b><i>E</i></b> always.",
     "∇ <i>×(</i> ∇ <i>×</i> <b><i>E</i></b> <i>)=</i> ∇ <i>(</i> ∇ <i>·</i> <b><i>E</i></b> <i>)-</i> ∇ <i><sup>2</sup></i> <b><i>E</i></b>"
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-04",
@@ -42,18 +45,20 @@ Feynman.add('2-20', 'practice', {
     "Divergence and first-order electric-magnetic curl constraints must also hold.",
     "Maxwell fields cannot satisfy wave equations.",
     "The wave equation has no time derivative."
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-05",
    "page": 7,
-   "prompt": "<p>For a dynamic plane wave depending only on <i>x</i> and <i>t</i>, what happens to <i>E<sub>x</sub></i>?</p>",
+   "prompt": "<p>In a source-free vacuum plane-wave solution depending only on <span class=\"fl-inline\">x</span> and <span class=\"fl-inline\">t</span>, what can be said about <span class=\"fl-inline\">E_x</span>?</p>",
    "choices": [
     "It may be any function of <i>x-ct</i>.",
     "Its wave part is zero; only a uniform static longitudinal background may remain.",
     "It grows linearly with <i>x</i>.",
     "It must equal <i>cB<sub>x</sub></i>."
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-06",
@@ -64,29 +69,32 @@ Feynman.add('2-20', 'practice', {
     "<i>B<sub>z</sub></i>",
     "No magnetic field.",
     "<i>B<sub>y</sub></i>"
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-07",
    "page": 7,
-   "prompt": "<p>What direction does <i>f(x-ct)</i> travel?</p>",
+   "prompt": "<p>Which way does a localized profile <span class=\"fl-inline\">f(x-ct)</span> move for <span class=\"fl-inline\">c&gt;0</span>?</p>",
    "choices": [
     "Toward negative <i>x</i> at speed <i>c</i>.",
     "Toward positive <i>x</i> at speed <i>c</i>.",
     "It is stationary.",
     "Toward positive <i>x</i> at speed <i>1/c</i>."
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-08",
    "page": 7,
-   "prompt": "<p>What direction does <i>g(x+ct)</i> travel?</p>",
+   "prompt": "<p>Which way does a localized profile <span class=\"fl-inline\">g(x+ct)</span> move for <span class=\"fl-inline\">c&gt;0</span>?</p>",
    "choices": [
     "Toward negative <i>x</i> at speed <i>c</i>.",
     "It has no propagation direction.",
     "It expands spherically.",
     "Toward positive <i>x</i>."
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-09",
