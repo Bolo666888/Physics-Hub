@@ -723,19 +723,22 @@ Feynman.add('2-11', 'practice', {
    "id": "FRQ-18",
    "page": 21,
    "title": "Domains, remanence, and coercivity",
-   "prompt": "<p>A ferroelectric specimen is cycled through a slowly varying electric field and displays a polarization-field loop.</p><p><b>(a)</b> (3 points) Distinguish spontaneous polarization, remanent polarization, and coercive field.</p><p><b>(b)</b> (3 points) Explain why domains form and how field changes their populations.</p><p><b>(c)</b> (3 points) Relate loop area to energy loss and compute average power for volume <i>V</i>, frequency <i>f</i>, and loop area density <i>A<sub>L</sub></i>.</p><p><b>(d)</b> (3 points) Describe how rate, defects, and leakage alter the observed loop.</p>"
+   "prompt": "<p>A ferroelectric specimen is cycled through a slowly varying electric field and displays a polarization-field loop.</p><p><b>(a)</b> (3 points) Distinguish spontaneous polarization, remanent polarization, and coercive field.</p><p><b>(b)</b> (3 points) Explain why domains form and how field changes their populations.</p><p><b>(c)</b> (3 points) Relate loop area to energy loss and compute average power for volume <i>V</i>, frequency <i>f</i>, and loop area density <i>A<sub>L</sub></i>.</p><p><b>(d)</b> (3 points) Describe how rate, defects, and leakage alter the observed loop.</p>",
+   "section": "7"
   },
   {
    "id": "FRQ-19",
    "page": 21,
    "title": "BaTiO3 evidence chain",
-   "prompt": "<p>A researcher claims a ceramic barium titanate sample is ferroelectric because its low-frequency capacitance is very large.</p><p><b>(a)</b> (3 points) Explain why the capacitance observation alone is insufficient.</p><p><b>(b)</b> (3 points) Identify structural and microscopic features expected in a polar BaTiO3 phase.</p><p><b>(c)</b> (3 points) Design an evidence package that tests switchability and controls artifacts.</p><p><b>(d)</b> (3 points) Explain how temperature dependence connects a soft mode, dielectric anomaly, and phase transition.</p>"
+   "prompt": "<p>A researcher claims a ceramic barium titanate sample is ferroelectric because its low-frequency capacitance is very large.</p><p><b>(a)</b> (3 points) Explain why the capacitance observation alone is insufficient.</p><p><b>(b)</b> (3 points) Identify structural and microscopic features expected in a polar BaTiO3 phase.</p><p><b>(c)</b> (3 points) Design an evidence package that tests switchability and controls artifacts.</p><p><b>(d)</b> (3 points) Explain how temperature dependence connects a soft mode, dielectric anomaly, and phase transition.</p>",
+   "section": "7"
   },
   {
    "id": "FRQ-20",
    "page": 22,
    "title": "Comprehensive dielectric inverse problem",
-   "prompt": "<p>An unknown insulating sample is measured over temperature, density or pressure, frequency, field amplitude, and crystal orientation.</p><p><b>(a)</b> (3 points) Build a decision tree for identifying electronic, orientational, ionic, and ferroelectric contributions.</p><p><b>(b)</b> (3 points) Specify the equations or scaling laws used at each branch.</p><p><b>(c)</b> (3 points) Describe consistency checks that distinguish local-field effects from a change in molecular polarizability.</p><p><b>(d)</b> (3 points) State a final evidence standard before reporting a microscopic mechanism.</p>"
+   "prompt": "<p>An unknown insulating sample is measured over temperature, density or pressure, frequency, field amplitude, and crystal orientation.</p><p><b>(a)</b> (3 points) Build a decision tree for identifying electronic, orientational, ionic, and ferroelectric contributions.</p><p><b>(b)</b> (3 points) Specify the equations or scaling laws used at each branch.</p><p><b>(c)</b> (3 points) Describe consistency checks that distinguish local-field effects from a change in molecular polarizability.</p><p><b>(d)</b> (3 points) State a final evidence standard before reporting a microscopic mechanism.</p>",
+   "section": "6"
   }
  ]
 });
