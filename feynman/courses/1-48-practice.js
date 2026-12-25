@@ -660,25 +660,29 @@ Feynman.add('1-48', 'practice', {
    "id": "FRQ-09",
    "page": 16,
    "title": "Space-time beating derivation",
-   "prompt": "<p>Two equal traveling waves are <i>cos(k<sub>1</sub>x-ω<sub>1</sub>t)</i> and <i>cos(k<sub>2</sub>x-ω<sub>2</sub>t)</i>.</p><p><b>(a) (3 points)</b> Factor their sum into envelope and carrier factors.</p><p><b>(b) (3 points)</b> Derive the finite-difference envelope speed.</p><p><b>(c) (3 points)</b> Identify an approximate carrier phase speed.</p><p><b>(d) (3 points)</b> State the assumptions needed to replace the finite difference by group velocity.</p>"
+   "prompt": "<p>Two unit-amplitude waves have phases <span class=\"fl-inline\">\\theta_j=k_jx-\\omega_jt</span> for <span class=\"fl-inline\">j=1,2</span>, with distinct nearby positive wave numbers. Their fields are <span class=\"fl-inline\">\\cos\\theta_1</span> and <span class=\"fl-inline\">\\cos\\theta_2</span>.</p><p><b>(a) (3 points)</b> Factor their sum into envelope and carrier factors.</p><p><b>(b) (3 points)</b> Derive the finite-difference envelope speed.</p><p><b>(c) (3 points)</b> Identify an approximate carrier phase speed.</p><p><b>(d) (3 points)</b> State the assumptions needed to replace the finite difference by group velocity.</p>",
+   "section": "4"
   },
   {
    "id": "FRQ-10",
    "page": 16,
    "title": "Polynomial dispersion",
-   "prompt": "<p>A one-dimensional medium has <i>ω(k)=ck+α k<sup>2</sup></i>, and a packet is centered at <i>k<sub>0</sub>&gt;0</i>.</p><p><b>(a) (3 points)</b> Find phase and group velocities at <i>k<sub>0</sub></i>.</p><p><b>(b) (3 points)</b> Calculate their difference and interpret its sign for <i>α&gt;0</i>.</p><p><b>(c) (3 points)</b> Find the dispersion curvature and predict packet spreading.</p><p><b>(d) (3 points)</b> Evaluate the limit <i>α→0</i> and give a dimensional check for <i>α</i>.</p>"
+   "prompt": "<p>A packet centered at <span class=\"fl-inline\">k_0&gt;0</span> travels in a one-dimensional medium with dispersion <span class=\"fl-inline\">\\omega(k)=ck+\\alpha k^2</span>.</p><p><b>(a) (3 points)</b> Find phase and group velocities at <i>k<sub>0</sub></i>.</p><p><b>(b) (3 points)</b> Calculate their difference and interpret its sign for <i>α&gt;0</i>.</p><p><b>(c) (3 points)</b> Find the dispersion curvature and predict packet spreading.</p><p><b>(d) (3 points)</b> Evaluate the limit <i>α→0</i> and give a dimensional check for <i>α</i>.</p>",
+   "section": "4"
   },
   {
    "id": "FRQ-11",
    "page": 16,
    "title": "Simplified x-ray dispersion",
-   "prompt": "<p>The chapter's illustrative model is <i>k(ω)=ω/c-a/(ω c)</i>, with <i>a&gt;0</i>.</p><p><b>(a) (3 points)</b> Derive phase velocity in terms of <i>a/ω<sup>2</sup></i>.</p><p><b>(b) (3 points)</b> Differentiate and derive group velocity.</p><p><b>(c) (3 points)</b> For <i>a/ω<sup>2</sup>=0.020</i>, calculate both velocities as fractions of <i>c</i>.</p><p><b>(d) (3 points)</b> Resolve the apparent relativity concern and state one limitation of the model.</p>"
+   "prompt": "<p>Consider the illustrative x-ray model <span class=\"fl-inline\">k(\\omega)=\\omega/c-a/(\\omega c)</span> for positive <span class=\"fl-inline\">a,\\omega</span> and <span class=\"fl-inline\">0&lt;a/\\omega^2\\ll1</span>.</p><p><b>(a) (3 points)</b> Derive phase velocity in terms of <i>a/ω<sup>2</sup></i>.</p><p><b>(b) (3 points)</b> Differentiate and derive group velocity.</p><p><b>(c) (3 points)</b> For <i>a/ω<sup>2</sup>=0.020</i>, calculate both velocities as fractions of <i>c</i>.</p><p><b>(d) (3 points)</b> Resolve the apparent relativity concern and state one limitation of the model.</p>",
+   "section": "4"
   },
   {
    "id": "FRQ-12",
    "page": 16,
    "title": "Localization and spectral width",
-   "prompt": "<p>A Gaussian-like packet has central wave number <i>k<sub>0</sub>=20 m<sup>−1</sup></i> and characteristic spread <i>Δ k=0.50 m<sup>−1</sup></i>.</p><p><b>(a) (3 points)</b> Estimate its spatial extent using a reciprocal-width argument.</p><p><b>(b) (3 points)</b> Predict the extent if <i>Δ k</i> is halved.</p><p><b>(c) (3 points)</b> For <i>ω=ck+α k<sup>2</sup></i>, estimate the spread in group velocity as <i>|ω''|Δ k</i>.</p><p><b>(d) (3 points)</b> Explain why an exactly monochromatic state cannot satisfy the original localization.</p>"
+   "prompt": "<p>A Gaussian-like packet has <span class=\"fl-inline\">k_0=20\\,\\mathrm{m^{-1}}</span> and characteristic spread <span class=\"fl-inline\">\\Delta k=0.50\\,\\mathrm{m^{-1}}</span>.</p><p><b>(a) (3 points)</b> Estimate its extent using reciprocal widths.</p><p><b>(b) (3 points)</b> What happens if <span class=\"fl-inline\">\\Delta k</span> is halved?</p><p><b>(c) (3 points)</b> For <span class=\"fl-inline\">\\omega=ck+\\alpha k^2</span>, estimate <span class=\"fl-inline\">\\Delta v_g</span> using <span class=\"fl-inline\">|\\omega''|\\Delta k</span> and the separation this produces after time <span class=\"fl-inline\">t</span>.</p><p><b>(d) (3 points)</b> Why does a single wave number fail to give this localized packet?</p>",
+   "section": "4"
   },
   {
    "id": "FRQ-13",
