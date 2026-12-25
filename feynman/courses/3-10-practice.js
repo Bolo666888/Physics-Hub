@@ -688,25 +688,29 @@ Feynman.add('3-10', 'practice', {
    "id": "FRQ-13",
    "page": 17,
    "title": "Spin Hamiltonian construction",
-   "prompt": "<p>A spin-one-half magnetic moment with positive projection magnitude <i>μ</i> sits in arbitrary uniform <b><i>B</i></b>.</p><p><b>(a) (3 points)</b> Declare the sign convention and <i>z</i>-basis.</p><p><b>(b) (3 points)</b> Derive all four matrix entries.</p><p><b>(c) (3 points)</b> Verify Hermiticity and obtain eigenenergies.</p><p><b>(d) (3 points)</b> Reverse the field and interpret the result.</p>"
+   "prompt": "<p>A spin-one-half magnetic moment with positive projection magnitude <i>μ</i> sits in arbitrary uniform <b><i>B</i></b>.</p><p><b>(a) (3 points)</b> Declare the sign convention and <i>z</i>-basis.</p><p><b>(b) (3 points)</b> Derive all four matrix entries.</p><p><b>(c) (3 points)</b> Verify Hermiticity and obtain eigenenergies.</p><p><b>(d) (3 points)</b> Reverse the field and interpret the result.</p>",
+   "section": "6"
   },
   {
    "id": "FRQ-14",
    "page": 17,
    "title": "Field-direction eigenspinors",
-   "prompt": "<p>The field direction has polar angles <i>θ,φ</i>.</p><p><b>(a) (3 points)</b> Write a normalized lower-energy aligned spinor.</p><p><b>(b) (3 points)</b> Construct its orthogonal partner.</p><p><b>(c) (3 points)</b> Verify limiting directions and overlap.</p><p><b>(d) (3 points)</b> Rotate <i>φ</i> by <i>2π</i> and distinguish direction from global phase.</p>"
+   "prompt": "<p>The field direction has polar angles <i>θ,φ</i>.</p><p><b>(a) (3 points)</b> Write a normalized lower-energy aligned spinor.</p><p><b>(b) (3 points)</b> Construct its orthogonal partner.</p><p><b>(c) (3 points)</b> Verify limiting directions and overlap.</p><p><b>(d) (3 points)</b> Rotate <i>φ</i> by <i>2π</i> and distinguish direction from global phase.</p>",
+   "section": "6"
   },
   {
    "id": "FRQ-15",
    "page": 17,
    "title": "Longitudinal spin phase",
-   "prompt": "<p>A <i>+x</i> state evolves under <i>H=-μ B<sub>0</sub>σ<sub>z</sub></i>, after which a weak transverse field <i>B<sub>1</sub>cosω t</i> is applied.</p><p><b>(a) (3 points)</b> Resolve the initial state in the static-field energy basis.</p><p><b>(b) (3 points)</b> Evolve both amplitudes with correct signs.</p><p><b>(c) (3 points)</b> Project onto transverse analyzers and obtain the Larmor frequency.</p><p><b>(d) (3 points)</b> Tune the transverse drive near resonance and explain the connection to stimulated spin flips and a spin maser.</p>"
+   "prompt": "<p>A <i>+x</i> state evolves under <i>H=-μ B<sub>0</sub>σ<sub>z</sub></i>, after which a weak transverse field <i>B<sub>1</sub>cosω t</i> is applied.</p><p><b>(a) (3 points)</b> Resolve the initial state in the static-field energy basis.</p><p><b>(b) (3 points)</b> Evolve both amplitudes with correct signs.</p><p><b>(c) (3 points)</b> Project onto transverse analyzers and obtain the Larmor frequency.</p><p><b>(d) (3 points)</b> Tune the transverse drive near resonance and explain the connection to stimulated spin flips and a spin maser.</p>",
+   "section": "7"
   },
   {
    "id": "FRQ-16",
    "page": 17,
    "title": "Electron sign convention",
-   "prompt": "<p>A real electron has <b><i>μ</i></b><i><sub>e</sub>=γ<sub>e</sub></i> <b><i>S</i></b> with <i>γ<sub>e</sub>&lt;0</i>.</p><p><b>(a) (3 points)</b> Relate the signed electron moment to the positive-magnitude model.</p><p><b>(b) (3 points)</b> Derive the energy ordering for field along <i>+z</i>.</p><p><b>(c) (3 points)</b> State precession magnitude and sense.</p><p><b>(d) (3 points)</b> Replace electron with a particle of positive <i>γ</i>.</p>"
+   "prompt": "<p>A real electron has <b><i>μ</i></b><i><sub>e</sub>=γ<sub>e</sub></i> <b><i>S</i></b> with <i>γ<sub>e</sub>&lt;0</i>.</p><p><b>(a) (3 points)</b> Relate the signed electron moment to the positive-magnitude model.</p><p><b>(b) (3 points)</b> Derive the energy ordering for field along <i>+z</i>.</p><p><b>(c) (3 points)</b> State precession magnitude and sense.</p><p><b>(d) (3 points)</b> Replace electron with a particle of positive <i>γ</i>.</p>",
+   "section": "7"
   },
   {
    "id": "FRQ-17",
