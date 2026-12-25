@@ -52,7 +52,7 @@ Feynman.add('3-05', 'answers', {
  "MCQ-06": {
   "answer": "B",
   "page": 5,
-  "why": "<p>A pure selected middle channel resets the downstream preparation; earlier history controls throughput, not normalized later fractions.</p>",
+  "why": "<p>Let <span class=\"fl-inline\">p</span> be the nonzero probability of passing the <span class=\"fl-inline\">0T</span> selector. The joint probability of passing it and reaching channel <span class=\"fl-inline\">rR</span> is <span class=\"fl-inline\">p|\\langle rR|0T\\rangle|^2</span>. Divide by <span class=\"fl-inline\">p</span> to find</p><span class=\"fl-display\">P(rR\\mid 0T)=|\\langle rR|0T\\rangle|^2.</span><p>The first preparation affects how many atoms reach the selector. All surviving atoms enter the final ideal analyzer in the same selected state.</p>",
   "other": {
    "A": "<p>The lecture's history-independence result rejects a permanent first label.</p>",
    "C": "<p>Joint counts must be conditioned on middle transmission.</p>",
@@ -62,17 +62,17 @@ Feynman.add('3-05', 'answers', {
  "MCQ-07": {
   "answer": "D",
   "page": 5,
-  "why": "<p>Amplitudes multiply along successive selected stages and are read from the initial ket toward the final bra.</p>",
+  "why": "<p>Selection of <span class=\"fl-inline\">tT</span> inserts the projector <span class=\"fl-inline\">|tT\\rangle\\langle tT|</span>. Sandwich it between the prepared ket and the final bra,</p><span class=\"fl-display\">\\mathcal A=\\langle rR|tT\\rangle\\langle tT|sS\\rangle.</span><p>Read the product from right to left in chronological order. Only after multiplying these successive amplitudes does the modulus square give the joint probability.</p>",
   "other": {
    "A": "<p>Alternative routes add; successive stages multiply.</p>",
    "B": "<p>Squaring belongs after forming the total amplitude.</p>",
-   "C": "<p>Reversed amplitudes require complex conjugation.</p>"
+   "C": "<p>Reversing the two individual overlaps gives the complex conjugate of the forward product. Its phase can be different even when both magnitudes agree.</p>"
   }
  },
  "MCQ-08": {
   "answer": "C",
   "page": 5,
-  "why": "<p>An ideal eigenstate is perfectly repeatable in the same analyzer basis and orthogonal to the other base channels.</p>",
+  "why": "<p>A successful ideal filter selects one nondegenerate spin projection <span class=\"fl-inline\">|iS\\rangle</span>. The same-axis overlaps are <span class=\"fl-inline\">\\langle jS|iS\\rangle=\\delta_{ji}</span>, so a retest must recover the selected channel with probability one. Leakage into either neighboring channel points to imperfect selection or intervening evolution.</p>",
   "other": {
    "A": "<p>Rotated probabilities need not be equal.</p>",
    "B": "<p>Real beams need not have zero spatial width.</p>",
@@ -82,7 +82,7 @@ Feynman.add('3-05', 'answers', {
  "MCQ-09": {
   "answer": "A",
   "page": 6,
-  "why": "<p>Completeness reconstructs the identity only for coherent, balanced recombination into the same final mode.</p>",
+  "why": "<p>For equal transmission and matched paths, summing all intermediate spin projections inserts the identity,</p><span class=\"fl-display\">\\sum_{t}|tT\\rangle\\langle tT|=I.</span><p>The final amplitude is unchanged up to a common phase. Unequal phases, loss or orthogonal path records can change the action even if every mask is open.</p>",
   "other": {
    "B": "<p>Orthogonal records remove cross terms.</p>",
    "C": "<p>Equal intensities do not fix phases.</p>",
@@ -92,7 +92,7 @@ Feynman.add('3-05', 'answers', {
  "MCQ-10": {
   "answer": "D",
   "page": 6,
-  "why": "<p>Quantum alternatives leading to the same event add as signed complex amplitudes before the final absolute square.</p>",
+  "why": "<p>Suppose the three paths contribute <span class=\"fl-inline\">1/4</span>, <span class=\"fl-inline\">-1/2</span> and <span class=\"fl-inline\">1/4</span> to one final channel. The outer path alone gives <span class=\"fl-inline\">1/16</span>, while all three give</p><span class=\"fl-display\">\\left|\\frac14-\\frac12+\\frac14\\right|^2=0.</span><p>Destructive interference removes this particular outcome. With lossless recombination the remaining probability goes to other channels.</p>",
   "other": {
    "A": "<p>The effect needs no new path force.</p>",
    "B": "<p>Detector efficiency is not divided by path count.</p>",
@@ -302,7 +302,7 @@ Feynman.add('3-05', 'answers', {
  "MCQ-31": {
   "answer": "D",
   "page": 15,
-  "why": "<p>Multiply each probability of reaching <i>0T</i> by the common conditional factor <i>1/4</i>.</p>",
+  "why": "<p>For either input the joint probability is the chance of passing <span class=\"fl-inline\">0T</span> multiplied by the conditional chance of subsequently passing <span class=\"fl-inline\">+R</span>. Therefore</p><span class=\"fl-display\">0.20(1/4)=0.050,\\qquad 0.45(1/4)=0.1125.</span><p>Among survivors the final fraction is the same. Relative to the incident beams the throughputs differ.</p>",
   "other": {
    "A": "<p>Those are conditional rather than joint values.</p>",
    "B": "<p>The final filter removes an additional fraction.</p>",
@@ -312,7 +312,7 @@ Feynman.add('3-05', 'answers', {
  "MCQ-32": {
   "answer": "D",
   "page": 15,
-  "why": "<p>Both joint probabilities contain the same chance of reaching the selected middle state.</p>",
+  "why": "<p>In the ideal selected sequence, write <span class=\"fl-inline\">p=|\\langle tT|sS\\rangle|^2</span>. Provided the denominator is nonzero, the joint-probability ratio reduces to</p><span class=\"fl-display\">\\frac{p|\\langle rR|tT\\rangle|^2}{p|\\langle qR|tT\\rangle|^2}</span><span class=\"fl-display\">=\\frac{|\\langle rR|tT\\rangle|^2}{|\\langle qR|tT\\rangle|^2}.</span><p>The original <span class=\"fl-inline\">S</span> label appears only through the canceled factor.</p>",
   "other": {
    "A": "<p>Middle throughput is not universally one third.</p>",
    "B": "<p>Final overlaps can differ; their ratio remains.</p>",
@@ -322,27 +322,27 @@ Feynman.add('3-05', 'answers', {
  "MCQ-33": {
   "answer": "B",
   "page": 16,
-  "why": "<p>Poor spatial resolution correlates the accepted motion with more than one ideal channel.</p>",
+  "why": "<p>A mask selects a spatial window. If several spin projections have wave packets in that window, the transmitted beam can retain spin correlated with its motion. A repeated analyzer can then detect unwanted channels. Their counts provide an experimental estimate of leakage.</p>",
   "other": {
    "A": "<p>A larger Hilbert-space state still exists.</p>",
    "C": "<p>Overlap does not force equal coherent amplitudes.</p>",
-   "D": "<p>Imperfect resolution lowers rather than raises ideal purity.</p>"
+   "D": "<p>A window overlapping more than one packet does not by itself select a single spin eigenstate. It can reduce the purity of the spin preparation.</p>"
   }
  },
  "MCQ-34": {
   "answer": "D",
   "page": 16,
-  "why": "<p>A relative path phase changes the coherent recombined state without requiring loss.</p>",
+  "why": "<p>Put <span class=\"fl-inline\">P_0=|0T\\rangle\\langle0T|</span>. The phase shifter and balanced recombiner implement</p><span class=\"fl-display\">U=I+(e^{i\\delta}-1)P_0.</span><p>The middle component acquires a phase of unit magnitude. The <span class=\"fl-inline\">T</span> probabilities stay fixed, but an analyzer mixing this path with either unaffected component can reveal the relative phase.</p>",
   "other": {
    "A": "<p>Identity requires matched phases as well as transmission.</p>",
    "B": "<p>A phase alone does not alter separated-path magnitudes.</p>",
-   "C": "<p>A stable phase creates a new pure superposition, not automatic decoherence.</p>"
+   "C": "<p>A fixed, known phase is a coherent unitary operation. Losing phase information over many trials would be a different process.</p>"
   }
  },
  "MCQ-35": {
   "answer": "C",
   "page": 17,
-  "why": "<p>Distinguishable complete alternatives contribute incoherently to the unsorted result.</p>",
+  "why": "<p>Write the final-channel amplitude together with the records as <span class=\"fl-inline\">\\sum_j a_j|m_j\\rangle</span>. Ignoring the records means evaluating the full norm,</p><span class=\"fl-display\">P=\\sum_{i,j}a_i^*a_j\\langle m_i|m_j\\rangle.</span><p>Orthogonal normalized records have <span class=\"fl-inline\">\\langle m_i|m_j\\rangle=\\delta_{ij}</span>, leaving <span class=\"fl-inline\">\\sum_j|a_j|^2</span>. The physical distinguishability persists without an observer reading the record.</p>",
   "other": {
    "A": "<p>Record overlap controls the cross terms.</p>",
    "B": "<p>No maximum-amplitude rule exists.</p>",

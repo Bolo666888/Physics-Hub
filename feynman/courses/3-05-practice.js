@@ -69,7 +69,8 @@ Feynman.add('3-05', 'practice', {
     "Only the prepared state <i>0T</i> and the orientation of the <i>R</i> analyzer.",
     "The product of all earlier beam intensities without any conditional normalization.",
     "A uniform one-third distribution, because the middle label is zero."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-07",
@@ -80,7 +81,8 @@ Feynman.add('3-05', 'practice', {
     "<i>|</i>⟨ <i>rR|tT</i>⟩<i>|<sup>2</sup>|</i>⟨ <i>tT|sS</i>⟩<i>|<sup>2</sup></i>, already a probability.",
     "⟨ <i>tT|rR</i>⟩⟨ <i>sS|tT</i>⟩, reversing both transitions without conjugation.",
     "⟨ <i>rR|tT</i>⟩⟨ <i>tT|sS</i>⟩."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-08",
@@ -91,7 +93,8 @@ Feynman.add('3-05', 'practice', {
     "The selected spot has zero transverse width despite diffraction and velocity spread.",
     "A repeated identical filter transmits only the same selected channel with unit probability.",
     "Opening two masks gives the same count as opening one mask in every later experiment."
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-09",
@@ -102,7 +105,8 @@ Feynman.add('3-05', 'practice', {
     "Whenever all three paths reach any detector, even if each leaves a permanent orthogonal record.",
     "Whenever each separated path has the same measured intensity, regardless of relative phase.",
     "Whenever no human reads the masks, even if two paths are physically blocked."
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-10",
@@ -113,7 +117,8 @@ Feynman.add('3-05', 'practice', {
     "The detector divides its efficiency by the number of available paths in a classical counting rule.",
     "Probability conservation requires every individual output count to decrease whenever another path opens.",
     "The added channel amplitudes can cancel the amplitude already reaching that final event."
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-11",
@@ -349,18 +354,20 @@ Feynman.add('3-05', 'practice', {
     "<i>0.20</i> and <i>0.45</i>, ignoring the final <i>R</i> selection.",
     "<i>0.80</i> and <i>1.80</i>, dividing rather than multiplying probabilities.",
     "<i>0.05</i> and <i>0.1125</i>."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-32",
    "page": 10,
-   "prompt": "<p>Why is <i>P(rR,tT|sS)/P(qR,tT|sS)</i> independent of the first selected <i>S</i> state?</p>",
+   "prompt": "<p>With a nonzero denominator, why is <span class=\"fl-inline\">P(rR,tT\\mid sS)/P(qR,tT\\mid sS)</span> independent of the initially selected <span class=\"fl-inline\">S</span> state?</p>",
    "choices": [
     "The first filter always transmits exactly one third of every input beam.",
     "The two final overlaps must be equal for any analyzer orientation.",
     "Quantum probabilities ignore every apparatus placed before the last one.",
     "The common factor <i>|</i>⟨ <i>tT|sS</i>⟩<i>|<sup>2</sup></i> cancels from the ratio."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-33",
@@ -371,7 +378,8 @@ Feynman.add('3-05', 'practice', {
     "The mask can transmit unwanted spin-motion components, so repeat filtering may not be perfectly deterministic.",
     "The three base-state amplitudes must all be exactly equal and coherent.",
     "The apparatus becomes an ideal projective filter with greater purity."
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-34",
@@ -382,7 +390,8 @@ Feynman.add('3-05', 'practice', {
     "Only the direct <i>T</i>-basis populations can change before recombination.",
     "The atom becomes an incoherent one-third mixture for every nonzero phase.",
     "Transmission can remain complete while later spin interference changes with <i>δ</i>."
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-35",
@@ -393,7 +402,8 @@ Feynman.add('3-05', 'practice', {
     "Keep only the path with the largest amplitude and discard the others.",
     "Add the three path probabilities; the cross terms are removed by orthogonal records.",
     "Set the final probability to zero because nobody looked at the records."
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-36",
