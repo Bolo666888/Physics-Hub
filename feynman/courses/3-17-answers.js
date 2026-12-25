@@ -102,101 +102,101 @@ Feynman.add('3-17', 'answers', {
  "MCQ-11": {
   "answer": "A",
   "page": 6,
-  "why": "<p>The circular polarization states acquire rotation phases <i>e<sup>± iφ</sup></i>, corresponding to <i>m=±1</i>. Deeper check: Check torque units.</p>",
+  "why": "<p>A circular wave along <span class=\"fl-inline\">+z</span> acquires an axes-rotation phase <span class=\"fl-inline\">e^{\\pm i\\phi}</span>. Comparing with <span class=\"fl-inline\">e^{im\\phi}</span> gives <span class=\"fl-inline\">J_z=\\pm\\hbar</span> per photon for a plane wave. An absorbing target receives <span class=\"fl-inline\">\\pm\\hbar</span> per energy <span class=\"fl-inline\">\\hbar\\omega</span>, so the spin torque is <span class=\"fl-inline\">\\pm P/\\omega</span> with units <span class=\"fl-inline\">\\mathrm{J}=\\mathrm{N\\,m}</span>.</p>",
   "other": {
-   "B": "<p>The algebraic value in \"<i>0</i> because light is massless\" does not follow from the rotation phases or normalized probabilities. Evaluating photon rotation eigenphase gives \"<i>±</i>ℏ, with sign set by helicity.\"</p>",
-   "C": "<p>The algebraic value in \"<i>±</i>ℏ<i>/2</i>\" does not follow from the rotation phases or normalized probabilities. Evaluating photon rotation eigenphase gives \"<i>±</i>ℏ, with sign set by helicity.\"</p>",
-   "D": "<p>The statement \"<i>±2</i>ℏ for every optical photon\" miscounts angular-momentum or polarization states. Using photon rotation eigenphase gives the physically allowed result \"<i>±</i>ℏ, with sign set by helicity.\"</p>"
+   "B": "<p>Zero rest mass does not eliminate helicity. The two transverse states have nonzero opposite projections.</p>",
+   "C": "<p>This would give a half-angle spinor phase under a turn about the propagation axis.</p>",
+   "D": "<p>A helicity of magnitude two would give twice the rotation phase of a transverse circular polarization.</p>"
   }
  },
  "MCQ-12": {
   "answer": "D",
   "page": 7,
-  "why": "<p>Changing the relative phase rotates the linear polarization axis, demonstrating coherence. Deeper check: Compare mean and variance of helicity.</p>",
+  "why": "<p>A linear state can be written <span class=\"fl-inline\">(|+\\rangle+e^{i\\delta}|-\\rangle)/\\sqrt2</span> in the circular basis. Its mean axial spin is zero and its variance is <span class=\"fl-inline\">\\hbar^2</span>. Those moments also occur for an equal mixture. A linear analyzer distinguishes them because the coherent state's transmission varies with the relative phase.</p>",
   "other": {
-   "A": "<p>The statement \"A photon with forbidden helicity zero\" miscounts angular-momentum or polarization states. Using linear polarization coherence gives the physically allowed result \"A coherent equal-magnitude superposition of the two helicities with a definite relative phase.\"</p>",
-   "B": "<p>The option \"An incoherent mixture in every preparation\" confuses conservation of a symmetry sector with invariance of every basis vector. Under linear polarization coherence, the sector may mix while the supported conclusion remains \"A coherent equal-magnitude superposition of the two helicities with a definite relative phase.\"</p>",
-   "C": "<p>The statement \"Two photons, one of each helicity\" miscounts angular-momentum or polarization states. Using linear polarization coherence gives the physically allowed result \"A coherent equal-magnitude superposition of the two helicities with a definite relative phase.\"</p>"
+   "A": "<p>The vanishing mean is an average of two possible nonzero helicities.</p>",
+   "B": "<p>An incoherent equal mixture gives the same transmission through every ideal linear analyzer.</p>",
+   "C": "<p>Superposing two polarization alternatives of one photon leaves the photon number equal to one.</p>"
   }
  },
  "MCQ-13": {
   "answer": "C",
   "page": 7,
-  "why": "<p>Gauge invariance and masslessness leave two physical transverse polarizations. Deeper check: Explain why the limit requires care.</p>",
+  "why": "<p>For a free plane wave moving along <span class=\"fl-inline\">z</span>, transversality leaves two independent electric-field components <span class=\"fl-inline\">E_x,E_y</span>. The combinations <span class=\"fl-inline\">(\\hat x\\pm i\\hat y)/\\sqrt2</span> define the two circular polarizations with helicities <span class=\"fl-inline\">\\pm1</span>. A massive spin-one particle has an additional longitudinal polarization, so its three-state count cannot simply be copied to the photon.</p>",
   "other": {
-   "A": "<p>The statement \"Three, including a physical longitudinal zero-helicity state\" miscounts angular-momentum or polarization states. Using massless versus massive spin-one states gives the physically allowed result \"Two transverse states, <i>+1</i> and <i>-1</i>.\"</p>",
-   "B": "<p>The claim \"One because only right circular light exists\" does not follow from massless versus massive spin-one states: it changes a generator, basis label, or final-state record that the stated operation leaves fixed. The explicit transformation gives \"Two transverse states, <i>+1</i> and <i>-1</i>.\"</p>",
-   "D": "<p>The claim \"Four because electric and magnetic fields count separately\" does not follow from massless versus massive spin-one states: it changes a generator, basis label, or final-state record that the stated operation leaves fixed. The explicit transformation gives \"Two transverse states, <i>+1</i> and <i>-1</i>.\"</p>"
+   "A": "<p>The source-free radiation field has no physical longitudinal polarization for a free photon.</p>",
+   "B": "<p>Fixing the propagation direction leaves two independent axes perpendicular to it.</p>",
+   "D": "<p>The magnetic field follows from the propagation direction and the electric field. It does not double the count.</p>"
   }
  },
  "MCQ-14": {
   "answer": "D",
   "page": 8,
-  "why": "<p>Helicity reverses angular-momentum flow but not positive energy flow. Deeper check: Contrast coherent linear light with the mixture.</p>",
+  "why": "<p>For absorbed power <span class=\"fl-inline\">P</span> at fixed <span class=\"fl-inline\">\\omega</span>, the photon absorption rate is <span class=\"fl-inline\">P/(\\hbar\\omega)</span>. Multiply by signed spin per photon to get</p><span class=\"fl-display\">\\tau_z=\\pm\\frac{P}{\\omega}.</span><p>Reversing helicity reverses the torque. Coherent linear light and an equal circular mixture can both give zero mean torque despite different linear-analyzer responses.</p>",
   "other": {
-   "A": "<p>The claim \"The torque and power both become negative\" does not follow from photon angular-momentum balance: it changes a generator, basis label, or final-state record that the stated operation leaves fixed. The explicit transformation gives \"The torque reverses sign while its magnitude stays <i>P/ω</i>.\"</p>",
-   "B": "<p>The statement \"Nothing changes because helicity is a convention\" miscounts angular-momentum or polarization states. Using photon angular-momentum balance gives the physically allowed result \"The torque reverses sign while its magnitude stays <i>P/ω</i>.\"</p>",
-   "C": "<p>The claim \"The frequency must reverse sign\" does not follow from photon angular-momentum balance: it changes a generator, basis label, or final-state record that the stated operation leaves fixed. The explicit transformation gives \"The torque reverses sign while its magnitude stays <i>P/ω</i>.\"</p>"
+   "A": "<p>Each absorbed photon still supplies positive energy <span class=\"fl-inline\">\\hbar\\omega</span>.</p>",
+   "B": "<p>Each photon now transfers the opposite spin projection at the same rate.</p>",
+   "C": "<p>A pure helicity reversal changes the angular momentum sign. Cancellation would require a balance of both helicities.</p>"
   }
  },
  "MCQ-15": {
   "answer": "A",
   "page": 8,
-  "why": "<p>Tracing or summing over orthogonal final proton spins removes their cross interference term. Deeper check: Write the projected amplitude.</p>",
+  "why": "<p>Write the proton spin amplitude as <span class=\"fl-inline\">u|+\\rangle+v|-\\rangle</span>, where <span class=\"fl-inline\">u=a\\cos(\\theta/2)</span> and <span class=\"fl-inline\">v=b\\sin(\\theta/2)</span> in the stated convention. Summing over spin gives <span class=\"fl-inline\">|u|^2+|v|^2</span> since <span class=\"fl-inline\">\\langle+|-\\rangle=0</span>. Projecting onto <span class=\"fl-inline\">c|+\\rangle+d|-\\rangle</span> would instead give the amplitude <span class=\"fl-inline\">c^*u+d^*v</span> for that outcome.</p>",
   "other": {
-   "B": "<p>The claim \"They are two indistinguishable paths to the identical complete final state\" does not follow from distinguishable final-state records: it changes a generator, basis label, or final-state record that the stated operation leaves fixed. The explicit transformation gives \"They correspond to orthogonal final spin records.\"</p>",
-   "C": "<p>The absolute wording in \"Quantum amplitudes are never added in decay\" ignores the stated degeneracy or convention. The restricted symmetry argument in distinguishable final-state records supports \"They correspond to orthogonal final spin records.\"</p>",
-   "D": "<p>The claim \"The pion measures a classical path before emission\" does not follow from distinguishable final-state records: it changes a generator, basis label, or final-state record that the stated operation leaves fixed. The explicit transformation gives \"They correspond to orthogonal final spin records.\"</p>"
+   "B": "<p>Paths feeding one complete final ket would generally interfere.</p>",
+   "C": "<p>The cross term vanishes by orthogonality for any relative phase.</p>",
+   "D": "<p>Even with a pure initial polarization the unobserved orthogonal outcomes are summed as probabilities.</p>"
   }
  },
  "MCQ-16": {
   "answer": "B",
   "page": 8,
-  "why": "<p>At zero angle, <i>cos<sup>2</sup>(0/2)=1</i> and <i>sin<sup>2</sup>(0/2)=0</i>. Deeper check: Relate endpoint counts to <i>α</i>.</p>",
+  "why": "<p>At <span class=\"fl-inline\">\\theta=0</span> the cosine factor is one and the sine factor zero. Thus <span class=\"fl-inline\">f(0)=|a|^2</span>. At <span class=\"fl-inline\">\\theta=\\pi</span> the roles reverse and <span class=\"fl-inline\">f(\\pi)=|b|^2</span>. After correcting for equal acceptance and exposure, the endpoint asymmetry is</p><span class=\"fl-display\">\\alpha=\\frac{f(0)-f(\\pi)}{f(0)+f(\\pi)}</span><p>for full initial polarization.</p>",
   "other": {
-   "A": "<p>The algebraic value in \"<i>|b|<sup>2</sup></i>\" does not follow from the rotation phases or normalized probabilities. Evaluating Lambda half-angle endpoints gives \"<i>|a|<sup>2</sup></i>.\"</p>",
-   "C": "<p>The algebraic value in \"<i>(|a|<sup>2</sup>+|b|<sup>2</sup>)/2</i>\" does not follow from the rotation phases or normalized probabilities. Evaluating Lambda half-angle endpoints gives \"<i>|a|<sup>2</sup></i>.\"</p>",
-   "D": "<p>The alternative \"Zero for every parity-conserving decay\" applies the wrong spatial transformation or eigenvalue rule. Under Lambda half-angle endpoints, the valid conclusion is \"<i>|a|<sup>2</sup></i>.\"</p>"
+   "A": "<p>This is the backward value, at <span class=\"fl-inline\">\\theta=\\pi</span>.</p>",
+   "C": "<p>The two half-angle factors are equal at <span class=\"fl-inline\">\\theta=\\pi/2</span>.</p>",
+   "D": "<p>The two terms contribute to orthogonal spin outcomes and cannot be combined as a single sum of amplitudes here.</p>"
   }
  },
  "MCQ-17": {
   "answer": "B",
   "page": 9,
-  "why": "<p>Writing the probability sum as <i>β(1+αcosθ)</i> identifies normalized difference over sum. Deeper check: Solve for <i>|a|<sup>2</sup>/|b|<sup>2</sup></i>.</p>",
+  "why": "<p>Let <span class=\"fl-inline\">A=|a|^2</span> and <span class=\"fl-inline\">B=|b|^2</span>. Using <span class=\"fl-inline\">\\cos^2(\\theta/2)=(1+\\cos\\theta)/2</span> and the corresponding minus sign for sine gives</p><span class=\"fl-display\">f=\\tfrac12(A+B)+\\tfrac12(A-B)\\cos\\theta.</span><p>The ratio of the slope to the intercept is <span class=\"fl-inline\">\\alpha=(A-B)/(A+B)</span>. Solving gives <span class=\"fl-inline\">A/B=(1+\\alpha)/(1-\\alpha)</span> for <span class=\"fl-inline\">B&gt;0</span>.</p>",
   "other": {
-   "A": "<p>The algebraic value in \"<i>α=|a+b|<sup>2</sup></i>\" does not follow from the rotation phases or normalized probabilities. Evaluating Lambda asymmetry parameterization gives \"<i>α=(|a|<sup>2</sup>-|b|<sup>2</sup>)/(|a|<sup>2</sup>+|b|<sup>2</sup>)</i>.\"</p>",
-   "C": "<p>The algebraic value in \"<i>α=(a-b)/(a+b)</i> without absolute squares\" does not follow from the rotation phases or normalized probabilities. Evaluating Lambda asymmetry parameterization gives \"<i>α=(|a|<sup>2</sup>-|b|<sup>2</sup>)/(|a|<sup>2</sup>+|b|<sup>2</sup>)</i>.\"</p>",
-   "D": "<p>The claim \"It is an unrestricted detector calibration constant\" does not follow from Lambda asymmetry parameterization: it changes a generator, basis label, or final-state record that the stated operation leaves fixed. The explicit transformation gives \"<i>α=(|a|<sup>2</sup>-|b|<sup>2</sup>)/(|a|<sup>2</sup>+|b|<sup>2</sup>)</i>.\"</p>"
+   "A": "<p>A common amplitude rescaling would change this expression even though it cannot change the normalized shape.</p>",
+   "C": "<p>A complex ratio of amplitudes can depend on a phase that the spin-summed intensity does not measure.</p>",
+   "D": "<p>This reverses the forward and backward labels fixed by the question.</p>"
   }
  },
  "MCQ-18": {
   "answer": "A",
   "page": 9,
-  "why": "<p>The ordinary absolute-value inequality <i>| |a|<sup>2</sup>-|b|<sup>2</sup> |≤|a|<sup>2</sup>+|b|<sup>2</sup></i> gives the bound. Deeper check: Test nonnegativity for all angles.</p>",
+  "why": "<p>The positive rates <span class=\"fl-inline\">A,B</span> or either single nonzero rate give <span class=\"fl-inline\">|A-B|\\le A+B</span>, hence <span class=\"fl-inline\">|\\alpha|\\le1</span>. Equivalently, for <span class=\"fl-inline\">\\beta&gt;0</span> the minimum of <span class=\"fl-inline\">\\beta(1+\\alpha\\cos\\theta)</span> is <span class=\"fl-inline\">\\beta(1-|\\alpha|)</span>. A larger magnitude would predict negative counts near an endpoint.</p>",
   "other": {
-   "B": "<p>The absolute wording in \"Because every angle is less than one radian\" ignores the stated degeneracy or convention. The restricted symmetry argument in positivity of the Lambda rate supports \"It is the difference of two nonnegative intensities divided by their sum.\"</p>",
-   "C": "<p>The alternative \"Because parity sets <i>α=1</i>\" applies the wrong spatial transformation or eigenvalue rule. Under positivity of the Lambda rate, the valid conclusion is \"It is the difference of two nonnegative intensities divided by their sum.\"</p>",
-   "D": "<p>The claim \"No bound exists for an angular coefficient\" does not follow from positivity of the Lambda rate: it changes a generator, basis label, or final-state record that the stated operation leaves fixed. The explicit transformation gives \"It is the difference of two nonnegative intensities divided by their sum.\"</p>"
+   "B": "<p>Emission angles extend from zero to <span class=\"fl-inline\">\\pi</span>. Nonnegativity must hold across the whole range.</p>",
+   "C": "<p>Parity symmetry would give equal forward and backward rates and therefore zero asymmetry.</p>",
+   "D": "<p>The cosine term integrates to zero over a sphere for every <span class=\"fl-inline\">\\alpha</span>.</p>"
   }
  },
  "MCQ-19": {
   "answer": "D",
   "page": 9,
-  "why": "<p>Parity reverses proton momentum but not the axial initial spin, so forward and backward rates must match. Deeper check: Name a detector systematic that can imitate asymmetry.</p>",
+  "why": "<p>Inversion leaves the initial axial spin fixed and reverses the proton momentum, changing <span class=\"fl-inline\">\\cos\\theta</span> to <span class=\"fl-inline\">-\\cos\\theta</span>. Equality <span class=\"fl-inline\">f(\\theta)=f(\\pi-\\theta)</span> in this linear distribution requires <span class=\"fl-inline\">\\alpha=0</span>. Thus <span class=\"fl-inline\">|a|=|b|</span> and the rate is isotropic. Unequal forward and backward efficiency could imitate a nonzero coefficient in raw counts.</p>",
   "other": {
-   "A": "<p>The claim \"Only forward protons would be allowed\" does not follow from parity test in Lambda decay: it changes a generator, basis label, or final-state record that the stated operation leaves fixed. The explicit transformation gives \"The distribution would be isotropic, requiring <i>|a|=|b|</i>.\"</p>",
-   "B": "<p>The algebraic value in \"The rate would be proportional to <i>cosθ</i> alone\" does not follow from the rotation phases or normalized probabilities. Evaluating parity test in Lambda decay gives \"The distribution would be isotropic, requiring <i>|a|=|b|</i>.\"</p>",
-   "C": "<p>The claim \"Both amplitudes would vanish\" does not follow from parity test in Lambda decay: it changes a generator, basis label, or final-state record that the stated operation leaves fixed. The explicit transformation gives \"The distribution would be isotropic, requiring <i>|a|=|b|</i>.\"</p>"
+   "A": "<p>An inversion symmetry pairs forward events with equally likely backward events.</p>",
+   "B": "<p>A cosine alone changes sign under inversion and becomes negative on half the sphere.</p>",
+   "C": "<p>Equality of endpoint rates permits both amplitudes to have nonzero equal magnitudes.</p>"
   }
  },
  "MCQ-20": {
   "answer": "B",
   "page": 10,
-  "why": "<p>Parity leaves <b><i>S</i></b> unchanged and reverses <b><i>p</i></b>, making their dot product a pseudoscalar. Deeper check: Separate dynamical asymmetry from polarization dilution.</p>",
+  "why": "<p>Spin is axial, so <span class=\"fl-inline\">\\mathbf S\\to\\mathbf S</span> under inversion. Momentum is polar and reverses, giving <span class=\"fl-inline\">\\mathbf S\\cdot\\mathbf p\\to-\\mathbf S\\cdot\\mathbf p</span>. With a partially polarized source of known polarization <span class=\"fl-inline\">P</span>, the slope in the normalized distribution is <span class=\"fl-inline\">P\\alpha</span>. An unpolarized sample therefore has zero slope even for parity-violating dynamics.</p>",
   "other": {
-   "A": "<p>The alternative \"It remains even because both vectors reverse\" applies the wrong spatial transformation or eigenvalue rule. Under pseudoscalar spin-momentum correlation, the valid conclusion is \"It changes sign because spin is axial and momentum polar.\"</p>",
-   "C": "<p>The claim \"It becomes a vector rather than a scalar\" does not follow from pseudoscalar spin-momentum correlation: it changes a generator, basis label, or final-state record that the stated operation leaves fixed. The explicit transformation gives \"It changes sign because spin is axial and momentum polar.\"</p>",
-   "D": "<p>The statement \"It is undefined for spin one-half\" miscounts angular-momentum or polarization states. Using pseudoscalar spin-momentum correlation gives the physically allowed result \"It changes sign because spin is axial and momentum polar.\"</p>"
+   "A": "<p>An axial vector transforms differently from a polar vector under inversion.</p>",
+   "C": "<p>The dot product remains a single number. Its odd inversion sign makes it a pseudoscalar.</p>",
+   "D": "<p>A polarized spin-half state can have a nonzero spin projection along a specified momentum.</p>"
   }
  },
  "MCQ-21": {

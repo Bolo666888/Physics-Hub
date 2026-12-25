@@ -123,112 +123,122 @@ Feynman.add('3-17', 'practice', {
   {
    "id": "MCQ-11",
    "page": 6,
-   "prompt": "<p>How much axial angular momentum does one circularly polarized photon carry?</p>",
+   "prompt": "<p>How much spin angular momentum along the propagation direction does a circularly polarized plane-wave photon carry?</p>",
    "choices": [
-    "<i>±</i>ℏ, with sign set by helicity.",
-    "<i>0</i> because light is massless.",
-    "<i>±</i>ℏ<i>/2</i>.",
-    "<i>±2</i>ℏ for every optical photon."
-   ]
+    "<span class=\"fl-inline\">\\pm\\hbar</span> according to helicity",
+    "<span class=\"fl-inline\">0</span>",
+    "<span class=\"fl-inline\">\\pm\\hbar/2</span>",
+    "<span class=\"fl-inline\">\\pm2\\hbar</span>"
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-12",
    "page": 6,
    "prompt": "<p>What is a linearly polarized one-photon state?</p>",
    "choices": [
-    "A photon with forbidden helicity zero.",
-    "An incoherent mixture in every preparation.",
-    "Two photons, one of each helicity.",
-    "A coherent equal-magnitude superposition of the two helicities with a definite relative phase."
-   ]
+    "A zero-helicity photon.",
+    "An equal incoherent mixture of the two helicities.",
+    "A two-photon state with one photon of each helicity.",
+    "An equal-magnitude coherent superposition of the helicities with fixed relative phase."
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-13",
    "page": 6,
    "prompt": "<p>How many helicity states does a free massless photon have?</p>",
    "choices": [
-    "Three, including a physical longitudinal zero-helicity state.",
-    "One because only right circular light exists.",
-    "Two transverse states, <i>+1</i> and <i>-1</i>.",
-    "Four because electric and magnetic fields count separately."
-   ]
+    "Three, including a longitudinal state.",
+    "One, since the propagation direction is fixed.",
+    "Two, both transverse.",
+    "Four, counting electric and magnetic polarizations separately."
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-14",
    "page": 6,
-   "prompt": "<p>A circular beam reverses helicity at fixed absorbed power. What changes?</p>",
+   "prompt": "<p>A fully absorbing target receives a circular plane wave of fixed frequency and power <span class=\"fl-inline\">P</span>. What happens to its spin torque when helicity is reversed?</p>",
    "choices": [
-    "The torque and power both become negative.",
-    "Nothing changes because helicity is a convention.",
-    "The frequency must reverse sign.",
-    "The torque reverses sign while its magnitude stays <i>P/ω</i>."
-   ]
+    "Torque and absorbed power both reverse.",
+    "The torque stays unchanged.",
+    "The torque falls to zero.",
+    "The torque changes sign and keeps magnitude <span class=\"fl-inline\">P/\\omega</span>."
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-15",
    "page": 7,
-   "prompt": "<p>In polarized <i>Λ<sup>0</sup></i> decay, why are the two proton-spin contributions added as probabilities?</p>",
+   "prompt": "<p>In polarized <span class=\"fl-inline\">\\Lambda^0</span> decay, why are the two proton spin contributions added as probabilities when spin is unobserved?</p>",
    "choices": [
-    "They correspond to orthogonal final spin records.",
-    "They are two indistinguishable paths to the identical complete final state.",
-    "Quantum amplitudes are never added in decay.",
-    "The pion measures a classical path before emission."
-   ]
+    "They end in orthogonal final spin states.",
+    "They are two paths to the same final spin ket.",
+    "The two amplitudes must have a relative phase of <span class=\"fl-inline\">\\pi/2</span>.",
+    "Only a classical mixture can describe the initial polarization."
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-16",
    "page": 7,
-   "prompt": "<p>What is <i>f(0)</i> for the Lambda distribution?</p>",
+   "prompt": "<p>For <span class=\"fl-inline\">f(\\theta)=|a|^2\\cos^2(\\theta/2)+|b|^2\\sin^2(\\theta/2)</span>, what is <span class=\"fl-inline\">f(0)</span>?</p>",
    "choices": [
-    "<i>|b|<sup>2</sup></i>.",
-    "<i>|a|<sup>2</sup></i>.",
-    "<i>(|a|<sup>2</sup>+|b|<sup>2</sup>)/2</i>.",
-    "Zero for every parity-conserving decay."
-   ]
+    "<span class=\"fl-inline\">|b|^2</span>",
+    "<span class=\"fl-inline\">|a|^2</span>",
+    "<span class=\"fl-inline\">(|a|^2+|b|^2)/2</span>",
+    "<span class=\"fl-inline\">|a+b|^2</span>"
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-17",
    "page": 7,
-   "prompt": "<p>How is the Lambda asymmetry parameter defined?</p>",
+   "prompt": "<p>With <span class=\"fl-inline\">a</span> the forward and <span class=\"fl-inline\">b</span> the backward spin amplitude, which coefficient multiplies <span class=\"fl-inline\">\\cos\\theta</span> inside <span class=\"fl-inline\">f=\\beta(1+\\alpha\\cos\\theta)</span>?</p>",
    "choices": [
-    "<i>α=|a+b|<sup>2</sup></i>.",
-    "<i>α=(|a|<sup>2</sup>-|b|<sup>2</sup>)/(|a|<sup>2</sup>+|b|<sup>2</sup>)</i>.",
-    "<i>α=(a-b)/(a+b)</i> without absolute squares.",
-    "It is an unrestricted detector calibration constant."
-   ]
+    "<span class=\"fl-inline\">\\alpha=|a+b|^2</span>",
+    "<span class=\"fl-inline\">\\alpha=(|a|^2-|b|^2)/(|a|^2+|b|^2)</span>",
+    "<span class=\"fl-inline\">\\alpha=(a-b)/(a+b)</span>",
+    "<span class=\"fl-inline\">\\alpha=(|b|^2-|a|^2)/(|a|^2+|b|^2)</span>"
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-18",
    "page": 7,
-   "prompt": "<p>Why must <i>|α|≤1</i>?</p>",
+   "prompt": "<p>Why must the decay coefficient in <span class=\"fl-inline\">f(\\theta)=\\beta(1+\\alpha\\cos\\theta)</span> with <span class=\"fl-inline\">\\beta&gt;0</span> satisfy <span class=\"fl-inline\">|\\alpha|\\le1</span>?</p>",
    "choices": [
-    "It is the difference of two nonnegative intensities divided by their sum.",
-    "Because every angle is less than one radian.",
-    "Because parity sets <i>α=1</i>.",
-    "No bound exists for an angular coefficient."
-   ]
+    "It is a normalized difference of two nonnegative endpoint rates.",
+    "The angle is restricted to values below one radian.",
+    "Parity conservation requires the largest possible magnitude.",
+    "The integrated rate fixes the coefficient to one."
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-19",
    "page": 7,
-   "prompt": "<p>If parity were conserved in the stated polarized Lambda decay, what angular pattern would follow?</p>",
+   "prompt": "<p>For the spin-summed distribution <span class=\"fl-inline\">f=\\beta(1+\\alpha\\cos\\theta)</span> from a fully polarized <span class=\"fl-inline\">\\Lambda^0</span>, what would parity conservation imply?</p>",
    "choices": [
-    "Only forward protons would be allowed.",
-    "The rate would be proportional to <i>cosθ</i> alone.",
-    "Both amplitudes would vanish.",
-    "The distribution would be isotropic, requiring <i>|a|=|b|</i>."
-   ]
+    "Only forward emission.",
+    "An angular rate proportional to <span class=\"fl-inline\">\\cos\\theta</span> alone.",
+    "Both decay amplitudes must be zero.",
+    "Isotropic emission with <span class=\"fl-inline\">|a|=|b|</span>."
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-20",
    "page": 8,
-   "prompt": "<p>Under inversion, how does the correlation <b><i>S</i></b> <i>·</i> <b><i>p</i></b> transform?</p>",
+   "prompt": "<p>Under full spatial inversion how does the correlation <span class=\"fl-inline\">\\mathbf S\\cdot\\mathbf p</span> transform?</p>",
    "choices": [
-    "It remains even because both vectors reverse.",
-    "It changes sign because spin is axial and momentum polar.",
-    "It becomes a vector rather than a scalar.",
-    "It is undefined for spin one-half."
-   ]
+    "It is even because both vectors reverse.",
+    "It changes sign because spin is axial and momentum is polar.",
+    "It acquires a free spatial vector index.",
+    "It always vanishes for spin one half."
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-21",
