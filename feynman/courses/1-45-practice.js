@@ -716,25 +716,29 @@ Feynman.add('1-45', 'practice', {
    "id": "FRQ-17",
    "page": 17,
    "title": "Response coefficients and derivative conversion",
-   "prompt": "<p><b>(a) (3 points)</b> Define <i>α=(1/V)(∂ V/∂ T)<sub>P</sub></i> and <i>κ<sub>T</sub>=-(1/V)(∂ V/∂ P)<sub>T</sub></i> physically.</p><p><b>(b) (3 points)</b> Derive <i>(∂ P/∂ T)<sub>V</sub>=α/κ<sub>T</sub></i>.</p><p><b>(c) (3 points)</b> For <i>T=300 K</i>, <i>α=6.0×10<sup>−4</sup> K<sup>−1</sup></i>, <i>κ<sub>T</sub>=4.0×10<sup>−10</sup> Pa<sup>−1</sup></i>, and <i>P=1.0×10<sup>5</sup> Pa</i>, find <i>(∂ U/∂ V)<sub>T</sub></i>.</p><p><b>(d) (3 points)</b> Give one unit and one limiting check.</p>"
+   "prompt": "<p>At <span class=\"fl-inline\">T=300\\,\\mathrm K</span> and <span class=\"fl-inline\">P=1.0\\times10^5\\,\\mathrm{Pa}</span>, a fluid has <span class=\"fl-inline\">\\alpha=6.0\\times10^{-4}\\,\\mathrm{K^{-1}}</span> and <span class=\"fl-inline\">\\kappa_T=4.0\\times10^{-10}\\,\\mathrm{Pa^{-1}}</span>.</p><p><b>(a) (3 points)</b> Define the two response coefficients and explain how each is measured.</p><p><b>(b) (3 points)</b> Derive the fixed-volume pressure slope.</p><p><b>(c) (3 points)</b> Use it to evaluate <span class=\"fl-inline\">(\\partial U/\\partial V)_T</span>.</p><p><b>(d) (3 points)</b> Check the units and the ideal-gas limit.</p>",
+   "section": "3"
   },
   {
    "id": "FRQ-18",
    "page": 17,
    "title": "Experimental cross-test of the identity",
-   "prompt": "<p><b>(a) (3 points)</b> Design a rigid-vessel measurement of <i>(∂ P/∂ T)<sub>V</sub></i>.</p><p><b>(b) (3 points)</b> Design a separate reversible isothermal calorimetric expansion to infer <i>(∂ U/∂ V)<sub>T</sub></i>.</p><p><b>(c) (3 points)</b> Write the numerical equality the two experiments should satisfy at the same state.</p><p><b>(d) (3 points)</b> List four corrections or failure modes and explain how rate extrapolation helps.</p>"
+   "prompt": "<p>Design two independent measurements to test the identity for <span class=\"fl-inline\">(\\partial U/\\partial V)_T</span> in a single phase.</p><p><b>(a) (3 points)</b> Measure <span class=\"fl-inline\">(\\partial P/\\partial T)_V</span> in a rigid vessel.</p><p><b>(b) (3 points)</b> Use a separate reversible isothermal calorimetric expansion to infer <span class=\"fl-inline\">(\\partial U/\\partial V)_T</span>.</p><p><b>(c) (3 points)</b> Write the equality to test at the same state.</p><p><b>(d) (3 points)</b> Name four corrections or failure modes and explain what varying speed and step size reveals.</p>",
+   "section": "3"
   },
   {
    "id": "FRQ-19",
    "page": 18,
    "title": "Complete thermodynamic audit",
-   "prompt": "<p><b>(a) (3 points)</b> An isothermal step has <i>T(∂ P/∂ T)<sub>V</sub>=500 kPa</i>, <i>P=320 kPa</i>, and <i>Δ V=2.00×10<sup>−5</sup> m<sup>3</sup></i>. Find reversible heat and work.</p><p><b>(b) (3 points)</b> Find the internal-energy change in two independent ways.</p><p><b>(c) (3 points)</b> Suppose a report instead lists <i>Q=10.0 J</i>, <i>W=6.4 J</i>, and <i>Δ U=2.0 J</i>. Diagnose the ledger.</p><p><b>(d) (3 points)</b> Describe a constraint, sign, dimension, and limiting-case audit for the problem.</p>"
+   "prompt": "<p>During a small reversible isothermal expansion, take <span class=\"fl-inline\">T(\\partial P/\\partial T)_V=500\\,\\mathrm{kPa}</span> and <span class=\"fl-inline\">P=320\\,\\mathrm{kPa}</span> as constant to first order over <span class=\"fl-inline\">\\Delta V=2.00\\times10^{-5}\\,\\mathrm{m^3}</span>.</p><p><b>(a) (3 points)</b> Find heat input and work output.</p><p><b>(b) (3 points)</b> Compute the internal-energy change from the transfers and from the isothermal derivative.</p><p><b>(c) (3 points)</b> A report gives <span class=\"fl-inline\">Q=10.0\\,\\mathrm J</span>, <span class=\"fl-inline\">W=6.4\\,\\mathrm J</span> and <span class=\"fl-inline\">\\Delta U=2.0\\,\\mathrm J</span>. Diagnose the discrepancy.</p><p><b>(d) (3 points)</b> Check the constraints, signs and dimensions, then test the ideal-gas limit.</p>",
+   "section": "1"
   },
   {
    "id": "FRQ-20",
    "page": 18,
    "title": "Thermodynamics and microscopic theory synthesis",
-   "prompt": "<p><b>(a) (3 points)</b> Give one exact thermodynamic result for phase coexistence and one approximation used to integrate it.</p><p><b>(b) (3 points)</b> Give one thermodynamic result for radiation and one item supplied by quantum theory.</p><p><b>(c) (3 points)</b> Explain how the latent enthalpy and a microscopic internal-energy gap differ.</p><p><b>(d) (3 points)</b> Construct a decision rule for choosing thermodynamic, microscopic, or combined reasoning in a new problem.</p>"
+   "prompt": "<p><b>(a) (3 points)</b> Give one exact thermodynamic result for phase coexistence and one approximation used to integrate it.</p><p><b>(b) (3 points)</b> Give one thermodynamic result for radiation and one item supplied by quantum theory.</p><p><b>(c) (3 points)</b> Explain how the latent enthalpy and a microscopic internal-energy gap differ.</p><p><b>(d) (3 points)</b> Construct a decision rule for choosing thermodynamic, microscopic, or combined reasoning in a new problem.</p>",
+   "section": "3"
   }
  ],
  "reference": "<p>Use absolute temperatures in kelvin. For pressure–volume work, count energy transferred to the surroundings by expansion as positive work done by the system.</p><p><span class=\"fl-inline\">R\\simeq8.314\\,\\mathrm{J/(mol\\,K)}</span></p><p><span class=\"fl-inline\">k_B=1.380649\\times10^{-23}\\,\\mathrm{J/K}</span></p><p><span class=\"fl-inline\">\\sigma\\simeq5.67\\times10^{-8}\\,\\mathrm{W/(m^2 K^4)}</span></p>"
