@@ -102,6 +102,8 @@ function inspect(value, where) {
     }
   }
   assert.doesNotMatch(prose, /\(d[²³]?\([^()]+\)\/dt/, where + ' flattened time derivative');
+  // The chemistry import left A+Bleftharpoons AB in place of a reversible arrow.
+  assert.doesNotMatch(prose, /(?:left|right)harpoons\b/, where + ' broken reversible reaction arrow');
   // Imported arrows can join their left operand, even making a word in neutron decay.
   for (const [, expression] of legacy.matchAll(/<i>(.*?)<\/i>/gs)) {
     const math = expression.replace(/<[^>]*>/g, '');
