@@ -5,88 +5,96 @@ Feynman.add('3-02', 'practice', {
    "page": 4,
    "prompt": "<p>A detector registers one electron at a point, although the incoming preparation has a spatially extended complex plane-wave amplitude. Which statement joins the wave and particle descriptions?</p>",
    "choices": [
-    "The amplitude is a literal charge cloud, so each detector absorbs only the fraction of charge that reached its pixel.",
-    "The detector reveals one pre-existing point route, so changing an unmeasured relative phase cannot alter the accumulated histogram, within the approximation named in the question.",
-    "The field is a probability amplitude: repeated localized events sample <i>|ψ(</i> <b><i>r</i></b> <i>)|<sup>2</sup></i>, while phase controls interference without dividing the electron's charge.",
-    "Because each event is localized, probabilities for all spatial alternatives must be added before any phase relation is retained."
-   ]
+    "Each trial deposits a continuous fraction of an electron’s charge in every illuminated region.",
+    "A localized click proves that the incoming state had an exact position.",
+    "Repeated localized clicks sample a probability density, with phase affecting interference.",
+    "All phases can be discarded before any waves are combined."
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-02",
    "page": 4,
-   "prompt": "<p>For <i>ψ=A</i><span class=\"fl-inline\">e^{i(\\omega t-\\mathbf{k}\\cdot\\mathbf{r})}</span>, which relations associate the temporal and spatial phase rates with particle energy and momentum?</p>",
+   "prompt": "<p>Using the chapter’s convention <span class=\"fl-inline\">\\psi=Ae^{i(\\omega t-\\mathbf k\\cdot\\mathbf r)}</span>, which relations connect the positive frequency and wave vector to energy and momentum?</p>",
    "choices": [
-    "For Probability wave amplitudes, square each route separately, add those probabilities, and attach an arbitrary phase only after the addition, within the approximation named in the question.",
-    "Treat every relative phase in Probability wave amplitudes as one unobservable global phase and delete all cross terms from the prediction, for the complete recorded event in this run.",
-    "Replace the prepared Probability wave amplitudes state by simultaneous sharp classical values for every quantity, regardless of the apparatus, under the stated preparation and detector settings.",
-    "<i>ψ(</i> <b><i>r</i></b> <i>,t)=A </i><span class=\"fl-inline\">e^{i(\\omega t-\\mathbf{k}\\cdot\\mathbf{r})}</span><i>, E=</i>ℏ<i>ω,</i> <b><i>p</i></b> <i>=</i>ℏ <b><i>k</i></b> <i>, P(</i> <b><i>r</i></b> <i>,t)=|ψ|<sup>2</sup></i>"
-   ]
+    "<span class=\"fl-inline\">E=h\\omega,\\ \\mathbf p=h\\mathbf k</span>",
+    "<span class=\"fl-inline\">E=\\hbar\\omega,\\ \\mathbf p=-\\hbar\\mathbf k</span>",
+    "<span class=\"fl-inline\">E=\\hbar|\\mathbf k|,\\ |\\mathbf p|=\\hbar\\omega</span>",
+    "<span class=\"fl-inline\">E=\\hbar\\omega,\\ \\mathbf p=\\hbar\\mathbf k</span>"
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-03",
    "page": 4,
    "prompt": "<p>A single plane wave has constant absolute square. Which construction is required to obtain a localized preparation while retaining phase evolution?</p>",
    "choices": [
-    "Square one plane wave repeatedly until its constant position density develops a localized maximum, for the complete recorded event in this run.",
-    "Multiply the plane wave by one global phase, which shifts its probability density to a chosen center without changing momentum, under the stated preparation and detector settings.",
-    "Select one exact wave number more precisely, because a narrower momentum distribution necessarily creates a narrower position distribution, for this experiment's declared coherent alternatives.",
-    "Superpose a band of wave numbers with controlled phases so the components reinforce in one region and cancel away from it, forming a normalizable packet."
-   ]
+    "Increase the constant magnitude of a single plane wave.",
+    "Multiply a plane wave by one constant phase.",
+    "Use two exact plane waves to produce an isolated finite-norm peak on the infinite line.",
+    "Combine a square-integrable band of wave numbers with controlled phases."
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-04",
    "page": 5,
-   "prompt": "<p>A student multiplies the entire plane wave by <i>e<sup>iχ</sup></i> and predicts a shifted count rate. Which check diagnoses the error?</p>",
+   "prompt": "<p>A student multiplies an entire plane wave by a constant phase <span class=\"fl-inline\">e^{i\\chi}</span> and predicts a count-rate change. Which calculation settles the question?</p>",
    "choices": [
-    "Treat <i>e<sup>iχ</sup></i> as an added spatial wave number, so the whole histogram translates by <i>χ</i>.",
-    "Compute <i>|e<sup>iχ</sup>ψ|<sup>2</sup>=|ψ|<sup>2</sup></i>; the common unit phase cancels, so every detector count probability is unchanged.",
-    "Square the phase as <i>e<sup>2iχ</sup></i>, making each count probability complex unless <i>χ</i> is a multiple of <i>2π</i>.",
-    "Renormalize after the phase multiplication and predict a lower total count because part of the amplitude was used to create phase."
-   ]
+    "Square the multiplier to give <span class=\"fl-inline\">e^{2i\\chi}</span> times the old rate.",
+    "Take the absolute square and obtain exactly the old rate.",
+    "Differentiate the common phase to get an extra momentum <span class=\"fl-inline\">\\hbar\\chi</span>.",
+    "Treat <span class=\"fl-inline\">\\chi</span> as a relative phase applied to only half of the beam."
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-05",
    "page": 5,
-   "prompt": "<p>Two preparations have the same mean momentum, but one is much narrower in position. Which difference must appear in their momentum distributions?</p>",
+   "prompt": "<p>Two packets have the same mean momentum. Packet B has half the position standard deviation of packet A. What follows from the uncertainty inequality alone?</p>",
    "choices": [
-    "The narrower packet has the same momentum distribution because equal mean momenta imply equal momentum spreads, for this experiment's declared coherent alternatives.",
-    "The narrower packet also has a narrower momentum distribution, since improved localization supplies more information about every observable, within the approximation named in the question.",
-    "Its momentum distribution shifts to zero mean but keeps the original width, because localization removes directed motion, for the complete recorded event in this run.",
-    "The narrower position packet must have a broader wave-number distribution and therefore a broader momentum distribution <i>p=</i>ℏ <i>k</i>, despite the same mean momentum."
-   ]
+    "The mean momentum of B doubles.",
+    "The actual momentum width of B must be half that of A.",
+    "Their momentum distributions must be identical.",
+    "The lower bound on B’s momentum standard deviation is twice the corresponding bound for A."
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-06",
    "page": 5,
-   "prompt": "<p>A one-dimensional state is represented by <i>a(k)</i> in wave-number space. Which Fourier relation gives the position amplitude and its uncertainty bound?</p>",
+   "prompt": "<p>For a normalized wave-number amplitude <span class=\"fl-inline\">a(k)</span> define <span class=\"fl-inline\">F[g](x)=(2\\pi)^{-1/2}\\int g(k)e^{-ikx}\\,dk</span>. Which formula pair gives the position amplitude and sharp momentum uncertainty bound?</p>",
    "choices": [
-    "<i>ψ(x)=(1)/(√(2π))∫ a(k)e<sup>−ikx</sup> dk, Δ x Δ k≥½, Δ x Δ p≥(</i>ℏ<i>)/(2)</i>",
-    "For Measurement of position and momentum, square each route separately, add those probabilities, and attach an arbitrary phase only after the addition, within the approximation named in the question.",
-    "Treat every relative phase in Measurement of position and momentum as one unobservable global phase and delete all cross terms from the prediction, for the complete recorded event in this run.",
-    "Replace the prepared Measurement of position and momentum state by simultaneous sharp classical values for every quantity, regardless of the apparatus, under the stated preparation and detector settings."
-   ]
+    "<span class=\"fl-inline\">\\psi=F[a]</span>, <span class=\"fl-inline\">\\Delta x\\,\\Delta p\\ge\\hbar/2</span>",
+    "<span class=\"fl-inline\">\\psi=F[|a|^2]</span>, <span class=\"fl-inline\">\\Delta x\\,\\Delta p\\ge\\hbar/2</span>",
+    "<span class=\"fl-inline\">\\psi=|F[a]|^2</span>, <span class=\"fl-inline\">\\Delta x\\,\\Delta p\\ge h</span>",
+    "<span class=\"fl-inline\">\\psi=F[a]</span>, <span class=\"fl-inline\">\\Delta x\\,\\Delta p=\\hbar/2</span> for every packet"
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-07",
    "page": 6,
-   "prompt": "<p>A narrow spatial wave packet is to be synthesized from plane waves. Which phase-and-bandwidth argument explains why many wave numbers are necessary?</p>",
+   "prompt": "<p>Which phase argument explains why a narrow spatial packet needs a broad range of wave numbers?</p>",
    "choices": [
-    "Fourier inversion makes position and wave-number descriptions equivalent representations of one state, within the approximation named in the question.",
-    "In Measurement of position and momentum, convert every branch to a probability before deciding whether the apparatus leaves the alternatives distinguishable.",
-    "Delete the complex conjugate in the Measurement of position and momentum absolute square so that no two phase signs can cancel.",
-    "Infer the unmeasured Measurement of position and momentum result from the outcome a different, incompatible apparatus would have recorded."
-   ]
+    "Nearby wave numbers slip out of phase only over long distances, so rapid cancellation requires a wider range.",
+    "A single high wave number gives a sharp maximum of its absolute square.",
+    "All components must remain in phase at every position.",
+    "The packet width depends only on the mean wave number."
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-08",
    "page": 6,
-   "prompt": "<p>A normalized unchirped Gaussian has <i>σ<sub>x</sub>σ<sub>k</sub>=1/2</i>. Which independent check verifies the corresponding momentum result?</p>",
+   "prompt": "<p>An unchirped Gaussian has <span class=\"fl-inline\">\\sigma_x\\sigma_k=1/2</span>. Which independent conversion checks the corresponding momentum product?</p>",
    "choices": [
-    "Accept a negative final probability in Measurement of position and momentum whenever one interference contribution is negative, under the stated preparation and detector settings.",
-    "Fourier normalization makes the integrated probabilities agree, for the complete recorded event in this run.",
-    "Require a common phase multiplying the full Measurement of position and momentum state to change the detector count, for this experiment's declared coherent alternatives.",
-    "Validate the Measurement of position and momentum expression by algebraic complexity alone, without using this physical check: Fourier normalization makes the integrated probabilities agree."
-   ]
+    "Set <span class=\"fl-inline\">\\sigma_p=h\\sigma_k</span>, giving <span class=\"fl-inline\">h/2</span>.",
+    "Use <span class=\"fl-inline\">\\sigma_p=\\hbar\\sigma_k</span>, giving <span class=\"fl-inline\">\\hbar/2</span>.",
+    "Identify <span class=\"fl-inline\">\\sigma_p</span> with <span class=\"fl-inline\">\\bar p</span> and multiply by <span class=\"fl-inline\">\\sigma_x</span>.",
+    "Square the width product to obtain a lower bound of <span class=\"fl-inline\">1/4</span> in momentum units."
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-09",

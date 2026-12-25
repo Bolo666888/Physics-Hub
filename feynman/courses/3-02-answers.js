@@ -2,42 +2,82 @@ Feynman.add('3-02', 'answers', {
  "MCQ-01": {
   "answer": "C",
   "page": 3,
-  "why": "<p>The wave describes complex probability amplitudes; the detector records whole-particle events whose accumulated frequencies follow the Born rule. In this item, that rule applies to Probability wave amplitudes because the complete event and the stated apparatus condition match the model rather than a different measurement arrangement.</p><p>Dimensions give <i>[</i>ℏ<i>ω]=energy</i> and <i>[</i>ℏ <i>k]=momentum</i>. A global shift of the entire phase changes no probability. Reversing <b><i>k</i></b> reverses momentum. A packet made narrower in <b><i>r</i></b> must draw from a broader <b><i>k</i></b> distribution.</p>"
+  "why": "<p>A small detector volume <span class=\"fl-inline\">dV</span> samples probability <span class=\"fl-inline\">|\\psi(\\mathbf r)|^2dV</span> for a normalized state. The complex phase can affect a later interference experiment, but a hit transfers one electron’s charge. A pure plane wave of infinite extent is an idealization. Use a finite box or a broad packet for normalized counting predictions.</p>",
+  "other": {
+   "A": "<p>The extended quantity supplies a distribution of possible detections. A single localized electron event carries the full charge.</p>",
+   "B": "<p>A definite result of a position measurement does not establish a sharp incoming position.</p>",
+   "D": "<p>Relative phases of contributions to the same outcome can change the density after recombination.</p>"
+  }
  },
  "MCQ-02": {
   "answer": "D",
   "page": 3,
-  "why": "<p>The relation follows from the section's declared preparation and reasoning: Translation in time changes the phase by <i>ωΔ t</i>, while translation in space changes it by <i>-</i> <b><i>k</i></b> <i>·Δ</i> <b><i>r</i></b>. The constants connecting these phase rates to energy and momentum must have units of action; experiment identifies the constant as ℏ. A single plane wave has constant <i>|ψ|<sup>2</sup></i>, so it carries no localized position prediction. Superpose nearby wave vectors with coefficients <i>a(</i> <b><i>k</i></b> <i>)</i>: constructive phase near one region builds a packet, while cancellation suppresses distant regions. Each component evolves with its own <i>ω(</i> <b><i>k</i></b> <i>)</i>, so dispersion can change packet shape. In this item, that rule applies to Probability wave amplitudes because the complete event and the stated apparatus condition match the model rather than a different measurement arrangement.</p><p>Dimensions give <i>[</i>ℏ<i>ω]=energy</i> and <i>[</i>ℏ <i>k]=momentum</i>. A global shift of the entire phase changes no probability. Reversing <b><i>k</i></b> reverses momentum. A packet made narrower in <b><i>r</i></b> must draw from a broader <b><i>k</i></b> distribution.</p>"
+  "why": "<p>The phase advances by <span class=\"fl-inline\">2\\pi</span> in a period and changes by <span class=\"fl-inline\">2\\pi</span> in magnitude over one wavelength. With <span class=\"fl-inline\">\\omega=2\\pi f</span>, <span class=\"fl-inline\">|\\mathbf k|=2\\pi/\\lambda</span> and <span class=\"fl-inline\">\\hbar=h/(2\\pi)</span>,</p><span class=\"fl-display\">E=hf=\\hbar\\omega,\\qquad \\mathbf p=\\hbar\\mathbf k.</span><p>The chapter uses the phase <span class=\"fl-inline\">\\omega t-\\mathbf k\\cdot\\mathbf r</span> throughout this plane-wave calculation.</p>",
+  "other": {
+   "A": "<p>Angular frequency and wave number contain a factor of <span class=\"fl-inline\">2\\pi</span>, so their conversion uses <span class=\"fl-inline\">\\hbar</span>.</p>",
+   "B": "<p>At fixed phase the wave advances along <span class=\"fl-inline\">\\mathbf k</span>. The stated convention identifies the momentum in that direction.</p>",
+   "C": "<p>The dimensions are exchanged. Action divided by length gives momentum, and action divided by time gives energy.</p>"
+  }
  },
  "MCQ-03": {
   "answer": "D",
   "page": 4,
-  "why": "<p>Localization is produced by Fourier superposition; a single constant-magnitude plane wave remains extended over all space. In this item, that rule applies to Probability wave amplitudes because the complete event and the stated apparatus condition match the model rather than a different measurement arrangement.</p><p>Dimensions give <i>[</i>ℏ<i>ω]=energy</i> and <i>[</i>ℏ <i>k]=momentum</i>. A global shift of the entire phase changes no probability. Reversing <b><i>k</i></b> reverses momentum. A packet made narrower in <b><i>r</i></b> must draw from a broader <b><i>k</i></b> distribution.</p>"
+  "why": "<p>A single plane wave has <span class=\"fl-inline\">|\\psi|^2=|A|^2</span> everywhere. For a normalizable packet, distribute amplitude over a range of wave numbers with phases aligned near the desired center. As the distance from that center grows, different spatial phase rates allow cancellation. A square-integrable spectrum gives finite norm.</p>",
+  "other": {
+   "A": "<p>Multiplying by a constant rescales the uniform density without localizing it.</p>",
+   "B": "<p>A constant phase cancels in the squared magnitude at every position.</p>",
+   "C": "<p>Two distinct sharp wave numbers give a repeating beat pattern that extends indefinitely.</p>"
+  }
  },
  "MCQ-04": {
   "answer": "B",
   "page": 5,
-  "why": "<p>Only relative phases between components can affect interference; multiplying the entire state by one phase preserves all amplitude ratios and the norm. In this item, that rule applies to Probability wave amplitudes because the complete event and the stated apparatus condition match the model rather than a different measurement arrangement.</p><p>Dimensions give <i>[</i>ℏ<i>ω]=energy</i> and <i>[</i>ℏ <i>k]=momentum</i>. A global shift of the entire phase changes no probability. Reversing <b><i>k</i></b> reverses momentum. A packet made narrower in <b><i>r</i></b> must draw from a broader <b><i>k</i></b> distribution.</p>"
+  "why": "<p>With <span class=\"fl-inline\">\\psi'=e^{i\\chi}\\psi</span>, the conjugate multiplier is <span class=\"fl-inline\">e^{-i\\chi}</span>. Hence</p><span class=\"fl-display\">\\psi'^*\\psi'=e^{-i\\chi}e^{i\\chi}\\psi^*\\psi=|\\psi|^2.</span><p>A common phase changes neither the count rate nor the relative phase of any two parts of the wave. An added spatially varying phase could affect a subsequent momentum measurement.</p>",
+  "other": {
+   "A": "<p>The probability includes a conjugate, cancelling the phase.</p>",
+   "C": "<p>The spatial derivative of a constant is zero. A momentum shift would require a phase gradient.</p>",
+   "D": "<p>Changing one branch only would define a different operation from rotating the complete state.</p>"
+  }
  },
  "MCQ-05": {
   "answer": "D",
   "page": 6,
-  "why": "<p>Fourier-conjugate widths obey <i>Δ x Δ k≥1/2</i>; changing a centered spread need not change either mean. In this item, that rule applies to Measurement of position and momentum because the complete event and the stated apparatus condition match the model rather than a different measurement arrangement.</p><p>Fourier normalization makes the integrated probabilities agree. Translating the packet shifts mean position without changing momentum probability; multiplying by <span class=\"fl-inline\">e^{-ik_0 x}</span> shifts mean momentum without changing position probability. A Gaussian supplies equality; other shapes have a larger product.</p>"
+  "why": "<p>The inequality <span class=\"fl-inline\">\\Delta p\\ge\\hbar/(2\\Delta x)</span> raises the minimum allowed momentum width when <span class=\"fl-inline\">\\Delta x</span> shrinks. Two arbitrary states can lie different distances above that bound. For two minimum-uncertainty Gaussians, however, the narrower one necessarily has a larger <span class=\"fl-inline\">\\Delta p</span>, even at the same mean momentum.</p>",
+  "other": {
+   "A": "<p>The inequality involves standard deviations. The means can stay fixed.</p>",
+   "B": "<p>The minimum allowed spread grows as the position width decreases, and the inequality does not fix the actual ratio.</p>",
+   "C": "<p>Matching one moment does not fix the variance or shape of a distribution.</p>"
+  }
  },
  "MCQ-06": {
   "answer": "A",
   "page": 6,
-  "why": "<p>The relation follows from the section's declared preparation and reasoning: Fourier inversion makes position and wave-number descriptions equivalent representations of one state. A broad, nearly single-valued <i>a(k)</i> creates an extended sinusoidal position amplitude; a narrow position packet requires many <i>k</i> components. For a Gaussian <i>ψ ∝ </i><span class=\"fl-inline\">e^{-x^2/(4\\sigma_x^2)}</span><span class=\"fl-inline\">e^{-ik_0 x}</span>, the momentum distribution is Gaussian with <i>σ<sub>k</sub>=1/(2σ<sub>x</sub>)</i>, attaining the bound. A position measurement that localizes the transmitted state therefore prepares broader momentum statistics. The measurement outcome distribution also includes the detector response, so intrinsic width and instrumental blur must be separated. In this item, that rule applies to Measurement of position and momentum because the complete event and the stated apparatus condition match the model rather than a different measurement arrangement.</p><p>Fourier normalization makes the integrated probabilities agree. Translating the packet shifts mean position without changing momentum probability; multiplying by <span class=\"fl-inline\">e^{-ik_0 x}</span> shifts mean momentum without changing position probability. A Gaussian supplies equality; other shapes have a larger product.</p>"
+  "why": "<p>In the chapter’s Fourier convention the negative spatial phase appears in the synthesis integral,</p><span class=\"fl-display\">\\psi(x)=\\frac1{\\sqrt{2\\pi}}\\int a(k)e^{-ikx}\\,dk.</span><p>The standard-deviation bound <span class=\"fl-inline\">\\Delta x\\,\\Delta k\\ge1/2</span> becomes <span class=\"fl-inline\">\\Delta x\\,\\Delta p\\ge\\hbar/2</span> on multiplying by <span class=\"fl-inline\">\\hbar</span>, because <span class=\"fl-inline\">p=\\hbar k</span>.</p>",
+  "other": {
+   "B": "<p>The spectral density omits relative phases. Two packets with the same wave-number probabilities can have different positions.</p>",
+   "C": "<p>Squaring the transform gives a density. The proposed lower bound also exceeds the minimum product allowed by a Gaussian.</p>",
+   "D": "<p>The inequality is saturated by special preparations. General packets can have a larger product.</p>"
+  }
  },
  "MCQ-07": {
   "answer": "A",
   "page": 7,
-  "why": "<p>Fourier inversion makes position and wave-number descriptions equivalent representations of one state. A broad, nearly single-valued <i>a(k)</i> creates an extended sinusoidal position amplitude; a narrow position packet requires many <i>k</i> components. For a Gaussian <i>ψ ∝ </i><span class=\"fl-inline\">e^{-x^2/(4\\sigma_x^2)}</span><span class=\"fl-inline\">e^{-ik_0 x}</span>, the momentum distribution is Gaussian with <i>σ<sub>k</sub>=1/(2σ<sub>x</sub>)</i>, attaining the bound. A position measurement that localizes the transmitted state therefore prepares broader momentum statistics. The measurement outcome distribution also includes the detector response, so intrinsic width and instrumental blur must be separated. In this item, that rule applies to Measurement of position and momentum because the complete event and the stated apparatus condition match the model rather than a different measurement arrangement.</p><p>Fourier normalization makes the integrated probabilities agree. Translating the packet shifts mean position without changing momentum probability; multiplying by <span class=\"fl-inline\">e^{-ik_0 x}</span> shifts mean momentum without changing position probability. A Gaussian supplies equality; other shapes have a larger product.</p>"
+  "why": "<p>Choose the phases so different components align at <span class=\"fl-inline\">x_0</span>. At a displacement <span class=\"fl-inline\">s</span> two components separated by <span class=\"fl-inline\">\\Delta k</span> slip by a phase of magnitude <span class=\"fl-inline\">|\\Delta k\\,s|</span>. To cancel appreciably within a small distance, that phase must change by order one over the same distance. A wider spectrum permits this rapid cancellation.</p>",
+  "other": {
+   "B": "<p>Even at high wave number one plane wave has constant absolute square.</p>",
+   "C": "<p>If all phases stayed aligned everywhere the interference would not confine amplitude to one region.</p>",
+   "D": "<p>Multiplying a packet by a plane phase shifts the mean wave number while preserving the envelope.</p>"
+  }
  },
  "MCQ-08": {
   "answer": "B",
   "page": 8,
-  "why": "<p>The checks test the result independently of its derivation: Fourier normalization makes the integrated probabilities agree. Translating the packet shifts mean position without changing momentum probability; multiplying by <span class=\"fl-inline\">e^{-ik_0 x}</span> shifts mean momentum without changing position probability. A Gaussian supplies equality; other shapes have a larger product. In this item, that rule applies to Measurement of position and momentum because the complete event and the stated apparatus condition match the model rather than a different measurement arrangement.</p><p>Fourier normalization makes the integrated probabilities agree. Translating the packet shifts mean position without changing momentum probability; multiplying by <span class=\"fl-inline\">e^{-ik_0 x}</span> shifts mean momentum without changing position probability. A Gaussian supplies equality; other shapes have a larger product.</p>"
+  "why": "<p>Use <span class=\"fl-inline\">p=\\hbar k</span> for every spectral component. The mean transforms as <span class=\"fl-inline\">\\bar p=\\hbar\\bar k</span> and the variance as <span class=\"fl-inline\">\\sigma_p^2=\\hbar^2\\sigma_k^2</span>. Thus</p><span class=\"fl-display\">\\sigma_x\\sigma_p=\\hbar\\sigma_x\\sigma_k=\\hbar/2.</span><p>The units are momentum times length. Halving <span class=\"fl-inline\">\\sigma_x</span> for this minimum-uncertainty family doubles <span class=\"fl-inline\">\\sigma_p</span>.</p>",
+  "other": {
+   "A": "<p>The angular wave number <span class=\"fl-inline\">k</span> is <span class=\"fl-inline\">2\\pi/\\lambda</span>, so the momentum conversion factor is <span class=\"fl-inline\">h/(2\\pi)</span>.</p>",
+   "C": "<p>A packet can have mean momentum zero and still have substantial momentum spread.</p>",
+   "D": "<p>The dimensionless wave-number product needs an action factor to become a position–momentum product.</p>"
+  }
  },
  "MCQ-09": {
   "answer": "D",
