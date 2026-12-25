@@ -180,34 +180,40 @@ Feynman.add('1-39', 'lessons', [
     "answer": "<p>The incident beam delivers energy <span class=\"fl-inline\">uc</span> per area per second. An absorber takes the momentum <span class=\"fl-inline\">E/c</span> of each photon, giving pressure <span class=\"fl-inline\">u</span>. A mirror reverses the momentum and gets twice the impulse, giving <span class=\"fl-inline\">2u</span>. In an isotropic cavity the directional average of <span class=\"fl-inline\">\\cos^2\\theta</span> gives pressure <span class=\"fl-inline\">u/3</span>. The specified beam density refers to the incident beam alone.</p>"
    },
    {
-    "body": "<p><b>Repair.</b> It means equal mean translational energy, so heavier molecules move more slowly on average. To make the repair durable, identify the governing definition, derive the trend in one line, and test a limiting case. Then describe an observation that could distinguish the corrected model from the mistaken one. This converts a warning into a reusable problem-solving tool.</p>",
-    "heading": "Misconception 7: Equal temperature means equal molecular speeds.",
-    "kind": "alert"
+    "body": "<p>Two dilute gases equilibrate. An atom of B has nine times the mass of an atom of A. What ratio of rms speeds should a measurement give?</p>",
+    "heading": "Comparing species at the same temperature",
+    "kind": "check",
+    "answer": "<p>Each species has the same mean translational kinetic energy <span class=\"fl-inline\">3kT/2</span>. Equating <span class=\"fl-inline\">m_Av_{{\\rm rms},A}^2</span> to <span class=\"fl-inline\">m_Bv_{{\\rm rms},B}^2</span> gives</p><span class=\"fl-display\">\\frac{v_{{\\rm rms},B}}{v_{{\\rm rms},A}}=\\sqrt{\\frac{m_A}{m_B}}=\\frac13.</span><p>The heavier atoms move more slowly on average, though the speed distributions overlap.</p>"
    },
    {
-    "body": "<p><b>Repair.</b> Systems can have equal mean force while fluctuations still exchange energy. To make the repair durable, identify the governing definition, derive the trend in one line, and test a limiting case. Then describe an observation that could distinguish the corrected model from the mistaken one. This converts a warning into a reusable problem-solving tool.</p>",
-    "heading": "Misconception 8: Equal pressure alone proves thermal equilibrium.",
-    "kind": "alert"
+    "body": "<p>Two compartments at the same pressure contain ideal gas. The number density on the left is twice that on the right. Have the gases reached thermal equilibrium?</p>",
+    "heading": "What balanced pressures establish",
+    "kind": "check",
+    "answer": "<p>Equal pressure puts the partition in mechanical balance. Since <span class=\"fl-inline\">P=nkT</span>, the left temperature must be half the right temperature. If the partition conducts heat, energy will flow from the hotter right side to the cooler left side. Equal mean forces alone cannot establish thermal equilibrium.</p>"
    },
    {
-    "body": "<p><b>Repair.</b> The proportional state equation requires absolute temperature. To make the repair durable, identify the governing definition, derive the trend in one line, and test a limiting case. Then describe an observation that could distinguish the corrected model from the mistaken one. This converts a warning into a reusable problem-solving tool.</p>",
-    "heading": "Misconception 9: Celsius may be inserted into PV=NkT.",
-    "kind": "alert"
+    "body": "<p>A sealed rigid vessel of ideal gas warms from <span class=\"fl-inline\">0^\\circ\\mathrm C</span> to <span class=\"fl-inline\">20^\\circ\\mathrm C</span>. What pressure ratio follows from the ideal gas law?</p>",
+    "heading": "Heating through zero Celsius",
+    "kind": "check",
+    "answer": "<p>With molecule count and volume fixed the pressure is proportional to absolute temperature. Convert both readings to kelvin before taking the ratio.</p><span class=\"fl-display\">\\frac{P_2}{P_1}=\\frac{293.15}{273.15}\\simeq1.073.</span><p>The pressure rises by about <span class=\"fl-inline\">7.3\\%</span>. Substituting zero Celsius directly would incorrectly predict zero initial pressure.</p>"
    },
    {
-    "body": "<p><b>Repair.</b> Molecule count pairs with <i>k</i>; amount in moles pairs with <i>R</i>. To make the repair durable, identify the governing definition, derive the trend in one line, and test a limiting case. Then describe an observation that could distinguish the corrected model from the mistaken one. This converts a warning into a reusable problem-solving tool.</p>",
-    "heading": "Misconception 10: N may switch freely between molecules and moles.",
-    "kind": "alert"
+    "body": "<p>A sample contains <span class=\"fl-inline\">0.50\\,\\mathrm{mol}</span> of gas. A student substitutes <span class=\"fl-inline\">N=0.50</span> in <span class=\"fl-inline\">PV=NkT</span>. How can the calculation be corrected in two different ways?</p>",
+    "heading": "Molecules or moles",
+    "kind": "check",
+    "answer": "<p>Multiply the amount by Avogadro's constant to obtain about <span class=\"fl-inline\">3.01\\times10^{23}</span> molecules and use that count with <span class=\"fl-inline\">k</span>. Alternatively, keep the amount in moles and use <span class=\"fl-inline\">PV=n_{\\rm mol}RT</span>. The two forms agree because <span class=\"fl-inline\">R=N_Ak</span>.</p>"
    },
    {
-    "body": "<p><b>Repair.</b> They change internal energy and heat capacity; center-of-mass translation still gives <i>NkT/V</i>. To make the repair durable, identify the governing definition, derive the trend in one line, and test a limiting case. Then describe an observation that could distinguish the corrected model from the mistaken one. This converts a warning into a reusable problem-solving tool.</p>",
-    "heading": "Misconception 11: Internal modes change ideal translational pressure at fixed N,V,T.",
-    "kind": "alert"
+    "body": "<p>At fixed <span class=\"fl-inline\">N,V,T</span>, two classical ideal gases have the same number of particles. One gas stores energy in molecular rotation while the other has only translational degrees of freedom. Which pressure is higher?</p>",
+    "heading": "Rotational energy and the pressure reading",
+    "kind": "check",
+    "answer": "<p>They have equal pressures, <span class=\"fl-inline\">NkT/V</span>. The normal momentum flux involves the translational speed of the center of mass. Rotations add to the internal energy. To reveal this difference, supply the same small heat input at fixed volume. The gas with more active modes has the smaller temperature rise.</p>"
    },
    {
-    "body": "<p><b>Repair.</b> Finite size and attraction produce measurable real-gas deviations. To make the repair durable, identify the governing definition, derive the trend in one line, and test a limiting case. Then describe an observation that could distinguish the corrected model from the mistaken one. This converts a warning into a reusable problem-solving tool.</p>",
-    "heading": "Misconception 12: The ideal law is exact for all densities.",
-    "kind": "alert"
+    "body": "<p>Pressure doubles when a gas is compressed isothermally to half its volume at low density. Does this establish <span class=\"fl-inline\">PV=NkT</span> at every density? Suggest a quantity to plot.</p>",
+    "heading": "Testing an idealization",
+    "kind": "check",
+    "answer": "<p>Plot <span class=\"fl-inline\">Z=PV/(NkT)</span> against number density at fixed temperature. The ideal law predicts a horizontal line at one. Attractions and finite molecular size can produce departures as molecules get closer together. A test near one density establishes only local agreement within the experimental precision.</p>"
    },
    {
     "body": "<ul><li>Mastery includes the ability to explain why averages and distributions, rather than individual trajectories, are central to kinetic theory.</li><li>Mastery includes the ability to derive gas pressure from molecular collision rate and momentum transfer.</li><li>Mastery includes the ability to use isotropy to convert a one-component mean square into a three-dimensional mean square.</li><li>Mastery includes the ability to relate pressure, translational kinetic energy, and monatomic internal energy.</li><li>Mastery includes the ability to apply the work sign convention and derive the reversible adiabatic law.</li><li>Mastery includes the ability to generalize wall pressure to relativistic particles through the average of momentum dotted with velocity.</li><li>Mastery includes the ability to derive radiation pressure and the adiabatic exponent of a photon gas.</li><li>Mastery includes the ability to explain how collisions establish equal mean translational kinetic energy across different molecular species.</li><li>Mastery includes the ability to relate absolute temperature to energy per translational degree of freedom.</li><li>Mastery includes the ability to use both molecular-count and molar forms of the ideal-gas law without confusing their symbols.</li><li>Mastery includes the ability to calculate root-mean-square molecular speeds and compare gases at one temperature.</li><li>Mastery includes the ability to identify density, interaction, equilibrium, and quantum limits of the ideal classical model.</li></ul>",
