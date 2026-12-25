@@ -670,5 +670,6 @@ Feynman.add('1-10', 'practice', {
    "title": "Conservation-law synthesis and model critique",
    "prompt": "<p>A student proposes this universal method: \"For any collision, conserve <i>mv</i> and <i>(1)/(2)mv<sup>2</sup></i>, solve for final speeds, and ignore fields because forces always cancel in pairs.\"</p><p><b>(a)</b> Identify two errors or missing qualifications in the statement. [2 points]</p><p><b>(b)</b> Rewrite the method as a correct decision sequence involving system boundary, external impulse, vector components, interaction type, and speed regime. [3 points]</p><p><b>(c)</b> Apply the corrected method qualitatively to each case: two lumps stick; a compressed spring explodes; two charges exchange momentum through a field. State which momentum and energy inventories are conserved. [3 points]</p><p><b>(d)</b> Design a compact experiment that distinguishes an elastic collision from an inelastic collision while testing momentum conservation. Specify measurements, calculations, uncertainty comparison, and at least two limitations. [4 points]</p>"
   }
- ]
+ ],
+ "reference": "<p>Take right or east as positive unless the problem specifies another direction. Use <span class=\"fl-inline\">c=3.00\\times10^8\\,\\mathrm{m/s}</span> when needed.</p>"
 });

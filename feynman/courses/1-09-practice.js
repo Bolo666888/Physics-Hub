@@ -670,5 +670,6 @@ Feynman.add('1-09', 'practice', {
    "title": "Synthesis: test an unknown central-force model",
    "prompt": "<p>An unknown planar central field is hypothesized to have</p><span class=\"fl-display\">\\mathbf a=-K\\frac{\\mathbf r}{r^{n+1}}</span><p>so its magnitude is <i>K/r<sup>n</sup></i>. You receive measured initial state, later positions, and their uncertainties.</p><p><b>(a)</b> [3 points] Derive <i>a<sub>x</sub>,a<sub>y</sub></i>, verify their dimensions in terms of <i>[K]</i>, and show that torque is zero for any <i>n</i>.</p><p><b>(b)</b> [3 points] Outline a numerical experiment that estimates <i>n</i> and <i>K</i> from the position data.</p><p><b>(c)</b> [3 points] Specify convergence, invariant, residual, and uncertainty checks that would make the inference credible.</p><p><b>(d)</b> [3 points] Explain why a best-fit <i>n≈2</i> does not by itself prove universal Newtonian gravity, and propose two further discriminating tests.</p>"
   }
- ]
+ ],
+ "reference": "<p>Unless otherwise specified, use <span class=\"fl-inline\">g=9.80\\,\\mathrm{m/s^2}</span> and an inertial frame. Treat masses as constant and speeds as nonrelativistic. Include only the forces in the model.</p>"
 });

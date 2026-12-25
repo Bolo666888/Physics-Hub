@@ -670,5 +670,6 @@ Feynman.add('1-08', 'practice', {
    "title": "Motion synthesis",
    "prompt": "<p>Consider the motion</p><span class=\"fl-display\">x(t)=t^3-3t^2,\\qquad y(t)=4t</span><p>in metres for <i>0≤ t≤3 s</i>.</p><p><b>(a)</b> Derive velocity, acceleration, and speed. <b>(3 points)</b></p><p><b>(b)</b> Find all times at which the <i>x</i>-component reverses direction, and explain whether the full particle is ever at rest. <b>(3</b> <b>points)</b></p><p><b>(c)</b> Calculate net displacement vector and its magnitude; write, but do not need to evaluate, the integral for total path length. <b>(3 points)</b></p><p><b>(d)</b> Transform to a classical frame moving at <i>U=2.0 m s<sup>−1</sup></i> in the positive <i>y</i>-direction and state how position, velocity, acceleration, and path description change. <b>(3 points)</b></p>"
   }
- ]
+ ],
+ "frqReference": "<p>Use <span class=\"fl-inline\">g=9.80\\,\\mathrm{m/s^2}</span> unless another value is given.</p>"
 });
