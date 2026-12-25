@@ -452,17 +452,17 @@ Feynman.add('1-45', 'answers', {
  "MCQ-46": {
   "answer": "D",
   "page": 16,
-  "why": "<p>Setting <i>dV=0</i> in the total differential gives the positive ratio <i>α/κ<sub>T</sub></i>.</p><p><b>Diagnostic reasoning.</b> Derive the relation from <i>dV=0</i> rather than relying on a cyclic-derivative mnemonic. For synthesis items, close the calculation by two routes whenever possible and label each exact identity and each approximation explicitly. State what an instrument would directly read and what must be inferred; this prevents a transfer quantity from being mislabeled as a state property.</p>",
+  "why": "<p>Express the volume response using <span class=\"fl-inline\">T</span> and <span class=\"fl-inline\">P</span> as independent variables. From the definitions,</p><span class=\"fl-display\">\\frac{dV}{V}=\\alpha\\,dT-\\kappa_T\\,dP.</span><p>Holding volume fixed sets the left side to zero. When <span class=\"fl-inline\">\\kappa_T\\ne0</span> the slope needed to compensate thermal expansion is</p><span class=\"fl-display\">\\left(\\frac{\\partial P}{\\partial T}\\right)_V=\\frac{\\alpha}{\\kappa_T}.</span><p>The ratio has units of pressure per kelvin. Its sign depends on <span class=\"fl-inline\">\\alpha</span> for a mechanically stable substance.</p>",
   "other": {
    "A": "<p>The product has incorrect dimensions and sign.</p>",
-   "B": "<p>This ratio has reciprocal pressure-temperature dimensions.</p>",
-   "C": "<p>The dimensions are again incorrect.</p>"
+   "B": "<p>The reciprocal <span class=\"fl-inline\">\\kappa_T/\\alpha</span> has units of kelvin per pascal and is undefined at zero expansion coefficient.</p>",
+   "C": "<p>This inverse product carries units of pressure times temperature. It cannot multiply <span class=\"fl-inline\">dT</span> to produce <span class=\"fl-inline\">dP</span>.</p>"
   }
  },
  "MCQ-47": {
   "answer": "A",
   "page": 16,
-  "why": "<p>A rigid calibrated volume enforces the stated constraint while pressure responds to temperature.</p><p><b>Diagnostic reasoning.</b> The derivative's subscript should translate directly into the apparatus constraint. For synthesis items, close the calculation by two routes whenever possible and label each exact identity and each approximation explicitly. State what an instrument would directly read and what must be inferred; this prevents a transfer quantity from being mislabeled as a state property.</p>",
+  "why": "<p>Confine a fixed sample in a rigid vessel. Measure pressure after equilibration at <span class=\"fl-inline\">T-h</span> and <span class=\"fl-inline\">T+h</span>. The central slope is</p><span class=\"fl-display\">\\left(\\frac{\\partial P}{\\partial T}\\right)_V\\simeq\\frac{P(T+h)-P(T-h)}{2h}.</span><p>Check the vessel's own thermal expansion, since a changing volume would introduce another contribution to the measured pressure difference.</p>",
   "other": {
    "B": "<p>This measures volume response at fixed pressure instead.</p>",
    "C": "<p>Free expansion does not isolate an equilibrium constant-volume thermal slope.</p>",
@@ -472,17 +472,17 @@ Feynman.add('1-45', 'answers', {
  "MCQ-48": {
   "answer": "C",
   "page": 16,
-  "why": "<p>Heat enters positively while positive expansion work leaves, so the terms have opposite signs.</p><p><b>Diagnostic reasoning.</b> Declare both transfer directions before writing an equation; the same physics can use another convention if it is consistent. For synthesis items, close the calculation by two routes whenever possible and label each exact identity and each approximation explicitly. State what an instrument would directly read and what must be inferred; this prevents a transfer quantity from being mislabeled as a state property.</p>",
+  "why": "<p>For a small expansion <span class=\"fl-inline\">dV&gt;0</span> at positive pressure, the work delivered to the surroundings is <span class=\"fl-inline\">P\\,dV&gt;0</span>. Energy leaving as work reduces the increase due to heat input,</p><span class=\"fl-display\">dU=\\delta Q-P\\,dV.</span><p>As a sign check, an adiabatic expansion then decreases the internal energy.</p>",
   "other": {
    "A": "<p>This would count outward expansion work as energy entering the system.</p>",
-   "B": "<p>It reverses the heat sign and also misstates the work ledger.</p>",
+   "B": "<p>This keeps the outward work term negative but also subtracts heat entering the system. Heat input must increase the balance.</p>",
    "D": "<p>This is the negative of the correct balance.</p>"
   }
  },
  "MCQ-49": {
   "answer": "B",
   "page": 17,
-  "why": "<p>Real latent heat varies with temperature, so constancy is a limited model assumption.</p><p><b>Diagnostic reasoning.</b> A strong solution labels where an exact law ends and a constitutive or constant-property approximation begins. For synthesis items, close the calculation by two routes whenever possible and label each exact identity and each approximation explicitly. State what an instrument would directly read and what must be inferred; this prevents a transfer quantity from being mislabeled as a state property.</p>",
+  "why": "<p>The exact equilibrium slope uses the latent heat and volume change at the temperature of interest. Removing <span class=\"fl-inline\">L</span> from the vapor-pressure integral assumes its variation is negligible over the chosen interval. Over a wider range one may need to integrate with <span class=\"fl-inline\">L(T)</span> inside.</p>",
   "other": {
    "A": "<p>This is the definition of a state function.</p>",
    "C": "<p>This is the first-law balance under the declared simple-work assumptions.</p>",
@@ -492,9 +492,9 @@ Feynman.add('1-45', 'answers', {
  "MCQ-50": {
   "answer": "D",
   "page": 17,
-  "why": "<p><i>Δ U=(260-200)×10<sup>3</sup>(5.0×10<sup>−5</sup>)=3.0 J</i>.</p><p><b>Diagnostic reasoning.</b> Compute heat and work independently if desired: <i>13 J-10 J=3 J</i>, closing the ledger. For synthesis items, close the calculation by two routes whenever possible and label each exact identity and each approximation explicitly. State what an instrument would directly read and what must be inferred; this prevents a transfer quantity from being mislabeled as a state property.</p>",
+  "why": "<p>Subtract the actual pressure from the thermal pressure term to get the isothermal internal-energy derivative. The difference is <span class=\"fl-inline\">60\\,\\mathrm{kPa}</span>. Multiplying by the small volume increment gives</p><span class=\"fl-display\">\\Delta U\\simeq(6.0\\times10^4)(5.0\\times10^{-5})\\,\\mathrm J</span><span class=\"fl-display\">=3.0\\,\\mathrm J.</span><p>Independently, the heat supplied is about <span class=\"fl-inline\">13\\,\\mathrm J</span> and the expansion work about <span class=\"fl-inline\">10\\,\\mathrm J</span>. Their difference confirms the sign and magnitude.</p>",
   "other": {
-   "A": "<p>This subtracts heat and work with reversed magnitude.</p>",
+   "A": "<p>This treats both the <span class=\"fl-inline\">13\\,\\mathrm J</span> heat input and the <span class=\"fl-inline\">10\\,\\mathrm J</span> work output as losses. Only the latter leaves the system.</p>",
    "B": "<p>This is the heat input, not the energy remaining after work.</p>",
    "C": "<p>This is the work done by the system.</p>"
   }

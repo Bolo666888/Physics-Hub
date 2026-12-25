@@ -543,57 +543,62 @@ Feynman.add('1-45', 'practice', {
   {
    "id": "MCQ-46",
    "page": 13,
-   "prompt": "<p>Given <i>α=(1/V)(∂ V/∂ T)<sub>P</sub></i> and <i>κ<sub>T</sub>=-(1/V)(∂ V/∂ P)<sub>T</sub></i>, which conversion is correct?</p>",
+   "prompt": "<p>Given <span class=\"fl-inline\">\\alpha=(\\partial V/\\partial T)_P/V</span> and <span class=\"fl-inline\">\\kappa_T=-(\\partial V/\\partial P)_T/V</span>, which conversion holds for nonzero <span class=\"fl-inline\">\\kappa_T</span>?</p>",
    "choices": [
-    "<i>(∂ P/∂ T)<sub>V</sub>=-ακ<sub>T</sub></i>",
-    "<i>(∂ P/∂ T)<sub>V</sub>=κ<sub>T</sub>/α</i>",
-    "<i>(∂ P/∂ T)<sub>V</sub>=-1/(ακ<sub>T</sub>)</i>",
-    "<i>(∂ P/∂ T)<sub>V</sub>=α/κ<sub>T</sub></i>"
-   ]
+    "<span class=\"fl-inline\">(\\partial P/\\partial T)_V=-\\alpha\\kappa_T</span>",
+    "<span class=\"fl-inline\">(\\partial P/\\partial T)_V=\\kappa_T/\\alpha</span>",
+    "<span class=\"fl-inline\">(\\partial P/\\partial T)_V=-1/(\\alpha\\kappa_T)</span>",
+    "<span class=\"fl-inline\">(\\partial P/\\partial T)_V=\\alpha/\\kappa_T</span>"
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-47",
    "page": 13,
-   "prompt": "<p>Which experiment directly measures <i>(∂ P/∂ T)<sub>V</sub></i>?</p>",
+   "prompt": "<p>Which experiment directly measures <span class=\"fl-inline\">(\\partial P/\\partial T)_V</span>?</p>",
    "choices": [
     "warming a fixed amount in a rigid vessel and recording pressure",
     "warming at constant atmospheric pressure",
     "expanding freely in vacuum",
     "boiling while pressure changes arbitrarily"
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-48",
    "page": 13,
-   "prompt": "<p>A system expands quasistatically at positive pressure. With <i>W&gt;0</i> defined as work done by the system, the first law is</p>",
+   "prompt": "<p>A closed simple system expands quasistatically against positive pressure with no other work. Heat entering the system and work done by it are counted positive. Which first law applies?</p>",
    "choices": [
-    "<i>dU=δ Q+P dV</i>",
-    "<i>dU=-δ Q-P dV</i>",
-    "<i>dU=δ Q-P dV</i>",
-    "<i>dU=P dV-δ Q</i>"
-   ]
+    "<span class=\"fl-inline\">dU=\\delta Q+P\\,dV</span>",
+    "<span class=\"fl-inline\">dU=-\\delta Q-P\\,dV</span>",
+    "<span class=\"fl-inline\">dU=\\delta Q-P\\,dV</span>",
+    "<span class=\"fl-inline\">dU=P\\,dV-\\delta Q</span>"
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-49",
    "page": 13,
-   "prompt": "<p>Which statement identifies an approximation rather than an exact thermodynamic identity?</p>",
+   "prompt": "<p>Which step introduces a material approximation beyond the stated thermodynamic conditions?</p>",
    "choices": [
-    "<i>H=U+PV</i>",
-    "treating <i>L</i> as constant while integrating vapor pressure",
-    "<i>dU=δ Q-P dV</i> for the stated work mode",
-    "<i>dP<sub>coex</sub>/dT=L/[TΔ V]</i> at equilibrium"
-   ]
+    "defining <span class=\"fl-inline\">H=U+PV</span>",
+    "treating <span class=\"fl-inline\">L</span> as constant over a temperature range when integrating the vapor-pressure law",
+    "using <span class=\"fl-inline\">dU=\\delta Q-P\\,dV</span> for reversible pressure–volume work alone",
+    "using <span class=\"fl-inline\">dP_{\\rm coex}/dT=L/(T\\Delta V)</span> at equilibrium with <span class=\"fl-inline\">\\Delta V\\ne0</span>"
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-50",
    "page": 14,
-   "prompt": "<p>An isothermal expansion has <i>T(∂ P/∂ T)<sub>V</sub>=260 kPa</i>, <i>P=200 kPa</i>, and <i>Δ V=5.0×10<sup>−5</sup> m<sup>3</sup></i>. The internal-energy change is</p>",
+   "prompt": "<p>During a small reversible isothermal expansion, take <span class=\"fl-inline\">T(\\partial P/\\partial T)_V=260\\,\\mathrm{kPa}</span> and <span class=\"fl-inline\">P=200\\,\\mathrm{kPa}</span> as nearly constant over <span class=\"fl-inline\">\\Delta V=5.0\\times10^{-5}\\,\\mathrm{m^3}</span>. Estimate the internal-energy change.</p>",
    "choices": [
     "<i>-23 J</i>",
     "<i>+13 J</i>",
     "<i>+10 J</i>",
     "<i>+3.0 J</i>"
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "FRQ-01",
