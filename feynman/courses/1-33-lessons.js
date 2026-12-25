@@ -53,6 +53,10 @@ Feynman.add('1-33', 'lessons', [
     "major": true
    },
    {
+    "body": "<p>Choose the scattering plane to be <span class=\"fl-inline\">xz</span> with the incident beam along <span class=\"fl-inline\">z</span>. An observer at angle <span class=\"fl-inline\">\\Theta</span> from the incident beam looks along <span class=\"fl-inline\">\\hat{\\mathbf n}=(\\sin\\Theta,0,\\cos\\Theta)</span>. Unpolarized incident light supplies equal mean intensity in the <span class=\"fl-inline\">x</span> and <span class=\"fl-inline\">y</span> drives.</p><p>The <span class=\"fl-inline\">y</span> drive is perpendicular to every viewing direction in this plane. Give it scattered intensity <span class=\"fl-inline\">I_0</span>. For the <span class=\"fl-inline\">x</span> drive the projection factor in the dipole law is <span class=\"fl-inline\">1-\\sin^2\\Theta</span>. The two measured intensities are therefore</p><span class=\"fl-display\">I_\\perp=I_0,\\qquad I_\\parallel=I_0\\cos^2\\Theta.</span><p>At <span class=\"fl-inline\">60^\\circ</span> the second intensity is a quarter of the first. Turning an analyzer from one direction to the other gives a four-to-one change. At <span class=\"fl-inline\">90^\\circ</span> the weaker contribution vanishes altogether.</p>",
+    "heading": "Predicting the polarization at an intermediate angle"
+   },
+   {
     "body": "<p><b>Problem.</b> Incident light travels along <i>+z</i>; an observer lies along <i>+x</i>. Which incident electric component contributes to observed scattered light?</p><p><b>Solution.</b> A charge driven along <i>x</i> does not radiate along <i>+x</i>. A charge driven along <i>y</i> radiates toward <i>+x</i> with electric polarization along <i>y</i>. Therefore only the <i>y</i> incident component contributes ideally.</p><p><b>Interpretation.</b> Side-scattered light is linearly polarized perpendicular to the scattering plane <i>xz</i>.</p><p><b>Reasonableness check.</b> The observed electric field must also be perpendicular to <i>+x</i>.</p><p>Real sky light is not perfectly described by single dipole scattering. Multiple scattering, aerosols, ground reflection, and finite solar angular size reduce the degree of polarization. Still, polarized skylight and glare-reducing filters are direct consequences of vector scattering.</p>",
     "heading": "Worked Example 4 - Right-angle scattering",
     "kind": "example"
@@ -129,6 +133,10 @@ Feynman.add('1-33', 'lessons', [
     "major": true
    },
    {
+    "body": "<p>Set the pass axis along <span class=\"fl-inline\">x</span>. The transmitted field is <span class=\"fl-inline\">E_x</span>. For an unpolarized beam, rotating the apparatus about the beam cannot change the long-time average. In particular, swapping the two transverse axes must give the same reading.</p><span class=\"fl-display\">\\langle E_x^2\\rangle=\\langle E_y^2\\rangle,\\qquad \\langle E^2\\rangle=\\langle E_x^2\\rangle+\\langle E_y^2\\rangle.</span><p>Each component therefore supplies half the incident intensity. The first ideal sheet leaves a linearly polarized beam. A second sheet parallel to it passes that entire beam. Applying another automatic factor of one half would ignore how the first measurement changed the light.</p>",
+    "heading": "Where the first factor of one half comes from"
+   },
+   {
     "body": "<p><b>Problem.</b> Linearly polarized intensity <i>20.0 W m<sup>−2</sup></i> meets an ideal analyzer at <i>35.0°</i>.</p><p><b>Solution.</b></p><span class=\"fl-display\">I=20.0\\cos ^2(35.0^\\circ )=13.4\\ \\mathrm{W\\,m^{-2}}</span><p><b>Reasonableness check.</b> The answer lies between zero and input and is closer to input because <i>35°&lt;45°</i>.</p>",
     "heading": "Worked Example 10 - Malus's law",
     "kind": "example"
@@ -160,6 +168,10 @@ Feynman.add('1-33', 'lessons', [
     "body": "<p>Some molecules and crystals lack mirror symmetry. Their response to opposite circular polarizations can differ. A linear field can be decomposed into equal-amplitude opposite circular components. If these components have indices <i>n<sub>+</sub></i> and <i>n<sub>-</sub></i>, propagation through length <i>L</i> creates relative phase</p><span class=\"fl-display\">\\Delta\\phi =\\frac{2\\pi}{\\lambda _0}(n_+-n_-)L</span><p>The linear-polarization azimuth rotates by half that phase:</p><span class=\"fl-display\">\\theta =\\frac{\\Delta\\phi }2=\\frac{\\pi(n_+-n_-)L}{\\lambda _0}</span><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/1-33T-14-17.webp\" alt=\"An optically active medium rotates linear polarization · different circular modes accumulate different phase · rotated plane\"></button><figcaption>Equal opposite circular components accumulate different phase, rotating their resultant linear polarization.</figcaption></figure><p>The sign reverses for the mirror-image molecular enantiomer under consistent convention. A racemic mixture can have canceling rotations. In solutions, rotation is often proportional to concentration and path length over a useful dilute range:</p><span class=\"fl-display\">\\theta =[\\alpha ]_{\\lambda ,T}\\ell c</span><p>where the specific rotation depends on wavelength, temperature, units, and chemical species.</p>",
     "heading": "Chirality and rotation",
     "major": true
+   },
+   {
+    "body": "<p>Picture the field at a fixed plane as the sum of two arrows of equal length turning in opposite directions. With no phase lag their angles can be written <span class=\"fl-inline\">u</span> and <span class=\"fl-inline\">-u</span>. Their vertical components cancel, leaving a horizontal oscillation.</p><p>Now give one arrow an additional angle <span class=\"fl-inline\">\\Delta\\phi</span>. The two angles become <span class=\"fl-inline\">u+\\Delta\\phi</span> and <span class=\"fl-inline\">-u</span>. Two equal arrows add along their angular bisector whenever their sum is nonzero. The direction of the resulting line is</p><span class=\"fl-display\">\\frac{(u+\\Delta\\phi)+(-u)}{2}=\\frac{\\Delta\\phi}{2}.</span><p>The time-dependent angle has disappeared. The field can reverse along that line as it oscillates. Unequal absorption of the two circular components spoils the equal-length construction and can make the output elliptical.</p>",
+    "heading": "Why the rotation is half the phase difference"
    },
    {
     "body": "<p><b>Problem.</b> A solution has specific rotation <i>52.0°</i> per <i>dm</i> per <i>g mL<sup>−1</sup></i>, concentration <i>0.200 g mL<sup>−1</sup></i>, and length <i>2.00 dm</i>. Find rotation.</p><p><b>Solution.</b></p><span class=\"fl-display\">\\theta =(52.0^\\circ )(2.00)(0.200)=20.8^\\circ</span><p><b>Reasonableness check.</b> Doubling path or concentration would double the rotation in this model.</p>",
@@ -218,6 +230,12 @@ Feynman.add('1-33', 'lessons', [
     "body": "<p><b>Problem.</b> Using the preceding <i>45°</i> values, find reflectance for unpolarized light.</p><p><b>Solution.</b> Equal incoherent s and p intensities give</p><span class=\"fl-display\">R_u=\\frac{R_s+R_p}2=\\frac{0.0920+0.00847}2=0.0502</span><p><b>Reasonableness check.</b> The result lies between the two component reflectances.</p>",
     "heading": "Worked Example 17 - Unpolarized reflected fraction",
     "kind": "example"
+   },
+   {
+    "body": "<p>Light is incident from air onto ordinary clear glass at Brewster’s angle. You rotate a linear analyzer in the reflected beam and find an orientation that extinguishes it. What is the pass direction at extinction, and where does the incident p component go?</p>",
+    "heading": "Self-check",
+    "kind": "check",
+    "answer": "<p>For an ideal, lossless interface the p reflection coefficient vanishes at this angle. Only s light remains in the reflected beam, with its electric field perpendicular to the plane of incidence. The analyzer must pass p to block s. All incident p power crosses the interface into the refracted beam. Energy conservation concerns the power normal to the surface, so the transmitted electric amplitude need not equal the incident amplitude.</p>"
    }
   ]
  },

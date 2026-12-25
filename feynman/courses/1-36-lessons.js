@@ -188,6 +188,10 @@ Feynman.add('1-36', 'lessons', [
     "major": true
    },
    {
+    "body": "<p>Imagine comparing two eyes with the same optics and different receptor spacing. Two distant points separated by a small angle <span class=\"fl-inline\">\\theta</span> form images separated by approximately <span class=\"fl-inline\">f\\theta</span>, where <span class=\"fl-inline\">f</span> is the focal length. For <span class=\"fl-inline\">f=20\\,\\mathrm{mm}</span> and <span class=\"fl-inline\">\\theta=0.001\\,\\mathrm{rad}</span>, the image separation is <span class=\"fl-inline\">20\\,\\mu\\mathrm m</span>.</p><p>Receptors spaced by <span class=\"fl-inline\">5\\,\\mu\\mathrm m</span> span this gap in four steps. Receptors spaced by <span class=\"fl-inline\">40\\,\\mu\\mathrm m</span> may collect both images in one element. A larger pupil can narrow the diffraction spot, yet the receptor array still limits the detail that can be sampled. Conversely, closely packed receptors cannot restore contrast already lost to optical blur.</p>",
+    "heading": "Two limits on seeing fine detail"
+   },
+   {
     "body": "<p>For a circular pupil of diameter <i>D=10 mm</i> at <i>λ=500 nm</i>, the Rayleigh angle is approximately</p><span class=\"fl-display\">\\theta =1.22\\frac{\\lambda }D=1.22\\frac{5.00\\times10^{-7}}{1.00\\times10^{-2}}=6.10\\times10^{-5}\\ \\mathrm{rad}</span><p>A large eye can have excellent diffraction-limited resolution, though receptor spacing and aberrations may dominate in practice.</p>",
     "heading": "Worked Example 10 - Diffraction and a large pupil",
     "kind": "example"
