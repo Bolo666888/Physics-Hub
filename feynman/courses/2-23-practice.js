@@ -716,25 +716,29 @@ Feynman.add('2-23', 'practice', {
    "id": "FRQ-17",
    "page": 18,
    "title": "Energy ringdown",
-   "prompt": "<p>Drive is removed from a weakly damped cavity and energy is monitored.</p><p><b>(a) (3 points)</b> Define the electromagnetic system, conductor model, geometry, frequency regime, and relevant boundary conditions.</p><p><b>(b) (3 points)</b> Derive the governing impedance, wave, resonance, energy, or quality-factor relation from Maxwell or circuit equations.</p><p><b>(c) (3 points)</b> Apply the relation to the stated component or cavity and interpret the frequency, mode, field, energy, or loss.</p><p><b>(d) (3 points)</b> Analyze the proposed change, state what survives, and propose an independent measurement or limiting check.</p>"
+   "prompt": "<p>A weakly damped cavity has a single excited mode of angular frequency <span class=\"fl-inline\">\\omega_0</span> and constant quality factor <span class=\"fl-inline\">Q</span>. The drive is removed at <span class=\"fl-inline\">t=0</span>.</p><p><b>(a) (3 points)</b> Relate stored energy to average power loss.</p><p><b>(b) (3 points)</b> Solve the energy-loss equation.</p><p><b>(c) (3 points)</b> Identify the energy decay time and the lifetime in cycles.</p><p><b>(d) (3 points)</b> A detector measures field amplitude instead. Which exponential time should be fitted?</p>",
+   "section": "5"
   },
   {
    "id": "FRQ-18",
    "page": 19,
    "title": "Loaded quality factor",
-   "prompt": "<p>A cavity loses energy internally and through an attached output coupler.</p><p><b>(a) (3 points)</b> Define the electromagnetic system, conductor model, geometry, frequency regime, and relevant boundary conditions.</p><p><b>(b) (3 points)</b> Derive the governing impedance, wave, resonance, energy, or quality-factor relation from Maxwell or circuit equations.</p><p><b>(c) (3 points)</b> Apply the relation to the stated component or cavity and interpret the frequency, mode, field, energy, or loss.</p><p><b>(d) (3 points)</b> Analyze the proposed change, state what survives, and propose an independent measurement or limiting check.</p>"
+   "prompt": "<p>A cavity loses energy internally and through an external coupler. The corresponding quality factors are <span class=\"fl-inline\">Q_0=12000</span> and <span class=\"fl-inline\">Q_e=6000</span>.</p><p><b>(a) (3 points)</b> Define both quality factors using the same stored energy.</p><p><b>(b) (3 points)</b> Derive the loaded quality factor.</p><p><b>(c) (3 points)</b> Compute its value and the fraction of power leaving through the coupler.</p><p><b>(d) (3 points)</b> Double the external loss rate and predict the changes in bandwidth and energy lifetime.</p>",
+   "section": "5"
   },
   {
    "id": "FRQ-19",
    "page": 19,
    "title": "Probe placement",
-   "prompt": "<p>A small electric probe is placed at a predicted node of a selected mode.</p><p><b>(a) (3 points)</b> Define the electromagnetic system, conductor model, geometry, frequency regime, and relevant boundary conditions.</p><p><b>(b) (3 points)</b> Derive the governing impedance, wave, resonance, energy, or quality-factor relation from Maxwell or circuit equations.</p><p><b>(c) (3 points)</b> Apply the relation to the stated component or cavity and interpret the frequency, mode, field, energy, or loss.</p><p><b>(d) (3 points)</b> Analyze the proposed change, state what survives, and propose an independent measurement or limiting check.</p>"
+   "prompt": "<p>A short electric probe samples a cavity mode with local field <span class=\"fl-inline\">E_y(x)=E_0\\sin(2\\pi x/a)</span>. A competing mode has <span class=\"fl-inline\">E_y(x)=E_1\\sin(\\pi x/a)</span>.</p><p><b>(a) (3 points)</b> Model how orientation affects probe voltage.</p><p><b>(b) (3 points)</b> Compare both responses at <span class=\"fl-inline\">x=a/2</span>.</p><p><b>(c) (3 points)</b> Find a position where the desired first pattern couples strongly.</p><p><b>(d) (3 points)</b> Explain how to check that the probe has not substantially changed the resonance.</p>",
+   "section": "4"
   },
   {
    "id": "FRQ-20",
    "page": 19,
    "title": "Cavity perturbation",
-   "prompt": "<p>A small dielectric sample is inserted where electric field is large.</p><p><b>(a) (3 points)</b> Define the electromagnetic system, conductor model, geometry, frequency regime, and relevant boundary conditions.</p><p><b>(b) (3 points)</b> Derive the governing impedance, wave, resonance, energy, or quality-factor relation from Maxwell or circuit equations.</p><p><b>(c) (3 points)</b> Apply the relation to the stated component or cavity and interpret the frequency, mode, field, energy, or loss.</p><p><b>(d) (3 points)</b> Analyze the proposed change, state what survives, and propose an independent measurement or limiting check.</p>"
+   "prompt": "<p>A small, lossless, nonmagnetic sample raises the permittivity by <span class=\"fl-inline\">\\Delta\\epsilon</span> in a small part of a closed cavity. Consider a nondegenerate mode.</p><p><b>(a) (3 points)</b> State the approximation needed to use the unperturbed field.</p><p><b>(b) (3 points)</b> Derive the leading frequency shift from the electric overlap.</p><p><b>(c) (3 points)</b> Estimate the shift of a <span class=\"fl-inline\">2.00\\,\\mathrm{GHz}</span> mode if the weighted electric overlap fraction is <span class=\"fl-inline\">0.0020</span>.</p><p><b>(d) (3 points)</b> Move the sample through the mode and explain what information the shifts provide.</p>",
+   "section": "4"
   }
  ]
 });
