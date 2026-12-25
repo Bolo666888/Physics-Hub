@@ -52,7 +52,7 @@ Feynman.add('3-04', 'answers', {
  "MCQ-06": {
   "answer": "D",
   "page": 4,
-  "why": "<p>For distinguishable particles the two exclusive assignments give <i>P<sub>D</sub>=2|a|<sup>2</sup></i>. For bosons they are indistinguishable amplitudes, so <i>P<sub>B</sub>=|a+a|<sup>2</sup>=4|a|<sup>2</sup></i> and <i>P<sub>B</sub>/P<sub>D</sub>=2</i>.</p>",
+  "why": "<p>In the two-assignment convention call each contribution <span class=\"fl-inline\">a</span>. Add the probabilities for distinguishable records and the amplitudes for identical bosons,</p><span class=\"fl-display\">P_D=2|a|^2,\\qquad P_B=|a+a|^2=4|a|^2.</span><p>The ratio is two. Equivalently, for a single normalized final mode the second boson contributes a creation factor <span class=\"fl-inline\">\\sqrt2</span> to the amplitude. Its square gives the same enhancement.</p>",
   "other": {
    "A": "<p>Four compares <i>P<sub>B</sub></i> with one assignment <i>|a|<sup>2</sup></i>, not with the requested distinguishable reference <i>2|a|<sup>2</sup></i>.</p>",
    "B": "<p>No enhancement discards the constructive exchange cross term.</p>",
@@ -62,7 +62,7 @@ Feynman.add('3-04', 'answers', {
  "MCQ-07": {
   "answer": "B",
   "page": 5,
-  "why": "<p>Coherent addition of <i>n!</i> assignment amplitudes, followed by matching event-count conventions, leaves a probability ratio <i>n!</i>.</p>",
+  "why": "<p>Let <span class=\"fl-inline\">N=n!</span> and let each assignment contribute the same complex amplitude <span class=\"fl-inline\">a</span> in a common counting convention. The distinguishable sum is <span class=\"fl-inline\">N|a|^2</span>. The coherent boson sum has weight <span class=\"fl-inline\">|Na|^2</span>, so</p><span class=\"fl-display\">\\frac{P_B}{P_D}=\\frac{N^2|a|^2}{N|a|^2}=n!.</span><p>For three particles the ratio is six. This requires equal phases as well as equal magnitudes.</p>",
   "other": {
    "A": "<p>The number of permutations is factorial, not linear.</p>",
    "C": "<p>The square root is an amplitude-scale description, not the probability ratio.</p>",
@@ -72,7 +72,7 @@ Feynman.add('3-04', 'answers', {
  "MCQ-08": {
   "answer": "A",
   "page": 5,
-  "why": "<p>Creation gives <i>√(n+1)=√(9)=3</i>.</p>",
+  "why": "<p>A normalized number state satisfies <span class=\"fl-inline\">a^\\dagger|n\\rangle=\\sqrt{n+1}\\,|n+1\\rangle</span>. Insert the initial occupation eight,</p><span class=\"fl-display\">a^\\dagger|8\\rangle=\\sqrt9\\,|9\\rangle=3|9\\rangle.</span><p>The new occupation is nine and the coefficient of its normalized ket is three.</p>",
   "other": {
    "B": "<p>Eight is the annihilation rate factor, not the creation amplitude.</p>",
    "C": "<p>Nine is the creation rate factor.</p>",
@@ -82,7 +82,7 @@ Feynman.add('3-04', 'answers', {
  "MCQ-09": {
   "answer": "B",
   "page": 6,
-  "why": "<p>Emission uses the creation amplitude <i>√(n+1)</i>, whose square is the rate factor <i>n+1=6</i>.</p>",
+  "why": "<p>Emission creates one photon, taking the mode from five to six. The field part of the matrix element is</p><span class=\"fl-display\">\\langle6|a^\\dagger|5\\rangle=\\sqrt6.</span><p>The transition rate uses the modulus squared, so its field factor is six. Of this factor, one remains even in an initially empty mode.</p>",
   "other": {
    "A": "<p>Five is the absorption rate factor.</p>",
    "C": "<p>This is the absorption amplitude.</p>",
@@ -92,7 +92,7 @@ Feynman.add('3-04', 'answers', {
  "MCQ-10": {
   "answer": "D",
   "page": 6,
-  "why": "<p>Absorption applies <i>a|n</i>⟩<i>=√(n)|n-1</i>⟩, so the coefficient is <i>√(4)=2</i>.</p>",
+  "why": "<p>Absorption removes a photon from the occupied mode. The annihilation rule gives</p><span class=\"fl-display\">a|4\\rangle=\\sqrt4\\,|3\\rangle=2|3\\rangle.</span><p>The question asks for the amplitude coefficient, two. Squaring that coefficient would give the absorption rate factor four.</p>",
   "other": {
    "A": "<p>Four is the absorption rate factor.</p>",
    "B": "<p>The plus one belongs to emission.</p>",
@@ -302,7 +302,7 @@ Feynman.add('3-04', 'answers', {
  "MCQ-31": {
   "answer": "D",
   "page": 14,
-  "why": "<p>The two terms are physical assignment amplitudes for one already-defined event, not duplicate entries of that event.</p>",
+  "why": "<p>The specified probabilities refer to one unordered outcome. The two terms inside <span class=\"fl-inline\">|a+a|^2</span> are alternatives leading to that event. A factor <span class=\"fl-inline\">1/2</span> could correct a later sum over both ordered copies of an outcome, but no such duplicate entries occur in this comparison.</p>",
   "other": {
    "A": "<p>Boson states and probabilities still require normalization under the stated convention.</p>",
    "B": "<p>Each detection is a whole event, not half a particle.</p>",
@@ -312,7 +312,7 @@ Feynman.add('3-04', 'answers', {
  "MCQ-32": {
   "answer": "A",
   "page": 15,
-  "why": "<p>The ratio <i>(n+1)!/n!</i> is <i>n+1</i>.</p>",
+  "why": "<p>The enhancement for <span class=\"fl-inline\">n</span> particles is <span class=\"fl-inline\">n!</span> relative to the distinguishable reference. To isolate the extra factor from the next addition, divide consecutive enhancements,</p><span class=\"fl-display\">\\frac{(n+1)!}{n!}=\\frac{(n+1)n!}{n!}=n+1.</span><p>For the first particle <span class=\"fl-inline\">n=0</span>, giving a factor of one.</p>",
   "other": {
    "B": "<p>This misses the newly available assignment.</p>",
    "C": "<p>The common <i>n!</i> cancels in the conditional comparison.</p>",
@@ -322,7 +322,7 @@ Feynman.add('3-04', 'answers', {
  "MCQ-33": {
   "answer": "C",
   "page": 15,
-  "why": "<p>Only the occupation of the selected mode enters the creation coefficient.</p>",
+  "why": "<p>The operator for mode <span class=\"fl-inline\">a</span> acts only on the first occupation and leaves the five bosons in <span class=\"fl-inline\">b</span> in place,</p><span class=\"fl-display\">a^\\dagger|2,5\\rangle=\\sqrt{2+1}\\,|3,5\\rangle.</span><p>The coefficient is <span class=\"fl-inline\">\\sqrt3</span>. Its squared magnitude three would enter a rate for the process.</p>",
   "other": {
    "A": "<p>This uses the occupation of mode <i>b</i>.</p>",
    "B": "<p>This incorrectly uses total particle number.</p>",
@@ -332,17 +332,17 @@ Feynman.add('3-04', 'answers', {
  "MCQ-34": {
   "answer": "B",
   "page": 15,
-  "why": "<p>The emission factors are <i>0+1</i> and <i>20+1</i>.</p>",
+  "why": "<p>With the same atomic transition and mode coupling, the emission rate has the form <span class=\"fl-inline\">R_n=C(n+1)</span>. The common coefficient cancels,</p><span class=\"fl-display\">\\frac{R_{20}}{R_0}=\\frac{20+1}{0+1}=21.</span><p>The constant term accounts for spontaneous emission into an empty mode and remains present in an occupied one.</p>",
   "other": {
    "A": "<p>This omits spontaneous emission from the occupied-mode comparison.</p>",
    "C": "<p>The rate uses the squared ladder coefficient.</p>",
-   "D": "<p>No second squaring of <i>n+1</i> is justified.</p>"
+   "D": "<p>This squares the occupation alone. The emission amplitude contains <span class=\"fl-inline\">\\sqrt{n+1}</span>, whose square gives a single factor of <span class=\"fl-inline\">n+1</span>.</p>"
   }
  },
  "MCQ-35": {
   "answer": "A",
   "page": 16,
-  "why": "<p>Hermiticity makes reverse matrix elements complex conjugates and therefore gives equal magnitudes.</p>",
+  "why": "<p>Complex conjugation of a matrix element reverses the states and takes the adjoint. For <span class=\"fl-inline\">H^\\dagger=H</span> this means</p><span class=\"fl-display\">\\langle i|H|f\\rangle^*=\\langle f|H^\\dagger|i\\rangle</span><span class=\"fl-display\">=\\langle f|H|i\\rangle.</span><p>The two amplitudes have equal magnitudes. Different populations or available final states can still give different observed rates.</p>",
   "other": {
    "B": "<p>A minus sign is not the Hermiticity rule.</p>",
    "C": "<p>One side is an amplitude, not a probability.</p>",

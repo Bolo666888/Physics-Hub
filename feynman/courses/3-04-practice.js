@@ -63,35 +63,38 @@ Feynman.add('3-04', 'practice', {
   {
    "id": "MCQ-06",
    "page": 5,
-   "prompt": "<p>Two equal bosonic assignment amplitudes feed one unordered same-mode coincidence. Relative to distinguishable particles, what is the probability enhancement?</p>",
+   "prompt": "<p>Two particles start in different orthogonal input modes. With equal, in-phase exchange contributions and the same final event counted once, how much is the probability that identical bosons reach the same output mode enhanced over the distinguishable reference?</p>",
    "choices": [
     "A factor of four.",
     "No enhancement.",
     "A factor of one half.",
     "A factor of two."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-07",
    "page": 5,
-   "prompt": "<p>For <i>n</i> bosons reaching <i>n</i> equivalent final slots, there are <i>n!</i> permutation assignments with equal amplitudes. How does the unordered boson coincidence compare with distinguishable particles?</p>",
+   "prompt": "<p>For general <span class=\"fl-inline\">n\\ge3</span>, the <span class=\"fl-inline\">n!</span> assignments to equivalent final slots have the same nonzero complex amplitude. How does the unordered boson coincidence compare with distinguishable particles using the same event convention?</p>",
    "choices": [
     "It is enhanced by <i>n</i>.",
     "It is enhanced by <i>n!</i>.",
     "It is enhanced by <i>√(n!)</i>.",
     "It is unchanged."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-08",
    "page": 5,
-   "prompt": "<p>A mode contains eight bosons. What coefficient appears in <i>a</i><sup>†</sup><i>|8</i>⟩?</p>",
+   "prompt": "<p>A mode contains eight bosons. What coefficient multiplies the final number state in <span class=\"fl-inline\">a^\\dagger|8\\rangle</span>?</p>",
    "choices": [
     "Three.",
     "Eight.",
     "Nine.",
     "<i>√(8)</i>."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-09",
@@ -102,7 +105,8 @@ Feynman.add('3-04', 'practice', {
     "Six.",
     "<i>√(5)</i>.",
     "<i>√(6)</i>."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-10",
@@ -113,7 +117,8 @@ Feynman.add('3-04', 'practice', {
     "<i>√(5)</i>.",
     "Five.",
     "Two."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-11",
@@ -343,13 +348,14 @@ Feynman.add('3-04', 'practice', {
   {
    "id": "MCQ-31",
    "page": 10,
-   "prompt": "<p>Under the convention <i>P<sub>D</sub>=2|a|<sup>2</sup></i> and <i>P<sub>B</sub>=4|a|<sup>2</sup></i>, why is no additional factor of one half applied to the boson result?</p>",
+   "prompt": "<p>Using <span class=\"fl-inline\">P_D=2|a|^2</span> and <span class=\"fl-inline\">P_B=4|a|^2</span> for one unordered coincidence, why is there no additional factor of one half in the boson result?</p>",
    "choices": [
     "Boson probabilities never require normalization.",
     "Each detector records half of each particle.",
     "The exchange phase has already been averaged randomly.",
     "The unordered coincidence was defined once before its alternative assignments were combined."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-32",
@@ -360,29 +366,32 @@ Feynman.add('3-04', 'practice', {
     "<i>n</i>.",
     "<i>(n+1)!</i>.",
     "<i>√(n+1)</i>."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-33",
    "page": 10,
-   "prompt": "<p>A multimode state is <i>|n<sub>a</sub>,n<sub>b</sub></i>⟩<i>=|2,5</i>⟩. What is the coefficient for creating in mode <i>a</i>?</p>",
+   "prompt": "<p>A two-mode number state is <span class=\"fl-inline\">|n_a,n_b\\rangle=|2,5\\rangle</span>. What amplitude coefficient results from creating one boson in mode <span class=\"fl-inline\">a</span>?</p>",
    "choices": [
     "<i>√(6)</i>.",
     "<i>√(8)</i>.",
     "<i>√(3)</i>.",
     "Three."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-34",
    "page": 10,
-   "prompt": "<p>Compare emission into modes with occupations zero and twenty. What is the rate ratio?</p>",
+   "prompt": "<p>Holding all other factors fixed, what is the emission rate into a mode with twenty photons divided by the rate into an initially empty mode?</p>",
    "choices": [
     "Twenty to one.",
     "Twenty-one to one.",
     "Square-root twenty-one to one.",
     "Four hundred to one."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-35",
@@ -393,7 +402,8 @@ Feynman.add('3-04', 'practice', {
     "⟨ <i>f|H|i</i>⟩<i>=-</i>⟨ <i>i|H|f</i>⟩.",
     "⟨ <i>f|H|i</i>⟩<i>=|</i>⟨ <i>i|H|f</i>⟩<i>|<sup>2</sup></i>.",
     "⟨ <i>f|H|i</i>⟩<i>=0</i> for reverse processes."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-36",
