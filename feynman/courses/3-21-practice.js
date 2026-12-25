@@ -667,25 +667,29 @@ Feynman.add('3-21', 'practice', {
    "id": "FRQ-10",
    "page": 16,
    "title": "Persistent current and energy barriers",
-   "prompt": "<p>A superconducting ring is prepared in a metastable winding sector and then isolated with no applied voltage.</p><p><b>(a) (3 points)</b> Explain why current can persist rather than relax continuously to zero.</p><p><b>(b) (3 points)</b> Relate the winding integer to phase gradient and kinetic energy qualitatively.</p><p><b>(c) (3 points)</b> Identify a microscopic or collective event that changes the winding sector.</p><p><b>(d) (3 points)</b> Compare persistent supercurrent with an ordinary current in a resistive metal.</p>"
+   "prompt": "<p>A superconducting ring is prepared in a metastable winding sector and then isolated with no applied voltage.</p><p><b>(a) (3 points)</b> Explain why current can persist rather than relax continuously to zero.</p><p><b>(b) (3 points)</b> Relate the winding integer to phase gradient and kinetic energy qualitatively.</p><p><b>(c) (3 points)</b> Identify a microscopic or collective event that changes the winding sector.</p><p><b>(d) (3 points)</b> Compare persistent supercurrent with an ordinary current in a resistive metal.</p>",
+   "section": "5"
   },
   {
    "id": "FRQ-11",
    "page": 16,
    "title": "London equation and Meissner penetration",
-   "prompt": "<p>A simply connected superconducting half-space <i>x&gt;0</i> is placed in a weak magnetic field parallel to its surface.</p><p><b>(a) (3 points)</b> Use the phase-current relation to derive the curl form of the London equation.</p><p><b>(b) (3 points)</b> Combine it with Maxwell's equation to obtain the magnetic penetration equation.</p><p><b>(c) (3 points)</b> Solve for B(x) and interpret the role of surface current.</p><p><b>(d) (3 points)</b> Determine how pair mass, charge magnitude, and superfluid density affect the penetration length.</p>"
+   "prompt": "<p>A simply connected superconducting half-space <i>x&gt;0</i> is placed in a weak magnetic field parallel to its surface.</p><p><b>(a) (3 points)</b> Use the phase-current relation to derive the curl form of the London equation.</p><p><b>(b) (3 points)</b> Combine it with Maxwell's equation to obtain the magnetic penetration equation.</p><p><b>(c) (3 points)</b> Solve for B(x) and interpret the role of surface current.</p><p><b>(d) (3 points)</b> Determine how pair mass, charge magnitude, and superfluid density affect the penetration length.</p>",
+   "section": "6"
   },
   {
    "id": "FRQ-12",
    "page": 16,
    "title": "Meissner effect versus perfect conduction",
-   "prompt": "<p>Two samples have zero measured dc resistance. One is an idealized perfect conductor; the other is a superconductor in equilibrium.</p><p><b>(a) (3 points)</b> Predict their different responses when cooled or prepared in an existing magnetic field.</p><p><b>(b) (3 points)</b> Explain why zero resistance alone yields flux freezing rather than necessarily flux expulsion.</p><p><b>(c) (3 points)</b> Identify an experiment that separates the two behaviors.</p><p><b>(d) (3 points)</b> State two conditions that limit complete Meissner screening in real superconductors.</p>"
+   "prompt": "<p>Two samples have zero measured dc resistance. One is an idealized perfect conductor; the other is a superconductor in equilibrium.</p><p><b>(a) (3 points)</b> Predict their different responses when cooled or prepared in an existing magnetic field.</p><p><b>(b) (3 points)</b> Explain why zero resistance alone yields flux freezing rather than necessarily flux expulsion.</p><p><b>(c) (3 points)</b> Identify an experiment that separates the two behaviors.</p><p><b>(d) (3 points)</b> State two conditions that limit complete Meissner screening in real superconductors.</p>",
+   "section": "6"
   },
   {
    "id": "FRQ-13",
    "page": 17,
    "title": "Flux quantization in a thick ring",
-   "prompt": "<p>A contour runs deep inside a thick superconducting ring where current density is negligible.</p><p><b>(a) (3 points)</b> Apply single-valued phase to obtain its integer winding condition.</p><p><b>(b) (3 points)</b> Integrate the canonical-mechanical momentum relation around the contour.</p><p><b>(c) (3 points)</b> Derive the allowed flux values and identify the flux quantum.</p><p><b>(d) (3 points)</b> Explain why the result reveals pair charge and depends on multiply connected geometry.</p>"
+   "prompt": "<p>A contour runs deep inside a thick superconducting ring where current density is negligible.</p><p><b>(a) (3 points)</b> Apply single-valued phase to obtain its integer winding condition.</p><p><b>(b) (3 points)</b> Integrate the canonical-mechanical momentum relation around the contour.</p><p><b>(c) (3 points)</b> Derive the allowed flux values and identify the flux quantum.</p><p><b>(d) (3 points)</b> Explain why the result reveals pair charge and depends on multiply connected geometry.</p>",
+   "section": "7"
   },
   {
    "id": "FRQ-14",
