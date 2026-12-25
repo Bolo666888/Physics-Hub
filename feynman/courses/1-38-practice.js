@@ -221,22 +221,24 @@ Feynman.add('1-38', 'practice', {
    "page": 9,
    "prompt": "<p>In the hydrogen scale estimate, localization kinetic energy varies with radius as</p>",
    "choices": [
-    "<i>-1/a<sup>2</sup></i>",
-    "<i>1/a</i>",
-    "<i>1/a<sup>2</sup></i>",
-    "<i>a<sup>2</sup></i>"
-   ]
+    "<span class=\"fl-inline\">-1/a^2</span>",
+    "<span class=\"fl-inline\">1/a</span>",
+    "<span class=\"fl-inline\">1/a^2</span>",
+    "<span class=\"fl-inline\">a^2</span>"
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-20",
    "page": 9,
    "prompt": "<p>The attractive Coulomb energy of hydrogen varies approximately as</p>",
    "choices": [
-    "<i>+1/a</i>",
-    "<i>-1/a<sup>2</sup></i>",
-    "<i>-1/a</i>",
+    "<span class=\"fl-inline\">+1/a</span>",
+    "<span class=\"fl-inline\">-1/a^2</span>",
+    "<span class=\"fl-inline\">-1/a</span>",
     "A positive constant"
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-21",
@@ -247,7 +249,8 @@ Feynman.add('1-38', 'practice', {
     "Both terms are positive constants.",
     "The electron stops obeying energy conservation.",
     "Gravity balances the electric force."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-22",
@@ -258,7 +261,8 @@ Feynman.add('1-38', 'practice', {
     "It emits a photon of negative energy continuously.",
     "The system is bound and requires <i>13.6 eV</i> for ionization.",
     "Its kinetic energy must be negative."
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-23",
@@ -269,18 +273,20 @@ Feynman.add('1-38', 'practice', {
     "Eliminating electron spin.",
     "Allowing every electron into one identical state.",
     "Replacing Coulomb attraction by classical gravity."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-24",
    "page": 10,
    "prompt": "<p>The Bohr radius is closest to</p>",
    "choices": [
-    "<i>5.29×10<sup>−3</sup> m</i>",
-    "<i>5.29×10<sup>−19</sup> m</i>",
-    "<i>5.29×10<sup>−11</sup> m</i>",
-    "<i>5.29×10<sup>11</sup> m</i>"
-   ]
+    "<span class=\"fl-inline\">5.29\\times10^{-3}\\,\\mathrm m</span>",
+    "<span class=\"fl-inline\">5.29\\times10^{-19}\\,\\mathrm m</span>",
+    "<span class=\"fl-inline\">5.29\\times10^{-11}\\,\\mathrm m</span>",
+    "<span class=\"fl-inline\">5.29\\times10^{11}\\,\\mathrm m</span>"
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-25",
@@ -291,7 +297,8 @@ Feynman.add('1-38', 'practice', {
     "Its assumed width and numerical coefficients are not derived from the full wave equation.",
     "Planck's constant is unknown.",
     "Hydrogen has no Coulomb interaction."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-26",

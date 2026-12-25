@@ -182,37 +182,72 @@ Feynman.add('1-38', 'answers', {
  "MCQ-19": {
   "answer": "C",
   "page": 13,
-  "why": "<p>Momentum scale ℏ<i>/a</i> produces kinetic energy ℏ<i><sup>2</sup>/(2ma<sup>2</sup>)</i>. The decisive diagnostic is this: square the localization momentum scale.</p>"
+  "why": "<p>Confinement to a radius of order <span class=\"fl-inline\">a</span> gives a momentum scale <span class=\"fl-inline\">p\\sim\\hbar/a</span>. Use the square of that momentum in the nonrelativistic energy.</p><span class=\"fl-display\">K\\sim\\frac{\\hbar^2}{2m_e a^2}.</span><p>A trial radius half as large costs about four times the kinetic energy.</p>",
+  "other": {
+   "A": "<p>Kinetic energy <span class=\"fl-inline\">p^2/(2m_e)</span> is nonnegative.</p>",
+   "B": "<p>This is the dependence of the momentum scale. The energy involves its square.</p>",
+   "D": "<p>This would make the localization cost smaller in a tighter space, reversing the effect of confinement.</p>"
+  }
  },
  "MCQ-20": {
   "answer": "C",
   "page": 14,
-  "why": "<p>Opposite charges have negative potential energy whose magnitude grows as separation decreases. The decisive diagnostic is this: retain the sign and radial power of Coulomb attraction.</p>"
+  "why": "<p>With zero energy at infinite separation, the electrostatic energy at distance <span class=\"fl-inline\">a</span> is proportional to the product of the charges.</p><span class=\"fl-display\">U(a)=\\frac{(+e)(-e)}{4\\pi\\epsilon_0 a}.</span><p>At half the separation the potential energy is twice as negative.</p>",
+  "other": {
+   "A": "<p>Equal-sign charges have a positive product. The proton and electron have opposite signs.</p>",
+   "B": "<p>The Coulomb force varies as inverse distance squared. Integrating it to obtain energy removes one inverse power.</p>",
+   "D": "<p>The work needed to separate the charges depends on how far apart they begin.</p>"
+  }
  },
  "MCQ-21": {
   "answer": "A",
   "page": 15,
-  "why": "<p>The positive <i>1/a<sup>2</sup></i> term dominates the negative <i>1/a</i> term at very small <i>a</i>. The decisive diagnostic is this: compare asymptotic powers rather than forces alone.</p>"
+  "why": "<p>Write the estimated energy as <span class=\"fl-inline\">E(a)=A/a^2-B/a</span> with positive <span class=\"fl-inline\">A</span> and <span class=\"fl-inline\">B</span>. At small <span class=\"fl-inline\">a</span> the kinetic term drives the energy upward. At large <span class=\"fl-inline\">a</span> the energy approaches zero from below. The balance occurs where</p><span class=\"fl-display\">\\frac{dE}{da}=\\frac{Ba-2A}{a^3}=0.</span><p>The derivative changes from negative to positive at <span class=\"fl-inline\">a=2A/B</span>, giving a minimum.</p>",
+  "other": {
+   "B": "<p>Two constants would give no preferred radius at all.</p>",
+   "C": "<p>Comparing energies of trial states uses a fixed energy function. The system does not have to lose energy at the minimum.</p>",
+   "D": "<p>Both gravity and electrostatic attraction pull these particles together. The opposing energy cost comes from localization.</p>"
+  }
  },
  "MCQ-22": {
   "answer": "C",
   "page": 15,
-  "why": "<p>Negative total energy is below the continuum threshold; kinetic energy itself remains nonnegative. The decisive diagnostic is this: interpret the reference level before interpreting a sign.</p>"
+  "why": "<p>Taking the separated particles at rest as the zero of internal energy, the threshold energy supplied is</p><span class=\"fl-display\">\\Delta E=0-(-13.6\\,\\mathrm{eV})=13.6\\,\\mathrm{eV}.</span><p>This is the ideal ionization energy in the model. Additional energy can appear as kinetic energy of the separated particles.</p>",
+  "other": {
+   "A": "<p>The internal energy is measured relative to separated constituents. Their rest energies remain much larger and positive.</p>",
+   "B": "<p>A stationary ground state has no lower hydrogen state available for continuous radiative decay.</p>",
+   "D": "<p>The attractive potential energy is negative enough to outweigh the positive kinetic energy.</p>"
+  }
  },
  "MCQ-23": {
   "answer": "A",
   "page": 16,
-  "why": "<p>Fermionic state filling supplies a major resistance to compressing many electrons into the same quantum states. The decisive diagnostic is this: hydrogen uncertainty scaling is not the whole story of solids.</p>"
+  "why": "<p>A given one-electron spatial orbital accommodates at most two electrons with opposite spins. Filling many distinct states requires higher momentum components. Compressing the available volume pushes these occupied energies upward and contributes to the resistance of matter to compression.</p>",
+  "other": {
+   "B": "<p>Electron spin controls the number of states available per spatial orbital. Removing it would change that counting.</p>",
+   "C": "<p>Unrestricted occupation of one state would remove the energy cost associated with filling higher states.</p>",
+   "D": "<p>Gravity is much too weak at atomic scales to account for the structure of ordinary matter.</p>"
+  }
  },
  "MCQ-24": {
   "answer": "C",
   "page": 16,
-  "why": "<p>Atomic dimensions are on the scale of tenths of a nanometre. The decisive diagnostic is this: check powers of ten against known atomic scales.</p>"
+  "why": "<p>Minimize the estimate <span class=\"fl-inline\">E(a)=\\hbar^2/(2m_e a^2)-e^2/(4\\pi\\epsilon_0 a)</span>. Setting the derivative to zero gives the atomic length scale</p><span class=\"fl-display\">a_0=\\frac{4\\pi\\epsilon_0\\hbar^2}{m_e e^2}</span><span class=\"fl-display\">\\simeq5.29\\times10^{-11}\\,\\mathrm m.</span><p>This is <span class=\"fl-inline\">0.0529\\,\\mathrm{nm}</span>, a fraction of a nanometer.</p>",
+  "other": {
+   "A": "<p>This is several millimeters. An ordinary atom is about eight orders of magnitude smaller.</p>",
+   "B": "<p>This is eight orders of magnitude below the electronic length scale and much smaller than a proton.</p>",
+   "D": "<p>The positive exponent gives a distance comparable to planetary orbital dimensions.</p>"
+  }
  },
  "MCQ-25": {
   "answer": "B",
   "page": 17,
-  "why": "<p>It captures competing scaling correctly but is not a full variational calculation with a specified normalized trial state. The decisive diagnostic is this: distinguish insight into scale from an exact derivation.</p>"
+  "why": "<p>The estimate substitutes <span class=\"fl-inline\">p\\sim\\hbar/a</span> and <span class=\"fl-inline\">r\\sim a</span>. To obtain the coefficients from a wave function one would need a normalized state and the expectations of <span class=\"fl-inline\">p^2</span> and <span class=\"fl-inline\">1/r</span>. Different choices of shape can give different coefficients while preserving the same powers of <span class=\"fl-inline\">a</span>.</p>",
+  "other": {
+   "A": "<p>Minimizing the energy expectation of a trial state is a valid variational method. The issue here is how the expectation was estimated.</p>",
+   "C": "<p>The constant <span class=\"fl-inline\">\\hbar</span> is known. The relation between a vaguely specified size and a precise statistical width is the approximation.</p>",
+   "D": "<p>The attractive Coulomb term is essential. With the kinetic term alone the estimate would favor infinitely large <span class=\"fl-inline\">a</span>.</p>"
+  }
  },
  "MCQ-26": {
   "answer": "A",
