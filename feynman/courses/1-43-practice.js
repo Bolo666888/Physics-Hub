@@ -603,26 +603,30 @@ Feynman.add('1-43', 'practice', {
   {
    "id": "FRQ-01",
    "page": 14,
-   "title": "- Exponential collision survival",
-   "prompt": "<p>A molecule has constant collision hazard <i>1/τ</i>.</p><p><b>(a) (3 points)</b> Derive the differential equation for the surviving ensemble.</p><p><b>(b) (3 points)</b> Solve for the survival probability.</p><p><b>(c) (3 points)</b> Obtain the waiting-time probability density and verify normalization.</p><p><b>(d) (3 points)</b> Calculate the mean waiting time.</p>"
+   "title": "Exponential collision survival",
+   "prompt": "<p>The time <span class=\"fl-inline\">T</span> to the next collision has constant hazard <span class=\"fl-inline\">1/\\tau</span> with <span class=\"fl-inline\">\\tau&gt;0</span>.</p><p><b>(a) (3 points)</b> Derive the differential equation for the surviving ensemble.</p><p><b>(b) (3 points)</b> Solve for the survival probability.</p><p><b>(c) (3 points)</b> Obtain the waiting-time probability density and verify normalization.</p><p><b>(d) (3 points)</b> Calculate the mean waiting time.</p>",
+   "section": "1"
   },
   {
    "id": "FRQ-02",
    "page": 14,
-   "title": "- Mean, median, and memory",
-   "prompt": "<p>An ideal collision process has <i>τ=4.00 ns</i>.</p><p><b>(a) (3 points)</b> Find the probability of surviving <i>6.00 ns</i>.</p><p><b>(b) (3 points)</b> Find the median free time.</p><p><b>(c) (3 points)</b> Find the probability of surviving another <i>2.00 ns</i> given survival to <i>6.00 ns</i>.</p><p><b>(d) (3 points)</b> Explain why the median is below the mean.</p>"
+   "title": "Mean, median, and memory",
+   "prompt": "<p>The collision hazard is constant with mean free time <span class=\"fl-inline\">\\tau=4.00\\,\\mathrm{ns}</span>.</p><p><b>(a) (3 points)</b> Find the probability of surviving <i>6.00 ns</i>.</p><p><b>(b) (3 points)</b> Find the median free time.</p><p><b>(c) (3 points)</b> Find the probability of surviving another <i>2.00 ns</i> given survival to <i>6.00 ns</i>.</p><p><b>(d) (3 points)</b> Explain why the median is below the mean.</p>",
+   "section": "1"
   },
   {
    "id": "FRQ-03",
    "page": 14,
-   "title": "- Collision counts",
-   "prompt": "<p>A stationary molecule has mean collision time <i>2.50×10<sup>−10</sup> s</i> and is observed for <i>1.00 μ s</i>.</p><p><b>(a) (3 points)</b> Find the expected number of collisions.</p><p><b>(b) (3 points)</b> For a Poisson model, estimate the standard deviation of the count.</p><p><b>(c) (3 points)</b> Find the relative count fluctuation.</p><p><b>(d) (3 points)</b> Explain why an individual count does not determine that every free interval equals <i>τ</i>.</p>"
+   "title": "Collision counts",
+   "prompt": "<p>In a steady gas, independent impacts on a fixed target occur at a constant mean rate <span class=\"fl-inline\">1/\\tau</span> with <span class=\"fl-inline\">\\tau=2.50\\times10^{-10}\\,\\mathrm{s}</span>. Observe for <span class=\"fl-inline\">T=1.00\\,\\mu\\mathrm{s}</span>.</p><p><b>(a) (3 points)</b> Find the expected number of collisions.</p><p><b>(b) (3 points)</b> For a Poisson model, estimate the standard deviation of the count.</p><p><b>(c) (3 points)</b> Find the relative count fluctuation.</p><p><b>(d) (3 points)</b> Explain why an individual count does not determine that every free interval equals <i>τ</i>.</p>",
+   "section": "1"
   },
   {
    "id": "FRQ-04",
    "page": 15,
-   "title": "- Mean free path from cross section",
-   "prompt": "<p>A test molecule moves through target density <i>n<sub>0</sub>=3.00×10<sup>25</sup> m<sup>−3</sup></i> with cross section <i>σ<sub>c</sub>=2.00×10<sup>−19</sup> m<sup>2</sup></i> and speed <i>v=600 m s<sup>−1</sup></i>.</p><p><b>(a) (3 points)</b> Derive the small-distance collision probability.</p><p><b>(b) (3 points)</b> Calculate the mean free path.</p><p><b>(c) (3 points)</b> Calculate the mean collision time.</p><p><b>(d) (3 points)</b> Find the probability of a flight longer than three mean free paths.</p>"
+   "title": "Mean free path from cross section",
+   "prompt": "<p>A test molecule moves at <span class=\"fl-inline\">v=600\\,\\mathrm{m\\,s^{-1}}</span> through dilute, independently distributed stationary targets of density <span class=\"fl-inline\">n_0=3.00\\times10^{25}\\,\\mathrm{m^{-3}}</span>. Its collision cross section is <span class=\"fl-inline\">\\sigma_c=2.00\\times10^{-19}\\,\\mathrm{m^2}</span>.</p><p><b>(a) (3 points)</b> Derive the small-distance collision probability.</p><p><b>(b) (3 points)</b> Calculate the mean free path.</p><p><b>(c) (3 points)</b> Calculate the mean collision time.</p><p><b>(d) (3 points)</b> Find the probability of a flight longer than three mean free paths.</p>",
+   "section": "2"
   },
   {
    "id": "FRQ-05",
