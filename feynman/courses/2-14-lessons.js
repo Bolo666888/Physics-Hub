@@ -141,7 +141,7 @@ Feynman.add('2-14', 'lessons', [
     "heading": "Inside and outside solenoid potentials"
    },
    {
-    "body": "<p><b>Problem.</b> An ideal solenoid contains flux <i>Φ<sub>B</sub>=3.0×10<sup>−4</sup> Wb</i>. Find <i>A<sub>φ</sub></i> at <i>r=0.10 m</i> outside.</p><p><b>Solution.</b> Use <i>A<sub>φ</sub>=Φ<sub>B</sub>/(2π r)=4.77×10<sup>−4</sup> T m</i>.</p><p><b>Interpretation and check.</b> The exterior magnetic field can vanish while this potential circulation remains.</p>",
+    "body": "<p><b>Problem.</b> An ideal, very long solenoid contains a flux of <span class=\"fl-inline\">3.0\\times10^{-4}\\,\\mathrm{Wb}</span>. In a cylindrically symmetric gauge, find <span class=\"fl-inline\">A_\\phi</span> at exterior radius <span class=\"fl-inline\">0.10\\,\\mathrm m</span>.</p><p><b>Solution.</b> The magnetic field outside is zero, but a disk bounded by this circle still cuts the interior field. The line integral around the circumference therefore equals the full flux.</p><span class=\"fl-display\">2\\pi rA_\\phi=\\Phi_B,\\qquad A_\\phi=\\frac{\\Phi_B}{2\\pi r}.</span><p>Divide the flux by <span class=\"fl-inline\">0.628\\,\\mathrm m</span> to obtain <span class=\"fl-inline\">4.77\\times10^{-4}\\,\\mathrm{T\\,m}</span>. At twice the radius the same circulation is spread over twice the length, so <span class=\"fl-inline\">A_\\phi</span> halves. This <span class=\"fl-inline\">1/r</span> variation has zero curl outside.</p>",
     "heading": "Worked Example 6 - Solenoid exterior potential",
     "kind": "example"
    },
@@ -156,7 +156,7 @@ Feynman.add('2-14', 'lessons', [
     "heading": "Rotating charged cylinder and noninertial caution"
    },
    {
-    "body": "<p><b>Problem.</b> A shell has <i>σ=2.0×10<sup>−6</sup> C m<sup>−2</sup></i>, <i>a=0.10 m</i>, and <i>ω=50 s<sup>−1</sup></i>. Estimate interior <i>B</i>.</p><p><b>Solution.</b> Use <i>B=μ<sub>0</sub>σ aω</i>, giving <i>1.26×10<sup>−11</sup> T</i>.</p><p><b>Interpretation and check.</b> The tiny scale explains why this is difficult as a practical rotation sensor.</p>",
+    "body": "<p><b>Problem.</b> A long cylindrical shell has surface charge density <span class=\"fl-inline\">2.0\\times10^{-6}\\,\\mathrm{C/m^2}</span>, radius <span class=\"fl-inline\">0.10\\,\\mathrm m</span> and angular speed <span class=\"fl-inline\">50\\,\\mathrm{rad/s}</span>. Find the interior magnetic field far from the ends.</p><p><b>Solution.</b> Charge on the surface moves at <span class=\"fl-inline\">a\\omega=5.0\\,\\mathrm{m/s}</span>. In one second a strip of this width crosses an axial line. Multiplying the speed by the surface charge density gives the azimuthal current per unit length.</p><span class=\"fl-display\">K=\\sigma a\\omega=1.0\\times10^{-5}\\,\\mathrm{A/m}.</span><p>Treat the current sheet like a long solenoid. A rectangular Amperian loop with one long side inside and one outside gives <span class=\"fl-inline\">B_{\\rm in}=\\mu_0K\\simeq1.26\\times10^{-11}\\,\\mathrm T</span> when the exterior field is negligible. The field points along the angular velocity for positive charge. Its tiny magnitude makes rotation difficult to detect this way.</p>",
     "heading": "Worked Example 7 - Rotating charged cylinder",
     "kind": "example"
    }
@@ -179,7 +179,7 @@ Feynman.add('2-14', 'lessons', [
     "heading": "Magnetic dipole moment"
    },
    {
-    "body": "<p><b>Problem.</b> A <i>2.0 A</i> current flows around a circular loop of radius <i>0.050 m</i>. Find its magnetic moment.</p><p><b>Solution.</b> <i>μ=Iπ a<sup>2</sup>=(2.0)π(0.050)<sup>2</sup>=1.57×10<sup>−2</sup> A m<sup>2</sup></i>.</p><p><b>Interpretation and check.</b> Direction is normal to the loop from its oriented current.</p>",
+    "body": "<p><b>Problem.</b> A circular loop of radius <span class=\"fl-inline\">0.050\\,\\mathrm m</span> carries <span class=\"fl-inline\">2.0\\,\\mathrm A</span>. Find its magnetic moment.</p><p><b>Solution.</b> The oriented area has magnitude <span class=\"fl-inline\">\\pi a^2=7.85\\times10^{-3}\\,\\mathrm{m^2}</span>. Curl the fingers of your right hand with the current to identify its normal <span class=\"fl-inline\">\\hat{\\mathbf n}</span>. For one turn,</p><span class=\"fl-display\">\\boldsymbol\\mu=I\\pi a^2\\hat{\\mathbf n}=(1.57\\times10^{-2}\\,\\mathrm{A\\,m^2})\\hat{\\mathbf n}.</span><p>Viewed from the side where the current is counterclockwise, the moment points toward you. Doubling the radius at fixed current would quadruple the moment.</p>",
     "heading": "Worked Example 8 - Loop magnetic moment",
     "kind": "example"
    },
@@ -202,7 +202,7 @@ Feynman.add('2-14', 'lessons', [
     "kind": "example"
    },
    {
-    "body": "<p><b>Problem.</b> If distance from a small loop doubles, how do far <i>A</i> and <i>B</i> change?</p><p><b>Solution.</b> Dipole <i>A</i> falls as <i>1/R<sup>2</sup></i>, becoming one quarter; dipole <i>B</i> falls as <i>1/R<sup>3</sup></i>, becoming one eighth.</p><p><b>Interpretation and check.</b> The extra derivative from curl supplies an additional inverse length.</p>",
+    "body": "<p><b>Problem.</b> An observation point moves from <span class=\"fl-inline\">R</span> to <span class=\"fl-inline\">2R</span> along a fixed direction far from a small current loop. How do the dipole potential and magnetic field scale?</p><p><b>Solution.</b> Use the usual localized-current gauge. Each part of the loop has a leading potential proportional to <span class=\"fl-inline\">1/R</span>, but these leading terms sum to zero because the directed wire lengths form a closed polygon. The first surviving term is proportional to <span class=\"fl-inline\">\\boldsymbol\\mu\\times\\hat{\\mathbf R}/R^2</span>.</p><span class=\"fl-display\">\\mathbf A(2R)=\\tfrac14\\mathbf A(R),\\qquad \\mathbf B(2R)=\\tfrac18\\mathbf B(R).</span><p>The curl adds an inverse length, giving a dipole field proportional to <span class=\"fl-inline\">1/R^3</span>. These factors compare the leading far-field terms. Along the dipole axis the azimuthal potential is zero at both points.</p>",
     "heading": "Worked Example 11 - Far-field scaling",
     "kind": "example"
    },
@@ -277,7 +277,7 @@ Feynman.add('2-14', 'lessons', [
     "heading": "Potential-first versus field-first methods"
    },
    {
-    "body": "<p><b>Problem.</b> A long wire and a circular-loop center must both be solved. Choose the shorter route for each.</p><p><b>Solution.</b> Use logarithmic vector potential or Ampere symmetry for the long wire; use Biot-Savart for the loop center because every element contributes equally along the axis.</p><p><b>Interpretation and check.</b> A good method choice minimizes vector algebra while preserving independent checks.</p>",
+    "body": "<p><b>Problem.</b> Which method is quickest for the field outside a long straight wire and for the field at the center of a circular loop? Explain the difference.</p><p><b>Solution.</b> For the wire, symmetry makes the field tangent to a concentric circle with the same magnitude everywhere on it. Ampère’s law then gives <span class=\"fl-inline\">2\\pi rB=\\mu_0 I</span> in one step. Differentiating the logarithmic axial potential gives the same result.</p><p>At the loop center the advantage is in the <b>source</b> integral. Each wire element is perpendicular to its displacement to the center. All distances are <span class=\"fl-inline\">a</span> and all contributions point along one normal, so Biot–Savart gives</p><span class=\"fl-display\">B=\\frac{\\mu_0 I}{4\\pi a^2}(2\\pi a)=\\frac{\\mu_0 I}{2a}.</span><p>Ampère’s law still holds for the loop, but the symmetry does not supply a convenient closed path on which the field through the center stays tangent and constant.</p>",
     "heading": "Worked Example 14 - Method selection",
     "kind": "example"
    },
