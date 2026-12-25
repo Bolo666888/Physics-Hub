@@ -604,25 +604,29 @@ Feynman.add('3-14', 'practice', {
    "id": "FRQ-01",
    "page": 14,
    "title": "Filled-band cancellation",
-   "prompt": "<p>An ideal inversion-symmetric valence band is completely occupied.</p><p><b>(a) (3 points)</b> For a completely filled inversion-symmetric band, pair the occupied <b><i>k</i></b> and <i>-</i> <b><i>k</i></b> states and compare their charge-current contributions.</p><p><b>(b) (3 points)</b> Explain why Pauli exclusion prevents a weak electric field from translating the entire filled occupation into neighboring states.</p><p><b>(c) (3 points)</b> Remove one electron at a specified k and express the resulting change in total band current and charge.</p><p><b>(d) (3 points)</b> Raise the temperature enough to create a dilute hole population and predict how the valence-band conductivity changes.</p>"
+   "prompt": "<p>An ideal inversion-symmetric valence band is completely occupied.</p><p><b>(a) (3 points)</b> For a completely filled inversion-symmetric band, pair the occupied <b><i>k</i></b> and <i>-</i> <b><i>k</i></b> states and compare their charge-current contributions.</p><p><b>(b) (3 points)</b> Explain how Pauli exclusion constrains intraband transitions and why shifting a completely filled occupation cannot produce an ordinary drift current in this model.</p><p><b>(c) (3 points)</b> Remove one electron at a specified k and express the resulting change in total band current and charge.</p><p><b>(d) (3 points)</b> Raise the temperature enough to create a dilute hole population and predict how the valence-band conductivity changes.</p>",
+   "section": "1"
   },
   {
    "id": "FRQ-02",
    "page": 14,
    "title": "Two-carrier conductivity",
-   "prompt": "<p>A sample has known electron and hole densities, mobilities, length, and cross-sectional area.</p><p><b>(a) (3 points)</b> Given <i>n</i>, <i>p</i>, <i>μ<sub>n</sub></i>, and <i>μ<sub>p</sub></i>, write the separate electron and hole drift-current densities in an electric field <i>E</i>.</p><p><b>(b) (3 points)</b> Derive <i>σ=e(nμ<sub>n</sub>+pμ<sub>p</sub>)</i>, then express a bar's resistance using its length <i>L</i> and cross-sectional area <i>S</i>.</p><p><b>(c) (3 points)</b> Calculate the fraction of total current carried by holes and check the units and one-carrier limits.</p><p><b>(d) (3 points)</b> If temperature doubles <i>n</i> but halves electron mobility while leaving the hole term fixed, determine the new conductivity rather than assuming a density-only trend.</p>"
+   "prompt": "<p>A sample has known electron and hole densities, mobilities, length, and cross-sectional area.</p><p><b>(a) (3 points)</b> Given <i>n</i>, <i>p</i>, <i>μ<sub>n</sub></i>, and <i>μ<sub>p</sub></i>, write the separate electron and hole drift-current densities in an electric field <i>E</i>.</p><p><b>(b) (3 points)</b> Derive <i>σ=e(nμ<sub>n</sub>+pμ<sub>p</sub>)</i>, then express a bar's resistance using its length <i>L</i> and cross-sectional area <i>S</i>.</p><p><b>(c) (3 points)</b> Calculate the fraction of total current carried by holes and check the units and one-carrier limits.</p><p><b>(d) (3 points)</b> If temperature doubles <i>n</i> but halves electron mobility while leaving the hole term fixed, determine the new conductivity rather than assuming a density-only trend.</p>",
+   "section": "1"
   },
   {
    "id": "FRQ-03",
    "page": 14,
    "title": "Intrinsic activation",
-   "prompt": "<p>A nondegenerate semiconductor with gap <i>E<sub>g</sub></i> is measured at two temperatures.</p><p><b>(a) (3 points)</b> State the intrinsic equilibrium relation between n and p and write <i>n<sub>i</sub>(T)=CT<sup>3/2</sup></i><span class=\"fl-inline\">e^{-E_g /(2kT)}</span> for fixed gap.</p><p><b>(b) (3 points)</b> Derive the ratio of intrinsic densities at two specified temperatures so the unknown prefactor C cancels.</p><p><b>(c) (3 points)</b> Describe the linearized graph whose slope determines <i>E<sub>g</sub></i>, including which logarithmic temperature factor must be removed.</p><p><b>(d) (3 points)</b> If the band gap depends appreciably on temperature, show where <i>E<sub>g</sub>(T)</i> enters the density ratio and explain why one constant-slope fit fails.</p>"
+   "prompt": "<p>A nondegenerate semiconductor with gap <i>E<sub>g</sub></i> is measured at two temperatures.</p><p><b>(a) (3 points)</b> State the intrinsic equilibrium relation between n and p and write <i>n<sub>i</sub>(T)=CT<sup>3/2</sup></i><span class=\"fl-inline\">e^{-E_g /(2kT)}</span> for fixed gap.</p><p><b>(b) (3 points)</b> Derive the ratio of intrinsic densities at two specified temperatures so the unknown prefactor C cancels.</p><p><b>(c) (3 points)</b> Describe the linearized graph whose slope determines <i>E<sub>g</sub></i>, including which logarithmic temperature factor must be removed.</p><p><b>(d) (3 points)</b> If the band gap depends appreciably on temperature, show where <i>E<sub>g</sub>(T)</i> enters the density ratio and explain why one constant-slope fit fails.</p>",
+   "section": "1"
   },
   {
    "id": "FRQ-04",
    "page": 15,
    "title": "Donor-doped equilibrium",
-   "prompt": "<p>A fully ionized sample contains donors <i>N<sub>D</sub></i>, negligible acceptors, and intrinsic density <i>n<sub>i</sub></i>.</p><p><b>(a) (3 points)</b> For fully ionized donors <i>N<sub>D</sub></i>, no acceptors, and intrinsic density <i>n<sub>i</sub></i>, write charge neutrality and mass action.</p><p><b>(b) (3 points)</b> Solve the resulting quadratic for the physical positive values of n and p.</p><p><b>(c) (3 points)</b> Take both limits <i>N<sub>D</sub>&gt;&gt; n<sub>i</sub></i> and <i>N<sub>D</sub>→0</i>, and verify charge neutrality and <i>np=n<sub>i</sub><sup>2</sup></i>.</p><p><b>(d) (3 points)</b> Add a uniform acceptor density and state how the equations and strong-extrinsic approximation change.</p>"
+   "prompt": "<p>A fully ionized sample contains donors <i>N<sub>D</sub></i>, negligible acceptors, and intrinsic density <i>n<sub>i</sub></i>.</p><p><b>(a) (3 points)</b> For fully ionized donors <i>N<sub>D</sub></i>, no acceptors, and intrinsic density <i>n<sub>i</sub></i>, write charge neutrality and mass action.</p><p><b>(b) (3 points)</b> Solve the resulting quadratic for the physical positive values of n and p.</p><p><b>(c) (3 points)</b> Take both limits <i>N<sub>D</sub>&gt;&gt; n<sub>i</sub></i> and <i>N<sub>D</sub>→0</i>, and verify charge neutrality and <i>np=n<sub>i</sub><sup>2</sup></i>.</p><p><b>(d) (3 points)</b> Add a uniform acceptor density and state how the equations and strong-extrinsic approximation change.</p>",
+   "section": "2"
   },
   {
    "id": "FRQ-05",
