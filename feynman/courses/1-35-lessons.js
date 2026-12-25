@@ -488,7 +488,7 @@ Feynman.add('1-35', 'lessons', [
     "body": "<p>Why can averaging many observer matches fail to reduce every uncertainty?</p>",
     "heading": "Concept Check 8",
     "kind": "check",
-    "answer": "<p>Random response scatter shrinks, but a shared calibration bias or a population mismatch with the intended users remains systematic.</p>"
+    "answer": "<p>Write one match as <span class=\"fl-inline\">x_i=x_{\\rm true}+b+\\epsilon_i</span>, with shared calibration bias <span class=\"fl-inline\">b</span> and independent, zero-mean errors of standard deviation <span class=\"fl-inline\">\\sigma</span>. Averaging <span class=\"fl-inline\">N</span> matches reduces the random standard deviation to <span class=\"fl-inline\">\\sigma/\\sqrt N</span> but leaves <span class=\"fl-inline\">b</span> intact. Increasing the sample from 25 to 100 halves the random error. A separate calibration and a representative observer sample address the other sources of bias.</p>"
    },
    {
     "body": "<p>Choose one everyday claim-such as \"this lamp has accurate color,\" \"red preserves night vision,\" or \"these two paints are the same.\" Rewrite it as a testable statement by naming spectrum, illuminant, observer, adaptation, field geometry, comparison task, and tolerance. Then state one spectroradiometric test and one psychophysical test. The exercise exposes hidden conditions and prevents a marketing phrase from masquerading as a physical law. Mastery is demonstrated not by memorizing a diagram, but by knowing which equivalence is being asserted, which instrument can test it, and which change of conditions could legitimately break it.</p>",

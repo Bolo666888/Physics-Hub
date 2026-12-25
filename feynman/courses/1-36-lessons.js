@@ -389,7 +389,7 @@ Feynman.add('1-36', 'lessons', [
     "major": true
    },
    {
-    "body": "<p>Convert <i>1.47×10<sup>−4</sup> rad</i> using <i>3438</i> arcminutes per radian:</p><span class=\"fl-display\">(1.47\\times10^{-4})(3438)\\approx 0.505\\ \\mathrm{arcmin}</span><p>This is a sampling scale, not an automatic acuity score.</p>",
+    "body": "<p><b>Problem.</b> For retinal receptors <span class=\"fl-inline\">2.5\\,\\mu\\mathrm m</span> apart and an effective focal length of <span class=\"fl-inline\">17\\,\\mathrm{mm}</span>, estimate the angular spacing in arcminutes. Use <span class=\"fl-inline\">3438</span> arcminutes per radian.</p><p><b>Solution.</b> At small angles the image spacing is approximately focal length times angle. Put both lengths in meters before dividing.</p><span class=\"fl-display\">\\Delta\\theta_s\\simeq\\frac{2.5\\times10^{-6}}{17\\times10^{-3}}\\,\\mathrm{rad}\\simeq1.47\\times10^{-4}\\,\\mathrm{rad}.</span><p>Multiply by the conversion factor to cancel radians.</p><span class=\"fl-display\">(1.47\\times10^{-4})(3438)\\approx 0.505\\ \\mathrm{arcmin}</span><p><b>Check.</b> A pattern with a period of one arcminute would have only about two receptor intervals per period. Even a sharp image can then be hard to distinguish from another pattern. The spacing alone does not establish visual acuity.</p>",
     "heading": "Worked Example 17 - Sampling angle",
     "kind": "example"
    },
@@ -518,7 +518,7 @@ Feynman.add('1-36', 'lessons', [
     "body": "<p>An animal turns toward a polarized light. Does that alone prove a polarization receptor?</p>",
     "heading": "Concept Check 9",
     "kind": "check",
-    "answer": "<p>No. Intensity artifacts, reflections, learned position cues, and ordinary brightness channels must be controlled before inferring a dedicated sensitivity.</p>"
+    "answer": "<p>No. A rotating polarizer can also change brightness, reflections or a learned position cue. Randomize the angle independently of the source position, match intensity at the animal and include a control with the polarization removed. A response that tracks the angle only in the polarized trials supports polarization sensitivity. Identifying a specific receptor takes further evidence.</p>"
    },
    {
     "body": "<p>Instead of asking whether two points are resolved, present sinusoidal gratings with different cycles per degree and measure the contrast needed for detection. The reciprocal threshold is contrast sensitivity. Human vision typically favors an intermediate spatial-frequency band: very coarse patterns are suppressed by center-surround comparison, while very fine patterns are limited by optics and sampling.</p><p>Acuity is therefore one endpoint of a contrast-sensitivity function, not the whole function. A species or retinal region can have similar coarse-pattern sensitivity yet different high-frequency cutoff. Motion and low illumination shift the usable band.</p>",

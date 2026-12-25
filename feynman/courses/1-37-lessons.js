@@ -536,7 +536,7 @@ Feynman.add('1-37', 'lessons', [
     "body": "<p>An apparatus component interacts strongly with both paths in exactly the same way. Must interference vanish?</p>",
     "heading": "Concept Check 9",
     "kind": "check",
-    "answer": "<p>No. A common interaction can add global phase or shared dynamics without creating a distinguishable path record.</p>"
+    "answer": "<p>No. If both paths leave the apparatus in the same normalized state <span class=\"fl-inline\">|D\\rangle</span>, their amplitudes factor at a given detector.</p><span class=\"fl-display\">A_1|D\\rangle+A_2|D\\rangle=(A_1+A_2)|D\\rangle.</span><p>The probability is <span class=\"fl-inline\">|A_1+A_2|^2</span>, including the interference term. Even a strong common interaction leaves no path record. Orthogonal final apparatus states would instead remove that term from the detector probability.</p>"
    },
    {
     "body": "<p>Do not confuse alternatives with steps that all occur. If an electron is prepared, passes a lens, and reaches a detector, those are sequential stages; their amplitudes compose through dynamics. If it can reach the same detector through path A or path B, those are alternatives; their amplitudes add when indistinguishable. If it can finish at detector 1 or detector 2, those are exclusive outcomes; their probabilities sum to one.</p><p>Tree diagrams help, but labels must include the complete final state. Two branches that look geometrically separate can interfere after recombination. Two branches at the same position can fail to interfere if polarization, spin, or environment distinguishes them.</p>",
