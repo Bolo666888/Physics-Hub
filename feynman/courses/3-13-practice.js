@@ -611,25 +611,29 @@ Feynman.add('3-13', 'practice', {
    "id": "FRQ-02",
    "page": 14,
    "title": "Bloch eigenstate derivation",
-   "prompt": "<p>An infinite perfect chain is invariant under translation by one spacing <i>b</i>.</p><p><b>(a) (3 points)</b> For an infinite perfect chain, state the Bloch ansatz and the phase acquired under translation by one spacing <i>b</i>.</p><p><b>(b) (3 points)</b> Insert the ansatz into the stationary recurrence and derive <i>E(k)=E<sub>0</sub>-2Acos(kb)</i>.</p><p><b>(c) (3 points)</b> Show that <i>k</i> and <i>k+2π/b</i> represent the same site pattern, and evaluate the two band-edge energies.</p><p><b>(d) (3 points)</b> Replace ordinary periodic boundaries on an <i>N</i>-site ring by a specified phase twist; derive how the allowed <i>k</i> grid shifts.</p>"
+   "prompt": "<p>An infinite perfect chain is invariant under translation by one spacing <i>b</i>.</p><p><b>(a) (3 points)</b> For an infinite perfect chain, state the Bloch ansatz and the phase acquired under translation by one spacing <i>b</i>.</p><p><b>(b) (3 points)</b> Insert the ansatz into the stationary recurrence and derive <i>E(k)=E<sub>0</sub>-2Acos(kb)</i>.</p><p><b>(c) (3 points)</b> Show that <i>k</i> and <i>k+2π/b</i> represent the same site pattern, and evaluate the two band-edge energies.</p><p><b>(d) (3 points)</b> Replace ordinary periodic boundaries on an <i>N</i>-site ring by a specified phase twist; derive how the allowed <i>k</i> grid shifts.</p>",
+   "section": "2"
   },
   {
    "id": "FRQ-03",
    "page": 14,
    "title": "Finite-chain spectrum",
-   "prompt": "<p><i>N</i> identical sites are joined into a periodic ring.</p><p><b>(a) (3 points)</b> Impose <i>C<sub>n+N</sub>=C<sub>n</sub></i> on an <i>N</i>-site ring and derive the allowed values <i>k<sub>m</sub></i>.</p><p><b>(b) (3 points)</b> Write all <i>N</i> stationary energies in terms of <i>k<sub>m</sub></i> and the cosine dispersion.</p><p><b>(c) (3 points)</b> Explain why there are exactly <i>N</i> independent states and identify the usual <i>+k</i>/<i>-k</i> degeneracies.</p><p><b>(d) (3 points)</b> Replace the ring by an open <i>N</i>-site chain and state which symmetry, eigenfunctions, and quantization condition change.</p>"
+   "prompt": "<p><i>N</i> identical sites are joined into a periodic ring.</p><p><b>(a) (3 points)</b> Impose <i>C<sub>n+N</sub>=C<sub>n</sub></i> on an <i>N</i>-site ring and derive the allowed values <i>k<sub>m</sub></i>.</p><p><b>(b) (3 points)</b> Write all <i>N</i> stationary energies in terms of <i>k<sub>m</sub></i> and the cosine dispersion.</p><p><b>(c) (3 points)</b> Explain why there are exactly <i>N</i> independent states and identify the usual <i>+k</i>/<i>-k</i> degeneracies.</p><p><b>(d) (3 points)</b> Replace the ring by an open <i>N</i>-site chain and state which symmetry, eigenfunctions, and quantization condition change.</p>",
+   "section": "2"
   },
   {
    "id": "FRQ-04",
    "page": 15,
    "title": "Band-edge effective mass",
-   "prompt": "<p>A packet occupies wave numbers close to the bottom of the cosine band.</p><p><b>(a) (3 points)</b> Expand the cosine dispersion through order <i>k<sup>2</sup></i> near the lower edge at <i>k=0</i>.</p><p><b>(b) (3 points)</b> Match the quadratic coefficient to ℏ<i><sup>2</sup>k<sup>2</sup>/(2m<sup>*</sup>)</i> and derive the lower-edge effective mass.</p><p><b>(c) (3 points)</b> Use the exact group velocity to recover <i>v≈</i>ℏ <i>k/m<sup>*</sup></i> and check the units and curvature sign.</p><p><b>(d) (3 points)</b> Expand about <i>k=π/b+q</i> and determine the sign of the upper-edge effective mass.</p>"
+   "prompt": "<p>A packet occupies wave numbers close to the bottom of the cosine band.</p><p><b>(a) (3 points)</b> Expand the cosine dispersion through order <i>k<sup>2</sup></i> near the lower edge at <i>k=0</i>.</p><p><b>(b) (3 points)</b> Match the quadratic coefficient to ℏ<i><sup>2</sup>k<sup>2</sup>/(2m<sup>*</sup>)</i> and derive the lower-edge effective mass.</p><p><b>(c) (3 points)</b> Use the exact group velocity to recover <i>v≈</i>ℏ <i>k/m<sup>*</sup></i> and check the units and curvature sign.</p><p><b>(d) (3 points)</b> Expand about <i>k=π/b+q</i> and determine the sign of the upper-edge effective mass.</p>",
+   "section": "2"
   },
   {
    "id": "FRQ-05",
    "page": 15,
    "title": "Wave-packet motion",
-   "prompt": "<p>A Gaussian distribution in <i>k</i> is centered at <i>k<sub>0</sub></i> with small width.</p><p><b>(a) (3 points)</b> Write a normalized narrow-k wave-packet amplitude <i>C<sub>n</sub>(t)</i> centered at <i>k<sub>0</sub></i>.</p><p><b>(b) (3 points)</b> Taylor-expand <i>E(k)</i> about <i>k<sub>0</sub></i> and identify the terms responsible for envelope translation and spreading.</p><p><b>(c) (3 points)</b> Compare the packet-center velocity at a band edge with that at <i>|k<sub>0</sub>b|=π/2</i>, and verify norm conservation.</p><p><b>(d) (3 points)</b> Explain why a packet spanning much of the Brillouin zone cannot be evolved with one quadratic effective-mass approximation.</p>"
+   "prompt": "<p>A Gaussian distribution in <i>k</i> is centered at <i>k<sub>0</sub></i> with small width.</p><p><b>(a) (3 points)</b> Write a normalized narrow-k wave-packet amplitude <i>C<sub>n</sub>(t)</i> centered at <i>k<sub>0</sub></i>.</p><p><b>(b) (3 points)</b> Taylor-expand <i>E(k)</i> about <i>k<sub>0</sub></i> and identify the terms responsible for envelope translation and spreading.</p><p><b>(c) (3 points)</b> Compare the packet-center velocity at a band edge with that at <i>|k<sub>0</sub>b|=π/2</i>, and verify norm conservation.</p><p><b>(d) (3 points)</b> Explain why a packet spanning much of the Brillouin zone cannot be evolved with one quadratic effective-mass approximation.</p>",
+   "section": "3"
   },
   {
    "id": "FRQ-06",
