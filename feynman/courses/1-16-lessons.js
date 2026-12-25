@@ -64,7 +64,7 @@ Feynman.add('1-16', 'lessons', [
     "body": "<p>If both twins accelerate symmetrically along mirror-image paths and reunite, must one be younger?</p>",
     "heading": "Concept check 2",
     "kind": "check",
-    "answer": "<p>No. Symmetric worldlines have equal proper time. \"Who accelerates?\" is not a magic label; the full paths matter.</p>"
+    "answer": "<p>No. In the symmetry frame the twins have opposite velocities of equal magnitude at every corresponding time. Each clock accumulates</p><span class=\"fl-display\">\\Delta\\tau=\\int_{t_1}^{t_2}\\sqrt{1-v(t)^2/c^2}\\,dt.</span><p>Reversing the sign of velocity leaves the integrand unchanged. Both twins can accelerate yet record equal elapsed times at reunion.</p>"
    }
   ]
  },
@@ -141,7 +141,7 @@ Feynman.add('1-16', 'lessons', [
     "body": "<p>If two particles stick and no energy escapes, can final invariant mass exceed the sum of constituent invariant masses?</p>",
     "heading": "Concept check 4",
     "kind": "check",
-    "answer": "<p>Yes. Center-of-momentum kinetic energy becomes internal energy and contributes to the composite mass.</p>"
+    "answer": "<p>Yes. In the center-of-momentum frame the stuck object is at rest. Its rest energy equals the entire incoming energy, including the kinetic energy in that frame.</p><span class=\"fl-display\">Mc^2=(m_1+m_2)c^2+K_1+K_2.</span><p>The extra energy remains inside the composite as internal energy. If the incoming particles had relative motion, <span class=\"fl-inline\">M</span> exceeds <span class=\"fl-inline\">m_1+m_2</span> under the stated assumptions.</p>"
    }
   ]
  },
@@ -163,12 +163,12 @@ Feynman.add('1-16', 'lessons', [
     "heading": "Energy-momentum relation"
    },
    {
-    "body": "<p>At <i>v=0.90c</i>,</p><span class=\"fl-display\">\\gamma=\\frac1{\\sqrt{1-0.90^2}}\\approx2.294</span><p>Thus</p><span class=\"fl-display\">K\\approx(2.294-1)mc^2=1.294\\,mc^2</span><p>Classically,</p><span class=\"fl-display\">K_{\\mathrm{cl}}=\\frac12m(0.90c)^2=0.405\\,mc^2</span><p>only <i>31%</i> of the relativistic result. High-speed energy is far more sensitive than speed itself.</p>",
+    "body": "<p><b>Problem.</b> A particle of rest mass <span class=\"fl-inline\">m</span> travels at <span class=\"fl-inline\">0.90c</span>. Compare its relativistic kinetic energy with the value predicted by Newtonian mechanics.</p><p><b>Solution.</b> Compute the Lorentz factor first. It gives the ratio of total energy to rest energy.</p><span class=\"fl-display\">\\gamma=\\frac1{\\sqrt{1-0.90^2}}\\approx2.294</span><p>Subtract the rest energy from the total, <span class=\"fl-inline\">K=\\gamma mc^2-mc^2</span>. This subtraction ensures that a particle at rest has zero kinetic energy.</p><span class=\"fl-display\">K\\approx(2.294-1)mc^2=1.294\\,mc^2</span><p>In the classical expression the same speed gives</p><span class=\"fl-display\">K_{\\mathrm{cl}}=\\frac12m(0.90c)^2=0.405\\,mc^2</span><p>The ratio <span class=\"fl-inline\">0.405/1.294\\approx0.313</span> means the classical calculation gives only about <span class=\"fl-inline\">31\\%</span> of the required kinetic energy. As <span class=\"fl-inline\">v</span> approaches <span class=\"fl-inline\">c</span> the Lorentz factor keeps growing even as the possible increase in speed shrinks.</p>",
     "heading": "Worked Example 7 - Kinetic energy at 0.90c",
     "kind": "example"
    },
    {
-    "body": "<p>A proton has momentum <i>p=2.00 GeV/c</i> and rest energy <i>m<sub>p</sub>c<sup>2</sup>=0.938 GeV</i>.</p><span class=\"fl-display\">E=\\sqrt{(2.00)^2+(0.938)^2}\\ \\mathrm{GeV}\\approx2.209\\ \\mathrm{GeV}</span><span class=\"fl-display\">K=E-m_pc^2\\approx1.271\\ \\mathrm{GeV}</span><p>The speed is</p><span class=\"fl-display\">\\beta=\\frac{pc}E\\approx\\frac{2.00}{2.209}\\approx0.905</span>",
+    "body": "<p><b>Problem.</b> A proton has momentum <span class=\"fl-inline\">p=2.00\\,\\mathrm{GeV}/c</span> and rest energy <span class=\"fl-inline\">m_pc^2=0.938\\,\\mathrm{GeV}</span>. Find its total energy, kinetic energy and speed in units of <span class=\"fl-inline\">c</span>.</p><p><b>Solution.</b> The energy–momentum relation is <span class=\"fl-inline\">E^2=(pc)^2+(m_pc^2)^2</span>. Multiplying the quoted momentum by <span class=\"fl-inline\">c</span> gives <span class=\"fl-inline\">2.00\\,\\mathrm{GeV}</span>. Both terms under the square root now have the same units.</p><span class=\"fl-display\">E=\\sqrt{(2.00)^2+(0.938)^2}\\ \\mathrm{GeV}\\approx2.209\\ \\mathrm{GeV}</span><p>Only the energy above the rest value is kinetic.</p><span class=\"fl-display\">K=E-m_pc^2\\approx1.271\\ \\mathrm{GeV}</span><p>Finally, divide <span class=\"fl-inline\">pc=\\gamma m_pvc</span> by <span class=\"fl-inline\">E=\\gamma m_pc^2</span>. The common factor cancels and leaves <span class=\"fl-inline\">v/c</span>.</p><span class=\"fl-display\">\\beta=\\frac{pc}E\\approx\\frac{2.00}{2.209}\\approx0.905</span><p>The result is below one, as required for a massive particle. Using the kinetic energy in this ratio would give an impossible superluminal speed.</p>",
     "heading": "Worked Example 8 - Energy from momentum",
     "kind": "example"
    },
@@ -211,7 +211,7 @@ Feynman.add('1-16', 'lessons', [
     "body": "<p>If a magnetic field bends a relativistic particle without changing speed, does its momentum change?</p>",
     "heading": "Concept check 5",
     "kind": "check",
-    "answer": "<p>Yes. The vector direction changes even though magnitude and energy remain constant.</p>"
+    "answer": "<p>Yes. In <span class=\"fl-inline\">\\mathbf p=\\gamma m\\mathbf v</span>, fixed speed keeps <span class=\"fl-inline\">\\gamma</span> and the magnitude of the momentum constant. The momentum vector turns with the velocity. The magnetic force acts perpendicular to both parallel vectors, so its work vanishes while its impulse can be nonzero.</p>"
    }
   ]
  },
