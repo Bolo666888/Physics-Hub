@@ -9,7 +9,8 @@ Feynman.add('1-18', 'practice', {
     "<i>MΣ<sub>i</sub> m<sub>i</sub></i><b><i>r</i></b><i><sub>i</sub></i>",
     "<i>Σ<sub>i</sub> m<sub>i</sub></i><b><i>r</i></b><i><sub>i</sub>/Σ<sub>i</sub> m<sub>i</sub></i>",
     "<i>Σ<sub>i</sub> m<sub>i</sub>/Σ<sub>i</sub></i><b><i>r</i></b><i><sub>i</sub></i>"
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-02",
@@ -20,7 +21,8 @@ Feynman.add('1-18', 'practice', {
     "It must lie on the rim because all mass is there.",
     "It exists only while the hoop rotates.",
     "It may lie in empty space and still be the mass-weighted position."
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-03",
@@ -31,7 +33,8 @@ Feynman.add('1-18', 'practice', {
     "<i>M</i><b><i>a</i></b><i><sub>CM</sub>=Σ</i><b><i>F</i></b><i><sub>internal</sub></i>",
     "<b><i>a</i></b><i><sub>CM</sub>=M</i><b><i>F</i></b><i><sub>ext</sub></i>",
     "<b><i>a</i></b><i><sub>CM</sub>=0</i> for every extended body"
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-04",
@@ -42,7 +45,8 @@ Feynman.add('1-18', 'practice', {
     "Equal-and-opposite internal force pairs cancel in the sum.",
     "Every internal force is zero.",
     "Internal particles have no acceleration."
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-05",
@@ -65,7 +69,8 @@ Feynman.add('1-18', 'practice', {
     "The combined center of mass moves forward because the astronaut chose that direction.",
     "The craft stays fixed while internal momentum disappears.",
     "Both astronaut and craft move forward with equal speeds."
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-07",
@@ -76,7 +81,8 @@ Feynman.add('1-18', 'practice', {
     "Rotation eliminates gravitational acceleration.",
     "Its center of mass follows a projectile parabola despite internal rotation.",
     "Its center of mass follows a circle around the launch point."
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-08",
@@ -99,7 +105,8 @@ Feynman.add('1-18', 'practice', {
     "Gravity always vanishes during propulsion.",
     "Newton's laws fail for gases.",
     "Mass and momentum cross the system boundary with the exhaust."
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-10",
@@ -110,7 +117,8 @@ Feynman.add('1-18', 'practice', {
     "Tangential speed",
     "Centripetal acceleration",
     "Arc length traveled"
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-11",
@@ -133,7 +141,8 @@ Feynman.add('1-18', 'practice', {
     "Neither component",
     "Inward acceleration <i>rω<sup>2</sup></i>",
     "Outward kinematic acceleration <i>rω</i>"
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-13",
@@ -156,7 +165,8 @@ Feynman.add('1-18', 'practice', {
     "<i>rFcosφ</i>",
     "<i>xF<sub>y</sub>-yF<sub>x</sub></i>",
     "<i>xF<sub>y</sub>+yF<sub>x</sub></i>"
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-15",
@@ -167,7 +177,8 @@ Feynman.add('1-18', 'practice', {
     "<i>rF</i>.",
     "<i>F/r</i>.",
     "maximum and positive."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-16",
@@ -178,7 +189,8 @@ Feynman.add('1-18', 'practice', {
     "the force component parallel to the radius.",
     "the arc length swept by the body.",
     "the perpendicular distance from the axis to the force's line of action."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-17",
@@ -201,7 +213,8 @@ Feynman.add('1-18', 'practice', {
     "<i>Σ</i><b><i>F</i></b><i>=0</i> only",
     "<i>Στ=0</i> only",
     "constant nonzero angular velocity and zero force"
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-19",
@@ -236,7 +249,8 @@ Feynman.add('1-18', 'practice', {
     "<i>τ I</i>.",
     "<i>τ/I</i>.",
     "<i>τ/ω</i>."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-22",
@@ -259,7 +273,8 @@ Feynman.add('1-18', 'practice', {
     "Torque has no dimensions.",
     "Energy is always a vector.",
     "A newton-meter is forbidden for torque."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-24",
@@ -282,7 +297,8 @@ Feynman.add('1-18', 'practice', {
     "<i>mv<sup>2</sup>/2</i>",
     "<i>xp<sub>y</sub>-yp<sub>x</sub></i>",
     "<i>xF<sub>y</sub>-yF<sub>x</sub></i>"
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-26",
@@ -293,7 +309,8 @@ Feynman.add('1-18', 'practice', {
     "The tangential component",
     "The vertical component regardless of origin",
     "The component parallel to position"
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-27",
@@ -304,7 +321,8 @@ Feynman.add('1-18', 'practice', {
     "<i>mrv</i>.",
     "<i>mv/r</i>.",
     "necessarily negative."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-28",
@@ -315,7 +333,8 @@ Feynman.add('1-18', 'practice', {
     "<i>L=τω</i>",
     "<i>τ=dL/dt</i>",
     "<i>τ=dθ/dL</i>"
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-29",
@@ -338,7 +357,8 @@ Feynman.add('1-18', 'practice', {
     "only its mass.",
     "the chosen origin as well as position and momentum.",
     "no geometric choice."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-31",
@@ -349,7 +369,8 @@ Feynman.add('1-18', 'practice', {
     "It is perpendicular to the radius.",
     "It is parallel or antiparallel to the radius.",
     "The particle is stationary."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-32",
@@ -360,7 +381,8 @@ Feynman.add('1-18', 'practice', {
     "kinetic energy alone.",
     "linear speed.",
     "radial distance."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-33",
@@ -383,7 +405,8 @@ Feynman.add('1-18', 'practice', {
     "decreasing.",
     "constant.",
     "equal to kinetic energy."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-35",
@@ -394,7 +417,8 @@ Feynman.add('1-18', 'practice', {
     "<i>∫ω dt</i>.",
     "<i>∫ I dθ</i>.",
     "<i>∫τ<sub>ext</sub>dt=Δ L</i>."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-36",
@@ -405,7 +429,8 @@ Feynman.add('1-18', 'practice', {
     "Each particle has zero angular momentum.",
     "Internal forces are perpendicular to separations.",
     "The center of mass is always the origin."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-37",
@@ -440,7 +465,8 @@ Feynman.add('1-18', 'practice', {
     "gravity in every case.",
     "a violation of energy conservation.",
     "internal work, such as chemical energy converted by muscles."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-40",
@@ -451,7 +477,8 @@ Feynman.add('1-18', 'practice', {
     "Rotational kinetic energy",
     "Angular speed of each object",
     "Moment of inertia"
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-41",
@@ -498,7 +525,8 @@ Feynman.add('1-18', 'practice', {
     "It guarantees energy conservation.",
     "Pivot force has zero lever arm and therefore zero torque about that point.",
     "It makes moment of inertia independent of mass."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-45",
@@ -509,7 +537,8 @@ Feynman.add('1-18', 'practice', {
     "It can have zero torque about the pivot despite being important for force balance.",
     "It may be omitted from all equations.",
     "It proves the body is in static equilibrium."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-46",
@@ -520,7 +549,8 @@ Feynman.add('1-18', 'practice', {
     "four times as large.",
     "unchanged.",
     "half as large."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-47",
@@ -543,7 +573,8 @@ Feynman.add('1-18', 'practice', {
     "Friction is an external torque crossing the chosen system boundary.",
     "Angular momentum never applies to wheels.",
     "Friction guarantees <i>I=0</i>."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-49",
@@ -554,7 +585,8 @@ Feynman.add('1-18', 'practice', {
     "Assume friction is zero without checking.",
     "Vary calibrated applied torque, measure angular acceleration, and examine slope and intercept.",
     "Compare torque units with energy units only."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-50",
@@ -565,97 +597,113 @@ Feynman.add('1-18', 'practice', {
     "Rotation requires laws unrelated to Newtonian mechanics.",
     "Internal forces can change total momentum without external influence.",
     "Conservation of angular momentum guarantees conservation of angular speed and kinetic energy."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "FRQ-01",
    "page": 15,
    "title": "Discrete center of mass",
-   "prompt": "<p>Three point masses lie at <i>(0,0)</i>, <i>(4.0,0)</i>, and <i>(0,3.0) m</i>, with masses <i>2.0</i>, <i>3.0</i>, and <i>5.0 kg</i>, respectively.</p><p><b>(a)</b> Calculate the total mass and center-of-mass coordinates. <b>(3 points)</b></p><p><b>(b)</b> Find the center-of-mass velocity if the three velocity vectors are <i>(1,0)</i>, <i>(0,2)</i>, and <i>(-1,1) m s<sup>−1</sup></i>. <b>(3 points)</b></p><p><b>(c)</b> A net external force <i>(20,-10) N</i> acts. Find <b><i>a</i></b><i><sub>CM</sub></i>. <b>(3 points)</b></p><p><b>(d)</b> Explain which answers internal forces can and cannot change, assuming the particle set remains fixed. <b>(3 points)</b></p>"
+   "prompt": "<p>Three point masses lie at <i>(0,0)</i>, <i>(4.0,0)</i>, and <i>(0,3.0) m</i>, with masses <i>2.0</i>, <i>3.0</i>, and <i>5.0 kg</i>, respectively.</p><p><b>(a)</b> Calculate the total mass and center-of-mass coordinates. <b>(3 points)</b></p><p><b>(b)</b> Find the center-of-mass velocity if the three velocity vectors are <i>(1,0)</i>, <i>(0,2)</i>, and <i>(-1,1) m s<sup>−1</sup></i>. <b>(3 points)</b></p><p><b>(c)</b> A net external force <i>(20,-10) N</i> acts. Find <b><i>a</i></b><i><sub>CM</sub></i>. <b>(3 points)</b></p><p><b>(d)</b> Explain which answers internal forces can and cannot change, assuming the particle set remains fixed. <b>(3 points)</b></p>",
+   "section": "1"
   },
   {
    "id": "FRQ-02",
    "page": 15,
    "title": "Tumbling projectile",
-   "prompt": "<p>A <i>3.0 kg</i> wrench is thrown from ground level with center-of-mass velocity <i>12.0 m s<sup>−1</sup></i> at <i>35.0°</i> above horizontal. Ignore air drag and use <i>g=9.80 m s<sup>−2</sup></i>.</p><p><b>(a)</b> Write the center-of-mass position functions. <b>(3 points)</b></p><p><b>(b)</b> Find maximum height and time to maximum height. <b>(3 points)</b></p><p><b>(c)</b> Find range and total flight time. <b>(3 points)</b></p><p><b>(d)</b> Explain why a marked end of the wrench need not follow the same parabola and identify one effect that would couple rotation to translation. <b>(3 points)</b></p>"
+   "prompt": "<p>A <i>3.0 kg</i> wrench is thrown from ground level with center-of-mass velocity <i>12.0 m s<sup>−1</sup></i> at <i>35.0°</i> above horizontal. Ignore air drag and use <i>g=9.80 m s<sup>−2</sup></i>.</p><p><b>(a)</b> Write the center-of-mass position functions. <b>(3 points)</b></p><p><b>(b)</b> Find maximum height and time to maximum height. <b>(3 points)</b></p><p><b>(c)</b> Find range and total flight time. <b>(3 points)</b></p><p><b>(d)</b> Explain why a marked end of the wrench need not follow the same parabola and identify one effect that would couple rotation to translation. <b>(3 points)</b></p>",
+   "section": "1"
   },
   {
    "id": "FRQ-03",
    "page": 15,
    "title": "Person in a free cart",
-   "prompt": "<p>A <i>60.0 kg</i> person walks <i>3.00 m</i> right relative to a <i>240 kg</i> cart on a frictionless track. Both begin at rest.</p><p><b>(a)</b> Define the system and justify why its horizontal center of mass is fixed. <b>(3 points)</b></p><p><b>(b)</b> Find the cart's displacement relative to the ground. <b>(3 points)</b></p><p><b>(c)</b> Find the person's displacement relative to the ground. <b>(3 points)</b></p><p><b>(d)</b> Explain how the result changes if a constant external friction force acts during the walk. <b>(3 points)</b></p>"
+   "prompt": "<p>A <i>60.0 kg</i> person walks <i>3.00 m</i> right relative to a <i>240 kg</i> cart on a frictionless track. Both begin at rest.</p><p><b>(a)</b> Define the system and justify why its horizontal center of mass is fixed. <b>(3 points)</b></p><p><b>(b)</b> Find the cart's displacement relative to the ground. <b>(3 points)</b></p><p><b>(c)</b> Find the person's displacement relative to the ground. <b>(3 points)</b></p><p><b>(d)</b> Explain how the result changes if a constant external friction force acts during the walk. <b>(3 points)</b></p>",
+   "section": "1"
   },
   {
    "id": "FRQ-04",
    "page": 15,
    "title": "Translation and internal kinetic energy",
-   "prompt": "<p>Two <i>1.0 kg</i> masses have velocities <i>(5,2)</i> and <i>(1,-2) m s<sup>−1</sup></i>.</p><p><b>(a)</b> Find total momentum and center-of-mass velocity. <b>(3 points)</b></p><p><b>(b)</b> Calculate total kinetic energy in the laboratory frame. <b>(3 points)</b></p><p><b>(c)</b> Calculate center-of-mass translational kinetic energy and kinetic energy relative to the center of mass. <b>(3 points)</b></p><p><b>(d)</b> Explain why the relative term can contain rotation, vibration, or collision motion without affecting total momentum. <b>(3</b> <b>points)</b></p>"
+   "prompt": "<p>Two <i>1.0 kg</i> masses have velocities <i>(5,2)</i> and <i>(1,-2) m s<sup>−1</sup></i>.</p><p><b>(a)</b> Find total momentum and center-of-mass velocity. <b>(3 points)</b></p><p><b>(b)</b> Calculate total kinetic energy in the laboratory frame. <b>(3 points)</b></p><p><b>(c)</b> Calculate center-of-mass translational kinetic energy and kinetic energy relative to the center of mass. <b>(3 points)</b></p><p><b>(d)</b> Explain why the relative term can contain rotation, vibration, or collision motion without affecting total momentum. <b>(3</b> <b>points)</b></p>",
+   "section": "1"
   },
   {
    "id": "FRQ-05",
    "page": 16,
    "title": "Constant angular acceleration",
-   "prompt": "<p>A wheel starts with <i>ω<sub>0</sub>=4.0 rad·s<sup>−1</sup></i> and has constant <i>α=-0.80 rad·s<sup>−2</sup></i>.</p><p><b>(a)</b> Find the stopping time. <b>(3 points)</b></p><p><b>(b)</b> Find angular displacement before stopping and express it in turns. <b>(3 points)</b></p><p><b>(c)</b> For a point at <i>r=0.30 m</i>, find its initial tangential speed and tangential acceleration. <b>(3 points)</b></p><p><b>(d)</b> Find its initial inward acceleration and explain why it is not included algebraically in the tangential stopping equation. <b>(3 points)</b></p>"
+   "prompt": "<p>A wheel starts with <i>ω<sub>0</sub>=4.0 rad·s<sup>−1</sup></i> and has constant <i>α=-0.80 rad·s<sup>−2</sup></i>.</p><p><b>(a)</b> Find the stopping time. <b>(3 points)</b></p><p><b>(b)</b> Find angular displacement before stopping and express it in turns. <b>(3 points)</b></p><p><b>(c)</b> For a point at <i>r=0.30 m</i>, find its initial tangential speed and tangential acceleration. <b>(3 points)</b></p><p><b>(d)</b> Find its initial inward acceleration and explain why it is not included algebraically in the tangential stopping equation. <b>(3 points)</b></p>",
+   "section": "2"
   },
   {
    "id": "FRQ-06",
    "page": 16,
    "title": "Velocity and acceleration from coordinates",
-   "prompt": "<p>A plate has <i>ω=6.0 rad·s<sup>−1</sup></i> and <i>α=2.0 rad·s<sup>−2</sup></i>, both positive. A point is at <i>(x,y)=(0.20,0.15) m</i>.</p><p><b>(a)</b> Calculate the velocity vector. <b>(3 points)</b></p><p><b>(b)</b> Calculate tangential and inward acceleration vectors. <b>(3 points)</b></p><p><b>(c)</b> Find total acceleration magnitude. <b>(3 points)</b></p><p><b>(d)</b> Verify the velocity is tangent and explain which quantities all points on the plate share. <b>(3 points)</b></p>"
+   "prompt": "<p>A plate has <i>ω=6.0 rad·s<sup>−1</sup></i> and <i>α=2.0 rad·s<sup>−2</sup></i>, both positive. A point is at <i>(x,y)=(0.20,0.15) m</i>.</p><p><b>(a)</b> Calculate the velocity vector. <b>(3 points)</b></p><p><b>(b)</b> Calculate tangential and inward acceleration vectors. <b>(3 points)</b></p><p><b>(c)</b> Find total acceleration magnitude. <b>(3 points)</b></p><p><b>(d)</b> Verify the velocity is tangent and explain which quantities all points on the plate share. <b>(3 points)</b></p>",
+   "section": "2"
   },
   {
    "id": "FRQ-07",
    "page": 16,
    "title": "Three views of torque",
-   "prompt": "<p>A <i>50.0 N</i> force acts at <b><i>r</i></b><i>=(0.40,0.30) m</i>, directed <i>30.0°</i> above <i>+x</i>.</p><p><b>(a)</b> Find <i>F<sub>x</sub></i> and <i>F<sub>y</sub></i>. <b>(3 points)</b></p><p><b>(b)</b> Calculate signed torque using <i>xF<sub>y</sub>-yF<sub>x</sub></i>. <b>(3 points)</b></p><p><b>(c)</b> Calculate torque magnitude using <i>rFsinφ</i>, identifying <i>φ</i>. <b>(3 points)</b></p><p><b>(d)</b> Find the lever arm and explain why the three methods agree. <b>(3 points)</b></p>"
+   "prompt": "<p>A <i>50.0 N</i> force acts at <b><i>r</i></b><i>=(0.40,0.30) m</i>, directed <i>30.0°</i> above <i>+x</i>.</p><p><b>(a)</b> Find <i>F<sub>x</sub></i> and <i>F<sub>y</sub></i>. <b>(3 points)</b></p><p><b>(b)</b> Calculate signed torque using <i>xF<sub>y</sub>-yF<sub>x</sub></i>. <b>(3 points)</b></p><p><b>(c)</b> Calculate torque magnitude using <i>rFsinφ</i>, identifying <i>φ</i>. <b>(3 points)</b></p><p><b>(d)</b> Find the lever arm and explain why the three methods agree. <b>(3 points)</b></p>",
+   "section": "2"
   },
   {
    "id": "FRQ-08",
    "page": 16,
    "title": "Beam equilibrium",
-   "prompt": "<p>A uniform <i>6.0 m</i> beam of weight <i>300 N</i> is supported at both ends. A <i>900 N</i> machine sits <i>1.5 m</i> from the left end.</p><p><b>(a)</b> Draw or describe the complete force diagram. <b>(3 points)</b></p><p><b>(b)</b> Find the right support force by taking torque about the left end. <b>(3 points)</b></p><p><b>(c)</b> Find the left support force and verify torque balance about the right end. <b>(3 points)</b></p><p><b>(d)</b> Explain why force balance alone is insufficient and state what would change if the beam's mass were not uniform. <b>(3</b> <b>points)</b></p>"
+   "prompt": "<p>A uniform <i>6.0 m</i> beam of weight <i>300 N</i> is supported at both ends. A <i>900 N</i> machine sits <i>1.5 m</i> from the left end.</p><p><b>(a)</b> Draw or describe the complete force diagram. <b>(3 points)</b></p><p><b>(b)</b> Find the right support force by taking torque about the left end. <b>(3 points)</b></p><p><b>(c)</b> Find the left support force and verify torque balance about the right end. <b>(3 points)</b></p><p><b>(d)</b> Explain why force balance alone is insufficient and state what would change if the beam's mass were not uniform. <b>(3</b> <b>points)</b></p>",
+   "section": "2"
   },
   {
    "id": "FRQ-09",
    "page": 17,
    "title": "Motor, friction, work, and power",
-   "prompt": "<p>A flywheel has <i>I=1.50 kg·m<sup>2</sup></i>. A motor supplies <i>9.0 N·m</i>, while friction supplies constant torque <i>-1.5 N·m</i>. It starts from rest.</p><p><b>(a)</b> Find angular acceleration. <b>(3 points)</b></p><p><b>(b)</b> Find <i>ω</i> and <i>θ</i> after <i>4.0 s</i>. <b>(3 points)</b></p><p><b>(c)</b> Find work done by motor and by friction. <b>(3 points)</b></p><p><b>(d)</b> Find final rotational kinetic energy and motor power at <i>4.0 s</i>, then check the energy ledger. <b>(3 points)</b></p>"
+   "prompt": "<p>A flywheel has <i>I=1.50 kg·m<sup>2</sup></i>. A motor supplies <i>9.0 N·m</i>, while friction supplies constant torque <i>-1.5 N·m</i>. It starts from rest.</p><p><b>(a)</b> Find angular acceleration. <b>(3 points)</b></p><p><b>(b)</b> Find <i>ω</i> and <i>θ</i> after <i>4.0 s</i>. <b>(3 points)</b></p><p><b>(c)</b> Find work done by motor and by friction. <b>(3 points)</b></p><p><b>(d)</b> Find final rotational kinetic energy and motor power at <i>4.0 s</i>, then check the energy ledger. <b>(3 points)</b></p>",
+   "section": "2"
   },
   {
    "id": "FRQ-10",
    "page": 17,
    "title": "Particle angular momentum",
-   "prompt": "<p>A <i>0.50 kg</i> particle at <i>(3.0,-2.0) m</i> moves with velocity <i>(-1.0,4.0) m s<sup>−1</sup></i>.</p><p><b>(a)</b> Find momentum and signed angular momentum about the origin. <b>(3 points)</b></p><p><b>(b)</b> Decompose momentum into radial and tangential contributions or otherwise find <i>p<sub>⊥</sub></i>. <b>(3 points)</b></p><p><b>(c)</b> Find angular momentum about a new origin at <i>(1.0,0) m</i>. <b>(3 points)</b></p><p><b>(d)</b> Explain why both values are correct and identify when an origin shift would leave total system angular momentum unchanged. <b>(3 points)</b></p>"
+   "prompt": "<p>A <i>0.50 kg</i> particle at <i>(3.0,-2.0) m</i> moves with velocity <i>(-1.0,4.0) m s<sup>−1</sup></i>.</p><p><b>(a)</b> Find momentum and signed angular momentum about the origin. <b>(3 points)</b></p><p><b>(b)</b> Decompose momentum into radial and tangential contributions or otherwise find <i>p<sub>⊥</sub></i>. <b>(3 points)</b></p><p><b>(c)</b> Find angular momentum about a new origin at <i>(1.0,0) m</i>. <b>(3 points)</b></p><p><b>(d)</b> Explain why both values are correct and identify when an origin shift would leave total system angular momentum unchanged. <b>(3 points)</b></p>",
+   "section": "3"
   },
   {
    "id": "FRQ-11",
    "page": 17,
    "title": "Central force and equal areas",
-   "prompt": "<p>A <i>1000 kg</i> satellite is at a turning point <i>r<sub>1</sub>=8.0×10<sup>6</sup> m</i> with tangential speed <i>7.0 km s<sup>−1</sup></i>. At another turning point <i>r<sub>2</sub>=1.20×10<sup>7</sup> m</i>, its velocity is tangential.</p><p><b>(a)</b> Explain why gravitational torque about Earth's center is zero. <b>(3 points)</b></p><p><b>(b)</b> Calculate angular momentum at the first point. <b>(3 points)</b></p><p><b>(c)</b> Find speed at the second point. <b>(3 points)</b></p><p><b>(d)</b> Derive <i>dA/dt=L/(2m)</i> and relate it to the result. <b>(3 points)</b></p>"
+   "prompt": "<p>A <i>1000 kg</i> satellite is at a turning point <i>r<sub>1</sub>=8.0×10<sup>6</sup> m</i> with tangential speed <i>7.0 km s<sup>−1</sup></i>. At another turning point <i>r<sub>2</sub>=1.20×10<sup>7</sup> m</i>, its velocity is tangential.</p><p><b>(a)</b> Explain why gravitational torque about Earth's center is zero. <b>(3 points)</b></p><p><b>(b)</b> Calculate angular momentum at the first point. <b>(3 points)</b></p><p><b>(c)</b> Find speed at the second point. <b>(3 points)</b></p><p><b>(d)</b> Derive <i>dA/dt=L/(2m)</i> and relate it to the result. <b>(3 points)</b></p>",
+   "section": "3"
   },
   {
    "id": "FRQ-12",
    "page": 17,
    "title": "Angular impulse from a graph description",
-   "prompt": "<p>External torque on a wheel rises linearly from <i>0</i> to <i>6.0 N·m</i> during <i>0≤ t≤ 2.0 s</i>, remains <i>6.0 N·m</i> until <i>t=5.0 s</i>, then falls linearly to zero at <i>t=6.0 s</i>.</p><p><b>(a)</b> Sketch the torque-time graph and calculate total angular impulse. <b>(3 points)</b></p><p><b>(b)</b> If initial <i>L=-4.0 kg·m<sup>2</sup>·s<sup>−1</sup></i>, find final <i>L</i>. <b>(3 points)</b></p><p><b>(c)</b> For constant <i>I=2.0 kg·m<sup>2</sup></i>, find initial and final angular velocities. <b>(3 points)</b></p><p><b>(d)</b> Explain why the final angular displacement cannot be found from angular impulse alone without more time information or integration. <b>(3 points)</b></p>"
+   "prompt": "<p>External torque on a wheel rises linearly from <i>0</i> to <i>6.0 N·m</i> during <i>0≤ t≤ 2.0 s</i>, remains <i>6.0 N·m</i> until <i>t=5.0 s</i>, then falls linearly to zero at <i>t=6.0 s</i>.</p><p><b>(a)</b> Sketch the torque-time graph and calculate total angular impulse. <b>(3 points)</b></p><p><b>(b)</b> If initial <i>L=-4.0 kg·m<sup>2</sup>·s<sup>−1</sup></i>, find final <i>L</i>. <b>(3 points)</b></p><p><b>(c)</b> For constant <i>I=2.0 kg·m<sup>2</sup></i>, find initial and final angular velocities. <b>(3 points)</b></p><p><b>(d)</b> Explain why the final angular displacement cannot be found from angular impulse alone without more time information or integration. <b>(3 points)</b></p>",
+   "section": "4"
   },
   {
    "id": "FRQ-13",
    "page": 18,
    "title": "Skater and energy source",
-   "prompt": "<p>A skater changes moment of inertia from <i>4.5</i> to <i>1.8 kg·m<sup>2</sup></i> while spinning initially at <i>1.6 rad·s<sup>−1</sup></i>. External torque is negligible.</p><p><b>(a)</b> Find initial angular momentum. <b>(3 points)</b></p><p><b>(b)</b> Find final angular speed. <b>(3 points)</b></p><p><b>(c)</b> Find initial and final rotational kinetic energies. <b>(3 points)</b></p><p><b>(d)</b> Explain the energy change and why it does not contradict angular-momentum conservation. <b>(3 points)</b></p>"
+   "prompt": "<p>A skater changes moment of inertia from <i>4.5</i> to <i>1.8 kg·m<sup>2</sup></i> while spinning initially at <i>1.6 rad·s<sup>−1</sup></i>. External torque is negligible.</p><p><b>(a)</b> Find initial angular momentum. <b>(3 points)</b></p><p><b>(b)</b> Find final angular speed. <b>(3 points)</b></p><p><b>(c)</b> Find initial and final rotational kinetic energies. <b>(3 points)</b></p><p><b>(d)</b> Explain the energy change and why it does not contradict angular-momentum conservation. <b>(3 points)</b></p>",
+   "section": "4"
   },
   {
    "id": "FRQ-14",
    "page": 18,
    "title": "Tangential capture",
-   "prompt": "<p>A disk with <i>I=0.60 kg·m<sup>2</sup></i> rotates at <i>3.0 rad·s<sup>−1</sup></i>. A <i>0.20 kg</i> clay ball moving tangentially at <i>8.0 m s<sup>−1</sup></i> sticks at radius <i>0.50 m</i>, moving in the disk's positive sense.</p><p><b>(a)</b> Find initial angular momentum of disk and clay. <b>(3 points)</b></p><p><b>(b)</b> Find final inertia and angular speed. <b>(3 points)</b></p><p><b>(c)</b> Compare initial and final mechanical kinetic energy. <b>(3 points)</b></p><p><b>(d)</b> Identify the conserved system and explain why bearing impulse and energy loss are treated differently. <b>(3 points)</b></p>"
+   "prompt": "<p>A disk with <i>I=0.60 kg·m<sup>2</sup></i> rotates at <i>3.0 rad·s<sup>−1</sup></i>. A <i>0.20 kg</i> clay ball moving tangentially at <i>8.0 m s<sup>−1</sup></i> sticks at radius <i>0.50 m</i>, moving in the disk's positive sense.</p><p><b>(a)</b> Find initial angular momentum of disk and clay. <b>(3 points)</b></p><p><b>(b)</b> Find final inertia and angular speed. <b>(3 points)</b></p><p><b>(c)</b> Compare initial and final mechanical kinetic energy. <b>(3 points)</b></p><p><b>(d)</b> Identify the conserved system and explain why bearing impulse and energy loss are treated differently. <b>(3 points)</b></p>",
+   "section": "4"
   },
   {
    "id": "FRQ-15",
    "page": 18,
    "title": "Radial landing on a turntable",
-   "prompt": "<p>A turntable has <i>I<sub>t</sub>=4.0 kg·m<sup>2</sup></i> and rotates at <i>2.0 rad·s<sup>−1</sup></i>. A <i>50 kg</i> person initially at rest relative to the ground steps radially onto the platform at <span class=\"fl-inline\">r=0.80\\,\\mathrm m</span> and comes to rotate with it. Model the person as a point mass and neglect external torque about the vertical bearing axis.</p><p><b>(a)</b> State the angular-momentum conservation equation and assumptions. <b>(3 points)</b></p><p><b>(b)</b> Find final angular speed. <b>(3 points)</b></p><p><b>(c)</b> Calculate the initial and final rotational kinetic energies. <b>(3 points)</b></p><p><b>(d)</b> Explain how the contact transfers angular momentum, what static friction can do after co-rotation, and why the total linear momentum of the turntable and person can change. <b>(3 points)</b></p>"
+   "prompt": "<p>A turntable has <i>I<sub>t</sub>=4.0 kg·m<sup>2</sup></i> and rotates at <i>2.0 rad·s<sup>−1</sup></i>. A <i>50 kg</i> person initially at rest relative to the ground steps radially onto the platform at <span class=\"fl-inline\">r=0.80\\,\\mathrm m</span> and comes to rotate with it. Model the person as a point mass and neglect external torque about the vertical bearing axis.</p><p><b>(a)</b> State the angular-momentum conservation equation and assumptions. <b>(3 points)</b></p><p><b>(b)</b> Find final angular speed. <b>(3 points)</b></p><p><b>(c)</b> Calculate the initial and final rotational kinetic energies. <b>(3 points)</b></p><p><b>(d)</b> Explain how the contact transfers angular momentum, what static friction can do after co-rotation, and why the total linear momentum of the turntable and person can change. <b>(3 points)</b></p>",
+   "section": "4"
   },
   {
    "id": "FRQ-16",
@@ -668,25 +716,29 @@ Feynman.add('1-18', 'practice', {
    "id": "FRQ-17",
    "page": 19,
    "title": "Torque depends on origin",
-   "prompt": "<p>A force <b><i>F</i></b><i>=(4.0,6.0) N</i> acts at <i>(2.0,1.0) m</i>.</p><p><b>(a)</b> Find torque about the coordinate origin. <b>(3 points)</b></p><p><b>(b)</b> Find torque about point <i>(1.0,1.0) m</i>. <b>(3 points)</b></p><p><b>(c)</b> Add a second force <i>-</i><b><i>F</i></b> applied at <i>(0,0)</i>. Find total force and total torque about both origins. <b>(3 points)</b></p><p><b>(d)</b> Use the result to explain when torque becomes origin-independent and how a force couple behaves. <b>(3 points)</b></p>"
+   "prompt": "<p>A force <b><i>F</i></b><i>=(4.0,6.0) N</i> acts at <i>(2.0,1.0) m</i>.</p><p><b>(a)</b> Find torque about the coordinate origin. <b>(3 points)</b></p><p><b>(b)</b> Find torque about point <i>(1.0,1.0) m</i>. <b>(3 points)</b></p><p><b>(c)</b> Add a second force <i>-</i><b><i>F</i></b> applied at <i>(0,0)</i>. Find total force and total torque about both origins. <b>(3 points)</b></p><p><b>(d)</b> Use the result to explain when torque becomes origin-independent and how a force couple behaves. <b>(3 points)</b></p>",
+   "section": "3"
   },
   {
    "id": "FRQ-18",
    "page": 19,
    "title": "Design a rotational dynamics experiment",
-   "prompt": "<p>You have a rotor, optical encoder, string, pulley, hanging masses, and force sensor.</p><p><b>(a)</b> Specify how to measure applied torque and angular acceleration with signs and units. <b>(3 points)</b></p><p><b>(b)</b> Describe a multi-trial graph that estimates moment of inertia and friction torque. <b>(3 points)</b></p><p><b>(c)</b> Identify two random and two systematic uncertainties. <b>(3 points)</b></p><p><b>(d)</b> Propose an independent check using energy or angular impulse and explain what patterned residuals would mean. <b>(3</b> <b>points)</b></p>"
+   "prompt": "<p>You have a rotor, optical encoder, string, pulley, hanging masses, and force sensor.</p><p><b>(a)</b> Specify how to measure applied torque and angular acceleration with signs and units. <b>(3 points)</b></p><p><b>(b)</b> Describe a multi-trial graph that estimates moment of inertia and friction torque. <b>(3 points)</b></p><p><b>(c)</b> Identify two random and two systematic uncertainties. <b>(3 points)</b></p><p><b>(d)</b> Propose an independent check using energy or angular impulse and explain what patterned residuals would mean. <b>(3</b> <b>points)</b></p>",
+   "section": "2"
   },
   {
    "id": "FRQ-19",
    "page": 19,
    "title": "Audit a conservation claim",
-   "prompt": "<p>A student says, \"The wheel's angular momentum is conserved because its measured speed changes by only <i>2%</i>.\"</p><p><b>(a)</b> Identify the missing quantities and assumptions. <b>(3 points)</b></p><p><b>(b)</b> Explain how a changing moment of inertia could hide a larger angular-momentum change or produce speed change without angular-momentum change. <b>(3 points)</b></p><p><b>(c)</b> Describe measurements needed to bound external angular impulse. <b>(3 points)</b></p><p><b>(d)</b> Explain how uncertainty and model error should enter the final conservation conclusion. <b>(3 points)</b></p>"
+   "prompt": "<p>A student says, \"The wheel's angular momentum is conserved because its measured speed changes by only <i>2%</i>.\"</p><p><b>(a)</b> Identify the missing quantities and assumptions. <b>(3 points)</b></p><p><b>(b)</b> Explain how a changing moment of inertia could hide a larger angular-momentum change or produce speed change without angular-momentum change. <b>(3 points)</b></p><p><b>(c)</b> Describe measurements needed to bound external angular impulse. <b>(3 points)</b></p><p><b>(d)</b> Explain how uncertainty and model error should enter the final conservation conclusion. <b>(3 points)</b></p>",
+   "section": "4"
   },
   {
    "id": "FRQ-20",
    "page": 19,
    "title": "Integrated translation and rotation",
-   "prompt": "<p>An isolated dumbbell consists of two <i>2.0 kg</i> masses joined by a light adjustable connector. Its center of mass moves at <i>3.0 m s<sup>−1</sup></i>, and the masses are initially <i>1.0 m</i> apart while rotating at <i>4.0 rad·s<sup>−1</sup></i> about the center of mass. The separation is slowly reduced to <i>0.50 m</i>.</p><p><b>(a)</b> Find initial translational momentum and translational kinetic energy. <b>(3 points)</b></p><p><b>(b)</b> Find initial moment of inertia, angular momentum, and rotational kinetic energy. <b>(3 points)</b></p><p><b>(c)</b> Find final angular speed and rotational kinetic energy. <b>(3 points)</b></p><p><b>(d)</b> Explain which quantities remain fixed, where the rotational-energy change comes from, and why the center-of-mass motion is unaffected. <b>(3 points)</b></p>"
+   "prompt": "<p>An isolated dumbbell consists of two <i>2.0 kg</i> masses joined by a light adjustable connector. Its center of mass moves at <i>3.0 m s<sup>−1</sup></i>, and the masses are initially <i>1.0 m</i> apart while rotating at <i>4.0 rad·s<sup>−1</sup></i> about the center of mass. The separation is slowly reduced to <i>0.50 m</i>.</p><p><b>(a)</b> Find initial translational momentum and translational kinetic energy. <b>(3 points)</b></p><p><b>(b)</b> Find initial moment of inertia, angular momentum, and rotational kinetic energy. <b>(3 points)</b></p><p><b>(c)</b> Find final angular speed and rotational kinetic energy. <b>(3 points)</b></p><p><b>(d)</b> Explain which quantities remain fixed, where the rotational-energy change comes from, and why the center-of-mass motion is unaffected. <b>(3 points)</b></p>",
+   "section": "4"
   }
  ],
  "reference": "<p>Unless otherwise specified, the axis is fixed in an inertial frame, perpendicular to the plane of motion. Take counterclockwise as positive and treat bodies as rigid and nonrelativistic.</p>"
