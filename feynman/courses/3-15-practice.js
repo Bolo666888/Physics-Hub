@@ -688,25 +688,29 @@ Feynman.add('3-15', 'practice', {
    "id": "FRQ-13",
    "page": 17,
    "title": "Energy-origin audit",
-   "prompt": "<p>Two researchers write exchange Hamiltonians differing by a constant.</p><p><b>(a) (3 points)</b> Show how a constant changes eigenvalues and states.</p><p><b>(b) (3 points)</b> Describe time evolution under the shifted Hamiltonian.</p><p><b>(c) (3 points)</b> Identify unchanged observables.</p><p><b>(d) (3 points)</b> Contrast a state-dependent diagonal perturbation.</p>"
+   "prompt": "<p>Two researchers write exchange Hamiltonians differing by a constant.</p><p><b>(a) (3 points)</b> Show how a constant changes eigenvalues and states.</p><p><b>(b) (3 points)</b> Describe time evolution under the shifted Hamiltonian.</p><p><b>(c) (3 points)</b> Identify unchanged observables.</p><p><b>(d) (3 points)</b> Contrast a state-dependent diagonal perturbation.</p>",
+   "section": "1"
   },
   {
    "id": "FRQ-14",
    "page": 17,
    "title": "Molecular state counting",
-   "prompt": "<p>An <i>N</i>-site model has one spatial orbital basis state per site and spin-independent hopping.</p><p><b>(a) (3 points)</b> Count spatial eigenstates and spin-orbitals.</p><p><b>(b) (3 points)</b> Give the maximum electron occupation.</p><p><b>(c) (3 points)</b> Explain degeneracy versus dimension.</p><p><b>(d) (3 points)</b> Apply the count to six sites and six electrons.</p>"
+   "prompt": "<p>An <i>N</i>-site model has one spatial orbital basis state per site and spin-independent hopping.</p><p><b>(a) (3 points)</b> Count spatial eigenstates and spin-orbitals.</p><p><b>(b) (3 points)</b> Give the maximum electron occupation.</p><p><b>(c) (3 points)</b> Explain degeneracy versus dimension.</p><p><b>(d) (3 points)</b> Apply the count to six sites and six electrons.</p>",
+   "section": "3"
   },
   {
    "id": "FRQ-15",
    "page": 17,
    "title": "Orbital nodes and reactivity",
-   "prompt": "<p>A frontier orbital of an open conjugated chain has different amplitudes on different sites.</p><p><b>(a) (3 points)</b> Interpret amplitude, density, and node.</p><p><b>(b) (3 points)</b> Relate a local perturbation to a first-order energy shift.</p><p><b>(c) (3 points)</b> Compare two candidate reaction sites.</p><p><b>(d) (3 points)</b> State why this is only a qualitative reactivity model.</p>"
+   "prompt": "<p>A frontier orbital of an open conjugated chain has different amplitudes on different sites.</p><p><b>(a) (3 points)</b> Interpret amplitude, density, and node.</p><p><b>(b) (3 points)</b> Relate a local perturbation to a first-order energy shift.</p><p><b>(c) (3 points)</b> Compare two candidate reaction sites.</p><p><b>(d) (3 points)</b> State why this is only a qualitative reactivity model.</p>",
+   "section": "5"
   },
   {
    "id": "FRQ-16",
    "page": 17,
    "title": "Conjugated absorption",
-   "prompt": "<p>A series of polyenes displays absorption shifting with chain length.</p><p><b>(a) (3 points)</b> Use the open-chain spectrum to explain the direction of the trend.</p><p><b>(b) (3 points)</b> Connect energy and wavelength.</p><p><b>(c) (3 points)</b> Identify the occupied-to-empty transition in a half-filled model.</p><p><b>(d) (3 points)</b> Explain two deviations from the simplest prediction.</p>"
+   "prompt": "<p>A series of polyenes displays absorption shifting with chain length.</p><p><b>(a) (3 points)</b> Use the open-chain spectrum to explain the direction of the trend.</p><p><b>(b) (3 points)</b> Connect energy and wavelength.</p><p><b>(c) (3 points)</b> Identify the occupied-to-empty transition in a half-filled model.</p><p><b>(d) (3 points)</b> Explain two deviations from the simplest prediction.</p>",
+   "section": "5"
   },
   {
    "id": "FRQ-17",
