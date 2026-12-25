@@ -632,25 +632,29 @@ Feynman.add('3-15', 'practice', {
    "id": "FRQ-05",
    "page": 15,
    "title": "Benzene spectrum",
-   "prompt": "<p>Model benzene's π system as six equal sites on a ring.</p><p><b>(a) (3 points)</b> Derive allowed wave numbers and orbital energies.</p><p><b>(b) (3 points)</b> List degeneracies and fill six electrons.</p><p><b>(c) (3 points)</b> Compute the ground energy and lowest promotion gap.</p><p><b>(d) (3 points)</b> Name two model limitations revealed by spectroscopy.</p>"
+   "prompt": "<p>Model benzene's π system as six equal sites on a ring.</p><p><b>(a) (3 points)</b> Derive allowed wave numbers and orbital energies.</p><p><b>(b) (3 points)</b> List degeneracies and fill six electrons.</p><p><b>(c) (3 points)</b> Compute the ground energy and lowest promotion gap.</p><p><b>(d) (3 points)</b> Name two model limitations revealed by spectroscopy.</p>",
+   "section": "4"
   },
   {
    "id": "FRQ-06",
    "page": 15,
    "title": "Perturbed benzene ring",
-   "prompt": "<p>One carbon site receives an energy shift <i>δ</i> while all transfers remain equal.</p><p><b>(a) (3 points)</b> Represent the perturbation in the site basis.</p><p><b>(b) (3 points)</b> Find the first-order shift of a nondegenerate traveling wave.</p><p><b>(c) (3 points)</b> Explain treatment of a degenerate pair.</p><p><b>(d) (3 points)</b> Predict a qualitative spectral and density change.</p>"
+   "prompt": "<p>One carbon site receives an energy shift <i>δ</i> while all transfers remain equal.</p><p><b>(a) (3 points)</b> Represent the perturbation in the site basis.</p><p><b>(b) (3 points)</b> Find the first-order shift of a nondegenerate traveling wave.</p><p><b>(c) (3 points)</b> Explain treatment of a degenerate pair.</p><p><b>(d) (3 points)</b> Predict a qualitative spectral and density change.</p>",
+   "section": "4"
   },
   {
    "id": "FRQ-07",
    "page": 15,
    "title": "Open-chain quantization",
-   "prompt": "<p>A conjugated molecule is represented by <i>N</i> equal sites with open ends.</p><p><b>(a) (3 points)</b> Derive the standing-wave boundary condition.</p><p><b>(b) (3 points)</b> Find the energy spectrum and number of modes.</p><p><b>(c) (3 points)</b> Show the spectral pairing around <i>E<sub>0</sub></i>.</p><p><b>(d) (3 points)</b> Contrast with a ring of the same size.</p>"
+   "prompt": "<p>A conjugated molecule is represented by <i>N</i> equal sites with open ends.</p><p><b>(a) (3 points)</b> Derive the standing-wave boundary condition.</p><p><b>(b) (3 points)</b> Find the energy spectrum and number of modes.</p><p><b>(c) (3 points)</b> Show the spectral pairing around <i>E<sub>0</sub></i>.</p><p><b>(d) (3 points)</b> Contrast with a ring of the same size.</p>",
+   "section": "5"
   },
   {
    "id": "FRQ-08",
    "page": 16,
    "title": "Butadiene and a longer polyene",
-   "prompt": "<p>Compare four-site and eight-site open chains at half filling.</p><p><b>(a) (3 points)</b> Construct each allowed-energy rule.</p><p><b>(b) (3 points)</b> Identify occupied and empty frontier indices.</p><p><b>(c) (3 points)</b> Predict the gap trend without requiring decimal cosines.</p><p><b>(d) (3 points)</b> Relate the trend to absorption and state limitations.</p>"
+   "prompt": "<p>Compare four-site and eight-site open chains at half filling.</p><p><b>(a) (3 points)</b> Construct each allowed-energy rule.</p><p><b>(b) (3 points)</b> Identify occupied and empty frontier indices.</p><p><b>(c) (3 points)</b> Predict the gap trend without requiring decimal cosines.</p><p><b>(d) (3 points)</b> Relate the trend to absorption and state limitations.</p>",
+   "section": "5"
   },
   {
    "id": "FRQ-09",
