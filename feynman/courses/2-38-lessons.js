@@ -275,22 +275,22 @@ Feynman.add('2-38', 'lessons', [
     "kind": "example"
    },
    {
-    "body": "<p><b>Problem.</b> A solid with <i>K=100 GPa</i> experiences pressure <i>50 MPa</i>. Find volumetric strain.</p><p><b>Plan.</b> Use <i>Δ V/V=-p/K</i>.</p><p><b>Solution.</b> <i>Δ V/V=-5.0×10<sup>−4</sup></i>.</p><p><b>Interpretation.</b> Pressure reduces volume.</p><p><b>Verification.</b> The sign is negative and magnitude small.</p><p><b>Extension.</b> Each linear strain is one third for an isotropic hydrostatic state.</p>",
+    "body": "<p><b>Problem.</b> A solid of bulk modulus <span class=\"fl-inline\">100\\,\\mathrm{GPa}</span> experiences an increase in hydrostatic pressure of <span class=\"fl-inline\">50\\,\\mathrm{MPa}</span>. Find the volumetric strain and, for an isotropic solid, each linear strain.</p><p><b>Solution.</b> Positive pressure compresses the solid. For a small change,</p><span class=\"fl-display\">\\frac{\\Delta V}{V}=-\\frac{\\Delta p}{K}=-\\frac{50\\times10^6}{100\\times10^9}=-5.0\\times10^{-4}.</span><p>In an isotropic hydrostatic state all three normal strains are equal. Their sum is the fractional volume change to first order, giving <span class=\"fl-inline\">\\varepsilon_x=\\varepsilon_y=\\varepsilon_z\\simeq-1.67\\times10^{-4}</span>.</p><p><b>Check.</b> The small strain justifies <span class=\"fl-inline\">(1+\\varepsilon_x)^3\\simeq1+3\\varepsilon_x</span>.</p>",
     "heading": "Worked Example 5 - Hydrostatic volume strain",
     "kind": "example"
    },
    {
-    "body": "<p><b>Problem.</b> A shaft has <i>G=80 GPa</i>, <i>a=10 mm</i>, <i>L=1.0 m</i>, and torque <i>50 N m</i>. Find twist.</p><p><b>Plan.</b> Compute <i>J<sub>p</sub>=π a<sup>4</sup>/2</i>, then <i>φ=TL/(GJ<sub>p</sub>)</i>.</p><p><b>Solution.</b> <i>J<sub>p</sub>=1.57×10<sup>−8</sup> m<sup>4</sup></i> and <i>φ≈0.0398 rad</i>.</p><p><b>Interpretation.</b> Radius to the fourth strongly controls twist.</p><p><b>Verification.</b> The angle is about <i>2.28<sup>°</sup></i>.</p><p><b>Extension.</b> Doubling radius reduces twist by sixteen.</p>",
+    "body": "<p><b>Problem.</b> A solid circular shaft has <span class=\"fl-inline\">G=80\\,\\mathrm{GPa}</span>, radius <span class=\"fl-inline\">a=10\\,\\mathrm{mm}</span> and length <span class=\"fl-inline\">L=1.0\\,\\mathrm m</span>. Find the elastic twist under <span class=\"fl-inline\">T=50\\,\\mathrm{N\\,m}</span>.</p><p><b>Solution.</b> Use the polar second moment, with <span class=\"fl-inline\">a=0.010\\,\\mathrm m</span>.</p><span class=\"fl-display\">J_p=\\frac{\\pi a^4}{2}\\simeq1.57\\times10^{-8}\\,\\mathrm{m^4}.</span><span class=\"fl-display\">\\phi=\\frac{TL}{GJ_p}=\\frac{50(1.0)}{(80\\times10^9)(1.57\\times10^{-8})}\\simeq0.0398\\,\\mathrm{rad}.</span><p><b>Check.</b> This is about <span class=\"fl-inline\">2.28^\\circ</span>. Doubling the radius multiplies <span class=\"fl-inline\">J_p</span> by sixteen, reducing the same-load twist to about <span class=\"fl-inline\">0.142^\\circ</span>.</p>",
     "heading": "Worked Example 6 - Circular-shaft twist",
     "kind": "example"
    },
    {
-    "body": "<p><b>Problem.</b> Using <i>T=50 N m</i>, <i>a=10 mm</i>, and <i>J<sub>p</sub>=1.57×10<sup>−8</sup> m<sup>4</sup></i>, find <i>τ<sub>max</sub></i>.</p><p><b>Plan.</b> Use <i>τ=Tr/J<sub>p</sub></i> at the surface.</p><p><b>Solution.</b> <i>τ<sub>max</sub>≈31.8 MPa</i>.</p><p><b>Interpretation.</b> The center carries no torsional shear while the surface carries the maximum.</p><p><b>Verification.</b> Newton-meter times meter divided by meter to the fourth gives pascals.</p><p><b>Extension.</b> A hollow shaft can place more material at useful large radius.</p>",
+    "body": "<p><b>Problem.</b> A circular shaft transmits <span class=\"fl-inline\">50\\,\\mathrm{N\\,m}</span>. Its radius is <span class=\"fl-inline\">10\\,\\mathrm{mm}</span> and <span class=\"fl-inline\">J_p=1.57\\times10^{-8}\\,\\mathrm{m^4}</span>. Find the greatest torsional shear stress.</p><p><b>Solution.</b> Elastic torsion gives <span class=\"fl-inline\">\\tau(r)=Tr/J_p</span>. It rises linearly from zero on the axis to its maximum at <span class=\"fl-inline\">r=a</span>.</p><span class=\"fl-display\">\\tau_{\\max}=\\frac{50(0.010)}{1.57\\times10^{-8}}\\,\\mathrm{Pa}\\simeq31.8\\,\\mathrm{MPa}.</span><p><b>Extension.</b> Boring out the inner half-radius at fixed outer radius removes one quarter of the section area but just <span class=\"fl-inline\">1/16</span> of <span class=\"fl-inline\">J_p</span>. The same torque then increases the surface stress by the factor <span class=\"fl-inline\">16/15</span>.</p>",
     "heading": "Worked Example 7 - Maximum shaft shear",
     "kind": "example"
    },
    {
-    "body": "<p><b>Problem.</b> A solid has <i>G=30 GPa</i> and <i>ρ=2700 kg/m<sup>3</sup></i>. Find <i>c<sub>s</sub></i>.</p><p><b>Plan.</b> Take the square root of modulus over density.</p><p><b>Solution.</b> <i>c<sub>s</sub>=√(30×10<sup>9</sup>/2700)≈3330 m/s</i>.</p><p><b>Interpretation.</b> Stiffness speeds the wave and inertia slows it.</p><p><b>Verification.</b> The units reduce to meters per second.</p><p><b>Extension.</b> Increasing density by four at fixed <i>G</i> halves speed.</p>",
+    "body": "<p><b>Problem.</b> A homogeneous solid has <span class=\"fl-inline\">G=30\\,\\mathrm{GPa}</span> and <span class=\"fl-inline\">\\rho=2700\\,\\mathrm{kg/m^3}</span>. Find its shear-wave speed.</p><p><b>Solution.</b> Comparing the shear equation <span class=\"fl-inline\">\\rho\\,\\partial_t^2u=G\\,\\partial_z^2u</span> with the wave equation gives</p><span class=\"fl-display\">c_s=\\sqrt{\\frac{G}{\\rho}}=\\sqrt{\\frac{30\\times10^9}{2700}}\\,\\mathrm{m/s}\\simeq3.33\\times10^3\\,\\mathrm{m/s}.</span><p><b>Check.</b> Pascals divided by mass density give <span class=\"fl-inline\">\\mathrm{m^2/s^2}</span>. Quadrupling the density at fixed <span class=\"fl-inline\">G</span> halves the speed to about <span class=\"fl-inline\">1.67\\,\\mathrm{km/s}</span>.</p>",
     "heading": "Worked Example 8 - Shear-wave speed",
     "kind": "example"
    },
@@ -346,13 +346,13 @@ Feynman.add('2-38', 'lessons', [
     "body": "<p><b>Question.</b> Where is torsional shear largest in a solid circular shaft?</p>",
     "heading": "Concept Check 4",
     "kind": "check",
-    "answer": "<p><b>Answer.</b> At the outer surface because shear strain grows linearly with radius.</p>"
+    "answer": "<p><b>Answer.</b> At radius <span class=\"fl-inline\">r</span> the tangential displacement from a twist <span class=\"fl-inline\">\\phi</span> is <span class=\"fl-inline\">r\\phi</span>. Dividing by length gives the shear strain, so the stress <span class=\"fl-inline\">Gr\\phi/L</span> is largest at the outer surface.</p>"
    },
    {
     "body": "<p><b>Question.</b> Why is a shear wave slower than a bulk longitudinal wave in a stable ordinary isotropic solid?</p>",
     "heading": "Concept Check 5",
     "kind": "check",
-    "answer": "<p><b>Answer.</b> The shear wave uses <i>G</i>, while the longitudinal wave uses the larger constrained modulus <i>K+4G/3</i>.</p>"
+    "answer": "<p><b>Answer.</b> The squared shear speed is <span class=\"fl-inline\">G/\\rho</span>. The bulk longitudinal wave has squared speed <span class=\"fl-inline\">(K+4G/3)/\\rho</span>, larger by <span class=\"fl-inline\">(K+G/3)/\\rho</span> when both elastic moduli are positive.</p>"
    },
    {
     "body": "<p><b>Question.</b> Why is an I-beam efficient?</p>",
