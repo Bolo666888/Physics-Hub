@@ -47,6 +47,17 @@ Feynman.add('3-05', 'lessons', [
    {
     "body": "<p>Stern-Gerlach filters prepare and analyze atomic spin, molecular rotation, polarized beams, magnetic resonance states, and three-level quantum systems.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/3-05T-05-19.webp\" alt=\"Stern Gerlach Split · +1 · 0 · -1 · a field gradient maps three spin-one projections to three separated beams\"></button><figcaption>A nonuniform magnetic field separates a spin-one beam into plus, zero, and minus projection channels.</figcaption></figure>",
     "heading": "Application"
+   },
+   {
+    "body": "<p>A spin-one Stern–Gerlach analyzer separates a beam into three paths. In one run the <span class=\"fl-inline\">+,0,-</span> counters record 360, 240 and 120 atoms. Their efficiencies are 90, 60 and 30 percent, respectively. Estimate the fraction entering each path and the rate expected after selecting the zero path.</p><p>Divide each recorded count by its detection efficiency. Assuming negligible background and no other losses, the corrected numbers are</p><span class=\"fl-display\">(360/0.90,\\ 240/0.60,\\ 120/0.30)=(400,400,400).</span><p>The three input fractions are therefore all <span class=\"fl-inline\">1/3</span>. An ideal zero-path selector would transmit about 400 atoms in an equivalent run, even though the original zero counter registered only 240. Equal corrected populations along one axis still leave phase information undetermined.</p>",
+    "heading": "Worked example - Inferring beam populations with unequal counters",
+    "kind": "example"
+   },
+   {
+    "body": "<p>Send the selected atoms through a second analyzer aligned with the first and use a zero counter of efficiency 80 percent. What count is expected? Does a missed click imply a spin change?</p>",
+    "heading": "Self-check",
+    "kind": "check",
+    "answer": "<p>The selected state has zero projection along that axis with probability one. The expected detected number is <span class=\"fl-inline\">400(0.80)=320</span>. The remaining 80 atoms are missed on average by the imperfect counter. No change of spin is needed to explain them.</p>"
    }
   ]
  },
@@ -98,6 +109,17 @@ Feynman.add('3-05', 'lessons', [
    {
     "body": "<p>Rotated-filter experiments calibrate spin rotations, test state purity, perform quantum-state tomography, and build qutrit control sequences.</p>",
     "heading": "Application"
+   },
+   {
+    "body": "<p>Prepare <span class=\"fl-inline\">|+z\\rangle</span> and turn a second analyzer through an angle <span class=\"fl-inline\">\\theta</span> between zero and <span class=\"fl-inline\">\\pi</span>. Among 1600 incident atoms, about 900 emerge in its positive channel. What angle is consistent with the observation, and what counts should appear in the other two channels?</p><p>For spin one the positive-to-positive amplitude has magnitude <span class=\"fl-inline\">(1+\\cos\\theta)/2</span>. Take the positive square root of the measured probability.</p><span class=\"fl-display\">\\frac{1+\\cos\\theta}{2}=\\sqrt{900/1600}=\\frac34.</span><p>Thus <span class=\"fl-inline\">\\cos\\theta=1/2</span> and <span class=\"fl-inline\">\\theta=60^\\circ</span>. The negative probability is <span class=\"fl-inline\">[(1-\\cos\\theta)/2]^2=1/16</span>, giving 100 atoms. The remaining 600 are in the zero channel, in agreement with <span class=\"fl-inline\">\\sin^2\\theta/2=3/8</span>.</p>",
+    "heading": "Worked example - Estimating an analyzer angle from spin-one data",
+    "kind": "example"
+   },
+   {
+    "body": "<p>If you only measured the zero count, which other angle between zero and <span class=\"fl-inline\">\\pi</span> would fit? How could the two cases be distinguished?</p>",
+    "heading": "Self-check",
+    "kind": "check",
+    "answer": "<p>The angles <span class=\"fl-inline\">60^\\circ</span> and <span class=\"fl-inline\">120^\\circ</span> have the same sine. Their cosines have opposite signs, so the positive and negative counts exchange places. Measuring either signed outer channel resolves the ambiguity.</p>"
    }
   ]
  },
@@ -149,6 +171,17 @@ Feynman.add('3-05', 'lessons', [
    {
     "body": "<p>Series filters model interferometers, quantum circuits, sequential measurements, state-reset operations, and coherence diagnostics.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/3-05T-09-22.webp\" alt=\"Filter Sequence · Selected channel Coherent all paths Recorded, unread · projector -&gt; pure state amplitudes -&gt; identity · D+ · D0 · D- · mix · probabilities -&gt; mixture · selection, coherent recombination, and unread records are three different maps\"></button><figcaption>Sequential selection, coherent recombination, and recorded channels implement different quantum maps.</figcaption></figure>",
     "heading": "Application"
+   },
+   {
+    "body": "<p>Start with <span class=\"fl-inline\">|+z\\rangle</span> and separate the three <span class=\"fl-inline\">x</span> channels. Block the <span class=\"fl-inline\">0x</span> path and recombine the two outer paths with their phases restored. What is the probability per incident atom of reaching a final <span class=\"fl-inline\">+z</span> detector?</p><p>For each returning path, the forward and reverse amplitudes are conjugates. Their product is the probability of that <span class=\"fl-inline\">x</span> channel, namely <span class=\"fl-inline\">1/4</span> for each outer channel and <span class=\"fl-inline\">1/2</span> for the blocked one. The two surviving amplitudes reach the same final state.</p><span class=\"fl-display\">P(+z\\text{ and passes})=|1/4+1/4|^2=1/4.</span><p>Half of all atoms pass the blocker. Among those that pass, the conditional probability of <span class=\"fl-inline\">+z</span> is <span class=\"fl-inline\">(1/4)/(1/2)=1/2</span>. The choice of denominator matters when comparing detector rates.</p>",
+    "heading": "Worked example - Reopening two paths after filtering out one",
+    "kind": "example"
+   },
+   {
+    "body": "<p>Add distinct path records to the two surviving channels without changing the probability that each is transmitted. What fraction of the incident atoms now reaches the final positive detector?</p>",
+    "heading": "Self-check",
+    "kind": "check",
+    "answer": "<p>The records are orthogonal, so the two product amplitudes contribute separate probabilities. The fraction is <span class=\"fl-inline\">|1/4|^2+|1/4|^2=1/8</span> of the incident atoms, or <span class=\"fl-inline\">1/4</span> of the transmitted atoms. The blocker still passes one half.</p>"
    }
   ]
  },
@@ -200,6 +233,17 @@ Feynman.add('3-05', 'lessons', [
    {
     "body": "<p>State-vector coordinates support qutrits, polarization analogies, angular-momentum coupling, tomography, and matrix mechanics.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/3-05T-11-20.webp\" alt=\"Spin One Base States · |+1&gt; · basis state · |0&gt; · basis state · |-1&gt; · basis state · a complete orthonormal basis supplies three amplitudes for every spin-one state\"></button><figcaption>Three orthonormal spin-one base states provide complex coordinates for every pure state.</figcaption></figure>",
     "heading": "Application"
+   },
+   {
+    "body": "<p>In the ordered <span class=\"fl-inline\">+,0,-</span> basis, two normalized states have components <span class=\"fl-inline\">u=(1,i,0)/\\sqrt2</span> and <span class=\"fl-inline\">v=(0,0,1)</span>. Find a normalized state orthogonal to both, and check the probability that an atom prepared in the first base state passes its filter.</p><p>Write the missing column as <span class=\"fl-inline\">w=(a,b,c)</span>. Orthogonality to <span class=\"fl-inline\">v</span> requires <span class=\"fl-inline\">c=0</span>. The bra of <span class=\"fl-inline\">u</span> contains the conjugate of <span class=\"fl-inline\">i</span>, giving</p><span class=\"fl-display\">\\langle u|w\\rangle=(a-ib)/\\sqrt2=0.</span><p>Choose <span class=\"fl-inline\">a=1/\\sqrt2</span> real, so <span class=\"fl-inline\">b=-i/\\sqrt2</span>. The norm is one. The first base state overlaps <span class=\"fl-inline\">w</span> with magnitude <span class=\"fl-inline\">1/\\sqrt2</span>, so its probability of passing the <span class=\"fl-inline\">w</span> filter is <span class=\"fl-inline\">1/2</span>. The remaining half would pass the orthogonal <span class=\"fl-inline\">u</span> output.</p>",
+    "heading": "Worked example - Finding a third direction in state space",
+    "kind": "example"
+   },
+   {
+    "body": "<p>If the condition were written as <span class=\"fl-inline\">a+ib=0</span> without conjugating <span class=\"fl-inline\">u</span>, which state would you accidentally recover?</p>",
+    "heading": "Self-check",
+    "kind": "check",
+    "answer": "<p>With real <span class=\"fl-inline\">a=1/\\sqrt2</span> that equation gives <span class=\"fl-inline\">b=i/\\sqrt2</span>. It reproduces <span class=\"fl-inline\">u</span> itself, whose inner product with <span class=\"fl-inline\">u</span> is one. Conjugation is essential for the complex inner product to give a positive norm.</p>"
    }
   ]
  },
@@ -251,6 +295,17 @@ Feynman.add('3-05', 'lessons', [
    {
     "body": "<p>Spin-channel interference enables phase sensing, Ramsey spectroscopy, geometric-phase measurements, coherent control, and qutrit gates.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/3-05T-13-19.webp\" alt=\"Interfering Amplitudes · S · +1 · 0 · -1 · D · when intermediate alternatives are recombined coherently, their phases matter\"></button><figcaption>Channel phases rotate three phasors whose sum determines a final analyzer probability.</figcaption></figure>",
     "heading": "Application"
+   },
+   {
+    "body": "<p>Prepare the spin-one state <span class=\"fl-inline\">(|+z\\rangle+e^{i\\delta}|-z\\rangle)/\\sqrt2</span>. The <span class=\"fl-inline\">z</span> populations stay at <span class=\"fl-inline\">1/2,0,1/2</span>. What does a <span class=\"fl-inline\">0x</span> filter measure? Use the signed overlap row <span class=\"fl-inline\">(-1/\\sqrt2,0,1/\\sqrt2)</span>.</p><p>Multiply each occupied component by its overlap with the output and add.</p><span class=\"fl-display\">\\begin{aligned}\\mathcal A_{0x}&amp;=\\frac{-1+e^{i\\delta}}2,\\\\P_{0x}&amp;=\\frac{2-2\\cos\\delta}{4}=\\sin^2(\\delta/2).\\end{aligned}</span><p>At <span class=\"fl-inline\">\\delta=0</span> the filter transmits nothing. At <span class=\"fl-inline\">\\delta=\\pi</span> every atom passes. Measuring along <span class=\"fl-inline\">x</span> converts the phase difference between the two <span class=\"fl-inline\">z</span> components into a change in population.</p>",
+    "heading": "Worked example - Detecting a phase that population measurements miss",
+    "kind": "example"
+   },
+   {
+    "body": "<p>Randomly choose <span class=\"fl-inline\">\\delta=0</span> or <span class=\"fl-inline\">\\pi</span> with equal probability independently for each atom. What will the zero channel show on average? Would a fixed <span class=\"fl-inline\">\\delta=\\pi/2</span> give the same average?</p>",
+    "heading": "Self-check",
+    "kind": "check",
+    "answer": "<p>Averaging the two probabilities gives <span class=\"fl-inline\">(0+1)/2=1/2</span>. A fixed phase of <span class=\"fl-inline\">\\pi/2</span> also gives <span class=\"fl-inline\">1/2</span>. A calibrated extra phase of <span class=\"fl-inline\">\\pi/2</span> before the analyzer would make the fixed state transmit with certainty while the random preparation would still average to one half.</p>"
    }
   ]
  },
@@ -302,6 +357,17 @@ Feynman.add('3-05', 'lessons', [
    {
     "body": "<p>This machinery generalizes immediately to all finite-level quantum systems, quantum computation, spectroscopy, and angular momentum.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/3-05T-15-20.webp\" alt=\"State Vector Machinery · Preparation · state vector · Operator · matrix action · Measurement · probabilities · state, transformation, and projection form one predictive chain\"></button><figcaption>Preparation vectors, unitary transformations, Hermitian observables, and projections form a complete prediction chain.</figcaption></figure>",
     "heading": "Application"
+   },
+   {
+    "body": "<p>An ideal device <span class=\"fl-inline\">S</span> swaps <span class=\"fl-inline\">|+\\rangle</span> and <span class=\"fl-inline\">|0\\rangle</span> while leaving <span class=\"fl-inline\">|-\\rangle</span> unchanged. A second device <span class=\"fl-inline\">D</span> reverses only the sign of <span class=\"fl-inline\">|0\\rangle</span>. Feed in <span class=\"fl-inline\">(|+\\rangle+|-\\rangle)/\\sqrt2</span>. Does it matter which device acts first?</p><p>Applying <span class=\"fl-inline\">D</span> first leaves the input unchanged. The swap then gives the equal sum of the zero and negative states. Applying the swap first puts an amplitude where the phase plate can act.</p><span class=\"fl-display\">\\begin{aligned}SD|\\psi\\rangle&amp;=(|0\\rangle+|-\\rangle)/\\sqrt2,\\\\DS|\\psi\\rangle&amp;=(-|0\\rangle+|-\\rangle)/\\sqrt2.\\end{aligned}</span><p>The two outputs are orthogonal. A filter matched to the first transmits that state with probability one and rejects the second. The rightmost operator in each product describes the first physical action.</p>",
+    "heading": "Worked example - When the order of two devices can be measured",
+    "kind": "example"
+   },
+   {
+    "body": "<p>Could an ordinary analyzer in the original <span class=\"fl-inline\">+,0,-</span> basis distinguish these two output states? Why was the untouched negative component useful?</p>",
+    "heading": "Self-check",
+    "kind": "check",
+    "answer": "<p>The original analyzer sees the same populations <span class=\"fl-inline\">(0,1/2,1/2)</span> in both cases. The negative component supplies a phase reference. Without it, changing only the sign of a lone zero component would produce a common phase with no observable effect on that state.</p>"
    }
   ]
  },
@@ -353,6 +419,17 @@ Feynman.add('3-05', 'lessons', [
    {
     "body": "<p>Basis changes connect Stern-Gerlach axes, polarization bases, energy and position representations, rotating frames, and quantum-gate descriptions.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/3-05T-17-20.webp\" alt=\"Basis Transform · x · z · state · x&#x27; · z&#x27; · same state · changing basis changes components, not the physical state\"></button><figcaption>A unitary overlap matrix changes state and operator coordinates while preserving physical probabilities.</figcaption></figure>",
     "heading": "Application"
+   },
+   {
+    "body": "<p>Let <span class=\"fl-inline\">P=|+S\\rangle\\langle+S|</span> and express it in a basis <span class=\"fl-inline\">T</span> obtained by rotating the analyzer through <span class=\"fl-inline\">90^\\circ</span> about <span class=\"fl-inline\">y</span>. Using this lesson's table, the <span class=\"fl-inline\">+S</span> column in the new coordinates is <span class=\"fl-inline\">u=(1/2,-1/\\sqrt2,1/2)^{\\mathsf T}</span>. What is the probability of passing <span class=\"fl-inline\">P</span> for an atom prepared in <span class=\"fl-inline\">|0T\\rangle</span>?</p><p>The projector in <span class=\"fl-inline\">T</span> coordinates is <span class=\"fl-inline\">P'=uu^\\dagger</span>. This outer product acts on a column by taking its overlap with <span class=\"fl-inline\">u</span> and multiplying by <span class=\"fl-inline\">u</span>. The zero state in these coordinates is <span class=\"fl-inline\">e_0=(0,1,0)^{\\mathsf T}</span>.</p><span class=\"fl-display\">e_0^\\dagger P'e_0=|u^\\dagger e_0|^2=|-1/\\sqrt2|^2=\\tfrac12.</span><p>Keeping the old diagonal projector while changing the state coordinates would silently select the <span class=\"fl-inline\">+T</span> channel and give zero for a different experiment.</p>",
+    "heading": "Worked example - Transforming a projector along with the state",
+    "kind": "example"
+   },
+   {
+    "body": "<p>Apply the transformed projector twice to the same column without renormalizing between applications. How does the result compare with applying it once?</p>",
+    "heading": "Self-check",
+    "kind": "check",
+    "answer": "<p>Since <span class=\"fl-inline\">u^\\dagger u=1</span>, the product <span class=\"fl-inline\">(uu^\\dagger)(uu^\\dagger)</span> reduces to <span class=\"fl-inline\">uu^\\dagger</span>. The transmitted amplitude and total probability are unchanged on the second ideal selection. This idempotence holds in every orthonormal basis.</p>"
    }
   ]
  },
@@ -404,6 +481,17 @@ Feynman.add('3-05', 'lessons', [
    {
     "body": "<p>Spin-one methods transfer to qutrit computing, three-level spectroscopy, polarization of vector particles, rotational states, and coherent population transfer.</p>",
     "heading": "Application"
+   },
+   {
+    "body": "<p>A particle can occupy three equivalent sites <span class=\"fl-inline\">|1\\rangle,|2\\rangle,|3\\rangle</span>. An ideal collector accepts the symmetric state <span class=\"fl-inline\">|s\\rangle=(|1\\rangle+|2\\rangle+|3\\rangle)/\\sqrt3</span>. A source prepares equal magnitudes with phases <span class=\"fl-inline\">0,2\\pi/3,4\\pi/3</span>. What fraction reaches the collector?</p><p>Write <span class=\"fl-inline\">w=e^{2\\pi i/3}</span>. Each preparation amplitude has magnitude <span class=\"fl-inline\">1/\\sqrt3</span> and each collection overlap is <span class=\"fl-inline\">1/\\sqrt3</span>. The total amplitude is</p><span class=\"fl-display\">\\langle s|\\psi\\rangle=\\frac{1+w+w^2}{3}=0.</span><p>The sum vanishes because <span class=\"fl-inline\">w^3=1</span> and <span class=\"fl-inline\">w\\ne1</span>. Every individual site has a nonzero coupling to the collector, yet the coherent state is completely dark at that output. The argument needs only three orthogonal states and a projection.</p>",
+    "heading": "Worked example - A three-site system with a dark output",
+    "kind": "example"
+   },
+   {
+    "body": "<p>A randomizer now prepares one definite site with equal probability on each run. The site populations are unchanged. What is the new collection probability?</p>",
+    "heading": "Self-check",
+    "kind": "check",
+    "answer": "<p>Each definite site has squared overlap <span class=\"fl-inline\">1/3</span> with the symmetric state. Averaging these three probabilities gives <span class=\"fl-inline\">1/3</span>. The original dark result required the phase relation among the three preparation amplitudes, which the random choice removes.</p>"
    }
   ]
  },
