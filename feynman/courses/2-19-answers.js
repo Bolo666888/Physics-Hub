@@ -402,32 +402,62 @@ Feynman.add('2-19', 'answers', {
  "MCQ-41": {
   "answer": "D",
   "page": 35,
-  "why": "<p>Taylor expansion recovers the ordinary kinetic Lagrangian up to an irrelevant constant.</p>"
+  "why": "<p>The small parameter is the dimensionless ratio <span class=\"fl-inline\">z=v^2/c^2</span>. The expansion <span class=\"fl-inline\">\\sqrt{1-z}=1-z/2+O(z^2)</span> gives</p><span class=\"fl-display\">-mc^2\\sqrt{1-v^2/c^2}=-mc^2+\\tfrac12mv^2+O(mv^4/c^2).</span><p>The overall minus sign makes the leading speed-dependent term positive.</p>",
+  "other": {
+   "A": "<p>The original expression equals <span class=\"fl-inline\">-mc^2</span> at rest, fixing the sign of the constant.</p>",
+   "B": "<p>The derivative of the square root at unit argument gives the missing one half.</p>",
+   "C": "<p>The square root decreases as speed increases. Multiplying by a negative constant makes the Lagrangian increase.</p>"
+  }
  },
  "MCQ-42": {
   "answer": "A",
   "page": 36,
-  "why": "<p>Taylor expansion recovers the ordinary kinetic Lagrangian up to an irrelevant constant.</p>"
+  "why": "<p>When the endpoints in time are fixed, the rest term integrates to <span class=\"fl-inline\">-mc^2(t_2-t_1)</span> on every candidate path. Its variation is zero. Neither the position derivative nor the velocity derivative of this constant affects the mechanical equation.</p>",
+  "other": {
+   "B": "<p>A spatially constant term has zero gradient and supplies no force.</p>",
+   "C": "<p>The rest term has zero velocity derivative. Dropping it cannot alter the canonical momentum.</p>",
+   "D": "<p>Removing a constant leaves the positive coefficient of <span class=\"fl-inline\">v^2</span> unchanged.</p>"
+  }
  },
  "MCQ-43": {
   "answer": "B",
   "page": 36,
-  "why": "<p>Additivity of a local action connects the whole-path statement to segment-by-segment dynamics.</p>"
+  "why": "<p>A test variation supported inside <span class=\"fl-inline\">(a,b)</span> leaves the rest of the action untouched. Stationarity therefore gives</p><span class=\"fl-display\">\\int_a^b\\left(L_q-\\frac{dL_{\\dot q}}{dt}\\right)\\eta\\,dt=0</span><p>for every smooth interior bump. The residual must vanish within that segment. The segment can be placed anywhere inside the full interval.</p>",
+  "other": {
+   "A": "<p>Stationarity constrains the change of the integral. Its numerical value can be nonzero.</p>",
+   "C": "<p>Paths can have different Lagrangians while agreeing at both endpoints.</p>",
+   "D": "<p>The local first-variation argument works for saddles as well as minima.</p>"
+  }
  },
  "MCQ-44": {
   "answer": "A",
   "page": 37,
-  "why": "<p>Additivity of a local action connects the whole-path statement to segment-by-segment dynamics.</p>"
+  "why": "<p>The fixed endpoints specify which histories are compared. Varying the action gives a local equation such as <span class=\"fl-inline\">m\\ddot x=-V'(x)</span>. Given position and velocity at one time, a smooth regular force law can be integrated forward without supplying a final position.</p>",
+  "other": {
+   "B": "<p>The comparison is a mathematical operation used to derive a differential equation. It requires no search carried out by the particle.</p>",
+   "C": "<p>An ordinary mechanical Lagrangian can depend only on the current position, velocity and time.</p>",
+   "D": "<p>The final position can select which solution of the local equation satisfies a boundary-value problem.</p>"
+  }
  },
  "MCQ-45": {
   "answer": "A",
   "page": 38,
-  "why": "<p>Classical stationarity emerges through phase interference, not literal path optimization.</p>"
+  "why": "<p>The action contribution to a real-time path amplitude is a unit complex phase. The ratio of phases for two paths is</p><span class=\"fl-display\">\\frac{e^{iS_2/\\hbar}}{e^{iS_1/\\hbar}}=e^{i(S_2-S_1)/\\hbar}.</span><p>Since action and <span class=\"fl-inline\">\\hbar</span> have the same units, the exponent is dimensionless. An action difference of <span class=\"fl-inline\">\\pi\\hbar</span> puts equal contributions in opposition.</p>",
+  "other": {
+   "B": "<p>A real exponential changes the magnitude instead of providing a unit phase.</p>",
+   "C": "<p>This is a phase angle. Complex amplitudes use its exponential with the imaginary unit.</p>",
+   "D": "<p>This inverse dependence would be singular at zero action and would fail to turn addition of segment actions into multiplication of phases.</p>"
+  }
  },
  "MCQ-46": {
   "answer": "D",
   "page": 39,
-  "why": "<p>Classical stationarity emerges through phase interference, not literal path optimization.</p>"
+  "why": "<p>For a perturbation of size <span class=\"fl-inline\">\\epsilon</span>, neighboring paths typically differ in phase by <span class=\"fl-inline\">\\epsilon\\,\\delta S/\\hbar</span> to first order. Near a stationary path this term vanishes. Rapidly rotating contributions elsewhere tend to cancel under summation, while a neighborhood of nearly equal phases can reinforce.</p>",
+  "other": {
+   "A": "<p>Cancellation is a property of the sum. A single phase factor has unit magnitude.</p>",
+   "B": "<p>A saddle has nearby action values on both sides. Stationary phase depends on derivatives.</p>",
+   "C": "<p>Adding a constant to the action changes its value at the saddle but leaves phase differences unchanged.</p>"
+  }
  },
  "MCQ-47": {
   "answer": "A",

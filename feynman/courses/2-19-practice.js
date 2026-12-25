@@ -483,68 +483,74 @@ Feynman.add('2-19', 'practice', {
   {
    "id": "MCQ-41",
    "page": 15,
-   "prompt": "<p>Which statement about the low-speed relativistic limit is correct?</p>",
+   "prompt": "<p>Which two terms begin the low-speed expansion of <span class=\"fl-inline\">L=-mc^2\\sqrt{1-v^2/c^2}</span>?</p>",
    "choices": [
-    "The relevant integral must vanish numerically on every physical solution, so its units and sign never matter.",
-    "The conclusion follows without specifying any endpoint, boundary, constraint, or admissibility condition.",
-    "The first correction is <i>-mv<sup>2</sup>/2</i>, giving the opposite Newtonian dynamics.",
-    "The square-root Lagrangian becomes <i>-mc<sup>2</sup>+mv<sup>2</sup>/2+..</i>"
-   ]
+    "<span class=\"fl-inline\">mc^2+mv^2/2</span>",
+    "<span class=\"fl-inline\">-mc^2+mv^2</span>",
+    "<span class=\"fl-inline\">-mc^2-mv^2/2</span>",
+    "<span class=\"fl-inline\">-mc^2+mv^2/2</span>"
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-42",
    "page": 15,
-   "prompt": "<p>Which consequence or diagnostic best follows from this statement: The square-root Lagrangian becomes <i>-mc<sup>2</sup>+mv<sup>2</sup>/2+..</i></p>",
+   "prompt": "<p>For a fixed mass and fixed endpoint times, what happens if the term <span class=\"fl-inline\">-mc^2</span> is dropped from the low-speed Lagrangian?</p>",
    "choices": [
-    "The constant rest term does not affect fixed-time equations of motion.",
-    "It permits the integration-by-parts boundary term to be discarded before the boundary data are declared.",
-    "It proves that every stationary history is the unique global minimum among all imaginable paths.",
-    "The first correction is <i>-mv<sup>2</sup>/2</i>, giving the opposite Newtonian dynamics."
-   ]
+    "All actions shift by the same amount and the trajectories stay unchanged.",
+    "Each path acquires a different force.",
+    "The canonical momentum loses a term <span class=\"fl-inline\">mc</span>.",
+    "The kinetic term changes sign."
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-43",
    "page": 15,
-   "prompt": "<p>Which statement about global action and local evolution is correct?</p>",
+   "prompt": "<p>How can a stationarity condition on the whole integral of <span class=\"fl-inline\">L(q,\\dot q,t)</span> determine motion during a short part of the path?</p>",
    "choices": [
-    "The relevant integral must vanish numerically on every physical solution, so its units and sign never matter.",
-    "A variation supported on a short segment yields the same local Euler-Lagrange equation there.",
-    "The conclusion follows without specifying any endpoint, boundary, constraint, or admissibility condition.",
-    "The action law is acausal because the particle must calculate every future path before moving."
-   ]
+    "The action of every short segment must be zero.",
+    "Localized variations test the equation on any interior segment.",
+    "All candidate paths must have the same Lagrangian.",
+    "The action has to be a global minimum."
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-44",
    "page": 15,
-   "prompt": "<p>Which consequence or diagnostic best follows from this statement: A variation supported on a short segment yields the same local Euler-Lagrange equation there.</p>",
+   "prompt": "<p>Does using a fixed final position to derive an equation of motion imply that the particle must receive a signal from that future endpoint?</p>",
    "choices": [
-    "An action formulation does not require a particle to foresee its final endpoint as a physical mechanism.",
-    "It proves that every stationary history is the unique global minimum among all imaginable paths.",
-    "It permits the integration-by-parts boundary term to be discarded before the boundary data are declared.",
-    "The action law is acausal because the particle must calculate every future path before moving."
-   ]
+    "No, the boundary data define a comparison and the resulting law can be local.",
+    "Yes, the particle must compare every future path.",
+    "Yes, because the Lagrangian is necessarily a function of future forces.",
+    "No, because the final position plays no role even in selecting a boundary-value solution."
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-45",
    "page": 15,
-   "prompt": "<p>Which statement about quantum stationary phase is correct?</p>",
+   "prompt": "<p>In a real-time path sum, which factor carries the phase associated with a real classical action <span class=\"fl-inline\">S</span>?</p>",
    "choices": [
-    "Path contributions carry phases proportional to <span class=\"fl-inline\">e^{iS/\\hbar}</span>.",
-    "Quantum mechanics says all nonclassical paths have exactly zero amplitude individually.",
-    "The relevant integral must vanish numerically on every physical solution, so its units and sign never matter.",
-    "The conclusion follows without specifying any endpoint, boundary, constraint, or admissibility condition."
-   ]
+    "<span class=\"fl-inline\">e^{iS/\\hbar}</span>",
+    "<span class=\"fl-inline\">e^{-S/\\hbar}</span>",
+    "<span class=\"fl-inline\">S/\\hbar</span>",
+    "<span class=\"fl-inline\">e^{i\\hbar/S}</span>"
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-46",
    "page": 16,
-   "prompt": "<p>Which consequence or diagnostic best follows from this statement: Path contributions carry phases proportional to <span class=\"fl-inline\">e^{iS/\\hbar}</span>.</p>",
+   "prompt": "<p>In the semiclassical limit, why can a stationary path contribute strongly even when it is a saddle of the action?</p>",
    "choices": [
-    "Quantum mechanics says all nonclassical paths have exactly zero amplitude individually.",
-    "It permits the integration-by-parts boundary term to be discarded before the boundary data are declared.",
-    "It proves that every stationary history is the unique global minimum among all imaginable paths.",
-    "Rapidly varying nonstationary phases largely cancel, while nearby stationary-action phases reinforce in the classical limit."
-   ]
+    "Each individual nonclassical amplitude is exactly zero.",
+    "Its action is the smallest possible number.",
+    "A saddle always has zero action.",
+    "The phases change slowly to first order nearby and can add coherently."
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-47",
