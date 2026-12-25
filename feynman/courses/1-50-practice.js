@@ -483,24 +483,26 @@ Feynman.add('1-50', 'practice', {
   {
    "id": "MCQ-41",
    "page": 12,
-   "prompt": "<p>Parseval's identity in this convention is</p>",
+   "prompt": "<p>A real Fourier series has constant term <span class=\"fl-inline\">a_0</span> and terms <span class=\"fl-inline\">a_n\\cos(n\\omega_0t)+b_n\\sin(n\\omega_0t)</span> for <span class=\"fl-inline\">n\\ge1</span>. Which expression equals <span class=\"fl-inline\">\\langle f^2\\rangle</span> over a period?</p>",
    "choices": [
-    "<i>mean(f<sup>2</sup>)=a<sub>0</sub>+Σ(a<sub>n</sub>+b<sub>n</sub>)</i>",
-    "<i>mean(f<sup>2</sup>)=½a<sub>0</sub><sup>2</sup>+Σ(a<sub>n</sub><sup>2</sup>+b<sub>n</sub><sup>2</sup>)</i>",
-    "<i>mean(f<sup>2</sup>)=0</i> for every periodic <i>f</i>",
-    "<i>mean(f<sup>2</sup>)=a<sub>0</sub><sup>2</sup>+½Σ<sub>n≥1</sub>(a<sub>n</sub><sup>2</sup>+b<sub>n</sub><sup>2</sup>)</i>"
-   ]
+    "<span class=\"fl-inline\">a_0+\\sum_{n\\ge1}(a_n+b_n)</span>",
+    "<span class=\"fl-inline\">\\tfrac12a_0^2+\\sum_{n\\ge1}(a_n^2+b_n^2)</span>",
+    "zero for every periodic <span class=\"fl-inline\">f</span>",
+    "<span class=\"fl-inline\">a_0^2+\\tfrac12\\sum_{n\\ge1}(a_n^2+b_n^2)</span>"
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-42",
    "page": 12,
-   "prompt": "<p>The RMS value of <i>f(t)=6cosω<sub>0</sub>t+8sinω<sub>0</sub>t</i> is</p>",
+   "prompt": "<p>What is the rms value of <span class=\"fl-inline\">f(t)=6\\cos(\\omega_0t)+8\\sin(\\omega_0t)</span> over a complete period?</p>",
    "choices": [
-    "<i>14</i>",
-    "<i>10/√(2)</i>",
-    "<i>10</i>",
-    "<i>√(14)</i>"
-   ]
+    "<span class=\"fl-inline\">14</span>",
+    "<span class=\"fl-inline\">10/\\sqrt2</span>",
+    "<span class=\"fl-inline\">10</span>",
+    "<span class=\"fl-inline\">\\sqrt{14}</span>"
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-43",
@@ -511,62 +513,68 @@ Feynman.add('1-50', 'practice', {
     "must become zero",
     "stays fixed",
     "becomes undefined"
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-44",
    "page": 12,
-   "prompt": "<p>Applying Parseval to the unit square wave gives</p>",
+   "prompt": "<p>Which identity follows directly by applying Parseval to the odd square wave with levels <span class=\"fl-inline\">-1</span> and <span class=\"fl-inline\">+1</span>? Sum over positive odd indices.</p>",
    "choices": [
-    "<i>Σ<sub>n odd</sub>1/n<sup>2</sup>=π<sup>2</sup>/8</i>",
-    "<i>Σ<sub>n odd</sub>1/n=0</i>",
-    "<i>Σ<sub>n odd</sub>n<sup>2</sup>=8/π<sup>2</sup></i>",
-    "<i>Σ<sub>n odd</sub>1/n<sup>2</sup>=1</i>"
-   ]
+    "<span class=\"fl-inline\">\\sum_{n\\ {\\rm odd}}1/n^2=\\pi^2/8</span>",
+    "<span class=\"fl-inline\">\\sum_{n\\ {\\rm odd}}1/n=0</span>",
+    "<span class=\"fl-inline\">\\sum_{n\\ {\\rm odd}}n^2=8/\\pi^2</span>",
+    "<span class=\"fl-inline\">\\sum_{n\\ {\\rm odd}}1/n^2=1</span>"
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-45",
    "page": 13,
-   "prompt": "<p>Applying Parseval to the periodic waveform <i>g(t)=(t-T/2)<sup>2</sup></i> yields</p>",
+   "prompt": "<p>Extend <span class=\"fl-inline\">g(t)=(t-T/2)^2</span> from <span class=\"fl-inline\">0\\le t&lt;T</span> periodically. Which series identity comes directly from squaring its nonconstant Fourier coefficients in Parseval's formula?</p>",
    "choices": [
-    "<i>Σ<sub>n odd</sub>(1)/(n<sup>2</sup>)=(π<sup>2</sup>)/(8)</i>",
-    "<i>Σ<sub>n=1</sub><sup>∞</sup>(1)/(n<sup>4</sup>)=(π<sup>2</sup>)/(6)</i>",
-    "<i>Σ<sub>n=1</sub><sup>∞</sup>(1)/(n<sup>4</sup>)=(π<sup>4</sup>)/(90)</i>",
-    "<i>Σ<sub>n=1</sub><sup>∞</sup>(1)/(n<sup>2</sup>)=(π<sup>4</sup>)/(90)</i>"
-   ]
+    "<span class=\"fl-inline\">\\sum_{n\\ {\\rm odd}}1/n^2=\\pi^2/8</span>",
+    "<span class=\"fl-inline\">\\sum_{n=1}^\\infty1/n^4=\\pi^2/6</span>",
+    "<span class=\"fl-inline\">\\sum_{n=1}^\\infty1/n^4=\\pi^4/90</span>",
+    "<span class=\"fl-inline\">\\sum_{n=1}^\\infty1/n^2=\\pi^4/90</span>"
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-46",
    "page": 13,
-   "prompt": "<p>For voltage <i>v(t)</i> across a resistor <i>R</i>, average power is</p>",
+   "prompt": "<p>Which expression gives the average power dissipated by a voltage <span class=\"fl-inline\">v(t)</span> across a fixed resistor <span class=\"fl-inline\">R</span>?</p>",
    "choices": [
-    "<i>mean(v)/R</i>",
-    "<i>mean(v<sup>2</sup>)/R</i>",
-    "<i>Rmean(v<sup>2</sup>)</i>",
-    "<i>√(mean(v<sup>2</sup>))/R<sup>2</sup></i>"
-   ]
+    "<span class=\"fl-inline\">\\langle v\\rangle/R</span>",
+    "<span class=\"fl-inline\">\\langle v^2\\rangle/R</span>",
+    "<span class=\"fl-inline\">R\\langle v^2\\rangle</span>",
+    "<span class=\"fl-inline\">\\sqrt{\\langle v^2\\rangle}/R^2</span>"
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-47",
    "page": 13,
-   "prompt": "<p>For <i>y=K[x+ε x<sup>2</sup>]</i> driven by <i>x=cosω t</i>, the generated constant shift is called</p>",
+   "prompt": "<p>In <span class=\"fl-inline\">y=K(x+\\epsilon x^2)</span>, take <span class=\"fl-inline\">x=\\cos(\\omega t)</span> and <span class=\"fl-inline\">K\\epsilon\\ne0</span>. What is the process producing the constant output component?</p>",
    "choices": [
     "dispersion",
     "resonance",
     "diffraction",
     "rectification"
-   ]
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-48",
    "page": 13,
-   "prompt": "<p>Multiplying a carrier <i>cosω<sub>c</sub>t</i> by a modulation tone <i>cosω<sub>m</sub>t</i> is equivalently described by spectral lines at</p>",
+   "prompt": "<p>For <span class=\"fl-inline\">0&lt;\\omega_m&lt;\\omega_c</span>, which positive angular frequencies occur in <span class=\"fl-inline\">\\cos(\\omega_ct)\\cos(\\omega_mt)</span>?</p>",
    "choices": [
     "DC only",
-    "only <i>2ω<sub>c</sub></i>",
-    "<i>ω<sub>c</sub>-ω<sub>m</sub></i> and <i>ω<sub>c</sub>+ω<sub>m</sub></i>",
-    "<i>ω<sub>m</sub></i> only"
-   ]
+    "only <span class=\"fl-inline\">2\\omega_c</span>",
+    "<span class=\"fl-inline\">\\omega_c-\\omega_m</span> and <span class=\"fl-inline\">\\omega_c+\\omega_m</span>",
+    "<span class=\"fl-inline\">\\omega_m</span> only"
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-49",
@@ -577,7 +585,8 @@ Feynman.add('1-50', 'practice', {
     "A linear resistor alone always translates radio frequency directly to audio.",
     "An AM receiver must eliminate every difference frequency.",
     "Only mechanical strings can produce modulation."
-   ]
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-50",
@@ -588,7 +597,8 @@ Feynman.add('1-50', 'practice', {
     "Loud audio chains or the ear can create distortion products, and an intense optical field in a nonlinear medium can generate light at <i>2ω</i>.",
     "Nonlinearity removes all audio harmonics and makes optical frequency undefined.",
     "Both effects require the output to remain proportional to input amplitude."
-   ]
+   ],
+   "section": "6"
   },
   {
    "id": "FRQ-01",

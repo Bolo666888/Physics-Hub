@@ -402,7 +402,7 @@ Feynman.add('1-50', 'answers', {
  "MCQ-41": {
   "answer": "D",
   "page": 14,
-  "why": "<p>The constant contributes its full square and each sine-cosine harmonic pair contributes half its squared amplitude.</p><p><b>Transfer check.</b> Test Parseval on a constant plus one cosine to confirm which term receives the factor one half.</p>",
+  "why": "<p>Compute the mean square over a whole period. Products of distinct harmonics average to zero. The constant contributes its full square, while the squared sine and cosine each average to <span class=\"fl-inline\">1/2</span>,</p><span class=\"fl-display\">\\langle f^2\\rangle=a_0^2+\\tfrac12\\sum_{n\\ge1}(a_n^2+b_n^2).</span><p>For <span class=\"fl-inline\">f=3+4\\cos(\\omega_0t)</span> this gives <span class=\"fl-inline\">9+8=17</span>, which also follows by expanding the square directly.</p>",
   "other": {
    "A": "<p>Energy bookkeeping is quadratic, not a signed coefficient sum.</p>",
    "B": "<p>Both the DC and nonzero-harmonic normalizations are reversed.</p>",
@@ -412,7 +412,7 @@ Feynman.add('1-50', 'answers', {
  "MCQ-42": {
   "answer": "B",
   "page": 14,
-  "why": "<p>The harmonic amplitude is <i>√(6<sup>2</sup>+8<sup>2</sup>)=10</i>, and a sinusoid's RMS is amplitude divided by <i>√(2)</i>.</p><p><b>Transfer check.</b> First combine the sine and cosine into a single amplitude, then divide by <i>√(2)</i> for RMS.</p>",
+  "why": "<p>The two terms are in quadrature at the same frequency. The resultant amplitude is <span class=\"fl-inline\">\\sqrt{6^2+8^2}=10</span>. Squaring the waveform and averaging removes the cross term and gives</p><span class=\"fl-display\">\\langle f^2\\rangle=\\frac{6^2+8^2}{2}=50.</span><p>The rms value is <span class=\"fl-inline\">\\sqrt{50}=10/\\sqrt2</span>, about <span class=\"fl-inline\">7.07</span>.</p>",
   "other": {
    "A": "<p>This adds coefficients rather than combining quadratically.</p>",
    "C": "<p>This is peak harmonic amplitude, not RMS.</p>",
@@ -422,7 +422,7 @@ Feynman.add('1-50', 'answers', {
  "MCQ-43": {
   "answer": "C",
   "page": 15,
-  "why": "<p>Parseval contains <i>A<sub>n</sub><sup>2</sup>=a<sub>n</sub><sup>2</sup>+b<sub>n</sub><sup>2</sup></i> but no phase angles.</p><p><b>Transfer check.</b> Rotate one harmonic phase explicitly and verify that its squared coefficient length is unchanged.</p>",
+  "why": "<p>A harmonic of amplitude <span class=\"fl-inline\">A_n</span> has coefficients <span class=\"fl-inline\">A_n\\cos\\phi_n</span> and <span class=\"fl-inline\">A_n\\sin\\phi_n</span>. Their squares sum to <span class=\"fl-inline\">A_n^2</span> for any phase. Its contribution to the mean square is always <span class=\"fl-inline\">A_n^2/2</span>. The mean term also stays fixed, so the waveform can change shape while retaining the same total mean square.</p>",
   "other": {
    "A": "<p>Phase rotation does not add energy.</p>",
    "B": "<p>Nonzero harmonic magnitudes retain positive mean square.</p>",
@@ -432,7 +432,7 @@ Feynman.add('1-50', 'answers', {
  "MCQ-44": {
   "answer": "A",
   "page": 15,
-  "why": "<p>Set mean square one equal to one half the sum of squared amplitudes <i>4/(nπ)</i>.</p><p><b>Transfer check.</b> Insert the square-wave coefficients into Parseval and check that the resulting series is dimensionless.</p>",
+  "why": "<p>For the alternating unit square wave <span class=\"fl-inline\">f^2=1</span> except at the jumps. The nonzero sine coefficients have magnitude <span class=\"fl-inline\">4/(n\\pi)</span> for positive odd <span class=\"fl-inline\">n</span>. Parseval gives</p><span class=\"fl-display\">1=\\frac12\\sum_{n\\ {\\rm odd}}\\left(\\frac4{n\\pi}\\right)^2</span><span class=\"fl-display\">=\\frac8{\\pi^2}\\sum_{n\\ {\\rm odd}}\\frac1{n^2}.</span><p>Multiplying by <span class=\"fl-inline\">\\pi^2/8</span> yields the dimensionless odd reciprocal-square sum.</p>",
   "other": {
    "B": "<p>The harmonic series over odd reciprocals diverges and is not the energy sum.</p>",
    "C": "<p>This reverses and changes the convergent quantity.</p>",
@@ -442,17 +442,17 @@ Feynman.add('1-50', 'answers', {
  "MCQ-45": {
   "answer": "C",
   "page": 15,
-  "why": "<p>The coefficients scale as <i>1/n<sup>2</sup></i>; their squared Parseval contributions therefore produce the reciprocal-fourth-power identity <i>π<sup>4</sup>/90</i>.</p><p><b>Transfer check.</b> For <i>g(t)=(t-T/2)<sup>2</sup></i>, verify <i>a<sub>n</sub> ∝ 1/n<sup>2</sup></i>, compare <i>mean(g<sup>2</sup>)=T<sup>4</sup>/80</i> with Parseval, and check the fourth-power sum.</p>",
+  "why": "<p>Integrate <span class=\"fl-inline\">g</span> and <span class=\"fl-inline\">g^2</span> over <span class=\"fl-inline\">[0,T]</span> and divide by <span class=\"fl-inline\">T</span>. The mean is <span class=\"fl-inline\">a_0=T^2/12</span> and <span class=\"fl-inline\">\\langle g^2\\rangle=T^4/80</span>. Reflection about <span class=\"fl-inline\">T/2</span> eliminates the sine coefficients. With <span class=\"fl-inline\">q=2\\pi n/T</span>, integrating by parts twice gives</p><span class=\"fl-display\">a_n=\\frac2T\\int_0^T g(t)\\cos(qt)\\,dt</span><span class=\"fl-display\">=\\frac4{q^2}=\\frac{T^2}{\\pi^2n^2}.</span><p>The boundary contribution comes from <span class=\"fl-inline\">g'(T)-g'(0)=2T</span>. Subtract the squared mean in Parseval and divide by <span class=\"fl-inline\">T^4</span>,</p><span class=\"fl-display\">\\frac1{80}-\\frac1{144}=\\frac1{2\\pi^4}\\sum_{n=1}^\\infty\\frac1{n^4}.</span><p>The left side is <span class=\"fl-inline\">1/180</span>, so the sum is <span class=\"fl-inline\">\\pi^4/90</span>.</p>",
   "other": {
    "A": "<p>This is the separate identity obtained from the odd square wave.</p>",
-   "B": "<p><i>π<sup>2</sup>/6</i> is the reciprocal-square sum, not the reciprocal-fourth-power sum.</p>",
+   "B": "<p>Each coefficient scales as <span class=\"fl-inline\">1/n^2</span>. Its square gives a fourth-power sum, whereas <span class=\"fl-inline\">\\pi^2/6</span> is the reciprocal-square sum.</p>",
    "D": "<p>This mismatches the power in the summand with the value of the series.</p>"
   }
  },
  "MCQ-46": {
   "answer": "B",
   "page": 15,
-  "why": "<p>Instantaneous power is <i>v<sup>2</sup>/R</i>, and time averaging gives the stated result.</p><p><b>Transfer check.</b> Check the power formula dimensionally: voltage squared divided by resistance has units of watts.</p>",
+  "why": "<p>For a pure resistance, <span class=\"fl-inline\">i(t)=v(t)/R</span>. Multiply voltage and current first, then average,</p><span class=\"fl-display\">P_{\\rm av}=\\langle vi\\rangle=\\frac{\\langle v^2\\rangle}{R}=\\frac{V_{\\rm rms}^2}{R}.</span><p>Volts squared divided by ohms gives watts. A zero-mean alternating voltage still heats the resistor.</p>",
   "other": {
    "A": "<p>Mean voltage is not enough for AC power.</p>",
    "C": "<p>This is the current-form relation applied to voltage.</p>",
@@ -462,7 +462,7 @@ Feynman.add('1-50', 'answers', {
  "MCQ-47": {
   "answer": "D",
   "page": 16,
-  "why": "<p>The square contains a DC term: <i>cos<sup>2</sup>ω t=[1+cos(2ω t)]/2</i>; producing a nonzero average from an alternating input is rectification.</p><p><b>Transfer check.</b> Expand the square and label the zero-frequency term before naming the process rectification.</p>",
+  "why": "<p>The linear term averages to zero, while the square of the input has both a constant and a second harmonic,</p><span class=\"fl-display\">y=K\\cos(\\omega t)+\\frac{K\\epsilon}{2}[1+\\cos(2\\omega t)].</span><p>The nonzero mean <span class=\"fl-inline\">K\\epsilon/2</span> generated from an alternating input is the rectified component.</p>",
   "other": {
    "A": "<p>Dispersion is frequency-dependent propagation, not production of a mean value.</p>",
    "B": "<p>Resonance concerns enhanced response near a natural frequency.</p>",
@@ -472,7 +472,7 @@ Feynman.add('1-50', 'answers', {
  "MCQ-48": {
   "answer": "C",
   "page": 16,
-  "why": "<p>Product-to-sum turns the amplitude-modulated carrier product into lower and upper sidebands at the difference and sum frequencies.</p><p><b>Transfer check.</b> Use product-to-sum and locate the two sidebands symmetrically about the carrier.</p>",
+  "why": "<p>Apply the product identity with <span class=\"fl-inline\">\\omega_\\pm=\\omega_c\\pm\\omega_m</span>,</p><span class=\"fl-display\">\\cos(\\omega_ct)\\cos(\\omega_mt)</span><span class=\"fl-display\">=\\tfrac12[\\cos(\\omega_-t)+\\cos(\\omega_+t)].</span><p>The two lines are equally spaced about the carrier. The pure product contains no separate line at <span class=\"fl-inline\">\\omega_c</span>.</p>",
   "other": {
    "A": "<p>The product of two nonzero-frequency cosines has no DC term unless their frequencies coincide.</p>",
    "B": "<p>That frequency comes from squaring the carrier, not multiplying it by the modulation tone.</p>",
@@ -482,7 +482,7 @@ Feynman.add('1-50', 'answers', {
  "MCQ-49": {
   "answer": "A",
   "page": 16,
-  "why": "<p>Nonlinear multiplication produces sum and difference components; modulation places information around the carrier and detection or mixing can return it to the audio band.</p><p><b>Transfer check.</b> Draw transmitter and receiver frequency blocks and identify where a sum or difference component carries the message.</p>",
+  "why": "<p>A mixer multiplies two inputs. For instance, a <span class=\"fl-inline\">1\\,\\mathrm{kHz}</span> tone and a <span class=\"fl-inline\">100\\,\\mathrm{kHz}</span> carrier produce <span class=\"fl-inline\">99</span> and <span class=\"fl-inline\">101</span> kilohertz. At the receiver, mixing either sideband with the <span class=\"fl-inline\">100\\,\\mathrm{kHz}</span> reference gives a <span class=\"fl-inline\">1\\,\\mathrm{kHz}</span> difference component. Low-pass filtering keeps the recovered message and rejects the high-frequency sums.</p>",
   "other": {
    "B": "<p>A time-invariant linear resistor cannot mix frequencies or translate the carrier to baseband.</p>",
    "C": "<p>The wanted audio is obtained precisely from an appropriate difference or envelope component.</p>",
@@ -492,7 +492,7 @@ Feynman.add('1-50', 'answers', {
  "MCQ-50": {
   "answer": "B",
   "page": 17,
-  "why": "<p>Audio nonlinearities can add harmonics and combination tones, while optical second-harmonic generation converts part of a strong field to twice its frequency.</p><p><b>Transfer check.</b> Compare input and output spectra at several levels: new lines with nonlinear amplitude scaling diagnose harmonic conversion.</p>",
+  "why": "<p>A quadratic response contains <span class=\"fl-inline\">A^2\\cos^2(\\omega t)</span>, which produces a line at <span class=\"fl-inline\">2\\omega</span>. With two inputs the cross term produces their sum and difference frequencies. Audio distortion and optical second-harmonic generation both illustrate these new components. In the weak quadratic regime doubling the drive amplitude quadruples the second-harmonic amplitude, an experimental check on the mechanism.</p>",
   "other": {
    "A": "<p>A perfectly linear device does not create new spectral lines, and nonlinear optics can raise frequency through harmonic generation.</p>",
    "C": "<p>Nonlinearity generally creates organized combination frequencies rather than erasing the spectrum.</p>",
