@@ -578,7 +578,7 @@ Feynman.add('1-07', 'practice', {
    "id": "FRQ-05",
    "page": 16,
    "title": "Designing circular orbits",
-   "prompt": "<p>Use Earth's gravitational parameter <i>μ<sub>⊕</sub>=GM<sub>⊕</sub>=3.9860×10<sup>14</sup> m<sup>3</sup> s<sup>−2</sup></i>. A satellite has circular orbital radius <i>r=7.00×10<sup>6</sup></i></p><p><i>m</i>, measured from Earth's center.</p><p><b>(a) [3 points]</b> Derive and calculate its orbital speed.</p><p><b>(b) [3 points]</b> Calculate its period in minutes.</p><p><b>(c) [3 points]</b> A second satellite orbits at <i>4r</i>. Without redoing the full calculation, determine its speed and period in terms of the first satellite's values, and calculate both numerically.</p><p><b>(d) [3 points]</b> Explain why doubling satellite mass does not change these results and identify one real-world correction omitted by the model.</p>"
+   "prompt": "<p>Use Earth's gravitational parameter <i>μ<sub>⊕</sub>=GM<sub>⊕</sub>=3.9860×10<sup>14</sup> m<sup>3</sup> s<sup>−2</sup></i>. A satellite has circular orbital radius <span class=\"fl-inline\">r=7.00\\times10^6\\,\\mathrm m</span>, measured from Earth's center.</p><p><b>(a) [3 points]</b> Derive and calculate its orbital speed.</p><p><b>(b) [3 points]</b> Calculate its period in minutes.</p><p><b>(c) [3 points]</b> A second satellite orbits at <i>4r</i>. Without redoing the full calculation, determine its speed and period in terms of the first satellite's values, and calculate both numerically.</p><p><b>(d) [3 points]</b> Explain why doubling satellite mass does not change these results and identify one real-world correction omitted by the model.</p>"
   },
   {
    "id": "FRQ-06",
