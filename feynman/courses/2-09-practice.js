@@ -709,7 +709,7 @@ Feynman.add('2-09', 'practice', {
    "id": "FRQ-16",
    "page": 21,
    "title": "Observed cloud charge layers and generator current",
-   "prompt": "<p><b>(a) (3 points)</b> Explain the physical question \"What charge structure must a viable storm generator reproduce?\" and identify the directly measurable quantity.</p><p><b>(b) (3 points)</b> Derive or justify the governing relation for this model from the relevant electrostatic, transport, thermodynamic, or timing principle.</p><p><b>(c) (3 points)</b> Use the chapter evidence to predict how the observed response changes when one controlling input is increased, and state a sign or scaling check.</p><p><b>(d) (3 points)</b> Audit the model's main limitation and propose a measurement that would distinguish it from a plausible alternative.</p>",
+   "prompt": "<p><b>(a) (3 points)</b> What charge structure must a storm generator reproduce? Describe the signal a field meter records during and after a discharge.</p><p><b>(b) (3 points)</b> Model two charge layers a fixed distance <span class=\"fl-inline\">h</span> apart. Relate the change of dipole moment to the transferred charge and derive a mean charging current from the recovery time.</p><p><b>(c) (3 points)</b> Estimate that current for 20 coulombs restored in 5 seconds. What if the charge doubles? For exponential recovery, what fraction of the deficit disappears in one time constant?</p><p><b>(d) (3 points)</b> Explain how changing layer heights could imitate charge recovery. Propose a measurement to distinguish the two effects and to test whether the recovery time fixes the interval between strokes.</p>",
    "section": "4"
   },
   {
