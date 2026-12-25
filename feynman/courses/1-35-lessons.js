@@ -23,7 +23,7 @@ Feynman.add('1-35', 'lessons', [
     "body": "<p>Why is a missing object at the blind spot not evidence of destructive interference?</p>",
     "heading": "Concept Check 1",
     "kind": "check",
-    "answer": "<p>Because the image falls where there are no photoreceptors. The absence is biological sampling, not cancellation of optical fields.</p>"
+    "answer": "<p>The blind spot is where the optic nerve leaves the eye. A small image falling there has no photoreceptors to register it. Shifting your gaze moves the image onto active receptors and makes it visible again, even with the same illumination. Destructive interference would require a relation between optical phases.</p>"
    },
    {
     "body": "<p>Keep four quantities separate in every vision problem:</p><ul><li><b>Radiometric input:</b> physical optical power as a function of wavelength, position, and time.</li><li><b>Receptor excitations:</b> weighted integrals of that spectrum through receptor sensitivities.</li><li><b>Neural representation:</b> combinations, contrasts, adaptation, and temporal filtering.</li><li><b>Reported appearance:</b> a judgment such as same color, brighter, bluer, or more saturated.</li></ul><p>Two experiments can share the same radiometric input and differ in appearance because adaptation or context differs. Conversely, two different spectra can produce the same receptor excitations and therefore match. Confusing these levels is the source of most color-vision misconceptions.</p>",
@@ -154,10 +154,10 @@ Feynman.add('1-35', 'lessons', [
     "kind": "example"
    },
    {
-    "body": "<p>Can two lights at the same ((x,y)) have different perceived brightness?</p>",
+    "body": "<p>Can two lights with the same chromaticity coordinates <span class=\"fl-inline\">(x,y)</span> have different perceived brightness?</p>",
     "heading": "Concept Check 4",
     "kind": "check",
-    "answer": "<p>Yes. Chromaticity normalization removes overall scale; the lights may have different <i>Y</i> values, and adaptation or context may differ.</p>"
+    "answer": "<p>Yes. Multiply the three tristimulus values <span class=\"fl-inline\">X,Y,Z</span> by two. Both <span class=\"fl-inline\">x=X/(X+Y+Z)</span> and <span class=\"fl-inline\">y=Y/(X+Y+Z)</span> stay the same, but luminance <span class=\"fl-inline\">Y</span> doubles. Perceived brightness also depends on the surroundings and the observer’s state of adaptation.</p>"
    }
   ]
  },
@@ -200,7 +200,7 @@ Feynman.add('1-35', 'lessons', [
     "body": "<p>Does the existence of three cone classes imply that the conscious sensation is a mixture of three separately felt colors?</p>",
     "heading": "Concept Check 5",
     "kind": "check",
-    "answer": "<p>No. Receptor dimensionality constrains matches; later opponent and contextual transformations determine the structure of experience.</p>"
+    "answer": "<p>No. Three cone classes give three initial response signals. Later processing can compare signals, for example by taking a difference between two cone responses. A color match constrains the receptor signals without requiring the observer to feel three separate sensations.</p>"
    }
   ]
  },
@@ -243,7 +243,7 @@ Feynman.add('1-35', 'lessons', [
     "body": "<p>If a white patch looks blue in a colored-shadow demonstration, has its spectrum acquired a new blue peak?</p>",
     "heading": "Concept Check 6",
     "kind": "check",
-    "answer": "<p>Not necessarily. The contextual comparison changed while the local illumination could remain spectrally the same.</p>"
+    "answer": "<p>No new blue peak is required. Compare the same test patch against two different surrounds while keeping the light from the patch fixed. Its perceived color can shift with the context. To find out whether the patch’s spectrum changed, measure the light reaching the eye from the patch itself.</p>"
    }
   ]
  },

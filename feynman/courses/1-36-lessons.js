@@ -20,10 +20,10 @@ Feynman.add('1-36', 'lessons', [
     "major": true
    },
    {
-    "body": "<p>If reversing a black-and-white disc reverses an apparent hue, which changed: the spectrum of the lamp or the temporal sequence at the retina?</p>",
+    "body": "<p>A spinning black-and-white disk appears to change hue when its rotation reverses under a steady lamp. What changed in the light stimulus at a fixed retinal location?</p>",
     "heading": "Concept Check 1",
     "kind": "check",
-    "answer": "<p>The temporal sequence changed. The sensation exposes processing dynamics.</p>"
+    "answer": "<p>Reversal changes the order and timing of the light and dark intervals. It leaves the lamp’s spectrum unchanged. Visual responses take time to build up and decay, so two sequences with the same mean light level can generate different responses.</p>"
    },
    {
     "body": "<p>Color matching supports three receptor dimensions for a typical observer, but later neural signals need not carry raw L-, M-, and S-cone excitations. Useful combinations include a luminance-like channel <i>L+M</i>, a red-green-like channel <i>L-M</i>, and a blue-yellow-like channel comparing S input with an L-plus-M combination. A schematic linear model is</p><span class=\"fl-display\">Y=L+M,\\quad  R_G=L-M,\\quad  B_Y=S-k(L+M)</span><p>where <i>k</i> depends on normalization and circuitry. Real pathways contain multiple cell types, nonlinearities, adaptation, spatial receptive fields, and cortical transformations. The equations are a conceptual coordinate change, not a wiring diagram for every neuron.</p><p>Opponent organization helps explain why a steady red field can produce a greenish aftereffect and why ordinary experience includes red-green and blue-yellow axes. It also demonstrates a key distinction: number of receptor classes, number of neural channels, and number of phenomenological categories are different questions.</p>",
@@ -44,7 +44,7 @@ Feynman.add('1-36', 'lessons', [
     "body": "<p>Does locating an opponent signal in the retina solve conscious color experience?</p>",
     "heading": "Concept Check 2",
     "kind": "check",
-    "answer": "<p>No. It explains an early representation and constrains later processing, but conscious scene interpretation involves broader networks.</p>"
+    "answer": "<p>No. An opponent signal shows one way that retinal circuits compare inputs. It constrains what later stages receive. Explaining how the same local input appears in two different scenes also requires an account of how the visual system uses surrounding information.</p>"
    }
   ]
  },
