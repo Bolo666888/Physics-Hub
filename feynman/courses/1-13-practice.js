@@ -608,7 +608,7 @@ Feynman.add('1-13', 'practice', {
    "id": "FRQ-10",
    "page": 17,
    "title": "Energy landscape and turning points",
-   "prompt": "<p>A one-dimensional particle has</p><span class=\"fl-display\">U(x)=ax^4-bx^2</span><p>with <i>a=1.0 J/m<sup>4</sup></i>, <i>b=4.0 J/m<sup>2</sup></i>, and total energy <i>E=0</i>.</p><p><b>(a)</b> Find equilibrium positions from <i>dU/dx=0</i>. [2 points]</p><p><b>(b)</b> Classify each equilibrium using curvature. [3 points]</p><p><b>(c)</b> Find every position where <i>U=E</i>, and distinguish ordinary turning points from the separatrix equilibrium. [3 points]</p><p><b>(d)</b> Describe the allowed regions, explain the motion for release near either minimum, and discuss how adding a constant to <i>U</i> changes the plotted values but not the dynamics. [4 points]</p>"
+   "prompt": "<p>A one-dimensional particle has</p><span class=\"fl-display\">U(x)=ax^4-bx^2</span><p>with <i>a=1.0 J/m<sup>4</sup></i>, <i>b=4.0 J/m<sup>2</sup></i>, and total energy <i>E=0</i>.</p><p><b>(a)</b> Find equilibrium positions from <i>dU/dx=0</i>. [2 points]</p><p><b>(b)</b> Classify each equilibrium using curvature. [3 points]</p><p><b>(c)</b> Find every position where <i>U=E</i>, and distinguish ordinary turning points from the separatrix equilibrium. [3 points]</p><p><b>(d)</b> Describe the allowed regions at <span class=\"fl-inline\">E=0</span>, then consider a separate release from rest slightly away from either minimum. Explain that motion, and discuss how adding a constant to <i>U</i> changes the plotted values but not the dynamics. [4 points]</p>"
   },
   {
    "id": "FRQ-11",
@@ -626,7 +626,7 @@ Feynman.add('1-13', 'practice', {
    "id": "FRQ-13",
    "page": 18,
    "title": "Collapse and a complete energy chain",
-   "prompt": "<p>An isolated model cloud changes gravitational potential energy from <i>-1.0×10<sup>31</sup> J</i> to <i>-4.5×10<sup>31</sup> J</i>. Bulk kinetic energy increases by <i>1.2×10<sup>31</sup> J</i>, and <i>0.8×10<sup>31</sup> J</i> leaves as radiation.</p><p><b>(a)</b> Find <i>Δ U</i>. [2 points]</p><p><b>(b)</b> Determine the change in internal energy of the remaining matter. [3 points]</p><p><b>(c)</b> Write and verify a complete energy balance including outgoing radiation. [3 points]</p><p><b>(d)</b> Explain how answers differ for matter-only, matter-plus-radiation, and complete isolated-system boundaries, and identify two omitted physical processes. [4 points]</p>"
+   "prompt": "<p>A model cloud contracts with no incoming energy, external work or mass loss. Its gravitational potential energy changes from <i>-1.0×10<sup>31</sup> J</i> to <i>-4.5×10<sup>31</sup> J</i>. Bulk kinetic energy increases by <i>1.2×10<sup>31</sup> J</i>, and <i>0.8×10<sup>31</sup> J</i> leaves as radiation.</p><p><b>(a)</b> Find <i>Δ U</i>. [2 points]</p><p><b>(b)</b> Determine the change in internal energy of the remaining matter. [3 points]</p><p><b>(c)</b> Write and verify a complete energy balance including outgoing radiation. [3 points]</p><p><b>(d)</b> Explain how answers differ for matter-only, matter-plus-radiation, and complete isolated-system boundaries, and identify two omitted physical processes. [4 points]</p>"
   },
   {
    "id": "FRQ-14",
