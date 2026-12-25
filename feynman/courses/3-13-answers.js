@@ -42,41 +42,41 @@ Feynman.add('3-13', 'answers', {
  "MCQ-05": {
   "answer": "D",
   "page": 4,
-  "why": "<p>A reciprocal-lattice shift multiplies each integer-site phase by one. Deeper check: Verify the choice directly in the difference equation and test the nearest band edge or zero-defect limit.</p>",
+  "why": "<p>The extra phase at site <span class=\"fl-inline\">n</span> is <span class=\"fl-inline\">e^{i\\Delta k\\,nb}</span>. For <span class=\"fl-inline\">\\Delta k=2\\pi/b</span> it equals one for <b>every</b> integer <span class=\"fl-inline\">n</span>. A half-sized shift instead gives <span class=\"fl-inline\">(-1)^n</span> and changes the relative sign of neighboring amplitudes.</p>",
   "other": {
-   "A": "<p>A shift by <i>π/b</i> changes each site phase by <i>-1</i> and reaches the opposite band edge. A reciprocal-lattice shift multiplies each integer-site phase by one.</p>",
-   "B": "<p>Doubling <i>k</i> is not a reciprocal translation except at isolated special values. A reciprocal-lattice shift multiplies each integer-site phase by one.</p>",
-   "C": "<p>Adding <i>b</i> to <i>k</i> is dimensionally invalid because <i>b</i> has units of length. A reciprocal-lattice shift multiplies each integer-site phase by one.</p>"
+   "A": "<p>An extra phase <span class=\"fl-inline\">\\pi</span> per step multiplies site <span class=\"fl-inline\">n</span> by <span class=\"fl-inline\">(-1)^n</span>. It preserves the even sites and flips the odd ones.</p>",
+   "B": "<p>Doubling <i>k</i> is not a reciprocal translation except at isolated special values.</p>",
+   "C": "<p>Adding <i>b</i> to <i>k</i> is dimensionally invalid because <i>b</i> has units of length.</p>"
   }
  },
  "MCQ-06": {
   "answer": "C",
   "page": 4,
-  "why": "<p>The band edges are <i>E<sub>0</sub>-2A</i> and <i>E<sub>0</sub>+2A</i>. Deeper check: Verify the choice directly in the difference equation and test the nearest band edge or zero-defect limit.</p>",
+  "why": "<p>The cosine ranges from <span class=\"fl-inline\">-1</span> to <span class=\"fl-inline\">+1</span>. The on-site energy shifts both extrema equally and cancels in their difference.</p><span class=\"fl-display\">W=(E_0+2A)-(E_0-2A)=4A.</span><p>This is the full infinite-chain width. An odd finite ring can miss the upper extremum.</p>",
   "other": {
-   "A": "<p><i>2A</i> is the half-width from <i>E<sub>0</sub></i> to one edge, not the full edge-to-edge span. The band edges are <i>E<sub>0</sub>-2A</i> and <i>E<sub>0</sub>+2A</i>.</p>",
-   "B": "<p><i>A A</i> omits the two-neighbor contributions at both extrema. The band edges are <i>E<sub>0</sub>-2A</i> and <i>E<sub>0</sub>+2A</i>.</p>",
-   "D": "<p><i>8A 8A</i> doubles the actual separation between <i>E<sub>0</sub>-2A</i> and <i>E<sub>0</sub>+2A</i>. The band edges are <i>E<sub>0</sub>-2A</i> and <i>E<sub>0</sub>+2A</i>.</p>"
+   "A": "<p><i>2A</i> is the half-width from <i>E<sub>0</sub></i> to one edge, not the full edge-to-edge span.</p>",
+   "B": "<p>The hopping strength alone omits the two neighbors and the change of sign between the extrema.</p>",
+   "D": "<p>The separation already counts the excursions above and below <span class=\"fl-inline\">E_0</span>. Doubling that separation counts them twice.</p>"
   }
  },
  "MCQ-07": {
   "answer": "C",
   "page": 5,
-  "why": "<p>Packet velocity is ℏ<i><sup>−1</sup>dE/dk</i>. Deeper check: Verify the choice directly in the difference equation and test the nearest band edge or zero-defect limit.</p>",
+  "why": "<p>The envelope follows the slope of <span class=\"fl-inline\">\\omega(k)=E(k)/\\hbar</span>. Differentiate the band energy, keeping the lattice spacing <span class=\"fl-inline\">b</span> from the chain rule.</p><span class=\"fl-display\">v_g=\\frac1\\hbar\\frac{d}{dk}\\big[E_0-2A\\cos(kb)\\big]=\\frac{2Ab}{\\hbar}\\sin(kb).</span><p>The result reverses sign under <span class=\"fl-inline\">k\\to-k</span> and has units of length per time.</p>",
   "other": {
-   "A": "<p><i>E/(</i>ℏ <i>k)</i> is a phase velocity and does not track a narrow packet envelope. Packet velocity is ℏ<i><sup>−1</sup>dE/dk</i>.</p>",
-   "B": "<p>Differentiating the cosine gives a sine and supplies the missing factor <i>b</i>. Packet velocity is ℏ<i><sup>−1</sup>dE/dk</i>.</p>",
-   "D": "<p>That expression is neither the exact derivative nor dimensionally a velocity over the full zone. Packet velocity is ℏ<i><sup>−1</sup>dE/dk</i>.</p>"
+   "A": "<p><i>E/(</i>ℏ <i>k)</i> is a phase velocity and does not track a narrow packet envelope.</p>",
+   "B": "<p>Differentiating the cosine gives a sine and supplies the missing factor <i>b</i>.</p>",
+   "D": "<p>That expression is neither the exact derivative nor dimensionally a velocity over the full zone.</p>"
   }
  },
  "MCQ-08": {
   "answer": "D",
   "page": 5,
-  "why": "<p>Matching <i>Ab<sup>2</sup>k<sup>2</sup></i> to ℏ<i><sup>2</sup>k<sup>2</sup>/(2m<sup>*</sup>)</i> fixes the expression. Deeper check: Verify the choice directly in the difference equation and test the nearest band edge or zero-defect limit.</p>",
+  "why": "<p>Expand <span class=\"fl-inline\">\\cos(kb)</span> through second order about <span class=\"fl-inline\">k=0</span>. The energy measured up from the minimum is</p><span class=\"fl-display\">E-E_{\\min}\\simeq Ab^2k^2=\\frac{\\hbar^2k^2}{2m^*}.</span><p>Thus <span class=\"fl-inline\">m^*=\\hbar^2/(2Ab^2)</span>. Stronger hopping increases the curvature and reduces the mass.</p>",
   "other": {
-   "A": "<p><i>2Ab<sup>2</sup>/</i>ℏ<i><sup>2</sup></i> is the inverse mass, not the mass. Matching <i>Ab<sup>2</sup>k<sup>2</sup></i> to ℏ<i><sup>2</sup>k<sup>2</sup>/(2m<sup>*</sup>)</i> fixes the expression.</p>",
-   "B": "<p><i>m<sup>*</sup>=2A/b<sup>2</sup> 2A/b<sup>2</sup></i> does not have mass units and omits ℏ. Matching <i>Ab<sup>2</sup>k<sup>2</sup></i> to ℏ<i><sup>2</sup>k<sup>2</sup>/(2m<sup>*</sup>)</i> fixes the expression.</p>",
-   "C": "<p>ℏ<i>/(Ab)</i> has time per length rather than mass units. Matching <i>Ab<sup>2</sup>k<sup>2</sup></i> to ℏ<i><sup>2</sup>k<sup>2</sup>/(2m<sup>*</sup>)</i> fixes the expression.</p>"
+   "A": "<p><i>2Ab<sup>2</sup>/</i>ℏ<i><sup>2</sup></i> is the inverse mass, not the mass.</p>",
+   "B": "<p>The units of <span class=\"fl-inline\">A/b^2</span> are mass per time squared. Matching the coefficient of <span class=\"fl-inline\">k^2</span> requires a factor of <span class=\"fl-inline\">\\hbar^2</span>.</p>",
+   "C": "<p>ℏ<i>/(Ab)</i> has time per length rather than mass units.</p>"
   }
  },
  "MCQ-09": {
@@ -292,41 +292,41 @@ Feynman.add('3-13', 'answers', {
  "MCQ-30": {
   "answer": "A",
   "page": 13,
-  "why": "<p>A reciprocal-lattice shift multiplies each integer-site phase by one. Deeper check: Verify the choice directly in the difference equation and test the nearest band edge or zero-defect limit.</p>",
+  "why": "<p>Closing the ring requires <span class=\"fl-inline\">e^{ikNb}=1</span>, so <span class=\"fl-inline\">k_m=2\\pi m/(Nb)</span>. Increasing <span class=\"fl-inline\">m</span> by <span class=\"fl-inline\">N</span> adds one reciprocal lattice vector <span class=\"fl-inline\">2\\pi/b</span>. Hence <span class=\"fl-inline\">m=0,\\ldots,N-1</span> supplies exactly <span class=\"fl-inline\">N</span> different patterns.</p>",
   "other": {
-   "B": "<p>An <i>N</i>-dimensional site space supplies only <i>N</i> independent translation eigenvectors. A reciprocal-lattice shift multiplies each integer-site phase by one.</p>",
-   "C": "<p>Two <i>k</i> values suffice only for a two-site ring, not arbitrary <i>N</i>. A reciprocal-lattice shift multiplies each integer-site phase by one.</p>",
-   "D": "<p>Equivalent sites do not collapse the Hilbert space; translation symmetry organizes its <i>N</i> states. A reciprocal-lattice shift multiplies each integer-site phase by one.</p>"
+   "B": "<p>An <i>N</i>-dimensional site space supplies only <i>N</i> independent translation eigenvectors.</p>",
+   "C": "<p>Two <i>k</i> values suffice only for a two-site ring, not arbitrary <i>N</i>.</p>",
+   "D": "<p>Equivalent sites do not collapse the Hilbert space; translation symmetry organizes its <i>N</i> states.</p>"
   }
  },
  "MCQ-31": {
   "answer": "C",
   "page": 13,
-  "why": "<p>The band edges are <i>E<sub>0</sub>-2A</i> and <i>E<sub>0</sub>+2A</i>. Deeper check: Verify the choice directly in the difference equation and test the nearest band edge or zero-defect limit.</p>",
+  "why": "<p>Both extrema move toward the unchanged center because <span class=\"fl-inline\">E(k)-E_0=-2A\\cos(kb)</span>. Halving <span class=\"fl-inline\">A</span> halves each energy offset and reduces the width from <span class=\"fl-inline\">4A</span> to <span class=\"fl-inline\">2A</span>. In the zero-hopping limit all site energies coincide.</p>",
   "other": {
-   "A": "<p>Changing <i>A</i> changes curvature and width, not merely the common band center. The band edges are <i>E<sub>0</sub>-2A</i> and <i>E<sub>0</sub>+2A</i>.</p>",
-   "B": "<p>Because the width is <i>4A</i>, reducing <i>A</i> cannot widen the band. The band edges are <i>E<sub>0</sub>-2A</i> and <i>E<sub>0</sub>+2A</i>.</p>",
-   "D": "<p>The <i>N</i> stationary states remain; their energies become degenerate when <i>A→0</i>. The band edges are <i>E<sub>0</sub>-2A</i> and <i>E<sub>0</sub>+2A</i>.</p>"
+   "A": "<p>Changing <i>A</i> changes curvature and width, not merely the common band center.</p>",
+   "B": "<p>Because the width is <i>4A</i>, reducing <i>A</i> cannot widen the band.</p>",
+   "D": "<p>The <i>N</i> stationary states remain; their energies become degenerate when <i>A→0</i>.</p>"
   }
  },
  "MCQ-32": {
   "answer": "C",
   "page": 13,
-  "why": "<p>Packet velocity is ℏ<i><sup>−1</sup>dE/dk</i>. Deeper check: Verify the choice directly in the difference equation and test the nearest band edge or zero-defect limit.</p>",
+  "why": "<p>In the first zone <span class=\"fl-inline\">-\\pi\\le kb\\le\\pi</span> the speed is <span class=\"fl-inline\">(2Ab/\\hbar)|\\sin(kb)|</span>. Its maximum occurs where the sine has magnitude one, at <span class=\"fl-inline\">kb=\\pm\\pi/2</span>. The two packets move in opposite directions at equal speed.</p>",
   "other": {
-   "A": "<p>At both edges <i>sin(kb)=0</i>, so neither edge gives the maximum speed. Packet velocity is ℏ<i><sup>−1</sup>dE/dk</i>.</p>",
-   "B": "<p>At <i>k=0</i> the lower-edge group velocity vanishes. Packet velocity is ℏ<i><sup>−1</sup>dE/dk</i>.</p>",
-   "D": "<p><i>sin(kb)</i> varies across the zone, so the speed cannot be uniform. Packet velocity is ℏ<i><sup>−1</sup>dE/dk</i>.</p>"
+   "A": "<p>At both edges <i>sin(kb)=0</i>, so neither edge gives the maximum speed.</p>",
+   "B": "<p>At <i>k=0</i> the lower-edge group velocity vanishes.</p>",
+   "D": "<p><i>sin(kb)</i> varies across the zone, so the speed cannot be uniform.</p>"
   }
  },
  "MCQ-33": {
   "answer": "D",
   "page": 14,
-  "why": "<p>Matching <i>Ab<sup>2</sup>k<sup>2</sup></i> to ℏ<i><sup>2</sup>k<sup>2</sup>/(2m<sup>*</sup>)</i> fixes the expression. Deeper check: Verify the choice directly in the difference equation and test the nearest band edge or zero-defect limit.</p>",
+  "why": "<p>Differentiating twice gives <span class=\"fl-inline\">d^2E/dk^2=2Ab^2\\cos(kb)</span>. At the upper edge <span class=\"fl-inline\">kb=\\pi</span> this becomes <span class=\"fl-inline\">-2Ab^2</span>. A small displacement in either direction lowers the energy, as a maximum requires.</p>",
   "other": {
-   "A": "<p>The upper cosine-band edge has negative second derivative for <i>A&gt;0</i>. Matching <i>Ab<sup>2</sup>k<sup>2</sup></i> to ℏ<i><sup>2</sup>k<sup>2</sup>/(2m<sup>*</sup>)</i> fixes the expression.</p>",
-   "B": "<p>Curvature vanishes only at inflection points, not throughout the band. Matching <i>Ab<sup>2</sup>k<sup>2</sup></i> to ℏ<i><sup>2</sup>k<sup>2</sup>/(2m<sup>*</sup>)</i> fixes the expression.</p>",
-   "C": "<p>A real Hermitian band has real curvature; no imaginary mass is required. Matching <i>Ab<sup>2</sup>k<sup>2</sup></i> to ℏ<i><sup>2</sup>k<sup>2</sup>/(2m<sup>*</sup>)</i> fixes the expression.</p>"
+   "A": "<p>The upper cosine-band edge has negative second derivative for <i>A&gt;0</i>.</p>",
+   "B": "<p>Curvature vanishes only at inflection points, not throughout the band.</p>",
+   "C": "<p>A real Hermitian band has real curvature; no imaginary mass is required.</p>"
   }
  },
  "MCQ-34": {

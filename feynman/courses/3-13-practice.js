@@ -51,46 +51,50 @@ Feynman.add('3-13', 'practice', {
   {
    "id": "MCQ-05",
    "page": 5,
-   "prompt": "<p>Which shift in <i>k</i> labels the same site-amplitude pattern?</p>",
+   "prompt": "<p>Which change in <span class=\"fl-inline\">k</span> leaves the Bloch pattern unchanged at every lattice site for arbitrary <span class=\"fl-inline\">k</span>?</p>",
    "choices": [
-    "A half-zone shift <i>k→ k+π/b</i>, which reverses alternating site phases",
-    "<i>k→2k</i> for every <i>k</i>",
-    "<i>k→ k+b</i>",
-    "<i>k→ k+2π/b</i>"
-   ]
+    "<span class=\"fl-inline\">k\\to k+\\pi/b</span>",
+    "<span class=\"fl-inline\">k\\to2k</span>",
+    "<span class=\"fl-inline\">k\\to k+b</span>",
+    "<span class=\"fl-inline\">k\\to k+2\\pi/b</span>"
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-06",
    "page": 5,
-   "prompt": "<p>What is the width of the cosine band for <i>A&gt;0</i>?</p>",
+   "prompt": "<p>What is the full width of the infinite-chain cosine band for <span class=\"fl-inline\">A&gt;0</span>?</p>",
    "choices": [
-    "<i>2A</i>, only the distance from the band center to one edge",
-    "<i>A</i>",
-    "<i>4A</i>",
-    "<i>8A</i>"
-   ]
+    "<span class=\"fl-inline\">2A</span>",
+    "<span class=\"fl-inline\">A</span>",
+    "<span class=\"fl-inline\">4A</span>",
+    "<span class=\"fl-inline\">8A</span>"
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-07",
    "page": 5,
-   "prompt": "<p>What is the exact group velocity?</p>",
+   "prompt": "<p>What is the exact group velocity for <span class=\"fl-inline\">E(k)=E_0-2A\\cos(kb)</span>?</p>",
    "choices": [
-    "The phase-velocity expression <i>E/(</i>ℏ <i>k)</i>, which is not the packet speed",
-    "<i>(2A/</i>ℏ<i>)cos(kb)</i>",
-    "<i>(2Ab/</i>ℏ<i>)sin(kb)</i>",
-    "<i>Ab<sup>2</sup>k/</i>ℏ<i><sup>2</sup></i> at every <i>k</i>"
-   ]
+    "<span class=\"fl-inline\">E/(\\hbar k)</span>",
+    "<span class=\"fl-inline\">(2A/\\hbar)\\cos(kb)</span>",
+    "<span class=\"fl-inline\">(2Ab/\\hbar)\\sin(kb)</span>",
+    "<span class=\"fl-inline\">Ab^2k/\\hbar^2</span>"
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-08",
    "page": 5,
-   "prompt": "<p>What is the effective mass near the lower band edge?</p>",
+   "prompt": "<p>For positive <span class=\"fl-inline\">A</span>, what effective mass describes the bottom of the cosine band?</p>",
    "choices": [
-    "The reciprocal expression <i>2Ab<sup>2</sup>/</i>ℏ<i><sup>2</sup></i>, which has inverse-mass units",
-    "<i>m<sup>*</sup>=2A/b<sup>2</sup></i>",
-    "<i>m<sup>*</sup>=</i>ℏ<i>/(Ab)</i>",
-    "<i>m<sup>*</sup>=</i>ℏ<i><sup>2</sup>/(2Ab<sup>2</sup>)</i>"
-   ]
+    "<span class=\"fl-inline\">2Ab^2/\\hbar^2</span>",
+    "<span class=\"fl-inline\">2A/b^2</span>",
+    "<span class=\"fl-inline\">\\hbar/(Ab)</span>",
+    "<span class=\"fl-inline\">\\hbar^2/(2Ab^2)</span>"
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-09",
@@ -330,46 +334,50 @@ Feynman.add('3-13', 'practice', {
   {
    "id": "MCQ-30",
    "page": 10,
-   "prompt": "<p>How many inequivalent <i>k</i> values occur on an <i>N</i>-site periodic ring?</p>",
+   "prompt": "<p>How many inequivalent wave numbers occur on a periodic ring of <span class=\"fl-inline\">N</span> sites with one orbital per site?</p>",
    "choices": [
-    "<i>N</i> values in one Brillouin zone.",
-    "Infinitely many independent values despite only <i>N</i> basis states.",
-    "Two values for every <i>N</i>.",
-    "One value because all sites are equivalent."
-   ]
+    "<span class=\"fl-inline\">N</span>",
+    "Infinitely many",
+    "Two for every <span class=\"fl-inline\">N</span>",
+    "One for every <span class=\"fl-inline\">N</span>"
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-31",
    "page": 10,
-   "prompt": "<p>If <i>A</i> decreases while <i>E<sub>0</sub></i> stays fixed, what happens to the band?</p>",
+   "prompt": "<p>If the positive hopping strength <span class=\"fl-inline\">A</span> decreases at fixed <span class=\"fl-inline\">E_0</span>, what happens to the cosine band?</p>",
    "choices": [
     "It translates without changing width.",
     "It becomes wider.",
     "It narrows about <i>E<sub>0</sub></i>.",
     "It loses all stationary states."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-32",
    "page": 10,
-   "prompt": "<p>Where is its magnitude maximal?</p>",
+   "prompt": "<p>In the first Brillouin zone of the nearest-neighbor chain, where is the magnitude of the group velocity maximal?</p>",
    "choices": [
-    "At both band edges where the sine vanishes.",
-    "Only at <i>k=0</i>.",
-    "At <i>|kb|=π/2</i>.",
-    "At every <i>k</i> equally."
-   ]
+    "At both band edges",
+    "Only at <span class=\"fl-inline\">k=0</span>",
+    "At <span class=\"fl-inline\">|kb|=\\pi/2</span>",
+    "At every <span class=\"fl-inline\">k</span> equally"
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-33",
    "page": 10,
-   "prompt": "<p>What is the sign of curvature near the upper edge?</p>",
+   "prompt": "<p>For <span class=\"fl-inline\">A&gt;0</span>, what is the sign of the energy curvature <span class=\"fl-inline\">d^2E/dk^2</span> near the upper edge of the cosine band?</p>",
    "choices": [
     "Positive with the same lower-edge value.",
     "Exactly zero over the whole band.",
     "Imaginary.",
     "Negative."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-34",
