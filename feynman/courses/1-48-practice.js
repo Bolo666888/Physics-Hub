@@ -688,25 +688,29 @@ Feynman.add('1-48', 'practice', {
    "id": "FRQ-13",
    "page": 17,
    "title": "Relativistic quantum packet",
-   "prompt": "<p>A free particle has total energy <i>E=5mc<sup>2</sup>/3</i>. Use <i>E<sup>2</sup>=p<sup>2</sup>c<sup>2</sup>+m<sup>2</sup>c<sup>4</sup></i>, <i>E=</i>ℏ<i>ω</i>, and <i>p=</i>ℏ <i>k</i>.</p><p><b>(a) (3 points)</b> Find <i>pc/E</i> and the classical speed <i>v/c</i>.</p><p><b>(b) (3 points)</b> Derive <i>v<sub>g</sub>=c<sup>2</sup>p/E</i> from the dispersion relation.</p><p><b>(c) (3 points)</b> Find <i>v<sub>p</sub>/c</i> and verify <i>v<sub>p</sub>v<sub>g</sub>=c<sup>2</sup></i>.</p><p><b>(d) (3 points)</b> Explain why the plane-wave phase does not localize the particle.</p>"
+   "prompt": "<p>A massive free particle has total energy <span class=\"fl-inline\">E=5mc^2/3</span>. Let <span class=\"fl-inline\">p&gt;0</span> be the momentum magnitude and choose the propagation axis along it. Use <span class=\"fl-inline\">E^2=p^2c^2+m^2c^4</span>, <span class=\"fl-inline\">E=\\hbar\\omega</span> and <span class=\"fl-inline\">p=\\hbar k</span>.</p><p><b>(a) (3 points)</b> Find <i>pc/E</i> and the classical speed <i>v/c</i>.</p><p><b>(b) (3 points)</b> Derive <i>v<sub>g</sub>=c<sup>2</sup>p/E</i> from the dispersion relation.</p><p><b>(c) (3 points)</b> Find <i>v<sub>p</sub>/c</i> and verify <i>v<sub>p</sub>v<sub>g</sub>=c<sup>2</sup></i>.</p><p><b>(d) (3 points)</b> Explain why the plane-wave phase does not localize the particle.</p>",
+   "section": "5"
   },
   {
    "id": "FRQ-14",
    "page": 17,
    "title": "Nonrelativistic packet limit",
-   "prompt": "<p>For momenta much smaller than <i>mc</i>, expand the positive relativistic energy and discuss a free quantum packet.</p><p><b>(a) (3 points)</b> Obtain the leading rest and kinetic energy terms.</p><p><b>(b) (3 points)</b> Translate the kinetic term into a dispersion relation after removing the common rest-energy phase.</p><p><b>(c) (3 points)</b> Find group velocity and curvature.</p><p><b>(d) (3 points)</b> Explain packet spreading and the tradeoff between position and momentum localization.</p>"
+   "prompt": "<p>Take a free particle with <span class=\"fl-inline\">m&gt;0</span> and <span class=\"fl-inline\">|p|\\ll mc</span>. Expand the positive relativistic energy and discuss a one-dimensional quantum packet.</p><p><b>(a) (3 points)</b> Obtain the leading rest and kinetic energy terms.</p><p><b>(b) (3 points)</b> Translate the kinetic term into a dispersion relation after removing the common rest-energy phase.</p><p><b>(c) (3 points)</b> Find group velocity and curvature.</p><p><b>(d) (3 points)</b> Explain packet spreading and the tradeoff between position and momentum localization.</p>",
+   "section": "5"
   },
   {
    "id": "FRQ-15",
    "page": 17,
    "title": "Three-dimensional plane-wave verification",
-   "prompt": "<p>A scalar field is <i>u=A</i><span class=\"fl-inline\">e^{i(\\mathbf{k}\\cdot\\mathbf{r}-\\omega t)}</span> with <b><i>k</i></b> <i>=(2,-2,1) m<sup>−1</sup></i> in a medium of speed <i>300 m s<sup>−1</sup></i>.</p><p><b>(a) (3 points)</b> Write the three-dimensional scalar wave equation.</p><p><b>(b) (3 points)</b> Substitute the plane wave and derive its dispersion relation.</p><p><b>(c) (3 points)</b> Calculate <i>|</i> <b><i>k</i></b> <i>|</i>, <i>λ</i>, <i>ω</i>, and <i>f</i>.</p><p><b>(d) (3 points)</b> Describe the wavefront orientation and propagation direction.</p>"
+   "prompt": "<p>A scalar field is <span class=\"fl-inline\">u=Ae^{i(\\mathbf k\\cdot\\mathbf r-\\omega t)}</span> with <span class=\"fl-inline\">\\mathbf k=(2,-2,1)\\,\\mathrm{m^{-1}}</span> in a medium of speed <span class=\"fl-inline\">300\\,\\mathrm{m/s}</span>. Take the positive-frequency branch.</p><p><b>(a) (3 points)</b> Write the three-dimensional scalar wave equation.</p><p><b>(b) (3 points)</b> Substitute the plane wave and derive its dispersion relation.</p><p><b>(c) (3 points)</b> Calculate <i>|</i> <b><i>k</i></b> <i>|</i>, <i>λ</i>, <i>ω</i>, and <i>f</i>.</p><p><b>(d) (3 points)</b> Describe the wavefront orientation and propagation direction.</p>",
+   "section": "6"
   },
   {
    "id": "FRQ-16",
    "page": 17,
    "title": "Massive scalar wave equation",
-   "prompt": "<p>Consider ∇ <i><sup>2</sup>φ-c<sup>−2</sup>∂<sub>t</sub><sup>2</sup>φ=(m<sup>2</sup>c<sup>2</sup>/</i>ℏ<i><sup>2</sup>)φ</i>.</p><p><b>(a) (3 points)</b> Verify the plane-wave dispersion relation.</p><p><b>(b) (3 points)</b> Show the massless limit reduces to ordinary wave dispersion.</p><p><b>(c) (3 points)</b> Calculate phase and group velocity expressions for the positive branch.</p><p><b>(d) (3 points)</b> Explain linear superposition and give one modern interpretive qualification.</p>"
+   "prompt": "<p>Consider the scalar equation <span class=\"fl-inline\">\\nabla^2\\phi-c^{-2}\\partial_t^2\\phi=(m^2c^2/\\hbar^2)\\phi</span>. Use <span class=\"fl-inline\">k=|\\mathbf k|</span>.</p><p><b>(a) (3 points)</b> Verify the plane-wave dispersion relation.</p><p><b>(b) (3 points)</b> Show the massless limit reduces to ordinary wave dispersion.</p><p><b>(c) (3 points)</b> Calculate phase and group velocity expressions for the positive branch.</p><p><b>(d) (3 points)</b> Explain linear superposition and give one modern interpretive qualification.</p>",
+   "section": "6"
   },
   {
    "id": "FRQ-17",
