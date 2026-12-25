@@ -5,55 +5,60 @@ Feynman.add('3-12', 'practice', {
    "page": 4,
    "prompt": "<p>How many amplitudes specify a general pure two-spin state before normalization and phase conventions?</p>",
    "choices": [
-    "Two real coefficients for the entire four-dimensional complex tensor-product state.",
+    "Two complex amplitudes, one for each particle.",
     "Three probabilities only.",
     "Four complex amplitudes.",
     "Eight independent probabilities."
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-02",
    "page": 4,
    "prompt": "<p>In the declared basis, what does the first sign label?</p>",
    "choices": [
-    "The proton z projection in a proton-first ordering that is not used in this chapter.",
+    "The proton <span class=\"fl-inline\">z</span> projection.",
     "Total spin only.",
     "Orbital angular momentum.",
     "The electron z projection."
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-03",
    "page": 4,
-   "prompt": "<p>What operator represents electron x spin on the product space?</p>",
+   "prompt": "<p>Which dimensionless operator represents the electron Pauli component <span class=\"fl-inline\">\\sigma_{ex}</span> on the two-spin product space in electron-first order?</p>",
    "choices": [
-    "<i>σ<sub>x</sub></i> ⊗ <i>I</i>",
-    "<i>I</i> ⊗ <i>σ<sub>x</sub></i>",
-    "<i>σ<sub>x</sub>+I</i>",
-    "<i>σ<sub>x</sub>σ<sub>z</sub></i> on one factor"
-   ]
+    "<span class=\"fl-inline\">\\sigma_x\\otimes I</span>",
+    "<span class=\"fl-inline\">I\\otimes\\sigma_x</span>",
+    "<span class=\"fl-inline\">\\sigma_x+I</span>",
+    "<span class=\"fl-inline\">\\sigma_x\\sigma_z</span> on one factor"
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-04",
    "page": 4,
    "prompt": "<p>Do electron and proton spin operators commute with each other?</p>",
    "choices": [
-    "No, because every pair of Pauli-labelled operators is assumed to anticommute even on separate tensor factors.",
+    "No, because different Pauli components always anticommute.",
     "Only at zero field.",
     "Only in the singlet.",
     "Yes, when they act on different tensor factors."
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-05",
    "page": 5,
    "prompt": "<p>Which zero-field interaction is rotationally invariant?</p>",
    "choices": [
-    "The one-axis term <i>Aσ<sub>ez</sub></i>, which selects z before any magnetic field is applied.",
-    "<i>Aσ<sub>ex</sub></i> alone",
-    "A basis-dependent probability table.",
-    "<i>A</i> <b><i>σ</i></b><i><sub>e</sub>·</i> <b><i>σ</i></b><i><sub>p</sub></i>"
-   ]
+    "<span class=\"fl-inline\">A\\sigma_{ez}</span>",
+    "<span class=\"fl-inline\">A\\sigma_{ex}</span>",
+    "<span class=\"fl-inline\">A\\sigma_{ez}\\sigma_{pz}</span>",
+    "<span class=\"fl-inline\">A\\boldsymbol\\sigma_e\\cdot\\boldsymbol\\sigma_p</span>"
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-06",
@@ -278,35 +283,38 @@ Feynman.add('3-12', 'practice', {
   {
    "id": "MCQ-26",
    "page": 9,
-   "prompt": "<p>If one spin is fixed in a known state, how many independent amplitudes remain for the other?</p>",
+   "prompt": "<p>In a pure two-spin state, one spin is fixed in a known pure state. How many unconstrained complex amplitudes describe the other spin before normalization and a global phase choice?</p>",
    "choices": [
     "Four unrelated probabilities.",
     "Two complex amplitudes before normalization and global phase.",
     "One amplitude with no phase.",
     "Six complex amplitudes."
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-27",
    "page": 9,
-   "prompt": "<p>If the basis convention is reversed, what must happen to the matrix?</p>",
+   "prompt": "<p>In converting from electron-first to proton-first product order, how must one transform the Hamiltonian matrix in general?</p>",
    "choices": [
     "Rows and columns must be permuted consistently.",
     "Only eigenvalues change sign.",
     "Nothing at all changes in its printed entries.",
     "The matrix becomes non-Hermitian."
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-28",
    "page": 9,
-   "prompt": "<p>What operator represents proton x spin?</p>",
+   "prompt": "<p>What represents the dimensionless proton Pauli operator <span class=\"fl-inline\">\\sigma_{px}</span> in the electron-first product basis?</p>",
    "choices": [
-    "<i>σ<sub>x</sub></i> ⊗ <i>I</i>",
-    "<i>I</i> ⊗ <i>I</i>",
-    "<i>I</i> ⊗ <i>σ<sub>x</sub></i>",
-    "<i>σ<sub>z</sub></i> ⊗ <i>σ<sub>z</sub></i>"
-   ]
+    "<span class=\"fl-inline\">\\sigma_x\\otimes I</span>",
+    "<span class=\"fl-inline\">I\\otimes I</span>",
+    "<span class=\"fl-inline\">I\\otimes\\sigma_x</span>",
+    "<span class=\"fl-inline\">\\sigma_z\\otimes\\sigma_z</span>"
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-29",
@@ -317,18 +325,20 @@ Feynman.add('3-12', 'practice', {
     "No; their Pauli commutator is nonzero.",
     "Only in a strong field.",
     "They are identical operators."
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-30",
    "page": 10,
-   "prompt": "<p>What happens if only a z product is retained?</p>",
+   "prompt": "<p>What happens to the rotational symmetry of <span class=\"fl-inline\">A\\boldsymbol\\sigma_e\\cdot\\boldsymbol\\sigma_p</span> if only the <span class=\"fl-inline\">z</span> product is kept, for nonzero <span class=\"fl-inline\">A</span>?</p>",
    "choices": [
     "Rotational symmetry is broken by selecting z.",
     "The model becomes more rotationally invariant.",
     "All four energies remain necessarily degenerate.",
     "The tensor-product space disappears."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-31",

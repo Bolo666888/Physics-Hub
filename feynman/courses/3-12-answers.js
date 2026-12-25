@@ -2,9 +2,9 @@ Feynman.add('3-12', 'answers', {
  "MCQ-01": {
   "answer": "C",
   "page": 3,
-  "why": "<p>A two-by-two tensor product has dimension four, so a general state has one complex coordinate for each ordered product ket before constraints are imposed. Independent check: Count the four ordered basis kets, then confirm that one amplitude is attached to each ket.</p>",
+  "why": "<p>Each of the two electron labels can accompany either proton label. The ordered basis is <span class=\"fl-inline\">|++\\rangle,|+-\\rangle,|-+\\rangle,|--\\rangle</span>. It requires four complex amplitudes. Normalization and removal of one common phase then reduce eight real coordinates to six independent real parameters for a pure state.</p>",
   "other": {
-   "A": "<p>Two real coefficients cannot encode four complex tensor-product coordinates.</p>",
+   "A": "<p>One complex number per particle cannot record independent amplitudes for the four joint alternatives.</p>",
    "B": "<p>Three probabilities omit phases and do not specify a general pure state.</p>",
    "D": "<p>Eight probabilities overcount outcomes and still fail to encode relative phases.</p>"
   }
@@ -12,7 +12,7 @@ Feynman.add('3-12', 'answers', {
  "MCQ-02": {
   "answer": "D",
   "page": 3,
-  "why": "<p>The notation was declared electron-first; the first sign therefore records the electron's z projection rather than a total-spin label. Independent check: Act with both z operators on the first two basis kets to verify which printed sign each operator reads.</p>",
+  "why": "<p>The first sign records the electron projection and the second records the proton projection. For example, <span class=\"fl-inline\">|++\\rangle</span> and <span class=\"fl-inline\">|+-\\rangle</span> both have electron eigenvalue <span class=\"fl-inline\">+1</span> under <span class=\"fl-inline\">\\sigma_{ez}</span>, while <span class=\"fl-inline\">\\sigma_{pz}</span> gives opposite signs.</p>",
   "other": {
    "A": "<p>The chapter explicitly orders the electron sign first; this answer reverses the convention.</p>",
    "B": "<p>The first sign labels a subsystem projection, not the coupled total-spin quantum number.</p>",
@@ -22,17 +22,17 @@ Feynman.add('3-12', 'answers', {
  "MCQ-03": {
   "answer": "A",
   "page": 3,
-  "why": "<p>The electron occupies the first tensor slot, making <i>σ<sub>x</sub></i> ⊗ <i>I</i> the unique listed operator that flips only the electron. Independent check: Act on <i>|++</i>⟩: only the first sign flips, producing <i>|-+</i>⟩.</p>",
+  "why": "<p>In electron-first order, the operator <span class=\"fl-inline\">\\sigma_x\\otimes I</span> applies <span class=\"fl-inline\">\\sigma_x</span> only to the first spin. Its action on <span class=\"fl-inline\">|++\\rangle</span> gives <span class=\"fl-inline\">|-+\\rangle</span>. Physical electron spin <span class=\"fl-inline\">S_{ex}</span> includes the extra factor <span class=\"fl-inline\">\\hbar/2</span>.</p>",
   "other": {
-   "B": "<p><i>I</i> ⊗ <i>σ<sub>x</sub> I</i> ⊗ <i>σ<sub>x</sub></i> flips the proton, because the nonidentity factor occupies the second slot.</p>",
-   "C": "<p><i>σ<sub>x</sub>+I σ<sub>x</sub>+I</i> is not an operator on the declared four-dimensional product space as written.</p>",
-   "D": "<p>A one-factor product <i>σ<sub>x</sub>σ<sub>z</sub></i> neither includes the proton identity nor represents electron x spin.</p>"
+   "B": "<p>The nonidentity factor is in the second slot, so this flips the proton.</p>",
+   "C": "<p>Adding two single-spin matrices still gives a two-by-two matrix. The joint operator acts in four dimensions.</p>",
+   "D": "<p>Multiplying two Pauli matrices on one spin gives <span class=\"fl-inline\">-i\\sigma_y</span>, without the required proton identity factor.</p>"
   }
  },
  "MCQ-04": {
   "answer": "D",
   "page": 3,
-  "why": "<p>Operators on separate tensor factors commute because their products equal in either order. Independent check: Multiply the two product operators in both orders and observe that the same tensor product results.</p>",
+  "why": "<p>The tensor-product rule gives exactly the same matrix in either order.</p><span class=\"fl-display\">(\\sigma_i\\otimes I)(I\\otimes\\sigma_j)=\\sigma_i\\otimes\\sigma_j</span><span class=\"fl-display\">=(I\\otimes\\sigma_j)(\\sigma_i\\otimes I).</span><p>This commutation is independent of the field and the two-spin state.</p>",
   "other": {
    "A": "<p>Pauli operators on different tensor factors commute; blanket anticommutation is false.</p>",
    "B": "<p>Their commutation follows from tensor slots at every field, not only at zero field.</p>",
@@ -42,11 +42,11 @@ Feynman.add('3-12', 'answers', {
  "MCQ-05": {
   "answer": "D",
   "page": 4,
-  "why": "<p>A dot product sums x, y, and z components equally and is unchanged by a common spatial rotation. Independent check: A common rotation carries every Pauli component and leaves their summed dot product unchanged.</p>",
+  "why": "<p>Rotate both spin vectors by the same orthogonal matrix <span class=\"fl-inline\">R</span>. Their scalar product contains <span class=\"fl-inline\">R^TR=I</span> and is unchanged.</p><span class=\"fl-display\">(R\\boldsymbol\\sigma_e)\\cdot(R\\boldsymbol\\sigma_p)=\\boldsymbol\\sigma_e\\cdot\\boldsymbol\\sigma_p.</span><p>Equal coupling of all three axes makes this interaction rotationally invariant.</p>",
   "other": {
    "A": "<p><i>Aσ<sub>ez</sub></i> singles out z and is not rotationally invariant.</p>",
    "B": "<p><i>Aσ<sub>ex</sub></i> singles out x and likewise breaks rotational symmetry.</p>",
-   "C": "<p>A probability table depends on a chosen basis and is not a scalar spin Hamiltonian.</p>"
+   "C": "<p>Although this term involves both spins, rotating <span class=\"fl-inline\">z</span> into <span class=\"fl-inline\">x</span> changes it into a different interaction.</p>"
   }
  },
  "MCQ-06": {
@@ -252,7 +252,7 @@ Feynman.add('3-12', 'answers', {
  "MCQ-26": {
   "answer": "B",
   "page": 10,
-  "why": "<p>Fixing one tensor factor leaves the other two-dimensional, so its unconstrained state is described by two complex spinor components. Independent check: Write the fixed spin as a one-component factor and verify that only a two-component spinor remains.</p>",
+  "why": "<p>For a fixed pure electron state <span class=\"fl-inline\">|u\\rangle</span>, the joint ket factors as <span class=\"fl-inline\">|u\\rangle\\otimes(a|+\\rangle+b|-\\rangle)</span>. Only <span class=\"fl-inline\">a</span> and <span class=\"fl-inline\">b</span> remain to be specified before imposing the normalization and phase conventions on the proton spinor.</p>",
   "other": {
    "A": "<p>Fixing one spin leaves a two-dimensional state, not four independent probabilities.</p>",
    "C": "<p>A general remaining spinor needs two amplitudes before normalization, not one.</p>",
@@ -262,27 +262,27 @@ Feynman.add('3-12', 'answers', {
  "MCQ-27": {
   "answer": "A",
   "page": 10,
-  "why": "<p>A basis permutation changes every coordinate representation together, so rows and columns must move by the same permutation. Independent check: Apply the permutation to a sample two-by-two block and confirm that its characteristic polynomial is unchanged.</p>",
+  "why": "<p>Reversing the convention exchanges entries 2 and 3 of the product-state column. If <span class=\"fl-inline\">Q</span> makes that exchange, the same operator has matrix <span class=\"fl-inline\">H'=QHQ^\\dagger</span>. Thus a diagonal block <span class=\"fl-inline\">\\operatorname{diag}(a,b)</span> becomes <span class=\"fl-inline\">\\operatorname{diag}(b,a)</span> while its characteristic polynomial stays <span class=\"fl-inline\">(a-E)(b-E)</span>.</p>",
   "other": {
    "B": "<p>A basis permutation cannot change invariant eigenvalues merely by relabeling coordinates.</p>",
-   "C": "<p>Printed entries do move when basis vectors are reordered, even though predictions do not.</p>",
+   "C": "<p>Some special matrices look identical after exchange. For distinct diagonal entries on the antiparallel states the printed entries swap.</p>",
    "D": "<p>A unitary permutation preserves Hermiticity; it cannot make a Hermitian matrix non-Hermitian.</p>"
   }
  },
  "MCQ-28": {
   "answer": "C",
   "page": 11,
-  "why": "<p>The proton occupies the second slot, so <i>I</i> ⊗ <i>σ<sub>x</sub></i> flips only its sign. Independent check: Act on <i>|++</i>⟩: proton x spin changes the second sign and gives <i>|+-</i>⟩.</p>",
+  "why": "<p>The proton occupies the second tensor slot. The operator <span class=\"fl-inline\">I\\otimes\\sigma_x</span> sends <span class=\"fl-inline\">|++\\rangle</span> to <span class=\"fl-inline\">|+-\\rangle</span> without changing the electron. Multiplication by <span class=\"fl-inline\">\\hbar/2</span> gives the physical proton spin component.</p>",
   "other": {
-   "A": "<p><i>σ<sub>x</sub></i> ⊗ <i>I σ<sub>x</sub></i> ⊗ <i>I</i> acts on the electron slot, not the proton slot.</p>",
-   "B": "<p><i>I</i> ⊗ <i>I I</i> ⊗ <i>I</i> leaves both spins unchanged and therefore cannot flip the proton.</p>",
-   "D": "<p><i>σ<sub>z</sub></i> ⊗ <i>σ<sub>z</sub> σ<sub>z</sub></i> ⊗ <i>σ<sub>z</sub></i> measures a correlation instead of applying proton x spin.</p>"
+   "A": "<p>The first slot is the electron, so this gives <span class=\"fl-inline\">|-+\\rangle</span> on the stated all-up test input.</p>",
+   "B": "<p>The identity preserves both labels.</p>",
+   "D": "<p>This diagonal product reads the correlation of the two <span class=\"fl-inline\">z</span> labels. It cannot flip either one.</p>"
   }
  },
  "MCQ-29": {
   "answer": "B",
   "page": 11,
-  "why": "<p>On one factor, <i>[σ<sub>x</sub>,σ<sub>y</sub>]=2iσ<sub>z</sub></i>, so the commutator is nonzero. Independent check: Direct Pauli multiplication gives <i>σ<sub>x</sub>σ<sub>y</sub>=iσ<sub>z</sub></i> but <i>σ<sub>y</sub>σ<sub>x</sub>=-iσ<sub>z</sub></i>.</p>",
+  "why": "<p>Electron <span class=\"fl-inline\">x</span> and <span class=\"fl-inline\">y</span> act on the same first factor. Their products contain <span class=\"fl-inline\">\\sigma_x\\sigma_y=i\\sigma_z</span> and <span class=\"fl-inline\">\\sigma_y\\sigma_x=-i\\sigma_z</span>, respectively, so</p><span class=\"fl-display\">[\\sigma_{ex},\\sigma_{ey}]=2i\\sigma_z\\otimes I.</span><p>The untouched proton factor does not remove the commutator.</p>",
   "other": {
    "A": "<p>Electron x and y satisfy <i>[σ<sub>x</sub>,σ<sub>y</sub>]=2iσ<sub>z</sub></i>, so they do not commute.</p>",
    "C": "<p>Changing field strength does not turn two Pauli components into commuting operators.</p>",
@@ -292,7 +292,7 @@ Feynman.add('3-12', 'answers', {
  "MCQ-30": {
   "answer": "A",
   "page": 11,
-  "why": "<p>Retaining only the z product selects a preferred axis and therefore breaks full rotational invariance. Independent check: Rotate the retained z term toward x; the Hamiltonian changes, revealing the selected axis.</p>",
+  "why": "<p>A common rotation carrying <span class=\"fl-inline\">z</span> into <span class=\"fl-inline\">x</span> sends <span class=\"fl-inline\">A\\sigma_{ez}\\sigma_{pz}</span> to <span class=\"fl-inline\">A\\sigma_{ex}\\sigma_{px}</span>. The first term leaves <span class=\"fl-inline\">|++\\rangle</span> proportional to itself, whereas the second sends it to <span class=\"fl-inline\">A|--\\rangle</span>. The two operators differ.</p>",
   "other": {
    "B": "<p>Keeping only z makes the interaction anisotropic, not more symmetric.</p>",
    "C": "<p>The z-product Hamiltonian splits parallel and antiparallel products, so degeneracy is not guaranteed.</p>",
