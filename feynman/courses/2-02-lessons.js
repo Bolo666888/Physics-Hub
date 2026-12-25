@@ -299,45 +299,45 @@ Feynman.add('2-02', 'lessons', [
   "page": 17,
   "groups": [
    {
-    "body": "<p>Applying spatial derivatives twice generates several apparent possibilities, but output type and smoothness restrict them. The divergence of a gradient is the scalar Laplacian. The curl of a gradient vanishes for a smooth single-valued scalar because mixed partial derivatives cancel. The divergence of a curl likewise vanishes. Curl of curl remains meaningful and can be rewritten as gradient of divergence minus the vector Laplacian. These identities are local statements and must be treated cautiously at singularities or across discontinuities.</p><p>The central claim is <b>successive nabla operations produce the Laplacian and constrained vector combinations, with</b> <b>identities set by smooth mixed derivatives</b>. This is more than a slogan. It specifies what must be measured, which mathematical object represents that measurement, and what may legitimately be inferred at a neighboring point. The equation to keep in view is ∇ <i><sup>2</sup>ψ=</i> ∇ <i>·</i> ∇ <i>ψ,</i> ∇ <i>×</i> ∇ <i>ψ=</i> <b><i>0</i></b> <i>,</i> ∇ <i>·(</i> ∇ <i>×</i> <b><i>A</i></b> <i>)=0.</i> Read it from left to right as an operation and from right to left as a reconstruction rule. The first reading predicts an observable from a known field; the second asks what field structure is required by an observed pattern.</p>"
+    "body": "<p>Which derivatives can be taken twice? Start with the type of the first result. A gradient is a vector field, so its divergence and curl are both meaningful. A divergence is a scalar field, so its gradient is meaningful. A curl is again a vector field and can be curled a second time. Several of the resulting expressions simplify when the fields are smooth.</p>"
    },
    {
-    "heading": "Physical meaning before calculation",
+    "heading": "The Laplacian measures summed curvature",
     "kind": "part",
-    "body": ""
+    "body": "<p>Taking the divergence of a scalar field’s gradient gives the Laplacian. In Cartesian coordinates,</p><span class=\"fl-display\">\\nabla^2\\psi=\\nabla\\cdot\\nabla\\psi=\\partial_x^2\\psi+\\partial_y^2\\psi+\\partial_z^2\\psi.</span><p>Each term measures a curvature. A positive contribution along one axis can cancel a negative one along another, giving zero Laplacian even when the field has a slope. For a vector field in a fixed Cartesian basis apply this operation to each component. In a rotating or curvilinear basis, derivatives of the basis vectors must also be included.</p>"
    },
    {
-    "body": "<p>For a scalar, ∇ <i><sup>2</sup>ψ</i> measures summed curvature. In Cartesian coordinates the vector Laplacian applies the scalar Laplacian to each component, but that component shortcut changes in curvilinear bases.</p>",
-    "heading": "Scalar and vector Laplacians"
+    "body": "<p>Consider the <span class=\"fl-inline\">z</span> component of the curl of a gradient. For a twice continuously differentiable scalar,</p><span class=\"fl-display\">(\\nabla\\times\\nabla\\psi)_z=\\partial_x\\partial_y\\psi-\\partial_y\\partial_x\\psi=0.</span><p>The other components cancel in the same way. In the divergence of a curl, for example, <span class=\"fl-inline\">\\partial_x\\partial_y A_z</span> cancels <span class=\"fl-inline\">-\\partial_y\\partial_x A_z</span>. The <span class=\"fl-inline\">x</span> and <span class=\"fl-inline\">y</span> components of the field supply two further canceling pairs. Thus</p><span class=\"fl-display\">\\nabla\\times\\nabla\\psi=\\mathbf0,\\qquad \\nabla\\cdot(\\nabla\\times\\mathbf A)=0.</span>",
+    "heading": "Two cancellations from equal mixed derivatives"
    },
    {
-    "body": "<p>Equality of continuous mixed partial derivatives makes ∇ <i>×</i> ∇ <i>ψ=0</i> and ∇ <i>·</i> ∇ <i>×</i> <b><i>A</i></b> <i>=0</i>. The identity ∇ <i>×(</i> ∇ <i>×</i> <b><i>A</i></b> <i>)=</i> ∇ <i>(</i> ∇ <i>·</i> <b><i>A</i></b> <i>)-</i> ∇ <i><sup>2</sup></i> <b><i>A</i></b> reorganizes field equations.</p>",
-    "heading": "Derivative identities"
+    "body": "<p>Expand just the <span class=\"fl-inline\">x</span> component of the curl of the curl. Differentiating the <span class=\"fl-inline\">z</span> curl component with respect to <span class=\"fl-inline\">y</span> and subtracting the <span class=\"fl-inline\">z</span> derivative of the <span class=\"fl-inline\">y</span> component leaves</p><span class=\"fl-display\">\\partial_x(\\partial_y A_y+\\partial_z A_z)-(\\partial_y^2+\\partial_z^2)A_x.</span><p>Add <span class=\"fl-inline\">\\partial_x^2 A_x</span> inside the first contribution and subtract it in the second. The result is <span class=\"fl-inline\">\\partial_x(\\nabla\\cdot\\mathbf A)-\\nabla^2 A_x</span>. Cycling the coordinates gives</p><span class=\"fl-display\">\\nabla\\times(\\nabla\\times\\mathbf A)=\\nabla(\\nabla\\cdot\\mathbf A)-\\nabla^2\\mathbf A.</span><p>A divergence-free field therefore has double curl equal to the negative vector Laplacian. This step is useful when converting coupled field equations into wave equations.</p>",
+    "heading": "Why a double curl is different"
    },
    {
-    "body": "<p>Track the output after each operator: scalar to gradient vector, vector to divergence scalar or curl vector. Parenthesize the inner operation. Expand components to verify signs. Before invoking mixed-derivative cancellation, check that the field is smooth and single-valued throughout the domain under discussion.</p>",
-    "heading": "How to approach a problem",
+    "body": "<p>Count derivatives and identify the output type. Each second derivative must have dimensions of the original field divided by length squared. On an affine field every second derivative vanishes. At a discontinuity or singularity, first ask where ordinary mixed derivatives exist and where a boundary or integral argument is needed instead.</p>",
+    "heading": "Checking the output",
     "major": true
    },
    {
-    "body": "<p><b>Problem.</b> For <i>ψ=x<sup>2</sup>+2y<sup>2</sup>-3z<sup>2</sup></i>, compute ∇ <i><sup>2</sup>ψ</i>.</p><p><b>Plan.</b> Take the second derivative with respect to each coordinate and add.</p><p><b>Solution.</b> The three contributions are <i>2</i>, <i>4</i>, and <i>-6</i>, so ∇ <i><sup>2</sup>ψ=0</i>.</p><p><b>Interpretation.</b> Zero Laplacian means positive and negative curvatures balance; it does not mean the scalar is constant.</p><p><b>Check.</b> The gradient <i>2xx̂+4yŷ-6zẑ</i> has zero divergence, confirming the result.</p>",
+    "body": "<p><b>Problem.</b> For <span class=\"fl-inline\">\\psi=x^2+2y^2-3z^2</span>, compute the Laplacian. Is the field constant?</p><p><b>Solution.</b> The first derivatives form the gradient <span class=\"fl-inline\">(2x,4y,-6z)</span>. Differentiate each component along its matching coordinate to find the three curvatures.</p><span class=\"fl-display\">\\nabla^2\\psi=\\nabla\\cdot(2x,4y,-6z)=2+4-6=0.</span><p>The positive curvatures in the <span class=\"fl-inline\">xy</span> plane balance the negative curvature along <span class=\"fl-inline\">z</span>. The scalar itself is far from constant. Moving away from the origin along <span class=\"fl-inline\">x</span> increases it while moving along <span class=\"fl-inline\">z</span> decreases it.</p>",
     "heading": "Worked Example 13 - A scalar Laplacian",
     "kind": "example"
    },
    {
-    "body": "<p><b>Problem.</b> Let <i>ψ=xyz</i>. Compute ∇ <i>×(</i> ∇ <i>ψ)</i>.</p><p><b>Plan.</b> Find the gradient, then cross-differentiate.</p><p><b>Solution.</b> ∇ <i>ψ=yzx̂+xzŷ+xyẑ</i>. Every curl component is a difference of equal mixed derivatives, so the result is <b><i>0</i></b>.</p><p><b>Interpretation.</b> The cancellation reflects path-independent scalar differences.</p><p><b>Check.</b> The polynomial is smooth everywhere, so the mixed-derivative identity applies without exception.</p>",
+    "body": "<p><b>Problem.</b> Compute <span class=\"fl-inline\">\\nabla\\times(\\nabla\\psi)</span> explicitly for <span class=\"fl-inline\">\\psi=xyz</span>.</p><p><b>Solution.</b> The gradient is <span class=\"fl-inline\">(yz,xz,xy)</span>. To find its curl, differentiate the third component with respect to <span class=\"fl-inline\">y</span> and subtract the <span class=\"fl-inline\">z</span> derivative of the second component. This gives <span class=\"fl-inline\">x-x=0</span>. Cycling the coordinates produces the other two differences.</p><span class=\"fl-display\">\\nabla\\times(\\nabla\\psi)=(x-x,\\ y-y,\\ z-z)=\\mathbf0.</span><p>The cancellation holds everywhere because these polynomial derivatives are smooth. It agrees with the fact that integrating this gradient along a path gives a change of the same scalar, independent of the route.</p>",
     "heading": "Worked Example 14 - Curl of a gradient",
     "kind": "example"
    },
    {
-    "body": "<p>Does ∇ <i><sup>2</sup>ψ=0</i> imply ∇ <i>ψ=0</i>?</p>",
+    "body": "<p>If <span class=\"fl-inline\">\\nabla^2\\psi=0</span> throughout a region, must <span class=\"fl-inline\">\\nabla\\psi</span> vanish there? Give a specific field.</p>",
     "heading": "Concept Check 7",
     "kind": "check",
-    "answer": "<p><b>Answer.</b> No. A linear scalar and many nontrivial harmonic functions have zero Laplacian but nonzero gradient. The Laplacian measures summed curvature, not slope.</p>"
+    "answer": "<p>Take <span class=\"fl-inline\">\\psi=x</span>. Its gradient is the constant unit vector <span class=\"fl-inline\">\\hat{\\mathbf x}</span>, while all its second derivatives vanish. A zero Laplacian constrains the sum of the curvatures.</p>"
    },
    {
-    "body": "<p>The notation ∇ <i><sup>2</sup></i> does not mean ∇ <i>·</i> ∇ can be manipulated as an ordinary squared number in every expression. The operator must act on a specified field, and vector Laplacians require attention to coordinate bases.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/2-02T-19-21.webp\" alt=\"Heat Diffusion Curvature · steepest increase · position\"></button><figcaption>Temperature curvature controls local heating or cooling while linear profiles carry steady heat.</figcaption></figure>",
-    "heading": "Misconception clinic",
+    "body": "<p>Test the double curl identity on <span class=\"fl-inline\">\\mathbf A=(0,x^2,0)</span>. This field has zero divergence and its vector Laplacian is <span class=\"fl-inline\">(0,2,0)</span>. The first curl is <span class=\"fl-inline\">(0,0,2x)</span>, whose curl is <span class=\"fl-inline\">(0,-2,0)</span>. This fixes the minus sign. The symbol <span class=\"fl-inline\">\\nabla^2</span> acts on a specified field and always needs an appropriate coordinate formula.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/2-02T-19-21.webp\" alt=\"Heat Diffusion Curvature · steepest increase · position\"></button><figcaption>Temperature curvature controls local heating or cooling while linear profiles carry steady heat.</figcaption></figure>",
+    "heading": "A quick way to catch a sign error",
     "kind": "alert"
    }
   ]
@@ -348,33 +348,33 @@ Feynman.add('2-02', 'lessons', [
   "page": 20,
   "groups": [
    {
-    "body": "<p>Compact notation invites compact mistakes. Nabla looks like a vector but differentiates everything in its declared scope. Cartesian formulas are not automatically valid in cylindrical or spherical coordinates because basis vectors vary. Mixed derivatives may fail at singularities or discontinuities. A zero divergence or curl is a local statement and does not by itself settle global topology. Units and output type remain strong defenses against invalid algebra.</p><p>The central claim is <b>vector-operator identities are reliable only when operand order, coordinate basis,</b> <b>differentiability, domain, and units are explicit</b>. This is more than a slogan. It specifies what must be measured, which mathematical object represents that measurement, and what may legitimately be inferred at a neighboring point. The equation to keep in view is ∇ <i>(f</i> <b><i>A</i></b> <i>)=product-rule terms, not merely f</i> ∇ <b><i>A</i></b> <i>.</i> Read it from left to right as an operation and from right to left as a reconstruction rule. The first reading predicts an observable from a known field; the second asks what field structure is required by an observed pattern.</p>"
+    "body": "<p>Several different mistakes can produce an answer with a familiar shape. An omitted derivative may leave the correct units. A copied Cartesian formula may work on one axis by accident. A correct local computation can also fail to describe an entire region if a source point was excluded. Three independent checks help catch these errors.</p>"
    },
    {
-    "heading": "Physical meaning before calculation",
+    "heading": "Check the operand",
     "kind": "part",
-    "body": ""
+    "body": "<p>Ask exactly which quantities vary. In the <span class=\"fl-inline\">x</span> part of <span class=\"fl-inline\">\\nabla\\cdot(f\\mathbf A)</span> the derivative is <span class=\"fl-inline\">\\partial_x(fA_x)</span>, so it acts on both the scalar and the vector component. Adding the three product rules gives</p><span class=\"fl-display\">\\nabla\\cdot(f\\mathbf A)=\\nabla f\\cdot\\mathbf A+f\\nabla\\cdot\\mathbf A.</span><p>Both contributions are scalars. Taking <span class=\"fl-inline\">f</span> constant removes the first term. Taking <span class=\"fl-inline\">\\mathbf A</span> constant instead removes the second. These two tests reveal which term was dropped.</p>"
    },
    {
-    "body": "<p>Every varying factor inside an operator contributes. For example, ∇ <i>·(f</i> <b><i>A</i></b> <i>)=</i> ∇ <i>f·</i> <b><i>A</i></b> <i>+f</i> ∇ <i>·</i> <b><i>A</i></b>. Parentheses define scope.</p>",
-    "heading": "Scope and product rules"
+    "body": "<p>In spherical coordinates a radial field <span class=\"fl-inline\">\\mathbf A=A_r(r)\\hat{\\mathbf r}</span> crosses a sphere of area <span class=\"fl-inline\">4\\pi r^2</span>. The net flux from a thin shell is the difference in <span class=\"fl-inline\">4\\pi r^2 A_r</span> across its faces. Divide by shell volume <span class=\"fl-inline\">4\\pi r^2\\,dr</span> and take the limit.</p><span class=\"fl-display\">\\nabla\\cdot\\mathbf A=\\frac{1}{r^2}\\frac{d}{dr}\\left(r^2 A_r\\right),\\qquad r&gt;0.</span><p>Even when <span class=\"fl-inline\">A_r</span> is constant, the increasing area gives <span class=\"fl-inline\">2A_r/r</span>. Taking only <span class=\"fl-inline\">dA_r/dr</span> would miss this geometric term. For a general field, either use the complete coordinate formula or convert to Cartesian components first.</p>",
+    "heading": "Check the coordinates"
    },
    {
-    "body": "<p>Identities assume sufficient smoothness on the domain. Coordinate formulas carry scale factors. A field may look regular away from an excluded point yet possess a concentrated source there.</p>",
-    "heading": "Domains, coordinates, and singularities"
+    "body": "<p>The inverse-square radial field makes <span class=\"fl-inline\">r^2 A_r</span> constant everywhere it is defined. At <span class=\"fl-inline\">r=0</span> its magnitude diverges. A theorem requiring smoothness throughout a ball cannot be applied across that point without an extra argument. The same issue arises for a curl-free field circulating around a missing axis.</p>",
+    "heading": "Check the domain"
    },
    {
-    "body": "<p>Box the operand; note the coordinate system; list excluded points and interfaces; check smoothness; then expand. Confirm output type and units. Test with a constant field, a linear field, and one singular example. If two routes disagree, locate whether a boundary, product-rule term, or coordinate scale factor was omitted.</p>",
-    "heading": "How to approach a problem",
+    "body": "<p>Name the allowed region, draw its boundaries and include the walls of any removed parts. Check the output type, physical dimensions and one limiting case. At a sharp material interface a small box or loop across the interface can give a reliable integrated balance even where an ordinary derivative is undefined.</p>",
+    "heading": "Comparing a local result with a measurement",
     "major": true
    },
    {
-    "body": "<p><b>Problem.</b> For <i>f=x</i> and <b><i>A</i></b> <i>=x</i> <span class=\"fl-inline\">\\hat{\\mathbf{x}}</span><i>+y</i> <span class=\"fl-inline\">\\hat{\\mathbf{y}}</span>, compute ∇ <i>·(f</i> <b><i>A</i></b> <i>)</i> directly and by product rule.</p><p><b>Plan.</b> Use both routes as a consistency check.</p><p><b>Solution.</b> Directly, <i>f</i> <b><i>A</i></b> <i>=x<sup>2</sup>x̂+xyŷ</i>, so divergence is (2x+x=3x). The product rule gives ∇ <i>f·</i> <b><i>A</i></b> <i>+f</i> ∇ <i>·</i> <b><i>A</i></b> <i>=x+x(2)=3x</i>.</p><p><b>Interpretation.</b> The omitted gradient-of-(f) term would lose one third of the result.</p><p><b>Check.</b> Both independent routes agree and preserve field-per-length units.</p>",
+    "body": "<p><b>Problem.</b> For <span class=\"fl-inline\">f=x</span> and <span class=\"fl-inline\">\\mathbf A=(x,y,0)</span>, compute <span class=\"fl-inline\">\\nabla\\cdot(f\\mathbf A)</span> directly and with the product rule.</p><p><b>Solution.</b> Multiplication gives <span class=\"fl-inline\">f\\mathbf A=(x^2,xy,0)</span>. Differentiating the first component with respect to <span class=\"fl-inline\">x</span> gives <span class=\"fl-inline\">2x</span>, and the second with respect to <span class=\"fl-inline\">y</span> gives <span class=\"fl-inline\">x</span>. Thus the divergence is <span class=\"fl-inline\">3x</span>.</p><p>Alternatively, <span class=\"fl-inline\">\\nabla f=(1,0,0)</span> and <span class=\"fl-inline\">\\nabla\\cdot\\mathbf A=2</span>. The two product-rule contributions are</p><span class=\"fl-display\">\\nabla f\\cdot\\mathbf A+f\\nabla\\cdot\\mathbf A=x+x(2)=3x.</span><p>Moving <span class=\"fl-inline\">f</span> outside the divergence without its derivative term would lose one third of the result wherever <span class=\"fl-inline\">x\\ne0</span>.</p>",
     "heading": "Worked Example 15 - Product-rule rescue",
     "kind": "example"
    },
    {
-    "body": "<p><b>Problem.</b> For <b><i>A</i></b> <i>=</i> <span class=\"fl-inline\">\\hat{\\mathbf{r}}</span><i>/r<sup>2</sup></i>, the divergence is zero for <i>r&gt;0</i>. Explain why this does not imply zero flux through a sphere centered at the origin.</p><p><b>Plan.</b> Separate the regular domain from the excluded source point.</p><p><b>Solution.</b> On a sphere, <b><i>A</i></b> <i>· d</i> <b><i>a</i></b> <i>=(1/r<sup>2</sup>)r<sup>2</sup>dΩ=dΩ</i>, so flux is <i>4π</i>. The origin is singular and not part of the region where the pointwise zero-divergence calculation applied.</p><p><b>Interpretation.</b> A concentrated source can be encoded at a singularity even when ordinary divergence vanishes everywhere else.</p><p><b>Check.</b> A sphere not enclosing the origin has zero net flux, consistent with the domain-sensitive statement.</p>",
+    "body": "<p><b>Problem.</b> The field <span class=\"fl-inline\">\\mathbf A=\\hat{\\mathbf r}/r^2</span> has zero divergence for <span class=\"fl-inline\">r&gt;0</span>. Find the outward flux through a sphere centered at the origin and explain the apparent discrepancy.</p><p><b>Solution.</b> At radius <span class=\"fl-inline\">R</span> the field points along the unit normal. A patch subtending solid angle <span class=\"fl-inline\">d\\Omega</span> has area <span class=\"fl-inline\">R^2\\,d\\Omega</span>. Its flux is just <span class=\"fl-inline\">d\\Omega</span>, so</p><span class=\"fl-display\">\\Phi=\\oint_S\\frac{1}{R^2}R^2\\,d\\Omega=4\\pi.</span><p>The zero-divergence calculation excluded the origin. Remove a small ball around it and apply the divergence theorem to the remaining shell. The inner normal points inward radially, giving <span class=\"fl-inline\">-4\\pi</span> there. The two fluxes now sum to zero. A sphere missing the origin entirely also has zero net flux because the field is smooth throughout that ball.</p>",
     "heading": "Worked Example 16 - A singular radial field",
     "kind": "example"
    },
