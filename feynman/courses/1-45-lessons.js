@@ -41,7 +41,7 @@ Feynman.add('1-45', 'lessons', [
     "kind": "example"
    },
    {
-    "body": "<p><b>Problem.</b> For one mole of the preceding fluid, take <i>T=300 K</i>, <i>V=1.00×10<sup>−3</sup> m<sup>3</sup></i>, <i>b=4.00×10<sup>−5</sup> m<sup>3</sup></i>, and an infinitesimal expansion <i>dV=1.00×10<sup>−6</sup> m<sup>3</sup></i>. Estimate the reversible heat input using only the thermal pressure coefficient.</p><p><b>Solution.</b> The required heat is</p><span class=\"fl-display\">\\delta  Q_T=T\\frac R{V-b}\\,dV</span><p>Numerically,</p><span class=\"fl-display\">\\delta  Q_T=300\\frac{8.314}{9.60\\times10^{-4}}(1.00\\times10^{-6})\\ \\mathrm J=2.60\\ \\mathrm J</span><p><b>Check.</b> The coefficient <i>T(∂ P/∂ T)<sub>V</sub></i> has pressure units; multiplying by volume gives energy. The value is close to the ideal-gas estimate <i>RT dV/V=2.49 J</i>, as expected because <i>b&lt;&lt; V</i>.</p>",
+    "body": "<p><b>Problem.</b> One mole obeys <span class=\"fl-inline\">P=RT/(V-b)-a/V^2</span>. At <span class=\"fl-inline\">T=300\\,\\mathrm K</span> take <span class=\"fl-inline\">V=1.00\\times10^{-3}\\,\\mathrm{m^3}</span> and <span class=\"fl-inline\">b=4.00\\times10^{-5}\\,\\mathrm{m^3}</span>. Estimate the heat absorbed during a small reversible isothermal expansion of <span class=\"fl-inline\">1.00\\times10^{-6}\\,\\mathrm{m^3}</span> from the thermal pressure coefficient.</p><p><b>Solution.</b> At fixed <span class=\"fl-inline\">V</span>, the attraction term has zero temperature derivative. Use <span class=\"fl-inline\">(\\partial P/\\partial T)_V=R/(V-b)</span> in the reversible heat relation,</p><span class=\"fl-display\">\\delta  Q_T=T\\frac R{V-b}\\,dV</span><p>The initial available volume is <span class=\"fl-inline\">9.60\\times10^{-4}\\,\\mathrm{m^3}</span>. Evaluating the coefficient there gives the first-order estimate</p><span class=\"fl-display\">\\delta  Q_T=300\\frac{8.314}{9.60\\times10^{-4}}(1.00\\times10^{-6})\\ \\mathrm J=2.60\\ \\mathrm J</span><p><b>Check.</b> The exact finite-step calculation integrates the varying coefficient,</p><span class=\"fl-display\">Q_T=RT\\ln\\left(1+\\frac{\\Delta V}{V-b}\\right).</span><p>It gives <span class=\"fl-inline\">2.5968\\,\\mathrm J</span>, close to the linear estimate <span class=\"fl-inline\">2.5981\\,\\mathrm J</span>. Both slightly exceed the ideal-gas estimate <span class=\"fl-inline\">RT\\Delta V/V=2.49\\,\\mathrm J</span> because the excluded volume reduces the denominator.</p>",
     "heading": "Worked Example 4 - Heat required for a real-fluid isothermal expansion",
     "kind": "example"
    },
@@ -50,6 +50,12 @@ Feynman.add('1-45', 'lessons', [
     "heading": "Concept Check 2",
     "kind": "check",
     "answer": "<p><b>Answer.</b> Since <i>T(∂ P/∂ T)<sub>V</sub>=P</i>, the two terms cancel and the derivative is zero. Ideal-gas internal energy depends on temperature but not volume.</p>"
+   },
+   {
+    "heading": "Self-check · Where did the attraction energy go?",
+    "kind": "check",
+    "body": "<p>Two fluids have the same <span class=\"fl-inline\">b</span> and different positive <span class=\"fl-inline\">a</span> in <span class=\"fl-inline\">P=RT/(V-b)-a/V^2</span>. For an identical reversible isothermal expansion, they absorb the same heat. Which one does less work?</p>",
+    "answer": "<p>The larger <span class=\"fl-inline\">a</span> lowers pressure at every volume, so that fluid does less work. The difference stays in the fluid as internal energy. Indeed <span class=\"fl-inline\">\\Delta U=a(1/V_1-1/V_2)</span> is larger for larger <span class=\"fl-inline\">a</span> when <span class=\"fl-inline\">V_2&gt;V_1</span>.</p>"
    }
   ]
  },
@@ -69,12 +75,12 @@ Feynman.add('1-45', 'lessons', [
     "kind": "example"
    },
    {
-    "body": "<p>Let a reversible cell move charge <i>dZ</i> through an external circuit at electromotive force <i>E</i>. With the sign conventions used in the lecture's mapping, one obtains an energy-per-charge relation of the form</p><span class=\"fl-display\">\\left(\\frac{\\partial U}{\\partial Z}\\right)_T=T\\left(\\frac{\\partial E}{\\partial T}\\right)_Z-E</span><p>The voltage measures electrical work per charge, but it need not equal the entire internal-energy change per charge. A reversible reaction can also exchange heat. The temperature coefficient of open-circuit voltage contains that thermal information. Modern electrochemistry usually organizes the result using Gibbs free energy, entropy, and enthalpy of reaction; the lecture's equation is an early view of the same thermodynamic bridge.</p>",
+    "body": "<p>Let positive <span class=\"fl-inline\">dZ</span> mean charge delivered to the external circuit at voltage <span class=\"fl-inline\">E</span>. For a rigid cell with no other work, reversible changes satisfy</p><span class=\"fl-display\">dU=T\\,dS-E\\,dZ.</span><p>Form the Helmholtz free energy <span class=\"fl-inline\">A=U-TS</span>. At fixed volume its differential is <span class=\"fl-inline\">dA=-S\\,dT-E\\,dZ</span>. Equality of mixed derivatives then gives</p><span class=\"fl-display\">\\left(\\frac{\\partial S}{\\partial Z}\\right)_T=\\left(\\frac{\\partial E}{\\partial T}\\right)_Z.</span><p>This expresses the reversible heat per unit charge in terms of the temperature slope of the equilibrium voltage. Substitution in the first law gives</p><span class=\"fl-display\">\\left(\\frac{\\partial U}{\\partial Z}\\right)_T=T\\left(\\frac{\\partial E}{\\partial T}\\right)_Z-E</span><p>Keep the charge state fixed when measuring the open-circuit voltage at neighboring temperatures. A loaded voltage can include resistance and polarization losses. If the cell instead expands at fixed external pressure, <span class=\"fl-inline\">dH=T\\,dS-E\\,dZ</span> at that pressure. The analogous calculation then uses Gibbs free energy <span class=\"fl-inline\">G=H-TS</span> and gives an enthalpy change per charge.</p>",
     "heading": "Reversible electrochemical cells",
     "major": true
    },
    {
-    "body": "<p><b>Problem.</b> A reversible cell has <i>E=1.100 V</i> and <i>(∂ E/∂ T)<sub>Z</sub>=-4.00×10<sup>−4</sup> V K<sup>−1</sup></i> at <i>T=298 K</i>. Evaluate <i>(∂ U/∂ Z)<sub>T</sub></i> in joules per coulomb using the stated mapping.</p><p><b>Solution.</b> Because a volt is a joule per coulomb,</p><span class=\"fl-display\">\\left(\\frac{\\partial U}{\\partial Z}\\right)_T=(298)(-4.00\\times10^{-4})-1.100=-1.219\\ \\mathrm{J\\,C^{-1}}</span><p>For one mole of singly charged reaction events, multiplying by Faraday's constant <i>F<sub>A</sub>=96485 C mol<sup>−1</sup></i> gives about <i>-117.6 kJ mol<sup>−1</sup></i>, subject to the chosen direction for positive charge transfer.</p><p><b>Check.</b> Both terms have voltage units. Reversing the reaction reverses the signs of charge transfer and the associated molar energy.</p>",
+    "body": "<p><b>Problem.</b> A reversible cell has <i>E=1.100 V</i> and <i>(∂ E/∂ T)<sub>Z</sub>=-4.00×10<sup>−4</sup> V K<sup>−1</sup></i> at <i>T=298 K</i>. Evaluate <i>(∂ U/∂ Z)<sub>T</sub></i> in joules per coulomb using the stated mapping.</p><p><b>Solution.</b> The reversible heat per unit charge is <span class=\"fl-inline\">T(\\partial E/\\partial T)_Z=-0.1192\\,\\mathrm{J/C}</span>. The load also receives <span class=\"fl-inline\">1.100\\,\\mathrm{J/C}</span> as electrical work. Subtracting that output gives</p><span class=\"fl-display\">\\left(\\frac{\\partial U}{\\partial Z}\\right)_T=(298)(-4.00\\times10^{-4})-1.100=-1.219\\ \\mathrm{J\\,C^{-1}}</span><p>One mole of singly charged transfers carries <span class=\"fl-inline\">F_A=96485\\,\\mathrm{C/mol}</span>. Using the unrounded value,</p><span class=\"fl-display\">(-1.2192\\,\\mathrm{J/C})F_A</span><span class=\"fl-display\">\\simeq-117.6\\,\\mathrm{kJ/mol}.</span><p>Both transfers remove energy from the discharging cell. Reversing the same reversible step reverses the energy and charge transfers.</p>",
     "heading": "Worked Example 6 - Voltage and reaction energy",
     "kind": "example"
    },
@@ -103,6 +109,12 @@ Feynman.add('1-45', 'lessons', [
     "body": "<p><b>Problem.</b> A constant-volume ideal-gas thermometer has pressure <i>80.0 kPa</i> at <i>240 K</i>. What pressure should it have at <i>360 K</i>?</p><p><b>Solution.</b> At fixed volume, <i>P/T</i> is constant:</p><span class=\"fl-display\">P_2=P_1\\frac{T_2}{T_1}=(80.0\\ \\mathrm{kPa})\\frac{360}{240}=120\\ \\mathrm{kPa}</span><p><b>Check.</b> A 50 percent absolute-temperature increase gives a 50 percent pressure increase. Celsius ratios would not preserve this proportionality because their zero is arbitrary.</p>",
     "heading": "Worked Example 8 - Calibrating an ideal-gas thermometer",
     "kind": "example"
+   },
+   {
+    "heading": "Self-check · Zero voltage slope",
+    "kind": "check",
+    "body": "<p>An equilibrated rigid cell would deliver <span class=\"fl-inline\">1.20\\,\\mathrm J</span> per coulomb at its present state. Its open-circuit voltage is locally independent of temperature. What are the reversible heat and internal-energy changes when it delivers a small charge of <span class=\"fl-inline\">2.0\\,\\mathrm{mC}</span> isothermally?</p>",
+    "answer": "<p>The zero slope implies zero reversible heat to first order. Electrical work leaves the cell, so <span class=\"fl-inline\">\\Delta U\\simeq-E\\Delta Z=-(1.20)(0.0020)\\,\\mathrm J=-2.4\\,\\mathrm{mJ}</span>. A finite-current experiment could still generate heat internally.</p>"
    }
   ]
  },
