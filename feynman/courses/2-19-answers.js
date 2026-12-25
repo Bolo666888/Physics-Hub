@@ -162,42 +162,82 @@ Feynman.add('2-19', 'answers', {
  "MCQ-17": {
   "answer": "B",
   "page": 16,
-  "why": "<p>The coordinate derivative of the potential produces the conservative force with a minus sign.</p>"
+  "why": "<p>For <span class=\"fl-inline\">L=m\\dot x^2/2-V(x)</span> the momentum is <span class=\"fl-inline\">\\partial L/\\partial\\dot x=m\\dot x</span> and the coordinate derivative is <span class=\"fl-inline\">-V'(x)</span>. The Euler–Lagrange equation therefore gives</p><span class=\"fl-display\">m\\ddot x=-V'(x).</span><p>For a quadratic potential with positive curvature the force points toward its minimum, checking the sign.</p>",
+  "other": {
+   "A": "<p>The sign would be positive if the Lagrangian contained <span class=\"fl-inline\">+V</span>. Here the potential is subtracted.</p>",
+   "C": "<p>The potential gradient has force units, and must equal a rate of change of momentum.</p>",
+   "D": "<p>The potential itself has energy units. Its spatial derivative supplies force units.</p>"
+  }
  },
  "MCQ-18": {
   "answer": "D",
   "page": 17,
-  "why": "<p>The coordinate derivative of the potential produces the conservative force with a minus sign.</p>"
+  "why": "<p>The shifted Lagrangian is <span class=\"fl-inline\">L-C</span>. For fixed times every trial action shifts by the same amount,</p><span class=\"fl-display\">S'[x]=S[x]-C(t_2-t_1).</span><p>This additive term has zero path variation. Equivalently, the derivative of <span class=\"fl-inline\">V+C</span> is still <span class=\"fl-inline\">V'</span>, leaving the force unchanged.</p>",
+  "other": {
+   "A": "<p>An additive energy has zero spatial derivative and therefore produces no force.</p>",
+   "B": "<p>All candidate actions shift equally, so their stationary paths are unchanged.</p>",
+   "C": "<p>The potential enters the Lagrangian with a minus sign. A positive shift of potential lowers the action.</p>"
+  }
  },
  "MCQ-19": {
   "answer": "A",
   "page": 18,
-  "why": "<p>Fixed displacement fixes average velocity, while the mean square penalizes fluctuations.</p>"
+  "why": "<p>For a free particle <span class=\"fl-inline\">L=m\\dot x^2/2</span>. The endpoints fix <span class=\"fl-inline\">\\int_0^T\\dot x\\,dt=\\Delta x</span>. By the Cauchy–Schwarz inequality,</p><span class=\"fl-display\">S=\\frac m2\\int_0^T\\dot x^2\\,dt\\ge\\frac{m(\\Delta x)^2}{2T}.</span><p>Equality requires constant signed velocity <span class=\"fl-inline\">\\Delta x/T</span>. Reversals spend part of the interval undoing displacement.</p>",
+  "other": {
+   "B": "<p>Equal times spent moving at opposite velocities would give zero displacement.</p>",
+   "C": "<p>Covering the distance in half the time doubles the speed during motion, making the action twice the minimum.</p>",
+   "D": "<p>Displacement fixes the integral of velocity, whereas the action depends on the integral of its square.</p>"
+  }
  },
  "MCQ-20": {
   "answer": "D",
   "page": 18,
-  "why": "<p>Fixed displacement fixes average velocity, while the mean square penalizes fluctuations.</p>"
+  "why": "<p>Write <span class=\"fl-inline\">v=\\bar v+u</span> with <span class=\"fl-inline\">\\bar v=\\Delta x/T</span>. The cross term vanishes because <span class=\"fl-inline\">\\int_0^T u\\,dt=0</span>. Expanding the kinetic action gives</p><span class=\"fl-display\">S=\\frac{mT}{2}\\bar v^2+\\frac m2\\int_0^T u^2\\,dt.</span><p>The second term is nonnegative and vanishes only for zero fluctuations up to sets of measure zero.</p>",
+  "other": {
+   "A": "<p>This is the cross term, which vanishes because the fluctuating velocity has zero mean.</p>",
+   "B": "<p>Squaring the fluctuating part of the velocity contributes a positive term for a particle of positive mass.</p>",
+   "C": "<p>Integrating before squaring would give zero even for large fluctuations of opposite signs.</p>"
+  }
  },
  "MCQ-21": {
   "answer": "D",
   "page": 19,
-  "why": "<p>Kinetic and negative potential contributions vary together, and Euler-Lagrange fixes their balance.</p>"
+  "why": "<p>With upward <span class=\"fl-inline\">y</span>, the potential is <span class=\"fl-inline\">mgy</span>. Hence <span class=\"fl-inline\">L_y=-mg</span> and <span class=\"fl-inline\">dL_{\\dot y}/dt=m\\ddot y</span>. Equating them gives <span class=\"fl-inline\">\\ddot y=-g</span>, independent of <span class=\"fl-inline\">m</span>. The negative sign agrees with a downward acceleration.</p>",
+  "other": {
+   "A": "<p>Increasing <span class=\"fl-inline\">y</span> raises the potential, so the force points in the negative direction.</p>",
+   "B": "<p>Constant acceleration follows from the nonzero constant force. Zero acceleration would require zero potential gradient here.</p>",
+   "C": "<p>The factor of two from differentiating the squared velocity cancels the one half. It does not multiply gravity.</p>"
+  }
  },
  "MCQ-22": {
   "answer": "B",
   "page": 20,
-  "why": "<p>Kinetic and negative potential contributions vary together, and Euler-Lagrange fixes their balance.</p>"
+  "why": "<p>Integrate <span class=\"fl-inline\">\\ddot y=-g</span> twice with <span class=\"fl-inline\">y(0)=y_0</span>. The second endpoint fixes the remaining constant.</p><span class=\"fl-display\">y(t)=y_0+v_0t-\\tfrac12gt^2,\\qquad v_0=\\frac{y_T-y_0}{T}+\\frac{gT}{2}.</span><p>If the endpoints have equal heights, the launch velocity is upward and the velocity vanishes midway through the flight.</p>",
+  "other": {
+   "A": "<p>The mean velocity is below the initial velocity because gravity slows the upward component throughout the interval.</p>",
+   "C": "<p>This subtracts the gravitational correction, leaving the trajectory short of its target by <span class=\"fl-inline\">gT^2</span>.</p>",
+   "D": "<p>The full velocity change has magnitude <span class=\"fl-inline\">gT</span>. The correction from mean to initial velocity is only half of it.</p>"
+  }
  },
  "MCQ-23": {
   "answer": "C",
   "page": 21,
-  "why": "<p>Oscillator paths reveal why stationary is safer than least and why endpoint time matters.</p>"
+  "why": "<p>The potential <span class=\"fl-inline\">V=m\\omega^2x^2/2</span> gives <span class=\"fl-inline\">V'=m\\omega^2x</span>. The Euler–Lagrange equation is <span class=\"fl-inline\">m\\ddot x=-m\\omega^2x</span>. Its solutions are combinations of <span class=\"fl-inline\">\\cos\\omega t</span> and <span class=\"fl-inline\">\\sin\\omega t</span> with coefficients constrained by the endpoints.</p>",
+  "other": {
+   "A": "<p>This describes an inverted oscillator with a force directed away from zero.</p>",
+   "B": "<p>The restoring force depends on displacement. The proposed velocity term also has the wrong units for acceleration.</p>",
+   "D": "<p>Zero acceleration is the free-particle equation. The oscillator has a restoring force away from the origin.</p>"
+  }
  },
  "MCQ-24": {
   "answer": "B",
   "page": 22,
-  "why": "<p>Oscillator paths reveal why stationary is safer than least and why endpoint time matters.</p>"
+  "why": "<p>Perturb the stationary zero path by <span class=\"fl-inline\">\\epsilon\\sin(\\pi t/T)</span>. Both endpoints stay fixed. The averages of the squared sine and cosine are each <span class=\"fl-inline\">1/2</span>, giving</p><span class=\"fl-display\">\\Delta S=\\frac{m\\epsilon^2T}{4}\\left[\\left(\\frac\\pi T\\right)^2-\\omega^2\\right].</span><p>For <span class=\"fl-inline\">T&gt;\\pi/\\omega</span> this direction lowers the action. Sufficiently rapid sine variations still raise it, confirming a saddle.</p>",
+  "other": {
+   "A": "<p>For a long interval the negative potential contribution outweighs the kinetic contribution of this perturbation.</p>",
+   "C": "<p>The sine vanishes at both <span class=\"fl-inline\">0</span> and <span class=\"fl-inline\">T</span>.</p>",
+   "D": "<p>The zero path is stationary. The negative change is quadratic in <span class=\"fl-inline\">\\epsilon</span>.</p>"
+  }
  },
  "MCQ-25": {
   "answer": "C",

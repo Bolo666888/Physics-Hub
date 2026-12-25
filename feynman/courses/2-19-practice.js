@@ -195,90 +195,98 @@ Feynman.add('2-19', 'practice', {
   {
    "id": "MCQ-17",
    "page": 9,
-   "prompt": "<p>Which statement about a Newtonian conservative particle is correct?</p>",
+   "prompt": "<p>A particle of constant mass has <span class=\"fl-inline\">L=m\\dot x^2/2-V(x)</span>. Which equation governs its stationary paths?</p>",
    "choices": [
-    "The conclusion follows without specifying any endpoint, boundary, constraint, or admissibility condition.",
-    "For <i>L=m(d(x)/dt)<sup>2</sup>/2-V(x)</i>, Euler-Lagrange gives <i>m(d²(x)/dt²)=-dV/dx</i>.",
-    "Using <i>L=T+V</i> gives the same force sign as <i>L=T-V</i>.",
-    "The relevant integral must vanish numerically on every physical solution, so its units and sign never matter."
-   ]
+    "<span class=\"fl-inline\">m\\ddot x=V'(x)</span>",
+    "<span class=\"fl-inline\">m\\ddot x=-V'(x)</span>",
+    "<span class=\"fl-inline\">m\\dot x=-V'(x)</span>",
+    "<span class=\"fl-inline\">m\\ddot x=-V(x)</span>"
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-18",
    "page": 9,
-   "prompt": "<p>Which consequence or diagnostic best follows from this statement: For <i>L=m(d(x)/dt)<sup>2</sup>/2-V(x)</i>, Euler-Lagrange gives <i>m(d²(x)/dt²)=-dV/dx</i>.</p>",
+   "prompt": "<p>For <span class=\"fl-inline\">L=T-V</span>, replace <span class=\"fl-inline\">V(x)</span> by <span class=\"fl-inline\">V(x)+C</span> with <span class=\"fl-inline\">C</span> constant. What happens on a fixed time interval of duration <span class=\"fl-inline\">\\Delta t</span>?</p>",
    "choices": [
-    "Using <i>L=T+V</i> gives the same force sign as <i>L=T-V</i>.",
-    "It proves that every stationary history is the unique global minimum among all imaginable paths.",
-    "It permits the integration-by-parts boundary term to be discarded before the boundary data are declared.",
-    "Adding a constant to <i>V</i> changes the action value but not the trajectory."
-   ]
+    "The force acquires an extra term <span class=\"fl-inline\">-C</span>.",
+    "Only the stationary path changes.",
+    "Each action increases by <span class=\"fl-inline\">C\\Delta t</span>.",
+    "Each action decreases by <span class=\"fl-inline\">C\\Delta t</span> and the trajectories stay the same."
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-19",
    "page": 10,
-   "prompt": "<p>Which statement about the free-particle action is correct?</p>",
+   "prompt": "<p>A free particle of positive mass travels between distinct positions on a line in a prescribed time <span class=\"fl-inline\">T</span>. Which path minimizes the kinetic action?</p>",
    "choices": [
-    "Uniform signed velocity minimizes the kinetic action between fixed positions and fixed times.",
-    "Any path with constant speed, including one that reverses direction, has the same minimum action.",
-    "The relevant integral must vanish numerically on every physical solution, so its units and sign never matter.",
-    "The conclusion follows without specifying any endpoint, boundary, constraint, or admissibility condition."
-   ]
+    "Uniform signed velocity.",
+    "Constant speed with a reversal halfway through.",
+    "Waiting for half the time and then moving uniformly.",
+    "Any path with the same net displacement."
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-20",
    "page": 10,
-   "prompt": "<p>Which consequence or diagnostic best follows from this statement: Uniform signed velocity minimizes the kinetic action between fixed positions and fixed times.</p>",
+   "prompt": "<p>For fixed free-particle endpoints write <span class=\"fl-inline\">v=\\bar v+u(t)</span>, with <span class=\"fl-inline\">\\bar v</span> the mean velocity. How much action does the fluctuation add compared with uniform motion?</p>",
    "choices": [
-    "It permits the integration-by-parts boundary term to be discarded before the boundary data are declared.",
-    "Any path with constant speed, including one that reverses direction, has the same minimum action.",
-    "It proves that every stationary history is the unique global minimum among all imaginable paths.",
-    "Velocity fluctuations add a nonnegative integral of the squared deviation from the average velocity."
-   ]
+    "<span class=\"fl-inline\">m\\bar v\\int_0^T u\\,dt</span>",
+    "<span class=\"fl-inline\">-\\dfrac m2\\int_0^T u^2\\,dt</span>",
+    "<span class=\"fl-inline\">\\dfrac{m}{2T}\\left(\\int_0^T u\\,dt\\right)^2</span>",
+    "<span class=\"fl-inline\">\\dfrac m2\\int_0^T u^2\\,dt</span>"
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-21",
    "page": 10,
-   "prompt": "<p>Which statement about motion in uniform gravity is correct?</p>",
+   "prompt": "<p>For <span class=\"fl-inline\">L=m\\dot y^2/2-mgy</span> with <span class=\"fl-inline\">y</span> increasing upward and <span class=\"fl-inline\">g&gt;0</span>, what is the stationary trajectory’s acceleration?</p>",
    "choices": [
-    "The relevant integral must vanish numerically on every physical solution, so its units and sign never matter.",
-    "The action is minimized by keeping the particle at the greatest possible height with arbitrarily large speed.",
-    "The conclusion follows without specifying any endpoint, boundary, constraint, or admissibility condition.",
-    "For <i>L=m(d(y)/dt)<sup>2</sup>/2-mgy</i>, the stationary equation is <i>(d²(y)/dt²)=-g</i>."
-   ]
+    "<span class=\"fl-inline\">+g</span>",
+    "<span class=\"fl-inline\">0</span>",
+    "<span class=\"fl-inline\">-2g</span>",
+    "<span class=\"fl-inline\">-g</span>"
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-22",
    "page": 10,
-   "prompt": "<p>Which consequence or diagnostic best follows from this statement: For <i>L=m(d(y)/dt)<sup>2</sup>/2-mgy</i>, the stationary equation is <i>(d²(y)/dt²)=-g</i>.</p>",
+   "prompt": "<p>In uniform downward gravity a particle goes from <span class=\"fl-inline\">y_0</span> to <span class=\"fl-inline\">y_T</span> in time <span class=\"fl-inline\">T&gt;0</span>. With upward positive, which initial velocity makes the parabolic path meet both endpoints?</p>",
    "choices": [
-    "The action is minimized by keeping the particle at the greatest possible height with arbitrarily large speed.",
-    "Two endpoint positions and times determine the constants in the parabolic path.",
-    "It permits the integration-by-parts boundary term to be discarded before the boundary data are declared.",
-    "It proves that every stationary history is the unique global minimum among all imaginable paths."
-   ]
+    "<span class=\"fl-inline\">(y_T-y_0)/T</span>",
+    "<span class=\"fl-inline\">(y_T-y_0)/T+gT/2</span>",
+    "<span class=\"fl-inline\">(y_T-y_0)/T-gT/2</span>",
+    "<span class=\"fl-inline\">(y_T-y_0)/T+gT</span>"
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-23",
    "page": 11,
-   "prompt": "<p>Which statement about the harmonic oscillator is correct?</p>",
+   "prompt": "<p>For <span class=\"fl-inline\">L=m(\\dot x^2-\\omega^2x^2)/2</span> with <span class=\"fl-inline\">\\omega&gt;0</span>, which equation must a stationary path satisfy?</p>",
    "choices": [
-    "Every oscillator boundary-value problem has exactly one classical solution for any endpoint separation.",
-    "The relevant integral must vanish numerically on every physical solution, so its units and sign never matter.",
-    "The stationary paths satisfy <i>(d²(x)/dt²)+ω<sup>2</sup>x=0</i>.",
-    "The conclusion follows without specifying any endpoint, boundary, constraint, or admissibility condition."
-   ]
+    "<span class=\"fl-inline\">\\ddot x-\\omega^2x=0</span>",
+    "<span class=\"fl-inline\">\\ddot x+\\omega^2\\dot x=0</span>",
+    "<span class=\"fl-inline\">\\ddot x+\\omega^2x=0</span>",
+    "<span class=\"fl-inline\">\\ddot x=0</span>"
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-24",
    "page": 11,
-   "prompt": "<p>Which consequence or diagnostic best follows from this statement: The stationary paths satisfy <i>(d²(x)/dt²)+ω<sup>2</sup>x=0</i>.</p>",
+   "prompt": "<p>A harmonic oscillator has <span class=\"fl-inline\">x(0)=x(T)=0</span>. What does the perturbation <span class=\"fl-inline\">\\epsilon\\sin(\\pi t/T)</span> of the zero path show for <span class=\"fl-inline\">T&gt;\\pi/\\omega</span>?</p>",
    "choices": [
-    "Every oscillator boundary-value problem has exactly one classical solution for any endpoint separation.",
-    "For sufficiently long endpoint intervals, the stationary action can have negative variation directions.",
-    "It proves that every stationary history is the unique global minimum among all imaginable paths.",
-    "It permits the integration-by-parts boundary term to be discarded before the boundary data are declared."
-   ]
+    "The zero path is a strict minimum for every <span class=\"fl-inline\">T</span>.",
+    "There is an admissible direction of lower action.",
+    "The varied path violates the endpoint conditions.",
+    "The first-order change alone is negative."
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-25",
