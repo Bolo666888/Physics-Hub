@@ -166,7 +166,7 @@ Feynman.add('1-44', 'practice', {
     "<i>4.00</i>",
     "<i>1.33</i>"
    ],
-   "section": "1"
+   "section": "2"
   },
   {
    "id": "MCQ-15",
@@ -610,7 +610,8 @@ Feynman.add('1-44', 'practice', {
    "id": "FRQ-02",
    "page": 14,
    "title": "Pressure-volume paths",
-   "prompt": "<p>One mole of gas expands from <i>2.00 L</i> to <i>5.00 L</i>. Path A is at constant <i>200 kPa</i>. Path B has pressure decreasing linearly from <i>200 kPa</i> to <i>100 kPa</i>.</p><p><b>(a) (3 points)</b> Sketch both paths on one <i>pV</i> graph.</p><p><b>(b) (3 points)</b> Calculate work along each path.</p><p><b>(c) (3 points)</b> If the internal-energy change is <i>300 J</i> on both paths, find the heat absorbed on each.</p><p><b>(d) (3 points)</b> Use the results to explain state versus path dependence.</p>"
+   "prompt": "<p>One mole of gas goes quasistatically from <span class=\"fl-inline\">2.00\\,\\mathrm L</span> at <span class=\"fl-inline\">200\\,\\mathrm{kPa}</span> to <span class=\"fl-inline\">5.00\\,\\mathrm L</span> at <span class=\"fl-inline\">100\\,\\mathrm{kPa}</span>. On path A it expands at <span class=\"fl-inline\">200\\,\\mathrm{kPa}</span> to <span class=\"fl-inline\">5.00\\,\\mathrm L</span>, then cools at fixed volume until the pressure is <span class=\"fl-inline\">100\\,\\mathrm{kPa}</span>. On path B the pressure falls linearly with volume between the same states. Assume only pressure–volume work.</p><p><b>(a) (3 points)</b> Sketch both paths on one <i>pV</i> graph.</p><p><b>(b) (3 points)</b> Calculate work along each path.</p><p><b>(c) (3 points)</b> If the internal-energy change is <i>300 J</i> on both paths, find the net heat absorbed on each.</p><p><b>(d) (3 points)</b> Use the results to explain state versus path dependence.</p>",
+   "section": "1"
   },
   {
    "id": "FRQ-03",
