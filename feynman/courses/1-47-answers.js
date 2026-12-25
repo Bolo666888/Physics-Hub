@@ -152,7 +152,7 @@ Feynman.add('1-47', 'answers', {
  "MCQ-16": {
   "answer": "A",
   "page": 7,
-  "why": "<p>Dropping terms such as a density excess times strain gives the first-order acoustic model.</p><p><b>Diagnostic reasoning and transfer.</b> State the dimensionless small parameter, retain first-order terms consistently, and avoid selectively keeping convenient quadratic terms. The wave equation follows from inertia opposed by a restoring pressure gradient, so signs can be checked physically. Before accepting a result, check direction, dimensions, limiting behavior, and whether the continuum and small-amplitude assumptions are actually satisfied. A numerical match without that physical audit is incomplete.</p>",
+  "why": "<p>For longitudinal strain <span class=\"fl-inline\">s=\\partial_x\\chi</span>, exact mass conservation gives <span class=\"fl-inline\">\\rho=\\rho_0/(1+s)</span>. Expanding for <span class=\"fl-inline\">|s|\\ll1</span> yields</p><span class=\"fl-display\">\\rho-\\rho_0=-\\rho_0s+\\rho_0s^2+\\cdots.</span><p>The quadratic correction is smaller than the leading change by a factor of order <span class=\"fl-inline\">|s|</span>. The exact law still applies when the strain is large, but its linear approximation loses accuracy.</p>",
   "other": {
    "B": "<p>The starting relation conserves mass; approximation enters only in expressing small departures.</p>",
    "C": "<p>Equilibrium pressure remains finite.</p>",
@@ -162,7 +162,7 @@ Feynman.add('1-47', 'answers', {
  "MCQ-17": {
   "answer": "D",
   "page": 8,
-  "why": "<p>A spatial pressure gradient creates unequal face forces and accelerates the slab.</p><p><b>Diagnostic reasoning and transfer.</b> For any continuum element, write tractions on all faces with signs before taking the small-width limit. The wave equation follows from inertia opposed by a restoring pressure gradient, so signs can be checked physically. Before accepting a result, check direction, dimensions, limiting behavior, and whether the continuum and small-amplitude assumptions are actually satisfied. A numerical match without that physical audit is incomplete.</p>",
+  "why": "<p>Pressure on the left face pushes a slice of area <span class=\"fl-inline\">A</span> to the right. Pressure on the right face pushes it back. For a thickness <span class=\"fl-inline\">dx</span> their sum is</p><span class=\"fl-display\">F_x=A[P(x)-P(x+dx)]</span><span class=\"fl-display\">\\simeq-A\\,\\partial_x P\\,dx.</span><p>A uniform background pressure cancels, leaving the gradient of the disturbance to accelerate the slice.</p>",
   "other": {
    "A": "<p>Uniform pressure acts on both faces and cancels.</p>",
    "B": "<p>Displacement matters through gradients and constitutive response, not as a direct force.</p>",
@@ -172,7 +172,7 @@ Feynman.add('1-47', 'answers', {
  "MCQ-18": {
   "answer": "D",
   "page": 8,
-  "why": "<p>From <i>ρ<sub>0</sub>χ<sub>tt</sub>=-P<sub>e,x</sub></i>, a negative gradient gives positive acceleration.</p><p><b>Diagnostic reasoning and transfer.</b> Pressure force points from higher toward lower pressure, providing a physical check on the differential sign. The wave equation follows from inertia opposed by a restoring pressure gradient, so signs can be checked physically. Before accepting a result, check direction, dimensions, limiting behavior, and whether the continuum and small-amplitude assumptions are actually satisfied. A numerical match without that physical audit is incomplete.</p>",
+  "why": "<p>The pressure on the left is larger than that on the right, so the left face exerts the stronger push. Dividing the net force by the positive mass gives</p><span class=\"fl-display\">\\partial_t^2\\chi=-\\frac{1}{\\rho_0}\\partial_x P_e&gt;0.</span><p>This determines the acceleration. A parcel initially moving left could still be slowing down.</p>",
   "other": {
    "A": "<p>A nonzero gradient produces a nonzero force.</p>",
    "B": "<p>The sign is opposite the gradient.</p>",
@@ -182,7 +182,7 @@ Feynman.add('1-47', 'answers', {
  "MCQ-19": {
   "answer": "A",
   "page": 8,
-  "why": "<p>Substitution gives two minus signs that cancel, and <i>ρ<sub>0</sub></i> divides out.</p><p><b>Diagnostic reasoning and transfer.</b> Combine relations symbolically before inserting numbers; track the two minus signs from compression and pressure force. The wave equation follows from inertia opposed by a restoring pressure gradient, so signs can be checked physically. Before accepting a result, check direction, dimensions, limiting behavior, and whether the continuum and small-amplitude assumptions are actually satisfied. A numerical match without that physical audit is incomplete.</p>",
+  "why": "<p>Combine the pressure response with the density change to write <span class=\"fl-inline\">P_e=-\\kappa\\rho_0\\chi_x</span>. For uniform equilibrium density and constant <span class=\"fl-inline\">\\kappa</span>, substitution in the force equation gives</p><span class=\"fl-display\">\\rho_0\\chi_{tt}=-\\partial_x(-\\kappa\\rho_0\\chi_x)</span><span class=\"fl-display\">=\\kappa\\rho_0\\chi_{xx}.</span><p>The two signs cancel. Divide by <span class=\"fl-inline\">\\rho_0</span> to obtain a wave equation with speed <span class=\"fl-inline\">\\sqrt\\kappa</span>.</p>",
   "other": {
    "B": "<p>This first-order equation does not follow from Newton's second law.</p>",
    "C": "<p>One minus sign has been lost in this option.</p>",
@@ -192,7 +192,7 @@ Feynman.add('1-47', 'answers', {
  "MCQ-20": {
   "answer": "B",
   "page": 8,
-  "why": "<p>Both second derivatives contribute minus squares, leaving the dispersion relation.</p><p><b>Diagnostic reasoning and transfer.</b> Verify candidates by differentiating twice; the amplitude should cancel from a linear homogeneous wave equation. The wave equation follows from inertia opposed by a restoring pressure gradient, so signs can be checked physically. Before accepting a result, check direction, dimensions, limiting behavior, and whether the continuum and small-amplitude assumptions are actually satisfied. A numerical match without that physical audit is incomplete.</p>",
+  "why": "<p>Two time derivatives give <span class=\"fl-inline\">\\chi_{tt}=-\\omega^2\\chi</span> and two spatial derivatives give <span class=\"fl-inline\">\\chi_{xx}=-k^2\\chi</span>. Equating the coefficients in <span class=\"fl-inline\">\\chi_{tt}=c_s^2\\chi_{xx}</span> gives</p><span class=\"fl-display\">\\omega^2=c_s^2k^2.</span><p>The common negative sign comes from two derivatives of the cosine. The amplitude cancels for a nontrivial sinusoid.</p>",
   "other": {
    "A": "<p>The squared relation permits signs associated with direction conventions.</p>",
    "C": "<p>The dimensions of this sum are inconsistent.</p>",
@@ -202,17 +202,17 @@ Feynman.add('1-47', 'answers', {
  "MCQ-21": {
   "answer": "C",
   "page": 9,
-  "why": "<p>Independent right- and left-going profiles sum by linearity.</p><p><b>Diagnostic reasoning and transfer.</b> The two arbitrary functions represent independent initial-data channels moving in opposite directions. Traveling and standing solutions are selected by initial and boundary data rather than by the differential equation alone. Before accepting a result, check direction, dimensions, limiting behavior, and whether the continuum and small-amplitude assumptions are actually satisfied. A numerical match without that physical audit is incomplete.</p>",
+  "why": "<p>Write <span class=\"fl-inline\">u=x-c_st</span> and <span class=\"fl-inline\">v=x+c_st</span>. In these coordinates the wave equation becomes <span class=\"fl-inline\">\\partial_u\\partial_v\\chi=0</span>. Integrating once gives <span class=\"fl-inline\">\\partial_u\\chi=f'(u)</span> and integrating again gives</p><span class=\"fl-display\">\\chi=f(x-c_st)+g(x+c_st).</span><p>The two functions independently encode waves traveling in opposite directions.</p>",
   "other": {
    "A": "<p>Separated solutions form a subset, not the most general representation.</p>",
-   "B": "<p>A product does not generally solve the linear equation because cross behavior does not cancel.</p>",
+   "B": "<p>A product gives <span class=\"fl-inline\">\\partial_u\\partial_v\\chi=f'(u)g'(v)</span>, which need not vanish. The general solution requires the mixed derivative to vanish.</p>",
    "D": "<p>This lacks the required linked space-time dependence.</p>"
   }
  },
  "MCQ-22": {
   "answer": "B",
   "page": 9,
-  "why": "<p>Equal opposite components reproduce the initial shape and cancel initial velocity.</p><p><b>Diagnostic reasoning and transfer.</b> Use both initial displacement and initial velocity; a snapshot alone cannot determine a unique traveling-wave decomposition. Traveling and standing solutions are selected by initial and boundary data rather than by the differential equation alone. Before accepting a result, check direction, dimensions, limiting behavior, and whether the continuum and small-amplitude assumptions are actually satisfied. A numerical match without that physical audit is incomplete.</p>",
+  "why": "<p>For an initial profile <span class=\"fl-inline\">h(x)</span> and zero initial velocity, take equal right- and left-going copies,</p><span class=\"fl-display\">\\chi(x,t)=\\tfrac12h(x-c_st)+\\tfrac12h(x+c_st).</span><p>At <span class=\"fl-inline\">t=0</span> the two halves add to <span class=\"fl-inline\">h(x)</span>. Their time derivatives have opposite signs, so their initial velocities cancel as required.</p>",
   "other": {
    "A": "<p>That would give nonzero initial velocity unless paired appropriately.</p>",
    "C": "<p>Nonzero curvature generally generates acceleration.</p>",
@@ -222,7 +222,7 @@ Feynman.add('1-47', 'answers', {
  "MCQ-23": {
   "answer": "D",
   "page": 9,
-  "why": "<p>The interference leaves fixed nodes and antinodes while material continues oscillating.</p><p><b>Diagnostic reasoning and transfer.</b> Standing does not mean inactive; it describes a stationary amplitude pattern created by active counterpropagating components. Traveling and standing solutions are selected by initial and boundary data rather than by the differential equation alone. Before accepting a result, check direction, dimensions, limiting behavior, and whether the continuum and small-amplitude assumptions are actually satisfied. A numerical match without that physical audit is incomplete.</p>",
+  "why": "<p>With the same amplitude, frequency and polarization in opposite directions, the traveling sine waves add to</p><span class=\"fl-display\">2A\\sin(kx)\\cos(\\omega t).</span><p>The spatial factor fixes node positions, while the temporal factor makes the other locations oscillate. Unequal amplitudes would generally leave some traveling energy flux.</p>",
   "other": {
    "A": "<p>A static field has no oscillatory wave motion.</p>",
    "B": "<p>One microscopic event does not create a sustained macroscopic pattern.</p>",
@@ -232,7 +232,7 @@ Feynman.add('1-47', 'answers', {
  "MCQ-24": {
   "answer": "C",
   "page": 10,
-  "why": "<p>A node must vanish for every time, so its spatial amplitude factor must be zero.</p><p><b>Diagnostic reasoning and transfer.</b> Set the spatial factor to zero because a true node remains fixed through the entire time cycle. Traveling and standing solutions are selected by initial and boundary data rather than by the differential equation alone. Before accepting a result, check direction, dimensions, limiting behavior, and whether the continuum and small-amplitude assumptions are actually satisfied. A numerical match without that physical audit is incomplete.</p>",
+  "why": "<p>A node is a position of zero displacement for every time. The temporal factor periodically vanishes everywhere. Permanent nodes instead require</p><span class=\"fl-display\">\\sin(kx)=0,\\qquad x=\\frac{n\\pi}{k}.</span><p>Adjacent nodes differ by <span class=\"fl-inline\">\\pi/k=\\lambda/2</span>.</p>",
   "other": {
    "A": "<p>This selects instants, not positions that remain nodes.</p>",
    "B": "<p>This would remove the entire wave and cannot identify discrete nodes.</p>",

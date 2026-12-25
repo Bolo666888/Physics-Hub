@@ -189,7 +189,8 @@ Feynman.add('1-47', 'practice', {
     "Mass is not conserved exactly",
     "Pressure becomes zero",
     "Only sine waves are permitted"
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-17",
@@ -200,84 +201,92 @@ Feynman.add('1-47', 'practice', {
     "Its displacement alone",
     "Its equilibrium density alone",
     "The pressure difference between its two faces"
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-18",
    "page": 7,
-   "prompt": "<p>If excess pressure decreases as <i>x</i> increases, then <i>∂ P<sub>e</sub>/∂ x&lt;0</i>. The local acceleration is</p>",
+   "prompt": "<p>If <span class=\"fl-inline\">\\partial P_e/\\partial x&lt;0</span> in a small sound disturbance, in which direction is the local acceleration?</p>",
    "choices": [
     "necessarily zero",
     "toward negative <i>x</i>",
     "undefined",
     "toward positive <i>x</i>"
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-19",
    "page": 7,
-   "prompt": "<p>Combine <i>P<sub>e</sub>=κρ<sub>e</sub></i>, <i>ρ<sub>e</sub>=-ρ<sub>0</sub>χ<sub>x</sub></i>, and <i>ρ<sub>0</sub>χ<sub>tt</sub>=-P<sub>e,x</sub></i>. The result is</p>",
+   "prompt": "<p>In a uniform fluid, combine <span class=\"fl-inline\">P_e=\\kappa\\rho_e</span>, <span class=\"fl-inline\">\\rho_e=-\\rho_0\\chi_x</span> and <span class=\"fl-inline\">\\rho_0\\chi_{tt}=-\\partial_xP_e</span>. Subscripts on displacement denote derivatives. What follows for constant <span class=\"fl-inline\">\\kappa</span>?</p>",
    "choices": [
-    "<i>χ<sub>tt</sub>=κχ<sub>xx</sub></i>",
-    "<i>χ<sub>t</sub>=κχ<sub>x</sub></i>",
-    "<i>χ<sub>tt</sub>=-κχ<sub>xx</sub></i>",
-    "<i>χ<sub>xx</sub>=0</i>"
-   ]
+    "<span class=\"fl-inline\">\\chi_{tt}=\\kappa\\chi_{xx}</span>",
+    "<span class=\"fl-inline\">\\chi_t=\\kappa\\chi_x</span>",
+    "<span class=\"fl-inline\">\\chi_{tt}=-\\kappa\\chi_{xx}</span>",
+    "<span class=\"fl-inline\">\\chi_{xx}=0</span>"
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-20",
    "page": 8,
-   "prompt": "<p>For <i>χ=Acos(kx-ω t)</i>, the wave equation requires</p>",
+   "prompt": "<p>For a nonzero sinusoid <span class=\"fl-inline\">\\chi=A\\cos(kx-\\omega t)</span>, which relation does <span class=\"fl-inline\">\\chi_{tt}=c_s^2\\chi_{xx}</span> require?</p>",
    "choices": [
-    "<i>ω=-c<sub>s</sub>k</i> only",
-    "<i>ω<sup>2</sup>=c<sub>s</sub><sup>2</sup>k<sup>2</sup></i>",
-    "<i>ω=k+c<sub>s</sub></i>",
-    "<i>A=c<sub>s</sub></i>"
-   ]
+    "<span class=\"fl-inline\">\\omega=-c_s k</span> only",
+    "<span class=\"fl-inline\">\\omega^2=c_s^2 k^2</span>",
+    "<span class=\"fl-inline\">\\omega=k+c_s</span>",
+    "<span class=\"fl-inline\">A=c_s</span>"
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-21",
    "page": 8,
    "prompt": "<p>Which is the general twice-differentiable solution of the one-dimensional nondispersive wave equation?</p>",
    "choices": [
-    "<i>χ=f(x)g(t)</i> only",
-    "<i>χ=f(x-c<sub>s</sub>t)g(x+c<sub>s</sub>t)</i>",
-    "<i>χ=f(x-c<sub>s</sub>t)+g(x+c<sub>s</sub>t)</i>",
-    "<i>χ=f(c<sub>s</sub>)+g(t)</i>"
-   ]
+    "<span class=\"fl-inline\">\\chi=f(x)g(t)</span> only",
+    "<span class=\"fl-inline\">\\chi=f(x-c_st)g(x+c_st)</span>",
+    "<span class=\"fl-inline\">\\chi=f(x-c_st)+g(x+c_st)</span>",
+    "<span class=\"fl-inline\">\\chi=f(c_s)+g(t)</span>"
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-22",
    "page": 8,
-   "prompt": "<p>A string of initial displacement is released from rest on an infinite nondispersive medium. What happens in the ideal d'Alembert solution?</p>",
+   "prompt": "<p>An infinite ideal string is given a smooth localized initial displacement and released from rest. What does the nondispersive wave equation predict?</p>",
    "choices": [
     "The entire profile moves right",
     "Half-amplitude copies move right and left",
     "It remains motionless forever",
     "Its amplitude instantly doubles"
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-23",
    "page": 8,
-   "prompt": "<p>A standing wave is produced most directly by</p>",
+   "prompt": "<p>Which arrangement produces a pure standing wave in a uniform lossless one-dimensional medium?</p>",
    "choices": [
     "one static pressure field",
     "a single molecule moving once",
     "destroying all reflections",
-    "superposing equal-frequency waves traveling in opposite directions"
-   ]
+    "superposing coherent waves of equal frequency, amplitude and polarization traveling in opposite directions"
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-24",
    "page": 8,
-   "prompt": "<p>Two equal waves yield <i>2Asin(kx)cos(ω t)</i>. Displacement nodes occur where</p>",
+   "prompt": "<p>In the standing wave <span class=\"fl-inline\">\\chi=2A\\sin(kx)\\cos(\\omega t)</span> with <span class=\"fl-inline\">A,k,\\omega&gt;0</span>, what condition locates the displacement nodes?</p>",
    "choices": [
-    "<i>cos(ω t)=1</i>",
-    "<i>A=0</i> only",
-    "<i>sin(kx)=0</i>",
-    "<i>k=0</i>"
-   ]
+    "<span class=\"fl-inline\">\\cos(\\omega t)=1</span>",
+    "<span class=\"fl-inline\">A=0</span> only",
+    "<span class=\"fl-inline\">\\sin(kx)=0</span>",
+    "<span class=\"fl-inline\">k=0</span>"
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-25",
