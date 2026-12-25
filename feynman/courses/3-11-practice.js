@@ -3,68 +3,74 @@ Feynman.add('3-11', 'practice', {
   {
    "id": "MCQ-01",
    "page": 4,
-   "prompt": "<p>Which matrix is <i>σ<sub>y</sub></i>?</p>",
+   "prompt": "<p>Which matrix represents <span class=\"fl-inline\">\\sigma_y</span> in the usual ordered <span class=\"fl-inline\">+z,-z</span> basis?</p>",
    "choices": [
-    "The real off-diagonal matrix <i>(0,1;1,0)</i>, which is <i>σ<sub>x</sub></i>",
-    "<i>(0,-i;i,0)</i>",
-    "<i>(1,0;0,-1)</i>",
-    "<i>(1,0;0,1)</i>"
-   ]
+    "<span class=\"fl-inline\">\\begin{pmatrix}0&amp;1\\\\1&amp;0\\end{pmatrix}</span>",
+    "<span class=\"fl-inline\">\\begin{pmatrix}0&amp;-i\\\\i&amp;0\\end{pmatrix}</span>",
+    "<span class=\"fl-inline\">\\begin{pmatrix}1&amp;0\\\\0&amp;-1\\end{pmatrix}</span>",
+    "<span class=\"fl-inline\">\\begin{pmatrix}1&amp;0\\\\0&amp;1\\end{pmatrix}</span>"
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-02",
    "page": 4,
    "prompt": "<p>What is <i>σ<sub>x</sub>σ<sub>y</sub></i>?</p>",
    "choices": [
-    "<i>-iσ<sub>z</sub></i>, which is the product obtained in the reversed order <i>σ<sub>y</sub>σ<sub>x</sub></i>",
+    "<span class=\"fl-inline\">-i\\sigma_z</span>",
     "<i>I</i>",
     "<i>iσ<sub>z</sub></i>",
     "<i>0</i>"
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-03",
    "page": 4,
-   "prompt": "<p>Which set spans every two-by-two matrix?</p>",
+   "prompt": "<p>Which set spans every complex two-by-two matrix when complex coefficients are allowed?</p>",
    "choices": [
-    "<i>I,σ<sub>z</sub></i> only, a set that spans diagonal matrices but no general off-diagonal entries",
-    "<i>σ<sub>x</sub>,σ<sub>y</sub></i> only",
-    "<i>I</i> only",
-    "<i>I,σ<sub>x</sub>,σ<sub>y</sub>,σ<sub>z</sub></i>"
-   ]
+    "<span class=\"fl-inline\">I,\\sigma_z</span>",
+    "<span class=\"fl-inline\">\\sigma_x,\\sigma_y</span>",
+    "<span class=\"fl-inline\">I</span>",
+    "<span class=\"fl-inline\">I,\\sigma_x,\\sigma_y,\\sigma_z</span>"
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-04",
    "page": 4,
-   "prompt": "<p>What does adding <i>E<sub>0</sub>I</i> do in a closed two-state system?</p>",
+   "prompt": "<p>What does adding a real constant <span class=\"fl-inline\">E_0 I</span> to the entire Hamiltonian of an isolated two-state system do?</p>",
    "choices": [
     "It changes every transition probability by altering the relative energy gap between the two eigenstates.",
     "It shifts both energies and adds only a common phase.",
     "It changes only one basis amplitude magnitude.",
     "It destroys Hermiticity."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-05",
    "page": 5,
-   "prompt": "<p>In <i>H=-μ</i> <b><i>σ</i></b> <i>·</i> <b><i>B</i></b>, what ensures Hermiticity?</p>",
+   "prompt": "<p>For real <span class=\"fl-inline\">\\mu</span> and arbitrary physical field direction, what ensures Hermiticity of <span class=\"fl-inline\">H=-\\mu\\boldsymbol\\sigma\\cdot\\mathbf B</span>?</p>",
    "choices": [
     "Identical off-diagonal entries even when they are complex.",
     "An imaginary magnetic field.",
-    "Deleting the y component.",
+    "Requiring <span class=\"fl-inline\">B_y=0</span> because imaginary matrix entries are forbidden.",
     "Real field components and conjugate off-diagonal entries."
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-06",
    "page": 5,
    "prompt": "<p>Which statement correctly connects a matrix and an operator?</p>",
    "choices": [
-    "An operator has only one possible matrix, unchanged under every rotation or rephasing of the basis.",
+    "Changing the basis physically rotates the measured apparatus in every case.",
     "The matrix is the operator's representation in a chosen basis.",
     "An operator has only one possible matrix.",
     "A matrix is basis independent but the operator is not."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-07",
@@ -75,7 +81,8 @@ Feynman.add('3-11', 'practice', {
     "It forces all stationary energies to be equal by replacing the Hamiltonian with one scalar value.",
     "It removes complex phases.",
     "It converts amplitudes directly into probabilities."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-08",
@@ -86,7 +93,8 @@ Feynman.add('3-11', 'practice', {
     "Both are replaced by probabilities.",
     "Order has no meaning.",
     "<i>σ<sub>y</sub></i>"
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-09",

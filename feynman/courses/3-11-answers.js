@@ -2,19 +2,19 @@ Feynman.add('3-11', 'answers', {
  "MCQ-01": {
   "answer": "B",
   "page": 3,
-  "why": "<p>Its imaginary conjugate off-diagonal entries define the y component and make it Hermitian. Its square is the identity and its two off-diagonal entries are conjugates, providing independent algebra and Hermiticity checks. Deeper check: Verify the remaining five sigma actions.</p>",
+  "why": "<p>Read each matrix column as the image of a basis ket. In the ordered <span class=\"fl-inline\">+z,-z</span> basis the six actions are</p><span class=\"fl-display\">\\begin{aligned}\\sigma_x|\\pm z\\rangle&amp;=|\\mp z\\rangle,\\\\\\sigma_y|\\pm z\\rangle&amp;=\\pm i|\\mp z\\rangle,\\\\\\sigma_z|\\pm z\\rangle&amp;=\\pm|\\pm z\\rangle.\\end{aligned}</span><p>Thus <span class=\"fl-inline\">\\sigma_y</span> has columns <span class=\"fl-inline\">(0,i)^T</span> and <span class=\"fl-inline\">(-i,0)^T</span>. Acting twice multiplies by <span class=\"fl-inline\">i(-i)=1</span> on either input.</p>",
   "other": {
-   "A": "<p>Those real off-diagonal entries are sigma x and contain no quarter-cycle phases.</p>",
-   "C": "<p>This diagonal matrix is sigma z, so it cannot exchange the two basis kets.</p>",
+   "A": "<p>The real off-diagonal ones exchange the two basis vectors with the phases of <span class=\"fl-inline\">\\sigma_x</span>.</p>",
+   "C": "<p>The diagonal entries <span class=\"fl-inline\">1,-1</span> give <span class=\"fl-inline\">\\sigma_z</span> and do not exchange the kets.</p>",
    "D": "<p>The identity leaves both basis kets unchanged rather than producing the y action.</p>"
   }
  },
  "MCQ-02": {
   "answer": "C",
   "page": 3,
-  "why": "<p>Direct multiplication or the cyclic Pauli rule fixes the sign. The cyclic order x-y-z gives the positive sign, whereas exchanging x and y gives the negative sign by anticommutation. Deeper check: Relate this to noncommuting rotations.</p>",
+  "why": "<p>Multiplying in the stated order gives</p><span class=\"fl-display\">\\begin{pmatrix}0&amp;1\\\\1&amp;0\\end{pmatrix}\\begin{pmatrix}0&amp;-i\\\\i&amp;0\\end{pmatrix}=\\begin{pmatrix}i&amp;0\\\\0&amp;-i\\end{pmatrix}=i\\sigma_z.</span><p>Reversing the order negates the product. Consequently <span class=\"fl-inline\">[\\sigma_x,\\sigma_y]=2i\\sigma_z</span>, the term responsible for the order dependence of successive small rotations about the two axes.</p>",
   "other": {
-   "A": "<p>This is sigma y sigma x, the reversed product, so its imaginary sign is opposite.</p>",
+   "A": "<p>That is <span class=\"fl-inline\">\\sigma_y\\sigma_x</span>. The reversed order gives the opposite sign.</p>",
    "B": "<p>Distinct Pauli matrices do not multiply to the identity; each squares to the identity only with itself.</p>",
    "D": "<p>Both factors are invertible, so their product cannot be the zero matrix.</p>"
   }
@@ -22,7 +22,7 @@ Feynman.add('3-11', 'answers', {
  "MCQ-03": {
   "answer": "D",
   "page": 3,
-  "why": "<p>Four linearly independent matrices match the four complex entries of a general matrix. The coefficient of each basis matrix can also be extracted by half the trace of that matrix multiplied by the target matrix. Deeper check: Compute the coefficients of a supplied matrix.</p>",
+  "why": "<p>With complex coefficients write <span class=\"fl-inline\">M=m_0I+\\sum_j m_j\\sigma_j</span>. Trace orthogonality gives</p><span class=\"fl-display\">m_0=\\tfrac12\\operatorname{tr}M,\\quad m_j=\\tfrac12\\operatorname{tr}(\\sigma_j M).</span><p>For example, <span class=\"fl-inline\">\\begin{pmatrix}2&amp;1-i\\\\1+i&amp;0\\end{pmatrix}</span> has all four coefficients equal to one. The method works for any complex matrix, with real coefficients in the Hermitian case.</p>",
   "other": {
    "A": "<p>Identity and sigma z span only diagonal matrices, leaving both off-diagonal entries inaccessible.</p>",
    "B": "<p>Sigma x and sigma y span off-diagonal structure but cannot supply independent diagonal entries.</p>",
@@ -32,7 +32,7 @@ Feynman.add('3-11', 'answers', {
  "MCQ-04": {
   "answer": "B",
   "page": 3,
-  "why": "<p>The identity has the same eigenvalue on every state. Since the identity commutes with H, the exponential factors into a common scalar phase times the original propagator without changing gaps. Deeper check: Give a situation where an external reference makes an energy difference meaningful.</p>",
+  "why": "<p>Since <span class=\"fl-inline\">E_0 I</span> commutes with <span class=\"fl-inline\">H</span>, the new propagator is <span class=\"fl-inline\">e^{-iE_0t/\\hbar}U(t)</span>. That factor cancels in each closed transition probability. If just one interferometer arm is shifted, the other arm supplies a reference and the relative phase changes by <span class=\"fl-inline\">-E_0t/\\hbar</span>.</p>",
   "other": {
    "A": "<p>Adding the same scalar to both levels leaves their gap, and therefore transition probabilities, unchanged.</p>",
    "C": "<p>The identity multiplies the entire state uniformly; it cannot change only one component's magnitude.</p>",
@@ -42,19 +42,19 @@ Feynman.add('3-11', 'answers', {
  "MCQ-05": {
   "answer": "D",
   "page": 4,
-  "why": "<p>The Pauli matrices are Hermitian and physical field components are real. The explicit pair is <i>-μ(B<sub>x</sub>-iB<sub>y</sub>)</i> and <i>-μ(B<sub>x</sub>+iB<sub>y</sub>)</i>, so real field components guarantee conjugacy. Deeper check: Diagonalize for a field along y.</p>",
+  "why": "<p>Each Pauli matrix is Hermitian, so real coefficients preserve Hermiticity. The upper and lower couplings are <span class=\"fl-inline\">-\\mu(B_x-iB_y)</span> and its conjugate. For a pure <span class=\"fl-inline\">y</span> field the normalized eigenvectors <span class=\"fl-inline\">(1,\\pm i)^T/\\sqrt2</span> have energies <span class=\"fl-inline\">\\mp\\mu B_y</span>.</p>",
   "other": {
    "A": "<p>Complex off-diagonal entries must be conjugates; simply making them identical generally violates Hermiticity.</p>",
    "B": "<p>A physical magnetic field is real; imaginary components would not give the stated Hermitian Hamiltonian.</p>",
-   "C": "<p>Removing the y term is unnecessary and would discard a valid physical field component.</p>"
+   "C": "<p>Imaginary entries are allowed. A nonzero <span class=\"fl-inline\">B_y</span> supplies imaginary parts with the opposite signs required for conjugacy.</p>"
   }
  },
  "MCQ-06": {
   "answer": "B",
   "page": 4,
-  "why": "<p>Changing basis changes entries without changing the physical linear map. Under a unitary basis change V, the matrix becomes <i>V</i><sup>†</sup> <i>MV</i> while the abstract linear action remains the same. Deeper check: Transform one Pauli operator to the x basis.</p>",
+  "why": "<p>A linear operator has matrix entries <span class=\"fl-inline\">M_{ij}=\\langle i|\\hat M|j\\rangle</span>. If <span class=\"fl-inline\">V</span> contains the new basis columns, <span class=\"fl-inline\">M'=V^\\dagger M V</span>. For instance, in the ordered <span class=\"fl-inline\">x</span> eigenbasis</p><span class=\"fl-display\">V=\\frac1{\\sqrt2}\\begin{pmatrix}1&amp;1\\\\1&amp;-1\\end{pmatrix},\\qquad V^\\dagger\\sigma_x V=\\sigma_z.</span><p>The diagonal matrix still represents the same physical <span class=\"fl-inline\">x</span> measurement.</p>",
   "other": {
-   "A": "<p>A matrix represents the operator in a basis; the objects are linked by their action and matrix elements.</p>",
+   "A": "<p>A passive change of coordinates leaves the apparatus fixed. An active physical rotation is a separate operation.</p>",
    "C": "<p>Changing basis normally changes the matrix while leaving the abstract operator fixed.</p>",
    "D": "<p>This reverses the roles: matrix entries are basis dependent, whereas the operator is basis independent.</p>"
   }
@@ -62,7 +62,7 @@ Feynman.add('3-11', 'answers', {
  "MCQ-07": {
   "answer": "A",
   "page": 4,
-  "why": "<p>Completeness reconstructs a vector from all of its basis components. The identity resolution inserts every basis component once, allowing the summed component equations to reconstruct one vector equation. Deeper check: Repeat in a non-energy basis.</p>",
+  "why": "<p>Even outside an energy basis the component <span class=\"fl-inline\">C_i=\\langle i|\\psi\\rangle</span> obeys <span class=\"fl-inline\">i\\hbar\\dot C_i=\\langle i|H|\\psi\\rangle</span> for a fixed basis. Multiply by <span class=\"fl-inline\">|i\\rangle</span> and sum.</p><span class=\"fl-display\">i\\hbar|\\dot\\psi\\rangle=\\sum_i|i\\rangle\\langle i|H|\\psi\\rangle=H|\\psi\\rangle.</span><p>Completeness gives the vector equation even if several coefficients are coupled.</p>",
   "other": {
    "B": "<p>Completeness reconstructs vectors; it does not collapse distinct Hamiltonian eigenvalues into one.</p>",
    "C": "<p>The identity resolution preserves all phases rather than removing them.</p>",
@@ -72,9 +72,9 @@ Feynman.add('3-11', 'answers', {
  "MCQ-08": {
   "answer": "D",
   "page": 5,
-  "why": "<p>Operator composition acts from the right. Right-to-left action follows ordinary function composition and is essential because the two named matrices have different ordered products. Deeper check: Connect the order to pulse sequencing.</p>",
+  "why": "<p>In <span class=\"fl-inline\">\\sigma_x(\\sigma_y|\\psi\\rangle)</span> the inner map acts first. For input <span class=\"fl-inline\">|+z\\rangle</span> the <span class=\"fl-inline\">y</span> action gives <span class=\"fl-inline\">i|-z\\rangle</span>, then the <span class=\"fl-inline\">x</span> action gives <span class=\"fl-inline\">i|+z\\rangle</span>. Reversing these two ideal operations changes the overall sign. For general pulse angles, reversing the order can even change populations.</p>",
   "other": {
-   "A": "<p>The leftmost symbol acts last, so sigma x is not the first operation on the ket.</p>",
+   "A": "<p>The leftmost operator acts on the output of the rightmost one, so <span class=\"fl-inline\">\\sigma_x</span> acts last.</p>",
    "B": "<p>Linear operators act on amplitudes; probabilities are formed only after the resulting ket is projected.</p>",
    "C": "<p>Composition order is mathematically defined and matters because these two Pauli matrices do not commute.</p>"
   }
