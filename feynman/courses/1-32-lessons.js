@@ -59,7 +59,7 @@ Feynman.add('1-32', 'lessons', [
     "kind": "example"
    },
    {
-    "body": "<p>The power between polar angles <i>θ<sub>1</sub></i> and <i>θ<sub>2</sub></i> is proportional to <i>∫<sub>θ</sub><sub>1</sub><sup>θ</sup><sub>2</sub>sin<sup>3</sup>θ dθ</i>. For a band symmetric about <i>90°</i>, most power lies near the equator of the dipole pattern, not near the axis.</p>",
+    "body": "<p>The power between polar angles <i>θ<sub>1</sub></i> and <i>θ<sub>2</sub></i> is proportional to <span class=\"fl-inline\">\\int_{\\theta_1}^{\\theta_2}\\sin^3\\theta\\,d\\theta</span>. For a band symmetric about <i>90°</i>, most power lies near the equator of the dipole pattern, not near the axis.</p>",
     "heading": "How much power lies near broadside?"
    },
    {

@@ -352,7 +352,7 @@ Feynman.add('1-16', 'answers', {
  "MCQ-36": {
   "answer": "C",
   "page": 12,
-  "why": "<p>The four-vector equality <i>P<sup>μ</sup><sub>in</sub>=P<sup>μ</sup><sub>out</sub></i> holds in every frame, while each component Lorentz-transforms.</p><p><b>Diagnostic note.</b> Ask two separate questions: \"Does it change during the process?\" and \"Does a different observer assign the same number?\"</p>",
+  "why": "<p>The four-vector equality <span class=\"fl-inline\">P^\\mu_{\\rm in}=P^\\mu_{\\rm out}</span> holds in every frame, while each component Lorentz-transforms.</p><p><b>Diagnostic note.</b> Ask two separate questions: \"Does it change during the process?\" and \"Does a different observer assign the same number?\"</p>",
   "other": {
    "A": "<p>Energy is conserved for an isolated process but takes different values in different inertial frames.</p>",
    "B": "<p>Invariance concerns comparison under transformations, whereas conservation concerns change between states.</p>",

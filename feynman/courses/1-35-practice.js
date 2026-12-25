@@ -644,7 +644,7 @@ Feynman.add('1-35', 'practice', {
    "id": "FRQ-16",
    "page": 17,
    "title": "Double-pass pigment absorption",
-   "prompt": "<p>A pigment has one-pass optical density <i>D=0.08</i>, later reduced by bleaching to <i>D=0.03</i>.</p><p><b>(a) (3 points)</b> Calculate prebleach and postbleach double-pass optical densities.</p><p><b>(b) (3 points)</b> Calculate corresponding ideal transmittances <i>T=10<sup>−D</sup><sub>2</sub></i>.</p><p><b>(c) (3 points)</b> Calculate the change in returned fraction.</p><p><b>(d) (3 points)</b> State three reasons a real in-eye reflectometry measurement is more complicated.</p>"
+   "prompt": "<p>A pigment has one-pass optical density <i>D=0.08</i>, later reduced by bleaching to <i>D=0.03</i>.</p><p><b>(a) (3 points)</b> Calculate prebleach and postbleach double-pass optical densities.</p><p><b>(b) (3 points)</b> Calculate corresponding ideal transmittances <span class=\"fl-inline\">T=10^{-D_2}</span>.</p><p><b>(c) (3 points)</b> Calculate the change in returned fraction.</p><p><b>(d) (3 points)</b> State three reasons a real in-eye reflectometry measurement is more complicated.</p>"
   },
   {
    "id": "FRQ-17",

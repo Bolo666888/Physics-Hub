@@ -412,7 +412,7 @@ Feynman.add('1-17', 'answers', {
  "MCQ-42": {
   "answer": "D",
   "page": 13,
-  "why": "<p><i>P<sup>μ</sup><sub>tot</sub>=Σ p<sub>i</sub><sup>μ</sup></i>, followed by <i>M<sup>2</sup>c<sup>2</sup>=P<sub>tot</sub><sup>2</sup></i>.</p><p><b>Diagnostic note.</b> The order of operations is essential: norm of a sum is not the sum of norms.</p>",
+  "why": "<p><span class=\"fl-inline\">P^\\mu_{\\rm tot}=\\sum_i p_i^\\mu</span>, followed by <i>M<sup>2</sup>c<sup>2</sup>=P<sub>tot</sub><sup>2</sup></i>.</p><p><b>Diagnostic note.</b> The order of operations is essential: norm of a sum is not the sum of norms.</p>",
   "other": {
    "A": "<p>Relative kinetic and binding energy make system mass nonadditive.</p>",
    "B": "<p>Averaging destroys the extensive total four-momentum.</p>",
