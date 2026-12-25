@@ -395,22 +395,22 @@ Feynman.add('2-32', 'lessons', [
     "kind": "example"
    },
    {
-    "body": "<p><b>Problem.</b> Frequency rises by a factor of nine.</p><p><b>Plan.</b> Use <i>δ ∝ ω<sup>−1/2</sup></i>.</p><p><b>Solution.</b> The new skin depth is one third of the old value.</p><p><b>Interpretation.</b> Faster fields stay nearer the surface.</p><p><b>Verification.</b> The trend agrees with inductive screening.</p><p><b>Extension.</b> Find the conductivity change that halves depth.</p>",
+    "body": "<p><b>Problem.</b> Increase the frequency ninefold in the good-conductor regime. What happens to skin depth? Separately, what conductivity change halves it?</p><p><b>Solution.</b> For fixed permeability and real, nearly frequency-independent conductivity, take ratios in <span class=\"fl-inline\">\\delta=\\sqrt{2/(\\mu\\sigma\\omega)}</span>.</p><span class=\"fl-display\">\\frac{\\delta'}{\\delta}=\\sqrt{\\frac{\\sigma\\omega}{\\sigma'\\omega'}}.</span><p>When <span class=\"fl-inline\">\\omega'=9\\omega</span> and <span class=\"fl-inline\">\\sigma'=\\sigma</span>, the field penetrates one third as far. At fixed frequency, <span class=\"fl-inline\">\\delta'/\\delta=1/2</span> requires <span class=\"fl-inline\">\\sigma'=4\\sigma</span>.</p><p><b>Check.</b> If both changes occur, the penetration length falls by a factor of six. This scaling assumes both frequencies remain in the same conduction regime.</p>",
     "heading": "Worked Example 9 - Skin-depth scaling",
     "kind": "example"
    },
    {
-    "body": "<p><b>Problem.</b> Check dimensions of <i>2/(μ<sub>0</sub>σω)</i>.</p><p><b>Plan.</b> Recognize <i>1/(μ<sub>0</sub>σ)</i> as a magnetic diffusion coefficient.</p><p><b>Solution.</b> Division by angular frequency gives square meters, so the square root is a length.</p><p><b>Interpretation.</b> Dimensions expose missing frequency or permeability.</p><p><b>Verification.</b> Greater permeability reduces depth.</p><p><b>Extension.</b> Replace <i>μ<sub>0</sub></i> with a material permeability.</p>",
+    "body": "<p><b>Problem.</b> Check the dimensions of <span class=\"fl-inline\">2/(\\mu_0\\sigma\\omega)</span>. How does a magnetic material change the result?</p><p><b>Solution.</b> Permeability has units <span class=\"fl-inline\">\\mathrm{H/m}=\\mathrm{\\Omega\\,s/m}</span> and conductivity has units <span class=\"fl-inline\">1/(\\mathrm{\\Omega\\,m})</span>. Therefore</p><span class=\"fl-display\">[\\mu_0\\sigma]=\\mathrm{s/m^2},\\qquad \\left[\\frac{2}{\\mu_0\\sigma\\omega}\\right]=\\mathrm{m^2}.</span><p>Thus <span class=\"fl-inline\">1/(\\mu_0\\sigma)</span> is a diffusion coefficient and the square root of the stated expression is a length.</p><p><b>Extension.</b> For a linear material with real, constant <span class=\"fl-inline\">\\mu=\\mu_r\\mu_0</span>, use <span class=\"fl-inline\">\\delta=\\sqrt{2/(\\mu\\sigma\\omega)}</span>. At unchanged <span class=\"fl-inline\">\\sigma,\\omega</span>, quadrupling <span class=\"fl-inline\">\\mu</span> halves <span class=\"fl-inline\">\\delta</span>.</p>",
     "heading": "Worked Example 10 - Skin-depth units",
     "kind": "example"
    },
    {
-    "body": "<p><b>Problem.</b> Test propagation at <i>ω=ω<sub>p</sub>/2</i> without damping.</p><p><b>Plan.</b> Evaluate <i>1-ω<sub>p</sub><sup>2</sup>/ω<sup>2</sup></i>.</p><p><b>Solution.</b> <i>ε<sub>r</sub>=-3</i>, so the ideal transverse bulk wave is evanescent.</p><p><b>Interpretation.</b> Free carriers screen fields below their collective scale.</p><p><b>Verification.</b> At <i>2ω<sub>p</sub></i>, <i>ε<sub>r</sub>=3/4</i>.</p><p><b>Extension.</b> Add damping and explain threshold smoothing.</p>",
+    "body": "<p><b>Problem.</b> Test propagation at <span class=\"fl-inline\">\\omega=\\omega_p/2</span> and <span class=\"fl-inline\">2\\omega_p</span> in the lossless free-electron model.</p><p><b>Solution.</b> Substitute each frequency in <span class=\"fl-inline\">\\epsilon_r=1-\\omega_p^2/\\omega^2</span> and <span class=\"fl-inline\">k^2=\\epsilon_r\\omega^2/c^2</span>. At the lower frequency,</p><span class=\"fl-display\">\\epsilon_r=-3,\\qquad k=i\\sqrt3\\,\\omega/c</span><p>for decay into <span class=\"fl-inline\">+z</span>. The field is evanescent. At <span class=\"fl-inline\">2\\omega_p</span> one gets <span class=\"fl-inline\">\\epsilon_r=3/4</span> and a real forward wave number <span class=\"fl-inline\">k=\\sqrt3\\,\\omega/(2c)</span>.</p><p><b>Extension.</b> With collisions the denominator becomes <span class=\"fl-inline\">\\omega(\\omega+i\\gamma)</span>. The wave number generally has both real and imaginary parts, smoothing the sharp lossless onset of propagation.</p>",
     "heading": "Worked Example 11 - Plasma threshold",
     "kind": "example"
    },
    {
-    "body": "<p><b>Problem.</b> A complex permittivity has two index roots.</p><p><b>Plan.</b> Inspect <i>e<sup>iñω z/c</sup></i>.</p><p><b>Solution.</b> Choose <i>Im ñ≥0</i> for a passive half-space entered in positive <i>z</i>.</p><p><b>Interpretation.</b> Boundary conditions select the physical branch.</p><p><b>Verification.</b> The other root grows into the half-space.</p><p><b>Extension.</b> Translate the rule to the lecture's sign convention.</p>",
+    "body": "<p><b>Problem.</b> A complex permittivity gives two square roots for the refractive index. Which root describes a passive medium extending into <span class=\"fl-inline\">+z</span>?</p><p><b>Solution.</b> With time dependence <span class=\"fl-inline\">e^{-i\\omega t}</span>, write <span class=\"fl-inline\">\\widetilde n=n+i\\kappa</span>. The forward spatial factor separates into</p><span class=\"fl-display\">e^{i\\widetilde n\\omega z/c}=e^{in\\omega z/c}e^{-\\kappa\\omega z/c}.</span><p>Choose the decaying root <span class=\"fl-inline\">\\kappa&gt;0</span> for an absorbing half-space. If both roots are real, the direction of energy flow selects the outgoing wave.</p><p><b>Convention check.</b> With <span class=\"fl-inline\">e^{+i\\omega t}</span> and spatial factor <span class=\"fl-inline\">e^{-i\\widetilde n\\omega z/c}</span> use <span class=\"fl-inline\">n-i\\kappa</span>. The real field and the attenuation factor remain the same.</p>",
     "heading": "Worked Example 12 - Passive square root",
     "kind": "example"
    },
@@ -448,13 +448,13 @@ Feynman.add('2-32', 'lessons', [
     "body": "<p><b>Question.</b> What distinguishes skin effect from the plasma limit?</p>",
     "heading": "Concept Check 6",
     "kind": "check",
-    "answer": "<p><b>Answer.</b> Skin effect assumes collisional good conduction; the sharp plasma threshold assumes nearly collisionless response.</p>"
+    "answer": "<p><b>Answer.</b> In the ordinary skin regime frequent collisions give a nearly real conductivity and <span class=\"fl-inline\">\\delta\\propto\\omega^{-1/2}</span>. In the nearly collisionless plasma regime carrier inertia dominates and the sign of <span class=\"fl-inline\">1-\\omega_p^2/\\omega^2</span> controls bulk propagation.</p>"
    },
    {
     "body": "<p><b>Question.</b> Why can a metal become transparent far above its plasma frequency?</p>",
     "heading": "Concept Check 7",
     "kind": "check",
-    "answer": "<p><b>Answer.</b> Carrier inertia prevents free electrons from screening very rapid fields, so their response approaches zero.</p>"
+    "answer": "<p><b>Answer.</b> In the free-electron model <span class=\"fl-inline\">\\epsilon_r</span> approaches one as <span class=\"fl-inline\">\\omega_p^2/\\omega^2</span> shrinks. Electrons respond too weakly to screen the wave. Actual transmission still depends on absorption from bound electrons and other loss channels.</p>"
    }
   ]
  },
