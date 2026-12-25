@@ -202,101 +202,101 @@ Feynman.add('3-19', 'answers', {
  "MCQ-21": {
   "answer": "C",
   "page": 9,
-  "why": "<p>In an approximately degenerate p-subshell, parallel-spin antisymmetry and reduced spatial overlap favor singly occupying different orientations before pairing. Deeper check: Predict the analogous comparison between phosphorus and sulfur.</p>",
+  "why": "<p>For nearly degenerate <span class=\"fl-inline\">p</span> orbitals the parallel-spin state uses different spatial orbitals. Antisymmetry reduces the probability of finding like-spin electrons close together. The exchange contribution can lower the interaction energy compared with early pairing.</p><p>Phosphorus has three singly occupied <span class=\"fl-inline\">3p</span> orbitals. Sulfur adds a paired electron. Removing a member of that pair leaves a half-filled subshell and helps explain why the first ionization energy falls slightly from phosphorus to sulfur.</p>",
   "other": {
-   "A": "<p>Opposite spins may share an orbital; pairing is delayed energetically, not absolutely forbidden.</p>",
-   "B": "<p>In a spherical central field the three m-projections share the same one-particle energy.</p>",
-   "D": "<p>Orbitals are amplitudes rather than nonintersecting classical paths.</p>"
+   "A": "<p>A spatial orbital can contain an opposite-spin pair. Exclusion alone does not select the lowest-energy spin arrangement across different orbitals.</p>",
+   "B": "<p>In a spherical one-electron field the energy is independent of the magnetic projection.</p>",
+   "D": "<p>Orbital orientation describes an amplitude. Singly occupied orbitals can overlap in space without defining classical paths.</p>"
   }
  },
  "MCQ-22": {
   "answer": "A",
   "page": 9,
-  "why": "<p>Removing an electron disrupts a compact completed set, while adding one requires a substantially higher state; both processes are energetically costly. Deeper check: Compare the energetic costs of adding an electron to neon and to sodium.</p>",
+  "why": "<p>A closed valence shell fills the available low-energy spin orbitals. Ionization removes a tightly bound electron. An incoming electron must instead start a higher set of states.</p><p>Neon already has <span class=\"fl-inline\">2p^6</span> and no low-energy vacancy in its outer shell. Sodium has <span class=\"fl-inline\">3s^1</span>, so an extra electron can enter the other <span class=\"fl-inline\">3s</span> spin orbital and form a weakly bound negative ion.</p>",
   "other": {
-   "B": "<p>Neutrality reduces long-range monopole fields but does not eliminate polarization or all interactions.</p>",
-   "C": "<p>Bound-state amplitudes have tails and no classical hard edge.</p>",
-   "D": "<p>Be and Mg have filled outer s-subshells yet are reactive, so complete low-energy shell structure matters.</p>"
+   "B": "<p>Even a neutral closed-shell atom can be polarized by an external charge. Its electromagnetic interactions do not vanish.</p>",
+   "C": "<p>A localized bound orbital has a tail that extends beyond any conventional atomic radius.</p>",
+   "D": "<p>Neon and argon close with a filled <span class=\"fl-inline\">p</span> subshell. A filled <span class=\"fl-inline\">s</span> subshell alone is common in reactive atoms too.</p>"
   }
  },
  "MCQ-23": {
   "answer": "D",
   "page": 10,
-  "why": "<p>Screening and penetration make 4s and 3d close, with 4s favored at the beginning; their ordering is not the hydrogen n-only rule. Deeper check: Apply the same total-energy logic to copper's approximate <i>3d<sup>10</sup>4s<sup>1</sup></i> configuration.</p>",
+  "why": "<p>Compare complete configurations at the nuclear charge and occupancy of the neutral atom. Penetration into the core can make <span class=\"fl-inline\">4s</span> occupation favorable in potassium and calcium. Screening and repulsion change as electrons are added, so the <span class=\"fl-inline\">4s</span> and <span class=\"fl-inline\">3d</span> ordering can change too.</p><p>For copper, <span class=\"fl-inline\">3d^{10}4s^1</span> has lower total energy than <span class=\"fl-inline\">3d^94s^2</span>. A fixed list of single-electron energies misses that competition.</p>",
   "other": {
-   "A": "<p>Hydrogen would place lower n below higher n, and many-electron ordering depends on l and occupancy as well.</p>",
-   "B": "<p>The 3d orbital is allowed from <i>n=3</i> and begins filling before 4p.</p>",
-   "C": "<p>Neither subshell has zero or infinite repulsion; small total-energy differences decide.</p>"
+   "A": "<p>The hydrogen spectrum orders smaller <span class=\"fl-inline\">n</span> below larger <span class=\"fl-inline\">n</span>. A many-electron atom also has screening and occupation-dependent interactions.</p>",
+   "B": "<p>The <span class=\"fl-inline\">3d</span> spin orbitals are available as soon as their quantum numbers are allowed. Exclusion only blocks an already occupied spin orbital.</p>",
+   "C": "<p>An <span class=\"fl-inline\">s</span> electron interacts electrostatically with other charges. Its penetration changes the amount of screening.</p>"
   }
  },
  "MCQ-24": {
   "answer": "A",
   "page": 10,
-  "why": "<p>The central field replaces pairwise coordinate dependence by an average potential, losing correlated motion and nonspherical fluctuations. Deeper check: Name one computational improvement that retains explicit pair dependence.</p>",
+  "why": "<p>Replacing all pair interactions by a spherical mean field discards how the preferred location of one electron depends on the instantaneous position of another. An explicit correlation factor can restore some of this dependence.</p><p>For two electrons, start with an antisymmetric state <span class=\"fl-inline\">\\Phi</span> and use</p><span class=\"fl-display\">\\Psi=\\mathcal N\\,f(|\\mathbf r_1-\\mathbf r_2|)\\Phi.</span><p>A symmetric function of separation preserves exchange antisymmetry and can change the weight of close pairs.</p>",
   "other": {
-   "B": "<p>Spherical symmetry is precisely what preserves useful <i>l,m</i> labels.</p>",
-   "C": "<p>Electrons remain identical fermions, so antisymmetry and exclusion are still essential.</p>",
-   "D": "<p>The approximation is qualitative and does not exactly reproduce all removal energies.</p>"
+   "B": "<p>Spherical symmetry supports the angular momentum labels used to classify the one-electron orbitals.</p>",
+   "C": "<p>Electrons remain identical fermions. Any orbital approximation must enforce antisymmetry.</p>",
+   "D": "<p>The average field can organize shells qualitatively, while missing correlations can shift calculated ionization energies.</p>"
   }
  },
  "MCQ-25": {
   "answer": "D",
   "page": 10,
-  "why": "<p>A wavefunction predicts position probabilities after taking its absolute square; orbital isosurfaces are selected visual summaries, not paths or walls. Deeper check: Contrast a single stationary state with a coherent superposition of two different energies.</p>",
+  "why": "<p>The squared magnitude of a normalized one-electron orbital gives probability per unit volume. A drawn contour marks a chosen value of this density or an enclosed fraction of the probability.</p><p>A single energy eigenstate has only an overall time phase. For a superposition of two energies the density can contain</p><span class=\"fl-display\">2\\,\\mathrm{Re}\\!\\left[c_1^*c_2\\psi_1^*\\psi_2 e^{-i(E_2-E_1)t/\\hbar}\\right],</span><p>so local probabilities can change with time even in a static potential.</p>",
   "other": {
-   "A": "<p>Stationary quantum states need not assign any definite classical trajectory.</p>",
-   "B": "<p>Wavefunctions have tails beyond common plotting contours, so an isosurface is not a boundary.</p>",
-   "C": "<p>Amplitude phase can be signed or complex while electron charge and Born density retain fixed sign.</p>"
+   "A": "<p>A stationary orbital gives a spatial detection distribution without specifying an orbit through successive points.</p>",
+   "B": "<p>Changing a plotting threshold moves the surface and leaves the underlying quantum state unchanged.</p>",
+   "C": "<p>An electron's charge sign is fixed. Opposite orbital signs describe relative phases that can interfere.</p>"
   }
  },
  "MCQ-26": {
   "answer": "C",
   "page": 11,
-  "why": "<p>Separating center-of-mass and relative coordinates leaves a one-body Coulomb equation whose inertial parameter is <i>μ=m<sub>e</sub>M/(m<sub>e</sub>+M)</i>. Deeper check: Estimate whether the correction is larger for ordinary hydrogen or a hydrogen isotope with a heavier nucleus.</p>",
+  "why": "<p>Separate the center of mass from the relative coordinate. For equal and opposite relative momenta the kinetic energies add.</p><span class=\"fl-display\">\\frac{p^2}{2m_e}+\\frac{p^2}{2M}=\\frac{p^2}{2\\mu},\\quad \\frac1\\mu=\\frac1{m_e}+\\frac1M.</span><p>Thus <span class=\"fl-inline\">\\mu=m_eM/(m_e+M)</span>. With <span class=\"fl-inline\">M</span> about <span class=\"fl-inline\">1836m_e</span> the binding scale decreases by about <span class=\"fl-inline\">0.054\\%</span>. Doubling the nuclear mass roughly halves that fractional change.</p>",
   "other": {
-   "A": "<p>Planck's constant is universal and is not doubled by changing from a fixed-center to a two-body description.</p>",
-   "B": "<p>Recoil changes the length and energy scales slightly; it does not convert proton-electron attraction into repulsion.</p>",
-   "D": "<p>The relative coordinate uses the reduced mass, whereas the summed mass governs only the separated center-of-mass motion.</p>"
+   "A": "<p>The same <span class=\"fl-inline\">\\hbar</span> appears in the commutator for each canonical coordinate, including the relative one.</p>",
+   "B": "<p>Recoil changes the kinetic term. The opposite electric charges still attract.</p>",
+   "D": "<p>The total mass governs center-of-mass translation. Internal binding depends on the reduced mass.</p>"
   }
  },
  "MCQ-27": {
   "answer": "A",
   "page": 11,
-  "why": "<p>Adding a constant to the Hamiltonian shifts all eigenvalues equally and supplies only a common time phase, so energy differences and forces remain fixed. Deeper check: Explain how the ionization threshold should be relabeled after the shift.</p>",
+  "why": "<p>If the reference zero is lowered by <span class=\"fl-inline\">C&gt;0</span>, every numerical energy increases by <span class=\"fl-inline\">C</span>. An ionization limit previously at zero is now at <span class=\"fl-inline\">C</span>. Taking either a transition difference or the gap to that threshold cancels the shift.</p><span class=\"fl-display\">(E_f+C)-(E_i+C)=E_f-E_i.</span><p>All time factors acquire the same phase <span class=\"fl-inline\">e^{-iCt/\\hbar}</span>, with no effect on relative phases.</p>",
   "other": {
-   "B": "<p>Eigenvalue numbers do shift by the chosen constant even though observable differences do not.</p>",
-   "C": "<p>Normalizability depends on the spatial solution and separation threshold, not on the arbitrary label assigned to zero.</p>",
-   "D": "<p>A constant energy offset has zero spatial gradient and therefore adds no force at all.</p>"
+   "B": "<p>The energy levels move together by a constant in the new coordinates.</p>",
+   "C": "<p>Eigenfunctions stay unchanged under a constant energy shift, including their integrability.</p>",
+   "D": "<p>The gradient of a constant is zero. A reference change produces no force.</p>"
   }
  },
  "MCQ-28": {
   "answer": "C",
   "page": 11,
-  "why": "<p>The identity for the spherical Laplacian is geometric and independent of the particular central potential; only the potential term and resulting spectrum change. Deeper check: Write the reduced radial equation for a three-dimensional isotropic harmonic potential.</p>",
+  "why": "<p>Differentiating <span class=\"fl-inline\">f=r\\psi</span> twice gives <span class=\"fl-inline\">f''=r\\psi''+2\\psi'</span>. Dividing by <span class=\"fl-inline\">r</span> recovers the radial Laplacian for <span class=\"fl-inline\">r&gt;0</span>. The identity is independent of the potential.</p><p>For an isotropic harmonic potential the reduced spherical equation becomes</p><span class=\"fl-display\">-\\frac{\\hbar^2}{2m}f''+\\frac12m\\omega^2r^2 f=Ef.</span><p>The condition <span class=\"fl-inline\">f(0)=0</span> retains the radial boundary.</p>",
   "other": {
-   "A": "<p>The inverse-square hydrogen spectrum is special to a Coulomb potential and does not follow from geometry alone.</p>",
-   "B": "<p>Only an s-state has no angular term; nonzero <i>l</i> retains angular kinetic energy.</p>",
-   "D": "<p>Spherical volume geometry is unchanged by replacing one radial potential with another.</p>"
+   "A": "<p>A harmonic potential gives levels different from those of an inverse-radius potential, despite the same kinetic operator.</p>",
+   "B": "<p>The substitution removes a first derivative. States with nonzero <span class=\"fl-inline\">\\ell</span> retain the angular barrier.</p>",
+   "D": "<p>The volume element follows from the dimension and coordinates. It cannot be changed by choosing a different force law.</p>"
   }
  },
  "MCQ-29": {
   "answer": "B",
   "page": 12,
-  "why": "<p>The next coefficient vanishes when the recurrence numerator is zero: <i>α n-1=0</i>. Later coefficients then remain zero. Deeper check: Connect <i>α=1/n</i> to both the spatial decay length and the energy <i>E<sub>n</sub></i>.</p>",
+  "why": "<p>To end with <span class=\"fl-inline\">a_n\\ne0</span> and <span class=\"fl-inline\">a_{n+1}=0</span>, use <span class=\"fl-inline\">n\\ge1</span> so the denominator is finite. The numerator then requires <span class=\"fl-inline\">\\alpha n-1=0</span>. Every later coefficient is proportional to the preceding zero.</p><p>At <span class=\"fl-inline\">n=2</span> this gives <span class=\"fl-inline\">e^{-\\rho/2}</span> and <span class=\"fl-inline\">E=-E_R/4</span>. In general the exponential decay length is <span class=\"fl-inline\">na_0</span> and the energy is <span class=\"fl-inline\">-E_R/n^2</span>.</p>",
   "other": {
-   "A": "<p>Termination is multiplicative through the numerator; an additive cancellation <i>α+n=0</i> is not present.</p>",
-   "C": "<p>The permitted value is the reciprocal <i>1/n</i>, not the integer <i>n</i>.</p>",
-   "D": "<p>The denominator at a regular termination point is finite; forcing it to zero would create a singular recurrence.</p>"
+   "A": "<p>A negative decay constant would make the chosen exponential grow with distance.</p>",
+   "C": "<p>This works only for the accidental case <span class=\"fl-inline\">n=1</span>. For <span class=\"fl-inline\">n=2</span> it leaves a nonzero numerator.</p>",
+   "D": "<p>The denominator <span class=\"fl-inline\">n(n+1)</span> cannot vanish for a positive integer. This proposed equation also excludes excited levels.</p>"
   }
  },
  "MCQ-30": {
   "answer": "D",
   "page": 12,
-  "why": "<p>The inverse-square sequence accumulates at the continuum threshold: <i>1/n<sup>2</sup>-1/(n+1)<sup>2</sup></i> tends to zero. Deeper check: Use a large-<i>n</i> expansion to find the leading <i>n</i>-dependence of the spacing.</p>",
+  "why": "<p>Factor the exact difference to expose the small parameter <span class=\"fl-inline\">1/n</span>.</p><span class=\"fl-display\">\\Delta E=\\frac{E_R}{n^2}\\left[1-(1+1/n)^{-2}\\right].</span><p>The bracket is <span class=\"fl-inline\">2/n-3/n^2+\\cdots</span>, so the gap stays positive and approaches zero as <span class=\"fl-inline\">2E_R/n^3</span>. Doubling a large <span class=\"fl-inline\">n</span> leaves roughly one-eighth the original spacing.</p>",
   "other": {
-   "A": "<p>Node count changes by one, but the spectral spacing is not a fixed quantum <i>E<sub>R</sub></i>.</p>",
-   "B": "<p>Larger orbitals are more weakly bound, so their adjacent energy differences shrink rather than grow.</p>",
-   "C": "<p>Amplitude sign changes do not make the ordered energy sequence alternate.</p>"
+   "A": "<p>A fixed gap would prevent infinitely many levels from accumulating at a finite ionization threshold.</p>",
+   "B": "<p>The energies converge toward the same finite limit as the orbital scale grows.</p>",
+   "C": "<p>The sign of a radial amplitude is unrelated to energy ordering. The energy becomes less negative with every increase of <span class=\"fl-inline\">n</span>.</p>"
   }
  },
  "MCQ-31": {

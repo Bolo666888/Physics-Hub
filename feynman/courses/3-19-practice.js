@@ -243,13 +243,14 @@ Feynman.add('3-19', 'practice', {
   {
    "id": "MCQ-21",
    "page": 8,
-   "prompt": "<p>Why do three electrons tend to occupy three distinct p-orbitals before any p-orbital is paired?</p>",
+   "prompt": "<p>Why do three electrons in an approximately degenerate <span class=\"fl-inline\">p</span> subshell tend to occupy three different spatial orbitals with parallel spins before pairing?</p>",
    "choices": [
-    "Opposite-spin pairs are forbidden in every spatial orbital until all principal shells are half full.",
-    "The three magnetic projections have exactly different hydrogen energies and must fill in increasing m order.",
-    "Separated occupation reduces electron-electron repulsion while respecting exclusion.",
-    "Each electron classically chooses a perpendicular circular orbit so that their paths never cross."
-   ]
+    "Pauli exclusion forbids opposite-spin pairs in the same spatial orbital.",
+    "The three projections have different energies in an isolated spherical field.",
+    "Exchange can lower the interaction energy for separate, parallel-spin occupation.",
+    "The electrons follow three perpendicular circular paths."
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-22",
@@ -260,18 +261,20 @@ Feynman.add('3-19', 'practice', {
     "A closed shell cancels the nuclear charge exactly outside the atom, eliminating every electromagnetic interaction.",
     "Every noble-gas electron has zero probability outside one hard spherical boundary.",
     "The last occupied orbital always has <i>l=0</i>, and any filled s-subshell alone guarantees inertness."
-   ]
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-23",
    "page": 8,
    "prompt": "<p>Why do potassium and calcium begin filling <i>4s</i> before the <i>3d</i> series develops?</p>",
    "choices": [
-    "The principal number always outranks every other influence, forcing every <i>n=4</i> state below every <i>n=3</i> state.",
-    "A d-subshell cannot exist until the <i>4p</i> subshell is completely filled by six electrons.",
-    "Four-s orbitals have exactly zero electron-electron repulsion, whereas every d-orbital has infinite repulsion.",
-    "In the relevant neutral atoms, <i>4s</i> is initially slightly lower in total energy."
-   ]
+    "Principal number alone places all <span class=\"fl-inline\">n=4</span> levels below <span class=\"fl-inline\">n=3</span>.",
+    "Pauli exclusion blocks <span class=\"fl-inline\">3d</span> until <span class=\"fl-inline\">4p</span> is full.",
+    "An <span class=\"fl-inline\">s</span> electron feels no electron-electron repulsion.",
+    "The configurations with <span class=\"fl-inline\">4s</span> occupied first have lower total energy in these neutral atoms."
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-24",
@@ -282,7 +285,8 @@ Feynman.add('3-19', 'practice', {
     "It prevents any use of angular quantum numbers because a spherical potential has no rotations.",
     "It makes Pauli exclusion unnecessary by converting all electrons into distinguishable particles.",
     "It exactly predicts every ionization energy but cannot assign qualitative chemical groups."
-   ]
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-25",
@@ -293,7 +297,8 @@ Feynman.add('3-19', 'practice', {
     "It is a hard container whose drawn surface confines the electron with exactly unit probability.",
     "It is a static classical charge fluid whose local sign equals the plotted amplitude sign.",
     "It is a complex amplitude pattern for possible position detections."
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-26",
@@ -304,7 +309,8 @@ Feynman.add('3-19', 'practice', {
     "Reverse the Coulomb sign so that recoil preserves the old binding radius.",
     "Replace <i>m<sub>e</sub></i> by the electron-nucleus reduced mass.",
     "Add the two masses directly in the kinetic denominator and leave the center of mass unseparated."
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-27",
@@ -315,29 +321,32 @@ Feynman.add('3-19', 'practice', {
     "Each displayed eigenvalue remains numerically identical despite the redefinition of zero.",
     "The bound-state wavefunctions cease to be normalizable because all energies changed sign.",
     "The Coulomb force acquires an added constant radial component equal to <i>C/r</i>."
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-28",
    "page": 9,
-   "prompt": "<p>A particle moves in a different spherically symmetric potential <i>V(r)</i>. Which part of the <i>f=rψ</i> reduction survives?</p>",
+   "prompt": "<p>For a regular, angularly independent state in a central potential <span class=\"fl-inline\">V(r)</span>, which feature of the substitution <span class=\"fl-inline\">f=r\\psi</span> persists when the potential changes?</p>",
    "choices": [
     "The energy spectrum must remain <i>-E<sub>R</sub>/n<sup>2</sup></i> for every possible central potential.",
     "The angular quantum number disappears for all states, including those with <i>l&gt;0</i>.",
     "The radial Laplacian still becomes <i>f''/r</i>.",
     "The shell probability loses its <i>4π r<sup>2</sup></i> volume factor whenever <i>V(r)</i> is not Coulombic."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-29",
    "page": 9,
-   "prompt": "<p>In the recurrence <i>a<sub>k+1</sub>=2(α k-1)a<sub>k</sub>/[k(k+1)]</i>, what condition ends the series at <i>k=n</i>?</p>",
+   "prompt": "<p>In <span class=\"fl-inline\">a_{k+1}=2(\\alpha k-1)a_k/[k(k+1)]</span>, which condition ends the series exactly at <span class=\"fl-inline\">k=n</span> for a positive integer <span class=\"fl-inline\">n</span> and <span class=\"fl-inline\">a_n\\ne0</span>?</p>",
    "choices": [
-    "<i>α+n=0</i>, so the exponential growth and polynomial degree cancel by addition.",
-    "<i>α n=1</i>.",
-    "<i>α=n</i>, because every allowed decay constant must itself be an integer.",
-    "<i>α<sup>2</sup>+n<sup>2</sup>=1</i>, which makes the denominator vanish at the termination point."
-   ]
+    "<span class=\"fl-inline\">\\alpha+n=0</span>.",
+    "<span class=\"fl-inline\">\\alpha n=1</span>.",
+    "<span class=\"fl-inline\">\\alpha=n</span>.",
+    "<span class=\"fl-inline\">\\alpha^2+n^2=1</span>."
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-30",
@@ -348,7 +357,8 @@ Feynman.add('3-19', 'practice', {
     "It grows without bound because the orbital radius becomes increasingly large.",
     "It alternates sign between neighboring levels because the radial polynomial changes phase.",
     "It decreases toward zero."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-31",
