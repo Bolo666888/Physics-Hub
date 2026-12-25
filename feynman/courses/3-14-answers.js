@@ -102,51 +102,51 @@ Feynman.add('3-14', 'answers', {
  "MCQ-11": {
   "answer": "D",
   "page": 6,
-  "why": "<p>Using current density Nqv in the transverse force-balance equation leaves inverse charge density. Deeper check: Draw the band or carrier-flow diagram, apply charge neutrality, and verify the zero-field, equilibrium, or zero-bias limit.</p>",
+  "why": "<p>With current along <span class=\"fl-inline\">x</span> and magnetic field along <span class=\"fl-inline\">z</span>, transverse balance gives <span class=\"fl-inline\">E_y=v_xB_z</span>. Use <span class=\"fl-inline\">j_x=Nqv_x</span> to eliminate the drift velocity.</p><span class=\"fl-display\">R_H=\\frac{E_y}{j_x B_z}=\\frac{1}{Nq}.</span><p>The units are <span class=\"fl-inline\">\\mathrm{m^3/C}</span>. Doubling the density halves the Hall field needed for the same current density.</p>",
   "other": {
-   "A": "<p>Charge times mobility has mobility-weighted charge units, not inverse charge density. Using current density Nqv in the transverse force-balance equation leaves inverse charge density.</p>",
-   "B": "<p>qN is the denominator of the Hall coefficient, not the coefficient itself. Using current density Nqv in the transverse force-balance equation leaves inverse charge density.</p>",
-   "C": "<p>N times B has neither the correct dimensions nor the carrier-sign dependence. Using current density Nqv in the transverse force-balance equation leaves inverse charge density.</p>"
+   "A": "<p>Charge times mobility has mobility-weighted charge units, not inverse charge density.</p>",
+   "B": "<p>qN is the denominator of the Hall coefficient, not the coefficient itself.</p>",
+   "C": "<p>N times B has neither the correct dimensions nor the carrier-sign dependence.</p>"
   }
  },
  "MCQ-12": {
   "answer": "C",
   "page": 7,
-  "why": "<p>Hall magnitude gives density in the simple model, allowing conductivity to yield mobility. Deeper check: Draw the band or carrier-flow diagram, apply charge neutrality, and verify the zero-field, equilibrium, or zero-bias limit.</p>",
+  "why": "<p>In the one-carrier model <span class=\"fl-inline\">\\sigma=eN\\mu</span>. A sample with twice the mobile density and half the mobility has the same conductivity. With two carrier types the measurement constrains only the sum <span class=\"fl-inline\">e(n\\mu_n+p\\mu_p)</span>, leaving even more possibilities.</p>",
   "other": {
-   "A": "<p>Conductivity plainly changes with density and mobility, so it is not carrier-independent. Hall magnitude gives density in the simple model, allowing conductivity to yield mobility.</p>",
-   "B": "<p>Conductivity is not numerically or dimensionally equal to signed carrier density. Hall magnitude gives density in the simple model, allowing conductivity to yield mobility.</p>",
-   "D": "<p>Mobility depends on band curvature and scattering and is not universal. Hall magnitude gives density in the simple model, allowing conductivity to yield mobility.</p>"
+   "A": "<p>Conductivity plainly changes with density and mobility, so it is not carrier-independent.</p>",
+   "B": "<p>Conductivity is not numerically or dimensionally equal to signed carrier density.</p>",
+   "D": "<p>Mobility depends on band curvature and scattering and is not universal.</p>"
   }
  },
  "MCQ-13": {
   "answer": "C",
   "page": 7,
-  "why": "<p>Diffusion creates space charge, whose electrostatic drift grows until net current vanishes. Deeper check: Draw the band or carrier-flow diagram, apply charge neutrality, and verify the zero-field, equilibrium, or zero-bias limit.</p>",
+  "why": "<p>At contact the electron density is larger on the n side and the hole density larger on the p side. Diffusion sends electrons toward p and holes toward n. The resulting charge separation builds an opposing field even with no external voltage.</p>",
   "other": {
-   "A": "<p>No battery is needed for the initial concentration-driven diffusion after contact. Diffusion creates space charge, whose electrostatic drift grows until net current vanishes.</p>",
-   "B": "<p>Without a magnetic field there is no Hall deflection driving the junction redistribution. Diffusion creates space charge, whose electrostatic drift grows until net current vanishes.</p>",
-   "D": "<p>Neutral-atom attraction does not explain the directed majority-carrier concentration flow. Diffusion creates space charge, whose electrostatic drift grows until net current vanishes.</p>"
+   "A": "<p>No battery is needed for the initial concentration-driven diffusion after contact.</p>",
+   "B": "<p>Without a magnetic field there is no Hall deflection driving the junction redistribution.</p>",
+   "D": "<p>Neutral-atom attraction does not explain the directed majority-carrier concentration flow.</p>"
   }
  },
  "MCQ-14": {
   "answer": "A",
   "page": 7,
-  "why": "<p>Ionized dopant signs and electrostatic field direction follow directly from the uncovered charge. Deeper check: Draw the band or carrier-flow diagram, apply charge neutrality, and verify the zero-field, equilibrium, or zero-bias limit.</p>",
+  "why": "<p>An ionized acceptor has taken an electron, so its charge is <span class=\"fl-inline\">-e</span>. An ionized donor has given one away, leaving <span class=\"fl-inline\">+e</span>. When the mobile carriers are depleted, these immobile ions give <span class=\"fl-inline\">\\rho_p\\simeq-eN_A</span> and <span class=\"fl-inline\">\\rho_n\\simeq+eN_D</span>.</p>",
   "other": {
-   "B": "<p>This reverses both ionization signs: acceptors are negative and donors positive after ionization. Ionized dopant signs and electrostatic field direction follow directly from the uncovered charge.</p>",
-   "C": "<p>The depletion approximation specifically removes most mobile carriers from the space-charge layer. Ionized dopant signs and electrostatic field direction follow directly from the uncovered charge.</p>",
-   "D": "<p>Fixed uncovered dopant charge is what creates the junction field. Ionized dopant signs and electrostatic field direction follow directly from the uncovered charge.</p>"
+   "B": "<p>This reverses both ionization signs: acceptors are negative and donors positive after ionization.</p>",
+   "C": "<p>The depletion approximation specifically removes most mobile carriers from the space-charge layer.</p>",
+   "D": "<p>Fixed uncovered dopant charge is what creates the junction field.</p>"
   }
  },
  "MCQ-15": {
   "answer": "C",
   "page": 8,
-  "why": "<p>Equilibrium constrains total flux and electrochemical potential, not the absence of microscopic motion. Deeper check: Draw the band or carrier-flow diagram, apply charge neutrality, and verify the zero-field, equilibrium, or zero-bias limit.</p>",
+  "why": "<p>A difference in electrochemical potential would drive net transport. At thermal equilibrium the Fermi level is constant across the junction. The electrostatic potential can still vary because the band energies bend, allowing the two neutral regions to have different carrier densities.</p>",
   "other": {
-   "A": "<p>At equilibrium drift and diffusion generally remain nonzero separately and cancel only in total. Equilibrium constrains total flux and electrochemical potential, not the absence of microscopic motion.</p>",
-   "B": "<p>Doping deliberately makes electron and hole densities unequal on the two sides. Equilibrium constrains total flux and electrochemical potential, not the absence of microscopic motion.</p>",
-   "D": "<p>Electrochemical potential is constant at equilibrium rather than increasing continuously. Equilibrium constrains total flux and electrochemical potential, not the absence of microscopic motion.</p>"
+   "A": "<p>At equilibrium drift and diffusion generally remain nonzero separately and cancel only in total.</p>",
+   "B": "<p>Doping deliberately makes electron and hole densities unequal on the two sides.</p>",
+   "D": "<p>Electrochemical potential is constant at equilibrium rather than increasing continuously.</p>"
   }
  },
  "MCQ-16": {
@@ -352,51 +352,51 @@ Feynman.add('3-14', 'answers', {
  "MCQ-36": {
   "answer": "A",
   "page": 15,
-  "why": "<p>Using current density Nqv in the transverse force-balance equation leaves inverse charge density. Deeper check: Draw the band or carrier-flow diagram, apply charge neutrality, and verify the zero-field, equilibrium, or zero-bias limit.</p>",
+  "why": "<p>Insert <span class=\"fl-inline\">q=-e</span> into <span class=\"fl-inline\">R_H=1/(Nq)</span>. Since <span class=\"fl-inline\">e</span> and <span class=\"fl-inline\">N</span> are positive, <span class=\"fl-inline\">R_H=-1/(Ne)&lt;0</span>. With both species present the weak-field sign instead follows <span class=\"fl-inline\">p\\mu_p^2-n\\mu_n^2</span>, so the electron contribution can dominate even for <span class=\"fl-inline\">n&lt;p</span>.</p>",
   "other": {
-   "B": "<p>Electron charge is negative, making the one-carrier coefficient negative. Using current density Nqv in the transverse force-balance equation leaves inverse charge density.</p>",
-   "C": "<p>A positive coefficient identifies hole-dominated transport under the same geometry. Using current density Nqv in the transverse force-balance equation leaves inverse charge density.</p>",
-   "D": "<p>The coefficient vanishes only in special compensated cases, not for every electron conductor. Using current density Nqv in the transverse force-balance equation leaves inverse charge density.</p>"
+   "B": "<p>Electron charge is negative, making the one-carrier coefficient negative.</p>",
+   "C": "<p>With electrons alone at finite density, <span class=\"fl-inline\">R_H=-1/(ne)</span> cannot be zero. Cancellation can occur when both mobile species contribute.</p>",
+   "D": "<p>Reversing the sign of <span class=\"fl-inline\">q</span> at fixed <span class=\"fl-inline\">N</span> reverses <span class=\"fl-inline\">R_H</span>, as the drift direction at fixed current reverses.</p>"
   }
  },
  "MCQ-37": {
   "answer": "D",
   "page": 15,
-  "why": "<p>Hall magnitude gives density in the simple model, allowing conductivity to yield mobility. Deeper check: Draw the band or carrier-flow diagram, apply charge neutrality, and verify the zero-field, equilibrium, or zero-bias limit.</p>",
+  "why": "<p>The magnitude <span class=\"fl-inline\">|R_H|=1/(eN)</span> removes the unknown density from the conductivity. Multiplying the two measurements gives</p><span class=\"fl-display\">\\mu=\\sigma |R_H|.</span><p>For example, <span class=\"fl-inline\">500\\,\\mathrm{S/m}</span> and <span class=\"fl-inline\">2.0\\times10^{-4}\\,\\mathrm{m^3/C}</span> yield <span class=\"fl-inline\">0.10\\,\\mathrm{m^2/(V\\,s)}</span> in this model.</p>",
   "other": {
-   "A": "<p>Sample color does not supply a quantitative transport mobility. Hall magnitude gives density in the simple model, allowing conductivity to yield mobility.</p>",
-   "B": "<p>A gap alone gives neither the actual carrier density nor the relaxation time. Hall magnitude gives density in the simple model, allowing conductivity to yield mobility.</p>",
-   "C": "<p>A global phase has no role in low-field mobility inference. Hall magnitude gives density in the simple model, allowing conductivity to yield mobility.</p>"
+   "A": "<p>Sample color does not supply a quantitative transport mobility.</p>",
+   "B": "<p>A gap alone gives neither the actual carrier density nor the relaxation time.</p>",
+   "C": "<p>Adding a constant to all electric potentials changes no field or voltage difference. It supplies no information on the longitudinal drift response.</p>"
   }
  },
  "MCQ-38": {
   "answer": "D",
   "page": 16,
-  "why": "<p>Diffusion creates space charge, whose electrostatic drift grows until net current vanishes. Deeper check: Draw the band or carrier-flow diagram, apply charge neutrality, and verify the zero-field, equilibrium, or zero-bias limit.</p>",
+  "why": "<p>As majority carriers leave the junction, negative acceptor ions and positive donor ions become exposed. Their field drives electrons back toward the n side and holes back toward the p side. At equilibrium these drift currents balance diffusion.</p>",
   "other": {
-   "A": "<p>The depletion-region field produces drift opposite continued majority diffusion. Diffusion creates space charge, whose electrostatic drift grows until net current vanishes.</p>",
-   "B": "<p>Mobile carriers remain in neutral bulks; they do not disappear everywhere. Diffusion creates space charge, whose electrostatic drift grows until net current vanishes.</p>",
-   "C": "<p>At equilibrium the opposing field is self-generated rather than supplied by an external wire. Diffusion creates space charge, whose electrostatic drift grows until net current vanishes.</p>"
+   "A": "<p>Depletion is confined near the junction. The distant neutral regions retain their majority carriers.</p>",
+   "B": "<p>The opposing force comes from charge separation. No change of the lattice spacing is needed to establish the field.</p>",
+   "C": "<p>At equilibrium the opposing field is self-generated rather than supplied by an external wire.</p>"
   }
  },
  "MCQ-39": {
   "answer": "A",
   "page": 16,
-  "why": "<p>Ionized dopant signs and electrostatic field direction follow directly from the uncovered charge. Deeper check: Draw the band or carrier-flow diagram, apply charge neutrality, and verify the zero-field, equilibrium, or zero-bias limit.</p>",
+  "why": "<p>The positive donor charge on the n side is the source of electric field lines, and the negative acceptor charge on the p side is their sink. The field points from n to p. A negatively charged electron feels the opposite force, toward n.</p>",
   "other": {
-   "B": "<p>Electric field points from positive donor charge toward negative acceptor charge. Ionized dopant signs and electrostatic field direction follow directly from the uncovered charge.</p>",
-   "C": "<p>A field confined along the junction plane would not oppose cross-junction diffusion. Ionized dopant signs and electrostatic field direction follow directly from the uncovered charge.</p>",
-   "D": "<p>A nonzero separated space charge necessarily defines a field direction. Ionized dopant signs and electrostatic field direction follow directly from the uncovered charge.</p>"
+   "B": "<p>Electric field points from positive donor charge toward negative acceptor charge.</p>",
+   "C": "<p>A field confined along the junction plane would not oppose cross-junction diffusion.</p>",
+   "D": "<p>A nonzero separated space charge necessarily defines a field direction.</p>"
   }
  },
  "MCQ-40": {
   "answer": "C",
   "page": 17,
-  "why": "<p>Equilibrium constrains total flux and electrochemical potential, not the absence of microscopic motion. Deeper check: Draw the band or carrier-flow diagram, apply charge neutrality, and verify the zero-field, equilibrium, or zero-bias limit.</p>",
+  "why": "<p>Take <span class=\"fl-inline\">x</span> from p to n. The electron density rises with <span class=\"fl-inline\">x</span> while <span class=\"fl-inline\">E_x</span> is negative. The electron current is</p><span class=\"fl-display\">j_n=en\\mu_n E_x+eD_n\\frac{dn}{dx}.</span><p>The drift term is negative and the diffusion term positive. At equilibrium their magnitudes agree. The hole drift and diffusion currents also cancel separately for that species.</p>",
   "other": {
-   "A": "<p>Thermal microscopic motion persists even when net current is zero. Equilibrium constrains total flux and electrochemical potential, not the absence of microscopic motion.</p>",
-   "B": "<p>Nonzero cancelling component currents do not violate charge conservation. Equilibrium constrains total flux and electrochemical potential, not the absence of microscopic motion.</p>",
-   "D": "<p>The drift-diffusion cancellation needs no magnetic field. Equilibrium constrains total flux and electrochemical potential, not the absence of microscopic motion.</p>"
+   "A": "<p>Thermal microscopic motion persists even when net current is zero.</p>",
+   "B": "<p>Nonzero cancelling component currents do not violate charge conservation.</p>",
+   "D": "<p>The drift-diffusion cancellation needs no magnetic field.</p>"
   }
  },
  "MCQ-41": {

@@ -123,13 +123,14 @@ Feynman.add('3-14', 'practice', {
   {
    "id": "MCQ-11",
    "page": 6,
-   "prompt": "<p>What is the one-carrier Hall coefficient?</p>",
+   "prompt": "<p>With <span class=\"fl-inline\">R_H=E_y/(j_xB_z)</span> and a single mobile species of signed charge <span class=\"fl-inline\">q</span> and number density <span class=\"fl-inline\">N</span>, what is the Hall coefficient?</p>",
    "choices": [
-    "The mobility-only value <i>R<sub>H</sub>=qμ</i>, which does not give inverse density",
-    "<i>R<sub>H</sub>=qN</i>",
-    "<i>R<sub>H</sub>=NB</i>",
-    "<i>R<sub>H</sub>=1/(qN)</i>"
-   ]
+    "<span class=\"fl-inline\">R_H=q\\mu</span>",
+    "<span class=\"fl-inline\">R_H=qN</span>",
+    "<span class=\"fl-inline\">R_H=NB_z</span>",
+    "<span class=\"fl-inline\">R_H=1/(qN)</span>"
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-12",
@@ -140,7 +141,8 @@ Feynman.add('3-14', 'practice', {
     "It directly equals the signed carrier density in SI units.",
     "It measures the product of density and mobility contributions.",
     "Mobility is always a universal constant."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-13",
@@ -151,18 +153,20 @@ Feynman.add('3-14', 'practice', {
     "A magnetic Hall force with no magnetic field.",
     "Diffusion down majority-carrier concentration gradients.",
     "Attraction to neutral atoms only."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-14",
    "page": 6,
-   "prompt": "<p>Which fixed charges remain in the depletion region?</p>",
+   "prompt": "<p>In the depletion approximation for a fully ionized p-n junction, which charges remain exposed?</p>",
    "choices": [
     "Negative acceptor ions on the p side and positive donor ions on the n side.",
-    "Positive acceptors on p and negative donors on n, reversing both ionization signs.",
+    "Positive acceptors on p and negative donors on n.",
     "Only mobile electrons and holes at their equilibrium bulk densities.",
     "No charge of any kind."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-15",
@@ -173,7 +177,8 @@ Feynman.add('3-14', 'practice', {
     "Equal electron and hole density on both sides despite doping.",
     "One electrochemical potential and zero net current.",
     "A continuously increasing electrochemical potential."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-16",
@@ -408,13 +413,14 @@ Feynman.add('3-14', 'practice', {
   {
    "id": "MCQ-36",
    "page": 11,
-   "prompt": "<p>What Hall-coefficient sign indicates electron-dominated transport?</p>",
+   "prompt": "<p>Under the convention <span class=\"fl-inline\">E_y=R_H j_xB_z</span>, which sign indicates an electron-dominated Hall response?</p>",
    "choices": [
     "Negative.",
     "Positive under the same declared geometry.",
     "Always zero.",
     "A sign independent of carrier charge."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-37",
@@ -425,40 +431,44 @@ Feynman.add('3-14', 'practice', {
     "The band gap with no transport measurement.",
     "A global voltage reference.",
     "The measured longitudinal conductivity."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-38",
    "page": 11,
-   "prompt": "<p>What eventually opposes further majority diffusion at equilibrium?</p>",
+   "prompt": "<p>What opposes the majority-carrier diffusion currents once a p-n junction reaches equilibrium?</p>",
    "choices": [
     "A complete disappearance of all carriers in both bulks.",
     "An increasing lattice spacing.",
     "A current supplied by an external wire.",
     "The electric field of uncovered ionized dopants in the depletion region."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-39",
    "page": 11,
-   "prompt": "<p>Which direction does the built-in electric field point?</p>",
+   "prompt": "<p>Which way does the built-in electric field point across the depletion layer of an unbiased p-n junction?</p>",
    "choices": [
     "From the positive n-side donors toward the negative p-side acceptors.",
     "From negative acceptors to positive donors.",
     "Along the junction plane only.",
     "It has no direction."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-40",
    "page": 12,
-   "prompt": "<p>Can drift and diffusion currents each be nonzero at equilibrium?</p>",
+   "prompt": "<p>Can drift and diffusion currents each be nonzero in a p-n junction at equilibrium?</p>",
    "choices": [
-    "No; every microscopic carrier must stop moving.",
-    "Only if charge is not conserved.",
-    "Yes; they cancel in the net current.",
-    "Only in an external magnetic field."
-   ]
+    "No, every carrier must stop moving.",
+    "Only if charge is lost.",
+    "Yes, they cancel in the net current.",
+    "Only with an external magnetic field."
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-41",
