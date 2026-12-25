@@ -475,17 +475,17 @@ Feynman.add('2-30', 'lessons', [
     "kind": "example"
    },
    {
-    "body": "<p><b>Problem.</b> Explain why a periodic 2D lattice excludes fivefold rotation.</p><p><b>Plan.</b> Apply the crystallographic restriction.</p><p><b>Solution.</b> Lattice closure requires <i>2cosθ</i> to be an integer, allowing orders <i>1,2,3,4,6</i>, not <i>5</i>.</p><p><b>Interpretation.</b> Quasicrystals evade ordinary periodicity rather than the geometry.</p><p><b>Verification.</b> For <i>60<sup>°</sup></i>, <i>2cosθ=1</i>.</p><p><b>Extension.</b> Test <i>90<sup>°</sup></i> and <i>120<sup>°</sup></i>.</p>",
+    "body": "<p><b>Problem.</b> Why is a fivefold rotation incompatible with a periodic two-dimensional lattice?</p><p><b>Solution.</b> A rotation preserving the lattice sends each primitive vector to an integer combination of primitive vectors. Its matrix in that basis has integer trace. The same trace in orthonormal axes is <span class=\"fl-inline\">2\\cos\\theta</span>.</p><span class=\"fl-display\">2\\cos\\theta\\in\\{-2,-1,0,1,2\\}.</span><p>For a rotation of order <span class=\"fl-inline\">m</span> take <span class=\"fl-inline\">\\theta=2\\pi/m</span>. The possible orders are <span class=\"fl-inline\">1,2,3,4,6</span>. Fivefold symmetry would require <span class=\"fl-inline\">2\\cos72^\\circ\\simeq0.618</span>, which fails the integer test.</p><p><b>Check.</b> Angles <span class=\"fl-inline\">60^\\circ,90^\\circ,120^\\circ</span> give traces <span class=\"fl-inline\">1,0,-1</span>. The argument assumes a periodic translation lattice, so it does not exclude fivefold order in a quasicrystal.</p>",
     "heading": "Worked Example 5 - Allowed planar rotations",
     "kind": "example"
    },
    {
-    "body": "<p><b>Problem.</b> Find the form of a second-rank dielectric tensor invariant under cubic rotations.</p><p><b>Plan.</b> Apply axis permutations and quarter turns.</p><p><b>Solution.</b> Off-diagonal components vanish and diagonal components are equal: <i>χ<sub>ij</sub>=χδ<sub>ij</sub></i>.</p><p><b>Interpretation.</b> Cubic symmetry makes this response isotropic.</p><p><b>Verification.</b> The form is unchanged under every rotation.</p><p><b>Extension.</b> Compare with tetragonal symmetry.</p>",
+    "body": "<p><b>Problem.</b> Find the form of a symmetric second-rank dielectric susceptibility invariant under cubic rotations. What freedom remains with only a tetragonal axis?</p><p><b>Solution.</b> Half turns about coordinate axes reverse the sign of each off-diagonal component under at least one symmetry operation. Invariance therefore sets those components to zero. Quarter turns permuting the axes equate the three diagonal entries.</p><span class=\"fl-display\">\\boldsymbol\\chi_{\\rm cubic}=\\chi I,\\qquad \\mathbf P=\\epsilon_0\\chi\\mathbf E.</span><p><b>Check.</b> A scalar times <span class=\"fl-inline\">I</span> is unchanged by <span class=\"fl-inline\">R\\boldsymbol\\chi R^{\\mathsf T}</span> for every rotation. In a tetragonal crystal the fourfold <span class=\"fl-inline\">z</span> axis equates <span class=\"fl-inline\">x</span> and <span class=\"fl-inline\">y</span> but permits <span class=\"fl-inline\">\\operatorname{diag}(\\chi_\\perp,\\chi_\\perp,\\chi_\\parallel)</span>.</p>",
     "heading": "Worked Example 6 - Cubic tensor constraint",
     "kind": "example"
    },
    {
-    "body": "<p><b>Problem.</b> A circuit drawn by equal lattice steps fails to close around a dislocation.</p><p><b>Plan.</b> Compare with the same circuit in a perfect reference lattice.</p><p><b>Solution.</b> The closure failure is the Burgers vector, whose magnitude and direction characterize the dislocation.</p><p><b>Interpretation.</b> The vector is topological and does not depend on small smooth distortions of the circuit.</p><p><b>Verification.</b> A circuit enclosing no dislocation closes.</p><p><b>Extension.</b> Contrast edge and screw orientation.</p>",
+    "body": "<p><b>Problem.</b> A circuit closes around a dislocation. Replaying its lattice steps in a perfect reference crystal ends one spacing <span class=\"fl-inline\">a</span> to the right of the start. Identify the Burgers vector and classify the line orientation.</p><p><b>Solution.</b> Use the chapter’s start-to-end convention in the reference crystal. The actual circuit closes, while the reference displacement is</p><span class=\"fl-display\">\\mathbf b=\\sum_j\\Delta\\mathbf r_j^{\\rm ref}=a\\hat{\\mathbf x}.</span><p>With a line along <span class=\"fl-inline\">z</span>, <span class=\"fl-inline\">\\mathbf b</span> is perpendicular to the line and the dislocation is edge type. A line along <span class=\"fl-inline\">x</span> would be screw type.</p><p><b>Check.</b> A smooth change of the circuit that encloses the same defect leaves <span class=\"fl-inline\">\\mathbf b</span> unchanged. Reversing traversal reverses its sign. A circuit enclosing no defect has zero reference displacement.</p>",
     "heading": "Worked Example 7 - Burgers circuit",
     "kind": "example"
    },
@@ -520,13 +520,13 @@ Feynman.add('2-30', 'lessons', [
     "body": "<p><b>Question.</b> Can a periodic two-dimensional lattice have exact fivefold rotational symmetry?</p>",
     "heading": "Concept Check 3",
     "kind": "check",
-    "answer": "<p><b>Answer.</b> No. Ordinary lattice closure allows only rotation orders 1, 2, 3, 4, and 6.</p>"
+    "answer": "<p><b>Answer.</b> No. A rotation preserving the translation lattice has integer trace in a primitive basis. A fivefold generator has trace <span class=\"fl-inline\">2\\cos72^\\circ=(\\sqrt5-1)/2</span>, which is noninteger.</p>"
    },
    {
     "body": "<p><b>Question.</b> Why can cubic symmetry make a dielectric tensor isotropic?</p>",
     "heading": "Concept Check 4",
     "kind": "check",
-    "answer": "<p><b>Answer.</b> Cubic rotations force the three diagonal components equal and eliminate off-diagonal components for a second-rank tensor.</p>"
+    "answer": "<p><b>Answer.</b> Half turns remove the off-diagonal terms and rotations exchanging the axes equate the diagonal terms. Thus <span class=\"fl-inline\">\\boldsymbol\\chi=\\chi I</span> and the induced polarization is parallel to the field for positive <span class=\"fl-inline\">\\chi</span>.</p>"
    },
    {
     "body": "<p><b>Question.</b> Do dislocations necessarily weaken metals?</p>",
