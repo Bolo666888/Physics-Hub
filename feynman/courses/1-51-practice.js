@@ -664,7 +664,8 @@ Feynman.add('1-51', 'practice', {
    "id": "FRQ-11",
    "page": 16,
    "title": "Inferring Earth's core",
-   "prompt": "<p>Design a reasoning chain using seismic observations to distinguish a liquid outer core from surrounding solid mantle and a solid inner core.</p><p><b>(a) (3 points)</b> Explain what direct P and S body waves test about bulk and shear response.</p><p><b>(b) (3 points)</b> Explain how shadow zones and P-wave refraction constrain a major boundary.</p><p><b>(c) (3 points)</b> Explain how conversion permits an S-like arrival after a path containing a fluid segment.</p><p><b>(d) (3 points)</b> Identify two independent observations that can support a solid inner core and state why a global network is stronger than one station.</p>"
+   "prompt": "<p>Design a reasoning chain using seismic observations to distinguish a liquid outer core from surrounding solid mantle and a solid inner core.</p><p><b>(a) (3 points)</b> Explain what direct P and S body waves test about bulk and shear response.</p><p><b>(b) (3 points)</b> Explain how shadow zones and P-wave refraction constrain a major boundary.</p><p><b>(c) (3 points)</b> Explain how conversion permits an S-like arrival after a path containing a fluid segment.</p><p><b>(d) (3 points)</b> Identify two independent observations that can support a solid inner core and state why a global network is stronger than one station.</p>",
+   "section": "3"
   },
   {
    "id": "FRQ-12",
