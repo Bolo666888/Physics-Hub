@@ -632,7 +632,8 @@ Feynman.add('3-21', 'practice', {
    "id": "FRQ-05",
    "page": 15,
    "title": "Canonical versus mechanical momentum",
-   "prompt": "<p>A particle has Lagrangian <i>L=m v<sup>2</sup>/2+q</i> <b><i>A</i></b> <i>·</i> <b><i>v</i></b> <i>-qφ</i>.</p><p><b>(a) (3 points)</b> Differentiate L to find canonical momentum and identify mechanical momentum.</p><p><b>(b) (3 points)</b> Quantize the canonical quantity and reconstruct the Hamiltonian.</p><p><b>(c) (3 points)</b> Explain their different gauge behavior and operational roles.</p><p><b>(d) (3 points)</b> Analyze a sudden spatially uniform change <i>Δ</i> <b><i>A</i></b> while the wavefunction remains continuous.</p>"
+   "prompt": "<p>A particle has Lagrangian <i>L=m v<sup>2</sup>/2+q</i> <b><i>A</i></b> <i>·</i> <b><i>v</i></b> <i>-qφ</i>.</p><p><b>(a) (3 points)</b> Differentiate L to find canonical momentum and identify mechanical momentum.</p><p><b>(b) (3 points)</b> Quantize the canonical quantity and reconstruct the Hamiltonian.</p><p><b>(c) (3 points)</b> Explain their different gauge behavior and operational roles.</p><p><b>(d) (3 points)</b> Analyze a sudden spatially uniform change <i>Δ</i> <b><i>A</i></b> while the wavefunction remains continuous.</p>",
+   "section": "3"
   },
   {
    "id": "FRQ-06",
@@ -645,19 +646,22 @@ Feynman.add('3-21', 'practice', {
    "id": "FRQ-07",
    "page": 15,
    "title": "Born meaning without charge smearing",
-   "prompt": "<p>A normalized one-electron state has two widely separated spatial lobes with probabilities 0.3 and 0.7.</p><p><b>(a) (3 points)</b> Predict the outcomes of one position-sensitive detection and of many repeated preparations.</p><p><b>(b) (3 points)</b> Explain why the density is not a division of one electron's electric charge.</p><p><b>(c) (3 points)</b> State how a relative phase can remain physically important despite unchanged lobe probabilities.</p><p><b>(d) (3 points)</b> Contrast the single-particle wavefunction with an exact N-electron state.</p>"
+   "prompt": "<p>A normalized one-electron state has two widely separated spatial lobes with probabilities 0.3 and 0.7.</p><p><b>(a) (3 points)</b> Predict the outcomes of one position-sensitive detection and of many repeated preparations.</p><p><b>(b) (3 points)</b> Explain why the density is not a division of one electron's electric charge.</p><p><b>(c) (3 points)</b> State how a relative phase can remain physically important despite unchanged lobe probabilities.</p><p><b>(d) (3 points)</b> Contrast the single-particle wavefunction with an exact N-electron state.</p>",
+   "section": "4"
   },
   {
    "id": "FRQ-08",
    "page": 15,
    "title": "Macroscopic order parameter",
-   "prompt": "<p>A superconductor is described by <i>Ψ(</i> <b><i>r</i></b> <i>)=√(ρ<sub>s</sub>(</i> <b><i>r</i></b> <i>))</i><span class=\"fl-inline\">e^{i\\theta(\\mathbf{r})}</span>.</p><p><b>(a) (3 points)</b> Interpret the amplitude and phase without calling Psi one giant electron.</p><p><b>(b) (3 points)</b> Derive the gauge-invariant superfluid velocity and charge current.</p><p><b>(c) (3 points)</b> Explain why a global phase is unobservable but phase gradients and differences matter.</p><p><b>(d) (3 points)</b> List three phenomena in the chapter that require macroscopic phase coherence.</p>"
+   "prompt": "<p>Use a superconducting order parameter <span class=\"fl-inline\">\\Psi(\\mathbf r)=\\sqrt{\\rho_s(\\mathbf r)}e^{i\\theta(\\mathbf r)}</span> with <span class=\"fl-inline\">\\rho_s</span> in pair-density units.</p><p><b>(a) (3 points)</b> Interpret its magnitude and phase.</p><p><b>(b) (3 points)</b> Derive the gauge-invariant superfluid velocity and electric current density.</p><p><b>(c) (3 points)</b> Show why a common phase is unobservable and identify the measurable phase combination across a link.</p><p><b>(d) (3 points)</b> Explain how three phenomena in the chapter use macroscopic phase coherence.</p>",
+   "section": "4"
   },
   {
    "id": "FRQ-09",
    "page": 16,
    "title": "Cooper pairs and finite-temperature components",
-   "prompt": "<p>A conventional superconductor is cooled below its transition but remains at nonzero temperature.</p><p><b>(a) (3 points)</b> Describe the qualitative origin, charge, spin character, and spatial extent of a Cooper pair.</p><p><b>(b) (3 points)</b> Explain how many overlapping pairs can behave collectively despite their fermionic constituents.</p><p><b>(c) (3 points)</b> Distinguish superfluid density from total electron density at finite temperature.</p><p><b>(d) (3 points)</b> Predict how decreasing <i>ρ<sub>s</sub></i> affects magnetic penetration and current capacity.</p>"
+   "prompt": "<p>A conventional superconductor is cooled below its transition but remains at nonzero temperature.</p><p><b>(a) (3 points)</b> Describe the qualitative origin, charge, spin character, and spatial extent of a Cooper pair.</p><p><b>(b) (3 points)</b> Explain how many overlapping pairs can behave collectively despite their fermionic constituents.</p><p><b>(c) (3 points)</b> Distinguish superfluid density from total electron density at finite temperature.</p><p><b>(d) (3 points)</b> Predict how decreasing <i>ρ<sub>s</sub></i> affects magnetic penetration and current capacity.</p>",
+   "section": "5"
   },
   {
    "id": "FRQ-10",
