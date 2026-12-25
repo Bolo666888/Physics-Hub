@@ -137,6 +137,11 @@ Feynman.add('2-17', 'lessons', [
     "heading": "Paradox as a conservation audit"
    },
    {
+    "body": "<p>A thin insulating ring with uniformly distributed positive charge <span class=\"fl-inline\">Q=2.0\\,\\mu\\mathrm C</span> surrounds a coaxial solenoid. The magnetic flux through the ring drops from <span class=\"fl-inline\">0.030\\,\\mathrm{Wb}</span> along <span class=\"fl-inline\">+z</span> to zero. What angular momentum does the induced electric field deliver to the ring?</p><p>Assume axial symmetry. At ring radius <span class=\"fl-inline\">R</span> the tangential field is constant around the circle. Take counterclockwise as positive when seen from <span class=\"fl-inline\">+z</span>. Faraday’s law fixes the circulation, and multiplying the force by the lever arm gives the torque.</p><span class=\"fl-display\">2\\pi R E_\\phi=-\\frac{d\\Phi_B}{dt},\\qquad \\tau_z=QR E_\\phi.</span><p>Integrate over the decay. The unknown radius cancels and the detailed switching history drops out.</p><span class=\"fl-display\">\\Delta L_z=-\\frac{Q}{2\\pi}\\Delta\\Phi_B\\simeq9.55\\times10^{-9}\\,\\mathrm{kg\\,m^2/s}.</span><p>The positive sign means counterclockwise impulse. A faster decay gives greater torque for a shorter time. To check conservation for the whole arrangement, include the initial field angular momentum and any impulse transmitted to the solenoid or its supports.</p>",
+    "heading": "Worked example - The angular impulse of a collapsing flux",
+    "kind": "example"
+   },
+   {
     "body": "<p><b>Question.</b> How can a stationary electromagnetic configuration possess angular momentum?</p>",
     "heading": "Concept Check 4",
     "kind": "check",
@@ -173,6 +178,12 @@ Feynman.add('2-17', 'lessons', [
     "body": "<p><b>Problem.</b> At an instant a generator emf is <i>12 V</i> and load current is <i>2.5 A</i>. Shaft speed is <i>60 rad s<sup>−1</sup></i>. Find ideal power and opposing torque.</p><p><b>Plan.</b> Use <i>P=EI=τω</i>.</p><p><b>Solution.</b> <i>P=30 W</i> and <i>τ=0.50 N m</i>.</p><p><b>Interpretation.</b> The prime mover must overcome reaction torque.</p><p><b>Verification.</b> Torque times angular speed returns watts. State the physical energy source and the first neglected effect.</p>",
     "heading": "Worked Example 7 - Generator power check",
     "kind": "example"
+   },
+   {
+    "body": "<p>An ideal generator drives a fixed resistor. Its coil speed doubles while its area, field and turn count stay fixed. How do the peak voltage, average load power and mean opposing torque change?</p>",
+    "heading": "Self-check",
+    "kind": "check",
+    "answer": "<p>The peak voltage <span class=\"fl-inline\">NBA\\omega</span> doubles. For a sinusoidal voltage the mean power is <span class=\"fl-inline\">V_{\\rm peak}^2/(2R)</span>, so it rises by four. At constant speed the average mechanical input is <span class=\"fl-inline\">\\bar\\tau\\omega</span>. The required driving torque, and therefore the magnitude of the reaction torque, doubles. This assumes negligible coil impedance and other losses.</p>"
    }
   ]
  },
@@ -224,6 +235,12 @@ Feynman.add('2-17', 'lessons', [
     "body": "<p><b>Problem.</b> A <i>3.0 H</i> coil carries <i>4.0 A</i>. Find stored energy.</p><p><b>Plan.</b> Use <i>LI<sup>2</sup>/2</i>.</p><p><b>Solution.</b> <i>U=(1/2)(3.0)(16)=24 J</i>.</p><p><b>Interpretation.</b> Doubling current would quadruple energy.</p><p><b>Verification.</b> Differentiating with respect to current gives linkage <i>LI</i>. State the physical energy source and the first neglected effect.</p>",
     "heading": "Worked Example 10 - Inductor energy",
     "kind": "example"
+   },
+   {
+    "body": "<p>The current in an ideal 2 H coil rises linearly from 1 A to 3 A in 0.50 s. Find the terminal voltage using the passive sign convention. Check the energy gained two ways.</p>",
+    "heading": "Self-check",
+    "kind": "check",
+    "answer": "<p>The slope is <span class=\"fl-inline\">4\\,\\mathrm{A/s}</span>, so the terminal voltage <span class=\"fl-inline\">L\\,dI/dt</span> is <span class=\"fl-inline\">+8\\,\\mathrm V</span> where current enters. The induced emf opposing the rise is <span class=\"fl-inline\">-8\\,\\mathrm V</span>. The mean current during the ramp is 2 A, giving <span class=\"fl-inline\">8\\times2\\times0.50=8\\,\\mathrm J</span> delivered. The stored energy check gives the same change.</p><span class=\"fl-display\">\\Delta U=\\tfrac12 L(3^2-1^2)=8\\,\\mathrm J.</span>"
    }
   ]
  },

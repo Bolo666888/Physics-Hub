@@ -179,11 +179,6 @@ Feynman.add('2-16', 'lessons', [
     "kind": "example"
    },
    {
-    "body": "<p><b>Problem.</b> Fixed power is transmitted through the same line first at <i>20 kV</i> and then at <i>200 kV</i>. Compare resistive losses.</p><p><b>Plan.</b> At fixed power current is inverse voltage and loss is current squared.</p><p><b>Solution.</b> The voltage rises by ten, current falls by ten, and line loss falls by a factor of one hundred.</p><p><b>Interpretation.</b> Transformers make large transmission efficiency gains possible.</p><p><b>Verification.</b> The comparison assumes unchanged delivered power and line resistance. State which neglected loss or geometric correction is most likely to matter in a real device.</p>",
-    "heading": "Worked Example 12 - Transmission loss reduction",
-    "kind": "example"
-   },
-   {
     "body": "<p><b>Question.</b> Why does slotting a conducting brake plate reduce damping?</p>",
     "heading": "Concept Check 5",
     "kind": "check",
@@ -218,8 +213,19 @@ Feynman.add('2-16', 'lessons', [
     "heading": "Transmission voltage and resistive loss"
    },
    {
+    "body": "<p><b>Problem.</b> Fixed power is transmitted through the same line first at <i>20 kV</i> and then at <i>200 kV</i>. Compare resistive losses.</p><p><b>Plan.</b> At fixed power current is inverse voltage and loss is current squared.</p><p><b>Solution.</b> The voltage rises by ten, current falls by ten, and line loss falls by a factor of one hundred.</p><p><b>Interpretation.</b> Transformers make large transmission efficiency gains possible.</p><p><b>Verification.</b> The comparison assumes unchanged delivered power and line resistance. State which neglected loss or geometric correction is most likely to matter in a real device.</p>",
+    "heading": "Worked Example 12 - Transmission loss reduction",
+    "kind": "example"
+   },
+   {
     "body": "<p><b>Question to organize the physics.</b> What broad lesson follows from the path from Faraday's small induction effect to a power network?</p><p><b>Mechanism and equation.</b> A scientific law supplies a repeatable relation; engineering combines materials, geometry, control, standards, manufacturing, and maintenance so the relation works reliably at scale. Motors, generators, transformers, protective circuits, transmission lines, meters, and communications transducers reuse a small set of electromagnetic interactions. The compact relation is</p><span class=\"fl-display\">\\text{source}\\longrightarrow\\text{conversion}\\longrightarrow\\text{transformation}\\longrightarrow\\text{transmission}\\longrightarrow\\text{load}</span><p><b>Physical reading.</b> Performance must be evaluated across the chain. Improving one component may shift heat, voltage stress, harmonic distortion, mechanical load, or cost elsewhere. Fault behavior matters alongside normal efficiency. The sign must always be translated into a direction: an induced response acts so that its own magnetic effect resists the change that produced it. That statement is about opposing change, not opposing magnetic flux under every circumstance.</p><p><b>Energy and design view.</b> Conservation of energy connects every stage, while Lenz's rule gives local opposition that makes conversion reciprocal and prevents passive amplification. Feedback, control, and protection make the resulting technology stable and safe. A device cannot deliver mechanical or electrical power without an energy source. Magnetic forces and induced fields mediate transfer; resistance, mechanical friction, leakage flux, hysteresis, and radiation convert part of the organized energy into heat or other unwanted forms.</p><p><b>Audit.</b> An energy-flow diagram should close numerically: useful output plus named losses equals input over the same time interval. Check orientation with a declared loop normal and right-hand rule, verify units, and test a simple limit. A formula for a closed loop also requires the loop, motion, source, and reference frame to be specified. If geometry changes, distinguish motional magnetic force from the electric field produced by a changing magnetic environment.</p><p><b>Boundary of the model.</b> Social needs, environmental impacts, rare events, aging, and economics are outside Maxwell's equations but inside responsible technology design. The chapter's devices are therefore both physics examples and nodes in a larger human system. This boundary is not an afterthought: it identifies which engineering improvement or more complete equation is needed next.</p>",
     "heading": "Technology as a connected system"
+   },
+   {
+    "body": "<p>A generator, a transformer and a transmission line pass on 90 percent, 98 percent and 95 percent of their respective input powers. If the turbine supplies 2.00 MW of mechanical power, how much reaches the load? Which stage loses the most power?</p>",
+    "heading": "Self-check",
+    "kind": "check",
+    "answer": "<p>Each stage receives the output of the previous one. The generator supplies <span class=\"fl-inline\">1.80\\,\\mathrm{MW}</span>, the transformer supplies <span class=\"fl-inline\">1.764\\,\\mathrm{MW}</span> and the line delivers</p><span class=\"fl-display\">P_{\\rm load}=(2.00)(0.90)(0.98)(0.95)\\,\\mathrm{MW}\\simeq1.68\\,\\mathrm{MW}.</span><p>The losses are 200 kW, 36 kW and 88.2 kW respectively. They add to the difference between the turbine input and the unrounded load power. Adding the percentage losses directly would apply each to the wrong starting power.</p>"
    }
   ]
  },
