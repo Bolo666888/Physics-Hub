@@ -193,9 +193,9 @@ Feynman.add('1-14', 'practice', {
    "prompt": "<p>Which equation correctly separates the work on a particle into contributions from gravity, a spring, and a constraint?</p>",
    "choices": [
     "<i>W<sub>net</sub>=W<sub>c</sub></i> because constraints determine the path",
-    "<i>W<sub>net</sub>=W<sub>g+Ws+Wc</sub></i>",
-    "<i>W<sub>net</sub>=W<sub>gWsWc</sub></i>",
-    "<i>W<sub>net</sub>=W<sub>g-Ws</sub></i> in every case"
+    "<span class=\"fl-inline\">W_{\\rm net}=W_g+W_s+W_c</span>",
+    "<span class=\"fl-inline\">W_{\\rm net}=W_gW_sW_c</span>",
+    "<span class=\"fl-inline\">W_{\\rm net}=W_g-W_s</span> in every case"
    ]
   },
   {
@@ -498,7 +498,7 @@ Feynman.add('1-14', 'practice', {
   {
    "id": "MCQ-46",
    "page": 13,
-   "prompt": "<p>A uniform electric field of <i>500 V m<sup>−1</sup></i> points from A to B across <i>0.200 m</i>. What is <i>phi<sub>B-</sub>phi<sub>A</sub></i>?</p>",
+   "prompt": "<p>A uniform electric field of <i>500 V m<sup>−1</sup></i> points from A to B across <i>0.200 m</i>. What is <span class=\"fl-inline\">\\phi_B-\\phi_A</span>?</p>",
    "choices": [
     "<i>-100 V</i>",
     "<i>+2500 V</i>",
@@ -620,7 +620,7 @@ Feynman.add('1-14', 'practice', {
    "id": "FRQ-12",
    "page": 18,
    "title": "Spring, gravity, and friction",
-   "prompt": "<p>A <i>1.50 kg</i> block starts from rest <i>2.00 m</i> up a <i>30.0°</i> incline. It slides downward, crosses a rough patch on that incline of length <i>0.600 m</i> with <i>mu<sub>k</sub>=0.200</i>, and then compresses a spring of constant <i>k=300 N m<sup>−1</sup></i> on a frictionless horizontal section. Neglect friction elsewhere.</p><p><b>(a)</b> Find the gravitational potential-energy decrease before the horizontal section. <b>(3 points)</b></p><p><b>(b)</b> Find the energy converted to internal energy on the rough patch. <b>(3 points)</b></p><p><b>(c)</b> Calculate the maximum spring compression. <b>(3 points)</b></p><p><b>(d)</b> Write the energy equation for both a block-only system and a block-plus-track system, explaining the difference in the friction term. <b>(3 points)</b></p>"
+   "prompt": "<p>A <i>1.50 kg</i> block starts from rest <i>2.00 m</i> up a <i>30.0°</i> incline. It slides downward, crosses a rough patch on that incline of length <i>0.600 m</i> with <i>μ<sub>k</sub>=0.200</i>, and then compresses a spring of constant <i>k=300 N m<sup>−1</sup></i> on a frictionless horizontal section. Neglect friction elsewhere.</p><p><b>(a)</b> Find the gravitational potential-energy decrease before the horizontal section. <b>(3 points)</b></p><p><b>(b)</b> Find the energy converted to internal energy on the rough patch. <b>(3 points)</b></p><p><b>(c)</b> Calculate the maximum spring compression. <b>(3 points)</b></p><p><b>(d)</b> Write the energy equation for both a block-only system and a block-plus-track system, explaining the difference in the friction term. <b>(3 points)</b></p>"
   },
   {
    "id": "FRQ-13",

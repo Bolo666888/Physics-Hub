@@ -148,10 +148,10 @@ Feynman.add('1-13', 'practice', {
    "page": 6,
    "prompt": "<p>A test mass moves radially inward from <i>r<sub>1</sub></i> to <i>r<sub>2</sub>&lt;r<sub>1</sub></i>. What is the work done by the fixed source's gravity?</p>",
    "choices": [
-    "<i>-GMm(1/r<sub>2-1</sub>/r<sub>1</sub>)</i>",
+    "<span class=\"fl-inline\">-GMm(1/r_2-1/r_1)</span>",
     "Zero",
     "<i>GMm(r<sub>2</sub>−r<sub>1</sub>)</i>",
-    "<i>+GMm(1/r<sub>2-1</sub>/r<sub>1</sub>)</i>"
+    "<span class=\"fl-inline\">+GMm(1/r_2-1/r_1)</span>"
    ]
   },
   {
@@ -325,9 +325,9 @@ Feynman.add('1-13', 'practice', {
    "prompt": "<p>Which expression correctly writes the gravitational potential energy of <i>N</i> particles without double counting?</p>",
    "choices": [
     "<i>-Σ<sub>i</sub> Gm<sub>i</sub><sup>2</sup>/r<sub>i</sub></i>",
-    "<i>-Σ<sub>i</sub>Σ<sub>jne i</sub>Gm<sub>imj</sub>/r<sub>ij</sub></i>",
-    "<i>-Σ<sub>i&lt;j</sub>Gm<sub>imj</sub>/r<sub>ij</sub></i>",
-    "<i>+Σ<sub>i&lt;j</sub>Gm<sub>imj</sub>/r<sub>ij</sub><sup>2</sup></i>"
+    "<span class=\"fl-inline\">-\\sum_i\\sum_{j\\ne i}Gm_i m_j/r_{ij}</span>",
+    "<span class=\"fl-inline\">-\\sum_{i&lt;j}Gm_i m_j/r_{ij}</span>",
+    "<span class=\"fl-inline\">+\\sum_{i&lt;j}Gm_i m_j/r_{ij}^2</span>"
    ]
   },
   {
