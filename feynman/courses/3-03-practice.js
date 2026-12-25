@@ -660,25 +660,29 @@ Feynman.add('3-03', 'practice', {
    "id": "FRQ-09",
    "page": 22,
    "title": "One-dimensional crystal sum",
-   "prompt": "<p>A chain of <i>N</i> identical scatterers has positions <i>na</i>.</p><p><b>(a) (3 points)</b> Write the site amplitude at position <i>na</i> in terms of transfer <i>q</i>, and identify the phase ratio of the resulting geometric series.</p><p><b>(b) (3 points)</b> Evaluate the finite sum in centered sine-ratio form, including its overall phase.</p><p><b>(c) (3 points)</b> Take the reciprocal-lattice limit to find peak amplitude, intensity scaling, and approximate width in <i>q</i>.</p><p><b>(d) (3 points)</b> Add random site displacements. Predict peak and diffuse changes, then connect the coherent width with domain length <i>Na</i>.</p>"
+   "prompt": "<p>A chain of <i>N</i> identical scatterers has positions <i>na</i>.</p><p><b>(a) (3 points)</b> Write the site amplitude at position <i>na</i> in terms of transfer <i>q</i>, and identify the phase ratio of the resulting geometric series.</p><p><b>(b) (3 points)</b> Evaluate the finite sum in centered sine-ratio form, including its overall phase.</p><p><b>(c) (3 points)</b> Take the reciprocal-lattice limit to find peak amplitude, intensity scaling, and approximate width in <i>q</i>.</p><p><b>(d) (3 points)</b> Add random site displacements. Predict peak and diffuse changes, then connect the coherent width with domain length <i>Na</i>.</p>",
+   "section": "3"
   },
   {
    "id": "FRQ-10",
    "page": 22,
    "title": "Reciprocal-lattice selection",
-   "prompt": "<p>A three-dimensional Bravais lattice scatters elastically from <b><i>k</i></b><i><sub>i</sub></i> to <b><i>k</i></b><i><sub>f</sub></i>.</p><p><b>(a) (3 points)</b> Define <b><i>q</i></b> and state the two independent requirements imposed by lattice periodicity and elastic energy conservation.</p><p><b>(b) (3 points)</b> Derive <b><i>k</i></b><i><sub>f</sub>-</i> <b><i>k</i></b><i><sub>i</sub>=</i> <b><i>G</i></b>, the momentum transfer, and the fixed wave-vector magnitude.</p><p><b>(c) (3 points)</b> Construct an Ewald sphere and explain how crystal rotation changes which reciprocal points give detector peaks.</p><p><b>(d) (3 points)</b> Allow inelastic energy transfer. Describe the changed sphere radius and the additional conservation information required.</p>"
+   "prompt": "<p>A three-dimensional Bravais lattice scatters elastically from <b><i>k</i></b><i><sub>i</sub></i> to <b><i>k</i></b><i><sub>f</sub></i>.</p><p><b>(a) (3 points)</b> Define <b><i>q</i></b> and state the two independent requirements imposed by lattice periodicity and elastic energy conservation.</p><p><b>(b) (3 points)</b> Derive <b><i>k</i></b><i><sub>f</sub>-</i> <b><i>k</i></b><i><sub>i</sub>=</i> <b><i>G</i></b>, the momentum transfer, and the fixed wave-vector magnitude.</p><p><b>(c) (3 points)</b> Construct an Ewald sphere and explain how crystal rotation changes which reciprocal points give detector peaks.</p><p><b>(d) (3 points)</b> Allow inelastic energy transfer. Describe the changed sphere radius and the additional conservation information required.</p>",
+   "section": "3"
   },
   {
    "id": "FRQ-11",
    "page": 22,
    "title": "Basis extinction",
-   "prompt": "<p>A cell has equal scatterers at <i>0</i> and <i>a/2</i> in a one-dimensional lattice.</p><p><b>(a) (3 points)</b> Add the two basis amplitudes at a lattice-allowed reciprocal vector and identify their relative phase.</p><p><b>(b) (3 points)</b> Evaluate <i>F</i> at <i>G=2π m/a</i> and simplify it separately for even and odd <i>m</i>.</p><p><b>(c) (3 points)</b> Calculate the surviving amplitudes and intensities, and explain why an odd absence is cancellation rather than a missing lattice order.</p><p><b>(d) (3 points)</b> Let the two scattering strengths become unequal. Predict the odd-order intensity and infer how a general basis separation could be recovered from extinctions.</p>"
+   "prompt": "<p>A cell has equal scatterers at <i>0</i> and <i>a/2</i> in a one-dimensional lattice.</p><p><b>(a) (3 points)</b> Add the two basis amplitudes at a lattice-allowed reciprocal vector and identify their relative phase.</p><p><b>(b) (3 points)</b> Evaluate <i>F</i> at <i>G=2π m/a</i> and simplify it separately for even and odd <i>m</i>.</p><p><b>(c) (3 points)</b> Calculate the surviving amplitudes and intensities, and explain why an odd absence is cancellation rather than a missing lattice order.</p><p><b>(d) (3 points)</b> Let the two scattering strengths become unequal. Predict the odd-order intensity and infer how a general basis separation could be recovered from extinctions.</p>",
+   "section": "3"
   },
   {
    "id": "FRQ-12",
    "page": 23,
    "title": "Crystal translation invariance",
-   "prompt": "<p>Every crystal position is shifted by <b><i>r</i></b><i><sub>0</sub></i>.</p><p><b>(a) (3 points)</b> Apply the common displacement <b><i>r</i></b><i><sub>0</sub></i> to every site in the crystal amplitude sum.</p><p><b>(b) (3 points)</b> Factor out the translation phase and prove that ordinary diffraction intensity is invariant.</p><p><b>(c) (3 points)</b> Explain why this means diffraction determines relative structure but not an absolute coordinate origin.</p><p><b>(d) (3 points)</b> Introduce an external coherent reference wave. Show qualitatively how its cross term can make the formerly common translation phase observable.</p>"
+   "prompt": "<p>Every crystal position is shifted by <b><i>r</i></b><i><sub>0</sub></i>.</p><p><b>(a) (3 points)</b> Apply the common displacement <b><i>r</i></b><i><sub>0</sub></i> to every site in the crystal amplitude sum.</p><p><b>(b) (3 points)</b> Factor out the translation phase and prove that ordinary diffraction intensity is invariant.</p><p><b>(c) (3 points)</b> Explain why this means diffraction determines relative structure but not an absolute coordinate origin.</p><p><b>(d) (3 points)</b> Introduce an external coherent reference wave. Show qualitatively how its cross term can make the formerly common translation phase observable.</p>",
+   "section": "3"
   },
   {
    "id": "FRQ-13",
