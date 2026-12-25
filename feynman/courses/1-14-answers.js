@@ -82,7 +82,7 @@ Feynman.add('1-14', 'answers', {
  "MCQ-09": {
   "answer": "C",
   "page": 5,
-  "why": "<p>Work is the accumulated dot product <i>∫</i><b><i>F</i></b><i>· d</i><b><i>r</i></b>. A negative total requires negative force-displacement contributions to outweigh any positive ones; the force need not oppose the motion at every point.</p>",
+  "why": "<p>The work of one force is the integral of its signed tangential component along the path. Negative contributions must outweigh positive ones for that integral to be negative.</p><span class=\"fl-display\">W_i=\\int \\mathbf F_i\\cdot d\\mathbf r.</span><p>Another force could supply more positive work. Only the sum over all forces determines the kinetic-energy change.</p>",
   "other": {
    "A": "<p>Conservative forces can do negative work. For example, gravity does negative work on a rising object while increasing gravitational potential energy.</p>",
    "B": "<p>Negative work is coordinate independent. A particle could move in any direction while the force has an opposing component.</p>",
@@ -132,7 +132,7 @@ Feynman.add('1-14', 'answers', {
  "MCQ-14": {
   "answer": "B",
   "page": 7,
-  "why": "<p>A moving wall's contact point is displaced in the laboratory. Its normal force can have a component along the ball's displacement during collision, so the wall can supply or remove kinetic energy. The drive maintaining wall motion completes the energy account.</p>",
+  "why": "<p>The point of contact with a moving wall can have a velocity along the normal. For a ball bouncing elastically in one dimension off a massive wall moving at speed <span class=\"fl-inline\">u</span>, reverse the signed velocity relative to the wall.</p><span class=\"fl-display\">v_f-u=-(v_i-u)</span><span class=\"fl-display\">v_f=2u-v_i.</span><p>A wall approaching the ball can increase its speed. The source maintaining the wall's motion supplies the added energy.</p>",
   "other": {
    "A": "<p>Fixed-pivot, fixed-length pendulum tension is perpendicular to the bob's displacement and therefore does no work.</p>",
    "C": "<p>On a stationary smooth wire, the normal constraint is perpendicular to the bead's laboratory displacement and does zero work.</p>",
@@ -152,7 +152,7 @@ Feynman.add('1-14', 'answers', {
  "MCQ-16": {
   "answer": "B",
   "page": 7,
-  "why": "<p>Energy determines speed, but the track can push and cannot pull. Newton's radial equation must be checked to ensure the required normal force has an allowed sign throughout the loop. Otherwise the assumed constrained path fails.</p>",
+  "why": "<p>Energy gives the speed along the proposed path. At the top of a circular loop the inward direction is downward, so</p><span class=\"fl-display\">mg+N=mv^2/R</span><span class=\"fl-display\">N=m(v^2/R-g).</span><p>The track can push inward but cannot pull the bead outward. Keeping contact there requires <span class=\"fl-inline\">N\\ge0</span> and hence <span class=\"fl-inline\">v^2\\ge gR</span>.</p>",
   "other": {
    "A": "<p>The normal force does zero work on a bead following a fixed smooth track. Positive normal work is neither needed nor available in that idealization.</p>",
    "C": "<p>Gravity's conservativeness is already established and does not decide whether the bead loses contact.</p>",
@@ -242,7 +242,7 @@ Feynman.add('1-14', 'answers', {
  "MCQ-25": {
   "answer": "D",
   "page": 10,
-  "why": "<p>Work-energy gives <i>Δ K=W<sub>cons</sub>=-Δ U</i>. Rearranging yields <i>Δ(K+U)=0</i>, so total mechanical energy is constant under the stated condition.</p>",
+  "why": "<p>The work-energy theorem counts the work of every force. Under the stated assumptions that sum is just the negative change in the time-independent potential.</p><span class=\"fl-display\">\\Delta K=W_{\\rm cons}=-\\Delta U</span><span class=\"fl-display\">\\Delta(K+U)=0.</span><p>For example, a falling ball can gain kinetic energy while losing exactly as much gravitational potential energy.</p>",
   "other": {
    "A": "<p>Kinetic and potential energies generally trade. A falling object gains <i>K</i> while losing <i>U</i>.</p>",
    "B": "<p>A conservative force can change speed, so momentum magnitude need not be constant. In a spring oscillation it changes continuously.</p>",
@@ -312,7 +312,7 @@ Feynman.add('1-14', 'answers', {
  "MCQ-32": {
   "answer": "B",
   "page": 12,
-  "why": "<p>Equilibrium requires <i>F=-dU/dx=0</i>, hence zero slope. Stability requires that a small displacement raise <i>U</i>, which occurs at a local minimum. A positive second derivative is a common smoothness test.</p>",
+  "why": "<p>At a smooth equilibrium <span class=\"fl-inline\">F=-U'(x)=0</span>. A strict local minimum confines sufficiently low-energy motion about that point. Positive curvature is one way to establish a minimum. If it is zero, inspect higher terms, as in the stable potential <span class=\"fl-inline\">U=ax^4</span> for <span class=\"fl-inline\">a&gt;0</span>.</p>",
   "other": {
    "A": "<p>A negative value also depends on the chosen zero. A particle can experience nonzero force anywhere the potential has nonzero slope.</p>",
    "C": "<p>The largest slope corresponds to a large force magnitude, the opposite of equilibrium.</p>",
@@ -492,7 +492,7 @@ Feynman.add('1-14', 'answers', {
  "MCQ-50": {
   "answer": "C",
   "page": 18,
-  "why": "<p>A time-varying magnetic field can induce an electric field with nonzero circulation. Such a field is not globally expressible as <i>-</i><b><i>∇</i></b><i>φ</i> using a single electrostatic scalar alone; a fuller electromagnetic potential description is required.</p>",
+  "why": "<p>Integrating <span class=\"fl-inline\">-\\nabla\\phi</span> around a closed path gives zero for any single-valued scalar <span class=\"fl-inline\">\\phi</span>. Faraday's law for a stationary loop instead gives</p><span class=\"fl-display\">\\oint\\mathbf E\\cdot d\\mathbf l=-\\frac{d\\Phi_B}{dt}.</span><p>A changing magnetic flux can therefore produce a circulation that a scalar alone cannot represent. The vector potential supplies the additional term <span class=\"fl-inline\">-\\partial\\mathbf A/\\partial t</span>.</p>",
   "other": {
    "A": "<p>Newtonian gravitational potential obeys scalar superposition, so source contributions can be added.</p>",
    "B": "<p>Electric potential is a property of the source configuration and point, independent of the sign of a later test charge. The charge sign enters <i>U=qφ</i>.</p>",

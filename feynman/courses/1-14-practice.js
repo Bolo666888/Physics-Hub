@@ -91,13 +91,14 @@ Feynman.add('1-14', 'practice', {
   {
    "id": "MCQ-09",
    "page": 5,
-   "prompt": "<p>A force does net negative work along a particle's path during an interval. Which conclusion follows necessarily?</p>",
+   "prompt": "<p>One of several forces on a particle does negative work over an interval. Which conclusion follows necessarily?</p>",
    "choices": [
     "The force is nonconservative.",
     "The particle moves in the negative <i>x</i>-direction.",
     "Its force-displacement dot product is negative over enough of the path to make the line integral negative.",
     "The particle's total kinetic energy must decrease."
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-10",
@@ -152,7 +153,8 @@ Feynman.add('1-14', 'practice', {
     "A ball colliding with a wall that is moving in the laboratory",
     "A bead on a stationary smooth wire",
     "A planet moving under a central force"
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-15",
@@ -168,13 +170,14 @@ Feynman.add('1-14', 'practice', {
   {
    "id": "MCQ-16",
    "page": 7,
-   "prompt": "<p>A bead completes a vertical loop on a fixed smooth track. What additional question, beyond energy conservation, is needed to verify the assumed motion?</p>",
+   "prompt": "<p>A bead slides on the inside of a fixed smooth vertical loop and is free to leave the surface. Besides energy conservation, what must be checked to verify that it can follow the whole loop?</p>",
    "choices": [
     "Whether the normal force did positive work",
     "Whether the required normal force is compatible with maintained contact",
     "Whether gravity is conservative",
     "Whether potential energy was assigned zero at the bottom"
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-17",
@@ -267,13 +270,14 @@ Feynman.add('1-14', 'practice', {
   {
    "id": "MCQ-25",
    "page": 9,
-   "prompt": "<p>If only conservative forces do work on a particle, which quantity remains constant?</p>",
+   "prompt": "<p>A particle moves in a time-independent potential <span class=\"fl-inline\">U</span>. All forces outside that potential do zero work. Which quantity remains constant?</p>",
    "choices": [
     "<i>K</i> and <i>U</i> separately",
     "Momentum magnitude in every potential",
     "<i>K-U</i>",
     "<i>K+U</i>"
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-26",
@@ -347,10 +351,11 @@ Feynman.add('1-14', 'practice', {
    "prompt": "<p>In a one-dimensional potential graph, which condition identifies a stable equilibrium?</p>",
    "choices": [
     "<i>U</i> is negative",
-    "<i>dU/dx=0</i> at a local minimum",
+    "<span class=\"fl-inline\">dU/dx=0</span> at a strict local minimum",
     "<i>dU/dx</i> has its largest magnitude",
     "<i>U=0</i>"
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-33",
@@ -548,7 +553,8 @@ Feynman.add('1-14', 'practice', {
     "Electric potential is meaningful only for positive charges.",
     "In time-varying electromagnetic situations, an induced circulating electric field may not be representable by a single electrostatic scalar potential alone.",
     "A scalar potential cannot describe any three-dimensional field."
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "FRQ-01",
