@@ -79,6 +79,19 @@ function inspect(value, where) {
   const prose = legacy.replace(/<[^>]*>/g, '');
   assert.doesNotMatch(prose, /[_^]/, where + ' unrendered index or power');
   assert.doesNotMatch(prose, /\b(?:a\s*bla|n\s+abla)\s*[·×]/i, where + ' broken nabla operator');
+  // Page breaks in the source can cut a matrix product, a sentence or
+  // a scoring list in two even when every HTML tag is balanced.
+  assert.doesNotMatch(value, /†<\/sup>(?:<\/i>)?<\/p><p>|<\/p><p>(?:[.,;]|[a-z]{2,}\s)/,
+    where + ' split paragraph or matrix product');
+  if (where.endsWith('/review')) {
+    const nextPart = /^<\/p><ul><li><b>\s*(?:Part\s*)?\([a-d]\)/;
+    for (const fragment of value.split('</li></ul><p>').slice(1)) {
+      const remainder = fragment.slice(fragment.indexOf('</p>'));
+      assert(!/^(?:[a-z]|<i>|<span\b)/.test(fragment) && !nextPart.test(remainder),
+        where + ' split scoring criterion');
+    }
+  }
+  assert.doesNotMatch(prose, /\(d[²³]?\([^()]+\)\/dt/, where + ' flattened time derivative');
   // Imported arrows can join their left operand, even making a word in neutron decay.
   for (const [, expression] of legacy.matchAll(/<i>(.*?)<\/i>/gs)) {
     const math = expression.replace(/<[^>]*>/g, '');
