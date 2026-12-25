@@ -32,7 +32,7 @@ Feynman.add('1-15', 'answers', {
  "MCQ-04": {
   "answer": "A",
   "page": 4,
-  "why": "<p><i>γ=1/√(1-0.60<sup>2</sup>)=1/√(0.64)=1.25</i>.</p><p><b>Diagnostic note.</b> Because <i>γ≥1</i> for a massive inertial frame, any answer below one can be rejected before detailed arithmetic.</p>",
+  "why": "<p>Use the ratio <span class=\"fl-inline\">\\beta=v/c</span> so that the expression inside the square root is dimensionless.</p><span class=\"fl-display\">\\gamma=\\frac1{\\sqrt{1-\\beta^2}}</span><span class=\"fl-display\">=\\frac1{\\sqrt{1-0.36}}=\\frac1{0.80}=1.25.</span><p>The value <span class=\"fl-inline\">0.80</span> is the reciprocal of the Lorentz factor.</p>",
   "other": {
    "B": "<p><i>1.60</i> is <i>1+β</i>, not the Lorentz factor.</p>",
    "C": "<p><i>0.80</i> is <i>√(1-β<sup>2</sup>)=1/γ</i>.</p>",
@@ -42,7 +42,7 @@ Feynman.add('1-15', 'answers', {
  "MCQ-05": {
   "answer": "D",
   "page": 4,
-  "why": "<p><i>x'=1.25[600-(0.60c)(3.00 μs)]=1.25(60)=75.0 m</i>.</p><p><b>Diagnostic note.</b> Convert <i>cΔ t=900 m</i> first. Keeping every term in length units makes the subtraction transparent.</p>",
+  "why": "<p>Before transforming the coordinate, express the light-travel distance in meters. With <span class=\"fl-inline\">c\\simeq3.00\\times10^8\\,\\mathrm{m/s}</span>, the time <span class=\"fl-inline\">3.00\\,\\mu\\mathrm s</span> gives <span class=\"fl-inline\">ct=900\\,\\mathrm m</span> and <span class=\"fl-inline\">vt=540\\,\\mathrm m</span>.</p><span class=\"fl-display\">x'=\\gamma(x-vt)</span><span class=\"fl-display\">=1.25(600-540)\\,\\mathrm{m}=75.0\\,\\mathrm{m}.</span><p>The positive sign puts the event ahead of the moving origin.</p>",
   "other": {
    "A": "<p>This adds the frame displacement instead of subtracting it and then applies <i>γ</i>.</p>",
    "B": "<p>This resembles multiplying <i>x</i> by <i>γ</i> while omitting the time term.</p>",
@@ -72,7 +72,7 @@ Feynman.add('1-15', 'answers', {
  "MCQ-08": {
   "answer": "C",
   "page": 5,
-  "why": "<p>Setting <i>Δ x'=0</i> gives <i>v=Δ x/Δ t=1.50×10<sup>8</sup> m s<sup>−1</sup>=0.50c</i>.</p><p><b>Diagnostic note.</b> The pair is timelike because <i>cΔ t=600 m&gt;300 m</i>, so a same-position frame must exist below <i>c</i>.</p>",
+  "why": "<p>The two transformed positions coincide when <span class=\"fl-inline\">\\Delta x'=\\gamma(\\Delta x-v\\Delta t)=0</span>. The prefactor is positive, so set the bracket to zero.</p><span class=\"fl-display\">v=\\frac{\\Delta x}{\\Delta t}</span><span class=\"fl-display\">=\\frac{300\\,\\mathrm m}{2.00\\,\\mu\\mathrm s}=0.50c.</span><p>The event pair is timelike because <span class=\"fl-inline\">c\\Delta t=600\\,\\mathrm m</span> exceeds the spatial separation, consistent with this subluminal speed.</p>",
   "other": {
    "A": "<p><i>0.25c</i> would remove only half the stated separation during the interval.</p>",
    "B": "<p><i>0.40c</i> is not <i>Δ x/Δ t</i>.</p>",
@@ -102,7 +102,7 @@ Feynman.add('1-15', 'answers', {
  "MCQ-11": {
   "answer": "A",
   "page": 6,
-  "why": "<p>Expanding the classical parallel and transverse travel times gives a leading difference of order <i>Lv<sup>2</sup>/c<sup>3</sup></i>.</p><p><b>Diagnostic note.</b> Symmetric out-and-back paths often cancel first-order velocity effects, leaving an effect proportional to <i>β<sup>2</sup></i>.</p>",
+  "why": "<p>In the stationary-ether model, opposite first-order effects cancel on a return trip. Set <span class=\"fl-inline\">\\beta=v/c</span>. The parallel and transverse round-trip times expand to</p><span class=\"fl-display\">t_\\parallel\\simeq\\frac{2L}c(1+\\beta^2)</span><span class=\"fl-display\">t_\\perp\\simeq\\frac{2L}c(1+\\tfrac12\\beta^2).</span><p>Subtracting leaves <span class=\"fl-inline\">L\\beta^2/c=Lv^2/c^3</span>. Rotation exchanges the two arms and reverses the predicted difference.</p>",
   "other": {
    "B": "<p>The first-order term cancels in the round-trip comparison.</p>",
    "C": "<p>This grows as the presumed wind becomes smaller and has the wrong limiting behavior.</p>",
@@ -112,7 +112,7 @@ Feynman.add('1-15', 'answers', {
  "MCQ-12": {
   "answer": "B",
   "page": 6,
-  "why": "<p>Proper time is recorded by one clock whose worldline passes through both timelike-separated events.</p><p><b>Diagnostic note.</b> \"One clock, two events\" is the fastest reliable test for identifying <i>Δτ</i>.</p>",
+  "why": "<p>Along a specified timelike path, a clock carried from the first event to the second directly records the proper time. For uniform speed relative to a lab,</p><span class=\"fl-display\">\\Delta\\tau=\\Delta t\\sqrt{1-v^2/c^2}.</span><p>A different path between the same events can give a different elapsed time.</p>",
   "other": {
    "A": "<p>Two distant clocks measure coordinate time and require a synchronization convention; that is not the definition of proper time.</p>",
    "C": "<p>Spatial separation size does not define proper time.</p>",
@@ -142,7 +142,7 @@ Feynman.add('1-15', 'answers', {
  "MCQ-15": {
   "answer": "C",
   "page": 7,
-  "why": "<p><i>L=L<sub>0</sub>/γ=10.0/1.25=8.00 m</i>.</p><p><b>Diagnostic note.</b> Proper length is the maximum length among inertial parallel measurements of the object because <i>γ≥1</i>.</p>",
+  "why": "<p>Mark the two endpoint positions at one time in the observer's frame. For a rod parallel to the motion, this simultaneous separation is</p><span class=\"fl-display\">L=\\frac{L_0}{\\gamma}</span><span class=\"fl-display\">=\\frac{10.0\\,\\mathrm m}{1.25}=8.00\\,\\mathrm m.</span><p>The result is shorter than the rest length, as required for <span class=\"fl-inline\">\\gamma&gt;1</span>.</p>",
   "other": {
    "A": "<p>Multiplying by <i>γ</i> gives time dilation, not the moving parallel length.</p>",
    "B": "<p><i>10.0 m</i> is the proper length in the rod frame.</p>",
@@ -162,7 +162,7 @@ Feynman.add('1-15', 'answers', {
  "MCQ-17": {
   "answer": "A",
   "page": 7,
-  "why": "<p>Lorentz contraction affects only the component parallel to relative velocity.</p><p><b>Diagnostic note.</b> Optical rotation can alter appearance, but the coordinate transformation itself leaves transverse lengths unchanged.</p>",
+  "why": "<p>Choose the <span class=\"fl-inline\">x</span> axis along the edge parallel to the motion. A boost leaves the transverse coordinate unchanged. For a square with rest side <span class=\"fl-inline\">L_0</span> the measured sides are</p><span class=\"fl-display\">L_x=L_0/\\gamma,\\qquad L_y=L_0.</span><p>The lengths use simultaneous endpoint measurements. A photograph instead collects light emitted at different times.</p>",
   "other": {
    "B": "<p>Transverse coordinates are unchanged in a standard boost.</p>",
    "C": "<p>The perpendicular dimension is the one that remains unchanged.</p>",
@@ -172,7 +172,7 @@ Feynman.add('1-15', 'answers', {
  "MCQ-18": {
   "answer": "B",
   "page": 7,
-  "why": "<p>With <i>Δ t=0</i>, <i>Δ t'=-γ vΔ x/c<sup>2</sup>&lt;0</i>.</p><p><b>Diagnostic note.</b> Do not memorize \"front happens first\" without axes. Use the transformation; the minus sign carries the convention.</p>",
+  "why": "<p>The events have <span class=\"fl-inline\">\\Delta t=0</span> in the original frame. In the time transformation the position-dependent term survives.</p><span class=\"fl-display\">\\Delta t'=\\gamma\\left(\\Delta t-\\frac{v\\Delta x}{c^2}\\right)</span><span class=\"fl-display\">=-\\gamma\\frac{v\\Delta x}{c^2}&lt;0.</span><p>The event farther along positive <span class=\"fl-inline\">x</span> occurs earlier in the moving frame.</p>",
   "other": {
    "A": "<p>The transformation fixes the opposite sign for the stated axis and event ordering.</p>",
    "C": "<p>Spatially separated simultaneous events in one frame are generally not simultaneous in another.</p>",

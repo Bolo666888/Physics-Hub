@@ -42,7 +42,8 @@ Feynman.add('1-15', 'practice', {
     "<i>1.60</i>",
     "<i>0.80</i>",
     "<i>2.00</i>"
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-05",
@@ -53,7 +54,8 @@ Feynman.add('1-15', 'practice', {
     "<i>750 m</i>",
     "<i>240 m</i>",
     "<i>75.0 m</i>"
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-06",
@@ -86,7 +88,8 @@ Feynman.add('1-15', 'practice', {
     "<i>0.40c</i>",
     "<i>0.50c</i>",
     "<i>1.50c</i>"
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-09",
@@ -119,18 +122,20 @@ Feynman.add('1-15', 'practice', {
     "<i>Lv/c<sup>2</sup></i>.",
     "<i>Lc/v<sup>2</sup></i>.",
     "<i>L/c</i>."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-12",
    "page": 6,
-   "prompt": "<p>Proper time between two events is measured by</p>",
+   "prompt": "<p>How can the proper time along a specified timelike path between two events be measured directly?</p>",
    "choices": [
     "any two clocks synchronized in an arbitrary frame.",
-    "one clock present at both events.",
+    "One ideal clock carried along that path from the first event to the second.",
     "the frame with the largest coordinate separation.",
     "a photon traveling between the events."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-13",
@@ -163,7 +168,8 @@ Feynman.add('1-15', 'practice', {
     "<i>10.0 m</i>.",
     "<i>8.00 m</i>.",
     "<i>6.00 m</i>."
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-16",
@@ -179,13 +185,14 @@ Feynman.add('1-15', 'practice', {
   {
    "id": "MCQ-17",
    "page": 7,
-   "prompt": "<p>A square plate moves perpendicular to one of its edges. Which dimension contracts?</p>",
+   "prompt": "<p>A square plate moves in its own plane parallel to one edge and perpendicular to the adjacent edge. Which dimension contracts in a simultaneous measurement by the observer?</p>",
    "choices": [
     "Only its dimension parallel to the relative velocity",
     "Both dimensions equally",
     "Only its dimension perpendicular to the velocity",
     "Neither dimension at any speed"
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-18",
@@ -196,7 +203,8 @@ Feynman.add('1-15', 'practice', {
     "Negative",
     "Zero",
     "Undefined"
-   ]
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-19",
