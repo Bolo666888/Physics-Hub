@@ -674,61 +674,71 @@ Feynman.add('2-09', 'practice', {
    "id": "FRQ-11",
    "page": 20,
    "title": "Universal time as evidence for a shared upper node",
-   "prompt": "<p><b>(a) (3 points)</b> Explain the physical question \"Why is a daily variation synchronized by universal rather than local time revealing?\" and identify the directly measurable quantity.</p><p><b>(b) (3 points)</b> Derive or justify the governing relation for this model from the relevant electrostatic, transport, thermodynamic, or timing principle.</p><p><b>(c) (3 points)</b> Use the chapter evidence to predict how the observed response changes when one controlling input is increased, and state a sign or scaling check.</p><p><b>(d) (3 points)</b> Audit the model's main limitation and propose a measurement that would distinguish it from a plausible alternative.</p>"
+   "prompt": "<p><b>(a) (3 points)</b> Explain the physical question \"Why is a daily variation synchronized by universal rather than local time revealing?\" and identify the directly measurable quantity.</p><p><b>(b) (3 points)</b> Derive or justify the governing relation for this model from the relevant electrostatic, transport, thermodynamic, or timing principle.</p><p><b>(c) (3 points)</b> Use the chapter evidence to predict how the observed response changes when one controlling input is increased, and state a sign or scaling check.</p><p><b>(d) (3 points)</b> Audit the model's main limitation and propose a measurement that would distinguish it from a plausible alternative.</p>",
+   "section": "3"
   },
   {
    "id": "FRQ-12",
    "page": 20,
    "title": "Dry adiabatic stability",
-   "prompt": "<p><b>(a) (3 points)</b> Explain the physical question \"Why can warm air below colder air remain mechanically stable?\" and identify the directly measurable quantity.</p><p><b>(b) (3 points)</b> Derive or justify the governing relation for this model from the relevant electrostatic, transport, thermodynamic, or timing principle.</p><p><b>(c) (3 points)</b> Use the chapter evidence to predict how the observed response changes when one controlling input is increased, and state a sign or scaling check.</p><p><b>(d) (3 points)</b> Audit the model's main limitation and propose a measurement that would distinguish it from a plausible alternative.</p>"
+   "prompt": "<p><b>(a) (3 points)</b> Explain the physical question \"Why can warm air below colder air remain mechanically stable?\" and identify the directly measurable quantity.</p><p><b>(b) (3 points)</b> Derive or justify the governing relation for this model from the relevant electrostatic, transport, thermodynamic, or timing principle.</p><p><b>(c) (3 points)</b> Use the chapter evidence to predict how the observed response changes when one controlling input is increased, and state a sign or scaling check.</p><p><b>(d) (3 points)</b> Audit the model's main limitation and propose a measurement that would distinguish it from a plausible alternative.</p>",
+   "section": "4"
   },
   {
    "id": "FRQ-13",
    "page": 20,
    "title": "Moist convection and latent heat",
-   "prompt": "<p><b>(a) (3 points)</b> Explain the physical question \"Why can saturated rising air remain buoyant to great altitude?\" and identify the directly measurable quantity.</p><p><b>(b) (3 points)</b> Derive or justify the governing relation for this model from the relevant electrostatic, transport, thermodynamic, or timing principle.</p><p><b>(c) (3 points)</b> Use the chapter evidence to predict how the observed response changes when one controlling input is increased, and state a sign or scaling check.</p><p><b>(d) (3 points)</b> Audit the model's main limitation and propose a measurement that would distinguish it from a plausible alternative.</p>"
+   "prompt": "<p><b>(a) (3 points)</b> Explain the physical question \"Why can saturated rising air remain buoyant to great altitude?\" and identify the directly measurable quantity.</p><p><b>(b) (3 points)</b> Derive or justify the governing relation for this model from the relevant electrostatic, transport, thermodynamic, or timing principle.</p><p><b>(c) (3 points)</b> Use the chapter evidence to predict how the observed response changes when one controlling input is increased, and state a sign or scaling check.</p><p><b>(d) (3 points)</b> Audit the model's main limitation and propose a measurement that would distinguish it from a plausible alternative.</p>",
+   "section": "4"
   },
   {
    "id": "FRQ-14",
    "page": 21,
    "title": "Entrainment corrects the isolated-parcel picture",
-   "prompt": "<p><b>(a) (3 points)</b> Explain the physical question \"Why are real cloud updraft temperatures lower than a simple moist-adiabatic prediction?\" and identify the directly measurable quantity.</p><p><b>(b) (3 points)</b> Derive or justify the governing relation for this model from the relevant electrostatic, transport, thermodynamic, or timing principle.</p><p><b>(c) (3 points)</b> Use the chapter evidence to predict how the observed response changes when one controlling input is increased, and state a sign or scaling check.</p><p><b>(d) (3 points)</b> Audit the model's main limitation and propose a measurement that would distinguish it from a plausible alternative.</p>"
+   "prompt": "<p><b>(a) (3 points)</b> Explain the physical question \"Why are real cloud updraft temperatures lower than a simple moist-adiabatic prediction?\" and identify the directly measurable quantity.</p><p><b>(b) (3 points)</b> Derive or justify the governing relation for this model from the relevant electrostatic, transport, thermodynamic, or timing principle.</p><p><b>(c) (3 points)</b> Use the chapter evidence to predict how the observed response changes when one controlling input is increased, and state a sign or scaling check.</p><p><b>(d) (3 points)</b> Audit the model's main limitation and propose a measurement that would distinguish it from a plausible alternative.</p>",
+   "section": "4"
   },
   {
    "id": "FRQ-15",
    "page": 21,
    "title": "Storm-cell life cycle",
-   "prompt": "<p><b>(a) (3 points)</b> Explain the physical question \"How do updraft, ice growth, precipitation, downdraft, and anvil stage fit one evolving cell?\" and identify the directly measurable quantity.</p><p><b>(b) (3 points)</b> Derive or justify the governing relation for this model from the relevant electrostatic, transport, thermodynamic, or timing principle.</p><p><b>(c) (3 points)</b> Use the chapter evidence to predict how the observed response changes when one controlling input is increased, and state a sign or scaling check.</p><p><b>(d) (3 points)</b> Audit the model's main limitation and propose a measurement that would distinguish it from a plausible alternative.</p>"
+   "prompt": "<p><b>(a) (3 points)</b> Explain the physical question \"How do updraft, ice growth, precipitation, downdraft, and anvil stage fit one evolving cell?\" and identify the directly measurable quantity.</p><p><b>(b) (3 points)</b> Derive or justify the governing relation for this model from the relevant electrostatic, transport, thermodynamic, or timing principle.</p><p><b>(c) (3 points)</b> Use the chapter evidence to predict how the observed response changes when one controlling input is increased, and state a sign or scaling check.</p><p><b>(d) (3 points)</b> Audit the model's main limitation and propose a measurement that would distinguish it from a plausible alternative.</p>",
+   "section": "4"
   },
   {
    "id": "FRQ-16",
    "page": 21,
    "title": "Observed cloud charge layers and generator current",
-   "prompt": "<p><b>(a) (3 points)</b> Explain the physical question \"What charge structure must a viable storm generator reproduce?\" and identify the directly measurable quantity.</p><p><b>(b) (3 points)</b> Derive or justify the governing relation for this model from the relevant electrostatic, transport, thermodynamic, or timing principle.</p><p><b>(c) (3 points)</b> Use the chapter evidence to predict how the observed response changes when one controlling input is increased, and state a sign or scaling check.</p><p><b>(d) (3 points)</b> Audit the model's main limitation and propose a measurement that would distinguish it from a plausible alternative.</p>"
+   "prompt": "<p><b>(a) (3 points)</b> Explain the physical question \"What charge structure must a viable storm generator reproduce?\" and identify the directly measurable quantity.</p><p><b>(b) (3 points)</b> Derive or justify the governing relation for this model from the relevant electrostatic, transport, thermodynamic, or timing principle.</p><p><b>(c) (3 points)</b> Use the chapter evidence to predict how the observed response changes when one controlling input is increased, and state a sign or scaling check.</p><p><b>(d) (3 points)</b> Audit the model's main limitation and propose a measurement that would distinguish it from a plausible alternative.</p>",
+   "section": "4"
   },
   {
    "id": "FRQ-17",
    "page": 21,
    "title": "Polarized hydrometeors and selective capture",
-   "prompt": "<p><b>(a) (3 points)</b> Explain the physical question \"How can a pre-existing field bias which ions a falling particle collects?\" and identify the directly measurable quantity.</p><p><b>(b) (3 points)</b> Derive or justify the governing relation for this model from the relevant electrostatic, transport, thermodynamic, or timing principle.</p><p><b>(c) (3 points)</b> Use the chapter evidence to predict how the observed response changes when one controlling input is increased, and state a sign or scaling check.</p><p><b>(d) (3 points)</b> Audit the model's main limitation and propose a measurement that would distinguish it from a plausible alternative.</p>"
+   "prompt": "<p><b>(a) (3 points)</b> Explain the physical question \"How can a pre-existing field bias which ions a falling particle collects?\" and identify the directly measurable quantity.</p><p><b>(b) (3 points)</b> Derive or justify the governing relation for this model from the relevant electrostatic, transport, thermodynamic, or timing principle.</p><p><b>(c) (3 points)</b> Use the chapter evidence to predict how the observed response changes when one controlling input is increased, and state a sign or scaling check.</p><p><b>(d) (3 points)</b> Audit the model's main limitation and propose a measurement that would distinguish it from a plausible alternative.</p>",
+   "section": "5"
   },
   {
    "id": "FRQ-18",
    "page": 22,
    "title": "How to judge charge-separation theories",
-   "prompt": "<p><b>(a) (3 points)</b> Explain the physical question \"What turns a qualitative story into a testable storm-electrification model?\" and identify the directly measurable quantity.</p><p><b>(b) (3 points)</b> Derive or justify the governing relation for this model from the relevant electrostatic, transport, thermodynamic, or timing principle.</p><p><b>(c) (3 points)</b> Use the chapter evidence to predict how the observed response changes when one controlling input is increased, and state a sign or scaling check.</p><p><b>(d) (3 points)</b> Audit the model's main limitation and propose a measurement that would distinguish it from a plausible alternative.</p>"
+   "prompt": "<p><b>(a) (3 points)</b> Explain the physical question \"What turns a qualitative story into a testable storm-electrification model?\" and identify the directly measurable quantity.</p><p><b>(b) (3 points)</b> Derive or justify the governing relation for this model from the relevant electrostatic, transport, thermodynamic, or timing principle.</p><p><b>(c) (3 points)</b> Use the chapter evidence to predict how the observed response changes when one controlling input is increased, and state a sign or scaling check.</p><p><b>(d) (3 points)</b> Audit the model's main limitation and propose a measurement that would distinguish it from a plausible alternative.</p>",
+   "section": "5"
   },
   {
    "id": "FRQ-19",
    "page": 22,
    "title": "Stepped leader and channel preparation",
-   "prompt": "<p><b>(a) (3 points)</b> Explain the physical question \"What happens before the bright cloud-to-ground return stroke?\" and identify the directly measurable quantity.</p><p><b>(b) (3 points)</b> Derive or justify the governing relation for this model from the relevant electrostatic, transport, thermodynamic, or timing principle.</p><p><b>(c) (3 points)</b> Use the chapter evidence to predict how the observed response changes when one controlling input is increased, and state a sign or scaling check.</p><p><b>(d) (3 points)</b> Audit the model's main limitation and propose a measurement that would distinguish it from a plausible alternative.</p>"
+   "prompt": "<p><b>(a) (3 points)</b> Explain the physical question \"What happens before the bright cloud-to-ground return stroke?\" and identify the directly measurable quantity.</p><p><b>(b) (3 points)</b> Derive or justify the governing relation for this model from the relevant electrostatic, transport, thermodynamic, or timing principle.</p><p><b>(c) (3 points)</b> Use the chapter evidence to predict how the observed response changes when one controlling input is increased, and state a sign or scaling check.</p><p><b>(d) (3 points)</b> Audit the model's main limitation and propose a measurement that would distinguish it from a plausible alternative.</p>",
+   "section": "6"
   },
   {
    "id": "FRQ-20",
    "page": 22,
    "title": "Return stroke, current, and thunder",
-   "prompt": "<p><b>(a) (3 points)</b> Explain the physical question \"Why does the brightest motion appear to travel upward after ground connection?\" and identify the directly measurable quantity.</p><p><b>(b) (3 points)</b> Derive or justify the governing relation for this model from the relevant electrostatic, transport, thermodynamic, or timing principle.</p><p><b>(c) (3 points)</b> Use the chapter evidence to predict how the observed response changes when one controlling input is increased, and state a sign or scaling check.</p><p><b>(d) (3 points)</b> Audit the model's main limitation and propose a measurement that would distinguish it from a plausible alternative.</p>"
+   "prompt": "<p><b>(a) (3 points)</b> Explain the physical question \"Why does the brightest motion appear to travel upward after ground connection?\" and identify the directly measurable quantity.</p><p><b>(b) (3 points)</b> Derive or justify the governing relation for this model from the relevant electrostatic, transport, thermodynamic, or timing principle.</p><p><b>(c) (3 points)</b> Use the chapter evidence to predict how the observed response changes when one controlling input is increased, and state a sign or scaling check.</p><p><b>(d) (3 points)</b> Audit the model's main limitation and propose a measurement that would distinguish it from a plausible alternative.</p>",
+   "section": "6"
   }
  ]
 });
