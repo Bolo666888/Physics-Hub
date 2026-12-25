@@ -660,13 +660,15 @@ Feynman.add('2-05', 'practice', {
    "id": "FRQ-09",
    "page": 16,
    "title": "Infinite line: analytic model",
-   "prompt": "<p>A very long uniformly charged wire is studied far from its ends.</p><p><b>(a)</b> <b>[3 points]</b> Define the system, observation region, sign conventions, and the electrostatic law that controls the problem.</p><p><b>(b)</b> <b>[3 points]</b> Starting from cylindrical symmetry and Gauss' law, derive or justify the relation <i>E(s)2π sL=λ L/ε<sub>0</sub></i>. Do not quote the final result without connecting steps.</p><p><b>(c)</b> <b>[3 points]</b> Use the relation to determine the requested field, potential, flux, force, or scaling behavior, and interpret its direction or sign.</p><p><b>(d)</b> <b>[3 points]</b> Test the result with a limiting case and assess the assumptions distance and cylinder length are small compared with wire length and the medium is vacuum. Explain how the conclusion would change if one assumption failed.</p>"
+   "prompt": "<p>A long wire in vacuum carries uniform positive line charge density <span class=\"fl-inline\">\\lambda</span>. Work near its middle and neglect the wire radius.</p><p><b>(a) (3 points)</b> Use the symmetries of the infinite-line approximation to determine the field direction and allowed coordinate dependence.</p><p><b>(b) (3 points)</b> Integrate over a coaxial cylinder of length <span class=\"fl-inline\">L</span> and radius <span class=\"fl-inline\">s</span> to determine the field.</p><p><b>(c) (3 points)</b> Find <span class=\"fl-inline\">\\phi(2s)-\\phi(s)</span> and compare the field ratio at these radii with a point-source prediction.</p><p><b>(d) (3 points)</b> Explain the finite-length restriction and the failure of a zero potential at infinity in the ideal model.</p>",
+   "section": "5"
   },
   {
    "id": "FRQ-10",
    "page": 16,
    "title": "Infinite line: experimental audit",
-   "prompt": "<p>A very long uniformly charged wire is studied far from its ends. A second team proposes to test the conclusion with field probes and potential measurements.</p><p><b>(a)</b> <b>[3 points]</b> Describe a diagram and measurement protocol that separates source geometry, observation coordinate, and probe response.</p><p><b>(b)</b> <b>[3 points]</b> Predict a graph that would test <i>E(s)2π sL=λ L/ε<sub>0</sub></i>; label axes, sign, and the limiting behavior.</p><p><b>(c)</b> <b>[3 points]</b> A student obtains a result inconsistent with <i>E=λ/(2πε<sub>0</sub>s)</i> radially. Identify two conceptual or systematic errors that could produce the discrepancy and show how each would affect the data.</p><p><b>(d)</b> <b>[3 points]</b> Propose a modified geometry or boundary condition that tests double the distance and compare with an inverse-square point-source prediction, and explain what outcome would support the electrostatic model.</p>"
+   "prompt": "<p>A team measures the field of a long charged wire and wants to distinguish inverse-distance from inverse-square behavior.</p><p><b>(a) (3 points)</b> Describe the position reference, controls and useful distance range.</p><p><b>(b) (3 points)</b> Give a linear plot for a positive line charge and a paired-distance test against a point source.</p><p><b>(c) (3 points)</b> Diagnose an error in the origin of distance and the effects of finite wire length.</p><p><b>(d) (3 points)</b> Design a separate potential measurement using successive doubled radii to test the inferred value of <span class=\"fl-inline\">\\lambda</span>.</p>",
+   "section": "5"
   },
   {
    "id": "FRQ-11",
