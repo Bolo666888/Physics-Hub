@@ -470,27 +470,27 @@ Feynman.add('2-42', 'lessons', [
     "kind": "example"
    },
    {
-    "body": "<p><b>Problem.</b> A clock moves at constant speed <i>v</i> for coordinate duration <i>T</i>.</p><p><b>Plan.</b> Integrate the Minkowski proper-time relation.</p><p><b>Solution.</b> <i>τ=T√(1-v<sup>2</sup>/c<sup>2</sup>)</i>.</p><p><b>Interpretation.</b> Worldline geometry gives special-relativistic time dilation.</p><p><b>Verification.</b> The result tends to <i>T</i> as <i>v→0</i>.</p><p><b>Extension.</b> Use a piecewise journey and sum each segment.</p>",
+    "body": "<p><b>Problem.</b> A clock travels at constant speed <span class=\"fl-inline\">v&lt;c</span> for coordinate time <span class=\"fl-inline\">T</span> in an inertial frame. How much time does it accumulate? Extend the result to two uniform legs.</p><p><b>Solution.</b> Along the clock’s worldline <span class=\"fl-inline\">d\\mathbf x^2=v^2dt^2</span>. Substitute into the flat-spacetime interval with positive time component.</p><span class=\"fl-display\">c^2d\\tau^2=(c^2-v^2)dt^2,\\qquad \\tau=\\int_0^T\\sqrt{1-v^2/c^2}\\,dt=T\\sqrt{1-v^2/c^2}.</span><p><b>Check.</b> A stationary clock records <span class=\"fl-inline\">T</span>. For two legs, add <span class=\"fl-inline\">T_j\\sqrt{1-v_j^2/c^2}</span> separately. Three years at <span class=\"fl-inline\">0.6c</span> followed by two years at rest give <span class=\"fl-inline\">3(0.8)+2=4.4</span> years on the clock, ignoring the brief speed change.</p>",
     "heading": "Worked Example 4 - Proper time in flat spacetime",
     "kind": "example"
    },
    {
-    "body": "<p><b>Problem.</b> A light pulse travels distance <i>L</i> in flat spacetime.</p><p><b>Plan.</b> Set <i>dx=c dt</i>.</p><p><b>Solution.</b> <i>ds<sup>2</sup>=c<sup>2</sup>dt<sup>2</sup>-dx<sup>2</sup>=0</i>, so the path is null and its proper time is zero.</p><p><b>Interpretation.</b> A photon has no rest frame or ticking proper clock.</p><p><b>Verification.</b> The coordinate travel time is <i>L/c</i> despite zero proper time.</p><p><b>Extension.</b> Explain why an affine parameter is used.</p>",
+    "body": "<p><b>Problem.</b> A light pulse travels a straight distance <span class=\"fl-inline\">L</span> in vacuum in an inertial frame. Compare elapsed coordinate time with proper time along the ray.</p><p><b>Solution.</b> The coordinate travel time is <span class=\"fl-inline\">L/c</span>. Along the ray <span class=\"fl-inline\">dx=c\\,dt</span>, so</p><span class=\"fl-display\">ds^2=c^2dt^2-dx^2=c^2dt^2-c^2dt^2=0.</span><p>The path is null. No proper time accumulates, and there is no photon rest frame carrying a clock.</p><p><b>Extension.</b> Proper time cannot label different events along the ray because it stays constant. An affine parameter can increase along it. In these flat inertial coordinates one may use <span class=\"fl-inline\">t</span> itself for a straight light ray.</p>",
     "heading": "Worked Example 5 - Null interval",
     "kind": "example"
    },
    {
-    "body": "<p><b>Problem.</b> Two freely falling particles initially share velocity but are separated vertically near Earth.</p><p><b>Plan.</b> Compare their gravitational accelerations.</p><p><b>Solution.</b> Their relative acceleration is approximately <i>Δ g≈(2GM/r<sup>3</sup>)Δ r</i> in magnitude along the radial direction, with transverse components of opposite sign.</p><p><b>Interpretation.</b> A freely falling frame removes common acceleration but not curvature.</p><p><b>Verification.</b> The effect vanishes with separation in the pointlike limit.</p><p><b>Extension.</b> Relate it to geodesic deviation.</p>",
+    "body": "<p><b>Problem.</b> Two freely falling particles start with the same velocity and a small radial separation <span class=\"fl-inline\">\\Delta r</span> near Earth. Find their initial relative acceleration.</p><p><b>Solution.</b> Take outward as positive. The gravitational acceleration is <span class=\"fl-inline\">a_r=-GM/r^2</span>. Subtract the values at the two radii and keep the term linear in separation.</p><span class=\"fl-display\">a_r(r+\\Delta r)-a_r(r)\\simeq\\frac{da_r}{dr}\\Delta r=\\frac{2GM}{r^3}\\Delta r.</span><p>The outer particle accelerates inward less strongly, so their separation grows. A transverse separation instead has relative acceleration <span class=\"fl-inline\">-GM\\Delta x/r^3</span> because the inward directions converge.</p><p><b>Check.</b> The tidal acceleration goes to zero with separation. This is the weak-field form of geodesic deviation. A freely falling frame removes the common acceleration but leaves the measurable gradients.</p>",
     "heading": "Worked Example 6 - Local tidal test",
     "kind": "example"
    },
    {
-    "body": "<p><b>Problem.</b> Compare clocks separated upward by <i>H=100 m</i> near Earth.</p><p><b>Plan.</b> Use <i>Δ f/f≈ gH/c<sup>2</sup></i>.</p><p><b>Solution.</b> <i>Δ f/f≈(9.81)(100)/(2.998×10<sup>8</sup>)<sup>2</sup>≈1.09×10<sup>−14</sup></i>.</p><p><b>Interpretation.</b> The higher stationary clock runs faster.</p><p><b>Verification.</b> The fraction is dimensionless and tiny.</p><p><b>Extension.</b> Find accumulated difference over one day.</p>",
+    "body": "<p><b>Problem.</b> Two stationary clocks near Earth differ in height by <span class=\"fl-inline\">100\\,\\mathrm m</span>. Estimate their fractional rate difference and elapsed-time difference over one day.</p><p><b>Solution.</b> The upper clock is at higher potential by approximately <span class=\"fl-inline\">gH</span>. In the weak field its fractional gain is</p><span class=\"fl-display\">\\frac{\\Delta f}{f}\\simeq\\frac{gH}{c^2}=\\frac{9.81(100)}{(2.998\\times10^8)^2}\\simeq1.09\\times10^{-14}.</span><p>Multiplying by the elapsed time gives</p><span class=\"fl-display\">\\Delta\\tau\\simeq(86400\\,\\mathrm s)(1.09\\times10^{-14})\\simeq9.43\\times10^{-10}\\,\\mathrm s.</span><p><b>Check.</b> The upper clock gains about <span class=\"fl-inline\">0.94\\,\\mathrm{ns}</span> per day. The fractional rate is dimensionless and changes sign if the two clocks exchange roles.</p>",
     "heading": "Worked Example 7 - Weak-field clock shift",
     "kind": "example"
    },
    {
-    "body": "<p><b>Problem.</b> A lower clock emits light to a higher identical clock.</p><p><b>Plan.</b> Use the sign of potential difference.</p><p><b>Solution.</b> Since <i>Φ<sub>high</sub>&gt;Φ<sub>low</sub></i>, the upper receiver measures <i>f<sub>rec</sub>&lt;f<sub>emit</sub></i>: an upward signal is redshifted.</p><p><b>Interpretation.</b> Clock comparison and photon-frequency descriptions agree.</p><p><b>Verification.</b> A downward signal is blueshifted.</p><p><b>Extension.</b> Separate this from Doppler shift due to receiver motion.</p>",
+    "body": "<p><b>Problem.</b> A stationary lower clock sends light to an identical stationary clock above it. Which frequency does the upper clock measure relative to the emitted frequency?</p><p><b>Solution.</b> The same successive crests are counted at both ends. At higher potential the receiver accumulates more proper time between their arrivals. Writing <span class=\"fl-inline\">\\Delta\\Phi=\\Phi_{\\rm high}-\\Phi_{\\rm low}&gt;0</span>,</p><span class=\"fl-display\">\\frac{f_{\\rm rec}}{f_{\\rm emit}}\\simeq\\frac{1}{1+\\Delta\\Phi/c^2}\\simeq1-\\frac{\\Delta\\Phi}{c^2}.</span><p>This is a redshift for upward propagation, consistent with the faster rate of the higher clock.</p><p><b>Check.</b> Interchanging source and receiver gives a blueshift. Relative motion can add a Doppler shift, so the comparison assumes fixed positions in the same static frame.</p>",
     "heading": "Worked Example 8 - Redshift direction",
     "kind": "example"
    },
@@ -530,19 +530,19 @@ Feynman.add('2-42', 'lessons', [
     "body": "<p><b>Question.</b> What remains after choosing a freely falling frame at one event?</p>",
     "heading": "Concept Check 3",
     "kind": "check",
-    "answer": "<p><b>Answer.</b> The local connection can vanish, but curvature and finite-size tidal effects remain.</p>"
+    "answer": "<p><b>Answer.</b> A freely falling coordinate system can set the connection to zero at one event. Relative acceleration of nearby free bodies depends on curvature, which can remain nonzero and is measurable across a finite separation.</p>"
    },
    {
     "body": "<p><b>Question.</b> Which clock runs faster in a weak static field?</p>",
     "heading": "Concept Check 4",
     "kind": "check",
-    "answer": "<p><b>Answer.</b> A clock held at higher gravitational potential.</p>"
+    "answer": "<p><b>Answer.</b> Of two stationary clocks in a weak static field, the one at higher potential runs faster. For a small upward height change <span class=\"fl-inline\">H</span> near Earth the fractional rate gain is approximately <span class=\"fl-inline\">gH/c^2</span>.</p>"
    },
    {
     "body": "<p><b>Question.</b> Do photons maximize proper time?</p>",
     "heading": "Concept Check 5",
     "kind": "check",
-    "answer": "<p><b>Answer.</b> No. Their proper time is zero; they follow null geodesics parametrized affinely.</p>"
+    "answer": "<p><b>Answer.</b> A light ray in vacuum follows a null geodesic in geometric optics. Its proper time is zero along the entire path. Use an affine parameter to distinguish events on it.</p>"
    },
    {
     "body": "<p><b>Question.</b> Does vacuum Einstein curvature mean flat spacetime?</p>",
