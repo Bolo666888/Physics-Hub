@@ -639,31 +639,36 @@ Feynman.add('2-37', 'practice', {
    "id": "FRQ-06",
    "page": 15,
    "title": "Einstein-de Haas reversal",
-   "prompt": "<p>A suspended ferromagnetic cylinder reverses its magnetic moment.</p><p><b>(a) (3 points)</b> Identify the microscopic order, energy competition, material history, and assumptions.</p><p><b>(b) (3 points)</b> Develop the thermodynamic, domain, anisotropy, or sublattice argument quantitatively.</p><p><b>(c) (3 points)</b> Connect the result to a measurable curve, structure, loss, or device property and check a limit.</p><p><b>(d) (3 points)</b> Change one condition, predict the response, and state a diagnostic or historical limitation.</p>"
+   "prompt": "<p>A freely suspended cylinder reverses its axial magnetic moment from <span class=\"fl-inline\">+\\mu</span> to <span class=\"fl-inline\">-\\mu</span>. Take the effective signed gyromagnetic ratio to be <span class=\"fl-inline\">\\gamma</span> and the mechanical moment of inertia to be <span class=\"fl-inline\">I</span>.</p><p><b>(a) (3 points)</b> State the angular momentum balance when the external axial torque is negligible.</p><p><b>(b) (3 points)</b> Calculate the signed changes in electronic and mechanical angular momentum and angular velocity.</p><p><b>(c) (3 points)</b> For negative <span class=\"fl-inline\">\\gamma</span>, identify the direction of mechanical rotation and explain what the measurement reveals.</p><p><b>(d) (3 points)</b> How should a torsion support and damping be included?</p>",
+   "section": "2"
   },
   {
    "id": "FRQ-07",
    "page": 15,
    "title": "Domain-size competition",
-   "prompt": "<p>A single-domain plate lowers stray energy by subdividing.</p><p><b>(a) (3 points)</b> Identify the microscopic order, energy competition, material history, and assumptions.</p><p><b>(b) (3 points)</b> Develop the thermodynamic, domain, anisotropy, or sublattice argument quantitatively.</p><p><b>(c) (3 points)</b> Connect the result to a measurable curve, structure, loss, or device property and check a limit.</p><p><b>(d) (3 points)</b> Change one condition, predict the response, and state a diagnostic or historical limitation.</p>"
+   "prompt": "<p>A magnetic plate of thickness <span class=\"fl-inline\">t</span> forms stripe domains of width <span class=\"fl-inline\">w</span>. Model the energy per broad-face area by <span class=\"fl-inline\">E(w)=\\sigma_w t/w+K w</span>, with positive wall energy per area <span class=\"fl-inline\">\\sigma_w</span> and positive magnetostatic coefficient <span class=\"fl-inline\">K</span>.</p><p><b>(a) (3 points)</b> Explain why the two terms scale oppositely with width.</p><p><b>(b) (3 points)</b> Minimize the energy and check the extremum.</p><p><b>(c) (3 points)</b> How do the preferred width and wall count change if <span class=\"fl-inline\">t</span> quadruples at fixed lateral size?</p><p><b>(d) (3 points)</b> Why might a very small specimen instead favor a single domain?</p>",
+   "section": "3"
   },
   {
    "id": "FRQ-08",
    "page": 15,
    "title": "Closure and magnetostriction",
-   "prompt": "<p>A closure-domain pattern removes most external field but strains the crystal.</p><p><b>(a) (3 points)</b> Identify the microscopic order, energy competition, material history, and assumptions.</p><p><b>(b) (3 points)</b> Develop the thermodynamic, domain, anisotropy, or sublattice argument quantitatively.</p><p><b>(c) (3 points)</b> Connect the result to a measurable curve, structure, loss, or device property and check a limit.</p><p><b>(d) (3 points)</b> Change one condition, predict the response, and state a diagnostic or historical limitation.</p>"
+   "prompt": "<p>A trial closure-domain pattern reduces the external magnetic energy of a crystal by <span class=\"fl-inline\">12\\,\\mu\\mathrm J</span>. The additional walls cost <span class=\"fl-inline\">5\\,\\mu\\mathrm J</span> and incompatible strains cost <span class=\"fl-inline\">4\\,\\mu\\mathrm J</span>. Assume other energies are initially unchanged.</p><p><b>(a) (3 points)</b> Identify which microscopic contributions are included in the wall cost.</p><p><b>(b) (3 points)</b> Compute the total energy change.</p><p><b>(c) (3 points)</b> Would the pattern remain favorable if the strain cost tripled?</p><p><b>(d) (3 points)</b> Explain why applied stress can alter the hysteresis loop.</p>",
+   "section": "3"
   },
   {
    "id": "FRQ-09",
    "page": 15,
    "title": "Wall motion and rotation",
-   "prompt": "<p>A single crystal is driven from a demagnetized state to hard-axis saturation.</p><p><b>(a) (3 points)</b> Identify the microscopic order, energy competition, material history, and assumptions.</p><p><b>(b) (3 points)</b> Develop the thermodynamic, domain, anisotropy, or sublattice argument quantitatively.</p><p><b>(c) (3 points)</b> Connect the result to a measurable curve, structure, loss, or device property and check a limit.</p><p><b>(d) (3 points)</b> Change one condition, predict the response, and state a diagnostic or historical limitation.</p>"
+   "prompt": "<p>A multidomain cubic ferromagnet is driven toward saturation with its applied field along a hard direction.</p><p><b>(a) (3 points)</b> Describe the low-field magnetization mechanism.</p><p><b>(b) (3 points)</b> Explain why another mechanism is needed after the most favorable easy-axis domains fill the sample.</p><p><b>(c) (3 points)</b> If the surviving local moments make <span class=\"fl-inline\">45^\\circ</span> with the field, estimate the projected magnetization before appreciable rotation. What might a change of slope indicate?</p><p><b>(d) (3 points)</b> How would more pinning defects affect the curve?</p>",
+   "section": "3"
   },
   {
    "id": "FRQ-10",
    "page": 16,
    "title": "Cubic projection test",
-   "prompt": "<p>Easy domains lie along <i>[100]</i>, while the field lies along <i>[110]</i> or <i>[111]</i>.</p><p><b>(a) (3 points)</b> Identify the microscopic order, energy competition, material history, and assumptions.</p><p><b>(b) (3 points)</b> Develop the thermodynamic, domain, anisotropy, or sublattice argument quantitatively.</p><p><b>(c) (3 points)</b> Connect the result to a measurable curve, structure, loss, or device property and check a limit.</p><p><b>(d) (3 points)</b> Change one condition, predict the response, and state a diagnostic or historical limitation.</p>"
+   "prompt": "<p>A cubic crystal has easy magnetization along the cube-edge family <span class=\"fl-inline\">\\langle100\\rangle</span>. After favorable domain growth, take a surviving domain to point along <span class=\"fl-inline\">[100]</span> with magnitude <span class=\"fl-inline\">M_s</span>.</p><p><b>(a) (3 points)</b> Normalize the directions <span class=\"fl-inline\">[110]</span> and <span class=\"fl-inline\">[111]</span>.</p><p><b>(b) (3 points)</b> Find the projections of this domain on both field directions.</p><p><b>(c) (3 points)</b> Interpret the values as possible features of a hard-axis magnetization curve.</p><p><b>(d) (3 points)</b> If the easy family changed to <span class=\"fl-inline\">\\langle111\\rangle</span>, what is the maximum pre-rotation projection along <span class=\"fl-inline\">[110]</span>?</p>",
+   "section": "4"
   },
   {
    "id": "FRQ-11",
