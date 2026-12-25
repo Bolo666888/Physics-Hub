@@ -2,52 +2,102 @@ Feynman.add('1-41', 'answers', {
  "MCQ-01": {
   "answer": "D",
   "page": 3,
-  "why": "<p>Unbiased kicks cancel in the first moment, but squared displacements remain positive and accumulate. A steady drift instead creates a growing first moment.</p>"
+  "why": "<p>For independent unbiased increments the signed displacements cancel in the average, while their variances add. In one dimension at long times,</p><span class=\"fl-display\">\\langle\\Delta x\\rangle=0,\\qquad \\langle(\\Delta x)^2\\rangle=2Dt.</span><p>A constant drift <span class=\"fl-inline\">u</span> would instead add <span class=\"fl-inline\">ut</span> to the mean.</p>",
+  "other": {
+   "A": "<p>Linear mean displacement with zero spread describes a common deterministic velocity.</p>",
+   "B": "<p>Different particles receive different molecular impulses. Identical paths would suggest a shared disturbance or duplicated data.</p>",
+   "C": "<p>A warm bath supplies fresh impulses as well as drag, so speeds need not decay to zero.</p>"
+  }
  },
  "MCQ-02": {
   "answer": "B",
   "page": 3,
-  "why": "<p>The quadratic kinetic term for one independent coordinate receives one half of thermal energy. Temperature belongs in the numerator of the velocity variance.</p>"
+  "why": "<p>For one component in the rest frame of a classical gas, equipartition assigns <span class=\"fl-inline\">kT/2</span> to <span class=\"fl-inline\">mv_x^2/2</span>. Canceling the common factor gives</p><span class=\"fl-display\">\\langle v_x^2\\rangle=\\frac{kT}{m}.</span><p>This variance increases on heating.</p>",
+  "other": {
+   "A": "<p>The square of a zero mean omits fluctuations. Equipartition involves the average of the squared velocity.</p>",
+   "C": "<p>Three components together give <span class=\"fl-inline\">m\\langle v^2\\rangle=3kT</span>. One component contributes a third of that.</p>",
+   "D": "<p>The temperature belongs in the numerator. Dividing by it would also leave two unwanted inverse powers of kelvin.</p>"
+  }
  },
  "MCQ-03": {
   "answer": "A",
   "page": 4,
-  "why": "<p>Since the squared speed is inversely proportional to mass, the root-mean-square speed scales as the inverse square root of mass.</p>"
+  "why": "<p>Each component has the same mean kinetic energy in the two particles. Their masses appear under a square root when converting that energy to a speed,</p><span class=\"fl-display\">\\frac{v_{B,\\rm rms}}{v_{A,\\rm rms}}=\\sqrt{\\frac{m_A}{m_B}}=\\frac13.</span>",
+  "other": {
+   "B": "<p>One ninth is the ratio of mean squares. The requested speeds require square roots.</p>",
+   "C": "<p>With the larger mass this speed increase would multiply the mean kinetic energy by <span class=\"fl-inline\">9^3</span>.</p>",
+   "D": "<p>Equal speeds at nine times the mass would give nine times as much kinetic energy.</p>"
+  }
  },
  "MCQ-04": {
   "answer": "C",
   "page": 4,
-  "why": "<p>Equating the mean quadratic potential energy to one half of thermal energy gives the variance. The result must have units of angle squared.</p>"
+  "why": "<p>With the origin at the equilibrium angle, <span class=\"fl-inline\">\\langle\\theta\\rangle=0</span>. Apply equipartition to the angular potential energy alone,</p><span class=\"fl-display\">\\tfrac12 I\\omega_0^2\\langle\\theta^2\\rangle=\\tfrac12 kT.</span><p>Dividing by the torsional stiffness gives <span class=\"fl-inline\">\\operatorname{Var}(\\theta)=kT/(I\\omega_0^2)</span>.</p>",
+  "other": {
+   "A": "<p>This is the reciprocal variance. It would make a stiffer mirror fluctuate more.</p>",
+   "B": "<p>One power of frequency is missing from the stiffness. The expression has units of inverse time.</p>",
+   "D": "<p><span class=\"fl-inline\">kT/I</span> sets the mean square angular velocity. Angular displacement also depends on the restoring torque.</p>"
+  }
  },
  "MCQ-05": {
   "answer": "D",
   "page": 5,
-  "why": "<p>Angular variance scales as the inverse square of angular frequency, so its square root scales as the inverse first power.</p>"
+  "why": "<p>At fixed moment of inertia and temperature the root-mean-square displacement is</p><span class=\"fl-display\">\\theta_{\\rm rms}=\\frac1{\\omega_0}\\sqrt{\\frac{kT}{I}}.</span><p>Doubling <span class=\"fl-inline\">\\omega_0</span> quadruples the torsional stiffness and halves the fluctuation amplitude.</p>",
+  "other": {
+   "A": "<p>The variance falls to a quarter, and its square root falls to a half.</p>",
+   "B": "<p>A higher frequency at this inertia means a larger restoring torque per angle and smaller fluctuations.</p>",
+   "C": "<p>The mean potential energy stays fixed. The displacement required to store it changes with the stiffness.</p>"
+  }
  },
  "MCQ-06": {
   "answer": "B",
   "page": 6,
-  "why": "<p>Solving for the mean-square current and then taking a square root gives the current scale. The units reduce to amperes.</p>"
+  "why": "<p>The magnetic energy of an inductor is <span class=\"fl-inline\">LI^2/2</span>. Equating its average to <span class=\"fl-inline\">kT/2</span> first gives <span class=\"fl-inline\">\\langle I^2\\rangle=kT/L</span>. The measured current scale is then</p><span class=\"fl-display\">I_{\\rm rms}=\\sqrt{\\langle I^2\\rangle}=\\sqrt{kT/L}.</span>",
+  "other": {
+   "A": "<p>The units are amperes squared, appropriate for the mean square current.</p>",
+   "C": "<p>The ratio is inverted. A larger inductance stores more energy at a fixed current, so the typical current must decrease.</p>",
+   "D": "<p><span class=\"fl-inline\">\\omega_0L</span> is an impedance. Multiplying by an energy cannot give a current.</p>"
+  }
  },
  "MCQ-07": {
   "answer": "C",
   "page": 6,
-  "why": "<p>The microscopic coupling responsible for dissipation also drives random motion at equilibrium. Their quantitative link is a fluctuation-dissipation relation.</p>"
+  "why": "<p>Suppose the resistor removed energy at rate <span class=\"fl-inline\">\\gamma W</span> while supplying no random drive. Then <span class=\"fl-inline\">W(t)=W(0)e^{-\\gamma t}</span> would decay even in a warm bath. Thermal current fluctuations restore the average loss. This balance is an example of the fluctuation–dissipation relation.</p>",
+  "other": {
+   "A": "<p>The inductor and capacitor store the oscillating energy. Resistance transfers energy to many microscopic degrees of freedom.</p>",
+   "B": "<p>A positive resistance damps current. Without a fluctuating drive the mode energy would fall.</p>",
+   "D": "<p>Equilibrium fixes the distribution. Individual currents still vary in time.</p>"
+  }
  },
  "MCQ-08": {
   "answer": "A",
   "page": 7,
-  "why": "<p>Variance is the integral of spectral density over bandwidth. Root-mean-square voltage would grow only by the square root of two.</p>"
+  "why": "<p>With one-sided white voltage density <span class=\"fl-inline\">S_V</span> and unit gain across a band of width <span class=\"fl-inline\">B</span>, the area under the spectrum is</p><span class=\"fl-display\">\\langle(\\Delta V)^2\\rangle=S_V B.</span><p>Doubling <span class=\"fl-inline\">B</span> doubles the variance, increasing the root-mean-square voltage by <span class=\"fl-inline\">\\sqrt2</span>.</p>",
+  "other": {
+   "B": "<p>Four times the variance would require twice the root-mean-square voltage. The added band supplies equal independent noise power.</p>",
+   "C": "<p>A wider passband adds frequencies that contribute positive variance.</p>",
+   "D": "<p>White noise has the same density in each interval of equal width. Doubling the total width doubles the integrated contribution.</p>"
+  }
  },
  "MCQ-09": {
   "answer": "D",
   "page": 7,
-  "why": "<p>Spectral densities acquire factors of two, two pi, and impedance when variables and definitions change. Consistent conventions describe the same physics.</p>"
+  "why": "<p>Compare spectra by preserving the variance in corresponding frequency bins. For densities defined per unit of their indicated frequency variable,</p><span class=\"fl-display\">S_\\omega\\,d\\omega=S_f\\,df,\\qquad d\\omega=2\\pi\\,df.</span><p>For real signals a one-sided density also folds in the negative-frequency contribution. Converting current noise to voltage noise through an impedance multiplies the density by <span class=\"fl-inline\">|Z|^2</span>.</p>",
+  "other": {
+   "A": "<p>Two spectra per hertz can still differ by a factor of two if only one is one-sided.</p>",
+   "B": "<p>The electrical variable matters, but so do the frequency unit and the choice of frequency range.</p>",
+   "C": "<p>Equal temperature fixes a physical scale, while numerical spectral densities still depend on how the frequency bins are defined.</p>"
+  }
  },
  "MCQ-10": {
   "answer": "B",
   "page": 8,
-  "why": "<p>A centered distribution may be narrow or broad. The first moment does not determine the second moment or the full distribution.</p>"
+  "why": "<p>For a symmetric distribution concentrated at <span class=\"fl-inline\">\\pm a</span> with equal probabilities, <span class=\"fl-inline\">\\langle x\\rangle=0</span> and <span class=\"fl-inline\">\\operatorname{Var}(x)=a^2</span>. Varying <span class=\"fl-inline\">a</span> changes the variance while keeping the mean fixed.</p>",
+  "other": {
+   "A": "<p>Positive and negative displacements can cancel in the mean. Both enter the second moment with the same sign.</p>",
+   "C": "<p>A centered oscillator can repeatedly cross the origin while spending time on both sides.</p>",
+   "D": "<p>A uniform positive density on the entire real line cannot be normalized. Many normalized distributions have zero mean.</p>"
+  }
  },
  "MCQ-11": {
   "answer": "A",

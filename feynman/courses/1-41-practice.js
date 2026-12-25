@@ -3,24 +3,26 @@ Feynman.add('1-41', 'practice', {
   {
    "id": "MCQ-01",
    "page": 4,
-   "prompt": "<p>Which observation most directly distinguishes unbiased Brownian fluctuation from a steady drift?</p>",
+   "prompt": "<p>Which observation across many freely moving particles supports unbiased Brownian motion in the diffusive regime?</p>",
    "choices": [
     "The mean displacement grows linearly and the variance stays zero.",
     "Every particle follows the same jagged path.",
     "The instantaneous speed continually decreases to zero.",
     "The mean displacement is near zero while the mean-square displacement grows."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-02",
    "page": 4,
    "prompt": "<p>Classical equipartition for one translational coordinate gives</p>",
    "choices": [
-    "<i>½mmean(v<sub>x</sub>)<sup>2</sup>=0</i> is the complete energy law.",
-    "<i>½mmean(v<sub>x</sub><sup>2</sup>)=½kT</i>.",
-    "<i>mmean(v<sub>x</sub><sup>2</sup>)=3kT</i> for each coordinate.",
-    "<i>mean(v<sub>x</sub><sup>2</sup>)=k/mT</i>."
-   ]
+    "<span class=\"fl-inline\">\\tfrac12m\\langle v_x\\rangle^2=0</span> is the complete energy law.",
+    "<span class=\"fl-inline\">\\tfrac12 m\\langle v_x^2\\rangle=\\tfrac12 kT</span>.",
+    "<span class=\"fl-inline\">m\\langle v_x^2\\rangle=3kT</span> for each coordinate.",
+    "<span class=\"fl-inline\">\\langle v_x^2\\rangle=k/(mT)</span>."
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-03",
@@ -31,84 +33,92 @@ Feynman.add('1-41', 'practice', {
     "B's speed is one ninth of A's.",
     "B's speed is nine times A's.",
     "Their speeds must be equal because their energies are equal."
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-04",
    "page": 4,
-   "prompt": "<p>A torsional mirror has potential energy <i>U=½Iω<sub>0</sub><sup>2</sup>θ<sup>2</sup></i>. Its classical equilibrium angular variance is</p>",
+   "prompt": "<p>A torsional mirror has potential energy <span class=\"fl-inline\">U=\\tfrac12 I\\omega_0^2\\theta^2</span>. What is its classical equilibrium angular variance?</p>",
    "choices": [
-    "<i>Iω<sub>0</sub><sup>2</sup>/(kT)</i>.",
-    "<i>kT/(Iω<sub>0</sub>)</i>.",
-    "<i>kT/(Iω<sub>0</sub><sup>2</sup>)</i>.",
-    "<i>2kT/I</i>."
-   ]
+    "<span class=\"fl-inline\">I\\omega_0^2/(kT)</span>",
+    "<span class=\"fl-inline\">kT/(I\\omega_0)</span>",
+    "<span class=\"fl-inline\">kT/(I\\omega_0^2)</span>",
+    "<span class=\"fl-inline\">2kT/I</span>"
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-05",
    "page": 5,
-   "prompt": "<p>If a torsional oscillator's natural frequency doubles with all else fixed, its root-mean-square angular fluctuation becomes</p>",
+   "prompt": "<p>The natural frequency of a classical torsional oscillator doubles at fixed moment of inertia and temperature. Its root-mean-square angular fluctuation becomes</p>",
    "choices": [
     "one quarter as large.",
     "twice as large.",
     "unchanged because equipartition fixes amplitude.",
     "one half as large."
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-06",
    "page": 5,
-   "prompt": "<p>For an idealized classical resonant mode, <i>½Lmean(I<sup>2</sup>)=½kT</i>. Therefore</p>",
+   "prompt": "<p>A classical resonant mode with inductance <span class=\"fl-inline\">L</span> satisfies <span class=\"fl-inline\">\\tfrac12 L\\langle I^2\\rangle=\\tfrac12 kT</span>. What is its root-mean-square current?</p>",
    "choices": [
-    "<i>I<sub>rms</sub>=kT/L</i>.",
-    "<i>I<sub>rms</sub>=√(kT/L)</i>.",
-    "<i>I<sub>rms</sub>=√(L/kT)</i>.",
-    "<i>I<sub>rms</sub>=ω<sub>0</sub>LkT</i>."
-   ]
+    "<span class=\"fl-inline\">I_{\\rm rms}=kT/L</span>",
+    "<span class=\"fl-inline\">I_{\\rm rms}=\\sqrt{kT/L}</span>",
+    "<span class=\"fl-inline\">I_{\\rm rms}=\\sqrt{L/(kT)}</span>",
+    "<span class=\"fl-inline\">I_{\\rm rms}=\\omega_0 LkT</span>"
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-07",
    "page": 5,
    "prompt": "<p>Why must a finite-temperature resistor that damps a resonator also produce fluctuations?</p>",
    "choices": [
-    "Because resistance stores all resonator energy permanently.",
-    "Because a noiseless resistor would have infinite current.",
+    "The resistor stores the mode’s entire energy permanently.",
+    "A noiseless positive resistance would make the current infinite.",
     "Otherwise the resistor could remove energy without returning thermal agitation, contradicting equilibrium.",
-    "Because equipartition applies only to ideal conductors."
-   ]
+    "Thermal equilibrium requires constant current at each instant."
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-08",
    "page": 5,
-   "prompt": "<p>For white voltage-noise spectral density passed by an ideal filter, doubling the bandwidth changes the measured variance by</p>",
+   "prompt": "<p>A filter has unit gain throughout its passband and zero gain outside it. For white voltage noise, doubling the bandwidth changes the measured voltage variance by</p>",
    "choices": [
     "a factor of two.",
     "a factor of four.",
     "a factor of one half.",
     "no factor because white noise has no frequency dependence."
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-09",
    "page": 5,
    "prompt": "<p>Before comparing two published Johnson-noise formulas, which convention must be checked?</p>",
    "choices": [
-    "Only the resistor's color.",
-    "Only whether the circuit diagram is drawn left to right.",
-    "No convention is needed because every spectral prefactor is identical.",
+    "Only whether the spectrum is per hertz.",
+    "Only whether the meter reports voltage or current.",
+    "No convention matters if the resistor temperatures agree.",
     "Whether frequency is ordinary or angular, the spectrum is one- or two-sided, and what electrical quantity is reported."
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-10",
    "page": 6,
-   "prompt": "<p>A thermal coordinate has <i>mean(x)=0</i>. Which statement must also be true?</p>",
+   "prompt": "<p>A thermal coordinate has <span class=\"fl-inline\">\\langle x\\rangle=0</span>. Which statement follows from this fact alone?</p>",
    "choices": [
-    "<i>mean(x<sup>2</sup>)=0</i>.",
-    "No conclusion about its variance follows from the mean alone.",
+    "<span class=\"fl-inline\">\\langle x^2\\rangle=0</span>.",
+    "The mean alone does not determine the numerical variance.",
     "The coordinate never moves.",
     "Its probability distribution is uniform over all real numbers."
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-11",
