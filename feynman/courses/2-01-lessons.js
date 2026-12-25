@@ -111,37 +111,37 @@ Feynman.add('2-01', 'lessons', [
   "page": 10,
   "groups": [
    {
-    "body": "<p>Two global questions reveal much of a vector field's local structure. Does the field point outward through a closed boundary, suggesting a source or sink within? Does it run consistently around a loop, suggesting local swirl? Flux and circulation answer these questions. They are signed integrals, not visual impressions. Flux pairs the field with an oriented area element; circulation pairs it with an oriented line element. A field can have large vectors and zero net flux or circulation because positive and negative contributions cancel.</p><p>The central claim is <b>flux probes the normal component through a surface, whereas circulation probes the tangential</b> <b>component around an oriented curve</b>. This is more than a slogan. It specifies what must be measured, which mathematical object represents that measurement, and what may legitimately be inferred at a neighboring point. The equation to keep in view is <i>Φ</i> <b><i><sub>A</sub></i></b> <i>=∫<sub>S</sub></i> <b><i>A</i></b> <i>· d</i> <b><i>a</i></b> <i>, Γ</i> <b><i><sub>A</sub></i></b> <i>=∮ <sub>C</sub></i> <b><i>A</i></b> <i>· d</i> <b><i>ℓ</i></b>. Read it from left to right as an operation and from right to left as a reconstruction rule. The first reading predicts an observable from a known field; the second asks what field structure is required by an observed pattern.</p>"
+    "body": "<p>Consider a hoop in a stream of water. How much water passes through the hoop? How strongly does the water move around the rim? An axial flow can cross the disk without following the rim. A vortex can follow the rim with no motion through the disk. Flux and circulation separate these two measurements for any vector field.</p>"
    },
    {
-    "heading": "Physical meaning before calculation",
+    "heading": "Choosing an orientation",
     "kind": "part",
-    "body": ""
+    "body": "<p>A surface needs a positive side and a curve needs a positive direction. Draw a unit normal <span class=\"fl-inline\">\\hat{\\mathbf n}</span> to each surface patch and a unit tangent <span class=\"fl-inline\">\\hat{\\mathbf t}</span> to each path segment. Use <span class=\"fl-inline\">d\\mathbf a=\\hat{\\mathbf n}\\,da</span> and <span class=\"fl-inline\">d\\boldsymbol\\ell=\\hat{\\mathbf t}\\,ds</span> to retain those choices during the sum.</p>"
    },
    {
-    "body": "<p>For a small planar patch, flux is <b><i>A</i></b> <i>·</i> <span class=\"fl-inline\">\\hat{\\mathbf{n}}</span><i> Δ a</i>. Only the normal component crosses the patch; a tangent vector contributes zero. A closed surface uses the outward normal by convention.</p>",
-    "heading": "Flux and normal projection"
+    "body": "<p>A nearly flat patch of area <span class=\"fl-inline\">\\Delta a</span> samples the normal component <span class=\"fl-inline\">A_n=\\mathbf A\\cdot\\hat{\\mathbf n}</span>. Its approximate contribution is <span class=\"fl-inline\">A_n\\Delta a</span>. Shrinking the patches and adding gives</p><span class=\"fl-display\">\\Phi_A=\\int_S\\mathbf A\\cdot d\\mathbf a.</span><p>The outward normal is conventional on a closed surface. A vector pointing inward contributes negatively. A tangent field contributes zero even if its magnitude is large.</p>",
+    "heading": "Flux through a surface"
    },
    {
-    "body": "<p>For a small path segment, the contribution is <b><i>A</i></b> <i>· d</i> <b><i>ℓ</i></b>. A chosen traversal direction fixes the sign. Components perpendicular to the path contribute nothing.</p>",
-    "heading": "Circulation and tangent projection"
+    "body": "<p>Follow a directed path <span class=\"fl-inline\">C</span>. On each small segment, only the component along the tangent contributes to the line integral. When the path closes, we call the result circulation.</p><span class=\"fl-display\">\\Gamma_A=\\oint_C\\mathbf A\\cdot d\\boldsymbol\\ell.</span><p>Reversing the walk changes every tangent sign. A uniform field gives zero circulation on a closed path because the directed displacements sum to zero. A field varying along the path can weight opposite displacements differently.</p>",
+    "heading": "Circulation around a loop"
    },
    {
-    "body": "<p>Zero net flux does not imply zero field everywhere, and zero circulation does not imply no local variation. Each integral compresses many local values into one signed number. Changing the boundary can expose structure hidden by cancellation.</p>",
-    "heading": "Cancellation and diagnostic scope"
+    "body": "<p>Either integral compresses many measurements into a single number. Zero net flux can arise from equal inflow and outflow. Two regions with opposite swirl can produce zero circulation around their joint boundary. A smaller surface or a different loop can expose structure hidden by the original sum.</p>",
+    "heading": "What can cancel?"
    },
    {
-    "body": "<p>Draw the surface normal or loop arrow before any dot product. Parameterize if necessary. Break the boundary into pieces on which the field and geometry are simple, compute signed contributions, and add them. For a closed surface, verify that every patch uses the outward normal. For a closed path, keep one traversal sense all the way around.</p>",
-    "heading": "How to approach a problem",
+    "body": "<p>Mark the normal or traversal direction first. Divide the boundary into pieces where the field or geometry is simple. Project the field on the relevant unit vector before multiplying by length or area. For closed surfaces check each normal separately. For closed paths follow the arrows all the way back to the start.</p>",
+    "heading": "Evaluating the signed contributions",
     "major": true
    },
    {
-    "body": "<p><b>Problem.</b> A uniform field <b><i>A</i></b> <i>=(3</i> <span class=\"fl-inline\">\\hat{\\mathbf{x}}</span><i>+4</i> <span class=\"fl-inline\">\\hat{\\mathbf{z}}</span><i>)</i> crosses a planar patch of area <i>2.0 m<sup>2</sup></i> with unit normal <span class=\"fl-inline\">\\hat{\\mathbf{n}}</span><i>=</i> <span class=\"fl-inline\">\\hat{\\mathbf{z}}</span>. Find the flux.</p><p><b>Plan.</b> Take the field-normal dot product and multiply by area.</p><p><b>Solution.</b> The normal component is <b><i>A</i></b> <i>·</i> <span class=\"fl-inline\">\\hat{\\mathbf{n}}</span><i>=4</i>. Therefore <i>Φ=4(2.0)=8.0</i> in field-times-area units. The <i>x</i>-component is tangent and contributes nothing.</p><p><b>Interpretation.</b> A large tangential component can be visually prominent yet irrelevant to flux through this patch.</p><p><b>Check.</b> Reversing the declared normal changes the answer to <i>-8.0</i>, as an oriented flux must.</p>",
+    "body": "<p><b>Problem.</b> A uniform field <span class=\"fl-inline\">\\mathbf A=(3,0,4)</span> crosses a flat patch of area <span class=\"fl-inline\">2.0\\,\\mathrm{m^2}</span> with positive normal <span class=\"fl-inline\">\\hat{\\mathbf z}</span>. Find the signed flux and explain which component contributes.</p><p><b>Solution.</b> The normal is <span class=\"fl-inline\">(0,0,1)</span>, so the dot product picks out only the last component. Because that component is uniform over the patch, the surface integral is a single multiplication.</p><span class=\"fl-display\">\\Phi=(\\mathbf A\\cdot\\hat{\\mathbf z})\\,S=4(2.0)=8.0</span><p>in units of field times square metres. The <span class=\"fl-inline\">x</span> component is tangent to the patch. Using the full magnitude <span class=\"fl-inline\">5</span> would overestimate the flux. Reversing the normal gives <span class=\"fl-inline\">-8.0</span> in the same units.</p>",
     "heading": "Worked Example 5 - Flux through a tilted patch",
     "kind": "example"
    },
    {
-    "body": "<p><b>Problem.</b> For <b><i>A</i></b> <i>=(-y</i> <span class=\"fl-inline\">\\hat{\\mathbf{x}}</span><i>+x</i> <span class=\"fl-inline\">\\hat{\\mathbf{y}}</span><i>)</i>, evaluate the counterclockwise circulation around the square with corners <i>(± a,± a)</i>.</p><p><b>Plan.</b> Integrate the tangential component on each of four straight sides with a consistent counterclockwise orientation.</p><p><b>Solution.</b> On each side, <b><i>A</i></b> <i>· d</i> <b><i>ℓ</i></b> <i>=a ds</i> with the appropriate coordinate and direction, giving <i>2a<sup>2</sup></i> per side. The total is <i>8a<sup>2</sup></i>.</p><p><b>Interpretation.</b> The positive value records counterclockwise swirl. The result scales with area because this field has uniform local curl.</p><p><b>Check.</b> The square area is <i>4a<sup>2</sup></i>; later Stokes' theorem gives curl <i>2</i> <span class=\"fl-inline\">\\hat{\\mathbf{z}}</span> times that area, also <i>8a<sup>2</sup></i>.</p>",
+    "body": "<p><b>Problem.</b> Find the counterclockwise circulation of <span class=\"fl-inline\">\\mathbf A=(-y,x,0)</span> around the square with corners <span class=\"fl-inline\">(\\pm a,\\pm a)</span> in the <span class=\"fl-inline\">xy</span> plane as seen from above.</p><p><b>Solution.</b> Start at the lower left. Along the bottom <span class=\"fl-inline\">y=-a</span>, so <span class=\"fl-inline\">\\int_{-a}^a(-y)\\,dx=2a^2</span>. On the right edge <span class=\"fl-inline\">x=a</span> and the upward leg contributes another <span class=\"fl-inline\">2a^2</span>. Along the top <span class=\"fl-inline\">-y=-a</span> while <span class=\"fl-inline\">dx</span> is negative. Both signs reverse on the left edge as well.</p><span class=\"fl-display\">\\Gamma=4(2a^2)=8a^2.</span><p>The result is positive because the field favors the chosen sense. As a check, the normal component of curl is <span class=\"fl-inline\">\\partial_x x-\\partial_y(-y)=2</span>. Multiplication by the square’s area <span class=\"fl-inline\">4a^2</span> gives the same circulation.</p>",
     "heading": "Worked Example 6 - Circulation around a square",
     "kind": "example"
    },
@@ -164,37 +164,37 @@ Feynman.add('2-01', 'lessons', [
   "page": 12,
   "groups": [
    {
-    "body": "<p>Maxwell's laws are a compact network. Electric charge is associated with net electric flux. No isolated magnetic charge has been observed, so closed magnetic flux vanishes. A changing magnetic flux produces circulating electric field. Electric current and changing electric flux produce circulating magnetic field. The Lorentz law then states how those fields act on charge. These are boundary statements valid for arbitrary admissible surfaces and loops; symmetry makes some applications simple, but symmetry is not part of the laws themselves.</p><p>The central claim is <b>four integral field laws plus the Lorentz force connect charge, current, changing fluxes, and</b> <b>electromagnetic forces</b>. This is more than a slogan. It specifies what must be measured, which mathematical object represents that measurement, and what may legitimately be inferred at a neighboring point. The equation to keep in view is <i>∮ <sub>S</sub></i> <b><i>E</i></b> <i>· d</i> <b><i>a</i></b> <i>=Q<sub>in</sub>/ε<sub>0</sub>, ∮ <sub>S</sub></i> <b><i>B</i></b> <i>· d</i> <b><i>a</i></b> <i>=0, ∮ <sub>C</sub></i> <b><i>E</i></b> <i>· d</i> <b><i>ℓ</i></b> <i>=-dΦ<sub>B</sub>/dt, ∮ <sub>C</sub></i> <b><i>B</i></b> <i>· d</i> <b><i>ℓ</i></b> <i>=μ<sub>0</sub>I<sub>in</sub>+μ<sub>0</sub>ε<sub>0</sub> dΦ<sub>E</sub>/dt.</i> Read it from left to right as an operation and from right to left as a reconstruction rule. The first reading predicts an observable from a known field; the second asks what field structure is required by an observed pattern.</p>"
+    "body": "<p>Maxwell’s four equations answer two questions about each field. What determines its total flux through a closed surface? What determines its circulation around a loop? Use a fixed loop and fixed spanning surface here, with positive circulation given by curling the right fingers around the chosen normal. The Lorentz law then gives the force these fields exert on a charge.</p>"
    },
    {
-    "heading": "Physical meaning before calculation",
+    "heading": "Two different boundaries",
     "kind": "part",
-    "body": ""
+    "body": "<p>A closed surface encloses a volume. Its outward normal can point in many directions over that surface. An open surface has a rim. Choosing the positive normal of the surface also chooses the positive direction around the rim. This distinction separates the two Gauss laws from the two circulation laws.</p>"
    },
    {
-    "body": "<p>Electric closed flux counts enclosed net charge through <i>Q<sub>in</sub>/ε<sub>0</sub></i>. Magnetic closed flux is zero, expressing continuous magnetic field structure rather than isolated north or south sources.</p>",
-    "heading": "Gauss's electric and magnetic laws"
+    "body": "<p>For electric fields, sum the signed charge enclosed by the surface <span class=\"fl-inline\">S</span>. For magnetic fields, no isolated magnetic source appears in the classical equations.</p><span class=\"fl-display\">\\oint_S\\mathbf E\\cdot d\\mathbf a=\\frac{Q_{\\rm in}}{\\epsilon_0},\\qquad \\oint_S\\mathbf B\\cdot d\\mathbf a=0.</span><p>An external charge can change the field at a particular patch while adding zero net electric flux. The zero on the magnetic side means that the flux entering balances the flux leaving. A strong magnetic field can pass through the surface.</p>",
+    "heading": "What leaves a closed surface"
    },
    {
-    "body": "<p>The circulation of <b><i>E</i></b> around a closed loop equals minus the time derivative of magnetic flux through a spanning surface. The minus sign encodes opposition to the change when current response is included.</p>",
-    "heading": "Faraday induction"
+    "body": "<p>Define <span class=\"fl-inline\">\\Phi_B</span> as the flux of <span class=\"fl-inline\">\\mathbf B</span> through a fixed surface with rim <span class=\"fl-inline\">C</span>. The circulation of the electric field is</p><span class=\"fl-display\">\\oint_C\\mathbf E\\cdot d\\boldsymbol\\ell=-\\frac{d\\Phi_B}{dt}.</span><p>A positive increase in magnetic flux produces a negative circulation with the assigned orientation. In a resistive wire this drives a current whose own field opposes the change. The circulating electric field exists even without a wire.</p>",
+    "heading": "Faraday’s induction law"
    },
    {
-    "body": "<p>Magnetic circulation is sourced both by conduction current and by changing electric flux. With <i>μ<sub>0</sub>ε<sub>0</sub>=1/c<sup>2</sup></i>, the field equations contain the propagation speed of electromagnetic disturbances.</p>",
-    "heading": "Ampere-Maxwell law"
+    "body": "<p>The magnetic circulation counts current crossing the spanning surface and the rate of change of its electric flux <span class=\"fl-inline\">\\Phi_E</span>.</p><span class=\"fl-display\">\\oint_C\\mathbf B\\cdot d\\boldsymbol\\ell=\\mu_0 I_{\\rm through}+\\mu_0\\epsilon_0\\frac{d\\Phi_E}{dt}.</span><p>For a charging capacitor, a surface cutting the supply wire intercepts a current. A second surface with the same rim can pass between the plates, where no charge crosses the vacuum gap. The growing electric field supplies the missing contribution there. Both surfaces predict the same magnetic circulation. The combination <span class=\"fl-inline\">\\mu_0\\epsilon_0=1/c^2</span> also sets the speed of waves in vacuum.</p>",
+    "heading": "The Ampère–Maxwell law"
    },
    {
-    "body": "<p>Classify the requested quantity as closed flux or loop circulation. Mark the boundary and choose its orientation. Identify enclosed charge, conduction current, and any time-changing flux. Use symmetry only after stating the general law. For Faraday and Ampere-Maxwell problems, define the positive surface normal by the right-hand rule from the positive loop direction.</p>",
-    "heading": "How to approach a problem",
+    "body": "<p>Mark a closed surface if the measurement is net flux. Mark a loop and a spanning surface if it is circulation. Identify the enclosed charge, crossing current or changing flux that the chosen law counts. Only then use symmetry to turn a total flux or circulation into the field at one point. For a moving circuit, charge motion through the magnetic field also contributes to the emf.</p>",
+    "heading": "Choosing the right relation",
     "major": true
    },
    {
-    "body": "<p><b>Problem.</b> A point charge <i>q</i> sits at the center of a sphere of radius <i>r</i>. Use symmetry and Gauss's law to find <i>E(r)</i>.</p><p><b>Plan.</b> Argue that the field is radial and has equal magnitude everywhere on the sphere, then factor it out of the flux integral.</p><p><b>Solution.</b> The flux is <i>E(4π r<sup>2</sup>)</i>. Gauss's law gives <i>E(4π r<sup>2</sup>)=q/ε<sub>0</sub></i>, so <b><i>E</i></b> <i>=q</i> <span class=\"fl-inline\">\\hat{\\mathbf{r}}</span><i>/(4πε<sub>0</sub>r<sup>2</sup>)</i>.</p><p><b>Interpretation.</b> The inverse square is geometric: the same total flux is spread across spherical area proportional to <i>r<sup>2</sup></i>.</p><p><b>Check.</b> Doubling radius quadruples area and therefore reduces field magnitude by four.</p>",
+    "body": "<p><b>Problem.</b> A stationary point charge <span class=\"fl-inline\">q</span> is alone in otherwise empty space. Use a sphere centered on it to find the field a distance <span class=\"fl-inline\">r</span> away.</p><p><b>Solution.</b> Any rotation around the charge leaves this source unchanged. The field must point radially and have the same signed radial component <span class=\"fl-inline\">E_r</span> everywhere on the sphere. Pull this component outside the flux integral.</p><span class=\"fl-display\">E_r\\,4\\pi r^2=\\frac{q}{\\epsilon_0},\\qquad \\mathbf E=\\frac{q}{4\\pi\\epsilon_0 r^2}\\hat{\\mathbf r}.</span><p>A negative charge gives a negative radial component and hence an inward field. Doubling the radius spreads the same flux over four times the area, reducing the magnitude by four.</p>",
     "heading": "Worked Example 7 - Inverse-square field from flux",
     "kind": "example"
    },
    {
-    "body": "<p><b>Problem.</b> A circular loop of radius <i>0.10 m</i> lies in a uniform perpendicular magnetic field increasing at <i>0.50 T s<sup>−1</sup></i>. Find the emf magnitude.</p><p><b>Plan.</b> Use magnetic flux <i>BA</i> and Faraday's law; uniformity lets the field factor out.</p><p><b>Solution.</b> The area is <i>π(0.10)<sup>2</sup> m<sup>2</sup></i>. Thus <i>|E|=A|dB/dt|=π(0.10)<sup>2</sup>(0.50)=1.57×10<sup>−2</sup> V</i>.</p><p><b>Interpretation.</b> The direction is such that the loop's response opposes the increase in the declared positive flux.</p><p><b>Check.</b> Tesla square metres per second is a volt, and zero time variation would give zero emf.</p>",
+    "body": "<p><b>Problem.</b> A stationary circular loop of radius <span class=\"fl-inline\">0.10\\,\\mathrm m</span> lies in a uniform magnetic field perpendicular to its plane. The field increases at <span class=\"fl-inline\">0.50\\,\\mathrm{T/s}</span>. Find the emf magnitude and determine its sense.</p><p><b>Solution.</b> Choose the positive surface normal along the growing field. The flux is <span class=\"fl-inline\">B\\pi r^2</span>. Faraday’s law and the fixed area give</p><span class=\"fl-display\">\\mathcal E=-\\pi r^2\\frac{dB}{dt}=-1.57\\times10^{-2}\\,\\mathrm V.</span><p>The magnitude is <span class=\"fl-inline\">15.7\\,\\mathrm{mV}</span> because a tesla square metre per second is a volt. The negative sign means clockwise circulation when viewed from the positive-normal side. A current in this sense produces a field opposing the increase. Once the field becomes steady the induced emf vanishes.</p>",
     "heading": "Worked Example 8 - Induction from changing flux",
     "kind": "example"
    },
