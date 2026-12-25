@@ -639,31 +639,36 @@ Feynman.add('2-36', 'practice', {
    "id": "FRQ-06",
    "page": 15,
    "title": "Toroid magnetization measurement",
-   "prompt": "<p>A primary winding drives a ferromagnetic toroid and a secondary winding measures induced voltage.</p><p><b>(a) (3 points)</b> Define the magnetic system, identify free and bound sources, and state the unit convention and approximations.</p><p><b>(b) (3 points)</b> Develop the field, circuit, energy, or mean-field relation with a clear path and consistent signs.</p><p><b>(c) (3 points)</b> Apply the relation, interpret the magnetic behavior, and check dimensions, history, or a limiting case.</p><p><b>(d) (3 points)</b> Change one condition, predict the response, and identify a measurement or model limitation.</p>"
+   "prompt": "<p>A toroid has mean path length <span class=\"fl-inline\">0.20\\,\\mathrm m</span>, cross-sectional area <span class=\"fl-inline\">1.0\\times10^{-4}\\,\\mathrm{m^2}</span>, <span class=\"fl-inline\">200</span> primary turns and <span class=\"fl-inline\">50</span> sensing turns. Define the secondary polarity so <span class=\"fl-inline\">v_s=N_s\\,d\\Phi/dt</span>.</p><p><b>(a) (3 points)</b> Determine <span class=\"fl-inline\">H</span> at primary current <span class=\"fl-inline\">0.50\\,\\mathrm A</span>.</p><p><b>(b) (3 points)</b> A voltage integral of <span class=\"fl-inline\">+3.0\\times10^{-3}\\,\\mathrm{V\\,s}</span> is measured from a state with <span class=\"fl-inline\">B=0</span>. Recover the change in induction.</p><p><b>(c) (3 points)</b> Explain how to record the initial magnetization curve and a major hysteresis loop.</p><p><b>(d) (3 points)</b> Which errors become important when the drive frequency increases?</p>",
+   "section": "3"
   },
   {
    "id": "FRQ-07",
    "page": 15,
    "title": "Chord and tangent slopes",
-   "prompt": "<p>A nonlinear magnetization curve and a DC operating point are given.</p><p><b>(a) (3 points)</b> Define the magnetic system, identify free and bound sources, and state the unit convention and approximations.</p><p><b>(b) (3 points)</b> Develop the field, circuit, energy, or mean-field relation with a clear path and consistent signs.</p><p><b>(c) (3 points)</b> Apply the relation, interpret the magnetic behavior, and check dimensions, history, or a limiting case.</p><p><b>(d) (3 points)</b> Change one condition, predict the response, and identify a measurement or model limitation.</p>"
+   "prompt": "<p>An operating point on a smooth magnetic branch is <span class=\"fl-inline\">H_0=500\\,\\mathrm{A/m}</span>, <span class=\"fl-inline\">B_0=1.00\\,\\mathrm T</span>. On that branch <span class=\"fl-inline\">B(490\\,\\mathrm{A/m})=0.997\\,\\mathrm T</span> and <span class=\"fl-inline\">B(510\\,\\mathrm{A/m})=1.003\\,\\mathrm T</span>.</p><p><b>(a) (3 points)</b> Define the chord and differential permeabilities geometrically.</p><p><b>(b) (3 points)</b> Evaluate both using a central difference for the local slope.</p><p><b>(c) (3 points)</b> Predict <span class=\"fl-inline\">\\Delta B</span> for a small <span class=\"fl-inline\">+5\\,\\mathrm{A/m}</span> change and compare the chord prediction.</p><p><b>(d) (3 points)</b> What additional information is needed for a finite alternating ripple tracing a minor loop?</p>",
+   "section": "3"
   },
   {
    "id": "FRQ-08",
    "page": 15,
    "title": "Hysteresis loss",
-   "prompt": "<p>A measured major loop is cycled at known frequency in a core of known volume.</p><p><b>(a) (3 points)</b> Define the magnetic system, identify free and bound sources, and state the unit convention and approximations.</p><p><b>(b) (3 points)</b> Develop the field, circuit, energy, or mean-field relation with a clear path and consistent signs.</p><p><b>(c) (3 points)</b> Apply the relation, interpret the magnetic behavior, and check dimensions, history, or a limiting case.</p><p><b>(d) (3 points)</b> Change one condition, predict the response, and identify a measurement or model limitation.</p>"
+   "prompt": "<p>A quasistatic <span class=\"fl-inline\">B</span>–<span class=\"fl-inline\">H</span> loop has area <span class=\"fl-inline\">420\\,\\mathrm{J/m^3}</span>. A uniform core of volume <span class=\"fl-inline\">15\\,\\mathrm{cm^3}</span> follows this loop <span class=\"fl-inline\">50</span> times per second.</p><p><b>(a) (3 points)</b> Derive the loop work per volume from winding energy.</p><p><b>(b) (3 points)</b> Calculate the total energy lost each cycle.</p><p><b>(c) (3 points)</b> Calculate the average hysteresis power and check the units.</p><p><b>(d) (3 points)</b> What else could contribute to measured heating at higher drive frequencies?</p>",
+   "section": "3"
   },
   {
    "id": "FRQ-09",
    "page": 16,
    "title": "Linear toroid inductance",
-   "prompt": "<p>A toroidal core is approximated by constant absolute permeability.</p><p><b>(a) (3 points)</b> Define the magnetic system, identify free and bound sources, and state the unit convention and approximations.</p><p><b>(b) (3 points)</b> Develop the field, circuit, energy, or mean-field relation with a clear path and consistent signs.</p><p><b>(c) (3 points)</b> Apply the relation, interpret the magnetic behavior, and check dimensions, history, or a limiting case.</p><p><b>(d) (3 points)</b> Change one condition, predict the response, and identify a measurement or model limitation.</p>"
+   "prompt": "<p>An ideal linear toroid has mean path length <span class=\"fl-inline\">\\ell=0.20\\,\\mathrm m</span>, area <span class=\"fl-inline\">A=1.0\\times10^{-4}\\,\\mathrm{m^2}</span>, <span class=\"fl-inline\">N_t=200</span> turns and absolute permeability <span class=\"fl-inline\">\\mu=1000\\mu_0</span>. Take <span class=\"fl-inline\">\\mu_0\\simeq4\\pi\\times10^{-7}\\,\\mathrm{H/m}</span>.</p><p><b>(a) (3 points)</b> Derive the inductance from flux linkage.</p><p><b>(b) (3 points)</b> Calculate <span class=\"fl-inline\">L</span> and the stored energy at <span class=\"fl-inline\">0.50\\,\\mathrm A</span>.</p><p><b>(c) (3 points)</b> Verify the energy using the field energy density.</p><p><b>(d) (3 points)</b> State the local replacement for <span class=\"fl-inline\">L</span> on a smooth nonlinear branch.</p>",
+   "section": "4"
   },
   {
    "id": "FRQ-10",
    "page": 16,
    "title": "Biased incremental inductance",
-   "prompt": "<p>A gapped inductor carries DC bias plus a small AC ripple.</p><p><b>(a) (3 points)</b> Define the magnetic system, identify free and bound sources, and state the unit convention and approximations.</p><p><b>(b) (3 points)</b> Develop the field, circuit, energy, or mean-field relation with a clear path and consistent signs.</p><p><b>(c) (3 points)</b> Apply the relation, interpret the magnetic behavior, and check dimensions, history, or a limiting case.</p><p><b>(d) (3 points)</b> Change one condition, predict the response, and identify a measurement or model limitation.</p>"
+   "prompt": "<p>A gapped inductor has <span class=\"fl-inline\">N_t=200</span> turns, core path <span class=\"fl-inline\">\\ell_c=0.20\\,\\mathrm m</span>, common area <span class=\"fl-inline\">A=10^{-4}\\,\\mathrm{m^2}</span> and gap <span class=\"fl-inline\">g=1.0\\,\\mathrm{mm}</span>. At its dc bias <span class=\"fl-inline\">\\mu_{\\rm diff}=200\\mu_0</span>. Neglect fringing and take <span class=\"fl-inline\">\\mu_0\\simeq4\\pi\\times10^{-7}\\,\\mathrm{H/m}</span>.</p><p><b>(a) (3 points)</b> Linearize the flux linkage about the bias.</p><p><b>(b) (3 points)</b> Derive and calculate the incremental inductance using both core and gap.</p><p><b>(c) (3 points)</b> Recalculate for a higher bias with <span class=\"fl-inline\">\\mu_{\\rm diff}=20\\mu_0</span>.</p><p><b>(d) (3 points)</b> Why might a much larger ripple require a different model?</p>",
+   "section": "4"
   },
   {
    "id": "FRQ-11",
