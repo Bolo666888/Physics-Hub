@@ -183,13 +183,14 @@ Feynman.add('3-14', 'practice', {
   {
    "id": "MCQ-16",
    "page": 7,
-   "prompt": "<p>Which relation partitions abrupt-junction depletion widths?</p>",
+   "prompt": "<p>Which relation partitions an abrupt junction’s depletion widths <span class=\"fl-inline\">x_p</span> and <span class=\"fl-inline\">x_n</span> when the dopants are fully ionized?</p>",
    "choices": [
-    "<i>N<sub>A</sub>x<sub>p</sub>=N<sub>D</sub>x<sub>n</sub></i>",
-    "The equal-width rule <i>x<sub>p</sub>=x<sub>n</sub></i> for all unequal dopings",
-    "<i>N<sub>A</sub>+N<sub>D</sub>=x<sub>p</sub>+x<sub>n</sub></i>",
-    "<i>N<sub>A</sub>x<sub>n</sub>=N<sub>D</sub>x<sub>p</sub>=0</i>"
-   ]
+    "<span class=\"fl-inline\">N_Ax_p=N_Dx_n</span>",
+    "<span class=\"fl-inline\">x_p=x_n</span> for any doping",
+    "<span class=\"fl-inline\">N_A+N_D=x_p+x_n</span>",
+    "<span class=\"fl-inline\">N_Ax_n=N_Dx_p=0</span>"
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-17",
@@ -200,40 +201,44 @@ Feynman.add('3-14', 'practice', {
     "It raises the barrier and suppresses both carrier injections.",
     "It removes all dopant ions permanently.",
     "It reverses the material's band gap sign."
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-18",
    "page": 7,
-   "prompt": "<p>What is the ideal diode current law in the chosen forward convention?</p>",
+   "prompt": "<p>Which ideal dark diode law uses positive voltage and current for forward bias?</p>",
    "choices": [
-    "The symmetric ohmic law <i>I=V/I<sub>s</sub></i> at every voltage",
-    "<i>I=I<sub>s</sub>[e<sup>eV/(kT)</sup>-1]</i>",
-    "<i>I=I<sub>s</sub>e<sup>−eV/(kT)</sup></i> without equilibrium subtraction",
-    "<i>I=I<sub>s</sub>(eV/kT)</i> for all biases"
-   ]
+    "<span class=\"fl-inline\">I=V/I_s</span>",
+    "<span class=\"fl-inline\">I=I_s[\\exp(eV/kT)-1]</span>",
+    "<span class=\"fl-inline\">I=I_s\\exp(-eV/kT)</span>",
+    "<span class=\"fl-inline\">I=I_s eV/(kT)</span> for all biases"
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-19",
    "page": 7,
-   "prompt": "<p>What is the moderate reverse-bias limit of the ideal diode current?</p>",
+   "prompt": "<p>In the ideal dark diode model, what current is approached for <span class=\"fl-inline\">V&lt;0</span> with <span class=\"fl-inline\">|V|\\gg kT/e</span> below breakdown?</p>",
    "choices": [
-    "A positive exponential current much larger than <i>I<sub>s</sub></i>",
-    "Exactly zero for every reverse voltage.",
-    "A current proportional to positive <i>V</i>.",
-    "<i>-I<sub>s</sub></i>"
-   ]
+    "A large positive exponential current",
+    "Zero",
+    "A current proportional to <span class=\"fl-inline\">|V|</span> with positive slope",
+    "<span class=\"fl-inline\">-I_s</span>"
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-20",
    "page": 8,
-   "prompt": "<p>What is the diode thermal voltage scale?</p>",
+   "prompt": "<p>Which voltage sets the thermal scale in the ideal diode exponential, with <span class=\"fl-inline\">e</span> the positive elementary charge?</p>",
    "choices": [
-    "The reciprocal scale <i>e/(kT)</i>, which has inverse-voltage units",
-    "<i>E<sub>g</sub>/e</i> for every exponential slope",
-    "<i>kT</i> without dividing by charge",
-    "<i>kT/e</i>"
-   ]
+    "<span class=\"fl-inline\">e/(kT)</span>",
+    "<span class=\"fl-inline\">E_g/e</span>",
+    "<span class=\"fl-inline\">kT</span>",
+    "<span class=\"fl-inline\">kT/e</span>"
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-21",
@@ -473,57 +478,62 @@ Feynman.add('3-14', 'practice', {
   {
    "id": "MCQ-41",
    "page": 12,
-   "prompt": "<p>Which side receives more depletion width?</p>",
+   "prompt": "<p>In an abrupt p-n junction with unequal ionized dopant densities, which side receives more of the depletion width?</p>",
    "choices": [
     "The more heavily doped side always.",
     "The more lightly doped side.",
     "Both sides equally for every doping.",
     "Neither side contains a field."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-42",
    "page": 12,
-   "prompt": "<p>What does moderate reverse bias do?</p>",
+   "prompt": "<p>In the ideal dark diode model, what happens at moderate reverse bias well below breakdown?</p>",
    "choices": [
     "It produces the same exponential positive current as forward bias.",
     "It makes current exactly infinite.",
     "It fills both bands completely.",
     "It raises the barrier and leaves a small reverse saturation current."
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-43",
    "page": 12,
-   "prompt": "<p>What current does the ideal law give at <i>V=0</i>?</p>",
+   "prompt": "<p>What current does an unilluminated ideal p-n diode carry at <span class=\"fl-inline\">V=0</span>?</p>",
    "choices": [
-    "<i>I<sub>s</sub></i>",
-    "<i>-I<sub>s</sub></i>",
-    "Zero.",
-    "An undefined value."
-   ]
+    "<span class=\"fl-inline\">+I_s</span>",
+    "<span class=\"fl-inline\">-I_s</span>",
+    "Zero",
+    "The value is undefined."
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-44",
    "page": 12,
-   "prompt": "<p>Does the ideal reverse limit describe avalanche breakdown?</p>",
+   "prompt": "<p>Can the reverse saturation limit of the ideal diode law describe avalanche breakdown?</p>",
    "choices": [
-    "Yes; <i>-I<sub>s</sub></i> is infinite breakdown current.",
-    "Yes; every negative voltage causes avalanche.",
-    "No; breakdown is outside the moderate-bias ideal law.",
-    "No; because reverse current is forbidden."
-   ]
+    "Yes, the saturation current diverges.",
+    "Yes, every negative voltage starts an avalanche.",
+    "No, breakdown requires additional carrier generation.",
+    "No, the diode cannot carry reverse current."
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-45",
    "page": 13,
-   "prompt": "<p>By what factor does dominant forward current change when <i>V</i> rises by <i>kT/e</i>?</p>",
+   "prompt": "<p>In the strong forward exponential regime at fixed temperature, by what factor does the ideal current approximately change when <span class=\"fl-inline\">V</span> rises by <span class=\"fl-inline\">kT/e</span>?</p>",
    "choices": [
     "By a factor of two exactly.",
     "It does not change.",
     "It reverses sign.",
     "By a factor of Euler's number <i>e</i>."
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-46",

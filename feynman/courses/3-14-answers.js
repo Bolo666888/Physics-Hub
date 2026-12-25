@@ -152,51 +152,51 @@ Feynman.add('3-14', 'answers', {
  "MCQ-16": {
   "answer": "A",
   "page": 8,
-  "why": "<p>Equal total uncovered charge requires density times width to match across the junction. Deeper check: Draw the band or carrier-flow diagram, apply charge neutrality, and verify the zero-field, equilibrium, or zero-bias limit.</p>",
+  "why": "<p>The exposed acceptors carry charge <span class=\"fl-inline\">-eN_Ax_p</span> per unit area and the donors carry <span class=\"fl-inline\">+eN_Dx_n</span>. A neutral depletion layer has zero total charge, so</p><span class=\"fl-display\">-eN_Ax_p+eN_Dx_n=0\\quad\\Rightarrow\\quad N_Ax_p=N_Dx_n.</span><p>Each product counts exposed ions per unit area.</p>",
   "other": {
-   "B": "<p>Equal widths follow only for equal dopant densities; unequal densities require unequal widths. Equal total uncovered charge requires density times width to match across the junction.</p>",
-   "C": "<p>Adding densities to lengths is dimensionally invalid and does not express charge balance. Equal total uncovered charge requires density times width to match across the junction.</p>",
-   "D": "<p>Nonzero dopants and a finite barrier cannot give both depletion charges zero. Equal total uncovered charge requires density times width to match across the junction.</p>"
+   "B": "<p>Equal widths follow only for equal dopant densities; unequal densities require unequal widths.</p>",
+   "C": "<p>Adding densities to lengths is dimensionally invalid and does not express charge balance.</p>",
+   "D": "<p>Nonzero dopants and a finite barrier cannot give both depletion charges zero.</p>"
   }
  },
  "MCQ-17": {
   "answer": "A",
   "page": 8,
-  "why": "<p>Applied voltage changes the electrostatic barrier and the edge carrier concentrations. Deeper check: Draw the band or carrier-flow diagram, apply charge neutrality, and verify the zero-field, equilibrium, or zero-bias limit.</p>",
+  "why": "<p>Take the forward voltage <span class=\"fl-inline\">V</span> positive. The energy barrier falls from <span class=\"fl-inline\">eV_{\\rm bi}</span> to <span class=\"fl-inline\">e(V_{\\rm bi}-V)</span>. The ratio of the Boltzmann factors after and before the change is <span class=\"fl-inline\">\\exp(eV/kT)&gt;1</span>. Both electron and hole injection increase.</p>",
   "other": {
-   "B": "<p>Raising the barrier and suppressing injection describes reverse bias, not forward bias. Applied voltage changes the electrostatic barrier and the edge carrier concentrations.</p>",
-   "C": "<p>Applied voltage redistributes mobile carriers but does not permanently remove fixed dopant ions. Applied voltage changes the electrostatic barrier and the edge carrier concentrations.</p>",
-   "D": "<p>Forward bias tilts band energies; it does not reverse the material band-gap sign. Applied voltage changes the electrostatic barrier and the edge carrier concentrations.</p>"
+   "B": "<p>Raising the barrier and suppressing injection describes reverse bias, not forward bias.</p>",
+   "C": "<p>Applied voltage redistributes mobile carriers but does not permanently remove fixed dopant ions.</p>",
+   "D": "<p>Forward bias tilts band energies; it does not reverse the material band-gap sign.</p>"
   }
  },
  "MCQ-18": {
   "answer": "B",
   "page": 9,
-  "why": "<p>Bias multiplies injection by a Boltzmann factor and subtracting equilibrium flow enforces zero current at zero bias. Deeper check: Draw the band or carrier-flow diagram, apply charge neutrality, and verify the zero-field, equilibrium, or zero-bias limit.</p>",
+  "why": "<p>The injected current acquires the factor <span class=\"fl-inline\">\\exp(eV/kT)</span> when forward voltage reduces the barrier. In the dark the opposing equilibrium current has magnitude <span class=\"fl-inline\">I_s</span>. Subtract that current to obtain</p><span class=\"fl-display\">I=I_s\\big[\\exp(eV/kT)-1\\big].</span><p>At <span class=\"fl-inline\">V=0</span> the two contributions cancel. At positive voltage the bracket is positive.</p>",
   "other": {
-   "A": "<p>The junction is nonlinear; <i>V/I<sub>s</sub></i> is also dimensionally a resistance-like quantity. Bias multiplies injection by a Boltzmann factor and subtracting equilibrium flow enforces zero current at zero bias.</p>",
-   "C": "<p>This expression has the wrong voltage dependence and lacks subtraction of equilibrium flow. Bias multiplies injection by a Boltzmann factor and subtracting equilibrium flow enforces zero current at zero bias.</p>",
-   "D": "<p>The linear form is only the first small-voltage expansion, not the all-bias law. Bias multiplies injection by a Boltzmann factor and subtracting equilibrium flow enforces zero current at zero bias.</p>"
+   "A": "<p>The junction is nonlinear; <i>V/I<sub>s</sub></i> is also dimensionally a resistance-like quantity.</p>",
+   "C": "<p>This expression has the wrong voltage dependence and lacks subtraction of equilibrium flow.</p>",
+   "D": "<p>The linear form is only the first small-voltage expansion, not the all-bias law.</p>"
   }
  },
  "MCQ-19": {
   "answer": "D",
   "page": 9,
-  "why": "<p>The exponential becomes negligible under moderate reverse bias, but high-field breakdown is a separate mechanism. Deeper check: Draw the band or carrier-flow diagram, apply charge neutrality, and verify the zero-field, equilibrium, or zero-bias limit.</p>",
+  "why": "<p>Set <span class=\"fl-inline\">V=-5kT/e</span> as a test. Then <span class=\"fl-inline\">I/I_s=e^{-5}-1\\simeq-0.993</span>. Increasing the reverse voltage magnitude further suppresses the exponential, leaving a negative current near <span class=\"fl-inline\">-I_s</span> as long as breakdown is absent.</p>",
   "other": {
-   "A": "<p>A large positive exponential is the forward-bias behavior, not moderate reverse response. The exponential becomes negligible under moderate reverse bias, but high-field breakdown is a separate mechanism.</p>",
-   "B": "<p>Thermal minority carriers produce a small nonzero reverse current. The exponential becomes negligible under moderate reverse bias, but high-field breakdown is a separate mechanism.</p>",
-   "C": "<p>Under the declared convention reverse voltage and current are negative, not proportional to positive <i>V</i>. The exponential becomes negligible under moderate reverse bias, but high-field breakdown is a separate mechanism.</p>"
+   "A": "<p>A large positive exponential is the forward-bias behavior, not moderate reverse response.</p>",
+   "B": "<p>Thermal minority carriers produce a small nonzero reverse current.</p>",
+   "C": "<p>As the reverse voltage magnitude grows, the ideal current approaches a finite negative value and its slope tends to zero.</p>"
   }
  },
  "MCQ-20": {
   "answer": "D",
   "page": 10,
-  "why": "<p>The exponential argument changes by one for a voltage increment <i>kT/e</i>. Deeper check: Draw the band or carrier-flow diagram, apply charge neutrality, and verify the zero-field, equilibrium, or zero-bias limit.</p>",
+  "why": "<p>The exponent <span class=\"fl-inline\">eV/(kT)</span> is the ratio of electrical energy to thermal energy. Write it as <span class=\"fl-inline\">V/V_T</span>. Then <span class=\"fl-inline\">V_T=kT/e</span> with units of joules per coulomb. At <span class=\"fl-inline\">300\\,\\mathrm K</span> this is about <span class=\"fl-inline\">25.9\\,\\mathrm{mV}</span>.</p>",
   "other": {
-   "A": "<p>Charge divided by thermal energy has inverse-voltage units, not voltage units. The exponential argument changes by one for a voltage increment <i>kT/e</i>.</p>",
-   "B": "<p><i>E<sub>g</sub>/e</i> is a band-gap voltage, not the thermal exponential scale. The exponential argument changes by one for a voltage increment <i>kT/e</i>.</p>",
-   "C": "<p><i>kT</i> alone is energy and must be divided by charge to become voltage. The exponential argument changes by one for a voltage increment <i>kT/e</i>.</p>"
+   "A": "<p>Charge divided by thermal energy has inverse-voltage units, not voltage units.</p>",
+   "B": "<p><i>E<sub>g</sub>/e</i> is a band-gap voltage, not the thermal exponential scale.</p>",
+   "C": "<p><i>kT</i> alone is energy and must be divided by charge to become voltage.</p>"
   }
  },
  "MCQ-21": {
@@ -402,51 +402,51 @@ Feynman.add('3-14', 'answers', {
  "MCQ-41": {
   "answer": "B",
   "page": 17,
-  "why": "<p>Equal total uncovered charge requires density times width to match across the junction. Deeper check: Draw the band or carrier-flow diagram, apply charge neutrality, and verify the zero-field, equilibrium, or zero-bias limit.</p>",
+  "why": "<p>A smaller ion density needs a larger width to expose the same charge per area. Solving the balance equation gives <span class=\"fl-inline\">x_p/x_n=N_D/N_A</span>. If <span class=\"fl-inline\">N_D=4N_A</span>, the p side occupies four fifths of the total width.</p>",
   "other": {
-   "A": "<p>The heavily doped side needs less width to expose the balancing charge. Equal total uncovered charge requires density times width to match across the junction.</p>",
-   "C": "<p>Equal widths occur only when the two ionized densities are equal. Equal total uncovered charge requires density times width to match across the junction.</p>",
-   "D": "<p>The depletion region contains the built-in electric field by construction. Equal total uncovered charge requires density times width to match across the junction.</p>"
+   "A": "<p>The heavily doped side needs less width to expose the balancing charge.</p>",
+   "C": "<p>Equal widths occur only when the two ionized densities are equal.</p>",
+   "D": "<p>The depletion region contains the built-in electric field by construction.</p>"
   }
  },
  "MCQ-42": {
   "answer": "D",
   "page": 17,
-  "why": "<p>Applied voltage changes the electrostatic barrier and the edge carrier concentrations. Deeper check: Draw the band or carrier-flow diagram, apply charge neutrality, and verify the zero-field, equilibrium, or zero-bias limit.</p>",
+  "why": "<p>A reverse voltage of magnitude <span class=\"fl-inline\">V_R</span> raises the barrier by <span class=\"fl-inline\">eV_R</span>. For <span class=\"fl-inline\">V_R</span> several thermal voltages, injection across the barrier is strongly suppressed, while the depletion field still collects the small supply of minority carriers.</p>",
   "other": {
-   "A": "<p>The large positive exponential current belongs to forward bias. Applied voltage changes the electrostatic barrier and the edge carrier concentrations.</p>",
-   "B": "<p>Moderate reverse current approaches a finite saturation scale, not infinity. Applied voltage changes the electrostatic barrier and the edge carrier concentrations.</p>",
-   "C": "<p>Reverse bias does not fill both valence and conduction bands. Applied voltage changes the electrostatic barrier and the edge carrier concentrations.</p>"
+   "A": "<p>The large positive exponential current belongs to forward bias.</p>",
+   "B": "<p>Moderate reverse current approaches a finite saturation scale, not infinity.</p>",
+   "C": "<p>Reverse bias does not fill both valence and conduction bands.</p>"
   }
  },
  "MCQ-43": {
   "answer": "C",
   "page": 18,
-  "why": "<p>Bias multiplies injection by a Boltzmann factor and subtracting equilibrium flow enforces zero current at zero bias. Deeper check: Draw the band or carrier-flow diagram, apply charge neutrality, and verify the zero-field, equilibrium, or zero-bias limit.</p>",
+  "why": "<p>At zero bias the exponential is <span class=\"fl-inline\">\\exp(0)=1</span>, so the net current is <span class=\"fl-inline\">I_s(1-1)=0</span>. The two opposed microscopic flows still occur. Their equal magnitudes are what make the terminal current vanish.</p>",
   "other": {
-   "A": "<p>At zero voltage the exponential equals one and the bracket equals zero, not one. Bias multiplies injection by a Boltzmann factor and subtracting equilibrium flow enforces zero current at zero bias.</p>",
-   "B": "<p><i>-I<sub>s</sub> -I<sub>s</sub></i> is the moderate reverse limit, not the zero-bias value. Bias multiplies injection by a Boltzmann factor and subtracting equilibrium flow enforces zero current at zero bias.</p>",
-   "D": "<p>All quantities in the ideal law are defined at zero voltage. Bias multiplies injection by a Boltzmann factor and subtracting equilibrium flow enforces zero current at zero bias.</p>"
+   "A": "<p>At zero voltage the exponential equals one and the bracket equals zero, not one.</p>",
+   "B": "<p>The current tends toward <span class=\"fl-inline\">-I_s</span> only when reverse bias makes the exponential very small.</p>",
+   "D": "<p>All quantities in the ideal law are defined at zero voltage.</p>"
   }
  },
  "MCQ-44": {
   "answer": "C",
   "page": 18,
-  "why": "<p>The exponential becomes negligible under moderate reverse bias, but high-field breakdown is a separate mechanism. Deeper check: Draw the band or carrier-flow diagram, apply charge neutrality, and verify the zero-field, equilibrium, or zero-bias limit.</p>",
+  "why": "<p>The ideal law keeps <span class=\"fl-inline\">|I|</span> below <span class=\"fl-inline\">I_s</span> for finite negative <span class=\"fl-inline\">V</span>. Avalanche multiplication creates additional carriers through impact ionization in a strong field. A rapidly increasing reverse current therefore needs physics beyond the ideal diffusion law.</p>",
   "other": {
-   "A": "<p><i>-I<sub>s</sub></i> is finite and therefore is not avalanche breakdown. The exponential becomes negligible under moderate reverse bias, but high-field breakdown is a separate mechanism.</p>",
-   "B": "<p>Breakdown requires a sufficiently large field, not every negative voltage. The exponential becomes negligible under moderate reverse bias, but high-field breakdown is a separate mechanism.</p>",
-   "D": "<p>Reverse current is permitted through minority carriers. The exponential becomes negligible under moderate reverse bias, but high-field breakdown is a separate mechanism.</p>"
+   "A": "<p><i>-I<sub>s</sub></i> is finite and therefore is not avalanche breakdown.</p>",
+   "B": "<p>Breakdown requires a sufficiently large field, not every negative voltage.</p>",
+   "D": "<p>Reverse current is permitted through minority carriers.</p>"
   }
  },
  "MCQ-45": {
   "answer": "D",
   "page": 18,
-  "why": "<p>The exponential argument changes by one for a voltage increment <i>kT/e</i>. Deeper check: Draw the band or carrier-flow diagram, apply charge neutrality, and verify the zero-field, equilibrium, or zero-bias limit.</p>",
+  "why": "<p>When the forward current greatly exceeds <span class=\"fl-inline\">I_s</span>, the subtraction of one is negligible. With <span class=\"fl-inline\">V_T=kT/e</span>,</p><span class=\"fl-display\">\\frac{I(V+V_T)}{I(V)}\\simeq\\frac{\\exp(V/V_T+1)}{\\exp(V/V_T)}=\\exp(1)\\simeq2.718.</span><p>Here the numerical factor is Euler’s number. The charge <span class=\"fl-inline\">e</span> enters only through the thermal voltage.</p>",
   "other": {
-   "A": "<p>No general factor of two follows from one thermal-voltage increment; the ideal exponential factor is Euler's number. The exponential argument changes by one for a voltage increment <i>kT/e</i>.</p>",
-   "B": "<p>The forward current is exponentially voltage dependent, so it does not remain unchanged. The exponential argument changes by one for a voltage increment <i>kT/e</i>.</p>",
-   "C": "<p>A small positive voltage increment does not reverse the current sign. The exponential argument changes by one for a voltage increment <i>kT/e</i>.</p>"
+   "A": "<p>No general factor of two follows from one thermal-voltage increment; the ideal exponential factor is Euler's number.</p>",
+   "B": "<p>The forward current is exponentially voltage dependent, so it does not remain unchanged.</p>",
+   "C": "<p>A small positive voltage increment does not reverse the current sign.</p>"
   }
  },
  "MCQ-46": {
