@@ -507,68 +507,74 @@ Feynman.add('2-26', 'practice', {
   {
    "id": "MCQ-43",
    "page": 14,
-   "prompt": "<p>What is the time component of four-force?</p>",
+   "prompt": "<p>For a particle with fixed rest mass, three-force <span class=\"fl-inline\">\\mathbf F</span> and velocity <span class=\"fl-inline\">\\mathbf u</span>, what is the time component of four-force?</p>",
    "choices": [
-    "<i>K<sup>0</sup>=γ<sub>u</sub>(</i> <b><i>F</i></b> <i>·</i> <b><i>u</i></b> <i>)/c</i>",
-    "<i>K<sup>0</sup>=mc</i> always",
-    "<i>K<sup>0</sup>=</i> <b><i>F</i></b> <i>×</i> <b><i>u</i></b>",
-    "<i>K<sup>0</sup>=qB</i>"
-   ]
+    "<span class=\"fl-inline\">K^0=\\gamma_u(\\mathbf F\\cdot\\mathbf u)/c</span>",
+    "<span class=\"fl-inline\">K^0=mc</span> always",
+    "<span class=\"fl-inline\">K^0=\\mathbf F\\times\\mathbf u</span>",
+    "<span class=\"fl-inline\">K^0=qB</span>"
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-44",
    "page": 14,
-   "prompt": "<p>Which compact equation is the covariant Lorentz force?</p>",
+   "prompt": "<p>Using <span class=\"fl-inline\">F^{0i}=-E_i/c</span> and the time-positive metric, which equation gives the covariant Lorentz force?</p>",
    "choices": [
-    "<i>K=q</i> <b><i>E</i></b> <i>·</i> <b><i>B</i></b>",
-    "<i>K<sup>μ</sup>=qF<sup>μν</sup></i>",
-    "<i>K<sup>μ</sup>=qF<sup>μν</sup>U<sub>ν</sub></i>",
-    "<i>K<sup>μ</sup>=qA<sup>μ</sup></i>"
-   ]
+    "<span class=\"fl-inline\">K=q\\mathbf E\\cdot\\mathbf B</span>",
+    "<span class=\"fl-inline\">K^\\mu=qF^{\\mu\\nu}</span>",
+    "<span class=\"fl-inline\">K^\\mu=qF^{\\mu\\nu}U_\\nu</span>",
+    "<span class=\"fl-inline\">K^\\mu=qA^\\mu</span>"
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-45",
    "page": 15,
-   "prompt": "<p>Why is <i>K<sup>μ</sup> U<sub>μ</sub>=0</i> for electromagnetic force?</p>",
+   "prompt": "<p>Why does the electromagnetic four-force obey <span class=\"fl-inline\">K^\\mu U_\\mu=0</span>?</p>",
    "choices": [
     "Four-force is zero.",
-    "The field tensor is antisymmetric while <i>U<sub>μ</sub> U<sub>ν</sub></i> is symmetric.",
+    "The field tensor is antisymmetric while <span class=\"fl-inline\">U_\\mu U_\\nu</span> is symmetric.",
     "Four-velocity is null.",
     "Electric power is always zero."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-46",
    "page": 15,
-   "prompt": "<p>What quantity does a magnetic field alone preserve for a particle?</p>",
+   "prompt": "<p>Assuming only the magnetic Lorentz force acts, what is conserved for arbitrary initial velocities and magnetic field directions?</p>",
    "choices": [
     "Its momentum direction.",
     "Its relativistic energy.",
     "Every momentum component.",
     "Its position."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-47",
    "page": 15,
-   "prompt": "<p>How does longitudinal three-force relate to longitudinal acceleration?</p>",
+   "prompt": "<p>For fixed rest mass <span class=\"fl-inline\">m</span>, how does the longitudinal three-force relate to acceleration along the velocity?</p>",
    "choices": [
-    "<i>F<sub>∥</sub> =γ<sub>u</sub>m a<sub>∥</sub></i>",
-    "<i>F<sub>∥</sub> =ma<sub>∥</sub> /γ<sub>u</sub><sup>3</sup></i>",
-    "<i>F<sub>∥</sub> =0</i> at all finite speeds",
-    "<i>F<sub>∥</sub> =γ<sub>u</sub><sup>3</sup>ma<sub>∥</sub></i>"
-   ]
+    "<span class=\"fl-inline\">F_\\parallel=\\gamma_u m a_\\parallel</span>",
+    "<span class=\"fl-inline\">F_\\parallel=ma_\\parallel/\\gamma_u^3</span>",
+    "<span class=\"fl-inline\">F_\\parallel=0</span> at all finite speeds",
+    "<span class=\"fl-inline\">F_\\parallel=\\gamma_u^3ma_\\parallel</span>"
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-48",
    "page": 15,
    "prompt": "<p>How does transverse three-force relate to transverse acceleration?</p>",
    "choices": [
-    "<i>F<sub>⊥</sub> =ma<sub>⊥</sub> /γ<sub>u</sub></i>",
-    "<i>F<sub>⊥</sub> =γ<sub>u</sub>m a<sub>⊥</sub></i>",
-    "<i>F<sub>⊥</sub> =mc<sup>2</sup></i>",
-    "<i>F<sub>⊥</sub> =γ<sub>u</sub><sup>3</sup>ma<sub>⊥</sub></i>"
-   ]
+    "<span class=\"fl-inline\">F_\\perp=ma_\\perp/\\gamma_u</span>",
+    "<span class=\"fl-inline\">F_\\perp=\\gamma_u ma_\\perp</span>",
+    "<span class=\"fl-inline\">F_\\perp=mc^2</span>",
+    "<span class=\"fl-inline\">F_\\perp=\\gamma_u^3ma_\\perp</span>"
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-49",
@@ -579,18 +585,20 @@ Feynman.add('2-26', 'practice', {
     "Timelike worldlines of massive particles.",
     "Only photon worldlines.",
     "Only stationary particles."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-50",
    "page": 16,
-   "prompt": "<p>What additional information is needed to obtain a charged-particle trajectory?</p>",
+   "prompt": "<p>For known mass and charge, what information must accompany the Lorentz-force law to determine the particle's trajectory?</p>",
    "choices": [
     "A rule setting every field to zero.",
     "Only the particle rest mass with no position.",
     "A preferred inertial frame.",
     "Initial conditions and the field evaluated along the worldline."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "FRQ-01",
