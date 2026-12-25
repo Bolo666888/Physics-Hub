@@ -302,7 +302,7 @@ Feynman.add('1-50', 'answers', {
  "MCQ-31": {
   "answer": "C",
   "page": 12,
-  "why": "<p>Projection divides by the cosine norm <i>T/2</i>.</p><p><b>Transfer check.</b> Project a single cosine test function and divide by its norm <i>T/2</i>.</p>",
+  "why": "<p>Multiply the series by <span class=\"fl-inline\">\\cos(n\\omega_0t)</span> and integrate over one period. For <span class=\"fl-inline\">n&gt;0</span> only the matching cosine survives. Its squared norm is <span class=\"fl-inline\">T/2</span>, so</p><span class=\"fl-display\">\\int_0^T f(t)\\cos(n\\omega_0t)\\,dt=\\frac T2a_n.</span><p>Solving gives the factor <span class=\"fl-inline\">2/T</span>. A test input <span class=\"fl-inline\">f(t)=\\cos(n\\omega_0t)</span> then returns <span class=\"fl-inline\">a_n=1</span>.</p>",
   "other": {
    "A": "<p>This is too small by a factor of two for nonzero real harmonics.</p>",
    "B": "<p>This gives the mean times <i>T</i>, not a harmonic coefficient.</p>",
@@ -312,7 +312,7 @@ Feynman.add('1-50', 'answers', {
  "MCQ-32": {
   "answer": "D",
   "page": 12,
-  "why": "<p>Product-to-sum gives nonzero integer-frequency cosines whose full-period averages vanish.</p><p><b>Transfer check.</b> Apply product-to-sum and count the complete cycles of both resulting terms.</p>",
+  "why": "<p>Put <span class=\"fl-inline\">\\theta=\\omega_0t</span>. The product formula gives</p><span class=\"fl-display\">2\\cos(m\\theta)\\cos(n\\theta)</span><span class=\"fl-display\">=\\cos[(m-n)\\theta]+\\cos[(m+n)\\theta].</span><p>For distinct positive indices both terms complete nonzero integer numbers of cycles in <span class=\"fl-inline\">T</span>. Each integrates to zero, so the original product does too.</p>",
   "other": {
    "A": "<p>That is the norm of the constant basis.</p>",
    "B": "<p>This applies when the two cosine indices are equal.</p>",
@@ -322,7 +322,7 @@ Feynman.add('1-50', 'answers', {
  "MCQ-33": {
   "answer": "D",
   "page": 12,
-  "why": "<p>Cosine squared has average one half over an integer number of cycles.</p><p><b>Transfer check.</b> Use <i>cos<sup>2</sup>θ=(1+cos2θ)/2</i> and integrate the constant and oscillatory parts separately.</p>",
+  "why": "<p>The square splits into a constant and a double-frequency part,</p><span class=\"fl-display\">\\cos^2(n\\omega_0t)=\\frac{1+\\cos(2n\\omega_0t)}{2}.</span><p>The constant integrates to <span class=\"fl-inline\">T/2</span>. The cosine completes <span class=\"fl-inline\">2n</span> cycles and contributes zero. This explains the factor of two in the nonzero harmonic coefficient formulas.</p>",
   "other": {
    "A": "<p>A squared real function is nonnegative and not identically zero.</p>",
    "B": "<p>This is twice the correct harmonic norm.</p>",
@@ -332,7 +332,7 @@ Feynman.add('1-50', 'answers', {
  "MCQ-34": {
   "answer": "C",
   "page": 12,
-  "why": "<p>Conjugate-symmetric coefficient pairs make the two-sided exponential sum real.</p><p><b>Transfer check.</b> Reconstruct one positive/negative coefficient pair and verify that its sum is real.</p>",
+  "why": "<p>Conjugate the coefficient integral. The real input stays fixed while the exponential changes sign in its phase,</p><span class=\"fl-display\">c_n^*=\\frac1T\\int_0^T f(t)e^{in\\omega_0t}\\,dt=c_{-n}.</span><p>Thus terms with opposite indices add to <span class=\"fl-inline\">2\\operatorname{Re}(c_ne^{in\\omega_0t})</span>, a real number. The zero-index coefficient is real on its own.</p>",
   "other": {
    "A": "<p>Negative frequencies supply the conjugate partners.</p>",
    "B": "<p>That special relation is not the general reality condition.</p>",
@@ -342,7 +342,7 @@ Feynman.add('1-50', 'answers', {
  "MCQ-35": {
   "answer": "B",
   "page": 13,
-  "why": "<p>For this stated exponential-sign convention and <i>n&gt;0</i>, <i>c<sub>n</sub>=(a<sub>n</sub>-ib<sub>n</sub>)/2=(6+8i)/2</i>.</p><p><b>Transfer check.</b> State the exponential sign convention, compute <i>c<sub>n</sub></i>, and reconstruct the sine sign as a check.</p>",
+  "why": "<p>With the positive exponential in synthesis the positive-index coefficient is</p><span class=\"fl-display\">c_n=\\frac{a_n-ib_n}{2}=\\frac{6+8i}{2}=3+4i.</span><p>The conjugate is <span class=\"fl-inline\">c_{-n}=3-4i</span>. To check the sine sign, put <span class=\"fl-inline\">\\theta=n\\omega_0t</span> and reconstruct the pair,</p><span class=\"fl-display\">2\\operatorname{Re}[(3+4i)e^{i\\theta}]=6\\cos\\theta-8\\sin\\theta.</span>",
   "other": {
    "A": "<p>This omits the factor one half and uses the real coefficients directly.</p>",
    "C": "<p>This would follow from the opposite exponential-sign convention, not the convention stated in the stem.</p>",
@@ -352,7 +352,7 @@ Feynman.add('1-50', 'answers', {
  "MCQ-36": {
   "answer": "A",
   "page": 13,
-  "why": "<p>The limiting value is the average of the one-sided limits, <i>(2+8)/2</i>.</p><p><b>Transfer check.</b> Average the two one-sided limits; an isolated assigned point value is irrelevant.</p>",
+  "why": "<p>At an ordinary jump, the symmetric Fourier partial sums approach the midpoint of the two one-sided limits,</p><span class=\"fl-display\">\\frac{f(t_0^-)+f(t_0^+)}2=\\frac{2+8}{2}=5.</span><p>The value assigned at the jump itself does not enter the coefficient integrals.</p>",
   "other": {
    "B": "<p>The series does not generally choose only the left limit.</p>",
    "C": "<p>The series does not generally choose only the right limit.</p>",
@@ -362,17 +362,17 @@ Feynman.add('1-50', 'answers', {
  "MCQ-37": {
   "answer": "C",
   "page": 13,
-  "why": "<p>A single point has zero measure in every coefficient integral.</p><p><b>Transfer check.</b> Ask whether changing one point changes any integral over a period.</p>",
+  "why": "<p>Each coefficient integrates the function against a bounded sine, cosine or constant. Changing a finite value at one point per period contributes zero area in all of these integrals. This includes the mean. A pulse of finite duration would generally affect the coefficients.</p>",
   "other": {
    "A": "<p>An isolated point contributes no finite area.</p>",
    "B": "<p>The mean is also an integral and is unchanged.</p>",
-   "D": "<p>Point redefinition does not remove periodic structure elsewhere.</p>"
+   "D": "<p>The new value repeats at the same point of every cycle, so <span class=\"fl-inline\">T</span> is still a period.</p>"
   }
  },
  "MCQ-38": {
   "answer": "D",
   "page": 13,
-  "why": "<p>Odd symmetry removes cosines, and half-wave antisymmetry removes even indices.</p><p><b>Transfer check.</b> Use oddness and half-wave antisymmetry as two independent tests, then verify the <i>1/n</i> coefficient decay.</p>",
+  "why": "<p>Odd symmetry eliminates the mean and all cosines. With <span class=\"fl-inline\">+1</span> on the positive half-period, the sine projection is</p><span class=\"fl-display\">b_n=\\frac4T\\int_0^{T/2}\\sin(n\\omega_0t)\\,dt</span><span class=\"fl-display\">=\\frac{2}{n\\pi}[1-(-1)^n].</span><p>Thus even indices vanish as half-wave antisymmetry predicts. The odd coefficients are <span class=\"fl-inline\">4/(n\\pi)</span> and decrease as <span class=\"fl-inline\">1/n</span>.</p>",
   "other": {
    "A": "<p>This conflicts with both parity and half-wave symmetry.</p>",
    "B": "<p>Coefficients decay as <i>1/n</i> and even ones vanish.</p>",
@@ -382,17 +382,17 @@ Feynman.add('1-50', 'answers', {
  "MCQ-39": {
   "answer": "B",
   "page": 14,
-  "why": "<p>Partial sums converge in mean square and away from the jump, while the peak overshoot fraction persists.</p><p><b>Transfer check.</b> Track overshoot height and ringing width separately as the cutoff increases.</p>",
+  "why": "<p>Near a jump the largest peak moves closer to the discontinuity as higher harmonics are added. Its height above the upper plateau approaches about <span class=\"fl-inline\">8.95\\%</span> of the jump. For a jump from <span class=\"fl-inline\">-1</span> to <span class=\"fl-inline\">+1</span> the limiting peak is about <span class=\"fl-inline\">1.179</span>. The shrinking width allows the integrated squared error to fall even as that peak persists.</p>",
   "other": {
    "A": "<p>The overshoot approaches a finite fraction of jump height.</p>",
    "C": "<p>No finite continuous sum reproduces an exact jump.</p>",
-   "D": "<p>Truncation does not change the fundamental period.</p>"
+   "D": "<p>The partial sums use harmonics of the same base frequency. Adding terms changes the resolution near the jump.</p>"
   }
  },
  "MCQ-40": {
   "answer": "A",
   "page": 14,
-  "why": "<p>The cosine coefficient is proportional to <i>sin(nπ D)</i>.</p><p><b>Transfer check.</b> Set the sine factor in the pulse coefficient to zero and solve the resulting integer condition.</p>",
+  "why": "<p>A centered pulse of height <span class=\"fl-inline\">A</span> occupies <span class=\"fl-inline\">-DT/2&lt;t&lt;DT/2</span>. For <span class=\"fl-inline\">n&gt;0</span>, integrating the cosine over the pulse gives</p><span class=\"fl-display\">a_n=\\frac{2A}{n\\pi}\\sin(n\\pi D).</span><p>This vanishes when <span class=\"fl-inline\">nD</span> is an integer. For <span class=\"fl-inline\">D=1/3</span> the missing indices are <span class=\"fl-inline\">3,6,9,\\ldots</span>. The mean <span class=\"fl-inline\">AD</span> is separate, and the sines vanish by even symmetry.</p>",
   "other": {
    "B": "<p>Positive index and duty cycle do not satisfy this and it does not follow from the sine.</p>",
    "C": "<p>Zeros recur at all integer values of <i>nD</i>.</p>",

@@ -363,90 +363,98 @@ Feynman.add('1-50', 'practice', {
   {
    "id": "MCQ-31",
    "page": 10,
-   "prompt": "<p>The coefficient formula for <i>a<sub>n</sub></i> in this chapter's convention is</p>",
+   "prompt": "<p>In a real Fourier series with terms <span class=\"fl-inline\">a_n\\cos(n\\omega_0t)+b_n\\sin(n\\omega_0t)</span> and <span class=\"fl-inline\">\\omega_0=2\\pi/T</span>, which expression gives <span class=\"fl-inline\">a_n</span> for <span class=\"fl-inline\">n&gt;0</span>?</p>",
    "choices": [
-    "<i>(1)/(T)∫<sub>0</sub><sup>T</sup> f(t)cos(nω<sub>0</sub>t) dt</i>",
-    "<i>∫<sub>0</sub><sup>T</sup> f(t) dt</i>",
-    "<i>(2)/(T)∫<sub>0</sub><sup>T</sup> f(t)cos(nω<sub>0</sub>t) dt</i>",
-    "<i>(2)/(T)∫<sub>0</sub><sup>T</sup> f<sup>2</sup>(t) dt</i>"
-   ]
+    "<span class=\"fl-inline\">\\frac1T\\int_0^T f(t)\\cos(n\\omega_0t)\\,dt</span>",
+    "<span class=\"fl-inline\">\\int_0^T f(t)\\,dt</span>",
+    "<span class=\"fl-inline\">\\frac2T\\int_0^T f(t)\\cos(n\\omega_0t)\\,dt</span>",
+    "<span class=\"fl-inline\">\\frac2T\\int_0^T f^2(t)\\,dt</span>"
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-32",
    "page": 10,
-   "prompt": "<p>For distinct positive integers <i>m≠ n</i>, the full-period integral of <i>cos mω<sub>0</sub>tcos nω<sub>0</sub>t</i> is</p>",
+   "prompt": "<p>For <span class=\"fl-inline\">\\omega_0=2\\pi/T</span> and distinct positive integers <span class=\"fl-inline\">m,n</span>, what is <span class=\"fl-inline\">\\int_0^T\\cos(m\\omega_0t)\\cos(n\\omega_0t)\\,dt</span>?</p>",
    "choices": [
     "<i>T</i>",
     "<i>T/2</i>",
     "<i>mnT</i>",
     "zero"
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-33",
    "page": 10,
-   "prompt": "<p>For a positive integer <i>n</i>, <i>∫<sub>0</sub><sup>T</sup>cos<sup>2</sup>(nω<sub>0</sub>t) dt</i> equals</p>",
+   "prompt": "<p>For <span class=\"fl-inline\">\\omega_0=2\\pi/T</span> and a positive integer <span class=\"fl-inline\">n</span>, evaluate <span class=\"fl-inline\">\\int_0^T\\cos^2(n\\omega_0t)\\,dt</span>.</p>",
    "choices": [
     "zero",
     "<i>T</i>",
     "<i>2T</i>",
     "<i>T/2</i>"
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-34",
    "page": 10,
-   "prompt": "<p>For a real waveform with complex Fourier coefficients <i>c<sub>n</sub></i>, reality requires</p>",
+   "prompt": "<p>Which relation must the complex Fourier coefficients of a real waveform satisfy?</p>",
    "choices": [
-    "<i>c<sub>-n</sub>=0</i> for all <i>n</i>",
-    "<i>c<sub>-n</sub>=-c<sub>n</sub></i> always",
-    "<i>c<sub>-n</sub>=c<sub>n</sub><sup>*</sup></i>",
-    "<i>c<sub>n</sub></i> must all be positive real numbers"
-   ]
+    "<span class=\"fl-inline\">c_{-n}=0</span> for all <span class=\"fl-inline\">n</span>",
+    "<span class=\"fl-inline\">c_{-n}=-c_n</span> always",
+    "<span class=\"fl-inline\">c_{-n}=c_n^*</span>",
+    "All <span class=\"fl-inline\">c_n</span> must be positive real numbers"
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-35",
    "page": 11,
-   "prompt": "<p>In the two-sided convention <i>f(t)=Σ<sub>k=-∞</sub><sup>∞</sup>c<sub>k</sub></i><span class=\"fl-inline\">e^{ik\\omega_0 t}</span>, if <i>a<sub>n</sub>=6</i> and <i>b<sub>n</sub>=-8</i>, the positive-index coefficient is</p>",
+   "prompt": "<p>In <span class=\"fl-inline\">f(t)=\\sum_{k=-\\infty}^{\\infty}c_ke^{ik\\omega_0t}</span>, a real harmonic has cosine coefficient <span class=\"fl-inline\">a_n=6</span> and sine coefficient <span class=\"fl-inline\">b_n=-8</span>. What is <span class=\"fl-inline\">c_n</span> for <span class=\"fl-inline\">n&gt;0</span>?</p>",
    "choices": [
-    "<i>6-8i</i>",
-    "<i>c<sub>n</sub>=3+4i</i>",
-    "<i>3-4i</i>",
-    "<i>10</i>"
-   ]
+    "<span class=\"fl-inline\">6-8i</span>",
+    "<span class=\"fl-inline\">3+4i</span>",
+    "<span class=\"fl-inline\">3-4i</span>",
+    "<span class=\"fl-inline\">10</span>"
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-36",
    "page": 11,
-   "prompt": "<p>At a jump from <i>2</i> to <i>8</i>, the Fourier series converges at the jump to</p>",
+   "prompt": "<p>For a piecewise smooth periodic signal with a jump from <span class=\"fl-inline\">2</span> to <span class=\"fl-inline\">8</span>, what value does its Fourier series approach at the jump?</p>",
    "choices": [
     "<i>5</i>",
     "<i>2</i>",
     "<i>8</i>",
     "<i>10</i>"
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-37",
    "page": 11,
-   "prompt": "<p>Changing a periodic function's value at one isolated time</p>",
+   "prompt": "<p>A periodic function is redefined at one isolated point of each period, using the same new finite value each time. How does this affect its Fourier coefficients?</p>",
    "choices": [
-    "changes every coefficient equally",
-    "changes only the mean",
-    "does not change any Fourier coefficient",
-    "makes the period infinite"
-   ]
+    "It changes every coefficient equally",
+    "It changes only the mean",
+    "It leaves all Fourier coefficients unchanged",
+    "It makes the period infinite"
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-38",
    "page": 11,
-   "prompt": "<p>The odd unit square wave contains</p>",
+   "prompt": "<p>A periodic square wave is <span class=\"fl-inline\">+1</span> on <span class=\"fl-inline\">0&lt;t&lt;T/2</span> and <span class=\"fl-inline\">-1</span> on <span class=\"fl-inline\">-T/2&lt;t&lt;0</span>. Which terms occur in its real Fourier series?</p>",
    "choices": [
     "only even cosine harmonics",
     "every harmonic with equal amplitude",
     "only a constant term",
-    "only odd sine harmonics with amplitudes <i>4/(nπ)</i>"
-   ]
+    "only odd sine harmonics with amplitudes <span class=\"fl-inline\">4/(n\\pi)</span>"
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-39",
@@ -457,18 +465,20 @@ Feynman.add('1-50', 'practice', {
     "narrows the ringing region but leaves a limiting fractional overshoot",
     "eliminates all ringing after a fixed number of terms",
     "changes the series period"
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-40",
    "page": 12,
-   "prompt": "<p>A centered rectangular pulse train with duty cycle <i>D</i> has coefficient zeros when</p>",
+   "prompt": "<p>A pulse train of period <span class=\"fl-inline\">T</span> is centered at zero, has nonzero height during a fraction <span class=\"fl-inline\">0&lt;D&lt;1</span> of each period and is zero otherwise. For <span class=\"fl-inline\">n&gt;0</span>, when is its cosine coefficient <span class=\"fl-inline\">a_n</span> zero?</p>",
    "choices": [
-    "<i>nD</i> is an integer",
-    "<i>n+D=0</i>",
-    "<i>n=D</i> only",
-    "<i>n/D</i> is irrational"
-   ]
+    "<span class=\"fl-inline\">nD</span> is an integer",
+    "<span class=\"fl-inline\">n+D=0</span>",
+    "<span class=\"fl-inline\">n=D</span> only",
+    "<span class=\"fl-inline\">n/D</span> is irrational"
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-41",
