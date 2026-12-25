@@ -305,22 +305,22 @@ Feynman.add('2-33', 'lessons', [
   "page": 14,
   "groups": [
    {
-    "body": "<p><b>Problem.</b> Derive refraction for a stationary flat interface.</p><p><b>Plan.</b> Equate frequency and tangential wave number.</p><p><b>Solution.</b> <i>k<sub>1</sub>sinθ<sub>i</sub>=k<sub>2</sub>sinθ<sub>t</sub></i>, so <i>n<sub>1</sub>sinθ<sub>i</sub>=n<sub>2</sub>sinθ<sub>t</sub></i>.</p><p><b>Interpretation.</b> Translation symmetry along the surface determines the law.</p><p><b>Verification.</b> Frequency cancels because it is common.</p><p><b>Extension.</b> Use complex normal wave number for an absorbing second medium.</p>",
+    "body": "<p><b>Problem.</b> Derive refraction at a stationary, uniform plane interface. What quantity can become complex if the transmitted medium absorbs?</p><p><b>Solution.</b> Put the boundary at <span class=\"fl-inline\">z=0</span>. At every point on it the phase has the form <span class=\"fl-inline\">\\mathbf k_\\parallel\\cdot\\mathbf r_\\parallel-\\omega t</span>. The boundary conditions must hold for all times and positions along the plane, so both <span class=\"fl-inline\">\\omega</span> and <span class=\"fl-inline\">\\mathbf k_\\parallel</span> match.</p><span class=\"fl-display\">k_1\\sin\\theta_i=k_2\\sin\\theta_t\\quad\\Longrightarrow\\quad n_1\\sin\\theta_i=n_2\\sin\\theta_t,</span><p>using <span class=\"fl-inline\">k_j=n_j\\omega/c</span> and angles from the normal.</p><p><b>Extension.</b> For an absorbing second medium solve <span class=\"fl-inline\">k_{2z}^2=(\\widetilde n_2\\omega/c)^2-k_\\parallel^2</span>. With <span class=\"fl-inline\">e^{i(k_{2z}z-\\omega t)}</span> in <span class=\"fl-inline\">z&gt;0</span>, choose the root with positive imaginary part for decay.</p>",
     "heading": "Worked Example 1 - Snell from phase matching",
     "kind": "example"
    },
    {
-    "body": "<p><b>Problem.</b> Find the reflected normal wave-number component.</p><p><b>Plan.</b> Keep tangential phase and the medium-one dispersion relation.</p><p><b>Solution.</b> <i>k <sub>∥ r</sub>=k <sub>∥ i</sub></i> and <i>k <sub>⊥ r</sub>=-k <sub>⊥ i</sub></i>, hence <i>θ<sub>r</sub>=θ<sub>i</sub></i>.</p><p><b>Interpretation.</b> The sign selects an outgoing rather than a second incoming wave.</p><p><b>Verification.</b> Both wave vectors have equal magnitude.</p><p><b>Extension.</b> Reverse the chosen surface normal.</p>",
+    "body": "<p><b>Problem.</b> Find the reflected normal wave number for a lossless isotropic incident medium.</p><p><b>Solution.</b> Tangential phase matching fixes <span class=\"fl-inline\">\\mathbf k_{\\parallel r}=\\mathbf k_{\\parallel i}</span>. The incident and reflected waves have the same frequency in the same medium, so</p><span class=\"fl-display\">k_{rz}^2=k_1^2-k_\\parallel^2=k_{iz}^2.</span><p>The wave traveling back into the incident medium has <span class=\"fl-inline\">k_{rz}=-k_{iz}</span>. With unchanged tangential component, the two angles to the normal line are equal.</p><p><b>Check.</b> Reversing the chosen normal reverses both signed normal components. The relation <span class=\"fl-inline\">k_{rz}=-k_{iz}</span> survives that change of coordinates.</p>",
     "heading": "Worked Example 2 - Reflection angle",
     "kind": "example"
    },
    {
-    "body": "<p><b>Problem.</b> Find <b><i>B</i></b> from a known <b><i>E</i></b> and <b><i>k</i></b>.</p><p><b>Plan.</b> Apply Maxwell-Faraday in phasor form.</p><p><b>Solution.</b> <b><i>B</i></b> <i>=</i> <b><i>k</i></b> <i>×</i> <b><i>E</i></b> <i>/ω</i>.</p><p><b>Interpretation.</b> The cross product fixes direction and relative amplitude.</p><p><b>Verification.</b> <b><i>B</i></b> is perpendicular to both <b><i>k</i></b> and <b><i>E</i></b>.</p><p><b>Extension.</b> Explain what changes in an anisotropic mode.</p>",
+    "body": "<p><b>Problem.</b> Given a plane wave’s electric phasor <span class=\"fl-inline\">\\mathbf E</span>, wave vector <span class=\"fl-inline\">\\mathbf k</span> and nonzero frequency <span class=\"fl-inline\">\\omega</span>, determine its magnetic phasor.</p><p><b>Solution.</b> For <span class=\"fl-inline\">e^{i(\\mathbf k\\cdot\\mathbf r-\\omega t)}</span>, substitute <span class=\"fl-inline\">i\\mathbf k</span> for the spatial derivative and <span class=\"fl-inline\">-i\\omega</span> for the time derivative in Faraday’s law.</p><span class=\"fl-display\">i\\mathbf k\\times\\mathbf E=i\\omega\\mathbf B,\\qquad \\mathbf B=\\frac{\\mathbf k\\times\\mathbf E}{\\omega}.</span><p>For <span class=\"fl-inline\">\\mathbf k=k\\hat{\\mathbf z}</span> and <span class=\"fl-inline\">\\mathbf E=E\\hat{\\mathbf x}</span> this gives <span class=\"fl-inline\">\\mathbf B=(kE/\\omega)\\hat{\\mathbf y}</span>.</p><p><b>Extension.</b> The same equation holds in an anisotropic medium. In a source-free bulk mode it is <span class=\"fl-inline\">\\mathbf D</span> that must be transverse. Any component of <span class=\"fl-inline\">\\mathbf E</span> along <span class=\"fl-inline\">\\mathbf k</span> drops out of the cross product.</p>",
     "heading": "Worked Example 3 - Magnetic field of a plane wave",
     "kind": "example"
    },
    {
-    "body": "<p><b>Problem.</b> Light goes from <i>n<sub>1</sub>=1</i> to <i>n<sub>2</sub>=1.5</i>.</p><p><b>Plan.</b> Use the real normal-incidence formula.</p><p><b>Solution.</b> <i>R=[(1-1.5)/(1+1.5)]<sup>2</sup>=0.04</i>.</p><p><b>Interpretation.</b> About four percent of normal incident power reflects at one bare air-glass surface.</p><p><b>Verification.</b> The result lies between zero and one.</p><p><b>Extension.</b> Estimate two-surface loss without interference.</p>",
+    "body": "<p><b>Problem.</b> Find the normal-incidence reflectance of a bare air–glass interface with <span class=\"fl-inline\">n_1=1</span> and <span class=\"fl-inline\">n_2=1.5</span>. Estimate transmission through a lossless parallel plate with no coherent interference.</p><p><b>Solution.</b> In a common tangential electric basis the single-interface amplitude and reflectance are</p><span class=\"fl-display\">r=\\frac{1-1.5}{1+1.5}=-0.2,\\qquad R=|r|^2=0.04.</span><p>Each surface transmits 96% of the incident power. The direct beam through two surfaces carries <span class=\"fl-inline\">0.96^2=0.9216</span> of the input, a loss of <span class=\"fl-inline\">7.84\\%</span> from that beam.</p><p><b>Check.</b> If the detector also collects the incoherent internal reflections, each round trip contributes a factor <span class=\"fl-inline\">R^2</span>. Total transmission is <span class=\"fl-inline\">(1-R)^2/(1-R^2)=12/13\\simeq92.31\\%</span>.</p>",
     "heading": "Worked Example 4 - Normal-incidence reflectance",
     "kind": "example"
    },
@@ -365,16 +365,16 @@ Feynman.add('2-33', 'lessons', [
     "kind": "example"
    },
    {
-    "body": "<p><b>Question.</b> What is conserved parallel to a uniform interface?</p>",
+    "body": "<p><b>Question.</b> What phase information is conserved at a stationary, uniform plane interface?</p>",
     "heading": "Concept Check 1",
     "kind": "check",
-    "answer": "<p><b>Answer.</b> Frequency and tangential wave vector are shared by incident, reflected, and transmitted waves.</p>"
+    "answer": "<p><b>Answer.</b> The same <span class=\"fl-inline\">\\omega</span> and tangential <span class=\"fl-inline\">\\mathbf k_\\parallel</span> occur in every wave. Otherwise their phases would drift apart in time or along the boundary, preventing matching at every point.</p>"
    },
    {
     "body": "<p><b>Question.</b> Are all field components continuous?</p>",
     "heading": "Concept Check 2",
     "kind": "check",
-    "answer": "<p><b>Answer.</b> No. With no free sheets, tangential <i>E</i> and <i>H</i>, normal <i>D</i>, and normal <i>B</i> obey the continuity laws.</p>"
+    "answer": "<p><b>Answer.</b> No. Without free sheets, tangential <span class=\"fl-inline\">\\mathbf E,\\mathbf H</span> and normal <span class=\"fl-inline\">\\mathbf D,\\mathbf B</span> are continuous. A change of permittivity can still change normal <span class=\"fl-inline\">\\mathbf E</span> even when normal <span class=\"fl-inline\">\\mathbf D</span> agrees.</p>"
    },
    {
     "body": "<p><b>Question.</b> Why is <i>T≠|t|<sup>2</sup></i> in general?</p>",
