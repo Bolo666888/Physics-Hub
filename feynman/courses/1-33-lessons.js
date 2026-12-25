@@ -174,12 +174,12 @@ Feynman.add('1-33', 'lessons', [
     "heading": "Why the rotation is half the phase difference"
    },
    {
-    "body": "<p><b>Problem.</b> A solution has specific rotation <i>52.0°</i> per <i>dm</i> per <i>g mL<sup>−1</sup></i>, concentration <i>0.200 g mL<sup>−1</sup></i>, and length <i>2.00 dm</i>. Find rotation.</p><p><b>Solution.</b></p><span class=\"fl-display\">\\theta =(52.0^\\circ )(2.00)(0.200)=20.8^\\circ</span><p><b>Reasonableness check.</b> Doubling path or concentration would double the rotation in this model.</p>",
+    "body": "<p><b>Problem.</b> A solution has specific rotation <i>52.0°</i> per <i>dm</i> per <i>g mL<sup>−1</sup></i>, concentration <i>0.200 g mL<sup>−1</sup></i>, and length <i>2.00 dm</i>. Find rotation.</p><p><b>Solution.</b> In the linear regime the angle obeys <span class=\"fl-inline\">\\theta=[\\alpha]\\,\\ell c</span>, where <span class=\"fl-inline\">[\\alpha]</span> is the specific rotation. The quoted length is already in decimeters and the concentration in grams per milliliter. Their units cancel the corresponding factors in the specific rotation.</p><span class=\"fl-display\">\\theta =(52.0^\\circ )(2.00)(0.200)=20.8^\\circ</span><p>The positive sign is inherited from the given specific rotation. At fixed wavelength and temperature this model predicts twice the angle for twice the path length or twice the concentration.</p>",
     "heading": "Worked Example 12 - Solution rotation",
     "kind": "example"
    },
    {
-    "body": "<p><b>Problem.</b> Let <i>n<sub>+</sub>-n<sub>-</sub>=1.00×10<sup>−5</sup></i>, <i>L=0.100 m</i>, and <i>λ<sub>0</sub>=500 nm</i>. Find linear-polarization rotation.</p><p><b>Solution.</b></p><span class=\"fl-display\">\\theta =\\frac{\\pi(1.00\\times10^{-5})(0.100)}{500\\times10^{-9}}=2\\pi\\ \\mathrm{rad}=360^\\circ</span><p>The output orientation is equivalent to the input after one full turn.</p><p><b>Reasonableness check.</b> Relative circular phase is <i>4π</i>, twice the linear-angle rotation.</p>",
+    "body": "<p><b>Problem.</b> Let <i>n<sub>+</sub>-n<sub>-</sub>=1.00×10<sup>−5</sup></i>, <i>L=0.100 m</i>, and <i>λ<sub>0</sub>=500 nm</i>. Find linear-polarization rotation.</p><p><b>Solution.</b> Write the linear input as equal circular components. The index difference makes one component accumulate an extra phase <span class=\"fl-inline\">\\Delta\\phi=2\\pi(n_+-n_-)L/\\lambda_0</span>. Their resultant lies along their bisector, so the rotation is half this phase difference under the chosen sign convention.</p><span class=\"fl-display\">\\theta =\\frac{\\pi(1.00\\times10^{-5})(0.100)}{500\\times10^{-9}}=2\\pi\\ \\mathrm{rad}=360^\\circ</span><p>The relative phase is <span class=\"fl-inline\">4\\pi</span> and the linear polarization has turned through <span class=\"fl-inline\">2\\pi</span>. A single analyzer reading cannot distinguish this accumulated rotation from zero rotation because the output axes coincide.</p>",
     "heading": "Worked Example 13 - Circular birefringence",
     "kind": "example"
    },
@@ -207,7 +207,7 @@ Feynman.add('1-33', 'lessons', [
     "major": true
    },
    {
-    "body": "<p><b>Problem.</b> Find single-surface normal-incidence reflectance from air to glass <i>n=1.50</i>.</p><p><b>Solution.</b></p><span class=\"fl-display\">R=\\left(\\frac{1.50-1.00}{1.50+1.00}\\right)^2=0.0400</span><p>Four percent of incident power is reflected at one ideal interface.</p><p><b>Reasonableness check.</b> Equal indices would give zero.</p>",
+    "body": "<p><b>Problem.</b> Find single-surface normal-incidence reflectance from air to glass <i>n=1.50</i>.</p><p><b>Solution.</b> At normal incidence the electric-field reflection coefficient is <span class=\"fl-inline\">r=(n_1-n_2)/(n_1+n_2)</span>. For light coming from air, <span class=\"fl-inline\">r=-0.200</span>. The negative sign indicates phase reversal. The reflected wave travels in the original medium, so the fraction of incident power reflected is <span class=\"fl-inline\">|r|^2</span>.</p><span class=\"fl-display\">R=\\left(\\frac{1.50-1.00}{1.50+1.00}\\right)^2=0.0400</span><p>Four percent is reflected at this single ideal interface. Equal indices would make the numerator zero and remove reflection.</p>",
     "heading": "Worked Example 14 - Normal glass reflection",
     "kind": "example"
    },
@@ -217,7 +217,7 @@ Feynman.add('1-33', 'lessons', [
     "major": true
    },
    {
-    "body": "<p><b>Problem.</b> Find air-to-glass Brewster angle for <i>n<sub>2</sub>=1.50</i>.</p><p><b>Solution.</b></p><span class=\"fl-display\">i_B=\\tan^{-1}(1.50)=56.3^\\circ ,\\quad  r_B=33.7^\\circ</span><p>Their sum is <i>90.0°</i>.</p><p><b>Reasonableness check.</b> The incident angle exceeds <i>45°</i> because the second medium has higher index.</p>",
+    "body": "<p><b>Problem.</b> Find air-to-glass Brewster angle for <i>n<sub>2</sub>=1.50</i>.</p><p><b>Solution.</b> At the Brewster angle the reflected and refracted rays are perpendicular, giving <span class=\"fl-inline\">r_B=90^\\circ-i_B</span>. Substituting <span class=\"fl-inline\">\\sin r_B=\\cos i_B</span> into Snell’s law gives <span class=\"fl-inline\">n_1\\sin i_B=n_2\\cos i_B</span>. Divide by <span class=\"fl-inline\">n_1\\cos i_B</span> to find <span class=\"fl-inline\">\\tan i_B=n_2/n_1</span>.</p><span class=\"fl-display\">i_B=\\tan^{-1}(1.50)=56.3^\\circ ,\\quad  r_B=33.7^\\circ</span><p>The incidence angle exceeds <span class=\"fl-inline\">45^\\circ</span> because the second index is larger. For this ideal interface the reflected component polarized in the plane of incidence vanishes at this angle.</p>",
     "heading": "Worked Example 15 - Brewster angle for glass",
     "kind": "example"
    },
@@ -227,7 +227,7 @@ Feynman.add('1-33', 'lessons', [
     "kind": "example"
    },
    {
-    "body": "<p><b>Problem.</b> Using the preceding <i>45°</i> values, find reflectance for unpolarized light.</p><p><b>Solution.</b> Equal incoherent s and p intensities give</p><span class=\"fl-display\">R_u=\\frac{R_s+R_p}2=\\frac{0.0920+0.00847}2=0.0502</span><p><b>Reasonableness check.</b> The result lies between the two component reflectances.</p>",
+    "body": "<p><b>Problem.</b> Unpolarized light reaches an air–glass interface at <span class=\"fl-inline\">45^\\circ</span>. Given <span class=\"fl-inline\">R_s=0.0920</span> and <span class=\"fl-inline\">R_p=0.00847</span>, what fraction of the incident power is reflected?</p><p><b>Solution.</b> Split the incident intensity <span class=\"fl-inline\">I_0</span> equally between the two orthogonal polarizations. Their reflected intensities are <span class=\"fl-inline\">R_s I_0/2</span> and <span class=\"fl-inline\">R_p I_0/2</span>. Add these intensities and divide by <span class=\"fl-inline\">I_0</span>.</p><span class=\"fl-display\">R_u=\\frac{R_s+R_p}2=\\frac{0.0920+0.00847}2=0.0502</span><p>The reflected fraction is about <span class=\"fl-inline\">5.02\\%</span>, between the two component reflectances. Most of that reflected light is in the <span class=\"fl-inline\">s</span> component because its reflectance is much larger.</p>",
     "heading": "Worked Example 17 - Unpolarized reflected fraction",
     "kind": "example"
    },
@@ -270,7 +270,7 @@ Feynman.add('1-33', 'lessons', [
     "major": true
    },
    {
-    "body": "<p><b>Problem.</b> A circularly polarized pulse has energy <i>2.00 mJ</i> at frequency <i>5.00×10<sup>14</sup> Hz</i>. Find its spin angular momentum magnitude.</p><p><b>Solution.</b> <i>ω=2π f=3.142×10<sup>15</sup> rad s<sup>−1</sup></i>, so</p><span class=\"fl-display\">L=\\frac{2.00\\times10^{-3}}{3.142\\times10^{15}}=6.37\\times10^{-19}\\ \\mathrm{J\\,s}</span><p><b>Reasonableness check.</b> Dividing by <i>ℏ</i> gives about <i>6.04×10<sup>15</sup></i> photon spin quanta, consistent with pulse photon count <i>U/(hf)</i>.</p>",
+    "body": "<p><b>Problem.</b> A circularly polarized pulse has energy <i>2.00 mJ</i> at frequency <i>5.00×10<sup>14</sup> Hz</i>. Find its spin angular momentum magnitude.</p><p><b>Solution.</b> Each photon has energy <span class=\"fl-inline\">hf</span> and contributes spin magnitude <span class=\"fl-inline\">\\hbar</span> along the beam, with the same sign for every photon of a given circular polarization. The photon count is <span class=\"fl-inline\">N=U/(hf)</span>, so</p><span class=\"fl-display\">|L|=N\\hbar=\\frac{U}{2\\pi f}=\\frac{U}{\\omega}.</span><p>Convert the pulse energy from millijoules to joules and use <span class=\"fl-inline\">\\omega=2\\pi f\\approx3.142\\times10^{15}\\,\\mathrm{rad/s}</span>.</p><span class=\"fl-display\">L=\\frac{2.00\\times10^{-3}}{3.142\\times10^{15}}=6.37\\times10^{-19}\\ \\mathrm{J\\,s}</span><p>Dividing by <span class=\"fl-inline\">\\hbar</span> gives about <span class=\"fl-inline\">6.04\\times10^{15}</span> spin quanta, consistent with the photon count. Reversing the circular polarization reverses the axial angular momentum.</p>",
     "heading": "Worked Example 20 - Photon angular momentum",
     "kind": "example"
    },
