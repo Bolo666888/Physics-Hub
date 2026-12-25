@@ -5,66 +5,72 @@ Feynman.add('3-01', 'practice', {
    "page": 4,
    "prompt": "<p>An atomic detector gives one localized spot per trial, while thousands of identical preparations build a reproducible nonuniform histogram. Which interpretation accounts for both observations?</p>",
    "choices": [
-    "The Atomic mechanics detector uncovers one pre-existing classical route, so changing the measurement leaves that route and every count unchanged, for this experiment's declared coherent alternatives.",
-    "Atomic mechanics joins event-like detections and wave-like combination rules, under the stated preparation and detector settings.",
-    "All alternatives in Atomic mechanics are exclusive ordinary events, so their probabilities must be added before any relative phase is retained, within the approximation named in the question.",
-    "The Atomic mechanics relation is only notation and cannot be tested through the stated application: This framework organizes atomic spectra, electron diffraction, spin filters, tunneling, and every later chapter."
-   ]
+    "The most frequent bin must receive every hit on the next run.",
+    "Individual hits are localized, while amplitudes determine the probabilities sampled by repeated trials.",
+    "Each atom deposits a fraction of a hit in every occupied bin.",
+    "Localized hits prove that all possible routes must be combined as exclusive classical events."
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-02",
    "page": 4,
-   "prompt": "<p>A normalized atomic state assigns complex components <i>ψ<sub>a</sub></i> to the exhaustive outcomes of one detector. Which relation converts those components into predicted frequencies?</p>",
+   "prompt": "<p>A normalized state has complex components <span class=\"fl-inline\">\\psi_a</span> in an orthonormal detector basis with exhaustive outcomes. Which rule predicts their relative frequencies?</p>",
    "choices": [
-    "<i>P(a|P,M)=|ψ<sub>a</sub>|<sup>2</sup>, Σ<sub>a</sub> P(a)=1</i>",
-    "For Atomic mechanics, square each route separately, add those probabilities, and attach an arbitrary phase only after the addition.",
-    "Treat every relative phase in Atomic mechanics as one unobservable global phase and delete all cross terms from the prediction.",
-    "Replace the prepared Atomic mechanics state by simultaneous sharp classical values for every quantity, regardless of the apparatus."
-   ]
+    "<span class=\"fl-inline\">P(a)=|\\psi_a|^2</span> and <span class=\"fl-inline\">\\sum_aP(a)=1</span>",
+    "<span class=\"fl-inline\">P(a)=\\psi_a</span>",
+    "<span class=\"fl-inline\">P(a)=\\psi_a^2</span>",
+    "<span class=\"fl-inline\">P(a)=|\\psi_a|</span> without further normalization"
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-03",
    "page": 4,
    "prompt": "<p>Repeated atomic trials have stable relative frequencies but need not repeat the same outcome. Which reasoning step introduces phase without sacrificing nonnegative normalized probabilities?</p>",
    "choices": [
-    "In Atomic mechanics, convert every branch to a probability before deciding whether the apparatus leaves the alternatives distinguishable, for the complete recorded event in this run.",
-    "Delete the complex conjugate in the Atomic mechanics absolute square so that no two phase signs can cancel, under the stated preparation and detector settings.",
-    "Begin with an operational fact: similarly prepared atoms do not always yield the same result for every measurement, yet their long-run frequencies are stable.",
-    "Infer the unmeasured Atomic mechanics result from the outcome a different, incompatible apparatus would have recorded, for this experiment's declared coherent alternatives."
-   ]
+    "Assign a complex probability to each observed frequency.",
+    "Replace every amplitude by its magnitude before combining routes.",
+    "Combine coherent amplitudes, then take absolute squares for the normalized detector outcomes.",
+    "Square each complex sum without taking its conjugate."
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-04",
    "page": 5,
-   "prompt": "<p>With both bullet slits open, route 1 occurs with weight <i>w<sub>1</sub></i> and route 2 with <i>w<sub>2</sub></i>. The impact curves overlap strongly. What should the accumulated classical histogram look like?</p>",
+   "prompt": "<p>A classical bullet experiment has route fractions <span class=\"fl-inline\">w_1,w_2</span> and broad, strongly overlapping conditional impact curves. With both openings available, what should the accumulated histogram look like?</p>",
    "choices": [
-    "The impacts are discrete lumps and the accumulated histogram is a sum of two broad humps, for the complete recorded event in this run.",
-    "The An experiment with bullets detector uncovers one pre-existing classical route, so changing the measurement leaves that route and every count unchanged, under the stated preparation and detector settings.",
-    "All alternatives in An experiment with bullets are exclusive ordinary events, so their probabilities must be added before any relative phase is retained, for this experiment's declared coherent alternatives.",
-    "Opening both bullet routes creates destructive interference, so the histogram can fall below both route-conditioned curves even though no phase is assigned."
-   ]
+    "Individual hits build a weighted sum of the two impact curves.",
+    "Overlap cancels the counts wherever the two curves are equal.",
+    "There must be exactly two distinct peaks regardless of the overlap.",
+    "Only the curve for the more probable route remains."
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-05",
    "page": 5,
-   "prompt": "<p>The conditional bullet densities <i>q<sub>1</sub></i> and <i>q<sub>2</sub></i> each integrate to one, and <i>w<sub>1</sub>+w<sub>2</sub>=1</i>. Which expression is the normalized both-open density?</p>",
+   "prompt": "<p>The classical bullet densities <span class=\"fl-inline\">q_1</span> and <span class=\"fl-inline\">q_2</span> conditional on their routes each integrate to one. Route fractions satisfy <span class=\"fl-inline\">w_1+w_2=1</span>. Which expression gives the both-open density for arbitrary fractions?</p>",
    "choices": [
-    "For An experiment with bullets, square each route separately, add those probabilities, and attach an arbitrary phase only after the addition.",
-    "Treat every relative phase in An experiment with bullets as one unobservable global phase and delete all cross terms from the prediction.",
-    "<i>P<sub>12</sub>(x)=P<sub>1</sub>(x)+P<sub>2</sub>(x)=w<sub>1</sub>q<sub>1</sub>(x)+w<sub>2</sub>q<sub>2</sub>(x), w<sub>1</sub>+w<sub>2</sub>=1</i>, under the stated preparation and detector settings.",
-    "Replace the prepared An experiment with bullets state by simultaneous sharp classical values for every quantity, regardless of the apparatus."
-   ]
+    "<span class=\"fl-inline\">q_1(x)+q_2(x)</span>",
+    "<span class=\"fl-inline\">[q_1(x)+q_2(x)]/2</span>",
+    "<span class=\"fl-inline\">w_1q_1(x)+w_2q_2(x)</span>",
+    "<span class=\"fl-inline\">w_1w_2q_1(x)q_2(x)</span>"
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-06",
    "page": 5,
    "prompt": "<p>A bullet lands in a small screen bin after using exactly one of two openings. Which argument derives the bin probability without inventing an interference phase?</p>",
    "choices": [
-    "In An experiment with bullets, convert every branch to a probability before deciding whether the apparatus leaves the alternatives distinguishable, within the approximation named in the question.",
-    "Partition the event \"a bullet arrives near <i>x</i>\" into the disjoint events \"it passed slit 1\" and \"it passed slit 2.\" For disjoint classical alternatives the ordinary probability sum.",
-    "Delete the complex conjugate in the An experiment with bullets absolute square so that no two phase signs can cancel, for the complete recorded event in this run.",
-    "Infer the unmeasured An experiment with bullets result from the outcome a different, incompatible apparatus would have recorded, under the stated preparation and detector settings."
-   ]
+    "Multiply the probabilities of hitting the bin through each opening.",
+    "Partition the bin event by route and add the two joint probabilities.",
+    "Add the two probabilities conditional on their routes with no weights.",
+    "Subtract the impacts in the overlap of the two screen curves."
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-07",

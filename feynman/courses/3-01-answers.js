@@ -2,32 +2,62 @@ Feynman.add('3-01', 'answers', {
  "MCQ-01": {
   "answer": "B",
   "page": 3,
-  "why": "<p>Begin with an operational fact: similarly prepared atoms do not always yield the same result for every measurement, yet their long-run frequencies are stable. Assign a complex amplitude <i>ψ<sub>a</sub></i> to each outcome <i>a</i> allowed by the chosen measurement <i>M</i>. The probability rule takes the absolute square, so phases can influence later interference while each final probability is real and nonnegative. Normalization expresses certainty that one exhaustive outcome occurs. Classical mechanics may emerge for coarse variables when many rapidly varying phases average out, but imposing an unseen precise orbit is an additional hypothesis rather than a consequence of the observed statistics. In this item, that rule applies to Atomic mechanics because the complete event and the stated apparatus condition match the model rather than a different measurement arrangement.</p><p>Repeated trials with the same preparation should approach stable relative frequencies. Probabilities for exhaustive outcomes sum to one. Multiplying every amplitude by the same phase leaves all predictions invariant. In a regime where phase differences become inaccessible, the remaining distribution should approach the appropriate classical mixture.</p>"
+  "why": "<p>One run records a single detector outcome. Repeating the same preparation and measurement samples a distribution, with <span class=\"fl-inline\">N_a/N</span> approaching the predicted probability of outcome <span class=\"fl-inline\">a</span>. In a coherent experiment several amplitudes can contribute to that one outcome, so their relative phase can shape the histogram. A single spot does not reveal which route was used.</p>",
+  "other": {
+   "A": "<p>A larger probability means a larger expected fraction of hits over many runs. Other outcomes can still occur.</p>",
+   "C": "<p>A fractional histogram height describes the frequency over trials. It does not split a single recorded event.</p>",
+   "D": "<p>The location of an impact and the history leading to it are different questions. Interference can affect the former without leaving a record of the latter.</p>"
+  }
  },
  "MCQ-02": {
   "answer": "A",
   "page": 4,
-  "why": "<p>The relation follows from the section's declared preparation and reasoning: Begin with an operational fact: similarly prepared atoms do not always yield the same result for every measurement, yet their long-run frequencies are stable. Assign a complex amplitude <i>ψ<sub>a</sub></i> to each outcome <i>a</i> allowed by the chosen measurement <i>M</i>. The probability rule takes the absolute square, so phases can influence later interference while each final probability is real and nonnegative. Normalization expresses certainty that one exhaustive outcome occurs. Classical mechanics may emerge for coarse variables when many rapidly varying phases average out, but imposing an unseen precise orbit is an additional hypothesis rather than a consequence of the observed statistics. In this item, that rule applies to Atomic mechanics because the complete event and the stated apparatus condition match the model rather than a different measurement arrangement.</p><p>Repeated trials with the same preparation should approach stable relative frequencies. Probabilities for exhaustive outcomes sum to one. Multiplying every amplitude by the same phase leaves all predictions invariant. In a regime where phase differences become inaccessible, the remaining distribution should approach the appropriate classical mixture.</p>"
+  "why": "<p>Multiply each component by its complex conjugate. This gives a real nonnegative number and the squared components sum to the norm squared of the state.</p><span class=\"fl-display\">P(a)=\\psi_a^*\\psi_a,\\qquad \\sum_aP(a)=1.</span><p>For <span class=\"fl-inline\">\\psi=(1,i)/\\sqrt2</span>, the two probabilities are <span class=\"fl-inline\">1/2</span> each even though the second amplitude is imaginary.</p>",
+  "other": {
+   "B": "<p>An amplitude can be negative or imaginary. An event frequency cannot.</p>",
+   "C": "<p>Squaring <span class=\"fl-inline\">i/\\sqrt2</span> gives <span class=\"fl-inline\">-1/2</span>. The conjugate in the absolute square prevents this.</p>",
+   "D": "<p>For two components of magnitude <span class=\"fl-inline\">1/\\sqrt2</span>, the proposed probabilities sum to <span class=\"fl-inline\">\\sqrt2</span>.</p>"
+  }
  },
  "MCQ-03": {
   "answer": "C",
   "page": 4,
-  "why": "<p>Begin with an operational fact: similarly prepared atoms do not always yield the same result for every measurement, yet their long-run frequencies are stable. Assign a complex amplitude <i>ψ<sub>a</sub></i> to each outcome <i>a</i> allowed by the chosen measurement <i>M</i>. The probability rule takes the absolute square, so phases can influence later interference while each final probability is real and nonnegative. Normalization expresses certainty that one exhaustive outcome occurs. Classical mechanics may emerge for coarse variables when many rapidly varying phases average out, but imposing an unseen precise orbit is an additional hypothesis rather than a consequence of the observed statistics. In this item, that rule applies to Atomic mechanics because the complete event and the stated apparatus condition match the model rather than a different measurement arrangement.</p><p>Repeated trials with the same preparation should approach stable relative frequencies. Probabilities for exhaustive outcomes sum to one. Multiplying every amplitude by the same phase leaves all predictions invariant. In a regime where phase differences become inaccessible, the remaining distribution should approach the appropriate classical mixture.</p>"
+  "why": "<p>Give paths to the same unmarked event complex amplitudes and retain their relative phase through the sum. If their contributions are <span class=\"fl-inline\">a</span> and <span class=\"fl-inline\">ae^{i\\delta}</span>, then</p><span class=\"fl-display\">|a+ae^{i\\delta}|^2=2|a|^2(1+\\cos\\delta).</span><p>This is nonnegative for every phase. The complete set of detector amplitudes must be normalized across all possible outcomes.</p>",
+  "other": {
+   "A": "<p>Frequencies are real numbers between zero and one. Complex phases enter the amplitude calculation.</p>",
+   "B": "<p>Magnitudes alone cannot distinguish relative phases of zero and <span class=\"fl-inline\">\\pi</span>.</p>",
+   "D": "<p>An ordinary complex square can be negative or imaginary, even when its input is a valid amplitude.</p>"
+  }
  },
  "MCQ-04": {
   "answer": "A",
   "page": 5,
-  "why": "<p>Partition the event \"a bullet arrives near <i>x</i>\" into the disjoint events \"it passed slit 1\" and \"it passed slit 2.\" For disjoint classical alternatives the ordinary probability sum rule applies. Since each <i>q<sub>j</sub></i> integrates to one and the source weights satisfy <i>w<sub>1</sub>+w<sub>2</sub>=1</i>, the both-open density is normalized. Separately measured one-slit curves are conditional densities and must be multiplied by the appropriate source weights before being inserted into this sum. The resulting curves can overlap, but they cannot produce a phase-dependent cross term. In this item, that rule applies to An experiment with bullets because the complete event and the stated apparatus condition match the model rather than a different measurement arrangement.</p><p>Every bin count is nonnegative and <i>∫ P<sub>12</sub>(x) dx=w<sub>1</sub>+w<sub>2</sub>=1</i>. Conditioning on route 1 recovers <i>q<sub>1</sub></i>, while blocking slit 2 requires the source normalization to be updated for the new apparatus. If the two humps overlap, their weighted values still add without alternating excesses and deficits.</p>"
+  "why": "<p>Each bullet produces one impact through one of the two routes. At a given bin, both populations can contribute counts. For <span class=\"fl-inline\">N</span> shots the expected count there is <span class=\"fl-inline\">N(w_1p_1+w_2p_2)</span> with <span class=\"fl-inline\">p_j</span> the bin probability conditional on route <span class=\"fl-inline\">j</span>. Strong overlap can merge two broad humps into one visible peak.</p>",
+  "other": {
+   "B": "<p>Each contribution is nonnegative. Overlap adds counts in the same bin.</p>",
+   "C": "<p>Even a sum of two broad curves can be single-peaked if the centers are close.</p>",
+   "D": "<p>The less frequent route still contributes its weighted share of impacts.</p>"
+  }
  },
  "MCQ-05": {
   "answer": "C",
   "page": 6,
-  "why": "<p>The relation follows from the section's declared preparation and reasoning: Partition the event \"a bullet arrives near <i>x</i>\" into the disjoint events \"it passed slit 1\" and \"it passed slit 2.\" For disjoint classical alternatives the ordinary probability sum rule applies. Since each <i>q<sub>j</sub></i> integrates to one and the source weights satisfy <i>w<sub>1</sub>+w<sub>2</sub>=1</i>, the both-open density is normalized. Separately measured one-slit curves are conditional densities and must be multiplied by the appropriate source weights before being inserted into this sum. The resulting curves can overlap, but they cannot produce a phase-dependent cross term. In this item, that rule applies to An experiment with bullets because the complete event and the stated apparatus condition match the model rather than a different measurement arrangement.</p><p>Every bin count is nonnegative and <i>∫ P<sub>12</sub>(x) dx=w<sub>1</sub>+w<sub>2</sub>=1</i>. Conditioning on route 1 recovers <i>q<sub>1</sub></i>, while blocking slit 2 requires the source normalization to be updated for the new apparatus. If the two humps overlap, their weighted values still add without alternating excesses and deficits.</p>"
+  "why": "<p>Multiply each conditional density by the chance of using its route. Integrating the resulting mixture is a direct normalization check.</p><span class=\"fl-display\">\\int P_{12}(x)\\,dx=w_1\\int q_1\\,dx+w_2\\int q_2\\,dx=w_1+w_2=1.</span><p>If the first opening is blocked and the second takes every shot, this reduces to <span class=\"fl-inline\">q_2</span>.</p>",
+  "other": {
+   "A": "<p>Integrating this sum gives two. Each conditional distribution has already been normalized to one.</p>",
+   "B": "<p>The average is normalized, but it assumes equal route fractions for distinct curves.</p>",
+   "D": "<p>The product even has the wrong units for a one-dimensional density. The routes describe mutually exclusive classes of bullets.</p>"
+  }
  },
  "MCQ-06": {
   "answer": "B",
   "page": 7,
-  "why": "<p>Partition the event \"a bullet arrives near <i>x</i>\" into the disjoint events \"it passed slit 1\" and \"it passed slit 2.\" For disjoint classical alternatives the ordinary probability sum rule applies. Since each <i>q<sub>j</sub></i> integrates to one and the source weights satisfy <i>w<sub>1</sub>+w<sub>2</sub>=1</i>, the both-open density is normalized. Separately measured one-slit curves are conditional densities and must be multiplied by the appropriate source weights before being inserted into this sum. The resulting curves can overlap, but they cannot produce a phase-dependent cross term. In this item, that rule applies to An experiment with bullets because the complete event and the stated apparatus condition match the model rather than a different measurement arrangement.</p><p>Every bin count is nonnegative and <i>∫ P<sub>12</sub>(x) dx=w<sub>1</sub>+w<sub>2</sub>=1</i>. Conditioning on route 1 recovers <i>q<sub>1</sub></i>, while blocking slit 2 requires the source normalization to be updated for the new apparatus. If the two humps overlap, their weighted values still add without alternating excesses and deficits.</p>"
+  "why": "<p>Let <span class=\"fl-inline\">B</span> denote an impact in the chosen bin and <span class=\"fl-inline\">S_j</span> passage through opening <span class=\"fl-inline\">j</span>. The events <span class=\"fl-inline\">B\\cap S_1</span> and <span class=\"fl-inline\">B\\cap S_2</span> are disjoint and together exhaust <span class=\"fl-inline\">B</span>. Therefore</p><span class=\"fl-display\">P(B)=P(B\\cap S_1)+P(B\\cap S_2).</span><p>For example, if 15 and 25 of 200 shots reach that bin by the two routes, the observed fraction is <span class=\"fl-inline\">40/200=0.20</span>.</p>",
+  "other": {
+   "A": "<p>A product would suggest a joint occurrence. A single bullet cannot take both routes in this model.</p>",
+   "C": "<p>The conditional probabilities refer to different subpopulations. Each needs the fraction of bullets using that opening.</p>",
+   "D": "<p>Spatial overlap does not double-count any one bullet. The two route labels remain disjoint.</p>"
+  }
  },
  "MCQ-07": {
   "answer": "A",
