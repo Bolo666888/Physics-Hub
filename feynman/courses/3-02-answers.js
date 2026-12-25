@@ -452,27 +452,52 @@ Feynman.add('3-02', 'answers', {
  "MCQ-46": {
   "answer": "B",
   "page": 36,
-  "why": "<p>Empirical discrimination requires an observable probability difference, not merely different descriptive language. In this item, that rule applies to Philosophical implications because the complete event and the stated apparatus condition match the model rather than a different measurement arrangement.</p><p>All predicted outcome probabilities must normalize and agree across equivalent representations. No-signalling checks prevent local choice of measurement from controlling a distant marginal distribution. Classical behavior should be recovered under suitable coarse graining or decoherence.</p>"
+  "why": "<p>If two accounts give the same probability for every recorded outcome under every preparation and measurement in scope, any data set has the same predicted distribution under both. More trials can refine the frequencies. Distinguishing the accounts experimentally would require an arrangement for which their predictions differ.</p>",
+  "other": {
+   "A": "<p>More data distinguish different predicted distributions. Identical distributions stay identical at every sample size.</p>",
+   "C": "<p>Many descriptions can assign normalized probabilities.</p>",
+   "D": "<p>The premises specify agreement about observations. They do not specify how the accounts describe unobserved events.</p>"
+  }
  },
  "MCQ-47": {
   "answer": "B",
   "page": 37,
-  "why": "<p>A unitary change of coordinates preserves inner products; no-signalling follows after summing a complete remote outcome set. In this item, that rule applies to Philosophical implications because the complete event and the stated apparatus condition match the model rather than a different measurement arrangement.</p><p>All predicted outcome probabilities must normalize and agree across equivalent representations. No-signalling checks prevent local choice of measurement from controlling a distant marginal distribution. Classical behavior should be recovered under suitable coarse graining or decoherence.</p>"
+  "why": "<p>A passive unitary basis change preserves overlaps when both states and measurement vectors are transformed. For a remote projective measurement with projectors <span class=\"fl-inline\">Q_b</span>, summing over the unreported outcomes gives</p><span class=\"fl-display\">\\sum_b P(a,b)=\\langle\\psi|P_a\\otimes I|\\psi\\rangle</span><p>because <span class=\"fl-inline\">\\sum_b Q_b=I</span>. Thus the local probability is independent of the remote choice of complete basis, even though selected correlations may depend on it.</p>",
+  "other": {
+   "A": "<p>A single component depends on basis. Completeness of the unreported measurement removes its influence on the local marginal.</p>",
+   "C": "<p>Components transform under a change of basis while predictions for the same physical test remain invariant.</p>",
+   "D": "<p>Sorting by a correlated outcome can reveal a different conditional distribution. This requires the outcome labels.</p>"
+  }
  },
  "MCQ-48": {
   "answer": "C",
   "page": 37,
-  "why": "<p>Operational predictions follow from preparation and apparatus, while interpretations require extra claims only if they add empirical content. In this item, that rule applies to Philosophical implications because the complete event and the stated apparatus condition match the model rather than a different measurement arrangement.</p><p>All predicted outcome probabilities must normalize and agree across equivalent representations. No-signalling checks prevent local choice of measurement from controlling a distant marginal distribution. Classical behavior should be recovered under suitable coarse graining or decoherence.</p>"
+  "why": "<p>Measuring <span class=\"fl-inline\">|0\\rangle</span> in the <span class=\"fl-inline\">\\{|0\\rangle,|1\\rangle\\}</span> basis gives probabilities <span class=\"fl-inline\">(1,0)</span>. An apparatus measuring <span class=\"fl-inline\">(|0\\rangle\\pm|1\\rangle)/\\sqrt2</span> gives <span class=\"fl-inline\">(1/2,1/2)</span> for the same input. The physical measurement has changed. A passive rewriting of both state and apparatus would instead preserve the predictions.</p>",
+  "other": {
+   "A": "<p>A new detector basis can change the overlaps with an unchanged state.</p>",
+   "B": "<p>Mixing results from different settings would describe a different protocol with randomized settings.</p>",
+   "D": "<p>The state and projective measurement already specify the probabilities. An interpretation is experimentally relevant here only if it changes a prediction.</p>"
+  }
  },
  "MCQ-49": {
   "answer": "C",
   "page": 38,
-  "why": "<p>The operational account models preparation, interaction, record, and outcome without adding a mind-dependent term. In this item, that rule applies to Philosophical implications because the complete event and the stated apparatus condition match the model rather than a different measurement arrangement.</p><p>All predicted outcome probabilities must normalize and agree across equivalent representations. No-signalling checks prevent local choice of measurement from controlling a distant marginal distribution. Classical behavior should be recovered under suitable coarse graining or decoherence.</p>"
+  "why": "<p>A path-dependent interaction can leave normalized record states with overlap <span class=\"fl-inline\">s</span>. The unsorted cross term is <span class=\"fl-inline\">2\\operatorname{Re}(\\phi_1^*\\phi_2s)</span>. Orthogonal records set <span class=\"fl-inline\">s=0</span> even if the data remain unread. To explain a statistical change, specify the coupling or a change to the event selection.</p>",
+  "other": {
+   "A": "<p>The joint-state calculation already contains orthogonal records before any person receives the data.</p>",
+   "B": "<p>The measured contrast is calculable from the interactions and record overlap, with no attention variable required.</p>",
+   "D": "<p>A common identical record carries no distinguishing information and leaves the interference term intact.</p>"
+  }
  },
  "MCQ-50": {
   "answer": "B",
   "page": 39,
-  "why": "<p>Opposite sign conventions are equivalent when the definitions of frequency, wave vector, and evolution are transformed consistently. In this item, that rule applies to Philosophical implications because the complete event and the stated apparatus condition match the model rather than a different measurement arrangement.</p><p>All predicted outcome probabilities must normalize and agree across equivalent representations. No-signalling checks prevent local choice of measurement from controlling a distant marginal distribution. Classical behavior should be recovered under suitable coarse graining or decoherence.</p>"
+  "why": "<p>Conjugating the plane-wave expression reverses the sign in the exponent. Transform the accompanying dynamical and operator conventions consistently. The identities <span class=\"fl-inline\">|z^*|^2=|z|^2</span> and <span class=\"fl-inline\">\\cos(-\\delta)=\\cos\\delta</span> then preserve the predicted counts. Changing only one arm would be a different physical operation.</p>",
+  "other": {
+   "A": "<p>The labeling of the phase and the operator extracting momentum are changed together.</p>",
+   "C": "<p>The squared magnitude is invariant under complex conjugation and cannot become negative.</p>",
+   "D": "<p>Conjugating all contributions preserves the real part of their interference products.</p>"
+  }
  },
  "FRQ-01": {
   "page": 40,

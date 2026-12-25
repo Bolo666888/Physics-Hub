@@ -545,55 +545,60 @@ Feynman.add('3-02', 'practice', {
    "page": 16,
    "prompt": "<p>Several interpretations agree on all nonrelativistic laboratory probabilities. Which limitation prevents this chapter alone from selecting one metaphysical account?</p>",
    "choices": [
-    "Different metaphysical vocabulary guarantees a different detector histogram even when both formalisms use the same Born probabilities.",
-    "If all predictions coincide, the experiments in scope cannot choose one interpretation; only a new differing prediction could do so.",
-    "The two-slit experiment uniquely proves one ontology without any additional dynamical assumption, for the complete recorded event in this run.",
-    "No interpretation can ever become testable, even if it adds a collapse law with a new measurable parameter."
-   ]
+    "Repeating an identical test indefinitely guarantees different results for the two accounts.",
+    "Identical observable predictions leave these experiments unable to distinguish the accounts.",
+    "Normalization alone selects a unique physical interpretation.",
+    "Agreement on frequencies proves that both accounts assign the same unobserved trajectory."
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-47",
    "page": 16,
-   "prompt": "<p>Two mathematical representations describe the same state. Which normalization and no-signalling checks must their observable predictions share?</p>",
+   "prompt": "<p>Two bases describe the same physical state and corresponding local measurements. What must agree, and what happens to the unsorted local probabilities if a distant party chooses a different complete measurement basis?</p>",
    "choices": [
-    "Normalization may change with basis as long as each observer rescales the final frequencies afterward, for the complete recorded event in this run.",
-    "Equivalent representations preserve normalization and all probabilities for corresponding measurements, and a remote basis choice cannot alter an unsorted local marginal.",
-    "No-signalling requires every conditional coincidence subset to be identical for all remote basis choices, under the stated preparation and detector settings.",
-    "A unitary basis transformation can change the state's norm and therefore create or destroy total probability, for this experiment's declared coherent alternatives."
-   ]
+    "Only the largest coefficient agrees, and the distant basis determines the local counts.",
+    "Norms and corresponding probabilities agree, and the unsorted local distribution is independent of the distant basis.",
+    "Every complex component must be identical in the two bases.",
+    "Even the local distributions conditioned on a particular distant outcome must always be identical."
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-48",
    "page": 17,
-   "prompt": "<p>A quantum-information protocol changes a measurement basis while keeping the preparation specified. Which separation of formal prediction and interpretation transfers correctly?</p>",
+   "prompt": "<p>In a quantum protocol the preparation stays fixed while the physical analyzer is rotated to measure another basis. How should the new probabilities be obtained?</p>",
    "choices": [
-    "Choose a preferred interpretation before normalizing the state, because normalization depends on ontology, under the stated preparation and detector settings.",
-    "Treat the basis change as purely verbal even though a different physical recombiner or detector implements it, for this experiment's declared coherent alternatives.",
-    "Use the specified state, physical basis choice, dynamics, and Born rule for the prediction; keep any additional ontology separate unless it changes a testable probability.",
-    "Assign simultaneous pre-existing outcomes to every incompatible basis and add their ordinary probabilities, within the approximation named in the question."
-   ]
+    "Keep every old probability because the state is unchanged.",
+    "Average the two sets of measurement outcomes before each trial.",
+    "Project the state onto the new measurement basis and use the absolute squares.",
+    "Choose a particular interpretation of unobserved trajectories before computing the probabilities."
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-49",
    "page": 17,
-   "prompt": "<p>A claim says a conscious observer, rather than a physical interaction, changes the detector statistics. Which misconception does the operational account reject?</p>",
+   "prompt": "<p>A sealed detector records which slit an electron used. Its two record states are orthogonal and nobody reads them. What does the operational model predict?</p>",
    "choices": [
-    "Conscious awareness acts as a Hamiltonian term even when no strength, interaction, or record state is specified.",
-    "An unread detector cannot suppress interference because only human knowledge makes alternatives distinguishable, within the approximation named in the question.",
-    "Detector statistics change through a physical coupling and distinguishable record state, not through consciousness as an unspecified dynamical variable.",
-    "Learning a path result later changes the earlier unsorted screen marginal retroactively, for the complete recorded event in this run."
-   ]
+    "Full fringes persist until someone reads the detector.",
+    "Human attention alone sets the phase difference.",
+    "The physical record suppresses unsorted interference even when unread.",
+    "Every detector interaction eliminates interference even if its record states are identical."
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-50",
    "page": 17,
-   "prompt": "<p>The opposite exponential sign convention is adopted consistently. Does the physics change?</p>",
+   "prompt": "<p>The plane-wave convention changes from <span class=\"fl-inline\">e^{i(\\omega t-kx)}</span> to <span class=\"fl-inline\">e^{i(kx-\\omega t)}</span> with the corresponding amplitudes and operator conventions changed consistently. Does this change the predictions?</p>",
    "choices": [
-    "Energy and momentum reverse while the apparatus stays fixed because every exponent sign is directly observable.",
-    "No, for this experiment's declared coherent alternatives.",
-    "The absolute-square probability becomes negative under the opposite exponential convention, for the complete recorded event in this run.",
-    "The de Broglie relation disappears, so the new convention cannot predict diffraction."
-   ]
+    "Yes, it reverses every physical momentum.",
+    "No, the convention leaves observable probabilities unchanged.",
+    "Yes, the norm acquires a negative sign.",
+    "Only the interference terms must reverse sign."
+   ],
+   "section": "1"
   },
   {
    "id": "FRQ-01",
