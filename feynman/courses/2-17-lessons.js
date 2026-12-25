@@ -214,7 +214,7 @@ Feynman.add('2-17', 'lessons', [
     "body": "<p><b>Question.</b> Why must mutual inductance be reciprocal in the elementary linear system?</p>",
     "heading": "Concept Check 5",
     "kind": "check",
-    "answer": "<p><b>Answer.</b> The geometric double integral is symmetric under exchanging circuits, and reciprocity is required for a path-independent magnetic-energy function.</p>"
+    "answer": "<p><b>Answer.</b> Start with zero current in both coils. Build up <span class=\"fl-inline\">I_1</span> and then <span class=\"fl-inline\">I_2</span>, or perform the same steps in reverse order. In a lossless linear system the final magnetic energy is independent of the order. The two self-energy terms are identical, so the mutual terms must agree.</p><span class=\"fl-display\">M_{12}I_1I_2=M_{21}I_1I_2.</span><p>Because the final currents are arbitrary, <span class=\"fl-inline\">M_{12}=M_{21}</span>. The same symmetry appears when the two circuit labels are interchanged in the geometric double integral.</p>"
    }
   ]
  },
@@ -279,10 +279,10 @@ Feynman.add('2-17', 'lessons', [
     "kind": "example"
    },
    {
-    "body": "<p><b>Question.</b> Can <i>M</i> exceed <i>√(L<sub>1</sub>L<sub>2</sub>)</i> for two passive linear coils?</p>",
+    "body": "<p><b>Question.</b> Can the magnitude of <span class=\"fl-inline\">M</span> exceed <span class=\"fl-inline\">\\sqrt{L_1L_2}</span> for two passive linear coils?</p>",
     "heading": "Concept Check 6",
     "kind": "check",
-    "answer": "<p><b>Answer.</b> No. That would make the quadratic stored energy negative for some current combination.</p>"
+    "answer": "<p><b>Answer.</b> No. Hold <span class=\"fl-inline\">I_2</span> fixed and minimize the magnetic energy with respect to <span class=\"fl-inline\">I_1</span>. For <span class=\"fl-inline\">L_1&gt;0</span> and a mutual term <span class=\"fl-inline\">MI_1I_2</span>, the minimizing value is <span class=\"fl-inline\">I_1=-MI_2/L_1</span>. Substitution leaves</p><span class=\"fl-display\">U_{\\min}=\\frac12\\left(L_2-\\frac{M^2}{L_1}\\right)I_2^2.</span><p>The energy must be nonnegative for every <span class=\"fl-inline\">I_2</span>, so <span class=\"fl-inline\">M^2\\le L_1L_2</span>. Reversing a winding changes the sign of <span class=\"fl-inline\">M</span> while leaving this bound unchanged.</p>"
    }
   ]
  },

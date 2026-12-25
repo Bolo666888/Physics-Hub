@@ -122,7 +122,7 @@ Feynman.add('2-16', 'lessons', [
     "body": "<p><b>Question.</b> Does an ideal transformer raise both voltage and current?</p>",
     "heading": "Concept Check 3",
     "kind": "check",
-    "answer": "<p><b>Answer.</b> No. Voltage follows the turns ratio while current changes inversely in the ideal power-conserving limit.</p>"
+    "answer": "<p><b>Answer.</b> No. In an ideal transformer both windings link the same changing flux, so each turn has the same induced voltage. For a loaded ideal transformer the rms magnitudes obey</p><span class=\"fl-display\">\\frac{V_s}{V_p}=\\frac{N_s}{N_p},\\qquad</span><span class=\"fl-display\">\\frac{I_s}{I_p}=\\frac{N_p}{N_s}.</span><p>Twice as many secondary turns give twice the voltage and half the current for a given primary current. The input and output powers agree for the same power factor.</p>"
    },
    {
     "body": "<p><b>Question.</b> Why does an inductor carry steady dc without an ideal voltage drop?</p>",
