@@ -604,31 +604,36 @@ Feynman.add('2-36', 'practice', {
    "id": "FRQ-01",
    "page": 14,
    "title": "Bound currents of a cylinder",
-   "prompt": "<p>A finite cylinder has uniform <b><i>M</i></b> <i>=M</i> <span class=\"fl-inline\">\\hat{\\mathbf{z}}</span>.</p><p><b>(a) (3 points)</b> Define the magnetic system, identify free and bound sources, and state the unit convention and approximations.</p><p><b>(b) (3 points)</b> Develop the field, circuit, energy, or mean-field relation with a clear path and consistent signs.</p><p><b>(c) (3 points)</b> Apply the relation, interpret the magnetic behavior, and check dimensions, history, or a limiting case.</p><p><b>(d) (3 points)</b> Change one condition, predict the response, and identify a measurement or model limitation.</p>"
+   "prompt": "<p>A finite cylinder of radius <span class=\"fl-inline\">R</span> and length <span class=\"fl-inline\">L</span> is uniformly magnetized as <span class=\"fl-inline\">\\mathbf M=M\\hat{\\mathbf z}</span>. The exterior is vacuum and there are no free currents.</p><p><b>(a) (3 points)</b> Identify the volume magnetization current.</p><p><b>(b) (3 points)</b> Compute the sheet current on the curved wall and each end face.</p><p><b>(c) (3 points)</b> Check closure, units and the total magnetic moment using the equivalent current.</p><p><b>(d) (3 points)</b> If the axial magnetization varies smoothly with radius, what additional bulk current appears?</p>",
+   "section": "1"
   },
   {
    "id": "FRQ-02",
    "page": 14,
    "title": "Magnetization-gradient slab",
-   "prompt": "<p>A slab has <b><i>M</i></b> <i>=α x</i> <span class=\"fl-inline\">\\hat{\\mathbf{z}}</span> between two planes.</p><p><b>(a) (3 points)</b> Define the magnetic system, identify free and bound sources, and state the unit convention and approximations.</p><p><b>(b) (3 points)</b> Develop the field, circuit, energy, or mean-field relation with a clear path and consistent signs.</p><p><b>(c) (3 points)</b> Apply the relation, interpret the magnetic behavior, and check dimensions, history, or a limiting case.</p><p><b>(d) (3 points)</b> Change one condition, predict the response, and identify a measurement or model limitation.</p>"
+   "prompt": "<p>A slab occupies <span class=\"fl-inline\">0&lt;x&lt;a</span> and has <span class=\"fl-inline\">\\mathbf M=\\alpha x\\hat{\\mathbf z}</span> inside, zero outside. Consider a region far from its lateral edges.</p><p><b>(a) (3 points)</b> Find the bulk bound current and the units of <span class=\"fl-inline\">\\alpha</span>.</p><p><b>(b) (3 points)</b> Calculate the surface sheets at <span class=\"fl-inline\">x=0</span> and <span class=\"fl-inline\">x=a</span>.</p><p><b>(c) (3 points)</b> Integrate the current in the <span class=\"fl-inline\">y</span> direction over thickness per unit width. How do the currents close in a finite specimen?</p><p><b>(d) (3 points)</b> Generalize to a discontinuity from <span class=\"fl-inline\">M_1\\hat{\\mathbf z}</span> to <span class=\"fl-inline\">M_2\\hat{\\mathbf z}</span> across a plane normal to <span class=\"fl-inline\">+x</span>.</p>",
+   "section": "1"
   },
   {
    "id": "FRQ-03",
    "page": 14,
    "title": "Deriving H",
-   "prompt": "<p>A material carries free conduction current, polarization current, and magnetization current.</p><p><b>(a) (3 points)</b> Define the magnetic system, identify free and bound sources, and state the unit convention and approximations.</p><p><b>(b) (3 points)</b> Develop the field, circuit, energy, or mean-field relation with a clear path and consistent signs.</p><p><b>(c) (3 points)</b> Apply the relation, interpret the magnetic behavior, and check dimensions, history, or a limiting case.</p><p><b>(d) (3 points)</b> Change one condition, predict the response, and identify a measurement or model limitation.</p>"
+   "prompt": "<p>Matter carries free conduction current, polarization current and magnetization current. Work in modern SI.</p><p><b>(a) (3 points)</b> Write the Maxwell–Ampère equation for <span class=\"fl-inline\">\\mathbf B</span> including all three material contributions.</p><p><b>(b) (3 points)</b> Regroup it to define <span class=\"fl-inline\">\\mathbf H</span> and <span class=\"fl-inline\">\\mathbf D</span>.</p><p><b>(c) (3 points)</b> State the vacuum and magnetostatic limits and verify units.</p><p><b>(d) (3 points)</b> Suppose one prescribed current is relabeled from bound to free in a consistently revised material description. Which fields can change?</p>",
+   "section": "2"
   },
   {
    "id": "FRQ-04",
    "page": 14,
    "title": "Magnetic boundary conditions",
-   "prompt": "<p>A core-gap interface has no free surface current and equal cross-sectional area.</p><p><b>(a) (3 points)</b> Define the magnetic system, identify free and bound sources, and state the unit convention and approximations.</p><p><b>(b) (3 points)</b> Develop the field, circuit, energy, or mean-field relation with a clear path and consistent signs.</p><p><b>(c) (3 points)</b> Apply the relation, interpret the magnetic behavior, and check dimensions, history, or a limiting case.</p><p><b>(d) (3 points)</b> Change one condition, predict the response, and identify a measurement or model limitation.</p>"
+   "prompt": "<p>An iron core meets an air gap across a plane of equal cross-sectional area on both sides. No free sheet current flows. Let <span class=\"fl-inline\">\\mathbf n</span> point into the gap.</p><p><b>(a) (3 points)</b> Use a pillbox and a narrow loop to derive the two magnetic interface conditions.</p><p><b>(b) (3 points)</b> For predominantly normal flux and linear permeability <span class=\"fl-inline\">\\mu_c=1000\\mu_0</span>, compare <span class=\"fl-inline\">H_g</span> and <span class=\"fl-inline\">H_c</span>.</p><p><b>(c) (3 points)</b> Explain this difference using <span class=\"fl-inline\">\\mathbf B=\\mu_0(\\mathbf H+\\mathbf M)</span>.</p><p><b>(d) (3 points)</b> What changes near the pole edges?</p>",
+   "section": "2"
   },
   {
    "id": "FRQ-05",
    "page": 15,
    "title": "Convention translation",
-   "prompt": "<p>A historical source defines an <i>H</i>-like field with the same units as <i>B</i>, while a modern source uses amperes per meter.</p><p><b>(a) (3 points)</b> Define the magnetic system, identify free and bound sources, and state the unit convention and approximations.</p><p><b>(b) (3 points)</b> Develop the field, circuit, energy, or mean-field relation with a clear path and consistent signs.</p><p><b>(c) (3 points)</b> Apply the relation, interpret the magnetic behavior, and check dimensions, history, or a limiting case.</p><p><b>(d) (3 points)</b> Change one condition, predict the response, and identify a measurement or model limitation.</p>"
+   "prompt": "<p>Suppose an older reference defines <span class=\"fl-inline\">H_*=B-\\mu_0M</span> in tesla while a modern SI report gives <span class=\"fl-inline\">H</span> in amperes per meter, with the same SI magnetization <span class=\"fl-inline\">M</span>. Take collinear fields.</p><p><b>(a) (3 points)</b> Relate the two auxiliary fields.</p><p><b>(b) (3 points)</b> Convert <span class=\"fl-inline\">H_*=2.0\\,\\mathrm{mT}</span> to SI <span class=\"fl-inline\">H</span> using <span class=\"fl-inline\">\\mu_0\\simeq4\\pi\\times10^{-7}\\,\\mathrm{H/m}</span>.</p><p><b>(c) (3 points)</b> Explain why a numerical equality of vacuum values in gauss and oersted cannot be applied to SI values.</p><p><b>(d) (3 points)</b> What must be stated when reporting a permeability?</p>",
+   "section": "2"
   },
   {
    "id": "FRQ-06",
