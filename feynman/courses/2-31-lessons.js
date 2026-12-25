@@ -35,6 +35,17 @@ Feynman.add('2-31', 'lessons', [
    {
     "body": "<p>Polarizability tensors organize birefringence, dielectric measurements, anisotropic conductivity, susceptibility, diffusion, and any linear map between two vectors.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/2-31T-05-18.webp\" alt=\"Polarizability Tensor · input · response · a tensor maps a direction to a response; components depend on the basis\"></button><figcaption>A linear anisotropic map can turn polarization away from the applied field.</figcaption></figure>",
     "heading": "Applications"
+   },
+   {
+    "body": "<p>A field of <span class=\"fl-inline\">100\\,\\mathrm{V/m}</span> along <span class=\"fl-inline\">x</span> produces in-plane polarization components <span class=\"fl-inline\">(4,1)</span> in <span class=\"fl-inline\">\\mathrm{nC/m^2}</span>. The same field along <span class=\"fl-inline\">y</span> produces <span class=\"fl-inline\">(1,2)</span> in those units. Predict the response to <span class=\"fl-inline\">(60,-80)\\,\\mathrm{V/m}</span>.</p><p>Each trial selects one column of the response matrix. Divide each measured polarization by the applied field, keeping the component order fixed. Since polarization divided by field has units of farads per meter,</p><span class=\"fl-display\">\\boldsymbol\\alpha=\\begin{pmatrix}0.04&amp;0.01\\\\0.01&amp;0.02\\end{pmatrix}\\,\\mathrm{nF/m}.</span><p>The new field is 0.6 times the first trial minus 0.8 times the second. Superpose the measured responses directly.</p><span class=\"fl-display\">\\mathbf P=[0.6(4,1)-0.8(1,2)]\\,\\mathrm{nC/m^2}=(1.6,-1.0)\\,\\mathrm{nC/m^2}.</span><p>The measurements determine the in-plane block. A third independent direction would be needed to reconstruct a full three-dimensional response.</p>",
+    "heading": "Worked example - Reconstructing a response from two measurements",
+    "kind": "example"
+   },
+   {
+    "body": "<p>With the same sample, how should <span class=\"fl-inline\">E_y</span> be chosen relative to nonzero <span class=\"fl-inline\">E_x</span> so that <span class=\"fl-inline\">P_y</span> vanishes? Does this also eliminate <span class=\"fl-inline\">P_x</span>?</p>",
+    "heading": "Self-check",
+    "kind": "check",
+    "answer": "<p>The second row requires <span class=\"fl-inline\">0.01E_x+0.02E_y=0</span>, so <span class=\"fl-inline\">E_y=-E_x/2</span>. The first row then gives <span class=\"fl-inline\">P_x=(0.035\\,\\mathrm{nF/m})E_x</span>, which remains nonzero. A zero component can result from cancellation between two drives.</p>"
    }
   ]
  },
@@ -74,6 +85,17 @@ Feynman.add('2-31', 'lessons', [
    {
     "body": "<p>The rule converts material data measured in crystal axes into laboratory coordinates and tests whether numerical codes preserve coordinate independence.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/2-31T-07-14.webp\" alt=\"Component Transform · input · response · a tensor maps a direction to a response; components depend on the basis\"></button><figcaption>Two rotation factors preserve a rank-two physical law while its components change.</figcaption></figure>",
     "heading": "Applications"
+   },
+   {
+    "body": "<p>In common units a measured response matrix is <span class=\"fl-inline\">\\alpha=\\begin{pmatrix}5&amp;2\\\\2&amp;5\\end{pmatrix}</span>. Which pair of perpendicular axes eliminates the mixed terms?</p><p>Interchanging <span class=\"fl-inline\">x</span> and <span class=\"fl-inline\">y</span> leaves the matrix unchanged. Try one vector with equal components and another with opposite components.</p><span class=\"fl-display\">\\alpha\\binom11=7\\binom11,\\qquad \\alpha\\binom{-1}1=3\\binom{-1}1.</span><p>Normalize these two directions and use them as the rows of the component transformation <span class=\"fl-inline\">R</span>. The primed coordinates of a vector are its projections onto the new axes.</p><span class=\"fl-display\">R=\\frac1{\\sqrt2}\\begin{pmatrix}1&amp;1\\\\-1&amp;1\\end{pmatrix},\\qquad R\\alpha R^T=\\begin{pmatrix}7&amp;0\\\\0&amp;3\\end{pmatrix}.</span><p>A laboratory field along the first diagonal now has only one component. The material has the same response as before. The new coordinates display its two independent response strengths directly.</p>",
+    "heading": "Worked example - Finding principal axes from measurements in the lab",
+    "kind": "example"
+   },
+   {
+    "body": "<p>A proposed change of axes turns this matrix into <span class=\"fl-inline\">\\operatorname{diag}(8,2)</span>. Both matrices have trace ten. How can you reject the proposal without finding the rotation?</p>",
+    "heading": "Self-check",
+    "kind": "check",
+    "answer": "<p>A rotation preserves the determinant as well as the trace, since <span class=\"fl-inline\">\\det R\\det R^T=1</span>. The original determinant is <span class=\"fl-inline\">25-4=21</span>, whereas the proposed diagonal product is 16. Agreement of the trace alone does not identify the principal values.</p>"
    }
   ]
  },
@@ -113,6 +135,17 @@ Feynman.add('2-31', 'lessons', [
    {
     "body": "<p>Energy ellipsoids provide a visual route to principal dielectric, inertia, stress, diffusion, and covariance directions and connect symmetry measurements to eigenvalue problems.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/2-31T-09-16.webp\" alt=\"Energy Ellipsoid · principal 1 · principal 2 · principal axes diagonalize the quadratic form and expose its extrema\"></button><figcaption>Constant quadratic energy forms an ellipsoid whose axes are tensor eigenvectors.</figcaption></figure>",
     "heading": "Applications"
+   },
+   {
+    "body": "<p>For an equilibrium linear response, consider the differential <span class=\"fl-inline\">\\mathbf P\\cdot d\\mathbf E</span>. If it comes from a single energy function of the field, the integral to <span class=\"fl-inline\">(E_x,E_y)</span> must be independent of the route. Test this by raising the two components in opposite orders.</p><p>Raise <span class=\"fl-inline\">E_x</span> first, keeping <span class=\"fl-inline\">E_y=0</span>. Then raise <span class=\"fl-inline\">E_y</span> while keeping the final <span class=\"fl-inline\">E_x</span> fixed. Integrating gives</p><span class=\"fl-display\">W_{xy}=\\tfrac12\\alpha_{xx}E_x^2+\\alpha_{yx}E_xE_y+\\tfrac12\\alpha_{yy}E_y^2.</span><p>In the reverse order the two square terms are identical, but the mixed coefficient is <span class=\"fl-inline\">\\alpha_{xy}</span>. Subtracting isolates the possible discrepancy.</p><span class=\"fl-display\">W_{xy}-W_{yx}=(\\alpha_{yx}-\\alpha_{xy})E_xE_y.</span><p>Path independence for arbitrary endpoints forces equality of the two mixed coefficients. This is the symmetry that allows orthogonal principal axes for the real equilibrium tensor.</p>",
+    "heading": "Worked example - Testing whether a measured response admits an energy",
+    "kind": "example"
+   },
+   {
+    "body": "<p>The two paths give the same result when the final <span class=\"fl-inline\">E_y</span> is zero. Does that one observation establish symmetry?</p>",
+    "heading": "Self-check",
+    "kind": "check",
+    "answer": "<p>No. The difference vanishes whenever either field component is zero, regardless of the mixed coefficients. A useful comparison must span a rectangle with nonzero area in field space. At finite frequency one must also distinguish equilibrium response from dissipative or history-dependent behavior.</p>"
    }
   ]
  },
@@ -152,6 +185,17 @@ Feynman.add('2-31', 'lessons', [
    {
     "body": "<p>Principal moments govern rotational stability, satellite attitude dynamics, molecular spectra, flywheel design, and data reduction for irregular bodies.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/2-31T-10-16.webp\" alt=\"Inertia Tensor · principal 1 · principal 2 · principal axes diagonalize the quadratic form and expose its extrema\"></button><figcaption>Principal moments scale angular-velocity components and can tilt angular momentum.</figcaption></figure>",
     "heading": "Applications"
+   },
+   {
+    "body": "<p>A rigid body has principal moments <span class=\"fl-inline\">(2,3,5)\\,\\mathrm{kg\\,m^2}</span>. An external drive keeps its body-frame angular velocity fixed at <span class=\"fl-inline\">(1,2,0)\\,\\mathrm{rad/s}</span>. Determine the torque the drive must supply.</p><p>The principal-axis matrix is diagonal, so <span class=\"fl-inline\">\\mathbf L=(2,6,0)\\,\\mathrm{kg\\,m^2/s}</span>. Its components stay fixed relative to the body. In the lab the body axes themselves rotate, so a vector fixed to them has derivative <span class=\"fl-inline\">\\boldsymbol\\omega\\times\\mathbf L</span>.</p><span class=\"fl-display\">\\tau_z=\\omega_xL_y-\\omega_yL_x=1(6)-2(2)=2\\,\\mathrm{N\\,m}.</span><p>The other components vanish. This torque is perpendicular to the angular velocity, so its power is zero. It keeps turning the angular momentum without changing the rotational kinetic energy.</p>",
+    "heading": "Worked example - Can a torque-free rotor keep this direction?",
+    "kind": "example"
+   },
+   {
+    "body": "<p>If the first two principal moments were both <span class=\"fl-inline\">3\\,\\mathrm{kg\\,m^2}</span> with the same prescribed rotation, what torque would be needed?</p>",
+    "heading": "Self-check",
+    "kind": "check",
+    "answer": "<p>The angular momentum would be <span class=\"fl-inline\">(3,6,0)</span>, parallel to <span class=\"fl-inline\">(1,2,0)</span>. Their cross product is zero. Every axis in this degenerate principal plane is itself a principal axis, so a steady rotation about the specified direction requires no torque.</p>"
    }
   ]
  },
@@ -191,6 +235,17 @@ Feynman.add('2-31', 'lessons', [
    {
     "body": "<p>This distinction prevents parity errors in mechanics, electromagnetism, crystallography, and symmetry arguments involving inversion.</p>",
     "heading": "Applications"
+   },
+   {
+    "body": "<p>Take <span class=\"fl-inline\">\\mathbf a=(2,1,0)</span> and <span class=\"fl-inline\">\\mathbf b=(0,1,3)</span> in meters. Form the independent oriented area components <span class=\"fl-inline\">A_{ij}=a_i b_j-a_j b_i</span>.</p><span class=\"fl-display\">A_{xy}=2,\\qquad A_{yz}=3,\\qquad A_{zx}=-6</span><p>in square meters. These are signed areas projected onto the three coordinate planes. The corresponding axial vector has components <span class=\"fl-inline\">(A_{yz},A_{zx},A_{xy})=(3,-6,2)</span>.</p><p>Its length is <span class=\"fl-inline\">\\sqrt{9+36+4}=7\\,\\mathrm{m^2}</span>. Check the result using only dot products.</p><span class=\"fl-display\">|\\mathbf a|^2|\\mathbf b|^2-(\\mathbf a\\cdot\\mathbf b)^2=5(10)-1^2=49.</span><p>This is the squared area. The antisymmetric array retains the orientation information that the scalar area discards.</p>",
+    "heading": "Worked example - Encoding the area of a parallelogram",
+    "kind": "example"
+   },
+   {
+    "body": "<p>Reflect the entire parallelogram through the <span class=\"fl-inline\">yz</span> plane. Which signed areas change sign? What happens to the axial vector’s <span class=\"fl-inline\">x</span> component?</p>",
+    "heading": "Self-check",
+    "kind": "check",
+    "answer": "<p>Every area with one <span class=\"fl-inline\">x</span> index reverses, so <span class=\"fl-inline\">A_{xy}</span> and <span class=\"fl-inline\">A_{zx}</span> reverse. The <span class=\"fl-inline\">yz</span> projection is unchanged. The axial vector becomes <span class=\"fl-inline\">(3,6,-2)</span>, retaining its <span class=\"fl-inline\">x</span> component. This is the determinant factor in the reflection law for an axial vector.</p>"
    }
   ]
  },
@@ -230,6 +285,17 @@ Feynman.add('2-31', 'lessons', [
    {
     "body": "<p>Stress tensors connect continuum mechanics, elasticity, fluids, electromagnetism, seismology, structural analysis, and momentum conservation.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/2-31T-14-12.webp\" alt=\"Stress Tensor · each face normal selects a traction vector: normal and shear components\"></button><figcaption>Cauchy stress maps every surface normal to the traction transmitted across that plane.</figcaption></figure>",
     "heading": "Applications"
+   },
+   {
+    "body": "<p>A plane stress state has <span class=\"fl-inline\">\\sigma_{xx}=\\sigma_{yy}=0</span> and <span class=\"fl-inline\">\\sigma_{xy}=\\sigma_{yx}=30\\,\\mathrm{MPa}</span>. On a cut normal to <span class=\"fl-inline\">x</span> the force is purely tangential. What happens on a diagonal cut?</p><p>Choose the unit normal <span class=\"fl-inline\">\\mathbf n=(1,1)/\\sqrt2</span>. Multiplying the stress matrix by the normal gives</p><span class=\"fl-display\">\\mathbf t=\\frac{1}{\\sqrt2}\\begin{pmatrix}0&amp;30\\\\30&amp;0\\end{pmatrix}\\binom11\\,\\mathrm{MPa}=30\\,\\mathrm{MPa}\\,\\mathbf n.</span><p>The traction is entirely normal and tensile. For the perpendicular diagonal <span class=\"fl-inline\">\\mathbf n'=(1,-1)/\\sqrt2</span>, the same multiplication gives <span class=\"fl-inline\">-30\\,\\mathrm{MPa}\\,\\mathbf n'</span>, a compression. Pure shear in one orientation corresponds to a pair of equal and opposite normal stresses on rotated cuts.</p>",
+    "heading": "Worked example - Finding the pull hidden inside pure shear",
+    "kind": "example"
+   },
+   {
+    "body": "<p>A diagonal tensile cut has area <span class=\"fl-inline\">2.0\\,\\mathrm{cm^2}</span>. What force crosses it? What force acts on the opposite face of the same cut?</p>",
+    "heading": "Self-check",
+    "kind": "check",
+    "answer": "<p>Multiply the traction magnitude by area in square meters. The force is <span class=\"fl-inline\">(30\\times10^6)(2.0\\times10^{-4})=6000\\,\\mathrm N</span>. The other face has normal <span class=\"fl-inline\">-\\mathbf n</span>, so its traction reverses and the two internal forces cancel when the pieces are considered together.</p>"
    }
   ]
  },
@@ -269,6 +335,17 @@ Feynman.add('2-31', 'lessons', [
    {
     "body": "<p>Higher-rank tensors describe elasticity, piezoelectricity, nonlinear optics, viscosity, multipoles, transport coupling, and correlation functions.</p>",
     "heading": "Applications"
+   },
+   {
+    "body": "<p>In a piezoelectric response <span class=\"fl-inline\">E_i=\\sum_{jk}d_{ijk}\\sigma_{jk}</span>, suppose the only contributions to <span class=\"fl-inline\">E_3</span> are from <span class=\"fl-inline\">d_{312}=d_{321}=d</span>. Apply symmetric shear with <span class=\"fl-inline\">\\sigma_{12}=\\sigma_{21}=\\tau</span>.</p><p>The full tensor sum visits both index pairs. Collect them explicitly before replacing the pair by a single shear label.</p><span class=\"fl-display\">E_3=d_{312}\\sigma_{12}+d_{321}\\sigma_{21}=2d\\tau.</span><p>If <span class=\"fl-inline\">d=3.0\\times10^{-3}\\,\\mathrm{V\\,m/N}</span> and <span class=\"fl-inline\">\\tau=2.0\\,\\mathrm{MPa}</span>, the field is <span class=\"fl-inline\">1.2\\times10^4\\,\\mathrm{V/m}</span>. A table using one stress entry for this pair must absorb the factor of two into the corresponding coefficient if it uses the same field convention.</p>",
+    "heading": "Worked example - Why shear terms can bring in a factor of two",
+    "kind": "example"
+   },
+   {
+    "body": "<p>A table already gives a coefficient <span class=\"fl-inline\">6.0\\times10^{-3}\\,\\mathrm{V\\,m/N}</span> multiplying a single entry <span class=\"fl-inline\">\\tau</span>. Should you double the result again? How can you tell?</p>",
+    "heading": "Self-check",
+    "kind": "check",
+    "answer": "<p>No. Expand the table’s definition back into the two ordered index pairs. Its single coefficient already equals <span class=\"fl-inline\">d_{312}+d_{321}</span>. Multiplying directly by <span class=\"fl-inline\">2.0\\times10^6\\,\\mathrm{N/m^2}</span> reproduces <span class=\"fl-inline\">1.2\\times10^4\\,\\mathrm{V/m}</span>. Always check which quantities and shear convention the table uses.</p>"
    }
   ]
  },
@@ -308,6 +385,17 @@ Feynman.add('2-31', 'lessons', [
    {
     "body": "<p>The stress-energy tensor controls radiation pressure, relativistic field transformations, local conservation, gravitational sourcing, and momentum exchange between fields and matter.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/2-31T-17-23.webp\" alt=\"Em Momentum Tensor · u Sx Sy Sz · Sx Txx Txy Txz · Sy Tyx Tyy Tyz · Sz Tzx Tzy Tzz · one rank-two object packages energy density, flux, momentum, and stress\"></button><figcaption>Energy density, energy flux, momentum density, and momentum flux occupy one four-tensor.</figcaption></figure>",
     "heading": "Applications"
+   },
+   {
+    "body": "<p>Two mutually incoherent vacuum beams of equal intensity <span class=\"fl-inline\">I</span> cross the same region, one along <span class=\"fl-inline\">+x</span> and one along <span class=\"fl-inline\">-x</span>. Find the averaged energy density, momentum density and <span class=\"fl-inline\">xx</span> momentum flux.</p><p>Each beam has energy density <span class=\"fl-inline\">I/c</span>. Their Poynting vectors point in opposite directions, so the vector sum and the mean momentum density vanish.</p><span class=\"fl-display\">T^{00}=\\frac{2I}{c},\\qquad T^{0x}=0.</span><p>For the left-moving beam, both its <span class=\"fl-inline\">x</span> momentum and its crossing velocity have reversed. Their product has the same sign as for the right-moving beam.</p><span class=\"fl-display\">T^{xx}=\\frac{2I}{c}.</span><p>A surface can therefore have zero net energy transport through it and a nonzero normal momentum flux. The incoherence assumption removes the need to track a stationary interference pattern.</p>",
+    "heading": "Worked example - Two beams with no net energy flow",
+    "kind": "example"
+   },
+   {
+    "body": "<p>An opaque absorbing sheet is illuminated equally on its two faces by these beams. Does <span class=\"fl-inline\">T^{xx}=2I/c</span> mean it accelerates?</p>",
+    "heading": "Self-check",
+    "kind": "check",
+    "answer": "<p>Each face receives pressure <span class=\"fl-inline\">I/c</span> into the sheet, in opposite directions. The net external force is zero even though both faces are under compression. A force on a body requires the balance of tractions over its whole boundary.</p>"
    }
   ]
  },
