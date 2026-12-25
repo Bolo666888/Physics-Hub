@@ -702,19 +702,22 @@ Feynman.add('2-12', 'practice', {
    "id": "FRQ-15",
    "page": 19,
    "title": "Point-source illumination",
-   "prompt": "<p><b>(a) (3 points)</b> Derive inverse-square irradiance perpendicular to rays from isotropic geometric spreading.</p><p><b>(b) (3 points)</b> Derive the projected-area cosine factor for an arbitrarily oriented receiving patch.</p><p><b>(c) (3 points)</b> For a horizontal plane a vertical distance <i>z</i> below the source, express illumination in terms of lateral radius <i>ρ</i>.</p><p><b>(d) (3 points)</b> Identify the electrostatic analog and list two optical effects outside the model.</p>"
+   "prompt": "<p><b>(a) (3 points)</b> Derive inverse-square irradiance perpendicular to rays from isotropic geometric spreading.</p><p><b>(b) (3 points)</b> Derive the projected-area cosine factor for an arbitrarily oriented receiving patch.</p><p><b>(c) (3 points)</b> For a horizontal plane a vertical distance <i>z</i> below the source, express illumination in terms of lateral radius <i>ρ</i>.</p><p><b>(d) (3 points)</b> Identify the electrostatic analog and list two optical effects outside the model.</p>",
+   "section": "6"
   },
   {
    "id": "FRQ-16",
    "page": 19,
    "title": "Periodic lamp-array design",
-   "prompt": "<p><b>(a) (3 points)</b> Explain why a periodic source distribution of spacing <i>b</i> can be decomposed into a mean plus harmonics.</p><p><b>(b) (3 points)</b> Use Laplace's equation in the gap to derive the vertical decay factor for the <i>n</i>th harmonic.</p><p><b>(c) (3 points)</b> Assuming first-harmonic ratio <i>C<sub>1</sub></i>, derive the maximum spacing for ripple tolerance <i>δ</i> at distance <i>z</i>.</p><p><b>(d) (3 points)</b> Evaluate <i>b/z</i> for <i>C<sub>1</sub>=1</i> and <i>δ=10<sup>−3</sup></i>, then discuss two limitations.</p>"
+   "prompt": "<p><b>(a) (3 points)</b> Explain why a periodic source distribution of spacing <i>b</i> can be decomposed into a mean plus harmonics.</p><p><b>(b) (3 points)</b> Use Laplace's equation in the gap to derive the vertical decay factor for the <i>n</i>th harmonic.</p><p><b>(c) (3 points)</b> Assuming first-harmonic ratio <i>C<sub>1</sub></i>, derive the maximum spacing for ripple tolerance <i>δ</i> at distance <i>z</i>.</p><p><b>(d) (3 points)</b> Evaluate <i>b/z</i> for <i>C<sub>1</sub>=1</i> and <i>δ=10<sup>−3</sup></i>, then discuss two limitations.</p>",
+   "section": "6"
   },
   {
    "id": "FRQ-17",
    "page": 20,
    "title": "Compare three boundary types",
-   "prompt": "<p><b>(a) (3 points)</b> For a plane, state the scalar condition represented by a grounded conductor.</p><p><b>(b) (3 points)</b> State the derivative condition represented by a perfect thermal insulator or impermeable potential-flow wall.</p><p><b>(c) (3 points)</b> Explain the corresponding image signs for a point source near the plane.</p><p><b>(d) (3 points)</b> Discuss a material interface with nonzero coefficients on both sides and why a single equal or opposite image may need a different amplitude.</p>"
+   "prompt": "<p><b>(a) (3 points)</b> For a plane, state the scalar condition represented by a grounded conductor.</p><p><b>(b) (3 points)</b> State the derivative condition represented by a perfect thermal insulator or impermeable potential-flow wall.</p><p><b>(c) (3 points)</b> Explain the corresponding image signs for a point source near the plane.</p><p><b>(d) (3 points)</b> Discuss a material interface with nonzero coefficients on both sides and why a single equal or opposite image may need a different amplitude.</p>",
+   "section": "1"
   },
   {
    "id": "FRQ-18",
