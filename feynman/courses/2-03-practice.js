@@ -604,31 +604,36 @@ Feynman.add('2-03', 'practice', {
    "id": "FRQ-01",
    "page": 17,
    "title": "Parameterizing a curved path",
-   "prompt": "<p>Let <b><i>A</i></b> <i>=yx̂+xŷ</i>. Curve <i>C</i> is <b><i>r</i></b> <i>(t)=tx̂+t<sup>2</sup>ŷ</i>, <i>0≤ t≤2</i>.</p><p><b>(a) (3 points)</b> Find <i>d</i> <b><i>r</i></b>.</p><p><b>(b) (3 points)</b> Evaluate <b><i>A</i></b> along the path.</p><p><b>(c) (3 points)</b> Compute the line integral.</p><p><b>(d) (3 points)</b> Find a scalar potential and verify the result.</p>"
+   "prompt": "<p>Let <span class=\"fl-inline\">\\mathbf A=(y,x)</span> and follow <span class=\"fl-inline\">C</span> given by <span class=\"fl-inline\">\\mathbf r(t)=(t,t^2)</span> from <span class=\"fl-inline\">t=0</span> to <span class=\"fl-inline\">t=2</span>.</p><p><b>(a) (3 points)</b> Find <span class=\"fl-inline\">d\\mathbf r</span>.</p><p><b>(b) (3 points)</b> Evaluate <span class=\"fl-inline\">\\mathbf A</span> along the path.</p><p><b>(c) (3 points)</b> Compute <span class=\"fl-inline\">\\int_C\\mathbf A\\cdot d\\mathbf r</span>.</p><p><b>(d) (3 points)</b> Find a scalar potential and verify the result.</p>",
+   "section": "1"
   },
   {
    "id": "FRQ-02",
    "page": 17,
    "title": "Gradient theorem on two routes",
-   "prompt": "<p>For <i>ψ=x<sup>2</sup>+xy+y<sup>2</sup></i>, points are <i>P=(0,0)</i> and <i>Q=(1,2)</i>.</p><p><b>(a) (3 points)</b> Compute ∇ <i>ψ</i>.</p><p><b>(b) (3 points)</b> Use the gradient theorem for the integral from <i>P</i> to <i>Q</i>.</p><p><b>(c) (3 points)</b> Verify along the broken path <i>P→(1,0)→ Q</i>.</p><p><b>(d) (3 points)</b> State the integral from <i>Q</i> back to <i>P</i>.</p>"
+   "prompt": "<p>Let <span class=\"fl-inline\">\\psi=x^2+xy+y^2</span>, <span class=\"fl-inline\">P=(0,0)</span> and <span class=\"fl-inline\">Q=(1,2)</span>.</p><p><b>(a) (3 points)</b> Compute <span class=\"fl-inline\">\\nabla\\psi</span>.</p><p><b>(b) (3 points)</b> Use the gradient theorem to integrate <span class=\"fl-inline\">\\nabla\\psi</span> from <span class=\"fl-inline\">P</span> to <span class=\"fl-inline\">Q</span>.</p><p><b>(c) (3 points)</b> Verify along <span class=\"fl-inline\">P\\to(1,0)\\to Q</span> by direct integration.</p><p><b>(d) (3 points)</b> Find the integral from <span class=\"fl-inline\">Q</span> back to <span class=\"fl-inline\">P</span>.</p>",
+   "section": "1"
   },
   {
    "id": "FRQ-03",
    "page": 18,
    "title": "Testing a proposed potential",
-   "prompt": "<p>A planar field is <b><i>A</i></b> <i>=(2xy+y)x̂+(x<sup>2</sup>+x+3y<sup>2</sup>)ŷ</i>.</p><p><b>(a) (3 points)</b> Test whether a potential can exist on the plane.</p><p><b>(b) (3 points)</b> Construct the potential.</p><p><b>(c) (3 points)</b> Compute the integral from <i>(0,0)</i> to <i>(1,1)</i>.</p><p><b>(d) (3 points)</b> Find circulation around any closed loop.</p>"
+   "prompt": "<p>A planar field is <span class=\"fl-inline\">\\mathbf A=(2xy+y,x^2+x+3y^2)</span>.</p><p><b>(a) (3 points)</b> Test whether <span class=\"fl-inline\">\\mathbf A</span> can be a gradient on the whole plane.</p><p><b>(b) (3 points)</b> Construct a potential <span class=\"fl-inline\">\\psi</span> with <span class=\"fl-inline\">\\nabla\\psi=\\mathbf A</span>.</p><p><b>(c) (3 points)</b> Integrate the field from <span class=\"fl-inline\">(0,0)</span> to <span class=\"fl-inline\">(1,1)</span>.</p><p><b>(d) (3 points)</b> Find the circulation around any closed loop.</p>",
+   "section": "1"
   },
   {
    "id": "FRQ-04",
    "page": 18,
    "title": "Flux through a tilted disk",
-   "prompt": "<p>A disk of radius <i>0.30 m</i> has unit normal <i>(3x̂+4ẑ)/5</i>. A uniform field is <b><i>A</i></b> <i>=10ẑ</i>.</p><p><b>(a) (3 points)</b> Find the disk area.</p><p><b>(b) (3 points)</b> Find the normal component of the field.</p><p><b>(c) (3 points)</b> Compute flux.</p><p><b>(d) (3 points)</b> State the flux for the opposite orientation.</p>"
+   "prompt": "<p>A disk of radius <span class=\"fl-inline\">0.30\\,\\mathrm m</span> has unit normal <span class=\"fl-inline\">\\hat{\\mathbf n}=(3,0,4)/5</span> in a uniform field <span class=\"fl-inline\">\\mathbf A=10\\hat{\\mathbf z}</span>.</p><p><b>(a) (3 points)</b> Find the disk area.</p><p><b>(b) (3 points)</b> Find the signed normal component of the field.</p><p><b>(c) (3 points)</b> Compute the flux in field units times square meters.</p><p><b>(d) (3 points)</b> State the flux for the opposite orientation.</p>",
+   "section": "2"
   },
   {
    "id": "FRQ-05",
    "page": 18,
    "title": "Flux through a parameterized surface",
-   "prompt": "<p>Surface <i>S</i> is <b><i>r</i></b> <i>(u,v)=ux̂+vŷ+uvẑ</i> for <i>0≤ u,v≤1</i>, oriented upward. Let <b><i>A</i></b> <i>=ẑ</i>.</p><p><b>(a) (3 points)</b> Find the parameter tangents.</p><p><b>(b) (3 points)</b> Find an upward vector area element.</p><p><b>(c) (3 points)</b> Compute the flux.</p><p><b>(d) (3 points)</b> Explain the projected-area interpretation.</p>"
+   "prompt": "<p>The upward-oriented surface <span class=\"fl-inline\">S</span> is given by <span class=\"fl-inline\">\\mathbf r(u,v)=(u,v,uv)</span> for <span class=\"fl-inline\">0\\le u,v\\le1</span>. Let <span class=\"fl-inline\">\\mathbf A=\\hat{\\mathbf z}</span>.</p><p><b>(a) (3 points)</b> Find the parameter tangents.</p><p><b>(b) (3 points)</b> Find an upward vector area element.</p><p><b>(c) (3 points)</b> Compute the flux of <span class=\"fl-inline\">\\mathbf A</span> through <span class=\"fl-inline\">S</span>.</p><p><b>(d) (3 points)</b> Interpret it using projected area.</p>",
+   "section": "2"
   },
   {
    "id": "FRQ-06",
