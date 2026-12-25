@@ -9,7 +9,8 @@ Feynman.add('1-35', 'practice', {
     "Rod-rich far periphery",
     "Corneal epithelium",
     "Fovea"
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-02",
@@ -32,7 +33,8 @@ Feynman.add('1-35', 'practice', {
     "Only the lens processes spatial information.",
     "Interneurons combine receptor signals before ganglion-cell axons leave the eye.",
     "The optic nerve carries the original optical field."
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-04",
@@ -43,7 +45,8 @@ Feynman.add('1-35', 'practice', {
     "onto the optic disc, which amplifies light.",
     "from cones to the cornea.",
     "into a region with greater optical magnification but no receptors."
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-05",
@@ -54,7 +57,8 @@ Feynman.add('1-35', 'practice', {
     "increased relative sensitivity to shorter wavelengths as vision becomes rod dominated.",
     "migration of cone cells during dark adaptation.",
     "a spectral change in objects at dusk."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-06",
@@ -77,7 +81,8 @@ Feynman.add('1-35', 'practice', {
     "All visible wavelengths become physically equal.",
     "The pupil blocks all non-green light.",
     "The cornea ceases to refract color."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-08",
@@ -88,7 +93,8 @@ Feynman.add('1-35', 'practice', {
     "<i>40</i>",
     "<i>400</i>",
     "<i>802</i>"
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-09",
@@ -99,7 +105,8 @@ Feynman.add('1-35', 'practice', {
     "anomalous primaries.",
     "isomers.",
     "metamers."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-10",
@@ -110,7 +117,8 @@ Feynman.add('1-35', 'practice', {
     "The observer adjusts fields until their difference is not detectable.",
     "It assigns an absolute number to private sensation.",
     "It removes the observer from the apparatus."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-11",
@@ -121,7 +129,8 @@ Feynman.add('1-35', 'practice', {
     "<i>2X~ Y</i> always.",
     "<i>X+Z~ Y+Z</i>.",
     "<i>X</i> and <i>Y</i> have identical spectra."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-12",
@@ -132,7 +141,8 @@ Feynman.add('1-35', 'practice', {
     "emit negative photons from the first primary.",
     "subtract optical power from empty space.",
     "the test is outside human vision."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-13",
@@ -143,7 +153,8 @@ Feynman.add('1-35', 'practice', {
     "Any suitable linearly independent triple can coordinatize matches, sometimes using negative coefficients.",
     "Cone cells respond to exactly one wavelength each.",
     "Additive mixture is nonlinear."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-14",
@@ -166,7 +177,8 @@ Feynman.add('1-35', 'practice', {
     "It holds for every species and adaptation state.",
     "It proves the two sources have equal radiometric power at each wavelength.",
     "It can never be broken by changing field size."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-16",
@@ -177,7 +189,8 @@ Feynman.add('1-35', 'practice', {
     "Rods synthesize a new wavelength.",
     "The chromaticity must lie outside the visible region.",
     "Brown is strongly dependent on relative lightness and spatial context."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-17",
@@ -188,7 +201,8 @@ Feynman.add('1-35', 'practice', {
     "<i>R=∫ q(λ) dλ</i>, independent of the source.",
     "<i>R=∫ S(λ)q(λ) dλ</i>.",
     "<i>R=λ S(λ)</i> at the spectral peak only."
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-18",
@@ -199,7 +213,8 @@ Feynman.add('1-35', 'practice', {
     "Observer and viewing conditions",
     "Only their total watts",
     "A claim that no spectrometer can distinguish them"
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-19",
@@ -210,7 +225,8 @@ Feynman.add('1-35', 'practice', {
     "chromaticity but not level.",
     "the observer from trichromat to dichromat.",
     "the spectral locus itself."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-20",
@@ -221,7 +237,8 @@ Feynman.add('1-35', 'practice', {
     "Summing two LED emissions",
     "Combining two complex color coordinates",
     "Passing white light through stacked absorbing filters"
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-21",
@@ -256,7 +273,8 @@ Feynman.add('1-35', 'practice', {
     "The fact that three values existed",
     "Spectral-locus membership",
     "Overall tristimulus scale"
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-24",
@@ -267,7 +285,8 @@ Feynman.add('1-35', 'practice', {
     "on a circle centered at white.",
     "on the line segment joining their chromaticities.",
     "only at one endpoint."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-25",
@@ -290,7 +309,8 @@ Feynman.add('1-35', 'practice', {
     "Planck locus only.",
     "confusion axis.",
     "photopic luminosity curve."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-27",
@@ -301,7 +321,8 @@ Feynman.add('1-35', 'practice', {
     "scotopic whites.",
     "negative luminance.",
     "nonspectral purples."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-28",
@@ -312,7 +333,8 @@ Feynman.add('1-35', 'practice', {
     "only on the spectral locus.",
     "inside or on their gamut triangle.",
     "on one confusion line."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-29",
@@ -335,7 +357,8 @@ Feynman.add('1-35', 'practice', {
     "map, clip, or approximate it because it is out of gamut.",
     "increase all three drives equally until it enters the triangle.",
     "switch the observer to scotopic vision."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-31",
@@ -358,7 +381,8 @@ Feynman.add('1-35', 'practice', {
     "whether photons exist.",
     "every visual equivalence relation.",
     "coordinate numbers but not the underlying matches."
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-33",
@@ -381,7 +405,8 @@ Feynman.add('1-35', 'practice', {
     "cones contain no photopigment.",
     "L cones respond only to ultraviolet.",
     "all three curves are identical."
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-35",
@@ -392,7 +417,8 @@ Feynman.add('1-35', 'practice', {
     "Invertible linear combinations preserve all matching relations.",
     "Absorption is unrelated to wavelength.",
     "Cone responses cannot be measured indirectly."
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-36",
@@ -403,7 +429,8 @@ Feynman.add('1-35', 'practice', {
     "pupil diameter.",
     "chromaticity coordinates.",
     "perceived brightness flicker."
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-37",
@@ -414,7 +441,8 @@ Feynman.add('1-35', 'practice', {
     "tetrachromat.",
     "spectrometer.",
     "rod monochromat by definition."
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-38",
@@ -425,7 +453,8 @@ Feynman.add('1-35', 'practice', {
     "the monitor's gamma curve.",
     "chromaticities that collapse along a lost discrimination dimension.",
     "only colors invisible to all humans."
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-39",
@@ -436,7 +465,8 @@ Feynman.add('1-35', 'practice', {
     "long-, middle-, and short-wavelength spectral sensitivities.",
     "three display manufacturers.",
     "levels of dark adaptation."
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-40",
@@ -447,7 +477,8 @@ Feynman.add('1-35', 'practice', {
     "iris pigmentation.",
     "color-monitor calibration.",
     "rod phototransduction."
-   ]
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-41",
@@ -458,7 +489,8 @@ Feynman.add('1-35', 'practice', {
     "melanin.",
     "vitamin A.",
     "sodium chloride."
-   ]
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-42",
@@ -469,7 +501,8 @@ Feynman.add('1-35', 'practice', {
     "<i>0.06</i>",
     "<i>0.0144</i>",
     "<i>1.12</i>"
-   ]
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-43",
@@ -480,7 +513,8 @@ Feynman.add('1-35', 'practice', {
     "Stable background absorption can subtract away while the pigment-dependent change remains.",
     "It converts cones into rods.",
     "It proves a single classical electron crosses the molecule."
-   ]
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-44",
@@ -491,7 +525,8 @@ Feynman.add('1-35', 'practice', {
     "A spectrometer resolves two laser lines.",
     "A photodiode current increases with power.",
     "The same local white-source light looks bluish in a red-biased surround and white when expanded to fill the field."
-   ]
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-45",
@@ -502,7 +537,8 @@ Feynman.add('1-35', 'practice', {
     "equality of every spectrum reflected by a surface.",
     "absence of adaptation.",
     "a guarantee of perfect objective recovery."
-   ]
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-46",
@@ -513,7 +549,8 @@ Feynman.add('1-35', 'practice', {
     "humans have no spectral sensitivities.",
     "their sensor functions, adaptation, and processing differ.",
     "colorimetry forbids calibration."
-   ]
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-47",
@@ -524,7 +561,8 @@ Feynman.add('1-35', 'practice', {
     "reported appearance, receptor, spectrum, neural comparison",
     "retina, wavelength, private label, radiometry",
     "spectral input, receptor excitations, neural representation, reported appearance"
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-48",
@@ -535,7 +573,8 @@ Feynman.add('1-35', 'practice', {
     "Testing a different observer with different cone sensitivities",
     "Measuring the same fields with the same adapted eye",
     "Adding the same light to both sides within the linear range"
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-49",
@@ -546,7 +585,8 @@ Feynman.add('1-35', 'practice', {
     "Brightness is radiometric watts; luminance is wavelength.",
     "Luminance is standardized photometry, while brightness is a perception.",
     "Neither depends on spectral weighting."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-50",
@@ -557,127 +597,148 @@ Feynman.add('1-35', 'practice', {
     "Color is a wavelength printed on every photon.",
     "Only brain activity matters, so spectra are irrelevant.",
     "Three RGB monitor values completely specify every observer's experience."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "FRQ-01",
    "page": 14,
    "title": "Eye and retina map",
-   "prompt": "<p><b>(a) (3 points)</b> Trace light from air to the retina and name the main focusing and aperture structures.</p><p><b>(b) (3 points)</b> Compare foveal and peripheral receptor distributions and visual functions.</p><p><b>(c) (3 points)</b> Explain the anatomical origin of the blind spot and why it is usually unnoticed.</p><p><b>(d) (3 points)</b> Explain why optic-nerve output is not a pixel-for-pixel copy of receptor absorption.</p>"
+   "prompt": "<p><b>(a) (3 points)</b> Trace light from air to the retina and name the main focusing and aperture structures.</p><p><b>(b) (3 points)</b> Compare foveal and peripheral receptor distributions and visual functions.</p><p><b>(c) (3 points)</b> Explain the anatomical origin of the blind spot and why it is usually unnoticed.</p><p><b>(d) (3 points)</b> Explain why optic-nerve output is not a pixel-for-pixel copy of receptor absorption.</p>",
+   "section": "1"
   },
   {
    "id": "FRQ-02",
    "page": 14,
    "title": "Dark adaptation",
-   "prompt": "<p>An observer moves from a bright room into darkness. Cone threshold improves rapidly for several minutes; rod threshold continues improving over a longer period.</p><p><b>(a) (3 points)</b> Sketch and label qualitative threshold-versus-time curves on logarithmic axes.</p><p><b>(b) (3 points)</b> Explain the transition from photopic through mesopic to scotopic vision.</p><p><b>(c) (3 points)</b> Predict changes in acuity and color discrimination.</p><p><b>(d) (3 points)</b> Design a safe experiment to separate pupil-area effects from neural and pigment adaptation.</p>"
+   "prompt": "<p>An observer moves from a bright room into darkness. Cone threshold improves rapidly for several minutes; rod threshold continues improving over a longer period.</p><p><b>(a) (3 points)</b> Sketch and label qualitative threshold-versus-time curves on logarithmic axes.</p><p><b>(b) (3 points)</b> Explain the transition from photopic through mesopic to scotopic vision.</p><p><b>(c) (3 points)</b> Predict changes in acuity and color discrimination.</p><p><b>(d) (3 points)</b> Design a safe experiment to separate pupil-area effects from neural and pigment adaptation.</p>",
+   "section": "2"
   },
   {
    "id": "FRQ-03",
    "page": 14,
    "title": "Purkinje weighting",
-   "prompt": "<p>Two equal-power narrowband lights are at <i>650 nm</i> and <i>510 nm</i>. Use toy weights <i>V(650)=0.10</i>, <i>V(510)=0.50</i>, <i>V'(650)=0.002</i>, and <i>V'(510)=0.90</i>.</p><p><b>(a) (3 points)</b> Calculate the photopic response ratio <i>R<sub>510</sub>/R<sub>650</sub></i>.</p><p><b>(b) (3 points)</b> Calculate the scotopic response ratio.</p><p><b>(c) (3 points)</b> Explain the physical meaning of the change without claiming that either spectrum changed.</p><p><b>(d) (3 points)</b> Explain why deep-red lighting can reduce disruption of rod adaptation but is not a perfect guarantee.</p>"
+   "prompt": "<p>Two equal-power narrowband lights are at <i>650 nm</i> and <i>510 nm</i>. Use toy weights <i>V(650)=0.10</i>, <i>V(510)=0.50</i>, <i>V'(650)=0.002</i>, and <i>V'(510)=0.90</i>.</p><p><b>(a) (3 points)</b> Calculate the photopic response ratio <i>R<sub>510</sub>/R<sub>650</sub></i>.</p><p><b>(b) (3 points)</b> Calculate the scotopic response ratio.</p><p><b>(c) (3 points)</b> Explain the physical meaning of the change without claiming that either spectrum changed.</p><p><b>(d) (3 points)</b> Explain why deep-red lighting can reduce disruption of rod adaptation but is not a perfect guarantee.</p>",
+   "section": "2"
   },
   {
    "id": "FRQ-04",
    "page": 15,
    "title": "Averted vision and peripheral color",
-   "prompt": "<p><b>(a) (3 points)</b> Explain why a faint star can become visible with slightly averted gaze.</p><p><b>(b) (3 points)</b> Predict how color naming changes as a small colored card moves into the far periphery at fixed photopic luminance.</p><p><b>(c) (3 points)</b> Distinguish the optic-disc blind spot from rod-free foveal center.</p><p><b>(d) (3 points)</b> Propose a controlled psychophysical procedure testing detection, color naming, and motion sensitivity versus eccentricity.</p>"
+   "prompt": "<p><b>(a) (3 points)</b> Explain why a faint star can become visible with slightly averted gaze.</p><p><b>(b) (3 points)</b> Predict how color naming changes as a small colored card moves into the far periphery at fixed photopic luminance.</p><p><b>(c) (3 points)</b> Distinguish the optic-disc blind spot from rod-free foveal center.</p><p><b>(d) (3 points)</b> Propose a controlled psychophysical procedure testing detection, color naming, and motion sensitivity versus eccentricity.</p>",
+   "section": "2"
   },
   {
    "id": "FRQ-05",
    "page": 15,
    "title": "Null color matching",
-   "prompt": "<p><b>(a) (3 points)</b> Design a bipartite field for matching a test light with three adjustable primaries.</p><p><b>(b) (3 points)</b> Explain why the endpoint is a null measurement.</p><p><b>(c) (3 points)</b> State and interpret the additivity and positive-scaling laws.</p><p><b>(d) (3 points)</b> Name four conditions that must remain fixed for a transferable match claim.</p>"
+   "prompt": "<p><b>(a) (3 points)</b> Design a bipartite field for matching a test light with three adjustable primaries.</p><p><b>(b) (3 points)</b> Explain why the endpoint is a null measurement.</p><p><b>(c) (3 points)</b> State and interpret the additivity and positive-scaling laws.</p><p><b>(d) (3 points)</b> Name four conditions that must remain fixed for a transferable match claim.</p>",
+   "section": "3"
   },
   {
    "id": "FRQ-06",
    "page": 15,
    "title": "Negative coefficients",
-   "prompt": "<p>A match is recorded as <i>T~(-0.20,0.70,0.35)</i> in basis <i>A,B,C</i>.</p><p><b>(a) (3 points)</b> Translate this notation into actual light placement in the matching apparatus.</p><p><b>(b) (3 points)</b> Add <i>0.10A+0.05B</i> to both sides and write the new operational match.</p><p><b>(c) (3 points)</b> Explain why no negative photons are involved.</p><p><b>(d) (3 points)</b> Explain why a different primary basis can change coefficient signs without changing visual equivalence.</p>"
+   "prompt": "<p>A match is recorded as <i>T~(-0.20,0.70,0.35)</i> in basis <i>A,B,C</i>.</p><p><b>(a) (3 points)</b> Translate this notation into actual light placement in the matching apparatus.</p><p><b>(b) (3 points)</b> Add <i>0.10A+0.05B</i> to both sides and write the new operational match.</p><p><b>(c) (3 points)</b> Explain why no negative photons are involved.</p><p><b>(d) (3 points)</b> Explain why a different primary basis can change coefficient signs without changing visual equivalence.</p>",
+   "section": "3"
   },
   {
    "id": "FRQ-07",
    "page": 15,
    "title": "Tristimulus arithmetic",
-   "prompt": "<p>Let <i>X=(0.20,0.40,0.10)</i> and <i>Y=(0.30,0.10,0.50)</i>.</p><p><b>(a) (3 points)</b> Find <i>X+Y</i>.</p><p><b>(b) (3 points)</b> Find <i>2X+0.50Y</i>.</p><p><b>(c) (3 points)</b> Give a matrix expression for changing to a new invertible basis.</p><p><b>(d) (3 points)</b> State which properties of a match remain invariant under that basis change.</p>"
+   "prompt": "<p>Let <i>X=(0.20,0.40,0.10)</i> and <i>Y=(0.30,0.10,0.50)</i>.</p><p><b>(a) (3 points)</b> Find <i>X+Y</i>.</p><p><b>(b) (3 points)</b> Find <i>2X+0.50Y</i>.</p><p><b>(c) (3 points)</b> Give a matrix expression for changing to a new invertible basis.</p><p><b>(d) (3 points)</b> State which properties of a match remain invariant under that basis change.</p>",
+   "section": "3"
   },
   {
    "id": "FRQ-08",
    "page": 15,
    "title": "Metameric spectra",
-   "prompt": "<p>A toy eye has receptor sensitivities sampled in four wavelength bands:</p><span class=\"fl-display\">q_L=(1,1,0,0),\\quad q_M=(0,1,1,0),\\quad q_S=(0,0,1,1)</span><p>Two spectra are <i>S<sub>1</sub>=(1,0,1,0)</i> and <i>S<sub>2</sub>=(0,1,0,1)</i>.</p><p><b>(a) (3 points)</b> Calculate the three receptor responses to each spectrum.</p><p><b>(b) (3 points)</b> Decide whether they are metamers in this toy eye.</p><p><b>(c) (3 points)</b> Give a spectrometer measurement that still distinguishes them.</p><p><b>(d) (3 points)</b> Explain two ways the visual match could fail outside the stated condition.</p>"
+   "prompt": "<p>A toy eye has receptor sensitivities sampled in four wavelength bands:</p><span class=\"fl-display\">q_L=(1,1,0,0),\\quad q_M=(0,1,1,0),\\quad q_S=(0,0,1,1)</span><p>Two spectra are <i>S<sub>1</sub>=(1,0,1,0)</i> and <i>S<sub>2</sub>=(0,1,0,1)</i>.</p><p><b>(a) (3 points)</b> Calculate the three receptor responses to each spectrum.</p><p><b>(b) (3 points)</b> Decide whether they are metamers in this toy eye.</p><p><b>(c) (3 points)</b> Give a spectrometer measurement that still distinguishes them.</p><p><b>(d) (3 points)</b> Explain two ways the visual match could fail outside the stated condition.</p>",
+   "section": "3"
   },
   {
    "id": "FRQ-09",
    "page": 16,
    "title": "Chromaticity normalization",
-   "prompt": "<p>A stimulus has <i>(X,Y,Z)=(0.30,0.50,0.20)</i>.</p><p><b>(a) (3 points)</b> Calculate <i>x,y,z</i>.</p><p><b>(b) (3 points)</b> Repeat after multiplying all tristimulus values by <i>4</i>.</p><p><b>(c) (3 points)</b> Explain geometrically why the chromaticity is unchanged.</p><p><b>(d) (3 points)</b> State what additional coordinate or conditions are needed for a fuller color specification.</p>"
+   "prompt": "<p>A stimulus has <i>(X,Y,Z)=(0.30,0.50,0.20)</i>.</p><p><b>(a) (3 points)</b> Calculate <i>x,y,z</i>.</p><p><b>(b) (3 points)</b> Repeat after multiplying all tristimulus values by <i>4</i>.</p><p><b>(c) (3 points)</b> Explain geometrically why the chromaticity is unchanged.</p><p><b>(d) (3 points)</b> State what additional coordinate or conditions are needed for a fuller color specification.</p>",
+   "section": "4"
   },
   {
    "id": "FRQ-10",
    "page": 16,
    "title": "Mixture location",
-   "prompt": "<p>Light 1 has <b><i>T</i></b><i><sub>1</sub>=(0.60,0.30,0.10)</i>; Light 2 has <b><i>T</i></b><i><sub>2</sub>=(0.10,0.20,0.70)</i>.</p><p><b>(a) (3 points)</b> Find both endpoint chromaticities.</p><p><b>(b) (3 points)</b> Add one unit of each and find mixture chromaticity.</p><p><b>(c) (3 points)</b> Verify that the result lies on the endpoint line segment.</p><p><b>(d) (3 points)</b> Explain why equal watts would not necessarily produce the same point.</p>"
+   "prompt": "<p>Light 1 has <b><i>T</i></b><i><sub>1</sub>=(0.60,0.30,0.10)</i>; Light 2 has <b><i>T</i></b><i><sub>2</sub>=(0.10,0.20,0.70)</i>.</p><p><b>(a) (3 points)</b> Find both endpoint chromaticities.</p><p><b>(b) (3 points)</b> Add one unit of each and find mixture chromaticity.</p><p><b>(c) (3 points)</b> Verify that the result lies on the endpoint line segment.</p><p><b>(d) (3 points)</b> Explain why equal watts would not necessarily produce the same point.</p>",
+   "section": "4"
   },
   {
    "id": "FRQ-11",
    "page": 16,
    "title": "Display gamut",
-   "prompt": "<p><b>(a) (3 points)</b> Derive why nonnegative mixtures of three primaries form a triangle in chromaticity space.</p><p><b>(b) (3 points)</b> Explain why a visible target can lie outside that triangle.</p><p><b>(c) (3 points)</b> Distinguish an algebraic negative coefficient from a realizable display drive.</p><p><b>(d) (3 points)</b> Compare clipping, gamut compression, and changing primaries as responses to an out-of-gamut target.</p>"
+   "prompt": "<p><b>(a) (3 points)</b> Derive why nonnegative mixtures of three primaries form a triangle in chromaticity space.</p><p><b>(b) (3 points)</b> Explain why a visible target can lie outside that triangle.</p><p><b>(c) (3 points)</b> Distinguish an algebraic negative coefficient from a realizable display drive.</p><p><b>(d) (3 points)</b> Compare clipping, gamut compression, and changing primaries as responses to an out-of-gamut target.</p>",
+   "section": "4"
   },
   {
    "id": "FRQ-12",
    "page": 16,
    "title": "Spectral locus and purples",
-   "prompt": "<p><b>(a) (3 points)</b> Define the spectral locus operationally.</p><p><b>(b) (3 points)</b> Explain why the straight line joining its wavelength extremes is nonspectral.</p><p><b>(c) (3 points)</b> Explain why positive spectral mixtures fall within the boundary.</p><p><b>(d) (3 points)</b> State two limitations of using an <i>x,y</i> plot to predict appearance.</p>"
+   "prompt": "<p><b>(a) (3 points)</b> Define the spectral locus operationally.</p><p><b>(b) (3 points)</b> Explain why the straight line joining its wavelength extremes is nonspectral.</p><p><b>(c) (3 points)</b> Explain why positive spectral mixtures fall within the boundary.</p><p><b>(d) (3 points)</b> State two limitations of using an <i>x,y</i> plot to predict appearance.</p>",
+   "section": "4"
   },
   {
    "id": "FRQ-13",
    "page": 17,
    "title": "Cone-response model",
-   "prompt": "<p>Let a stimulus produce <i>(L,M,S)=(0.75,0.45,0.20)</i>. Define <i>Y=L+M</i>, <i>R<sub>G</sub>=L-M</i>, and <i>B<sub>Y</sub>=S-0.50(L+M)</i>.</p><p><b>(a) (3 points)</b> Calculate the three transformed signals.</p><p><b>(b) (3 points)</b> Explain what this coordinate change does and does not imply about neural wiring.</p><p><b>(c) (3 points)</b> Explain the principle of univariance for one cone class.</p><p><b>(d) (3 points)</b> Construct a different <span class=\"fl-inline\">(L,M,S)</span> triplet with the same <i>Y</i> but a different <i>R<sub>G</sub></i>.</p>"
+   "prompt": "<p>Let a stimulus produce <i>(L,M,S)=(0.75,0.45,0.20)</i>. Define <i>Y=L+M</i>, <i>R<sub>G</sub>=L-M</i>, and <i>B<sub>Y</sub>=S-0.50(L+M)</i>.</p><p><b>(a) (3 points)</b> Calculate the three transformed signals.</p><p><b>(b) (3 points)</b> Explain what this coordinate change does and does not imply about neural wiring.</p><p><b>(c) (3 points)</b> Explain the principle of univariance for one cone class.</p><p><b>(d) (3 points)</b> Construct a different <span class=\"fl-inline\">(L,M,S)</span> triplet with the same <i>Y</i> but a different <i>R<sub>G</sub></i>.</p>",
+   "section": "5"
   },
   {
    "id": "FRQ-14",
    "page": 17,
    "title": "A toy dichromat",
-   "prompt": "<p>A toy observer retains only <i>u=L+M</i> and <i>v=S</i>.</p><p><b>(a) (3 points)</b> Compare stimuli <i>A=(0.7,0.2,0.1)</i> and <i>B=(0.4,0.5,0.1)</i> for this observer.</p><p><b>(b) (3 points)</b> Identify the signal difference a typical trichromatic system could use.</p><p><b>(c) (3 points)</b> Explain how lost dimensionality produces confusion lines.</p><p><b>(d) (3 points)</b> State why this toy model should not be used as a complete clinical diagnosis.</p>"
+   "prompt": "<p>A toy observer retains only <i>u=L+M</i> and <i>v=S</i>.</p><p><b>(a) (3 points)</b> Compare stimuli <i>A=(0.7,0.2,0.1)</i> and <i>B=(0.4,0.5,0.1)</i> for this observer.</p><p><b>(b) (3 points)</b> Identify the signal difference a typical trichromatic system could use.</p><p><b>(c) (3 points)</b> Explain how lost dimensionality produces confusion lines.</p><p><b>(d) (3 points)</b> State why this toy model should not be used as a complete clinical diagnosis.</p>",
+   "section": "5"
   },
   {
    "id": "FRQ-15",
    "page": 17,
    "title": "Flicker photometry",
-   "prompt": "<p><b>(a) (3 points)</b> Describe a heterochromatic flicker-photometry procedure.</p><p><b>(b) (3 points)</b> Explain why a suitable alternation rate emphasizes luminance mismatch over hue change.</p><p><b>(c) (3 points)</b> Distinguish its output from a threshold-sensitivity curve.</p><p><b>(d) (3 points)</b> List controls and observer variables needed for reliable results.</p>"
+   "prompt": "<p><b>(a) (3 points)</b> Describe a heterochromatic flicker-photometry procedure.</p><p><b>(b) (3 points)</b> Explain why a suitable alternation rate emphasizes luminance mismatch over hue change.</p><p><b>(c) (3 points)</b> Distinguish its output from a threshold-sensitivity curve.</p><p><b>(d) (3 points)</b> List controls and observer variables needed for reliable results.</p>",
+   "section": "5"
   },
   {
    "id": "FRQ-16",
    "page": 17,
    "title": "Double-pass pigment absorption",
-   "prompt": "<p>A pigment has one-pass optical density <i>D=0.08</i>, later reduced by bleaching to <i>D=0.03</i>.</p><p><b>(a) (3 points)</b> Calculate prebleach and postbleach double-pass optical densities.</p><p><b>(b) (3 points)</b> Calculate corresponding ideal transmittances <span class=\"fl-inline\">T=10^{-D_2}</span>.</p><p><b>(c) (3 points)</b> Calculate the change in returned fraction.</p><p><b>(d) (3 points)</b> State three reasons a real in-eye reflectometry measurement is more complicated.</p>"
+   "prompt": "<p>A pigment has one-pass optical density <i>D=0.08</i>, later reduced by bleaching to <i>D=0.03</i>.</p><p><b>(a) (3 points)</b> Calculate prebleach and postbleach double-pass optical densities.</p><p><b>(b) (3 points)</b> Calculate corresponding ideal transmittances <span class=\"fl-inline\">T=10^{-D_2}</span>.</p><p><b>(c) (3 points)</b> Calculate the change in returned fraction.</p><p><b>(d) (3 points)</b> State three reasons a real in-eye reflectometry measurement is more complicated.</p>",
+   "section": "6"
   },
   {
    "id": "FRQ-17",
    "page": 17,
    "title": "Identifying photopigments",
-   "prompt": "<p><b>(a) (3 points)</b> Explain how bleaching-difference reflectometry isolates a changing pigment.</p><p><b>(b) (3 points)</b> Explain why a double optical pass improves sensitivity.</p><p><b>(c) (3 points)</b> Compare rhodopsin's role with L-, M-, and S-cone opsins.</p><p><b>(d) (3 points)</b> Explain why color-matching functions cannot simply be relabeled pigment absorption curves.</p>"
+   "prompt": "<p><b>(a) (3 points)</b> Explain how bleaching-difference reflectometry isolates a changing pigment.</p><p><b>(b) (3 points)</b> Explain why a double optical pass improves sensitivity.</p><p><b>(c) (3 points)</b> Compare rhodopsin's role with L-, M-, and S-cone opsins.</p><p><b>(d) (3 points)</b> Explain why color-matching functions cannot simply be relabeled pigment absorption curves.</p>",
+   "section": "6"
   },
   {
    "id": "FRQ-18",
    "page": 18,
    "title": "Colored shadows",
-   "prompt": "<p>White and red sources illuminate a screen from different directions, and an object casts overlapping shadows.</p><p><b>(a) (3 points)</b> Describe the local spectra in the two main shadow regions.</p><p><b>(b) (3 points)</b> Explain why the white-only region can appear bluish.</p><p><b>(c) (3 points)</b> Predict what happens as that region expands to fill the field.</p><p><b>(d) (3 points)</b> Design measurements separating local spectrum from reported appearance.</p>"
+   "prompt": "<p>White and red sources illuminate a screen from different directions, and an object casts overlapping shadows.</p><p><b>(a) (3 points)</b> Describe the local spectra in the two main shadow regions.</p><p><b>(b) (3 points)</b> Explain why the white-only region can appear bluish.</p><p><b>(c) (3 points)</b> Predict what happens as that region expands to fill the field.</p><p><b>(d) (3 points)</b> Design measurements separating local spectrum from reported appearance.</p>",
+   "section": "6"
   },
   {
    "id": "FRQ-19",
    "page": 18,
    "title": "Camera color management",
-   "prompt": "<p>A camera and human observer disagree about two fabrics under a narrow-band LED.</p><p><b>(a) (3 points)</b> Explain how different sensor sensitivities can create the disagreement.</p><p><b>(b) (3 points)</b> Explain why a matrix calibrated under daylight may fail under the LED.</p><p><b>(c) (3 points)</b> Propose a calibration dataset and validation protocol.</p><p><b>(d) (3 points)</b> State what successful standard-observer calibration still cannot guarantee.</p>"
+   "prompt": "<p>A camera and human observer disagree about two fabrics under a narrow-band LED.</p><p><b>(a) (3 points)</b> Explain how different sensor sensitivities can create the disagreement.</p><p><b>(b) (3 points)</b> Explain why a matrix calibrated under daylight may fail under the LED.</p><p><b>(c) (3 points)</b> Propose a calibration dataset and validation protocol.</p><p><b>(d) (3 points)</b> State what successful standard-observer calibration still cannot guarantee.</p>",
+   "section": "6"
   },
   {
    "id": "FRQ-20",
    "page": 18,
    "title": "Integrated color investigation",
-   "prompt": "<p>Design a study comparing photopic and scotopic ranking of four colored targets and testing one metameric pair.</p><p><b>(a) (3 points)</b> Specify stimuli, observers, apparatus, and adaptation protocol.</p><p><b>(b) (3 points)</b> State quantitative response and match measurements.</p><p><b>(c) (3 points)</b> Predict results using rods, cones, Purkinje shift, and metamerism.</p><p><b>(d) (3 points)</b> Identify confounds, ethical/safety controls, and criteria that would falsify your predictions.</p>"
+   "prompt": "<p>Design a study comparing photopic and scotopic ranking of four colored targets and testing one metameric pair.</p><p><b>(a) (3 points)</b> Specify stimuli, observers, apparatus, and adaptation protocol.</p><p><b>(b) (3 points)</b> State quantitative response and match measurements.</p><p><b>(c) (3 points)</b> Predict results using rods, cones, Purkinje shift, and metamerism.</p><p><b>(d) (3 points)</b> Identify confounds, ethical/safety controls, and criteria that would falsify your predictions.</p>",
+   "section": "3"
   }
  ],
  "reference": "<p>Unless stated otherwise, assume a typical trichromatic observer in bright light with fixed adaptation. Mix lights additively and use the same normalization for all tristimulus coordinates.</p>"
