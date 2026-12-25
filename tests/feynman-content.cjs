@@ -161,6 +161,7 @@ for (const [index, chapters] of [52, 42, 21].entries()) {
     const answers = bundle(key, 'answers');
     solutionDisplays += (JSON.stringify(answers).match(/fl-display/g) || []).length;
     const questions = practice.questions;
+    const explanations = new Map();
     assert.equal(questions.length, entry.mcq + entry.frq + Number(!!entry.bonus), key);
     assert.equal(Object.keys(answers).length, questions.length, key);
     for (const [i, q] of questions.entries()) {
@@ -173,6 +174,11 @@ for (const [index, chapters] of [52, 42, 21].entries()) {
       if (q.section) assert(topics.has(q.section), id);
       const solution = answers[q.id];
       assert(solution?.why?.trim(), id);
+      // Check the complete explanation within this chapter. Individual steps
+      // and equations can legitimately recur for closely related problems.
+      const explanation = solution.why.trim().replace(/\s+/g, ' ');
+      assert(!explanations.has(explanation), id + ' repeats the explanation from ' + explanations.get(explanation));
+      explanations.set(explanation, id);
       assert.doesNotMatch(solution.why, /[:=;]\s*<\/p>\s*$/, id + ' has an unfinished explanation');
       if (multiple) {
         mcq++;
@@ -181,7 +187,13 @@ for (const [index, chapters] of [52, 42, 21].entries()) {
         assert(choices.every(Boolean), id);
         assert.equal(new Set(choices).size, 4, id + ' duplicate choice');
         assert.match(solution.answer, /^[ABCD]$/, id);
-        if (solution.other) assert(!Object.hasOwn(solution.other, solution.answer), id);
+        if (solution.other) {
+          const wrong = [...'ABCD'].filter(letter => letter !== solution.answer);
+          assert.deepEqual(Object.keys(solution.other).sort(), wrong, id + ' incomplete or miskeyed feedback');
+          const reasons = wrong.map(letter => solution.other[letter].replace(/<[^>]*>/g, '').trim());
+          assert(reasons.every(Boolean), id + ' empty choice feedback');
+          assert.equal(new Set(reasons).size, wrong.length, id + ' duplicate choice feedback');
+        }
       } else {
         assert(!q.choices && !solution.answer, id);
         if (solution.why.includes('<b>(b)</b>')) {
