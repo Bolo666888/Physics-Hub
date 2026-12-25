@@ -402,101 +402,101 @@ Feynman.add('3-16', 'answers', {
  "MCQ-41": {
   "answer": "A",
   "page": 18,
-  "why": "<p>A coordinate-coupling phase or amplitude cannot generally be assigned to either factor separately. Deeper check: Give a separability check for a sampled amplitude table.</p>",
+  "why": "<p>Consider a short interaction <span class=\"fl-inline\">V=g(x_1-x_2)^2</span> while motion is negligible. On a grid <span class=\"fl-inline\">x_1,x_2\\in\\{0,a\\}</span> the phase factors form</p><span class=\"fl-display\">\\begin{pmatrix}1&amp;e^{-iu}\\\\e^{-iu}&amp;1\\end{pmatrix},\\quad u=ga^2t/\\hbar.</span><p>With nonzero initial factors at all four points, the determinant of the amplitude array becomes nonzero when <span class=\"fl-inline\">1-e^{-2iu}\\ne0</span>. A product would give zero. Even a phase alone can therefore create entanglement.</p>",
   "other": {
-   "B": "<p>The mechanism proposed in \"The wavefunction must remain a product by definition\" does not follow from factorization versus entanglement: it changes a quantity that the stated operation leaves fixed. Applying the actual transform, Hamiltonian, or boundary rule gives \"An initially factorized state can become entangled and no longer separate.\"</p>",
-   "C": "<p>The claim \"Only a global phase can ever appear\" uses the wrong Fourier phase, measure, or observable. Keeping the convention fixed through factorization versus entanglement gives \"An initially factorized state can become entangled and no longer separate.\"</p>",
-   "D": "<p>The mechanism proposed in \"The particles become experimentally distinguishable\" does not follow from factorization versus entanglement: it changes a quantity that the stated operation leaves fixed. Applying the actual transform, Hamiltonian, or boundary rule gives \"An initially factorized state can become entangled and no longer separate.\"</p>"
+   "B": "<p>The joint state can have unit norm and still be nonseparable.</p>",
+   "C": "<p>Different separations can accumulate different phases. A global phase is independent of both coordinates.</p>",
+   "D": "<p>A dynamical interaction changes amplitudes and correlations without exchanging species labels.</p>"
   }
  },
  "MCQ-42": {
   "answer": "C",
   "page": 19,
-  "why": "<p>Nonlocality is represented precisely by off-diagonal kernel support; Hermiticity can still preserve norm. Deeper check: State the Hermiticity condition on <i>W</i>.</p>",
+  "why": "<p>For a nonlocal operator the added term is</p><span class=\"fl-display\">(W\\psi)(x)=\\int W(x,x')\\psi(x')\\,dx'.</span><p>Values of the wavefunction at other positions can enter. With an appropriate domain the Hermitian condition <span class=\"fl-inline\">W(x,x')=W^*(x',x)</span> permits norm-preserving evolution.</p>",
   "other": {
-   "A": "<p>The statement \"It still reduces to pointwise multiplication without a delta\" mishandles measure or normalization. With Hamiltonian kernels and locality, the normalized and dimensionally consistent result is \"The evolution at <i>x</i> involves an integral over amplitudes at other <i>x'</i>.\"</p>",
-   "B": "<p>The mechanism proposed in \"The kinetic term must vanish\" does not follow from Hamiltonian kernels and locality: it changes a quantity that the stated operation leaves fixed. Applying the actual transform, Hamiltonian, or boundary rule gives \"The evolution at <i>x</i> involves an integral over amplitudes at other <i>x'</i>.\"</p>",
-   "D": "<p>The mechanism proposed in \"Normalization is automatically lost\" does not follow from Hamiltonian kernels and locality: it changes a quantity that the stated operation leaves fixed. Applying the actual transform, Hamiltonian, or boundary rule gives \"The evolution at <i>x</i> involves an integral over amplitudes at other <i>x'</i>.\"</p>"
+   "A": "<p>A regular kernel with support at different positions samples other amplitudes. Pointwise multiplication would require a kernel supported on the diagonal.</p>",
+   "B": "<p>A nonlocal interaction can be added to the usual kinetic operator without deleting the latter.</p>",
+   "D": "<p>Loss of norm is not a consequence of spatial range. Hermitian nonlocal interactions can generate unitary evolution.</p>"
   }
  },
  "MCQ-43": {
   "answer": "A",
   "page": 19,
-  "why": "<p>The plane-wave eigenvalue is a decisive sign check. Deeper check: Derive the momentum operator and square it.</p>",
+  "why": "<p>A plane wave has <span class=\"fl-inline\">p=\\hbar k</span> since <span class=\"fl-inline\">-i\\hbar\\partial_x e^{ikx}=\\hbar k e^{ikx}</span>. Squaring gives <span class=\"fl-inline\">p^2=-\\hbar^2\\partial_x^2</span> as an operator. Reversing the kinetic sign makes</p><span class=\"fl-display\">E_{\\rm wrong}(k)=-\\frac{\\hbar^2 k^2}{2m}.</span><p>For positive <span class=\"fl-inline\">m</span> there is then no lower energy bound as <span class=\"fl-inline\">|k|</span> grows.</p>",
   "other": {
-   "B": "<p>The mechanism proposed in \"The same positive spectrum appears\" does not follow from the kinetic-energy curvature operator: it changes a quantity that the stated operation leaves fixed. Applying the actual transform, Hamiltonian, or boundary rule gives \"Plane-wave kinetic energies become negative and decrease without bound as <i>k<sup>2</sup></i> grows.\"</p>",
-   "C": "<p>The claim \"Only global phases change\" uses the wrong Fourier phase, measure, or observable. Keeping the convention fixed through the kinetic-energy curvature operator gives \"Plane-wave kinetic energies become negative and decrease without bound as <i>k<sup>2</sup></i> grows.\"</p>",
-   "D": "<p>The claim \"Momentum becomes discrete on an infinite line\" uses the wrong Fourier phase, measure, or observable. Keeping the convention fixed through the kinetic-energy curvature operator gives \"Plane-wave kinetic energies become negative and decrease without bound as <i>k<sup>2</sup></i> grows.\"</p>"
+   "B": "<p>A second derivative gives <span class=\"fl-inline\">-k^2</span> on a plane wave. A positive prefactor therefore gives a negative eigenvalue for <span class=\"fl-inline\">k\\ne0</span>.</p>",
+   "C": "<p>The change is proportional to <span class=\"fl-inline\">k^2</span>, so different components acquire different relative phases.</p>",
+   "D": "<p>Reversing a coefficient does not add a box or a periodic boundary condition.</p>"
   }
  },
  "MCQ-44": {
   "answer": "D",
   "page": 19,
-  "why": "<p>Global phase cancels, while energy differences drive relative phase. Deeper check: Relate a beat frequency to spectroscopy.</p>",
+  "why": "<p>For a superposition of energies <span class=\"fl-inline\">E_1,E_2</span>, an observable with a nonzero off-diagonal element has an interference term</p><span class=\"fl-display\">2\\operatorname{Re}\\!\\left[c_1^*c_2 O_{12} e^{-i(E_2-E_1)t/\\hbar}\\right].</span><p>Its ordinary beat frequency is <span class=\"fl-inline\">|E_2-E_1|/h</span>, the frequency a resonant probe can address if it couples the levels.</p>",
   "other": {
-   "A": "<p>The statement \"Each component probability grows exponentially\" mishandles measure or normalization. With stationary-state time evolution, the normalized and dimensionally consistent result is \"Their relative phase, which can make interference observables oscillate at <i>(E<sub>2</sub>-E<sub>1</sub>)/</i>ℏ.\"</p>",
-   "B": "<p>The mechanism proposed in \"The common energy zero creates a new beat\" does not follow from stationary-state time evolution: it changes a quantity that the stated operation leaves fixed. Applying the actual transform, Hamiltonian, or boundary rule gives \"Their relative phase, which can make interference observables oscillate at <i>(E<sub>2</sub>-E<sub>1</sub>)/</i>ℏ.\"</p>",
-   "C": "<p>The mechanism proposed in \"No observable can ever depend on time\" does not follow from stationary-state time evolution: it changes a quantity that the stated operation leaves fixed. Applying the actual transform, Hamiltonian, or boundary rule gives \"Their relative phase, which can make interference observables oscillate at <i>(E<sub>2</sub>-E<sub>1</sub>)/</i>ℏ.\"</p>"
+   "A": "<p>The energy amplitudes have time factors of unit modulus. Their weights are fixed.</p>",
+   "B": "<p>A common shift changes neither the energy difference nor the interference term.</p>",
+   "C": "<p>Stationary eigenvalues of the fixed Hamiltonian stay fixed. The time dependence comes from the amplitudes.</p>"
   }
  },
  "MCQ-45": {
   "answer": "B",
   "page": 20,
-  "why": "<p>The tail length is <i>1/κ</i>; reducing <i>V-E</i> makes the tail broader. Deeper check: Compare with <i>E&gt;V</i>.</p>",
+  "why": "<p>The decaying amplitude has the form <span class=\"fl-inline\">e^{-\\kappa x}</span> with <span class=\"fl-inline\">\\kappa=\\sqrt{2m(V-E)}/\\hbar</span>. Its characteristic length is</p><span class=\"fl-display\">\\ell=\\frac{\\hbar}{\\sqrt{2m(V-E)}}.</span><p>Reducing the energy deficit to one quarter doubles this length. For <span class=\"fl-inline\">E&gt;V</span> the constant region supports oscillations instead.</p>",
   "other": {
-   "A": "<p>The mechanism proposed in \"It shrinks to zero\" does not follow from the sign of the stationary curvature: it changes a quantity that the stated operation leaves fixed. Applying the actual transform, Hamiltonian, or boundary rule gives \"It increases because the decay constant approaches zero.\"</p>",
-   "C": "<p>The absolute claim \"It remains exactly fixed by normalization\" extends beyond the stated model. The sign of the stationary curvature supports only the restricted conclusion \"It increases because the decay constant approaches zero.\"</p>",
-   "D": "<p>Substitution exposes the algebraic error in \"It becomes imaginary while still below <i>V</i>.\" Evaluating the sign of the stationary curvature with its units and boundary conditions produces \"It increases because the decay constant approaches zero.\"</p>"
+   "A": "<p>The inverse length tends to zero. The length is its reciprocal.</p>",
+   "C": "<p>An overall normalization affects the tail height, while <span class=\"fl-inline\">V-E</span> sets its decay rate.</p>",
+   "D": "<p>For <span class=\"fl-inline\">m&gt;0</span> and <span class=\"fl-inline\">E&lt;V</span> the square root giving the inverse length is real.</p>"
   }
  },
  "MCQ-46": {
   "answer": "A",
   "page": 20,
-  "why": "<p>The kinetic energy <i>E-V</i> shrinks, so momentum and wave number shrink. Deeper check: Relate local wavelength to semiclassical motion.</p>",
+  "why": "<p>At fixed total energy the local wavelength in an allowed constant region is</p><span class=\"fl-display\">\\lambda=\\frac{2\\pi}{k}=\\frac{h}{\\sqrt{2m(E-V)}}.</span><p>Raising <span class=\"fl-inline\">V</span> lowers the kinetic energy and increases the wavelength. In a slowly varying potential the same relation gives the local semiclassical scale away from a turning point.</p>",
   "other": {
-   "B": "<p>Substitution exposes the algebraic error in \"It decreases because <i>k</i> increases.\" Evaluating allowed-region oscillation with its units and boundary conditions produces \"It increases because <i>k</i> decreases.\"</p>",
-   "C": "<p>The mechanism proposed in \"It stays fixed by the energy zero\" does not follow from allowed-region oscillation: it changes a quantity that the stated operation leaves fixed. Applying the actual transform, Hamiltonian, or boundary rule gives \"It increases because <i>k</i> decreases.\"</p>",
-   "D": "<p>The mechanism proposed in \"Oscillation immediately becomes impossible for any raised potential\" does not follow from allowed-region oscillation: it changes a quantity that the stated operation leaves fixed. Applying the actual transform, Hamiltonian, or boundary rule gives \"It increases because <i>k</i> decreases.\"</p>"
+   "B": "<p>The wave number is proportional to <span class=\"fl-inline\">\\sqrt{E-V}</span>, which decreases.</p>",
+   "C": "<p>Raising <span class=\"fl-inline\">V</span> alone changes the kinetic energy. A common reference shift would move both <span class=\"fl-inline\">E</span> and <span class=\"fl-inline\">V</span>.</p>",
+   "D": "<p>A real nonzero wave number remains as long as <span class=\"fl-inline\">E&gt;V</span>.</p>"
   }
  },
  "MCQ-47": {
   "answer": "B",
   "page": 21,
-  "why": "<p>Oscillatory asymptotic boundary conditions admit continuous wave numbers rather than two-sided decay. Deeper check: Use node counting to order bound levels.</p>",
+  "why": "<p>Opening one side to a constant asymptotic potential <span class=\"fl-inline\">V_\\infty</span> permits traveling waves at every <span class=\"fl-inline\">E&gt;V_\\infty</span>. Their continuous wave numbers satisfy <span class=\"fl-inline\">E=V_\\infty+\\hbar^2 k^2/(2m)</span>. Bound levels below threshold can survive. For regular one-dimensional confinement they are ordered by interior node count, beginning with zero.</p>",
   "other": {
-   "A": "<p>The absolute claim \"All energies remain discrete by the same argument\" extends beyond the stated model. Global boundary selection of eigenvalues supports only the restricted conclusion \"A scattering continuum, possibly together with remaining bound states or resonances.\"</p>",
-   "C": "<p>The statement \"Every previous bound wavefunction becomes a delta at the wall\" mishandles measure or normalization. With global boundary selection of eigenvalues, the normalized and dimensionally consistent result is \"A scattering continuum, possibly together with remaining bound states or resonances.\"</p>",
-   "D": "<p>The mechanism proposed in \"Energy conservation ceases at infinity\" does not follow from global boundary selection of eigenvalues: it changes a quantity that the stated operation leaves fixed. Applying the actual transform, Hamiltonian, or boundary rule gives \"A scattering continuum, possibly together with remaining bound states or resonances.\"</p>"
+   "A": "<p>The old quantization used confinement on both sides. An open channel allows a continuous range of phases.</p>",
+   "C": "<p>A former confined packet can spread into the open channel. Removing a wall does not prepare an exact position ket.</p>",
+   "D": "<p>Once the new potential is time independent, a scattering state can have a conserved energy even at large distance.</p>"
   }
  },
  "MCQ-48": {
   "answer": "C",
   "page": 21,
-  "why": "<p>Integrating across the delta retains its finite area and yields the derivative discontinuity. Deeper check: Derive the jump coefficient for strength <i>g</i>.</p>",
+  "why": "<p>With a finite point potential <span class=\"fl-inline\">g\\delta(x)</span> integrate from <span class=\"fl-inline\">-\\epsilon</span> to <span class=\"fl-inline\">+\\epsilon</span> and shrink the interval. The regular terms vanish and</p><span class=\"fl-display\">-\\frac{\\hbar^2}{2m}[a'(0^+)-a'(0^-)]+ga(0)=0.</span><p>Thus the jump is <span class=\"fl-inline\">2mg\\,a(0)/\\hbar^2</span>. A node at the spike gives zero jump even for nonzero <span class=\"fl-inline\">g</span>.</p>",
   "other": {
-   "A": "<p>The absolute claim \"The same smooth derivative rule always holds\" extends beyond the stated model. Boundary matching from the differential equation supports only the restricted conclusion \"The wavefunction remains continuous but its derivative has a calculable jump.\"</p>",
-   "B": "<p>The mechanism proposed in \"The wavefunction must become infinite\" does not follow from boundary matching from the differential equation: it changes a quantity that the stated operation leaves fixed. Applying the actual transform, Hamiltonian, or boundary rule gives \"The wavefunction remains continuous but its derivative has a calculable jump.\"</p>",
-   "D": "<p>The option \"No boundary condition is needed\" applies the wrong boundary or asymptotic condition. Under boundary matching from the differential equation, the sign of (E-V) and the stated matching conditions instead require \"The wavefunction remains continuous but its derivative has a calculable jump.\"</p>"
+   "A": "<p>Only states with <span class=\"fl-inline\">ga(0)=0</span> retain a continuous derivative.</p>",
+   "B": "<p>An amplitude discontinuity would generate a derivative of a delta in the kinetic term, absent in this potential.</p>",
+   "D": "<p>A finite point potential need not force a node. It controls the derivative change.</p>"
   }
  },
  "MCQ-49": {
   "answer": "D",
   "page": 22,
-  "why": "<p>Resonances interpolate operationally through poles or peaks with nonzero width. Deeper check: Relate resonance width to lifetime.</p>",
+  "why": "<p>A quasi-bound packet can dwell near the scattering region and then escape. For a simple isolated pole at <span class=\"fl-inline\">E_R-i\\Gamma/2</span>, its survival amplitude has factor <span class=\"fl-inline\">e^{-\\Gamma t/(2\\hbar)}</span>. The survival probability falls as <span class=\"fl-inline\">e^{-\\Gamma t/\\hbar}</span>, giving lifetime <span class=\"fl-inline\">\\tau=\\hbar/\\Gamma</span> in the exponential regime.</p>",
   "other": {
-   "A": "<p>The option \"It is an exact bound state with infinite lifetime\" applies the wrong boundary or asymptotic condition. Under asymptotic normalization classes, the sign of (E-V) and the stated matching conditions instead require \"It has scattering-like outgoing behavior with a long-lived localized enhancement, not a true normalizable stationary bound state.\"</p>",
-   "B": "<p>The mechanism proposed in \"It is merely an arbitrary energy-zero shift\" does not follow from asymptotic normalization classes: it changes a quantity that the stated operation leaves fixed. Applying the actual transform, Hamiltonian, or boundary rule gives \"It has scattering-like outgoing behavior with a long-lived localized enhancement, not a true normalizable stationary bound state.\"</p>",
-   "C": "<p>The mechanism proposed in \"It requires probabilities above one\" does not follow from asymptotic normalization classes: it changes a quantity that the stated operation leaves fixed. Applying the actual transform, Hamiltonian, or boundary rule gives \"It has scattering-like outgoing behavior with a long-lived localized enhancement, not a true normalizable stationary bound state.\"</p>"
+   "A": "<p>A true stationary bound state retains its probability indefinitely under a fixed closed Hamiltonian.</p>",
+   "B": "<p>An energy offset moves the spectrum uniformly and cannot produce a peak of finite width.</p>",
+   "C": "<p>Probability can leave a chosen spatial region while the total packet norm stays one.</p>"
   }
  },
  "MCQ-50": {
   "answer": "D",
   "page": 22,
-  "why": "<p>Magnetic coupling changes canonical-versus-kinetic momentum and may act on spin. Deeper check: Name an experiment requiring spin components.</p>",
+  "why": "<p>In SI units a particle of charge <span class=\"fl-inline\">q</span> has kinetic momentum</p><span class=\"fl-display\">\\boldsymbol\\pi=-i\\hbar\\nabla-q\\mathbf A,</span><p>and kinetic energy <span class=\"fl-inline\">\\boldsymbol\\pi^2/(2m)</span>. Intrinsic magnetic moments can require an additional spin coupling. For example, the Stern–Gerlach separation of spin-half atoms requires an internal spin description even though the atoms are electrically neutral overall.</p>",
   "other": {
-   "A": "<p>The option \"Keep the bare canonical-gradient operator unchanged in every gauge\" introduces or omits physics not contained in the scalar position equation. Keeping the model boundary in the domain of the scalar position equation gives \"Use gauge-covariant momentum and, when relevant, spinor components and magnetic moments.\"</p>",
-   "B": "<p>The statement \"Replace probability amplitudes by classical paths\" mishandles measure or normalization. With the domain of the scalar position equation, the normalized and dimensionally consistent result is \"Use gauge-covariant momentum and, when relevant, spinor components and magnetic moments.\"</p>",
-   "C": "<p>The mechanism proposed in \"Make energy complex solely because the field is present\" does not follow from the domain of the scalar position equation: it changes a quantity that the stated operation leaves fixed. Applying the actual transform, Hamiltonian, or boundary rule gives \"Use gauge-covariant momentum and, when relevant, spinor components and magnetic moments.\"</p>"
+   "A": "<p>The ordinary gradient alone misses the magnetic contribution and fails to compensate a position-dependent gauge phase.</p>",
+   "B": "<p>A magnetic field changes phase evolution and interference, which are accessible within quantum mechanics.</p>",
+   "C": "<p>A real magnetic field can be represented by a Hermitian Hamiltonian. It does not by itself imply complex measured energies.</p>"
   }
  },
  "FRQ-01": {

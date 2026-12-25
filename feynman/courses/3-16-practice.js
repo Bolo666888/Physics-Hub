@@ -483,13 +483,14 @@ Feynman.add('3-16', 'practice', {
   {
    "id": "MCQ-41",
    "page": 12,
-   "prompt": "<p>An interaction <i>V(x<sub>1</sub>-x<sub>2</sub>)</i> acts for a finite time. What may happen?</p>",
+   "prompt": "<p>Two distinguishable particles start in a product state and interact through <span class=\"fl-inline\">V(x_1-x_2)</span> for a finite time. What can occur?</p>",
    "choices": [
-    "An initially factorized state can become entangled and no longer separate.",
-    "The wavefunction must remain a product by definition.",
-    "Only a global phase can ever appear.",
-    "The particles become experimentally distinguishable."
-   ]
+    "The particles can become entangled.",
+    "Normalization requires the state to stay a product.",
+    "Dependence on the relative position can generate only a global phase.",
+    "The two particles must exchange their physical identities."
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-42",
@@ -500,51 +501,56 @@ Feynman.add('3-16', 'practice', {
     "The kinetic term must vanish.",
     "The evolution at <i>x</i> involves an integral over amplitudes at other <i>x'</i>.",
     "Normalization is automatically lost."
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-43",
    "page": 12,
-   "prompt": "<p>A learner chooses the opposite sign. What unphysical free spectrum follows?</p>",
+   "prompt": "<p>If a free particle of mass <span class=\"fl-inline\">m&gt;0</span> is assigned <span class=\"fl-inline\">+\\hbar^2\\partial_x^2/(2m)</span> in place of the usual kinetic operator, what happens to its spectrum on the infinite line?</p>",
    "choices": [
     "Plane-wave kinetic energies become negative and decrease without bound as <i>k<sup>2</sup></i> grows.",
     "The same positive spectrum appears.",
     "Only global phases change.",
     "Momentum becomes discrete on an infinite line."
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-44",
    "page": 12,
-   "prompt": "<p>Two stationary energies are superposed. What becomes time dependent observably?</p>",
+   "prompt": "<p>A coherent superposition contains two different stationary energies of a time-independent Hamiltonian. What can make a measured expectation oscillate?</p>",
    "choices": [
-    "Each component probability grows exponentially.",
-    "The common energy zero creates a new beat.",
-    "No observable can ever depend on time.",
-    "Their relative phase, which can make interference observables oscillate at <i>(E<sub>2</sub>-E<sub>1</sub>)/</i>ℏ."
-   ]
+    "Exponential growth of each energy probability.",
+    "A change of the common energy reference.",
+    "A change of the two energy eigenvalues during free evolution.",
+    "Relative phase evolution at angular frequency <span class=\"fl-inline\">|E_2-E_1|/\\hbar</span>."
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-45",
    "page": 13,
-   "prompt": "<p>The energy approaches <i>V</i> from below. What happens to the penetration length?</p>",
+   "prompt": "<p>As <span class=\"fl-inline\">E</span> approaches a constant barrier energy <span class=\"fl-inline\">V</span> from below, how does the amplitude penetration length change?</p>",
    "choices": [
-    "It shrinks to zero.",
-    "It increases because the decay constant approaches zero.",
-    "It remains exactly fixed by normalization.",
-    "It becomes imaginary while still below <i>V</i>."
-   ]
+    "It tends to zero.",
+    "It increases without bound.",
+    "It remains fixed by the normalization.",
+    "It becomes imaginary at a finite <span class=\"fl-inline\">E&lt;V</span>."
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-46",
    "page": 13,
-   "prompt": "<p>The potential is raised while <i>E</i> stays above it. How does the wavelength change?</p>",
+   "prompt": "<p>In a region with <span class=\"fl-inline\">E&gt;V</span>, raise the constant potential while holding <span class=\"fl-inline\">E</span> fixed and still above <span class=\"fl-inline\">V</span>. How does the wavelength change?</p>",
    "choices": [
     "It increases because <i>k</i> decreases.",
     "It decreases because <i>k</i> increases.",
     "It stays fixed by the energy zero.",
     "Oscillation immediately becomes impossible for any raised potential."
-   ]
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-47",
@@ -555,29 +561,32 @@ Feynman.add('3-16', 'practice', {
     "A scattering continuum, possibly together with remaining bound states or resonances.",
     "Every previous bound wavefunction becomes a delta at the wall.",
     "Energy conservation ceases at infinity."
-   ]
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-48",
    "page": 13,
-   "prompt": "<p>The potential contains a delta spike. What changes?</p>",
+   "prompt": "<p>For a finite point potential <span class=\"fl-inline\">g\\delta(x)</span> at constant mass, what matching rule applies?</p>",
    "choices": [
-    "The same smooth derivative rule always holds.",
-    "The wavefunction must become infinite.",
-    "The wavefunction remains continuous but its derivative has a calculable jump.",
-    "No boundary condition is needed."
-   ]
+    "The amplitude and its derivative must both be continuous for all solutions.",
+    "The amplitude jumps by <span class=\"fl-inline\">g</span> while the derivative stays fixed.",
+    "The amplitude is continuous and the derivative jump is proportional to the amplitude there.",
+    "The amplitude must vanish at the spike."
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-49",
    "page": 13,
    "prompt": "<p>A finite-lived resonance is observed. Which description is most accurate?</p>",
    "choices": [
-    "It is an exact bound state with infinite lifetime.",
-    "It is merely an arbitrary energy-zero shift.",
-    "It requires probabilities above one.",
-    "It has scattering-like outgoing behavior with a long-lived localized enhancement, not a true normalizable stationary bound state."
-   ]
+    "It has a square-integrable stationary wavefunction with permanently fixed localized probability.",
+    "It is a common energy shift of all scattering states.",
+    "It represents a total probability greater than one.",
+    "It is a localized enhancement with nonzero energy width and escape into outgoing channels."
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-50",
@@ -588,7 +597,8 @@ Feynman.add('3-16', 'practice', {
     "Replace probability amplitudes by classical paths.",
     "Make energy complex solely because the field is present.",
     "Use gauge-covariant momentum and, when relevant, spinor components and magnetic moments."
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "FRQ-01",
