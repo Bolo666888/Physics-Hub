@@ -1,7 +1,7 @@
 'use strict';
 
 APFigures.add(({g,deg,round,label,line,dot,rect,circle,path,arrow,samples,axes,dash,
-  orange,blue,mint,muted,gridColor,white,focusDot,rayKey}) => {
+  orange,blue,mint,muted,gridColor,foreground,focusDot,rayKey}) => {
   const {PI,sin,cos,tan,asin,acos,abs,exp,sqrt,min,max}=Math;
   return {
     molecules: {
@@ -9,16 +9,16 @@ APFigures.add(({g,deg,round,label,line,dot,rect,circle,path,arrow,samples,axes,d
       note:'This sealed container holds helium at constant volume, with a pressure of 100 kPa at 300 K. The arrows show a sample of velocity directions. Double the temperature. Each collision delivers more momentum and return trips take less time.',
       draw(t) {
         const scale=sqrt(t/300),speed=sqrt(3*8.314*t/.004);
-        let s=rect(26,39,270,240,'#122338',7)+path([[26,39],[296,39],[296,279],[26,279],[26,39]],muted);
+        let s=rect(26,39,270,240,'var(--fig-medium)',7)+path([[26,39],[296,39],[296,279],[26,279],[26,39]],muted);
         for(const [x,y,a,k] of [[72,82,12,1],[181,100,240,.86],[237,104,321,1.1],[92,172,298,.76],
           [183,161,135,1.25],[265,179,190,.81],[102,244,206,.91],[144,209,30,.85],[248,243,152,1.36]]) {
-          s+=arrow(x,y,30*k*scale*cos(a*deg),30*k*scale*sin(a*deg),blue)+dot(x,y,6,white);
+          s+=arrow(x,y,30*k*scale*cos(a*deg),30*k*scale*sin(a*deg),blue)+dot(x,y,6,foreground);
         }
         const bars=[['Impulse per hit',scale,orange],['Hits per second',scale,blue],['Pressure',t/300,mint]];
         bars.forEach(([name,r,col],i)=>{
           const y=45+95*i;
           s+=label(331,y,name,'start',col)+rect(331,y+14,253,24,gridColor,3)+rect(331,y+14,r*90,24,col,3)
-            +line(421,y+7,421,y+47,white,dash);
+            +line(421,y+7,421,y+47,foreground,dash);
         });
         return [s,'Rms speed '+round(speed,0)+' m/s · Pressure '+round(t/3,1)+' kPa · Dashed marks at 300 K'];
       }
@@ -40,7 +40,7 @@ APFigures.add(({g,deg,round,label,line,dot,rect,circle,path,arrow,samples,axes,d
       draw(p) {
         const {X,Y,grid}=axes('Volume (L)','Pressure (kPa)',[0,1,2,3,4,5],[0,100,200,300,400]);
         const a=X(1),b=X(4),u=Y(p),v=Y(150),z=(u+v)/2;
-        return [grid+rect(a,min(u,v),b-a,abs(u-v),'#21434b')+line(a,v,a,u,mint)+line(b,u,b,v,mint)
+        return [grid+rect(a,min(u,v),b-a,abs(u-v),'var(--fig-green-fill)')+line(a,v,a,u,mint)+line(b,u,b,v,mint)
           +arrow(a,z+(v-u)*.14,0,(u-v)*.28,mint)+arrow(b,z+(u-v)*.14,0,(v-u)*.28,mint)
           +line(a,u,b,u,orange)+arrow(a+75,u,54,0,orange)+line(a,v,b,v,blue)+arrow(b-75,v,-54,0,blue),
           'Work by gas '+3*(p-150)+' J · Net heat in '+3*(p-150)+' J · Internal energy change 0 J'];
@@ -53,7 +53,7 @@ APFigures.add(({g,deg,round,label,line,dot,rect,circle,path,arrow,samples,axes,d
         const P=20/(.25+d/4),j=20-.25*P;
         const {X,Y,grid}=axes('Depth (cm)','Temperature (°C)',[0,5,10,15,20],[0,5,10,15,20]);
         return [grid+line(X(0),Y(20),X(10),Y(j),orange)+line(X(10),Y(j),X(10+d),Y(0),blue)
-          +line(X(10),Y(0),X(10),Y(j),white,dash)+dot(X(10),Y(j),6,mint)+dot(X(10+d),Y(0),6,blue),
+          +line(X(10),Y(0),X(10),Y(j),foreground,dash)+dot(X(10),Y(j),6,mint)+dot(X(10+d),Y(0),6,blue),
           'Interface '+round(j,1)+' °C · Heat transfer rate '+round(P,1)+' W'];
       }
     },
@@ -62,12 +62,12 @@ APFigures.add(({g,deg,round,label,line,dot,rect,circle,path,arrow,samples,axes,d
       note:'Light travels from glass of index 1.50 into air of index 1.00. Angles are measured from the dashed normal. Orange shows the incident and reflected rays. Blue shows transmission. The drawing tracks direction alone. Arrow lengths do not indicate intensity.',
       draw(a) {
         const s=sin(deg*a),c=cos(deg*a),b=1.5*s,tx=310,ty=163;
-        let svg=rect(14,ty,592,150,'#1a324a')+line(14,ty,606,ty,white)+line(tx,17,tx,306,muted,dash)
+        let svg=rect(14,ty,592,150,'var(--fig-medium)')+line(14,ty,606,ty,foreground)+line(tx,17,tx,306,muted,dash)
           +label(37,42,'Air','start')+label(37,290,'Glass','start')
           +arrow(tx-133*s,ty+133*c,133*s,-133*c,orange)+arrow(tx,ty,133*s,133*c,orange)
           +path(samples(t=>[tx-49*sin(t),ty+49*cos(t)],0,a*deg),orange);
         if(b<=1)svg+=arrow(tx,ty,139*b,-139*sqrt(1-b*b),blue)+path(samples(t=>[tx+47*sin(t),ty-47*cos(t)],0,asin(b)),blue);
-        return [svg+dot(tx,ty,4,white),'Critical angle 41.81° · '+(b>1?'Total internal reflection':'Refraction angle '+round(asin(b)/deg,1)+'°')];
+        return [svg+dot(tx,ty,4,foreground),'Critical angle 41.81° · '+(b>1?'Total internal reflection':'Refraction angle '+round(asin(b)/deg,1)+'°')];
       }
     },
     planeMirror: {
@@ -75,7 +75,7 @@ APFigures.add(({g,deg,round,label,line,dot,rect,circle,path,arrow,samples,axes,d
       note:'The blue rays leave the point object. The orange rays reflect from the vertical mirror. Extend the reflections backward along the dashed lines until they meet. Light from the object stays in front of the mirror.',
       draw(d) {
         const u=114*d;
-        let s=rect(310,20,8,281,muted,1)+line(310,20,310,301,white)
+        let s=rect(310,20,8,281,muted,1)+line(310,20,310,301,foreground)
           +line(310-u,161,310+u,161,muted,dash)+dot(310-u,161,8,blue)+circle(310+u,161,8,mint)
           +label(310-u,136,'Object','middle',blue)+label(310+u,136,'Image','middle',mint)
           +label(310,315,'Mirror');
@@ -94,11 +94,11 @@ APFigures.add(({g,deg,round,label,line,dot,rect,circle,path,arrow,samples,axes,d
         const x=cx-L*d,xi=cx-L*i,y=cy-m*h;
         const r=min(cx-17,L*(296-cy+h)/h),s=min(cx-17,L*d*(296-cy)/h);
         let svg=rayKey(far,m>0)+line(12,cy,606,cy,muted)
-          +path(samples(t=>[cx-22*t*t,cy+t*125],-1,1),white)
+          +path(samples(t=>[cx-22*t*t,cy+t*125],-1,1),foreground)
           +line(x,cy-h,cx,cy-h,blue)
           +arrow(cx,cy-h,-r,h*r/L,blue)+line(x,cy-h,cx,cy,orange)+arrow(cx,cy,-s,h*s/(d*L),orange);
         if(i<0)svg+=line(cx,cy-h,xi,y,blue,dash)+line(cx,cy,xi,y,orange,dash);
-        svg+=focusDot(cx-L,cy)+arrow(x,cy,0,-h,white);
+        svg+=focusDot(cx-L,cy)+arrow(x,cy,0,-h,foreground);
         if(!far)svg+=arrow(xi,cy,0,y-cy,mint);
         return [svg,far?'Parallel outgoing rays · Image at infinity':(i>0?'Real, inverted':'Virtual, upright')+' · Image distance '+round(i)+' f · Magnification '+round(m)];
       }
@@ -111,7 +111,7 @@ APFigures.add(({g,deg,round,label,line,dot,rect,circle,path,arrow,samples,axes,d
         let svg=line(77,159,536,159,gridColor)+label(61,128,'Behind')+label(552,128,'Ahead')
           +dot(61,159,8,blue)+dot(552,159,8,orange);
         for(let n=8;n>=1;n--)svg+=circle(now-17*n*s,159,17*n,n%2?muted:'#5889b3')+dot(now-17*n*s,159,3,muted);
-        return [svg+arrow(now,159,100*s,0,mint)+dot(now,159,7,white)
+        return [svg+arrow(now,159,100*s,0,mint)+dot(now,159,7,foreground)
           +label(61,205,round(500/(1+s),0)+' Hz','middle',blue)+label(552,205,round(500/(1-s),0)+' Hz','middle',orange),
           'Wavelength behind '+round((340+v)/500,3)+' m · Ahead '+round((340-v)/500,3)+' m'];
       }
@@ -172,7 +172,7 @@ APFigures.add(({g,deg,round,label,line,dot,rect,circle,path,arrow,samples,axes,d
         const E=k=>-13.6/k**2,Y=k=>34-E(k)*73,x=z=>315+(z-360)*.82;
         const d=E(n)-E(2),w=1239.84/d;
         let s=label(29,23,'Energy (eV)','start')+label(291,91,'Wavelength (nm)','start')+line(34,34,234,34,muted,dash)
-          +label(208,302,'n = 2','middle',white)+label(42,302,'−3.4','start');
+          +label(208,302,'n = 2','middle',foreground)+label(42,302,'−3.4','start');
         for(let k=2;k<=8;k++)s+=line(34,Y(k),234,Y(k),[n,2].includes(k)?mint:muted);
         s+=arrow(129,Y(n),0,Y(2)-Y(n),mint)+dot(129,Y(n),4,mint)
           +line(x(360),200,x(700),200,muted)+label(453,260,'n = 3 through 8 → 2');
@@ -200,13 +200,13 @@ APFigures.add(({g,deg,round,label,line,dot,rect,circle,path,arrow,samples,axes,d
       title:'Which engine designs are possible?',input:'Proposed work per cycle',unit:'J',min:0,max:1200,step:20,start:360,
       note:'A proposed engine absorbs 1,200 J from a 500 K bath and rejects the remainder to a 300 K bath. Energy balances at every setting. Move the slider until the entropy change of the two baths reaches zero.',
       draw(w) {
-        const q=1200-w,ds=round(q/300-1200/500,3),c=ds>=0?mint:'#ff9994';
-        const s=label(38,32,'Input from hot bath','start',orange)+label(578,32,'1,200 J','end',white)
+        const q=1200-w,ds=round(q/300-1200/500,3),c=ds>=0?mint:'var(--fig-red)';
+        const s=label(38,32,'Input from hot bath','start',orange)+label(578,32,'1,200 J','end',foreground)
           +rect(38,56,.45*w,42,mint)+rect(38+.45*w,56,.45*q,42,blue)
           +label(38,129,'Work '+w+' J','start',mint)+label(578,129,'To cold bath '+q+' J','end',blue)
-          +label(38,188,'Total entropy change (J/K)','start',white)+line(40,244,580,244,muted)
+          +label(38,188,'Total entropy change (J/K)','start',foreground)+line(40,244,580,244,muted)
           +rect(364+min(0,ds*135),227,abs(ds*135),34,c)
-          +line(364,216,364,271,white,dash)
+          +line(364,216,364,271,foreground,dash)
           +label(40,296,'−2.4')+label(364,296,'0')+label(580,296,'+1.6');
         return [s,'Efficiency '+round(w/12,1)+'% · Entropy change '+ds+' J/K · '+(ds<0?'Violates the second law':ds===0?'Reversible limit':'Allowed by the second law')];
       }
@@ -226,7 +226,7 @@ APFigures.add(({g,deg,round,label,line,dot,rect,circle,path,arrow,samples,axes,d
           +label(X(L+b),303,round(L+b,1),'middle',orange);
         for (const h of [-4.5,0]) {
           const y=h+(-3-h)*L/15;
-          s+=path([[X(-30),Y(6)],[X(0),Y(h)],[X(L),Y(y)],[X(L+b),Y(6*m)]],white);
+          s+=path([[X(-30),Y(6)],[X(0),Y(h)],[X(L),Y(y)],[X(L+b),Y(6*m)]],foreground);
         }
         for (const [x,h,c] of [[-30,6,blue],[15,-3,mint],[L+b,6*m,orange]]) {
           s+=arrow(X(x),Y(0),0,Y(h)-Y(0),c)+dot(X(x),Y(h),3,c);
@@ -239,8 +239,8 @@ APFigures.add(({g,deg,round,label,line,dot,rect,circle,path,arrow,samples,axes,d
       note:'Both patterns travel to the right at 4 m/s with wavelength 2 m. Blue particles oscillate up and down. Green particles move left and right. Follow the orange particle in each row as a crest or compression passes. Dashed lines mark its equilibrium position.',
       draw(t) {
         const osc=x=>sin(2*PI*((x-310)/260-2*t));
-        let s=label(37,31,'Transverse','start',blue)+arrow(398,24,177,0,white)
-          +label(37,186,'Longitudinal','start',mint)+arrow(398,179,177,0,white)
+        let s=label(37,31,'Transverse','start',blue)+arrow(398,24,177,0,foreground)
+          +label(37,186,'Longitudinal','start',mint)+arrow(398,179,177,0,foreground)
           +line(50,96,570,96,muted,dash)+line(310,46,310,146,muted,dash)
           +line(310,205,310,296,muted,dash)
           +path(samples(x=>[x,96-38*osc(x)],50,570,200),blue);
@@ -259,10 +259,10 @@ APFigures.add(({g,deg,round,label,line,dot,rect,circle,path,arrow,samples,axes,d
         const level=70-20*Math.log10(r);
         let s='';
         for (let k=1;k<=8;k++)s+=circle(155,160,16*k,gridColor);
-        s+=circle(155,160,16*r,blue)+line(155,160,155+16*r,160,white)+dot(155,160,8,orange)+dot(155+16*r,160,6,white)
+        s+=circle(155,160,16*r,blue)+line(155,160,155+16*r,160,foreground)+dot(155,160,8,orange)+dot(155+16*r,160,6,foreground)
           +label(155,316,r+' m','middle',blue);
         for (const [y,n,a,c] of [[52,'Area ratio',r*r,blue],[151,'Intensity ratio',1/r**2,mint],[250,'Level in dB',level,orange]]) {
-          s+=label(325,y,n,'start')+label(593,y,round(a,a<1?4:2),'end',white)
+          s+=label(325,y,n,'start')+label(593,y,round(a,a<1?4:2),'end',foreground)
             +rect(325,y+17,268,20,gridColor)+rect(325,y+17,268*(y===52?a/64:y===151?a:a/70),20,c);
         }
         return [s,'Sound level '+round(level,1)+' dB · Intensity '+round(10/r**2,3)+' µW/m² · Decrease '+round(70-level,1)+' dB'];
@@ -274,7 +274,7 @@ APFigures.add(({g,deg,round,label,line,dot,rect,circle,path,arrow,samples,axes,d
       draw(t) {
         const {grid,X,Y,trace}=axes('Thickness (nm)','Fraction of peak intensity',[0,100,200,300,400],[0,.25,.5,.75,1]);
         const one=u=>sin(PI*u/200)**2,two=u=>1-one(u);
-        return [grid+trace(one,0,400,blue)+trace(two,0,400,orange)+line(X(t),Y(1),X(t),Y(0),white,dash)
+        return [grid+trace(one,0,400,blue)+trace(two,0,400,orange)+line(X(t),Y(1),X(t),Y(0),foreground,dash)
           +dot(X(t),Y(one(t)),8,blue)+dot(X(t),Y(two(t)),5,orange),
           'Extra path '+round(t/200,3)+' cycles · One reversal '+round(100*one(t),1)+'% · Two reversals '+round(100*two(t),1)+'%'];
       }
@@ -288,7 +288,7 @@ APFigures.add(({g,deg,round,label,line,dot,rect,circle,path,arrow,samples,axes,d
         const prob=x=>cos(4*PI*x)**2;
         let s=label(42,26,'Relative probability density','start',mint)+line(38,106,582,106,muted)
           +path(samples(x=>[38+544*x,106-62*prob(x)],0,1,320),mint)
-          +rect(38,132,544,161,'#1c3046',4);
+          +rect(38,132,544,161,'var(--fig-medium)',4);
         for(let i=0;i<n;i++) {
           let x=rand();
           while(rand()>prob(x)) x=rand();
@@ -305,7 +305,7 @@ APFigures.add(({g,deg,round,label,line,dot,rect,circle,path,arrow,samples,axes,d
         let s=circle(164,162,103,muted,dash)+path(samples(pt,0,2*PI,420),blue)+dot(164,162,7,orange);
         for(let k=0;k<n;k++)s+=dot(...pt(k*2*PI/n),5,mint);
         for(const [i,name,amount] of [[0,'Cycles',n],[1,'Radius',n*n+' a₀'],[2,'Speed','v₁ / '+n],[3,'Energy',round(-13.6/n**2,3)+' eV']])
-          s+=label(324,65+64*i,name,'start')+label(580,65+64*i,amount,'end',white);
+          s+=label(324,65+64*i,name,'start')+label(580,65+64*i,amount,'end',foreground);
         return [s,'Radius '+round(.0529*n*n,4)+' nm · Wavelength '+round(2*PI*.0529*n,4)+' nm · Ionization energy '+round(13.6/n**2,3)+' eV'];
       }
     },
@@ -318,7 +318,7 @@ APFigures.add(({g,deg,round,label,line,dot,rect,circle,path,arrow,samples,axes,d
         const s=label(40,29,'Outgoing photon','start',blue)+label(579,29,'Recoil electron','end',orange)
           +line(x-190,y,x+322,y,gridColor,dash)+line(x,y,x,43,gridColor,dash)
           +arrow(x,y,u,v,blue)+arrow(x+u,y+v+(angle===180?7:0),L-u,-v,orange)
-          +dot(x,y,5,white)+dot(x+u,y+v,4,blue)+dot(x+L,y,4,mint)
+          +dot(x,y,5,foreground)+dot(x+u,y+v,4,blue)+dot(x+L,y,4,mint)
           +line(x,y,x,258,muted,dash)+line(x+L,y,x+L,258,muted,dash)
           +arrow(x,258,L,0,mint)+label(x+L/2,302,'Initial photon','middle',mint);
         return [s,'Final wavelength '+round(w,3)+' pm · Photon '+round(1239.84/w,2)+' keV · Recoil energy '+round(1239.84*(.2-1/w),2)+' keV'];
@@ -329,9 +329,9 @@ APFigures.add(({g,deg,round,label,line,dot,rect,circle,path,arrow,samples,axes,d
       note:'A model reaction rearranges the same 12 nucleons without changing the proton or neutron count. The initial average binding energy is 7 MeV per nucleon. Each tile represents one nucleon’s average share. Compare total binding before and after.',
       draw(b) {
         const row=(y,e,color,name)=>{
-          let s=label(42,y,name,'start',white)+label(578,y,round(e*12)+' MeV total','end',color);
+          let s=label(42,y,name,'start',foreground)+label(578,y,round(e*12)+' MeV total','end',color);
           for(let j=0;j<12;j++)s+=rect(42+45*j,y+18,41,88,gridColor,3)+rect(42+45*j,y+106-11*e,41,e*11,color,3);
-          return s+line(37,y+29,584,y+29,white,dash);
+          return s+line(37,y+29,584,y+29,foreground,dash);
         };
         const q=round(12*(b-7));
         return [row(32,7,blue,'Before · 7 MeV each')+row(196,b,mint,'After · '+b+' MeV each'),
@@ -352,8 +352,8 @@ APFigures.add(({g,deg,round,label,line,dot,rect,circle,path,arrow,samples,axes,d
         }
         for(let j=0;j<=i;j++){
           const [a,b,k]=points[j];
-          s+=dot(X(a),Y(b),j===i?9:6,j===i?mint:white)
-            +label(X(a)+(b===91?30:a===140?20:0),Y(b)+(b===90?34:-16),k+'-'+(a+b),'middle',j===i?mint:white);
+          s+=dot(X(a),Y(b),j===i?9:6,j===i?mint:foreground)
+            +label(X(a)+(b===91?30:a===140?20:0),Y(b)+(b===90?34:-16),k+'-'+(a+b),'middle',j===i?mint:foreground);
         }
         return [s,(i===0?'Parent':i===1||i===4?'After α':'After β⁻')+' · '+name+'-'+(n+z)+' · '+z+' protons + '+n+' neutrons'];
       }

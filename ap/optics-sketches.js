@@ -1,10 +1,10 @@
 'use strict';
 
 (() => {
-  const {place,plot,frame,line,path,label,dot,arrow,samples,ink,gold,blue,mint,white,soft,grid,dash}=APSolutionFigures;
+  const {place,plot,frame,line,path,label,dot,arrow,samples,ink,gold,blue,mint,foreground,soft,grid,dash}=APSolutionFigures;
   const {cos,sin,tan,asin,PI,sqrt}=Math;
   const deg=PI/180;
-  const point=(x,y)=>dot(x,y,3.1,white);
+  const point=(x,y)=>dot(x,y,3.1,foreground);
   function ray(a,b,c=ink) {
     const at=f=>a.map((v,i)=>v+f*(b[i]-v));
     return line(...a,...b,c,'',2.1)+arrow(...at(.45),...at(.58),c);
@@ -14,11 +14,11 @@
   function drinkingGlass(index) {
     const theta=[28,47,66][index]*deg, o=[262,123], X=262-58*tan(theta);
     const sinLiquid=1.52/1.33*sin(theta);
-    let s='<path d="M24 123H320A58 58 0 0 1 262 181H44Q24 181 24 161Z" fill="#18314a" stroke="#7195b1"/>'
-      +'<rect x="24" y="78" width="296" height="45" fill="#1e484e" stroke="#82b8ba"/>'
+    let s='<path d="M24 123H320A58 58 0 0 1 262 181H44Q24 181 24 161Z" fill="var(--fig-medium)" stroke="var(--fig-axis)"/>'
+      +'<rect x="24" y="78" width="296" height="45" fill="var(--fig-green-fill)" stroke="#82b8ba"/>'
       +line(262,61,262,181,soft,dash,1.1)+label(36,64,'Air','start',soft)+label(36,106,'Liquid','start',soft)
       +label(35,153,'Glass','start',soft)+label(274,113,'O')
-      +ray([262+86*sin(theta),123+86*cos(theta)],o,white)+ray(o,[X,181],gold)
+      +ray([262+86*sin(theta),123+86*cos(theta)],o,foreground)+ray(o,[X,181],gold)
       +label(262,202,'P')+point(X,181)+label(X,202,'X','middle',gold);
     if(sinLiquid<1) {
       const phi=asin(sinLiquid),a=[262-45*tan(phi),78],b=[262-90*tan(phi),123];
@@ -30,7 +30,7 @@
       }
     }
     return frame(s+point(...o),
-      ['The white incident ray reaches O, then one part reflects toward X. Another part enters the liquid. Some escapes upward, and some returns to Y.',
+      ['The incident ray reaches O, then one part reflects toward X. Another part enters the liquid. Some escapes upward, and some returns to Y.',
        'All light reaching the liquid–air boundary reflects back. The direct reflected spot X and returning spot Y are both present.',
        'There is total internal reflection at O within the glass. Only the direct spot X remains.'][index],
       ['The route to Y crosses the liquid twice. That extra distance places Y farther from P.',
@@ -41,14 +41,14 @@
 
   function element(x,y,diverging=false) {
     const s=diverging?-1:1,dx=diverging?12:1;
-    return '<path d="M'+(x-dx)+' '+(y-83)+' q'+(-s*19)+' 83 0 166 h'+2*dx+' q'+(s*19)+' -83 0 -166Z" fill="#476d88" fill-opacity=".4" stroke="#94b3d4" stroke-width="1.35"/>';
+    return '<path d="M'+(x-dx)+' '+(y-83)+' q'+(-s*19)+' 83 0 166 h'+2*dx+' q'+(s*19)+' -83 0 -166Z" fill="#476d88" fill-opacity=".4" stroke="var(--fig-axis)" stroke-width="1.35"/>';
   }
   function mirror(x,y,side) {
-    return '<path d="M'+(x+side*9)+' '+(y-84)+' q'+(-side*18)+' 84 0 168" fill="none" stroke="#9cb9d4" stroke-width="4"/>';
+    return '<path d="M'+(x+side*9)+' '+(y-84)+' q'+(-side*18)+' 84 0 168" fill="none" stroke="var(--fig-axis)" stroke-width="4"/>';
   }
   const axis=y=>line(12,y,347,y,soft,'',1.2);
-  const focus=(x,y,name='F')=>dot(x,y,2.6,white)+label(x,y+19,name,'middle',soft);
-  const upright=(x,y,h,color=white)=>arrow(x,y,x,y-h,color,'',3.5);
+  const focus=(x,y,name='F')=>dot(x,y,2.6,foreground)+label(x,y+19,name,'middle',soft);
+  const upright=(x,y,h,color=foreground)=>arrow(x,y,x,y-h,color,'',3.5);
   function realMirror(flipped) {
     const side=flipped?-1:1,x=flipped?320:40,y=114,f=85,H=53,u=251,v=f*u/(u-f),hi=-v*H/u;
     const O=[x+side*u,y-H],I=[x+side*v,y-hi],a=[x,y-H],b=[x,flipped?y:y-hi];
@@ -78,7 +78,7 @@
   place('f13.2-1',2,()=>{
     const p=plot([20,30,40,50,60,70,80],[0,1,2,3,4,5,6,7],'Object distance (cm)','Magnitude of magnification');
     const data=[[23,6.6],[24,5],[26,4],[30,2],[40,1.2],[50,.5],[60,.55],[70,.65],[80,.4]];
-    return frame(p.axes+p.curve(20+20/7,80,x=>20/(x-20))+data.map(([x,y])=>p.pt(x,y,3.5,white,'#101925')).join(''),
+    return frame(p.axes+p.curve(20+20/7,80,x=>20/(x-20))+data.map(([x,y])=>p.pt(x,y,3.5,foreground,'var(--inset)')).join(''),
       'Approximate measured points follow a steeply falling curve that flattens toward zero at large distances.',
       'A mirror with focal length near 20 cm gives this trend. Keep the curve smooth through the scatter.');
   });
@@ -91,7 +91,7 @@
       +ray(O,a)+ray(a,[x-164,y-h+164*h/f])+ray(O,b,gold)+ray(b,[x-164,y+164*h/u],gold)
       +(far?'':line(...a,...I,ink,dash)+line(...b,...I,gold,dash))
       +upright(O[0],y,h)+upright(I[0],y,height,mint)
-      +label(O[0]+(far?-5:-6),O[1]-(far?15:31),far?'Object, 20 cm':'Object',far?'end':'middle',white)
+      +label(O[0]+(far?-5:-6),O[1]-(far?15:31),far?'Object, 20 cm':'Object',far?'end':'middle',foreground)
       +label(I[0],I[1]+(far?22:-15),far?'Image, −20 cm':'Image, 15 cm',far?'start':'middle',mint);
     return frame(s,far?'The object on the right at twice the focal length forms an equally tall inverted image at twice the focal length to the left.':
       'Light travels from right to left. Virtual extensions cross 15 cm to the right of the converging lens.',
@@ -117,10 +117,10 @@
     let body=line(22,y,337,y,grid,dash)
       +dot(lamp,y-11,12,'#fec77d20',gold)+line(lamp-5,y+2,lamp+5,y+2,gold,'',4)
       +label(lamp,53,'Lamp','middle',gold)
-      +line(screen,y-35,screen,y+27,white,'',4)+label(screen,52,'Screen')
+      +line(screen,y-35,screen,y+27,foreground,'',4)+label(screen,52,'Screen')
       +label(elementX,25,title,'middle',ink)
       +(mirrored?mirror(elementX,y+15,-1):
-        '<path d="M200 38Q177 103 200 168 Q223 103 200 38" fill="#315775" fill-opacity=".4" stroke="#8ec3e3" stroke-width="1.4"/>');
+        '<path d="M200 38Q177 103 200 168 Q223 103 200 38" fill="#315775" fill-opacity=".4" stroke="var(--fig-axis)" stroke-width="1.4"/>');
     for(let x=20;x<=340;x+=10)body+=line(x,210,x,x%50?215:221,soft,'',1);
     body+=line(20,210,340,210,soft)+label(180,241,'Meterstick','middle',soft);
     const measure=(a,b,py,txt)=>arrow(a,py,b,py)+arrow(b,py,a,py)+label((a+b)/2,py-8,txt,'middle',ink);
@@ -142,9 +142,9 @@
   place('f13.3-1',0,()=>{
     const a=[206,80],b=[206-86*sqrt(.5),166];
     const shift=60*sqrt(3);
-    return frame('<rect x="16" y="80" width="328" height="86" fill="#193448" stroke="#6c8ea9"/>'
+    return frame('<rect x="16" y="80" width="328" height="86" fill="var(--fig-medium)" stroke="var(--fig-axis)"/>'
       +line(a[0],13,a[0],155,soft,dash,1.3)+line(b[0],99,b[0],235,soft,dash,1.3)
-      +ray([206+shift,20],a,white)+ray(a,[206-shift,20],gold)
+      +ray([206+shift,20],a,foreground)+ray(a,[206-shift,20],gold)
       +ray(a,b)+ray(b,[b[0]-86*sqrt(.5),80],gold)+ray(b,[b[0]-shift,226])
       +label(29,34,'Air','start',soft)+label(321,129,'Glass','end',soft)+label(324,215,'Air','end',soft)
       +label(236,53,'60°')+label(175,53,'60°','middle',gold)+label(194,145,'35°','middle',ink)
@@ -153,13 +153,13 @@
     'The dashed lines are surface normals. The transmitted ray emerges parallel to the incident ray, with a sideways offset.',250);
   });
   function slab() {
-    return frame('<rect x="43" y="55" width="268" height="138" fill="#193448" stroke="#8facbf"/>'
-      +line(117,16,117,214,white,dash,1.3)+line(225,55,225,193,soft,dash,1.3)
+    return frame('<rect x="43" y="55" width="268" height="138" fill="var(--fig-medium)" stroke="var(--fig-axis)"/>'
+      +line(117,16,117,214,foreground,dash,1.3)+line(225,55,225,193,soft,dash,1.3)
       +ray([38,12],[117,55],gold)+ray([117,55],[225,193])+ray([225,193],[304,236],gold)
-      +point(117,55)+point(225,193)+arrow(117,174,225,174,white)+arrow(225,174,117,174,white)
-      +arrow(86,55,86,193,white)+arrow(86,193,86,55,white)
+      +point(117,55)+point(225,193)+arrow(117,174,225,174,foreground)+arrow(225,174,117,174,foreground)
+      +arrow(86,55,86,193,foreground)+arrow(86,193,86,55,foreground)
       +label(171,165,'x')+label(70,129,'t')+label(136,101,'θ','middle',ink)
-      +'<path d="M117 87A32 32 0 0 0 136.72 80.2" stroke="#d5e7ff" fill="none"/>',
+      +'<path d="M117 87A32 32 0 0 0 136.72 80.2" stroke="var(--text)" fill="none"/>',
     'The entry and exit points define a right triangle with vertical thickness t and horizontal offset x. The internal ray forms the hypotenuse.',
     'Measure the angle from a perpendicular to the face. The opposite side is x and the hypotenuse is the distance between the two dots.',246);
   }
@@ -167,24 +167,24 @@
   place('r13-3',0,slab);
   place('f13.3-6',0,()=>{
     const r=115,x=190,y=182;
-    let s='<path d="M36 23H344V182H305A115 115 0 0 0 75 182H36Z" fill="#193448" stroke="#7395b2"/>'
+    let s='<path d="M36 23H344V182H305A115 115 0 0 0 75 182H36Z" fill="var(--fig-medium)" stroke="var(--fig-axis)"/>'
       +label(312,45,'Glass','middle',soft)+label(238,132,'Air','middle',soft);
     for (const [h,name,dist] of [[.73,'A',86],[.19,'B',134]]){
       const initial=asin(h),final=asin(1.15*h);
       const a=[x-r*cos(initial),y-r*h];
       const origin=[a[0]-22*cos(initial),a[1]-22*h];
-      s+=line(...origin,x,y,soft,dash,1.2)+ray([13,a[1]],a,white)+point(...a)
+      s+=line(...origin,x,y,soft,dash,1.2)+ray([13,a[1]],a,foreground)+point(...a)
         +ray(a,[a[0]+dist*cos(final-initial),a[1]-dist*sin(final-initial)],ink)
         +label(a[0]+3,a[1]-12,name);
     }
-    return frame(s+dot(x,y,3,white)+label(x,204,'Center','middle',soft),
+    return frame(s+dot(x,y,3,foreground)+label(x,204,'Center','middle',soft),
     'Both horizontal rays enter a semicircular air space in glass. Both bend upward away from the inward-pointing radius. A bends more than B.',
     'At a greater height, a horizontal ray meets the surface at a larger angle to the radius. The drawing uses an index that transmits both rays.',217);
   });
   place('r13-2',0,()=>{
     const x=153,y=145,r=112;
     const p=(angle,l)=>[x+l*cos(angle*deg),y+l*sin(angle*deg)];
-    let s='<path d="M153 33A112 112 0 0 1 153 257Z" fill="#193448" stroke="#92aec4" stroke-width="1.5"/>'
+    let s='<path d="M153 33A112 112 0 0 1 153 257Z" fill="var(--fig-medium)" stroke="var(--fig-axis)" stroke-width="1.5"/>'
       +line(20,y,334,y,soft,dash,1.1)+label(81,133,'Normal','middle',soft)
       +ray(p(-73,135),[x,y],gold)+ray([x,y],p(73,r),gold)+label(212,25,'A','middle',gold)
       +label(234,252,'Reflected A','middle',gold)
@@ -214,11 +214,11 @@
     for(let i=0;i<=6;i++)s+=point(30+50*i,63);
     for(let i=0;i<=3;i++)s+=point(30+100*i,184)+label(30+100*i,232,['0','L/3','2L/3','L'][i],'middle',soft);
     return frame(s,'The original standing wave has six loops. The second wave has three loops with nodes at the endpoints, L/3 and 2L/3.',
-      'The white dots are nodes. The dashed curve shows the second string half a cycle later.',247);
+      'The dots mark nodes. The dashed curve shows the second string half a cycle later.',247);
   });
   place('r14-2',0,()=>{
     const b=210,d=55,air=1.5*d;
-    let s='<rect x="11" y="210" width="338" height="55" fill="#193448"/>'+line(11,b,349,b,soft)+line(11,b+d,349,b+d,soft);
+    let s='<rect x="11" y="210" width="338" height="55" fill="var(--fig-medium)"/>'+line(11,b,349,b,soft)+line(11,b+d,349,b+d,soft);
     for(let i=0;i<3;i++){
       const x=64+114*i;
       s+=label(x,18,['Incident','Air reflection','Oil reflection'][i])
@@ -235,7 +235,7 @@
   place('r14-2',2,()=>{
     const n=1.33;
     const p=plot([1,[n,'n_{W}'],2],[0,[.25,'¼λ'],[.5,'½λ']],'Liquid refractive index','Minimum positive film thickness');
-    const end=(x,y)=>p.pt(x,y,3.3,'#101925',white);
+    const end=(x,y)=>p.pt(x,y,3.3,'var(--inset)',foreground);
     return frame(p.axes+p.curve(1,n,x=>1/(4*x))+p.curve(n,2,x=>1/(2*x),gold)
       +p.trace([[n,0],[n,.5]],soft,dash,1.4)+end(1,.25)+end(n,1/(4*n))+end(n,1/(2*n))
       +p.tag(1.15,.30,'λ / 4n','middle',ink)+p.tag(1.72,.39,'λ / 2n','middle',gold),
@@ -253,7 +253,7 @@
     const Y=e=>199-(e-low)*150/(high-low);
     let s=label(25,21,'Energy (eV)','start')+arrow(62,214,62,36,soft);
     for(const [j,e] of [low,mid,high].entries()) {
-      s+=line(78,Y(e),331,Y(e),soft)+label(50,Y(e)+5,e,'end',white);
+      s+=line(78,Y(e),331,Y(e),soft)+label(50,Y(e)+5,e,'end',foreground);
       if(labels)s+=label(308,Y(e)-9,'n = '+(j+1),'middle',soft);
     }
     const jump=(a,b,x,c)=>arrow(x,Y(a)+2,x,Y(b)-2,c,'',2.4)
@@ -265,7 +265,7 @@
   place('f15.1-2',2,()=>levels(0,3.7,4.9,false));
   place('f15.1-4',0,()=>levels(-12,-3,-.75,true));
   place('f15.1-9',2,()=>frame(
-    arrow(18,100,140,100,white)+label(77,87,'Incident photon')
+    arrow(18,100,140,100,foreground)+label(77,87,'Incident photon')
       +arrow(140,100,198,54,gold)+arrow(140,100,204,146,ink)
       +line(198,54,262,100,soft,dash,1.4)+line(204,146,262,100,soft,dash,1.4)
       +line(140,100,262,100,grid,dash,1.5)+point(140,100)+point(262,100)

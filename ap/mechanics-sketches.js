@@ -3,7 +3,7 @@
 // Mechanics, oscillations and fluids. Qualitative graphs use symbolic ticks
 // when there is no unique numerical scale.
 (() => {
-  const {place,plot,frame,line,path,label,dot,arrow,ink,gold,blue,mint,soft,grid,white,dash}=APSolutionFigures;
+  const {place,plot,frame,line,path,label,dot,arrow,ink,gold,blue,mint,soft,grid,foreground,dash}=APSolutionFigures;
   const {PI,sin,cos,sqrt}=Math;
   function graph(id,step,xs,ys,xlabel,ylabel,paint,alt,note) {
     place(id,step,()=>{
@@ -14,7 +14,7 @@
   function force(x,y,u,v,name,tx,ty,color=ink,align='middle') {
     return arrow(x,y,x+u,y+v,color,'',2.6)+label(tx,ty,name,align,color,14);
   }
-  const point=(x,y)=>dot(x,y,4.5,white);
+  const point=(x,y)=>dot(x,y,4.5,foreground);
   const time='Time',speed='Speed',velocity='Velocity';
   const T=[0,[1,'t₁'],[2,'2t₁']];
   const blockSpeed=[0,[1,'v₀']];
@@ -27,7 +27,7 @@
     'The base is 4 s. A triangle with that base and area 20 m must be 10 m/s tall.');
   graph('b1-98',2,[0,1,2,3,4,5],[0,5,10,15,20],'Time (s)','Rocket height (m)',
     ({curve,pt,tag})=>curve(0,3,t=>5*t*t/3)+curve(3,5,t=>20-5*(t-4)**2,gold)
-      +pt(3,15,3.4,white)+pt(4,20,3.4,white)+tag(2.44,17,'Cutoff','middle',soft)+tag(4,15.4,'Peak','middle',gold),
+      +pt(3,15,3.4,foreground)+pt(4,20,3.4,foreground)+tag(2.44,17,'Cutoff','middle',soft)+tag(4,15.4,'Peak','middle',gold),
     'Height increases from zero, reaching 15 m at 3 s and 20 m at 4 s, then falls to 15 m at 5 s.',
     'The slope matches the velocity throughout. At cutoff only the curvature changes. At the peak the slope vanishes.');
   graph('b1-111',0,[0,[1,'t_{B}'],[1.5,'t_{A}/2'],[3,'t_{A}']],[[-2,'v final'],[-1,'−v₀'],0,[1,'+v₀']],time,velocity,
@@ -63,7 +63,7 @@
   place('r2-1',0,()=>frame(
     line(134,105,134,19,grid,dash)+force(134,105,105,-76,'T',256,32)
       +force(134,105,0,76,'mg',157,182,gold)+point(134,105)
-      +'<path d="M134 73A32 32 0 0 1 160 86" fill="none" stroke="#adbed3"/>'
+      +'<path d="M134 73A32 32 0 0 1 160 86" fill="none" stroke="var(--soft)"/>'
       +label(155,67,'θ','middle',soft),
     'A longer tension arrow runs up and to the right along the string. The weight arrow points down.',
     'The vertical part of the tension balances the weight. Its remaining component points toward the center.',207));
@@ -81,9 +81,9 @@
     'The speed now starts at the same v₀ and rises at a constant rate during the descent.',
     'A constant unbalanced downhill force gives the graph a constant positive slope.');
   place('r3-1',0,()=>frame(
-    '<path d="M67 76 Q180 -23 293 76" stroke="#77899f" stroke-width="4" fill="none"/>'
+    '<path d="M67 76 Q180 -23 293 76" stroke="var(--fig-axis)" stroke-width="4" fill="none"/>'
       +force(175,37,0,94,'mg',150,131,gold)+force(185,37,0,65,'N',206,105)
-      +dot(180,37,6,white)+label(180,169,'Toward the center','middle',soft),
+      +dot(180,37,6,foreground)+label(180,169,'Toward the center','middle',soft),
     'At the very top of the loop, side-by-side arrows for gravity and contact force point down.',
     'Two interactions supply the required inward force. The normal force depends on the release height.',185));
   place('r3-2',0,()=>{
@@ -125,7 +125,7 @@
     'Acceleration is positive a₀, then negative twice a₀ for half the duration, then zero.',
     'The positive and negative areas cancel. The cart finishes at its starting velocity of zero.');
 
-  const ring=(x,y,r)=>dot(x,y,r,'#18283a','#8ca4bd');
+  const ring=(x,y,r)=>dot(x,y,r,'var(--fig-object)','var(--fig-axis)');
   place('b5-11 w-2',0,()=>frame(
     label(89,19,'Roll 1')+label(249,19,'Roll 2')+ring(89,84,36)+ring(249,84,36)
       +force(89,84,0,84,'Mg',115,163,gold)+force(249,84,0,84,'Mg',275,163,gold)
@@ -211,7 +211,7 @@
     const tx=moved?241:151;
     const gx=241,y=130;
     const scale=moved?.5:1;
-    return frame(line(61,y,331,y,'#718399','',9)+line(61,15,61,183,grid,'',3)
+    return frame(line(61,y,331,y,'var(--fig-axis)','',9)+line(61,15,61,183,grid,'',3)
       +force(tx,y,-90*scale,-106*scale,'Tension',moved?189:107,moved?65:23)
       +force(gx,y,0,53,'Mg',266,185,gold)
       +force(61,y,90*scale,moved?0:53,'Pivot',moved?94:174,moved?116:187,mint)
@@ -235,7 +235,7 @@
     'The force from the dart is down the page to the left of center. The axle exerts an equal opposite force at the center.',
     'The two forces balance in translation. The offset force still produces an angular impulse.',185));
   place('r6-2',0,()=>frame(
-    '<ellipse cx="182" cy="140" rx="133" ry="106.4" fill="none" stroke="#7f91a6" stroke-dasharray="4 5"/>'
+    '<ellipse cx="182" cy="140" rx="133" ry="106.4" fill="none" stroke="var(--fig-axis)" stroke-dasharray="4 5"/>'
     +line(182,33.6,102.2,140,grid,dash)+dot(102.2,140,10,gold)
     +label(102,168,'Planet','middle',gold)+label(31,144,'A')+label(168,24,'B')+label(334,144,'C')
     +force(49,140,0,-85,'v',36,54)+force(182,33.6,42.5,0,'v',238,37)
@@ -244,10 +244,10 @@
     'At the left end velocity is up and acceleration right. At the top velocity is right and acceleration down-left toward the planet.',
     'Velocity follows the tangent. The green acceleration arrows show direction only and point toward the focus occupied by the planet.',264));
   graph('r6-2',2,[0,[1,'r_{A}'],[2.5,'r_{B}'],[4,'r_{C}']],[0,[1,'K_{A}'],[2,'2K_{A}']],'Distance to planet','Kinetic energy',
-    ({curve,pt,tag})=>curve(1,4,r=>(1/r-.2)/.8)+pt(1,1,3.4,white)+pt(2.5,.25,3.4,gold)+pt(4,1/16,3.4,white)
+    ({curve,pt,tag})=>curve(1,4,r=>(1/r-.2)/.8)+pt(1,1,3.4,foreground)+pt(2.5,.25,3.4,gold)+pt(4,1/16,3.4,foreground)
       +tag(2.5,.53,'K_{B} = K_{A}/4','middle',gold),
     'Kinetic energy decreases steeply from K at A and then more gradually, remaining positive at C.',
-    'The orbit never reaches distances below r at A or beyond r at C, so the curve ends at the two white points.');
+    'The orbit never reaches distances below r at A or beyond r at C, so the curve ends at the two marked endpoints.');
   place('r7-1',0,()=>frame(force(140,94,0,-65,'Normal',181,32)+force(140,94,0,65,'Weight',179,165,gold)
     +force(140,94,50,0,'Static friction',209,99,mint,'start')+point(140,94),
     'The top block has equal upward and downward forces and a rightward static friction force.',
@@ -268,11 +268,11 @@
     'The slope is negative because the restoring force opposes displacement from equilibrium.');
 
   graph('b8-9 w-1',2,[0,[1,'d'],[6,'D']],[0,[1,'v₀']],'Water height','Exit speed',
-    ({curve,trace,pt})=>trace([[0,0],[1,0]],gold)+curve(1,6,h=>sqrt((h-1)/5))+pt(6,1,3.5,white),
+    ({curve,trace,pt})=>trace([[0,0],[1,0]],gold)+curve(1,6,h=>sqrt((h-1)/5))+pt(6,1,3.5,foreground),
     'No flow occurs below valve height d. A square-root curve rises from d to the specified initial speed and height.',
     'Only the depth above the opening drives the jet. Four times this depth gives twice the speed.');
   place('r8-2',0,()=>frame(force(180,111,0,-91,'Buoyancy',230,23,mint)
-    +force(175,111,0,58,'Weight',136,170,gold)+force(185,111,0,33,'Tension',222,148)+dot(180,111,6,white),
+    +force(175,111,0,58,'Weight',136,170,gold)+force(185,111,0,33,'Tension',222,148)+dot(180,111,6,foreground),
     'The upward buoyancy arrow balances the downward weight and the downward tension of a string anchored below the object.',
     'The string holds the sphere down. Cutting it leaves an upward net force equal to the former tension.',192));
   graph('r8-2',2,[0,[1,'h']],[0,[1,'v(h)']],'Height above release point','Upward speed',

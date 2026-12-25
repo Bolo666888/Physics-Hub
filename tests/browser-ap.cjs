@@ -10,12 +10,18 @@ const mac = '/Applications/Google Chrome.app/Contents/MacOS/Google Chrome';
 const base = process.env.PHYSICS_URL || pathToFileURL(resolve('index.html')).href;
 const executablePath=process.env.CHROME_PATH || (existsSync(mac) ? mac : undefined);
 const quick = process.argv.includes('--quick');
+const night = process.argv.includes('--night');
 
 (async function verify() {
   const browser=await chromium.launch({executablePath,headless:true});
-  const page=await browser.newPage({viewport:{width:1280,height:880}});
+  // The site should start light even on a device that prefers a dark theme.
+  const page=await browser.newPage({viewport:{width:1280,height:880},colorScheme:'dark'});
   await page.addInitScript(()=>{
     window.checkMath = (scope,where,bad)=>{
+      for (const el of scope.querySelectorAll('msub,msup,msubsup')) {
+        if (el.children.length !== (el.localName === 'msubsup' ? 3 : 2))
+          bad.push(where+' invalid MathML '+el.outerHTML.slice(0,135));
+      }
       // KaTeX overlays the slash in a not-equal sign using .inner. The
       // page container has the same class and must not displace that mark.
       for (const mark of scope.querySelectorAll('.katex .rlap > .inner')) {
@@ -60,6 +66,30 @@ const quick = process.argv.includes('--quick');
   const visit=async slug=>{await page.goto(base+'#'+slug);await page.waitForFunction(s=>location.hash.slice(1)===s || location.hash.startsWith('#'+s+'/'),slug)};
   try {
     await visit('ap-physics');
+    const toggle = page.locator('.theme-toggle');
+    const checkTheme=async dark=>{
+      assert.equal(await page.getAttribute('html','data-theme'),dark?'dark':'light');
+      assert.equal(await page.evaluate(()=>getComputedStyle(document.documentElement).colorScheme),dark?'dark':'light');
+      assert.equal(await toggle.getAttribute('aria-label'),dark?'Switch to light mode':'Switch to night mode');
+      assert(await toggle.locator(dark?'.icon.sun':'.icon.moon').isVisible());
+      assert(await toggle.locator(dark?'.icon.moon':'.icon.sun').isHidden());
+    };
+    await checkTheme(false);
+    await toggle.press('Enter');
+    await checkTheme(true);
+    await page.reload();
+    await checkTheme(true);
+    await page.setViewportSize({width:320,height:730});
+    assert(await toggle.isVisible());
+    assert(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth));
+    await toggle.click();
+    await checkTheme(false);
+    await page.reload();
+    await checkTheme(false);
+    await page.setViewportSize({width:1280,height:880});
+    if(night)await toggle.click();
+    await checkTheme(night);
+    console.log('Theme default, keyboard, mobile switch and persistence passed. Testing in',night?'night mode':'light mode');
     assert.equal(await page.locator('.course-card').count(),4);
     await page.click('.course-card[data-course=physics-1] > a');
     await page.waitForSelector('.units');
@@ -116,8 +146,18 @@ const quick = process.argv.includes('--quick');
     await page.click('.question-head .save');
     await page.click('.answers input');
     assert.equal(await page.locator('#explanation').isHidden(),true);
+    const attempt = await page.inputValue('.answers input:checked');
+    const questionUrl = page.url();
+    await toggle.click();
+    await checkTheme(!night);
+    assert.equal(page.url(),questionUrl);
+    assert.equal(await page.inputValue('.answers input:checked'),attempt);
+    assert(await page.locator('#explanation').isHidden());
     await page.click('.reveal');
     await page.waitForSelector('#explanation .reasoning');
+    await toggle.click();
+    await checkTheme(night);
+    assert(await page.locator('#explanation .reasoning').isVisible());
     await page.click('.answers input[value="B"]');
     assert.equal(await page.locator('#explanation').isHidden(),true);
     await page.click('.view-mode button:last-child');

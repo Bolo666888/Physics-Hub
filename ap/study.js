@@ -16,6 +16,9 @@ const APStudy = (() => {
   };
 
   function typeset(text, displayMode = false) {
+    // These subscripts are labels. KaTeX adds an extra function-application
+    // operator to the MathML when it interprets them as functions.
+    text = text.replace(/_\{\\(min|max)\}/g, '_{\\text{$1}}');
     return katex.renderToString(text, {displayMode, throwOnError: false, strict: 'ignore', trust: false});
   }
 
@@ -103,7 +106,7 @@ const APStudy = (() => {
       electricity: `<g stroke-width="1.4"><path d="M45 49C3 -2 138 -2 123 49M45 50C30 12 121 12 123 50M45 50C30 88 121 88 123 50M45 51C3 102 138 102 123 51M45 50H123"/>
         <path d="M70 5Q22 -4 14 43Q10 82 48 92M115 5Q151 5 152 45Q157 82 122 95" opacity=".55"/>
         <path d="M81 45l7 5-7 5M79 17l6 4-6 4M79 75l6 4-6 4"/>
-        <g fill="#101a28"><circle cx="45" cy="50" r="12"/><circle cx="123" cy="50" r="12"/></g>
+        <g fill="var(--panel)"><circle cx="45" cy="50" r="12"/><circle cx="123" cy="50" r="12"/></g>
         <path d="M39 50H51M45 44V56M117 50H129" stroke-width="2"/></g>`
     };
     return `<svg class="sketch" viewBox="0 0 170 100" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">${drawings[slug]}</svg>`;
@@ -366,7 +369,7 @@ const APStudy = (() => {
     const svg = figure.querySelector('svg');
     const copy = svg.cloneNode(true);
     if (!figure.querySelector('.slope[open]')) copy.querySelector('.slope-triangle')?.remove();
-    copy.style.color = getComputedStyle(svg).color;
+    copy.dataset.course = root().dataset.course;
     viewport.classList.add('drawing');
     viewport.replaceChildren(copy);
     $('#reader h2').textContent = 'Worked diagram';
@@ -388,7 +391,7 @@ const APStudy = (() => {
     const svg = copy.querySelector('svg');
     stage.append(svg);
     copy.querySelector('.model-view').replaceWith(stage);
-    copy.style.setProperty('--accent', getComputedStyle(figure).getPropertyValue('--accent'));
+    copy.dataset.course = root().dataset.course;
     control.value = input.value;
     viewport.classList.add('interactive');
     viewport.replaceChildren(copy);

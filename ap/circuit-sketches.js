@@ -1,18 +1,18 @@
 'use strict';
 
 (() => {
-  const {place,frame,plot,line,path,arrow,dot,label,samples,ink,gold,blue,mint,white,soft,grid,dash}=APSolutionFigures;
+  const {place,frame,plot,line,path,arrow,dot,label,samples,ink,gold,blue,mint,foreground,soft,grid,dash}=APSolutionFigures;
   const wire=(...points)=>path(points,ink,'',2);
   const node=(x,y)=>dot(x,y,3.3,ink);
-  const meter=(x,y,id)=>dot(x,y,17,'#101925',gold)+label(x,y+5,id,'middle',gold,15);
+  const meter=(x,y,id)=>dot(x,y,17,'var(--inset)',gold)+label(x,y+5,id,'middle',gold,15);
   function battery(x,y,top,bottom) {
-    return line(x,top,x,y-5)+line(x,y+5,x,bottom)+line(x-17,y-5,x+17,y-5,white,'',2.5)
-      +line(x-9,y+5,x+9,y+5,white,'',2.5)+label(x+23,y-11,'+','middle',soft)
+    return line(x,top,x,y-5)+line(x,y+5,x,bottom)+line(x-17,y-5,x+17,y-5,foreground,'',2.5)
+      +line(x-9,y+5,x+9,y+5,foreground,'',2.5)+label(x+23,y-11,'+','middle',soft)
       +label(x+23,y+16,'−','middle',soft);
   }
   function resistor(x,y,name) {
     const ps=[[-24,0],[-20,-7],[-14,7],[-8,-7],[-2,7],[4,-7],[10,7],[16,-7],[22,7],[26,0]];
-    return path(ps.map(([a,b])=>[x+a,y+b]),white,'',1.9)+label(x,y-18,name);
+    return path(ps.map(([a,b])=>[x+a,y+b]),foreground,'',1.9)+label(x,y-18,name);
   }
   function changeable() {
     return frame(battery(41,113,55,189)+wire([41,55],[74,55])+resistor(98,55,'Known R')
@@ -33,14 +33,14 @@
     'After resistor A, one branch crosses D and another crosses C then B. Both return to the battery.',
     'Look for the junctions marked with dots. Both branches share the same voltage between those junctions.',198));
   place('f11.3-1',0,()=>frame(
-    wire([35,52],[81,52])+node(81,52)+'<path d="M81 52Q91 31 101 52T121 52" fill="none" stroke="#ffc16d" stroke-width="2"/>'
+    wire([35,52],[81,52])+node(81,52)+'<path d="M81 52Q91 31 101 52T121 52" fill="none" stroke="var(--fig-gold)" stroke-width="2"/>'
       +node(121,52)+label(101,29,'Fuse','middle',gold)+wire([121,52],[178,52],[178,129],[211,129])
       +wire([178,52],[230,52])+wire([247,52],[319,52],[319,200],[35,200],[35,150])
       +wire([266,129],[319,129])+node(178,52)+node(319,129)
-      +wire([35,52],[35,106])+'<rect x="13" y="106" width="44" height="44" fill="none" stroke="#e9f1ff" stroke-width="2"/>'
-      +label(35,133,'P')+path([[211,34],[266,34],[247,52],[266,70],[211,70],[230,52],[211,34]],white,'',1.7)
-      +label(239,56,'CM','middle',white,11)
-      +'<path d="M211 146V121Q238 98 266 121V146Z" fill="none" stroke="white" stroke-width="1.7"/>'
+      +wire([35,52],[35,106])+'<rect x="13" y="106" width="44" height="44" fill="none" stroke="var(--text)" stroke-width="2"/>'
+      +label(35,133,'P')+path([[211,34],[266,34],[247,52],[266,70],[211,70],[230,52],[211,34]],foreground,'',1.7)
+      +label(239,56,'CM','middle',foreground,11)
+      +'<path d="M211 146V121Q238 98 266 121V146Z" fill="none" stroke="var(--text)" stroke-width="1.7"/>'
       +label(239,136,'T'),
     'The fuse is common to both paths. Coffeemaker CM and toaster T are in parallel across the power supply.',
     'The two branch currents pass through the same fuse before the junction.',218));
@@ -119,9 +119,9 @@
   }
   place('f11.5-6',3,higherThreshold);
   function field(x,y,w,h,out=false) {
-    let body='<rect x="'+x+'" y="'+y+'" width="'+w+'" height="'+h+'" fill="#1c2c40"/>';
+    let body='<rect x="'+x+'" y="'+y+'" width="'+w+'" height="'+h+'" fill="var(--fig-object)"/>';
     for(let a=x+13;a<x+w-6;a+=23)for(let b=y+13;b<y+h-6;b+=23){
-      body+=out?dot(a,b,2,'#6488ad'):line(a-3,b-3,a+3,b+3,'#607fa2','',1.4)+line(a-3,b+3,a+3,b-3,'#607fa2','',1.4);
+      body+=out?dot(a,b,2,'var(--fig-axis)'):line(a-3,b-3,a+3,b+3,'var(--fig-axis)','',1.4)+line(a-3,b+3,a+3,b-3,'var(--fig-axis)','',1.4);
     }
     return body;
   }
@@ -154,8 +154,8 @@
     for(const [x,sign,c] of [[98,'+',gold],[208,'−',blue]]){
       body+=line(x,31,x,121,c,'',3.5)+line(x,139,x,233,c,'',3.5)+label(x,24,sign,'middle',c,16);
     }
-    return frame(body+dot(153,130,4,white)+label(152,113,'P')+arrow(153,130,200,130,white)
-      +line(200,130,208,130,white)+path(samples(0,Math.PI,t=>[208+44*Math.sin(t),174-44*Math.cos(t)]),ink)
+    return frame(body+dot(153,130,4,foreground)+label(152,113,'P')+arrow(153,130,200,130,foreground)
+      +line(200,130,208,130,foreground)+path(samples(0,Math.PI,t=>[208+44*Math.sin(t),174-44*Math.cos(t)]),ink)
       +arrow(250,162,252,177,ink)+dot(208,218,3.4,gold),
     'The positive particle accelerates straight right from the midpoint. Beyond the hole it curves clockwise until it hits the right plate.',
     'One possible radius is shown. A wider orbit could reach the field boundary first.',249);

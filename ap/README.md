@@ -11,6 +11,7 @@ Open [the course directory](https://physics-hub-f2h.pages.dev/#ap-physics) in a 
 
 ## How to study
 
+- The site opens in light mode. Select **Night mode** (the moon beside Search on a phone) to use a dark background. The sun switches back to light mode. This preference is saved in the current browser when storage is available.
 - Start with a lesson. **Math help** reviews the specific math used there. Try the interactive diagram and predict the change before moving its slider. Click the diagram for a larger view.
 - Attempt the worked example on paper. **Show hint**, **Show derivation** and the final self-check’s **Show explanation** open independently. All four courses have these activities in every lesson.
 - In Physics 1 and 2, **Practice** at the top of a unit opens the whole collection. The numbered practice link inside a lesson selects questions on that topic. **Review** takes you back to the relevant lesson.
@@ -53,6 +54,7 @@ Run these from the website root. The first check uses Node and the files in this
 node tests/check-ap.cjs
 node tests/browser-ap.cjs --quick
 node tests/browser-ap.cjs
+node tests/browser-ap.cjs --night
 ```
 
 The full check exercises all lessons, every imported question at phone and desktop widths, diagram enlargement, choices, explanations and original guides. It also checks for off-site requests. Set `PHYSICS_URL` to the full local address of `index.html` to test a static server.

@@ -1,7 +1,7 @@
 'use strict';
 
 (() => {
-  const {place,plot,frame,line,arrow,dot,label,ink,gold,blue,mint,white,soft,grid,dash}=APSolutionFigures;
+  const {place,plot,frame,line,arrow,dot,label,ink,gold,blue,mint,foreground,soft,grid,dash}=APSolutionFigures;
   const bare=[0,[1,'']];
   function graph(id,step,xs,ys,xlabel,ylabel,paint,alt,caption) {
     place(id,step,()=>{
@@ -16,7 +16,7 @@
     return trace([a,b],c)+vector(...at(.43),...at(.56),c);
   }
   function state({X,Y,pt},x,y,name,dx,dy) {
-    return pt(x,y,3.4,white)+label(X(x)+dx,Y(y)+dy,name);
+    return pt(x,y,3.4,foreground)+label(X(x)+dx,Y(y)+dy,name);
   }
   graph('f9.1-1',0,[0,[1,'V_{A}/4'],[4,'V_{A}'],[5,'']],[0,[1,'P_{A}/4'],[4,'P_{A}'],[5,'']],V,P,
     p=>segment(p,[4,4],[1,4])+p.curve(1,4,v=>4/v,gold)+p.vector(1.8,4/1.8,2.1,4/2.1,gold)
@@ -32,7 +32,7 @@
   function gasPaths(showBoth) {
     const p=plot(bare,bare,V,P);
     const iso=v=>.23/v, ad=v=>.92*(.25/v)**1.5;
-    let s=p.axes+p.curve(.25,.93,iso)+p.vector(.58,iso(.58),.52,iso(.52))+p.pt(.25,.92,3.4,white)
+    let s=p.axes+p.curve(.25,.93,iso)+p.vector(.58,iso(.58),.52,iso(.52))+p.pt(.25,.92,3.4,foreground)
       +p.tag(.60,.49,'C','middle',ink);
     if(showBoth)s+=p.curve(.25,.93,ad,gold)+p.vector(.54,ad(.54),.60,ad(.60),gold)+p.tag(.49,.18,'D','middle',gold);
     return frame(s,showBoth?'From the high-pressure end of compression C, adiabatic expansion D falls more steeply and runs below C.':
@@ -51,7 +51,7 @@
     'The compression path encloses more area with the horizontal axis. More work goes into the gas than comes back out.');
 
   function gasBalance(input) {
-    const center=dot(177,88,50,'#1b3144',soft)+label(177,93,'Gas');
+    const center=dot(177,88,50,'var(--fig-medium)',soft)+label(177,93,'Gas');
     const heat=input?arrow(24,88,126,88,gold):arrow(126,88,24,88,gold);
     const work=input?arrow(228,88,302,88,blue):arrow(302,88,228,88,blue);
     return frame(center+heat+work+label(73,70,input?'Heat in':'Heat out','middle',gold)
@@ -106,7 +106,7 @@
   function rigid(hot) {
     const end=hot?540/293:310/276;
     const p=plot(bare,[[.95,''],[1,'P_{i}'],[end,'P_{f}'],[end+.05,'']],V,P);
-    return frame(p.axes+p.vector(.5,1,.5,end)+p.pt(.5,1,3,white)+p.tag(.56,(1+end)/2,'Heating','start',ink),
+    return frame(p.axes+p.vector(.5,1,.5,end)+p.pt(.5,1,3,foreground)+p.tag(.56,(1+end)/2,'Heating','start',ink),
       'At one fixed volume the pressure rises vertically from its initial positive value.',
       'Volume stays fixed, so there is no area under the path and no expansion work. The pressure axis is magnified.');
   }
@@ -119,12 +119,12 @@
     'The gas expands along a downward sloping segment, rises vertically, then returns left at twice the initial pressure scale.',
     'The cycle runs counterclockwise. The triangular area gives the net work done on the gas.');
   place('r9-2',0,()=>frame(arrow(177,128,177,19,mint)+arrow(172,128,172,166,gold)+arrow(182,128,182,199,blue)
-    +dot(177,128,6,white)+label(192,24,'Gas pressure × area','start',mint)
+    +dot(177,128,6,foreground)+label(192,24,'Gas pressure × area','start',mint)
     +label(155,169,'Weight','end',gold)+label(194,202,'Air pressure × area','start',blue),
     'The upward gas force balances the combined downward atmospheric force and piston weight.',
     'The difference between the two pressure forces supports the weight of the piston.',223));
   graph('r9-2',2,bare,bare,V,P,p=>p.trace([[.23,0],[.23,.38],[.78,.38],[.78,0]],'none','fill-opacity=".12"',0,ink)
-    +segment(p,[.23,.38],[.78,.38])+segment(p,[.78,.38],[.78,.88],gold)+p.pt(.23,.38,3.5,white)
+    +segment(p,[.23,.38],[.78,.38])+segment(p,[.78,.38],[.78,.88],gold)+p.pt(.23,.38,3.5,foreground)
     +p.tag(.50,.48,'Process 1','middle',ink)+p.tag(.59,.68,'Process 2','middle',gold)+p.tag(.5,.15,'Work by gas'),
     'The path runs horizontally right, then vertically upward. Only the first segment has a nonzero area underneath it.',
     'The piston moves in process 1. The pins hold it in place throughout process 2.');

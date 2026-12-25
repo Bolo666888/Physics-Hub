@@ -4,7 +4,7 @@
 // Transform the observations first, then fit in the quantities shown on the
 // axes. The optional slope triangle lies on that fit, clear of the tick labels.
 (() => {
-  const {place,frame,plot,ink,gold,white,attr,number}=APSolutionFigures;
+  const {place,frame,plot,ink,gold,foreground,attr,number}=APSolutionFigures;
   const ticks=(a,b,step)=>Array.from({length:Math.round((b-a)/step)+1},(_,i)=>number(a+i*step,6));
   const pairs=(xs,ys)=>xs.map((x,i)=>[x,ys[i]]);
   const digits=x=>String(Number(x.toPrecision(4))).replace('-','−');
@@ -24,7 +24,7 @@
       const a=left+.16*(right-left), c=left+.84*(right-left);
       const triangle=trace([[a,y(a)],[c,y(a)],[c,y(c)]],gold,'stroke-dasharray="4 4" fill-opacity=".065"',1.65,gold)
         +pt(a,y(a),3.3,gold)+pt(c,y(c),3.3,gold);
-      const marks=data.map(([x,v])=>'<g><title>('+digits(x)+', '+digits(v)+')</title>'+pt(x,v,3.7,white,'#101925')+'</g>').join('');
+      const marks=data.map(([x,v])=>'<g><title>('+digits(x)+', '+digits(v)+')</title>'+pt(x,v,3.7,foreground,'var(--inset)')+'</g>').join('');
       const body=axes+trace([[left,y(left)],[right,y(right)]],ink)+marks+'<g class="slope-triangle">'+triangle+'</g>';
       const slope=digits(m), intercept=digits(b);
       const alt=ylabel+' against '+xlabel+'. '+data.length+' observations. Best-fit slope '+slope+' and vertical intercept '+intercept+' in the labeled units.';
@@ -38,7 +38,7 @@
 
   lab('b1-53',2,'Fall time squared (s²)','Fall distance (m)',
     ticks(0,.45,.09),[0,.5,1,1.5,2,2.2],pairs([.14,.32,.46,.59,.63].map(square),[.10,.50,1.00,1.70,2.00]),
-    'Each white point is a drop. Squaring the time turns the curved distance graph into a line with slope g/2.');
+    'Each point represents one drop. Squaring the time turns the curved distance graph into a line with slope g/2.');
   lab('r1-3',2,'Time (s)','Velocity (m/s)',ticks(0,1,.2),ticks(0,6,1),
     pairs([.1,.3,.5,.7,.9],[1,1.7,3,3.7,5]),
     'The line gains about 5 m/s each second. Its slope measures the component of gravity along the incline.');

@@ -1,10 +1,10 @@
 'use strict';
 
 (() => {
-  const {place,frame,plot,line,path,arrow,dot,label,samples,ink,gold,blue,mint,white,soft,grid,dash}=APSolutionFigures;
+  const {place,frame,plot,line,path,arrow,dot,label,samples,ink,gold,blue,mint,foreground,soft,grid,dash}=APSolutionFigures;
   const {sqrt,sin,cos,hypot,PI}=Math;
-  const source=(x,y,sign)=>dot(x,y,11,'#1a2837',sign==='+'?gold:blue)+label(x,y+5,sign,'middle',sign==='+'?gold:blue,16);
-  const origin=(x,y)=>dot(x,y,3.8,white);
+  const source=(x,y,sign)=>dot(x,y,11,'var(--fig-object)',sign==='+'?gold:blue)+label(x,y+5,sign,'middle',sign==='+'?gold:blue,16);
+  const origin=(x,y)=>dot(x,y,3.8,foreground);
 
   place('f10.1-1',0,()=>frame(
     line(72,25,72,195,grid,dash)+line(42,110,318,110,grid,dash)
@@ -18,7 +18,7 @@
   place('f10.1-3',0,()=>{
     let s='';
     for(const y of [37,105]){
-      s+='<rect x="45" y="'+(y-24)+'" width="270" height="48" rx="5" fill="#24354a" stroke="#8197ae"/>';
+      s+='<rect x="45" y="'+(y-24)+'" width="270" height="48" rx="5" fill="var(--fig-object)" stroke="var(--fig-axis)"/>';
       for(let x=69;x<315;x+=37) s+=label(x,y-6,'+','middle',gold,16)+label(x,y+17,'−','middle',blue,16);
     }
     s+=line(44,170,316,170,gold,'',4)+label(180,197,'Positive disk','middle',gold);
@@ -68,7 +68,7 @@
     body+=arrow(x+d,y-h,x+d+34*ex,y-h+34*ey,blue)
       +origin(x+d,y-h)+label(248,62,'P')+label(283,88,'E','middle',blue);
     return frame(body,'Two nested equipotential curves surround the positive charge. The vertical bisector has zero potential. Above the negative charge the field points mostly down and slightly right.',
-      'The three white dots between the charges lie on different equipotentials. At every point on the middle line, the two potentials cancel.',222);
+      'The three dots between the charges lie on different equipotentials. At every point on the middle line, the two potentials cancel.',222);
   });
   function corner() {
     const a=81,b=279,t=25,h=223,x=180,y=124;
@@ -97,14 +97,14 @@
     const dx=electron?-1:1,dy=up?-1:1,x0=electron?right:left;
     const point=(x,y)=>[x0+x*dx,iy+y*dy];
     const inPage=up;
-    let body='<rect x="'+left+'" y="35" width="180" height="180" rx="4" stroke="#465c75" fill="#192838"/>';
+    let body='<rect x="'+left+'" y="35" width="180" height="180" rx="4" stroke="var(--fig-axis)" fill="var(--fig-object)"/>';
     for(let x=left+15;x<right;x+=30)for(let y=50;y<210;y+=30){
-      body+=electric?arrow(x,y-8,x,y+8,'#69829e','',1.4):
-        inPage?line(x-3,y-3,x+3,y+3,'#7390b2')+line(x-3,y+3,x+3,y-3,'#7390b2'):dot(x,y,2.1,'#7390b2');
+      body+=electric?arrow(x,y-8,x,y+8,'var(--fig-axis)','',1.4):
+        inPage?line(x-3,y-3,x+3,y+3,'var(--fig-axis)')+line(x-3,y+3,x+3,y-3,'var(--fig-axis)'):dot(x,y,2.1,'var(--fig-axis)');
     }
     const title=electric?'Electric field down':inPage?'Magnetic field into page':'Magnetic field out of page';
-    body+=label((left+right)/2,up?240:21,title)+line(...point(-85,0),...point(0,0),white)
-      +arrow(...point(-62,0),...point(-24,0),white)+label(x0-65*dx,110,electron?'Electron':'+Q');
+    body+=label((left+right)/2,up?240:21,title)+line(...point(-85,0),...point(0,0),foreground)
+      +arrow(...point(-62,0),...point(-24,0),foreground)+label(x0-65*dx,110,electron?'Electron':'+Q');
     let f,theta,end;
     if(electric) {
       f=t=>point(t,t*t/360);
@@ -180,7 +180,7 @@
   place('r10-2',3,()=>{
     const p=plot([[-1,'−a'],[-.5,'−a/2'],0,[.5,'a/2'],[1,'a']],[-12,-10,-8,-6,-4,-2,0],'Position x','Potential in units of kQ/a');
     const v=x=>-2/(1-x*x),s=sqrt(1-2/12);
-    return frame(p.axes+p.curve(-s,s,v)+p.pt(0,-2,3.7,gold)+p.pt(-.5,v(-.5),3.7,white)
+    return frame(p.axes+p.curve(-s,s,v)+p.pt(0,-2,3.7,gold)+p.pt(-.5,v(-.5),3.7,foreground)
       +p.trace([[-.76,v(-.5)-.26*16/4.5],[-.24,v(-.5)+.26*16/4.5]],gold,dash,1.4),
     'The potential is everywhere negative with a maximum at the origin. It plunges near each negative charge.',
     'The short tangent at −a/2 has positive slope. The field points left there because it equals the negative slope.');

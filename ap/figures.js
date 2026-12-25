@@ -5,12 +5,12 @@ const APFigures = (() => {
   const g = 9.8;
   const deg = PI / 180;
   const round = (v,n=2) => Number(v.toFixed(n));
-  const label = (x,y,t,anchor='middle',color='#b7c8dd') =>
+  const label = (x,y,t,anchor='middle',color='var(--soft)') =>
     `<text x="${x}" y="${y}" text-anchor="${anchor}" fill="${color}">${t}</text>`;
   const line = (x,y,x2,y2,color='currentColor',style='') =>
     `<line x1="${x}" y1="${y}" x2="${x2}" y2="${y2}" stroke="${color}" stroke-width="2" ${style}/>`;
   const dot = (x,y,r=5,color='currentColor') => `<circle cx="${x}" cy="${y}" r="${r}" fill="${color}"/>`;
-  const orange = '#ffb777', blue = '#7ebcff', mint = '#66e1bf';
+  const orange = 'var(--fig-orange)', blue = 'var(--fig-blue)', mint = 'var(--fig-green)';
   const dash = 'stroke-dasharray="5 5"';
   const path = (points, color = 'currentColor', fill = 'none', style = '') =>
     `<path d="M${points.map(p=>p.map(v=>round(v)).join(' ')).join('L')}" fill="${fill}" stroke="${color}" stroke-linejoin="round" stroke-width="3" ${style}/>`;
@@ -24,10 +24,10 @@ const APFigures = (() => {
 
   // Keep the labels out of the ray paths even when the object and focus
   // nearly coincide. The same conventions apply to lenses and mirrors.
-  const focusDot = (x,y) => dot(x,y,6,'#0d1521') + dot(x,y,4,'#f8d983');
+  const focusDot = (x,y) => dot(x,y,6,'var(--inset)') + dot(x,y,4,'var(--fig-gold)');
   const rayKey = (infinite, upright) =>
-    arrow(59,29,0,-21,'white') + label(75,26,'Object','start','white')
-    + focusDot(246,19) + label(262,26,'Focus F','start','#f8d983')
+    arrow(59,29,0,-21,'var(--text)') + label(75,26,'Object','start','var(--text)')
+    + focusDot(246,19) + label(262,26,'Focus F','start','var(--fig-gold)')
     + (infinite ? '' : arrow(450,upright?29:8,0,upright?-21:21,mint) + label(466,26,'Image','start',mint));
 
   // Plot in physical coordinates. Keep fixed axes when the input changes
@@ -36,8 +36,11 @@ const APFigures = (() => {
     const X = x => 63 + 516*(x-xticks[0])/(xticks.at(-1)-xticks[0]);
     const Y = y => 258 - 213*(y-yticks[0])/(yticks.at(-1)-yticks[0]);
     let grid = label(55,24,ylabel,'start') + label(580,316,xlabel,'end');
-    for (const x of xticks) grid+=line(X(x),45,X(x),258,x===0?'#7b8da5':'#263447')+label(X(x),288,x);
-    for (const y of yticks) grid+=line(63,Y(y),579,Y(y),y===0?'#7b8da5':'#263447')+label(50,Y(y)+6,y,'end');
+    for (const x of xticks) grid+=line(X(x),45,X(x),258,x===0?'var(--fig-axis)':'var(--fig-grid)')+label(X(x),288,x);
+    for (const y of yticks) {
+      const tickX = String(y).length >= 4 ? 55 : 50;
+      grid+=line(63,Y(y),579,Y(y),y===0?'var(--fig-axis)':'var(--fig-grid)')+label(tickX,Y(y)+6,y,'end');
+    }
     const trace = (fn,start=xticks[0],end=xticks.at(-1),color='currentColor',area=false) => {
       const points=samples(v=>[X(v),Y(fn(v))],start,end,200);
       const region=area?path([[X(start),Y(0)],...points,[X(end),Y(0)]],'none',color,'fill-opacity=".15"'):'';
@@ -68,7 +71,7 @@ const APFigures = (() => {
         const vx=20*cos(angle*deg), vy=20*sin(angle*deg), T=2*vy/g;
         const point=t=>[X(vx*t),Y(vy*t-g*t*t/2)];
         const [x,y]=point(T/2);
-        const svg=grid+line(x,y,x,Y(0),'#91a8c4',dash)+path(samples(point,0,T))
+        const svg=grid+line(x,y,x,Y(0),'var(--fig-axis)',dash)+path(samples(point,0,T))
           +samples(t=>dot(...point(t),4),0,T,8).join('')+dot(x,y,6,orange);
         return [svg,`Time ${round(T)} s · Range ${round(T*vx,1)} m · Peak ${round(vy*vy/(2*g),1)} m`];
       }
@@ -79,12 +82,12 @@ const APFigures = (() => {
       note:'The rider has mass 60 kg. Move to −9.8 m/s² to model free fall. The weight arrow stays the same length.',
       draw(a) {
         const n=60*(g+a), w=60*g;
-        const svg=path([[100,28],[100,296],[268,296],[268,28],[100,28]],'#708098')
-          +line(184,28,184,2,'#708098')+line(132,274,236,274,mint)
+        const svg=path([[100,28],[100,296],[268,296],[268,28],[100,28]],'var(--fig-axis)')
+          +line(184,28,184,2,'var(--fig-axis)')+line(132,274,236,274,mint)
           +dot(184,113,19)+line(184,133,184,212)+line(150,164,218,164)
           +line(184,212,156,273)+line(184,212,212,273)
           +label(184,72,round(n,1)+' N','middle',mint)
-          +dot(416,175,7,'#fff')+arrow(416,175,0,-n*.152,mint)+arrow(416,175,0,w*.152,orange)
+          +dot(416,175,7,'var(--text)')+arrow(416,175,0,-n*.152,mint)+arrow(416,175,0,w*.152,orange)
           +label(438,155,'Floor on rider','start',mint)+label(438,220,'Weight','start',orange);
         return [svg,'Scale reading '+round(n,1)+' N · Weight 588 N'];
       }
@@ -94,9 +97,9 @@ const APFigures = (() => {
       note:'The displacement is fixed at 3 m to the right. Rotate the 20 N applied force. Its horizontal projection determines the sign of the work.',
       draw(angle) {
         const a=angle*deg,x=255+165*cos(a),y=220-165*sin(a);
-        return [line(55,256,568,256,'#78879e')+'<rect x="213" y="186" width="84" height="69" rx="4" fill="#303f52"/>'
-          +line(x,y,x,220,'#8391a7',dash)+arrow(255,220,x-255,y-220)+arrow(255,220,x-255,0,orange)
-          +arrow(255,283,253,0,mint)+dot(255,220,5,'white')+label(x,y-14,'20 N')
+        return [line(55,256,568,256,'var(--fig-axis)')+'<rect x="213" y="186" width="84" height="69" rx="4" fill="var(--fig-object)"/>'
+          +line(x,y,x,220,'var(--fig-axis)',dash)+arrow(255,220,x-255,y-220)+arrow(255,220,x-255,0,orange)
+          +arrow(255,283,253,0,mint)+dot(255,220,5,'var(--text)')+label(x,y-14,'20 N')
           +label(382,310,'3 m','middle',mint),'Parallel force '+round(20*cos(a),1)+' N · Work '+round(60*cos(a),1)+' J'];
       }
     },
@@ -117,10 +120,10 @@ const APFigures = (() => {
         const a=deg*angle,s=sin(a),c=cos(a);
         const px=130,py=178,rx=390;
         const x=px+260*s*s,y=py+260*s*c;
-        const svg=line(px,py,rx,py,'#8b9aae','style="stroke-width:13px;stroke-linecap:round"')
-          +dot(px,py,17,'#c1cfe0')+dot(px,py,8,'#14202d')
-          +line(rx,py,x,y,'#859cb8',dash)+line(px,py,x,y,orange,'style="stroke-width:4px"')
-          +arrow(rx,py,138*c,-138*s)+dot(rx,py,5,'white')+label(rx+138*c,py-138*s-14,'30 N')
+        const svg=line(px,py,rx,py,'var(--fig-axis)','style="stroke-width:13px;stroke-linecap:round"')
+          +dot(px,py,17,'var(--text)')+dot(px,py,8,'var(--page)')
+          +line(rx,py,x,y,'var(--fig-axis)',dash)+line(px,py,x,y,orange,'style="stroke-width:4px"')
+          +arrow(rx,py,138*c,-138*s)+dot(rx,py,5,'var(--text)')+label(rx+138*c,py-138*s-14,'30 N')
           +label(px-31,py+6,'Pivot','end')+label(260,angle<=90?148:218,'0.40 m');
         return [svg,'Lever arm '+round(.4*s,3)+' m · Torque '+round(12*s,2)+' N·m'];
       }
@@ -130,8 +133,8 @@ const APFigures = (() => {
       note:'Two 1 kg masses ride on a disk of inertia 0.50 kg·m². The angular momentum stays at 3 kg·m²/s as the masses move.',
       draw(r) {
         const inertia=.5+2*r*r;
-        const svg='<circle cx="310" cy="162" r="142" stroke="#516b83" fill="#152334" />'
-          +line(173,162,447,162,'#738ca3')+dot(310,162,6,'#eee')+dot(310+132*r,162,11,orange)
+        const svg='<circle cx="310" cy="162" r="142" stroke="var(--fig-axis)" fill="var(--fig-object)" />'
+          +line(173,162,447,162,'var(--fig-axis)')+dot(310,162,6,'var(--text)')+dot(310+132*r,162,11,orange)
           +dot(310-132*r,162,11,orange)+label(310,93,'Top view')+label(310,235,'r = '+r+' m')
           +path(samples(t=>[310+164*cos(t),162-135*sin(t)],.15,1.1),mint)
           +arrow(399,49,-16,-9,mint);
@@ -152,9 +155,9 @@ const APFigures = (() => {
       note:'A 10 cm cube sits in water of density 1,000 kg/m³. Above that density it rests on the bottom and the floor supplies a normal force.',
       draw(rho) {
         const frac=Math.min(rho/1000,1),y=rho>1000?182:145-100*(1-frac);
-        return ['<rect x="100" y="145" width="420" height="137" fill="#184868"/><rect x="260" y="'+y+'" width="100" height="100" fill="#eda86b" rx="2"/>'
+        return ['<rect x="100" y="145" width="420" height="137" fill="var(--fig-medium)"/><rect x="260" y="'+y+'" width="100" height="100" fill="#eda86b" rx="2"/>'
           +'<rect x="260" y="'+(y+100*(1-frac))+'" width="100" height="'+100*frac+'" fill="#407da1" opacity=".55"/>'
-          +path([[100,27],[100,282],[520,282],[520,27]],'#9fb4cc')+line(100,145,520,145,blue,dash)
+          +path([[100,27],[100,282],[520,282],[520,27]],'var(--fig-axis)')+line(100,145,520,145,blue,dash)
           +label(120,177,'Water','start')+label(498,128,round(100*frac,1)+'% in water','end'),
           'Buoyant force '+round(9.8*frac)+' N · Weight '+round(.0098*rho)+' N'];
       }
@@ -166,7 +169,7 @@ const APFigures = (() => {
         const {grid,X,Y,trace}=axes('Volume (L)','Pressure (kPa)',[0,1,2,3,4],[0,100,200,300,400]);
         const iso=x=>300/x, ad=x=>300/x**(5/3);
         return [grid+trace(()=>300,1,v,orange)+trace(iso,1,v,blue,true)+trace(ad,1,v,mint)
-          +[orange,blue,mint].map((c,i)=>dot(X(v),Y([300,iso(v),ad(v)][i]),5,c)).join('')+dot(X(1),Y(300),5,'white'),
+          +[orange,blue,mint].map((c,i)=>dot(X(v),Y([300,iso(v),ad(v)][i]),5,c)).join('')+dot(X(1),Y(300),5,'var(--text)'),
           'Final pressures · '+round(300)+' / '+round(iso(v),1)+' / '+round(ad(v),1)+' kPa'];
       }
     },
@@ -175,9 +178,9 @@ const APFigures = (() => {
       note:'The left charge is fixed at +2 nC. Each charge is 1 m from the midpoint. Field arrows at the midpoint share a scale. Compare equal charges with opposite charges.',
       draw(q) {
         const value = q===0?'0':(q>0?'+':'')+q;
-        const svg=line(100,102,520,102,'#6e879e',dash)+dot(100,102,26,orange)+dot(520,102,26,q<0?blue:q>0?orange:'#8896a8')
-          +dot(310,102,5,'#fff')+label(100,56,'+2 nC')+label(520,56,value+' nC')+label(310,70,'Midpoint')
-          +label(205,130,'1 m')+label(415,130,'1 m')+line(310,154,310,304,'#657284',dash)
+        const svg=line(100,102,520,102,'var(--fig-axis)',dash)+dot(100,102,26,orange)+dot(520,102,26,q<0?blue:q>0?orange:'var(--fig-axis)')
+          +dot(310,102,5,'var(--text)')+label(100,56,'+2 nC')+label(520,56,value+' nC')+label(310,70,'Midpoint')
+          +label(205,130,'1 m')+label(415,130,'1 m')+line(310,154,310,304,'var(--fig-axis)',dash)
           +label(34,182,'From left','start',orange)+arrow(310,175,66,0,orange)
           +label(34,230,'From right','start',blue)+arrow(310,223,-33*q,0,blue)
           +label(34,280,'Total field','start',mint)+arrow(310,273,33*(2-q),0,mint)
@@ -191,7 +194,7 @@ const APFigures = (() => {
       draw(r) {
         const tau=r/10, vr=t=>10*exp(-t/tau);
         const {X,Y,grid,trace}=axes('Time (s)','Voltage (V)',[0,2,4,6,8,10],[0,2,4,6,8,10]);
-        return [grid+line(X(tau),Y(10),X(tau),Y(0),'#849ab8',dash)+trace(t=>10-vr(t),0,10,mint)
+        return [grid+line(X(tau),Y(10),X(tau),Y(0),'var(--fig-axis)',dash)+trace(t=>10-vr(t),0,10,mint)
           +trace(vr,0,10,orange)+dot(X(tau),Y(10-vr(tau)),5,mint)+dot(X(tau),Y(vr(tau)),5,orange),
           'Time constant '+round(tau,2)+' s · Initial current '+round(10/r,3)+' mA'];
       }
@@ -203,11 +206,11 @@ const APFigures = (() => {
         const r=1.673e-27*1e5/(1.602e-19*b/1000), px=r*1160;
         let svg='';
         for(let y=28;y<309;y+=38)for(let x=36;x<408;x+=42)
-          svg+=line(x-4,y-4,x+4,y+4,'#3a506b')+line(x+4,y-4,x-4,y+4,'#3a506b');
+          svg+=line(x-4,y-4,x+4,y+4,'var(--fig-guide)')+line(x+4,y-4,x-4,y+4,'var(--fig-guide)');
         svg+=path(samples(t=>[270+px*sin(t),280-px+px*cos(t)],0,2*PI),blue)+dot(270,280-px,4,mint)
-          +arrow(270,280,118,0,mint)+arrow(270,280,0,-2.5*b,orange)+dot(270,280,7,'white')
-          +label(423,115,'Force','start',orange)+label(423,148,round(.1602*b,2)+' × 10⁻¹⁶ N','start','white')
-          +label(423,230,'Velocity','start',mint)+label(423,263,'10⁵ m/s right','start','white');
+          +arrow(270,280,118,0,mint)+arrow(270,280,0,-2.5*b,orange)+dot(270,280,7,'var(--text)')
+          +label(423,115,'Force','start',orange)+label(423,148,round(.1602*b,2)+' × 10⁻¹⁶ N','start','var(--text)')
+          +label(423,230,'Velocity','start',mint)+label(423,263,'10⁵ m/s right','start','var(--text)');
         return [svg,'Radius '+round(100*r,2)+' cm · Period '+round(2*PI*r*10,2)+' µs'];
       }
     },
@@ -222,13 +225,13 @@ const APFigures = (() => {
         // central ray may reach the bottom well before it reaches the right.
         const parallel=Math.min(300,(302-cy+h)*unit/h);
         const center=Math.min(300,(302-cy)*unit*d/h);
-        const svg=rayKey(infinite,m>0)+line(15,cy,605,cy,'#6f809b')+line(cx,47,cx,283,'#839ab4')
+        const svg=rayKey(infinite,m>0)+line(15,cy,605,cy,'var(--fig-axis)')+line(cx,47,cx,283,'var(--fig-axis)')
           +'<path d="M310 47 Q294 165 310 283 Q326 165 310 47Z" fill="#8ecbfc" opacity=".28"/>'
           +line(x,cy-h,cx,cy-h,blue)+arrow(cx,cy-h,parallel,parallel*h/unit,blue)
           +line(x,cy-h,cx,cy,orange)+arrow(cx,cy,center,center*h/(unit*d),orange)
           +(i<0 ? line(cx,cy-h,xi,yi,blue,dash)+line(cx,cy,xi,yi,orange,dash) : '')
           +focusDot(cx-unit,cy)+focusDot(cx+unit,cy)
-          +arrow(x,cy,0,-h,'#fff')+(infinite?'':arrow(xi,cy,0,yi-cy,mint));
+          +arrow(x,cy,0,-h,'var(--text)')+(infinite?'':arrow(xi,cy,0,yi-cy,mint));
         return [svg,infinite?'Parallel outgoing rays · Image at infinity':(m<0?'Real, inverted':'Virtual, upright')+' · Image distance '+round(i)+' f · Magnification '+round(m)];
       }
     },
@@ -251,7 +254,7 @@ const APFigures = (() => {
         const I=x=>cos(PI*x/spacing)**2;
         let svg=label(63,28,'Light on screen','start');
         for(let j=0;j<516;j++)svg+='<rect x="'+(63+j)+'" y="42" width="1" height="55" shape-rendering="crispEdges" fill="'+orange+'" opacity="'+I((j-258)/12.9)+'"/>';
-        svg+=line(63,247,579,247,'#8394a7')+path(samples(x=>[321+12.9*x,247-116*I(x)],-20,20,700),orange)
+        svg+=line(63,247,579,247,'var(--fig-axis)')+path(samples(x=>[321+12.9*x,247-116*I(x)],-20,20,700),orange)
           +label(571,312,'Screen position (mm)','end');
         for(const x of [-20,-10,0,10,20])svg+=label(321+12.9*x,276,x);
         return [svg,'Distance between adjacent maxima '+round(spacing)+' mm'];
@@ -285,7 +288,7 @@ const APFigures = (() => {
         const {grid,trace,X,Y}=axes('Time (s)','Position (m)',[0,1,2,3,4],[-2,0,2,4,6]);
         const x=z=>(z-2)**2+1,v=2*t-4;
         return [grid+trace(x,0,4,blue)+trace(s=>x(t)+v*(s-t),Math.max(0,t-.88),Math.min(4,t+.88),orange)
-          +dot(X(t),Y(x(t)),6,'#fff'),'Position '+round(x(t),3)+' m · Velocity '+round(v)+' m/s · Acceleration +2 m/s²'];
+          +dot(X(t),Y(x(t)),6,'var(--text)'),'Position '+round(x(t),3)+' m · Velocity '+round(v)+' m/s · Acceleration +2 m/s²'];
       }
     },
     drag: {
@@ -306,7 +309,7 @@ const APFigures = (() => {
         const u=r=>(r*r-1)**2, slope=4*x*(x*x-1);
         const half=Math.min(.54,4/Math.max(1,abs(slope)),(u(x)+1.9)/Math.max(1,abs(slope)));
         return [grid+trace(u,-2,2,mint)+trace(r=>u(x)+slope*(r-x),Math.max(-2,x-half),Math.min(2,x+half),orange)
-          +dot(X(x),Y(u(x)),6,'#fff'),'Energy '+round(u(x),3)+' J · Force '+round(-slope,3)+' N'];
+          +dot(X(x),Y(u(x)),6,'var(--text)'),'Energy '+round(u(x),3)+' J · Force '+round(-slope,3)+' N'];
       }
     },
     centroid: {
@@ -324,9 +327,9 @@ const APFigures = (() => {
       note:'A body rolls down a 30° ramp from rest through a 1 m vertical drop. The inertia factor I/(MR²) is 0.4 for a solid sphere, 0.5 for a disk and 1 for a thin hoop.',
       draw(b) {
         const a=1/(1+b),end=80+460*a;
-        let svg=label(80,64,'Initial gravitational energy','start')+line(80,85,540,85,'#849bb7')
+        let svg=label(80,64,'Initial gravitational energy','start')+line(80,85,540,85,'var(--fig-axis)')
           +'<rect x="80" y="109" width="'+(460*a)+'" height="65" fill="'+blue+'"/><rect x="'+end+'" y="109" width="'+(540-end)+'" height="65" fill="'+orange+'"/>'
-          +label((80+end)/2,149,round(a*100,1)+'%','middle','#0a1832')+label((540+end)/2,149,round((1-a)*100,1)+'%','middle','#0a1832')
+          +label((80+end)/2,149,round(a*100,1)+'%','middle','var(--on-accent)')+label((540+end)/2,149,round((1-a)*100,1)+'%','middle','var(--on-accent)')
           +dot(112,224,6,blue)+label(130,231,'Translation','start',blue)+dot(366,224,6,orange)+label(384,231,'Rotation','start',orange);
         return [svg,'Final speed '+round(sqrt(2*g*a))+' m/s · Acceleration '+round(g*sin(30*deg)*a)+' m/s²'];
       }
@@ -347,7 +350,7 @@ const APFigures = (() => {
         const {grid,X,Y}=axes('Position (m)','Velocity (m/s)',[-.5,-.25,0,.25,.5],[-1,-.5,0,.5,1]);
         const x=.5*cos(2*t),v=-sin(2*t);
         return [grid+path(samples(u=>[X(.5*cos(2*u)),Y(-sin(2*u))],0,PI),blue)
-          +line(X(x),Y(v),X(x),Y(0),'#92a9bb',dash)+line(X(x),Y(v),X(0),Y(v),'#92a9bb',dash)+dot(X(x),Y(v),7,orange),
+          +line(X(x),Y(v),X(x),Y(0),'var(--fig-axis)',dash)+line(X(x),Y(v),X(0),Y(v),'var(--fig-axis)',dash)+dot(X(x),Y(v),7,orange),
           'Kinetic energy '+round(.5*v*v,3)+' J · Elastic energy '+round(2*x*x,3)+' J'];
       }
     },
@@ -379,7 +382,7 @@ const APFigures = (() => {
         const {X,Y,trace,grid}=axes('Axial position / R','Potential / peak potential',[-3,-2,-1,0,1,2,3],[0,.3,.6,.9,1.2]);
         const v=t=>1/sqrt(1+t*t),e=x*v(x)**3;
         return [grid+trace(v,-3,3,blue)+trace(t=>v(x)-e*(t-x),Math.max(-3,x-.65),Math.min(3,x+.65),orange)
-          +dot(X(x),Y(v(x)),6,'white'),'Potential '+round(v(x),3)+' × kQ/R · Axial field '+round(e,3)+' × kQ/R²'];
+          +dot(X(x),Y(v(x)),6,'var(--text)'),'Potential '+round(v(x),3)+' × kQ/R · Axial field '+round(e,3)+' × kQ/R²'];
       }
     },
     dielectric: {
@@ -388,7 +391,7 @@ const APFigures = (() => {
       draw(k) {
         let svg=label(65,38,'Energy stored in the field (J)','start')
           +label(65,85,'Isolated · charge held fixed','start',blue)+label(65,192,'Connected · voltage held fixed','start',orange);
-        for(let i=0;i<=5;i++)svg+=line(65+95*i,98,65+95*i,266,'#455770',dash)+label(65+95*i,293,i);
+        for(let i=0;i<=5;i++)svg+=line(65+95*i,98,65+95*i,266,'var(--fig-grid)',dash)+label(65+95*i,293,i);
         svg+='<rect x="65" y="99" width="'+(95/k)+'" height="44" rx="3" fill="'+blue+'"/><rect x="65" y="205" width="'+(95*k)+'" height="44" rx="3" fill="'+orange+'"/>';
         return [svg,'At fixed Q '+round(1/k,3)+' J · At fixed V '+round(k)+' J'];
       }
@@ -418,7 +421,7 @@ const APFigures = (() => {
       draw(d) {
         const {grid,X,Y,trace}=axes('Angle (degrees)','Fraction of peak',[0,90,180,270,360],[-1,-.5,0,.5,1]);
         const f=x=>cos(deg*x),e=x=>sin(deg*x);
-        return [grid+trace(f,0,360,blue)+trace(e,0,360,orange)+line(X(d),Y(1),X(d),Y(-1),'#96a6b7',dash)
+        return [grid+trace(f,0,360,blue)+trace(e,0,360,orange)+line(X(d),Y(1),X(d),Y(-1),'var(--fig-axis)',dash)
           +dot(X(d),Y(f(d)),5,blue)+dot(X(d),Y(e(d)),5,orange),'Flux '+round(.1*f(d),3)+' Wb · Emf '+round(e(d),3)+' V'];
       }
     },
@@ -461,7 +464,7 @@ const APFigures = (() => {
     const rect=(x,y,w,h,fill,rx=0)=>'<rect x="'+x+'" y="'+y+'" width="'+w+'" height="'+h+'" rx="'+rx+'" fill="'+fill+'"/>';
     const circle=(x,y,r,color,style='')=>'<circle cx="'+x+'" cy="'+y+'" r="'+r+'" fill="none" stroke-width="2" stroke="'+color+'" '+style+'/>';
     const section=define({g,deg,round,label,line,dot,rect,circle,path,arrow,samples,axes,dash,focusDot,rayKey,
-      orange,blue,mint,muted:'#8296b0',gridColor:'#283a50',white:'#f2f6ff'});
+      orange,blue,mint,muted:'var(--fig-axis)',gridColor:'var(--fig-grid)',foreground:'var(--text)'});
     for (const [name,f] of Object.entries(section)) {
       if (name in figures) throw new Error('Duplicate lesson figure ' + name);
       figures[name]=f;

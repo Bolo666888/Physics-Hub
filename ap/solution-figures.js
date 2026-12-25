@@ -8,13 +8,13 @@ const APSolutionFigures = (() => {
   const drawings = new Map();
   const number = (v,d=3) => +v.toFixed(d);
   const attr = value => String(value).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('"','&quot;');
-  const ink = 'currentColor', gold = '#ffc16d', blue = '#84bcff', mint = '#6de3c7';
-  const soft = '#adbed3', grid = '#34455c', white = '#f3f7fd', dash = 'stroke-dasharray="5 4"';
+  const ink = 'currentColor', gold = 'var(--fig-gold)', blue = 'var(--fig-blue)', mint = 'var(--fig-green)';
+  const soft = 'var(--soft)', grid = 'var(--fig-grid)', foreground = 'var(--text)', dash = 'stroke-dasharray="5 4"';
   const line = (x,y,x2,y2,color=ink,style='',w=1.9) =>
     `<path d="M${number(x)} ${number(y)}L${number(x2)} ${number(y2)}" stroke="${color}" stroke-width="${w}" fill="none" ${style}/>`;
   const path = (points,color=ink,style='',w=2.3,fill='none') =>
     `<path d="M${points.map(p=>p.map(t=>number(t)).join(' ')).join('L')}" stroke="${color}" stroke-width="${w}" fill="${fill}" ${style}/>`;
-  const label = (x,y,str,anchor='middle',color=white,size=13) => {
+  const label = (x,y,str,anchor='middle',color=foreground,size=13) => {
     const content=attr(str).replace(/_\{([A-Za-z0-9]+)\}/g,'<tspan baseline-shift="sub" font-size="74%">$1</tspan>');
     return `<text x="${number(x)}" y="${number(y)}" text-anchor="${anchor}" style="font-size:${size}px;fill:${color}">${content}</text>`;
   };
@@ -53,7 +53,7 @@ const APSolutionFigures = (() => {
     const pt=(x,y,...rest)=>dot(X(x),Y(y),...rest);
     const tag=(x,y,s,...rest)=>label(X(x),Y(y),s,...rest);
     const vector=(x,y,u,v,...rest)=>arrow(X(x),Y(y),X(u),Y(v),...rest);
-    let axes=label(50,20,ylabel,'start',white,14)+label(340,232,xlabel,'end',white,14);
+    let axes=label(50,20,ylabel,'start',foreground,14)+label(340,232,xlabel,'end',foreground,14);
     for (const x of xs) {
       const v=value(x);
       axes+=line(X(v),37,X(v),186,v===0||v===xmin?soft:grid,'',1);
@@ -79,8 +79,8 @@ const APSolutionFigures = (() => {
           <path d="M17 93H61M28 105H50M70 43l6-8 6 16 6-16 6 16 6-16 6 16 7-8" ${charging ? '' : 'opacity=".48"'}/>
           <path d="M146 43L187 ${charging ? 43 : 22}"/>
           <path d="M220 43V78M220 118V154M271 93H325M271 106H325M220 43H298V93M298 106V154H220"/>
-          <circle cx="220" cy="98" r="20" fill="#f1cd70" fill-opacity=".16" stroke="#f1cd70"/>
-          <path d="M206 84l28 28M234 84l-28 28" stroke="#f1cd70"/>
+          <circle cx="220" cy="98" r="20" fill="var(--fig-gold)" fill-opacity=".16" stroke="var(--fig-gold)"/>
+          <path d="M206 84l28 28M234 84l-28 28" stroke="var(--fig-gold)"/>
           <g fill="currentColor"><circle cx="146" cy="43" r="3"/><circle cx="187" cy="43" r="3"/>
             <circle cx="220" cy="43" r="3"/><circle cx="220" cy="154" r="3"/></g>
         </g>
@@ -100,5 +100,5 @@ const APSolutionFigures = (() => {
     return draw ? draw() : '';
   }
   return {render,place,keys:()=>[...drawings.keys()],plot,frame,number,attr,
-    line,path,label,dot,samples,arrow,ink,gold,blue,mint,soft,grid,white,dash};
+    line,path,label,dot,samples,arrow,ink,gold,blue,mint,soft,grid,foreground,dash};
 })();

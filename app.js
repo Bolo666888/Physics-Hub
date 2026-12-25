@@ -3,6 +3,38 @@
 const $ = selector => document.querySelector(selector);
 const all = selector => [...document.querySelectorAll(selector)];
 
+// Only the palette changes. The open lesson, scroll position and attempts stay put.
+const themeToggle = $('.theme-toggle');
+function labelThemeToggle() {
+  const night = document.documentElement.dataset.theme === 'dark';
+  themeToggle.title = night ? 'Switch to light mode' : 'Switch to night mode';
+  themeToggle.setAttribute('aria-label', themeToggle.title);
+}
+labelThemeToggle();
+themeToggle.addEventListener('click', () => {
+  const theme = document.documentElement.dataset.theme === 'dark' ? 'light' : 'dark';
+  applyTheme(theme);
+  labelThemeToggle();
+  try { localStorage.setItem(themeKey, theme); } catch { storageWarning(); }
+});
+window.addEventListener('storage', event => {
+  if (event.key !== themeKey && event.key !== null) return;
+  applyTheme(event.newValue);
+  labelThemeToggle();
+});
+
+// Phase-shifted waves fade out before reaching the home page text.
+$('.wave g').innerHTML = Array.from({length: 23}, (_, i) => {
+  const phase = (i - 11) / 11;
+  const points = Array.from({length: 151}, (_, n) => {
+    const x = n * 4;
+    const envelope = Math.exp(-(((x - 325) / 198) ** 2));
+    const y = 113 + 19 * phase + 91 * envelope * Math.sin(x / 51 - 1.3 + phase * 1.75);
+    return x + ',' + y.toFixed(1);
+  });
+  return '<polyline points="' + points.join(' ') + '"/>';
+}).join('');
+
 function icon(name) {
   return `<svg class="icon" aria-hidden="true"><use href="#${name}"/></svg>`;
 }
