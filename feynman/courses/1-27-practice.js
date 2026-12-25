@@ -9,7 +9,8 @@ Feynman.add('1-27', 'practice', {
     "It treats light as particles and therefore includes diffraction automatically.",
     "It is a short-wavelength approximation that traces rays but omits finite-aperture diffraction.",
     "It applies only to mirrors and not to refracting systems."
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-02",
@@ -20,7 +21,8 @@ Feynman.add('1-27', 'practice', {
     "<i>h/d</i>",
     "<i>2h<sup>2</sup>/d</i>",
     "<i>d<sup>2</sup>/(2h)</i>"
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-03",
@@ -31,7 +33,8 @@ Feynman.add('1-27', 'practice', {
     "<i>0.60 m</i>",
     "<i>0.65 m</i>",
     "<i>0.70 m</i>"
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-04",
@@ -42,7 +45,8 @@ Feynman.add('1-27', 'practice', {
     "The exact equal-optical-path surface is generally a different curve, while a sphere matches it near the axis.",
     "A sphere has no definable radius at its vertex.",
     "Refraction occurs only for marginal rays."
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-05",
@@ -53,7 +57,8 @@ Feynman.add('1-27', 'practice', {
     "remains near the axis and makes a sufficiently small angle for first-order approximations.",
     "passes through the physical center of every lens.",
     "travels only in air."
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-06",
@@ -64,7 +69,8 @@ Feynman.add('1-27', 'practice', {
     "it forms a virtual image.",
     "its refractive index decreases.",
     "the object lies to the right."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-07",
@@ -87,7 +93,8 @@ Feynman.add('1-27', 'practice', {
     "<i>f=f'</i> for all media",
     "<i>f+f'=R</i>",
     "<i>f/n<sub>1</sub>=f'/n<sub>2</sub></i>"
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-09",
@@ -98,7 +105,8 @@ Feynman.add('1-27', 'practice', {
     "The optical power is necessarily zero.",
     "Actual rays converge on the outgoing side.",
     "The radius sign must have been entered incorrectly."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-10",
@@ -109,7 +117,8 @@ Feynman.add('1-27', 'practice', {
     "<i>0.68 m</i>",
     "<i>0.90 m</i>",
     "<i>1.60 m</i>"
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-11",
@@ -120,7 +129,8 @@ Feynman.add('1-27', 'practice', {
     "produces the corresponding spherical-mirror relation with consistent signs.",
     "proves an ordinary mirror is a negative-index bulk material.",
     "eliminates the paraxial approximation."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-12",
@@ -131,7 +141,8 @@ Feynman.add('1-27', 'practice', {
     "<i>+0.10 m</i>",
     "<i>+0.40 m</i>",
     "<i>+0.20 m</i>"
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-13",
@@ -142,7 +153,8 @@ Feynman.add('1-27', 'practice', {
     "Its power is unchanged.",
     "Its power approaches zero.",
     "Its chromatic aberration becomes exactly one wave."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-14",
@@ -153,7 +165,8 @@ Feynman.add('1-27', 'practice', {
     "<i>-0.250 D</i>",
     "<i>+0.250 D</i>",
     "<i>+4.00 D</i>"
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-15",
@@ -164,7 +177,8 @@ Feynman.add('1-27', 'practice', {
     "<i>150 mm</i>",
     "<i>200 mm</i>",
     "<i>400 mm</i>"
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-16",
@@ -175,7 +189,8 @@ Feynman.add('1-27', 'practice', {
     "at infinity.",
     "at <i>f</i>, enlarged.",
     "at <i>2f</i>, inverted and equal in size."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-17",
@@ -186,7 +201,8 @@ Feynman.add('1-27', 'practice', {
     "<i>-0.500</i>",
     "<i>+0.500</i>",
     "<i>+2.00</i>"
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-18",
@@ -209,7 +225,8 @@ Feynman.add('1-27', 'practice', {
     "A ray through the rear focus emerges parallel before reaching the lens.",
     "A ray directed through the front focus emerges parallel to the axis.",
     "Every ray through the front focus is reflected."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-20",
@@ -220,7 +237,8 @@ Feynman.add('1-27', 'practice', {
     "virtual, upright, and reduced.",
     "real, upright, and reduced.",
     "virtual, inverted, and enlarged."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-21",
@@ -231,7 +249,8 @@ Feynman.add('1-27', 'practice', {
     "zero.",
     "equal to <i>s<sub>1</sub>'</i>.",
     "negative because rays reach lens 2 already converging."
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-22",
@@ -242,7 +261,8 @@ Feynman.add('1-27', 'practice', {
     "a virtual object with <i>s<sub>2</sub>=-40 mm</i>.",
     "a real image with <i>s<sub>2</sub>'=+40 mm</i>.",
     "no usable object."
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-23",
@@ -265,7 +285,8 @@ Feynman.add('1-27', 'practice', {
     "<i>0.167 m</i>",
     "<i>0.250 m</i>",
     "<i>0.500 m</i>"
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-25",
@@ -276,7 +297,8 @@ Feynman.add('1-27', 'practice', {
     "They force all surfaces to have the same index.",
     "They locate the aperture stop.",
     "They provide reference planes from which Gaussian focal and conjugate distances are measured."
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-26",
@@ -287,7 +309,8 @@ Feynman.add('1-27', 'practice', {
     "They do not predict nonlinear finite-aperture aberrations.",
     "They work only for mirrors.",
     "They violate optical reciprocity."
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-27",
@@ -298,7 +321,8 @@ Feynman.add('1-27', 'practice', {
     "different colors to have equal intensity.",
     "a detector to sample the image.",
     "two principal planes to coincide."
-   ]
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-28",
@@ -309,7 +333,8 @@ Feynman.add('1-27', 'practice', {
     "leaves both aberration and diffraction unchanged.",
     "eliminates chromatic dispersion.",
     "reduces many geometrical aberrations but increases diffraction blur when made sufficiently small."
-   ]
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-29",
@@ -320,7 +345,8 @@ Feynman.add('1-27', 'practice', {
     "has the same focus as red.",
     "focuses closer because its refractive index and power are larger.",
     "cannot pass through the lens."
-   ]
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-30",
@@ -331,7 +357,8 @@ Feynman.add('1-27', 'practice', {
     "reducing every surface radius to zero.",
     "making numerical aperture vanish.",
     "digitally resampling the image."
-   ]
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-31",
@@ -342,7 +369,8 @@ Feynman.add('1-27', 'practice', {
     "Coma",
     "Spherical aberration",
     "Longitudinal color"
-   ]
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-32",
@@ -353,7 +381,8 @@ Feynman.add('1-27', 'practice', {
     "Spherical aberration",
     "Distortion",
     "Diffraction"
-   ]
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-33",
@@ -364,7 +393,8 @@ Feynman.add('1-27', 'practice', {
     "<i>π/4</i>",
     "<i>π</i>",
     "<i>2π</i>"
-   ]
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-34",
@@ -375,7 +405,8 @@ Feynman.add('1-27', 'practice', {
     "<i>0.10</i> cycle",
     "<i>0.50</i> cycle",
     "<i>0.20</i> cycle"
-   ]
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-35",
@@ -386,7 +417,8 @@ Feynman.add('1-27', 'practice', {
     "Diffraction gives a finite point-spread function even for a perfect finite aperture.",
     "Refractive index becomes exactly zero.",
     "Principal planes cease to exist."
-   ]
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-36",
@@ -397,7 +429,8 @@ Feynman.add('1-27', 'practice', {
     "<i>0.700</i>",
     "<i>0.800</i>",
     "<i>1.20</i>"
-   ]
+   ],
+   "section": "7"
   },
   {
    "id": "MCQ-37",
@@ -420,7 +453,8 @@ Feynman.add('1-27', 'practice', {
     "<i>D/(1.22λ)</i>",
     "<i>λ/(2n)</i> independent of diameter",
     "<i>2D/λ</i>"
-   ]
+   ],
+   "section": "7"
   },
   {
    "id": "MCQ-39",
@@ -431,7 +465,8 @@ Feynman.add('1-27', 'practice', {
     "quadruples.",
     "is unchanged.",
     "halves."
-   ]
+   ],
+   "section": "7"
   },
   {
    "id": "MCQ-40",
@@ -442,7 +477,8 @@ Feynman.add('1-27', 'practice', {
     "image size increases without a corresponding increase in resolved information.",
     "focal length is infinite.",
     "the object is virtual."
-   ]
+   ],
+   "section": "7"
   },
   {
    "id": "MCQ-41",
@@ -453,7 +489,8 @@ Feynman.add('1-27', 'practice', {
     "Pixel size alone defines optical numerical aperture.",
     "Adequate sampling is necessary, but cannot restore spatial frequencies absent from the optical image.",
     "A single pixel per period always preserves phase and contrast."
-   ]
+   ],
+   "section": "7"
   },
   {
    "id": "MCQ-42",
@@ -464,7 +501,8 @@ Feynman.add('1-27', 'practice', {
     "Incoherent light cannot diffract.",
     "Geometrical rays reverse only for incoherent light.",
     "Coherent amplitudes add before intensity is formed, whereas incoherent point intensities add."
-   ]
+   ],
+   "section": "7"
   },
   {
    "id": "MCQ-43",
@@ -475,7 +513,8 @@ Feynman.add('1-27', 'practice', {
     "slope <i>+1</i> and zero intercept.",
     "slope <i>f</i> and intercept <i>-1</i>.",
     "a quadratic shape."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-44",
@@ -498,7 +537,8 @@ Feynman.add('1-27', 'practice', {
     "To expose backlash and subjective focus bias.",
     "To eliminate wavelength.",
     "To make a virtual image real."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-46",
@@ -509,7 +549,8 @@ Feynman.add('1-27', 'practice', {
     "diverge without limit.",
     "reverse every radius sign.",
     "develop more chromatic aberration even at one wavelength."
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-47",
@@ -532,7 +573,8 @@ Feynman.add('1-27', 'practice', {
     "parallel.",
     "focused at the lens plane.",
     "divergent as from the rear focus."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-49",
@@ -543,7 +585,8 @@ Feynman.add('1-27', 'practice', {
     "<i>-1.50</i>",
     "<i>+1.50</i>",
     "<i>+6.0</i>"
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-50",
@@ -554,115 +597,134 @@ Feynman.add('1-27', 'practice', {
     "It is universally equal to one wavelength in every medium.",
     "It can always be overcome by adding magnification.",
     "It is determined only by lens focal length."
-   ]
+   ],
+   "section": "7"
   },
   {
    "id": "FRQ-01",
    "page": 18,
    "title": "Small-height geometry and approximation",
-   "prompt": "<p>A ray path has base <i>d=1.20 m</i> and transverse offset <i>h=0.0600 m</i>.</p><p><b>(a)</b> Derive the exact rationalized expression for <i>Δ=√(d<sup>2</sup>+h<sup>2</sup>)-d</i>. <b>[3 points]</b></p><p><b>(b)</b> Calculate the exact and paraxial values of <i>Δ</i>. <b>[3 points]</b></p><p><b>(c)</b> Calculate the relative error of <i>h<sup>2</sup>/(2d)</i>. <b>[3 points]</b></p><p><b>(d)</b> Predict how the leading relative error scales with <i>h/d</i>, and state why this geometry matters in paraxial optics. <b>[3 points]</b></p>"
+   "prompt": "<p>A ray path has base <i>d=1.20 m</i> and transverse offset <i>h=0.0600 m</i>.</p><p><b>(a)</b> Derive the exact rationalized expression for <i>Δ=√(d<sup>2</sup>+h<sup>2</sup>)-d</i>. <b>[3 points]</b></p><p><b>(b)</b> Calculate the exact and paraxial values of <i>Δ</i>. <b>[3 points]</b></p><p><b>(c)</b> Calculate the relative error of <i>h<sup>2</sup>/(2d)</i>. <b>[3 points]</b></p><p><b>(d)</b> Predict how the leading relative error scales with <i>h/d</i>, and state why this geometry matters in paraxial optics. <b>[3 points]</b></p>",
+   "section": "1"
   },
   {
    "id": "FRQ-02",
    "page": 18,
    "title": "Optical path and stationary time",
-   "prompt": "<p>Route A consists of <i>0.300 m</i> in air and <i>0.150 m</i> in glass of index <i>1.60</i>. Route B is <i>0.550 m</i> entirely in air.</p><p><b>(a)</b> Calculate both optical path lengths. <b>[3 points]</b></p><p><b>(b)</b> Calculate the travel-time difference using <i>c=2.99792458×10<sup>8</sup> m s<sup>−1</sup></i>. <b>[3 points]</b></p><p><b>(c)</b> Explain stationary optical path and why it is more precise than saying \"light always chooses the globally shortest geometric path.\" <b>[3 points]</b></p><p><b>(d)</b> State two conditions under which a ray-only treatment would be inadequate. <b>[3 points]</b></p>"
+   "prompt": "<p>Route A consists of <i>0.300 m</i> in air and <i>0.150 m</i> in glass of index <i>1.60</i>. Route B is <i>0.550 m</i> entirely in air.</p><p><b>(a)</b> Calculate both optical path lengths. <b>[3 points]</b></p><p><b>(b)</b> Calculate the travel-time difference using <i>c=2.99792458×10<sup>8</sup> m s<sup>−1</sup></i>. <b>[3 points]</b></p><p><b>(c)</b> Explain stationary optical path and why it is more precise than saying \"light always chooses the globally shortest geometric path.\" <b>[3 points]</b></p><p><b>(d)</b> State two conditions under which a ray-only treatment would be inadequate. <b>[3 points]</b></p>",
+   "section": "1"
   },
   {
    "id": "FRQ-03",
    "page": 18,
    "title": "Spherical refracting surface",
-   "prompt": "<p>An object in air is <i>s=240 mm</i> from a spherical glass surface with <i>n<sub>2</sub>=1.50</i> and <i>R=+80.0 mm</i>.</p><p><b>(a)</b> State the sign convention and write the surface equation. <b>[3 points]</b></p><p><b>(b)</b> Calculate <i>s'</i> and classify the image. <b>[3 points]</b></p><p><b>(c)</b> Find the front and rear focal distances. <b>[3 points]</b></p><p><b>(d)</b> Explain why marginal rays need not meet at the calculated image. <b>[3 points]</b></p>"
+   "prompt": "<p>An object in air is <i>s=240 mm</i> from a spherical glass surface with <i>n<sub>2</sub>=1.50</i> and <i>R=+80.0 mm</i>.</p><p><b>(a)</b> State the sign convention and write the surface equation. <b>[3 points]</b></p><p><b>(b)</b> Calculate <i>s'</i> and classify the image. <b>[3 points]</b></p><p><b>(c)</b> Find the front and rear focal distances. <b>[3 points]</b></p><p><b>(d)</b> Explain why marginal rays need not meet at the calculated image. <b>[3 points]</b></p>",
+   "section": "2"
   },
   {
    "id": "FRQ-04",
    "page": 18,
    "title": "Virtual image at a spherical surface",
-   "prompt": "<p>An object in air is <i>30.0 mm</i> from a glass surface with <i>n<sub>2</sub>=1.60</i> and <i>R=+120 mm</i>.</p><p><b>(a)</b> Predict qualitatively whether the image should be real or virtual by comparing the object distance with the front focal distance. <b>[3 points]</b></p><p><b>(b)</b> Calculate the signed image distance. <b>[3 points]</b></p><p><b>(c)</b> Sketch or describe the actual rays and backward extensions. <b>[3 points]</b></p><p><b>(d)</b> Identify one sign mistake that would create a false real image and explain how a limiting check catches it. <b>[3 points]</b></p>"
+   "prompt": "<p>An object in air is <i>30.0 mm</i> from a glass surface with <i>n<sub>2</sub>=1.60</i> and <i>R=+120 mm</i>.</p><p><b>(a)</b> Predict qualitatively whether the image should be real or virtual by comparing the object distance with the front focal distance. <b>[3 points]</b></p><p><b>(b)</b> Calculate the signed image distance. <b>[3 points]</b></p><p><b>(c)</b> Sketch or describe the actual rays and backward extensions. <b>[3 points]</b></p><p><b>(d)</b> Identify one sign mistake that would create a false real image and explain how a limiting check catches it. <b>[3 points]</b></p>",
+   "section": "2"
   },
   {
    "id": "FRQ-05",
    "page": 19,
    "title": "Plane-interface apparent depth",
-   "prompt": "<p>A coin is <i>2.40 m</i> beneath a plane liquid surface. The liquid index is <i>1.40</i>; the observer is in air.</p><p><b>(a)</b> Derive the plane-interface result from the spherical-surface equation. <b>[3 points]</b></p><p><b>(b)</b> Calculate the apparent depth and signed image distance. <b>[3 points]</b></p><p><b>(c)</b> Repeat for an observer immersed in glass of index <i>1.60</i> above the same plane boundary. <b>[3 points]</b></p><p><b>(d)</b> Discuss why the formula becomes inaccurate for a wide-angle view. <b>[3 points]</b></p>"
+   "prompt": "<p>A coin is <i>2.40 m</i> beneath a plane liquid surface. The liquid index is <i>1.40</i>; the observer is in air.</p><p><b>(a)</b> Derive the plane-interface result from the spherical-surface equation. <b>[3 points]</b></p><p><b>(b)</b> Calculate the apparent depth and signed image distance. <b>[3 points]</b></p><p><b>(c)</b> Repeat for an observer immersed in glass of index <i>1.60</i> above the same plane boundary. <b>[3 points]</b></p><p><b>(d)</b> Discuss why the formula becomes inaccurate for a wide-angle view. <b>[3 points]</b></p>",
+   "section": "2"
   },
   {
    "id": "FRQ-06",
    "page": 19,
    "title": "Lens maker and immersion",
-   "prompt": "<p>A thin lens has <i>n<sub>ℓ</sub>=1.54</i>, <i>R<sub>1</sub>=+0.180 m</i>, and <i>R<sub>2</sub>=-0.120 m</i>.</p><p><b>(a)</b> Calculate its focal length in air. <b>[3 points]</b></p><p><b>(b)</b> Calculate its power in diopters. <b>[3 points]</b></p><p><b>(c)</b> Calculate its focal length in water of index <i>1.33</i>. <b>[3 points]</b></p><p><b>(d)</b> Explain the limiting behavior as the surrounding index approaches and then exceeds <i>n<sub>ℓ</sub></i>. <b>[3 points]</b></p>"
+   "prompt": "<p>A thin lens has <i>n<sub>ℓ</sub>=1.54</i>, <i>R<sub>1</sub>=+0.180 m</i>, and <i>R<sub>2</sub>=-0.120 m</i>.</p><p><b>(a)</b> Calculate its focal length in air. <b>[3 points]</b></p><p><b>(b)</b> Calculate its power in diopters. <b>[3 points]</b></p><p><b>(c)</b> Calculate its focal length in water of index <i>1.33</i>. <b>[3 points]</b></p><p><b>(d)</b> Explain the limiting behavior as the surrounding index approaches and then exceeds <i>n<sub>ℓ</sub></i>. <b>[3 points]</b></p>",
+   "section": "3"
   },
   {
    "id": "FRQ-07",
    "page": 19,
    "title": "Thin-lens conjugates and magnification",
-   "prompt": "<p>A <i>+90.0 mm</i> lens views a <i>12.0 mm</i>-high object <i>150 mm</i> away.</p><p><b>(a)</b> Calculate <i>s'</i>. <b>[3 points]</b></p><p><b>(b)</b> Calculate signed magnification and image height. <b>[3 points]</b></p><p><b>(c)</b> Classify the image by reality, orientation, and relative size. <b>[3 points]</b></p><p><b>(d)</b> Verify the result using Newtonian distances. <b>[3 points]</b></p>"
+   "prompt": "<p>A <i>+90.0 mm</i> lens views a <i>12.0 mm</i>-high object <i>150 mm</i> away.</p><p><b>(a)</b> Calculate <i>s'</i>. <b>[3 points]</b></p><p><b>(b)</b> Calculate signed magnification and image height. <b>[3 points]</b></p><p><b>(c)</b> Classify the image by reality, orientation, and relative size. <b>[3 points]</b></p><p><b>(d)</b> Verify the result using Newtonian distances. <b>[3 points]</b></p>",
+   "section": "4"
   },
   {
    "id": "FRQ-08",
    "page": 19,
    "title": "Virtual magnifier",
-   "prompt": "<p>A <i>+60.0 mm</i> thin lens has an object <i>45.0 mm</i> in front of it.</p><p><b>(a)</b> Calculate the image distance. <b>[3 points]</b></p><p><b>(b)</b> Calculate signed lateral magnification. <b>[3 points]</b></p><p><b>(c)</b> Explain why the image cannot be projected onto a screen at its calculated position. <b>[3 points]</b></p><p><b>(d)</b> Describe what happens to <i>s'</i> and <i>m</i> as the object approaches the focal point from inside. <b>[3 points]</b></p>"
+   "prompt": "<p>A <i>+60.0 mm</i> thin lens has an object <i>45.0 mm</i> in front of it.</p><p><b>(a)</b> Calculate the image distance. <b>[3 points]</b></p><p><b>(b)</b> Calculate signed lateral magnification. <b>[3 points]</b></p><p><b>(c)</b> Explain why the image cannot be projected onto a screen at its calculated position. <b>[3 points]</b></p><p><b>(d)</b> Describe what happens to <i>s'</i> and <i>m</i> as the object approaches the focal point from inside. <b>[3 points]</b></p>",
+   "section": "4"
   },
   {
    "id": "FRQ-09",
    "page": 19,
    "title": "Diverging lens",
-   "prompt": "<p>A <i>-120 mm</i> thin lens receives a real object <i>360 mm</i> away and <i>24.0 mm</i> tall.</p><p><b>(a)</b> Calculate <i>s'</i>. <b>[3 points]</b></p><p><b>(b)</b> Calculate <i>m</i> and <i>y'</i>. <b>[3 points]</b></p><p><b>(c)</b> Draw or describe two principal rays. <b>[3 points]</b></p><p><b>(d)</b> Give the <i>s→∞</i> limiting image position and use it to check the result. <b>[3 points]</b></p>"
+   "prompt": "<p>A <i>-120 mm</i> thin lens receives a real object <i>360 mm</i> away and <i>24.0 mm</i> tall.</p><p><b>(a)</b> Calculate <i>s'</i>. <b>[3 points]</b></p><p><b>(b)</b> Calculate <i>m</i> and <i>y'</i>. <b>[3 points]</b></p><p><b>(c)</b> Draw or describe two principal rays. <b>[3 points]</b></p><p><b>(d)</b> Give the <i>s→∞</i> limiting image position and use it to check the result. <b>[3 points]</b></p>",
+   "section": "4"
   },
   {
    "id": "FRQ-10",
    "page": 20,
    "title": "Two-lens system with a real intermediate object",
-   "prompt": "<p>Two positive lenses have <i>f<sub>1</sub>=100 mm</i>, <i>f<sub>2</sub>=75.0 mm</i>, and separation <i>d=400 mm</i>. An object is <i>150 mm</i> left of lens 1.</p><p><b>(a)</b> Find the image from lens 1. <b>[3 points]</b></p><p><b>(b)</b> Determine the signed object distance for lens 2. <b>[3 points]</b></p><p><b>(c)</b> Find the final image relative to lens 2. <b>[3 points]</b></p><p><b>(d)</b> Find total signed magnification and describe orientation. <b>[3 points]</b></p>"
+   "prompt": "<p>Two positive lenses have <i>f<sub>1</sub>=100 mm</i>, <i>f<sub>2</sub>=75.0 mm</i>, and separation <i>d=400 mm</i>. An object is <i>150 mm</i> left of lens 1.</p><p><b>(a)</b> Find the image from lens 1. <b>[3 points]</b></p><p><b>(b)</b> Determine the signed object distance for lens 2. <b>[3 points]</b></p><p><b>(c)</b> Find the final image relative to lens 2. <b>[3 points]</b></p><p><b>(d)</b> Find total signed magnification and describe orientation. <b>[3 points]</b></p>",
+   "section": "5"
   },
   {
    "id": "FRQ-11",
    "page": 20,
    "title": "Two-lens system with a virtual intermediate object",
-   "prompt": "<p>Lens 1 has <i>f<sub>1</sub>=+80.0 mm</i>, lens 2 has <i>f<sub>2</sub>=-120 mm</i>, and their separation is <i>150 mm</i>. An object is <i>120 mm</i> left of lens 1.</p><p><b>(a)</b> Find <i>s<sub>1</sub>'</i>. <b>[3 points]</b></p><p><b>(b)</b> Find the signed <i>s<sub>2</sub></i> and explain its meaning. <b>[3 points]</b></p><p><b>(c)</b> Find <i>s<sub>2</sub>'</i> and classify the final image. <b>[3 points]</b></p><p><b>(d)</b> Find total magnification and check its sign against a two-stage orientation argument. <b>[3 points]</b></p>"
+   "prompt": "<p>Lens 1 has <i>f<sub>1</sub>=+80.0 mm</i>, lens 2 has <i>f<sub>2</sub>=-120 mm</i>, and their separation is <i>150 mm</i>. An object is <i>120 mm</i> left of lens 1.</p><p><b>(a)</b> Find <i>s<sub>1</sub>'</i>. <b>[3 points]</b></p><p><b>(b)</b> Find the signed <i>s<sub>2</sub></i> and explain its meaning. <b>[3 points]</b></p><p><b>(c)</b> Find <i>s<sub>2</sub>'</i> and classify the final image. <b>[3 points]</b></p><p><b>(d)</b> Find total magnification and check its sign against a two-stage orientation argument. <b>[3 points]</b></p>",
+   "section": "5"
   },
   {
    "id": "FRQ-12",
    "page": 20,
    "title": "Equivalent focal length and principal planes",
-   "prompt": "<p>Two thin lenses have <i>f<sub>1</sub>=+0.250 m</i>, <i>f<sub>2</sub>=+0.100 m</i>, separated by <i>d=0.0600 m</i>.</p><p><b>(a)</b> Calculate equivalent power and focal length. <b>[3 points]</b></p><p><b>(b)</b> Compare with the contact combination. <b>[3 points]</b></p><p><b>(c)</b> Explain why the effective focal length cannot by itself locate a screen from the second lens surface. <b>[3 points]</b></p><p><b>(d)</b> Describe an experiment to locate the rear principal plane and rear focal point. <b>[3 points]</b></p>"
+   "prompt": "<p>Two thin lenses have <i>f<sub>1</sub>=+0.250 m</i>, <i>f<sub>2</sub>=+0.100 m</i>, separated by <i>d=0.0600 m</i>.</p><p><b>(a)</b> Calculate equivalent power and focal length. <b>[3 points]</b></p><p><b>(b)</b> Compare with the contact combination. <b>[3 points]</b></p><p><b>(c)</b> Explain why the effective focal length cannot by itself locate a screen from the second lens surface. <b>[3 points]</b></p><p><b>(d)</b> Describe an experiment to locate the rear principal plane and rear focal point. <b>[3 points]</b></p>",
+   "section": "5"
   },
   {
    "id": "FRQ-13",
    "page": 20,
    "title": "Chromatic aberration",
-   "prompt": "<p>A symmetric thin lens has <i>R<sub>1</sub>=+0.120 m</i>, <i>R<sub>2</sub>=-0.120 m</i>, with <i>n<sub>B</sub>=1.525</i> and <i>n<sub>R</sub>=1.510</i>.</p><p><b>(a)</b> Calculate blue and red focal lengths. <b>[3 points]</b></p><p><b>(b)</b> Calculate longitudinal chromatic shift. <b>[3 points]</b></p><p><b>(c)</b> Predict the color fringe when a screen is placed at the blue focus. <b>[3 points]</b></p><p><b>(d)</b> Explain how an achromatic doublet reduces, but does not universally eliminate, chromatic error. <b>[3 points]</b></p>"
+   "prompt": "<p>A symmetric thin lens has <i>R<sub>1</sub>=+0.120 m</i>, <i>R<sub>2</sub>=-0.120 m</i>, with <i>n<sub>B</sub>=1.525</i> and <i>n<sub>R</sub>=1.510</i>.</p><p><b>(a)</b> Calculate blue and red focal lengths. <b>[3 points]</b></p><p><b>(b)</b> Calculate longitudinal chromatic shift. <b>[3 points]</b></p><p><b>(c)</b> Predict the color fringe when a screen is placed at the blue focus. <b>[3 points]</b></p><p><b>(d)</b> Explain how an achromatic doublet reduces, but does not universally eliminate, chromatic error. <b>[3 points]</b></p>",
+   "section": "6"
   },
   {
    "id": "FRQ-14",
    "page": 21,
    "title": "Spherical aberration and aperture",
-   "prompt": "<p>A lens produces paraxial focus at <i>100.0 mm</i> and marginal focus at <i>96.0 mm</i>.</p><p><b>(a)</b> Define longitudinal spherical aberration and calculate it with an explicit sign convention. <b>[3 points]</b></p><p><b>(b)</b> Predict what an annular pupil and a central pupil would show on an axial scan. <b>[3 points]</b></p><p><b>(c)</b> Explain why stopping down may sharpen the image. <b>[3 points]</b></p><p><b>(d)</b> Explain why continued stopping down eventually broadens the image and propose an experimental plot demonstrating the optimum. <b>[3 points]</b></p>"
+   "prompt": "<p>A lens produces paraxial focus at <i>100.0 mm</i> and marginal focus at <i>96.0 mm</i>.</p><p><b>(a)</b> Define longitudinal spherical aberration and calculate it with an explicit sign convention. <b>[3 points]</b></p><p><b>(b)</b> Predict what an annular pupil and a central pupil would show on an axial scan. <b>[3 points]</b></p><p><b>(c)</b> Explain why stopping down may sharpen the image. <b>[3 points]</b></p><p><b>(d)</b> Explain why continued stopping down eventually broadens the image and propose an experimental plot demonstrating the optimum. <b>[3 points]</b></p>",
+   "section": "6"
   },
   {
    "id": "FRQ-15",
    "page": 21,
    "title": "Wavefront error",
-   "prompt": "<p>At <i>λ=500 nm</i>, pupil optical-path errors at four sampled radii are <i>0</i>, <i>40</i>, <i>80</i>, and <i>120 nm</i>.</p><p><b>(a)</b> Convert each error to cycles. <b>[3 points]</b></p><p><b>(b)</b> Convert the largest error to radians. <b>[3 points]</b></p><p><b>(c)</b> Explain why equal ray intercepts and equal optical paths are different tests. <b>[3 points]</b></p><p><b>(d)</b> Critique the claim \"less than one wave means diffraction-limited.\" <b>[3 points]</b></p>"
+   "prompt": "<p>At <i>λ=500 nm</i>, pupil optical-path errors at four sampled radii are <i>0</i>, <i>40</i>, <i>80</i>, and <i>120 nm</i>.</p><p><b>(a)</b> Convert each error to cycles. <b>[3 points]</b></p><p><b>(b)</b> Convert the largest error to radians. <b>[3 points]</b></p><p><b>(c)</b> Explain why equal ray intercepts and equal optical paths are different tests. <b>[3 points]</b></p><p><b>(d)</b> Critique the claim \"less than one wave means diffraction-limited.\" <b>[3 points]</b></p>",
+   "section": "6"
   },
   {
    "id": "FRQ-16",
    "page": 21,
    "title": "Microscope numerical aperture",
-   "prompt": "<p>A dry objective has <i>NA=0.75</i>; an oil objective has <i>n=1.515</i> and <i>θ=67.0°</i>. Use <i>λ<sub>0</sub>=520 nm</i>.</p><p><b>(a)</b> Calculate the oil objective's numerical aperture. <b>[3 points]</b></p><p><b>(b)</b> Estimate the Abbe-scale resolution of each. <b>[3 points]</b></p><p><b>(c)</b> Calculate the improvement factor. <b>[3 points]</b></p><p><b>(d)</b> State three assumptions or practical effects that prevent the numbers from being complete image-quality predictions. <b>[3</b> <b>points]</b></p>"
+   "prompt": "<p>A dry objective has <i>NA=0.75</i>; an oil objective has <i>n=1.515</i> and <i>θ=67.0°</i>. Use <i>λ<sub>0</sub>=520 nm</i>.</p><p><b>(a)</b> Calculate the oil objective's numerical aperture. <b>[3 points]</b></p><p><b>(b)</b> Estimate the Abbe-scale resolution of each. <b>[3 points]</b></p><p><b>(c)</b> Calculate the improvement factor. <b>[3 points]</b></p><p><b>(d)</b> State three assumptions or practical effects that prevent the numbers from being complete image-quality predictions. <b>[3</b> <b>points]</b></p>",
+   "section": "7"
   },
   {
    "id": "FRQ-17",
    "page": 21,
    "title": "Telescope resolution",
-   "prompt": "<p>A telescope has a clear circular aperture <i>D=0.150 m</i> and observes at <i>λ=650 nm</i>.</p><p><b>(a)</b> Calculate the Rayleigh angular separation in radians. <b>[3 points]</b></p><p><b>(b)</b> Convert it to arcseconds. <b>[3 points]</b></p><p><b>(c)</b> At <i>10.0 km</i>, calculate the corresponding transverse separation. <b>[3 points]</b></p><p><b>(d)</b> Explain how atmospheric turbulence and central obstruction can change actual performance. <b>[3 points]</b></p>"
+   "prompt": "<p>A telescope has a clear circular aperture <i>D=0.150 m</i> and observes at <i>λ=650 nm</i>.</p><p><b>(a)</b> Calculate the Rayleigh angular separation in radians. <b>[3 points]</b></p><p><b>(b)</b> Convert it to arcseconds. <b>[3 points]</b></p><p><b>(c)</b> At <i>10.0 km</i>, calculate the corresponding transverse separation. <b>[3 points]</b></p><p><b>(d)</b> Explain how atmospheric turbulence and central obstruction can change actual performance. <b>[3 points]</b></p>",
+   "section": "7"
   },
   {
    "id": "FRQ-18",
    "page": 22,
    "title": "Resolution versus magnification and sampling",
-   "prompt": "<p>An optical system has object-space resolution <i>2.0 μm</i>, magnification <i>20×</i>, and detector pixels <i>5.0 μm</i> wide.</p><p><b>(a)</b> Find the image-space size corresponding to one resolved object feature. <b>[3 points]</b></p><p><b>(b)</b> Find the number of pixels across that image feature. <b>[3 points]</b></p><p><b>(c)</b> If digital display magnification doubles, state what happens to optical resolution and pixel sampling. <b>[3 points]</b></p><p><b>(d)</b> Recommend whether increasing optical magnification would add useful information, and identify data needed for a defensible decision. <b>[3 points]</b></p>"
+   "prompt": "<p>An optical system has object-space resolution <i>2.0 μm</i>, magnification <i>20×</i>, and detector pixels <i>5.0 μm</i> wide.</p><p><b>(a)</b> Find the image-space size corresponding to one resolved object feature. <b>[3 points]</b></p><p><b>(b)</b> Find the number of pixels across that image feature. <b>[3 points]</b></p><p><b>(c)</b> If digital display magnification doubles, state what happens to optical resolution and pixel sampling. <b>[3 points]</b></p><p><b>(d)</b> Recommend whether increasing optical magnification would add useful information, and identify data needed for a defensible decision. <b>[3 points]</b></p>",
+   "section": "7"
   },
   {
    "id": "FRQ-19",
