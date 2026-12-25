@@ -695,19 +695,22 @@ Feynman.add('1-45', 'practice', {
    "id": "FRQ-14",
    "page": 17,
    "title": "Blackbody thermodynamic scaling",
-   "prompt": "<p><b>(a) (3 points)</b> Use <i>P=U/(3V)</i> to evaluate <i>(∂ U/∂ V)<sub>T</sub></i> for equilibrium radiation.</p><p><b>(b) (3 points)</b> Insert the result into the fundamental identity and derive the pressure differential equation.</p><p><b>(c) (3 points)</b> Integrate to show <i>u=U/V ∝ T<sup>4</sup></i>.</p><p><b>(d) (3 points)</b> State exactly what remains undetermined by this thermodynamic derivation.</p>"
+   "prompt": "<p>A large cavity contains equilibrium thermal radiation with pressure <span class=\"fl-inline\">P=P(T)</span> and <span class=\"fl-inline\">P=U/(3V)</span>.</p><p><b>(a) (3 points)</b> Evaluate <span class=\"fl-inline\">(\\partial U/\\partial V)_T</span>.</p><p><b>(b) (3 points)</b> Use the thermodynamic energy identity to obtain the pressure differential equation.</p><p><b>(c) (3 points)</b> Integrate to find the temperature dependence of <span class=\"fl-inline\">u=U/V</span>.</p><p><b>(d) (3 points)</b> Identify precisely what remains undetermined.</p>",
+   "section": "3"
   },
   {
    "id": "FRQ-15",
    "page": 17,
    "title": "Planck spectrum and Stefan-Boltzmann constant",
-   "prompt": "<p><b>(a) (3 points)</b> Explain why a dimensionless frequency variable is useful in integrating the Planck spectrum.</p><p><b>(b) (3 points)</b> State the value of <i>∫<sub>0</sub><sup>∞</sup> x<sup>3</sup>/(e<sup>x</sup>-1) dx</i>.</p><p><b>(c) (3 points)</b> Write the resulting expression for <i>σ</i>.</p><p><b>(d) (3 points)</b> Explain the complementary roles of thermodynamics and quantum theory in this result.</p>"
+   "prompt": "<p>The Planck energy density per unit angular frequency is <span class=\"fl-inline\">u_\\omega=\\hbar\\omega^3/[\\pi^2c^3(e^{\\hbar\\omega/(k_BT)}-1)]</span>.</p><p><b>(a) (3 points)</b> Introduce a dimensionless frequency and show where the temperature dependence of the integral enters.</p><p><b>(b) (3 points)</b> State the value of <span class=\"fl-inline\">\\int_0^\\infty x^3/(e^x-1)\\,dx</span> and outline one way to obtain it.</p><p><b>(c) (3 points)</b> From <span class=\"fl-inline\">j=cu/4=\\sigma T^4</span>, obtain <span class=\"fl-inline\">\\sigma</span>.</p><p><b>(d) (3 points)</b> Explain what thermodynamics and quantum theory each contribute.</p>",
+   "section": "3"
   },
   {
    "id": "FRQ-16",
    "page": 17,
    "title": "Cavity aperture and net radiation",
-   "prompt": "<p><b>(a) (3 points)</b> Derive or explain the geometric factor in <i>j=cu/4</i>.</p><p><b>(b) (3 points)</b> Find the gross power from a <i>3.00 mm<sup>2</sup></i> aperture at <i>1000 K</i>.</p><p><b>(c) (3 points)</b> Find the net power if the surroundings are at <i>300 K</i>.</p><p><b>(d) (3 points)</b> State two conditions under which the aperture behaves approximately as a blackbody source.</p>"
+   "prompt": "<p>A blackbody cavity at <span class=\"fl-inline\">1000\\,\\mathrm K</span> has an aperture of area <span class=\"fl-inline\">3.00\\,\\mathrm{mm^2}</span>. Use <span class=\"fl-inline\">\\sigma=5.67\\times10^{-8}\\,\\mathrm{W/(m^2\\,K^4)}</span>.</p><p><b>(a) (3 points)</b> Derive the angular factor in <span class=\"fl-inline\">j=cu/4</span> for an isotropic field.</p><p><b>(b) (3 points)</b> Find the gross power leaving the hole.</p><p><b>(c) (3 points)</b> Find the net outward power when it faces a large black enclosure at <span class=\"fl-inline\">300\\,\\mathrm K</span>.</p><p><b>(d) (3 points)</b> State two conditions for blackbody behavior at the aperture.</p>",
+   "section": "3"
   },
   {
    "id": "FRQ-17",
