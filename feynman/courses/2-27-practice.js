@@ -111,57 +111,62 @@ Feynman.add('2-27', 'practice', {
   {
    "id": "MCQ-10",
    "page": 8,
-   "prompt": "<p>What is the covariant charge-continuity form?</p>",
+   "prompt": "<p>Which covariant equation expresses conservation of electric charge?</p>",
    "choices": [
-    "<i>∂<sup>μ</sup>=J<sup>μ</sup></i>",
-    "<i>∂<sub>μ</sub> J<sup>μ</sup>=0</i>",
-    "<i>J<sup>μ</sup>=0</i>",
-    "<i>J<sub>μ</sub> J<sup>μ</sup>=0</i> always"
-   ]
+    "<span class=\"fl-inline\">\\partial_\\mu=J_\\mu</span>",
+    "<span class=\"fl-inline\">\\partial_\\mu J^\\mu=0</span>",
+    "<span class=\"fl-inline\">J^\\mu=0</span>",
+    "<span class=\"fl-inline\">J^\\mu J_\\mu=0</span> always"
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-11",
    "page": 8,
    "prompt": "<p>What is the power delivered by electromagnetic force to one particle?</p>",
    "choices": [
-    "<i>q</i> <b><i>E</i></b> <i>·</i> <b><i>v</i></b>",
-    "<i>q</i> <b><i>B</i></b> <i>·</i> <b><i>v</i></b>",
-    "<i>qEc</i> regardless of motion",
-    "<i>q|</i> <b><i>E</i></b> <i>×</i> <b><i>v</i></b> <i>|</i>"
-   ]
+    "<span class=\"fl-inline\">q\\mathbf E\\cdot\\mathbf v</span>",
+    "<span class=\"fl-inline\">q\\mathbf B\\cdot\\mathbf v</span>",
+    "<span class=\"fl-inline\">qEc</span> regardless of motion",
+    "<span class=\"fl-inline\">q|\\mathbf E\\times\\mathbf v|</span>"
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-12",
    "page": 8,
    "prompt": "<p>What is field-to-matter power per volume?</p>",
    "choices": [
-    "<b><i>J</i></b> <i>×</i> <b><i>E</i></b>",
-    "∇ <i>·</i> <b><i>E</i></b>",
-    "<b><i>J</i></b> <i>·</i> <b><i>E</i></b>",
-    "<i>ρ</i> <b><i>B</i></b>"
-   ]
+    "<span class=\"fl-inline\">\\mathbf J\\times\\mathbf E</span>",
+    "<span class=\"fl-inline\">\\nabla\\cdot\\mathbf E</span>",
+    "<span class=\"fl-inline\">\\mathbf J\\cdot\\mathbf E</span>",
+    "<span class=\"fl-inline\">\\rho\\mathbf B</span>"
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-13",
    "page": 8,
-   "prompt": "<p>If <b><i>J</i></b> <i>·</i> <b><i>E</i></b> <i>&gt;0</i>, who gains energy?</p>",
+   "prompt": "<p>At an event where <span class=\"fl-inline\">\\mathbf J\\cdot\\mathbf E&gt;0</span>, which way does energy transfer between field and matter?</p>",
    "choices": [
     "Only the magnetic field gains energy.",
     "No subsystem gains energy.",
     "The field necessarily gains energy.",
     "Matter gains energy from the field."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-14",
    "page": 8,
-   "prompt": "<p>Which local field-energy balance is correct?</p>",
+   "prompt": "<p>With outward flux positive, which local equation describes electromagnetic energy density <span class=\"fl-inline\">u</span> and Poynting vector <span class=\"fl-inline\">\\mathbf S</span>?</p>",
    "choices": [
-    "<i>u+</i> <b><i>S</i></b> <i>=</i> <b><i>J</i></b>",
-    "<i>∂<sub>t</sub>u+</i> ∇ <i>·</i> <b><i>S</i></b> <i>=-</i> <b><i>J</i></b> <i>·</i> <b><i>E</i></b>",
-    "<i>∂<sub>t</sub>u=0</i> in all fields",
-    "<i>∂<sub>t</sub>u-</i> ∇ <i>·</i> <b><i>S</i></b> <i>=</i> <b><i>J</i></b> <i>·</i> <b><i>E</i></b>"
-   ]
+    "<span class=\"fl-inline\">u+\\mathbf S=\\mathbf J</span>",
+    "<span class=\"fl-inline\">\\partial_t u+\\nabla\\cdot\\mathbf S=-\\mathbf J\\cdot\\mathbf E</span>",
+    "<span class=\"fl-inline\">\\partial_t u=0</span> for all fields",
+    "<span class=\"fl-inline\">\\partial_t u-\\nabla\\cdot\\mathbf S=\\mathbf J\\cdot\\mathbf E</span>"
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-15",
@@ -172,18 +177,20 @@ Feynman.add('2-27', 'practice', {
     "Net outward Poynting flux.",
     "Magnetic work on stationary charges.",
     "Field energy grows forever."
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-16",
    "page": 9,
-   "prompt": "<p>What does <b><i>J</i></b> <i>·</i> <b><i>E</i></b> <i>&lt;0</i> indicate?</p>",
+   "prompt": "<p>What does <span class=\"fl-inline\">\\mathbf J\\cdot\\mathbf E&lt;0</span> tell us about local energy exchange?</p>",
    "choices": [
     "Energy conservation fails.",
     "Matter is supplying energy to the electromagnetic field.",
     "Magnetic monopoles are present.",
     "The current must vanish."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-17",
@@ -194,18 +201,20 @@ Feynman.add('2-27', 'practice', {
     "No boundary term.",
     "Energy carried by the particles.",
     "A gauge function alone."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-18",
    "page": 9,
-   "prompt": "<p>What is the role of the local energy equation before <i>u</i> and <b><i>S</i></b> are identified?</p>",
+   "prompt": "<p>Before choosing specific field expressions for <span class=\"fl-inline\">u</span> and <span class=\"fl-inline\">\\mathbf S</span>, what does the local energy equation establish?</p>",
    "choices": [
     "It determines all boundary conditions.",
     "It states the balance form the field expressions must satisfy.",
     "It uniquely proves one microscopic location of energy.",
     "It eliminates matter exchange."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-19",

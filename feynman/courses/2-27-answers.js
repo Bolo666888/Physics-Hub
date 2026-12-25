@@ -92,27 +92,27 @@ Feynman.add('2-27', 'answers', {
  "MCQ-10": {
   "answer": "B",
   "page": 8,
-  "why": "<p>It is the four-divergence of four-current.</p><p><b>Reasoning path.</b> Look for a complete contraction. Declare the field-only or matter-plus-field subsystem, draw the full boundary with outward normal, and assign signs to accumulation, outward flux, and material work before calculating. Then check units and compare differential and integral balances.</p><p><b>Transfer check.</b> Expand it in SI components. Reverse one field, current, or normal and predict which vector direction and signed term changes. If momentum is involved, include density change and tensorial stress flux rather than checking particle forces alone.</p>",
+  "why": "<p>In SI take <span class=\"fl-inline\">J^\\mu=(c\\rho,\\mathbf J)</span> with <span class=\"fl-inline\">x^0=ct</span>. Contracting the derivative with the current cancels the two time-component conversion factors.</p><span class=\"fl-display\">\\partial_\\mu J^\\mu=\\partial_t\\rho+\\nabla\\cdot\\mathbf J=0</span><p>This scalar equation states the local balance in every inertial frame.</p>",
   "other": {
    "A": "<p>Derivative and current are not generally equal.</p>",
    "C": "<p>A conserved current need not vanish.</p>",
-   "D": "<p>Current need not be null.</p>"
+   "D": "<p>A static charge distribution with <span class=\"fl-inline\">\\rho\\ne0</span> and <span class=\"fl-inline\">\\mathbf J=0</span> has a nonzero four-current norm while obeying continuity.</p>"
   }
  },
  "MCQ-11": {
   "answer": "A",
   "page": 9,
-  "why": "<p>Magnetic force is perpendicular to velocity.</p><p><b>Reasoning path.</b> Dot Lorentz force with velocity. Declare the field-only or matter-plus-field subsystem, draw the full boundary with outward normal, and assign signs to accumulation, outward flux, and material work before calculating. Then check units and compare differential and integral balances.</p><p><b>Transfer check.</b> Set velocity perpendicular to electric field. Reverse one field, current, or normal and predict which vector direction and signed term changes. If momentum is involved, include density change and tensorial stress flux rather than checking particle forces alone.</p>",
+  "why": "<p>Dot <span class=\"fl-inline\">q(\\mathbf E+\\mathbf v\\times\\mathbf B)</span> with the particle's velocity. The cross product is perpendicular to that velocity, leaving only <span class=\"fl-inline\">q\\mathbf E\\cdot\\mathbf v</span>. If <span class=\"fl-inline\">\\mathbf E</span> is perpendicular as well, the instantaneous mechanical power is zero.</p>",
   "other": {
    "B": "<p>Magnetic field alone does no instantaneous work.</p>",
    "C": "<p>Particle speed and orientation matter.</p>",
-   "D": "<p>Power uses a dot product.</p>"
+   "D": "<p>The cross product is largest for perpendicular vectors, precisely when the work rate vanishes.</p>"
   }
  },
  "MCQ-12": {
   "answer": "C",
   "page": 9,
-  "why": "<p>Summing <i>q</i> <b><i>E</i></b> <i>·</i> <b><i>v</i></b> over particles produces current density.</p><p><b>Reasoning path.</b> Combine charge flow with electric field. Declare the field-only or matter-plus-field subsystem, draw the full boundary with outward normal, and assign signs to accumulation, outward flux, and material work before calculating. Then check units and compare differential and integral balances.</p><p><b>Transfer check.</b> Interpret its sign in a resistor. Reverse one field, current, or normal and predict which vector direction and signed term changes. If momentum is involved, include density change and tensorial stress flux rather than checking particle forces alone.</p>",
+  "why": "<p>Add <span class=\"fl-inline\">q\\mathbf E\\cdot\\mathbf v</span> over carriers in a small region and divide by its volume. The sum of charge times velocity per volume is <span class=\"fl-inline\">\\mathbf J</span>. In an ohmic resistor with <span class=\"fl-inline\">\\sigma&gt;0</span> this gives</p><span class=\"fl-display\">p_{\\rm matter}=\\mathbf J\\cdot\\mathbf E=\\sigma E^2\\ge0.</span>",
   "other": {
    "A": "<p>That is a vector, not power density.</p>",
    "B": "<p>This relates to charge density, not power.</p>",
@@ -122,17 +122,17 @@ Feynman.add('2-27', 'answers', {
  "MCQ-13": {
   "answer": "D",
   "page": 10,
-  "why": "<p>Positive electric work is a sink for the field subsystem.</p><p><b>Reasoning path.</b> Declare which subsystem's equation is used. Declare the field-only or matter-plus-field subsystem, draw the full boundary with outward normal, and assign signs to accumulation, outward flux, and material work before calculating. Then check units and compare differential and integral balances.</p><p><b>Transfer check.</b> Consider a generator with negative dot product. Reverse one field, current, or normal and predict which vector direction and signed term changes. If momentum is involved, include density change and tensorial stress flux rather than checking particle forces alone.</p>",
+  "why": "<p>A positive dot product means that the electric force does positive work on the carriers. The field equation contains <span class=\"fl-inline\">-\\mathbf J\\cdot\\mathbf E</span> for this exchange. A driven generator region can have the opposite sign and return energy to the fields.</p>",
   "other": {
-   "A": "<p>The dot product does not specify that.</p>",
+   "A": "<p>Electric work transfers energy between the field and charges. It does not isolate the rate of change of magnetic energy.</p>",
    "B": "<p>Energy is transferred to matter.</p>",
-   "C": "<p>The sign is opposite for field energy.</p>"
+   "C": "<p>Field energy can still increase if enough power enters the region. This exchange term itself removes energy from the fields.</p>"
   }
  },
  "MCQ-14": {
   "answer": "B",
   "page": 10,
-  "why": "<p>Accumulation plus outward flux equals negative work delivered to matter.</p><p><b>Reasoning path.</b> Use a resistor to fix the source sign. Declare the field-only or matter-plus-field subsystem, draw the full boundary with outward normal, and assign signs to accumulation, outward flux, and material work before calculating. Then check units and compare differential and integral balances.</p><p><b>Transfer check.</b> Integrate over a volume. Reverse one field, current, or normal and predict which vector direction and signed term changes. If momentum is involved, include density change and tensorial stress flux rather than checking particle forces alone.</p>",
+  "why": "<p>Integrate the local equation over a fixed volume and use the divergence theorem. The power leaving and the power given to matter both reduce stored field energy.</p><span class=\"fl-display\">\\begin{aligned}\\frac{d}{dt}\\int_V u\\,dV={}&amp;-\\oint_{\\partial V}\\mathbf S\\cdot d\\mathbf a\\\\&amp;-\\int_V\\mathbf J\\cdot\\mathbf E\\,dV.\\end{aligned}</span>",
   "other": {
    "A": "<p>Types and units do not match.</p>",
    "C": "<p>Field energy can change.</p>",
@@ -142,7 +142,7 @@ Feynman.add('2-27', 'answers', {
  "MCQ-15": {
   "answer": "A",
   "page": 11,
-  "why": "<p>With zero accumulation, negative outward flux balances positive material power.</p><p><b>Reasoning path.</b> Set the time derivative to zero. Declare the field-only or matter-plus-field subsystem, draw the full boundary with outward normal, and assign signs to accumulation, outward flux, and material work before calculating. Then check units and compare differential and integral balances.</p><p><b>Transfer check.</b> Compute the signed surface integral. Reverse one field, current, or normal and predict which vector direction and signed term changes. If momentum is involved, include density change and tensorial stress flux rather than checking particle forces alone.</p>",
+  "why": "<p>In steady state the field energy inside a surface enclosing the resistor is constant. For positive absorbed power <span class=\"fl-inline\">VI</span> the signed surface flux is</p><span class=\"fl-display\">\\oint_{\\partial V}\\mathbf S\\cdot d\\mathbf a=-VI.</span><p>A <span class=\"fl-inline\">12\\,\\mathrm V</span> drop with <span class=\"fl-inline\">2\\,\\mathrm A</span> through the resistor therefore means <span class=\"fl-inline\">24\\,\\mathrm W</span> flows inward.</p>",
   "other": {
    "B": "<p>That would remove additional energy.</p>",
    "C": "<p>Magnetic force does no work.</p>",
@@ -152,19 +152,19 @@ Feynman.add('2-27', 'answers', {
  "MCQ-16": {
   "answer": "B",
   "page": 11,
-  "why": "<p>Current driven against electric force performs negative field-on-matter work.</p><p><b>Reasoning path.</b> Interpret negative material power. Declare the field-only or matter-plus-field subsystem, draw the full boundary with outward normal, and assign signs to accumulation, outward flux, and material work before calculating. Then check units and compare differential and integral balances.</p><p><b>Transfer check.</b> Name a generator region. Reverse one field, current, or normal and predict which vector direction and signed term changes. If momentum is involved, include density change and tensorial stress flux rather than checking particle forces alone.</p>",
+  "why": "<p>A non-electrical drive can push the current against the local electric field. Inside the active region of a generator, <span class=\"fl-inline\">\\mathbf J\\cdot\\mathbf E&lt;0</span> gives a positive source <span class=\"fl-inline\">-\\mathbf J\\cdot\\mathbf E</span> in the field-energy equation. That power can flow to an external load.</p>",
   "other": {
-   "A": "<p>The sign represents generator action.</p>",
-   "C": "<p>No such inference follows.</p>",
+   "A": "<p>The matter and field equations contain equal and opposite work rates, so the total energy still balances.</p>",
+   "C": "<p>The sign measures the work done on electric currents. It places no requirement on magnetic charge.</p>",
    "D": "<p>A negative dot product is nonzero.</p>"
   }
  },
  "MCQ-17": {
   "answer": "C",
   "page": 11,
-  "why": "<p>The combined subsystem must count both material and field transport.</p><p><b>Reasoning path.</b> Inventory every carrier crossing the surface. Declare the field-only or matter-plus-field subsystem, draw the full boundary with outward normal, and assign signs to accumulation, outward flux, and material work before calculating. Then check units and compare differential and integral balances.</p><p><b>Transfer check.</b> Compare an open and closed system. Reverse one field, current, or normal and predict which vector direction and signed term changes. If momentum is involved, include density change and tensorial stress flux rather than checking particle forces alone.</p>",
+  "why": "<p>A particle stream crossing a boundary carries kinetic and possibly internal energy. An open control volume must include that flux in addition to electromagnetic power. A boundary impermeable to matter removes the particle term even if radiation still passes through.</p>",
   "other": {
-   "A": "<p>Charge and energy are different ledgers.</p>",
+   "A": "<p>Equal charge currents can carry different kinetic powers when the carriers have different energies per charge.</p>",
    "B": "<p>Crossing matter transports energy.</p>",
    "D": "<p>Gauge choice is not carried energy.</p>"
   }
@@ -172,10 +172,10 @@ Feynman.add('2-27', 'answers', {
  "MCQ-18": {
   "answer": "B",
   "page": 12,
-  "why": "<p>Maxwell's equations are then used to find a useful pair.</p><p><b>Reasoning path.</b> Separate conservation structure from constitutive identification. Declare the field-only or matter-plus-field subsystem, draw the full boundary with outward normal, and assign signs to accumulation, outward flux, and material work before calculating. Then check units and compare differential and integral balances.</p><p><b>Transfer check.</b> Name an admissible redistribution. Reverse one field, current, or normal and predict which vector direction and signed term changes. If momentum is involved, include density change and tensorial stress flux rather than checking particle forces alone.</p>",
+  "why": "<p>The balance specifies <span class=\"fl-inline\">\\partial_t u+\\nabla\\cdot\\mathbf S=-\\mathbf J\\cdot\\mathbf E</span>. Maxwell's equations supply a useful pair of field expressions. Adding <span class=\"fl-inline\">\\nabla\\cdot\\mathbf C</span> to <span class=\"fl-inline\">u</span> and subtracting <span class=\"fl-inline\">\\partial_t\\mathbf C</span> from <span class=\"fl-inline\">\\mathbf S</span> leaves the combination unchanged for smooth <span class=\"fl-inline\">\\mathbf C</span>.</p>",
   "other": {
    "A": "<p>Local laws admit many boundary preparations.</p>",
-   "C": "<p>The later ambiguity shows it does not.</p>",
+   "C": "<p>The equation constrains a sum of derivatives. Compensating changes in the density and the flux can leave that sum fixed.</p>",
    "D": "<p>The source term explicitly includes it.</p>"
   }
  },
