@@ -2,32 +2,62 @@ Feynman.add('3-03', 'answers', {
  "MCQ-01": {
   "answer": "A",
   "page": 3,
-  "why": "<p>Sequential stages in one alternative multiply, while indistinguishable alternatives ending in the same complete event add coherently. In this item, that rule applies to The laws for combining amplitudes because the complete event and the stated apparatus condition match the model rather than a different measurement arrangement.</p><p>With one intermediate state, the expression reduces to a simple product. Rephasing any intermediate basis state changes one entering amplitude and the opposite phase in the leaving amplitude, so their product and final prediction are invariant. Unitary transition matrices preserve the sum of exhaustive outcome probabilities.</p>"
+  "why": "<p>A complete chain needs both transitions, so its amplitude is <span class=\"fl-inline\">b_ja_j</span>. When no record distinguishes the chains ending at the same detector, their complex contributions add. The mixed term in <span class=\"fl-inline\">|b_1a_1+b_2a_2|^2</span> allows the probability to decrease even when an extra route opens.</p>",
+  "other": {
+   "B": "<p>This sum has no dependence on the phase between the two complete chains.</p>",
+   "C": "<p>The two stages of one route are successive steps. Adding them would treat the stages as alternatives.</p>",
+   "D": "<p>This product would require both alternative chains to occur consecutively.</p>"
+  }
  },
  "MCQ-02": {
   "answer": "D",
   "page": 3,
-  "why": "<p>The relation follows from the section's declared preparation and reasoning: Insert a complete set of intermediate states between preparation and detection. The amplitude for the chain <i>i→ j→ f</i> is a product because both transitions must occur in order. If <i>j</i> is not measured, the chains cannot be distinguished in the final event, so sum their complex products. Expanding the final absolute square produces self terms and interference between chains. If an apparatus correlates each <i>j</i> with an orthogonal record <i>|D<sub>j</sub></i>⟩, cross terms contain ⟨ <i>D<sub>k</sub>|D<sub>j</sub></i>⟩ and vanish for distinct records. Matrix multiplication is precisely this product-and-sum law in component form. In this item, that rule applies to The laws for combining amplitudes because the complete event and the stated apparatus condition match the model rather than a different measurement arrangement.</p><p>With one intermediate state, the expression reduces to a simple product. Rephasing any intermediate basis state changes one entering amplitude and the opposite phase in the leaving amplitude, so their product and final prediction are invariant. Unitary transition matrices preserve the sum of exhaustive outcome probabilities.</p>"
+  "why": "<p>Resolve the identity between the two stages as <span class=\"fl-inline\">I=\\sum_j|j\\rangle\\langle j|</span>. The matrix element of the combined evolution becomes</p><span class=\"fl-display\">\\langle f|VU|i\\rangle=\\sum_j\\langle f|V|j\\rangle\\langle j|U|i\\rangle.</span><p>The shared index <span class=\"fl-inline\">j</span> ensures the second transition starts where the first ends. The probability is the squared magnitude of the complete matrix element.</p>",
+  "other": {
+   "A": "<p>This real expression is a probability sum. It cannot serve as the complex amplitude needed for later interference.</p>",
+   "B": "<p>Independent indices include histories with no connection between the intermediate states.</p>",
+   "C": "<p>The directed transition <span class=\"fl-inline\">V_{fj}</span> already has the appropriate bra and ket. Conjugating it changes its phase.</p>"
+  }
  },
  "MCQ-03": {
   "answer": "A",
   "page": 4,
-  "why": "<p>Insert a complete set of intermediate states between preparation and detection. The amplitude for the chain <i>i→ j→ f</i> is a product because both transitions must occur in order. If <i>j</i> is not measured, the chains cannot be distinguished in the final event, so sum their complex products. Expanding the final absolute square produces self terms and interference between chains. If an apparatus correlates each <i>j</i> with an orthogonal record <i>|D<sub>j</sub></i>⟩, cross terms contain ⟨ <i>D<sub>k</sub>|D<sub>j</sub></i>⟩ and vanish for distinct records. Matrix multiplication is precisely this product-and-sum law in component form. In this item, that rule applies to The laws for combining amplitudes because the complete event and the stated apparatus condition match the model rather than a different measurement arrangement.</p><p>With one intermediate state, the expression reduces to a simple product. Rephasing any intermediate basis state changes one entering amplitude and the opposite phase in the leaving amplitude, so their product and final prediction are invariant. Unitary transition matrices preserve the sum of exhaustive outcome probabilities.</p>"
+  "why": "<p>With stages <span class=\"fl-inline\">U,V,W</span> in time order, each history <span class=\"fl-inline\">i\\to j\\to k\\to f</span> contributes <span class=\"fl-inline\">W_{fk}V_{kj}U_{ji}</span>. Sum over the two possible values of each unobserved index.</p><span class=\"fl-display\">A(f\\leftarrow i)=\\sum_{j,k}W_{fk}V_{kj}U_{ji}=(WVU)_{fi}.</span><p>There are four terms before any zero or cancelling contributions are removed.</p>",
+  "other": {
+   "B": "<p>Matrix multiplication acts on a column from the right. This order would apply <span class=\"fl-inline\">W</span> first.</p>",
+   "C": "<p>Adding matrices would combine alternative transformations instead of applying each stage.</p>",
+   "D": "<p>Keeping only <span class=\"fl-inline\">V_{jj}</span> removes the histories that change the intermediate label.</p>"
+  }
  },
  "MCQ-04": {
   "answer": "D",
   "page": 5,
-  "why": "<p>Orthonormal columns make all cross terms combine into Kronecker deltas when the exhaustive output norm is summed. In this item, that rule applies to The laws for combining amplitudes because the complete event and the stated apparatus condition match the model rather than a different measurement arrangement.</p><p>With one intermediate state, the expression reduces to a simple product. Rephasing any intermediate basis state changes one entering amplitude and the opposite phase in the leaving amplitude, so their product and final prediction are invariant. Unitary transition matrices preserve the sum of exhaustive outcome probabilities.</p>"
+  "why": "<p>Set <span class=\"fl-inline\">|\\psi'\\rangle=U|\\psi\\rangle</span>. The sum of probabilities over an exhaustive output basis is the squared norm,</p><span class=\"fl-display\">\\sum_f|\\psi'_f|^2=\\langle\\psi|U^\\dagger U|\\psi\\rangle=\\langle\\psi|\\psi\\rangle=1.</span><p>Individual bins can change through interference. The identity <span class=\"fl-inline\">U^\\dagger U=I</span> guarantees the cancellation of cross terms in the total.</p>",
+  "other": {
+   "A": "<p>A unitary operation can put all weight into a different output while preserving the sum.</p>",
+   "B": "<p>Amplitude sums can have phases and need not equal one. Orthogonality and norm are the relevant conditions.</p>",
+   "C": "<p>A matrix that interchanges two channels is unitary and has off-diagonal entries.</p>"
+  }
  },
  "MCQ-05": {
   "answer": "B",
   "page": 6,
-  "why": "<p>The model was derived under stated assumptions and stops at this boundary: The simple discrete sum assumes a complete orthonormal intermediate basis and closed coherent evolution between stages. Continuous alternatives require integrals, interactions require a Hamiltonian, and uncontrolled environments require density matrices or enlarged state spaces. In this item, that rule applies to The laws for combining amplitudes because the complete event and the stated apparatus condition match the model rather than a different measurement arrangement.</p><p>With one intermediate state, the expression reduces to a simple product. Rephasing any intermediate basis state changes one entering amplitude and the opposite phase in the leaving amplitude, so their product and final prediction are invariant. Unitary transition matrices preserve the sum of exhaustive outcome probabilities.</p>"
+  "why": "<p>A submatrix keeping only transmitted outcomes may reduce the norm. For example, a transmitted amplitude <span class=\"fl-inline\">0.8</span> accounts for probability <span class=\"fl-inline\">0.64</span>. A reflected amplitude of magnitude <span class=\"fl-inline\">0.6</span> in an orthogonal output accounts for the missing <span class=\"fl-inline\">0.36</span>. A complete description must include every accessible final channel, including environmental records.</p>",
+  "other": {
+   "A": "<p>Bounded matrix entries do not guarantee orthonormal columns.</p>",
+   "C": "<p>Renormalizing is legitimate for a sample conditioned on survival. It no longer describes the probability of survival.</p>",
+   "D": "<p>Loss into another channel is distinguished by its final state. It cannot be added as a coherent amplitude for the retained outcome.</p>"
+  }
  },
  "MCQ-06": {
   "answer": "B",
   "page": 7,
-  "why": "<p>The quoted misconception is the false claim; the section repairs it through this reasoning: Insert a complete set of intermediate states between preparation and detection. The amplitude for the chain <i>i→ j→ f</i> is a product because both transitions must occur in order. If <i>j</i> is not measured, the chains cannot be distinguished in the final event, so sum their complex products. Expanding the final absolute square produces self terms and interference between chains. If an apparatus correlates each <i>j</i> with an orthogonal record <i>|D<sub>j</sub></i>⟩, cross terms contain ⟨ <i>D<sub>k</sub>|D<sub>j</sub></i>⟩ and vanish for distinct records. Matrix multiplication is precisely this product-and-sum law in component form. In this item, that rule applies to The laws for combining amplitudes because the complete event and the stated apparatus condition match the model rather than a different measurement arrangement.</p><p>With one intermediate state, the expression reduces to a simple product. Rephasing any intermediate basis state changes one entering amplitude and the opposite phase in the leaving amplitude, so their product and final prediction are invariant. Unitary transition matrices preserve the sum of exhaustive outcome probabilities.</p>"
+  "why": "<p>The first route requires both steps, giving <span class=\"fl-inline\">ab=(1/2)i=i/2</span>. The second route contributes <span class=\"fl-inline\">c=-i/2</span> to the same unmarked event. Add the two complex numbers to obtain <span class=\"fl-inline\">A=ab+c=0</span>. The two chains cancel exactly at this output.</p>",
+  "other": {
+   "A": "<p>The two stages <span class=\"fl-inline\">a</span> and <span class=\"fl-inline\">b</span> must both occur along the first route. Their amplitudes multiply.</p>",
+   "C": "<p>This would place the third amplitude after the first two as a third stage.</p>",
+   "D": "<p>Squaring the alternatives separately removes the opposite phases that make the event dark.</p>"
+  }
  },
  "MCQ-07": {
   "answer": "D",

@@ -3,68 +3,74 @@ Feynman.add('3-03', 'practice', {
   {
    "id": "MCQ-01",
    "page": 4,
-   "prompt": "<p>An unmeasured intermediate state can be reached by two chains that end in the same detector event. Which composition rule allows those chains to interfere?</p>",
+   "prompt": "<p>Two unmarked chains lead from one preparation to the same detector. In chain <span class=\"fl-inline\">j</span> the successive transition amplitudes are <span class=\"fl-inline\">a_j</span> and <span class=\"fl-inline\">b_j</span>. Which probability allows those chains to interfere?</p>",
    "choices": [
-    "Multiply along each chain, <i>b<sub>j</sub>a<sub>j</sub></i>; then sum unrecorded alternatives, <i>A<sub>f</sub>=Σ<sub>j</sub>b<sub>j</sub>a<sub>j</sub></i>, before taking <i>|A<sub>f</sub>|<sup>2</sup></i>.",
-    "Form <i>Σ<sub>j</sub>|b<sub>j</sub>a<sub>j</sub>|<sup>2</sup></i> even when no record distinguishes the intermediate labels, for this experiment's declared coherent alternatives.",
-    "Multiply every alternative-chain amplitude together, because all routes must occur in one experimental trial.",
-    "Choose addition or multiplication from the drawing alone, without specifying stages, alternatives, or the final event."
-   ]
+    "<span class=\"fl-inline\">|b_1a_1+b_2a_2|^2</span>",
+    "<span class=\"fl-inline\">|b_1a_1|^2+|b_2a_2|^2</span>",
+    "<span class=\"fl-inline\">|(a_1+b_1)(a_2+b_2)|^2</span>",
+    "<span class=\"fl-inline\">|a_1a_2b_1b_2|^2</span>"
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-02",
    "page": 4,
-   "prompt": "<p>Which expression for <span class=\"fl-inline\">A(f\\leftarrow i)</span> multiplies successive transitions and sums over the unobserved intermediate label?</p>",
+   "prompt": "<p>The first stage has matrix elements <span class=\"fl-inline\">U_{ji}=A(j\\leftarrow i)</span> and the second <span class=\"fl-inline\">V_{fj}=A(f\\leftarrow j)</span>. Which expression gives <span class=\"fl-inline\">A(f\\leftarrow i)</span> without an intermediate record?</p>",
    "choices": [
-    "For The laws for combining amplitudes, square each route separately, add those probabilities, and attach an arbitrary phase only after the addition, within the approximation named in the question.",
-    "Treat every relative phase in The laws for combining amplitudes as one unobservable global phase and delete all cross terms from the prediction, for the complete recorded event in this run.",
-    "Replace the prepared The laws for combining amplitudes state by simultaneous sharp classical values for every quantity, regardless of the apparatus, under the stated preparation and detector settings.",
-    "<span class=\"fl-inline\">A(f\\leftarrow i)=\\sum_j A(f\\leftarrow j)A(j\\leftarrow i)</span>, <span class=\"fl-inline\">P(f\\mid i)=|A(f\\leftarrow i)|^2</span>"
-   ]
+    "<span class=\"fl-inline\">\\sum_j |V_{fj}U_{ji}|^2</span>",
+    "<span class=\"fl-inline\">\\sum_{j,k} V_{fj}U_{ki}</span>",
+    "<span class=\"fl-inline\">\\sum_j V_{fj}^*U_{ji}</span>",
+    "<span class=\"fl-inline\">\\sum_j V_{fj}U_{ji}</span>"
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-03",
    "page": 4,
-   "prompt": "<p>A three-stage apparatus has two alternatives at each unobserved intermediate stage. How should one build the final event amplitude from the stage matrices?</p>",
+   "prompt": "<p>Three stages act in order <span class=\"fl-inline\">U</span>, <span class=\"fl-inline\">V</span>, <span class=\"fl-inline\">W</span> on column states. Each of the two intermediate bases has two unrecorded states. What gives the final amplitude from <span class=\"fl-inline\">i</span> to <span class=\"fl-inline\">f</span>?</p>",
    "choices": [
-    "Insert a complete set of intermediate states between preparation and detection, within the approximation named in the question.",
-    "In The laws for combining amplitudes, convert every branch to a probability before deciding whether the apparatus leaves the alternatives distinguishable.",
-    "Delete the complex conjugate in the The laws for combining amplitudes absolute square so that no two phase signs can cancel.",
-    "Infer the unmeasured The laws for combining amplitudes result from the outcome a different, incompatible apparatus would have recorded."
-   ]
+    "<span class=\"fl-inline\">(WVU)_{fi}</span>, summing over both intermediate labels",
+    "<span class=\"fl-inline\">(UVW)_{fi}</span>, reading the operations from left to right",
+    "<span class=\"fl-inline\">(U+V+W)_{fi}</span>",
+    "<span class=\"fl-inline\">\\sum_j W_{fj}V_{jj}U_{ji}</span> for an arbitrary middle stage"
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-04",
    "page": 5,
    "prompt": "<p>A normalized input passes through a unitary transition matrix. Which check verifies that interference redistributes rather than creates total probability?</p>",
    "choices": [
-    "Check only that every matrix entry has magnitude below one; this alone guarantees probability conservation for any input, under the stated preparation and detector settings.",
-    "Require each output probability to equal its corresponding input probability, since a unitary cannot redistribute probability between labels, for this experiment's declared coherent alternatives.",
-    "Normalize each output amplitude separately after the transformation, even though that nonlinear step changes their relative probabilities, within the approximation named in the question.",
-    "Use <i>U</i><sup>†</sup> <i>U=I</i> to show <i>Σ<sub>f</sub>|ψ'<sub>f</sub>|<sup>2</sup>=Σ<sub>i</sub>|ψ<sub>i</sub>|<sup>2</sup>=1</i>; interference may redistribute outputs but cannot change their total probability."
-   ]
+    "Check that every output probability equals its corresponding input probability.",
+    "Verify that each row of amplitudes sums to one.",
+    "Require that all off-diagonal entries vanish.",
+    "Use <span class=\"fl-inline\">U^\\dagger U=I</span> to verify equality of the input and output squared norms."
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-05",
    "page": 5,
    "prompt": "<p>A lossy subsystem map is treated as a closed unitary matrix. Which missing outcomes or environment states must be restored before applying the chapter's normalization argument?</p>",
    "choices": [
-    "Treat the The laws for combining amplitudes formula as exact for every energy, coupling, environment, and detector even beyond this boundary: The simple discrete sum assumes a complete orthonormal.",
-    "The simple discrete sum assumes a complete orthonormal intermediate basis and closed coherent evolution between stages, under the stated preparation and detector settings.",
-    "Attribute any failure of the The laws for combining amplitudes approximation to consciousness instead of modelling the omitted physical coupling, within the approximation named in the question.",
-    "Ignore normalization and detector response once a quantum-looking symbol appears in the The laws for combining amplitudes calculation, for the complete recorded event in this run."
-   ]
+    "Declare the surviving submatrix unitary because its entries have magnitude below one.",
+    "Restore the lost channels and relevant environment states in the closed description.",
+    "Divide the transmitted amplitudes by the surviving norm and claim that no loss occurred.",
+    "Add the missing probability as a complex amplitude in the same output."
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-06",
    "page": 5,
-   "prompt": "<p>One route contains two successive transitions and the final event also has a second route. Which statement correctly distinguishes multiplication from addition?</p>",
+   "prompt": "<p>One chain to an output has successive amplitudes <span class=\"fl-inline\">a=1/2</span> and <span class=\"fl-inline\">b=i</span>. A coherent alternative contributes <span class=\"fl-inline\">c=-i/2</span>. Which expression gives the total output amplitude?</p>",
    "choices": [
-    "Derive and independently check the central The laws for combining amplitudes relation before using it in a new apparatus, within the approximation named in the question.",
-    "One must not decide \"add or multiply\" by looking only at a diagram, for this experiment's declared coherent alternatives.",
-    "Compare the The laws for combining amplitudes prediction with its stated experimental application: These rules underlie optical networks, quantum circuits, path integrals, perturbation theory, scattering, spectroscopy, and every multistep.",
-    "State and respect the actual The laws for combining amplitudes validity boundary: The simple discrete sum assumes a complete orthonormal intermediate basis and closed coherent evolution between stages."
-   ]
+    "<span class=\"fl-inline\">a+b+c=1/2+i/2</span>",
+    "<span class=\"fl-inline\">ab+c=0</span>",
+    "<span class=\"fl-inline\">abc=1/4</span>",
+    "<span class=\"fl-inline\">|ab|^2+|c|^2=1/2</span>"
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-07",
