@@ -305,10 +305,10 @@ Feynman.add('2-38', 'practice', {
    "page": 9,
    "prompt": "<p>A uniform bar carries a fixed tensile force. What happens to its axial stress if the cross-sectional area doubles?</p>",
    "choices": [
-    "The altered condition has no consequence in the stated model.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
+    "Stress is unchanged.",
+    "Stress doubles.",
     "Stress is halved.",
-    "The chapter's governing relation cannot address this case at all."
+    "Stress falls to one quarter."
    ],
    "section": "1"
   },
@@ -319,8 +319,8 @@ Feynman.add('2-38', 'practice', {
    "choices": [
     "The strain doubles because the extension doubles.",
     "Strain is unchanged.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
-    "The chapter's governing relation cannot address this case at all."
+    "Strain is halved.",
+    "Strain increases by a factor of four."
    ],
    "section": "1"
   },
@@ -329,10 +329,10 @@ Feynman.add('2-38', 'practice', {
    "page": 9,
    "prompt": "<p>Which mechanical quantity has the same units as Young's modulus <span class=\"fl-inline\">Y</span>?</p>",
    "choices": [
-    "The altered condition has no consequence in the stated model.",
+    "Axial strain.",
     "Stress.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
-    "The chapter's governing relation cannot address this case at all."
+    "Tensile force.",
+    "The spring constant of the bar."
    ],
    "section": "1"
   },
@@ -341,9 +341,9 @@ Feynman.add('2-38', 'practice', {
    "page": 9,
    "prompt": "<p>A uniform bar is stretched along its axis. What does doubling its length do to the spring constant if the material and cross section stay fixed?</p>",
    "choices": [
-    "The altered condition has no consequence in the stated model.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
-    "The chapter's governing relation cannot address this case at all.",
+    "It doubles the spring constant.",
+    "It reduces the spring constant to one quarter.",
+    "It leaves the spring constant unchanged.",
     "It halves the spring constant."
    ],
    "section": "1"
@@ -353,10 +353,10 @@ Feynman.add('2-38', 'practice', {
    "page": 9,
    "prompt": "<p>What does a negative Poisson ratio imply for an unconstrained bar under axial tension?</p>",
    "choices": [
-    "The altered condition has no consequence in the stated model.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
+    "Transverse contraction under axial tension.",
+    "Zero transverse strain for every applied tension.",
     "Transverse expansion under axial tension.",
-    "The chapter's governing relation cannot address this case at all."
+    "An axial contraction under the applied tension with no transverse deformation."
    ],
    "section": "1"
   },
@@ -365,10 +365,10 @@ Feynman.add('2-38', 'practice', {
    "page": 10,
    "prompt": "<p>What bound on Poisson's ratio follows from positive finite bulk and shear moduli in a stable isotropic solid?</p>",
    "choices": [
-    "The altered condition has no consequence in the stated model.",
+    "<span class=\"fl-inline\">0&lt;\\nu&lt;1</span> for every isotropic solid.",
     "<i>-1&lt;ν&lt;1/2</i>.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
-    "The chapter's governing relation cannot address this case at all."
+    "<span class=\"fl-inline\">-1/2&lt;\\nu&lt;1</span>.",
+    "<span class=\"fl-inline\">\\nu&gt;1/2</span> with no upper bound."
    ],
    "section": "2"
   },
@@ -377,10 +377,10 @@ Feynman.add('2-38', 'practice', {
    "page": 10,
    "prompt": "<p>At fixed positive Young's modulus, what happens to the bulk modulus as <span class=\"fl-inline\">\\nu</span> approaches <span class=\"fl-inline\">1/2</span> from below?</p>",
    "choices": [
-    "The altered condition has no consequence in the stated model.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
+    "The bulk modulus tends to zero.",
+    "The bulk modulus tends to one third of Young's modulus.",
     "Bulk modulus becomes very large.",
-    "The chapter's governing relation cannot address this case at all."
+    "The bulk modulus becomes negative before <span class=\"fl-inline\">\\nu=1/2</span> is reached."
    ],
    "section": "2"
   },
@@ -389,10 +389,10 @@ Feynman.add('2-38', 'practice', {
    "page": 10,
    "prompt": "<p>For fixed <i>Y</i>, what does increasing <i>ν</i> do to <i>G</i>?</p>",
    "choices": [
-    "The altered condition has no consequence in the stated model.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
+    "It increases <span class=\"fl-inline\">G</span>.",
+    "It leaves <span class=\"fl-inline\">G</span> unchanged.",
     "It decreases <i>G</i>.",
-    "The chapter's governing relation cannot address this case at all."
+    "It forces <span class=\"fl-inline\">G</span> to diverge as <span class=\"fl-inline\">\\nu</span> approaches <span class=\"fl-inline\">1/2</span> from below."
    ],
    "section": "2"
   },
@@ -401,9 +401,9 @@ Feynman.add('2-38', 'practice', {
    "page": 10,
    "prompt": "<p>In a homogeneous isotropic solid under hydrostatic pressure, which modulus controls the fractional volume change?</p>",
    "choices": [
-    "The altered condition has no consequence in the stated model.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
-    "The chapter's governing relation cannot address this case at all.",
+    "Young's modulus alone.",
+    "Shear modulus alone.",
+    "The torsional stiffness of the specimen.",
     "Bulk modulus."
    ],
    "section": "2"
@@ -414,9 +414,9 @@ Feynman.add('2-38', 'practice', {
    "prompt": "<p>Which wave in a bulk isotropic solid uses the axial modulus measured when lateral strain is prevented?</p>",
    "choices": [
     "The longitudinal compression wave.",
-    "The altered condition has no consequence in the stated model.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
-    "The chapter's governing relation cannot address this case at all."
+    "The transverse shear wave.",
+    "A torsional wave on a thin circular shaft.",
+    "A long-wavelength flexural wave on a free beam."
    ],
    "section": "2"
   },
@@ -425,10 +425,10 @@ Feynman.add('2-38', 'practice', {
    "page": 11,
    "prompt": "<p>Under a fixed torque, what does doubling the shear modulus <span class=\"fl-inline\">G</span> do to the twist of the same circular shaft?</p>",
    "choices": [
-    "The altered condition has no consequence in the stated model.",
+    "It doubles the twist.",
     "It halves the twist.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
-    "The chapter's governing relation cannot address this case at all."
+    "It reduces the twist to one quarter.",
+    "It leaves the twist unchanged because the torque is fixed."
    ],
    "section": "3"
   },
@@ -438,9 +438,9 @@ Feynman.add('2-38', 'practice', {
    "prompt": "<p>What happens to the polar second moment of a solid circular section when its radius doubles?</p>",
    "choices": [
     "The polar second moment increases by a factor of sixteen.",
-    "The altered condition has no consequence in the stated model.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
-    "The chapter's governing relation cannot address this case at all."
+    "It doubles.",
+    "It increases by a factor of four.",
+    "It increases by a factor of eight."
    ],
    "section": "3"
   },
