@@ -202,51 +202,51 @@ Feynman.add('3-14', 'answers', {
  "MCQ-21": {
   "answer": "B",
   "page": 10,
-  "why": "<p>Complementary transistor polarities exchange electron and hole roles and reverse voltage signs. Deeper check: Draw the band or carrier-flow diagram, apply charge neutrality, and verify the zero-field, equilibrium, or zero-bias limit.</p>",
+  "why": "<p>In a pnp transistor the emitter is p-type and its majority carriers are holes. Forward bias lowers the emitter–base barrier. Holes entering the n-type base become minority carriers, and most can cross a thin base to the collector.</p>",
   "other": {
-   "A": "<p>Electron injection from an n emitter describes the complementary npn transistor. Complementary transistor polarities exchange electron and hole roles and reverse voltage signs.</p>",
-   "C": "<p>Ionized acceptor cores remain fixed and do not traverse the base. Complementary transistor polarities exchange electron and hole roles and reverse voltage signs.</p>",
-   "D": "<p>Photons are not the majority carriers injected in ordinary pnp active operation. Complementary transistor polarities exchange electron and hole roles and reverse voltage signs.</p>"
+   "A": "<p>Electron injection from an n emitter describes the complementary npn transistor.</p>",
+   "C": "<p>Ionized acceptor cores remain fixed and do not traverse the base.</p>",
+   "D": "<p>Photons are not the majority carriers injected in ordinary pnp active operation.</p>"
   }
  },
  "MCQ-22": {
   "answer": "B",
   "page": 10,
-  "why": "<p>Collector transport competes with recombination during minority-carrier transit across the base. Deeper check: Draw the band or carrier-flow diagram, apply charge neutrality, and verify the zero-field, equilibrium, or zero-bias limit.</p>",
+  "why": "<p>In a diffusion model the transit time scales as <span class=\"fl-inline\">W_B^2/D</span>. Halving the neutral base width <span class=\"fl-inline\">W_B</span> cuts this time by about four. When <span class=\"fl-inline\">W_B\\ll\\sqrt{D\\tau}</span>, the transit is short compared with the recombination lifetime <span class=\"fl-inline\">\\tau</span>, favoring collection.</p>",
   "other": {
-   "A": "<p>Recombining every injected carrier would maximize base current but leave almost none for the collector. Collector transport competes with recombination during minority-carrier transit across the base.</p>",
-   "C": "<p>A finite base potential is essential to the junction biases; thinness concerns transit and recombination. Collector transport competes with recombination during minority-carrier transit across the base.</p>",
-   "D": "<p>Increasing base thickness raises recombination and lowers <i>α</i> rather than making it one. Collector transport competes with recombination during minority-carrier transit across the base.</p>"
+   "A": "<p>Recombining every injected carrier would maximize base current but leave almost none for the collector.</p>",
+   "C": "<p>A finite base potential is essential to the junction biases; thinness concerns transit and recombination.</p>",
+   "D": "<p>Increasing base thickness raises recombination and lowers <i>α</i> rather than making it one.</p>"
   }
  },
  "MCQ-23": {
   "answer": "D",
   "page": 11,
-  "why": "<p>Steady-state terminal currents account for every transported or recombined charge. Deeper check: Draw the band or carrier-flow diagram, apply charge neutrality, and verify the zero-field, equilibrium, or zero-bias limit.</p>",
+  "why": "<p>In steady operation the charge stored in the device is constant. For a pnp transistor conventional current enters at the emitter and leaves through the collector and base. Therefore</p><span class=\"fl-display\">\\frac{dQ}{dt}=I_E-I_C-I_B=0.</span><p>Reversing all current directions for an npn transistor gives the same identity for the magnitudes.</p>",
   "other": {
-   "A": "<p>Writing I collector as emitter plus base violates the stated current-node balance. Steady-state terminal currents account for every transported or recombined charge.</p>",
-   "B": "<p>This permutation assigns the largest through-current to the small recombination terminal. Steady-state terminal currents account for every transported or recombined charge.</p>",
-   "C": "<p>Multiplying two currents has squared-current units and cannot equal one current. Steady-state terminal currents account for every transported or recombined charge.</p>"
+   "A": "<p>This assigns the collector more current than the emitter provides, although part of the emitter current goes through the base terminal.</p>",
+   "B": "<p>This permutation assigns the largest through-current to the small recombination terminal.</p>",
+   "C": "<p>Multiplying two currents has squared-current units and cannot equal one current.</p>"
   }
  },
  "MCQ-24": {
   "answer": "B",
   "page": 11,
-  "why": "<p>Base current is the small fraction <i>1-α</i> of emitter current. Deeper check: Draw the band or carrier-flow diagram, apply charge neutrality, and verify the zero-field, equilibrium, or zero-bias limit.</p>",
+  "why": "<p>From <span class=\"fl-inline\">\\alpha=I_C/I_E</span>, the collector current is <span class=\"fl-inline\">\\alpha I_E</span> and the base current is <span class=\"fl-inline\">I_E-I_C=(1-\\alpha)I_E</span>. Their ratio is</p><span class=\"fl-display\">\\beta=\\frac{I_C}{I_B}=\\frac{\\alpha I_E}{(1-\\alpha)I_E}=\\frac{\\alpha}{1-\\alpha}.</span><p>The small base fraction appears in the denominator.</p>",
   "other": {
-   "A": "<p><i>1-α</i> is the base fraction of emitter current, not <i>β</i>. Base current is the small fraction <i>1-α</i> of emitter current.</p>",
-   "C": "<p>Adding one misses the division by the small base-current fraction. Base current is the small fraction <i>1-α</i> of emitter current.</p>",
-   "D": "<p><i>β=1/α 1/α</i> stays near one and does not represent the collector-to-base ratio. Base current is the small fraction <i>1-α</i> of emitter current.</p>"
+   "A": "<p><i>1-α</i> is the base fraction of emitter current, not <i>β</i>.</p>",
+   "C": "<p>Adding one misses the division by the small base-current fraction.</p>",
+   "D": "<p>The reciprocal <span class=\"fl-inline\">1/\\alpha</span> compares the emitter and collector. Common-emitter current gain compares the collector and base.</p>"
   }
  },
  "MCQ-25": {
   "answer": "B",
   "page": 11,
-  "why": "<p>The device controls externally supplied energy and conserved charge rather than creating them. Deeper check: Draw the band or carrier-flow diagram, apply charge neutrality, and verify the zero-field, equilibrium, or zero-bias limit.</p>",
+  "why": "<p>A change in base bias changes emitter injection and hence the current drawn from the collector supply. At a fixed supply voltage <span class=\"fl-inline\">V_S</span>, the supply delivers power <span class=\"fl-inline\">V_S I_C</span> to the collector circuit. The load and transistor share this power.</p>",
   "other": {
-   "A": "<p>Creating energy from each base carrier would violate energy conservation. The device controls externally supplied energy and conserved charge rather than creating them.</p>",
-   "C": "<p>The band gap is not an unlimited internal power source. The device controls externally supplied energy and conserved charge rather than creating them.</p>",
-   "D": "<p>Amplifier operation still obeys terminal-current and energy conservation. The device controls externally supplied energy and conserved charge rather than creating them.</p>"
+   "A": "<p>Creating energy from each base carrier would violate energy conservation.</p>",
+   "C": "<p>The band gap is not an unlimited internal power source.</p>",
+   "D": "<p>Amplifier operation still obeys terminal-current and energy conservation.</p>"
   }
  },
  "MCQ-26": {
@@ -452,51 +452,51 @@ Feynman.add('3-14', 'answers', {
  "MCQ-46": {
   "answer": "A",
   "page": 19,
-  "why": "<p>Complementary transistor polarities exchange electron and hole roles and reverse voltage signs. Deeper check: Draw the band or carrier-flow diagram, apply charge neutrality, and verify the zero-field, equilibrium, or zero-bias limit.</p>",
+  "why": "<p>In an npn transistor the heavily doped n emitter supplies electrons. Forward bias injects them into the p base, where they are minority carriers. The reverse-biased collector junction sweeps surviving electrons into the n collector.</p>",
   "other": {
-   "B": "<p>Hole injection belongs to pnp polarity, not npn. Complementary transistor polarities exchange electron and hole roles and reverse voltage signs.</p>",
-   "C": "<p>Ionized donor cores are fixed lattice charges. Complementary transistor polarities exchange electron and hole roles and reverse voltage signs.</p>",
-   "D": "<p>An npn transistor operates by injected minority electrons, so carriers are present. Complementary transistor polarities exchange electron and hole roles and reverse voltage signs.</p>"
+   "B": "<p>Hole injection belongs to pnp polarity, not npn.</p>",
+   "C": "<p>Ionized donor cores are fixed lattice charges.</p>",
+   "D": "<p>An npn transistor operates by injected minority electrons, so carriers are present.</p>"
   }
  },
  "MCQ-47": {
   "answer": "B",
   "page": 19,
-  "why": "<p>Collector transport competes with recombination during minority-carrier transit across the base. Deeper check: Draw the band or carrier-flow diagram, apply charge neutrality, and verify the zero-field, equilibrium, or zero-bias limit.</p>",
+  "why": "<p>Compare the same emitter current before and after extra recombination in the base. Less reaches the collector, so <span class=\"fl-inline\">I_C/I_E</span> falls. The base must supply a larger fraction <span class=\"fl-inline\">I_B=I_E-I_C</span>, making <span class=\"fl-inline\">I_C/I_B</span> fall as well.</p>",
   "other": {
-   "A": "<p>More recombination diverts current into the base and reduces collector transport. Collector transport competes with recombination during minority-carrier transit across the base.</p>",
-   "C": "<p>A passive collected fraction cannot exceed one. Collector transport competes with recombination during minority-carrier transit across the base.</p>",
-   "D": "<p>Terminal current conservation remains true while the current partition changes. Collector transport competes with recombination during minority-carrier transit across the base.</p>"
+   "A": "<p>More recombination diverts current into the base and reduces collector transport.</p>",
+   "C": "<p>A passive collected fraction cannot exceed one.</p>",
+   "D": "<p>Terminal current conservation remains true while the current partition changes.</p>"
   }
  },
  "MCQ-48": {
   "answer": "C",
   "page": 19,
-  "why": "<p>Steady-state terminal currents account for every transported or recombined charge. Deeper check: Draw the band or carrier-flow diagram, apply charge neutrality, and verify the zero-field, equilibrium, or zero-bias limit.</p>",
+  "why": "<p>Divide <span class=\"fl-inline\">I_E=I_C+I_B</span> by <span class=\"fl-inline\">I_C</span>. The relative difference is <span class=\"fl-inline\">I_B/I_C</span>. For <span class=\"fl-inline\">I_B=10\\,\\mu\\mathrm A</span> and <span class=\"fl-inline\">I_C=1.00\\,\\mathrm{mA}</span> the emitter current is <span class=\"fl-inline\">1.01\\,\\mathrm{mA}</span>, only one percent larger.</p>",
   "other": {
-   "A": "<p>Emitter current supplies both collector and base currents and therefore is not nearly zero, even when base current is small. Steady-state terminal currents account for every transported or recombined charge.</p>",
-   "B": "<p>Collector current cannot exceed emitter plus base under the declared directions. Steady-state terminal currents account for every transported or recombined charge.</p>",
-   "D": "<p>The three currents are linked exactly by charge conservation, so their magnitudes are not unrelated. Steady-state terminal currents account for every transported or recombined charge.</p>"
+   "A": "<p>Emitter current supplies both collector and base currents and therefore is not nearly zero, even when base current is small.</p>",
+   "B": "<p>Collector current cannot exceed emitter plus base under the declared directions.</p>",
+   "D": "<p>The three currents are linked exactly by charge conservation, so their magnitudes are not unrelated.</p>"
   }
  },
  "MCQ-49": {
   "answer": "A",
   "page": 20,
-  "why": "<p>Base current is the small fraction <i>1-α</i> of emitter current. Deeper check: Draw the band or carrier-flow diagram, apply charge neutrality, and verify the zero-field, equilibrium, or zero-bias limit.</p>",
+  "why": "<p>Write <span class=\"fl-inline\">\\alpha=1-\\delta</span> with <span class=\"fl-inline\">\\delta&gt;0</span>. Then <span class=\"fl-inline\">\\beta=(1-\\delta)/\\delta=1/\\delta-1</span>. As the uncollected fraction shrinks from <span class=\"fl-inline\">0.02</span> to <span class=\"fl-inline\">0.01</span>, the gain rises from <span class=\"fl-inline\">49</span> to <span class=\"fl-inline\">99</span>. The ideal ratio grows without bound as <span class=\"fl-inline\">\\delta\\to0^+</span>.</p>",
   "other": {
-   "B": "<p><i>β</i> cannot approach zero while almost all emitter current is collected; the small denominator makes it large. Base current is the small fraction <i>1-α</i> of emitter current.</p>",
-   "C": "<p>The gain stays positive for <i>0&lt;α&lt;1</i>, so it cannot approach <i>-1</i>. Base current is the small fraction <i>1-α</i> of emitter current.</p>",
-   "D": "<p><i>β</i> and <i>α</i> are different ratios and are not generally equal. Base current is the small fraction <i>1-α</i> of emitter current.</p>"
+   "B": "<p><i>β</i> cannot approach zero while almost all emitter current is collected; the small denominator makes it large.</p>",
+   "C": "<p>The gain stays positive for <i>0&lt;α&lt;1</i>, so it cannot approach <i>-1</i>.</p>",
+   "D": "<p><i>β</i> and <i>α</i> are different ratios and are not generally equal.</p>"
   }
  },
  "MCQ-50": {
   "answer": "B",
   "page": 20,
-  "why": "<p>The device controls externally supplied energy and conserved charge rather than creating them. Deeper check: Draw the band or carrier-flow diagram, apply charge neutrality, and verify the zero-field, equilibrium, or zero-bias limit.</p>",
+  "why": "<p>With <span class=\"fl-inline\">\\beta=99</span> and <span class=\"fl-inline\">I_B=1\\,\\mu\\mathrm A</span> the collector carries <span class=\"fl-inline\">99\\,\\mu\\mathrm A</span> and the emitter carries <span class=\"fl-inline\">100\\,\\mu\\mathrm A</span>. These are charge flows through three different terminals. Every unit of current is accounted for without creating new charge.</p>",
   "other": {
-   "A": "<p><i>β</i> is a steady ratio of conserved terminal currents, not a particle-creation count. The device controls externally supplied energy and conserved charge rather than creating them.</p>",
-   "C": "<p>Ordinary active-region gain does not multiply electric charge. The device controls externally supplied energy and conserved charge rather than creating them.</p>",
-   "D": "<p>Fixed donor ions do not become a new batch of mobile carriers on every cycle. The device controls externally supplied energy and conserved charge rather than creating them.</p>"
+   "A": "<p><i>β</i> is a steady ratio of conserved terminal currents, not a particle-creation count.</p>",
+   "C": "<p>Dopant ions stay in the lattice. The emitter supplies the injected mobile carriers.</p>",
+   "D": "<p>A ratio below one only means <span class=\"fl-inline\">I_C&lt;I_B</span>. Charge conservation holds on either side of unity.</p>"
   }
  },
  "FRQ-01": {

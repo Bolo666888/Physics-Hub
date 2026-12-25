@@ -243,46 +243,50 @@ Feynman.add('3-14', 'practice', {
   {
    "id": "MCQ-21",
    "page": 8,
-   "prompt": "<p>In a pnp transistor, what majority carrier does the emitter inject into the base?</p>",
+   "prompt": "<p>In forward-active pnp operation, which majority carriers from the emitter enter the base?</p>",
    "choices": [
-    "Conduction electrons from an n-type emitter, which describes npn polarity.",
+    "Conduction electrons from an n-type emitter.",
     "Holes.",
-    "Fixed acceptor ions that physically drift through the base.",
-    "Neutral photons only."
-   ]
+    "Fixed acceptor ions.",
+    "Photons."
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-22",
    "page": 8,
-   "prompt": "<p>Why is the transistor base made thin?</p>",
+   "prompt": "<p>Why is the neutral base of a bipolar transistor made thin compared with the minority diffusion length?</p>",
    "choices": [
     "Every injected carrier should recombine in the base to maximize base current.",
     "Most injected minority carriers should reach the collector before recombining.",
     "The base must contain no electric potential.",
     "A thick base makes <i>α=1</i>."
-   ]
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-23",
    "page": 8,
-   "prompt": "<p>Which terminal-current identity expresses charge conservation?</p>",
+   "prompt": "<p>Using positive current magnitudes in steady forward-active operation, which terminal-current identity expresses charge conservation?</p>",
    "choices": [
-    "The gain identity <i>I<sub>C</sub>=I<sub>E</sub>+I<sub>B</sub></i>, which double-counts base flow",
-    "<i>I<sub>B</sub>=I<sub>C</sub>+I<sub>E</sub></i>",
-    "<i>I<sub>E</sub>I<sub>C</sub>=I<sub>B</sub></i>",
-    "<i>I<sub>E</sub>=I<sub>C</sub>+I<sub>B</sub></i>"
-   ]
+    "<span class=\"fl-inline\">I_C=I_E+I_B</span>",
+    "<span class=\"fl-inline\">I_B=I_C+I_E</span>",
+    "<span class=\"fl-inline\">I_EI_C=I_B</span>",
+    "<span class=\"fl-inline\">I_E=I_C+I_B</span>"
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-24",
    "page": 8,
-   "prompt": "<p>How are common-base and common-emitter gains related?</p>",
+   "prompt": "<p>How are the forward-active current gains <span class=\"fl-inline\">\\alpha=I_C/I_E</span> and <span class=\"fl-inline\">\\beta=I_C/I_B</span> related?</p>",
    "choices": [
-    "The linear difference <i>β=1-α</i>, which becomes small rather than large",
-    "<i>β=α/(1-α)</i>",
-    "<i>β=α+1</i>",
-    "<i>β=1/α</i>"
-   ]
+    "<span class=\"fl-inline\">\\beta=1-\\alpha</span>",
+    "<span class=\"fl-inline\">\\beta=\\alpha/(1-\\alpha)</span>",
+    "<span class=\"fl-inline\">\\beta=\\alpha+1</span>",
+    "<span class=\"fl-inline\">\\beta=1/\\alpha</span>"
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-25",
@@ -293,7 +297,8 @@ Feynman.add('3-14', 'practice', {
     "The collector bias supply, whose current is controlled by the input.",
     "The band gap acting as an unlimited internal battery.",
     "Violation of terminal-current conservation."
-   ]
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-26",
@@ -538,24 +543,26 @@ Feynman.add('3-14', 'practice', {
   {
    "id": "MCQ-46",
    "page": 13,
-   "prompt": "<p>In an npn transistor, what carrier is injected?</p>",
+   "prompt": "<p>Which carriers does the emitter of a forward-active npn transistor primarily inject into the base?</p>",
    "choices": [
     "Electrons.",
     "Holes from a p-type emitter.",
     "Fixed donor ions.",
     "No minority carriers."
-   ]
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-47",
    "page": 13,
-   "prompt": "<p>What happens to gain if base recombination increases?</p>",
+   "prompt": "<p>At fixed emitter current, what happens to the forward-active gains <span class=\"fl-inline\">\\alpha</span> and <span class=\"fl-inline\">\\beta</span> if more injected carriers recombine in the base?</p>",
    "choices": [
     "Both gains increase without bound.",
     "Both <i>α</i> and <i>β</i> decrease.",
     "<i>α</i> becomes greater than one.",
     "Terminal current conservation fails."
-   ]
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-48",
@@ -566,29 +573,32 @@ Feynman.add('3-14', 'practice', {
     "The collector current must exceed emitter plus base.",
     "They are nearly equal in magnitude under the chosen directions.",
     "They have unrelated magnitudes."
-   ]
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-49",
    "page": 13,
-   "prompt": "<p>What happens to <i>β</i> as <i>α</i> approaches one from below?</p>",
+   "prompt": "<p>In the ideal forward-active current model, what happens to <span class=\"fl-inline\">\\beta</span> as <span class=\"fl-inline\">\\alpha</span> approaches one from below?</p>",
    "choices": [
     "It becomes large.",
     "It approaches zero.",
     "It becomes exactly minus one.",
     "It remains equal to <i>α</i>."
-   ]
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-50",
    "page": 14,
-   "prompt": "<p>Does current gain mean one base carrier splits into <i>β</i> new charges?</p>",
+   "prompt": "<p>Does current gain mean that one base carrier splits into <span class=\"fl-inline\">\\beta</span> new charges?</p>",
    "choices": [
-    "Yes; charge multiplication is the normal active-region mechanism.",
-    "No; gain is a steady terminal-current ratio controlled by carrier flow.",
-    "Yes; donor ions are converted into mobile charges each cycle.",
-    "Only when <i>β&lt;1</i>."
-   ]
+    "Yes, charge multiplication is the active-region mechanism.",
+    "No, gain is a ratio of terminal currents.",
+    "Yes, the fixed donor ions become mobile each cycle.",
+    "Only for <span class=\"fl-inline\">\\beta&lt;1</span>."
+   ],
+   "section": "6"
   },
   {
    "id": "FRQ-01",
