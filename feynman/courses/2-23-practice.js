@@ -153,7 +153,8 @@ Feynman.add('2-23', 'practice', {
     "Only wall material.",
     "Only a source voltage.",
     "A spatial vector field pattern and its eigenfrequency."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-14",
@@ -164,7 +165,8 @@ Feynman.add('2-23', 'practice', {
     "Loss makes every frequency identical.",
     "Different index arrangements can give the same squared wave number.",
     "Only one mode exists."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-15",
@@ -175,7 +177,8 @@ Feynman.add('2-23', 'practice', {
     "No; Maxwell constraints and zero-index restrictions remove trivial or invalid cases.",
     "Only negative indices are allowed.",
     "Mode indices have no physical meaning."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-16",
@@ -186,18 +189,20 @@ Feynman.add('2-23', 'practice', {
     "Eliminating boundary conditions.",
     "Turning loss into gain.",
     "Expanding a general field into independently evolving ideal modal amplitudes."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-17",
    "page": 7,
-   "prompt": "<p>During an ideal cavity cycle, how do electric and magnetic energies behave?</p>",
+   "prompt": "<p>During a cycle of one undriven standing mode in a lossless cavity, how do electric and magnetic energies behave?</p>",
    "choices": [
     "Both vanish at all times.",
     "Only electric energy exists.",
     "They exchange while total field energy remains constant.",
     "Total energy grows without drive."
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-18",
@@ -208,29 +213,32 @@ Feynman.add('2-23', 'practice', {
     "<i>Q=ω<sub>0</sub>U/P<sub>loss</sub></i>.",
     "<i>Q=U+ω<sub>0</sub>P<sub>loss</sub></i>.",
     "<i>Q=ω<sub>0</sub>/P<sub>loss</sub></i> without energy."
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-19",
    "page": 7,
-   "prompt": "<p>What is the approximate high-Q bandwidth relation?</p>",
+   "prompt": "<p>For an isolated high-<span class=\"fl-inline\">Q</span> mode, how is the full angular-frequency width <span class=\"fl-inline\">\\Delta\\omega</span> between half-power points related to <span class=\"fl-inline\">Q</span> and <span class=\"fl-inline\">\\omega_0</span>?</p>",
    "choices": [
     "<i>Δω ≈ ω<sub>0</sub>/Q</i>.",
     "<i>Δω ≈ Qω<sub>0</sub></i>.",
     "<i>Δω=0</i> for every real cavity.",
     "<i>Δω ≈ Q/ω<sub>0</sub></i>."
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-20",
    "page": 7,
-   "prompt": "<p>How does stored energy ring down after drive removal?</p>",
+   "prompt": "<p>How does energy in a single weakly damped cavity mode of constant <span class=\"fl-inline\">Q</span> decay after its drive is removed?</p>",
    "choices": [
     "<i>U(t)=U<sub>0</sub></i><span class=\"fl-inline\">e^{+\\omega_0 t/Q}</span>.",
     "<i>U(t)=U<sub>0</sub>ω<sub>0</sub>t</i>.",
     "<i>U(t)=U<sub>0</sub></i><span class=\"fl-inline\">e^{-\\omega_0 t/Q}</span>.",
     "<i>U(t)=0</i> instantly."
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-21",
@@ -241,7 +249,8 @@ Feynman.add('2-23', 'practice', {
     "<i>1/Q<sub>L</sub>=1/Q<sub>0</sub>+1/Q<sub>e</sub></i>.",
     "<i>1/Q<sub>L</sub>=Q<sub>0</sub>Q<sub>e</sub></i>.",
     "<i>Q<sub>L</sub>=Q<sub>0</sub>-Q<sub>e</sub></i>."
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-22",
@@ -252,7 +261,8 @@ Feynman.add('2-23', 'practice', {
     "Every probe measures every mode equally.",
     "Frequency removes spatial structure.",
     "It can sit at a node or have the wrong orientation for the local field."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-23",
@@ -263,7 +273,8 @@ Feynman.add('2-23', 'practice', {
     "One selected modal amplitude and its port energy relation.",
     "Every mode with one universal element pair.",
     "The absence of magnetic field."
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-24",
@@ -274,18 +285,20 @@ Feynman.add('2-23', 'practice', {
     "It depends on Q, coupling, drive normalization, and measured port, so height alone is not intrinsic Q.",
     "It is independent of loss.",
     "It proves the field is uniform."
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-25",
    "page": 8,
-   "prompt": "<p>A small dielectric is placed at an electric-field antinode. What first-order trend is expected?</p>",
+   "prompt": "<p>A small nonmagnetic sample with permittivity greater than vacuum replaces vacuum at an electric-field antinode. What first-order frequency trend is expected?</p>",
    "choices": [
     "Frequency becomes infinite.",
     "All magnetic field vanishes.",
     "The mode ignores permittivity.",
     "Resonant frequency generally decreases."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-26",
@@ -434,145 +447,158 @@ Feynman.add('2-23', 'practice', {
   {
    "id": "MCQ-38",
    "page": 11,
-   "prompt": "<p>Two modes are degenerate. What is shared?</p>",
+   "prompt": "<p>Two independent ideal cavity modes are degenerate. Which property do they share?</p>",
    "choices": [
-    "Their ideal eigenfrequency, not necessarily their pattern.",
-    "The altered condition has no consequence in the stated model.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
-    "The chapter's governing relation cannot address this case at all."
-   ]
+    "They share the same eigenfrequency and can have different field patterns.",
+    "They have identical electric fields throughout the cavity.",
+    "Their energies must be equal under any drive.",
+    "They must have identical coupling to every probe."
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-39",
    "page": 11,
-   "prompt": "<p>A small asymmetric perturbation is added. What usually happens?</p>",
+   "prompt": "<p>A small change in shape breaks the symmetry that made two cavity modes degenerate. What usually happens to their frequencies?</p>",
    "choices": [
-    "The altered condition has no consequence in the stated model.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
-    "The chapter's governing relation cannot address this case at all.",
+    "Both must shift upward by exactly the same amount.",
+    "One frequency becomes zero.",
+    "The modes must stay degenerate for any small perturbation.",
     "The degeneracy splits."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-40",
    "page": 11,
-   "prompt": "<p>The all-zero triple is proposed. What field does it give?</p>",
+   "prompt": "<p>What does the all-zero mode index triple give in an empty, closed rectangular cavity with perfectly conducting walls?</p>",
    "choices": [
-    "The altered condition has no consequence in the stated model.",
+    "The lowest nonzero transverse electric resonance.",
     "No oscillating cavity mode.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
-    "The chapter's governing relation cannot address this case at all."
-   ]
+    "A spatially uniform electric field oscillating at any frequency.",
+    "An infinite family of degenerate microwave resonances."
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-41",
    "page": 12,
-   "prompt": "<p>Strong asymmetric loss is introduced. What caution applies?</p>",
+   "prompt": "<p>Strong, spatially nonuniform loss is added to an ideal cavity. What caution applies to its original orthogonal mode expansion?</p>",
    "choices": [
-    "Simple ideal orthogonality can become approximate.",
-    "The altered condition has no consequence in the stated model.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
-    "The chapter's governing relation cannot address this case at all."
-   ]
+    "The original basis can still be useful, but independent ideal-mode evolution can fail.",
+    "Loss makes all the original modes evolve independently with the same decay time.",
+    "The lossless frequencies and field patterns must both remain exact.",
+    "Only the normalization of the original modes can change."
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-42",
    "page": 12,
-   "prompt": "<p>Weak loss is added. What changes?</p>",
+   "prompt": "<p>A small wall loss is added to a freely oscillating cavity mode with no external drive. What changes?</p>",
    "choices": [
-    "The altered condition has no consequence in the stated model.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
+    "The total energy remains exactly constant.",
+    "All stored energy disappears after one period.",
     "The total energy envelope decays slowly.",
-    "The chapter's governing relation cannot address this case at all."
-   ]
+    "The total energy grows at the rate of wall heating."
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-43",
    "page": 12,
    "prompt": "<p>Loss power doubles at fixed mode energy and frequency. What happens to Q?</p>",
    "choices": [
-    "The altered condition has no consequence in the stated model.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
+    "It doubles.",
+    "It stays fixed because the stored energy is fixed.",
     "It is halved.",
-    "The chapter's governing relation cannot address this case at all."
-   ]
+    "It falls to one quarter."
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-44",
    "page": 12,
    "prompt": "<p>Q doubles at fixed resonant frequency. What happens to bandwidth?</p>",
    "choices": [
-    "The altered condition has no consequence in the stated model.",
+    "It doubles.",
     "It is halved.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
-    "The chapter's governing relation cannot address this case at all."
-   ]
+    "It stays constant because the center frequency is unchanged.",
+    "It shrinks by a factor of four."
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-45",
    "page": 12,
-   "prompt": "<p>What is the field-amplitude exponent compared with energy?</p>",
+   "prompt": "<p>In the same cavity ringdown, how does the exponential decay rate of field amplitude compare with the decay rate of stored energy?</p>",
    "choices": [
-    "The altered condition has no consequence in the stated model.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
-    "The chapter's governing relation cannot address this case at all.",
+    "The amplitude decay rate is twice the energy decay rate.",
+    "The two decay rates are identical.",
+    "The amplitude decay rate is one quarter of the energy decay rate.",
     "Its decay rate is one half as large."
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-46",
    "page": 13,
-   "prompt": "<p>External coupling is made stronger. What usually happens to loaded Q?</p>",
+   "prompt": "<p>At fixed internal loss, the external coupling of a cavity to a matched line increases. What happens to the loaded quality factor?</p>",
    "choices": [
     "It decreases.",
-    "The altered condition has no consequence in the stated model.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
-    "The chapter's governing relation cannot address this case at all."
-   ]
+    "It rises above the internal quality factor.",
+    "It stays equal to the unloaded quality factor.",
+    "It changes only if the cavity volume changes."
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-47",
    "page": 13,
-   "prompt": "<p>The probe is moved to an antinode with matching orientation. What happens?</p>",
+   "prompt": "<p>A small electric probe is moved from a field node to an antinode and aligned with the mode’s electric field. What happens to its coupling?</p>",
    "choices": [
-    "The altered condition has no consequence in the stated model.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
-    "The chapter's governing relation cannot address this case at all.",
+    "Coupling stays zero for the original mode.",
+    "Coupling necessarily falls at an electric antinode.",
+    "Only the mode frequency can affect the coupling.",
     "Coupling generally increases."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-48",
    "page": 13,
-   "prompt": "<p>A neighboring mode overlaps strongly. What is needed?</p>",
+   "prompt": "<p>A second cavity resonance overlaps the one being measured. What does the equivalent circuit need to reproduce the response of both modes?</p>",
    "choices": [
     "A multi-mode model.",
-    "The altered condition has no consequence in the stated model.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
-    "The chapter's governing relation cannot address this case at all."
-   ]
+    "A single LC pair with its resistance set to zero.",
+    "Only a rescaling of the original circuit’s voltage axis.",
+    "A purely resistive model valid through both peaks."
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-49",
    "page": 13,
-   "prompt": "<p>Ringdown and bandwidth agree for one isolated weakly damped mode. What does that support?</p>",
+   "prompt": "<p>A cavity’s energy ringdown and half-power bandwidth give the same quality factor for a well-separated weakly damped mode. What does this support?</p>",
    "choices": [
-    "The altered condition has no consequence in the stated model.",
+    "It proves that the walls are perfectly lossless.",
     "A consistent single-mode Q interpretation.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
-    "The chapter's governing relation cannot address this case at all."
-   ]
+    "It proves that no external coupling is present.",
+    "It makes the measured peak height independent of probe location."
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-50",
    "page": 13,
-   "prompt": "<p>The sample is moved to an electric node. What happens to the first-order shift?</p>",
+   "prompt": "<p>The same small dielectric sample moves from an electric-field antinode to a node of that mode. How does the first-order frequency shift change?</p>",
    "choices": [
     "It becomes much smaller.",
-    "The altered condition has no consequence in the stated model.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
-    "The chapter's governing relation cannot address this case at all."
-   ]
+    "It becomes more negative because the field is weaker.",
+    "It keeps exactly the same magnitude.",
+    "It must reverse sign with equal magnitude."
+   ],
+   "section": "4"
   },
   {
    "id": "FRQ-01",

@@ -62,67 +62,67 @@ Feynman.add('2-23', 'answers', {
  "MCQ-13": {
   "answer": "D",
   "page": 10,
-  "why": "<p>A mode is a complete eigenfunction, not just a number.</p>"
+  "why": "<p>A complete mode label identifies a solution of the vector field equations and boundary conditions, including its polarization when needed. Its spatial shape and frequency are fixed. The drive determines how strongly that pattern is excited.</p>"
  },
  "MCQ-14": {
   "answer": "C",
   "page": 10,
-  "why": "<p>Symmetry leaves the eigenvalue unchanged under certain pattern transformations.</p>"
+  "why": "<p>In a rectangular cavity the squared wave number contains <span class=\"fl-inline\">(m\\pi/a)^2+(n\\pi/b)^2</span>. When <span class=\"fl-inline\">a=b</span>, exchanging two different allowed indices leaves the sum unchanged. The patterns can differ while the frequencies agree.</p>"
  },
  "MCQ-15": {
   "answer": "B",
   "page": 11,
-  "why": "<p>The scalar frequency skeleton is not a complete vector-mode specification.</p>"
+  "why": "<p>An allowed set of indices must produce a nonzero field satisfying the wall and divergence conditions. In a rectangular cavity, for example, a TM mode relative to <span class=\"fl-inline\">z</span> has a longitudinal electric field with sine factors in both transverse directions. A zero transverse index makes it vanish.</p>"
  },
  "MCQ-16": {
   "answer": "D",
   "page": 11,
-  "why": "<p>The self-adjoint boundary problem gives an energy-based inner product.</p>"
+  "why": "<p>Orthogonality lets a field be projected onto one ideal mode while the contributions of other orthogonal modes integrate to zero. Each expansion coefficient can then be evolved using its own oscillator equation.</p>"
  },
  "MCQ-17": {
   "answer": "C",
   "page": 12,
-  "why": "<p>Maxwell evolution transfers energy between the two field forms.</p>"
+  "why": "<p>In a single standing mode the electric and magnetic fields are a quarter period apart. Their integrated energies vary as <span class=\"fl-inline\">\\cos^2\\omega t</span> and <span class=\"fl-inline\">\\sin^2\\omega t</span> with the same scale. Their sum stays constant in a closed lossless cavity.</p>"
  },
  "MCQ-18": {
   "answer": "B",
   "page": 12,
-  "why": "<p>It compares stored energy with energy lost per radian.</p>"
+  "why": "<p>In a period <span class=\"fl-inline\">T=2\\pi/\\omega_0</span>, the mode loses approximately <span class=\"fl-inline\">P_{\\rm loss}T</span>. The quality factor is <span class=\"fl-inline\">2\\pi</span> times the ratio of stored energy to that loss. Substitution gives <span class=\"fl-inline\">Q=\\omega_0 U/P_{\\rm loss}</span>, a dimensionless number.</p>"
  },
  "MCQ-19": {
   "answer": "A",
   "page": 13,
-  "why": "<p>Fractional half-power bandwidth is approximately inverse Q.</p>"
+  "why": "<p>Near an isolated high-<span class=\"fl-inline\">Q</span> resonance the normalized power response is approximately <span class=\"fl-inline\">1/[1+(2Q\\delta\\omega/\\omega_0)^2]</span>. Half power occurs at <span class=\"fl-inline\">|\\delta\\omega|=\\omega_0/(2Q)</span>. The full width spans both sides, giving <span class=\"fl-inline\">\\omega_0/Q</span>.</p>"
  },
  "MCQ-20": {
   "answer": "C",
   "page": 14,
-  "why": "<p>Average loss proportional to energy gives exponential decay.</p>"
+  "why": "<p>After removing the drive, <span class=\"fl-inline\">dU/dt=-P_{\\rm loss}=-\\omega_0U/Q</span>. With a constant loss fraction per cycle, integration gives <span class=\"fl-inline\">\\ln(U/U_0)=-\\omega_0 t/Q</span>. The energy decay time is <span class=\"fl-inline\">Q/\\omega_0</span>.</p>"
  },
  "MCQ-21": {
   "answer": "B",
   "page": 14,
-  "why": "<p>Power-loss rates add for the same stored energy.</p>"
+  "why": "<p>Wall loss and outgoing power at the port drain the same stored energy. Adding the powers and dividing by <span class=\"fl-inline\">\\omega_0U</span> gives <span class=\"fl-inline\">1/Q_L=1/Q_0+1/Q_e</span>. The loaded quality factor is smaller than either separate value.</p>"
  },
  "MCQ-22": {
   "answer": "D",
   "page": 15,
-  "why": "<p>Coupling depends on field overlap.</p>"
+  "why": "<p>The signal from a small electric probe depends on the component of the local field along its axis. At a node that component vanishes. A perpendicular probe can also read zero in a strong field.</p>"
  },
  "MCQ-23": {
   "answer": "B",
   "page": 15,
-  "why": "<p>Projection onto one mode gives a harmonic-oscillator equation.</p>"
+  "why": "<p>A single isolated mode exchanges energy between electric and magnetic fields. A capacitor and inductor can reproduce that exchange and the relation between modal amplitude and terminal response near one resonance. The circuit parameters depend on how the port is defined.</p>"
  },
  "MCQ-24": {
   "answer": "B",
   "page": 16,
-  "why": "<p>A plotted transfer peak includes external coupling and measurement definition.</p>"
+  "why": "<p>The peak seen at a port depends on how efficiently the source excites the mode and how efficiently the detector samples it. Moving the detector changes the peak height even at the same internal loss. Width or decay time provides a complementary measurement.</p>"
  },
  "MCQ-25": {
   "answer": "D",
   "page": 16,
-  "why": "<p>Increased electric energy for the same pattern lowers the oscillation frequency.</p>"
+  "why": "<p>A small increase in permittivity at an electric antinode increases electric energy storage for a given field. This acts like a positive change in modal capacitance. In the weak-perturbation limit the resonant frequency falls.</p>"
  },
  "MCQ-26": {
   "answer": "A",
@@ -187,67 +187,67 @@ Feynman.add('2-23', 'answers', {
  "MCQ-38": {
   "answer": "A",
   "page": 24,
-  "why": "<p>A mode is a complete eigenfunction, not just a number. In the changed situation, Their ideal eigenfrequency, not necessarily their pattern.</p>"
+  "why": "<p>Degeneracy means two linearly independent field patterns have the same eigenfrequency. A probe at one point can couple strongly to one and barely at all to the other because their local fields can differ.</p>"
  },
  "MCQ-39": {
   "answer": "D",
   "page": 25,
-  "why": "<p>Symmetry leaves the eigenvalue unchanged under certain pattern transformations. In the changed situation, The degeneracy splits.</p>"
+  "why": "<p>The two patterns generally overlap the changed region differently. For example, lengthening just one of two equal sides gives different wave-number corrections to modes with exchanged indices. The common resonance usually separates into two.</p>"
  },
  "MCQ-40": {
   "answer": "B",
   "page": 25,
-  "why": "<p>The scalar frequency skeleton is not a complete vector-mode specification. In the changed situation, No oscillating cavity mode.</p>"
+  "why": "<p>All spatial wave-number components would vanish, so the frequency from <span class=\"fl-inline\">\\omega=c|\\mathbf k|</span> would be zero. The all-zero choice supplies no nontrivial oscillating mode. Possible static fields are a different boundary-value problem.</p>"
  },
  "MCQ-41": {
   "answer": "A",
   "page": 26,
-  "why": "<p>The self-adjoint boundary problem gives an energy-based inner product. In the changed situation, Simple ideal orthogonality can become approximate.</p>"
+  "why": "<p>In the ideal basis the loss term can have nonzero overlap between different modes. Their coefficients then satisfy coupled equations. Eigenmodes of the lossy problem may require a different projection rule from the lossless one.</p>"
  },
  "MCQ-42": {
   "answer": "C",
   "page": 27,
-  "why": "<p>Maxwell evolution transfers energy between the two field forms. In the changed situation, The total energy envelope decays slowly.</p>"
+  "why": "<p>The fields continue exchanging energy each cycle while wall currents dissipate a small fraction as heat. With no input, <span class=\"fl-inline\">dU/dt=-P_{\\rm loss}</span>. Weak dissipation makes the total energy decrease slowly over many cycles.</p>"
  },
  "MCQ-43": {
   "answer": "C",
   "page": 27,
-  "why": "<p>It compares stored energy with energy lost per radian. In the changed situation, It is halved.</p>"
+  "why": "<p>For the same energy <span class=\"fl-inline\">U</span> and frequency <span class=\"fl-inline\">\\omega_0</span>, the numerator in <span class=\"fl-inline\">Q=\\omega_0U/P_{\\rm loss}</span> is fixed. Twice the lost power removes twice the fraction of energy per cycle and halves <span class=\"fl-inline\">Q</span>.</p>"
  },
  "MCQ-44": {
   "answer": "B",
   "page": 28,
-  "why": "<p>Fractional half-power bandwidth is approximately inverse Q. In the changed situation, It is halved.</p>"
+  "why": "<p>The full half-power width is <span class=\"fl-inline\">\\Delta\\omega\\simeq\\omega_0/Q</span>. A doubled quality factor at fixed <span class=\"fl-inline\">\\omega_0</span> narrows the interval by two. The energy also takes twice as long to decay by a given factor.</p>"
  },
  "MCQ-45": {
   "answer": "D",
   "page": 28,
-  "why": "<p>Average loss proportional to energy gives exponential decay. In the changed situation, Its decay rate is one half as large.</p>"
+  "why": "<p>For a fixed mode shape the stored energy is proportional to the square of the field amplitude. Taking the square root of <span class=\"fl-inline\">U/U_0</span> gives <span class=\"fl-inline\">A/A_0=e^{-\\omega_0t/(2Q)}</span>. Amplitude takes twice as long to fall by a factor <span class=\"fl-inline\">e</span>.</p>"
  },
  "MCQ-46": {
   "answer": "A",
   "page": 29,
-  "why": "<p>Power-loss rates add for the same stored energy. In the changed situation, It decreases.</p>"
+  "why": "<p>Stronger coupling lets more power escape for a given stored energy. Thus <span class=\"fl-inline\">Q_e</span> decreases, <span class=\"fl-inline\">1/Q_L</span> increases and the loaded resonance broadens. In the weak-coupling limit <span class=\"fl-inline\">Q_L</span> approaches <span class=\"fl-inline\">Q_0</span>.</p>"
  },
  "MCQ-47": {
   "answer": "D",
   "page": 30,
-  "why": "<p>Coupling depends on field overlap. In the changed situation, Coupling generally increases.</p>"
+  "why": "<p>An electrically short probe samples a voltage proportional to <span class=\"fl-inline\">\\mathbf E\\cdot\\boldsymbol\\ell</span>. Both the larger field and better alignment increase the overlap. If the coupling becomes strong, the probe can also change the measured linewidth.</p>"
  },
  "MCQ-48": {
   "answer": "A",
   "page": 30,
-  "why": "<p>Projection onto one mode gives a harmonic-oscillator equation. In the changed situation, A multi-mode model.</p>"
+  "why": "<p>Each resonance contributes its own frequency, damping and coupling to the measured port. Two nearby resonances generally require at least two modal amplitudes, with coupling terms if energy transfers between the modes.</p>"
  },
  "MCQ-49": {
   "answer": "B",
   "page": 31,
-  "why": "<p>A plotted transfer peak includes external coupling and measurement definition. In the changed situation, A consistent single-mode Q interpretation.</p>"
+  "why": "<p>With unchanged loading, the time-domain result is <span class=\"fl-inline\">Q=\\omega_0\\tau_U</span> while the spectral estimate is <span class=\"fl-inline\">Q\\simeq\\omega_0/\\Delta\\omega</span>. Agreement supports a common energy-loss rate in both measurements. It does not separate wall loss from coupling loss.</p>"
  },
  "MCQ-50": {
   "answer": "A",
   "page": 31,
-  "why": "<p>Increased electric energy for the same pattern lowers the oscillation frequency. In the changed situation, It becomes much smaller.</p>"
+  "why": "<p>The shift is weighted by the electric-field intensity integrated over the sample. At a node the unperturbed field vanishes at the center, so the shift is much smaller. A finite sample can still overlap nearby nonzero field.</p>"
  },
  "FRQ-01": {
   "page": 32,
