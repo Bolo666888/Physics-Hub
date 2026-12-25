@@ -77,6 +77,10 @@ function inspect(value, where) {
   assert.equal(tags.length, 0, where + ' unclosed tag');
   const legacy = value.replace(/<span class="fl-(?:display|inline)">[^<>]*<\/span>/g, ' ');
   const prose = legacy.replace(/<[^>]*>/g, '');
+  // Import artifacts outside the rendered expressions include a literal
+  // approximation command, TeX digit separators and doubled tuple delimiters.
+  assert.doesNotMatch(prose, /~eq|\d\{,\}\d|(?:^|\s)\(\([-.\w]+(?:,[-.\w]+){1,4}\)\)/,
+    where + ' unrendered approximation, digit separator or tuple');
   assert.doesNotMatch(prose, /[_^]/, where + ' unrendered index or power');
   assert.doesNotMatch(prose, /\b(?:a\s*bla|n\s+abla)\s*[·×]/i, where + ' broken nabla operator');
   // Page breaks in the source can cut a matrix product, a sentence or
@@ -216,6 +220,10 @@ for (const [index, chapters] of [52, 42, 21].entries()) {
         }
       } else {
         assert(!q.choices && !solution.answer, id);
+        // A standalone part label used to lead straight into a substitution,
+        // without any indication of which principle the calculation uses.
+        assert.doesNotMatch(solution.why, /<p>(?:<b>)?\([a-d]\)(?:<\/b>)?<\/p>\s*<span class="fl-display">/,
+          id + ' missing explanation before the calculation');
         if (solution.why.includes('<b>(b)</b>')) {
           assert(solution.why.includes('<b>(a)</b>'), id + ' missing first solution label');
         }
