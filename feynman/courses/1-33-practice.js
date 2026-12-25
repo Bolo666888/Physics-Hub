@@ -283,13 +283,14 @@ Feynman.add('1-33', 'practice', {
   {
    "id": "MCQ-26",
    "page": 9,
-   "prompt": "<p>The corresponding ideal transmitted intensity is</p>",
+   "prompt": "<p>Linearly polarized light of intensity <span class=\"fl-inline\">I_0</span> reaches an ideal analyzer with its pass axis at angle <span class=\"fl-inline\">\\theta</span> to the incident electric field. The transmitted intensity is</p>",
    "choices": [
     "<i>I<sub>0</sub>cosθ</i>.",
     "<i>I<sub>0</sub>cos<sup>2</sup>θ</i>.",
     "<i>I<sub>0</sub>sinθ</i>.",
     "<i>I<sub>0</sub>/2</i> for every linearly polarized input."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-27",
@@ -311,7 +312,8 @@ Feynman.add('1-33', 'practice', {
     "<i>1/8</i>",
     "<i>1/4</i>",
     "<i>3/8</i>"
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-29",
@@ -333,7 +335,8 @@ Feynman.add('1-33', 'practice', {
     "<i>I<sub>out</sub>=I<sub>in</sub>T<sub>∥</sub> T<sub>⊥</sub></i>",
     "<i>I<sub>out</sub>=I<sub>in</sub>(T<sub>∥</sub> sinθ+T<sub>⊥</sub> cosθ)</i>",
     "<i>I<sub>out</sub>=I<sub>in</sub>(T<sub>∥</sub> cos<sup>2</sup>θ+T<sub>⊥</sub> sin<sup>2</sup>θ)</i>"
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-31",
@@ -344,7 +347,8 @@ Feynman.add('1-33', 'practice', {
     "Every polarizer amplifies the transmitted field.",
     "Retardance grows without bound between the sheets.",
     "The intermediate sheets convert the beam to unpolarized light."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-32",
@@ -366,7 +370,8 @@ Feynman.add('1-33', 'practice', {
     "<i>Δφ/2</i>.",
     "<i>Δφ</i> only at normal incidence.",
     "zero for every chiral medium."
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-34",
@@ -476,7 +481,8 @@ Feynman.add('1-33', 'practice', {
     "<i>R<sub>p</sub>&gt;R<sub>s</sub></i>",
     "<i>R<sub>s</sub>=R<sub>p</sub></i> because both media are transparent",
     "<i>R<sub>s</sub>&gt;R<sub>p</sub></i>"
-   ]
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-44",

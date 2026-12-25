@@ -252,10 +252,10 @@ Feynman.add('1-33', 'answers', {
  "MCQ-26": {
   "answer": "B",
   "page": 10,
-  "why": "<p>Since intensity is proportional to <i>|E|<sup>2</sup></i>, the amplitude projection <i>E<sub>0</sub>cosθ</i> produces <i>I<sub>0</sub>cos<sup>2</sup>θ</i>.</p><p><b>Diagnostic note.</b> The aligned and crossed limits are <i>I<sub>0</sub></i> and zero, which only the cosine-squared option satisfies.</p>",
+  "why": "<p>The analyzer projects the field onto its pass axis. Intensity is proportional to the squared magnitude of the transmitted field, so</p><span class=\"fl-display\">\\frac{I}{I_0}=\\left|\\frac{E_0\\cos\\theta}{E_0}\\right|^2=\\cos^2\\theta.</span><p>Both <span class=\"fl-inline\">\\cos\\theta</span> and <span class=\"fl-inline\">\\cos^2\\theta</span> have the expected values at <span class=\"fl-inline\">0^\\circ</span> and <span class=\"fl-inline\">90^\\circ</span>. At <span class=\"fl-inline\">60^\\circ</span> the amplitude halves and the intensity falls to one quarter, separating the two predictions.</p>",
   "other": {
    "A": "<p>This uses the field projection factor directly as if intensity were proportional to field rather than field squared.</p>",
-   "C": "<p>Sine would describe projection onto the axis perpendicular to the stated pass axis.</p>",
+   "C": "<p>The perpendicular component has amplitude proportional to <span class=\"fl-inline\">\\sin\\theta</span>. It is rejected, and its intensity would involve the square of the sine.</p>",
    "D": "<p>The fixed half factor applies to unpolarized input entering its first ideal polarizer, not arbitrary linear input.</p>"
   }
  },
@@ -272,7 +272,7 @@ Feynman.add('1-33', 'answers', {
  "MCQ-28": {
   "answer": "A",
   "page": 10,
-  "why": "<p>Sequentially, <i>I/I<sub>0</sub>=cos<sup>2</sup> 30°cos<sup>2</sup> 60°=(3/4)(1/4)=3/16</i>.</p><p><b>Diagnostic note.</b> Each angle is measured relative to the state prepared by the immediately preceding polarizer.</p>",
+  "why": "<p>The first sheet rotates the transmitted direction to <span class=\"fl-inline\">30^\\circ</span>. The angle for the second projection is therefore <span class=\"fl-inline\">90^\\circ-30^\\circ=60^\\circ</span>. Multiply the fractions of intensity that survive each projection.</p><span class=\"fl-display\">\\frac{I}{I_0}=\\cos^2 30^\\circ\\cos^2 60^\\circ</span><span class=\"fl-display\">=\\frac34\\frac14=\\frac3{16}.</span>",
   "other": {
    "B": "<p>This commonly comes from inserting an unwarranted unpolarized factor <i>1/2</i>.</p>",
    "C": "<p>This keeps only the <i>60°</i> projection and omits loss at the <i>30°</i> sheet.</p>",
@@ -292,7 +292,7 @@ Feynman.add('1-33', 'answers', {
  "MCQ-30": {
   "answer": "D",
   "page": 11,
-  "why": "<p>Orthogonal input intensities are <i>Icos<sup>2</sup>θ</i> and <i>Isin<sup>2</sup>θ</i>, each weighted by its intensity transmission.</p><p><b>Diagnostic note.</b> The aligned and crossed limits directly reveal <i>T<sub>∥</sub></i> and <i>T<sub>⊥</sub></i>.</p>",
+  "why": "<p>Resolve the incident intensity along the two orthogonal axes, then apply the appropriate power transmission to each one. With no further analyzer the detector adds both transmitted powers.</p><span class=\"fl-display\">\\frac{I_{\\rm out}}{I_{\\rm in}}=T_\\parallel\\cos^2\\theta+T_\\perp\\sin^2\\theta.</span><p>At <span class=\"fl-inline\">0^\\circ</span> and <span class=\"fl-inline\">90^\\circ</span> this measures the two transmissions separately. At <span class=\"fl-inline\">45^\\circ</span> it gives their average.</p>",
   "other": {
    "A": "<p>It forces both eigen-transmissions into one angular term and fails to give <i>T<sub>⊥</sub></i> at crossed input.</p>",
    "B": "<p>A product independent of input angle cannot describe axis-selective transmission.</p>",
@@ -302,7 +302,7 @@ Feynman.add('1-33', 'answers', {
  "MCQ-31": {
   "answer": "A",
   "page": 11,
-  "why": "<p>When adjacent axes differ by a small angle, each cosine-squared factor is near one, so accumulated ideal loss can be small.</p><p><b>Diagnostic note.</b> Real insertion loss eventually matters, so indefinitely many physical sheets do not produce perfect transmission.</p>",
+  "why": "<p>Split a right-angle turn into <span class=\"fl-inline\">N</span> equal rotations of the pass axis. Each projection retains <span class=\"fl-inline\">\\cos^2(\\pi/2N)</span> of its input power. For large <span class=\"fl-inline\">N</span>,</p><span class=\"fl-display\">\\frac{I_N}{I_0}=\\cos^{2N}\\!\\left(\\frac{\\pi}{2N}\\right)</span><span class=\"fl-display\">\\simeq e^{-\\pi^2/(4N)}.</span><p>The loss per step falls as <span class=\"fl-inline\">1/N^2</span>, faster than the number of steps grows. Real sheets add insertion losses that can eventually outweigh this gain.</p>",
   "other": {
    "B": "<p>Passive polarizers do not amplify optical fields; they absorb, reflect, or reject components.</p>",
    "C": "<p>The explanation uses projections, not uncontrolled retardance between sheets.</p>",
@@ -322,7 +322,7 @@ Feynman.add('1-33', 'answers', {
  "MCQ-33": {
   "answer": "B",
   "page": 12,
-  "why": "<p>Recombining equal opposite circular fields shows that the line's orientation is half their accumulated phase difference.</p><p><b>Diagnostic note.</b> A <i>360°</i> relative phase rotates the unoriented linear axis by <i>180°</i>, returning the same physical axis.</p>",
+  "why": "<p>Choose circular unit vectors <span class=\"fl-inline\">(\\hat x\\pm i\\hat y)/\\sqrt2</span>. Give their coefficients phases <span class=\"fl-inline\">\\mp\\Delta\\phi/2</span> after dropping a common phase. On adding the components the field direction is</p><span class=\"fl-display\">\\hat x\\cos(\\Delta\\phi/2)+\\hat y\\sin(\\Delta\\phi/2).</span><p>Thus the azimuth changes by half the phase difference. Swapping the order used to define the difference reverses the sign, and a full <span class=\"fl-inline\">2\\pi</span> phase difference restores the original line.</p>",
   "other": {
    "A": "<p>This reverses the factor-of-two relationship between circular relative phase and linear azimuth.</p>",
    "C": "<p>Circular birefringence can rotate polarization throughout a bulk medium and is not restricted to an interface geometry.</p>",
@@ -422,7 +422,7 @@ Feynman.add('1-33', 'answers', {
  "MCQ-43": {
   "answer": "D",
   "page": 14,
-  "why": "<p>Fresnel evaluation gives, for <i>n=1.50</i>, approximately <i>R<sub>s</sub>=0.092</i> and <i>R<sub>p</sub>=0.0085</i>.</p><p><b>Diagnostic note.</b> s and p become equal at normal incidence, separate obliquely, and both approach one near grazing incidence.</p>",
+  "why": "<p>For glass of index <span class=\"fl-inline\">1.50</span>, Snell’s law gives <span class=\"fl-inline\">r=\\arcsin(\\sin45^\\circ/1.50)\\simeq28.1^\\circ</span>. Inserting the angles in the two Fresnel formulas gives</p><span class=\"fl-display\">R_s=\\frac{\\sin^2(i-r)}{\\sin^2(i+r)}\\simeq0.092,</span><span class=\"fl-display\">R_p=\\frac{\\tan^2(i-r)}{\\tan^2(i+r)}\\simeq0.0085.</span><p>Both start at <span class=\"fl-inline\">0.040</span> at normal incidence. As the angle approaches Brewster incidence from below, the reflected <span class=\"fl-inline\">p</span> component tends to zero and <span class=\"fl-inline\">R_s</span> grows.</p>",
   "other": {
    "A": "<p>Neither coefficient is generally zero at <i>45°</i>, and p reaches zero only at Brewster angle.</p>",
    "B": "<p>For air to a higher-index dielectric below Brewster angle, p reflection is typically suppressed relative to s.</p>",
