@@ -631,26 +631,30 @@ Feynman.add('1-42', 'practice', {
   {
    "id": "FRQ-05",
    "page": 15,
-   "title": "- Thermionic exponential",
-   "prompt": "<p>A cathode has effective work function <i>Φ=2.20 eV</i>. Ignore prefactor changes while comparing <i>T<sub>1</sub>=1600 K</i> and <i>T<sub>2</sub>=1800 K</i>.</p><p><b>(a) (3 points)</b> Express the current ratio.</p><p><b>(b) (3 points)</b> Calculate the exponential contribution to the ratio.</p><p><b>(c) (3 points)</b> Include the Richardson <i>T<sup>2</sup></i> prefactor ratio.</p><p><b>(d) (3 points)</b> Explain why a collector-voltage scan is needed before identifying the result as emission limited.</p>"
+   "title": "Thermionic exponential",
+   "prompt": "<p>A cathode has effective work function <span class=\"fl-inline\">\\Phi=2.20\\,\\mathrm{eV}</span>. Compare the current at <span class=\"fl-inline\">T_1=1600\\,\\mathrm K</span> and <span class=\"fl-inline\">T_2=1800\\,\\mathrm K</span>. For parts (a) and (b) keep the prefactor fixed.</p><p><b>(a) (3 points)</b> Express the current ratio.</p><p><b>(b) (3 points)</b> Calculate the exponential contribution to the ratio.</p><p><b>(c) (3 points)</b> Include the Richardson <i>T<sup>2</sup></i> prefactor ratio.</p><p><b>(d) (3 points)</b> Explain why a collector-voltage scan is needed before identifying the result as emission limited.</p>",
+   "section": "2"
   },
   {
    "id": "FRQ-06",
    "page": 15,
-   "title": "- Extracting a work function",
-   "prompt": "<p>Measurements follow <i>j=A<sub>R</sub>T<sup>2</sup>e<sup>−Φ/kT</sup></i> over a stable temperature interval.</p><p><b>(a) (3 points)</b> Define a linearized vertical and horizontal variable.</p><p><b>(b) (3 points)</b> Relate the fitted slope to <i>Φ</i>.</p><p><b>(c) (3 points)</b> Explain how <i>W(T)=W<sub>0</sub>+α kT</i> affects slope and intercept.</p><p><b>(d) (3 points)</b> Name three causes of nonlinearity besides random noise.</p>"
+   "title": "Extracting a work function",
+   "prompt": "<p>A stable cathode follows <span class=\"fl-inline\">j=A_{\\rm R}T^2e^{-\\Phi/(kT)}</span> over the measured temperature range.</p><p><b>(a) (3 points)</b> Define a linearized vertical and horizontal variable.</p><p><b>(b) (3 points)</b> Relate the fitted slope to <i>Φ</i>.</p><p><b>(c) (3 points)</b> Explain how a barrier <span class=\"fl-inline\">W(T)=W_0+\\alpha kT</span> in place of <span class=\"fl-inline\">\\Phi</span> affects slope and intercept.</p><p><b>(d) (3 points)</b> Name three causes of nonlinearity besides random noise.</p>",
+   "section": "2"
   },
   {
    "id": "FRQ-07",
    "page": 15,
-   "title": "- Simplified Saha derivation",
-   "prompt": "<p>A gas contains neutral atoms, singly charged ions, and electrons in thermal equilibrium.</p><p><b>(a) (3 points)</b> Write nuclei conservation and charge neutrality.</p><p><b>(b) (3 points)</b> State the simplified Saha relation.</p><p><b>(c) (3 points)</b> Rewrite it in terms of ionized fraction <i>f</i>.</p><p><b>(d) (3 points)</b> Explain why lower total density raises <i>f</i> at fixed temperature.</p>"
+   "title": "Simplified Saha derivation",
+   "prompt": "<p>A gas contains neutral atoms, singly charged ions, and electrons in thermal equilibrium.</p><p><b>(a) (3 points)</b> Write nuclei conservation and charge neutrality.</p><p><b>(b) (3 points)</b> State the simplified Saha relation.</p><p><b>(c) (3 points)</b> Rewrite it in terms of ionized fraction <i>f</i>.</p><p><b>(d) (3 points)</b> Explain why lower total density raises <i>f</i> at fixed temperature.</p>",
+   "section": "3"
   },
   {
    "id": "FRQ-08",
    "page": 16,
-   "title": "- Ionization fraction calculation",
-   "prompt": "<p>At one temperature, the simplified equilibrium concentration is <i>K(T)=2.00×10<sup>16</sup> m<sup>−3</sup></i>. The total nuclei density is <i>N=5.00×10<sup>17</sup> m<sup>−3</sup></i>.</p><p><b>(a) (3 points)</b> Form the equation for <i>f</i>.</p><p><b>(b) (3 points)</b> Solve for the physical fraction.</p><p><b>(c) (3 points)</b> Recalculate when <i>N</i> falls by a factor of 100.</p><p><b>(d) (3 points)</b> Check the weak-ionization approximation in each case.</p>"
+   "title": "Ionization fraction calculation",
+   "prompt": "<p>At a fixed temperature the simplified Saha concentration is <span class=\"fl-inline\">K(T)=2.00\\times10^{16}\\,\\mathrm{m^{-3}}</span>. The initial nuclei density is <span class=\"fl-inline\">N=5.00\\times10^{17}\\,\\mathrm{m^{-3}}</span>.</p><p><b>(a) (3 points)</b> Form the equation for <i>f</i>.</p><p><b>(b) (3 points)</b> Solve for the physical fraction.</p><p><b>(c) (3 points)</b> Recalculate when <i>N</i> falls by a factor of 100.</p><p><b>(d) (3 points)</b> Check the weak-ionization approximation in each case.</p>",
+   "section": "3"
   },
   {
    "id": "FRQ-09",
