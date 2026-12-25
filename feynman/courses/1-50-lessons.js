@@ -219,6 +219,17 @@ Feynman.add('1-50', 'lessons', [
     "heading": "The missing zero-frequency sine",
     "body": "<p>A constant signal has value <span class=\"fl-inline\">3</span> for an entire period. Why is its constant coefficient <span class=\"fl-inline\">3</span> instead of <span class=\"fl-inline\">6</span>, and why is there no separate zero-frequency sine coefficient?</p>",
     "answer": "<p>The constant basis function is <span class=\"fl-inline\">\\cos 0=1</span>, whose square integrates to <span class=\"fl-inline\">T</span>. Divide the integral <span class=\"fl-inline\">3T</span> by <span class=\"fl-inline\">T</span> to recover <span class=\"fl-inline\">3</span>. The factor <span class=\"fl-inline\">2/T</span> belongs to nonzero harmonics. At zero frequency the sine is identically zero, so multiplying it by any coefficient adds nothing.</p>"
+   },
+   {
+    "heading": "Worked example - The same pulse at a different time",
+    "kind": "example",
+    "body": "<p><b>Problem.</b> A centered rectangular pulse train of height <span class=\"fl-inline\">A</span> has duty cycle <span class=\"fl-inline\">1/3</span>. Delay it by <span class=\"fl-inline\">T/4</span>. Which of its first three harmonics now carry sine or cosine coefficients?</p><p><b>Solution.</b> The centered train is even. Its mean is <span class=\"fl-inline\">A/3</span> and direct integration over the pulse gives</p><span class=\"fl-display\">a_n=\\frac{2A}{n\\pi}\\sin(n\\pi/3),\\qquad b_n=0.</span><p>In particular <span class=\"fl-inline\">a_1=\\sqrt3A/\\pi</span>, <span class=\"fl-inline\">a_2=\\sqrt3A/(2\\pi)</span> and <span class=\"fl-inline\">a_3=0</span>. A delay <span class=\"fl-inline\">T/4</span> replaces <span class=\"fl-inline\">\\cos(n\\omega_0t)</span> by <span class=\"fl-inline\">\\cos(n\\omega_0t-n\\pi/2)</span>. Expanding the shifted cosine gives</p><span class=\"fl-display\">a'_n=a_n\\cos(n\\pi/2),\\qquad b'_n=a_n\\sin(n\\pi/2).</span><p>The first term becomes a positive sine. The second becomes a negative cosine. Both coefficients of the third harmonic still vanish.</p><p><b>Check.</b> The shift preserves the pulse area and the length of each coefficient pair. The mean stays <span class=\"fl-inline\">A/3</span>.</p>"
+   },
+   {
+    "heading": "Self-check · A missing line or a phase shift?",
+    "kind": "check",
+    "body": "<p>A measured first harmonic has <span class=\"fl-inline\">a'_1=0</span> and <span class=\"fl-inline\">b'_1=\\sqrt3A/\\pi</span>, with <span class=\"fl-inline\">A&gt;0</span>. Does the zero cosine projection mean the fundamental is missing? Could a time shift make both projections zero?</p>",
+    "answer": "<p>The harmonic amplitude is <span class=\"fl-inline\">\\sqrt{(a'_1)^2+(b'_1)^2}=\\sqrt3A/\\pi</span>. Its energy is entirely in the sine projection for this time origin. A shift rotates the coefficient pair without changing its length. Both entries could vanish only if the line were already absent.</p>"
    }
   ]
  },
@@ -329,7 +340,7 @@ Feynman.add('1-50', 'lessons', [
     "major": true
    },
    {
-    "body": "<p><b>Problem.</b> Evaluate</p><span class=\"fl-display\">\\int_0^T\\cos (3\\omega_0  t)\\cos (5\\omega_0  t)\\,dt</span><p><b>Solution.</b> Product-to-sum gives cosines at <i>2ω<sub>0</sub></i> and <i>8ω<sub>0</sub></i>, each with factor one half. Both complete an integer number of cycles over <i>T</i>, so the integral is zero.</p>",
+    "body": "<p><b>Problem.</b> For <span class=\"fl-inline\">\\omega_0=2\\pi/T</span>, evaluate the following integral over one period.</p><span class=\"fl-display\">\\int_0^T\\cos (3\\omega_0  t)\\cos (5\\omega_0  t)\\,dt</span><p><b>Solution.</b> Set <span class=\"fl-inline\">\\theta=\\omega_0t</span>. Then</p><span class=\"fl-display\">\\cos(3\\theta)\\cos(5\\theta)</span><span class=\"fl-display\">=\\tfrac12[\\cos(2\\theta)+\\cos(8\\theta)].</span><p>The two terms complete two and eight cycles over the same interval. Each integrates to zero because the antiderivative is a sine that has matching endpoint values. The full integral is zero.</p><p><b>Check.</b> Replacing index five by three would make the difference frequency zero. The resulting constant <span class=\"fl-inline\">1/2</span> would contribute <span class=\"fl-inline\">T/2</span>.</p>",
     "heading": "Worked Example 21 - An orthogonality integral",
     "kind": "example"
    },
@@ -355,7 +366,7 @@ Feynman.add('1-50', 'lessons', [
     "major": true
    },
    {
-    "body": "<p><b>Problem.</b> Spectrum A falls approximately as <i>1/n</i>; spectrum B falls as <i>1/n<sup>2</sup></i>. Which likely represents the smoother periodic waveform?</p><p><b>Solution.</b> Spectrum B. Faster high-frequency decay means less sharp temporal structure. Spectrum A is consistent with a waveform containing a jump, while B is consistent with a continuous waveform with corners.</p>",
+    "body": "<p><b>Problem.</b> Spectrum A has an amplitude envelope proportional to <span class=\"fl-inline\">1/n</span> and spectrum B one proportional to <span class=\"fl-inline\">1/n^2</span>. Which suggests a smoother periodic trace?</p><p><b>Solution.</b> Compare two indices a factor of ten apart. Spectrum A loses a factor of ten in amplitude, while B loses a factor of one hundred. The much weaker high harmonics in B suggest the smoother waveform.</p><p>For piecewise smooth periodic profiles, a jump in value can leave a <span class=\"fl-inline\">1/n</span> term after integrating by parts. When the value is continuous but the slope jumps, the first boundary terms cancel and a second integration typically gives a <span class=\"fl-inline\">1/n^2</span> envelope. The decay provides a clue to regularity, while phases determine where features occur.</p>",
     "heading": "Worked Example 23 - Spectral smoothness diagnosis",
     "kind": "example"
    },
@@ -430,7 +441,7 @@ Feynman.add('1-50', 'lessons', [
     "major": true
    },
    {
-    "body": "<p><b>Problem.</b> A waveform contains harmonics through <i>9 kHz</i>. What ideal minimum sampling rate avoids ordinary Nyquist aliasing?</p><p><b>Solution.</b> It must exceed</p><span class=\"fl-display\">2(9\\ \\mathrm{kHz})=18\\ \\mathrm{kHz}</span><p>Practical systems use a higher rate and an analog anti-alias filter because an ideal abrupt band limit is impossible.</p>",
+    "body": "<p><b>Problem.</b> A real waveform includes components up to <span class=\"fl-inline\">9\\,\\mathrm{kHz}</span>. What sampling rate separates the spectral copies for ordinary baseband sampling?</p><p><b>Solution.</b> Uniform sampling repeats the original spectrum at multiples of <span class=\"fl-inline\">f_s</span>. The original band extends to <span class=\"fl-inline\">+9\\,\\mathrm{kHz}</span> and the nearest positive replica starts at <span class=\"fl-inline\">f_s-9\\,\\mathrm{kHz}</span>. To keep them strictly separated, <span class=\"fl-inline\">f_s</span> must exceed</p><span class=\"fl-display\">2(9\\ \\mathrm{kHz})=18\\ \\mathrm{kHz}</span><p>At exact equality, a <span class=\"fl-inline\">9\\,\\mathrm{kHz}</span> sine with zero starting phase gives samples <span class=\"fl-inline\">\\sin(\\pi j)=0</span> for every integer <span class=\"fl-inline\">j</span>. A rate such as <span class=\"fl-inline\">24\\,\\mathrm{kHz}</span> puts the folding frequency at <span class=\"fl-inline\">12\\,\\mathrm{kHz}</span> and leaves room for an analog filter to suppress higher frequencies before sampling.</p>",
     "heading": "Worked Example 30 - Sampling requirement",
     "kind": "example"
    },
@@ -484,7 +495,7 @@ Feynman.add('1-50', 'lessons', [
     "major": true
    },
    {
-    "body": "<p>For <i>D=1/4</i>,</p><span class=\"fl-display\">a_0=\\frac A4,\\quad  a_n=\\frac{2A}{n\\pi}\\sin \\left(\\frac{n\\pi}4\\right)</span><p>Every fourth harmonic vanishes. The first coefficient is <i>√(2)A/π</i>, while the second is <i>A/π</i>. The result includes cosine phases through the signs of later coefficients; replacing every coefficient by its magnitude would change the waveform.</p>",
+    "body": "<p><b>Problem.</b> For an even pulse centered at zero with height <span class=\"fl-inline\">A</span> and duty cycle <span class=\"fl-inline\">D=1/4</span>, find the first two cosine coefficients and the missing harmonics.</p><p><b>Solution.</b> The pulse occupies <span class=\"fl-inline\">-T/8&lt;t&lt;T/8</span>. Projecting the constant height onto each cosine over this interval, with zero elsewhere, gives</p><span class=\"fl-display\">a_0=\\frac A4,\\quad  a_n=\\frac{2A}{n\\pi}\\sin \\left(\\frac{n\\pi}4\\right)</span><p>At <span class=\"fl-inline\">n=1</span> the sine is <span class=\"fl-inline\">\\sqrt2/2</span>, so <span class=\"fl-inline\">a_1=\\sqrt2A/\\pi</span>. At <span class=\"fl-inline\">n=2</span> it is one, giving <span class=\"fl-inline\">a_2=A/\\pi</span>. Every positive multiple of four gives zero. The mean is a separate term.</p><p><b>Check.</b> The fifth coefficient is negative because <span class=\"fl-inline\">\\sin(5\\pi/4)&lt;0</span>. Replacing every signed coefficient by its magnitude changes the pulse shape.</p>",
     "heading": "Worked Example 34 - Quarter-duty pulse",
     "kind": "example"
    },
@@ -535,7 +546,7 @@ Feynman.add('1-50', 'lessons', [
     "major": true
    },
    {
-    "body": "<p>Two components differ by <i>2 Hz</i>. A <i>0.10 s</i> record has nominal bin spacing <i>10 Hz</i>, so increasing only the sampling rate does not make the record long enough to separate them cleanly. A record lasting at least roughly <i>0.50 s</i> gives <i>2 Hz</i> spacing, and a longer observation is usually preferable when stability permits.</p>",
+    "body": "<p><b>Problem.</b> Two components differ by <span class=\"fl-inline\">2\\,\\mathrm{Hz}</span>. Can doubling the sampling rate of a <span class=\"fl-inline\">0.10\\,\\mathrm s</span> record reduce the nominal Fourier bin spacing to their separation?</p><p><b>Solution.</b> For <span class=\"fl-inline\">N</span> samples at rate <span class=\"fl-inline\">f_s</span> the observation duration is <span class=\"fl-inline\">T_{\\rm obs}=N/f_s</span> and</p><span class=\"fl-display\">\\Delta f_{\\rm bin}=\\frac{f_s}{N}=\\frac{1}{T_{\\rm obs}}.</span><p>At <span class=\"fl-inline\">0.10\\,\\mathrm s</span> the spacing is <span class=\"fl-inline\">10\\,\\mathrm{Hz}</span>. Doubling both <span class=\"fl-inline\">f_s</span> and <span class=\"fl-inline\">N</span> leaves it unchanged. A <span class=\"fl-inline\">0.50\\,\\mathrm s</span> record gives <span class=\"fl-inline\">2\\,\\mathrm{Hz}</span> spacing. A longer stable recording can help separate peaks because the window also affects their widths.</p><p><b>Check.</b> Zero padding samples the same windowed spectrum more finely. It adds no observation time.</p>",
     "heading": "Worked Example 38 - Resolution versus sampling rate",
     "kind": "example"
    },
