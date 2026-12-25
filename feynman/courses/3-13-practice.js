@@ -702,19 +702,22 @@ Feynman.add('3-13', 'practice', {
    "id": "FRQ-15",
    "page": 17,
    "title": "Attractive bound-state derivation",
-   "prompt": "<p>A negative site shift is to trap one state below the propagating band.</p><p><b>(a) (3 points)</b> For <i>F&lt;0</i>, choose a symmetric decaying ansatz <i>C<sub>n</sub>=C<sub>0</sub>e<sup>−κ|n|b</sup></i> and state its allowed energy branch.</p><p><b>(b) (3 points)</b> Apply the defect row to obtain <i>|F|=2Asinh(κ b)</i> and eliminate <i>κ</i> to find the bound energy.</p><p><b>(c) (3 points)</b> Prove the energy lies below the lower band and examine both weak- and strong-attraction limits.</p><p><b>(d) (3 points)</b> Derive the shallow-state binding energy and localization length to leading order in small <i>|F|</i>.</p>"
+   "prompt": "<p>A negative site shift is to trap one state below the propagating band.</p><p><b>(a) (3 points)</b> For <i>F&lt;0</i>, choose a symmetric decaying ansatz <i>C<sub>n</sub>=C<sub>0</sub>e<sup>−κ|n|b</sup></i> and state its allowed energy branch.</p><p><b>(b) (3 points)</b> Apply the defect row to obtain <i>|F|=2Asinh(κ b)</i> and eliminate <i>κ</i> to find the bound energy.</p><p><b>(c) (3 points)</b> Prove the energy lies below the lower band and examine both weak- and strong-attraction limits.</p><p><b>(d) (3 points)</b> Derive the shallow-state binding energy and localization length to leading order in small <i>|F|</i>.</p>",
+   "section": "7"
   },
   {
    "id": "FRQ-16",
    "page": 17,
    "title": "Bound-state normalization",
-   "prompt": "<p>A defect state has amplitudes <i>C<sub>0</sub>e<sup>−κ|n|b</sup></i> on both lattice halves.</p><p><b>(a) (3 points)</b> Normalize <i>C<sub>n</sub>=C<sub>0</sub>e<sup>−κ|n|b</sup></i> by evaluating the two-sided geometric series.</p><p><b>(b) (3 points)</b> Derive <i>|C<sub>0</sub>|<sup>2</sup>=tanh(κ b)</i> without leaving an unevaluated normalization constant.</p><p><b>(c) (3 points)</b> Check the shallow-state and deep-state limits of both central probability and total tail probability.</p><p><b>(d) (3 points)</b> Place the defect on a finite ring and describe the leading size correction when the two tails overlap.</p>"
+   "prompt": "<p>A defect state has amplitudes <i>C<sub>0</sub>e<sup>−κ|n|b</sup></i> on both lattice halves.</p><p><b>(a) (3 points)</b> Normalize <i>C<sub>n</sub>=C<sub>0</sub>e<sup>−κ|n|b</sup></i> by evaluating the two-sided geometric series.</p><p><b>(b) (3 points)</b> Derive <i>|C<sub>0</sub>|<sup>2</sup>=tanh(κ b)</i> without leaving an unevaluated normalization constant.</p><p><b>(c) (3 points)</b> Check the shallow-state and deep-state limits of both central probability and total tail probability.</p><p><b>(d) (3 points)</b> Place the defect on a finite ring and describe the leading size correction when the two tails overlap.</p>",
+   "section": "7"
   },
   {
    "id": "FRQ-17",
    "page": 18,
    "title": "Repulsive above-band state",
-   "prompt": "<p>A positive defect can support a localized state above the upper band with alternating site signs.</p><p><b>(a) (3 points)</b> For <i>F&gt;0</i>, write an alternating decaying ansatz associated with <i>k=π/b+iκ</i>.</p><p><b>(b) (3 points)</b> Derive the matching condition and the energy <i>E<sub>0</sub>+√(4A<sup>2</sup>+F<sup>2</sup>)</i>.</p><p><b>(c) (3 points)</b> Verify that the state lies above the upper band and that neighboring tail amplitudes alternate sign.</p><p><b>(d) (3 points)</b> Reverse the hopping-sign convention and distinguish convention-dependent phase labels from invariant localization and outside-band energy.</p>"
+   "prompt": "<p>A positive defect can support a localized state above the upper band with alternating site signs.</p><p><b>(a) (3 points)</b> For <i>F&gt;0</i>, write an alternating decaying ansatz associated with <i>k=π/b+iκ</i>.</p><p><b>(b) (3 points)</b> Derive the matching condition and the energy <i>E<sub>0</sub>+√(4A<sup>2</sup>+F<sup>2</sup>)</i>.</p><p><b>(c) (3 points)</b> Verify that the state lies above the upper band and that neighboring tail amplitudes alternate sign.</p><p><b>(d) (3 points)</b> Reverse the hopping-sign convention and distinguish convention-dependent phase labels from invariant localization and outside-band energy.</p>",
+   "section": "7"
   },
   {
    "id": "FRQ-18",
