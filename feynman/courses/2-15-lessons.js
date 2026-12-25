@@ -144,10 +144,10 @@ Feynman.add('2-15', 'lessons', [
     "heading": "Locality, gauge redundancy, and observables"
    },
    {
-    "body": "<p><b>Question.</b> If <b><i>A</i></b> changes under a gauge transformation, must magnetic flux change?</p>",
+    "body": "<p><b>Question.</b> If <span class=\"fl-inline\">\\mathbf A</span> changes under a gauge transformation, must magnetic flux change?</p>",
     "heading": "Concept Check 4",
     "kind": "check",
-    "answer": "<p><b>Answer.</b> No. The added gradient has zero curl and closed circulation, so field and flux remain unchanged.</p>"
+    "answer": "<p><b>Answer.</b> No. Write the flux through a surface as the circulation of <span class=\"fl-inline\">\\mathbf A</span> around its boundary. Adding a gradient of a smooth, single-valued function changes that circulation by</p><span class=\"fl-display\">\\oint\\nabla\\psi\\cdot d\\boldsymbol\\ell=\\psi_{\\rm end}-\\psi_{\\rm start}=0.</span><p>The path ends where it began. The curl and the flux through the surface remain unchanged.</p>"
    }
   ]
  },
@@ -194,7 +194,7 @@ Feynman.add('2-15', 'lessons', [
     "body": "<p><b>Question.</b> Can an Aharonov-Bohm phase occur where the particle's local magnetic field is zero?</p>",
     "heading": "Concept Check 5",
     "kind": "check",
-    "answer": "<p><b>Answer.</b> Yes. Field-free accessible paths can enclose inaccessible flux in a multiply connected region.</p>"
+    "answer": "<p><b>Answer.</b> Yes. Two coherent paths can pass on opposite sides of an inaccessible flux tube. Following one path and returning along the other forms a loop. Its magnetic contribution to the relative phase is</p><span class=\"fl-display\">\\Delta\\varphi=\\frac{q}{\\hbar}\\oint\\mathbf A\\cdot d\\boldsymbol\\ell</span><span class=\"fl-display\">=\\frac{q\\Phi_B}{\\hbar}\\pmod{2\\pi}.</span><p>A change in enclosed flux can shift the interference fringes even when the magnetic field along both paths vanishes. The loop cannot be shrunk to a point within the field-free exterior.</p>"
    }
   ]
  },
@@ -224,10 +224,10 @@ Feynman.add('2-15', 'lessons', [
     "heading": "A disciplined hierarchy of electromagnetic models"
    },
    {
-    "body": "<p><b>Question.</b> Is <b><i>E</i></b> <i>=-</i> ∇ <i>φ</i> valid while magnetic flux changes?</p>",
+    "body": "<p><b>Question.</b> Is <span class=\"fl-inline\">\\mathbf E=-\\nabla\\phi</span> sufficient when the magnetic flux through a fixed loop changes?</p>",
     "heading": "Concept Check 6",
     "kind": "check",
-    "answer": "<p><b>Answer.</b> Not generally. The electric field also contains <i>-∂</i> <b><i>A</i></b> <i>/∂ t</i>, giving the circulation required by Faraday's law.</p>"
+    "answer": "<p><b>Answer.</b> No. The circulation of a smooth single-valued scalar gradient around a closed loop is zero. Faraday's law requires <span class=\"fl-inline\">\\oint\\mathbf E\\cdot d\\boldsymbol\\ell=-d\\Phi_B/dt</span> for a fixed loop. Use</p><span class=\"fl-display\">\\mathbf E=-\\nabla\\phi-\\frac{\\partial\\mathbf A}{\\partial t}.</span><p>The second term supplies the time derivative of the vector potential's circulation, with the required minus sign.</p>"
    }
   ]
  },

@@ -38,10 +38,10 @@ Feynman.add('2-14', 'lessons', [
     "heading": "Circulation of vector potential and magnetic flux"
    },
    {
-    "body": "<p><b>Question.</b> If <b><i>A</i></b> changes under a gauge transformation, must <b><i>B</i></b> change?</p>",
+    "body": "<p><b>Question.</b> If <span class=\"fl-inline\">\\mathbf A</span> changes under a gauge transformation, must <span class=\"fl-inline\">\\mathbf B</span> change?</p>",
     "heading": "Concept Check 1",
     "kind": "check",
-    "answer": "<p><b>Answer.</b> No. Adding ∇ <i>ψ</i> leaves the curl unchanged because the curl of a gradient vanishes.</p>"
+    "answer": "<p><b>Answer.</b> No. Let <span class=\"fl-inline\">\\mathbf A'=\\mathbf A+\\nabla\\psi</span> with <span class=\"fl-inline\">\\psi</span> smooth. Taking the curl gives</p><span class=\"fl-display\">\\mathbf B'=\\nabla\\times\\mathbf A+\\nabla\\times\\nabla\\psi</span><span class=\"fl-display\">=\\mathbf B.</span><p>The added term vanishes because the mixed partial derivatives cancel in pairs. Thus different vector potentials can describe the same magnetic field.</p>"
    }
   ]
  },
@@ -146,10 +146,10 @@ Feynman.add('2-14', 'lessons', [
     "kind": "example"
    },
    {
-    "body": "<p><b>Question.</b> Can <b><i>A</i></b> <i>≠0</i> where <b><i>B</i></b> <i>=0</i>?</p>",
+    "body": "<p><b>Question.</b> Can <span class=\"fl-inline\">\\mathbf A</span> be nonzero throughout a region where <span class=\"fl-inline\">\\mathbf B=0</span>?</p>",
     "heading": "Concept Check 2",
     "kind": "check",
-    "answer": "<p><b>Answer.</b> Yes. Outside an ideal long solenoid, <i>A<sub>φ</sub>=Φ<sub>B</sub>/(2π r)</i> has zero local curl but nonzero circulation around enclosed flux.</p>"
+    "answer": "<p><b>Answer.</b> Yes. Outside an ideal infinitely long solenoid, take <span class=\"fl-inline\">A_\\phi=\\Phi_B/(2\\pi r)</span> with <span class=\"fl-inline\">r</span> measured from the axis. The exterior curl vanishes because <span class=\"fl-inline\">rA_\\phi</span> is constant. Yet a circle enclosing the solenoid has</p><span class=\"fl-display\">\\oint\\mathbf A\\cdot d\\boldsymbol\\ell=2\\pi rA_\\phi=\\Phi_B.</span><p>Any surface spanning this circle must pass through the excluded flux region. The nonzero circulation is consistent with Stokes' theorem.</p>"
    },
    {
     "body": "<p>What magnetic field is produced by a uniformly charged rotating cylindrical shell? Surface charge density <i>σ</i> moving at speed <i>aω</i> forms surface current <i>K<sub>s</sub>=σ aω</i>, equivalent to a solenoid and producing an axial interior field.</p><p><b>Derivation route.</b> Multiply surface charge per area by tangential speed to get current per axial length, then use the ideal solenoid result. The central relation is</p><span class=\"fl-display\">B_\\mathrm{inside}=\\mu_0 \\sigma  a\\omega</span><p><b>Physical meaning.</b> A radial wire co-rotating through the magnetic field develops charge separation until electric force balances <b><i>v</i></b> <i>×</i> <b><i>B</i></b>. The effect can act as a rotation indicator in principle.</p><p><b>Evidence and verification.</b> Reversing charge sign or rotation direction reverses the surface current and axial field.</p><p><b>Model boundary.</b> A rotating coordinate system is noninertial; one cannot invoke inertial relativity to claim the rotating apparatus is equivalent to a stationary charged shell with no additional inertial effects. <b>Reasoning hazard:</b> Treating rotation as an ordinary Lorentz boost at every point ignores that no single inertial frame is comoving with the whole rotating body.</p>",
@@ -213,10 +213,10 @@ Feynman.add('2-14', 'lessons', [
     "answer": "<p><b>Answer.</b> The leading closed-circuit term is proportional to <i>∮ d</i> <b><i>ℓ</i></b> <i>=0</i>; the next term is controlled by current times oriented area.</p>"
    },
    {
-    "body": "<p><b>Question.</b> Does <b><i>A</i></b> <i>=0</i> on a magnetic-dipole axis imply <b><i>B</i></b> <i>=0</i> there?</p>",
+    "body": "<p><b>Question.</b> If <span class=\"fl-inline\">\\mathbf A</span> vanishes on the axis of a magnetic dipole, must <span class=\"fl-inline\">\\mathbf B</span> also vanish there?</p>",
     "heading": "Concept Check 5",
     "kind": "check",
-    "answer": "<p><b>Answer.</b> No. Magnetic field depends on spatial derivatives of vector potential, and the axial dipole field is nonzero.</p>"
+    "answer": "<p><b>Answer.</b> No. The curl samples how <span class=\"fl-inline\">\\mathbf A</span> changes away from the axis. For a dipole pointing along <span class=\"fl-inline\">z</span>, a standard potential near the axis at fixed <span class=\"fl-inline\">z\\ne0</span> has <span class=\"fl-inline\">A_\\phi\\simeq C s</span>, where <span class=\"fl-inline\">s</span> is cylindrical radius and <span class=\"fl-inline\">C=\\mu_0m/(4\\pi|z|^3)</span>. Thus</p><span class=\"fl-display\">B_z=\\frac1s\\frac{\\partial(s A_\\phi)}{\\partial s}\\ \\longrightarrow\\ 2C.</span><p>The potential goes to zero as <span class=\"fl-inline\">s\\to0</span> while the axial field stays finite and nonzero.</p>"
    }
   ]
  },
