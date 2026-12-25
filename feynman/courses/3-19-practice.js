@@ -604,25 +604,29 @@ Feynman.add('3-19', 'practice', {
    "id": "FRQ-01",
    "page": 14,
    "title": "Hamiltonian audit and recoil",
-   "prompt": "<p>A student models a hydrogen atom by <i>H=-</i>ℏ<i><sup>2</sup></i> ∇ <i><sup>2</sup>/(2m<sub>e</sub>)-κ/r</i>, with energy zero at infinite electron-proton separation.</p><p><b>(a) (3 points)</b> State four physical approximations in the Hamiltonian and explain what negative energy signifies.</p><p><b>(b) (3 points)</b> Separate the time dependence of a stationary state and derive the spatial eigenvalue equation.</p><p><b>(c) (3 points)</b> Replace the fixed proton by a nucleus of mass <i>M</i>; identify the corrected inertial parameter and its effect on <i>a<sub>0</sub></i> and <i>E<sub>R</sub></i>.</p><p><b>(d) (3 points)</b> Name one spectroscopic feature the elementary model cannot reproduce and identify the missing physics.</p>"
+   "prompt": "<p>Model hydrogen with <span class=\"fl-inline\">H=-\\hbar^2\\nabla^2/(2m_e)-\\kappa/r</span>, assigning zero energy to the separated particles at rest.</p><p><b>(a) (3 points)</b> Give four physical approximations and explain the meaning of negative energy.</p><p><b>(b) (3 points)</b> Separate the time dependence of a stationary state and derive its spatial equation.</p><p><b>(c) (3 points)</b> Allow the nucleus of mass <span class=\"fl-inline\">M</span> to move. Identify the mass in the relative equation and determine the changes in <span class=\"fl-inline\">a_0</span> and <span class=\"fl-inline\">E_R</span>.</p><p><b>(d) (3 points)</b> Identify a spectroscopic feature missing from the elementary model and the physics responsible.</p>",
+   "section": "1"
   },
   {
    "id": "FRQ-02",
    "page": 14,
    "title": "Spherical reduction and boundary data",
-   "prompt": "<p>Consider an angularly independent bound state in the Coulomb potential and define <i>f(r)=rψ(r)</i>.</p><p><b>(a) (3 points)</b> Derive the reduced radial equation directly from the spherical Laplacian and state the boundary conditions on <i>f</i>.</p><p><b>(b) (3 points)</b> Introduce <i>a<sub>0</sub></i>, <i>E<sub>R</sub></i>, and <i>ρ=r/a<sub>0</sub></i>, and obtain the dimensionless differential equation.</p><p><b>(c) (3 points)</b> Explain why <i>f(0)=0</i> does not require the physical s-wave amplitude <i>ψ(0)</i> to vanish.</p><p><b>(d) (3 points)</b> Replace the Coulomb interaction by an arbitrary central <i>V(r)</i> and identify exactly which parts of the reduction remain valid.</p>"
+   "prompt": "<p>Consider an angularly independent bound state in the Coulomb potential and define <i>f(r)=rψ(r)</i>.</p><p><b>(a) (3 points)</b> Derive the reduced radial equation directly from the spherical Laplacian and state the boundary conditions on <i>f</i>.</p><p><b>(b) (3 points)</b> Introduce <i>a<sub>0</sub></i>, <i>E<sub>R</sub></i>, and <i>ρ=r/a<sub>0</sub></i>, and obtain the dimensionless differential equation.</p><p><b>(c) (3 points)</b> Explain why <i>f(0)=0</i> does not require the physical s-wave amplitude <i>ψ(0)</i> to vanish.</p><p><b>(d) (3 points)</b> Replace the Coulomb interaction by an arbitrary central <i>V(r)</i> and identify exactly which parts of the reduction remain valid.</p>",
+   "section": "2"
   },
   {
    "id": "FRQ-03",
    "page": 14,
    "title": "Atomic scales from balance",
-   "prompt": "<p>Before solving the radial equation, estimate the characteristic radius and binding energy by balancing kinetic localization against Coulomb attraction.</p><p><b>(a) (3 points)</b> Construct the two competing energy scales for a state localized to radius <i>a</i>.</p><p><b>(b) (3 points)</b> Minimize the estimated total energy and recover <i>a<sub>0</sub></i> and the ground binding scale.</p><p><b>(c) (3 points)</b> Check the dimensions and explain the factor of one half relating <i>E<sub>R</sub></i> and <i>κ/a<sub>0</sub></i>.</p><p><b>(d) (3 points)</b> Predict how the scales change if the charge product doubles while the particle mass remains fixed.</p>"
+   "prompt": "<p>Before solving the radial equation, estimate the characteristic radius and binding energy by balancing kinetic localization against Coulomb attraction.</p><p><b>(a) (3 points)</b> Construct the two competing energy scales for a state localized to radius <i>a</i>.</p><p><b>(b) (3 points)</b> Minimize the estimated total energy and recover <i>a<sub>0</sub></i> and the ground binding scale.</p><p><b>(c) (3 points)</b> Check the dimensions and explain the factor of one half relating <i>E<sub>R</sub></i> and <i>κ/a<sub>0</sub></i>.</p><p><b>(d) (3 points)</b> Predict how the scales change if the charge product doubles while the particle mass remains fixed.</p>",
+   "section": "1"
   },
   {
    "id": "FRQ-04",
    "page": 15,
    "title": "Series recurrence and energy quantization",
-   "prompt": "<p>For an s-state, take <i>f=e<sup>−αρ</sup>Σ<sub>k=1</sub><sup>∞</sup>a<sub>k</sub>ρ<sup>k</sup></i> with <i>α<sup>2</sup>=-ε</i>.</p><p><b>(a) (3 points)</b> Explain separately why the exponential factor and the lowest power <i>k=1</i> are chosen.</p><p><b>(b) (3 points)</b> Use the recurrence to obtain the <i>n=2</i> polynomial from <i>a<sub>1</sub>=1</i>.</p><p><b>(c) (3 points)</b> Show why a generic nonterminating series is unacceptable even though the explicit factor decays.</p><p><b>(d) (3 points)</b> Derive <i>E<sub>n</sub>=-E<sub>R</sub>/n<sup>2</sup></i> from the termination condition and describe the continuum limit.</p>"
+   "prompt": "<p>For an <span class=\"fl-inline\">s</span> state write <span class=\"fl-inline\">f=e^{-\\alpha\\rho}\\sum_{k=1}^\\infty a_k\\rho^k</span>, with <span class=\"fl-inline\">\\alpha^2=-\\varepsilon</span> and <span class=\"fl-inline\">a_{k+1}=2(\\alpha k-1)a_k/[k(k+1)]</span>.</p><p><b>(a) (3 points)</b> Explain the exponential and the starting power separately.</p><p><b>(b) (3 points)</b> Obtain the <span class=\"fl-inline\">n=2</span> polynomial from <span class=\"fl-inline\">a_1=1</span>.</p><p><b>(c) (3 points)</b> Explain why a generic nonterminating series fails despite the explicit decay factor.</p><p><b>(d) (3 points)</b> Derive the bound energies and describe their continuum limit.</p>",
+   "section": "2"
   },
   {
    "id": "FRQ-05",
