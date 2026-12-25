@@ -152,52 +152,52 @@ Feynman.add('2-01', 'answers', {
  "MCQ-31": {
   "answer": "B",
   "page": 24,
-  "why": "<p>The displacement term bridges the apparent gap between wire current and the capacitor gap and is required by charge conservation.</p>"
+  "why": "<p>The wire cuts one spanning surface and carries <span class=\"fl-inline\">I=dQ/dt</span>. The other surface slips between the plates, where <span class=\"fl-inline\">\\Phi_E=Q/\\epsilon_0</span> in the ideal vacuum model. Both give the same magnetic circulation because</p><span class=\"fl-display\">\\epsilon_0\\frac{d\\Phi_E}{dt}=\\frac{dQ}{dt}=I.</span>"
  },
  "MCQ-32": {
   "answer": "C",
   "page": 25,
-  "why": "<p>The proposal is repaired by starting from <i>∮ <sub>C</sub></i> <b><i>B</i></b> <i>· d</i> <b><i>ℓ</i></b> <i>=μ<sub>0</sub>I+μ<sub>0</sub>ε<sub>0</sub>dΦ<sub>E</sub>/dt</i>. The displacement term bridges the apparent gap between wire current and the capacitor gap and is required by charge conservation.</p>"
+  "why": "<p>In the gap there is no conduction current, but the rising plate charge increases the electric field. A circular path between the plates encloses changing electric flux, giving</p><span class=\"fl-display\">\\oint\\mathbf B\\cdot d\\boldsymbol\\ell=\\mu_0\\epsilon_0\\frac{d\\Phi_E}{dt}.</span><p>Once charging stops this contribution vanishes.</p>"
  },
  "MCQ-33": {
   "answer": "A",
   "page": 26,
-  "why": "<p>The exponent comes from three-dimensional spherical area growth plus symmetry, not from an arbitrary fit.</p>"
+  "why": "<p>At fixed radius the field of an isolated point charge is radial and equal in magnitude everywhere on a sphere. Pulling that magnitude outside the flux integral gives</p><span class=\"fl-display\">4\\pi r^2 E=\\frac{|q|}{\\epsilon_0}.</span><p>The area grows by four when <span class=\"fl-inline\">r</span> doubles, so <span class=\"fl-inline\">E</span> falls by four.</p>"
  },
  "MCQ-34": {
   "answer": "A",
   "page": 26,
-  "why": "<p>The proposal is repaired by starting from <i>E(4π r<sup>2</sup>)=q/ε<sub>0</sub></i>. The exponent comes from three-dimensional spherical area growth plus symmetry, not from an arbitrary fit.</p>"
+  "why": "<p>The same enclosed charge fixes the integral of the outward field. Tripling the radius increases the area by <span class=\"fl-inline\">3^2=9</span>. For this centered source the field is uniform in magnitude on each sphere, so dividing the flux by the larger area gives <span class=\"fl-inline\">E/9</span>.</p>"
  },
  "MCQ-35": {
   "answer": "D",
   "page": 27,
-  "why": "<p>The relation sums Lorentz forces on mobile charges and transfers their reaction through the conductor lattice.</p>"
+  "why": "<p>Each mobile charge feels <span class=\"fl-inline\">q\\mathbf v\\times\\mathbf B</span>. Summing its contribution over the charges in a straight segment gives <span class=\"fl-inline\">\\mathbf F=I\\mathbf L\\times\\mathbf B</span>, with <span class=\"fl-inline\">\\mathbf L</span> along conventional current. The force passes to the lattice. Its magnitude vanishes for a parallel field.</p>"
  },
  "MCQ-36": {
   "answer": "D",
   "page": 28,
-  "why": "<p>The proposal is repaired by starting from <b><i>F</i></b> <i>=I</i> <b><i>L</i></b> <i>×</i> <b><i>B</i></b>. The relation sums Lorentz forces on mobile charges and transfers their reaction through the conductor lattice.</p>"
+  "why": "<p>The force on each segment is perpendicular to its current and to the applied field. Reversing the current reverses the force. The forces on the two sides add to zero, while the separation of their lines of action lets their torques add.</p>"
  },
  "MCQ-37": {
   "answer": "D",
   "page": 28,
-  "why": "<p>Reversing one current reverses one Lorentz force and changes attraction to repulsion while preserving action-reaction momentum accounting.</p>"
+  "why": "<p>Viewed end-on, take both currents out of the page. The left wire's field points up at the right wire. There <span class=\"fl-inline\">\\hat{\\mathbf z}\\times\\hat{\\mathbf y}=-\\hat{\\mathbf x}</span>, so the right wire is pulled left. Exchanging the wires gives the opposite force.</p>"
  },
  "MCQ-38": {
   "answer": "B",
   "page": 29,
-  "why": "<p>The proposal is repaired by starting from <i>F/L=μ<sub>0</sub>I<sub>1</sub>I<sub>2</sub>/(2π r)</i>. Reversing one current reverses one Lorentz force and changes attraction to repulsion while preserving action-reaction momentum accounting.</p>"
+  "why": "<p>The magnetic field of either wire is perpendicular to the other wire's current. The force per unit length has magnitude</p><span class=\"fl-display\">\\frac{F}{L}=\\frac{\\mu_0|I_1 I_2|}{2\\pi d}.</span><p>Reversing one current reverses the force on both wires at unchanged magnitudes. The electrostatic rule for two charges does not determine this sign.</p>"
  },
  "MCQ-39": {
   "answer": "A",
   "page": 30,
-  "why": "<p>Integrating density over space completes the energy ledger during charging, radiation, and mechanical work.</p>"
+  "why": "<p>To charge a capacitor we supply work against the growing voltage. For plates of area <span class=\"fl-inline\">A</span> and separation <span class=\"fl-inline\">d</span>, substitute <span class=\"fl-inline\">C=\\epsilon_0 A/d</span> and <span class=\"fl-inline\">V=Ed</span> into <span class=\"fl-inline\">U=CV^2/2</span>. Dividing by the gap volume <span class=\"fl-inline\">Ad</span> gives the energy per unit volume.</p>"
  },
  "MCQ-40": {
   "answer": "C",
   "page": 30,
-  "why": "<p>The proposal is repaired by starting from <i>u=ε<sub>0</sub>E<sup>2</sup>/2+B<sup>2</sup>/(2μ<sub>0</sub>)</i>. Integrating density over space completes the energy ledger during charging, radiation, and mechanical work.</p>"
+  "why": "<p>As current rises the source does work against the induced emf. Integrating <span class=\"fl-inline\">P=LI\\,dI/dt</span> from zero current gives <span class=\"fl-inline\">U=LI^2/2</span>. The magnetic energy density in vacuum is <span class=\"fl-inline\">B^2/(2\\mu_0)</span>. A collapsing field can return that energy to the circuit.</p>"
  },
  "MCQ-41": {
   "answer": "A",

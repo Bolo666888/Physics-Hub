@@ -363,112 +363,122 @@ Feynman.add('2-01', 'practice', {
   {
    "id": "MCQ-31",
    "page": 12,
-   "prompt": "<p>Which statement most accurately applies <b>displacement current</b> to a charging capacitor intercepted by alternative spanning surfaces?</p>",
+   "prompt": "<p>A loop encircles a capacitor lead. One spanning surface cuts the charging wire and another passes through the vacuum gap. What supplies the equivalent current in the gap?</p>",
    "choices": [
-    "No magnetic field exists between capacitor plates because no electron crosses the gap.",
-    "Changing electric flux contributes to magnetic circulation so that all surfaces sharing one boundary give a consistent result.",
-    "The added term is a flow of magnetic monopoles.",
-    "Choose whichever spanning surface deletes inconvenient source terms."
-   ]
+    "Electrons drifting from one plate to the other.",
+    "The rate of change of electric flux times <span class=\"fl-inline\">\\epsilon_0</span>.",
+    "The electric flux divided by the plate separation.",
+    "A static sheet of charge on either plate."
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-32",
    "page": 13,
-   "prompt": "<p>A student analyzes a region with changing electric flux but no conduction charge crossing and proposes: \"No magnetic field exists between capacitor plates because no electron crosses the gap.\" Which response gives the best correction?</p>",
+   "prompt": "<p>A student argues that no magnetic circulation can exist in a charging capacitor's vacuum gap because electrons cannot cross. What happens for a loop enclosing increasing electric flux?</p>",
    "choices": [
-    "Accept the proposal because The added term is a flow of magnetic monopoles.",
-    "Replace it with Choose whichever spanning surface deletes inconvenient source terms.",
-    "Use Changing electric flux contributes to magnetic circulation so that all surfaces sharing one boundary give a consistent result. Therefore, The displacement term bridges the apparent gap between wire current and the capacitor gap and is required by charge conservation.",
-    "No conclusion is possible even after using <i>∮ <sub>C</sub></i> <b><i>B</i></b> <i>· d</i> <b><i>ℓ</i></b> <i>=μ<sub>0</sub>I+μ<sub>0</sub>ε<sub>0</sub>dΦ<sub>E</sub>/dt</i>."
-   ]
+    "Circulation vanishes until an electron crosses the gap.",
+    "Circulation depends only on the instantaneous plate charge.",
+    "The changing flux produces nonzero magnetic circulation.",
+    "The circulation appears only after charging finishes."
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-33",
    "page": 13,
-   "prompt": "<p>Which statement most accurately applies <b>inverse-square geometry</b> to a spherically symmetric point source?</p>",
+   "prompt": "<p>A point charge in otherwise empty space produces the same net flux through every centered sphere. With spherical symmetry, how must the field magnitude vary?</p>",
    "choices": [
-    "Fixed closed flux distributed uniformly over spherical area <i>4π r<sup>2</sup></i> gives field magnitude proportional to (1/<i>r<sup>2</sup></i>).",
-    "The field stays constant because total flux is constant.",
-    "Area grows linearly with sphere radius.",
-    "Gauss's law alone fixes the pointwise field without any symmetry."
-   ]
+    "<span class=\"fl-inline\">E\\propto 1/r^2</span>",
+    "<span class=\"fl-inline\">E\\propto 1/r</span>",
+    "<span class=\"fl-inline\">E\\propto r</span>",
+    "<span class=\"fl-inline\">E\\propto r^2</span>"
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-34",
    "page": 13,
-   "prompt": "<p>A student analyzes the same total electric flux spread over a larger sphere and proposes: \"The field stays constant because total flux is constant.\" Which response gives the best correction?</p>",
+   "prompt": "<p>A student thinks fixed electric flux means fixed field. A centered point charge produces a field of magnitude <span class=\"fl-inline\">E</span> at radius <span class=\"fl-inline\">r</span>. What is its magnitude at <span class=\"fl-inline\">3r</span>?</p>",
    "choices": [
-    "Use Fixed closed flux distributed uniformly over spherical area <i>4π r<sup>2</sup></i> gives field magnitude proportional to (1/<i>r<sup>2</sup></i>). Therefore, The exponent comes from three-dimensional spherical area growth plus symmetry, not from an arbitrary fit.",
-    "Accept the proposal because Area grows linearly with sphere radius.",
-    "Replace it with Gauss's law alone fixes the pointwise field without any symmetry.",
-    "No conclusion is possible even after using <i>E(4π r<sup>2</sup>)=q/ε<sub>0</sub></i>."
-   ]
+    "<span class=\"fl-inline\">E/9</span>",
+    "<span class=\"fl-inline\">E/3</span>",
+    "<span class=\"fl-inline\">E</span>",
+    "<span class=\"fl-inline\">3E</span>"
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-35",
    "page": 13,
-   "prompt": "<p>Which statement most accurately applies <b>current-wire force</b> to a straight current segment in a uniform magnetic field?</p>",
+   "prompt": "<p>A straight wire of length <span class=\"fl-inline\">L</span> carries current <span class=\"fl-inline\">I</span> in a uniform field <span class=\"fl-inline\">B</span> at angle <span class=\"fl-inline\">\\theta</span> to the wire. Which pair gives the magnetic force magnitude and direction for <span class=\"fl-inline\">0&lt;\\theta&lt;\\pi/2</span>?</p>",
    "choices": [
-    "The force points along conventional current.",
-    "Parallel current and field give maximum force.",
-    "Opposite coil-side forces always eliminate torque.",
-    "The net wire force follows <i>I</i> <b><i>L</i></b> <i>×</i> <b><i>B</i></b>; separated forces on a coil can form a torque even when net force cancels."
-   ]
+    "<span class=\"fl-inline\">ILB\\cos\\theta</span>, along the current.",
+    "<span class=\"fl-inline\">ILB\\sin\\theta</span>, along the field.",
+    "<span class=\"fl-inline\">ILB\\cos\\theta</span>, perpendicular to both.",
+    "<span class=\"fl-inline\">ILB\\sin\\theta</span>, perpendicular to both."
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-36",
    "page": 14,
-   "prompt": "<p>A student analyzes a motor coil with opposite sides carrying opposite currents and proposes: \"The force points along conventional current.\" Which response gives the best correction?</p>",
+   "prompt": "<p>Two opposite sides of a motor coil carry opposite currents in a uniform magnetic field. Their magnetic forces act along separate parallel lines. A student draws both forces along the wire. What should the corrected diagram show?</p>",
    "choices": [
-    "Accept the proposal because Parallel current and field give maximum force.",
-    "Replace it with Opposite coil-side forces always eliminate torque.",
-    "No conclusion is possible even after using <b><i>F</i></b> <i>=I</i> <b><i>L</i></b> <i>×</i> <b><i>B</i></b>.",
-    "Use The net wire force follows <i>I</i> <b><i>L</i></b> <i>×</i> <b><i>B</i></b>; separated forces on a coil can form a torque even when net force cancels. Therefore, The relation sums Lorentz forces on mobile charges and transfers their reaction through the conductor lattice."
-   ]
+    "Equal forces along the currents and zero torque.",
+    "Forces in the same direction and a net translation.",
+    "Opposite transverse forces with zero total torque.",
+    "Opposite transverse forces that form a couple."
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-37",
    "page": 14,
-   "prompt": "<p>Which statement most accurately applies <b>parallel currents</b> to two long wires carrying currents in the same direction?</p>",
+   "prompt": "<p>Two long parallel wires a fixed distance apart carry steady currents in the same direction. What does each wire's magnetic field do to the other wire?</p>",
    "choices": [
-    "Parallel currents repel because like currents behave like like charges.",
-    "Only one wire feels force because only one creates the field.",
-    "The interaction falls as (1/<i>r<sup>2</sup></i>) for ideal infinite wires.",
-    "Each wire's magnetic field acts on the other's current; parallel currents attract and antiparallel currents repel."
-   ]
+    "It pushes the other wire away.",
+    "It pushes the other wire along its current.",
+    "It produces no force because the currents are parallel.",
+    "It pulls the other wire inward."
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-38",
    "page": 14,
-   "prompt": "<p>A student analyzes reversing one wire's current and proposes: \"Parallel currents repel because like currents behave like like charges.\" Which response gives the best correction?</p>",
+   "prompt": "<p>A student likens parallel currents to like charges. If one of two parallel currents is reversed with all magnitudes and the separation held fixed, how does the magnetic interaction change?</p>",
    "choices": [
-    "Accept the proposal because Only one wire feels force because only one creates the field.",
-    "Use Each wire's magnetic field acts on the other's current; parallel currents attract and antiparallel currents repel. Therefore, Reversing one current reverses one Lorentz force and changes attraction to repulsion while preserving action-reaction momentum accounting.",
-    "Replace it with The interaction falls as (1/<i>r<sup>2</sup></i>) for ideal infinite wires.",
-    "No conclusion is possible even after using <i>F/L=μ<sub>0</sub>I<sub>1</sub>I<sub>2</sub>/(2π r)</i>."
-   ]
+    "Repulsion becomes attraction.",
+    "Attraction becomes repulsion.",
+    "Attraction remains unchanged.",
+    "Both forces vanish."
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-39",
    "page": 14,
-   "prompt": "<p>Which statement most accurately applies <b>field energy</b> to a capacitor-like region with electric field but no local free charge?</p>",
+   "prompt": "<p>A uniform static electric field fills the vacuum gap of a large parallel-plate capacitor. Which energy density belongs to a region far from both plates and edges?</p>",
    "choices": [
-    "Classical electromagnetic energy is localized through nonnegative densities quadratic in field magnitudes.",
-    "Only particles can possess energy.",
-    "Field energy density is linear in (E) and (B).",
-    "A zero local charge density forces zero electric energy density."
-   ]
+    "<span class=\"fl-inline\">\\epsilon_0 E^2/2</span>",
+    "Zero because there is no local charge.",
+    "<span class=\"fl-inline\">\\epsilon_0 E^2</span>",
+    "<span class=\"fl-inline\">2\\epsilon_0 E^2</span>"
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-40",
    "page": 15,
-   "prompt": "<p>A student analyzes a magnetic field stored in an inductor and proposes: \"Only particles can possess energy.\" Which response gives the best correction?</p>",
+   "prompt": "<p>A student claims only moving particles can store energy. Which observation in an ideal inductor of constant inductance <span class=\"fl-inline\">L</span> supports the magnetic field energy description?</p>",
    "choices": [
-    "Accept the proposal because Field energy density is linear in (E) and (B).",
-    "Replace it with A zero local charge density forces zero electric energy density.",
-    "Use Classical electromagnetic energy is localized through nonnegative densities quadratic in field magnitudes. Therefore, Integrating density over space completes the energy ledger during charging, radiation, and mechanical work.",
-    "No conclusion is possible even after using <i>u=ε<sub>0</sub>E<sup>2</sup>/2+B<sup>2</sup>/(2μ<sub>0</sub>)</i>."
-   ]
+    "Steady current consumes energy at a constant rate.",
+    "The stored energy changes sign when current reverses.",
+    "An energy <span class=\"fl-inline\">LI^2/2</span> can be recovered as current decays.",
+    "Doubling the current doubles the recoverable energy."
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-41",
