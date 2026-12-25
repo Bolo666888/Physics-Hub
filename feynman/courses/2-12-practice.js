@@ -653,25 +653,29 @@ Feynman.add('2-12', 'practice', {
    "id": "FRQ-08",
    "page": 18,
    "title": "Neutron diffusion equation",
-   "prompt": "<p><b>(a) (3 points)</b> Define neutron density <i>N</i>, current <b><i>J</i></b>, diffusion coefficient <i>D</i>, and source rate <i>S</i>, including units.</p><p><b>(b) (3 points)</b> Write Fick's law and conservation with time dependence, explaining signs.</p><p><b>(c) (3 points)</b> Combine them and take the steady constant-coefficient limit.</p><p><b>(d) (3 points)</b> Explain the meaning and limitations of the kinetic estimate <i>D=ℓ v/3</i>.</p>"
+   "prompt": "<p><b>(a) (3 points)</b> Define neutron density <i>N</i>, current <b><i>J</i></b>, diffusion coefficient <i>D</i>, and source rate <i>S</i>, including units.</p><p><b>(b) (3 points)</b> Write Fick's law and conservation with time dependence, explaining signs.</p><p><b>(c) (3 points)</b> Combine them and take the steady constant-coefficient limit.</p><p><b>(d) (3 points)</b> Explain the meaning and limitations of the kinetic estimate <i>D=ℓ v/3</i>.</p>",
+   "section": "4"
   },
   {
    "id": "FRQ-09",
    "page": 18,
    "title": "Uniform spherical neutron source",
-   "prompt": "<p><b>(a) (3 points)</b> A sphere of radius <i>a</i> produces neutrons uniformly at rate <i>S<sub>0</sub></i> in an infinite medium with constant <i>D</i>. Derive radial current inside and outside from conservation.</p><p><b>(b) (3 points)</b> Integrate Fick's law outside, applying the far-field condition.</p><p><b>(c) (3 points)</b> Integrate inside and match at the boundary.</p><p><b>(d) (3 points)</b> Find the center-to-edge density ratio and perform two consistency checks.</p>"
+   "prompt": "<p><b>(a) (3 points)</b> A sphere of radius <i>a</i> produces neutrons uniformly at rate <i>S<sub>0</sub></i> in an infinite medium with constant <i>D</i>. Derive radial current inside and outside from conservation.</p><p><b>(b) (3 points)</b> Integrate Fick's law outside, applying the far-field condition.</p><p><b>(c) (3 points)</b> Integrate inside and match at the boundary.</p><p><b>(d) (3 points)</b> Find the center-to-edge density ratio and perform two consistency checks.</p>",
+   "section": "4"
   },
   {
    "id": "FRQ-10",
    "page": 18,
    "title": "Parameter scaling in neutron diffusion",
-   "prompt": "<p><b>(a) (3 points)</b> Nondimensionalize the ideal spherical solution using radius <i>a</i> and density scale <i>S<sub>0</sub>a<sup>2</sup>/D</i>.</p><p><b>(b) (3 points)</b> State how center density changes if source strength doubles, radius triples, and diffusion coefficient is unchanged.</p><p><b>(c) (3 points)</b> State how outward current at a fixed scaled radius <i>r/a</i> changes under the same transformation.</p><p><b>(d) (3 points)</b> Explain why the center-to-edge ratio is more transferable than the absolute density.</p>"
+   "prompt": "<p><b>(a) (3 points)</b> Nondimensionalize the ideal spherical solution using radius <i>a</i> and density scale <i>S<sub>0</sub>a<sup>2</sup>/D</i>.</p><p><b>(b) (3 points)</b> State how center density changes if production per unit volume <span class=\"fl-inline\">S_0</span> doubles, radius triples, and diffusion coefficient is unchanged.</p><p><b>(c) (3 points)</b> State how the radial number current per unit area at a fixed scaled radius <i>r/a</i> changes under the same transformation.</p><p><b>(d) (3 points)</b> Explain why the center-to-edge ratio is more transferable than the absolute density.</p>",
+   "section": "4"
   },
   {
    "id": "FRQ-11",
    "page": 18,
    "title": "Absorbing diffusion medium",
-   "prompt": "<p><b>(a) (3 points)</b> Modify steady neutron conservation to include a loss rate <i>Λ N</i> per volume.</p><p><b>(b) (3 points)</b> Derive the source-free constant-coefficient exterior equation and define a diffusion length.</p><p><b>(c) (3 points)</b> State the decaying radial form outside a localized spherical source, without determining its amplitude.</p><p><b>(d) (3 points)</b> Compare the zero-absorption limit with ordinary electrostatics and identify one physical limitation.</p>"
+   "prompt": "<p><b>(a) (3 points)</b> Modify steady neutron conservation to include a loss rate <i>Λ N</i> per volume.</p><p><b>(b) (3 points)</b> Derive the source-free constant-coefficient exterior equation and define a diffusion length.</p><p><b>(c) (3 points)</b> State the decaying radial form outside a localized spherical source, without determining its amplitude.</p><p><b>(d) (3 points)</b> Compare the zero-absorption limit with ordinary electrostatics and identify one physical limitation.</p>",
+   "section": "4"
   },
   {
    "id": "FRQ-12",
