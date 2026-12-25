@@ -647,7 +647,7 @@ Feynman.add('1-18', 'practice', {
    "id": "FRQ-15",
    "page": 18,
    "title": "Radial landing on a turntable",
-   "prompt": "<p>A turntable has <i>I<sub>t</sub>=4.0 kg·m<sup>2</sup></i> and rotates at <i>2.0 rad·s<sup>−1</sup></i>. A <i>50 kg</i> person initially at rest steps radially onto <i>r=0.80 m</i>.</p><p><b>(a)</b> State the angular-momentum conservation equation and assumptions. <b>(3 points)</b></p><p><b>(b)</b> Find final angular speed. <b>(3 points)</b></p><p><b>(c)</b> Calculate mechanical energy before and after. <b>(3 points)</b></p><p><b>(d)</b> Explain the role of static friction and why the person's initial linear momentum need not be conserved for the turntable-person subsystem. <b>(3 points)</b></p>"
+   "prompt": "<p>A turntable has <i>I<sub>t</sub>=4.0 kg·m<sup>2</sup></i> and rotates at <i>2.0 rad·s<sup>−1</sup></i>. A <i>50 kg</i> person initially at rest relative to the ground steps radially onto the platform at <span class=\"fl-inline\">r=0.80\\,\\mathrm m</span> and comes to rotate with it. Model the person as a point mass and neglect external torque about the vertical bearing axis.</p><p><b>(a)</b> State the angular-momentum conservation equation and assumptions. <b>(3 points)</b></p><p><b>(b)</b> Find final angular speed. <b>(3 points)</b></p><p><b>(c)</b> Calculate the initial and final rotational kinetic energies. <b>(3 points)</b></p><p><b>(d)</b> Explain how the contact transfers angular momentum, what static friction can do after co-rotation, and why the total linear momentum of the turntable and person can change. <b>(3 points)</b></p>"
   },
   {
    "id": "FRQ-16",
