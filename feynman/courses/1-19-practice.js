@@ -64,7 +64,8 @@ Feynman.add('1-19', 'practice', {
     "<i>a</i>.",
     "<i>2a</i>.",
     "<i>4a</i>."
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-07",
@@ -107,8 +108,9 @@ Feynman.add('1-19', 'practice', {
     "Mass ceases to be defined.",
     "Center-of-mass position cannot be calculated.",
     "Gravity becomes zero.",
-    "Position- and velocity-dependent fictitious forces may require separate integration."
-   ]
+    "Using acceleration relative to the rotating axes requires extra inertial-force terms."
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-11",
@@ -170,11 +172,12 @@ Feynman.add('1-19', 'practice', {
    "page": 7,
    "prompt": "<p>The centroid of a uniform semicircular lamina is what distance from its diameter?</p>",
    "choices": [
-    "<i>4R/(3π)</i>",
-    "<i>2R/π</i>",
-    "<i>R/2</i>",
-    "<i>R/π</i>"
-   ]
+    "<span class=\"fl-inline\">\\frac{4R}{3\\pi}</span>",
+    "<span class=\"fl-inline\">\\frac{2R}{\\pi}</span>",
+    "<span class=\"fl-inline\">\\frac R2</span>",
+    "<span class=\"fl-inline\">\\frac R\\pi</span>"
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-17",
@@ -262,7 +265,8 @@ Feynman.add('1-19', 'practice', {
     "doubles.",
     "remains unchanged.",
     "quadruples."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-25",
@@ -357,11 +361,12 @@ Feynman.add('1-19', 'practice', {
    "page": 11,
    "prompt": "<p>A uniform disk has <i>I<sub>z</sub>=MR<sup>2</sup>/2</i>. Its inertia about a diameter is</p>",
    "choices": [
-    "<i>MR<sup>2</sup></i>.",
-    "<i>MR<sup>2</sup>/2</i>.",
-    "<i>MR<sup>2</sup>/4</i>.",
-    "<i>MR<sup>2</sup>/8</i>."
-   ]
+    "<span class=\"fl-inline\">MR^2</span>.",
+    "<span class=\"fl-inline\">MR^2/2</span>.",
+    "<span class=\"fl-inline\">MR^2/4</span>.",
+    "<span class=\"fl-inline\">MR^2/8</span>."
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-34",
@@ -394,7 +399,8 @@ Feynman.add('1-19', 'practice', {
     "The solid sphere, because it fills more volume.",
     "It depends only on angular speed.",
     "The shell, because more mass lies at large radius."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-37",

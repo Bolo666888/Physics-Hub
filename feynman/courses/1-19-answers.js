@@ -52,7 +52,7 @@ Feynman.add('1-19', 'answers', {
  "MCQ-06": {
   "answer": "A",
   "page": 4,
-  "why": "<p><i>X=[m(0)+3m(4a)]/(4m)=3a</i>.</p><p><b>Reasoning checkpoint:</b> The center lies between the masses and nearer the heavier one.</p>",
+  "why": "<p>Multiply each position by its mass, then divide the sum by the total mass. The mass at the origin contributes to the denominator even though its first moment is zero.</p><span class=\"fl-display\">X=\\frac{m(0)+3m(4a)}{m+3m}=3a.</span><p>The distances to the masses are <span class=\"fl-inline\">3a</span> and <span class=\"fl-inline\">a</span>, so their moments about <span class=\"fl-inline\">X</span> balance.</p>",
   "other": {
    "B": "<p><i>a</i> would place the center closer to the lighter mass.</p>",
    "C": "<p><i>2a</i> is the unweighted midpoint and ignores the <i>3:1</i> mass ratio.</p>",
@@ -92,7 +92,7 @@ Feynman.add('1-19', 'answers', {
  "MCQ-10": {
   "answer": "D",
   "page": 5,
-  "why": "<p>Centrifugal and Coriolis terms vary with position or velocity, so one simple resultant at the center may not capture them.</p><p><b>Reasoning checkpoint:</b> Distinguish the kinematic definition from the inertial-frame dynamical equation.</p>",
+  "why": "<p>Accelerations measured on rotating axes include effects from the moving basis. For constant <span class=\"fl-inline\">\\boldsymbol\\Omega</span> about a fixed origin, summing the Coriolis terms gives</p><span class=\"fl-display\">\\mathbf F_{\\rm Cor}=-2M\\boldsymbol\\Omega\\times\\mathbf V'_{\\rm CM}.</span><p>The centrifugal term similarly depends on <span class=\"fl-inline\">\\mathbf R_{\\rm CM}</span>. These additional forces enter the rotating-frame equation even when the physical external force is zero. Their torques can still depend on the individual positions and velocities.</p>",
   "other": {
    "A": "<p>Mass remains defined in noninertial coordinates.</p>",
    "B": "<p>The weighted position definition remains usable.</p>",
@@ -152,11 +152,11 @@ Feynman.add('1-19', 'answers', {
  "MCQ-16": {
   "answer": "A",
   "page": 6,
-  "why": "<p>A uniform semicircular area has <i>ȳ=4R/(3π)</i> from the diameter.</p><p><b>Reasoning checkpoint:</b> Distinguish a filled lamina from its boundary arc.</p>",
+  "why": "<p>Rotate the filled semicircle about its diameter to make a sphere. Pappus's theorem multiplies the area by the distance traveled by its centroid.</p><span class=\"fl-display\">\\frac43\\pi R^3=(2\\pi\\bar y)\\frac{\\pi R^2}{2}.</span><p>Solving gives <span class=\"fl-inline\">\\bar y=4R/(3\\pi)</span>. Using the boundary arc would give a surface area and the centroid of a wire.</p>",
   "other": {
    "B": "<p><i>2R/π</i> is the centroid distance for a semicircular wire.</p>",
    "C": "<p>The area is more concentrated near the diameter than this midpoint guess implies.</p>",
-   "D": "<p><i>R/π</i> is not the first-moment result.</p>"
+   "D": "<p>This distance would sweep out <span class=\"fl-inline\">\\pi R^3</span>, only three quarters of the sphere's volume.</p>"
   }
  },
  "MCQ-17": {
@@ -232,7 +232,7 @@ Feynman.add('1-19', 'answers', {
  "MCQ-24": {
   "answer": "D",
   "page": 8,
-  "why": "<p><i>m(2r)<sup>2</sup>=4mr<sup>2</sup></i>.</p><p><b>Reasoning checkpoint:</b> Predict quadratic scaling before inserting numbers.</p>",
+  "why": "<p>A point mass contributes <span class=\"fl-inline\">I=mr_\\perp^2</span>, where <span class=\"fl-inline\">r_\\perp</span> is its perpendicular distance to the axis. The mass stays fixed, so doubling the distance gives</p><span class=\"fl-display\">I'=m(2r_\\perp)^2=4I.</span><p>This scaling applies to that mass alone. Other masses left in place keep their original contributions.</p>",
   "other": {
    "A": "<p>Distance increase cannot reduce <i>mr<sup>2</sup></i>.</p>",
    "B": "<p>Linear scaling forgets the square.</p>",
@@ -322,7 +322,7 @@ Feynman.add('1-19', 'answers', {
  "MCQ-33": {
   "answer": "C",
   "page": 10,
-  "why": "<p>Symmetry gives equal diameter inertias; each is half of <i>I<sub>z</sub></i>, or <i>MR<sup>2</sup>/4</i>.</p><p><b>Reasoning checkpoint:</b> Combine perpendicular-axis theorem with rotational symmetry.</p>",
+  "why": "<p>Choose two perpendicular diameters as the <span class=\"fl-inline\">x</span> and <span class=\"fl-inline\">y</span> axes. The disk is planar, so summing <span class=\"fl-inline\">x^2+y^2</span> with mass weighting gives <span class=\"fl-inline\">I_z=I_x+I_y</span>. Rotational symmetry then gives</p><span class=\"fl-display\">I_x=I_y=\\frac{I_z}{2}=\\frac{MR^2}{4}.</span>",
   "other": {
    "A": "<p>This is the thin-ring normal-axis value.</p>",
    "B": "<p>This repeats the normal disk inertia.</p>",
@@ -352,7 +352,7 @@ Feynman.add('1-19', 'answers', {
  "MCQ-36": {
   "answer": "D",
   "page": 11,
-  "why": "<p><i>2MR<sup>2</sup>/3&gt;2MR<sup>2</sup>/5</i>; shell mass lies farther outward on average.</p><p><b>Reasoning checkpoint:</b> At fixed mass, outward redistribution raises the second moment.</p>",
+  "why": "<p>For a thin spherical shell of radius <span class=\"fl-inline\">r</span>, the angular average of the squared distance to a diameter is <span class=\"fl-inline\">2r^2/3</span>. The solid sphere places some of its mass on smaller shells. Its mass-weighted average of <span class=\"fl-inline\">r^2</span> is <span class=\"fl-inline\">3R^2/5</span>, so</p><span class=\"fl-display\">I_{\\rm solid}=\\frac25MR^2&lt;\\frac23MR^2=I_{\\rm shell}.</span>",
   "other": {
    "A": "<p>Equal outer radius does not imply equal radial distribution.</p>",
    "B": "<p>Filling the center adds mass at relatively small perpendicular distances.</p>",
