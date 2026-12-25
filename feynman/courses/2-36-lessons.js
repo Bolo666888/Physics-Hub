@@ -305,22 +305,22 @@ Feynman.add('2-36', 'lessons', [
   "page": 14,
   "groups": [
    {
-    "body": "<p><b>Problem.</b> A long cylinder has uniform <b><i>M</i></b> <i>=M</i> <span class=\"fl-inline\">\\hat{\\mathbf{z}}</span>. Find its equivalent bound currents.</p><p><b>Plan.</b> Evaluate the curl in the bulk and the cross product at the curved surface.</p><p><b>Solution.</b> The volume current is <b><i>J</i></b><i><sub>b</sub>=0</i>. On the curved surface <b><i>n</i></b> <i>=</i> <span class=\"fl-inline\">\\hat{\\mathbf{r}}</span>, so <b><i>K</i></b><i><sub>b</sub>=</i> <b><i>M</i></b> <i>×</i> <b><i>n</i></b> <i>=M</i> <span class=\"fl-inline\">\\hat{\\boldsymbol{\\phi}}</span>.</p><p><b>Interpretation.</b> The body is magnetically equivalent to a solenoidal surface sheet.</p><p><b>Verification.</b> The sheet current has amperes per meter and closes around the axis.</p><p><b>Extension.</b> End-face surface current vanishes because <b><i>M</i></b> is parallel to its normal.</p>",
+    "body": "<p><b>Problem.</b> A long cylinder has uniform <span class=\"fl-inline\">\\mathbf M=M\\hat{\\mathbf z}</span>. Determine the equivalent volume and surface currents.</p><p><b>Solution.</b> All spatial derivatives vanish inside, so <span class=\"fl-inline\">\\mathbf J_b=\\nabla\\times\\mathbf M=\\mathbf0</span>. On the curved side the outward normal is radial.</p><span class=\"fl-display\">\\mathbf K_b=\\mathbf M\\times\\hat{\\mathbf r}=M\\hat{\\boldsymbol\\phi}.</span><p>The sheet current has units of amperes per meter and closes around the axis like a solenoid winding.</p><p><b>Check.</b> On either end face the normal is <span class=\"fl-inline\">\\pm\\hat{\\mathbf z}</span>. The cross product vanishes there. Reversing <span class=\"fl-inline\">M</span> reverses the circulation on the side.</p>",
     "heading": "Worked Example 1 - Uniformly magnetized cylinder",
     "kind": "example"
    },
    {
-    "body": "<p><b>Problem.</b> In a slab, <b><i>M</i></b> <i>=α x</i> <span class=\"fl-inline\">\\hat{\\mathbf{z}}</span>. Find the bound volume current.</p><p><b>Plan.</b> Take the curl component by component.</p><p><b>Solution.</b> The only nonzero term is <i>J<sub>b,y</sub>=-∂ M<sub>z</sub>/∂ x=-α</i>, so <b><i>J</i></b><i><sub>b</sub>=-α</i> <span class=\"fl-inline\">\\hat{\\mathbf{y}}</span>.</p><p><b>Interpretation.</b> A magnetization gradient represents incomplete cancellation of neighboring loops.</p><p><b>Verification.</b> The divergence of this constant current is zero.</p><p><b>Extension.</b> Include the slab's boundary sheet currents to obtain a closed equivalent-current pattern.</p>",
+    "body": "<p><b>Problem.</b> A slab extending from <span class=\"fl-inline\">x=-d</span> to <span class=\"fl-inline\">x=d</span> has <span class=\"fl-inline\">\\mathbf M=\\alpha x\\hat{\\mathbf z}</span>. Find the bulk bound current and the currents on its two large faces.</p><p><b>Solution.</b> Only <span class=\"fl-inline\">M_z</span> varies, so the curl has one nonzero component.</p><span class=\"fl-display\">J_{b,y}=-\\partial_xM_z=-\\alpha.</span><p>At <span class=\"fl-inline\">x=d</span>, <span class=\"fl-inline\">\\mathbf M\\times\\mathbf n=\\alpha d\\hat{\\mathbf y}</span>. At <span class=\"fl-inline\">x=-d</span> both <span class=\"fl-inline\">\\mathbf M</span> and the normal reverse, so that sheet also carries <span class=\"fl-inline\">+\\alpha d\\hat{\\mathbf y}</span>.</p><p><b>Check.</b> Per unit width along <span class=\"fl-inline\">z</span>, the integrated bulk current is <span class=\"fl-inline\">-2\\alpha d</span>. The two sheets contribute <span class=\"fl-inline\">+2\\alpha d</span>. In a finite slab the end currents on the <span class=\"fl-inline\">y</span> faces connect the streams into closed loops.</p>",
     "heading": "Worked Example 2 - Linearly varying magnetization",
     "kind": "example"
    },
    {
-    "body": "<p><b>Problem.</b> A toroid has <i>400</i> turns, current <i>0.50 A</i>, and mean path <i>0.25 m</i>. Find <i>H</i>.</p><p><b>Plan.</b> Use the line integral of <i>H</i> around a path linking free winding current.</p><p><b>Solution.</b> <i>H=N<sub>t</sub>I/l=(400)(0.50)/0.25=800 A/m</i>.</p><p><b>Interpretation.</b> This result does not require knowing the bound currents separately.</p><p><b>Verification.</b> Turns are dimensionless and amperes divided by meters give the correct units.</p><p><b>Extension.</b> Finding <i>B</i> still requires the material's current branch and constitutive data.</p>",
+    "body": "<p><b>Problem.</b> A toroid has 400 turns, current <span class=\"fl-inline\">0.50\\,\\mathrm A</span> and mean path length <span class=\"fl-inline\">0.25\\,\\mathrm m</span>. Find the mean magnetizing field.</p><p><b>Solution.</b> In steady conditions <span class=\"fl-inline\">\\oint\\mathbf H\\cdot d\\boldsymbol\\ell=N_tI</span> counts the linked winding current. Divide by the mean path length.</p><span class=\"fl-display\">H\\simeq\\frac{N_tI}{l}=\\frac{400(0.50\\,\\mathrm A)}{0.25\\,\\mathrm m}=800\\,\\mathrm{A/m}.</span><p><b>Check.</b> The turns are dimensionless. To find <span class=\"fl-inline\">B</span> one still needs the core response. For a linear material <span class=\"fl-inline\">B=\\mu H</span>, while a hysteretic core requires the appropriate branch of its magnetization curve.</p>",
     "heading": "Worked Example 3 - Recovering Ampere's law for H",
     "kind": "example"
    },
    {
-    "body": "<p><b>Problem.</b> At one operating point <i>H=1000 A/m</i> and <i>M=8.0×10<sup>5</sup> A/m</i>. Find <i>B</i>.</p><p><b>Plan.</b> Use the modern SI definition.</p><p><b>Solution.</b> <i>B=μ<sub>0</sub>(H+M)≈1.007 T</i>.</p><p><b>Interpretation.</b> In a ferromagnet the magnetization contribution can dominate the free-current contribution.</p><p><b>Verification.</b> Both quantities inside parentheses share units.</p><p><b>Extension.</b> Near saturation, increasing <i>H</i> may change <i>M</i> only weakly.</p>",
+    "body": "<p><b>Problem.</b> At one operating point, <span class=\"fl-inline\">H=1000\\,\\mathrm{A/m}</span> and <span class=\"fl-inline\">M=8.0\\times10^5\\,\\mathrm{A/m}</span> point in the same direction. Find <span class=\"fl-inline\">B</span>.</p><p><b>Solution.</b> Add the two fields in amperes per meter before multiplying by <span class=\"fl-inline\">\\mu_0</span>.</p><span class=\"fl-display\">B=\\mu_0(H+M)\\simeq(4\\pi\\times10^{-7})(801000)\\,\\mathrm T\\simeq1.007\\,\\mathrm T.</span><p>Only about <span class=\"fl-inline\">1.26\\,\\mathrm{mT}</span> comes from <span class=\"fl-inline\">\\mu_0H</span> at this point.</p><p><b>Extension.</b> Near saturation, <span class=\"fl-inline\">dM/dH</span> becomes small. Then an extra <span class=\"fl-inline\">1000\\,\\mathrm{A/m}</span> changes <span class=\"fl-inline\">B</span> by about <span class=\"fl-inline\">1.26\\,\\mathrm{mT}</span> if <span class=\"fl-inline\">M</span> stays nearly fixed.</p>",
     "heading": "Worked Example 4 - Converting B, H, and M",
     "kind": "example"
    },
@@ -365,16 +365,16 @@ Feynman.add('2-36', 'lessons', [
     "kind": "example"
    },
    {
-    "body": "<p><b>Question.</b> Why does uniform magnetization have a surface current but no bulk bound current?</p>",
+    "body": "<p><b>Question.</b> Why can uniform magnetization produce a surface current even when its bulk bound current is zero?</p>",
     "heading": "Concept Check 1",
     "kind": "check",
-    "answer": "<p><b>Answer.</b> Neighboring microscopic loops cancel in the interior, while no outside neighbor cancels the loop current at the boundary; mathematically the bulk curl vanishes but <b><i>M</i></b> <i>×</i> <b><i>n</i></b> does not.</p>"
+    "answer": "<p><b>Answer.</b> Neighboring microscopic current loops cancel in the interior, giving <span class=\"fl-inline\">\\nabla\\times\\mathbf M=0</span>. At an outer boundary there are no loops outside to cancel the last ones. The resulting <span class=\"fl-inline\">\\mathbf M\\times\\mathbf n</span> vanishes only where the magnetization has no tangential component.</p>"
    },
    {
-    "body": "<p><b>Question.</b> What does an amperian loop of <i>H</i> count in modern SI?</p>",
+    "body": "<p><b>Question.</b> What does the circulation of <span class=\"fl-inline\">\\mathbf H</span> count in modern SI?</p>",
     "heading": "Concept Check 2",
     "kind": "check",
-    "answer": "<p><b>Answer.</b> It counts enclosed free current, plus displacement current in time-dependent form; bound magnetization current has been absorbed into the definition of <i>H</i>.</p>"
+    "answer": "<p><b>Answer.</b> In steady conditions it gives the enclosed free current. For a fixed loop in a time-dependent field add <span class=\"fl-inline\">d\\int\\mathbf D\\cdot d\\mathbf A/dt</span> in the sense of the time derivative of the electric displacement flux. Magnetization current is incorporated in the definition of <span class=\"fl-inline\">\\mathbf H</span>.</p>"
    },
    {
     "body": "<p><b>Question.</b> Can one number called permeability characterize a full ferromagnetic cycle?</p>",
