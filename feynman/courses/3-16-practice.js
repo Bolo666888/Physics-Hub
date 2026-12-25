@@ -365,44 +365,48 @@ Feynman.add('3-16', 'practice', {
    "page": 10,
    "prompt": "<p>Under what consistency condition are symmetric and asymmetric Fourier-prefactor conventions physically equivalent?</p>",
    "choices": [
-    "Whenever only the forward formula is changed.",
+    "When the forward transform alone is rescaled.",
     "When the inverse transform and momentum probability measure are changed consistently.",
-    "Only if ℏ is set to zero.",
-    "Never; Fourier conventions alter experiments."
-   ]
+    "When the two amplitudes have identical units.",
+    "When the position coordinate is rescaled by the same number."
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-32",
    "page": 10,
-   "prompt": "<p>A learner moves <i>1/√(2π</i>ℏ<i>)</i> into both transforms. What momentum measure should then be used?</p>",
+   "prompt": "<p>A learner uses <span class=\"fl-inline\">1/\\sqrt{2\\pi\\hbar}</span> in both Fourier transforms. Which expression gives the momentum probability element for this amplitude <span class=\"fl-inline\">\\tilde\\phi</span>?</p>",
    "choices": [
-    "<i>|φ̃|<sup>2</sup>dp/(2π</i>ℏ<i>)</i> as well.",
-    "<i>φ̃ dx</i>.",
-    "<i>|φ̃(p)|<sup>2</sup>dp</i>.",
-    "No normalization measure is possible."
-   ]
+    "<span class=\"fl-inline\">|\\tilde\\phi|^2dp/(2\\pi\\hbar)</span>",
+    "<span class=\"fl-inline\">\\tilde\\phi\\,dp</span>",
+    "<span class=\"fl-inline\">|\\tilde\\phi|^2dp</span>",
+    "<span class=\"fl-inline\">(2\\pi\\hbar)|\\tilde\\phi|^2dp</span>"
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-33",
    "page": 10,
    "prompt": "<p>Two translated copies are coherently superposed. What new momentum feature can appear?</p>",
    "choices": [
-    "No change is possible for any superposition.",
-    "A classical mixture fringe with no cross term.",
-    "A momentum delta at zero for every separation.",
-    "Interference fringes from their relative translation phase."
-   ]
+    "Only the original momentum envelope can appear.",
+    "A narrower envelope due to averaging probabilities.",
+    "A single line at zero momentum for every separation.",
+    "Interference fringes from the relative translation phase."
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-34",
    "page": 10,
-   "prompt": "<p>A packet receives two equal and opposite momentum kicks in coherent alternatives. What state results?</p>",
+   "prompt": "<p>A packet receives either <span class=\"fl-inline\">+p_0</span> or <span class=\"fl-inline\">-p_0</span> in indistinguishable coherent alternatives. What describes the output?</p>",
    "choices": [
-    "One unchanged packet because probabilities cancel.",
-    "A classical label selecting one kick before measurement.",
-    "A state with both kicks erased by normalization.",
-    "A superposition of two momentum-shifted packets that can later interfere."
-   ]
+    "The original packet because the two kicks act successively.",
+    "A mixture with no relative phase.",
+    "One momentum eigenstate fixed by the mean kick.",
+    "A superposition of oppositely shifted momentum packets."
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-35",
@@ -413,62 +417,68 @@ Feynman.add('3-16', 'practice', {
     "It halves.",
     "It is unchanged.",
     "It becomes exactly zero."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-36",
    "page": 11,
-   "prompt": "<p>Evaluate <i>∫ f(x)δ[c(x-a)]dx</i> for nonzero real <i>c</i>.</p>",
+   "prompt": "<p>For nonzero real <span class=\"fl-inline\">c</span>, evaluate <span class=\"fl-inline\">\\int_{-\\infty}^{\\infty} f(x)\\delta[c(x-a)]\\,dx</span>.</p>",
    "choices": [
-    "<i>|c|f(a)</i>.",
-    "<i>f(a)/|c|</i>.",
-    "Zero for every <i>c</i>.",
-    "<i>f(ca)</i> with no scale factor."
-   ]
+    "<span class=\"fl-inline\">|c|f(a)</span>",
+    "<span class=\"fl-inline\">f(a)/|c|</span>",
+    "<span class=\"fl-inline\">f(a)/c</span> for either sign of <span class=\"fl-inline\">c</span>",
+    "<span class=\"fl-inline\">f(ca)</span>"
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-37",
    "page": 11,
-   "prompt": "<p>A detector has finite resolution <i>g(x-x<sub>0</sub>)</i>. How should the ideal ket model be refined?</p>",
+   "prompt": "<p>An apparatus reports position <span class=\"fl-inline\">x_0</span> with a normalized classical resolution density <span class=\"fl-inline\">g(x_0-x)</span> for true position <span class=\"fl-inline\">x</span>. Which model gives its reading distribution?</p>",
    "choices": [
-    "Square the delta until it becomes finite.",
-    "Keep an exact point but assign it a classical width.",
-    "Use a normalized wave packet or measurement kernel built from <i>g</i>, not an exact delta response.",
-    "Remove position amplitudes entirely."
-   ]
+    "Square the position delta before integration.",
+    "Evaluate the ideal density at <span class=\"fl-inline\">x_0</span> regardless of the width.",
+    "Average <span class=\"fl-inline\">|\\psi(x)|^2</span> against <span class=\"fl-inline\">g(x_0-x)</span>.",
+    "Replace the state by the detector response alone."
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-38",
    "page": 11,
-   "prompt": "<p>What are the units of <i>δ<sup>3</sup>(</i> <b><i>r</i></b> <i>)</i>?</p>",
+   "prompt": "<p>What are the units of <span class=\"fl-inline\">\\delta^{(3)}(\\mathbf r)</span> for a position vector <span class=\"fl-inline\">\\mathbf r</span>?</p>",
    "choices": [
-    "<i>L<sup>−1</sup></i>.",
-    "<i>L<sup>−3/2</sup></i>.",
-    "<i>L<sup>−3</sup></i>.",
-    "Dimensionless in Cartesian coordinates."
-   ]
+    "<span class=\"fl-inline\">L^{-1}</span>",
+    "<span class=\"fl-inline\">L^{-3/2}</span>",
+    "<span class=\"fl-inline\">L^{-3}</span>",
+    "<span class=\"fl-inline\">1</span>"
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-39",
    "page": 11,
-   "prompt": "<p>A coordinate change to spherical variables is made. What extra factor enters the volume measure?</p>",
+   "prompt": "<p>When Cartesian volume is expressed using radius <span class=\"fl-inline\">r</span>, polar angle <span class=\"fl-inline\">\\theta</span> and azimuth <span class=\"fl-inline\">\\varphi</span>, which factor multiplies <span class=\"fl-inline\">dr\\,d\\theta\\,d\\varphi</span>?</p>",
    "choices": [
-    "<i>r<sup>2</sup>sinθ</i>.",
-    "No Jacobian can appear in a probability integral.",
-    "<i>1/r<sup>2</sup></i> in every expression.",
-    "A factor depending only on energy."
-   ]
+    "<span class=\"fl-inline\">r^2\\sin\\theta</span>",
+    "<span class=\"fl-inline\">r\\sin\\theta</span>",
+    "<span class=\"fl-inline\">1/(r^2\\sin\\theta)</span>",
+    "<span class=\"fl-inline\">r^2\\cos\\theta</span>"
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-40",
    "page": 12,
-   "prompt": "<p>One particle is measured near <b><i>r</i></b><i><sub>1</sub><sup>0</sup></i>. What distribution predicts the other particle conditionally?</p>",
+   "prompt": "<p>For a joint position measurement of two particles, what predicts the second result conditional on finding the first near <span class=\"fl-inline\">\\mathbf a</span> in a very narrow bin of nonzero probability?</p>",
    "choices": [
-    "The original marginal regardless of correlations.",
-    "A normalized slice proportional to <i>|ψ(</i> <b><i>r</i></b><i><sub>1</sub><sup>0</sup>,</i> <b><i>r</i></b><i><sub>2</sub>)|<sup>2</sup></i>.",
-    "A classical trajectory connecting the detections.",
-    "A delta at the same point for every state."
-   ]
+    "The unconditional marginal for any joint state.",
+    "The normalized slice of the joint density at the first result.",
+    "The unnormalized joint density at that result.",
+    "A delta peak at <span class=\"fl-inline\">\\mathbf a</span> for every preparation."
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-41",

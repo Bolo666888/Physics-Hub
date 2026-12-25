@@ -302,101 +302,101 @@ Feynman.add('3-16', 'answers', {
  "MCQ-31": {
   "answer": "B",
   "page": 14,
-  "why": "<p>Prefactors can be redistributed between forward transform, inverse transform, and measure without changing inner products. Deeper check: Derive the inverse transform.</p>",
+  "why": "<p>Define <span class=\"fl-inline\">\\tilde\\phi(p)=\\phi(p)/\\sqrt{2\\pi\\hbar}</span>. Substitute into the original inverse transform to get</p><span class=\"fl-display\">\\psi(x)=\\int\\frac{dp}{\\sqrt{2\\pi\\hbar}}e^{ipx/\\hbar}\\tilde\\phi(p).</span><p>The probability measure changes with the amplitude, giving <span class=\"fl-inline\">|\\tilde\\phi|^2dp=|\\phi|^2dp/(2\\pi\\hbar)</span>. Both conventions reconstruct the same normalized state.</p>",
   "other": {
-   "A": "<p>The absolute claim \"Whenever only the forward formula is changed\" extends beyond the stated model. The declared position-momentum fourier convention supports only the restricted conclusion \"When the inverse transform and momentum probability measure are changed consistently.\"</p>",
-   "C": "<p>Substitution exposes the algebraic error in \"Only if ℏ is set to zero.\" Evaluating the declared position-momentum Fourier convention with its units and boundary conditions produces \"When the inverse transform and momentum probability measure are changed consistently.\"</p>",
-   "D": "<p>The claim \"Never; Fourier conventions alter experiments\" uses the wrong Fourier phase, measure, or observable. Keeping the convention fixed through the declared position-momentum Fourier convention gives \"When the inverse transform and momentum probability measure are changed consistently.\"</p>"
+   "A": "<p>A rescaled forward amplitude changes what the old inverse reconstructs unless its coefficient compensates.</p>",
+   "C": "<p>The two momentum amplitudes actually have different dimensions. Their probability elements agree.</p>",
+   "D": "<p>Position is the same physical coordinate under either Fourier convention.</p>"
   }
  },
  "MCQ-32": {
   "answer": "C",
   "page": 15,
-  "why": "<p>With symmetric normalized transform amplitudes, the ordinary <i>dp</i> norm already equals the position norm. Deeper check: Check dimensions of both momentum amplitudes.</p>",
+  "why": "<p>With <span class=\"fl-inline\">\\tilde\\phi=\\phi/\\sqrt{2\\pi\\hbar}</span>, the factor <span class=\"fl-inline\">1/(2\\pi\\hbar)</span> already enters the squared magnitude. Parseval's equality reads</p><span class=\"fl-display\">\\int|\\psi|^2 dx=\\int|\\tilde\\phi|^2 dp.</span><p>The units change from <span class=\"fl-inline\">L^{1/2}</span> for <span class=\"fl-inline\">\\phi</span> to inverse square root of momentum for <span class=\"fl-inline\">\\tilde\\phi</span>, so the right side is dimensionless.</p>",
   "other": {
-   "A": "<p>Substitution exposes the algebraic error in \"<i>|φ̃|<sup>2</sup>dp/(2π</i>ℏ<i>)</i> as well.\" Evaluating Parseval normalization in one convention with its units and boundary conditions produces \"<i>|φ̃(p)|<sup>2</sup>dp</i>.\"</p>",
-   "B": "<p>Substitution exposes the algebraic error in \"<i>φ̃ dx</i>.\" Evaluating Parseval normalization in one convention with its units and boundary conditions produces \"<i>|φ̃(p)|<sup>2</sup>dp</i>.\"</p>",
-   "D": "<p>The mechanism proposed in \"No normalization measure is possible\" does not follow from Parseval normalization in one convention: it changes a quantity that the stated operation leaves fixed. Applying the actual transform, Hamiltonian, or boundary rule gives \"<i>|φ̃(p)|<sup>2</sup>dp</i>.\"</p>"
+   "A": "<p>The transform has already absorbed this weight. Dividing again counts it twice.</p>",
+   "B": "<p>The unmodulated complex amplitude is not a nonnegative probability density.</p>",
+   "D": "<p>This extra multiplier undoes the normalization of the squared amplitude without adjusting the measure.</p>"
   }
  },
  "MCQ-33": {
   "answer": "D",
   "page": 15,
-  "why": "<p>Each copy has the same envelope but their amplitudes add with a <i>p</i>-dependent relative phase, generating cross terms. Deeper check: Relate fringe spacing to separation.</p>",
+  "why": "<p>For two translated copies of equal weight and initial phase, separated by <span class=\"fl-inline\">d</span>, the momentum amplitude is proportional to <span class=\"fl-inline\">\\phi(p)[1+e^{-ipd/\\hbar}]</span>. Squaring gives the modulation</p><span class=\"fl-display\">|\\phi(p)|^2[2+2\\cos(pd/\\hbar)].</span><p>The fringe interval is <span class=\"fl-inline\">2\\pi\\hbar/|d|</span>. Increasing separation narrows the spacing inside the same envelope.</p>",
   "other": {
-   "A": "<p>The mechanism proposed in \"No change is possible for any superposition\" does not follow from Fourier translation phase: it changes a quantity that the stated operation leaves fixed. Applying the actual transform, Hamiltonian, or boundary rule gives \"Interference fringes from their relative translation phase.\"</p>",
-   "B": "<p>The mechanism proposed in \"A classical mixture fringe with no cross term\" does not follow from Fourier translation phase: it changes a quantity that the stated operation leaves fixed. Applying the actual transform, Hamiltonian, or boundary rule gives \"Interference fringes from their relative translation phase.\"</p>",
-   "C": "<p>The statement \"A momentum delta at zero for every separation\" mishandles measure or normalization. With Fourier translation phase, the normalized and dimensionally consistent result is \"Interference fringes from their relative translation phase.\"</p>"
+   "A": "<p>A single translated packet retains its distribution. Combining two amplitudes introduces a cross term.</p>",
+   "B": "<p>Averaging two identically shaped momentum probabilities would retain the original envelope and remove the interference phase.</p>",
+   "C": "<p>Translation introduces a phase factor with no mechanism for projecting the whole packet onto zero momentum.</p>"
   }
  },
  "MCQ-34": {
   "answer": "D",
   "page": 16,
-  "why": "<p>Unitary kick operators act on amplitudes; their coherent superposition contains relative phase information. Deeper check: Predict the position fringes after overlap.</p>",
+  "why": "<p>In coherent alternatives the output is proportional to</p><span class=\"fl-display\">(e^{ip_0x/\\hbar}+e^{-ip_0x/\\hbar})\\psi(x)</span><span class=\"fl-display\">=2\\cos(p_0x/\\hbar)\\psi(x)</span><p>for equal phases and overlapping envelopes. The two momentum centers differ by <span class=\"fl-inline\">2p_0</span>, giving a position fringe interval <span class=\"fl-inline\">\\pi\\hbar/|p_0|</span>. Applying the two opposite kicks sequentially would instead undo the shift.</p>",
   "other": {
-   "A": "<p>The mechanism proposed in \"One unchanged packet because probabilities cancel\" does not follow from spatial phase gradients and momentum displacement: it changes a quantity that the stated operation leaves fixed. Applying the actual transform, Hamiltonian, or boundary rule gives \"A superposition of two momentum-shifted packets that can later interfere.\"</p>",
-   "B": "<p>The mechanism proposed in \"A classical label selecting one kick before measurement\" does not follow from spatial phase gradients and momentum displacement: it changes a quantity that the stated operation leaves fixed. Applying the actual transform, Hamiltonian, or boundary rule gives \"A superposition of two momentum-shifted packets that can later interfere.\"</p>",
-   "C": "<p>The mechanism proposed in \"A state with both kicks erased by normalization\" does not follow from spatial phase gradients and momentum displacement: it changes a quantity that the stated operation leaves fixed. Applying the actual transform, Hamiltonian, or boundary rule gives \"A superposition of two momentum-shifted packets that can later interfere.\"</p>"
+   "A": "<p>The two operations represent alternative paths. Their amplitudes are added, and the kick operators are not multiplied in sequence.</p>",
+   "B": "<p>A classical mixture would erase the interference allowed by the stated coherence.</p>",
+   "C": "<p>A zero mean shift does not fix each detected momentum at one value.</p>"
   }
  },
  "MCQ-35": {
   "answer": "A",
   "page": 16,
-  "why": "<p>The reciprocal Fourier-width relation keeps the product at ℏ<i>/2</i>. Deeper check: Explain how a chirp raises the product.</p>",
+  "why": "<p>For an unchirped Gaussian <span class=\"fl-inline\">\\Delta p=\\hbar/(2\\sigma)</span> with <span class=\"fl-inline\">\\sigma=\\Delta x</span>. Replacing <span class=\"fl-inline\">\\sigma</span> by <span class=\"fl-inline\">\\sigma/2</span> gives <span class=\"fl-inline\">\\Delta p'=\\hbar/\\sigma=2\\Delta p</span>. A spatially varying phase gradient, such as from <span class=\"fl-inline\">e^{iax^2}</span>, can instead increase the product above <span class=\"fl-inline\">\\hbar/2</span>.</p>",
   "other": {
-   "B": "<p>The mechanism proposed in \"It halves\" does not follow from the Gaussian Fourier-width product: it changes a quantity that the stated operation leaves fixed. Applying the actual transform, Hamiltonian, or boundary rule gives \"It doubles.\"</p>",
-   "C": "<p>The mechanism proposed in \"It is unchanged\" does not follow from the Gaussian Fourier-width product: it changes a quantity that the stated operation leaves fixed. Applying the actual transform, Hamiltonian, or boundary rule gives \"It doubles.\"</p>",
-   "D": "<p>The absolute claim \"It becomes exactly zero\" extends beyond the stated model. The gaussian fourier-width product supports only the restricted conclusion \"It doubles.\"</p>"
+   "B": "<p>Halving both widths would violate the lower bound for an initially minimum-uncertainty state.</p>",
+   "C": "<p>Keeping the same momentum width while halving the position width also violates that bound.</p>",
+   "D": "<p>Zero momentum width describes a definite momentum with no finite position width on the whole line.</p>"
   }
  },
  "MCQ-36": {
   "answer": "B",
   "page": 16,
-  "why": "<p>Changing variables gives <i>δ[c(x-a)]=δ(x-a)/|c|</i>. Deeper check: Approximate the delta by a normalized narrow Gaussian.</p>",
+  "why": "<p>Use <span class=\"fl-inline\">u=c(x-a)</span>. When <span class=\"fl-inline\">c&lt;0</span>, reversing the limits removes the minus sign of <span class=\"fl-inline\">1/c</span>. Thus</p><span class=\"fl-display\">\\delta[c(x-a)]=\\frac{\\delta(x-a)}{|c|},</span><p>and the integral gives <span class=\"fl-inline\">f(a)/|c|</span>. A unit-area Gaussian of width <span class=\"fl-inline\">s</span> evaluated at <span class=\"fl-inline\">c(x-a)</span> also has area <span class=\"fl-inline\">1/|c|</span> for any positive <span class=\"fl-inline\">s</span>.</p>",
   "other": {
-   "A": "<p>Substitution exposes the algebraic error in \"<i>|c|f(a)</i>.\" Evaluating delta sifting and scaling with its units and boundary conditions produces \"<i>f(a)/|c|</i>.\"</p>",
-   "C": "<p>The absolute claim \"Zero for every <i>c</i>\" extends beyond the stated model. Delta sifting and scaling supports only the restricted conclusion \"<i>f(a)/|c|</i>.\"</p>",
-   "D": "<p>Substitution exposes the algebraic error in \"<i>f(ca)</i> with no scale factor.\" Evaluating delta sifting and scaling with its units and boundary conditions produces \"<i>f(a)/|c|</i>.\"</p>"
+   "A": "<p>Stretching the argument compresses the support of a narrow approximation. The area scales inversely.</p>",
+   "C": "<p>This would produce a negative total weight for negative <span class=\"fl-inline\">c</span>, contrary to the evenness of the delta.</p>",
+   "D": "<p>The zero of the argument stays at <span class=\"fl-inline\">a</span> and the Jacobian must be included.</p>"
   }
  },
  "MCQ-37": {
   "answer": "C",
   "page": 17,
-  "why": "<p>Finite apparatus resolution corresponds to overlap with a spread of position basis states. Deeper check: Compare box-normalized and delta-normalized plane waves.</p>",
+  "why": "<p>For a normalized nonnegative response <span class=\"fl-inline\">g</span> the measured position density is</p><span class=\"fl-display\">p_{\\rm obs}(x_0)=\\int g(x_0-x)|\\psi(x)|^2dx.</span><p>Integration over <span class=\"fl-inline\">x_0</span> preserves total probability. This model averages intensities. A coherent projection onto a normalized wave packet would instead use a squared overlap. Neither requires squaring a delta-normalized basis ket.</p>",
   "other": {
-   "A": "<p>The statement \"Square the delta until it becomes finite\" mishandles measure or normalization. With continuous-basis orthogonality, the normalized and dimensionally consistent result is \"Use a normalized wave packet or measurement kernel built from <i>g</i>, not an exact delta response.\"</p>",
-   "B": "<p>The claim \"Keep an exact point but assign it a classical width\" uses the wrong Fourier phase, measure, or observable. Keeping the convention fixed through continuous-basis orthogonality gives \"Use a normalized wave packet or measurement kernel built from <i>g</i>, not an exact delta response.\"</p>",
-   "D": "<p>The mechanism proposed in \"Remove position amplitudes entirely\" does not follow from continuous-basis orthogonality: it changes a quantity that the stated operation leaves fixed. Applying the actual transform, Hamiltonian, or boundary rule gives \"Use a normalized wave packet or measurement kernel built from <i>g</i>, not an exact delta response.\"</p>"
+   "A": "<p>An ordinary square of a position delta has no normalized meaning here.</p>",
+   "B": "<p>This assumes a point response and misses the averaging caused by the stated finite width.</p>",
+   "D": "<p>The response gives a conditional distribution at each true position. The prepared state still determines their weights.</p>"
   }
  },
  "MCQ-38": {
   "answer": "C",
   "page": 17,
-  "why": "<p>Three coordinate deltas multiply, and <i>d<sup>3</sup>r</i> supplies <i>L<sup>3</sup></i>. Deeper check: Find units in momentum space.</p>",
+  "why": "<p>Cartesian factorization gives <span class=\"fl-inline\">\\delta^{(3)}(\\mathbf r)=\\delta(x)\\delta(y)\\delta(z)</span>. Each factor has units <span class=\"fl-inline\">L^{-1}</span>, hence the product has units <span class=\"fl-inline\">L^{-3}</span>, canceling the volume element. A three-dimensional momentum delta similarly has inverse momentum cubed units.</p>",
   "other": {
-   "A": "<p>Substitution exposes the algebraic error in \"<i>L<sup>−1</sup></i>.\" Evaluating delta normalization and dimensionality with its units and boundary conditions produces \"<i>L<sup>−3</sup></i>.\"</p>",
-   "B": "<p>Substitution exposes the algebraic error in \"<i>L<sup>−3/2</sup></i>.\" Evaluating delta normalization and dimensionality with its units and boundary conditions produces \"<i>L<sup>−3</sup></i>.\"</p>",
-   "D": "<p>The mechanism proposed in \"Dimensionless in Cartesian coordinates\" does not follow from delta normalization and dimensionality: it changes a quantity that the stated operation leaves fixed. Applying the actual transform, Hamiltonian, or boundary rule gives \"<i>L<sup>−3</sup></i>.\"</p>"
+   "A": "<p>One inverse length compensates a single coordinate differential and leaves two more.</p>",
+   "B": "<p>These are the units of a normalized position amplitude in three dimensions.</p>",
+   "D": "<p>Integrating a dimensionless quantity over <span class=\"fl-inline\">d^3r</span> gives volume units, whereas the delta integral must give one.</p>"
   }
  },
  "MCQ-39": {
   "answer": "A",
   "page": 17,
-  "why": "<p>Basis normalization and delta expressions must transform with the coordinate Jacobian so integrated probabilities stay invariant. Deeper check: Write the radial delta consistent with spherical integration.</p>",
+  "why": "<p>A small spherical cell has side lengths <span class=\"fl-inline\">dr</span>, <span class=\"fl-inline\">r\\,d\\theta</span> and <span class=\"fl-inline\">r\\sin\\theta\\,d\\varphi</span>. Thus</p><span class=\"fl-display\">d^3r=r^2\\sin\\theta\\,dr\\,d\\theta\\,d\\varphi.</span><p>Under the radial measure <span class=\"fl-inline\">r^2dr</span>, the kernel <span class=\"fl-inline\">\\delta(r-r_0)/r^2</span> sifts the radial value at <span class=\"fl-inline\">r_0&gt;0</span>. The reciprocal Jacobian belongs to the delta.</p>",
   "other": {
-   "B": "<p>The statement \"No Jacobian can appear in a probability integral\" mishandles measure or normalization. With three-dimensional completeness and measure, the normalized and dimensionally consistent result is \"<i>r<sup>2</sup>sinθ</i>.\"</p>",
-   "C": "<p>The absolute claim \"<i>1/r<sup>2</sup></i> in every expression\" extends beyond the stated model. Three-dimensional completeness and measure supports only the restricted conclusion \"<i>r<sup>2</sup>sinθ</i>.\"</p>",
-   "D": "<p>The mechanism proposed in \"A factor depending only on energy\" does not follow from three-dimensional completeness and measure: it changes a quantity that the stated operation leaves fixed. Applying the actual transform, Hamiltonian, or boundary rule gives \"<i>r<sup>2</sup>sinθ</i>.\"</p>"
+   "B": "<p>Both transverse lengths scale with radius, giving two powers.</p>",
+   "C": "<p>This is the reciprocal Jacobian needed to represent a Cartesian delta in the new coordinates.</p>",
+   "D": "<p>The circle at fixed polar angle has radius <span class=\"fl-inline\">r\\sin\\theta</span>, which goes to zero at each pole.</p>"
   }
  },
  "MCQ-40": {
   "answer": "B",
   "page": 18,
-  "why": "<p>Conditioning fixes the recorded coordinate and renormalizes the remaining joint density. Deeper check: Contrast conditional and marginal distributions.</p>",
+  "why": "<p>Put <span class=\"fl-inline\">\\rho=|\\psi|^2</span> and denote the recorded position by <span class=\"fl-inline\">\\mathbf a</span>. In the narrow-bin limit at nonzero marginal density,</p><span class=\"fl-display\">p(\\mathbf r_2|\\mathbf a)=\\frac{\\rho(\\mathbf a,\\mathbf r_2)}{\\int \\rho(\\mathbf a,\\mathbf u)\\,d^3u}.</span><p>The unconditional marginal would instead integrate over the first particle's entire position range. For a finite bin, integrate numerator and denominator over that bin before dividing.</p>",
   "other": {
-   "A": "<p>The mechanism proposed in \"The original marginal regardless of correlations\" does not follow from multiparticle configuration-space probability: it changes a quantity that the stated operation leaves fixed. Applying the actual transform, Hamiltonian, or boundary rule gives \"A normalized slice proportional to <i>|ψ(</i> <b><i>r</i></b><i><sub>1</sub><sup>0</sup>,</i> <b><i>r</i></b><i><sub>2</sub>)|<sup>2</sup></i>.\"</p>",
-   "C": "<p>The mechanism proposed in \"A classical trajectory connecting the detections\" does not follow from multiparticle configuration-space probability: it changes a quantity that the stated operation leaves fixed. Applying the actual transform, Hamiltonian, or boundary rule gives \"A normalized slice proportional to <i>|ψ(</i> <b><i>r</i></b><i><sub>1</sub><sup>0</sup>,</i> <b><i>r</i></b><i><sub>2</sub>)|<sup>2</sup></i>.\"</p>",
-   "D": "<p>The statement \"A delta at the same point for every state\" mishandles measure or normalization. With multiparticle configuration-space probability, the normalized and dimensionally consistent result is \"A normalized slice proportional to <i>|ψ(</i> <b><i>r</i></b><i><sub>1</sub><sup>0</sup>,</i> <b><i>r</i></b><i><sub>2</sub>)|<sup>2</sup></i>.\"</p>"
+   "A": "<p>Correlations can make the conditional distribution differ from the average over all first outcomes.</p>",
+   "C": "<p>Integrating the unnormalized slice over the second coordinate gives the first marginal density, generally different from one.</p>",
+   "D": "<p>The joint state determines the position correlation. Coincidence is not implied by a measurement of the first particle.</p>"
   }
  },
  "MCQ-41": {
