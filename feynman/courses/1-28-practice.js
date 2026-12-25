@@ -620,7 +620,7 @@ Feynman.add('1-28', 'practice', {
    "id": "FRQ-12",
    "page": 17,
    "title": "Cable delay and shifted fringes",
-   "prompt": "<p>Two co-located antennas operate at <i>f=150 MHz</i>. The cable phase speed is <i>2.00×10<sup>8</sup> m s<sup>−1</sup></i>.</p><p><b>(a) (3 points)</b> Calculate free-space wavelength and guided wavelength.</p><p><b>(b) (3 points)</b> Find the shortest extra cable length that reverses source phase.</p><p><b>(c) (3 points)</b> A detector path difference contributes <i>+π/2</i>. What source phase produces a maximum there?</p><p><b>(d) (3 points)</b> Describe an experiment that separates cable phase delay from free-space propagation delay.</p>"
+   "prompt": "<p>Two coherent antennas operate at <span class=\"fl-inline\">f=150\\ \\mathrm{MHz}</span> with cable phase speed <span class=\"fl-inline\">2.00\\times10^8\\ \\mathrm{m/s}</span>. Begin with equal paths to the detector, then separate the sources sufficiently to vary the difference in free-space path lengths.</p><p><b>(a) (3 points)</b> Calculate free-space wavelength and guided wavelength.</p><p><b>(b) (3 points)</b> Find the shortest extra cable length that reverses source phase.</p><p><b>(c) (3 points)</b> A detector path difference contributes <i>+π/2</i>. What source phase produces a maximum there?</p><p><b>(d) (3 points)</b> Describe an experiment that separates cable phase delay from free-space propagation delay.</p>"
   },
   {
    "id": "FRQ-13",
@@ -632,7 +632,7 @@ Feynman.add('1-28', 'practice', {
    "id": "FRQ-14",
    "page": 17,
    "title": "Unequal-source interference",
-   "prompt": "<p>At a detector, source-alone intensities are <i>I<sub>1</sub>=16.0 W m<sup>−2</sup></i> and <i>I<sub>2</sub>=9.00 W m<sup>−2</sup></i>.</p><p><b>(a) (3 points)</b> Derive <i>I(δ)</i>.</p><p><b>(b) (3 points)</b> Calculate <i>I<sub>max</sub></i> and <i>I<sub>min</sub></i>.</p><p><b>(c) (3 points)</b> Calculate fringe visibility.</p><p><b>(d) (3 points)</b> Give three distinct physical reasons a measured visibility could be lower than this prediction.</p>"
+   "prompt": "<p>Two coherent waves have the same polarization at a detector. As their relative phase <span class=\"fl-inline\">\\delta</span> is varied, the separate source intensities remain <i>I<sub>1</sub>=16.0 W m<sup>−2</sup></i> and <i>I<sub>2</sub>=9.00 W m<sup>−2</sup></i>.</p><p><b>(a) (3 points)</b> Derive <i>I(δ)</i>.</p><p><b>(b) (3 points)</b> Calculate <i>I<sub>max</sub></i> and <i>I<sub>min</sub></i>.</p><p><b>(c) (3 points)</b> Calculate fringe visibility.</p><p><b>(d) (3 points)</b> Give three distinct physical reasons a measured visibility could be lower than this prediction.</p>"
   },
   {
    "id": "FRQ-15",
