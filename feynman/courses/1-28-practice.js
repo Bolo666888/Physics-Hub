@@ -435,9 +435,9 @@ Feynman.add('1-28', 'practice', {
    "prompt": "<p>A short linear receiver detects field component</p>",
    "choices": [
     "<i>|</i><b><i>E</i></b><i>|</i> independent of orientation.",
-    "<b><i>E</i></b><i>×</i><b><i>u</i></b><i>̂</i>.",
+    "<b><i>E</i></b><i>×</i><span class=\"fl-inline\">\\hat{\\mathbf{u}}</span>.",
     "total intensity before polarization.",
-    "<b><i>u</i></b><i>̂·</i><b><i>E</i></b> along its axis."
+    "<span class=\"fl-inline\">\\hat{\\mathbf{u}}</span><i>·</i><b><i>E</i></b> along its axis."
    ]
   },
   {
@@ -465,11 +465,11 @@ Feynman.add('1-28', 'practice', {
   {
    "id": "MCQ-43",
    "page": 12,
-   "prompt": "<p>For positive <i>q</i>, the vector <b><i>n</i></b><i>̂×(</i><b><i>n</i></b><i>̂×</i><b><i>a</i></b><i>)</i> points</p>",
+   "prompt": "<p>For positive <i>q</i>, the vector <span class=\"fl-inline\">\\hat{\\mathbf{n}}</span><i>×(</i><span class=\"fl-inline\">\\hat{\\mathbf{n}}</span><i>×</i><b><i>a</i></b><i>)</i> points</p>",
    "choices": [
-    "along <b><i>n</i></b><i>̂</i>.",
+    "along <span class=\"fl-inline\">\\hat{\\mathbf{n}}</span>.",
     "along <b><i>a</i></b><i><sub>∥</sub></i>.",
-    "along <b><i>n</i></b><i>̂×</i><b><i>a</i></b>.",
+    "along <span class=\"fl-inline\">\\hat{\\mathbf{n}}</span><i>×</i><b><i>a</i></b>.",
     "opposite to the transverse acceleration component."
    ]
   },

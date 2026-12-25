@@ -638,7 +638,7 @@ Feynman.add('1-29', 'practice', {
    "id": "FRQ-15",
    "page": 21,
    "title": "Deriving the intensity cross term",
-   "prompt": "<p>Let <i>E-tilde=A<sub>1</sub></i><span class=\"fl-inline\">e^{i\\phi_1}</span><i>+A<sub>2</sub></i><span class=\"fl-inline\">e^{i\\phi_2}</span>.</p><p><b>(a)</b> <b>[3 points]</b> Multiply by the complex conjugate and derive <i>|E-tilde|<sup>2</sup></i>.</p><p><b>(b)</b> <b>[3 points]</b> Identify the self terms and interference term, and state the phase values at which the cross term is positive, zero, and most negative.</p><p><b>(c)</b> <b>[3 points]</b> Specialize to equal amplitudes and show equivalence between <i>2+2cosΔφ</i> and the half-angle form.</p><p><b>(d)</b> <b>[3 points]</b> Explain why the instantaneous field can be negative while time-averaged intensity cannot.</p>"
+   "prompt": "<p>Let <span class=\"fl-inline\">\\tilde{E}</span><i>=A<sub>1</sub></i><span class=\"fl-inline\">e^{i\\phi_1}</span><i>+A<sub>2</sub></i><span class=\"fl-inline\">e^{i\\phi_2}</span>.</p><p><b>(a)</b> <b>[3 points]</b> Multiply by the complex conjugate and derive <i>|</i><span class=\"fl-inline\">\\tilde{E}</span><i>|<sup>2</sup></i>.</p><p><b>(b)</b> <b>[3 points]</b> Identify the self terms and interference term, and state the phase values at which the cross term is positive, zero, and most negative.</p><p><b>(c)</b> <b>[3 points]</b> Specialize to equal amplitudes and show equivalence between <i>2+2cosΔφ</i> and the half-angle form.</p><p><b>(d)</b> <b>[3 points]</b> Explain why the instantaneous field can be negative while time-averaged intensity cannot.</p>"
   },
   {
    "id": "FRQ-16",

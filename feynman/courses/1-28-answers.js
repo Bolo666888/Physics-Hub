@@ -82,7 +82,7 @@ Feynman.add('1-28', 'answers', {
  "MCQ-09": {
   "answer": "D",
   "page": 4,
-  "why": "<p>In a vacuum far-zone wave, <i>B=E/c</i>.</p><p>Vectorially, <b><i>B</i></b><i>=(1/c)</i><b><i>n</i></b><i>̂×</i><b><i>E</i></b>, which also specifies orientation.</p>",
+  "why": "<p>In a vacuum far-zone wave, <i>B=E/c</i>.</p><p>Vectorially, <b><i>B</i></b><i>=(1/c)</i><span class=\"fl-inline\">\\hat{\\mathbf{n}}</span><i>×</i><b><i>E</i></b>, which also specifies orientation.</p>",
   "other": {
    "A": "<p>It has the wrong dimensions and greatly overestimates <i>B</i>.</p>",
    "B": "<p>Magnetic field is linear, not quadratic, in <i>E</i>.</p>",
@@ -92,7 +92,7 @@ Feynman.add('1-28', 'answers', {
  "MCQ-10": {
   "answer": "D",
   "page": 5,
-  "why": "<p><b><i>a</i></b><i><sub>⊥</sub> =</i><b><i>a</i></b><i>-(</i><b><i>a</i></b><i>·</i><b><i>n</i></b><i>̂)</i><b><i>n</i></b><i>̂</i>.</p><p>Different observers project the same acceleration differently, producing the angular pattern.</p>",
+  "why": "<p><b><i>a</i></b><i><sub>⊥</sub> =</i><b><i>a</i></b><i>-(</i><b><i>a</i></b><i>·</i><span class=\"fl-inline\">\\hat{\\mathbf{n}}</span><i>)</i><span class=\"fl-inline\">\\hat{\\mathbf{n}}</span>.</p><p>Different observers project the same acceleration differently, producing the angular pattern.</p>",
   "other": {
    "A": "<p>Parallel acceleration gives the axial null for that observer.</p>",
    "B": "<p>Projection is essential because radiation is transverse.</p>",
@@ -392,7 +392,7 @@ Feynman.add('1-28', 'answers', {
  "MCQ-40": {
   "answer": "D",
   "page": 12,
-  "why": "<p>Induced voltage is proportional to <b><i>u</i></b><i>̂·</i><b><i>E</i></b>.</p><p>Received matched power therefore contains a <i>cos<sup>2</sup>α</i> polarization factor.</p>",
+  "why": "<p>Induced voltage is proportional to <span class=\"fl-inline\">\\hat{\\mathbf{u}}</span><i>·</i><b><i>E</i></b>.</p><p>Received matched power therefore contains a <i>cos<sup>2</sup>α</i> polarization factor.</p>",
   "other": {
    "A": "<p>A linear dipole is polarization selective.</p>",
    "B": "<p>A cross product gives the perpendicular rather than axial projection.</p>",
@@ -412,7 +412,7 @@ Feynman.add('1-28', 'answers', {
  "MCQ-42": {
   "answer": "C",
   "page": 12,
-  "why": "<p><b><i>E</i></b> <i>perpendicular to</i> <b><i>B</i></b> <i>perpendicular to</i> <b><i>n</i></b><i>̂</i>.</p><p>The Poynting vector <b><i>E</i></b><i>×</i><b><i>B</i></b><i>/μ<sub>0</sub></i> points along propagation.</p>",
+  "why": "<p><b><i>E</i></b> <i>perpendicular to</i> <b><i>B</i></b> <i>perpendicular to</i> <span class=\"fl-inline\">\\hat{\\mathbf{n}}</span>.</p><p>The Poynting vector <b><i>E</i></b><i>×</i><b><i>B</i></b><i>/μ<sub>0</sub></i> points along propagation.</p>",
   "other": {
    "A": "<p>Longitudinal parallel fields are not the ideal far-wave geometry.</p>",
    "B": "<p>Their orientations are fixed by Maxwell's equations and propagation.</p>",
@@ -511,7 +511,7 @@ Feynman.add('1-28', 'answers', {
  },
  "FRQ-03": {
   "page": 22,
-  "why": "<p><b>(a)</b></p><span class=\"fl-display\">\\Delta t=\\frac{50.0}c=1.668\\times10^{-7}\\,\\mathrm{s}.</span><p>At observation time <i>t</i>, the approximate source time is <i>t<sub>r</sub>=t-1.668×10<sup>−7</sup> s</i>.</p><p><b>(b)</b> With <b><i>n</i></b><i>̂=x̂</i>,</p><span class=\"fl-display\">\\mathbf a_\\parallel=(3.00\\times10^{14})\\hat x,\\quad  \\mathbf a_\\perp=(4.00\\times10^{14})\\hat y</span><p>in <i>m s<sup>−2</sup></i>.</p><p><b>(c)</b> The double cross product is <i>-</i><b><i>a</i></b><i><sub>⊥</sub></i>. Therefore</p><span class=\"fl-display\">\\begin{aligned}\\mathbf E_{\\mathrm{rad}}&amp;=-\\frac{kqa_\\perp}{c^2r}\\hat y,\\\\ kq&amp;=(8.988\\times10^9)(2.00\\times10^{-9}),\\\\ \\frac{a_\\perp}{r}&amp;=\\frac{4.00\\times10^{14}}{50.0}.\\end{aligned}</span><span class=\"fl-display\">\\mathbf E_{\\mathrm{rad}}=-1.60\\times10^{-3}\\hat y\\,\\mathrm{V/m}.</span><p><b>(d)</b></p><span class=\"fl-display\">\\mathbf B=\\frac1c\\hat x\\times \\mathbf E=-5.34\\times10^{-12}\\hat z\\,\\mathrm T.</span><p>Conditions include nonrelativistic source velocity, far-zone range, effectively localized motion, vacuum propagation, and acceleration evaluated at retarded time.</p>",
+  "why": "<p><b>(a)</b></p><span class=\"fl-display\">\\Delta t=\\frac{50.0}c=1.668\\times10^{-7}\\,\\mathrm{s}.</span><p>At observation time <i>t</i>, the approximate source time is <i>t<sub>r</sub>=t-1.668×10<sup>−7</sup> s</i>.</p><p><b>(b)</b> With <span class=\"fl-inline\">\\hat{\\mathbf{n}}</span><i>=x̂</i>,</p><span class=\"fl-display\">\\mathbf a_\\parallel=(3.00\\times10^{14})\\hat x,\\quad  \\mathbf a_\\perp=(4.00\\times10^{14})\\hat y</span><p>in <i>m s<sup>−2</sup></i>.</p><p><b>(c)</b> The double cross product is <i>-</i><b><i>a</i></b><i><sub>⊥</sub></i>. Therefore</p><span class=\"fl-display\">\\begin{aligned}\\mathbf E_{\\mathrm{rad}}&amp;=-\\frac{kqa_\\perp}{c^2r}\\hat y,\\\\ kq&amp;=(8.988\\times10^9)(2.00\\times10^{-9}),\\\\ \\frac{a_\\perp}{r}&amp;=\\frac{4.00\\times10^{14}}{50.0}.\\end{aligned}</span><span class=\"fl-display\">\\mathbf E_{\\mathrm{rad}}=-1.60\\times10^{-3}\\hat y\\,\\mathrm{V/m}.</span><p><b>(d)</b></p><span class=\"fl-display\">\\mathbf B=\\frac1c\\hat x\\times \\mathbf E=-5.34\\times10^{-12}\\hat z\\,\\mathrm T.</span><p>Conditions include nonrelativistic source velocity, far-zone range, effectively localized motion, vacuum propagation, and acceleration evaluated at retarded time.</p>",
   "review": "<ul><li><b>(a), 3 points:</b> <i>r/c</i> (1), value (1), earlier-time statement (1).</li><li><b>(b), 3 points:</b> projection method (1), parallel vector (1), transverse vector (1).</li><li><b>(c), 3 points:</b> double-cross direction (1), prefactor/substitution (1), field vector (1).</li><li><b>(d), 3 points:</b> cross-product direction (1), magnitude (1), two valid conditions (1).</li></ul><p><b>Acceptable alternatives:</b> Writing the field as <i>-q</i><b><i>a</i></b><i><sub>⊥</sub> /(4πε<sub>0</sub>c<sup>2</sup>r)</i> is equivalent. <b>Common errors:</b> Using full acceleration magnitude; omitting <i>c<sup>2</sup></i>; evaluating a future acceleration.</p>"
  },
  "FRQ-04": {
@@ -521,7 +521,7 @@ Feynman.add('1-28', 'answers', {
  },
  "FRQ-05": {
   "page": 24,
-  "why": "<p><b>(a)</b> If <i>θ</i> is between <b><i>a</i></b> and <b><i>n</i></b><i>̂</i>,</p><span class=\"fl-display\">a_\\perp=|\\mathbf a-(\\mathbf a\\cdot \\hat{\\mathbf n})\\hat{\\mathbf n}|=a\\sin \\theta .</span><p>Thus <i>E ∝ asinθ/r</i>, and intensity is <i>I ∝ E<sup>2</sup> ∝ a<sup>2</sup>sin<sup>2</sup>θ/r<sup>2</sup></i>.</p><p><b>(b)</b></p><span class=\"fl-display\">\\frac{I(30^\\circ)}{I(90^\\circ)}=\\frac{\\sin^2 30^\\circ}{\\sin^2 90^\\circ}=0.250.</span><p><b>(c)</b></p><span class=\"fl-display\">P=\\frac{e^2a^2}{6\\pi \\epsilon_0 c^3}=1.43\\times10^{-18}\\,\\mathrm{W}.</span><p><b>(d)</b> Intensity falls as <i>1/r<sup>2</sup></i>, while spherical area grows as <i>r<sup>2</sup></i>, leaving the angular integral independent of radius. Limits include <i>v&lt;&lt; c</i>, classical point-particle behavior, vacuum, and neglect of quantum emission or detailed radiation reaction.</p>",
+  "why": "<p><b>(a)</b> If <i>θ</i> is between <b><i>a</i></b> and <span class=\"fl-inline\">\\hat{\\mathbf{n}}</span>,</p><span class=\"fl-display\">a_\\perp=|\\mathbf a-(\\mathbf a\\cdot \\hat{\\mathbf n})\\hat{\\mathbf n}|=a\\sin \\theta .</span><p>Thus <i>E ∝ asinθ/r</i>, and intensity is <i>I ∝ E<sup>2</sup> ∝ a<sup>2</sup>sin<sup>2</sup>θ/r<sup>2</sup></i>.</p><p><b>(b)</b></p><span class=\"fl-display\">\\frac{I(30^\\circ)}{I(90^\\circ)}=\\frac{\\sin^2 30^\\circ}{\\sin^2 90^\\circ}=0.250.</span><p><b>(c)</b></p><span class=\"fl-display\">P=\\frac{e^2a^2}{6\\pi \\epsilon_0 c^3}=1.43\\times10^{-18}\\,\\mathrm{W}.</span><p><b>(d)</b> Intensity falls as <i>1/r<sup>2</sup></i>, while spherical area grows as <i>r<sup>2</sup></i>, leaving the angular integral independent of radius. Limits include <i>v&lt;&lt; c</i>, classical point-particle behavior, vacuum, and neglect of quantum emission or detailed radiation reaction.</p>",
   "review": "<ul><li><b>(a), 3 points:</b> projection (1), field factor (1), intensity factor (1).</li><li><b>(b), 3 points:</b> ratio expression (1), trigonometric values (1), <i>0.250</i> (1).</li><li><b>(c), 3 points:</b> Larmor formula (1), substitution (1), value/units (1).</li><li><b>(d), 3 points:</b> intensity-area cancellation (1), radius conclusion (1), two limits (1).</li></ul><p><b>Acceptable alternatives:</b> Numerical constants rounded consistently earn full credit. <b>Common errors:</b> Using <i>sin30°</i> instead of its square for intensity; retaining <i>r</i> in total power; applying the formula to ultrarelativistic motion.</p>"
  },
  "FRQ-06": {

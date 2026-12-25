@@ -487,7 +487,7 @@ Feynman.add('1-34', 'practice', {
   {
    "id": "MCQ-45",
    "page": 12,
-   "prompt": "<p>In <i>S</i>, light travels along <i>+</i><b><i>x</i></b><i>̂</i>. An observer frame moves along <i>+</i><b><i>x</i></b><i>̂</i>. The observer</p>",
+   "prompt": "<p>In <i>S</i>, light travels along <i>+</i><span class=\"fl-inline\">\\hat{\\mathbf{x}}</span>. An observer frame moves along <i>+</i><span class=\"fl-inline\">\\hat{\\mathbf{x}}</span>. The observer</p>",
    "choices": [
     "meets the wavefronts and sees a blueshift.",
     "chases the wavefronts and sees a redshift.",
