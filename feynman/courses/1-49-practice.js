@@ -632,25 +632,29 @@ Feynman.add('1-49', 'practice', {
    "id": "FRQ-05",
    "page": 15,
    "title": "Mode identification from nodes",
-   "prompt": "<p>A fixed string shows five loops at resonance. Its length is <i>1.50 m</i>, and the measured frequency is <i>250 Hz</i>.</p><p><b>(a) (3 points)</b> Identify mode number and interior nodes.</p><p><b>(b) (3 points)</b> Find the wavelength.</p><p><b>(c) (3 points)</b> Infer wave speed and fundamental frequency.</p><p><b>(d) (3 points)</b> Predict the effect of doubling length while preserving tension and density.</p>"
+   "prompt": "<p>A fixed string shows five loops at resonance. Its length is <i>1.50 m</i>, and the measured frequency is <i>250 Hz</i>.</p><p><b>(a) (3 points)</b> Identify mode number and interior nodes.</p><p><b>(b) (3 points)</b> Find the wavelength.</p><p><b>(c) (3 points)</b> Infer wave speed and fundamental frequency.</p><p><b>(d) (3 points)</b> Predict the effect of doubling length while preserving tension and density.</p>",
+   "section": "2"
   },
   {
    "id": "FRQ-06",
    "page": 15,
    "title": "Two-mode initial conditions",
-   "prompt": "<p>A fixed string has <span class=\"fl-inline\">y(x,0)=a\\sin(\\pi x/L)+b\\sin(2\\pi x/L)</span> and <span class=\"fl-inline\">\\partial_t y(x,0)=0</span>.</p><p><b>(a) (3 points)</b> Write the subsequent ideal motion.</p><p><b>(b) (3 points)</b> Verify both boundary conditions.</p><p><b>(c) (3 points)</b> Verify initial displacement and velocity.</p><p><b>(d) (3 points)</b> Describe when the whole shape first exactly repeats.</p>"
+   "prompt": "<p>An ideal uniform string of length <span class=\"fl-inline\">L</span> and wave speed <span class=\"fl-inline\">c</span> has fixed endpoints. At release <span class=\"fl-inline\">y(x,0)=a\\sin(\\pi x/L)+b\\sin(2\\pi x/L)</span> and <span class=\"fl-inline\">\\partial_t y(x,0)=0</span>. Assume both coefficients are nonzero.</p><p><b>(a) (3 points)</b> Write the subsequent ideal motion.</p><p><b>(b) (3 points)</b> Verify both boundary conditions.</p><p><b>(c) (3 points)</b> Verify initial displacement and velocity.</p><p><b>(d) (3 points)</b> Describe when the whole shape first exactly repeats.</p>",
+   "section": "2"
   },
   {
    "id": "FRQ-07",
    "page": 16,
    "title": "Orthogonal projection",
-   "prompt": "<p>On <i>0&lt;x&lt;L</i>, an initial shape <i>f(x)</i> is to be expanded as <i>f=Σ a<sub>n</sub>sin(nπ x/L)</i>.</p><p><b>(a) (3 points)</b> State the orthogonality integral.</p><p><b>(b) (3 points)</b> Derive the coefficient formula.</p><p><b>(c) (3 points)</b> Find <i>a<sub>1</sub>,a<sub>2</sub></i> for <i>f=3sin(π x/L)-2sin(2π x/L)</i>.</p><p><b>(d) (3 points)</b> Explain why endpoint samples alone cannot determine coefficients.</p>"
+   "prompt": "<p>On <span class=\"fl-inline\">0&lt;x&lt;L</span>, expand the initial displacement <span class=\"fl-inline\">f(x)</span> in a fixed-string sine series with coefficients <span class=\"fl-inline\">a_n</span>.</p><p><b>(a) (3 points)</b> State the orthogonality integral.</p><p><b>(b) (3 points)</b> Derive the coefficient formula.</p><p><b>(c) (3 points)</b> Find <i>a<sub>1</sub>,a<sub>2</sub></i> for <i>f=3sin(π x/L)-2sin(2π x/L)</i>.</p><p><b>(d) (3 points)</b> Explain why endpoint samples alone cannot determine coefficients.</p>",
+   "section": "2"
   },
   {
    "id": "FRQ-08",
    "page": 16,
    "title": "Rectangular membrane derivation",
-   "prompt": "<p>A membrane of sides <i>a,b</i> is fixed on all four edges and obeys <i>u<sub>tt</sub>=c<sup>2</sup>(u<sub>xx</sub>+u<sub>yy</sub>)</i>.</p><p><b>(a) (3 points)</b> Use separation to propose the spatial mode shape.</p><p><b>(b) (3 points)</b> Enforce all four boundaries.</p><p><b>(c) (3 points)</b> Derive <i>ω<sub>nm</sub></i>.</p><p><b>(d) (3 points)</b> Explain why the spectrum is generally nonharmonic.</p>"
+   "prompt": "<p>A uniform rectangular membrane occupies <span class=\"fl-inline\">0\\le x\\le a</span> and <span class=\"fl-inline\">0\\le y\\le b</span>. It is fixed on all four edges and obeys <span class=\"fl-inline\">u_{tt}=c^2(u_{xx}+u_{yy})</span>.</p><p><b>(a) (3 points)</b> Use separation to propose the spatial mode shape.</p><p><b>(b) (3 points)</b> Enforce all four boundaries.</p><p><b>(c) (3 points)</b> Derive <i>ω<sub>nm</sub></i>.</p><p><b>(d) (3 points)</b> Explain why the spectrum is generally nonharmonic.</p>",
+   "section": "3"
   },
   {
    "id": "FRQ-09",
