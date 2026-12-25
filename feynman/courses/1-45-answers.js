@@ -2,27 +2,27 @@ Feynman.add('1-45', 'answers', {
  "MCQ-01": {
   "answer": "C",
   "page": 3,
-  "why": "<p>Holding <i>y</i> fixed, the derivative of <i>x<sup>2</sup>y</i> is <i>2xy</i>, while <i>3y</i> contributes zero.</p><p><b>Diagnostic reasoning.</b> Write the held-fixed variable as a constant before differentiating. A partial derivative is an experimental instruction, not merely typography. For derivative questions, translate the subscript into a laboratory constraint and recompute the slope with the other variable frozen. A useful transfer test is to change the held-fixed variable and predict qualitatively why the measured response would differ.</p>",
+  "why": "<p>Hold <span class=\"fl-inline\">y</span> constant and factor it out. Only the square of <span class=\"fl-inline\">x</span> changes,</p><span class=\"fl-display\">f=y(x^2+3),\\qquad \\left(\\frac{\\partial f}{\\partial x}\\right)_y=2xy.</span><p>Changing the constraint gives a different slope. At fixed <span class=\"fl-inline\">x</span> the derivative with respect to <span class=\"fl-inline\">y</span> is <span class=\"fl-inline\">x^2+3</span>.</p>",
   "other": {
-   "A": "<p>This differentiates with respect to the wrong variable and also drops the factor multiplying the cubic-style term.</p>",
+   "A": "<p>This is exactly <span class=\"fl-inline\">(\\partial f/\\partial y)_x</span>. It changes the variable that was supposed to remain fixed.</p>",
    "B": "<p>The derivative of the separate term <i>3y</i> is zero when <i>y</i> is held fixed, so the added 3 is spurious.</p>",
-   "D": "<p>This treats the product and linear term as though both variables changed together rather than holding <i>y</i> fixed.</p>"
+   "D": "<p>The factor <span class=\"fl-inline\">y</span> remains in the derivative of <span class=\"fl-inline\">x^2y</span>. The separate constant <span class=\"fl-inline\">3y</span> contributes zero.</p>"
   }
  },
  "MCQ-02": {
   "answer": "B",
   "page": 3,
-  "why": "<p>The two contributions are <i>4(0.30)=1.20</i> and <i>(-2)(-0.20)=0.40</i>, totaling <i>1.60</i>.</p><p><b>Diagnostic reasoning.</b> Evaluate each directional contribution separately, including signs, then add them. The result is a first-order local approximation. For derivative questions, translate the subscript into a laboratory constraint and recompute the slope with the other variable frozen. A useful transfer test is to change the held-fixed variable and predict qualitatively why the measured response would differ.</p>",
+  "why": "<p>Evaluate both contributions to the local change. The negative <span class=\"fl-inline\">y</span> slope multiplies a negative step, so this contribution reinforces the <span class=\"fl-inline\">x</span> term,</p><span class=\"fl-display\">df=4(0.30)-2(-0.20)</span><span class=\"fl-display\">=1.20+0.40=1.60.</span><p>This predicts a finite change only to first order unless the function is linear over the displacement.</p>",
   "other": {
-   "A": "<p>This misses the positive contribution <i>(-2)(-0.20)=+0.40</i>.</p>",
-   "C": "<p>A negative result comes from losing the second negative sign in the <i>dy</i> term.</p>",
+   "A": "<p>The result <span class=\"fl-inline\">0.80</span> would follow from a positive <span class=\"fl-inline\">y</span> step. The stated step is negative.</p>",
+   "C": "<p>The result <span class=\"fl-inline\">-0.80</span> comes from reversing the <span class=\"fl-inline\">x</span> contribution. The positive <span class=\"fl-inline\">x</span> slope and step give <span class=\"fl-inline\">+1.20</span>.</p>",
    "D": "<p>This reverses the sign of both local contributions.</p>"
   }
  },
  "MCQ-03": {
   "answer": "D",
   "page": 3,
-  "why": "<p>At fixed volume there is no pressure-volume work, so reversible heat added equals <i>dU=C<sub>V</sub>dT</i>.</p><p><b>Diagnostic reasoning.</b> Use both the constraint and dimensions: heat capacity is energy per kelvin, and fixed volume removes boundary work. For derivative questions, translate the subscript into a laboratory constraint and recompute the slope with the other variable frozen. A useful transfer test is to change the held-fixed variable and predict qualitatively why the measured response would differ.</p>",
+  "why": "<p>The first law gives <span class=\"fl-inline\">\\delta Q=dU+P\\,dV</span> for reversible pressure–volume work. At fixed volume the work term vanishes. Thus heat added per kelvin is</p><span class=\"fl-display\">C_V=\\left(\\frac{\\partial U}{\\partial T}\\right)_V.</span><p>The corresponding constant-pressure heating experiment measures the temperature derivative of enthalpy instead.</p>",
   "other": {
    "A": "<p>This is a thermal pressure coefficient and has pressure-per-temperature units, not heat-capacity units.</p>",
    "B": "<p>This derivative is associated with constant-pressure heating and enthalpy, not constant-volume internal energy.</p>",
@@ -32,7 +32,7 @@ Feynman.add('1-45', 'answers', {
  "MCQ-04": {
   "answer": "A",
   "page": 4,
-  "why": "<p>For <i>P=nRT/V</i>, the thermal-pressure term equals <i>P</i>, so the difference vanishes.</p><p><b>Diagnostic reasoning.</b> The ideal-gas limit is a powerful sign check because its internal energy depends only on temperature. For derivative questions, translate the subscript into a laboratory constraint and recompute the slope with the other variable frozen. A useful transfer test is to change the held-fixed variable and predict qualitatively why the measured response would differ.</p>",
+  "why": "<p>At fixed volume the ideal-gas pressure is linear in absolute temperature, so <span class=\"fl-inline\">T(\\partial P/\\partial T)_V=TnR/V=P</span>. Subtract the actual pressure,</p><span class=\"fl-display\">\\left(\\frac{\\partial U}{\\partial V}\\right)_T=P-P=0.</span><p>Isothermal expansion can therefore transfer energy as work while leaving the internal energy unchanged.</p>",
   "other": {
    "B": "<p>This omits the subtractive pressure term in the thermodynamic identity.</p>",
    "C": "<p>This omits the heat required to keep the expansion isothermal.</p>",
@@ -42,7 +42,7 @@ Feynman.add('1-45', 'answers', {
  "MCQ-05": {
   "answer": "C",
   "page": 4,
-  "why": "<p>The <i>RT/(V-b)</i> terms cancel, leaving <i>a/V<sup>2</sup></i>.</p><p><b>Diagnostic reasoning.</b> Differentiate pressure with respect to temperature at fixed volume before substituting; do not differentiate every parameter. For derivative questions, translate the subscript into a laboratory constraint and recompute the slope with the other variable frozen. A useful transfer test is to change the held-fixed variable and predict qualitatively why the measured response would differ.</p>",
+  "why": "<p>At fixed <span class=\"fl-inline\">V</span> the attraction term is independent of <span class=\"fl-inline\">T</span>. Thus <span class=\"fl-inline\">T(\\partial P/\\partial T)_V=RT/(V-b)</span>. Subtract the entire equation of state,</p><span class=\"fl-display\">\\left(\\frac{\\partial U}{\\partial V}\\right)_T</span><span class=\"fl-display\">=\\frac{RT}{V-b}-\\left(\\frac{RT}{V-b}-\\frac a{V^2}\\right)</span><span class=\"fl-display\">=\\frac a{V^2}.</span><p>The excluded-volume term cancels. For <span class=\"fl-inline\">a&gt;0</span> separating the molecules increases internal energy at fixed temperature.</p>",
   "other": {
    "A": "<p>Attraction makes energy rise when molecules are separated, so the sign is positive for increasing volume.</p>",
    "B": "<p>This is the thermal-pressure term before subtracting the total pressure.</p>",
@@ -52,7 +52,7 @@ Feynman.add('1-45', 'answers', {
  "MCQ-06": {
   "answer": "B",
   "page": 4,
-  "why": "<p>The infinitesimal Carnot comparison gives exactly this reversible isothermal heat.</p><p><b>Diagnostic reasoning.</b> Equate the narrow Carnot loop's area to its efficiency times absorbed heat, then cancel the small temperature interval. For the internal-energy identity, compare the thermal-pressure term with the mechanical pressure and verify the ideal-gas cancellation. Recalculate once with the thermal coefficient equal to <i>P/T</i>; any nonzero ideal-gas remainder exposes a sign or algebra error.</p>",
+  "why": "<p>With <span class=\"fl-inline\">T</span> fixed, <span class=\"fl-inline\">dU=(\\partial U/\\partial V)_T\\,dV</span>. The reversible heat must also cover the expansion work,</p><span class=\"fl-display\">\\delta Q_{\\rm rev}=dU+P\\,dV</span><span class=\"fl-display\">=T\\left(\\frac{\\partial P}{\\partial T}\\right)_VdV.</span><p>For an ideal gas the coefficient reduces to <span class=\"fl-inline\">P</span>, consistent with <span class=\"fl-inline\">dU=0</span> on that isotherm.</p>",
   "other": {
    "A": "<p>This is neither the heat nor the work-by-system sign used here; it ignores the thermal response.</p>",
    "C": "<p>An isothermal path has <i>dT=0</i>, and <i>C<sub>V</sub>dT</i> is not the required heat.</p>",
@@ -62,7 +62,7 @@ Feynman.add('1-45', 'answers', {
  "MCQ-07": {
   "answer": "D",
   "page": 5,
-  "why": "<p>Pressure per kelvin times kelvin is pressure, matching <i>(∂ U/∂ V)<sub>T</sub></i>.</p><p><b>Diagnostic reasoning.</b> Dimensional agreement is a fast way to reconstruct the fundamental identity and detect missing factors. For the internal-energy identity, compare the thermal-pressure term with the mechanical pressure and verify the ideal-gas cancellation. Recalculate once with the thermal coefficient equal to <i>P/T</i>; any nonzero ideal-gas remainder exposes a sign or algebra error.</p>",
+  "why": "<p>The slope at fixed volume has units <span class=\"fl-inline\">\\mathrm{Pa/K}</span>. Multiplication by absolute temperature cancels kelvin and leaves pascals. This also matches the units of <span class=\"fl-inline\">(\\partial U/\\partial V)_T</span> because <span class=\"fl-inline\">1\\,\\mathrm{J/m^3}=1\\,\\mathrm{Pa}</span>.</p>",
   "other": {
    "A": "<p>An additional volume factor would be needed to obtain energy.</p>",
    "B": "<p>Multiplying the derivative by temperature cancels the per-kelvin unit.</p>",
@@ -72,7 +72,7 @@ Feynman.add('1-45', 'answers', {
  "MCQ-08": {
   "answer": "A",
   "page": 5,
-  "why": "<p>Equality of mixed partial derivatives follows from smoothness and underlies Maxwell relations.</p><p><b>Diagnostic reasoning.</b> Do not confuse equality of mixed second derivatives with equality of unrelated first derivatives. For the internal-energy identity, compare the thermal-pressure term with the mechanical pressure and verify the ideal-gas cancellation. Recalculate once with the thermal coefficient equal to <i>P/T</i>; any nonzero ideal-gas remainder exposes a sign or algebra error.</p>",
+  "why": "<p>Continuous second derivatives make the order of mixed differentiation immaterial. For example, differentiating <span class=\"fl-inline\">f=x^2y</span> first in <span class=\"fl-inline\">x</span> gives <span class=\"fl-inline\">2xy</span> and first in <span class=\"fl-inline\">y</span> gives <span class=\"fl-inline\">x^2</span>. Each remaining derivative gives <span class=\"fl-inline\">2x</span>. The same symmetry applied to thermodynamic potentials produces the Maxwell relations.</p>",
   "other": {
    "B": "<p>The first derivatives describe different directions and need not be equal.</p>",
    "C": "<p>A state function can change; exactness means endpoint independence, not zero change.</p>",
@@ -82,7 +82,7 @@ Feynman.add('1-45', 'answers', {
  "MCQ-09": {
   "answer": "B",
   "page": 5,
-  "why": "<p>Heat describes energy crossing a boundary during a process, so it depends on the route.</p><p><b>Diagnostic reasoning.</b> State functions have exact differentials and endpoint changes; heat and work are modes of transfer. For the internal-energy identity, compare the thermal-pressure term with the mechanical pressure and verify the ideal-gas cancellation. Recalculate once with the thermal coefficient equal to <i>P/T</i>; any nonzero ideal-gas remainder exposes a sign or algebra error.</p>",
+  "why": "<p>The endpoints determine <span class=\"fl-inline\">\\Delta U</span>. If two paths do different amounts of work, the first law requires their heat inputs to differ by the same amount,</p><span class=\"fl-display\">Q_1-Q_2=W_1-W_2.</span><p>Thus heat describes an energy transfer along a process. It cannot be read from the state alone.</p>",
   "other": {
    "A": "<p>Internal energy is fixed by the equilibrium state.</p>",
    "C": "<p>Enthalpy is the state-function combination <i>U+PV</i>.</p>",
@@ -92,7 +92,7 @@ Feynman.add('1-45', 'answers', {
  "MCQ-10": {
   "answer": "C",
   "page": 5,
-  "why": "<p>The near-parallelogram has pressure height <i>dP</i> and volume width <i>dV</i>, so their product is work.</p><p><b>Diagnostic reasoning.</b> On a pressure-volume graph, area has units of pressure times volume and therefore work. For the internal-energy identity, compare the thermal-pressure term with the mechanical pressure and verify the ideal-gas cancellation. Recalculate once with the thermal coefficient equal to <i>P/T</i>; any nonzero ideal-gas remainder exposes a sign or algebra error.</p>",
+  "why": "<p>Compare two nearby isotherms at the same volume. Their vertical separation is <span class=\"fl-inline\">dP=(\\partial P/\\partial T)_V\\,dT</span>. Multiplying by the volume span <span class=\"fl-inline\">dV</span> of the upper isothermal leg gives the leading enclosed area,</p><span class=\"fl-display\">W_{\\rm cycle}\\simeq dP\\,dV.</span><p>The adiabatic sides may be tilted. The area uses the separation at fixed volume, not the pressure change along a tilted side.</p>",
   "other": {
    "A": "<p>Pressure times temperature does not have work units.</p>",
    "B": "<p>Temperature times volume is not an energy.</p>",

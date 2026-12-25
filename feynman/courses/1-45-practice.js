@@ -3,90 +3,98 @@ Feynman.add('1-45', 'practice', {
   {
    "id": "MCQ-01",
    "page": 4,
-   "prompt": "<p>For <i>f(x,y)=x<sup>2</sup>y+3y</i>, what is <i>(∂ f/∂ x)<sub>y</sub></i>?</p>",
+   "prompt": "<p>For <span class=\"fl-inline\">f(x,y)=x^2y+3y</span>, what is <span class=\"fl-inline\">(\\partial f/\\partial x)_y</span>?</p>",
    "choices": [
-    "<i>x<sup>2</sup>+3</i>",
-    "<i>2xy+3</i>",
-    "<i>2xy</i>",
-    "<i>2x+3y</i>"
-   ]
+    "<span class=\"fl-inline\">x^2+3</span>",
+    "<span class=\"fl-inline\">2xy+3</span>",
+    "<span class=\"fl-inline\">2xy</span>",
+    "<span class=\"fl-inline\">2x+3y</span>"
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-02",
    "page": 4,
-   "prompt": "<p>At a state, <i>df=4 dx-2 dy</i>. If <i>dx=0.30</i> and <i>dy=-0.20</i>, the linear estimate of <i>df</i> is</p>",
+   "prompt": "<p>At a state, <span class=\"fl-inline\">df=4\\,dx-2\\,dy</span>. For <span class=\"fl-inline\">dx=0.30</span> and <span class=\"fl-inline\">dy=-0.20</span>, what is the linear estimate of the change in <span class=\"fl-inline\">f</span>?</p>",
    "choices": [
     "<i>0.80</i>",
     "<i>1.60</i>",
     "<i>-0.80</i>",
     "<i>-1.60</i>"
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-03",
    "page": 4,
-   "prompt": "<p>For a simple compressible system, which equality defines the constant-volume heat capacity in this chapter?</p>",
+   "prompt": "<p>For a fixed amount of a simple compressible substance with only pressure–volume work, which equality defines its constant-volume heat capacity?</p>",
    "choices": [
-    "<i>C<sub>V</sub>=(∂ P/∂ T)<sub>V</sub></i>",
-    "<i>C<sub>V</sub>=(∂ H/∂ T)<sub>P</sub></i>",
-    "<i>C<sub>V</sub>=(∂ U/∂ V)<sub>T</sub></i>",
-    "<i>C<sub>V</sub>=(∂ U/∂ T)<sub>V</sub></i>"
-   ]
+    "<span class=\"fl-inline\">C_V=(\\partial P/\\partial T)_V</span>",
+    "<span class=\"fl-inline\">C_V=(\\partial H/\\partial T)_P</span>",
+    "<span class=\"fl-inline\">C_V=(\\partial U/\\partial V)_T</span>",
+    "<span class=\"fl-inline\">C_V=(\\partial U/\\partial T)_V</span>"
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-04",
    "page": 4,
-   "prompt": "<p>For an ideal gas, the identity <i>(∂ U/∂ V)<sub>T</sub>=T(∂ P/∂ T)<sub>V</sub>-P</i> gives</p>",
+   "prompt": "<p>For an ideal gas, what follows from <span class=\"fl-inline\">(\\partial U/\\partial V)_T=T(\\partial P/\\partial T)_V-P</span>?</p>",
    "choices": [
-    "<i>(∂ U/∂ V)<sub>T</sub>=0</i>",
-    "<i>(∂ U/∂ V)<sub>T</sub>=P</i>",
-    "<i>(∂ U/∂ V)<sub>T</sub>=-P</i>",
-    "<i>(∂ U/∂ V)<sub>T</sub>=RT</i>"
-   ]
+    "<span class=\"fl-inline\">(\\partial U/\\partial V)_T=0</span>",
+    "<span class=\"fl-inline\">(\\partial U/\\partial V)_T=P</span>",
+    "<span class=\"fl-inline\">(\\partial U/\\partial V)_T=-P</span>",
+    "<span class=\"fl-inline\">(\\partial U/\\partial V)_T=RT</span>"
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-05",
    "page": 5,
-   "prompt": "<p>One mole obeys <i>P=RT/(V-b)-a/V<sup>2</sup></i>. What does the thermodynamic identity imply?</p>",
+   "prompt": "<p>One mole obeys <span class=\"fl-inline\">P=RT/(V-b)-a/V^2</span> with constants <span class=\"fl-inline\">a</span> and <span class=\"fl-inline\">b</span>. Which internal-energy derivative follows?</p>",
    "choices": [
-    "<i>(∂ U/∂ V)<sub>T</sub>=-a/V<sup>2</sup></i>",
-    "<i>(∂ U/∂ V)<sub>T</sub>=RT/(V-b)</i>",
-    "<i>(∂ U/∂ V)<sub>T</sub>=a/V<sup>2</sup></i>",
-    "<i>(∂ U/∂ V)<sub>T</sub>=bP/V</i>"
-   ]
+    "<span class=\"fl-inline\">(\\partial U/\\partial V)_T=-a/V^2</span>",
+    "<span class=\"fl-inline\">(\\partial U/\\partial V)_T=RT/(V-b)</span>",
+    "<span class=\"fl-inline\">(\\partial U/\\partial V)_T=a/V^2</span>",
+    "<span class=\"fl-inline\">(\\partial U/\\partial V)_T=bP/V</span>"
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-06",
    "page": 5,
-   "prompt": "<p>During a reversible isothermal change, the heat required per small volume increase is</p>",
+   "prompt": "<p>A simple compressible system undergoes a reversible isothermal expansion by <span class=\"fl-inline\">dV</span> with only pressure–volume work. What is the heat supplied?</p>",
    "choices": [
-    "<i>-P dV</i>",
-    "<i>T(∂ P/∂ T)<sub>V</sub>dV</i>",
-    "<i>C<sub>V</sub>dT</i>",
-    "<i>(∂ U/∂ V)<sub>T</sub>dT</i>"
-   ]
+    "<span class=\"fl-inline\">-P\\,dV</span>",
+    "<span class=\"fl-inline\">T(\\partial P/\\partial T)_V\\,dV</span>",
+    "<span class=\"fl-inline\">C_V\\,dT</span>",
+    "<span class=\"fl-inline\">(\\partial U/\\partial V)_T\\,dT</span>"
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-07",
    "page": 5,
-   "prompt": "<p>What are the dimensions of <i>T(∂ P/∂ T)<sub>V</sub></i>?</p>",
+   "prompt": "<p>What are the dimensions of <span class=\"fl-inline\">T(\\partial P/\\partial T)_V</span>?</p>",
    "choices": [
     "energy",
     "energy per temperature",
     "volume per temperature",
     "pressure"
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-08",
    "page": 5,
-   "prompt": "<p>For a smooth state function <i>f(x,y)</i>, which statement is generally valid where the required derivatives are continuous?</p>",
+   "prompt": "<p>For a state function <span class=\"fl-inline\">f(x,y)</span> with continuous second partial derivatives, which statement must hold?</p>",
    "choices": [
-    "<i>∂<sup>2</sup>f/∂ x∂ y=∂<sup>2</sup>f/∂ y∂ x</i>",
-    "<i>(∂ f/∂ x)<sub>y</sub>=(∂ f/∂ y)<sub>x</sub></i>",
-    "<i>df=0</i> on every path",
-    "<i>f</i> must be linear"
-   ]
+    "<span class=\"fl-inline\">\\partial^2 f/\\partial x\\partial y=\\partial^2 f/\\partial y\\partial x</span>",
+    "<span class=\"fl-inline\">(\\partial f/\\partial x)_y=(\\partial f/\\partial y)_x</span>",
+    "<span class=\"fl-inline\">df=0</span> on every path",
+    "<span class=\"fl-inline\">f</span> must be linear"
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-09",
@@ -97,18 +105,20 @@ Feynman.add('1-45', 'practice', {
     "heat transferred <i>Q</i>",
     "enthalpy <i>H</i>",
     "entropy <i>S</i>"
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-10",
    "page": 6,
-   "prompt": "<p>In the infinitesimal Carnot construction, the area of the narrow pressure-volume loop is approximately</p>",
+   "prompt": "<p>In a tiny clockwise Carnot loop, nearby isotherms are separated vertically by <span class=\"fl-inline\">dP</span> at the same volume. The upper isothermal leg spans <span class=\"fl-inline\">dV</span>. Which product gives the leading work output?</p>",
    "choices": [
-    "<i>P dT</i>",
-    "<i>T dV</i>",
-    "<i>dP dV</i>",
-    "<i>C<sub>V</sub> dT</i>"
-   ]
+    "<span class=\"fl-inline\">P\\,dT</span>",
+    "<span class=\"fl-inline\">T\\,dV</span>",
+    "<span class=\"fl-inline\">dP\\,dV</span>",
+    "<span class=\"fl-inline\">C_V\\,dT</span>"
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-11",
