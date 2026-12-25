@@ -287,6 +287,12 @@ Feynman.add('2-03', 'lessons', [
     "answer": "<p><b>Answer.</b> No. The orientation pair is inconsistent. Reversing the normal requires reversing positive boundary traversal; otherwise one side changes sign and the equality is misapplied.</p>"
    },
    {
+    "kind": "check",
+    "heading": "Which proof survives?",
+    "body": "<p>A disk and a dome share a circular rim. A field is smooth near both surfaces but undefined at one point strictly between them. For a common rim direction, must the fluxes of its curl agree?</p>",
+    "answer": "<p>Yes. Stokes’ theorem on each surface gives the same line integral around the rim. The missing point is off both surfaces. It prevents applying the divergence theorem directly to the entire volume between them. If the point were on the disk, cutting it out would introduce an extra boundary circle.</p>"
+   },
+   {
     "body": "<p>Stokes's theorem does not say curl flux through every open surface is zero. It says that flux equals circulation on that surface's boundary. A surface with no boundary, under smooth conditions, has zero total curl flux.</p>",
     "heading": "Misconception clinic",
     "kind": "alert"
@@ -330,10 +336,21 @@ Feynman.add('2-03', 'lessons', [
     "kind": "example"
    },
    {
+    "kind": "example",
+    "heading": "Worked Example 14A - A missing point in space",
+    "body": "<p><b>Problem.</b> In three-dimensional space with the origin removed, let <span class=\"fl-inline\">\\mathbf A=\\hat{\\mathbf r}/r^2</span>. Can the field be the gradient of a single-valued scalar? Can it be the curl of one smooth vector potential everywhere in this region?</p><p><b>Solution.</b> Start with the radial derivative of <span class=\"fl-inline\">-1/r</span>. For every allowed radius,</p><span class=\"fl-display\">\\nabla\\!\\left(-\\frac1r\\right)=\\frac{\\hat{\\mathbf r}}{r^2}=\\mathbf A.</span><p>So a global scalar potential exists. A loop in space can slide around a missing point, unlike a loop confined to a plane around a puncture.</p><p>Now surround the origin with a sphere of radius <span class=\"fl-inline\">R</span>. The flux is</p><span class=\"fl-display\">\\oint_{S_R}\\mathbf A\\cdot d\\mathbf a=\\frac{4\\pi R^2}{R^2}=4\\pi.</span><p>Suppose <span class=\"fl-inline\">\\mathbf A=\\nabla\\times\\mathbf C</span> with <span class=\"fl-inline\">\\mathbf C</span> smooth everywhere on that sphere. Split the sphere into hemispheres. Stokes’ theorem gives opposite circulations around the shared equator, so their fluxes would sum to zero. The measured <span class=\"fl-inline\">4\\pi</span> rules out that global vector potential.</p><p>The divergence theorem agrees. The field has zero divergence throughout any shell with positive inner radius, where the inward-facing boundary contributes <span class=\"fl-inline\">-4\\pi</span>.</p>"
+   },
+   {
     "body": "<p>If the divergence of a smooth field vanishes in a whole ball, must the flux through a flat disk in that ball vanish? How does the answer change for the boundary of the ball?</p>",
     "heading": "Concept Check 7",
     "kind": "check",
     "answer": "<p>A uniform field normal to the disk gives nonzero flux through it. On the closed sphere the incoming and outgoing fluxes cancel. The divergence theorem applies because the field is defined throughout the enclosed ball.</p>"
+   },
+   {
+    "kind": "check",
+    "heading": "Moving the sphere",
+    "body": "<p>Move the sphere in the preceding example so that the origin lies strictly outside it. What happens to the flux, and which step of the calculation changes?</p>",
+    "answer": "<p>The field is now smooth throughout the entire ball. Its divergence is zero there, so the net outward flux is zero. The field is no longer everywhere normal to the sphere with a constant magnitude. Multiplying the area by <span class=\"fl-inline\">1/R^2</span> would use the wrong center.</p>"
    },
    {
     "body": "<p>The words 'curl-free' and 'divergence-free' are not synonyms. One concerns loop circulation and scalar potentials; the other concerns closed flux and vector potentials. A field can satisfy either, both, or neither.</p>",
@@ -379,10 +396,10 @@ Feynman.add('2-03', 'lessons', [
     "kind": "example"
    },
    {
-    "body": "<p>Which theorem converts a known curl over a surface into a boundary measurement?</p>",
+    "body": "<p>Which theorem turns a known curl on a surface into a boundary measurement? If the upward curl component is <span class=\"fl-inline\">3\\,\\mathrm{s^{-1}}</span> on a horizontal disk of radius <span class=\"fl-inline\">2\\,\\mathrm m</span>, what is the clockwise circulation as seen from above?</p>",
     "heading": "Concept Check 8",
     "kind": "check",
-    "answer": "<p><b>Answer.</b> Stokes's theorem. The surface normal and boundary direction must obey the right-hand convention.</p>"
+    "answer": "<p>Stokes’ theorem pairs clockwise travel as seen from above with the downward normal. The curl component along that normal is <span class=\"fl-inline\">-3\\,\\mathrm{s^{-1}}</span>. The disk area is <span class=\"fl-inline\">4\\pi\\,\\mathrm{m^2}</span>, giving</p><span class=\"fl-display\">\\Gamma=-12\\pi\\,\\mathrm{m^2/s}.</span><p>Traversing the rim in the opposite direction would reverse this sign.</p>"
    },
    {
     "body": "<p>Integral theorems are not merely tricks for special symmetric problems. They express the equivalence between local and global field laws. Symmetry determines whether they also provide an easy numerical solution.</p>",
