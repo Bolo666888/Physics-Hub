@@ -674,31 +674,36 @@ Feynman.add('2-35', 'practice', {
    "id": "FRQ-11",
    "page": 16,
    "title": "Classical versus spin-half response",
-   "prompt": "<p>Compare freely oriented classical fixed moments with quantum spin-half moments in a weak field.</p><p><b>(a) (3 points)</b> Identify the physical system, state the controlling principle, and declare the sign and field conventions.</p><p><b>(b) (3 points)</b> Develop the quantitative relation from the stated assumptions and show the main reasoning steps.</p><p><b>(c) (3 points)</b> Apply the result, interpret the observation, and test a unit, sign, or limiting case.</p><p><b>(d) (3 points)</b> Change one condition, predict the effect, and identify a diagnostic or limitation.</p>"
+   "prompt": "<p>Compare independent classical moments of fixed length <span class=\"fl-inline\">\\mu</span> with quantum spin-half moments whose largest field projection is <span class=\"fl-inline\">\\mu</span>. Use density <span class=\"fl-inline\">N</span>, <span class=\"fl-inline\">x=\\mu B/(k_BT)\\ll1</span> and a common temperature.</p><p><b>(a) (3 points)</b> Write the two zero-field distributions of <span class=\"fl-inline\">u=\\mu_z/\\mu</span>.</p><p><b>(b) (3 points)</b> Calculate their weak-field mean moments from the linearized Boltzmann weight.</p><p><b>(c) (3 points)</b> Explain the numerical difference and the common temperature law.</p><p><b>(d) (3 points)</b> How does the discrete result generalize to angular momentum <span class=\"fl-inline\">j&gt;0</span> with maximum projection <span class=\"fl-inline\">\\mu</span>?</p>",
+   "section": "4"
   },
   {
    "id": "FRQ-12",
    "page": 16,
    "title": "Population imbalance",
-   "prompt": "<p>A sample has total number density <i>N</i> and spin-half energies separated by <i>2μ B</i>.</p><p><b>(a) (3 points)</b> Identify the physical system, state the controlling principle, and declare the sign and field conventions.</p><p><b>(b) (3 points)</b> Develop the quantitative relation from the stated assumptions and show the main reasoning steps.</p><p><b>(c) (3 points)</b> Apply the result, interpret the observation, and test a unit, sign, or limiting case.</p><p><b>(d) (3 points)</b> Change one condition, predict the effect, and identify a diagnostic or limitation.</p>"
+   "prompt": "<p>A sample of number density <span class=\"fl-inline\">N</span> has independent spin-half moments with energies <span class=\"fl-inline\">-\\mu B</span> and <span class=\"fl-inline\">+\\mu B</span> for positive <span class=\"fl-inline\">B</span>. Let <span class=\"fl-inline\">\\mu B/(k_BT)=\\ln 2</span>.</p><p><b>(a) (3 points)</b> Write the normalized lower and upper population densities.</p><p><b>(b) (3 points)</b> Evaluate their difference and the magnetization for the stated ratio.</p><p><b>(c) (3 points)</b> Examine zero field and the low-temperature limit at fixed positive field.</p><p><b>(d) (3 points)</b> What could change if the moments interact strongly?</p>",
+   "section": "4"
   },
   {
    "id": "FRQ-13",
    "page": 16,
    "title": "Susceptibility convention audit",
-   "prompt": "<p>One paper quotes <i>M/B</i>; another quotes the SI quantity <i>M/H</i>.</p><p><b>(a) (3 points)</b> Identify the physical system, state the controlling principle, and declare the sign and field conventions.</p><p><b>(b) (3 points)</b> Develop the quantitative relation from the stated assumptions and show the main reasoning steps.</p><p><b>(c) (3 points)</b> Apply the result, interpret the observation, and test a unit, sign, or limiting case.</p><p><b>(d) (3 points)</b> Change one condition, predict the effect, and identify a diagnostic or limitation.</p>"
+   "prompt": "<p>One measurement reports <span class=\"fl-inline\">s=M/B</span> and another reports <span class=\"fl-inline\">\\chi_m=M/H</span>. Assume SI units and first use uniform internal fields collinear with <span class=\"fl-inline\">\\mathbf M</span>.</p><p><b>(a) (3 points)</b> Give units for both ratios.</p><p><b>(b) (3 points)</b> Derive an exact conversion and its weak-response limit.</p><p><b>(c) (3 points)</b> Convert <span class=\"fl-inline\">s=40\\,\\mathrm{A/(m\\,T)}</span> using <span class=\"fl-inline\">\\mu_0\\simeq4\\pi\\times10^{-7}\\,\\mathrm{H/m}</span>.</p><p><b>(d) (3 points)</b> What changes if a paper uses the applied field of an ellipsoidal sample with demagnetizing factor <span class=\"fl-inline\">D</span>?</p>",
+   "section": "4"
   },
   {
    "id": "FRQ-14",
    "page": 17,
    "title": "Saturation estimate",
-   "prompt": "<p>A known number density and microscopic moment are given for an independent spin-half solid.</p><p><b>(a) (3 points)</b> Identify the physical system, state the controlling principle, and declare the sign and field conventions.</p><p><b>(b) (3 points)</b> Develop the quantitative relation from the stated assumptions and show the main reasoning steps.</p><p><b>(c) (3 points)</b> Apply the result, interpret the observation, and test a unit, sign, or limiting case.</p><p><b>(d) (3 points)</b> Change one condition, predict the effect, and identify a diagnostic or limitation.</p>"
+   "prompt": "<p>Independent spin-half sites have density <span class=\"fl-inline\">N=2.0\\times10^{28}\\,\\mathrm{m^{-3}}</span> and projections <span class=\"fl-inline\">\\pm\\mu</span> with <span class=\"fl-inline\">\\mu=9.27\\times10^{-24}\\,\\mathrm{J/T}</span>. Use <span class=\"fl-inline\">B=2.0\\,\\mathrm T</span>, <span class=\"fl-inline\">T=2.0\\,\\mathrm K</span> and <span class=\"fl-inline\">k_B=1.381\\times10^{-23}\\,\\mathrm{J/K}</span>.</p><p><b>(a) (3 points)</b> Calculate the saturation magnetization.</p><p><b>(b) (3 points)</b> Evaluate the thermal parameter and actual magnetization.</p><p><b>(c) (3 points)</b> Check the units, bound and reliability of the weak-field estimate.</p><p><b>(d) (3 points)</b> If only one site in four carries this moment, find the two new magnetizations.</p>",
+   "section": "4"
   },
   {
    "id": "FRQ-15",
    "page": 17,
    "title": "Magnetic refrigeration cycle",
-   "prompt": "<p>A paramagnetic salt is cooled by a bath, magnetized, isolated, and demagnetized.</p><p><b>(a) (3 points)</b> Identify the physical system, state the controlling principle, and declare the sign and field conventions.</p><p><b>(b) (3 points)</b> Develop the quantitative relation from the stated assumptions and show the main reasoning steps.</p><p><b>(c) (3 points)</b> Apply the result, interpret the observation, and test a unit, sign, or limiting case.</p><p><b>(d) (3 points)</b> Change one condition, predict the effect, and identify a diagnostic or limitation.</p>"
+   "prompt": "<p>A paramagnetic salt is cooled by a bath, magnetized, isolated and then demagnetized. Assume an internally equilibrated reversible sweep.</p><p><b>(a) (3 points)</b> Explain why the first field change occurs while the salt is connected to the bath.</p><p><b>(b) (3 points)</b> Track the spin, lattice and total entropy changes during the isolated reduction.</p><p><b>(c) (3 points)</b> Derive the approximate field-to-temperature law and state when it holds.</p><p><b>(d) (3 points)</b> Predict what goes wrong if the thermal connections are reversed or if heat leaks in.</p>",
+   "section": "5"
   },
   {
    "id": "FRQ-16",
