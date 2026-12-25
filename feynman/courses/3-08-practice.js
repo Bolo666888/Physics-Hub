@@ -709,19 +709,22 @@ Feynman.add('3-08', 'practice', {
    "id": "FRQ-16",
    "page": 18,
    "title": "Localized ammonia evolution",
-   "prompt": "<p>At <i>t=0</i>, the molecule is prepared in localized state <i>|1</i>⟩.</p><p><b>(a) (3 points)</b> Resolve the initial <i>|1</i>⟩ preparation into <i>|s</i>⟩<i>,|a</i>⟩ and state the closed-doublet assumption.</p><p><b>(b) (3 points)</b> Resolve the localized preparation into energy states, evolve, and recombine.</p><p><b>(c) (3 points)</b> Calculate <i>P<sub>1</sub>(t)</i> and <i>P<sub>2</sub>(t)</i>, verify normalization, and find the first complete-transfer time.</p><p><b>(d) (3 points)</b> Insert complete energy-basis dephasing and derive the resulting time-independent localized probabilities.</p>"
+   "prompt": "<p>At <i>t=0</i>, the molecule is prepared in localized state <i>|1</i>⟩.</p><p><b>(a) (3 points)</b> Resolve the initial <i>|1</i>⟩ preparation into <i>|s</i>⟩<i>,|a</i>⟩ and state the closed-doublet assumption.</p><p><b>(b) (3 points)</b> Resolve the localized preparation into energy states, evolve, and recombine.</p><p><b>(c) (3 points)</b> Calculate <i>P<sub>1</sub>(t)</i> and <i>P<sub>2</sub>(t)</i>, verify normalization, and find the first complete-transfer time.</p><p><b>(d) (3 points)</b> Insert complete energy-basis dephasing and derive the resulting time-independent localized probabilities.</p>",
+   "section": "6"
   },
   {
    "id": "FRQ-17",
    "page": 18,
    "title": "Detuned two-state Hamiltonian",
-   "prompt": "<p>The localized ammonia energies become <i>E<sub>0</sub>+ε</i> and <i>E<sub>0</sub>-ε</i>, while coupling remains (-A).</p><p><b>(a) (3 points)</b> Write the localized-basis Hamiltonian and identify its common energy, diagonal detuning, and tunneling coupling.</p><p><b>(b) (3 points)</b> Solve the characteristic quadratic and derive a normalized eigenvector ratio.</p><p><b>(c) (3 points)</b> Compare zero detuning with <i>|ε|&gt;&gt; A</i>, quantifying the gap and localization trend.</p><p><b>(d) (3 points)</b> Reverse <i>ε</i>, identify which localized weights swap, and prove the eigenvalue gap is unchanged.</p>"
+   "prompt": "<p>The localized ammonia energies become <i>E<sub>0</sub>+ε</i> and <i>E<sub>0</sub>-ε</i>, while coupling remains (-A).</p><p><b>(a) (3 points)</b> Write the localized-basis Hamiltonian and identify its common energy, diagonal detuning, and tunneling coupling.</p><p><b>(b) (3 points)</b> Solve the characteristic quadratic and derive a normalized eigenvector ratio.</p><p><b>(c) (3 points)</b> Compare zero detuning with <i>|ε|&gt;&gt; A</i>, quantifying the gap and localization trend.</p><p><b>(d) (3 points)</b> Reverse <i>ε</i>, identify which localized weights swap, and prove the eigenvalue gap is unchanged.</p>",
+   "section": "6"
   },
   {
    "id": "FRQ-18",
    "page": 18,
    "title": "Matrix-element measurement logic",
-   "prompt": "<p>A student interprets <i>|H<sub>12</sub>|<sup>2</sup></i> as an instantaneous transition probability.</p><p><b>(a) (3 points)</b> Separate the energy-valued element <i>H<sub>12</sub></i>, the dimensionless propagator element <i>U<sub>12</sub></i>, and the detector probability.</p><p><b>(b) (3 points)</b> Expand the short-time propagator through the order required by unitarity.</p><p><b>(c) (3 points)</b> Use units and the <i>Δ t→0</i> limit to show why <i>|H<sub>12</sub>|<sup>2</sup></i> alone cannot be a probability.</p><p><b>(d) (3 points)</b> Add one intermediate state coupled to both endpoints and write the coherent second-order path sum.</p>"
+   "prompt": "<p>A student interprets <i>|H<sub>12</sub>|<sup>2</sup></i> as an instantaneous transition probability.</p><p><b>(a) (3 points)</b> Separate the energy-valued element <i>H<sub>12</sub></i>, the dimensionless propagator element <i>U<sub>12</sub></i>, and the detector probability.</p><p><b>(b) (3 points)</b> Expand the short-time propagator through the order required by unitarity.</p><p><b>(c) (3 points)</b> Use units and the <i>Δ t→0</i> limit to show why <i>|H<sub>12</sub>|<sup>2</sup></i> alone cannot be a probability.</p><p><b>(d) (3 points)</b> Add one intermediate state coupled to both endpoints and write the coherent second-order path sum.</p>",
+   "section": "5"
   },
   {
    "id": "FRQ-19",
