@@ -63,7 +63,7 @@ Feynman.add('2-25', 'lessons', [
     "body": "<p><b>Question.</b> Can a spacelike interval become timelike after a boost?</p>",
     "heading": "Concept Check 2",
     "kind": "check",
-    "answer": "<p><b>Answer.</b> No. The value and therefore the sign of the Minkowski interval are Lorentz invariant.</p>"
+    "answer": "<p><b>Answer.</b> No. With the <span class=\"fl-inline\">+---</span> convention a spacelike interval has <span class=\"fl-inline\">s^2=c^2\\Delta t^2-|\\Delta\\mathbf x|^2&lt;0</span>. For example, two simultaneous events separated by <span class=\"fl-inline\">L</span> along the boost have <span class=\"fl-inline\">\\Delta x'=\\gamma L</span> and <span class=\"fl-inline\">c\\Delta t'=-\\gamma\\beta L</span>. Therefore</p><span class=\"fl-display\">s'^2=\\gamma^2(\\beta^2-1)L^2=-L^2.</span><p>The two events are no longer simultaneous for a nonzero boost. The interval and its spacelike character are unchanged.</p>"
    }
   ]
  },
@@ -97,7 +97,7 @@ Feynman.add('2-25', 'lessons', [
     "body": "<p><b>Question.</b> Why does the four-gradient carry spatial minus signs when its index is raised?</p>",
     "heading": "Concept Check 3",
     "kind": "check",
-    "answer": "<p><b>Answer.</b> The <i>+---</i> metric changes the sign of spatial components. Index placement records this metric action.</p>"
+    "answer": "<p><b>Answer.</b> With <span class=\"fl-inline\">x^0=ct</span>, the derivative with a lower index is <span class=\"fl-inline\">\\partial_\\mu=(c^{-1}\\partial_t,\\nabla)</span>. Raising the index multiplies by the metric with diagonal entries <span class=\"fl-inline\">(1,-1,-1,-1)</span>.</p><span class=\"fl-display\">\\partial^\\mu=g^{\\mu\\nu}\\partial_\\nu=(c^{-1}\\partial_t,-\\nabla).</span><p>Contract the two derivatives to check the signs. The result is the wave operator <span class=\"fl-inline\">c^{-2}\\partial_t^2-\\nabla^2</span>.</p>"
    }
   ]
  },
@@ -196,10 +196,10 @@ Feynman.add('2-25', 'lessons', [
     "kind": "example"
    },
    {
-    "body": "<p><b>Question.</b> Does covariance mean all observers measure identical <b><i>E</i></b> and <b><i>B</i></b>?</p>",
+    "body": "<p><b>Question.</b> Does covariance mean all observers measure identical <span class=\"fl-inline\">\\mathbf E</span> and <span class=\"fl-inline\">\\mathbf B</span>?</p>",
     "heading": "Concept Check 6",
     "kind": "check",
-    "answer": "<p><b>Answer.</b> No. Field components mix under boosts. Covariance means the transformed quantities satisfy equations of the same form.</p>"
+    "answer": "<p><b>Answer.</b> No. For instance, a charge at rest produces a purely electric field in its own frame. An observer moving transversely to that field also sees a magnetic field. Maxwell's equations have the same form when the fields, sources and coordinates are all transformed consistently. A scalar such as <span class=\"fl-inline\">E^2-c^2B^2</span> has the same value at the same event in both frames.</p>"
    }
   ]
  },
