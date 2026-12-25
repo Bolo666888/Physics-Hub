@@ -431,17 +431,17 @@ Feynman.add('2-29', 'lessons', [
     "kind": "example"
    },
    {
-    "body": "<p><b>Problem.</b> Near the axis, axial field varies as <i>E<sub>z</sub>(z)</i>. Find leading radial field.</p><p><b>Plan.</b> Apply cylindrical divergence in charge-free space.</p><p><b>Solution.</b> <i>E<sub>r</sub>=-(r/2)dE<sub>z</sub>/dz</i>.</p><p><b>Interpretation.</b> Axial variation necessarily produces transverse fringe field.</p><p><b>Verification.</b> The field vanishes at <i>r=0</i>.</p><p><b>Extension.</b> Predict the sign at an increasing axial field.</p>",
+    "body": "<p><b>Problem.</b> In a charge-free axisymmetric lens the on-axis field is <span class=\"fl-inline\">E_z(z)</span>. Find the leading radial field and its sign where <span class=\"fl-inline\">E_z</span> increases with <span class=\"fl-inline\">z</span>.</p><p><b>Solution.</b> Smooth symmetry gives <span class=\"fl-inline\">E_r=C(z)r</span> to leading order. Substitution into Gauss’s law in cylindrical coordinates yields</p><span class=\"fl-display\">\\frac1r\\partial_r(rE_r)+\\partial_z E_z=0,\\qquad 2C+\\frac{dE_z}{dz}=0.</span><span class=\"fl-display\">E_r\\simeq-\\frac r2\\frac{dE_z}{dz}.</span><p><b>Check.</b> The field vanishes on the axis and points inward off axis where <span class=\"fl-inline\">dE_z/dz&gt;0</span>. The force there points outward for an electron because its charge is negative.</p>",
     "heading": "Worked Example 4 - Paraxial electrostatic fringe",
     "kind": "example"
    },
    {
-    "body": "<p><b>Problem.</b> A localized solenoid lens has its current reversed.</p><p><b>Plan.</b> Track both stages of the Lorentz force.</p><p><b>Solution.</b> Azimuthal rotation reverses, but the second force also reverses, leaving leading radial focusing inward.</p><p><b>Interpretation.</b> Focusing strength is even in field polarity.</p><p><b>Verification.</b> It scales with <i>B<sub>z</sub><sup>2</sup></i>.</p><p><b>Extension.</b> Explain what observable still changes sign.</p>",
+    "body": "<p><b>Problem.</b> Reverse the current in a localized solenoid lens. Which observable changes sign and what happens to focusing?</p><p><b>Solution.</b> For a paraxial ray entering without azimuthal momentum, integrate the fringe force <span class=\"fl-inline\">qv_zB_r</span> at nearly fixed <span class=\"fl-inline\">r</span> from a field-free region.</p><span class=\"fl-display\">p_\\phi\\simeq q\\int B_r\\,dz\\simeq-\\frac{qr}{2}B_z.</span><p>The acquired azimuthal motion reverses with <span class=\"fl-inline\">B_z</span>. Its radial Lorentz force contains a second field factor,</p><span class=\"fl-display\">F_r=qv_\\phi B_z\\simeq-\\frac{q^2rB_z^2}{2\\gamma m}.</span><p><b>Check.</b> The image rotation reverses. The leading focusing strength depends on <span class=\"fl-inline\">\\int B_z^2\\,dz</span> and stays the same. The force above is the radial component of the magnetic force, before accounting for the rotation of the cylindrical basis.</p>",
     "heading": "Worked Example 5 - Magnetic-lens polarity reversal",
     "kind": "example"
    },
    {
-    "body": "<p><b>Problem.</b> Use <i>δ=A/θ+C<sub>s</sub>θ<sup>3</sup></i> as a schematic resolution model.</p><p><b>Plan.</b> Differentiate with respect to angle.</p><p><b>Solution.</b> The optimum satisfies <i>A/θ<sup>2</sup>=3C<sub>s</sub>θ<sup>2</sup></i>, so <i>θ<sub>opt</sub>=(A/3C<sub>s</sub>)<sup>1/4</sup></i>.</p><p><b>Interpretation.</b> Maximum aperture is not automatically best.</p><p><b>Verification.</b> Both limiting angles give large blur.</p><p><b>Extension.</b> Add a chromatic term.</p>",
+    "body": "<p><b>Problem.</b> A schematic blur is <span class=\"fl-inline\">\\delta=A/\\theta+C_s\\theta^3</span> with <span class=\"fl-inline\">A,C_s&gt;0</span>. Find the best aperture semi-angle and the effect of an added chromatic term <span class=\"fl-inline\">b\\theta</span>.</p><p><b>Solution.</b> At small angles diffraction dominates. At large angles spherical aberration dominates. Set the slope to zero between them.</p><span class=\"fl-display\">-\\frac{A}{\\theta^2}+3C_s\\theta^2=0,\\qquad \\theta_*=\\left(\\frac{A}{3C_s}\\right)^{1/4}.</span><p>The curvature <span class=\"fl-inline\">2A/\\theta^3+6C_s\\theta</span> is positive. At the optimum the diffraction contribution is three times the spherical one.</p><p><b>Extension.</b> Adding <span class=\"fl-inline\">b\\theta</span> with <span class=\"fl-inline\">b&gt;0</span> gives <span class=\"fl-inline\">3C_s y^2+by-A=0</span> for <span class=\"fl-inline\">y=\\theta^2</span>. The positive root is</p><span class=\"fl-display\">\\theta_*^2=\\frac{2A}{b+\\sqrt{b^2+12AC_s}}.</span><p>Increasing <span class=\"fl-inline\">b</span> reduces the preferred aperture. At <span class=\"fl-inline\">b=0</span> the original fourth-root result returns.</p>",
     "heading": "Worked Example 6 - Diffraction-aberration tradeoff",
     "kind": "example"
    },
@@ -481,13 +481,13 @@ Feynman.add('2-29', 'lessons', [
     "body": "<p><b>Question.</b> Why can two opposite electrostatic fringe impulses fail to cancel?</p>",
     "heading": "Concept Check 3",
     "kind": "check",
-    "answer": "<p><b>Answer.</b> The particle crosses them with different speeds and axial momenta.</p>"
+    "answer": "<p><b>Answer.</b> The radial impulse is <span class=\"fl-inline\">q\\int E_r\\,dz/v_z</span>. A ray can cross the two fringes at different speeds and radii, so even opposite changes of axial field need not give equal and opposite kicks.</p>"
    },
    {
     "body": "<p><b>Question.</b> What changes when a solenoid lens polarity reverses?</p>",
     "heading": "Concept Check 4",
     "kind": "check",
-    "answer": "<p><b>Answer.</b> Image rotation reverses, while leading focusing remains inward.</p>"
+    "answer": "<p><b>Answer.</b> The azimuthal kick is linear in <span class=\"fl-inline\">B_z</span>, so image rotation reverses. The subsequent radial force also contains <span class=\"fl-inline\">B_z</span>, leaving leading focusing proportional to <span class=\"fl-inline\">B_z^2</span> for either polarity.</p>"
    },
    {
     "body": "<p><b>Question.</b> Why does equal focusing and defocusing not necessarily cancel?</p>",
