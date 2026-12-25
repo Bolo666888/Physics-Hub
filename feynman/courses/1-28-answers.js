@@ -142,7 +142,7 @@ Feynman.add('1-28', 'answers', {
  "MCQ-15": {
   "answer": "B",
   "page": 6,
-  "why": "<p><i>kλ=(2π/λ)λ=2π</i>.</p><p>Pulse timing can distinguish integer-cycle propagation delays that a single-frequency phase measurement cannot.</p>",
+  "why": "<p>For a monochromatic wave the wave number is <span class=\"fl-inline\">k=2\\pi/\\lambda</span>. An extra wavelength of travel therefore adds a phase lag of magnitude</p><span class=\"fl-display\">k\\lambda=\\frac{2\\pi}{\\lambda}\\lambda=2\\pi.</span><p>The final phasor points in the original direction. Pulse timing can still distinguish the extra cycle of travel.</p>",
   "other": {
    "A": "<p>A quarter wavelength produces <i>π/2</i>.</p>",
    "C": "<p>A half wavelength produces <i>π</i>.</p>",
@@ -372,7 +372,7 @@ Feynman.add('1-28', 'answers', {
  "MCQ-38": {
   "answer": "B",
   "page": 11,
-  "why": "<p><i>10log<sub>10</sub>(1/100)=-20 dB</i>.</p><p>A field amplitude decrease by ten also corresponds to <i>-20 dB</i> under equal impedance.</p>",
+  "why": "<p>A drop by a factor of one hundred makes the final-to-initial power ratio <span class=\"fl-inline\">10^{-2}</span>. Use the power definition of decibels.</p><span class=\"fl-display\">10\\log_{10}\\frac{P_f}{P_i}=10(-2)=-20\\ \\mathrm{dB}.</span><p>At equal impedance, field amplitude falls by ten in the same change because power is quadratic in amplitude.</p>",
   "other": {
    "A": "<p>It represents a factor of ten power decrease.</p>",
    "C": "<p>It would result from mistakenly applying a field-ratio coefficient of <i>20</i> to a power ratio.</p>",
@@ -452,7 +452,7 @@ Feynman.add('1-28', 'answers', {
  "MCQ-46": {
   "answer": "C",
   "page": 13,
-  "why": "<p>Fixed-<i>p<sub>0</sub></i> dipole power scales as <i>ω<sup>4</sup></i>, so <i>2<sup>4</sup>=16</i>.</p><p>Real antennas may not hold dipole moment fixed when frequency changes.</p>",
+  "why": "<p>For an ideal short dipole the radiated field scales as <span class=\"fl-inline\">p_0\\omega^2</span> at fixed range and direction away from a null. Power is proportional to the squared field integrated over directions, so</p><span class=\"fl-display\">\\frac{P(2\\omega)}{P(\\omega)}=\\frac{(2\\omega)^4}{\\omega^4}=16.</span><p>This comparison holds the dipole moment amplitude fixed. Changing the drive frequency of a real antenna can also change <span class=\"fl-inline\">p_0</span>.</p>",
   "other": {
    "A": "<p>It uses linear frequency scaling.</p>",
    "B": "<p>It corresponds to <i>ω<sup>2</sup></i>.</p>",
@@ -472,7 +472,7 @@ Feynman.add('1-28', 'answers', {
  "MCQ-48": {
   "answer": "C",
   "page": 14,
-  "why": "<p>Pure line-of-sight motion produces no transverse angular acceleration of the apparent direction in the elementary picture.</p><p>Observers broadside to the same acceleration can receive strong radiation.</p>",
+  "why": "<p>The radiated field of a nonrelativistic point charge depends on the transverse part of its retarded acceleration.</p><span class=\"fl-display\">\\hat{\\mathbf n}\\times(\\hat{\\mathbf n}\\times\\mathbf a)=-\\mathbf a_\\perp.</span><p>Acceleration along the line of sight has no transverse component. The apparent direction stays fixed for purely radial motion, though a broadside observer can detect radiation from the same acceleration.</p>",
   "other": {
    "A": "<p>A charge retains electric fields even along the axis.</p>",
    "B": "<p>Propagation delay remains finite for finite range.</p>",

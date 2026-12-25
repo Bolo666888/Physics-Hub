@@ -157,13 +157,14 @@ Feynman.add('1-28', 'practice', {
   {
    "id": "MCQ-15",
    "page": 6,
-   "prompt": "<p>Increasing propagation distance by one wavelength changes a monochromatic phase by</p>",
+   "prompt": "<p>Increasing the propagation distance by one wavelength changes the unwrapped phase of a monochromatic wave by what magnitude?</p>",
    "choices": [
     "<i>π/2</i>.",
     "<i>2π</i>.",
     "<i>π</i>.",
     "zero radians before reduction modulo <i>2π</i>."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-16",
@@ -422,7 +423,8 @@ Feynman.add('1-28', 'practice', {
     "<i>-20 dB</i>.",
     "<i>-40 dB</i>.",
     "<i>+20 dB</i>."
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-39",
@@ -511,7 +513,8 @@ Feynman.add('1-28', 'practice', {
     "a factor of <i>4</i>.",
     "a factor of <i>16</i>.",
     "no factor."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-47",
@@ -527,13 +530,14 @@ Feynman.add('1-28', 'practice', {
   {
    "id": "MCQ-48",
    "page": 13,
-   "prompt": "<p>Why is the far radiation field zero for motion directly toward one observer in the elementary projection picture?</p>",
+   "prompt": "<p>A nonrelativistic point charge accelerates along a straight line directly toward the observer. Why does the elementary projection picture give zero far radiation in that direction?</p>",
    "choices": [
     "The charge has no electric field.",
     "Retardation becomes infinite.",
     "The line-of-sight unit vector does not wiggle transversely.",
     "Magnetic force cancels gravity."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-49",
