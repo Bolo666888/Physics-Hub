@@ -660,25 +660,29 @@ Feynman.add('1-50', 'practice', {
    "id": "FRQ-09",
    "page": 16,
    "title": "Equal temperament and cents",
-   "prompt": "<p>Use <i>f<sub>A</sub>=440 Hz</i>. Compare the equal-tempered fifth <i>2<sup>7/12</sup></i> with the just fifth <i>3/2</i>.</p><p><b>(a) (3 points)</b> Calculate both upper frequencies.</p><p><b>(b) (3 points)</b> Calculate their frequency difference.</p><p><b>(c) (3 points)</b> Calculate their interval difference in cents.</p><p><b>(d) (3 points)</b> Explain why equal temperament accepts the discrepancy.</p>"
+   "prompt": "<p>Use a lower frequency <span class=\"fl-inline\">f_A=440\\,\\mathrm{Hz}</span>. Compare an equal-tempered fifth of ratio <span class=\"fl-inline\">2^{7/12}</span> with a just fifth of ratio <span class=\"fl-inline\">3/2</span>.</p><p><b>(a) (3 points)</b> Calculate both upper frequencies.</p><p><b>(b) (3 points)</b> Calculate their frequency difference.</p><p><b>(c) (3 points)</b> Calculate their interval difference in cents.</p><p><b>(d) (3 points)</b> Explain why equal temperament accepts the discrepancy.</p>",
+   "section": "3"
   },
   {
    "id": "FRQ-10",
    "page": 16,
    "title": "Sympathetic resonance experiment",
-   "prompt": "<p>Two lightly damped strings are near each other. String A is driven; string B is not directly touched. B has natural frequencies <i>250,500,750,.. Hz</i>.</p><p><b>(a) (3 points)</b> Predict B's response when A supplies a strong <i>500 Hz</i> component.</p><p><b>(b) (3 points)</b> Predict what happens if A supplies only <i>530 Hz</i>.</p><p><b>(c) (3 points)</b> Explain the roles of coupling and damping.</p><p><b>(d) (3 points)</b> Design controls that distinguish sympathetic response from direct mechanical contact or microphone leakage.</p>"
+   "prompt": "<p>Two nearby strings are lightly damped. A driver acts on string A. The natural frequencies of string B are <span class=\"fl-inline\">250</span>, <span class=\"fl-inline\">500</span>, <span class=\"fl-inline\">750</span> hertz and successive multiples of <span class=\"fl-inline\">250\\,\\mathrm{Hz}</span>. B can respond through weak acoustic or structural coupling.</p><p><b>(a) (3 points)</b> Predict B's response when A supplies a strong <i>500 Hz</i> component.</p><p><b>(b) (3 points)</b> Predict what happens if A supplies only <i>530 Hz</i>.</p><p><b>(c) (3 points)</b> Explain the roles of coupling and damping.</p><p><b>(d) (3 points)</b> Design controls that distinguish sympathetic response from direct mechanical contact or microphone leakage.</p>",
+   "section": "3"
   },
   {
    "id": "FRQ-11",
    "page": 16,
    "title": "Deriving orthogonality",
-   "prompt": "<p>Let <i>ω<sub>0</sub>=2π/T</i>. Consider the real harmonic basis on one full period.</p><p><b>(a) (3 points)</b> Derive the cosine-cosine orthogonality integral using product-to-sum.</p><p><b>(b) (3 points)</b> State the corresponding sine-sine and sine-cosine results.</p><p><b>(c) (3 points)</b> Use the result to derive the formula for <i>a<sub>m</sub></i>.</p><p><b>(d) (3 points)</b> Explain why the constant coefficient has a different normalization.</p>"
+   "prompt": "<p>Let <span class=\"fl-inline\">\\omega_0=2\\pi/T</span>. Use the real basis functions <span class=\"fl-inline\">C_n=\\cos(n\\omega_0t)</span> and <span class=\"fl-inline\">S_n=\\sin(n\\omega_0t)</span> over one period, with positive indices.</p><p><b>(a) (3 points)</b> Derive the cosine-cosine orthogonality integral using product-to-sum.</p><p><b>(b) (3 points)</b> State the corresponding sine-sine and sine-cosine results.</p><p><b>(c) (3 points)</b> Use the result to derive the formula for <i>a<sub>m</sub></i>.</p><p><b>(d) (3 points)</b> Explain why the constant coefficient has a different normalization.</p>",
+   "section": "4"
   },
   {
    "id": "FRQ-12",
    "page": 16,
    "title": "Centered pulse train",
-   "prompt": "<p>A periodic even waveform of period <i>T</i> equals <i>A</i> for <i>|t|&lt;T/6</i> and zero for the remainder of <i>-T/2&lt;t&lt;T/2</i>.</p><p><b>(a) (3 points)</b> Find its duty cycle, mean, and all sine coefficients.</p><p><b>(b) (3 points)</b> Derive the cosine coefficients.</p><p><b>(c) (3 points)</b> Identify the first three positive harmonic indices whose cosine coefficients vanish.</p><p><b>(d) (3 points)</b> State the limiting Fourier value at each pulse edge and connect coefficient decay to smoothness.</p>"
+   "prompt": "<p>An even periodic pulse train has period <span class=\"fl-inline\">T</span>. On <span class=\"fl-inline\">-T/2&lt;t&lt;T/2</span> it equals <span class=\"fl-inline\">A&gt;0</span> for <span class=\"fl-inline\">|t|&lt;T/6</span> and zero elsewhere.</p><p><b>(a) (3 points)</b> Find its duty cycle, mean, and all sine coefficients.</p><p><b>(b) (3 points)</b> Derive the cosine coefficients.</p><p><b>(c) (3 points)</b> Identify the first three positive harmonic indices whose cosine coefficients vanish.</p><p><b>(d) (3 points)</b> State the limiting Fourier value at each pulse edge and connect coefficient decay to smoothness.</p>",
+   "section": "4"
   },
   {
    "id": "FRQ-13",
