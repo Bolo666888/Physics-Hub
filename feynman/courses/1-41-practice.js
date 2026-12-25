@@ -363,112 +363,122 @@ Feynman.add('1-41', 'practice', {
   {
    "id": "MCQ-31",
    "page": 10,
-   "prompt": "<p>For an unbiased isotropic random walk, the ensemble mean displacement vector after <i>N</i> steps is</p>",
+   "prompt": "<p>For an unbiased isotropic random walk of <span class=\"fl-inline\">N</span> steps of length <span class=\"fl-inline\">L</span>, what is the ensemble mean displacement vector?</p>",
    "choices": [
-    "<i>NL</i> in the direction of the first step.",
-    "<i>L√(N)</i> along a fixed axis.",
+    "<span class=\"fl-inline\">NL</span> in the direction of the first step.",
+    "<span class=\"fl-inline\">L\\sqrt N</span> along a fixed axis.",
     "infinite because direction is random.",
     "zero."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-32",
    "page": 10,
-   "prompt": "<p>For <i>N</i> independent isotropic steps of fixed length <i>L</i>,</p>",
+   "prompt": "<p>What is the mean squared displacement after <span class=\"fl-inline\">N</span> independent isotropic steps of fixed length <span class=\"fl-inline\">L</span>?</p>",
    "choices": [
-    "<i>mean(R<sub>N</sub><sup>2</sup>)=N<sup>2</sup>L<sup>2</sup></i>.",
-    "<i>mean(R<sub>N</sub><sup>2</sup>)=NL<sup>2</sup></i>.",
-    "<i>mean(R<sub>N</sub><sup>2</sup>)=L<sup>2</sup>/N</i>.",
-    "<i>mean(R<sub>N</sub><sup>2</sup>)=0</i>."
-   ]
+    "<span class=\"fl-inline\">\\langle R_N^2\\rangle=N^2L^2</span>",
+    "<span class=\"fl-inline\">\\langle R_N^2\\rangle=NL^2</span>",
+    "<span class=\"fl-inline\">\\langle R_N^2\\rangle=L^2/N</span>",
+    "<span class=\"fl-inline\">\\langle R_N^2\\rangle=0</span>"
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-33",
    "page": 10,
-   "prompt": "<p>The root-mean-square distance after 100 equal independent steps is how many step lengths?</p>",
+   "prompt": "<p>After 100 independent isotropic steps of equal length, how many step lengths make up the root-mean-square distance from the start?</p>",
    "choices": [
     "10.",
     "100.",
     "50.",
     "1."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-34",
    "page": 10,
-   "prompt": "<p>Why does <i>mean(</i><b><i>L</i></b><i><sub>i</sub>·</i> <b><i>L</i></b><i><sub>j</sub>)=0</i> for distinct ideal random-walk steps?</p>",
+   "prompt": "<p>For distinct independent isotropic steps, why is <span class=\"fl-inline\">\\langle\\mathbf L_i\\cdot\\mathbf L_j\\rangle=0</span>?</p>",
    "choices": [
     "Every dot product is individually zero.",
     "All steps have zero length.",
     "The later step has no preferred direction relative to the earlier step.",
     "The steps are always exactly antiparallel."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-35",
    "page": 11,
-   "prompt": "<p>After <i>N</i> fixed-length steps, which quantity equals <i>NL</i> exactly in the ideal model?</p>",
+   "prompt": "<p>After <span class=\"fl-inline\">N&gt;1</span> independent isotropic steps of length <span class=\"fl-inline\">L&gt;0</span>, which quantity always equals <span class=\"fl-inline\">NL</span>?</p>",
    "choices": [
     "The displacement magnitude for every walk.",
     "The root-mean-square displacement.",
     "The mean displacement vector.",
     "The total path length."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-36",
    "page": 11,
-   "prompt": "<p>If independent coarse-grained steps occur at a constant mean rate, mean-square displacement is proportional to</p>",
+   "prompt": "<p>Unbiased independent steps of fixed length occur at a constant mean rate, with directions independent of the timing. In this model the mean-square displacement is proportional to</p>",
    "choices": [
     "the square of elapsed time at all times.",
     "elapsed time.",
     "the inverse of elapsed time.",
     "a constant independent of time."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-37",
    "page": 11,
-   "prompt": "<p>The long-time one-dimensional equation <span class=\"fl-inline\">m\\ddot x+\\zeta\\dot x=F</span> gives terminal drift speed</p>",
+   "prompt": "<p>For <span class=\"fl-inline\">m\\ddot x+\\zeta\\dot x=F</span> with constant positive <span class=\"fl-inline\">F,\\zeta</span>, what is the terminal drift speed?</p>",
    "choices": [
-    "<i>F/ζ</i>.",
-    "<i>ζ/F</i>.",
-    "<i>mF/ζ</i>.",
-    "<i>Fζ</i>."
-   ]
+    "<span class=\"fl-inline\">F/\\zeta</span>",
+    "<span class=\"fl-inline\">\\zeta/F</span>",
+    "<span class=\"fl-inline\">mF/\\zeta</span>",
+    "<span class=\"fl-inline\">F\\zeta</span>"
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-38",
    "page": 11,
-   "prompt": "<p>Mechanical mobility defined as drift speed per force is</p>",
+   "prompt": "<p>For linear drag of magnitude <span class=\"fl-inline\">\\zeta v</span>, which expression gives the mechanical mobility <span class=\"fl-inline\">b</span>, defined as terminal drift speed per applied force?</p>",
    "choices": [
-    "<i>b=ζ</i>.",
-    "<i>b=mζ</i>.",
-    "<i>b=kTζ</i>.",
-    "<i>b=1/ζ</i>."
-   ]
+    "<span class=\"fl-inline\">b=\\zeta</span>",
+    "<span class=\"fl-inline\">b=m\\zeta</span>",
+    "<span class=\"fl-inline\">b=kT\\zeta</span>",
+    "<span class=\"fl-inline\">b=1/\\zeta</span>"
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-39",
    "page": 11,
-   "prompt": "<p>The Einstein relation for a Brownian particle with mechanical mobility <i>b</i> is</p>",
+   "prompt": "<p>What is the Einstein relation for a Brownian particle with mechanical mobility <span class=\"fl-inline\">b</span> at absolute temperature <span class=\"fl-inline\">T</span>?</p>",
    "choices": [
-    "<i>D=b/(kT)</i>.",
-    "<i>D=kT/b</i>.",
-    "<i>D=bkT</i>.",
-    "<i>D=bm</i>."
-   ]
+    "<span class=\"fl-inline\">D=b/(kT)</span>",
+    "<span class=\"fl-inline\">D=kT/b</span>",
+    "<span class=\"fl-inline\">D=bkT</span>",
+    "<span class=\"fl-inline\">D=bm</span>"
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-40",
    "page": 12,
-   "prompt": "<p>For ordinary one-dimensional diffusion from a fixed origin,</p>",
+   "prompt": "<p>For ordinary one-dimensional diffusion without drift from <span class=\"fl-inline\">x=0</span>, what is the mean square position at time <span class=\"fl-inline\">t</span>?</p>",
    "choices": [
-    "<i>mean(x<sup>2</sup>)=Dt<sup>2</sup></i>.",
-    "<i>mean(x<sup>2</sup>)=2Dt</i>.",
-    "<i>mean(x<sup>2</sup>)=6Dt</i>.",
-    "<i>mean(x<sup>2</sup>)=D/t</i>."
-   ]
+    "<span class=\"fl-inline\">\\langle x^2\\rangle=Dt^2</span>",
+    "<span class=\"fl-inline\">\\langle x^2\\rangle=2Dt</span>",
+    "<span class=\"fl-inline\">\\langle x^2\\rangle=6Dt</span>",
+    "<span class=\"fl-inline\">\\langle x^2\\rangle=D/t</span>"
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-41",

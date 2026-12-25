@@ -302,52 +302,102 @@ Feynman.add('1-41', 'answers', {
  "MCQ-31": {
   "answer": "D",
   "page": 20,
-  "why": "<p>No direction is preferred, so vector contributions cancel across trials even though individual endpoints are displaced.</p>"
+  "why": "<p>Each unbiased step has vector mean zero. Linearity of the average then gives</p><span class=\"fl-display\">\\langle\\mathbf R_N\\rangle=\\sum_{i=1}^N\\langle\\mathbf L_i\\rangle=\\mathbf0.</span><p>Individual walks can end far from the origin without any preferred direction across trials.</p>",
+  "other": {
+   "A": "<p>The first direction is random too. Conditioning on it would still leave later unbiased steps with zero mean.</p>",
+   "B": "<p><span class=\"fl-inline\">L\\sqrt N</span> measures the root-mean-square distance for independent steps. It selects no direction.</p>",
+   "C": "<p>Every endpoint lies within a distance <span class=\"fl-inline\">NL</span> of the origin, so the average is finite.</p>"
+  }
  },
  "MCQ-32": {
   "answer": "B",
   "page": 21,
-  "why": "<p>The squared self-terms add and independent directional cross terms vanish on averaging.</p>"
+  "why": "<p>Expand the squared sum of step vectors. There are <span class=\"fl-inline\">N</span> self-products of value <span class=\"fl-inline\">L^2</span> and cross terms whose averages vanish by independence and isotropy.</p><span class=\"fl-display\">\\langle R_N^2\\rangle=\\sum_i\\langle L_i^2\\rangle=NL^2.</span>",
+  "other": {
+   "A": "<p>This is the maximum squared distance, reached when all steps are parallel.</p>",
+   "C": "<p>Dividing by <span class=\"fl-inline\">N</span> here would give the mean square of the average step vector <span class=\"fl-inline\">\\mathbf R_N/N</span>.</p>",
+   "D": "<p>The mean vector vanishes. The nonnegative squared distances from independent walks have a positive mean.</p>"
+  }
  },
  "MCQ-33": {
   "answer": "A",
   "page": 21,
-  "why": "<p>Root-mean-square distance is the step length times the square root of the number of steps.</p>"
+  "why": "<p>For independent isotropic steps the mean square distance is <span class=\"fl-inline\">100L^2</span> after 100 steps. Taking the square root gives <span class=\"fl-inline\">10L</span>, ten times the length of one step.</p>",
+  "other": {
+   "B": "<p>This counts the entire path, including segments that partly undo earlier motion.</p>",
+   "C": "<p>A fixed fraction of the path would scale linearly with the number of steps. The rms distance scales with its square root.</p>",
+   "D": "<p>This would keep the rms distance equal to its one-step value despite 99 additional independent increments.</p>"
+  }
  },
  "MCQ-34": {
   "answer": "C",
   "page": 22,
-  "why": "<p>Individual cross terms need not vanish, but their ensemble average does under independence and isotropy.</p>"
+  "why": "<p>Fix an earlier step <span class=\"fl-inline\">\\mathbf L_i</span>. The conditional average of the later independent isotropic step <span class=\"fl-inline\">\\mathbf L_j</span> is zero. Dotting the first vector into that average gives zero, and averaging over the first step leaves it zero.</p>",
+  "other": {
+   "A": "<p>Perpendicular steps give zero individually, but the walk also permits acute and obtuse angles with opposite signs of the dot product.</p>",
+   "B": "<p>Each step can have nonzero fixed length. Random orientation is enough to cancel the averaged cross term.</p>",
+   "D": "<p>Antiparallel steps of length <span class=\"fl-inline\">L</span> give <span class=\"fl-inline\">-L^2</span> in every such pair, a negative correlation.</p>"
+  }
  },
  "MCQ-35": {
   "answer": "D",
   "page": 23,
-  "why": "<p>Every segment contributes positively to path length, whereas vector displacement includes cancellation.</p>"
+  "why": "<p>Path length adds the lengths of the segments, so <span class=\"fl-inline\">s=\\sum_i|\\mathbf L_i|=NL</span>. Displacement adds vectors. A step followed by its reverse contributes <span class=\"fl-inline\">2L</span> to the path and zero to the displacement.</p>",
+  "other": {
+   "A": "<p>Equality with the displacement magnitude requires alignment of all the steps.</p>",
+   "B": "<p>The root-mean-square displacement is <span class=\"fl-inline\">L\\sqrt N</span> for this walk.</p>",
+   "C": "<p>The average displacement vector is zero by symmetry and carries directional information.</p>"
+  }
  },
  "MCQ-36": {
   "answer": "B",
   "page": 23,
-  "why": "<p>The number of steps grows linearly with time, and mean-square displacement grows linearly with step count.</p>"
+  "why": "<p>Let the average number of steps in time <span class=\"fl-inline\">t</span> be <span class=\"fl-inline\">\\lambda t</span>. Conditional on <span class=\"fl-inline\">N</span> unbiased independent steps, the mean square displacement is <span class=\"fl-inline\">NL^2</span>. Averaging over the step count gives</p><span class=\"fl-display\">\\langle R^2(t)\\rangle=\\lambda L^2 t.</span>",
+  "other": {
+   "A": "<p>A persistent velocity would give a quadratic law. The independent-step model has no such directional memory.</p>",
+   "C": "<p>Inverse time would diverge at the start, where the initial displacement is zero.</p>",
+   "D": "<p>Each extra independent step adds a positive mean square. A long-time plateau would require a constraint such as confinement.</p>"
+  }
  },
  "MCQ-37": {
   "answer": "A",
   "page": 24,
-  "why": "<p>At terminal speed acceleration vanishes and the applied force balances velocity-proportional drag.</p>"
+  "why": "<p>At constant terminal velocity the acceleration is zero. With a constant force <span class=\"fl-inline\">F</span> and positive drag coefficient <span class=\"fl-inline\">\\zeta</span>, the force balance gives</p><span class=\"fl-display\">0=F-\\zeta v_{\\rm d},\\qquad v_{\\rm d}=F/\\zeta.</span><p>Mass controls how quickly the particle reaches this limit.</p>",
+  "other": {
+   "B": "<p>The reciprocal speed <span class=\"fl-inline\">\\zeta/F</span> has units of time per length.</p>",
+   "C": "<p>This is the terminal momentum. In the steady equation the acceleration term carrying the mass disappears.</p>",
+   "D": "<p>Stronger drag at a fixed force slows the drift, so multiplying by <span class=\"fl-inline\">\\zeta</span> reverses the effect.</p>"
+  }
  },
  "MCQ-38": {
   "answer": "D",
   "page": 24,
-  "why": "<p>Mobility is the reciprocal of the drag coefficient in the linear terminal regime, with units of speed per force.</p>"
+  "why": "<p>In the linear drag regime <span class=\"fl-inline\">F=\\zeta v_{\\rm d}</span>. Divide drift speed by applied force to get the mechanical mobility,</p><span class=\"fl-display\">b=\\frac{v_{\\rm d}}{F}=\\frac{1}{\\zeta}.</span><p>Its SI units are <span class=\"fl-inline\">\\mathrm{s/kg}</span>.</p>",
+  "other": {
+   "A": "<p>The drag coefficient measures force per speed, the inverse of the requested quantity.</p>",
+   "B": "<p>Multiplying drag by mass gives units <span class=\"fl-inline\">\\mathrm{kg^2/s}</span> and predicts a spurious direct increase with inertia.</p>",
+   "C": "<p>Thermal energy times drag has units of force squared times time. It cannot convert force to velocity.</p>"
+  }
  },
  "MCQ-39": {
   "answer": "C",
   "page": 25,
-  "why": "<p>Mobility times thermal energy has units of area per time and fixes the equilibrium diffusion strength.</p>"
+  "why": "<p>In equilibrium a weak conservative force <span class=\"fl-inline\">F</span> produces a density gradient <span class=\"fl-inline\">dn/dx=nF/(kT)</span>. Balance the drift current <span class=\"fl-inline\">nbF</span> against the diffusive current <span class=\"fl-inline\">-D\\,dn/dx</span> to get</p><span class=\"fl-display\">D=bkT=\\frac{kT}{\\zeta}.</span>",
+  "other": {
+   "A": "<p>At fixed mobility heating strengthens the diffusion. Dividing by thermal energy would weaken it.</p>",
+   "B": "<p>This makes smaller mobility produce faster diffusion at the same temperature, reversing the role of drag.</p>",
+   "D": "<p>Mobility times mass has units of time. It describes momentum relaxation for linear drag.</p>"
+  }
  },
  "MCQ-40": {
   "answer": "B",
   "page": 25,
-  "why": "<p>Each Cartesian coordinate contributes two times diffusion coefficient times elapsed time. The factor six belongs to three-dimensional squared distance.</p>"
+  "why": "<p>In free one-dimensional diffusion the variance grows at rate <span class=\"fl-inline\">2D</span>. Starting at <span class=\"fl-inline\">x=0</span> with no drift gives zero mean and zero initial variance, so</p><span class=\"fl-display\">\\langle x^2(t)\\rangle=\\int_0^t 2D\\,ds=2Dt.</span>",
+  "other": {
+   "A": "<p>Ballistic growth is quadratic in time and needs a mean squared velocity for its coefficient. <span class=\"fl-inline\">D</span> has units of area per time.</p>",
+   "C": "<p>The factor six comes from adding three independent components of variance <span class=\"fl-inline\">2Dt</span> each.</p>",
+   "D": "<p>Dividing by time produces units of velocity squared and gives the wrong time dependence for a spreading cloud.</p>"
+  }
  },
  "MCQ-41": {
   "answer": "A",
