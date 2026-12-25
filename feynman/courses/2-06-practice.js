@@ -483,24 +483,26 @@ Feynman.add('2-06', 'practice', {
   {
    "id": "MCQ-41",
    "page": 12,
-   "prompt": "<p>What is the grounded-sphere image charge?</p>",
+   "prompt": "<p>A point charge <span class=\"fl-inline\">q</span> is at distance <span class=\"fl-inline\">a&gt;R</span> from the center of a grounded conducting sphere of radius <span class=\"fl-inline\">R</span>. Which charge goes at the inversion point?</p>",
    "choices": [
-    "<i>q'=+qR/a</i>",
-    "<i>q'=-qR/a</i>",
-    "<i>q'=-qa/R</i>",
-    "<i>q'=-q</i> for every <i>a</i>"
-   ]
+    "<span class=\"fl-inline\">q'=+qR/a</span>",
+    "<span class=\"fl-inline\">q'=-qR/a</span>",
+    "<span class=\"fl-inline\">q'=-qa/R</span>",
+    "<span class=\"fl-inline\">q'=-q</span> for every <span class=\"fl-inline\">a</span>"
+   ],
+   "section": "9"
   },
   {
    "id": "MCQ-42",
    "page": 12,
-   "prompt": "<p>A student analyzing sphere image charge claims: '<i>q'=+qR/a</i>' Which assessment is most precise?</p>",
+   "prompt": "<p>A <span class=\"fl-inline\">+8.0\\,\\mathrm{nC}</span> charge sits four sphere radii from the center of a grounded conducting sphere. What image charge reproduces the exterior field?</p>",
    "choices": [
-    "The claim is fully correct; any difference is only a notation choice.",
-    "The claim fails because the negative scaled magnitude cancels the real-source potential over the complete sphere",
-    "Changing the units would make the claim physically correct without changing its logic.",
-    "The claim becomes true for every static field, regardless of geometry or boundary data."
-   ]
+    "<span class=\"fl-inline\">+2.0\\,\\mathrm{nC}</span>",
+    "<span class=\"fl-inline\">-2.0\\,\\mathrm{nC}</span>",
+    "<span class=\"fl-inline\">-8.0\\,\\mathrm{nC}</span>",
+    "<span class=\"fl-inline\">-32\\,\\mathrm{nC}</span>"
+   ],
+   "section": "9"
   },
   {
    "id": "MCQ-43",
@@ -511,62 +513,68 @@ Feynman.add('2-06', 'practice', {
     "Move the real charge to the center.",
     "Keep the system unchanged because grounding and neutrality are identical.",
     "Add a central image that cancels the image system's net charge."
-   ]
+   ],
+   "section": "9"
   },
   {
    "id": "MCQ-44",
    "page": 12,
-   "prompt": "<p>A student analyzing neutral sphere constraint claims: 'Remove every image.' Which assessment is most precise?</p>",
+   "prompt": "<p>A grounded-sphere construction uses one image of <span class=\"fl-inline\">-3\\,\\mathrm{nC}</span> away from the center. The same real source is now placed near an isolated neutral sphere. What change is required for the exterior solution?</p>",
    "choices": [
-    "The claim fails because neutrality constrains induced total charge while a central image changes only the constant surface potential",
-    "The claim is fully correct; any difference is only a notation choice.",
-    "Changing the units would make the claim physically correct without changing its logic.",
-    "The claim becomes true for every static field, regardless of geometry or boundary data."
-   ]
+    "Retain the image and add <span class=\"fl-inline\">+3\\,\\mathrm{nC}</span> at the center.",
+    "Remove every image.",
+    "Replace the existing image by <span class=\"fl-inline\">+3\\,\\mathrm{nC}</span> at the same location.",
+    "Retain the image and add <span class=\"fl-inline\">-3\\,\\mathrm{nC}</span> at the center."
+   ],
+   "section": "9"
   },
   {
    "id": "MCQ-45",
    "page": 12,
-   "prompt": "<p>What is the ideal vacuum capacitance of plates with area <i>A</i> and gap <i>d</i>?</p>",
+   "prompt": "<p>What is the capacitance of ideal parallel plates in vacuum with area <span class=\"fl-inline\">A</span> and separation <span class=\"fl-inline\">d</span> when edge effects are negligible?</p>",
    "choices": [
-    "<i>C=ε<sub>0</sub>A/d</i>",
-    "<i>C=ε<sub>0</sub>d/A</i>",
-    "<i>C=Qd</i>",
-    "<i>C=V/A</i>"
-   ]
+    "<span class=\"fl-inline\">C=\\epsilon_0 A/d</span>",
+    "<span class=\"fl-inline\">C=\\epsilon_0 d/A</span>",
+    "<span class=\"fl-inline\">C=Qd</span>",
+    "<span class=\"fl-inline\">C=V/A</span>"
+   ],
+   "section": "10"
   },
   {
    "id": "MCQ-46",
    "page": 13,
-   "prompt": "<p>A student analyzing parallel-plate capacitance claims: '<i>C=ε<sub>0</sub>d/A</i>' Which assessment is most precise?</p>",
+   "prompt": "<p>A parallel-plate capacitor in vacuum has capacitance <span class=\"fl-inline\">C</span>. Both plate areas double and the gap halves. What is the new capacitance if fringing is negligible?</p>",
    "choices": [
-    "The claim is fully correct; any difference is only a notation choice.",
-    "Changing the units would make the claim physically correct without changing its logic.",
-    "The claim becomes true for every static field, regardless of geometry or boundary data.",
-    "The claim fails because sheet-field voltage is proportional to <i>Qd/A</i>, so <i>Q/V=ε<sub>0</sub>A/d</i>"
-   ]
+    "<span class=\"fl-inline\">C/4</span>",
+    "<span class=\"fl-inline\">C</span>",
+    "<span class=\"fl-inline\">2C</span>",
+    "<span class=\"fl-inline\">4C</span>"
+   ],
+   "section": "10"
   },
   {
    "id": "MCQ-47",
    "page": 13,
-   "prompt": "<p>Which is the stored energy of a linear capacitor?</p>",
+   "prompt": "<p>Which expression gives the stored energy of a linear capacitor at voltage <span class=\"fl-inline\">V</span>?</p>",
    "choices": [
-    "<i>U=½CV<sup>2</sup></i>",
-    "<i>U=CV<sup>2</sup></i>",
-    "<i>U=C/V<sup>2</sup></i>",
-    "<i>U=Q/V</i>"
-   ]
+    "<span class=\"fl-inline\">U=\\tfrac12 CV^2</span>",
+    "<span class=\"fl-inline\">U=CV^2</span>",
+    "<span class=\"fl-inline\">U=C/V^2</span>",
+    "<span class=\"fl-inline\">U=Q/V</span>"
+   ],
+   "section": "10"
   },
   {
    "id": "MCQ-48",
    "page": 13,
-   "prompt": "<p>A student analyzing capacitor energy claims: '<i>U=CV<sup>2</sup></i>' Which assessment is most precise?</p>",
+   "prompt": "<p>A <span class=\"fl-inline\">4.0\\,\\mu\\mathrm F</span> linear capacitor is charged from zero to <span class=\"fl-inline\">3.0\\,\\mathrm V</span>. How much energy is stored?</p>",
    "choices": [
-    "The claim is fully correct; any difference is only a notation choice.",
-    "The claim fails because assembly voltage rises from zero to the final value, giving the factor one-half",
-    "Changing the units would make the claim physically correct without changing its logic.",
-    "The claim becomes true for every static field, regardless of geometry or boundary data."
-   ]
+    "<span class=\"fl-inline\">36\\,\\mu\\mathrm J</span>",
+    "<span class=\"fl-inline\">18\\,\\mu\\mathrm J</span>",
+    "<span class=\"fl-inline\">12\\,\\mu\\mathrm J</span>",
+    "<span class=\"fl-inline\">6.0\\,\\mu\\mathrm J</span>"
+   ],
+   "section": "10"
   },
   {
    "id": "MCQ-49",
@@ -577,18 +585,20 @@ Feynman.add('2-06', 'practice', {
     "The equilibrium conductor interior has a large field.",
     "Sharpness eliminates ionization physics.",
     "Average voltage becomes undefined."
-   ]
+   ],
+   "section": "11"
   },
   {
    "id": "MCQ-50",
    "page": 13,
-   "prompt": "<p>A student analyzing breakdown geometry claims: 'The equilibrium conductor interior has a large field.' Which assessment is most precise?</p>",
+   "prompt": "<p>A calculated potential map shows the same small voltage drop over one quarter the normal distance near a metal tip as near a flatter surface. What does this indicate?</p>",
    "choices": [
-    "The claim is fully correct; any difference is only a notation choice.",
-    "Changing the units would make the claim physically correct without changing its logic.",
-    "The claim fails because breakdown begins at a local field maximum, where curvature concentrates surface charge",
-    "The claim becomes true for every static field, regardless of geometry or boundary data."
-   ]
+    "A fourfold electric field inside the metal at the tip",
+    "A smaller exterior field near the tip",
+    "A roughly fourfold exterior field near the tip",
+    "Identical exterior fields because the conductor is equipotential"
+   ],
+   "section": "11"
   },
   {
    "id": "FRQ-01",

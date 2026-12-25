@@ -202,52 +202,52 @@ Feynman.add('2-06', 'answers', {
  "MCQ-41": {
   "answer": "B",
   "page": 26,
-  "why": "<p>The negative scaled magnitude cancels the real-source potential over the complete sphere.</p>"
+  "why": "<p>For the image at distance <span class=\"fl-inline\">R^2/a</span> from the center, a surface point lies <span class=\"fl-inline\">R/a</span> times as far from the image as from the real charge. Write the distances <span class=\"fl-inline\">d'</span> and <span class=\"fl-inline\">d</span> respectively. Zero potential requires <span class=\"fl-inline\">q/d+q'/d'=0</span>, giving <span class=\"fl-inline\">q'=-qR/a</span>. The magnitude approaches <span class=\"fl-inline\">|q|</span> as the source approaches the surface.</p>"
  },
  "MCQ-42": {
   "answer": "B",
   "page": 27,
-  "why": "<p>The stated claim substitutes '<i>q'=+qR/a</i>' for the valid conclusion '<i>q'=-qR/a</i>.' the negative scaled magnitude cancels the real-source potential over the complete sphere.</p>"
+  "why": "<p>The image has opposite sign to make the two surface potentials cancel. Its charge is the negative of the real charge multiplied by the ratio <span class=\"fl-inline\">R/a</span>. Here <span class=\"fl-inline\">a=4R</span>, so <span class=\"fl-inline\">q'=-(8.0\\,\\mathrm{nC})/4=-2.0\\,\\mathrm{nC}</span>.</p>"
  },
  "MCQ-43": {
   "answer": "D",
   "page": 27,
-  "why": "<p>Neutrality constrains induced total charge while a central image changes only the constant surface potential.</p>"
+  "why": "<p>An isolated neutral sphere must stay equipotential with zero total conductor charge. Keep the grounded-sphere image <span class=\"fl-inline\">q'=-qR/a</span> and add <span class=\"fl-inline\">-q'</span> at the center. This changes the surface voltage by the same amount at every point, and the two interior images sum to zero.</p>"
  },
  "MCQ-44": {
   "answer": "A",
   "page": 28,
-  "why": "<p>The stated claim substitutes 'Remove every image.' for the valid conclusion 'Add a central image that cancels the image system's net charge..' neutrality constrains induced total charge while a central image changes only the constant surface potential.</p>"
+  "why": "<p>The original <span class=\"fl-inline\">-3\\,\\mathrm{nC}</span> image enforces the angular cancellation on the surface. Keeping it and adding <span class=\"fl-inline\">+3\\,\\mathrm{nC}</span> at the center restores neutrality while adding a constant to the surface potential. Removing the off-center image would leave an angle-dependent potential from the real charge.</p>"
  },
  "MCQ-45": {
   "answer": "A",
   "page": 28,
-  "why": "<p>Sheet-field voltage is proportional to <i>Qd/A</i>, so <i>Q/V=ε<sub>0</sub>A/d</i>.</p>"
+  "why": "<p>For charges <span class=\"fl-inline\">\\pm Q</span> on large parallel plates, the field magnitude in the gap is <span class=\"fl-inline\">Q/(\\epsilon_0 A)</span>. Multiply by <span class=\"fl-inline\">d</span> to get the voltage and use the definition of capacitance.</p><span class=\"fl-display\">C=\\frac QV=\\frac{Q}{Qd/(\\epsilon_0 A)}=\\frac{\\epsilon_0 A}{d}.</span><p>Increasing the area lets more charge fit at fixed voltage. Increasing the separation reduces the capacitance.</p>"
  },
  "MCQ-46": {
   "answer": "D",
   "page": 29,
-  "why": "<p>The stated claim substitutes '<i>C=ε<sub>0</sub>d/A</i>' for the valid conclusion '<i>C=ε<sub>0</sub>A/d</i>.' sheet-field voltage is proportional to <i>Qd/A</i>, so <i>Q/V=ε<sub>0</sub>A/d</i>.</p>"
+  "why": "<p>The capacitance is proportional to area and inversely proportional to separation. Replacing <span class=\"fl-inline\">A</span> by <span class=\"fl-inline\">2A</span> multiplies <span class=\"fl-inline\">C</span> by two. Replacing <span class=\"fl-inline\">d</span> by <span class=\"fl-inline\">d/2</span> contributes another factor of two, giving <span class=\"fl-inline\">4C</span>.</p>"
  },
  "MCQ-47": {
   "answer": "A",
   "page": 30,
-  "why": "<p>Assembly voltage rises from zero to the final value, giving the factor one-half.</p>"
+  "why": "<p>Charging from zero, an intermediate charge <span class=\"fl-inline\">q</span> requires voltage <span class=\"fl-inline\">q/C</span>. The work of adding <span class=\"fl-inline\">dq</span> is <span class=\"fl-inline\">(q/C)\\,dq</span>. Integrate over the full charge range.</p><span class=\"fl-display\">U=\\int_0^Q\\frac{q}{C}\\,dq=\\frac{Q^2}{2C}=\\frac12CV^2.</span><p>Using the final voltage for every charge increment would double the work.</p>"
  },
  "MCQ-48": {
   "answer": "B",
   "page": 30,
-  "why": "<p>The stated claim substitutes '<i>U=CV<sup>2</sup></i>' for the valid conclusion '<i>U=½CV<sup>2</sup></i>.' assembly voltage rises from zero to the final value, giving the factor one-half.</p>"
+  "why": "<p>The mean assembly voltage is half the final voltage for a capacitor with fixed <span class=\"fl-inline\">C</span>. With <span class=\"fl-inline\">Q=CV=12\\,\\mu\\mathrm C</span>, the stored energy is <span class=\"fl-inline\">Q(3.0\\,\\mathrm V)/2=18\\,\\mu\\mathrm J</span>. Multiplying <span class=\"fl-inline\">Q</span> by the full voltage would give <span class=\"fl-inline\">36\\,\\mu\\mathrm J</span>.</p>"
  },
  "MCQ-49": {
   "answer": "A",
   "page": 31,
-  "why": "<p>Breakdown begins at a local field maximum, where curvature concentrates surface charge.</p>"
+  "why": "<p>The gap voltage is an integral of the field, so <span class=\"fl-inline\">V/d</span> gives an average along a straight gap. Near an exposed tip, equipotentials can crowd together and the local exterior field can greatly exceed this average. Whether a discharge develops depends on local carrier multiplication and gas conditions.</p>"
  },
  "MCQ-50": {
   "answer": "C",
   "page": 31,
-  "why": "<p>The stated claim substitutes 'The equilibrium conductor interior has a large field.' for the valid conclusion 'Curvature enhances its local surface field..' breakdown begins at a local field maximum, where curvature concentrates surface charge.</p>"
+  "why": "<p>In equilibrium the field in the metal is zero. Just outside, equipotential spacing sets the normal gradient. For a fixed small voltage step the magnitude is approximately <span class=\"fl-inline\">|\\Delta V|/\\Delta n</span>. Reducing that distance to one quarter multiplies the estimated exterior field by four.</p>"
  },
  "FRQ-01": {
   "page": 32,
