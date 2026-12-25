@@ -25,13 +25,14 @@ Feynman.add('1-25', 'practice', {
   {
    "id": "MCQ-03",
    "page": 4,
-   "prompt": "<p>If <i>x<sub>1</sub></i> and <i>x<sub>2</sub></i> both satisfy <i>L[x]=F(t)</i>, what must <i>x<sub>1</sub>-x<sub>2</sub></i> satisfy?</p>",
+   "prompt": "<p>If <span class=\"fl-inline\">L</span> is linear and <span class=\"fl-inline\">x_1,x_2</span> both satisfy <span class=\"fl-inline\">L[x]=F(t)</span>, which identity follows for their difference?</p>",
    "choices": [
-    "<i>L[x<sub>1</sub>-x<sub>2</sub>]=2F</i>",
-    "<i>L[x<sub>1</sub>-x<sub>2</sub>]=F</i>",
-    "<i>L[x<sub>1</sub>-x<sub>2</sub>]=-F</i>",
-    "<i>L[x<sub>1</sub>-x<sub>2</sub>]=0</i>"
-   ]
+    "<span class=\"fl-inline\">L[x_1-x_2]=2F</span>",
+    "<span class=\"fl-inline\">L[x_1-x_2]=F</span>",
+    "<span class=\"fl-inline\">L[x_1-x_2]=-F</span>",
+    "<span class=\"fl-inline\">L[x_1-x_2]=0</span>"
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-04",
@@ -124,13 +125,14 @@ Feynman.add('1-25', 'practice', {
   {
    "id": "MCQ-12",
    "page": 6,
-   "prompt": "<p>An ideal linear time-invariant device is driven simultaneously at <i>200 Hz</i> and <i>350 Hz</i>. Which output frequency would directly demonstrate that the device is not behaving linearly and time invariantly?</p>",
+   "prompt": "<p>A device is driven only by pure tones at <span class=\"fl-inline\">200</span> and <span class=\"fl-inline\">350\\ \\mathrm{Hz}</span>. After all free transients have decayed, which observation is incompatible with a linear time-invariant response?</p>",
    "choices": [
     "<i>200 Hz</i>",
     "<i>350 Hz</i>",
     "Both input frequencies with different phases",
     "<i>550 Hz</i>"
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-13",
@@ -179,13 +181,14 @@ Feynman.add('1-25', 'practice', {
   {
    "id": "MCQ-17",
    "page": 7,
-   "prompt": "<p>Which integral represents the causal convolution of input <i>F</i> with impulse response <i>h</i>?</p>",
+   "prompt": "<p>Which expression gives the zero-state response of a causal linear time-invariant system with input <span class=\"fl-inline\">F</span> and impulse response <span class=\"fl-inline\">h</span>?</p>",
    "choices": [
-    "<i>x(t)=∫<sub>-∞</sub><sup>t</sup>h(t-τ)F(τ) dτ</i>",
-    "<i>x(t)=h(t)F(t)</i>",
-    "<i>x(t)=∫<sub>t</sub><sup>∞</sup> h(τ-t)F(τ) dτ</i>",
-    "<i>x(t)=∫<sub>-∞</sub><sup>t</sup>h(τ)F(τ) dt</i>"
-   ]
+    "<span class=\"fl-inline\">x(t)=\\int_{-\\infty}^t h(t-\\tau)F(\\tau)\\,d\\tau</span>",
+    "<span class=\"fl-inline\">x(t)=h(t)F(t)</span>",
+    "<span class=\"fl-inline\">x(t)=\\int_t^\\infty h(\\tau-t)F(\\tau)\\,d\\tau</span>",
+    "<span class=\"fl-inline\">x(t)=\\int_{-\\infty}^t h(\\tau)F(\\tau)\\,dt</span>"
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-18",
@@ -344,24 +347,26 @@ Feynman.add('1-25', 'practice', {
   {
    "id": "MCQ-32",
    "page": 10,
-   "prompt": "<p>In the same analogy, spring stiffness <i>k</i> corresponds to</p>",
+   "prompt": "<p>In the force-voltage analogy for a series RLC circuit, displacement corresponds to charge. Which electrical quantity corresponds to spring stiffness <span class=\"fl-inline\">k</span>?</p>",
    "choices": [
-    "<i>C</i>.",
-    "<i>L</i>.",
-    "<i>1/C</i>.",
-    "<i>1/R</i>."
-   ]
+    "<span class=\"fl-inline\">C</span>.",
+    "<span class=\"fl-inline\">L</span>.",
+    "<span class=\"fl-inline\">1/C</span>.",
+    "<span class=\"fl-inline\">1/R</span>."
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-33",
    "page": 10,
-   "prompt": "<p>Which electrical variable corresponds to mechanical velocity?</p>",
+   "prompt": "<p>Which electrical variable corresponds to mechanical velocity in the force-voltage analogy for a series RLC circuit?</p>",
    "choices": [
-    "Current <i>I=dq/dt</i>",
-    "Charge <i>q</i>",
-    "Voltage <i>V</i>",
-    "Resistance <i>R</i>"
-   ]
+    "Current <span class=\"fl-inline\">I=dq/dt</span>",
+    "Charge <span class=\"fl-inline\">q</span>",
+    "Voltage <span class=\"fl-inline\">V</span>",
+    "Resistance <span class=\"fl-inline\">R</span>"
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-34",
@@ -537,7 +542,8 @@ Feynman.add('1-25', 'practice', {
     "<i>10 Ω</i>.",
     "<i>50 Ω</i>.",
     "<i>1200 Ω</i>."
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-50",

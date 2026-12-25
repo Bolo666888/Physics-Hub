@@ -22,7 +22,7 @@ Feynman.add('1-25', 'answers', {
  "MCQ-03": {
   "answer": "D",
   "page": 3,
-  "why": "<p>Linearity gives <i>L[x<sub>1</sub>-x<sub>2</sub>]=L[x<sub>1</sub>]-L[x<sub>2</sub>]=F-F=0</i>.</p><p>This result explains why initial-condition dependence lives in the homogeneous solution. If all homogeneous motions decay, any two responses to the same drive converge in the long-time limit.</p>",
+  "why": "<p>Subtract the two equations. A linear operator acts on the difference as the difference of its outputs.</p><span class=\"fl-display\">L[x_1-x_2]=L[x_1]-L[x_2]=F-F=0.</span><p>Thus any dependence on different initial conditions lives in a homogeneous solution. If all homogeneous solutions decay, the two responses converge even though the same drive continues.</p>",
   "other": {
    "A": "<p>The difference subtracts the two identical inputs; it does not add them.</p>",
    "B": "<p>A difference of two same-input solutions does not retain one copy of the input.</p>",
@@ -112,7 +112,7 @@ Feynman.add('1-25', 'answers', {
  "MCQ-12": {
   "answer": "D",
   "page": 6,
-  "why": "<p><i>550 Hz=200+350 Hz</i> is a mixing product absent from an ideal linear time-invariant response.</p><p>A nonlinear term such as the square of the summed input creates sum, difference, and harmonic frequencies. A deliberately time-varying system can also shift frequency, so the observation diagnoses failure of the combined LTI assumption.</p>",
+  "why": "<p>In steady state each input tone passes through a linear time-invariant system with changed amplitude and phase. Neither input contains <span class=\"fl-inline\">550\\ \\mathrm{Hz}</span>. A quadratic term in the sum of two cosines would give a cross term</p><span class=\"fl-display\">2\\cos a\\cos b=\\cos(a+b)+\\cos(a-b),</span><p>which produces both <span class=\"fl-inline\">550</span> and <span class=\"fl-inline\">150\\ \\mathrm{Hz}</span>. Time-varying coefficients can also shift frequency, so the new line challenges the combined linear, time-invariant model without identifying a unique cause.</p>",
   "other": {
    "A": "<p>The <i>200 Hz</i> input can legitimately produce a <i>200 Hz</i> output with altered amplitude and phase.</p>",
    "B": "<p>The same is true of the <i>350 Hz</i> component.</p>",
@@ -162,7 +162,7 @@ Feynman.add('1-25', 'answers', {
  "MCQ-17": {
   "answer": "A",
   "page": 7,
-  "why": "<p>Each earlier input slice <i>F(τ)dτ</i> launches a delayed response <i>h(t-τ)</i>, and integrating all <i>τ≤ t</i> enforces causality.</p><p>The dimensions also check: if <i>h</i> is displacement per impulse, then <i>hF dτ</i> has displacement units.</p>",
+  "why": "<p>An input slice <span class=\"fl-inline\">F(\\tau)\\,d\\tau</span> acts like a small impulse applied at time <span class=\"fl-inline\">\\tau</span>. At the observation time <span class=\"fl-inline\">t</span> its response is weighted by the elapsed-time factor <span class=\"fl-inline\">h(t-\\tau)</span>. Causality excludes <span class=\"fl-inline\">\\tau&gt;t</span>, giving</p><span class=\"fl-display\">x(t)=\\int_{-\\infty}^{t}h(t-\\tau)F(\\tau)\\,d\\tau.</span><p>For a mechanical displacement response, <span class=\"fl-inline\">h</span> has units of length per impulse, so the integral gives a length.</p>",
   "other": {
    "B": "<p>Pointwise multiplication does not account for memory or delayed responses.</p>",
    "C": "<p>It depends on future input values and is acausal under the stated interpretation.</p>",
@@ -312,7 +312,7 @@ Feynman.add('1-25', 'answers', {
  "MCQ-32": {
   "answer": "C",
   "page": 11,
-  "why": "<p>The terms <i>kx</i> and <i>q/C</i> match when <i>x→ q</i>, giving <i>k→1/C</i>.</p><p>The natural-frequency mapping confirms the result: <i>√(k/m)→1/√(LC)</i>.</p>",
+  "why": "<p>Compare the restoring terms in the two equations, using <span class=\"fl-inline\">x</span> for displacement and <span class=\"fl-inline\">q</span> for charge.</p><span class=\"fl-display\">m\\ddot x+b\\dot x+kx=F,</span><span class=\"fl-display\">L\\ddot q+R\\dot q+\\frac qC=V.</span><p>The factor multiplying <span class=\"fl-inline\">q</span> is <span class=\"fl-inline\">1/C</span>. Replacing <span class=\"fl-inline\">m</span> by <span class=\"fl-inline\">L</span> and <span class=\"fl-inline\">k</span> by <span class=\"fl-inline\">1/C</span> also converts the natural frequency <span class=\"fl-inline\">\\sqrt{k/m}</span> into <span class=\"fl-inline\">1/\\sqrt{LC}</span>.</p>",
   "other": {
    "A": "<p>A larger <i>C</i> reduces electrical restoring voltage for a given charge, so it corresponds to greater compliance, not greater stiffness.</p>",
    "B": "<p>Inductance multiplies charge acceleration and corresponds to mass.</p>",
@@ -322,7 +322,7 @@ Feynman.add('1-25', 'answers', {
  "MCQ-33": {
   "answer": "A",
   "page": 11,
-  "why": "<p>Since displacement maps to charge, differentiating gives velocity <span class=\"fl-inline\">\\dot x\\to\\dot q=I</span>.</p><p>This mapping also aligns dissipative power: <i>bv<sup>2</sup>→ RI<sup>2</sup></i>. It aligns source power as well: <i>Fv→ VI</i>.</p>",
+  "why": "<p>The coordinate corresponding to displacement is charge. Taking a time derivative maps <span class=\"fl-inline\">\\dot x</span> to <span class=\"fl-inline\">\\dot q=I</span>. As checks, the input power <span class=\"fl-inline\">Fv</span> becomes <span class=\"fl-inline\">VI</span> and the viscous loss rate <span class=\"fl-inline\">bv^2</span> becomes <span class=\"fl-inline\">RI^2</span>.</p>",
   "other": {
    "B": "<p>Charge corresponds to mechanical displacement itself.</p>",
    "C": "<p>Voltage is the generalized drive corresponding to force.</p>",
@@ -482,7 +482,7 @@ Feynman.add('1-25', 'answers', {
  "MCQ-49": {
   "answer": "C",
   "page": 15,
-  "why": "<p><i>Z=30+i40 Ω</i>, so <i>|Z|=√(30<sup>2</sup>+40<sup>2</sup>)=50 Ω</i>.</p><p>The phase is <i>tan<sup>−1</sup>(40/30)=53.1°</i>, so voltage leads current for this net inductive series load.</p>",
+  "why": "<p>Series elements share the same current phasor, so their complex impedances add. The resistive and reactive contributions are perpendicular in the complex plane.</p><span class=\"fl-display\">Z=(30+40i)\\,\\Omega,</span><span class=\"fl-display\">|Z|=\\sqrt{30^2+40^2}\\,\\Omega=50\\,\\Omega.</span><p>The phase is <span class=\"fl-inline\">\\arctan(40/30)\\approx53.1^\\circ</span>. With the <span class=\"fl-inline\">e^{i\\omega t}</span> convention, the positive angle means voltage leads current.</p>",
   "other": {
    "A": "<p><i>70 Ω</i> adds the magnitudes as if the two phasors were aligned.</p>",
    "B": "<p><i>10 Ω</i> would be the magnitude of opposing collinear reactances <i>i30</i> and <i>-i40</i>.</p>",
