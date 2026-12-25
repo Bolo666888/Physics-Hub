@@ -2,7 +2,7 @@ Feynman.add('1-46', 'answers', {
  "MCQ-01": {
   "answer": "B",
   "page": 3,
-  "why": "<p>Treating the pawl as thermal matter restores the reverse pathway and zero average drift.</p><p><b>Diagnostic reasoning.</b> Analyze every component at the common temperature instead of assigning noise only to the part that helps the desired motion. For the one-bath mechanism, include the pawl, spring, damping, and their thermal noise in one system boundary. Check the equal-temperature, zero-load limit: mean drift must vanish even though event activity remains finite. A convincing explanation identifies the reverse event that restores balance instead of merely invoking a prohibition.</p>",
+  "why": "<p>Thermal impacts turn the vanes in both directions. At the same temperature the pawl can also acquire enough energy to lift, allowing a backward step. With no load these complete forward and reverse pathways have equal mean currents. A resisting load makes the work-producing direction less favorable.</p>",
   "other": {
    "A": "<p>Gas impacts make the vanes fluctuate continually.</p>",
    "C": "<p>The failure follows while energy conservation remains exact.</p>",
@@ -12,7 +12,7 @@ Feynman.add('1-46', 'answers', {
  "MCQ-02": {
   "answer": "D",
   "page": 3,
-  "why": "<p>Restoring force brings the pawl back so it can engage the next tooth.</p><p><b>Diagnostic reasoning.</b> The spring creates the barrier energy while damping is separately needed to settle the pawl. For the one-bath mechanism, include the pawl, spring, damping, and their thermal noise in one system boundary. Check the equal-temperature, zero-load limit: mean drift must vanish even though event activity remains finite. A convincing explanation identifies the reverse event that restores balance instead of merely invoking a prohibition.</p>",
+  "why": "<p>A tooth lifts the pawl and stores energy in the spring. The restoring force then pulls the pawl toward the next gap. The stored energy is finite and is replenished by lifting the pawl each time, so it cannot provide sustained work over many cycles.</p>",
   "other": {
    "A": "<p>A mechanical spring is not a refrigerator.</p>",
    "B": "<p>A spring stores finite energy and cannot be a cyclic work source by itself.</p>",
@@ -22,7 +22,7 @@ Feynman.add('1-46', 'answers', {
  "MCQ-03": {
   "answer": "A",
   "page": 3,
-  "why": "<p>Damping makes engagement possible and heats the ratchet side, whose fluctuations must then be included.</p><p><b>Diagnostic reasoning.</b> A consistent equilibrium model pairs damping with matching noise through fluctuation-dissipation physics. For the one-bath mechanism, include the pawl, spring, damping, and their thermal noise in one system boundary. Check the equal-temperature, zero-load limit: mean drift must vanish even though event activity remains finite. A convincing explanation identifies the reverse event that restores balance instead of merely invoking a prohibition.</p>",
+  "why": "<p>A spring alone lets the pawl bounce. Damping lets it settle by passing mechanical energy into the surrounding material. At thermal equilibrium that coupling also produces random kicks capable of lifting the pawl. Keeping the dissipation while suppressing the kicks would give a spurious directional bias.</p>",
   "other": {
    "B": "<p>Effective damping is irreversible after bath variables are omitted, but underlying mechanics may remain reversible.</p>",
    "C": "<p>Damping does not make matter infinitely stiff or fluctuation free.</p>",
@@ -32,7 +32,7 @@ Feynman.add('1-46', 'answers', {
  "MCQ-04": {
   "answer": "C",
   "page": 4,
-  "why": "<p><i>e<sup>−7</sup>=9.12×10<sup>−4</sup></i>.</p><p><b>Diagnostic reasoning.</b> Write barrier energy divided by thermal energy in the exponent and verify that a costly fluctuation has weight below one. For the one-bath mechanism, include the pawl, spring, damping, and their thermal noise in one system boundary. Check the equal-temperature, zero-load limit: mean drift must vanish even though event activity remains finite. A convincing explanation identifies the reverse event that restores balance instead of merely invoking a prohibition.</p>",
+  "why": "<p>Divide the barrier by the thermal energy before placing it in the negative exponent,</p><span class=\"fl-display\">e^{-\\varepsilon/(k_BT)}=e^{-7}\\simeq9.12\\times10^{-4}.</span><p>This is a dimensionless suppression factor. Multiplying by an attempt frequency would give an activated rate in the simple model.</p>",
   "other": {
    "A": "<p>A dimensionless barrier ratio is not itself a probability factor.</p>",
    "B": "<p>Taking the reciprocal of 7 misses exponential suppression.</p>",
@@ -42,7 +42,7 @@ Feynman.add('1-46', 'answers', {
  "MCQ-05": {
   "answer": "B",
   "page": 4,
-  "why": "<p>Detailed balance gives zero drift but nonzero forward and backward activity.</p><p><b>Diagnostic reasoning.</b> Distinguish a stationary distribution with active transitions from mechanical rest. For the one-bath mechanism, include the pawl, spring, damping, and their thermal noise in one system boundary. Check the equal-temperature, zero-load limit: mean drift must vanish even though event activity remains finite. A convincing explanation identifies the reverse event that restores balance instead of merely invoking a prohibition.</p>",
+  "why": "<p>A step through one tooth adds <span class=\"fl-inline\">\\theta</span> in the forward direction and subtracts it in reverse. At equal temperature and zero load detailed balance gives <span class=\"fl-inline\">r_+=r_-</span>, hence</p><span class=\"fl-display\">\\langle\\omega\\rangle=\\theta(r_+-r_-)=0.</span><p>The sum of rates can remain positive. A short record can therefore show several steps even though the long-time drift vanishes.</p>",
   "other": {
    "A": "<p>Clockwise events are balanced by complete reverse events.</p>",
    "C": "<p>The tooth shape does not make the opposite direction universally preferred.</p>",
@@ -52,7 +52,7 @@ Feynman.add('1-46', 'answers', {
  "MCQ-06": {
   "answer": "A",
   "page": 4,
-  "why": "<p>Activity is the sum of both directional rates, giving 180 events per second.</p><p><b>Diagnostic reasoning.</b> Use the difference for drift and the sum for activity or fluctuation strength. For engine questions, write separate barrier and energy ledgers for forward and backward tooth steps before comparing rates. Reverse the step direction and confirm that heat and work transfers reverse without violating energy conservation. Confirm that every exponent is dimensionless and every completed step conserves energy before comparing probabilities.</p>",
+  "why": "<p>Activity counts every event once, whichever way it goes. Therefore</p><span class=\"fl-display\">r_++r_-=90+90=180\\,\\mathrm{s^{-1}}.</span><p>The signed rate <span class=\"fl-inline\">r_+-r_-</span> vanishes. Over one second one expects 180 events in total and zero net steps on average.</p>",
   "other": {
    "B": "<p>This counts only one direction.</p>",
    "C": "<p>Only the net rate is zero; transitions continue.</p>",
@@ -62,7 +62,7 @@ Feynman.add('1-46', 'answers', {
  "MCQ-07": {
   "answer": "D",
   "page": 5,
-  "why": "<p>Equilibrium stationary probability currents cancel even in an asymmetric coordinate.</p><p><b>Diagnostic reasoning.</b> Search for a maintained temperature, chemical, temporal, or feedback resource before calling an asymmetric device a motor. For engine questions, write separate barrier and energy ledgers for forward and backward tooth steps before comparing rates. Reverse the step direction and confirm that heat and work transfers reverse without violating energy conservation. Confirm that every exponent is dimensionless and every completed step conserves energy before comparing probabilities.</p>",
+  "why": "<p>A sharper tooth can alter crossing times and the fluctuations seen in a short movie. At equilibrium each complete transition still balances its reverse. Geometry supplies no continuing source of free energy to sustain a mean rotation.</p>",
   "other": {
    "A": "<p>No finite shape eliminates reverse thermal pathways in equilibrium.</p>",
    "B": "<p>Geometry changes barriers but is not a consumed free-energy resource.</p>",
@@ -72,7 +72,7 @@ Feynman.add('1-46', 'answers', {
  "MCQ-08": {
   "answer": "C",
   "page": 5,
-  "why": "<p>The hotter vane side crosses its relevant barrier more often than the colder pawl side.</p><p><b>Diagnostic reasoning.</b> The direction follows the forward-to-reverse rate comparison, not a qualitative appeal to hot objects moving faster. For engine questions, write separate barrier and energy ledgers for forward and backward tooth steps before comparing rates. Reverse the step direction and confirm that heat and work transfers reverse without violating energy conservation. Confirm that every exponent is dimensionless and every completed step conserves energy before comparing probabilities.</p>",
+  "why": "<p>With a common attempt frequency and no load, both barriers are <span class=\"fl-inline\">\\varepsilon</span>. The rate ratio satisfies</p><span class=\"fl-display\">\\ln\\frac{r_+}{r_-}=\\frac{\\varepsilon}{k_B}\\left(\\frac{1}{T_2}-\\frac{1}{T_1}\\right).</span><p>For <span class=\"fl-inline\">T_1&gt;T_2</span> this is positive, so the mean motion is forward. Random backward steps still occur.</p>",
   "other": {
    "A": "<p>Different temperatures break the equal-rate condition.</p>",
    "B": "<p>Rates remain finite in the activated model.</p>",
@@ -82,17 +82,17 @@ Feynman.add('1-46', 'answers', {
  "MCQ-09": {
   "answer": "A",
   "page": 5,
-  "why": "<p>The fluctuation must both lift the pawl and raise the load through one tooth angle.</p><p><b>Diagnostic reasoning.</b> Build the per-step energy ledger before placing terms in an exponential. For engine questions, write separate barrier and energy ledgers for forward and backward tooth steps before comparing rates. Reverse the step direction and confirm that heat and work transfers reverse without violating energy conservation. Confirm that every exponent is dimensionless and every completed step conserves energy before comparing probabilities.</p>",
+  "why": "<p>The vane fluctuation supplies energy <span class=\"fl-inline\">\\varepsilon</span> to lift the pawl. Raising the load through one tooth against constant torque <span class=\"fl-inline\">L</span> requires additional work</p><span class=\"fl-display\">W=\\int_0^\\theta L\\,d\\phi=L\\theta.</span><p>The total forward activation energy is <span class=\"fl-inline\">\\varepsilon+L\\theta</span>. At zero torque only the pawl barrier remains.</p>",
   "other": {
    "B": "<p>The load increases rather than decreases the forward barrier.</p>",
-   "C": "<p>Torque divided by angle does not have energy units.</p>",
+   "C": "<p>Work is the integral of torque over angle. Dividing by angle would make the load contribution diverge as the step shrinks, and it omits the pawl energy.</p>",
    "D": "<p>The temperature difference sets bias but is not the event's exact energy requirement.</p>"
   }
  },
  "MCQ-10": {
   "answer": "B",
   "page": 5,
-  "why": "<p>The pawl must fluctuate upward by <i>ε</i> before the tooth can slip back.</p><p><b>Diagnostic reasoning.</b> Keep the event trigger separate from energy released after the wheel slips. For engine questions, write separate barrier and energy ledgers for forward and backward tooth steps before comparing rates. Reverse the step direction and confirm that heat and work transfers reverse without violating energy conservation. Confirm that every exponent is dimensionless and every completed step conserves energy before comparing probabilities.</p>",
+  "why": "<p>The pawl bath first supplies <span class=\"fl-inline\">\\varepsilon</span> to clear the tooth. The load can then descend, releasing <span class=\"fl-inline\">L\\theta</span>. In the ideal reverse event these two contributions together return <span class=\"fl-inline\">\\varepsilon+L\\theta</span> to the vane side. Only the first contribution enters the pawl activation factor.</p>",
   "other": {
    "A": "<p>The load work is released during the backward motion rather than required to lift the pawl.</p>",
    "C": "<p>A finite barrier is central to the model.</p>",

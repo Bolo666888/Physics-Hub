@@ -9,7 +9,8 @@ Feynman.add('1-46', 'practice', {
     "The pawl and wheel also fluctuate, restoring backward steps",
     "Energy is not conserved",
     "Sawtooth wheels cannot rotate"
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-02",
@@ -20,7 +21,8 @@ Feynman.add('1-46', 'practice', {
     "It supplies unlimited work",
     "It removes Brownian motion",
     "It returns the pawl toward the teeth after lifting"
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-03",
@@ -31,18 +33,20 @@ Feynman.add('1-46', 'practice', {
     "It violates time reversal at the fundamental level",
     "It makes the pawl perfectly rigid",
     "It removes the need for a reservoir"
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-04",
    "page": 4,
-   "prompt": "<p>A barrier equals <i>7kT</i>. Its Boltzmann factor is closest to</p>",
+   "prompt": "<p>A barrier has energy <span class=\"fl-inline\">\\varepsilon=7k_BT</span>. Which number is closest to its Boltzmann factor?</p>",
    "choices": [
-    "<i>7</i>",
-    "<i>0.143</i>",
-    "<i>9.12×10<sup>−4</sup></i>",
-    "<i>e<sup>7</sup></i>"
-   ]
+    "<span class=\"fl-inline\">7</span>",
+    "<span class=\"fl-inline\">0.143</span>",
+    "<span class=\"fl-inline\">9.12\\times10^{-4}</span>",
+    "<span class=\"fl-inline\">e^7</span>"
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-05",
@@ -53,7 +57,8 @@ Feynman.add('1-46', 'practice', {
     "zero, although it continues to jiggle",
     "always counterclockwise",
     "infinite"
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-06",
@@ -64,7 +69,8 @@ Feynman.add('1-46', 'practice', {
     "<i>90 s<sup>−1</sup></i>",
     "zero",
     "<i>-180 s<sup>−1</sup></i>"
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-07",
@@ -75,40 +81,44 @@ Feynman.add('1-46', 'practice', {
     "Yes, because geometry is energy",
     "Yes, if observed briefly",
     "No; complete pathways still satisfy detailed balance"
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-08",
    "page": 5,
-   "prompt": "<p>With no load and <i>T<sub>1</sub>&gt;T<sub>2</sub></i>, the ideal ratchet tends to move</p>",
+   "prompt": "<p>The ideal model has a common attempt frequency, positive barrier, no load and hotter vanes than pawl, <span class=\"fl-inline\">T_1&gt;T_2</span>. In which direction does it tend to move?</p>",
    "choices": [
     "nowhere under all conditions",
     "randomly with an infinite rate",
     "in the designed forward direction",
     "only if both baths are removed"
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-09",
    "page": 5,
-   "prompt": "<p>For a loaded forward step, the activation energy drawn from the vane side is</p>",
+   "prompt": "<p>Lifting the pawl costs <span class=\"fl-inline\">\\varepsilon</span>. A forward step turns the wheel by <span class=\"fl-inline\">\\theta</span> radians against a constant load torque <span class=\"fl-inline\">L</span>. What activation energy must the vane side supply?</p>",
    "choices": [
-    "<i>ε+Lθ</i>",
-    "<i>ε-Lθ</i>",
-    "<i>L/θ</i>",
-    "<i>k(T<sub>1</sub>-T<sub>2</sub>)</i>"
-   ]
+    "<span class=\"fl-inline\">\\varepsilon+L\\theta</span>",
+    "<span class=\"fl-inline\">\\varepsilon-L\\theta</span>",
+    "<span class=\"fl-inline\">L/\\theta</span>",
+    "<span class=\"fl-inline\">k_B(T_1-T_2)</span>"
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-10",
    "page": 6,
-   "prompt": "<p>In the simplified model, a backward step is initiated by the ratchet side supplying barrier energy</p>",
+   "prompt": "<p>In the ideal loaded ratchet, lifting the pawl costs <span class=\"fl-inline\">\\varepsilon</span> and raising the load costs <span class=\"fl-inline\">L\\theta</span> per forward step. What energy must the pawl bath supply to initiate a backward step?</p>",
    "choices": [
-    "<i>Lθ+ε</i>",
-    "<i>ε</i>",
+    "<span class=\"fl-inline\">L\\theta+\\varepsilon</span>",
+    "<span class=\"fl-inline\">\\varepsilon</span>",
     "zero",
-    "<i>kT<sub>1</sub></i> exactly"
-   ]
+    "<span class=\"fl-inline\">k_BT_1</span> exactly"
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-11",
