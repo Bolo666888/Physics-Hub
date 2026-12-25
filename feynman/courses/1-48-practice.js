@@ -650,7 +650,7 @@ Feynman.add('1-48', 'practice', {
    "id": "FRQ-17",
    "page": 18,
    "title": "Coupled-pendulum normal modes",
-   "prompt": "<p>Equal small-angle pendulums obey <i>(d²(x)/dt²)=-ω<sub>0</sub><sup>2</sup>x-κ(x-y)</i> and <i>(d²(y)/dt²)=-ω<sub>0</sub><sup>2</sup>y-κ(y-x)</i>, where <i>κ&gt;0</i>.</p><p><b>(a) (3 points)</b> Test the in-phase pattern <i>x=y</i> and find its frequency.</p><p><b>(b) (3 points)</b> Test the out-of-phase pattern <i>x=-y</i> and find its frequency.</p><p><b>(c) (3 points)</b> Explain physically why the second frequency is higher.</p><p><b>(d) (3 points)</b> Write normal coordinates that decouple the equations.</p>"
+   "prompt": "<p>Equal small-angle pendulums obey <span class=\"fl-inline\">\\ddot x=-\\omega_0^2 x-\\kappa(x-y)</span> and <span class=\"fl-inline\">\\ddot y=-\\omega_0^2 y-\\kappa(y-x)</span>, where <i>κ&gt;0</i>.</p><p><b>(a) (3 points)</b> Test the in-phase pattern <i>x=y</i> and find its frequency.</p><p><b>(b) (3 points)</b> Test the out-of-phase pattern <i>x=-y</i> and find its frequency.</p><p><b>(c) (3 points)</b> Explain physically why the second frequency is higher.</p><p><b>(d) (3 points)</b> Write normal coordinates that decouple the equations.</p>"
   },
   {
    "id": "FRQ-18",

@@ -232,7 +232,7 @@ Feynman.add('1-50', 'lessons', [
     "kind": "example"
    },
    {
-    "body": "<p>For harmonic <i>n</i>, the contribution depends on <i>a<sub>n</sub><sup>2</sup>+b<sub>n</sub><sup>2</sup>=A<sub>n</sub><sup>2</sup></i>, not phase <i>φ<sub>n</sub></i>. Shifting a harmonic in time changes its cosine and sine coefficients but preserves their squared sum. Thus total mean square is time-origin invariant.</p><p>In physical systems, energy may include derivatives or frequency-dependent constants. For a string, kinetic and potential energies require <i>(d(y)/dt)</i> and <i>y<sub>x</sub></i>; each mode's energy includes frequency and wave-number factors. Parseval's core statement remains: orthogonal modes contribute additively when the correct energy inner product is used.</p>",
+    "body": "<p>For harmonic <i>n</i>, the contribution depends on <i>a<sub>n</sub><sup>2</sup>+b<sub>n</sub><sup>2</sup>=A<sub>n</sub><sup>2</sup></i>, not phase <i>φ<sub>n</sub></i>. Shifting a harmonic in time changes its cosine and sine coefficients but preserves their squared sum. Thus total mean square is time-origin invariant.</p><p>In physical systems, energy may include derivatives or frequency-dependent constants. For a string, kinetic and potential energies require <span class=\"fl-inline\">\\partial_t y</span> and <i>y<sub>x</sub></i>; each mode's energy includes frequency and wave-number factors. Parseval's core statement remains: orthogonal modes contribute additively when the correct energy inner product is used.</p>",
     "heading": "Energy distribution and phase",
     "major": true
    },

@@ -402,7 +402,7 @@ Feynman.add('1-49', 'practice', {
    "prompt": "<p>Normal coordinates for equal coupled oscillators can be chosen as</p>",
    "choices": [
     "<i>xy</i> and <i>x/y</i>",
-    "<i>(d(x)/dt)</i> and <i>(d(y)/dt)</i> only",
+    "<span class=\"fl-inline\">\\dot x</span> and <span class=\"fl-inline\">\\dot y</span> only",
     "<i>x+k</i> and <i>y-k</i>",
     "<i>(x+y)/√(2)</i> and <i>(x-y)/√(2)</i>"
    ]
@@ -584,7 +584,7 @@ Feynman.add('1-49', 'practice', {
    "id": "FRQ-06",
    "page": 15,
    "title": "Two-mode initial conditions",
-   "prompt": "<p>A fixed string has <i>y(x,0)=asin(π x/L)+bsin(2π x/L)</i> and <i>(d(y)/dt)(x,0)=0</i>.</p><p><b>(a) (3 points)</b> Write the subsequent ideal motion.</p><p><b>(b) (3 points)</b> Verify both boundary conditions.</p><p><b>(c) (3 points)</b> Verify initial displacement and velocity.</p><p><b>(d) (3 points)</b> Describe when the whole shape first exactly repeats.</p>"
+   "prompt": "<p>A fixed string has <span class=\"fl-inline\">y(x,0)=a\\sin(\\pi x/L)+b\\sin(2\\pi x/L)</span> and <span class=\"fl-inline\">\\partial_t y(x,0)=0</span>.</p><p><b>(a) (3 points)</b> Write the subsequent ideal motion.</p><p><b>(b) (3 points)</b> Verify both boundary conditions.</p><p><b>(c) (3 points)</b> Verify initial displacement and velocity.</p><p><b>(d) (3 points)</b> Describe when the whole shape first exactly repeats.</p>"
   },
   {
    "id": "FRQ-07",
@@ -626,7 +626,7 @@ Feynman.add('1-49', 'practice', {
    "id": "FRQ-13",
    "page": 17,
    "title": "Coupled-pendulum eigenproblem",
-   "prompt": "<p>Equal pendulums obey <i>m(d²(x)/dt²)=-mω<sub>0</sub><sup>2</sup>x-k(x-y)</i> and the corresponding equation for <i>y</i>.</p><p><b>(a) (3 points)</b> Insert <i>x=Ae<sup>iω t</sup>,y=Be<sup>iω t</sup></i>.</p><p><b>(b) (3 points)</b> Find both eigenfrequencies.</p><p><b>(c) (3 points)</b> Find both amplitude ratios.</p><p><b>(d) (3 points)</b> Explain the frequency ordering through spring extension.</p>"
+   "prompt": "<p>Equal pendulums obey <span class=\"fl-inline\">m\\ddot x=-m\\omega_0^2x-k(x-y)</span> and the corresponding equation for <i>y</i>.</p><p><b>(a) (3 points)</b> Insert <i>x=Ae<sup>iω t</sup>,y=Be<sup>iω t</sup></i>.</p><p><b>(b) (3 points)</b> Find both eigenfrequencies.</p><p><b>(c) (3 points)</b> Find both amplitude ratios.</p><p><b>(d) (3 points)</b> Explain the frequency ordering through spring extension.</p>"
   },
   {
    "id": "FRQ-14",
@@ -650,7 +650,7 @@ Feynman.add('1-49', 'practice', {
    "id": "FRQ-17",
    "page": 18,
    "title": "Generalized eigenvalue problem",
-   "prompt": "<p>A finite conservative system obeys <b><i>M</i></b> <i>(d²(</i> <b><i>x</i></b> <i>)/dt²)+</i> <b><i>K</i></b> <b><i>x</i></b> <i>=0</i>, with symmetric positive mass matrix.</p><p><b>(a) (3 points)</b> Derive the generalized eigenvalue equation.</p><p><b>(b) (3 points)</b> State the determinant condition.</p><p><b>(c) (3 points)</b> Explain mode count for <i>N</i> degrees of freedom.</p><p><b>(d) (3 points)</b> Interpret a zero or negative eigenvalue.</p>"
+   "prompt": "<p>A finite conservative system obeys <span class=\"fl-inline\">\\mathbf M\\ddot{\\mathbf x}+\\mathbf K\\mathbf x=\\mathbf0</span>, with symmetric positive mass matrix.</p><p><b>(a) (3 points)</b> Derive the generalized eigenvalue equation.</p><p><b>(b) (3 points)</b> State the determinant condition.</p><p><b>(c) (3 points)</b> Explain mode count for <i>N</i> degrees of freedom.</p><p><b>(d) (3 points)</b> Interpret a zero or negative eigenvalue.</p>"
   },
   {
    "id": "FRQ-18",
