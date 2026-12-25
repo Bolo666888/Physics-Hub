@@ -632,25 +632,29 @@ Feynman.add('3-03', 'practice', {
    "id": "FRQ-05",
    "page": 21,
    "title": "Two-slit phase geometry",
-   "prompt": "<p>Two narrow slits separated by <i>d</i> illuminate a screen distance <i>L</i> away at small coordinate <i>x</i>.</p><p><b>(a) (3 points)</b> Use the two slit-to-screen distances to define path difference and phase difference in the far-field geometry.</p><p><b>(b) (3 points)</b> Apply the paraxial approximation and derive <i>δ(x)</i> and adjacent-fringe spacing.</p><p><b>(c) (3 points)</b> Locate equal-amplitude maxima and minima and check how spacing changes with <i>d</i>, <i>L</i>, and <i>λ</i>.</p><p><b>(d) (3 points)</b> Move the screen toward the slits. Write the exact distance difference, identify the first neglected paraxial correction, and explain why Fresnel phases are then needed.</p>"
+   "prompt": "<p>Two narrow slits separated by <i>d</i> illuminate a screen distance <i>L</i> away at small coordinate <i>x</i>.</p><p><b>(a) (3 points)</b> Use the two slit-to-screen distances to define path difference and phase difference in the far-field geometry.</p><p><b>(b) (3 points)</b> Apply the paraxial approximation and derive <i>δ(x)</i> and adjacent-fringe spacing.</p><p><b>(c) (3 points)</b> Locate equal-amplitude maxima and minima and check how spacing changes with <i>d</i>, <i>L</i>, and <i>λ</i>.</p><p><b>(d) (3 points)</b> Move the screen toward the slits. Write the exact distance difference and its first correction beyond the paraxial result. Distinguish the Fresnel phase across a finite aperture from this higher-order correction.</p>",
+   "section": "2"
   },
   {
    "id": "FRQ-06",
    "page": 21,
    "title": "Two-slit envelope",
-   "prompt": "<p>Each of two slits has rectangular width <i>a</i> and center separation <i>d</i>.</p><p><b>(a) (3 points)</b> Represent one rectangular slit as a continuous aperture amplitude and explain why two translated copies produce an envelope times a two-center sum.</p><p><b>(b) (3 points)</b> Derive the intensity in terms of <i>α</i> and <i>β</i>, stating all geometric definitions.</p><p><b>(c) (3 points)</b> Find the single-slit zeros and two-center maxima, and determine the condition for a missing interference order.</p><p><b>(d) (3 points)</b> Give the two slits unequal widths. Predict the changes in their envelope amplitudes, contrast, and missing-order pattern.</p>"
+   "prompt": "<p>Each of two slits has rectangular width <i>a</i> and center separation <i>d</i>.</p><p><b>(a) (3 points)</b> Represent one rectangular slit as a continuous aperture amplitude and explain why two translated copies produce an envelope times a two-center sum.</p><p><b>(b) (3 points)</b> Derive the intensity in terms of <i>α</i> and <i>β</i>, stating all geometric definitions.</p><p><b>(c) (3 points)</b> Find the single-slit zeros and two-center maxima, and determine the condition for a missing interference order.</p><p><b>(d) (3 points)</b> Give the two slits unequal widths. Predict the changes in their envelope amplitudes, contrast, and missing-order pattern.</p>",
+   "section": "2"
   },
   {
    "id": "FRQ-07",
    "page": 21,
    "title": "Partial source coherence",
-   "prompt": "<p>Two path amplitudes have coherence factor <i>γ=|γ|e<sup>iχ</sup></i>.</p><p><b>(a) (3 points)</b> Define the complex coherence factor and explain which cross term it multiplies without changing the one-path probabilities.</p><p><b>(b) (3 points)</b> Derive the partially coherent two-path probability and the balanced visibility and phase shift.</p><p><b>(c) (3 points)</b> Evaluate the limits <i>|γ|=0</i> and <i>|γ|=1</i>, and distinguish coherence loss from path-amplitude imbalance.</p><p><b>(d) (3 points)</b> Add finite pixel convolution as a separate effect. Design measurements versus source separation and pixel width that estimate coherence independently of blur.</p>"
+   "prompt": "<p>Two path amplitudes have coherence factor <i>γ=|γ|e<sup>iχ</sup></i>.</p><p><b>(a) (3 points)</b> Define the complex coherence factor and explain which cross term it multiplies without changing the one-path probabilities.</p><p><b>(b) (3 points)</b> Derive the partially coherent two-path probability and the balanced visibility and phase shift.</p><p><b>(c) (3 points)</b> Evaluate the limits <i>|γ|=0</i> and <i>|γ|=1</i>, and distinguish coherence loss from path-amplitude imbalance.</p><p><b>(d) (3 points)</b> Add finite pixel convolution as a separate effect. Design measurements versus source separation and pixel width that estimate coherence independently of blur.</p>",
+   "section": "2"
   },
   {
    "id": "FRQ-08",
    "page": 21,
    "title": "Three-slit roots of unity",
-   "prompt": "<p>Three equal path amplitudes have phases separated by <i>2π/3</i>.</p><p><b>(a) (3 points)</b> Place the three equal amplitudes at the specified phases on a complex-plane diagram and justify summing them before applying the Born rule.</p><p><b>(b) (3 points)</b> Evaluate the roots-of-unity sum algebraically and calculate the event probability.</p><p><b>(c) (3 points)</b> Explain why every path can have nonzero one-path probability while their coherent complete-event probability vanishes.</p><p><b>(d) (3 points)</b> Orthogonally mark one path, recalculate the coherent pair plus marked probability, and generalize the cancellation to <i>N</i> equally spaced phases.</p>"
+   "prompt": "<p>Three equal path amplitudes have phases separated by <i>2π/3</i>.</p><p><b>(a) (3 points)</b> Place the three equal amplitudes at the specified phases on a complex-plane diagram and justify summing them before applying the Born rule.</p><p><b>(b) (3 points)</b> Evaluate the roots-of-unity sum algebraically and calculate the event probability.</p><p><b>(c) (3 points)</b> Explain why every path can have nonzero one-path probability while their coherent complete-event probability vanishes.</p><p><b>(d) (3 points)</b> Orthogonally mark one path, recalculate the coherent pair plus marked probability, and generalize the cancellation to <i>N</i> equally spaced phases.</p>",
+   "section": "2"
   },
   {
    "id": "FRQ-09",
