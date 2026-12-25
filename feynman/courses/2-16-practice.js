@@ -632,25 +632,29 @@ Feynman.add('2-16', 'practice', {
    "id": "FRQ-05",
    "page": 17,
    "title": "Motor-generator reciprocity",
-   "prompt": "<p><b>(a) (3 points)</b> Describe the experiment of connecting two similar permanent-magnet machines shaft-to-wires.</p><p><b>(b) (3 points)</b> Write ideal electrical and mechanical power relations for each machine.</p><p><b>(c) (3 points)</b> Predict what changes when the driven motor is mechanically loaded.</p><p><b>(d) (3 points)</b> Explain why the experiment cannot deliver perpetual motion.</p>"
+   "prompt": "<p><b>(a) (3 points)</b> Describe what happens when the electrical terminals of two similar permanent-magnet machines are connected and one shaft is driven externally.</p><p><b>(b) (3 points)</b> Write ideal electrical and mechanical power relations for each machine.</p><p><b>(c) (3 points)</b> Predict what changes when the driven motor is mechanically loaded.</p><p><b>(d) (3 points)</b> Explain why the experiment cannot deliver perpetual motion.</p>",
+   "section": "1"
   },
   {
    "id": "FRQ-06",
    "page": 17,
    "title": "Mutual induction",
-   "prompt": "<p><b>(a) (3 points)</b> Define mutual inductance using primary current <i>I<sub>1</sub></i> and secondary flux linkage <i>λ<sub>2</sub></i>.</p><p><b>(b) (3 points)</b> Derive secondary emf for a time-varying <i>I<sub>1</sub></i>.</p><p><b>(c) (3 points)</b> Calculate emf magnitude for <i>M=0.12 H</i> and a current decrease of <i>3.0 A</i> in <i>15 ms</i>.</p><p><b>(d) (3 points)</b> Explain how secondary loading affects the primary source even though wires are not connected.</p>"
+   "prompt": "<p><b>(a) (3 points)</b> Define mutual inductance using primary current <i>I<sub>1</sub></i> and secondary flux linkage <i>λ<sub>2</sub></i>.</p><p><b>(b) (3 points)</b> Derive secondary emf for a time-varying <i>I<sub>1</sub></i>.</p><p><b>(c) (3 points)</b> Calculate the magnitude of the average induced emf for <i>M=0.12 H</i> and a current decrease of <i>3.0 A</i> in <i>15 ms</i>.</p><p><b>(d) (3 points)</b> Explain how secondary loading affects the primary source even though wires are not connected.</p>",
+   "section": "2"
   },
   {
    "id": "FRQ-07",
    "page": 17,
    "title": "Ideal transformer under load",
-   "prompt": "<p><b>(a) (3 points)</b> Derive the voltage ratio for two windings <i>N<sub>1</sub>,N<sub>2</sub></i> sharing the same core flux.</p><p><b>(b) (3 points)</b> Use ideal power conservation to derive the current ratio.</p><p><b>(c) (3 points)</b> A <i>2400 V</i> primary with <i>N<sub>1</sub>/N<sub>2</sub>=20</i> supplies a <i>12 Ω</i> secondary load. Find ideal secondary voltage and both currents.</p><p><b>(d) (3 points)</b> List four real effects that make the ideal model imperfect.</p>"
+   "prompt": "<p><b>(a) (3 points)</b> Derive the voltage ratio for two windings <i>N<sub>1</sub>,N<sub>2</sub></i> sharing the same core flux.</p><p><b>(b) (3 points)</b> Use ideal power conservation to derive the current ratio.</p><p><b>(c) (3 points)</b> A primary supplied at <span class=\"fl-inline\">2400\\,\\mathrm V</span> rms with <i>N<sub>1</sub>/N<sub>2</sub>=20</i> supplies a <i>12 Ω</i> secondary load. Find ideal secondary voltage and both currents.</p><p><b>(d) (3 points)</b> List four real effects that make the ideal model imperfect.</p>",
+   "section": "2"
   },
   {
    "id": "FRQ-08",
    "page": 17,
    "title": "Self-inductance and RL rise",
-   "prompt": "<p><b>(a) (3 points)</b> Starting from linkage <i>λ=LI</i>, derive induced emf and explain the word back.</p><p><b>(b) (3 points)</b> Write and solve the differential equation for a dc source <i>V</i>, series <i>R</i>, and <i>L</i> switched on at <i>t=0</i>.</p><p><b>(c) (3 points)</b> State current, inductor voltage, and initial slope at zero and long time.</p><p><b>(d) (3 points)</b> Explain the energy distribution during the rise.</p>"
+   "prompt": "<p><b>(a) (3 points)</b> Starting from linkage <i>λ=LI</i>, derive induced emf and explain the word back.</p><p><b>(b) (3 points)</b> With zero initial current, write and solve the differential equation for a dc source <i>V</i>, series <i>R</i>, and <i>L</i> switched on at <i>t=0</i>.</p><p><b>(c) (3 points)</b> State current, passive inductor voltage and current slope just after switching and in the long-time limit.</p><p><b>(d) (3 points)</b> Explain the energy distribution during the rise.</p>",
+   "section": "2"
   },
   {
    "id": "FRQ-09",
