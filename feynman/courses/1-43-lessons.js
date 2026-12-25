@@ -51,7 +51,7 @@ Feynman.add('1-43', 'lessons', [
     "heading": "Why the cross section uses the sum of the radii"
    },
    {
-    "body": "<p>For <i>n<sub>0</sub>=2.5×10<sup>25</sup> m<sup>−3</sup></i> and <i>σ<sub>c</sub>=4.0×10<sup>−19</sup> m<sup>2</sup></i>,</p><span class=\"fl-display\">\\ell=\\frac1{(2.5\\times10^{25})(4.0\\times10^{-19})}=1.0\\times10^{-7}\\ \\mathrm m</span><p>At representative speed <i>v=500 m s<sup>−1</sup></i>, the mean time is <i>l/v=2.0×10<sup>−10</sup> s</i>.</p>",
+    "body": "<p><b>Problem.</b> Take a target density <span class=\"fl-inline\">n_0=2.5\\times10^{25}\\,\\mathrm{m^{-3}}</span>, collision cross section <span class=\"fl-inline\">\\sigma_c=4.0\\times10^{-19}\\,\\mathrm{m^2}</span> and speed <span class=\"fl-inline\">v=500\\,\\mathrm{m/s}</span>. Estimate the mean free path and flight time in the stationary-target model.</p><p><b>Solution.</b> A flight of length <span class=\"fl-inline\">x</span> sweeps out a tube of volume <span class=\"fl-inline\">\\sigma_c x</span>. Setting the expected number <span class=\"fl-inline\">n_0\\sigma_c x</span> of targets in that tube equal to one gives the characteristic flight length.</p><span class=\"fl-display\">\\ell=\\frac1{(2.5\\times10^{25})(4.0\\times10^{-19})}=1.0\\times10^{-7}\\ \\mathrm m</span><p>The product <span class=\"fl-inline\">n_0\\sigma_c</span> has units of inverse length. At the representative speed, the corresponding mean time is</p><span class=\"fl-display\">\\tau=\\frac{\\ell}{v}=\\frac{1.0\\times10^{-7}}{500}\\,\\mathrm s</span><span class=\"fl-display\">=2.0\\times10^{-10}\\,\\mathrm s.</span><p>Individual paths vary. With exponential survival a fraction <span class=\"fl-inline\">e^{-1}</span> of particles reach one mean free path without a collision. Moving targets require averaging over relative velocities.</p>",
     "heading": "Worked Example 2 -- Mean free path",
     "kind": "example"
    },
@@ -97,7 +97,7 @@ Feynman.add('1-43', 'lessons', [
     "body": "<p>Does a positive drift imply most instantaneous molecular velocities point forward?</p>",
     "heading": "Concept Check 3",
     "kind": "check",
-    "answer": "<p><b>Resolution.</b> No. Drift can be a tiny difference between nearly cancelling forward and backward thermal populations.</p>"
+    "answer": "<p>No. Drift is a velocity average, so speed magnitudes matter as well as the number moving each way. For example, two molecules moving at <span class=\"fl-inline\">-1\\,\\mathrm{m/s}</span> and one moving at <span class=\"fl-inline\">+3\\,\\mathrm{m/s}</span> have mean velocity <span class=\"fl-inline\">+1/3\\,\\mathrm{m/s}</span>. In a thermal gas even a small imbalance between opposing motions can give a measurable drift.</p>"
    }
   ]
  },
@@ -144,7 +144,7 @@ Feynman.add('1-43', 'lessons', [
     "major": true
    },
    {
-    "body": "<p>For <i>l=1.0×10<sup>−7</sup> m</i> and <i>v=500 m s<sup>−1</sup></i>,</p><span class=\"fl-display\">D=\\frac13\\ell v=1.67\\times10^{-5}\\ \\mathrm{m^2\\,s^{-1}}</span><p>If <i>dn/dx=-2.0×10<sup>20</sup> m<sup>−4</sup></i>, then</p><span class=\"fl-display\">J_x=-D\\frac{dn}{dx}=3.33\\times10^{15}\\ \\mathrm{m^{-2}\\,s^{-1}}</span><p>directed toward positive <i>x</i>.</p>",
+    "body": "<p><b>Problem.</b> Given <span class=\"fl-inline\">\\ell=1.0\\times10^{-7}\\,\\mathrm m</span>, <span class=\"fl-inline\">v=500\\,\\mathrm{m/s}</span> and <span class=\"fl-inline\">dn/dx=-2.0\\times10^{20}\\,\\mathrm{m^{-4}}</span>, estimate the diffusion coefficient and the number flux in a gas with no bulk motion.</p><p><b>Solution.</b> In the simple isotropic flight model the projection onto one axis gives a factor of one third. Multiply a flight length by a speed to form a diffusivity.</p><span class=\"fl-display\">D=\\frac13\\ell v=1.67\\times10^{-5}\\ \\mathrm{m^2\\,s^{-1}}</span><p>Apply Fick's law using the unrounded diffusivity. The two minus signs give a positive flux.</p><span class=\"fl-display\">J_x=-D\\frac{dn}{dx}=3.33\\times10^{15}\\ \\mathrm{m^{-2}\\,s^{-1}}</span><p>The concentration falls toward positive <span class=\"fl-inline\">x</span>, so the predicted net transport is toward positive <span class=\"fl-inline\">x</span>. A uniform concentration would make the two directions balance even though molecules still cross the plane.</p>",
     "heading": "Worked Example 5 -- Diffusion coefficient",
     "kind": "example"
    },

@@ -23,7 +23,7 @@ Feynman.add('1-42', 'lessons', [
     "body": "<p>At equilibrium, does evaporation stop?</p>",
     "heading": "Concept Check 1",
     "kind": "check",
-    "answer": "<p><b>Resolution.</b> No. Equal opposing fluxes produce zero net change while individual molecules continue crossing the interface in both directions.</p>"
+    "answer": "<p>No. At equilibrium an equal number of molecules cross each way on average, so the net flux is zero. If 1000 molecules per second evaporate from a patch, about 1000 per second must condense on it in steady equilibrium. A constant liquid level measures the difference between those rates.</p>"
    },
    {
     "body": "<p>If vapor is swept away as soon as it forms, the condensation flux is nearly removed and evaporation becomes a net loss. Rather than trust a crude escape calculation, use the accurately measured equilibrium vapor density. At equilibrium, the outgoing rate must equal the fraction of incoming molecules that would be captured. If <i>R</i> is a reflection probability, the sticking probability is <i>1-R</i>, and</p><span class=\"fl-display\">\\Phi_e\\sim nv(1-R)</span><p>This relation predicts maximum evaporation into a good vacuum from equilibrium vapor data. Latent cooling can lower the surface temperature, so maintaining a specified <i>T</i> may require heat input. Mass transport away from the interface can also become rate limiting; the kinetic surface flux is not always the bottleneck.</p>",
