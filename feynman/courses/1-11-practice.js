@@ -423,7 +423,8 @@ Feynman.add('1-11', 'practice', {
     "<i>(3,-2,1) m s<sup>−2</sup></i>",
     "<i>(3,-4,1) m s<sup>−2</sup></i>",
     "<i>(4,-2,0) m s<sup>−2</sup></i>"
-   ]
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-39",
@@ -445,7 +446,8 @@ Feynman.add('1-11', 'practice', {
     "<i>(0,0) m s<sup>−2</sup></i>",
     "<i>(-8,8) m s<sup>−2</sup></i>",
     "<i>(2,2) m s<sup>−2</sup></i>"
-   ]
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-41",
@@ -500,7 +502,8 @@ Feynman.add('1-11', 'practice', {
     "<i>-12</i>",
     "<i>0</i>",
     "<i>(8,-2,-6)</i>"
-   ]
+   ],
+   "section": "7"
   },
   {
    "id": "MCQ-46",
@@ -522,7 +525,8 @@ Feynman.add('1-11', 'practice', {
     "<i>30°</i>",
     "<i>120°</i>",
     "<i>90°</i>"
-   ]
+   ],
+   "section": "7"
   },
   {
    "id": "MCQ-48",
@@ -533,7 +537,8 @@ Feynman.add('1-11', 'practice', {
     "<i>(</i><b><i>A</i></b><i>·</i><b><i>B</i></b><i>)/(</i><b><i>B</i></b><i>·</i><b><i>B</i></b><i>)</i><b><i>B</i></b>",
     "<i>(</i><b><i>A</i></b><i>·</i><b><i>B</i></b><i>)/|</i><b><i>B</i></b><i>|</i>",
     "<i>(</i><b><i>A</i></b><i>·</i><b><i>B</i></b><i>)</i><b><i>B</i></b>"
-   ]
+   ],
+   "section": "7"
   },
   {
    "id": "MCQ-49",
@@ -544,7 +549,8 @@ Feynman.add('1-11', 'practice', {
     "<i>(15,-2) J</i>",
     "<i>22 J</i>",
     "<i>7 J</i>"
-   ]
+   ],
+   "section": "7"
   },
   {
    "id": "MCQ-50",

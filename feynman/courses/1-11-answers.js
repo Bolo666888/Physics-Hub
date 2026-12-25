@@ -372,7 +372,7 @@ Feynman.add('1-11', 'answers', {
  "MCQ-38": {
   "answer": "B",
   "page": 12,
-  "why": "<p>Newton's law gives</p><span class=\"fl-display\">\\mathbf a=\\frac{\\mathbf F}m=\\frac{(6,-4,2)}{2.0}\\,\\mathrm{m/s^2}=(3,-2,1)\\,\\mathrm{m/s^2}</span><p>Every component is divided by the same scalar mass.</p>",
+  "why": "<p>The mass is a scalar, so the same factor <span class=\"fl-inline\">1/m</span> converts every net-force component to the corresponding acceleration component.</p><span class=\"fl-display\">\\mathbf a=\\frac{\\mathbf F}m=\\frac{(6,-4,2)}{2.0}\\,\\mathrm{m/s^2}=(3,-2,1)\\,\\mathrm{m/s^2}</span><p>Multiplication by <span class=\"fl-inline\">2.0\\,\\mathrm{kg}</span> returns the original force and preserves the negative <span class=\"fl-inline\">y</span> direction.</p>",
   "other": {
    "A": "<p>Multiplying force by mass has the wrong operation and wrong dimensions.</p>",
    "C": "<p>The <i>y</i>-component has not been divided by 2.</p>",
@@ -392,7 +392,7 @@ Feynman.add('1-11', 'answers', {
  "MCQ-40": {
   "answer": "A",
   "page": 13,
-  "why": "<p>The velocity change is</p><span class=\"fl-display\">\\Delta \\mathbf v=(0,8)-(8,0)=(-8,8)\\,\\mathrm{m/s}</span><p>Divide by <i>4.0 s</i> to obtain <i>(-2,2) m s<sup>−2</sup></i>.</p>",
+  "why": "<p>Subtract the initial velocity from the final velocity. Equal initial and final speeds still allow a change in direction.</p><span class=\"fl-display\">\\Delta \\mathbf v=(0,8)-(8,0)=(-8,8)\\,\\mathrm{m/s}</span><p>Dividing by the elapsed time gives the average acceleration.</p><span class=\"fl-display\">\\bar{\\mathbf a}=\\frac{(-8,8)}{4.0}\\,\\mathrm{m/s^2}</span><span class=\"fl-display\">=(-2,2)\\,\\mathrm{m/s^2}.</span><p>The negative <span class=\"fl-inline\">x</span> component removes the initial horizontal motion.</p>",
   "other": {
    "B": "<p>Equal initial and final speeds do not mean equal velocity vectors.</p>",
    "C": "<p>This is the velocity change, not the average acceleration; it has not been divided by time.</p>",
@@ -442,7 +442,7 @@ Feynman.add('1-11', 'answers', {
  "MCQ-45": {
   "answer": "C",
   "page": 14,
-  "why": "<p>Compute</p><span class=\"fl-display\">(2)(4)+(-1)(2)+(3)(-2)=8-2-6=0</span><p>The nonzero vectors are therefore perpendicular.</p>",
+  "why": "<p>Multiply each component by its partner along the same axis, then add the three signed products to obtain a scalar.</p><span class=\"fl-display\">(2)(4)+(-1)(2)+(3)(-2)=8-2-6=0</span><p>The two negative terms cancel the positive one. Since neither vector is zero, the vanishing dot product implies a right angle.</p>",
   "other": {
    "A": "<p><i>16</i> results from ignoring negative contributions.</p>",
    "B": "<p><i>-12</i> might arise from multiplying only selected components.</p>",
@@ -462,7 +462,7 @@ Feynman.add('1-11', 'answers', {
  "MCQ-47": {
   "answer": "A",
   "page": 15,
-  "why": "<p>Use</p><span class=\"fl-display\">\\cos\\theta=\\frac{10}{(5)(4)}=\\frac12</span><p>so <i>θ=60°</i>.</p>",
+  "why": "<p>Divide the given dot product by the product of the lengths to remove the size of both vectors and isolate their relative orientation.</p><span class=\"fl-display\">\\cos\\theta=\\frac{10}{(5)(4)}=\\frac12</span><p>The angle between vectors is taken between zero and <span class=\"fl-inline\">180^\\circ</span>. In that interval <span class=\"fl-inline\">\\cos^{-1}(1/2)=60^\\circ</span>, consistent with a positive dot product.</p>",
   "other": {
    "B": "<p><i>30°</i> has cosine <i>√(3)/2</i>, which would give a larger dot product.</p>",
    "C": "<p>A <i>120°</i> angle has negative cosine and would give <i>-10</i>.</p>",
@@ -472,7 +472,7 @@ Feynman.add('1-11', 'answers', {
  "MCQ-48": {
   "answer": "B",
   "page": 15,
-  "why": "<p>The factor</p><span class=\"fl-display\">\\frac{\\mathbf A\\cdot \\mathbf B}{\\mathbf B\\cdot \\mathbf B}</span><p>supplies the correct signed coefficient of <b><i>B</i></b>. Multiplying by <b><i>B</i></b> gives the parallel vector component.</p>",
+  "why": "<p>Write the parallel component as <span class=\"fl-inline\">c\\mathbf B</span>. The remaining vector must be perpendicular to <span class=\"fl-inline\">\\mathbf B</span>, so <span class=\"fl-inline\">(\\mathbf A-c\\mathbf B)\\cdot\\mathbf B=0</span>. Solving for <span class=\"fl-inline\">c</span> gives</p><span class=\"fl-display\">\\frac{\\mathbf A\\cdot \\mathbf B}{\\mathbf B\\cdot \\mathbf B}</span><p>Multiply this coefficient by <span class=\"fl-inline\">\\mathbf B</span> to obtain the projection vector. Rescaling <span class=\"fl-inline\">\\mathbf B</span> changes the coefficient inversely and leaves the projection unchanged.</p>",
   "other": {
    "A": "<p>Vector subtraction is not projection and need not be parallel to <b><i>B</i></b>.</p>",
    "C": "<p>This is the scalar projection <i>Acosθ</i>, not a vector.</p>",
@@ -482,7 +482,7 @@ Feynman.add('1-11', 'answers', {
  "MCQ-49": {
   "answer": "A",
   "page": 16,
-  "why": "<p>Work is</p><span class=\"fl-display\">W=\\mathbf F\\cdot \\Delta \\mathbf r=(5)(3)+(2)(-1)=(15-2)\\,\\mathrm{J}=13\\,\\mathrm{J}</span>",
+  "why": "<p>Work adds the signed contributions from the two axes. The <span class=\"fl-inline\">x</span> force assists the motion, while the positive <span class=\"fl-inline\">y</span> force acts against the negative <span class=\"fl-inline\">y</span> displacement.</p><span class=\"fl-display\">W=\\mathbf F\\cdot \\Delta \\mathbf r=(5)(3)+(2)(-1)=(15-2)\\,\\mathrm{J}=13\\,\\mathrm{J}</span><p>The resulting scalar is smaller than the horizontal contribution alone, as expected.</p>",
   "other": {
    "B": "<p>Work is a scalar measured in joules, not a vector of componentwise products.</p>",
    "C": "<p><i>22 J</i> comes from adding magnitudes or ignoring the negative displacement component.</p>",
