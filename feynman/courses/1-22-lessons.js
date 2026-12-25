@@ -290,7 +290,7 @@ Feynman.add('1-22', 'lessons', [
     "heading": "Laboratory 1 - An equation-solving ledger"
    },
    {
-    "body": "<p>Solve <i>a(x-2)=x-2</i> for <i>x</i>, considering all real <i>a</i>.</p><p>Bring terms together:</p><span class=\"fl-display\">(a-1)(x-2)=0</span><p>If <i>a≠1</i>, then <i>x=2</i>. If <i>a=1</i>, the equation becomes an identity and every real <i>x</i> is a solution. Dividing immediately by <i>a-1</i> would lose the entire special case.</p><p><b>Check.</b> Substitute both parameter regimes into the original equation.</p>",
+    "body": "<p><b>Problem.</b> Solve <span class=\"fl-inline\">a(x-2)=x-2</span> for <span class=\"fl-inline\">x</span>, considering all real <span class=\"fl-inline\">a</span>.</p><p><b>Solution.</b> Subtract the right side and factor out the common term <span class=\"fl-inline\">x-2</span>.</p><span class=\"fl-display\">(a-1)(x-2)=0</span><p>A product vanishes when either factor is zero. If <span class=\"fl-inline\">a\\ne1</span>, only the second factor can vanish, giving <span class=\"fl-inline\">x=2</span>. For <span class=\"fl-inline\">a=1</span> the first factor vanishes for <b>every</b> real <span class=\"fl-inline\">x</span>.</p><p><b>Check.</b> With <span class=\"fl-inline\">x=2</span> the original equation reads <span class=\"fl-inline\">0=0</span> for any <span class=\"fl-inline\">a</span>. With <span class=\"fl-inline\">a=1</span> it reads <span class=\"fl-inline\">x-2=x-2</span> even for <span class=\"fl-inline\">x=7</span>. Dividing by <span class=\"fl-inline\">a-1</span> at the start would discard that entire second case.</p>",
     "heading": "Worked Example 16 - A parameter and a lost case",
     "kind": "example"
    },
