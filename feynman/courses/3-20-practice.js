@@ -632,13 +632,15 @@ Feynman.add('3-20', 'practice', {
    "id": "FRQ-14",
    "page": 17,
    "title": "Deriving the Ehrenfest equation",
-   "prompt": "<p>A normalized state obeys <i>i</i>ℏ<i>|(d(ψ)/dt)</i>⟩<i>=H|ψ</i>⟩, and A may depend explicitly on time.</p><p><b>(a) (3 points)</b> Differentiate ⟨ <i>A</i>⟩ into bra, operator, and ket contributions.</p><p><b>(b) (3 points)</b> Substitute Schrödinger evolution and obtain the commutator form with the correct sign.</p><p><b>(c) (3 points)</b> State the complete condition for a conserved expectation for every state.</p><p><b>(d) (3 points)</b> Explain how the equation changes if the Hamiltonian itself is time dependent.</p>"
+   "prompt": "<p>A normalized state obeys <span class=\"fl-inline\">i\\hbar\\lvert\\dot\\psi\\rangle=H\\lvert\\psi\\rangle</span>. The observable <span class=\"fl-inline\">A</span> may depend explicitly on time.</p><p><b>(a) (3 points)</b> Differentiate <span class=\"fl-inline\">\\langle A\\rangle</span> into bra, operator, and ket contributions.</p><p><b>(b) (3 points)</b> Substitute Schrödinger evolution and obtain the commutator form with the correct sign.</p><p><b>(c) (3 points)</b> State the complete condition for a conserved expectation for every state.</p><p><b>(d) (3 points)</b> Explain how the equation changes if the Hamiltonian itself is time dependent.</p>",
+   "section": "7"
   },
   {
    "id": "FRQ-15",
    "page": 17,
    "title": "Ehrenfest position and momentum",
-   "prompt": "<p>For <i>H=p<sup>2</sup>/(2m)+V(x)</i>, derive the first-moment equations without using a coordinate-space wavefunction.</p><p><b>(a) (3 points)</b> Use commutator identities to evaluate <i>[H,x]</i>.</p><p><b>(b) (3 points)</b> Evaluate <i>[H,p]</i> for a differentiable potential.</p><p><b>(c) (3 points)</b> Combine the results into centroid equations and compare them with Hamilton's equations.</p><p><b>(d) (3 points)</b> State why the comparison does not assign a Newtonian path to each quantum particle.</p>"
+   "prompt": "<p>For <i>H=p<sup>2</sup>/(2m)+V(x)</i>, derive the first-moment equations without using a coordinate-space wavefunction.</p><p><b>(a) (3 points)</b> Use commutator identities to evaluate <i>[H,x]</i>.</p><p><b>(b) (3 points)</b> Evaluate <i>[H,p]</i> for a differentiable potential.</p><p><b>(c) (3 points)</b> Combine the results into centroid equations and compare them with Hamilton's equations.</p><p><b>(d) (3 points)</b> State why the comparison does not assign a Newtonian path to each quantum particle.</p>",
+   "section": "7"
   },
   {
    "id": "FRQ-16",
@@ -656,7 +658,8 @@ Feynman.add('3-20', 'practice', {
    "id": "FRQ-18",
    "page": 18,
    "title": "Explicit time dependence and driven energy",
-   "prompt": "<p>A Hamiltonian depends on an externally controlled parameter <i>λ(t)</i>, and the observable under study is the Hamiltonian itself.</p><p><b>(a) (3 points)</b> Apply the general expectation-derivative theorem with <i>A=H(t)</i>.</p><p><b>(b) (3 points)</b> Explain why the commutator term vanishes but mean energy need not be conserved.</p><p><b>(c) (3 points)</b> For <i>H=p<sup>2</sup>/(2m)+λ(t)x</i>, express the rate of change of mean energy.</p><p><b>(d) (3 points)</b> Distinguish externally supplied work from uncertainty in an energy measurement.</p>"
+   "prompt": "<p>A Hamiltonian depends on an externally controlled parameter <i>λ(t)</i>, and the observable under study is the Hamiltonian itself.</p><p><b>(a) (3 points)</b> Apply the general expectation-derivative theorem with <i>A=H(t)</i>.</p><p><b>(b) (3 points)</b> Explain why the commutator term vanishes but mean energy need not be conserved.</p><p><b>(c) (3 points)</b> For <i>H=p<sup>2</sup>/(2m)+λ(t)x</i>, express the rate of change of mean energy.</p><p><b>(d) (3 points)</b> Distinguish externally supplied work from uncertainty in an energy measurement.</p>",
+   "section": "7"
   },
   {
    "id": "FRQ-19",
