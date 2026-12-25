@@ -659,26 +659,30 @@ Feynman.add('1-43', 'practice', {
   {
    "id": "FRQ-09",
    "page": 16,
-   "title": "- Two ionic species",
-   "prompt": "<p>A gas has positive and negative singly charged ions with densities <i>n<sub>+</sub></i>, <i>n<sub>-</sub></i> and positive force-mobility magnitudes <i>μ<sub>+</sub></i>, <i>μ<sub>-</sub></i>.</p><p><b>(a) (3 points)</b> Write each signed drift velocity in an electric field <i>E</i>.</p><p><b>(b) (3 points)</b> Compute each conventional current density.</p><p><b>(c) (3 points)</b> Add them to obtain total conductivity.</p><p><b>(d) (3 points)</b> Explain physically why opposite drift directions do not cancel the currents.</p>"
+   "title": "Two ionic species",
+   "prompt": "<p>A gas contains singly charged ions <span class=\"fl-inline\">q_\\pm=\\pm e</span> with densities <span class=\"fl-inline\">n_+,n_-</span> and positive force mobilities <span class=\"fl-inline\">\\mu_+,\\mu_-</span>. The field is <span class=\"fl-inline\">E</span> along a chosen axis.</p><p><b>(a) (3 points)</b> Write each signed drift velocity in an electric field <i>E</i>.</p><p><b>(b) (3 points)</b> Compute each conventional current density.</p><p><b>(c) (3 points)</b> Add them to obtain total conductivity.</p><p><b>(d) (3 points)</b> Explain physically why opposite drift directions do not cancel the currents.</p>",
+   "section": "4"
   },
   {
    "id": "FRQ-10",
    "page": 16,
-   "title": "- Mobility notation audit",
-   "prompt": "<p>One source defines <i>b=v<sub>d</sub>/F</i>; another defines <i>u=v<sub>d</sub>/E</i> for singly charged ions.</p><p><b>(a) (3 points)</b> Relate <i>u</i> and <i>b</i>.</p><p><b>(b) (3 points)</b> Write conductivity using <i>b</i>.</p><p><b>(c) (3 points)</b> Write conductivity using <i>u</i>.</p><p><b>(d) (3 points)</b> Use units to diagnose an accidental extra charge factor.</p>"
+   "title": "Mobility notation audit",
+   "prompt": "<p>For a single species of density <span class=\"fl-inline\">n</span> and signed charge <span class=\"fl-inline\">q=\\pm e</span>, one source defines <span class=\"fl-inline\">b=v_d/F</span>. Another uses the signed field response <span class=\"fl-inline\">u=v_d/E</span>. Use signed components along a common axis.</p><p><b>(a) (3 points)</b> Relate <i>u</i> and <i>b</i>.</p><p><b>(b) (3 points)</b> Write conductivity using <i>b</i>.</p><p><b>(c) (3 points)</b> Write conductivity using <i>u</i>.</p><p><b>(d) (3 points)</b> Use units to diagnose an accidental extra charge factor.</p>",
+   "section": "4"
   },
   {
    "id": "FRQ-11",
    "page": 16,
-   "title": "- Crossing-plane diffusion",
-   "prompt": "<p>Special-molecule density <i>n(x)</i> varies slowly along <i>x</i>, with no bulk flow.</p><p><b>(a) (3 points)</b> Explain which densities are sampled by molecules crossing a plane from each side.</p><p><b>(b) (3 points)</b> Use a first-order expansion to obtain their difference.</p><p><b>(c) (3 points)</b> State the resulting Fick law and kinetic estimate for <i>D</i>.</p><p><b>(d) (3 points)</b> Explain the origin and sign of the factor one third.</p>"
+   "title": "Crossing-plane diffusion",
+   "prompt": "<p>A dilute tracer has slowly varying density <span class=\"fl-inline\">n(x)</span> in a stationary gas. Use an isotropic, single-speed model with speed <span class=\"fl-inline\">v</span> and exponential flights of mean length <span class=\"fl-inline\">\\ell</span>.</p><p><b>(a) (3 points)</b> Explain which densities are sampled by molecules crossing a plane from each side.</p><p><b>(b) (3 points)</b> Use a first-order expansion to obtain their difference.</p><p><b>(c) (3 points)</b> State the resulting Fick law and kinetic estimate for <i>D</i>.</p><p><b>(d) (3 points)</b> Explain the origin and sign of the factor one third.</p>",
+   "section": "5"
   },
   {
    "id": "FRQ-12",
    "page": 16,
-   "title": "- Diffusive flux calculation",
-   "prompt": "<p>A gas has <i>l=2.00×10<sup>−7</sup> m</i>, representative speed <i>v=450 m s<sup>−1</sup></i>, and concentration gradient <i>dn/dx=+3.00×10<sup>20</sup> m<sup>−4</sup></i>.</p><p><b>(a) (3 points)</b> Calculate <i>D</i>.</p><p><b>(b) (3 points)</b> Calculate the signed number flux.</p><p><b>(c) (3 points)</b> Find the number crossing a <i>5.00 cm<sup>2</sup></i> plane in <i>2.00 s</i>, net of the opposite direction.</p><p><b>(d) (3 points)</b> Interpret the direction and distinguish this from the much larger gross crossing traffic.</p>"
+   "title": "Diffusive flux calculation",
+   "prompt": "<p>Take <span class=\"fl-inline\">\\ell=2.00\\times10^{-7}\\,\\mathrm m</span>, <span class=\"fl-inline\">v=450\\,\\mathrm{m\\,s^{-1}}</span> and <span class=\"fl-inline\">dn/dx=+3.00\\times10^{20}\\,\\mathrm{m^{-4}}</span>. Use the isotropic kinetic estimate with no bulk flow. The plane is normal to <span class=\"fl-inline\">x</span>.</p><p><b>(a) (3 points)</b> Calculate <i>D</i>.</p><p><b>(b) (3 points)</b> Calculate the signed number flux.</p><p><b>(c) (3 points)</b> Find the number crossing a <i>5.00 cm<sup>2</sup></i> plane in <i>2.00 s</i>, net of the opposite direction.</p><p><b>(d) (3 points)</b> Interpret the direction and distinguish this from the much larger gross crossing traffic.</p>",
+   "section": "5"
   },
   {
    "id": "FRQ-13",
