@@ -58,7 +58,7 @@ Feynman.add('2-22', 'lessons', [
     "body": "<p>What voltage reaches a load when a real source has its own impedance, and how should source amplitude and phase be represented? A generator is modeled by an ideal sinusoidal electromotive force together with an internal series impedance. Loading then becomes a voltage-divider problem in the complex plane rather than a statement that the source voltage is fixed under all conditions.</p>"
    },
    {
-    "body": "<p>Represent the source by an open-circuit phasor <i>V-tilde<sub>s</sub></i> in series with internal impedance <i>Z<sub>s</sub></i>, driving load <i>Z<sub>L</sub></i>. Reference current flows from the source into the load. Both impedances are linear at the selected frequency, and the wires do not add appreciable delay. Peak or rms amplitudes may be used, but one convention must be retained throughout.</p><span class=\"fl-display\">\\widetilde I=\\frac{\\widetilde V_s}{Z_s+Z_L},\\quad\\widetilde V_L=\\widetilde V_s\\frac{Z_L}{Z_s+Z_L}</span>",
+    "body": "<p>Represent the source by an open-circuit phasor <span class=\"fl-inline\">\\tilde{V}_{s}</span> in series with internal impedance <i>Z<sub>s</sub></i>, driving load <i>Z<sub>L</sub></i>. Reference current flows from the source into the load. Both impedances are linear at the selected frequency, and the wires do not add appreciable delay. Peak or rms amplitudes may be used, but one convention must be retained throughout.</p><span class=\"fl-display\">\\widetilde I=\\frac{\\widetilde V_s}{Z_s+Z_L},\\quad\\widetilde V_L=\\widetilde V_s\\frac{Z_L}{Z_s+Z_L}</span>",
     "heading": "Building the model"
    },
    {
@@ -158,7 +158,7 @@ Feynman.add('2-22', 'lessons', [
     "body": "<p>Can a complicated linear network be replaced, at two accessible terminals, by a simpler source and impedance without changing the load's experience? Yes. Its open-circuit voltage and driving-point impedance determine a Thevenin equivalent; an equivalent current source in parallel with the same impedance gives the Norton form.</p>"
    },
    {
-    "body": "<p>Consider a linear two-terminal network at one angular frequency. Independent sources, dependent linear sources, and impedances may appear internally. The load sees only terminal voltage and current. Define <i>V-tilde<sub>th</sub></i> as open-circuit voltage and <i>Z<sub>th</sub></i> as the terminal impedance found with independent sources deactivated or by a test source when dependent sources remain.</p><span class=\"fl-display\">\\widetilde V=\\widetilde V_\\mathrm{th}-Z_\\mathrm{th}\\widetilde I,\\quad\\widetilde I_N=\\frac{\\widetilde V_\\mathrm{th}}{Z_\\mathrm{th}}</span>",
+    "body": "<p>Consider a linear two-terminal network at one angular frequency. Independent sources, dependent linear sources, and impedances may appear internally. The load sees only terminal voltage and current. Define <span class=\"fl-inline\">\\tilde{V}_{\\rm th}</span> as open-circuit voltage and <i>Z<sub>th</sub></i> as the terminal impedance found with independent sources deactivated or by a test source when dependent sources remain.</p><span class=\"fl-display\">\\widetilde V=\\widetilde V_\\mathrm{th}-Z_\\mathrm{th}\\widetilde I,\\quad\\widetilde I_N=\\frac{\\widetilde V_\\mathrm{th}}{Z_\\mathrm{th}}</span>",
     "heading": "Building the model"
    },
    {
@@ -208,7 +208,7 @@ Feynman.add('2-22', 'lessons', [
     "body": "<p>How is energy transfer represented when voltage and current are not in phase? Instantaneous power is still their product. Cycle averaging separates the in-phase component, which transfers net energy, from the quadrature component, which represents energy borrowed and returned by electric or magnetic storage.</p>"
    },
    {
-    "body": "<p>Use rms phasors for sinusoidal steady state, with load voltage <i>V-tilde</i>, current <i>I-tilde</i>, and impedance <i>Z=R+iX</i>. Passive reference directions are assumed. The conjugate appears because average power must depend on the phase difference rather than the sum of phases. Reactive power is a signed bookkeeping quantity, not additional conserved energy.</p><span class=\"fl-display\">\\widetilde S=\\widetilde V\\widetilde I^*=P+iQ,\\quad P=V_{\\mathrm{rms}}I_{\\mathrm{rms}}\\cos \\phi =I_{\\mathrm{rms}}^2R</span>",
+    "body": "<p>Use rms phasors for sinusoidal steady state, with load voltage <span class=\"fl-inline\">\\tilde{V}</span>, current <span class=\"fl-inline\">\\tilde{I}</span>, and impedance <i>Z=R+iX</i>. Passive reference directions are assumed. The conjugate appears because average power must depend on the phase difference rather than the sum of phases. Reactive power is a signed bookkeeping quantity, not additional conserved energy.</p><span class=\"fl-display\">\\widetilde S=\\widetilde V\\widetilde I^*=P+iQ,\\quad P=V_{\\mathrm{rms}}I_{\\mathrm{rms}}\\cos \\phi =I_{\\mathrm{rms}}^2R</span>",
     "heading": "Building the model"
    },
    {
@@ -308,7 +308,7 @@ Feynman.add('2-22', 'lessons', [
     "body": "<p>How can a circuit pass selected frequency ranges while suppressing others? Frequency-dependent impedances redistribute voltage and current. Poles, zeros, and asymptotic limits reveal low-pass, high-pass, band-pass, or stop-band behavior without requiring a separate time-domain solution for every sinusoid.</p>"
    },
    {
-    "body": "<p>Define transfer function <i>H(iω)=V-tilde<sub>out</sub>/V-tilde<sub>in</sub></i> for a linear time-invariant network with specified source and load impedances. Begin with ideal components, then include loading and loss. A frequency response includes both magnitude and phase; cutoff conventions must be stated.</p><span class=\"fl-display\">H_{RC}(i\\omega )=\\frac1{1+i\\omega  RC},\\quad |H_{RC}|=\\frac1{\\sqrt{1+(\\omega  RC)^2}}</span>",
+    "body": "<p>Define transfer function <i>H(iω)=</i><span class=\"fl-inline\">\\tilde{V}_{\\rm out}</span><i>/</i><span class=\"fl-inline\">\\tilde{V}_{\\rm in}</span> for a linear time-invariant network with specified source and load impedances. Begin with ideal components, then include loading and loss. A frequency response includes both magnitude and phase; cutoff conventions must be stated.</p><span class=\"fl-display\">H_{RC}(i\\omega )=\\frac1{1+i\\omega  RC},\\quad |H_{RC}|=\\frac1{\\sqrt{1+(\\omega  RC)^2}}</span>",
     "heading": "Building the model"
    },
    {
@@ -415,7 +415,7 @@ Feynman.add('2-22', 'lessons', [
     "kind": "example"
    },
    {
-    "body": "<p><b>Problem.</b> A resistor and capacitor are connected in parallel to a known rms voltage.</p><p><b>Plan.</b> Add admittances because branch voltage is common.</p><p><b>Solution.</b> Use <i>Y=1/R+iω C</i> and <i>I-tilde=YV-tilde</i>. The source current is the vector sum of an in-phase resistive current and a leading capacitive current.</p><p><b>Interpretation.</b> The source current is the vector sum of an in-phase resistive current and a leading capacitive current.</p><p><b>Extension.</b> Increasing frequency rotates total current toward the capacitive direction and increases its magnitude.</p>",
+    "body": "<p><b>Problem.</b> A resistor and capacitor are connected in parallel to a known rms voltage.</p><p><b>Plan.</b> Add admittances because branch voltage is common.</p><p><b>Solution.</b> Use <i>Y=1/R+iω C</i> and <span class=\"fl-inline\">\\tilde{I}</span><i>=Y</i><span class=\"fl-inline\">\\tilde{V}</span>. The source current is the vector sum of an in-phase resistive current and a leading capacitive current.</p><p><b>Interpretation.</b> The source current is the vector sum of an in-phase resistive current and a leading capacitive current.</p><p><b>Extension.</b> Increasing frequency rotates total current toward the capacitive direction and increases its magnitude.</p>",
     "heading": "Worked Example 3 - Parallel branch current",
     "kind": "example"
    },
@@ -435,7 +435,7 @@ Feynman.add('2-22', 'lessons', [
     "kind": "example"
    },
    {
-    "body": "<p><b>Problem.</b> A three-node reactive-resistive network is driven from one node.</p><p><b>Plan.</b> Assign node phasors and write admittance-weighted current balance.</p><p><b>Solution.</b> Each branch current is <i>(V-tilde<sub>j</sub>-V-tilde<sub>k</sub>)Y<sub>jk</sub></i>; their sum at an internal node is zero. The complex linear system determines every magnitude and phase without separate differential equations.</p><p><b>Interpretation.</b> The complex linear system determines every magnitude and phase without separate differential equations.</p><p><b>Extension.</b> If a branch is removed, its admittance is zero and the corresponding matrix term disappears.</p>",
+    "body": "<p><b>Problem.</b> A three-node reactive-resistive network is driven from one node.</p><p><b>Plan.</b> Assign node phasors and write admittance-weighted current balance.</p><p><b>Solution.</b> Each branch current is <i>(</i><span class=\"fl-inline\">\\tilde{V}_{j}</span><i>-</i><span class=\"fl-inline\">\\tilde{V}_{k}</span><i>)Y<sub>jk</sub></i>; their sum at an internal node is zero. The complex linear system determines every magnitude and phase without separate differential equations.</p><p><b>Interpretation.</b> The complex linear system determines every magnitude and phase without separate differential equations.</p><p><b>Extension.</b> If a branch is removed, its admittance is zero and the corresponding matrix term disappears.</p>",
     "heading": "Worked Example 7 - Nodal AC bridge",
     "kind": "example"
    },

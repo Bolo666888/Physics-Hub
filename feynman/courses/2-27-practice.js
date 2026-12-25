@@ -25,7 +25,7 @@ Feynman.add('2-27', 'practice', {
   {
    "id": "MCQ-03",
    "page": 6,
-   "prompt": "<p>With outward normal, what does positive <i>∮</i> <b><i>J</i></b> <i>·</i> <b><i>n</i></b> <i>̂ da</i> mean?</p>",
+   "prompt": "<p>With outward normal, what does positive <i>∮</i> <b><i>J</i></b> <i>·</i> <span class=\"fl-inline\">\\hat{\\mathbf{n}}</span><i> da</i> mean?</p>",
    "choices": [
     "Net charge is leaving the volume.",
     "Enclosed charge must increase.",

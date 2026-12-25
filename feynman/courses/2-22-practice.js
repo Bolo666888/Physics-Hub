@@ -137,8 +137,8 @@ Feynman.add('2-22', 'practice', {
    "page": 6,
    "prompt": "<p>Using rms phasors, what is complex power?</p>",
    "choices": [
-    "<i>V-tildeI-tilde<sup>*</sup></i>.",
-    "<i>V-tildeI-tilde</i>.",
+    "<span class=\"fl-inline\">\\tilde{V}</span><span class=\"fl-inline\">\\tilde{I}^{*}</span>.",
+    "<span class=\"fl-inline\">\\tilde{V}</span><span class=\"fl-inline\">\\tilde{I}</span>.",
     "<i>V/I</i>.",
     "<i>I/V</i>."
    ]

@@ -8,7 +8,7 @@ Feynman.add('2-26', 'practice', {
     "<i>φ'=0</i>, <b><i>A</i></b> <i>'=</i> <b><i>v</i></b> <i>φ'/c<sup>2</sup></i>",
     "<i>φ'=q r'</i>, <b><i>A</i></b> <i>'=0</i>",
     "<i>φ'=q/(4πε<sub>0</sub>r')</i>, <b><i>A</i></b> <i>'=0</i>",
-    "<i>φ'=0</i>, <b><i>A</i></b> <i>'=q</i> <b><i>r</i></b> <i>̂/r'</i>"
+    "<i>φ'=0</i>, <b><i>A</i></b> <i>'=q</i> <span class=\"fl-inline\">\\hat{\\mathbf{r}}</span><i>/r'</i>"
    ]
   },
   {
