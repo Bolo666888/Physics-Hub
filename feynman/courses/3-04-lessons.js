@@ -439,27 +439,27 @@ Feynman.add('3-04', 'lessons', [
   "page": 17,
   "groups": [
    {
-    "body": "<p><b>Problem.</b> Bosons occupy orthogonal states <i>a</i> and <i>b</i>. Normalize the symmetric labelled expression.</p><p><b>Plan.</b> Check overlap of the two product kets.</p><p><b>Calculation.</b> The products are orthogonal, so <i>(|a</i>⟩<i>|b</i>⟩<i>+|b</i>⟩<i>|a</i>⟩<i>)/√(2)</i> has unit norm.</p><p><b>Interpretation.</b> Labels disappear from physical predictions while exchange correlation remains.</p><p><b>Check.</b> Exchange leaves the state unchanged.</p><p><b>Next step.</b> For nonorthogonal modes include cross overlap in normalization.</p>",
+    "body": "<p><b>Problem.</b> One boson occupies each of two orthogonal states <span class=\"fl-inline\">a</span> and <span class=\"fl-inline\">b</span>. Normalize the symmetric expression in particle slots.</p><p><b>Solution.</b> Write <span class=\"fl-inline\">|ab\\rangle=|a\\rangle_1|b\\rangle_2</span>. For normalized states the squared norm of the sum is</p><span class=\"fl-display\">\\||ab\\rangle+|ba\\rangle\\|^2=2+2\\langle a|b\\rangle\\langle b|a\\rangle.</span><p>Orthogonality removes the cross term. Hence <span class=\"fl-inline\">|\\psi\\rangle=(|ab\\rangle+|ba\\rangle)/\\sqrt2</span>, unchanged when the slots are interchanged.</p><p><b>Check.</b> If <span class=\"fl-inline\">s=\\langle a|b\\rangle</span> is nonzero, divide by <span class=\"fl-inline\">\\sqrt{2+2|s|^2}</span> instead. At <span class=\"fl-inline\">b=a</span> the numerator is <span class=\"fl-inline\">2|aa\\rangle</span> and its norm is two, giving just <span class=\"fl-inline\">|aa\\rangle</span>.</p>",
     "heading": "Worked Example 1 - Normalize two orthogonal boson modes",
     "kind": "example"
    },
    {
-    "body": "<p><b>Problem.</b> Construct the normalized state of two bosons in mode <i>a</i>.</p><p><b>Plan.</b> Use occupation creation rather than double counting labelled products.</p><p><b>Calculation.</b> <i>|2<sub>a</sub></i>⟩<i>=(a<sub>a</sub></i><sup>†</sup><i>)<sup>2</sup>|0</i>⟩<i>/√(2!)</i>.</p><p><b>Interpretation.</b> There is one occupation pattern, not two assignments.</p><p><b>Check.</b> Annihilation gives <i>a|2</i>⟩<i>=√(2)|1</i>⟩.</p><p><b>Next step.</b> Interactions can make this occupation state not an energy eigenstate.</p>",
+    "body": "<p><b>Problem.</b> Construct the normalized occupation state of two bosons in mode <span class=\"fl-inline\">a</span>.</p><p><b>Solution.</b> Apply the creation operator twice. Its first action on the vacuum gives <span class=\"fl-inline\">|1_a\\rangle</span> and its second supplies <span class=\"fl-inline\">\\sqrt2</span>.</p><span class=\"fl-display\">(a^\\dagger)^2|0\\rangle=\\sqrt2\\,|2_a\\rangle,\\qquad |2_a\\rangle=\\frac{(a^\\dagger)^2}{\\sqrt{2!}}|0\\rangle.</span><p>Both bosons occupy a single mode. Counting the two particle orderings as separate outcomes would double-count that occupation.</p><p><b>Check.</b> Acting with <span class=\"fl-inline\">a</span> gives <span class=\"fl-inline\">\\sqrt2\\,|1_a\\rangle</span>, so <span class=\"fl-inline\">\\langle a^\\dagger a\\rangle=2</span>. If the Hamiltonian couples this occupation to other modes, the normalized state need not have definite energy.</p>",
     "heading": "Worked Example 2 - Two bosons in one mode",
     "kind": "example"
    },
    {
-    "body": "<p><b>Problem.</b> Apply creation to a mode containing <i>n=8</i> bosons.</p><p><b>Plan.</b> Use <i>a</i><sup>†</sup><i>|n</i>⟩<i>=√(n+1)|n+1</i>⟩.</p><p><b>Calculation.</b> The amplitude factor is <i>3</i>, and the corresponding rate factor is <i>9</i>.</p><p><b>Interpretation.</b> Existing occupation enhances transition probability into the same mode.</p><p><b>Check.</b> Squaring the amplitude gives <i>n+1</i>.</p><p><b>Next step.</b> Compare with a transition into an empty orthogonal mode.</p>",
+    "body": "<p><b>Problem.</b> Apply creation to a mode containing eight bosons. Compare the transition rate with creation in an empty orthogonal mode of equal coupling.</p><p><b>Solution.</b> From <span class=\"fl-inline\">|n\\rangle=(a^\\dagger)^n|0\\rangle/\\sqrt{n!}</span>, one more creation leaves a ratio of normalization factors.</p><span class=\"fl-display\">a^\\dagger|8\\rangle=\\sqrt{\\frac{9!}{8!}}\\,|9\\rangle=3|9\\rangle.</span><p>The amplitude grows by three and the rate by <span class=\"fl-inline\">3^2=9</span> relative to an empty mode.</p><p><b>Check.</b> A distinct empty mode <span class=\"fl-inline\">b</span> gives <span class=\"fl-inline\">b^\\dagger|8_a,0_b\\rangle=|8_a,1_b\\rangle</span>. Its factor stays one because only the occupation of the receiving mode enters.</p>",
     "heading": "Worked Example 3 - Creation enhancement",
     "kind": "example"
    },
    {
-    "body": "<p><b>Problem.</b> Compare absorption from <i>|0</i>⟩ and <i>|5</i>⟩.</p><p><b>Plan.</b> Apply <i>a|n</i>⟩<i>=√(n)|n-1</i>⟩.</p><p><b>Calculation.</b> Vacuum absorption amplitude is zero. From five photons the field factor is <i>√(5)</i>, giving rate factor five.</p><p><b>Interpretation.</b> Absorption requires an initial quantum in that mode.</p><p><b>Check.</b> No negative occupation appears.</p><p><b>Next step.</b> Detector dark counts arise from other physics, not ideal annihilation of vacuum.</p>",
+    "body": "<p><b>Problem.</b> Compare single-photon absorption from <span class=\"fl-inline\">|0\\rangle</span> and <span class=\"fl-inline\">|5\\rangle</span>, keeping the matter coupling fixed.</p><p><b>Solution.</b> Removal from the mode contributes the factor <span class=\"fl-inline\">\\sqrt n</span>. In particular,</p><span class=\"fl-display\">a|0\\rangle=0,\\qquad a|5\\rangle=\\sqrt5\\,|4\\rangle.</span><p>The ideal vacuum absorption rate vanishes. For five photons the squared matrix element is five times the one-photon value.</p><p><b>Check.</b> The zero on the left is a zero vector, so no negative occupation is needed. A detector dark count in the absence of photons must come from some other process.</p>",
     "heading": "Worked Example 4 - Annihilation from vacuum",
     "kind": "example"
    },
    {
-    "body": "<p><b>Problem.</b> Compare emission rates into a mode with <i>n=0</i> and <i>n=20</i>, holding other factors fixed.</p><p><b>Plan.</b> Use rate proportional to <i>n+1</i>.</p><p><b>Calculation.</b> The factors are 1 and 21, so the occupied-mode rate is 21 times the empty-mode spontaneous rate.</p><p><b>Interpretation.</b> The empty-mode <i>+1</i> is spontaneous emission; the additional 20 is stimulated.</p><p><b>Check.</b> Large-<i>n</i> scaling approaches classical intensity proportionality.</p><p><b>Next step.</b> Total rate also depends on mode density and matter coupling.</p>",
+    "body": "<p><b>Problem.</b> Compare emission into the same mode with zero and twenty photons present, keeping other factors fixed.</p><p><b>Solution.</b> The field part of the amplitude is <span class=\"fl-inline\">\\sqrt{n+1}</span>. If the empty-mode rate is <span class=\"fl-inline\">R_0</span>, then</p><span class=\"fl-display\">R_{20}=R_0|\\sqrt{21}|^2=21R_0=R_0+20R_0.</span><p>One unit is spontaneous and twenty are stimulated. The spontaneous share of the total in this mode is <span class=\"fl-inline\">1/21</span>.</p><p><b>Check.</b> At large <span class=\"fl-inline\">n</span> the stimulated term dominates, giving approximate proportionality to intensity. Predicting emission into all modes also requires their density and individual couplings.</p>",
     "heading": "Worked Example 5 - Spontaneous and stimulated emission",
     "kind": "example"
    },
@@ -524,10 +524,10 @@ Feynman.add('3-04', 'lessons', [
     "kind": "example"
    },
    {
-    "body": "<p><b>Question.</b> What survives after exchanging bosons?</p>",
+    "body": "<p><b>Question.</b> How does exchanging two bosons affect their state?</p>",
     "heading": "Concept Check 1",
     "kind": "check",
-    "answer": "<p><b>Answer.</b> The complete state is unchanged; a fermionic state changes sign.</p>"
+    "answer": "<p><b>Answer.</b> Interchanging all particle coordinates, including internal labels, leaves a bosonic state unchanged. For example, exchange simply reverses the order of the two terms in <span class=\"fl-inline\">|ab\\rangle+|ba\\rangle</span>.</p>"
    },
    {
     "body": "<p><b>Question.</b> Does exchange symmetry describe a new force?</p>",
@@ -536,16 +536,16 @@ Feynman.add('3-04', 'lessons', [
     "answer": "<p><b>Answer.</b> No. It constrains allowed amplitudes and states even without mechanical interaction.</p>"
    },
    {
-    "body": "<p><b>Question.</b> Why does adding a boson give <i>√(n+1)</i>?</p>",
+    "body": "<p><b>Question.</b> Why does adding a boson give the factor <span class=\"fl-inline\">\\sqrt{n+1}</span>?</p>",
     "heading": "Concept Check 3",
     "kind": "check",
-    "answer": "<p><b>Answer.</b> Normalization and bosonic creation algebra require it; the rate enhancement is its square.</p>"
+    "answer": "<p><b>Answer.</b> The squared norm of <span class=\"fl-inline\">a^\\dagger|n\\rangle</span> is <span class=\"fl-inline\">\\langle n|aa^\\dagger|n\\rangle=n+1</span> because <span class=\"fl-inline\">aa^\\dagger=a^\\dagger a+1</span>. Taking the positive square root fixes the usual amplitude convention.</p>"
    },
    {
-    "body": "<p><b>Question.</b> Why can spontaneous emission occur at <i>n=0</i>?</p>",
+    "body": "<p><b>Question.</b> Why can spontaneous emission occur at <span class=\"fl-inline\">n=0</span>?</p>",
     "heading": "Concept Check 4",
     "kind": "check",
-    "answer": "<p><b>Answer.</b> Creation acts on vacuum with factor one, giving the <i>+1</i> emission term.</p>"
+    "answer": "<p><b>Answer.</b> The excited emitter supplies the energy, and <span class=\"fl-inline\">a^\\dagger|0\\rangle=|1\\rangle</span> has unit norm. Squaring the field amplitude leaves the one in the rate factor <span class=\"fl-inline\">n+1</span>.</p>"
    },
    {
     "body": "<p><b>Question.</b> Why does Planck's spectrum remain finite at high frequency?</p>",
