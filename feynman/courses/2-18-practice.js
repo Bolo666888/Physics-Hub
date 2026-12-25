@@ -554,121 +554,141 @@ Feynman.add('2-18', 'practice', {
    "id": "FRQ-01",
    "page": 16,
    "title": "Maxwell equation map",
-   "prompt": "<p><b>Context.</b> A student must organize the complete vacuum-source Maxwell equations without relying on a memorized table.</p><p><b>(a) (3 points)</b> State the two divergence equations and translate each into a closed-surface statement.</p><p><b>(b) (3 points)</b> State the two curl equations and translate each into an oriented-loop statement.</p><p><b>(c) (3 points)</b> Classify which equations are constraints and which provide field evolution.</p><p><b>(d) (3 points)</b> Give one dimensional, sign, or limiting-case check for each pair.</p>"
+   "prompt": "<p><b>Context.</b> A student must organize the complete vacuum-source Maxwell equations without relying on a memorized table.</p><p><b>(a) (3 points)</b> State the two divergence equations and translate each into a closed-surface statement.</p><p><b>(b) (3 points)</b> State the two curl equations and translate each into an oriented-loop statement.</p><p><b>(c) (3 points)</b> Classify which equations are constraints and which provide field evolution.</p><p><b>(d) (3 points)</b> Give one dimensional, sign, or limiting-case check for each pair.</p>",
+   "section": "1"
   },
   {
    "id": "FRQ-02",
    "page": 16,
    "title": "Continuity from the field equations",
-   "prompt": "<p><b>Context.</b> Use the complete Ampere-Maxwell law and electric Gauss law in a differentiable vacuum region.</p><p><b>(a) (3 points)</b> Take the divergence of the magnetic curl equation and simplify the left side.</p><p><b>(b) (3 points)</b> Commute derivatives and use Gauss' law to obtain charge continuity.</p><p><b>(c) (3 points)</b> Integrate the result over a fixed volume and interpret every term.</p><p><b>(d) (3 points)</b> Explain what contradiction follows if displacement current is removed during charge accumulation.</p>"
+   "prompt": "<p><b>Context.</b> Use the complete Ampere-Maxwell law and electric Gauss law in a differentiable vacuum region.</p><p><b>(a) (3 points)</b> Take the divergence of the magnetic curl equation and simplify the left side.</p><p><b>(b) (3 points)</b> Commute derivatives and use Gauss' law to obtain charge continuity.</p><p><b>(c) (3 points)</b> Integrate the result over a fixed volume and interpret every term.</p><p><b>(d) (3 points)</b> Explain what contradiction follows if displacement current is removed during charge accumulation.</p>",
+   "section": "1"
   },
   {
    "id": "FRQ-03",
    "page": 17,
    "title": "Spherical radial current cancellation",
-   "prompt": "<p><b>Context.</b> A spherically symmetric outward current density <i>j<sub>r</sub>(r,t)</i> <span class=\"fl-inline\">\\hat{\\mathbf{r}}</span> changes the charge <i>Q(r,t)</i> enclosed within every radius <i>r</i>.</p><p><b>(a) (3 points)</b> Use integral continuity to relate <i>j<sub>r</sub></i> and <i>dQ/dt</i>.</p><p><b>(b) (3 points)</b> Use Gauss' law to find <i>E<sub>r</sub></i> and its time derivative.</p><p><b>(c) (3 points)</b> Show that the complete magnetic curl source vanishes locally.</p><p><b>(d) (3 points)</b> Use symmetry and boundary reasoning to discuss the magnetic field and what changes if symmetry is broken.</p>"
+   "prompt": "<p><b>Context.</b> A spherically symmetric outward current density <i>j<sub>r</sub>(r,t)</i> <span class=\"fl-inline\">\\hat{\\mathbf{r}}</span> changes the charge <i>Q(r,t)</i> enclosed within every radius <i>r</i>.</p><p><b>(a) (3 points)</b> Use integral continuity to relate <i>j<sub>r</sub></i> and <i>dQ/dt</i>.</p><p><b>(b) (3 points)</b> Use Gauss' law to find <i>E<sub>r</sub></i> and its time derivative.</p><p><b>(c) (3 points)</b> Show that the complete magnetic curl source vanishes locally.</p><p><b>(d) (3 points)</b> Use symmetry and boundary reasoning to discuss the magnetic field and what changes if symmetry is broken.</p>",
+   "section": "2"
   },
   {
    "id": "FRQ-04",
    "page": 17,
    "title": "Charging capacitor and two surfaces",
-   "prompt": "<p><b>Context.</b> A parallel-plate capacitor is charged by current <i>I(t)=dQ/dt</i>. A circular contour surrounds one lead. One spanning surface cuts the lead and another bows through the gap.</p><p><b>(a) (3 points)</b> Evaluate the Ampere-Maxwell source for the wire-cutting surface.</p><p><b>(b) (3 points)</b> Evaluate the source for the ideal gap-crossing surface using electric flux.</p><p><b>(c) (3 points)</b> Show why the two results must agree for any deformation of the surface.</p><p><b>(d) (3 points)</b> Describe fringe, leakage, and high-frequency corrections without changing the exact law.</p>"
+   "prompt": "<p><b>Context.</b> A parallel-plate capacitor is charged by current <i>I(t)=dQ/dt</i>. A circular contour surrounds one lead. One spanning surface cuts the lead and another bows through the gap.</p><p><b>(a) (3 points)</b> Evaluate the Ampere-Maxwell source for the wire-cutting surface.</p><p><b>(b) (3 points)</b> Evaluate the source for the ideal gap-crossing surface using electric flux.</p><p><b>(c) (3 points)</b> Show why the two results must agree for any deformation of the surface.</p><p><b>(d) (3 points)</b> Describe fringe, leakage, and high-frequency corrections without changing the exact law.</p>",
+   "section": "2"
   },
   {
    "id": "FRQ-05",
    "page": 17,
    "title": "Capacitor magnetic profile",
-   "prompt": "<p><b>Context.</b> An ideal circular parallel-plate capacitor of radius <i>R</i> charges uniformly at constant current <i>I</i>. Circular Amperian loops are centered on its axis.</p><p><b>(a) (3 points)</b> Find the displacement current enclosed by a loop of radius <i>r&lt;R</i>.</p><p><b>(b) (3 points)</b> Derive <i>B(r)</i> inside the plate radius.</p><p><b>(c) (3 points)</b> Derive the ideal field for <i>r&gt;R</i> and show continuity at <i>R</i>.</p><p><b>(d) (3 points)</b> Give scaling and physical-limit checks, including what fails near real edges.</p>"
+   "prompt": "<p><b>Context.</b> An ideal circular parallel-plate capacitor of radius <i>R</i> charges uniformly at constant current <i>I</i>. Circular Amperian loops are centered on its axis.</p><p><b>(a) (3 points)</b> Find the displacement current enclosed by a loop of radius <i>r&lt;R</i>.</p><p><b>(b) (3 points)</b> Derive <i>B(r)</i> inside the plate radius.</p><p><b>(c) (3 points)</b> Derive the ideal field for <i>r&gt;R</i> and show continuity at <i>R</i>.</p><p><b>(d) (3 points)</b> Give scaling and physical-limit checks, including what fails near real edges.</p>",
+   "section": "2"
   },
   {
    "id": "FRQ-06",
    "page": 17,
    "title": "Classical prediction chain",
-   "prompt": "<p><b>Context.</b> An ion moves through known time-dependent fields in a laboratory chamber.</p><p><b>(a) (3 points)</b> List the stages from sources to a predicted trajectory.</p><p><b>(b) (3 points)</b> Write the force and relativistic momentum laws used after the fields are known.</p><p><b>(c) (3 points)</b> Explain how back-reaction makes the problem self-consistent rather than one-way.</p><p><b>(d) (3 points)</b> Identify two classical-domain limitations and the theory needed beyond each.</p>"
+   "prompt": "<p><b>Context.</b> An ion moves through known time-dependent fields in a laboratory chamber.</p><p><b>(a) (3 points)</b> List the stages from sources to a predicted trajectory.</p><p><b>(b) (3 points)</b> Write the force and relativistic momentum laws used after the fields are known.</p><p><b>(c) (3 points)</b> Explain how back-reaction makes the problem self-consistent rather than one-way.</p><p><b>(d) (3 points)</b> Identify two classical-domain limitations and the theory needed beyond each.</p>",
+   "section": "3"
   },
   {
    "id": "FRQ-07",
    "page": 18,
    "title": "Constraint preservation and numerical audit",
-   "prompt": "<p><b>Context.</b> A numerical solver evolves electric and magnetic fields using the two curl equations.</p><p><b>(a) (3 points)</b> Show how exact Faraday evolution preserves magnetic divergence.</p><p><b>(b) (3 points)</b> Show how exact Ampere-Maxwell evolution preserves electric Gauss law when sources obey continuity.</p><p><b>(c) (3 points)</b> Propose three residuals or conservation quantities to monitor.</p><p><b>(d) (3 points)</b> Diagnose a run in which total charge changes but no boundary current is recorded.</p>"
+   "prompt": "<p><b>Context.</b> A numerical solver evolves electric and magnetic fields using the two curl equations.</p><p><b>(a) (3 points)</b> Show how exact Faraday evolution preserves magnetic divergence.</p><p><b>(b) (3 points)</b> Show how exact Ampere-Maxwell evolution preserves electric Gauss law when sources obey continuity.</p><p><b>(c) (3 points)</b> Propose three residuals or conservation quantities to monitor.</p><p><b>(d) (3 points)</b> Diagnose a run in which total charge changes but no boundary current is recorded.</p>",
+   "section": "1"
   },
   {
    "id": "FRQ-08",
    "page": 18,
    "title": "Equations versus discovery model",
-   "prompt": "<p><b>Context.</b> A historical mechanical analogy helped motivate a set of electromagnetic equations, but later experiments did not support the literal medium.</p><p><b>(a) (3 points)</b> Separate the analogy, equations, and empirical predictions.</p><p><b>(b) (3 points)</b> Explain why rejecting the literal medium need not reject the field equations.</p><p><b>(c) (3 points)</b> Give a stronger and weaker kind of experimental test of the theory.</p><p><b>(d) (3 points)</b> State how later theories alter the domain without erasing classical success.</p>"
+   "prompt": "<p><b>Context.</b> A historical mechanical analogy helped motivate a set of electromagnetic equations, but later experiments did not support the literal medium.</p><p><b>(a) (3 points)</b> Separate the analogy, equations, and empirical predictions.</p><p><b>(b) (3 points)</b> Explain why rejecting the literal medium need not reject the field equations.</p><p><b>(c) (3 points)</b> Give a stronger and weaker kind of experimental test of the theory.</p><p><b>(d) (3 points)</b> State how later theories alter the domain without erasing classical success.</p>",
+   "section": "3"
   },
   {
    "id": "FRQ-09",
    "page": 18,
    "title": "Switched current-sheet boundary",
-   "prompt": "<p><b>Context.</b> At <i>t=0</i>, an ideal sheet at <i>x=0</i> begins carrying surface current <i>K</i> <span class=\"fl-inline\">\\hat{\\mathbf{y}}</span>. A compensating stationary charge sheet removes static electric effects.</p><p><b>(a) (3 points)</b> Use a narrow loop to derive the magnetic jump and magnitude.</p><p><b>(b) (3 points)</b> Determine magnetic directions on both sides.</p><p><b>(c) (3 points)</b> Explain why distant fields cannot adopt their final values instantly.</p><p><b>(d) (3 points)</b> Discuss energy supply and the limits of the infinite abrupt-sheet idealization.</p>"
+   "prompt": "<p><b>Context.</b> At <i>t=0</i>, an ideal sheet at <i>x=0</i> begins carrying surface current <i>K</i> <span class=\"fl-inline\">\\hat{\\mathbf{y}}</span>. A compensating stationary charge sheet removes static electric effects.</p><p><b>(a) (3 points)</b> Use a narrow loop to derive the magnetic jump and magnitude.</p><p><b>(b) (3 points)</b> Determine magnetic directions on both sides.</p><p><b>(c) (3 points)</b> Explain why distant fields cannot adopt their final values instantly.</p><p><b>(d) (3 points)</b> Discuss energy supply and the limits of the infinite abrupt-sheet idealization.</p>",
+   "section": "4"
   },
   {
    "id": "FRQ-10",
    "page": 18,
    "title": "Traveling-front compatibility",
-   "prompt": "<p><b>Context.</b> A planar disturbance moves in <i>+</i> <span class=\"fl-inline\">\\hat{\\mathbf{x}}</span> at unknown speed <i>v</i>. Uniform transverse fields <i>E</i> and <i>B</i> lie behind its sharp ideal front and vanish ahead.</p><p><b>(a) (3 points)</b> Use a Faraday loop crossing the front to derive the first amplitude-speed relation.</p><p><b>(b) (3 points)</b> Use an Ampere-Maxwell loop crossing the front to derive the second relation.</p><p><b>(c) (3 points)</b> Combine the relations to find speed and amplitude ratio.</p><p><b>(d) (3 points)</b> State field directions and explain why either curl law alone is insufficient.</p>"
+   "prompt": "<p><b>Context.</b> A planar disturbance moves in <i>+</i> <span class=\"fl-inline\">\\hat{\\mathbf{x}}</span> at unknown speed <i>v</i>. Uniform transverse fields <i>E</i> and <i>B</i> lie behind its sharp ideal front and vanish ahead.</p><p><b>(a) (3 points)</b> Use a Faraday loop crossing the front to derive the first amplitude-speed relation.</p><p><b>(b) (3 points)</b> Use an Ampere-Maxwell loop crossing the front to derive the second relation.</p><p><b>(c) (3 points)</b> Combine the relations to find speed and amplitude ratio.</p><p><b>(d) (3 points)</b> State field directions and explain why either curl law alone is insufficient.</p>",
+   "section": "4"
   },
   {
    "id": "FRQ-11",
    "page": 19,
    "title": "Finite-duration field pulse",
-   "prompt": "<p><b>Context.</b> An ideal current sheet turns on at <i>t=0</i> and turns off at <i>t=T</i>. Consider the field on the <i>x&gt;0</i> side.</p><p><b>(a) (3 points)</b> Represent the source and field as a positive step plus a delayed negative step.</p><p><b>(b) (3 points)</b> Locate the leading and trailing fronts at time <i>t&gt;T</i>.</p><p><b>(c) (3 points)</b> Find pulse thickness and explain why it stays constant.</p><p><b>(d) (3 points)</b> Discuss field energy after switch-off and two ways a real pulse differs.</p>"
+   "prompt": "<p><b>Context.</b> An ideal current sheet turns on at <i>t=0</i> and turns off at <i>t=T</i>. Consider the field on the <i>x&gt;0</i> side.</p><p><b>(a) (3 points)</b> Represent the source and field as a positive step plus a delayed negative step.</p><p><b>(b) (3 points)</b> Locate the leading and trailing fronts at time <i>t&gt;T</i>.</p><p><b>(c) (3 points)</b> Find pulse thickness and explain why it stays constant.</p><p><b>(d) (3 points)</b> Discuss field energy after switch-off and two ways a real pulse differs.</p>",
+   "section": "4"
   },
   {
    "id": "FRQ-12",
    "page": 19,
    "title": "Electromagnetic constants and light speed",
-   "prompt": "<p><b>Context.</b> Independent force measurements determine <i>ε<sub>0</sub></i> and <i>μ<sub>0</sub></i>.</p><p><b>(a) (3 points)</b> Derive the characteristic speed from the source-free field equations.</p><p><b>(b) (3 points)</b> Use units to verify the expression is a speed.</p><p><b>(c) (3 points)</b> Explain why rescaling the unit of charge does not alter the predicted speed.</p><p><b>(d) (3 points)</b> State the unification implied by agreement with optical light speed and one domain caveat.</p>"
+   "prompt": "<p><b>Context.</b> Independent force measurements determine <i>ε<sub>0</sub></i> and <i>μ<sub>0</sub></i>.</p><p><b>(a) (3 points)</b> Derive the characteristic speed from the source-free field equations.</p><p><b>(b) (3 points)</b> Use units to verify the expression is a speed.</p><p><b>(c) (3 points)</b> Explain why rescaling the unit of charge does not alter the predicted speed.</p><p><b>(d) (3 points)</b> State the unification implied by agreement with optical light speed and one domain caveat.</p>",
+   "section": "5"
   },
   {
    "id": "FRQ-13",
    "page": 19,
    "title": "Plane-wave geometry and polarization",
-   "prompt": "<p><b>Context.</b> A monochromatic vacuum plane wave has propagation unit vector <span class=\"fl-inline\">\\hat{\\mathbf{n}}</span> and electric amplitude vector <b><i>E</i></b><i><sub>0</sub></i>.</p><p><b>(a) (3 points)</b> Use divergence laws to show both fields are transverse.</p><p><b>(b) (3 points)</b> Use a curl law to derive the magnetic amplitude and handedness.</p><p><b>(c) (3 points)</b> Explain polarization and what reverses when propagation reverses.</p><p><b>(d) (3 points)</b> Give two reasons why a near-source field need not obey the full plane-wave relations.</p>"
+   "prompt": "<p><b>Context.</b> A monochromatic vacuum plane wave has propagation unit vector <span class=\"fl-inline\">\\hat{\\mathbf{n}}</span> and electric amplitude vector <b><i>E</i></b><i><sub>0</sub></i>.</p><p><b>(a) (3 points)</b> Use divergence laws to show both fields are transverse.</p><p><b>(b) (3 points)</b> Use a curl law to derive the magnetic amplitude and handedness.</p><p><b>(c) (3 points)</b> Explain polarization and what reverses when propagation reverses.</p><p><b>(d) (3 points)</b> Give two reasons why a near-source field need not obey the full plane-wave relations.</p>",
+   "section": "5"
   },
   {
    "id": "FRQ-14",
    "page": 19,
    "title": "Fields from scalar and vector potentials",
-   "prompt": "<p><b>Context.</b> Assume a simply connected region with ∇ <i>·</i> <b><i>B</i></b> <i>=0</i> and Faraday's law.</p><p><b>(a) (3 points)</b> Introduce vector potential and show magnetic Gauss law is satisfied.</p><p><b>(b) (3 points)</b> Use Faraday's law to derive the general electric-potential formula.</p><p><b>(c) (3 points)</b> Show the static limit and explain what induction term would be lost by using it dynamically.</p><p><b>(d) (3 points)</b> Count potential functions and explain why the count does not equal independent physical degrees of freedom.</p>"
+   "prompt": "<p><b>Context.</b> Assume a simply connected region with ∇ <i>·</i> <b><i>B</i></b> <i>=0</i> and Faraday's law.</p><p><b>(a) (3 points)</b> Introduce vector potential and show magnetic Gauss law is satisfied.</p><p><b>(b) (3 points)</b> Use Faraday's law to derive the general electric-potential formula.</p><p><b>(c) (3 points)</b> Show the static limit and explain what induction term would be lost by using it dynamically.</p><p><b>(d) (3 points)</b> Count potential functions and explain why the count does not equal independent physical degrees of freedom.</p>",
+   "section": "6"
   },
   {
    "id": "FRQ-15",
    "page": 19,
    "title": "Dynamic gauge invariance",
-   "prompt": "<p><b>Context.</b> Potentials transform as <b><i>A</i></b> <i>'=</i> <b><i>A</i></b> <i>+</i> ∇ <i>χ</i> and <i>φ'=φ-∂χ/∂ t</i>.</p><p><b>(a) (3 points)</b> Verify invariance of magnetic field.</p><p><b>(b) (3 points)</b> Verify invariance of electric field.</p><p><b>(c) (3 points)</b> Explain why transforming only <b><i>A</i></b> is insufficient in dynamics.</p><p><b>(d) (3 points)</b> Distinguish gauge choice, boundary condition, and physical observable.</p>"
+   "prompt": "<p><b>Context.</b> Potentials transform as <b><i>A</i></b> <i>'=</i> <b><i>A</i></b> <i>+</i> ∇ <i>χ</i> and <i>φ'=φ-∂χ/∂ t</i>.</p><p><b>(a) (3 points)</b> Verify invariance of magnetic field.</p><p><b>(b) (3 points)</b> Verify invariance of electric field.</p><p><b>(c) (3 points)</b> Explain why transforming only <b><i>A</i></b> is insufficient in dynamics.</p><p><b>(d) (3 points)</b> Distinguish gauge choice, boundary condition, and physical observable.</p>",
+   "section": "6"
   },
   {
    "id": "FRQ-16",
    "page": 20,
    "title": "Derive the Lorenz-gauge scalar equation",
-   "prompt": "<p><b>Context.</b> Use <b><i>E</i></b> <i>=-</i> ∇ <i>φ-∂</i> <b><i>A</i></b> <i>/∂ t</i> in electric Gauss law.</p><p><b>(a) (3 points)</b> Derive the coupled scalar-potential equation before choosing a gauge.</p><p><b>(b) (3 points)</b> State the Lorenz condition and substitute it.</p><p><b>(c) (3 points)</b> Obtain the scalar sourced wave equation and check its static limit.</p><p><b>(d) (3 points)</b> Explain why the gauge condition is a convenience rather than an extra field law.</p>"
+   "prompt": "<p><b>Context.</b> Use <b><i>E</i></b> <i>=-</i> ∇ <i>φ-∂</i> <b><i>A</i></b> <i>/∂ t</i> in electric Gauss law.</p><p><b>(a) (3 points)</b> Derive the coupled scalar-potential equation before choosing a gauge.</p><p><b>(b) (3 points)</b> State the Lorenz condition and substitute it.</p><p><b>(c) (3 points)</b> Obtain the scalar sourced wave equation and check its static limit.</p><p><b>(d) (3 points)</b> Explain why the gauge condition is a convenience rather than an extra field law.</p>",
+   "section": "6"
   },
   {
    "id": "FRQ-17",
    "page": 20,
    "title": "Derive the Lorenz-gauge vector equation",
-   "prompt": "<p><b>Context.</b> Substitute <b><i>B</i></b> <i>=</i> ∇ <i>×</i> <b><i>A</i></b> and <b><i>E</i></b> <i>=-</i> ∇ <i>φ-∂</i> <b><i>A</i></b> <i>/∂ t</i> into Ampere-Maxwell law.</p><p><b>(a) (3 points)</b> Expand the double curl and time derivative before the gauge choice.</p><p><b>(b) (3 points)</b> Use the Lorenz condition to cancel mixed gradient terms.</p><p><b>(c) (3 points)</b> Write the vector sourced wave equation and identify its source coefficient.</p><p><b>(d) (3 points)</b> State two compatibility checks required after solving its components.</p>"
+   "prompt": "<p><b>Context.</b> Substitute <b><i>B</i></b> <i>=</i> ∇ <i>×</i> <b><i>A</i></b> and <b><i>E</i></b> <i>=-</i> ∇ <i>φ-∂</i> <b><i>A</i></b> <i>/∂ t</i> into Ampere-Maxwell law.</p><p><b>(a) (3 points)</b> Expand the double curl and time derivative before the gauge choice.</p><p><b>(b) (3 points)</b> Use the Lorenz condition to cancel mixed gradient terms.</p><p><b>(c) (3 points)</b> Write the vector sourced wave equation and identify its source coefficient.</p><p><b>(d) (3 points)</b> State two compatibility checks required after solving its components.</p>",
+   "section": "6"
   },
   {
    "id": "FRQ-18",
    "page": 20,
    "title": "Source-free wave profiles",
-   "prompt": "<p><b>Context.</b> In one-dimensional source-free space, a potential component obeys <i>∂<sub>x</sub><sup>2</sup>F-(1/c<sup>2</sup>)∂<sub>t</sub><sup>2</sup>F=0</i>.</p><p><b>(a) (3 points)</b> Verify that <i>f(x-ct)</i> is a solution.</p><p><b>(b) (3 points)</b> Identify the propagation direction of <i>f(x-ct)</i> and <i>g(x+ct)</i>.</p><p><b>(c) (3 points)</b> Construct initial displacement <i>F(x,0)</i> and time derivative from the two profiles.</p><p><b>(d) (3 points)</b> Explain why source-free does not imply the zero solution.</p>"
+   "prompt": "<p><b>Context.</b> In one-dimensional source-free space, a potential component obeys <i>∂<sub>x</sub><sup>2</sup>F-(1/c<sup>2</sup>)∂<sub>t</sub><sup>2</sup>F=0</i>.</p><p><b>(a) (3 points)</b> Verify that <i>f(x-ct)</i> is a solution.</p><p><b>(b) (3 points)</b> Identify the propagation direction of <i>f(x-ct)</i> and <i>g(x+ct)</i>.</p><p><b>(c) (3 points)</b> Construct initial displacement <i>F(x,0)</i> and time derivative from the two profiles.</p><p><b>(d) (3 points)</b> Explain why source-free does not imply the zero solution.</p>",
+   "section": "6"
   },
   {
    "id": "FRQ-19",
    "page": 20,
    "title": "Retarded solution and causality audit",
-   "prompt": "<p><b>Context.</b> A compact source changes near position <b><i>r</i></b> <i>'</i>, and a detector at <b><i>r</i></b> responds later.</p><p><b>(a) (3 points)</b> Define retarded time and interpret its dependence on source position.</p><p><b>(b) (3 points)</b> Explain which additional condition selects retarded rather than advanced solutions.</p><p><b>(c) (3 points)</b> Give an arrival-time experiment that tests finite propagation.</p><p><b>(d) (3 points)</b> List checks for a numerical open-domain wave solution.</p>"
+   "prompt": "<p><b>Context.</b> A compact source changes near position <b><i>r</i></b> <i>'</i>, and a detector at <b><i>r</i></b> responds later.</p><p><b>(a) (3 points)</b> Define retarded time and interpret its dependence on source position.</p><p><b>(b) (3 points)</b> Explain which additional condition selects retarded rather than advanced solutions.</p><p><b>(c) (3 points)</b> Give an arrival-time experiment that tests finite propagation.</p><p><b>(d) (3 points)</b> List checks for a numerical open-domain wave solution.</p>",
+   "section": "6"
   },
   {
    "id": "FRQ-20",
    "page": 21,
    "title": "Full Chapter 18 synthesis",
-   "prompt": "<p><b>Context.</b> A researcher proposes an electromagnetic model of a fast-driven capacitor and claims instantaneous fields, no magnetic field in the gap, and unique zero potentials outside the source.</p><p><b>(a) (3 points)</b> Identify and repair the three conceptual errors using the complete field equations.</p><p><b>(b) (3 points)</b> Lay out a controlled analytic or numerical solution workflow.</p><p><b>(c) (3 points)</b> Specify at least four independent verification tests.</p><p><b>(d) (3 points)</b> Explain how the low-frequency quasistatic result should emerge as a limit.</p>"
+   "prompt": "<p><b>Context.</b> A researcher proposes an electromagnetic model of a fast-driven capacitor and claims instantaneous fields, no magnetic field in the gap, and unique zero potentials outside the source.</p><p><b>(a) (3 points)</b> Identify and repair the three conceptual errors using the complete field equations.</p><p><b>(b) (3 points)</b> Lay out a controlled analytic or numerical solution workflow.</p><p><b>(c) (3 points)</b> Specify at least four independent verification tests.</p><p><b>(d) (3 points)</b> Explain how the low-frequency quasistatic result should emerge as a limit.</p>",
+   "section": "1"
   }
  ]
 });
