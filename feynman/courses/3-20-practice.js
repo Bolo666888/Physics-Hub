@@ -660,25 +660,29 @@ Feynman.add('3-20', 'practice', {
    "id": "FRQ-09",
    "page": 16,
    "title": "Momentum eigenstates and wavepackets",
-   "prompt": "<p>A wavepacket on a long periodic interval is a normalized superposition of plane waves with coefficients <i>c<sub>n</sub></i>.</p><p><b>(a) (3 points)</b> Show that each plane wave is a momentum eigenfunction and identify its eigenvalue.</p><p><b>(b) (3 points)</b> Write the momentum probabilities, mean, and variance in terms of <i>c<sub>n</sub></i>.</p><p><b>(c) (3 points)</b> Compare an equal coherent superposition of <i>+k</i> and <i>-k</i> with an incoherent mixture for momentum measurements.</p><p><b>(d) (3 points)</b> Identify a position-space measurement capable of distinguishing the coherent standing wave from the mixture.</p>"
+   "prompt": "<p>A wavepacket on a long periodic interval is a normalized superposition of plane waves with coefficients <i>c<sub>n</sub></i>.</p><p><b>(a) (3 points)</b> Show that each plane wave is a momentum eigenfunction and identify its eigenvalue.</p><p><b>(b) (3 points)</b> Write the momentum probabilities, mean, and variance in terms of <i>c<sub>n</sub></i>.</p><p><b>(c) (3 points)</b> Compare an equal coherent superposition of <i>+k</i> and <i>-k</i> with an incoherent mixture for momentum measurements.</p><p><b>(d) (3 points)</b> Identify a position-space measurement capable of distinguishing the coherent standing wave from the mixture.</p>",
+   "section": "5"
   },
   {
    "id": "FRQ-10",
    "page": 16,
    "title": "Momentum Hermiticity and domains",
-   "prompt": "<p>On the interval <i>[0,L]</i>, consider the formal operator <i>p=-i</i>ℏ <i>d/dx</i>.</p><p><b>(a) (3 points)</b> Integrate by parts to obtain the boundary form measuring failure of Hermiticity.</p><p><b>(b) (3 points)</b> Show that periodic boundary conditions make the boundary form vanish.</p><p><b>(c) (3 points)</b> Find the periodic momentum spectrum and normalize its eigenfunctions.</p><p><b>(d) (3 points)</b> Explain why merely writing the same derivative formula with arbitrary endpoint values does not define the same observable.</p>"
+   "prompt": "<p>On the interval <i>[0,L]</i>, consider the formal operator <i>p=-i</i>ℏ <i>d/dx</i>.</p><p><b>(a) (3 points)</b> Integrate by parts to obtain the boundary form measuring failure of Hermiticity.</p><p><b>(b) (3 points)</b> Show that periodic boundary conditions make the boundary form vanish.</p><p><b>(c) (3 points)</b> Find the periodic momentum spectrum and normalize its eigenfunctions.</p><p><b>(d) (3 points)</b> Explain why merely writing the same derivative formula with arbitrary endpoint values does not define the same observable.</p>",
+   "section": "5"
   },
   {
    "id": "FRQ-11",
    "page": 16,
    "title": "Canonical commutator and uncertainty",
-   "prompt": "<p>A normalized state lies in a domain where both <i>x</i> and <i>p</i> and their products are well defined.</p><p><b>(a) (3 points)</b> Verify <i>[x,p]=i</i>ℏ by acting on the state.</p><p><b>(b) (3 points)</b> Use the commutator to state the position-momentum uncertainty lower bound.</p><p><b>(c) (3 points)</b> Explain why the bound concerns preparation spreads rather than instrumental disturbance alone.</p><p><b>(d) (3 points)</b> Analyze whether a state with both <i>Δ x=0</i> and finite <i>Δ p</i> can belong to the ordinary Hilbert space.</p>"
+   "prompt": "<p>A normalized state lies in a domain where both <i>x</i> and <i>p</i> and their products are well defined.</p><p><b>(a) (3 points)</b> Verify <i>[x,p]=i</i>ℏ by acting on the state.</p><p><b>(b) (3 points)</b> Use the commutator to state the position-momentum uncertainty lower bound.</p><p><b>(c) (3 points)</b> Explain why the bound concerns preparation spreads rather than instrumental disturbance alone.</p><p><b>(d) (3 points)</b> Analyze whether a state with both <i>Δ x=0</i> and finite <i>Δ p</i> can belong to the ordinary Hilbert space.</p>",
+   "section": "5"
   },
   {
    "id": "FRQ-12",
    "page": 17,
    "title": "Orbital rotation generator",
-   "prompt": "<p>A scalar wavefunction is actively rotated by a small angle <i>δθ</i> about the z-axis.</p><p><b>(a) (3 points)</b> Derive the infinitesimal coordinate change and obtain <i>L<sub>z</sub></i> as its generator.</p><p><b>(b) (3 points)</b> Show the equality of <i>L<sub>z</sub>=-i</i>ℏ<i>(x∂<sub>y</sub>-y∂<sub>x</sub>)</i> and <i>xp<sub>y</sub>-yp<sub>x</sub></i>.</p><p><b>(c) (3 points)</b> Apply <i>L<sub>z</sub></i> to <i>e<sup>imφ</sup></i> and explain orbital m quantization.</p><p><b>(d) (3 points)</b> Distinguish the derivation from intrinsic spin angular momentum.</p>"
+   "prompt": "<p>A scalar wavefunction is actively rotated by a small angle <i>δθ</i> about the z-axis.</p><p><b>(a) (3 points)</b> Derive the infinitesimal coordinate change and obtain <i>L<sub>z</sub></i> as its generator.</p><p><b>(b) (3 points)</b> Show the equality of <i>L<sub>z</sub>=-i</i>ℏ<i>(x∂<sub>y</sub>-y∂<sub>x</sub>)</i> and <i>xp<sub>y</sub>-yp<sub>x</sub></i>.</p><p><b>(c) (3 points)</b> Apply <i>L<sub>z</sub></i> to <i>e<sup>imφ</sup></i> and explain orbital m quantization.</p><p><b>(d) (3 points)</b> Distinguish the derivation from intrinsic spin angular momentum.</p>",
+   "section": "6"
   },
   {
    "id": "FRQ-13",
