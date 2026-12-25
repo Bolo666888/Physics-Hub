@@ -232,52 +232,52 @@ Feynman.add('2-03', 'answers', {
  "MCQ-41": {
   "answer": "A",
   "page": 30,
-  "why": "<p>Flux may cross open surfaces while balancing on a complete closed boundary.</p>"
+  "why": "<p>For any volume contained in the smooth region, the divergence theorem gives</p><span class=\"fl-display\">\\oint_{\\partial V}\\mathbf A\\cdot d\\mathbf a=\\int_V 0\\,dV=0.</span><p>Outflow balances inflow. A uniform stream, for example, enters one face of a box and leaves the opposite one. Locally a smooth divergence-free field can be written as the curl of a vector potential.</p>"
  },
  "MCQ-42": {
   "answer": "B",
   "page": 31,
-  "why": "<p>The proposal is repaired by starting from ∇ <i>·</i> <b><i>B</i></b> <i>=0 ⇒</i> <b><i>B</i></b> <i>=</i> ∇ <i>×</i> <b><i>C</i></b> <i>locally.</i> Flux may cross open surfaces while balancing on a complete closed boundary.</p>"
+  "why": "<p>The top face has outward normal <span class=\"fl-inline\">+\\hat{\\mathbf z}</span>, so its flux is <span class=\"fl-inline\">BS</span>. The bottom contributes <span class=\"fl-inline\">-BS</span>, and the vertical sides contribute zero. This accounts for zero net flux without imposing zero flux on the open top face.</p>"
  },
  "MCQ-43": {
   "answer": "D",
   "page": 31,
-  "why": "<p>No spanning disk lies wholly in the smooth domain because it would cross the excluded axis.</p>"
+  "why": "<p>On the circle the field is tangent and has magnitude <span class=\"fl-inline\">1/R</span>. Its direction follows the positive traversal. The factor of <span class=\"fl-inline\">R</span> in arc length cancels the radial dependence.</p><span class=\"fl-display\">\\oint_C\\mathbf A\\cdot d\\boldsymbol\\ell=\\int_0^{2\\pi}\\frac1R R\\,d\\phi=2\\pi.</span><p>The curl vanishes off the axis, but the disk bounded by this loop crosses the excluded axis.</p>"
  },
  "MCQ-44": {
   "answer": "D",
   "page": 32,
-  "why": "<p>The proposal is repaired by starting from <b><i>A</i></b> <i>=φ̂/r,</i> ∇ <i>×</i> <b><i>A</i></b> <i>=0 (r&gt;0), ∮</i> <b><i>A</i></b> <i>· d</i> <b><i>ℓ</i></b> <i>=2π.</i> No spanning disk lies wholly in the smooth domain because it would cross the excluded axis.</p>"
+  "why": "<p>A loop winding once around the excluded axis cannot bound a surface lying wholly in the smooth domain. Cut a small hole in the disk instead. The annulus has an inner boundary with the opposite traversal. Its circulation cancels the outer one, consistent with zero curl on the annulus.</p>"
  },
  "MCQ-45": {
   "answer": "B",
   "page": 33,
-  "why": "<p>The theorem must include the concentrated source or exclude a small inner sphere and track its boundary.</p>"
+  "why": "<p>A sphere of radius <span class=\"fl-inline\">R</span> has area <span class=\"fl-inline\">4\\pi R^2</span> and normal field <span class=\"fl-inline\">C/R^2</span>. The factors of <span class=\"fl-inline\">R</span> cancel, giving <span class=\"fl-inline\">4\\pi C</span>. The zero ordinary divergence at positive radius implies equal fluxes on concentric spheres. It does not tell us the flux through a sphere enclosing the undefined origin is zero.</p>"
  },
  "MCQ-46": {
   "answer": "A",
   "page": 33,
-  "why": "<p>The proposal is repaired by starting from <b><i>A</i></b> <i>=Cr̂/r<sup>2</sup>, Φ=4π C.</i> The theorem must include the concentrated source or exclude a small inner sphere and track its boundary.</p>"
+  "why": "<p>Excise a smaller sphere of radius <span class=\"fl-inline\">a</span>. For the remaining material the inner normal is <span class=\"fl-inline\">-\\hat{\\mathbf r}</span>, so the inner contribution is <span class=\"fl-inline\">-(C/a^2)4\\pi a^2=-4\\pi C</span>. This cancels the outer flux. It stays finite as <span class=\"fl-inline\">a</span> shrinks because the field diverges just fast enough to offset the shrinking area.</p>"
  },
  "MCQ-47": {
   "answer": "A",
   "page": 34,
-  "why": "<p>The dimensional pairing prevents applying a theorem to the wrong kind of boundary.</p>"
+  "why": "<p>The gradient theorem measures the change of a scalar between endpoints. Stokes’ theorem relates circulation on a rim to curl flux over a surface. Gauss’s theorem relates flux on a closed surface to the integral of divergence in its volume. In each case the boundary has one fewer dimension than the region.</p>"
  },
  "MCQ-48": {
   "answer": "C",
   "page": 35,
-  "why": "<p>The proposal is repaired by starting from <i>interior derivative integral=oriented boundary integral.</i> The dimensional pairing prevents applying a theorem to the wrong kind of boundary.</p>"
+  "why": "<p>The measurement runs along a closed curve, so the boundary is a line. For a smooth field on a spanning surface, Stokes’ theorem gives that line integral from the surface integral of the normal component of curl. Gauss’s theorem would require the outward flux on a closed surface.</p>"
  },
  "MCQ-49": {
   "answer": "A",
   "page": 36,
-  "why": "<p>Symmetry may allow factoring field values, while without symmetry only totals may be found.</p>"
+  "why": "<p>Rotational symmetry makes the radial component constant on a sphere of radius <span class=\"fl-inline\">R</span>. It can therefore be pulled outside the flux integral, giving <span class=\"fl-inline\">\\Phi=4\\pi R^2 F_r(R)</span>. Without that symmetry, division by area would give only the mean normal component.</p>"
  },
  "MCQ-50": {
   "answer": "D",
   "page": 36,
-  "why": "<p>The proposal is repaired by starting from <i>compute easier side=infer the same requested integral.</i> Symmetry may allow factoring field values, while without symmetry only totals may be found.</p>"
+  "why": "<p>The divergence theorem evaluates the total as <span class=\"fl-inline\">qV</span> even on a complicated boundary. To see why more information is needed for the local field, add a constant vector to any solution. Its divergence is zero, so the total stays fixed while individual normal components can change.</p>"
  },
  "FRQ-01": {
   "page": 37,

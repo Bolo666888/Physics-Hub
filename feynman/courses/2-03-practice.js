@@ -483,112 +483,122 @@ Feynman.add('2-03', 'practice', {
   {
    "id": "MCQ-41",
    "page": 15,
-   "prompt": "<p>Which statement most accurately applies <b>divergence-free field</b> to a smooth source-free flow?</p>",
+   "prompt": "<p>A smooth flow has zero divergence everywhere in and on a closed box. Which statement must hold?</p>",
    "choices": [
-    "Zero divergence gives zero closed flux and permits a local vector-potential representation.",
-    "Zero divergence means zero open-surface flux.",
-    "Divergence-free fields must be gradients.",
-    "The field cannot circulate."
-   ]
+    "The net outward flux of the whole box is zero.",
+    "The flux of each individual face is zero.",
+    "Every streamline is a closed loop.",
+    "The field is the gradient of a scalar potential."
+   ],
+   "section": "7"
   },
   {
    "id": "MCQ-42",
    "page": 15,
-   "prompt": "<p>A student analyzes magnetic flux through a closed surface and proposes: \"Zero divergence means zero open-surface flux.\" Which response gives the best correction?</p>",
+   "prompt": "<p>A box sits in a uniform magnetic field <span class=\"fl-inline\">B\\hat{\\mathbf z}</span> with <span class=\"fl-inline\">B&gt;0</span>. Its horizontal top has area <span class=\"fl-inline\">S</span>. Which pair gives the outward magnetic flux through the top and through the entire box, respectively?</p>",
    "choices": [
-    "Accept the proposal because Divergence-free fields must be gradients.",
-    "Use Zero divergence gives zero closed flux and permits a local vector-potential representation. Therefore, Flux may cross open surfaces while balancing on a complete closed boundary.",
-    "Replace it with The field cannot circulate.",
-    "No conclusion is possible even after using ∇ <i>·</i> <b><i>B</i></b> <i>=0 ⇒</i> <b><i>B</i></b> <i>=</i> ∇ <i>×</i> <b><i>C</i></b> <i>locally.</i>"
-   ]
+    "<span class=\"fl-inline\">0,0</span>",
+    "<span class=\"fl-inline\">BS,0</span>",
+    "<span class=\"fl-inline\">BS,2BS</span>",
+    "<span class=\"fl-inline\">0,BS</span>"
+   ],
+   "section": "7"
   },
   {
    "id": "MCQ-43",
    "page": 15,
-   "prompt": "<p>Which statement most accurately applies <b>topological hole</b> to a vortex field around an excluded axis?</p>",
+   "prompt": "<p>A vortex field <span class=\"fl-inline\">\\mathbf A=\\hat{\\boldsymbol\\phi}/r</span> is defined off the <span class=\"fl-inline\">z</span> axis, with <span class=\"fl-inline\">r</span> the cylindrical radius. What is its circulation around a circle of radius <span class=\"fl-inline\">R</span> centered on that axis in the <span class=\"fl-inline\">xy</span> plane, counterclockwise from above?</p>",
    "choices": [
-    "The example disproves Stokes's theorem.",
-    "Curl must be nonzero at every point on the loop.",
-    "A single-valued global potential exists on the entire punctured plane.",
-    "Pointwise zero curl away from a hole need not force zero circulation on noncontractible loops."
-   ]
+    "<span class=\"fl-inline\">0</span>",
+    "<span class=\"fl-inline\">2\\pi R</span>",
+    "<span class=\"fl-inline\">2\\pi/R</span>",
+    "<span class=\"fl-inline\">2\\pi</span>"
+   ],
+   "section": "7"
   },
   {
    "id": "MCQ-44",
    "page": 15,
-   "prompt": "<p>A student analyzes a loop that winds once around a puncture and proposes: \"The example disproves Stokes's theorem.\" Which response gives the best correction?</p>",
+   "prompt": "<p>A field is smooth and curl-free off an excluded axis, yet a loop winding once about the axis has nonzero circulation. Why does this agree with Stokes’ theorem?</p>",
    "choices": [
-    "Accept the proposal because Curl must be nonzero at every point on the loop.",
-    "Replace it with A single-valued global potential exists on the entire punctured plane.",
-    "No conclusion is possible even after using <b><i>A</i></b> <i>=φ̂/r,</i> ∇ <i>×</i> <b><i>A</i></b> <i>=0 (r&gt;0), ∮</i> <b><i>A</i></b> <i>· d</i> <b><i>ℓ</i></b> <i>=2π.</i>",
-    "Use Pointwise zero curl away from a hole need not force zero circulation on noncontractible loops. Therefore, No spanning disk lies wholly in the smooth domain because it would cross the excluded axis."
-   ]
+    "The theorem applies only to planar loops.",
+    "The circulation should use the radial component.",
+    "Reversing the traversal would make the circulation zero.",
+    "Every spanning surface for that loop meets the excluded axis."
+   ],
+   "section": "7"
   },
   {
    "id": "MCQ-45",
    "page": 16,
-   "prompt": "<p>Which statement most accurately applies <b>singularity in Gauss</b> to an inverse-square radial field?</p>",
+   "prompt": "<p>The field <span class=\"fl-inline\">\\mathbf A=C\\hat{\\mathbf r}/r^2</span> has zero divergence for <span class=\"fl-inline\">r&gt;0</span>, with <span class=\"fl-inline\">C&gt;0</span>. What is its outward flux through a sphere of radius <span class=\"fl-inline\">R</span> about the origin?</p>",
    "choices": [
-    "Zero pointwise divergence proves zero enclosing flux.",
-    "A nonzero closed flux can coexist with zero ordinary divergence away from a singularity because the source lies outside the derivative's regular domain.",
-    "The origin is a regular point of the field.",
-    "Flux decays as (1/<i>r<sup>2</sup></i>) even after multiplying by area."
-   ]
+    "<span class=\"fl-inline\">0</span>",
+    "<span class=\"fl-inline\">4\\pi C</span>",
+    "<span class=\"fl-inline\">4\\pi C/R^2</span>",
+    "<span class=\"fl-inline\">4\\pi CR^2</span>"
+   ],
+   "section": "7"
   },
   {
    "id": "MCQ-46",
    "page": 16,
-   "prompt": "<p>A student analyzes a sphere enclosing its undefined origin and proposes: \"Zero pointwise divergence proves zero enclosing flux.\" Which response gives the best correction?</p>",
+   "prompt": "<p>To apply Gauss’s theorem to <span class=\"fl-inline\">\\mathbf A=C\\hat{\\mathbf r}/r^2</span> with <span class=\"fl-inline\">C&gt;0</span>, a small ball around the singularity is removed. What is the inner boundary’s contribution to the shell’s outward flux as the hole shrinks?</p>",
    "choices": [
-    "Use A nonzero closed flux can coexist with zero ordinary divergence away from a singularity because the source lies outside the derivative's regular domain. Therefore, The theorem must include the concentrated source or exclude a small inner sphere and track its boundary.",
-    "Accept the proposal because The origin is a regular point of the field.",
-    "Replace it with Flux decays as (1/<i>r<sup>2</sup></i>) even after multiplying by area.",
-    "No conclusion is possible even after using <b><i>A</i></b> <i>=Cr̂/r<sup>2</sup>, Φ=4π C.</i>"
-   ]
+    "<span class=\"fl-inline\">-4\\pi C</span>",
+    "<span class=\"fl-inline\">+4\\pi C</span>",
+    "It tends to zero.",
+    "It grows without bound."
+   ],
+   "section": "7"
   },
   {
    "id": "MCQ-47",
    "page": 16,
-   "prompt": "<p>Which statement most accurately applies <b>boundary hierarchy</b> to gradient, divergence, and curl theorems compared?</p>",
+   "prompt": "<p>In order, which operators connect a path to its endpoints, an oriented surface to its boundary curve, and a volume to its closed surface?</p>",
    "choices": [
-    "Match endpoint differences to path gradients, closed-surface flux to volume divergence, and boundary circulation to surface curl.",
-    "Gauss's theorem uses an open surface and path edge.",
-    "The gradient theorem maps volume to surface.",
-    "Stokes's theorem maps endpoints to a line."
-   ]
+    "Gradient, curl, divergence.",
+    "Gradient, divergence, curl.",
+    "Divergence, curl, gradient.",
+    "Curl, gradient, divergence."
+   ],
+   "section": "8"
   },
   {
    "id": "MCQ-48",
    "page": 16,
-   "prompt": "<p>A student analyzes choosing a theorem from a requested measurement and proposes: \"Gauss's theorem uses an open surface and path edge.\" Which response gives the best correction?</p>",
+   "prompt": "<p>A student wants to relate a line integral around the rim of an open bowl to a field measurement over the bowl. Which quantity on the surface gives the oriented circulation for a smooth field?</p>",
    "choices": [
-    "Accept the proposal because The gradient theorem maps volume to surface.",
-    "Replace it with Stokes's theorem maps endpoints to a line.",
-    "Use Match endpoint differences to path gradients, closed-surface flux to volume divergence, and boundary circulation to surface curl. Therefore, The dimensional pairing prevents applying a theorem to the wrong kind of boundary.",
-    "No conclusion is possible even after using <i>interior derivative integral=oriented boundary integral.</i>"
-   ]
+    "The divergence of the field.",
+    "The normal component of the field.",
+    "The normal component of its curl.",
+    "The magnitude of its gradient."
+   ],
+   "section": "8"
   },
   {
    "id": "MCQ-49",
    "page": 17,
-   "prompt": "<p>Which statement most accurately applies <b>method selection</b> to a symmetric flux problem?</p>",
+   "prompt": "<p>A spherically symmetric radial field has known total outward flux <span class=\"fl-inline\">\\Phi</span> on a concentric sphere of radius <span class=\"fl-inline\">R</span>. What makes it possible to recover the radial field at each point on that sphere?</p>",
    "choices": [
-    "Choose the theorem side containing the simpler known data; the theorem guarantees equality but not automatic pointwise reconstruction.",
-    "Integral theorems always produce full field solutions.",
-    "The more complicated side should be evaluated to prove effort.",
-    "Symmetry is a hypothesis of Gauss's theorem itself."
-   ]
+    "Symmetry makes the normal component the same at every point.",
+    "The divergence theorem gives every component at every point for any shape.",
+    "Closed surfaces necessarily have zero flux.",
+    "The field must vanish inside the sphere."
+   ],
+   "section": "8"
   },
   {
    "id": "MCQ-50",
    "page": 17,
-   "prompt": "<p>A student analyzes a complicated field with simple divergence and proposes: \"Integral theorems always produce full field solutions.\" Which response gives the best correction?</p>",
+   "prompt": "<p>A smooth field in a region of volume <span class=\"fl-inline\">V</span> has constant divergence <span class=\"fl-inline\">q</span>. Which boundary quantity is determined even when the region has no useful symmetry?</p>",
    "choices": [
-    "Accept the proposal because The more complicated side should be evaluated to prove effort.",
-    "Replace it with Symmetry is a hypothesis of Gauss's theorem itself.",
-    "No conclusion is possible even after using <i>compute easier side=infer the same requested integral.</i>",
-    "Use Choose the theorem side containing the simpler known data; the theorem guarantees equality but not automatic pointwise reconstruction. Therefore, Symmetry may allow factoring field values, while without symmetry only totals may be found."
-   ]
+    "The field direction at each point.",
+    "The circulation of every boundary loop.",
+    "The flux through each half of the boundary separately.",
+    "The total outward flux <span class=\"fl-inline\">qV</span>."
+   ],
+   "section": "8"
   },
   {
    "id": "FRQ-01",
