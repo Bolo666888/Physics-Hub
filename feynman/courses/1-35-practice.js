@@ -148,10 +148,10 @@ Feynman.add('1-35', 'practice', {
    "page": 6,
    "prompt": "<p>If <i>X~(0.2,0.4,0.1)</i> and <i>Y~(0.3,0.1,0.5)</i>, then <i>X+Y</i> has coordinates</p>",
    "choices": [
-    "((0.06,0.04,0.05))",
-    "((0.1,0.3,-0.4))",
-    "((0.5,0.5,0.6))",
-    "((0.5,0.3,0.4))"
+    "<span class=\"fl-inline\">(0.06,0.04,0.05)</span>",
+    "<span class=\"fl-inline\">(0.1,0.3,-0.4)</span>",
+    "<span class=\"fl-inline\">(0.5,0.5,0.6)</span>",
+    "<span class=\"fl-inline\">(0.5,0.3,0.4)</span>"
    ]
   },
   {
@@ -333,7 +333,7 @@ Feynman.add('1-35', 'practice', {
   {
    "id": "MCQ-31",
    "page": 10,
-   "prompt": "<p>Which pair can share the same ((x,y)) while differing in a standard colorimetric description?</p>",
+   "prompt": "<p>Which pair can share the same <span class=\"fl-inline\">(x,y)</span> while differing in a standard colorimetric description?</p>",
    "choices": [
     "Two values that violate <i>x+y+z=1</i>",
     "A physical light and no light",
@@ -626,7 +626,7 @@ Feynman.add('1-35', 'practice', {
    "id": "FRQ-13",
    "page": 17,
    "title": "Cone-response model",
-   "prompt": "<p>Let a stimulus produce <i>(L,M,S)=(0.75,0.45,0.20)</i>. Define <i>Y=L+M</i>, <i>R<sub>G</sub>=L-M</i>, and <i>B<sub>Y</sub>=S-0.50(L+M)</i>.</p><p><b>(a) (3 points)</b> Calculate the three transformed signals.</p><p><b>(b) (3 points)</b> Explain what this coordinate change does and does not imply about neural wiring.</p><p><b>(c) (3 points)</b> Explain the principle of univariance for one cone class.</p><p><b>(d) (3 points)</b> Construct a different ((L,M,S)) triplet with the same <i>Y</i> but a different <i>R<sub>G</sub></i>.</p>"
+   "prompt": "<p>Let a stimulus produce <i>(L,M,S)=(0.75,0.45,0.20)</i>. Define <i>Y=L+M</i>, <i>R<sub>G</sub>=L-M</i>, and <i>B<sub>Y</sub>=S-0.50(L+M)</i>.</p><p><b>(a) (3 points)</b> Calculate the three transformed signals.</p><p><b>(b) (3 points)</b> Explain what this coordinate change does and does not imply about neural wiring.</p><p><b>(c) (3 points)</b> Explain the principle of univariance for one cone class.</p><p><b>(d) (3 points)</b> Construct a different <span class=\"fl-inline\">(L,M,S)</span> triplet with the same <i>Y</i> but a different <i>R<sub>G</sub></i>.</p>"
   },
   {
    "id": "FRQ-14",

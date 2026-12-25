@@ -91,7 +91,7 @@ Feynman.add('1-35', 'lessons', [
     "major": true
    },
    {
-    "body": "<p>In a chosen basis, suppose <i>X~(0.20,0.50,0.10)</i> and <i>Y~(0.30,0.10,0.40)</i>, where the ordered triples give primary amounts. Additive mixture gives</p><span class=\"fl-display\">X+Y\\sim(0.50,0.60,0.50)</span><p>If all three components are doubled, the vector becomes ((1.00,1.20,1.00)): same component ratios and, under ideal linear viewing, the same chromaticity at higher level.</p>",
+    "body": "<p>In a chosen basis, suppose <i>X~(0.20,0.50,0.10)</i> and <i>Y~(0.30,0.10,0.40)</i>, where the ordered triples give primary amounts. Additive mixture gives</p><span class=\"fl-display\">X+Y\\sim(0.50,0.60,0.50)</span><p>If all three components are doubled, the vector becomes <span class=\"fl-inline\">(1.00,1.20,1.00)</span>: same component ratios and, under ideal linear viewing, the same chromaticity at higher level.</p>",
     "heading": "Worked Example 4 - Adding matched colors",
     "kind": "example"
    },
@@ -134,12 +134,12 @@ Feynman.add('1-35', 'lessons', [
     "major": true
    },
    {
-    "body": "<p>For <i>(X,Y,Z)=(0.30,0.50,0.20)</i>, the sum is <i>1.00</i>, so <i>(x,y)=(0.30,0.50)</i>. Doubling the light yields ((0.60,1.00,0.40)); the sum is <i>2.00</i> and the chromaticity remains ((0.30,0.50)). The colorimetric level changed, but the normalized point did not.</p>",
+    "body": "<p>For <i>(X,Y,Z)=(0.30,0.50,0.20)</i>, the sum is <i>1.00</i>, so <i>(x,y)=(0.30,0.50)</i>. Doubling the light yields <span class=\"fl-inline\">(0.60,1.00,0.40)</span>; the sum is <i>2.00</i> and the chromaticity remains <span class=\"fl-inline\">(0.30,0.50)</span>. The colorimetric level changed, but the normalized point did not.</p>",
     "heading": "Worked Example 7 - Normalizing a tristimulus vector",
     "kind": "example"
    },
    {
-    "body": "<p>Light 1 has tristimulus vector ((0.60,0.30,0.10)) and Light 2 has ((0.10,0.20,0.70)). Adding one unit of each gives ((0.70,0.50,0.80)). The sum is <i>2.00</i>, hence</p><span class=\"fl-display\">(x,y,z)=(0.35,0.25,0.40)</span><p>The result is a convex combination in normalized space, but not the simple arithmetic average of endpoint chromaticities unless their original tristimulus sums were equal.</p>",
+    "body": "<p>Light 1 has tristimulus vector <span class=\"fl-inline\">(0.60,0.30,0.10)</span> and Light 2 has <span class=\"fl-inline\">(0.10,0.20,0.70)</span>. Adding one unit of each gives <span class=\"fl-inline\">(0.70,0.50,0.80)</span>. The sum is <i>2.00</i>, hence</p><span class=\"fl-display\">(x,y,z)=(0.35,0.25,0.40)</span><p>The result is a convex combination in normalized space, but not the simple arithmetic average of endpoint chromaticities unless their original tristimulus sums were equal.</p>",
     "heading": "Worked Example 8 - Mixing unequal levels",
     "kind": "example"
    },
@@ -192,7 +192,7 @@ Feynman.add('1-35', 'lessons', [
     "major": true
    },
    {
-    "body": "<p>Suppose a toy observer records only <i>u=L+M</i> and <i>v=S<sub>c</sub></i>. Two stimuli with cone responses <i>(L,M,S<sub>c</sub>)=(0.7,0.2,0.1)</i> and ((0.4,0.5,0.1)) both produce <i>(u,v)=(0.9,0.1)</i>. They are distinguishable to a system that preserves <i>L-M</i>, but not to this two-channel observer. The example models a missing contrast dimension without claiming a particular clinical diagnosis.</p>",
+    "body": "<p>Suppose a toy observer records only <i>u=L+M</i> and <i>v=S<sub>c</sub></i>. Two stimuli with cone responses <i>(L,M,S<sub>c</sub>)=(0.7,0.2,0.1)</i> and <span class=\"fl-inline\">(0.4,0.5,0.1)</span> both produce <i>(u,v)=(0.9,0.1)</i>. They are distinguishable to a system that preserves <i>L-M</i>, but not to this two-channel observer. The example models a missing contrast dimension without claiming a particular clinical diagnosis.</p>",
     "heading": "Worked Example 11 - Dimension loss",
     "kind": "example"
    },
@@ -359,7 +359,7 @@ Feynman.add('1-35', 'lessons', [
     "major": true
    },
    {
-    "body": "<p>At three bands, white-source power is ((1,1,1)). Filter 1 transmits ((0.2,0.8,0.9)) and Filter 2 transmits ((0.9,0.7,0.1)). At a given wavelength, only the light passed by the first filter reaches the second. For example, the middle band retains 0.8 of its initial power after filter 1, then 0.7 of that remainder after filter 2. The symbol ⊙ means to multiply corresponding entries, one band at a time. Stacking gives</p><span class=\"fl-display\">S_{\\mathrm{out}}=(1,1,1)\\odot(0.2,0.8,0.9)\\odot(0.9,0.7,0.1)=(0.18,0.56,0.09)</span><p>Adding the transmission numbers would predict values above one and would not describe serial absorption.</p>",
+    "body": "<p>At three bands, white-source power is <span class=\"fl-inline\">(1,1,1)</span>. Filter 1 transmits <span class=\"fl-inline\">(0.2,0.8,0.9)</span> and Filter 2 transmits <span class=\"fl-inline\">(0.9,0.7,0.1)</span>. At a given wavelength, only the light passed by the first filter reaches the second. For example, the middle band retains 0.8 of its initial power after filter 1, then 0.7 of that remainder after filter 2. The symbol ⊙ means to multiply corresponding entries, one band at a time. Stacking gives</p><span class=\"fl-display\">S_{\\mathrm{out}}=(1,1,1)\\odot(0.2,0.8,0.9)\\odot(0.9,0.7,0.1)=(0.18,0.56,0.09)</span><p>Adding the transmission numbers would predict values above one and would not describe serial absorption.</p>",
     "heading": "Worked Example 16 - Two ideal filters",
     "kind": "example"
    },
@@ -369,7 +369,7 @@ Feynman.add('1-35', 'lessons', [
     "major": true
    },
    {
-    "body": "<p>Let the three rows of <i>M</i> be ((1,1,0)), ((1,-1,0)), and ((0,0,1)), and let <b><i>t</i></b><i>=(0.60,0.40,0.20)</i>. Then the new coordinates are conveniently read as row combinations:</p><span class=\"fl-display\">u_1=1.00,\\quad  u_2=0.20,\\quad  u_3=0.20</span><p>The first is sum-like, the second opponent-like, and the third unchanged. This mathematical convenience does not prove a literal neuron implements each row.</p>",
+    "body": "<p>Let the three rows of <i>M</i> be <span class=\"fl-inline\">(1,1,0)</span>, <span class=\"fl-inline\">(1,-1,0)</span>, and <span class=\"fl-inline\">(0,0,1)</span>, and let <b><i>t</i></b><i>=(0.60,0.40,0.20)</i>. Then the new coordinates are conveniently read as row combinations:</p><span class=\"fl-display\">u_1=1.00,\\quad  u_2=0.20,\\quad  u_3=0.20</span><p>The first is sum-like, the second opponent-like, and the third unchanged. This mathematical convenience does not prove a literal neuron implements each row.</p>",
     "heading": "Worked Example 17 - A simple basis change",
     "kind": "example"
    },
@@ -419,7 +419,7 @@ Feynman.add('1-35', 'lessons', [
     "major": true
    },
    {
-    "body": "<p>A patch produces camera triplet ((0.60,0.30,0.15)) under an estimated illuminant ((1.20,0.60,0.30)). Componentwise normalization gives ((0.50,0.50,0.50)), suggesting a neutral surface. If the illuminant estimate were wrongly ((1.00,0.60,0.50)), the normalized result ((0.60,0.50,0.30)) would appear warm. The computation exposes both the purpose and vulnerability of illuminant estimation.</p>",
+    "body": "<p>A patch produces camera triplet <span class=\"fl-inline\">(0.60,0.30,0.15)</span> under an estimated illuminant <span class=\"fl-inline\">(1.20,0.60,0.30)</span>. Componentwise normalization gives <span class=\"fl-inline\">(0.50,0.50,0.50)</span>, suggesting a neutral surface. If the illuminant estimate were wrongly <span class=\"fl-inline\">(1.00,0.60,0.50)</span>, the normalized result <span class=\"fl-inline\">(0.60,0.50,0.30)</span> would appear warm. The computation exposes both the purpose and vulnerability of illuminant estimation.</p>",
     "heading": "Worked Example 22 - Channel normalization",
     "kind": "example"
    },
@@ -450,7 +450,7 @@ Feynman.add('1-35', 'lessons', [
     "major": true
    },
    {
-    "body": "<p>A patch gives ((0.40,0.30,0.10)) and the local white gives ((0.80,0.60,0.20)). Rescaling yields ((0.50,0.50,0.50)), a neutral relative response. If a second illuminant changes only the patch without changing the assumed white, constancy fails-as it should.</p>",
+    "body": "<p>A patch gives <span class=\"fl-inline\">(0.40,0.30,0.10)</span> and the local white gives <span class=\"fl-inline\">(0.80,0.60,0.20)</span>. Rescaling yields <span class=\"fl-inline\">(0.50,0.50,0.50)</span>, a neutral relative response. If a second illuminant changes only the patch without changing the assumed white, constancy fails-as it should.</p>",
     "heading": "Worked Example 24 - Adapting-white normalization",
     "kind": "example"
    },

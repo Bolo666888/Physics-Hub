@@ -245,7 +245,7 @@ Feynman.add('1-25', 'lessons', [
     "heading": "Declare the model and regime"
    },
    {
-    "body": "<p>For mechanics, a natural state is ((x,v)); for the series circuit it is ((q,I)). Mark current directions and voltage polarities. Consistent signs make Kirchhoff's laws and the analogy reliable.</p>",
+    "body": "<p>For mechanics, a natural state is <span class=\"fl-inline\">(x,v)</span>; for the series circuit it is <span class=\"fl-inline\">(q,I)</span>. Mark current directions and voltage polarities. Consistent signs make Kirchhoff's laws and the analogy reliable.</p>",
     "heading": "Choose state variables and sign conventions"
    },
    {
