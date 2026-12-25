@@ -702,19 +702,22 @@ Feynman.add('1-38', 'practice', {
    "id": "FRQ-15",
    "page": 19,
    "title": "Which-path design",
-   "prompt": "<p>A two-path electron interferometer can weakly mark each route with a probe.</p><p><b>(a) (3 points)</b> Define an observable measure of interference visibility.</p><p><b>(b) (3 points)</b> Predict visibility as perfectly distinguishable route records develop.</p><p><b>(c) (3 points)</b> Explain why erasing an accessible route record can restore conditional interference.</p><p><b>(d) (3 points)</b> Identify one control and one common interpretive error.</p>"
+   "prompt": "<p>A two-path electron interferometer can weakly mark each route with a probe.</p><p><b>(a) (3 points)</b> Define an observable measure of interference visibility.</p><p><b>(b) (3 points)</b> Predict visibility as perfectly distinguishable route records develop.</p><p><b>(c) (3 points)</b> Explain why erasing an accessible route record can restore conditional interference.</p><p><b>(d) (3 points)</b> Identify one control and one common interpretive error.</p>",
+   "section": "1"
   },
   {
    "id": "FRQ-16",
    "page": 19,
    "title": "Prediction and constructs",
-   "prompt": "<p>A proposed modification multiplies the wave function by a position-dependent phase but claims no experiment can reveal it.</p><p><b>(a) (3 points)</b> Explain why position probabilities at that instant may be unchanged.</p><p><b>(b) (3 points)</b> Explain how later momentum or interference data can change.</p><p><b>(c) (3 points)</b> State a falsifiable test of the claim.</p><p><b>(d) (3 points)</b> Give a criterion for whether the modification is physically distinct.</p>"
+   "prompt": "<p>A proposed modification multiplies the wave function by a position-dependent phase but claims no experiment can reveal it.</p><p><b>(a) (3 points)</b> Explain why position probabilities at that instant may be unchanged.</p><p><b>(b) (3 points)</b> Explain how later momentum or interference data can change.</p><p><b>(c) (3 points)</b> State a falsifiable test of the claim.</p><p><b>(d) (3 points)</b> Give a criterion for whether the modification is physically distinct.</p>",
+   "section": "6"
   },
   {
    "id": "FRQ-17",
    "page": 19,
    "title": "Uncertainty width conventions",
-   "prompt": "<p>A rectangular slit distribution and a Gaussian packet are both described informally as having width <i>B</i>.</p><p><b>(a) (3 points)</b> Explain why their numerical uncertainty products differ.</p><p><b>(b) (3 points)</b> State the rigorous inequality using standard deviations.</p><p><b>(c) (3 points)</b> Explain why the slit may have troublesome momentum variance.</p><p><b>(d) (3 points)</b> Design a reporting convention that avoids false precision.</p>"
+   "prompt": "<p>A rectangular slit distribution and a Gaussian packet are both described informally as having width <i>B</i>.</p><p><b>(a) (3 points)</b> Explain why their numerical uncertainty products differ.</p><p><b>(b) (3 points)</b> State the rigorous inequality using standard deviations.</p><p><b>(c) (3 points)</b> Explain why the slit may have troublesome momentum variance.</p><p><b>(d) (3 points)</b> Design a reporting convention that avoids false precision.</p>",
+   "section": "2"
   },
   {
    "id": "FRQ-18",
