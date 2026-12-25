@@ -1,0 +1,602 @@
+Feynman.add('3-12', 'answers', {
+ "MCQ-01": {
+  "answer": "C",
+  "page": 3,
+  "why": "<p>A two-by-two tensor product has dimension four, so a general state has one complex coordinate for each ordered product ket before constraints are imposed. Independent check: Count the four ordered basis kets, then confirm that one amplitude is attached to each ket.</p>",
+  "other": {
+   "A": "<p>Two real coefficients cannot encode four complex tensor-product coordinates.</p>",
+   "B": "<p>Three probabilities omit phases and do not specify a general pure state.</p>",
+   "D": "<p>Eight probabilities overcount outcomes and still fail to encode relative phases.</p>"
+  }
+ },
+ "MCQ-02": {
+  "answer": "D",
+  "page": 3,
+  "why": "<p>The notation was declared electron-first; the first sign therefore records the electron's z projection rather than a total-spin label. Independent check: Act with both z operators on the first two basis kets to verify which printed sign each operator reads.</p>",
+  "other": {
+   "A": "<p>The chapter explicitly orders the electron sign first; this answer reverses the convention.</p>",
+   "B": "<p>The first sign labels a subsystem projection, not the coupled total-spin quantum number.</p>",
+   "C": "<p>The ground-orbital label is not one of the two signs in this spin ket.</p>"
+  }
+ },
+ "MCQ-03": {
+  "answer": "A",
+  "page": 3,
+  "why": "<p>The electron occupies the first tensor slot, making <i>σ<sub>x</sub></i> ⊗ <i>I</i> the unique listed operator that flips only the electron. Independent check: Act on <i>|++</i>⟩: only the first sign flips, producing <i>|-+</i>⟩.</p>",
+  "other": {
+   "B": "<p><i>I</i> ⊗ <i>σ<sub>x</sub> I</i> ⊗ <i>σ<sub>x</sub></i> flips the proton, because the nonidentity factor occupies the second slot.</p>",
+   "C": "<p><i>σ<sub>x</sub>+I σ<sub>x</sub>+I</i> is not an operator on the declared four-dimensional product space as written.</p>",
+   "D": "<p>A one-factor product <i>σ<sub>x</sub>σ<sub>z</sub></i> neither includes the proton identity nor represents electron x spin.</p>"
+  }
+ },
+ "MCQ-04": {
+  "answer": "D",
+  "page": 3,
+  "why": "<p>Operators on separate tensor factors commute because their products equal in either order. Independent check: Multiply the two product operators in both orders and observe that the same tensor product results.</p>",
+  "other": {
+   "A": "<p>Pauli operators on different tensor factors commute; blanket anticommutation is false.</p>",
+   "B": "<p>Their commutation follows from tensor slots at every field, not only at zero field.</p>",
+   "C": "<p>Commutation is an operator identity on the whole space, not a property confined to the singlet.</p>"
+  }
+ },
+ "MCQ-05": {
+  "answer": "D",
+  "page": 4,
+  "why": "<p>A dot product sums x, y, and z components equally and is unchanged by a common spatial rotation. Independent check: A common rotation carries every Pauli component and leaves their summed dot product unchanged.</p>",
+  "other": {
+   "A": "<p><i>Aσ<sub>ez</sub></i> singles out z and is not rotationally invariant.</p>",
+   "B": "<p><i>Aσ<sub>ex</sub></i> singles out x and likewise breaks rotational symmetry.</p>",
+   "C": "<p>A probability table depends on a chosen basis and is not a scalar spin Hamiltonian.</p>"
+  }
+ },
+ "MCQ-06": {
+  "answer": "A",
+  "page": 4,
+  "why": "<p>All three symmetric states have exchange eigenvalue plus one, so <i>2P-I</i> gives the common energy A. Independent check: Apply the middle block to the symmetric vector and recover A times the same vector.</p>",
+  "other": {
+   "B": "<p><i>-3A</i> is the antisymmetric singlet energy, not a triplet energy.</p>",
+   "C": "<p><i>2A 2A</i> is an off-diagonal coupling, not an eigenvalue of the triplet.</p>",
+   "D": "<p>Zero is the trace average, not the energy of each triplet member.</p>"
+  }
+ },
+ "MCQ-07": {
+  "answer": "B",
+  "page": 4,
+  "why": "<p>Subtracting the singlet energy from the triplet energy gives <i>A-(-3A)=4A</i>. Independent check: Subtract the two stored eigenvalues rather than reading one matrix entry as a spectral difference.</p>",
+  "other": {
+   "A": "<p><i>A</i> is an absolute triplet energy; subtracting the singlet gives <i>4A</i>.</p>",
+   "C": "<p><i>2A 2A</i> is the flip matrix element and only half the spectral gap.</p>",
+   "D": "<p><i>6A 6A</i> is not obtained from <i>A-(-3A)</i>.</p>"
+  }
+ },
+ "MCQ-08": {
+  "answer": "A",
+  "page": 5,
+  "why": "<p>The plus combination is symmetric under exchanging the spin labels and therefore belongs to the triplet. Independent check: Exchange the two product labels; the plus combination is unchanged.</p>",
+  "other": {
+   "B": "<p>The minus combination is antisymmetric and is the singlet.</p>",
+   "C": "<p>A bare antiparallel product is a superposition of triplet-zero and singlet.</p>",
+   "D": "<p>The proposed parallel combination is unnormalized and does not equal the middle triplet state.</p>"
+  }
+ },
+ "MCQ-09": {
+  "answer": "A",
+  "page": 5,
+  "why": "<p>With no external direction, common rotations make the three projections of one spin-one multiplet physically equivalent. Independent check: Rotate the quantization axis at zero field and verify that the triplet energy label cannot change.</p>",
+  "other": {
+   "B": "<p>Triplet members have different product labels; equality of labels cannot explain degeneracy.</p>",
+   "C": "<p>The probability postulate does not set Hamiltonian eigenvalues.</p>",
+   "D": "<p>The proton has spin one-half; setting it to zero destroys the two-spin model.</p>"
+  }
+ },
+ "MCQ-10": {
+  "answer": "D",
+  "page": 5,
+  "why": "<p>A photon of wavelength <i>λ</i> has frequency <i>c/λ</i> and energy <i>hν=hc/λ</i>. Independent check: Planck's constant times speed divided by length has units of energy, confirming the dimensional structure.</p>",
+  "other": {
+   "A": "<p><i>Δ E=hλ/c hλ/c</i> has the wrong wavelength dependence and dimensions for photon energy.</p>",
+   "B": "<p><i>Δ E=c/(hλ) c/(hλ)</i> divides by Planck's constant instead of multiplying by it.</p>",
+   "C": "<p><i>Δ E=4λ 4λ</i> compares energy with length and is dimensionally invalid.</p>"
+  }
+ },
+ "MCQ-11": {
+  "answer": "D",
+  "page": 5,
+  "why": "<p>The parallel kets have extremal total z projection and no partner in the same sector, so they remain one-dimensional blocks. Independent check: Inspect the Hamiltonian's first and fourth columns; neither contains an off-diagonal entry.</p>",
+  "other": {
+   "A": "<p>The antiparallel products are precisely the pair coupled by the transverse hyperfine terms.</p>",
+   "B": "<p>The parallel products remain exact eigenstates, so at least two states stay unmixed.</p>",
+   "C": "<p>Only eigenstates or special superpositions remain stationary; arbitrary superpositions generally evolve.</p>"
+  }
+ },
+ "MCQ-12": {
+  "answer": "B",
+  "page": 6,
+  "why": "<p>The signed magnetic energies reflect distinct electron and proton moments; replacing them by one common sign changes the physical Hamiltonian. Independent check: Evaluate all four diagonal magnetic energies with fixed ket labels and compare their signs.</p>",
+  "other": {
+   "A": "<p>Hermiticity requires real diagonal energies, not equal signs for physically different moments.</p>",
+   "C": "<p>Both particles carry magnetic moments; neither term vanishes because hydrogen is neutral overall.</p>",
+   "D": "<p>Zeeman signs alter diagonal detuning and therefore change the mixed eigenvectors.</p>"
+  }
+ },
+ "MCQ-13": {
+  "answer": "C",
+  "page": 6,
+  "why": "<p>The off-diagonal element 2A mixes equal-symmetry states and keeps their eigenvalue separation nonzero. Independent check: At B=0, calculate the mixed separation from the exact roots and obtain 4|A|.</p>",
+  "other": {
+   "A": "<p>Graphing choices cannot create a physical avoided crossing.</p>",
+   "B": "<p>Energy normalization shifts or rescales a graph but does not couple states.</p>",
+   "D": "<p>A vanishing interaction permits a crossing instead of avoiding it.</p>"
+  }
+ },
+ "MCQ-14": {
+  "answer": "A",
+  "page": 6,
+  "why": "<p>The exact roots are even in B, so their leading departure from the zero-field values is quadratic and opposite on the two branches. Independent check: Differentiate each exact square-root energy at B=0 and obtain zero.</p>",
+  "other": {
+   "B": "<p>The two mixed branches have zero linear slope at the origin, not identical linear shifts.</p>",
+   "C": "<p>Their exact square roots produce nonzero even-order corrections.</p>",
+   "D": "<p>Static Hermitian evolution shifts energies; exponential decay is not the weak-field spectrum.</p>"
+  }
+ },
+ "MCQ-15": {
+  "answer": "C",
+  "page": 7,
+  "why": "<p>When diagonal Zeeman detuning dominates 2A, each eigenvector aligns with one antiparallel product basis direction. Independent check: Divide every block entry by the large detuning and identify the surviving diagonal basis vectors.</p>",
+  "other": {
+   "A": "<p>Orthogonal eigenstates cannot become the same normalized ket.</p>",
+   "B": "<p>Increasing field changes eigenvectors within the same four-dimensional space.</p>",
+   "D": "<p>Large detuning suppresses the minority component, so equal mixing does not persist.</p>"
+  }
+ },
+ "MCQ-16": {
+  "answer": "B",
+  "page": 7,
+  "why": "<p>A ratio fixes only a ray; normalization converts its relative magnitudes into probabilities while a global phase may be chosen for convenience. Independent check: Form the norm of the ratio vector and verify that the two squared component magnitudes sum to one.</p>",
+  "other": {
+   "A": "<p>A squared ratio is only a relative weight and need not sum with the other weight to one.</p>",
+   "C": "<p>Setting both coefficients to one gives an unnormalized vector and discards the calculated ratio.</p>",
+   "D": "<p>A small but finite component may not be discarded before stating an approximation and its error.</p>"
+  }
+ },
+ "MCQ-17": {
+  "answer": "D",
+  "page": 7,
+  "why": "<p>Continuous state character or an explicit adiabatic rule prevents arbitrary label swapping near the minimum gap. Independent check: Track the sign and magnitude of one normalized component continuously rather than following vertical plot order.</p>",
+  "other": {
+   "A": "<p>Randomly swapping labels destroys continuity and obscures which state was followed.</p>",
+   "B": "<p>Color is only a plotting aid and does not define an eigenstate convention.</p>",
+   "C": "<p>Deleting the coupling changes the Hamiltonian instead of labeling its avoided crossing.</p>"
+  }
+ },
+ "MCQ-18": {
+  "answer": "B",
+  "page": 8,
+  "why": "<p>The z eigenvalues of the two products are plus and minus one for the electron, giving the weighted difference <i>|C<sub>2</sub>|<sup>2</sup>-|C<sub>3</sub>|<sup>2</sup></i>. Independent check: Insert electron z eigenvalues plus one and minus one into the normalized weighted average.</p>",
+  "other": {
+   "A": "<p><i>C<sub>2</sub>+C<sub>3</sub> C<sub>2</sub>+C<sub>3</sub></i> is an amplitude sum and can be complex; it is not a z expectation.</p>",
+   "C": "<p><i>|C<sub>2</sub>+C<sub>3</sub>|<sup>2</sup> |C<sub>2</sub>+C<sub>3</sub>|<sup>2</sup></i> is a projection-like interference expression, not the weighted z eigenvalue average.</p>",
+   "D": "<p>The expectation varies from minus one to plus one as the two weights change.</p>"
+  }
+ },
+ "MCQ-19": {
+  "answer": "A",
+  "page": 8,
+  "why": "<p>The symmetric three-dimensional sector transforms irreducibly as total spin one. Independent check: Count the magnetic labels plus one, zero, and minus one within the symmetric sector.</p>",
+  "other": {
+   "B": "<p>The symmetric dimension-three sector is irreducible spin one, not another spin-half doublet.</p>",
+   "C": "<p>A scalar representation is one-dimensional and cannot describe three mixed triplet components.</p>",
+   "D": "<p>Common rotations act unitarily on the triplet; the representation is not absent.</p>"
+  }
+ },
+ "MCQ-20": {
+  "answer": "C",
+  "page": 8,
+  "why": "<p>The SU(2) spinor representation uses half the physical rotation angle even though the apparatus turns through the full angle. Independent check: Compose two physical rotations and confirm that spinor matrices use half of each geometric angle.</p>",
+  "other": {
+   "A": "<p>The apparatus rotates through the full physical angle; the half-angle belongs to spinor representation theory.</p>",
+   "B": "<p>Probabilities are squared amplitudes but do not require dividing every geometric angle by two.</p>",
+   "D": "<p>The proton's existence does not explain the spinor half-angle.</p>"
+  }
+ },
+ "MCQ-21": {
+  "answer": "C",
+  "page": 9,
+  "why": "<p>Expanding the antisymmetric tensor leaves the alternating product ad-bc, the determinant factor of the constituent rotation. Independent check: Expand the transformed antisymmetric ket and identify ad-bc as its sole surviving coefficient.</p>",
+  "other": {
+   "A": "<p><i>a+d a+d</i> is a trace-like sum, whereas antisymmetry produces the determinant.</p>",
+   "B": "<p><i>ab+cd ab+cd</i> is not the alternating product left after cross-term cancellation.</p>",
+   "D": "<p><i>a<sup>2</sup>+d<sup>2</sup> a<sup>2</sup>+d<sup>2</sup></i> does not transform the antisymmetric tensor and need not equal one.</p>"
+  }
+ },
+ "MCQ-22": {
+  "answer": "A",
+  "page": 9,
+  "why": "<p>Unequal local transformations no longer preserve exchange symmetry, permitting amplitude to move between singlet and triplet sectors. Independent check: Apply a small rotation to only the electron and observe a nonzero triplet-zero component from the singlet.</p>",
+  "other": {
+   "B": "<p>Singlet invariance requires one common rotation; unrelated local rotations generally create triplet amplitude.</p>",
+   "C": "<p>Unitary local rotations preserve the four-dimensional product space instead of collapsing it.</p>",
+   "D": "<p>Rotations on different tensor factors commute as operators, but that does not make their matrices identical.</p>"
+  }
+ },
+ "MCQ-23": {
+  "answer": "B",
+  "page": 9,
+  "why": "<p>A gap fixes a possible resonance frequency, but line intensity additionally requires populations and a nonzero transition matrix element. Independent check: Choose two equal gaps with different drive overlaps; the one with zero overlap produces no line.</p>",
+  "other": {
+   "A": "<p>Different gaps can have forbidden or weak matrix elements, so they need not be equally bright.</p>",
+   "C": "<p>Nonzero drive matrix elements allow transitions; the level diagram does not prohibit them all.</p>",
+   "D": "<p>Intensity depends on populations and coupling, not on the numerical energy label alone.</p>"
+  }
+ },
+ "MCQ-24": {
+  "answer": "C",
+  "page": 9,
+  "why": "<p>Unitary basis changes preserve eigenvalues and scalar probabilities even though matrix entries and component locations move. Independent check: Compute one expectation value before and after a simultaneous state-operator permutation and compare the scalars.</p>",
+  "other": {
+   "A": "<p>A component's row number changes under permutation and is not an invariant.</p>",
+   "B": "<p>Keeping the old printed matrix while reordering states represents a different operator.</p>",
+   "D": "<p>Electron and proton remain the same physical subsystems after a coordinate change.</p>"
+  }
+ },
+ "MCQ-25": {
+  "answer": "B",
+  "page": 10,
+  "why": "<p>Acting separately with x and y products shows that both contribute the same flip ket and therefore reveals a missing factor immediately. Independent check: Evaluate both transverse Pauli products on one antiparallel ket and count their two equal contributions.</p>",
+  "other": {
+   "A": "<p>Ignoring the transverse terms guarantees the factor of two will be missed rather than detected.</p>",
+   "C": "<p>The trace stays zero even if the off-diagonal coupling is wrong, so it is an insufficient check.</p>",
+   "D": "<p>Assuming the target gap is circular reasoning and cannot audit the matrix element.</p>"
+  }
+ },
+ "MCQ-26": {
+  "answer": "B",
+  "page": 10,
+  "why": "<p>Fixing one tensor factor leaves the other two-dimensional, so its unconstrained state is described by two complex spinor components. Independent check: Write the fixed spin as a one-component factor and verify that only a two-component spinor remains.</p>",
+  "other": {
+   "A": "<p>Fixing one spin leaves a two-dimensional state, not four independent probabilities.</p>",
+   "C": "<p>A general remaining spinor needs two amplitudes before normalization, not one.</p>",
+   "D": "<p>Six amplitudes exceed the dimension of the unfixed one-spin space.</p>"
+  }
+ },
+ "MCQ-27": {
+  "answer": "A",
+  "page": 10,
+  "why": "<p>A basis permutation changes every coordinate representation together, so rows and columns must move by the same permutation. Independent check: Apply the permutation to a sample two-by-two block and confirm that its characteristic polynomial is unchanged.</p>",
+  "other": {
+   "B": "<p>A basis permutation cannot change invariant eigenvalues merely by relabeling coordinates.</p>",
+   "C": "<p>Printed entries do move when basis vectors are reordered, even though predictions do not.</p>",
+   "D": "<p>A unitary permutation preserves Hermiticity; it cannot make a Hermitian matrix non-Hermitian.</p>"
+  }
+ },
+ "MCQ-28": {
+  "answer": "C",
+  "page": 11,
+  "why": "<p>The proton occupies the second slot, so <i>I</i> ⊗ <i>σ<sub>x</sub></i> flips only its sign. Independent check: Act on <i>|++</i>⟩: proton x spin changes the second sign and gives <i>|+-</i>⟩.</p>",
+  "other": {
+   "A": "<p><i>σ<sub>x</sub></i> ⊗ <i>I σ<sub>x</sub></i> ⊗ <i>I</i> acts on the electron slot, not the proton slot.</p>",
+   "B": "<p><i>I</i> ⊗ <i>I I</i> ⊗ <i>I</i> leaves both spins unchanged and therefore cannot flip the proton.</p>",
+   "D": "<p><i>σ<sub>z</sub></i> ⊗ <i>σ<sub>z</sub> σ<sub>z</sub></i> ⊗ <i>σ<sub>z</sub></i> measures a correlation instead of applying proton x spin.</p>"
+  }
+ },
+ "MCQ-29": {
+  "answer": "B",
+  "page": 11,
+  "why": "<p>On one factor, <i>[σ<sub>x</sub>,σ<sub>y</sub>]=2iσ<sub>z</sub></i>, so the commutator is nonzero. Independent check: Direct Pauli multiplication gives <i>σ<sub>x</sub>σ<sub>y</sub>=iσ<sub>z</sub></i> but <i>σ<sub>y</sub>σ<sub>x</sub>=-iσ<sub>z</sub></i>.</p>",
+  "other": {
+   "A": "<p>Electron x and y satisfy <i>[σ<sub>x</sub>,σ<sub>y</sub>]=2iσ<sub>z</sub></i>, so they do not commute.</p>",
+   "C": "<p>Changing field strength does not turn two Pauli components into commuting operators.</p>",
+   "D": "<p>The x and y Pauli matrices are distinct and have a nonzero commutator.</p>"
+  }
+ },
+ "MCQ-30": {
+  "answer": "A",
+  "page": 11,
+  "why": "<p>Retaining only the z product selects a preferred axis and therefore breaks full rotational invariance. Independent check: Rotate the retained z term toward x; the Hamiltonian changes, revealing the selected axis.</p>",
+  "other": {
+   "B": "<p>Keeping only z makes the interaction anisotropic, not more symmetric.</p>",
+   "C": "<p>The z-product Hamiltonian splits parallel and antiparallel products, so degeneracy is not guaranteed.</p>",
+   "D": "<p>Changing the interaction does not remove either tensor factor from the Hilbert space.</p>"
+  }
+ },
+ "MCQ-31": {
+  "answer": "B",
+  "page": 12,
+  "why": "<p>The antisymmetric state has exchange eigenvalue minus one, giving <i>A(2(-1)-1)=-3A</i>. Independent check: Apply the block to the antisymmetric vector and recover minus 3A times that vector.</p>",
+  "other": {
+   "A": "<p><i>A A</i> belongs to the three triplet states, not the singlet.</p>",
+   "C": "<p><i>-A -A</i> is a diagonal entry of the antiparallel block before diagonalization.</p>",
+   "D": "<p><i>3A 3A</i> has the wrong sign and is not an eigenvalue of the Hamiltonian.</p>"
+  }
+ },
+ "MCQ-32": {
+  "answer": "B",
+  "page": 12,
+  "why": "<p>Because <i>hν=4A</i>, multiplying A by two multiplies the transition frequency by two. Independent check: Insert the doubled A in the photon relation and compare the new and old frequencies.</p>",
+  "other": {
+   "A": "<p>The gap and photon frequency are proportional, so doubling A cannot halve the frequency.</p>",
+   "C": "<p>Holding frequency fixed would contradict <i>hν=4A</i>.</p>",
+   "D": "<p>A real doubled coupling gives a real doubled frequency, not an imaginary one.</p>"
+  }
+ },
+ "MCQ-33": {
+  "answer": "D",
+  "page": 12,
+  "why": "<p>The minus combination changes sign under exchange and is the unique normalized singlet. Independent check: Exchange the labels; the minus combination reverses sign while its physical ray stays normalized.</p>",
+  "other": {
+   "A": "<p>The plus combination is symmetric and belongs to the triplet.</p>",
+   "B": "<p>The parallel ket has total projection plus one and cannot be the spin-zero singlet.</p>",
+   "C": "<p>An incoherent mixture is not the pure antisymmetric singlet ket.</p>"
+  }
+ },
+ "MCQ-34": {
+  "answer": "A",
+  "page": 12,
+  "why": "<p>A magnetic field supplies a preferred axis, allowing projection-dependent Zeeman energies. Independent check: Take a nonzero field derivative of the exact branch energies to display distinct projection slopes.</p>",
+  "other": {
+   "B": "<p>Normalization changes vector length, not the Hamiltonian's rotational symmetry.</p>",
+   "C": "<p>A basis relabeling cannot split an invariant spectrum.</p>",
+   "D": "<p>One common phase leaves every energy and degeneracy unchanged.</p>"
+  }
+ },
+ "MCQ-35": {
+  "answer": "D",
+  "page": 13,
+  "why": "<p>The inverse wavelength relation makes shorter-wavelength photons more energetic. Independent check: Evaluate two wavelengths numerically and confirm that the shorter one gives the larger frequency.</p>",
+  "other": {
+   "A": "<p>Photon energy varies inversely with wavelength, so it cannot decrease when wavelength shortens.</p>",
+   "B": "<p>A wavelength change necessarily changes <i>hc/λ</i>.</p>",
+   "C": "<p>Photon energy is an observable energy, not a probability.</p>"
+  }
+ },
+ "MCQ-36": {
+  "answer": "B",
+  "page": 13,
+  "why": "<p>Both antiparallel kets have total z projection zero, and the transverse terms connect them by flipping both spins. Independent check: Apply the x and y products to either antiparallel ket and recover the other one.</p>",
+  "other": {
+   "A": "<p>A magnetic field changes diagonal energies but does not destroy normalization.</p>",
+   "C": "<p>Both antiparallel products have total z projection zero, so this claim reverses the conservation argument.</p>",
+   "D": "<p>The identity leaves a state unchanged and cannot swap the antiparallel products.</p>"
+  }
+ },
+ "MCQ-37": {
+  "answer": "D",
+  "page": 13,
+  "why": "<p>Every Zeeman term is linear in directed B, so reversing B reverses its contribution. Independent check: Substitute minus B into the Hamiltonian and confirm that every Zeeman diagonal entry reverses.</p>",
+  "other": {
+   "A": "<p>A linear Zeeman term changes sign under field reversal; it does not remain positive by squaring.</p>",
+   "B": "<p>The internal hyperfine constant A is not reversed with the external field.</p>",
+   "C": "<p>Reversing a physical field does not reorder tensor factors.</p>"
+  }
+ },
+ "MCQ-38": {
+  "answer": "C",
+  "page": 14,
+  "why": "<p>When A vanishes the coupling and minimum gap vanish together, allowing the diagonal product levels to cross. Independent check: Set A to zero in the two-by-two block and observe that it becomes diagonal.</p>",
+  "other": {
+   "A": "<p>Removing A removes the gap rather than making it larger.</p>",
+   "B": "<p>Setting the spin coupling to zero does not eliminate the applied magnetic field.</p>",
+   "D": "<p>The state space still contains four product states when the interaction vanishes.</p>"
+  }
+ },
+ "MCQ-39": {
+  "answer": "A",
+  "page": 14,
+  "why": "<p>The zero-field mixed states have zero expectation of the diagonal Zeeman operator, which removes the first-order term. Independent check: Evaluate the zero-field expectation of the magnetic operator in both equal-weight combinations.</p>",
+  "other": {
+   "B": "<p>The singlet and triplet-zero contain two spin constituents even though their mean projections cancel.</p>",
+   "C": "<p>The relevant eigenvalues are well defined at zero field.</p>",
+   "D": "<p>The first-order coefficient vanishes by expectation value, not by assuming the applied field is zero.</p>"
+  }
+ },
+ "MCQ-40": {
+  "answer": "D",
+  "page": 14,
+  "why": "<p>First-order eigenvector mixing is the off-diagonal coupling divided by the detuning, of order <i>A/(μ'B)</i>. Independent check: Solve one block row to leading order and compare the small coefficient with A divided by detuning.</p>",
+  "other": {
+   "A": "<p><i>μ'B/A</i> grows with field and therefore describes the inverse of the small mixing parameter.</p>",
+   "B": "<p>The minority amplitude tends toward zero, not one.</p>",
+   "C": "<p>A wavelength has neither the units nor the role of a dimensionless mixing amplitude.</p>"
+  }
+ },
+ "MCQ-41": {
+  "answer": "B",
+  "page": 14,
+  "why": "<p>A ratio of minus one gives equal opposite coefficients, which is exactly the normalized antisymmetric singlet after scaling. Independent check: Insert ratio minus one into the normalized two-component vector and compare with the singlet definition.</p>",
+  "other": {
+   "A": "<p>Ratio minus one produces the antisymmetric combination, not the plus-sign triplet.</p>",
+   "C": "<p>A parallel product has total projection plus or minus one, outside the mixed block.</p>",
+   "D": "<p>The vector with ratio minus one is nonzero and becomes physical after normalization.</p>"
+  }
+ },
+ "MCQ-42": {
+  "answer": "A",
+  "page": 15,
+  "why": "<p>A rapid parameter change can project an evolving state onto more than one instantaneous eigenbranch. Independent check: Solve time-dependent evolution across the changing basis; a nonzero off-branch projection signals transfer.</p>",
+  "other": {
+   "B": "<p>A rapid sweep is the opposite of the slow change required for guaranteed adiabatic following.</p>",
+   "C": "<p>Unitary time evolution conserves total probability even when branches exchange population.</p>",
+   "D": "<p>A field sweep changes amplitudes, not the dimension of the tensor-product space.</p>"
+  }
+ },
+ "MCQ-43": {
+  "answer": "C",
+  "page": 15,
+  "why": "<p>Each antiparallel product has electron-plus-proton z projection zero, so every superposition within their span has zero total expectation. Independent check: Apply the sum of electron and proton z operators to both basis kets and obtain zero.</p>",
+  "other": {
+   "A": "<p>Every basis ket in this subspace has total z projection zero, so the result cannot be one.</p>",
+   "B": "<p><i>|C<sub>2</sub>|<sup>2</sup> |C<sub>2</sub>|<sup>2</sup></i> is one component probability, not the conserved total projection.</p>",
+   "D": "<p>The expectation is well defined for every normalized ket in the subspace.</p>"
+  }
+ },
+ "MCQ-44": {
+  "answer": "C",
+  "page": 15,
+  "why": "<p>A one-dimensional invariant state carries the scalar, total-spin-zero representation. Independent check: Apply any common rotation to the singlet and verify that only its unit determinant factor remains.</p>",
+  "other": {
+   "A": "<p>Spin two would require five magnetic projections, not one singlet component.</p>",
+   "B": "<p>A representation concerns a normalized ray space, not an unnormalized vector rule.</p>",
+   "D": "<p>The dimension of the singlet sector does not depend on magnetic field.</p>"
+  }
+ },
+ "MCQ-45": {
+  "answer": "A",
+  "page": 16,
+  "why": "<p>Products of two half-angle coefficients reduce by trigonometric identities to full-angle spin-one matrix elements. Independent check: Use the double-angle identities on the products of constituent coefficients.</p>",
+  "other": {
+   "B": "<p>The triplet matrix is derived from, not independent of, the constituent rotations.</p>",
+   "C": "<p>Trigonometric products generate full angles without any unit conversion.</p>",
+   "D": "<p>The triplet amplitudes themselves transform with full-angle combinations before probabilities are formed.</p>"
+  }
+ },
+ "MCQ-46": {
+  "answer": "C",
+  "page": 16,
+  "why": "<p>A proper spin rotation has unit determinant, so the common-rotation multiplier is one. Independent check: Evaluate ad-bc for the stated y rotation and obtain one at every angle.</p>",
+  "other": {
+   "A": "<p>Zero would annihilate a normalized singlet and violate unitarity.</p>",
+   "B": "<p><i>-3 -3</i> is an energy coefficient in units of A, not a rotation determinant.</p>",
+   "D": "<p>A unitary rotation preserves norm, so its singlet multiplier cannot have magnitude greater than one.</p>"
+  }
+ },
+ "MCQ-47": {
+  "answer": "D",
+  "page": 16,
+  "why": "<p>The triplet matrix is the restriction of a common product rotation and applies only while that subspace remains invariant.</p>",
+  "other": {
+   "A": "<p>Unrelated local controls can mix singlet and triplet and therefore require the full product representation.</p>",
+   "B": "<p>The reality or imaginary character of A is unrelated to whether a triplet-only rotation applies.</p>",
+   "C": "<p>Normalization is always required and cannot define the range of validity of the triplet matrix.</p>"
+  }
+ },
+ "MCQ-48": {
+  "answer": "C",
+  "page": 17,
+  "why": "<p>The interaction operator supplies the bra-operator-ket overlaps that implement selection rules and line strengths. Independent check: Calculate a sample bra-drive-ket overlap to distinguish an allowed transition from a forbidden one.</p>",
+  "other": {
+   "A": "<p>Printed vertical order supplies energies but not which states the drive operator connects.</p>",
+   "B": "<p>A global phase cancels from every transition probability.</p>",
+   "D": "<p>The trace of the identity gives the space dimension, not a transition selection rule.</p>"
+  }
+ },
+ "MCQ-49": {
+  "answer": "D",
+  "page": 17,
+  "why": "<p>Every representation-dependent object must be permuted together for the new coordinates to describe the same experiment. Independent check: Write the transformed analyzer projector along with the transformed Hamiltonian and state coordinates.</p>",
+  "other": {
+   "A": "<p>Reordering only answer choices does not implement a Hilbert-space basis transformation.</p>",
+   "B": "<p>A coordinate change cannot alter constants such as A or the magnetic moments.</p>",
+   "C": "<p>Coordinates and matrix representations must change even though measurable predictions remain fixed.</p>"
+  }
+ },
+ "MCQ-50": {
+  "answer": "B",
+  "page": 17,
+  "why": "<p>If one transverse contribution is lost, diagonalization yields the wrong eigenvalue separation instead of the observed 4A. Independent check: Diagonalize a block with off-diagonal A instead of 2A and observe that the gap is no longer 4A.</p>",
+  "other": {
+   "A": "<p>A missing flip contribution changes relative eigenvalues, not merely one common phase.</p>",
+   "C": "<p>The basis still has four states when a coefficient is wrong.</p>",
+   "D": "<p>Direct diagonalization or spectroscopy exposes the error, so it is not undetectable.</p>"
+  }
+ },
+ "FRQ-01": {
+  "page": 18,
+  "why": "<p><b>(a)</b> The ordered basis is <i>|++</i>⟩<i>,|+-</i>⟩<i>,|-+</i>⟩<i>,|--</i>⟩; electron operators are <i>σ<sub>i</sub></i> ⊗ <i>I</i> and proton operators are <i>I</i> ⊗ <i>σ<sub>i</sub></i>.</p><p><b>(b)</b> The factor identities give <i>[σ<sub>e i</sub>,σ<sub>p j</sub>]=0</i>, whereas <i>[σ<sub>ex</sub>,σ<sub>ey</sub>]=2iσ<sub>ez</sub></i> ⊗ <i>I</i>.</p><p><b>(c)</b> For coefficients <i>c<sub>j</sub></i>, divide by <i>N=√(Σ<sub>j</sub>|c<sub>j</sub>|<sup>2</sup>)</i>; the joint ++ probability is <i>|c<sub>++</sub>|<sup>2</sup>/N<sup>2</sup></i>, and all four probabilities sum to one. The four normalized outcome probabilities provide a separate completeness check on the coordinate calculation.</p><p><b>(d)</b> A permutation matrix Q gives <i>|ψ'</i>⟩<i>=Q|ψ</i>⟩, <i>H'=QHQ</i><sup>†</sup>, and transformed projectors; hence every scalar probability is unchanged. The proof works because Q is unitary: each transformed expectation contains adjacent factors <i>Q</i><sup>†</sup> <i>Q=I</i>, leaving the original scalar.</p>",
+  "review": "<ul><li><b>Part (a), 3 points:</b> For Tensor-product basis audit: 1 point for the ordered basis, 1 for the Hamiltonian structure, and 1 for correct conventions.</li><li><b>Part (b), 3 points:</b> For Tensor-product basis audit: 1 point for a valid starting equation, 1 for correct algebra, and 1 for the explicit result.</li><li><b>Part (c), 3 points:</b> For Tensor-product basis audit: 1 point for the observable, 1 for a normalization or limit check, and 1 for interpretation.</li><li><b>Part (d), 3 points:</b> For Tensor-product basis audit: 1 point for implementing the change, 1 for the consequence, and 1 for a stated validity limit.</li></ul><h4>Acceptable alternatives</h4><p>A consistent proton-first ordering earns full credit if a permutation matrix is shown and every operator and projector is transformed with it. An equivalent convention, basis, diagram, or normalized representation earns full credit when it is declared and used consistently.</p><h4>Common errors</h4><p>Common errors are reversing the tensor slots without permuting matrices, normalizing probabilities instead of amplitudes, or transforming the state but not the measurement projector.</p>"
+ },
+ "FRQ-02": {
+  "page": 19,
+  "why": "<p><b>(a)</b> In the declared basis the matrix has rows <i>(A,0,0,0)</i>, <i>(0,-A,2A,0)</i>, <i>(0,2A,-A,0)</i>, and <i>(0,0,0,A)</i>.</p><p><b>(b)</b> On an antiparallel ket the z product contributes <i>-A</i>; the x product flips both spins with A and the y product contributes a second A because its two phases multiply to plus one.</p><p><b>(c)</b> The matrix equals its adjoint, its trace is zero, and its only off-diagonal elements connect states with the same total z projection, so all three checks pass. Conservation of total z projection explains the zero pattern without relying on numerical diagonalization.</p><p><b>(d)</b> If A is negative, the triplet energy A lies below the singlet energy <i>-3A</i>; the eigenvectors and fourfold state count are unchanged while the ordering reverses. Changing the sign of A reverses energetic order but not exchange symmetry, so a sign change is not a change of basis or state count.</p>",
+  "review": "<ul><li><b>Part (a), 3 points:</b> For Hyperfine matrix construction: 1 point for the ordered basis, 1 for the Hamiltonian structure, and 1 for correct conventions.</li><li><b>Part (b), 3 points:</b> For Hyperfine matrix construction: 1 point for a valid starting equation, 1 for correct algebra, and 1 for the explicit result.</li><li><b>Part (c), 3 points:</b> For Hyperfine matrix construction: 1 point for the observable, 1 for a normalization or limit check, and 1 for interpretation.</li><li><b>Part (d), 3 points:</b> For Hyperfine matrix construction: 1 point for implementing the change, 1 for the consequence, and 1 for a stated validity limit.</li></ul><h4>Acceptable alternatives</h4><p>The matrix may be constructed column by column or from the exchange identity; either route must reproduce the same antiparallel block. An equivalent convention, basis, diagram, or normalized representation earns full credit when it is declared and used consistently.</p><h4>Common errors</h4><p>Do not omit the y-product contribution: its two imaginary phases multiply to a positive flip amplitude, producing the second A in the off-diagonal entry.</p>"
+ },
+ "FRQ-03": {
+  "page": 19,
+  "why": "<p><b>(a)</b> P has eigenvalue plus one on the three symmetric triplet kets and minus one on the single antisymmetric singlet ket.</p><p><b>(b)</b> From <b><i>σ</i></b><i><sub>e</sub>·</i> <b><i>σ</i></b><i><sub>p</sub>=2P-I</i>, the two eigenvalues are <i>A(2-1)=A</i> and <i>A(-2-1)=-3A</i>.</p><p><b>(c)</b> The symmetric and antisymmetric projector traces are three and one, so their dimensions add to the complete four-dimensional product space. Projector orthogonality ensures that no state is counted in both symmetry sectors.</p><p><b>(d)</b> A term such as unequal local z fields is not invariant under label exchange; it can mix the zero-projection symmetric and antisymmetric states, so P no longer diagonalizes the full Hamiltonian. The exchange shortcut is valid only for exchange-symmetric terms; unequal local fields provide a direct diagnostic of that boundary.</p>",
+  "review": "<ul><li><b>Part (a), 3 points:</b> For Exchange-operator method: 1 point for the ordered basis, 1 for the Hamiltonian structure, and 1 for correct conventions.</li><li><b>Part (b), 3 points:</b> For Exchange-operator method: 1 point for a valid starting equation, 1 for correct algebra, and 1 for the explicit result.</li><li><b>Part (c), 3 points:</b> For Exchange-operator method: 1 point for the observable, 1 for a normalization or limit check, and 1 for interpretation.</li><li><b>Part (d), 3 points:</b> For Exchange-operator method: 1 point for implementing the change, 1 for the consequence, and 1 for a stated validity limit.</li></ul><h4>Acceptable alternatives</h4><p>Direct diagonalization of the four-by-four Pauli-product matrix is equivalent to the exchange-projector method when the symmetry labels are identified. An equivalent convention, basis, diagram, or normalized representation earns full credit when it is declared and used consistently.</p><h4>Common errors</h4><p>Do not apply exchange eigenvalues to a Hamiltonian containing unequal local terms; exchange is then no longer a symmetry of the full operator.</p>"
+ },
+ "FRQ-04": {
+  "page": 20,
+  "why": "<p><b>(a)</b> The normalized vectors are <i>|T<sub>0</sub></i>⟩<i>=(|+-</i>⟩<i>+|-+</i>⟩<i>)/√(2)</i> and <i>|S</i>⟩<i>=(|+-</i>⟩<i>-|-+</i>⟩<i>)/√(2)</i>.</p><p><b>(b)</b> Multiplication by <i>(-A,2A;2A,-A)</i> returns <i>A(1,1)</i> and <i>-3A(1,-1)</i>, respectively.</p><p><b>(c)</b> Their overlap vanishes; each has zero electron and proton z expectation separately, although constituent spin correlations have opposite symmetry. Zero overlap is independent of the chosen overall phases of the two eigenkets.</p><p><b>(d)</b> Since <i>|+-</i>⟩<i>=(|T<sub>0</sub></i>⟩<i>+|S</i>⟩<i>)/√(2)</i>, evolution attaches phases <i>e<sup>−iAt/</sup></i><sup>ℏ</sup> and <i>e<sup>+i3At/</sup></i><sup>ℏ</sup>, producing coherent oscillation between the two antiparallel products. The oscillation frequency is set by the phase-rate difference <i>(E<sub>T</sub>-E<sub>S</sub>)/</i>ℏ<i>=4A/</i>ℏ, not by either absolute energy separately.</p>",
+  "review": "<ul><li><b>Part (a), 3 points:</b> For Triplet-singlet eigenvectors: 1 point for the ordered basis, 1 for the Hamiltonian structure, and 1 for correct conventions.</li><li><b>Part (b), 3 points:</b> For Triplet-singlet eigenvectors: 1 point for a valid starting equation, 1 for correct algebra, and 1 for the explicit result.</li><li><b>Part (c), 3 points:</b> For Triplet-singlet eigenvectors: 1 point for the observable, 1 for a normalization or limit check, and 1 for interpretation.</li><li><b>Part (d), 3 points:</b> For Triplet-singlet eigenvectors: 1 point for implementing the change, 1 for the consequence, and 1 for a stated validity limit.</li></ul><h4>Acceptable alternatives</h4><p>Solving the two coupled amplitude equations is equivalent to using normalized symmetric and antisymmetric vectors. An equivalent convention, basis, diagram, or normalized representation earns full credit when it is declared and used consistently.</p><h4>Common errors</h4><p>A bare product ket is not a zero-field eigenstate, and an overall sign of an eigenket does not change its physical state.</p>"
+ },
+ "FRQ-05": {
+  "page": 21,
+  "why": "<p><b>(a)</b> The chain is <i>ν=c/λ</i>, <i>Δ E=hν=hc/λ</i>, and <i>A=Δ E/4</i>, with wavelength converted from centimeters to meters.</p><p><b>(b)</b> For <i>λ≈0.21 m</i>, <i>ν≈1.43×10<sup>9</sup> Hz</i>, <i>Δ E≈5.9 μeV</i>, and <i>Δ E/k≈0.068 K</i>.</p><p><b>(c)</b> A gigahertz radio frequency, micro-electron-volt gap, and sub-kelvin equivalent temperature are mutually consistent; a megahertz or electron-volt result signals a unit or exponent error. Each conversion step has distinct dimensions, so dimensional analysis can localize an error before numerical comparison.</p><p><b>(d)</b> Because wavelength is inversely proportional to A, a fractional change A to A times one plus epsilon changes the wavelength to approximately lambda times one minus epsilon. This differential statement is useful because dimensionless fractional shifts do not depend on the unit system used for A or wavelength.</p>",
+  "review": "<ul><li><b>Part (a), 3 points:</b> For Twenty-one-centimeter conversion: 1 point for the ordered basis, 1 for the Hamiltonian structure, and 1 for correct conventions.</li><li><b>Part (b), 3 points:</b> For Twenty-one-centimeter conversion: 1 point for a valid starting equation, 1 for correct algebra, and 1 for the explicit result.</li><li><b>Part (c), 3 points:</b> For Twenty-one-centimeter conversion: 1 point for the observable, 1 for a normalization or limit check, and 1 for interpretation.</li><li><b>Part (d), 3 points:</b> For Twenty-one-centimeter conversion: 1 point for implementing the change, 1 for the consequence, and 1 for a stated validity limit.</li></ul><h4>Acceptable alternatives</h4><p>Frequency may be computed in SI units or electron-volts, provided all conversions and the factor of four relating the gap to A are explicit. An equivalent convention, basis, diagram, or normalized representation earns full credit when it is declared and used consistently.</p><h4>Common errors</h4><p>The most frequent mistakes are leaving centimeters unconverted, using <i>hλ</i> instead of <i>hc/λ</i>, and forgetting that the gap equals 4A.</p>"
+ },
+ "FRQ-06": {
+  "page": 22,
+  "why": "<p><b>(a)</b> The symmetric states carry <i>j=1</i> with <i>m=1,0,-1</i>; the antisymmetric state carries <i>j=0,m=0</i>.</p><p><b>(b)</b> A scalar Hamiltonian commutes with every common rotation, so all projections within one irreducible spin-one multiplet have the same eigenvalue A.</p><p><b>(c)</b> Transforming both spinors multiplies the antisymmetric singlet by the unit determinant of the rotation, so its ray and all rotational analyzer probabilities remain unchanged. The unit determinant statement is stronger than normalization because it also fixes the singlet's phase under a proper rotation.</p><p><b>(d)</b> A weak z field preserves total z projection but removes full rotational symmetry; the triplet branches acquire different shifts and the zero-projection triplet can mix with the singlet. The surviving axial symmetry keeps total z projection useful even though the full j label no longer diagonalizes the field-dependent Hamiltonian.</p>",
+  "review": "<ul><li><b>Part (a), 3 points:</b> For Zero-field rotational symmetry: 1 point for the ordered basis, 1 for the Hamiltonian structure, and 1 for correct conventions.</li><li><b>Part (b), 3 points:</b> For Zero-field rotational symmetry: 1 point for a valid starting equation, 1 for correct algebra, and 1 for the explicit result.</li><li><b>Part (c), 3 points:</b> For Zero-field rotational symmetry: 1 point for the observable, 1 for a normalization or limit check, and 1 for interpretation.</li><li><b>Part (d), 3 points:</b> For Zero-field rotational symmetry: 1 point for implementing the change, 1 for the consequence, and 1 for a stated validity limit.</li></ul><h4>Acceptable alternatives</h4><p>The degeneracy may be justified with angular-momentum irreducible representations or by constructing the common-rotation matrices explicitly. An equivalent convention, basis, diagram, or normalized representation earns full credit when it is declared and used consistently.</p><h4>Common errors</h4><p>Degeneracy follows from rotational symmetry, not from coincident product labels; after a z field is added only axial symmetry remains.</p>"
+ },
+ "FRQ-07": {
+  "page": 23,
+  "why": "<p><b>(a)</b> With positive moment magnitudes the field contribution is <i>μ Bσ<sub>ez</sub>-μ<sub>p</sub>Bσ<sub>pz</sub></i>, added to the scalar hyperfine Hamiltonian.</p><p><b>(b)</b> The parallel states form one-dimensional blocks, while <i>|+-</i>⟩<i>,|-+</i>⟩ form the block <i>(-A+μ'B,2A;2A,-A-μ'B)</i> with <i>μ'=μ+μ<sub>p</sub></i>.</p><p><b>(c)</b> At B equal to zero the triplet is threefold and the singlet is isolated; replacing B by minus B preserves the unordered spectrum while exchanging fixed-label slopes. The trace remains zero across the field sweep, providing a compact check on all four signed energies.</p><p><b>(d)</b> Setting the proton moment to zero replaces both mu plus and mu minus combinations by the electron moment; the dominant slopes remain, but small nuclear contributions and precision transition frequencies change. Neglecting <i>μ<sub>p</sub></i> is often numerically convenient, but retaining it is essential for precision slopes and for distinguishing sum from difference combinations.</p>",
+  "review": "<ul><li><b>Part (a), 3 points:</b> For Full Zeeman Hamiltonian: 1 point for the ordered basis, 1 for the Hamiltonian structure, and 1 for correct conventions.</li><li><b>Part (b), 3 points:</b> For Full Zeeman Hamiltonian: 1 point for a valid starting equation, 1 for correct algebra, and 1 for the explicit result.</li><li><b>Part (c), 3 points:</b> For Full Zeeman Hamiltonian: 1 point for the observable, 1 for a normalization or limit check, and 1 for interpretation.</li><li><b>Part (d), 3 points:</b> For Full Zeeman Hamiltonian: 1 point for implementing the change, 1 for the consequence, and 1 for a stated validity limit.</li></ul><h4>Acceptable alternatives</h4><p>Any sign convention for magnetic moments is acceptable if it is declared and produces the same four physical energies after conversion. An equivalent convention, basis, diagram, or normalized representation earns full credit when it is declared and used consistently.</p><h4>Common errors</h4><p>Do not use <i>μ-μ<sub>p</sub></i> in the antiparallel block or <i>μ+μ<sub>p</sub></i> for the parallel slopes; the spin signs determine those combinations.</p>"
+ },
+ "FRQ-08": {
+  "page": 23,
+  "why": "<p><b>(a)</b> Their total z projections are extremal, and no other basis states share those values, so a total-projection-conserving hyperfine term cannot couple them.</p><p><b>(b)</b> The exact energies are <i>E<sub>++</sub>=A+(μ-μ<sub>p</sub>)B</i> and <i>E<sub>--</sub>=A-(μ-μ<sub>p</sub>)B</i>.</p><p><b>(c)</b> The derivatives are plus and minus <i>(μ-μ<sub>p</sub>)</i>, the effective magnetic moments inferred from the energy slopes. Opposite derivatives follow from field-reversal symmetry and the fixed product-ket labels.</p><p><b>(d)</b> With fixed laboratory kets, B reversal maps each branch energy to the other's value; the state labels themselves are not silently renamed. This label discipline separates a physical field reversal from a cosmetic relabeling of plotted curves.</p>",
+  "review": "<ul><li><b>Part (a), 3 points:</b> For Parallel-state slopes: 1 point for the ordered basis, 1 for the Hamiltonian structure, and 1 for correct conventions.</li><li><b>Part (b), 3 points:</b> For Parallel-state slopes: 1 point for a valid starting equation, 1 for correct algebra, and 1 for the explicit result.</li><li><b>Part (c), 3 points:</b> For Parallel-state slopes: 1 point for the observable, 1 for a normalization or limit check, and 1 for interpretation.</li><li><b>Part (d), 3 points:</b> For Parallel-state slopes: 1 point for implementing the change, 1 for the consequence, and 1 for a stated validity limit.</li></ul><h4>Acceptable alternatives</h4><p>The slopes may be read from diagonal expectation values or obtained by differentiating the exact energy functions. An equivalent convention, basis, diagram, or normalized representation earns full credit when it is declared and used consistently.</p><h4>Common errors</h4><p>The parallel states are exact, so calling their energies approximate or mixing them with the zero-projection block loses an important structural fact.</p>"
+ },
+ "FRQ-09": {
+  "page": 24,
+  "why": "<p><b>(a)</b> Removing the mean <i>-A</i> leaves the traceless block <i>(μ'B,2A;2A,-μ'B)</i>.</p><p><b>(b)</b> Its square is <i>(μ'<sup>2</sup>B<sup>2</sup>+4A<sup>2</sup>)I</i>, giving <i>E<sub>±</sub>=-A±√(μ'<sup>2</sup>B<sup>2</sup>+4A<sup>2</sup>)</i>.</p><p><b>(c)</b> The separation is <i>2√(μ'<sup>2</sup>B<sup>2</sup>+4A<sup>2</sup>)</i>, minimized at B equal to zero with gap <i>4|A|</i>. The nonzero minimum separation is the direct spectral signature of coherent hyperfine coupling.</p><p><b>(d)</b> As A tends to zero the off-diagonal entries vanish and the square-root branches become two crossing straight product-state energies at B equal to zero. The gap is protected by the off-diagonal matrix element: as long as A is nonzero, the two equal-symmetry states cannot cross.</p>",
+  "review": "<ul><li><b>Part (a), 3 points:</b> For Mixed-level avoided crossing: 1 point for the ordered basis, 1 for the Hamiltonian structure, and 1 for correct conventions.</li><li><b>Part (b), 3 points:</b> For Mixed-level avoided crossing: 1 point for a valid starting equation, 1 for correct algebra, and 1 for the explicit result.</li><li><b>Part (c), 3 points:</b> For Mixed-level avoided crossing: 1 point for the observable, 1 for a normalization or limit check, and 1 for interpretation.</li><li><b>Part (d), 3 points:</b> For Mixed-level avoided crossing: 1 point for implementing the change, 1 for the consequence, and 1 for a stated validity limit.</li></ul><h4>Acceptable alternatives</h4><p>The roots may be obtained from the characteristic polynomial or by squaring the traceless Pauli-vector form of the block. An equivalent convention, basis, diagram, or normalized representation earns full credit when it is declared and used consistently.</p><h4>Common errors</h4><p>Subtracting the wrong block center changes both roots, while setting the off-diagonal 2A to zero incorrectly converts the avoided crossing into a crossing.</p>"
+ },
+ "FRQ-10": {
+  "page": 25,
+  "why": "<p><b>(a)</b> A convenient small parameter is <i>x=μ'B/(2A)</i>, with <i>|x|&lt;&lt;1</i>.</p><p><b>(b)</b> For positive A, <i>E<sub>+</sub>=A+μ'<sup>2</sup>B<sup>2</sup>/(4A)+O(B<sup>4</sup>)</i> and <i>E<sub>-</sub>=-3A-μ'<sup>2</sup>B<sup>2</sup>/(4A)+O(B<sup>4</sup>)</i>.</p><p><b>(c)</b> The zero-field eigenstates have vanishing expectation of the diagonal Zeeman operator, so first-order perturbation theory gives zero slope for both mixed branches. The exact roots' even dependence on B independently rules out any surviving odd-power term.</p><p><b>(d)</b> The next-to-leading fraction is of order x to the fourth; once x is no longer much smaller than one, the exact square root should replace the truncation. The expansion is controlled by <i>|x|</i>, so a small numerical B is not by itself enough unless it is compared with the hyperfine scale.</p>",
+  "review": "<ul><li><b>Part (a), 3 points:</b> For Weak-field expansion: 1 point for the ordered basis, 1 for the Hamiltonian structure, and 1 for correct conventions.</li><li><b>Part (b), 3 points:</b> For Weak-field expansion: 1 point for a valid starting equation, 1 for correct algebra, and 1 for the explicit result.</li><li><b>Part (c), 3 points:</b> For Weak-field expansion: 1 point for the observable, 1 for a normalization or limit check, and 1 for interpretation.</li><li><b>Part (d), 3 points:</b> For Weak-field expansion: 1 point for implementing the change, 1 for the consequence, and 1 for a stated validity limit.</li></ul><h4>Acceptable alternatives</h4><p>Ordinary Taylor expansion or second-order perturbation theory are both acceptable routes to the quadratic shift. An equivalent convention, basis, diagram, or normalized representation earns full credit when it is declared and used consistently.</p><h4>Common errors</h4><p>A linear term signals an expansion error: the exact mixed energies are even functions of B near the origin.</p>"
+ },
+ "FRQ-11": {
+  "page": 26,
+  "why": "<p><b>(a)</b> The antiparallel product basis is appropriate because the diagonal entries differ by <i>2μ'B</i>, much larger than the off-diagonal <i>2A</i>.</p><p><b>(b)</b> For positive large B, the energies are approximately <i>-A±μ'B±2A<sup>2</sup>/(μ'B)</i>, and each eigenket has minority amplitude approximately <i>A/(μ'B)</i>.</p><p><b>(c)</b> The minority probability is therefore approximately <i>A<sup>2</sup>/(μ'<sup>2</sup>B<sup>2</sup>)</i>, which vanishes continuously and preserves normalization with the majority component. Normalization adds a majority correction of the same order as the small minority probability.</p><p><b>(d)</b> Reversing B reverses which antiparallel product has the larger diagonal energy, so each continuously followed eigenbranch approaches the opposite product label. The minority probability falls as the inverse square of field, giving a quantitative measure of how rapidly product-state behavior is approached.</p>",
+  "review": "<ul><li><b>Part (a), 3 points:</b> For Strong-field asymptotics: 1 point for the ordered basis, 1 for the Hamiltonian structure, and 1 for correct conventions.</li><li><b>Part (b), 3 points:</b> For Strong-field asymptotics: 1 point for a valid starting equation, 1 for correct algebra, and 1 for the explicit result.</li><li><b>Part (c), 3 points:</b> For Strong-field asymptotics: 1 point for the observable, 1 for a normalization or limit check, and 1 for interpretation.</li><li><b>Part (d), 3 points:</b> For Strong-field asymptotics: 1 point for implementing the change, 1 for the consequence, and 1 for a stated validity limit.</li></ul><h4>Acceptable alternatives</h4><p>Nondegenerate perturbation theory in the product basis is equivalent to expanding the exact eigenvalues and eigenvector ratios. An equivalent convention, basis, diagram, or normalized representation earns full credit when it is declared and used consistently.</p><h4>Common errors</h4><p>Do not confuse minority amplitude with minority probability; their leading scalings differ by one power of the squared small parameter.</p>"
+ },
+ "FRQ-12": {
+  "page": 27,
+  "why": "<p><b>(a)</b> The first block row gives <i>C<sub>2</sub>/C<sub>3</sub>=2A/(E+A-μ'B)</i>, equivalent by the eigenvalue equation to <i>(E+A+μ'B)/(2A)</i>.</p><p><b>(b)</b> Choose <i>C<sub>3</sub>=[1+|C<sub>2</sub>/C<sub>3</sub>|<sup>2</sup>]<sup>−1/2</sup></i> real and nonnegative, and multiply it by the ratio to obtain <i>C<sub>2</sub></i>; any common phase is immaterial.</p><p><b>(c)</b> Substitution in the second row reduces to the same characteristic equation, confirming that the ratio and eigenvalue are mutually consistent. Agreement of both block rows prevents an accidental ratio that solves only half the eigenvalue problem.</p><p><b>(d)</b> At zero field the ratios are plus or minus one; at large positive or negative field their magnitudes tend to zero or infinity, selecting the appropriate product ket. Both ratio formulas must agree because their cross multiplication is exactly the determinant condition for an allowed eigenvalue.</p>",
+  "review": "<ul><li><b>Part (a), 3 points:</b> For Eigenvector ratio method: 1 point for the ordered basis, 1 for the Hamiltonian structure, and 1 for correct conventions.</li><li><b>Part (b), 3 points:</b> For Eigenvector ratio method: 1 point for a valid starting equation, 1 for correct algebra, and 1 for the explicit result.</li><li><b>Part (c), 3 points:</b> For Eigenvector ratio method: 1 point for the observable, 1 for a normalization or limit check, and 1 for interpretation.</li><li><b>Part (d), 3 points:</b> For Eigenvector ratio method: 1 point for implementing the change, 1 for the consequence, and 1 for a stated validity limit.</li></ul><h4>Acceptable alternatives</h4><p>A mixing-angle parametrization is equivalent to the component-ratio method if its quadrant and branch conventions are declared. An equivalent convention, basis, diagram, or normalized representation earns full credit when it is declared and used consistently.</p><h4>Common errors</h4><p>A component ratio is not normalized, and choosing the reciprocal without also exchanging component labels changes the stated eigenvector.</p>"
+ },
+ "FRQ-13": {
+  "page": 28,
+  "why": "<p><b>(a)</b> Tracing over the proton gives electron probabilities <i>|C<sub>2</sub>|<sup>2</sup></i> for plus z and <i>|C<sub>3</sub>|<sup>2</sup></i> for minus z, with no reduced off-diagonal term because the proton partners are orthogonal.</p><p><b>(b)</b> Equal weights at zero field give a maximally mixed one-electron reduced state and therefore maximal two-spin entanglement for the singlet and triplet-zero rays.</p><p><b>(c)</b> The measurable constituent polarization is ⟨<i>σ<sub>ez</sub></i>⟩<i>=|C<sub>2</sub>|<sup>2</sup>-|C<sub>3</sub>|<sup>2</sup></i>, so its magnitude directly diagnoses the mixing imbalance. The opposite proton polarization confirms that total z projection remains zero despite constituent imbalance.</p><p><b>(d)</b> Increasing field continuously drives one weight toward one and the other toward zero; finite A leaves a nonzero minority amplitude at every finite field, so disentanglement is asymptotic. The reduced-state eigenvalues are the two component probabilities, so their approach to zero and one also measures the loss of entanglement.</p>",
+  "review": "<ul><li><b>Part (a), 3 points:</b> For Field-dependent entanglement: 1 point for the ordered basis, 1 for the Hamiltonian structure, and 1 for correct conventions.</li><li><b>Part (b), 3 points:</b> For Field-dependent entanglement: 1 point for a valid starting equation, 1 for correct algebra, and 1 for the explicit result.</li><li><b>Part (c), 3 points:</b> For Field-dependent entanglement: 1 point for the observable, 1 for a normalization or limit check, and 1 for interpretation.</li><li><b>Part (d), 3 points:</b> For Field-dependent entanglement: 1 point for implementing the change, 1 for the consequence, and 1 for a stated validity limit.</li></ul><h4>Acceptable alternatives</h4><p>Entanglement may be quantified by reduced-state entropy or purity in addition to the component probabilities. An equivalent convention, basis, diagram, or normalized representation earns full credit when it is declared and used consistently.</p><h4>Common errors</h4><p>Off-diagonal elements vanish after the partial trace because the accompanying proton states are orthogonal, not because the original pure state lacks coherence.</p>"
+ },
+ "FRQ-14": {
+  "page": 28,
+  "why": "<p><b>(a)</b> Instantaneous branches remain separated by a minimum gap 4 absolute A and exchange their dominant product-state character across the crossing region.</p><p><b>(b)</b> Adiabatic following requires the Hamiltonian direction to change slowly compared with the squared gap divided by the rate of diabatic energy separation; a faster sweep increases interbranch transfer.</p><p><b>(c)</b> An ideal slow sweep carries an initial eigenstate into the opposite limiting product character, whereas an ideal sudden sweep leaves the original product amplitudes nearly frozen during the change. Population conservation distinguishes branch transfer from dissipative loss during an ideal unitary sweep.</p><p><b>(d)</b> Relaxation, dephasing, spatial field inhomogeneity, and sweep noise can alter populations and coherence; they require an open-system evolution beyond the four-state static spectrum. The static energy diagram supplies the gap, but only the time-dependent sweep Hamiltonian can determine transition probabilities.</p>",
+  "review": "<ul><li><b>Part (a), 3 points:</b> For Adiabatic versus sudden sweep: 1 point for the ordered basis, 1 for the Hamiltonian structure, and 1 for correct conventions.</li><li><b>Part (b), 3 points:</b> For Adiabatic versus sudden sweep: 1 point for a valid starting equation, 1 for correct algebra, and 1 for the explicit result.</li><li><b>Part (c), 3 points:</b> For Adiabatic versus sudden sweep: 1 point for the observable, 1 for a normalization or limit check, and 1 for interpretation.</li><li><b>Part (d), 3 points:</b> For Adiabatic versus sudden sweep: 1 point for implementing the change, 1 for the consequence, and 1 for a stated validity limit.</li></ul><h4>Acceptable alternatives</h4><p>A qualitative slow-versus-fast comparison earns full credit only when it is tied to the minimum gap and a definite sweep timescale. An equivalent convention, basis, diagram, or normalized representation earns full credit when it is declared and used consistently.</p><h4>Common errors</h4><p>The static spectrum alone cannot prove adiabatic following, and unitary nonadiabatic transfer must not be described as lost total probability.</p>"
+ },
+ "FRQ-15": {
+  "page": 29,
+  "why": "<p><b>(a)</b> A transverse x-polarized drive couples through an operator proportional to <i>μσ<sub>ex</sub>-μ<sub>p</sub>σ<sub>px</sub></i>, while circular combinations select raising or lowering projection changes.</p><p><b>(b)</b> Matrix elements are nonzero only when the drive operator connects the relevant spin projections and symmetry mixtures; evaluating the bra-operator-ket product determines each allowed strength.</p><p><b>(c)</b> A line occurs when photon energy matches a level difference, but its area also depends on the squared matrix element, initial population, drive intensity, and linewidth. A squared matrix element supplies a nonnegative line-strength factor and separates selection from resonance.</p><p><b>(d)</b> Changing from linear to circular polarization changes the superposition of projection-raising and projection-lowering terms, suppressing one set of branches while enhancing the other. Energy matching determines where a line may occur; matrix elements, populations, and decoherence determine whether it is visible and how strong it is.</p>",
+  "review": "<ul><li><b>Part (a), 3 points:</b> For Hyperfine transition selection: 1 point for the ordered basis, 1 for the Hamiltonian structure, and 1 for correct conventions.</li><li><b>Part (b), 3 points:</b> For Hyperfine transition selection: 1 point for a valid starting equation, 1 for correct algebra, and 1 for the explicit result.</li><li><b>Part (c), 3 points:</b> For Hyperfine transition selection: 1 point for the observable, 1 for a normalization or limit check, and 1 for interpretation.</li><li><b>Part (d), 3 points:</b> For Hyperfine transition selection: 1 point for implementing the change, 1 for the consequence, and 1 for a stated validity limit.</li></ul><h4>Acceptable alternatives</h4><p>Selection rules may be derived with raising and lowering operators or by direct multiplication of the four-state matrices. An equivalent convention, basis, diagram, or normalized representation earns full credit when it is declared and used consistently.</p><h4>Common errors</h4><p>A resonant gap is necessary but not sufficient for a visible line; omitting the drive matrix element erases the selection rule.</p>"
+ },
+ "FRQ-16": {
+  "page": 30,
+  "why": "<p><b>(a)</b> Transforming <i>|++</i>⟩, <i>(|+-</i>⟩<i>+|-+</i>⟩<i>)/√(2)</i>, and <i>|--</i>⟩ and collecting the same triplet order keeps every term inside the symmetric subspace.</p><p><b>(b)</b> The rows are <i>(a<sup>2</sup>,√(2)ab,b<sup>2</sup>)</i>, <i>(√(2)ac,ad+bc,√(2)bd)</i>, and <i>(c<sup>2</sup>,√(2)cd,d<sup>2</sup>)</i>.</p><p><b>(c)</b> Because the product of two unitary constituent transformations is unitary and the triplet subspace is invariant, the restricted three-by-three matrix is unitary. Column orthonormality is inherited from the unitary product transformation and tests every matrix sign together.</p><p><b>(d)</b> For constituent rotations U2 U1, the product action is their tensor product restricted to the triplet, so the corresponding spin-one matrices multiply in the same chronological order. Writing images as columns fixes the apparent transpose ambiguity and makes the composition law follow from ordinary matrix multiplication.</p>",
+  "review": "<ul><li><b>Part (a), 3 points:</b> For Spin-one matrix derivation: 1 point for the ordered basis, 1 for the Hamiltonian structure, and 1 for correct conventions.</li><li><b>Part (b), 3 points:</b> For Spin-one matrix derivation: 1 point for a valid starting equation, 1 for correct algebra, and 1 for the explicit result.</li><li><b>Part (c), 3 points:</b> For Spin-one matrix derivation: 1 point for the observable, 1 for a normalization or limit check, and 1 for interpretation.</li><li><b>Part (d), 3 points:</b> For Spin-one matrix derivation: 1 point for implementing the change, 1 for the consequence, and 1 for a stated validity limit.</li></ul><h4>Acceptable alternatives</h4><p>Deriving columns from transformed basis kets or restricting <i>U</i> ⊗ <i>U</i> with triplet projectors are equivalent under the same active convention. An equivalent convention, basis, diagram, or normalized representation earns full credit when it is declared and used consistently.</p><h4>Common errors</h4><p>The most serious error is mixing active and passive conventions, which transposes the matrix while leaving the verbal basis order unchanged.</p>"
+ },
+ "FRQ-17": {
+  "page": 31,
+  "why": "<p><b>(a)</b> Insert <i>a=d=cos(α/2)</i>, <i>b=-sin(α/2)</i>, and <i>c=sin(α/2)</i> in the general triplet matrix.</p><p><b>(b)</b> The rows become <i>(c<sup>2</sup>,-sinα/√(2),s<sup>2</sup>)</i>, <i>(sinα/√(2),cosα,-sinα/√(2))</i>, and <i>(s<sup>2</sup>,sinα/√(2),c<sup>2</sup>)</i>, where c and s are the half-angle cosine and sine.</p><p><b>(c)</b> At zero angle the identity is recovered; at ninety degrees the central diagonal amplitude vanishes; at a half turn the plus and minus projection states exchange up to phase. The three probabilities' unit sum provides a convention-independent check on the signed amplitudes.</p><p><b>(d)</b> From initial <i>m=0</i>, the probabilities are <i>sin<sup>2</sup>α/2</i>, <i>cos<sup>2</sup>α</i>, and <i>sin<sup>2</sup>α/2</i>, which sum to one. The signs of amplitudes depend on the declared active convention, while the three probabilities are convention-consistent observables.</p>",
+  "review": "<ul><li><b>Part (a), 3 points:</b> For Y-axis triplet rotation: 1 point for the ordered basis, 1 for the Hamiltonian structure, and 1 for correct conventions.</li><li><b>Part (b), 3 points:</b> For Y-axis triplet rotation: 1 point for a valid starting equation, 1 for correct algebra, and 1 for the explicit result.</li><li><b>Part (c), 3 points:</b> For Y-axis triplet rotation: 1 point for the observable, 1 for a normalization or limit check, and 1 for interpretation.</li><li><b>Part (d), 3 points:</b> For Y-axis triplet rotation: 1 point for implementing the change, 1 for the consequence, and 1 for a stated validity limit.</li></ul><h4>Acceptable alternatives</h4><p>A passive rotation matrix is acceptable if it is identified as the adjoint of the active matrix and all analyzer amplitudes use it consistently. An equivalent convention, basis, diagram, or normalized representation earns full credit when it is declared and used consistently.</p><h4>Common errors</h4><p>Do not confuse the half-angle symbol c with the matrix entry c; define the trigonometric abbreviations before simplifying the nine entries.</p>"
+ },
+ "FRQ-18": {
+  "page": 32,
+  "why": "<p><b>(a)</b> Expanding the two rotated spinors in <i>(|+-</i>⟩<i>-|-+</i>⟩<i>)/√(2)</i> cancels the ++ and -- terms and leaves only the antisymmetric combination.</p><p><b>(b)</b> The remaining coefficient is <i>ad-bc</i>, the determinant of the constituent spinor matrix, because the two cross-product orders enter with opposite signs.</p><p><b>(c)</b> For a proper spin rotation the determinant is one, so the singlet ket is unchanged and has no orientation-dependent projection label. Cancellation of both parallel components is the explicit algebraic signature of antisymmetry.</p><p><b>(d)</b> If the local transformations differ, the cancellation no longer factors into one unit determinant; symmetric triplet amplitudes generally appear and the full four-state product representation is required. Different local rotations preserve total norm but not exchange symmetry, so norm preservation alone does not protect the singlet sector.</p>",
+  "review": "<ul><li><b>Part (a), 3 points:</b> For Singlet rotation proof: 1 point for the ordered basis, 1 for the Hamiltonian structure, and 1 for correct conventions.</li><li><b>Part (b), 3 points:</b> For Singlet rotation proof: 1 point for a valid starting equation, 1 for correct algebra, and 1 for the explicit result.</li><li><b>Part (c), 3 points:</b> For Singlet rotation proof: 1 point for the observable, 1 for a normalization or limit check, and 1 for interpretation.</li><li><b>Part (d), 3 points:</b> For Singlet rotation proof: 1 point for implementing the change, 1 for the consequence, and 1 for a stated validity limit.</li></ul><h4>Acceptable alternatives</h4><p>The singlet proof may use explicit cancellation or the invariant antisymmetric tensor; both must display the determinant factor. An equivalent convention, basis, diagram, or normalized representation earns full credit when it is declared and used consistently.</p><h4>Common errors</h4><p>Unit norm alone does not prove singlet invariance; the cancellation and the common unit-determinant transformation are both required.</p>"
+ },
+ "FRQ-19": {
+  "page": 33,
+  "why": "<p><b>(a)</b> The exchange projectors are <i>P<sub>T</sub>=(I+P)/2</i> and <i>P<sub>S</sub>=(I-P)/2</i>; they are Hermitian, idempotent, orthogonal, and sum to I.</p><p><b>(b)</b> Their traces are three and one, identifying the spin-one triplet and spin-zero singlet dimensions in the product of two spin-one-half representations.</p><p><b>(c)</b> At zero field <i>H=AP<sub>T</sub>-3AP<sub>S</sub></i>, so it acts as a constant A on the triplet sector and minus 3A on the singlet sector. The projector ranks three and one also reproduce the full four-state dimension.</p><p><b>(d)</b> A directional or unequal local perturbation can preserve total z projection while mixing equal-projection singlet and triplet states, so total spin may cease to label exact energies. The projector form displays the irreducible decomposition without choosing a magnetic axis and makes the zero-field degeneracies immediate.</p>",
+  "review": "<ul><li><b>Part (a), 3 points:</b> For Representation decomposition: 1 point for the ordered basis, 1 for the Hamiltonian structure, and 1 for correct conventions.</li><li><b>Part (b), 3 points:</b> For Representation decomposition: 1 point for a valid starting equation, 1 for correct algebra, and 1 for the explicit result.</li><li><b>Part (c), 3 points:</b> For Representation decomposition: 1 point for the observable, 1 for a normalization or limit check, and 1 for interpretation.</li><li><b>Part (d), 3 points:</b> For Representation decomposition: 1 point for implementing the change, 1 for the consequence, and 1 for a stated validity limit.</li></ul><h4>Acceptable alternatives</h4><p>Clebsch-Gordan decomposition and exchange projectors are equivalent descriptions of the three-plus-one rotational decomposition. An equivalent convention, basis, diagram, or normalized representation earns full credit when it is declared and used consistently.</p><h4>Common errors</h4><p>Projector traces give subspace dimensions, not energy eigenvalues until the Hamiltonian is expressed as a linear combination of those projectors.</p>"
+ },
+ "FRQ-20": {
+  "page": 33,
+  "why": "<p><b>(a)</b> The two straight branches are parallel product states; the two square-root branches interpolate from singlet and triplet-zero at B equal to zero to antiparallel products at strong field.</p><p><b>(b)</b> Use <i>A±(μ-μ<sub>p</sub>)B</i> for the parallel pair and <i>-A±√(4A<sup>2</sup>+μ'<sup>2</sup>B<sup>2</sup>)</i> for the mixed pair at every selected field.</p><p><b>(c)</b> Their total trace is zero, the zero-field energies are A three times and minus 3A once, straight-line slopes reverse under field reversal, and the mixed gap never vanishes for nonzero A. Field reversal preserves the unordered spectrum even though fixed-label branch slopes change sign.</p><p><b>(d)</b> Observed intensities and widths additionally require drive matrix elements, polarization, state populations, relaxation times, Doppler or field broadening, and detector response. A credible spectral prediction therefore combines exact energies with a drive model, preparation statistics, environmental broadening, and detector response.</p>",
+  "review": "<ul><li><b>Part (a), 3 points:</b> For Complete spectrum audit: 1 point for the ordered basis, 1 for the Hamiltonian structure, and 1 for correct conventions.</li><li><b>Part (b), 3 points:</b> For Complete spectrum audit: 1 point for a valid starting equation, 1 for correct algebra, and 1 for the explicit result.</li><li><b>Part (c), 3 points:</b> For Complete spectrum audit: 1 point for the observable, 1 for a normalization or limit check, and 1 for interpretation.</li><li><b>Part (d), 3 points:</b> For Complete spectrum audit: 1 point for implementing the change, 1 for the consequence, and 1 for a stated validity limit.</li></ul><h4>Acceptable alternatives</h4><p>A numerical plot is acceptable as a supplement, but it must be supported by the exact formulas and analytic checks requested. An equivalent convention, basis, diagram, or normalized representation earns full credit when it is declared and used consistently.</p><h4>Common errors</h4><p>A level plot cannot supply populations, matrix elements, or linewidths, and its visual symmetry must be checked against fixed laboratory state labels.</p>"
+ }
+});

@@ -1,0 +1,674 @@
+Feynman.add('2-11', 'practice', {
+ "questions": [
+  {
+   "id": "MCQ-01",
+   "page": 6,
+   "prompt": "<p>Which statement best defines the polarization vector?</p>",
+   "choices": [
+    "Net electric dipole moment per unit volume.",
+    "Net free charge per unit volume.",
+    "Potential energy stored per unit volume.",
+    "Electric force per unit test charge."
+   ]
+  },
+  {
+   "id": "MCQ-02",
+   "page": 6,
+   "prompt": "<p>A neutral molecule has charges <i>+q</i> and <i>-q</i> separated by <b><i>d</i></b>, directed from negative to positive. What is its dipole moment?</p>",
+   "choices": [
+    "<b><i>p</i></b> <i>=q|</i> <b><i>d</i></b> <i>|<sup>2</sup></i> <b><i>d</i></b> <i>̂</i>",
+    "<b><i>p</i></b> <i>=-q</i> <b><i>d</i></b>",
+    "<b><i>p</i></b> <i>=q/|</i> <b><i>d</i></b> <i>|</i>",
+    "<b><i>p</i></b> <i>=q</i> <b><i>d</i></b>"
+   ]
+  },
+  {
+   "id": "MCQ-03",
+   "page": 6,
+   "prompt": "<p>Why can a nonpolar molecule contribute to a dielectric response?</p>",
+   "choices": [
+    "Its electron cloud can shift relative to its nuclei and create an induced moment.",
+    "It becomes electrically charged by the applied field.",
+    "Its temperature must fall to absolute zero.",
+    "It must rotate a permanent dipole into alignment."
+   ]
+  },
+  {
+   "id": "MCQ-04",
+   "page": 6,
+   "prompt": "<p>A gas contains permanent molecular dipoles but has no applied field and no spontaneous order. What is its macroscopic polarization?</p>",
+   "choices": [
+    "Zero, because an isotropic orientation distribution has zero vector average.",
+    "<i>Np<sub>0</sub></i>, because every molecule has a dipole.",
+    "It equals the free-charge density.",
+    "Infinite, because dipoles interact over long range."
+   ]
+  },
+  {
+   "id": "MCQ-05",
+   "page": 7,
+   "prompt": "<p>For a weak, isotropic dielectric with <i>κ=2.4</i>, what is <i>χ<sub>e</sub></i>?</p>",
+   "choices": [
+    "<i>1.4</i>",
+    "<i>3.4</i>",
+    "<i>2.4</i>",
+    "<i>1/2.4</i>"
+   ]
+  },
+  {
+   "id": "MCQ-06",
+   "page": 7,
+   "prompt": "<p>Which observation most directly suggests that a molecule has a permanent dipole contribution?</p>",
+   "choices": [
+    "Its dielectric constant equals one at every density.",
+    "Its susceptibility is exactly independent of temperature and frequency.",
+    "At fixed number density, its low-frequency susceptibility contains a part proportional to <i>1/T</i>.",
+    "Its induced moment scales as the square of field in the weakest fields."
+   ]
+  },
+  {
+   "id": "MCQ-07",
+   "page": 7,
+   "prompt": "<p>Why must a dipole moment of a neutral distribution be distinguished from the moment of a charged object?</p>",
+   "choices": [
+    "A charged object's electric field is always zero.",
+    "Only charged objects can have a dipole moment.",
+    "Neutral systems cannot contain separated charge.",
+    "For a neutral distribution its value is independent of the choice of origin."
+   ]
+  },
+  {
+   "id": "MCQ-08",
+   "page": 7,
+   "prompt": "<p>In the one-oscillator model, what supplies the restoring force for electronic polarization?</p>",
+   "choices": [
+    "Binding of the electron distribution to the positive nucleus, approximated as linear for small displacement.",
+    "A magnetic force proportional to electron speed.",
+    "Collisions that perfectly align the atom.",
+    "A free charge reservoir at the electrodes."
+   ]
+  },
+  {
+   "id": "MCQ-09",
+   "page": 7,
+   "prompt": "<p>How does the static polarizability scale with the oscillator frequency <i>ω<sub>0</sub></i> in the simple model?</p>",
+   "choices": [
+    "It is proportional to <i>1/ω<sub>0</sub></i>.",
+    "It is independent of <i>ω<sub>0</sub></i>.",
+    "It is proportional to <i>1/ω<sub>0</sub><sup>2</sup></i>.",
+    "It is proportional to <i>ω<sub>0</sub></i>."
+   ]
+  },
+  {
+   "id": "MCQ-10",
+   "page": 8,
+   "prompt": "<p>A dilute nonpolar gas doubles its number density without changing molecular structure. What happens to <i>κ-1</i>?</p>",
+   "choices": [
+    "It doubles.",
+    "It remains unchanged.",
+    "It quadruples.",
+    "It halves."
+   ]
+  },
+  {
+   "id": "MCQ-11",
+   "page": 8,
+   "prompt": "<p>Why does the ideal driven-oscillator response require revision near resonance?</p>",
+   "choices": [
+    "Electric fields cease to exert forces near resonance.",
+    "The natural frequency becomes independent of binding.",
+    "The electron's charge becomes zero at resonance.",
+    "Damping, absorption, and the quantum spectrum prevent the ideal lossless divergence."
+   ]
+  },
+  {
+   "id": "MCQ-12",
+   "page": 8,
+   "prompt": "<p>In the polarizability-volume convention <b><i>p</i></b> <i>=ε<sub>0</sub>α</i> <b><i>E</i></b><i><sub>loc</sub></i>, what are the dimensions of <i>α</i>?</p>",
+   "choices": [
+    "Inverse time.",
+    "Dimensionless.",
+    "Volume.",
+    "Charge per area."
+   ]
+  },
+  {
+   "id": "MCQ-13",
+   "page": 8,
+   "prompt": "<p>Which response mechanism normally survives to the highest driving frequency?</p>",
+   "choices": [
+    "Motion of macroscopic domain walls.",
+    "Migration of trapped defects.",
+    "Rotation of whole permanent molecules.",
+    "Electronic polarization."
+   ]
+  },
+  {
+   "id": "MCQ-14",
+   "page": 8,
+   "prompt": "<p>A molecule's effective binding frequency is tripled with all other oscillator parameters fixed. What is the new static induced moment at the same field?</p>",
+   "choices": [
+    "Nine times its former value.",
+    "One ninth of its former value.",
+    "Three times its former value.",
+    "One third of its former value."
+   ]
+  },
+  {
+   "id": "MCQ-15",
+   "page": 9,
+   "prompt": "<p>What is the potential energy of a permanent dipole in a uniform field?</p>",
+   "choices": [
+    "<i>U=+</i> <b><i>p</i></b><i><sub>0</sub>·</i> <b><i>E</i></b>",
+    "<i>U=-</i> <b><i>p</i></b><i><sub>0</sub>·</i> <b><i>E</i></b>",
+    "<i>U=-p<sub>0</sub>Esinθ</i>",
+    "<i>U=p<sub>0</sub>/E</i>"
+   ]
+  },
+  {
+   "id": "MCQ-16",
+   "page": 9,
+   "prompt": "<p>Which dimensionless parameter controls classical orientation of independent permanent dipoles?</p>",
+   "choices": [
+    "<i>p<sub>0</sub>E k<sub>B</sub>T</i>",
+    "<i>NE/p<sub>0</sub></i>",
+    "<i>p<sub>0</sub>k<sub>B</sub>T/E</i>",
+    "<i>p<sub>0</sub>E/(k<sub>B</sub>T)</i>"
+   ]
+  },
+  {
+   "id": "MCQ-17",
+   "page": 9,
+   "prompt": "<p>Why does the weak-field orientation result contain a factor of one third?</p>",
+   "choices": [
+    "Every molecule contains three charges.",
+    "The local electric field is always one third of the applied field.",
+    "It comes from averaging the squared field-direction cosine over all three-dimensional orientations.",
+    "One third of the molecules are permanently aligned."
+   ]
+  },
+  {
+   "id": "MCQ-18",
+   "page": 9,
+   "prompt": "<p>At fixed number density and weak field, temperature rises from <i>T</i> to <i>4T</i>. What happens to orientation susceptibility?</p>",
+   "choices": [
+    "It becomes one sixteenth as large.",
+    "It becomes one quarter as large.",
+    "It remains unchanged.",
+    "It becomes four times as large."
+   ]
+  },
+  {
+   "id": "MCQ-19",
+   "page": 10,
+   "prompt": "<p>At fixed pressure in an ideal polar gas, what is the approximate temperature dependence of the weak-field orientation contribution?</p>",
+   "choices": [
+    "It scales as <i>1/T<sup>2</sup></i>.",
+    "It is independent of temperature.",
+    "It scales as <i>1/T</i>.",
+    "It scales as <i>T<sup>2</sup></i>."
+   ]
+  },
+  {
+   "id": "MCQ-20",
+   "page": 10,
+   "prompt": "<p>What is the maximum possible orientation polarization of <i>N</i> identical moments of magnitude <i>p<sub>0</sub></i>?</p>",
+   "choices": [
+    "<i>p<sub>0</sub>/N</i>",
+    "<i>Np<sub>0</sub><sup>2</sup></i>",
+    "It is unbounded as field increases.",
+    "<i>Np<sub>0</sub></i>"
+   ]
+  },
+  {
+   "id": "MCQ-21",
+   "page": 10,
+   "prompt": "<p>Why does the orientation contribution fall at sufficiently high frequency?</p>",
+   "choices": [
+    "The electric field no longer has direction.",
+    "Molecular rotation cannot follow a field that reverses faster than its relaxation time.",
+    "Boltzmann's constant becomes frequency-dependent.",
+    "Permanent dipoles disappear chemically at high frequency."
+   ]
+  },
+  {
+   "id": "MCQ-22",
+   "page": 10,
+   "prompt": "<p>Which change increases the weak-field orientation polarization while all other variables remain fixed?</p>",
+   "choices": [
+    "Removing the applied field, which leaves the same response.",
+    "Doubling <i>p<sub>0</sub></i>, which increases the response by a factor of four.",
+    "Halving number density, which doubles the response.",
+    "Doubling temperature, which doubles the response."
+   ]
+  },
+  {
+   "id": "MCQ-23",
+   "page": 10,
+   "prompt": "<p>What field is found in a long narrow cavity whose long direction is parallel to a uniform macroscopic field?</p>",
+   "choices": [
+    "<i>E+P/(3ε<sub>0</sub>)</i>",
+    "Zero for every dielectric.",
+    "The tangential macroscopic field <i>E</i>.",
+    "<i>E+P/ε<sub>0</sub></i>"
+   ]
+  },
+  {
+   "id": "MCQ-24",
+   "page": 11,
+   "prompt": "<p>What field occurs in a thin cavity whose broad faces are normal to <b><i>P</i></b>, assuming no free surface charge?</p>",
+   "choices": [
+    "<i>P/(3ε<sub>0</sub>)</i> only",
+    "<i>E+P/ε<sub>0</sub></i>",
+    "<i>E-P/ε<sub>0</sub></i>",
+    "<i>E</i>"
+   ]
+  },
+  {
+   "id": "MCQ-25",
+   "page": 11,
+   "prompt": "<p>What is the Lorentz spherical-cavity field in an isotropic uniformly polarized dielectric?</p>",
+   "choices": [
+    "<b><i>E</i></b> <i>+</i> <b><i>P</i></b> <i>/ε<sub>0</sub></i>",
+    "<b><i>P</i></b> <i>/(3ε<sub>0</sub>)</i> only",
+    "<b><i>E</i></b> <i>+</i> <b><i>P</i></b> <i>/(3ε<sub>0</sub>)</i>",
+    "<b><i>E</i></b> <i>-</i> <b><i>P</i></b> <i>/(3ε<sub>0</sub>)</i>"
+   ]
+  },
+  {
+   "id": "MCQ-26",
+   "page": 11,
+   "prompt": "<p>Why does cavity shape affect the interior field?</p>",
+   "choices": [
+    "The bound surface charge depends on <b><i>P</i></b> <i>·</i> <b><i>n</i></b> <i>̂</i>, which changes with surface orientation.",
+    "Gauss's law changes from one shape to another.",
+    "Vacuum permittivity depends on cavity geometry.",
+    "Electric potential is undefined inside a cavity."
+   ]
+  },
+  {
+   "id": "MCQ-27",
+   "page": 11,
+   "prompt": "<p>For an ellipsoidal cavity, what is true of the three principal depolarization factors?</p>",
+   "choices": [
+    "They depend only on dielectric temperature.",
+    "Their sum is always zero.",
+    "They depend on shape and sum to one.",
+    "Each is always one third for every ellipsoid."
+   ]
+  },
+  {
+   "id": "MCQ-28",
+   "page": 12,
+   "prompt": "<p>When is the Lorentz spherical-cavity field most defensible as a molecular local field?</p>",
+   "choices": [
+    "Only inside a real drilled macroscopic hole.",
+    "At every atomic site in every crystal.",
+    "Only when polarization is infinite.",
+    "In an isotropic material whose near surroundings average to spherical symmetry, away from boundaries."
+   ]
+  },
+  {
+   "id": "MCQ-29",
+   "page": 12,
+   "prompt": "<p>If <i>P</i> tends to zero, how do the parallel, spherical, and perpendicular cavity fields compare?</p>",
+   "choices": [
+    "They become infinite because there is no screening.",
+    "All tend to zero regardless of <i>E</i>.",
+    "All tend to the macroscopic field <i>E</i>.",
+    "Only the spherical field tends to <i>E</i>."
+   ]
+  },
+  {
+   "id": "MCQ-30",
+   "page": 12,
+   "prompt": "<p>Which equation is the symmetric Clausius-Mossotti relation in this chapter's polarizability convention?</p>",
+   "choices": [
+    "<i>(κ+1)/(κ-2)=Nα</i>",
+    "<i>κ-1=3/(Nα)</i>",
+    "<i>κ=N/α</i>",
+    "<i>(κ-1)/(κ+2)=Nα/3</i>"
+   ]
+  },
+  {
+   "id": "MCQ-31",
+   "page": 12,
+   "prompt": "<p>What physical effect is represented by the Clausius-Mossotti denominator <i>1-Nα/3</i>?</p>",
+   "choices": [
+    "A magnetic force between molecules.",
+    "Positive feedback of the polarization contribution to the molecular local field.",
+    "Loss of all molecular polarizability in a liquid.",
+    "A decrease of number density with electric field."
+   ]
+  },
+  {
+   "id": "MCQ-32",
+   "page": 12,
+   "prompt": "<p>For <i>Nα&lt;&lt;1</i>, what does Clausius-Mossotti predict?</p>",
+   "choices": [
+    "<i>κ-1≈3/(Nα)</i>",
+    "<i>κ-1≈(Nα)<sup>2</sup></i> only",
+    "<i>κ-1≈ Nα</i>",
+    "<i>κ≈0</i>"
+   ]
+  },
+  {
+   "id": "MCQ-33",
+   "page": 13,
+   "prompt": "<p>A material has <i>Nα=0.30</i>. What is <i>(κ-1)/(κ+2)</i> in the mean-field model?</p>",
+   "choices": [
+    "<i>3.30</i>",
+    "<i>0.10</i>",
+    "<i>0.90</i>",
+    "<i>0.30</i>"
+   ]
+  },
+  {
+   "id": "MCQ-34",
+   "page": 13,
+   "prompt": "<p>Why is simple Clausius-Mossotti often unreliable for a dense polar liquid?</p>",
+   "choices": [
+    "Polar liquids contain no electric charges.",
+    "Permanent dipoles have strong correlations and local structure not captured by independent spherical averaging.",
+    "The equation requires zero number density.",
+    "The vacuum permittivity becomes negative in a liquid."
+   ]
+  },
+  {
+   "id": "MCQ-35",
+   "page": 13,
+   "prompt": "<p>What should be concluded if the mean-field denominator approaches zero?</p>",
+   "choices": [
+    "All molecular moments must vanish.",
+    "The physical polarization must become exactly infinite.",
+    "The linear local-field model signals an instability or breakdown and must be replaced by collective nonlinear physics.",
+    "The sample has necessarily become a perfect conductor."
+   ]
+  },
+  {
+   "id": "MCQ-36",
+   "page": 13,
+   "prompt": "<p>A dilute gas measurement is used to infer <i>α</i> before predicting a liquid dielectric constant. What additional quantity is essential?</p>",
+   "choices": [
+    "The liquid molecular number density.",
+    "The total container volume without amount of substance.",
+    "The magnetic permeability of empty space only.",
+    "Only the color of the sample."
+   ]
+  },
+  {
+   "id": "MCQ-37",
+   "page": 13,
+   "prompt": "<p>Which mechanism is ionic polarization?</p>",
+   "choices": [
+    "Relative displacement of positive and negative ionic sublattices.",
+    "Rotation of a permanent gas molecule.",
+    "Free electrons flowing steadily through a wire.",
+    "Distortion of only the electronic cloud."
+   ]
+  },
+  {
+   "id": "MCQ-38",
+   "page": 14,
+   "prompt": "<p>Why may a crystal require a permittivity tensor?</p>",
+   "choices": [
+    "Electric field has no direction in a solid.",
+    "Its response can depend on direction because the lattice lacks full rotational symmetry.",
+    "Tensors are required only because SI units are used.",
+    "A scalar is forbidden even in a cubic crystal."
+   ]
+  },
+  {
+   "id": "MCQ-39",
+   "page": 14,
+   "prompt": "<p>In the simple ionic spring model, how does ionic susceptibility change if stiffness <i>K</i> doubles?</p>",
+   "choices": [
+    "It is unchanged.",
+    "It doubles.",
+    "It is halved.",
+    "It quadruples."
+   ]
+  },
+  {
+   "id": "MCQ-40",
+   "page": 14,
+   "prompt": "<p>Why is optical permittivity often smaller than static permittivity in an ionic solid?</p>",
+   "choices": [
+    "Vacuum permittivity becomes smaller at high frequency.",
+    "Atoms lose all electrons at optical frequency.",
+    "Optical fields contain no electric component.",
+    "Heavy ionic and slower mechanisms cannot follow optical oscillations, leaving mainly electronic response."
+   ]
+  },
+  {
+   "id": "MCQ-41",
+   "page": 14,
+   "prompt": "<p>Which measurement best separates intrinsic lattice response from slow electrode polarization?</p>",
+   "choices": [
+    "Measure one capacitance value at one frequency only.",
+    "Assume the largest measured value is intrinsic.",
+    "Ignore dielectric loss entirely.",
+    "Measure complex permittivity across frequency and vary thickness or electrode material."
+   ]
+  },
+  {
+   "id": "MCQ-42",
+   "page": 15,
+   "prompt": "<p>What does a soft polar mode mean?</p>",
+   "choices": [
+    "All phonon frequencies become infinite.",
+    "The crystal has no atoms.",
+    "The electric field is mechanically soft.",
+    "The effective restoring force and frequency of a polarization-carrying lattice vibration become small."
+   ]
+  },
+  {
+   "id": "MCQ-43",
+   "page": 15,
+   "prompt": "<p>Which property is required for ferroelectricity?</p>",
+   "choices": [
+    "The material must contain elemental iron.",
+    "It must conduct direct current without resistance.",
+    "A spontaneous polarization that can be reversed between stable states by an electric field.",
+    "Its relative permittivity must equal one."
+   ]
+  },
+  {
+   "id": "MCQ-44",
+   "page": 15,
+   "prompt": "<p>Why can an unpoled ferroelectric specimen have nearly zero net polarization?</p>",
+   "choices": [
+    "The vacuum field cancels all ionic displacements.",
+    "Different domains can have spontaneous polarizations that cancel macroscopically.",
+    "Spontaneous polarization exists only while an external field is applied.",
+    "Every unit cell is nonpolar above and below the transition."
+   ]
+  },
+  {
+   "id": "MCQ-45",
+   "page": 15,
+   "prompt": "<p>In the minimal Landau model with <i>b&gt;0</i>, what happens below <i>T<sub>c</sub></i> at zero field?</p>",
+   "choices": [
+    "Polarization is forbidden by symmetry in every phase.",
+    "Only one minimum remains at <i>P=0</i>.",
+    "The free energy becomes unbounded below.",
+    "Two stable minima appear at opposite nonzero polarization."
+   ]
+  },
+  {
+   "id": "MCQ-46",
+   "page": 15,
+   "prompt": "<p>What does the area enclosed by a polarization-field hysteresis loop represent?</p>",
+   "choices": [
+    "Energy dissipated per unit volume per cycle.",
+    "The crystal's number density.",
+    "The reversible energy stored at one point only.",
+    "The spontaneous polarization squared."
+   ]
+  },
+  {
+   "id": "MCQ-47",
+   "page": 16,
+   "prompt": "<p>Which statement correctly relates piezoelectric and ferroelectric behavior?</p>",
+   "choices": [
+    "Ferroelectrics are ordinarily piezoelectric in their polar phase, but many piezoelectrics are not ferroelectric.",
+    "No ferroelectric can be piezoelectric.",
+    "The two words mean identical phenomena.",
+    "Every piezoelectric is necessarily ferroelectric."
+   ]
+  },
+  {
+   "id": "MCQ-48",
+   "page": 16,
+   "prompt": "<p>Why is a broad electrical hysteresis-like loop not conclusive evidence of ferroelectricity?</p>",
+   "choices": [
+    "Polarization cannot be measured electrically.",
+    "Leakage, charge trapping, and phase lag can imitate a loop, so switching and structural evidence are needed.",
+    "All true ferroelectrics have perfectly square loops.",
+    "Ferroelectrics never dissipate energy."
+   ]
+  },
+  {
+   "id": "MCQ-49",
+   "page": 16,
+   "prompt": "<p>In the high-temperature weak-field phase of the minimal model, how does susceptibility scale near <i>T<sub>c</sub></i>?</p>",
+   "choices": [
+    "Approximately as <i>1/(T-T<sub>c</sub>)</i>.",
+    "Approximately as <i>1/T<sup>2</sup></i> for the lattice transition.",
+    "Approximately as <i>T-T<sub>c</sub></i>.",
+    "It is exactly zero at all temperatures."
+   ]
+  },
+  {
+   "id": "MCQ-50",
+   "page": 16,
+   "prompt": "<p>What combination gives the strongest case that BaTiO3 is ferroelectric in a stated phase?</p>",
+   "choices": [
+    "One large capacitance reading with no frequency control.",
+    "Switchable domain contrast, a controlled polarization-field response, a dielectric anomaly, and structural evidence of polar displacement.",
+    "The chemical formula alone.",
+    "A measurement of magnetic hysteresis only."
+   ]
+  },
+  {
+   "id": "FRQ-01",
+   "page": 17,
+   "title": "Dipole density in a molecular sample",
+   "prompt": "<p>A small representative volume contains many neutral molecules. Their vector dipole sum and the sample's weak-field response are measured.</p><p><b>(a)</b> (3 points) Define the molecular dipole vector and state why its origin is unambiguous for a neutral molecule.</p><p><b>(b)</b> (3 points) Define polarization and determine it when a volume <i>V</i> has vector dipole sum <b><i>p</i></b><i><sub>sum</sub></i>.</p><p><b>(c)</b> (3 points) Relate <b><i>P</i></b>, <i>χ<sub>e</sub></i>, <i>κ</i>, and <b><i>E</i></b> for an isotropic linear dielectric.</p><p><b>(d)</b> (3 points) Give two physical reasons the scalar linear relation can fail and name an experimental control for each.</p>"
+  },
+  {
+   "id": "FRQ-02",
+   "page": 17,
+   "title": "Molecular symmetry and ensemble averaging",
+   "prompt": "<p>Compare a symmetric nonpolar molecule, an asymmetric polar molecule, and gases made from each at equilibrium.</p><p><b>(a)</b> (3 points) Explain how molecular symmetry can force a permanent dipole to vanish while allowing induced polarization.</p><p><b>(b)</b> (3 points) Explain why a zero-field gas of permanent dipoles can have zero macroscopic polarization.</p><p><b>(c)</b> (3 points) Predict qualitatively how weak-field response differs with temperature and frequency for the two gases.</p><p><b>(d)</b> (3 points) Design a measurement that separates permanent orientation response from induced electronic response.</p>"
+  },
+  {
+   "id": "FRQ-03",
+   "page": 17,
+   "title": "Electronic oscillator derivation",
+   "prompt": "<p>Model an atom's electron distribution as an effective charge bound harmonically to its positive core.</p><p><b>(a)</b> (3 points) Write the driven equation of motion and identify every term and approximation.</p><p><b>(b)</b> (3 points) Derive the static displacement and induced dipole moment.</p><p><b>(c)</b> (3 points) Obtain the polarizability-volume expression and the dilute-gas susceptibility.</p><p><b>(d)</b> (3 points) State two failures of the one-oscillator model and explain what survives qualitatively.</p>"
+  },
+  {
+   "id": "FRQ-04",
+   "page": 18,
+   "title": "Scaling audit for nonpolar gases",
+   "prompt": "<p>Two nonpolar gases have different number densities and characteristic electronic binding frequencies.</p><p><b>(a)</b> (3 points) Derive the ratio of their dilute susceptibilities in the one-oscillator approximation.</p><p><b>(b)</b> (3 points) Evaluate the ratio when <i>N<sub>2</sub>=3N<sub>1</sub></i>, <i>m<sub>2</sub>=m<sub>1</sub></i>, and <i>ω<sub>0,2</sub>=2ω<sub>0,1</sub></i>.</p><p><b>(c)</b> (3 points) Explain which limit recovers vacuum and which limit represents an extremely rigid atom.</p><p><b>(d)</b> (3 points) Propose a plot that tests density proportionality and identify two causes of curvature.</p>"
+  },
+  {
+   "id": "FRQ-05",
+   "page": 18,
+   "title": "Dipole energy and torque",
+   "prompt": "<p>A permanent dipole of fixed magnitude is placed at angle <i>θ</i> to a uniform electric field.</p><p><b>(a)</b> (3 points) Derive or justify the energy <i>U(θ)</i> and choose its reference.</p><p><b>(b)</b> (3 points) Find the torque magnitude and determine stable and unstable orientations.</p><p><b>(c)</b> (3 points) Explain how this energy enters the Boltzmann distribution.</p><p><b>(d)</b> (3 points) Compare mechanical alignment with thermal disorder using a dimensionless ratio.</p>"
+  },
+  {
+   "id": "FRQ-06",
+   "page": 18,
+   "title": "Weak-field orientation polarization",
+   "prompt": "<p>An ideal gas contains <i>N</i> independent permanent dipoles of magnitude <i>p<sub>0</sub></i> per unit volume.</p><p><b>(a)</b> (3 points) Write the normalized angular weighting needed to compute the field-directed average moment.</p><p><b>(b)</b> (3 points) Use a weak-field expansion to show where the factor one third arises.</p><p><b>(c)</b> (3 points) Derive <i>P<sub>or</sub></i> and the orientation susceptibility.</p><p><b>(d)</b> (3 points) Explain the physical origin of each factor <i>N</i>, <i>p<sub>0</sub><sup>2</sup></i>, and <i>1/T</i>.</p>"
+  },
+  {
+   "id": "FRQ-07",
+   "page": 18,
+   "title": "Temperature protocol and permanent moment",
+   "prompt": "<p>A polar gas is studied at several temperatures to infer its permanent molecular moment from dielectric data.</p><p><b>(a)</b> (3 points) Write a model separating electronic and orientational susceptibility at fixed density.</p><p><b>(b)</b> (3 points) Explain the expected graph against <i>1/T</i> and how it yields <i>p<sub>0</sub></i>.</p><p><b>(c)</b> (3 points) Derive the different temperature law at fixed ideal-gas pressure.</p><p><b>(d)</b> (3 points) List experimental checks that protect the inference from systematic error.</p>"
+  },
+  {
+   "id": "FRQ-08",
+   "page": 19,
+   "title": "Langevin saturation and linear-response boundary",
+   "prompt": "<p>The dimensionless orienting strength <i>a=p<sub>0</sub>E/(k<sub>B</sub>T)</i> is not always small.</p><p><b>(a)</b> (3 points) State the exact classical independent-dipole polarization in terms of the Langevin function.</p><p><b>(b)</b> (3 points) Recover the weak-field limit and identify its domain of validity.</p><p><b>(c)</b> (3 points) Find the strong-field limit and explain why linear extrapolation fails.</p><p><b>(d)</b> (3 points) Discuss two real effects omitted even by the exact independent-dipole formula.</p>"
+  },
+  {
+   "id": "FRQ-09",
+   "page": 19,
+   "title": "Cavity boundary conditions",
+   "prompt": "<p>A uniformly polarized dielectric contains three imagined narrow cavities: one parallel to the field, one perpendicular, and one spherical.</p><p><b>(a)</b> (3 points) Use electrostatic circulation to determine the parallel-slot field.</p><p><b>(b)</b> (3 points) Use normal displacement continuity to determine the perpendicular-slot field.</p><p><b>(c)</b> (3 points) State the spherical-cavity result and order the three fields for positive aligned <i>P</i>.</p><p><b>(d)</b> (3 points) Explain why differing answers do not violate uniqueness or Maxwell's equations.</p>"
+  },
+  {
+   "id": "FRQ-10",
+   "page": 19,
+   "title": "Spherical Lorentz field by superposition",
+   "prompt": "<p>A spherical portion is conceptually removed from a large uniformly polarized medium.</p><p><b>(a)</b> (3 points) Describe the plug-superposition construction and identify the polarized plug's internal field.</p><p><b>(b)</b> (3 points) Derive the field remaining in the empty spherical cavity.</p><p><b>(c)</b> (3 points) Explain how this becomes a molecular local-field approximation.</p><p><b>(d)</b> (3 points) Identify three circumstances in which near-neighbour corrections cannot be ignored.</p>"
+  },
+  {
+   "id": "FRQ-11",
+   "page": 19,
+   "title": "Deriving Clausius-Mossotti",
+   "prompt": "<p>A simple isotropic nonpolar liquid contains <i>N</i> molecules per volume, each with polarizability volume <i>α</i>.</p><p><b>(a)</b> (3 points) Write the molecular response, polarization sum, and Lorentz local field.</p><p><b>(b)</b> (3 points) Solve the self-consistency equation for <i>P/(ε<sub>0</sub>E)</i>.</p><p><b>(c)</b> (3 points) Rearrange the result into the symmetric Clausius-Mossotti form.</p><p><b>(d)</b> (3 points) Recover the dilute limit and interpret the first correction.</p>"
+  },
+  {
+   "id": "FRQ-12",
+   "page": 20,
+   "title": "Gas-to-liquid prediction",
+   "prompt": "<p>A nonpolar substance has gas data <i>κ<sub>g</sub>-1=0.0020</i> at number density <i>N<sub>g</sub></i>. Its liquid number density is <i>400N<sub>g</sub></i>.</p><p><b>(a)</b> (3 points) Infer the molecular polarizability product <i>N<sub>g</sub>α</i> from the gas data.</p><p><b>(b)</b> (3 points) Find <i>N<sub>l</sub>α</i> for the liquid and predict <i>κ<sub>l</sub></i> with Clausius-Mossotti.</p><p><b>(c)</b> (3 points) Compare with the naive dilute scaling and explain the difference.</p><p><b>(d)</b> (3 points) List three assumptions that should accompany the prediction.</p>"
+  },
+  {
+   "id": "FRQ-13",
+   "page": 20,
+   "title": "Mean-field pole and collective instability",
+   "prompt": "<p>The Clausius-Mossotti susceptibility grows rapidly as <i>Nα/3</i> approaches one.</p><p><b>(a)</b> (3 points) Show mathematically why the linear mean-field susceptibility diverges at the pole.</p><p><b>(b)</b> (3 points) Explain why an infinite physical polarization is not the correct conclusion.</p><p><b>(c)</b> (3 points) Relate the feedback picture to the possibility of spontaneous order.</p><p><b>(d)</b> (3 points) Name experimental signatures that discriminate a phase transition from a fitting artifact.</p>"
+  },
+  {
+   "id": "FRQ-14",
+   "page": 20,
+   "title": "Ionic polarization in a solid",
+   "prompt": "<p>A crystal mode consists of oppositely charged sublattices with effective charge <i>q<sup>*</sup></i>, relative displacement <i>u</i>, stiffness <i>K</i>, and pair density <i>N</i>.</p><p><b>(a)</b> (3 points) Derive the static displacement and ionic polarization.</p><p><b>(b)</b> (3 points) Predict how response scales with effective charge and stiffness.</p><p><b>(c)</b> (3 points) Extend the model qualitatively to an oscillating field and identify the resonance range.</p><p><b>(d)</b> (3 points) Explain how low-frequency and optical permittivity separate ionic and electronic response.</p>"
+  },
+  {
+   "id": "FRQ-15",
+   "page": 20,
+   "title": "Anisotropic dielectric tensor",
+   "prompt": "<p>A uniaxial crystal has principal susceptibilities <i>χ <sub>⊥</sub></i> and <i>χ <sub>∥</sub></i> .</p><p><b>(a)</b> (3 points) Write the constitutive relation in principal axes.</p><p><b>(b)</b> (3 points) For a field with parallel and perpendicular components, determine the polarization direction qualitatively.</p><p><b>(c)</b> (3 points) State when a scalar permittivity is sufficient and when it is not.</p><p><b>(d)</b> (3 points) Design measurements to determine the two principal values without confusing electrode effects.</p>"
+  },
+  {
+   "id": "FRQ-16",
+   "page": 21,
+   "title": "Diagnosing multiple solid-state mechanisms",
+   "prompt": "<p>A solid shows a huge low-frequency permittivity, a smaller radio-frequency plateau, an infrared absorption band, and a modest optical permittivity.</p><p><b>(a)</b> (3 points) Assign plausible mechanisms to the observed regimes.</p><p><b>(b)</b> (3 points) Explain how complex permittivity distinguishes stored response from loss.</p><p><b>(c)</b> (3 points) Propose geometry and contact tests for an interfacial artifact.</p><p><b>(d)</b> (3 points) State what evidence would support an intrinsic soft polar mode.</p>"
+  },
+  {
+   "id": "FRQ-17",
+   "page": 21,
+   "title": "Landau model of a ferroelectric transition",
+   "prompt": "<p>Use <i>f(P)=a(T-T<sub>c</sub>)P<sup>2</sup>/2+bP<sup>4</sup>/4-EP</i> with <i>a&gt;0</i> and <i>b&gt;0</i>.</p><p><b>(a)</b> (3 points) Find zero-field stationary points above and below <i>T<sub>c</sub></i> and classify their stability.</p><p><b>(b)</b> (3 points) Find the spontaneous polarization magnitude below <i>T<sub>c</sub></i>.</p><p><b>(c)</b> (3 points) Derive the high-temperature weak-field susceptibility and its temperature trend.</p><p><b>(d)</b> (3 points) Explain what important physics the one-component mean-field model omits.</p>"
+  },
+  {
+   "id": "FRQ-18",
+   "page": 21,
+   "title": "Domains, remanence, and coercivity",
+   "prompt": "<p>A ferroelectric specimen is cycled through a slowly varying electric field and displays a polarization-field loop.</p><p><b>(a)</b> (3 points) Distinguish spontaneous polarization, remanent polarization, and coercive field.</p><p><b>(b)</b> (3 points) Explain why domains form and how field changes their populations.</p><p><b>(c)</b> (3 points) Relate loop area to energy loss and compute average power for volume <i>V</i>, frequency <i>f</i>, and loop area density <i>A<sub>L</sub></i>.</p><p><b>(d)</b> (3 points) Describe how rate, defects, and leakage alter the observed loop.</p>"
+  },
+  {
+   "id": "FRQ-19",
+   "page": 21,
+   "title": "BaTiO3 evidence chain",
+   "prompt": "<p>A researcher claims a ceramic barium titanate sample is ferroelectric because its low-frequency capacitance is very large.</p><p><b>(a)</b> (3 points) Explain why the capacitance observation alone is insufficient.</p><p><b>(b)</b> (3 points) Identify structural and microscopic features expected in a polar BaTiO3 phase.</p><p><b>(c)</b> (3 points) Design an evidence package that tests switchability and controls artifacts.</p><p><b>(d)</b> (3 points) Explain how temperature dependence connects a soft mode, dielectric anomaly, and phase transition.</p>"
+  },
+  {
+   "id": "FRQ-20",
+   "page": 22,
+   "title": "Comprehensive dielectric inverse problem",
+   "prompt": "<p>An unknown insulating sample is measured over temperature, density or pressure, frequency, field amplitude, and crystal orientation.</p><p><b>(a)</b> (3 points) Build a decision tree for identifying electronic, orientational, ionic, and ferroelectric contributions.</p><p><b>(b)</b> (3 points) Specify the equations or scaling laws used at each branch.</p><p><b>(c)</b> (3 points) Describe consistency checks that distinguish local-field effects from a change in molecular polarizability.</p><p><b>(d)</b> (3 points) State a final evidence standard before reporting a microscopic mechanism.</p>"
+  }
+ ]
+});

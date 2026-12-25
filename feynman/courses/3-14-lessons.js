@@ -1,0 +1,397 @@
+Feynman.add('3-14', 'lessons', [
+ {
+  "id": "1",
+  "title": "Electrons and holes in semiconductors",
+  "page": 3,
+  "groups": [
+   {
+    "body": "<p>How can a nearly full valence band and a nearly empty conduction band both carry current?</p>"
+   },
+   {
+    "body": "<p>Describe extended crystal states by energy bands and describe transport by carrier densities, charges, effective masses, and mean collision times. How can a nearly full valence band and a nearly empty conduction band both carry current? Keep equilibrium population laws distinct from nonequilibrium current laws, and choose one voltage and current sign convention before interpreting a device.</p><span class=\"fl-display\">\\sigma =e(n\\mu _n+p\\mu _p),\\quad\\mu _n=\\frac{e\\tau _n}{m_n^*},\\quad\\mu _p=\\frac{e\\tau _p}{m_p^*}</span>",
+    "heading": "Building the model"
+   },
+   {
+    "body": "<p>A filled band has zero net current because occupied states occur in velocity-cancelling pairs and Pauli exclusion prevents a weak field from shifting electrons into already occupied neighbors. Thermal excitation across the gap creates one conduction electron and one missing valence electron. Relative to the filled-band reference, the missing negative-charge contribution behaves as a positive hole. Under an electric field, electron and hole conventional currents point in the same direction even though their particle drift velocities and charges differ. Adding the two drift contributions gives the conductivity formula. Effective masses and collision times are band- and material-dependent. The conductivity formula can be audited at the level of current density. Electrons drift opposite <b><i>E</i></b>, but their charge is negative, so <b><i>j</i></b><i><sub>n</sub>=enμ<sub>n</sub></i> <b><i>E</i></b>. Holes drift with <b><i>E</i></b> and give <b><i>j</i></b><i><sub>p</sub>=epμ<sub>p</sub></i> <b><i>E</i></b>. The terms therefore add. For a uniform bar, <i>I=jS</i> and <i>V=EL</i>, yielding <i>R=L/(σ S)</i>. A nearly full band should instead be evaluated relative to its completely filled reference: deleting one electron removes its charge-current contribution, which is exactly reproduced by a positive hole with the opposite crystal momentum. This reference-state construction, rather than a claim about a literal positive particle, fixes the signs consistently. A useful microscopic check starts from the band current <b><i>j</i></b> <i>=-eΣ</i> <b><i><sub>k</sub></i></b> <i>f(</i> <b><i>k</i></b> <i>)</i> <b><i>v</i></b> <i>(</i> <b><i>k</i></b> <i>)/V</i>. In an equilibrium crystal with time-reversal symmetry, <i>E(</i> <b><i>k</i></b> <i>)=E(-</i> <b><i>k</i></b> <i>)</i> while <b><i>v</i></b> <i>(-</i> <b><i>k</i></b> <i>)=-</i> <b><i>v</i></b> <i>(</i> <b><i>k</i></b> <i>)</i>; equally occupied pairs cancel. For a completely filled band the cancellation is exact over the entire Brillouin zone. If the state at <b><i>k</i></b><i><sub>e</sub></i> is removed, the new current is the negative of that electron's former contribution. Calling the vacancy a hole with charge <i>+e</i>, wave vector <b><i>k</i></b><i><sub>h</sub>=-</i> <b><i>k</i></b><i><sub>e</sub></i>, and the corresponding hole velocity reproduces that change without summing every remaining electron. Near a parabolic band edge, an electric force changes crystal wave vector according to ℏ<i>(d(</i> <b><i>k</i></b> <i>)/dt)=q</i> <b><i>E</i></b>. During a mean relaxation time <i>τ</i>, the mean drift speed is <i>|q|τ E/m<sup>*</sup></i>, leading to <i>μ=|q|τ/m<sup>*</sup></i>. Density and mobility play distinct roles: doubling a carrier population doubles its conductivity term only if its mobility is unchanged. Heating often raises thermally generated density while increasing phonon scattering and lowering mobility, so the net resistivity trend must be calculated rather than inferred from either factor alone. The low-field model also presumes that the drift speed remains far below characteristic band velocities; velocity saturation makes current sublinear at large fields.</p>",
+    "heading": "Derivation"
+   },
+   {
+    "body": "<p>Semiconductor transport is sparse-carrier transport on top of inert filled bands. Electron and hole language avoids tracking almost every valence electron individually.</p>",
+    "heading": "What we can measure"
+   },
+   {
+    "body": "<p>A full band must give zero current. Conductivity must be nonnegative and have inverse-resistivity units. Turning off either density removes only that carrier's term, and reversing the electric field reverses current without changing <i>σ</i>.</p>",
+    "heading": "Independent checks"
+   },
+   {
+    "body": "<p>The Drude-like mobility formula assumes weak fields, well-defined quasiparticles, and a mean relaxation time. Degeneracy, velocity saturation, ballistic motion, or nonlocal transport require more complete models.</p>",
+    "heading": "Domain of validity"
+   },
+   {
+    "body": "<p>A hole is not a free positron in the lattice; it is an unoccupied valence-band state with positive response relative to the filled reference.</p>",
+    "heading": "Common mistake",
+    "kind": "alert"
+   },
+   {
+    "body": "<p>Resistivity control, photoconductivity, thermally activated transport, and electron-hole devices begin with the two-carrier conductivity.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/3-14T-05-21.webp\" alt=\"Band Carriers · conduction band · valence band · e · hole · excitation creates a mobile conduction electron and a mobile missing valence electron\"></button><figcaption>A small population of conduction electrons and valence holes carries current around inert filled bands.</figcaption></figure>",
+    "heading": "Applications"
+   }
+  ]
+ },
+ {
+  "id": "2",
+  "title": "Impure semiconductors",
+  "page": 5,
+  "groups": [
+   {
+    "body": "<p>How can a small density of donor or acceptor atoms control majority carriers while equilibrium still requires minority carriers?</p>"
+   },
+   {
+    "body": "<p>Describe extended crystal states by energy bands and describe transport by carrier densities, charges, effective masses, and mean collision times. How can a small density of donor or acceptor atoms control majority carriers while equilibrium still requires minority carriers? Keep equilibrium population laws distinct from nonequilibrium current laws, and choose one voltage and current sign convention before interpreting a device.</p><span class=\"fl-display\">np=n_i^2(T),\\quad n+N_A^-=p+N_D^+,\\quad n_i\\propto T^{3/2}e^{-E_g/(2kT)}</span>",
+    "heading": "Building the model"
+   },
+   {
+    "body": "<p>A donor has a weakly bound extra electron and, when ionized, leaves a positively charged fixed ion while supplying a conduction electron. An acceptor captures a valence electron and leaves a mobile hole plus a negatively charged fixed ion. Thermal equilibrium fixes the electron-hole product primarily through the energy gap and temperature; doping shifts the balance but does not abolish the minority carrier. Charge neutrality supplies the second equation. In a fully ionized n-type sample with <i>N<sub>D</sub>&gt;&gt; n<sub>i</sub></i>, <i>n≈ N<sub>D</sub></i> and <i>p≈ n<sub>i</sub><sup>2</sup>/N<sub>D</sub></i>. The p-type result follows by exchange. For a fully ionized donor-only crystal, eliminate <i>p</i> from <i>n-p=N<sub>D</sub></i> and <i>np=n<sub>i</sub><sup>2</sup></i>. The physical root is <i>n=[N<sub>D</sub>+√(N<sub>D</sub><sup>2</sup>+4n<sub>i</sub><sup>2</sup>)]/2</i>; the other quadratic root is negative and cannot be a density. Then <i>p=n<sub>i</sub><sup>2</sup>/n</i>. The exact result continuously connects the intrinsic regime to <i>n≈ N<sub>D</sub></i>, <i>p≈ n<sub>i</sub><sup>2</sup>/N<sub>D</sub></i> when <i>N<sub>D</sub>&gt;&gt; n<sub>i</sub></i>. With compensation, replace <i>N<sub>D</sub></i> by the signed net ionized density only after writing the full neutrality equation. Freeze-out requires the donor occupation fraction as another unknown, and degeneracy requires Fermi-Dirac rather than Boltzmann statistics. Donor and acceptor labels describe electron transfer relative to the host bands. An ionized donor has released an electron and therefore carries fixed charge <i>+e</i>; an ionized acceptor has captured an electron and carries fixed charge <i>-e</i>. For uniform material the complete neutrality statement is <i>p+N<sub>D</sub><sup>+</sup>=n+N<sub>A</sub><sup>−</sup></i>, not merely <i>n=p</i>. Together with <i>np=n<sub>i</sub><sup>2</sup></i>, it determines both mobile populations once ionization states are known. In a compensated sample define <i>D=N<sub>D</sub><sup>+</sup>-N<sub>A</sub><sup>−</sup></i>. Then <i>n-p=D</i> and the physical roots are <i>n=[D+√(D<sup>2</sup>+4n<sub>i</sub><sup>2</sup>)]/2</i>, <i>p=[-D+√(D<sup>2</sup>+4n<sub>i</sub><sup>2</sup>)]/2</i>; both remain nonnegative for either sign of <i>D</i>. This exact form avoids switching formulas by hand at compensation. At very low temperature, incomplete ionization produces freeze-out and <i>N<sub>D</sub><sup>+</sup></i> or <i>N<sub>A</sub><sup>−</sup></i> must be obtained from occupation probabilities. In the intermediate extrinsic interval, the majority population is approximately the net ionized dopant density. At high temperature, intrinsic pair creation can overwhelm doping so <i>n≈ p≈ n<sub>i</sub></i>. The simplified law <i>n<sub>i</sub> ∝ T<sup>3/2</sup>e<sup>−E</sup><sub>g</sub><sup>/(2kT)</sup></i> explains why the intrinsic crossover is steep. A plot of <i>ln(n<sub>i</sub>/T<sup>3/2</sup>)</i> against <i>1/T</i> has slope <i>-E<sub>g</sub>/(2k)</i> when the gap and effective densities may be treated as constant. Degenerate carrier populations, band-gap narrowing, and spatially varying electrostatic potential invalidate that dilute, uniform treatment.</p>",
+    "heading": "Derivation"
+   },
+   {
+    "body": "<p>Doping changes carrier populations by many orders of magnitude without requiring a comparable density of mobile impurity atoms. Fixed ionized dopants balance mobile charge in the bulk.</p>",
+    "heading": "What we can measure"
+   },
+   {
+    "body": "<p>Check neutrality, units of density, the intrinsic limit <i>n=p=n<sub>i</sub></i>, and the inverse response of minority density when majority density rises at fixed temperature.</p>",
+    "heading": "Independent checks"
+   },
+   {
+    "body": "<p>Incomplete ionization, degenerate doping, band-gap narrowing, compensation, and nonuniform electrostatics require extensions beyond the simple mass-action and full-ionization approximation.</p>",
+    "heading": "Domain of validity"
+   },
+   {
+    "body": "<p>An n-type semiconductor is not negatively charged overall; positive donor ions balance its excess mobile electrons.</p>",
+    "heading": "Common mistake",
+    "kind": "alert"
+   },
+   {
+    "body": "<p>Doping profiles set resistivity, junction fields, contact behavior, sensor response, and transistor terminal roles.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/3-14T-07-15.webp\" alt=\"Doping Mass Action · donor doping · n-type: electrons · acceptor doping · p-type: holes · equilibrium · n times p fixed · doping shifts carrier balance while thermal generation and recombination set the product\"></button><figcaption>Donors and acceptors shift majority populations while neutrality and mass action retain minority carriers.</figcaption></figure>",
+    "heading": "Applications"
+   }
+  ]
+ },
+ {
+  "id": "3",
+  "title": "The Hall effect",
+  "page": 7,
+  "groups": [
+   {
+    "body": "<p>How do a magnetic field and transverse voltage reveal the sign and density of the dominant mobile carrier?</p>"
+   },
+   {
+    "body": "<p>Describe extended crystal states by energy bands and describe transport by carrier densities, charges, effective masses, and mean collision times. How do a magnetic field and transverse voltage reveal the sign and density of the dominant mobile carrier? Keep equilibrium population laws distinct from nonequilibrium current laws, and choose one voltage and current sign convention before interpreting a device.</p><span class=\"fl-display\">q(\\mathbf E_H+\\mathbf v_d\\times\\mathbf B)=\\mathbf 0,\\quad R_H=\\frac{E_H}{jB}=\\frac1{qN}</span>",
+    "heading": "Building the model"
+   },
+   {
+    "body": "<p>Drive a longitudinal current through a sample and apply a perpendicular magnetic field. Moving carriers are deflected sideways until accumulated surface charge creates a transverse Hall field that cancels the magnetic force. With a consistent orientation, <b><i>E</i></b><i><sub>H</sub>=-</i> <b><i>v</i></b><i><sub>d</sub>×</i> <b><i>B</i></b>. Since current density is <b><i>j</i></b> <i>=Nq</i> <b><i>v</i></b><i><sub>d</sub></i>, their ratio gives the single-carrier Hall coefficient. Its sign identifies q: negative for electron-dominated conduction and positive for hole-dominated conduction. Its magnitude gives carrier density only within the one-carrier approximation. With both carrier types, mobilities weight the result. The elementary Hall inversion assumes one carrier type. In the weak-field two-carrier model, <i>R<sub>H</sub>=(pμ<sub>p</sub><sup>2</sup>-nμ<sub>n</sub> <sup>2</sup>)/[e(pμ<sub>p</sub>+nμ<sub>n</sub>)<sup>2</sup>]</i>. The squared mobilities show why the Hall sign can follow the more mobile minority population rather than the more numerous population. Meanwhile <i>σ=e(nμ<sub>n</sub>+pμ<sub>p</sub>)</i>. Measuring both quantities therefore provides two constraints but not four independent carrier parameters. Antisymmetrizing the transverse voltage, <i>[V<sub>H</sub>(B)-V<sub>H</sub>(-B)]/2</i>, removes the even-in-field longitudinal pickup caused by imperfect contacts. Reversing the current provides a second sign check tied to the declared geometry. To fix the Hall sign without memorization, first declare axes. Let conventional current be along <i>+x</i> and magnetic field along <i>+z</i>. Write the actual carrier drift as <b><i>v</i></b><i><sub>d</sub>=</i> <b><i>j</i></b> <i>/(Nq)</i>; this automatically reverses the electron drift relative to conventional current. At steady state the transverse force vanishes, <i>q(</i> <b><i>E</i></b><i><sub>H</sub>+</i> <b><i>v</i></b><i><sub>d</sub>×</i> <b><i>B</i></b> <i>)=0</i>. Hence <i>E<sub>y</sub>=R<sub>H</sub>j<sub>x</sub>B<sub>z</sub></i> with <i>R<sub>H</sub>=1/(qN)</i> for one carrier type. The sign of the measured terminal voltage then follows from the declared positive <i>y</i> contact, and electron and hole cases emerge from the same cross product. Dimensional analysis gives <i>[R<sub>H</sub>]=m<sup>3</sup>/C</i> in SI, so <i>N=1/(e|R<sub>H</sub>|)</i>. Combining this with <i>σ=eNμ</i> gives <i>μ=σ|R<sub>H</sub>|</i>, whose units are <i>m<sup>2</sup>/(V s)</i>. With electrons and holes together, solving their transverse force responses yields <i>R<sub>H</sub>=(pμ<sub>p</sub><sup>2</sup>-nμ<sub>n</sub><sup>2</sup>)/[e(pμ<sub>p</sub>+nμ<sub>n</sub>)<sup>2</sup>]</i> in the weak-field approximation. The mobility squares explain why Hall polarity identifies the weighted dominant response, not necessarily the numerically larger population. Experimentally, reverse <i>B</i>, reverse current, and reverse both. The true Hall signal is odd under either single reversal and unchanged when both reverse. Taking the odd-in-field component suppresses the longitudinal voltage mixed in by imperfect contact alignment; strong fields or several anisotropic bands require a conductivity-tensor analysis instead of the scalar formula.</p>",
+    "heading": "Derivation"
+   },
+   {
+    "body": "<p>The Hall effect separates carrier sign from conventional current direction and provides a direct density diagnostic that ordinary longitudinal resistance cannot supply alone.</p>",
+    "heading": "What we can measure"
+   },
+   {
+    "body": "<p>Reverse <i>B</i> or current and the Hall voltage must reverse; reverse both and it must retain sign. Check <i>R<sub>H</sub></i> units and verify that larger density gives smaller magnitude.</p>",
+    "heading": "Independent checks"
+   },
+   {
+    "body": "<p>Contact misalignment, magnetoresistance, several bands, unequal electron-hole mobilities, and strong magnetic fields complicate the elementary formula.</p>",
+    "heading": "Domain of validity"
+   },
+   {
+    "body": "<p>The Hall voltage sign must be determined from a full cross-product and terminal convention, not memorized without geometry.</p>",
+    "heading": "Common mistake",
+    "kind": "alert"
+   },
+   {
+    "body": "<p>Hall probes, carrier-density measurements, magnetic sensors, and semiconductor type identification use transverse force balance.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/3-14T-09-14.webp\" alt=\"Hall Effect · B · + + + + + + · transverse Hall voltage reveals the dominant carrier sign · force balance connects the Hall field to density when one carrier type dominates\"></button><figcaption>Transverse magnetic deflection and surface charge reveal dominant carrier sign and density.</figcaption></figure>",
+    "heading": "Applications"
+   }
+  ]
+ },
+ {
+  "id": "4",
+  "title": "Semiconductor junctions",
+  "page": 9,
+  "groups": [
+   {
+    "body": "<p>What equilibrium field appears when p-type and n-type material are joined, and why does it stop unlimited diffusion?</p>"
+   },
+   {
+    "body": "<p>Describe extended crystal states by energy bands and describe transport by carrier densities, charges, effective masses, and mean collision times. What equilibrium field appears when p-type and n-type material are joined, and why does it stop unlimited diffusion? Keep equilibrium population laws distinct from nonequilibrium current laws, and choose one voltage and current sign convention before interpreting a device.</p><span class=\"fl-display\">V_\\mathrm{bi}=\\frac{kT}e\\ln\\left(\\frac{N_A N_D}{n_i^2}\\right),\\quad N_Ax_p=N_Dx_n</span>",
+    "heading": "Building the model"
+   },
+   {
+    "body": "<p>Immediately after contact, majority electrons diffuse from n to p and majority holes diffuse from p to n, where they recombine. They leave behind immobile positive donor ions on the n side and negative acceptor ions on the p side. This depleted space charge creates an electric field directed from positive donors toward negative acceptors and a potential barrier opposing further majority diffusion. Equilibrium occurs when drift and diffusion currents cancel and one electrochemical potential is constant. Under full ionization and nondegenerate statistics, the carrier-density ratios give the built-in potential. Charge neutrality of the depletion layer gives the width relation shown. Within the abrupt depletion approximation, Poisson's equation is <i>dE/dx=ρ/ε</i>, with <i>ρ=-eN<sub>A</sub></i> on the depleted p side and <i>ρ=+eN<sub>D</sub></i> on the depleted n side. The field is therefore piecewise linear and vanishes at the neutral edges. Its continuity at the junction gives <i>N<sub>A</sub>x<sub>p</sub>=N<sub>D</sub>x<sub>n</sub></i>, the same relation obtained from total charge neutrality. Integrating <i>-E</i> gives the potential drop. Under an added reverse voltage <i>V<sub>R</sub></i>, the total width grows roughly as the square root of <i>V<sub>bi</sub>+V<sub>R</sub></i>, while the depletion capacitance per area <i>C'/A=ε/W</i> falls. These linked charge, field, voltage, and capacitance predictions form a stringent model audit. The built-in potential can be derived from equilibrium carrier ratios rather than treated as an added battery. Far from an abrupt junction, full ionization gives <i>p<sub>p</sub>≈ N<sub>A</sub></i> on the p side and <i>n<sub>n</sub>≈ N<sub>D</sub></i> on the n side, while mass action gives <i>n<sub>p</sub>=n<sub>i</sub><sup>2</sup>/N<sub>A</sub></i> and <i>p<sub>n</sub>=n<sub>i</sub><sup>2</sup>/N<sub>D</sub></i>. Boltzmann statistics relate the density change across an electrostatic potential change, and combining the two sides yields <i>eV<sub>bi</sub>=kTln(N<sub>A</sub>N<sub>D</sub>/n<sub>i</sub><sup>2</sup>)</i>. The logarithm is dimensionless, and one constant equilibrium electrochemical potential is maintained. Inside the depletion approximation, mobile carriers are neglected compared with exposed dopants. If the metallurgical junction is <i>x=0</i>, then <i>dE/dx=-eN<sub>A</sub>/ε</i> for <i>-x<sub>p</sub>&lt;x&lt;0</i> and <i>dE/dx=eN<sub>D</sub>/ε</i> for <i>0&lt;x&lt;x<sub>n</sub></i>. Zero field at the neutral edges and field continuity imply <i>N<sub>A</sub>x<sub>p</sub>=N<sub>D</sub>x<sub>n</sub></i>. Integrating the triangular field gives <i>V<sub>bi</sub>+V<sub>R</sub>=e(N<sub>A</sub>x<sub>p</sub><sup>2</sup>+N<sub>D</sub>x<sub>n</sub><sup>2</sup>)/(2ε)</i> under reverse bias <i>V<sub>R</sub></i>. Solving with charge balance gives the total width <i>W=[2ε(V<sub>bi</sub>+V<sub>R</sub>)(N<sub>A</sub>+N<sub>D</sub>)/(eN<sub>A</sub>N<sub>D</sub>)]<sup>1/2</sup></i>. Thus the lightly doped side contains most of the width and the depletion capacitance per unit area, <i>ε/W</i>, decreases with reverse voltage. A real external voltage measurement includes contact potentials, so the internal equilibrium barrier is not freely available as terminal energy.</p>",
+    "heading": "Derivation"
+   },
+   {
+    "body": "<p>A junction is a self-consistent redistribution of carriers and electrostatic potential. The equilibrium barrier is real even though an external voltmeter between identical-material ohmic contacts does not simply read the built-in potential.</p>",
+    "heading": "What we can measure"
+   },
+   {
+    "body": "<p>The total uncovered donor charge must equal total uncovered acceptor charge. At equilibrium net current is zero, not each microscopic drift or diffusion current separately. Higher doping gives the narrower depletion side.</p>",
+    "heading": "Independent checks"
+   },
+   {
+    "body": "<p>The abrupt-junction, depletion, full-ionization, and Boltzmann approximations omit graded profiles, interface traps, tunneling, high injection, and degeneracy.</p>",
+    "heading": "Domain of validity"
+   },
+   {
+    "body": "<p>Carriers do not disappear leaving a permanently unbalanced bulk; the uncovered fixed ions are confined near the junction and their field limits diffusion.</p>",
+    "heading": "Common mistake",
+    "kind": "alert"
+   },
+   {
+    "body": "<p>Solar cells, photodiodes, LEDs, rectifiers, and bipolar transistors all depend on depletion fields and minority-carrier injection.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/3-14T-11-13.webp\" alt=\"Pn Junction · p region n region · depletion · diffusion leaves fixed ions whose internal electric field opposes further transfer\"></button><figcaption>Diffusion exposes fixed dopants and creates a depletion field and built-in barrier.</figcaption></figure>",
+    "heading": "Applications"
+   }
+  ]
+ },
+ {
+  "id": "5",
+  "title": "Rectification at a semiconductor junction",
+  "page": 11,
+  "groups": [
+   {
+    "body": "<p>Why does changing the applied voltage by only a few thermal voltages produce strongly asymmetric current?</p>"
+   },
+   {
+    "body": "<p>Describe extended crystal states by energy bands and describe transport by carrier densities, charges, effective masses, and mean collision times. Why does changing the applied voltage by only a few thermal voltages produce strongly asymmetric current? Keep equilibrium population laws distinct from nonequilibrium current laws, and choose one voltage and current sign convention before interpreting a device.</p><span class=\"fl-display\">I=I_s(e^{eV/(kT)}-1)</span>",
+    "heading": "Building the model"
+   },
+   {
+    "body": "<p>Define positive <i>V</i> as forward bias that lowers the junction barrier for majority carriers. Their minority-carrier concentrations at the depletion edges increase by the Boltzmann factor <i>e<sup>eV/(kT)</sup></i>. Diffusion through the neutral regions and recombination set the scale <i>I<sub>s</sub></i>. Subtracting the equilibrium counterflow gives the ideal diode law. For forward bias of several <i>kT/e</i>, current rises exponentially; for moderate reverse bias the exponential term is negligible and <i>I→-I<sub>s</sub></i>. The law joins continuously at <i>V=0</i>, and its small-signal conductance is the voltage derivative. The ideal diode law contains several useful local consequences. Differentiation gives <i>g<sub>d</sub>=dI/dV=(e/kT)I<sub>s</sub>e<sup>eV/(kT)</sup></i>. In strong forward bias, <i>I&gt;&gt; I<sub>s</sub></i>, so <i>r<sub>d</sub>=g<sub>d</sub><sup>−1</sup>≈ kT/(eI)</i>; this incremental resistance is not the large-signal ratio <i>V/I</i>. A semilog plot has ideal slope <i>e/(kT)</i> only where diffusion dominates and series voltage drop is negligible. In moderate reverse bias the current tends to <i>-I<sub>s</sub></i>, but sufficiently strong fields introduce generation, tunneling, or avalanche multiplication. Illumination superposes a current source, shifting the entire curve and allowing short-circuit current or open-circuit voltage to extract optical response. The diode equation follows from two boundary conditions and a transport problem. Forward voltage lowers the barrier by <i>eV</i>, so the excess minority concentrations at the depletion edges are proportional to <i>e<sup>eV/(kT)</sup>-1</i>. In the neutral regions, diffusion carries these injected minorities away while recombination makes their excess decay over diffusion lengths. Electron injection on one side and hole injection on the other produce positive current terms with the same voltage factor; collecting the material, geometry, and equilibrium-density factors defines <i>I<sub>s</sub></i>. This gives <i>I=I<sub>s</sub>[e<sup>eV/(kT)</sup>-1]</i>. The subtraction is essential: at <i>V=0</i>, the thermally opposed flows cancel and <i>I=0</i>. When <i>eV&gt;&gt; kT</i>, increasing voltage by <i>kT/e</i> multiplies the dominant ideal current by <i>e</i>. When <i>-eV&gt;&gt; kT</i> but breakdown is absent, the exponential is negligible and <i>I≈-I<sub>s</sub></i>; minority generation sustains a small current rather than an absolute open circuit. The local slope is <i>g<sub>d</sub>=(e/kT)(I+I<sub>s</sub>)</i>, so in strong forward bias <i>r<sub>d</sub>≈ kT/(eI)</i>. This differential resistance governs a small perturbation about a bias point and differs from <i>V/I</i>. Low-current depletion recombination changes the ideality slope; high current introduces series resistance, heating, and high-level injection. Reverse fields can eventually produce tunneling or avalanche multiplication, which is a separate regime and cannot be represented by extending the finite saturation current indefinitely.</p>",
+    "heading": "Derivation"
+   },
+   {
+    "body": "<p>Rectification comes from the voltage-sensitive injection boundary condition, not from a mechanical one-way valve. Both carrier types contribute to the conventional current.</p>",
+    "heading": "What we can measure"
+   },
+   {
+    "body": "<p>At <i>V=0</i>, <i>I=0</i>. Forward current has the chosen positive sign; moderate reverse current saturates. The exponent is dimensionless and the tangent conductance is positive.</p>",
+    "heading": "Independent checks"
+   },
+   {
+    "body": "<p>Series resistance, high-level injection, recombination inside the depletion region, tunneling, heating, and avalanche breakdown alter the ideal law.</p>",
+    "heading": "Domain of validity"
+   },
+   {
+    "body": "<p>Reverse saturation does not mean a reverse-biased junction can tolerate unlimited voltage; breakdown is a distinct high-field regime.</p>",
+    "heading": "Common mistake",
+    "kind": "alert"
+   },
+   {
+    "body": "<p>Rectifiers, exponential sensors, logarithmic circuits, photovoltaic response, and LED injection use the junction current law.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/3-14T-13-15.webp\" alt=\"Diode Iv · voltage · current · forward rise · reverse leakage · bias changes the barrier asymmetrically, producing rectification\"></button><figcaption>Bias-dependent carrier injection produces exponential forward current and reverse saturation.</figcaption></figure>",
+    "heading": "Applications"
+   }
+  ]
+ },
+ {
+  "id": "6",
+  "title": "The transistor",
+  "page": 13,
+  "groups": [
+   {
+    "body": "<p>How can a small base current or voltage control a much larger collector current in a three-layer semiconductor structure?</p>"
+   },
+   {
+    "body": "<p>Describe extended crystal states by energy bands and describe transport by carrier densities, charges, effective masses, and mean collision times. How can a small base current or voltage control a much larger collector current in a three-layer semiconductor structure? Keep equilibrium population laws distinct from nonequilibrium current laws, and choose one voltage and current sign convention before interpreting a device.</p><span class=\"fl-display\">I_E=I_C+I_B,\\quad\\alpha =\\frac{I_C}{I_E},\\quad\\beta =\\frac{I_C}{I_B}=\\frac\\alpha {1-\\alpha }</span>",
+    "heading": "Building the model"
+   },
+   {
+    "body": "<p>Consider a pnp device: a heavily doped p emitter injects holes across a forward-biased emitter-base junction into a thin, lightly doped n base. Most holes cross the base before recombining and are swept into the p collector by the reverse-biased collector-base junction. Only the small recombining fraction must be supplied through the base terminal. Charge conservation gives the current identity. If <i>α</i> is close to one, dividing by the small base fraction <i>1-α</i> produces a large <i>β</i>. An npn transistor follows the same logic with electrons as the injected minority carriers and all polarities reversed. Transistor gain follows from carrier survival and terminal bookkeeping. If a fraction <i>α</i> of emitter current reaches the collector, then the recombining fraction supplies <i>I<sub>B</sub>=(1-α)I<sub>E</sub></i>. Consequently <i>β=I<sub>C</sub>/I<sub>B</sub>=α/(1-α)</i>, so a small change in <i>α</i> near one produces a much larger fractional change in <i>β</i>. A base much thinner than the minority diffusion length promotes collection, but excessive thinning invites punch-through and base-width modulation. Forward-active operation requires the emitter-base junction forward biased and collector-base junction reverse biased. With both junctions forward biased, stored charge and reverse injection place the device in saturation, where the simple gain relation is no longer the complete description. A bipolar transistor uses the minority-carrier profile created by one junction as the input to a second junction. In forward-active pnp operation, the emitter-base junction injects holes into the n base. If the neutral-base width <i>W<sub>B</sub></i> is short compared with the hole diffusion length <i>L<sub>p</sub></i>, only a small fraction recombines before reaching the reverse-biased collector junction. The collector field then sweeps the surviving holes out. Define <i>α=I<sub>C</sub>/I<sub>E</sub></i>; charge conservation gives <i>I<sub>B</sub>=I<sub>E</sub>-I<sub>C</sub>=(1-α)I<sub>E</sub></i>, and therefore <i>β=I<sub>C</sub>/I<sub>B</sub>=α/(1-α)</i>. For example, changing <i>α</i> from <i>0.99</i> to <i>0.98</i> changes <i>β</i> from <i>99</i> to <i>49</i>, illustrating why modest additional recombination sharply reduces common-emitter gain. The base-emitter voltage controls injection exponentially, while the collector supply provides the output energy. No carrier or energy is created by the gain relation. Biases also classify device regimes: cutoff lacks forward emitter injection; forward active combines forward emitter-base and reverse collector-base bias; saturation forward biases both junctions and stores charge; reverse active exchanges the two terminal roles but usually has poorer gain because emitter and collector structures are asymmetric. Finite transit time and junction capacitances limit high-frequency response, while Early effect, leakage, heating, punch-through, and breakdown alter the elementary steady-state picture. The complementary npn analysis follows by exchanging holes with electrons and reversing the voltage polarities consistently.</p>",
+    "heading": "Derivation"
+   },
+   {
+    "body": "<p>Amplification is carrier-flow control plus energy supplied by the collector circuit. The transistor does not create charge or energy; a small input controls a larger power flow from a bias source.</p>",
+    "heading": "What we can measure"
+   },
+   {
+    "body": "<p>Terminal currents obey Kirchhoff's law. <i>α&lt;1</i>, and <i>β</i> grows as <i>α→1</i>. A thick or highly recombining base lowers both gains.</p>",
+    "heading": "Independent checks"
+   },
+   {
+    "body": "<p>The simple active-region model omits saturation, cutoff leakage, Early effect, capacitance, finite transit time, heating, and breakdown.</p>",
+    "heading": "Domain of validity"
+   },
+   {
+    "body": "<p>Large current gain is not the claim that one base carrier becomes <i>β</i> collector carriers; it is a ratio of terminal currents in steady state.</p>",
+    "heading": "Common mistake",
+    "kind": "alert"
+   },
+   {
+    "body": "<p>Analog amplifiers, digital switches, current sources, and semiconductor logic exploit injection through one junction and collection by the other.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/3-14T-15-28.webp\" alt=\"Transistor Flow · emitter · injects carriers · thin base · few recombine · collector · captures flow · small base control · a small base signal controls a larger collector current supplied by the external circuit\"></button><figcaption>A thin base passes most injected minority carriers to a reverse-biased collector, enabling gain.</figcaption></figure>",
+    "heading": "Applications"
+   }
+  ]
+ },
+ {
+  "id": "examples",
+  "title": "Worked examples and concept checks",
+  "page": 15,
+  "groups": [
+   {
+    "body": "<p><b>Problem.</b> Calculate <i>σ</i> from given <i>n</i>, <i>p</i>, and mobilities.</p><p><b>Representation.</b> Identify electron and hole populations, impose charge neutrality or boundary conditions, calculate drift or diffusion, and check equilibrium, sign, and low- or high-bias limits.</p><p><b>Solution.</b> Multiply each density by <i>e</i> and its mobility, then add: <i>σ=e(nμ<sub>n</sub>+pμ<sub>p</sub>)</i>.</p><p><b>Physical interpretation.</b> A minority population can matter if its mobility is much larger.</p><p><b>Verification.</b> Every term is positive and has conductivity units.</p><p><b>Extension.</b> Find the fraction of current carried by holes.</p><p><b>Why this solution is trustworthy.</b> The independent check is: Every term is positive and has conductivity units. For the extension-Find the fraction of current carried by holes.-identify the first equation or modeling assumption that changes before recomputing the result.</p>",
+    "heading": "Worked Example 1 - Two-carrier conductivity",
+    "kind": "example"
+   },
+   {
+    "body": "<p><b>Problem.</b> Compare intrinsic carrier density at two temperatures.</p><p><b>Representation.</b> Identify electron and hole populations, impose charge neutrality or boundary conditions, calculate drift or diffusion, and check equilibrium, sign, and low- or high-bias limits.</p><p><b>Solution.</b> Use the ratio of <i>T<sup>3/2</sup>e<sup>−E</sup><sub>g</sub><sup>/(2kT)</sup></i> factors so that the unknown prefactor cancels.</p><p><b>Physical interpretation.</b> Carrier density is exponentially temperature-sensitive.</p><p><b>Verification.</b> Higher temperature increases density for a fixed positive gap.</p><p><b>Extension.</b> Allow a temperature-dependent gap.</p><p><b>Why this solution is trustworthy.</b> The independent check is: Higher temperature increases density for a fixed positive gap. For the extension-Allow a temperature-dependent gap.-identify the first equation or modeling assumption that changes before recomputing the result.</p>",
+    "heading": "Worked Example 2 - Intrinsic activation",
+    "kind": "example"
+   },
+   {
+    "body": "<p><b>Problem.</b> Find majority and minority densities for fully ionized donors.</p><p><b>Representation.</b> Identify electron and hole populations, impose charge neutrality or boundary conditions, calculate drift or diffusion, and check equilibrium, sign, and low- or high-bias limits.</p><p><b>Solution.</b> Solve <i>n-p=N<sub>D</sub></i> with <i>np=n<sub>i</sub><sup>2</sup></i>; for <i>N<sub>D</sub>&gt;&gt; n<sub>i</sub></i>, <i>n≈ N<sub>D</sub></i> and <i>p≈ n<sub>i</sub><sup>2</sup>/N<sub>D</sub></i>.</p><p><b>Physical interpretation.</b> Doping transfers the scarcity to minority carriers.</p><p><b>Verification.</b> The exact quadratic reduces to <i>n=p=n<sub>i</sub></i> in the zero-doping limit.</p><p><b>Extension.</b> Include compensating acceptors.</p><p><b>Why this solution is trustworthy.</b> The independent check is: The exact quadratic reduces to <i>n=p=n<sub>i</sub></i> in the zero-doping limit. For the extension-Include compensating acceptors.-identify the first equation or modeling assumption that changes before recomputing the result.</p>",
+    "heading": "Worked Example 3 - Donor-doped neutrality",
+    "kind": "example"
+   },
+   {
+    "body": "<p><b>Problem.</b> Determine the transverse charge accumulation for electron conduction.</p><p><b>Representation.</b> Identify electron and hole populations, impose charge neutrality or boundary conditions, calculate drift or diffusion, and check equilibrium, sign, and low- or high-bias limits.</p><p><b>Solution.</b> Use <b><i>E</i></b><i><sub>H</sub>=-</i> <b><i>v</i></b><i><sub>d</sub>×</i> <b><i>B</i></b> and remember electron drift is opposite conventional current; the measured polarity gives a negative Hall coefficient.</p><p><b>Physical interpretation.</b> Geometry plus charge sign identifies the carrier.</p><p><b>Verification.</b> Reverse B and the voltage reverses.</p><p><b>Extension.</b> Repeat for holes.</p><p><b>Why this solution is trustworthy.</b> The independent check is: Reverse B and the voltage reverses. For the extension-Repeat for holes.-identify the first equation or modeling assumption that changes before recomputing the result.</p>",
+    "heading": "Worked Example 4 - Hall sign",
+    "kind": "example"
+   },
+   {
+    "body": "<p><b>Problem.</b> Infer N from a one-carrier Hall coefficient.</p><p><b>Representation.</b> Identify electron and hole populations, impose charge neutrality or boundary conditions, calculate drift or diffusion, and check equilibrium, sign, and low- or high-bias limits.</p><p><b>Solution.</b> Use <i>N=1/(|qR<sub>H</sub>|)</i> with SI units and retain the measured sign separately for carrier type.</p><p><b>Physical interpretation.</b> Hall magnitude can determine a density that conductivity alone cannot.</p><p><b>Verification.</b> Larger absolute coefficient means smaller density.</p><p><b>Extension.</b> Combine with conductivity to infer mobility.</p><p><b>Why this solution is trustworthy.</b> The independent check is: Larger absolute coefficient means smaller density. For the extension-Combine with conductivity to infer mobility.-identify the first equation or modeling assumption that changes before recomputing the result.</p>",
+    "heading": "Worked Example 5 - Hall density",
+    "kind": "example"
+   },
+   {
+    "body": "<p><b>Problem.</b> Compute a junction barrier from dopings and intrinsic density.</p><p><b>Representation.</b> Identify electron and hole populations, impose charge neutrality or boundary conditions, calculate drift or diffusion, and check equilibrium, sign, and low- or high-bias limits.</p><p><b>Solution.</b> Insert densities into <i>V<sub>bi</sub>=(kT/e)ln(N<sub>A</sub>N<sub>D</sub>/n<sub>i</sub><sup>2</sup>)</i>.</p><p><b>Physical interpretation.</b> A logarithm converts huge population ratios into a modest voltage.</p><p><b>Verification.</b> The log argument is dimensionless and exceeds one for a strongly doped junction.</p><p><b>Extension.</b> Raise the temperature while holding model parameters fixed.</p><p><b>Why this solution is trustworthy.</b> The independent check is: The log argument is dimensionless and exceeds one for a strongly doped junction. For the extension-Raise the temperature while holding model parameters fixed.-identify the first equation or modeling assumption that changes before recomputing the result.</p>",
+    "heading": "Worked Example 6 - Built-in potential",
+    "kind": "example"
+   },
+   {
+    "body": "<p><b>Problem.</b> Find how a total depletion width divides between p and n sides.</p><p><b>Representation.</b> Identify electron and hole populations, impose charge neutrality or boundary conditions, calculate drift or diffusion, and check equilibrium, sign, and low- or high-bias limits.</p><p><b>Solution.</b> Use <i>N<sub>A</sub>x<sub>p</sub>=N<sub>D</sub>x<sub>n</sub></i> together with <i>x<sub>p</sub>+x<sub>n</sub>=W</i>; the more lightly doped side takes the larger width.</p><p><b>Physical interpretation.</b> Equal uncovered charge, not equal width, is required.</p><p><b>Verification.</b> Equal dopings give equal widths.</p><p><b>Extension.</b> Use a graded junction.</p><p><b>Why this solution is trustworthy.</b> The independent check is: Equal dopings give equal widths. For the extension-Use a graded junction.-identify the first equation or modeling assumption that changes before recomputing the result.</p>",
+    "heading": "Worked Example 7 - Depletion-width partition",
+    "kind": "example"
+   },
+   {
+    "body": "<p><b>Problem.</b> Find the current ratio after increasing forward voltage by <i>kT/e</i>.</p><p><b>Representation.</b> Identify electron and hole populations, impose charge neutrality or boundary conditions, calculate drift or diffusion, and check equilibrium, sign, and low- or high-bias limits.</p><p><b>Solution.</b> When the forward exponential dominates, the ratio is <i>e</i>, because the exponent rises by one.</p><p><b>Physical interpretation.</b> Tens of millivolts can strongly alter room-temperature current.</p><p><b>Verification.</b> At <i>V=0</i> the exact current is still zero.</p><p><b>Extension.</b> Include an ideality factor.</p><p><b>Why this solution is trustworthy.</b> The independent check is: At <i>V=0</i> the exact current is still zero. For the extension-Include an ideality factor.-identify the first equation or modeling assumption that changes before recomputing the result.</p>",
+    "heading": "Worked Example 8 - Diode thermal scale",
+    "kind": "example"
+   },
+   {
+    "body": "<p><b>Problem.</b> Differentiate the ideal forward current.</p><p><b>Representation.</b> Identify electron and hole populations, impose charge neutrality or boundary conditions, calculate drift or diffusion, and check equilibrium, sign, and low- or high-bias limits.</p><p><b>Solution.</b> The conductance is <i>g<sub>d</sub>=(e/kT)I<sub>s</sub> e<sup>eV/kT</sup></i>, approximately <i>eI/(kT)</i> in strong forward bias, so <i>r<sub>d</sub>≈ kT/(eI)</i>.</p><p><b>Physical interpretation.</b> A nonlinear device has a bias-dependent incremental resistance.</p><p><b>Verification.</b> Resistance decreases as forward current rises.</p><p><b>Extension.</b> Add series resistance.</p><p><b>Why this solution is trustworthy.</b> The independent check is: Resistance decreases as forward current rises. For the extension-Add series resistance.-identify the first equation or modeling assumption that changes before recomputing the result.</p>",
+    "heading": "Worked Example 9 - Small-signal diode resistance",
+    "kind": "example"
+   },
+   {
+    "body": "<p><b>Problem.</b> Convert <i>α</i> to <i>β</i>.</p><p><b>Representation.</b> Identify electron and hole populations, impose charge neutrality or boundary conditions, calculate drift or diffusion, and check equilibrium, sign, and low- or high-bias limits.</p><p><b>Solution.</b> Since <i>I<sub>B</sub>=I<sub>E</sub>-I<sub>C</sub>=(1-α)I<sub>E</sub></i>, <i>β=α/(1-α)</i>.</p><p><b>Physical interpretation.</b> A small transport loss controls a large current-gain ratio.</p><p><b>Verification.</b> The condition <i>0&lt;α&lt;1</i> gives positive finite <i>β</i>.</p><p><b>Extension.</b> Solve <i>α</i> from a measured <i>β</i>.</p><p><b>Why this solution is trustworthy.</b> The independent check is: The condition <i>0&lt;α&lt;1</i> gives positive finite <i>β</i>. For the extension-Solve <i>α</i> from a measured <i>β</i>.-identify the first equation or modeling assumption that changes before recomputing the result.</p>",
+    "heading": "Worked Example 10 - Transistor gain conversion",
+    "kind": "example"
+   },
+   {
+    "body": "<p><b>Problem.</b> Predict the effect of doubling base width qualitatively.</p><p><b>Representation.</b> Identify electron and hole populations, impose charge neutrality or boundary conditions, calculate drift or diffusion, and check equilibrium, sign, and low- or high-bias limits.</p><p><b>Solution.</b> The longer traversal increases recombination probability, reduces the fraction reaching the collector, lowers <i>α</i>, and therefore lowers <i>β</i> strongly.</p><p><b>Physical interpretation.</b> Geometry controls minority-carrier survival.</p><p><b>Verification.</b> Terminal current conservation remains valid.</p><p><b>Extension.</b> Compare with a shorter carrier lifetime.</p><p><b>Why this solution is trustworthy.</b> The independent check is: Terminal current conservation remains valid. For the extension-Compare with a shorter carrier lifetime.-identify the first equation or modeling assumption that changes before recomputing the result.</p>",
+    "heading": "Worked Example 11 - Base recombination",
+    "kind": "example"
+   },
+   {
+    "body": "<p><b>Question.</b> Why does a completely filled band make no small drift current?</p>",
+    "heading": "Concept Check 1",
+    "kind": "check",
+    "answer": "<p><b>Answer.</b> Paired velocities cancel and Pauli exclusion leaves no nearby unoccupied states for a shift.</p>"
+   },
+   {
+    "body": "<p><b>Question.</b> Can an n-type sample be electrically neutral?</p>",
+    "heading": "Concept Check 2",
+    "kind": "check",
+    "answer": "<p><b>Answer.</b> Yes; fixed positive donor ions balance the excess mobile electrons.</p>"
+   },
+   {
+    "body": "<p><b>Question.</b> Why are minority carriers never simply set to zero in equilibrium?</p>",
+    "heading": "Concept Check 3",
+    "kind": "check",
+    "answer": "<p><b>Answer.</b> The mass-action relation fixes a finite product at nonzero temperature.</p>"
+   },
+   {
+    "body": "<p><b>Question.</b> What does Hall polarity identify?</p>",
+    "heading": "Concept Check 4",
+    "kind": "check",
+    "answer": "<p><b>Answer.</b> It identifies the sign of the dominant mobile carrier under a declared geometry.</p>"
+   },
+   {
+    "body": "<p><b>Question.</b> What stops unlimited diffusion across a p-n junction?</p>",
+    "heading": "Concept Check 5",
+    "kind": "check",
+    "answer": "<p><b>Answer.</b> The depletion-region electric field grows until drift cancels diffusion at equilibrium.</p>"
+   },
+   {
+    "body": "<p><b>Question.</b> What makes a diode rectify?</p>",
+    "heading": "Concept Check 6",
+    "kind": "check",
+    "answer": "<p><b>Answer.</b> Bias changes the injection barrier and hence boundary carrier densities exponentially.</p>"
+   },
+   {
+    "body": "<p><b>Question.</b> Why must a transistor base be thin?</p>",
+    "heading": "Concept Check 7",
+    "kind": "check",
+    "answer": "<p><b>Answer.</b> Injected minority carriers should reach the collector before recombining.</p>"
+   },
+   {
+    "body": "<p><b>Question.</b> Where does amplified output power come from?</p>",
+    "heading": "Concept Check 8",
+    "kind": "check",
+    "answer": "<p><b>Answer.</b> It comes from the collector bias supply controlled by the input, not from charge creation.</p>"
+   }
+  ]
+ },
+ {
+  "id": "review",
+  "title": "Review and reference",
+  "page": 25,
+  "groups": [
+   {
+    "body": "<p>Do not call a hole a positron, infer net bulk charge from the n-type or p-type label, set minority density to zero at equilibrium, determine Hall sign without a geometry, assume each equilibrium drift and diffusion current vanishes separately, treat the built-in potential as a freely extractable battery voltage, extend the ideal diode exponential through breakdown, or interpret transistor current gain as creation of charge or energy.</p>",
+    "heading": "Common mistake",
+    "kind": "alert"
+   },
+   {
+    "body": "<p>Nearly empty conduction bands and nearly full valence bands support electron and hole transport with conductivity <i>e(nμ<sub>n</sub>+pμ<sub>p</sub>)</i>. Donors and acceptors set majority populations while mass action and neutrality determine minorities and fixed-ion balance. A transverse Hall field identifies dominant carrier sign and density. At a p-n junction, diffusion exposes dopants and builds a depletion field until drift cancels diffusion. Bias changes the injection barrier, producing the ideal rectifying law. In a bipolar transistor, one junction injects minority carriers through a thin base and the other collects them; charge conservation and the small recombination fraction relate emitter, collector, and base currents and produce gain.</p>",
+    "heading": "Chapter summary",
+    "major": true
+   },
+   {
+    "heading": "Formula sheet",
+    "kind": "part",
+    "body": ""
+   },
+   {
+    "body": "<span class=\"fl-display\">\\sigma =e(n\\mu _n+p\\mu _p),\\quad\\mu _n=\\frac{e\\tau _n}{m_n^*},\\quad\\mu _p=\\frac{e\\tau _p}{m_p^*}</span>",
+    "heading": "14-1 Electrons and holes in semiconductors"
+   },
+   {
+    "body": "<span class=\"fl-display\">np=n_i^2(T),\\quad n+N_A^-=p+N_D^+,\\quad n_i\\propto T^{3/2}e^{-E_g/(2kT)}</span>",
+    "heading": "14-2 Impure semiconductors"
+   },
+   {
+    "body": "<span class=\"fl-display\">q(\\mathbf E_H+\\mathbf v_d\\times\\mathbf B)=\\mathbf 0,\\quad R_H=\\frac{E_H}{jB}=\\frac1{qN}</span>",
+    "heading": "14-3 The Hall effect"
+   },
+   {
+    "body": "<span class=\"fl-display\">V_\\mathrm{bi}=\\frac{kT}e\\ln\\left(\\frac{N_A N_D}{n_i^2}\\right),\\quad N_Ax_p=N_Dx_n</span>",
+    "heading": "14-4 Semiconductor junctions"
+   },
+   {
+    "body": "<span class=\"fl-display\">I=I_s(e^{eV/(kT)}-1)</span>",
+    "heading": "14-5 Rectification at a semiconductor junction"
+   },
+   {
+    "body": "<span class=\"fl-display\">I_E=I_C+I_B,\\quad\\alpha =\\frac{I_C}{I_E},\\quad\\beta =\\frac{I_C}{I_B}=\\frac\\alpha {1-\\alpha }</span>",
+    "heading": "14-6 The transistor"
+   },
+   {
+    "body": "<ul><li><b>conduction electron.</b> Occupied state in a nearly empty upper band.</li><li><b>hole.</b> Missing electron state in a nearly filled valence band.</li><li><b>mobility.</b> Drift-speed coefficient per electric field.</li><li><b>intrinsic carrier.</b> Electron or hole created thermally in an undoped equilibrium crystal.</li><li><b>donor.</b> Impurity that can supply a conduction electron.</li><li><b>acceptor.</b> Impurity that can accept a valence electron and create a hole.</li><li><b>mass action.</b> Equilibrium relation fixing the electron-hole density product.</li><li><b>Hall coefficient.</b> Transverse field divided by current density and magnetic field.</li><li><b>depletion region.</b> Junction zone depleted of mobile majority carriers and containing fixed dopant charge.</li><li><b>built-in potential.</b> Equilibrium electrostatic barrier across a junction.</li><li><b>forward bias.</b> Applied junction voltage that lowers the majority-carrier barrier.</li><li><b>reverse saturation current.</b> Minority-carrier scale of ideal moderate reverse current.</li><li><b>rectification.</b> Asymmetric current response under voltage reversal.</li><li><b>base transport factor.</b> Fraction of emitter current reaching the collector.</li><li><b>current gain.</b> Ratio of controlled collector current to base current in active operation.</li></ul>",
+    "heading": "Glossary",
+    "major": true
+   }
+  ]
+ }
+]);

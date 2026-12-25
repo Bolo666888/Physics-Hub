@@ -1,0 +1,674 @@
+Feynman.add('2-09', 'practice', {
+ "questions": [
+  {
+   "id": "MCQ-01",
+   "page": 6,
+   "prompt": "<p>Which statement about field direction is best?</p>",
+   "choices": [
+    "No measurement or boundary condition is needed.",
+    "The quantity is zero under every atmospheric condition.",
+    "It implies an upward field.",
+    "Potential increasing upward implies a downward electric field."
+   ]
+  },
+  {
+   "id": "MCQ-02",
+   "page": 6,
+   "prompt": "<p>Which reasoning test best follows from this claim: Potential increasing upward implies a downward electric field.</p>",
+   "choices": [
+    "Use <i>E<sub>z</sub>=-dV/dz</i>.",
+    "It implies an upward field.",
+    "Ignore sign, scale, and instrument disturbance.",
+    "Replace every local value by the same global average."
+   ]
+  },
+  {
+   "id": "MCQ-03",
+   "page": 6,
+   "prompt": "<p>Which statement about ground charge is best?</p>",
+   "choices": [
+    "A downward field just above Earth is consistent with negative ground charge.",
+    "The quantity is zero under every atmospheric condition.",
+    "It requires positive ground charge.",
+    "No measurement or boundary condition is needed."
+   ]
+  },
+  {
+   "id": "MCQ-04",
+   "page": 6,
+   "prompt": "<p>Which reasoning test best follows from this claim: A downward field just above Earth is consistent with negative ground charge.</p>",
+   "choices": [
+    "Use the conductor normal boundary condition.",
+    "It requires positive ground charge.",
+    "Ignore sign, scale, and instrument disturbance.",
+    "Replace every local value by the same global average."
+   ]
+  },
+  {
+   "id": "MCQ-05",
+   "page": 7,
+   "prompt": "<p>Which statement about body equipotential is best?</p>",
+   "choices": [
+    "The quantity is zero under every atmospheric condition.",
+    "A grounded person becomes nearly equipotential and distorts the air field.",
+    "The undisturbed air voltage appears unchanged across the body.",
+    "No measurement or boundary condition is needed."
+   ]
+  },
+  {
+   "id": "MCQ-06",
+   "page": 7,
+   "prompt": "<p>Which reasoning test best follows from this claim: A grounded person becomes nearly equipotential and distorts the air field.</p>",
+   "choices": [
+    "Ignore sign, scale, and instrument disturbance.",
+    "Apply conductor equilibrium.",
+    "The undisturbed air voltage appears unchanged across the body.",
+    "Replace every local value by the same global average."
+   ]
+  },
+  {
+   "id": "MCQ-07",
+   "page": 7,
+   "prompt": "<p>Which statement about field measurement is best?</p>",
+   "choices": [
+    "The quantity is zero under every atmospheric condition.",
+    "Two passive probes never disturb the field.",
+    "No measurement or boundary condition is needed.",
+    "Periodic shielding converts induced surface charge into a measurable signal."
+   ]
+  },
+  {
+   "id": "MCQ-08",
+   "page": 7,
+   "prompt": "<p>Which reasoning test best follows from this claim: Periodic shielding converts induced surface charge into a measurable signal.</p>",
+   "choices": [
+    "Replace every local value by the same global average.",
+    "Two passive probes never disturb the field.",
+    "Use <i>E<sub>n</sub>=Δ Q/(ε<sub>0</sub>A)</i>.",
+    "Ignore sign, scale, and instrument disturbance."
+   ]
+  },
+  {
+   "id": "MCQ-09",
+   "page": 7,
+   "prompt": "<p>Which statement about column potential is best?</p>",
+   "choices": [
+    "No measurement or boundary condition is needed.",
+    "The quantity is zero under every atmospheric condition.",
+    "Potential change is the height integral of field.",
+    "Multiply the ground field by every atmospheric height."
+   ]
+  },
+  {
+   "id": "MCQ-10",
+   "page": 8,
+   "prompt": "<p>Which reasoning test best follows from this claim: Potential change is the height integral of field.</p>",
+   "choices": [
+    "Use the area under the field-height curve.",
+    "Replace every local value by the same global average.",
+    "Ignore sign, scale, and instrument disturbance.",
+    "Multiply the ground field by every atmospheric height."
+   ]
+  },
+  {
+   "id": "MCQ-11",
+   "page": 8,
+   "prompt": "<p>Which statement about ion current is best?</p>",
+   "choices": [
+    "The quantity is zero under every atmospheric condition.",
+    "Positive and negative ion species can add to conventional current.",
+    "Their currents always cancel.",
+    "No measurement or boundary condition is needed."
+   ]
+  },
+  {
+   "id": "MCQ-12",
+   "page": 8,
+   "prompt": "<p>Which reasoning test best follows from this claim: Positive and negative ion species can add to conventional current.</p>",
+   "choices": [
+    "Replace every local value by the same global average.",
+    "Charge and drift direction reverse together.",
+    "Ignore sign, scale, and instrument disturbance.",
+    "Their currents always cancel."
+   ]
+  },
+  {
+   "id": "MCQ-13",
+   "page": 8,
+   "prompt": "<p>Which statement about conductivity is best?</p>",
+   "choices": [
+    "The quantity is zero under every atmospheric condition.",
+    "Current is independent of field.",
+    "No measurement or boundary condition is needed.",
+    "Weak-field ion conduction obeys <b><i>J</i></b> <i>=κ</i> <b><i>E</i></b>."
+   ]
+  },
+  {
+   "id": "MCQ-14",
+   "page": 9,
+   "prompt": "<p>Which reasoning test best follows from this claim: Weak-field ion conduction obeys <b><i>J</i></b> <i>=κ</i> <b><i>E</i></b>.</p>",
+   "choices": [
+    "Current is independent of field.",
+    "Replace every local value by the same global average.",
+    "Conductivity includes density, charge, and mobility.",
+    "Ignore sign, scale, and instrument disturbance."
+   ]
+  },
+  {
+   "id": "MCQ-15",
+   "page": 9,
+   "prompt": "<p>Which statement about cosmic rays is best?</p>",
+   "choices": [
+    "Increasing ionization aloft contradicted an exclusively ground-radioactivity source.",
+    "No measurement or boundary condition is needed.",
+    "The quantity is zero under every atmospheric condition.",
+    "It proved all radioactivity lies in clouds."
+   ]
+  },
+  {
+   "id": "MCQ-16",
+   "page": 9,
+   "prompt": "<p>Which reasoning test best follows from this claim: Increasing ionization aloft contradicted an exclusively ground-radioactivity source.</p>",
+   "choices": [
+    "Use the predicted altitude trend as a falsifiable test.",
+    "Replace every local value by the same global average.",
+    "It proved all radioactivity lies in clouds.",
+    "Ignore sign, scale, and instrument disturbance."
+   ]
+  },
+  {
+   "id": "MCQ-17",
+   "page": 9,
+   "prompt": "<p>Which statement about aerosols is best?</p>",
+   "choices": [
+    "Aerosol attachment can lower conductivity by replacing mobile small ions with slow carriers.",
+    "More charged particles always means higher conductivity.",
+    "The quantity is zero under every atmospheric condition.",
+    "No measurement or boundary condition is needed."
+   ]
+  },
+  {
+   "id": "MCQ-18",
+   "page": 9,
+   "prompt": "<p>Which reasoning test best follows from this claim: Aerosol attachment can lower conductivity by replacing mobile small ions with slow carriers.</p>",
+   "choices": [
+    "Mobility matters as well as number.",
+    "More charged particles always means higher conductivity.",
+    "Replace every local value by the same global average.",
+    "Ignore sign, scale, and instrument disturbance."
+   ]
+  },
+  {
+   "id": "MCQ-19",
+   "page": 10,
+   "prompt": "<p>Which statement about altitude conductivity is best?</p>",
+   "choices": [
+    "Field must grow wherever conductivity grows.",
+    "The quantity is zero under every atmospheric condition.",
+    "Higher ionization and mobility generally raise conductivity aloft.",
+    "No measurement or boundary condition is needed."
+   ]
+  },
+  {
+   "id": "MCQ-20",
+   "page": 10,
+   "prompt": "<p>Which reasoning test best follows from this claim: Higher ionization and mobility generally raise conductivity aloft.</p>",
+   "choices": [
+    "Field must grow wherever conductivity grows.",
+    "Replace every local value by the same global average.",
+    "Same current then requires a weaker field.",
+    "Ignore sign, scale, and instrument disturbance."
+   ]
+  },
+  {
+   "id": "MCQ-21",
+   "page": 10,
+   "prompt": "<p>Which statement about global current is best?</p>",
+   "choices": [
+    "Tiny current density integrated over Earth can yield kiloampere total current.",
+    "Local current density equals global current.",
+    "The quantity is zero under every atmospheric condition.",
+    "No measurement or boundary condition is needed."
+   ]
+  },
+  {
+   "id": "MCQ-22",
+   "page": 10,
+   "prompt": "<p>Which reasoning test best follows from this claim: Tiny current density integrated over Earth can yield kiloampere total current.</p>",
+   "choices": [
+    "Local current density equals global current.",
+    "Integrate over area rather than judging one square meter.",
+    "Replace every local value by the same global average.",
+    "Ignore sign, scale, and instrument disturbance."
+   ]
+  },
+  {
+   "id": "MCQ-23",
+   "page": 11,
+   "prompt": "<p>Which statement about power is best?</p>",
+   "choices": [
+    "The quantity is zero under every atmospheric condition.",
+    "The same power is easily collected by a one-square-meter electrode.",
+    "No measurement or boundary condition is needed.",
+    "Global electrical power is approximately upper-atmosphere voltage times total current."
+   ]
+  },
+  {
+   "id": "MCQ-24",
+   "page": 11,
+   "prompt": "<p>Which reasoning test best follows from this claim: Global electrical power is approximately upper-atmosphere voltage times total current.</p>",
+   "choices": [
+    "Replace every local value by the same global average.",
+    "Ignore sign, scale, and instrument disturbance.",
+    "The same power is easily collected by a one-square-meter electrode.",
+    "Use a whole-circuit ledger."
+   ]
+  },
+  {
+   "id": "MCQ-25",
+   "page": 11,
+   "prompt": "<p>Which statement about storm generator is best?</p>",
+   "choices": [
+    "Thunderstorms transfer charge in the sense needed to maintain the global circuit.",
+    "The quantity is zero under every atmospheric condition.",
+    "Lightning only erases Earth's negative charge.",
+    "No measurement or boundary condition is needed."
+   ]
+  },
+  {
+   "id": "MCQ-26",
+   "page": 11,
+   "prompt": "<p>Which reasoning test best follows from this claim: Thunderstorms transfer charge in the sense needed to maintain the global circuit.</p>",
+   "choices": [
+    "Balance storm and fair-weather currents over long time.",
+    "Ignore sign, scale, and instrument disturbance.",
+    "Lightning only erases Earth's negative charge.",
+    "Replace every local value by the same global average."
+   ]
+  },
+  {
+   "id": "MCQ-27",
+   "page": 11,
+   "prompt": "<p>Which statement about universal time is best?</p>",
+   "choices": [
+    "No measurement or boundary condition is needed.",
+    "Synchronized universal-time variation supports a shared conductive upper node.",
+    "Every location must peak at local noon.",
+    "The quantity is zero under every atmospheric condition."
+   ]
+  },
+  {
+   "id": "MCQ-28",
+   "page": 12,
+   "prompt": "<p>Which reasoning test best follows from this claim: Synchronized universal-time variation supports a shared conductive upper node.</p>",
+   "choices": [
+    "Replace every local value by the same global average.",
+    "Contrast with a local-solar-time prediction.",
+    "Ignore sign, scale, and instrument disturbance.",
+    "Every location must peak at local noon."
+   ]
+  },
+  {
+   "id": "MCQ-29",
+   "page": 12,
+   "prompt": "<p>Which statement about dry stability is best?</p>",
+   "choices": [
+    "Any warm surface makes the entire column unstable.",
+    "The quantity is zero under every atmospheric condition.",
+    "A lifted dry parcel that cools faster than its environment becomes negatively buoyant.",
+    "No measurement or boundary condition is needed."
+   ]
+  },
+  {
+   "id": "MCQ-30",
+   "page": 12,
+   "prompt": "<p>Which reasoning test best follows from this claim: A lifted dry parcel that cools faster than its environment becomes negatively buoyant.</p>",
+   "choices": [
+    "Replace every local value by the same global average.",
+    "Ignore sign, scale, and instrument disturbance.",
+    "Any warm surface makes the entire column unstable.",
+    "Compare lapse rates at the same altitude."
+   ]
+  },
+  {
+   "id": "MCQ-31",
+   "page": 12,
+   "prompt": "<p>Which statement about moist ascent is best?</p>",
+   "choices": [
+    "The quantity is zero under every atmospheric condition.",
+    "Moist and dry parcels cool identically.",
+    "Condensation reduces the cooling rate of saturated rising air.",
+    "No measurement or boundary condition is needed."
+   ]
+  },
+  {
+   "id": "MCQ-32",
+   "page": 13,
+   "prompt": "<p>Which reasoning test best follows from this claim: Condensation reduces the cooling rate of saturated rising air.</p>",
+   "choices": [
+    "Replace every local value by the same global average.",
+    "Latent heat enters the parcel energy budget.",
+    "Ignore sign, scale, and instrument disturbance.",
+    "Moist and dry parcels cool identically."
+   ]
+  },
+  {
+   "id": "MCQ-33",
+   "page": 13,
+   "prompt": "<p>Which statement about entrainment is best?</p>",
+   "choices": [
+    "The quantity is zero under every atmospheric condition.",
+    "An updraft contains only original surface air.",
+    "No measurement or boundary condition is needed.",
+    "Environmental mixing cools and dries an idealized updraft."
+   ]
+  },
+  {
+   "id": "MCQ-34",
+   "page": 13,
+   "prompt": "<p>Which reasoning test best follows from this claim: Environmental mixing cools and dries an idealized updraft.</p>",
+   "choices": [
+    "Use a mass-weighted property budget.",
+    "Replace every local value by the same global average.",
+    "Ignore sign, scale, and instrument disturbance.",
+    "An updraft contains only original surface air."
+   ]
+  },
+  {
+   "id": "MCQ-35",
+   "page": 13,
+   "prompt": "<p>Which statement about cell stages is best?</p>",
+   "choices": [
+    "No measurement or boundary condition is needed.",
+    "The same isolated parcel rises and falls without exchange.",
+    "A mature cell can contain strong updraft and precipitation-driven downdraft simultaneously.",
+    "The quantity is zero under every atmospheric condition."
+   ]
+  },
+  {
+   "id": "MCQ-36",
+   "page": 13,
+   "prompt": "<p>Which reasoning test best follows from this claim: A mature cell can contain strong updraft and precipitation-driven downdraft simultaneously.</p>",
+   "choices": [
+    "Replace every local value by the same global average.",
+    "Ignore sign, scale, and instrument disturbance.",
+    "Track distinct mixed air masses through time.",
+    "The same isolated parcel rises and falls without exchange."
+   ]
+  },
+  {
+   "id": "MCQ-37",
+   "page": 14,
+   "prompt": "<p>Which statement about charge layers is best?</p>",
+   "choices": [
+    "All storm charge occupies one thin layer.",
+    "The quantity is zero under every atmospheric condition.",
+    "No measurement or boundary condition is needed.",
+    "Common mature storms have main positive charge aloft and main negative charge lower down."
+   ]
+  },
+  {
+   "id": "MCQ-38",
+   "page": 14,
+   "prompt": "<p>Which reasoning test best follows from this claim: Common mature storms have main positive charge aloft and main negative charge lower down.</p>",
+   "choices": [
+    "All storm charge occupies one thin layer.",
+    "Replace every local value by the same global average.",
+    "A viable model must reproduce sign and height.",
+    "Ignore sign, scale, and instrument disturbance."
+   ]
+  },
+  {
+   "id": "MCQ-39",
+   "page": 14,
+   "prompt": "<p>Which statement about recharge current is best?</p>",
+   "choices": [
+    "The quantity is zero under every atmospheric condition.",
+    "No measurement or boundary condition is needed.",
+    "Charge rebuilt over a measured recovery time implies ampere-scale storm current.",
+    "Recovery time is exactly the next-stroke interval."
+   ]
+  },
+  {
+   "id": "MCQ-40",
+   "page": 14,
+   "prompt": "<p>Which reasoning test best follows from this claim: Charge rebuilt over a measured recovery time implies ampere-scale storm current.</p>",
+   "choices": [
+    "Replace every local value by the same global average.",
+    "Ignore sign, scale, and instrument disturbance.",
+    "Estimate <i>I~Δ Q/Δ t</i>.",
+    "Recovery time is exactly the next-stroke interval."
+   ]
+  },
+  {
+   "id": "MCQ-41",
+   "page": 15,
+   "prompt": "<p>Which statement about polarization is best?</p>",
+   "choices": [
+    "Polarization proves one complete storm theory.",
+    "A field polarizes a hydrometeor before selective ion capture.",
+    "The quantity is zero under every atmospheric condition.",
+    "No measurement or boundary condition is needed."
+   ]
+  },
+  {
+   "id": "MCQ-42",
+   "page": 15,
+   "prompt": "<p>Which reasoning test best follows from this claim: A field polarizes a hydrometeor before selective ion capture.</p>",
+   "choices": [
+    "Replace every local value by the same global average.",
+    "Induced poles plus relative airflow can bias attachment.",
+    "Ignore sign, scale, and instrument disturbance.",
+    "Polarization proves one complete storm theory."
+   ]
+  },
+  {
+   "id": "MCQ-43",
+   "page": 15,
+   "prompt": "<p>Which statement about theory testing is best?</p>",
+   "choices": [
+    "A plausible sketch needs no current budget.",
+    "No measurement or boundary condition is needed.",
+    "The quantity is zero under every atmospheric condition.",
+    "Charge-separation models must match sign, rate, phase, altitude, and particle physics."
+   ]
+  },
+  {
+   "id": "MCQ-44",
+   "page": 15,
+   "prompt": "<p>Which reasoning test best follows from this claim: Charge-separation models must match sign, rate, phase, altitude, and particle physics.</p>",
+   "choices": [
+    "Use multiple independent discriminants.",
+    "Replace every local value by the same global average.",
+    "A plausible sketch needs no current budget.",
+    "Ignore sign, scale, and instrument disturbance."
+   ]
+  },
+  {
+   "id": "MCQ-45",
+   "page": 15,
+   "prompt": "<p>Which statement about stepped leader is best?</p>",
+   "choices": [
+    "The quantity is zero under every atmospheric condition.",
+    "A faint stepped leader prepares an ionized path downward.",
+    "The bright return stroke occurs first.",
+    "No measurement or boundary condition is needed."
+   ]
+  },
+  {
+   "id": "MCQ-46",
+   "page": 16,
+   "prompt": "<p>Which reasoning test best follows from this claim: A faint stepped leader prepares an ionized path downward.</p>",
+   "choices": [
+    "The bright return stroke occurs first.",
+    "Ignore sign, scale, and instrument disturbance.",
+    "Replace every local value by the same global average.",
+    "Distinguish channel formation from the main current pulse."
+   ]
+  },
+  {
+   "id": "MCQ-47",
+   "page": 16,
+   "prompt": "<p>Which statement about return stroke is best?</p>",
+   "choices": [
+    "No measurement or boundary condition is needed.",
+    "Negative charge is launched upward from Earth.",
+    "The quantity is zero under every atmospheric condition.",
+    "After attachment the bright return-stroke front propagates upward."
+   ]
+  },
+  {
+   "id": "MCQ-48",
+   "page": 16,
+   "prompt": "<p>Which reasoning test best follows from this claim: After attachment the bright return-stroke front propagates upward.</p>",
+   "choices": [
+    "Negative charge is launched upward from Earth.",
+    "Track channel luminosity rather than individual electron travel.",
+    "Ignore sign, scale, and instrument disturbance.",
+    "Replace every local value by the same global average."
+   ]
+  },
+  {
+   "id": "MCQ-49",
+   "page": 16,
+   "prompt": "<p>Which statement about repeated strokes is best?</p>",
+   "choices": [
+    "The quantity is zero under every atmospheric condition.",
+    "One visible channel always means one pulse.",
+    "No measurement or boundary condition is needed.",
+    "Residual ionization allows dart leaders and repeated return strokes along an old path."
+   ]
+  },
+  {
+   "id": "MCQ-50",
+   "page": 17,
+   "prompt": "<p>Which reasoning test best follows from this claim: Residual ionization allows dart leaders and repeated return strokes along an old path.</p>",
+   "choices": [
+    "Ignore sign, scale, and instrument disturbance.",
+    "Treat a flash as several leader-return pairs.",
+    "Replace every local value by the same global average.",
+    "One visible channel always means one pulse."
+   ]
+  },
+  {
+   "id": "FRQ-01",
+   "page": 17,
+   "title": "Fair-weather field, potential, and sign",
+   "prompt": "<p><b>(a) (3 points)</b> Explain the physical question \"What does an upward increase of atmospheric potential say about the electric field and Earth's surface charge?\" and identify the directly measurable quantity.</p><p><b>(b) (3 points)</b> Derive or justify the governing relation for this model from the relevant electrostatic, transport, thermodynamic, or timing principle.</p><p><b>(c) (3 points)</b> Use the chapter evidence to predict how the observed response changes when one controlling input is increased, and state a sign or scaling check.</p><p><b>(d) (3 points)</b> Audit the model's main limitation and propose a measurement that would distinguish it from a plausible alternative.</p>"
+  },
+  {
+   "id": "FRQ-02",
+   "page": 17,
+   "title": "Why a grounded person does not span the undisturbed air voltage",
+   "prompt": "<p><b>(a) (3 points)</b> Explain the physical question \"Why does an upright person not simply acquire the undisturbed potential difference between head and feet?\" and identify the directly measurable quantity.</p><p><b>(b) (3 points)</b> Derive or justify the governing relation for this model from the relevant electrostatic, transport, thermodynamic, or timing principle.</p><p><b>(c) (3 points)</b> Use the chapter evidence to predict how the observed response changes when one controlling input is increased, and state a sign or scaling check.</p><p><b>(d) (3 points)</b> Audit the model's main limitation and propose a measurement that would distinguish it from a plausible alternative.</p>"
+  },
+  {
+   "id": "FRQ-03",
+   "page": 18,
+   "title": "Measuring a field that the instrument perturbs",
+   "prompt": "<p><b>(a) (3 points)</b> Explain the physical question \"How can atmospheric potential gradient be measured without mistaking induced charge for the ambient field?\" and identify the directly measurable quantity.</p><p><b>(b) (3 points)</b> Derive or justify the governing relation for this model from the relevant electrostatic, transport, thermodynamic, or timing principle.</p><p><b>(c) (3 points)</b> Use the chapter evidence to predict how the observed response changes when one controlling input is increased, and state a sign or scaling check.</p><p><b>(d) (3 points)</b> Audit the model's main limitation and propose a measurement that would distinguish it from a plausible alternative.</p>"
+  },
+  {
+   "id": "FRQ-04",
+   "page": 18,
+   "title": "Vertical profile and ionospheric potential",
+   "prompt": "<p><b>(a) (3 points)</b> Explain the physical question \"Why does the field weaken with altitude while potential continues to rise?\" and identify the directly measurable quantity.</p><p><b>(b) (3 points)</b> Derive or justify the governing relation for this model from the relevant electrostatic, transport, thermodynamic, or timing principle.</p><p><b>(c) (3 points)</b> Use the chapter evidence to predict how the observed response changes when one controlling input is increased, and state a sign or scaling check.</p><p><b>(d) (3 points)</b> Audit the model's main limitation and propose a measurement that would distinguish it from a plausible alternative.</p>"
+  },
+  {
+   "id": "FRQ-05",
+   "page": 18,
+   "title": "Atmospheric Ohm's law",
+   "prompt": "<p><b>(a) (3 points)</b> Explain the physical question \"How can poorly conducting air carry a persistent current?\" and identify the directly measurable quantity.</p><p><b>(b) (3 points)</b> Derive or justify the governing relation for this model from the relevant electrostatic, transport, thermodynamic, or timing principle.</p><p><b>(c) (3 points)</b> Use the chapter evidence to predict how the observed response changes when one controlling input is increased, and state a sign or scaling check.</p><p><b>(d) (3 points)</b> Audit the model's main limitation and propose a measurement that would distinguish it from a plausible alternative.</p>"
+  },
+  {
+   "id": "FRQ-06",
+   "page": 18,
+   "title": "Ion production and cosmic-ray evidence",
+   "prompt": "<p><b>(a) (3 points)</b> Explain the physical question \"What observation showed that ground radioactivity could not be the only source of atmospheric ions?\" and identify the directly measurable quantity.</p><p><b>(b) (3 points)</b> Derive or justify the governing relation for this model from the relevant electrostatic, transport, thermodynamic, or timing principle.</p><p><b>(c) (3 points)</b> Use the chapter evidence to predict how the observed response changes when one controlling input is increased, and state a sign or scaling check.</p><p><b>(d) (3 points)</b> Audit the model's main limitation and propose a measurement that would distinguish it from a plausible alternative.</p>"
+  },
+  {
+   "id": "FRQ-07",
+   "page": 19,
+   "title": "Small ions, aerosol attachment, and mobility",
+   "prompt": "<p><b>(a) (3 points)</b> Explain the physical question \"Why can dirty air have lower electrical conductivity even when it contains many charged particles?\" and identify the directly measurable quantity.</p><p><b>(b) (3 points)</b> Derive or justify the governing relation for this model from the relevant electrostatic, transport, thermodynamic, or timing principle.</p><p><b>(c) (3 points)</b> Use the chapter evidence to predict how the observed response changes when one controlling input is increased, and state a sign or scaling check.</p><p><b>(d) (3 points)</b> Audit the model's main limitation and propose a measurement that would distinguish it from a plausible alternative.</p>"
+  },
+  {
+   "id": "FRQ-08",
+   "page": 19,
+   "title": "Altitude, mean free path, and conductivity",
+   "prompt": "<p><b>(a) (3 points)</b> Explain the physical question \"Why does atmospheric conductivity generally rise strongly with altitude?\" and identify the directly measurable quantity.</p><p><b>(b) (3 points)</b> Derive or justify the governing relation for this model from the relevant electrostatic, transport, thermodynamic, or timing principle.</p><p><b>(c) (3 points)</b> Use the chapter evidence to predict how the observed response changes when one controlling input is increased, and state a sign or scaling check.</p><p><b>(d) (3 points)</b> Audit the model's main limitation and propose a measurement that would distinguish it from a plausible alternative.</p>"
+  },
+  {
+   "id": "FRQ-09",
+   "page": 19,
+   "title": "From tiny current density to global power",
+   "prompt": "<p><b>(a) (3 points)</b> Explain the physical question \"How can a minuscule current per square meter add to a large global current?\" and identify the directly measurable quantity.</p><p><b>(b) (3 points)</b> Derive or justify the governing relation for this model from the relevant electrostatic, transport, thermodynamic, or timing principle.</p><p><b>(c) (3 points)</b> Use the chapter evidence to predict how the observed response changes when one controlling input is increased, and state a sign or scaling check.</p><p><b>(d) (3 points)</b> Audit the model's main limitation and propose a measurement that would distinguish it from a plausible alternative.</p>"
+  },
+  {
+   "id": "FRQ-10",
+   "page": 19,
+   "title": "The global electric circuit",
+   "prompt": "<p><b>(a) (3 points)</b> Explain the physical question \"What closes the fair-weather current loop?\" and identify the directly measurable quantity.</p><p><b>(b) (3 points)</b> Derive or justify the governing relation for this model from the relevant electrostatic, transport, thermodynamic, or timing principle.</p><p><b>(c) (3 points)</b> Use the chapter evidence to predict how the observed response changes when one controlling input is increased, and state a sign or scaling check.</p><p><b>(d) (3 points)</b> Audit the model's main limitation and propose a measurement that would distinguish it from a plausible alternative.</p>"
+  },
+  {
+   "id": "FRQ-11",
+   "page": 20,
+   "title": "Universal time as evidence for a shared upper node",
+   "prompt": "<p><b>(a) (3 points)</b> Explain the physical question \"Why is a daily variation synchronized by universal rather than local time revealing?\" and identify the directly measurable quantity.</p><p><b>(b) (3 points)</b> Derive or justify the governing relation for this model from the relevant electrostatic, transport, thermodynamic, or timing principle.</p><p><b>(c) (3 points)</b> Use the chapter evidence to predict how the observed response changes when one controlling input is increased, and state a sign or scaling check.</p><p><b>(d) (3 points)</b> Audit the model's main limitation and propose a measurement that would distinguish it from a plausible alternative.</p>"
+  },
+  {
+   "id": "FRQ-12",
+   "page": 20,
+   "title": "Dry adiabatic stability",
+   "prompt": "<p><b>(a) (3 points)</b> Explain the physical question \"Why can warm air below colder air remain mechanically stable?\" and identify the directly measurable quantity.</p><p><b>(b) (3 points)</b> Derive or justify the governing relation for this model from the relevant electrostatic, transport, thermodynamic, or timing principle.</p><p><b>(c) (3 points)</b> Use the chapter evidence to predict how the observed response changes when one controlling input is increased, and state a sign or scaling check.</p><p><b>(d) (3 points)</b> Audit the model's main limitation and propose a measurement that would distinguish it from a plausible alternative.</p>"
+  },
+  {
+   "id": "FRQ-13",
+   "page": 20,
+   "title": "Moist convection and latent heat",
+   "prompt": "<p><b>(a) (3 points)</b> Explain the physical question \"Why can saturated rising air remain buoyant to great altitude?\" and identify the directly measurable quantity.</p><p><b>(b) (3 points)</b> Derive or justify the governing relation for this model from the relevant electrostatic, transport, thermodynamic, or timing principle.</p><p><b>(c) (3 points)</b> Use the chapter evidence to predict how the observed response changes when one controlling input is increased, and state a sign or scaling check.</p><p><b>(d) (3 points)</b> Audit the model's main limitation and propose a measurement that would distinguish it from a plausible alternative.</p>"
+  },
+  {
+   "id": "FRQ-14",
+   "page": 21,
+   "title": "Entrainment corrects the isolated-parcel picture",
+   "prompt": "<p><b>(a) (3 points)</b> Explain the physical question \"Why are real cloud updraft temperatures lower than a simple moist-adiabatic prediction?\" and identify the directly measurable quantity.</p><p><b>(b) (3 points)</b> Derive or justify the governing relation for this model from the relevant electrostatic, transport, thermodynamic, or timing principle.</p><p><b>(c) (3 points)</b> Use the chapter evidence to predict how the observed response changes when one controlling input is increased, and state a sign or scaling check.</p><p><b>(d) (3 points)</b> Audit the model's main limitation and propose a measurement that would distinguish it from a plausible alternative.</p>"
+  },
+  {
+   "id": "FRQ-15",
+   "page": 21,
+   "title": "Storm-cell life cycle",
+   "prompt": "<p><b>(a) (3 points)</b> Explain the physical question \"How do updraft, ice growth, precipitation, downdraft, and anvil stage fit one evolving cell?\" and identify the directly measurable quantity.</p><p><b>(b) (3 points)</b> Derive or justify the governing relation for this model from the relevant electrostatic, transport, thermodynamic, or timing principle.</p><p><b>(c) (3 points)</b> Use the chapter evidence to predict how the observed response changes when one controlling input is increased, and state a sign or scaling check.</p><p><b>(d) (3 points)</b> Audit the model's main limitation and propose a measurement that would distinguish it from a plausible alternative.</p>"
+  },
+  {
+   "id": "FRQ-16",
+   "page": 21,
+   "title": "Observed cloud charge layers and generator current",
+   "prompt": "<p><b>(a) (3 points)</b> Explain the physical question \"What charge structure must a viable storm generator reproduce?\" and identify the directly measurable quantity.</p><p><b>(b) (3 points)</b> Derive or justify the governing relation for this model from the relevant electrostatic, transport, thermodynamic, or timing principle.</p><p><b>(c) (3 points)</b> Use the chapter evidence to predict how the observed response changes when one controlling input is increased, and state a sign or scaling check.</p><p><b>(d) (3 points)</b> Audit the model's main limitation and propose a measurement that would distinguish it from a plausible alternative.</p>"
+  },
+  {
+   "id": "FRQ-17",
+   "page": 21,
+   "title": "Polarized hydrometeors and selective capture",
+   "prompt": "<p><b>(a) (3 points)</b> Explain the physical question \"How can a pre-existing field bias which ions a falling particle collects?\" and identify the directly measurable quantity.</p><p><b>(b) (3 points)</b> Derive or justify the governing relation for this model from the relevant electrostatic, transport, thermodynamic, or timing principle.</p><p><b>(c) (3 points)</b> Use the chapter evidence to predict how the observed response changes when one controlling input is increased, and state a sign or scaling check.</p><p><b>(d) (3 points)</b> Audit the model's main limitation and propose a measurement that would distinguish it from a plausible alternative.</p>"
+  },
+  {
+   "id": "FRQ-18",
+   "page": 22,
+   "title": "How to judge charge-separation theories",
+   "prompt": "<p><b>(a) (3 points)</b> Explain the physical question \"What turns a qualitative story into a testable storm-electrification model?\" and identify the directly measurable quantity.</p><p><b>(b) (3 points)</b> Derive or justify the governing relation for this model from the relevant electrostatic, transport, thermodynamic, or timing principle.</p><p><b>(c) (3 points)</b> Use the chapter evidence to predict how the observed response changes when one controlling input is increased, and state a sign or scaling check.</p><p><b>(d) (3 points)</b> Audit the model's main limitation and propose a measurement that would distinguish it from a plausible alternative.</p>"
+  },
+  {
+   "id": "FRQ-19",
+   "page": 22,
+   "title": "Stepped leader and channel preparation",
+   "prompt": "<p><b>(a) (3 points)</b> Explain the physical question \"What happens before the bright cloud-to-ground return stroke?\" and identify the directly measurable quantity.</p><p><b>(b) (3 points)</b> Derive or justify the governing relation for this model from the relevant electrostatic, transport, thermodynamic, or timing principle.</p><p><b>(c) (3 points)</b> Use the chapter evidence to predict how the observed response changes when one controlling input is increased, and state a sign or scaling check.</p><p><b>(d) (3 points)</b> Audit the model's main limitation and propose a measurement that would distinguish it from a plausible alternative.</p>"
+  },
+  {
+   "id": "FRQ-20",
+   "page": 22,
+   "title": "Return stroke, current, and thunder",
+   "prompt": "<p><b>(a) (3 points)</b> Explain the physical question \"Why does the brightest motion appear to travel upward after ground connection?\" and identify the directly measurable quantity.</p><p><b>(b) (3 points)</b> Derive or justify the governing relation for this model from the relevant electrostatic, transport, thermodynamic, or timing principle.</p><p><b>(c) (3 points)</b> Use the chapter evidence to predict how the observed response changes when one controlling input is increased, and state a sign or scaling check.</p><p><b>(d) (3 points)</b> Audit the model's main limitation and propose a measurement that would distinguish it from a plausible alternative.</p>"
+  }
+ ]
+});

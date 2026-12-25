@@ -1,0 +1,674 @@
+Feynman.add('1-45', 'practice', {
+ "questions": [
+  {
+   "id": "MCQ-01",
+   "page": 4,
+   "prompt": "<p>For <i>f(x,y)=x<sup>2</sup>y+3y</i>, what is <i>(∂ f/∂ x)<sub>y</sub></i>?</p>",
+   "choices": [
+    "<i>x<sup>2</sup>+3</i>",
+    "<i>2xy+3</i>",
+    "<i>2xy</i>",
+    "<i>2x+3y</i>"
+   ]
+  },
+  {
+   "id": "MCQ-02",
+   "page": 4,
+   "prompt": "<p>At a state, <i>df=4 dx-2 dy</i>. If <i>dx=0.30</i> and <i>dy=-0.20</i>, the linear estimate of <i>df</i> is</p>",
+   "choices": [
+    "<i>0.80</i>",
+    "<i>1.60</i>",
+    "<i>-0.80</i>",
+    "<i>-1.60</i>"
+   ]
+  },
+  {
+   "id": "MCQ-03",
+   "page": 4,
+   "prompt": "<p>For a simple compressible system, which equality defines the constant-volume heat capacity in this chapter?</p>",
+   "choices": [
+    "<i>C<sub>V</sub>=(∂ P/∂ T)<sub>V</sub></i>",
+    "<i>C<sub>V</sub>=(∂ H/∂ T)<sub>P</sub></i>",
+    "<i>C<sub>V</sub>=(∂ U/∂ V)<sub>T</sub></i>",
+    "<i>C<sub>V</sub>=(∂ U/∂ T)<sub>V</sub></i>"
+   ]
+  },
+  {
+   "id": "MCQ-04",
+   "page": 4,
+   "prompt": "<p>For an ideal gas, the identity <i>(∂ U/∂ V)<sub>T</sub>=T(∂ P/∂ T)<sub>V</sub>-P</i> gives</p>",
+   "choices": [
+    "<i>(∂ U/∂ V)<sub>T</sub>=0</i>",
+    "<i>(∂ U/∂ V)<sub>T</sub>=P</i>",
+    "<i>(∂ U/∂ V)<sub>T</sub>=-P</i>",
+    "<i>(∂ U/∂ V)<sub>T</sub>=RT</i>"
+   ]
+  },
+  {
+   "id": "MCQ-05",
+   "page": 5,
+   "prompt": "<p>One mole obeys <i>P=RT/(V-b)-a/V<sup>2</sup></i>. What does the thermodynamic identity imply?</p>",
+   "choices": [
+    "<i>(∂ U/∂ V)<sub>T</sub>=-a/V<sup>2</sup></i>",
+    "<i>(∂ U/∂ V)<sub>T</sub>=RT/(V-b)</i>",
+    "<i>(∂ U/∂ V)<sub>T</sub>=a/V<sup>2</sup></i>",
+    "<i>(∂ U/∂ V)<sub>T</sub>=bP/V</i>"
+   ]
+  },
+  {
+   "id": "MCQ-06",
+   "page": 5,
+   "prompt": "<p>During a reversible isothermal change, the heat required per small volume increase is</p>",
+   "choices": [
+    "<i>-P dV</i>",
+    "<i>T(∂ P/∂ T)<sub>V</sub>dV</i>",
+    "<i>C<sub>V</sub>dT</i>",
+    "<i>(∂ U/∂ V)<sub>T</sub>dT</i>"
+   ]
+  },
+  {
+   "id": "MCQ-07",
+   "page": 5,
+   "prompt": "<p>What are the dimensions of <i>T(∂ P/∂ T)<sub>V</sub></i>?</p>",
+   "choices": [
+    "energy",
+    "energy per temperature",
+    "volume per temperature",
+    "pressure"
+   ]
+  },
+  {
+   "id": "MCQ-08",
+   "page": 5,
+   "prompt": "<p>For a smooth state function <i>f(x,y)</i>, which statement is generally valid where the required derivatives are continuous?</p>",
+   "choices": [
+    "<i>∂<sup>2</sup>f/∂ x∂ y=∂<sup>2</sup>f/∂ y∂ x</i>",
+    "<i>(∂ f/∂ x)<sub>y</sub>=(∂ f/∂ y)<sub>x</sub></i>",
+    "<i>df=0</i> on every path",
+    "<i>f</i> must be linear"
+   ]
+  },
+  {
+   "id": "MCQ-09",
+   "page": 5,
+   "prompt": "<p>Which quantity is path dependent rather than a state function?</p>",
+   "choices": [
+    "internal energy <i>U</i>",
+    "heat transferred <i>Q</i>",
+    "enthalpy <i>H</i>",
+    "entropy <i>S</i>"
+   ]
+  },
+  {
+   "id": "MCQ-10",
+   "page": 6,
+   "prompt": "<p>In the infinitesimal Carnot construction, the area of the narrow pressure-volume loop is approximately</p>",
+   "choices": [
+    "<i>P dT</i>",
+    "<i>T dV</i>",
+    "<i>dP dV</i>",
+    "<i>C<sub>V</sub> dT</i>"
+   ]
+  },
+  {
+   "id": "MCQ-11",
+   "page": 6,
+   "prompt": "<p>For a band with positive <i>(∂ F/∂ T)<sub>L</sub></i>, reversible isothermal extension <i>dL&gt;0</i> gives heat entering the band that is</p>",
+   "choices": [
+    "negative",
+    "positive",
+    "zero for every band",
+    "equal to <i>F dL</i>"
+   ]
+  },
+  {
+   "id": "MCQ-12",
+   "page": 6,
+   "prompt": "<p>At <i>300 K</i>, <i>(∂ F/∂ T)<sub>L</sub>=0.020 N K<sup>−1</sup></i>, and a band lengthens isothermally by <i>0.050 m</i>. Its heat input is</p>",
+   "choices": [
+    "<i>+0.30 J</i>",
+    "<i>-6.0 J</i>",
+    "<i>+6.0 J</i>",
+    "<i>-0.30 J</i>"
+   ]
+  },
+  {
+   "id": "MCQ-13",
+   "page": 6,
+   "prompt": "<p>Enthalpy is defined as</p>",
+   "choices": [
+    "<i>H=U-PV</i>",
+    "<i>H=U+PV</i>",
+    "<i>H=TS-U</i>",
+    "<i>H=Q+W</i>"
+   ]
+  },
+  {
+   "id": "MCQ-14",
+   "page": 6,
+   "prompt": "<p>A closed simple system undergoes a constant-pressure process with only pressure-volume work. Under the usual equilibrium assumptions, its heat input equals</p>",
+   "choices": [
+    "<i>Δ U</i> always",
+    "<i>-Δ H</i>",
+    "<i>Δ H</i>",
+    "<i>PΔ V-Δ U</i>"
+   ]
+  },
+  {
+   "id": "MCQ-15",
+   "page": 7,
+   "prompt": "<p>For an ideal gas, <i>(∂ H/∂ P)<sub>T</sub></i> is</p>",
+   "choices": [
+    "zero",
+    "<i>V</i>",
+    "<i>-V</i>",
+    "<i>RT/P<sup>2</sup></i>"
+   ]
+  },
+  {
+   "id": "MCQ-16",
+   "page": 7,
+   "prompt": "<p>A reversible cell has <i>E=1.20 V</i>, <i>(∂ E/∂ T)<sub>Z</sub>=-5.0×10<sup>−4</sup> V K<sup>−1</sup></i>, and <i>T=300 K</i>. Using the chapter's mapping, <i>(∂ U/∂ Z)<sub>T</sub></i> is</p>",
+   "choices": [
+    "<i>+1.35 J C<sup>−1</sup></i>",
+    "<i>+1.05 J C<sup>−1</sup></i>",
+    "<i>-1.05 J C<sup>−1</sup></i>",
+    "<i>-1.35 J C<sup>−1</sup></i>"
+   ]
+  },
+  {
+   "id": "MCQ-17",
+   "page": 7,
+   "prompt": "<p>The agreement between ideal-gas kinetic temperature and thermodynamic absolute temperature means that</p>",
+   "choices": [
+    "temperature is defined only by mercury thermometers",
+    "all gases are ideal",
+    "the two scales are proportional and their units can be chosen to coincide",
+    "Celsius zero is absolute zero"
+   ]
+  },
+  {
+   "id": "MCQ-18",
+   "page": 7,
+   "prompt": "<p>Why must kelvin rather than Celsius be used in <i>P<sub>2</sub>/P<sub>1</sub>=T<sub>2</sub>/T<sub>1</sub></i> for a constant-volume ideal gas?</p>",
+   "choices": [
+    "Kelvin has smaller degrees",
+    "temperature ratios require a scale with a physical zero",
+    "Celsius cannot measure negative values",
+    "pressure is defined in kelvin"
+   ]
+  },
+  {
+   "id": "MCQ-19",
+   "page": 7,
+   "prompt": "<p>In a generalized work pair <i>A dB</i> written as work done on the system, the safest way to determine its sign is to</p>",
+   "choices": [
+    "always replace <i>A</i> with pressure",
+    "copy the previous formula's sign",
+    "ignore the system boundary",
+    "track the direction of mechanical energy across the chosen boundary"
+   ]
+  },
+  {
+   "id": "MCQ-20",
+   "page": 8,
+   "prompt": "<p>Why may a very slow rubber-band experiment still be irreversible?</p>",
+   "choices": [
+    "hysteresis or internal friction may still generate entropy",
+    "slow motion always violates the first law",
+    "temperature becomes undefined",
+    "length ceases to be a state variable"
+   ]
+  },
+  {
+   "id": "MCQ-21",
+   "page": 8,
+   "prompt": "<p>On a subcritical pressure-volume isotherm of a pure condensable substance, the flat segment represents</p>",
+   "choices": [
+    "an ideal gas at all volumes",
+    "a forbidden state",
+    "liquid-vapor coexistence at fixed saturation pressure",
+    "a region of zero internal energy"
+   ]
+  },
+  {
+   "id": "MCQ-22",
+   "page": 8,
+   "prompt": "<p>The dimensions of <i>L/[T(V<sub>G</sub>-V<sub>L</sub>)]</i> are</p>",
+   "choices": [
+    "joules",
+    "pressure per temperature",
+    "volume per pressure",
+    "entropy per volume"
+   ]
+  },
+  {
+   "id": "MCQ-23",
+   "page": 8,
+   "prompt": "<p>Using <i>L=40.7 kJ mol<sup>−1</sup></i>, <i>T=373 K</i>, and <i>V<sub>G</sub>-V<sub>L</sub>=0.0306 m<sup>3</sup> mol<sup>−1</sup></i>, the vapor-pressure slope is closest to</p>",
+   "choices": [
+    "<i>0.0036 Pa K<sup>−1</sup></i>",
+    "<i>36 Pa K<sup>−1</sup></i>",
+    "<i>3.6×10<sup>6</sup> Pa K<sup>−1</sup></i>",
+    "<i>3.6×10<sup>3</sup> Pa K<sup>−1</sup></i>"
+   ]
+  },
+  {
+   "id": "MCQ-24",
+   "page": 8,
+   "prompt": "<p>For constant molar latent heat, the integrated ideal-vapor approximation is</p>",
+   "choices": [
+    "<i>ln(P<sub>2</sub>/P<sub>1</sub>)=-(L/R)(1/T<sub>2</sub>-1/T<sub>1</sub>)</i>",
+    "<i>P<sub>2</sub>-P<sub>1</sub>=L(T<sub>2</sub>-T<sub>1</sub>)/R</i>",
+    "<i>ln(P<sub>2</sub>/P<sub>1</sub>)=-(R/L)(T<sub>2</sub>-T<sub>1</sub>)</i>",
+    "<i>P<sub>2</sub>/P<sub>1</sub>=T<sub>2</sub>/T<sub>1</sub></i>"
+   ]
+  },
+  {
+   "id": "MCQ-25",
+   "page": 9,
+   "prompt": "<p>A graph of <i>ln P<sub>sat</sub></i> versus <i>1/T</i> has approximate slope</p>",
+   "choices": [
+    "<i>+L/R</i>",
+    "<i>+R/L</i>",
+    "<i>-L/R</i>",
+    "<i>-R/L</i>"
+   ]
+  },
+  {
+   "id": "MCQ-26",
+   "page": 9,
+   "prompt": "<p>Why is the vaporization latent heat at constant pressure an enthalpy difference?</p>",
+   "choices": [
+    "pressure is zero",
+    "volume never changes",
+    "internal energy is not conserved",
+    "the supplied heat covers both internal-energy increase and expansion work"
+   ]
+  },
+  {
+   "id": "MCQ-27",
+   "page": 9,
+   "prompt": "<p>Near ordinary pressure, the melting curve of ice has negative slope mainly because</p>",
+   "choices": [
+    "fusion latent heat is negative",
+    "liquid water has smaller molar volume than ice",
+    "absolute temperature is negative",
+    "ice has zero entropy"
+   ]
+  },
+  {
+   "id": "MCQ-28",
+   "page": 9,
+   "prompt": "<p>If the named phase transition is reversed, what happens to the Clapeyron slope?</p>",
+   "choices": [
+    "it is unchanged because both <i>L</i> and <i>Δ V</i> reverse sign",
+    "it always becomes negative",
+    "it doubles",
+    "it becomes zero"
+   ]
+  },
+  {
+   "id": "MCQ-29",
+   "page": 9,
+   "prompt": "<p>Why should the constant-<i>L</i>, ideal-vapor integration be treated cautiously near the critical point?</p>",
+   "choices": [
+    "kelvin is invalid there",
+    "pressure must be zero",
+    "the first law fails",
+    "latent heat and the phase-volume difference change strongly and vanish at criticality"
+   ]
+  },
+  {
+   "id": "MCQ-30",
+   "page": 10,
+   "prompt": "<p>At <i>T=400 K</i>, <i>dP/dT=2.0×10<sup>5</sup> Pa K<sup>−1</sup></i>, and <i>Δ V=1.5×10<sup>−4</sup> m<sup>3</sup> mol<sup>−1</sup></i>. The latent heat is</p>",
+   "choices": [
+    "<i>12 J mol<sup>−1</sup></i>",
+    "<i>120 J mol<sup>−1</sup></i>",
+    "<i>12 kJ mol<sup>−1</sup></i>",
+    "<i>120 kJ mol<sup>−1</sup></i>"
+   ]
+  },
+  {
+   "id": "MCQ-31",
+   "page": 10,
+   "prompt": "<p>Which assumption permits <i>V<sub>G</sub>-V<sub>L</sub>≈ RT/P</i> per mole?</p>",
+   "choices": [
+    "the liquid is an ideal gas",
+    "the vapor is ideal and its volume greatly exceeds the liquid volume",
+    "latent heat is zero",
+    "the two phase volumes are equal"
+   ]
+  },
+  {
+   "id": "MCQ-32",
+   "page": 10,
+   "prompt": "<p>Which statement best compares thermodynamics with a microscopic kinetic model?</p>",
+   "choices": [
+    "thermodynamics gives exact relations within its assumptions, while a good microscopic model can supply mechanisms and constants",
+    "thermodynamics always gives every integration constant",
+    "microscopic models need not obey the second law",
+    "the two approaches can never be compared"
+   ]
+  },
+  {
+   "id": "MCQ-33",
+   "page": 10,
+   "prompt": "<p>Why does increasing external pressure usually raise a liquid's boiling temperature?</p>",
+   "choices": [
+    "latent heat becomes negative",
+    "vapor becomes denser than liquid",
+    "the positive-slope coexistence curve requires higher temperature for higher saturation pressure",
+    "the gas constant increases"
+   ]
+  },
+  {
+   "id": "MCQ-34",
+   "page": 10,
+   "prompt": "<p>For a substance that expands on melting and has positive fusion latent heat, increasing pressure generally</p>",
+   "choices": [
+    "lowers the melting temperature",
+    "has no effect",
+    "makes absolute temperature negative",
+    "raises the melting temperature"
+   ]
+  },
+  {
+   "id": "MCQ-35",
+   "page": 11,
+   "prompt": "<p>During liquid-vapor coexistence at equilibrium in a closed cylinder, which quantity changes as the piston moves along the plateau?</p>",
+   "choices": [
+    "the fraction of material in each phase",
+    "the fixed temperature",
+    "the saturation pressure",
+    "the chemical identity"
+   ]
+  },
+  {
+   "id": "MCQ-36",
+   "page": 11,
+   "prompt": "<p>For isotropic equilibrium radiation with energy density <i>u</i>, the pressure is</p>",
+   "choices": [
+    "<i>u</i>",
+    "<i>u/3</i>",
+    "<i>3u</i>",
+    "<i>u/c</i>"
+   ]
+  },
+  {
+   "id": "MCQ-37",
+   "page": 11,
+   "prompt": "<p>If a blackbody's absolute temperature doubles, its gross emitted flux is multiplied by</p>",
+   "choices": [
+    "2",
+    "4",
+    "8",
+    "16"
+   ]
+  },
+  {
+   "id": "MCQ-38",
+   "page": 11,
+   "prompt": "<p>A radiation-filled cavity doubles its volume while temperature remains fixed. Its equilibrium energy density</p>",
+   "choices": [
+    "doubles",
+    "halves",
+    "remains unchanged",
+    "becomes zero"
+   ]
+  },
+  {
+   "id": "MCQ-39",
+   "page": 11,
+   "prompt": "<p>The outward energy flux through a small hole in an isotropic radiation cavity is</p>",
+   "choices": [
+    "<i>cu/4</i>",
+    "<i>cu</i>",
+    "<i>u/(4c)</i>",
+    "<i>4cu</i>"
+   ]
+  },
+  {
+   "id": "MCQ-40",
+   "page": 12,
+   "prompt": "<p>A black surface at <i>500 K</i> faces large surroundings at the same temperature. Its net radiative flux is</p>",
+   "choices": [
+    "<i>σ(500)<sup>4</sup></i>",
+    "zero",
+    "<i>-σ(500)<sup>4</sup></i>",
+    "undefined"
+   ]
+  },
+  {
+   "id": "MCQ-41",
+   "page": 12,
+   "prompt": "<p>Why does thermodynamics alone not determine the numerical value of the Stefan-Boltzmann constant?</p>",
+   "choices": [
+    "the fourth-power law is false",
+    "radiation has no energy",
+    "the macroscopic differential equation leaves a multiplicative integration constant",
+    "pressure cannot be measured"
+   ]
+  },
+  {
+   "id": "MCQ-42",
+   "page": 12,
+   "prompt": "<p>In the Planck integral, substituting <i>x=</i>ℏ<i>ω/(kT)</i> primarily serves to</p>",
+   "choices": [
+    "separate the <i>T<sup>4</sup></i> factor from a universal dimensionless integral",
+    "make light classical",
+    "remove the speed of light from physics",
+    "set all frequencies equal"
+   ]
+  },
+  {
+   "id": "MCQ-43",
+   "page": 12,
+   "prompt": "<p>Using <i>u=4σ T<sup>4</sup>/c</i>, the radiation energy density at <i>1000 K</i> is closest to</p>",
+   "choices": [
+    "<i>7.6×10<sup>4</sup> J m<sup>−3</sup></i>",
+    "<i>7.6×10<sup>0</sup> J m<sup>−3</sup></i>",
+    "<i>7.6×10<sup>−8</sup> J m<sup>−3</sup></i>",
+    "<i>7.6×10<sup>−4</sup> J m<sup>−3</sup></i>"
+   ]
+  },
+  {
+   "id": "MCQ-44",
+   "page": 12,
+   "prompt": "<p>For equilibrium radiation, the enthalpy <i>H=U+PV</i> is</p>",
+   "choices": [
+    "<i>U/3</i>",
+    "<i>4U/3</i>",
+    "<i>2U</i>",
+    "zero"
+   ]
+  },
+  {
+   "id": "MCQ-45",
+   "page": 13,
+   "prompt": "<p>Which piece of the blackbody result requires quantum microscopic theory rather than thermodynamics alone?</p>",
+   "choices": [
+    "that pressure exists",
+    "that <i>u</i> increases with temperature",
+    "the numerical coefficient <i>σ</i>",
+    "that energy is conserved"
+   ]
+  },
+  {
+   "id": "MCQ-46",
+   "page": 13,
+   "prompt": "<p>Given <i>α=(1/V)(∂ V/∂ T)<sub>P</sub></i> and <i>κ<sub>T</sub>=-(1/V)(∂ V/∂ P)<sub>T</sub></i>, which conversion is correct?</p>",
+   "choices": [
+    "<i>(∂ P/∂ T)<sub>V</sub>=-ακ<sub>T</sub></i>",
+    "<i>(∂ P/∂ T)<sub>V</sub>=κ<sub>T</sub>/α</i>",
+    "<i>(∂ P/∂ T)<sub>V</sub>=-1/(ακ<sub>T</sub>)</i>",
+    "<i>(∂ P/∂ T)<sub>V</sub>=α/κ<sub>T</sub></i>"
+   ]
+  },
+  {
+   "id": "MCQ-47",
+   "page": 13,
+   "prompt": "<p>Which experiment directly measures <i>(∂ P/∂ T)<sub>V</sub></i>?</p>",
+   "choices": [
+    "warming a fixed amount in a rigid vessel and recording pressure",
+    "warming at constant atmospheric pressure",
+    "expanding freely in vacuum",
+    "boiling while pressure changes arbitrarily"
+   ]
+  },
+  {
+   "id": "MCQ-48",
+   "page": 13,
+   "prompt": "<p>A system expands quasistatically at positive pressure. With <i>W&gt;0</i> defined as work done by the system, the first law is</p>",
+   "choices": [
+    "<i>dU=δ Q+P dV</i>",
+    "<i>dU=-δ Q-P dV</i>",
+    "<i>dU=δ Q-P dV</i>",
+    "<i>dU=P dV-δ Q</i>"
+   ]
+  },
+  {
+   "id": "MCQ-49",
+   "page": 13,
+   "prompt": "<p>Which statement identifies an approximation rather than an exact thermodynamic identity?</p>",
+   "choices": [
+    "<i>H=U+PV</i>",
+    "treating <i>L</i> as constant while integrating vapor pressure",
+    "<i>dU=δ Q-P dV</i> for the stated work mode",
+    "<i>dP<sub>coex</sub>/dT=L/[TΔ V]</i> at equilibrium"
+   ]
+  },
+  {
+   "id": "MCQ-50",
+   "page": 14,
+   "prompt": "<p>An isothermal expansion has <i>T(∂ P/∂ T)<sub>V</sub>=260 kPa</i>, <i>P=200 kPa</i>, and <i>Δ V=5.0×10<sup>−5</sup> m<sup>3</sup></i>. The internal-energy change is</p>",
+   "choices": [
+    "<i>-23 J</i>",
+    "<i>+13 J</i>",
+    "<i>+10 J</i>",
+    "<i>+3.0 J</i>"
+   ]
+  },
+  {
+   "id": "FRQ-01",
+   "page": 14,
+   "title": "Two-variable calculus and state changes",
+   "prompt": "<p><b>(a) (3 points)</b> For <i>f(x,y)=x<sup>2</sup>y+e<sup>y</sup></i>, calculate both first partial derivatives.</p><p><b>(b) (3 points)</b> Evaluate them at <i>(x,y)=(2,0)</i>.</p><p><b>(c) (3 points)</b> Use the total differential to estimate <i>Δ f</i> for <i>Δ x=0.010</i>, <i>Δ y=-0.020</i>.</p><p><b>(d) (3 points)</b> Explain why a path that changes both variables cannot be described by only one partial derivative.</p>"
+  },
+  {
+   "id": "FRQ-02",
+   "page": 14,
+   "title": "Internal-energy differential",
+   "prompt": "<p><b>(a) (3 points)</b> Write the total differential of <i>U(T,V)</i> and identify <i>C<sub>V</sub></i>.</p><p><b>(b) (3 points)</b> Given <i>C<sub>V</sub>=30.0 J K<sup>−1</sup></i> and <i>(∂ U/∂ V)<sub>T</sub>=2.00×10<sup>5</sup> J m<sup>−3</sup></i>, estimate <i>Δ U</i> for <i>Δ T=1.50 K</i>, <i>Δ V=2.00×10<sup>−5</sup> m<sup>3</sup></i>.</p><p><b>(c) (3 points)</b> State the first-law sign convention used in the chapter.</p><p><b>(d) (3 points)</b> Explain why <i>(∂ U/∂ V)<sub>T</sub></i> cannot generally be replaced by <i>-P</i>.</p>"
+  },
+  {
+   "id": "FRQ-03",
+   "page": 14,
+   "title": "Infinitesimal Carnot derivation",
+   "prompt": "<p><b>(a) (3 points)</b> Describe the four boundaries of the narrow reversible cycle in the pressure-volume plane.</p><p><b>(b) (3 points)</b> Show that its geometric work is approximately <i>dP dV</i>.</p><p><b>(c) (3 points)</b> Use the reversible efficiency <i>dT/T</i> to derive <i>δ Q<sub>T</sub>=T(∂ P/∂ T)<sub>V</sub>dV</i>.</p><p><b>(d) (3 points)</b> Combine this result with the first law to derive <i>(∂ U/∂ V)<sub>T</sub>=T(∂ P/∂ T)<sub>V</sub>-P</i>.</p>"
+  },
+  {
+   "id": "FRQ-04",
+   "page": 15,
+   "title": "Real-fluid equation of state",
+   "prompt": "<p><b>(a) (3 points)</b> For one mole with <i>P=RT/(V-b)-a/V<sup>2</sup></i>, calculate <i>(∂ P/∂ T)<sub>V</sub></i>.</p><p><b>(b) (3 points)</b> Use the fundamental identity to obtain <i>(∂ U/∂ V)<sub>T</sub></i>.</p><p><b>(c) (3 points)</b> Integrate the volume dependence to write the most general <i>U(T,V)</i>.</p><p><b>(d) (3 points)</b> Interpret why <i>a</i> remains while <i>b</i> cancels, and recover the ideal-gas limit.</p>"
+  },
+  {
+   "id": "FRQ-05",
+   "page": 15,
+   "title": "Rubber-band thermodynamics",
+   "prompt": "<p><b>(a) (3 points)</b> Starting from work done on the band, write its first law using force <i>F</i> and length <i>L</i>.</p><p><b>(b) (3 points)</b> State the mapped isothermal heat relation.</p><p><b>(c) (3 points)</b> At <i>300 K</i>, <i>(∂ F/∂ T)<sub>L</sub>=0.015 N K<sup>−1</sup></i>, and <i>Δ L=0.100 m</i>. Find reversible heat input.</p><p><b>(d) (3 points)</b> Design controls that distinguish reversible thermodynamic response from hysteresis and rate-dependent heating.</p>"
+  },
+  {
+   "id": "FRQ-06",
+   "page": 15,
+   "title": "Reversible electrochemical cell",
+   "prompt": "<p><b>(a) (3 points)</b> State the chapter relation connecting <i>(∂ U/∂ Z)<sub>T</sub></i>, cell voltage <i>E</i>, and its temperature coefficient.</p><p><b>(b) (3 points)</b> Evaluate it for <i>E=1.05 V</i>, <i>(∂ E/∂ T)<sub>Z</sub>=-3.00×10<sup>−4</sup> V K<sup>−1</sup></i>, and <i>T=298 K</i>.</p><p><b>(c) (3 points)</b> Convert the result to <i>kJ mol<sup>−1</sup></i> for one mole of singly charged transfer using <i>F<sub>A</sub>=96485 C mol<sup>−1</sup></i>.</p><p><b>(d) (3 points)</b> Explain why open-circuit equilibrium measurements are required.</p>"
+  },
+  {
+   "id": "FRQ-07",
+   "page": 15,
+   "title": "Enthalpy transformation",
+   "prompt": "<p><b>(a) (3 points)</b> Differentiate <i>PV</i> and combine it with <i>dU=δ Q-PdV</i> to derive <i>dH</i>.</p><p><b>(b) (3 points)</b> Explain when constant-pressure heat equals enthalpy change.</p><p><b>(c) (3 points)</b> Derive or state <i>(∂ H/∂ P)<sub>T</sub>=V-T(∂ V/∂ T)<sub>P</sub></i>.</p><p><b>(d) (3 points)</b> Show that <i>(∂ H/∂ P)<sub>T</sub>=0</i> for <i>V=nRT/P</i>.</p>"
+  },
+  {
+   "id": "FRQ-08",
+   "page": 15,
+   "title": "Ideal-gas temperature scales",
+   "prompt": "<p><b>(a) (3 points)</b> Set <i>(∂ U/∂ V)<sub>T</sub>=0</i> and derive the differential equation for <i>P(T)</i> at fixed volume.</p><p><b>(b) (3 points)</b> Integrate the equation.</p><p><b>(c) (3 points)</b> A constant-volume thermometer reads <i>90.0 kPa</i> at <i>270 K</i>. Find its pressure at <i>330 K</i>.</p><p><b>(d) (3 points)</b> Explain why this connects kinetic and thermodynamic temperature and why Celsius ratios fail.</p>"
+  },
+  {
+   "id": "FRQ-09",
+   "page": 16,
+   "title": "Coexistence isotherm",
+   "prompt": "<p><b>(a) (3 points)</b> Sketch and label the liquid, liquid-vapor coexistence, and vapor regions on a subcritical pressure-volume isotherm.</p><p><b>(b) (3 points)</b> Explain what changes along the flat segment.</p><p><b>(c) (3 points)</b> Describe how a nearby isotherm and two adiabats create the narrow phase-change Carnot cycle.</p><p><b>(d) (3 points)</b> State two assumptions required for the equilibrium plateau to be observed.</p>"
+  },
+  {
+   "id": "FRQ-10",
+   "page": 16,
+   "title": "Clausius-Clapeyron derivation and calculation",
+   "prompt": "<p><b>(a) (3 points)</b> Derive <i>dP/dT=L/[T(V<sub>G</sub>-V<sub>L</sub>)]</i> by comparing Carnot work with loop area.</p><p><b>(b) (3 points)</b> Use <i>L=40.0 kJ mol<sup>−1</sup></i>, <i>T=360 K</i>, and <i>V<sub>G</sub>-V<sub>L</sub>=0.0250 m<sup>3</sup> mol<sup>−1</sup></i> to find the slope.</p><p><b>(c) (3 points)</b> Interpret the sign and units.</p><p><b>(d) (3 points)</b> Explain why the local equation is more general than the integrated ideal-vapor formula.</p>"
+  },
+  {
+   "id": "FRQ-11",
+   "page": 16,
+   "title": "Integrated vapor-pressure law",
+   "prompt": "<p><b>(a) (3 points)</b> Starting from Clapeyron, derive <i>dln P/dT=L/(RT<sup>2</sup>)</i> under the ideal-vapor approximation.</p><p><b>(b) (3 points)</b> Integrate between two temperatures for constant <i>L</i>.</p><p><b>(c) (3 points)</b> For <i>P<sub>1</sub>=15.0 kPa</i> at <i>320 K</i> and <i>L=32.0 kJ mol<sup>−1</sup></i>, estimate <i>P<sub>2</sub></i> at <i>340 K</i>.</p><p><b>(d) (3 points)</b> List three reasons real data may curve on a plot of <i>ln P</i> versus <i>1/T</i>.</p>"
+  },
+  {
+   "id": "FRQ-12",
+   "page": 16,
+   "title": "Melting curve of ice",
+   "prompt": "<p><b>(a) (3 points)</b> Write Clapeyron for melting in the solid-to-liquid direction.</p><p><b>(b) (3 points)</b> Using <i>L=6.01 kJ mol<sup>−1</sup></i>, <i>T=273 K</i>, and <i>V<sub>L</sub>-V<sub>S</sub>=-1.60 cm<sup>3</sup> mol<sup>−1</sup></i>, find <i>dP/dT</i>.</p><p><b>(c) (3 points)</b> Invert to express <i>dT/dP</i> in <i>K MPa<sup>−1</sup></i>.</p><p><b>(d) (3 points)</b> Explain the physical sign and why the calculation should not be extrapolated indefinitely.</p>"
+  },
+  {
+   "id": "FRQ-13",
+   "page": 16,
+   "title": "Inferring latent heat from phase-boundary data",
+   "prompt": "<p><b>(a) (3 points)</b> Rearrange Clapeyron to solve for <i>L</i>.</p><p><b>(b) (3 points)</b> At <i>T=420 K</i>, <i>dP/dT=7.50×10<sup>4</sup> Pa K<sup>−1</sup></i>, and <i>Δ V=1.20×10<sup>−4</sup> m<sup>3</sup> mol<sup>−1</sup></i>. Calculate <i>L</i>.</p><p><b>(c) (3 points)</b> If the slope has 3 percent uncertainty and volume difference 4 percent uncertainty, estimate the combined fractional uncertainty assuming independence and negligible temperature uncertainty.</p><p><b>(d) (3 points)</b> Name two systematic effects a real measurement should control.</p>"
+  },
+  {
+   "id": "FRQ-14",
+   "page": 17,
+   "title": "Blackbody thermodynamic scaling",
+   "prompt": "<p><b>(a) (3 points)</b> Use <i>P=U/(3V)</i> to evaluate <i>(∂ U/∂ V)<sub>T</sub></i> for equilibrium radiation.</p><p><b>(b) (3 points)</b> Insert the result into the fundamental identity and derive the pressure differential equation.</p><p><b>(c) (3 points)</b> Integrate to show <i>u=U/V ∝ T<sup>4</sup></i>.</p><p><b>(d) (3 points)</b> State exactly what remains undetermined by this thermodynamic derivation.</p>"
+  },
+  {
+   "id": "FRQ-15",
+   "page": 17,
+   "title": "Planck spectrum and Stefan-Boltzmann constant",
+   "prompt": "<p><b>(a) (3 points)</b> Explain why a dimensionless frequency variable is useful in integrating the Planck spectrum.</p><p><b>(b) (3 points)</b> State the value of <i>∫<sub>0</sub><sup>∞</sup> x<sup>3</sup>/(e<sup>x</sup>-1) dx</i>.</p><p><b>(c) (3 points)</b> Write the resulting expression for <i>σ</i>.</p><p><b>(d) (3 points)</b> Explain the complementary roles of thermodynamics and quantum theory in this result.</p>"
+  },
+  {
+   "id": "FRQ-16",
+   "page": 17,
+   "title": "Cavity aperture and net radiation",
+   "prompt": "<p><b>(a) (3 points)</b> Derive or explain the geometric factor in <i>j=cu/4</i>.</p><p><b>(b) (3 points)</b> Find the gross power from a <i>3.00 mm<sup>2</sup></i> aperture at <i>1000 K</i>.</p><p><b>(c) (3 points)</b> Find the net power if the surroundings are at <i>300 K</i>.</p><p><b>(d) (3 points)</b> State two conditions under which the aperture behaves approximately as a blackbody source.</p>"
+  },
+  {
+   "id": "FRQ-17",
+   "page": 17,
+   "title": "Response coefficients and derivative conversion",
+   "prompt": "<p><b>(a) (3 points)</b> Define <i>α=(1/V)(∂ V/∂ T)<sub>P</sub></i> and <i>κ<sub>T</sub>=-(1/V)(∂ V/∂ P)<sub>T</sub></i> physically.</p><p><b>(b) (3 points)</b> Derive <i>(∂ P/∂ T)<sub>V</sub>=α/κ<sub>T</sub></i>.</p><p><b>(c) (3 points)</b> For <i>T=300 K</i>, <i>α=6.0×10<sup>−4</sup> K<sup>−1</sup></i>, <i>κ<sub>T</sub>=4.0×10<sup>−10</sup> Pa<sup>−1</sup></i>, and <i>P=1.0×10<sup>5</sup> Pa</i>, find <i>(∂ U/∂ V)<sub>T</sub></i>.</p><p><b>(d) (3 points)</b> Give one unit and one limiting check.</p>"
+  },
+  {
+   "id": "FRQ-18",
+   "page": 17,
+   "title": "Experimental cross-test of the identity",
+   "prompt": "<p><b>(a) (3 points)</b> Design a rigid-vessel measurement of <i>(∂ P/∂ T)<sub>V</sub></i>.</p><p><b>(b) (3 points)</b> Design a separate reversible isothermal calorimetric expansion to infer <i>(∂ U/∂ V)<sub>T</sub></i>.</p><p><b>(c) (3 points)</b> Write the numerical equality the two experiments should satisfy at the same state.</p><p><b>(d) (3 points)</b> List four corrections or failure modes and explain how rate extrapolation helps.</p>"
+  },
+  {
+   "id": "FRQ-19",
+   "page": 18,
+   "title": "Complete thermodynamic audit",
+   "prompt": "<p><b>(a) (3 points)</b> An isothermal step has <i>T(∂ P/∂ T)<sub>V</sub>=500 kPa</i>, <i>P=320 kPa</i>, and <i>Δ V=2.00×10<sup>−5</sup> m<sup>3</sup></i>. Find reversible heat and work.</p><p><b>(b) (3 points)</b> Find the internal-energy change in two independent ways.</p><p><b>(c) (3 points)</b> Suppose a report instead lists <i>Q=10.0 J</i>, <i>W=6.4 J</i>, and <i>Δ U=2.0 J</i>. Diagnose the ledger.</p><p><b>(d) (3 points)</b> Describe a constraint, sign, dimension, and limiting-case audit for the problem.</p>"
+  },
+  {
+   "id": "FRQ-20",
+   "page": 18,
+   "title": "Thermodynamics and microscopic theory synthesis",
+   "prompt": "<p><b>(a) (3 points)</b> Give one exact thermodynamic result for phase coexistence and one approximation used to integrate it.</p><p><b>(b) (3 points)</b> Give one thermodynamic result for radiation and one item supplied by quantum theory.</p><p><b>(c) (3 points)</b> Explain how the latent enthalpy and a microscopic internal-energy gap differ.</p><p><b>(d) (3 points)</b> Construct a decision rule for choosing thermodynamic, microscopic, or combined reasoning in a new problem.</p>"
+  }
+ ]
+});

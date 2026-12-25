@@ -1,0 +1,483 @@
+Feynman.add('3-13', 'lessons', [
+ {
+  "id": "1",
+  "title": "States for an electron in a one-dimensional lattice",
+  "page": 3,
+  "groups": [
+   {
+    "body": "<p>How does a localized-orbital basis turn periodic motion into a nearest-neighbor amplitude equation?</p>"
+   },
+   {
+    "body": "<p>Model one retained orbital at each lattice site and label its amplitude by the integer site index. How does a localized-orbital basis turn periodic motion into a nearest-neighbor amplitude equation? Translation symmetry, nearest-neighbor coupling, and a declared sign for the hopping constant are the controlling assumptions; observables follow only after the lattice amplitudes are normalized or flux-normalized.</p><span class=\"fl-display\">i\\hbar \\dot C_n=E_0 C_n-A(C_{n+1}+C_{n-1}),\\quad\\dot\\rho _n=J_{n-1\\to n}-J_{n\\to n+1},\\quad J_{n\\to n+1}=\\frac{2A}\\hbar \\operatorname{Im}(C_n^*C_{n+1})</span>",
+    "heading": "Building the model"
+   },
+   {
+    "body": "<p>Let <i>|n</i>⟩ denote the same atomic orbital translated to site <i>x<sub>n</sub>=nb</i>. Translation symmetry makes every on-site energy <i>E<sub>0</sub></i> and every nearest-neighbor matrix element <i>-A</i>. Inserting <i>|ψ</i>⟩<i>=Σ<sub>n</sub>C<sub>n</sub>|n</i>⟩ into the component Schrödinger equation gives the displayed recurrence. Differentiating <i>ρ<sub>n</sub>=|C<sub>n</sub>|<sup>2</sup></i> and using its conjugate equation gives the discrete continuity law and the directed bond current shown above. Summing over <i>n</i> telescopes: each bond leaves one site and enters the next, so total probability is conserved. Positive <i>A</i> makes the equal-phase state the band minimum. A finite packet obeys <i>Σ<sub>n</sub>|C<sub>n</sub>|<sup>2</sup>=1</i>; an infinite plane wave uses box or delta normalization. The current formula also fixes the energy-flow intuition. A Bloch phase gives <i>C<sub>n</sub><sup>*</sup>C<sub>n+1</sub>=|C<sub>0</sub>|<sup>2</sup>e<sup>ikb</sup></i>, so its directed bond current is proportional to <i>sin(kb)</i>, exactly the factor in the group velocity. For a localized initial ket, the short-time neighbor amplitudes are of order <i>AΔ t/</i>ℏ, whereas transferred probabilities begin at order <i>(AΔ t/</i>ℏ<i>)<sup>2</sup></i>. This distinction is another reason not to interpret <i>A</i> as a classical jump probability per unit time. On an open chain the continuity sum leaves only end currents; on a ring every bond cancels internally.</p>",
+    "heading": "Derivation"
+   },
+   {
+    "body": "<p>The lattice model replaces continuous motion by coherent hopping between equivalent sites. It retains phase information: equal site probabilities can describe very different momenta when their neighboring phases differ.</p>",
+    "heading": "What we can measure"
+   },
+   {
+    "body": "<p>Set <i>A=0</i> and recover independent atomic phases. Reverse a Bloch wave from <i>k</i> to <i>-k</i> and confirm that its bond current reverses. Sum <i>J<sub>n-1→ n</sub>-J<sub>n→ n+1</sub></i> over all sites and verify exact cancellation. Translate every index by one and confirm that the equation is unchanged.</p>",
+    "heading": "Independent checks"
+   },
+   {
+    "body": "<p>Nearest-neighbor tight binding assumes one well-localized retained orbital, substantial periodic order, and overlaps small enough to neglect farther sites and nonorthogonality corrections.</p>",
+    "heading": "Domain of validity"
+   },
+   {
+    "body": "<p>The electron does not jump stochastically at rate <i>A</i>; <i>A</i> is a coherent amplitude coupling and its dimension is energy.</p>",
+    "heading": "Common mistake",
+    "kind": "alert"
+   },
+   {
+    "body": "<p>Atomic chains, optical lattices, molecular orbitals, and numerical discretizations all use site-amplitude equations.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/3-13T-05-13.webp\" alt=\"Lattice Hopping · -4 -3 -2 -1 0 1 2 3 4 · nearest-neighbor hopping turns localized site amplitudes into traveling lattice waves\"></button><figcaption>Equivalent site orbitals are coupled coherently to nearest neighbors.</figcaption></figure>",
+    "heading": "Applications"
+   }
+  ]
+ },
+ {
+  "id": "2",
+  "title": "States of definite energy",
+  "page": 5,
+  "groups": [
+   {
+    "body": "<p>Which phase pattern is reproduced by a lattice translation, and what energy band does it generate?</p>"
+   },
+   {
+    "body": "<p>Model one retained orbital at each lattice site and label its amplitude by the integer site index. Which phase pattern is reproduced by a lattice translation, and what energy band does it generate? Translation symmetry, nearest-neighbor coupling, and a declared sign for the hopping constant are the controlling assumptions; observables follow only after the lattice amplitudes are normalized or flux-normalized.</p><span class=\"fl-display\">C_n=C_0e^{iknb},\\quad E(k)=E_0-2A\\cos (kb)</span>",
+    "heading": "Building the model"
+   },
+   {
+    "body": "<p>Substitute a common time factor <i>e<sup>−iEt/</sup></i><sup>ℏ</sup> and the translation eigenvector <i>C<sub>n+1</sub>=e<sup>ikb</sup>C<sub>n</sub></i>. The two neighbors contribute <i>2cos(kb)C<sub>n</sub></i>, yielding the cosine dispersion. Wave numbers separated by <i>2π/b</i> give identical site phases, so one Brillouin zone such as <i>-π/b&lt;k≤π/b</i> contains the distinct states. For <i>N</i> sites with periodic boundary conditions, <i>k=2π m/(Nb)</i>. The band extends from <i>E<sub>0</sub>-2A</i> to <i>E<sub>0</sub>+2A</i>, a width <i>4A</i>. Translation can be treated as a unitary operator <i>T</i> satisfying <i>T|n</i>⟩<i>=|n+1</i>⟩. Because <i>H</i> and <i>T</i> commute in the perfect chain, their eigenvectors may be chosen simultaneously. The eigenvalue of <i>T</i> is <i>e<sup>−ikb</sup></i> or its conjugate depending on the active translation convention, but the energy remains the cosine shown. Orthogonality of distinct discrete <i>k</i> values follows from a finite geometric sum. This operator view makes the state count transparent: one retained orbital per cell produces one state per allowed <i>k</i> before spin, not a new state for every reciprocal copy.</p>",
+    "heading": "Derivation"
+   },
+   {
+    "body": "<p>A continuous band arises because a macroscopically large lattice supplies closely spaced translation phases. Crystal momentum labels symmetry; it need not equal the momentum of a free electron in vacuum.</p>",
+    "heading": "What we can measure"
+   },
+   {
+    "body": "<p>Insert <i>k=0</i> and <i>k=π/b</i>, check periodicity under <i>k maps to k+2π/b</i>, and count exactly <i>N</i> allowed wave numbers for an <i>N</i>-site ring.</p>",
+    "heading": "Independent checks"
+   },
+   {
+    "body": "<p>The cosine band belongs to one orbital and one-dimensional nearest-neighbor coupling. Additional orbitals or couplings create more bands and alter the curve.</p>",
+    "heading": "Domain of validity"
+   },
+   {
+    "body": "<p>Different k labels outside the first zone do not create new tight-binding states when they differ by a reciprocal-lattice vector.</p>",
+    "heading": "Common mistake",
+    "kind": "alert"
+   },
+   {
+    "body": "<p>Band widths, effective masses, density of states, and transport velocities begin with the energy-versus-k relation.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/3-13T-06-21.webp\" alt=\"Band Dispersion · wave number k · energy · periodic band · the cosine dispersion repeats across reciprocal-lattice zones\"></button><figcaption>Translation phases generate a cosine energy band within one Brillouin zone.</figcaption></figure>",
+    "heading": "Applications"
+   }
+  ]
+ },
+ {
+  "id": "3",
+  "title": "Time-dependent states",
+  "page": 6,
+  "groups": [
+   {
+    "body": "<p>How does a localized or modulated superposition move when every Bloch component has its own frequency?</p>"
+   },
+   {
+    "body": "<p>Model one retained orbital at each lattice site and label its amplitude by the integer site index. How does a localized or modulated superposition move when every Bloch component has its own frequency? Translation symmetry, nearest-neighbor coupling, and a declared sign for the hopping constant are the controlling assumptions; observables follow only after the lattice amplitudes are normalized or flux-normalized.</p><span class=\"fl-display\">C_n(t)=\\int a(k)e^{iknb-iE(k)t/\\hbar }dk,\\quad v_g=\\frac1\\hbar \\frac{dE}{dk}=\\frac{2Ab}\\hbar \\sin (kb)</span>",
+    "heading": "Building the model"
+   },
+   {
+    "body": "<p>A single energy state changes only by phase and has stationary site probabilities. A wave packet is a narrow superposition centered on <i>k<sub>0</sub></i>. Expanding <i>E(k)</i> about the center gives a common carrier phase, a term linear in <i>k-k<sub>0</sub></i> that translates the envelope at group velocity, and a quadratic term that spreads it. Near <i>k=0</i>, <i>E≈ E<sub>0</sub>-2A+Ab<sup>2</sup>k<sup>2</sup></i>, so comparison with <i>E<sub>min</sub>+</i>ℏ<i><sup>2</sup>k<sup>2</sup>/(2m<sup>*</sup>)</i> gives <i>m<sup>*</sup>=</i>ℏ<i><sup>2</sup>/(2Ab<sup>2</sup>)</i>. Near the top, the curvature and effective mass are negative. The exact packet solution can be reconstructed by a discrete Fourier transform on a ring. Each Fourier coefficient keeps its magnitude and acquires the phase <i>e<sup>−iE(k)t/</sup></i><sup>ℏ</sup>; inverse transformation then gives every site amplitude. Retaining only the linear Taylor term translates the envelope without changing shape. The quadratic term gives a k-dependent correction to the phase slope and therefore spreading, while cubic and higher terms create asymmetry and distortion. The packet's probability centroid follows the group velocity only while boundary wrapping, broad spectral support, and scattering remain negligible.</p>",
+    "heading": "Derivation"
+   },
+   {
+    "body": "<p>Transport is governed by the derivative of energy, not by phase velocity. A band edge has zero group velocity even though neighboring sites carry a nontrivial phase pattern at the upper edge.</p>",
+    "heading": "What we can measure"
+   },
+   {
+    "body": "<p>Differentiate the exact cosine, check zero velocity at both edges and maximum speed at midband, and verify that the effective mass has units of mass.</p>",
+    "heading": "Independent checks"
+   },
+   {
+    "body": "<p>The packet picture requires a narrow k distribution and weak enough scattering that a coherent envelope survives. Broad packets need the exact dispersion rather than a quadratic truncation.</p>",
+    "heading": "Domain of validity"
+   },
+   {
+    "body": "<p>A negative effective mass is band curvature, not a particle with negative inertial rest mass; forces move its crystal momentum according to the band dynamics.</p>",
+    "heading": "Common mistake",
+    "kind": "alert"
+   },
+   {
+    "body": "<p>Wave-packet propagation, Bloch oscillations, electronic mobility, and engineered lattice dispersion use group velocity and curvature.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/3-13T-08-14.webp\" alt=\"Wavepacket Group Velocity · early later · group motion · the envelope velocity is the slope of the energy band divided by h-bar\"></button><figcaption>A narrow packet moves with band slope and spreads according to curvature.</figcaption></figure>",
+    "heading": "Applications"
+   }
+  ]
+ },
+ {
+  "id": "4",
+  "title": "An electron in a three-dimensional lattice",
+  "page": 8,
+  "groups": [
+   {
+    "body": "<p>How do translation phases and band curvature generalize when the electron can hop along three independent axes?</p>"
+   },
+   {
+    "body": "<p>Model one retained orbital at each lattice site and label its amplitude by the integer site index. How do translation phases and band curvature generalize when the electron can hop along three independent axes? Translation symmetry, nearest-neighbor coupling, and a declared sign for the hopping constant are the controlling assumptions; observables follow only after the lattice amplitudes are normalized or flux-normalized.</p><span class=\"fl-display\">E(\\mathbf k)=E_0-2A_x\\cos (k_xb_x)-2A_y\\cos (k_y b_y)-2A_z\\cos (k_zb_z)</span>",
+    "heading": "Building the model"
+   },
+   {
+    "body": "<p>Label a site by three integers and use a product Bloch phase <i>e<sup>i(k</sup><sub>x</sub><sup>n</sup><sub>x</sub><sup>b</sup><sub>x</sub><sup>+k</sup><sub>y</sub><sup>n</sup><sub>y</sub><sup>b</sup><sub>y</sub><sup>+k</sup><sub>z</sub><sup>n</sup><sub>z</sub><sup>b</sup><sub>z</sub><sup>)</sup></i>. Each positive-negative neighbor pair supplies one cosine. For a simple isotropic cubic lattice all A and b values agree. The group velocity is the gradient <b><i>v</i></b> <i>=</i> ∇ <b><i><sub>k</sub></i></b> <i>E/</i>ℏ. Near a band minimum, the quadratic terms define an inverse-effective-mass tensor, <i>(m<sup>−1</sup>)<sub>ij</sub>=</i>ℏ<i><sup>−2</sup>∂<sup>2</sup>E/(∂ k<sub>i</sub>∂ k<sub>j</sub>)</i>. Principal axes diagonalize that symmetric tensor. Near a general extremum <b><i>k</i></b><i><sub>0</sub></i>, write <i>E≈ E<sub>*</sub>+(</i>ℏ<i><sup>2</sup>)/(2)Σ<sub>ij</sub>(m<sup>−1</sup>)<sub>ij</sub>q<sub>i</sub>q<sub>j</sub></i>, where <b><i>q</i></b> <i>=</i> <b><i>k</i></b> <i>-</i> <b><i>k</i></b><i><sub>0</sub></i>. A true minimum has all positive principal curvatures and a true maximum has all negative principal curvatures. Mixed signs define a saddle, so no single signed scalar mass represents all directions. The velocity is ℏ <b><i>m</i></b> <i><sup>−1</sup></i> <b><i>q</i></b>; consequently it need not be parallel to <b><i>q</i></b>. These statements survive a rotation of coordinates because the tensor eigenvalues are invariant.</p>",
+    "heading": "Derivation"
+   },
+   {
+    "body": "<p>Constant-energy surfaces in k space determine the possible velocity directions and the response to a force. Crystal symmetry constrains but does not always make the effective mass isotropic.</p>",
+    "heading": "What we can measure"
+   },
+   {
+    "body": "<p>Reduce to one dimension by setting two couplings to zero, verify that velocity components are energy derivatives, and check that the Hessian is symmetric.</p>",
+    "heading": "Independent checks"
+   },
+   {
+    "body": "<p>Real crystals may have noncubic unit cells, several atoms per cell, and orbital-dependent hopping. A scalar effective mass is reliable only near an approximately isotropic extremum whose principal curvatures have the same sign; a saddle point requires the full signed tensor.</p>",
+    "heading": "Domain of validity"
+   },
+   {
+    "body": "<p>Three-dimensional motion is not obtained by multiplying three probabilities; the energy receives coherent hopping contributions from all connected neighbors.</p>",
+    "heading": "Common mistake",
+    "kind": "alert"
+   },
+   {
+    "body": "<p>Semiconductor valleys, anisotropic conductivity, Fermi surfaces, and numerical band structures use vector k and mass tensors.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/3-13T-09-20.webp\" alt=\"Anisotropic Lattice · strong hopping · weak · direction-dependent hopping produces direction-dependent curvature and effective mass\"></button><figcaption>Three-dimensional hopping creates vector velocity and an effective-mass tensor.</figcaption></figure>",
+    "heading": "Applications"
+   }
+  ]
+ },
+ {
+  "id": "5",
+  "title": "Other states in a lattice",
+  "page": 9,
+  "groups": [
+   {
+    "body": "<p>Why does one periodic crystal support several bands, gaps, electron-like states, and hole-like descriptions?</p>"
+   },
+   {
+    "body": "<p>Model one retained orbital at each lattice site and label its amplitude by the integer site index. Why does one periodic crystal support several bands, gaps, electron-like states, and hole-like descriptions? Translation symmetry, nearest-neighbor coupling, and a declared sign for the hopping constant are the controlling assumptions; observables follow only after the lattice amplitudes are normalized or flux-normalized.</p><span class=\"fl-display\">E_s(\\mathbf k)=E_s^{(0)}+\\Delta_s(\\mathbf k),\\quad\\Delta_s(\\mathbf k+\\mathbf G)=\\Delta_s(\\mathbf k),\\quad\\mathbf v_s=\\frac1\\hbar \\nabla _{\\mathbf k}E_s</span>",
+    "heading": "Building the model"
+   },
+   {
+    "body": "<p>Every retained atomic orbital or internal state generates its own family of Bloch combinations. Couplings between states of compatible symmetry repel levels and can open gaps in which no stationary crystal state exists. Filling a band with fermions changes the convenient carriers: a completely filled band has cancelling velocities and cannot change occupancy under a weak uniform force, whereas one missing electron behaves as a positively charged hole with energy and momentum defined relative to the full band. Near any isolated extremum, curvature supplies an electron or hole effective mass. A filled band has one electron in every available one-particle state for each allowed spin occupancy. Under a weak force, attempting to displace the distribution encounters Pauli blocking at the band boundary, and the summed velocities cancel in equilibrium. Removing one electron changes the total charge, energy, and current by the negative of that state's contributions. Defining the hole variables with opposite signs reproduces those changes using a sparse positive carrier. This bookkeeping is most useful near a single valence-band maximum; several maxima require valley or band labels in addition to the hole momentum.</p>",
+    "heading": "Derivation"
+   },
+   {
+    "body": "<p>Bands are collective stationary states of the entire periodic lattice, not broadened classical paths. Hole language packages the motion of many occupied electron states into the dynamics of the missing state.</p>",
+    "heading": "What we can measure"
+   },
+   {
+    "body": "<p>Count one Bloch state per cell per retained orbital before spin, confirm velocity cancellation for k and minus k in a filled symmetric band, and locate gaps only after all coupled bands are diagonalized.</p>",
+    "heading": "Independent checks"
+   },
+   {
+    "body": "<p>The chapter's qualitative multiband picture omits detailed chemical bonding, electron-electron interactions, spin-orbit coupling, and self-consistent electrostatics.</p>",
+    "heading": "Domain of validity"
+   },
+   {
+    "body": "<p>A hole is not an additional positron inside the solid; it is an efficient quasiparticle description of an unoccupied state in an otherwise filled band.</p>",
+    "heading": "Common mistake",
+    "kind": "alert"
+   },
+   {
+    "body": "<p>Valence and conduction bands, optical gaps, holes, and material-specific effective masses extend the one-orbital lattice model.</p>",
+    "heading": "Applications"
+   }
+  ]
+ },
+ {
+  "id": "6",
+  "title": "Scattering from imperfections in the lattice",
+  "page": 11,
+  "groups": [
+   {
+    "body": "<p>How does one changed site energy reflect and transmit an otherwise stationary lattice wave?</p>"
+   },
+   {
+    "body": "<p>Model one retained orbital at each lattice site and label its amplitude by the integer site index. How does one changed site energy reflect and transmit an otherwise stationary lattice wave? Translation symmetry, nearest-neighbor coupling, and a declared sign for the hopping constant are the controlling assumptions; observables follow only after the lattice amplitudes are normalized or flux-normalized.</p><span class=\"fl-display\">C_n=e^{iknb}+\\beta  e^{-iknb}\\ (n&lt;0),\\quad C_n=\\gamma  e^{iknb}\\ (n&gt;0),\\quad\\beta =\\frac{-F}{F-2iA\\sin (kb)},\\quad\\gamma =1+\\beta</span>",
+    "heading": "Building the model"
+   },
+   {
+    "body": "<p>Raise the on-site energy at <i>n=0</i> by <i>F</i>. Away from the defect, incident, reflected, and transmitted Bloch waves all satisfy the perfect-lattice dispersion. Continuity of the single site amplitude gives <i>C<sub>0</sub>=1+β=γ</i>. The defect equation then yields the displayed amplitudes. Because incident, reflected, and transmitted waves share the same speed magnitude, <i>R=|β|<sup>2</sup></i> and <i>T=|γ|<sup>2</sup></i>. For real <i>F</i>, <i>R=F<sup>2</sup>/(F<sup>2</sup>+4A<sup>2</sup>sin<sup>2</sup>kb)</i>, <i>T=4A<sup>2</sup>sin<sup>2</sup>kb/(F<sup>2</sup>+4A<sup>2</sup>sin<sup>2</sup>kb)</i>, and <i>R+T=1</i>. The complex phases of <i>β</i> and <i>γ</i> contain information beyond <i>R</i> and <i>T</i>. In the weak-defect limit the reflection probability begins at order <i>F<sup>2</sup></i>, but its amplitude and the transmitted phase change at order <i>F</i>. Two defects can therefore interfere strongly even when each reflects weakly. Current conservation follows from Hermiticity and identical asymptotic leads, not from <i>γ=1+β</i> alone. If the right lead has another dispersion, <i>T</i> must be multiplied by its outgoing group velocity divided by the incident group velocity; an imaginary defect energy represents absorption and breaks the one-channel equality.</p>",
+    "heading": "Derivation"
+   },
+   {
+    "body": "<p>Reflection is interference produced by a local mismatch. Even a weak defect is highly reflective near a band edge because the group velocity and current scale vanish there.</p>",
+    "heading": "What we can measure"
+   },
+   {
+    "body": "<p>Set <i>F=0</i> and recover <i>β=0</i>, <i>γ=1</i>. Take <i>|F|&gt;&gt; A</i> and recover nearly complete reflection. Verify <i>R+T=1</i> and the phase-sensitive amplitude relation <i>γ=1+β</i>.</p>",
+    "heading": "Independent checks"
+   },
+   {
+    "body": "<p>The calculation treats one static elastic defect. Inelastic phonons, many defects, absorption, and higher-dimensional scattering need additional channels and velocity factors.</p>",
+    "heading": "Domain of validity"
+   },
+   {
+    "body": "<p>Transmission probability is not generally just the squared transmitted amplitude when incoming and outgoing group velocities differ; equality here follows from using the same band and k magnitude.</p>",
+    "heading": "Common mistake",
+    "kind": "alert"
+   },
+   {
+    "body": "<p>Impurity resistance, coherent backscattering, defect spectroscopy, and transfer-matrix methods build on this matching calculation.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/3-13T-12-14.webp\" alt=\"Impurity Scattering · reflected · a changed site energy creates coherent reflected and transmitted amplitudes\"></button><figcaption>One changed site produces coherent incident, reflected, and transmitted waves.</figcaption></figure>",
+    "heading": "Applications"
+   }
+  ]
+ },
+ {
+  "id": "7",
+  "title": "Trapping by a lattice imperfection",
+  "page": 12,
+  "groups": [
+   {
+    "body": "<p>When can the same local imperfection support a normalizable stationary state outside the allowed band?</p>"
+   },
+   {
+    "body": "<p>Model one retained orbital at each lattice site and label its amplitude by the integer site index. When can the same local imperfection support a normalizable stationary state outside the allowed band? Translation symmetry, nearest-neighbor coupling, and a declared sign for the hopping constant are the controlling assumptions; observables follow only after the lattice amplitudes are normalized or flux-normalized.</p><span class=\"fl-display\">E_b=E_0-\\sqrt{4A^2+F^2}\\quad(F&lt;0),\\quad C_n=C_0e^{-\\kappa|n|b},\\quad |C_0|^2=\\tanh(\\kappa b)</span>",
+    "heading": "Building the model"
+   },
+   {
+    "body": "<p>For an attractive shift <i>F&lt;0</i>, seek a symmetric amplitude decaying away from the defect. Put <i>k=iκ</i> in the lower-band branch: <i>E=E<sub>0</sub>-2Acosh(κ b)</i>, which lies below <i>E<sub>0</sub>-2A</i>. Matching at the defect gives <i>|F|=2Asinh(κ b)</i>. Eliminating <i>κ</i> yields the displayed energy. Normalization uses <i>1=|C<sub>0</sub>|<sup>2</sup>[1+2Σ<sub>n=1</sub><sup>∞</sup>e<sup>−2κ nb</sup>]</i>, giving explicitly <i>|C<sub>0</sub>|<sup>2</sup>=(1-e<sup>−2κ b</sup>)/(1+e<sup>−2κ b</sup>)=tanh(κ b)</i>. Weak attraction gives a long tail and small central probability; strong attraction concentrates the state at the defect. The normalized central probability supplies a direct localization diagnostic: <i>|C<sub>0</sub>|<sup>2</sup>=tanh(κ b)</i>. For <i>κ b&lt;&lt;1</i>, it is approximately <i>κ b</i>, so a shallow state spreads over many cells and has little probability at the defect. For <i>κ b&gt;&gt;1</i>, it approaches one and neighboring probabilities are exponentially small. Combining <i>|F|=2Asinh(κ b)</i> with a measured decay rate predicts the bound energy without another parameter. A finite sample must be much longer than <i>1/κ</i> to avoid boundary hybridization.</p>",
+    "heading": "Derivation"
+   },
+   {
+    "body": "<p>A bound state is the analytic continuation of lattice waves to complex wave number, with normalizability selecting the decaying rather than growing branch.</p>",
+    "heading": "What we can measure"
+   },
+   {
+    "body": "<p>Confirm the energy is below the band, the amplitude decays on both sides, the weak-defect energy approaches the lower edge, and stronger attraction deepens and localizes the state.</p>",
+    "heading": "Independent checks"
+   },
+   {
+    "body": "<p>A single-site model cannot predict chemical reconstruction or several bound orbitals at a real defect. Finite chains also hybridize a shallow state with boundaries.</p>",
+    "heading": "Domain of validity"
+   },
+   {
+    "body": "<p>An energy outside the band is not sufficient by itself; the associated spatial solution must decay in both directions and satisfy the defect equation.</p>",
+    "heading": "Common mistake",
+    "kind": "alert"
+   },
+   {
+    "body": "<p>Donor and acceptor localization, defect states, waveguide modes, and discrete bound-state engineering use the same recurrence logic.</p>",
+    "heading": "Applications"
+   }
+  ]
+ },
+ {
+  "id": "8",
+  "title": "Scattering amplitudes and bound states",
+  "page": 13,
+  "groups": [
+   {
+    "body": "<p>Why do poles of the scattering amplitude encode localized states, and how must analytic branches be interpreted?</p>"
+   },
+   {
+    "body": "<p>Model one retained orbital at each lattice site and label its amplitude by the integer site index. Why do poles of the scattering amplitude encode localized states, and how must analytic branches be interpreted? Translation symmetry, nearest-neighbor coupling, and a declared sign for the hopping constant are the controlling assumptions; observables follow only after the lattice amplitudes are normalized or flux-normalized.</p><span class=\"fl-display\">F-2iA\\sin (kb)=0,\\quad k=i\\kappa\\implies|F|=2A\\sinh(\\kappa b)</span>",
+    "heading": "Building the model"
+   },
+   {
+    "body": "<p>The reflection and transmission amplitudes are analytic functions of complex k except at denominator zeros and band-dispersion branch structure. Continuing k from real values into the upper imaginary half-plane turns an outgoing or transmitted wave into a decaying exponential. A pole on the physical decaying branch satisfies exactly the defect matching condition for a state with no incident wave; it is therefore a bound state. The sign of F and the possible addition of a zone-boundary real part decide whether the state lies below or above the band. Algebraic roots on growing or unphysical sheets do not represent normalizable states. At a physical pole, the homogeneous matching equations have a nonzero solution even though the incident amplitude is set to zero. The residue controls how strongly the localized state affects nearby scattering, while the pole position fixes its energy and inverse decay length. Continuing from real <i>k</i> must preserve the outgoing-wave convention before <i>k</i> becomes complex. For <i>F&lt;0</i>, the same-sign tail belongs below the band; for <i>F&gt;0</i>, a real part <i>π/b</i> produces the alternating above-band tail. This sign-and-branch information prevents an algebraic denominator zero from being misidentified as a normalizable state.</p>",
+    "heading": "Derivation"
+   },
+   {
+    "body": "<p>Scattering and binding are two boundary conditions applied to one Hamiltonian. Poles provide a compact bridge between continuum response and discrete spectrum.</p>",
+    "heading": "What we can measure"
+   },
+   {
+    "body": "<p>Compute the pole residue only after choosing the physical branch, verify exponential decay, and recover the same energy as direct bound-state matching. Check that a pole approaching the band edge corresponds to a diverging localization length.</p>",
+    "heading": "Independent checks"
+   },
+   {
+    "body": "<p>The one-channel lattice has simple analytic structure. Multiple bands, loss, and higher dimensions add thresholds, resonances, and sheet choices that require more careful complex analysis.</p>",
+    "heading": "Domain of validity"
+   },
+   {
+    "body": "<p>Not every denominator zero is automatically a physical bound state; normalizability, boundary conditions, and the correct analytic sheet remain essential.</p>",
+    "heading": "Common mistake",
+    "kind": "alert"
+   },
+   {
+    "body": "<p>Resonances, Green functions, impurity spectroscopy, and the general relation between S-matrix poles and bound states extend this chapter's result.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/3-13T-15-21.webp\" alt=\"Bound State Pole · localized envelope · a bound state appears as an exponentially localized solution and a scattering pole\"></button><figcaption>Analytic continuation connects a scattering pole to a decaying impurity state.</figcaption></figure>",
+    "heading": "Applications"
+   }
+  ]
+ },
+ {
+  "id": "examples",
+  "title": "Worked examples and concept checks",
+  "page": 15,
+  "groups": [
+   {
+    "body": "<p><b>Problem.</b> Derive the rate of change of site probability.</p><p><b>Representation.</b> Write the site-amplitude equation, exploit translation symmetry or match the impurity site, and check probability current, a band-edge limit, or exponential normalizability.</p><p><b>Solution.</b> Combine <i>C<sub>n</sub><sup>*</sup>(d(C)/dt)<sub>n</sub></i> with its conjugate to write a difference of bond currents; summing over n telescopes to zero.</p><p><b>Physical interpretation.</b> Hermitian hopping redistributes probability without creating it.</p><p><b>Verification.</b> Each bond current enters adjacent sites with opposite sign.</p><p><b>Extension.</b> Add a complex absorbing potential.</p><p><b>Why this solution is trustworthy.</b> The independent check is: Each bond current enters adjacent sites with opposite sign. For the extension-Add a complex absorbing potential.-identify the first equation or modeling assumption that changes before recomputing the result.</p>",
+    "heading": "Worked Example 1 - Neighbor-current conservation",
+    "kind": "example"
+   },
+   {
+    "body": "<p><b>Problem.</b> Substitute a Bloch phase into the recurrence.</p><p><b>Representation.</b> Write the site-amplitude equation, exploit translation symmetry or match the impurity site, and check probability current, a band-edge limit, or exponential normalizability.</p><p><b>Solution.</b> The neighbor sum is <i>2cos(kb)C<sub>n</sub></i>, so <i>E=E<sub>0</sub>-2Acos(kb)</i>.</p><p><b>Physical interpretation.</b> Translation eigenstates diagonalize a periodic Hamiltonian.</p><p><b>Verification.</b> Check <i>k=0</i> and <i>k=π/b</i>.</p><p><b>Extension.</b> Add next-neighbor hopping.</p><p><b>Why this solution is trustworthy.</b> The independent check is: Check <i>k=0</i> and <i>k=π/b</i>. For the extension-Add next-neighbor hopping.-identify the first equation or modeling assumption that changes before recomputing the result.</p>",
+    "heading": "Worked Example 2 - Cosine dispersion",
+    "kind": "example"
+   },
+   {
+    "body": "<p><b>Problem.</b> Quantize <i>k</i> for <i>N</i> periodically connected sites.</p><p><b>Representation.</b> Write the site-amplitude equation, exploit translation symmetry or match the impurity site, and check probability current, a band-edge limit, or exponential normalizability.</p><p><b>Solution.</b> The condition <i>e<sup>ikNb</sup>=1</i> gives <i>k=2π m/(Nb)</i>, with <i>N</i> inequivalent integers modulo <i>N</i>.</p><p><b>Physical interpretation.</b> A macroscopic band is a dense discrete spectrum.</p><p><b>Verification.</b> Count exactly <i>N</i> states in one zone.</p><p><b>Extension.</b> Use open boundaries.</p><p><b>Why this solution is trustworthy.</b> The independent check is: Count exactly <i>N</i> states in one zone. For the extension-Use open boundaries.-identify the first equation or modeling assumption that changes before recomputing the result.</p>",
+    "heading": "Worked Example 3 - Finite-ring wave numbers",
+    "kind": "example"
+   },
+   {
+    "body": "<p><b>Problem.</b> Expand the lower band edge.</p><p><b>Representation.</b> Write the site-amplitude equation, exploit translation symmetry or match the impurity site, and check probability current, a band-edge limit, or exponential normalizability.</p><p><b>Solution.</b> Since <i>cos kb≈1-k<sup>2</sup>b<sup>2</sup>/2</i>, <i>E≈ E<sub>0</sub>-2A+Ab<sup>2</sup>k<sup>2</sup></i>, giving <i>m<sup>*</sup>=</i>ℏ<i><sup>2</sup>/(2Ab<sup>2</sup>)</i>.</p><p><b>Physical interpretation.</b> Curvature controls acceleration and wave-packet dispersion.</p><p><b>Verification.</b> Dimensions reduce to mass.</p><p><b>Extension.</b> Repeat at the upper edge.</p><p><b>Why this solution is trustworthy.</b> The independent check is: Dimensions reduce to mass. For the extension-Repeat at the upper edge.-identify the first equation or modeling assumption that changes before recomputing the result.</p>",
+    "heading": "Worked Example 4 - Effective mass",
+    "kind": "example"
+   },
+   {
+    "body": "<p><b>Problem.</b> Find the largest group-velocity magnitude.</p><p><b>Representation.</b> Write the site-amplitude equation, exploit translation symmetry or match the impurity site, and check probability current, a band-edge limit, or exponential normalizability.</p><p><b>Solution.</b> The exact speed is <i>(2Ab/</i>ℏ<i>)|sin kb|</i>, maximized at <i>|kb|=π/2</i>.</p><p><b>Physical interpretation.</b> A finite band imposes a maximum coherent propagation speed in this model.</p><p><b>Verification.</b> Both band edges give zero.</p><p><b>Extension.</b> Compare with a longer-range hopping band.</p><p><b>Why this solution is trustworthy.</b> The independent check is: Both band edges give zero. For the extension-Compare with a longer-range hopping band.-identify the first equation or modeling assumption that changes before recomputing the result.</p>",
+    "heading": "Worked Example 5 - Maximum lattice speed",
+    "kind": "example"
+   },
+   {
+    "body": "<p><b>Problem.</b> Find velocity components in an orthorhombic lattice.</p><p><b>Representation.</b> Write the site-amplitude equation, exploit translation symmetry or match the impurity site, and check probability current, a band-edge limit, or exponential normalizability.</p><p><b>Solution.</b> Differentiate each cosine: <i>v<sub>i</sub>=(2A<sub>i</sub>b<sub>i</sub>/</i>ℏ<i>)sin(k<sub>i</sub>b<sub>i</sub>)</i>.</p><p><b>Physical interpretation.</b> Velocity need not be parallel to k when axes have different curvature.</p><p><b>Verification.</b> Set two k components to zero.</p><p><b>Extension.</b> Rotate to mass-tensor principal axes.</p><p><b>Why this solution is trustworthy.</b> The independent check is: Set two k components to zero. For the extension-Rotate to mass-tensor principal axes.-identify the first equation or modeling assumption that changes before recomputing the result.</p>",
+    "heading": "Worked Example 6 - Anisotropic packet",
+    "kind": "example"
+   },
+   {
+    "body": "<p><b>Problem.</b> Compute <i>R</i> and <i>T</i> for real <i>F</i>.</p><p><b>Representation.</b> Write the site-amplitude equation, exploit translation symmetry or match the impurity site, and check probability current, a band-edge limit, or exponential normalizability.</p><p><b>Solution.</b> Absolute squaring gives <i>R=F<sup>2</sup>/(F<sup>2</sup>+4A<sup>2</sup>sin<sup>2</sup>kb)</i> and <i>T=1-R</i>.</p><p><b>Physical interpretation.</b> A static Hermitian defect conserves elastic flux.</p><p><b>Verification.</b> Test <i>F=0</i> and <i>|F|→∞</i>.</p><p><b>Extension.</b> Use unequal leads and include velocity ratios.</p><p><b>Why this solution is trustworthy.</b> The independent check is: Test <i>F=0</i> and <i>|F|→∞</i>. For the extension-Use unequal leads and include velocity ratios.-identify the first equation or modeling assumption that changes before recomputing the result.</p>",
+    "heading": "Worked Example 7 - Single-defect reflection",
+    "kind": "example"
+   },
+   {
+    "body": "<p><b>Problem.</b> Take <i>k→0</i> at fixed nonzero defect strength.</p><p><b>Representation.</b> Write the site-amplitude equation, exploit translation symmetry or match the impurity site, and check probability current, a band-edge limit, or exponential normalizability.</p><p><b>Solution.</b> Since <i>sin(kb)→0</i>, <i>R→1</i> and <i>T→0</i>.</p><p><b>Physical interpretation.</b> Slow band-edge states are strongly disrupted by a local mismatch.</p><p><b>Verification.</b> Order of limits matters if <i>F→0</i> too.</p><p><b>Extension.</b> Choose <i>F ∝ k</i>.</p><p><b>Why this solution is trustworthy.</b> The independent check is: Order of limits matters if <i>F→0</i> too. For the extension-Choose <i>F ∝ k</i>.-identify the first equation or modeling assumption that changes before recomputing the result.</p>",
+    "heading": "Worked Example 8 - Band-edge reflection",
+    "kind": "example"
+   },
+   {
+    "body": "<p><b>Problem.</b> Eliminate the decay constant for <i>F&lt;0</i>.</p><p><b>Representation.</b> Write the site-amplitude equation, exploit translation symmetry or match the impurity site, and check probability current, a band-edge limit, or exponential normalizability.</p><p><b>Solution.</b> Combine <i>|F|=2Asinh(κ b)</i> with <i>E=E<sub>0</sub>-2Acosh(κ b)</i> and <i>cosh<sup>2</sup>x-sinh<sup>2</sup>x=1</i> to obtain <i>E<sub>0</sub>-√(4A<sup>2</sup>+F<sup>2</sup>)</i>.</p><p><b>Physical interpretation.</b> Binding places the energy below the propagating band.</p><p><b>Verification.</b> As <i>F→0<sup>−</sup></i>, <i>E→ E<sub>0</sub>-2A</i>.</p><p><b>Extension.</b> Normalize the geometric tail.</p><p><b>Why this solution is trustworthy.</b> The independent check is: As <i>F→0<sup>−</sup></i>, <i>E→ E<sub>0</sub>-2A</i>. For the extension-Normalize the geometric tail.-identify the first equation or modeling assumption that changes before recomputing the result.</p>",
+    "heading": "Worked Example 9 - Attractive bound energy",
+    "kind": "example"
+   },
+   {
+    "body": "<p><b>Problem.</b> Continue the scattering denominator to <i>k=iκ</i>.</p><p><b>Representation.</b> Write the site-amplitude equation, exploit translation symmetry or match the impurity site, and check probability current, a band-edge limit, or exponential normalizability.</p><p><b>Solution.</b> Its zero gives the same hyperbolic matching condition as the no-incident-wave recurrence, while <i>κ&gt;0</i> makes both tails decay.</p><p><b>Physical interpretation.</b> A physical pole is a boundary-condition statement.</p><p><b>Verification.</b> Reject the <i>κ&lt;0</i> growing solution.</p><p><b>Extension.</b> Locate an above-band state for <i>F&gt;0</i>.</p><p><b>Why this solution is trustworthy.</b> The independent check is: Reject the <i>κ&lt;0</i> growing solution. For the extension-Locate an above-band state for <i>F&gt;0</i>.-identify the first equation or modeling assumption that changes before recomputing the result.</p>",
+    "heading": "Worked Example 10 - Pole-to-state check",
+    "kind": "example"
+   },
+   {
+    "body": "<p><b>Problem.</b> Remove one electron from an otherwise full inversion-symmetric band.</p><p><b>Representation.</b> Write the site-amplitude equation, exploit translation symmetry or match the impurity site, and check probability current, a band-edge limit, or exponential normalizability.</p><p><b>Solution.</b> All occupied velocities originally cancel; removing the electron leaves the negative of its charge and current contribution, which is represented by a positive-charge hole.</p><p><b>Physical interpretation.</b> Hole dynamics compresses many-electron bookkeeping.</p><p><b>Verification.</b> A fully filled band has zero net current.</p><p><b>Extension.</b> Use a nonsymmetric nonequilibrium distribution.</p><p><b>Why this solution is trustworthy.</b> The independent check is: A fully filled band has zero net current. For the extension-Use a nonsymmetric nonequilibrium distribution.-identify the first equation or modeling assumption that changes before recomputing the result.</p>",
+    "heading": "Worked Example 11 - Hole velocity",
+    "kind": "example"
+   },
+   {
+    "body": "<p><b>Question.</b> What makes a lattice state a Bloch state?</p>",
+    "heading": "Concept Check 1",
+    "kind": "check",
+    "answer": "<p><b>Answer.</b> Translation by one cell multiplies its amplitude by one fixed phase.</p>"
+   },
+   {
+    "body": "<p><b>Question.</b> Why is k periodic modulo a reciprocal-lattice vector?</p>",
+    "heading": "Concept Check 2",
+    "kind": "check",
+    "answer": "<p><b>Answer.</b> Only the phases at discrete sites enter this one-orbital model.</p>"
+   },
+   {
+    "body": "<p><b>Question.</b> What controls a packet's center velocity?</p>",
+    "heading": "Concept Check 3",
+    "kind": "check",
+    "answer": "<p><b>Answer.</b> The energy gradient divided by ℏ.</p>"
+   },
+   {
+    "body": "<p><b>Question.</b> What does negative effective mass mean?</p>",
+    "heading": "Concept Check 4",
+    "kind": "check",
+    "answer": "<p><b>Answer.</b> It means negative band curvature near an upper extremum, not negative rest mass.</p>"
+   },
+   {
+    "body": "<p><b>Question.</b> Why can a filled band carry no small net current?</p>",
+    "heading": "Concept Check 5",
+    "kind": "check",
+    "answer": "<p><b>Answer.</b> Its occupied k and minus k velocities cancel and nearby states are unavailable.</p>"
+   },
+   {
+    "body": "<p><b>Question.</b> Why does <i>γ=1+β</i>?</p>",
+    "heading": "Concept Check 6",
+    "kind": "check",
+    "answer": "<p><b>Answer.</b> The unique defect-site amplitude must match the left and right scattering expressions.</p>"
+   },
+   {
+    "body": "<p><b>Question.</b> What makes an impurity state bound?</p>",
+    "heading": "Concept Check 7",
+    "kind": "check",
+    "answer": "<p><b>Answer.</b> Its energy is outside the propagating band and its amplitude decays in both spatial directions.</p>"
+   },
+   {
+    "body": "<p><b>Question.</b> Why can a scattering pole describe a bound state?</p>",
+    "heading": "Concept Check 8",
+    "kind": "check",
+    "answer": "<p><b>Answer.</b> At the pole a decaying solution exists with no incident wave.</p>"
+   }
+  ]
+ },
+ {
+  "id": "review",
+  "title": "Review and reference",
+  "page": 25,
+  "groups": [
+   {
+    "body": "<p>Do not interpret hopping as classical random jumps, count reciprocal copies as new states, substitute phase velocity for group velocity, extend effective mass across an entire band, mistake a hole for a positron, add reflected probabilities before amplitudes for multiple defects, equate transmission amplitude with probability across unequal channels, or accept a complex-k root without checking decay and the physical analytic branch.</p>",
+    "heading": "Common mistake",
+    "kind": "alert"
+   },
+   {
+    "body": "<p>A periodic one-orbital chain obeys a nearest-neighbor amplitude equation whose translation eigenstates have <i>E=E<sub>0</sub>-2Acos(kb)</i>. A packet moves at ℏ<i><sup>−1</sup>dE/dk</i> and near an extremum behaves with an effective mass set by curvature. In three dimensions these results become gradients and mass tensors; additional orbitals generate multiple bands and hole descriptions. A single on-site imperfection coherently reflects and transmits Bloch waves with conserved flux. Attractive and repulsive defects can create exponentially localized states outside the band. Continuing the scattering amplitudes to complex k shows that physical bound states appear as poles on decaying branches.</p>",
+    "heading": "Chapter summary",
+    "major": true
+   },
+   {
+    "heading": "Formula sheet",
+    "kind": "part",
+    "body": ""
+   },
+   {
+    "body": "<span class=\"fl-display\">i\\hbar \\dot C_n=E_0 C_n-A(C_{n+1}+C_{n-1}),\\quad\\dot\\rho _n=J_{n-1\\to n}-J_{n\\to n+1},\\quad J_{n\\to n+1}=\\frac{2A}\\hbar \\operatorname{Im}(C_n^*C_{n+1})</span>",
+    "heading": "13-1 States for an electron in a one-dimensional lattice"
+   },
+   {
+    "body": "<span class=\"fl-display\">C_n=C_0e^{iknb},\\quad E(k)=E_0-2A\\cos (kb)</span>",
+    "heading": "13-2 States of definite energy"
+   },
+   {
+    "body": "<span class=\"fl-display\">C_n(t)=\\int a(k)e^{iknb-iE(k)t/\\hbar }dk,\\quad v_g=\\frac1\\hbar \\frac{dE}{dk}=\\frac{2Ab}\\hbar \\sin (kb)</span>",
+    "heading": "13-3 Time-dependent states"
+   },
+   {
+    "body": "<span class=\"fl-display\">E(\\mathbf k)=E_0-2A_x\\cos (k_xb_x)-2A_y\\cos (k_y b_y)-2A_z\\cos (k_zb_z)</span>",
+    "heading": "13-4 An electron in a three-dimensional lattice"
+   },
+   {
+    "body": "<span class=\"fl-display\">E_s(\\mathbf k)=E_s^{(0)}+\\Delta_s(\\mathbf k),\\quad\\Delta_s(\\mathbf k+\\mathbf G)=\\Delta_s(\\mathbf k),\\quad\\mathbf v_s=\\frac1\\hbar \\nabla _{\\mathbf k}E_s</span>",
+    "heading": "13-5 Other states in a lattice"
+   },
+   {
+    "body": "<span class=\"fl-display\">C_n=e^{iknb}+\\beta  e^{-iknb}\\ (n&lt;0),\\quad C_n=\\gamma  e^{iknb}\\ (n&gt;0),\\quad\\beta =\\frac{-F}{F-2iA\\sin (kb)},\\quad\\gamma =1+\\beta</span>",
+    "heading": "13-6 Scattering from imperfections in the lattice"
+   },
+   {
+    "body": "<span class=\"fl-display\">E_b=E_0-\\sqrt{4A^2+F^2}\\quad(F&lt;0),\\quad C_n=C_0e^{-\\kappa|n|b},\\quad |C_0|^2=\\tanh(\\kappa b)</span>",
+    "heading": "13-7 Trapping by a lattice imperfection"
+   },
+   {
+    "body": "<span class=\"fl-display\">F-2iA\\sin (kb)=0,\\quad k=i\\kappa\\implies|F|=2A\\sinh(\\kappa b)</span>",
+    "heading": "13-8 Scattering amplitudes and bound states"
+   },
+   {
+    "body": "<ul><li><b>site orbital.</b> Localized basis state retained at one lattice position.</li><li><b>hopping amplitude.</b> Off-diagonal energy coupling between sites.</li><li><b>Bloch phase.</b> Translation eigenvalue accumulated per unit cell.</li><li><b>Brillouin zone.</b> One nonredundant interval or region of crystal wave vector.</li><li><b>bandwidth.</b> Difference between maximum and minimum energy in a band.</li><li><b>group velocity.</b> Energy gradient with respect to crystal wave vector divided by ℏ.</li><li><b>effective mass.</b> Inverse curvature measure controlling near-extremum dynamics.</li><li><b>mass tensor.</b> Directional generalization built from the k-space Hessian.</li><li><b>hole.</b> Missing-electron quasiparticle relative to a filled band.</li><li><b>imperfection.</b> Local departure from perfect lattice parameters.</li><li><b>reflection amplitude.</b> Complex coefficient of the outgoing wave on the incident side.</li><li><b>flux conservation.</b> Equality of incident current with reflected plus transmitted currents.</li><li><b>localization length.</b> Inverse spatial decay rate of a bound state.</li><li><b>analytic continuation.</b> Extension of an amplitude from real to complex wave number.</li><li><b>physical pole.</b> Scattering singularity on a branch satisfying bound-state boundary conditions.</li></ul>",
+    "heading": "Glossary",
+    "major": true
+   }
+  ]
+ }
+]);

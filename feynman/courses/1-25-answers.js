@@ -1,0 +1,602 @@
+Feynman.add('1-25', 'answers', {
+ "MCQ-01": {
+  "answer": "C",
+  "page": 3,
+  "why": "<p>This single identity states additivity and homogeneity for arbitrary functions <i>x,y</i> and constants <i>a,b</i>.</p><p>A useful consequence of C is <i>L[0]=0</i>, obtained by setting both constants to zero. The test must hold for arbitrary functions and constants, not only a few examples.</p>",
+  "other": {
+   "A": "<p>Linearity concerns sums and constant multiples, not products of two input functions. Product preservation is a different algebraic property.</p>",
+   "B": "<p>A constant added to the input need not pass through unchanged; derivatives and coefficients act on it according to the operator.</p>",
+   "D": "<p>Some linear operators commute with differentiation under suitable conditions, but that is not the definition and need not hold for time-varying coefficients.</p>"
+  }
+ },
+ "MCQ-02": {
+  "answer": "A",
+  "page": 3,
+  "why": "<p>Every occurrence of <i>x</i> or a derivative is to the first power and is multiplied only by a prescribed function of time. Time variation does not by itself break linearity.</p><p>One can move the constant in D to the right side and then use the remaining differential terms as a linear operator. That rearrangement does not make the original mapping linear.</p>",
+  "other": {
+   "B": "<p>Squaring <i>x</i> creates cross-terms under addition, so the operator fails superposition.</p>",
+   "C": "<p>Absolute value fails constant scaling for negative constants and does not distribute over sums.</p>",
+   "D": "<p>The added constant makes <i>L[0]=4</i>, whereas a linear operator must map zero to zero.</p>"
+  }
+ },
+ "MCQ-03": {
+  "answer": "D",
+  "page": 3,
+  "why": "<p>Linearity gives <i>L[x<sub>1</sub>-x<sub>2</sub>]=L[x<sub>1</sub>]-L[x<sub>2</sub>]=F-F=0</i>.</p><p>This result explains why initial-condition dependence lives in the homogeneous solution. If all homogeneous motions decay, any two responses to the same drive converge in the long-time limit.</p>",
+  "other": {
+   "A": "<p>The difference subtracts the two identical inputs; it does not add them.</p>",
+   "B": "<p>A difference of two same-input solutions does not retain one copy of the input.</p>",
+   "C": "<p>Reversing the subtraction would change the sign of a homogeneous difference, but zero remains zero.</p>"
+  }
+ },
+ "MCQ-04": {
+  "answer": "B",
+  "page": 3,
+  "why": "<p>A second-order initial-value problem normally needs two independent data, such as <i>x(0)</i> and <i>(d(x)/dt)(0)</i>, so its general homogeneous solution needs two adjustable constants.</p>",
+  "other": {
+   "A": "<p>The order of an equation is not counted by the number of applied forces; one total forcing function can contain many contributions.</p>",
+   "C": "<p>Both independent functions describe the same coordinate motion; neither is reserved exclusively for a conserved quantity.</p>",
+   "D": "<p>Complex roots often occur in conjugate pairs for real coefficients, but overdamped equations have two real roots and still require two solutions.</p><p>\"Independent\" means one solution is not a constant multiple of the other. A dependent pair cannot fit arbitrary initial data.</p>"
+  }
+ },
+ "MCQ-05": {
+  "answer": "B",
+  "page": 4,
+  "why": "<p><i>L[x<sub>p</sub>+x<sub>h</sub>]=L[x<sub>p</sub>]+L[x<sub>h</sub>]=F+0=F</i>.</p><p>The particular solution is not unique: adding any homogeneous solution makes another particular member of the driven family. Initial conditions determine which member is physically realized.</p>",
+  "other": {
+   "A": "<p>It equals zero and therefore produces zero input, not <i>F</i>, unless <i>F=0</i>.</p>",
+   "C": "<p>It produces <i>2F</i> because the particular response has been doubled.</p>",
+   "D": "<p>Products of solutions are not generally preserved by a linear differential operator; product differentiation generates cross-terms.</p>"
+  }
+ },
+ "MCQ-06": {
+  "answer": "A",
+  "page": 4,
+  "why": "<p>Neither <i>cos2t</i> nor <i>sin2t</i> is a constant multiple of the other, and together they span all real solutions of <i>(d²(x)/dt²)+4x=0</i>.</p><p>Their values and derivatives at <i>t=0</i> form independent directions: cosine sets displacement while sine sets initial velocity after the appropriate frequency factor.</p>",
+  "other": {
+   "B": "<p>The second function is three times the first, so the pair contributes only one independent shape.</p>",
+   "C": "<p>The functions differ only by a factor of <i>-1</i>.</p>",
+   "D": "<p>Neither squared function satisfies the homogeneous equation; each contains a constant and a <i>4t</i> harmonic.</p>"
+  }
+ },
+ "MCQ-07": {
+  "answer": "C",
+  "page": 4,
+  "why": "<p>For <i>x<sub>p</sub>=Acos t</i>, substitution gives <i>(9-1)Acos t=8cos t</i>, so <i>A=1</i>.</p><p>The natural frequency is <i>3 rad s<sup>−1</sup></i>, while the drive is <i>1 rad s<sup>−1</sup></i>. A homogeneous term may be added to impose initial conditions without changing the forcing.</p>",
+  "other": {
+   "A": "<p>Substitution gives <i>(-8+72)cos t=64cos t</i>, eight times too large.</p>",
+   "B": "<p>This treats the static stiffness alone; the acceleration term changes the required coefficient.</p>",
+   "D": "<p>It produces <i>-8cos t</i>, the opposite forcing.</p>"
+  }
+ },
+ "MCQ-08": {
+  "answer": "D",
+  "page": 5,
+  "why": "<p>Two same-input solutions differ homogeneously; if that difference decays, the long-time responses converge.</p><p>The statement assumes stability. At exact resonance without damping, a bounded steady sinusoidal solution may not exist, and an unstable system magnifies rather than forgets initial differences.</p>",
+  "other": {
+   "A": "<p>Order determines how many initial data are needed, not whether their influence decays.</p>",
+   "B": "<p>Sinusoidal input does not erase an undamped or unstable homogeneous component.</p>",
+   "C": "<p>Without damping, free oscillations generally persist, so different initial conditions remain visible.</p>"
+  }
+ },
+ "MCQ-09": {
+  "answer": "A",
+  "page": 5,
+  "why": "<p>The cubic term generates <i>a<sup>3</sup>x<sup>3</sup></i> under scaling and cross-terms under addition, violating linearity.</p><p>Real springs often acquire nonlinear terms at large extension. The original equation can remain a useful small-amplitude approximation when <i>|α x<sup>3</sup>|&lt;&lt;|kx|</i>.</p>",
+  "other": {
+   "B": "<p>A prescribed <i>k(t)</i> still multiplies <i>x</i> linearly, although the system is no longer time invariant.</p>",
+   "C": "<p>Adding external forces is exactly the situation superposition handles.</p>",
+   "D": "<p>A consistent unit conversion rescales variables and constants but does not change the equation's structural linearity.</p>"
+  }
+ },
+ "MCQ-10": {
+  "answer": "C",
+  "page": 5,
+  "why": "<p><i>A[0]=5</i>, directly contradicting the necessary condition that a linear map send the zero function to zero.</p><p>The zero test is necessary but not sufficient: an operator can map zero to zero and still fail additivity, as <i>x maps to x<sup>2</sup></i> does.</p>",
+  "other": {
+   "A": "<p>Derivatives are linear operations; their order does not make an operator nonlinear.</p>",
+   "B": "<p>Constant coefficients are compatible with linearity but do not overcome an additive offset.</p>",
+   "D": "<p>Rearrangement can define a different linear operator and move <i>5</i> into the input, but it does not change the original mapping.</p>"
+  }
+ },
+ "MCQ-11": {
+  "answer": "B",
+  "page": 5,
+  "why": "<p>Constant scaling and additivity give <i>L[2x<sub>a</sub>-3x<sub>b</sub>]=2L[x<sub>a</sub>]-3L[x<sub>b</sub>]=2F<sub>a</sub>-3F<sub>b</sub></i>.</p><p>Initial conditions must be combined consistently. If <i>x<sub>a</sub></i> and <i>x<sub>b</sub></i> include different homogeneous preparations, the weighted response includes the corresponding weighted initial states as well.</p>",
+  "other": {
+   "A": "<p>It ignores the specified coefficients and signs.</p>",
+   "C": "<p>The minus sign on the second response must also appear on its input.</p>",
+   "D": "<p>The weights cannot be discarded because a linear system preserves them.</p>"
+  }
+ },
+ "MCQ-12": {
+  "answer": "D",
+  "page": 6,
+  "why": "<p><i>550 Hz=200+350 Hz</i> is a mixing product absent from an ideal linear time-invariant response.</p><p>A nonlinear term such as the square of the summed input creates sum, difference, and harmonic frequencies. A deliberately time-varying system can also shift frequency, so the observation diagnoses failure of the combined LTI assumption.</p>",
+  "other": {
+   "A": "<p>The <i>200 Hz</i> input can legitimately produce a <i>200 Hz</i> output with altered amplitude and phase.</p>",
+   "B": "<p>The same is true of the <i>350 Hz</i> component.</p>",
+   "C": "<p>Different gains and phase shifts at the two input frequencies are ordinary linear filtering.</p>"
+  }
+ },
+ "MCQ-13": {
+  "answer": "C",
+  "page": 6,
+  "why": "<p>The transfer magnitude peaks near resonance, so the tuned carrier contributes far more output than equally strong off-resonant carriers.</p><p>Selection is weighting, not deletion. A finite-<i>Q</i> filter leaves some unwanted response, and nearby stations can interfere if the bandwidth is too broad.</p>",
+  "other": {
+   "A": "<p>A passive tuned circuit does not selectively violate charge conservation.</p>",
+   "B": "<p>Superposition remains the reason the separate carrier responses add.</p>",
+   "D": "<p>Converting a modulated carrier to audio or baseband requires detection; the initial resonator primarily selects frequency.</p>"
+  }
+ },
+ "MCQ-14": {
+  "answer": "A",
+  "page": 6,
+  "why": "<p>The transfer function <i>H(ω)</i> supplies a complex multiplier, encoding gain and phase for each component.</p><p>After solving each \"easy\" sinusoidal problem, inverse Fourier synthesis reconstructs the total response. The method rests on linearity, while the simple unshifted transfer-function description also rests on time invariance.</p>",
+  "other": {
+   "B": "<p>Impulse decomposition is a different basis representation; it is not what happens to each Fourier component.</p>",
+   "C": "<p>New harmonics require nonlinearity or time variation rather than ideal LTI filtering.</p>",
+   "D": "<p>Frequency dependence is the entire point of filtering; output amplitudes generally differ.</p>"
+  }
+ },
+ "MCQ-15": {
+  "answer": "B",
+  "page": 6,
+  "why": "<p>The impulse is characterized by unit integral, and <i>h(t)</i> is the output it produces under specified zero-state conditions.</p><p>Once <i>h(t)</i> is known for a linear time-invariant system, shifted and scaled copies can be integrated to predict the response to an arbitrary input.</p>",
+  "other": {
+   "A": "<p>A unit constant input produces a step or DC response, not an impulse response.</p>",
+   "C": "<p>A zero-frequency Fourier coefficient is a DC component, not the full time-domain kernel.</p>",
+   "D": "<p>A transient may arise from initial energy rather than an applied impulse and need not have unit normalization.</p>"
+  }
+ },
+ "MCQ-16": {
+  "answer": "D",
+  "page": 7,
+  "why": "<p>Causality requires no output contribution before the impulse acts, so <i>h(t)=0</i> for negative delay.</p><p>Electronic measurement and offline filtering can introduce apparent pre-ringing or shifted time origins; those must be distinguished from the physical causal system being modeled.</p>",
+  "other": {
+   "A": "<p>A causal response generally occurs at and after the input, so setting it to zero for positive time reverses the condition.</p>",
+   "B": "<p>An even kernel would usually have a pre-response mirroring the future response and would not be causal.</p>",
+   "C": "<p>Oscillatory impulse responses can change sign while remaining perfectly causal.</p>"
+  }
+ },
+ "MCQ-17": {
+  "answer": "A",
+  "page": 7,
+  "why": "<p>Each earlier input slice <i>F(τ)dτ</i> launches a delayed response <i>h(t-τ)</i>, and integrating all <i>τ≤ t</i> enforces causality.</p><p>The dimensions also check: if <i>h</i> is displacement per impulse, then <i>hF dτ</i> has displacement units.</p>",
+  "other": {
+   "B": "<p>Pointwise multiplication does not account for memory or delayed responses.</p>",
+   "C": "<p>It depends on future input values and is acausal under the stated interpretation.</p>",
+   "D": "<p>It uses the wrong delay structure and integrates with respect to <i>t</i>, the fixed observation variable.</p>"
+  }
+ },
+ "MCQ-18": {
+  "answer": "C",
+  "page": 7,
+  "why": "<p>Small radian magnitude makes the neglected cubic and higher terms small compared with the linear term.</p><p>At <i>10°=0.1745 rad</i>, the leading restoring-term error is roughly <i>θ<sup>2</sup>/6</i>, about <i>0.5%</i>.</p>",
+  "other": {
+   "A": "<p>The Taylor series <i>sinθ=θ-θ<sup>3</sup>/6+·s</i> uses a dimensionless radian measure; numerical degrees cannot be inserted directly.</p>",
+   "B": "<p>Pendulum mass cancels from the ideal equation and does not control the approximation.</p>",
+   "D": "<p>Damping changes the equation but is not what justifies replacing sine by its argument.</p>"
+  }
+ },
+ "MCQ-19": {
+  "answer": "C",
+  "page": 8,
+  "why": "<p>Dividing the leading absolute error <i>θ<sup>3</sup>/6</i> by the retained value <i>θ</i> gives <i>θ<sup>2</sup>/6</i>.</p><p>The error estimate concerns the restoring term. The pendulum period has a different leading fractional correction, approximately <i>θ<sub>0</sub><sup>2</sup>/16</i>.</p>",
+  "other": {
+   "A": "<p>The relative error is quadratic, not linear, in small amplitude.</p>",
+   "B": "<p><i>θ<sup>3</sup>/6</i> is the leading absolute difference <i>θ-sinθ</i>, not that difference divided by <i>θ</i>.</p>",
+   "D": "<p>This does not tend to zero as <i>θ→0</i>, so it cannot describe a good small-angle approximation.</p>"
+  }
+ },
+ "MCQ-20": {
+  "answer": "B",
+  "page": 8,
+  "why": "<p>Phase or trigger misalignment makes point-by-point addition compare different stages of the cycles, producing a systematic false residual.</p><p>A defensible test synchronizes the acquisitions, preserves identical initial conditions, and compares the residual with independent noise and calibration uncertainties.</p>",
+  "other": {
+   "A": "<p>Voltage is a legitimate common response unit; units do not create a superposition residual if calibration is consistent.</p>",
+   "C": "<p>A gain below unity is entirely compatible with a linear passive system.</p>",
+   "D": "<p>Additional cycles can improve averaging and do not by themselves violate superposition.</p>"
+  }
+ },
+ "MCQ-21": {
+  "answer": "D",
+  "page": 8,
+  "why": "<p>If <i>k(t)</i> is prescribed independently of <i>x</i>, then <i>k(t)(ax+by)=a k(t)x+b k(t)y</i>.</p><p>Such a system is linear but time varying. Delaying the input need not simply delay the output, so a single convolution kernel depending only on <i>t-τ</i> may no longer describe it.</p>",
+  "other": {
+   "A": "<p>The mathematical form of the independent variable does not establish operator linearity.</p>",
+   "B": "<p>A time-varying equation may be either homogeneous or driven.</p>",
+   "C": "<p>A changing coefficient affects the response and cannot generally be discarded.</p>"
+  }
+ },
+ "MCQ-22": {
+  "answer": "A",
+  "page": 8,
+  "why": "<p>Fourier analysis builds a signal from sinusoids, whereas the Green's-function method builds it from shifted impulses and their causal responses.</p><p>The two representations are themselves connected: the transfer function is the Fourier transform of the impulse response for an LTI system.</p>",
+  "other": {
+   "B": "<p>Both methods depend on adding scaled elementary responses.</p>",
+   "C": "<p>Ordinary Fourier transfer methods are especially powerful for linear time-invariant systems.</p>",
+   "D": "<p>When both are applied correctly to the same model and conditions, they are alternative representations of the same physical output.</p>"
+  }
+ },
+ "MCQ-23": {
+  "answer": "B",
+  "page": 9,
+  "why": "<p>Roots <i>-β± iω<sub>d</sub></i> produce an oscillation multiplied by <i>e<sup>−β t</sup></i>.</p><p>Because oscillator energy is approximately proportional to amplitude squared, its weak-damping envelope falls as <i>e<sup>−2β t</sup></i>, twice the exponent of amplitude.</p>",
+  "other": {
+   "A": "<p>A linear decline is only a short-time approximation to an exponential and can become negative if extended.</p>",
+   "C": "<p>A positive exponent describes instability or active gain, not passive viscous damping.</p>",
+   "D": "<p>The envelope is nonoscillatory; cosine describes the carrier motion within it.</p>"
+  }
+ },
+ "MCQ-24": {
+  "answer": "C",
+  "page": 9,
+  "why": "<p><i>δ=ln(A<sub>n</sub>/A<sub>n+1</sub>)=ln(1/0.80)≈0.223</i>.</p><p>If the peaks are one period apart, <i>β=δ/T<sub>d</sub></i>. If they are <i>N</i> periods apart, divide <i>ln(A<sub>n</sub>/A<sub>n+N</sub>)</i> by <i>N</i> before using the per-cycle relation.</p>",
+  "other": {
+   "A": "<p>The peak ratio is not itself the logarithmic decrement.</p>",
+   "B": "<p>A decaying amplitude gives a positive decrement under the conventional definition.</p>",
+   "D": "<p><i>ln0.80</i> is negative and corresponds to <i>ln(A<sub>n+1</sub>/A<sub>n</sub>)</i>.</p>"
+  }
+ },
+ "MCQ-25": {
+  "answer": "D",
+  "page": 9,
+  "why": "<p>Constant-magnitude sliding friction tends to remove a roughly fixed energy-related displacement amount each half-cycle, unlike the equal fractional peak reduction of linear viscous damping.</p><p>A plot of <i>ln|A<sub>n</sub>|</i> against peak time should be straight for ideal viscous exponential decay. Curvature or an approximately linear <i>A<sub>n</sub></i> plot can support an alternative friction model.</p>",
+  "other": {
+   "A": "<p>Both viscous damping and dry friction dissipate energy.</p>",
+   "B": "<p>Acceleration changes sign in many oscillations regardless of the loss law.</p>",
+   "C": "<p>Both models can have turning points while motion continues.</p>"
+  }
+ },
+ "MCQ-26": {
+  "answer": "B",
+  "page": 9,
+  "why": "<p>At exact resonance the drive can do positive net work cycle after cycle. With no damping or other limiting mechanism, energy and amplitude continue to grow.</p><p>The divergent \"steady-state amplitude\" flags that a bounded eternal steady state was assumed where none exists. Finite drive duration, damping, source limits, and nonlinearity bound every real experiment.</p>",
+  "other": {
+   "A": "<p>The restoring force vanishes only at equilibrium, not throughout resonant motion.</p>",
+   "C": "<p>Resonance occurs near the nonzero natural frequency, not at zero drive frequency.</p>",
+   "D": "<p>Mass remains in the equation and helps set the natural frequency.</p>"
+  }
+ },
+ "MCQ-27": {
+  "answer": "A",
+  "page": 10,
+  "why": "<p>Stronger loss limits the resonant energy buildup and makes the system respond appreciably over a wider frequency range relative to its lower peak.</p><p>For light damping, <i>Q≈ mω<sub>0</sub>/b</i> and <i>Δω≈ω<sub>0</sub>/Q</i>. Increasing <i>b</i> lowers <i>Q</i> and increases the half-power bandwidth.</p>",
+  "other": {
+   "B": "<p>Raising and narrowing are effects of reducing, not increasing, damping.</p>",
+   "C": "<p>A linear system preserves input frequencies; it does not convert them all to the natural frequency.</p>",
+   "D": "<p>The damping term appears explicitly in the transfer-function denominator.</p>"
+  }
+ },
+ "MCQ-28": {
+  "answer": "D",
+  "page": 10,
+  "why": "<p>Setting the characteristic discriminant <i>b<sup>2</sup>-4mk</i> to zero gives <i>b<sub>c</sub>=2√(mk)</i>.</p><p>Below <i>b<sub>c</sub></i>, roots are complex and the free response oscillates. At <i>b<sub>c</sub></i> the root is repeated; above it, two negative real roots produce nonoscillatory decay for positive parameters.</p>",
+  "other": {
+   "A": "<p>It is smaller than the required value by a factor of two.</p>",
+   "B": "<p>Its dimensions are not those of a damping coefficient.</p>",
+   "C": "<p>It also has incorrect dimensions and inverse parameter dependence.</p>"
+  }
+ },
+ "MCQ-29": {
+  "answer": "C",
+  "page": 10,
+  "why": "<p>Energy scales quadratically with the oscillation amplitude, so <i>(e<sup>−β t</sup>)<sup>2</sup>=e<sup>−2β t</sup></i> in the weak-damping envelope approximation.</p><p>The exact instantaneous energy has within-cycle variation relative to a smooth envelope. The exponential envelope becomes especially clean when damping is weak and many cycles occur before large decay.</p>",
+  "other": {
+   "A": "<p>This is the amplitude envelope, not the energy envelope.</p>",
+   "B": "<p>Passive damping cannot create exponential energy growth.</p>",
+   "D": "<p>Mechanical energy decreases because the damping power is <i>b(d(x)/dt)<sup>2</sup></i>.</p>"
+  }
+ },
+ "MCQ-30": {
+  "answer": "A",
+  "page": 10,
+  "why": "<p>In the large-damping limit, one root is approximately <i>-k/b</i>, whose magnitude becomes small as <i>b</i> grows, creating a slow mode.</p><p>Critical damping gives the fastest nonoscillatory return under commonly specified initial conditions. Adding far more damping can impede motion so strongly that equilibration becomes sluggish.</p>",
+  "other": {
+   "B": "<p>Overdamped roots are real, so there is no oscillation frequency.</p>",
+   "C": "<p>The spring still stores potential energy and supplies the restoring tendency.</p>",
+   "D": "<p>Purely imaginary roots describe undamped oscillation, not overdamping.</p>"
+  }
+ },
+ "MCQ-31": {
+  "answer": "B",
+  "page": 11,
+  "why": "<p>The inertial terms match as <i>m(d²(x)/dt²)→ L(d²(q)/dt²)</i>.</p><p>The associated state correspondence is velocity <i>v=(d(x)/dt)→ I=(d(q)/dt)</i>. The analogy transfers differential-equation structure, not units or material identity.</p>",
+  "other": {
+   "A": "<p>Capacitance corresponds inversely to spring stiffness in this force-voltage analogy.</p>",
+   "C": "<p>Resistance corresponds to viscous damping <i>b</i>.</p>",
+   "D": "<p>Conductance is reciprocal resistance and has no direct role in the stated series equation mapping.</p>"
+  }
+ },
+ "MCQ-32": {
+  "answer": "C",
+  "page": 11,
+  "why": "<p>The terms <i>kx</i> and <i>q/C</i> match when <i>x→ q</i>, giving <i>k→1/C</i>.</p><p>The natural-frequency mapping confirms the result: <i>√(k/m)→1/√(LC)</i>.</p>",
+  "other": {
+   "A": "<p>A larger <i>C</i> reduces electrical restoring voltage for a given charge, so it corresponds to greater compliance, not greater stiffness.</p>",
+   "B": "<p>Inductance multiplies charge acceleration and corresponds to mass.</p>",
+   "D": "<p>Reciprocal resistance is conductance, associated with loss rather than energy storage.</p>"
+  }
+ },
+ "MCQ-33": {
+  "answer": "A",
+  "page": 11,
+  "why": "<p>Since displacement maps to charge, differentiating gives velocity <i>(d(x)/dt)→(d(q)/dt)=I</i>.</p><p>This mapping also aligns dissipative power: <i>bv<sup>2</sup>→ RI<sup>2</sup></i>. It aligns source power as well: <i>Fv→ VI</i>.</p>",
+  "other": {
+   "B": "<p>Charge corresponds to mechanical displacement itself.</p>",
+   "C": "<p>Voltage is the generalized drive corresponding to force.</p>",
+   "D": "<p>Resistance is a parameter corresponding to viscous damping.</p>"
+  }
+ },
+ "MCQ-34": {
+  "answer": "D",
+  "page": 11,
+  "why": "<p>Combining <i>P=VI</i> with <i>V=IR</i> gives <i>P=I<sup>2</sup>R≥0</i> for a passive resistor.</p><p>For a sinusoidal current, this is instantaneous power when <i>I</i> is instantaneous. Average power uses <i>I<sub>rms</sub><sup>2</sup>R</i>, or one half the peak-current square times <i>R</i>.</p>",
+  "other": {
+   "A": "<p><i>IR</i> is voltage, not power, and its units are volts.</p>",
+   "B": "<p><i>I/R</i> has neither the correct physical dependence nor watt units.</p>",
+   "C": "<p>Dividing by <i>R</i> applies when voltage is squared, not current.</p>"
+  }
+ },
+ "MCQ-35": {
+  "answer": "B",
+  "page": 12,
+  "why": "<p><i>V<sub>L</sub>=L dI/dt=0</i> for constant <i>I</i>, but <i>U<sub>L</sub>=LI<sup>2</sup>/2</i> can be nonzero.</p><p>The phrase \"inductors oppose current\" is misleading. They oppose rapid <i>change</i> in current, analogous to how mass resists acceleration rather than velocity itself.</p>",
+  "other": {
+   "A": "<p>Constant current requires zero ideal inductor voltage, while stored energy can remain finite.</p>",
+   "C": "<p>An ideal inductor can carry steady direct current.</p>",
+   "D": "<p>The voltage depends on the rate of current change, not current divided by inductance.</p>"
+  }
+ },
+ "MCQ-36": {
+  "answer": "D",
+  "page": 12,
+  "why": "<p>Integrating <i>dW=V dq=(q/C)dq</i> from zero to <i>q=CV</i> yields <i>U<sub>C</sub>=q<sup>2</sup>/(2C)=CV<sup>2</sup>/2</i>.</p><p>An ideal capacitor can return this energy. Dielectric loss, leakage, and series resistance make real capacitors imperfectly conservative.</p>",
+  "other": {
+   "A": "<p>It is twice the correct stored energy.</p>",
+   "B": "<p><i>q/C</i> is capacitor voltage, not energy.</p>",
+   "C": "<p>It has inappropriate dimensions and inverse voltage dependence.</p>"
+  }
+ },
+ "MCQ-37": {
+  "answer": "C",
+  "page": 12,
+  "why": "<p>Kirchhoff voltage addition gives <i>L(d²(q)/dt²)+R(d(q)/dt)+q/C=V(t)</i>, directly matching <i>m(d²(x)/dt²)+b(d(x)/dt)+kx=F(t)</i>.</p><p>With <i>I=(d(q)/dt)</i>, the same equation can be described through current, but the charge-coordinate form makes the analogy term by term.</p>",
+  "other": {
+   "A": "<p>Capacitance does not multiply charge acceleration in the chosen force-voltage analogy.</p>",
+   "B": "<p>It assigns resistance to inertia and inductance to damping, reversing physical roles.</p>",
+   "D": "<p>It has incorrect derivative assignments and omits the drive.</p>"
+  }
+ },
+ "MCQ-38": {
+  "answer": "A",
+  "page": 13,
+  "why": "<p>A circuit can emulate the same normalized differential equations while component values, inputs, and measured voltages are changed conveniently.</p><p>The analogue does not make the mathematics easier in principle. It realizes the mathematics in a physical system that may be faster to alter and observe.</p>",
+  "other": {
+   "B": "<p>Real circuits have noise, tolerance, heating, parasitics, saturation, and finite bandwidth.</p>",
+   "C": "<p>Analogous initial states must still be prepared or included in the solution.</p>",
+   "D": "<p>Both systems obey energy conservation; their storage and dissipation terms map structurally.</p>"
+  }
+ },
+ "MCQ-39": {
+  "answer": "D",
+  "page": 13,
+  "why": "<p><i>mean(I<sup>2</sup>)=I<sub>0</sub><sup>2</sup>/2</i>, so <i>mean(P)=Rmean(I<sup>2</sup>)=I<sub>0</sub><sup>2</sup>R/2</i>.</p><p>Equivalently, <i>I<sub>rms</sub>=I<sub>0</sub>/√(2)</i> and <i>mean(P)=I<sub>rms</sub><sup>2</sup>R</i>. Confusing peak and rms conventions produces a factor-of-two error.</p>",
+  "other": {
+   "A": "<p>It has voltage rather than power dimensions.</p>",
+   "B": "<p>It is maximum instantaneous power because it uses the peak current square without averaging.</p>",
+   "C": "<p>Division by <i>R</i> belongs to a voltage-squared form.</p>"
+  }
+ },
+ "MCQ-40": {
+  "answer": "B",
+  "page": 13,
+  "why": "<p>The correspondence transfers mathematical relationships and normalized behavior while the underlying physical quantities remain distinct.</p><p>A sound model specifies scaling, parameter correspondences, initial conditions, and the range in which both physical realizations remain linear.</p>",
+  "other": {
+   "A": "<p>Analogous variables normally have different units; equality of equation form is what matters.</p>",
+   "C": "<p>Parasitics and nonlinearities can make the circuit cease to obey the intended analogue equation.</p>",
+   "D": "<p>The analogy is especially useful for transients and oscillations at nonzero frequency.</p>"
+  }
+ },
+ "MCQ-41": {
+  "answer": "C",
+  "page": 13,
+  "why": "<p>From <i>V<sub>L</sub>=L dI/dt</i> and differentiation of <i>e<sup>iω t</sup></i>, <i>V̂<sub>L</sub>=iω LÎ</i>, so <i>Z<sub>L</sub>=iω L</i>.</p><p>The positive imaginary impedance means voltage leads current by <i>90°</i>, or equivalently current lags voltage by <i>90°</i>.</p>",
+  "other": {
+   "A": "<p>This reciprocal form is capacitor-like and has inverse inductive frequency dependence.</p>",
+   "B": "<p>The sign would correspond to choosing the opposite exponential convention without changing all other definitions consistently.</p>",
+   "D": "<p>It has the wrong frequency dependence and dimensions.</p>"
+  }
+ },
+ "MCQ-42": {
+  "answer": "D",
+  "page": 14,
+  "why": "<p>From <i>Î=iω CV̂</i>, one gets <i>Z<sub>C</sub>=V̂/Î=1/(iω C)=-i/(ω C)</i>.</p><p>Its magnitude decreases with frequency. At low frequency an ideal capacitor approaches an open circuit; at high frequency its impedance becomes small within the lumped model.</p>",
+  "other": {
+   "A": "<p><i>iω C</i> is the capacitor admittance, not impedance.</p>",
+   "B": "<p>It has the wrong sign under the stated <i>e<sup>iω t</sup></i> convention.</p>",
+   "C": "<p>It has incorrect dimensions and omits the imaginary phase factor.</p>"
+  }
+ },
+ "MCQ-43": {
+  "answer": "A",
+  "page": 14,
+  "why": "<p>Series elements carry the same phasor current, while their phasor voltage drops add, giving <i>Z<sub>s</sub>=Z<sub>1</sub>+Z<sub>2</sub></i>.</p><p>For example, <i>i40 Ω</i> in series with <i>-i40 Ω</i> sums to zero ideal reactance, not <i>80 Ω</i>.</p>",
+  "other": {
+   "B": "<p>This is the two-branch parallel formula.</p>",
+   "C": "<p>It is total admittance for parallel elements, not a series impedance.</p>",
+   "D": "<p>Magnitudes add only when the impedance phasors share a direction; reactive parts may cancel.</p>"
+  }
+ },
+ "MCQ-44": {
+  "answer": "C",
+  "page": 14,
+  "why": "<p>The common voltage produces <i>Î<sub>j</sub>=Y<sub>j</sub>V̂</i>; adding currents gives <i>Y<sub>p</sub>=Σ<sub>j</sub>Y<sub>j</sub></i>.</p><p>Since <i>Y=1/Z</i>, the equivalent impedance satisfies <i>1/Z<sub>p</sub>=1/Z<sub>1</sub>+1/Z<sub>2</sub></i>. Complex reciprocals must be evaluated before addition.</p>",
+  "other": {
+   "A": "<p>Phase angles do not simply add for parallel branches.</p>",
+   "B": "<p>Branch currents may have different phases, so magnitude addition is generally wrong.</p>",
+   "D": "<p>Parallel branch voltages are equal rather than added.</p>"
+  }
+ },
+ "MCQ-45": {
+  "answer": "B",
+  "page": 14,
+  "why": "<p>Equal inductive and capacitive reactances cancel, leaving a purely resistive series impedance.</p><p>Solving <i>ω L=1/(ω C)</i> gives <i>ω<sub>0</sub>=1/√(LC)</i>. At this frequency a fixed-voltage ideal series RLC current is maximal.</p>",
+  "other": {
+   "A": "<p>Resistance need not vanish; it sets the finite current and loss.</p>",
+   "C": "<p>Inductance and capacitance have different units and do not become equal.</p>",
+   "D": "<p>This ratio is a damping scale, not the LC resonance condition.</p>"
+  }
+ },
+ "MCQ-46": {
+  "answer": "A",
+  "page": 14,
+  "why": "<p><i>V̂<sub>L</sub>=iω LÎ</i> and <i>V̂<sub>C</sub>=-iÎ/(ω C)</i> are opposite and equal at resonance, so their sum vanishes.</p><p>In a high-<i>Q</i> circuit, each reactive voltage can greatly exceed the source voltage even while the two cancel in the loop sum. Component ratings must account for that magnification.</p>",
+  "other": {
+   "B": "<p>Current is generally largest, not zero, for fixed source voltage.</p>",
+   "C": "<p>Resistor voltage is in phase with current.</p>",
+   "D": "<p>The total ideal series impedance is <i>R</i>, not infinity.</p>"
+  }
+ },
+ "MCQ-47": {
+  "answer": "D",
+  "page": 15,
+  "why": "<p>With negligible node charge accumulation, total current entering equals total current leaving, expressing charge conservation.</p><p>Using signed currents, one writes <i>Σ<sub>j</sub> I<sub>j</sub>=0</i>. The law applies to phasors at one frequency as well as instantaneous currents under the lumped-circuit approximation.</p>",
+  "other": {
+   "A": "<p>Loop energy-per-charge balance is associated with Kirchhoff's voltage law.</p>",
+   "B": "<p>Only series elements necessarily share current; junction branches generally differ.</p>",
+   "C": "<p>A node can have any reference-relative voltage.</p>"
+  }
+ },
+ "MCQ-48": {
+  "answer": "B",
+  "page": 15,
+  "why": "<p>Inductive and capacitive contributions point in opposite imaginary directions and can partially or completely cancel.</p><p>For orthogonal real and imaginary parts, the combined magnitude follows a square root of squares rather than an arithmetic sum.</p>",
+  "other": {
+   "A": "<p>An ohm is a real SI derived unit; complex values encode phase rather than exotic units.</p>",
+   "C": "<p>The rule applies to every mixture of resistive and reactive impedances.</p>",
+   "D": "<p>Addition is performed at a fixed operating frequency and does not change that frequency.</p>"
+  }
+ },
+ "MCQ-49": {
+  "answer": "C",
+  "page": 15,
+  "why": "<p><i>Z=30+i40 Ω</i>, so <i>|Z|=√(30<sup>2</sup>+40<sup>2</sup>)=50 Ω</i>.</p><p>The phase is <i>tan<sup>−1</sup>(40/30)=53.1°</i>, so voltage leads current for this net inductive series load.</p>",
+  "other": {
+   "A": "<p><i>70 Ω</i> adds the magnitudes as if the two phasors were aligned.</p>",
+   "B": "<p><i>10 Ω</i> would be the magnitude of opposing collinear reactances <i>i30</i> and <i>-i40</i>.</p>",
+   "D": "<p><i>1200</i> is a product of the numbers and has no role in the series magnitude.</p>"
+  }
+ },
+ "MCQ-50": {
+  "answer": "A",
+  "page": 16,
+  "why": "<p>When signal travel time is not negligible, voltage and current vary with position and a distributed field or transmission-line model is needed.</p><p>Radiation, mutual coupling, distributed inductance and capacitance, and component size relative to wavelength are related warning signs. Kirchhoff methods remain excellent when the network is electrically small and parasitics are controlled.</p>",
+  "other": {
+   "B": "<p>Resistor heating is explicitly included in ordinary lumped analysis.</p>",
+   "C": "<p>Capacitor energy storage is likewise part of the lumped element model.</p>",
+   "D": "<p>Sinusoidal sources are routinely handled by phasor Kirchhoff equations.</p>"
+  }
+ },
+ "FRQ-01": {
+  "page": 18,
+  "why": "<p><b>(a)</b> For constants <i>a,b</i> and functions <i>x,y</i>,</p><span data-pending=\"1-25A-18-15\"></span><p>The prescribed factor <i>1+t</i> does not depend on the dependent variable, so it preserves linearity.</p><p><b>(b)</b> If both functions are homogeneous solutions,</p><span data-pending=\"1-25A-18-16\"></span><p><b>(c)</b> Independence means no constants, not both zero, satisfy <i>Ax<sub>1</sub>+Bx<sub>2</sub>=0</i> for all <i>t</i>. A second-order equation normally requires two independent initial data, such as <i>x(t<sub>0</sub>)</i> and <i>(d(x)/dt)(t<sub>0</sub>)</i>; two independent basis functions provide two constants that can fit them.</p><p><b>(d)</b> For <i>N[x]=L[x]+α x<sup>2</sup></i>,</p><span data-pending=\"1-25A-18-17\"></span><p>which is not <i>aN[x]+bN[y]</i> in general. The cross-term and squared coefficients break superposition.</p>",
+  "review": "<ul><li><b>(a), 3 points:</b> substitutes arbitrary combination (1), distributes derivatives/coefficient (1), concludes correctly about time dependence (1).</li><li><b>(b), 3 points:</b> invokes linearity (1), uses both zero equations (1), reaches zero for arbitrary constants (1).</li><li><b>(c), 3 points:</b> defines independence (1), links order to two data (1), links data to two constants (1).</li><li><b>(d), 3 points:</b> expands square (1), identifies cross/scaling terms (1), states failure of linearity (1).</li></ul><p><b>Acceptable alternatives:</b> A Wronskian criterion may establish independence where differentiability permits. <b>Common</b> <b>errors:</b> Calling every time-varying equation nonlinear; testing only <i>a=b=1</i>; omitting the <i>2abxy</i> term.</p>"
+ },
+ "FRQ-02": {
+  "page": 19,
+  "why": "<p><b>(a)</b> Try <i>x<sub>p</sub>=Acos t</i>. Then</p><span data-pending=\"1-25A-19-14\"></span><p>so <i>x<sub>p</sub>=2cos t m</i>.</p><p><b>(b)</b> The homogeneous equation has natural angular frequency <i>2 rad s<sup>−1</sup></i>:</p><span data-pending=\"1-25A-19-15\"></span><p><b>(c)</b> Thus</p><span data-pending=\"1-25A-19-16\"></span><p>At <i>t=0</i>, <i>0=2+C</i>, so <i>C=-2 m</i>. Differentiation gives</p><span data-pending=\"1-25A-19-17\"></span><p>At zero, <i>1.00=2D</i>, hence <i>D=0.500 m</i>. The complete motion is</p><span data-pending=\"1-25A-19-18\"></span><p><b>(d)</b> Acting on the first term gives <i>6cos t</i>; acting on each <i>2t</i> term gives zero. The <i>2cos t</i> term is a particular forced response. The remaining natural-frequency terms are the free response selected by the initial state. In this undamped example they persist rather than decay, so \"transient\" does not necessarily mean short-lived.</p>",
+  "review": "<ul><li><b>(a), 3 points:</b> trial form (1), coefficient equation (1), <i>x<sub>p</sub>=2cos t</i> (1).</li><li><b>(b), 3 points:</b> correct characteristic/natural frequency (1), cosine term (1), sine term (1).</li><li><b>(c), 3 points:</b> applies displacement (1), applies velocity (1), correct complete expression (1).</li><li><b>(d), 3 points:</b> verifies input (1), identifies particular part (1), identifies persistent free part (1).</li></ul><p><b>Acceptable alternatives:</b> Complex exponentials or an amplitude-phase homogeneous form are equivalent. <b>Common</b> <b>errors:</b> Using <i>6/4</i> and ignoring acceleration; imposing initial data on <i>x<sub>p</sub></i> alone; differentiating <i>sin2t</i> without the factor two.</p>"
+ },
+ "FRQ-03": {
+  "page": 20,
+  "why": "<p><b>(a)</b> For <i>x<sub>a</sub>=2e<sup>−t</sup></i>,</p><span data-pending=\"1-25A-20-13\"></span><p>For <i>x<sub>b</sub>=0.30cos t+0.30sin t</i>, the cosine coefficient after applying the operator is</p><span data-pending=\"1-25A-20-14\"></span><p>and the sine coefficient is</p><span data-pending=\"1-25A-20-15\"></span><p>Thus the result is <i>3cos t=F<sub>b</sub></i>.</p><p><b>(b)</b> Linearity gives</p><span data-pending=\"1-25A-20-16\"></span><p>It responds to <i>2F<sub>a</sub>-F<sub>b</sub>=8e<sup>−t</sup>-3cos t</i>.</p><p><b>(c)</b> At zero,</p><span data-pending=\"1-25A-20-17\"></span><p>and</p><span data-pending=\"1-25A-20-18\"></span><p>The units follow whatever displacement and time units define the original equation.</p><p><b>(d)</b> Any <i>x<sub>h</sub></i> satisfying <i>(d²(x)/dt²)<sub>h</sub>+5(d(x)/dt)<sub>h</sub>+6x<sub>h</sub>=0</i> may be added. Its form is <i>C e<sup>−2t</sup>+D e<sup>−3t</sup></i>. Constants <i>C,D</i> change initial displacement and velocity while <i>L[x<sub>h</sub>]=0</i> leaves the input unchanged.</p>",
+  "review": "<ul><li><b>(a), 3 points:</b> verifies exponential (1), cosine coefficient (1), sine cancellation (1).</li><li><b>(b), 3 points:</b> correct weighting (1), expression (1), combined input connection (1).</li><li><b>(c), 3 points:</b> displacement (1), differentiates (1), velocity (1).</li><li><b>(d), 3 points:</b> correct homogeneous equation/form (1), arbitrary constants (1), input unchanged explanation (1).</li></ul><p><b>Acceptable alternatives:</b> Direct substitution of the combined response earns full credit. <b>Common errors:</b> Subtracting inputs but adding responses; losing the derivative sign; treating the supplied particular responses as uniquely determined motions.</p>"
+ },
+ "FRQ-04": {
+  "page": 21,
+  "why": "<p><b>(a)</b> Drive the device with <i>F<sub>a</sub></i>, then <i>F<sub>b</sub></i>, then their calibrated sum using the same sampling clock, trigger reference, device operating point, and initial-state reset. Record the applied input and output on separate channels. Align traces by the common trigger and verify that the summed input trace actually equals the pointwise sum of the two separate input traces.</p><p><b>(b)</b> Define</p><span data-pending=\"1-25A-21-18\"></span><p>Plot the three responses, their predicted sum against <i>x<sub>ab</sub></i>, the time residual, and the residual spectrum. Repeat over amplitude.</p><p><b>(c)</b> With independent equal trace noise,</p><span data-pending=\"1-25A-21-19\"></span><p>This is a baseline expectation, not a hard threshold for one finite record.</p><p><b>(d)</b> False residuals can come from trigger/phase error, source-amplitude drift, changed initial state, sensor loading, digitizer offset, or temperature drift. For a quadratic device term, halving both input amplitudes halves linear response components but reduces quadratic residual components by about a factor of four. Repeated coherent scaling is stronger evidence than a single residual.</p>",
+  "review": "<ul><li><b>(a), 3 points:</b> three input conditions (1), synchronization/initial control (1), verifies actual summed input (1).</li><li><b>(b), 3 points:</b> residual definition (1), normalization (1), useful time/spectral plots (1).</li><li><b>(c), 3 points:</b> variance addition (1), <i>√(3)</i> factor (1), <i>8.66 mV</i> (1).</li><li><b>(d), 3 points:</b> three valid artifacts (1), amplitude sweep (1), linear-versus-quadratic scaling (1).</li></ul><p><b>Acceptable alternatives:</b> Interleaved trials and ensemble averaging are excellent drift controls. <b>Common errors:</b> Adding rms noises linearly; comparing unsynchronized traces; declaring any nonzero residual proof of nonlinearity.</p>"
+ },
+ "FRQ-05": {
+  "page": 22,
+  "why": "<p><b>(a)</b> For phasors,</p><span data-pending=\"1-25A-22-11\"></span><p>so</p><span data-pending=\"1-25A-22-12\"></span><p><b>(b)</b> The damping coefficient is</p><span data-pending=\"1-25A-22-13\"></span><p>At <i>ω<sub>1</sub></i>, the denominator per unit force is <i>bω<sub>1</sub>=2.50×10<sup>4</sup> N m<sup>−1</sup></i>. At <i>ω<sub>2</sub></i>,</p><span data-pending=\"1-25A-22-14\"></span><span data-pending=\"1-25A-22-15\"></span><p>so the denominator is <i>1.686×10<sup>5</sup> N m<sup>−1</sup></i>. Therefore</p><span data-pending=\"1-25A-22-16\"></span><p><b>(c)</b> Light damping gives</p><span data-pending=\"1-25A-23-16\"></span><p>The <i>80 rad s<sup>−1</sup></i> separation is <i>3.2</i> bandwidths, so substantial selection is expected.</p><p><b>(d)</b> Superposition says the two responses add; resonance says their gains differ. The unwanted station remains but is smaller. Limitations include finite <i>Q</i>, nearby-channel modulation bandwidth, antenna and amplifier response, later nonlinear detection, or modern frequency-conversion architecture.</p>",
+  "review": "<ul><li><b>(a), 3 points:</b> phasor equation (1), magnitude denominator (1), <i>k=mω<sub>0</sub><sup>2</sup></i> relation (1).</li><li><b>(b), 3 points:</b> <i>b</i> (1), both denominators (1), ratio <i>6.74</i> (1).</li><li><b>(c), 3 points:</b> bandwidth formula (1), <i>25.0</i> value (1), comparison (1).</li><li><b>(d), 3 points:</b> addition retained (1), gain weighting (1), valid limitation (1).</li></ul><p><b>Acceptable alternatives:</b> Exact half-power computation earns full credit. <b>Common errors:</b> Comparing denominator values in the wrong order; treating <i>Q</i> as bandwidth; claiming the off-tuned component becomes exactly zero.</p>"
+ },
+ "FRQ-06": {
+  "page": 23,
+  "why": "<p><b>(a)</b> At <i>ω=2</i>,</p><span data-pending=\"1-25A-23-17\"></span><p>Its magnitude is <i>0.3288 m</i>, with phase <i>-9.46°</i>.</p><p><b>(b)</b> At <i>ω=6</i>,</p><span data-pending=\"1-25A-23-18\"></span><p>Its magnitude is <i>0.09578 m</i>, with phase <i>-163.3°</i>.</p><p><b>(c)</b> The real steady response is</p><span data-pending=\"1-25A-23-19\"></span><p>The two frequency responses are added point by point.</p><p><b>(d)</b> The ideal LTI model cannot create <i>8 rad s<sup>−1</sup></i> because it is absent from the input. An observed <i>8=2+6</i> component suggests nonlinear mixing, intentional time variation, contamination in the source, or a measurement artifact such as spectral leakage. One should first measure the applied input spectrum.</p>",
+  "review": "<ul><li><b>(a), 3 points:</b> evaluates denominator (1), rectangular phasor (1), magnitude/phase (1).</li><li><b>(b), 3 points:</b> evaluates denominator (1), rectangular phasor (1), magnitude/phase (1).</li><li><b>(c), 3 points:</b> first real component (1), second component (1), correct sum/convention (1).</li><li><b>(d), 3 points:</b> excludes new frequency in LTI model (1), mixing interpretation (1), alternative/source check (1).</li></ul><p><b>Acceptable alternatives:</b> Phases <i>196.7°</i> and <i>-163.3°</i> are equivalent. <b>Common errors:</b> Multiplying denominators by force; dropping complex phase; adding phasors of different frequencies into one phasor.</p>"
+ },
+ "FRQ-07": {
+  "page": 24,
+  "why": "<p><b>(a)</b> The causal response is</p><span data-pending=\"1-25A-24-15\"></span><p>Here <i>h</i> has inverse-time units if input and output share units; multiplying by <i>F dτ'</i> returns output units.</p><p><b>(b)</b> For <i>0&lt;t&lt;T</i>,</p><span data-pending=\"1-25A-24-16\"></span><p>With the values, <i>x(t)=3.00(1-e<sup>−2t</sup>)</i>.</p><p><b>(c)</b> For <i>t&gt;T</i>,</p><span data-pending=\"1-25A-24-17\"></span><p>At switch-off,</p><span data-pending=\"1-25A-25-15\"></span><p>Both pieces give this same value, confirming continuity.</p><p><b>(d)</b> If <i>T&gt;&gt;τ</i>, the response approaches <i>F<sub>0</sub></i> before switch-off and then decays. If <i>T&lt;&lt;τ</i>, <i>1-e<sup>−T/τ</sup>≈ T/τ</i>, so the peak is approximately <i>F<sub>0</sub>T/τ</i>, proportional to pulse area. A laboratory pulse has finite width, limited bandwidth, uncertain area, and may become large enough to cause nonlinearity.</p>",
+  "review": "<ul><li><b>(a), 3 points:</b> correct delay (1), causal limit (1), units check (1).</li><li><b>(b), 3 points:</b> limits (1), integration (1), numerical <i>τ</i> form (1).</li><li><b>(c), 3 points:</b> post-pulse form (1), <i>2.594</i> (1), continuity check (1).</li><li><b>(d), 3 points:</b> long limit (1), short limit (1), valid laboratory limitation (1).</li></ul><p><b>Acceptable alternatives:</b> Unit-step expressions combining both intervals are valid. <b>Common errors:</b> Integrating future input; omitting the delay <i>t-τ'</i>; resetting the response discontinuously to zero at <i>T</i>.</p>"
+ },
+ "FRQ-08": {
+  "page": 25,
+  "why": "<p><b>(a)</b> The exact equation is</p><span data-pending=\"1-25A-25-16\"></span><p>Using <i>sinθ≈θ</i> gives</p><span data-pending=\"1-25A-25-17\"></span><p><b>(b)</b> Convert <i>20.0°</i> to <i>0.3491 rad</i>. The leading relative restoring-term error is</p><span data-pending=\"1-25A-25-18\"></span><p>or <i>2.03%</i>.</p><p><b>(c)</b> The small-angle period is</p><span data-pending=\"1-25A-26-13\"></span><p>The correction factor is <i>1+θ<sub>0</sub><sup>2</sup>/16=1.007615</i>, so</p><span data-pending=\"1-25A-26-14\"></span><p><b>(d)</b> Measure period at several amplitudes with the same length and low damping. Plot <i>T/T<sub>0</sub>-1</i> against <i>θ<sub>0</sub><sup>2</sup></i> in radians squared; the weakly nonlinear prediction is a line of slope <i>1/16</i>. Equivalently, <i>T</i> should be nearly flat at very small amplitude. Use repeated timing over many cycles and account for decay during a run.</p>",
+  "review": "<ul><li><b>(a), 3 points:</b> exact equation (1), linearization (1), <i>ω<sub>0</sub>=3.502</i> (1).</li><li><b>(b), 3 points:</b> radians (1), error expression (1), <i>2.03%</i> (1).</li><li><b>(c), 3 points:</b> <i>T<sub>0</sub></i> (1), correction (1), finite period/increase (1).</li><li><b>(d), 3 points:</b> amplitude sweep (1), suitable axes/prediction (1), control or repeated timing (1).</li></ul><p><b>Acceptable alternatives:</b> Direct comparison of <i>sinθ/θ</i> over amplitude earns credit. <b>Common errors:</b> Inserting <i>20</i> into the Taylor series; confusing force error with period error; changing length between trials.</p>"
+ },
+ "FRQ-09": {
+  "page": 26,
+  "why": "<p><b>(a)</b> Five periods take <i>2.00 s</i>, so</p><span data-pending=\"1-25A-26-15\"></span><p>The per-cycle decrement is</p><span data-pending=\"1-25A-26-16\"></span><p><b>(b)</b></p><span data-pending=\"1-25A-26-17\"></span><span data-pending=\"1-25A-27-13\"></span><p><b>(c)</b></p><span data-pending=\"1-25A-27-14\"></span><p>The amplitude e-folding time is</p><span data-pending=\"1-25A-27-15\"></span><p>and the weak-damping energy e-folding time is</p><span data-pending=\"1-25A-27-16\"></span><p><b>(d)</b> A plot of <i>ln|A<sub>n</sub>|</i> versus time should be straight for viscous damping. A plot of <i>|A<sub>n</sub>|</i> versus half-cycle count may be approximately straight for constant dry friction. Sensor noise near small amplitude, changing friction regime, multiple modes, or an amplitude-dependent spring can curve either plot.</p>",
+  "review": "<ul><li><b>(a), 3 points:</b> <i>T<sub>d</sub></i> (1), <i>ω<sub>d</sub></i> (1), per-cycle decrement (1).</li><li><b>(b), 3 points:</b> <i>β</i> relation (1), value (1), <i>ω<sub>0</sub></i> (1).</li><li><b>(c), 3 points:</b> <i>Q</i> (1), amplitude time (1), energy time (1).</li><li><b>(d), 3 points:</b> log plot (1), linear-amplitude plot (1), valid curvature cause (1).</li></ul><p><b>Acceptable alternatives:</b> A fit using all peaks is preferable to the two-point calculation. <b>Common errors:</b> Treating the total <i>ln2</i> as a per-cycle decrement; using <i>2β</i> for amplitude; confusing hertz and radians per second.</p>"
+ },
+ "FRQ-10": {
+  "page": 27,
+  "why": "<p><b>(a)</b></p><span data-pending=\"1-25A-28-11\"></span><span data-pending=\"1-25A-28-12\"></span><p><b>(b)</b> At <i>ω<sub>0</sub></i>, reactive terms cancel:</p><span data-pending=\"1-25A-28-13\"></span><p>Displacement lags force by <i>90°</i>; velocity is in phase with force.</p><p><b>(c)</b> The peak speed is <i>v<sub>0</sub>=ω<sub>0</sub>A=2.00 m s<sup>−1</sup></i>. Hence</p><span data-pending=\"1-25A-28-14\"></span><p>At resonance force and velocity are in phase, so</p><span data-pending=\"1-25A-28-15\"></span><p><b>(d)</b> The critical coefficient is</p><span data-pending=\"1-25A-28-16\"></span><p>Raising <i>b</i> from <i>2</i> to <i>20</i> lowers and broadens the driven peak. The free response changes from ringing to the fastest ideal nonoscillatory critical return. The light-damping bandwidth and <i>Q</i> approximations are no longer quantitatively precise at critical damping.</p>",
+  "review": "<ul><li><b>(a), 3 points:</b> <i>ω<sub>0</sub></i> (1), <i>Q</i> (1), bandwidth (1).</li><li><b>(b), 3 points:</b> resonance denominator (1), <i>0.100 m</i> (1), phase (1).</li><li><b>(c), 3 points:</b> speed (1), damping power (1), equal input power (1).</li><li><b>(d), 3 points:</b> <i>b<sub>c</sub></i> (1), peak/width changes (1), critical free-motion interpretation (1).</li></ul><p><b>Acceptable alternatives:</b> Exact resonance frequency for displacement may be distinguished from <i>ω<sub>0</sub></i>; at <i>Q=5</i> the difference is small. <b>Common errors:</b> Using rms force with peak amplitude formulas; saying displacement is in phase at resonance; extending weak-damping formulas to critical damping without qualification.</p>"
+ },
+ "FRQ-11": {
+  "page": 29,
+  "why": "<p><b>(a)</b></p><span data-pending=\"1-25A-29-14\"></span><span data-pending=\"1-25A-29-15\"></span><p><b>(b)</b> The case <i>b=2.00&lt;b<sub>c</sub></i> is underdamped, <i>b=5.00=b<sub>c</sub></i> is critically damped, and <i>b=8.00&gt;b<sub>c</sub></i> is overdamped.</p><p><b>(c)</b> The roots solve <i>mr<sup>2</sup>+br+k=0</i>:</p><span data-pending=\"1-25A-29-16\"></span><p>Therefore</p><span data-pending=\"1-25A-29-17\"></span><p>Both are real and negative, consistent with nonoscillatory stable decay.</p><p><b>(d)</b> For <i>b<sup>2</sup>&gt;&gt;4mk</i>, expanding the square root gives one fast root approximately <i>-b/m</i> and one slow root approximately <i>-k/b</i>. Increasing <i>b</i> makes <i>|-k/b|</i> smaller, so the slow tail lasts longer. The exact slow value <i>-3.51 s<sup>−1</sup></i> is reasonably near <i>-25/8=-3.125 s<sup>−1</sup></i>, though the asymptotic condition is only moderate here.</p>",
+  "review": "<ul><li><b>(a), 3 points:</b> <i>ω<sub>0</sub></i> formula (1), value (1), <i>b<sub>c</sub></i> value/units (1).</li><li><b>(b), 3 points:</b> all three classifications, one point each.</li><li><b>(c), 3 points:</b> characteristic formula (1), discriminant (1), both roots (1).</li><li><b>(d), 3 points:</b> two-root approximation (1), identifies slow root (1), explains increasing return time (1).</li></ul><p><b>Acceptable alternatives:</b> Root time constants <i>0.285 s</i> and <i>0.0351 s</i> may be used. <b>Common errors:</b> Comparing <i>b</i> with <i>ω<sub>0</sub></i>; omitting the <i>2m</i> denominator; assuming more damping always means faster settling.</p>"
+ },
+ "FRQ-12": {
+  "page": 30,
+  "why": "<p><b>(a)</b> The force-voltage mapping is</p><span data-pending=\"1-25A-30-09\"></span><span data-pending=\"1-25A-30-10\"></span><p>It maps <i>m(d²(x)/dt²)+b(d(x)/dt)+kx=F</i> onto <i>L(d²(q)/dt²)+R(d(q)/dt)+q/C=V</i>.</p><p><b>(b)</b> With direct numerical scaling,</p><span data-pending=\"1-25A-30-11\"></span><p><b>(c)</b> Mechanically,</p><span data-pending=\"1-25A-30-12\"></span><span data-pending=\"1-25A-30-13\"></span><p>Electrically, <i>1/√(LC)=4.00</i>, <i>R/(2L)=1.00</i>, and the same <i>ω<sub>d</sub></i> follows.</p><p><b>(d)</b> The ledgers are</p><span data-pending=\"1-25A-30-14\"></span><span data-pending=\"1-25A-30-15\"></span><p>They share algebraic structure. Their variables and parameters have different SI dimensions because an analogy relates equations, not physical identity.</p>",
+  "review": "<ul><li><b>(a), 3 points:</b> variables/drive (1), three parameters (1), mapped equations (1).</li><li><b>(b), 3 points:</b> <i>R</i> (1), reciprocal-capacitance relation (1), <i>C</i> (1).</li><li><b>(c), 3 points:</b> <i>ω<sub>0</sub></i> (1), <i>β</i> (1), <i>ω<sub>d</sub></i> and electrical check (1).</li><li><b>(d), 3 points:</b> stored terms (1), source/loss terms (1), units-versus-structure explanation (1).</li></ul><p><b>Acceptable alternatives:</b> Rescaled component values preserving normalized <i>ω<sub>0</sub></i> and <i>Q</i> are valid if the scaling is shown. <b>Common errors:</b> Mapping <i>k</i> to <i>C</i>; mapping velocity to charge; claiming numerical equality requires equal units.</p>"
+ },
+ "FRQ-13": {
+  "page": 31,
+  "why": "<p><b>(a)</b> With peak current <i>I<sub>0</sub>=0.300 A</i>,</p><span data-pending=\"1-25A-31-14\"></span><p>The period is <i>T=2π/100=0.06283 s</i>, so</p><span data-pending=\"1-25A-31-15\"></span><p><b>(b)</b> Since <i>V<sub>L</sub>=L dI/dt</i>,</p><span data-pending=\"1-25A-31-16\"></span><p>The maximum magnetic energy is</p><span data-pending=\"1-25A-31-17\"></span><p><b>(c)</b></p><span data-pending=\"1-25A-31-18\"></span><p>The stored energy has the same value after a full cycle, so its integrated power change is zero. Directly, <i>I ∝ cosω t</i> and <i>V<sub>L</sub> ∝ -sinω t</i>; the average of their product is zero.</p><p><b>(d)</b> Winding resistance produces <i>I<sub>rms</sub><sup>2</sup>R<sub>coil</sub></i>. Core hysteresis and eddy currents, skin effect, and dielectric or parasitic losses can also absorb average power. Heating may change these parameters during a run.</p>",
+  "review": "<ul><li><b>(a), 3 points:</b> peak-to-average factor (1), <i>0.900 W</i> (1), <i>0.0565 J</i> (1).</li><li><b>(b), 3 points:</b> derivative relation (1), <i>6.00 V</i> (1), <i>0.00900 J</i> (1).</li><li><b>(c), 3 points:</b> total derivative (1), periodic energy argument (1), zero average (1).</li><li><b>(d), 3 points:</b> winding resistance (1), two other losses (1), measurement/heating qualification (1).</li></ul><p><b>Acceptable alternatives:</b> Rms phasor calculations are equivalent when consistently labeled. <b>Common errors:</b> Using peak current as rms; treating inductor peak voltage as <i>LI<sub>0</sub></i>; claiming zero instantaneous inductor power.</p>"
+ },
+ "FRQ-14": {
+  "page": 32,
+  "why": "<p><b>(a)</b> With no source,</p><span data-pending=\"1-25A-32-15\"></span><p>or</p><span data-pending=\"1-25A-32-16\"></span><p>Because <i>R<sub>c</sub>=2√(L/C)=10.0 Ω</i> and <i>R=4.00 Ω</i>, the circuit is underdamped.</p><p><b>(b)</b></p><span data-pending=\"1-25A-32-17\"></span><span data-pending=\"1-25A-32-18\"></span><p><b>(c)</b> Write</p><span data-pending=\"1-25A-33-13\"></span><p>The initial charge gives <i>A=0.0100 C</i>. Since <i>I=(d(q)/dt)</i>,</p><span data-pending=\"1-25A-33-14\"></span><p>so</p><span data-pending=\"1-25A-33-15\"></span><p>Therefore</p><span data-pending=\"1-25A-33-16\"></span><p><b>(d)</b> Map <i>L→ m</i>, <i>R→ b</i>, <i>1/C→ k</i>, <i>q→ x</i>, and <i>V→ F</i>. Circuit current <i>I=(d(q)/dt)</i> corresponds to mechanical velocity <i>v=(d(x)/dt)</i>. The initial capacitor charge maps to an initial displacement, and zero current maps to release from rest.</p>",
+  "review": "<ul><li><b>(a), 3 points:</b> equation (1), critical resistance or discriminant (1), underdamped classification (1).</li><li><b>(b), 3 points:</b> <i>β</i> (1), <i>ω<sub>0</sub></i> (1), <i>ω<sub>d</sub></i> (1).</li><li><b>(c), 3 points:</b> form/<i>A</i> (1), applies current condition (1), correct <i>B</i> and complete response (1).</li><li><b>(d), 3 points:</b> parameter map (1), state map (1), initial-state interpretation (1).</li></ul><p><b>Acceptable alternatives:</b> An amplitude-phase form with equivalent phase earns full credit. <b>Common errors:</b> Treating current as charge; using <i>R/L</i> rather than <i>R/(2L)</i> for amplitude decay; setting the sine coefficient to zero merely because initial current is zero.</p>"
+ },
+ "FRQ-15": {
+  "page": 33,
+  "why": "<p><b>(a)</b></p><span data-pending=\"1-25A-33-17\"></span><span data-pending=\"1-25A-34-11\"></span><p>Thus</p><span data-pending=\"1-25A-34-12\"></span><p><b>(b)</b></p><span data-pending=\"1-25A-34-13\"></span><p><b>(c)</b></p><span data-pending=\"1-25A-34-14\"></span><span data-pending=\"1-25A-34-15\"></span><span data-pending=\"1-25A-34-16\"></span><p>Their sum is <i>12.0+i0 V</i>, exactly the source phasor. Individual reactive voltages need not be smaller than their phasor sum.</p><p><b>(d)</b></p><span data-pending=\"1-25A-34-17\"></span><p>Since total reactance is negative, the circuit is net capacitive and current leads source voltage.</p>",
+  "review": "<ul><li><b>(a), 3 points:</b> three elements (1), rectangular total (1), polar total (1).</li><li><b>(b), 3 points:</b> division (1), rectangular current (1), polar current (1).</li><li><b>(c), 3 points:</b> resistor voltage (1), both reactive voltages (1), KVL sum (1).</li><li><b>(d), 3 points:</b> peak convention/factor (1), <i>2.16 W</i> (1), capacitive interpretation (1).</li></ul><p><b>Acceptable alternatives:</b> Rms phasors give the same power without the factor <i>1/2</i>. <b>Common errors:</b> Using <i>C=50</i> rather than <i>50×10<sup>−6</sup></i>; adding impedance magnitudes; dropping current phase when finding element voltages.</p>"
+ },
+ "FRQ-16": {
+  "page": 35,
+  "why": "<p><b>(a)</b></p><span data-pending=\"1-25A-35-09\"></span><span data-pending=\"1-25A-35-10\"></span><p>Therefore</p><span data-pending=\"1-25A-35-11\"></span><p><b>(b)</b></p><span data-pending=\"1-25A-35-12\"></span><p>Thus</p><span data-pending=\"1-25A-35-13\"></span><p><b>(c)</b> Taking voltage as the reference rms phasor,</p><span data-pending=\"1-25A-35-14\"></span><p>Their sum is</p><span data-pending=\"1-25A-35-15\"></span><p>consistent with <i>20/Z</i>.</p><p><b>(d)</b> Only the resistor absorbs average ideal power:</p><span data-pending=\"1-25A-36-14\"></span><p>Inductor and capacitor currents are opposite in phase and partially cancel, so adding their magnitudes would overstate the source current.</p>",
+  "review": "<ul><li><b>(a), 3 points:</b> three admittances (1), signs (1), total (1).</li><li><b>(b), 3 points:</b> inversion (1), rectangular result (1), polar result (1).</li><li><b>(c), 3 points:</b> branch currents (1), complex sum (1), polar/check (1).</li><li><b>(d), 3 points:</b> resistor power (1), reactive zero-average power (1), cancellation explanation (1).</li></ul><p><b>Acceptable alternatives:</b> Peak phasors are valid if the given rms source is first converted. <b>Common errors:</b> Adding impedances directly in parallel; reversing capacitor and inductor current signs; adding <i>0.2+0.2+0.1</i> arithmetically.</p>"
+ },
+ "FRQ-17": {
+  "page": 36,
+  "why": "<p><b>(a)</b> Current entering through the source resistor equals currents leaving:</p><span data-pending=\"1-25A-36-15\"></span><p><b>(b)</b> Since <i>1/(-i20)=i/20</i>, multiply by <i>20</i>:</p><span data-pending=\"1-25A-36-16\"></span><span data-pending=\"1-25A-36-17\"></span><p><b>(c)</b></p><span data-pending=\"1-25A-37-12\"></span><span data-pending=\"1-25A-37-13\"></span><span data-pending=\"1-25A-37-14\"></span><p>Indeed <i>Î<sub>1</sub>+Î<sub>2</sub>=0.400+i0.200=Î<sub>s</sub></i>.</p><p><b>(d)</b> The equation expresses charge conservation: negligible charge accumulation at an ideal node means current in equals current out. At high frequency, conductor propagation delay, distributed capacitance/inductance, radiation, or a node large relative to wavelength can invalidate the simple lumped-node model.</p>",
+  "review": "<ul><li><b>(a), 3 points:</b> source current (1), two branch currents (1), correct signs/equality (1).</li><li><b>(b), 3 points:</b> algebraic equation (1), rectangular voltage (1), polar voltage (1).</li><li><b>(c), 3 points:</b> source current (1), branch currents (1), explicit balance (1).</li><li><b>(d), 3 points:</b> charge conservation (1), lumped assumption (1), valid high-frequency limitation (1).</li></ul><p><b>Acceptable alternatives:</b> Nodal admittance or equivalent-parallel reduction earns full credit. <b>Common errors:</b> Using the source voltage across both shunt branches; treating <i>-i20</i> reciprocal as <i>-i/20</i>; adding current magnitudes.</p>"
+ },
+ "FRQ-18": {
+  "page": 37,
+  "why": "<p><b>(a)</b> Match</p><span data-pending=\"1-25A-37-15\"></span><p>Thus</p><span data-pending=\"1-25A-37-16\"></span><span data-pending=\"1-25A-38-15\"></span><p><b>(b)</b> If <i>u=x/x<sub>s</sub></i>, <i>s=ω<sub>0</sub>t</i>, and <i>f=F/(kx<sub>s</sub>)</i>, the mechanical equation becomes</p><span data-pending=\"1-25A-38-16\"></span><p>so here the damping coefficient in normalized time is <i>1/Q=0.200</i>. The electrical charge equation has the same normalized form.</p><p><b>(c)</b> Charge or capacitor voltage represents displacement: choose <i>q/q<sub>s</sub>=x/x<sub>s</sub></i>. Current represents velocity because <i>I=dq/dt</i>. Precharging the capacitor sets initial displacement; arranging initial inductor current sets initial velocity. Scaling prevents unsafe or impractical values.</p><p><b>(d)</b> Winding resistance, capacitor tolerance/leakage, parasitic capacitance, source impedance, oscilloscope loading, noise, finite bandwidth, and component heating can spoil the mapping. Validate by comparing a normalized ringdown or frequency response against an independent numerical solution using measured component values.</p>",
+  "review": "<ul><li><b>(a), 3 points:</b> frequency relation/<i>C</i> (1), quality relation (1), <i>R</i> (1).</li><li><b>(b), 3 points:</b> defines scaled time/state (1), normalized equation (1), <i>1/Q=0.200</i> (1).</li><li><b>(c), 3 points:</b> charge/voltage map (1), current map (1), initial preparation/scaling (1).</li><li><b>(d), 3 points:</b> four valid nonidealities (1), comparison observable (1), independent prediction/measured parameters (1).</li></ul><p><b>Acceptable alternatives:</b> A different impedance-scaling choice is valid if it preserves <i>ω<sub>0</sub></i>, <i>Q</i>, and normalized forcing. <b>Common errors:</b> Demanding numerical equality of metres and coulombs; omitting initial current; validating only one uncalibrated point.</p>"
+ },
+ "FRQ-19": {
+  "page": 38,
+  "why": "<p><b>(a)</b> An ideal LTI system may directly retain only the input frequencies <i>300</i> and <i>500 Hz</i>, with altered amplitudes and phases. The other listed frequencies require another mechanism.</p><p><b>(b)</b> Let</p><span data-pending=\"1-25A-38-17\"></span><p>A quadratic term contains</p><span data-pending=\"1-25A-39-14\"></span><p>This produces <i>600</i>, <i>1000</i>, <i>200</i>, and <i>800 Hz</i>, respectively, plus DC.</p><p><b>(c)</b> Halving both inputs halves the linear <i>300</i> and <i>500 Hz</i> response amplitudes. Every quadratic coefficient contains <i>a<sup>2</sup></i>, <i>b<sup>2</sup></i>, or <i>ab</i>, so those components fall by a factor of four.</p><p><b>(d)</b> First measure the generator spectrum directly. Sweep input amplitude below clipping and record output with two digitizer ranges or an independent analyzer. Use coherent sampling or a suitable window to control leakage; verify that tones fall on resolved bins. If the extra components persist in the device output, scale quadratically, and remain when the digitizer operates far below full scale, device nonlinearity is supported. If they disappear with digitizer range, clipping was likely.</p>",
+  "review": "<ul><li><b>(a), 3 points:</b> identifies two permitted lines (1), excludes four products (1), mentions gain/phase allowed (1).</li><li><b>(b), 3 points:</b> expands squares (1), cross identity (1), maps all four frequencies (1).</li><li><b>(c), 3 points:</b> linear half-scaling (1), quadratic quarter-scaling (1), explains degree dependence (1).</li><li><b>(d), 3 points:</b> input-spectrum check (1), clipping control/amplitude sweep (1), leakage/coherent-sampling control (1).</li></ul><p><b>Acceptable alternatives:</b> A two-device cascade or deliberate mixer test may isolate the nonlinear stage. <b>Common errors:</b> Calling harmonics a violation of Fourier analysis; predicting all products halve; overlooking source distortion.</p>"
+ },
+ "FRQ-20": {
+  "page": 39,
+  "why": "<p><b>(a)</b> The measured bandwidth is</p><span data-pending=\"1-25A-39-15\"></span><p>so</p><span data-pending=\"1-25A-39-16\"></span><p>The angular bandwidth is</p><span data-pending=\"1-25A-40-09\"></span><p><b>(b)</b> The resonance angular frequency is</p><span data-pending=\"1-25A-40-10\"></span><p>Then</p><span data-pending=\"1-25A-40-11\"></span><p>For a series circuit,</p><span data-pending=\"1-25A-40-12\"></span><p><b>(c)</b> The amplitude envelope is <i>e<sup>−β t</sup></i>, with</p><span data-pending=\"1-25A-40-13\"></span><p>Ten natural periods take <i>t=10/f<sub>0</sub>=0.0100 s</i>. Hence</p><span data-pending=\"1-25A-40-14\"></span><p>Equivalently, the per-cycle factor is <i>e<sup>−π/Q</sup></i>, giving <i>e<sup>−π</sup></i> after ten cycles.</p><p><b>(d)</b> Disagreement can result from non-light damping, multiple modes, amplitude-dependent loss, drive or sensor loading, coarse sweep resolution, incorrect half-power interpretation, source resistance, noise-floor bias, or fitting amplitude instead of power. Measure ringdowns at several initial amplitudes, repeat frequency sweeps at several drive levels and both sweep directions, include source/probe impedance in <i>R</i>, fit phase as well as magnitude, and compare results using measured component values. Linear behavior should show amplitude-independent normalized curves and no new harmonics.</p>",
+  "review": "<ul><li><b>(a), 3 points:</b> bandwidth (1), <i>Q=10.0</i> (1), angular bandwidth (1).</li><li><b>(b), 3 points:</b> <i>ω<sub>0</sub></i> (1), <i>C=2.53 μ F</i> (1), <i>R=6.28 Ω</i> (1).</li><li><b>(c), 3 points:</b> <i>β</i> or per-cycle relation (1), ten-period time (1), factor <i>0.0432</i> (1).</li><li><b>(d), 3 points:</b> two plausible disagreement causes (1), amplitude/loading controls (1), phase/spectrum or repeated-fit validation (1).</li></ul><p><b>Acceptable alternatives:</b> An exact damped-frequency correction may be included; it is small at <i>Q=10</i>. <b>Common errors:</b> Using <i>100 Hz</i> as radians per second; using <i>e<sup>−2β t</sup></i> for amplitude; omitting generator and probe loading from the inferred resistance.</p>"
+ }
+});

@@ -1,0 +1,674 @@
+Feynman.add('3-06', 'practice', {
+ "questions": [
+  {
+   "id": "MCQ-01",
+   "page": 4,
+   "prompt": "<p>Which relation expresses completeness of a two-state basis?</p>",
+   "choices": [
+    "<i>Σ<sub>i</sub>|i</i>⟩<i>=0</i>.",
+    "⟨ <i>+|-</i>⟩<i>=1</i>.",
+    "<i>Σ<sub>i=±</sub>|i</i>⟩⟨ <i>i|=I</i>.",
+    "<i>|+</i>⟩<i>=|-</i>⟩."
+   ]
+  },
+  {
+   "id": "MCQ-02",
+   "page": 4,
+   "prompt": "<p>What does orthogonality require for the spin-up and spin-down states of one analyzer?</p>",
+   "choices": [
+    "⟨ <i>+|-</i>⟩<i>=1</i>.",
+    "⟨ <i>+|-</i>⟩<i>=-1</i>.",
+    "⟨ <i>+|-</i>⟩<i>=0</i>.",
+    "⟨ <i>+|-</i>⟩<i>=i</i>."
+   ]
+  },
+  {
+   "id": "MCQ-03",
+   "page": 4,
+   "prompt": "<p>How is the reverse transition amplitude related to the forward amplitude?</p>",
+   "choices": [
+    "⟨<i>ψ|χ</i>⟩<i>=</i>⟨<i>χ|ψ</i>⟩<i><sup>*</sup></i>.",
+    "⟨<i>ψ|χ</i>⟩<i>=-</i>⟨<i>χ|ψ</i>⟩ always.",
+    "The reverse amplitude is always zero.",
+    "The two are equal without conjugation for every complex state."
+   ]
+  },
+  {
+   "id": "MCQ-04",
+   "page": 4,
+   "prompt": "<p>What are the coefficients in the basis transformation <i>C'<sub>j</sub>=Σ<sub>i</sub>R<sub>ji</sub>C<sub>i</sub></i>?</p>",
+   "choices": [
+    "<i>R<sub>ji</sub>=|C<sub>i</sub>|<sup>2</sup></i>.",
+    "<i>R<sub>ji</sub></i> is a classical path count.",
+    "<i>R<sub>ji</sub>=δ<sub>ji</sub></i> for every pair of bases.",
+    "<i>R<sub>ji</sub>=</i>⟨ <i>j<sub>T</sub>|i<sub>S</sub></i>⟩."
+   ]
+  },
+  {
+   "id": "MCQ-05",
+   "page": 5,
+   "prompt": "<p>Why must an ideal change between complete orthonormal bases be unitary?</p>",
+   "choices": [
+    "It must make every component real.",
+    "It must preserve normalization and all inner products.",
+    "It must erase all relative phases.",
+    "It must send every state to the same state."
+   ]
+  },
+  {
+   "id": "MCQ-06",
+   "page": 5,
+   "prompt": "<p>If rotations <i>R<sub>1</sub></i> and then <i>R<sub>2</sub></i> act on a component column, what is the combined matrix?</p>",
+   "choices": [
+    "<i>R<sub>1</sub>R<sub>2</sub></i> for every convention.",
+    "<i>R<sub>1</sub>+R<sub>2</sub></i>.",
+    "<i>|R<sub>1</sub>|<sup>2</sup>|R<sub>2</sub>|<sup>2</sup></i>.",
+    "<i>R<sub>2</sub>R<sub>1</sub></i>."
+   ]
+  },
+  {
+   "id": "MCQ-07",
+   "page": 5,
+   "prompt": "<p>Which change is physically unobservable for an isolated pure state?</p>",
+   "choices": [
+    "<i>|ψ</i>⟩<i>→ e<sup>iδ</sup>|ψ</i>⟩.",
+    "<i>C<sub>-</sub>→ e<sup>iδ</sup>C<sub>-</sub></i> while <i>C<sub>+</sub></i> is fixed.",
+    "<i>|C<sub>+</sub>|<sup>2</sup>→2|C<sub>+</sub>|<sup>2</sup></i>.",
+    "Replacing the state by an orthogonal state."
+   ]
+  },
+  {
+   "id": "MCQ-08",
+   "page": 5,
+   "prompt": "<p>What distinguishes an active rotation from a passive rotated-basis transformation?</p>",
+   "choices": [
+    "They are identical maps with identical angle signs by definition.",
+    "The passive map changes probabilities but not amplitudes.",
+    "The active map rotates the state; the passive map rotates the coordinate basis and uses the inverse unitary.",
+    "The active map is never unitary."
+   ]
+  },
+  {
+   "id": "MCQ-09",
+   "page": 5,
+   "prompt": "<p>Under the chapter's passive <i>z</i>-axis rotation by <i>φ</i>, how does <i>C<sub>+</sub></i> change?</p>",
+   "choices": [
+    "<i>C'<sub>+</sub>=e<sup>iφ</sup>C<sub>+</sub></i>.",
+    "<i>C'<sub>+</sub>=e<sup>iφ/2</sup>C<sub>+</sub></i>.",
+    "<i>C'<sub>+</sub>=cosφ C<sub>+</sub></i>.",
+    "<i>C'<sub>+</sub>=C<sub>-</sub></i> for every <i>φ</i>."
+   ]
+  },
+  {
+   "id": "MCQ-10",
+   "page": 6,
+   "prompt": "<p>What is the spinor matrix for a <i>2π</i> rotation about any axis?</p>",
+   "choices": [
+    "<i>I</i> exactly in <i>SU(2)</i>.",
+    "<i>0</i>.",
+    "<i>-I</i>.",
+    "<i>iI</i> for every convention."
+   ]
+  },
+  {
+   "id": "MCQ-11",
+   "page": 6,
+   "prompt": "<p>After what rotation angle does the spinor transformation first return exactly to <i>I</i>?</p>",
+   "choices": [
+    "<i>π/2</i>.",
+    "<i>π</i>.",
+    "<i>2π</i>.",
+    "<i>4π</i>."
+   ]
+  },
+  {
+   "id": "MCQ-12",
+   "page": 6,
+   "prompt": "<p>How can the <i>2π</i> spinor sign be detected?</p>",
+   "choices": [
+    "Measure the norm of the rotated spinor alone.",
+    "Rotate only one arm of a coherent interferometer and recombine it with an unrotated arm.",
+    "Measure only <i>S<sub>z</sub></i> before and after.",
+    "Discard the reference arm before detection."
+   ]
+  },
+  {
+   "id": "MCQ-13",
+   "page": 6,
+   "prompt": "<p>In the standard passive convention, what does a <i>180<sup>°</sup></i> rotation about <i>y</i> do?</p>",
+   "choices": [
+    "<i>C'<sub>+</sub>=C<sub>+</sub></i> and <i>C'<sub>-</sub>=C<sub>-</sub></i>.",
+    "Both components become zero.",
+    "<i>C'<sub>+</sub>=C<sub>-</sub></i> and <i>C'<sub>-</sub>=C<sub>+</sub></i> with no phase consequence anywhere.",
+    "<i>C'<sub>+</sub>=C<sub>-</sub></i> and <i>C'<sub>-</sub>=-C<sub>+</sub></i>."
+   ]
+  },
+  {
+   "id": "MCQ-14",
+   "page": 6,
+   "prompt": "<p>What are the coefficients for a passive <i>90<sup>°</sup></i> rotation about <i>y</i>?</p>",
+   "choices": [
+    "<i>C'<sub>+</sub>=C<sub>+</sub>, C'<sub>-</sub>=C<sub>-</sub></i>.",
+    "<i>C'<sub>+</sub>=C<sub>+</sub>+C<sub>-</sub>, C'<sub>-</sub>=C<sub>+</sub>-C<sub>-</sub></i> without normalization.",
+    "<i>C'<sub>+</sub>=iC<sub>+</sub>, C'<sub>-</sub>=iC<sub>-</sub></i>.",
+    "<i>C'<sub>+</sub>=(C<sub>+</sub>+C<sub>-</sub>)/√(2), C'<sub>-</sub>=(-C<sub>+</sub>+C<sub>-</sub>)/√(2)</i>."
+   ]
+  },
+  {
+   "id": "MCQ-15",
+   "page": 7,
+   "prompt": "<p>How is the inverse of <i>R<sub>y</sub>(θ)</i> obtained?</p>",
+   "choices": [
+    "Square every matrix entry.",
+    "Replace <i>θ</i> by <i>-θ</i>, equivalently take <i>R<sub>y</sub></i><sup>†</sup>.",
+    "Replace amplitudes by probabilities.",
+    "Exchange rows without changing any signs."
+   ]
+  },
+  {
+   "id": "MCQ-16",
+   "page": 7,
+   "prompt": "<p>Why do <i>x</i>-axis mixing coefficients contain <i>i</i> in the selected convention?</p>",
+   "choices": [
+    "They make probabilities imaginary.",
+    "They signal loss of normalization.",
+    "They encode the relative phase associated with an azimuthal rotation distinct from the real <i>y</i>-axis mixing.",
+    "They can always be deleted independently from each entry."
+   ]
+  },
+  {
+   "id": "MCQ-17",
+   "page": 7,
+   "prompt": "<p>What mathematical feature produces spinor half angles?</p>",
+   "choices": [
+    "The apparatus measures half of every angle by calibration error.",
+    "The particle rotates at half the laboratory speed classically.",
+    "Probabilities are defined as square roots of angles.",
+    "Spin one-half is represented by <i>SU(2)</i>, which double-covers <i>SO(3)</i>."
+   ]
+  },
+  {
+   "id": "MCQ-18",
+   "page": 7,
+   "prompt": "<p>For a pure state with Bloch vector <b><i>s</i></b>, what is <i>P(+</i> <b><i>a</i></b> <i>̂)</i>?</p>",
+   "choices": [
+    "<i>[1+</i> <b><i>s</i></b> <i>·</i> <b><i>a</i></b> <i>̂]/2</i>.",
+    "<b><i>s</i></b> <i>·</i> <b><i>a</i></b> <i>̂</i> without a shift.",
+    "<i>[1-</i> <b><i>s</i></b> <i>·</i> <b><i>a</i></b> <i>̂]/4</i>.",
+    "Always <i>1/2</i>."
+   ]
+  },
+  {
+   "id": "MCQ-19",
+   "page": 7,
+   "prompt": "<p>Which spinor represents spin up along polar angles <i>θ,φ</i> in the symmetric convention?</p>",
+   "choices": [
+    "<i>(cos(θ/2)e<sup>−iφ/2</sup>, sin(θ/2)e<sup>iφ/2</sup>)</i>.",
+    "<i>(cosθ,sinθ)</i>.",
+    "<i>(e<sup>−iφ</sup>,e<sup>iφ</sup>)</i> without normalization.",
+    "<i>(1,1)</i> for every direction."
+   ]
+  },
+  {
+   "id": "MCQ-20",
+   "page": 8,
+   "prompt": "<p>Two normalized spinors have equal component magnitudes but different relative phases. Are they necessarily the same state?</p>",
+   "choices": [
+    "Yes; probabilities in one basis determine the full state.",
+    "No; they can correspond to different azimuthal directions.",
+    "Yes; all complex phases are global.",
+    "No; because one must be unnormalized."
+   ]
+  },
+  {
+   "id": "MCQ-21",
+   "page": 8,
+   "prompt": "<p>Why do finite rotations about <i>x</i> and <i>y</i> generally not commute?</p>",
+   "choices": [
+    "All matrix multiplication is commutative.",
+    "<i>σ<sub>x</sub>σ<sub>y</sub>≠σ<sub>y</sub>σ<sub>x</sub></i>.",
+    "Because normalization fails after the first rotation.",
+    "Because one rotation becomes a probability."
+   ]
+  },
+  {
+   "id": "MCQ-22",
+   "page": 8,
+   "prompt": "<p>What is the active axis-angle rotation unitary?</p>",
+   "choices": [
+    "<i>U=cos(θ/2)I-isin(θ/2)</i> <b><i>n</i></b> <i>̂·</i> <b><i>σ</i></b>.",
+    "<i>U=cosθ I-isinθ</i> <b><i>n</i></b> <i>̂</i>.",
+    "<i>U=I+θ</i> exactly.",
+    "<i>U=|</i> <b><i>n</i></b> <i>̂·</i> <b><i>σ</i></b> <i>|<sup>2</sup></i>."
+   ]
+  },
+  {
+   "id": "MCQ-23",
+   "page": 8,
+   "prompt": "<p>Which statement defines the two-to-one relation between spinor matrices in <i>SU(2)</i> and ordinary rotations in <i>SO(3)</i>?</p>",
+   "choices": [
+    "The spinor matrices <i>U</i> and <i>-U</i> produce the same rotation of physical vectors.",
+    "Every spatial rotation has four unrelated probabilities.",
+    "Spinors live in ordinary three-space as classical arrows.",
+    "A <i>2π</i> rotation is physically distinguishable in every isolated measurement."
+   ]
+  },
+  {
+   "id": "MCQ-24",
+   "page": 8,
+   "prompt": "<p>When may amplitudes through both channels of an intermediate analyzer be added coherently?</p>",
+   "choices": [
+    "Whenever both probabilities are nonzero, even if detectors record the paths.",
+    "Only when one channel is blocked.",
+    "Never; intermediate alternatives always require probability addition.",
+    "When the channels are recombined and no record distinguishes them."
+   ]
+  },
+  {
+   "id": "MCQ-25",
+   "page": 9,
+   "prompt": "<p>Which statement about the Bloch sphere is correct?</p>",
+   "choices": [
+    "Every point describes a classical simultaneously definite spin vector.",
+    "Global phase is a visible longitude.",
+    "Pure states lie on its surface, while mixed one-qubit states lie inside.",
+    "An entangled subsystem must always have a surface point."
+   ]
+  },
+  {
+   "id": "MCQ-26",
+   "page": 9,
+   "prompt": "<p>What happens when the completeness operator acts on <i>|ψ</i>⟩?</p>",
+   "choices": [
+    "It annihilates every component of the state.",
+    "It returns only the <i>+z</i> projection.",
+    "It returns <i>|ψ</i>⟩.",
+    "It doubles the normalized ket."
+   ]
+  },
+  {
+   "id": "MCQ-27",
+   "page": 9,
+   "prompt": "<p>What is ⟨ <i>+|+</i>⟩ for a normalized basis state?</p>",
+   "choices": [
+    "<i>0</i>, because the state is orthogonal to itself.",
+    "<i>-1</i>, because spin is half-integer.",
+    "<i>|C<sub>+</sub>|<sup>2</sup></i>, which depends on the prepared state.",
+    "<i>1</i>."
+   ]
+  },
+  {
+   "id": "MCQ-28",
+   "page": 9,
+   "prompt": "<p>If the forward amplitude is <i>i/2</i>, what is the reverse?</p>",
+   "choices": [
+    "<i>+i/2</i>, with no conjugation.",
+    "<i>-i/2</i>.",
+    "<i>1/4</i>, the associated probability.",
+    "<i>-2i</i>, the reciprocal amplitude."
+   ]
+  },
+  {
+   "id": "MCQ-29",
+   "page": 9,
+   "prompt": "<p>For a unitary analyzer-basis transformation <i>C'=RC</i>, which matrix recovers the original column <i>C</i> from <i>C'</i>?</p>",
+   "choices": [
+    "Use <i>R<sup>T</sup></i> even when entries are complex.",
+    "Apply the same <i>R</i> a second time for any rotation.",
+    "Take the reciprocal of each nonzero matrix entry.",
+    "<i>R</i><sup>†</sup>."
+   ]
+  },
+  {
+   "id": "MCQ-30",
+   "page": 10,
+   "prompt": "<p>Which matrix equation directly verifies preservation of every inner product under a proposed analyzer-basis transformation?</p>",
+   "choices": [
+    "<i>R</i><sup>†</sup> <i>R=I</i>.",
+    "<i>R<sup>2</sup>=I</i> for every allowed basis change.",
+    "<i>R</i><sup>†</sup><i>=R</i> for every rotation.",
+    "<i>det R=0</i>, so the map removes one channel."
+   ]
+  },
+  {
+   "id": "MCQ-31",
+   "page": 10,
+   "prompt": "<p>A spinor is acted on first by <i>R<sub>1</sub></i> and then by <i>R<sub>2</sub></i>. When may <i>R<sub>2</sub>R<sub>1</sub></i> be exchanged with <i>R<sub>1</sub>R<sub>2</sub></i> without changing every input state?</p>",
+   "choices": [
+    "For rotations about the same axis or other commuting cases.",
+    "Whenever both individual matrices are unitary.",
+    "For any two rotations through equal angles about perpendicular axes.",
+    "Only when the input happens to be normalized."
+   ]
+  },
+  {
+   "id": "MCQ-32",
+   "page": 10,
+   "prompt": "<p>When can a phase factor become observable?</p>",
+   "choices": [
+    "When it multiplies the entire isolated state in every branch.",
+    "Only after the reference branch has been irreversibly measured.",
+    "When applied to only one coherent branch relative to another.",
+    "When it is randomized independently on every trial before recombination."
+   ]
+  },
+  {
+   "id": "MCQ-33",
+   "page": 10,
+   "prompt": "<p>If the passive <i>z</i> rule contains <i>e<sup>+iφ/2</sup></i> for <i>C<sub>+</sub></i>, what does the active rule contain?</p>",
+   "choices": [
+    "<i>e<sup>−iφ/2</sup></i>.",
+    "<i>e<sup>+iφ/2</sup></i>, because active and passive signs coincide.",
+    "<i>e<sup>−iφ</sup></i>, using a full angle.",
+    "<i>cos(φ/2)</i>, with the phase discarded."
+   ]
+  },
+  {
+   "id": "MCQ-34",
+   "page": 10,
+   "prompt": "<p>For an active right-handed physical rotation through <i>φ</i> about <i>z</i> in a fixed <i>z</i> basis, what phase factor multiplies <i>C<sub>-</sub></i>?</p>",
+   "choices": [
+    "<i>e<sup>−iφ/2</sup></i>, which is the passive lower-component factor.",
+    "<i>cos(φ/2)</i>, a real attenuation.",
+    "<i>e<sup>+iφ/2</sup></i>.",
+    "<i>-isin(φ/2)</i>, an off-diagonal mixing factor."
+   ]
+  },
+  {
+   "id": "MCQ-35",
+   "page": 11,
+   "prompt": "<p>After a coherent spinor undergoes a physical <i>2π</i> rotation, what happens to every isolated spin-analyzer probability?</p>",
+   "choices": [
+    "Each detector probability changes sign with the spinor amplitude.",
+    "The two analyzer outcomes exchange for every axis.",
+    "The probabilities are unchanged.",
+    "Every probability becomes zero because the spinor matrix is negative."
+   ]
+  },
+  {
+   "id": "MCQ-36",
+   "page": 11,
+   "prompt": "<p>What returns after <i>2π</i> even though the spinor sign changes?</p>",
+   "choices": [
+    "The chosen two-component spinor returns exactly to its original column.",
+    "The Bloch vector and all directional probabilities.",
+    "No state-related quantity returns until a <i>4π</i> rotation.",
+    "Only an independently randomized global phase returns."
+   ]
+  },
+  {
+   "id": "MCQ-37",
+   "page": 11,
+   "prompt": "<p>What fringe change is expected from a relative minus sign?</p>",
+   "choices": [
+    "No fringe displacement occurs because minus signs are never observable.",
+    "A phase shift of <i>π</i>, interchanging constructive and destructive interference.",
+    "A quarter-period shift of <i>π/2</i>.",
+    "Complete loss of contrast with no port interchange."
+   ]
+  },
+  {
+   "id": "MCQ-38",
+   "page": 11,
+   "prompt": "<p>Applying the standard passive <i>180<sup>°</sup> y</i>-axis spinor transformation twice produces which final component column?</p>",
+   "choices": [
+    "<i>(C<sub>+</sub>,C<sub>-</sub>)</i>, exact spinor identity after <i>2π</i>.",
+    "<i>(C<sub>-</sub>,-C<sub>+</sub>)</i>, another half-turn.",
+    "<i>(0,0)</i>, cancellation of both channels.",
+    "<i>(-C<sub>+</sub>,-C<sub>-</sub>)</i>."
+   ]
+  },
+  {
+   "id": "MCQ-39",
+   "page": 11,
+   "prompt": "<p>What probability does a <i>+z</i> state have for <i>+x</i>?</p>",
+   "choices": [
+    "<i>1</i>, because the original <i>+z</i> result is certain.",
+    "<i>1/2</i>.",
+    "<i>0</i>, because the analyzer axes are perpendicular.",
+    "<i>1/√(2)</i>, confusing amplitude with probability."
+   ]
+  },
+  {
+   "id": "MCQ-40",
+   "page": 12,
+   "prompt": "<p>What must <i>R<sub>y</sub>(-θ)R<sub>y</sub>(θ)</i> equal?</p>",
+   "choices": [
+    "<i>-I</i>, because every inverse adds a spinor sign.",
+    "<i>R<sub>y</sub>(2θ)</i>, because the angles add instead of cancel.",
+    "<i>σ<sub>y</sub></i>, independent of the value of <i>θ</i>.",
+    "<i>I</i>."
+   ]
+  },
+  {
+   "id": "MCQ-41",
+   "page": 12,
+   "prompt": "<p>In <i>R<sub>x</sub>(α)=cos(α/2)I+isin(α/2)σ<sub>x</sub></i>, what happens to both off-diagonal <i>i</i>-terms when <i>α</i> is replaced by <i>-α</i>?</p>",
+   "choices": [
+    "They remain unchanged even though sine is odd.",
+    "They vanish from both off-diagonal entries.",
+    "Their signs reverse.",
+    "Their magnitudes double while diagonal entries stay fixed."
+   ]
+  },
+  {
+   "id": "MCQ-42",
+   "page": 12,
+   "prompt": "<p>How many <i>SU(2)</i> elements map to a generic <i>SO(3)</i> rotation?</p>",
+   "choices": [
+    "Exactly one, because the covering map is one-to-one.",
+    "Two: <i>U</i> and <i>-U</i>.",
+    "Four unrelated spinor matrices.",
+    "Infinitely many matrices differing by arbitrary relative phases."
+   ]
+  },
+  {
+   "id": "MCQ-43",
+   "page": 12,
+   "prompt": "<p>A pure input has <b><i>s</i></b> <i>=-</i> <b><i>a</i></b> <i>̂</i>. What does <i>P(+</i> <b><i>a</i></b> <i>̂)=[1+</i> <b><i>s</i></b> <i>·</i> <b><i>a</i></b> <i>̂]/2</i> predict?</p>",
+   "choices": [
+    "<i>0</i>.",
+    "<i>1</i>, as if the axes were parallel.",
+    "<i>1/2</i>, as if all orientations were unbiased.",
+    "<i>-1</i>, using the dot product directly as probability."
+   ]
+  },
+  {
+   "id": "MCQ-44",
+   "page": 12,
+   "prompt": "<p>For spin up along polar angle <i>θ</i>, what probability does a <i>+z</i> analyzer report?</p>",
+   "choices": [
+    "<i>cosθ</i>, without an absolute square.",
+    "<i>sin<sup>2</sup>(θ/2)</i>, the opposite <i>z</i> outcome.",
+    "<i>cos<sup>2</sup>φ</i>, making population depend on azimuth.",
+    "<i>cos<sup>2</sup>(θ/2)</i>."
+   ]
+  },
+  {
+   "id": "MCQ-45",
+   "page": 13,
+   "prompt": "<p>Two normalized spinors share component magnitudes but differ in relative phase; which measurement family distinguishes them?</p>",
+   "choices": [
+    "Measurements in suitable transverse bases.",
+    "Repeating only the same <i>z</i>-basis histogram.",
+    "Comparing the norms of the two normalized spinors.",
+    "Attempting to measure the isolated global phase of either source."
+   ]
+  },
+  {
+   "id": "MCQ-46",
+   "page": 13,
+   "prompt": "<p>When is order irrelevant for two rotations?</p>",
+   "choices": [
+    "When they share an axis or otherwise commute.",
+    "For every pair of finite spatial rotations.",
+    "Only when the axes are exactly perpendicular.",
+    "Only when each angle equals <i>2π</i>, never for smaller commuting turns."
+   ]
+  },
+  {
+   "id": "MCQ-47",
+   "page": 13,
+   "prompt": "<p>What is <i>U</i> for <i>θ=0</i>?</p>",
+   "choices": [
+    "<i>-I</i>, the endpoint of a <i>2π</i> rotation.",
+    "<i>I</i>.",
+    "<i>-i</i> <b><i>n</i></b> <i>̂·</i> <b><i>σ</i></b>, the half-turn result.",
+    "The zero matrix, because the sine term vanishes."
+   ]
+  },
+  {
+   "id": "MCQ-48",
+   "page": 13,
+   "prompt": "<p>Which continuous rotation path most clearly distinguishes the endpoint in <i>SU(2)</i> from the corresponding endpoint in <i>SO(3)</i>?</p>",
+   "choices": [
+    "A <i>2π</i> spatial rotation maps to <i>-I</i> in <i>SU(2)</i>.",
+    "A <i>4π</i> rotation, because both groups then differ.",
+    "A <i>90<sup>°</sup></i> turn, because only <i>SU(2)</i> has quarter-turns.",
+    "The zero-angle identity, which is represented differently in the two groups."
+   ]
+  },
+  {
+   "id": "MCQ-49",
+   "page": 13,
+   "prompt": "<p>What changes if a detector stores the intermediate channel?</p>",
+   "choices": [
+    "The stored record acts like coherent recombination and restores the input spin.",
+    "Nothing changes until a human reads the detector.",
+    "The alternatives become distinguishable and the later statistics use an incoherent mixture unless the record is erased coherently.",
+    "The record increases the interference cross term above its coherent value."
+   ]
+  },
+  {
+   "id": "MCQ-50",
+   "page": 14,
+   "prompt": "<p>Where is the maximally mixed state?</p>",
+   "choices": [
+    "At the north pole, representing definite <i>+z</i>.",
+    "At the center.",
+    "On the equator, where the <i>z</i> populations are equal.",
+    "Outside the sphere, because its purity is lower than zero."
+   ]
+  },
+  {
+   "id": "FRQ-01",
+   "page": 14,
+   "title": "Completeness and a basis transform",
+   "prompt": "<p>A normalized spin state is prepared in basis <i>S</i> and analyzed in a differently oriented complete basis <i>T</i>.</p><p><b>(a) (3 points)</b> Define the old and new spin components and write the old-basis completeness relation.</p><p><b>(b) (3 points)</b> Insert completeness to derive every new component as an overlap-weighted amplitude sum.</p><p><b>(c) (3 points)</b> Prove the overlap matrix is unitary and connect its norm preservation to analyzer counts.</p><p><b>(d) (3 points)</b> Rephase one old-basis ket and trace every compensating phase through the same detector amplitude.</p>"
+  },
+  {
+   "id": "FRQ-02",
+   "page": 14,
+   "title": "Conjugate symmetry and inner products",
+   "prompt": "<p>Two normalized spinors have complex components in the same basis, and forward and reverse transition amplitudes are compared.</p><p><b>(a) (3 points)</b> Write the ordered forward and reverse amplitudes for the two normalized spinors.</p><p><b>(b) (3 points)</b> Derive conjugate symmetry from their component sums, showing exactly which coefficients are conjugated.</p><p><b>(c) (3 points)</b> Embed one overlap in a two-route amplitude and display the interference cross term before interpreting it.</p><p><b>(d) (3 points)</b> Apply independent global phases to the two spinors and identify what changes and what cannot change.</p>"
+  },
+  {
+   "id": "FRQ-03",
+   "page": 14,
+   "title": "Unitary composition",
+   "prompt": "<p>An ideal device implements two successive passive spin-basis rotations <i>R<sub>1</sub></i> and <i>R<sub>2</sub></i>.</p><p><b>(a) (3 points)</b> Label the physical order of the two passive rotations and the component column on which they act.</p><p><b>(b) (3 points)</b> Derive the total matrix in the correct order and prove it is unitary.</p><p><b>(c) (3 points)</b> Construct the inverse operation and connect both results to probability conservation.</p><p><b>(d) (3 points)</b> Exchange two perpendicular-axis rotations and predict a measurement that distinguishes the order.</p>"
+  },
+  {
+   "id": "FRQ-04",
+   "page": 15,
+   "title": "Passive versus active z rotations",
+   "prompt": "<p>A fixed spin state is described in axes rotated through <i>φ</i>, then the physical spin is actively rotated through the same laboratory angle.</p><p><b>(a) (3 points)</b> Declare which object is rotated in each description and fix the right-handed sign convention.</p><p><b>(b) (3 points)</b> Derive the two opposite half-angle phase matrices.</p><p><b>(c) (3 points)</b> Apply both descriptions to a <i>+x</i> preparation at <i>φ=π/2</i> and reconcile their physical predictions.</p><p><b>(d) (3 points)</b> Identify the precise error produced by mixing the passive state components with an active analyzer geometry.</p>"
+  },
+  {
+   "id": "FRQ-05",
+   "page": 15,
+   "title": "Deriving the z half angle",
+   "prompt": "<p>Assume a continuous diagonal transformation for passive rotations about <i>z</i>, with unchanged <i>z</i>-basis probabilities.</p><p><b>(a) (3 points)</b> Parameterize the most general continuous diagonal unitary consistent with unchanged <i>z</i> probabilities.</p><p><b>(b) (3 points)</b> Use composition and transverse analyzer consistency to determine the phase coefficient.</p><p><b>(c) (3 points)</b> Evaluate the resulting matrices at <i>2π</i> and <i>4π</i>.</p><p><b>(d) (3 points)</b> Replace the half-angle coefficient by one and show which analyzer prediction fails.</p>"
+  },
+  {
+   "id": "FRQ-06",
+   "page": 15,
+   "title": "Two-pi interferometry",
+   "prompt": "<p>A coherent particle beam splits into reference and spin-control arms. In the second arm, a calibrated magnetic pulse implements the active spin unitary <i>U</i> <b><i><sub>n</sub></i></b><i><sub>̂</sub>(2π)=-I</i>; ordinary dynamical path phase is separately matched to the reference.</p><p><b>(a) (3 points)</b> Specify a Hamiltonian-controlled physical <i>2π</i> spin rotation in only one coherent path and identify calibrated phases.</p><p><b>(b) (3 points)</b> Derive the relative path amplitude after the spin operation.</p><p><b>(c) (3 points)</b> Calculate both recombined-port probabilities as functions of an adjustable reference phase.</p><p><b>(d) (3 points)</b> Destroy path coherence and show algebraically why the spinor sign can no longer be observed.</p>"
+  },
+  {
+   "id": "FRQ-07",
+   "page": 15,
+   "title": "Y-axis half turn",
+   "prompt": "<p>Two identical analyzers differ by a passive <i>180<sup>°</sup></i> rotation about <i>y</i>.</p><p><b>(a) (3 points)</b> Use rotated-axis labels to determine which <i>z</i> channels exchange under a passive <i>180<sup>°</sup></i> turn.</p><p><b>(b) (3 points)</b> Derive the relative sign from continuity and the requirement that two half turns give <i>-I</i>.</p><p><b>(c) (3 points)</b> Apply the matrix twice and verify normalization and the <i>2π</i> endpoint.</p><p><b>(d) (3 points)</b> Rephase one basis ket and show why the relocated minus sign changes no closed probability.</p>"
+  },
+  {
+   "id": "FRQ-08",
+   "page": 16,
+   "title": "Y-axis quarter turn",
+   "prompt": "<p>A <i>90<sup>°</sup> y</i>-rotation matrix is sought as a continuous unitary square root of the standard <i>180<sup>°</sup></i> result.</p><p><b>(a) (3 points)</b> Parameterize a real continuous unitary square root of the standard <i>y</i>-axis half turn.</p><p><b>(b) (3 points)</b> Solve for its four entries and select the branch connected continuously to identity.</p><p><b>(c) (3 points)</b> Apply it to <i>+z</i>, then square it and compare with the known half-turn matrix.</p><p><b>(d) (3 points)</b> Reverse the angle and verify explicitly that the new matrix is the inverse.</p>"
+  },
+  {
+   "id": "FRQ-09",
+   "page": 16,
+   "title": "X-axis rotation by conjugation",
+   "prompt": "<p>Only arbitrary <i>z</i> rotations and <i>±90<sup>°</sup> y</i> rotations are assumed known.</p><p><b>(a) (3 points)</b> State the three passive rotations that carry a known <i>z</i> rotation into an <i>x</i> rotation.</p><p><b>(b) (3 points)</b> Multiply the half-angle matrices in physical order and derive the <i>i</i>-weighted off-diagonal entries.</p><p><b>(c) (3 points)</b> Apply a quarter turn to <i>+z</i> and identify the transverse state with a later analyzer.</p><p><b>(d) (3 points)</b> Reverse the sequence and prove it equals the conjugate-transpose inverse.</p>"
+  },
+  {
+   "id": "FRQ-10",
+   "page": 16,
+   "title": "Relative phase tomography",
+   "prompt": "<p>Two sources emit <i>(1,1)/√(2)</i> and <i>(1,i)/√(2)</i>, which have identical <i>z</i>-basis count distributions.</p><p><b>(a) (3 points)</b> Write the two candidate spinors and explain why one <i>z</i>-basis histogram is insufficient.</p><p><b>(b) (3 points)</b> Compute their <i>x</i>- and <i>y</i>-analyzer amplitudes before squaring.</p><p><b>(c) (3 points)</b> Identify a minimal measurement set that distinguishes the candidates and verifies normalization.</p><p><b>(d) (3 points)</b> Multiply each candidate by an arbitrary common phase and prove the full data set is invariant.</p>"
+  },
+  {
+   "id": "FRQ-11",
+   "page": 16,
+   "title": "Axis-angle Pauli exponential",
+   "prompt": "<p>An active rotation through <i>θ</i> about unit vector <b><i>n</i></b> <i>̂</i> acts on a spin-one-half state.</p><p><b>(a) (3 points)</b> Use the Pauli algebra to determine powers of <b><i>n</i></b> <i>̂·</i> <b><i>σ</i></b>.</p><p><b>(b) (3 points)</b> Separate even and odd exponential terms and derive the active axis-angle unitary.</p><p><b>(c) (3 points)</b> Verify unitarity and evaluate the <i>0</i>, <i>2π</i>, and <i>4π</i> limits.</p><p><b>(d) (3 points)</b> Reverse the axis and show its equivalence to reversing the rotation angle.</p>"
+  },
+  {
+   "id": "FRQ-12",
+   "page": 16,
+   "title": "Bloch-vector rotation",
+   "prompt": "<p>A normalized pure spinor has Bloch vector <b><i>s</i></b> <i>=</i>⟨ <b><i>σ</i></b> ⟩ and undergoes an active axis-angle unitary.</p><p><b>(a) (3 points)</b> Define the three Pauli expectation values for the normalized spinor.</p><p><b>(b) (3 points)</b> Conjugate the Pauli vector by the axis-angle unitary to derive its ordinary spatial rotation.</p><p><b>(c) (3 points)</b> Compare the <i>2π</i> endpoints of the Bloch vector and continuous spinor.</p><p><b>(d) (3 points)</b> Replace the pure state by a mixed density operator and track the Bloch-vector length.</p>"
+  },
+  {
+   "id": "FRQ-13",
+   "page": 17,
+   "title": "Analyzer probability from geometry",
+   "prompt": "<p>A pure spin state points along <b><i>s</i></b> and a Stern-Gerlach analyzer is oriented along unit vector <b><i>a</i></b> <i>̂</i>.</p><p><b>(a) (3 points)</b> Construct the positive-outcome projector for analyzer axis <b><i>a</i></b> <i>̂</i>.</p><p><b>(b) (3 points)</b> Evaluate its expectation value and reduce it to the half-angle probability law.</p><p><b>(c) (3 points)</b> Check parallel, perpendicular, and antiparallel limits.</p><p><b>(d) (3 points)</b> Set the input Bloch vector to zero and predict every analyzer distribution.</p>"
+  },
+  {
+   "id": "FRQ-14",
+   "page": 17,
+   "title": "Spinor for arbitrary direction",
+   "prompt": "<p>A particle is known to be spin up along polar direction <i>(θ,φ)</i>, but amplitudes are requested in the <i>z</i> basis.</p><p><b>(a) (3 points)</b> Choose a declared phase convention and write an unknown normalized <i>z</i>-basis spinor.</p><p><b>(b) (3 points)</b> Use the desired Pauli-direction eigenvalue equation to solve its two amplitudes.</p><p><b>(c) (3 points)</b> Verify normalization and recover the polar and azimuthal analyzer probabilities.</p><p><b>(d) (3 points)</b> Construct an orthogonal spinor and analyze the apparent azimuth dependence at a pole.</p>"
+  },
+  {
+   "id": "FRQ-15",
+   "page": 17,
+   "title": "Noncommuting quarter turns",
+   "prompt": "<p>A spin is subjected to active <i>π/2</i> rotations about <i>x</i> and <i>y</i> in two opposite orders.</p><p><b>(a) (3 points)</b> Write active <i>x</i>- and <i>y</i>-quarter-turn unitaries and declare that the rightmost acts first.</p><p><b>(b) (3 points)</b> Multiply them in both orders using the Pauli product rules.</p><p><b>(c) (3 points)</b> Choose one initial state and one analyzer that yield different final probabilities.</p><p><b>(d) (3 points)</b> Repeat with a maximally mixed input and explain why order then becomes invisible.</p>"
+  },
+  {
+   "id": "FRQ-16",
+   "page": 17,
+   "title": "Open versus recorded intermediate analyzer",
+   "prompt": "<p>A <i>+z</i> beam passes through a <i>y</i>-oriented Stern-Gerlach splitter whose two paths are either coherently recombined or tagged by orthogonal records, followed by a final <i>z</i> analyzer.</p><p><b>(a) (3 points)</b> Resolve a <i>+z</i> input into the two <i>y</i>-path amplitudes and specify whether a path record exists.</p><p><b>(b) (3 points)</b> For coherent recombination, sum both routes to each final <i>z</i> outcome; for a stored record, sum conditional probabilities.</p><p><b>(c) (3 points)</b> Calculate the ideal final <i>z</i> distributions and identify the lost cross term.</p><p><b>(d) (3 points)</b> Give the record states a nonzero overlap and derive how that overlap controls the interference contrast.</p>"
+  },
+  {
+   "id": "FRQ-17",
+   "page": 18,
+   "title": "Rotation-matrix phase conventions",
+   "prompt": "<p>Two textbooks give <i>R<sub>y</sub>(π)</i> matrices whose minus signs occupy different entries.</p><p><b>(a) (3 points)</b> Represent the two books' basis rephasings by diagonal unitary matrices.</p><p><b>(b) (3 points)</b> Derive how state components and the rotation matrix transform together.</p><p><b>(c) (3 points)</b> Prove that a complete transition amplitude is invariant.</p><p><b>(d) (3 points)</b> Mix conventions deliberately and identify the spurious sign contradiction that results.</p>"
+  },
+  {
+   "id": "FRQ-18",
+   "page": 18,
+   "title": "Euler and arbitrary rotations",
+   "prompt": "<p>An analyzer orientation is specified by Feynman's passive Euler sequence, and its spinor transformation is required.</p><p><b>(a) (3 points)</b> Declare the official passive sequence: a first <i>z</i> turn through <i>β</i>, an intermediate <i>x</i> turn through <i>α</i>, and a final <i>z</i> turn through <i>γ</i>.</p><p><b>(b) (3 points)</b> Multiply the three half-angle matrices and write all four overlap amplitudes.</p><p><b>(c) (3 points)</b> Verify determinant one, unitarity, and recovery by the inverse Euler sequence.</p><p><b>(d) (3 points)</b> Follow <i>2π</i> and <i>4π</i> closed orientation paths and compare their <i>SO(3)</i> and <i>SU(2)</i> endpoints.</p>"
+  },
+  {
+   "id": "FRQ-19",
+   "page": 18,
+   "title": "Pure and mixed two-state geometry",
+   "prompt": "<p>An ensemble has equal <i>z</i>-basis counts; it may be a coherent <i>+x</i> pure state or an incoherent half-up half-down mixture.</p><p><b>(a) (3 points)</b> Write a spinor and a density operator for the two equal-<i>z</i>-count preparations.</p><p><b>(b) (3 points)</b> Compute their <i>x</i>-, <i>y</i>-, and <i>z</i>-analyzer statistics.</p><p><b>(c) (3 points)</b> Use the data to distinguish coherence from an incoherent mixture.</p><p><b>(d) (3 points)</b> Introduce partial dephasing and track the density matrix and Bloch-vector length.</p>"
+  },
+  {
+   "id": "FRQ-20",
+   "page": 18,
+   "title": "Integrated spin-control audit",
+   "prompt": "<p>A protocol prepares <i>+z</i>, applies active unitaries <i>U<sub>x</sub>(π/2)</i>, <i>U<sub>z</sub>(φ)</i>, and <i>U<sub>y</sub>(-π/2)</i> in that physical order, then measures <i>z</i>.</p><p><b>(a) (3 points)</b> Convert the entire listed protocol to active unitaries with a single sign convention.</p><p><b>(b) (3 points)</b> Starting from <i>+z</i>, multiply the gates and derive both final amplitudes explicitly as functions of <i>φ</i>.</p><p><b>(c) (3 points)</b> Obtain both <i>z</i>-outcome probabilities, verify normalization, and identify the phase-to-population signal.</p><p><b>(d) (3 points)</b> Compare an inserted global phase with an inserted relative phase and predict which one changes the signal.</p>"
+  }
+ ]
+});

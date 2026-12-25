@@ -1,0 +1,352 @@
+Feynman.add('1-42', 'answers', {
+ "MCQ-01": {
+  "answer": "A",
+  "page": 3,
+  "why": "<p>The vapor state lies higher by the positive escape energy, so its equilibrium population is Boltzmann suppressed relative to liquid density <i>1/V<sub>a</sub></i>.</p>"
+ },
+ "MCQ-02": {
+  "answer": "B",
+  "page": 3,
+  "why": "<p>Equilibrium is dynamic. Equal opposing ensemble rates give zero net material transfer without eliminating microscopic exchange.</p>"
+ },
+ "MCQ-03": {
+  "answer": "A",
+  "page": 4,
+  "why": "<p>Molecular state counting and surface dynamics make prefactors uncertain, while the Boltzmann barrier captures the leading temperature sensitivity.</p>"
+ },
+ "MCQ-04": {
+  "answer": "B",
+  "page": 4,
+  "why": "<p>The selected molecule starts energetic, but potential energy increases as it separates from the liquid, reducing kinetic energy.</p>"
+ },
+ "MCQ-05": {
+  "answer": "D",
+  "page": 5,
+  "why": "<p>At equilibrium, outgoing flux equals captured incoming flux. Removing the returning vapor reveals that calibrated outgoing rate.</p>"
+ },
+ "MCQ-06": {
+  "answer": "C",
+  "page": 6,
+  "why": "<p>Reflection and capture are complementary outcomes in the simplified two-outcome surface model.</p>"
+ },
+ "MCQ-07": {
+  "answer": "B",
+  "page": 6,
+  "why": "<p>Higher temperature reduces the magnitude of the negative exponent, making barrier crossing less rare.</p>"
+ },
+ "MCQ-08": {
+  "answer": "C",
+  "page": 7,
+  "why": "<p>The simple two-density picture assumes a dense liquid and dilute vapor with a nearly fixed molecular volume.</p>"
+ },
+ "MCQ-09": {
+  "answer": "D",
+  "page": 7,
+  "why": "<p>Net escape carries enthalpy and can lower the interface temperature, which then reduces the emission rate unless heat flows in.</p>"
+ },
+ "MCQ-10": {
+  "answer": "C",
+  "page": 8,
+  "why": "<p>Taking the logarithm of the Boltzmann factor makes the inverse-temperature dependence linear with negative slope.</p>"
+ },
+ "MCQ-11": {
+  "answer": "A",
+  "page": 9,
+  "why": "<p>The work function plays the role of an escape energy, and a positive collector acts like a pump removing the emitted particles.</p>"
+ },
+ "MCQ-12": {
+  "answer": "C",
+  "page": 9,
+  "why": "<p>The dimensionless barrier is energy divided by thermal energy, and a higher-energy escape state has a negative Boltzmann exponent.</p>"
+ },
+ "MCQ-13": {
+  "answer": "D",
+  "page": 10,
+  "why": "<p>Quantum electron state counting refines the classical prefactor while retaining the dominant work-function exponential.</p>"
+ },
+ "MCQ-14": {
+  "answer": "D",
+  "page": 10,
+  "why": "<p>The term <i>α kT</i> divided by <i>kT</i> is simply <i>α</i>, so it shifts the fitted intercept rather than the slope.</p>"
+ },
+ "MCQ-15": {
+  "answer": "B",
+  "page": 11,
+  "why": "<p>Thermionic escape is exponentially sensitive to the surface barrier, which depends on chemical coverage and crystal face.</p>"
+ },
+ "MCQ-16": {
+  "answer": "C",
+  "page": 12,
+  "why": "<p>The collection field can cease to be the bottleneck; the supply of electrons crossing the surface barrier then controls current.</p>"
+ },
+ "MCQ-17": {
+  "answer": "B",
+  "page": 12,
+  "why": "<p>Removing a modeled prefactor exposes a slope associated with effective work function, provided the mechanism remains stable.</p>"
+ },
+ "MCQ-18": {
+  "answer": "D",
+  "page": 13,
+  "why": "<p>An electron cloud can reduce the collecting field and limit transport even when the surface emits more electrons.</p>"
+ },
+ "MCQ-19": {
+  "answer": "D",
+  "page": 13,
+  "why": "<p>Nuclei are either neutral atoms or ions, and each singly ionized atom supplies one free electron, enforcing neutrality.</p>"
+ },
+ "MCQ-20": {
+  "answer": "A",
+  "page": 14,
+  "why": "<p>Recombination is a two-particle encounter and ionization begins from a neutral atom, producing the product-over-neutral structure.</p>"
+ },
+ "MCQ-21": {
+  "answer": "D",
+  "page": 15,
+  "why": "<p>Dilution reduces electron-ion encounter probability and changes translational state availability, shifting equilibrium toward separated particles.</p>"
+ },
+ "MCQ-22": {
+  "answer": "A",
+  "page": 15,
+  "why": "<p>With <i>1-f</i> near one, solve the remaining square relation and keep the positive physical root.</p>"
+ },
+ "MCQ-23": {
+  "answer": "A",
+  "page": 16,
+  "why": "<p>The number of possible unlike pairs per volume scales with the product of their densities when correlations are negligible.</p>"
+ },
+ "MCQ-24": {
+  "answer": "B",
+  "page": 16,
+  "why": "<p>Rare energetic events still provide the energy; dilution makes reverse recombination less frequent and expands free-particle state space.</p>"
+ },
+ "MCQ-25": {
+  "answer": "B",
+  "page": 17,
+  "why": "<p>Quantitative ionization equilibrium requires correct quantum translational state counting and internal degeneracies.</p>"
+ },
+ "MCQ-26": {
+  "answer": "A",
+  "page": 18,
+  "why": "<p>Saha is an equilibrium relation at a common temperature; driven creation and loss require explicit rate balance.</p>"
+ },
+ "MCQ-27": {
+  "answer": "D",
+  "page": 18,
+  "why": "<p>Each charge state has its own energy and statistical weight, and contributes a different amount to electron density.</p>"
+ },
+ "MCQ-28": {
+  "answer": "B",
+  "page": 19,
+  "why": "<p>Rate equality eliminates the overall populations and leaves a temperature-dependent equilibrium constant.</p>"
+ },
+ "MCQ-29": {
+  "answer": "D",
+  "page": 19,
+  "why": "<p>Two free reactants contribute a concentration product, whereas the associated species contributes its own concentration.</p>"
+ },
+ "MCQ-30": {
+  "answer": "A",
+  "page": 20,
+  "why": "<p>Endpoint thermodynamics fixes equilibrium tendencies; the transition-state barrier controls rate sensitivity.</p>"
+ },
+ "MCQ-31": {
+  "answer": "A",
+  "page": 21,
+  "why": "<p>A catalyst lowers an alternative barrier for both directions and is regenerated, so it accelerates equilibration without changing ideal equilibrium composition.</p>"
+ },
+ "MCQ-32": {
+  "answer": "D",
+  "page": 21,
+  "why": "<p>Two incoming particles generally cannot become one bound product while satisfying both energy and momentum conservation unless another channel participates.</p>"
+ },
+ "MCQ-33": {
+  "answer": "B",
+  "page": 22,
+  "why": "<p>Equating the two rates leaves common kinetic factors out of the ratio even though they affect the time scale.</p>"
+ },
+ "MCQ-34": {
+  "answer": "C",
+  "page": 22,
+  "why": "<p>Taking the logarithm converts the exponential into a straight inverse-temperature term.</p>"
+ },
+ "MCQ-35": {
+  "answer": "C",
+  "page": 23,
+  "why": "<p>A single constant barrier and simple prefactor produce approximate linearity; systematic curvature flags model change.</p>"
+ },
+ "MCQ-36": {
+  "answer": "A",
+  "page": 24,
+  "why": "<p>The same microscopic pathway can be traversed in reverse; equilibrium thermodynamics constrains the ratio of opposing rates.</p>"
+ },
+ "MCQ-37": {
+  "answer": "C",
+  "page": 24,
+  "why": "<p>Activation barriers determine approach time, while endpoint free-energy information determines equilibrium composition.</p>"
+ },
+ "MCQ-38": {
+  "answer": "B",
+  "page": 25,
+  "why": "<p>Thermodynamic favorability does not guarantee rapid kinetics; diamonds and many metastable materials illustrate the separation.</p>"
+ },
+ "MCQ-39": {
+  "answer": "B",
+  "page": 25,
+  "why": "<p>Absorption requires an atom in the lower state and resonant radiation, so both population and spectral intensity enter.</p>"
+ },
+ "MCQ-40": {
+  "answer": "A",
+  "page": 26,
+  "why": "<p>The Einstein A term remains when spectral intensity is zero; the stimulated B term is proportional to existing radiation.</p>"
+ },
+ "MCQ-41": {
+  "answer": "B",
+  "page": 27,
+  "why": "<p>Spontaneous and stimulated pathways are alternative positive rates and therefore add.</p>"
+ },
+ "MCQ-42": {
+  "answer": "B",
+  "page": 27,
+  "why": "<p>The upper level costs positive energy and is Boltzmann suppressed.</p>"
+ },
+ "MCQ-43": {
+  "answer": "C",
+  "page": 28,
+  "why": "<p>Equal induced coefficients produce the exponential-minus-one denominator when the thermal population ratio is inserted.</p>"
+ },
+ "MCQ-44": {
+  "answer": "A",
+  "page": 28,
+  "why": "<p>The coefficient ratio is an atomic and mode-frequency property fixed by Planck's cubic numerator, not by bath temperature.</p>"
+ },
+ "MCQ-45": {
+  "answer": "C",
+  "page": 29,
+  "why": "<p>Solving detailed balance with absorption and spontaneous emission alone gives a different functional dependence; the stimulated term is necessary.</p>"
+ },
+ "MCQ-46": {
+  "answer": "C",
+  "page": 29,
+  "why": "<p>At positive equilibrium, lower states dominate. Pumping and metastable storage are used to reverse the relevant population difference.</p>"
+ },
+ "MCQ-47": {
+  "answer": "A",
+  "page": 30,
+  "why": "<p>Slow spontaneous or nonradiative loss provides time for pumping to build inversion before stimulated depletion.</p>"
+ },
+ "MCQ-48": {
+  "answer": "D",
+  "page": 31,
+  "why": "<p>Both induced rates share the same simplified B coefficient, so their difference is controlled by the population difference.</p>"
+ },
+ "MCQ-49": {
+  "answer": "C",
+  "page": 31,
+  "why": "<p>Equilibrium fixes ratios and functional relationships; one independent coefficient or microscopic theory is still needed to set the time scale.</p>"
+ },
+ "MCQ-50": {
+  "answer": "D",
+  "page": 32,
+  "why": "<p>The chapter's bare equality assumes comparable nondegenerate levels. With multiple magnetic or other substates, detailed balance relates statistically weighted coefficients.</p>"
+ },
+ "FRQ-01": {
+  "page": 33,
+  "why": "<p><b>(a)</b> Compare vapor density <i>n</i> with liquid density <i>1/V<sub>a</sub></i>. The vapor state costs <i>W</i>, so <i>n/(1/V<sub>a</sub>)=e<sup>−W/kT</sup></i>, or <i>n=V<sub>a</sub><sup>−1</sup>e<sup>−W/kT</sup></i>.</p><p><b>(b)</b> Here <i>W/kT=0.45/[(8.61733×10<sup>−5</sup>)(420)]=12.43</i>. Thus <i>e<sup>−W/kT</sup>=3.98×10<sup>−6</sup></i> and <i>n=1.33×10<sup>23</sup> m<sup>−3</sup></i>.</p><p><b>(c)</b> For a dilute ideal vapor, using the unrounded density gives <i>p=nkT=7.70×10<sup>2</sup> Pa</i>, about <i>0.00760</i> atmosphere.</p><p><b>(d)</b> The prefactor neglects molecular internal states and exact translational state counting; <i>W</i> and liquid density may vary with temperature; the vapor may be nonideal; surface curvature or contamination may matter; and the model fails near the critical point.</p>",
+  "review": "<ul><li><b>Part (a), 3 points:</b> Builds the correct density ratio from the Boltzmann factor.</li><li><b>Part (b), 3 points:</b> Evaluates exponent and density with units.</li><li><b>Part (c), 3 points:</b> Uses the ideal-gas relation consistently.</li><li><b>Part (d), 3 points:</b> Names three specific assumptions rather than merely saying the model is rough.</li></ul><p><b>Acceptable alternatives.</b> Using joules throughout is equivalent. Any three physically relevant approximation limits earn full credit. Equivalent algebra, a clearly labeled graph, or a correct limiting-case argument is acceptable when it reaches the same physical conclusion and preserves the stated convention.</p><p><b>Common errors.</b> Reversing the exponent, multiplying by rather than dividing by molecular volume, or using electron-volts with the SI value of <i>k</i> without conversion. A bare numerical answer earns little credit if the ensemble, sign convention, or approximation is not identified.</p><p><b>Further understanding.</b> This problem synthesizes Section 42-1. The important transferable habit is to separate microscopic events from ensemble averages and to separate equilibrium constraints from the kinetics that determine how quickly equilibrium is approached.</p>"
+ },
+ "FRQ-02": {
+  "page": 33,
+  "why": "<p><b>(a)</b> Only fraction <i>1-R</i> sticks, so the captured condensation flux is <i>Φ<sub>c</sub>=nv(1-R)</i> within the declared convention.</p><p><b>(b)</b> At phase equilibrium the gross opposing rates are equal: <i>Φ<sub>e</sub>=Φ<sub>c</sub>=nv(1-R)</i>. This uses a measured equilibrium density to avoid modeling every escape attempt.</p><p><b>(c)</b> An ideal pump makes returning vapor density near the surface small, suppressing condensation. The same gross evaporation process then becomes an approximately net outward flux, provided surface temperature remains fixed and gas-phase removal is not rate limiting.</p><p><b>(d)</b> Individual departures absorb binding energy and individual condensations release it even when counts balance. Their ensemble energy exchanges cancel in a stationary equilibrium ledger; they do not cease microscopically.</p>",
+  "review": "<ul><li><b>Part (a), 3 points:</b> Defines captured incident flux.</li><li><b>Part (b), 3 points:</b> Applies detailed balance to the gross outgoing rate.</li><li><b>Part (c), 3 points:</b> Explains boundary-condition change and at least one caveat.</li><li><b>Part (d), 3 points:</b> Distinguishes net balance from continuing microscopic energy exchange.</li></ul><p><b>Acceptable alternatives.</b> Including an order-one directional factor consistently in both fluxes is acceptable. A mass flux may be obtained by multiplying number flux by molecular mass. Equivalent algebra, a clearly labeled graph, or a correct limiting-case argument is acceptable when it reaches the same physical conclusion and preserves the stated convention.</p><p><b>Common errors.</b> Calling the gross evaporation rate zero, using <i>R</i> instead of <i>1-R</i> for capture, or ignoring temperature change under pumping. A bare numerical answer earns little credit if the ensemble, sign convention, or approximation is not identified.</p><p><b>Further understanding.</b> This problem synthesizes Section 42-1. The important transferable habit is to separate microscopic events from ensemble averages and to separate equilibrium constraints from the kinetics that determine how quickly equilibrium is approached.</p>"
+ },
+ "FRQ-03": {
+  "page": 34,
+  "why": "<p><b>(a)</b> Dividing <i>n=C e<sup>−W/kT</sup></i> at the two temperatures gives <i>n<sub>2</sub>/n<sub>1</sub>=exp[(W/k)(1/T<sub>1</sub>-1/T<sub>2</sub>)]</i>.</p><p><b>(b)</b> The exponent is <i>(0.60/8.61733×10<sup>−5</sup>)(1/450-1/500)=1.547</i>, so <i>n<sub>2</sub>/n<sub>1</sub>=4.70</i>.</p><p><b>(c)</b> Taking a logarithm gives <i>ln n=ln C-(W/k)(1/T)</i>, so the slope is <i>-W/k=-6.96×10<sup>3</sup> K</i>.</p><p><b>(d)</b> Curvature indicates a temperature-dependent barrier or prefactor, nonideal phase behavior, a changing molecular association state, or a different dominant mechanism. A single constant-<i>W</i> fit would then be an effective local description.</p>",
+  "review": "<ul><li><b>Part (a), 3 points:</b> Derives the ratio before substitution.</li><li><b>Part (b), 3 points:</b> Computes a physically directed numerical ratio.</li><li><b>Part (c), 3 points:</b> Finds and units the inverse-temperature slope.</li><li><b>Part (d), 3 points:</b> Interprets curvature through model assumptions.</li></ul><p><b>Acceptable alternatives.</b> For ideal vapor, a pressure comparison is acceptable if the additional factor is included explicitly: <i>p<sub>2</sub>/p<sub>1</sub>=(n<sub>2</sub>/n<sub>1</sub>)(T<sub>2</sub>/T<sub>1</sub>)</i>. Students must state which prefactor they assume. Equivalent algebra, a clearly labeled graph, or a correct limiting-case argument is acceptable when it reaches the same physical conclusion and preserves the stated convention.</p><p><b>Common errors.</b> Using <i>1/T<sub>2</sub>-1/T<sub>1</sub></i> and predicting lower density at higher temperature, or treating curvature as random by definition. A bare numerical answer earns little credit if the ensemble, sign convention, or approximation is not identified.</p><p><b>Further understanding.</b> This problem synthesizes Section 42-1. The important transferable habit is to separate microscopic events from ensemble averages and to separate equilibrium constraints from the kinetics that determine how quickly equilibrium is approached.</p>"
+ },
+ "FRQ-04": {
+  "page": 35,
+  "why": "<p><b>(a)</b> The surface temperature must be known and held fixed; latent cooling otherwise changes the equilibrium vapor density and outgoing flux during measurement.</p><p><b>(b)</b> If vapor accumulates near the surface or pumping conductance is small, molecules return or diffuse away slowly. The measured chamber throughput then reflects transport and apparatus geometry rather than the intrinsic crossing rate.</p><p><b>(c)</b> Measure equilibrium vapor density and an incident molecular flux under controlled conditions, then compare captured versus reflected particles or compare the net pumped flux with the equilibrium incident flux. The ratio gives <i>1-R</i> within the kinetic convention.</p><p><b>(d)</b> Calibrate temperature and pressure, vary pumping speed to test transport limitation, use a clean reproducible surface and known area, check steady state, measure background outgassing, repeat across temperatures, and verify the liquid composition remains constant.</p>",
+  "review": "<ul><li><b>Part (a), 3 points:</b> Identifies surface temperature and its role.</li><li><b>Part (b), 3 points:</b> Describes a return or conductance limitation.</li><li><b>Part (c), 3 points:</b> Gives a measurable comparison tied to sticking probability.</li><li><b>Part (d), 3 points:</b> Names four relevant experimental controls.</li></ul><p><b>Acceptable alternatives.</b> Molecular-beam reflection measurements or mass-loss methods are acceptable if they isolate surface capture and state their geometric factors. Equivalent algebra, a clearly labeled graph, or a correct limiting-case argument is acceptable when it reaches the same physical conclusion and preserves the stated convention.</p><p><b>Common errors.</b> Ignoring latent cooling, assuming chamber pressure equals surface equilibrium pressure during strong pumping, or estimating a barrier from one temperature point. A bare numerical answer earns little credit if the ensemble, sign convention, or approximation is not identified.</p><p><b>Further understanding.</b> This problem synthesizes Section 42-1. The important transferable habit is to separate microscopic events from ensemble averages and to separate equilibrium constraints from the kinetics that determine how quickly equilibrium is approached.</p>"
+ },
+ "FRQ-05": {
+  "page": 35,
+  "why": "<p><b>(a)</b> For <i>j ∝ e<sup>−Φ/kT</sup></i>, <i>j<sub>2</sub>/j<sub>1</sub>=exp[(Φ/k)(1/T<sub>1</sub>-1/T<sub>2</sub>)]</i>.</p><p><b>(b)</b> The exponent is <i>1.773</i>, so the exponential ratio is <i>5.89</i>.</p><p><b>(c)</b> Including <i>T<sup>2</sup></i> gives an additional factor <i>(1800/1600)<sup>2</sup>=1.266</i>, for a total predicted ratio <i>7.45</i>.</p><p><b>(d)</b> At low collector field, electrons can return or form space charge, so measured current is transport limited. A plateau with sufficient positive collection voltage supports emission limitation, while very high fields can alter the barrier and require another model.</p>",
+  "review": "<ul><li><b>Part (a), 3 points:</b> Writes the correct temperature ratio.</li><li><b>Part (b), 3 points:</b> Evaluates the exponential factor.</li><li><b>Part (c), 3 points:</b> Adds the squared-temperature factor consistently.</li><li><b>Part (d), 3 points:</b> Explains collection, space charge, and the meaning of a plateau.</li></ul><p><b>Acceptable alternatives.</b> A purely lecture-style answer may stop at the exponential in part (b); part (c) specifically requests the modern prefactor extension. Equivalent algebra, a clearly labeled graph, or a correct limiting-case argument is acceptable when it reaches the same physical conclusion and preserves the stated convention.</p><p><b>Common errors.</b> Multiplying the work function by electron charge after already using electron-volts, reversing the ratio, or assuming every current is surface limited. A bare numerical answer earns little credit if the ensemble, sign convention, or approximation is not identified.</p><p><b>Further understanding.</b> This problem synthesizes Section 42-2. The important transferable habit is to separate microscopic events from ensemble averages and to separate equilibrium constraints from the kinetics that determine how quickly equilibrium is approached.</p>"
+ },
+ "FRQ-06": {
+  "page": 36,
+  "why": "<p><b>(a)</b> Plot <i>Y=ln(j/T<sup>2</sup>)</i> against <i>X=1/T</i>. Then <i>Y=ln A<sub>R</sub>-(Φ/k)X</i> if the parameters are constant.</p><p><b>(b)</b> The slope <i>s</i> satisfies <i>s=-Φ/k</i>, so <i>Φ=-ks</i>. With electron-volt units one may use <i>k</i> in electron-volts per kelvin.</p><p><b>(c)</b> Substitution gives <i>e<sup>−W(T)/kT</sup>=e<sup>−α</sup>e<sup>−W</sup><sub>0</sub><sup>/kT</sup></i>. The slope still yields <i>W<sub>0</sub></i>, while the intercept shifts by <i>-α</i>, making the fitted prefactor absorb the linear term.</p><p><b>(d)</b> Surface contamination or reconstruction, a changing crystal face contribution, space-charge limitation, field-induced barrier lowering, temperature calibration error, multiple emission sites, or a mechanism change can curve the plot.</p>",
+  "review": "<ul><li><b>Part (a), 3 points:</b> Defines a correct linear plot.</li><li><b>Part (b), 3 points:</b> Derives the work-function slope relation.</li><li><b>Part (c), 3 points:</b> Separates the linear temperature barrier term exactly.</li><li><b>Part (d), 3 points:</b> Names three plausible physical or instrumental causes.</li></ul><p><b>Acceptable alternatives.</b> A base-10 logarithm is acceptable if the factor of <i>ln 10</i> is included in the slope relation. Equivalent algebra, a clearly labeled graph, or a correct limiting-case argument is acceptable when it reaches the same physical conclusion and preserves the stated convention.</p><p><b>Common errors.</b> Plotting <i>ln j</i> without addressing the <i>T<sup>2</sup></i> term, using Celsius, or interpreting every intercept as a universal constant. A bare numerical answer earns little credit if the ensemble, sign convention, or approximation is not identified.</p><p><b>Further understanding.</b> This problem synthesizes Section 42-2. The important transferable habit is to separate microscopic events from ensemble averages and to separate equilibrium constraints from the kinetics that determine how quickly equilibrium is approached.</p>"
+ },
+ "FRQ-07": {
+  "page": 37,
+  "why": "<p><b>(a)</b> With total nuclei density <i>N</i>, conservation is <i>n<sub>a</sub>+n<sub>i</sub>=N</i>. Single ionization and macroscopic neutrality give <i>n<sub>e</sub>=n<sub>i</sub></i>.</p><p><b>(b)</b> The chapter's schematic relation is <i>n<sub>e</sub>n<sub>i</sub>/n<sub>a</sub>=V<sub>a</sub><sup>−1</sup>e<sup>−W/kT</sup>≡ K(T)</i>. The full quantum prefactor is more detailed.</p><p><b>(c)</b> Set <i>n<sub>e</sub>=n<sub>i</sub>=fN</i> and <i>n<sub>a</sub>=(1-f)N</i>. Then <i>f<sup>2</sup>N/(1-f)=K(T)</i>.</p><p><b>(d)</b> Reducing <i>N</i> requires the factor <i>f<sup>2</sup>/(1-f)</i> to grow. Physically, electron-ion recombination is a two-body encounter suppressed by dilution, while rare ionization events can leave separated charges for longer.</p>",
+  "review": "<ul><li><b>Part (a), 3 points:</b> States both independent constraints.</li><li><b>Part (b), 3 points:</b> Writes the product-over-neutral equilibrium law.</li><li><b>Part (c), 3 points:</b> Substitutes fractions and simplifies correctly.</li><li><b>Part (d), 3 points:</b> Gives both algebraic and kinetic explanations of the density effect.</li></ul><p><b>Acceptable alternatives.</b> Use of activities or a full Saha prefactor is acceptable if it reduces to the same concentration structure and assumptions are stated. Equivalent algebra, a clearly labeled graph, or a correct limiting-case argument is acceptable when it reaches the same physical conclusion and preserves the stated convention.</p><p><b>Common errors.</b> Forgetting neutrality, placing <i>N</i> in the denominator incorrectly, or saying expansion directly pays the ionization energy. A bare numerical answer earns little credit if the ensemble, sign convention, or approximation is not identified.</p><p><b>Further understanding.</b> This problem synthesizes Section 42-3. The important transferable habit is to separate microscopic events from ensemble averages and to separate equilibrium constraints from the kinetics that determine how quickly equilibrium is approached.</p>"
+ },
+ "FRQ-08": {
+  "page": 37,
+  "why": "<p><b>(a)</b> The dimensionless ratio is <i>K/N=0.0400</i>, so <i>f<sup>2</sup>/(1-f)=0.0400</i>, or <i>f<sup>2</sup>+0.0400f-0.0400=0</i>.</p><p><b>(b)</b> The positive root is <i>f=[-0.0400+√(0.0016+0.1600)]/2=0.181</i>. The negative root is unphysical.</p><p><b>(c)</b> After dilution <i>K/N'=4.00</i>. Solving <i>f<sup>2</sup>/(1-f)=4</i> gives <i>f<sup>2</sup>+4f-4=0</i> and <i>f=-2+2√(2)=0.828</i>.</p><p><b>(d)</b> The approximation <i>f ≈ √(K/N)</i> gives 0.200 initially, a modest overestimate because <i>f</i> is not extremely small. It gives 2 after dilution, impossible; the approximation clearly fails there.</p>",
+  "review": "<ul><li><b>Part (a), 3 points:</b> Forms the correct dimensionless quadratic.</li><li><b>Part (b), 3 points:</b> Finds and selects the physical root.</li><li><b>Part (c), 3 points:</b> Updates density and solves again.</li><li><b>Part (d), 3 points:</b> Tests the approximation quantitatively in both regimes.</li></ul><p><b>Acceptable alternatives.</b> Numerical solution without explicitly expanding the quadratic is acceptable if the physical root and checks are shown. Equivalent algebra, a clearly labeled graph, or a correct limiting-case argument is acceptable when it reaches the same physical conclusion and preserves the stated convention.</p><p><b>Common errors.</b> Keeping the negative root, failing to enforce <i>0≤ f≤1</i>, or using the weak approximation when it predicts more than complete ionization. A bare numerical answer earns little credit if the ensemble, sign convention, or approximation is not identified.</p><p><b>Further understanding.</b> This problem synthesizes Section 42-3. The important transferable habit is to separate microscopic events from ensemble averages and to separate equilibrium constraints from the kinetics that determine how quickly equilibrium is approached.</p>"
+ },
+ "FRQ-09": {
+  "page": 38,
+  "why": "<p><b>(a)</b> At equilibrium <i>r<sub>i</sub>=r<sub>r</sub></i>, so <i>n<sub>e</sub>n<sub>i</sub>/n<sub>a</sub>=β/α</i>. The concentration structure follows directly from one-body ionization and two-body recombination.</p><p><b>(b)</b> Thermal detailed balance requires <i>β(T)/α(T)=K(T)</i>, where the equilibrium function contains the ionization Boltzmann factor and state-counting prefactor.</p><p><b>(c)</b> Dilution reduces collision and recombination rates, so the time needed to approach the new equilibrium can grow even while the equilibrium ionized fraction increases.</p><p><b>(d)</b> If temperature changes faster than ionization and recombination can respond, populations retain memory of earlier conditions. A time-dependent rate equation, rather than an instantaneous Saha relation, is then required.</p>",
+  "review": "<ul><li><b>Part (a), 3 points:</b> Equates rates and isolates the concentration ratio.</li><li><b>Part (b), 3 points:</b> Connects coefficient ratio to thermal equilibrium.</li><li><b>Part (c), 3 points:</b> Distinguishes fraction shift from relaxation speed.</li><li><b>Part (d), 3 points:</b> Explains nonequilibrium freeze-in through competing time scales.</li></ul><p><b>Acceptable alternatives.</b> A characteristic-time estimate based on the Jacobian of the rate equation is acceptable but not required. Equivalent algebra, a clearly labeled graph, or a correct limiting-case argument is acceptable when it reaches the same physical conclusion and preserves the stated convention.</p><p><b>Common errors.</b> Equating rate coefficients instead of rates, omitting the density product, or assuming an equilibrium formula applies instantaneously during rapid cooling. A bare numerical answer earns little credit if the ensemble, sign convention, or approximation is not identified.</p><p><b>Further understanding.</b> This problem synthesizes Section 42-3. The important transferable habit is to separate microscopic events from ensemble averages and to separate equilibrium constraints from the kinetics that determine how quickly equilibrium is approached.</p>"
+ },
+ "FRQ-10": {
+  "page": 39,
+  "why": "<p><b>(a)</b> At equilibrium <i>r<sub>f</sub>=r<sub>r</sub></i>, so <i>n<sub>A</sub>n<sub>B</sub>/n<sub>AB</sub>=k<sub>r</sub>/k<sub>f</sub></i>. The right side is the equilibrium concentration constant for this density convention.</p><p><b>(b)</b> The ratio <i>k<sub>r</sub>/k<sub>f</sub></i>, not either absolute rate constant alone, fixes equilibrium composition. Thermal detailed balance connects this ratio to endpoint free energies and state counting.</p><p><b>(c)</b> If <i>r<sub>f</sub>=k<sub>f</sub>'n<sub>A</sub>n<sub>B</sub>n<sub>C</sub></i> and <i>r<sub>r</sub>=k<sub>r</sub>'n<sub>AB</sub>n<sub>C</sub></i>, the common <i>n<sub>C</sub></i> cancels, giving <i>n<sub>A</sub>n<sub>B</sub>/n<sub>AB</sub>=k<sub>r</sub>'/k<sub>f</sub>'</i>. The time scale still depends on <i>n<sub>C</sub></i>.</p><p><b>(d)</b> Different microscopic routes must reproduce the same thermodynamic equilibrium when all relevant species share equilibrium. Mechanism changes alter kinetic coefficients, but detailed balance constrains their ratio.</p>",
+  "review": "<ul><li><b>Part (a), 3 points:</b> Equates the elementary rates correctly.</li><li><b>Part (b), 3 points:</b> Separates the rate ratio from absolute speed.</li><li><b>Part (c), 3 points:</b> Writes and cancels the helper consistently.</li><li><b>Part (d), 3 points:</b> Connects route independence to thermodynamic equilibrium.</li></ul><p><b>Acceptable alternatives.</b> Activities may replace densities in a nonideal derivation. A chemical-potential derivation is fully acceptable. Equivalent algebra, a clearly labeled graph, or a correct limiting-case argument is acceptable when it reaches the same physical conclusion and preserves the stated convention.</p><p><b>Common errors.</b> Reversing the rate-constant ratio, cancelling a species present in only one direction, or claiming the mechanism never affects approach time. A bare numerical answer earns little credit if the ensemble, sign convention, or approximation is not identified.</p><p><b>Further understanding.</b> This problem synthesizes Section 42-4. The important transferable habit is to separate microscopic events from ensemble averages and to separate equilibrium constraints from the kinetics that determine how quickly equilibrium is approached.</p>"
+ },
+ "FRQ-11": {
+  "page": 39,
+  "why": "<p><b>(a)</b> The endpoint difference is <i>E<sub>P</sub>-E<sub>R</sub>=-0.30-0.20=-0.50 eV</i>. Products are lower on this energy-only diagram by <i>0.50 eV</i>.</p><p><b>(b)</b> The forward barrier is <i>1.10-0.20=0.90 eV</i>. The reverse barrier is <i>1.10-(-0.30)=1.40 eV</i>. Their difference is consistent with the endpoint separation.</p><p><b>(c)</b> With the catalyzed peak, <i>E<sub>a,f</sub>=0.60-0.20=0.40 eV</i> and <i>E<sub>a,r</sub>=0.60-(-0.30)=0.90 eV</i>. Both fall by <i>0.50 eV</i>.</p><p><b>(d)</b> The pathway barriers and therefore both rates change. The reactant and product energies remain the same, so the ideal equilibrium energy difference and corresponding thermodynamic equilibrium do not change. Entropic factors would be included in a full free-energy diagram.</p>",
+  "review": "<ul><li><b>Part (a), 3 points:</b> Computes and signs the endpoint difference.</li><li><b>Part (b), 3 points:</b> Finds both uncatalyzed barriers from the same peak.</li><li><b>Part (c), 3 points:</b> Finds both catalyzed barriers.</li><li><b>Part (d), 3 points:</b> Separates kinetic changes from equilibrium endpoint invariance.</li></ul><p><b>Acceptable alternatives.</b> A free-energy diagram treatment is preferable for real equilibria and is acceptable if all quantities are relabeled consistently. Equivalent algebra, a clearly labeled graph, or a correct limiting-case argument is acceptable when it reaches the same physical conclusion and preserves the stated convention.</p><p><b>Common errors.</b> Measuring reverse barrier from the reactant level, saying the catalyst changes only the forward barrier, or identifying activation energy with endpoint difference. A bare numerical answer earns little credit if the ensemble, sign convention, or approximation is not identified.</p><p><b>Further understanding.</b> This problem synthesizes Section 42-4. The important transferable habit is to separate microscopic events from ensemble averages and to separate equilibrium constraints from the kinetics that determine how quickly equilibrium is approached.</p>"
+ },
+ "FRQ-12": {
+  "page": 40,
+  "why": "<p><b>(a)</b> Dividing <i>k=Ae<sup>−E</sup><sub>a</sub><sup>/kT</sup></i> gives <i>k<sub>650</sub>/k<sub>600</sub>=exp[(E<sub>a</sub>/k)(1/600-1/650)]</i>.</p><p><b>(b)</b> The exponent is <i>1.116</i>, so the ratio is <i>3.05</i>.</p><p><b>(c)</b> The slope of <i>ln k</i> versus <i>1/T</i> is <i>-E<sub>a</sub>/k=-0.75/(8.61733×10<sup>−5</sup>)=-8.70×10<sup>3</sup> K</i>.</p><p><b>(d)</b> If another pathway has a different barrier and prefactor, its contribution can dominate in a different temperature range. The logarithm of a sum of rates is not one straight line, causing crossover curvature.</p>",
+  "review": "<ul><li><b>Part (a), 3 points:</b> Forms the correct ratio.</li><li><b>Part (b), 3 points:</b> Evaluates it with physically sensible direction.</li><li><b>Part (c), 3 points:</b> Computes and units the slope.</li><li><b>Part (d), 3 points:</b> Explains competing-pathway curvature.</li></ul><p><b>Acceptable alternatives.</b> A two-point slope calculation is acceptable. Base-10 plots require the logarithm conversion. Equivalent algebra, a clearly labeled graph, or a correct limiting-case argument is acceptable when it reaches the same physical conclusion and preserves the stated convention.</p><p><b>Common errors.</b> Reversing the temperature subtraction, treating the exponent as carrying energy units, or assuming curvature proves measurement failure. A bare numerical answer earns little credit if the ensemble, sign convention, or approximation is not identified.</p><p><b>Further understanding.</b> This problem synthesizes Section 42-4. The important transferable habit is to separate microscopic events from ensemble averages and to separate equilibrium constraints from the kinetics that determine how quickly equilibrium is approached.</p>"
+ },
+ "FRQ-13": {
+  "page": 41,
+  "why": "<p><b>(a)</b> Initial center-of-mass momentum and the released binding energy cannot generally be carried by one final particle with its fixed mass and momentum. A photon, internal excitation followed by transfer, wall, or third body must accept energy and momentum.</p><p><b>(b)</b> Write <i>r<sub>f</sub>=k<sub>f</sub>n<sub>A</sub>n<sub>B</sub>n<sub>C</sub></i> and <i>r<sub>r</sub>=k<sub>r</sub>n<sub>AB</sub>n<sub>C</sub></i>. Equality gives <i>n<sub>A</sub>n<sub>B</sub>/n<sub>AB</sub>=k<sub>r</sub>/k<sub>f</sub></i>; <i>n<sub>C</sub></i> cancels while both absolute rates shrink when <i>n<sub>C</sub></i> falls.</p><p><b>(c)</b> The wall binds or orients intermediates and provides degrees of freedom that create a lower-energy transition route. It can also take up energy and momentum, increasing successful association probability.</p><p><b>(d)</b> More active wall area or larger helper density generally shortens equilibration time while the same closed-system thermodynamic equilibrium remains. If the wall selectively removes product or changes activities, the observed steady composition can change for reasons beyond ideal catalysis.</p>",
+  "review": "<ul><li><b>Part (a), 3 points:</b> Uses both conservation laws to motivate a helper channel.</li><li><b>Part (b), 3 points:</b> Writes paired rates and distinguishes cancellation from speed.</li><li><b>Part (c), 3 points:</b> Explains an alternative lower-barrier route.</li><li><b>Part (d), 3 points:</b> Separates time-scale effects from equilibrium and gives the open-system caveat.</li></ul><p><b>Acceptable alternatives.</b> Photon emission may replace the third body in part (a). A surface microkinetic rate scheme is acceptable if it preserves detailed balance. Equivalent algebra, a clearly labeled graph, or a correct limiting-case argument is acceptable when it reaches the same physical conclusion and preserves the stated convention.</p><p><b>Common errors.</b> Saying a catalyst supplies net energy, cancelling <i>C</i> from only one rate, or promising an unchanged composition in an open product-removal system. A bare numerical answer earns little credit if the ensemble, sign convention, or approximation is not identified.</p><p><b>Further understanding.</b> This problem synthesizes Section 42-4. The important transferable habit is to separate microscopic events from ensemble averages and to separate equilibrium constraints from the kinetics that determine how quickly equilibrium is approached.</p>"
+ },
+ "FRQ-14": {
+  "page": 41,
+  "why": "<p><b>(a)</b> Boltzmann equilibrium gives <i>N<sub>m</sub>/N<sub>n</sub>=e<sup>−</sup></i><sup>ℏ</sup><i><sup>ω/kT</sup></i>, or <i>N<sub>n</sub>/N<sub>m</sub>=e</i><sup>ℏ</sup><i><sup>ω/kT</sup></i>.</p><p><b>(b)</b> Equating rates and dividing by <i>N<sub>m</sub></i> gives <i>B<sub>nm</sub>Ie</i><sup>ℏ</sup><i><sup>ω/kT</sup>=A<sub>mn</sub>+B<sub>mn</sub>I</i>. Therefore <i>I=A<sub>mn</sub>/[B<sub>nm</sub>e</i><sup>ℏ</sup><i><sup>ω/kT</sup>-B<sub>mn</sub>]</i>.</p><p><b>(c)</b> Planck's denominator is proportional to <i>e</i><sup>ℏ</sup><i><sup>ω/kT</sup>-1</i>. Agreement for every temperature requires <i>B<sub>nm</sub>=B<sub>mn</sub></i> in the nondegenerate simplified treatment.</p><p><b>(d)</b> With the common <i>B</i>, comparison with <i>I=</i>ℏ<i>ω<sup>3</sup>/[π<sup>2</sup>c<sup>2</sup>(e</i><sup>ℏ</sup><i><sup>ω/kT</sup>-1)]</i> gives <i>A<sub>mn</sub>/B<sub>mn</sub>=</i>ℏ<i>ω<sup>3</sup>/(π<sup>2</sup>c<sup>2</sup>)</i>.</p>",
+  "review": "<ul><li><b>Part (a), 3 points:</b> States the correct Boltzmann population ratio.</li><li><b>Part (b), 3 points:</b> Solves the rate equation algebraically.</li><li><b>Part (c), 3 points:</b> Matches the full denominator and coefficient relation.</li><li><b>Part (d), 3 points:</b> Matches the numerator under the declared intensity convention.</li></ul><p><b>Acceptable alternatives.</b> A derivation including degeneracies is acceptable if it states the weighted coefficient relation and reduces to this result for equal degeneracy. Equivalent algebra, a clearly labeled graph, or a correct limiting-case argument is acceptable when it reaches the same physical conclusion and preserves the stated convention.</p><p><b>Common errors.</b> Reversing the population ratio, omitting stimulated emission, or matching the formula at only one temperature rather than functionally. A bare numerical answer earns little credit if the ensemble, sign convention, or approximation is not identified.</p><p><b>Further understanding.</b> This problem synthesizes Section 42-5. The important transferable habit is to separate microscopic events from ensemble averages and to separate equilibrium constraints from the kinetics that determine how quickly equilibrium is approached.</p>"
+ },
+ "FRQ-15": {
+  "page": 42,
+  "why": "<p><b>(a)</b> The alternative downward rates add: <i>r<sub>down</sub>=A+BI=4.0×10<sup>7</sup> s<sup>−1</sup></i>.</p><p><b>(b)</b> For a constant Poisson decay rate, the mean waiting time is <i>1/r<sub>down</sub>=2.5×10<sup>−8</sup> s=25 ns</i>.</p><p><b>(c)</b> The branching fraction is <i>BI/(A+BI)=1/4=0.25</i>; the remaining three quarters are spontaneous within the two-channel model.</p><p><b>(d)</b> Lower-state atoms absorb resonant photons at total rate <i>N<sub>n</sub>B<sub>nm</sub>I</i>. Net field gain depends on stimulated emission minus absorption, while spontaneous emission also seeds or adds radiation.</p>",
+  "review": "<ul><li><b>Part (a), 3 points:</b> Adds positive rates.</li><li><b>Part (b), 3 points:</b> Takes the reciprocal and converts units.</li><li><b>Part (c), 3 points:</b> Computes a normalized branching fraction.</li><li><b>Part (d), 3 points:</b> Identifies absorption and its starting population.</li></ul><p><b>Acceptable alternatives.</b> A lifetime notation <i>τ=1/(A+BI)</i> is acceptable. Line shape may be included if normalized consistently. Equivalent algebra, a clearly labeled graph, or a correct limiting-case argument is acceptable when it reaches the same physical conclusion and preserves the stated convention.</p><p><b>Common errors.</b> Subtracting downward rates, using <i>1/A</i> after stimulated emission is specified, or calling stimulated fraction the ratio <i>BI/A</i> without normalization. A bare numerical answer earns little credit if the ensemble, sign convention, or approximation is not identified.</p><p><b>Further understanding.</b> This problem synthesizes Section 42-5. The important transferable habit is to separate microscopic events from ensemble averages and to separate equilibrium constraints from the kinetics that determine how quickly equilibrium is approached.</p>"
+ },
+ "FRQ-16": {
+  "page": 43,
+  "why": "<p><b>(a)</b> Equality requires <i>BI=A</i>, so <i>I<sub>*</sub>=A/B=</i>ℏ<i>ω<sup>3</sup>/(π<sup>2</sup>c<sup>2</sup>)</i> in the declared convention.</p><p><b>(b)</b> The crossover spectral intensity scales as the cube of angular frequency. Higher-frequency transitions have a larger spontaneous-to-stimulated coefficient ratio in this convention.</p><p><b>(c)</b> Both downward contributions are rates for the same excited atom. Multiplying each by <i>N<sub>m</sub></i> would cancel from their ratio; population matters for total emitted power and net gain against absorption.</p><p><b>(d)</b> Statistical weights modify relations between upward and downward <i>B</i> coefficients, and only radiation overlapping the transition line contributes. A spectral integral over the normalized line profile replaces evaluation at an infinitely sharp frequency.</p>",
+  "review": "<ul><li><b>Part (a), 3 points:</b> Sets and solves the equality of two downward rates.</li><li><b>Part (b), 3 points:</b> Identifies cubic frequency scaling.</li><li><b>Part (c), 3 points:</b> Explains cancellation of the common upper population.</li><li><b>Part (d), 3 points:</b> Names and correctly describes both requested refinements.</li></ul><p><b>Acceptable alternatives.</b> A symbolic answer is sufficient because no frequency is specified. Equivalent energy-density conventions are acceptable with the appropriate prefactor conversion. Equivalent algebra, a clearly labeled graph, or a correct limiting-case argument is acceptable when it reaches the same physical conclusion and preserves the stated convention.</p><p><b>Common errors.</b> Using <i>I=B/A</i>, placing Boltzmann temperature in an atomic coefficient ratio, or forgetting that absorption affects net gain. A bare numerical answer earns little credit if the ensemble, sign convention, or approximation is not identified.</p><p><b>Further understanding.</b> This problem synthesizes Section 42-5. The important transferable habit is to separate microscopic events from ensemble averages and to separate equilibrium constraints from the kinetics that determine how quickly equilibrium is approached.</p>"
+ },
+ "FRQ-17": {
+  "page": 43,
+  "why": "<p><b>(a)</b> Stimulated emission contributes <i>N<sub>m</sub>BI</i> and absorption removes <i>N<sub>n</sub>BI</i>, so the net induced production is <i>BI(N<sub>m</sub>-N<sub>n</sub>)</i> before cavity and propagation losses.</p><p><b>(b)</b> Positive induced gain requires <i>N<sub>m</sub>&gt;N<sub>n</sub></i> for equal degeneracy. More generally populations are compared after statistical-weight and cross-section factors.</p><p><b>(c)</b> Thermal equilibrium gives <i>N<sub>m</sub>/N<sub>n</sub>=e<sup>−</sup></i><sup>ℏ</sup><i><sup>ω/kT</sup>&lt;1</i> for positive temperature and positive level spacing, so absorption wins.</p><p><b>(d)</b> A pump excites atoms to a higher state. Rapid decay transfers them into a long-lived metastable upper laser level, where they accumulate while the lower laser level is rapidly emptied. This nonequilibrium cycle can make the effective upper population larger.</p>",
+  "review": "<ul><li><b>Part (a), 3 points:</b> Writes stimulated emission minus absorption.</li><li><b>Part (b), 3 points:</b> States the correct population inequality.</li><li><b>Part (c), 3 points:</b> Uses the Boltzmann ratio to reject equilibrium gain.</li><li><b>Part (d), 3 points:</b> Gives a coherent pump, transfer, storage, and lower-level depletion mechanism.</li></ul><p><b>Acceptable alternatives.</b> A four-level or three-level rate diagram is acceptable. Inclusion of cavity loss and threshold improves but is not required for the inversion condition. Equivalent algebra, a clearly labeled graph, or a correct limiting-case argument is acceptable when it reaches the same physical conclusion and preserves the stated convention.</p><p><b>Common errors.</b> Counting spontaneous emission as negative absorption, omitting the lower population, or claiming ordinary heating alone always inverts a two-level system. A bare numerical answer earns little credit if the ensemble, sign convention, or approximation is not identified.</p><p><b>Further understanding.</b> This problem synthesizes Section 42-5. The important transferable habit is to separate microscopic events from ensemble averages and to separate equilibrium constraints from the kinetics that determine how quickly equilibrium is approached.</p>"
+ },
+ "FRQ-18": {
+  "page": 44,
+  "why": "<p><b>(a)</b> Small-signal gain is the fractional field or intensity increase produced by stimulated emission minus absorption while the radiation is too weak to appreciably deplete the inversion.</p><p><b>(b)</b> Threshold occurs when round-trip gain equals round-trip loss. Below it fields decay on average; above it they grow until saturation and other nonlinearities reduce net gain to the loss.</p><p><b>(c)</b> Spontaneous emission supplies photons into many modes, including a small fraction in the cavity mode. Near threshold those seed photons can be amplified; spontaneous emission does not itself require incident radiation.</p><p><b>(d)</b> Omitted effects include degeneracy, transition line shape, Doppler and collision broadening, spatially varying pump, saturation, cavity-mode selection, mirror loss, nonradiative decay, polarization selection rules, and spatial hole burning.</p>",
+  "review": "<ul><li><b>Part (a), 3 points:</b> Defines gain as a net induced response.</li><li><b>Part (b), 3 points:</b> Balances gain and loss in one consistent convention.</li><li><b>Part (c), 3 points:</b> Describes seeding without confusing processes.</li><li><b>Part (d), 3 points:</b> Names four genuine physical refinements.</li></ul><p><b>Acceptable alternatives.</b> Either field-amplitude or intensity gain language is acceptable if losses use the same convention. Equivalent algebra, a clearly labeled graph, or a correct limiting-case argument is acceptable when it reaches the same physical conclusion and preserves the stated convention.</p><p><b>Common errors.</b> Calling inversion alone sufficient regardless of cavity loss, saying spontaneous emission is stimulated, or treating all atoms and frequencies as identical. A bare numerical answer earns little credit if the ensemble, sign convention, or approximation is not identified.</p><p><b>Further understanding.</b> This problem synthesizes Section 42-5. The important transferable habit is to separate microscopic events from ensemble averages and to separate equilibrium constraints from the kinetics that determine how quickly equilibrium is approached.</p>"
+ },
+ "FRQ-19": {
+  "page": 45,
+  "why": "<p><b>(a)</b> The pairs are evaporation-condensation, ionization-recombination, association-dissociation, and absorption versus spontaneous plus stimulated emission. Each pair continues microscopically at equilibrium.</p><p><b>(b)</b> The examples fix vapor-to-liquid density ratio, <i>n<sub>e</sub>n<sub>i</sub>/n<sub>a</sub></i>, <i>n<sub>A</sub>n<sub>B</sub>/n<sub>AB</sub></i>, and the ratio of level populations together with radiation intensity. Conservation and neutrality supplement these ratios.</p><p><b>(c)</b> Detailed balance relates opposing ensemble rates, constrains rate-coefficient ratios, and ensures consistency with Boltzmann or Planck equilibrium. It can reveal stimulated emission or mass-action structure without tracing every collision.</p><p><b>(d)</b> It does not by itself give every absolute rate, surface accommodation factor, cross section, catalytic pathway, or atomic matrix element. Those set how fast equilibrium is approached and require microscopic theory or calibration.</p>",
+  "review": "<ul><li><b>Part (a), 3 points:</b> Names all four opposing-process pairs.</li><li><b>Part (b), 3 points:</b> Maps each to a correct equilibrium combination.</li><li><b>Part (c), 3 points:</b> States at least two kinds of relationship detailed balance supplies.</li><li><b>Part (d), 3 points:</b> States at least three absolute or mechanistic quantities it cannot supply alone.</li></ul><p><b>Acceptable alternatives.</b> Chemical-potential language may replace the concentration list if each example is mapped clearly to its equilibrium condition. Equivalent algebra, a clearly labeled graph, or a correct limiting-case argument is acceptable when it reaches the same physical conclusion and preserves the stated convention.</p><p><b>Common errors.</b> Saying detailed balance stops all events, treating an equilibrium ratio as an absolute time scale, or omitting conservation constraints. A bare numerical answer earns little credit if the ensemble, sign convention, or approximation is not identified.</p><p><b>Further understanding.</b> This problem synthesizes Chapter integration. The important transferable habit is to separate microscopic events from ensemble averages and to separate equilibrium constraints from the kinetics that determine how quickly equilibrium is approached.</p>"
+ },
+ "FRQ-20": {
+  "page": 45,
+  "why": "<p><b>(a)</b> It captures the leading rarity of thermally accessing a state or crossing a barrier whose energy is large compared with <i>kT</i>. It is valuable for trends and local inverse-temperature slopes.</p><p><b>(b)</b> For equilibrium populations, <i>W</i> represents an endpoint binding or ionization energy combined with conventions; for a rate, it may represent a path-dependent activation energy. In thermionic emission it is a surface work function, while catalysis changes a transition barrier.</p><p><b>(c)</b> Prefactors can change through quantum state counting, thermal speed and <i>T<sup>2</sup></i> factors, density and activity corrections, degeneracy, surface coverage, changing sticking coefficient, multiple pathways, line broadening, space charge, or temperature-dependent barriers.</p><p><b>(d)</b> Declare the regime and observable, fit limited ranges, plot residuals, test density and boundary-condition dependence, compare forward and reverse behavior, measure independent barriers where possible, and upgrade to the appropriate full theory when systematic deviations exceed uncertainty.</p>",
+  "review": "<ul><li><b>Part (a), 3 points:</b> States the legitimate exponential insight.</li><li><b>Part (b), 3 points:</b> Distinguishes two context-specific energy meanings.</li><li><b>Part (c), 3 points:</b> Names four concrete prefactor or model failures.</li><li><b>Part (d), 3 points:</b> Offers a staged analysis with scope, diagnostics, and refinement.</li></ul><p><b>Acceptable alternatives.</b> Other valid distinctions between free-energy differences and activation barriers are acceptable. Any four specific prefactor mechanisms earn full credit. Equivalent algebra, a clearly labeled graph, or a correct limiting-case argument is acceptable when it reaches the same physical conclusion and preserves the stated convention.</p><p><b>Common errors.</b> Calling one fitted <i>W</i> a universal molecular constant, hiding curvature, or changing the model without documenting the regime. A bare numerical answer earns little credit if the ensemble, sign convention, or approximation is not identified.</p><p><b>Further understanding.</b> This problem synthesizes Chapter integration. The important transferable habit is to separate microscopic events from ensemble averages and to separate equilibrium constraints from the kinetics that determine how quickly equilibrium is approached.</p>"
+ }
+});

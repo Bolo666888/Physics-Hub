@@ -1,0 +1,674 @@
+Feynman.add('1-48', 'practice', {
+ "questions": [
+  {
+   "id": "MCQ-01",
+   "page": 4,
+   "prompt": "<p>Two pure tones have frequencies <i>256 Hz</i> and <i>260 Hz</i>. The observed beat frequency is</p>",
+   "choices": [
+    "<i>2 Hz</i>",
+    "<i>258 Hz</i>",
+    "<i>4 Hz</i>",
+    "<i>516 Hz</i>"
+   ]
+  },
+  {
+   "id": "MCQ-02",
+   "page": 4,
+   "prompt": "<p>Equal-amplitude waves at angular frequencies <i>ω<sub>1</sub></i> and <i>ω<sub>2</sub></i> add to a rapid factor whose angular frequency is</p>",
+   "choices": [
+    "<i>(ω<sub>1</sub>+ω<sub>2</sub>)/2</i>",
+    "<i>|ω<sub>1</sub>-ω<sub>2</sub>|</i>",
+    "<i>|ω<sub>1</sub>-ω<sub>2</sub>|/2</i>",
+    "<i>ω<sub>1</sub>+ω<sub>2</sub></i>"
+   ]
+  },
+  {
+   "id": "MCQ-03",
+   "page": 4,
+   "prompt": "<p>For two sources of equal frequency but fixed relative phase, which statement is correct?</p>",
+   "choices": [
+    "They always produce beats at twice their frequency.",
+    "Their intensities add with no cross term.",
+    "They cancel for every relative phase.",
+    "Their resultant amplitude is constant in time, although it depends on relative phase."
+   ]
+  },
+  {
+   "id": "MCQ-04",
+   "page": 4,
+   "prompt": "<p>Two equal tones begin exactly out of phase and differ slightly in frequency. Compared with an in-phase start, the beat pattern</p>",
+   "choices": [
+    "has twice the beat frequency",
+    "has the same recurrence period but a shifted time origin",
+    "has no beats",
+    "has half the carrier frequency"
+   ]
+  },
+  {
+   "id": "MCQ-05",
+   "page": 5,
+   "prompt": "<p>Which quantity is superposed first in ordinary linear acoustics?</p>",
+   "choices": [
+    "sound energies only",
+    "pressure deviations or displacements",
+    "decibel readings",
+    "beat periods"
+   ]
+  },
+  {
+   "id": "MCQ-06",
+   "page": 5,
+   "prompt": "<p>Two coherent amplitudes are <i>5A</i> and <i>2A</i>. Their minimum resultant amplitude is</p>",
+   "choices": [
+    "zero",
+    "<i>7A</i>",
+    "<i>3A</i>",
+    "<i>21A<sup>2</sup></i>"
+   ]
+  },
+  {
+   "id": "MCQ-07",
+   "page": 5,
+   "prompt": "<p>For amplitudes <i>A<sub>1</sub></i> and <i>A<sub>2</sub></i>, the maximum intensity is proportional to</p>",
+   "choices": [
+    "<i>(A<sub>1</sub>+A<sub>2</sub>)<sup>2</sup></i>",
+    "<i>A<sub>1</sub><sup>2</sup>+A<sub>2</sub> <sup>2</sup></i> only",
+    "<i>|A<sub>1</sub>-A<sub>2</sub>|</i>",
+    "<i>A<sub>1</sub>+A<sub>2</sub></i>"
+   ]
+  },
+  {
+   "id": "MCQ-08",
+   "page": 5,
+   "prompt": "<p>A beat visibility of one requires, in the ideal coherent model,</p>",
+   "choices": [
+    "one source to be absent",
+    "frequencies to differ by a large amount",
+    "random relative phase on every cycle",
+    "equal nonzero amplitudes"
+   ]
+  },
+  {
+   "id": "MCQ-09",
+   "page": 5,
+   "prompt": "<p>A slow detector averages over many complete beat periods. Its mean ideal intensity approaches</p>",
+   "choices": [
+    "<i>I<sub>1</sub>+I<sub>2</sub></i>",
+    "zero",
+    "<i>(√(I<sub>1</sub>)+√(I<sub>2</sub>))<sup>2</sup></i>",
+    "<i>|I<sub>1</sub>-I<sub>2</sub>|</i>"
+   ]
+  },
+  {
+   "id": "MCQ-10",
+   "page": 6,
+   "prompt": "<p>A string beats at <i>3 Hz</i> with a <i>440 Hz</i> reference. Beat data alone implies the string frequency is</p>",
+   "choices": [
+    "exactly <i>443 Hz</i>",
+    "exactly <i>437 Hz</i>",
+    "either <i>437 Hz</i> or <i>443 Hz</i>",
+    "<i>220 Hz</i>"
+   ]
+  },
+  {
+   "id": "MCQ-11",
+   "page": 6,
+   "prompt": "<p>In a phasor picture of two slightly different frequencies, the beat occurs because</p>",
+   "choices": [
+    "both phasors stop at every minimum",
+    "the angle between the phasors changes steadily",
+    "the phasor lengths must change",
+    "the coordinate axes rotate at the sum frequency"
+   ]
+  },
+  {
+   "id": "MCQ-12",
+   "page": 6,
+   "prompt": "<p>Which condition is not guaranteed merely by specifying two nearby optical frequencies?</p>",
+   "choices": [
+    "a frequency difference",
+    "two mathematical phase rates",
+    "a mean frequency",
+    "a stable high-contrast detected beat"
+   ]
+  },
+  {
+   "id": "MCQ-13",
+   "page": 6,
+   "prompt": "<p>The AM waveform <i>A<sub>c</sub>[1+mcosω<sub>m</sub>t]cosω<sub>c</sub>t</i> has envelope extrema</p>",
+   "choices": [
+    "<i>A<sub>c</sub>m</i> and zero for every <i>m</i>",
+    "<i>A<sub>c</sub>(1+m)</i> and <i>A<sub>c</sub>(1-m)</i>",
+    "<i>A<sub>c</sub>(1+m<sup>2</sup>)</i> and <i>A<sub>c</sub></i>",
+    "<i>A<sub>c</sub>ω<sub>c</sub></i> and <i>A<sub>c</sub>ω<sub>m</sub></i>"
+   ]
+  },
+  {
+   "id": "MCQ-14",
+   "page": 6,
+   "prompt": "<p>An AM envelope ranges from <i>10 V</i> to <i>2 V</i>. The modulation index is</p>",
+   "choices": [
+    "<i>2/3</i>",
+    "<i>1/5</i>",
+    "<i>4</i>",
+    "<i>6</i>"
+   ]
+  },
+  {
+   "id": "MCQ-15",
+   "page": 7,
+   "prompt": "<p>For ideal envelope detection, overmodulation begins when</p>",
+   "choices": [
+    "<i>m=0</i>",
+    "<i>0&lt;m&lt;1</i>",
+    "<i>m&gt;1</i>",
+    "<i>ω<sub>m</sub>=ω<sub>c</sub>/2</i>"
+   ]
+  },
+  {
+   "id": "MCQ-16",
+   "page": 7,
+   "prompt": "<p>A <i>2.0 MHz</i> carrier modulated by a <i>5.0 kHz</i> tone has sidebands at</p>",
+   "choices": [
+    "<i>1.000 MHz</i> and <i>4.000 MHz</i>",
+    "<i>5.0 kHz</i> only",
+    "<i>2.000 MHz</i> only",
+    "<i>1.995 MHz</i> and <i>2.005 MHz</i>"
+   ]
+  },
+  {
+   "id": "MCQ-17",
+   "page": 7,
+   "prompt": "<p>In single-tone AM, each sideband amplitude relative to carrier amplitude is</p>",
+   "choices": [
+    "<i>m</i>",
+    "<i>m<sup>2</sup>/2</i>",
+    "<i>m/2</i>",
+    "<i>2m</i>"
+   ]
+  },
+  {
+   "id": "MCQ-18",
+   "page": 7,
+   "prompt": "<p>If each sideband amplitude is <i>0.25A<sub>c</sub></i>, each sideband power is what fraction of carrier power in the same load?</p>",
+   "choices": [
+    "<i>0.25</i>",
+    "<i>0.0625</i>",
+    "<i>0.50</i>",
+    "<i>0.125</i>"
+   ]
+  },
+  {
+   "id": "MCQ-19",
+   "page": 7,
+   "prompt": "<p>A conventional AM message is limited to <i>8 kHz</i>. Its ideal double-sideband bandwidth is</p>",
+   "choices": [
+    "<i>16 kHz</i>",
+    "<i>8 kHz</i>",
+    "<i>4 kHz</i>",
+    "the carrier frequency"
+   ]
+  },
+  {
+   "id": "MCQ-20",
+   "page": 8,
+   "prompt": "<p>A receiver that passes only the exact carrier of an ideal AM signal would</p>",
+   "choices": [
+    "recover the message with twice its amplitude",
+    "translate the message to zero automatically",
+    "produce all modulation harmonics",
+    "lose the changing message"
+   ]
+  },
+  {
+   "id": "MCQ-21",
+   "page": 8,
+   "prompt": "<p>Single-sideband transmission can reduce occupied bandwidth because</p>",
+   "choices": [
+    "the carrier frequency becomes zero",
+    "the message has no negative values",
+    "a filter creates the missing frequencies from noise",
+    "the two sidebands of a real message carry constrained, redundant spectral information"
+   ]
+  },
+  {
+   "id": "MCQ-22",
+   "page": 8,
+   "prompt": "<p>Multiplying a message by a carrier primarily performs</p>",
+   "choices": [
+    "frequency translation",
+    "time reversal only",
+    "perfect differentiation",
+    "energy conservation failure"
+   ]
+  },
+  {
+   "id": "MCQ-23",
+   "page": 8,
+   "prompt": "<p>A linear time-invariant filter can</p>",
+   "choices": [
+    "create a sideband from a lone carrier without time variation",
+    "attenuate and phase-shift existing Fourier components",
+    "make every waveform monochromatic without information loss",
+    "change a frequency into its reciprocal"
+   ]
+  },
+  {
+   "id": "MCQ-24",
+   "page": 8,
+   "prompt": "<p>In the traveling wave <i>cos(kx-ω t)</i>, a fixed phase moves with speed</p>",
+   "choices": [
+    "<i>k/ω</i>",
+    "<i>d k/dω</i>",
+    "<i>ω/k</i>",
+    "<i>ω k</i>"
+   ]
+  },
+  {
+   "id": "MCQ-25",
+   "page": 9,
+   "prompt": "<p>For two nearby traveling waves, the finite-difference envelope speed is</p>",
+   "choices": [
+    "<i>Δω/Δ k</i>",
+    "<i>Δ k/Δω</i>",
+    "<i>ω̄/k̄</i>",
+    "<i>ΔωΔ k</i>"
+   ]
+  },
+  {
+   "id": "MCQ-26",
+   "page": 9,
+   "prompt": "<p>The narrow-band group velocity is</p>",
+   "choices": [
+    "<i>dk/dω</i>",
+    "<i>ω/k</i>",
+    "<i>d<sup>2</sup>ω/dk<sup>2</sup></i>",
+    "<i>dω/dk</i>"
+   ]
+  },
+  {
+   "id": "MCQ-27",
+   "page": 9,
+   "prompt": "<p>A medium with <i>ω=ck</i> is nondispersive because</p>",
+   "choices": [
+    "its frequency is zero",
+    "its group velocity is infinite",
+    "all components have <i>v<sub>p</sub>=v<sub>g</sub>=c</i>",
+    "only one wave number can propagate"
+   ]
+  },
+  {
+   "id": "MCQ-28",
+   "page": 9,
+   "prompt": "<p>For <i>ω=ak<sup>2</sup></i> with <i>a&gt;0</i>, the phase and group velocities are</p>",
+   "choices": [
+    "<i>2ak</i> and <i>ak</i>",
+    "<i>ak</i> and <i>2ak</i>",
+    "both <i>a</i>",
+    "both <i>ak<sup>2</sup></i>"
+   ]
+  },
+  {
+   "id": "MCQ-29",
+   "page": 9,
+   "prompt": "<p>For deep-water dispersion <i>ω=√(gk)</i>, group velocity equals</p>",
+   "choices": [
+    "<i>2v<sub>p</sub></i>",
+    "<i>v<sub>p</sub>/2</i>",
+    "<i>v<sub>p</sub></i>",
+    "zero"
+   ]
+  },
+  {
+   "id": "MCQ-30",
+   "page": 10,
+   "prompt": "<p>A localized pulse cannot be exactly monochromatic because</p>",
+   "choices": [
+    "monochromatic waves have zero amplitude",
+    "frequency is not defined for waves",
+    "group velocity forbids localization",
+    "finite localization requires a range of frequencies or wave numbers"
+   ]
+  },
+  {
+   "id": "MCQ-31",
+   "page": 10,
+   "prompt": "<p>The leading cause of packet spreading in a smooth dispersion relation is</p>",
+   "choices": [
+    "variation of group velocity across the packet spectrum",
+    "a constant overall phase",
+    "the arithmetic mean frequency",
+    "using radians instead of cycles"
+   ]
+  },
+  {
+   "id": "MCQ-32",
+   "page": 10,
+   "prompt": "<p>On an <i>ω</i>-versus-<i>k</i> graph, phase velocity at a point is the slope of</p>",
+   "choices": [
+    "the tangent at that point",
+    "a vertical line through the point",
+    "the line from the origin to that point",
+    "the horizontal axis"
+   ]
+  },
+  {
+   "id": "MCQ-33",
+   "page": 10,
+   "prompt": "<p>On the same dispersion graph, group velocity is the slope of</p>",
+   "choices": [
+    "the origin-to-point line only",
+    "the inverse graph's vertical intercept",
+    "the tangent at the operating point",
+    "the area under the curve"
+   ]
+  },
+  {
+   "id": "MCQ-34",
+   "page": 10,
+   "prompt": "<p>For <i>k=n(ω)ω/c</i>, the optical group velocity is</p>",
+   "choices": [
+    "<i>c/[n+ω(dn/dω)]</i>",
+    "<i>c/n</i> always",
+    "<i>cn</i>",
+    "<i>c dn/dω</i>"
+   ]
+  },
+  {
+   "id": "MCQ-35",
+   "page": 11,
+   "prompt": "<p>A phase velocity greater than <i>c</i> does not by itself violate relativity because</p>",
+   "choices": [
+    "relativity applies only to matter",
+    "all measurements of phase are impossible",
+    "<i>c</i> is only an average speed",
+    "a monochromatic phase crest is not a localized new signal"
+   ]
+  },
+  {
+   "id": "MCQ-36",
+   "page": 11,
+   "prompt": "<p>The statement that group velocity is signal velocity is safest when the packet is</p>",
+   "choices": [
+    "infinitely broadband and strongly absorbed",
+    "narrow-band and weakly distorted",
+    "exactly monochromatic",
+    "measured without any time reference"
+   ]
+  },
+  {
+   "id": "MCQ-37",
+   "page": 11,
+   "prompt": "<p>Two measured points are <i>(k,ω)=(5,20)</i> and <i>(7,30)</i> in SI-compatible units. The two-component envelope speed is</p>",
+   "choices": [
+    "<i>5 m s<sup>−1</sup></i>",
+    "<i>4 m s<sup>−1</sup></i>",
+    "<i>30/7 m s<sup>−1</sup></i>",
+    "<i>50 m s<sup>−1</sup></i>"
+   ]
+  },
+  {
+   "id": "MCQ-38",
+   "page": 11,
+   "prompt": "<p>If a dispersion relation has zero second derivative across a packet's band, then to second order the packet</p>",
+   "choices": [
+    "must have zero group velocity",
+    "has zero phase",
+    "does not spread from dispersion curvature",
+    "contains only one component"
+   ]
+  },
+  {
+   "id": "MCQ-39",
+   "page": 11,
+   "prompt": "<p>A one-second tone burst centered at <i>1 kHz</i> differs from an infinite sinusoid because it</p>",
+   "choices": [
+    "has exactly zero energy",
+    "has no central frequency",
+    "must travel backward",
+    "has nonzero spectral width"
+   ]
+  },
+  {
+   "id": "MCQ-40",
+   "page": 12,
+   "prompt": "<p>In a beat-counting experiment, timing from the first to the tenth observed maximum spans</p>",
+   "choices": [
+    "ten beat periods",
+    "nine beat periods",
+    "eleven beat periods",
+    "five beat periods"
+   ]
+  },
+  {
+   "id": "MCQ-41",
+   "page": 12,
+   "prompt": "<p>Moving a microphone through a room changes the amplitude even when two source frequencies are equal. This can result from</p>",
+   "choices": [
+    "a nonzero temporal beat frequency",
+    "failure of superposition",
+    "spatial interference and reflections",
+    "the microphone creating energy"
+   ]
+  },
+  {
+   "id": "MCQ-42",
+   "page": 12,
+   "prompt": "<p>A message contains tones at <i>1</i> and <i>3 kHz</i> and modulates a <i>100 kHz</i> carrier. Ideal sidebands occur at</p>",
+   "choices": [
+    "<i>1,3,100 kHz</i> only",
+    "<i>96,98,102,104 kHz</i>",
+    "<i>100 kHz</i> only",
+    "<i>97,99,101,103 kHz</i>"
+   ]
+  },
+  {
+   "id": "MCQ-43",
+   "page": 12,
+   "prompt": "<p>For a free-particle probability-amplitude plane wave, the chapter relates energy and momentum to phase by</p>",
+   "choices": [
+    "<i>E=</i>ℏ<i>ω</i> and <i>p=</i>ℏ <i>k</i>",
+    "<i>E=</i>ℏ <i>k</i> and <i>p=</i>ℏ<i>ω</i>",
+    "<i>E=mcω</i> and <i>p=mk</i>",
+    "<i>E=ω/k</i> and <i>p=dω/dk</i>"
+   ]
+  },
+  {
+   "id": "MCQ-44",
+   "page": 12,
+   "prompt": "<p>A free-particle plane wave with one exact wave number has</p>",
+   "choices": [
+    "a particle localized at each phase crest",
+    "uniform probability density and definite momentum",
+    "zero momentum and exact position",
+    "a probability density equal to the complex amplitude"
+   ]
+  },
+  {
+   "id": "MCQ-45",
+   "page": 13,
+   "prompt": "<p>For relativistic free-particle dispersion, the packet group velocity is</p>",
+   "choices": [
+    "<i>c<sup>2</sup>p/E</i>",
+    "<i>E/p</i>",
+    "<i>pc<sup>2</sup>/m</i>",
+    "always exactly <i>c</i>"
+   ]
+  },
+  {
+   "id": "MCQ-46",
+   "page": 13,
+   "prompt": "<p>For a massive relativistic plane wave and its narrow packet, which relation holds?</p>",
+   "choices": [
+    "<i>v<sub>p</sub>=v<sub>g</sub></i> at every momentum",
+    "<i>v<sub>p</sub>+v<sub>g</sub>=c</i>",
+    "both velocities must exceed <i>c</i>",
+    "<i>v<sub>p</sub>v<sub>g</sub>=c<sup>2</sup></i>"
+   ]
+  },
+  {
+   "id": "MCQ-47",
+   "page": 13,
+   "prompt": "<p>A three-dimensional plane wave in a uniform scalar medium satisfies</p>",
+   "choices": [
+    "<i>ω=c(k<sub>x</sub>+k<sub>y</sub>+k<sub>z</sub>)<sup>2</sup></i>",
+    "<i>ω<sup>2</sup>=c<sup>2</sup>k<sub>x</sub>k<sub>y</sub>k<sub>z</sub></i>",
+    "<i>ω<sup>2</sup>=c<sup>2</sup>(k<sub>x</sub><sup>2</sup>+k<sub>y</sub> <sup>2</sup>+k<sub>z</sub><sup>2</sup>)</i>",
+    "<i>ω=0</i> whenever one component of <b><i>k</i></b> is zero"
+   ]
+  },
+  {
+   "id": "MCQ-48",
+   "page": 13,
+   "prompt": "<p>In the scalar three-dimensional wave equation, ∇ <i><sup>2</sup></i> represents</p>",
+   "choices": [
+    "the sum of second spatial derivatives",
+    "one first derivative in time",
+    "the absolute square of probability only",
+    "multiplication by the coordinate vector"
+   ]
+  },
+  {
+   "id": "MCQ-49",
+   "page": 13,
+   "prompt": "<p>For two identical weakly coupled pendulums, the lower-frequency normal mode has</p>",
+   "choices": [
+    "the pendulums opposite with maximum spring stretch",
+    "the pendulums moving in phase with little spring stretch",
+    "one pendulum permanently at rest",
+    "energy irreversibly lost each half-cycle"
+   ]
+  },
+  {
+   "id": "MCQ-50",
+   "page": 14,
+   "prompt": "<p>Coupled normal-mode frequencies are <i>10.0 Hz</i> and <i>10.2 Hz</i>. Starting with energy in one oscillator, the first complete transfer occurs after approximately</p>",
+   "choices": [
+    "<i>5.0 s</i>",
+    "<i>0.10 s</i>",
+    "<i>0.050 s</i>",
+    "<i>2.5 s</i>"
+   ]
+  },
+  {
+   "id": "FRQ-01",
+   "page": 14,
+   "title": "Two-wave identity and beat interpretation",
+   "prompt": "<p>Two equal signals are <i>y<sub>1</sub>=Acosω<sub>1</sub>t</i> and <i>y<sub>2</sub>=Acosω<sub>2</sub>t</i>, with <i>ω<sub>1</sub></i> close to <i>ω<sub>2</sub></i>.</p><p><b>(a) (3 points)</b> Derive a product form for <i>y<sub>1</sub>+y<sub>2</sub></i>.</p><p><b>(b) (3 points)</b> Identify the rapid angular frequency and the signed-envelope angular frequency.</p><p><b>(c) (3 points)</b> Derive the observed beat frequency in hertz and explain the factor of two.</p><p><b>(d) (3 points)</b> Evaluate the equal-frequency limit and interpret it physically.</p>"
+  },
+  {
+   "id": "FRQ-02",
+   "page": 14,
+   "title": "Beat tuning experiment",
+   "prompt": "<p>A nominal <i>512.0 Hz</i> reference and an unknown string produce <i>6.0</i> beats per second. Increasing string tension makes the beat rate first fall to zero and then rise.</p><p><b>(a) (3 points)</b> List the two possible initial string frequencies from beat data alone.</p><p><b>(b) (3 points)</b> Use the tension change to select the initial frequency.</p><p><b>(c) (3 points)</b> If <i>24</i> beat intervals are timed in <i>4.10 s</i>, calculate the measured beat rate and comment on consistency.</p><p><b>(d) (3 points)</b> Design two controls that distinguish temporal beats from room standing-wave effects.</p>"
+  },
+  {
+   "id": "FRQ-03",
+   "page": 14,
+   "title": "Unequal amplitudes and visibility",
+   "prompt": "<p>Two coherent analytic amplitudes have magnitudes <i>A<sub>1</sub>=4A</i> and <i>A<sub>2</sub>=3A</i>. Intensity is <i>C|z|<sup>2</sup></i>.</p><p><b>(a) (3 points)</b> Derive the time-dependent intensity in terms of relative phase <i>ΔΦ</i>.</p><p><b>(b) (3 points)</b> Find <i>I<sub>max</sub></i>, <i>I<sub>min</sub></i>, and their ratio.</p><p><b>(c) (3 points)</b> Calculate visibility <i>V</i>.</p><p><b>(d) (3 points)</b> Explain what changes if relative phase randomizes faster than the detector integration time.</p>"
+  },
+  {
+   "id": "FRQ-04",
+   "page": 15,
+   "title": "Detector bandwidth and coherence",
+   "prompt": "<p>A coherent receiver observes a <i>30 kHz</i> carrier with a <i>15 Hz</i> beat. Its output is averaged over a selectable time <i>τ</i>.</p><p><b>(a) (3 points)</b> Estimate a useful range for <i>τ</i> that suppresses carrier ripple but resolves the beat.</p><p><b>(b) (3 points)</b> Choose one practical value and quantify carrier cycles and beat fraction in the window.</p><p><b>(c) (3 points)</b> Predict the output if <i>τ=1.0 s</i>.</p><p><b>(d) (3 points)</b> Name three non-frequency conditions required for a stable high-contrast measured beat.</p>"
+  },
+  {
+   "id": "FRQ-05",
+   "page": 15,
+   "title": "AM envelope reconstruction",
+   "prompt": "<p>An oscilloscope shows an AM envelope with maximum <i>12.0 V</i>, minimum <i>4.0 V</i>, carrier frequency <i>400 kHz</i>, and sinusoidal envelope frequency <i>2.00 kHz</i>.</p><p><b>(a) (3 points)</b> Find carrier amplitude and modulation index.</p><p><b>(b) (3 points)</b> Write a mathematical signal using cosine phases that vanish at <i>t=0</i>.</p><p><b>(c) (3 points)</b> Find all positive spectral frequencies and their amplitudes.</p><p><b>(d) (3 points)</b> State whether simple envelope detection is expected to distort and justify the answer.</p>"
+  },
+  {
+   "id": "FRQ-06",
+   "page": 15,
+   "title": "AM sideband power ledger",
+   "prompt": "<p>A single-tone AM transmitter has unmodulated carrier power <i>P<sub>c</sub>=20.0 kW</i> and modulation index <i>m=0.60</i>.</p><p><b>(a) (3 points)</b> Derive each sideband power from its amplitude.</p><p><b>(b) (3 points)</b> Calculate each sideband power and total transmitted power.</p><p><b>(c) (3 points)</b> Find the fraction of total power in both sidebands.</p><p><b>(d) (3 points)</b> Repeat the fraction for <i>m=1</i> and explain one efficiency motivation for suppressed-carrier methods.</p>"
+  },
+  {
+   "id": "FRQ-07",
+   "page": 15,
+   "title": "Multitone bandwidth and channel overlap",
+   "prompt": "<p>A real message contains components from <i>0.30</i> to <i>6.0 kHz</i> and conventionally amplitude-modulates a <i>1.000 MHz</i> carrier. A second carrier is at <i>1.009 MHz</i>.</p><p><b>(a) (3 points)</b> State the first station's ideal positive-frequency occupied range.</p><p><b>(b) (3 points)</b> Estimate its total bandwidth.</p><p><b>(c) (3 points)</b> Determine whether the two stations can avoid overlap if they have identical message limits.</p><p><b>(d) (3 points)</b> Explain how single-sideband transmission changes the bandwidth conclusion and what the receiver must supply.</p>"
+  },
+  {
+   "id": "FRQ-08",
+   "page": 16,
+   "title": "Coherent demodulation",
+   "prompt": "<p>A suppressed-carrier signal is <i>s(t)=Mcosω<sub>m</sub>tcosω<sub>c</sub>t</i>. A receiver multiplies it by <i>2cosω<sub>c</sub>t</i> and low-pass filters.</p><p><b>(a) (3 points)</b> Expand the transmitted signal into sidebands.</p><p><b>(b) (3 points)</b> Expand the product formed in the receiver.</p><p><b>(c) (3 points)</b> Show what remains after an ideal low-pass filter.</p><p><b>(d) (3 points)</b> Predict qualitatively what a small local-oscillator frequency error does.</p>"
+  },
+  {
+   "id": "FRQ-09",
+   "page": 16,
+   "title": "Space-time beating derivation",
+   "prompt": "<p>Two equal traveling waves are <i>cos(k<sub>1</sub>x-ω<sub>1</sub>t)</i> and <i>cos(k<sub>2</sub>x-ω<sub>2</sub>t)</i>.</p><p><b>(a) (3 points)</b> Factor their sum into envelope and carrier factors.</p><p><b>(b) (3 points)</b> Derive the finite-difference envelope speed.</p><p><b>(c) (3 points)</b> Identify an approximate carrier phase speed.</p><p><b>(d) (3 points)</b> State the assumptions needed to replace the finite difference by group velocity.</p>"
+  },
+  {
+   "id": "FRQ-10",
+   "page": 16,
+   "title": "Polynomial dispersion",
+   "prompt": "<p>A one-dimensional medium has <i>ω(k)=ck+α k<sup>2</sup></i>, and a packet is centered at <i>k<sub>0</sub>&gt;0</i>.</p><p><b>(a) (3 points)</b> Find phase and group velocities at <i>k<sub>0</sub></i>.</p><p><b>(b) (3 points)</b> Calculate their difference and interpret its sign for <i>α&gt;0</i>.</p><p><b>(c) (3 points)</b> Find the dispersion curvature and predict packet spreading.</p><p><b>(d) (3 points)</b> Evaluate the limit <i>α→0</i> and give a dimensional check for <i>α</i>.</p>"
+  },
+  {
+   "id": "FRQ-11",
+   "page": 16,
+   "title": "Simplified x-ray dispersion",
+   "prompt": "<p>The chapter's illustrative model is <i>k(ω)=ω/c-a/(ω c)</i>, with <i>a&gt;0</i>.</p><p><b>(a) (3 points)</b> Derive phase velocity in terms of <i>a/ω<sup>2</sup></i>.</p><p><b>(b) (3 points)</b> Differentiate and derive group velocity.</p><p><b>(c) (3 points)</b> For <i>a/ω<sup>2</sup>=0.020</i>, calculate both velocities as fractions of <i>c</i>.</p><p><b>(d) (3 points)</b> Resolve the apparent relativity concern and state one limitation of the model.</p>"
+  },
+  {
+   "id": "FRQ-12",
+   "page": 16,
+   "title": "Localization and spectral width",
+   "prompt": "<p>A Gaussian-like packet has central wave number <i>k<sub>0</sub>=20 m<sup>−1</sup></i> and characteristic spread <i>Δ k=0.50 m<sup>−1</sup></i>.</p><p><b>(a) (3 points)</b> Estimate its spatial extent using a reciprocal-width argument.</p><p><b>(b) (3 points)</b> Predict the extent if <i>Δ k</i> is halved.</p><p><b>(c) (3 points)</b> For <i>ω=ck+α k<sup>2</sup></i>, estimate the spread in group velocity as <i>|ω''|Δ k</i>.</p><p><b>(d) (3 points)</b> Explain why an exactly monochromatic state cannot satisfy the original localization.</p>"
+  },
+  {
+   "id": "FRQ-13",
+   "page": 17,
+   "title": "Relativistic quantum packet",
+   "prompt": "<p>A free particle has total energy <i>E=5mc<sup>2</sup>/3</i>. Use <i>E<sup>2</sup>=p<sup>2</sup>c<sup>2</sup>+m<sup>2</sup>c<sup>4</sup></i>, <i>E=</i>ℏ<i>ω</i>, and <i>p=</i>ℏ <i>k</i>.</p><p><b>(a) (3 points)</b> Find <i>pc/E</i> and the classical speed <i>v/c</i>.</p><p><b>(b) (3 points)</b> Derive <i>v<sub>g</sub>=c<sup>2</sup>p/E</i> from the dispersion relation.</p><p><b>(c) (3 points)</b> Find <i>v<sub>p</sub>/c</i> and verify <i>v<sub>p</sub>v<sub>g</sub>=c<sup>2</sup></i>.</p><p><b>(d) (3 points)</b> Explain why the plane-wave phase does not localize the particle.</p>"
+  },
+  {
+   "id": "FRQ-14",
+   "page": 17,
+   "title": "Nonrelativistic packet limit",
+   "prompt": "<p>For momenta much smaller than <i>mc</i>, expand the positive relativistic energy and discuss a free quantum packet.</p><p><b>(a) (3 points)</b> Obtain the leading rest and kinetic energy terms.</p><p><b>(b) (3 points)</b> Translate the kinetic term into a dispersion relation after removing the common rest-energy phase.</p><p><b>(c) (3 points)</b> Find group velocity and curvature.</p><p><b>(d) (3 points)</b> Explain packet spreading and the tradeoff between position and momentum localization.</p>"
+  },
+  {
+   "id": "FRQ-15",
+   "page": 17,
+   "title": "Three-dimensional plane-wave verification",
+   "prompt": "<p>A scalar field is <i>u=Ae<sup>i(</sup></i> <b><i><sup>k</sup></i></b> <i><sup>·</sup></i> <b><i><sup>r</sup></i></b> <i><sup>−ω t)</sup></i> with <b><i>k</i></b> <i>=(2,-2,1) m<sup>−1</sup></i> in a medium of speed <i>300 m s<sup>−1</sup></i>.</p><p><b>(a) (3 points)</b> Write the three-dimensional scalar wave equation.</p><p><b>(b) (3 points)</b> Substitute the plane wave and derive its dispersion relation.</p><p><b>(c) (3 points)</b> Calculate <i>|</i> <b><i>k</i></b> <i>|</i>, <i>λ</i>, <i>ω</i>, and <i>f</i>.</p><p><b>(d) (3 points)</b> Describe the wavefront orientation and propagation direction.</p>"
+  },
+  {
+   "id": "FRQ-16",
+   "page": 17,
+   "title": "Massive scalar wave equation",
+   "prompt": "<p>Consider ∇ <i><sup>2</sup>φ-c<sup>−2</sup>∂<sub>t</sub><sup>2</sup>φ=(m<sup>2</sup>c<sup>2</sup>/</i>ℏ<i><sup>2</sup>)φ</i>.</p><p><b>(a) (3 points)</b> Verify the plane-wave dispersion relation.</p><p><b>(b) (3 points)</b> Show the massless limit reduces to ordinary wave dispersion.</p><p><b>(c) (3 points)</b> Calculate phase and group velocity expressions for the positive branch.</p><p><b>(d) (3 points)</b> Explain linear superposition and give one modern interpretive qualification.</p>"
+  },
+  {
+   "id": "FRQ-17",
+   "page": 18,
+   "title": "Coupled-pendulum normal modes",
+   "prompt": "<p>Equal small-angle pendulums obey <i>(d²(x)/dt²)=-ω<sub>0</sub><sup>2</sup>x-κ(x-y)</i> and <i>(d²(y)/dt²)=-ω<sub>0</sub><sup>2</sup>y-κ(y-x)</i>, where <i>κ&gt;0</i>.</p><p><b>(a) (3 points)</b> Test the in-phase pattern <i>x=y</i> and find its frequency.</p><p><b>(b) (3 points)</b> Test the out-of-phase pattern <i>x=-y</i> and find its frequency.</p><p><b>(c) (3 points)</b> Explain physically why the second frequency is higher.</p><p><b>(d) (3 points)</b> Write normal coordinates that decouple the equations.</p>"
+  },
+  {
+   "id": "FRQ-18",
+   "page": 18,
+   "title": "Energy exchange as modal beating",
+   "prompt": "<p>Two coupled oscillators have modal frequencies <i>f<sub>-</sub>=2.00 Hz</i> and <i>f<sub>+</sub>=2.08 Hz</i>. Equal modal amplitudes are chosen so only oscillator 1 is initially displaced.</p><p><b>(a) (3 points)</b> Write representative expressions for the two physical coordinates.</p><p><b>(b) (3 points)</b> Find the time of first complete transfer to oscillator 2.</p><p><b>(c) (3 points)</b> Find the full recurrence time.</p><p><b>(d) (3 points)</b> Explain why ideal amplitude loss from oscillator 1 is not damping and predict the effect of weak damping.</p>"
+  },
+  {
+   "id": "FRQ-19",
+   "page": 18,
+   "title": "Integrated laboratory design",
+   "prompt": "<p>Design a safe experiment that demonstrates acoustic beats, extracts a sideband spectrum, and tests a group-velocity prediction in a simulated dispersive medium.</p><p><b>(a) (3 points)</b> Specify apparatus, independent variables, and measured observables for the beat portion.</p><p><b>(b) (3 points)</b> Give an analysis that tests unequal-amplitude intensity extrema and frequency difference.</p><p><b>(c) (3 points)</b> Describe how to construct and verify a single-tone AM spectrum.</p><p><b>(d) (3 points)</b> Describe the packet simulation, uncertainty checks, and criteria for interpreting the measured velocity as group velocity.</p>"
+  },
+  {
+   "id": "FRQ-20",
+   "page": 18,
+   "title": "Chapter synthesis and claim audit",
+   "prompt": "<p>A report makes four claims: (i) beat frequency is half the tone difference; (ii) an AM carrier alone contains the voice; (iii) every group velocity is a causal front speed; (iv) one displaced coupled pendulum is a normal mode.</p><p><b>(a) (3 points)</b> Correct claim (i) using signed envelope and intensity recurrence.</p><p><b>(b) (3 points)</b> Correct claim (ii) using a spectral expansion.</p><p><b>(c) (3 points)</b> Correct claim (iii) by stating the regime and the distinction among velocities.</p><p><b>(d) (3 points)</b> Correct claim (iv) using the two symmetry modes and explain the unifying chapter principle.</p>"
+  }
+ ]
+});

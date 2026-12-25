@@ -1,0 +1,674 @@
+Feynman.add('1-36', 'practice', {
+ "questions": [
+  {
+   "id": "MCQ-01",
+   "page": 4,
+   "prompt": "<p>The same local gray spectrum looks cooler in a red surround than in a neutral surround. This most directly demonstrates</p>",
+   "choices": [
+    "contextual neural comparison.",
+    "a new blue spectral line.",
+    "corneal dispersion.",
+    "photon-energy change."
+   ]
+  },
+  {
+   "id": "MCQ-02",
+   "page": 4,
+   "prompt": "<p>Pattern-induced colors from a rotating black-and-white disc show that</p>",
+   "choices": [
+    "black ink emits colored photons when accelerated.",
+    "the lens separates red and green geometrically.",
+    "temporal and spatial processing can produce color appearance from achromatic modulation.",
+    "rods become three pigments during rotation."
+   ]
+  },
+  {
+   "id": "MCQ-03",
+   "page": 4,
+   "prompt": "<p>Which toy channel is red-green opponent-like?</p>",
+   "choices": [
+    "<i>L+M</i>",
+    "<i>L-M</i>",
+    "(LMS)",
+    "(S/<i>L-M</i>) in every circuit"
+   ]
+  },
+  {
+   "id": "MCQ-04",
+   "page": 4,
+   "prompt": "<p>Why do three cone pigments not imply three separately felt component colors?</p>",
+   "choices": [
+    "Pigments never absorb light.",
+    "Every cone has the same spectrum.",
+    "Perception occurs before receptors respond.",
+    "Later circuits transform and compare cone signals."
+   ]
+  },
+  {
+   "id": "MCQ-05",
+   "page": 5,
+   "prompt": "<p>Calling the retina part of the brain emphasizes that it</p>",
+   "choices": [
+    "forms no optical image.",
+    "contains only motor neurons.",
+    "performs neural computation before optic-nerve transmission.",
+    "consciously recognizes every object."
+   ]
+  },
+  {
+   "id": "MCQ-06",
+   "page": 5,
+   "prompt": "<p>Why can a recognizable two-color scene appear richer than a random two-color patchwork?</p>",
+   "choices": [
+    "Scene context supports illuminant and surface interpretation.",
+    "Recognition creates extra wavelengths in the projector.",
+    "Two lights become three physical primaries.",
+    "The random pattern has no photons."
+   ]
+  },
+  {
+   "id": "MCQ-07",
+   "page": 5,
+   "prompt": "<p>In a toy transform, <i>L=0.7</i>, <i>M=0.4</i>. The signal <i>L-M</i> equals</p>",
+   "choices": [
+    "<i>1.1</i>",
+    "<i>-0.3</i>",
+    "<i>0.28</i>",
+    "<i>0.3</i>"
+   ]
+  },
+  {
+   "id": "MCQ-08",
+   "page": 5,
+   "prompt": "<p>Most focusing power in an unaided human eye comes from the</p>",
+   "choices": [
+    "optic nerve.",
+    "air-cornea interface.",
+    "iris pigment.",
+    "retina-vitreous boundary."
+   ]
+  },
+  {
+   "id": "MCQ-09",
+   "page": 5,
+   "prompt": "<p>Why is unaided vision blurred under water?</p>",
+   "choices": [
+    "Water destroys the lens.",
+    "Retinal neurons stop firing.",
+    "Pupil diffraction becomes zero.",
+    "Water reduces the refractive-index contrast at the cornea."
+   ]
+  },
+  {
+   "id": "MCQ-10",
+   "page": 6,
+   "prompt": "<p>Accommodation principally changes</p>",
+   "choices": [
+    "optic-nerve routing.",
+    "photopigment class.",
+    "crystalline-lens optical power.",
+    "corneal chemical composition."
+   ]
+  },
+  {
+   "id": "MCQ-11",
+   "page": 6,
+   "prompt": "<p>A pupil diameter decreases from <i>6 mm</i> to <i>3 mm</i>. The ideal collected-light area becomes</p>",
+   "choices": [
+    "one quarter as large.",
+    "one half as large.",
+    "twice as large.",
+    "four times as large."
+   ]
+  },
+  {
+   "id": "MCQ-12",
+   "page": 6,
+   "prompt": "<p>Which is a benefit of a smaller pupil in bright light?</p>",
+   "choices": [
+    "It removes every diffraction effect.",
+    "It creates more rod cells.",
+    "It increases photon collection.",
+    "It can reduce aberrations and increase depth of field."
+   ]
+  },
+  {
+   "id": "MCQ-13",
+   "page": 6,
+   "prompt": "<p>Retinal signals sent to midbrain control circuits contribute directly to</p>",
+   "choices": [
+    "molecular wavelength creation.",
+    "every conscious color name.",
+    "only auditory reflexes.",
+    "pupil, accommodation, and eye-alignment feedback."
+   ]
+  },
+  {
+   "id": "MCQ-14",
+   "page": 6,
+   "prompt": "<p>After the optic chiasm, the left visual pathway primarily represents</p>",
+   "choices": [
+    "the left eye only.",
+    "the right visual field of both eyes.",
+    "the left visual field of both eyes.",
+    "only the fovea."
+   ]
+  },
+  {
+   "id": "MCQ-15",
+   "page": 7,
+   "prompt": "<p>Retinotopy means that</p>",
+   "choices": [
+    "every cortical neuron has the same receptive field.",
+    "cortex is an undistorted photograph.",
+    "neighboring retinal locations map roughly to neighboring neural locations.",
+    "the optic chiasm does not cross fibers."
+   ]
+  },
+  {
+   "id": "MCQ-16",
+   "page": 7,
+   "prompt": "<p>Foveal cortical magnification means</p>",
+   "choices": [
+    "a small central retinal region receives disproportionately large cortical representation.",
+    "the fovea physically enlarges objects before the lens.",
+    "only peripheral signals reach cortex.",
+    "the cornea changes focal length at fixation."
+   ]
+  },
+  {
+   "id": "MCQ-17",
+   "page": 7,
+   "prompt": "<p>Classic rotated-eye regeneration experiments most strongly support</p>",
+   "choices": [
+    "complete behavioral remapping by practice.",
+    "specific developmental targeting with limited remapping in that preparation.",
+    "absence of biochemical guidance.",
+    "identical anatomy in all species."
+   ]
+  },
+  {
+   "id": "MCQ-18",
+   "page": 7,
+   "prompt": "<p>Conjugate eye movement normally means</p>",
+   "choices": [
+    "both eyes rotate outward independently.",
+    "one eye accommodates while the other closes.",
+    "pupils change without eye motion.",
+    "both eyes move together in the same direction."
+   ]
+  },
+  {
+   "id": "MCQ-19",
+   "page": 7,
+   "prompt": "<p>Vergence is useful for</p>",
+   "choices": [
+    "detecting ultraviolet with rods.",
+    "producing optic-disc filling-in.",
+    "aligning both eyes on targets at different depths.",
+    "generating action potentials in the cornea."
+   ]
+  },
+  {
+   "id": "MCQ-20",
+   "page": 8,
+   "prompt": "<p>A lens of focal length <i>0.020 m</i> has thin-lens optical power</p>",
+   "choices": [
+    "<i>50 D</i>.",
+    "<i>0.020 D</i>.",
+    "<i>20 D</i>.",
+    "<i>500 D</i>."
+   ]
+  },
+  {
+   "id": "MCQ-21",
+   "page": 8,
+   "prompt": "<p>Rhodopsin is densely packed in</p>",
+   "choices": [
+    "iris radial muscles.",
+    "rod outer-segment discs.",
+    "corneal collagen only.",
+    "optic-nerve myelin only."
+   ]
+  },
+  {
+   "id": "MCQ-22",
+   "page": 8,
+   "prompt": "<p>The chromophore that changes configuration after photon absorption is</p>",
+   "choices": [
+    "melanin.",
+    "sodium.",
+    "retinal.",
+    "collagen."
+   ]
+  },
+  {
+   "id": "MCQ-23",
+   "page": 8,
+   "prompt": "<p>Modern rod phototransduction is best described as</p>",
+   "choices": [
+    "a single classical electron flying unchanged down the whole rod.",
+    "direct lens motion after every photon.",
+    "spontaneous emission from the optic disc.",
+    "photoisomerization followed by an amplified biochemical cascade."
+   ]
+  },
+  {
+   "id": "MCQ-24",
+   "page": 8,
+   "prompt": "<p>The energy of a <i>500 nm</i> photon is closest to</p>",
+   "choices": [
+    "<i>4.0×10<sup>−19</sup> J</i>.",
+    "<i>4.0×10<sup>−10</sup> J</i>.",
+    "<i>1.0×10<sup>−27</sup> J</i>.",
+    "<i>500 J</i>."
+   ]
+  },
+  {
+   "id": "MCQ-25",
+   "page": 9,
+   "prompt": "<p>Why do conjugated molecular chains often absorb strongly in or near the visible?</p>",
+   "choices": [
+    "They contain macroscopic wires.",
+    "Their delocalized electronic states support strong optical transitions.",
+    "They violate energy conservation.",
+    "They focus light geometrically."
+   ]
+  },
+  {
+   "id": "MCQ-26",
+   "page": 9,
+   "prompt": "<p>Vitamin A is relevant to night vision because it</p>",
+   "choices": [
+    "directly enlarges the pupil without nerves.",
+    "is the action potential itself.",
+    "supplies precursor chemistry for retinal.",
+    "replaces the cornea."
+   ]
+  },
+  {
+   "id": "MCQ-27",
+   "page": 9,
+   "prompt": "<p>After a steady light step, a rapid firing burst followed by a lower maintained rate is evidence of</p>",
+   "choices": [
+    "diffraction.",
+    "color matching.",
+    "binocular disparity.",
+    "response adaptation."
+   ]
+  },
+  {
+   "id": "MCQ-28",
+   "page": 9,
+   "prompt": "<p>An ommatidium is</p>",
+   "choices": [
+    "a type of photon.",
+    "a vertebrate cortical lobe.",
+    "the pigment of the iris.",
+    "one directional optical-receptor unit of a compound eye."
+   ]
+  },
+  {
+   "id": "MCQ-29",
+   "page": 9,
+   "prompt": "<p>Bee discrimination of two human-white papers can arise because the papers</p>",
+   "choices": [
+    "have identical ultraviolet reflectance.",
+    "reflect different amounts in near ultraviolet.",
+    "change the bee's eye radius.",
+    "emit ultrasound."
+   ]
+  },
+  {
+   "id": "MCQ-30",
+   "page": 10,
+   "prompt": "<p>Sensitivity to the polarization pattern of skylight can help a bee infer</p>",
+   "choices": [
+    "flower mass.",
+    "air pressure only.",
+    "direction relative to the sun.",
+    "the wavelength of sound."
+   ]
+  },
+  {
+   "id": "MCQ-31",
+   "page": 10,
+   "prompt": "<p>In the approximate compound-eye model, geometrical sampling blur scales as</p>",
+   "choices": [
+    "<i>r/δ</i>.",
+    "<i>λ r</i>.",
+    "<i>δλ</i>.",
+    "<i>δ/r</i>."
+   ]
+  },
+  {
+   "id": "MCQ-32",
+   "page": 10,
+   "prompt": "<p>In the same model, diffraction blur scales as</p>",
+   "choices": [
+    "<i>λ/δ</i>.",
+    "<i>δ/λ</i>.",
+    "<i>r/λ</i>.",
+    "<i>δ r</i>."
+   ]
+  },
+  {
+   "id": "MCQ-33",
+   "page": 10,
+   "prompt": "<p>Minimizing <i>δ/r+λ/δ</i> gives</p>",
+   "choices": [
+    "<i>δ=λ r</i>.",
+    "<i>δ=r/λ</i>.",
+    "<i>δ=√(λ r)</i>.",
+    "<i>δ=λ/r</i>."
+   ]
+  },
+  {
+   "id": "MCQ-34",
+   "page": 10,
+   "prompt": "<p>For <i>r=4.0 mm</i> and <i>λ=400 nm</i>, <i>√(λ r)</i> is</p>",
+   "choices": [
+    "<i>4.0 nm</i>.",
+    "<i>4.0 μ m</i>.",
+    "<i>400 μ m</i>.",
+    "<i>40 μ m</i>."
+   ]
+  },
+  {
+   "id": "MCQ-35",
+   "page": 11,
+   "prompt": "<p>If eye radius grows by a factor of nine at fixed wavelength, the optimal ommatidium diameter grows by</p>",
+   "choices": [
+    "a factor of nine.",
+    "a factor of three.",
+    "a factor of one ninth.",
+    "no factor at all."
+   ]
+  },
+  {
+   "id": "MCQ-36",
+   "page": 11,
+   "prompt": "<p>Why not make compound-eye facets arbitrarily small?</p>",
+   "choices": [
+    "Smaller facets make geometry and diffraction both vanish.",
+    "Eye radius becomes infinite.",
+    "Small apertures worsen diffraction and collect fewer photons.",
+    "Ultraviolet ceases to exist."
+   ]
+  },
+  {
+   "id": "MCQ-37",
+   "page": 11,
+   "prompt": "<p>The similarity of vertebrate and cephalopod camera eyes is an example of</p>",
+   "choices": [
+    "divergent refraction.",
+    "lateral inhibition.",
+    "color metamerism.",
+    "convergent evolution."
+   ]
+  },
+  {
+   "id": "MCQ-38",
+   "page": 11,
+   "prompt": "<p>A major retinal-layout difference is that</p>",
+   "choices": [
+    "cephalopod photoreceptors face incoming light without a vertebrate-like optic-disc exit through the receptor sheet.",
+    "cephalopods have no lens.",
+    "vertebrates have compound ommatidia.",
+    "neither eye forms an image."
+   ]
+  },
+  {
+   "id": "MCQ-39",
+   "page": 11,
+   "prompt": "<p>Which statement about animal color vision is most defensible?</p>",
+   "choices": [
+    "All mammals are monochromats.",
+    "Receptor classes and useful spectral ranges vary across species and ecology.",
+    "Every bird sees exactly as a standard human.",
+    "A human-white flower is physically white for every pollinator."
+   ]
+  },
+  {
+   "id": "MCQ-40",
+   "page": 12,
+   "prompt": "<p>For a circular pupil, the diffraction angle is approximately proportional to</p>",
+   "choices": [
+    "<i>D/λ</i>.",
+    "<i>Dλ</i>.",
+    "<i>1/(Dλ)</i>.",
+    "<i>λ/D</i>."
+   ]
+  },
+  {
+   "id": "MCQ-41",
+   "page": 12,
+   "prompt": "<p>A large eye can support better diffraction-limited angular resolution chiefly because it can have</p>",
+   "choices": [
+    "a larger aperture relative to wavelength.",
+    "taller action potentials.",
+    "negative focal length only.",
+    "no photoreceptors."
+   ]
+  },
+  {
+   "id": "MCQ-42",
+   "page": 12,
+   "prompt": "<p>In one axon, stronger steady excitation is usually represented more by</p>",
+   "choices": [
+    "taller and taller action-potential voltage without limit.",
+    "firing rate and timing changes.",
+    "a new photon wavelength.",
+    "reversal of axon length."
+   ]
+  },
+  {
+   "id": "MCQ-43",
+   "page": 12,
+   "prompt": "<p>A neuron fires <i>15</i> spikes in <i>0.30 s</i>. Its average rate is</p>",
+   "choices": [
+    "<i>4.5 s<sup>−1</sup></i>",
+    "<i>15 s<sup>−1</sup></i>",
+    "<i>50 s<sup>−1</sup></i>",
+    "<i>300 s<sup>−1</sup></i>"
+   ]
+  },
+  {
+   "id": "MCQ-44",
+   "page": 12,
+   "prompt": "<p>Lateral inhibition means that</p>",
+   "choices": [
+    "only distant brain areas can respond.",
+    "bright light adds identical excitation everywhere without comparison.",
+    "action potentials travel backward through light.",
+    "neighboring activity can reduce a unit's output."
+   ]
+  },
+  {
+   "id": "MCQ-45",
+   "page": 13,
+   "prompt": "<p>Why can lateral inhibition enhance a bright-dark boundary?</p>",
+   "choices": [
+    "A bright edge unit has fewer bright inhibitory neighbors than a bright interior unit.",
+    "It paints a physical black line on the object.",
+    "It removes all direct excitation.",
+    "It makes every uniform area maximally active."
+   ]
+  },
+  {
+   "id": "MCQ-46",
+   "page": 13,
+   "prompt": "<p>For <i>y<sub>i</sub>=e<sub>i</sub>-Σ<sub>j</sub>w<sub>ij</sub>e<sub>j</sub></i>, if <i>e<sub>i</sub>=10</i> and two neighbors each have <i>e=8</i> with <i>w=0.25</i>, then <i>y<sub>i</sub></i> is</p>",
+   "choices": [
+    "<i>14</i>",
+    "<i>8</i>",
+    "<i>6</i>",
+    "<i>2</i>"
+   ]
+  },
+  {
+   "id": "MCQ-47",
+   "page": 13,
+   "prompt": "<p>Recordings from frog optic nerve support the conclusion that retinal outputs</p>",
+   "choices": [
+    "always encode one raw pixel each.",
+    "contain no motion information.",
+    "can be selective for edges, motion, contrast change, or dimming.",
+    "consciously identify an insect."
+   ]
+  },
+  {
+   "id": "MCQ-48",
+   "page": 13,
+   "prompt": "<p>To distinguish an edge detector from a mean-brightness detector, the best experiment is to</p>",
+   "choices": [
+    "present equal-mean fields with different edge positions and suitable uniform controls.",
+    "measure only corneal curvature.",
+    "use one unchanging uniform field.",
+    "remove the retina."
+   ]
+  },
+  {
+   "id": "MCQ-49",
+   "page": 13,
+   "prompt": "<p>Why are line drawings recognizable although objects lack literal outlines?</p>",
+   "choices": [
+    "Ink reproduces every surface spectrum.",
+    "Contrast processing emphasizes boundaries used as shape cues.",
+    "The blind spot outlines all objects.",
+    "Lens accommodation invents contours."
+   ]
+  },
+  {
+   "id": "MCQ-50",
+   "page": 14,
+   "prompt": "<p>The strongest systems-level description of vision is</p>",
+   "choices": [
+    "passive transmission of a complete retinal photograph.",
+    "pure optics with no neural role.",
+    "conscious labels formed inside each receptor.",
+    "staged optical formation, molecular transduction, retinal computation, spike coding, and later integration."
+   ]
+  },
+  {
+   "id": "FRQ-01",
+   "page": 14,
+   "title": "Context and opponent signals",
+   "prompt": "<p>Two identical gray patches are placed in red-biased and blue-biased surrounds. Let their cone inputs be <i>(L,M,S)=(0.60,0.50,0.20)</i>.</p><p><b>(a) (3 points)</b> Explain why their local spectra can match while appearance differs.</p><p><b>(b) (3 points)</b> Calculate <i>Y=L+M</i>, <i>R<sub>G</sub>=L-M</i>, and <i>B<sub>Y</sub>=S-0.50(L+M)</i>.</p><p><b>(c) (3 points)</b> Explain how surround adaptation could alter opponent baselines.</p><p><b>(d) (3 points)</b> Design controls separating optical differences from contextual processing.</p>"
+  },
+  {
+   "id": "FRQ-02",
+   "page": 14,
+   "title": "Cornea under water",
+   "prompt": "<p>Use <i>n<sub>air</sub>=1.00</i>, <i>n<sub>water</sub>=1.33</i>, and <i>n<sub>cornea</sub>=1.37</i>.</p><p><b>(a) (3 points)</b> Compare qualitative index contrasts for air-cornea and water-cornea boundaries.</p><p><b>(b) (3 points)</b> Use Snell's law at an incidence angle of <i>30.0<sup>°</sup></i> to calculate the refracted angle in cornea for each external medium.</p><p><b>(c) (3 points)</b> Explain why reduced bending causes blur.</p><p><b>(d) (3 points)</b> Explain how an air-filled mask restores useful focusing and state a model limitation.</p>"
+  },
+  {
+   "id": "FRQ-03",
+   "page": 14,
+   "title": "Pupil and accommodation",
+   "prompt": "<p>A pupil contracts from <i>6.0 mm</i> to <i>2.0 mm</i>.</p><p><b>(a) (3 points)</b> Calculate the ideal area and collected-power ratio.</p><p><b>(b) (3 points)</b> Explain benefits and costs of constriction.</p><p><b>(c) (3 points)</b> Define accommodation and thin-lens optical power.</p><p><b>(d) (3 points)</b> Explain why pupil adjustment alone cannot account for full visual adaptation.</p>"
+  },
+  {
+   "id": "FRQ-04",
+   "page": 15,
+   "title": "Ocular feedback",
+   "prompt": "<p><b>(a) (3 points)</b> Draw or describe a closed-loop model for pupil constriction.</p><p><b>(b) (3 points)</b> Do the same for accommodation to a near target.</p><p><b>(c) (3 points)</b> Distinguish central and sympathetic contributions to iris control at a conceptual level.</p><p><b>(d) (3 points)</b> Propose measurements of response latency, gain, and adaptation while maintaining safe illumination.</p>"
+  },
+  {
+   "id": "FRQ-05",
+   "page": 15,
+   "title": "Visual-field routing",
+   "prompt": "<p><b>(a) (3 points)</b> Trace the right visual field from both eyes through retina, optic chiasm, relay, and cortex.</p><p><b>(b) (3 points)</b> Predict the field deficit from a left post-chiasmal pathway lesion.</p><p><b>(c) (3 points)</b> Define retinotopy and foveal cortical magnification.</p><p><b>(d) (3 points)</b> Explain why a retinotopic map is not an internal photograph.</p>"
+  },
+  {
+   "id": "FRQ-06",
+   "page": 15,
+   "title": "Neural development",
+   "prompt": "<p><b>(a) (3 points)</b> Summarize the logic of an optic-nerve cut-and-regrowth experiment.</p><p><b>(b) (3 points)</b> Explain the extra inference from rotating an eye before regrowth.</p><p><b>(c) (3 points)</b> State what persistent reversed behavior supports.</p><p><b>(d) (3 points)</b> Give three limitations on claiming the experiment proves all vision is hardwired.</p>"
+  },
+  {
+   "id": "FRQ-07",
+   "page": 15,
+   "title": "Eye-movement constraints",
+   "prompt": "<p><b>(a) (3 points)</b> Distinguish conjugate movement from vergence.</p><p><b>(b) (3 points)</b> Explain the muscle-command coordination needed for each.</p><p><b>(c) (3 points)</b> Explain why mechanically possible rotations may be voluntarily inaccessible.</p><p><b>(d) (3 points)</b> Design a binocular tracking test comparing far lateral motion with near-far depth shifts.</p>"
+  },
+  {
+   "id": "FRQ-08",
+   "page": 15,
+   "title": "Rod phototransduction",
+   "prompt": "<p><b>(a) (3 points)</b> Describe rod outer-segment architecture and why discs are useful.</p><p><b>(b) (3 points)</b> Identify rhodopsin, opsin, and retinal.</p><p><b>(c) (3 points)</b> Outline the modern amplified cascade from photon absorption to changed membrane current.</p><p><b>(d) (3 points)</b> Contrast that cascade with a literal classical electron moving end to end.</p>"
+  },
+  {
+   "id": "FRQ-09",
+   "page": 16,
+   "title": "Visible photon and vitamin A",
+   "prompt": "<p>Use <i>λ=507 nm</i>.</p><p><b>(a) (3 points)</b> Calculate photon energy in joules.</p><p><b>(b) (3 points)</b> Convert it to electron-volts.</p><p><b>(c) (3 points)</b> Relate this scale to molecular electronic transitions and retinal isomerization.</p><p><b>(d) (3 points)</b> Explain vitamin A's connection to night vision and include a safety qualification.</p>"
+  },
+  {
+   "id": "FRQ-10",
+   "page": 16,
+   "title": "Sensitivity and adaptation",
+   "prompt": "<p>Each of eight photons is absorbed independently with probability <i>0.30</i>.</p><p><b>(a) (3 points)</b> Calculate the probability of no absorption.</p><p><b>(b) (3 points)</b> Calculate the probability of at least one absorption.</p><p><b>(c) (3 points)</b> Explain why absorption is not identical to conscious detection.</p><p><b>(d) (3 points)</b> Interpret an onset burst followed by a sustained lower firing rate.</p>"
+  },
+  {
+   "id": "FRQ-11",
+   "page": 16,
+   "title": "Bee spectral world",
+   "prompt": "<p><b>(a) (3 points)</b> Explain how two papers matching a human can differ to a bee.</p><p><b>(b) (3 points)</b> Predict how ultraviolet-reflectance patterns can guide flower choice.</p><p><b>(c) (3 points)</b> Explain why a human-red flower need not look black to a bee.</p><p><b>(d) (3 points)</b> Design a rewarded-choice experiment separating hue, brightness, odor, and position cues.</p>"
+  },
+  {
+   "id": "FRQ-12",
+   "page": 16,
+   "title": "Polarization compass",
+   "prompt": "<p><b>(a) (3 points)</b> Explain why skylight has a direction-dependent polarization pattern.</p><p><b>(b) (3 points)</b> Explain how a polarization-sensitive eye can infer solar direction without viewing the sun.</p><p><b>(c) (3 points)</b> Design behavioral controls using rotatable polarizers.</p><p><b>(d) (3 points)</b> State three ecological or experimental limitations.</p>"
+  },
+  {
+   "id": "FRQ-13",
+   "page": 16,
+   "title": "Compound-eye optimum",
+   "prompt": "<p>Use <i>Δθ(δ)=δ/r+λ/δ</i>.</p><p><b>(a) (3 points)</b> Explain the origin and limiting behavior of both terms.</p><p><b>(b) (3 points)</b> Differentiate to derive the optimal <i>δ</i>.</p><p><b>(c) (3 points)</b> Derive the corresponding minimum angular blur.</p><p><b>(d) (3 points)</b> State what order-one constants and biological constraints the model omits.</p>"
+  },
+  {
+   "id": "FRQ-14",
+   "page": 17,
+   "title": "Bee-scale calculation",
+   "prompt": "<p>Let <i>r=3.0 mm</i> and <i>λ=400 nm</i>.</p><p><b>(a) (3 points)</b> Calculate <i>δ<sub>opt</sub></i>.</p><p><b>(b) (3 points)</b> Calculate <i>Δθ<sub>min</sub></i> in radians and degrees.</p><p><b>(c) (3 points)</b> Predict changes if <i>r</i> becomes four times larger.</p><p><b>(d) (3 points)</b> Explain why actual acuity can differ from this estimate.</p>"
+  },
+  {
+   "id": "FRQ-15",
+   "page": 17,
+   "title": "Compound versus camera eye",
+   "prompt": "<p><b>(a) (3 points)</b> Compare image formation and sampling in the two designs.</p><p><b>(b) (3 points)</b> Compare volume, field of view, diffraction, and receptor constraints at insect scale.</p><p><b>(c) (3 points)</b> Explain why \"the insect should evolve a tiny human eye\" is incomplete reasoning.</p><p><b>(d) (3 points)</b> Propose an engineering task for which a compound-inspired sensor is advantageous.</p>"
+  },
+  {
+   "id": "FRQ-16",
+   "page": 17,
+   "title": "Vertebrate and cephalopod eyes",
+   "prompt": "<p><b>(a) (3 points)</b> List the convergent camera-eye components.</p><p><b>(b) (3 points)</b> Compare retinal orientation and optic-nerve exit.</p><p><b>(c) (3 points)</b> Explain consequences for blind spots without calling either design perfect.</p><p><b>(d) (3 points)</b> Propose comparative measurements of optics, receptor sampling, and behavior.</p>"
+  },
+  {
+   "id": "FRQ-17",
+   "page": 17,
+   "title": "Spike code",
+   "prompt": "<p>A recorded axon fires <i>18</i> spikes in the first <i>0.20 s</i> after light onset and <i>12</i> spikes in the next <i>1.0 s</i>.</p><p><b>(a) (3 points)</b> Calculate both average rates.</p><p><b>(b) (3 points)</b> Interpret the change.</p><p><b>(c) (3 points)</b> Explain why spike height is not an analog brightness scale.</p><p><b>(d) (3 points)</b> Name four other coding variables or population measures.</p>"
+  },
+  {
+   "id": "FRQ-18",
+   "page": 17,
+   "title": "Lateral inhibition",
+   "prompt": "<p>For a five-unit line, excitation is <i>e=(10,10,10,0,0)</i>. Let each unit receive inhibition <i>0.20</i> times each immediate neighbor's excitation; absent neighbors contribute zero.</p><p><b>(a) (3 points)</b> Calculate all five linear outputs.</p><p><b>(b) (3 points)</b> Apply zero-floor rectification.</p><p><b>(c) (3 points)</b> Identify the enhanced or suppressed boundary signals.</p><p><b>(d) (3 points)</b> State limitations of this model for a real retina.</p>"
+  },
+  {
+   "id": "FRQ-19",
+   "page": 18,
+   "title": "Feature-selective fibers",
+   "prompt": "<p><b>(a) (3 points)</b> Distinguish sustained edge, moving-small-object, contrast-change, and dimming responses.</p><p><b>(b) (3 points)</b> Design a stimulus battery with equal-mean controls.</p><p><b>(c) (3 points)</b> Explain how a receptive field is mapped from spike data.</p><p><b>(d) (3 points)</b> Explain why calling one fiber a conscious \"bug recognizer\" overstates the result.</p>"
+  },
+  {
+   "id": "FRQ-20",
+   "page": 18,
+   "title": "Integrated visual system",
+   "prompt": "<p>Design an artificial sensor inspired by the chapter for a small flying robot.</p><p><b>(a) (3 points)</b> Choose optical architecture, aperture/facet scale, and spectral channels.</p><p><b>(b) (3 points)</b> Specify adaptation, opponent, and center-surround processing.</p><p><b>(c) (3 points)</b> Specify spike-like event outputs and motion or edge channels.</p><p><b>(d) (3 points)</b> Give performance tests, tradeoffs, failure modes, and biological claims the design must not make.</p>"
+  }
+ ]
+});

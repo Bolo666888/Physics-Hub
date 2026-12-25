@@ -1,0 +1,602 @@
+Feynman.add('1-23', 'answers', {
+ "MCQ-01": {
+  "answer": "D",
+  "page": 3,
+  "why": "<p>Taking the real part of <i>Ae<sup>i(ω t-δ)</sup></i> gives <i>Acos(ω t-δ)</i>.</p><p>The distinction between modulus and projection is foundational: a phasor stores amplitude and phase while the time factor produces motion.</p>",
+  "other": {
+   "A": "<p>The modulus is constant, but the real projection varies sinusoidally.</p>",
+   "B": "<p>It changes cosine to sine and reverses the stated lag convention.</p>",
+   "C": "<p><i>Ae<sup>+iδ</sup></i>, not <i>Ae<sup>−iδ</sup></i>, would give this phase under the real-part rule.</p>"
+  }
+ },
+ "MCQ-02": {
+  "answer": "C",
+  "page": 3,
+  "why": "<p>Differentiating <i>e<sup>iω t</sup></i> produces <i>iω e<sup>iω t</sup></i>.</p><p>Multiplication by <i>i</i> rotates a phasor a quarter cycle, while <i>ω</i> supplies the derivative's scale and units.</p>",
+  "other": {
+   "A": "<p>Exponential decay describes a transient, not differentiation of a pure harmonic factor.</p>",
+   "B": "<p><i>-ω<sup>2</sup></i> is the factor for two derivatives.</p>",
+   "D": "<p>Division by <i>iω</i> corresponds to harmonic integration, subject to a constant.</p>"
+  }
+ },
+ "MCQ-03": {
+  "answer": "B",
+  "page": 3,
+  "why": "<p>The perpendicular components give <i>|3+4i|=√(3<sup>2</sup>+4<sup>2</sup>)=5</i>.</p><p>The answer satisfies the triangle bounds <i>1≤|3+4i|≤7</i> and the right-triangle geometry.</p>",
+  "other": {
+   "A": "<p>Multiplying components does not compute a sum's modulus.</p>",
+   "C": "<p>Adding magnitudes assumes the phasors point in the same direction.</p>",
+   "D": "<p>Subtracting magnitudes applies only to opposite collinear phasors.</p>"
+  }
+ },
+ "MCQ-04": {
+  "answer": "A",
+  "page": 3,
+  "why": "<p>Choosing <i>e<sup>iω t</sup></i> versus <i>e<sup>−iω t</sup></i> reverses how phase signs and imaginary impedances are recorded.</p><p>Observable amplitude and relative timing remain invariant after a consistent conversion.</p>",
+  "other": {
+   "B": "<p>A representation convention does not change the physical frequency.</p>",
+   "C": "<p>Both exponential signs support differentiation when used consistently.</p>",
+   "D": "<p>Damping is a physical/model parameter, not selected by notation.</p>"
+  }
+ },
+ "MCQ-05": {
+  "answer": "B",
+  "page": 4,
+  "why": "<p>From <i>X=χF</i>, moduli give <i>|X|=|χ||F|</i>.</p><p>The argument of <i>χ</i> gives the response phase shift, complementing its gain.</p>",
+  "other": {
+   "A": "<p>Frequency is the independent argument of the susceptibility.</p>",
+   "C": "<p>Energy loss also requires the phase and a power calculation.</p>",
+   "D": "<p>A frequency-domain steady transfer function does not encode arbitrary initial data.</p>"
+  }
+ },
+ "MCQ-06": {
+  "answer": "C",
+  "page": 4,
+  "why": "<p>A sensor returns a calibrated real quantity such as displacement, voltage, amplitude, or quadrature.</p><p>Complex notation organizes two real quadratures; it does not make a physical coordinate nonreal.</p>",
+  "other": {
+   "A": "<p>The symbol <i>i</i> is part of the representation and is not a sensor output.</p>",
+   "B": "<p>A readout rule is necessary to connect complex notation to an observable.</p>",
+   "D": "<p>Modulus is constant for one pure phasor and need not equal instantaneous displacement.</p>"
+  }
+ },
+ "MCQ-07": {
+  "answer": "D",
+  "page": 4,
+  "why": "<p>Multiplication by <i>iω</i> advances the phasor argument by <i>π/2</i>.</p><p>The sign of an instantaneous real velocity still depends on time; the statement concerns harmonic phase.</p>",
+  "other": {
+   "A": "<p>Velocity is not generally in phase with harmonic displacement.</p>",
+   "B": "<p>A half-cycle shift relates acceleration to displacement.</p>",
+   "C": "<p>A full turn represents no phase change.</p>"
+  }
+ },
+ "MCQ-08": {
+  "answer": "A",
+  "page": 4,
+  "why": "<p><i>√((-6)<sup>2</sup>+8<sup>2</sup>)=10 mm</i>.</p><p>The point lies in quadrant II, a separate fact needed for its argument but not its modulus.</p>",
+  "other": {
+   "B": "<p>Fourteen is the sum of component magnitudes, not Euclidean length.</p>",
+   "C": "<p>Two is their absolute difference and has no general modulus role.</p>",
+   "D": "<p>One hundred is modulus squared and has units of square millimetres.</p>"
+  }
+ },
+ "MCQ-09": {
+  "answer": "D",
+  "page": 4,
+  "why": "<p>It combines inertia, viscous damping, restoring force, and the stated drive.</p><p>Each left-side term has force units, providing a rapid dimensional check.</p>",
+  "other": {
+   "A": "<p>Its spring and damping signs do not represent the standard force balance as written.</p>",
+   "B": "<p>It is first order and lacks inertial acceleration.</p>",
+   "C": "<p><i>cx<sup>2</sup></i> is nonlinear and no sinusoidal drive is present.</p>"
+  }
+ },
+ "MCQ-10": {
+  "answer": "A",
+  "page": 5,
+  "why": "<p>Dividing force by velocity gives <i>N/(m s<sup>−1</sup>)=N s m<sup>−1</sup></i>.</p><p>The equivalent base-unit form is <i>kg s<sup>−1</sup></i>.</p>",
+  "other": {
+   "B": "<p><i>N m<sup>−1</sup></i> is stiffness.</p>",
+   "C": "<p><i>kg m s<sup>−1</sup></i> is momentum, not a coefficient.</p>",
+   "D": "<p><i>J s<sup>−1</sup></i> is power.</p>"
+  }
+ },
+ "MCQ-11": {
+  "answer": "B",
+  "page": 5,
+  "why": "<p>Substitution of <i>Xe<sup>iω t</sup></i> produces the dynamic stiffness <i>k-mω<sup>2</sup>+icω</i>.</p><p>Multiplying the proposed <i>X</i> by the dynamic stiffness recovers <i>F<sub>0</sub></i>, an immediate verification.</p>",
+  "other": {
+   "A": "<p>Exponential decay belongs to a transient, not the sinusoidal steady amplitude.</p>",
+   "C": "<p>It loses the inertial sign and treats damping as a real stiffness.</p>",
+   "D": "<p>It inverts response and drive.</p>"
+  }
+ },
+ "MCQ-12": {
+  "answer": "C",
+  "page": 5,
+  "why": "<p>The denominator is the modulus of <i>k-mω<sup>2</sup>+icω</i>.</p><p>The formula approaches <i>F<sub>0</sub>/k</i> at low frequency and <i>F<sub>0</sub>/(mω<sup>2</sup>)</i> at high frequency.</p>",
+  "other": {
+   "A": "<p>Its units and frequency dependence do not match compliance.</p>",
+   "B": "<p>It omits damping and would diverge at the undamped natural frequency.</p>",
+   "D": "<p>Magnitudes of perpendicular complex components do not add linearly.</p>"
+  }
+ },
+ "MCQ-13": {
+  "answer": "C",
+  "page": 5,
+  "why": "<p>Above <i>ω<sub>0</sub></i>, real dynamic stiffness is negative and its imaginary part positive, placing the lag in quadrant II.</p><p>This is why <i>atan2</i> is safer than a one-argument inverse tangent.</p>",
+  "other": {
+   "A": "<p>Such a small lag describes frequencies well below resonance.</p>",
+   "B": "<p>Positive viscous damping does not make the displacement lead the positive-frequency drive under this convention.</p>",
+   "D": "<p>A lag beyond <i>π</i> is not the continuous physical branch here.</p>"
+  }
+ },
+ "MCQ-14": {
+  "answer": "D",
+  "page": 6,
+  "why": "<p>The spring balances a slowly changing force, giving the static displacement <i>F<sub>0</sub>/k</i>.</p><p>The phase tends to zero because the system can follow the slowly varying drive.</p>",
+  "other": {
+   "A": "<p>Inertial dominance is the high-frequency limit.</p>",
+   "B": "<p>A finite static compliance remains.</p>",
+   "C": "<p>Damping does not dominate as frequency tends to zero when <i>k&gt;0</i>.</p>"
+  }
+ },
+ "MCQ-15": {
+  "answer": "A",
+  "page": 6,
+  "why": "<p>The magnitude of <i>-mω<sup>2</sup></i> dominates the dynamic stiffness.</p><p>The negative inertial term also makes displacement nearly opposite the force.</p>",
+  "other": {
+   "B": "<p>This is the quasi-static limit.</p>",
+   "C": "<p>Damping grows as <i>ω</i>, slower than inertia's <i>ω<sup>2</sup></i>.</p>",
+   "D": "<p>It has inverse compliance dimensions and grows rather than decays.</p>"
+  }
+ },
+ "MCQ-16": {
+  "answer": "B",
+  "page": 6,
+  "why": "<p>Elastic and inertial terms cancel, leaving the positive imaginary damping term and a quarter-cycle displacement lag.</p><p>At this frequency, velocity is in phase with the applied force.</p>",
+  "other": {
+   "A": "<p>Zero lag occurs only in the low-frequency limit.</p>",
+   "C": "<p>A half-cycle lag is approached at very high frequency.</p>",
+   "D": "<p>Drive amplitude scales response magnitude but not this linear phase relation.</p>"
+  }
+ },
+ "MCQ-17": {
+  "answer": "D",
+  "page": 6,
+  "why": "<p>Minimizing the exact denominator gives <i>ω<sub>peak</sub>=√(ω<sub>0</sub><sup>2</sup>-2β<sup>2</sup>)</i>.</p><p>For very weak damping the difference is small, which explains the common approximation <i>ω<sub>peak</sub>≈ω<sub>0</sub></i>.</p>",
+  "other": {
+   "A": "<p>Inertia suppresses high-frequency displacement.</p>",
+   "B": "<p>A resonant peak, when present, is not the static endpoint.</p>",
+   "C": "<p>Damping shifts the displacement maximum.</p>"
+  }
+ },
+ "MCQ-18": {
+  "answer": "B",
+  "page": 7,
+  "why": "<p>Viscous-model absorbed power peaks at the undamped natural frequency <i>ω<sub>0</sub></i>.</p><p>Always name the response variable before quoting a resonance frequency.</p>",
+  "other": {
+   "A": "<p>Static displacement is a zero-frequency compliance, not a resonance peak.</p>",
+   "C": "<p>Displacement peak shifts with damping and can disappear as a nonzero maximum.</p>",
+   "D": "<p>Initial transient amplitude is selected by initial conditions, not this frequency criterion.</p>"
+  }
+ },
+ "MCQ-19": {
+  "answer": "A",
+  "page": 7,
+  "why": "<p>Cycle averaging force times velocity yields <i>(1)/(2)F<sub>0</sub>Aωsinδ</i>.</p><p>The result is nonnegative for the passive lag range <i>0≤δ≤π</i>.</p>",
+  "other": {
+   "B": "<p>It lacks a frequency factor and uses the displacement-phase cosine.</p>",
+   "C": "<p>The velocity relation changes the relevant phase factor from cosine to sine.</p>",
+   "D": "<p>Its dimensions are not power.</p>"
+  }
+ },
+ "MCQ-20": {
+  "answer": "D",
+  "page": 7,
+  "why": "<p>A periodic steady state repeats its stored energy, so net input per cycle equals dissipative loss.</p><p>For viscous damping the loss is <i>(1)/(2)cω<sup>2</sup>A<sup>2</sup></i>.</p>",
+  "other": {
+   "A": "<p>Average stored energy is steady, so its cycle-average time derivative is zero.</p>",
+   "B": "<p>Positive damping permits positive net input that replaces losses.</p>",
+   "C": "<p>Maximum spring energy is energy, not an average rate.</p>"
+  }
+ },
+ "MCQ-21": {
+  "answer": "C",
+  "page": 7,
+  "why": "<p>With <i>Δω≈ c/m</i>, <i>Q=ω<sub>0</sub>/Δω≈ mω<sub>0</sub>/c</i>.</p><p>Large <i>Q</i> corresponds to small fractional energy loss per cycle.</p>",
+  "other": {
+   "A": "<p>At one frequency this ratio need not define the bandwidth-based quality factor.</p>",
+   "B": "<p>It is the reciprocal of the desired weak-loss measure.</p>",
+   "D": "<p>Substituting <i>k=mω<sub>0</sub><sup>2</sup></i> makes it another expression with the wrong dependence.</p>"
+  }
+ },
+ "MCQ-22": {
+  "answer": "D",
+  "page": 8,
+  "why": "<p>The bandwidth is <i>104-96=8 rad s<sup>−1</sup></i>, so <i>Q=100/8=12.5</i>.</p><p>Because angular frequency appears in both numerator and denominator, <i>Q</i> is dimensionless.</p>",
+  "other": {
+   "A": "<p>Multiplying center and width gives a dimensional quantity, not <i>Q</i>.</p>",
+   "B": "<p>Eight is the bandwidth, not the quality factor.</p>",
+   "C": "<p>Twenty-five would follow from using a width of four instead of the full eight-unit separation.</p>"
+  }
+ },
+ "MCQ-23": {
+  "answer": "B",
+  "page": 8,
+  "why": "<p>Smaller loss gives smaller fractional bandwidth and a slower decay of stored energy.</p><p>Selectivity and response speed are opposing design considerations.</p>",
+  "other": {
+   "A": "<p>Finite <i>Q</i> explicitly indicates loss.</p>",
+   "C": "<p>It reverses both consequences of increased <i>Q</i>.</p>",
+   "D": "<p>High <i>Q</i> lengthens rather than removes transients.</p>"
+  }
+ },
+ "MCQ-24": {
+  "answer": "A",
+  "page": 8,
+  "why": "<p>A particular phasor solution does not supply the homogeneous coefficients fixed by initial conditions.</p><p>The complete stable motion is transient plus steady state.</p>",
+  "other": {
+   "B": "<p>The assumed frequency is explicit in the phasor.</p>",
+   "C": "<p>Damping appears in the complex denominator.</p>",
+   "D": "<p>Argument of the response gives steady phase.</p>"
+  }
+ },
+ "MCQ-25": {
+  "answer": "B",
+  "page": 8,
+  "why": "<p>Several decay times make the initial-condition-dependent component negligible relative to the desired steady response.</p><p>The required wait generally grows with <i>Q</i>.</p>",
+  "other": {
+   "A": "<p>Immediate recording retains strong memory of the previous condition.</p>",
+   "C": "<p>Reverse or randomized sweeps are useful diagnostics.</p>",
+   "D": "<p>Large steps can skip a narrow peak and do not cure settling.</p>"
+  }
+ },
+ "MCQ-26": {
+  "answer": "C",
+  "page": 8,
+  "why": "<p>The transfer function is independent of <i>F<sub>0</sub></i>, so response scales proportionally.</p><p>Failure of proportional scaling is a practical nonlinearity diagnostic.</p>",
+  "other": {
+   "A": "<p>Drive amplitude does not set the imposed frequency.</p>",
+   "B": "<p>Linear phase depends on frequency and parameters, not force scale.</p>",
+   "D": "<p>Initial-condition response remains unless enough time passes.</p>"
+  }
+ },
+ "MCQ-27": {
+  "answer": "A",
+  "page": 9,
+  "why": "<p>A drive-dependent transfer magnitude contradicts linear proportionality when other conditions are controlled.</p><p>Heating or actuator saturation must be excluded before assigning the change solely to the resonator.</p>",
+  "other": {
+   "B": "<p>Quarter-cycle phase is expected near resonance.</p>",
+   "C": "<p>High-frequency suppression is an expected inertial limit.</p>",
+   "D": "<p>Linear damped systems also have transients.</p>"
+  }
+ },
+ "MCQ-28": {
+  "answer": "D",
+  "page": 9,
+  "why": "<p>Inductance multiplies the second derivative of charge just as mass multiplies acceleration.</p><p>The analogy maps equation structure and energy roles, not literal material identity.</p>",
+  "other": {
+   "A": "<p>Resistance corresponds to mechanical damping.</p>",
+   "B": "<p>Inverse capacitance corresponds to stiffness in the charge equation.</p>",
+   "C": "<p>Charge corresponds to displacement.</p>"
+  }
+ },
+ "MCQ-29": {
+  "answer": "B",
+  "page": 9,
+  "why": "<p>Resistance is real, inductive reactance positive imaginary, and capacitive reactance negative imaginary.</p><p>Units of every term are ohms.</p>",
+  "other": {
+   "A": "<p>Reactances are signed quadrature contributions, not positive real additions.</p>",
+   "C": "<p>It incorrectly makes resistance imaginary.</p>",
+   "D": "<p>It is not the series sum of the component impedances.</p>"
+  }
+ },
+ "MCQ-30": {
+  "answer": "A",
+  "page": 9,
+  "why": "<p>Equal reactance magnitudes cancel the imaginary impedance, minimizing <i>|Z|</i> for fixed <i>R</i>.</p><p>The cancellation gives <i>ω<sub>0</sub>=1/√(LC)</i>.</p>",
+  "other": {
+   "B": "<p>Both written terms are positive magnitudes and cannot sum to zero.</p>",
+   "C": "<p>Zero resistance is neither required nor realistic for resonance.</p>",
+   "D": "<p>Equality of dimensional component values is meaningless and not the condition.</p>"
+  }
+ },
+ "MCQ-31": {
+  "answer": "C",
+  "page": 10,
+  "why": "<p>Negative impedance angle makes the reciprocal current phasor lead the voltage.</p><p>The familiar statement \"current leads in a capacitor\" supplies a sign check.</p>",
+  "other": {
+   "A": "<p>Finite source voltage and impedance give a nonzero current.</p>",
+   "B": "<p>Below resonance, capacitive rather than inductive reactance has larger magnitude.</p>",
+   "D": "<p>Exact phase alignment occurs at resonance.</p>"
+  }
+ },
+ "MCQ-32": {
+  "answer": "D",
+  "page": 10,
+  "why": "<p><i>ω L&gt;1/(ω C)</i>, so net reactance is positive.</p><p>Consequently the current lags the source voltage.</p>",
+  "other": {
+   "A": "<p>Exact cancellation occurs only at resonance.</p>",
+   "B": "<p>Capacitive dominance belongs below resonance.</p>",
+   "C": "<p>Resistance remains, but the net impedance is not purely resistive above resonance.</p>"
+  }
+ },
+ "MCQ-33": {
+  "answer": "A",
+  "page": 10,
+  "why": "<p>The two reactances cancel, leaving the real series resistance.</p><p>Source and current are in phase at this point.</p>",
+  "other": {
+   "B": "<p>Inductor impedance is canceled by capacitor impedance in the sum.</p>",
+   "C": "<p>Capacitor impedance is likewise not the total.</p>",
+   "D": "<p>Nonzero resistance prevents zero total impedance and infinite current.</p>"
+  }
+ },
+ "MCQ-34": {
+  "answer": "B",
+  "page": 10,
+  "why": "<p>The average of two in-phase peak-amplitude cosines contributes <i>mean(cos<sup>2</sup>)=1/2</i>.</p><p>Explicit amplitude convention prevents the common factor-of-two error.</p>",
+  "other": {
+   "A": "<p>This would apply to rms values, not peak amplitudes.</p>",
+   "C": "<p>It doubles rather than averages the product.</p>",
+   "D": "<p>Voltage divided by current is resistance, not power.</p>"
+  }
+ },
+ "MCQ-35": {
+  "answer": "C",
+  "page": 11,
+  "why": "<p>Solving the two half-power conditions gives separation <i>R/L</i>.</p><p>Then <i>Q=ω<sub>0</sub>L/R</i>.</p>",
+  "other": {
+   "A": "<p>It is the reciprocal and has time units.</p>",
+   "B": "<p>This has angular-frequency units but is not the series bandwidth.</p>",
+   "D": "<p>It adds an unnecessary center-frequency factor and has wrong dimensions.</p>"
+  }
+ },
+ "MCQ-36": {
+  "answer": "A",
+  "page": 11,
+  "why": "<p>Center frequency divided by <i>R/L</i> gives <i>ω<sub>0</sub>L/R</i>.</p><p>The equivalent expression <i>1/(ω<sub>0</sub>RC)</i> follows from the resonance condition.</p>",
+  "other": {
+   "B": "<p>It is the reciprocal quality factor.</p>",
+   "C": "<p>Using <i>ω<sub>0</sub><sup>2</sup>LC=1</i>, this also reduces to the reciprocal of the correct form.</p>",
+   "D": "<p>It has the wrong resistance dependence.</p>"
+  }
+ },
+ "MCQ-37": {
+  "answer": "B",
+  "page": 11,
+  "why": "<p>Equal, opposite reactive voltages can each be large while their sum is small.</p><p>Component ratings must account for this voltage magnification.</p>",
+  "other": {
+   "A": "<p>Kirchhoff's rule remains valid for phasor voltages.</p>",
+   "C": "<p>A passive resistor remains positive.</p>",
+   "D": "<p>Finite resistance limits current.</p>"
+  }
+ },
+ "MCQ-38": {
+  "answer": "D",
+  "page": 11,
+  "why": "<p>Independent loss rates add, broadening the loaded resonance.</p><p>Inferring an intrinsic <i>Q</i> requires a coupling model or extrapolation.</p>",
+  "other": {
+   "A": "<p>Added energy extraction increases loss and lowers <i>Q</i>.</p>",
+   "B": "<p>Loading changes the physical damping and usually the fitted width.</p>",
+   "C": "<p>Loading is distinct from display resolution.</p>"
+  }
+ },
+ "MCQ-39": {
+  "answer": "B",
+  "page": 12,
+  "why": "<p>Positive and negative parts of a mode can cancel under a poorly matched drive pattern.</p><p>Changing drive location can reveal a mode hidden by symmetry.</p>",
+  "other": {
+   "A": "<p>Alternating energy storage is common to resonances and does not suppress coupling.</p>",
+   "C": "<p>Zero damping would sharpen response but does not guarantee coupling.</p>",
+   "D": "<p>Phase measurement improves information without causing failed excitation.</p>"
+  }
+ },
+ "MCQ-40": {
+  "answer": "D",
+  "page": 12,
+  "why": "<p>Finite intrinsic lifetime or coherence produces a homogeneous natural width.</p><p>A lifetime inference requires the correct line model and width convention.</p>",
+  "other": {
+   "A": "<p>A label error changes interpretation, not the physical line.</p>",
+   "B": "<p>A distribution of centers produces inhomogeneous broadening.</p>",
+   "C": "<p>Analyzer resolution is instrumental.</p>"
+  }
+ },
+ "MCQ-41": {
+  "answer": "C",
+  "page": 12,
+  "why": "<p>Different environments or velocities can spread resonance centers across an ensemble.</p><p>Individual-member spectra can separate this mechanism from intrinsic width.</p>",
+  "other": {
+   "A": "<p>One finite-lived oscillator illustrates homogeneous natural broadening.</p>",
+   "B": "<p>Identical centers eliminate the defining ensemble distribution.</p>",
+   "D": "<p>Finite observation time is instrumental.</p>"
+  }
+ },
+ "MCQ-42": {
+  "answer": "A",
+  "page": 12,
+  "why": "<p>Dependence on an analyzer setting directly demonstrates a measurement-chain contribution.</p><p>Extrapolating versus resolution may help estimate the underlying width under a valid convolution model.</p>",
+  "other": {
+   "B": "<p>A Lorentzian shape alone does not establish instrumental independence.</p>",
+   "C": "<p>Temperature can affect several mechanisms but is not direct proof.</p>",
+   "D": "<p>Finite amplitude is universal and uninformative about resolution.</p>"
+  }
+ },
+ "MCQ-43": {
+  "answer": "A",
+  "page": 12,
+  "why": "<p>Lorentzian and Gaussian-like mechanisms convolve differently, so width algebra depends on line shape and convention.</p><p>A physically motivated line-shape fit is safer than arbitrary subtraction.</p>",
+  "other": {
+   "B": "<p>Widths carry frequency units.</p>",
+   "C": "<p>Finite lifetime can give nonzero natural width.</p>",
+   "D": "<p>Finite resolution and observation time can broaden measured spectra.</p>"
+  }
+ },
+ "MCQ-44": {
+  "answer": "C",
+  "page": 13,
+  "why": "<p>The ensemble combines narrow responses centered at different frequencies.</p><p>The comparison between individuals and ensemble is a direct diagnostic.</p>",
+  "other": {
+   "A": "<p>Narrow individual lines contradict natural width as the dominant ensemble contribution.</p>",
+   "B": "<p>Negative damping would imply gain or instability, not a distribution of centers.</p>",
+   "D": "<p>Degenerate centers would coincide rather than spread.</p>"
+  }
+ },
+ "MCQ-45": {
+  "answer": "D",
+  "page": 13,
+  "why": "<p>Ringdown observes the time-domain decay that is Fourier-related to homogeneous width.</p><p>Detector loading and multi-exponential behavior still need assessment.</p>",
+  "other": {
+   "A": "<p>Peak height mixes drive, coupling, and damping.</p>",
+   "B": "<p>A photograph provides no decay timescale.</p>",
+   "C": "<p>Larger drive may introduce nonlinearity and does not isolate lifetime.</p>"
+  }
+ },
+ "MCQ-46": {
+  "answer": "A",
+  "page": 13,
+  "why": "<p>A narrow resonance rejects nearby frequencies but responds and settles slowly.</p><p>Sensors, filters, and control systems choose <i>Q</i> by balancing these tradeoffs.</p>",
+  "other": {
+   "B": "<p>High <i>Q</i> increases, not reduces, ideal selectivity.</p>",
+   "C": "<p>Quality factor is dimensionless.</p>",
+   "D": "<p>High <i>Q</i> indicates low fractional loss, not absence of stored energy.</p>"
+  }
+ },
+ "MCQ-47": {
+  "answer": "B",
+  "page": 13,
+  "why": "<p><i>Δ f=f<sub>0</sub>/Q=(2000 Hz)/200=10.0 Hz</i>.</p><p>The same ratio works in angular or ordinary frequency if units are not mixed.</p>",
+  "other": {
+   "A": "<p>It divides by the frequency twice.</p>",
+   "C": "<p>This corresponds to <i>Q=10</i>.</p>",
+   "D": "<p>Multiplication rather than division gives an enormous wrong scale.</p>"
+  }
+ },
+ "MCQ-48": {
+  "answer": "D",
+  "page": 14,
+  "why": "<p>A time delay multiplies a phasor by <i>e<sup>−iωτ</sup><sub>d</sub></i>, adding phase <i>-ωτ<sub>d</sub></i>.</p><p>The slope directly estimates the delay.</p>",
+  "other": {
+   "A": "<p>A resonance phase change is localized rather than a broad linear trend.</p>",
+   "B": "<p>Saturation primarily changes amplitude and may distort phase nonlinearly.</p>",
+   "C": "<p>Ensemble width does not create a simple universal delay slope.</p>"
+  }
+ },
+ "MCQ-49": {
+  "answer": "A",
+  "page": 14,
+  "why": "<p>Two quadratures constrain magnitude and phase, while residual patterns expose missed physics and calibration errors.</p><p>Repeat sweeps and drive-level checks strengthen the diagnosis.</p>",
+  "other": {
+   "B": "<p>The largest sampled point depends on grid placement.</p>",
+   "C": "<p>Appearance without uncertainty is not a quantitative model test.</p>",
+   "D": "<p>Width and <i>Q</i> require multiple frequencies.</p>"
+  }
+ },
+ "MCQ-50": {
+  "answer": "C",
+  "page": 14,
+  "why": "<p>Stored-energy exchange, dissipation, input coupling, and chosen readout jointly shape the response.</p><p>The unification is structural and testable, not a claim of identical physical ingredients.</p>",
+  "other": {
+   "A": "<p>The mathematical analogy does not make all systems literal mechanical devices.</p>",
+   "B": "<p>Resonance enables useful selection, sensing, spectroscopy, and sound.</p>",
+   "D": "<p>Complex notation simplifies calculation but still requires calibrated real observations.</p>"
+  }
+ },
+ "FRQ-01": {
+  "page": 20,
+  "why": "<p><b>(a)</b> The chosen convention gives <i>X<sub>1</sub>=4.00 mm</i> and</p><span data-pending=\"1-23A-20-18\"></span><p><b>(b)</b> Thus <i>X=(4.00-3.00i) mm</i>, and</p><span data-pending=\"1-23A-20-19\"></span><p><b>(c)</b> Since <i>X=Ae<sup>−iδ</sup></i>, <i>δ=tan<sup>−1</sup>(3/4)=0.644 rad</i>. Therefore <i>x=(5.00 mm)cos(ω t-0.644)</i>.</p><p><b>(d)</b> The triangle bound is <i>1.00≤ A≤7.00 mm</i>, and <i>5.00 mm</i> satisfies it. The modulus is a constant amplitude; the sensor's instantaneous displacement is the real projection.</p>",
+  "review": "<ul><li><b>(a), 3 points:</b> Convention (1), <i>X<sub>1</sub></i> (1), <i>X<sub>2</sub></i> with sign (1).</li><li><b>(b), 3 points:</b> Rectangular sum (1), modulus method (1), value and units (1).</li><li><b>(c), 3 points:</b> Correct quadrant (1), phase value (1), real motion (1).</li><li><b>(d), 3 points:</b> Lower bound (1), upper bound (1), readout distinction (1).</li></ul><p><b>Acceptable alternatives:</b> A sine-cosine expansion or scale drawing earns full credit if the same amplitude and phase result.</p><p><b>Common errors:</b> Adding amplitudes to get <i>7 mm</i>; reversing the lag sign; treating <i>|Xe<sup>iω t</sup>|</i> as the varying displacement.</p>"
+ },
+ "FRQ-02": {
+  "page": 20,
+  "why": "<p><b>(a)</b></p><span data-pending=\"1-23A-21-16\"></span><p><b>(b)</b> The velocity amplitude is</p><span data-pending=\"1-23A-21-17\"></span><p>It has magnitude <i>0.400 m s<sup>−1</sup></i> and argument <i>π/6</i>.</p><p><b>(c)</b></p><span data-pending=\"1-23A-21-18\"></span><p>This is exactly the phasor form of <i>a(t)=-64.0x(t)</i>.</p><p><b>(d)</b> At zero,</p><span data-pending=\"1-23A-21-19\"></span><span data-pending=\"1-23A-21-20\"></span><p>The oscillator begins on the positive side and moves toward increasing <i>x</i>.</p>",
+  "review": "<ul><li><b>(a), 3 points:</b> Amplitude (1), frequency (1), phase sign (1).</li><li><b>(b), 3 points:</b> <i>iω</i> factor (1), magnitude/units (1), phase (1).</li><li><b>(c), 3 points:</b> <i>-ω<sup>2</sup></i> factor (1), value/units (1), verification (1).</li><li><b>(d), 3 points:</b> <i>x(0)</i> (1), <i>v(0)</i> (1), sign interpretation (1).</li></ul><p><b>Acceptable alternatives:</b> Direct real differentiation is acceptable with equivalent phases.</p><p><b>Common errors:</b> Applying <i>-ω<sup>2</sup></i> to velocity; omitting units; reading the phasor modulus as <i>x(0)</i>.</p>"
+ },
+ "FRQ-03": {
+  "page": 21,
+  "why": "<p><b>(a)</b> Substituting <i>xe<sup>iω t</sup></i> in complex form gives</p><span data-pending=\"1-23A-22-14\"></span><p><b>(b)</b></p><span data-pending=\"1-23A-22-15\"></span><p>At <i>15.0 rad s<sup>−1</sup></i>,</p><span data-pending=\"1-23A-22-16\"></span><span data-pending=\"1-23A-22-17\"></span><p><b>(c)</b> The denominator magnitude is <i>64.9 N m<sup>−1</sup></i>, so</p><span data-pending=\"1-23A-22-18\"></span><p><b>(d)</b> The drive is below <i>ω<sub>0</sub></i>; elastic contribution exceeds inertia and the lag should be between zero and <i>π/2</i>, as found.</p>",
+  "review": "<ul><li><b>(a), 3 points:</b> Trial response (1), substituted factor (1), solved <i>X</i> (1).</li><li><b>(b), 3 points:</b> <i>ω<sub>0</sub></i> (1), real part (1), imaginary part (1).</li><li><b>(c), 3 points:</b> denominator magnitude (1), amplitude/units (1), lag (1).</li><li><b>(d), 3 points:</b> comparison (1), expected interval (1), consistency statement (1).</li></ul><p><b>Acceptable alternatives:</b> Rectangular real-coefficient simultaneous equations are acceptable.</p><p><b>Common errors:</b> Adding denominator components linearly; losing the inertial minus sign; reporting a lead.</p>"
+ },
+ "FRQ-04": {
+  "page": 22,
+  "why": "<p><b>(a)</b> From</p><span data-pending=\"1-23A-23-16\"></span><p>letting <i>ω→0</i> gives <i>X→ F<sub>0</sub>/k</i>: amplitude <i>F<sub>0</sub>/k</i>, phase lag zero.</p><p><b>(b)</b> At <i>ω<sub>0</sub>=√(k/m)</i>, the real denominator vanishes:</p><span data-pending=\"1-23A-23-17\"></span><p>Thus <i>A=F<sub>0</sub>/(cω<sub>0</sub>)</i> and <i>δ=π/2</i>.</p><p><b>(c)</b> As <i>ω→∞</i>, <i>X~-F<sub>0</sub>/(mω<sup>2</sup>)</i>. Hence <i>A~ F<sub>0</sub>/(mω<sup>2</sup>)</i> and lag tends to <i>π</i>.</p><p><b>(d)</b> The spring balances a quasi-static drive, damping is the surviving denominator term at <i>ω<sub>0</sub></i>, and inertia balances a rapid drive. Real drag may be nonlinear or frequency dependent, and real stiffness can depend on amplitude.</p>",
+  "review": "<ul><li><b>(a), 3 points:</b> Dominant term (1), amplitude (1), phase (1).</li><li><b>(b), 3 points:</b> cancellation (1), amplitude (1), quarter-cycle lag (1).</li><li><b>(c), 3 points:</b> inertial dominance (1), scaling (1), phase (1).</li><li><b>(d), 3 points:</b> three balances (2), substantive limitation (1).</li></ul><p><b>Acceptable alternatives:</b> Verbal asymptotic reasoning with the correct formulas is acceptable.</p><p><b>Common errors:</b> Claiming divergence despite <i>c&gt;0</i>; using <i>1/ω</i> at high frequency; failing to distinguish phase <i>π</i> from zero.</p>"
+ },
+ "FRQ-05": {
+  "page": 23,
+  "why": "<p><b>(a)</b> Minimize</p><span data-pending=\"1-23A-23-18\"></span><p>Differentiation gives</p><span data-pending=\"1-23A-23-19\"></span><p>For <i>ω≠0</i>,</p><span data-pending=\"1-23A-24-15\"></span><p><b>(b)</b> Here <i>ω<sub>0</sub>=10.0 rad s<sup>−1</sup></i>, <i>β=c/(2m)=2.00 s<sup>−1</sup></i>, and</p><span data-pending=\"1-23A-24-16\"></span><p><b>(c)</b> The downward shift is</p><span data-pending=\"1-23A-24-17\"></span><p><b>(d)</b> Absorbed power depends on velocity and force phase and peaks at <i>ω<sub>0</sub></i> for the viscous model. Displacement, velocity, power, and other observables have different transfer functions.</p>",
+  "review": "<ul><li><b>(a), 3 points:</b> Correct <i>D</i> (1), derivative (1), solved expression (1).</li><li><b>(b), 3 points:</b> <i>ω<sub>0</sub></i> (1), <i>β</i> (1), peak value (1).</li><li><b>(c), 3 points:</b> Difference (1), normalization (1), percent (1).</li><li><b>(d), 3 points:</b> Power distinction (1), response-variable point (1), complete-language conclusion (1).</li></ul><p><b>Acceptable alternatives:</b> Direct differentiation of <i>A</i> or <i>A<sup>2</sup></i> earns credit.</p><p><b>Common errors:</b> Differentiating only <i>k-mω<sup>2</sup></i>; reporting the peak above <i>ω<sub>0</sub></i>; treating all response maxima as identical.</p>"
+ },
+ "FRQ-06": {
+  "page": 24,
+  "why": "<p><b>(a)</b> Since</p><span data-pending=\"1-23A-24-18\"></span><p>use angle identities and cycle averages to obtain</p><span data-pending=\"1-23A-25-15\"></span><p><b>(b)</b></p><span data-pending=\"1-23A-25-16\"></span><p><b>(c)</b></p><span data-pending=\"1-23A-25-17\"></span><p>The averages agree.</p><p><b>(d)</b> Disagreement would mean the supplied quantities are inconsistent with a steady viscous model, or that calibration/transients/other losses matter. Instantaneous power oscillates and may briefly be negative; its full-cycle mean balances loss.</p>",
+  "review": "<ul><li><b>(a), 3 points:</b> Velocity (1), product/averaging (1), formula (1).</li><li><b>(b), 3 points:</b> Substitution (1), value (1), watts (1).</li><li><b>(c), 3 points:</b> Loss formula (1), value (1), comparison (1).</li><li><b>(d), 3 points:</b> Model implication (1), transient/calibration possibility (1), instantaneous distinction (1).</li></ul><p><b>Acceptable alternatives:</b> Phasor power methods are acceptable with peak-amplitude factor one half.</p><p><b>Common errors:</b> Using <i>cosδ</i>; omitting <i>ω</i>; mixing peak and rms formulas.</p>"
+ },
+ "FRQ-07": {
+  "page": 25,
+  "why": "<p><b>(a)</b> The center is <i>200 rad s<sup>−1</sup></i>, bandwidth is <i>8.00 rad s<sup>−1</sup></i>, and</p><span data-pending=\"1-23A-25-18\"></span><p><b>(b)</b> In the weak-damping model,</p><span data-pending=\"1-23A-26-15\"></span><p><b>(c)</b> The weak-loss energy fraction per cycle is approximately</p><span data-pending=\"1-23A-26-16\"></span><p>or <i>25.1%</i>. Because this is not extremely small, \"weak\" is adequate for an estimate but should be checked with an exact fit.</p><p><b>(d)</b> Detector or support loading can add loss; multiple unresolved modes, nonviscous damping, frequency calibration, or finite analyzer resolution can change the width.</p>",
+  "review": "<ul><li><b>(a), 3 points:</b> Center (1), width (1), <i>Q</i> (1).</li><li><b>(b), 3 points:</b> Relation (1), value (1), units (1).</li><li><b>(c), 3 points:</b> <i>2π/Q</i> (1), value (1), approximation comment (1).</li><li><b>(d), 3 points:</b> Two distinct mechanisms (2), intrinsic-value caution (1).</li></ul><p><b>Acceptable alternatives:</b> An exact exponential-loss interpretation is acceptable if its energy-versus-amplitude convention is explicit.</p><p><b>Common errors:</b> Using half-width rather than full width without labeling; taking <i>Q=Δω/ω<sub>0</sub></i>; missing detector loading.</p>"
+ },
+ "FRQ-08": {
+  "page": 26,
+  "why": "<p><b>(a)</b></p><span data-pending=\"1-23A-26-17\"></span><p><b>(b)</b></p><span data-pending=\"1-23A-26-18\"></span><p>so five time constants are <i>0.318 s</i>.</p><p><b>(c)</b> A <i>20 ms</i> wait is only <i>0.314τ<sub>A</sub></i>. The old amplitude component is still about <i>e<sup>−0.314</sup>=0.731</i> of its initial value, so fitted amplitude and phase will be strongly biased toward the preceding point.</p><p><b>(d)</b> Sweep upward and downward with identical waits; opposite memory patterns that diminish with longer waits indicate transients. Repeat at different drive amplitudes after full settling: genuine nonlinearity changes normalized steady response with drive level.</p>",
+  "review": "<ul><li><b>(a), 3 points:</b> Formula (1), value (1), units (1).</li><li><b>(b), 3 points:</b> time formula (1), one-time value (1), five-time value (1).</li><li><b>(c), 3 points:</b> fraction of time constant (1), residual estimate or qualitative severity (1), bias direction (1).</li><li><b>(d), 3 points:</b> reverse sweep (1), longer-wait criterion (1), drive-level control (1).</li></ul><p><b>Acceptable alternatives:</b> Direct ring-up fitting can replace a fixed waiting rule.</p><p><b>Common errors:</b> Treating <i>Q</i> as a time; waiting one period; interpreting all sweep-direction dependence as material hysteresis.</p>"
+ },
+ "FRQ-09": {
+  "page": 27,
+  "why": "<p><b>(a)</b> The dynamic-stiffness magnitude is</p><span data-pending=\"1-23A-27-15\"></span><p><b>(b)</b> Since <i>cos0.644≈0.800</i> and <i>sin0.644≈0.600</i>,</p><span data-pending=\"1-23A-27-16\"></span><p><b>(c)</b></p><span data-pending=\"1-23A-27-17\"></span><span data-pending=\"1-23A-27-18\"></span><p><b>(d)</b> Amplitude supplies only <i>√(D<sub>R</sub><sup>2</sup>+D<sub>I</sub><sup>2</sup>)</i>; phase separates the two components. Cable delay, trigger offset, sensor latency, or channel mismatch can bias phase.</p>",
+  "review": "<ul><li><b>(a), 3 points:</b> Ratio (1), value (1), units (1).</li><li><b>(b), 3 points:</b> cosine projection (1), sine projection (1), values (1).</li><li><b>(c), 3 points:</b> <i>c</i> (1), inertial restoration (1), <i>k</i> with units (1).</li><li><b>(d), 3 points:</b> underdetermination (1), phase role (1), specific systematic (1).</li></ul><p><b>Acceptable alternatives:</b> Rectangular inversion of <i>X=F<sub>0</sub>/D</i> is acceptable.</p><p><b>Common errors:</b> Using <i>k=32</i>; dividing both components by <i>ω</i>; assigning the lag to the wrong quadrant.</p>"
+ },
+ "FRQ-10": {
+  "page": 28,
+  "why": "<p><b>(a)</b> Reference both sensors to the shaker command or measured force. Demodulate force and displacement into in-phase and quadrature components, then form <i>X/F</i> with amplitude, phase, and units.</p><p><b>(b)</b> Sweep broadly and coarsely to locate modes, then use several points per estimated width. Hold delivered force constant, wait several ringdown times at each point, and repeat upward and downward.</p><p><b>(c)</b> Calibrate frequency, sensor gains, and interchannel phase. Repeat points, record environmental conditions, propagate random uncertainty, and include force variation, drift, noise, saturation, and timing delay.</p><p><b>(d)</b> An antisymmetric amplitude residual suggests center error; a symmetric peak/dip mismatch suggests wrong width; nearly linear phase residual suggests delay; localized paired structure in amplitude and phase suggests another mode.</p>",
+  "review": "<ul><li><b>(a), 3 points:</b> Reference (1), two quadratures (1), complex ratio (1).</li><li><b>(b), 3 points:</b> coarse/refined strategy (1), spacing (1), settling/reverse sweep (1).</li><li><b>(c), 3 points:</b> calibration (1), repeat/uncertainty (1), at least two named systematics (1).</li><li><b>(d), 3 points:</b> center/width patterns (1), delay (1), extra mode (1).</li></ul><p><b>Acceptable alternatives:</b> A lock-in amplifier, sine fit, or Fourier-bin method is acceptable when leakage and timing are controlled.</p><p><b>Common errors:</b> Fitting only peak height; assuming generator setting equals delivered force; ignoring phase calibration.</p>"
+ },
+ "FRQ-11": {
+  "page": 28,
+  "why": "<p><b>(a)</b> The loop voltage sum is</p><span data-pending=\"1-23A-28-23\"></span><p>With <i>I=(d(q)/dt)</i>,</p><span data-pending=\"1-23A-29-18\"></span><p><b>(b)</b> The map is <i>L→ m</i>, <i>R→ c</i>, <i>1/C→ k</i>, <i>q→ x</i>, and <i>V→ F</i>.</p><p><b>(c)</b> Capacitor energy <i>q<sup>2</sup>/(2C)</i> corresponds to spring energy; inductor energy <i>LI<sup>2</sup>/2</i> corresponds to kinetic energy; the resistor dissipates <i>I<sup>2</sup>R</i>.</p><p><b>(d)</b> Real components have parasitics and frequency-dependent loss; a parallel topology has different response variables; detector and source impedance load the circuit. The analogy maps equations, not physical substance.</p>",
+  "review": "<ul><li><b>(a), 3 points:</b> Three element voltages (1), <i>I=(d(q)/dt)</i> (1), final equation (1).</li><li><b>(b), 3 points:</b> Five correspondences, with one point per roughly two correct mappings (3).</li><li><b>(c), 3 points:</b> Capacitor (1), inductor (1), resistor (1).</li><li><b>(d), 3 points:</b> Two substantive limits (2), analogy interpretation (1).</li></ul><p><b>Acceptable alternatives:</b> Flux-coordinate circuit analogies earn credit if defined consistently.</p><p><b>Common errors:</b> Mapping <i>R</i> to stiffness; omitting reciprocal on <i>C</i>; claiming mass and inductance are physically identical.</p>"
+ },
+ "FRQ-12": {
+  "page": 29,
+  "why": "<p><b>(a)</b></p><span data-pending=\"1-23A-29-19\"></span><p>so <i>400 rad s<sup>−1</sup></i> is below resonance.</p><p><b>(b)</b></p><span data-pending=\"1-23A-29-20\"></span><p>so <i>Z=30.0-18.0i Ω</i>.</p><p><b>(c)</b> <i>|Z|=√(30.0<sup>2</sup>+18.0<sup>2</sup>)=35.0 Ω</i>, giving</p><span data-pending=\"1-23A-30-14\"></span><p>The impedance angle is <i>-0.540 rad</i>; current leads voltage by <i>0.540 rad</i>.</p><p><b>(d)</b></p><span data-pending=\"1-23A-30-15\"></span><p>Below resonance, capacitive dominance and current lead check the sign.</p>",
+  "review": "<ul><li><b>(a), 3 points:</b> Formula (1), value (1), classification (1).</li><li><b>(b), 3 points:</b> <i>X<sub>L</sub></i> (1), <i>X<sub>C</sub></i> (1), complex <i>Z</i> (1).</li><li><b>(c), 3 points:</b> magnitude (1), current (1), lead/phase (1).</li><li><b>(d), 3 points:</b> peak-power factor (1), value/units (1), check (1).</li></ul><p><b>Acceptable alternatives:</b> Rms conversion is acceptable if applied to both voltage and current.</p><p><b>Common errors:</b> Adding reactance magnitudes; making current lag below resonance; omitting the one-half power factor.</p>"
+ },
+ "FRQ-13": {
+  "page": 30,
+  "why": "<p><b>(a)</b> Since <i>P=(1)/(2)V<sub>0</sub><sup>2</sup>R/|Z|<sup>2</sup></i> and <i>P<sub>max</sub>=(1)/(2)V<sub>0</sub><sup>2</sup>/R</i>, half power requires <i>|Z|<sup>2</sup>=2R<sup>2</sup></i>. Thus the squared reactance equals <i>R<sup>2</sup></i>:</p><span data-pending=\"1-23A-30-16\"></span><p><b>(b)</b> The two equations give</p><span data-pending=\"1-23A-30-17\"></span><span data-pending=\"1-23A-30-18\"></span><p><b>(c)</b> Their separation is <i>375.0 rad s<sup>−1</sup>=R/L=30.0/0.0800</i>.</p><p><b>(d)</b></p><span data-pending=\"1-23A-31-15\"></span><p>and</p><span data-pending=\"1-23A-31-16\"></span><p>This broad resonance is not strongly narrow-band.</p>",
+  "review": "<ul><li><b>(a), 3 points:</b> Power ratio (1), impedance condition (1), reactance condition (1).</li><li><b>(b), 3 points:</b> Two quadratics or formulas (1), low value (1), high value (1).</li><li><b>(c), 3 points:</b> Difference (1), <i>R/L</i> value (1), equality check (1).</li><li><b>(d), 3 points:</b> Bandwidth <i>Q</i> (1), component <i>Q</i> (1), approximation comment (1).</li></ul><p><b>Acceptable alternatives:</b> Numerically solving the two reactance equations is acceptable with visible equations.</p><p><b>Common errors:</b> Using half the full width; selecting two positive-reactance roots; assuming symmetric frequencies around <i>ω<sub>0</sub></i>.</p>"
+ },
+ "FRQ-14": {
+  "page": 31,
+  "why": "<p><b>(a)</b></p><span data-pending=\"1-23A-31-17\"></span><span data-pending=\"1-23A-31-18\"></span><p><b>(b)</b></p><span data-pending=\"1-23A-32-14\"></span><span data-pending=\"1-23A-32-15\"></span><p><b>(c)</b> Taking current as the real-axis reference,</p><span data-pending=\"1-23A-32-16\"></span><p>so their sum is <i>10.0 V</i>, the source phasor.</p><p><b>(d)</b> Components need voltage ratings above source voltage; winding resistance and parasitics may lower <i>Q</i>. With peak values, average power is <i>(1)/(2)V<sub>0</sub>I<sub>0</sub>=10.0 W</i>; rms values remove the one-half.</p>",
+  "review": "<ul><li><b>(a), 3 points:</b> <i>ω<sub>0</sub></i> (1), current (1), <i>Q</i> (1).</li><li><b>(b), 3 points:</b> Each component voltage (1 each).</li><li><b>(c), 3 points:</b> Phases (1), cancellation (1), source sum (1).</li><li><b>(d), 3 points:</b> Safety/model issue (1), peak convention (1), power value or rms relation (1).</li></ul><p><b>Acceptable alternatives:</b> A labeled phasor diagram earns the loop-sum points.</p><p><b>Common errors:</b> Adding <i>200+200+10</i> as scalars; claiming reactive voltages vanish; using peak values in an rms formula.</p>"
+ },
+ "FRQ-15": {
+  "page": 32,
+  "why": "<p><b>(a)</b> Independent decay rates give</p><span data-pending=\"1-23A-32-17\"></span><p>Thus</p><span data-pending=\"1-23A-33-16\"></span><p><b>(b)</b> The intrinsic width is</p><span data-pending=\"1-23A-33-17\"></span><p>while the loaded width is</p><span data-pending=\"1-23A-33-18\"></span><p><b>(c)</b> The detector removes energy or otherwise changes the boundary conditions, so the resonator's decay rate changes before any display processing. Resolution blur could broaden a recorded curve without changing ringdown.</p><p><b>(d)</b> Measure at several coupling strengths and extrapolate <i>1/Q<sub>ℓ</sub></i> to zero coupling, or calibrate <i>Q<sub>c</sub></i> and subtract rates. Coupling calibration, frequency drift, fit model, or unresolved modes contributes uncertainty.</p>",
+  "review": "<ul><li><b>(a), 3 points:</b> Rate-addition equation (1), substitution (1), value (1).</li><li><b>(b), 3 points:</b> intrinsic width (1), loaded width (1), units/comparison (1).</li><li><b>(c), 3 points:</b> energy extraction (1), changed decay (1), distinction from resolution (1).</li><li><b>(d), 3 points:</b> varying coupling (1), inference method (1), uncertainty source (1).</li></ul><p><b>Acceptable alternatives:</b> Time-domain decay rates may replace frequency widths.</p><p><b>Common errors:</b> Adding <i>Q</i> values directly; expecting loading to narrow the line; calling every detector effect instrumental resolution.</p>"
+ },
+ "FRQ-16": {
+  "page": 33,
+  "why": "<p><b>(a)</b> Modal drive strength is an overlap between the spatial force pattern and mode shape. Opposite lobes of an antisymmetric mode cancel under an ideal symmetric force.</p><p><b>(b)</b> The <i>98 Hz</i> peak should be prominent. The <i>102 Hz</i> mode may be absent or weak despite its natural frequency lying inside the sweep.</p><p><b>(c)</b> Drive one side, use an antisymmetric pair of actuators, or place a local detector where the second mode has a large antinode and the first has a node.</p><p><b>(d)</b> Change drive/detector geometry: a coupling-limited mode changes dramatically, while a heavily damped mode remains broad under every geometry. Ringdown can reveal the damping rate if the mode can be excited; a narrow weak signal suggests poor coupling, whereas a broad response suggests loss.</p>",
+  "review": "<ul><li><b>(a), 3 points:</b> Spatial pattern (1), overlap idea (1), cancellation (1).</li><li><b>(b), 3 points:</b> First peak (1), missing/weak second (1), correct interpretation (1).</li><li><b>(c), 3 points:</b> Valid asymmetry (1), detector placement or second method (1), rationale (1).</li><li><b>(d), 3 points:</b> Geometry test (1), linewidth/ringdown test (1), distinction (1).</li></ul><p><b>Acceptable alternatives:</b> Any physically realizable drive that has nonzero antisymmetric overlap is acceptable.</p><p><b>Common errors:</b> Assuming frequency match guarantees equal peaks; declaring a hidden mode nonexistent; confusing detector node with high damping.</p>"
+ },
+ "FRQ-17": {
+  "page": 34,
+  "why": "<p><b>(a)</b></p><span data-pending=\"1-23A-34-21\"></span><p><b>(b)</b> Doubling lifetime halves the width, giving <i>2.00 MHz</i>.</p><p><b>(c)</b> \"Corrected\" should mean instrumental and other known contributions were modeled or removed. \"Lorentzian full width\" fixes the line shape, width definition, and the factor connecting frequency width to lifetime. Angular-frequency or half-width conventions would change factors.</p><p><b>(d)</b> Verify independence from analyzer resolution and source linewidth; measure single members or homogenize the environment; compare with time-domain ringdown; test the predicted inverse relation as lifetime changes.</p>",
+  "review": "<ul><li><b>(a), 3 points:</b> Relation (1), seconds value (1), nanosecond value/precision (1).</li><li><b>(b), 3 points:</b> Inverse scaling (1), value (1), units (1).</li><li><b>(c), 3 points:</b> correction meaning (1), line-shape/width convention (1), factor caution (1).</li><li><b>(d), 3 points:</b> Two distinct tests (2), lifetime interpretation (1).</li></ul><p><b>Acceptable alternatives:</b> A coherence-time convention earns credit if explicitly distinguished from the supplied lifetime formula.</p><p><b>Common errors:</b> Using <i>1/Δ f</i> without <i>2π</i>; treating raw ensemble width as natural; mixing hertz and radians per second.</p>"
+ },
+ "FRQ-18": {
+  "page": 35,
+  "why": "<p><b>(a)</b> The spread of individual centers across roughly <i>18 MHz</i> nearly accounts for the <i>20 MHz</i> ensemble width, so inhomogeneous broadening dominates the ensemble.</p><p><b>(b)</b> Individual measured lines narrow when analyzer resolution improves from <i>2</i> to <i>0.5 MHz</i>, directly demonstrating an instrumental contribution.</p><p><b>(c)</b> The ensemble width combines center distribution, individual homogeneous width, and measurement response. Inserting it into a single-oscillator natural-lifetime formula would assign static variation and instrument blur to decay and underestimate lifetime.</p><p><b>(d)</b> First characterize analyzer response with a narrow reference and several settings. Then measure individual members and extrapolate their widths versus resolution. Measure center distribution across members. Finally compare corrected individual linewidth with ringdown and synthesize the ensemble by convolving the inferred distributions.</p>",
+  "review": "<ul><li><b>(a), 3 points:</b> Center spread (1), scale comparison (1), diagnosis (1).</li><li><b>(b), 3 points:</b> Setting change (1), width response (1), instrumental conclusion (1).</li><li><b>(c), 3 points:</b> Three contributions (1), invalid single-width inference (1), lifetime bias direction (1).</li><li><b>(d), 3 points:</b> Instrument calibration (1), individual/distribution measurements (1), ringdown or synthesis validation (1).</li></ul><p><b>Acceptable alternatives:</b> Hole burning or echo methods may replace individual-member measurements if their selectivity is explained.</p><p><b>Common errors:</b> Subtracting all widths linearly; calling every broadening natural; ignoring the analyzer-setting evidence.</p>"
+ },
+ "FRQ-19": {
+  "page": 35,
+  "why": "<p><b>(a)</b> An antisymmetric sign change around the fitted center is consistent with a small center-frequency offset. Refit the center while holding or jointly fitting width, then check whether both amplitude and phase residuals whiten and whether the shift is stable across repeats.</p><p><b>(b)</b> A delay contributes <i>-ωτ<sub>d</sub></i>. The stated phase slope therefore gives</p><span data-pending=\"1-23A-35-18\"></span><p><b>(c)</b> A second mode generally creates localized curvature, shoulders, or an additional phase rotation that a single center shift cannot remove simultaneously from both quadratures. Its feature may vary with drive or detector location.</p><p><b>(d)</b> Add a calibrated delay term and refit the complex data. Compare one- and two-mode models using held-out points or justified information criteria, inspect residual autocorrelation, repeat sweeps, and propagate sensor, frequency, and model-selection uncertainty.</p>",
+  "review": "<ul><li><b>(a), 3 points:</b> Center hypothesis (1), refit test (1), residual criterion (1).</li><li><b>(b), 3 points:</b> Delay relation (1), sign interpretation (1), value/units (1).</li><li><b>(c), 3 points:</b> Localized extra structure (1), two-quadrature effect (1), geometry test (1).</li><li><b>(d), 3 points:</b> Delay-aware complex refit (1), model validation (1), uncertainty/repeats (1).</li></ul><p><b>Acceptable alternatives:</b> A through-path calibration may determine delay before the resonance fit.</p><p><b>Common errors:</b> Calling the phase slope damping; fitting amplitude alone; adding a second mode solely because it improves in-sample error.</p>"
+ },
+ "FRQ-20": {
+  "page": 36,
+  "why": "<p><b>(a)</b> Each linear system has a complex response equal to drive divided by a frequency-dependent complex denominator. The real component represents conservative elastic-inertial or reactive imbalance; the imaginary component represents dissipative quadrature under the stated convention. Modulus and argument give gain and phase.</p><p><b>(b)</b> Mechanical kinetic and spring energies correspond to inductor and capacitor energies; viscous damping corresponds to resistance. Loss broadens response and lowers <i>Q</i>. Mechanical weak-loss width is approximately <i>c/m</i>, while the ideal series-circuit width is <i>R/L</i>.</p><p><b>(c)</b> Intrinsic mechanical damping and natural lifetime width belong to the isolated mode model. Detector loading adds a real loss channel. Inhomogeneous broadening distributes centers across an ensemble. Instrumental broadening arises from finite source or analyzer resolution, observation time, and processing.</p><p><b>(d)</b> Declare convention and observable; calibrate drive, gain, phase, and frequency; sample several points per width; wait through transients; repeat directions and drive levels; check spatial coupling; fit complex data; inspect residuals; vary instrument resolution and loading; compare ensembles, individuals, and ringdown; report width conventions and uncertainty.</p>",
+  "review": "<ul><li><b>(a), 3 points:</b> Common response structure (1), real role (1), imaginary/magnitude-phase role (1).</li><li><b>(b), 3 points:</b> Energy mapping (1), loss mapping (1), bandwidth/<i>Q</i> comparison (1).</li><li><b>(c), 3 points:</b> Intrinsic/natural (1), loading/inhomogeneous (1), instrumental distinction (1).</li><li><b>(d), 3 points:</b> Calibration/convention (1), transient/coupling protocol (1), linewidth/residual/uncertainty checks (1).</li></ul><p><b>Acceptable alternatives:</b> Parallel electrical resonance or an optical cavity may replace the series circuit if variables and bandwidth definitions are explicit.</p><p><b>Common errors:</b> Equating all broadening with damping; omitting phase; assuming a missing peak means no mode; inserting raw ensemble width into a lifetime formula.</p>"
+ }
+});

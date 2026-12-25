@@ -1,0 +1,381 @@
+Feynman.add('1-51', 'lessons', [
+ {
+  "id": "1",
+  "title": "Bow waves",
+  "page": 5,
+  "groups": [
+   {
+    "body": "<p>Imagine a point source moving at constant velocity <i>v<sub>s</sub></i> through a homogeneous medium in which small disturbances propagate isotropically at speed <i>c<sub>w</sub></i>. At equal time intervals the source emits wavelets. A wavelet emitted a time <i>τ</i> ago has radius <i>c<sub>w</sub>τ</i>, while the source has traveled <i>v<sub>s</sub>τ</i> since emission.</p><p>If <i>v<sub>s</sub>&lt;c<sub>w</sub></i>, every new source position remains inside earlier circular or spherical fronts. The fronts crowd ahead and spread behind, producing the familiar Doppler asymmetry, but no common straight tangent from the present source position exists. If <i>v<sub>s</sub>=c<sub>w</sub></i>, the source keeps pace with the forward disturbance and the construction becomes singular. If <i>v<sub>s</sub>&gt;c<sub>w</sub></i>, the present source lies outside every older sphere. All spheres have a common tangent. In three dimensions their envelope is a cone; in a two-dimensional drawing it appears as two rays.</p><p>Take a right triangle whose hypotenuse is the source displacement <i>v<sub>s</sub>τ</i> and whose side opposite the cone half-angle <i>θ</i> is the wavelet radius <i>c<sub>w</sub>τ</i>. Then</p><span class=\"fl-display\">\\sin \\theta =\\frac{c_w\\tau }{v_s\\tau }=\\frac{c_w}{v_s}</span><p>Define the Mach number</p><span class=\"fl-display\">M=\\frac{v_s}{c_w}</span><p>The geometric result becomes</p><span class=\"fl-display\">\\sin \\theta =\\frac1M,\\quad  M&gt;1</span><p>The angle narrows as the source moves faster. At <i>M → 1<sup>+</sup></i>, <i>θ → 90<sup>°</sup></i>. At very large <i>M</i>, <i>θ</i> is small. The relation is a statement about the half-angle measured between the direction of travel and the conical surface; confusing it with the full opening angle doubles the reported value.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/1-51T-06-14.webp\" alt=\"A source outrunning its wavefronts builds an envelope of disturbances\"></button><figcaption>Successive wavelets from a moving source form a common tangent only when the source outruns the waves.</figcaption></figure>",
+    "heading": "The envelope construction",
+    "major": true
+   },
+   {
+    "body": "<p><b>Problem.</b> An aircraft travels at <i>510 m/s</i> where the small-signal speed of sound is <i>340 m/s</i>. Find the Mach number and the cone half-angle.</p><p><b>Calculation.</b> The Mach number is</p><span class=\"fl-display\">M=\\frac{510}{340}=1.50</span><p>Therefore</p><span class=\"fl-display\">\\theta =\\sin ^{-1}\\left(\\frac1{1.50}\\right)=41.8^\\circ</span><p>The full geometric opening angle is <i>83.6<sup>°</sup></i>, but the standard Mach angle is <i>41.8<sup>°</sup></i>.</p><p><b>Interpretation.</b> An observer is disturbed when the moving cone sweeps across the observer, not when the aircraft is directly overhead.</p><p><b>Check.</b> Since <i>M&gt;1</i>, a real angle exists. Since <i>M</i> is only moderately above one, a broad cone is reasonable.</p>",
+    "heading": "Worked Example 1 - Mach angle of an aircraft",
+    "kind": "example"
+   },
+   {
+    "body": "<p>A source moves at <i>0.80c<sub>w</sub></i>. Substitution into <i>sinθ=c<sub>w</sub>/v<sub>s</sub></i> gives <i>sinθ=1.25</i>. What does that result mean?</p>",
+    "heading": "Concept Check 1",
+    "kind": "check",
+    "answer": "<p><b>Resolution.</b> It does not describe a complex or hidden cone. It says the supersonic-envelope construction does not exist. The source is inside its earlier wavefronts, so there is no Mach cone.</p>"
+   },
+   {
+    "body": "<p>The cone is an envelope built from disturbances emitted throughout the source's past trajectory. Material on the cone is not a fixed sheet attached to the source. Individual disturbances travel outward through the medium while continued emission continually renews the envelope. This distinction explains why a sonic boom can be heard far from a flight path and why the boom follows the aircraft along an extended corridor.</p><p>For a long, supersonic body, different parts create compression and expansion features. Atmospheric gradients, vehicle acceleration, finite size, and nonlinear propagation alter the ideal cone. Nevertheless, the simple construction identifies the causal geometry and provides the correct weak-wave far-field angle.</p><p>Sound is not produced only by a vibrating loudspeaker with a chosen tone. A body moving supersonically must displace and compress air. Because it outruns small pressure signals that could warn the gas ahead, disturbances accumulate on a front. The object therefore generates sound through its motion even if it has no periodic source frequency.</p>",
+    "heading": "A cone is a history, not a ray emitted sideways",
+    "major": true
+   },
+   {
+    "body": "<p>The same geometry applies whenever an excitation moves faster than the relevant phase velocity in a medium. A charged particle cannot exceed the vacuum light speed <i>c</i>, but light travels through a transparent dielectric with phase velocity approximately <i>c/n(ω)</i>, where <i>n</i> is refractive index. A sufficiently energetic particle can satisfy</p><span class=\"fl-display\">\\beta  n(\\omega )&gt;1,\\quad \\beta =\\frac{v_s}c</span><p>while still obeying <i>v<sub>s</sub>&lt;c</i>. It then polarizes atoms along its path. Their coherent electromagnetic response forms Cherenkov radiation with the ideal angle</p><span class=\"fl-display\">\\cos \\theta _C=\\frac c{nv_s}=\\frac1{\\beta  n}</span><p>The cosine rather than sine reflects the convention used for the emitted light direction relative to the particle track. Geometrically it is complementary to one common wavefront-cone angle. The threshold condition is <i>β n&gt;1</i>. Because <i>n</i> depends on wavelength, the angle and intensity are spectrally dependent. Cherenkov detectors use direction and timing of this light to infer charged-particle speed and trajectory.</p><p>This phenomenon does not violate relativity. The particle outruns phase propagation in matter, not light in vacuum. Nor does it imply that arbitrary information travels faster than <i>c</i>. The medium-modified electromagnetic field and the particle both remain within relativistic causality.</p>",
+    "heading": "Bow waves and Cherenkov light",
+    "major": true
+   },
+   {
+    "body": "<p><b>Problem.</b> A transparent material has <i>n=1.50</i> over a useful band. Find the minimum particle speed for Cherenkov emission and the angle for a particle with <i>v<sub>s</sub>=0.90c</i>.</p><p><b>Calculation.</b> The threshold is</p><span class=\"fl-display\">v_{\\mathrm{th}}=\\frac cn=0.667c</span><p>At <i>β=0.90</i>,</p><span class=\"fl-display\">\\cos \\theta _C=\\frac1{(0.90)(1.50)}=0.7407,\\quad \\theta _C=42.2^\\circ</span><p><b>Check.</b> Since <i>0.90&gt;0.667</i>, emission is allowed. The cosine lies between zero and one.</p>",
+    "heading": "Worked Example 2 - Cherenkov threshold",
+    "kind": "example"
+   },
+   {
+    "body": "<p>The derivation assumed a single wave speed independent of amplitude, direction, and frequency. Real sound speed changes with temperature, and a strong compression heats the gas. A strong front therefore propagates differently from a weak acoustic wave. Water waves are dispersive, so each wavelength has a different phase speed and a moving boat does not simply trail one Mach cone. These limitations are not failures of the envelope idea; they identify the additional physics needed in later sections.</p>",
+    "heading": "What the simple cone leaves out",
+    "major": true
+   }
+  ]
+ },
+ {
+  "id": "2",
+  "title": "Shock waves",
+  "page": 8,
+  "groups": [
+   {
+    "body": "<p>In the linear acoustic approximation, pressure perturbations are tiny compared with ambient pressure. The wave equation assigns the same speed to a crest, a trough, and every intermediate part of the waveform. A sinusoid keeps its shape. Strong compressions do not satisfy that approximation.</p><p>In a gas, compression raises both pressure and temperature. The local sound speed for an ideal gas is</p><span class=\"fl-display\">c=\\sqrt{\\frac{\\gamma  p}{\\rho }}=\\sqrt{\\gamma  R_{\\mathrm{specific}}T}</span><p>where <i>γ=C<sub>p</sub>/C<sub>v</sub></i>, <i>p</i> is pressure, <i>ρ</i> is density, and <i>R<sub>specific</sub></i> is the gas constant per unit mass. The compressed, warmer part of a finite-amplitude pulse supports faster propagation than undisturbed gas. Later, more strongly compressed portions catch earlier, weaker portions. The leading face steepens.</p><p>Expansion portions behave oppositely: lower pressure tends to reduce the characteristic speed, causing a gradual spreading called a rarefaction fan rather than a stable downward jump. This asymmetry helps explain why a sharp compression shock can persist while a proposed \"upside-down shock\" generally fans out.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/1-51T-09-13.webp\" alt=\"Supersonic motion produces a Mach cone with a definite angle · Mach angle\"></button><figcaption>Amplitude-dependent speed steepens compressions into a thin shock and curves a strong Mach front near its source.</figcaption></figure>",
+    "heading": "Linear waves versus nonlinear steepening",
+    "major": true
+   },
+   {
+    "body": "<p><b>Problem.</b> Estimate the ratio of ideal-gas sound speeds in regions at <i>432 K</i> and <i>300 K</i>, assuming the same gas and nearly constant <i>γ</i>.</p><p><b>Calculation.</b> Since <i>c ∝ √(T)</i>,</p><span class=\"fl-display\">\\frac{c_2}{c_1}=\\sqrt{\\frac{432}{300}}=1.20</span><p><b>Interpretation.</b> A forty-four percent temperature increase gives a twenty percent speed increase. A compressed rear portion can therefore overtake the front appreciably.</p><p><b>Check.</b> Speed scales with the square root, so its fractional change should be smaller than the temperature's fractional change.</p>",
+    "heading": "Worked Example 3 - Temperature and acoustic speed",
+    "kind": "example"
+   },
+   {
+    "body": "<p>The continuum wave equation treats pressure, density, and velocity as smooth fields. Continued nonlinear steepening would create an infinite slope in a naive, nondissipative model. A real gas has molecular collisions, viscosity, and heat conduction. When the front thickness approaches a few molecular mean free paths, the assumptions behind the ideal continuum description fail. Microscopic transport spreads the transition over a small but finite distance and converts organized wave energy into disordered internal energy.</p><p>A shock is consequently both a propagating front and an irreversible thermodynamic process. Pressure, density, temperature, and material velocity jump across it. The correct relations come from conservation of mass, momentum, and total energy across a control volume. Entropy increases. One must not impose isentropy across a real shock, even though regions away from it may evolve approximately adiabatically.</p><p>The reference-frame-safe statement uses speeds relative to the moving material. If the front moves at laboratory speed <i>D</i> and the material velocities are <i>u<sub>1</sub></i> upstream and <i>u<sub>2</sub></i> downstream, define shock-frame flow speeds <i>w<sub>1</sub>=D-u<sub>1</sub></i> and <i>w<sub>2</sub>=D-u<sub>2</sub></i>. A stable compressive shock has <i>w<sub>1</sub>&gt;c<sub>1</sub></i> ahead and <i>w<sub>2</sub>&lt;c<sub>2</sub></i> behind. Thus information cannot run ahead into the untouched medium, while downstream characteristics can communicate with the front. That causal pattern is why an observer cannot receive an ordinary acoustic warning before the front arrives.</p>",
+    "heading": "Why the front is thin but not mathematical",
+    "major": true
+   },
+   {
+    "body": "<p>Near a supersonic projectile, pressure changes are large. The higher-amplitude region near the nose travels more rapidly than weak disturbances farther along the cone, curving the front. Farther away geometric spreading reduces amplitude. The disturbance approaches the small-signal regime, and the front approaches the straight far-field Mach angle.</p><p>A powerful explosion provides an extreme case. Initially the blast front is much faster than ambient sound because energy density and overpressure are enormous. As the swept region grows, energy is shared over more mass and area, the front weakens, and its speed approaches ordinary sound speed. \"The speed of sound\" is therefore not a universal upper limit for a shock. It is the speed of infinitesimal disturbances in a specified equilibrium state.</p>",
+    "heading": "Curved fronts and blast waves",
+    "major": true
+   },
+   {
+    "body": "<p>Why is it wrong to calculate the speed of a strong blast front by inserting the ambient temperature into <i>c=√(γ R<sub>specific</sub>T)</i> and declaring that value exact?</p>",
+    "heading": "Concept Check 2",
+    "kind": "check",
+    "answer": "<p><b>Resolution.</b> That formula gives the infinitesimal acoustic speed in the undisturbed state. A strong shock changes pressure, density, temperature, and flow velocity substantially; its front speed follows nonlinear conservation relations and can exceed the ambient acoustic speed.</p>"
+   },
+   {
+    "body": "<p>A hydraulic bore is a moving step between two water depths in a channel. It is a useful mechanical analog of a compressive shock because deeper shallow-water waves travel faster and can overtake a front. Consider a rectangular channel of unit width. Ahead of the bore, water is at rest with depth <i>h<sub>1</sub></i>. Behind it, the depth is <i>h<sub>2</sub>&gt;h<sub>1</sub></i> and water moves in the laboratory at speed <i>v</i>. The front moves into the still water at speed <i>u</i>.</p><p>During time <i>Δ t</i>, the front advances <i>uΔ t</i>. Conservation of volume, equivalently mass for constant density, gives the lecture's laboratory-frame relation</p><span class=\"fl-display\">vh_2=u(h_2-h_1)</span><p>The hydrostatic pressure on a vertical face of depth <i>h</i> grows linearly from zero at the surface to <i>ρ gh</i> at the bottom. Its resultant force per unit channel width is</p><span class=\"fl-display\">F(h)=\\int_0^h\\rho  gy\\,dy=\\frac12\\rho  gh^2</span><p>The net horizontal force between the two faces is therefore</p><span class=\"fl-display\">F_{\\mathrm{net}}=\\frac12\\rho  g(h_2^2-h_1^2)</span><p>Equating impulse to the change of momentum of the newly moving water and eliminating <i>v</i> gives</p><span class=\"fl-display\">u^2=\\frac{gh_2(h_1+h_2)}{2h_1}</span><p>This result is for the idealized geometry and stated laboratory frame. The associated downstream material speed follows from continuity:</p><span class=\"fl-display\">v=u\\left(1-\\frac{h_1}{h_2}\\right)</span><p>The derivation demonstrates a general method: choose a control region, write one independent conservation equation for each unknown flux, and use the correct distributed pressure force rather than a single bottom pressure over the whole face.</p>",
+    "heading": "A hydraulic bore as a conservation problem",
+    "major": true
+   },
+   {
+    "body": "<p><b>Problem.</b> A bore advances into water of depth <i>h<sub>1</sub>=1.00 m</i>, leaving depth <i>h<sub>2</sub>=1.50 m</i>. Find <i>u</i> and <i>v</i> using <i>g=9.81 m/s<sup>2</sup></i>.</p><p><b>Calculation.</b> The front speed is</p><span class=\"fl-display\">u=\\sqrt{\\frac{(9.81)(1.50)(1.00+1.50)}{2(1.00)}}=4.29\\ \\mathrm{m\\,s^{-1}}</span><p>Continuity gives</p><span class=\"fl-display\">v=(4.29)\\left(1-\\frac{1.00}{1.50}\\right)=1.43\\ \\mathrm{m\\,s^{-1}}</span><p><b>Interpretation.</b> The pattern moves faster than the water behind it. The bore is a propagating rearrangement, not a slab of water carried bodily at the front speed.</p><p><b>Check.</b> The undisturbed shallow-water speed is <i>√(gh<sub>1</sub>)=3.13 m/s</i>, lower than <i>u</i>, as expected for a compressive bore.</p>",
+    "heading": "Worked Example 4 - Bore speed and material speed",
+    "kind": "example"
+   },
+   {
+    "body": "<p><b>Problem.</b> Show that the bore result becomes the long, small-amplitude shallow-water speed when <i>h<sub>2</sub>=h<sub>1</sub>+ε</i> with <i>ε&lt;&lt; h<sub>1</sub></i>.</p><p><b>Calculation.</b> Substitute <i>h<sub>2</sub>=h<sub>1</sub>+ε</i>:</p><span class=\"fl-display\">u^2=g\\frac{(h_1+\\varepsilon)(2h_1+\\varepsilon)}{2h_1}</span><p>As <i>ε/h<sub>1</sub>arrow0</i>, the two factors approach <i>h<sub>1</sub></i> and <i>2h<sub>1</sub></i>, so</p><span class=\"fl-display\">u^2\\to gh_1,\\quad  u\\to\\sqrt{gh_1}</span><p><b>Interpretation.</b> The linear shallow-water wave is the weak-jump limit of the nonlinear bore.</p><p><b>Check.</b> <i>gh</i> has dimensions of speed squared.</p>",
+    "heading": "Worked Example 5 - Small-height limit",
+    "kind": "example"
+   },
+   {
+    "body": "<p>Mass and momentum conservation determine the ideal bore speeds, but a strong bore also churns, breaks, and creates turbulence. Mechanical energy of the organized flow is degraded into internal energy. If one checks only the smooth-flow mechanical-energy expression, it appears to be \"lost\"; in a complete energy ledger it becomes heat, small-scale motion, sound, and eventually internal energy. Total energy remains conserved while useful macroscopic mechanical energy decreases and entropy increases.</p><p>Trying to maintain an abrupt step with <i>h<sub>2</sub>&lt;h<sub>1</sub></i> reverses the sign of the required dissipation in the ideal jump analysis. It would require spontaneous creation of organized mechanical energy. Such a downward jump cannot remain a simple stable bore; it spreads into a rarefaction. The lesson is not that decreasing water depth is impossible, but that its dynamically admissible structure differs from a compressive hydraulic jump.</p><p>For a gas shock, conservation of internal as well as kinetic energy is essential. The gas behind the shock is hotter, and entropy rather than remaining constant increases. Calling the shock \"adiabatic\" because the thin layer exchanges little heat with the distant environment does not make it isentropic: viscous and thermal processes inside the layer generate entropy.</p>",
+    "heading": "Energy degradation and allowed shock direction",
+    "major": true
+   },
+   {
+    "body": "<p>Does the turbulent energy loss in a hydraulic bore violate conservation of energy?</p>",
+    "heading": "Concept Check 3",
+    "kind": "check",
+    "answer": "<p><b>Resolution.</b> No. The decrease is in organized mechanical energy described by a simplified bulk-flow ledger. Turbulence and viscosity convert it into small-scale kinetic energy and internal energy. A complete total-energy balance closes.</p>"
+   }
+  ]
+ },
+ {
+  "id": "3",
+  "title": "Waves in solids",
+  "page": 13,
+  "groups": [
+   {
+    "body": "<p>A fluid at rest resists compression but cannot sustain a static shear stress: after a tangential distortion, it flows rather than restoring a fixed shape. A solid resists both changes of volume and changes of shape. It therefore supports longitudinal and transverse elastic waves.</p><p>In a <b>longitudinal</b> wave, material displacement is parallel to propagation. Regions alternately compress and dilate. In an isotropic solid this is commonly called a P wave, especially in seismology. In a <b>transverse</b> or shear wave, displacement is perpendicular to propagation. There are two independent transverse polarization directions in three-dimensional isotropic material. These are called S waves in seismology.</p><p>For a homogeneous isotropic solid of density <i>ρ</i>, bulk modulus <i>K</i>, and shear modulus <i>G</i>, ideal body-wave speeds are</p><span class=\"fl-display\">v_P=\\sqrt{\\frac{K+\\frac43G}{\\rho }},\\quad  v_S=\\sqrt{\\frac G{\\rho }}</span><p>Both moduli contribute to a longitudinal deformation, while only shear rigidity restores a transverse one. For ordinary stable isotropic solids, <i>v<sub>P</sub>&gt;v<sub>S</sub></i>. In a fluid at rest, <i>G=0</i>, so the bulk longitudinal speed remains finite while <i>v<sub>S</sub>=0</i>: an ordinary fluid cannot carry an S body wave.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/1-51T-13-16.webp\" alt=\"Solids support both longitudinal and transverse elastic waves · longitudinal · transverse\"></button><figcaption>Longitudinal motion is parallel to propagation; two transverse polarizations move perpendicular to it.</figcaption></figure>",
+    "heading": "Why solids support two families",
+    "major": true
+   },
+   {
+    "body": "<p><b>Problem.</b> An isotropic solid has <i>K=50.0 GPa</i>, <i>G=30.0 GPa</i>, and <i>ρ=7800 kg/m<sup>3</sup></i>. Find <i>v<sub>P</sub></i> and <i>v<sub>S</sub></i>.</p><p><b>Calculation.</b> For the P wave,</p><span class=\"fl-display\">v_P=\\sqrt{\\frac{50.0\\times10^9+\\frac43(30.0\\times10^9)}{7800}}=3.40\\times10^3\\ \\mathrm{m\\,s^{-1}}</span><p>For the S wave,</p><span class=\"fl-display\">v_S=\\sqrt{\\frac{30.0\\times10^9}{7800}}=1.96\\times10^3\\ \\mathrm{m\\,s^{-1}}</span><p><b>Check.</b> A modulus divided by density has units <i>m<sup>2</sup>/s<sup>2</sup></i>, and <i>v<sub>P</sub>&gt;v<sub>S</sub></i>.</p>",
+    "heading": "Worked Example 6 - Elastic wave speeds",
+    "kind": "example"
+   },
+   {
+    "body": "<p>In an isotropic solid, any transverse direction perpendicular to the propagation direction can be chosen as a polarization. In a single crystal, stiffness depends on crystallographic direction. Speed and polarization can therefore depend on travel direction, and the simple distinction into one pure longitudinal and two pure transverse modes may become mixtures called quasi-longitudinal and quasi-transverse modes.</p><p>At a boundary, continuity of displacement and stress generally requires several outgoing waves. An incident P wave can generate reflected and transmitted P and S waves; an oblique S wave can do the same. This <b>mode conversion</b> is crucial in seismology. The absence of direct S propagation through a fluid layer does not imply that no S arrival can ever appear on the far side: a P wave may travel through the fluid and convert back to S upon leaving it.</p><p>Sound in a gas is usually called unpolarized because its displacement is longitudinal; there is no independent orientation perpendicular to propagation. Shear waves and electromagnetic waves possess transverse polarization degrees of freedom. The analogy is structural, not complete: elastic waves require matter and have displacement fields, while electromagnetic waves can propagate in vacuum.</p>",
+    "heading": "Polarization, crystals, and mode conversion",
+    "major": true
+   },
+   {
+    "body": "<p>Why does <i>G=0</i> eliminate a shear body wave but not necessarily every surface disturbance on a liquid?</p>",
+    "heading": "Concept Check 4",
+    "kind": "check",
+    "answer": "<p><b>Resolution.</b> A bulk S wave needs a shear restoring force throughout the medium, so <i>v<sub>S</sub>=√(G/ρ)=0</i>. A liquid surface wave instead uses gravity and surface tension as restoring forces and combines horizontal and vertical fluid motion. It is not a bulk shear wave.</p>"
+   },
+   {
+    "body": "<p>The continuum model pretends that displacement is defined at every point. A crystal actually samples displacement at discrete atomic sites separated by a lattice spacing <i>a</i>. A one-dimensional monatomic chain of equal masses <i>m</i> linked by identical springs of stiffness <i>κ</i> illustrates the consequence. If <i>u<sub>n</sub></i> is the displacement of atom <i>n</i>, then</p><span class=\"fl-display\">m\\frac{d^2u_n}{dt^2}=\\kappa(u_{n+1}-2u_n+u_{n-1})</span><p>Try a traveling normal mode <i>u<sub>n</sub>=Ae<sup>i(nka-ω t)</sup></i>. Substitution gives the dispersion relation</p><span class=\"fl-display\">\\omega ^2=\\frac{4\\kappa}m\\sin ^2\\left(\\frac{ka}2\\right)</span><p>For <i>ka&lt;&lt;1</i>, <i>sin(ka/2)≈ ka/2</i>, so</p><span class=\"fl-display\">\\omega \\approx  a\\sqrt{\\frac\\kappa m}|k|</span><p>The long-wave phase speed is approximately constant, as a continuum theory predicts. Near <i>k=π/a</i>, neighboring atoms move in opposite phases and <i>ω</i> reaches its maximum <i>2√(κ/m)</i>. Wave numbers beyond the first interval do not represent new patterns because discrete sampling makes them equivalent to lower wave numbers. The shortest distinct wavelength is of order <i>2a</i>, with adjacent atoms opposing one another.</p><p>The group velocity for <i>0&lt;k&lt;π/a</i> is</p><span class=\"fl-display\">v_g=\\frac{d\\omega }{dk}=a\\sqrt{\\frac\\kappa m}\\cos \\left(\\frac{ka}2\\right)</span><p>It decreases toward zero at the zone edge. Thus \"sound speed\" ceases to be a single constant at atomic wavelengths. The collective elastic-wave description and the coupled-atom description are not rival stories; they are long-scale and short-scale views of the same normal modes. Quantizing those modes leads to phonons, central to the heat capacity and thermal conductivity of solids.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/1-51T-15-18.webp\" alt=\"A discrete lattice departs from the long-wavelength linear law · wave number · frequency · discrete lattice · linear limit\"></button><figcaption>A discrete atomic chain is nearly nondispersive at long wavelength but flattens near the shortest lattice mode.</figcaption></figure>",
+    "heading": "Atomic spacing and the shortest wavelength",
+    "major": true
+   },
+   {
+    "body": "<p><b>Problem.</b> A one-dimensional chain has <i>m=4.00×10<sup>−26</sup> kg</i> and <i>κ=16.0 N/m</i>. Find <i>ω<sub>max</sub></i> and <i>f<sub>max</sub></i>.</p><p><b>Calculation.</b> At <i>k=π/a</i>,</p><span class=\"fl-display\">\\omega _{\\max}=2\\sqrt{\\frac\\kappa m}=2\\sqrt{\\frac{16.0}{4.00\\times10^{-26}}}=4.00\\times10^{13}\\ \\mathrm{rad\\,s^{-1}}</span><p>Then</p><span class=\"fl-display\">f_{\\max}=\\frac{\\omega _{\\max}}{2\\pi}=6.37\\times10^{12}\\ \\mathrm{Hz}</span><p><b>Check.</b> Spring stiffness divided by mass has units of inverse seconds squared. The terahertz scale is plausible for lattice vibrations.</p>",
+    "heading": "Worked Example 7 - Maximum lattice frequency",
+    "kind": "example"
+   },
+   {
+    "body": "<p>An earthquake launches elastic waves over wavelengths far longer than atomic spacing. P waves usually arrive first because they travel faster. S waves follow. If the effective path length is <i>D</i> and constant representative speeds are <i>v<sub>P</sub></i> and <i>v<sub>S</sub></i>, then</p><span class=\"fl-display\">t_P=\\frac D{v_P},\\quad  t_S=\\frac D{v_S},\\quad \\Delta t=D\\left(\\frac1{v_S}-\\frac1{v_P}\\right)</span><p>Solving for distance gives</p><span class=\"fl-display\">D=\\frac{\\Delta t}{1/v_S-1/v_P}</span><p>Real Earth is neither homogeneous nor flat, so professional location uses curved rays, depth-dependent velocities, several stations, and an unknown origin time. Still, the simple equation captures why an arrival-time difference contains distance information.</p>",
+    "heading": "Earthquake waves as probes",
+    "major": true
+   },
+   {
+    "body": "<p><b>Problem.</b> Use <i>v<sub>P</sub>=8.0 km/s</i>, <i>v<sub>S</sub>=4.5 km/s</i>, and <i>Δ t=70 s</i> to estimate path length.</p><p><b>Calculation.</b></p><span class=\"fl-display\">D=\\frac{70}{1/4.5-1/8.0}\\ \\mathrm{km}=720\\ \\mathrm{km}</span><p><b>Check.</b> At <i>720 km</i>, the P time is <i>90 s</i> and the S time is <i>160 s</i>, differing by <i>70 s</i>.</p>",
+    "heading": "Worked Example 8 - P-S arrival difference",
+    "kind": "example"
+   },
+   {
+    "body": "<p>Density, compressibility, and shear rigidity change with depth, so seismic speeds vary. Rays bend continuously in gradients and refract or reflect at discontinuities. Many paths and arrivals can follow one earthquake. By fitting thousands of travel times, seismologists infer a radial velocity structure rather than cutting the planet open.</p><p>The liquid outer core does not transmit ordinary S body waves because its static shear modulus is essentially zero. P waves do enter it, refract strongly, and can later convert at boundaries. The modern distinction matters: Earth's <b>outer core</b> is liquid, whereas its <b>inner core</b> is solid. The broad S-wave shadow and P-wave refraction were decisive evidence for the core structure. The absence of one phase on one path is not sufficient by itself; a global network and predicted path geometry are required.</p>",
+    "heading": "Refraction, shadow zones, and Earth's interior",
+    "major": true
+   },
+   {
+    "body": "<p>Earth as a whole has normal modes, just as a bell or coupled oscillator system does. A great earthquake excites many modes at once. A seismometer records displacement or velocity versus time, not a ready-made list of frequencies. Fourier analysis extracts the contribution near angular frequency <i>ω</i> by projecting the record <i>x(t)</i> onto sine and cosine references:</p><span class=\"fl-display\">A(\\omega )=\\int x(t)\\cos (\\omega  t)\\,dt,\\quad  B(\\omega )=\\int x(t)\\sin (\\omega  t)\\,dt</span><p>Components at other frequencies tend to average toward zero over a sufficiently long observation, while a matching component accumulates coherently. Peaks in <i>A<sup>2</sup>+B<sup>2</sup></i> identify resonant frequencies. Mode shapes and frequency splitting contain information about elastic structure, rotation, ellipticity, and lateral heterogeneity.</p><p>The lecture describes closely spaced periods near 54 minutes and considers asymmetry or rotation as causes. In modern language, an ideal spherically symmetric, nonrotating Earth gives degenerate modes; rotation and departures from spherical symmetry lift that degeneracy and split spectral peaks. The example illustrates how tiny deviations from a simple model can be measured through high-resolution spectra.</p>",
+    "heading": "Free oscillations and Fourier analysis",
+    "major": true
+   },
+   {
+    "body": "<p><b>Problem.</b> Convert periods <i>54.7 min</i> and <i>53.1 min</i> to frequencies in millihertz and find their separation.</p><p><b>Calculation.</b> Using <i>f=1/T</i>,</p><span class=\"fl-display\">f_1=\\frac1{54.7(60)}\\ \\mathrm{Hz}=0.3047\\ \\mathrm{mHz},\\quad  f_2=\\frac1{53.1(60)}\\ \\mathrm{Hz}=0.3139\\ \\mathrm{mHz}</span><p>Thus</p><span class=\"fl-display\">\\Delta f=0.0092\\ \\mathrm{mHz}</span><p><b>Interpretation.</b> Resolving such a small separation requires a long, stable time record because frequency resolution is of order the inverse observation time.</p>",
+    "heading": "Worked Example 9 - Period resolution",
+    "kind": "example"
+   }
+  ]
+ },
+ {
+  "id": "4",
+  "title": "Surface waves",
+  "page": 18,
+  "groups": [
+   {
+    "body": "<p>A surface crest moves horizontally, but an individual parcel of deep water does not travel with that crest. Near the surface, a small-amplitude parcel follows an approximately circular orbit: it rises, moves forward near a crest, descends, and moves backward near a trough. The motion combines vertical and horizontal components with a quarter-cycle phase relation. In finite depth the orbits become ellipses, and at a rigid bottom the vertical component must vanish.</p><p>The circular-orbit radius decays with depth approximately as <i>e<sup>kz</sup></i>, where the undisturbed surface is <i>z=0</i> and water occupies <i>z&lt;0</i>. Large <i>k</i>, corresponding to short wavelength, produces faster decay. Most motion is confined within roughly one wavelength of the surface. The water is approximately incompressible for these slow gravity waves; horizontal flow supplies or removes water as the surface rises or falls.</p><p>In ideal linear waves the orbits close, so there is no net material transport over a cycle. Real finite-amplitude waves produce a small forward Stokes drift, and wind, breaking, viscosity, and currents add transport. Saying \"water particles move in circles\" is therefore a valuable first approximation, not a universal exact claim.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/1-51T-18-12.webp\" alt=\"Surface particles orbit while the wave pattern advances\"></button><figcaption>Deep-water particles trace shrinking circular paths with depth while the surface phase travels horizontally.</figcaption></figure>",
+    "heading": "Why water waves are neither purely transverse nor longitudinal",
+    "major": true
+   },
+   {
+    "body": "<p>A cork rises and falls as a crest passes. Does that observation prove the wave itself moves vertically?</p>",
+    "heading": "Concept Check 5",
+    "kind": "check",
+    "answer": "<p><b>Resolution.</b> No. The cork approximates local material motion, which includes vertical and horizontal components. The phase pattern-the sequence of crests-propagates horizontally. Material velocity and phase velocity are different quantities.</p>"
+   },
+   {
+    "body": "<p>For a small-amplitude surface wave on an inviscid, incompressible fluid, the full gravity-wave dispersion relation for depth <i>h</i> is</p><span class=\"fl-display\">\\omega ^2=gk\\tanh(kh)</span><p>\"Deep water\" means <i>kh&gt;&gt;1</i>, or depth much larger than the vertical decay scale (1/k), not literally infinite ocean depth. Then <i>tanh(kh)arrow1</i>, giving</p><span class=\"fl-display\">\\omega ^2=gk</span><p>The phase velocity is</p><span class=\"fl-display\">v_p=\\frac{\\omega }k=\\sqrt{\\frac gk}=\\sqrt{\\frac{g\\lambda }{2\\pi}}</span><p>Longer deep-water gravity waves have larger phase speed. Density does not appear because both inertia and hydrostatic restoring force scale with density and the factor cancels. Dimensional analysis using <i>g</i> and <i>λ</i> predicts the dependence <i>√(gλ)</i>, but only dynamics supplies the dimensionless factor <i>1/√(2π)</i>.</p><p>The formula excludes significant surface tension. With surface tension <i>σ</i>, deep-water waves satisfy approximately</p><span class=\"fl-display\">\\omega ^2=gk+\\frac{\\sigma }{\\rho }k^3</span><p>Gravity dominates long wavelengths; capillarity dominates very short ones. This extension shows why one must state the physical regime before treating a dispersion relation as universal.</p><p>In the pure-capillary limit, <i>σ k<sup>3</sup>/ρ&gt;&gt; gk</i>, so</p><span class=\"fl-display\">\\omega ^2\\approx \\frac{\\sigma }{\\rho }k^3,\\quad  v_p=\\frac{\\omega }k=\\sqrt{\\frac{\\sigma  k}{\\rho }}=\\sqrt{\\frac{2\\pi\\sigma }{\\rho \\lambda }}</span><p>Unlike deep-water gravity waves, these capillary ripples move faster at shorter wavelength. Their narrow-band group velocity is <i>v<sub>g</sub>=3v<sub>p</sub>/2</i>, again showing that a visible crest speed and an envelope speed need not agree.</p>",
+    "heading": "Deep-water gravity-wave dispersion",
+    "major": true
+   },
+   {
+    "body": "<p><b>Problem.</b> Find the phase speed and period of a deep-water gravity wave with <i>λ=100 m</i>.</p><p><b>Calculation.</b></p><span class=\"fl-display\">v_p=\\sqrt{\\frac{(9.81)(100)}{2\\pi}}=12.5\\ \\mathrm{m\\,s^{-1}}</span><p>Since <i>v<sub>p</sub>=λ/T</i>,</p><span class=\"fl-display\">T=\\frac{100}{12.5}=8.00\\ \\mathrm s</span><p><b>Check.</b> The equivalent relation <i>T=√(2πλ/g)</i> gives the same result.</p>",
+    "heading": "Worked Example 10 - Deep-water phase speed",
+    "kind": "example"
+   },
+   {
+    "body": "<p>A localized disturbance is a superposition of nearby wave numbers. Their interference produces an envelope. For a narrow band centered on <i>k</i>, the envelope moves at</p><span class=\"fl-display\">v_g=\\frac{d\\omega }{dk}</span><p>For deep-water gravity waves, <i>ω=√(gk)</i>, so</p><span class=\"fl-display\">v_g=\\frac12\\sqrt{\\frac gk}=\\frac{v_p}2</span><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/1-51T-20-17.webp\" alt=\"Carrier phase and packet envelope can travel at different speeds · phase · group\"></button><figcaption>A packet transports its envelope at group velocity while individual crests pass through it at phase velocity.</figcaption></figure><p>Individual crests therefore move through the packet at twice the envelope speed. A crest appears at the rear, grows as components reinforce, advances through the group, weakens at the front, and disappears. No parcel or fixed crest must be created from nothing; the evolving interference pattern redistributes amplitude.</p><p>For linear waves, energy transport is associated with the group velocity under standard conditions. If a distant boat creates a range of long gravity wavelengths, the longer components have larger group speed and arrive first. Later arrivals tend to have shorter wavelength and higher frequency. This changing sequence is a direct signature of dispersion.</p>",
+    "heading": "Group velocity and the moving envelope",
+    "major": true
+   },
+   {
+    "body": "<p><b>Problem.</b> Two deep-water components with wavelengths <i>100 m</i> and <i>25.0 m</i> travel <i>10.0 km</i>. Estimate their group arrival times.</p><p><b>Calculation.</b> For <i>100 m</i>, <i>v<sub>p</sub>=12.5 m/s</i> and <i>v<sub>g</sub>=6.25 m/s</i>, so</p><span class=\"fl-display\">t_{100}=\\frac{10\\,000}{6.25}=1.60\\times10^3\\ \\mathrm s=26.7\\ \\mathrm{min}</span><p>For <i>25.0 m</i>, phase speed is half as large because <i>v<sub>p</sub> ∝ √(λ)</i>: <i>v<sub>p</sub>=6.25 m/s</i>, <i>v<sub>g</sub>=3.13 m/s</i>, and</p><span class=\"fl-display\">t_{25}=3.20\\times10^3\\ \\mathrm s=53.3\\ \\mathrm{min}</span><p><b>Interpretation.</b> The longer waves arrive about <i>26.6 min</i> earlier.</p><p><b>Check.</b> The wavelength ratio is four, so the speed ratio is two and the travel-time ratio is one half.</p>",
+    "heading": "Worked Example 11 - Arrival-time dispersion",
+    "kind": "example"
+   },
+   {
+    "body": "<p>When <i>kh&lt;&lt;1</i>, <i>tanh(kh)≈ kh</i>. The finite-depth dispersion relation becomes</p><span class=\"fl-display\">\\omega ^2\\approx  ghk^2,\\quad  v_p\\approx \\sqrt{gh}</span><p>In this long-wave, shallow-water limit, phase speed is nearly independent of wavelength and equals group speed. Depth, not wavelength, sets the speed. The result matches the small-height bore limit derived earlier, connecting linear surface waves to the nonlinear front.</p><p>This comparison prevents a common category error. The deep-water formula <i>v<sub>p</sub>=√(gλ/(2π))</i> cannot be used merely because the absolute water depth seems large. One must compare depth with wavelength through <i>kh=2π h/λ</i>. Likewise, <i>√(gh)</i> is not the general speed of every water wave; it is the long-wave shallow-water limit.</p>",
+    "heading": "Shallow water as a contrasting limit",
+    "major": true
+   },
+   {
+    "body": "<p><b>Problem.</b> A wave has <i>λ=40.0 m</i> in water <i>h=20.0 m</i> deep. Evaluate <i>kh</i> and compare deep- and shallow-limit speeds.</p><p><b>Calculation.</b></p><span class=\"fl-display\">kh=\\frac{2\\pi h}{\\lambda }=\\pi=3.14</span><p>The deep estimate is</p><span class=\"fl-display\">v_{p,\\mathrm{deep}}=\\sqrt{\\frac{(9.81)(40.0)}{2\\pi}}=7.90\\ \\mathrm{m\\,s^{-1}}</span><p>The exact gravity-wave value contains <i>tanh(π)=0.9963</i>, so it is <i>7.88 m/s</i>, nearly the deep result. The shallow estimate <i>√(gh)=14.0 m/s</i> is inappropriate.</p><p><b>Check.</b> Because <i>kh</i> is several times one, the bottom has little influence.</p>",
+    "heading": "Worked Example 12 - Deciding whether water is deep",
+    "kind": "example"
+   },
+   {
+    "body": "<p>For nondispersive sound, a supersonic source creates a simple Mach cone because all wavelengths share one speed. Deep-water gravity waves are dispersive. A steadily moving boat continuously excites components whose phase patterns are stationary relative to the hull only when their velocity component along the direction of travel matches the boat's motion. Different wavelengths meet that condition at different propagation angles.</p><p>The resulting wake contains transverse-looking crests behind the boat and diverging crests to the sides. Its geometry cannot be obtained by inserting one \"water-wave speed\" into the acoustic Mach formula. Phase velocity controls the condition that a crest pattern remain locked to the source; group velocity controls the direction in which energy from each component spreads. Their difference creates the characteristic two-family pattern.</p><p>The important lesson is methodological. A moving-source problem must specify a dispersion relation. From <i>ω(k)</i>, one uses phase matching to identify which wavevectors a steady source excites and group velocity to trace energy. The simple bow-wave cone is recovered only when the dispersion relation is effectively linear over the relevant range.</p>",
+    "heading": "Boat wakes in a dispersive medium",
+    "major": true
+   },
+   {
+    "body": "<p>Why can a boat moving slower than the phase speed of some surface-wave components still leave a complicated wake rather than no wake at all?</p>",
+    "heading": "Concept Check 6",
+    "kind": "check",
+    "answer": "<p><b>Resolution.</b> Water offers a continuum of wavelengths with different phase speeds. A moving pressure distribution can match and excite suitable components at suitable angles. There is no single universal threshold analogous to one nondispersive sound speed for the entire pattern.</p>"
+   }
+  ]
+ },
+ {
+  "id": "deeper",
+  "title": "Further derivations and applications",
+  "page": 22,
+  "groups": [
+   {
+    "body": "<p>When a wave problem seems visually complicated, reduce it to a sequence of decisions.</p><p><b>Step 1: Identify the regime.</b> Compare source speed with the relevant small-wave speed. Compare wavelength with water depth or lattice spacing. Estimate whether the amplitude is small relative to the background state.</p><p><b>Step 2: Name the velocity.</b> Write <i>v<sub>s</sub></i>, <i>v<sub>p</sub></i>, <i>v<sub>g</sub></i>, <i>u</i>, or material velocity rather than an ambiguous <i>v</i>. A correct formula used for the wrong velocity is still a wrong solution.</p><p><b>Step 3: Choose the governing idea.</b> Use geometry for a moving-source envelope; mass, momentum, and energy across a front; elasticity for solid waves; a dispersion relation for packets and surface waves; Fourier projection for modes.</p><p><b>Step 4: State assumptions.</b> Examples include homogeneous medium, constant source velocity, weak wave, inviscid fluid, deep or shallow water, isotropic solid, and constant representative seismic speed.</p><p><b>Step 5: Audit limits.</b> A Mach angle must disappear below threshold. A strong-bore formula must approach <i>√(gh)</i> for a weak height step. A lattice dispersion must become linear for <i>ka&lt;&lt;1</i>. Deep-water group speed must be half phase speed. An S-wave speed must vanish with shear modulus.</p><p><b>Step 6: Interpret causally.</b> Ask what can signal what. A shock outruns small disturbances ahead; a packet envelope carries a disturbance while crests pass through; a missing seismic phase indicates a property only after possible conversions and paths have been considered.</p>",
+    "heading": "Integrated problem-solving strategy",
+    "major": true
+   },
+   {
+    "heading": "Further deductions and connections",
+    "kind": "part",
+    "body": ""
+   },
+   {
+    "body": "<p>The envelope construction can be phrased as a retarded-time problem. Suppose the source position is <i>x<sub>s</sub>(t)=v<sub>s</sub> t</i>. An observation at position <b><i>r</i></b> and time <i>t</i> can receive a disturbance emitted at an earlier time <i>t<sub>e</sub></i> only if</p><span class=\"fl-display\">|\\mathbf r-\\mathbf r_s(t_e)|=c_w(t-t_e)</span><p>For a subsonic source, a typical observation event has one relevant retarded emission time. For a supersonic source, the geometry may supply two emissions inside the cone, one repeated solution exactly on the cone, and no solution ahead of it. The repeated solution is the mathematical signature of the envelope: neighboring emission times reach the observer together, concentrating the disturbance. This description links elementary circle geometry to the more general method used for radiation from moving sources.</p><p>It also clarifies the Doppler-to-shock transition. Below threshold, wavefront spacing is compressed ahead and expanded behind. At threshold, forward spacing tends toward zero in the ideal construction. Above threshold, the source has crossed its own earlier fronts, and the relevant locus is an envelope rather than merely compressed periodic fronts. A periodic supersonic source can show both a carrier frequency and a shock geometry, but the cone itself does not require periodic vibration.</p>",
+    "heading": "A. Retarded emission unifies the moving-source pictures"
+   },
+   {
+    "body": "<p>Flux equations look simplest in the frame traveling with a steady front. Let upstream material approach a one-dimensional shock with speed <i>w<sub>1</sub></i> and leave with speed <i>w<sub>2</sub></i>, both measured relative to the front. Mass conservation per unit area gives</p><span class=\"fl-display\">\\rho _1w_1=\\rho _2w_2=j</span><p>where <i>j</i> is mass flux. Momentum conservation gives</p><span class=\"fl-display\">p_1+\\rho _1w_1^2=p_2+\\rho _2w_2^2</span><p>Total-energy conservation, including enthalpy <i>H</i> per unit mass, gives</p><span class=\"fl-display\">H_1+\\frac{w_1^2}2=H_2+\\frac{w_2^2}2</span><p>These are schematic Rankine-Hugoniot relations for a stationary planar shock with no external work or heat flux far from the layer. They show why mass and momentum alone are insufficient for a gas: pressure work and internal energy determine the temperature jump. They also show why \"the gas behind moves faster\" is frame-dependent. Velocities transform between laboratory and front frames, whereas the predicted state changes do not depend on which inertial frame is used consistently.</p><p>Entropy adds the admissibility test <i>s<sub>2</sub>&gt;s<sub>1</sub></i> for a physical compressive shock. Conservation equations may possess algebraic branches, but the second law selects the branch that can arise without an external entropy-reversing machine. This is the gas-dynamic counterpart of rejecting an upside-down hydraulic bore that would need negative dissipation.</p>",
+    "heading": "B. Why conservation across a moving front needs a careful frame"
+   },
+   {
+    "body": "<p>Imagine small signal pulses riding on the flows immediately ahead of and behind a shock. Ahead, the shock advances faster than the local small-signal sound speed, so a warning pulse launched at the front cannot escape forward into the untouched gas. Behind, signals moving toward the shock can catch it. The front is therefore supplied by upstream material and dynamically supported by conditions behind it, while the upstream region cannot adjust in advance.</p><p>This characteristic picture is more informative than saying only \"the shock is supersonic.\" Supersonic relative to which material and which state must be specified. It also gives a causal check for proposed solutions: if all characteristics diverged away from a supposed compression front, nothing would maintain its jump. If too many entered from an unspecified side, the problem would lack enough boundary data. Advanced shock theory formalizes these statements, but the elementary causal reasoning already guards against sign and frame errors.</p>",
+    "heading": "C. Information, characteristics, and the direction of a shock"
+   },
+   {
+    "body": "<p>An elastic modulus measures how sharply energy rises when matter is deformed. Bulk compression by fractional volume change <i>ε<sub>V</sub></i> stores energy density approximately <i>Kε<sub>V</sub><sup>2</sup>/2</i>. Simple shear by strain <i>ε<sub>S</sub></i> stores approximately <i>Gε<sub>S</sub><sup>2</sup>/2</i>. A large modulus means a strong restoring stress for a given strain and therefore, at fixed density, a high wave speed. A large density means more inertia and therefore a lower speed at fixed modulus.</p><p>This energy viewpoint explains the square-root form of elastic speeds without detailed algebra. A wave equation balances an inertial term proportional to density times acceleration against a spatial restoring term proportional to a modulus. A trial sinusoid then gives <i>ρω<sup>2</sup>~(modulus)k<sup>2</sup></i>, so <i>ω/k~√(modulus/ρ)</i>. The precise longitudinal combination (K+4G/3) requires the three-dimensional strain calculation, but the scaling and the inequality between P and S speeds are already intelligible.</p>",
+    "heading": "D. Elastic moduli as stored-energy curvatures"
+   },
+   {
+    "body": "<p>In the simple P-S exercise, speeds are assumed known and distance is unknown. Earth science reverses and enlarges the task. Earthquake origin positions, origin times, and velocity structure may all be imperfectly known. A catalog of observed arrival times is compared with predicted times from a trial model. The model is adjusted until residuals shrink, with uncertainty estimates and regularization used because several structures can sometimes fit the same finite data.</p><p>Different measurements constrain different features. Direct P and S times constrain bulk paths; reflected and converted phases highlight boundaries; surface-wave dispersion samples depth-dependent shear structure; normal-mode frequencies average properties globally; attenuation constrains anelastic loss. Agreement among independent kinds of data makes the interior model convincing. Thus the lecture's central epistemic lesson is broader than the fact \"the core is liquid\": inaccessible structure can be inferred when a forward theory predicts many redundant observable consequences.</p>",
+    "heading": "E. From travel times to an inverse problem"
+   },
+   {
+    "body": "<p>Take two waves with close wave numbers <i>k±Δ k/2</i> and frequencies <i>ω±Δω/2</i>. Adding them and using a trigonometric identity gives a rapidly oscillating carrier multiplied by a slowly varying envelope. The carrier phase moves at approximately <i>ω/k</i>. The envelope phase satisfies</p><span class=\"fl-display\">\\Delta k\\,x-\\Delta\\omega \\,t=\\text{constant}</span><p>so its speed is <i>Δω/Δ k</i>, approaching <i>dω/dk</i> as the separation shrinks. This derivation makes group velocity a consequence of interference rather than a second independent substance moving through the medium.</p><p>For deep-water gravity waves, a crest crosses the packet because <i>v<sub>p</sub>&gt;v<sub>g</sub></i>. In a different dispersion relation, group speed could exceed phase speed, have the opposite sign, or require extra care near strong absorption. The derivative remains a local property of <i>ω(k)</i>, but equating it blindly with information velocity outside a transparent, narrow-band regime can be misleading. Here, for ordinary weak water waves, the packet interpretation is reliable.</p>",
+    "heading": "F. A compact derivation of packet motion"
+   },
+   {
+    "body": "<p>The energy density of a linear wave alternates between kinetic and potential contributions. In a packet, energy is concentrated where the components reinforce. Conservation of energy gives a flux through the packet boundary. For standard lossless dispersive systems, averaging over rapid oscillations shows that energy flux divided by mean energy density equals <i>v<sub>g</sub></i>. This is why swell arrival is predicted with group rather than crest velocity.</p><p>Suppose a camera follows a single crest. It sees that crest enter the front of the packet and fade, apparently losing energy. That loss does not mean local energy disappears. Interference shifts the visible crest pattern while the envelope energy continues at its own speed. A second camera following the envelope sees new crests form at the rear and old ones vanish at the front. Together the views separate phase bookkeeping from energy bookkeeping.</p>",
+    "heading": "G. Energy flux explains why group speed matters"
+   },
+   {
+    "body": "<p>Several ratios decide which simplified theory applies:</p><ul><li><i>M=v<sub>s</sub>/c<sub>w</sub></i> selects subsonic, sonic, or supersonic moving-source geometry.</li><li>A pressure ratio such as <i>Δ p/p<sub>0</sub></i> estimates whether linear acoustics is adequate.</li><li><i>ka</i> compares wavelength with lattice spacing and diagnoses atomic-scale dispersion.</li><li><i>kh</i> compares surface-wave decay depth with fluid depth and selects deep or shallow behavior.</li><li>A fractional bore height <i>(h<sub>2</sub>-h<sub>1</sub>)/h<sub>1</sub></i> separates weak waves from strong hydraulic jumps.</li><li>A spectral bandwidth <i>Δ k/k</i> indicates whether one group velocity accurately represents a packet.</li></ul><p>These parameters are more transferable than any isolated numerical threshold. They express a general habit of physics: compare competing scales before choosing an equation. An answer that provides a precise number without checking the controlling dimensionless ratio may be less informative than an estimate that identifies the correct regime.</p>",
+    "heading": "H. Dimensionless parameters organize the entire chapter"
+   }
+  ]
+ },
+ {
+  "id": "review",
+  "title": "Review and reference",
+  "page": 26,
+  "groups": [
+   {
+    "body": "<p><b>Repair.</b> The cone is the envelope of spherical wavelets emitted at many earlier source positions. Its geometry records the source's history.</p>",
+    "heading": "Misconception 1: A Mach cone is sound fired continuously at one sideways angle",
+    "kind": "alert"
+   },
+   {
+    "body": "<p><b>Repair.</b> A material object can outrun sound in a gas and a charged particle can outrun light's phase speed in a dielectric while remaining below <i>c</i>. The relevant speed and medium must be stated.</p>",
+    "heading": "Misconception 2: Nothing can move faster than \"the speed of waves\"",
+    "kind": "alert"
+   },
+   {
+    "body": "<p><b>Repair.</b> The usual sound speed is a small-amplitude property of a specified equilibrium state. A strong shock is nonlinear and changes the state through which it travels.</p>",
+    "heading": "Misconception 3: A shock violates the rule that sound travels at one speed",
+    "kind": "alert"
+   },
+   {
+    "body": "<p><b>Repair.</b> Adiabatic means no heat crosses the selected boundary. A shock can be approximately adiabatic overall while viscosity and heat conduction inside it generate entropy.</p>",
+    "heading": "Misconception 4: Adiabatic means isentropic",
+    "kind": "alert"
+   },
+   {
+    "body": "<p><b>Repair.</b> Organized bulk energy becomes turbulence and internal energy. Total energy is conserved; useful mechanical energy is degraded.</p>",
+    "heading": "Misconception 5: Mechanical energy lost in a bore has ceased to exist",
+    "kind": "alert"
+   },
+   {
+    "body": "<p><b>Repair.</b> That speed requires the long-wave shallow-water limit. Deep-water gravity waves depend on wavelength.</p>",
+    "heading": "Misconception 6: A slow hydraulic wave always travels at √(gh)",
+    "kind": "alert"
+   },
+   {
+    "body": "<p><b>Repair.</b> Solids support at least P and S body waves, with different speeds. Crystals can be anisotropic, and boundaries can convert modes.</p>",
+    "heading": "Misconception 7: A solid has one speed of sound",
+    "kind": "alert"
+   },
+   {
+    "body": "<p><b>Repair.</b> Atomic discreteness limits distinct spatial patterns. The zone-edge mode has neighboring atoms moving oppositely and wavelength of order twice the spacing.</p>",
+    "heading": "Misconception 8: The shortest lattice wavelength is zero if frequency is high enough",
+    "kind": "alert"
+   },
+   {
+    "body": "<p><b>Repair.</b> The liquid outer core blocks direct S body waves; the inner core is solid, and P-S conversion at boundaries can create indirect S phases.</p>",
+    "heading": "Misconception 9: No S wave through the core means the whole core is solid-free and no S arrival can appear beyond it",
+    "kind": "alert"
+   },
+   {
+    "body": "<p><b>Repair.</b> Small-amplitude fluid parcels orbit locally while the phase travels. Real waves may have modest drift, but phase speed is not bulk-water speed.</p>",
+    "heading": "Misconception 10: Water in a wave travels forward at the crest speed",
+    "kind": "alert"
+   },
+   {
+    "body": "<p><b>Repair.</b> They agree in a nondispersive linear relation <i>ω ∝ k</i>. In deep-water gravity waves, <i>v<sub>g</sub>=v<sub>p</sub>/2</i>.</p>",
+    "heading": "Misconception 11: Group velocity is always the same as phase velocity",
+    "kind": "alert"
+   },
+   {
+    "body": "<p><b>Repair.</b> It predicts the scale <i>√(gλ)</i> but cannot determine <i>1/√(2π)</i> or select the correct physical assumptions.</p>",
+    "heading": "Misconception 12: Dimensional analysis proves the exact deep-water formula",
+    "kind": "alert"
+   },
+   {
+    "body": "<ul><li>A source moving faster than a nondispersive wave speed creates an envelope of old wavefronts. Its Mach-cone half-angle satisfies <i>sinθ=c<sub>w</sub>/v<sub>s</sub>=1/M</i>.</li><li>Cherenkov radiation is the electromagnetic analog for a charged particle outrunning the phase speed of light in a dielectric, not vacuum light speed.</li><li>Strong compressions propagate nonlinearly. Warmer, higher-pressure portions catch weaker portions, steepening a wave into a shock.</li><li>Molecular transport keeps a shock front finite and generates entropy. A shock requires mass, momentum, and total-energy conservation, not an isentropic assumption.</li><li>A hydraulic bore illustrates conservation across a moving front. For the stated depths, <i>u<sup>2</sup>=gh<sub>2</sub>(h<sub>1</sub>+h<sub>2</sub>)/(2h<sub>1</sub>)</i>, approaching <i>gh</i> for a weak step.</li><li>Strong bores degrade organized mechanical energy into turbulence and heat; downward jumps spread rather than demanding negative dissipation.</li><li>Solids support longitudinal P waves and transverse S waves because they resist compression and shear. A fluid's vanishing shear modulus removes ordinary S body waves.</li><li>Atomic discreteness makes short-wavelength elastic waves dispersive and bounds the distinct wave number. Lattice vibrations connect sound to solid-state thermal physics.</li><li>Seismic P-S timing, refraction, reflection, conversion, and normal-mode spectra reveal Earth's interior. The outer core is liquid and the inner core solid.</li><li>Deep-water surface particles move approximately in circles whose radii decay with depth. The phase advances while matter mostly oscillates locally.</li><li>Deep-water gravity waves obey <i>ω<sup>2</sup>=gk</i>, so <i>v<sub>p</sub>=√(g/k)</i> and <i>v<sub>g</sub>=v<sub>p</sub>/2</i>. Longer components arrive sooner over long distances.</li><li>Shallow long waves obey <i>v<sub>p</sub>≈ v<sub>g</sub>≈√(gh)</i>. A depth-to-wavelength comparison selects the appropriate limit.</li><li>A boat wake is richer than an acoustic cone because water-wave phase and group speeds depend on wavelength.</li></ul>",
+    "heading": "Chapter summary",
+    "major": true
+   },
+   {
+    "heading": "Formula sheet",
+    "kind": "part",
+    "body": ""
+   },
+   {
+    "body": "<span class=\"fl-display\">M=\\frac{v_s}{c_w},\\quad \\sin \\theta =\\frac{c_w}{v_s}=\\frac1M,\\quad  M&gt;1</span><span class=\"fl-display\">\\cos \\theta _C=\\frac1{\\beta  n},\\quad \\beta =\\frac{v_s}c,\\quad \\beta  n&gt;1</span>",
+    "heading": "Moving sources"
+   },
+   {
+    "body": "<span class=\"fl-display\">c_{\\mathrm{gas}}=\\sqrt{\\frac{\\gamma  p}{\\rho }}=\\sqrt{\\gamma  R_{\\mathrm{specific}}T}</span><span class=\"fl-display\">v_P=\\sqrt{\\frac{K+4G/3}{\\rho }},\\quad  v_S=\\sqrt{\\frac G{\\rho }}</span>",
+    "heading": "Acoustic and elastic speeds"
+   },
+   {
+    "body": "<span class=\"fl-display\">vh_2=u(h_2-h_1),\\quad  u^2=\\frac{gh_2(h_1+h_2)}{2h_1},\\quad  v=u\\left(1-\\frac{h_1}{h_2}\\right)</span><p>For <i>h<sub>2</sub>arrow h<sub>1</sub>=h</i>, <i>uarrow√(gh)</i>.</p>",
+    "heading": "Hydraulic bore"
+   },
+   {
+    "body": "<span class=\"fl-display\">\\omega ^2=\\frac{4\\kappa}m\\sin ^2\\left(\\frac{ka}2\\right),\\quad \\omega _{\\max}=2\\sqrt{\\frac\\kappa m}</span><span class=\"fl-display\">v_g=a\\sqrt{\\frac\\kappa m}\\cos \\left(\\frac{ka}2\\right)\\quad (0&lt;k&lt;\\pi/a)</span>",
+    "heading": "Monatomic lattice"
+   },
+   {
+    "body": "<span class=\"fl-display\">\\Delta t=D\\left(\\frac1{v_S}-\\frac1{v_P}\\right),\\quad  D=\\frac{\\Delta t}{1/v_S-1/v_P}</span>",
+    "heading": "Seismic timing"
+   },
+   {
+    "body": "<span class=\"fl-display\">\\omega ^2=gk\\tanh(kh),\\quad  k=\\frac{2\\pi}{\\lambda }</span><p>Deep water, <i>kh&gt;&gt;1</i>:</p><span class=\"fl-display\">\\omega ^2=gk,\\quad  v_p=\\frac{\\omega }k=\\sqrt{\\frac gk}=\\sqrt{\\frac{g\\lambda }{2\\pi}},\\quad  v_g=\\frac{d\\omega }{dk}=\\frac{v_p}2</span><p>Shallow water, <i>kh&lt;&lt;1</i>:</p><span class=\"fl-display\">\\omega ^2\\approx  ghk^2,\\quad  v_p\\approx  v_g\\approx \\sqrt{gh}</span><p>Deep gravity-capillary extension:</p><span class=\"fl-display\">\\omega ^2=gk+\\frac{\\sigma }{\\rho }k^3</span>",
+    "heading": "Surface gravity waves"
+   },
+   {
+    "body": "<p><b>Amplitude:</b> Maximum size of a wave disturbance relative to equilibrium.</p><p><b>Anisotropy:</b> Dependence of a material property or wave speed on direction.</p><p><b>Bow wave:</b> Pattern produced when a moving disturbance creates surface or other waves; its exact geometry depends on dispersion.</p><p><b>Cherenkov radiation:</b> Coherent light emitted when a charged particle exceeds electromagnetic phase speed in a dielectric.</p><p><b>Continuum approximation:</b> Treatment of matter as smoothly distributed rather than molecular or atomic.</p><p><b>Dispersion:</b> Dependence of propagation behavior on frequency or wavelength, represented by nonlinear <i>ω(k)</i>.</p><p><b>Envelope:</b> Slowly varying outline of a superposition or packet of waves.</p><p><b>Fourier analysis:</b> Decomposition of a signal into sinusoidal frequency components.</p><p><b>Front velocity:</b> Velocity of a leading edge or abrupt transition.</p><p><b>Group velocity:</b> Derivative <i>dω/dk</i>; packet and energy velocity under standard narrow-band conditions.</p><p><b>Hydraulic bore:</b> Traveling jump in water depth in a channel.</p><p><b>Isotropic:</b> Having the same relevant properties in every direction.</p><p><b>Mach cone:</b> Conical wavefront envelope made by a source traveling faster than a nondispersive wave speed.</p><p><b>Mach number:</b> Ratio <i>M=v<sub>s</sub>/c<sub>w</sub></i> of source speed to reference wave speed.</p><p><b>Mode conversion:</b> Creation of different wave types at a boundary, such as P to S or S to P.</p><p><b>Normal mode:</b> Collective oscillation with a characteristic frequency and fixed spatial pattern.</p><p><b>P wave:</b> Longitudinal elastic body wave, normally faster than an S wave.</p><p><b>Phase velocity:</b> Speed <i>v<sub>p</sub>=ω/k</i> of a constant phase such as a crest.</p><p><b>Rarefaction:</b> Spreading expansion disturbance, contrasted with a steep compressive shock.</p><p><b>S wave:</b> Transverse elastic body wave requiring shear rigidity.</p><p><b>Shock wave:</b> Thin nonlinear compressive front across which state variables change and entropy is generated.</p><p><b>Surface gravity wave:</b> Interface wave restored primarily by gravity.</p><p><b>Wave packet:</b> Localized superposition of a band of wave numbers.</p><p><b>Wave vector:</b> Vector whose magnitude is <i>k=2π/λ</i> and whose direction labels phase propagation.</p>",
+    "heading": "Glossary",
+    "major": true
+   }
+  ]
+ }
+]);

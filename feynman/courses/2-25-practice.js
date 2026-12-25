@@ -1,0 +1,674 @@
+Feynman.add('2-25', 'practice', {
+ "questions": [
+  {
+   "id": "MCQ-01",
+   "page": 6,
+   "prompt": "<p>What is the defining test for a four-vector?</p>",
+   "choices": [
+    "Every component is invariant.",
+    "It contains exactly four measured numbers in one frame.",
+    "Its components transform by the Lorentz four-vector rule.",
+    "Its spatial components form an ordinary vector."
+   ]
+  },
+  {
+   "id": "MCQ-02",
+   "page": 6,
+   "prompt": "<p>For an <i>x</i>-directed boost, which coordinates remain unchanged?</p>",
+   "choices": [
+    "<i>ct</i> and <i>x</i>",
+    "<i>ct</i> and <i>y</i>",
+    "All four coordinates.",
+    "<i>y</i> and <i>z</i>"
+   ]
+  },
+  {
+   "id": "MCQ-03",
+   "page": 6,
+   "prompt": "<p>What is <i>γ</i> for speed <i>v</i>?</p>",
+   "choices": [
+    "<i>γ=(1-v<sup>2</sup>/c<sup>2</sup>)<sup>−1/2</sup></i>",
+    "<i>γ=c/v</i>",
+    "<i>γ=(1+v<sup>2</sup>/c<sup>2</sup>)<sup>1/2</sup></i>",
+    "<i>γ=1-v<sup>2</sup>/c<sup>2</sup></i>"
+   ]
+  },
+  {
+   "id": "MCQ-04",
+   "page": 6,
+   "prompt": "<p>Why is ordinary coordinate time unsuitable as the denominator of four-velocity?</p>",
+   "choices": [
+    "Coordinate time is always zero.",
+    "It is not invariant between inertial frames.",
+    "Time has no units.",
+    "Spatial velocity cannot be measured."
+   ]
+  },
+  {
+   "id": "MCQ-05",
+   "page": 7,
+   "prompt": "<p>Which expression is the four-velocity for <i>x<sup>μ</sup>=(ct,</i> <b><i>x</i></b> <i>)</i>?</p>",
+   "choices": [
+    "<i>U<sup>μ</sup>=γ(c,</i> <b><i>v</i></b> <i>)</i>",
+    "<i>U<sup>μ</sup>=(0,</i> <b><i>v</i></b> <i>)</i>",
+    "<i>U<sup>μ</sup>=(c,</i> <b><i>v</i></b> <i>)</i>",
+    "<i>U<sup>μ</sup>=γ(1,</i> <b><i>v</i></b> <i>)</i>"
+   ]
+  },
+  {
+   "id": "MCQ-06",
+   "page": 7,
+   "prompt": "<p>What is <i>U<sup>μ</sup> U<sub>μ</sub></i> with signature <i>+---</i>?</p>",
+   "choices": [
+    "<i>γ c<sup>2</sup></i>",
+    "Zero for every massive particle.",
+    "<i>v<sup>2</sup></i>",
+    "<i>c<sup>2</sup></i>"
+   ]
+  },
+  {
+   "id": "MCQ-07",
+   "page": 7,
+   "prompt": "<p>Which four quantities form four-momentum?</p>",
+   "choices": [
+    "<i>(E/c,</i> <b><i>v</i></b> <i>/c)</i>",
+    "<i>(E/c,</i> <b><i>p</i></b> <i>)</i>",
+    "<i>(mc,</i> <b><i>v</i></b> <i>)</i>",
+    "<i>(E,</i> <b><i>p</i></b> <i>)</i>"
+   ]
+  },
+  {
+   "id": "MCQ-08",
+   "page": 7,
+   "prompt": "<p>What invariant follows from <i>P<sup>μ</sup>=(E/c,</i> <b><i>p</i></b> <i>)</i>?</p>",
+   "choices": [
+    "<i>E-pc=mc<sup>2</sup></i>",
+    "<i>E<sup>2</sup>=m<sup>2</sup>c<sup>4</sup></i> in every frame.",
+    "<i>E<sup>2</sup>+p<sup>2</sup>c<sup>2</sup>=m<sup>2</sup>c<sup>4</sup></i>",
+    "<i>E<sup>2</sup>-p<sup>2</sup>c<sup>2</sup>=m<sup>2</sup>c<sup>4</sup></i>"
+   ]
+  },
+  {
+   "id": "MCQ-09",
+   "page": 7,
+   "prompt": "<p>What does four-momentum conservation combine?</p>",
+   "choices": [
+    "Only kinetic-energy conservation.",
+    "Only momentum magnitude conservation.",
+    "Energy conservation and all three momentum-component conservation laws.",
+    "Conservation of coordinate time."
+   ]
+  },
+  {
+   "id": "MCQ-10",
+   "page": 8,
+   "prompt": "<p>With signature <i>+---</i>, what is <i>A· B</i>?</p>",
+   "choices": [
+    "<b><i>A</i></b> <i>×</i> <b><i>B</i></b>",
+    "<i>A<sup>0</sup>B<sup>0</sup>+</i> <b><i>A</i></b> <i>·</i> <b><i>B</i></b>",
+    "<i>A<sup>0</sup>+B<sup>0</sup>-</i> <b><i>A</i></b> <i>-</i> <b><i>B</i></b>",
+    "<i>A<sup>0</sup>B<sup>0</sup>-</i> <b><i>A</i></b> <i>·</i> <b><i>B</i></b>"
+   ]
+  },
+  {
+   "id": "MCQ-11",
+   "page": 8,
+   "prompt": "<p>Which interval is lightlike?</p>",
+   "choices": [
+    "<i>c<sup>2</sup>Δ t<sup>2</sup>&lt;|Δ</i> <b><i>x</i></b> <i>|<sup>2</sup></i>",
+    "<i>c<sup>2</sup>Δ t<sup>2</sup>&gt;|Δ</i> <b><i>x</i></b> <i>|<sup>2</sup></i>",
+    "<i>Δ t=0</i> for every separation.",
+    "<i>c<sup>2</sup>Δ t<sup>2</sup>=|Δ</i> <b><i>x</i></b> <i>|<sup>2</sup></i>"
+   ]
+  },
+  {
+   "id": "MCQ-12",
+   "page": 8,
+   "prompt": "<p>Can a Lorentz boost change a spacelike interval into a timelike interval?</p>",
+   "choices": [
+    "Yes, for a sufficiently large subluminal boost.",
+    "Only if the events are lightlike.",
+    "Yes, whenever the events are simultaneous.",
+    "No, because the interval's sign is invariant."
+   ]
+  },
+  {
+   "id": "MCQ-13",
+   "page": 8,
+   "prompt": "<p>At a reaction threshold, what is special in the center-of-momentum frame?</p>",
+   "choices": [
+    "Initial momentum is not conserved.",
+    "Every final particle is at rest in the laboratory.",
+    "Final products have no relative kinetic energy.",
+    "All rest masses vanish."
+   ]
+  },
+  {
+   "id": "MCQ-14",
+   "page": 8,
+   "prompt": "<p>Why is invariant mass of a system not always the sum of individual rest masses?</p>",
+   "choices": [
+    "It also includes internal kinetic and interaction energy.",
+    "Momentum cannot be added.",
+    "The system has no center-of-momentum frame.",
+    "Rest mass is never invariant."
+   ]
+  },
+  {
+   "id": "MCQ-15",
+   "page": 9,
+   "prompt": "<p>What beam kinetic energy threshold does the proton-antiproton example give?</p>",
+   "choices": [
+    "<i>6m<sub>p</sub>c<sup>2</sup></i>",
+    "<i>7m<sub>p</sub>c<sup>2</sup></i>",
+    "<i>2m<sub>p</sub>c<sup>2</sup></i>",
+    "<i>4m<sub>p</sub>c<sup>2</sup></i>"
+   ]
+  },
+  {
+   "id": "MCQ-16",
+   "page": 9,
+   "prompt": "<p>What is the safest way to compare formulas using opposite metric signatures?</p>",
+   "choices": [
+    "Ignore signs because observables are positive.",
+    "Expand every contraction into components and change all signs consistently.",
+    "Keep the mass-shell sign but change only the interval sign.",
+    "Use Euclidean dot products for derivatives only."
+   ]
+  },
+  {
+   "id": "MCQ-17",
+   "page": 9,
+   "prompt": "<p>Which raised four-gradient matches signature <i>+---</i>?</p>",
+   "choices": [
+    "<i>∂<sup>μ</sup>=(0,-</i> ∇ <i>)</i>",
+    "<i>∂<sup>μ</sup>=(c<sup>−1</sup>∂<sub>t</sub>,-</i> ∇ <i>)</i>",
+    "<i>∂<sup>μ</sup>=(c<sup>−1</sup>∂<sub>t</sub>,</i> ∇ <i>)</i>",
+    "<i>∂<sup>μ</sup>=(∂<sub>t</sub>,</i> ∇ <i>/c)</i>"
+   ]
+  },
+  {
+   "id": "MCQ-18",
+   "page": 9,
+   "prompt": "<p>What does <i>∂<sub>μ</sub> J<sup>μ</sup>=0</i> express?</p>",
+   "choices": [
+    "The Lorenz gauge condition.",
+    "The vacuum wave equation.",
+    "Local charge conservation.",
+    "Zero charge density in every frame."
+   ]
+  },
+  {
+   "id": "MCQ-19",
+   "page": 9,
+   "prompt": "<p>For <i>J<sup>μ</sup>=(cρ,</i> <b><i>J</i></b> <i>)</i>, what is the time term in <i>∂<sub>μ</sub> J<sup>μ</sup></i>?</p>",
+   "choices": [
+    "<i>c<sup>2</sup>∂ρ/∂ t</i>",
+    "<i>ρ/c</i>",
+    "∇ <i>ρ</i>",
+    "<i>∂ρ/∂ t</i>"
+   ]
+  },
+  {
+   "id": "MCQ-20",
+   "page": 10,
+   "prompt": "<p>What is the d'Alembertian in the convention used here?</p>",
+   "choices": [
+    "<i>D=</i> ∇ <i>×</i> ∇",
+    "<i>D=c<sup>−2</sup>∂<sub>t</sub><sup>2</sup>-</i> ∇ <i><sup>2</sup></i>",
+    "<i>D=c<sup>−1</sup>∂<sub>t</sub>-</i> ∇",
+    "<i>D=c<sup>−2</sup>∂<sub>t</sub><sup>2</sup>+</i> ∇ <i><sup>2</sup></i>"
+   ]
+  },
+  {
+   "id": "MCQ-21",
+   "page": 10,
+   "prompt": "<p>Why can two books print opposite signs for the d'Alembertian?</p>",
+   "choices": [
+    "The Laplacian changes under rotations.",
+    "Time has different units in the books.",
+    "They define the operator or metric with opposite overall sign.",
+    "One book must violate relativity."
+   ]
+  },
+  {
+   "id": "MCQ-22",
+   "page": 10,
+   "prompt": "<p>What is <i>D e<sup>i(</sup></i> <b><i><sup>k</sup></i></b> <i><sup>·</sup></i> <b><i><sup>x</sup></i></b> <i><sup>−ω t)</sup></i>?</p>",
+   "choices": [
+    "<i>(-ω<sup>2</sup>/c<sup>2</sup>+k<sup>2</sup>)e<sup>i(</sup></i> <b><i><sup>k</sup></i></b> <i><sup>·</sup></i> <b><i><sup>x</sup></i></b> <i><sup>−ω t)</sup></i>",
+    "Zero for every frequency and wave number.",
+    "<i>(-ω<sup>2</sup>/c<sup>2</sup>-k<sup>2</sup>)e<sup>i(...)</sup></i>",
+    "<i>(ω/c+k)e<sup>i(...)</sup></i>"
+   ]
+  },
+  {
+   "id": "MCQ-23",
+   "page": 10,
+   "prompt": "<p>What does four-dimensional notation not determine by itself?</p>",
+   "choices": [
+    "Whether continuity is scalar.",
+    "The dimensions of <i>c</i>.",
+    "Initial and boundary conditions selecting a physical solution.",
+    "How quantities transform."
+   ]
+  },
+  {
+   "id": "MCQ-24",
+   "page": 10,
+   "prompt": "<p>Which is the SI-compatible four-current used here?</p>",
+   "choices": [
+    "<i>J<sup>μ</sup>=(ρ,</i> <b><i>J</i></b> <i>)</i>",
+    "<i>J<sup>μ</sup>=(c,ρ</i> <b><i>J</i></b> <i>)</i>",
+    "<i>J<sup>μ</sup>=(0,</i> <b><i>J</i></b> <i>)</i> always",
+    "<i>J<sup>μ</sup>=(cρ,</i> <b><i>J</i></b> <i>)</i>"
+   ]
+  },
+  {
+   "id": "MCQ-25",
+   "page": 11,
+   "prompt": "<p>Which is the four-potential convention used here?</p>",
+   "choices": [
+    "<i>A<sup>μ</sup>=(φ/c,</i> <b><i>A</i></b> <i>)</i>",
+    "<i>A<sup>μ</sup>=(cφ,</i> <b><i>A</i></b> <i>/c)</i>",
+    "<i>A<sup>μ</sup>=(φ,</i> <b><i>A</i></b> <i>)</i> in SI without qualification",
+    "<i>A<sup>μ</sup>=(φ,</i> <b><i>E</i></b> <i>)</i>"
+   ]
+  },
+  {
+   "id": "MCQ-26",
+   "page": 11,
+   "prompt": "<p>Which field definitions follow from the potentials?</p>",
+   "choices": [
+    "<b><i>E</i></b> <i>=-∂<sub>t</sub>φ</i> and <b><i>B</i></b> <i>=∂<sub>t</sub></i> <b><i>A</i></b>",
+    "<b><i>E</i></b> <i>=-</i> ∇ <i>φ-∂<sub>t</sub></i> <b><i>A</i></b> and <b><i>B</i></b> <i>=</i> ∇ <i>×</i> <b><i>A</i></b>",
+    "<b><i>E</i></b> <i>=</i> <b><i>A</i></b> and <b><i>B</i></b> <i>=φ</i>",
+    "<b><i>E</i></b> <i>=</i> ∇ <i>φ</i> and <b><i>B</i></b> <i>=</i> ∇ <i>·</i> <b><i>A</i></b>"
+   ]
+  },
+  {
+   "id": "MCQ-27",
+   "page": 11,
+   "prompt": "<p>What does a gauge transformation change?</p>",
+   "choices": [
+    "It always sets every potential component to zero.",
+    "It changes measured charge.",
+    "The potentials but not the electric and magnetic fields.",
+    "It changes the Lorentz interval."
+   ]
+  },
+  {
+   "id": "MCQ-28",
+   "page": 11,
+   "prompt": "<p>What is the Lorenz condition in SI?</p>",
+   "choices": [
+    "<i>∂<sub>t</sub>φ-c<sup>2</sup></i> ∇ <i>·</i> <b><i>A</i></b> <i>=0</i>",
+    "<i>c<sup>−2</sup>∂<sub>t</sub>φ+</i> ∇ <i>·</i> <b><i>A</i></b> <i>=0</i>",
+    "<i>ρ+</i> ∇ <i>·</i> <b><i>J</i></b> <i>=0</i>",
+    "∇ <i>×</i> <b><i>A</i></b> <i>=0</i>"
+   ]
+  },
+  {
+   "id": "MCQ-29",
+   "page": 11,
+   "prompt": "<p>Why is the Lorenz condition especially useful?</p>",
+   "choices": [
+    "It removes every homogeneous solution.",
+    "It makes potentials directly measurable.",
+    "It permits nonconserved sources.",
+    "It is Lorentz invariant and decouples the potential wave equations."
+   ]
+  },
+  {
+   "id": "MCQ-30",
+   "page": 12,
+   "prompt": "<p>With <i>D=c<sup>−2</sup>∂<sub>t</sub><sup>2</sup>-</i> ∇ <i><sup>2</sup></i>, what is the Lorenz-gauge potential equation?</p>",
+   "choices": [
+    "<i>A<sup>μ</sup>=μ<sub>0</sub>D J<sup>μ</sup></i>",
+    "<i>D A<sup>μ</sup>=0</i> even inside sources",
+    "∇ <i>· A<sup>μ</sup>=ρ</i>",
+    "<i>D A<sup>μ</sup>=μ<sub>0</sub>J<sup>μ</sup></i>"
+   ]
+  },
+  {
+   "id": "MCQ-31",
+   "page": 12,
+   "prompt": "<p>What compatibility condition follows by taking the divergence of the potential equation in Lorenz gauge?</p>",
+   "choices": [
+    "<i>∂<sub>μ</sub> J<sup>μ</sup>=0</i>",
+    "<i>D=0</i> as an operator",
+    "<i>J<sup>μ</sup>=0</i> component by component",
+    "<i>φ=0</i> in every frame"
+   ]
+  },
+  {
+   "id": "MCQ-32",
+   "page": 12,
+   "prompt": "<p>What condition must residual gauge function <i>χ</i> satisfy in Lorenz gauge?</p>",
+   "choices": [
+    "∇ <i>χ=</i> <b><i>E</i></b>",
+    "<i>χ=0</i> only",
+    "<i>Dχ=0</i>",
+    "<i>∂<sub>t</sub>χ=ρ</i>"
+   ]
+  },
+  {
+   "id": "MCQ-33",
+   "page": 12,
+   "prompt": "<p>Does the sourced wave equation alone select retarded potentials?</p>",
+   "choices": [
+    "Yes, because <i>D</i> contains time derivatives.",
+    "Yes, because charge is positive.",
+    "No; causal initial and radiation boundary conditions do.",
+    "No, because Maxwell theory has no causal solutions."
+   ]
+  },
+  {
+   "id": "MCQ-34",
+   "page": 12,
+   "prompt": "<p>In the rest frame of a point charge, what is its vector potential?</p>",
+   "choices": [
+    "It is infinite everywhere.",
+    "<b><i>A</i></b> <i>'=</i> <b><i>0</i></b>",
+    "<b><i>A</i></b> <i>'=</i> ∇ <i>φ'</i>",
+    "<b><i>A</i></b> <i>'=</i> <b><i>v</i></b> <i>φ'/c<sup>2</sup></i>"
+   ]
+  },
+  {
+   "id": "MCQ-35",
+   "page": 13,
+   "prompt": "<p>For a uniformly moving charge, what relation holds between laboratory potentials?</p>",
+   "choices": [
+    "<b><i>A</i></b> <i>=</i> <b><i>v</i></b> <i>φ/c<sup>2</sup></i>",
+    "<b><i>A</i></b> <i>=</i> <b><i>v</i></b> <i>×</i> ∇ <i>φ</i>",
+    "<b><i>A</i></b> <i>=</i> <b><i>0</i></b> in every frame",
+    "<b><i>A</i></b> <i>=c<sup>2</sup></i> <b><i>v</i></b> <i>φ</i>"
+   ]
+  },
+  {
+   "id": "MCQ-36",
+   "page": 13,
+   "prompt": "<p>For motion along <i>x</i>, what is <i>r'<sup>2</sup></i> at the same event?</p>",
+   "choices": [
+    "<i>x<sup>2</sup>+y<sup>2</sup>+z<sup>2</sup>-v<sup>2</sup>t<sup>2</sup></i>",
+    "<i>γ<sup>2</sup>(x-vt)<sup>2</sup>+y<sup>2</sup>+z<sup>2</sup></i>",
+    "<i>(x-vt)<sup>2</sup>+γ<sup>2</sup>(y<sup>2</sup>+z<sup>2</sup>)</i>",
+    "<i>γ<sup>2</sup>(x<sup>2</sup>+y<sup>2</sup>+z<sup>2</sup>)</i>"
+   ]
+  },
+  {
+   "id": "MCQ-37",
+   "page": 13,
+   "prompt": "<p>Which term must be included with <i>-</i> ∇ <i>φ</i> to obtain the electric field of a moving charge?</p>",
+   "choices": [
+    "<i>-∂</i> <b><i>A</i></b> <i>/∂ t</i>",
+    "<b><i>v</i></b> <i>/c</i>",
+    "<i>∂ρ/∂ t</i>",
+    "<i>+</i> ∇ <i>×</i> <b><i>A</i></b>"
+   ]
+  },
+  {
+   "id": "MCQ-38",
+   "page": 13,
+   "prompt": "<p>Why can the uniform-motion field be written relative to the present charge position?</p>",
+   "choices": [
+    "Because retarded potentials are a gauge error.",
+    "The fixed straight trajectory lets retarded variables be eliminated exactly.",
+    "Because relativity permits infinite signal speed.",
+    "Because the charge has no past position."
+   ]
+  },
+  {
+   "id": "MCQ-39",
+   "page": 13,
+   "prompt": "<p>What happens to the boosted potentials as <i>v→0</i>?</p>",
+   "choices": [
+    "They reduce to Coulomb scalar potential with vanishing vector potential.",
+    "Both potentials diverge.",
+    "The vector potential becomes larger than the scalar potential.",
+    "The scalar potential vanishes."
+   ]
+  },
+  {
+   "id": "MCQ-40",
+   "page": 14,
+   "prompt": "<p>What changes under a gauge transformation of the moving-charge potentials?</p>",
+   "choices": [
+    "The spacetime interval.",
+    "The measured Lorentz force.",
+    "Their displayed values, while the derived fields remain fixed.",
+    "The charge trajectory."
+   ]
+  },
+  {
+   "id": "MCQ-41",
+   "page": 14,
+   "prompt": "<p>What does Lorentz covariance mean for Maxwell equations?</p>",
+   "choices": [
+    "Transformed fields and sources satisfy equations of the same form.",
+    "Only the rest frame has valid equations.",
+    "Boundary conditions transform into no conditions.",
+    "Every observer measures identical field components."
+   ]
+  },
+  {
+   "id": "MCQ-42",
+   "page": 14,
+   "prompt": "<p>Why do <b><i>E</i></b> and <b><i>B</i></b> not each become a four-vector by adding one component?</p>",
+   "choices": [
+    "Four-vectors are forbidden in electromagnetism.",
+    "They have no transformation laws.",
+    "Together they occupy the six independent components of an antisymmetric tensor.",
+    "Each already has four spatial components."
+   ]
+  },
+  {
+   "id": "MCQ-43",
+   "page": 14,
+   "prompt": "<p>How many independent entries has an antisymmetric four-by-four tensor?</p>",
+   "choices": [
+    "Eight.",
+    "Six.",
+    "Sixteen.",
+    "Four."
+   ]
+  },
+  {
+   "id": "MCQ-44",
+   "page": 14,
+   "prompt": "<p>What is <i>F<sup>μν</sup></i> in terms of four-potential?</p>",
+   "choices": [
+    "<i>F<sup>μν</sup>=∂<sup>μ</sup> A<sup>ν</sup>-∂<sup>ν</sup> A<sup>μ</sup></i>",
+    "<i>F<sup>μν</sup>=A<sup>μ</sup> A<sup>ν</sup></i>",
+    "<i>F<sup>μν</sup>=∂<sup>μ</sup> A<sup>ν</sup>+∂<sup>ν</sup> A<sup>μ</sup></i>",
+    "<i>F<sup>μν</sup>=∂<sub>α</sub> J<sup>α</sup></i>"
+   ]
+  },
+  {
+   "id": "MCQ-45",
+   "page": 15,
+   "prompt": "<p>Which compact equation contains sourced Maxwell laws?</p>",
+   "choices": [
+    "<i>∂<sub>ν</sub> J<sup>ν</sup>=F<sup>μν</sup></i>",
+    "<i>F<sup>μν</sup>=μ<sub>0</sub>∂<sub>μ</sub> J<sup>ν</sup></i>",
+    "<i>∂<sub>μ</sub> F<sup>μν</sup>=μ<sub>0</sub>J<sup>ν</sup></i>",
+    "<i>∂<sub>μ</sub> F<sup>μν</sup>=0</i> even with charge"
+   ]
+  },
+  {
+   "id": "MCQ-46",
+   "page": 15,
+   "prompt": "<p>What remains necessary after writing Maxwell equations covariantly?</p>",
+   "choices": [
+    "A preferred ether frame.",
+    "Nothing; notation uniquely fixes every solution.",
+    "Dropping all gauge conditions.",
+    "Consistent sources, initial data, boundary conditions, and observable checks."
+   ]
+  },
+  {
+   "id": "MCQ-47",
+   "page": 15,
+   "prompt": "<p>Which quantity is frame dependent?</p>",
+   "choices": [
+    "Rest mass of an isolated particle.",
+    "Spacetime interval.",
+    "The separation into electric and magnetic field components.",
+    "Charge-continuity truth value."
+   ]
+  },
+  {
+   "id": "MCQ-48",
+   "page": 15,
+   "prompt": "<p>Which statement about charge is correct in this framework?</p>",
+   "choices": [
+    "Charge changes sign under every boost.",
+    "Current density is always zero.",
+    "Charge density is invariant point by point.",
+    "Total electric charge is invariant while density and current components mix."
+   ]
+  },
+  {
+   "id": "MCQ-49",
+   "page": 15,
+   "prompt": "<p>Why is a rest-frame check valuable?</p>",
+   "choices": [
+    "It reduces four-vector invariants to familiar physical quantities.",
+    "It makes every spatial component invariant.",
+    "It proves all systems have a rest frame.",
+    "It eliminates the need for transformation laws."
+   ]
+  },
+  {
+   "id": "MCQ-50",
+   "page": 16,
+   "prompt": "<p>What is the correct response when <i>c=1</i> notation seems dimensionally ambiguous?</p>",
+   "choices": [
+    "Assume all physical quantities are dimensionless.",
+    "Restore <i>c</i> so every sum and four-vector component has consistent units.",
+    "Insert <i>c</i> randomly until a number looks plausible.",
+    "Discard relativity for SI problems."
+   ]
+  },
+  {
+   "id": "FRQ-01",
+   "page": 16,
+   "title": "Lorentz boost and interval audit",
+   "prompt": "<p><b>(a) (3 points)</b> Transform an event <i>(ct,x,y,z)</i> under an <i>x</i>-boost.</p><p><b>(b) (3 points)</b> Prove directly that the <i>ct,x</i> contribution to the interval is unchanged.</p><p><b>(c) (3 points)</b> Classify a supplied positive, zero, or negative interval and state one operational consequence.</p><p><b>(d) (3 points)</b> Explain what data an observer must transform besides the coordinates when comparing a physical experiment.</p>"
+  },
+  {
+   "id": "FRQ-02",
+   "page": 16,
+   "title": "Four-velocity from proper time",
+   "prompt": "<p><b>(a) (3 points)</b> Derive <i>dτ=dt/γ</i> for a massive particle.</p><p><b>(b) (3 points)</b> Obtain all components of four-velocity.</p><p><b>(c) (3 points)</b> Verify its invariant normalization.</p><p><b>(d) (3 points)</b> Relate four-velocity to an accelerometer or clock measurement and state the photon caveat.</p>"
+  },
+  {
+   "id": "FRQ-03",
+   "page": 16,
+   "title": "Four-momentum and mass shell",
+   "prompt": "<p><b>(a) (3 points)</b> Construct four-momentum from four-velocity.</p><p><b>(b) (3 points)</b> Derive the mass-shell invariant.</p><p><b>(c) (3 points)</b> Take nonrelativistic and massless limits.</p><p><b>(d) (3 points)</b> Explain why energy and momentum must be conserved together.</p>"
+  },
+  {
+   "id": "FRQ-04",
+   "page": 17,
+   "title": "Timelike, null, and spacelike data",
+   "prompt": "<p><b>(a) (3 points)</b> Compute the interval for two events.</p><p><b>(b) (3 points)</b> Find a frame in which timelike-separated events share a place or spacelike-separated events share a time.</p><p><b>(c) (3 points)</b> Explain why no subluminal signal joins spacelike events.</p><p><b>(d) (3 points)</b> Discuss which temporal orderings are invariant.</p>"
+  },
+  {
+   "id": "FRQ-05",
+   "page": 17,
+   "title": "Fixed-target production threshold",
+   "prompt": "<p><b>(a) (3 points)</b> Write initial and final total four-momenta for proton-antiproton production.</p><p><b>(b) (3 points)</b> State the threshold condition in the center-of-momentum frame.</p><p><b>(c) (3 points)</b> Use the invariant square to find laboratory beam total and kinetic energy.</p><p><b>(d) (3 points)</b> Compare qualitatively with a symmetric collider.</p>"
+  },
+  {
+   "id": "FRQ-06",
+   "page": 17,
+   "title": "Two-photon system invariant mass",
+   "prompt": "<p><b>(a) (3 points)</b> Add the four-momenta of two photons moving in the same direction.</p><p><b>(b) (3 points)</b> Repeat for equal-energy photons moving oppositely.</p><p><b>(c) (3 points)</b> Interpret the two system invariant masses.</p><p><b>(d) (3 points)</b> Design a detector-level measurement of the second case.</p>"
+  },
+  {
+   "id": "FRQ-07",
+   "page": 17,
+   "title": "Four-gradient from an invariant differential",
+   "prompt": "<p><b>(a) (3 points)</b> Write <i>dΦ</i> for a Lorentz scalar field.</p><p><b>(b) (3 points)</b> Identify lower and raised derivative components.</p><p><b>(c) (3 points)</b> Explain the metric signs.</p><p><b>(d) (3 points)</b> Apply the construction to a simple scalar wave.</p>"
+  },
+  {
+   "id": "FRQ-08",
+   "page": 17,
+   "title": "Charge continuity as a scalar",
+   "prompt": "<p><b>(a) (3 points)</b> Define the four-current with SI units.</p><p><b>(b) (3 points)</b> Expand its four-divergence.</p><p><b>(c) (3 points)</b> Integrate the result over a fixed volume.</p><p><b>(d) (3 points)</b> Explain why an arbitrary source pair may be inadmissible.</p>"
+  },
+  {
+   "id": "FRQ-09",
+   "page": 18,
+   "title": "D'Alembertian convention audit",
+   "prompt": "<p><b>(a) (3 points)</b> Define the wave operator for <i>+---</i>.</p><p><b>(b) (3 points)</b> Apply it to a plane wave.</p><p><b>(c) (3 points)</b> Recover the lightlike dispersion relation.</p><p><b>(d) (3 points)</b> Translate the equation to the opposite-sign convention.</p>"
+  },
+  {
+   "id": "FRQ-10",
+   "page": 18,
+   "title": "Lorenz gauge and residual freedom",
+   "prompt": "<p><b>(a) (3 points)</b> Write the gauge transformation of scalar and vector potentials.</p><p><b>(b) (3 points)</b> Show fields are unchanged.</p><p><b>(c) (3 points)</b> Derive the Lorenz condition in SI.</p><p><b>(d) (3 points)</b> Find the residual-gauge condition.</p>"
+  },
+  {
+   "id": "FRQ-11",
+   "page": 18,
+   "title": "Potential wave equations and source compatibility",
+   "prompt": "<p><b>(a) (3 points)</b> State the covariant Lorenz-gauge equation.</p><p><b>(b) (3 points)</b> Expand its scalar and vector components.</p><p><b>(c) (3 points)</b> Take its four-divergence.</p><p><b>(d) (3 points)</b> Explain the roles of Green function and boundary data.</p>"
+  },
+  {
+   "id": "FRQ-12",
+   "page": 18,
+   "title": "Boosting a Coulomb four-potential",
+   "prompt": "<p><b>(a) (3 points)</b> Write the rest-frame point-charge potentials.</p><p><b>(b) (3 points)</b> Apply an inverse boost to obtain lab <i>φ</i> and <i>A<sub>x</sub></i>.</p><p><b>(c) (3 points)</b> Express <i>r'</i> in lab coordinates.</p><p><b>(d) (3 points)</b> Check the low-speed and dimensional limits.</p>"
+  },
+  {
+   "id": "FRQ-13",
+   "page": 18,
+   "title": "Electric field from moving potentials",
+   "prompt": "<p><b>(a) (3 points)</b> Use <b><i>E</i></b> <i>=-</i> ∇ <i>φ-∂<sub>t</sub></i> <b><i>A</i></b> to identify both contributions.</p><p><b>(b) (3 points)</b> Explain why dropping the vector-potential term is wrong.</p><p><b>(c) (3 points)</b> Obtain the magnetic relation for constant velocity.</p><p><b>(d) (3 points)</b> State the domain and causality caveat.</p>"
+  },
+  {
+   "id": "FRQ-14",
+   "page": 19,
+   "title": "Gauge-invariant field tensor",
+   "prompt": "<p><b>(a) (3 points)</b> Define <i>F<sup>μν</sup></i>.</p><p><b>(b) (3 points)</b> Prove antisymmetry and count independent components.</p><p><b>(c) (3 points)</b> Show gauge invariance.</p><p><b>(d) (3 points)</b> Explain how its components organize <b><i>E</i></b> <i>,</i> <b><i>B</i></b>.</p>"
+  },
+  {
+   "id": "FRQ-15",
+   "page": 19,
+   "title": "Covariant sourced Maxwell equation",
+   "prompt": "<p><b>(a) (3 points)</b> State the compact sourced field equation.</p><p><b>(b) (3 points)</b> Explain how its components contain Gauss and Ampere-Maxwell laws.</p><p><b>(c) (3 points)</b> Take a divergence to derive continuity.</p><p><b>(d) (3 points)</b> List the independent checks needed after solving it.</p>"
+  },
+  {
+   "id": "FRQ-16",
+   "page": 19,
+   "title": "Homogeneous Maxwell identity",
+   "prompt": "<p><b>(a) (3 points)</b> Start from <i>F<sup>μν</sup></i> defined by a potential.</p><p><b>(b) (3 points)</b> Form the cyclic derivative identity.</p><p><b>(c) (3 points)</b> Relate it to magnetic Gauss and Faraday laws.</p><p><b>(d) (3 points)</b> Discuss topology and singularities.</p>"
+  },
+  {
+   "id": "FRQ-17",
+   "page": 19,
+   "title": "Frame-dependent electric-magnetic split",
+   "prompt": "<p><b>(a) (3 points)</b> Explain why <b><i>E</i></b> and <b><i>B</i></b> are not separate four-vectors.</p><p><b>(b) (3 points)</b> Use tensor component counting.</p><p><b>(c) (3 points)</b> Describe a boosted pure-electric configuration qualitatively.</p><p><b>(d) (3 points)</b> Identify quantities expected to remain invariant.</p>"
+  },
+  {
+   "id": "FRQ-18",
+   "page": 19,
+   "title": "Natural units and dimensional restoration",
+   "prompt": "<p><b>(a) (3 points)</b> Rewrite one boost and one momentum equation with <i>c=1</i>.</p><p><b>(b) (3 points)</b> Restore <i>c</i> using component units.</p><p><b>(c) (3 points)</b> Check a potential four-vector convention.</p><p><b>(d) (3 points)</b> Explain why random insertion of <i>c</i> is unsafe.</p>"
+  },
+  {
+   "id": "FRQ-19",
+   "page": 20,
+   "title": "Covariance versus solution selection",
+   "prompt": "<p><b>(a) (3 points)</b> Define Lorentz covariance operationally.</p><p><b>(b) (3 points)</b> Give two different solutions of the same covariant wave equation.</p><p><b>(c) (3 points)</b> Explain how causal preparation selects one.</p><p><b>(d) (3 points)</b> Describe a two-frame experimental audit.</p>"
+  },
+  {
+   "id": "FRQ-20",
+   "page": 20,
+   "title": "Comprehensive relativistic electrodynamics audit",
+   "prompt": "<p><b>(a) (3 points)</b> Given a proposed compact equation, classify every quantity and index.</p><p><b>(b) (3 points)</b> Check signs, units, and a simple-frame limit.</p><p><b>(c) (3 points)</b> Check source, gauge, and boundary compatibility.</p><p><b>(d) (3 points)</b> Propose one observable test and one numerical residual.</p>"
+  }
+ ]
+});

@@ -1,0 +1,674 @@
+Feynman.add('3-14', 'practice', {
+ "questions": [
+  {
+   "id": "MCQ-01",
+   "page": 4,
+   "prompt": "<p>Why does a completely filled band have zero net current in equilibrium?</p>",
+   "choices": [
+    "Every electron in a full band is spatially fixed to one atom and has exactly zero band velocity.",
+    "Occupied states with opposite velocities cancel, and no nearby unoccupied states accept a small shift.",
+    "The filled band contains no electrons and therefore no charge.",
+    "All occupied states have the same velocity but opposite charge."
+   ]
+  },
+  {
+   "id": "MCQ-02",
+   "page": 4,
+   "prompt": "<p>What is a conduction-band electron?</p>",
+   "choices": [
+    "A missing valence state with positive effective charge.",
+    "An occupied state in a band that is otherwise nearly empty.",
+    "A fixed ionized donor that cannot move through the lattice.",
+    "Every electron in a completely filled core band."
+   ]
+  },
+  {
+   "id": "MCQ-03",
+   "page": 4,
+   "prompt": "<p>What is the two-carrier conductivity in the low-field model?</p>",
+   "choices": [
+    "<i>σ=e(nμ<sub>n</sub>+pμ<sub>p</sub>)</i>",
+    "The difference <i>e(nμ<sub>n</sub>-pμ<sub>p</sub>)</i>, which can make conductivity negative",
+    "<i>σ=n+p</i> without charge or mobility",
+    "<i>σ=e/(nμ<sub>n</sub>+pμ<sub>p</sub>)</i>"
+   ]
+  },
+  {
+   "id": "MCQ-04",
+   "page": 4,
+   "prompt": "<p>What does mobility equal in the simple relaxation-time model?</p>",
+   "choices": [
+    "The inverse expression <i>m<sup>*</sup>/(|q|τ)</i>, which is resistive rather than mobility-like",
+    "<i>μ=|q|τ/m<sup>*</sup></i>",
+    "<i>μ=|q|m<sup>*</sup>τ</i>",
+    "<i>μ=τ/|q|</i>"
+   ]
+  },
+  {
+   "id": "MCQ-05",
+   "page": 5,
+   "prompt": "<p>What is the intrinsic relation between electron and hole densities?</p>",
+   "choices": [
+    "The electron density is always the atomic density while holes are absent.",
+    "Their signs require one density to be negative.",
+    "They are unrelated equilibrium variables.",
+    "They are equal because thermal excitation creates electron-hole pairs."
+   ]
+  },
+  {
+   "id": "MCQ-06",
+   "page": 5,
+   "prompt": "<p>What equilibrium product is fixed at one temperature?</p>",
+   "choices": [
+    "The sum <i>n+p=n<sub>i</sub><sup>2</sup></i>, which has inconsistent density units",
+    "<i>n/p=0</i>",
+    "<i>np=E<sub>g</sub></i>",
+    "<i>np=n<sub>i</sub><sup>2</sup></i>"
+   ]
+  },
+  {
+   "id": "MCQ-07",
+   "page": 5,
+   "prompt": "<p>What does an ionized donor supply?</p>",
+   "choices": [
+    "A mobile conduction electron and a fixed positive donor ion.",
+    "A mobile hole plus a fixed negative ion, which describes an acceptor.",
+    "Two mobile positrons.",
+    "No charge carriers or fixed charge."
+   ]
+  },
+  {
+   "id": "MCQ-08",
+   "page": 5,
+   "prompt": "<p>Which equation expresses bulk charge neutrality with ionized dopants?</p>",
+   "choices": [
+    "The unbalanced relation <i>n+p=N<sub>A</sub><sup>−</sup>+N<sub>D</sub><sup>+</sup></i>, which ignores charge signs",
+    "<i>n-p=N<sub>A</sub><sup>−</sup>+N<sub>D</sub><sup>+</sup></i> for every convention",
+    "<i>n+N<sub>A</sub><sup>−</sup>=p+N<sub>D</sub><sup>+</sup></i>",
+    "<i>n=p</i> despite arbitrary doping"
+   ]
+  },
+  {
+   "id": "MCQ-09",
+   "page": 5,
+   "prompt": "<p>Is a uniform n-type semiconductor negatively charged overall?</p>",
+   "choices": [
+    "Yes; doping adds electrons without any compensating fixed ions.",
+    "No; ionized positive donors balance the excess mobile electrons.",
+    "No; it contains no electrons.",
+    "Only when a Hall field is zero."
+   ]
+  },
+  {
+   "id": "MCQ-10",
+   "page": 6,
+   "prompt": "<p>What balances the magnetic Hall force in steady state?</p>",
+   "choices": [
+    "A second longitudinal current with no transverse field.",
+    "The band gap increasing until carriers stop.",
+    "A global phase of the crystal wavefunction.",
+    "A transverse electric Hall field created by surface charge."
+   ]
+  },
+  {
+   "id": "MCQ-11",
+   "page": 6,
+   "prompt": "<p>What is the one-carrier Hall coefficient?</p>",
+   "choices": [
+    "The mobility-only value <i>R<sub>H</sub>=qμ</i>, which does not give inverse density",
+    "<i>R<sub>H</sub>=qN</i>",
+    "<i>R<sub>H</sub>=NB</i>",
+    "<i>R<sub>H</sub>=1/(qN)</i>"
+   ]
+  },
+  {
+   "id": "MCQ-12",
+   "page": 6,
+   "prompt": "<p>Why can conductivity alone not determine carrier density?</p>",
+   "choices": [
+    "Conductivity is independent of every carrier property.",
+    "It directly equals the signed carrier density in SI units.",
+    "It measures the product of density and mobility contributions.",
+    "Mobility is always a universal constant."
+   ]
+  },
+  {
+   "id": "MCQ-13",
+   "page": 6,
+   "prompt": "<p>What initially drives carriers across a newly formed p-n junction?</p>",
+   "choices": [
+    "A pre-existing external battery that is required before contact.",
+    "A magnetic Hall force with no magnetic field.",
+    "Diffusion down majority-carrier concentration gradients.",
+    "Attraction to neutral atoms only."
+   ]
+  },
+  {
+   "id": "MCQ-14",
+   "page": 6,
+   "prompt": "<p>Which fixed charges remain in the depletion region?</p>",
+   "choices": [
+    "Negative acceptor ions on the p side and positive donor ions on the n side.",
+    "Positive acceptors on p and negative donors on n, reversing both ionization signs.",
+    "Only mobile electrons and holes at their equilibrium bulk densities.",
+    "No charge of any kind."
+   ]
+  },
+  {
+   "id": "MCQ-15",
+   "page": 7,
+   "prompt": "<p>What equilibrium condition holds across an ideal junction?</p>",
+   "choices": [
+    "Zero drift current and zero diffusion current separately everywhere.",
+    "Equal electron and hole density on both sides despite doping.",
+    "One electrochemical potential and zero net current.",
+    "A continuously increasing electrochemical potential."
+   ]
+  },
+  {
+   "id": "MCQ-16",
+   "page": 7,
+   "prompt": "<p>Which relation partitions abrupt-junction depletion widths?</p>",
+   "choices": [
+    "<i>N<sub>A</sub>x<sub>p</sub>=N<sub>D</sub>x<sub>n</sub></i>",
+    "The equal-width rule <i>x<sub>p</sub>=x<sub>n</sub></i> for all unequal dopings",
+    "<i>N<sub>A</sub>+N<sub>D</sub>=x<sub>p</sub>+x<sub>n</sub></i>",
+    "<i>N<sub>A</sub>x<sub>n</sub>=N<sub>D</sub>x<sub>p</sub>=0</i>"
+   ]
+  },
+  {
+   "id": "MCQ-17",
+   "page": 7,
+   "prompt": "<p>What does forward bias do to an ideal p-n barrier?</p>",
+   "choices": [
+    "It lowers the barrier and increases minority-carrier injection.",
+    "It raises the barrier and suppresses both carrier injections.",
+    "It removes all dopant ions permanently.",
+    "It reverses the material's band gap sign."
+   ]
+  },
+  {
+   "id": "MCQ-18",
+   "page": 7,
+   "prompt": "<p>What is the ideal diode current law in the chosen forward convention?</p>",
+   "choices": [
+    "The symmetric ohmic law <i>I=V/I<sub>s</sub></i> at every voltage",
+    "<i>I=I<sub>s</sub>[e<sup>eV/(kT)</sup>-1]</i>",
+    "<i>I=I<sub>s</sub>e<sup>−eV/(kT)</sup></i> without equilibrium subtraction",
+    "<i>I=I<sub>s</sub>(eV/kT)</i> for all biases"
+   ]
+  },
+  {
+   "id": "MCQ-19",
+   "page": 7,
+   "prompt": "<p>What is the moderate reverse-bias limit of the ideal diode current?</p>",
+   "choices": [
+    "A positive exponential current much larger than <i>I<sub>s</sub></i>",
+    "Exactly zero for every reverse voltage.",
+    "A current proportional to positive <i>V</i>.",
+    "<i>-I<sub>s</sub></i>"
+   ]
+  },
+  {
+   "id": "MCQ-20",
+   "page": 8,
+   "prompt": "<p>What is the diode thermal voltage scale?</p>",
+   "choices": [
+    "The reciprocal scale <i>e/(kT)</i>, which has inverse-voltage units",
+    "<i>E<sub>g</sub>/e</i> for every exponential slope",
+    "<i>kT</i> without dividing by charge",
+    "<i>kT/e</i>"
+   ]
+  },
+  {
+   "id": "MCQ-21",
+   "page": 8,
+   "prompt": "<p>In a pnp transistor, what majority carrier does the emitter inject into the base?</p>",
+   "choices": [
+    "Conduction electrons from an n-type emitter, which describes npn polarity.",
+    "Holes.",
+    "Fixed acceptor ions that physically drift through the base.",
+    "Neutral photons only."
+   ]
+  },
+  {
+   "id": "MCQ-22",
+   "page": 8,
+   "prompt": "<p>Why is the transistor base made thin?</p>",
+   "choices": [
+    "Every injected carrier should recombine in the base to maximize base current.",
+    "Most injected minority carriers should reach the collector before recombining.",
+    "The base must contain no electric potential.",
+    "A thick base makes <i>α=1</i>."
+   ]
+  },
+  {
+   "id": "MCQ-23",
+   "page": 8,
+   "prompt": "<p>Which terminal-current identity expresses charge conservation?</p>",
+   "choices": [
+    "The gain identity <i>I<sub>C</sub>=I<sub>E</sub>+I<sub>B</sub></i>, which double-counts base flow",
+    "<i>I<sub>B</sub>=I<sub>C</sub>+I<sub>E</sub></i>",
+    "<i>I<sub>E</sub>I<sub>C</sub>=I<sub>B</sub></i>",
+    "<i>I<sub>E</sub>=I<sub>C</sub>+I<sub>B</sub></i>"
+   ]
+  },
+  {
+   "id": "MCQ-24",
+   "page": 8,
+   "prompt": "<p>How are common-base and common-emitter gains related?</p>",
+   "choices": [
+    "The linear difference <i>β=1-α</i>, which becomes small rather than large",
+    "<i>β=α/(1-α)</i>",
+    "<i>β=α+1</i>",
+    "<i>β=1/α</i>"
+   ]
+  },
+  {
+   "id": "MCQ-25",
+   "page": 9,
+   "prompt": "<p>Where does a transistor's amplified output power originate?</p>",
+   "choices": [
+    "Creation of energy by each individual base carrier inside the junction.",
+    "The collector bias supply, whose current is controlled by the input.",
+    "The band gap acting as an unlimited internal battery.",
+    "Violation of terminal-current conservation."
+   ]
+  },
+  {
+   "id": "MCQ-26",
+   "page": 9,
+   "prompt": "<p>What changes when one valence-band electron is removed?</p>",
+   "choices": [
+    "The crystal gains a real positron from the vacuum.",
+    "Every remaining valence electron stops responding.",
+    "The missing contribution can be represented as a mobile positive hole.",
+    "The conduction band must become completely full."
+   ]
+  },
+  {
+   "id": "MCQ-27",
+   "page": 9,
+   "prompt": "<p>What is a valence-band hole?</p>",
+   "choices": [
+    "A missing electron state relative to an otherwise nearly full band.",
+    "A free positive elementary particle unrelated to band filling.",
+    "An additional conduction electron.",
+    "A literal empty cavity between atoms."
+   ]
+  },
+  {
+   "id": "MCQ-28",
+   "page": 9,
+   "prompt": "<p>If the hole density vanishes, what remains?</p>",
+   "choices": [
+    "<i>σ=epμ<sub>p</sub></i>",
+    "Zero conductivity for every n.",
+    "<i>σ=enμ<sub>n</sub></i>",
+    "<i>σ=n/e</i>"
+   ]
+  },
+  {
+   "id": "MCQ-29",
+   "page": 9,
+   "prompt": "<p>What happens to mobility if collision time increases at fixed mass?</p>",
+   "choices": [
+    "It decreases.",
+    "It changes sign.",
+    "It becomes independent of scattering.",
+    "It increases."
+   ]
+  },
+  {
+   "id": "MCQ-30",
+   "page": 10,
+   "prompt": "<p>How does intrinsic density depend qualitatively on increasing temperature?</p>",
+   "choices": [
+    "It falls exponentially for a positive gap.",
+    "It remains exactly fixed.",
+    "It rises strongly because excitation across the gap becomes more likely.",
+    "It becomes a voltage."
+   ]
+  },
+  {
+   "id": "MCQ-31",
+   "page": 10,
+   "prompt": "<p>If donor doping makes <i>n</i> much larger at fixed temperature, what happens to <i>p</i>?</p>",
+   "choices": [
+    "It decreases inversely so <i>np=n<sub>i</sub><sup>2</sup></i> remains fixed.",
+    "It increases by the same factor.",
+    "It is exactly zero.",
+    "It becomes a fixed-ion density."
+   ]
+  },
+  {
+   "id": "MCQ-32",
+   "page": 10,
+   "prompt": "<p>What does an ionized acceptor produce?</p>",
+   "choices": [
+    "A mobile electron and fixed positive ion.",
+    "A mobile hole and a fixed negative acceptor ion.",
+    "Only a neutral atom.",
+    "A filled conduction band."
+   ]
+  },
+  {
+   "id": "MCQ-33",
+   "page": 10,
+   "prompt": "<p>For fully ionized uncompensated n-type material with many donors, what is n approximately?</p>",
+   "choices": [
+    "The donor concentration.",
+    "The acceptor concentration, which is absent.",
+    "The square root of the band gap.",
+    "Exactly zero."
+   ]
+  },
+  {
+   "id": "MCQ-34",
+   "page": 10,
+   "prompt": "<p>What happens in compensated material containing donors and acceptors?</p>",
+   "choices": [
+    "The two dopant types always create two independent full bands.",
+    "Charge neutrality no longer applies.",
+    "Their net ionized difference helps set the majority density.",
+    "All carriers vanish at every temperature."
+   ]
+  },
+  {
+   "id": "MCQ-35",
+   "page": 11,
+   "prompt": "<p>What happens to Hall voltage if B reverses while current is fixed?</p>",
+   "choices": [
+    "It reverses sign.",
+    "It remains unchanged.",
+    "It doubles without reversing.",
+    "It vanishes for every material."
+   ]
+  },
+  {
+   "id": "MCQ-36",
+   "page": 11,
+   "prompt": "<p>What Hall-coefficient sign indicates electron-dominated transport?</p>",
+   "choices": [
+    "Negative.",
+    "Positive under the same declared geometry.",
+    "Always zero.",
+    "A sign independent of carrier charge."
+   ]
+  },
+  {
+   "id": "MCQ-37",
+   "page": 11,
+   "prompt": "<p>What can be combined with one-carrier Hall data to infer mobility?</p>",
+   "choices": [
+    "Only the sample color.",
+    "The band gap with no transport measurement.",
+    "A global voltage reference.",
+    "The measured longitudinal conductivity."
+   ]
+  },
+  {
+   "id": "MCQ-38",
+   "page": 11,
+   "prompt": "<p>What eventually opposes further majority diffusion at equilibrium?</p>",
+   "choices": [
+    "A complete disappearance of all carriers in both bulks.",
+    "An increasing lattice spacing.",
+    "A current supplied by an external wire.",
+    "The electric field of uncovered ionized dopants in the depletion region."
+   ]
+  },
+  {
+   "id": "MCQ-39",
+   "page": 11,
+   "prompt": "<p>Which direction does the built-in electric field point?</p>",
+   "choices": [
+    "From the positive n-side donors toward the negative p-side acceptors.",
+    "From negative acceptors to positive donors.",
+    "Along the junction plane only.",
+    "It has no direction."
+   ]
+  },
+  {
+   "id": "MCQ-40",
+   "page": 12,
+   "prompt": "<p>Can drift and diffusion currents each be nonzero at equilibrium?</p>",
+   "choices": [
+    "No; every microscopic carrier must stop moving.",
+    "Only if charge is not conserved.",
+    "Yes; they cancel in the net current.",
+    "Only in an external magnetic field."
+   ]
+  },
+  {
+   "id": "MCQ-41",
+   "page": 12,
+   "prompt": "<p>Which side receives more depletion width?</p>",
+   "choices": [
+    "The more heavily doped side always.",
+    "The more lightly doped side.",
+    "Both sides equally for every doping.",
+    "Neither side contains a field."
+   ]
+  },
+  {
+   "id": "MCQ-42",
+   "page": 12,
+   "prompt": "<p>What does moderate reverse bias do?</p>",
+   "choices": [
+    "It produces the same exponential positive current as forward bias.",
+    "It makes current exactly infinite.",
+    "It fills both bands completely.",
+    "It raises the barrier and leaves a small reverse saturation current."
+   ]
+  },
+  {
+   "id": "MCQ-43",
+   "page": 12,
+   "prompt": "<p>What current does the ideal law give at <i>V=0</i>?</p>",
+   "choices": [
+    "<i>I<sub>s</sub></i>",
+    "<i>-I<sub>s</sub></i>",
+    "Zero.",
+    "An undefined value."
+   ]
+  },
+  {
+   "id": "MCQ-44",
+   "page": 12,
+   "prompt": "<p>Does the ideal reverse limit describe avalanche breakdown?</p>",
+   "choices": [
+    "Yes; <i>-I<sub>s</sub></i> is infinite breakdown current.",
+    "Yes; every negative voltage causes avalanche.",
+    "No; breakdown is outside the moderate-bias ideal law.",
+    "No; because reverse current is forbidden."
+   ]
+  },
+  {
+   "id": "MCQ-45",
+   "page": 13,
+   "prompt": "<p>By what factor does dominant forward current change when <i>V</i> rises by <i>kT/e</i>?</p>",
+   "choices": [
+    "By a factor of two exactly.",
+    "It does not change.",
+    "It reverses sign.",
+    "By a factor of Euler's number <i>e</i>."
+   ]
+  },
+  {
+   "id": "MCQ-46",
+   "page": 13,
+   "prompt": "<p>In an npn transistor, what carrier is injected?</p>",
+   "choices": [
+    "Electrons.",
+    "Holes from a p-type emitter.",
+    "Fixed donor ions.",
+    "No minority carriers."
+   ]
+  },
+  {
+   "id": "MCQ-47",
+   "page": 13,
+   "prompt": "<p>What happens to gain if base recombination increases?</p>",
+   "choices": [
+    "Both gains increase without bound.",
+    "Both <i>α</i> and <i>β</i> decrease.",
+    "<i>α</i> becomes greater than one.",
+    "Terminal current conservation fails."
+   ]
+  },
+  {
+   "id": "MCQ-48",
+   "page": 13,
+   "prompt": "<p>If base current is very small compared with collector current, how do emitter and collector currents compare?</p>",
+   "choices": [
+    "The emitter current is nearly zero.",
+    "The collector current must exceed emitter plus base.",
+    "They are nearly equal in magnitude under the chosen directions.",
+    "They have unrelated magnitudes."
+   ]
+  },
+  {
+   "id": "MCQ-49",
+   "page": 13,
+   "prompt": "<p>What happens to <i>β</i> as <i>α</i> approaches one from below?</p>",
+   "choices": [
+    "It becomes large.",
+    "It approaches zero.",
+    "It becomes exactly minus one.",
+    "It remains equal to <i>α</i>."
+   ]
+  },
+  {
+   "id": "MCQ-50",
+   "page": 14,
+   "prompt": "<p>Does current gain mean one base carrier splits into <i>β</i> new charges?</p>",
+   "choices": [
+    "Yes; charge multiplication is the normal active-region mechanism.",
+    "No; gain is a steady terminal-current ratio controlled by carrier flow.",
+    "Yes; donor ions are converted into mobile charges each cycle.",
+    "Only when <i>β&lt;1</i>."
+   ]
+  },
+  {
+   "id": "FRQ-01",
+   "page": 14,
+   "title": "Filled-band cancellation",
+   "prompt": "<p>An ideal inversion-symmetric valence band is completely occupied.</p><p><b>(a) (3 points)</b> For a completely filled inversion-symmetric band, pair the occupied <b><i>k</i></b> and <i>-</i> <b><i>k</i></b> states and compare their charge-current contributions.</p><p><b>(b) (3 points)</b> Explain why Pauli exclusion prevents a weak electric field from translating the entire filled occupation into neighboring states.</p><p><b>(c) (3 points)</b> Remove one electron at a specified k and express the resulting change in total band current and charge.</p><p><b>(d) (3 points)</b> Raise the temperature enough to create a dilute hole population and predict how the valence-band conductivity changes.</p>"
+  },
+  {
+   "id": "FRQ-02",
+   "page": 14,
+   "title": "Two-carrier conductivity",
+   "prompt": "<p>A sample has known electron and hole densities, mobilities, length, and cross-sectional area.</p><p><b>(a) (3 points)</b> Given <i>n</i>, <i>p</i>, <i>μ<sub>n</sub></i>, and <i>μ<sub>p</sub></i>, write the separate electron and hole drift-current densities in an electric field <i>E</i>.</p><p><b>(b) (3 points)</b> Derive <i>σ=e(nμ<sub>n</sub>+pμ<sub>p</sub>)</i>, then express a bar's resistance using its length <i>L</i> and cross-sectional area <i>S</i>.</p><p><b>(c) (3 points)</b> Calculate the fraction of total current carried by holes and check the units and one-carrier limits.</p><p><b>(d) (3 points)</b> If temperature doubles <i>n</i> but halves electron mobility while leaving the hole term fixed, determine the new conductivity rather than assuming a density-only trend.</p>"
+  },
+  {
+   "id": "FRQ-03",
+   "page": 14,
+   "title": "Intrinsic activation",
+   "prompt": "<p>A nondegenerate semiconductor with gap <i>E<sub>g</sub></i> is measured at two temperatures.</p><p><b>(a) (3 points)</b> State the intrinsic equilibrium relation between n and p and write <i>n<sub>i</sub>(T)=CT<sup>3/2</sup>e<sup>−E</sup><sub>g</sub><sup>/(2kT)</sup></i> for fixed gap.</p><p><b>(b) (3 points)</b> Derive the ratio of intrinsic densities at two specified temperatures so the unknown prefactor C cancels.</p><p><b>(c) (3 points)</b> Describe the linearized graph whose slope determines <i>E<sub>g</sub></i>, including which logarithmic temperature factor must be removed.</p><p><b>(d) (3 points)</b> If the band gap depends appreciably on temperature, show where <i>E<sub>g</sub>(T)</i> enters the density ratio and explain why one constant-slope fit fails.</p>"
+  },
+  {
+   "id": "FRQ-04",
+   "page": 15,
+   "title": "Donor-doped equilibrium",
+   "prompt": "<p>A fully ionized sample contains donors <i>N<sub>D</sub></i>, negligible acceptors, and intrinsic density <i>n<sub>i</sub></i>.</p><p><b>(a) (3 points)</b> For fully ionized donors <i>N<sub>D</sub></i>, no acceptors, and intrinsic density <i>n<sub>i</sub></i>, write charge neutrality and mass action.</p><p><b>(b) (3 points)</b> Solve the resulting quadratic for the physical positive values of n and p.</p><p><b>(c) (3 points)</b> Take both limits <i>N<sub>D</sub>&gt;&gt; n<sub>i</sub></i> and <i>N<sub>D</sub>→0</i>, and verify charge neutrality and <i>np=n<sub>i</sub><sup>2</sup></i>.</p><p><b>(d) (3 points)</b> Add a uniform acceptor density and state how the equations and strong-extrinsic approximation change.</p>"
+  },
+  {
+   "id": "FRQ-05",
+   "page": 15,
+   "title": "Acceptor compensation",
+   "prompt": "<p>A semiconductor contains both fully ionized donors and acceptors with acceptors in excess.</p><p><b>(a) (3 points)</b> For fully ionized <i>N<sub>A</sub>&gt;N<sub>D</sub></i>, write the compensated neutrality equation and the mass-action relation.</p><p><b>(b) (3 points)</b> Solve for the positive hole and electron densities in terms of the net acceptor density and <i>n<sub>i</sub></i>.</p><p><b>(c) (3 points)</b> Show that <i>p≈ N<sub>A</sub>-N<sub>D</sub></i> and <i>n≈ n<sub>i</sub><sup>2</sup>/p</i> in the strongly extrinsic p-type limit.</p><p><b>(d) (3 points)</b> Increase donors through exact compensation and predict the Hall-sign trend and when a one-carrier approximation becomes unreliable.</p>"
+  },
+  {
+   "id": "FRQ-06",
+   "page": 15,
+   "title": "Temperature regimes",
+   "prompt": "<p>A doped semiconductor is cooled from an intrinsic high-temperature regime to very low temperature.</p><p><b>(a) (3 points)</b> Identify the freeze-out, extrinsic, and intrinsic temperature regimes of one donor-doped semiconductor and state the dominant carrier source in each.</p><p><b>(b) (3 points)</b> Explain qualitatively how carrier density and mobility can vary in opposite directions across those regimes.</p><p><b>(c) (3 points)</b> Predict the corresponding conductivity and Hall-density signatures without treating the whole curve as one activation law.</p><p><b>(d) (3 points)</b> For degenerate donor doping, identify which Boltzmann and full-ionization assumptions must be replaced.</p>"
+  },
+  {
+   "id": "FRQ-07",
+   "page": 15,
+   "title": "Hall-field geometry",
+   "prompt": "<p>Current flows along x, magnetic field along positive z, and one carrier type dominates.</p><p><b>(a) (3 points)</b> With current along +x and magnetic field along +z, draw electron and hole drift directions and write <b><i>E</i></b><i><sub>H</sub>=-</i> <b><i>v</i></b><i><sub>d</sub>×</i> <b><i>B</i></b>.</p><p><b>(b) (3 points)</b> Combine <b><i>j</i></b> <i>=Nq</i> <b><i>v</i></b><i><sub>d</sub></i> with transverse force balance to derive <i>R<sub>H</sub>=E<sub>y</sub>/(j<sub>x</sub>B<sub>z</sub>)=1/(qN)</i>.</p><p><b>(c) (3 points)</b> Predict the measured Hall-voltage changes when current alone, field alone, and both are reversed.</p><p><b>(d) (3 points)</b> If both electrons and holes conduct, explain why carrier mobilities enter and why the sign need not identify the more numerous species.</p>"
+  },
+  {
+   "id": "FRQ-08",
+   "page": 16,
+   "title": "Hall density and mobility",
+   "prompt": "<p>A one-carrier sample has measured Hall coefficient and conductivity.</p><p><b>(a) (3 points)</b> Given a measured one-carrier <i>R<sub>H</sub></i> and conductivity <i>σ</i>, determine carrier sign and density.</p><p><b>(b) (3 points)</b> Derive the mobility formula <i>μ=σ|R<sub>H</sub>|</i> and state its SI units.</p><p><b>(c) (3 points)</b> Substitute the inferred <i>N</i> and mobility back into both transport formulas as an independent consistency check.</p><p><b>(d) (3 points)</b> If the two reconstructions disagree with another density probe, list the multicarrier or geometric effects that invalidate the one-carrier inference.</p>"
+  },
+  {
+   "id": "FRQ-09",
+   "page": 16,
+   "title": "Junction formation",
+   "prompt": "<p>Uniform p-type and n-type pieces are brought into intimate contact at equilibrium.</p><p><b>(a) (3 points)</b> Immediately after joining p-type and n-type pieces, identify which majority carriers diffuse in each direction and which fixed ions they uncover.</p><p><b>(b) (3 points)</b> Use the uncovered charge signs to determine the built-in electric-field direction and explain how drift grows to cancel diffusion.</p><p><b>(c) (3 points)</b> State the equilibrium electrochemical-potential and net-current conditions without setting the separate microscopic currents to zero.</p><p><b>(d) (3 points)</b> Illuminate the junction and predict carrier separation under short-circuit and open-circuit conditions.</p>"
+  },
+  {
+   "id": "FRQ-10",
+   "page": 16,
+   "title": "Built-in potential",
+   "prompt": "<p>An abrupt nondegenerate junction has fully ionized dopings <i>N<sub>A</sub></i> and <i>N<sub>D</sub></i>.</p><p><b>(a) (3 points)</b> For an abrupt, fully ionized, nondegenerate junction, identify the bulk carrier-density ratios that determine the equilibrium barrier.</p><p><b>(b) (3 points)</b> Derive <i>V<sub>bi</sub>=(kT/e)ln(N<sub>A</sub>N<sub>D</sub>/n<sub>i</sub><sup>2</sup>)</i> and explain why its logarithm is dimensionless.</p><p><b>(c) (3 points)</b> Check how the built-in potential changes with either doping and with intrinsic density, and compare its scale with the gap voltage.</p><p><b>(d) (3 points)</b> Explain why a voltmeter across realistic equilibrium contacts does not simply deliver the built-in potential as a usable battery voltage.</p>"
+  },
+  {
+   "id": "FRQ-11",
+   "page": 16,
+   "title": "Depletion charge and width",
+   "prompt": "<p>An abrupt junction has total depletion width W and uniform ionized dopants.</p><p><b>(a) (3 points)</b> For depletion widths <i>x<sub>p</sub></i> and <i>x<sub>n</sub></i>, integrate the uniform ionized charge on each side and derive <i>N<sub>A</sub>x<sub>p</sub>=N<sub>D</sub>x<sub>n</sub></i>.</p><p><b>(b) (3 points)</b> Given total width W, solve explicitly for <i>x<sub>p</sub></i> and <i>x<sub>n</sub></i>.</p><p><b>(c) (3 points)</b> Check the equal-doping limit and prove that the more lightly doped side receives more depletion width.</p><p><b>(d) (3 points)</b> Apply additional reverse bias and predict the direction of change of total width and depletion capacitance.</p>"
+  },
+  {
+   "id": "FRQ-12",
+   "page": 17,
+   "title": "Depletion-field profile",
+   "prompt": "<p>Use the abrupt depletion approximation with no mobile carriers inside each depleted slab.</p><p><b>(a) (3 points)</b> Write Poisson's equation separately in the p-side and n-side slabs under the abrupt depletion approximation.</p><p><b>(b) (3 points)</b> Integrate to obtain the piecewise-linear electric field with zero field at the outer depletion edges.</p><p><b>(c) (3 points)</b> Integrate the field to obtain the potential drop and verify charge, field, and voltage consistency.</p><p><b>(d) (3 points)</b> Replace the abrupt profile by a graded dopant density and predict how the field shape changes.</p>"
+  },
+  {
+   "id": "FRQ-13",
+   "page": 17,
+   "title": "Forward-bias injection",
+   "prompt": "<p>A p-n junction is forward biased by positive <i>V</i> in the declared convention.</p><p><b>(a) (3 points)</b> Define positive forward voltage and state how it changes the junction barrier and minority-carrier edge concentrations.</p><p><b>(b) (3 points)</b> Using the Boltzmann edge factor, derive <i>I=I<sub>s</sub>[e<sup>eV/(kT)</sup>-1]</i> after subtracting equilibrium counterflow.</p><p><b>(c) (3 points)</b> Check zero voltage, several thermal voltages forward, and the sign of differential conductance.</p><p><b>(d) (3 points)</b> Identify how depletion-region recombination, high-level injection, or series resistance changes a semilog forward-current plot.</p>"
+  },
+  {
+   "id": "FRQ-14",
+   "page": 17,
+   "title": "Reverse-bias diode",
+   "prompt": "<p>The same ideal junction is biased moderately in reverse without breakdown.</p><p><b>(a) (3 points)</b> Take the ideal diode law at a reverse voltage satisfying <i>-eV&gt;&gt; kT</i> but below breakdown.</p><p><b>(b) (3 points)</b> Derive the limit <i>I≈-I<sub>s</sub></i> and identify the thermally supplied carriers responsible for that current.</p><p><b>(c) (3 points)</b> Check continuity as V approaches zero and distinguish saturation from zero reverse current.</p><p><b>(d) (3 points)</b> Increase reverse field into avalanche or tunneling breakdown and identify which ideal-law assumption fails.</p>"
+  },
+  {
+   "id": "FRQ-15",
+   "page": 17,
+   "title": "Diode small signal",
+   "prompt": "<p>A diode is biased at forward current <i>I<sub>Q</sub></i> and given a small voltage perturbation.</p><p><b>(a) (3 points)</b> At a forward operating point <i>(V<sub>Q</sub>,I<sub>Q</sub>)</i>, differentiate the ideal diode law to find small-signal conductance.</p><p><b>(b) (3 points)</b> In the strong-forward limit derive <i>r<sub>d</sub>≈ kT/(eI<sub>Q</sub>)</i>.</p><p><b>(c) (3 points)</b> Distinguish incremental resistance from the large-signal ratio <i>V<sub>Q</sub>/I<sub>Q</sub></i> and state the small-perturbation condition.</p><p><b>(d) (3 points)</b> Add series resistance and finite frequency; predict the measured resistance and the onset of capacitive or transit effects.</p>"
+  },
+  {
+   "id": "FRQ-16",
+   "page": 18,
+   "title": "Photovoltaic operating point",
+   "prompt": "<p>Illumination adds a photocurrent opposite the diode's forward current.</p><p><b>(a) (3 points)</b> Add a light-generated current <i>I<sub>ph</sub></i> opposite the forward diode current and write the illuminated current-voltage law.</p><p><b>(b) (3 points)</b> Derive the short-circuit current and open-circuit voltage from that law.</p><p><b>(c) (3 points)</b> Predict how both observables scale with optical power and identify the external energy source.</p><p><b>(d) (3 points)</b> Add series resistance, shunt leakage, and recombination, and explain how each changes the fill factor or terminal curve.</p>"
+  },
+  {
+   "id": "FRQ-17",
+   "page": 18,
+   "title": "Pnp carrier flow",
+   "prompt": "<p>A pnp transistor operates with forward-biased emitter-base and reverse-biased collector-base junctions.</p><p><b>(a) (3 points)</b> For a forward-active pnp transistor, label emitter, base, collector, majority carriers, and both junction-bias directions.</p><p><b>(b) (3 points)</b> Trace injected holes across the thin n base, separating the collected and recombined fractions.</p><p><b>(c) (3 points)</b> Derive <i>I<sub>C</sub>=α I<sub>E</sub></i> and <i>I<sub>E</sub>=I<sub>C</sub>+I<sub>B</sub></i>, then interpret <i>1-α</i>.</p><p><b>(d) (3 points)</b> Reverse all dopings and terminal polarities to construct the corresponding npn carrier-flow description.</p>"
+  },
+  {
+   "id": "FRQ-18",
+   "page": 18,
+   "title": "Gain relations",
+   "prompt": "<p>A transistor has measured common-base transport factor <i>α</i>.</p><p><b>(a) (3 points)</b> Starting from <i>I<sub>C</sub>=α I<sub>E</sub></i> and terminal-current conservation, derive <i>β=α/(1-α)</i>.</p><p><b>(b) (3 points)</b> Invert the relation to obtain <i>α=β/(β+1)</i> and evaluate one supplied numerical gain.</p><p><b>(c) (3 points)</b> Check the allowed ranges and quantify why a small decrease in <i>α</i> near one strongly lowers <i>β</i>.</p><p><b>(d) (3 points)</b> Include leakage or inconsistent current directions and explain how measured ratios can depart from the ideal identity.</p>"
+  },
+  {
+   "id": "FRQ-19",
+   "page": 18,
+   "title": "Base-width effect",
+   "prompt": "<p>Two otherwise identical transistors have different neutral-base widths.</p><p><b>(a) (3 points)</b> Relate neutral-base width and minority-carrier diffusion length to the probability that an injected carrier reaches the collector.</p><p><b>(b) (3 points)</b> Predict how a larger base width partitions emitter current between collector transport and base recombination.</p><p><b>(c) (3 points)</b> Use the <i>α</i>-<i>β</i> relation to show why the common-emitter gain changes more strongly than <i>α</i>.</p><p><b>(d) (3 points)</b> Make the base extremely thin and identify punch-through, base-width modulation, or transit effects that limit continued improvement.</p>"
+  },
+  {
+   "id": "FRQ-20",
+   "page": 19,
+   "title": "Transistor bias regions",
+   "prompt": "<p>The two junction biases of a bipolar transistor are varied independently.</p><p><b>(a) (3 points)</b> Classify cutoff, forward-active, saturation, and reverse-active operation by the biases of the emitter-base and collector-base junctions.</p><p><b>(b) (3 points)</b> Explain why the simple current-gain law applies best in forward-active operation.</p><p><b>(c) (3 points)</b> Predict terminal currents and stored-charge behavior when both junctions become forward biased in saturation.</p><p><b>(d) (3 points)</b> Use a switching transient to distinguish forward-active operation from saturation and explain why reverse-active performance is usually poorer.</p>"
+  }
+ ]
+});

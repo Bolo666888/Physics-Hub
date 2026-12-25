@@ -1,0 +1,689 @@
+Feynman.add('1-37', 'lessons', [
+ {
+  "id": "1",
+  "title": "Atomic mechanics",
+  "page": 5,
+  "groups": [
+   {
+    "body": "<p>Classical mechanics pictures localized particles with trajectories. Classical wave theory pictures distributed fields whose amplitudes can superpose. Atomic objects fit neither picture as a complete description. Electrons are detected in localized, equal-charge events, yet their distributions show interference. Light propagates and interferes as an electromagnetic field, yet exchanges energy and momentum in photon events. Neutrons, atoms, and larger molecules can also interfere when coherent alternatives are maintained.</p><p>The phrase wave-particle duality is useful only if unpacked. It does not mean an electron is secretly a tiny ball on Monday and a water wave on Tuesday. The durable formulation is:</p><ul><li>detection outcomes are discrete events in the relevant apparatus;</li><li>the theory assigns complex amplitudes to alternatives;</li><li>probabilities are absolute squares of total amplitudes; and</li><li>experimental records determine which alternatives are distinguishable.</li></ul><p>Quantum mechanics therefore predicts probability distributions, not generally the exact outcome of a single repetition. Repeating the same preparation reveals stable frequencies. The unpredictability is not repaired by calling the object a classical wave packet or a classical particle with an unknown bounce.</p>",
+    "heading": "Why classical categories fail",
+    "major": true
+   },
+   {
+    "body": "<p>An event must be specified by preparation and outcome: electron emitted in a defined beam, apparatus set in a defined configuration, detector bin <i>x</i> fires, and any path marker ends in a declared state. Changing what the apparatus can record changes the event. Statements such as the electron went through slit 1 are meaningful predictions only when the experimental context contains a corresponding record or when a theory supplies a carefully defined unmeasured property.</p>",
+    "heading": "An operational attitude",
+    "major": true
+   },
+   {
+    "body": "<p>In four equal runs a detector bin records (98,105,101,) and <i>96</i> electrons out of <i>1000</i> each. Individual arrivals were irregular, but the combined relative frequency is</p><span class=\"fl-display\">\\hat P=\\frac{98+105+101+96}{4000}=0.100</span><p>Quantum mechanics aims to predict that repeatable probability while accepting that the next individual click is not determined by the basic state description.</p>",
+    "heading": "Worked Example 1 - Stable probability from unpredictable events",
+    "kind": "example"
+   },
+   {
+    "body": "<p>Does probabilistic prediction mean the apparatus was poorly built?</p>",
+    "heading": "Concept Check 1",
+    "kind": "check",
+    "answer": "<p>Not necessarily. Quantum probabilities remain even in an idealized experiment whose relevant preparation and outcome conditions are fully specified.</p>"
+   }
+  ]
+ },
+ {
+  "id": "2",
+  "title": "An experiment with bullets",
+  "page": 6,
+  "groups": [
+   {
+    "body": "<p>Imagine a source spraying indestructible bullets toward a barrier with two openings and a movable collecting box at a backstop. A bullet arrives whole. At sufficiently low firing rate the detector records zero or one bullet at a time, and changing source rate changes the frequency of arrivals, not the size of a bullet.</p><p>Let <i>P<sub>1</sub>(x)</i> be the probability density with only opening 1 available and <i>P<sub>2</sub>(x)</i> with only opening 2. With both openings available, every detected bullet can in principle be classified by a mutually exclusive route. Under the idealization that opening the other hole does not change the conditional distribution for a route, the law of total probability gives</p><span class=\"fl-display\">P_{12}(x)=P_1(x)+P_2(x)</span><p>If <i>P<sub>1</sub></i> and <i>P<sub>2</sub></i> are defined conditional on passage and separately normalized to one, weighting by route probabilities is required. The lecture's curves absorb source and route weights into their definitions. Always inspect normalization before adding curves.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/1-37T-06-15.webp\" alt=\"Independent bullets make two bands, not interference fringes · two slits screen · two broad bands\"></button><figcaption>Whole bullets take exclusive routes; the both-open histogram is the pointwise sum of weighted one-hole histograms. Whole bullets take exclusive routes; the both-open histogram is the pointwise sum of weighted one-hole histograms.</figcaption></figure>",
+    "heading": "Lumps and exclusive routes",
+    "major": true
+   },
+   {
+    "body": "<p>For detector bins of width <i>Δ x</i>, counts <i>N<sub>i</sub></i> from <i>N<sub>tot</sub></i> events estimate a probability mass <i>N<sub>i</sub>/N<sub>tot</sub></i>. A density estimate is</p><span class=\"fl-display\">\\hat p(x_i)=\\frac{N_i}{N_{\\mathrm{tot}}\\Delta x}</span><p>Summing <i>p̂(x<sub>i</sub>)Δ x</i> over bins gives approximately one. Count fluctuations scale roughly as <i>√(N<sub>i</sub>)</i> for independent rare events, so relative noise <i>√(N<sub>i</sub>)/N<sub>i</sub>=1/√(N<sub>i</sub>)</i> shrinks with more data.</p>",
+    "heading": "Counting and normalization",
+    "major": true
+   },
+   {
+    "body": "<p>Suppose <i>60%</i> of transmitted bullets use hole 1 and <i>40%</i> use hole 2. At a particular bin, the conditional probabilities are <i>p(x|1)=0.08</i> and <i>p(x|2)=0.03</i>. Then</p><span class=\"fl-display\">p(x)=0.60(0.08)+0.40(0.03)=0.060</span><p>Adding <i>0.08+0.03</i> would double-count normalization because those were conditional distributions.</p>",
+    "heading": "Worked Example 2 - Weighted routes",
+    "kind": "example"
+   },
+   {
+    "body": "<p>A model predicts <i>N=400</i> counts in a bin. Poisson scale is <i>√(400)=20</i>. An observed <i>410</i> is only <i>0.5</i> standard deviations above expectation; an observed <i>500</i> is about <i>5</i> standard deviations above. A wavy histogram must exceed counting noise before it is called interference.</p>",
+    "heading": "Worked Example 3 - Statistical significance",
+    "kind": "example"
+   },
+   {
+    "body": "<p>Why is the bullet sum called no interference?</p>",
+    "heading": "Concept Check 2",
+    "kind": "check",
+    "answer": "<p>Because the probability at each position is accounted for by an ordinary mixture of exclusive route probabilities; there is no phase-dependent cross term.</p>"
+   }
+  ]
+ },
+ {
+  "id": "3",
+  "title": "An experiment with waves",
+  "page": 7,
+  "groups": [
+   {
+    "body": "<p>Replace bullets by periodic water waves. A detector now measures a continuous oscillation. Let the complex amplitudes at position <i>x</i> from holes 1 and 2 be <i>h<sub>1</sub>(x)</i> and <i>h<sub>2</sub>(x)</i>. With both open, linear wave motion gives</p><span class=\"fl-display\">h_{12}=h_1+h_2</span><p>Time-averaged intensity is proportional to absolute square:</p><span class=\"fl-display\">I_1=|h_1|^2,\\quad  I_2=|h_2|^2,\\quad  I_{12}=|h_1+h_2|^2</span><p>Write <i>h<sub>1</sub>=a<sub>1</sub>e<sup>iφ</sup><sub>1</sub></i> and <i>h<sub>2</sub>=a<sub>2</sub>e<sup>iφ</sup><sub>2</sub></i>, with phase difference <i>δ=φ<sub>2</sub>-φ<sub>1</sub></i>. Expanding gives</p><span class=\"fl-display\">I_{12}=I_1+I_2+2\\sqrt{I_1I_2}\\cos \\delta</span><p>The last term is interference. At <i>δ=0</i>, amplitudes reinforce; at <i>δ=π</i>, they oppose.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/1-37T-08-16.webp\" alt=\"Two coherent wave paths create bright and dark fringes · two slits screen · interference fringes\"></button><figcaption>Two continuous wave amplitudes add; their relative phase produces bright and dark intensity fringes. Two continuous wave amplitudes add; their relative phase produces bright and dark intensity fringes.</figcaption></figure>",
+    "heading": "Amplitudes add",
+    "major": true
+   },
+   {
+    "body": "<p>At a fixed point the extrema are</p><span class=\"fl-display\">I_{\\max}=(\\sqrt{I_1}+\\sqrt{I_2})^2,\\quad  I_{\\min}=(\\sqrt{I_1}-\\sqrt{I_2})^2</span><p>For equal intensities <i>I<sub>1</sub>=I<sub>2</sub>=I<sub>0</sub></i>, the range is <i>0</i> to <i>4I<sub>0</sub></i>. The maximum is twice the incoherent sum <i>2I<sub>0</sub></i>, while destructive interference reaches zero. Energy is not destroyed; redistribution sends energy to other positions.</p><p>Fringe visibility is</p><span class=\"fl-display\">\\mathcal V=\\frac{I_{\\max}-I_{\\min}}{I_{\\max}+I_{\\min}}=\\frac{2\\sqrt{I_1I_2}}{I_1+I_2}</span><p>for perfect coherence. Equal amplitudes give <i>V=1</i>; a very weak second path gives low contrast.</p>",
+    "heading": "Bounds and visibility",
+    "major": true
+   },
+   {
+    "body": "<p>Let <i>I<sub>1</sub>=9</i> and <i>I<sub>2</sub>=4</i> in common units. Then</p><span class=\"fl-display\">I_{\\max}=(3+2)^2=25,\\quad  I_{\\min}=(3-2)^2=1</span><p>and</p><span class=\"fl-display\">\\mathcal V=\\frac{24}{26}=0.923</span><p>At <i>δ=π/2</i>, the cross term vanishes at that point and <i>I<sub>12</sub>=13</i>, but coherence has not vanished; a different phase would reveal it.</p>",
+    "heading": "Worked Example 4 - Unequal waves",
+    "kind": "example"
+   },
+   {
+    "body": "<p>A path difference <i>Δ r</i> produces phase</p><span class=\"fl-display\">\\delta =\\frac{2\\pi\\Delta r}{\\lambda }</span><p>If <i>Δ r=3λ/2</i>, then <i>δ=3π</i>, equivalent to <i>π</i> modulo <i>2π</i>, so equal amplitudes cancel.</p>",
+    "heading": "Worked Example 5 - Path difference",
+    "kind": "example"
+   },
+   {
+    "body": "<p>Why do intensities not add for coherent waves?</p>",
+    "heading": "Concept Check 3",
+    "kind": "check",
+    "answer": "<p>The physical oscillations add first. Squaring the sum creates a cross term that remembers relative phase.</p>"
+   }
+  ]
+ },
+ {
+  "id": "4",
+  "title": "An experiment with electrons",
+  "page": 9,
+  "groups": [
+   {
+    "body": "<p>An electron source sends nearly equal-energy electrons toward two narrow openings and a position-sensitive detector. The detector records individual equal-sized events. Reducing source intensity lowers the event rate; it does not produce fractional electron clicks. Two separated detectors do not each record half of the same electron.</p><p>Move the detector and accumulate many events. With both slits open, the histogram shows alternating high and low probability. Sending electrons one at a time does not remove the pattern. Each run contributes one localized dot; the interference distribution appears only after many repetitions. The pattern cannot be explained by simultaneous classical electron traffic interacting across the beam.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/1-37T-09-16.webp\" alt=\"Electron detections accumulate into an interference pattern · two slits screen · interference fringes\"></button><figcaption>Single localized electron events accumulate gradually into a fringe probability distribution when paths remain coherent. Single localized electron events accumulate gradually into a fringe probability distribution when paths remain coherent.</figcaption></figure>",
+    "heading": "Discrete detection, distributed probability",
+    "major": true
+   },
+   {
+    "body": "<p>For a nonrelativistic electron of momentum <i>p</i>,</p><span class=\"fl-display\">\\lambda =\\frac hp</span><p>If accelerated from rest through voltage <i>V</i>, then <i>eV=p<sup>2</sup>/(2m<sub>e</sub>)</i>, so</p><span class=\"fl-display\">\\lambda =\\frac h{\\sqrt{2m_eeV}}</span><p>At higher voltage relativistic correction is needed. In a far-field two-slit geometry with slit separation <i>d</i> and screen distance <i>L</i>, small-angle fringe spacing is approximately</p><span class=\"fl-display\">\\Delta x=\\frac{\\lambda  L}d</span>",
+    "heading": "De Broglie scale",
+    "major": true
+   },
+   {
+    "body": "<p>For <i>V=150 V</i>, the convenient nonrelativistic relation <i>λ [nm]≈1.227/√(V [V])</i> gives</p><span class=\"fl-display\">\\lambda \\approx \\frac{1.227}{\\sqrt{150}}\\ \\mathrm{nm}=0.100\\ \\mathrm{nm}</span><p>This atomic-scale wavelength explains why a literal macroscopic two-hole apparatus is impractical for low-energy electron fringes unless dimensions and coherence are carefully engineered.</p>",
+    "heading": "Worked Example 6 - Electron wavelength",
+    "kind": "example"
+   },
+   {
+    "body": "<p>Let <i>λ=0.100 nm</i>, <i>L=1.00 m</i>, and <i>d=1.00 μ m</i>. Then</p><span class=\"fl-display\">\\Delta x=\\frac{1.00\\times10^{-10}(1.00)}{1.00\\times10^{-6}}=1.00\\times10^{-4}\\ \\mathrm m=0.100\\ \\mathrm{mm}</span><p>A detector must resolve substantially below this scale and the apparatus must remain stable relative to it.</p>",
+    "heading": "Worked Example 7 - Fringe spacing",
+    "kind": "example"
+   },
+   {
+    "body": "<p>The accumulated fringe does not mean each electron's charge density is divided and deposited at several positions. Detection is localized. Nor does one dot reveal the amplitude pattern. A probability density predicts ensemble frequencies, and a finite histogram includes noise. Finally, blocking a slit changes the boundary conditions and therefore the entire amplitude, so the one-slit distributions are not hidden subpopulations of the unchanged two-slit experiment.</p>",
+    "heading": "What the distribution does not say",
+    "major": true
+   },
+   {
+    "body": "<p>If only one electron is in the apparatus at a time, what interferes?</p>",
+    "heading": "Concept Check 4",
+    "kind": "check",
+    "answer": "<p>The alternatives represented in its quantum amplitude interfere. The statement does not require two electrons or two detected fragments.</p>"
+   }
+  ]
+ },
+ {
+  "id": "5",
+  "title": "The interference of electron waves",
+  "page": 11,
+  "groups": [
+   {
+    "body": "<p>Assign complex amplitudes <i>φ<sub>1</sub>(x)</i> and <i>φ<sub>2</sub>(x)</i> to arrival at <i>x</i> through alternatives associated with the two openings. With only one opening available,</p><span class=\"fl-display\">P_1=|\\phi _1|^2,\\quad  P_2=|\\phi _2|^2</span><p>When the alternatives are coherent and no record distinguishes them,</p><span class=\"fl-display\">\\phi _{12}=\\phi _1+\\phi _2</span><span class=\"fl-display\">P_{12}=|\\phi _1+\\phi _2|^2</span><p>Thus <i>P<sub>12</sub>≠ P<sub>1</sub>+P<sub>2</sub></i> in general. The amplitudes use the same complex algebra as classical phasors, but their squared magnitude is a probability for discrete events, not a continuous water height or deposited charge fraction.</p>",
+    "heading": "Probability amplitudes",
+    "major": true
+   },
+   {
+    "body": "<p>A probability alone loses phase. Two amplitudes with the same absolute square can interfere differently with a reference. For example, <i>φ=1/√(2)</i> and <i>φ=i/√(2)</i> each have probability <i>1/2</i>, but adding a real reference <i>1/√(2)</i> yields total probabilities <i>2</i> and <i>1</i>, respectively, before overall normalization and geometry are considered. Complex phase carries relational information not contained in separate probabilities.</p>",
+    "heading": "Why phase matters",
+    "major": true
+   },
+   {
+    "body": "<p>At one detector bin, suppose</p><span class=\"fl-display\">\\phi _1=0.30,\\quad \\phi _2=0.40e^{i\\pi/3}</span><p>Then</p><span class=\"fl-display\">P=0.30^2+0.40^2+2(0.30)(0.40)\\cos \\frac\\pi3=0.09+0.16+0.12=0.37</span><p>Adding separate probabilities would give <i>0.25</i>, missing the cross term.</p>",
+    "heading": "Worked Example 8 - Two normalized alternatives",
+    "kind": "example"
+   },
+   {
+    "body": "<p>If <i>φ<sub>1</sub>=0.25</i> and <i>φ<sub>2</sub>=-0.25</i>, then <i>P=0</i>, even though each one-path probability is <i>0.0625</i>. Closing either opening increases arrivals at this bin. That counterintuitive fact is exactly what a classical mixture cannot reproduce.</p>",
+    "heading": "Worked Example 9 - Destructive amplitude",
+    "kind": "example"
+   },
+   {
+    "body": "<p>Without a path record, treating the two-slit ensemble as a mixture of electrons that really used slit 1 and electrons that really used slit 2 leads to the wrong distribution. With a path record, the events can be sorted and probabilities add. The safest operational language is not to attach a definite classical path when the experiment provides none.</p><p>This result rules out a simple model in which each electron carries a context-independent preassigned slit and landing point that is unaffected by whether the other slit is open. It does not, by itself, settle every interpretation of quantum mechanics. Some interpretations use trajectories with contextual guiding structures; others do not. All successful interpretations must reproduce amplitude interference and the experimental dependence on available records.</p>",
+    "heading": "Alternative statements and contextual logic",
+    "major": true
+   },
+   {
+    "body": "<p>Can <i>P<sub>12</sub></i> exceed <i>P<sub>1</sub>+P<sub>2</sub></i> at one location without violating probability conservation?</p>",
+    "heading": "Concept Check 5",
+    "kind": "check",
+    "answer": "<p>Yes. Constructive regions are balanced by destructive regions so that the full normalized distribution remains one.</p>"
+   }
+  ]
+ },
+ {
+  "id": "6",
+  "title": "Watching the electrons",
+  "page": 13,
+  "groups": [
+   {
+    "body": "<p>Place a light source near the slits so an electron scatters a photon as it passes. A photon detected near slit 1 or slit 2 supplies a which-path record. Electron detections can now be sorted by that record, and the combined screen distribution becomes the sum of the path-tagged probabilities. The interference vanishes.</p><p>No conscious watching is required. A photon that escapes into the environment with path information can be enough, even if nobody later reads it. What matters is that the complete physical states correlated with the alternatives are distinguishable.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/1-37T-13-17.webp\" alt=\"Path information removes the cross-term that makes fringes · two slits screen · path · detector · no stable fringes\"></button><figcaption>Path-dependent photon states become distinguishable, converting coherent alternatives into a record-bearing probability mixture. Path-dependent photon states become distinguishable, converting coherent alternatives into a record-bearing probability mixture.</figcaption></figure>",
+    "heading": "A physical path detector",
+    "major": true
+   },
+   {
+    "body": "<p>Reducing light intensity at fixed wavelength reduces the number of photons, not the energy and momentum of each photon:</p><span class=\"fl-display\">E_\\gamma =\\frac{hc}{\\lambda },\\quad  p_\\gamma =\\frac h{\\lambda }</span><p>Some electrons scatter a full photon and are path tagged; others scatter none and remain untagged. If the analysis postselects untagged electrons, residual interference can appear, while the tagged subset lacks it. Averaging both subsets reduces visibility according to their weights.</p>",
+    "heading": "Why dimmer light does not make gentler photons",
+    "major": true
+   },
+   {
+    "body": "<p>Suppose <i>70%</i> of electrons scatter a resolving photon and yield a no-fringe distribution <i>P<sub>N</sub>(x)</i>, while <i>30%</i> remain untagged with fringe distribution <i>P<sub>I</sub>(x)</i>. Ignoring other correlations,</p><span class=\"fl-display\">P(x)=0.70P_N(x)+0.30P_I(x)</span><p>If the two component means are comparable, maximum visibility cannot exceed roughly <i>0.30</i>. Dimming changes the mixture, not the kick size of each fixed-wavelength photon.</p>",
+    "heading": "Worked Example 10 - Tagged and untagged mixture",
+    "kind": "example"
+   },
+   {
+    "body": "<p>Increasing wavelength reduces photon momentum and therefore the recoil disturbance. But resolving two slits separated by <i>d</i> requires an optical wavelength of order <i>d</i> or smaller. Once <i>λ</i> is too long, the scattered field states from the two locations overlap so strongly that the apparatus cannot determine the path. The same change that softens recoil erases the record.</p><p>The historical explanation emphasizes disturbance. Modern quantum theory makes the statement more general: path information and interference visibility are complementary, whether or not a classical kick is the most useful description. A sufficiently precise path marker becomes entangled with the electron and suppresses the cross term.</p>",
+    "heading": "Why longer wavelength also fails to beat the tradeoff",
+    "major": true
+   },
+   {
+    "body": "<p>Let the complete state be schematically</p><span class=\"fl-display\">|\\Psi\\rangle=\\phi _1|1\\rangle|D_1\\rangle+\\phi _2|2\\rangle|D_2\\rangle</span><p>where <i>D<sub>1</sub></i> and <i>D<sub>2</sub></i> label detector or environment states. If only the electron position is measured, the interference term is multiplied by their state overlap</p><span class=\"fl-display\">\\langle D_1|D_2\\rangle</span><p>Identical marker states have overlap one and preserve full interference. Orthogonal marker states have overlap zero and remove it. Partial overlap gives partial visibility. This is an introductory statement of decoherence and distinguishability, not a complete measurement theory.</p>",
+    "heading": "Marker-state calculation",
+    "major": true
+   },
+   {
+    "body": "<p>Equal electron amplitudes would give unit visibility without marking. If the marker overlap magnitude is <i>0.60</i>, the ideal fringe visibility falls to <i>0.60</i> in the symmetric case. The record need not be perfectly readable to degrade interference.</p>",
+    "heading": "Worked Example 11 - Partial path marking",
+    "kind": "example"
+   },
+   {
+    "body": "<p>If path data are recorded on a device and erased from a computer unread, was interference preserved?</p>",
+    "heading": "Concept Check 6",
+    "kind": "check",
+    "answer": "<p>Ordinary deletion after an irreversible distinguishable record does not restore the lost coherence. Recovery requires coherent erasure of the physical path distinction before it becomes uncontrolled environmental information.</p>"
+   }
+  ]
+ },
+ {
+  "id": "7",
+  "title": "First principles of quantum mechanics",
+  "page": 15,
+  "groups": [
+   {
+    "body": "<p>For an idealized experiment with specified initial and final conditions:</p><ul><li>An event is assigned a complex probability amplitude <i>φ</i>, and</li></ul><span class=\"fl-display\">P=|\\phi |^2</span><ul><li>If an event can occur through several alternatives that remain indistinguishable in the complete physical setup, add amplitudes:</li></ul><span class=\"fl-display\">\\phi =\\sum_j\\phi _j,\\quad  P=\\left|\\sum_j\\phi _j\\right|^2</span><ul><li>If the setup contains a record capable of distinguishing exclusive alternatives, add probabilities for those recorded alternatives:</li></ul><span class=\"fl-display\">P=\\sum_j P_j</span><p>The word capable refers to physical distinguishability, not a human decision to inspect data. Conversely, merely imagining a path does not create a record.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/1-37T-15-18.webp\" alt=\"Alternative amplitudes add before their magnitude is squared · amplitude 1 · amplitude 2 · probability · |sum| squared\"></button><figcaption>A decision map asks whether alternatives are physically distinguishable, then directs the learner to add amplitudes or probabilities. A decision map asks whether alternatives are physically distinguishable, then directs the learner to add amplitudes or probabilities.</figcaption></figure>",
+    "heading": "Three operational rules",
+    "major": true
+   },
+   {
+    "body": "<p>For mutually exclusive final detector bins <i>i</i>,</p><span class=\"fl-display\">\\sum_iP_i=1</span><p>If an amplitude calculation produces unnormalized weights <i>w<sub>i</sub>=|φ<sub>i</sub>|<sup>2</sup></i>, probabilities are</p><span class=\"fl-display\">P_i=\\frac{w_i}{\\sum_jw_j}</span><p>Postselection changes the sample space. The probability of detector bin <i>x</i> conditional on marker result <i>m</i> is (P(x|m)); the unconditional distribution obeys</p><span class=\"fl-display\">P(x)=\\sum_mP(m)P(x\\mid m)</span><p>Interference can exist within a conditional subensemble even when complementary subensembles cancel in the unconditioned sum.</p>",
+    "heading": "Normalization and conditional probability",
+    "major": true
+   },
+   {
+    "body": "<p>Three detector outcomes have raw amplitudes (1,i,) and <i>1+i</i>. Their weights are (1,1,) and <i>2</i>, totaling <i>4</i>. The normalized probabilities are (1/4,1/4,) and <i>1/2</i>. Adding amplitudes across these mutually exclusive final outcomes would be wrong because the detector identifies which outcome occurred.</p>",
+    "heading": "Worked Example 12 - Normalizing amplitudes",
+    "kind": "example"
+   },
+   {
+    "body": "<p>Two internal atomic routes lead to the same emitted photon frequency, polarization, direction, and final atom state. If no other degree of freedom distinguishes them, add their amplitudes. If the routes leave different final atom states, the complete outcomes are distinguishable; an observer ignoring the atom sums the corresponding probabilities after accounting for entanglement.</p>",
+    "heading": "Worked Example 13 - Which rule applies?",
+    "kind": "example"
+   },
+   {
+    "body": "<p>Quantum theory makes extraordinarily precise probability predictions while generally withholding a definite prediction for a single outcome. This is not an invitation to abandon causal experimental reasoning. Preparation, symmetry, conservation laws, dynamics, and apparatus design determine the amplitude. Randomness enters in the selection of a particular allowed outcome according to the calculated distribution.</p><p>The double-slit alone does not establish every philosophical claim sometimes attached to quantum mechanics. It establishes that ordinary context-independent classical probability over the two unobserved routes cannot reproduce the experiment. Broader no-go results, such as Bell inequalities, address more specific classes of hidden-variable theories and require additional experiments beyond this chapter.</p>",
+    "heading": "Probability as a fundamental prediction",
+    "major": true
+   },
+   {
+    "body": "<p>If two alternatives have equal probabilities, can their coherent sum be predicted without phases?</p>",
+    "heading": "Concept Check 7",
+    "kind": "check",
+    "answer": "<p>No. Relative phase is required; equal magnitudes can reinforce, cancel, or yield an intermediate result.</p>"
+   }
+  ]
+ },
+ {
+  "id": "8",
+  "title": "The uncertainty principle",
+  "page": 17,
+  "groups": [
+   {
+    "body": "<p>For position and momentum along one direction,</p><span class=\"fl-display\">\\Delta x\\Delta p_x\\ge\\frac{\\hbar }2</span><p>Here <i>Δ x</i> and <i>Δ p<sub>x</sub></i> are standard deviations for a quantum state or equivalently for distributions obtained from repeated preparations. The relation is not simply a claim that measuring position mechanically bumps momentum, though measurement interactions can illustrate it. Even the initial state cannot have arbitrarily narrow distributions of both.</p><p>The inequality follows mathematically from noncommuting observables and Fourier structure. A narrow spatial wavefunction requires a broad range of wave numbers, and <i>p=</i>ℏ <i>k</i>. The exact lower bound is reached by special Gaussian states; many states have a larger product.</p>",
+    "heading": "Statistical statement",
+    "major": true
+   },
+   {
+    "body": "<p>Imagine mounting the two-slit plate so its transverse recoil can be measured. Momentum conservation suggests that different electron deflections impart different plate momenta, potentially revealing which slit was used. To resolve a small recoil difference, the plate's initial momentum distribution must be narrow. The uncertainty relation then requires a broad plate-position distribution. Uncertain slit position randomizes the phase or location of the electron fringe pattern across trials, washing out interference.</p><p>Conversely, clamping the plate at a well-known position requires a sufficiently broad momentum uncertainty that the path-dependent recoil cannot be distinguished. The uncertainty relation protects consistency between path knowledge and interference. It is not an extra repair attached after quantum theory; both follow from the same amplitude structure.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/1-37T-18-14.webp\" alt=\"Narrower localization produces a wider momentum spread · wide slit narrow slit\"></button><figcaption>A movable two-slit plate trades path-resolving recoil precision against position stability needed for a sharp fringe phase. A movable two-slit plate trades path-resolving recoil precision against position stability needed for a sharp fringe phase.</figcaption></figure>",
+    "heading": "Movable aperture and recoil",
+    "major": true
+   },
+   {
+    "heading": "Numerical scales",
+    "kind": "part",
+    "body": ""
+   },
+   {
+    "body": "<p>If an electron is localized with standard deviation <i>Δ x=0.20 nm</i>, then</p><span class=\"fl-display\">\\Delta p_x\\ge\\frac{1.055\\times10^{-34}}{2(2.0\\times10^{-10})}=2.64\\times10^{-25}\\ \\mathrm{kg\\,m\\,s^{-1}}</span><p>For comparison, an electron moving at <i>1.0×10<sup>6</sup> m s<sup>−1</sup></i> has nonrelativistic momentum <i>9.11×10<sup>−25</sup> kg m s<sup>−1</sup></i>, so the minimum spread is a substantial fraction.</p>",
+    "heading": "Worked Example 14 - Minimum momentum uncertainty",
+    "kind": "example"
+   },
+   {
+    "body": "<p>Suppose path discrimination would require a plate momentum spread no larger than <i>Δ p=5.0×10<sup>−29</sup> kg m s<sup>−1</sup></i>. Then</p><span class=\"fl-display\">\\Delta X\\ge\\frac{\\hbar }{2\\Delta p}=\\frac{1.055\\times10^{-34}}{1.0\\times10^{-28}}=1.06\\times10^{-6}\\ \\mathrm m</span><p>A micrometer-scale uncertainty can be enormous compared with an electron fringe spacing. Exact comparison requires the geometry, but the estimate shows why a massive-looking plate can still be quantum-mechanically unsuitable as both a phase reference and an exquisite recoil meter.</p>",
+    "heading": "Worked Example 15 - Position uncertainty of a recoil plate",
+    "kind": "example"
+   },
+   {
+    "body": "<p>Macroscopic objects also have de Broglie wavelengths, but their momenta make those wavelengths fantastically small. Detectors average over many fine fringes, environmental interactions rapidly store path information, and preparing coherent alternatives is difficult. The observed smooth classical distribution is a coarse-grained, decohered limit-not evidence that quantum rules switch off above an arbitrary size.</p>",
+    "heading": "Classical limit",
+    "major": true
+   },
+   {
+    "body": "<p>A <i>1.0 g</i> object moving at <i>1.0 m s<sup>−1</sup></i> has</p><span class=\"fl-display\">\\lambda =\\frac{6.626\\times10^{-34}}{1.0\\times10^{-3}}=6.63\\times10^{-31}\\ \\mathrm m</span><p>Any ordinary slit roughness, thermal motion, or detector averaging exceeds this scale by enormous factors.</p>",
+    "heading": "Worked Example 16 - A macroscopic wavelength",
+    "kind": "example"
+   },
+   {
+    "body": "<p>Does <i>Δ xΔ p≥</i>ℏ<i>/2</i> say that position and momentum errors must be caused by the same instrument reading?</p>",
+    "heading": "Concept Check 8",
+    "kind": "check",
+    "answer": "<p>No. It constrains the statistical spreads of the quantum state, independent of a particular simultaneous-meter design.</p>"
+   }
+  ]
+ },
+ {
+  "id": "deeper",
+  "title": "Further derivations and applications",
+  "page": 19,
+  "groups": [
+   {
+    "heading": "Integrating the chapter",
+    "kind": "part",
+    "body": ""
+   },
+   {
+    "body": "<p><b>Classical bullets:</b> localized arrivals; each route can be classified; weighted probabilities add; no phase.</p><p><b>Classical waves:</b> continuous disturbance; amplitudes add; intensity is squared amplitude; phase creates interference.</p><p><b>Electrons:</b> localized equal events; complex probability amplitudes add when alternatives are indistinguishable; squared total amplitude predicts event frequency; a path record changes the combination rule.</p><p>This table is more accurate than saying electrons are half waves and half particles. Quantum mechanics borrows mathematical features from wave theory and event features from particle detection while obeying its own rules.</p>",
+    "heading": "The comparison table",
+    "major": true
+   },
+   {
+    "body": "<ul><li>Define the complete event, including detector, path marker, and final environment record.</li><li>List alternatives leading to exactly that event.</li><li>Decide whether any physical record distinguishes them.</li><li>If indistinguishable, assign and add complex amplitudes.</li><li>Take the absolute square only after amplitude addition.</li><li>If distinguishable, calculate each exclusive probability and add probabilities.</li><li>Normalize across mutually exclusive final outcomes.</li><li>Check zero-path, equal-phase, opposite-phase, and complete-marking limits.</li></ul><p>For numerical interference, keep amplitude and intensity units separate. Square roots of probabilities behave like amplitude magnitudes, but a global normalization may be needed. For uncertainty, specify whether the given widths are standard deviations; a slit width or full range is not automatically <i>Δ x</i>.</p>",
+    "heading": "A solution protocol",
+    "major": true
+   },
+   {
+    "heading": "Four deeper connections",
+    "kind": "part",
+    "body": ""
+   },
+   {
+    "body": "<p>Complex amplitudes are two-dimensional real vectors. Their squared resultant depends on angle, which is phase. Probabilities forget that angle, so they cannot predict later interference. More general quantum states live in complex vector spaces for the same reason.</p>",
+    "heading": "Connection 1 - Quantum alternatives use vector geometry"
+   },
+   {
+    "body": "<p>Interference disappears when path alternatives become correlated with distinguishable states elsewhere. The environment need not push the electron in a classically readable way; it need only carry a record. Decoherence is therefore about both dynamics and information.</p>",
+    "heading": "Connection 2 - Which-path loss is an information transfer"
+   },
+   {
+    "body": "<p>A narrow aperture produces a broad momentum-angle distribution. A narrow spatial wave packet contains many spatial frequencies. <i>p=</i>ℏ <i>k</i> turns the Fourier width relation into position-momentum uncertainty.</p>",
+    "heading": "Connection 3 - Uncertainty and diffraction share Fourier mathematics"
+   },
+   {
+    "body": "<p>Fine quantum phases can vary faster than detector resolution or become correlated with uncontrolled environments. Averaging then removes cross terms, leaving an effective sum of probabilities. Classical behavior is an approximation with identifiable physical conditions.</p>",
+    "heading": "Connection 4 - Classical probability emerges after coarse graining"
+   },
+   {
+    "body": "<p>Classical matter-wave pictures fail at detection. The quantum amplitude is distributed; the registered electron event is localized.</p>",
+    "heading": "Misconception 1: \"An electron is literally a classical wave spread through both slits\"",
+    "kind": "alert"
+   },
+   {
+    "body": "<p>Each run yields one whole electron detection. Alternative amplitudes, not deposited charge fractions, add.</p>",
+    "heading": "Misconception 2: \"One electron must split into two half-charge detections\"",
+    "kind": "alert"
+   },
+   {
+    "body": "<p>It separates events in time. If coherence is maintained, the same distribution accumulates more slowly.</p>",
+    "heading": "Misconception 3: \"Low source intensity removes interference\"",
+    "kind": "alert"
+   },
+   {
+    "body": "<p>They add for distinguishable exclusive alternatives. Coherent indistinguishable alternatives require amplitude addition first.</p>",
+    "heading": "Misconception 4: \"Probabilities always add\"",
+    "kind": "alert"
+   },
+   {
+    "body": "<p>Phase is relational information. Absolute square produces probability.</p>",
+    "heading": "Misconception 5: \"The phase of an amplitude is directly a probability\"",
+    "kind": "alert"
+   },
+   {
+    "body": "<p>A physical path record or entanglement with the environment is sufficient to alter interference.</p>",
+    "heading": "Misconception 6: \"Observation requires a human mind\"",
+    "kind": "alert"
+   },
+   {
+    "body": "<p>At fixed wavelength, each photon has fixed energy and momentum; dimming reduces photon number.</p>",
+    "heading": "Misconception 7: \"Dim light gives smaller photon kicks\"",
+    "kind": "alert"
+   },
+   {
+    "body": "<p>Long wavelength reduces momentum but also destroys spatial resolving power.</p>",
+    "heading": "Misconception 8: \"Long-wavelength path light reveals the slit gently and precisely\"",
+    "kind": "alert"
+   },
+   {
+    "body": "<p>It is a state-level statistical constraint. Better instruments cannot prepare a state violating it.</p>",
+    "heading": "Misconception 9: \"Uncertainty is ordinary experimental carelessness\"",
+    "kind": "alert"
+   },
+   {
+    "body": "<p>It rejects a simple context-independent classical mixture. More general interpretive and no-go questions require carefully specified assumptions.</p>",
+    "heading": "Misconception 10: \"The double slit alone disproves every hidden-variable interpretation\"",
+    "kind": "alert"
+   },
+   {
+    "body": "<p>Probability is redistributed; the full detection distribution remains normalized.</p>",
+    "heading": "Misconception 11: \"Destructive interference destroys probability\"",
+    "kind": "alert"
+   },
+   {
+    "body": "<p>Its wavelength, coherence, and environmental isolation make quantum fringes effectively unresolvable.</p>",
+    "heading": "Misconception 12: \"A macroscopic object is exempt from quantum mechanics\"",
+    "kind": "alert"
+   },
+   {
+    "heading": "Extended learning laboratory",
+    "kind": "part",
+    "body": ""
+   },
+   {
+    "body": "<p>Write an amplitude as <i>φ=re<sup>iθ</sup></i>. The magnitude <i>r</i> is the arrow length and <i>θ</i> is its direction in a complex plane. Adding alternatives means placing arrows head to tail. A common rotation <i>e<sup>iα</sup></i> turns every arrow but leaves all absolute squares unchanged; this is a global phase. Relative phase, the angle between arrows, changes their resultant and is observable through interference.</p><p>With two equal paths of magnitude <i>a</i>, the resultant magnitude is <i>2a|cos(δ/2)|</i>. Squaring gives</p><span class=\"fl-display\">P=4a^2\\cos ^2\\left(\\frac{\\delta }2\\right)</span><p>At <i>δ=0</i>, the arrows align; at <i>π</i>, they cancel. This geometry is safer than adding probability numbers because it makes phase visible before the Born rule.</p>",
+    "heading": "Laboratory 1 - Complex amplitudes as arrows",
+    "major": true
+   },
+   {
+    "body": "<p>The pairs ((1,i)) and <i>(e<sup>iπ/4</sup>,ie<sup>iπ/4</sup>)</i> have the same relative phase and therefore the same combined probability. Multiplying both paths by a common phase changes no prediction. Multiplying only the second path by <i>e<sup>−iπ/2</sup></i> aligns the arrows and changes the result.</p>",
+    "heading": "Worked Example 17 - Global versus relative phase",
+    "kind": "example"
+   },
+   {
+    "body": "<p>A probability density (p(x)) is not itself a probability and may exceed one in units such as <i>mm<sup>−1</sup></i>. The probability of a pixel spanning <i>x<sub>a</sub></i> to <i>x<sub>b</sub></i> is</p><span class=\"fl-display\">P_{\\mathrm{pixel}}=\\int_{x_a}^{x_b}p(x)\\,dx</span><p>Finite pixels average fine structure. If fringe period is much smaller than pixel width, each pixel integrates several maxima and minima and records nearly the mean. This is one route to an apparently classical smooth curve even before environmental decoherence is discussed.</p><p>Detector efficiency (eta(x)) modifies observed density to a quantity proportional to (eta(x)p(x)). Flat-field calibration is therefore essential: periodic efficiency could mimic a fringe. A genuine interference pattern moves when phase or path difference changes; a fixed detector artifact does not.</p>",
+    "heading": "Laboratory 2 - Continuous densities and finite detector pixels",
+    "major": true
+   },
+   {
+    "body": "<p>Let <i>p(x)=p<sub>0</sub>[1+cos(2π x/d)]</i>. Integrating over exactly one period <i>d</i> gives <i>p<sub>0</sub>d</i> because the cosine integral vanishes. A pixel one period wide records no modulation even though the underlying density has unit visibility.</p>",
+    "heading": "Worked Example 18 - Pixel averaging",
+    "kind": "example"
+   },
+   {
+    "body": "<p>Suppose relative phase changes randomly from trial to trial. Averaging gives</p><span class=\"fl-display\">\\langle P\\rangle=P_1+P_2+2\\sqrt{P_1P_2}\\langle\\cos \\delta \\rangle</span><p>A uniform phase distribution has zero mean value of <i>cosδ</i>, leaving an incoherent sum. A narrow phase distribution retains contrast. Loss of visibility can therefore arise from uncontrolled classical phase noise, entanglement with an environment, path-amplitude imbalance, detector blur, or background. These mechanisms have similar histograms but different diagnostic controls.</p><p>Temporal coherence requires path delay shorter than the wave packet's coherence time. Spatial coherence requires the source preparation to maintain a phase relation across both openings. Narrowing an energy distribution can increase coherence length but reduces flux; source collimation can improve transverse coherence but also reduces rate.</p>",
+    "heading": "Laboratory 3 - Coherence as phase stability",
+    "major": true
+   },
+   {
+    "body": "<p>For zero-mean Gaussian phase fluctuation with variance <i>σ<sub>φ</sub><sup>2</sup></i>, the average phasor is <i>e<sup>−σ</sup><sub>φ</sub> <sub>2</sub><sup>/2</sup></i>. In an equal-path idealization, <i>V=e<sup>−σ</sup><sub>φ</sub><sub>2</sub><sup>/2</sup></i>. At <i>σ<sub>φ</sub>=1</i>, visibility is about <i>0.607</i>.</p>",
+    "heading": "Worked Example 19 - Gaussian phase noise",
+    "kind": "example"
+   },
+   {
+    "body": "<p>The nonrelativistic electron formula follows from <i>eV=p<sup>2</sup>/(2m)</i>. When (eV) becomes comparable with rest energy <i>m<sub>e</sub>c<sup>2</sup>=511 keV</i>, use total energy:</p><span class=\"fl-display\">(m_ec^2+eV)^2=p^2c^2+m_e^2c^4</span><p>Then <i>λ=h/p</i> still holds. The correction is already measurable well below <i>511 kV</i> in precision electron microscopy.</p><p>Acceleration voltage also affects practical optics. Shorter wavelength improves potential resolution, but chromatic energy spread, lens aberration, source coherence, scattering in the sample, and radiation damage can dominate. De Broglie wavelength is a necessary scale, not a guaranteed imaging resolution.</p>",
+    "heading": "Laboratory 4 - Momentum, voltage, and relativistic correction",
+    "major": true
+   },
+   {
+    "body": "<p>At <i>150 V</i>, kinetic energy divided by rest energy is <i>150/511000=2.94×10<sup>−4</sup></i>, so the nonrelativistic wavelength error is very small. At <i>100 kV</i>, the ratio is <i>0.196</i>, and relativistic correction should not be ignored.</p>",
+    "heading": "Worked Example 20 - Nonrelativistic validity check",
+    "kind": "example"
+   },
+   {
+    "body": "<p>A controlled phase <i>α</i> in one path changes</p><span class=\"fl-display\">P(x)=P_1(x)+P_2(x)+2\\sqrt{P_1(x)P_2(x)}\\cos [\\delta (x)+\\alpha ]</span><p>Scanning (alpha) moves bright positions into dark positions. This is a decisive signature because a detector's fixed sensitivity pattern does not follow the commanded phase. In an electron apparatus, phase can be changed by electrostatic potential, magnetic flux, path length, or biprism geometry; each requires its own dynamical model.</p>",
+    "heading": "Laboratory 5 - Phase shifters and moving fringes",
+    "major": true
+   },
+   {
+    "body": "<p>At a bin where <i>δ(x)=0</i>, an equal-path system is bright at <i>α=0</i>, halfway at <i>α=π/2</i>, and dark at <i>α=π</i>. The one-path counts remain unchanged. A phase scan therefore separates coherent cross terms from simple source drift.</p>",
+    "heading": "Worked Example 21 - Half-cycle scan",
+    "kind": "example"
+   },
+   {
+    "body": "<p>For symmetric pure two-path states with an optimal path marker, fringe visibility (mathcal V) and path distinguishability (mathcal D) obey a relation of the form</p><span class=\"fl-display\">\\mathcal D^2+\\mathcal V^2\\le1</span><p>This modern extension is not needed for the official qualitative conclusion, but it makes partial cases precise. Full visibility forces zero available path distinction; perfect distinction forces zero direct visibility. Mixed states and experimental imperfections make the inequality strict.</p><p>Distinguishability is an achievable guessing advantage based on marker states, not merely a researcher's feeling that paths look different. Visibility is measured from controlled phase-dependent extrema. Both need operational definitions.</p>",
+    "heading": "Laboratory 6 - Partial distinguishability and a quantitative tradeoff",
+    "major": true
+   },
+   {
+    "body": "<p>If measured visibility is <i>0.80</i>, ideal two-path distinguishability cannot exceed <i>√(1-0.80<sup>2</sup>)=0.60</i>. A claim of simultaneous <i>0.80</i> visibility and <i>0.90</i> path distinguishability would require rechecking definitions, postselection, and systematics.</p>",
+    "heading": "Worked Example 22 - Tradeoff check",
+    "kind": "example"
+   },
+   {
+    "body": "<p>Orthogonal path markers remove interference when the marker is ignored. If the marker is measured in a superposition basis, conditional subensembles can show complementary fringe and antifringe patterns. Adding those subensembles returns the no-fringe total. This is sometimes called quantum erasure because the selected marker basis does not reveal the original path.</p><p>Nothing changes a previously recorded distant event or sends information backward in time. Sorting requires classical comparison of records. The unconditional screen distribution never develops a signal controllable by a later remote choice. The phenomenon is an application of conditional probability and amplitude basis choice, not retrocausality.</p>",
+    "heading": "Laboratory 7 - Conditional fringes and quantum erasure",
+    "major": true
+   },
+   {
+    "body": "<p>Suppose marker result (+) gives <i>P<sub>+</sub>(x)=p<sub>0</sub>[1+cosδ(x)]</i> and result (-) gives <i>P<sub>-</sub>(x)=p<sub>0</sub>[1-cosδ(x)]</i>, each with equal weight. Their sum is <i>2p<sub>0</sub></i>, with no fringes. Each tagged subset has structure; the ignored-marker ensemble does not.</p>",
+    "heading": "Worked Example 23 - Fringe plus antifringe",
+    "kind": "example"
+   },
+   {
+    "body": "<p>For learners ready for one additional tool, write a two-path pure state and its density operator as</p><span class=\"fl-display\">|\\psi\\rangle=a|1\\rangle+b|2\\rangle,\\quad \\rho=|\\psi\\rangle\\langle\\psi|</span><p>Diagonal terms <i>|a|<sup>2</sup>,|b|<sup>2</sup></i> are path populations. Off-diagonal terms <i>ab<sup>*</sup></i> and <i>a<sup>*</sup>b</i> are coherences that produce interference.</p><p>Entanglement with orthogonal markers and ignoring them changes the reduced electron state to a matrix with the same diagonal populations but zero off-diagonal coherence. This representation makes clear that no electron probability disappears; only phase relation accessible to electron-only measurements is lost.</p>",
+    "heading": "Laboratory 8 - Density matrices as a bookkeeping extension",
+    "major": true
+   },
+   {
+    "body": "<p>If marker overlap is <i>μ</i>, the off-diagonal element becomes <i>μ ab<sup>*</sup></i>. For equal paths and real positive <i>μ</i>, visibility scales as <i>|μ|</i>. The limits <i>μ=1</i> and <i>μ=0</i> reproduce coherent and fully marked cases.</p>",
+    "heading": "Worked Example 24 - Coherence factor",
+    "kind": "example"
+   },
+   {
+    "body": "<p>The uncertainty bound uses standard deviations. A Gaussian wave packet can attain equality:</p><span class=\"fl-display\">\\Delta x\\Delta p_x=\\frac{\\hbar }2</span><p>Other shapes generally have larger products. A rectangular top-hat position function has sharp edges and slowly decaying momentum components; careless width definitions can even make variance behavior surprising. Thus a slit width should not automatically be substituted for <i>Δ x</i> with exact factor one.</p><p>The Fourier lesson remains robust. Narrowing spatial structure broadens the wave-number spectrum. Diffraction angle uses measures such as first zero or full width, while uncertainty uses RMS spread. Both scale inversely with aperture size but numerical constants differ.</p>",
+    "heading": "Laboratory 9 - Gaussian minimum-uncertainty states",
+    "major": true
+   },
+   {
+    "body": "<p>For a minimum-uncertainty Gaussian, doubling <i>Δ x</i> halves the minimum <i>Δ p<sub>x</sub></i>. The product remains ℏ<i>/2</i>. If momentum width stayed unchanged instead, the new product would be larger than the minimum and still allowed.</p>",
+    "heading": "Worked Example 25 - Doubling localization width",
+    "kind": "example"
+   },
+   {
+    "body": "<p>The movable plate plays two roles: it can be a momentum meter for path recoil or a position reference defining slit geometry. Quantum uncertainty prevents it from being arbitrarily good at both roles. Precise initial momentum is required to notice a tiny change, while precise position is required to maintain a stable phase reference.</p><p>Mass alone does not evade the logic. For a free massive plate, a given velocity uncertainty corresponds to larger momentum uncertainty, but experimental path kicks and required spatial stability scale with the complete geometry. Cooling, isolation, and squeezing can redistribute uncertainties, yet no state violates the product bound.</p>",
+    "heading": "Laboratory 10 - Recoil measurement as a reference-frame problem",
+    "major": true
+   },
+   {
+    "body": "<p>Prepare the plate narrowly in position: fringes have a stable origin, but plate momentum is broad and recoil routes overlap. Prepare it narrowly in momentum: route kicks can separate, but position varies and fringes shift across trials. The two setups answer different questions; neither supplies simultaneous ideal records.</p>",
+    "heading": "Worked Example 26 - Forward and reverse design choices",
+    "kind": "example"
+   },
+   {
+    "body": "<p>Classical ignorance means a definite phase exists but the experimenter does not know it; in principle, monitoring the noise source can sort data and recover fringes. Quantum decoherence means the phase becomes correlated with environmental states. If those states remain coherently accessible, a global measurement could in principle reveal correlations; in practice macroscopic environments disperse information into enormous uncontrolled degrees of freedom.</p><p>Both mechanisms can produce the same reduced density pattern. Diagnose them by controlling environment, monitoring phase noise, changing interaction strength, and testing reversibility. Calling every low-visibility result decoherence without these controls hides ordinary vibration or bandwidth problems.</p>",
+    "heading": "Laboratory 11 - Decoherence is not ordinary ignorance alone",
+    "major": true
+   },
+   {
+    "body": "<p>A vibrating mirror with logged displacement permits phase correction during analysis, restoring visibility. Scattered thermal photons whose full states are unrecorded generally cannot be corrected from mirror data. The first is monitored classical noise; the second is environmental path marking.</p>",
+    "heading": "Worked Example 27 - Two averaging mechanisms",
+    "kind": "example"
+   },
+   {
+    "body": "<p>Draw a tree from preparation to final records. Branches are alternatives, but whether they interfere depends on whether they rejoin at exactly the same complete final state. Alternatives ending at different detector ports never interfere with each other as one event. Alternatives ending at the same port but different unobserved orthogonal marker states also fail to interfere in port-only statistics. Alternatives identical in every recorded degree can.</p><p>This method prevents slogans from replacing analysis. The question is not whether you personally know the route; it is whether physical states contain the information. Nor is every apparatus component automatically a measurement: a symmetric phase plate can interact without distinguishing paths and preserve coherence.</p>",
+    "heading": "Laboratory 12 - Building a rigorous alternative tree",
+    "major": true
+   },
+   {
+    "body": "<p>Paths A and B reach detector 1 with identical environment states; path C reaches detector 1 with an orthogonal emitted photon. Add amplitudes for A and B, square their sum, then add the probability for C:</p><span class=\"fl-display\">P_1=|\\phi _A+\\phi _B|^2+|\\phi _C|^2</span><p>Adding all three amplitudes or all three probabilities would each be wrong.</p>",
+    "heading": "Worked Example 28 - Three alternatives",
+    "kind": "example"
+   },
+   {
+    "body": "<p>An apparatus component interacts strongly with both paths in exactly the same way. Must interference vanish?</p>",
+    "heading": "Concept Check 9",
+    "kind": "check",
+    "answer": "<p>No. A common interaction can add global phase or shared dynamics without creating a distinguishable path record.</p>"
+   },
+   {
+    "body": "<p>Do not confuse alternatives with steps that all occur. If an electron is prepared, passes a lens, and reaches a detector, those are sequential stages; their amplitudes compose through dynamics. If it can reach the same detector through path A or path B, those are alternatives; their amplitudes add when indistinguishable. If it can finish at detector 1 or detector 2, those are exclusive outcomes; their probabilities sum to one.</p><p>Tree diagrams help, but labels must include the complete final state. Two branches that look geometrically separate can interfere after recombination. Two branches at the same position can fail to interfere if polarization, spin, or environment distinguishes them.</p>",
+    "heading": "Workshop 13 - Sequential events versus alternative events",
+    "major": true
+   },
+   {
+    "body": "<p>An amplitude <i>a<sub>j</sub></i> reaches slit <i>j</i>, and <i>b<sub>j</sub>(x)</i> propagates from that slit to <i>x</i>. The path amplitude is <i>a<sub>j</sub>b<sub>j</sub>(x)</i>, a product across sequential stages. The total is</p><span class=\"fl-display\">\\phi (x)=a_1b_1(x)+a_2b_2(x)</span><p>a sum across alternatives.</p>",
+    "heading": "Worked Example 29 - Two stages, two alternatives",
+    "kind": "example"
+   },
+   {
+    "body": "<p>Quantum randomness does not suspend energy, momentum, charge, or angular momentum conservation. These laws restrict which final events receive nonzero amplitude and correlate different outcomes. A screen absorbs an electron's charge and energy in each event even though landing position is probabilistic. A which-path photon exchanges momentum with the electron and apparatus, and the complete momentum ledger includes all components.</p><p>Symmetry also shapes amplitudes. Identical paths with mirror symmetry have equal magnitudes at the center. Translating a phase plate changes relative phase while leaving one-path flux approximately fixed. Conservation and symmetry are therefore powerful error checks before interpreting probability.</p>",
+    "heading": "Workshop 14 - Conservation laws constrain amplitudes",
+    "major": true
+   },
+   {
+    "body": "<p>After observing data, a researcher may update a classical probability for competing hypotheses using Bayes' rule. That change reflects information about a fixed model. Quantum amplitude addition occurs before an outcome and contains phase-dependent cross terms. The two kinds of probability reasoning coexist but should not be conflated.</p><p>For example, counts update belief about whether a phase shifter is miscalibrated. Within each candidate calibration, quantum amplitudes still predict the count distribution. Bayesian uncertainty over phase can average fringes, but it does not turn probabilities themselves into complex amplitudes.</p>",
+    "heading": "Workshop 15 - Bayesian updating is not quantum interference",
+    "major": true
+   },
+   {
+    "body": "<p>If phase is equally likely <i>0</i> or <i>π</i>, an equal-path bright-bin prediction alternates between maximum and minimum. Averaging the two model probabilities gives the incoherent mean. Learning the phase from a monitor lets the researcher sort trials and recover the two conditional patterns.</p>",
+    "heading": "Worked Example 30 - Unknown phase",
+    "kind": "example"
+   },
+   {
+    "body": "<p>Conditional quantum-erasure patterns can be striking, but the remote or unconditioned marginal must remain unchanged by a choice whose result is unavailable locally. This no-signaling check prevents claims of controllable faster-than-light communication. A local observer sees the sum over remote marker outcomes; complementary fringes cancel.</p><p>To verify experimentally, compare local count distributions before receiving marker labels under every remote basis setting. They should agree within uncertainty. Only after classical labels arrive can the local data be partitioned into structured subsets.</p>",
+    "heading": "Workshop 16 - No-signaling check for conditional experiments",
+    "major": true
+   },
+   {
+    "body": "<p>False visibility can arise from detector gain stripes, source drift synchronized with scanning, nonlinear dead time, background subtraction, mechanical hysteresis, or selecting favorable bins. Lost visibility can arise from vibration, spectral bandwidth, path imbalance, polarization mismatch, finite pixels, multiple scattering, or imperfect collimation.</p><p>A credible experiment interleaves phase settings instead of measuring them in time blocks, masks analysis choices, publishes one-slit controls, and fits count statistics with detector calibration. Replication should move fringes under a physical phase change. A visually wavy plot alone is not evidence.</p>",
+    "heading": "Workshop 17 - Sources of systematic error in an interference lab",
+    "major": true
+   },
+   {
+    "body": "<p>If a detector misses closely spaced events, high-rate bright fringes are suppressed more than dark fringes, reducing visibility. Repeating at half flux while preserving single-particle coherence tests this detector nonlinearity: true normalized visibility should remain stable after correction.</p>",
+    "heading": "Worked Example 31 - Dead-time bias",
+    "kind": "example"
+   },
+   {
+    "body": "<p>When a wave packet remains narrow relative to the scale on which forces vary and decoherence continually localizes relevant variables, its center can approximately follow Newtonian motion. This is why cloud-chamber tracks and macroscopic trajectories are useful. The approximation does not assign a path to an unmeasured coherent two-slit alternative where interference is essential.</p><p>The correct question is not whether trajectories are forbidden words. It is which experiment and theory make a trajectory-like variable predictive. A localized monitored packet supports one; a coherent superposition may not support a context-independent classical route.</p>",
+    "heading": "Workshop 18 - Classical paths as approximations",
+    "major": true
+   },
+   {
+    "body": "<p>Before finalizing any solution, ask seven questions. What is the complete event? Are alternatives distinguishable? Did I add amplitudes before squaring? Are probabilities normalized over exclusive outcomes? Did I keep relative phase? Could finite resolution average the pattern? Does an uncertainty use standard deviations with compatible units?</p><p>Then test limits: remove one path, set phases equal, set them opposite, make marker states identical, make them orthogonal, and let ℏ become negligible compared with action scales. A correct expression should turn smoothly into the corresponding one-path, bright, dark, coherent, incoherent, and classical approximations.</p>",
+    "heading": "Workshop 19 - Final reasoning audit",
+    "major": true
+   },
+   {
+    "body": "<p>A calculation gives negative probability at a dark fringe. What failed?</p>",
+    "heading": "Concept Check 10",
+    "kind": "check",
+    "answer": "<p>Interference can make a cross term negative, but the complete absolute square cannot be negative. The amplitude expansion, normalization, or approximation was mishandled.</p>"
+   },
+   {
+    "body": "<p>Quantum effects become prominent when alternative actions differ by amounts comparable with ℏ. A path contribution carries phase proportional to action divided by ℏ. When many nearby paths have rapidly varying phases, most cancel and stationary-action regions dominate, helping classical motion emerge. This broader viewpoint connects the two-slit phase difference to mechanics without claiming that the introductory chapter derives path integrals.</p><p>A tiny geometric displacement can matter for electrons because their wavelength is tiny and phase accumulates rapidly. Conversely, a mechanically large motion can be irrelevant if it adds the same phase to both paths. Only relative phase enters interference.</p>",
+    "heading": "Workshop 20 - Phase-space scale and action",
+    "major": true
+   },
+   {
+    "body": "<p>A path-length change of <i>λ/20</i> adds phase <i>2π/20=0.314 rad</i>. In an equal-path bright bin, intensity factor changes from <i>4a<sup>2</sup></i> to <i>4a<sup>2</sup>cos<sup>2</sup>(0.157)</i>, about <i>0.976</i> of maximum. Repeated small drifts can still reduce visibility when their signs vary.</p>",
+    "heading": "Worked Example 32 - Phase sensitivity",
+    "kind": "example"
+   },
+   {
+    "body": "<p>A source may emit several energies or transverse directions. Each coherent component produces its own fringe phase and spacing; if source labels are unobserved and mutually incoherent, observed probability is a weighted sum of component probabilities. Broad energy spread can wash out fringes because different wavelengths place maxima at different positions.</p><p>This is distinct from path incoherence within one component, although both reduce the final cross term. Energy filtering or heralding narrows the preparation at the cost of rate. State preparation belongs in the complete-event definition.</p>",
+    "heading": "Workshop 21 - Mixed preparations",
+    "major": true
+   },
+   {
+    "body": "<p>Equal source fractions with wavelengths <i>λ</i> and <i>1.05λ</i> have slightly different fringe periods. Near the center they align; far away their phases drift apart and averaged visibility falls. The envelope reveals coherence length and bandwidth.</p>",
+    "heading": "Worked Example 33 - Two wavelengths",
+    "kind": "example"
+   },
+   {
+    "body": "<p>Quantum mechanics is mysterious in the sense that its rules resist classical visualization, not in the sense that predictions are vague. Use precise verbs: amplitudes superpose, events are detected, records distinguish, states become entangled, probabilities normalize, and distributions are measured. Avoid saying an electron knows, decides, senses observation, or changes because a person looked.</p><p>Interpretive curiosity is legitimate, but empirical statements should remain shared. Different interpretations must agree on detector probabilities, marker correlations, and uncertainty tests within their common domain. A learner who can calculate those results, design controls, and state assumptions has understood the chapter even without adopting one preferred picture.</p>",
+    "heading": "Workshop 22 - Scientific language for the mystery",
+    "major": true
+   },
+   {
+    "body": "<p>Take an unfamiliar interference proposal and write its event tree. Label every degree of freedom that could store path information: position, polarization, spin, vibration, emitted radiation, timing, and detector state. Mark which branches end identically and which end orthogonally. Predict the distribution by grouping coherent branches, then propose one controlled change that makes a marker overlap vary continuously. This exercise turns complementarity from a slogan into an experimental calculation.</p>",
+    "heading": "Final transfer exercise",
+    "major": true
+   },
+   {
+    "body": "<p>Interference data should not be collected until a visually pleasing pattern appears and then stopped. Set exposure, binning, excluded intervals, phase points, and fit model before examining the final result. Otherwise optional stopping and flexible analysis inflate apparent evidence. Monitor source flux and apparatus drift in independent channels, and preserve raw time tags so alternative systematic models can be tested.</p><p>Report both statistical and systematic uncertainty. More events shrink counting noise but do not repair an uncalibrated phase shifter, nonlinear detector, or unstable slit spacing. A robust result survives reasonable bin changes, separate-day replication, and blinded analysis choices.</p>",
+    "heading": "Workshop 23 - Reproducibility and stopping rules",
+    "major": true
+   },
+   {
+    "body": "<p>To measure a bin probability near <i>0.10</i> with relative counting uncertainty about <i>2%</i>, the bin needs roughly <i>N<sub>i</sub>≈1/(0.02)<sup>2</sup>=2500</i> counts. If only one tenth of accepted events enter that bin, total accepted exposure should be about (25{,}000), before adding margin for background and model fitting.</p>",
+    "heading": "Worked Example 34 - Exposure planning",
+    "kind": "example"
+   },
+   {
+    "body": "<p>Why can ten times more data leave a wrong conclusion unchanged?</p>",
+    "heading": "Concept Check 11",
+    "kind": "check",
+    "answer": "<p>Random uncertainty shrinks only by about <i>√(10)</i>, while a shared systematic bias remains. Precision is not accuracy.</p><p>At mastery, you should be able to explain the same experiment three ways: with complex-arrow geometry, with complete-event alternatives, and with a physical marker-state description. Agreement among those views is a powerful check. When they disagree, inspect whether you changed the event definition, ignored a record, or squared before the coherent sum was complete.</p><p>Always finish by checking normalization, units, phase limits, and physical distinguishability.</p>"
+   }
+  ]
+ },
+ {
+  "id": "review",
+  "title": "Review and reference",
+  "page": 30,
+  "groups": [
+   {
+    "body": "<ul><li>Classical bullet routes form an ordinary probability mixture.</li><li>Classical wave amplitudes superpose, and their squared magnitude contains a phase-dependent cross term.</li><li>Electrons arrive as whole localized events yet build an interference probability distribution.</li><li>One-at-a-time operation does not remove electron interference.</li><li>Quantum theory assigns complex amplitudes and uses the Born rule <i>P=|φ|<sup>2</sup></i>.</li><li>Indistinguishable alternatives require amplitude addition; recorded alternatives require probability addition.</li><li>Closing a slit changes the complete amplitude, not merely a hidden subpopulation.</li><li>A which-path photon creates a physical record and removes or reduces interference.</li><li>Dimming fixed-wavelength light reduces the tagged fraction, not photon momentum.</li><li>Increasing wavelength softens recoil but degrades path resolution.</li><li>Marker-state overlap controls partial interference in a modern description.</li><li>Quantum mechanics predicts stable event probabilities without generally predicting an individual outcome.</li><li>Position and momentum standard deviations obey <i>Δ xΔ p<sub>x</sub>≥</i>ℏ<i>/2</i>.</li><li>A recoil-based path measurement makes the slit plate's position too uncertain to preserve fringe phase.</li><li>Macroscopic classical behavior follows from tiny wavelengths, coarse resolution, and decoherence.</li></ul>",
+    "heading": "Chapter summary"
+   },
+   {
+    "heading": "Formula sheet",
+    "kind": "part",
+    "body": ""
+   },
+   {
+    "body": "<span class=\"fl-display\">P_{12}=P_1+P_2</span><p>for consistently weighted exclusive routes.</p>",
+    "heading": "Classical mixture"
+   },
+   {
+    "body": "<span class=\"fl-display\">P=|\\phi _1+\\phi _2|^2=P_1+P_2+2\\sqrt{P_1P_2}\\cos \\delta</span>",
+    "heading": "Amplitude interference"
+   },
+   {
+    "body": "<span class=\"fl-display\">P_{\\max,\\min}=(\\sqrt{P_1}\\pm\\sqrt{P_2})^2</span><span class=\"fl-display\">\\mathcal V=\\frac{P_{\\max}-P_{\\min}}{P_{\\max}+P_{\\min}}</span>",
+    "heading": "Extrema and visibility"
+   },
+   {
+    "body": "<span class=\"fl-display\">\\delta =\\frac{2\\pi\\Delta r}{\\lambda }</span>",
+    "heading": "Phase from path difference"
+   },
+   {
+    "body": "<span class=\"fl-display\">\\lambda =\\frac hp,\\quad \\Delta x\\approx \\frac{\\lambda  L}d</span>",
+    "heading": "Matter wavelength and fringe spacing"
+   },
+   {
+    "body": "<span class=\"fl-display\">E_\\gamma =\\frac{hc}{\\lambda },\\quad  p_\\gamma =\\frac h{\\lambda }</span>",
+    "heading": "Photon energy and momentum"
+   },
+   {
+    "body": "<span class=\"fl-display\">P=|\\phi |^2</span><span class=\"fl-display\">\\phi =\\sum_j\\phi _j\\quad \\text{for indistinguishable alternatives}</span><span class=\"fl-display\">P=\\sum_j P_j\\quad \\text{for recorded exclusive alternatives}</span>",
+    "heading": "Born rule and alternative rules"
+   },
+   {
+    "body": "<span class=\"fl-display\">\\Delta x\\Delta p_x\\ge\\frac{\\hbar }2</span>",
+    "heading": "Uncertainty"
+   },
+   {
+    "body": "<p><b>Amplitude:</b> Complex number whose absolute square contributes a probability.</p><p><b>Born rule:</b> Rule <i>P=|φ|<sup>2</sup></i> connecting amplitude to probability.</p><p><b>Coherence:</b> Preservation of a stable phase relation between alternatives.</p><p><b>Complementarity:</b> Mutual limitation on displaying interference and obtaining distinguishing alternative records in one setup.</p><p><b>Decoherence:</b> Suppression of interference when alternatives become correlated with uncontrolled or ignored degrees of freedom.</p><p><b>de Broglie wavelength:</b> Matter wavelength <i>h/p</i>.</p><p><b>Distinguishable alternatives:</b> Alternatives correlated with physically separable records or final states.</p><p><b>Event:</b> Specified preparation-to-outcome occurrence for which quantum theory assigns a probability.</p><p><b>Fringe visibility:</b> Normalized contrast between interference maximum and minimum.</p><p><b>Ideal experiment:</b> Idealization in which relevant initial and final conditions are specified.</p><p><b>Interference term:</b> Phase-dependent cross term produced by squaring a sum of amplitudes.</p><p><b>Marker state:</b> Detector or environmental state correlated with an alternative.</p><p><b>Probability density:</b> Probability per unit continuous coordinate, integrated over a region to obtain probability.</p><p><b>Which-path information:</b> Physical information capable of distinguishing alternatives.</p><p><b>Uncertainty relation:</b> Lower bound on the product of statistical spreads for noncommuting observables.</p>",
+    "heading": "Glossary"
+   }
+  ]
+ }
+]);

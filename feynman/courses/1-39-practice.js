@@ -1,0 +1,674 @@
+Feynman.add('1-39', 'practice', {
+ "questions": [
+  {
+   "id": "MCQ-01",
+   "page": 5,
+   "prompt": "<p>Why does kinetic theory emphasize averages?</p>",
+   "choices": [
+    "Newton's laws forbid molecular motion.",
+    "A macroscopic sample contains too many molecules for individual trajectories to be useful, while averages are stable and measurable.",
+    "Every molecule always has the average speed.",
+    "Pressure is independent of collisions."
+   ]
+  },
+  {
+   "id": "MCQ-02",
+   "page": 6,
+   "prompt": "<p>Pressure on a wall is microscopically</p>",
+   "choices": [
+    "Molecular energy per unit volume with no directional factor in every case.",
+    "Normal momentum delivered per unit time per unit area.",
+    "The number of molecules only.",
+    "Tangential velocity divided by mass."
+   ]
+  },
+  {
+   "id": "MCQ-03",
+   "page": 6,
+   "prompt": "<p>An elastic collision with a fixed wall reverses molecular normal momentum from <i>mv<sub>x</sub></i> to <i>-mv<sub>x</sub></i>. The wall receives impulse</p>",
+   "choices": [
+    "Zero",
+    "<i>mv<sub>x</sub>/2</i>",
+    "<i>mv<sub>x</sub><sup>2</sup></i>",
+    "<i>2mv<sub>x</sub></i>"
+   ]
+  },
+  {
+   "id": "MCQ-04",
+   "page": 6,
+   "prompt": "<p>Why does the collision rate with a wall contain a factor of <i>v<sub>x</sub></i>?</p>",
+   "choices": [
+    "Each fast molecule has greater mass.",
+    "Pressure is defined as velocity.",
+    "Only stationary molecules collide.",
+    "Faster molecules sweep a thicker source slab toward the wall per unit time."
+   ]
+  },
+  {
+   "id": "MCQ-05",
+   "page": 6,
+   "prompt": "<p>For an isotropic gas, <i>mean(v<sub>x</sub><sup>2</sup>)</i> equals</p>",
+   "choices": [
+    "<i>mean(v<sup>2</sup>)</i>",
+    "Zero",
+    "<i>3mean(v<sup>2</sup>)</i>",
+    "<i>mean(v<sup>2</sup>)/3</i>"
+   ]
+  },
+  {
+   "id": "MCQ-06",
+   "page": 6,
+   "prompt": "<p>The kinetic-theory pressure formula for nonrelativistic particles is</p>",
+   "choices": [
+    "<i>P=nmmean(v<sub>x</sub>)</i>",
+    "<i>P=nmean(v<sup>2</sup>)/m</i>",
+    "<i>P=nmmean(v<sub>x</sub><sup>2</sup>)</i>",
+    "<i>P=m/(nV)</i>"
+   ]
+  },
+  {
+   "id": "MCQ-07",
+   "page": 7,
+   "prompt": "<p>For a monatomic ideal gas, the relation between pressure-volume product and internal energy is</p>",
+   "choices": [
+    "<i>PV=3U/2</i>",
+    "<i>PV=2U/3</i>",
+    "<i>PV=U</i>",
+    "<i>PV=0</i>"
+   ]
+  },
+  {
+   "id": "MCQ-08",
+   "page": 7,
+   "prompt": "<p>During compression, <i>dV&lt;0</i>. Work done on the gas is</p>",
+   "choices": [
+    "<i>P dV&lt;0</i> and defined as positive work on the gas",
+    "Always zero",
+    "<i>-P dV&gt;0</i>",
+    "Independent of pressure"
+   ]
+  },
+  {
+   "id": "MCQ-09",
+   "page": 7,
+   "prompt": "<p>A reversible adiabatic process has</p>",
+   "choices": [
+    "Constant temperature in every case.",
+    "Zero work.",
+    "No heat transfer through the boundary.",
+    "Constant pressure in every case."
+   ]
+  },
+  {
+   "id": "MCQ-10",
+   "page": 7,
+   "prompt": "<p>For a monatomic ideal gas, the adiabatic exponent is</p>",
+   "choices": [
+    "<i>5/3</i>",
+    "<i>4/3</i>",
+    "<i>1</i>",
+    "<i>3/5</i>"
+   ]
+  },
+  {
+   "id": "MCQ-11",
+   "page": 7,
+   "prompt": "<p>Which law describes a reversible adiabatic ideal-gas path with constant <i>γ</i>?</p>",
+   "choices": [
+    "<i>PV=constant</i> for every adiabatic path",
+    "<i>P/V=constant</i>",
+    "<i>PV<sup>γ</sup>=constant</i>",
+    "<i>P<sup>γ</sup> V=0</i>"
+   ]
+  },
+  {
+   "id": "MCQ-12",
+   "page": 8,
+   "prompt": "<p>Compressing a monatomic ideal gas adiabatically to half its volume changes pressure by a factor</p>",
+   "choices": [
+    "<i>2</i>",
+    "<i>2<sup>5/3</sup></i>",
+    "<i>1/2</i>",
+    "<i>2<sup>3/5</sup></i>"
+   ]
+  },
+  {
+   "id": "MCQ-13",
+   "page": 8,
+   "prompt": "<p>The more general isotropic-particle pressure relation is</p>",
+   "choices": [
+    "<i>PV=Nmean(</i><b><i>p</i></b> <i>·</i> <b><i>v</i></b><i>)/3</i>",
+    "<i>PV=Nmean(p)</i> with no velocity",
+    "<i>PV=3Nmean(</i><b><i>p</i></b> <i>·</i> <b><i>v</i></b><i>)</i>",
+    "<i>PV=Nmc<sup>2</sup></i> for every gas"
+   ]
+  },
+  {
+   "id": "MCQ-14",
+   "page": 8,
+   "prompt": "<p>For a photon, <b><i>p</i></b> <i>·</i> <b><i>v</i></b> equals</p>",
+   "choices": [
+    "Its energy <i>E</i>",
+    "Zero",
+    "<i>E/c</i>",
+    "<i>Ec</i>"
+   ]
+  },
+  {
+   "id": "MCQ-15",
+   "page": 8,
+   "prompt": "<p>An isotropic photon gas obeys</p>",
+   "choices": [
+    "<i>P=u/3</i>",
+    "<i>P=u</i>",
+    "<i>P=3u</i>",
+    "<i>P=0</i>"
+   ]
+  },
+  {
+   "id": "MCQ-16",
+   "page": 8,
+   "prompt": "<p>The adiabatic exponent of an equilibrated photon gas is</p>",
+   "choices": [
+    "<i>5/3</i>",
+    "<i>7/5</i>",
+    "<i>4/3</i>",
+    "<i>1/3</i>"
+   ]
+  },
+  {
+   "id": "MCQ-17",
+   "page": 9,
+   "prompt": "<p>Which relation holds for adiabatic compression of a photon gas?</p>",
+   "choices": [
+    "<i>PV<sup>5/3</sup>=constant</i>",
+    "<i>P/V=constant</i>",
+    "<i>PU=0</i>",
+    "<i>PV<sup>4/3</sup>=constant</i>"
+   ]
+  },
+  {
+   "id": "MCQ-18",
+   "page": 9,
+   "prompt": "<p>A normally incident absorbed beam has pressure <i>I/c</i>, whereas an isotropic photon gas has <i>u/3</i>, because</p>",
+   "choices": [
+    "Photons lose mass in a box.",
+    "The speed of light differs by direction.",
+    "Energy conservation fails for the beam.",
+    "Their angular distributions differ."
+   ]
+  },
+  {
+   "id": "MCQ-19",
+   "page": 9,
+   "prompt": "<p>At thermal equilibrium, two molecular species have equal</p>",
+   "choices": [
+    "Mean speed",
+    "Mean translational kinetic energy per molecule.",
+    "Molecular mass",
+    "Every instantaneous velocity"
+   ]
+  },
+  {
+   "id": "MCQ-20",
+   "page": 9,
+   "prompt": "<p>At one temperature, heavier molecules generally have</p>",
+   "choices": [
+    "The same root-mean-square speed.",
+    "Larger mean translational energy.",
+    "Smaller root-mean-square speed.",
+    "Zero momentum."
+   ]
+  },
+  {
+   "id": "MCQ-21",
+   "page": 9,
+   "prompt": "<p>Why is equal pressure alone not necessarily full thermal equilibrium?</p>",
+   "choices": [
+    "Pressure has no molecular meaning.",
+    "Fluctuating microscopic impacts can still transfer energy between differently prepared systems.",
+    "Equal pressure requires zero density.",
+    "Temperature can never equilibrate."
+   ]
+  },
+  {
+   "id": "MCQ-22",
+   "page": 10,
+   "prompt": "<p>In an equilibrium elastic collision analysis, repeated collisions make the relative velocity direction</p>",
+   "choices": [
+    "Always parallel to the center-of-mass velocity.",
+    "Always zero.",
+    "Fixed by molecular color.",
+    "Isotropic and uncorrelated with the center-of-mass direction."
+   ]
+  },
+  {
+   "id": "MCQ-23",
+   "page": 10,
+   "prompt": "<p>The average translational kinetic energy per molecule in three dimensions is</p>",
+   "choices": [
+    "<i>3kT/2</i>",
+    "<i>kT/2</i>",
+    "<i>3kT</i>",
+    "<i>k/T</i>"
+   ]
+  },
+  {
+   "id": "MCQ-24",
+   "page": 10,
+   "prompt": "<p>The mean kinetic energy associated with one Cartesian component is</p>",
+   "choices": [
+    "<i>3kT/2</i>",
+    "<i>kT/2</i>",
+    "<i>kT</i>",
+    "Zero"
+   ]
+  },
+  {
+   "id": "MCQ-25",
+   "page": 10,
+   "prompt": "<p>Why must temperature in <i>PV=NkT</i> be absolute?</p>",
+   "choices": [
+    "The zero of the scale corresponds to vanishing classical thermal energy.",
+    "Celsius and kelvin have identical zeros.",
+    "Pressure is measured in degrees.",
+    "Boltzmann's constant changes with the chosen offset."
+   ]
+  },
+  {
+   "id": "MCQ-26",
+   "page": 10,
+   "prompt": "<p>The microscopic ideal-gas law is</p>",
+   "choices": [
+    "<i>PV=NRT</i> when <i>N</i> is molecule count",
+    "<i>P=NV/T</i>",
+    "<i>PV=k/T</i>",
+    "<i>PV=NkT</i>"
+   ]
+  },
+  {
+   "id": "MCQ-27",
+   "page": 11,
+   "prompt": "<p>The molar ideal-gas law is</p>",
+   "choices": [
+    "<i>PV=n<sub>mol</sub>kT</i>",
+    "<i>PV=N<sub>A</sub> T/R</i>",
+    "<i>PV=RT/n<sub>mol</sub></i>",
+    "<i>PV=n<sub>mol</sub>RT</i>"
+   ]
+  },
+  {
+   "id": "MCQ-28",
+   "page": 11,
+   "prompt": "<p>At equal pressure, volume, and temperature, two ideal gases contain</p>",
+   "choices": [
+    "Equal numbers of molecules.",
+    "Equal molecular masses.",
+    "Equal root-mean-square speeds.",
+    "Equal internal structures."
+   ]
+  },
+  {
+   "id": "MCQ-29",
+   "page": 11,
+   "prompt": "<p>The relation between <i>R</i> and <i>k</i> is</p>",
+   "choices": [
+    "<i>R=k/N<sub>A</sub></i>",
+    "<i>R=N<sub>A</sub>/k</i>",
+    "<i>R=N<sub>A</sub>k</i>",
+    "<i>R=k</i> exactly in SI"
+   ]
+  },
+  {
+   "id": "MCQ-30",
+   "page": 11,
+   "prompt": "<p>A mole is</p>",
+   "choices": [
+    "A specified number of entities, exactly <i>N<sub>A</sub></i>.",
+    "A unit of molecular mass only.",
+    "A fixed gas volume at every temperature and pressure.",
+    "The same as one molecule."
+   ]
+  },
+  {
+   "id": "MCQ-31",
+   "page": 11,
+   "prompt": "<p>At fixed amount and temperature, doubling ideal-gas volume changes pressure to</p>",
+   "choices": [
+    "Twice",
+    "One half.",
+    "Four times",
+    "Unchanged"
+   ]
+  },
+  {
+   "id": "MCQ-32",
+   "page": 12,
+   "prompt": "<p>At fixed density, doubling absolute temperature changes ideal-gas pressure to</p>",
+   "choices": [
+    "One half",
+    "Four times",
+    "Twice as large.",
+    "Unchanged"
+   ]
+  },
+  {
+   "id": "MCQ-33",
+   "page": 12,
+   "prompt": "<p>The RMS molecular speed scales with temperature as</p>",
+   "choices": [
+    "<i>T</i>",
+    "<i>√(T)</i>",
+    "<i>T<sup>2</sup></i>",
+    "<i>1/T</i>"
+   ]
+  },
+  {
+   "id": "MCQ-34",
+   "page": 12,
+   "prompt": "<p>At fixed temperature, quadrupling molecular mass makes <i>v<sub>rms</sub></i></p>",
+   "choices": [
+    "Four times as large.",
+    "One quarter as large.",
+    "Unchanged.",
+    "One half as large."
+   ]
+  },
+  {
+   "id": "MCQ-35",
+   "page": 12,
+   "prompt": "<p>Internal molecular vibration changes which quantity most directly?</p>",
+   "choices": [
+    "The molecule-count form of ideal translational pressure at a given <i>N,V,T</i>.",
+    "Boltzmann's constant.",
+    "Internal energy and heat capacity.",
+    "The definition of volume."
+   ]
+  },
+  {
+   "id": "MCQ-36",
+   "page": 12,
+   "prompt": "<p>Why can an entire molecule be treated as one pressure-carrying particle?</p>",
+   "choices": [
+    "Its atoms have no relative motion.",
+    "Its center-of-mass translational energy equilibrates to <i>3kT/2</i>.",
+    "Its mass is always one atomic unit.",
+    "Internal forces supply net external momentum."
+   ]
+  },
+  {
+   "id": "MCQ-37",
+   "page": 13,
+   "prompt": "<p>Which condition most threatens the ideal-gas approximation?</p>",
+   "choices": [
+    "Low density and weak interactions.",
+    "A large molecule count by itself at fixed low density.",
+    "High density where molecular size and attraction significantly affect states.",
+    "Using kelvin units."
+   ]
+  },
+  {
+   "id": "MCQ-38",
+   "page": 13,
+   "prompt": "<p>Pressure fluctuations become relatively smaller for macroscopic sampling because</p>",
+   "choices": [
+    "Molecules stop colliding.",
+    "Each impulse becomes exactly zero.",
+    "Pressure loses units.",
+    "Many nearly independent collision impulses are averaged."
+   ]
+  },
+  {
+   "id": "MCQ-39",
+   "page": 13,
+   "prompt": "<p>A gas has zero mean velocity in the container frame. Why can its pressure be nonzero?</p>",
+   "choices": [
+    "Its molecules have zero kinetic energy.",
+    "Pressure depends on mean squared normal velocity, not mean signed velocity.",
+    "Only gravity creates pressure.",
+    "Positive and negative impulses cancel on the same wall."
+   ]
+  },
+  {
+   "id": "MCQ-40",
+   "page": 13,
+   "prompt": "<p>If wall collisions were perfectly sticking rather than elastic, impulse per normally incident molecule would be approximately</p>",
+   "choices": [
+    "<i>mv<sub>x</sub></i>, half the elastic reversal value.",
+    "<i>2mv<sub>x</sub></i>",
+    "Zero",
+    "<i>mv<sub>x</sub><sup>2</sup></i>"
+   ]
+  },
+  {
+   "id": "MCQ-41",
+   "page": 13,
+   "prompt": "<p>Why does pressure depend on molecular number density?</p>",
+   "choices": [
+    "More molecules per volume produce proportionally more wall collisions at a given velocity distribution.",
+    "Density changes the mass of each molecule.",
+    "It changes the area unit.",
+    "It eliminates isotropy."
+   ]
+  },
+  {
+   "id": "MCQ-42",
+   "page": 14,
+   "prompt": "<p>Which experiment would best test <i>P ∝ mean(v<sup>2</sup>)</i> at fixed density?</p>",
+   "choices": [
+    "Change only container color.",
+    "Measure one molecule once.",
+    "Vary absolute temperature and measure pressure after equilibration.",
+    "Hold pressure fixed by moving the piston and claim no change."
+   ]
+  },
+  {
+   "id": "MCQ-43",
+   "page": 14,
+   "prompt": "<p>For a mixture of ideal gases, total pressure is</p>",
+   "choices": [
+    "The largest partial pressure only.",
+    "The sum of partial pressures.",
+    "The product of partial pressures.",
+    "Zero if molecular masses differ."
+   ]
+  },
+  {
+   "id": "MCQ-44",
+   "page": 14,
+   "prompt": "<p>A heat leak during compression causes the path to</p>",
+   "choices": [
+    "Depart from the adiabatic relation <i>PV<sup>γ</sup>=constant</i>.",
+    "Obey that relation more exactly by definition.",
+    "Have zero pressure.",
+    "Make volume increase necessarily."
+   ]
+  },
+  {
+   "id": "MCQ-45",
+   "page": 14,
+   "prompt": "<p>Which assumption is needed to integrate to one constant <i>γ</i>?</p>",
+   "choices": [
+    "Molecular velocities are all identical.",
+    "Pressure is zero.",
+    "Volume has no units.",
+    "The relevant heat-capacity ratio remains approximately constant over the path."
+   ]
+  },
+  {
+   "id": "MCQ-46",
+   "page": 14,
+   "prompt": "<p>A photon gas contributes significantly to stellar support because</p>",
+   "choices": [
+    "Photons have rest mass equal to atomic mass.",
+    "Radiation pressure is always zero in equilibrium.",
+    "Its momentum flux creates pressure that rises strongly under compression.",
+    "Only visible photons carry momentum."
+   ]
+  },
+  {
+   "id": "MCQ-47",
+   "page": 15,
+   "prompt": "<p>Why is a unidirectional beam not assigned <i>P=u/3</i>?</p>",
+   "choices": [
+    "The one-third factor comes from isotropic angular averaging.",
+    "A beam contains no energy.",
+    "Beam photons move slower.",
+    "The formula requires massive particles."
+   ]
+  },
+  {
+   "id": "MCQ-48",
+   "page": 15,
+   "prompt": "<p>At equilibrium, individual molecular kinetic energies are</p>",
+   "choices": [
+    "All exactly <i>3kT/2</i>.",
+    "All zero between impacts.",
+    "Fixed permanently by molecular mass.",
+    "Continuously distributed and changing through collisions."
+   ]
+  },
+  {
+   "id": "MCQ-49",
+   "page": 15,
+   "prompt": "<p>Which statement best captures the relation of kinetic theory and thermodynamics?</p>",
+   "choices": [
+    "They are mutually contradictory.",
+    "Kinetic theory supplies microscopic mechanisms for bulk relations that thermodynamics can state without them.",
+    "Thermodynamics tracks every molecule.",
+    "Kinetic theory never uses probability."
+   ]
+  },
+  {
+   "id": "MCQ-50",
+   "page": 15,
+   "prompt": "<p>Why must the classical kinetic model eventually be supplemented for molecular internal motion?</p>",
+   "choices": [
+    "Quantum energy levels determine which rotations and vibrations are thermally active.",
+    "Newton's laws make all gas pressure impossible.",
+    "Boltzmann's constant depends on chemical identity.",
+    "Every internal mode is classically inactive at every temperature."
+   ]
+  },
+  {
+   "id": "FRQ-01",
+   "page": 16,
+   "title": "Piston derivation",
+   "prompt": "<p>An isotropic monatomic gas of number density <i>n</i> strikes a wall elastically.</p><p><b>(a) (3 points)</b> Derive the collision flux for molecules with one positive normal speed <i>v<sub>x</sub></i>.</p><p><b>(b) (3 points)</b> Multiply by impulse to obtain their pressure contribution.</p><p><b>(c) (3 points)</b> Generalize to a velocity distribution and isotropy.</p><p><b>(d) (3 points)</b> State three assumptions that could fail in a real gas.</p>"
+  },
+  {
+   "id": "FRQ-02",
+   "page": 16,
+   "title": "Numerical pressure audit",
+   "prompt": "<p>Helium has <i>n=2.5×10<sup>25</sup> m<sup>−3</sup></i>, <i>m=6.64×10<sup>−27</sup> kg</i>, and <i>v<sub>rms</sub>=1360 m s<sup>−1</sup></i>.</p><p><b>(a) (3 points)</b> Calculate pressure from kinetic theory.</p><p><b>(b) (3 points)</b> Calculate mean translational kinetic energy.</p><p><b>(c) (3 points)</b> Infer temperature.</p><p><b>(d) (3 points)</b> Check pressure with <i>P=nkT</i> and comment on rounding.</p>"
+  },
+  {
+   "id": "FRQ-03",
+   "page": 16,
+   "title": "Adiabatic derivation",
+   "prompt": "<p>Assume <i>PV=(γ-1)U</i>, no heat transfer, and constant <i>γ</i>.</p><p><b>(a) (3 points)</b> Write the differential energy balance with the work-on-gas convention.</p><p><b>(b) (3 points)</b> Eliminate <i>U</i> and derive a differential relation for <i>P,V</i>.</p><p><b>(c) (3 points)</b> Integrate to obtain the adiabatic power law.</p><p><b>(d) (3 points)</b> Explain why a rapid irreversible compression may not follow the same simple path.</p>"
+  },
+  {
+   "id": "FRQ-04",
+   "page": 16,
+   "title": "Compression work",
+   "prompt": "<p>One mole of monatomic ideal gas begins at <i>300 K</i> and is reversibly compressed adiabatically to half its volume.</p><p><b>(a) (3 points)</b> Find the final temperature using <i>TV<sup>γ-1</sup>=constant</i>.</p><p><b>(b) (3 points)</b> Find the change in internal energy.</p><p><b>(c) (3 points)</b> Find work done on the gas.</p><p><b>(d) (3 points)</b> Compare qualitatively with isothermal compression to the same volume.</p>"
+  },
+  {
+   "id": "FRQ-05",
+   "page": 17,
+   "title": "Radiation pressure derivation",
+   "prompt": "<p>A cavity contains isotropic electromagnetic radiation of total energy <i>U</i>.</p><p><b>(a) (3 points)</b> Use the general pressure formula to derive <i>PV=U/3</i>.</p><p><b>(b) (3 points)</b> Find <i>γ</i> in <i>PV=(γ-1)U</i>.</p><p><b>(c) (3 points)</b> Find the pressure factor for compression to one tenth the volume.</p><p><b>(d) (3 points)</b> Contrast this cavity with a normally incident absorbed beam.</p>"
+  },
+  {
+   "id": "FRQ-06",
+   "page": 17,
+   "title": "Mixed pressure support",
+   "prompt": "<p>A model star region contains monatomic ideal gas pressure <i>P<sub>g</sub></i> and radiation pressure <i>P<sub>r</sub></i>.</p><p><b>(a) (3 points)</b> Write total pressure and each component in terms of suitable energy densities.</p><p><b>(b) (3 points)</b> If <i>P<sub>g</sub>=P<sub>r</sub></i>, compare material and radiation energy densities.</p><p><b>(c) (3 points)</b> Predict which component grows faster under separate adiabatic compression.</p><p><b>(d) (3 points)</b> State two reasons the components may not compress independently in a real star.</p>"
+  },
+  {
+   "id": "FRQ-07",
+   "page": 17,
+   "title": "Two-species equilibrium",
+   "prompt": "<p>Species 1 has molecular mass <i>m</i>; species 2 has mass <i>9m</i>. They equilibrate at temperature <i>T</i>.</p><p><b>(a) (3 points)</b> Compare their mean translational kinetic energies.</p><p><b>(b) (3 points)</b> Compare RMS speeds.</p><p><b>(c) (3 points)</b> Compare RMS momentum magnitudes.</p><p><b>(d) (3 points)</b> Explain physically how collisions produce these relations.</p>"
+  },
+  {
+   "id": "FRQ-08",
+   "page": 17,
+   "title": "Center-of-mass collision proof",
+   "prompt": "<p>Two species collide elastically, with <b><i>w</i></b> <i>=</i> <b><i>v</i></b><i><sub>1</sub>-</i> <b><i>v</i></b><i><sub>2</sub></i> and <b><i>V</i></b> <i>=(m<sub>1</sub></i> <b><i>v</i></b><i><sub>1</sub>+m<sub>2</sub></i> <b><i>v</i></b><i><sub>2</sub>)/(m<sub>1</sub>+m<sub>2</sub>)</i>.</p><p><b>(a) (3 points)</b> Explain why equilibrium isotropy gives <i>mean(</i><b><i>w</i></b> <i>·</i> <b><i>V</i></b><i>)=0</i>.</p><p><b>(b) (3 points)</b> Expand this dot product.</p><p><b>(c) (3 points)</b> State the additional uncorrelated-velocity condition and derive equal mean kinetic energies.</p><p><b>(d) (3 points)</b> Identify a case where directed flow would invalidate the reasoning.</p>"
+  },
+  {
+   "id": "FRQ-09",
+   "page": 17,
+   "title": "Thermometer thought experiment",
+   "prompt": "<p>Two gases have equal mean pressure but different molecular energy distributions and are coupled by a small movable object.</p><p><b>(a) (3 points)</b> Explain why the object can have zero mean force initially.</p><p><b>(b) (3 points)</b> Explain how its fluctuations can still transfer energy.</p><p><b>(c) (3 points)</b> State the final equilibrium condition for mean translational energy.</p><p><b>(d) (3 points)</b> Propose an observable indicating that equilibration is complete.</p>"
+  },
+  {
+   "id": "FRQ-10",
+   "page": 18,
+   "title": "Ideal-gas molecule count",
+   "prompt": "<p>A <i>2.00 L</i> tank is at <i>150 kPa</i> and <i>350 K</i>.</p><p><b>(a) (3 points)</b> Find the molecule count.</p><p><b>(b) (3 points)</b> Find amount in moles by a second route.</p><p><b>(c) (3 points)</b> If the gas is replaced by helium at unchanged <i>P,V,T</i>, what changes in count?</p><p><b>(d) (3 points)</b> List two reasons a real measurement might depart from the ideal value.</p>"
+  },
+  {
+   "id": "FRQ-11",
+   "page": 18,
+   "title": "RMS-speed experiment",
+   "prompt": "<p>Measure speed scales for neon and xenon at the same temperature.</p><p><b>(a) (3 points)</b> Derive the expected RMS-speed ratio in terms of molar masses.</p><p><b>(b) (3 points)</b> Evaluate it for <i>M<sub>Ne</sub>=20.2</i> and <i>M<sub>Xe</sub>=131.3 g mol<sup>−1</sup></i>.</p><p><b>(c) (3 points)</b> Explain why a time-of-flight detector samples a distribution rather than one speed.</p><p><b>(d) (3 points)</b> Describe two systematic effects and a control.</p>"
+  },
+  {
+   "id": "FRQ-12",
+   "page": 18,
+   "title": "Mixture and partial pressure",
+   "prompt": "<p>A vessel at <i>300 K</i> contains <i>1.0×10<sup>22</sup></i> helium atoms and <i>2.0×10<sup>22</sup></i> nitrogen molecules in <i>1.0 L</i>.</p><p><b>(a) (3 points)</b> Find each partial pressure.</p><p><b>(b) (3 points)</b> Find total pressure.</p><p><b>(c) (3 points)</b> Compare mean translational energies and RMS speeds qualitatively.</p><p><b>(d) (3 points)</b> State when Dalton addition would fail.</p>"
+  },
+  {
+   "id": "FRQ-13",
+   "page": 18,
+   "title": "Process comparison",
+   "prompt": "<p>An ideal gas moves from <i>V<sub>1</sub></i> to <i>V<sub>1</sub>/3</i> either isothermally or reversibly adiabatically.</p><p><b>(a) (3 points)</b> Find the isothermal pressure ratio.</p><p><b>(b) (3 points)</b> Find the monatomic adiabatic pressure ratio.</p><p><b>(c) (3 points)</b> Compare final temperatures.</p><p><b>(d) (3 points)</b> Sketch both paths qualitatively on a <i>P-V</i> plane and explain the area meaning.</p>"
+  },
+  {
+   "id": "FRQ-14",
+   "page": 19,
+   "title": "Wall accommodation",
+   "prompt": "<p>Compare elastic reflection, sticking absorption, and thermal re-emission at a wall for the same incident molecular flux.</p><p><b>(a) (3 points)</b> Compare immediate normal impulse for elastic reflection and stopping.</p><p><b>(b) (3 points)</b> Explain how later re-emission affects long-time momentum balance.</p><p><b>(c) (3 points)</b> Predict how a moving wall changes molecular energy.</p><p><b>(d) (3 points)</b> Identify what the ideal piston derivation assumes.</p>"
+  },
+  {
+   "id": "FRQ-15",
+   "page": 19,
+   "title": "Pressure fluctuations",
+   "prompt": "<p>A detector averages <i>N<sub>c</sub></i> approximately independent molecular impacts in one interval.</p><p><b>(a) (3 points)</b> State the expected scaling of fractional counting fluctuations.</p><p><b>(b) (3 points)</b> Predict the effect of increasing averaging time by a factor of one hundred.</p><p><b>(c) (3 points)</b> Explain why mean pressure remains finite as fluctuations shrink.</p><p><b>(d) (3 points)</b> Describe one correlation that would invalidate the simple estimate.</p>"
+  },
+  {
+   "id": "FRQ-16",
+   "page": 19,
+   "title": "Unit and symbol audit",
+   "prompt": "<p>A solution uses <i>N</i> sometimes for molecules and sometimes for moles in the same ideal-gas calculation.</p><p><b>(a) (3 points)</b> Write unambiguous molecular and molar equations.</p><p><b>(b) (3 points)</b> Show their equivalence.</p><p><b>(c) (3 points)</b> Use dimensions to detect the mix-up.</p><p><b>(d) (3 points)</b> Recommend a notation policy for a laboratory report.</p>"
+  },
+  {
+   "id": "FRQ-17",
+   "page": 19,
+   "title": "Model boundary",
+   "prompt": "<p>A dense gas near condensation shows <i>PV/(NkT)=0.75</i>.</p><p><b>(a) (3 points)</b> Interpret the dimensionless ratio relative to ideal behavior.</p><p><b>(b) (3 points)</b> Give one attractive-interaction explanation.</p><p><b>(c) (3 points)</b> Give one excluded-volume effect that can push in the opposite direction.</p><p><b>(d) (3 points)</b> Propose measurements that separate the two effects.</p>"
+  },
+  {
+   "id": "FRQ-18",
+   "page": 19,
+   "title": "Molecular internal motion",
+   "prompt": "<p>A diatomic gas and monatomic gas have equal <i>N,V,T</i>, but the diatomic gas has active rotations.</p><p><b>(a) (3 points)</b> Compare pressures.</p><p><b>(b) (3 points)</b> Compare translational center-of-mass energies.</p><p><b>(c) (3 points)</b> Compare total internal energies qualitatively.</p><p><b>(d) (3 points)</b> Explain what calorimetry would reveal that a pressure measurement alone does not.</p>"
+  },
+  {
+   "id": "FRQ-19",
+   "page": 20,
+   "title": "Radiation geometry",
+   "prompt": "<p>Radiation energy density <i>u</i> is distributed either isotropically in a cavity or entirely in one normal beam.</p><p><b>(a) (3 points)</b> Find cavity pressure.</p><p><b>(b) (3 points)</b> Relate beam intensity to energy density and find absorbed pressure.</p><p><b>(c) (3 points)</b> Find reflected-beam pressure.</p><p><b>(d) (3 points)</b> Explain why energy density alone is insufficient without angular and boundary information.</p>"
+  },
+  {
+   "id": "FRQ-20",
+   "page": 20,
+   "title": "Synthesis derivation",
+   "prompt": "<p>Starting only from momentum transfer, isotropy, and thermal energy per component, reconstruct the ideal-gas law.</p><p><b>(a) (3 points)</b> Write pressure in terms of <i>mean(v<sub>x</sub><sup>2</sup>)</i>.</p><p><b>(b) (3 points)</b> Insert equipartition for that component.</p><p><b>(c) (3 points)</b> Convert number density to <i>N/V</i>.</p><p><b>(d) (3 points)</b> Audit the result with dimensions and two limiting cases.</p>"
+  }
+ ]
+});

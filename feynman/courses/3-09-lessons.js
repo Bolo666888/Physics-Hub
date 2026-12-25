@@ -1,0 +1,422 @@
+Feynman.add('3-09', 'lessons', [
+ {
+  "id": "1",
+  "title": "The states of an ammonia molecule",
+  "page": 4,
+  "groups": [
+   {
+    "body": "<p>Which two molecular states form the inversion doublet, how are they related to localized configurations, and what observables distinguish the two descriptions?</p>"
+   },
+   {
+    "body": "<p>Hold fixed translation, rotation, ordinary vibrations, electronic excitation, and nuclear-spin details. Use localized configurations <i>|1</i>⟩ and <i>|2</i>⟩, whose electric dipoles point oppositely along the molecular axis. With equal localized energies <i>E<sub>0</sub></i> and tunneling coupling <i>-A</i>, reflection parity produces two stationary states. We label the upper antisymmetric state <i>|I</i>⟩ and lower symmetric state <i>|II</i>⟩.</p><span class=\"fl-display\">|I\\rangle =\\frac{|1\\rangle -|2\\rangle }{\\sqrt2},\\quad E_I=E_0+A,\\quad|II\\rangle =\\frac{|1\\rangle +|2\\rangle }{\\sqrt2},\\quad E_{II}=E_0-A,\\quad 2A\\approx10^{-4}\\ \\mathrm{eV}</span>",
+    "heading": "Building the model"
+   },
+   {
+    "body": "<p>Apply the two-state Hamiltonian to equal and opposite component columns. For arbitrary localized-basis initial amplitudes <i>C<sub>1</sub>(0),C<sub>2</sub>(0)</i>, the energy-basis coefficients are <i>a<sub>I</sub>=[C<sub>1</sub>(0)-C<sub>2</sub>(0)]/√(2)</i> and <i>a<sub>II</sub>=[C<sub>1</sub>(0)+C<sub>2</sub>(0)]/√(2)</i>. Evolve them independently and transform back to obtain <i>C<sub>1</sub>(t)=e<sup>−iE</sup><sub>0</sub><sup>t/</sup></i><sup>ℏ</sup><i>[C<sub>1</sub>(0)cos(At/</i>ℏ<i>)+iC<sub>2</sub>(0)sin(At/</i>ℏ<i>)]</i> and <i>C<sub>2</sub>(t)=e<sup>−iE</sup><sub>0</sub><sup>t/</sup></i><sup>ℏ</sup><i>[iC<sub>1</sub>(0)sin(At/</i>ℏ<i>)+C<sub>2</sub>(0)cos(At/</i>ℏ<i>)]</i>. These four coefficients are the full localized-basis amplitude table. The dipole is diagonal with opposite signs in that basis but off-diagonal in the parity basis.</p><p><b>Reasoning audit for The states of an ammonia molecule.</b> Rebuild the argument around its controlling question: Which two molecular states form the inversion doublet, how are they related to localized configurations, and what observables distinguish the two descriptions? Name the prepared state or model space, identify the mathematical quantity that is propagated, and locate the first step at which an observable probability is formed. If alternatives contribute to one detector event, state whether a physical record distinguishes them before choosing amplitude or probability addition. Finally identify the approximation in the displayed derivation whose removal would change the prediction.</p>",
+    "heading": "Derivation"
+   },
+   {
+    "body": "<p>The names localized and stationary answer different questions. Localized states display a definite dipole orientation in this approximation but are not energy eigenstates. Parity states have sharp inversion energy and no oriented permanent dipole expectation in zero field. The off-diagonal dipole matrix element allows an electric field to connect the two energy levels.</p><p><b>Operational reading.</b> In The states of an ammonia molecule, the preparation licenses a particular state, basis, or Hamiltonian; the evolution rule turns it into amplitudes for specified final events; and repeated detector counts test their absolute squares. Keep those three layers distinct. The practical destination of this section is The inversion doublet provides a clean microwave transition, state-dependent Stark forces, coherent population transfer, and the active medium of the ammonia maser. That application is meaningful only when the state description and the actual measurement basis are both stated.</p>",
+    "heading": "What we can measure"
+   },
+   {
+    "body": "<p>The amplitude table becomes identity at <i>t=0</i>, is unitary, and gives <i>P<sub>1</sub>+P<sub>2</sub>=1</i>. The measured inversion line is about <i>24 GHz</i>, corresponding to <i>hν≈10<sup>−4</sup> eV</i> and free-space wavelength <i>c/ν≈1.25 cm</i>. Rephasing one localized ket changes displayed signs but not this frequency or any probability. Diagonal parity-state dipoles vanish by reflection.</p><p><b>Targeted audit.</b> For The states of an ammonia molecule, carry out the checks above before trusting the interpretation. In addition, verify that every complex phase enters only through a convention-invariant combination, every reported probability is normalized, and every dimensional quantity has the stated units. Then take one simple limit suggested by the model and confirm that the equation approaches the expected special case. This guards directly against the section's characteristic error: A zero permanent dipole expectation in a parity eigenstate does not mean ammonia has no electric-dipole coupling. The relevant transition dipole is an off-diagonal matrix element.</p>",
+    "heading": "Independent checks"
+   },
+   {
+    "body": "<p>Real ammonia has rotational substructure, hyperfine structure, collisions, Doppler shifts, and other vibrations. The isolated doublet model is valid only when preparation, drive bandwidth, and field strength keep other states negligible.</p>",
+    "heading": "Domain of validity"
+   },
+   {
+    "body": "<p>A zero permanent dipole expectation in a parity eigenstate does not mean ammonia has no electric-dipole coupling. The relevant transition dipole is an off-diagonal matrix element.</p>",
+    "heading": "Common mistake",
+    "kind": "alert"
+   },
+   {
+    "body": "<p>The inversion doublet provides a clean microwave transition, state-dependent Stark forces, coherent population transfer, and the active medium of the ammonia maser.</p><p><b>Transfer task.</b> Starting from The states of an ammonia molecule, change one apparatus setting or one model parameter in this application: The inversion doublet provides a clean microwave transition, state-dependent Stark forces, coherent population transfer, and the active medium of the ammonia maser. Predict first which amplitude or matrix element changes, then which probability changes, and finally which recorded frequency would reveal it. This sequence turns the section into a reusable method rather than an isolated formula.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/3-09T-05-23.webp\" alt=\"Ammonia Inversion States · H · H · H · N · N above · H · H · H N · N below · the nitrogen tunnels between two classically equivalent pyramid configurations\"></button><figcaption>Localized dipole configurations combine into upper antisymmetric and lower symmetric inversion states.</figcaption></figure>",
+    "heading": "Applications"
+   }
+  ]
+ },
+ {
+  "id": "2",
+  "title": "The molecule in a static electric field",
+  "page": 5,
+  "groups": [
+   {
+    "body": "<p>How does a static electric field mix the inversion states, shift their energies, and create forces that can separate a molecular beam?</p>"
+   },
+   {
+    "body": "<p>Let the field component along the molecular axis be <i>E</i>. Choose localized dipole labels so their potential energies are <i>+μE</i> and <i>-μE</i>, with <i>μ&gt;0</i>. The localized-basis coupling remains <i>-A</i>. A uniform field changes internal energies; a gradient converts the state-dependent energy into a mechanical force.</p><span class=\"fl-display\">E_\\pm=\\frac{H_{11}+H_{22}}2\\pm\\sqrt{\\left(\\frac{H_{11}-H_{22}}2\\right)^2+|H_{12}|^2},\\quad\\frac{C_2}{C_1}=\\frac{E-H_{11}}{H_{12}}</span>",
+    "heading": "Building the model"
+   },
+   {
+    "body": "<p>Begin with the general constant Hermitian two-state equations <i>(H<sub>11</sub>-E)C<sub>1</sub>+H<sub>12</sub>C<sub>2</sub>=0</i> and <i>H<sub>12</sub><sup>*</sup>C<sub>1</sub>+(H<sub>22</sub>-E)C<sub>2</sub>=0</i>, with real <i>H<sub>11</sub>,H<sub>22</sub></i>. Eliminating the coefficients gives the displayed real eigenvalues; Hermiticity ensures the radicand is nonnegative. For either root, take <i>r=C<sub>2</sub>/C<sub>1</sub>=(E-H<sub>11</sub>)/H<sub>12</sub></i> and normalize with <i>C<sub>1</sub>=[1+|r|<sup>2</sup>]<sup>−1/2</sup></i>, <i>C<sub>2</sub>=rC<sub>1</sub></i>, up to global phase. Insert <i>H<sub>11</sub>=E<sub>0</sub>+μE</i>, <i>H<sub>22</sub>=E<sub>0</sub>-μE</i>, <i>H<sub>12</sub>=-A</i> to get <i>E<sub>±</sub>=E<sub>0</sub>±√(A<sup>2</sup>+μ<sup>2</sup>E<sup>2</sup>)</i>. Expanding weak fields gives the quadratic shifts; differentiating energy gives the gradient force.</p><p><b>Reasoning audit for The molecule in a static electric field.</b> Rebuild the argument around its controlling question: How does a static electric field mix the inversion states, shift their energies, and create forces that can separate a molecular beam? Name the prepared state or model space, identify the mathematical quantity that is propagated, and locate the first step at which an observable probability is formed. If alternatives contribute to one detector event, state whether a physical record distinguishes them before choosing amplitude or probability addition. Finally identify the approximation in the displayed derivation whose removal would change the prediction.</p>",
+    "heading": "Derivation"
+   },
+   {
+    "body": "<p>The field competes with tunneling. The two-state theory does not predict the numerical constants <i>A</i> and <i>μ</i>: spectroscopy fixes <i>A</i> from the zero-field inversion line, and the strong-field slope or independent dipole measurements fix <i>μ</i>. Weak-field lower-branch energy is <i>E<sub>0</sub>-A-μ<sup>2</sup>E<sup>2</sup>/(2A)</i>, so its induced dipole is <i>p=μ<sup>2</sup>E/A</i> and its static polarizability is <i>α=μ<sup>2</sup>/A</i>. The small inversion splitting makes this response unusually large and contributes strongly to ammonia's dielectric behavior. Strong fields instead orient the localized configurations.</p><p><b>Operational reading.</b> In The molecule in a static electric field, the preparation licenses a particular state, basis, or Hamiltonian; the evolution rule turns it into amplitudes for specified final events; and repeated detector counts test their absolute squares. Keep those three layers distinct. The practical destination of this section is Static Stark shifts enable molecular beam focusing, state selection before a maser cavity, electric trapping, and precision measurement of dipole properties. That application is meaningful only when the state description and the actual measurement basis are both stated.</p>",
+    "heading": "What we can measure"
+   },
+   {
+    "body": "<p>At zero field the energies return to <i>E<sub>0</sub>± A</i>. Direct substitution of the normalized ratio verifies both component equations. The gap is even under field reversal, the trace remains <i>2E<sub>0</sub></i>, and the strong-field gap approaches <i>2|μE|</i>. Differentiating the lower weak-field branch gives <i>p=μ<sup>2</sup>E/A</i>, with polarizability units. A uniform field gives no translational force.</p><p><b>Targeted audit.</b> For The molecule in a static electric field, carry out the checks above before trusting the interpretation. In addition, verify that every complex phase enters only through a convention-invariant combination, every reported probability is normalized, and every dimensional quantity has the stated units. Then take one simple limit suggested by the model and confirm that the equation approaches the expected special case. This guards directly against the section's characteristic error: A uniform electric field can shift and mix internal states without accelerating the center of mass. Translational separation requires a spatial gradient of the state energy.</p>",
+    "heading": "Independent checks"
+   },
+   {
+    "body": "<p>The formula assumes a fixed molecular orientation and one inversion doublet. Rotational averaging, avoided crossings with other states, excessive gradients, and nonadiabatic passage can require a larger molecular Hamiltonian.</p>",
+    "heading": "Domain of validity"
+   },
+   {
+    "body": "<p>A uniform electric field can shift and mix internal states without accelerating the center of mass. Translational separation requires a spatial gradient of the state energy.</p>",
+    "heading": "Common mistake",
+    "kind": "alert"
+   },
+   {
+    "body": "<p>Static Stark shifts enable molecular beam focusing, state selection before a maser cavity, electric trapping, and precision measurement of dipole properties.</p><p><b>Transfer task.</b> Starting from The molecule in a static electric field, change one apparatus setting or one model parameter in this application: Static Stark shifts enable molecular beam focusing, state selection before a maser cavity, electric trapping, and precision measurement of dipole properties. Predict first which amplitude or matrix element changes, then which probability changes, and finally which recorded frequency would reveal it. This sequence turns the section into a reusable method rather than an isolated formula.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/3-09T-07-22.webp\" alt=\"Static Field Levels · low · high · field off · low · high · field on · a static electric field biases configurations and changes the energy splitting\"></button><figcaption>A static electric bias produces an avoided-crossing spectrum and state-dependent gradient forces.</figcaption></figure>",
+    "heading": "Applications"
+   }
+  ]
+ },
+ {
+  "id": "3",
+  "title": "Transitions in a time-dependent field",
+  "page": 7,
+  "groups": [
+   {
+    "body": "<p>How does an oscillating electric field transfer amplitude between the two stationary ammonia levels?</p>"
+   },
+   {
+    "body": "<p>Use the zero-field energy basis <i>|I</i>⟩<i>,|II</i>⟩. Apply a classical field <i>E(t)=2E<sub>d</sub>cosω t</i> along the relevant dipole direction. In this basis the dipole interaction is off-diagonal. Factor out the rapid unperturbed energy phases so slowly varying coefficients expose resonant terms.</p><span class=\"fl-display\">i\\hbar \\dot C_1=(E_0+\\mu \\mathcal E)C_1-AC_2,\\quad i\\hbar \\dot C_2=-AC_1+(E_0-\\mu \\mathcal E)C_2,\\quad\\mathcal E(t)=2\\mathcal E_d\\cos \\omega  t</span>",
+    "heading": "Building the model"
+   },
+   {
+    "body": "<p>The first displayed equations are the exact localized-basis coupled equations. In the parity-energy basis, write <i>a<sub>I</sub>=γ<sub>I</sub>e<sup>−iE</sup><sub>I</sub><sup>t/</sup></i><sup>ℏ</sup> and <i>a<sub>II</sub>=γ<sub>II</sub>e<sup>−iE</sup><sub>II</sub><sup>t/</sup></i><sup>ℏ</sup>. Because the dipole interaction is off-diagonal, <i>i</i>ℏ<i>(d(γ)/dt)<sub>I</sub>=μE(t)γ<sub>II</sub>e<sup>+iω</sup><sub>0</sub><sup>t</sup></i> and <i>i</i>ℏ<i>(d(γ)/dt)<sub>II</sub>=μE(t)γ<sub>I</sub>e<sup>−iω</sup><sub>0</sub><sup>t</sup></i>. Substituting <i>E<sub>d</sub>(e<sup>iω t</sup>+e<sup>−iω t</sup>)</i>, the first equation contains <i>e<sup>i(ω</sup><sub>0</sub><sup>−ω)t</sup>=e<sup>−iΔ t</sup></i> and <i>e<sup>i(ω</sup><sub>0</sub><sup>+ω)t</sup></i>; the second contains their conjugate partners. Near resonance and weak drive, the sum-frequency terms average away, leaving the rotating-wave equations and <i>Ω=2μE<sub>d</sub>/</i>ℏ.</p><p><b>Reasoning audit for Transitions in a time-dependent field.</b> Rebuild the argument around its controlling question: How does an oscillating electric field transfer amplitude between the two stationary ammonia levels? Name the prepared state or model space, identify the mathematical quantity that is propagated, and locate the first step at which an observable probability is formed. If alternatives contribute to one detector event, state whether a physical record distinguishes them before choosing amplitude or probability addition. Finally identify the approximation in the displayed derivation whose removal would change the prediction.</p>",
+    "heading": "Derivation"
+   },
+   {
+    "body": "<p>Transitions are coherent amplitude exchange, not instantaneous probabilistic jumps imposed by the field. Resonance occurs when the drive phase remains aligned with the molecular transition amplitude long enough for contributions from successive cycles to add. Far from resonance their phases wind around and mostly cancel.</p><p><b>Operational reading.</b> In Transitions in a time-dependent field, the preparation licenses a particular state, basis, or Hamiltonian; the evolution rule turns it into amplitudes for specified final events; and repeated detector counts test their absolute squares. Keep those three layers distinct. The practical destination of this section is Time-dependent coupling explains microwave spectroscopy, coherent pulses, molecular clocks, qubit control, and stimulated transitions in a maser cavity. That application is meaningful only when the state description and the actual measurement basis are both stated.</p>",
+    "heading": "What we can measure"
+   },
+   {
+    "body": "<p>Transforming the localized equations with the parity basis reproduces the energy-basis system. The <i>γ</i> equations conserve <i>|γ<sub>I</sub>|<sup>2</sup>+|γ<sub>II</sub>|<sup>2</sup></i>. The slow exponent becomes constant at <i>ω=ω<sub>0</sub></i>; the fast one still rotates near <i>2ω<sub>0</sub></i>. Turning off the field freezes the energy-basis populations, and a common energy shift leaves <i>ω<sub>0</sub></i> unchanged.</p><p><b>Targeted audit.</b> For Transitions in a time-dependent field, carry out the checks above before trusting the interpretation. In addition, verify that every complex phase enters only through a convention-invariant combination, every reported probability is normalized, and every dimensional quantity has the stated units. Then take one simple limit suggested by the model and confirm that the equation approaches the expected special case. This guards directly against the section's characteristic error: The factor <i>2</i> in <i>E(t)=2E<sub>d</sub>cosω t</i> is a convention. Forgetting it changes the definition of <i>Ω</i>, not the physics; every pulse formula must use one declared convention consistently.</p>",
+    "heading": "Independent checks"
+   },
+   {
+    "body": "<p>The rotating-wave approximation needs <i>|Δ|,Ω&lt;&lt;ω<sub>0</sub></i> and a reasonably smooth drive. Strong or ultrashort fields create counter-rotating effects, Bloch-Siegert shifts, and leakage to other rotational or vibrational states.</p>",
+    "heading": "Domain of validity"
+   },
+   {
+    "body": "<p>The factor <i>2</i> in <i>E(t)=2E<sub>d</sub>cosω t</i> is a convention. Forgetting it changes the definition of <i>Ω</i>, not the physics; every pulse formula must use one declared convention consistently.</p>",
+    "heading": "Common mistake",
+    "kind": "alert"
+   },
+   {
+    "body": "<p>Time-dependent coupling explains microwave spectroscopy, coherent pulses, molecular clocks, qubit control, and stimulated transitions in a maser cavity.</p><p><b>Transfer task.</b> Starting from Transitions in a time-dependent field, change one apparatus setting or one model parameter in this application: Time-dependent coupling explains microwave spectroscopy, coherent pulses, molecular clocks, qubit control, and stimulated transitions in a maser cavity. Predict first which amplitude or matrix element changes, then which probability changes, and finally which recorded frequency would reveal it. This sequence turns the section into a reusable method rather than an isolated formula.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/3-09T-09-16.webp\" alt=\"Driven Two State · ground · excited oscillating electric field · the drive supplies a time-dependent off-diagonal coupling between two states\"></button><figcaption>An oscillatory dipole coupling contains slow resonant and fast counter-rotating phase terms.</figcaption></figure>",
+    "heading": "Applications"
+   }
+  ]
+ },
+ {
+  "id": "4",
+  "title": "Transitions at resonance",
+  "page": 9,
+  "groups": [
+   {
+    "body": "<p>What happens when the drive frequency matches the inversion gap, and how do pulse area and interaction time determine complete population transfer?</p>"
+   },
+   {
+    "body": "<p>Set <i>Δ=0</i> in the rotating-wave model and begin in one energy eigenstate. For a molecular beam of speed <i>v</i> crossing cavity length <i>L</i>, the interaction time is <i>T=L/v</i>; a varying cavity mode has pulse area <i>Θ=(2μ/</i>ℏ <i>v)∫<sub>0</sub><sup>L</sup>E<sub>d</sub>(z) dz</i>. Velocity spread and spatial mode variation therefore create pulse-area spread. A practical amplifier also needs preparation: a state selector or a three-level pump loads the upper maser state while depopulating the lower one.</p><span class=\"fl-display\">P_{II\\to I}(t)=\\sin ^2\\left(\\frac{\\Omega  t}2\\right)=\\sin ^2\\left(\\frac{\\mu \\mathcal E_d t}\\hbar \\right),\\quad P_{II\\to II}(t)=\\cos ^2\\left(\\frac{\\Omega  t}2\\right)</span>",
+    "heading": "Building the model"
+   },
+   {
+    "body": "<p>At exact resonance, transform to the rotating frame so the diagonal detuning term vanishes. Exponentiating the remaining two-state coupling rotates the Bloch vector about a transverse axis. Starting at one pole gives amplitudes <i>cos(Ω t/2)</i> and <i>-isin(Ω t/2)</i>, up to declared phases. A pulse with area <i>Ω t=π</i> transfers population completely; a pulse with area <i>π/2</i> creates an equal coherent superposition.</p><p><b>Reasoning audit for Transitions at resonance.</b> Rebuild the argument around its controlling question: What happens when the drive frequency matches the inversion gap, and how do pulse area and interaction time determine complete population transfer? Name the prepared state or model space, identify the mathematical quantity that is propagated, and locate the first step at which an observable probability is formed. If alternatives contribute to one detector event, state whether a physical record distinguishes them before choosing amplitude or probability addition. Finally identify the approximation in the displayed derivation whose removal would change the prediction.</p>",
+    "heading": "Derivation"
+   },
+   {
+    "body": "<p>The population cycles because the same coherent field can stimulate absorption and emission. A longer transit does not monotonically increase excitation: pulse area controls the result. In the ammonia beam maser, an inhomogeneous static field selects upper inversion-state molecules before they enter the cavity. In a generic three-level pump, population is raised to <i>|3</i>⟩, relaxes rapidly into a relatively long-lived upper lasing state <i>|I</i>⟩, and the resonant transition to <i>|II</i>⟩ supplies gain while the lower state is emptied. This is the structural laser analogy: pumping, inversion, resonant feedback, stimulated emission, saturation, and loss balance.</p><p><b>Operational reading.</b> In Transitions at resonance, the preparation licenses a particular state, basis, or Hamiltonian; the evolution rule turns it into amplitudes for specified final events; and repeated detector counts test their absolute squares. Keep those three layers distinct. The practical destination of this section is Rabi flopping, <i>π</i> pulses, Ramsey sequences, inversion control, and coherent microwave amplification all follow from resonant two-state dynamics. That application is meaningful only when the state description and the actual measurement basis are both stated.</p>",
+    "heading": "What we can measure"
+   },
+   {
+    "body": "<p>Probabilities sum to one. For uniform field, <i>Θ=Ω L/v</i>; doubling speed halves pulse area, while doubling field restores it. At a <i>π</i> pulse transition probability is one; at <i>2π</i> it returns to zero. Integrating a standing-wave field tests whether nodes and antinodes average to the intended area.</p><p><b>Targeted audit.</b> For Transitions at resonance, carry out the checks above before trusting the interpretation. In addition, verify that every complex phase enters only through a convention-invariant combination, every reported probability is normalized, and every dimensional quantity has the stated units. Then take one simple limit suggested by the model and confirm that the equation approaches the expected special case. This guards directly against the section's characteristic error: Resonance does not mean energy conservation is suspended. The field supplies or receives quanta matched to the molecular energy difference, and the combined molecule-field energy is conserved.</p>",
+    "heading": "Independent checks"
+   },
+   {
+    "body": "<p>Decoherence, spontaneous emission, velocity spread, cavity inhomogeneity, and detuning reduce ideal contrast. Semiclassical driving treats the field as prescribed; a quantized cavity field adds photon-number-dependent coupling and back action.</p>",
+    "heading": "Domain of validity"
+   },
+   {
+    "body": "<p>Resonance does not mean energy conservation is suspended. The field supplies or receives quanta matched to the molecular energy difference, and the combined molecule-field energy is conserved.</p>",
+    "heading": "Common mistake",
+    "kind": "alert"
+   },
+   {
+    "body": "<p>Rabi flopping, <i>π</i> pulses, Ramsey sequences, inversion control, and coherent microwave amplification all follow from resonant two-state dynamics.</p><p><b>Transfer task.</b> Starting from Transitions at resonance, change one apparatus setting or one model parameter in this application: Rabi flopping, <i>π</i> pulses, Ramsey sequences, inversion control, and coherent microwave amplification all follow from resonant two-state dynamics. Predict first which amplitude or matrix element changes, then which probability changes, and finally which recorded frequency would reveal it. This sequence turns the section into a reusable method rather than an isolated formula.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/3-09T-11-18.webp\" alt=\"Resonance Rabi · time · population · upper · lower · at resonance, probability oscillates coherently between the two states\"></button><figcaption>On resonance, pulse area drives complete and partial coherent population rotations.</figcaption></figure>",
+    "heading": "Applications"
+   }
+  ]
+ },
+ {
+  "id": "5",
+  "title": "Transitions off resonance",
+  "page": 11,
+  "groups": [
+   {
+    "body": "<p>How do detuning and finite interaction time limit transition probability and set the frequency width of a spectroscopic response?</p>"
+   },
+   {
+    "body": "<p>Keep constant detuning <i>Δ=ω-ω<sub>0</sub></i> and constant near-resonant coupling during a rectangular pulse of length <i>T</i>. In the rotating-wave approximation, the effective field has transverse component <i>Ω</i> and longitudinal component <i>Δ</i>.</p><span class=\"fl-display\">\\Omega _\\mathrm{eff}=\\sqrt{\\Omega ^2+\\Delta^2},\\quad P_{II\\to I}(T)=\\frac{\\Omega ^2}{\\Omega ^2+\\Delta^2}\\sin ^2\\left(\\frac T2\\sqrt{\\Omega ^2+\\Delta^2}\\right)</span>",
+    "heading": "Building the model"
+   },
+   {
+    "body": "<p>Diagonalize the rotating-frame Hamiltonian or rotate about its tilted axis. In the joint weak-transition limit <i>Ω T&lt;&lt;1</i> and <i>P&lt;&lt;1</i>, the exact result becomes <i>(μE<sub>d</sub>T/</i>ℏ<i>)<sup>2</sup>S<sub>T</sub>(Δ)</i>, where <i>S<sub>T</sub>=[sin(Δ T/2)/(Δ T/2)]<sup>2</sup></i>. Its integral is <i>∫<sub>-∞</sub><sup>∞</sup>S<sub>T</sub>(Δ)dΔ=2π/T</i>. The response is substantially concentrated on <i>|Δ|</i> of order <i>π/T</i>, with first zeros at <i>2π/T</i>. Thus longer coherent observation narrows the selector while preserving the normalized-kernel area scaling.</p><p><b>Reasoning audit for Transitions off resonance.</b> Rebuild the argument around its controlling question: How do detuning and finite interaction time limit transition probability and set the frequency width of a spectroscopic response? Name the prepared state or model space, identify the mathematical quantity that is propagated, and locate the first step at which an observable probability is formed. If alternatives contribute to one detector event, state whether a physical record distinguishes them before choosing amplitude or probability addition. Finally identify the approximation in the displayed derivation whose removal would change the prediction.</p>",
+    "heading": "Derivation"
+   },
+   {
+    "body": "<p>Off-resonance contributions do not vanish because of an arbitrary prohibition; they partially cancel through accumulated phase. Longer coherent observation sharpens frequency discrimination but also makes decoherence and field stability more important. Strong driving broadens the response through the coupling itself and can invalidate the weak sinc-squared picture.</p><p><b>Operational reading.</b> In Transitions off resonance, the preparation licenses a particular state, basis, or Hamiltonian; the evolution rule turns it into amplitudes for specified final events; and repeated detector counts test their absolute squares. Keep those three layers distinct. The practical destination of this section is Detuned Rabi response supports spectral resolution, selective control, velocity measurement, line-shape analysis, and optimization of maser cavity length. That application is meaningful only when the state description and the actual measurement basis are both stated.</p>",
+    "heading": "What we can measure"
+   },
+   {
+    "body": "<p>At <i>Δ=0</i> the resonant formula is recovered and the probability is even in detuning. For <i>T=1 ms</i>, the characteristic ordinary-frequency resolution is about <i>1 kHz</i>; compared with the <i>24 GHz</i> ammonia line, this is roughly <i>4×10<sup>−8</sup></i>, or four parts in <i>10<sup>8</sup></i>. The weak kernel is valid only while <i>Ω T&lt;&lt;1</i> and population depletion remains negligible.</p><p><b>Targeted audit.</b> For Transitions off resonance, carry out the checks above before trusting the interpretation. In addition, verify that every complex phase enters only through a convention-invariant combination, every reported probability is normalized, and every dimensional quantity has the stated units. Then take one simple limit suggested by the model and confirm that the equation approaches the expected special case. This guards directly against the section's characteristic error: The width of a finite-time resonance is not evidence that each ideal molecule has a randomly changing gap. It can arise solely from the finite coherent interrogation window.</p>",
+    "heading": "Independent checks"
+   },
+   {
+    "body": "<p>A rectangular pulse produces the stated sinc structure; smooth pulse envelopes have different Fourier sidelobes. Inhomogeneous broadening, Doppler distributions, collisions, finite lifetime, power broadening, and multilevel structure alter observed line shapes.</p>",
+    "heading": "Domain of validity"
+   },
+   {
+    "body": "<p>The width of a finite-time resonance is not evidence that each ideal molecule has a randomly changing gap. It can arise solely from the finite coherent interrogation window.</p>",
+    "heading": "Common mistake",
+    "kind": "alert"
+   },
+   {
+    "body": "<p>Detuned Rabi response supports spectral resolution, selective control, velocity measurement, line-shape analysis, and optimization of maser cavity length.</p><p><b>Transfer task.</b> Starting from Transitions off resonance, change one apparatus setting or one model parameter in this application: Detuned Rabi response supports spectral resolution, selective control, velocity measurement, line-shape analysis, and optimization of maser cavity length. Predict first which amplitude or matrix element changes, then which probability changes, and finally which recorded frequency would reveal it. This sequence turns the section into a reusable method rather than an isolated formula.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/3-09T-13-17.webp\" alt=\"Off Resonance · time · excited population · resonant · detuned · detuning speeds the effective rotation while reducing maximum transfer\"></button><figcaption>Detuning tilts the effective rotation axis and finite duration produces a narrow response.</figcaption></figure>",
+    "heading": "Applications"
+   }
+  ]
+ },
+ {
+  "id": "6",
+  "title": "The absorption of light",
+  "page": 13,
+  "groups": [
+   {
+    "body": "<p>How does a continuum or noisy radiation field produce an absorption rate, and how are absorption, stimulated emission, and amplification distinguished?</p>"
+   },
+   {
+    "body": "<p>Treat weak broadband radiation as a superposition of frequency components with random relative phases. For an initially lower-state ensemble, each narrow spectral component contributes a small transition probability. Averaging long compared with field correlation times converts coherent growth into a rate proportional to spectral intensity at the transition frequency and to the squared dipole matrix element.</p><span class=\"fl-display\">\\mathcal I=2\\epsilon_0 c\\mathcal E_d^2,\\quad P_\\omega (T)=\\frac{\\mu ^2\\mathcal E_d^2 T^2}{\\hbar ^2}S_T(\\omega -\\omega_0 ),\\quad R_\\mathrm{abs-net}\\propto(N_{II}-N_I)\\mathcal I_\\omega (\\omega_0 )</span>",
+    "heading": "Building the model"
+   },
+   {
+    "body": "<p>With peak field <i>2E<sub>d</sub></i>, the cycle-averaged traveling-wave intensity is <i>I=½ε<sub>0</sub>c(2E<sub>d</sub>)<sup>2</sup>=2ε<sub>0</sub>cE<sub>d</sub><sup>2</sup></i>. First-order integration gives <i>a<sub>I</sub>=-(iμE<sub>d</sub>/</i>ℏ<i>)∫<sub>0</sub><sup>T</sup> e<sup>−iΔ t</sup>dt</i>, hence the displayed finite-time probability. For random spectral components with intensity per angular frequency <i>I<sub>ω</sub></i>, <i>P(T)=[μ<sup>2</sup>/(2ε<sub>0</sub>c</i>ℏ<i><sup>2</sup>)]∫ dω I<sub>ω</sub>(ω) 4sin<sup>2</sup>(Δ T/2)/Δ<sup>2</sup></i>. Using the kernel area <i>2π T</i> gives <i>R<sub>abs</sub>=πμ<sup>2</sup>I<sub>ω</sub>(ω<sub>0</sub>)/(ε<sub>0</sub>c</i>ℏ<i><sup>2</sup>)</i> for one aligned polarization under these definitions. Equivalently, if <i>E(t)=∫ dω E-tilde(ω)e<sup>−iω t</sup></i>, the resonant long-time amplitude carries <i>2πE-tilde(ω<sub>0</sub>)</i> and its probability carries the explicit <i>4π<sup>2</sup></i> Fourier factor. Writing the rate as <i>B<sub>12</sub>u(ω<sub>0</sub>)</i> defines the Einstein <i>B</i> coefficient; polarization, angular-frequency versus ordinary-frequency, and isotropic <i>1/3</i> averaging change the displayed coefficient but not the <i>μ<sup>2</sup></i> physics.</p><p><b>Reasoning audit for The absorption of light.</b> Rebuild the argument around its controlling question: How does a continuum or noisy radiation field produce an absorption rate, and how are absorption, stimulated emission, and amplification distinguished? Name the prepared state or model space, identify the mathematical quantity that is propagated, and locate the first step at which an observable probability is formed. If alternatives contribute to one detector event, state whether a physical record distinguishes them before choosing amplitude or probability addition. Finally identify the approximation in the displayed derivation whose removal would change the prediction.</p>",
+    "heading": "Derivation"
+   },
+   {
+    "body": "<p>Intensity determines squared field amplitude, while transition probability depends on squared dipole matrix element. The displayed <i>R<sub>abs-net</sub>&gt;0</i> means net absorption when the lower population <i>N<sub>II</sub></i> exceeds upper <i>N<sub>I</sub></i>. Net gain is its negative and requires <i>N<sub>I</sub>&gt;N<sub>II</sub></i>, followed by gain exceeding cavity loss. A maser therefore needs preparation, resonance, feedback, and saturation control.</p><p><b>Operational reading.</b> In The absorption of light, the preparation licenses a particular state, basis, or Hamiltonian; the evolution rule turns it into amplitudes for specified final events; and repeated detector counts test their absolute squares. Keep those three layers distinct. The practical destination of this section is The reasoning connects the ammonia maser to lasers, absorption spectroscopy, Einstein coefficients, cavity quantum electrodynamics, and frequency standards. That application is meaningful only when the state description and the actual measurement basis are both stated.</p>",
+    "heading": "What we can measure"
+   },
+   {
+    "body": "<p>The resonance condition uses energy difference, not absolute energy. Doubling weak-field intensity doubles the rate, whereas doubling field amplitude quadruples intensity. Equal upper and lower populations give zero net stimulated gain though transitions continue both ways. The line shape area and peak-width tradeoff are consistent with finite-time Fourier response.</p><p><b>Targeted audit.</b> For The absorption of light, carry out the checks above before trusting the interpretation. In addition, verify that every complex phase enters only through a convention-invariant combination, every reported probability is normalized, and every dimensional quantity has the stated units. Then take one simple limit suggested by the model and confirm that the equation approaches the expected special case. This guards directly against the section's characteristic error: Absorption and stimulated emission are not different coupling mechanisms; they are opposite population changes driven by the same matrix element. Net amplification depends on populations and cavity loss.</p>",
+    "heading": "Independent checks"
+   },
+   {
+    "body": "<p>At strong intensity, populations saturate and rate equations derived from first-order perturbation fail. A complete theory can require field quantization, spontaneous emission, cavity mode structure, thermal statistics, Doppler shifts, and collisional relaxation.</p>",
+    "heading": "Domain of validity"
+   },
+   {
+    "body": "<p>Absorption and stimulated emission are not different coupling mechanisms; they are opposite population changes driven by the same matrix element. Net amplification depends on populations and cavity loss.</p>",
+    "heading": "Common mistake",
+    "kind": "alert"
+   },
+   {
+    "body": "<p>The reasoning connects the ammonia maser to lasers, absorption spectroscopy, Einstein coefficients, cavity quantum electrodynamics, and frequency standards.</p><p><b>Transfer task.</b> Starting from The absorption of light, change one apparatus setting or one model parameter in this application: The reasoning connects the ammonia maser to lasers, absorption spectroscopy, Einstein coefficients, cavity quantum electrodynamics, and frequency standards. Predict first which amplitude or matrix element changes, then which probability changes, and finally which recorded frequency would reveal it. This sequence turns the section into a reusable method rather than an isolated formula.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/3-09T-15-22.webp\" alt=\"Absorption Lineshape · drive frequency · absorption · a finite interaction time and decoherence give the resonance a measurable width\"></button><figcaption>A finite-time line kernel samples spectral intensity and connects absorption to maser gain.</figcaption></figure>",
+    "heading": "Applications"
+   }
+  ]
+ },
+ {
+  "id": "examples",
+  "title": "Worked examples and concept checks",
+  "page": 15,
+  "groups": [
+   {
+    "body": "<p><b>Problem.</b> Given coupling <i>A</i>, find the ammonia transition angular frequency.</p><p><b>Representation.</b> Subtract the parity-state energies.</p><p><b>Solution.</b> <i>ω<sub>0</sub>=2A/</i>ℏ.</p><p><b>Physical interpretation.</b> The common molecular energy is irrelevant to spectroscopy.</p><p><b>Verification.</b> Energy divided by action has frequency units.</p><p><b>Extension.</b> Convert to ordinary frequency.</p><p><b>Solution audit for Inversion gap.</b> Use this representation: Subtract the parity-state energies. Verify it independently: Energy divided by action has frequency units. Add coherent alternatives before squaring, but name the record before adding distinguishable probabilities. Preserve units and normalization. For the extension-Convert to ordinary frequency.-identify the first equation changed.</p>",
+    "heading": "Worked Example 1 - Inversion gap",
+    "kind": "example"
+   },
+   {
+    "body": "<p><b>Problem.</b> Localized dipoles are <i>+μ</i> and <i>-μ</i>. Find the diagonal parity-state expectations.</p><p><b>Representation.</b> Expand parity states in the localized basis.</p><p><b>Solution.</b> ⟨ <i>I|μ̂|I</i>⟩<i>=</i>⟨ <i>II|μ̂|II</i>⟩<i>=0</i>, while the cross matrix element has magnitude <i>μ</i>.</p><p><b>Physical interpretation.</b> Zero permanent parity-state dipole coexists with a strong transition dipole.</p><p><b>Verification.</b> Reflection parity forbids the diagonal expectations.</p><p><b>Extension.</b> Add a static field.</p><p><b>Solution audit for Dipole matrix in parity basis.</b> Use this representation: Expand parity states in the localized basis. Verify it independently: Reflection parity forbids the diagonal expectations. Add coherent alternatives before squaring, but name the record before adding distinguishable probabilities. Preserve units and normalization. For the extension-Add a static field.-identify the first equation changed.</p>",
+    "heading": "Worked Example 2 - Dipole matrix in parity basis",
+    "kind": "example"
+   },
+   {
+    "body": "<p><b>Problem.</b> Diagonal shifts are <i>±μE</i> with coupling <i>-A</i>.</p><p><b>Representation.</b> Remove <i>E<sub>0</sub>I</i> and solve the two-state spectrum.</p><p><b>Solution.</b> <i>E<sub>±</sub>=E<sub>0</sub>±√(A<sup>2</sup>+μ<sup>2</sup>E<sup>2</sup>)</i>.</p><p><b>Physical interpretation.</b> Tunneling and field bias combine in quadrature.</p><p><b>Verification.</b> Recover <i>E<sub>0</sub>± A</i> at zero field.</p><p><b>Extension.</b> Find the strong-field limit.</p><p><b>Solution audit for Static-field eigenenergies.</b> Use this representation: Remove <i>E<sub>0</sub>I</i> and solve the two-state spectrum. Verify it independently: Recover <i>E<sub>0</sub>± A</i> at zero field. Add coherent alternatives before squaring, but name the record before adding distinguishable probabilities. Preserve units and normalization. For the extension-Find the strong-field limit.-identify the first equation changed.</p>",
+    "heading": "Worked Example 3 - Static-field eigenenergies",
+    "kind": "example"
+   },
+   {
+    "body": "<p><b>Problem.</b> Assume <i>|μE|&lt;&lt; A</i>.</p><p><b>Representation.</b> Expand the square root.</p><p><b>Solution.</b> <i>E<sub>±</sub> ≈ E<sub>0</sub>± A±μ<sup>2</sup>E<sup>2</sup>/(2A)</i>.</p><p><b>Physical interpretation.</b> Parity makes the leading zero-field shift quadratic.</p><p><b>Verification.</b> The correction is even under field reversal.</p><p><b>Extension.</b> Compute the induced dipole from the energy derivative.</p><p><b>Solution audit for Weak Stark shift.</b> Use this representation: Expand the square root. Verify it independently: The correction is even under field reversal. Add coherent alternatives before squaring, but name the record before adding distinguishable probabilities. Preserve units and normalization. For the extension-Compute the induced dipole from the energy derivative.-identify the first equation changed.</p>",
+    "heading": "Worked Example 4 - Weak Stark shift",
+    "kind": "example"
+   },
+   {
+    "body": "<p><b>Problem.</b> The field magnitude grows along <i>x</i>. Find the weak-field force trend.</p><p><b>Representation.</b> Use <i>F<sub>x</sub>=-dE/dx</i>.</p><p><b>Solution.</b> The lower state is attracted toward stronger field and the upper toward weaker field under the chosen labels.</p><p><b>Physical interpretation.</b> A gradient separates inversion states.</p><p><b>Verification.</b> A uniform field gives zero force.</p><p><b>Extension.</b> Include molecular orientation averaging.</p><p><b>Solution audit for State-selector force.</b> Use this representation: Use <i>F<sub>x</sub>=-dE/dx</i>. Verify it independently: A uniform field gives zero force. Add coherent alternatives before squaring, but name the record before adding distinguishable probabilities. Preserve units and normalization. For the extension-Include molecular orientation averaging.-identify the first equation changed.</p>",
+    "heading": "Worked Example 5 - State-selector force",
+    "kind": "example"
+   },
+   {
+    "body": "<p><b>Problem.</b> The field is <i>2E<sub>d</sub>cosω t</i>. Define <i>Ω</i>.</p><p><b>Representation.</b> Match the resonant interaction energy to ℏ<i>Ω/2</i>.</p><p><b>Solution.</b> <i>Ω=2μE<sub>d</sub>/</i>ℏ.</p><p><b>Physical interpretation.</b> The factor of two belongs to the stated field convention.</p><p><b>Verification.</b> The result has inverse-time units.</p><p><b>Extension.</b> Rewrite for a field amplitude called <i>E<sub>peak</sub></i>.</p><p><b>Solution audit for Declared Rabi convention.</b> Use this representation: Match the resonant interaction energy to ℏ<i>Ω/2</i>. Verify it independently: The result has inverse-time units. Add coherent alternatives before squaring, but name the record before adding distinguishable probabilities. Preserve units and normalization. For the extension-Rewrite for a field amplitude called <i>E<sub>peak</sub></i>.-identify the first equation changed.</p>",
+    "heading": "Worked Example 6 - Declared Rabi convention",
+    "kind": "example"
+   },
+   {
+    "body": "<p><b>Problem.</b> A molecule begins in the lower state and is driven resonantly. Find the first complete-transfer time.</p><p><b>Representation.</b> Set <i>sin<sup>2</sup>(Ω t/2)=1</i>.</p><p><b>Solution.</b> <i>t<sub>π</sub>=π/Ω=π</i>ℏ<i>/(2μE<sub>d</sub>)</i>.</p><p><b>Physical interpretation.</b> Pulse area, not duration alone, controls transfer.</p><p><b>Verification.</b> Doubling field halves the time.</p><p><b>Extension.</b> Find a half-area superposition pulse.</p><p><b>Solution audit for Resonant pi pulse.</b> Use this representation: Set <i>sin<sup>2</sup>(Ω t/2)=1</i>. Verify it independently: Doubling field halves the time. Add coherent alternatives before squaring, but name the record before adding distinguishable probabilities. Preserve units and normalization. For the extension-Find a half-area superposition pulse.-identify the first equation changed.</p>",
+    "heading": "Worked Example 7 - Resonant pi pulse",
+    "kind": "example"
+   },
+   {
+    "body": "<p><b>Problem.</b> Continue the resonant pulse to area <i>2π</i>.</p><p><b>Representation.</b> Use the resonant probability.</p><p><b>Solution.</b> The transition probability returns to zero, though the spinor-like state may gain an overall sign.</p><p><b>Physical interpretation.</b> Coherent driving is oscillatory rather than monotonic absorption.</p><p><b>Verification.</b> Total probability remains one.</p><p><b>Extension.</b> Insert dephasing halfway through.</p><p><b>Solution audit for Two-pi return.</b> Use this representation: Use the resonant probability. Verify it independently: Total probability remains one. Add coherent alternatives before squaring, but name the record before adding distinguishable probabilities. Preserve units and normalization. For the extension-Insert dephasing halfway through.-identify the first equation changed.</p>",
+    "heading": "Worked Example 8 - Two-pi return",
+    "kind": "example"
+   },
+   {
+    "body": "<p><b>Problem.</b> For constant <i>Ω,Δ</i>, what upper bound can the transition reach?</p><p><b>Representation.</b> Bound the sine factor by one.</p><p><b>Solution.</b> <i>P<sub>max</sub>=Ω<sup>2</sup>/(Ω<sup>2</sup>+Δ<sup>2</sup>)</i>.</p><p><b>Physical interpretation.</b> Detuning tilts the effective rotation axis and limits population transfer.</p><p><b>Verification.</b> It becomes one on resonance.</p><p><b>Extension.</b> Increase drive strength at fixed detuning.</p><p><b>Solution audit for Detuned maximum.</b> Use this representation: Bound the sine factor by one. Verify it independently: It becomes one on resonance. Add coherent alternatives before squaring, but name the record before adding distinguishable probabilities. Preserve units and normalization. For the extension-Increase drive strength at fixed detuning.-identify the first equation changed.</p>",
+    "heading": "Worked Example 9 - Detuned maximum",
+    "kind": "example"
+   },
+   {
+    "body": "<p><b>Problem.</b> A weak rectangular pulse lasts <i>T</i>. Estimate the central spectral width.</p><p><b>Representation.</b> Use the zeros of the sinc factor.</p><p><b>Solution.</b> The first zeros occur near <i>|Δ|=2π/T</i>, so the characteristic width scales as <i>1/T</i>.</p><p><b>Physical interpretation.</b> Longer coherent interrogation resolves frequency more sharply.</p><p><b>Verification.</b> Frequency times duration is dimensionless.</p><p><b>Extension.</b> Compare a Gaussian pulse.</p><p><b>Solution audit for Finite-pulse width.</b> Use this representation: Use the zeros of the sinc factor. Verify it independently: Frequency times duration is dimensionless. Add coherent alternatives before squaring, but name the record before adding distinguishable probabilities. Preserve units and normalization. For the extension-Compare a Gaussian pulse.-identify the first equation changed.</p>",
+    "heading": "Worked Example 10 - Finite-pulse width",
+    "kind": "example"
+   },
+   {
+    "body": "<p><b>Problem.</b> Weak broadband intensity at resonance doubles.</p><p><b>Representation.</b> Use the perturbative rate relation.</p><p><b>Solution.</b> The absorption rate doubles, provided populations and the molecular matrix element are unchanged.</p><p><b>Physical interpretation.</b> Rate is linear in intensity in the unsaturated regime.</p><p><b>Verification.</b> Field amplitude grew only by a square root.</p><p><b>Extension.</b> Enter the saturation regime.</p><p><b>Solution audit for Absorption-rate scaling.</b> Use this representation: Use the perturbative rate relation. Verify it independently: Field amplitude grew only by a square root. Add coherent alternatives before squaring, but name the record before adding distinguishable probabilities. Preserve units and normalization. For the extension-Enter the saturation regime.-identify the first equation changed.</p>",
+    "heading": "Worked Example 11 - Absorption-rate scaling",
+    "kind": "example"
+   },
+   {
+    "body": "<p><b>Problem.</b> Compare upper and lower populations in a resonant cavity.</p><p><b>Representation.</b> Subtract stimulated absorption from stimulated emission.</p><p><b>Solution.</b> Net gain requires the upper-state population to exceed the lower-state population strongly enough to beat cavity loss.</p><p><b>Physical interpretation.</b> A resonant transition alone is not an amplifier.</p><p><b>Verification.</b> Equal populations give zero net stimulated gain.</p><p><b>Extension.</b> Add spontaneous emission and pumping.</p><p><b>Solution audit for Net maser gain.</b> Use this representation: Subtract stimulated absorption from stimulated emission. Verify it independently: Equal populations give zero net stimulated gain. Add coherent alternatives before squaring, but name the record before adding distinguishable probabilities. Preserve units and normalization. For the extension-Add spontaneous emission and pumping.-identify the first equation changed.</p>",
+    "heading": "Worked Example 12 - Net maser gain",
+    "kind": "example"
+   },
+   {
+    "body": "<p><b>Problem.</b> Use <i>ν=24 GHz</i> to estimate photon energy and wavelength.</p><p><b>Representation.</b> Apply <i>E=hν</i> and <i>λ=c/ν</i>.</p><p><b>Solution.</b> With <i>h≈4.136×10<sup>−15</sup> eV s</i>, <i>E≈9.9×10<sup>−5</sup> eV</i>, essentially <i>10<sup>−4</sup> eV</i>. With <i>c≈3.00×10<sup>8</sup> m/s</i>, <i>λ≈1.25×10<sup>−2</sup> m=1.25 cm</i>.</p><p><b>Physical interpretation.</b> The small inversion splitting lies naturally in the microwave band.</p><p><b>Verification.</b> Both estimates agree with <i>2A=hν</i>.</p><p><b>Extension.</b> Calculate the angular frequency and compare it with a <i>1 ms</i> interrogation.</p><p><b>Solution audit for Ammonia line scales.</b> Use this representation: Apply <i>E=hν</i> and <i>λ=c/ν</i>. Verify it independently: Both estimates agree with <i>2A=hν</i>. Add coherent alternatives before squaring, but name the record before adding distinguishable probabilities. Preserve units and normalization. For the extension-Calculate the angular frequency and compare it with a <i>1 ms</i> interrogation.-identify the first equation changed.</p>",
+    "heading": "Worked Example 13 - Ammonia line scales",
+    "kind": "example"
+   },
+   {
+    "body": "<p><b>Problem.</b> Find <i>C<sub>1</sub>(t),C<sub>2</sub>(t)</i> for arbitrary initial localized amplitudes.</p><p><b>Representation.</b> Resolve into parity energies, evolve, and recombine.</p><p><b>Solution.</b> Use <i>a<sub>I</sub>=[C<sub>1</sub>(0)-C<sub>2</sub>(0)]/√(2)</i>, <i>a<sub>II</sub>=[C<sub>1</sub>(0)+C<sub>2</sub>(0)]/√(2)</i>. Recombination gives <i>C<sub>1</sub>=e<sup>−iE</sup><sub>0</sub><sup>t/</sup></i><sup>ℏ</sup><i>[C<sub>1</sub>(0)cos(At/</i>ℏ<i>)+iC<sub>2</sub>(0)sin(At/</i>ℏ<i>)]</i> and the same expression with indices exchanged for <i>C<sub>2</sub></i>.</p><p><b>Physical interpretation.</b> The four sine-and-cosine coefficients form the complete two-state propagator in the localized basis.</p><p><b>Verification.</b> At <i>t=0</i> it is identity and its columns remain orthonormal.</p><p><b>Extension.</b> Insert a static detuning and compare the maximum transfer.</p><p><b>Solution audit for General localized evolution.</b> Use this representation: Resolve into parity energies, evolve, and recombine. Verify it independently: At <i>t=0</i> it is identity and its columns remain orthonormal. Add coherent alternatives before squaring, but name the record before adding distinguishable probabilities. Preserve units and normalization. For the extension-Insert a static detuning and compare the maximum transfer.-identify the first equation changed.</p>",
+    "heading": "Worked Example 14 - General localized evolution",
+    "kind": "example"
+   },
+   {
+    "body": "<p><b>Problem.</b> Estimate the fractional Fourier resolution of a <i>1 ms</i> interaction on a <i>24 GHz</i> line.</p><p><b>Representation.</b> Use ordinary-frequency scale <i>1/T</i> and divide by the carrier.</p><p><b>Solution.</b> <i>δ f~10<sup>3</sup> Hz</i>, so <i>δ f/f<sub>0</sub>~10<sup>3</sup>/(24×10<sup>9</sup>)≈4.2×10<sup>−8</sup></i>, about four parts in <i>10<sup>8</sup></i>.</p><p><b>Physical interpretation.</b> A millisecond coherent transit can sharply discriminate a microwave line.</p><p><b>Verification.</b> The dimensionless sinc kernel has area <i>2π/T</i> in angular-frequency units.</p><p><b>Extension.</b> Include velocity spread that changes <i>T=L/v</i>.</p><p><b>Solution audit for One-millisecond resolution.</b> Use this representation: Use ordinary-frequency scale <i>1/T</i> and divide by the carrier. Verify it independently: The dimensionless sinc kernel has area <i>2π/T</i> in angular-frequency units. Add coherent alternatives before squaring, but name the record before adding distinguishable probabilities. Preserve units and normalization. For the extension-Include velocity spread that changes <i>T=L/v</i>.-identify the first equation changed.</p>",
+    "heading": "Worked Example 15 - One-millisecond resolution",
+    "kind": "example"
+   },
+   {
+    "body": "<p><b>Problem.</b> The field is <i>2E<sub>d</sub>cosω t</i>. Express its intensity and on-resonance weak transition probability.</p><p><b>Representation.</b> Time-average the electromagnetic energy flux, then integrate the resonant interaction amplitude.</p><p><b>Solution.</b> The peak is <i>2E<sub>d</sub></i>, so <i>I=½ε<sub>0</sub>c(2E<sub>d</sub>)<sup>2</sup>=2ε<sub>0</sub>cE<sub>d</sub><sup>2</sup></i>. At resonance <i>a<sub>I</sub> ≈ -iμE<sub>d</sub>T/</i>ℏ, giving <i>P ≈ μ<sup>2</sup>E<sub>d</sub><sup>2</sup>T<sup>2</sup>/</i>ℏ<i><sup>2</sup>=μ<sup>2</sup>I T<sup>2</sup>/(2ε<sub>0</sub>c</i>ℏ<i><sup>2</sup>)</i>.</p><p><b>Physical interpretation.</b> The field-amplitude convention controls apparent factors of two, while intensity and measured probability do not.</p><p><b>Verification.</b> The result requires <i>P&lt;&lt;1</i>, equivalently <i>Ω T&lt;&lt;1</i>.</p><p><b>Extension.</b> Integrate a broadband spectral intensity to obtain a constant rate.</p><p><b>Solution audit for Intensity convention and weak probability.</b> Use this representation: Time-average the electromagnetic energy flux, then integrate the resonant interaction amplitude. Verify it independently: The result requires <i>P&lt;&lt;1</i>, equivalently <i>Ω T&lt;&lt;1</i>. Add coherent alternatives before squaring, but name the record before adding distinguishable probabilities. Preserve units and normalization. For the extension-Integrate a broadband spectral intensity to obtain a constant rate.-identify the first equation changed.</p>",
+    "heading": "Worked Example 16 - Intensity convention and weak probability",
+    "kind": "example"
+   },
+   {
+    "body": "<p><b>Question.</b> Why do unperturbed parity states have zero permanent dipole expectation?</p>",
+    "heading": "Concept Check 1",
+    "kind": "check",
+    "answer": "<p><b>Answer.</b> Reflection reverses the dipole while leaving a parity-state probability distribution unchanged.</p>"
+   },
+   {
+    "body": "<p><b>Question.</b> Why can those same states absorb microwaves?</p>",
+    "heading": "Concept Check 2",
+    "kind": "check",
+    "answer": "<p><b>Answer.</b> The dipole operator has a nonzero off-diagonal matrix element between opposite parity states.</p>"
+   },
+   {
+    "body": "<p><b>Question.</b> Why is the weak static Stark shift quadratic?</p>",
+    "heading": "Concept Check 3",
+    "kind": "check",
+    "answer": "<p><b>Answer.</b> The zero-field diagonal dipole vanishes, so the first nonzero energy correction is second order.</p>"
+   },
+   {
+    "body": "<p><b>Question.</b> What does a field gradient add beyond a uniform field?</p>",
+    "heading": "Concept Check 4",
+    "kind": "check",
+    "answer": "<p><b>Answer.</b> It converts a position-dependent internal energy into a center-of-mass force.</p>"
+   },
+   {
+    "body": "<p><b>Question.</b> What is resonance in amplitude language?</p>",
+    "heading": "Concept Check 5",
+    "kind": "check",
+    "answer": "<p><b>Answer.</b> Successive drive contributions retain nearly the same relative phase and add coherently.</p>"
+   },
+   {
+    "body": "<p><b>Question.</b> What does a pi pulse do?</p>",
+    "heading": "Concept Check 6",
+    "kind": "check",
+    "answer": "<p><b>Answer.</b> It rotates an ideal resonant two-state system from one energy state to the other.</p>"
+   },
+   {
+    "body": "<p><b>Question.</b> Why does a finite pulse have linewidth?</p>",
+    "heading": "Concept Check 7",
+    "kind": "check",
+    "answer": "<p><b>Answer.</b> Truncating the interaction time broadens its frequency spectrum by a scale of order <i>1/T</i>.</p>"
+   },
+   {
+    "body": "<p><b>Question.</b> What distinguishes maser gain from absorption?</p>",
+    "heading": "Concept Check 8",
+    "kind": "check",
+    "answer": "<p><b>Answer.</b> Population inversion makes stimulated emission exceed stimulated absorption and cavity loss.</p>"
+   }
+  ]
+ },
+ {
+  "id": "review",
+  "title": "Review and reference",
+  "page": 29,
+  "groups": [
+   {
+    "body": "<p>Localized configurations and energy eigenstates are not interchangeable labels. Zero diagonal dipole in a parity state does not eliminate its off-diagonal transition dipole. The weak Stark effect is quadratic, and beam separation needs a field gradient. A Rabi frequency depends on the declared field-amplitude convention; with <i>E(t)=2E<sub>d</sub>cosω t</i>, <i>Ω=2μE<sub>d</sub>/</i>ℏ. Resonant driving is coherent and oscillatory, not irreversible monotonic absorption. Off-resonant suppression comes from phase cancellation. Finite interaction time alone creates a width of order <i>1/T</i>, while strong coupling can power-broaden. Absorption and stimulated emission share a matrix element; net maser gain additionally requires inversion and gain exceeding cavity loss. Spontaneous emission belongs to a quantized-field description.</p>",
+    "heading": "Common mistake",
+    "kind": "alert"
+   },
+   {
+    "body": "<p>Ammonia's localized dipole configurations combine into symmetric and antisymmetric parity states with energies <i>E<sub>0</sub>-A</i> and <i>E<sub>0</sub>+A</i>, gap <i>2A</i>, zero diagonal parity dipoles, and a nonzero transition dipole. A static field gives <i>E<sub>±</sub>=E<sub>0</sub>±√(A<sup>2</sup>+μ<sup>2</sup>E<sup>2</sup>)</i>; its weak shift is quadratic, and a gradient supplies opposite state-dependent forces. For <i>E(t)=2E<sub>d</sub>cosω t</i>, define <i>Ω=2μE<sub>d</sub>/</i>ℏ and <i>Δ=ω-ω<sub>0</sub></i>. Resonance yields <i>P=sin<sup>2</sup>(Ω t/2)</i>; detuning yields <i>P=Ω<sup>2</sup>sin<sup>2</sup>[T√(Ω<sup>2</sup>+Δ<sup>2</sup>)/2]/(Ω<sup>2</sup>+Δ<sup>2</sup>)</i>. Weak finite pulses produce a sinc-squared line of width about <i>1/T</i>. Broadband absorption samples intensity at resonance; inversion changes net absorption into stimulated gain when cavity losses are overcome.</p>",
+    "heading": "Chapter summary",
+    "major": true
+   },
+   {
+    "heading": "Formula sheet",
+    "kind": "part",
+    "body": ""
+   },
+   {
+    "body": "<span class=\"fl-display\">|I\\rangle =\\frac{|1\\rangle -|2\\rangle }{\\sqrt2},\\quad E_I=E_0+A,\\quad|II\\rangle =\\frac{|1\\rangle +|2\\rangle }{\\sqrt2},\\quad E_{II}=E_0-A,\\quad 2A\\approx10^{-4}\\ \\mathrm{eV}</span>",
+    "heading": "9-1 The states of an ammonia molecule"
+   },
+   {
+    "body": "<span class=\"fl-display\">E_\\pm=\\frac{H_{11}+H_{22}}2\\pm\\sqrt{\\left(\\frac{H_{11}-H_{22}}2\\right)^2+|H_{12}|^2},\\quad\\frac{C_2}{C_1}=\\frac{E-H_{11}}{H_{12}}</span>",
+    "heading": "9-2 The molecule in a static electric field"
+   },
+   {
+    "body": "<span class=\"fl-display\">i\\hbar \\dot C_1=(E_0+\\mu \\mathcal E)C_1-AC_2,\\quad i\\hbar \\dot C_2=-AC_1+(E_0-\\mu \\mathcal E)C_2,\\quad\\mathcal E(t)=2\\mathcal E_d\\cos \\omega  t</span>",
+    "heading": "9-3 Transitions in a time-dependent field"
+   },
+   {
+    "body": "<span class=\"fl-display\">P_{II\\to I}(t)=\\sin ^2\\left(\\frac{\\Omega  t}2\\right)=\\sin ^2\\left(\\frac{\\mu \\mathcal E_d t}\\hbar \\right),\\quad P_{II\\to II}(t)=\\cos ^2\\left(\\frac{\\Omega  t}2\\right)</span>",
+    "heading": "9-4 Transitions at resonance"
+   },
+   {
+    "body": "<span class=\"fl-display\">\\Omega _\\mathrm{eff}=\\sqrt{\\Omega ^2+\\Delta^2},\\quad P_{II\\to I}(T)=\\frac{\\Omega ^2}{\\Omega ^2+\\Delta^2}\\sin ^2\\left(\\frac T2\\sqrt{\\Omega ^2+\\Delta^2}\\right)</span>",
+    "heading": "9-5 Transitions off resonance"
+   },
+   {
+    "body": "<span class=\"fl-display\">\\mathcal I=2\\epsilon_0 c\\mathcal E_d^2,\\quad P_\\omega (T)=\\frac{\\mu ^2\\mathcal E_d^2 T^2}{\\hbar ^2}S_T(\\omega -\\omega_0 ),\\quad R_\\mathrm{abs-net}\\propto(N_{II}-N_I)\\mathcal I_\\omega (\\omega_0 )</span>",
+    "heading": "9-6 The absorption of light"
+   },
+   {
+    "body": "<ul><li><b>Inversion doublet.</b> Two parity energy states split by nitrogen tunneling.</li><li><b>Localized state.</b> Approximate configuration with one dipole orientation.</li><li><b>Parity state.</b> Reflection eigenstate with symmetric or antisymmetric inversion amplitude.</li><li><b>Transition dipole.</b> Off-diagonal dipole matrix element connecting energy states.</li><li><b>Stark effect.</b> Electric-field-dependent shift and mixing of molecular levels.</li><li><b>Induced dipole.</b> Negative field derivative of an energy branch.</li><li><b>State selector.</b> Gradient apparatus that spatially separates internal states.</li><li><b>Drive amplitude.</b> Declared electric-field scale used to define coupling.</li><li><b>Detuning.</b> Drive angular frequency minus molecular transition angular frequency.</li><li><b>Rabi frequency.</b> Coupling-set angular rate of resonant state rotation.</li><li><b>Rotating-wave approximation.</b> Near-resonance omission of rapidly counter-rotating terms.</li><li><b>Pulse area.</b> Time integral of the resonant Rabi rate.</li><li><b>Pi pulse.</b> Pulse area producing ideal complete transfer.</li><li><b>Generalized Rabi frequency.</b> Detuned rotation rate <i>√(Ω<sup>2</sup>+Δ<sup>2</sup>)</i>.</li><li><b>Sinc-squared line.</b> Rectangular-pulse frequency response from finite-time phase addition.</li><li><b>Transit-time broadening.</b> Width set by finite interaction duration.</li><li><b>Power broadening.</b> Coupling-induced widening at stronger drive.</li><li><b>Stimulated emission.</b> Field-driven transition that adds energy coherently to the field.</li><li><b>Population inversion.</b> Upper-state population exceeding lower-state population.</li><li><b>Maser threshold.</b> Condition that microwave gain exceed total cavity loss.</li></ul>",
+    "heading": "Glossary",
+    "major": true
+   }
+  ]
+ }
+]);

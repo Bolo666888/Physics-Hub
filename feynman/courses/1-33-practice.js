@@ -1,0 +1,674 @@
+Feynman.add('1-33', 'practice', {
+ "questions": [
+  {
+   "id": "MCQ-01",
+   "page": 4,
+   "prompt": "<p>A plane electromagnetic wave propagates through an isotropic source-free region along <i>+z</i>. Which statement is required?</p>",
+   "choices": [
+    "Both <b><i>E</i></b> and <b><i>B</i></b> point along <i>z</i>.",
+    "Both fields are transverse to <i>z</i>, and <b><i>E</i></b> <i>perpendicular to</i> <b><i>B</i></b>.",
+    "<b><i>E</i></b> may point along <i>z</i>, but <b><i>B</i></b> may not.",
+    "The electric field has only one allowed transverse direction."
+   ]
+  },
+  {
+   "id": "MCQ-02",
+   "page": 4,
+   "prompt": "<p>What polarization is represented by the normalized Jones vector <i>(1,1)<sup>T</sup>/√(2)</i>?</p>",
+   "choices": [
+    "Unpolarized",
+    "Circular",
+    "Linear at <i>45°</i> to <i>x</i>",
+    "Elliptical with axes along <i>x,y</i>"
+   ]
+  },
+  {
+   "id": "MCQ-03",
+   "page": 4,
+   "prompt": "<p>Under a fixed <i>e<sup>i(kz-ω t)</sup></i> convention, what can be concluded about <i>(1,i)<sup>T</sup>/√(2)</i>?</p>",
+   "choices": [
+    "It is circularly polarized; the handedness still depends on the stated viewing convention.",
+    "It is linearly polarized because its component magnitudes are equal.",
+    "It is unpolarized because one entry is imaginary.",
+    "It has no electric component along <i>y</i>."
+   ]
+  },
+  {
+   "id": "MCQ-04",
+   "page": 4,
+   "prompt": "<p>Multiplying an entire Jones vector by <i>e<sup>iφ</sup></i> does what?</p>",
+   "choices": [
+    "Rotates every polarization ellipse through angle <i>φ</i>.",
+    "Converts linear polarization to elliptical polarization.",
+    "Changes only a global phase, leaving the polarization state unchanged.",
+    "Makes a fully polarized beam unpolarized."
+   ]
+  },
+  {
+   "id": "MCQ-05",
+   "page": 4,
+   "prompt": "<p>Two nonzero transverse components have a stable relative phase of <i>π</i>. What is the polarization?</p>",
+   "choices": [
+    "Necessarily circular",
+    "Linear",
+    "Necessarily unpolarized",
+    "Elliptical unless their amplitudes are equal"
+   ]
+  },
+  {
+   "id": "MCQ-06",
+   "page": 5,
+   "prompt": "<p>A rotating ideal linear analyzer transmits the same intensity at every angle. Which conclusion is justified?</p>",
+   "choices": [
+    "The beam could be circular or unpolarized, so another measurement is required.",
+    "The beam must be unpolarized.",
+    "The beam must be circular.",
+    "The beam must be linearly polarized at <i>45°</i>."
+   ]
+  },
+  {
+   "id": "MCQ-07",
+   "page": 5,
+   "prompt": "<p>For a completely polarized state described by Stokes parameters, which relation holds?</p>",
+   "choices": [
+    "<i>S<sub>0</sub>=0</i>",
+    "<i>S<sub>1</sub><sup>2</sup>+S<sub>2</sub> <sup>2</sup>+S<sub>3</sub> <sup>2</sup>=S<sub>0</sub><sup>2</sup></i>",
+    "<i>S<sub>1</sub>=S<sub>2</sub>=S<sub>3</sub></i> for every state",
+    "<i>S<sub>3</sub></i> must vanish"
+   ]
+  },
+  {
+   "id": "MCQ-08",
+   "page": 5,
+   "prompt": "<p>Which change can alter a polarization ellipse while leaving total ideal intensity unchanged?</p>",
+   "choices": [
+    "Multiplying both Jones entries by the same phase",
+    "Changing the relative phase between the two components",
+    "Relabeling the transverse <i>x</i> axis as horizontal",
+    "Shifting the time origin for both components together"
+   ]
+  },
+  {
+   "id": "MCQ-09",
+   "page": 5,
+   "prompt": "<p>When relative amplitudes and phases fluctuate much faster than a detector averages, the appropriate description is generally</p>",
+   "choices": [
+    "a single fixed Jones vector with zero frequency.",
+    "a statistical polarization state, often expressed by Stokes parameters.",
+    "a longitudinal electromagnetic wave.",
+    "a single circular state regardless of the statistics."
+   ]
+  },
+  {
+   "id": "MCQ-10",
+   "page": 5,
+   "prompt": "<p>What do the real and imaginary parts of a complex Jones entry represent?</p>",
+   "choices": [
+    "Two additional spatial dimensions",
+    "Electric and magnetic field separately",
+    "Ordinary and extraordinary rays separately",
+    "A convenient encoding of amplitude phase in one spatial component"
+   ]
+  },
+  {
+   "id": "MCQ-11",
+   "page": 6,
+   "prompt": "<p>Incident light travels along <i>+z</i>, and single-dipole scattering is observed along <i>+x</i>. Which incident electric component can radiate most strongly toward the observer?</p>",
+   "choices": [
+    "The <i>x</i> component only",
+    "A longitudinal <i>z</i> component only",
+    "The <i>y</i> component",
+    "Both <i>x</i> and <i>y</i> components equally at exactly <i>90°</i>"
+   ]
+  },
+  {
+   "id": "MCQ-12",
+   "page": 6,
+   "prompt": "<p>Why does an oscillating electric dipole have zero far-field radiation along its oscillation axis?</p>",
+   "choices": [
+    "Its charges stop accelerating when viewed from that direction.",
+    "The radiative field depends on acceleration transverse to the observation direction.",
+    "Energy conservation forbids radiation in exactly two directions only for circular light.",
+    "The wavelength becomes infinite along that axis."
+   ]
+  },
+  {
+   "id": "MCQ-13",
+   "page": 6,
+   "prompt": "<p>In ideal single Rayleigh scattering of unpolarized light, the degree of linear polarization is <i>P=sin<sup>2</sup>Θ/(1+cos<sup>2</sup>Θ)</i>. What is <i>P</i> at <i>Θ=60°</i>?</p>",
+   "choices": [
+    "<i>0.25</i>",
+    "<i>0.40</i>",
+    "<i>0.50</i>",
+    "<i>0.60</i>"
+   ]
+  },
+  {
+   "id": "MCQ-14",
+   "page": 6,
+   "prompt": "<p>Why is real skylight observed <i>90°</i> from the Sun often less than perfectly polarized?</p>",
+   "choices": [
+    "Multiple scattering, aerosols, reflections, and finite viewing geometry mix polarization states.",
+    "Electromagnetic waves become longitudinal in air.",
+    "A dipole radiates most strongly along its acceleration.",
+    "Rayleigh scattering never polarizes light."
+   ]
+  },
+  {
+   "id": "MCQ-15",
+   "page": 6,
+   "prompt": "<p>In the ideal right-angle scattering geometry, observed linear polarization is oriented</p>",
+   "choices": [
+    "along the scattered propagation direction.",
+    "perpendicular to the scattering plane.",
+    "necessarily parallel to the incident propagation direction.",
+    "randomly at every instant even after averaging."
+   ]
+  },
+  {
+   "id": "MCQ-16",
+   "page": 7,
+   "prompt": "<p>A plate of thickness <i>L</i> has eigenindices differing by <i>Δ n</i>. Its relative retardance in vacuum wavelength <i>λ<sub>0</sub></i> is</p>",
+   "choices": [
+    "<i>Δ nL/(2πλ<sub>0</sub>)</i>.",
+    "<i>2πλ<sub>0</sub>/(Δ nL)</i>.",
+    "<i>λ<sub>0</sub>Δ n/(2π L)</i>.",
+    "<i>2πΔ nL/λ<sub>0</sub></i>."
+   ]
+  },
+  {
+   "id": "MCQ-17",
+   "page": 7,
+   "prompt": "<p>A material has <i>|Δ n|=0.0100</i> at <i>600 nm</i>. What is the thinnest quarter-wave thickness?</p>",
+   "choices": [
+    "<i>1.50 μ m</i>",
+    "<i>6.00 μ m</i>",
+    "<i>60.0 μ m</i>",
+    "<i>15.0 μ m</i>"
+   ]
+  },
+  {
+   "id": "MCQ-18",
+   "page": 7,
+   "prompt": "<p>Linear input is at <i>50°</i> in the laboratory, and a half-wave plate's fast axis is at <i>20°</i> in the laboratory. What is the output laboratory angle, modulo <i>180°</i>?</p>",
+   "choices": [
+    "<i>10°</i>",
+    "<i>50°</i>",
+    "<i>-10°</i>, equivalent to <i>170°</i>",
+    "<i>100°</i>"
+   ]
+  },
+  {
+   "id": "MCQ-19",
+   "page": 7,
+   "prompt": "<p>What happens when linearly polarized light is exactly aligned with one ideal quarter-wave plate eigenaxis?</p>",
+   "choices": [
+    "It becomes circular.",
+    "It remains linear along that axis.",
+    "It becomes unpolarized.",
+    "Its intensity must fall by one half."
+   ]
+  },
+  {
+   "id": "MCQ-20",
+   "page": 7,
+   "prompt": "<p>A retarder of retardance <i>δ</i> has an eigenaxis at angle <i>θ</i> between crossed ideal polarizers. Relative to intensity after the first polarizer, transmission is</p>",
+   "choices": [
+    "<i>cos<sup>2</sup>θcos<sup>2</sup>δ</i>.",
+    "<i>sin<sup>2</sup>θsin<sup>2</sup>δ</i>.",
+    "<i>cos<sup>2</sup>(2θ)sin<sup>2</sup>(δ/2)</i>.",
+    "<i>sin<sup>2</sup>(2θ)sin<sup>2</sup>(δ/2)</i>."
+   ]
+  },
+  {
+   "id": "MCQ-21",
+   "page": 8,
+   "prompt": "<p>A perfect half-wave plate has its axes at <i>45°</i> between crossed ideal polarizers. What fraction of intensity after the first polarizer emerges?</p>",
+   "choices": [
+    "<i>0</i>",
+    "<i>1/2</i>",
+    "<i>1</i>",
+    "<i>1/4</i>"
+   ]
+  },
+  {
+   "id": "MCQ-22",
+   "page": 8,
+   "prompt": "<p>Why can cellophane between crossed polarizers show colors in white light?</p>",
+   "choices": [
+    "Cellophane emits only polarized spectral lines.",
+    "Malus's law is invalid for visible light.",
+    "White light becomes monochromatic in a birefringent sheet.",
+    "Retardance and analyzer transmission depend on wavelength."
+   ]
+  },
+  {
+   "id": "MCQ-23",
+   "page": 8,
+   "prompt": "<p>In a simple calibrated photoelastic plate, fringe order primarily maps</p>",
+   "choices": [
+    "absolute hydrostatic pressure only.",
+    "temperature independent of stress.",
+    "the average of all three principal stresses.",
+    "optical-path difference related to principal-stress difference."
+   ]
+  },
+  {
+   "id": "MCQ-24",
+   "page": 8,
+   "prompt": "<p>Under the common Kerr-effect model quoted in this chapter, induced birefringence varies approximately as</p>",
+   "choices": [
+    "<i>E<sup>−2</sup></i>.",
+    "<i>E<sup>2</sup></i>.",
+    "<i>E</i> in every material.",
+    "a constant independent of applied field."
+   ]
+  },
+  {
+   "id": "MCQ-25",
+   "page": 8,
+   "prompt": "<p>A linearly polarized electric amplitude <i>E<sub>0</sub></i> meets an ideal analyzer at relative angle <i>θ</i>. The transmitted amplitude is</p>",
+   "choices": [
+    "<i>E<sub>0</sub>cosθ</i>.",
+    "<i>E<sub>0</sub>cos<sup>2</sup>θ</i>.",
+    "<i>E<sub>0</sub>sin<sup>2</sup>θ</i>.",
+    "<i>E<sub>0</sub>/2</i> for every <i>θ</i>."
+   ]
+  },
+  {
+   "id": "MCQ-26",
+   "page": 9,
+   "prompt": "<p>The corresponding ideal transmitted intensity is</p>",
+   "choices": [
+    "<i>I<sub>0</sub>cosθ</i>.",
+    "<i>I<sub>0</sub>cos<sup>2</sup>θ</i>.",
+    "<i>I<sub>0</sub>sinθ</i>.",
+    "<i>I<sub>0</sub>/2</i> for every linearly polarized input."
+   ]
+  },
+  {
+   "id": "MCQ-27",
+   "page": 9,
+   "prompt": "<p>Unpolarized intensity <i>I<sub>0</sub></i> enters one ideal linear polarizer. The output is</p>",
+   "choices": [
+    "<i>I<sub>0</sub>/2</i>, linearly polarized along the pass axis.",
+    "<i>I<sub>0</sub></i>, still unpolarized.",
+    "zero because random components cancel.",
+    "<i>I<sub>0</sub>/4</i>, circularly polarized."
+   ]
+  },
+  {
+   "id": "MCQ-28",
+   "page": 9,
+   "prompt": "<p>Light initially polarized at <i>0°</i> passes ideal polarizers at <i>30°</i> and <i>90°</i>. What fraction emerges?</p>",
+   "choices": [
+    "<i>3/16</i>",
+    "<i>1/8</i>",
+    "<i>1/4</i>",
+    "<i>3/8</i>"
+   ]
+  },
+  {
+   "id": "MCQ-29",
+   "page": 9,
+   "prompt": "<p>Light already polarized along <i>0°</i> meets ideal sheets at <i>0°</i>, <i>45°</i>, and <i>90°</i>. What fraction of its initial intensity emerges?</p>",
+   "choices": [
+    "<i>0</i>",
+    "<i>1/8</i>",
+    "<i>1/2</i>",
+    "<i>1/4</i>"
+   ]
+  },
+  {
+   "id": "MCQ-30",
+   "page": 9,
+   "prompt": "<p>A nonideal polarizer has intensity transmissions <i>T<sub>∥</sub></i> and <i>T<sub>⊥</sub></i>. For linear input at angle <i>θ</i>, which model is appropriate?</p>",
+   "choices": [
+    "<i>I<sub>out</sub>=I<sub>in</sub>(T<sub>∥</sub> +T<sub>⊥</sub> )cos<sup>2</sup>θ</i>",
+    "<i>I<sub>out</sub>=I<sub>in</sub>T<sub>∥</sub> T<sub>⊥</sub></i>",
+    "<i>I<sub>out</sub>=I<sub>in</sub>(T<sub>∥</sub> sinθ+T<sub>⊥</sub> cosθ)</i>",
+    "<i>I<sub>out</sub>=I<sub>in</sub>(T<sub>∥</sub> cos<sup>2</sup>θ+T<sub>⊥</sub> sin<sup>2</sup>θ)</i>"
+   ]
+  },
+  {
+   "id": "MCQ-31",
+   "page": 10,
+   "prompt": "<p>Why can many polarizers with gradually changing axes rotate a prepared linear state with relatively little ideal loss?</p>",
+   "choices": [
+    "Each small projection discards only a small orthogonal component; no energy is created.",
+    "Every polarizer amplifies the transmitted field.",
+    "Retardance grows without bound between the sheets.",
+    "The intermediate sheets convert the beam to unpolarized light."
+   ]
+  },
+  {
+   "id": "MCQ-32",
+   "page": 10,
+   "prompt": "<p>A linear polarization can be written as</p>",
+   "choices": [
+    "equal-amplitude opposite circular components with a definite phase relation.",
+    "one circular component only.",
+    "two longitudinal components.",
+    "an incoherent mixture of arbitrary circular components only."
+   ]
+  },
+  {
+   "id": "MCQ-33",
+   "page": 10,
+   "prompt": "<p>Opposite circular eigencomponents acquire relative phase <i>Δφ</i> but remain equal in amplitude. The linear-polarization azimuth rotates by</p>",
+   "choices": [
+    "<i>2Δφ</i>.",
+    "<i>Δφ/2</i>.",
+    "<i>Δφ</i> only at normal incidence.",
+    "zero for every chiral medium."
+   ]
+  },
+  {
+   "id": "MCQ-34",
+   "page": 10,
+   "prompt": "<p>A solution has specific rotation <i>40°</i> per <i>dm</i> per <i>g mL<sup>−1</sup></i>, length <i>1.50 dm</i>, and concentration <i>0.250 g mL<sup>−1</sup></i>. What is the rotation?</p>",
+   "choices": [
+    "<i>6.0°</i>",
+    "<i>10.0°</i>",
+    "<i>12.5°</i>",
+    "<i>15.0°</i>"
+   ]
+  },
+  {
+   "id": "MCQ-35",
+   "page": 10,
+   "prompt": "<p>Under matched conditions, equal concentrations of opposite enantiomers often give</p>",
+   "choices": [
+    "twice the rotation of one pure enantiomer.",
+    "a universal <i>90°</i> rotation.",
+    "approximately cancelling natural optical rotations.",
+    "Faraday rotation with no magnetic field."
+   ]
+  },
+  {
+   "id": "MCQ-36",
+   "page": 11,
+   "prompt": "<p>Circular dichroism means</p>",
+   "choices": [
+    "opposite circular polarizations are absorbed differently, often producing ellipticity.",
+    "two linear axes have different phase indices but equal absorption by definition.",
+    "every circular beam is completely absorbed.",
+    "linear polarization cannot propagate through the sample."
+   ]
+  },
+  {
+   "id": "MCQ-37",
+   "page": 11,
+   "prompt": "<p>Which comparison between natural optical activity and Faraday rotation is correct?</p>",
+   "choices": [
+    "Both are always reciprocal.",
+    "Both require a magnetic field.",
+    "Natural activity is reciprocal, while fixed-bias Faraday rotation is nonreciprocal.",
+    "Natural activity is nonreciprocal, while Faraday rotation always cancels on return."
+   ]
+  },
+  {
+   "id": "MCQ-38",
+   "page": 11,
+   "prompt": "<p>At a planar interface, s polarization has its electric field</p>",
+   "choices": [
+    "along the surface normal.",
+    "parallel to the incident wavevector.",
+    "within the plane of incidence.",
+    "perpendicular to the plane of incidence."
+   ]
+  },
+  {
+   "id": "MCQ-39",
+   "page": 11,
+   "prompt": "<p>What is the normal-incidence power reflectance from air to glass of index <i>1.50</i>?</p>",
+   "choices": [
+    "<i>0.20</i>",
+    "<i>0.16</i>",
+    "<i>0.040</i>",
+    "<i>0.25</i>"
+   ]
+  },
+  {
+   "id": "MCQ-40",
+   "page": 11,
+   "prompt": "<p>For incidence from <i>n<sub>1</sub></i> to a lossless dielectric <i>n<sub>2</sub></i>, Brewster's angle satisfies</p>",
+   "choices": [
+    "<i>tan i<sub>B</sub>=n<sub>2</sub>/n<sub>1</sub></i>.",
+    "<i>sin i<sub>B</sub>=n<sub>2</sub>/n<sub>1</sub></i> for every index pair.",
+    "<i>cos i<sub>B</sub>=n<sub>2</sub>/n<sub>1</sub></i>.",
+    "<i>i<sub>B</sub>=45°</i> for every interface."
+   ]
+  },
+  {
+   "id": "MCQ-41",
+   "page": 12,
+   "prompt": "<p>At Brewster incidence in the ideal dielectric model, the reflected and refracted rays are</p>",
+   "choices": [
+    "parallel.",
+    "perpendicular.",
+    "at equal angles to the normal on the same side.",
+    "both normal to the surface."
+   ]
+  },
+  {
+   "id": "MCQ-42",
+   "page": 12,
+   "prompt": "<p>Unpolarized light reflects at the Brewster angle of a clean lossless dielectric. The reflected beam is ideally</p>",
+   "choices": [
+    "s polarized.",
+    "p polarized.",
+    "circularly polarized.",
+    "unpolarized with zero total intensity."
+   ]
+  },
+  {
+   "id": "MCQ-43",
+   "page": 12,
+   "prompt": "<p>For air-to-glass incidence at <i>45°</i>, below the glass Brewster angle, which qualitative relation is expected?</p>",
+   "choices": [
+    "<i>R<sub>s</sub>=R<sub>p</sub>=0</i>",
+    "<i>R<sub>p</sub>&gt;R<sub>s</sub></i>",
+    "<i>R<sub>s</sub>=R<sub>p</sub></i> because both media are transparent",
+    "<i>R<sub>s</sub>&gt;R<sub>p</sub></i>"
+   ]
+  },
+  {
+   "id": "MCQ-44",
+   "page": 12,
+   "prompt": "<p>A negative real Fresnel amplitude reflection coefficient indicates</p>",
+   "choices": [
+    "a <i>π</i> phase reversal in the chosen field basis, not negative power.",
+    "energy flows backward inside the incident beam.",
+    "reflectance is physically negative.",
+    "no reflected field exists."
+   ]
+  },
+  {
+   "id": "MCQ-45",
+   "page": 12,
+   "prompt": "<p>Why is transmitted power generally not just <i>|t|<sup>2</sup></i>?</p>",
+   "choices": [
+    "Transmitted light has no magnetic field.",
+    "Amplitude coefficients cannot be squared.",
+    "Normal energy-flux and impedance factors differ between the two media.",
+    "Snell's law eliminates all transmitted power."
+   ]
+  },
+  {
+   "id": "MCQ-46",
+   "page": 13,
+   "prompt": "<p>During total internal reflection, a linearly polarized superposition can return elliptical because</p>",
+   "choices": [
+    "s and p coefficients can acquire different phases even though both have unit reflectance.",
+    "one component becomes longitudinal and disappears.",
+    "reflected power exceeds incident power.",
+    "the interface necessarily acts as an absorbing polarizer."
+   ]
+  },
+  {
+   "id": "MCQ-47",
+   "page": 13,
+   "prompt": "<p>For propagation exactly along the optic axis of an ideal uniaxial crystal,</p>",
+   "choices": [
+    "birefringence is always largest.",
+    "only the extraordinary mode can exist.",
+    "the two transverse phase indices are degenerate, so double refraction disappears.",
+    "the ordinary ray must stop."
+   ]
+  },
+  {
+   "id": "MCQ-48",
+   "page": 13,
+   "prompt": "<p>Which statement about an extraordinary wave is correct?</p>",
+   "choices": [
+    "Its electric field and wavevector must behave exactly as in vacuum.",
+    "Its energy always flows exactly along its wavevector.",
+    "Its wave-normal and energy-flow directions can differ, producing walk-off.",
+    "It violates conservation of tangential wavevector at an interface."
+   ]
+  },
+  {
+   "id": "MCQ-49",
+   "page": 13,
+   "prompt": "<p>In a consistent circular basis, a linearly polarized state contains</p>",
+   "choices": [
+    "unequal incoherent helicities.",
+    "equal coherent opposite-helicity components.",
+    "one helicity with twice the frequency.",
+    "no transverse angular structure."
+   ]
+  },
+  {
+   "id": "MCQ-50",
+   "page": 13,
+   "prompt": "<p>Fully absorbed circularly polarized energy <i>U</i> at angular frequency <i>ω</i> transfers spin angular momentum of magnitude</p>",
+   "choices": [
+    "<i>Uω</i>.",
+    "<i>ℏ ω/U</i>.",
+    "<i>U/ω</i>.",
+    "<i>U/c</i>."
+   ]
+  },
+  {
+   "id": "FRQ-01",
+   "page": 15,
+   "title": "Polarization ellipse",
+   "prompt": "<p>At one point, <i>E<sub>x</sub>=3E<sub>0</sub>cosω t</i> and <i>E<sub>y</sub>=E<sub>0</sub>cos(ω t+π/3)</i>.</p><p><b>(a)</b> <b>[3 points]</b> Classify the polarization and justify why it is neither linear nor circular.</p><p><b>(b)</b> <b>[3 points]</b> Derive its Cartesian polarization-ellipse equation.</p><p><b>(c)</b> <b>[3 points]</b> Calculate the principal-axis angle using the doubled-angle relation.</p><p><b>(d)</b> <b>[3 points]</b> Explain which convention information is still needed to assign a handedness label.</p>"
+  },
+  {
+   "id": "FRQ-02",
+   "page": 15,
+   "title": "Stokes polarimetry",
+   "prompt": "<p>A beam has measurements <i>S<sub>0</sub>=10.0</i>, <i>S<sub>1</sub>=3.0</i>, <i>S<sub>2</sub>=4.0</i>, and <i>S<sub>3</sub>=0</i> in consistent intensity units.</p><p><b>(a)</b> <b>[3 points]</b> Calculate its degree of polarization.</p><p><b>(b)</b> <b>[3 points]</b> Find the azimuth of its linearly polarized component.</p><p><b>(c)</b> <b>[3 points]</b> Explain why a Jones vector alone cannot represent the whole beam.</p><p><b>(d)</b> <b>[3 points]</b> Design the minimum analyzer measurements needed to distinguish circular from unpolarized light.</p>"
+  },
+  {
+   "id": "FRQ-03",
+   "page": 15,
+   "title": "Rayleigh scattering",
+   "prompt": "<p>Unpolarized light undergoes ideal single Rayleigh scattering through angle <i>Θ</i>.</p><p><b>(a)</b> <b>[3 points]</b> Derive <i>I<sub>⊥</sub> ∝ 1</i> and <i>I<sub>∥</sub> ∝ cos<sup>2</sup>Θ</i> from the dipole pattern.</p><p><b>(b)</b> <b>[3 points]</b> Derive the degree of linear polarization.</p><p><b>(c)</b> <b>[3 points]</b> Evaluate it at <i>30°</i>, <i>90°</i>, and <i>180°</i>.</p><p><b>(d)</b> <b>[3 points]</b> Explain two reasons an atmospheric measurement can differ from this model.</p>"
+  },
+  {
+   "id": "FRQ-04",
+   "page": 15,
+   "title": "Testing polarized skylight",
+   "prompt": "<p>Design an outdoor measurement of sky polarization as a function of angular distance from the Sun.</p><p><b>(a)</b> <b>[3 points]</b> State the predicted single-scattering trend and polarization direction.</p><p><b>(b)</b> <b>[3 points]</b> Specify apparatus, independent variable, and measured quantities.</p><p><b>(c)</b> <b>[3 points]</b> Give a fitting or Stokes-analysis method.</p><p><b>(d)</b> <b>[3 points]</b> Identify three controls or uncertainties and a safety precaution.</p>"
+  },
+  {
+   "id": "FRQ-05",
+   "page": 16,
+   "title": "Designing a wave plate",
+   "prompt": "<p>A crystal has <i>n<sub>s</sub>-n<sub>f</sub>=0.00800</i> at <i>λ<sub>0</sub>=640 nm</i>.</p><p><b>(a)</b> <b>[3 points]</b> Find the thinnest quarter-wave thickness.</p><p><b>(b)</b> <b>[3 points]</b> Find the thinnest half-wave thickness.</p><p><b>(c)</b> <b>[3 points]</b> Predict output for linear input at <i>45°</i> to the axes through the quarter-wave plate.</p><p><b>(d)</b> <b>[3 points]</b> Explain why the same plate is not exactly quarter-wave at every wavelength.</p>"
+  },
+  {
+   "id": "FRQ-06",
+   "page": 16,
+   "title": "Retarder between crossed polarizers",
+   "prompt": "<p>A retarder lies at <i>30.0°</i> between crossed polarizers. Its retardance is <i>δ=2π/3</i>, and intensity just after the first polarizer is <i>24.0 W m<sup>−2</sup></i>.</p><p><b>(a)</b> <b>[3 points]</b> Derive the transmitted field amplitude along the analyzer.</p><p><b>(b)</b> <b>[3 points]</b> Derive the normalized intensity formula.</p><p><b>(c)</b> <b>[3 points]</b> Calculate the output intensity.</p><p><b>(d)</b> <b>[3 points]</b> State two alignments or retardances that restore darkness and explain why.</p>"
+  },
+  {
+   "id": "FRQ-07",
+   "page": 16,
+   "title": "Photoelastic stress",
+   "prompt": "<p>A <i>6.00 mm</i> polymer plate has stress-optic coefficient <i>C=3.00×10<sup>−12</sup> Pa<sup>−1</sup></i>. At <i>540 nm</i>, a point shows fringe order <i>N<sub>f</sub>=2.00</i>.</p><p><b>(a)</b> <b>[3 points]</b> Relate fringe order to principal-stress difference.</p><p><b>(b)</b> <b>[3 points]</b> Calculate that stress difference.</p><p><b>(c)</b> <b>[3 points]</b> Predict how order changes if thickness doubles with stress unchanged.</p><p><b>(d)</b> <b>[3 points]</b> Explain why white-light color alone may not uniquely determine stress.</p>"
+  },
+  {
+   "id": "FRQ-08",
+   "page": 16,
+   "title": "Kerr modulation",
+   "prompt": "<p>A Kerr medium follows <i>Δ n=Kλ<sub>0</sub>E<sup>2</sup></i>.</p><p><b>(a)</b> <b>[3 points]</b> Derive retardance in terms of <i>K,E,L</i>.</p><p><b>(b)</b> <b>[3 points]</b> Find the field needed for half-wave retardance when <i>K=2.00×10<sup>−14</sup> m V<sup>−2</sup></i> and <i>L=2.00 cm</i>.</p><p><b>(c)</b> <b>[3 points]</b> Predict the crossed-polarizer output when the cell axes are at <i>45°</i> and this field is applied.</p><p><b>(d)</b> <b>[3 points]</b> Compare the quadratic Kerr response with a linear Pockels response and name one limitation.</p>"
+  },
+  {
+   "id": "FRQ-09",
+   "page": 16,
+   "title": "Sequential polarizers",
+   "prompt": "<p>Unpolarized light of intensity <i>160 W m<sup>−2</sup></i> passes ideal polarizers at <i>10°</i>, <i>40°</i>, <i>70°</i>, and <i>100°</i>.</p><p><b>(a)</b> <b>[3 points]</b> Find intensity after the first sheet.</p><p><b>(b)</b> <b>[3 points]</b> Calculate final intensity.</p><p><b>(c)</b> <b>[3 points]</b> State the final polarization direction.</p><p><b>(d)</b> <b>[3 points]</b> Recalculate after removing both middle sheets and explain the contrast.</p>"
+  },
+  {
+   "id": "FRQ-10",
+   "page": 17,
+   "title": "Optimizing one intermediate polarizer",
+   "prompt": "<p>Light is initially polarized at <i>0°</i>. It passes an adjustable polarizer at angle <i>θ</i>, then a final polarizer at <i>90°</i>.</p><p><b>(a)</b> <b>[3 points]</b> Derive <i>I(θ)/I<sub>0</sub></i>.</p><p><b>(b)</b> <b>[3 points]</b> Find the maximizing <i>θ</i> and maximum transmission.</p><p><b>(c)</b> <b>[3 points]</b> Explain why the inserted passive sheet can increase output without creating energy.</p><p><b>(d)</b> <b>[3 points]</b> Generalize qualitatively to many evenly spaced axes and state the real-device limitation.</p>"
+  },
+  {
+   "id": "FRQ-11",
+   "page": 17,
+   "title": "Optical rotation in solution",
+   "prompt": "<p>A solution has <i>[α]=+62.0°</i> per <i>dm</i> per <i>g mL<sup>−1</sup></i>, <i>c=0.150 g mL<sup>−1</sup></i>, and <i>l=2.50 dm</i>.</p><p><b>(a)</b> <b>[3 points]</b> Calculate the ideal rotation.</p><p><b>(b)</b> <b>[3 points]</b> Find analyzer transmission if it remains at the original polarization axis.</p><p><b>(c)</b> <b>[3 points]</b> Explain the result using opposite circular eigencomponents.</p><p><b>(d)</b> <b>[3 points]</b> Design measurements that test proportionality to both concentration and path length.</p>"
+  },
+  {
+   "id": "FRQ-12",
+   "page": 17,
+   "title": "Rotation mechanisms",
+   "prompt": "<p>Compare a transparent naturally active sample, a circularly dichroic sample, and a Faraday rotator.</p><p><b>(a)</b> <b>[3 points]</b> State the eigenmode phase or absorption property of each.</p><p><b>(b)</b> <b>[3 points]</b> Predict whether initially linear output stays linear for each idealized case.</p><p><b>(c)</b> <b>[3 points]</b> Compare their round-trip reciprocity.</p><p><b>(d)</b> <b>[3 points]</b> Propose analyzer measurements that distinguish the three mechanisms.</p>"
+  },
+  {
+   "id": "FRQ-13",
+   "page": 17,
+   "title": "Normal reflection and Brewster angle",
+   "prompt": "<p>Light goes from air into a dielectric of index <i>1.60</i>.</p><p><b>(a)</b> <b>[3 points]</b> Calculate normal-incidence reflectance.</p><p><b>(b)</b> <b>[3 points]</b> Calculate Brewster's angle.</p><p><b>(c)</b> <b>[3 points]</b> Find the refracted angle at Brewster incidence and verify the right-angle relation.</p><p><b>(d)</b> <b>[3 points]</b> Explain the polarization and nonzero power of reflected unpolarized light at Brewster incidence.</p>"
+  },
+  {
+   "id": "FRQ-14",
+   "page": 17,
+   "title": "Oblique Fresnel reflection",
+   "prompt": "<p>Air-to-glass incidence has <i>n<sub>2</sub>=1.50</i> and <i>i=60.0°</i>.</p><p><b>(a)</b> <b>[3 points]</b> Use Snell's law to find <i>r</i>.</p><p><b>(b)</b> <b>[3 points]</b> Calculate <i>R<sub>s</sub></i>.</p><p><b>(c)</b> <b>[3 points]</b> Calculate <i>R<sub>p</sub></i> and compare with <i>R<sub>s</sub></i>.</p><p><b>(d)</b> <b>[3 points]</b> Find reflectance for unpolarized input and identify two real-interface qualifications.</p>"
+  },
+  {
+   "id": "FRQ-15",
+   "page": 18,
+   "title": "Reflection phase and polarization",
+   "prompt": "<p>A coherent beam has equal s and p amplitudes before a lossless total-internal-reflection arrangement. The reflected coefficients have unit magnitude and phase difference <i>Δ</i>.</p><p><b>(a)</b> <b>[3 points]</b> Write an output Jones vector in the s/p basis, ignoring global phase.</p><p><b>(b)</b> <b>[3 points]</b> Classify output for <i>Δ=0,π/2,π</i>.</p><p><b>(c)</b> <b>[3 points]</b> Explain why unit reflectance does not mean unchanged polarization.</p><p><b>(d)</b> <b>[3 points]</b> Propose a measurement of <i>Δ</i> using a wave plate and analyzer.</p>"
+  },
+  {
+   "id": "FRQ-16",
+   "page": 18,
+   "title": "Extraordinary effective index",
+   "prompt": "<p>A uniaxial crystal has <i>n<sub>o</sub>=1.66</i> and <i>n<sub>e</sub>=1.49</i>. The extraordinary wavevector makes angle <i>ϑ=45°</i> with the optic axis.</p><p><b>(a)</b> <b>[3 points]</b> Calculate <i>n<sub>eff</sub></i> from the uniaxial index relation.</p><p><b>(b)</b> <b>[3 points]</b> Evaluate <i>n<sub>eff</sub></i> along and perpendicular to the optic axis.</p><p><b>(c)</b> <b>[3 points]</b> Explain why double refraction vanishes along the optic axis.</p><p><b>(d)</b> <b>[3 points]</b> Distinguish wavevector direction from energy-flow direction for the extraordinary mode.</p>"
+  },
+  {
+   "id": "FRQ-17",
+   "page": 18,
+   "title": "Double-image experiment",
+   "prompt": "<p>A transparent crystal produces two separated images of a point.</p><p><b>(a)</b> <b>[3 points]</b> Explain the two images in terms of ordinary and extraordinary eigenmodes.</p><p><b>(b)</b> <b>[3 points]</b> Predict what a rotating analyzer does to their intensities.</p><p><b>(c)</b> <b>[3 points]</b> Predict what happens when input is aligned with one eigenpolarization.</p><p><b>(d)</b> <b>[3 points]</b> Design a measurement of spatial walk-off and identify two systematic errors.</p>"
+  },
+  {
+   "id": "FRQ-18",
+   "page": 18,
+   "title": "Spin angular momentum",
+   "prompt": "<p>A fully absorbed circularly polarized pulse has <i>U=1.00 mJ</i> and wavelength <i>500 nm</i>.</p><p><b>(a)</b> <b>[3 points]</b> Find frequency and angular frequency.</p><p><b>(b)</b> <b>[3 points]</b> Find photon number.</p><p><b>(c)</b> <b>[3 points]</b> Find total spin angular momentum by two routes.</p><p><b>(d)</b> <b>[3 points]</b> Predict the effect of reversing helicity and explain the linear-polarization limit.</p>"
+  },
+  {
+   "id": "FRQ-19",
+   "page": 18,
+   "title": "Jones sequence",
+   "prompt": "<p>Horizontal unit-amplitude light passes a quarter-wave plate with axes at <i>45°</i>, then an ideal horizontal analyzer.</p><p><b>(a)</b> <b>[3 points]</b> Resolve the input onto the plate axes.</p><p><b>(b)</b> <b>[3 points]</b> Find and classify the state after the plate.</p><p><b>(c)</b> <b>[3 points]</b> Calculate analyzer transmission.</p><p><b>(d)</b> <b>[3 points]</b> Explain how the result differs for unpolarized input and why Jones calculus alone is then insufficient.</p>"
+  },
+  {
+   "id": "FRQ-20",
+   "page": 19,
+   "title": "Identify an unknown polarization element",
+   "prompt": "<p>An unknown transparent element may be a linear polarizer, a linear retarder, a reciprocal optical rotator, or a depolarizer.</p><p><b>(a)</b> <b>[3 points]</b> Propose an input-state set and analyzer sequence.</p><p><b>(b)</b> <b>[3 points]</b> State a distinctive observation for each candidate.</p><p><b>(c)</b> <b>[3 points]</b> Explain how wavelength and reverse-propagation tests improve identification.</p><p><b>(d)</b> <b>[3 points]</b> Give a data-analysis plan with controls, uncertainty, and a criterion for an inconclusive result.</p>"
+  }
+ ]
+});

@@ -1,0 +1,674 @@
+Feynman.add('2-26', 'practice', {
+ "questions": [
+  {
+   "id": "MCQ-01",
+   "page": 6,
+   "prompt": "<p>In the rest frame of a point charge, which potential pair is simplest?</p>",
+   "choices": [
+    "<i>φ'=0</i>, <b><i>A</i></b> <i>'=</i> <b><i>v</i></b> <i>φ'/c<sup>2</sup></i>",
+    "<i>φ'=q r'</i>, <b><i>A</i></b> <i>'=0</i>",
+    "<i>φ'=q/(4πε<sub>0</sub>r')</i>, <b><i>A</i></b> <i>'=0</i>",
+    "<i>φ'=0</i>, <b><i>A</i></b> <i>'=q</i> <b><i>r</i></b> <i>̂/r'</i>"
+   ]
+  },
+  {
+   "id": "MCQ-02",
+   "page": 6,
+   "prompt": "<p>Why does a boost generate a vector potential from a static Coulomb potential?</p>",
+   "choices": [
+    "Time and parallel spatial components of the four-potential mix.",
+    "Gauge invariance requires every component to be nonzero.",
+    "The magnetic field is an invariant scalar.",
+    "The charge accelerates during a boost."
+   ]
+  },
+  {
+   "id": "MCQ-03",
+   "page": 6,
+   "prompt": "<p>For a charge moving uniformly with <b><i>v</i></b>, which SI relation connects the potentials?</p>",
+   "choices": [
+    "<b><i>A</i></b> <i>=</i> <b><i>v</i></b> <i>×φ</i>",
+    "<b><i>A</i></b> <i>=c<sup>2</sup></i> <b><i>v</i></b> <i>φ</i>",
+    "<b><i>A</i></b> <i>=</i> <b><i>v</i></b> <i>φ/c<sup>2</sup></i>",
+    "<b><i>A</i></b> <i>=φ/</i> <b><i>v</i></b>"
+   ]
+  },
+  {
+   "id": "MCQ-04",
+   "page": 6,
+   "prompt": "<p>For motion along <i>x</i>, which event relation is correct?</p>",
+   "choices": [
+    "<i>r'<sup>2</sup>=γ<sup>2</sup>(x-vt)<sup>2</sup>+y<sup>2</sup>+z<sup>2</sup></i>",
+    "<i>r'<sup>2</sup>=(x-vt)<sup>2</sup>+γ<sup>2</sup>(y<sup>2</sup>+z<sup>2</sup>)</i>",
+    "<i>r'<sup>2</sup>=x<sup>2</sup>+y<sup>2</sup>+z<sup>2</sup></i>",
+    "<i>r'<sup>2</sup>=γ<sup>2</sup>(x<sup>2</sup>+y<sup>2</sup>+z<sup>2</sup>)</i>"
+   ]
+  },
+  {
+   "id": "MCQ-05",
+   "page": 7,
+   "prompt": "<p>What defines the retarded time?</p>",
+   "choices": [
+    "<i>t<sub>r</sub>=t</i> for every source",
+    "<i>t-t<sub>r</sub>=v/c</i>",
+    "<i>t-t<sub>r</sub>=|</i> <b><i>x</i></b> <i>-</i> <b><i>x</i></b><i><sub>q</sub>(t<sub>r</sub>)|/c</i>",
+    "<i>t<sub>r</sub>=t+|</i> <b><i>x</i></b> <i>|/c</i>"
+   ]
+  },
+  {
+   "id": "MCQ-06",
+   "page": 7,
+   "prompt": "<p>Why can uniform-motion fields be written relative to the present charge position?</p>",
+   "choices": [
+    "The straight trajectory permits exact elimination of retarded variables.",
+    "The retarded position equals the present position.",
+    "Signals travel infinitely fast.",
+    "All potentials are instantaneous in Lorenz gauge."
+   ]
+  },
+  {
+   "id": "MCQ-07",
+   "page": 7,
+   "prompt": "<p>What is a projected position for an accelerated source?</p>",
+   "choices": [
+    "The detector's transformed coordinate.",
+    "The actual present position of the charge.",
+    "A location measured faster than light.",
+    "The point reached by extending the retarded velocity uniformly to the observation time."
+   ]
+  },
+  {
+   "id": "MCQ-08",
+   "page": 7,
+   "prompt": "<p>Which claim is not supplied by Coulomb's law and Lorentz transformations alone?</p>",
+   "choices": [
+    "Uniform source velocity can be assigned a gamma factor.",
+    "A stationary point charge has inverse-distance potential.",
+    "That physical potentials use the causal retarded solution and depend on retarded source data.",
+    "Lorentz boosts mix time and space."
+   ]
+  },
+  {
+   "id": "MCQ-09",
+   "page": 7,
+   "prompt": "<p>Why can fields contain acceleration terms when point-charge potentials have no explicit acceleration term?</p>",
+   "choices": [
+    "Differentiating retarded position and velocity brings in retarded acceleration.",
+    "Acceleration is equal to scalar potential.",
+    "Acceleration appears from a gauge error.",
+    "The fields are unrelated to potentials."
+   ]
+  },
+  {
+   "id": "MCQ-10",
+   "page": 8,
+   "prompt": "<p>What must be transformed together with a potential or field?</p>",
+   "choices": [
+    "Nothing; components are absolute.",
+    "Only the numerical charge sign.",
+    "The spacetime event and source description.",
+    "The value of <i>c</i>."
+   ]
+  },
+  {
+   "id": "MCQ-11",
+   "page": 8,
+   "prompt": "<p>Which definition gives electric field from time-dependent potentials?</p>",
+   "choices": [
+    "<b><i>E</i></b> <i>=</i> ∇ <i>φ+∂<sub>t</sub></i> <b><i>A</i></b>",
+    "<b><i>E</i></b> <i>=</i> ∇ <i>×</i> <b><i>A</i></b>",
+    "<b><i>E</i></b> <i>=-∂<sub>t</sub>φ</i>",
+    "<b><i>E</i></b> <i>=-</i> ∇ <i>φ-∂<sub>t</sub></i> <b><i>A</i></b>"
+   ]
+  },
+  {
+   "id": "MCQ-12",
+   "page": 8,
+   "prompt": "<p>Which term is essential for the longitudinal field of a moving charge?</p>",
+   "choices": [
+    "<i>∂<sub>y</sub> A<sub>z</sub></i>",
+    "<i>-∂<sub>t</sub> A<sub>x</sub></i>",
+    "<i>∂<sub>t</sub>ρ</i> added directly",
+    "∇ <i>·</i> <b><i>B</i></b>"
+   ]
+  },
+  {
+   "id": "MCQ-13",
+   "page": 8,
+   "prompt": "<p>Relative to the present position, what is the direction of the uniform-motion electric field?</p>",
+   "choices": [
+    "Radially along <b><i>R</i></b>.",
+    "Always opposite the velocity.",
+    "Always transverse to the velocity.",
+    "Toward the retarded position only."
+   ]
+  },
+  {
+   "id": "MCQ-14",
+   "page": 8,
+   "prompt": "<p>What factor multiplies the Coulomb field directly ahead of a charge moving at <i>β</i>?</p>",
+   "choices": [
+    "<i>β<sup>−1</sup></i>",
+    "<i>γ<sup>2</sup></i>",
+    "<i>1-β<sup>2</sup>=γ<sup>−2</sup></i>",
+    "<i>γ</i>"
+   ]
+  },
+  {
+   "id": "MCQ-15",
+   "page": 9,
+   "prompt": "<p>What factor multiplies the Coulomb field directly to the side?</p>",
+   "choices": [
+    "<i>γ<sup>−2</sup></i>",
+    "<i>γ</i>",
+    "<i>β<sup>2</sup></i>",
+    "<i>1-β</i>"
+   ]
+  },
+  {
+   "id": "MCQ-16",
+   "page": 9,
+   "prompt": "<p>What happens to total electric flux despite the angular distortion?</p>",
+   "choices": [
+    "It becomes zero.",
+    "It grows by gamma.",
+    "It remains <i>q/ε<sub>0</sub></i>.",
+    "It depends on the boost direction of the surface."
+   ]
+  },
+  {
+   "id": "MCQ-17",
+   "page": 9,
+   "prompt": "<p>Which magnetic field belongs to a uniformly moving point charge?</p>",
+   "choices": [
+    "<b><i>B</i></b> <i>=c<sup>2</sup></i> <b><i>v</i></b> <i>×</i> <b><i>E</i></b>",
+    "<b><i>B</i></b> <i>=</i> <b><i>v</i></b> <i>·</i> <b><i>E</i></b>",
+    "<b><i>B</i></b> <i>=</i> <b><i>E</i></b> <i>×</i> <b><i>v</i></b>",
+    "<b><i>B</i></b> <i>=</i> <b><i>v</i></b> <i>×</i> <b><i>E</i></b> <i>/c<sup>2</sup></i>"
+   ]
+  },
+  {
+   "id": "MCQ-18",
+   "page": 9,
+   "prompt": "<p>What is the magnetic field on the line of motion of the source?</p>",
+   "choices": [
+    "Equal to <i>E/c</i> for all speeds.",
+    "Undefined everywhere on the axis.",
+    "Maximum and parallel to velocity.",
+    "Zero."
+   ]
+  },
+  {
+   "id": "MCQ-19",
+   "page": 9,
+   "prompt": "<p>Why is the contracted field-line picture not a general transformation method?</p>",
+   "choices": [
+    "Electric fields never transform.",
+    "Lorentz contraction is false.",
+    "Field lines are directly measurable strings.",
+    "Field lines are representations, and superposed fields need the tensor law."
+   ]
+  },
+  {
+   "id": "MCQ-20",
+   "page": 10,
+   "prompt": "<p>Why can particle forces fail to be equal and opposite at one lab time?</p>",
+   "choices": [
+    "The electromagnetic field can carry the missing momentum.",
+    "Magnetic force has no direction.",
+    "Charges have no inertia.",
+    "Momentum is not conserved in relativity."
+   ]
+  },
+  {
+   "id": "MCQ-21",
+   "page": 10,
+   "prompt": "<p>Under a boost, which electric component remains unchanged?</p>",
+   "choices": [
+    "No component under any circumstance.",
+    "The component parallel to the boost.",
+    "Only the field magnitude.",
+    "Every transverse component."
+   ]
+  },
+  {
+   "id": "MCQ-22",
+   "page": 10,
+   "prompt": "<p>Which formula transforms transverse electric field to <i>S'</i>?</p>",
+   "choices": [
+    "<b><i>E</i></b> <i>'<sub>⊥</sub> =γ(</i> <b><i>E</i></b> <i>-</i> <b><i>v</i></b> <i>/c<sup>2</sup>)<sub>⊥</sub></i>",
+    "<b><i>E</i></b> <i>'<sub>⊥</sub> =γ(</i> <b><i>E</i></b> <i>+</i> <b><i>v</i></b> <i>×</i> <b><i>B</i></b> <i>)<sub>⊥</sub></i>",
+    "<b><i>E</i></b> <i>'<sub>⊥</sub> =</i> <b><i>E</i></b><i><sub>⊥</sub> /γ</i> always",
+    "<b><i>E</i></b> <i>'<sub>⊥</sub> =</i> <b><i>B</i></b><i><sub>⊥</sub></i>"
+   ]
+  },
+  {
+   "id": "MCQ-23",
+   "page": 10,
+   "prompt": "<p>Which formula transforms transverse magnetic field?</p>",
+   "choices": [
+    "<b><i>B</i></b> <i>'<sub>⊥</sub> =γ(</i> <b><i>B</i></b> <i>+</i> <b><i>v</i></b> <i>×</i> <b><i>E</i></b> <i>)<sub>⊥</sub></i>",
+    "<b><i>B</i></b> <i>'<sub>⊥</sub> =</i> <b><i>E</i></b><i><sub>⊥</sub> /c</i> always",
+    "<b><i>B</i></b> <i>'<sub>⊥</sub> =γ(</i> <b><i>B</i></b> <i>-</i> <b><i>v</i></b> <i>×</i> <b><i>E</i></b> <i>/c<sup>2</sup>)<sub>⊥</sub></i>",
+    "<b><i>B</i></b> <i>'<sub>⊥</sub> =</i> <b><i>B</i></b><i><sub>⊥</sub> /γ</i> always"
+   ]
+  },
+  {
+   "id": "MCQ-24",
+   "page": 10,
+   "prompt": "<p>A pure transverse electric field in <i>S</i> is seen in <i>S'</i> as what?</p>",
+   "choices": [
+    "Zero fields.",
+    "An enhanced transverse electric field plus a magnetic field.",
+    "A pure longitudinal magnetic field.",
+    "The same electric field and no magnetic field."
+   ]
+  },
+  {
+   "id": "MCQ-25",
+   "page": 11,
+   "prompt": "<p>A boost parallel to a pure electric field generates what magnetic field?</p>",
+   "choices": [
+    "None.",
+    "A parallel magnetic field.",
+    "A field whose sign is undefined.",
+    "An infinite transverse magnetic field."
+   ]
+  },
+  {
+   "id": "MCQ-26",
+   "page": 11,
+   "prompt": "<p>How many independent components does <i>F<sup>μν</sup></i> have?</p>",
+   "choices": [
+    "Six.",
+    "Four.",
+    "Sixteen.",
+    "Nine."
+   ]
+  },
+  {
+   "id": "MCQ-27",
+   "page": 11,
+   "prompt": "<p>Why can neither <b><i>E</i></b> nor <b><i>B</i></b> be completed by adding one component to make a four-vector?</p>",
+   "choices": [
+    "Four-vectors cannot describe physics.",
+    "Each field already has six components.",
+    "Their six components mix as one rank-two antisymmetric tensor.",
+    "Both fields are invariant scalars."
+   ]
+  },
+  {
+   "id": "MCQ-28",
+   "page": 11,
+   "prompt": "<p>How does a rank-two tensor transform?</p>",
+   "choices": [
+    "<i>F'<sup>μν</sup>=Λ<sup>μ</sup><sub>α</sub> F<sup>αν</sup></i> only",
+    "<i>F'<sup>μν</sup>=Λ<sup>μ</sup><sub>α</sub>Λ<sup>ν</sup><sub>β</sub> F<sup>αβ</sup></i>",
+    "<i>F'=F</i> component by component",
+    "<i>F'<sup>μ</sup>=Λ<sup>μ</sup><sub>ν</sub> F<sup>ν</sup></i>"
+   ]
+  },
+  {
+   "id": "MCQ-29",
+   "page": 11,
+   "prompt": "<p>Which combination is Lorentz invariant?</p>",
+   "choices": [
+    "<i>E<sub>x</sub></i> alone",
+    "<i>E<sup>2</sup>+c<sup>2</sup>B<sup>2</sup></i>",
+    "<i>E<sup>2</sup>-c<sup>2</sup>B<sup>2</sup></i>",
+    "<i>E+cB</i>"
+   ]
+  },
+  {
+   "id": "MCQ-30",
+   "page": 12,
+   "prompt": "<p>Which second field combination is invariant?</p>",
+   "choices": [
+    "<i>|</i> <b><i>E</i></b> <i>|+c|</i> <b><i>B</i></b> <i>|</i>",
+    "<b><i>E</i></b> <i>·</i> <b><i>B</i></b>",
+    "<b><i>E</i></b> <i>×</i> <b><i>B</i></b>",
+    "∇ <i>·</i> <b><i>E</i></b>"
+   ]
+  },
+  {
+   "id": "MCQ-31",
+   "page": 12,
+   "prompt": "<p>If <b><i>E</i></b> <i>·</i> <b><i>B</i></b> <i>≠0</i>, what follows?</p>",
+   "choices": [
+    "The fields must be perpendicular.",
+    "A plane-wave frame exists.",
+    "Both fields vanish in every frame.",
+    "No inertial frame can make either field vanish."
+   ]
+  },
+  {
+   "id": "MCQ-32",
+   "page": 12,
+   "prompt": "<p>If <b><i>E</i></b> <i>·</i> <b><i>B</i></b> <i>=0</i> and <i>E<sup>2</sup>&gt;c<sup>2</sup>B<sup>2</sup></i>, which frame may exist?</p>",
+   "choices": [
+    "A frame where both are zero.",
+    "A frame with <b><i>E</i></b> <i>'=0</i>.",
+    "A frame with <b><i>B</i></b> <i>'=0</i>.",
+    "Only a frame moving faster than light."
+   ]
+  },
+  {
+   "id": "MCQ-33",
+   "page": 12,
+   "prompt": "<p>Why can no finite boost remove one field of a nonzero vacuum plane wave?</p>",
+   "choices": [
+    "Plane waves have no fields.",
+    "The fields are parallel.",
+    "Lorentz transformations do not apply to light.",
+    "Both invariants are zero while the wave remains nonzero."
+   ]
+  },
+  {
+   "id": "MCQ-34",
+   "page": 12,
+   "prompt": "<p>What low-speed term appears when moving through a magnetic field?</p>",
+   "choices": [
+    "<b><i>v</i></b> <i>×</i> <b><i>B</i></b> in the electric field",
+    "<b><i>v</i></b> <i>·</i> <b><i>B</i></b>",
+    "<b><i>B</i></b> <i>/c<sup>2</sup></i> added as a scalar",
+    "<i>γ<sup>2</sup></i> <b><i>E</i></b> only"
+   ]
+  },
+  {
+   "id": "MCQ-35",
+   "page": 13,
+   "prompt": "<p>What should be checked after a field transformation?</p>",
+   "choices": [
+    "Both invariants, the inverse boost, units, and the same-event condition.",
+    "Only the electric magnitude.",
+    "Nothing if tensor notation was used.",
+    "Only whether gamma appears."
+   ]
+  },
+  {
+   "id": "MCQ-36",
+   "page": 13,
+   "prompt": "<p>What is the exact relativistic three-force law?</p>",
+   "choices": [
+    "<i>d</i> <b><i>u</i></b> <i>/dτ=0</i> for every field",
+    "<i>m d</i> <b><i>u</i></b> <i>/dt=q</i> <b><i>E</i></b> at all speeds",
+    "<i>d(mc<sup>2</sup>)/dt=qB</i>",
+    "<i>d(γ<sub>u</sub>m</i> <b><i>u</i></b> <i>)/dt=q(</i> <b><i>E</i></b> <i>+</i> <b><i>u</i></b> <i>×</i> <b><i>B</i></b> <i>)</i>"
+   ]
+  },
+  {
+   "id": "MCQ-37",
+   "page": 13,
+   "prompt": "<p>Which velocity belongs in the Lorentz force on a test charge?</p>",
+   "choices": [
+    "The relative speed of any two observers.",
+    "The speed of light.",
+    "The test particle velocity <b><i>u</i></b> in the field frame.",
+    "Always the source velocity <b><i>v</i></b>."
+   ]
+  },
+  {
+   "id": "MCQ-38",
+   "page": 13,
+   "prompt": "<p>What is electromagnetic power delivered to a particle?</p>",
+   "choices": [
+    "<i>dE/dt=q</i> <b><i>E</i></b> <i>·</i> <b><i>u</i></b>",
+    "<i>q</i> <b><i>B</i></b> <i>·</i> <b><i>u</i></b>",
+    "<i>qEc</i> in every case",
+    "<i>q|</i> <b><i>E</i></b> <i>×</i> <b><i>u</i></b> <i>|</i>"
+   ]
+  },
+  {
+   "id": "MCQ-39",
+   "page": 13,
+   "prompt": "<p>Why is <i>dP<sup>μ</sup>/dt</i> not a four-vector?</p>",
+   "choices": [
+    "Four-momentum is not a four-vector.",
+    "The numerator has too many units.",
+    "Differentiation is forbidden in relativity.",
+    "Coordinate time is frame dependent."
+   ]
+  },
+  {
+   "id": "MCQ-40",
+   "page": 14,
+   "prompt": "<p>How are proper and coordinate time related?</p>",
+   "choices": [
+    "<i>dτ=dt/γ<sub>u</sub></i>",
+    "<i>dτ=γ<sub>u</sub> dt</i>",
+    "<i>dτ=dt+γ<sub>u</sub></i>",
+    "<i>dτ=0</i> for massive particles"
+   ]
+  },
+  {
+   "id": "MCQ-41",
+   "page": 14,
+   "prompt": "<p>Which is the four-force?</p>",
+   "choices": [
+    "<i>K<sup>μ</sup>=dP<sup>μ</sup>/dx</i>",
+    "<i>K<sup>μ</sup>=dP<sup>μ</sup>/dτ</i>",
+    "<i>K<sup>μ</sup>=P<sup>μ</sup>τ</i>",
+    "<i>K<sup>μ</sup>=d</i> <b><i>p</i></b> <i>/dt</i>"
+   ]
+  },
+  {
+   "id": "MCQ-42",
+   "page": 14,
+   "prompt": "<p>What are the spatial components of four-force relative to three-force?</p>",
+   "choices": [
+    "<b><i>K</i></b> <i>=</i> <b><i>F</i></b> <i>/γ<sub>u</sub></i>",
+    "<b><i>K</i></b> <i>=0</i> always",
+    "<b><i>K</i></b> <i>=</i> <b><i>F</i></b> <i>+c</i>",
+    "<b><i>K</i></b> <i>=γ<sub>u</sub></i> <b><i>F</i></b>"
+   ]
+  },
+  {
+   "id": "MCQ-43",
+   "page": 14,
+   "prompt": "<p>What is the time component of four-force?</p>",
+   "choices": [
+    "<i>K<sup>0</sup>=γ<sub>u</sub>(</i> <b><i>F</i></b> <i>·</i> <b><i>u</i></b> <i>)/c</i>",
+    "<i>K<sup>0</sup>=mc</i> always",
+    "<i>K<sup>0</sup>=</i> <b><i>F</i></b> <i>×</i> <b><i>u</i></b>",
+    "<i>K<sup>0</sup>=qB</i>"
+   ]
+  },
+  {
+   "id": "MCQ-44",
+   "page": 14,
+   "prompt": "<p>Which compact equation is the covariant Lorentz force?</p>",
+   "choices": [
+    "<i>K=q</i> <b><i>E</i></b> <i>·</i> <b><i>B</i></b>",
+    "<i>K<sup>μ</sup>=qF<sup>μν</sup></i>",
+    "<i>K<sup>μ</sup>=qF<sup>μν</sup>U<sub>ν</sub></i>",
+    "<i>K<sup>μ</sup>=qA<sup>μ</sup></i>"
+   ]
+  },
+  {
+   "id": "MCQ-45",
+   "page": 15,
+   "prompt": "<p>Why is <i>K<sup>μ</sup> U<sub>μ</sub>=0</i> for electromagnetic force?</p>",
+   "choices": [
+    "Four-force is zero.",
+    "The field tensor is antisymmetric while <i>U<sub>μ</sub> U<sub>ν</sub></i> is symmetric.",
+    "Four-velocity is null.",
+    "Electric power is always zero."
+   ]
+  },
+  {
+   "id": "MCQ-46",
+   "page": 15,
+   "prompt": "<p>What quantity does a magnetic field alone preserve for a particle?</p>",
+   "choices": [
+    "Its momentum direction.",
+    "Its relativistic energy.",
+    "Every momentum component.",
+    "Its position."
+   ]
+  },
+  {
+   "id": "MCQ-47",
+   "page": 15,
+   "prompt": "<p>How does longitudinal three-force relate to longitudinal acceleration?</p>",
+   "choices": [
+    "<i>F<sub>∥</sub> =γ<sub>u</sub>m a<sub>∥</sub></i>",
+    "<i>F<sub>∥</sub> =ma<sub>∥</sub> /γ<sub>u</sub><sup>3</sup></i>",
+    "<i>F<sub>∥</sub> =0</i> at all finite speeds",
+    "<i>F<sub>∥</sub> =γ<sub>u</sub><sup>3</sup>ma<sub>∥</sub></i>"
+   ]
+  },
+  {
+   "id": "MCQ-48",
+   "page": 15,
+   "prompt": "<p>How does transverse three-force relate to transverse acceleration?</p>",
+   "choices": [
+    "<i>F<sub>⊥</sub> =ma<sub>⊥</sub> /γ<sub>u</sub></i>",
+    "<i>F<sub>⊥</sub> =γ<sub>u</sub>m a<sub>⊥</sub></i>",
+    "<i>F<sub>⊥</sub> =mc<sup>2</sup></i>",
+    "<i>F<sub>⊥</sub> =γ<sub>u</sub><sup>3</sup>ma<sub>⊥</sub></i>"
+   ]
+  },
+  {
+   "id": "MCQ-49",
+   "page": 15,
+   "prompt": "<p>For what worldlines is particle proper time defined as used here?</p>",
+   "choices": [
+    "Any spacelike curve.",
+    "Timelike worldlines of massive particles.",
+    "Only photon worldlines.",
+    "Only stationary particles."
+   ]
+  },
+  {
+   "id": "MCQ-50",
+   "page": 16,
+   "prompt": "<p>What additional information is needed to obtain a charged-particle trajectory?</p>",
+   "choices": [
+    "A rule setting every field to zero.",
+    "Only the particle rest mass with no position.",
+    "A preferred inertial frame.",
+    "Initial conditions and the field evaluated along the worldline."
+   ]
+  },
+  {
+   "id": "FRQ-01",
+   "page": 16,
+   "title": "Boosted Coulomb potentials",
+   "prompt": "<p><b>(a) [3 points]</b> Write the rest-frame four-potential.</p><p><b>(b) [3 points]</b> Boost it for motion along <i>x</i>.</p><p><b>(c) [3 points]</b> Express the rest-frame distance at a lab event.</p><p><b>(d) [3 points]</b> Check units and the low-speed limit.</p>"
+  },
+  {
+   "id": "FRQ-02",
+   "page": 16,
+   "title": "Retarded and present positions",
+   "prompt": "<p><b>(a) [3 points]</b> Define retarded time geometrically.</p><p><b>(b) [3 points]</b> Explain present-position rewriting for uniform motion.</p><p><b>(c) [3 points]</b> Define the projected position for arbitrary motion.</p><p><b>(d) [3 points]</b> Identify assumptions beyond Coulomb law and Lorentz boosts.</p>"
+  },
+  {
+   "id": "FRQ-03",
+   "page": 16,
+   "title": "Deriving the uniform electric field",
+   "prompt": "<p><b>(a) [3 points]</b> State the moving potentials.</p><p><b>(b) [3 points]</b> Compute transverse components.</p><p><b>(c) [3 points]</b> Explain the longitudinal cancellation.</p><p><b>(d) [3 points]</b> Combine into a vector formula.</p>"
+  },
+  {
+   "id": "FRQ-04",
+   "page": 17,
+   "title": "Axial and transverse limits",
+   "prompt": "<p><b>(a) [3 points]</b> Evaluate the field on the axis.</p><p><b>(b) [3 points]</b> Evaluate it on the transverse plane.</p><p><b>(c) [3 points]</b> Compare the two at <i>β=0.8</i>.</p><p><b>(d) [3 points]</b> Explain flux conservation.</p>"
+  },
+  {
+   "id": "FRQ-05",
+   "page": 17,
+   "title": "Magnetic field of uniform motion",
+   "prompt": "<p><b>(a) [3 points]</b> Derive <b><i>B</i></b> from the vector potential.</p><p><b>(b) [3 points]</b> Restore the SI factor.</p><p><b>(c) [3 points]</b> Find direction at a side point.</p><p><b>(d) [3 points]</b> Take the low-speed limit.</p>"
+  },
+  {
+   "id": "FRQ-06",
+   "page": 17,
+   "title": "Apparent action-reaction failure",
+   "prompt": "<p><b>(a) [3 points]</b> Describe a two-moving-charge configuration with unequal forces.</p><p><b>(b) [3 points]</b> Identify why particle momentum alone changes.</p><p><b>(c) [3 points]</b> State the missing momentum carrier.</p><p><b>(d) [3 points]</b> Propose a local balance test.</p>"
+  },
+  {
+   "id": "FRQ-07",
+   "page": 17,
+   "title": "Parallel and perpendicular transformations",
+   "prompt": "<p><b>(a) [3 points]</b> Define the decomposition.</p><p><b>(b) [3 points]</b> Write parallel transformations.</p><p><b>(c) [3 points]</b> Write transverse transformations.</p><p><b>(d) [3 points]</b> Give two independent checks.</p>"
+  },
+  {
+   "id": "FRQ-08",
+   "page": 18,
+   "title": "Pure electric field boost",
+   "prompt": "<p><b>(a) [3 points]</b> Specify a transverse geometry.</p><p><b>(b) [3 points]</b> Calculate transformed fields.</p><p><b>(c) [3 points]</b> Verify both invariants.</p><p><b>(d) [3 points]</b> Interpret the generated magnetic field physically.</p>"
+  },
+  {
+   "id": "FRQ-09",
+   "page": 18,
+   "title": "Pure magnetic field boost",
+   "prompt": "<p><b>(a) [3 points]</b> Specify a transverse geometry.</p><p><b>(b) [3 points]</b> Calculate transformed fields.</p><p><b>(c) [3 points]</b> Verify invariant sign.</p><p><b>(d) [3 points]</b> State the low-speed motional field.</p>"
+  },
+  {
+   "id": "FRQ-10",
+   "page": 18,
+   "title": "Field tensor construction",
+   "prompt": "<p><b>(a) [3 points]</b> Define <i>F<sup>μν</sup></i>.</p><p><b>(b) [3 points]</b> Prove antisymmetry and count components.</p><p><b>(c) [3 points]</b> Map electric and magnetic entries.</p><p><b>(d) [3 points]</b> State its transformation law.</p>"
+  },
+  {
+   "id": "FRQ-11",
+   "page": 18,
+   "title": "Field invariants and pure-field frames",
+   "prompt": "<p><b>(a) [3 points]</b> Derive or state two invariants.</p><p><b>(b) [3 points]</b> Classify an electric-dominated perpendicular field.</p><p><b>(c) [3 points]</b> Classify a magnetic-dominated perpendicular field.</p><p><b>(d) [3 points]</b> Explain the nonzero-dot case.</p>"
+  },
+  {
+   "id": "FRQ-12",
+   "page": 19,
+   "title": "Plane wave under a boost",
+   "prompt": "<p><b>(a) [3 points]</b> State plane-wave field geometry.</p><p><b>(b) [3 points]</b> Compute both invariants.</p><p><b>(c) [3 points]</b> Explain why no rest frame exists.</p><p><b>(d) [3 points]</b> Predict a boost along propagation.</p>"
+  },
+  {
+   "id": "FRQ-13",
+   "page": 19,
+   "title": "Proper time and four-force",
+   "prompt": "<p><b>(a) [3 points]</b> Derive proper time from the interval.</p><p><b>(b) [3 points]</b> Relate derivatives.</p><p><b>(c) [3 points]</b> Write four-force components.</p><p><b>(d) [3 points]</b> Check the rest limit.</p>"
+  },
+  {
+   "id": "FRQ-14",
+   "page": 19,
+   "title": "Covariant Lorentz force",
+   "prompt": "<p><b>(a) [3 points]</b> Write the compact equation.</p><p><b>(b) [3 points]</b> Recover spatial force.</p><p><b>(c) [3 points]</b> Recover the energy equation.</p><p><b>(d) [3 points]</b> Prove four-force orthogonality.</p>"
+  },
+  {
+   "id": "FRQ-15",
+   "page": 19,
+   "title": "Parallel acceleration",
+   "prompt": "<p><b>(a) [3 points]</b> Differentiate relativistic momentum along velocity.</p><p><b>(b) [3 points]</b> Obtain the force relation.</p><p><b>(c) [3 points]</b> Interpret the high-speed limit.</p><p><b>(d) [3 points]</b> Compare with power.</p>"
+  },
+  {
+   "id": "FRQ-16",
+   "page": 20,
+   "title": "Transverse magnetic bending",
+   "prompt": "<p><b>(a) [3 points]</b> Write the Lorentz force.</p><p><b>(b) [3 points]</b> Show energy constancy.</p><p><b>(c) [3 points]</b> Relate force and transverse acceleration.</p><p><b>(d) [3 points]</b> Find the orbit radius.</p>"
+  },
+  {
+   "id": "FRQ-17",
+   "page": 20,
+   "title": "Crossed-field force-free motion",
+   "prompt": "<p><b>(a) [3 points]</b> Set up crossed perpendicular fields.</p><p><b>(b) [3 points]</b> Find a velocity that cancels force.</p><p><b>(c) [3 points]</b> State the subluminal condition.</p><p><b>(d) [3 points]</b> Interpret with a transformed frame.</p>"
+  },
+  {
+   "id": "FRQ-18",
+   "page": 20,
+   "title": "Numerical tensor audit",
+   "prompt": "<p><b>(a) [3 points]</b> Specify inputs and convention.</p><p><b>(b) [3 points]</b> Transform event and tensor.</p><p><b>(c) [3 points]</b> Reconstruct three-fields.</p><p><b>(d) [3 points]</b> Define verification residuals.</p>"
+  },
+  {
+   "id": "FRQ-19",
+   "page": 20,
+   "title": "Matter-field momentum ledger",
+   "prompt": "<p><b>(a) [3 points]</b> Write matter force density.</p><p><b>(b) [3 points]</b> Explain non-pairwise forces.</p><p><b>(c) [3 points]</b> State what the field contributes.</p><p><b>(d) [3 points]</b> Connect to a local conservation law.</p>"
+  },
+  {
+   "id": "FRQ-20",
+   "page": 21,
+   "title": "Comprehensive Chapter 26 audit",
+   "prompt": "<p><b>(a) [3 points]</b> Analyze a moving source potential.</p><p><b>(b) [3 points]</b> Transform its fields to a second frame.</p><p><b>(c) [3 points]</b> Predict a test-charge force.</p><p><b>(d) [3 points]</b> List six independent checks.</p>"
+  }
+ ]
+});

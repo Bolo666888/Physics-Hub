@@ -1,0 +1,352 @@
+Feynman.add('2-40', 'answers', {
+ "MCQ-01": {
+  "answer": "C",
+  "page": 3,
+  "why": "<p>Rest eliminates shear while normal compression remains.</p>"
+ },
+ "MCQ-02": {
+  "answer": "D",
+  "page": 3,
+  "why": "<p>Opposite-face pressure differences give the negative gradient.</p>"
+ },
+ "MCQ-03": {
+  "answer": "A",
+  "page": 4,
+  "why": "<p>Vertical balance is <i>dp/dz=-ρ g</i>.</p>"
+ },
+ "MCQ-04": {
+  "answer": "A",
+  "page": 4,
+  "why": "<p>One scalar pressure must balance the body-force field consistently.</p>"
+ },
+ "MCQ-05": {
+  "answer": "C",
+  "page": 5,
+  "why": "<p>It localizes mass conservation.</p>"
+ },
+ "MCQ-06": {
+  "answer": "C",
+  "page": 5,
+  "why": "<p>A parcel samples both temporal and spatial field changes.</p>"
+ },
+ "MCQ-07": {
+  "answer": "B",
+  "page": 6,
+  "why": "<p>Euler's equation is Newton's law per volume.</p>"
+ },
+ "MCQ-08": {
+  "answer": "C",
+  "page": 6,
+  "why": "<p>Divergence constrains volume change, not local speed magnitude.</p>"
+ },
+ "MCQ-09": {
+  "answer": "B",
+  "page": 7,
+  "why": "<p>Curl measures local circulation density.</p>"
+ },
+ "MCQ-10": {
+  "answer": "A",
+  "page": 7,
+  "why": "<p>The gradient and vorticity terms partition the vector acceleration.</p>"
+ },
+ "MCQ-11": {
+  "answer": "C",
+  "page": 8,
+  "why": "<p>Steady removes local time dependence, not motion or convective change.</p>"
+ },
+ "MCQ-12": {
+  "answer": "B",
+  "page": 8,
+  "why": "<p>Dotting steady Euler with velocity gives a directional invariant.</p>"
+ },
+ "MCQ-13": {
+  "answer": "B",
+  "page": 9,
+  "why": "<p>They are pressure, kinetic, and body-potential energy per mass.</p>"
+ },
+ "MCQ-14": {
+  "answer": "C",
+  "page": 9,
+  "why": "<p>Bernoulli converts potential head into kinetic speed.</p>"
+ },
+ "MCQ-15": {
+  "answer": "B",
+  "page": 10,
+  "why": "<p>Momentum and energy equations consistently link the change.</p>"
+ },
+ "MCQ-16": {
+  "answer": "A",
+  "page": 10,
+  "why": "<p>It is an oriented closed-loop line integral of velocity.</p>"
+ },
+ "MCQ-17": {
+  "answer": "A",
+  "page": 11,
+  "why": "<p>Stokes' theorem needs a spanning surface inside the domain.</p>"
+ },
+ "MCQ-18": {
+  "answer": "D",
+  "page": 11,
+  "why": "<p>Circumference times tangential speed cancels radius.</p>"
+ },
+ "MCQ-19": {
+  "answer": "B",
+  "page": 12,
+  "why": "<p>Within the irrotational incompressible subproblem, sums remain solutions.</p>"
+ },
+ "MCQ-20": {
+  "answer": "B",
+  "page": 12,
+  "why": "<p>Fore-aft pressure symmetry cancels net drag in ideal potential flow.</p>"
+ },
+ "MCQ-21": {
+  "answer": "A",
+  "page": 13,
+  "why": "<p>The loop moves with the same particles and gradient forces integrate to zero.</p>"
+ },
+ "MCQ-22": {
+  "answer": "D",
+  "page": 13,
+  "why": "<p>Vorticity is a curl and divergence of a curl vanishes.</p>"
+ },
+ "MCQ-23": {
+  "answer": "D",
+  "page": 14,
+  "why": "<p>Vorticity is advected and stretched by velocity gradients.</p>"
+ },
+ "MCQ-24": {
+  "answer": "A",
+  "page": 14,
+  "why": "<p>The stretching term <i>(</i> <b><i>ω</i></b> <i>·</i> ∇ <i>)</i> <b><i>v</i></b> vanishes.</p>"
+ },
+ "MCQ-25": {
+  "answer": "C",
+  "page": 15,
+  "why": "<p>Viscosity and baroclinicity supply terms absent from ideal Kelvin conditions.</p>"
+ },
+ "MCQ-26": {
+  "answer": "B",
+  "page": 15,
+  "why": "<p>Rest eliminates shear while normal compression remains. In the changed situation, It stays the same at that point.</p>"
+ },
+ "MCQ-27": {
+  "answer": "D",
+  "page": 16,
+  "why": "<p>Opposite-face pressure differences give the negative gradient. In the changed situation, Toward <i>-x</i>.</p>"
+ },
+ "MCQ-28": {
+  "answer": "C",
+  "page": 16,
+  "why": "<p>Vertical balance is <i>dp/dz=-ρ g</i>. In the changed situation, It decreases by <i>ρ gh</i>.</p>"
+ },
+ "MCQ-29": {
+  "answer": "D",
+  "page": 17,
+  "why": "<p>One scalar pressure must balance the body-force field consistently. In the changed situation, Convection or rearrangement.</p>"
+ },
+ "MCQ-30": {
+  "answer": "B",
+  "page": 17,
+  "why": "<p>It localizes mass conservation. In the changed situation, ∇ <i>·</i> <b><i>v</i></b> <i>=0</i>.</p>"
+ },
+ "MCQ-31": {
+  "answer": "C",
+  "page": 18,
+  "why": "<p>A parcel samples both temporal and spatial field changes. In the changed situation, Yes, through the convective term.</p>"
+ },
+ "MCQ-32": {
+  "answer": "A",
+  "page": 19,
+  "why": "<p>Euler's equation is Newton's law per volume. In the changed situation, Viscous force density.</p>"
+ },
+ "MCQ-33": {
+  "answer": "A",
+  "page": 19,
+  "why": "<p>Divergence constrains volume change, not local speed magnitude. In the changed situation, Yes, transverse convergence balances streamwise acceleration.</p>"
+ },
+ "MCQ-34": {
+  "answer": "B",
+  "page": 20,
+  "why": "<p>Curl measures local circulation density. In the changed situation, <b><i>ω</i></b> <i>/2</i>.</p>"
+ },
+ "MCQ-35": {
+  "answer": "C",
+  "page": 20,
+  "why": "<p>The gradient and vorticity terms partition the vector acceleration. In the changed situation, ∇ <i>(v<sup>2</sup>/2)</i>.</p>"
+ },
+ "MCQ-36": {
+  "answer": "A",
+  "page": 21,
+  "why": "<p>Steady removes local time dependence, not motion or convective change. In the changed situation, They coincide.</p>"
+ },
+ "MCQ-37": {
+  "answer": "D",
+  "page": 22,
+  "why": "<p>Dotting steady Euler with velocity gives a directional invariant. In the changed situation, Irrotationality.</p>"
+ },
+ "MCQ-38": {
+  "answer": "D",
+  "page": 22,
+  "why": "<p>They are pressure, kinetic, and body-potential energy per mass. In the changed situation, It falls.</p>"
+ },
+ "MCQ-39": {
+  "answer": "C",
+  "page": 23,
+  "why": "<p>Bernoulli converts potential head into kinetic speed. In the changed situation, Jet contraction and viscous losses reduce effective discharge.</p>"
+ },
+ "MCQ-40": {
+  "answer": "B",
+  "page": 23,
+  "why": "<p>Momentum and energy equations consistently link the change. In the changed situation, No; dissipation leaves a lower downstream stagnation pressure.</p>"
+ },
+ "MCQ-41": {
+  "answer": "D",
+  "page": 24,
+  "why": "<p>It is an oriented closed-loop line integral of velocity. In the changed situation, The circulation changes sign.</p>"
+ },
+ "MCQ-42": {
+  "answer": "B",
+  "page": 25,
+  "why": "<p>Stokes' theorem needs a spanning surface inside the domain. In the changed situation, Yes.</p>"
+ },
+ "MCQ-43": {
+  "answer": "D",
+  "page": 25,
+  "why": "<p>Circumference times tangential speed cancels radius. In the changed situation, Zero.</p>"
+ },
+ "MCQ-44": {
+  "answer": "A",
+  "page": 26,
+  "why": "<p>Within the irrotational incompressible subproblem, sums remain solutions. In the changed situation, No; the nonlinear convective term generally prevents it.</p>"
+ },
+ "MCQ-45": {
+  "answer": "D",
+  "page": 26,
+  "why": "<p>Fore-aft pressure symmetry cancels net drag in ideal potential flow. In the changed situation, Viscosity, boundary layers, separation, wakes, and pressure loss.</p>"
+ },
+ "MCQ-46": {
+  "answer": "A",
+  "page": 27,
+  "why": "<p>The loop moves with the same particles and gradient forces integrate to zero. In the changed situation, No; vorticity and circulation can be generated or diffused.</p>"
+ },
+ "MCQ-47": {
+  "answer": "C",
+  "page": 28,
+  "why": "<p>Vorticity is a curl and divergence of a curl vanishes. In the changed situation, It closes, reaches a boundary, or extends out of the region.</p>"
+ },
+ "MCQ-48": {
+  "answer": "A",
+  "page": 28,
+  "why": "<p>Vorticity is advected and stretched by velocity gradients. In the changed situation, Vortex stretching and tilting.</p>"
+ },
+ "MCQ-49": {
+  "answer": "D",
+  "page": 29,
+  "why": "<p>The stretching term <i>(</i> <b><i>ω</i></b> <i>·</i> ∇ <i>)</i> <b><i>v</i></b> vanishes. In the changed situation, Yes.</p>"
+ },
+ "MCQ-50": {
+  "answer": "B",
+  "page": 29,
+  "why": "<p>Viscosity and baroclinicity supply terms absent from ideal Kelvin conditions. In the changed situation, Real starting and boundary processes violate the theorem's ideal assumptions.</p>"
+ },
+ "FRQ-01": {
+  "page": 30,
+  "why": "<p><b>(a)</b> Use static force balance with upward <i>z</i> and gravitational potential <i>gz</i>.</p><p><b>(b)</b> Integrate <i>dp/dz=-ρ g</i> from the surface to depth <i>h</i>.</p><p><b>(c)</b> The pressure is <i>p=p<sub>0</sub>+ρ gh</i>; only pressure differences are fixed without a boundary value.</p><p><b>(d)</b> Let density vary barotropically and replace the simple product by <i>∫ dp/ρ</i>.</p>",
+  "review": "<ul><li><b>Part (a), 3 points:</b> 1 point for naming the controlling principle; 1 point for stating the relevant system, geometry, and assumptions; 1 point for a logically connected conclusion.</li><li><b>Part (b), 3 points:</b> 1 point for a valid starting equation; 1 point for correct algebra, vector direction, or geometric counting; 1 point for the stated derived relation with consistent notation.</li><li><b>Part (c), 3 points:</b> 1 point for correct substitution or comparison; 1 point for units, sign, or scale; 1 point for interpreting what an observation would mean.</li><li><b>Part (d), 3 points:</b> 1 point for identifying the changed assumption; 1 point for predicting the resulting trend; 1 point for a justified limit, diagnostic, or experimental consequence.</li></ul><h4>Acceptable alternatives</h4><p>Equivalent use of a velocity potential, streamfunction, control-volume energy balance, or index notation is acceptable when orientation, streamline choice, and the body-force potential are declared. A coordinate system or notation different from the model solution earns full credit when it is declared and used consistently. A graphical or conservation-based derivation is acceptable when it reaches the same physical relation and makes the assumptions explicit.</p><h4>Common errors</h4><p>Common errors include replacing the material derivative by a partial derivative, applying Bernoulli between unrelated rotational streamlines, confusing zero vorticity with zero circulation in a multiply connected region, or omitting pressure work from a flow-energy balance. Other recurring errors include quoting a result without its domain, treating a vector magnitude as a signed component, dropping a geometric factor, and reporting a number without units or physical interpretation.</p>"
+ },
+ "FRQ-02": {
+  "page": 31,
+  "why": "<p><b>(a)</b> A scalar pressure gradient must balance <i>ρ</i> <b><i>g</i></b>.</p><p><b>(b)</b> Take curl of ∇ <i>p=ρ</i> <b><i>g</i></b> and show that arbitrary horizontal density gradients are incompatible.</p><p><b>(c)</b> Misaligned density and pressure surfaces imply no static solution and can drive convection.</p><p><b>(d)</b> Provide a barotropic density law that restores integrability.</p>",
+  "review": "<ul><li><b>Part (a), 3 points:</b> 1 point for naming the controlling principle; 1 point for stating the relevant system, geometry, and assumptions; 1 point for a logically connected conclusion.</li><li><b>Part (b), 3 points:</b> 1 point for a valid starting equation; 1 point for correct algebra, vector direction, or geometric counting; 1 point for the stated derived relation with consistent notation.</li><li><b>Part (c), 3 points:</b> 1 point for correct substitution or comparison; 1 point for units, sign, or scale; 1 point for interpreting what an observation would mean.</li><li><b>Part (d), 3 points:</b> 1 point for identifying the changed assumption; 1 point for predicting the resulting trend; 1 point for a justified limit, diagnostic, or experimental consequence.</li></ul><h4>Acceptable alternatives</h4><p>Equivalent use of a velocity potential, streamfunction, control-volume energy balance, or index notation is acceptable when orientation, streamline choice, and the body-force potential are declared. A coordinate system or notation different from the model solution earns full credit when it is declared and used consistently. A graphical or conservation-based derivation is acceptable when it reaches the same physical relation and makes the assumptions explicit.</p><h4>Common errors</h4><p>Common errors include replacing the material derivative by a partial derivative, applying Bernoulli between unrelated rotational streamlines, confusing zero vorticity with zero circulation in a multiply connected region, or omitting pressure work from a flow-energy balance. Other recurring errors include quoting a result without its domain, treating a vector magnitude as a signed component, dropping a geometric factor, and reporting a number without units or physical interpretation.</p>"
+ },
+ "FRQ-03": {
+  "page": 32,
+  "why": "<p><b>(a)</b> Analyze hydrostatics in the container frame using effective gravity.</p><p><b>(b)</b> Write ∇ <i>p=ρ(</i> <b><i>g</i></b> <i>-</i> <b><i>a</i></b><i><sub>frame</sub>)</i> and require constant pressure along the free surface.</p><p><b>(c)</b> The surface normal aligns with effective gravity and its slope magnitude is <i>a<sub>frame</sub>/g</i>.</p><p><b>(d)</b> Add vertical acceleration and determine when the apparent weight vanishes.</p>",
+  "review": "<ul><li><b>Part (a), 3 points:</b> 1 point for naming the controlling principle; 1 point for stating the relevant system, geometry, and assumptions; 1 point for a logically connected conclusion.</li><li><b>Part (b), 3 points:</b> 1 point for a valid starting equation; 1 point for correct algebra, vector direction, or geometric counting; 1 point for the stated derived relation with consistent notation.</li><li><b>Part (c), 3 points:</b> 1 point for correct substitution or comparison; 1 point for units, sign, or scale; 1 point for interpreting what an observation would mean.</li><li><b>Part (d), 3 points:</b> 1 point for identifying the changed assumption; 1 point for predicting the resulting trend; 1 point for a justified limit, diagnostic, or experimental consequence.</li></ul><h4>Acceptable alternatives</h4><p>Equivalent use of a velocity potential, streamfunction, control-volume energy balance, or index notation is acceptable when orientation, streamline choice, and the body-force potential are declared. A coordinate system or notation different from the model solution earns full credit when it is declared and used consistently. A graphical or conservation-based derivation is acceptable when it reaches the same physical relation and makes the assumptions explicit.</p><h4>Common errors</h4><p>Common errors include replacing the material derivative by a partial derivative, applying Bernoulli between unrelated rotational streamlines, confusing zero vorticity with zero circulation in a multiply connected region, or omitting pressure work from a flow-energy balance. Other recurring errors include quoting a result without its domain, treating a vector magnitude as a signed component, dropping a geometric factor, and reporting a number without units or physical interpretation.</p>"
+ },
+ "FRQ-04": {
+  "page": 33,
+  "why": "<p><b>(a)</b> Mass changes only through boundary flux in the closed single-phase model.</p><p><b>(b)</b> Write <i>d∫<sub>V</sub>ρ dV/dt=-∮ <sub>∂ V</sub>ρ</i> <b><i>v</i></b> <i>· d</i> <b><i>A</i></b> and localize with the divergence theorem.</p><p><b>(c)</b> The result is <i>∂<sub>t</sub>ρ+</i> ∇ <i>·(ρ</i> <b><i>v</i></b> <i>)=0</i>.</p><p><b>(d)</b> For constant density, obtain the divergence-free constraint.</p>",
+  "review": "<ul><li><b>Part (a), 3 points:</b> 1 point for naming the controlling principle; 1 point for stating the relevant system, geometry, and assumptions; 1 point for a logically connected conclusion.</li><li><b>Part (b), 3 points:</b> 1 point for a valid starting equation; 1 point for correct algebra, vector direction, or geometric counting; 1 point for the stated derived relation with consistent notation.</li><li><b>Part (c), 3 points:</b> 1 point for correct substitution or comparison; 1 point for units, sign, or scale; 1 point for interpreting what an observation would mean.</li><li><b>Part (d), 3 points:</b> 1 point for identifying the changed assumption; 1 point for predicting the resulting trend; 1 point for a justified limit, diagnostic, or experimental consequence.</li></ul><h4>Acceptable alternatives</h4><p>Equivalent use of a velocity potential, streamfunction, control-volume energy balance, or index notation is acceptable when orientation, streamline choice, and the body-force potential are declared. A coordinate system or notation different from the model solution earns full credit when it is declared and used consistently. A graphical or conservation-based derivation is acceptable when it reaches the same physical relation and makes the assumptions explicit.</p><h4>Common errors</h4><p>Common errors include replacing the material derivative by a partial derivative, applying Bernoulli between unrelated rotational streamlines, confusing zero vorticity with zero circulation in a multiply connected region, or omitting pressure work from a flow-energy balance. Other recurring errors include quoting a result without its domain, treating a vector magnitude as a signed component, dropping a geometric factor, and reporting a number without units or physical interpretation.</p>"
+ },
+ "FRQ-05": {
+  "page": 34,
+  "why": "<p><b>(a)</b> Use the chain rule along <b><i>x</i></b> <i>(t)</i> with <i>d</i> <b><i>x</i></b> <i>/dt=</i> <b><i>v</i></b>.</p><p><b>(b)</b> Derive <i>D</i> <b><i>v</i></b> <i>/Dt=∂<sub>t</sub></i> <b><i>v</i></b> <i>+v<sub>j</sub>∂<sub>j</sub></i> <b><i>v</i></b>.</p><p><b>(c)</b> The convective contribution explains acceleration in a steady nozzle.</p><p><b>(d)</b> Apply the operator to a scalar temperature field transported by the same parcel.</p>",
+  "review": "<ul><li><b>Part (a), 3 points:</b> 1 point for naming the controlling principle; 1 point for stating the relevant system, geometry, and assumptions; 1 point for a logically connected conclusion.</li><li><b>Part (b), 3 points:</b> 1 point for a valid starting equation; 1 point for correct algebra, vector direction, or geometric counting; 1 point for the stated derived relation with consistent notation.</li><li><b>Part (c), 3 points:</b> 1 point for correct substitution or comparison; 1 point for units, sign, or scale; 1 point for interpreting what an observation would mean.</li><li><b>Part (d), 3 points:</b> 1 point for identifying the changed assumption; 1 point for predicting the resulting trend; 1 point for a justified limit, diagnostic, or experimental consequence.</li></ul><h4>Acceptable alternatives</h4><p>Equivalent use of a velocity potential, streamfunction, control-volume energy balance, or index notation is acceptable when orientation, streamline choice, and the body-force potential are declared. A coordinate system or notation different from the model solution earns full credit when it is declared and used consistently. A graphical or conservation-based derivation is acceptable when it reaches the same physical relation and makes the assumptions explicit.</p><h4>Common errors</h4><p>Common errors include replacing the material derivative by a partial derivative, applying Bernoulli between unrelated rotational streamlines, confusing zero vorticity with zero circulation in a multiply connected region, or omitting pressure work from a flow-energy balance. Other recurring errors include quoting a result without its domain, treating a vector magnitude as a signed component, dropping a geometric factor, and reporting a number without units or physical interpretation.</p>"
+ },
+ "FRQ-06": {
+  "page": 34,
+  "why": "<p><b>(a)</b> Apply Newton's second law per unit volume with pressure force density <i>-</i> ∇ <i>p</i>.</p><p><b>(b)</b> Derive <i>ρ D</i> <b><i>v</i></b> <i>/Dt=-</i> ∇ <i>p-ρ</i> ∇ <i>φ</i>.</p><p><b>(c)</b> Pressure acts as a constraint as well as a mechanical force in incompressible flow.</p><p><b>(d)</b> Add a generic viscous force density and identify which chapter assumption is relaxed.</p>",
+  "review": "<ul><li><b>Part (a), 3 points:</b> 1 point for naming the controlling principle; 1 point for stating the relevant system, geometry, and assumptions; 1 point for a logically connected conclusion.</li><li><b>Part (b), 3 points:</b> 1 point for a valid starting equation; 1 point for correct algebra, vector direction, or geometric counting; 1 point for the stated derived relation with consistent notation.</li><li><b>Part (c), 3 points:</b> 1 point for correct substitution or comparison; 1 point for units, sign, or scale; 1 point for interpreting what an observation would mean.</li><li><b>Part (d), 3 points:</b> 1 point for identifying the changed assumption; 1 point for predicting the resulting trend; 1 point for a justified limit, diagnostic, or experimental consequence.</li></ul><h4>Acceptable alternatives</h4><p>Equivalent use of a velocity potential, streamfunction, control-volume energy balance, or index notation is acceptable when orientation, streamline choice, and the body-force potential are declared. A coordinate system or notation different from the model solution earns full credit when it is declared and used consistently. A graphical or conservation-based derivation is acceptable when it reaches the same physical relation and makes the assumptions explicit.</p><h4>Common errors</h4><p>Common errors include replacing the material derivative by a partial derivative, applying Bernoulli between unrelated rotational streamlines, confusing zero vorticity with zero circulation in a multiply connected region, or omitting pressure work from a flow-energy balance. Other recurring errors include quoting a result without its domain, treating a vector magnitude as a signed component, dropping a geometric factor, and reporting a number without units or physical interpretation.</p>"
+ },
+ "FRQ-07": {
+  "page": 35,
+  "why": "<p><b>(a)</b> Combine continuity with streamwise Euler balance.</p><p><b>(b)</b> Use <i>Av=constant</i> and <i>v dv/ds=-(1/ρ)dp/ds</i> at constant height.</p><p><b>(c)</b> Speed rises and static pressure falls through the contraction.</p><p><b>(d)</b> Add a loss term and explain incomplete pressure recovery downstream.</p>",
+  "review": "<ul><li><b>Part (a), 3 points:</b> 1 point for naming the controlling principle; 1 point for stating the relevant system, geometry, and assumptions; 1 point for a logically connected conclusion.</li><li><b>Part (b), 3 points:</b> 1 point for a valid starting equation; 1 point for correct algebra, vector direction, or geometric counting; 1 point for the stated derived relation with consistent notation.</li><li><b>Part (c), 3 points:</b> 1 point for correct substitution or comparison; 1 point for units, sign, or scale; 1 point for interpreting what an observation would mean.</li><li><b>Part (d), 3 points:</b> 1 point for identifying the changed assumption; 1 point for predicting the resulting trend; 1 point for a justified limit, diagnostic, or experimental consequence.</li></ul><h4>Acceptable alternatives</h4><p>Equivalent use of a velocity potential, streamfunction, control-volume energy balance, or index notation is acceptable when orientation, streamline choice, and the body-force potential are declared. A coordinate system or notation different from the model solution earns full credit when it is declared and used consistently. A graphical or conservation-based derivation is acceptable when it reaches the same physical relation and makes the assumptions explicit.</p><h4>Common errors</h4><p>Common errors include replacing the material derivative by a partial derivative, applying Bernoulli between unrelated rotational streamlines, confusing zero vorticity with zero circulation in a multiply connected region, or omitting pressure work from a flow-energy balance. Other recurring errors include quoting a result without its domain, treating a vector magnitude as a signed component, dropping a geometric factor, and reporting a number without units or physical interpretation.</p>"
+ },
+ "FRQ-08": {
+  "page": 36,
+  "why": "<p><b>(a)</b> Dot Euler's equation with velocity and follow a streamline.</p><p><b>(b)</b> Use the convective identity and <b><i>v</i></b> <i>·(</i> <b><i>ω</i></b> <i>×</i> <b><i>v</i></b> <i>)=0</i>.</p><p><b>(c)</b> Obtain <i>p/ρ+v<sup>2</sup>/2+φ=B</i> along a streamline.</p><p><b>(d)</b> If vorticity is zero in a connected region, show why <i>B</i> is common throughout.</p>",
+  "review": "<ul><li><b>Part (a), 3 points:</b> 1 point for naming the controlling principle; 1 point for stating the relevant system, geometry, and assumptions; 1 point for a logically connected conclusion.</li><li><b>Part (b), 3 points:</b> 1 point for a valid starting equation; 1 point for correct algebra, vector direction, or geometric counting; 1 point for the stated derived relation with consistent notation.</li><li><b>Part (c), 3 points:</b> 1 point for correct substitution or comparison; 1 point for units, sign, or scale; 1 point for interpreting what an observation would mean.</li><li><b>Part (d), 3 points:</b> 1 point for identifying the changed assumption; 1 point for predicting the resulting trend; 1 point for a justified limit, diagnostic, or experimental consequence.</li></ul><h4>Acceptable alternatives</h4><p>Equivalent use of a velocity potential, streamfunction, control-volume energy balance, or index notation is acceptable when orientation, streamline choice, and the body-force potential are declared. A coordinate system or notation different from the model solution earns full credit when it is declared and used consistently. A graphical or conservation-based derivation is acceptable when it reaches the same physical relation and makes the assumptions explicit.</p><h4>Common errors</h4><p>Common errors include replacing the material derivative by a partial derivative, applying Bernoulli between unrelated rotational streamlines, confusing zero vorticity with zero circulation in a multiply connected region, or omitting pressure work from a flow-energy balance. Other recurring errors include quoting a result without its domain, treating a vector magnitude as a signed component, dropping a geometric factor, and reporting a number without units or physical interpretation.</p>"
+ },
+ "FRQ-09": {
+  "page": 37,
+  "why": "<p><b>(a)</b> Include pressure work at both ends along with kinetic and potential energies.</p><p><b>(b)</b> Use equal mass flow and divide the pressure work <i>pAv dt</i> by transported mass.</p><p><b>(c)</b> The same Bernoulli relation follows; pressure is flow work per volume.</p><p><b>(d)</b> For variable density, identify the enthalpy-like integral <i>∫ dp/ρ</i>.</p>",
+  "review": "<ul><li><b>Part (a), 3 points:</b> 1 point for naming the controlling principle; 1 point for stating the relevant system, geometry, and assumptions; 1 point for a logically connected conclusion.</li><li><b>Part (b), 3 points:</b> 1 point for a valid starting equation; 1 point for correct algebra, vector direction, or geometric counting; 1 point for the stated derived relation with consistent notation.</li><li><b>Part (c), 3 points:</b> 1 point for correct substitution or comparison; 1 point for units, sign, or scale; 1 point for interpreting what an observation would mean.</li><li><b>Part (d), 3 points:</b> 1 point for identifying the changed assumption; 1 point for predicting the resulting trend; 1 point for a justified limit, diagnostic, or experimental consequence.</li></ul><h4>Acceptable alternatives</h4><p>Equivalent use of a velocity potential, streamfunction, control-volume energy balance, or index notation is acceptable when orientation, streamline choice, and the body-force potential are declared. A coordinate system or notation different from the model solution earns full credit when it is declared and used consistently. A graphical or conservation-based derivation is acceptable when it reaches the same physical relation and makes the assumptions explicit.</p><h4>Common errors</h4><p>Common errors include replacing the material derivative by a partial derivative, applying Bernoulli between unrelated rotational streamlines, confusing zero vorticity with zero circulation in a multiply connected region, or omitting pressure work from a flow-energy balance. Other recurring errors include quoting a result without its domain, treating a vector magnitude as a signed component, dropping a geometric factor, and reporting a number without units or physical interpretation.</p>"
+ },
+ "FRQ-10": {
+  "page": 38,
+  "why": "<p><b>(a)</b> Apply Bernoulli between the free surface and the jet, then separate speed from flow rate.</p><p><b>(b)</b> Equal atmospheric pressure and negligible upper speed give <i>v=√(2gh)</i>.</p><p><b>(c)</b> Actual volume flow is smaller than geometric area times speed because the jet contracts and loses energy.</p><p><b>(d)</b> Introduce a discharge coefficient and predict its role.</p>",
+  "review": "<ul><li><b>Part (a), 3 points:</b> 1 point for naming the controlling principle; 1 point for stating the relevant system, geometry, and assumptions; 1 point for a logically connected conclusion.</li><li><b>Part (b), 3 points:</b> 1 point for a valid starting equation; 1 point for correct algebra, vector direction, or geometric counting; 1 point for the stated derived relation with consistent notation.</li><li><b>Part (c), 3 points:</b> 1 point for correct substitution or comparison; 1 point for units, sign, or scale; 1 point for interpreting what an observation would mean.</li><li><b>Part (d), 3 points:</b> 1 point for identifying the changed assumption; 1 point for predicting the resulting trend; 1 point for a justified limit, diagnostic, or experimental consequence.</li></ul><h4>Acceptable alternatives</h4><p>Equivalent use of a velocity potential, streamfunction, control-volume energy balance, or index notation is acceptable when orientation, streamline choice, and the body-force potential are declared. A coordinate system or notation different from the model solution earns full credit when it is declared and used consistently. A graphical or conservation-based derivation is acceptable when it reaches the same physical relation and makes the assumptions explicit.</p><h4>Common errors</h4><p>Common errors include replacing the material derivative by a partial derivative, applying Bernoulli between unrelated rotational streamlines, confusing zero vorticity with zero circulation in a multiply connected region, or omitting pressure work from a flow-energy balance. Other recurring errors include quoting a result without its domain, treating a vector magnitude as a signed component, dropping a geometric factor, and reporting a number without units or physical interpretation.</p>"
+ },
+ "FRQ-11": {
+  "page": 39,
+  "why": "<p><b>(a)</b> Use Bernoulli along the streamline ending at the stagnation point.</p><p><b>(b)</b> Set final speed to zero to obtain <i>p<sub>0</sub>-p=ρ v<sup>2</sup>/2</i>.</p><p><b>(c)</b> Pressure difference measures dynamic pressure and therefore speed.</p><p><b>(d)</b> At appreciable Mach number, explain why a compressible relation is required.</p>",
+  "review": "<ul><li><b>Part (a), 3 points:</b> 1 point for naming the controlling principle; 1 point for stating the relevant system, geometry, and assumptions; 1 point for a logically connected conclusion.</li><li><b>Part (b), 3 points:</b> 1 point for a valid starting equation; 1 point for correct algebra, vector direction, or geometric counting; 1 point for the stated derived relation with consistent notation.</li><li><b>Part (c), 3 points:</b> 1 point for correct substitution or comparison; 1 point for units, sign, or scale; 1 point for interpreting what an observation would mean.</li><li><b>Part (d), 3 points:</b> 1 point for identifying the changed assumption; 1 point for predicting the resulting trend; 1 point for a justified limit, diagnostic, or experimental consequence.</li></ul><h4>Acceptable alternatives</h4><p>Equivalent use of a velocity potential, streamfunction, control-volume energy balance, or index notation is acceptable when orientation, streamline choice, and the body-force potential are declared. A coordinate system or notation different from the model solution earns full credit when it is declared and used consistently. A graphical or conservation-based derivation is acceptable when it reaches the same physical relation and makes the assumptions explicit.</p><h4>Common errors</h4><p>Common errors include replacing the material derivative by a partial derivative, applying Bernoulli between unrelated rotational streamlines, confusing zero vorticity with zero circulation in a multiply connected region, or omitting pressure work from a flow-energy balance. Other recurring errors include quoting a result without its domain, treating a vector magnitude as a signed component, dropping a geometric factor, and reporting a number without units or physical interpretation.</p>"
+ },
+ "FRQ-12": {
+  "page": 40,
+  "why": "<p><b>(a)</b> Distinguish local curl from global loop topology.</p><p><b>(b)</b> Compute <i>ω<sub>z</sub>=(1/r)d(rv<sub>θ</sub>)/dr=0</i> outside and <i>Γ=2π C</i> around the core.</p><p><b>(c)</b> The flow is locally irrotational but globally circulating because the domain is multiply connected.</p><p><b>(d)</b> Choose a loop not enclosing the core and show its circulation is zero.</p>",
+  "review": "<ul><li><b>Part (a), 3 points:</b> 1 point for naming the controlling principle; 1 point for stating the relevant system, geometry, and assumptions; 1 point for a logically connected conclusion.</li><li><b>Part (b), 3 points:</b> 1 point for a valid starting equation; 1 point for correct algebra, vector direction, or geometric counting; 1 point for the stated derived relation with consistent notation.</li><li><b>Part (c), 3 points:</b> 1 point for correct substitution or comparison; 1 point for units, sign, or scale; 1 point for interpreting what an observation would mean.</li><li><b>Part (d), 3 points:</b> 1 point for identifying the changed assumption; 1 point for predicting the resulting trend; 1 point for a justified limit, diagnostic, or experimental consequence.</li></ul><h4>Acceptable alternatives</h4><p>Equivalent use of a velocity potential, streamfunction, control-volume energy balance, or index notation is acceptable when orientation, streamline choice, and the body-force potential are declared. A coordinate system or notation different from the model solution earns full credit when it is declared and used consistently. A graphical or conservation-based derivation is acceptable when it reaches the same physical relation and makes the assumptions explicit.</p><h4>Common errors</h4><p>Common errors include replacing the material derivative by a partial derivative, applying Bernoulli between unrelated rotational streamlines, confusing zero vorticity with zero circulation in a multiply connected region, or omitting pressure work from a flow-energy balance. Other recurring errors include quoting a result without its domain, treating a vector magnitude as a signed component, dropping a geometric factor, and reporting a number without units or physical interpretation.</p>"
+ },
+ "FRQ-13": {
+  "page": 40,
+  "why": "<p><b>(a)</b> Use a velocity potential satisfying Laplace's equation and impermeability.</p><p><b>(b)</b> Superpose uniform flow with a suitable dipole potential and inspect fore-aft symmetry.</p><p><b>(c)</b> Ideal pressure integrates to zero drag when no circulation is present.</p><p><b>(d)</b> Explain why a real viscous separated wake resolves the paradox.</p>",
+  "review": "<ul><li><b>Part (a), 3 points:</b> 1 point for naming the controlling principle; 1 point for stating the relevant system, geometry, and assumptions; 1 point for a logically connected conclusion.</li><li><b>Part (b), 3 points:</b> 1 point for a valid starting equation; 1 point for correct algebra, vector direction, or geometric counting; 1 point for the stated derived relation with consistent notation.</li><li><b>Part (c), 3 points:</b> 1 point for correct substitution or comparison; 1 point for units, sign, or scale; 1 point for interpreting what an observation would mean.</li><li><b>Part (d), 3 points:</b> 1 point for identifying the changed assumption; 1 point for predicting the resulting trend; 1 point for a justified limit, diagnostic, or experimental consequence.</li></ul><h4>Acceptable alternatives</h4><p>Equivalent use of a velocity potential, streamfunction, control-volume energy balance, or index notation is acceptable when orientation, streamline choice, and the body-force potential are declared. A coordinate system or notation different from the model solution earns full credit when it is declared and used consistently. A graphical or conservation-based derivation is acceptable when it reaches the same physical relation and makes the assumptions explicit.</p><h4>Common errors</h4><p>Common errors include replacing the material derivative by a partial derivative, applying Bernoulli between unrelated rotational streamlines, confusing zero vorticity with zero circulation in a multiply connected region, or omitting pressure work from a flow-energy balance. Other recurring errors include quoting a result without its domain, treating a vector magnitude as a signed component, dropping a geometric factor, and reporting a number without units or physical interpretation.</p>"
+ },
+ "FRQ-14": {
+  "page": 41,
+  "why": "<p><b>(a)</b> Use superposition for the irrotational incompressible velocity and Bernoulli for pressure.</p><p><b>(b)</b> Compare surface speeds above and below and integrate the pressure asymmetry.</p><p><b>(c)</b> The ideal lift per span has magnitude <i>ρ U|Γ|</i>, with direction fixed by orientation.</p><p><b>(d)</b> Reverse circulation and predict the stagnation-point and lift changes.</p>",
+  "review": "<ul><li><b>Part (a), 3 points:</b> 1 point for naming the controlling principle; 1 point for stating the relevant system, geometry, and assumptions; 1 point for a logically connected conclusion.</li><li><b>Part (b), 3 points:</b> 1 point for a valid starting equation; 1 point for correct algebra, vector direction, or geometric counting; 1 point for the stated derived relation with consistent notation.</li><li><b>Part (c), 3 points:</b> 1 point for correct substitution or comparison; 1 point for units, sign, or scale; 1 point for interpreting what an observation would mean.</li><li><b>Part (d), 3 points:</b> 1 point for identifying the changed assumption; 1 point for predicting the resulting trend; 1 point for a justified limit, diagnostic, or experimental consequence.</li></ul><h4>Acceptable alternatives</h4><p>Equivalent use of a velocity potential, streamfunction, control-volume energy balance, or index notation is acceptable when orientation, streamline choice, and the body-force potential are declared. A coordinate system or notation different from the model solution earns full credit when it is declared and used consistently. A graphical or conservation-based derivation is acceptable when it reaches the same physical relation and makes the assumptions explicit.</p><h4>Common errors</h4><p>Common errors include replacing the material derivative by a partial derivative, applying Bernoulli between unrelated rotational streamlines, confusing zero vorticity with zero circulation in a multiply connected region, or omitting pressure work from a flow-energy balance. Other recurring errors include quoting a result without its domain, treating a vector magnitude as a signed component, dropping a geometric factor, and reporting a number without units or physical interpretation.</p>"
+ },
+ "FRQ-15": {
+  "page": 42,
+  "why": "<p><b>(a)</b> Use <b><i>v</i></b> <i>=</i> <b><i>Ω</i></b> <i>×</i> <b><i>r</i></b> and radial pressure balance.</p><p><b>(b)</b> Take curl to get <b><i>ω</i></b> <i>=2</i> <b><i>Ω</i></b>, and use <i>dp/dr=ρΩ<sup>2</sup>r</i>.</p><p><b>(c)</b> The free surface is parabolic when gravity is included.</p><p><b>(d)</b> Contrast circulation scaling with an irrotational free vortex.</p>",
+  "review": "<ul><li><b>Part (a), 3 points:</b> 1 point for naming the controlling principle; 1 point for stating the relevant system, geometry, and assumptions; 1 point for a logically connected conclusion.</li><li><b>Part (b), 3 points:</b> 1 point for a valid starting equation; 1 point for correct algebra, vector direction, or geometric counting; 1 point for the stated derived relation with consistent notation.</li><li><b>Part (c), 3 points:</b> 1 point for correct substitution or comparison; 1 point for units, sign, or scale; 1 point for interpreting what an observation would mean.</li><li><b>Part (d), 3 points:</b> 1 point for identifying the changed assumption; 1 point for predicting the resulting trend; 1 point for a justified limit, diagnostic, or experimental consequence.</li></ul><h4>Acceptable alternatives</h4><p>Equivalent use of a velocity potential, streamfunction, control-volume energy balance, or index notation is acceptable when orientation, streamline choice, and the body-force potential are declared. A coordinate system or notation different from the model solution earns full credit when it is declared and used consistently. A graphical or conservation-based derivation is acceptable when it reaches the same physical relation and makes the assumptions explicit.</p><h4>Common errors</h4><p>Common errors include replacing the material derivative by a partial derivative, applying Bernoulli between unrelated rotational streamlines, confusing zero vorticity with zero circulation in a multiply connected region, or omitting pressure work from a flow-energy balance. Other recurring errors include quoting a result without its domain, treating a vector magnitude as a signed component, dropping a geometric factor, and reporting a number without units or physical interpretation.</p>"
+ },
+ "FRQ-16": {
+  "page": 43,
+  "why": "<p><b>(a)</b> Differentiate a line integral whose path moves with the fluid.</p><p><b>(b)</b> Combine the material acceleration with the changing line element and reduce pressure and body forces to closed-loop gradients.</p><p><b>(c)</b> Under the assumptions, <i>DΓ/Dt=0</i>.</p><p><b>(d)</b> Add viscosity and identify why the proof no longer closes.</p>",
+  "review": "<ul><li><b>Part (a), 3 points:</b> 1 point for naming the controlling principle; 1 point for stating the relevant system, geometry, and assumptions; 1 point for a logically connected conclusion.</li><li><b>Part (b), 3 points:</b> 1 point for a valid starting equation; 1 point for correct algebra, vector direction, or geometric counting; 1 point for the stated derived relation with consistent notation.</li><li><b>Part (c), 3 points:</b> 1 point for correct substitution or comparison; 1 point for units, sign, or scale; 1 point for interpreting what an observation would mean.</li><li><b>Part (d), 3 points:</b> 1 point for identifying the changed assumption; 1 point for predicting the resulting trend; 1 point for a justified limit, diagnostic, or experimental consequence.</li></ul><h4>Acceptable alternatives</h4><p>Equivalent use of a velocity potential, streamfunction, control-volume energy balance, or index notation is acceptable when orientation, streamline choice, and the body-force potential are declared. A coordinate system or notation different from the model solution earns full credit when it is declared and used consistently. A graphical or conservation-based derivation is acceptable when it reaches the same physical relation and makes the assumptions explicit.</p><h4>Common errors</h4><p>Common errors include replacing the material derivative by a partial derivative, applying Bernoulli between unrelated rotational streamlines, confusing zero vorticity with zero circulation in a multiply connected region, or omitting pressure work from a flow-energy balance. Other recurring errors include quoting a result without its domain, treating a vector magnitude as a signed component, dropping a geometric factor, and reporting a number without units or physical interpretation.</p>"
+ },
+ "FRQ-17": {
+  "page": 44,
+  "why": "<p><b>(a)</b> Take curl of Euler and expand ∇ <i>×(</i> <b><i>v</i></b> <i>×</i> <b><i>ω</i></b> <i>)</i>.</p><p><b>(b)</b> Use zero divergences to obtain <i>D</i> <b><i>ω</i></b> <i>/Dt=(</i> <b><i>ω</i></b> <i>·</i> ∇ <i>)</i> <b><i>v</i></b>.</p><p><b>(c)</b> The left side advects vorticity and the right side stretches or tilts it.</p><p><b>(d)</b> Specialize to two-dimensional flow and show the stretching term vanishes.</p>",
+  "review": "<ul><li><b>Part (a), 3 points:</b> 1 point for naming the controlling principle; 1 point for stating the relevant system, geometry, and assumptions; 1 point for a logically connected conclusion.</li><li><b>Part (b), 3 points:</b> 1 point for a valid starting equation; 1 point for correct algebra, vector direction, or geometric counting; 1 point for the stated derived relation with consistent notation.</li><li><b>Part (c), 3 points:</b> 1 point for correct substitution or comparison; 1 point for units, sign, or scale; 1 point for interpreting what an observation would mean.</li><li><b>Part (d), 3 points:</b> 1 point for identifying the changed assumption; 1 point for predicting the resulting trend; 1 point for a justified limit, diagnostic, or experimental consequence.</li></ul><h4>Acceptable alternatives</h4><p>Equivalent use of a velocity potential, streamfunction, control-volume energy balance, or index notation is acceptable when orientation, streamline choice, and the body-force potential are declared. A coordinate system or notation different from the model solution earns full credit when it is declared and used consistently. A graphical or conservation-based derivation is acceptable when it reaches the same physical relation and makes the assumptions explicit.</p><h4>Common errors</h4><p>Common errors include replacing the material derivative by a partial derivative, applying Bernoulli between unrelated rotational streamlines, confusing zero vorticity with zero circulation in a multiply connected region, or omitting pressure work from a flow-energy balance. Other recurring errors include quoting a result without its domain, treating a vector magnitude as a signed component, dropping a geometric factor, and reporting a number without units or physical interpretation.</p>"
+ },
+ "FRQ-18": {
+  "page": 45,
+  "why": "<p><b>(a)</b> Conserve tube volume and frozen vorticity flux.</p><p><b>(b)</b> Relate length increase to area decrease, then keep <i>ω A</i> constant.</p><p><b>(c)</b> Vorticity magnitude grows as area shrinks, consistent with angular-momentum intuition.</p><p><b>(d)</b> Add viscosity and discuss diffusion across the tube boundary.</p>",
+  "review": "<ul><li><b>Part (a), 3 points:</b> 1 point for naming the controlling principle; 1 point for stating the relevant system, geometry, and assumptions; 1 point for a logically connected conclusion.</li><li><b>Part (b), 3 points:</b> 1 point for a valid starting equation; 1 point for correct algebra, vector direction, or geometric counting; 1 point for the stated derived relation with consistent notation.</li><li><b>Part (c), 3 points:</b> 1 point for correct substitution or comparison; 1 point for units, sign, or scale; 1 point for interpreting what an observation would mean.</li><li><b>Part (d), 3 points:</b> 1 point for identifying the changed assumption; 1 point for predicting the resulting trend; 1 point for a justified limit, diagnostic, or experimental consequence.</li></ul><h4>Acceptable alternatives</h4><p>Equivalent use of a velocity potential, streamfunction, control-volume energy balance, or index notation is acceptable when orientation, streamline choice, and the body-force potential are declared. A coordinate system or notation different from the model solution earns full credit when it is declared and used consistently. A graphical or conservation-based derivation is acceptable when it reaches the same physical relation and makes the assumptions explicit.</p><h4>Common errors</h4><p>Common errors include replacing the material derivative by a partial derivative, applying Bernoulli between unrelated rotational streamlines, confusing zero vorticity with zero circulation in a multiply connected region, or omitting pressure work from a flow-energy balance. Other recurring errors include quoting a result without its domain, treating a vector magnitude as a signed component, dropping a geometric factor, and reporting a number without units or physical interpretation.</p>"
+ },
+ "FRQ-19": {
+  "page": 46,
+  "why": "<p><b>(a)</b> Do not apply the barotropic Kelvin theorem outside its assumptions.</p><p><b>(b)</b> Taking curl of <i>-</i> ∇ <i>p/ρ</i> yields a source proportional to ∇ <i>ρ×</i> ∇ <i>p/ρ<sup>2</sup></i>.</p><p><b>(c)</b> Misaligned thermodynamic surfaces can generate vorticity from an initially irrotational state.</p><p><b>(d)</b> Give an atmospheric or combustion setting where this mechanism matters.</p>",
+  "review": "<ul><li><b>Part (a), 3 points:</b> 1 point for naming the controlling principle; 1 point for stating the relevant system, geometry, and assumptions; 1 point for a logically connected conclusion.</li><li><b>Part (b), 3 points:</b> 1 point for a valid starting equation; 1 point for correct algebra, vector direction, or geometric counting; 1 point for the stated derived relation with consistent notation.</li><li><b>Part (c), 3 points:</b> 1 point for correct substitution or comparison; 1 point for units, sign, or scale; 1 point for interpreting what an observation would mean.</li><li><b>Part (d), 3 points:</b> 1 point for identifying the changed assumption; 1 point for predicting the resulting trend; 1 point for a justified limit, diagnostic, or experimental consequence.</li></ul><h4>Acceptable alternatives</h4><p>Equivalent use of a velocity potential, streamfunction, control-volume energy balance, or index notation is acceptable when orientation, streamline choice, and the body-force potential are declared. A coordinate system or notation different from the model solution earns full credit when it is declared and used consistently. A graphical or conservation-based derivation is acceptable when it reaches the same physical relation and makes the assumptions explicit.</p><h4>Common errors</h4><p>Common errors include replacing the material derivative by a partial derivative, applying Bernoulli between unrelated rotational streamlines, confusing zero vorticity with zero circulation in a multiply connected region, or omitting pressure work from a flow-energy balance. Other recurring errors include quoting a result without its domain, treating a vector magnitude as a signed component, dropping a geometric factor, and reporting a number without units or physical interpretation.</p>"
+ },
+ "FRQ-20": {
+  "page": 46,
+  "why": "<p><b>(a)</b> Separate the outer inviscid region from no-slip boundary layers and wakes.</p><p><b>(b)</b> List impermeability, circulation, topology, and energy predictions, then identify where viscous gradients become large.</p><p><b>(c)</b> Potential flow may approximate outer pressure while failing for drag, separation, and circulation selection.</p><p><b>(d)</b> Specify a measurement that tests both the useful outer solution and its boundary-layer failure.</p>",
+  "review": "<ul><li><b>Part (a), 3 points:</b> 1 point for naming the controlling principle; 1 point for stating the relevant system, geometry, and assumptions; 1 point for a logically connected conclusion.</li><li><b>Part (b), 3 points:</b> 1 point for a valid starting equation; 1 point for correct algebra, vector direction, or geometric counting; 1 point for the stated derived relation with consistent notation.</li><li><b>Part (c), 3 points:</b> 1 point for correct substitution or comparison; 1 point for units, sign, or scale; 1 point for interpreting what an observation would mean.</li><li><b>Part (d), 3 points:</b> 1 point for identifying the changed assumption; 1 point for predicting the resulting trend; 1 point for a justified limit, diagnostic, or experimental consequence.</li></ul><h4>Acceptable alternatives</h4><p>Equivalent use of a velocity potential, streamfunction, control-volume energy balance, or index notation is acceptable when orientation, streamline choice, and the body-force potential are declared. A coordinate system or notation different from the model solution earns full credit when it is declared and used consistently. A graphical or conservation-based derivation is acceptable when it reaches the same physical relation and makes the assumptions explicit.</p><h4>Common errors</h4><p>Common errors include replacing the material derivative by a partial derivative, applying Bernoulli between unrelated rotational streamlines, confusing zero vorticity with zero circulation in a multiply connected region, or omitting pressure work from a flow-energy balance. Other recurring errors include quoting a result without its domain, treating a vector magnitude as a signed component, dropping a geometric factor, and reporting a number without units or physical interpretation.</p>"
+ }
+});

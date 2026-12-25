@@ -1,0 +1,602 @@
+Feynman.add('1-44', 'answers', {
+ "MCQ-01": {
+  "answer": "C",
+  "page": 3,
+  "why": "<p><i>Δ U=Q-W=500-180=+320 J</i>. Incoming heat exceeds outgoing work.</p><p>The fastest check is an energy-flow sentence: <i>500 J</i> enters, <i>180 J</i> leaves, so <i>320 J</i> remains stored.</p>",
+  "other": {
+   "A": "<p>Adding the magnitudes and making the result negative ignores both the declared sign convention and the fact that more heat enters than work leaves.</p>",
+   "B": "<p>The magnitude <i>320 J</i> is useful, but the negative sign would describe a system losing energy.</p>",
+   "D": "<p><i>680 J</i> comes from adding heat and work as though expansion work also entered the gas.</p>"
+  }
+ },
+ "MCQ-02": {
+  "answer": "B",
+  "page": 3,
+  "why": "<p>Internal energy belongs to an equilibrium state; its change depends only on endpoints.</p><p>If two paths connect the same states, their <i>Q</i> and <i>W</i> may differ, but <i>Q-W=Δ U</i> must agree. That endpoint test identifies a state function.</p>",
+  "other": {
+   "A": "<p>Heat describes energy transferred along a particular process, so it is path dependent.</p>",
+   "C": "<p>Boundary work depends on the pressure-volume path, not merely the initial and final states.</p>",
+   "D": "<p>Swept area is another description of process work and therefore changes with the route.</p>"
+  }
+ },
+ "MCQ-03": {
+  "answer": "A",
+  "page": 3,
+  "why": "<p>Returning to the initial state makes <i>Δ U=0</i>, and the first law then gives <i>Q<sub>net</sub>=W<sub>net</sub></i>.</p><p>The system returns to its state, but reservoirs and loads do not. Cyclic does not mean \"nothing happened.\"</p>",
+  "other": {
+   "B": "<p>A heat engine has nonzero net heat input; otherwise it could not deliver net work in a cycle.</p>",
+   "C": "<p>Producing net work is precisely the purpose of a forward heat-engine cycle.</p>",
+   "D": "<p>A state function cannot accumulate over a completed cycle, and the plus sign mixes conventions.</p>"
+  }
+ },
+ "MCQ-04": {
+  "answer": "C",
+  "page": 3,
+  "why": "<p><i>W=∫ p dV</i>, which is the signed area under the curve.</p><p>Expansion gives positive signed area under the convention used here. A clockwise loop encloses positive net work; reversing the arrows reverses the sign.</p>",
+  "other": {
+   "A": "<p>The slope describes how pressure changes with volume, not the accumulated boundary work.</p>",
+   "B": "<p>Multiplying unrelated endpoint values does not integrate the actual path.</p>",
+   "D": "<p>Temperature information alone cannot determine work unless an equation and path are supplied.</p>"
+  }
+ },
+ "MCQ-05": {
+  "answer": "A",
+  "page": 4,
+  "why": "<p><i>W=pΔ V=(150,000 Pa)(2.00×10<sup>−3</sup> m<sup>3</sup>)=300 J</i>.</p><p>The unit identity <i>Pa m<sup>3</sup>=J</i> is a strong check. Constant pressure makes the integral a rectangle.</p>",
+  "other": {
+   "B": "<p>This typically comes from an incorrect pressure conversion or an extra numerical division.</p>",
+   "C": "<p>It omits the liter-to-cubic-meter factor <i>10<sup>−3</sup></i>.</p>",
+   "D": "<p>It effectively divides volume by pressure and has no boundary-work meaning.</p>"
+  }
+ },
+ "MCQ-06": {
+  "answer": "D",
+  "page": 4,
+  "why": "<p>Heat is energy transfer associated with thermal interaction; internal energy is a state property.</p><p>After energy enters a body as heat, it is accounted for as internal energy or another stored form, not as a permanent inventory called heat.</p>",
+  "other": {
+   "A": "<p>Total energy is conserved; \"heat\" is not a separately conserved stored substance.</p>",
+   "B": "<p>Internal energy includes microscopic kinetic and interaction energies, while heat names a transfer process.</p>",
+   "C": "<p>It reverses the roles: internal energy is stored and heat crosses a boundary.</p>"
+  }
+ },
+ "MCQ-07": {
+  "answer": "D",
+  "page": 4,
+  "why": "<p>Positive work done on the band can raise internal energy and temperature when the process is nearly adiabatic.</p><p>Polymer-chain rearrangement explains details, but the energy ledger already explains why mechanical input can appear as warming.</p>",
+  "other": {
+   "A": "<p>Stretching does not create appreciable rest mass; that is not the observed mechanism.</p>",
+   "B": "<p>The warming is fully consistent with the first law.</p>",
+   "C": "<p>A rapid stretch limits heat exchange with the room; it does not require incoming heat.</p>"
+  }
+ },
+ "MCQ-08": {
+  "answer": "B",
+  "page": 4,
+  "why": "<p><i>W=900-540=360 J</i>, so <i>η=360/900=0.400</i>.</p><p>Always calculate work before efficiency. The ledger <i>900=360+540</i> makes the correct fraction visible.</p>",
+  "other": {
+   "A": "<p><i>60%</i> is the rejected fraction <i>Q<sub>C</sub>/Q<sub>H</sub></i>, not the work fraction.</p>",
+   "C": "<p><i>36%</i> confuses the work in joules with a percentage.</p>",
+   "D": "<p>Efficiency cannot be <i>Q<sub>H</sub>/Q<sub>C</sub></i>; that inverse ratio exceeds unity and is not work output over input.</p>"
+  }
+ },
+ "MCQ-09": {
+  "answer": "B",
+  "page": 5,
+  "why": "<p>Its energy ledger can balance with <i>Q=W</i>, but its one-reservoir cyclic effect violates Kelvin-Planck.</p><p>This item separates necessity from sufficiency: passing the first law does not guarantee a process is possible.</p>",
+  "other": {
+   "A": "<p>Work-to-heat conversion is allowed and commonly irreversible.</p>",
+   "C": "<p>A refrigerator is allowed because work input is another net effect.</p>",
+   "D": "<p>Adiabatic expansion can cool a gas while conserving energy.</p>"
+  }
+ },
+ "MCQ-10": {
+  "answer": "A",
+  "page": 5,
+  "why": "<p>This is the Kelvin-Planck form of the second law, including the crucial cyclic and only-net-result qualifications.</p><p>A one-shot system may release stored energy. The prohibition concerns restoring the working substance so that heat from one reservoir is the only net resource consumed.</p>",
+  "other": {
+   "B": "<p>Hot-to-cold heat transfer occurs spontaneously.</p>",
+   "C": "<p>Work readily becomes heat through friction or resistance.</p>",
+   "D": "<p>Rejecting heat to a colder reservoir is required for ordinary cyclic heat engines.</p>"
+  }
+ },
+ "MCQ-11": {
+  "answer": "C",
+  "page": 5,
+  "why": "<p>Cold-to-hot heat flow requires another effect such as work input.</p>",
+  "other": {
+   "A": "<p>Dissipative work-to-heat conversion is permitted.</p>",
+   "B": "<p>Expansion is not prohibited; its feasibility depends on constraints.</p>",
+   "D": "<p>Entropy can cross a system boundary with heat.</p><p>\"With no other net effect\" distinguishes an impossible spontaneous transfer from a refrigerator, which moves heat uphill while consuming work.</p>"
+  }
+ },
+ "MCQ-12": {
+  "answer": "A",
+  "page": 5,
+  "why": "<p>Couple a hypothetical one-reservoir engine or free cold-to-hot transporter to an ordinary allowed device; each violation can construct the other.</p><p>The coupling proof is stronger than a verbal resemblance because it shows that accepting one violation forces acceptance of the other.</p>",
+  "other": {
+   "B": "<p>The equivalence does not require an ideal gas.</p>",
+   "C": "<p>Both statements assume energy conservation and add a direction restriction.</p>",
+   "D": "<p>They are meaningful precisely when distinct temperatures and cyclic effects are involved.</p>"
+  }
+ },
+ "MCQ-13": {
+  "answer": "B",
+  "page": 6,
+  "why": "<p><i>Q<sub>H</sub>=Q<sub>C</sub>+W<sub>in</sub>=750+250=1000 J</i>.</p><p>The hot room receives both the energy removed from the compartment and the work supplied to the compressor.</p>",
+  "other": {
+   "A": "<p>Subtracting work from cold-side heat would violate the refrigerator energy ledger.</p>",
+   "C": "<p>It omits the electrical work that ultimately becomes room heat.</p>",
+   "D": "<p><i>3000 J</i> is related to a coefficient ratio, not an energy balance.</p>"
+  }
+ },
+ "MCQ-14": {
+  "answer": "B",
+  "page": 6,
+  "why": "<p><i>COP<sub>R</sub>=Q<sub>C</sub>/W<sub>in</sub>=750/250=3.00</i>.</p><p>A COP above one is allowed because the device moves existing thermal energy in addition to converting work.</p>",
+  "other": {
+   "A": "<p><i>W/Q<sub>C</sub></i> is the reciprocal of the requested refrigerator performance.</p>",
+   "C": "<p><i>4.00</i> is the heat-pump coefficient <i>Q<sub>H</sub>/W<sub>in</sub></i>.</p>",
+   "D": "<p>This ratio does not correspond to the defined desired transfer over work.</p>"
+  }
+ },
+ "MCQ-15": {
+  "answer": "A",
+  "page": 6,
+  "why": "<p>A finite temperature difference drives heat irreversibly and produces positive entropy.</p><p>The diagnostic is whether an infinitesimal change can reverse the process while restoring both system and surroundings.</p>",
+  "other": {
+   "B": "<p>A frictionless quasistatic adiabatic compression can be reversible.</p>",
+   "C": "<p>Infinitesimal temperature difference and quasistatic motion define the reversible limit.</p>",
+   "D": "<p>The ideal Carnot cycle is constructed to be reversible.</p>"
+  }
+ },
+ "MCQ-16": {
+  "answer": "A",
+  "page": 6,
+  "why": "<p>Slowness can keep states near equilibrium, but friction still dissipates work and generates entropy.</p><p>Quasistatic is a kinematic condition; reversible is a stronger thermodynamic condition.</p>",
+  "other": {
+   "B": "<p>It ignores dissipation.</p>",
+   "C": "<p>Reversible adiabatic processes are central Carnot-cycle legs.</p>",
+   "D": "<p>Reversible heat transfer requires an infinitesimal, not large, temperature difference.</p>"
+  }
+ },
+ "MCQ-17": {
+  "answer": "D",
+  "page": 7,
+  "why": "<p>The gas absorbs <i>Q<sub>H</sub></i> while expanding reversibly at <i>T<sub>H</sub></i>.</p><p>The remaining order is adiabatic expansion, cold isothermal compression, and adiabatic compression.</p>",
+  "other": {
+   "A": "<p>Adiabatic compression is the final forward step, not the first hot-side step.</p>",
+   "B": "<p>The hot isotherm is an expansion, not compression, for an engine.</p>",
+   "C": "<p>Free expansion is irreversible and not part of a Carnot cycle.</p>"
+  }
+ },
+ "MCQ-18": {
+  "answer": "B",
+  "page": 7,
+  "why": "<p>Work leaves the gas while no heat enters, so internal energy and ideal-gas temperature fall.</p><p>For the reversible ideal-gas path, <i>pV<sup>γ</sup></i> and <i>TV<sup>γ-1</sup></i> remain constant.</p>",
+  "other": {
+   "A": "<p>Adiabatic means <i>Q=0</i>, not constant temperature.</p>",
+   "C": "<p>Expansion work is nonzero and internal energy does not rise.</p>",
+   "D": "<p>A reversible adiabatic path has no entropy generation.</p>"
+  }
+ },
+ "MCQ-19": {
+  "answer": "C",
+  "page": 7,
+  "why": "<p><i>∮ p dV</i> is the positive enclosed area for a clockwise cycle.</p><p>State-function changes vanish around a cycle; path integrals such as work need not.</p>",
+  "other": {
+   "A": "<p>Perimeter has incompatible units and no work interpretation.</p>",
+   "B": "<p>Maximum pressure alone does not include volume change.</p>",
+   "D": "<p>Although <i>Δ U=0</i>, heat input balances nonzero net work.</p>"
+  }
+ },
+ "MCQ-20": {
+  "answer": "C",
+  "page": 7,
+  "why": "<p>A superior engine paired with a reversed reversible one would violate the second law.</p><p>The theorem sets an upper bound based only on reservoir temperatures, independent of machine design.</p>",
+  "other": {
+   "A": "<p>Power depends on size and operating rate, even for engines with equal efficiency.</p>",
+   "B": "<p>Any suitable substance may operate reversibly in principle.</p>",
+   "D": "<p>Reversible efficiency remains below unity whenever <i>T<sub>C</sub>&gt;0</i>.</p>"
+  }
+ },
+ "MCQ-21": {
+  "answer": "D",
+  "page": 7,
+  "why": "<p>If efficiencies differed, the better one could drive the worse backward and create a second-law violation.</p><p>Equal efficiency, rather than equal output, is the substance-independent result.</p>",
+  "other": {
+   "A": "<p>Different working fluids can realize the same reversible limit.</p>",
+   "B": "<p>Geometric scale changes heat and work per cycle, not the universal ratio.</p>",
+   "C": "<p>Cycle rate and capacity can give different power.</p>"
+  }
+ },
+ "MCQ-22": {
+  "answer": "D",
+  "page": 8,
+  "why": "<p>Hot-side exchanges can be canceled, leaving excess work drawn from a single cold reservoir.</p><p>This impossible combined external record proves that no engine can exceed reversible performance.</p>",
+  "other": {
+   "A": "<p>Reservoir size is irrelevant to the logical contradiction.</p>",
+   "B": "<p>The construction targets the second law, not momentum conservation.</p>",
+   "C": "<p>The assumed performance advantage leaves positive excess work.</p>"
+  }
+ },
+ "MCQ-23": {
+  "answer": "D",
+  "page": 8,
+  "why": "<p>Reversibility requires equal entropy transfer magnitudes, <i>Q<sub>H</sub>/T<sub>H</sub>=Q<sub>C</sub>/T<sub>C</sub></i>.</p><p>This relation is the bridge from reversible engines to absolute temperature and entropy.</p>",
+  "other": {
+   "A": "<p>A product equality has the wrong dependence and units.</p>",
+   "B": "<p>Heat differences are energies while temperature differences are kelvin; they cannot be equated directly.</p>",
+   "C": "<p>Multiplying would predict larger rejected heat at lower temperature in the wrong way.</p>"
+  }
+ },
+ "MCQ-24": {
+  "answer": "B",
+  "page": 8,
+  "why": "<p><i>η<sub>C</sub>=1-400/800=0.500</i>.</p><p>The temperature difference alone is insufficient; divide by the hot absolute temperature.</p>",
+  "other": {
+   "A": "<p>It would imply a rejected-heat fraction of <i>75%</i>, but reversibility requires <i>Q<sub>C</sub>/Q<sub>H</sub>=T<sub>C</sub>/T<sub>H</sub>=0.50</i>.</p>",
+   "C": "<p>Unit efficiency would require a zero-kelvin sink.</p>",
+   "D": "<p>No thermal efficiency can exceed one.</p>"
+  }
+ },
+ "MCQ-25": {
+  "answer": "B",
+  "page": 8,
+  "why": "<p><i>Q<sub>C</sub>=Q<sub>H</sub>T<sub>C</sub>/T<sub>H</sub>=1200(300/600)=600 J</i>.</p><p>The corresponding work is <i>600 J</i>, and both <i>Q/T</i> ratios equal <i>2.00 J K<sup>−1</sup></i>.</p>",
+  "other": {
+   "A": "<p>It would correspond to <i>Q<sub>C</sub>/Q<sub>H</sub>=0.25</i>, inconsistent with <i>T<sub>C</sub>/T<sub>H</sub>=0.50</i>.</p>",
+   "C": "<p>It implies only <i>25%</i> work and does not match the reversible heat ratio.</p>",
+   "D": "<p>Equal heats would produce no work despite unequal temperatures.</p>"
+  }
+ },
+ "MCQ-26": {
+  "answer": "B",
+  "page": 9,
+  "why": "<p>Carnot performance uses <i>T<sub>C</sub>/T<sub>H</sub></i>, a physically meaningful ratio only on an absolute scale.</p><p>Converting degrees Celsius by adding <i>273.15</i> changes ratios dramatically even though equal-sized temperature intervals remain equal.</p>",
+  "other": {
+   "A": "<p>Celsius intervals can be measured; the problem is the arbitrary location of zero.</p>",
+   "C": "<p>Kelvin does not merely rescale answers; it supplies the correct zero.</p>",
+   "D": "<p>Pressure can be measured at any temperature scale convention.</p>"
+  }
+ },
+ "MCQ-27": {
+  "answer": "D",
+  "page": 9,
+  "why": "<p>From <i>Q<sub>H</sub>/Q<sub>C</sub>=T<sub>H</sub>/T<sub>C</sub></i> and <i>W=Q<sub>H</sub>-Q<sub>C</sub></i>, <i>COP<sub>R</sub>=T<sub>C</sub>/(T<sub>H</sub>-T<sub>C</sub>)</i>.</p><p>The coefficient grows when the temperature lift shrinks, because moving heat across a smaller difference requires less ideal work.</p>",
+  "other": {
+   "A": "<p>It is the reciprocal of the reversible refrigerator expression.</p>",
+   "B": "<p>It omits the work-producing temperature difference.</p>",
+   "C": "<p>That is Carnot heat-engine efficiency.</p>"
+  }
+ },
+ "MCQ-28": {
+  "answer": "C",
+  "page": 9,
+  "why": "<p><i>COP<sub>R</sub>=270/(300-270)=9.00</i>.</p><p>The paired values differ by exactly one, providing an independent check.</p>",
+  "other": {
+   "A": "<p>It is approximately the temperature lift divided by the cold temperature, the reciprocal trend.</p>",
+   "B": "<p>It does not use the <i>30 K</i> lift correctly.</p>",
+   "D": "<p><i>10.0=300/30</i> is the reversible heat-pump COP, not refrigerator COP.</p>"
+  }
+ },
+ "MCQ-29": {
+  "answer": "A",
+  "page": 9,
+  "why": "<p>Universal reversible heat ratios define temperature independently of thermometer material.</p><p>The universality is a law of the world rather than a property of steam, rubber, or ideal gas.</p>",
+  "other": {
+   "B": "<p>Heat capacity remains substance dependent.</p>",
+   "C": "<p>The first law is more general than the ideal-gas law and is not replaced.</p>",
+   "D": "<p>Celsius has an arbitrary zero, so its ratios do not encode reversible heat ratios.</p>"
+  }
+ },
+ "MCQ-30": {
+  "answer": "C",
+  "page": 10,
+  "why": "<p>Entropy difference is the reversible-path integral of heat divided by absolute temperature.</p><p>The reversible subscript is indispensable even when the actual process between the endpoints is irreversible.</p>",
+  "other": {
+   "A": "<p>Multiplying heat by temperature has wrong units and no entropy definition.</p>",
+   "B": "<p>Frictional <i>W/T</i> can estimate generated entropy in a special case, not every state change.</p>",
+   "D": "<p>It combines energy quantities and has units of joules, not joules per kelvin.</p>"
+  }
+ },
+ "MCQ-31": {
+  "answer": "B",
+  "page": 10,
+  "why": "<p>The reversible <i>Q/T</i> integral depends only on endpoints, so it defines a state function.</p><p>The proof joins one reversible path with the reverse of another and uses the zero integral around a reversible cycle.</p>",
+  "other": {
+   "A": "<p>Heat is path dependent and generally differs among routes.</p>",
+   "C": "<p>Entropy and internal energy have different units and physical roles.</p>",
+   "D": "<p>Irreversible cycles generate entropy in the total composite; entropy is not conserved.</p>"
+  }
+ },
+ "MCQ-32": {
+  "answer": "D",
+  "page": 10,
+  "why": "<p>Reversible hot- and cold-side entropy transfers cancel and no entropy is generated.</p><p>Energy and heat still flow, so zero entropy change does not mean the cycle has no effects.</p>",
+  "other": {
+   "A": "<p>Positive total change identifies irreversibility, not a reversible cycle.</p>",
+   "B": "<p>Negative total entropy would violate the second law.</p>",
+   "C": "<p>Reservoir and working-substance changes can be calculated unambiguously.</p>"
+  }
+ },
+ "MCQ-33": {
+  "answer": "C",
+  "page": 10,
+  "why": "<p>An actually irreversible process has positive entropy generation, so an isolated system has <i>Δ S<sub>isolated</sub>=S<sub>gen</sub>&gt;0</i>. Equality belongs to the reversible ideal limit, not to the irreversible process named in the stem.</p><p>The broader inequality is <i>Δ S<sub>isolated</sub>≥0</i>: strict inequality diagnoses irreversibility, while equality describes a reversible limiting process.</p>",
+  "other": {
+   "A": "<p>An isolated total cannot spontaneously lose entropy.</p>",
+   "B": "<p>An actually irreversible evolution of an isolated system produces a positive entropy change, not zero.</p>",
+   "D": "<p>Isolation conserves total energy; internal energy need not increase.</p>"
+  }
+ },
+ "MCQ-34": {
+  "answer": "A",
+  "page": 10,
+  "why": "<p><i>Δ S=nRln(V<sub>2</sub>/V<sub>1</sub>)=Rln2</i> for one mole.</p><p>The gas absorbs heat <i>Q=RTln2</i>, and division by <i>T</i> produces the answer.</p>",
+  "other": {
+   "B": "<p>Entropy depends logarithmically, not linearly, on the volume ratio.</p>",
+   "C": "<p>Isothermal does not mean isentropic; heat enters during reversible expansion.</p>",
+   "D": "<p>Expansion increases accessible volume and entropy, so the sign is positive.</p>"
+  }
+ },
+ "MCQ-35": {
+  "answer": "A",
+  "page": 11,
+  "why": "<p>Vacuum expansion has zero boundary work, insulation gives zero heat, and the endpoint entropy increase is <i>Rln2</i>.</p><p>This is the classic warning that <i>Δ S≠ Q<sub>actual</sub>/T</i> for an irreversible path.</p>",
+  "other": {
+   "B": "<p>No external pressure means no expansion work; entropy does not remain zero.</p>",
+   "C": "<p>The container is insulated, so actual heat transfer vanishes.</p>",
+   "D": "<p>For an ideal gas <i>Δ U=0</i>, and isolated irreversible entropy increases.</p>"
+  }
+ },
+ "MCQ-36": {
+  "answer": "D",
+  "page": 11,
+  "why": "<p><i>S<sub>gen</sub> ≈ W/T=600/300=2.00 J K<sup>−1</sup></i>.</p><p>Friction conserves energy while degrading organized work into thermal motion and generating positive entropy.</p>",
+  "other": {
+   "A": "<p>It would require dividing by <i>1200 K</i>, not the stated temperature.</p>",
+   "B": "<p>Multiplying energy by temperature gives wrong units.</p>",
+   "C": "<p>It is half the energy in joules, with no thermodynamic basis.</p>"
+  }
+ },
+ "MCQ-37": {
+  "answer": "C",
+  "page": 11,
+  "why": "<p>The cold body gains <i>Q/T<sub>C</sub></i>, the hot body loses <i>Q/T<sub>H</sub></i>, and the difference is positive.</p><p>Because <i>1/T<sub>C</sub>&gt;1/T<sub>H</sub></i>, the cold-side gain exceeds the hot-side loss.</p>",
+  "other": {
+   "A": "<p>It reverses the terms and predicts forbidden negative total entropy for spontaneous flow.</p>",
+   "B": "<p>Zero is approached only when the temperature difference becomes infinitesimal.</p>",
+   "D": "<p>It has units of joule-kelvin rather than joules per kelvin.</p>"
+  }
+ },
+ "MCQ-38": {
+  "answer": "A",
+  "page": 11,
+  "why": "<p>Local entropy reduction is permitted when a larger entropy increase occurs elsewhere.</p><p>The second law applies to the complete isolated accounting boundary, not every arbitrarily selected part.</p>",
+  "other": {
+   "B": "<p>Cooling, freezing, and compression can reduce a subsystem's entropy.</p>",
+   "C": "<p>Heat carries entropy <i>Q/T<sub>b</sub></i> across a boundary.</p>",
+   "D": "<p>A refrigerator exports entropy while consuming work; the isolated total still increases.</p>"
+  }
+ },
+ "MCQ-39": {
+  "answer": "B",
+  "page": 12,
+  "why": "<p>Integrating <i>dS=nC<sub>V</sub>dT/T+nR dV/V</i> gives this endpoint relation.</p><p>Both logarithm arguments are dimensionless. Equivalent pressure-temperature forms may be derived using the ideal-gas equation.</p>",
+  "other": {
+   "A": "<p>State ratios enter logarithmically; the linear expression also has inconsistent dimensions.</p>",
+   "C": "<p>Pressure alone cannot specify a general two-variable state change.</p>",
+   "D": "<p>Actual heat divided by final temperature is not the definition for arbitrary paths.</p>"
+  }
+ },
+ "MCQ-40": {
+  "answer": "A",
+  "page": 12,
+  "why": "<p><i>S<sub>gen</sub>≥0</i>, with friction, mixing, resistance, and finite-gradient transport as examples.</p><p>Reversible processes have zero generation; entropy may still be transferred between system and surroundings.</p>",
+  "other": {
+   "B": "<p>Energy remains conserved.</p>",
+   "C": "<p>Entropy generation is not an energy and need not equal heat.</p>",
+   "D": "<p>Friction is a canonical positive-generation process.</p>"
+  }
+ },
+ "MCQ-41": {
+  "answer": "C",
+  "page": 12,
+  "why": "<p>This is the careful perfect-crystal, unique-ground-state third-law reference.</p><p>The qualification prevents the memorable shorthand from being applied beyond its assumptions.</p>",
+  "other": {
+   "A": "<p>Quantum effects dominate many low-temperature systems.</p>",
+   "B": "<p>Heat capacities generally fall toward zero rather than remaining constant.</p>",
+   "D": "<p>Frozen disorder or ground-state degeneracy can leave residual entropy.</p>"
+  }
+ },
+ "MCQ-42": {
+  "answer": "D",
+  "page": 12,
+  "why": "<p><i>-1000/500+700/300=-2.000+2.333=+0.333 J K<sup>−1</sup></i>.</p><p>The positive result is consistent with actual efficiency below the Carnot ceiling.</p>",
+  "other": {
+   "A": "<p>It adds both entropy magnitudes with negative signs.</p>",
+   "B": "<p>It reverses the sign of the correct net generation.</p>",
+   "C": "<p>Zero would describe a reversible engine at the same temperatures.</p>"
+  }
+ },
+ "MCQ-43": {
+  "answer": "B",
+  "page": 13,
+  "why": "<p>Work is <i>1000-700=300 J</i>, so efficiency is <i>300/1000=30%</i>.</p><p>Calculating work before the ratio avoids confusing output and rejected heat.</p>",
+  "other": {
+   "A": "<p><i>700/1000</i> is the rejected heat fraction.</p>",
+   "C": "<p><i>40%</i> is the Carnot limit for the stated reservoirs, not actual efficiency.</p>",
+   "D": "<p>It does not follow from the energy ledger.</p>"
+  }
+ },
+ "MCQ-44": {
+  "answer": "C",
+  "page": 13,
+  "why": "<p><i>1-300/500=0.400=40%</i>.</p><p>The paired questions show that a valid real engine can lie below, but never above, the reversible ceiling.</p>",
+  "other": {
+   "A": "<p>It uses the cold-hot temperature difference divided by an incorrect scale.</p>",
+   "B": "<p>It copies the actual efficiency from MCQ-43.</p>",
+   "D": "<p><i>300/500=60%</i> is the rejected reversible heat fraction.</p>"
+  }
+ },
+ "MCQ-45": {
+  "answer": "A",
+  "page": 13,
+  "why": "<p>Positive total entropy generation is the defining thermodynamic signature of irreversibility.</p><p>An entropy ledger distinguishes processes that an energy ledger alone cannot.</p>",
+  "other": {
+   "B": "<p>Every cyclic working substance has zero net internal-energy change, reversible or not.</p>",
+   "C": "<p>Both reversible and irreversible engines absorb hot-side heat.</p>",
+   "D": "<p>Graphical work occurs in either type of cycle.</p>"
+  }
+ },
+ "MCQ-46": {
+  "answer": "D",
+  "page": 13,
+  "why": "<p>No reversible heat transfer and no generation imply <i>dS=0</i>.</p><p>Such a path is called isentropic. Under ideal-gas assumptions it also obeys <i>pV<sup>γ</sup>=constant</i>.</p>",
+  "other": {
+   "A": "<p>Adiabatic expansion or compression commonly changes temperature.</p>",
+   "B": "<p><i>pV=constant</i> describes an ideal-gas isotherm, not a general adiabat.</p>",
+   "C": "<p>\"Reversible\" rules out entropy generation.</p>"
+  }
+ },
+ "MCQ-47": {
+  "answer": "B",
+  "page": 13,
+  "why": "<p>Heat redistributed internally leaves total energy fixed while finite-temperature transfer generates entropy.</p><p>Separating subsystem signs from the composite total is essential.</p>",
+  "other": {
+   "A": "<p>The insulated composite conserves energy, and spontaneous equilibration raises entropy.</p>",
+   "C": "<p>There is no external energy input.</p>",
+   "D": "<p>The initially hotter body loses entropy, although the colder body's larger gain makes the total positive.</p>"
+  }
+ },
+ "MCQ-48": {
+  "answer": "D",
+  "page": 14,
+  "why": "<p>Uncounted heat, wrong boundary temperatures, stored energy, noncyclic operation, or calibration error can produce an apparent excess.</p><p>A claimed violation is evidence that the experimental ledger is incomplete until every conventional explanation has been excluded.</p>",
+  "other": {
+   "A": "<p>Established physical limits should first trigger an audit of assumptions and measurements.</p>",
+   "B": "<p>Absolute temperatures are essential.</p>",
+   "C": "<p>Reversibility would at most reach, not exceed, the bound.</p>"
+  }
+ },
+ "MCQ-49": {
+  "answer": "C",
+  "page": 14,
+  "why": "<p>The first law conserves energy and the second law requires entropy increase for an isolated irreversible process.</p><p>This concise pairing captures why the two laws contain different information.</p>",
+  "other": {
+   "A": "<p>Isolation conserves total energy, while entropy is not conserved under irreversibility.</p>",
+   "B": "<p>Neither sign matches the two laws.</p>",
+   "D": "<p>Entropy conservation occurs only in the reversible ideal limit.</p>"
+  }
+ },
+ "MCQ-50": {
+  "answer": "A",
+  "page": 14,
+  "why": "<p>Conservation tests the quantity ledger; entropy and Carnot tests determine directional feasibility.</p><p>A complete audit declares the boundary, confirms cyclic state restoration, closes energy, uses absolute temperatures, and verifies nonnegative total entropy generation.</p>",
+  "other": {
+   "B": "<p>An impossible one-reservoir engine can satisfy that energy balance.</p>",
+   "C": "<p>An efficiency below unity may still exceed the lower Carnot ceiling.</p>",
+   "D": "<p>The working fluid does not determine whether the laws are satisfied.</p>"
+  }
+ },
+ "FRQ-01": {
+  "page": 18,
+  "why": "<p><b>(a)</b> Choose the gas as the closed thermodynamic system. The phrase \"absorbs\" means energy enters as heat, so <i>Q=+820 J</i>. The gas does expansion work on its surroundings, so <i>W=+260 J</i>.</p><p><b>(b)</b> Apply the first law with the declared convention:</p><span data-pending=\"1-44A-18-16\"></span><p>The positive result says the gas ends with <i>560 J</i> more internal energy than it began with. It does not say that every molecule gained the same amount of energy.</p><p><b>(c)</b> If <i>W<sub>on</sub></i> denotes work done on the gas, then <i>W<sub>on</sub>=-260 J</i>, and the equivalent first-law form is</p><span data-pending=\"1-44A-18-17\"></span><p>Changing convention changes the sign attached to the work variable, not the physics.</p><p><b>(d)</b> Internal energy is a state function: once the initial and final equilibrium states are fixed, <i>Δ U</i> is fixed. Heat and work describe modes of transfer across the system boundary during a process. Different paths between the same endpoints can divide the required energy transfer differently between heat and work. Thus neither <i>Q</i> nor <i>W</i> is \"contained\" in the system, but their signed combination equals the endpoint quantity <i>Δ U</i>.</p>",
+  "review": "<ul><li><b>(a), 3:</b> defines the gas as system (1), assigns <i>Q&gt;0</i> (1), and assigns expansion <i>W&gt;0</i> (1).</li><li><b>(b), 3:</b> states the first law (1), substitutes consistently (1), and obtains <i>+560 J</i> with interpretation or units (1).</li><li><b>(c), 3:</b> gives <i>W<sub>on</sub>=-260 J</i> (1), uses <i>Δ U=Q+W<sub>on</sub></i> (1), and recovers <i>560 J</i> (1).</li><li><b>(d), 3:</b> identifies <i>U</i> as a state function (1), heat/work as path-dependent transfers (1), and explains how different paths can share one <i>Δ U</i> (1).</li></ul><p>An acceptable alternative is any other sign convention that is stated and used without contradiction. Common errors are adding positive expansion work in <i>Δ U=Q-W</i>, calling heat a substance stored in the gas, or omitting the system boundary. A negative sign on work is not automatically wrong; it is wrong only when mixed with an incompatible equation.</p>"
+ },
+ "FRQ-02": {
+  "page": 19,
+  "why": "<p><b>(a)</b> Put volume on the horizontal axis and pressure on the vertical axis. Path A is a horizontal segment at <i>200 kPa</i> from <i>2.00</i> to <i>5.00 L</i>. Path B is a straight descending segment between <i>(2.00 L,200 kPa)</i> and <i>(5.00 L,100 kPa)</i>. The area under A is visibly larger.</p><p><b>(b)</b> For quasistatic boundary work, <i>W=∫ p dV</i>. Along A,</p><span data-pending=\"1-44A-19-16\"></span><p>because <i>1 kPa L=1 J</i>. Along the linear path B, the average pressure is <i>150 kPa</i>, so</p><span data-pending=\"1-44A-19-17\"></span><p><b>(c)</b> Rearrange <i>Δ U=Q-W</i> to <i>Q=Δ U+W</i>. Hence</p><span data-pending=\"1-44A-19-18\"></span><p><b>(d)</b> Both processes have the same endpoints, so their <i>300 J</i> internal-energy change agrees. Their areas under the <i>pV</i> curve differ, so their works differ; consequently their heats also differ. This is direct evidence that <i>U</i> is a state function whereas <i>Q</i> and <i>W</i> depend on the chosen path.</p>",
+  "review": "<ul><li><b>(a), 3:</b> correct axes and endpoints (1), horizontal A (1), descending straight B (1).</li><li><b>(b), 3:</b> identifies area/integral (1), obtains <i>600 J</i> (1), obtains <i>450 J</i> (1).</li><li><b>(c), 3:</b> uses <i>Q=Δ U+W</i> (1), obtains <i>900 J</i> (1), obtains <i>750 J</i> (1).</li><li><b>(d), 3:</b> connects equal endpoints to equal <i>Δ U</i> (1), connects path area to unequal work (1), and draws the heat/path conclusion (1).</li></ul><p>Acceptable alternatives include equivalent SI calculations using pascals and cubic metres. Common errors include using only the final pressure for B, forgetting that one litre is <i>10<sup>−3</sup> m<sup>3</sup></i>, or claiming that equal <i>Δ U</i> forces equal heat. A sketch with pressure and volume interchanged loses the graphical-interpretation point even if the arithmetic is correct.</p>"
+ },
+ "FRQ-03": {
+  "page": 19,
+  "why": "<p><b>(a)</b> A complete cycle returns the working substance to its initial state, so <i>Δ U<sub>cycle</sub>=0</i>. Therefore</p><span data-pending=\"1-44A-20-15\"></span><p>per cycle, where <i>Q<sub>C</sub></i> is written as the positive magnitude rejected.</p><p><b>(b)</b> Thermal efficiency is useful work divided by heat drawn from the hot reservoir:</p><span data-pending=\"1-44A-20-16\"></span><p><b>(c)</b> At <i>15.0</i> cycles per second,</p><span data-pending=\"1-44A-20-17\"></span><p><b>(d)</b> The first law checks only energy bookkeeping: input heat equals work plus rejected heat. It does not enforce a direction for spontaneous processes or impose the Carnot ceiling. To judge possibility, one needs reservoir temperatures and a second-law test such as <i>η≤ 1-T<sub>C</sub>/T<sub>H</sub></i>, or equivalently nonnegative total entropy generation.</p>",
+  "review": "<ul><li><b>(a), 3:</b> notes <i>Δ U=0</i> for a cycle (1), applies the energy balance (1), obtains <i>0.90 kJ</i> (1).</li><li><b>(b), 3:</b> defines efficiency correctly (1), substitutes (1), obtains <i>0.360</i> or <i>36.0%</i> (1).</li><li><b>(c), 3:</b> uses work times cycle frequency (1), handles units (1), obtains <i>13.5 kW</i> (1).</li><li><b>(d), 3:</b> distinguishes energy conservation from directionality (1), invokes the second law (1), and names a temperature/entropy feasibility test (1).</li></ul><p>An acceptable alternative treats the rejected heat as an algebraically negative number in a consistently signed ledger. Common errors are dividing by rejected heat when computing efficiency, reporting <i>13.5 J</i> rather than kilowatts, or asserting feasibility merely because energy is conserved. Energy conservation is necessary, not sufficient.</p>"
+ },
+ "FRQ-04": {
+  "page": 20,
+  "why": "<p><b>(a)</b> Kelvin-Planck: no device operating in a cycle can have as its only net effect the extraction of heat from a single thermal reservoir and the conversion of all that heat into work. Some other effect, ordinarily heat rejection to a colder reservoir, is required.</p><p><b>(b)</b> Clausius: no cyclic device can have as its only net effect the transfer of heat from a colder body to a hotter body without work input or another compensating change.</p><p><b>(c)</b> Suppose Kelvin-Planck were false. A perfect one-reservoir engine could remove heat <i>W</i> from the same reservoir that serves as an ordinary refrigerator's hot side and convert it entirely to work. Feed all of that work to the refrigerator. The refrigerator extracts <i>Q<sub>C</sub></i> from a colder reservoir and delivers <i>Q<sub>C</sub>+W</i> to the hot reservoir. Work production and consumption cancel, while the hot reservoir's net gain is <i>(Q<sub>C</sub>+W)-W=Q<sub>C</sub></i>. The only remaining effect is therefore transfer of <i>Q<sub>C</sub></i> from cold to hot with no external work: a Clausius violation.</p><p><b>(d)</b> Conversely, suppose Clausius were false. Couple a work-free refrigerator that transfers <i>Q<sub>C</sub></i> from cold to hot to an ordinary heat engine that absorbs <i>Q<sub>H</sub></i>, rejects that same <i>Q<sub>C</sub></i>, and produces <i>W=Q<sub>H</sub>-Q<sub>C</sub></i>. The cold-reservoir exchanges cancel. The combined device extracts <i>Q<sub>H</sub>-Q<sub>C</sub>=W</i> from the hot reservoir and converts it wholly to work, violating Kelvin-Planck. \"Only net effect\" matters because internal steps and exchanges that cancel over a cycle do not count as external changes; a noncyclic device could consume stored energy and would not establish the forbidden perpetual operation.</p>",
+  "review": "<ul><li><b>(a), 3:</b> cyclic device (1), single reservoir/complete heat-to-work conversion (1), only-net-effect qualifier (1).</li><li><b>(b), 3:</b> cold-to-hot transfer (1), no work/compensation (1), cyclic only-net-effect qualifier (1).</li><li><b>(c), 3:</b> couples a hypothetical perfect engine to a refrigerator (1), cancels work (1), identifies the residual cold-to-hot transfer (1).</li><li><b>(d), 3:</b> couples a work-free refrigerator to an engine (1), cancels cold-side heat and identifies full heat-to-work conversion (1), explains \"only net effect\" (1).</li></ul><p>Acceptable alternatives include diagrams with labeled energy arrows in place of prose. Common errors include merely declaring the statements equivalent, failing to scale devices so an exchange cancels, or omitting cyclic operation. Another error is saying heat can never move cold-to-hot; it can, but an external work input or equivalent change is then required.</p>"
+ },
+ "FRQ-05": {
+  "page": 21,
+  "why": "<p><b>(a)</b> Over a cycle, energy conservation gives</p><span data-pending=\"1-44A-21-15\"></span><p><b>(b)</b> The refrigerator coefficient of performance emphasizes cooling delivered, while the heat-pump coefficient emphasizes room heating:</p><span data-pending=\"1-44A-21-16\"></span><p>Their difference is one because <i>Q<sub>H</sub>=Q<sub>C</sub>+W</i>.</p><p><b>(c)</b> A COP is not an efficiency measuring conversion of work into energy. The work powers a transfer of additional thermal energy already present in the cold region. Thus a unit of work can accompany several units of transported heat while the complete energy balance remains exact.</p><p><b>(d)</b> With the door open, the cold and hot sides interact with the same room. The device removes <i>1.20 kJ</i> from room air but returns <i>1.60 kJ</i>, so the room gains a net <i>0.40 kJ</i> per cycle, equal to the electrical work input. The room warms, aside from transient local temperature differences.</p>",
+  "review": "<ul><li><b>(a), 3:</b> states cyclic balance (1), adds rather than subtracts input work (1), obtains <i>1.60 kJ</i> (1).</li><li><b>(b), 3:</b> correct refrigerator definition/result (1), correct heat-pump definition/result (1), notes relation or units are dimensionless (1).</li><li><b>(c), 3:</b> distinguishes COP from efficiency (1), identifies transported environmental heat (1), confirms energy conservation (1).</li><li><b>(d), 3:</b> treats both coils as part of the room interaction (1), calculates the <i>0.40 kJ</i> net gain (1), concludes warming (1).</li></ul><p>An acceptable alternative uses signed heat variables throughout and reaches the same magnitudes. Common errors are using <i>Q<sub>C</sub>-W</i>, exchanging the two COP definitions, or declaring COP above one impossible. A useful diagnostic is that <i>COP<sub>HP</sub>=COP<sub>R</sub>+1</i>; failure of this identity reveals an inconsistent ledger.</p>"
+ },
+ "FRQ-06": {
+  "page": 22,
+  "why": "<p><b>(a)</b> For a forward engine using an ideal gas, the ordered steps are: reversible isothermal expansion at <i>T<sub>H</sub></i>; reversible adiabatic expansion from <i>T<sub>H</sub></i> to <i>T<sub>C</sub></i>; reversible isothermal compression at <i>T<sub>C</sub></i>; reversible adiabatic compression from <i>T<sub>C</sub></i> back to <i>T<sub>H</sub></i>.</p><p><b>(b)</b> During hot isothermal expansion, <i>Q&gt;0</i>, <i>W&gt;0</i>, and <i>Δ U=0</i>. During adiabatic expansion, <i>Q=0</i>, <i>W&gt;0</i>, and <i>Δ U&lt;0</i>. During cold isothermal compression, <i>Q&lt;0</i>, <i>W&lt;0</i>, and <i>Δ U=0</i>. During adiabatic compression, <i>Q=0</i>, <i>W&lt;0</i>, and <i>Δ U&gt;0</i>. These signs use work done by the gas.</p><p><b>(c)</b> The two isotherms are joined by steeper adiabats on a <i>pV</i> graph. Traversal is clockwise. The enclosed area equals <i>∮ p dV&gt;0</i>, the net work delivered per cycle.</p><p><b>(d)</b> Mechanical reversibility requires quasistatic motion with only infinitesimal pressure imbalance and no friction, viscosity, turbulence, or inelastic dissipation. Thermal reversibility requires heat transfer through an infinitesimal temperature difference. Perfect insulation is needed on the adiabatic legs. Reversibility is an ideal limiting process, not merely a slow process; slow friction still produces entropy.</p>",
+  "review": "<ul><li><b>(a), 3:</b> all four legs (2) in correct order (1).</li><li><b>(b), 3:</b> correct signs on hot isotherm (1), two adiabats (1), cold isotherm (1).</li><li><b>(c), 3:</b> recognizes isotherms/adiabats and clockwise loop (2), equates enclosed area to positive work (1).</li><li><b>(d), 3:</b> infinitesimal mechanical imbalance/no dissipation (1), infinitesimal thermal difference (1), correct insulation/limiting-process qualification (1).</li></ul><p>Acceptable alternatives include an equivalent verbal description or a carefully labeled sketch. Common errors include reversing one compression sign, putting heat transfer on an adiabat, or calling any slow process reversible. \"Adiabatic\" means no heat transfer; it does not by itself mean constant temperature or reversible.</p>"
+ },
+ "FRQ-07": {
+  "page": 23,
+  "why": "<p><b>(a)</b> A reversible engine has</p><span data-pending=\"1-44A-23-15\"></span><p>Thus the maximum efficiency is <i>60.0%</i>.</p><p><b>(b)</b> The work is <i>W=η<sub>C</sub> Q<sub>H</sub>=(0.600)(2.00 kJ)=1.20 kJ</i>. Energy conservation gives <i>Q<sub>C</sub>=Q<sub>H</sub>-W=0.80 kJ</i>.</p><p><b>(c)</b> The hot reservoir loses heat, so</p><span data-pending=\"1-44A-23-16\"></span><p>The cold reservoir gains heat, so</p><span data-pending=\"1-44A-23-17\"></span><p>Their sum is zero, as required for an ideal reversible cycle.</p><p><b>(d)</b> Carnot's theorem says no engine between fixed reservoirs can exceed the efficiency of a reversible engine. Irreversibilities generate entropy, forcing at least as much heat rejection for the same heat input and therefore no more work. Algebraically, <i>Δ S<sub>universe</sub>=-Q<sub>H</sub>/T<sub>H</sub>+Q<sub>C</sub>/T<sub>C</sub>≥0</i> implies <i>Q<sub>C</sub>/Q<sub>H</sub>≥ T<sub>C</sub>/T<sub>H</sub></i>, hence <i>W/Q<sub>H</sub>≤1-T<sub>C</sub>/T<sub>H</sub></i>.</p>",
+  "review": "<ul><li><b>(a), 3:</b> writes Carnot relation (1), uses kelvins (1), gets <i>0.600</i> (1).</li><li><b>(b), 3:</b> computes <i>1.20 kJ</i> (1), uses energy balance (1), computes <i>0.80 kJ</i> (1).</li><li><b>(c), 3:</b> correct hot entropy and sign (1), cold entropy and sign (1), zero sum/reversibility interpretation (1).</li><li><b>(d), 3:</b> invokes Carnot/entropy inequality (1), links irreversibility to entropy generation (1), connects greater rejection to lower work (1).</li></ul><p>An acceptable alternative uses signed <i>Q<sub>C</sub>=-0.80 kJ</i> for the engine if reservoir signs are separately handled. Common errors include inserting Celsius temperatures, assigning positive entropy change to the hot reservoir, or claiming a real engine must have zero entropy change because its working fluid completes a cycle. The fluid's entropy returns; the reservoirs' combined entropy need not.</p>"
+ },
+ "FRQ-08": {
+  "page": 24,
+  "why": "<p><b>(a)</b> For a reversible isothermal expansion of an ideal gas, the external pressure differs infinitesimally from the gas pressure and <i>p=nRT/V</i>. Therefore</p><span data-pending=\"1-44A-24-16\"></span><p><b>(b)</b> With <i>n=0.500 mol</i>, <i>T=600 K</i>, and <i>V<sub>2</sub>/V<sub>1</sub>=3</i>,</p><span data-pending=\"1-44A-24-17\"></span><p>The work is positive because this is an expansion.</p><p><b>(c)</b> Ideal-gas internal energy depends only on temperature, so <i>Δ U=0</i>. The first law then gives <i>Q=W=+2.74 kJ</i>. For the reversible heat input,</p><span data-pending=\"1-44A-24-18\"></span><p><b>(d)</b> Assumptions include ideal-gas behavior, a fixed amount of gas, uniform constant temperature, quasistatic motion, and negligible friction. Any two well-stated assumptions suffice. As <i>V<sub>2</sub>→ V<sub>1</sub></i>, the ratio approaches one, so <i>ln(V<sub>2</sub>/V<sub>1</sub>)→0</i>; consequently <i>W</i>, <i>Q</i>, and <i>Δ S</i> all approach zero, which is the expected no-process limit.</p>",
+  "review": "<ul><li><b>(a), 3:</b> substitutes <i>p=nRT/V</i> (1), sets correct limits (1), obtains the logarithm (1).</li><li><b>(b), 3:</b> correct ratio and values (1), obtains approximately <i>2.74 kJ</i> (1), gives positive sign/units (1).</li><li><b>(c), 3:</b> states <i>Δ U=0</i> (1), obtains <i>Q=W</i> (1), obtains <i>4.57 J/K</i> (1).</li><li><b>(d), 3:</b> two appropriate assumptions (2), correct unity-ratio limit (1).</li></ul><p>A derivation from <i>Q<sub>rev</sub>/T</i> is an acceptable alternative for entropy. Common errors are using <i>pΔ V</i> even though pressure varies, omitting the logarithm's dimensionless ratio, or saying isothermal always means zero heat. Here heat replaces the work done while the ideal gas's internal energy remains unchanged.</p>"
+ },
+ "FRQ-09": {
+  "page": 24,
+  "why": "<p><b>(a)</b> Assume engine B really delivers more work than reversible engine A while both absorb the same <i>Q<sub>H</sub></i>. Run B forward as an engine. Run A backward as a refrigerator. Scale A so its backward operation returns exactly <i>Q<sub>H</sub></i> to the hot reservoir-the same amount B removes.</p><p><b>(b)</b> The hot-reservoir exchanges cancel: B removes <i>Q<sub>H</sub></i>, while reversed A delivers <i>Q<sub>H</sub></i>. Thus the combined apparatus has no net interaction with the hot reservoir.</p><p><b>(c)</b> For equal hot-side heat, B produces <i>W<sub>B</sub></i>, whereas reversed A consumes <i>W<sub>A</sub></i>. Because the claim is <i>W<sub>B</sub>&gt;W<sub>A</sub></i>, net work <i>W<sub>B</sub>-W<sub>A</sub>&gt;0</i> leaves the combined device. From each cyclic ledger, B rejects <i>Q<sub>C,B</sub>=Q<sub>H</sub>-W<sub>B</sub></i>, and reversed A removes <i>Q<sub>C,A</sub>=Q<sub>H</sub>-W<sub>A</sub></i> from the cold reservoir. Since <i>W<sub>B</sub>&gt;W<sub>A</sub></i>, <i>Q<sub>C,B</sub>&lt;Q<sub>C,A</sub></i>. The combination therefore removes the difference <i>Q<sub>C,A</sub>-Q<sub>C,B</sub>=W<sub>B</sub>-W<sub>A</sub></i> from the single cold reservoir and turns it entirely into equal net work.</p><p><b>(d)</b> That remaining effect violates Kelvin-Planck, so B cannot outperform A. If two reversible engines had unequal efficiencies, the less efficient one could be run backward and the more efficient one forward to make the same contradiction. Therefore all reversible engines between the same two temperatures have identical efficiency, independent of working substance.</p>",
+  "review": "<ul><li><b>(a), 3:</b> states contradiction assumption (1), reverses A (1), scales equal hot-side exchange (1).</li><li><b>(b), 3:</b> explicitly cancels the two <i>Q<sub>H</sub></i> exchanges with directions (3).</li><li><b>(c), 3:</b> identifies positive net work (1), correctly compares cold heats (1), finds one-reservoir heat-to-work residual (1).</li><li><b>(d), 3:</b> invokes second-law contradiction (1), rejects the claim (1), generalizes to equal reversible efficiencies (1).</li></ul><p>An acceptable alternative scales the devices to cancel cold-side exchange and obtains an equivalent Clausius contradiction. Common errors include merely asserting \"Carnot is best\" without constructing the composite device, reversing the wrong heat arrows, or forgetting that a reversed engine consumes rather than produces work.</p>"
+ },
+ "FRQ-10": {
+  "page": 25,
+  "why": "<p><b>(a)</b> For a reversible engine, the magnitudes obey <i>Q<sub>H</sub>/T<sub>H</sub>=Q<sub>C</sub>/T<sub>C</sub></i>. Thus</p><span data-pending=\"1-44A-25-15\"></span><p><b>(b)</b> Energy conservation gives <i>W=960-480=480 J</i>. The efficiency is</p><span data-pending=\"1-44A-25-16\"></span><p>also equal to <i>1-300/600</i>.</p><p><b>(c)</b> Carnot's theorem establishes that the reversible heat ratio between reservoirs depends only on the reservoirs, not on the engine material. One can therefore define an absolute temperature ratio by <i>T<sub>H</sub>/T<sub>C</sub>=Q<sub>H</sub>/Q<sub>C</sub></i>, choosing one reference value to set the scale. Gases, vapours, magnetic substances, or other reversible working bodies then reproduce the same ratio in the ideal limit.</p><p><b>(d)</b> Celsius zero is an arbitrary offset, so ratios of Celsius readings do not preserve thermodynamic heat ratios. For example, <i>300 K</i> is about <i>27 <sup>°</sup>C</i>; a ratio containing <i>27</i> is not equivalent to one containing <i>300</i>. Carnot relations require an absolute scale whose zero corresponds to zero thermodynamic temperature.</p>",
+  "review": "<ul><li><b>(a), 3:</b> states reversible ratio (1), rearranges correctly (1), obtains <i>600 K</i> (1).</li><li><b>(b), 3:</b> obtains <i>480 J</i> (1), defines efficiency (1), obtains <i>0.500</i> (1).</li><li><b>(c), 3:</b> independence from working substance (1), definition by heat ratio (1), reference fixes scale (1).</li><li><b>(d), 3:</b> identifies Celsius offset (1), explains ratios fail (1), requires an absolute scale (1).</li></ul><p>An acceptable alternative uses <i>Q<sub>C</sub>/Q<sub>H</sub>=T<sub>C</sub>/T<sub>H</sub></i>, which is algebraically identical. Common errors invert one ratio but not the other, use <i>27/327</i>, or infer the unknown temperature from the first law alone. Energy conservation determines work; reversibility and the second law determine the temperature ratio.</p>"
+ },
+ "FRQ-11": {
+  "page": 26,
+  "why": "<p><b>(a)</b> Along a reversible isothermal ideal-gas path, <i>dU=0</i>, so <i>δ Q<sub>rev</sub>=δ W=p dV=(nRT/V)dV</i>. Therefore</p><span data-pending=\"1-44A-26-19\"></span><p><b>(b)</b> Here</p><span data-pending=\"1-44A-26-20\"></span><p>The entropy rises because the gas occupies a larger accessible volume.</p><p><b>(c)</b> Reversible heat is <i>Q<sub>rev</sub>=TΔ S</i>, so</p><span data-pending=\"1-44A-26-21\"></span><p><b>(d)</b> A reservoir held at <i>400 K</i> loses the same heat and changes entropy by <i>-Q/T=-6.74 J/K</i>. The gas gains <i>+6.74 J/K</i>, so <i>Δ S<sub>total</sub>=0</i>, consistent with the stipulated reversible transfer.</p>",
+  "review": "<ul><li><b>(a), 3:</b> relates reversible heat to ideal-gas work (1), uses <i>dS=δ Q<sub>rev</sub>/T</i> (1), integrates correctly (1).</li><li><b>(b), 3:</b> correct substitution (1), logarithm (1), <i>6.74 J/K</i> with sign (1).</li><li><b>(c), 3:</b> uses <i>Q=TΔ S</i> in this reversible isothermal case (1), obtains <i>2.70 kJ</i> (1), gives positive heat direction (1).</li><li><b>(d), 3:</b> reservoir value/sign (1), gas value/sign (1), zero total and interpretation (1).</li></ul><p>An acceptable alternative uses a different reversible comparison path to find the same endpoint entropy change. Common errors use <i>ln(V<sub>1</sub>/V<sub>2</sub>)</i>, report entropy in joules, or set gas entropy to zero merely because temperature is constant. Entropy depends on volume as well as temperature.</p>"
+ },
+ "FRQ-12": {
+  "page": 27,
+  "why": "<p><b>(a)</b> The container is insulated, so <i>Q=0</i>. Expansion into vacuum faces zero external pressure, so <i>W=∫ p<sub>ext</sub>dV=0</i>. Hence the first law gives <i>Δ U=0</i>.</p><p><b>(b)</b> For an ideal gas, internal energy depends only on temperature. Since <i>Δ U=0</i>, <i>Δ T=0</i>. This result is special to the ideal-gas model; a real gas may change temperature in free expansion.</p><p><b>(c)</b> Entropy is a state function, so calculate it along an imagined reversible isothermal path between the same endpoints:</p><span data-pending=\"1-44A-27-17\"></span><p><b>(d)</b> The equality <i>dS=δ Q/T</i> applies to a reversible transfer. For an irreversible process the balance is <i>dS=δ Q/T<sub>boundary</sub>+dS<sub>gen</sub></i>. Here there is no heat transfer but positive internal entropy generation, <i>Δ S<sub>gen</sub>=Rln2</i>, caused by the spontaneous removal of the constraint.</p>",
+  "review": "<ul><li><b>(a), 3:</b> identifies insulation (1), zero external-pressure work (1), obtains <i>Δ U=0</i> (1).</li><li><b>(b), 3:</b> invokes ideal-gas <i>U(T)</i> (1), obtains <i>Δ T=0</i> (1), qualifies real gases or explains model (1).</li><li><b>(c), 3:</b> invokes state-function comparison path (1), uses volume-ratio formula (1), obtains <i>5.76 J/K</i> (1).</li><li><b>(d), 3:</b> distinguishes reversible equality (1), includes entropy generation (1), explains positive entropy despite <i>Q=0</i> (1).</li></ul><p>An acceptable alternative evaluates entropy by counting the change in accessible ideal-gas volume states. Common errors calculate work with the gas's internal pressure instead of the boundary pressure, infer that an irreversible path forbids entropy calculation, or use <i>Q/T=0</i> as the total entropy change. The correct lesson is that heat transfer is only one way a system's entropy can change.</p>"
+ },
+ "FRQ-13": {
+  "page": 27,
+  "why": "<p><b>(a)</b> Treat each reservoir as remaining at constant temperature. The hot reservoir loses <i>1500 J</i>:</p><span data-pending=\"1-44A-27-18\"></span><p>The cold reservoir gains the heat:</p><span data-pending=\"1-44A-28-14\"></span><p><b>(b)</b> Therefore</p><span data-pending=\"1-44A-28-15\"></span><p><b>(c)</b> The positive sum is entropy generation due to heat transfer across a finite temperature difference. It confirms that the stated hot-to-cold direction is spontaneous. Reversing the transfer without another effect would make the total negative and violate the second law.</p><p><b>(d)</b> For an infinitesimal transfer <i>Q</i>, the generated entropy is <i>Q(1/T<sub>C</sub>-1/T<sub>H</sub>)</i>. As <i>T<sub>C</sub>→ T<sub>H</sub></i>, this approaches zero. Heat transfer through a succession of infinitesimal temperature differences is the reversible limit; its rate also tends toward zero unless an idealized large conductance is introduced.</p>",
+  "review": "<ul><li><b>(a), 3:</b> hot value/sign (1), cold value/sign (1), units (1).</li><li><b>(b), 3:</b> adds system entropies rather than heat magnitudes (1), obtains <i>+1.67 J/K</i> (1), identifies total/universe (1).</li><li><b>(c), 3:</b> positive generation (1), connects sign to spontaneous direction (1), recognizes reverse needs compensation (1).</li><li><b>(d), 3:</b> gives difference-of-reciprocals expression or equivalent (1), takes zero limit (1), describes infinitesimal-gradient reversibility (1).</li></ul><p>An acceptable alternative starts directly from <i>S<sub>gen</sub>=Q(1/T<sub>C</sub>-1/T<sub>H</sub>)</i> and then separates the reservoir terms. The reservoir entropy formula uses the reservoir's own temperature, not an average temperature. Common errors give both entropy changes the same sign, subtract the larger from the smaller, or declare the process reversible merely because energy lost equals energy gained. Energy is conserved even in highly irreversible transfers.</p>"
+ },
+ "FRQ-14": {
+  "page": 28,
+  "why": "<p><b>(a)</b> Take brake plus the nearby body as the system during dissipation. The <i>8.00 kJ</i> of organized mechanical energy becomes internal energy and is ultimately thermal energy. If the body is maintained at <i>400 K</i>, an equal amount can leave as heat in a steady repeated operation; energy is conserved throughout.</p><p><b>(b)</b> With dissipation occurring effectively at <i>400 K</i>, the entropy generated is approximately</p><span data-pending=\"1-44A-28-16\"></span><p>If the body later transfers the heat reversibly to a <i>400 K</i> reservoir, the reservoir gains the corresponding entropy while the cyclic brake returns to its initial state.</p><p><b>(c)</b> Work is an ordered energy transfer and carries no entropy term in the ordinary macroscopic entropy balance. Entropy is transferred with heat as <i>δ Q/T</i> and produced internally by irreversible mechanisms. Friction is precisely such a mechanism: the incoming work is degraded into dispersed microscopic energy.</p><p><b>(d)</b> If temperature varies substantially, use the actual thermal history rather than one value of <i>T</i>, integrating heat-capacity terms such as <i>∫ C(T)dT/T</i>. Also include heat exchange with the environment at its boundary temperatures. Other valid corrections are temperature-dependent material properties, energy stored as elastic deformation, wear/debris, acoustic energy, radiation, and spatially nonuniform temperature.</p>",
+  "review": "<ul><li><b>(a), 3:</b> defines a usable system (1), converts work to internal/thermal energy (1), states an energy-balanced fate (1).</li><li><b>(b), 3:</b> uses <i>W<sub>diss</sub>/T</i> under the approximation (1), obtains <i>20.0 J/K</i> (1), interprets as generated entropy (1).</li><li><b>(c), 3:</b> work carries no entropy-transfer term (1), heat can transfer entropy (1), friction generates entropy (1).</li><li><b>(d), 3:</b> variable-temperature integration (1), boundary/environment exchange (1), one further defensible correction (1).</li></ul><p>An acceptable alternative writes separate entropy balances on brake, body, and room if all boundaries and signs are explicit. Common errors assign \"negative entropy\" to the incoming work, claim energy is destroyed by friction, or divide by Celsius temperature. Friction destroys mechanical-energy quality, not energy itself.</p>"
+ },
+ "FRQ-15": {
+  "page": 29,
+  "why": "<p><b>(a)</b> With equal masses and the same approximately constant specific heat, the energy balance is</p><span data-pending=\"1-44A-29-14\"></span><p>so <i>T<sub>f</sub>=320 K</i>. This assumes the vessel is adiabatic and its heat capacity is negligible.</p><p><b>(b)</b> For a body with constant heat capacity <i>mc</i>, the entropy change between two equilibrium temperatures is <i>mcln(T<sub>f</sub>/T<sub>i</sub>)</i>. Each sample has <i>mc=(0.500)(4180)=2090 J/K</i>. Thus</p><span data-pending=\"1-44A-29-15\"></span><span data-pending=\"1-44A-29-16\"></span><p><b>(c)</b> The insulated composite has no entropy transfer through its boundary, so its total change is generated entropy:</p><span data-pending=\"1-44A-30-15\"></span><p>The last digit varies slightly with rounding.</p><p><b>(d)</b> Corrections may include the container and thermometer heat capacities, heat leakage to air, evaporation, temperature dependence of <i>c</i>, incomplete mixing, and thermometer calibration or lag. If all participating bodies are included, spontaneous heat transfer through finite temperature differences produces positive total entropy. Corrections can change the magnitude and final temperature, but a passive isolated mixing process cannot make the universe's entropy decrease.</p>",
+  "review": "<ul><li><b>(a), 3:</b> energy balance (1), uses equal heat capacities (1), obtains <i>320 K</i> (1).</li><li><b>(b), 3:</b> uses logarithmic finite-body expression (1), gets about <i>-187.3 J/K</i> (1), gets about <i>+205.7 J/K</i> (1).</li><li><b>(c), 3:</b> sums rather than equates magnitudes (1), gets about <i>+18.5 J/K</i> (1), identifies entropy generation (1).</li><li><b>(d), 3:</b> two credible corrections (2), correct second-law explanation (1).</li></ul><p>An acceptable alternative uses numerical integration with a temperature-dependent heat capacity. Common errors use <i>Q/T<sub>f</sub></i> for each finite temperature change, treat entropy as conserved because energy is conserved, or use degrees Celsius inside logarithms. Absolute temperatures are essential.</p>"
+ },
+ "FRQ-16": {
+  "page": 30,
+  "why": "<p><b>(a)</b> For a reversible comparison path, the first law gives <i>δ Q<sub>rev</sub>=dU+p dV</i>. For an ideal gas, <i>dU=nC<sub>V</sub>dT</i> and <i>p=nRT/V</i>. Dividing by <i>T</i> yields</p><span data-pending=\"1-44A-30-16\"></span><p>Because entropy is a state function, this result applies to the endpoint change even if the actual path is irreversible.</p><p><b>(b)</b> For constant <i>C<sub>V</sub></i>, integration gives</p><span data-pending=\"1-44A-30-17\"></span><p><b>(c)</b> Both ratios equal <i>1.5</i>, and <i>n=2</i>, <i>C<sub>V</sub>=3R/2</i>. Therefore</p><span data-pending=\"1-44A-30-18\"></span><p><b>(d)</b> Using <i>V=nRT/p</i>, an equivalent form is</p><span data-pending=\"1-44A-31-15\"></span><p>where <i>C<sub>P</sub>=C<sub>V</sub>+R</i>. Each logarithm has a dimensionless ratio; coefficients have units of entropy, so the result is in <i>J/K</i>.</p>",
+  "review": "<ul><li><b>(a), 3:</b> starts with reversible heat/first law (1), uses ideal-gas <i>dU</i> and <i>p</i> (1), obtains both differential terms (1).</li><li><b>(b), 3:</b> integrates the temperature term (1), volume term (1), and uses endpoint ratios (1).</li><li><b>(c), 3:</b> correct coefficients/ratios (1), evaluates <i>5Rln1.5</i> (1), reports about <i>16.9 J/K</i> (1).</li><li><b>(d), 3:</b> correct pressure form (2), sound dimensional check (1).</li></ul><p>An acceptable alternative uses either molar or total heat-capacity notation if factors of <i>n</i> are consistent. Common errors double-count <i>n</i>, add a logarithm of a dimensional quantity, or use <i>C<sub>P</sub></i> in the volume form without the necessary algebraic change.</p>"
+ },
+ "FRQ-17": {
+  "page": 31,
+  "why": "<p><b>(a)</b> For the cyclic engine,</p><span data-pending=\"1-44A-31-16\"></span><p>Thus its efficiency is <i>33.3%</i>.</p><p><b>(b)</b> The Carnot ceiling is</p><span data-pending=\"1-44A-31-17\"></span><p><b>(c)</b> The working fluid's entropy change is zero over the cycle. Reservoir changes are</p><span data-pending=\"1-44A-31-18\"></span><p>Therefore <i>Δ S<sub>reservoirs</sub>=+0.833 J/K</i>.</p><p><b>(d)</b> Both tests agree that the stated ledger is thermodynamically admissible: its efficiency lies below Carnot and total entropy generation is positive. These necessary thermodynamic tests do not by themselves prove that a particular engineering mechanism can realize the cycle. A reversible engine receiving the same <i>1500 J</i> would deliver <i>W<sub>rev</sub>=0.500(1500)=750 J</i>. The lost work relative to that ideal is <i>750-500=250 J</i> per cycle.</p>",
+  "review": "<ul><li><b>(a), 3:</b> cyclic energy balance (1), <i>500 J</i> (1), <i>33.3%</i> (1).</li><li><b>(b), 3:</b> correct Kelvin temperatures and formula (2), <i>50.0%</i> (1).</li><li><b>(c), 3:</b> correct hot term (1), cold term (1), positive <i>0.833 J/K</i> total (1).</li><li><b>(d), 3:</b> thermodynamically admissible/not ruled out judgment with reason (1), reversible work <i>750 J</i> (1), lost work <i>250 J</i> (1).</li></ul><p>An acceptable alternative expresses the lost work as an exergy-destruction comparison for these specified reservoirs, but no extra terminology is required. Common errors call positive entropy generation a violation, compare rejected heat directly with Carnot efficiency, or subtract <i>500 J</i> from the heat rejected rather than from reversible work.</p>"
+ },
+ "FRQ-18": {
+  "page": 32,
+  "why": "<p><b>(a)</b> Separating the reversible heating intervals around the phase transition gives</p><span data-pending=\"1-44A-32-19\"></span><p>If <i>C<sub>p</sub></i> is represented by different phase-specific functions, each belongs in its own integral.</p><p><b>(b)</b> The third law supplies a natural reference: the entropy of a perfect crystal approaches zero as <i>T→0 K</i>, because its nondegenerate ordered ground state has one accessible microscopic arrangement. Taking <i>T<sub>0</sub></i> sufficiently near zero and including low-temperature calorimetry permits absolute entropy estimates.</p><p><b>(c)</b> Some materials retain frozen-in orientational, configurational, or glassy disorder, so several microscopic arrangements remain accessible or trapped as zero temperature is approached. Their limiting residual entropy need not be zero. Thus \"entropy is zero at absolute zero\" requires the perfect-crystal, equilibrium, nondegenerate-ground-state qualification.</p><p><b>(d)</b> If a classical constant <i>C<sub>p</sub>&gt;0</i> persisted to zero, <i>∫<sub>0</sub><sup>T</sup> C<sub>p</sub> dT'/T'</i> would diverge logarithmically, contradicting a finite third-law limit. Quantum freezing of excitations makes heat capacities fall toward zero; for many insulating crystals the leading low-temperature behavior is proportional to <i>T<sup>3</sup></i>.</p>",
+  "review": "<ul><li><b>(a), 3:</b> heat-capacity-over-temperature integrals (1), latent term <i>L/T<sub>m</sub></i> (1), correct phase limits/order (1).</li><li><b>(b), 3:</b> perfect crystal (1), zero-temperature limit/reference (1), connects reference to calorimetric integration (1).</li><li><b>(c), 3:</b> describes frozen disorder (1), identifies residual entropy (1), states qualification (1).</li><li><b>(d), 3:</b> recognizes divergence for constant <i>C<sub>p</sub></i> (1), requires <i>C<sub>p</sub>→0</i> (1), gives quantum/low-temperature rationale (1).</li></ul><p>An acceptable alternative combines the two phase integrals into a piecewise notation. If the requested final temperature lies below <i>T<sub>m</sub></i>, only the relevant integral should be retained. Common errors add <i>L</i> rather than <i>L/T<sub>m</sub></i>, confuse zero entropy with zero internal energy, or state that every imperfect solid must have exactly zero entropy at zero kelvin.</p>"
+ },
+ "FRQ-19": {
+  "page": 33,
+  "why": "<p><b>(a)</b> Use identical broad latex or rubber bands, a low-mass load hanger, small calibrated masses, a fixed support and ruler, a fast-response surface thermistor or infrared thermometer, ambient-temperature probe, timer, and eye protection. Define the band as the primary system, while recording when work and heat cross its boundary. First equilibrate it unloaded. Stretch it rapidly by a repeatable length and record the immediate temperature; hold it and watch relaxation toward room temperature; release rapidly and record cooling. Separately suspend a modest constant load, measure length, warm gently with a controlled warm-air source, and record length versus temperature.</p><p><b>(b)</b> Rapid stretching involves positive work done on the band. With little time for heat exchange, part of that work raises internal energy, producing a temperature rise. While held, heat leaks to the room. Rapid relaxation lets the band do work; under approximately adiabatic conditions its internal energy and temperature fall. For stretched rubber, heating at fixed load commonly causes contraction because increasing temperature strengthens the entropic restoring tendency of polymer chains; the exact response depends on material and range.</p><p><b>(c)</b> Controls include an unstretched band exposed to the same warm air, repeated trials at several stretch ratios, identical equilibration time, and a slow-stretch comparison that allows heat exchange. Measure sensor lag, emissivity/contact error, ambient drift, length, force, and timing. Keep strains well below failure, inspect for cracks, wear eye protection, shield the load, avoid facial proximity, and use only mild temperatures that neither burn skin nor damage rubber.</p><p><b>(d)</b> The observations demonstrate thermoelastic coupling and show that deformation energy in rubber is not described by a purely temperature-independent Hooke law. They connect mechanical work, heat, internal energy, and entropy qualitatively. They do not measure a two-reservoir cyclic heat-engine efficiency, establish reversibility, or test the Carnot bound by themselves. Friction, hysteresis, heat leakage, and sensor lag make the simple demonstration irreversible.</p>",
+  "review": "<ul><li><b>(a), 3:</b> adequate apparatus/system boundary (1), rapid stretch-release sequence (1), loaded-heating test (1).</li><li><b>(b), 3:</b> work input/warming (1), relaxation work/cooling (1), qualitative loaded thermal response (1).</li><li><b>(c), 3:</b> meaningful controls (1), uncertainty sources (1), concrete safety measures (1).</li><li><b>(d), 3:</b> identifies thermoelastic coupling (1), relates energy/entropy concepts (1), states why no Carnot or reversibility conclusion follows (1).</li></ul><p>Acceptable alternatives include a force sensor and video-based length tracking. A thermocouple attached with excessive tape may change the response, so noting sensor loading earns sophistication. Common errors heat rubber with an open flame, treat any temperature rise as proof that entropy decreased, or claim that one rapid stretch is a heat-engine cycle.</p>"
+ },
+ "FRQ-20": {
+  "page": 33,
+  "why": "<p><b>(a)</b> Measure electrical input with simultaneous voltage and current sampling and integrate <i>E<sub>in</sub>=∫ VI dt</i>; if electrical energy only heats a source reservoir, determine how much actually becomes <i>Q<sub>H</sub></i> delivered to the working substance. Measure lifted mass, vertical displacement, and cycle time so useful work is <i>mgh</i> and output power is <i>mgh/Δ t</i>. Place calibrated sensors near the actual hot- and cold-side heat-transfer boundaries and record temperature histories. Also measure rejected heat by calibrated calorimetry or air mass-flow and enthalpy change, not merely by assuming it.</p><p><b>(b)</b> Over a verified cycle,</p><span data-pending=\"1-44A-34-11\"></span><p>For reservoirs adequately approximated as isothermal,</p><span data-pending=\"1-44A-34-12\"></span><p>Include other heat sinks if present. Energy closure should satisfy <i>Q<sub>H</sub>-Q<sub>C</sub>-W<sub>total</sub>=0</i> within uncertainty; useful lifted work may be less than total shaft work because of friction and auxiliary loads.</p><p><b>(c)</b> Calibrate heat leakage by running the hot source at comparable temperature with the engine stalled or absent, and use insulation plus a correction model. Repeat cycles until internal temperatures and operating traces are periodic, so no net stored-energy drift is mistaken for work. Use multiple temperature sensors, heat-flux placement near interfaces, stirring where appropriate, and time-resolved data to quantify gradients. Run blank trials, tare pulley friction, account for motor/sensor power, and propagate uncertainty rather than correcting only central values.</p><p><b>(d)</b> Accept a result only when energy closure, periodic steady operation, sensor calibration, repeatability, and uncertainty bounds are documented. A credible engine must have nonnegative total entropy generation and <i>η<sub>meas</sub>≤η<sub>C</sub></i> when temperatures and heat flows correspond to the same boundaries. An apparent above-Carnot value is first evidence of a measurement/model failure: underestimated heat input, overestimated useful work, wrong hot/cold temperatures, stored energy released during the trial, or omitted heat path. Do not advertise a violation; refine the system boundary, perform calibrations, and repeat until the discrepancy is resolved or reported with uncertainty.</p>",
+  "review": "<ul><li><b>(a), 3:</b> measures delivered heat/electrical input appropriately (1), measures <i>mgh</i> and time (1), measures boundary temperatures and rejected heat (1).</li><li><b>(b), 3:</b> correct measured-efficiency and Carnot formulas (1), correct reservoir entropy balance (1), energy closure/total-versus-useful work distinction (1).</li><li><b>(c), 3:</b> leakage calibration (1), cyclic stored-energy control (1), gradient/calibration/uncertainty controls (1).</li><li><b>(d), 3:</b> objective acceptance criteria (1), second-law tests (1), scientifically appropriate diagnosis of above-Carnot data (1).</li></ul><p>Direct torque-angle integration is an acceptable alternative to <i>mgh</i>, and liquid calorimetry may replace an air-flow measurement. Common errors equate electrical input automatically with heat absorbed, use room temperature for both reservoirs despite interface gradients, compare powers from different time windows, or discard inconvenient data without an uncertainty-based cause analysis.</p><p><b>Closing mastery note.</b> Every thermodynamics solution should show the system boundary, sign convention, energy ledger, entropy or second-law test, and a physical limit. Rework the problem until the energy and entropy ledgers tell one consistent story.</p>"
+ }
+});

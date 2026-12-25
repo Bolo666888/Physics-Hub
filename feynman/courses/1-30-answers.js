@@ -1,0 +1,602 @@
+Feynman.add('1-30', 'answers', {
+ "MCQ-01": {
+  "answer": "A",
+  "page": 6,
+  "why": "<p>Both phenomena arise when complex wave contributions with stable relative phase are summed and the squared magnitude is detected.</p><p><b>Diagnostic note.</b> Few-source patterns are often called interference and many-source or aperture patterns diffraction, but the calculation principle is continuous.</p>",
+  "other": {
+   "B": "<p>Light, sound, water waves, and matter waves can all show both effects.</p>",
+   "C": "<p>Coherent diffraction also requires amplitude addition before intensity is formed.</p>",
+   "D": "<p>No separate \"diffraction force\" exists; geometry and contributor count motivate the vocabulary.</p>"
+  }
+ },
+ "MCQ-02": {
+  "answer": "B",
+  "page": 6,
+  "why": "<p>The equal phasors form a geometric series whose magnitude is the stated sine ratio.</p><p><b>Diagnostic note.</b> An overall phase factor multiplies the complex result but does not alter this magnitude.</p>",
+  "other": {
+   "A": "<p>This misses the finite geometric-series denominator and fails at many phases.</p>",
+   "C": "<p>In-phase amplitudes grow as <i>N</i>, not shrink as <i>1/N</i>.</p>",
+   "D": "<p>This confuses amplitude and intensity and uses the wrong phase argument.</p>"
+  }
+ },
+ "MCQ-03": {
+  "answer": "C",
+  "page": 6,
+  "why": "<p>The field is <i>NA</i>; squaring relative to one-source field gives <i>N<sup>2</sup>I<sub>0</sub></i>.</p><p><b>Diagnostic note.</b> The sharper angular pattern compensates for high peak intensity in energy bookkeeping.</p>",
+  "other": {
+   "A": "<p>This would ignore every source except one.</p>",
+   "B": "<p><i>N</i> is the scale for incoherent intensity addition, not in-phase field addition.</p>",
+   "D": "<p>Coherence enhances the selected direction rather than dividing intensity.</p>"
+  }
+ },
+ "MCQ-04": {
+  "answer": "C",
+  "page": 7,
+  "why": "<p>Setting <i>Nφ/2=π</i> gives <i>φ=2π/N</i>, provided the denominator is nonzero.</p><p><b>Diagnostic note.</b> Peak phase width scales inversely with <i>N</i>.</p>",
+  "other": {
+   "A": "<p>This grows with source count instead of narrowing the peak.</p>",
+   "B": "<p>It is too small by a factor of two for the numerator's first zero.</p>",
+   "D": "<p>This represents many complete turns, not the nearest zero.</p>"
+  }
+ },
+ "MCQ-05": {
+  "answer": "B",
+  "page": 7,
+  "why": "<p>Six <i>60°</i> steps form a closed regular hexagon, so the vector sum is zero.</p><p><b>Diagnostic note.</b> Here <i>Nφ=360°</i>, the first-zero closure condition.</p>",
+  "other": {
+   "A": "<p><i>6A</i> occurs when all six arrows align, not when they span a full circle.</p>",
+   "C": "<p>Pairing some arrows does not leave a three-arrow remainder; opposite pairs cancel.</p>",
+   "D": "<p>Root-sum-square applies to unrelated orthogonal components, not this coherent polygon.</p>"
+  }
+ },
+ "MCQ-06": {
+  "answer": "A",
+  "page": 7,
+  "why": "<p>Constructive directions become bright while destructive directions lose intensity; the angular distribution changes.</p><p><b>Diagnostic note.</b> Peak height alone is not total power; integrate over direction and include source work.</p>",
+  "other": {
+   "B": "<p>Electromagnetic intensity measures energy flux.</p>",
+   "C": "<p>The coherent array does not grant each oscillator extra energy by decree; drive and coupling must be included.</p>",
+   "D": "<p>The peak can persist for steady monochromatic excitation.</p>"
+  }
+ },
+ "MCQ-07": {
+  "answer": "A",
+  "page": 7,
+  "why": "<p>The drive adds <i>α</i>, and adjacent propagation path adds <i>kdsinθ</i>.</p><p><b>Diagnostic note.</b> Setting the total increment to <i>2π m</i> locates steered principal directions.</p>",
+  "other": {
+   "B": "<p>Phase grows with path difference rather than its reciprocal.</p>",
+   "C": "<p>It is dimensionally and geometrically wrong.</p>",
+   "D": "<p>Phase contributions add linearly, not as squared lengths.</p>"
+  }
+ },
+ "MCQ-08": {
+  "answer": "C",
+  "page": 8,
+  "why": "<p><i>sinθ<sub>1</sub>=λ/L=0.0500</i>, so <i>θ<sub>1</sub>=2.87°</i>.</p><p><b>Diagnostic note.</b> The small-angle value <i>0.0500 rad</i> converts to <i>2.86°</i>, confirming the result.</p>",
+  "other": {
+   "A": "<p>It is too narrow by nearly a factor of six.</p>",
+   "B": "<p>This corresponds roughly to half the correct wavelength-to-aperture ratio.</p>",
+   "D": "<p>This would correspond to <i>λ/L=0.100</i>.</p>"
+  }
+ },
+ "MCQ-09": {
+  "answer": "A",
+  "page": 8,
+  "why": "<p>Edge taper removes the abrupt aperture discontinuity and lowers sidelobes, though it broadens the main lobe.</p><p><b>Diagnostic note.</b> Apodization trades angular sharpness and peak gain for lower sidelobes.</p>",
+  "other": {
+   "B": "<p>Uniform scaling raises all field magnitudes without changing the normalized pattern.</p>",
+   "C": "<p>Random phases destroy the desired coherent beam rather than selectively suppress sidelobes.</p>",
+   "D": "<p>Changing the addition rule is physically invalid for coherent sources.</p>"
+  }
+ },
+ "MCQ-10": {
+  "answer": "C",
+  "page": 8,
+  "why": "<p><i>sinφ=2sin(φ/2)cos(φ/2)</i> reduces the array factor to <i>2cos(φ/2)</i>.</p><p><b>Diagnostic note.</b> At <i>φ=0</i>, the correct expression gives <i>4I<sub>0</sub></i>.</p>",
+  "other": {
+   "A": "<p>It can be negative and does not represent the squared two-field sum.</p>",
+   "B": "<p>It is missing the fourfold in-phase enhancement and uses the wrong half-angle.</p>",
+   "D": "<p>It has incorrect periodicity and zero locations.</p>"
+  }
+ },
+ "MCQ-11": {
+  "answer": "C",
+  "page": 8,
+  "why": "<p>Integer-wavelength adjacent-groove differences make all grooves radiate in phase.</p><p><b>Diagnostic note.</b> The zero order is <i>m=0</i>, and nonzero orders require a physically allowed sine.</p>",
+  "other": {
+   "A": "<p>This resembles a first-zero condition based on total aperture, not the repeated principal orders.</p>",
+   "B": "<p>With angles from the normal, adjacent path difference uses sine.</p>",
+   "D": "<p>Squaring sine has no phase-addition basis.</p>"
+  }
+ },
+ "MCQ-12": {
+  "answer": "D",
+  "page": 9,
+  "why": "<p><i>d=(1.00 mm)/500=0.00200 mm=2.00 μ m</i>.</p><p><b>Diagnostic note.</b> Line density is reciprocal spacing; convert units after taking the reciprocal.</p>",
+  "other": {
+   "A": "<p>This confuses the line density number with a distance.</p>",
+   "B": "<p>It is smaller by a factor of four.</p>",
+   "C": "<p>It corresponds to only <i>200</i> lines per millimetre.</p>"
+  }
+ },
+ "MCQ-13": {
+  "answer": "D",
+  "page": 9,
+  "why": "<p><i>|m|≤ d/λ=2.00/0.500=4</i>; <i>m=4</i> lies at <i>90°</i> ideally.</p><p><b>Diagnostic note.</b> A grazing order may be inefficient or impractical, but it satisfies the geometric bound.</p>",
+  "other": {
+   "A": "<p>Several higher orders are allowed because <i>d/λ=4</i>.</p>",
+   "B": "<p>This excludes valid third and grazing fourth solutions.</p>",
+   "C": "<p>Third order is allowed but not the largest integer.</p>"
+  }
+ },
+ "MCQ-14": {
+  "answer": "C",
+  "page": 9,
+  "why": "<p>With fixed <i>m,d</i>, <i>|sinθ|=|m|λ/d</i>; longer red wavelength gives larger angle.</p><p><b>Diagnostic note.</b> Order sign chooses side; wavelength controls distance from the central order.</p>",
+  "other": {
+   "A": "<p>Violet has higher frequency and shorter wavelength, placing it closer to zero order.</p>",
+   "B": "<p>Gratings do not universally reverse spectral order.</p>",
+   "D": "<p>Wavelength dependence is exactly why gratings disperse white light.</p>"
+  }
+ },
+ "MCQ-15": {
+  "answer": "B",
+  "page": 9,
+  "why": "<p>The array factor locates orders, while one-groove scattering, polarization, and blaze weight them.</p><p><b>Diagnostic note.</b> Possible direction and efficient direction are separate questions.</p>",
+  "other": {
+   "A": "<p>All orders of one monochromatic beam share the same vacuum frequency and speed.</p>",
+   "C": "<p>The geometric condition applies to every allowed order regardless of brightness.</p>",
+   "D": "<p>Energy can be distributed among several transmitted, reflected, absorbed, and scattered channels.</p>"
+  }
+ },
+ "MCQ-16": {
+  "answer": "C",
+  "page": 10,
+  "why": "<p>Groove facets aim the broad element response toward a desired periodic order.</p><p><b>Diagnostic note.</b> The grating equation remains unchanged while efficiency is redistributed.</p>",
+  "other": {
+   "A": "<p>Blaze does not remove the wavelength-dependent grating angles.</p>",
+   "B": "<p>Illuminated groove count is determined by beam footprint, not the sawtooth purpose.</p>",
+   "D": "<p>Equal order strength is the opposite of a practical blaze goal.</p>"
+  }
+ },
+ "MCQ-17": {
+  "answer": "D",
+  "page": 10,
+  "why": "<p><i>sinθ=λ/d=0.60/2.0=0.300</i>, giving <i>17.5°</i>.</p><p><b>Diagnostic note.</b> Normal incidence makes this signed convention reduce to the standard equation.</p>",
+  "other": {
+   "A": "<p>Its sine is about <i>0.150</i>, half the required value.</p>",
+   "B": "<p><i>30°</i> would require ratio <i>0.500</i>.</p>",
+   "C": "<p><i>36.9°</i> corresponds to sine <i>0.600</i>.</p>"
+  }
+ },
+ "MCQ-18": {
+  "answer": "C",
+  "page": 10,
+  "why": "<p>Integrating constant amplitude over linear phase gives the normalized sinc-squared intensity.</p><p><b>Diagnostic note.</b> At <i>Φ=0</i>, interpret the ratio by its limit, which is one.</p>",
+  "other": {
+   "A": "<p>A cosine pattern has periodic equal maxima rather than a single central envelope with weakening lobes.</p>",
+   "B": "<p>A real exponential decay is not the transform of a uniform finite line.</p>",
+   "D": "<p>This grows without bound and has no diffraction zeros.</p>"
+  }
+ },
+ "MCQ-19": {
+  "answer": "B",
+  "page": 10,
+  "why": "<p>Both have <i>mλ=600 nm</i>, so the same <i>dsinθ</i> satisfies them.</p><p><b>Diagnostic note.</b> Order overlap motivates filters or cross-dispersed instruments.</p>",
+  "other": {
+   "A": "<p>The two wavelengths have different frequencies in vacuum.</p>",
+   "C": "<p>Grating period is a fixed property of the device.</p>",
+   "D": "<p>Second order occurs at a nonzero angle whenever allowed.</p>"
+  }
+ },
+ "MCQ-20": {
+  "answer": "B",
+  "page": 10,
+  "why": "<p>Differentiate <i>dsinθ=mλ</i>: <i>dcosθ dθ=m dλ</i>.</p><p><b>Diagnostic note.</b> Dispersion grows with order and toward grazing angles, subject to efficiency and geometry.</p>",
+  "other": {
+   "A": "<p>This is the reciprocal of the correct derivative.</p>",
+   "C": "<p>It has the wrong dimensions and angular dependence.</p>",
+   "D": "<p>It is dimensionless rather than radians per length.</p>"
+  }
+ },
+ "MCQ-21": {
+  "answer": "A",
+  "page": 11,
+  "why": "<p>Rayleigh separation gives <i>R=λ/Δλ=mN</i> for an ideal uniformly illuminated grating.</p><p><b>Diagnostic note.</b> Count illuminated lines, not the manufacturer's total lines outside the beam.</p>",
+  "other": {
+   "B": "<p>It predicts worse resolution from more lines.</p>",
+   "C": "<p>Order enters linearly, not as an inverse square.</p>",
+   "D": "<p>Resolving power is dimensionless, while this expression has wavelength units.</p>"
+  }
+ },
+ "MCQ-22": {
+  "answer": "D",
+  "page": 11,
+  "why": "<p><i>R=mN=10,000</i>, so <i>Δλ=600/10,000=0.060 nm</i>.</p><p><b>Diagnostic note.</b> The result is one ten-thousandth of the central wavelength.</p>",
+  "other": {
+   "A": "<p>It corresponds to resolving power only <i>1000</i>.</p>",
+   "B": "<p>It misses the second-order improvement by a factor of two.</p>",
+   "C": "<p>It is too optimistic by a factor of two.</p>"
+  }
+ },
+ "MCQ-23": {
+  "answer": "D",
+  "page": 11,
+  "why": "<p>Longer delay makes a small frequency difference accumulate a more detectable relative phase.</p><p><b>Diagnostic note.</b> This is the time-frequency form of the aperture-resolution tradeoff.</p>",
+  "other": {
+   "A": "<p>Short wavelength alone does not replace the need for phase accumulation over delay.</p>",
+   "B": "<p>Fewer coherent contributors usually shorten effective delay and worsen discrimination.</p>",
+   "C": "<p>Smaller <i>T</i> makes <i>1/T</i> larger, giving poorer resolution.</p>"
+  }
+ },
+ "MCQ-24": {
+  "answer": "B",
+  "page": 11,
+  "why": "<p>It is a practical convention placing one maximum at the other pattern's first zero.</p><p><b>Diagnostic note.</b> A resolution claim should specify source model, criterion, signal-to-noise, and instrument response.</p>",
+  "other": {
+   "A": "<p>Statistical fitting can sometimes distinguish closer sources when response and noise are known.</p>",
+   "C": "<p>It is used for optical, radio, acoustic, and other wave instruments.</p>",
+   "D": "<p>The criterion concerns relative peak and zero positions, not equal brightness.</p>"
+  }
+ },
+ "MCQ-25": {
+  "answer": "C",
+  "page": 12,
+  "why": "<p>The first zero of <i>J<sub>1</sub></i> gives <i>θ<sub>1</sub>≈1.22λ/D</i> at small angle.</p><p><b>Diagnostic note.</b> Other aperture shapes have different coefficients and sidelobes but similar <i>λ/D</i> scaling.</p>",
+  "other": {
+   "A": "<p>This coefficient does not match the first zero of a circular-aperture transform.</p>",
+   "B": "<p>It has length units rather than angle.</p>",
+   "D": "<p>It increases with aperture size and is not a small diffraction angle.</p>"
+  }
+ },
+ "MCQ-26": {
+  "answer": "A",
+  "page": 12,
+  "why": "<p><i>θ<sub>1</sub>=1.22(0.100/10.0)=0.0122 rad</i>.</p><p><b>Diagnostic note.</b> The result is about <i>0.699°</i>, a sensible beam for a hundred-wavelength diameter.</p>",
+  "other": {
+   "B": "<p>This is too large by a factor of ten and would correspond to a one-metre dish.</p>",
+   "C": "<p>A beam exceeding one radian is inconsistent with an aperture one hundred wavelengths wide.</p>",
+   "D": "<p>This is too small by about a factor of fifteen.</p>"
+  }
+ },
+ "MCQ-27": {
+  "answer": "C",
+  "page": 12,
+  "why": "<p>The parabola makes plane-wave-to-focus path lengths equal, enabling coherent addition at the feed.</p><p><b>Diagnostic note.</b> Shape aligns phase, while diameter sets the narrowest ideal angular response.</p>",
+  "other": {
+   "A": "<p>Finite diameter always leaves an aperture diffraction pattern.</p>",
+   "B": "<p>Geometry changes phase paths, not the source frequency or wavelength.</p>",
+   "D": "<p>An ordinary reflector is reciprocal; nonreciprocity is not its focusing mechanism.</p>"
+  }
+ },
+ "MCQ-28": {
+  "answer": "B",
+  "page": 12,
+  "why": "<p>The same coupling geometry gives matching normalized directional transmit and receive patterns under reciprocal conditions.</p><p><b>Diagnostic note.</b> Magnetic bias or time modulation can violate the simple statement.</p>",
+  "other": {
+   "A": "<p>Electronics and source power differ between operating modes; reciprocity does not equate raw powers.</p>",
+   "C": "<p>Directionality is exactly what antenna patterns describe.</p>",
+   "D": "<p>Reciprocal loss remains loss in both directions rather than vanishing.</p>"
+  }
+ },
+ "MCQ-29": {
+  "answer": "A",
+  "page": 13,
+  "why": "<p>For the elementary real-index electric-field coefficient, reflection toward higher index changes sign, equivalent to <i>π</i> phase.</p><p><b>Diagnostic note.</b> Count relative reflection reversals together with propagation phase in every film problem.</p>",
+  "other": {
+   "B": "<p>Boundary index ordering can create a relative phase reversal.</p>",
+   "C": "<p>A stationary passive boundary preserves temporal frequency.</p>",
+   "D": "<p>Reflection phase is dimensionless and not a one-metre path addition.</p>"
+  }
+ },
+ "MCQ-30": {
+  "answer": "D",
+  "page": 13,
+  "why": "<p>One reversal gives <i>2nt=λ/2</i>, so <i>t=600/[4(1.50)]=100 nm</i>.</p><p><b>Diagnostic note.</b> The phrase \"surrounded by air\" establishes one reversal at the first interface and none at the second.</p>",
+  "other": {
+   "A": "<p>This is half the first constructive thickness.</p>",
+   "B": "<p>It corresponds to <i>λ/(2n)</i>, a destructive condition with one reversal.</p>",
+   "C": "<p>It ignores index and round-trip travel.</p>"
+  }
+ },
+ "MCQ-31": {
+  "answer": "A",
+  "page": 13,
+  "why": "<p>The round-trip propagation term <i>2ntcosθ<sub>t</sub></i> changes with internal angle, shifting wavelengths that reinforce.</p><p><b>Diagnostic note.</b> Angular color change is a phase-path effect, often combined with polarization-dependent reflectivity.</p>",
+  "other": {
+   "B": "<p>Observer motion in this context changes viewing direction, not source frequency.</p>",
+   "C": "<p>Physical thickness remains fixed.</p>",
+   "D": "<p>Fresnel reflection phase is governed systematically by indices, angle, and polarization.</p>"
+  }
+ },
+ "MCQ-32": {
+  "answer": "C",
+  "page": 13,
+  "why": "<p>Extra path between reflections from adjacent planes is <i>2dsinθ</i>, set equal to <i>mλ</i>.</p><p><b>Diagnostic note.</b> Bragg <i>θ</i> is measured from the planes; many instruments report scattering angle <i>2θ</i>.</p>",
+  "other": {
+   "A": "<p>It uses the wrong trigonometric projection and order placement.</p>",
+   "B": "<p><i>N</i> belongs to a finite grating width, not a crystal plane spacing condition.</p>",
+   "D": "<p>It is dimensionally wrong unless <i>m</i> carried inverse-length units.</p>"
+  }
+ },
+ "MCQ-33": {
+  "answer": "D",
+  "page": 14,
+  "why": "<p>Atomic spacings are tenths of nanometres, comparable with typical crystallographic x-ray wavelengths.</p><p><b>Diagnostic note.</b> Comparable wavelength makes lattice-scale phase differences measurable.</p>",
+  "other": {
+   "A": "<p>X-rays carry momentum and exchange it during scattering.</p>",
+   "B": "<p>Some crystals transmit visible light; universal absorption is false.</p>",
+   "C": "<p>Radiation does not enlarge the lattice to optical scale.</p>"
+  }
+ },
+ "MCQ-34": {
+  "answer": "C",
+  "page": 14,
+  "why": "<p>Atomic amplitudes form a complex structure factor, and measured intensity is proportional to <i>|F|<sup>2</sup></i>.</p><p><b>Diagnostic note.</b> Peak positions describe lattice periodicity; intensities probe contents of the unit cell.</p>",
+  "other": {
+   "A": "<p>Shape affects broadening, but atomic basis strongly controls individual peak intensities.</p>",
+   "B": "<p>Temperature modifies intensities through motion but is not the sole determinant.</p>",
+   "D": "<p>Adding atomic intensities first destroys interference and structural phase information.</p>"
+  }
+ },
+ "MCQ-35": {
+  "answer": "A",
+  "page": 14,
+  "why": "<p>Huygens-Fresnel aperture sources are a calculational representation of boundary fields.</p><p><b>Diagnostic note.</b> A rigorous boundary formulation explains why the effective-source construction works.</p>",
+  "other": {
+   "B": "<p>Removing material does not create suspended atoms in the hole.</p>",
+   "C": "<p>Their prescribed relative phase is essential to the diffraction pattern.</p>",
+   "D": "<p>The method applies across wave phenomena within its approximation.</p>"
+  }
+ },
+ "MCQ-36": {
+  "answer": "C",
+  "page": 14,
+  "why": "<p>Expanding <i>√(s<sup>2</sup>+h<sup>2</sup>)</i> gives <i>s+h<sup>2</sup>/(2s)+·s</i>.</p><p><b>Diagnostic note.</b> Quadratic phase distinguishes finite-distance Fresnel diffraction from a linear far-field phase ramp.</p>",
+  "other": {
+   "A": "<p>It has area units, not length.</p>",
+   "B": "<p>It is dimensionless.</p>",
+   "D": "<p>It diverges as <i>h→0</i>, opposite the geometry.</p>"
+  }
+ },
+ "MCQ-37": {
+  "answer": "B",
+  "page": 14,
+  "why": "<p>Each endpoint represents an accumulated Fresnel integral, and the chord gives complex amplitude over selected limits.</p><p><b>Diagnostic note.</b> Squared chord length, not the spiral coordinate itself, yields relative intensity.</p>",
+  "other": {
+   "A": "<p>The spiral lives in amplitude space, not physical space.</p>",
+   "C": "<p>Real screen edges need not be spiral shaped.</p>",
+   "D": "<p>It is not a spectrum relation.</p>"
+  }
+ },
+ "MCQ-38": {
+  "answer": "D",
+  "page": 15,
+  "why": "<p><i>|E<sub>free</sub>/2|<sup>2</sup>=I<sub>free</sub>/4</i>.</p><p><b>Diagnostic note.</b> The one-quarter result is for an ideal coherent half-plane exactly at the geometric edge.</p>",
+  "other": {
+   "A": "<p>This linearly maps amplitude to intensity.</p>",
+   "B": "<p>Blocking cannot double intensity by the stated half-amplitude condition.</p>",
+   "C": "<p>It squares and then introduces an extra factor of two.</p>"
+  }
+ },
+ "MCQ-39": {
+  "answer": "A",
+  "page": 15,
+  "why": "<p>A full aperture may contain out-of-phase contributions; blocking some can increase the remaining resultant locally.</p><p><b>Diagnostic note.</b> Local overshoot is compatible with reduced total transmitted power.</p>",
+  "other": {
+   "B": "<p>Passive diffraction redistributes energy and does not create it.</p>",
+   "C": "<p>Vacuum propagation speed is unchanged beside the edge.</p>",
+   "D": "<p>Intensity is nonnegative; complex amplitude carries sign and phase.</p>"
+  }
+ },
+ "MCQ-40": {
+  "answer": "B",
+  "page": 15,
+  "why": "<p>Small <i>a<sup>2</sup>/(λ s)</i> means quadratic phase across the aperture is small enough for far-field treatment.</p><p><b>Diagnostic note.</b> Source distance and lenses can modify the exact regime test, so the number is a guide with stated geometry.</p>",
+  "other": {
+   "A": "<p>Large, not small, Fresnel number signals strong near-field structure for this simple comparison.</p>",
+   "C": "<p>Fraunhofer diffraction is still wave behavior, not the elimination of diffraction.</p>",
+   "D": "<p>Total internal reflection concerns refractive-index boundaries.</p>"
+  }
+ },
+ "MCQ-41": {
+  "answer": "B",
+  "page": 15,
+  "why": "<p>Ideal complementary aperture and obstacle fields add to the unobstructed field, relating their patterns.</p><p><b>Diagnostic note.</b> Babinet's principle helps explain why a disk and matching hole share related nonforward diffraction.</p>",
+  "other": {
+   "A": "<p>That is order overlap, not complementarity.</p>",
+   "C": "<p>Phase and group velocity involve dispersion.</p>",
+   "D": "<p>Detector incoherence is unrelated.</p>"
+  }
+ },
+ "MCQ-42": {
+  "answer": "D",
+  "page": 16,
+  "why": "<p>Differentiating twice gives <i>(iω)<sup>2</sup>x<sub>0</sub>e<sup>iω t</sup>=-ω<sup>2</sup>x<sub>0</sub>e<sup>iω t</sup></i>.</p><p><b>Diagnostic note.</b> Acceleration is opposite displacement for simple harmonic motion.</p>",
+  "other": {
+   "A": "<p>This is velocity, the first derivative.</p>",
+   "B": "<p>The second derivative introduces a negative sign because <i>i<sup>2</sup>=-1</i>.</p>",
+   "C": "<p>Integration would not produce this form for acceleration.</p>"
+  }
+ },
+ "MCQ-43": {
+  "answer": "A",
+  "page": 16,
+  "why": "<p>Differentiating <i>r<sup>2</sup>=z<sup>2</sup>+ρ<sup>2</sup></i> at fixed <i>z</i> gives <i>r dr=ρ dρ</i>.</p><p><b>Diagnostic note.</b> The substitution cancels the <i>1/r</i> point-field factor inside the ring integral.</p>",
+  "other": {
+   "B": "<p><i>z</i> is held fixed while integrating over the sheet radius.</p>",
+   "C": "<p>It introduces a zero differential <i>dz</i>.</p>",
+   "D": "<p>Radial distance obeys a square-root relation, not a linear sum.</p>"
+  }
+ },
+ "MCQ-44": {
+  "answer": "D",
+  "page": 16,
+  "why": "<p>Its endpoint rotates forever, so the usual improper integral lacks a limit.</p><p><b>Diagnostic note.</b> A taper <i>e<sup>−ε r</sup></i>, finite aperture, or outgoing-wave prescription selects the physical value.</p>",
+  "other": {
+   "A": "<p>Units do not cause convergence failure.</p>",
+   "B": "<p>The lower limit <i>z</i> is positive.</p>",
+   "C": "<p><i>|e<sup>−ikr</sup>|=1</i>; it neither grows nor decays.</p>"
+  }
+ },
+ "MCQ-45": {
+  "answer": "B",
+  "page": 16,
+  "why": "<p><i>E=-K(t-z/c)/(2ε<sub>0</sub>c)</i>, with <i>K=η qv</i>.</p><p><b>Diagnostic note.</b> The retarded argument preserves propagation delay even though magnitude is distance independent.</p>",
+  "other": {
+   "A": "<p>The ideal infinite-sheet result has no <i>1/z<sup>2</sup></i> amplitude decay.</p>",
+   "C": "<p>Field is linear in source current in this regime and retains phase.</p>",
+   "D": "<p>It does not grow with observation distance.</p>"
+  }
+ },
+ "MCQ-46": {
+  "answer": "B",
+  "page": 17,
+  "why": "<p>Infinite translational symmetry supplies ever more coherent source area, and phase cancellation organizes a plane wave.</p><p><b>Diagnostic note.</b> A finite sheet eventually behaves like a localized aperture and does spread.</p>",
+  "other": {
+   "A": "<p>Vacuum wave speed remains <i>c</i>.</p>",
+   "C": "<p>Each charge still has the ordinary radiation field; the sum changes overall geometry.</p>",
+   "D": "<p>Plane waves carry energy flux.</p>"
+  }
+ },
+ "MCQ-47": {
+  "answer": "D",
+  "page": 17,
+  "why": "<p>Physical tapering or an <i>ε→0<sup>+</sup></i> convergence factor removes the indefinite endpoint.</p><p><b>Diagnostic note.</b> State the prescription rather than treating the shorthand as algebra.</p>",
+  "other": {
+   "A": "<p>An oscillatory exponential has unit magnitude and no ordinary value at an infinite phase.</p>",
+   "B": "<p>No property of infinity as a number is established.</p>",
+   "C": "<p>Frequency remains finite and nonzero.</p>"
+  }
+ },
+ "MCQ-48": {
+  "answer": "A",
+  "page": 17,
+  "why": "<p>Charge per area times velocity has units <i>A m<sup>−1</sup></i>, the surface current entering Maxwell boundary conditions.</p><p><b>Diagnostic note.</b> The sheet field is proportional to <i>K</i>, which gives a compact modern derivation.</p>",
+  "other": {
+   "B": "<p>Gravity is unrelated to the electromagnetic sheet radiation.</p>",
+   "C": "<p>Thermal flux does not represent moving electric charge.</p>",
+   "D": "<p>Magnetic monopole density is neither required nor observed here.</p>"
+  }
+ },
+ "MCQ-49": {
+  "answer": "D",
+  "page": 17,
+  "why": "<p>A localized finite aperture has angular diffraction and its field eventually exhibits geometric spreading.</p><p><b>Diagnostic note.</b> Infinite-sheet and finite-aperture limits cannot be interchanged casually.</p>",
+  "other": {
+   "A": "<p>Exact plane-wave behavior requires effectively infinite translational symmetry; finite size matters.</p>",
+   "B": "<p>Finite accelerated charges can radiate.</p>",
+   "C": "<p>Retardation remains essential for finite objects.</p>"
+  }
+ },
+ "MCQ-50": {
+  "answer": "A",
+  "page": 18,
+  "why": "<p>Geometry determines phase, coherent complex amplitudes are summed, and detection uses squared magnitude.</p><p><b>Diagnostic note.</b> The four-word workflow is geometry, phase, sum, square.</p>",
+  "other": {
+   "B": "<p>Phases are not squared and wavelengths are not additive contributions.</p>",
+   "C": "<p>Adding intensities first destroys coherent cross terms.</p>",
+   "D": "<p>Source geometry is what creates path and phase differences.</p>"
+  }
+ },
+ "FRQ-01": {
+  "page": 22,
+  "why": "<p><b>Model response</b></p><p>(a) The geometric series gives</p><span data-pending=\"1-30A-22-15\"></span><p>(b) The exponential prefactor has unit magnitude, so</p><span data-pending=\"1-30A-22-16\"></span><p>(c) Since <i>sin x≈ x</i>, the ratio tends to <i>N</i>. In-phase fields give amplitude <i>NA</i> and intensity <i>N<sup>2</sup>I<sub>0</sub></i>.</p><p>(d) The nearest numerator zeros are <i>Nφ/2=±π</i>, or <i>φ=±2π/N</i>. High intensity occupies a narrowing directional region and is balanced by cancellation elsewhere; total power depends on angular integration and source drive, not peak alone.</p>",
+  "review": "<p><b>Rubric (12 points).</b> (a) 1 geometric ratio, 1 sine form, 1 overall phase. (b) 1 modulus, 1 correct ratio squared, 1 reference to <i>I<sub>0</sub></i>. (c) 1 limit, 1 amplitude, 1 intensity. (d) 1 zero condition, 1 locations, 1 redistribution explanation. Total: 12.</p><p><b>Acceptable alternatives.</b> A phasor-circle chord derivation earns full credit.</p><p><b>Common errors.</b> Calling every zero-over-zero point a minimum; adding intensities first; claiming peak intensity equals total power.</p>"
+ },
+ "FRQ-02": {
+  "page": 22,
+  "why": "<p><b>Model response</b></p><p>(a) At <i>φ=0</i>, <i>E=8A</i> and <i>I=64I<sub>0</sub></i>.</p><p>(b)</p><span data-pending=\"1-30A-22-17\"></span><p>(c) At <i>φ=π/2</i>, eight phasors advance by quarter-turns and make two complete four-sided loops. Hence <i>E=0</i> and <i>I=0</i>. The sine formula agrees because <i>sin(8φ/2)=sin2π=0</i>.</p><p>(d) With comparable power per oscillator, doubling to <i>16</i> makes the peak amplitude double relative to the eight-source case and peak intensity quadruple, while the phase width to first zero halves. Integrated directional power grows on the scale of source count, not peak square.</p>",
+  "review": "<p><b>Rubric (12 points).</b> (a) 1 amplitude, 1 intensity, 1 comparison. (b) 1 formula, 1 radians, 1 degrees. (c) 1 polygon description, 1 zero amplitude, 1 intensity/formula check. (d) 1 peak scaling, 1 width scaling, 1 power qualification. Total: 12.</p><p><b>Acceptable alternatives.</b> Direct geometric-series evaluation at <i>π/2</i> is acceptable.</p><p><b>Common errors.</b> Reporting <i>8I<sub>0</sub></i> at coherence; using <i>π/8</i> for the first zero; confusing two completed loops with enhancement.</p>"
+ },
+ "FRQ-03": {
+  "page": 23,
+  "why": "<p><b>Model response</b></p><p>(a)</p><span data-pending=\"1-30A-23-18\"></span><p>(b) Set <i>φ=0</i>: <i>sinθ<sub>0</sub>=0.500</i>, so <i>θ<sub>0</sub>=30.0°</i>.</p><p>(c) First zeros satisfy <i>φ=±2π/16=±π/8</i>. Thus <i>sinθ=0.500±0.125</i>. The two nulls are <i>22.0°</i> and <i>38.7°</i>, offsets about <i>-8.0°</i> and <i>+8.7°</i>.</p><p>(d) Half-wavelength sampling prevents adjacent contributors from accumulating enough spatial phase to create most extra propagating aliases within ordinary steering range. Larger spacing can make distinct angles share phase modulo <i>2π</i>, producing grating lobes.</p>",
+  "review": "<p><b>Rubric (12 points).</b> (a) 1 general relation, 1 substitution, 1 simplification. (b) 1 maximum condition, 1 sine, 1 angle. (c) 1 phase offsets, 1 sine values, 1 angles. (d) 1 sampling idea, 1 alias explanation, 1 spacing comparison. Total: 12.</p><p><b>Acceptable alternatives.</b> A numerical array-factor plot can establish part (c).</p><p><b>Common errors.</b> Measuring from the array line instead of normal; omitting drive phase; assuming null offsets are exactly symmetric in angle rather than sine.</p>"
+ },
+ "FRQ-04": {
+  "page": 23,
+  "why": "<p><b>Model response</b></p><p>(a) Array T has a broader main lobe because reducing edge contributions decreases effective aperture width. Array U is narrower.</p><p>(b) T has lower sidelobes. A uniform aperture stops abruptly at its edges, introducing strong high-spatial-frequency content; a smooth taper softens the discontinuity.</p><p>(c) Peak intensity is one angular sample. Total power requires integrating the pattern and accounting for source drive and coupling. A narrow high peak can coexist with deep suppression elsewhere.</p><p>(d) Drive both arrays at the same frequency and calibrated total input. Rotate a far-field detector and plot normalized intensity <i>I/I<sub>max</sub></i> against <i>u=Lsinθ/λ</i>. Compare first-null width, full width at half maximum, and highest sidelobe in decibels while holding length, frequency, polarization, and total power fixed.</p>",
+  "review": "<p><b>Rubric (12 points).</b> (a) 1 each comparison, 1 effective-width reason. (b) 1 sidelobe comparison, 1 edge discontinuity, 1 smooth-taper link. (c) 1 local versus integral, 1 redistribution, 1 source-power caveat. (d) 1 viable scan, 1 normalized axes/metrics, 1 controls. Total: 12.</p><p><b>Acceptable alternatives.</b> A camera focal-plane measurement is valid if it samples the full angular pattern.</p><p><b>Common errors.</b> Claiming taper narrows the main beam; comparing unnormalized input powers; equating peak with total energy.</p>"
+ },
+ "FRQ-05": {
+  "page": 24,
+  "why": "<p><b>Model response</b></p><p>(a)</p><span data-pending=\"1-30A-24-17\"></span><p>(b) <i>d/λ=1.25/0.500=2.50</i>, so nonnegative orders are <i>m=0,1,2</i>.</p><p>(c)</p><span data-pending=\"1-30A-24-18\"></span><p>(d) The periodic array factor locates the orders, but a groove's element factor weights them. Groove blaze/profile, polarization, coating reflectivity or transmission, absorption, and shadowing can change intensity.</p>",
+  "review": "<p><b>Rubric (12 points).</b> (a) 1 reciprocal, 1 conversion, 1 value. (b) 1 bound, 1 ratio, 1 list. (c) 1 each angle, 1 direction/reasonableness. (d) 1 separation of factors, 1 each for two controls. Total: 12.</p><p><b>Acceptable alternatives.</b> Negative symmetric orders may be listed additionally.</p><p><b>Common errors.</b> Multiplying rather than inverting line density; including <i>m=3</i>; assuming equal permitted intensity.</p>"
+ },
+ "FRQ-06": {
+  "page": 24,
+  "why": "<p><b>Model response</b></p><p>(a)</p><span data-pending=\"1-30A-24-19\"></span><p>so <i>θ<sub>out</sub>=30.9°</i>.</p><p>(b) Differentiate at fixed incidence:</p><span data-pending=\"1-30A-25-19\"></span><p>(c) At <i>30.9°</i>, the derivative is about <i>6.47×10<sup>5</sup> rad m<sup>−1</sup></i>. For <i>1.00 nm</i>, <i>Δθ=6.47×10<sup>−4</sup> rad=0.0371°</i>.</p><p>(d) A different signed-angle convention may define incident and outgoing angles on opposite sides as positive, changing the printed algebraic sign. The physical adjacent-groove path difference remains the same when the diagram and signs are consistent.</p>",
+  "review": "<p><b>Rubric (12 points).</b> (a) 1 equation, 1 sine, 1 angle. (b) 1 differentiation, 1 isolation, 1 units. (c) 1 derivative value, 1 multiplication, 1 conversion. (d) 1 convention recognition, 1 diagram/path explanation, 1 physical equivalence. Total: 12.</p><p><b>Acceptable alternatives.</b> Finite recalculation at <i>551 nm</i> is acceptable for part (c).</p><p><b>Common errors.</b> Treating nanometres as metres without conversion; differentiating incidence angle; declaring one sign convention universally wrong.</p>"
+ },
+ "FRQ-07": {
+  "page": 25,
+  "why": "<p><b>Model response</b></p><p>(a) The array factor comes from periodic positions and locates narrow orders. The element factor is the broad directional field of one groove or facet and weights those orders.</p><p>(b) Sawtooth facets direct their strongest single-groove reflection toward a chosen order. Multiplication by the unchanged periodic array factor boosts that order's efficiency while <i>dsinθ=mλ</i> still fixes its location.</p><p>(c) Equal <i>mλ</i> is required. For first-order <i>600 nm</i>, the overlapping second-order wavelength is <i>300 nm</i>.</p><p>(d) Use an order-sorting spectral filter that blocks <i>300 nm</i>, or use a cross-disperser that separates orders in a perpendicular direction. Choosing a different order or detector band is also possible.</p>",
+  "review": "<p><b>Rubric (12 points).</b> (a) 1 each factor, 1 distinction. (b) 1 facet direction, 1 efficiency, 1 unchanged location. (c) 1 equality, 1 algebra, 1 wavelength. (d) 1 each for two methods, 1 explanation. Total: 12.</p><p><b>Acceptable alternatives.</b> A monochromator prefilter or echelle order separation earns credit.</p><p><b>Common errors.</b> Claiming blaze changes groove spacing; choosing <i>1200 nm</i>; treating allowed order as automatically bright.</p>"
+ },
+ "FRQ-08": {
+  "page": 25,
+  "why": "<p><b>Model response</b></p><p>(a) Across the grating, an order-<i>m</i> maximum has about <i>mNλ</i> path difference. The neighboring first zero adds one wavelength: <i>mN(λ+Δλ)=mNλ+λ</i>. Thus <i>mNΔλ=λ</i> and <i>R=mN</i>.</p><p>(b)</p><span data-pending=\"1-30A-26-14\"></span><p>(c) The separation is <i>0.020 nm&gt;0.0167 nm</i>, so it meets the ideal Rayleigh criterion, though only marginally.</p><p>(d) Entrance-slit width, finite detector pixels, aberration, nonuniform illumination, vibration, finite source linewidth, noise, and stray light can worsen the result.</p>",
+  "review": "<p><b>Rubric (12 points).</b> (a) 1 path difference, 1 extra cycle, 1 formula. (b) 1 resolving power, 1 division, 1 unit. (c) 1 separation, 1 comparison, 1 conclusion. (d) 1 point each for three valid effects. Total: 12.</p><p><b>Acceptable alternatives.</b> An angular Rayleigh derivation is equivalent.</p><p><b>Common errors.</b> Using total manufactured lines; omitting order; declaring Rayleigh an absolute guarantee.</p>"
+ },
+ "FRQ-09": {
+  "page": 26,
+  "why": "<p><b>Model response</b></p><p>(a)</p><span data-pending=\"1-30A-26-15\"></span><p>(b)</p><span data-pending=\"1-30A-26-16\"></span><p>(c) For small changes, <i>|Δλ|=λ<sup>2</sup>|Δν|/c</i>:</p><span data-pending=\"1-30A-26-17\"></span><p>(d) A finite delay window has a Fourier transform whose width and sidelobes depend on weighting. Noise and a chosen estimation criterion determine how distinct two frequencies must be. Hence the reciprocal is a scale, not a universal exact boundary.</p>",
+  "review": "<p><b>Rubric (12 points).</b> (a) 1 relation, 1 calculation, 1 unit. (b) 1 reciprocal, 1 value, 1 interpretation. (c) 1 differential relation, 1 substitution, 1 conversion. (d) 1 window shape, 1 noise/criterion, 1 qualification. Total: 12.</p><p><b>Acceptable alternatives.</b> Resolving power <i>L/λ=2.00×10<sup>6</sup></i> gives the same <i>Δλ</i>.</p><p><b>Common errors.</b> Using path in place of time; reversing the reciprocal; reporting <i>0.300 nm</i>.</p>"
+ },
+ "FRQ-10": {
+  "page": 27,
+  "why": "<p><b>Model response</b></p><p>(a)</p><span data-pending=\"1-30A-27-16\"></span><p>Multiplying by <i>206,265</i> gives <i>0.503</i> arcseconds.</p><p>(b)</p><span data-pending=\"1-30A-27-17\"></span><p>(c) The coefficient comes from the first zero of the Bessel-function Airy pattern for a uniformly illuminated circular aperture. Other shapes, tapers, or definitions give different coefficients.</p><p>(d) Edge taper lowers sidelobes but broadens the central lobe. Atmospheric turbulence adds time-dependent phase error and generally worsens ground-based resolution unless corrected.</p>",
+  "review": "<p><b>Rubric (12 points).</b> (a) 1 formula, 1 radians, 1 arcseconds. (b) 1 small-angle setup, 1 value, 1 units. (c) 1 Airy/Bessel origin, 1 uniform-circle assumption, 1 nonuniversality. (d) 1 taper effect, 1 turbulence effect, 1 explanation. Total: 12.</p><p><b>Acceptable alternatives.</b> Exact tangent gives indistinguishable part (b).</p><p><b>Common errors.</b> Using radius instead of diameter; treating arcseconds as degrees; saying taper narrows the beam.</p>"
+ },
+ "FRQ-11": {
+  "page": 27,
+  "why": "<p><b>Model response</b></p><p>(a) A parabola is equidistant from its focus and directrix. Incoming on-axis plane-wave phase is equal at a reference plane, and the reflector's geometry makes reference-plane-to-surface-to-focus path constant. Contributions therefore reach the focus in phase.</p><p>(b)</p><span data-pending=\"1-30A-27-18\"></span><p>(c) Reversing the reciprocal paths, a feed at the focus reflects into an approximately collimated on-axis beam with the same normalized angular pattern as the receive sensitivity.</p><p>(d) The system should be linear and time invariant, and materials/networks reciprocal. Magnetically biased or time-modulated elements can violate this. Surface error, feed misplacement, blockage, or nonuniform illumination degrades the pattern.</p>",
+  "review": "<p><b>Rubric (12 points).</b> (a) 1 parabola property, 1 equal path, 1 phase focus. (b) 1 formula, 1 radians, 1 degrees. (c) 1 reversal, 1 collimation, 1 pattern link. (d) 1 each for two assumptions, 1 degradation source. Total: 12.</p><p><b>Acceptable alternatives.</b> Equal-time reflection reasoning earns full part (a).</p><p><b>Common errors.</b> Claiming the dish removes diffraction; equating reciprocal patterns with equal electronic powers; using radius in place of diameter.</p>"
+ },
+ "FRQ-12": {
+  "page": 28,
+  "why": "<p><b>Model response</b></p><p>(a) The air-to-film reflection is toward higher index and gains <i>π</i>. The film-to-air reflection is toward lower index and gains no elementary reversal. Relative boundary phase is therefore <i>π</i>.</p><p>(b) Constructive reflected phase requires propagation phase plus <i>π</i> equal <i>2π</i> times an integer, giving</p><span data-pending=\"1-30A-28-17\"></span><p>(c)</p><span data-pending=\"1-30A-28-18\"></span><p>For <i>m=0</i>, <i>t=100 nm</i>; for <i>m=1</i>, <i>t=300 nm</i>.</p><p>(d) If the substrate has index above the film, both reflected rays receive <i>π</i>. Their relative reflection phase is zero, so constructive reflection becomes <i>2nt=mλ<sub>0</sub></i>; the smallest nonzero constructive thickness is <i>200 nm</i>.</p>",
+  "review": "<p><b>Rubric (12 points).</b> (a) 1 each boundary, 1 relative count. (b) 1 phase ledger, 1 condition, 1 order range. (c) 1 formula, 1 each value. (d) 1 second reversal, 1 swapped condition, 1 nonzero thickness. Total: 12.</p><p><b>Acceptable alternatives.</b> A complex reflection-coefficient treatment is valid if signs agree.</p><p><b>Common errors.</b> Ignoring boundary phase; using one-way path <i>nt</i>; calling zero thickness a meaningful film layer without qualification.</p>"
+ },
+ "FRQ-13": {
+  "page": 28,
+  "why": "<p><b>Model response</b></p><p>(a) Thickness changes with position, so round-trip propagation phase changes. At positions satisfying successive constructive conditions, the same wavelength is bright, producing fringes.</p><p>(b) For one reversal, bright conditions are <i>2nt=(m+1/2)λ</i>. Adjacent orders differ by</p><span data-pending=\"1-30A-28-19\"></span><p>(c)</p><span data-pending=\"1-30A-29-17\"></span><p>(d) Measure fringe spacing <i>Δ x</i> with a calibrated microscope. For small wedge angle <i>β</i>, <i>β≈Δ t/Δ x</i>. Fit fringe order versus position. A systematic error could be non-normal illumination, inaccurate wavelength, nonuniform index, or magnification calibration; measure incidence angle or calibrate the imaging scale.</p>",
+  "review": "<p><b>Rubric (12 points).</b> (a) 1 thickness gradient, 1 phase change, 1 fringe link. (b) 1 adjacent conditions, 1 subtraction, 1 formula. (c) 1 substitution, 1 value, 1 units. (d) 1 measurement, 1 wedge relation/fit, 1 systematic and mitigation. Total: 12.</p><p><b>Acceptable alternatives.</b> Transmission fringes are acceptable if the phase condition is revised consistently.</p><p><b>Common errors.</b> Using <i>λ/n</i> instead of <i>λ/(2n)</i>; measuring from one fringe without a fit; ignoring viewing angle.</p>"
+ },
+ "FRQ-14": {
+  "page": 29,
+  "why": "<p><b>Model response</b></p><p>(a) From first-order Bragg law,</p><span data-pending=\"1-30A-29-18\"></span><p>(b) Second order requires</p><span data-pending=\"1-30A-29-19\"></span><p>so it is allowed and <i>θ<sub>2</sub>=57.7°</i>.</p><p>(c) <i>θ</i> is measured between beam and lattice planes. The angle between incident and diffracted beams in symmetric geometry is <i>2θ</i>; the first peak here may be reported at <i>50.0°</i>.</p><p>(d) Positions determine lattice spacings. Atoms within a unit cell contribute complex amplitudes to a structure factor, and different bases can share the same lattice. Intensities and phase-retrieval constraints are needed to identify the basis.</p>",
+  "review": "<p><b>Rubric (12 points).</b> (a) 1 law, 1 substitution, 1 result. (b) 1 second-order setup, 1 feasibility, 1 angle. (c) 1 each angle definition, 1 numerical example. (d) 1 lattice/basis distinction, 1 structure factor, 1 intensity/phase need. Total: 12.</p><p><b>Acceptable alternatives.</b> Reciprocal-lattice language is fully acceptable.</p><p><b>Common errors.</b> Using <i>2θ</i> inside Bragg's sine; omitting order two; claiming peak positions uniquely give atom types.</p>"
+ },
+ "FRQ-15": {
+  "page": 29,
+  "why": "<p><b>Model response</b></p><p>(a)</p><span data-pending=\"1-30A-30-13\"></span><p>(b) A Fresnel number of order one means quadratic phase across the aperture matters. A simple far-field linear-phase approximation is not safely justified without a lens arrangement.</p><p>(c)</p><span data-pending=\"1-30A-30-14\"></span><p>using the binomial expansion for <i>|h|&lt;&lt; s</i>.</p><p>(d) Increasing <i>s</i> tenfold lowers <i>N<sub>F</sub></i> to <i>0.10</i>, moving toward Fraunhofer behavior. A physical Fresnel transverse scale <i>√(λ s)</i> grows by <i>√(10)</i>, while its angular scale decreases.</p>",
+  "review": "<p><b>Rubric (12 points).</b> (a) 1 conversions, 1 setup, 1 value. (b) 1 order-one interpretation, 1 quadratic phase, 1 regime conclusion. (c) 1 factorization, 1 expansion, 1 result/condition. (d) 1 new number, 1 regime change, 1 scale change. Total: 12.</p><p><b>Acceptable alternatives.</b> A more complete two-distance Fresnel number is acceptable if geometry is explicitly revised.</p><p><b>Common errors.</b> Using full slit width where prompt defines half-width; saying <i>N<sub>F</sub>=1</i> is deep far field; reversing distance dependence.</p>"
+ },
+ "FRQ-16": {
+  "page": 30,
+  "why": "<p><b>Model response</b></p><p>(a) The Cornu spiral is the complex-plane locus of the cumulative Fresnel integral as an aperture limit moves. The chord between two limit points represents resultant field amplitude from that region.</p><p>(b) At the ideal geometric edge, symmetry leaves half the unobstructed field:</p><span data-pending=\"1-30A-30-15\"></span><p>Therefore</p><span data-pending=\"1-30A-30-16\"></span><p>(c) On the bright side, changing the exposed spiral segment alternately removes constructive and destructive phasors, producing overshoot and fringes around the free intensity. Deeper into the shadow, only a shrinking spiral tail remains and intensity decays.</p><p>(d) Finite source size, finite spectral bandwidth, edge roughness, detector pixel averaging, polarization/vector effects, vibration, or limited coherence can wash out fringes.</p>",
+  "review": "<p><b>Rubric (12 points).</b> (a) 1 complex plane, 1 cumulative integral, 1 chord meaning. (b) 1 half amplitude, 1 square, 1 quarter result. (c) 1 phasor removal, 1 overshoot, 1 shadow decay. (d) 1 point each for three effects. Total: 12.</p><p><b>Acceptable alternatives.</b> Fresnel-integral notation is equivalent to the spiral description.</p><p><b>Common errors.</b> Calling the spiral a light path; reporting half intensity; claiming overshoot creates energy.</p>"
+ },
+ "FRQ-17": {
+  "page": 31,
+  "why": "<p><b>Model response</b></p><p>(a) In ideal scalar diffraction, fields from a screen and its complement add to the unobstructed field at corresponding points, with care in the exact forward direction.</p><p>(b) Edge contributions around a circular disk reach the on-axis point with equal phase by symmetry and add constructively, producing the Poisson-Arago bright spot.</p><p>(c) Half-period Fresnel-zone boundaries are chosen so path from successive boundaries to the observation point increases by <i>λ/2</i>. Adjacent zones therefore tend to contribute opposite phase.</p><p>(d) A zone plate opens alternate zones so the retained contributions arrive approximately in phase at a selected point, creating a diffractive focus. It is strongly chromatic and sends power into multiple orders; efficiency is limited for a simple binary plate.</p>",
+  "review": "<p><b>Rubric (12 points).</b> (a) 1 complementary definition, 1 field sum, 1 qualification. (b) 1 circular symmetry, 1 equal phase, 1 bright spot. (c) 1 boundary condition, 1 phase difference, 1 cancellation. (d) 1 alternating zones, 1 focus, 1 limitation. Total: 12.</p><p><b>Acceptable alternatives.</b> A phasor or path-difference diagram earns credit.</p><p><b>Common errors.</b> Adding complementary intensities; treating the bright spot as a ray through opaque material; claiming a zone plate is achromatic.</p>"
+ },
+ "FRQ-18": {
+  "page": 31,
+  "why": "<p><b>Model response</b></p><p>(a) In the far-axis approximation, one charge contributes</p><span data-pending=\"1-30A-31-19\"></span><p>up to orientation sign and the near-unity transverse projection.</p><p>(b) A ring contains <i>dN=η2πρ dρ</i>. Thus</p><span data-pending=\"1-30A-32-14\"></span><p>(c) From <i>r<sup>2</sup>=z<sup>2</sup>+ρ<sup>2</sup></i>, <i>r dr=ρ dρ</i>, and limits become <i>r=z</i> to infinity:</p><span data-pending=\"1-30A-32-15\"></span><p>(d) With physical regularization,</p><span data-pending=\"1-30A-32-16\"></span><p>Infinite translational symmetry produces a plane wave, so no <i>1/z</i> spreading remains.</p>",
+  "review": "<p><b>Rubric (12 points).</b> (a) 1 acceleration scale, 1 retardation, 1 <i>1/r</i>. (b) 1 ring count, 1 constants, 1 integral. (c) 1 geometry, 1 differential, 1 limits. (d) 1 final field, 1 retarded velocity, 1 symmetry interpretation. Total: 12.</p><p><b>Acceptable alternatives.</b> Maxwell boundary conditions can replace integration if they also establish retardation.</p><p><b>Common errors.</b> Omitting ring area; setting <i>r=z</i> for every charge before integrating; retaining a point-source <i>1/z</i> factor.</p>"
+ },
+ "FRQ-19": {
+  "page": 32,
+  "why": "<p><b>Model response</b></p><p>(a) <i>e<sup>−ikr</sup></i> has constant magnitude and ever-rotating phase. Its antiderivative endpoint therefore has no ordinary limit as <i>r→∞</i>.</p><p>(b) For <i>ε&gt;0</i>,</p><span data-pending=\"1-30A-32-17\"></span><p>Taking <i>ε→0<sup>+</sup></i> gives <i>J=e<sup>−ikz</sup>/(ik)</i>.</p><p>(c) <i>K<sub>x</sub>=η qv<sub>x</sub></i>. Symmetry sends equal plane waves to both sides. With vacuum impedance <i>Z<sub>0</sub>=1/(ε<sub>0</sub>c)</i>, the magnetic-field jump is supplied by <i>K</i>, giving field magnitude <i>|E|=Z<sub>0</sub>|K|/2=|K|/(2ε<sub>0</sub>c)</i>.</p><p>(d) The field depends on <i>t-z/c</i>, so changes propagate causally. A finite sheet lacks translational symmetry, has an aperture pattern, and eventually spreads; the infinite-plane limit cannot be used unchanged.</p>",
+  "review": "<p><b>Rubric (12 points).</b> (a) 1 unit magnitude, 1 rotating endpoint, 1 no-limit conclusion. (b) 1 integral, 1 evaluation, 1 limit. (c) 1 surface current, 1 impedance/symmetry, 1 field magnitude. (d) 1 retarded causality, 1 finite symmetry loss, 1 spreading conclusion. Total: 12.</p><p><b>Acceptable alternatives.</b> A finite tapered sheet limit earns full part (b).</p><p><b>Common errors.</b> Declaring <i>e<sup>−i∞</sup>=0</i> algebraically; omitting factor two; calling distance-independent amplitude superluminal.</p>"
+ },
+ "FRQ-20": {
+  "page": 33,
+  "why": "<p><b>Model response</b></p><p>(a) Measure wavelength and bandwidth, groove density, illuminated width and line count, incidence angle and sign convention, detector distance or focal calibration, entrance-slit width, beam profile, polarization, and groove efficiency/blaze. These determine ideal angle, array width, and <i>R=mN</i>.</p><p>(b) Nonuniform edge illumination, finite source bandwidth, broad entrance slit, groove-position error, aberration, vibration, detector pixels, polarization mismatch, blaze away from the chosen order, absorption, and stray light can broaden or weaken the peak.</p><p>(c) Vary illuminated width with masks while keeping groove profile, wavelength, incidence, and input power fixed. Plot normalized angular width against <i>1/N</i>; an array-width effect should scale linearly. Separately measure integrated efficiency of each order versus wavelength at fixed <i>N</i>. Width scaling with <i>1/N</i> but stable relative efficiency identifies array factor; wavelength/order-dependent power identifies element factor.</p><p>(d) Fit the full pattern with stated uncertainties and examine residuals, for example requiring reduced chi-square near one and no structured residual beyond a predeclared threshold. If measured illumination is tapered, replace equal weights with measured <i>w<sub>s</sub></i> in <i>E=Σ w<sub>s</sub>e<sup>isφ</sup></i> and revalidate on independent data.</p>",
+  "review": "<p><b>Rubric (12 points).</b> (a) 1 geometry, 1 aperture, 1 source/detector measurements. (b) 1 point for at least two credible causes, 1 point for at least four total causes, and 1 point for spanning both broadening/width and weakening/efficiency mechanisms. (c) 1 width experiment, 1 axes/scaling, 1 efficiency separation. (d) 1 quantitative criterion, 1 residual/independent check, 1 weighted-array refinement. Total: 12.</p><p><b>Acceptable alternatives.</b> Likelihood or cross-validation criteria are acceptable when quantitatively defined.</p><p><b>Common errors.</b> Calling any nonideal peak a failure of superposition; changing several variables at once; fitting weights to the same data without validation.</p>"
+ }
+});

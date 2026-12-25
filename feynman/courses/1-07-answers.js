@@ -1,0 +1,602 @@
+Feynman.add('1-07', 'answers', {
+ "MCQ-01": {
+  "answer": "B",
+  "page": 3,
+  "why": "<p>Long-term, high-precision positional measurements gave Kepler data capable of discriminating between orbital models.</p>",
+  "other": {
+   "A": "<p>Tycho did not derive Newton's force law; his contribution in this chain was observational.</p>",
+   "C": "<p>A torsion-balance laboratory measurement is associated with Cavendish, much later.</p>",
+   "D": "<p>Kepler's analysis displaced exact circular motion with ellipses.</p>"
+  }
+ },
+ "MCQ-02": {
+  "answer": "D",
+  "page": 3,
+  "why": "<p>This is Kepler's first law in the approximation that the Sun dominates the system mass.</p>",
+  "other": {
+   "A": "<p>The Sun occupies a focus, not generally the ellipse's center.</p>",
+   "B": "<p>Distance and speed both vary in an eccentric orbit.</p>",
+   "C": "<p>A focus lies inside the ellipse along the major axis, not at an endpoint.</p>"
+  }
+ },
+ "MCQ-03": {
+  "answer": "A",
+  "page": 3,
+  "why": "<p><i>a=(r<sub>p</sub>+r<sub>a</sub>)/2=5.0 AU</i>, and <i>e=(r<sub>a</sub>−r<sub>p</sub>)/(r<sub>a+rp</sub>)=6/10=0.60</i>.</p>",
+  "other": {
+   "B": "<p>The semimajor axis is half the sum, not the difference or an offset sum.</p>",
+   "C": "<p>It has the right <i>a</i> but halves the correct eccentricity.</p>",
+   "D": "<p><i>10 AU</i> is the full sum of the apsidal distances, equal to the major-axis length <i>2a</i>, not <i>a</i>.</p>"
+  }
+ },
+ "MCQ-04": {
+  "answer": "C",
+  "page": 4,
+  "why": "<p>Equal areas in equal times is precisely Kepler's second law.</p>",
+  "other": {
+   "A": "<p>Near periapsis, the planet traverses a longer arc during the same time.</p>",
+   "B": "<p>Equal sector angles would not generally give equal areas when radii differ.</p>",
+   "D": "<p>Average speed is greater in the near-Sun interval.</p>"
+  }
+ },
+ "MCQ-05": {
+  "answer": "B",
+  "page": 4,
+  "why": "<p>Since <b><i>τ</i></b><i>=</i><b><i>r</i></b><i>×</i><b><i>F</i></b><i>=0</i>, angular momentum <i>L</i> is conserved, and <i>dA/dt=L/(2m)</i>.</p>",
+  "other": {
+   "A": "<p>A central force can do work when motion has a radial component.</p>",
+   "C": "<p>Speed generally varies in an eccentric central-force orbit.</p>",
+   "D": "<p>Central forces permit many trajectories; circular motion is a special case.</p>"
+  }
+ },
+ "MCQ-06": {
+  "answer": "A",
+  "page": 4,
+  "why": "<p><i>T<sub>Y</sub>/T<sub>X</sub>=(a<sub>Y</sub>/a<sub>X</sub>)<sup>3/2</sup>=4<sup>3/2</sup>=8</i>.</p>",
+  "other": {
+   "B": "<p>This would follow from a linear period-radius relation, not Kepler's law.</p>",
+   "C": "<p>This is <i>√(4)</i>, omitting the cubic dependence inside the square root.</p>",
+   "D": "<p>This squares the semimajor-axis ratio rather than raising it to <i>3/2</i>.</p>"
+  }
+ },
+ "MCQ-07": {
+  "answer": "D",
+  "page": 4,
+  "why": "<p>Constant areal velocity means conserved angular momentum, consistent with zero torque and a central force.</p>",
+  "other": {
+   "A": "<p>An area law holds for other central-force trajectories, not only ellipses.</p>",
+   "B": "<p>The area law determines zero torque and radial direction, not the radial magnitude's functional form.</p>",
+   "C": "<p>Hyperbolic escape motion under gravity also obeys the area law and has positive total energy.</p>"
+  }
+ },
+ "MCQ-08": {
+  "answer": "C",
+  "page": 4,
+  "why": "<p>Direction changes continuously, giving <i>a<sub>c</sub>=v<sup>2</sup>/r</i> toward the center.</p>",
+  "other": {
+   "A": "<p>Constant speed does not imply constant velocity; direction matters.</p>",
+   "B": "<p>A tangential net force would change the speed. Circular centripetal force is inward.</p>",
+   "D": "<p>No real outward force cancels gravity in an inertial frame; gravity is the nonzero net force.</p>"
+  }
+ },
+ "MCQ-09": {
+  "answer": "A",
+  "page": 4,
+  "why": "<p>Substitution gives <i>a<sub>c</sub>∝ r/r<sup>3</sup>=1/r<sup>2</sup></i>.</p>",
+  "other": {
+   "B": "<p>This reverses the observed weakening with distance.</p>",
+   "C": "<p><i>1/r<sup>3</sup></i> is the leading scaling of a tidal gradient, not the central acceleration.</p>",
+   "D": "<p>The third law makes acceleration distance-dependent.</p>"
+  }
+ },
+ "MCQ-10": {
+  "answer": "B",
+  "page": 5,
+  "why": "<p><i>F'/F=(r/3r)<sup>2</sup>=1/9</i>.</p>",
+  "other": {
+   "A": "<p>Gravity weakens, rather than strengthens, with increased separation.</p>",
+   "C": "<p>That would be an inverse-first-power law.</p>",
+   "D": "<p>That would be inverse-cube.</p>"
+  }
+ },
+ "MCQ-11": {
+  "answer": "C",
+  "page": 5,
+  "why": "<p>Each force is proportional to source mass, so the <i>4M</i> contribution has four times the magnitude.</p>",
+  "other": {
+   "A": "<p>The equal center-to-center distances remove any distance advantage for <i>M</i>.</p>",
+   "B": "<p>Equal distances do not cancel unequal source masses.</p>",
+   "D": "<p>Each attraction lies along the same line; their vector difference is collinear.</p>"
+  }
+ },
+ "MCQ-12": {
+  "answer": "D",
+  "page": 5,
+  "why": "<p>This is the exterior part of the shell theorem and justifies treating spherical planets as central point masses externally.</p>",
+  "other": {
+   "A": "<p>Zero interior field requires a uniform spherical shell, not an arbitrary hollow shape.</p>",
+   "B": "<p>The point-mass exterior result requires spherical symmetry.</p>",
+   "C": "<p>Inside a uniform solid sphere, <i>g∝ r</i>, reaching zero at the center.</p>"
+  }
+ },
+ "MCQ-13": {
+  "answer": "B",
+  "page": 5,
+  "why": "<p>Gravity makes the Moon depart inward from its instantaneous inertial tangent at every moment.</p>",
+  "other": {
+   "A": "<p>In an ideal orbit no periodic mechanism restores altitude after a literal cumulative drop.</p>",
+   "C": "<p>Orbital speed never falls to zero in a bound nondegenerate orbit.</p>",
+   "D": "<p>Earth's expansion is neither needed nor observed.</p>"
+  }
+ },
+ "MCQ-14": {
+  "answer": "C",
+  "page": 5,
+  "why": "<p><i>v'/v=√(R/(4R))=1/2</i>.</p>",
+  "other": {
+   "A": "<p>A larger radius at fixed mass gives a lower speed.</p>",
+   "B": "<p>Speed scales as <i>R<sup>−1/2</sup></i>, not <i>R<sup>−1</sup></i>.</p>",
+   "D": "<p>The orbital radius appears explicitly in the denominator under the square root.</p>"
+  }
+ },
+ "MCQ-15": {
+  "answer": "A",
+  "page": 5,
+  "why": "<p>Equating gravity to centripetal force cancels satellite mass: <i>v=√(GM/r)</i> and <i>a=GM/r<sup>2</sup></i>.</p>",
+  "other": {
+   "B": "<p>Although gravitational force triples, inertia triples too; speed does not.</p>",
+   "C": "<p>Acceleration is independent of the test mass.</p>",
+   "D": "<p>Neither proposed scaling follows from the cancellation of <i>m</i>.</p>"
+  }
+ },
+ "MCQ-16": {
+  "answer": "D",
+  "page": 6,
+  "why": "<p><i>T'/T=(9)<sup>3/2</sup>=(√(9))<sup>3</sup>=27</i>.</p>",
+  "other": {
+   "A": "<p>This uses <i>T∝√(r)</i>.</p>",
+   "B": "<p>This assumes <i>T∝ r</i>.</p>",
+   "C": "<p>There is no factor of <i>2</i> in the scaling ratio.</p>"
+  }
+ },
+ "MCQ-17": {
+  "answer": "C",
+  "page": 6,
+  "why": "<p>Differentiating <i>GM/R<sup>2</sup></i> gives a magnitude <i>2GM/R<sup>3</sup></i>, then multiply by size <i>d</i>.</p>",
+  "other": {
+   "A": "<p>This has the central field's <i>1/R<sup>2</sup></i> denominator but misses the additional spatial derivative.</p>",
+   "B": "<p>A larger body samples a larger field difference, not a smaller one.</p>",
+   "D": "<p>The leading small-body result is linear in <i>d</i> and inverse-cube in <i>R</i>.</p>"
+  }
+ },
+ "MCQ-18": {
+  "answer": "A",
+  "page": 6,
+  "why": "<p>Subtracting the acceleration of Earth's center leaves outward relative accelerations on both near and far sides.</p>",
+  "other": {
+   "B": "<p>The Moon attracts solid Earth and ocean alike; differing mobility affects the response, not whether force exists.</p>",
+   "C": "<p>The Sun also produces tides, but the opposite lunar bulge follows from the Moon's gradient.</p>",
+   "D": "<p>Rotation influences real tides but does not uniquely create the two bulges in this explanation.</p>"
+  }
+ },
+ "MCQ-19": {
+  "answer": "D",
+  "page": 6,
+  "why": "<p>Because Earth is much more massive, the barycenter lies inside Earth, roughly <i>4670 km</i> from its center.</p>",
+  "other": {
+   "A": "<p>Earth's center accelerates and moves around the barycenter.</p>",
+   "B": "<p>The midpoint is the barycenter only for equal masses.</p>",
+   "C": "<p>For two point masses, the barycenter lies on their connecting line.</p>"
+  }
+ },
+ "MCQ-20": {
+  "answer": "B",
+  "page": 6,
+  "why": "<p>Rearranging <i>g=GM<sub>⊕</sub>/R<sub>⊕</sub><sup>2</sup></i> gives <i>M<sub>⊕</sub>=gR<sub>⊕</sub><sup>2</sup>/G</i>.</p>",
+  "other": {
+   "A": "<p>Its dimensions are not mass and the radius dependence is inverted.</p>",
+   "C": "<p>This is the reciprocal dependence on <i>G</i> and <i>g</i>.</p>",
+   "D": "<p>It omits one factor of radius.</p>"
+  }
+ },
+ "MCQ-21": {
+  "answer": "B",
+  "page": 6,
+  "why": "<p>The exact two-body period relation gives the system's total mass from <i>a</i>, <i>T</i>, and <i>G</i>.</p>",
+  "other": {
+   "A": "<p>The relative orbit depends on the sum, not the difference.</p>",
+   "C": "<p>A mass ratio or barycentric orbital sizes is additionally required for individual masses.</p>",
+   "D": "<p>Orbital point-mass dynamics do not determine physical radii.</p>"
+  }
+ },
+ "MCQ-22": {
+  "answer": "C",
+  "page": 7,
+  "why": "<p>Greater observer-Jupiter distance lengthens the time for eclipse information to reach Earth.</p>",
+  "other": {
+   "A": "<p>Jupiter's mass did not need to vary annually.</p>",
+   "B": "<p>The apparent timing residual had a propagation explanation, not a gravity failure.</p>",
+   "D": "<p>No changing <i>G</i> is needed, and the pattern follows observer geometry.</p>"
+  }
+ },
+ "MCQ-23": {
+  "answer": "D",
+  "page": 7,
+  "why": "<p>The analysis turned unexplained motion into a predicted location for an unseen source.</p>",
+  "other": {
+   "A": "<p>Residuals can have many causes; a new planet must make discriminating predictions.</p>",
+   "B": "<p>The successful perturbation explanation reinforced Newtonian dynamics within the Solar System.</p>",
+   "C": "<p>Perturbations are precisely why real paths differ from fixed ellipses.</p>"
+  }
+ },
+ "MCQ-24": {
+  "answer": "A",
+  "page": 7,
+  "why": "<p>Projecting a tilted three-dimensional ellipse onto the sky yields an ellipse but does not preserve the apparent location of the physical focus.</p>",
+  "other": {
+   "B": "<p>Newtonian two-body motion places the force center at a focus of the relative orbit, not generally the center.</p>",
+   "C": "<p>Every finite-mass binary has a center of mass.</p>",
+   "D": "<p>Finite light speed affects timing but is not the basic projection effect here.</p>"
+  }
+ },
+ "MCQ-25": {
+  "answer": "C",
+  "page": 7,
+  "why": "<p>Self-gravity and material flow drive large bodies toward hydrostatic equipotential surfaces; slow rotation leaves them nearly spherical.</p>",
+  "other": {
+   "A": "<p>The area law constrains motion, not arbitrary material shape.</p>",
+   "B": "<p>Electromagnetism supplies material forces but does not universally impose spherical astronomical shape.</p>",
+   "D": "<p>Rotating bodies are allowed and tend to develop equatorial bulges.</p>"
+  }
+ },
+ "MCQ-26": {
+  "answer": "B",
+  "page": 7,
+  "why": "<p>Additional masses, oblateness, tides, radiation, and relativity alter ideal two-body elements.</p>",
+  "other": {
+   "A": "<p>Keplerian conics are planar within three-dimensional space because angular momentum fixes an orbital plane.</p>",
+   "C": "<p>Gravity is weaker at apoapsis but does not switch off.</p>",
+   "D": "<p>Angular momentum ideas continue to apply, although a planet's torque about one chosen body may no longer be exactly zero.</p>"
+  }
+ },
+ "MCQ-27": {
+  "answer": "A",
+  "page": 8,
+  "why": "<p>Source-mass attraction produces torque, measured through the fiber's tiny angular deflection or changed oscillation.</p>",
+  "other": {
+   "B": "<p>The balance converts an extremely small horizontal force to a measurable twist; no large fall occurs.</p>",
+   "C": "<p>Charge is a contaminating systematic, not the signal.</p>",
+   "D": "<p>The experiment measures mechanical torque, not light speed.</p>"
+  }
+ },
+ "MCQ-28": {
+  "answer": "D",
+  "page": 8,
+  "why": "<p>Reversal changes the sign of the gravitational torque while many fixed offsets do not change, enabling a differential measurement.</p>",
+  "other": {
+   "A": "<p>Added charge increases electrostatic contamination.</p>",
+   "B": "<p>A single configuration cannot reliably distinguish gravitational deflection from a fixed zero offset.</p>",
+   "C": "<p>Air currents and vibration would increase noise and bias.</p>"
+  }
+ },
+ "MCQ-29": {
+  "answer": "B",
+  "page": 8,
+  "why": "<p><i>[G]=(kg m s<sup>−2</sup>)m<sup>2</sup>/kg<sup>2</sup>=m<sup>3</sup> kg<sup>−1</sup> s<sup>−2</sup></i>.</p>",
+  "other": {
+   "A": "<p>One can see it is missing two powers of length by solving <i>G=Fr<sup>2</sup>/(m<sub>1m2</sub>)</i>.</p>",
+   "C": "<p>Both mass and time powers are inconsistent with the force law.</p>",
+   "D": "<p>The mass power must be <i>kg<sup>−1</sup></i>, not <i>kg</i>.</p>"
+  }
+ },
+ "MCQ-30": {
+  "answer": "D",
+  "page": 8,
+  "why": "<p>This is the 2022 CODATA recommended value and uncertainty; its relative uncertainty is about <i>2.2×10<sup>−5</sup></i>.</p>",
+  "other": {
+   "A": "<p>Unlike <i>c</i>, <i>h</i>, and the elementary charge <i>e</i>, <i>G</i> is experimentally determined rather than exact in the SI.</p>",
+   "B": "<p>Precision measurements of <i>G</i> show notable scatter and do not agree to twelve digits.</p>",
+   "C": "<p><i>9.81 m s<sup>−2</sup></i> is an approximate local <i>g</i>, with different units and meaning.</p>"
+  }
+ },
+ "MCQ-31": {
+  "answer": "C",
+  "page": 8,
+  "why": "<p>Cavendish titled and framed the work as experiments to determine Earth's density; modern algebra translates it into a value related to <i>G</i>.</p>",
+  "other": {
+   "A": "<p>The apparatus measured a static attraction, not propagation speed.</p>",
+   "B": "<p>Mercury's relativistic anomaly is astronomical and much later.</p>",
+   "D": "<p>Electron measurements belong to later atomic physics.</p>"
+  }
+ },
+ "MCQ-32": {
+  "answer": "A",
+  "page": 9,
+  "why": "<p><i>F=G(2.0)(2.0)/(0.50)<sup>2</sup>=16G=1.07×10<sup>−9</sup> N</i>.</p>",
+  "other": {
+   "B": "<p>This is half the correct value, typically from mishandling the two masses.</p>",
+   "C": "<p>This is one quarter of the result and effectively omits the <i>1/(0.50)<sup>2</sup>=4</i> factor.</p>",
+   "D": "<p>This is ten times too large.</p>"
+  }
+ },
+ "MCQ-33": {
+  "answer": "A",
+  "page": 9,
+  "why": "<p>Motion through the hypothetical flux produces an anisotropic impact rate, hence unobserved drag and energy deposition.</p>",
+  "other": {
+   "B": "<p>Shadowing can be arranged to imitate attraction; the fatal issue is its other predictions.</p>",
+   "C": "<p>The solid angle of the blocker can supply an approximate inverse-square dependence.</p>",
+   "D": "<p>The mechanism has many additional consequences, which is precisely how it can be tested and rejected.</p>"
+  }
+ },
+ "MCQ-34": {
+  "answer": "B",
+  "page": 9,
+  "why": "<p>Both point laws contain <i>1/r<sup>2</sup></i>; electric interaction permits attraction or repulsion and exceeds electron-electron gravity by about <i>4.17×10<sup>42</sup></i>.</p>",
+  "other": {
+   "A": "<p>Positive and negative electric charges exist, but ordinary negative mass has not been observed.</p>",
+   "C": "<p>Electric influence can be screened through charge rearrangement; gravity cannot be conventionally shielded.</p>",
+   "D": "<p>Their elementary-particle strengths differ enormously.</p>"
+  }
+ },
+ "MCQ-35": {
+  "answer": "A",
+  "page": 9,
+  "why": "<p>Dividing <i>k<sub>e</sub> e<sup>2</sup>/r<sup>2</sup></i> by <i>Gm<sub>e</sub><sup>2</sup>/r<sup>2</sup></i> cancels <i>r<sup>2</sup></i>.</p>",
+  "other": {
+   "B": "<p>Rest mass does not scale with separation in this comparison.</p>",
+   "C": "<p>Coulomb force depends on <i>1/r<sup>2</sup></i>.</p>",
+   "D": "<p>Electron gravity is nonzero in the model, merely extraordinarily small.</p>"
+  }
+ },
+ "MCQ-36": {
+  "answer": "C",
+  "page": 9,
+  "why": "<p><i>η≈0</i> means the measured differential acceleration is consistent with zero at the stated uncertainty.</p>",
+  "other": {
+   "A": "<p>The bodies can share the same nonzero acceleration.</p>",
+   "B": "<p>Gravity need not be shielded; the test compares responses within a common field.</p>",
+   "D": "<p>Inertia is essential to relating force to acceleration.</p>"
+  }
+ },
+ "MCQ-37": {
+  "answer": "D",
+  "page": 9,
+  "why": "<p>Shared free fall removes most contact support force, which is what a scale and the body interpret as apparent weight.</p>",
+  "other": {
+   "A": "<p>Gravity in low orbit remains a large fraction of surface gravity.</p>",
+   "B": "<p>In an inertial frame, gravity supplies the inward net force; there is no canceling physical outward force.</p>",
+   "C": "<p>The astronaut's mass does not vanish.</p>"
+  }
+ },
+ "MCQ-38": {
+  "answer": "A",
+  "page": 10,
+  "why": "<p><i>G</i> is a universal coupling; <i>g=GM/r<sup>2</sup></i> depends on source, location, and frame effects such as rotation.</p>",
+  "other": {
+   "B": "<p>It reverses the meanings.</p>",
+   "C": "<p><i>G</i> is about <i>6.67×10<sup>−11</sup></i> in its own SI units, while local <i>g</i> varies.</p>",
+   "D": "<p><i>g</i> has acceleration units; <i>G</i> has <i>m<sup>3</sup> kg<sup>−1</sup> s<sup>−2</sup></i>.</p>"
+  }
+ },
+ "MCQ-39": {
+  "answer": "B",
+  "page": 10,
+  "why": "<p>General relativity reduces to Newtonian behavior in weak, slowly changing fields for slow bodies, with small corrections.</p>",
+  "other": {
+   "A": "<p>A limiting theory can remain extremely accurate in its domain.</p>",
+   "C": "<p>Light and gravitational-wave propagation require relativistic treatment.</p>",
+   "D": "<p>Relativity changes the conceptual and mathematical structure, not merely the value of a constant.</p>"
+  }
+ },
+ "MCQ-40": {
+  "answer": "D",
+  "page": 10,
+  "why": "<p>If field changes were felt everywhere instantly, controllable signals could exceed <i>c</i>, conflicting with relativity.</p>",
+  "other": {
+   "A": "<p>Instantaneous Newtonian gravity readily permits circular orbits.</p>",
+   "B": "<p>Static Newtonian systems can conserve a defined mechanical energy.</p>",
+   "C": "<p>The law predicts stellar attraction.</p>"
+  }
+ },
+ "MCQ-41": {
+  "answer": "A",
+  "page": 10,
+  "why": "<p>Light travels along null geodesics; a massive body's spacetime curvature changes those paths.</p>",
+  "other": {
+   "B": "<p>Photons remain particles with zero rest mass.</p>",
+   "C": "<p>Plasma refraction can affect radio observations but is wavelength-dependent and is not the general-relativistic cause.</p>",
+   "D": "<p>No charging of photons is involved.</p>"
+  }
+ },
+ "MCQ-42": {
+  "answer": "C",
+  "page": 10,
+  "why": "<p>General relativity supplies the additional perihelion advance that remained after the main Newtonian perturbations were modeled.</p>",
+  "other": {
+   "A": "<p>Rotation is not the relativistic residual at issue.</p>",
+   "B": "<p>The Moon's existence is well within Newtonian gravity.</p>",
+   "D": "<p>Mars's moons do not constitute this precision relativistic test.</p>"
+  }
+ },
+ "MCQ-43": {
+  "answer": "D",
+  "page": 11,
+  "why": "<p><i>Δ f/f≈ΔΦ/c<sup>2</sup>≈ gh/c<sup>2</sup></i>; higher gravitational potential corresponds to a faster clock rate.</p>",
+  "other": {
+   "A": "<p>It is dimensionally the reciprocal of a small dimensionless shift and has the wrong sign logic.</p>",
+   "B": "<p>It has units of <i>1/m<sup>2</sup></i>, not a dimensionless fraction.</p>",
+   "C": "<p>Division by <i>c</i>, rather than <i>c<sup>2</sup></i>, leaves velocity dimensions.</p>"
+  }
+ },
+ "MCQ-44": {
+  "answer": "B",
+  "page": 11,
+  "why": "<p>The <i>1.7</i>-second arrival difference across about <i>40 Mpc</i>, with source-emission uncertainty, restricts the fractional speed difference to the <i>10<sup>−15</sup></i> scale.</p>",
+  "other": {
+   "A": "<p>The observation supports causal propagation near <i>c</i>, not instantaneous action.</p>",
+   "C": "<p>The intrinsic emission delay can vary from event to event and is not known to be universally <i>1.7</i> seconds.</p>",
+   "D": "<p>Strong-field mergers require general relativity; a static Newtonian law cannot describe their waves.</p>"
+  }
+ },
+ "MCQ-45": {
+  "answer": "C",
+  "page": 11,
+  "why": "<p>The analogy's sag is produced by the very gravitational field it is meant to explain, and time curvature is obscured.</p>",
+  "other": {
+   "A": "<p>A two-dimensional sheet cannot faithfully display four-dimensional spacetime geometry.</p>",
+   "B": "<p>General relativity is formulated intrinsically and does not require a literal external embedding dimension.</p>",
+   "D": "<p>Rolling trajectories on the sheet are often used to suggest orbits, although imperfectly.</p>"
+  }
+ },
+ "MCQ-46": {
+  "answer": "D",
+  "page": 11,
+  "why": "<p>Compact-star fields and precision propagation/timing make spacetime curvature and relativity significant.</p>",
+  "other": {
+   "A": "<p>Slow short-range projectiles are accurately Newtonian at ordinary precision.</p>",
+   "B": "<p>Newton's theory gives an excellent first estimate of the Moon's period.</p>",
+   "C": "<p>A torsion balance is normally analyzed Newtonianly; experimental systematics dominate relativistic corrections.</p>"
+  }
+ },
+ "MCQ-47": {
+  "answer": "B",
+  "page": 11,
+  "why": "<p>Several research programs exist, but there is no decisively verified complete quantum-spacetime theory.</p>",
+  "other": {
+   "A": "<p>Coulomb's law is classical electromagnetism, not quantum gravity.</p>",
+   "C": "<p>Cavendish performed classical weak-field measurements.</p>",
+   "D": "<p>Reconciling gravity with quantum principles is a major consistency problem even though direct quantum-gravity effects are hard to access.</p>"
+  }
+ },
+ "MCQ-48": {
+  "answer": "A",
+  "page": 12,
+  "why": "<p><i>[GM/r]=(m<sup>3</sup> s<sup>−2</sup>)/m=m<sup>2</sup> s<sup>−2</sup></i>; its square root is <i>m s<sup>−1</sup></i>.</p>",
+  "other": {
+   "B": "<p><i>GM/r<sup>2</sup></i> has acceleration units.</p>",
+   "C": "<p>It has units <i>s m<sup>−1</sup></i>, inverse speed.</p>",
+   "D": "<p><i>GMr</i> has units <i>m<sup>4</sup> s<sup>−2</sup></i>, not speed squared.</p>"
+  }
+ },
+ "MCQ-49": {
+  "answer": "D",
+  "page": 12,
+  "why": "<p>Residuals become informative through validation, competing hypotheses, and discriminating predictions-as in light-time corrections or planetary perturbations.</p>",
+  "other": {
+   "A": "<p>Selectively discarding disagreement conceals information and biases the test.</p>",
+   "B": "<p>Previous success does not guarantee universal exactness.</p>",
+   "C": "<p>A cause that cannot yield a new test is not a useful scientific explanation.</p>"
+  }
+ },
+ "MCQ-50": {
+  "answer": "C",
+  "page": 12,
+  "why": "<p><i>v'/v=(4)<sup>−1/2</sup>=1/2</i>, while <i>T'/T=4<sup>3/2</sup>=8</i>.</p>",
+  "other": {
+   "A": "<p>Circular speed decreases with radius, and period grows faster than linearly.</p>",
+   "B": "<p>Speed scales as <i>r<sup>−1/2</sup></i>, giving <i>v/2</i>, not <i>v/4</i>.</p>",
+   "D": "<p>The speed is right, but the period factor should be <i>8</i>, not <i>4</i>.</p>"
+  }
+ },
+ "FRQ-01": {
+  "page": 17,
+  "why": "<p><b>(a)</b> At the apsides,</p><span data-pending=\"1-07A-17-10\"></span><p>Adding and subtracting gives</p><span data-pending=\"1-07A-17-11\"></span><span data-pending=\"1-07A-17-12\"></span><p><b>(b)</b> Relative to Earth around the same star,</p><span data-pending=\"1-07A-17-13\"></span><p>so <i>T=8.00 yr</i>.</p><p><b>(c)</b> At an apsis, <i>r(t)</i> is at an extremum, so radial speed <i>dr/dt=0</i>; the instantaneous velocity is transverse. Constant angular momentum or areal velocity gives</p><span data-pending=\"1-07A-17-14\"></span><p><b>(d)</b> A sky image gives a two-dimensional projection at one or a few times. It does not directly show the three-dimensional relative orbit, its time evolution, or the physical focus. Required analysis includes, for example: time-stamped positions over a substantial orbital arc; correction for the observer's motion and parallax; distance or radial-velocity information; fitting orbital orientation and eccentricity; and verifying that the attracting body occupies the focus of the reconstructed orbit.</p>",
+  "review": "<ul><li><b>(a) 3 points:</b> <i>a=4.00 AU</i> (1); correct eccentricity relation (1); <i>e=0.800</i> (1).</li><li><b>(b) 3 points:</b> invokes <i>T<sup>2</sup>∝ a<sup>3</sup></i> with common central mass (1); substitutes <i>a=4</i> (1); <i>T=8.00 yr</i> (1).</li><li><b>(c) 3 points:</b> explains transverse velocity at apsides (1); uses <i>rv=</i> constant there (1); ratio (9.00) (1).</li><li><b>(d) 3 points:</b> recognizes projection/time-sampling issue (1); names two valid needed observations or analysis steps (1 each).</li></ul><p><b>Acceptable alternatives:</b> Derive <i>e=1-r<sub>p</sub>/a</i>; use <i>v<sub>p</sub>/v<sub>a</sub>=(1+e)/(1-e)</i>.</p><p><b>Common errors:</b> Using <i>a=r<sub>p</sub>+r<sub>a</sub>=8 AU</i>; using <i>T∝ a<sup>3</sup></i>; claiming the geometric center is the focus.</p>"
+ },
+ "FRQ-02": {
+  "page": 18,
+  "why": "<p><b>(a)</b> Since <b><i>F</i></b> is parallel or antiparallel to <b><i>r</i></b>,</p><span data-pending=\"1-07A-18-15\"></span><p>Thus <i>d</i><b><i>L</i></b><i>/dt=</i><b><i>0</i></b>: angular momentum about the center is constant in magnitude and direction.</p><p><b>(b)</b> In a short time <i>dt</i>, the radius vector sweeps an approximately triangular area</p><span data-pending=\"1-07A-18-16\"></span><p>Because <i>L=|</i><b><i>r</i></b><i>× m</i><b><i>v</i></b><i>|=mrv<sub>⊥</sub></i>,</p><span data-pending=\"1-07A-18-17\"></span><p><b>(c)</b> Both positions are apsides, so the velocities are transverse. Therefore</p><span data-pending=\"1-07A-19-12\"></span><p><b>(d)</b> Neither claim follows. Equal areas in equal times establish constant angular momentum and hence zero torque about the chosen center. They do not specify the magnitude <i>f(r)</i>; many central-force laws obey the area law. Nor do they guarantee an ellipse; trajectory shape also depends on the force law and energy. An attractive inverse-square law yields conic sections, with an ellipse only for the bound, negative-energy case.</p>",
+  "review": "<ul><li><b>(a) 3 points:</b> writes torque cross product (1); identifies parallel vectors/zero torque (1); states vector angular-momentum conservation (1).</li><li><b>(b) 3 points:</b> short-time area expression (1); angular momentum relation (1); obtains <i>L/(2m)</i> (1).</li><li><b>(c) 3 points:</b> invokes transverse apsidal velocities (1); equation <i>r<sub>1v1</sub>=r<sub>2v2</sub></i> (1); <i>36 km s<sup>−1</sup></i> (1).</li><li><b>(d) 3 points:</b> rejects inverse-square inference with reason (1); rejects guaranteed ellipse with reason (1); states extra condition such as inverse-square plus bound energy (1).</li></ul><p><b>Acceptable alternatives:</b> A geometric impulse proof of equal areas earns full credit if it explicitly connects zero torque to the result.</p><p><b>Common errors:</b> Saying a central force does no work; treating <i>v<sub>1</sub>=v<sub>2</sub></i>; assuming all central-force paths are circles.</p>"
+ },
+ "FRQ-03": {
+  "page": 19,
+  "why": "<p><b>(a)</b> Circular acceleration is</p><span data-pending=\"1-07A-19-13\"></span><p>Using <i>T<sup>2</sup>=Cr<sup>3</sup></i>,</p><span data-pending=\"1-07A-19-14\"></span><p><b>(b)</b> Newtonian gravitational acceleration due to the star is <i>GM/r<sup>2</sup></i>. Equating coefficients gives</p><span data-pending=\"1-07A-20-14\"></span><p><b>(c)</b> Directly,</p><span data-pending=\"1-07A-20-15\"></span><p><b>(d)</b> Kepler's second law points to zero torque and a force along the radius. The third law, combined with circular acceleration, gives the <i>1/r<sup>2</sup></i> radial scaling. Circularization suppresses the radial speed and makes the algebra simple, but it does not by itself prove the behavior for eccentric orbits. Newton's more complete analysis establishes conic motion under the inverse-square law.</p>",
+  "review": "<ul><li><b>(a) 3 points:</b> correct circular acceleration (1); substitutes third law (1); obtains <i>1/r<sup>2</sup></i> (1).</li><li><b>(b) 3 points:</b> writes <i>GM/r<sup>2</sup></i> (1); equates coefficients (1); correct <i>M</i> expression (1).</li><li><b>(c) 3 points:</b> valid setup (1); powers/units handled correctly (1); <i>1.89×10<sup>30</sup> kg</i> (1).</li><li><b>(d) 3 points:</b> area-law direction (1); third-law scaling (1); valid circular-derivation limitation (1).</li></ul><p><b>Acceptable alternatives:</b> Compute <i>C=3.125×10<sup>−19</sup> s<sup>2</sup> m<sup>−3</sup></i> first, then use part <i>b</i>.</p><p><b>Common errors:</b> Losing the factor <i>4π<sup>2</sup></i>; using force <i>GM/r<sup>2</sup></i> instead of acceleration; claiming the area law fixes the inverse-square magnitude.</p>"
+ },
+ "FRQ-04": {
+  "page": 20,
+  "why": "<p><b>(a)</b> Convert the period:</p><span data-pending=\"1-07A-20-16\"></span><p>Then</p><span data-pending=\"1-07A-20-17\"></span><p><b>(b)</b> Over one second, treating the acceleration as locally constant and normal to the tangent,</p><span data-pending=\"1-07A-21-15\"></span><p><b>(c)</b> The Moon is <i>r<sub>M</sub>/R<sub>⊕</sub>=60.34</i> Earth radii away. Thus</p><span data-pending=\"1-07A-21-16\"></span><p>This is about <i>1.1%</i> below the part <i>a</i> value. The main reason is physical rather than numerical: part <i>a</i> infers the acceleration of the relative Earth-Moon separation, whose exact two-body parameter is <i>G(M<sub>E+MM</sub>)</i>, with the subscripts E and M denoting Earth and Moon, while this surface-<i>g</i> extrapolation contains <i>GM<sub>E</sub></i> alone. The Moon-to-Earth mass ratio is about <i>1.23%</i>, consistent with most of the gap; rounded inputs, noncircularity, and a representative surface <i>g</i> account for the remaining difference.</p><p><b>(d)</b> \"Fall\" is defined relative to the straight tangent that inertia would produce. Gravity turns the Moon's velocity inward so its path lies below that tangent. In a nearly circular orbit, Earth's surface and the radial direction curve correspondingly; the Moon can have inward acceleration while its orbital radius is approximately constant.</p>",
+  "review": "<ul><li><b>(a) 3 points:</b> converts days (1); uses <i>4π<sup>2</sup>r/T<sup>2</sup></i> (1); <i>2.72×10<sup>−3</sup> m s<sup>−2</sup></i> (1).</li><li><b>(b) 3 points:</b> short-time kinematic relation (1); <i>1.36×10<sup>−3</sup> m</i> (1); interprets as tangent departure (1).</li><li><b>(c) 3 points:</b> inverse-square ratio (1); <i>2.69×10<sup>−3</sup> m s<sup>−2</sup></i> (1); meaningful comparison (1).</li><li><b>(d) 3 points:</b> contrasts tangent with curved path (1); explains inward acceleration (1); explains nearly constant distance (1).</li></ul><p><b>Acceptable alternatives:</b> A small-angle circle geometry <i>s≈ x<sup>2</sup>/(2r)</i> using <i>x=vt</i>.</p><p><b>Common errors:</b> Using <i>s=at<sup>2</sup></i> without <i>1/2</i>; treating <i>27.32</i> days as seconds; saying centrifugal force cancels gravity in an inertial frame.</p>"
+ },
+ "FRQ-05": {
+  "page": 21,
+  "why": "<p><b>(a)</b> Gravity supplies centripetal acceleration:</p><span data-pending=\"1-07A-21-17\"></span><p><b>(b)</b></p><span data-pending=\"1-07A-22-15\"></span><p><b>(c)</b> Since <i>v∝ r<sup>−1/2</sup></i>, <i>v<sub>2</sub>=v<sub>1</sub>/2=3.773 km s<sup>−1</sup></i>. Since <i>T∝ r<sup>3/2</sup></i>, <i>T<sub>2</sub>=8T<sub>1</sub>=777.1 min</i>, or about <i>12.95 h</i>.</p><p><b>(d)</b> Both gravitational force and required inertial response are proportional to satellite mass; <i>m</i> cancels from <i>GMm/r<sup>2</sup>=mv<sup>2</sup>/r</i>. Omitted corrections may include atmospheric drag, Earth's equatorial bulge, Earth rotation, other bodies, radiation pressure, or relativistic clock/orbit effects.</p>",
+  "review": "<ul><li><b>(a) 3 points:</b> force/acceleration balance (1); derivation (1); <i>7.55 km s<sup>−1</sup></i> (1).</li><li><b>(b) 3 points:</b> correct period expression (1); <i>5.83×10<sup>3</sup> s</i> (1); <i>97.1 min</i> (1).</li><li><b>(c) 3 points:</b> speed factor and value (1); period factor (1); period value (1).</li><li><b>(d) 3 points:</b> identifies cancellation (1); connects to universal free fall (1); one valid correction (1).</li></ul><p><b>Acceptable alternatives:</b> Use <i>T=2π r/v</i> throughout.</p><p><b>Common errors:</b> Using altitude instead of center-to-center radius; applying the inverse-square factor directly to orbital speed; giving <i>T<sub>2</sub>=4T<sub>1</sub></i>.</p>"
+ },
+ "FRQ-06": {
+  "page": 22,
+  "why": "<p><b>(a)</b> For a small radial displacement <i>d</i>,</p><span data-pending=\"1-07A-22-16\"></span><p>Since <i>dg/dR=-2GM/R<sup>3</sup></i>, the magnitude is</p><span data-pending=\"1-07A-22-17\"></span><p>The far-side difference has the opposite spatial direction relative to the center but comparable leading magnitude.</p><p><b>(b)</b> The common factors <i>2Gd</i> cancel:</p><span data-pending=\"1-07A-23-16\"></span><p>Thus the Moon's tide-generating gradient is about <i>2.2</i> times the Sun's, even though the Sun's total pull is stronger.</p><p><b>(c)</b> Earth's center accelerates toward the Moon. The near side accelerates toward the Moon slightly more than the center, leaving a near-side outward displacement relative to Earth's center. The far side accelerates toward the Moon less than the center, so in the Earth-centered freely falling frame it lags outward on the far side. Hence stretching occurs at both ends of the Earth-Moon line.</p><p><b>(d)</b> Valid effects include ocean-basin geometry, depth, coastlines, resonance, friction, Earth rotation and Coriolis deflection, continents, the solar tide, lunar orbital inclination/eccentricity, and the finite response of solid Earth and ocean.</p>",
+  "review": "<ul><li><b>(a) 3 points:</b> derivative/expansion idea (1); correct derivative (1); final scaling with factor (2) (1).</li><li><b>(b) 3 points:</b> correct ratio structure (1); substitution (1); <i>2.18</i> with interpretation (1).</li><li><b>(c) 3 points:</b> center is freely falling (1); near-side differential (1); far-side differential (1).</li><li><b>(d) 3 points:</b> two distinct valid real-tide complications (1 each); explains that static bulges are a model (1).</li></ul><p><b>Acceptable alternatives:</b> Evaluate <i>GM/(R-d)<sup>2</sup>-GM/R<sup>2</sup></i> and expand <i>(1-d/R)<sup>−2</sup></i>.</p><p><b>Common errors:</b> Comparing <i>M/R<sup>2</sup></i> instead of <i>M/R<sup>3</sup></i>; attributing the far bulge solely to rotation; claiming the Moon does not pull solid Earth.</p>"
+ },
+ "FRQ-07": {
+  "page": 23,
+  "why": "<p><b>(a)</b> Choose the barycenter as origin. With separation <i>d</i>, <i>M<sub>ErE</sub>=M<sub>M</sub>(d-r<sub>E</sub>)</i>, so</p><span data-pending=\"1-07A-23-17\"></span><p><b>(b)</b></p><span data-pending=\"1-07A-23-18\"></span><p>The sum is <i>3.84400×10<sup>8</sup> m=d</i>, as required.</p><p><b>(c)</b> For the relative orbit,</p><span data-pending=\"1-07A-24-13\"></span><p>In the reduced two-body equation, each body accelerates; the relative acceleration equals the sum of their contributions, producing <i>G(M<sub>E+MM</sub>)/r<sup>2</sup></i>.</p><p><b>(d)</b> Earth is not stationary: both bodies continuously fall around the common center of mass. The barycenter lies inside Earth because Earth is much more massive. In an Earth-centered coaccelerating description, subtracting the center's lunar acceleration exposes the tidal gradient: near-side matter accelerates more and far-side matter less, generating two relative bulges.</p>",
+  "review": "<ul><li><b>(a) 3 points:</b> center-of-mass relation (1); correct formula (1); <i>4.67×10<sup>6</sup> m</i> (1).</li><li><b>(b) 3 points:</b> correct formula (1); <i>3.797×10<sup>8</sup> m</i> (1); verifies sum (1).</li><li><b>(c) 3 points:</b> exact equation (1); identifies relative <i>a</i> (1); explains mass sum (1).</li><li><b>(d) 3 points:</b> both orbit barycenter (1); barycenter location/mass reason (1); correct tidal connection (1).</li></ul><p><b>Acceptable alternatives:</b> Compute <i>r<sub>M</sub>=d-r<sub>E</sub></i>.</p><p><b>Common errors:</b> Putting the barycenter halfway; using <i>M<sub>E-MM</sub></i>; confusing Earth radius with Earth-Moon separation.</p>"
+ },
+ "FRQ-08": {
+  "page": 24,
+  "why": "<p><b>(a)</b> Between the masses, the fields oppose. Let <i>x</i> be distance from <i>M</i>:</p><span data-pending=\"1-07A-24-14\"></span><p>Taking positive square roots gives <i>3L-x=2x</i>, hence</p><span data-pending=\"1-07A-24-15\"></span><p><b>(b)</b> The point is unstable along the line. A small displacement to the right makes the <i>4M</i> pull stronger and the <i>M</i> pull weaker, accelerating the particle farther right. A left displacement similarly accelerates farther left.</p><p><b>(c)</b> For a uniform thin spherical shell: <i>1</i> an exterior point feels the same field as if the shell's entire mass were at its center; <i>2</i> every interior point has zero net field.</p><p><b>(d)</b> The enclosed mass at radius <i>r&lt;R</i> is</p><span data-pending=\"1-07A-25-16\"></span><p>By spherical symmetry and the shell result, exterior layers give no net field at <i>r</i>, so</p><span data-pending=\"1-07A-25-17\"></span><p>Inside, <i>g∝ r</i> and reaches zero at the center; outside, <i>g=GM<sub>s</sub>/r<sup>2</sup></i>. Both give <i>GM<sub>s</sub>/R<sup>2</sup></i> at the surface.</p>",
+  "review": "<ul><li><b>(a) 3 points:</b> opposing-field equation (1); correct distance to <i>4M</i> (1); <i>x=L</i> (1).</li><li><b>(b) 3 points:</b> states unstable (1); analyzes a right displacement (1); or symmetric left displacement/clear feedback explanation (1).</li><li><b>(c) 3 points:</b> correct exterior result (1); correct interior result (1); states spherical uniform-shell condition (1).</li><li><b>(d) 3 points:</b> enclosed mass (1); derives <i>GM<sub>sr</sub>/R<sup>3</sup></i> (1); compares inside/outside and continuity (1).</li></ul><p><b>Acceptable alternatives:</b> A graph of the two opposing field magnitudes can justify parts <i>a</i> and <i>b</i>.</p><p><b>Common errors:</b> Using <i>3L+x</i>; cancelling magnitudes without directions; saying all hollow objects have zero interior field.</p>"
+ },
+ "FRQ-09": {
+  "page": 25,
+  "why": "<p><b>(a)</b> Universal gravitation means every planet attracts every other. The dominant star supplies the leading central field, but smaller time-dependent forces change orbital energy and angular momentum relative to the star. The osculating ellipse therefore precesses and changes rather than remaining a fixed two-body ellipse.</p><p><b>(b)</b> A defensible sequence is: <i>1</i> verify observations, time standards, instrument calibration, and orbit fit; <i>2</i> calculate known perturbations and propagation effects; <i>3</i> characterize the residual's pattern and uncertainties; <i>4</i> fit competing causes, with an unseen planet assigned mass/orbit parameters; <i>5</i> generate a new prediction such as sky position and future residuals; and <i>6</i> perform targeted observations. Any four coherent stages earn full credit.</p><p><b>(c)</b> A testable hypothesis has constrained parameters and novel risky predictions: it specifies where and when to observe the source and what subsequent motion should occur. \"Something invisible caused it\" can absorb any outcome and therefore does not discriminate itself from alternatives.</p><p><b>(d)</b> Both cases treated a repeatable residual as information and sought an independently testable missing effect rather than declaring immediate law failure. Uranus's residual was explained by an additional gravitational source-Neptune. Io's timing residual was explained mainly by changing light-travel time as Earth-Jupiter distance changed.</p>",
+  "review": "<ul><li><b>(a) 3 points:</b> invokes all masses attracting (1); additional vector forces (1); explains evolving orbital elements (1).</li><li><b>(b) 3 points:</b> four logically ordered stages (0.75 each, rounded holistically).</li><li><b>(c) 3 points:</b> constrained prediction (1); possible falsification/discrimination (1); contrasts ad hoc flexibility (1).</li><li><b>(d) 3 points:</b> common residual-to-hypothesis logic (1); Neptune gravitational perturbation (1); Rømer propagation delay (1).</li></ul><p><b>Acceptable alternatives:</b> Discuss model comparison or Bayesian prediction, provided it includes independent testability.</p><p><b>Common errors:</b> Saying every anomaly proves new matter; calling a perturbed orbit a violation of gravity; mixing Neptune with Mercury's relativistic residual.</p>"
+ },
+ "FRQ-10": {
+  "page": 26,
+  "why": "<p><b>(a)</b></p><span data-pending=\"1-07A-26-19\"></span><p><b>(b)</b> With instantaneous light, the observer might infer that Io's period or orbital phase systematically speeds up and slows down, perhaps falsely attributing the variation to changing Jovian gravity or an unmodeled perturbation.</p><p><b>(c)</b> A propagation delay predicts both sign and magnitude: when the path grows, observed eclipses arrive later; when it shrinks, they arrive earlier. Repetition with Earth-Jupiter geometry and accumulation over eclipses supports a common orbital clock plus finite signal speed, rather than an arbitrary change in Io.</p><p><b>(d)</b> Real analyses must handle, among other things, accurate planetary ephemerides and changing geometry; Io's nonuniform/perturbed orbit; eclipse ingress/egress timing; observer clock standards; light-time within the Jovian system; finite observing precision; and the fact that historical distance scales were themselves uncertain.</p>",
+  "review": "<ul><li><b>(a) 3 points:</b> distance/time relation (1); substitution (1); <i>3.00×10<sup>8</sup> m s<sup>−1</sup></i> (1).</li><li><b>(b) 3 points:</b> identifies apparent clock/phase change (2); gives a plausible false physical attribution (1).</li><li><b>(c) 3 points:</b> geometry correlation (1); predicts sign (1); connects repeatability to finite propagation (1).</li><li><b>(d) 3 points:</b> two valid complications (1 each); explains need for a full model (1).</li></ul><p><b>Acceptable alternatives:</b> Discuss Earth's own orbit and the use of multiple eclipses explicitly.</p><p><b>Common errors:</b> Dividing <i>1000</i> by the distance; treating the delay as one Io period; claiming Rømer measured an exact modern <i>c</i> with no astronomical-distance uncertainty.</p>"
+ },
+ "FRQ-11": {
+  "page": 27,
+  "why": "<p><b>(a)</b> In a large fluid or deformable body, self-gravity pulls material toward lower potential. Hydrostatic equilibrium requires pressure gradients to balance gravity, and an isolated nonrotating equipotential surface is spherical. Rotation adds an effective outward contribution largest at the equator, so the equilibrium figure is oblate. Small rigid bodies can remain irregular because material strength competes successfully with weak self-gravity.</p><p><b>(b)</b> In astronomical units, years, and solar masses for the relative binary orbit,</p><span data-pending=\"1-07A-27-17\"></span><p>Thus the total mass is <i>3.00M<sub>☉</sub></i>.</p><p><b>(c)</b> The orbit lies in a three-dimensional plane. An oblique projection of that ellipse onto the sky remains an ellipse, but a projection does not generally preserve the physical focus's location relative to the apparent ellipse. One must fit inclination, orientation, distance, and usually radial-velocity information to recover the physical orbit.</p><p><b>(d)</b> Two suitable updates are:</p><ul><li>1 <b>Star formation:</b> Multiwavelength observations now reveal cold collapsing cores, protostars, accretion disks, and jets. Star formation in molecular clouds is established; details such as feedback, magnetic regulation, and the efficiency of converting cloud gas into stars remain active research.</li><li>2 <b>Galaxies:</b> Their organization is unquestionably gravitational, but luminous matter alone does not explain rotation and lensing in the standard general-relativistic framework; dark matter is inferred. Spiral structure involves self-gravity, differential rotation, gas, and feedback. Detailed arm formation and evolution remain active, and a galaxy image alone does not test an exact inverse-square law.</li></ul>",
+  "review": "<ul><li><b>(a) 3 points:</b> self-gravity/equipotential idea (1); hydrostatic flow toward sphere (1); rotation/oblateness (1).</li><li><b>(b) 3 points:</b> correct normalized law (1); substitution (1); <i>3.00M<sub>☉</sub></i> (1).</li><li><b>(c) 3 points:</b> identifies projection (1); focus not preserved (1); names needed 3D/orientation information (1).</li><li><b>(d) 3 points:</b> two accurate modern updates (1 each); distinguishes established result from remaining uncertainty in at least one explicit way (1).</li></ul><p><b>Acceptable alternatives:</b> Updates may instead discuss galaxy clusters, gravitational lensing, or cosmological use of general relativity if scientifically precise.</p><p><b>Common errors:</b> Using one star's barycentric semimajor axis as the relative <i>a</i>; asserting all small bodies must be spherical; saying dark matter has been directly identified as a particular particle.</p>"
+ },
+ "FRQ-12": {
+  "page": 28,
+  "why": "<p><b>(a)</b> For one idealized mass pair,</p><span data-pending=\"1-07A-28-11\"></span><p>Two tangential forces at lever arm <i>L</i> give</p><span data-pending=\"1-07A-28-12\"></span><p><b>(b)</b> At equilibrium, <i>kappaθ=tau<sub>g</sub></i>, so</p><span data-pending=\"1-07A-28-13\"></span><p>Converting,</p><span data-pending=\"1-07A-28-14\"></span><p><b>(c)</b> Measure the balance's free oscillation period <i>P</i> and calculate its rotational inertia <i>I</i>. From</p><span data-pending=\"1-07A-28-15\"></span><p>Controls include air currents/pressure, temperature gradients, vibration and tilt, electrostatic charge, magnetic contamination, source-mass position and density distribution, fiber creep/anelasticity, and external moving masses. Reversing the source-mass position creates a useful differential signal.</p><p><b>(d)</b> Michell designed the torsion-balance approach, and Cavendish carried it out in 1797-1798. Cavendish's paper explicitly sought Earth's mean density by comparing laboratory attraction with terrestrial gravity. In modern notation the same measurement determines a quantity equivalent to <i>G</i>; once <i>G</i>, <i>g</i>, and <i>R<sub>⊕</sub></i> are known, <i>M<sub>⊕</sub>=gR<sub>⊕</sub><sup>2</sup>/G</i>. Thus \"measuring <i>G</i>\" and \"weighing Earth\" are valid modern translations, but neither is the exact historical wording of his target.</p>",
+  "review": "<ul><li><b>(a) 3 points:</b> force expression/value (1); two-force torque model (1); torque value (1).</li><li><b>(b) 3 points:</b> equilibrium relation (1); radians (1); degrees (1).</li><li><b>(c) 3 points:</b> period relation and calibration (1); any three valid controls (1); explains differential/reversal or calibration purpose (1).</li><li><b>(d) 3 points:</b> Cavendish's density goal (1); modern link to <i>G</i> (1); link to Earth mass with historical nuance (1).</li></ul><p><b>Acceptable alternatives:</b> If a student notes that real source geometry changes the tangential component, award full conceptual credit; the prompt explicitly requests the ideal model.</p><p><b>Common errors:</b> Omitting the two arms; using <i>τ=F/L</i>; treating degrees and radians interchangeably; claiming Cavendish placed Earth on a balance.</p>"
+ },
+ "FRQ-13": {
+  "page": 29,
+  "why": "<p><b>(a)</b> From <i>g=GM<sub>⊕</sub>/R<sub>⊕</sub><sup>2</sup></i>,</p><span data-pending=\"1-07A-29-14\"></span><p><b>(b)</b></p><span data-pending=\"1-07A-29-15\"></span><p>Since <i>1000 kg m<sup>−3</sup>=1 g cm<sup>−3</sup></i>,</p><span data-pending=\"1-07A-29-16\"></span><p><b>(c)</b> Because <i>M∝ gR<sup>2</sup>G<sup>−1</sup></i>, independent relative uncertainties combine as</p><span data-pending=\"1-07A-29-17\"></span><p>Thus</p><span data-pending=\"1-07A-30-15\"></span><p>The corresponding absolute uncertainty is about <i>1.46×10<sup>20</sup> kg</i> within this simplified model.</p><p><b>(d)</b> Orbital acceleration and period depend directly on the product <i>GM<sub>⊕</sub>=μ<sub>⊕</sub></i>. Tracking can therefore fit <i>μ<sub>⊕</sub></i> without separately measuring the tiny laboratory force that determines <i>G</i>. Dividing the precise <i>μ<sub>⊕</sub></i> by comparatively uncertain <i>G</i> transfers <i>G</i>'s uncertainty into <i>M<sub>⊕</sub></i>.</p>",
+  "review": "<ul><li><b>(a) 3 points:</b> derivation (1); correct substitution/units (1); <i>5.97×10<sup>24</sup> kg</i> (1).</li><li><b>(b) 3 points:</b> sphere volume relation (1); <i>5.51×10<sup>3</sup> kg m<sup>−3</sup></i> (1); <i>5.51 g cm<sup>−3</sup></i> (1).</li><li><b>(c) 3 points:</b> correct propagated powers (1); quadrature (1); <i>2.45×10<sup>−5</sup></i> (1).</li><li><b>(d) 3 points:</b> orbits measure <i>GM</i> (1); laboratory <i>G</i> is separate (1); explains uncertainty transfer (1).</li></ul><p><b>Acceptable alternatives:</b> A worst-case linear uncertainty sum is not the requested independent-error estimate but may earn one setup point if clearly labeled.</p><p><b>Common errors:</b> Cubing <i>R</i> in the mass formula; converting density by the wrong factor; failing to double the radius relative uncertainty.</p>"
+ },
+ "FRQ-14": {
+  "page": 30,
+  "why": "<p><b>(a)</b> For two electrons separated by <i>r</i>,</p><span data-pending=\"1-07A-30-16\"></span><p>Therefore</p><span data-pending=\"1-07A-30-17\"></span><p>The common <i>r<sup>−2</sup></i> factor cancels.</p><p><b>(b)</b></p><span data-pending=\"1-07A-31-16\"></span><p>The electrical repulsion is about <i>4.2×10<sup>42</sup></i> times the gravitational attraction.</p><p><b>(c)</b> Examples: electric charge has positive and negative signs, allowing attraction, repulsion, and screening; ordinary gravity is attractive and no ordinary negative gravitational mass is established. Gravity couples universally to mass-energy, while electromagnetism couples to charge. Their strengths differ enormously at particle scales. General relativity geometrizes gravity, while electromagnetism is a gauge field on spacetime.</p><p><b>(d)</b> An isotropic flux could create apparent attraction if one body shadows another, and the subtended solid angle can yield an inverse-square-like dependence. But an orbiting body moves through the flux and should receive more forward impacts, generating drag and heating; stable ancient orbits contradict the predicted decay. A mechanism must be judged by all its quantitative consequences, including novel side effects, not only by its ability to reproduce one target formula.</p>",
+  "review": "<ul><li><b>(a) 3 points:</b> writes both laws (1); divides correctly (1); explains cancellation (1).</li><li><b>(b) 3 points:</b> correct substitution (1); <i>4.2×10<sup>42</sup></i> (1); interprets direction/relative strength (1).</li><li><b>(c) 3 points:</b> two valid differences (1 each); avoids claiming electric and gravitational signs are identical (1).</li><li><b>(d) 3 points:</b> shadow imitation (1); drag/heating conflict (1); general all-consequences testing rule (1).</li></ul><p><b>Acceptable alternatives:</b> Discuss lack of gravitational shielding or universality of free fall as differences.</p><p><b>Common errors:</b> Inverting the ratio; retaining <i>r</i>; saying gravity between electrons is exactly zero.</p>"
+ },
+ "FRQ-15": {
+  "page": 31,
+  "why": "<p><b>(a)</b></p><span data-pending=\"1-07A-31-17\"></span><p>Different compositions fall alike if <i>m<sub>g</sub>/m<sub>i</sub></i> has the same value for them. The common proportionality can be absorbed into the definition of the gravitational coupling.</p><p><b>(b)</b> Let <i>a<sub>B</sub>=a<sub>A</sub>(1+δ)</i>, with <i>δ=8.0×10<sup>−16</sup></i>. Then</p><span data-pending=\"1-07A-31-18\"></span><p>Therefore</p><span data-pending=\"1-07A-32-16\"></span><p>The symbolic relation should be used because decimal floating-point displays may not faithfully preserve differences at this scale.</p><p><b>(c)</b> A heavier body indeed experiences a larger force, <i>F<sub>g</sub>∝ m<sub>g</sub></i>, but it also has greater inertia, <i>m<sub>i</sub></i>. Universal free fall tests whether these two mass dependences cancel with the same ratio for different internal compositions. A differential null result directly constrains composition-dependent coupling.</p><p><b>(d)</b> MICROSCOPE compared free-falling test masses of different composition in orbit and found no violation, testing the weak equivalence principle at approximately the <i>10<sup>−15</sup></i> level. A null result has finite statistical and systematic uncertainty; it constrains <i>η</i> to a confidence interval. It cannot establish mathematical equality to infinite precision or exclude violations below sensitivity.</p>",
+  "review": "<ul><li><b>(a) 3 points:</b> derives acceleration (1); identifies ratio (1); states composition-independent condition (1).</li><li><b>(b) 3 points:</b> substitutes <i>1+δ</i> relation (1); leading-order expansion (1); magnitude <i>8.0×10<sup>−16</sup></i> (1).</li><li><b>(c) 3 points:</b> force increases with gravitational mass (1); inertia increases (1); explains differential composition test (1).</li><li><b>(d) 3 points:</b> names MICROSCOPE/orbital comparison (1); <i>10<sup>−15</sup></i> scale (1); explains finite-precision null result (1).</li></ul><p><b>Acceptable alternatives:</b> A signed answer <i>η≈-8.0×10<sup>−16</sup></i> is fully correct; the question asks for magnitude.</p><p><b>Common errors:</b> Reporting <i>8.0×10<sup>16</sup></i>; saying equal acceleration means zero gravity; claiming exact proof.</p>"
+ },
+ "FRQ-16": {
+  "page": 32,
+  "why": "<p><b>(a)</b> Under the explicitly assumed constant fractional rate,</p><span data-pending=\"1-07A-32-17\"></span><p>That is <i>0.045%</i>.</p><p><b>(b)</b> At fixed <i>a</i> and <i>M</i>,</p><span data-pending=\"1-07A-33-14\"></span><p>For a small change, logarithmic differentiation gives</p><span data-pending=\"1-07A-33-15\"></span><p><b>(c)</b></p><span data-pending=\"1-07A-33-16\"></span><p>The sign would oppose the sign of <i>Δ G</i> in this fixed-<i>a</i> model.</p><p><b>(d)</b> If <i>G</i> changes over billions of years, orbital energy and angular-momentum constraints can cause <i>a</i> to evolve; the fractional rate need not be constant; the Sun loses mass; planets perturb each other; tides exchange angular momentum; and the observational bound applies within a model and epoch. Tests include lunar laser ranging, planetary radar/spacecraft ephemerides, binary pulsar timing, stellar evolution, primordial nucleosynthesis, and gravitational-wave observations.</p>",
+  "review": "<ul><li><b>(a) 3 points:</b> rate-times-time model (1); <i>4.5×10<sup>−4</sup></i> (1); percent interpretation (1).</li><li><b>(b) 3 points:</b> period dependence (1); logarithmic/small-change method (1); factor <i>-1/2</i> (1).</li><li><b>(c) 3 points:</b> applies bound (1); <i>2.25×10<sup>−4</sup></i> (1); correct sign or magnitude interpretation (1).</li><li><b>(d) 3 points:</b> explains fixed-<i>a</i>/constant-rate limitation (1); two additional evolving effects or datasets (1 each).</li></ul><p><b>Acceptable alternatives:</b> An exponential constant-rate model gives <i>e<sup>4</sup>.5×10<sup>−4</sup>-1</i>, indistinguishable at the quoted precision.</p><p><b>Common errors:</b> Treating the bound as a detected rate; using <i>T∝ G<sup>+1/2</sup></i>; claiming the calculation proves <i>G</i> never varies.</p>"
+ },
+ "FRQ-17": {
+  "page": 33,
+  "why": "<p><b>(a)</b> An instantaneous Newtonian field would change everywhere at once when a source moves. If controllable, that change could transmit information faster than light, conflicting with special relativity's causal structure.</p><p><b>(b)</b> A naive force aimed at the source's old, light-delayed position creates aberration and large torque/energy problems, typically destabilizing orbits. A consistent relativistic theory contains velocity-dependent field components, constraints, and radiation; causality cannot be repaired by changing only <i>r</i> to a retarded distance in the static formula.</p><p><b>(c)</b> General relativity treats the gravitational field as spacetime geometry. Stress-energy-mass, momentum, pressure, and other energy-sources curvature through Einstein's field equations. Freely falling test bodies and light follow timelike or null geodesics in that curved spacetime. Dynamical changes can propagate as gravitational waves at the causal speed <i>c</i>.</p><p><b>(d)</b> Newtonian examples: classroom projectiles; ordinary laboratory <i>G</i> experiments; most low-precision satellite and planetary orbit estimates; weak-field stellar binaries at modest precision. Relativistic examples: light bending; precision clock/navigation calculations; Mercury's residual perihelion; compact objects; gravitational waves; black-hole or neutron-star mergers.</p>",
+  "review": "<ul><li><b>(a) 3 points:</b> instantaneous change (1); controllable signal (1); conflict with <i>c</i> causality (1).</li><li><b>(b) 3 points:</b> identifies aberration/old-position problem (1); says naive retardation is incomplete (1); names velocity-dependent/radiative structure or consistency requirement (1).</li><li><b>(c) 3 points:</b> stress-energy and curvature (1); geodesics (1); causal dynamical propagation (1).</li><li><b>(d) 3 points:</b> two valid Newtonian regimes (1); two relativistic regimes (1); articulates weak/slow versus strong/precise/propagating distinction (1).</li></ul><p><b>Acceptable alternatives:</b> A field-theory description is acceptable if it accurately conveys general relativity rather than a delayed scalar force.</p><p><b>Common errors:</b> Saying gravity points to the retarded Sun in general relativity; calling Newtonian predictions universally useless; treating curved spacetime as a material sheet.</p>"
+ },
+ "FRQ-18": {
+  "page": 34,
+  "why": "<p><b>(a)</b></p><span data-pending=\"1-07A-34-15\"></span><p>Thus</p><span data-pending=\"1-07A-34-16\"></span><p><b>(b)</b> Photons have zero rest mass; gravity does not need to give them a permanent Newtonian mass. Light carries energy and momentum and follows null geodesics in curved spacetime. The observed path change is a geometric propagation effect.</p><p><b>(c)</b> The approximately <i>43</i> arcseconds per century is the residual advance of Mercury's perihelion explained by general relativity after modeling the much larger coordinate/reference effects and Newtonian perturbations from other planets, along with smaller influences such as solar shape where relevant. It is not Mercury's total apparent precession.</p><p><b>(d)</b> General relativity changes the dynamical geometry and produces new dependencies on spacetime curvature, motion, and field strength. A single rescaling of <i>G</i> would affect all Newtonian accelerations and periods together; it would not simultaneously reproduce the correct light deflection and orbit-dependent perihelion correction while preserving other successful Newtonian predictions.</p>",
+  "review": "<ul><li><b>(a) 3 points:</b> formula/substitution (1); <i>8.49×10<sup>−6</sup> rad</i> (1); <i>1.75</i> arcseconds (1).</li><li><b>(b) 3 points:</b> zero photon rest mass (1); energy-momentum/geodesic concept (1); curved spacetime cause (1).</li><li><b>(c) 3 points:</b> residual perihelion advance (1); correct magnitude/time (1); states other Newtonian/reference contributions must be modeled (1).</li><li><b>(d) 3 points:</b> more than rescaled <i>G</i> (1); distinguishes new geometric/dynamical structure (1); connects both observations (1).</li></ul><p><b>Acceptable alternatives:</b> Mention that the full GR deflection includes spatial as well as time curvature.</p><p><b>Common errors:</b> Reporting <i>43</i> degrees; calling <i>1.75</i> arcseconds a deflection per century; asserting light must have rest mass to feel gravity.</p>"
+ },
+ "FRQ-19": {
+  "page": 35,
+  "why": "<p><b>(a)</b></p><span data-pending=\"1-07A-35-16\"></span><p>The higher clock runs faster in this gravitational contribution.</p><p><b>(b)</b> Over <i>86400 s</i>,</p><span data-pending=\"1-07A-35-17\"></span><p>This deliberately omits special-relativistic motion and the change of <i>g</i> with altitude.</p><p><b>(c)</b></p><span data-pending=\"1-07A-36-16\"></span><p>The light-travel time is</p><span data-pending=\"1-07A-36-17\"></span><p>Therefore the naive fractional scale is</p><span data-pending=\"1-07A-36-18\"></span><p><b>(d)</b> The gravitational waves and gamma rays need not be emitted simultaneously; astrophysical source physics creates an intrinsic delay, and distance and association have uncertainties. A rigorous analysis therefore quotes a bounded interval rather than equating <i>1.70 s</i> wholly to propagation. The robust conclusion is that gravitational-wave speed is consistent with <i>c</i>, with the fractional difference constrained to within a few parts in <i>10<sup>15</sup></i> in the tested regime.</p>",
+  "review": "<ul><li><b>(a) 3 points:</b> correct weak-field formula (1); substitution (1); <i>2.18×10<sup>−12</sup></i> and sign interpretation (1).</li><li><b>(b) 3 points:</b> multiplies by day (1); <i>1.89×10<sup>−7</sup> s</i> (1); <i>189 ns</i> (1).</li><li><b>(c) 3 points:</b> distance conversion (1); travel time (1); <i>4.1×10<sup>−16</sup></i> scale (1).</li><li><b>(d) 3 points:</b> intrinsic emission delay (1); recognizes scale versus rigorous interval (1); correct few-parts-in-<i>10<sup>15</sup></i></li></ul><p>conclusion (1).</p><p><b>Acceptable alternatives:</b> Values within rounding, such as <i>188.6 ns</i> and <i>4.1×10<sup>−16</sup></i>, earn full credit.</p><p><b>Common errors:</b> Treating <i>40 Mpc</i> as <i>40</i> parsecs; forgetting seconds-to-nanoseconds; claiming the observation proves exactly equal speeds or a universal <i>1.7</i>-second emission lag.</p>"
+ },
+ "FRQ-20": {
+  "page": 36,
+  "why": "<p><b>(a)</b> The proposed theory fails at least three tests:</p><ul><li>1 Composition-dependent free fall at <i>10<sup>−10</sup></i> is far above the roughly <i>10<sup>−15</sup></i> level constrained by MICROSCOPE.</li><li>2 Instantaneous changes conflict with relativistic causality and with gravitational-wave propagation consistent with <i>c</i> from GW170817.</li><li>3 Rapid orbital drag contradicts long-lived planetary orbits and the successful conservative celestial mechanics that predicts perturbations such as Neptune's influence.</li></ul><p>It could also conflict with torsion-balance, lunar-ranging, or binary-system evidence depending on detailed predictions.</p><p><b>(b)</b> Circular Kepler scaling probes only a restricted static radial behavior. A viable theory must also reproduce eccentric orbits, area conservation or its controlled violations, many-body perturbations, terrestrial free fall, tides, laboratory attraction, equivalence tests, light propagation, clocks, radiation, and energy-momentum accounting. Agreement with one consequence is necessary but not sufficient.</p><p><b>(c)</b> A useful hierarchy is:</p><ul><li><b>Kepler laws:</b> compact empirical description of approximately two-body orbital geometry and scaling; useful for organizing data and quick ratios.</li><li><b>Newtonian gravity plus dynamics:</b> predicts forces, trajectories, perturbations, tides, and masses in weak fields with slow motions; derives Kepler behavior as a limit.</li><li><b>General relativity:</b> required for causal gravitational dynamics, light and clock effects, high precision, strong fields, compact bodies, cosmology, and gravitational waves; reduces to Newtonian gravity in the appropriate limit.</li></ul><p><b>(d)</b> One major open problem is constructing and empirically testing a quantum theory of gravity. Progress could include a mathematically consistent framework that recovers general relativity and quantum field theory in their tested limits, yields distinctive calculable predictions, and gains observational or experimental support. Other acceptable open problems include the nature of dark matter versus modified-gravity alternatives or precision understanding of <i>G</i> measurement scatter, provided the answer separates an open question from an established result.</p>",
+  "review": "<ul><li><b>(a) 3 points:</b> one point for each of three observations correctly matched to a failed prediction.</li><li><b>(b) 3 points:</b> identifies restricted nature of circular inverse-square match (1); names at least two additional independent domains (1); articulates necessary-not-sufficient logic (1).</li><li><b>(c) 3 points:</b> correct role for Kepler (1); correct Newtonian domain (1); correct relativistic domain and limiting relation (1).</li><li><b>(d) 3 points:</b> names a genuine open gravity problem (1); gives a concrete criterion for progress (1); avoids claiming present completion and mentions empirical discrimination or recovered limits (1).</li></ul><p><b>Acceptable alternatives:</b> A hierarchy organized by required precision rather than theory names earns full credit if the regimes and nesting are correct.</p><p><b>Common errors:</b> Treating Kepler's laws as a mechanism; saying Newton and Einstein make unrelated predictions in all regimes; presenting a speculative quantum-gravity candidate as experimentally settled.</p>"
+ }
+});

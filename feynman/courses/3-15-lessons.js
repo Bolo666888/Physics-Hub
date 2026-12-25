@@ -1,0 +1,402 @@
+Feynman.add('3-15', 'lessons', [
+ {
+  "id": "1",
+  "title": "Spin waves",
+  "page": 3,
+  "groups": [
+   {
+    "body": "<p>How can a single local spin reversal move through a ferromagnet even though the microscopic Hamiltonian only exchanges neighboring spins?</p>"
+   },
+   {
+    "body": "<p>Use a periodic chain of spin-one-half sites with nearest-neighbor isotropic exchange. The fully aligned ferromagnet defines the zero of excitation energy. In the one-reversal sector, only two exchange bonds adjacent to the reversed spin act nontrivially, so the many-body Hamiltonian becomes a discrete hopping operator on the label <i>n</i>.</p><span class=\"fl-display\">H|x_n\\rangle =-A(|x_{n+1}\\rangle +|x_{n-1}\\rangle -2|x_n\\rangle ),\\quad E(k)=2A[1-\\cos (kb)]</span>",
+    "heading": "Building the model"
+   },
+   {
+    "body": "<p>For two spins, <i>σ<sub>i</sub>·σ<sub>j</sub>=2P<sub>ij</sub>-1</i>, where <i>P<sub>ij</sub></i> exchanges them. After subtracting the aligned-state constant, write the exchange Hamiltonian as <i>-AΣ(P<sub>n,n+1</sub>-1)</i>. Acting on <i>|x<sub>n</sub></i>⟩, all distant bonds cancel; the left and right bonds move the reversal or return the diagonal term. Insert <i>|k</i>⟩<i>=Σ<sub>n</sub> e<sup>ikx</sup><sub>n</sub>|x<sub>n</sub></i>⟩. Translating the summation index gives eigenvalue <i>-A(e<sup>ikb</sup>+e<sup>−ikb</sup>-2)</i>, hence the displayed cosine band. For <i>kb&lt;&lt;1</i>, <i>E ≈ Ab<sup>2</sup>k<sup>2</sup>=</i>ℏ<i><sup>2</sup>k<sup>2</sup>/(2m<sub>eff</sub>)</i>, so <i>m<sub>eff</sub>=</i>ℏ<i><sup>2</sup>/(2Ab<sup>2</sup>)</i>.</p>",
+    "heading": "Derivation"
+   },
+   {
+    "body": "<p>The magnon is a delocalized collective excitation, not a tiny bead occupying a particular bond. A localized reversal is a superposition of all crystal momenta and therefore spreads. The quadratic low-<i>k</i> dispersion predicts slow, particle-like long-wavelength modes, while the full cosine reveals the lattice and its finite Brillouin zone.</p>",
+    "heading": "What we can measure"
+   },
+   {
+    "body": "<p>At <i>k=0</i>, every amplitude is equal and the energy is zero, as required by rotational degeneracy of the aligned ferromagnet. The band is periodic under <i>k maps to k+2π/b</i>, and its width is <i>4A</i>. Expanding the cosine checks the effective mass and units.</p>",
+    "heading": "Independent checks"
+   },
+   {
+    "body": "<p>The result assumes a one-dimensional, isotropic, nearest-neighbor, perfectly periodic ferromagnet and exactly one reversed spin. Anisotropy, longer-range exchange, defects, boundaries, or high magnon density alter the dispersion.</p>",
+    "heading": "Domain of validity"
+   },
+   {
+    "body": "<p>A spin wave is not the classical trajectory of the original reversed spin. Exchange makes the location label propagate coherently, and measuring one site destroys that momentum eigenstate.</p>",
+    "heading": "Common mistake",
+    "kind": "alert"
+   },
+   {
+    "body": "<p>Infer <i>A</i> from a measured long-wavelength curvature, predict a group velocity <i>v<sub>g</sub>=(2Ab/</i>ℏ<i>)sin kb</i>, and identify where continuum reasoning fails near the zone edge.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/3-15T-05-12.webp\" alt=\"Spin Wave Chain · a slowly varying phase pattern makes one overturned spin propagate as a magnon\"></button><figcaption>A localized spin reversal and its two exchange-mediated hopping alternatives on a periodic chain.</figcaption></figure>",
+    "heading": "Applications"
+   }
+  ]
+ },
+ {
+  "id": "2",
+  "title": "Two spin waves",
+  "page": 5,
+  "groups": [
+   {
+    "body": "<p>When can two spin deviations be treated as independent magnons, and what unmistakable feature reveals their residual interaction?</p>"
+   },
+   {
+    "body": "<p>Label configurations by <i>|x<sub>m</sub>,x<sub>n</sub></i>⟩ with <i>m&lt;n</i>. For nonadjacent reversals, exchange acts around each location independently. In the ordered region the two plane-wave assignments therefore need independent coefficients <i>A<sub>12</sub></i> and <i>A<sub>21</sub></i>; Bose symmetry relates the continuation into the exchanged region but does not force those scattering coefficients to be equal. When <i>n=m+1</i>, the shared down-down bond removes two hopping routes and supplies a contact equation.</p><span class=\"fl-display\">a_{mn}=A_{12}e^{i(k_1x_m+k_2x_n)}+A_{21}e^{i(k_2x_m+k_1x_n)},\\quad E=E(k_1)+E(k_2),\\quad\\frac{A_{21}}{A_{12}}=-\\frac{1+z_1z_2-2z_2}{1+z_1z_2-2z_1},\\quad z_r=e^{ik_r b}</span>",
+    "heading": "Building the model"
+   },
+   {
+    "body": "<p>For <i>n&gt;m+1</i>, the coefficient equation is <i>Ea<sub>mn</sub>=-A[a<sub>m-1,n</sub>+a<sub>m+1,n</sub>+a<sub>m,n-1</sub>+a<sub>m,n+1</sub>-4a<sub>mn</sub>]</i>, so either plane-wave assignment has the additive energy. At adjacency only the two outer bonds act, giving <i>Ea<sub>m,m+1</sub>=-A[a<sub>m-1,m+1</sub>+a<sub>m,m+2</sub>-2a<sub>m,m+1</sub>]</i>. Substitute the two-coefficient ansatz and set <i>z<sub>r</sub>=e<sup>ik</sup><sub>r</sub><sup>b</sup></i>; the contact equation gives the displayed ratio <i>A<sub>21</sub>/A<sub>12</sub></i>. Its phase for real <i>k<sub>1</sub>,k<sub>2</sub></i> is the elastic two-magnon scattering phase. Complex-conjugate momenta with real total momentum can instead make the relative amplitude decay with separation, producing a bound pair outside the two-magnon continuum. Thus exchange symmetry, additive bulk energy, and a nontrivial contact phase are compatible statements.</p>",
+    "heading": "Derivation"
+   },
+   {
+    "body": "<p>Independence holds in the separated configuration-space region, not at its boundary. The hard-core fact that a spin-one-half site cannot be flipped twice and the changed adjacent-bond count create residual interaction. At low density, contact is sampled rarely and the independent-magnon approximation becomes accurate, while phase shifts or bound branches retain information about the exact interaction.</p>",
+    "heading": "What we can measure"
+   },
+   {
+    "body": "<p>Continue the ordered-region wavefunction into the exchanged region and verify Bose symmetry without setting <i>A<sub>12</sub>=A<sub>21</sub></i> by assumption. Substitute into both the separated and adjacent equations. For real momenta, check that the contact ratio has unit magnitude and hence conserves probability flux. Count probability over <i>m&lt;n</i> only, or compensate if both orderings are used.</p>",
+    "heading": "Independent checks"
+   },
+   {
+    "body": "<p>The two-magnon description neglects damping, magnon creation and annihilation, and coupling to phonons. At larger densities, contact effects and collective correlations invalidate a dilute independent gas.</p>",
+    "heading": "Domain of validity"
+   },
+   {
+    "body": "<p>Symmetric does not mean the two momenta label distinguishable magnons. They label a symmetrized state; asking which magnon has <i>k<sub>1</sub></i> has no physical answer.</p>",
+    "heading": "Common mistake",
+    "kind": "alert"
+   },
+   {
+    "body": "<p>Use two-pulse spin dynamics or neutron spectra to look for phase shifts, continua, or bound features that differ from a simple sum of two dispersions.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/3-15T-06-18.webp\" alt=\"Two Magnon Configuration · separated · adjacent · two magnons are nearly independent except when their overturned spins become neighbors\"></button><figcaption>The separated two-magnon region and the special adjacency boundary where contact corrections enter.</figcaption></figure>",
+    "heading": "Applications"
+   }
+  ]
+ },
+ {
+  "id": "3",
+  "title": "Independent particles",
+  "page": 6,
+  "groups": [
+   {
+    "body": "<p>What does an independent-particle description really assert, and how do identical-particle statistics survive the approximation?</p>"
+   },
+   {
+    "body": "<p>Approximate the many-body Hamiltonian by a sum <i>H ≈ Σ<sub>i</sub> h(i)</i>. One-particle orbitals diagonalize <i>h</i>, but the total state must still occupy the correct symmetric or antisymmetric sector. Bosons permit repeated occupation of one orbital; fermions require antisymmetry and obey exclusion.</p><span class=\"fl-display\">H\\simeq\\sum_i h(i),\\quad E_{\\{n_\\alpha \\}}=\\sum_\\alpha  n_\\alpha \\varepsilon_\\alpha</span>",
+    "heading": "Building the model"
+   },
+   {
+    "body": "<p>If product factors <i>ϕ<sub>α</sub>(i)</i> solve the separate one-particle problems, their product solves the sum Hamiltonian before statistics is imposed. Sum over particle permutations with plus signs for bosons or alternating signs for fermions. For two identical fermions, putting both in the same complete one-particle state makes the antisymmetrized combination vanish. Electrons can share a spatial orbital only because opposite spin makes their complete spin-orbital labels different.</p>",
+    "heading": "Derivation"
+   },
+   {
+    "body": "<p>The approximation converts an exponential many-body problem into orbital energies and occupation numbers. Its success rests on choosing an effective <i>h</i> that already captures much of the average interaction. Residual interactions then appear as corrections, scattering, correlation energy, or collective modes.</p>",
+    "heading": "What we can measure"
+   },
+   {
+    "body": "<p>Exchange two particle labels and check the total state gains the required sign. Count occupations rather than named particles. For fermions, verify no complete spin-orbital is doubly occupied. Confirm that a constant added to every one-particle level changes total absolute energy but not fixed-particle-number transition differences.</p>",
+    "heading": "Independent checks"
+   },
+   {
+    "body": "<p>Strong entanglement, nearly degenerate configurations, short-range correlations, or rapidly changing particle number can make one orbital configuration inadequate. The approximation is a starting representation, not a universal ontology.</p>",
+    "heading": "Domain of validity"
+   },
+   {
+    "body": "<p>Independent particles are not distinguishable particles. Permutation symmetry remains exact even when the interaction term is approximated away.</p>",
+    "heading": "Common mistake",
+    "kind": "alert"
+   },
+   {
+    "body": "<p>Construct ground configurations and low excitations for bosons or fermions, then use discrepancies with spectra to diagnose which residual interaction matters.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/3-15T-08-19.webp\" alt=\"Boson Fermion Symmetry · symmetric amplitude · bosons: plus on exchange · antisymmetric amplitude · fermions: minus on exchange · swap particle labels · independent-particle orbitals still require the correct exchange symmetry\"></button><figcaption>Symmetrized boson and antisymmetrized fermion two-orbital states, with the exclusion case highlighted.</figcaption></figure>",
+    "heading": "Applications"
+   }
+  ]
+ },
+ {
+  "id": "4",
+  "title": "The benzene molecule",
+  "page": 8,
+  "groups": [
+   {
+    "body": "<p>How does a six-site ring model explain benzene's closed shell and characteristic hierarchy of orbital gaps?</p>"
+   },
+   {
+    "body": "<p>Represent one π electron by six carbon <i>p<sub>z</sub></i> orbitals on a periodic ring. Retain an on-site energy <i>E<sub>0</sub></i> and equal nearest-neighbor transfer (-A). Periodicity restricts the wave number to six values; each spatial orbital can hold two opposite-spin electrons.</p><span class=\"fl-display\">E_s=E_0-2A\\cos \\left(\\frac{2\\pi s}6\\right),\\quad E_\\mathrm{ground}=6E_0-8A</span>",
+    "heading": "Building the model"
+   },
+   {
+    "body": "<p>Set <i>a<sub>n</sub>=e<sup>iknb</sup></i> in the cyclic hopping equation to get <i>E=E<sub>0</sub>-2Acos kb</i>. Periodicity demands <i>k<sub>s</sub>=2π s/(6b)</i>. The levels are <i>E<sub>0</sub>-2A</i> for <i>s=0</i>, <i>E<sub>0</sub>-A</i> for <i>s=±1</i>, <i>E<sub>0</sub>+A</i> for <i>s=±2</i>, and <i>E<sub>0</sub>+2A</i> for <i>s=3</i>. Six electrons fill <i>s=0,±1</i>, two per spatial orbital, producing the stated total. The first empty pair is separated from the highest occupied pair by <i>2A</i>.</p>",
+    "heading": "Derivation"
+   },
+   {
+    "body": "<p>The filled, gapped π shell is a compact explanation of unusual stability. Degenerate (+s) and (-s) waves are traveling-wave choices; real standing-wave combinations describe the same subspace. Predicted transition spacings of <i>2A</i>, <i>3A</i>, and <i>4A</i> provide more demanding tests than merely fitting one line.</p>",
+    "heading": "What we can measure"
+   },
+   {
+    "body": "<p>List six orthogonal wave numbers and count twelve spin-orbitals. Sum their occupied energies explicitly. Confirm degeneracies under <i>s→-s</i>, and verify that changing the sign convention for hopping consistently reverses which phase pattern is bonding.</p>",
+    "heading": "Independent checks"
+   },
+   {
+    "body": "<p>Equal bonds, one orbital per carbon, independent electrons, and a single transfer integral omit geometry relaxation, electron repulsion, σ bonding, and environmental shifts. Different observed gaps need not yield one identical fitted <i>A</i>.</p>",
+    "heading": "Domain of validity"
+   },
+   {
+    "body": "<p>The ring has six spatial orbitals, not six energy values with no degeneracy; and six electrons do not occupy all twelve spin-orbitals.</p>",
+    "heading": "Common mistake",
+    "kind": "alert"
+   },
+   {
+    "body": "<p>Use the level diagram to predict shell closure, excitation destinations, and how bond alternation or a substituted site splits degeneracies.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/3-15T-09-27.webp\" alt=\"Benzene Energy Ring · 1 · 2 · 3 · 4 · 5 · 6 · bonding · antibonding · pair · pair · six pi electrons fill the three lowest delocalized ring orbitals\"></button><figcaption>Six allowed ring phases and the filled benzene pi-energy diagram.</figcaption></figure>",
+    "heading": "Applications"
+   }
+  ]
+ },
+ {
+  "id": "5",
+  "title": "More organic chemistry",
+  "page": 9,
+  "groups": [
+   {
+    "body": "<p>How do open-chain boundary conditions turn the same hopping model into a practical language for conjugated molecules, color, and reactivity?</p>"
+   },
+   {
+    "body": "<p>Use <i>N</i> conjugated sites with zero amplitudes just beyond the two ends. The interior hopping equation is unchanged, but the allowed waves are standing sines rather than periodic exponentials. Fill the resulting levels with the available π electrons.</p><span class=\"fl-display\">a_n\\propto\\sin (kbn),\\quad kb=\\frac{\\pi s}{N+1},\\quad E_s=E_0-2A\\cos \\left(\\frac{\\pi s}{N+1}\\right)</span>",
+    "heading": "Building the model"
+   },
+   {
+    "body": "<p>The fictitious endpoint conditions <i>a<sub>0</sub>=a<sub>N+1</sub>=0</i> select <i>s=1,...,N</i>. For butadiene, <i>N=4</i>: the four one-electron levels occur at angles <i>π/5,2π/5,3π/5,4π/5</i>, and four electrons fill the lowest two. Longer conjugated chains pack levels more closely, reducing the frontier-orbital gap and moving absorption toward visible wavelengths. Orbital amplitudes also indicate nodes and site-dependent electron density relevant to chemical attack.</p>",
+    "heading": "Derivation"
+   },
+   {
+    "body": "<p>Boundary conditions are physical information: cutting a ring changes allowed phases even if each interior bond is identical. Conjugation length controls spectral color because a longer effective box has closer energy levels. The same orbitals can organize qualitative reasoning about bond order and reactive sites.</p>",
+    "heading": "What we can measure"
+   },
+   {
+    "body": "<p>Check the sine vanishes at both fictitious endpoints and that the <i>N</i> modes are orthogonal. Pair levels using <i>s→ N+1-s</i>, whose energies lie symmetrically around <i>E<sub>0</sub></i>. Fill electrons with spin and compare the gap trend as <i>N</i> grows.</p>",
+    "heading": "Independent checks"
+   },
+   {
+    "body": "<p>Real molecules have unequal transfers, torsion, electron correlation, vibronic coupling, solvent effects, and finite lifetimes. The model predicts trends more reliably than precise colors or reaction rates.</p>",
+    "heading": "Domain of validity"
+   },
+   {
+    "body": "<p>A long molecule is not automatically conjugated: the relevant <i>p</i> orbitals must overlap coherently, and a twist or saturated bond can shorten the electronic chain.</p>",
+    "heading": "Common mistake",
+    "kind": "alert"
+   },
+   {
+    "body": "<p>Compare butadiene with longer polyenes, explain why chlorophyll-like and carotenoid-like systems absorb visible light, and locate qualitative frontier-orbital density maxima.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/3-15T-10-17.webp\" alt=\"Butadiene Open Chain · C C C C · open-chain boundary conditions set standing molecular orbitals and the optical gap\"></button><figcaption>Open-chain sine orbitals and occupations for a four-site butadiene model.</figcaption></figure>",
+    "heading": "Applications"
+   }
+  ]
+ },
+ {
+  "id": "6",
+  "title": "Other uses of the approximation",
+  "page": 11,
+  "groups": [
+   {
+    "body": "<p>Why does the same independent-particle logic organize atomic and nuclear shells despite very different forces and length scales?</p>"
+   },
+   {
+    "body": "<p>Replace detailed interparticle forces by a self-consistent or phenomenological average potential, solve one-particle orbitals, and fill them subject to statistics. Atomic electrons feel nuclear attraction plus an averaged electronic field. Nucleons move in a nuclear mean field with strong spin-orbit structure.</p><span class=\"fl-display\">H_\\mathrm{eff}=\\sum_i\\left[\\frac{p_i^2}{2m}+V_\\mathrm{mean}(\\mathbf r_i)+V_\\mathrm{so}(i)\\right]+H_\\mathrm{residual}</span>",
+    "heading": "Building the model"
+   },
+   {
+    "body": "<p>The first sum defines shells. Filling all states in an energy-separated group produces enhanced stability because the next particle must enter a higher shell. Simple oscillator-like state counts motivate sequences such as (2,6,10,14) in suitable molecular or model contexts, while actual atomic and nuclear sequences depend on degeneracy, central potentials, and spin-orbit splitting. In nuclei, a substantial spin-orbit term reorders levels and is essential for the empirical magic numbers. The omitted <i>H<sub>residual</sub></i> explains multiplet splittings, pairing, and collective motion.</p>",
+    "heading": "Derivation"
+   },
+   {
+    "body": "<p>The transferable structure is orbital spectrum plus statistics plus shell gap, not a claim that atoms, molecules, and nuclei have identical potentials. Closed shells tend to be comparatively stable and less reactive; partially filled shells carry accessible rearrangements and moments.</p>",
+    "heading": "What we can measure"
+   },
+   {
+    "body": "<p>Count the degeneracy (2j+1) of each angular-momentum level, include proton and neutron occupations separately, and test predicted closures against separation energies or abundance patterns. Removing spin-orbit splitting should visibly spoil the nuclear sequence.</p>",
+    "heading": "Independent checks"
+   },
+   {
+    "body": "<p>Mean fields can miss deformation, pairing, collective rotation, configuration mixing, and short-range correlation. Shell labels remain useful even when the exact state is a superposition of configurations.</p>",
+    "heading": "Domain of validity"
+   },
+   {
+    "body": "<p>A magic number is empirical evidence for a shell gap, not proof that residual interactions vanish or that every nucleus with that count is spherical and inert.</p>",
+    "heading": "Common mistake",
+    "kind": "alert"
+   },
+   {
+    "body": "<p>Use spectroscopic gaps, ionization trends, magnetic moments, and nucleon separation energies to test a chosen mean field and identify required residual terms.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/3-15T-12-26.webp\" alt=\"Shell Closures · atomic shell · mean field levels · molecular shell · mean field levels · nuclear shell · mean field levels · a self-consistent average potential can organize complex many-body systems into useful orbitals\"></button><figcaption>Mean-field levels, degeneracies, and the shell-gap logic shared by molecular, atomic, and nuclear examples.</figcaption></figure>",
+    "heading": "Applications"
+   }
+  ]
+ },
+ {
+  "id": "examples",
+  "title": "Worked examples and concept checks",
+  "page": 12,
+  "groups": [
+   {
+    "body": "<p><b>Problem.</b> Find the minimum, maximum, and bandwidth of <i>E=2A(1-cos kb)</i>.</p><p><b>Representation.</b> Use the allowed range of the cosine and identify inequivalent points in the first Brillouin zone.</p><p><b>Solution.</b> At <i>k=0</i>, <i>E=0</i>. At <i>k=π/b</i>, <i>E=4A</i>. Thus the bandwidth is <i>4A</i>. Points differing by <i>2π/b</i> describe the same lattice phase pattern.</p><p><b>Physical interpretation.</b> The finite bandwidth is a lattice effect; a continuum free-particle parabola would grow without bound.</p><p><b>Verification.</b> Substitution gives the extrema, and <i>dE/dk=2Absin kb</i> vanishes there.</p><p><b>Extension.</b> Sketch the group velocity and locate its maximum magnitude.</p><p><b>Why this solution is trustworthy.</b> The independent check is: Substitution gives the extrema, and <i>dE/dk=2Absin kb</i> vanishes there. For the extension-Sketch the group velocity and locate its maximum magnitude.-identify the first equation or modeling assumption that changes before recomputing the result.</p>",
+    "heading": "Worked Example 1 - One-magnon band edges",
+    "kind": "example"
+   },
+   {
+    "body": "<p><b>Problem.</b> Extract the long-wave effective mass from the exchange band.</p><p><b>Representation.</b> Expand the cosine to second order and match the free-particle form.</p><p><b>Solution.</b> Since <i>1-cos kb ≈ (kb)<sup>2</sup>/2</i>, <i>E ≈ Ab<sup>2</sup>k<sup>2</sup></i>. Equating this to ℏ<i><sup>2</sup>k<sup>2</sup>/(2m<sub>eff</sub>)</i> gives <i>m<sub>eff</sub>=</i>ℏ<i><sup>2</sup>/(2Ab<sup>2</sup>)</i>.</p><p><b>Physical interpretation.</b> Stronger exchange produces larger curvature and therefore a smaller effective mass.</p><p><b>Verification.</b> The units are mass because <i>A b<sup>2</sup></i> has units energy times length squared.</p><p><b>Extension.</b> Repeat for a dispersion with an added anisotropy gap.</p><p><b>Why this solution is trustworthy.</b> The independent check is: The units are mass because <i>A b<sup>2</sup></i> has units energy times length squared. For the extension-Repeat for a dispersion with an added anisotropy gap.-identify the first equation or modeling assumption that changes before recomputing the result.</p>",
+    "heading": "Worked Example 2 - Effective magnon mass",
+    "kind": "example"
+   },
+   {
+    "body": "<p><b>Problem.</b> Explain why <i>|x<sub>0</sub></i>⟩ cannot remain localized under the one-magnon Hamiltonian.</p><p><b>Representation.</b> Apply <i>H</i> once and inspect the generated basis states.</p><p><b>Solution.</b> The action contains <i>-A|x<sub>1</sub></i>⟩<i>-A|x<sub>-1</sub></i>⟩<i>+2A|x<sub>0</sub></i>⟩. In an infinitesimal time step, the Schrödinger equation therefore creates nonzero amplitudes on both neighbors. Repeated action reaches the whole chain.</p><p><b>Physical interpretation.</b> Exchange propagates an amplitude, not a classical labelled defect.</p><p><b>Verification.</b> Norm changes only at second order in a properly unitary short-time expansion.</p><p><b>Extension.</b> Predict how a boundary reflects the wave packet.</p><p><b>Why this solution is trustworthy.</b> The independent check is: Norm changes only at second order in a properly unitary short-time expansion. For the extension-Predict how a boundary reflects the wave packet.-identify the first equation or modeling assumption that changes before recomputing the result.</p>",
+    "heading": "Worked Example 3 - A localized reversal spreads",
+    "kind": "example"
+   },
+   {
+    "body": "<p><b>Problem.</b> Two dilute magnons have wave numbers <i>k<sub>1</sub></i> and <i>k<sub>2</sub></i>. Find their bulk energy and state what contact still determines.</p><p><b>Representation.</b> Use the two-coefficient plane-wave ansatz in the ordered region, then distinguish the separated equation from the adjacency boundary.</p><p><b>Solution.</b> Each assignment is an eigenfunction of the two separated difference operators, so <i>E=2A[1-cos(k<sub>1</sub>b)]+2A[1-cos(k<sub>2</sub>b)]</i>. The coefficients <i>A<sub>12</sub></i> and <i>A<sub>21</sub></i> are not fixed by bulk additivity; their ratio is fixed by the adjacent-bond equation and carries the scattering phase.</p><p><b>Physical interpretation.</b> Additive continuum energy does not mean absence of interaction: contact is encoded in the relative coefficient, and complex momenta can support a bound pair.</p><p><b>Verification.</b> Substitution into the bulk equation gives the same energy for both assignments; substitution at <i>n=m+1</i> supplies an additional independent condition.</p><p><b>Extension.</b> Describe how a discrete branch outside the two-magnon continuum signals a contact-bound state.</p><p><b>Why this solution is trustworthy.</b> The independent check is: Substitution into the bulk equation gives the same energy for both assignments; substitution at <i>n=m+1</i> supplies an additional independent condition. For the extension-Describe how a discrete branch outside the two-magnon continuum signals a contact-bound state.-identify the first equation or modeling assumption that changes before recomputing the result.</p>",
+    "heading": "Worked Example 4 - Separated two-magnon energy",
+    "kind": "example"
+   },
+   {
+    "body": "<p><b>Problem.</b> Show why two identical spinless fermions cannot occupy the same orbital (ϕ).</p><p><b>Representation.</b> Write the normalized antisymmetric two-particle combination before setting the orbitals equal.</p><p><b>Solution.</b> The numerator is <i>ϕ(1)ϕ(2)-ϕ(2)ϕ(1)=0</i>. The putative state has zero norm, so it is absent from the fermionic Hilbert space.</p><p><b>Physical interpretation.</b> Exclusion follows from state symmetry, not from a short-range repulsive force.</p><p><b>Verification.</b> Exchanging labels changes the sign, while the zero function is the only result when both factors coincide.</p><p><b>Extension.</b> Explain how opposite electron spins allow the same spatial orbital.</p><p><b>Why this solution is trustworthy.</b> The independent check is: Exchanging labels changes the sign, while the zero function is the only result when both factors coincide. For the extension-Explain how opposite electron spins allow the same spatial orbital.-identify the first equation or modeling assumption that changes before recomputing the result.</p>",
+    "heading": "Worked Example 5 - Fermion exclusion from antisymmetry",
+    "kind": "example"
+   },
+   {
+    "body": "<p><b>Problem.</b> List the six π-orbital energies of the equal-bond ring and their degeneracies.</p><p><b>Representation.</b> Evaluate the cosine at <i>2π s/6</i> and pair <i>s</i> with (-s).</p><p><b>Solution.</b> The levels are <i>E<sub>0</sub>-2A</i> once, <i>E<sub>0</sub>-A</i> twice, <i>E<sub>0</sub>+A</i> twice, and <i>E<sub>0</sub>+2A</i> once. Including spin doubles the capacity of every spatial orbital.</p><p><b>Physical interpretation.</b> Ring symmetry produces the paired traveling waves.</p><p><b>Verification.</b> The total number of spatial states is <i>1+2+2+1=6</i>.</p><p><b>Extension.</b> Form real standing-wave combinations within a degenerate pair.</p><p><b>Why this solution is trustworthy.</b> The independent check is: The total number of spatial states is <i>1+2+2+1=6</i>. For the extension-Form real standing-wave combinations within a degenerate pair.-identify the first equation or modeling assumption that changes before recomputing the result.</p>",
+    "heading": "Worked Example 6 - Benzene orbital table",
+    "kind": "example"
+   },
+   {
+    "body": "<p><b>Problem.</b> Fill six π electrons and compute the independent-particle ground energy.</p><p><b>Representation.</b> Put two opposite-spin electrons in each lowest spatial orbital.</p><p><b>Solution.</b> Occupy <i>s=0</i> twice and <i>s=±1</i> twice each. The total is <i>2(E<sub>0</sub>-2A)+4(E<sub>0</sub>-A)=6E<sub>0</sub>-8A</i>.</p><p><b>Physical interpretation.</b> The next orbital lies across a closed-shell gap, supporting chemical stability.</p><p><b>Verification.</b> Six electrons and six occupied spin-orbitals are counted; no complete spin-orbital is repeated.</p><p><b>Extension.</b> Find the simplest one-electron promotion energy.</p><p><b>Why this solution is trustworthy.</b> The independent check is: Six electrons and six occupied spin-orbitals are counted; no complete spin-orbital is repeated. For the extension-Find the simplest one-electron promotion energy.-identify the first equation or modeling assumption that changes before recomputing the result.</p>",
+    "heading": "Worked Example 7 - Benzene ground energy",
+    "kind": "example"
+   },
+   {
+    "body": "<p><b>Problem.</b> Find the four open-chain orbital energies for <i>N=4</i>.</p><p><b>Representation.</b> Use <i>kb=π s/5</i> for <i>s=1,2,3,4</i>.</p><p><b>Solution.</b> They are <i>E<sub>s</sub>=E<sub>0</sub>-2Acos(sπ/5)</i>. The first two lie below <i>E<sub>0</sub></i>, and four π electrons fill them. The spectrum is symmetric because <i>E<sub>5-s</sub>-E<sub>0</sub>=-(E<sub>s</sub>-E<sub>0</sub>)</i>.</p><p><b>Physical interpretation.</b> Open ends replace the ring's phase quantization by standing-wave nodes.</p><p><b>Verification.</b> The sine modes vanish at <i>n=0</i> and <i>n=5</i> and give exactly four orthogonal orbitals.</p><p><b>Extension.</b> Compare the frontier gap with the six-site open chain.</p><p><b>Why this solution is trustworthy.</b> The independent check is: The sine modes vanish at <i>n=0</i> and <i>n=5</i> and give exactly four orthogonal orbitals. For the extension-Compare the frontier gap with the six-site open chain.-identify the first equation or modeling assumption that changes before recomputing the result.</p>",
+    "heading": "Worked Example 8 - Butadiene levels",
+    "kind": "example"
+   },
+   {
+    "body": "<p><b>Problem.</b> Predict the qualitative absorption trend when a conjugated chain is lengthened.</p><p><b>Representation.</b> Track how the allowed <i>k</i> spacing changes and infer the frontier gap.</p><p><b>Solution.</b> The spacing <i>Δ k~π/[(N+1)b]</i> decreases with <i>N</i>. Near the occupied frontier this generally makes adjacent orbital energies closer, so the lowest strong electronic absorption shifts to lower energy and longer wavelength.</p><p><b>Physical interpretation.</b> Extended conjugation can bring absorption into the visible range.</p><p><b>Verification.</b> The conclusion is a trend; precise wavelengths require unequal bonds, correlation, and vibronic structure.</p><p><b>Extension.</b> Predict the effect of twisting one bond by ninety degrees.</p><p><b>Why this solution is trustworthy.</b> The independent check is: The conclusion is a trend; precise wavelengths require unequal bonds, correlation, and vibronic structure. For the extension-Predict the effect of twisting one bond by ninety degrees.-identify the first equation or modeling assumption that changes before recomputing the result.</p>",
+    "heading": "Worked Example 9 - Conjugation and color",
+    "kind": "example"
+   },
+   {
+    "body": "<p><b>Problem.</b> A single site energy in the benzene model changes by a small <i>δ</i>. What happens qualitatively?</p><p><b>Representation.</b> Treat the site change as a symmetry-breaking perturbation and inspect equal-magnitude ring orbitals.</p><p><b>Solution.</b> Every unperturbed traveling wave has probability <i>1/6</i> on that site, so each nondegenerate first-order shift is <i>δ/6</i>. Within a degenerate pair, the perturbation must be diagonalized and generally splits the pair into combinations with different weight at the substituted site.</p><p><b>Physical interpretation.</b> Local chemistry can split symmetry-protected degeneracies.</p><p><b>Verification.</b> The trace of the perturbation within the full six-orbital space is <i>δ</i>, matching the changed on-site matrix element.</p><p><b>Extension.</b> Determine which real combination can have a node at the substituted site.</p><p><b>Why this solution is trustworthy.</b> The independent check is: The trace of the perturbation within the full six-orbital space is <i>δ</i>, matching the changed on-site matrix element. For the extension-Determine which real combination can have a node at the substituted site.-identify the first equation or modeling assumption that changes before recomputing the result.</p>",
+    "heading": "Worked Example 10 - A substituted ring",
+    "kind": "example"
+   },
+   {
+    "body": "<p><b>Problem.</b> How many particles of one species fill a level of angular momentum <i>j=5/2</i>?</p><p><b>Representation.</b> Count magnetic substates and apply one fermion per complete state.</p><p><b>Solution.</b> There are <i>2j+1=6</i> values of <i>m</i>, so the level holds six identical nucleons of a given species. Protons and neutrons have separate occupation counts.</p><p><b>Physical interpretation.</b> Degeneracy determines where a shell or subshell closure can occur.</p><p><b>Verification.</b> List <i>m=-5/2,-3/2,-1/2,1/2,3/2,5/2</i>.</p><p><b>Extension.</b> Include an additional isospin degeneracy only if the Hamiltonian treats the species as equivalent.</p><p><b>Why this solution is trustworthy.</b> The independent check is: List <i>m=-5/2,-3/2,-1/2,1/2,3/2,5/2</i>. For the extension-Include an additional isospin degeneracy only if the Hamiltonian treats the species as equivalent.-identify the first equation or modeling assumption that changes before recomputing the result.</p>",
+    "heading": "Worked Example 11 - Shell degeneracy count",
+    "kind": "example"
+   },
+   {
+    "body": "<p><b>Problem.</b> Observed two-particle energies differ systematically from sums of measured one-particle energies. What does that show?</p><p><b>Representation.</b> Separate errors in the chosen one-particle spectrum from residual pair-dependent effects.</p><p><b>Solution.</b> If the discrepancy depends on which pair of orbitals is occupied, no single redefinition of all one-particle energies can remove it. The pattern measures a residual interaction or configuration mixing omitted from <i>Σ<sub>i</sub> h(i)</i>.</p><p><b>Physical interpretation.</b> Failure can be informative: it identifies the structure needed beyond the mean field.</p><p><b>Verification.</b> A common constant shift would affect all fixed-particle configurations equally and cannot explain pair-selective splittings.</p><p><b>Extension.</b> Design a comparison that distinguishes pairing from a generic constant correction.</p><p><b>Why this solution is trustworthy.</b> The independent check is: A common constant shift would affect all fixed-particle configurations equally and cannot explain pair-selective splittings. For the extension-Design a comparison that distinguishes pairing from a generic constant correction.-identify the first equation or modeling assumption that changes before recomputing the result.</p>",
+    "heading": "Worked Example 12 - Diagnosing the approximation",
+    "kind": "example"
+   },
+   {
+    "body": "<p><b>Question.</b> Why does the <i>k=0</i> magnon cost zero energy in the isotropic model?</p>",
+    "heading": "Concept Check 1",
+    "kind": "check",
+    "answer": "<p><b>Answer.</b> It is a uniform infinitesimal rotation of the fully aligned state; rotational symmetry makes all global orientations degenerate.</p>"
+   },
+   {
+    "body": "<p><b>Question.</b> When is a two-magnon energy approximately additive?</p>",
+    "heading": "Concept Check 2",
+    "kind": "check",
+    "answer": "<p><b>Answer.</b> When the magnons are dilute and their amplitudes rarely sample adjacency, so the separated difference equation dominates.</p>"
+   },
+   {
+    "body": "<p><b>Question.</b> Does an independent-particle model permit naming identical particles?</p>",
+    "heading": "Concept Check 3",
+    "kind": "check",
+    "answer": "<p><b>Answer.</b> No. Independence concerns the Hamiltonian approximation; Bose or Fermi exchange symmetry remains mandatory.</p>"
+   },
+   {
+    "body": "<p><b>Question.</b> Why are (+s) and (-s) benzene orbitals degenerate?</p>",
+    "heading": "Concept Check 4",
+    "kind": "check",
+    "answer": "<p><b>Answer.</b> Equal-bond ring symmetry makes their cosine energies equal; they span one degenerate subspace.</p>"
+   },
+   {
+    "body": "<p><b>Question.</b> What selects sine rather than exponential orbitals on an open chain?</p>",
+    "heading": "Concept Check 5",
+    "kind": "check",
+    "answer": "<p><b>Answer.</b> Zero-amplitude boundary conditions beyond the two ends require standing waves with endpoint nodes.</p>"
+   },
+   {
+    "body": "<p><b>Question.</b> Why is one fitted transfer integral not expected to reproduce every molecular line?</p>",
+    "heading": "Concept Check 6",
+    "kind": "check",
+    "answer": "<p><b>Answer.</b> The one-orbital, equal-bond, independent-electron model omits correlation, geometry, vibrations, and other orbitals.</p>"
+   },
+   {
+    "body": "<p><b>Question.</b> What is the physical content of a shell closure?</p>",
+    "heading": "Concept Check 7",
+    "kind": "check",
+    "answer": "<p><b>Answer.</b> A group of available states is filled and the next particle must cross an appreciable one-particle energy gap.</p>"
+   },
+   {
+    "body": "<p><b>Question.</b> Why is nuclear spin-orbit coupling essential?</p>",
+    "heading": "Concept Check 8",
+    "kind": "check",
+    "answer": "<p><b>Answer.</b> It reorders and splits mean-field levels so their closures align with observed nuclear magic numbers.</p>"
+   }
+  ]
+ },
+ {
+  "id": "review",
+  "title": "Review and reference",
+  "page": 23,
+  "groups": [
+   {
+    "body": "<p>Do not equate a magnon with a permanently tagged reversed atom: the excitation is a coherent amplitude over sites. Do not extend the separated two-magnon equation through adjacency without checking the changed bond count. Do not call product factors distinguishable particles; the total state still requires Bose or Fermi symmetry. Fermionic exclusion applies to complete one-particle states, so two electrons of opposite spin may share a spatial orbital. Degenerate traveling waves are not extra levels beyond the dimension of their subspace. A Hamiltonian's additive constant is conventional, but gaps and occupation-dependent differences are observable. A fitted <i>A</i> is an effective parameter, not a universal chemical constant. Longer chains narrow level spacings only when coherent conjugation persists. Finally, shell closure means a comparative energy gap; it does not make residual interactions, deformation, or correlation disappear.</p>",
+    "heading": "Common mistake",
+    "kind": "alert"
+   },
+   {
+    "body": "<p>Nearest-neighbor exchange turns one spin reversal into a lattice wave with <i>E=2A(1-cos kb)</i> and long-wave effective mass ℏ<i><sup>2</sup>/(2Ab<sup>2</sup>)</i>. Two such waves have additive energy only away from their contact boundary. This motivates the independent-particle approximation: replace the many-body Hamiltonian by a sum of effective one-particle operators, while retaining exact permutation symmetry. Applied to a six-site ring, the method explains benzene's <i>s=0,±1,±2,3</i> orbital pattern and closed π shell. Applied to open conjugated chains, it gives sine orbitals, length-dependent gaps, and qualitative color and reactivity trends. Applied to atoms and nuclei, it becomes a mean-field shell model whose successes are shell gaps and whose discrepancies expose spin-orbit structure and residual interactions. Its value lies not in pretending particles never interact, but in choosing a transparent reference description and testing exactly where it fails.</p>",
+    "heading": "Chapter summary",
+    "major": true
+   },
+   {
+    "heading": "Formula sheet",
+    "kind": "part",
+    "body": ""
+   },
+   {
+    "body": "<span class=\"fl-display\">H|x_n\\rangle =-A(|x_{n+1}\\rangle +|x_{n-1}\\rangle -2|x_n\\rangle ),\\quad E(k)=2A[1-\\cos (kb)]</span>",
+    "heading": "15-1 Spin waves"
+   },
+   {
+    "body": "<span class=\"fl-display\">a_{mn}=A_{12}e^{i(k_1x_m+k_2x_n)}+A_{21}e^{i(k_2x_m+k_1x_n)},\\quad E=E(k_1)+E(k_2),\\quad\\frac{A_{21}}{A_{12}}=-\\frac{1+z_1z_2-2z_2}{1+z_1z_2-2z_1},\\quad z_r=e^{ik_r b}</span>",
+    "heading": "15-2 Two spin waves"
+   },
+   {
+    "body": "<span class=\"fl-display\">H\\simeq\\sum_i h(i),\\quad E_{\\{n_\\alpha \\}}=\\sum_\\alpha  n_\\alpha \\varepsilon_\\alpha</span>",
+    "heading": "15-3 Independent particles"
+   },
+   {
+    "body": "<span class=\"fl-display\">E_s=E_0-2A\\cos \\left(\\frac{2\\pi s}6\\right),\\quad E_\\mathrm{ground}=6E_0-8A</span>",
+    "heading": "15-4 The benzene molecule"
+   },
+   {
+    "body": "<span class=\"fl-display\">a_n\\propto\\sin (kbn),\\quad kb=\\frac{\\pi s}{N+1},\\quad E_s=E_0-2A\\cos \\left(\\frac{\\pi s}{N+1}\\right)</span>",
+    "heading": "15-5 More organic chemistry"
+   },
+   {
+    "body": "<span class=\"fl-display\">H_\\mathrm{eff}=\\sum_i\\left[\\frac{p_i^2}{2m}+V_\\mathrm{mean}(\\mathbf r_i)+V_\\mathrm{so}(i)\\right]+H_\\mathrm{residual}</span>",
+    "heading": "15-6 Other uses of the approximation"
+   },
+   {
+    "body": "<ul><li><b>exchange operator.</b> An operator that swaps the states attached to two particle or site labels.</li><li><b>magnon.</b> A quantized collective spin-wave excitation of an ordered magnetic system.</li><li><b>dispersion.</b> The relation between an excitation's energy and wave number.</li><li><b>effective mass.</b> The mass parameter inferred from the local curvature of an energy band.</li><li><b>contact condition.</b> The special equation that applies when two lattice excitations occupy neighboring positions.</li><li><b>independent-particle approximation.</b> A representation in which the effective Hamiltonian is a sum of one-particle operators.</li><li><b>occupation number.</b> The number of particles assigned to a one-particle state.</li><li><b>spin-orbital.</b> A complete one-electron state containing both spatial and spin dependence.</li><li><b>transfer integral.</b> A matrix element coupling orbitals on neighboring sites.</li><li><b>closed shell.</b> A filled group of levels separated from the next available level by a gap.</li><li><b>conjugation.</b> Coherent overlap of adjacent orbitals that supports delocalized electronic states.</li><li><b>mean field.</b> An effective one-particle potential representing the average action of other particles.</li><li><b>residual interaction.</b> The interaction left after the chosen independent-particle Hamiltonian is removed.</li><li><b>magic number.</b> A particle count associated with enhanced nuclear stability from a major shell closure.</li></ul>",
+    "heading": "Glossary",
+    "major": true
+   }
+  ]
+ }
+]);

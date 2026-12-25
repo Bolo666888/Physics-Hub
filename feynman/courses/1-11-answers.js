@@ -1,0 +1,602 @@
+Feynman.add('1-11', 'answers', {
+ "MCQ-01": {
+  "answer": "D",
+  "page": 3,
+  "why": "<p>A symmetry is defined relative to a named operation and a named invariant feature. The law or observable relation remains unchanged even though its coordinate description may change.</p>",
+  "other": {
+   "A": "<p>Relevant external influences must be included or transformed, not ignored. Omitting them can create an apparent symmetry failure.</p>",
+   "B": "<p>That describes a highly symmetric state, not the general meaning of symmetry of a physical law. Many asymmetric states obey symmetric laws.</p>",
+   "C": "<p>Symmetry does not require each coordinate component to retain its value; rotated components normally change. Invariant physical content is the goal.</p>"
+  }
+ },
+ "MCQ-02": {
+  "answer": "B",
+  "page": 3,
+  "why": "<p>A central-force law is formulated without a preferred spatial direction. A particular set of planet positions can be irregular, yet rotating the complete configuration gives another solution of the same law. This separates law symmetry from state symmetry.</p>",
+  "other": {
+   "A": "<p>A change of units is not a rotation of the physical system, and a ruler should not change its physical length when turned.</p>",
+   "C": "<p>A law tied to geographic north without a physical north-selecting influence lacks rotational invariance rather than illustrating it.</p>",
+   "D": "<p>Spatial rotation does not change the transformation type of temperature; it remains a scalar.</p>"
+  }
+ },
+ "MCQ-03": {
+  "answer": "B",
+  "page": 4,
+  "why": "<p>A responsible symmetry test first checks system boundaries, external fields, initial conditions, walls, and calibration. A difference may reveal an omitted cause that remained tied to one location.</p>",
+  "other": {
+   "A": "<p>Different behavior need not involve energy conservation at all; a stray field can exchange energy with the apparatus.</p>",
+   "C": "<p>One unexplained discrepancy is not enough to overthrow translational symmetry of every law, especially before the two physical situations are shown equivalent.</p>",
+   "D": "<p>Coordinates can describe both experiments even if their outcomes differ. Description and symmetry are separate questions.</p>"
+  }
+ },
+ "MCQ-04": {
+  "answer": "A",
+  "page": 4,
+  "why": "<p>In the passive story the physical object is fixed while the basis changes. In the active story the object rotates relative to a fixed basis. That distinction explains why the component matrices can have opposite sine signs.</p>",
+  "other": {
+   "B": "<p>The stories are related but not identical. Confusing them is a common source of sign errors, so the operation and sign convention must be stated.</p>",
+   "C": "<p>Passive coordinate changes are available in two or three dimensions.</p>",
+   "D": "<p>Neither transformation changes mass merely by rotating space or axes.</p>"
+  }
+ },
+ "MCQ-05": {
+  "answer": "A",
+  "page": 4,
+  "why": "<p>If every object and influence moves together, no relative arrangement changes. Obtaining the same result would then be automatic and would not test which subset of conditions is physically relevant.</p>",
+  "other": {
+   "B": "<p>A purely spatial translation leaves the time coordinate unchanged in the chapter's setting.</p>",
+   "C": "<p>Newton's laws do not require a wall. A wall is merely an example of an environmental influence that might spoil a poorly designed comparison.</p>",
+   "D": "<p>Translation can be applied mathematically to systems of any size; size is not the objection.</p>"
+  }
+ },
+ "MCQ-06": {
+  "answer": "D",
+  "page": 4,
+  "why": "<p>The device depends on the direction of Earth's gravitational field. Rotating only the case changes its relation to that external vector. The failure exposes an incomplete transformed system, not an axis preferred by the mechanical law.</p>",
+  "other": {
+   "A": "<p>Tilting does not change the clock's mass.</p>",
+   "B": "<p>A pendulum clock is an extended apparatus, not a scalar physical quantity.</p>",
+   "C": "<p>Rotational symmetry applies to laws in the presence of fields when the fields and sources are transformed consistently.</p>"
+  }
+ },
+ "MCQ-07": {
+  "answer": "C",
+  "page": 4,
+  "why": "<p>A symmetric law maps allowed solutions into allowed solutions. A particular solution may change under that operation and need not be invariant itself.</p>",
+  "other": {
+   "A": "<p>Requiring every photograph to remain identical confuses state symmetry with law symmetry and would exclude most ordinary solutions.</p>",
+   "B": "<p>A nonsymmetric state can arise from symmetric equations through particular sources or initial conditions.</p>",
+   "D": "<p>The distinction is essential: law symmetry concerns equation form, whereas state symmetry concerns one configuration.</p>"
+  }
+ },
+ "MCQ-08": {
+  "answer": "A",
+  "page": 5,
+  "why": "<p>Direct substitution gives <i>x'=11.0-4.0=7.0 m</i>. A point at the primed origin would have <i>x=4.0 m</i>, confirming the sign convention.</p>",
+  "other": {
+   "B": "<p><i>-7 m</i> has the correct magnitude but wrong sign.</p>",
+   "C": "<p><i>15 m</i> results from adding the origin displacement instead of subtracting it in the stated transformation.</p>",
+   "D": "<p><i>-15 m</i> comes from reversing both the relation and sign without justification.</p>"
+  }
+ },
+ "MCQ-09": {
+  "answer": "C",
+  "page": 5,
+  "why": "<p>The common offset cancels:</p><span data-pending=\"1-11A-05-23\"></span><p>Thus displacement is invariant under a fixed common origin shift.</p>",
+  "other": {
+   "A": "<p>Distances to different origins can differ, so this is not guaranteed.</p>",
+   "B": "<p>The new origin has coordinate zero in its own system but generally coordinate <b><i>d</i></b> in the old system; the numerical coordinate is not a shared invariant.</p>",
+   "D": "<p>Position vectors depend on the chosen origin and change by <i>-</i><b><i>d</i></b>.</p>"
+  }
+ },
+ "MCQ-10": {
+  "answer": "A",
+  "page": 5,
+  "why": "<p>With constant <b><i>d</i></b>, its first and second time derivatives vanish. Differentiating <b><i>r</i></b><i>'=</i><b><i>r</i></b><i>-</i><b><i>d</i></b> therefore gives identical velocity and acceleration. Positions differ, but their time-change rates agree.</p>",
+  "other": {
+   "B": "<p>Subtracting a displacement vector from velocity is dimensionally invalid.</p>",
+   "C": "<p>A coordinate translation does not make a moving particle stationary.</p>",
+   "D": "<p>Adding position offset to acceleration also mixes incompatible units.</p>"
+  }
+ },
+ "MCQ-11": {
+  "answer": "C",
+  "page": 6,
+  "why": "<p>Differentiating twice gives <b><i>a</i></b><i>'=</i><b><i>a</i></b><i>-</i><b><i>d</i></b><i>̈</i>. Equality follows precisely when the origin has zero acceleration, including a fixed origin or one moving at constant velocity.</p>",
+  "other": {
+   "A": "<p>A uniformly accelerating origin has nonzero <b><i>d</i></b><i>̈</i>, so accelerations differ by that constant.</p>",
+   "B": "<p>Nonzero origin velocity is compatible with equal accelerations only if that velocity is constant.</p>",
+   "D": "<p>The offset need not be zero; it may be constant or linear in time.</p>"
+  }
+ },
+ "MCQ-12": {
+  "answer": "C",
+  "page": 6,
+  "why": "<p>Translating both positions by the same <b><i>d</i></b> yields</p><span data-pending=\"1-11A-06-25\"></span><p>A law built from relative separation does not select an absolute origin.</p>",
+  "other": {
+   "A": "<p>A coordinate translation does not change mass, but that fact is not why the separation is preserved.</p>",
+   "B": "<p>Force is a vector under rotations; calling it a scalar does not explain translation invariance.</p>",
+   "D": "<p>Individual position vectors change under an origin shift; only their difference is invariant.</p>"
+  }
+ },
+ "MCQ-13": {
+  "answer": "A",
+  "page": 6,
+  "why": "<p>Differentiate <i>x'=x-Ut</i>: <i>v<sub>x</sub>'=v<sub>x</sub>−U</i>. Differentiate once more with constant <i>U</i>: <i>a<sub>x</sub>'=a<sub>x</sub></i>.</p>",
+  "other": {
+   "B": "<p>Velocity must change by the frame speed, while constant frame speed has zero derivative and cannot be subtracted from acceleration.</p>",
+   "C": "<p>Position and velocity generally differ between the frames; equality is not the transformation given.</p>",
+   "D": "<p>The velocity sign is wrong, and a particle can accelerate in either constant-velocity frame.</p>"
+  }
+ },
+ "MCQ-14": {
+  "answer": "B",
+  "page": 6,
+  "why": "<p>Homogeneity means that after all relevant relations are transformed, the governing law has the same form at another spatial location.</p>",
+  "other": {
+   "A": "<p>No absolute origin is selected. A center-of-mass origin can be convenient but is not required by fundamental law form.</p>",
+   "C": "<p>Particular states such as a localized planet are not spatially uniform.</p>",
+   "D": "<p>Fields can vary because physical sources and states vary with position. Homogeneity is a statement about law form, not uniform measured values.</p>"
+  }
+ },
+ "MCQ-15": {
+  "answer": "C",
+  "page": 7,
+  "why": "<p>For a passive counterclockwise rotation of axes, projection on the new <i>x'</i>-axis gives <i>x'=xcosθ+ysinθ</i>.</p>",
+  "other": {
+   "A": "<p>This swaps the sine and cosine roles and fails the <i>θ=0</i> check because it would give <i>x'=y</i>.</p>",
+   "B": "<p>Coordinates and an angle cannot be added; the expression is dimensionally and geometrically meaningless.</p>",
+   "D": "<p>This upper-right minus sign belongs to the common active counterclockwise vector rotation convention, not the passive convention stated.</p>"
+  }
+ },
+ "MCQ-16": {
+  "answer": "B",
+  "page": 7,
+  "why": "<p>With <i>cos90°=0</i> and <i>sin90°=1</i>,</p><span data-pending=\"1-11A-07-27\"></span><p>The squared length remains <i>4<sup>2</sup>+(-3)<sup>2</sup>=25</i>.</p>",
+  "other": {
+   "A": "<p><i>(-4,3)</i> corresponds to actively rotating the vector counterclockwise rather than passively rotating the axes.</p>",
+   "C": "<p>Components remain unchanged only for zero rotation or special vectors aligned with rotation-invariant directions.</p>",
+   "D": "<p>This changes length and is not produced by the stated rotation.</p>"
+  }
+ },
+ "MCQ-17": {
+  "answer": "D",
+  "page": 7,
+  "why": "<p>Rotations are length-preserving transformations, so the magnitude remains <i>13</i>. Equivalently, <i>Q<sup>T</sup>Q=I</i> preserves <b><i>A</i></b><i>·</i><b><i>A</i></b>.</p>",
+  "other": {
+   "A": "<p>Components depend on angle, but magnitude does not under a pure rotation.</p>",
+   "B": "<p>A nonzero vector cannot become the zero vector under an invertible rotation.</p>",
+   "C": "<p><i>169</i> is the squared magnitude, not the magnitude.</p>"
+  }
+ },
+ "MCQ-18": {
+  "answer": "B",
+  "page": 7,
+  "why": "<p>The defining property of a vector is that its components mix under rotations as displacement components do. Force is experimentally and theoretically treated as such a vector, so it follows the same rotation law.</p>",
+  "other": {
+   "A": "<p>An arbitrary triple need not be a vector.</p>",
+   "C": "<p>Force is not defined as distance divided by time; that has velocity units.</p>",
+   "D": "<p>Force and position do not have the same units, and shared units are not a transformation criterion.</p>"
+  }
+ },
+ "MCQ-19": {
+  "answer": "D",
+  "page": 7,
+  "why": "<p>If <i>θ</i> is constant, derivatives of <i>sinθ</i> and <i>cosθ</i> vanish. Acceleration components then transform with the same constant linear combinations as force components.</p>",
+  "other": {
+   "A": "<p>Forces may have components on all three axes; the argument explicitly mixes them.</p>",
+   "B": "<p>The proof applies to moving particles. Rest is unnecessary.</p>",
+   "C": "<p>Gravity may be present if treated as a vector force and transformed consistently.</p>"
+  }
+ },
+ "MCQ-20": {
+  "answer": "B",
+  "page": 8,
+  "why": "<p>The gravitational field supplies a physical direction. Tilting only the apparatus changes its orientation relative to that vector, so the physical configuration is not a rotated copy of the complete original system.</p>",
+  "other": {
+   "A": "<p>Proper rotations preserve length.</p>",
+   "C": "<p>Newton's vector law has no preferred coordinate axis. Convenient alignment with gravity is a choice, not a requirement.</p>",
+   "D": "<p>Mass remains a scalar.</p>"
+  }
+ },
+ "MCQ-21": {
+  "answer": "D",
+  "page": 8,
+  "why": "<p>A constant reorientation merely changes components. A time-dependent basis has nonzero basis derivatives and introduces rotating-frame acceleration terms.</p>",
+  "other": {
+   "A": "<p>Centrifugal, Coriolis, and related terms are precisely extra effects in rotating coordinates.</p>",
+   "B": "<p>Kinetic energy built from <b><i>v</i></b><i>·</i><b><i>v</i></b> is unchanged by a fixed spatial rotation within the same frame.</p>",
+   "C": "<p>A fixed absolute angular orientation is not selected by rotationally invariant law; continuing rotation can nevertheless be detected.</p>"
+  }
+ },
+ "MCQ-22": {
+  "answer": "D",
+  "page": 8,
+  "why": "<p><i>Q<sup>T</sup>Q=I</i> means <i>Q<sup>−1</sup>=Q<sup>T</sup></i>. Then</p><span data-pending=\"1-11A-08-24\"></span>",
+  "other": {
+   "A": "<p>A rotation matrix is invertible, so it cannot square to the zero matrix.</p>",
+   "B": "<p>A matrix of ones is not generally length preserving or invertible.</p>",
+   "C": "<p><i>Q<sup>T</sup>Q=0</i> would destroy nonzero lengths.</p>"
+  }
+ },
+ "MCQ-23": {
+  "answer": "A",
+  "page": 8,
+  "why": "<p>Transformation behavior is the precise criterion: vector components must change under rotated axes as displacement components do.</p>",
+  "other": {
+   "B": "<p>A positive number with units is typically a scalar magnitude, not necessarily a vector.</p>",
+   "C": "<p>Three readings might be unrelated or might obey another transformation rule. The count alone proves nothing.</p>",
+   "D": "<p>An arrow is a representation only when the quantity obeys vector rules; an arbitrary drawing does not create a vector.</p>"
+  }
+ },
+ "MCQ-24": {
+  "answer": "C",
+  "page": 9,
+  "why": "<p>Temperature at an event does not depend on how spatial axes are oriented, making it a scalar under these rotations.</p>",
+  "other": {
+   "A": "<p>Force is also a vector.</p>",
+   "B": "<p>Velocity has direction and components that mix under rotation, so it is a vector.</p>",
+   "D": "<p>Displacement transforms as the prototype vector.</p>"
+  }
+ },
+ "MCQ-25": {
+  "answer": "B",
+  "page": 9,
+  "why": "<p>A component triple represents a vector only when coordinate changes mix those entries according to the vector transformation law. This lets one geometric object have consistent descriptions on different axes.</p>",
+  "other": {
+   "A": "<p>Ordinary spatial vectors in three dimensions have three components, not four.</p>",
+   "C": "<p>Measured forces, velocities, and displacements are standard vector examples; measurement does not prevent vector status.</p>",
+   "D": "<p>Vector components can be negative, zero, or positive.</p>"
+  }
+ },
+ "MCQ-26": {
+  "answer": "C",
+  "page": 9,
+  "why": "<p>A component is a projection onto one selected direction. Rotating that direction changes the projection. The vector is unchanged if all new components follow the correct rotation law and invariant checks such as magnitude agree.</p>",
+  "other": {
+   "A": "<p>Rotations preserve the vector magnitude even though individual projections change.</p>",
+   "B": "<p>A coordinate rotation does not change physical units.</p>",
+   "D": "<p>No force is needed; the component can change purely because the measuring axis changes.</p>"
+  }
+ },
+ "MCQ-27": {
+  "answer": "D",
+  "page": 9,
+  "why": "<p>The magnitude is</p><span data-pending=\"1-11A-10-20\"></span><p>The negative component is squared.</p>",
+  "other": {
+   "A": "<p><i>11</i> is the sum of component magnitudes, not the Euclidean magnitude.</p>",
+   "B": "<p><i>√(13)</i> omits the <i>z</i>-component contribution.</p>",
+   "C": "<p><i>49</i> is the squared magnitude, not the magnitude.</p>"
+  }
+ },
+ "MCQ-28": {
+  "answer": "C",
+  "page": 10,
+  "why": "<p>Divide the vector by its magnitude:</p><span data-pending=\"1-11A-10-21\"></span><p>Its squared magnitude is <i>9/25+16/25=1</i>.</p>",
+  "other": {
+   "A": "<p>These reciprocal-looking entries do not preserve the direction ratio correctly and do not have magnitude one.</p>",
+   "B": "<p>The vector <i>(3,4,0)</i> has magnitude 5, so it is not a unit vector.</p>",
+   "D": "<p>Dividing each nonzero component by itself would not be the correct normalization method; the listed entries also lack unit magnitude.</p>"
+  }
+ },
+ "MCQ-29": {
+  "answer": "D",
+  "page": 10,
+  "why": "<p>If <b><i>r</i></b><i><sub>i</sub>'=</i><b><i>r</i></b><i><sub>i</sub>−</i><b><i>d</i></b>, then position changes, while</p><span data-pending=\"1-11A-10-22\"></span><p>Displacement is origin-independent under the common fixed translation.</p>",
+  "other": {
+   "A": "<p>This reverses the correct result.</p>",
+   "B": "<p>Both are represented with vectors, though position is tied to an origin and displacement is a free difference vector.</p>",
+   "C": "<p>A common shift affects each position vector but cancels from a difference.</p>"
+  }
+ },
+ "MCQ-30": {
+  "answer": "C",
+  "page": 10,
+  "why": "<p>Add matching components:</p><span data-pending=\"1-11A-11-25\"></span><p>No magnitudes or angles are needed.</p>",
+  "other": {
+   "A": "<p>Vector addition is componentwise, not component multiplication.</p>",
+   "B": "<p>This resembles subtracting with inconsistent component order.</p>",
+   "D": "<p>The <i>y</i>-component should be <i>-1+5=4</i>, and the <i>z</i>-component should be <i>3+1=4</i>.</p>"
+  }
+ },
+ "MCQ-31": {
+  "answer": "D",
+  "page": 11,
+  "why": "<p>Perpendicular displacements add to <i>(6,8) m</i>, whose magnitude is</p><span data-pending=\"1-11A-11-26\"></span>",
+  "other": {
+   "A": "<p><i>14 m</i> is path length, not the straight net displacement.</p>",
+   "B": "<p><i>48</i> is the product of component magnitudes and has square-metre units, not length units.</p>",
+   "C": "<p><i>2 m</i> is an inappropriate difference of leg lengths.</p>"
+  }
+ },
+ "MCQ-32": {
+  "answer": "B",
+  "page": 11,
+  "why": "<p>Since <b><i>B</i></b><i>+(</i><b><i>A</i></b><i>-</i><b><i>B</i></b><i>)=</i><b><i>A</i></b>, the difference must carry the head of <b><i>B</i></b> to the head of <b><i>A</i></b> when tails coincide.</p>",
+  "other": {
+   "A": "<p>A midpoint construction is unrelated to subtraction.</p>",
+   "C": "<p>This arrow is <b><i>B</i></b><i>-</i><b><i>A</i></b>, the negative of the requested difference.</p>",
+   "D": "<p>The difference's direction and length are fixed by the two vectors, not arbitrary.</p>"
+  }
+ },
+ "MCQ-33": {
+  "answer": "C",
+  "page": 11,
+  "why": "<p>Multiplying components by <i>-2</i> produces a vector twice as long and oppositely directed. Its magnitude is <i>|-2||</i><b><i>A</i></b><i>|=2|</i><b><i>A</i></b><i>|</i>.</p>",
+  "other": {
+   "A": "<p>Scalar multiplication of a vector returns a vector; the multiplying factor is the scalar.</p>",
+   "B": "<p>The magnitude doubles, not halves.</p>",
+   "D": "<p>A negative scalar changes direction, and magnitude scales by its absolute value.</p>"
+  }
+ },
+ "MCQ-34": {
+  "answer": "D",
+  "page": 11,
+  "why": "<p>Subtract <b><i>A</i></b>:</p><span data-pending=\"1-11A-12-23\"></span><p>Then multiply by <i>1/2</i>, yielding <b><i>X</i></b><i>=(</i><b><i>B</i></b><i>-</i><b><i>A</i></b><i>)/2</i>.</p>",
+  "other": {
+   "A": "<p>This expression does not follow from applying equal operations to both sides.</p>",
+   "B": "<p>Moving <b><i>A</i></b> to the other side requires subtraction, not addition.</p>",
+   "C": "<p>This multiplies rather than divides after isolating <i>2</i><b><i>X</i></b>.</p>"
+  }
+ },
+ "MCQ-35": {
+  "answer": "A",
+  "page": 12,
+  "why": "<p>With a constant rotation matrix <i>Q</i>, <b><i>A</i></b><i>'=Q</i><b><i>A</i></b>. Differentiation gives <i>d</i><b><i>A</i></b><i>'/dt=Q d</i><b><i>A</i></b><i>/dt</i>, the same vector transformation law.</p>",
+  "other": {
+   "B": "<p>Time is not being treated as a spatial component in this chapter.</p>",
+   "C": "<p>Derivatives can be scalars, vectors, or other objects depending on what is differentiated.</p>",
+   "D": "<p>Fixed Cartesian basis vectors have zero derivatives; nonzero basis derivatives would create additional rotating-frame terms.</p>"
+  }
+ },
+ "MCQ-36": {
+  "answer": "D",
+  "page": 12,
+  "why": "<p>A relative to B is</p><span data-pending=\"1-11A-12-24\"></span>",
+  "other": {
+   "A": "<p>Components are subtracted or added; ratios do not define relative velocity and the notation even hides a sign problem.</p>",
+   "B": "<p>This is B relative to A, the negative of the requested quantity.</p>",
+   "C": "<p>Relative velocity is a difference, not a componentwise sum.</p>"
+  }
+ },
+ "MCQ-37": {
+  "answer": "A",
+  "page": 12,
+  "why": "<p>For constant mass, net force equals mass times the acceleration vector. The compact equality represents all three component equations.</p>",
+  "other": {
+   "B": "<p>The mass belongs multiplying acceleration, not dividing it to obtain force.</p>",
+   "C": "<p>Adding force components from perpendicular axes does not produce a component equation.</p>",
+   "D": "<p>The left side is a vector while <i>m|</i><b><i>a</i></b><i>|</i> is a scalar, so the equation mismatches transformation types.</p>"
+  }
+ },
+ "MCQ-38": {
+  "answer": "B",
+  "page": 12,
+  "why": "<p>Newton's law gives</p><span data-pending=\"1-11A-13-23\"></span><p>Every component is divided by the same scalar mass.</p>",
+  "other": {
+   "A": "<p>Multiplying force by mass has the wrong operation and wrong dimensions.</p>",
+   "C": "<p>The <i>y</i>-component has not been divided by 2.</p>",
+   "D": "<p>These entries do not come from a consistent componentwise division.</p>"
+  }
+ },
+ "MCQ-39": {
+  "answer": "A",
+  "page": 13,
+  "why": "<p>Vector equality means equality of corresponding components on any selected Cartesian basis, giving three simultaneous Newton equations.</p>",
+  "other": {
+   "B": "<p>With positive scalar mass, net force and acceleration are parallel and componentwise proportional.</p>",
+   "C": "<p>Components can be compared only after both vectors are expressed on the same axes.</p>",
+   "D": "<p>Equal magnitudes alone allow different directions and are insufficient for vector equality.</p>"
+  }
+ },
+ "MCQ-40": {
+  "answer": "A",
+  "page": 13,
+  "why": "<p>The velocity change is</p><span data-pending=\"1-11A-13-24\"></span><p>Divide by <i>4.0 s</i> to obtain <i>(-2,2) m s<sup>−2</sup></i>.</p>",
+  "other": {
+   "B": "<p>Equal initial and final speeds do not mean equal velocity vectors.</p>",
+   "C": "<p>This is the velocity change, not the average acceleration; it has not been divided by time.</p>",
+   "D": "<p>The initial <i>x</i>-component decreases, so the <i>x</i>-acceleration must be negative.</p>"
+  }
+ },
+ "MCQ-41": {
+  "answer": "B",
+  "page": 13,
+  "why": "<p>Constant speed makes <i>a<sub>∥</sub>=dv/dt=0</i>, while bending the trajectory requires inward <i>a<sub>⊥</sub>=v<sup>2</sup>/R</i>.</p>",
+  "other": {
+   "A": "<p>Velocity direction changes around the circle, so velocity is not constant.</p>",
+   "C": "<p>If both components vanished, the velocity vector would be constant and the path would be straight rather than circular.</p>",
+   "D": "<p>A tangent acceleration would change speed, contrary to the stated constant speed.</p>"
+  }
+ },
+ "MCQ-42": {
+  "answer": "D",
+  "page": 14,
+  "why": "<p>Tangential acceleration measures speed change, <i>dv/dt</i>. Normal acceleration measures direction change on a local curve, <i>v<sup>2</sup>/R</i>.</p>",
+  "other": {
+   "A": "<p>These expressions have incorrect dimensions: <i>R/v</i> is time, and <i>vR</i> is area per time.</p>",
+   "B": "<p>The formulas are interchanged.</p>",
+   "C": "<p>Tangential acceleration can be nonzero on a curve if speed changes, and normal acceleration requires <i>v<sup>2</sup>/R</i>, not <i>v/R</i>.</p>"
+  }
+ },
+ "MCQ-43": {
+  "answer": "B",
+  "page": 14,
+  "why": "<p>Velocity arrows are free vectors. Their attachment points in a trajectory sketch should not be used as tails for subtraction. Translating them to a common tail makes the arrow from <b><i>v</i></b><i><sub>1</sub></i>'s head to <b><i>v</i></b><i><sub>2</sub></i>'s head equal to <b><i>v</i></b><i><sub>2</sub>−</i><b><i>v</i></b><i><sub>1</sub></i>.</p>",
+  "other": {
+   "A": "<p>Free vectors may be translated parallel to themselves specifically to perform this construction.</p>",
+   "C": "<p>Common placement does not alter magnitude.</p>",
+   "D": "<p>Acceleration uses a velocity difference divided by time, not a sum.</p>"
+  }
+ },
+ "MCQ-44": {
+  "answer": "C",
+  "page": 14,
+  "why": "<p>The Cartesian dot product is the sum of products of corresponding components:</p><span data-pending=\"1-11A-14-24\"></span>",
+  "other": {
+   "A": "<p>Adding all components is not a standard invariant product and changes under rotation.</p>",
+   "B": "<p>A magnitude of a sum is a scalar but is not the dot product itself.</p>",
+   "D": "<p>This is a triple of componentwise products, not the scalar dot product.</p>"
+  }
+ },
+ "MCQ-45": {
+  "answer": "C",
+  "page": 14,
+  "why": "<p>Compute</p><span data-pending=\"1-11A-14-25\"></span><p>The nonzero vectors are therefore perpendicular.</p>",
+  "other": {
+   "A": "<p><i>16</i> results from ignoring negative contributions.</p>",
+   "B": "<p><i>-12</i> might arise from multiplying only selected components.</p>",
+   "D": "<p>The listed triple is a componentwise product, whereas a dot product sums those products to one scalar.</p>"
+  }
+ },
+ "MCQ-46": {
+  "answer": "A",
+  "page": 15,
+  "why": "<p>From <b><i>A</i></b><i>·</i><b><i>B</i></b><i>=ABcosθ=0</i> and <i>AB≠0</i>, it follows that <i>cosθ=0</i>, so the angle is <i>90°</i>.</p>",
+  "other": {
+   "B": "<p>Parallel nonzero vectors have dot product <i>± AB</i>, not zero.</p>",
+   "C": "<p>The stem explicitly says both vectors are nonzero, excluding this special route to a zero dot product.</p>",
+   "D": "<p>Equal magnitude says nothing by itself about the angle.</p>"
+  }
+ },
+ "MCQ-47": {
+  "answer": "A",
+  "page": 15,
+  "why": "<p>Use</p><span data-pending=\"1-11A-15-21\"></span><p>so <i>θ=60°</i>.</p>",
+  "other": {
+   "B": "<p><i>30°</i> has cosine <i>√(3)/2</i>, which would give a larger dot product.</p>",
+   "C": "<p>A <i>120°</i> angle has negative cosine and would give <i>-10</i>.</p>",
+   "D": "<p>A <i>90°</i> angle would give zero dot product.</p>"
+  }
+ },
+ "MCQ-48": {
+  "answer": "B",
+  "page": 15,
+  "why": "<p>The factor</p><span data-pending=\"1-11A-15-22\"></span><p>supplies the correct signed coefficient of <b><i>B</i></b>. Multiplying by <b><i>B</i></b> gives the parallel vector component.</p>",
+  "other": {
+   "A": "<p>Vector subtraction is not projection and need not be parallel to <b><i>B</i></b>.</p>",
+   "C": "<p>This is the scalar projection <i>Acosθ</i>, not a vector.</p>",
+   "D": "<p>This scales with the square of <b><i>B</i></b>'s magnitude and is not normalized.</p>"
+  }
+ },
+ "MCQ-49": {
+  "answer": "A",
+  "page": 16,
+  "why": "<p>Work is</p><span data-pending=\"1-11A-16-17\"></span>",
+  "other": {
+   "B": "<p>Work is a scalar measured in joules, not a vector of componentwise products.</p>",
+   "C": "<p><i>22 J</i> comes from adding magnitudes or ignoring the negative displacement component.</p>",
+   "D": "<p><i>7 J</i> is not the corresponding component sum.</p>"
+  }
+ },
+ "MCQ-50": {
+  "answer": "C",
+  "page": 16,
+  "why": "<p>Vectors carry coordinate-dependent components according to precise rules, while magnitudes and dot products provide invariants. Equations built from these objects preserve physical content across coordinate choices.</p>",
+  "other": {
+   "A": "<p>Vector notation makes transformation structure clear but cannot replace system boundaries, initial conditions, or model assumptions.</p>",
+   "B": "<p>This reverses the central distinction: components depend on axes, while the vector is the common geometric object.</p>",
+   "D": "<p>The chapter proves that fixed translations and rotations do not supply a preferred origin or orientation for the law.</p>"
+  }
+ },
+ "FRQ-01": {
+  "page": 21,
+  "why": "<p><b>(a)</b> The claim is that translating the complete relevant oscillator experiment through the laboratory does not change the form of its mechanical laws. Corresponding initial conditions should therefore produce the same period within uncertainty. This does not claim that every location in the room has identical fields or environmental conditions; the laboratory state can be nonuniform even if the law is translationally invariant.</p><p><b>(b)</b> Relevant items include cart mass, spring constant and mounting, track level and friction, release amplitude and velocity, timing calibration, air flow, temperature, local magnetic or electric fields, support vibration, and nearby masses. Any four well-motivated entries earn full credit. The key is to identify conditions that can affect the oscillator rather than simply list everything visible.</p><p><b>(c)</b> Exchange the two complete oscillator units between locations while retaining independent labels. Repeat multiple releases with a common procedure, then use the same timing instrument on both or cross-calibrate two timers. Reverse track orientation, measure level and temperature, and place both devices sequentially on the same support. If the period difference follows one apparatus, calibration or construction is likely. If it follows location, an environmental influence is likely.</p><p><b>(d)</b> Agreement within combined uncertainty after controls supports the symmetry claim at the tested precision. A repeatable location-linked difference that correlates with tilt, temperature, field, or vibration reveals an omitted influence. Only after relevant known influences are controlled, uncertainty is credible, and a reproducible unexplained location dependence remains would it be reasonable to question the assumed model or symmetry. Even then, the conclusion is limited to the tested domain.</p>",
+  "review": "<div class=\"fl-table\" tabindex=\"0\"><table><tr><th><b>Part</b></th><th><b>Points</b></th><th><b>Criteria</b></th></tr><tr><th>(a)</th><td>3</td><td>States transformation and invariant law/outcome (2); separates law from nonuniform state (1)</td></tr><tr><th>(b)</th><td>3</td><td>Four relevant conditions (2); explains relevance/system boundary (1)</td></tr><tr><th>(c)</th><td>3</td><td>Apparatus-location swap (1); calibration/repetition control (1); interpretable sequence (1)</td></tr><tr><th>(d)</th><td>3</td><td>Agreement interpretation (1); omitted-influence interpretation (1); justified threshold for questioning model (1)</td></tr></table></div><p><b>Acceptable alternatives:</b> A randomized multi-location design or a single oscillator moved repeatedly can replace the paired swap if apparatus and location effects remain separable. <b>Common errors:</b> Declaring symmetry disproved from one mismatch; confusing uniform environmental state with invariant law; averaging repeated biased measurements without controls.</p>"
+ },
+ "FRQ-02": {
+  "page": 22,
+  "why": "<p><b>(a)</b> On the original axes,</p><span data-pending=\"1-11A-22-13\"></span><p>Therefore</p><span data-pending=\"1-11A-22-14\"></span><p><b>(b)</b> An active counterclockwise rotation by <i>35.0°</i> changes the physical direction to</p><span data-pending=\"1-11A-22-15\"></span><p>Thus</p><span data-pending=\"1-11A-23-14\"></span><p><b>(c)</b> For the passive rotation, the original physical arrow stays at <i>20.0°</i>, while the new <i>x'</i>-axis lies at <i>35.0°</i>. The arrow is therefore at <i>-15.0°</i> relative to <i>x'</i>:</p><span data-pending=\"1-11A-23-15\"></span><p>The passive formulas give the same result.</p><p><b>(d)</b> In the active story, the arrow moves above its old direction, so its positive <i>y</i>-component grows. In the passive story, the unchanged arrow lies below the rotated <i>x'</i>-axis, so <i>A<sub>y'</sub></i> is negative. All descriptions give</p><span data-pending=\"1-11A-23-16\"></span><p>The stories apply inverse relative rotations and therefore need not produce the same components.</p>",
+  "review": "<div class=\"fl-table\" tabindex=\"0\"><table><tr><th><b>Part</b></th><th><b>Points</b></th><th><b>Criteria</b></th></tr><tr><th>(a)</th><td>3</td><td>Correct trigonometric setup (1); both components (1); values (1)</td></tr><tr><th>(b)</th><td>3</td><td>Adds angles for active rotation (1); components (1); values (1)</td></tr><tr><th>(c)</th><td>3</td><td>Relative angle <i>-15°</i> or passive matrix (1); components (1); values (1)</td></tr><tr><th>(d)</th><td>3</td><td>Distinguishes stories (1); explains sign difference (1); verifies magnitude (1)</td></tr></table></div><p><b>Acceptable alternatives:</b> Direct active and passive matrix multiplication is fully equivalent. <b>Common errors:</b> Subtracting angles in the active case; rotating both arrow and axes in one calculation; treating the negative passive transverse component as a changed physical vector.</p>"
+ },
+ "FRQ-03": {
+  "page": 23,
+  "why": "<p><b>(a)</b> The fixed origin shift is <i>a=12.0 m</i>:</p><span data-pending=\"1-11A-24-07\"></span><p>At <i>t=1.50 s</i>,</p><span data-pending=\"1-11A-24-08\"></span><span data-pending=\"1-11A-24-09\"></span><p><b>(b)</b> Differentiate:</p><span data-pending=\"1-11A-24-10\"></span><p>The constant <i>-12.0 m</i> vanishes under differentiation, so</p><span data-pending=\"1-11A-24-11\"></span><p><b>(c)</b> Both observers use</p><span data-pending=\"1-11A-24-12\"></span><p>and <i>F<sub>x'</sub>=-12.0 N</i> because their axes are parallel.</p><p><b>(d)</b> Positions differ by the constant <i>12.0 m</i>. Velocity, acceleration, and force agree. Newton's component equation is therefore unchanged:</p><span data-pending=\"1-11A-24-13\"></span><p>The law cannot identify which of the two fixed origins is \"the\" absolute spatial origin. The result assumes identical time coordinates, parallel axes, and constant separation.</p>",
+  "review": "<div class=\"fl-table\" tabindex=\"0\"><table><tr><th><b>Part</b></th><th><b>Points</b></th><th><b>Criteria</b></th></tr><tr><th>(a)</th><td>3</td><td>Correct transformed function (1); <i>x=9.50</i> (1); <i>x'=-2.50</i> (1)</td></tr><tr><th>(b)</th><td>3</td><td>Correct velocity (1); acceleration (1); equality in both frames (1)</td></tr><tr><th>(c)</th><td>3</td><td>Uses <i>F=ma</i> (1); <i>-12.0 N</i> (1); both frames stated (1)</td></tr><tr><th>(d)</th><td>3</td><td>Identifies differing position (1); invariant rates/force (1); no-preferred-origin conclusion and assumptions (1)</td></tr></table></div><p><b>Acceptable alternatives:</b> Vector notation with <b><i>d</i></b><i>=12</i><b><i>i</i></b><i>̂ m</i> is acceptable. <b>Common errors:</b> Adding 12 instead of subtracting despite the stated new-origin location; inserting metres into velocity; claiming equal positions are required for law invariance.</p>"
+ },
+ "FRQ-04": {
+  "page": 25,
+  "why": "<p><b>(a)</b> Subtract the moving origin:</p><span data-pending=\"1-11A-25-14\"></span><p>Therefore</p><span data-pending=\"1-11A-25-15\"></span><p><b>(b)</b> In the unprimed frame,</p><span data-pending=\"1-11A-25-16\"></span><p>Also,</p><span data-pending=\"1-11A-25-17\"></span><p>Thus <i>v'=v-ḋ=6t-3</i> and <i>a'=a-d̈=6</i>, confirming the transformation.</p><p><b>(c)</b> The real force per unit mass is <i>F<sub>real</sub>/m=8 m s<sup>−2</sup></i>. To write</p><span data-pending=\"1-11A-26-16\"></span><p>we require</p><span data-pending=\"1-11A-26-17\"></span><p>It points opposite the primed origin's acceleration.</p><p><b>(d)</b> If <i>d=3t</i>, then</p><span data-pending=\"1-11A-26-18\"></span><p>A constant-velocity frame changes velocity but leaves acceleration and the standard Newton form unchanged. A fixed translation is the special case with zero origin velocity as well.</p>",
+  "review": "<div class=\"fl-table\" tabindex=\"0\"><table><tr><th><b>Part</b></th><th><b>Points</b></th><th><b>Criteria</b></th></tr><tr><th>(a)</th><td>3</td><td>Correct <i>x'</i> (1); <i>v'</i> (1); <i>a'</i> (1)</td></tr><tr><th>(b)</th><td>3</td><td>Unprimed values (1); derivatives of <i>d</i> (1); comparison (1)</td></tr><tr><th>(c)</th><td>3</td><td>Correct primed Newton setup (1); <i>-2 m s-2</i></td></tr><tr><th>per unit mass (1); direction/meaning (1)</th></tr><tr><th>(d)</th><td>3</td><td>Correct constant-velocity results (2); conceptual link (1)</td></tr></table></div><p><b>Acceptable alternatives:</b> Writing the inertial force as <b><i>F</i></b><i><sub>inertial</sub>=-m</i><b><i>d</i></b><i>̈</i> earns full credit. <b>Common errors:</b> Subtracting <i>d</i> from velocity rather than <i>ḋ</i>; claiming all moving origins change acceleration; giving inertial force without its mass dependence or direction.</p>"
+ },
+ "FRQ-05": {
+  "page": 26,
+  "why": "<p><b>(a)</b> The relative vector is</p><span data-pending=\"1-11A-27-07\"></span><p>Hence</p><span data-pending=\"1-11A-27-08\"></span><p><b>(b)</b> The primed positions are</p><span data-pending=\"1-11A-27-09\"></span><span data-pending=\"1-11A-27-10\"></span><p>Their difference is</p><span data-pending=\"1-11A-27-11\"></span><p>identical to the original separation.</p><p><b>(c)</b> Each position changes by <i>-</i><b><i>d</i></b>, but the common translation cancels in the difference. Because the law uses only relative position, it predicts the same physical force after translation. The coordinate formula therefore does not select an absolute origin.</p><p><b>(d)</b> One valid modification is an external uniform field:</p><span data-pending=\"1-11A-27-12\"></span><p>The direction <b><i>E</i></b><i><sub>0</sub></i> is physical and must be transformed as a vector; it is not merely the chosen <i>x</i>-axis. Alternatively, a spring anchored at fixed physical point <b><i>R</i></b><i><sub>0</sub></i> can introduce location through <b><i>r</i></b><i><sub>1</sub>−</i><b><i>R</i></b><i><sub>0</sub></i>. Translating the particle without the anchor changes the physical arrangement; translating both preserves the relative law.</p>",
+  "review": "<div class=\"fl-table\" tabindex=\"0\"><table><tr><th><b>Part</b></th><th><b>Points</b></th><th><b>Criteria</b></th></tr><tr><th>(a)</th><td>3</td><td>Separation (1); force components (1); units/sign (1)</td></tr><tr><th>(b)</th><td>3</td><td>Both primed positions (2); unchanged separation (1)</td></tr><tr><th>(c)</th><td>3</td><td>Offset cancellation (1); force unchanged (1); no absolute origin interpretation (1)</td></tr><tr><th>(d)</th><td>3</td><td>Valid physical source/direction (1); mathematical form or explanation (1); distinguishes physical structure from coordinate artifact (1)</td></tr></table></div><p><b>Acceptable alternatives:</b> Gravity from a fixed external mass, a wall normal, or a magnetic field is acceptable if the source is clearly physical. <b>Common errors:</b> Translating only one particle while claiming a coordinate change; changing the force because position components changed; treating <b><i>i</i></b><i>̂</i> as a physical direction without a source.</p>"
+ },
+ "FRQ-06": {
+  "page": 28,
+  "why": "<p>Use <i>c=cos40.0°=0.7660</i> and <i>s=sin40.0°=0.6428</i>.</p><p><b>(a)</b></p><span data-pending=\"1-11A-28-13\"></span><span data-pending=\"1-11A-28-14\"></span><p><b>(b)</b></p><span data-pending=\"1-11A-28-15\"></span><span data-pending=\"1-11A-28-16\"></span><p><b>(c)</b> Originally,</p><span data-pending=\"1-11A-29-14\"></span><p>Using unrounded transformed components gives exactly the same values. Rounded values give <i>5.88<sup>2</sup>+(-2.32)<sup>2</sup>≈40.0</i> and <i>3.19<sup>2</sup>+(-3.98)<sup>2</sup>≈26.0</i>.</p><p><b>(d)</b> The inverse is</p><span data-pending=\"1-11A-29-15\"></span><p>In matrix form it is <i>Q<sup>−1</sup>=Q<sup>T</sup></i>. Transposition reverses the rotation angle, and orthogonality <i>Q<sup>T</sup>Q=I</i> guarantees that no stretching occurred.</p>",
+  "review": "<div class=\"fl-table\" tabindex=\"0\"><table><tr><th><b>Part</b></th><th><b>Points</b></th><th><b>Criteria</b></th></tr><tr><th>(a)</th><td>3</td><td>Correct formulas (1); <i>x'</i> (1); <i>y'</i> (1)</td></tr><tr><th>(b)</th><td>3</td><td>Correct force transformation (1); both values (2)</td></tr><tr><th>(c)</th><td>3</td><td>Original invariants (1); transformed point check (1); force check (1)</td></tr><tr><th>(d)</th><td>3</td><td>Both inverse equations (1.5); transpose/orthogonality explanation (1.5)</td></tr></table></div><p><b>Acceptable alternatives:</b> Matrix multiplication with full-precision trigonometric entries is acceptable. <b>Common errors:</b> Using active signs in a passive problem; transforming position but not force; comparing one old component directly with a new one; treating rounding mismatch as physical.</p>"
+ },
+ "FRQ-07": {
+  "page": 29,
+  "why": "<p><b>(a)</b> For a fixed passive rotation,</p><span data-pending=\"1-11A-29-16\"></span><span data-pending=\"1-11A-29-17\"></span><p>These follow by differentiating the position transformation twice with constant <i>θ</i>.</p><p><b>(b)</b> Because force is a vector,</p><span data-pending=\"1-11A-30-11\"></span><span data-pending=\"1-11A-30-12\"></span><p><b>(c)</b> Multiply the acceleration transformation by <i>m</i>:</p><span data-pending=\"1-11A-30-13\"></span><p>Using <i>ma<sub>x</sub>=F<sub>x</sub></i> and <i>ma<sub>y</sub>=F<sub>y</sub></i>,</p><span data-pending=\"1-11A-30-14\"></span><p>Similarly,</p><span data-pending=\"1-11A-30-15\"></span><p><b>(d)</b> Assumptions include constant relative orientation, fixed orthonormal Cartesian axes, a common time coordinate, equal scalar mass, and force transforming as a vector. If <i>θ=θ(t)</i>, derivatives of the sine, cosine, or basis vectors add terms proportional to angular velocity and angular acceleration. The simple transformed acceleration is incomplete, and rotating-frame inertial terms are required.</p>",
+  "review": "<div class=\"fl-table\" tabindex=\"0\"><table><tr><th><b>Part</b></th><th><b>Points</b></th><th><b>Criteria</b></th></tr><tr><th>(a)</th><td>3</td><td>Both acceleration transformations (2); constant-angle basis (1)</td></tr><tr><th>(b)</th><td>3</td><td>Both force transformations (2); vector reason (1)</td></tr><tr><th>(c)</th><td>3</td><td><i>x'</i> proof (1); <i>y'</i> proof (1); same-form conclusion (1)</td></tr><tr><th>(d)</th><td>3</td><td>Two valid assumptions (1); identifies time derivatives of rotation (1); rotating-frame consequence (1)</td></tr></table></div><p><b>Acceptable alternatives:</b> A matrix proof <i>mQ</i><b><i>a</i></b><i>=Q</i><b><i>F</i></b> is acceptable if <i>Q</i> is constant and each step is explained. <b>Common</b> <b>errors:</b> Proving only magnitudes; assuming force components stay individually unchanged under rotation; applying constant-angle differentiation to <i>θ(t)</i>.</p>"
+ },
+ "FRQ-08": {
+  "page": 31,
+  "why": "<p><b>(a)</b> With <i>x=R</i>, <i>y=0</i>, and <i>θ=ω t</i>,</p><span data-pending=\"1-11A-31-08\"></span><p><b>(b)</b> Differentiate:</p><span data-pending=\"1-11A-31-09\"></span><span data-pending=\"1-11A-31-10\"></span><p>Equivalently,</p><span data-pending=\"1-11A-31-11\"></span><p><b>(c)</b> The primed speed is</p><span data-pending=\"1-11A-31-12\"></span><p>and acceleration magnitude is</p><span data-pending=\"1-11A-31-13\"></span><p>The rotating observer sees the inertially fixed point travel in a circle opposite the rotation of the axes. Its apparent acceleration points toward the primed origin.</p><p><b>(d)</b> A fixed rotation uses constant <i>θ</i>, so the basis has no time derivative and only component labels change. Here the axes continually move, so observed velocity and acceleration include basis motion. General moving objects in rotating frames exhibit centrifugal and Coriolis effects; changing rotation rate can also produce an Euler effect.</p>",
+  "review": "<div class=\"fl-table\" tabindex=\"0\"><table><tr><th><b>Part</b></th><th><b>Points</b></th><th><b>Criteria</b></th></tr><tr><th>(a)</th><td>3</td><td>Substitution into passive formulas (1); both coordinates (2)</td></tr><tr><th>(b)</th><td>3</td><td>Both velocity components (1); both acceleration components (1); vector relation or correct signs (1)</td></tr><tr><th>(c)</th><td>3</td><td>Speed (1); acceleration magnitude (1); circular interpretation/direction (1)</td></tr><tr><th>(d)</th><td>3</td><td>Fixed versus time-dependent distinction (1); basis-derivative explanation (1); two rotating-frame effects (1)</td></tr></table></div><p><b>Acceptable alternatives:</b> Complex-number or rotation-matrix differentiation is acceptable. <b>Common errors:</b> Calling the primed acceleration a real force without frame qualification; dropping one factor of <i>ω</i>; claiming rotational symmetry forbids detecting rotation rate.</p>"
+ },
+ "FRQ-09": {
+  "page": 32,
+  "why": "<p><b>(a)</b> If <b><i>A</i></b><i>'=Q</i><b><i>A</i></b>, a genuine <b><i>C</i></b> must satisfy <b><i>C</i></b><i>'=Q</i><b><i>C</i></b> for the same rotation. Applying the component recipe after transforming <b><i>A</i></b> must agree with transforming the original <b><i>C</i></b>.</p><p><b>(b)</b> For <b><i>A</i></b><i>=(0,0)</i>, the rule gives</p><span data-pending=\"1-11A-32-15\"></span><p>After a passive <i>90°</i> axis rotation, <b><i>A</i></b><i>'=(0,0)</i>, so applying the recipe again gives</p><span data-pending=\"1-11A-32-16\"></span><p>But a true vector <i>(0,1)</i> transforms passively to</p><span data-pending=\"1-11A-33-12\"></span><p>The two disagree, so the rule does not define a vector. The added constant selects a coordinate component.</p><p><b>(c)</b> A related valid rule is</p><span data-pending=\"1-11A-33-13\"></span><p>or <i>C<sub>x</sub>=2A<sub>x</sub></i>, <i>C<sub>y</sub>=2A<sub>y</sub></i>. Under rotation,</p><span data-pending=\"1-11A-33-14\"></span><p>which is exactly the rule applied to primed components.</p><p><b>(d)</b> Units only constrain dimensions; many scalars and nonvectors share units. Having two or three components only counts entries and says nothing about how they mix. An arrow is a useful picture after vector status is established, but an arbitrary directed graphic cannot supply a transformation law. Transformation behavior is the decisive test.</p>",
+  "review": "<div class=\"fl-table\" tabindex=\"0\"><table><tr><th><b>Part</b></th><th><b>Points</b></th><th><b>Criteria</b></th></tr><tr><th>(a)</th><td>3</td><td>States same-rotation consistency (2); equation or clear comparison (1)</td></tr><tr><th>(b)</th><td>3</td><td>Original recipe result (1); transformed recipe and true-vector results (1); failure conclusion (1)</td></tr><tr><th>(c)</th><td>3</td><td>Valid replacement (1); linear transformation proof (2)</td></tr><tr><th>(d)</th><td>3</td><td>Addresses units (1); component count (1); arrow representation (1)</td></tr></table></div><p><b>Acceptable alternatives:</b> <b><i>C</i></b><i>=α</i><b><i>A</i></b> for any scalar constant, or a sum of true vectors, is acceptable. <b>Common errors:</b> Assuming every component rule is vectorial; rotating only the nonzero constant; using the same numerical components as proof that the vector stayed fixed.</p>"
+ },
+ "FRQ-10": {
+  "page": 34,
+  "why": "<p><b>(a)</b> The magnitude is</p><span data-pending=\"1-11A-34-09\"></span><p>Thus</p><span data-pending=\"1-11A-34-10\"></span><p><b>(b)</b></p><span data-pending=\"1-11A-34-11\"></span><p><b>(c)</b> For a passive <i>90°</i> rotation,</p><span data-pending=\"1-11A-34-12\"></span><p>The magnitude is</p><span data-pending=\"1-11A-34-13\"></span><p><b>(d)</b> The original expansion uses the original basis, while</p><span data-pending=\"1-11A-34-14\"></span><p>uses rotated basis vectors. Both the coefficients and basis change in complementary ways. The geometric arrow and invariant magnitude remain the same.</p>",
+  "review": "<div class=\"fl-table\" tabindex=\"0\"><table><tr><th><b>Part</b></th><th><b>Points</b></th><th><b>Criteria</b></th></tr><tr><th>(a)</th><td>3</td><td>Magnitude 13 (1); normalized components (1); correct basis notation (1)</td></tr><tr><th>(b)</th><td>3</td><td>Dot-product setup (1); sum <i>169/169</i> (1); unit conclusion (1)</td></tr><tr><th>(c)</th><td>3</td><td>Three transformed components (2); magnitude recheck (1)</td></tr><tr><th>(d)</th><td>3</td><td>Components depend on basis (1); basis changes too (1); same geometric vector/invariant (1)</td></tr></table></div><p><b>Acceptable alternatives:</b> A rotation-matrix calculation earns full credit. <b>Common errors:</b> Using <i>(4,3,12)</i> from an active convention without stating it; normalizing each component separately; treating the primed components as a second vector.</p>"
+ },
+ "FRQ-11": {
+  "page": 35,
+  "why": "<p><b>(a)</b> Add componentwise:</p><span data-pending=\"1-11A-35-14\"></span><p>Its magnitude is</p><span data-pending=\"1-11A-35-15\"></span><p><b>(b)</b> The resultant is in the first quadrant:</p><span data-pending=\"1-11A-35-16\"></span><p>counterclockwise from east.</p><p><b>(c)</b> Individual lengths are</p><span data-pending=\"1-11A-35-17\"></span><span data-pending=\"1-11A-36-14\"></span><span data-pending=\"1-11A-36-15\"></span><p>Total path length is</p><span data-pending=\"1-11A-36-16\"></span><p>which exceeds the <i>16.3 km</i> resultant magnitude, as the triangle inequality requires.</p><p><b>(d)</b> The final vessel position is <b><i>r</i></b><i><sub>V</sub>=(11,12) km</i>. Vessel relative to buoy means</p><span data-pending=\"1-11A-36-17\"></span><p>It points east and south from the buoy. Reversing the order would give the buoy relative to the vessel.</p>",
+  "review": "<div class=\"fl-table\" tabindex=\"0\"><table><tr><th><b>Part</b></th><th><b>Points</b></th><th><b>Criteria</b></th></tr><tr><th>(a)</th><td>3</td><td>Resultant components (2); magnitude (1)</td></tr><tr><th>(b)</th><td>3</td><td>Correct quadrant (1); tangent relation (1); <i>47.5°</i> (1)</td></tr><tr><th>(c)</th><td>3</td><td>Three segment magnitudes (1); <i>26.5 km</i> (1); inequality comparison (1)</td></tr><tr><th>(d)</th><td>3</td><td>Subtraction order (1); <i>(3,-3)</i> (1); physical direction explanation (1)</td></tr></table></div><p><b>Acceptable alternatives:</b> A diagram with head-to-tail construction may support the component work. <b>Common errors:</b> Reporting path length as displacement; using an uncorrected inverse tangent quadrant; subtracting vessel from buoy for \"vessel relative to buoy.\"</p>"
+ },
+ "FRQ-12": {
+  "page": 36,
+  "why": "<p><b>(a)</b></p><span data-pending=\"1-11A-37-05\"></span><p>Thus</p><span data-pending=\"1-11A-37-06\"></span><p><b>(b)</b> Rearrange:</p><span data-pending=\"1-11A-37-07\"></span><p>Since</p><span data-pending=\"1-11A-37-08\"></span><span data-pending=\"1-11A-37-09\"></span><p><b>(c)</b> For associativity,</p><span data-pending=\"1-11A-37-10\"></span><span data-pending=\"1-11A-37-11\"></span><p>Also,</p><span data-pending=\"1-11A-37-12\"></span><span data-pending=\"1-11A-37-13\"></span><p>Both groupings agree.</p><p><b>(d)</b> The chapter defines addition, subtraction, and multiplication by a scalar. There is no coordinate-independent operation obtained by dividing <i>A<sub>x</sub>/B<sub>x</sub></i>, <i>A<sub>y</sub>/B<sub>y</sub></i>, and <i>A<sub>z</sub>/B<sub>z</sub></i>: the result changes nonvectorially when rotations mix components, and division may be undefined when a component of <b><i>B</i></b> is zero. Other products can be defined, but componentwise division is not an ordinary vector operation.</p>",
+  "review": "<div class=\"fl-table\" tabindex=\"0\"><table><tr><th><b>Part</b></th><th><b>Points</b></th><th><b>Criteria</b></th></tr><tr><th>(a)</th><td>3</td><td>Correct scaled vectors (1); component combination (1); result (1)</td></tr><tr><th>(b)</th><td>3</td><td>Rearrangement (1); intermediate vector (1); <b><i>X</i></b> (1)</td></tr><tr><th>(c)</th><td>3</td><td>Two sides of a valid identity (2); equality conclusion (1)</td></tr><tr><th>(d)</th><td>3</td><td>Notes undefined operation (1); transformation failure (1); zero-component or coordinate-dependence explanation (1)</td></tr></table></div><p><b>Acceptable alternatives:</b> A distributive identity such as <i>2(</i><b><i>A</i></b><i>+</i><b><i>B</i></b><i>)=2</i><b><i>A</i></b><i>+2</i><b><i>B</i></b> is acceptable in part (c). <b>Common errors:</b> Treating minus <b><i>B</i></b> as only one negative component; dividing by 3 incompletely; assuming every componentwise recipe defines a vector operation.</p>"
+ },
+ "FRQ-13": {
+  "page": 38,
+  "why": "<p><b>(a)</b> Differentiate fixed Cartesian components:</p><span data-pending=\"1-11A-38-13\"></span><span data-pending=\"1-11A-38-14\"></span><p><b>(b)</b> At <i>t=2.00 s</i>,</p><span data-pending=\"1-11A-38-15\"></span><span data-pending=\"1-11A-39-14\"></span><p>The speed is</p><span data-pending=\"1-11A-39-15\"></span><p><b>(c)</b> With fixed origin shift <b><i>d</i></b><i>=(5,-1,2) m</i>,</p><span data-pending=\"1-11A-39-16\"></span><p>at <i>t=2 s</i>. Velocity, acceleration, and speed remain unchanged because <b><i>d</i></b><i>̇=</i><b><i>d</i></b><i>̈=</i><b><i>0</i></b>.</p><p><b>(d)</b> Fixed Cartesian basis vectors have zero time derivative, so differentiation acts only on component functions. In a rotating basis, <b><i>i</i></b><i>̂'(t)</i>, <b><i>j</i></b><i>̂'(t)</i>, and possibly <b><i>k</i></b><i>̂'(t)</i> also change. Product-rule terms involving basis derivatives must be included, producing rotating-frame contributions.</p>",
+  "review": "<div class=\"fl-table\" tabindex=\"0\"><table><tr><th><b>Part</b></th><th><b>Points</b></th><th><b>Criteria</b></th></tr><tr><th>(a)</th><td>3</td><td>Correct velocity (2); acceleration (1)</td></tr><tr><th>(b)</th><td>3</td><td>Position (1); velocity/acceleration (1); speed <i>4.12</i> (1)</td></tr><tr><th>(c)</th><td>3</td><td>Translated position (1); unchanged velocity (1); unchanged acceleration/speed with reason (1)</td></tr><tr><th>(d)</th><td>3</td><td>Fixed-basis explanation (1); basis derivatives in rotation (1); product-rule consequence (1)</td></tr></table></div><p><b>Acceptable alternatives:</b> Component triples without unit-vector notation are acceptable when units are supplied. <b>Common errors:</b> Differentiating the constant <i>4</i> into velocity; changing velocity under a fixed origin shift; ignoring basis derivatives in a rotating frame.</p>"
+ },
+ "FRQ-14": {
+  "page": 39,
+  "why": "<p><b>(a)</b> Sum forces:</p><span data-pending=\"1-11A-40-06\"></span><p>Then</p><span data-pending=\"1-11A-40-07\"></span><p><b>(b)</b></p><span data-pending=\"1-11A-40-08\"></span><span data-pending=\"1-11A-40-09\"></span><p>Indeed,</p><span data-pending=\"1-11A-40-10\"></span><p><b>(c)</b> Constant acceleration from rest gives</p><span data-pending=\"1-11A-40-11\"></span><p>At <i>4.00 s</i>,</p><span data-pending=\"1-11A-40-12\"></span><span data-pending=\"1-11A-40-13\"></span><p><b>(d)</b> Under any fixed rotation <i>Q</i>, both <b><i>F</i></b> and <b><i>a</i></b> transform as <i>Q</i><b><i>F</i></b> and <i>Q</i><b><i>a</i></b>. Since mass is scalar,</p><span data-pending=\"1-11A-41-14\"></span><p>The component values change, but the vector relation and predicted geometric trajectory do not.</p>",
+  "review": "<div class=\"fl-table\" tabindex=\"0\"><table><tr><th><b>Part</b></th><th><b>Points</b></th><th><b>Criteria</b></th></tr><tr><th>(a)</th><td>3</td><td>Net force (1.5); acceleration (1.5)</td></tr><tr><th>(b)</th><td>3</td><td>Force magnitude (1); acceleration magnitude (1); scalar check (1)</td></tr><tr><th>(c)</th><td>3</td><td>Constant-acceleration relations (1); velocity (1); position (1)</td></tr><tr><th>(d)</th><td>3</td><td>Both quantities transform (1); scalar mass/linear proof (1); invariant prediction interpretation (1)</td></tr></table></div><p><b>Acceptable alternatives:</b> Keeping exact radicals <i>√(126)</i> and <i>√(3.5)</i> is acceptable. <b>Common errors:</b> Adding force magnitudes instead of components; multiplying rather than dividing by mass; omitting the factor <i>1/2</i> in position.</p>"
+ },
+ "FRQ-15": {
+  "page": 41,
+  "why": "<p><b>(a)</b> Along the frictionless plane,</p><span data-pending=\"1-11A-41-15\"></span><p>down the incline. Perpendicular acceleration is zero, so</p><span data-pending=\"1-11A-41-16\"></span><p><b>(b)</b> With <i>+</i><b><i>i</i></b><i>̂</i> right and <i>+</i><b><i>j</i></b><i>̂</i> up, the down-left unit tangent is</p><span data-pending=\"1-11A-41-17\"></span><p>Thus</p><span data-pending=\"1-11A-42-06\"></span><p><b>(c)</b> Weight is</p><span data-pending=\"1-11A-42-07\"></span><p>The outward normal unit vector is</p><span data-pending=\"1-11A-42-08\"></span><p>so</p><span data-pending=\"1-11A-42-09\"></span><p>Then</p><span data-pending=\"1-11A-42-10\"></span><p>while</p><span data-pending=\"1-11A-42-11\"></span><p><b>(d)</b> Incline-aligned axes make the constraint and zero perpendicular acceleration obvious, reducing algebra. Horizontal-vertical axes are equally valid and produce the same vector result. Convenience is not a physical preference of Newton's law.</p>",
+  "review": "<div class=\"fl-table\" tabindex=\"0\"><table><tr><th><b>Part</b></th><th><b>Points</b></th><th><b>Criteria</b></th></tr><tr><th>(a)</th><td>3</td><td>Tangential acceleration (1.5); normal force (1.5)</td></tr><tr><th>(b)</th><td>3</td><td>Correct down-left unit direction (1); two acceleration components (2)</td></tr><tr><th>(c)</th><td>3</td><td>Weight and normal components (1); sum (1); equality with <i>m</i><b><i>a</i></b> (1)</td></tr><tr><th>(d)</th><td>3</td><td>Convenience explanation (1); axes not physically preferred (1); same vector prediction (1)</td></tr></table></div><p><b>Acceptable alternatives:</b> Choosing the incline to fall to the right is acceptable if the geometry and all signs are consistently mirrored. <b>Common errors:</b> Pointing the normal straight upward; using <i>mgsinθ</i> for normal force; reporting positive horizontal acceleration for the stated down-left motion.</p>"
+ },
+ "FRQ-16": {
+  "page": 43,
+  "why": "<p><b>(a)</b></p><span data-pending=\"1-11A-43-14\"></span><p>Therefore</p><span data-pending=\"1-11A-43-15\"></span><p><b>(b)</b></p><span data-pending=\"1-11A-43-16\"></span><span data-pending=\"1-11A-43-17\"></span><p>Speed increased by about <i>4.26 m s<sup>−1</sup></i>.</p><p><b>(c)</b> The dot product is</p><span data-pending=\"1-11A-44-13\"></span><p>Thus</p><span data-pending=\"1-11A-44-14\"></span><span data-pending=\"1-11A-44-15\"></span><p><b>(d)</b> Translate copies of <b><i>v</i></b><i><sub>1</sub></i> and <b><i>v</i></b><i><sub>2</sub></i> so their tails coincide. Draw <i>Δ</i><b><i>v</i></b> from the head of <b><i>v</i></b><i><sub>1</sub></i> to the head of <b><i>v</i></b><i><sub>2</sub></i>. Comparing only <i>13.0</i> and <i>17.3</i> measures length change but misses the large directional turn, which also contributes to acceleration.</p>",
+  "review": "<div class=\"fl-table\" tabindex=\"0\"><table><tr><th><b>Part</b></th><th><b>Points</b></th><th><b>Criteria</b></th></tr><tr><th>(a)</th><td>3</td><td>Correct velocity difference (1.5); average acceleration (1.5)</td></tr><tr><th>(b)</th><td>3</td><td>Both speeds (2); increase conclusion (1)</td></tr><tr><th>(c)</th><td>3</td><td>Dot product (1); cosine setup (1); angle <i>77.4°</i> (1)</td></tr><tr><th>(d)</th><td>3</td><td>Common tails (1); correct difference direction (1); speed-versus-velocity explanation (1)</td></tr></table></div><p><b>Acceptable alternatives:</b> A scale vector diagram can support the numerical angle. <b>Common errors:</b> Reversing <i>Δ</i><b><i>v</i></b>; dividing speeds rather than the velocity difference by time; using component sums as speeds.</p>"
+ },
+ "FRQ-17": {
+  "page": 44,
+  "why": "<p><b>(a)</b> Taking forward as positive, slowing means</p><span data-pending=\"1-11A-44-16\"></span><p>The tangential component points backward.</p><p><b>(b)</b></p><span data-pending=\"1-11A-45-09\"></span><p>It points inward toward the local center of curvature.</p><p><b>(c)</b> The components are perpendicular:</p><span data-pending=\"1-11A-45-10\"></span><p>With forward as <i>0°</i> and inward as <i>+90°</i>,</p><span data-pending=\"1-11A-45-11\"></span><p>Equivalently, acceleration points <i>22.2°</i> backward from the inward normal, or <i>67.8°</i> inward from the backward tangent.</p><p><b>(d)</b> In a short interval,</p><span data-pending=\"1-11A-45-12\"></span><p>so</p><span data-pending=\"1-11A-45-13\"></span><p>Locally,</p><span data-pending=\"1-11A-45-14\"></span><p>and <i>Δ s/Δ t→ v</i>, so <i>Δθ/Δ t→ v/R</i>. Therefore</p><span data-pending=\"1-11A-46-11\"></span>",
+  "review": "<div class=\"fl-table\" tabindex=\"0\"><table><tr><th><b>Part</b></th><th><b>Points</b></th><th><b>Criteria</b></th></tr><tr><th>(a)</th><td>3</td><td>Negative sign (1); value (1); backward interpretation (1)</td></tr><tr><th>(b)</th><td>3</td><td>Formula (1); <i>4.40</i> (1); inward direction (1)</td></tr><tr><th>(c)</th><td>3</td><td>Magnitude <i>4.75</i> (1.5); unambiguous direction (1.5)</td></tr><tr><th>(d)</th><td>3</td><td>Velocity-turn relation (1); arc relation/rate (1); final derivation (1)</td></tr></table></div><p><b>Acceptable alternatives:</b> Any equivalent angle convention earns full credit if its reference direction is labeled. <b>Common</b> <b>errors:</b> Reporting <i>+1.80</i> with forward positive; using <i>v/R</i>; adding perpendicular component magnitudes; giving the acute reference angle without direction.</p>"
+ },
+ "FRQ-18": {
+  "page": 46,
+  "why": "<p><b>(a)</b></p><span data-pending=\"1-11A-46-12\"></span><span data-pending=\"1-11A-46-13\"></span><p>Therefore</p><span data-pending=\"1-11A-46-14\"></span><span data-pending=\"1-11A-46-15\"></span><p><b>(b)</b> Since</p><span data-pending=\"1-11A-47-12\"></span><span data-pending=\"1-11A-47-13\"></span><p>The expansion gives</p><span data-pending=\"1-11A-47-14\"></span><p><b>(c)</b> Rearranging,</p><span data-pending=\"1-11A-47-15\"></span><p>If a rotation preserves the magnitude of every vector, it preserves the three squared magnitudes on the right, including that of the sum vector. Their combination, the dot product, is therefore invariant.</p><p><b>(d)</b> The dot product is negative. For nonzero vectors <i>AB&gt;0</i>, so <i>cosθ&lt;0</i>, which means the angle is obtuse. No inverse cosine is needed for this classification.</p>",
+  "review": "<div class=\"fl-table\" tabindex=\"0\"><table><tr><th><b>Part</b></th><th><b>Points</b></th><th><b>Criteria</b></th></tr><tr><th>(a)</th><td>3</td><td>Dot product (1); magnitudes (1); angle (1)</td></tr><tr><th>(b)</th><td>3</td><td>Sum vector/direct square (1.5); expanded verification (1.5)</td></tr><tr><th>(c)</th><td>3</td><td>Rearranged identity (1); preserved magnitudes (1); invariance conclusion (1)</td></tr><tr><th>(d)</th><td>3</td><td>Negative sign (1); cosine reasoning (1); obtuse conclusion (1)</td></tr></table></div><p><b>Acceptable alternatives:</b> Direct substitution of rotation formulas can prove invariance, though the magnitude identity is requested conceptually. <b>Common errors:</b> Omitting negative component products; using <b><i>A</i></b><i>+</i><b><i>B</i></b> magnitude instead of its square inconsistently; calling a negative dot product perpendicular.</p>"
+ },
+ "FRQ-19": {
+  "page": 48,
+  "why": "<p><b>(a)</b> First,</p><span data-pending=\"1-11A-48-10\"></span><p>The displacement magnitude is <i>√(30) m</i>. The signed scalar component of force along displacement is</p><span data-pending=\"1-11A-48-11\"></span><p>The vector projection is</p><span data-pending=\"1-11A-48-12\"></span><p><b>(b)</b> Work is the dot product already calculated:</p><span data-pending=\"1-11A-48-13\"></span><p>It is negative because the force has a component opposite the displacement.</p><p><b>(c)</b></p><span data-pending=\"1-11A-48-14\"></span><p>Thus</p><span data-pending=\"1-11A-48-15\"></span><p><b>(d)</b> A common fixed rotation changes both vectors' components through an orthogonal matrix but preserves each dot product. Therefore <i>W=</i><b><i>F</i></b><i>·Δ</i><b><i>r</i></b> and <i>K=(1)/(2)m</i><b><i>v</i></b><i>·</i><b><i>v</i></b> are unchanged. Mass is also a scalar under the spatial rotation.</p>",
+  "review": "<div class=\"fl-table\" tabindex=\"0\"><table><tr><th><b>Part</b></th><th><b>Points</b></th><th><b>Criteria</b></th></tr><tr><th>(a)</th><td>3</td><td>Dot product and direction magnitude (1); scalar component (1); vector projection (1)</td></tr><tr><th>(b)</th><td>3</td><td>Work <i>-3.00 J</i> (2); sign interpretation (1)</td></tr><tr><th>(c)</th><td>3</td><td>Speed squared (1); kinetic-energy setup (1); <i>61.3 J</i> (1)</td></tr><tr><th>(d)</th><td>3</td><td>Common rotation (1); dot-product invariance (1); scalar energy conclusion (1)</td></tr></table></div><p><b>Acceptable alternatives:</b> Constructing the unit vector <i>Δ</i><b><i>r</i></b><i>/√(30)</i> first is equivalent. <b>Common errors:</b> Reporting scalar projection with joule units; omitting normalization for the vector projection; treating negative work as a negative force magnitude.</p>"
+ },
+ "FRQ-20": {
+  "page": 49,
+  "why": "<p><b>(a)</b> Use the passive formulas:</p><span data-pending=\"1-11A-49-14\"></span><span data-pending=\"1-11A-49-15\"></span><p>The magnitude is</p><span data-pending=\"1-11A-49-16\"></span><p>matching <i>√(3.00<sup>2</sup>+4.00<sup>2</sup>)=5.00</i>.</p><p><b>(b)</b> First-order propagation gives</p><span data-pending=\"1-11A-49-17\"></span><p>Each contribution is <i>0.000576</i>, so</p><span data-pending=\"1-11A-50-13\"></span><p>A suitable report is <i>5.00±0.03 m s<sup>−2</sup></i> under the stated assumptions.</p><p><b>(c)</b> Both primed components are linear combinations of the same original random variables. Their errors therefore share contributions. In fact,</p><span data-pending=\"1-11A-50-14\"></span><p>which is nonzero. Treating primed uncertainties as independent would lose this covariance.</p><p><b>(d)</b> First, inverse-transform the primed vector and verify recovery of original components plus preservation of magnitude; failure indicates a coordinate formula, sign, or matrix problem. Second, calibrate the sensor against a known reference vector, such as controlled static orientation in gravity after subtracting other effects, and physically rotate the sensor through known angles. A calibration scale or bias error persists in invariant residuals and follows the instrument, whereas a bookkeeping error disappears when the correct orthogonal transformation is applied.</p>",
+  "review": "<div class=\"fl-table\" tabindex=\"0\"><table><tr><th><b>Part</b></th><th><b>Points</b></th><th><b>Criteria</b></th></tr><tr><th>(a)</th><td>3</td><td>Both primed components (2); magnitude verification (1)</td></tr><tr><th>(b)</th><td>3</td><td>Propagation formula (1); arithmetic <i>0.0339</i> (1); qualified report (1)</td></tr><tr><th>(c)</th><td>3</td><td>Shared-variable explanation (1); covariance concept (1); correct nonzero value or sign (1)</td></tr><tr><th>(d)</th><td>3</td><td>Inverse/invariant coordinate check (1); independent physical calibration (1); distinguishes error patterns (1)</td></tr></table></div><p><b>Acceptable alternatives:</b> A Monte Carlo propagation or covariance-matrix calculation is acceptable. A turntable or independently calibrated accelerometer can replace the gravity check. <b>Common errors:</b> Rotating magnitude instead of components; adding uncertainties linearly without stating a conservative bound; assuming orthogonal rotation preserves independence when component variances differ; calling a correct coordinate relabeling a new physical acceleration.</p>"
+ }
+});

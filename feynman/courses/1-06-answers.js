@@ -1,0 +1,602 @@
+Feynman.add('1-06', 'answers', {
+ "MCQ-01": {
+  "answer": "C",
+  "page": 3,
+  "why": "<p>A probability assignment is tied to specified preparation, information, outcomes, and modeling assumptions.</p>",
+  "other": {
+   "A": "<p>Probability generally does not determine which member of the possible-outcome set will occur in one trial.</p>",
+   "B": "<p>Defining the sample space is necessary before assigning probabilities.</p>",
+   "D": "<p>Probabilities guide finite experiments and decisions; imagined repetition gives them operational meaning without requiring an actually infinite experiment.</p>"
+  }
+ },
+ "MCQ-02": {
+  "answer": "D",
+  "page": 3,
+  "why": "<p>Rotational symmetry plus a fair tossing model justifies equal weight on six faces.</p>",
+  "other": {
+   "A": "<p>Labels alone do not create equal likelihood; physical symmetry or evidence is needed.</p>",
+   "B": "<p>The question concerns faces, not sums of multiple dice.</p>",
+   "C": "<p>Independence permits repeats; a fair die need not cycle through all faces in six throws.</p>"
+  }
+ },
+ "MCQ-03": {
+  "answer": "B",
+  "page": 3,
+  "why": "<p>Three of ten equally selectable balls are green, so <i>P(G)=3/10</i>.</p>",
+  "other": {
+   "A": "<p>The denominator must count all ten balls, not only yellow ones.</p>",
+   "C": "<p>This treats the three green balls as one of three equally likely categories, which is not the draw model.</p>",
+   "D": "<p>Two color categories are not equally likely when their multiplicities differ.</p>"
+  }
+ },
+ "MCQ-04": {
+  "answer": "A",
+  "page": 3,
+  "why": "<p><i>P(A<sup>c</sup>)=1-P(A)=1-0.37=0.63</i>.</p>",
+  "other": {
+   "B": "<p>Subtracting <i>0.10</i> has no complement-rule basis.</p>",
+   "C": "<p>A probability cannot exceed <i>1</i>.</p>",
+   "D": "<p>An event and its complement need not have equal probability.</p>"
+  }
+ },
+ "MCQ-05": {
+  "answer": "B",
+  "page": 4,
+  "why": "<p>Inclusion-exclusion gives <i>(13+4-1)/52=16/52</i>.</p>",
+  "other": {
+   "A": "<p>This counts hearts only and omits the three non-heart aces.</p>",
+   "C": "<p><i>13+4=17</i> double-counts the ace of hearts.</p>",
+   "D": "<p>This counts aces only and omits non-ace hearts.</p>"
+  }
+ },
+ "MCQ-06": {
+  "answer": "B",
+  "page": 4,
+  "why": "<p>Nonzero mutually exclusive events are necessarily dependent.</p>",
+  "other": {
+   "A": "<p>Mutual exclusion gives <i>P(A∩ B)=0</i>, while the product is positive.</p>",
+   "C": "<p>For mutually exclusive events, <i>P(A∪ B)=P(A)+P(B)</i>.</p>",
+   "D": "<p>If <i>A</i> occurs, the conditional probability of mutually exclusive <i>B</i> becomes zero rather than staying at its positive prior value.</p>"
+  }
+ },
+ "MCQ-07": {
+  "answer": "A",
+  "page": 4,
+  "why": "<p>Four of the twelve face cards are kings, so <i>4/12=1/3</i>.</p>",
+  "other": {
+   "B": "<p><i>1/13</i> is the chance of one rank before conditioning on face-card status.</p>",
+   "C": "<p><i>4/52</i> ignores the given information.</p>",
+   "D": "<p>There are three face-card ranks, not four.</p>"
+  }
+ },
+ "MCQ-08": {
+  "answer": "C",
+  "page": 4,
+  "why": "<p>After one queen, three queens remain among fifty-one cards, giving <i>(4/52)(3/51)</i>.</p>",
+  "other": {
+   "A": "<p>The draws are not independent without replacement.</p>",
+   "B": "<p>\"Both\" uses multiplication of a conditional probability, not addition.</p>",
+   "D": "<p>Only three queens remain after a queen is drawn.</p>"
+  }
+ },
+ "MCQ-09": {
+  "answer": "B",
+  "page": 4,
+  "why": "<p>Under the model, the second result is unaffected by the first.</p>",
+  "other": {
+   "A": "<p>Given first heads, at least one head is certain, whereas its unconditional probability is <i>3/4</i>, so the conditional probability changes.</p>",
+   "C": "<p>They are mutually exclusive outcomes of the same toss.</p>",
+   "D": "<p>These events cannot occur together and have nonzero probability.</p>"
+  }
+ },
+ "MCQ-10": {
+  "answer": "D",
+  "page": 4,
+  "why": "<p>Probabilities are conditional on what is known and which model is accepted.</p>",
+  "other": {
+   "A": "<p>Each coherent probability model must still normalize.</p>",
+   "B": "<p>Repeated observations are central evidence for calibrating and testing probability models.</p>",
+   "C": "<p>Information changes an assignment, not the already existing physical card, coin, or weather system.</p>"
+  }
+ },
+ "MCQ-11": {
+  "answer": "A",
+  "page": 5,
+  "why": "<p>Effective shadow area <i>nσ</i> divided by slab area <i>A</i> is dimensionless.</p>",
+  "other": {
+   "B": "<p>Dividing by <i>n</i> makes more nuclei reduce the collision chance.</p>",
+   "C": "<p>Its dimensions are area squared rather than dimensionless probability.</p>",
+   "D": "<p>This reciprocal grows when the target becomes more dilute, opposite to physical behavior.</p>"
+  }
+ },
+ "MCQ-12": {
+  "answer": "C",
+  "page": 5,
+  "why": "<p>Cross section summarizes interaction likelihood and can include quantum scattering effects.</p>",
+  "other": {
+   "A": "<p>Cross section itself has area units; multiplying it by areal number density gives a dimensionless probability in the thin limit.</p>",
+   "B": "<p>It is not the unused remainder of the macroscopic slab.</p>",
+   "D": "<p>Cross section has units of area, not inverse time.</p>"
+  }
+ },
+ "MCQ-13": {
+  "answer": "A",
+  "page": 5,
+  "why": "<p>Expectation is an ensemble average and need not itself be an attainable outcome.</p>",
+  "other": {
+   "B": "<p>No exact statement about every finite collection follows.</p>",
+   "C": "<p>Each face of a fair die has equal probability; <i>3.5</i> is not an outcome.</p>",
+   "D": "<p>The die's sample space contains integer faces only.</p>"
+  }
+ },
+ "MCQ-14": {
+  "answer": "A",
+  "page": 5,
+  "why": "<p>Choose the two head positions: <i>6!/(2!4!)=15</i>.</p>",
+  "other": {
+   "B": "<p>This resembles an ordered product rather than a combination count.</p>",
+   "C": "<p>It undercounts the placements of two heads.</p>",
+   "D": "<p><i>64</i> counts all sequences, not only those with two heads.</p>"
+  }
+ },
+ "MCQ-15": {
+  "answer": "D",
+  "page": 5,
+  "why": "<p>Every path to <i>k</i> successes ends by adding a success to <i>k-1</i> or a failure to <i>k</i>.</p>",
+  "other": {
+   "A": "<p>The identity distinguishes the last trial, not whether the first two match.</p>",
+   "B": "<p>Parity is not the recursion's path split.</p>",
+   "C": "<p>The coefficients count paths independently of <i>p</i>.</p>"
+  }
+ },
+ "MCQ-16": {
+  "answer": "C",
+  "page": 5,
+  "why": "<p>Four sequences contain three heads, each with probability <i>1/16</i>, for <i>4/16=1/4</i>.</p>",
+  "other": {
+   "A": "<p>It counts only one ordering.</p>",
+   "B": "<p>There are four, not three, placements of the single tail.</p>",
+   "D": "<p>This is the fraction of heads in such a sequence, not the event probability.</p>"
+  }
+ },
+ "MCQ-17": {
+  "answer": "B",
+  "page": 6,
+  "why": "<p>The binomial coefficient counts arrangements and the powers give each arrangement's probability.</p>",
+  "other": {
+   "A": "<p>It gives every trial success probability <i>p</i>, even the failures.</p>",
+   "C": "<p>This is the probability of one specified ordering and omits how many orderings exist.</p>",
+   "D": "<p><i>np(1-p)</i> is the variance, not a mass at <i>k</i>.</p>"
+  }
+ },
+ "MCQ-18": {
+  "answer": "D",
+  "page": 6,
+  "why": "<p>Fixed <i>n</i>, two outcomes, independence, and constant <i>p</i> are the core conditions.</p>",
+  "other": {
+   "A": "<p><i>np</i> is an expectation, not a required observed integer.</p>",
+   "B": "<p>A binomial model allows any <i>0≤ p≤1</i>.</p>",
+   "C": "<p>Alternation would create dependence and remove binomial path counting.</p>"
+  }
+ },
+ "MCQ-19": {
+  "answer": "A",
+  "page": 6,
+  "why": "<p><i>np=7</i> and <i>np(1-p)=10(0.7)(0.3)=2.1</i>.</p>",
+  "other": {
+   "B": "<p>It swaps the mean and variance.</p>",
+   "C": "<p><i>√(2.1)</i> is the standard deviation, not variance.</p>",
+   "D": "<p>The mean uses the success probability, not the failure probability.</p>"
+  }
+ },
+ "MCQ-20": {
+  "answer": "C",
+  "page": 6,
+  "why": "<p><i>σ=√(400(1/2)(1/2))=√(100)=10</i>.</p>",
+  "other": {
+   "A": "<p><i>20=√(400)</i> omits the factor <i>√(pq)=1/2</i>.</p>",
+   "B": "<p><i>100</i> is the variance, not the standard deviation.</p>",
+   "D": "<p><i>200</i> is the expected head count.</p>"
+  }
+ },
+ "MCQ-21": {
+  "answer": "A",
+  "page": 6,
+  "why": "<p><i>σ<sub>K</sub>∝√(N)</i> and <i>σ<sub>K/N</sub>=σ<sub>K</sub>/N∝1/√(N)</i>.</p>",
+  "other": {
+   "B": "<p>Dividing the count spread by <i>N</i> reverses its scaling.</p>",
+   "C": "<p>Large fluctuations retain finite probability for every finite <i>N</i>.</p>",
+   "D": "<p>Neither scaling is correct.</p>"
+  }
+ },
+ "MCQ-22": {
+  "answer": "B",
+  "page": 6,
+  "why": "<p>The histogram is one random sample from the predicted distribution of histograms.</p>",
+  "other": {
+   "A": "<p>Counts vary from game to game even under fairness.</p>",
+   "C": "<p>A finite empirical mode can fluctuate away from the theoretical mode.</p>",
+   "D": "<p>Independent future trials do not compensate for past deviations.</p>"
+  }
+ },
+ "MCQ-23": {
+  "answer": "D",
+  "page": 7,
+  "why": "<p>The disjoint cases <i>K=4</i> and <i>K=5</i> are added.</p>",
+  "other": {
+   "A": "<p>It includes exactly four only.</p>",
+   "B": "<p>This complement is \"not exactly four,\" not \"at least four.\"</p>",
+   "C": "<p>The exactly-four term needs the coefficient and one failure factor.</p>"
+  }
+ },
+ "MCQ-24": {
+  "answer": "B",
+  "page": 7,
+  "why": "<p>Adequate expected counts on both sides keep the binomial away from extreme skew and boundary effects.</p>",
+  "other": {
+   "A": "<p>At <i>p=0</i> or <i>1</i>, the distribution is degenerate, not bell-shaped.</p>",
+   "C": "<p>Parity of <i>n</i> is irrelevant.</p>",
+   "D": "<p>One observed count does not determine approximation quality.</p>"
+  }
+ },
+ "MCQ-25": {
+  "answer": "A",
+  "page": 7,
+  "why": "<p>A mass at integer <i>k</i> is represented by continuous area roughly from <i>k-0.5</i> to <i>k+0.5</i>.</p>",
+  "other": {
+   "B": "<p>It improves but does not make the approximation exact.</p>",
+   "C": "<p>The correction changes integration bounds, not variance.</p>",
+   "D": "<p>It does not remove skewness.</p>"
+  }
+ },
+ "MCQ-26": {
+  "answer": "D",
+  "page": 7,
+  "why": "<p>Left and right cancel in the mean, while squared displacement accumulates to <i>Ns<sup>2</sup></i>.</p>",
+  "other": {
+   "A": "<p>Symmetry makes mean displacement zero, not <i>Ns</i>.</p>",
+   "B": "<p>It confuses rms displacement with total path length.</p>",
+   "C": "<p>Spread grows rather than shrinks with additional steps.</p>"
+  }
+ },
+ "MCQ-27": {
+  "answer": "D",
+  "page": 7,
+  "why": "<p>Independence factorizes the expectation, and the zero step mean eliminates it.</p>",
+  "other": {
+   "A": "<p>Algebra gives a cross term <i>2D<sub>N-1</sub>S<sub>N</sub></i>.</p>",
+   "B": "<p>Individual paths usually have nonzero intermediate displacement.</p>",
+   "C": "<p>For fixed step length, <i>S<sub>N</sub><sup>2</sup>=s<sup>2</sup></i>, not zero.</p>"
+  }
+ },
+ "MCQ-28": {
+  "answer": "B",
+  "page": 8,
+  "why": "<p><i>D<sub>rms</sub>=√(10,000)=100</i>.</p>",
+  "other": {
+   "A": "<p>This is the total path length.</p>",
+   "C": "<p>Spread does not remain at one step.</p>",
+   "D": "<p>It is half the correct square root without justification.</p>"
+  }
+ },
+ "MCQ-29": {
+  "answer": "A",
+  "page": 8,
+  "why": "<p><i>D=N<sub>H-NT</sub>=N<sub>H-</sub>(N-N<sub>H</sub>)=2N<sub>H-N</sub></i>.</p>",
+  "other": {
+   "B": "<p>Substitution gives an expression inconsistent with the defined <i>±1</i> steps.</p>",
+   "C": "<p>It treats each tail as contributing zero rather than <i>-1</i>.</p>",
+   "D": "<p>It neither subtracts tails nor has the right scale.</p>"
+  }
+ },
+ "MCQ-30": {
+  "answer": "D",
+  "page": 8,
+  "why": "<p><i>E[D]=N(p-q)=50(0.2)=10</i>.</p>",
+  "other": {
+   "A": "<p>This is the one-step difference in percentage points expressed incorrectly as displacement.</p>",
+   "B": "<p>It undercounts the linear accumulation of drift.</p>",
+   "C": "<p><i>30</i> is the expected number of positive steps, not net displacement.</p>"
+  }
+ },
+ "MCQ-31": {
+  "answer": "C",
+  "page": 8,
+  "why": "<p>One-step variance is <i>4pq=0.96</i>; independent variances add to <i>48</i>.</p>",
+  "other": {
+   "A": "<p>It is not obtained from the variance of a <i>±1</i> step.</p>",
+   "B": "<p>It resembles the mean count of negative steps.</p>",
+   "D": "<p>Unit variance applies only when <i>p=q=1/2</i>.</p>"
+  }
+ },
+ "MCQ-32": {
+  "answer": "C",
+  "page": 8,
+  "why": "<p>Every step adds <i>s</i> to path length, while signs cancel in net displacement.</p>",
+  "other": {
+   "A": "<p>Path length is deterministic at <i>Ns</i> for fixed steps.</p>",
+   "B": "<p>Backward steps reduce net displacement while increasing path length.</p>",
+   "D": "<p>Path length is nonnegative and equals <i>Ns</i>.</p>"
+  }
+ },
+ "MCQ-33": {
+  "answer": "B",
+  "page": 8,
+  "why": "<p>Independence gives <i>P(T|past streak)=P(T)=1/2</i>.</p>",
+  "other": {
+   "A": "<p>This is the gambler's fallacy; past outcomes do not create a restoring obligation.</p>",
+   "C": "<p>The streak is possible and does not eliminate either next outcome.</p>",
+   "D": "<p>A fair independent model has no streak persistence.</p>"
+  }
+ },
+ "MCQ-34": {
+  "answer": "D",
+  "page": 9,
+  "why": "<p>A large standardized deviation challenges the stated model while leaving alternative explanations and rare chance open.</p>",
+  "other": {
+   "A": "<p>Future independent data are not forced to compensate.</p>",
+   "B": "<p>Statistical evidence does not turn a possible fair fluctuation into a logical impossibility.</p>",
+   "C": "<p>Possibility alone does not make a model a good explanation of unusually patterned data.</p>"
+  }
+ },
+ "MCQ-35": {
+  "answer": "A",
+  "page": 9,
+  "why": "<p>Divide the binomial count variance by <i>N<sup>2</sup></i> and substitute <i>p̂</i>.</p>",
+  "other": {
+   "B": "<p><i>1/(2√(N))</i>, not <i>1/(2N)</i>, is the fair-coin form.</p>",
+   "C": "<p>It has the wrong dependence on variability and sample size.</p>",
+   "D": "<p>This is the estimated standard deviation of the count, not the proportion.</p>"
+  }
+ },
+ "MCQ-36": {
+  "answer": "C",
+  "page": 9,
+  "why": "<p>A single point has zero width and therefore zero area under an ordinary continuous density.</p>",
+  "other": {
+   "A": "<p>Density is probability per unit <i>x</i>, not point probability.</p>",
+   "B": "<p>The total sample space, not one point, has probability one.</p>",
+   "D": "<p>A point has no bin width; instruments report finite intervals.</p>"
+  }
+ },
+ "MCQ-37": {
+  "answer": "D",
+  "page": 9,
+  "why": "<p>Inverse meters times <i>dx</i> in meters gives dimensionless probability.</p>",
+  "other": {
+   "A": "<p>A density's units depend on the variable's units.</p>",
+   "B": "<p>Then <i>p(x)dx</i> would have units of square meters.</p>",
+   "C": "<p>It worsens the dimensional mismatch.</p>"
+  }
+ },
+ "MCQ-38": {
+  "answer": "B",
+  "page": 9,
+  "why": "<p>Total probability over all possible values must equal one.</p>",
+  "other": {
+   "A": "<p>Density is not probability and can exceed one over a narrow range.</p>",
+   "C": "<p>This integral is the mean, not normalization.</p>",
+   "D": "<p>A density's peak can be below or above one.</p>"
+  }
+ },
+ "MCQ-39": {
+  "answer": "A",
+  "page": 9,
+  "why": "<p>Probability is area: <i>(2 m<sup>−1</sup>)(0.10 m)=0.20</i>.</p>",
+  "other": {
+   "B": "<p>Dividing by width produces an inverse-square unit.</p>",
+   "C": "<p>Adding height and width is dimensionally invalid.</p>",
+   "D": "<p>Subtracting width from density is invalid.</p>"
+  }
+ },
+ "MCQ-40": {
+  "answer": "C",
+  "page": 10,
+  "why": "<p><i>μ</i> sets center and <i>σ</i> sets scale.</p>",
+  "other": {
+   "A": "<p>Those parameters define a binomial experiment.</p>",
+   "B": "<p>The median equals the mean for a Gaussian, and no finite cutoff is required.</p>",
+   "D": "<p>An ideal Gaussian has no finite minimum or maximum.</p>"
+  }
+ },
+ "MCQ-41": {
+  "answer": "A",
+  "page": 10,
+  "why": "<p>The Gaussian central area within two standard deviations is about <i>95.45%</i>.</p>",
+  "other": {
+   "B": "<p><i>68.27%</i> is the one-standard-deviation area.</p>",
+   "C": "<p>The central half occupies a narrower interval than <i>±2σ</i>.</p>",
+   "D": "<p>Even <i>±3σ</i> contains about <i>99.73%</i>, not <i>99.99%</i>.</p>"
+  }
+ },
+ "MCQ-42": {
+  "answer": "C",
+  "page": 10,
+  "why": "<p><i>x<sub>rms</sub>=√(2Dt)</i>, so multiplying <i>t</i> by <i>9</i> multiplies rms distance by <i>3</i>.</p>",
+  "other": {
+   "A": "<p>It squares the already linear time factor again.</p>",
+   "B": "<p>Diffusion spreads with time.</p>",
+   "D": "<p>That would apply to mean-square displacement, not rms displacement.</p>"
+  }
+ },
+ "MCQ-43": {
+  "answer": "A",
+  "page": 10,
+  "why": "<p>A spherical shell in three-dimensional velocity space has area proportional to <i>v<sup>2</sup></i>.</p>",
+  "other": {
+   "B": "<p>Speed is nonnegative; one-dimensional velocity has two signs.</p>",
+   "C": "<p>Equilibrium molecules continually change velocity and are not uniformly accelerated from rest.</p>",
+   "D": "<p>The exponential Boltzmann factor suppresses, rather than favors without limit, high kinetic energy.</p>"
+  }
+ },
+ "MCQ-44": {
+  "answer": "B",
+  "page": 10,
+  "why": "<p>Interval probability is <i>p(v)Δ v</i>; multiply by population for expected count.</p>",
+  "other": {
+   "A": "<p>It diverges where density is small and has no expectation basis.</p>",
+   "C": "<p>More molecules should increase, not decrease, the count.</p>",
+   "D": "<p>Dividing by bin width gives incorrect units and behavior.</p>"
+  }
+ },
+ "MCQ-45": {
+  "answer": "B",
+  "page": 10,
+  "why": "<p>Canonical position and momentum standard deviations obey the Kennard-Robertson lower bound.</p>",
+  "other": {
+   "A": "<p>The inequality direction is reversed.</p>",
+   "C": "<p>Their ratio has the wrong dimensions and is not fixed.</p>",
+   "D": "<p>Position and momentum have different units, so their standard deviations cannot be added meaningfully.</p>"
+  }
+ },
+ "MCQ-46": {
+  "answer": "D",
+  "page": 11,
+  "why": "<p><i>σ<sub>x</sub> mσ<sub>v</sub>≥ℏ/2</i> gives <i>σ<sub>x</sub>σ<sub>v</sub>≥ℏ/(2m)</i>.</p>",
+  "other": {
+   "A": "<p>Quantum states cannot generally have both spreads zero.</p>",
+   "B": "<p>Substitution <i>σ<sub>p</sub>=mσ<sub>v</sub></i> puts mass in the denominator after division.</p>",
+   "C": "<p>It has incorrect dimensions and reciprocal dependence on <i>ℏ</i>.</p>"
+  }
+ },
+ "MCQ-47": {
+  "answer": "D",
+  "page": 11,
+  "why": "<p>It limits which paired distributions can arise from one prepared quantum state.</p>",
+  "other": {
+   "A": "<p>It constrains standard deviations, not means; both means may be zero.</p>",
+   "B": "<p>Instrument disturbance is a related but distinct problem; the standard relation is about state preparation spreads.</p>",
+   "C": "<p>The bound remains for ideal measurement models.</p>"
+  }
+ },
+ "MCQ-48": {
+  "answer": "C",
+  "page": 11,
+  "why": "<p>Gaussian minimum-uncertainty wave packets can saturate the bound, while other states exceed it.</p>",
+  "other": {
+   "A": "<p>Two zero spreads would give product zero, violating the bound.</p>",
+   "B": "<p>Saturating states exist.</p>",
+   "D": "<p>The relation is a lower bound, not a universal equality.</p>"
+  }
+ },
+ "MCQ-49": {
+  "answer": "B",
+  "page": 11,
+  "why": "<p>A shell's available volume grows as <i>4π r<sup>2</sup>dr</i>, altering where radial probability peaks.</p>",
+  "other": {
+   "A": "<p><i>a<sub>0</sub></i> is a physical scale, not a measurement-dependent radius.</p>",
+   "C": "<p>The three-dimensional density is normalized over volume.</p>",
+   "D": "<p>The stationary ground state is not a switching classical orbit.</p>"
+  }
+ },
+ "MCQ-50": {
+  "answer": "C",
+  "page": 11,
+  "why": "<p>Brightness or density depicts where position outcomes are likely across repeated preparations.</p>",
+  "other": {
+   "A": "<p>The cloud encodes outcome probability, not divisible electron substance.</p>",
+   "B": "<p>It is not a blurred record of a definite classical path.</p>",
+   "D": "<p>Common bound-state wavefunctions have tails extending indefinitely, though probabilities become very small.</p>"
+  }
+ },
+ "FRQ-01": {
+  "page": 17,
+  "why": "<p><b>(a)</b> One trial is: select a machine according to the stated prior procedure, let it produce one token, and observe the color. An outcome may be the ordered pair <i>(M<sub>1</sub>,R)</i>, <i>(M<sub>1</sub>,N)</i>, <i>(M<sub>2</sub>,R)</i>, or <i>(M<sub>2</sub>,N)</i>, where <i>N</i> means not red. The event <i>R</i> contains both red outcomes.</p><p><b>(b)</b> By total probability,</p><span data-pending=\"1-06A-17-18\"></span><p><b>(c)</b> Once <i>M<sub>2</sub></i> is known,</p><span data-pending=\"1-06A-17-19\"></span><p>The token's physical color is not altered by learning the machine. The probability changes because the information set used to describe uncertainty has changed.</p><p><b>(d)</b> Equivalent preparation could mean repeatedly using the same documented machine-selection process, keeping each machine's operating conditions fixed, and observing every token with the same color rule. Violations include machine drift, changing the prior mixture, selecting which tokens are recorded, correlated outputs caused by a shared fault, or changing illumination/classification criteria.</p>",
+  "review": "<div class=\"fl-table\" tabindex=\"0\"><table><tr><th><b>Part</b></th><th><b>Criteria</b></th><th><b>Points</b></th></tr><tr><th>(a)</th><td>Coherent trial, outcome, and event, with distinctions clear</td></tr><tr><th>2</th></tr><tr><th>(b)</th><td>Correct total-probability setup (2); result <i>0.50</i> (1)</td><td>3</td></tr><tr><th>(c)</th><td>Gives <i>0.80</i> (1); explains conditioning/information rather than physical change (2)</td></tr><tr><th>3</th></tr><tr><th>(d)</th><td>Defines relevant preparation equivalence (2); two valid violations with explanation (1 each)</td></tr><tr><th>4</th></tr></table></div><p><b>Acceptable alternatives:</b> A simpler sample space <i>R,N\\</i> is acceptable if the hidden machine is incorporated into the trial model. A frequency-tree description using, for example, <i>1000</i> imagined boxes also earns full credit if its proportions reproduce the weighted calculation. <b>Common errors:</b> Averaging <i>0.20</i> and <i>0.80</i> without checking the machine weights happens to work here only because the priors are equal; treating that shortcut as general loses the conditional structure. Claiming that information changes the token confuses physical state with description, while requiring literal repetition misses the role of relevant controlled conditions.</p><p><b>Assumption and reasoning check:</b> The result <i>0.50</i> assumes the stated equal prior selection and stable machine rates. If the prior probability of <i>M<sub>2</sub></i> were <i>w</i>, the red probability would be <i>0.20(1-w)+0.80w</i>, making the dependence on preparation explicit. Part (c) conditions on a known cause; it is not an inference about which machine was used.</p>"
+ },
+ "FRQ-02": {
+  "page": 18,
+  "why": "<p><b>(a)</b> One card is both a heart and a king, so</p><span data-pending=\"1-06A-18-09\"></span><p><b>(b)</b> Replacement restores the deck, so the draws are independent:</p><span data-pending=\"1-06A-18-10\"></span><p><b>(c)</b> The complement is no hearts:</p><span data-pending=\"1-06A-18-11\"></span><p><b>(d)</b> Without replacement,</p><span data-pending=\"1-06A-18-12\"></span><p>After a heart is drawn, only <i>12</i> hearts remain among <i>51</i> cards; the second event is conditional on the first, so independence no longer holds.</p>",
+  "review": "<div class=\"fl-table\" tabindex=\"0\"><table><tr><th><b>Part</b></th><th><b>Criteria</b></th><th><b>Points</b></th></tr><tr><th>(a)</th><td>Inclusion-exclusion and <i>4/13</i></td><td>2</td></tr><tr><th>(b)</th><td>Independence reasoning (1); product (1); <i>1/16</i> (1)</td><td>3</td></tr><tr><th>(c)</th><td>Correct complement structure (2); <i>7/16</i> (1)</td><td>3</td></tr><tr><th>(d)</th><td>Conditional factors and <i>1/17</i> (2); clear dependence explanation (2)</td></tr><tr><th>4</th></tr></table></div><p><b>Acceptable alternatives:</b> Directly sum the disjoint cases of exactly one heart and two hearts in part (c). A two-level tree with heart/non-heart branches is equally valid and makes replacement versus nonreplacement especially clear. <b>Common</b> <b>errors:</b> Double-counting the king of hearts signals failure to subtract the intersection. Using <i>(13/52)<sup>2</sup></i> without replacement ignores the changed deck, while adding probabilities for \"both\" confuses an intersection along one path with a union across disjoint paths.</p><p><b>Assumption and reasoning check:</b> A standard deck and unbiased shuffle are part of the model. Replacement makes the second heart probability <i>13/52</i> regardless of the first result; without replacement, conditioning on a first heart changes it to <i>12/51</i>. The smaller value <i>1/17</i> is physically sensible because removing a heart makes another heart slightly less likely.</p>"
+ },
+ "FRQ-03": {
+  "page": 19,
+  "why": "<p><b>(a)</b> First branches: source <i>S</i> with <i>0.01</i>, no source <i>S<sup>c</sup></i> with <i>0.99</i>. From <i>S</i>: alarm <i>A</i> with <i>0.95</i>, no alarm with <i>0.05</i>. From <i>S<sup>c</sup></i>: alarm with <i>0.02</i>, no alarm with <i>0.98</i>.</p><p><b>(b)</b></p><span data-pending=\"1-06A-19-16\"></span><p><b>(c)</b></p><span data-pending=\"1-06A-19-17\"></span><p>Thus only about <i>32.4%</i> of alarms correspond to a source under these rates.</p><p><b>(d)</b> Sensitivity concerns <i>P(A| S)</i>, while the requested reliability is the reverse conditional <i>P(S| A)</i>. Source-free intervals are so common that their <i>2%</i> false-alarm fraction contributes more alarms than the rare sources do. Increasing prevalence increases the true-positive share and therefore increases <i>P(S| A)</i>, all else fixed.</p>",
+  "review": "<div class=\"fl-table\" tabindex=\"0\"><table><tr><th><b>Part</b></th><th><b>Criteria</b></th><th><b>Points</b></th></tr><tr><th>(a)</th><td>All six branch probabilities correctly described</td></tr><tr><th>2</th></tr><tr><th>(b)</th><td>Two path products (2); sum <i>0.0293</i> (1)</td><td>3</td></tr><tr><th>(c)</th><td>Bayes/conditional setup (2); <i>0.324</i> (1)</td><td>3</td></tr><tr><th>(d)</th><td>Distinguishes reverse conditionals/base rate (3); correct prevalence direction (1)</td></tr><tr><th>4</th></tr></table></div><p><b>Acceptable alternatives:</b> A <i>10,000</i>-interval frequency table is fully equivalent: <i>100</i> sources yield <i>95</i> alarms, while <i>9900</i> source-free intervals yield <i>198</i> alarms. The posterior is then <i>95/(95+198)</i>, which exposes the base-rate effect without symbolic Bayes notation. <b>Common errors:</b> Reporting <i>0.95</i> for part (c) reverses the conditional. Omitting false alarms removes the dominant competing path, and equating sensitivity with positive predictive value ignores prevalence. A useful diagnostic is to label every probability with its condition before inserting numbers.</p><p><b>Assumption and reasoning check:</b> The calculation assumes stable sensitivity, false-alarm rate, and prevalence, with intervals classified consistently. It also assumes the quoted rates apply to the monitored population. If operational conditions change those rates, Bayes' algebra remains correct but the numerical posterior changes; the theorem cannot repair unrepresentative inputs.</p>"
+ },
+ "FRQ-04": {
+  "page": 20,
+  "why": "<p><b>(a)</b></p><span data-pending=\"1-06A-20-16\"></span><p><b>(b)</b></p><span data-pending=\"1-06A-20-17\"></span><p><b>(c)</b></p><span data-pending=\"1-06A-20-18\"></span><p>The exact independent-trial count model is binomial. Because <i>P<sub>C</sub>≪1</i> and the beam is large, a Poisson approximation with mean <i>4.8×10<sup>4</sup></i> may also be used.</p><p><b>(d)</b> A linear expression would eventually exceed <i>1</i>, so it cannot hold indefinitely. A thick target introduces attenuation of the incident beam, overlap of effective target \"shadows,\" multiple interactions by one projectile, energy loss that changes <i>σ</i>, secondary particles, and depth-dependent composition. Exponential survival is common when interaction probability per incremental depth is approximately constant.</p>",
+  "review": "<div class=\"fl-table\" tabindex=\"0\"><table><tr><th><b>Part</b></th><th><b>Criteria</b></th><th><b>Points</b></th></tr><tr><th>(a)</th><td>Value and units</td><td>2</td></tr><tr><th>(b)</th><td>Correct formula (1); arithmetic (1); dimensionless result (1)</td></tr><tr><th>3</th></tr><tr><th>(c)</th><td>Expected count (2); binomial or justified Poisson identification (1)</td></tr><tr><th>3</th></tr><tr><th>(d)</th><td>Probability-bound/attenuation logic (2); two omitted effects (1 each)</td></tr><tr><th>4</th></tr></table></div><p><b>Acceptable alternatives:</b> Discuss mean free path and <i>P(survive)=e<sup>−τ</sup></i> without deriving it, where optical depth <i>τ</i> replaces the linear probability for thicker matter. A Poisson count model is acceptable when its rare-event approximation is explicitly justified. <b>Common errors:</b> Giving area units to <i>P<sub>C</sub></i> fails dimensional analysis. Dividing by <i>σ</i> predicts fewer interactions for a stronger process, and treating the expectation <i>4.8×10<sup>4</sup></i> as compulsory erases the count distribution and its fluctuation.</p><p><b>Assumption and reasoning check:</b> The calculation treats projectiles as independent, target nuclei as effectively nonoverlapping in projection, and <i>σ</i> as constant across the beam energy range. Since <i>P<sub>C</sub>=1.6×10<sup>−5</sup>≪1</i>, the thin-target linearization is self-consistent. The expected count is large even though each projectile's interaction probability is small because the beam contains billions of trials.</p>"
+ },
+ "FRQ-05": {
+  "page": 21,
+  "why": "<p><b>(a)</b> Choose the one error position or the five success positions:</p><span data-pending=\"1-06A-21-17\"></span><p><b>(b)</b></p><span data-pending=\"1-06A-21-18\"></span><p><b>(c)</b></p><span data-pending=\"1-06A-22-15\"></span><p><b>(d)</b> Any specified sequence with <i>k</i> successes and <i>n-k</i> failures has probability <i>p<sup>k</sup>(1-p)<sup>n-k</sup></i> by independence. There are <i>C(n,k)</i> ways to choose the success positions. Since these ordered sequences are mutually exclusive, their probabilities add:</p><span data-pending=\"1-06A-22-16\"></span><p>The assumptions are fixed <i>n</i>, two outcomes per trial, independent trials, and common <i>p</i>.</p>",
+  "review": "<div class=\"fl-table\" tabindex=\"0\"><table><tr><th><b>Part</b></th><th><b>Criteria</b></th><th><b>Points</b></th></tr><tr><th>(a)</th><td><i>C(6,5)=6</i> with counting interpretation</td><td>2</td></tr><tr><th>(b)</th><td>Correct factors (2); value (1)</td><td>3</td></tr><tr><th>(c)</th><td>Includes exactly five and six (2); value (1)</td><td>3</td></tr><tr><th>(d)</th><td>Explains coefficient (1), probability powers (1), disjoint sum (1), assumptions (1)</td></tr><tr><th>4</th></tr></table></div><p><b>Acceptable alternatives:</b> Count the one failed position directly rather than evaluate <i>C(6,5)</i>; both give six arrangements. A complementary calculation for part (c), <i>1-P(K≤4)</i>, is valid but longer and must include every excluded count. <b>Common</b> <b>errors:</b> Omitting <i>C(6,5)</i> counts only one ordering. Adding <i>0.9<sup>5</sup>+0.9<sup>6</sup></i> omits the failure factor and path multiplicity for <i>K=5</i>, while forgetting that \"at least\" includes six mistranslates the event before any arithmetic begins.</p><p><b>Assumption and reasoning check:</b> The powers multiply because bit outcomes are independent and share the same <i>0.90</i> correctness probability. If error bursts create dependence or bit positions have different reliabilities, sequences with five correct bits no longer have a common probability, and the simple binomial coefficient cannot be factored out.</p>"
+ },
+ "FRQ-06": {
+  "page": 22,
+  "why": "<p><b>(a)</b></p><span data-pending=\"1-06A-22-17\"></span><p><b>(b)</b></p><span data-pending=\"1-06A-22-18\"></span><span data-pending=\"1-06A-23-15\"></span><p><b>(c)</b></p><span data-pending=\"1-06A-23-16\"></span><p><b>(d)</b> Replacing <i>N</i> by <i>100N</i> makes the mean <i>100</i> times larger, the count standard deviation <i>√(100)=10</i> times larger, and the fraction standard deviation <i>10</i> times smaller. Numerically they become <i>40,000</i>, <i>173.2</i>, and <i>0.001083</i>. The mean grows linearly while uncorrelated variance adds linearly, so standard deviation grows only as the square root. Dividing by <i>N</i> makes the fractional spread shrink.</p>",
+  "review": "<div class=\"fl-table\" tabindex=\"0\"><table><tr><th><b>Part</b></th><th><b>Criteria</b></th><th><b>Points</b></th></tr><tr><th>(a)</th><td><i>400</i></td><td>2</td></tr><tr><th>(b)</th><td>Variance <i>300</i> (2); standard deviation <i>17.32</i> (1)</td></tr><tr><th>3</th></tr><tr><th>(c)</th><td>Correct relationship (2); <i>0.01083</i> (1)</td><td>3</td></tr><tr><th>(d)</th><td>Three correct scaling factors (3); coherent explanation (1)</td></tr><tr><th>4</th></tr></table></div><p><b>Acceptable alternatives:</b> Report the fraction spread as <i>0.0108</i>, about <i>1.08</i> percentage points, or derive it directly from the mean of Bernoulli indicators. Scaling arguments without the second numerical set earn full credit in part (d) if all three factors are unambiguous. <b>Common errors:</b> Calling <i>17.32</i> the variance loses the square distinction; variance is <i>300</i>. Dividing variance rather than standard deviation by <i>N</i> mixes transformation rules, while claiming absolute fluctuation shrinks confuses the count with its normalized fraction.</p><p><b>Assumption and reasoning check:</b> The formula <i>Np(1-p)</i> assumes independent registrations with a fixed efficiency. The new sample size changes only <i>N</i>, not <i>p</i> or dependence. Mean scales as <i>N</i>, variance as <i>N</i>, standard deviation as <i>√(N)</i>, and standard deviation of the fraction as <i>1/√(N)</i>; keeping this chain explicit prevents memorized scaling errors.</p>"
+ },
+ "FRQ-07": {
+  "page": 23,
+  "why": "<p><b>(a)</b> Under <i>K~Binomial(400,0.5)</i>,</p><span data-pending=\"1-06A-23-17\"></span><p><b>(b)</b></p><span data-pending=\"1-06A-24-15\"></span><p><b>(c)</b> A three-standard-deviation result is unusual under the independent fair-toss model. It provides evidence worth investigating, while rare fair sequences retain nonzero probability.</p><p><b>(d)</b> Non-bias violations include dependence between tosses, a changing tossing mechanism, selective stopping, misrecorded outcomes, or unrepresentative data selection. A useful follow-up is a preregistered, fixed-length series using an automated toss-and-record apparatus, blinded coding, and independent replication; varying the operator or coin can separate coin effects from procedure effects.</p>",
+  "review": "<div class=\"fl-table\" tabindex=\"0\"><table><tr><th><b>Part</b></th><th><b>Criteria</b></th><th><b>Points</b></th></tr><tr><th>(a)</th><td>Mean and standard deviation</td><td>2</td></tr><tr><th>(b)</th><td>Correct standardization and <i>z=3</i></td><td>3</td></tr><tr><th>(c)</th><td>Calibrated evidence statement (3)</td><td>3</td></tr><tr><th>(d)</th><td>Two distinct model violations (2); discriminating follow-up (2)</td></tr><tr><th>4</th></tr></table></div><p><b>Acceptable alternatives:</b> A continuity-corrected <i>z</i> near <i>2.95</i> is acceptable if the half-unit boundary is shown. An exact binomial tail calculation is also valid and gives a more precise measure of surprise than the requested standardized score. <b>Common errors:</b> Declaring certainty turns probabilistic evidence into deduction. Invoking \"tails are due\" violates independence, while dismissing the result merely because it is possible ignores that models are assessed by degrees of compatibility, not only logical possibility.</p><p><b>Assumption and reasoning check:</b> The <i>z</i>-score comparison presumes independent, identically distributed fair tosses and uses standard deviation <i>10</i> from that null model-not a spread estimated from the one observed count. The follow-up must be chosen without conditioning on a desired result; otherwise selective stopping can manufacture apparently unusual endpoints.</p>"
+ },
+ "FRQ-08": {
+  "page": 24,
+  "why": "<p><b>(a)</b></p><span data-pending=\"1-06A-24-16\"></span><p><b>(b)</b> <i>np=80</i> and <i>n(1-p)=120</i> are both large, so boundary and skew effects are modest. Use a Gaussian <i>X~ N(80,48)</i>, meaning mean <i>80</i> and variance <i>48</i>.</p><p><b>(c)</b> Continuity correction gives</p><span data-pending=\"1-06A-25-15\"></span><p>Thus</p><span data-pending=\"1-06A-25-16\"></span><p><b>(d)</b> The central-limit idea says that centered and scaled sums of many independent or suitably weakly dependent contributions with appropriate finite variance often approach a Gaussian. It does not say every uncertain variable or every small-sample distribution is Gaussian. Poor cases include rare-event binomials with <i>np≪1</i>, strongly dependent variables, or heavy-tailed contributions lacking finite variance.</p>",
+  "review": "<div class=\"fl-table\" tabindex=\"0\"><table><tr><th><b>Part</b></th><th><b>Criteria</b></th><th><b>Points</b></th></tr><tr><th>(a)</th><td>Mean (1); standard deviation (1)</td><td>2</td></tr><tr><th>(b)</th><td>Checks both expected counts (1); correct Gaussian parameters (2)</td></tr><tr><th>3</th></tr><tr><th>(c)</th><td>Corrected bounds (1); two standardized values (2)</td></tr><tr><th>3</th></tr><tr><th>(d)</th><td>Accurate positive statement (2), nonclaim (1), valid poor case (1)</td></tr><tr><th>4</th></tr></table></div><p><b>Acceptable alternatives:</b> Standardized bounds rounded between <i>1.51</i> and <i>1.52</i> are acceptable. A direct exact-binomial evaluation may be supplied as a check, but the continuity-corrected Gaussian setup is still required because it is the skill being assessed. <b>Common errors:</b> Using variance <i>48</i> as standard deviation makes the standardized interval far too narrow. Keeping bounds <i>70</i> and <i>90</i> ignores the requested continuity correction, while saying all large datasets are Gaussian confuses a theorem about suitably normalized sums with a claim about arbitrary data.</p><p><b>Assumption and reasoning check:</b> Both expected success and failure counts are comfortably large, so the distribution is away from its boundaries. The approximating Gaussian must match the binomial mean <i>80</i> and variance <i>48</i>; changing either to the observed interval midpoint or width would be fitting the approximation to the question rather than to the underlying distribution.</p>"
+ },
+ "FRQ-09": {
+  "page": 26,
+  "why": "<p><b>(a)</b></p><span data-pending=\"1-06A-26-09\"></span><p><b>(b)</b></p><span data-pending=\"1-06A-26-10\"></span><p>Because the new step is independent of prior displacement,</p><span data-pending=\"1-06A-26-11\"></span><p>Therefore</p><span data-pending=\"1-06A-26-12\"></span><p><b>(c)</b> Starting from zero and iterating <i>N</i> times,</p><span data-pending=\"1-06A-26-13\"></span><p><b>(d)</b> Total path length is</p><span data-pending=\"1-06A-26-14\"></span><p>Rms displacement is</p><span data-pending=\"1-06A-26-15\"></span><p>All step lengths add positively to path length, producing <i>N</i> scaling; random signs cancel in displacement, so variances add and the spread scales as <i>√(N)</i>.</p>",
+  "review": "<div class=\"fl-table\" tabindex=\"0\"><table><tr><th><b>Part</b></th><th><b>Criteria</b></th><th><b>Points</b></th></tr><tr><th>(a)</th><td>Both moments</td><td>2</td></tr><tr><th>(b)</th><td>Expansion (1); cross-term reasoning (1); recursion (1)</td></tr><tr><th>3</th></tr><tr><th>(c)</th><td>Mean square (2); rms (1)</td><td>3</td></tr><tr><th>(d)</th><td>Both numerical distances (2); scaling explanation (2)</td></tr><tr><th>4</th></tr></table></div><p><b>Acceptable alternatives:</b> Derive the result from <i>D<sub>N</sub>=Σ<sub>iSi</sub></i> and show all off-diagonal expectations <i>E[S<sub>iSj</sub>]</i> vanish for <i>ine j</i>. This covariance derivation is algebraically equivalent to the recursion and may be more transparent for generalized step distributions. <b>Common errors:</b> Replacing <i>E[D<sub>N</sub><sup>2</sup>]</i> with <i>E[D<sub>N</sub>]<sup>2</sup></i> loses the spread hidden by zero mean. Claiming both are zero erases random wandering, and mixing millimeters with meters creates a factor-of-<i>1000</i> error in the path comparison.</p><p><b>Assumption and reasoning check:</b> Fixed step magnitude is not essential; zero mean, independence, and common second moment are the key ingredients. The recursion uses the fresh step's independence from prior displacement to remove the cross term. If steps persist in direction, that term is positive and the <i>s√(N)</i> law need not hold.</p>"
+ },
+ "FRQ-10": {
+  "page": 27,
+  "why": "<p><b>(a)</b> With displacement in micrometers,</p><span data-pending=\"1-06A-27-16\"></span><span data-pending=\"1-06A-27-17\"></span><p><b>(b)</b></p><span data-pending=\"1-06A-27-18\"></span><p><b>(c)</b></p><span data-pending=\"1-06A-28-15\"></span><p><b>(d)</b> The drift-to-spread ratio is</p><span data-pending=\"1-06A-28-16\"></span><p>The ensemble center is rightward, but the distribution has finite width and a left tail. A particular sequence can contain enough left steps to finish at <i>D&lt;0</i>; expectation describes an average, not every path.</p>",
+  "review": "<div class=\"fl-table\" tabindex=\"0\"><table><tr><th><b>Part</b></th><th><b>Criteria</b></th><th><b>Points</b></th></tr><tr><th>(a)</th><td>Mean (1); variance with units (1)</td><td>2</td></tr><tr><th>(b)</th><td><i>90 mum</i></td><td>3</td></tr><tr><th>(c)</th><td>Variance addition/setup (1); <i>29.85 mum</i> (2)</td><td>3</td></tr><tr><th>(d)</th><td>Numerical ratio (2); tail/ensemble explanation (2)</td></tr><tr><th>4</th></tr></table></div><p><b>Acceptable alternatives:</b> Express one-step variance as <i>4pq mum<sup>2</sup></i>, or derive the final count through a binomial number of right steps and use <i>D=2K-N</i>. Both routes give mean <i>90 mum</i> and variance <i>891 mum<sup>2</sup></i>. <b>Common errors:</b> Using <i>900 mum</i> reports total path length, not signed displacement. Computing <i>σ<sub>D</sub>=900σ<sub>S</sub></i> adds random spreads linearly instead of variances, while claiming positive mean forbids negative endpoints mistakes an ensemble center for a hard boundary.</p><p><b>Assumption and reasoning check:</b> Constant probabilities and independent one-second choices are essential to the simple formulas. The drift-to-spread ratio near three shows a negative endpoint is uncommon but allowed. A Gaussian tail estimate can quantify it, but no such approximation is needed to establish nonzero probability because sufficiently many left-step sequences exist exactly.</p>"
+ },
+ "FRQ-11": {
+  "page": 28,
+  "why": "<p><b>(a)</b></p><span data-pending=\"1-06A-28-17\"></span><p><b>(b)</b></p><span data-pending=\"1-06A-29-12\"></span><p><b>(c)</b></p><span data-pending=\"1-06A-29-13\"></span><p>or approximately</p><span data-pending=\"1-06A-29-14\"></span><p><b>(d)</b> This simple interval uses a plug-in standard error and normal approximation; it can be inaccurate for small samples or probabilities near <i>0</i> or <i>1</i>. Its repeated-sampling interpretation is not that a fixed parameter has a <i>95%</i> chance of being in this already computed interval. It also assumes independent, identically distributed Bernoulli trials with stable <i>p</i>; drift, dependence, selection, or misclassification can make the interval misleading. The numerical factor <i>2</i> is an approximation, not a logical guarantee.</p>",
+  "review": "<div class=\"fl-table\" tabindex=\"0\"><table><tr><th><b>Part</b></th><th><b>Criteria</b></th><th><b>Points</b></th></tr><tr><th>(a)</th><td><i>0.742</i></td><td>2</td></tr><tr><th>(b)</th><td>Formula (2); value (1)</td><td>3</td></tr><tr><th>(c)</th><td>Margin (1); both interval endpoints (2)</td><td>3</td></tr><tr><th>(d)</th><td>Three distinct limitations, including a process assumption (1 each); explains non-guarantee (1)</td></tr><tr><th>4</th></tr></table></div><p><b>Acceptable alternatives:</b> A correctly computed Wilson interval may supplement or replace the simple interval if its different construction is stated. A Bayesian credible interval is also acceptable as an extension when the prior is explicit, but it must not be described as the same frequentist object. <b>Common errors:</b> Using <i>√(Np̂(1-p̂))</i> gives count spread rather than proportion standard error. Interpreting <i>2SE</i> as certainty overstates an approximate coverage procedure, while ignoring independence and stationarity can make even flawless interval arithmetic irrelevant.</p><p><b>Assumption and reasoning check:</b> The plug-in estimate treats the <i>1000</i> trials as exchangeable Bernoulli observations with one stable <i>p</i>. The interval is symmetric because of a normal approximation; better intervals become asymmetric near <i>0</i> or <i>1</i>. Here the expected successes and failures are both large, so the simple calculation is reasonable as an instructional approximation.</p>"
+ },
+ "FRQ-12": {
+  "page": 30,
+  "why": "<p><b>(a)</b> Normalize:</p><span data-pending=\"1-06A-30-08\"></span><p>so</p><span data-pending=\"1-06A-30-09\"></span><p>This makes <i>p(x)=Cx<sup>2</sup></i> have units <i>m<sup>−1</sup></i>.</p><p><b>(b)</b></p><span data-pending=\"1-06A-30-10\"></span><p><b>(c)</b></p><span data-pending=\"1-06A-30-11\"></span><p><b>(d)</b> An exact point has zero width, so its area under a nonsingular density is zero even when the density height is positive. Resolution <i>0.02 m</i> changes the practical event to a bin, for example <i>0.99≤ X&lt;1.01 m</i>. Its probability is</p><span data-pending=\"1-06A-30-12\"></span>",
+  "review": "<div class=\"fl-table\" tabindex=\"0\"><table><tr><th><b>Part</b></th><th><b>Criteria</b></th><th><b>Points</b></th></tr><tr><th>(a)</th><td>Normalization and value (1); correct units (1)</td></tr><tr><th>2</th></tr><tr><th>(b)</th><td>Integral (2); <i>13/32</i> (1)</td><td>3</td></tr><tr><th>(c)</th><td>Expectation integral (2); <i>1.50 m</i> (1)</td><td>3</td></tr><tr><th>(d)</th><td>Zero-width explanation (2); finite-resolution interval and probability method (2)</td></tr><tr><th>4</th></tr></table></div><p><b>Acceptable alternatives:</b> Any explicit <i>0.02</i>-m bin consistent with a stated rounding convention is acceptable; for example, <i>[1.00,1.02)</i> if the instrument truncates rather than rounds. A cumulative-distribution calculation earns full credit when its endpoint subtraction is shown. <b>Common errors:</b> Setting <i>C=1/8</i> forgets the factor from integrating <i>x<sup>2</sup></i>. Treating <i>p(1)=3/8</i> as point probability confuses height with area, and omitting density units conceals that <i>C</i> must carry <i>m<sup>−3</sup></i>.</p><p><b>Assumption and reasoning check:</b> The density is zero outside <i>[0,2]</i>, so normalization uses only that support. The resolution calculation assumes all true values within the reported bin are grouped together and does not model additional instrument noise. The approximation <i>p(1)Δ x</i> is justified because the bin is narrow; the integral is the exact model calculation.</p>"
+ },
+ "FRQ-13": {
+  "page": 31,
+  "why": "<p><b>(a)</b> With <i>σ=s√(N)</i>,</p><span data-pending=\"1-06A-31-17\"></span><p><b>(b)</b> <i>N</i> increases by <i>9</i>, so width increases by <i>√(9)=3</i>. Peak height <i>p<sub>N</sub>(0)=1/[s√(2π N)]</i> decreases by a factor of <i>3</i>, becoming one-third as high.</p><p><b>(c)</b></p><span data-pending=\"1-06A-31-18\"></span><p>The interval <i>|X|&lt;80 mm</i> is <i>μ±2σ</i>, so its probability is approximately <i>0.9545</i>.</p><p><b>(d)</b> The total area must remain one. If a family retains similar shape but stretches horizontally by three, it must shrink vertically by three. A density is probability per unit <i>x</i>; only an integral over a finite interval is dimensionless probability.</p>",
+  "review": "<div class=\"fl-table\" tabindex=\"0\"><table><tr><th><b>Part</b></th><th><b>Criteria</b></th><th><b>Points</b></th></tr><tr><th>(a)</th><td>Correct prefactor (1) and exponent (1)</td><td>2</td></tr><tr><th>(b)</th><td>Width factor (1); peak factor (2)</td><td>3</td></tr><tr><th>(c)</th><td><i>σ=40 mm</i> (1); identifies <i>2σ</i> (1); <i>0.9545</i> (1)</td><td>3</td></tr><tr><th>(d)</th><td>Area-preservation explanation (2); density-versus-probability distinction (2)</td></tr><tr><th>4</th></tr></table></div><p><b>Acceptable alternatives:</b> Reporting <i>95%</i> rather than <i>95.45%</i> is appropriate under the empirical-rule wording. The peak scaling may be established directly from <i>p<sub>N</sub>(0)</i> or by a geometric area-preservation argument. <b>Common errors:</b> Letting peak height grow with width violates normalization for a similar-shaped family. Using <i>Ns</i> for <i>σ</i> confuses total path length with random spread, and insisting that density be below one mistakes probability per unit length for probability.</p><p><b>Assumption and reasoning check:</b> The stated family is exactly Gaussian and zero-centered, so the empirical percentages and symmetric interval apply. When <i>N</i> changes, <i>s</i> is held fixed. Stretching <i>x</i> by three multiplies the integration width by three, so the density scale must fall by three for total probability to remain one.</p>"
+ },
+ "FRQ-14": {
+  "page": 32,
+  "why": "<p><b>(a)</b></p><span data-pending=\"1-06A-32-15\"></span><p><b>(b)</b></p><span data-pending=\"1-06A-32-16\"></span><p><b>(c)</b></p><span data-pending=\"1-06A-32-17\"></span><p><b>(d)</b> Diffusion is random spreading with no required bulk mean motion; advection is transport by a mean flow, such as a current carrying vapor. Since <i>t=x<sup>2</sup>/(2D)</i>, doubling characteristic distance requires four times the diffusive time.</p>",
+  "review": "<div class=\"fl-table\" tabindex=\"0\"><table><tr><th><b>Part</b></th><th><b>Criteria</b></th><th><b>Points</b></th></tr><tr><th>(a)</th><td>Correct one-dimensional relation</td><td>2</td></tr><tr><th>(b)</th><td>Substitution (1); value (1); units/conversion (1)</td></tr><tr><th>3</th></tr><tr><th>(c)</th><td>Rearrangement (1); value (1); units (1)</td><td>3</td></tr><tr><th>(d)</th><td>Clear diffusion/advection distinction (2); distance-squared scaling (2)</td></tr><tr><th>4</th></tr></table></div><p><b>Acceptable alternatives:</b> Discuss simultaneous advection-diffusion qualitatively or write a mean position <i>ut</i> together with variance <i>2Dt</i> for constant flow speed <i>u</i>. Either representation must keep systematic motion distinct from random spreading. <b>Common errors:</b> Using <i>x=2Dt</i> is dimensionally wrong and omits the square. Concluding rms distance grows linearly with time ignores the square root, while substituting <i>6Dt</i> imports a three-dimensional radial result into a one-dimensional question.</p><p><b>Assumption and reasoning check:</b> The coefficient is constant and the process is ordinary one-dimensional diffusion without drift. The requested <i>5.0</i>-cm distance is an rms scale, not a first-passage guarantee or the location of every tracer. Since <i>t∝ x<sub>rms</sub><sup>2</sup></i>, a modest increase in desired diffusive range requires a much larger time.</p>"
+ },
+ "FRQ-15": {
+  "page": 33,
+  "why": "<p><b>(a)</b></p><span data-pending=\"1-06A-33-17\"></span><p><b>(b)</b></p><span data-pending=\"1-06A-33-18\"></span><p><b>(c)</b> In three-dimensional velocity space, the number of velocity vectors in a thin shell of radius <i>v</i> grows with shell area, proportional to <i>v<sup>2</sup></i>. Thermal Boltzmann weighting suppresses high kinetic energies <i>mv<sup>2</sup>/2</i>, giving a factor <i>e<sup>−mv</sup><sub>2</sub><sup>/(2kT)</sup>=e<sup>−av</sup><sub>2</sub></i></p><p>.</p><p><b>(d)</b> Speed is the nonnegative magnitude <i>v=|</i><b><i>v</i></b><i>|</i>; a Cartesian component can be positive or negative and is symmetrically distributed about zero at equilibrium. A skewed nonnegative speed distribution weights its mode, arithmetic mean, and quadratic mean differently. For a Maxwell gas they satisfy</p><span data-pending=\"1-06A-33-19\"></span>",
+  "review": "<div class=\"fl-table\" tabindex=\"0\"><table><tr><th><b>Part</b></th><th><b>Criteria</b></th><th><b>Points</b></th></tr><tr><th>(a)</th><td>Product with units canceled and <i>0.020</i></td><td>2</td></tr><tr><th>(b)</th><td>Expected-count relation (1); value (2)</td><td>3</td></tr><tr><th>(c)</th><td>Velocity-space shell factor (1); Boltzmann/energy factor (2)</td></tr><tr><th>3</th></tr><tr><th>(d)</th><td>Speed-component distinction (2); explains unequal summaries (2)</td></tr><tr><th>4</th></tr></table></div><p><b>Acceptable alternatives:</b> The explicit three-speed formulas are enrichment, not required if the ordering is correctly explained. A velocity-space spherical-shell sketch can replace prose for the <i>v<sup>2</sup></i> factor when its surface-area interpretation is labeled. <b>Common errors:</b> Treating <i>p(v)</i> as point probability drops the bin width and leaves units. Attributing <i>v<sup>2</sup></i> solely to kinetic energy reverses its geometric origin, while confusing speed density with a one-component Gaussian ignores that speed is a nonnegative magnitude combining three components.</p><p><b>Assumption and reasoning check:</b> The rectangular-bin estimate assumes <i>p(v)</i> varies little across <i>25 m/s</i>. The Maxwell form assumes a classical ideal gas in thermal equilibrium. Intermolecular interactions or quantum statistics can change the distribution, but the expected-bin rule <i>Np(v)Δ v</i> remains valid for any correctly normalized speed density.</p>"
+ },
+ "FRQ-16": {
+  "page": 34,
+  "why": "<p><b>(a)</b></p><span data-pending=\"1-06A-34-16\"></span><p><b>(b)</b> A point in a continuous sample space has zero interval width. Under an ordinary density, its probability is an integral over a zero-width interval and equals zero.</p><p><b>(c)</b></p><span data-pending=\"1-06A-34-17\"></span><p><b>(d)</b> When a Gaussian approximates an integer count, the bar centered at <i>K=10</i> is represented by the continuous interval <i>9.5&lt;X&lt;10.5</i>. This preserves approximately the area associated with that mass. The approximation can be poor for small <i>n</i>, extreme <i>p</i>, or far tails, and it never makes the discrete and continuous models identical.</p>",
+  "review": "<div class=\"fl-table\" tabindex=\"0\"><table><tr><th><b>Part</b></th><th><b>Criteria</b></th><th><b>Points</b></th></tr><tr><th>(a)</th><td>Correct exact expression (1); value or coefficient evaluation (1)</td></tr><tr><th>2</th></tr><tr><th>(b)</th><td>Zero-width/area explanation</td><td>3</td></tr><tr><th>(c)</th><td>Correct integral and bounds</td><td>3</td></tr><tr><th>(d)</th><td>Explains half-unit mapping (2); valid limitation (2)</td></tr><tr><th>4</th></tr></table></div><p><b>Acceptable alternatives:</b> Leave part (a) as the exact fraction, or simplify it without a decimal. For part (d), a labeled unit-width histogram bar centered at <i>10</i> is an acceptable visual derivation of the half-unit endpoints. <b>Common errors:</b> Equating density height to probability ignores interval width. Integrating from <i>10</i> to <i>10</i> correctly gives zero but answers the wrong operational bin question, while claiming continuity correction removes all error mistakes an improvement for an identity.</p><p><b>Assumption and reasoning check:</b> The exact coin calculation relies on fair independent tosses. The continuous model assumes no point masses; a mixed distribution could assign positive probability to one exact value. The Gaussian approximation is strongest near the center when <i>n</i> is adequate and weakens in small-sample or tail regimes.</p>"
+ },
+ "FRQ-17": {
+  "page": 35,
+  "why": "<p><b>(a)</b></p><span data-pending=\"1-06A-35-16\"></span><p>Here <i>σ<sub>x</sub></i> and <i>σ<sub>p</sub></i> are standard deviations of position and momentum outcomes in ensembles prepared in the same quantum state.</p><p><b>(b)</b></p><span data-pending=\"1-06A-35-17\"></span><p><b>(c)</b> For <i>p=mv</i>,</p><span data-pending=\"1-06A-36-15\"></span><p><b>(d)</b> Standard deviation measures spread around a mean; it does not specify the mean. The state could have zero mean momentum and the calculated minimum spread. Preparation uncertainty constrains the paired outcome distributions permitted by quantum states even with ideal measurement. Ordinary instrument error concerns imperfect readout or calibration and can, in principle, be improved independently; measurement disturbance is another related but distinct issue.</p>",
+  "review": "<div class=\"fl-table\" tabindex=\"0\"><table><tr><th><b>Part</b></th><th><b>Criteria</b></th><th><b>Points</b></th></tr><tr><th>(a)</th><td>Correct relation (1); ensemble standard-deviation definitions (1)</td></tr><tr><th>2</th></tr><tr><th>(b)</th><td>Rearrangement (1); value (1); units (1)</td><td>3</td></tr><tr><th>(c)</th><td>Mass relation (1); value (1); units (1)</td><td>3</td></tr><tr><th>(d)</th><td>Spread-versus-mean distinction (2); preparation-versus-instrument distinction (2)</td></tr><tr><th>4</th></tr></table></div><p><b>Acceptable alternatives:</b> Use <i>σ<sub>x</sub>σ<sub>v</sub>≥ℏ/(2m<sub>e</sub>)</i> directly, provided the nonrelativistic fixed-mass assumption is stated. Keeping extra significant figures until the final line or rounding to <i>2.9×10<sup>5</sup> m/s</i> are both acceptable. <b>Common</b> <b>errors:</b> Dropping the factor <i>2</i> doubles both lower bounds. Interpreting <i>σ<sub>p</sub></i> as the momentum mistakes spread for mean or individual value, while describing the inequality only as a mechanical kick conflates preparation uncertainty with disturbance.</p><p><b>Assumption and reasoning check:</b> The requested values are lower bounds; equality requires a minimum-uncertainty state and is not automatic. The velocity conversion is nonrelativistic and remains self-consistent because the computed spread is much smaller than the speed of light. Ideal measurement precision would not remove the state-preparation constraint.</p>"
+ },
+ "FRQ-18": {
+  "page": 36,
+  "why": "<p><b>(a)</b></p><span data-pending=\"1-06A-36-16\"></span><p><b>(b)</b> A spherical shell has volume <i>dV=4π r<sup>2</sup>dr</i>, so</p><span data-pending=\"1-06A-37-14\"></span><p>and the radial probability density is</p><span data-pending=\"1-06A-37-15\"></span><p><b>(c)</b> Constants aside, differentiate <i>f(r)=r<sup>2</sup>e<sup>−2r/a</sup><sub>0</sub></i>:</p><span data-pending=\"1-06A-37-16\"></span><p>Stationary points are <i>r=0</i> and <i>r=a<sub>0</sub></i>. The nonzero interior maximum is at <i>r=a<sub>0</sub></i>.</p><p><b>(d)</b> <i>ρ(r)</i> is probability per volume and is greatest at <i>r=0</i>, but a shell's available volume shrinks as <i>r<sup>2</sup></i>, making shell probability zero at the origin and maximal at <i>a<sub>0</sub></i>. The cloud is neither a classical orbit nor a literal mist of fractional electron substance. It is also not a single-shot photograph of a trajectory.</p>",
+  "review": "<div class=\"fl-table\" tabindex=\"0\"><table><tr><th><b>Part</b></th><th><b>Criteria</b></th><th><b>Points</b></th></tr><tr><th>(a)</th><td>Correct differential probability</td><td>2</td></tr><tr><th>(b)</th><td>Shell volume (1); radial density (2)</td><td>3</td></tr><tr><th>(c)</th><td>Derivative (2); identifies <i>a0</i> maximum (1)</td><td>3</td></tr><tr><th>(d)</th><td>Reconciliation using volume factor (2); two correct nonrepresentations (1 each)</td></tr><tr><th>4</th></tr></table></div><p><b>Acceptable alternatives:</b> Establish the maximum with a logarithmic derivative <i>2/r-2/a<sub>0</sub>=0</i>, or compare the derivative's sign on either side of <i>a<sub>0</sub></i>. A proportional radial density is sufficient in part (b) if the omitted normalization constant is explicitly acknowledged. <b>Common errors:</b> Calling <i>ρ(r)</i> the radial distribution omits shell geometry. Dropping <i>4π r<sup>2</sup></i></p><p>makes the claimed maximum wrong, while saying the electron follows the cloud outline turns an ensemble probability visualization into a classical trajectory.</p><p><b>Assumption and reasoning check:</b> Spherical symmetry permits all angular directions to be summed into a shell. The maximum at <i>a<sub>0</sub></i> concerns probability per radial interval, not probability at one exact radius, which is still zero in a continuous model. The density describes the stationary hydrogen ground state; other atomic states have different angular and radial structures.</p>"
+ },
+ "FRQ-19": {
+  "page": 38,
+  "why": "<p><b>(a)</b> A classical gas may use a molecular speed or phase-space distribution. A quantum electron may use a position density <i>|ψ(x)|<sup>2</sup></i> or a momentum density derived from the state.</p><p><b>(b)</b> Classical molecules can be modeled as having definite microstate variables even when those values are unmeasured. Probability compresses incomplete control of enormous numbers of degrees of freedom into stable distributions sufficient for pressure, temperature, diffusion, and other bulk predictions.</p><p><b>(c)</b> Quantum theory does not merely say that both spreads are practically hard to measure. The allowed state itself cannot assign arbitrarily narrow position and momentum outcome distributions simultaneously:</p><span data-pending=\"1-06A-38-18\"></span><p>This is a preparation constraint that remains in the idealized theory.</p><p><b>(d)</b> Shared mathematics includes normalized nonnegative distributions, expectation values, variances, and interval probabilities. Differences include: classical statistical probability may represent ignorance of an imagined definite microstate, while a quantum state directly generates measurement-outcome probabilities; and quantum position and momentum distributions are linked by state structure/noncommutation, whereas ordinary classical joint distributions need not obey the same lower bound. The inequality fixes predictions but does not alone select Copenhagen, many-worlds, or another interpretation.</p>",
+  "review": "<div class=\"fl-table\" tabindex=\"0\"><table><tr><th><b>Part</b></th><th><b>Criteria</b></th><th><b>Points</b></th></tr><tr><th>(a)</th><td>One appropriate distribution for each system</td></tr><tr><th>2</th></tr><tr><th>(b)</th><td>Definite-microstate/coarse-graining account (2); physical example (1)</td></tr><tr><th>3</th></tr><tr><th>(c)</th><td>State-preparation character (2); correct bound/meaning (1)</td></tr><tr><th>3</th></tr><tr><th>(d)</th><td>Shared feature (1); two differences (1 each); interpretation restraint (1)</td></tr><tr><th>4</th></tr></table></div><p><b>Acceptable alternatives:</b> Discuss density matrices, preparation ensembles, or classical phase-space distributions at an appropriate level. A student may note that classical probabilities can also be objective model features in stochastic dynamics, provided the contrast is not overstated into a single mandatory philosophy. <b>Common errors:</b> Saying classical probability is <i>always</i> mere subjective ignorance is too broad. Reducing the quantum relation to poor apparatus misses its state-level content, while claiming the inequality proves one metaphysical interpretation goes beyond the shared empirical formalism.</p><p><b>Assumption and reasoning check:</b> The comparison holds preparation and measurement procedures fixed so repeated-outcome distributions are meaningful. Both domains use normalized measures and moments, but only the quantum state links canonical position and momentum through the commutator/Fourier structure. The answer should separate tested probabilistic predictions from optional claims about what occurs between measurements.</p>"
+ },
+ "FRQ-20": {
+  "page": 39,
+  "why": "<p><b>(a)</b> Interaction and detection are sequential:</p><span data-pending=\"1-06A-39-07\"></span><p><b>(b)</b> The recorded count is binomial with <i>N=2500</i> and <i>r=0.0032</i>:</p><span data-pending=\"1-06A-39-08\"></span><span data-pending=\"1-06A-39-09\"></span><p><b>(c)</b></p><span data-pending=\"1-06A-39-10\"></span><p><b>(d)</b> Investigate at least: beam-flux calibration or duplicated particles; target thickness/composition and cross-section model; detector-efficiency calibration or saturation behavior; background/false counts despite the simplifying assumption; dependence such as event showers; electronic noise; selection/stopping rules; and transcription or unit errors. \"Far larger\" is meaningful only compared with the distribution predicted by a specified model-here a mean <i>8</i> and standard deviation about <i>2.82</i>, with skew considered because the mean is modest. A raw difference without a fluctuation scale cannot distinguish an ordinary deviation from a serious anomaly.</p>",
+  "review": "<div class=\"fl-table\" tabindex=\"0\"><table><tr><th><b>Part</b></th><th><b>Criteria</b></th><th><b>Points</b></th></tr><tr><th>(a)</th><td>Sequential product and <i>0.0032</i></td><td>2</td></tr><tr><th>(b)</th><td>Mean <i>8</i> (1); standard-deviation formula (1); <i>2.82</i> (1)</td></tr><tr><th>3</th></tr><tr><th>(c)</th><td>Exponential setup (2); numerical value (1)</td><td>3</td></tr><tr><th>(d)</th><td>Four distinct investigations, each connected to an assumption/mechanism (0.5 each = 2); fluctuation-scale explanation (2)</td></tr><tr><th>4</th></tr></table></div><p><b>Acceptable alternatives:</b> Use the exact <i>(0.9968)<sup>2500</sup>≈3.31×10<sup>−4</sup></i>, which is close to the requested exponential approximation. A Poisson model with mean <i>8</i> is appropriate because <i>N</i> is large, <i>r</i> is small, and <i>Nr</i> is moderate. <b>Common</b> <b>errors:</b> Adding <i>0.004+0.80</i> confuses sequential conditions with alternative paths. Using <i>√(8)</i> is a close Poisson approximation but should be labeled; treating mean <i>8</i> as guaranteed erases fluctuations, and announcing new physics before calibration and background checks reverses sound experimental logic.</p><p><b>Assumption and reasoning check:</b> The model combines interaction and recording into one Bernoulli probability <i>r</i>, assumes independent particles, constant target conditions, stable efficiency, and no false counts. A large excess must be compared with the <i>full</i> count distribution, especially its skew at modest mean, rather than only a symmetric \"number of sigmas.\" Model diagnostics precede interpretation because several ordinary failures can increase counts.</p>"
+ }
+});

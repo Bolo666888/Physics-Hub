@@ -1,0 +1,402 @@
+Feynman.add('2-36', 'lessons', [
+ {
+  "id": "1",
+  "title": "Magnetization currents",
+  "page": 3,
+  "groups": [
+   {
+    "body": "<p>How can a continuous magnetization field represent the net magnetic effect of microscopic atomic current loops without claiming that matter contains a smooth literal current at every point?</p>"
+   },
+   {
+    "body": "<p>Magnetization <b><i>M</i></b> is magnetic dipole moment per unit volume. Neighboring microscopic loops cancel on their shared boundaries when <b><i>M</i></b> is uniform, leaving an equivalent current on the outer surface. If <b><i>M</i></b> varies, cancellation is incomplete within the material as well. In SI the equivalent bound volume-current density is <b><i>J</i></b><i><sub>b</sub>=</i> ∇ <i>×</i> <b><i>M</i></b>, and the bound surface-current density at an interface with outward normal <b><i>n</i></b> is <b><i>K</i></b><i><sub>b</sub>=</i> <b><i>M</i></b> <i>×</i> <b><i>n</i></b>.</p><span class=\"fl-display\">\\mathbf J_b=\\nabla \\times\\mathbf M,\\quad\\mathbf K_b=\\mathbf M\\times\\mathbf n,\\quad\\mathbf J_\\mathrm{matter}=\\mathbf J_\\mathrm{free}+\\mathbf J_b+\\frac{\\partial \\mathbf P}{\\partial t}</span>",
+    "heading": "Building the model"
+   },
+   {
+    "body": "<p>Partition a magnetized body into small blocks whose dimensions are large compared with atoms but small compared with the macroscopic variation scale. A block with moment <i>M<sub>z</sub>abc</i> is equivalent to a surface loop whose current per height is <i>M<sub>z</sub></i>. Currents on adjacent faces cancel when their magnetizations match. A first-order difference across neighboring blocks leaves terms such as <i>-∂ M<sub>z</sub>/∂ x</i>, and collecting all orientations gives the curl. At the outer boundary there is no neighboring block, so the uncancelled sheet current is the cross product <b><i>M</i></b> <i>×</i> <b><i>n</i></b>.</p>",
+    "heading": "Derivation"
+   },
+   {
+    "body": "<p>Bound current is a macroscopic source representation, not a statement that electrons move smoothly between atoms along the calculated streamlines. It is useful because the magnetic field created outside the material is exactly the one produced by these equivalent currents within the continuum approximation. Uniform magnetization has zero volume curl but generally a nonzero surface sheet current. Here <b><i>J</i></b><i><sub>matter</sub></i> names free, bound, and polarization current in matter; the vacuum displacement-current contribution involving <i>∂(ε<sub>0</sub></i> <b><i>E</i></b> <i>)/∂ t</i> remains a separate Maxwell-Ampere term.</p>",
+    "heading": "Physical interpretation"
+   },
+   {
+    "body": "<p>The divergence of a curl vanishes, so bound volume current does not begin or end in the bulk. <i>M</i> has units amperes per meter, making its curl amperes per square meter and its surface cross product amperes per meter. A uniformly axial magnetized cylinder gives an azimuthal surface current, like a solenoid.</p>",
+    "heading": "Independent checks"
+   },
+   {
+    "body": "<p>The representation averages over distances large compared with atomic structure. It does not resolve spin density, orbital currents, surfaces only a few atoms thick, nonlocal response, or quantum exchange. Discontinuous <b><i>M</i></b> must be handled with the explicit sheet current rather than an ordinary derivative alone.</p>",
+    "heading": "Domain of validity"
+   },
+   {
+    "body": "<p>Zero ∇ <i>×</i> <b><i>M</i></b> inside a uniformly magnetized bar does not imply zero magnetic effect. The outer surface current remains and produces the bar-magnet field.</p>",
+    "heading": "Common mistake",
+    "kind": "alert"
+   },
+   {
+    "body": "<p>Equivalent magnetization currents let Maxwell's equations calculate fields of permanent magnets, magnetic media, domain boundaries, and magnetized components using familiar current-source methods.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/2-36T-05-16.webp\" alt=\"Magnetization Currents · free current sets H; magnetization and core geometry shape B and the air-gap field\"></button><figcaption>Neighboring microscopic loops cancel internally, leaving curl-related volume current and boundary sheet current.</figcaption></figure>",
+    "heading": "Applications"
+   }
+  ]
+ },
+ {
+  "id": "2",
+  "title": "The field H",
+  "page": 5,
+  "groups": [
+   {
+    "body": "<p>Why introduce <b><i>H</i></b>, what sources does it organize, and how can one avoid the historical confusion produced by competing magnetic unit conventions?</p>"
+   },
+   {
+    "body": "<p>This companion uses modern SI: <b><i>B</i></b> <i>=μ<sub>0</sub>(</i> <b><i>H</i></b> <i>+</i> <b><i>M</i></b> <i>)</i>, so <b><i>H</i></b> <i>=</i> <b><i>B</i></b> <i>/μ<sub>0</sub>-</i> <b><i>M</i></b>. The Maxwell-Ampere equation becomes ∇ <i>×</i> <b><i>H</i></b> <i>=</i> <b><i>J</i></b><i><sub>free</sub>+∂</i> <b><i>D</i></b> <i>/∂ t</i>. Thus <i>H</i> is an auxiliary field that packages the bound magnetization current into the constitutive side of the problem. The lecture also discusses an older rescaled convention in which its symbol <i>H</i> has the same units as <i>B</i>; numerical comparison requires first checking definitions and units.</p><span class=\"fl-display\">\\mathbf B=\\mu_0 (\\mathbf H+\\mathbf M),\\quad\\nabla \\times\\mathbf H=\\mathbf J_\\mathrm{free}+\\frac{\\partial \\mathbf D}{\\partial t},\\quad\\nabla \\cdot \\mathbf B=0</span>",
+    "heading": "Building the model"
+   },
+   {
+    "body": "<p>Start with ∇ <i>×</i> <b><i>B</i></b> <i>/μ<sub>0</sub>=</i> <b><i>J</i></b><i><sub>free</sub>+</i> ∇ <i>×</i> <b><i>M</i></b> <i>+∂</i> <b><i>D</i></b> <i>/∂ t</i>. Move the magnetization curl to the left and define the remaining combination as <b><i>H</i></b>. An amperian loop then counts only free current, while <b><i>B</i></b> continues to govern magnetic flux, induction, and the Lorentz force. At a boundary, the normal component of <i>B</i> is continuous in the absence of magnetic monopoles, while the tangential jump of <i>H</i> is set by free surface current.</p>",
+    "heading": "Derivation"
+   },
+   {
+    "body": "<p>The decomposition into free and bound current is chosen for convenience and depends on how microscopic matter is coarse-grained. <i>B</i> and <i>H</i> are not interchangeable names. In SI, <i>B</i> is measured in tesla and <i>H</i> and <i>M</i> in amperes per meter; permeability relates them only under a specified constitutive approximation.</p>",
+    "heading": "Physical interpretation"
+   },
+   {
+    "body": "<p>In vacuum <i>M=0</i>, so <i>B=μ<sub>0</sub>H</i>. Curling the definition and inserting <b><i>J</i></b><i><sub>b</sub>=</i> ∇ <i>×</i> <b><i>M</i></b> recovers the full Maxwell-Ampere law. Units match because <i>μ<sub>0</sub>H</i> and <i>μ<sub>0</sub>M</i> are both tesla.</p>",
+    "heading": "Independent checks"
+   },
+   {
+    "body": "<p>Knowing free current does not determine <i>H</i> everywhere without geometry, boundary conditions, and constitutive information. In nonlinear, anisotropic, hysteretic media, <i>M</i> is not a single-valued scalar multiple of <i>H</i>. The auxiliary-field separation does not explain microscopic ferromagnetism.</p>",
+    "heading": "Domain of validity"
+   },
+   {
+    "body": "<p>Saying that free currents source <i>H</i> does not mean magnetization is physically irrelevant or that <i>H</i> alone gives the force on every microscopic object. It is a bookkeeping field whose meaning follows from its definition and boundary-value problem.</p>",
+    "heading": "Common mistake",
+    "kind": "alert"
+   },
+   {
+    "body": "<p>The <i>H</i> field makes toroids, magnetic circuits, transformer cores, and electromagnets tractable because line integrals directly count ampere-turns of free winding current.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/2-36T-07-14.webp\" alt=\"H Field Sources · free current sets H; magnetization and core geometry shape B and the air-gap field\"></button><figcaption>The modern SI H field packages bound current so its circulation counts free ampere-turns.</figcaption></figure>",
+    "heading": "Applications"
+   }
+  ]
+ },
+ {
+  "id": "3",
+  "title": "The magnetization curve",
+  "page": 7,
+  "groups": [
+   {
+    "body": "<p>How does a toroidal specimen reveal nonlinear, saturating, and history-dependent relations among applied ampere-turns, <i>H</i>, <i>M</i>, and <i>B</i>?</p>"
+   },
+   {
+    "body": "<p>For a tightly wound toroid of mean path length <i>l</i> carrying <i>N<sub>t</sub></i> turns and current <i>I</i>, symmetry gives <i>H≈ N<sub>t</sub>I/l</i>. A sensing winding obtains <i>B</i> from flux linkage and Faraday's law. Beginning from a demagnetized state and increasing <i>H</i> traces an initial magnetization curve. Cycling through positive and negative saturation traces a hysteresis loop with remanent flux density <i>B<sub>r</sub></i> at <i>H=0</i> and coercive field magnitude <i>H<sub>c</sub></i> needed to reach <i>B=0</i>.</p><span class=\"fl-display\">H\\approx\\frac{N_t I}l,\\quad B=\\mu_0 (H+M),\\quad\\mu _\\mathrm{ch}=\\frac BH,\\quad\\mu _\\mathrm{diff}=\\frac{dB}{dH}</span>",
+    "heading": "Building the model"
+   },
+   {
+    "body": "<p>Ampere's law fixes <i>H</i> from free winding current. Integrating the measured induced voltage gives flux and hence <i>B</i>. At small drive, domain walls and rotations can give a steep slope; as alignment approaches its limit, the incremental slope falls toward the vacuum contribution. When the drive reverses, pinning and metastability prevent the state from retracing the initial curve. Therefore the current value of <i>H</i> is insufficient: the material history selects a branch. A chord from the origin and a tangent at the operating point measure different permeabilities.</p>",
+    "heading": "Derivation"
+   },
+   {
+    "body": "<p>The loop is a record of memory. Remanence describes what remains after the magnetizing drive returns to zero; coercivity describes the reverse drive needed for a specified zero crossing. Saturation means <i>M</i> changes little with further field, not that <i>B</i> becomes absolutely constant because the <i>μ<sub>0</sub>H</i> term remains.</p>",
+    "heading": "Physical interpretation"
+   },
+   {
+    "body": "<p>A reversible linear material gives one straight line and zero loop area. The slope <i>dB/dH</i> has units henries per meter, whereas relative permeability divides by <i>μ<sub>0</sub></i>. The initial curve, a major loop, and a minor loop must not be mixed when quoting material parameters.</p>",
+    "heading": "Independent checks"
+   },
+   {
+    "body": "<p>Curves depend on temperature, frequency, maximum excursion, stress, specimen shape, prior demagnetization, and processing. A toroid reduces demagnetizing fields but does not remove eddy currents or dynamic lag. Scalar plots suppress tensor anisotropy.</p>",
+    "heading": "Domain of validity"
+   },
+   {
+    "body": "<p>A ferromagnet does not have one universal function <i>B=f(H)</i>. Even at the same <i>H</i>, different histories can produce different <i>B</i>, and a catalog permeability may be chord, differential, maximum, initial, or effective permeability.</p>",
+    "heading": "Common mistake",
+    "kind": "alert"
+   },
+   {
+    "body": "<p>Magnetization curves select transformer steels, permanent magnets, recording materials, actuators, inductors, and operating points while predicting saturation, memory, and cyclic loss.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/2-36T-09-14.webp\" alt=\"Bh Curve · temperature and field control alignment, susceptibility, entropy, and hysteresis\"></button><figcaption>Initial, major, and minor B-H paths distinguish saturation, remanence, coercivity, and tangent slope.</figcaption></figure>",
+    "heading": "Applications"
+   }
+  ]
+ },
+ {
+  "id": "4",
+  "title": "Iron-core inductances",
+  "page": 9,
+  "groups": [
+   {
+    "body": "<p>How does a magnetic core increase flux linkage and inductance, and why do nonlinearity and hysteresis prevent one constant inductance from describing every operating condition?</p>"
+   },
+   {
+    "body": "<p>A winding of <i>N<sub>t</sub></i> turns around a core links flux <i>Φ=BA</i> and has linkage <i>λ=N<sub>t</sub>Φ</i>. Terminal voltage satisfies <i>v=dλ/dt</i> apart from winding resistance and sign convention. In a linear toroid, <i>B=μ H</i> gives <i>L=μ N<sub>t</sub><sup>2</sup>A/l</i>. In a nonlinear core, secant inductance <i>λ/I</i> and incremental inductance <i>dλ/dI</i> differ; the latter follows differential permeability around a biased operating point.</p><span class=\"fl-display\">\\lambda =N_t BA,\\quad v=\\frac{d\\lambda }{dt},\\quad L_\\mathrm{lin}=\\frac{\\mu  N_t^2 A}l,\\quad L_\\mathrm{inc}=\\frac{d\\lambda }{dI}</span>",
+    "heading": "Building the model"
+   },
+   {
+    "body": "<p>Ampere's law gives <i>H=N<sub>t</sub>I/l</i>; a linear constitutive relation gives <i>B=μ N<sub>t</sub>I/l</i>. Multiplying by area and turns yields a linkage proportional to current with the displayed inductance. More generally, a small current change moves along a local branch, so <i>dB/dH</i> rather than <i>B/H</i> controls the small-signal response. The energy delivered during a reversible magnetization is <i>w=∫ H dB</i> per volume; over a hysteresis cycle the closed integral is the loop area and becomes heat.</p>",
+    "heading": "Derivation"
+   },
+   {
+    "body": "<p>The core does not create energy. Its magnetization lets a given free current establish larger linkage, but energy storage, loss, and waveform distortion depend on the path. A narrow loop and high differential permeability are valuable for low-loss small-signal components; a large swing near saturation reduces incremental inductance and creates harmonics.</p>",
+    "heading": "Physical interpretation"
+   },
+   {
+    "body": "<p>For constant <i>μ</i>, both <i>w=∫ H dB</i> and magnetic coenergy <i>w'=∫ B dH</i> equal <i>BH/2</i>. Inductance scales as turns squared and cross-sectional area, and inversely with path length. The loop area <i>∮ H dB</i> has joules per cubic meter.</p>",
+    "heading": "Independent checks"
+   },
+   {
+    "body": "<p>The ideal formula neglects leakage flux, fringing, winding resistance, parasitic capacitance, eddy currents, skin effect, temperature, and frequency dependence. In hysteretic media, stored recoverable energy and total supplied energy must be distinguished.</p>",
+    "heading": "Domain of validity"
+   },
+   {
+    "body": "<p>Using <i>L=λ/I</i> and <i>L=dλ/dI</i> as if they were identical can badly mispredict ripple, transients, and saturation. Likewise, the area of a <i>B</i>-<i>H</i> loop is energy per volume per cycle, not power until multiplied by frequency and volume.</p>",
+    "heading": "Common mistake",
+    "kind": "alert"
+   },
+   {
+    "body": "<p>The analysis explains compact inductors, transformer action, magnetizing current, core loss, waveform distortion, bias-dependent incremental inductance, and why laminations or ferrites are chosen at different frequencies.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/2-36T-10-14.webp\" alt=\"Iron Core Inductor · free current sets H; magnetization and core geometry shape B and the air-gap field\"></button><figcaption>Core flux linkage produces large inductance while differential response and loop area govern ripple and loss.</figcaption></figure>",
+    "heading": "Applications"
+   }
+  ]
+ },
+ {
+  "id": "5",
+  "title": "Electromagnets",
+  "page": 11,
+  "groups": [
+   {
+    "body": "<p>How do an iron yoke and an air gap share magnetomotive force, and how do saturation, history, fringing, and reluctance determine the field and force?</p>"
+   },
+   {
+    "body": "<p>A high-permeability yoke of length <i>l<sub>c</sub></i> and an air gap of length <i>g</i> form an approximate series magnetic circuit with common flux when leakage is small. Ampere's law gives <i>N<sub>t</sub>I=H<sub>c</sub>l<sub>c</sub>+H<sub>g</sub>g</i>. In the gap <i>H<sub>g</sub>=B/μ<sub>0</sub></i>; in the core <i>H<sub>c</sub></i> must be read from the appropriate material branch. For a linear approximation the reluctances add and <i>Φ=N<sub>t</sub>I/R</i>.</p><span class=\"fl-display\">N_t I=H_c l_c+\\frac{Bg}{\\mu_0 },\\quad\\mathcal R=\\frac{l_c}{\\mu _c A}+\\frac g{\\mu_0  A},\\quad\\Phi=\\frac{N_t I}{\\mathcal R},\\quad F\\approx\\frac{B^2 A}{2\\mu_0 }</span>",
+    "heading": "Building the model"
+   },
+   {
+    "body": "<p>Flux continuity makes the normal <i>B</i> approximately equal in equal-area core and gap sections. The gap has much lower permeability, so its <i>H</i> and magnetomotive drop can dominate even when it is short. A graphical load line intersecting the measured <i>B</i>-<i>H</i> branch handles nonlinearity and history. The attractive force follows from the change of gap field energy with gap length at fixed appropriate electrical condition, giving the familiar small-gap estimate.</p>",
+    "heading": "Derivation"
+   },
+   {
+    "body": "<p>Iron provides a low-reluctance return path, while the gap stores much of the usable magnetic energy and stabilizes the response against core permeability variation. At high current the core approaches saturation, so additional ampere-turns fall increasingly across the core and gap field grows less efficiently. Remanence can leave force or flux at zero current.</p>",
+    "heading": "Physical interpretation"
+   },
+   {
+    "body": "<p>If <i>g</i> dominates and the core drop is negligible, <i>B≈μ<sub>0</sub>N<sub>t</sub>I/g</i>. Doubling gap length halves this ideal field for fixed ampere-turns. Force scales with area and <i>B<sup>2</sup></i>, is attractive for either field polarity, and has newtons because magnetic pressure is <i>B<sup>2</sup>/(2μ<sub>0</sub>)</i>.</p>",
+    "heading": "Independent checks"
+   },
+   {
+    "body": "<p>Real gaps fringe, flux leaks, corners crowd field, cross sections vary, armatures move, coils heat, and hysteresis chooses the operating branch. The simple force formula assumes a nearly uniform gap and neglects mechanical compliance and dynamic eddy-current effects.</p>",
+    "heading": "Domain of validity"
+   },
+   {
+    "body": "<p>The same flux does not imply the same <i>H</i> in core and gap. <i>B</i> may be nearly continuous while the lower-permeability gap requires a much larger <i>H</i> and consumes most of the ampere-turns.</p>",
+    "heading": "Common mistake",
+    "kind": "alert"
+   },
+   {
+    "body": "<p>Magnetic-circuit and load-line methods design relays, lifting magnets, solenoids, loudspeakers, motors, sensors, magnetic bearings, and permanent-magnet operating points.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/2-36T-12-15.webp\" alt=\"Electromagnet Gap · free current sets H; magnetization and core geometry shape B and the air-gap field\"></button><figcaption>A core and gap share flux but divide ampere-turns according to reluctance and the nonlinear core branch.</figcaption></figure>",
+    "heading": "Applications"
+   }
+  ]
+ },
+ {
+  "id": "6",
+  "title": "Spontaneous magnetization",
+  "page": 12,
+  "groups": [
+   {
+    "body": "<p>Can a self-consistent internal interaction produce magnetization without applied field, and why does an ordinary classical local-field estimate fail by orders of magnitude?</p>"
+   },
+   {
+    "body": "<p>A Weiss-style mean-field model replaces interactions by an effective field <i>H<sub>eff</sub>=H+λ M</i> in SI-compatible notation, with <i>λ</i> chosen to carry the needed units or treated as dimensionless when fields are consistently rescaled. For spin-half moments, <i>M=M<sub>s</sub>tanh[μ<sub>0</sub>μ(H+λ M)/(k<sub>B</sub>T)]</i>. Below a critical temperature the self-consistency curve can admit stable nonzero solutions at <i>H=0</i>. Above it, linearization yields Curie-Weiss susceptibility proportional to <i>1/(T-T<sub>C</sub>)</i>.</p><span class=\"fl-display\">M=M_s\\tanh\\left(\\frac{\\mu_0 \\mu (H+\\lambda  M)}{k_BT}\\right),\\quad k_BT_C=\\mu_0 \\mu \\lambda  M_s,\\quad\\chi \\approx\\frac C{T-T_C}</span>",
+    "heading": "Building the model"
+   },
+   {
+    "body": "<p>Plot normalized magnetization <i>m=M/M<sub>s</sub></i> against the hyperbolic tangent of a term containing <i>m</i>. At high temperature the slope at the origin is below one and only <i>m=0</i> is stable at zero field. When the slope reaches one, the critical point appears; below it, two symmetry-related nonzero stable states develop. A cavity-field calculation based only on ordinary dipolar magnetostatics predicts an interaction scale far too small for nickel or iron. The required molecular field is therefore not an anomalously huge classical magnetic field but an effective representation of quantum-mechanical exchange.</p>",
+    "heading": "Derivation"
+   },
+   {
+    "body": "<p>Spontaneous magnetization describes local equilibrium order, not necessarily a large external field from the whole specimen. A macroscopic sample can divide into oppositely oriented domains to reduce stray-field energy while each domain remains strongly magnetized. The mean-field model captures symmetry breaking and a rough susceptibility trend but not the microscopic origin or accurate critical behavior.</p>",
+    "heading": "Physical interpretation"
+   },
+   {
+    "body": "<p>Setting the coupling to zero returns ordinary paramagnetism and <i>T<sub>C</sub>=0</i>. Above <i>T<sub>C</sub></i>, susceptibility grows as the temperature approaches the critical point from above. At zero field below <i>T<sub>C</sub></i>, the equations are symmetric under <i>Marrow-M</i>, so nonzero solutions occur in opposite pairs.</p>",
+    "heading": "Independent checks"
+   },
+   {
+    "body": "<p>Weiss mean field neglects spatial correlations, fluctuations, domain walls, anisotropy, and the quantum band structure responsible for exchange. It gives inaccurate critical exponents and should not be interpreted as a literal local magnetic field of hundreds or thousands of tesla.</p>",
+    "heading": "Domain of validity"
+   },
+   {
+    "body": "<p>Ordinary magnetic dipole-dipole attraction is much too weak to explain common Curie temperatures. The mean-field parameter summarizes exchange physics; fitting it does not rescue a classical microscopic mechanism.</p>",
+    "heading": "Common mistake",
+    "kind": "alert"
+   },
+   {
+    "body": "<p>The self-consistency model explains qualitatively why ferromagnetism turns on below a Curie temperature, why a small field can select a branch, and why Curie-Weiss response differs from independent-spin Curie behavior.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/2-36T-14-21.webp\" alt=\"Spontaneous Domains · exchange favors local order while domains and walls control macroscopic response\"></button><figcaption>Mean-field feedback creates symmetry-related spontaneous magnetization, while domains can reduce the external moment.</figcaption></figure>",
+    "heading": "Applications"
+   }
+  ]
+ },
+ {
+  "id": "examples",
+  "title": "Worked examples and concept checks",
+  "page": 14,
+  "groups": [
+   {
+    "body": "<p><b>Problem.</b> A long cylinder has uniform <b><i>M</i></b> <i>=M</i> <b><i>z</i></b> <i>̂</i>. Find its equivalent bound currents.</p><p><b>Plan.</b> Evaluate the curl in the bulk and the cross product at the curved surface.</p><p><b>Solution.</b> The volume current is <b><i>J</i></b><i><sub>b</sub>=0</i>. On the curved surface <b><i>n</i></b> <i>=</i> <b><i>r</i></b> <i>̂</i>, so <b><i>K</i></b><i><sub>b</sub>=</i> <b><i>M</i></b> <i>×</i> <b><i>n</i></b> <i>=M</i> <b><i>φ</i></b> <i>̂</i>.</p><p><b>Interpretation.</b> The body is magnetically equivalent to a solenoidal surface sheet.</p><p><b>Verification.</b> The sheet current has amperes per meter and closes around the axis.</p><p><b>Extension.</b> End-face surface current vanishes because <b><i>M</i></b> is parallel to its normal.</p>",
+    "heading": "Worked Example 1 - Uniformly magnetized cylinder",
+    "kind": "example"
+   },
+   {
+    "body": "<p><b>Problem.</b> In a slab, <b><i>M</i></b> <i>=α x</i> <b><i>z</i></b> <i>̂</i>. Find the bound volume current.</p><p><b>Plan.</b> Take the curl component by component.</p><p><b>Solution.</b> The only nonzero term is <i>J<sub>b,y</sub>=-∂ M<sub>z</sub>/∂ x=-α</i>, so <b><i>J</i></b><i><sub>b</sub>=-α</i> <b><i>y</i></b> <i>̂</i>.</p><p><b>Interpretation.</b> A magnetization gradient represents incomplete cancellation of neighboring loops.</p><p><b>Verification.</b> The divergence of this constant current is zero.</p><p><b>Extension.</b> Include the slab's boundary sheet currents to obtain a closed equivalent-current pattern.</p>",
+    "heading": "Worked Example 2 - Linearly varying magnetization",
+    "kind": "example"
+   },
+   {
+    "body": "<p><b>Problem.</b> A toroid has <i>400</i> turns, current <i>0.50 A</i>, and mean path <i>0.25 m</i>. Find <i>H</i>.</p><p><b>Plan.</b> Use the line integral of <i>H</i> around a path linking free winding current.</p><p><b>Solution.</b> <i>H=N<sub>t</sub>I/l=(400)(0.50)/0.25=800 A/m</i>.</p><p><b>Interpretation.</b> This result does not require knowing the bound currents separately.</p><p><b>Verification.</b> Turns are dimensionless and amperes divided by meters give the correct units.</p><p><b>Extension.</b> Finding <i>B</i> still requires the material's current branch and constitutive data.</p>",
+    "heading": "Worked Example 3 - Recovering Ampere's law for H",
+    "kind": "example"
+   },
+   {
+    "body": "<p><b>Problem.</b> At one operating point <i>H=1000 A/m</i> and <i>M=8.0×10<sup>5</sup> A/m</i>. Find <i>B</i>.</p><p><b>Plan.</b> Use the modern SI definition.</p><p><b>Solution.</b> <i>B=μ<sub>0</sub>(H+M)≈1.007 T</i>.</p><p><b>Interpretation.</b> In a ferromagnet the magnetization contribution can dominate the free-current contribution.</p><p><b>Verification.</b> Both quantities inside parentheses share units.</p><p><b>Extension.</b> Near saturation, increasing <i>H</i> may change <i>M</i> only weakly.</p>",
+    "heading": "Worked Example 4 - Converting B, H, and M",
+    "kind": "example"
+   },
+   {
+    "body": "<p><b>Problem.</b> At <i>H=200 A/m</i>, <i>B=0.80 T</i>, while the local slope is <i>dB/dH=1.0×10<sup>−3</sup> H/m</i>. Compare permeabilities.</p><p><b>Plan.</b> Compute the origin chord and retain the stated tangent.</p><p><b>Solution.</b> <i>μ<sub>ch</sub>=B/H=4.0×10<sup>−3</sup> H/m</i>, four times the differential value.</p><p><b>Interpretation.</b> Large-signal linkage and small-signal ripple see different material response.</p><p><b>Verification.</b> Both have henries per meter but answer different questions.</p><p><b>Extension.</b> Relative versions divide each by <i>μ<sub>0</sub></i>.</p>",
+    "heading": "Worked Example 5 - Chord versus differential permeability",
+    "kind": "example"
+   },
+   {
+    "body": "<p><b>Problem.</b> A core's <i>B</i>-<i>H</i> loop area is <i>180 J/m<sup>3</sup></i> per cycle. Its volume is <i>2.0×10<sup>−4</sup> m<sup>3</sup></i> and frequency is <i>60 Hz</i>. Find hysteresis power.</p><p><b>Plan.</b> Multiply energy density by volume and cycles per second.</p><p><b>Solution.</b> <i>P<sub>h</sub>=(180)(2.0×10<sup>−4</sup>)(60)=2.16 W</i>.</p><p><b>Interpretation.</b> Loop area becomes heat generation when cycled.</p><p><b>Verification.</b> Joules per cycle times cycles per second gives watts.</p><p><b>Extension.</b> Eddy-current loss must be added separately.</p>",
+    "heading": "Worked Example 6 - Hysteresis energy",
+    "kind": "example"
+   },
+   {
+    "body": "<p><b>Problem.</b> A toroid has <i>N<sub>t</sub>=500</i>, <i>A=1.0×10<sup>−4</sup> m<sup>2</sup></i>, <i>l=0.20 m</i>, and <i>μ=2.0×10<sup>−3</sup> H/m</i>. Find <i>L</i>.</p><p><b>Plan.</b> Use the linear uniform-core formula.</p><p><b>Solution.</b> <i>L=μ N<sub>t</sub><sup>2</sup>A/l=0.25 H</i>.</p><p><b>Interpretation.</b> Turns squared strongly increases linkage per current.</p><p><b>Verification.</b> Henries per meter times square meters divided by meters gives henries.</p><p><b>Extension.</b> A bias near saturation would reduce incremental <i>L</i>.</p>",
+    "heading": "Worked Example 7 - Linear toroidal inductance",
+    "kind": "example"
+   },
+   {
+    "body": "<p><b>Problem.</b> An ideal high-permeability core has <i>N<sub>t</sub>I=800 A</i> and gap <i>g=2.0 mm</i>. Estimate <i>B</i>.</p><p><b>Plan.</b> Neglect the core magnetomotive drop.</p><p><b>Solution.</b> <i>B≈μ<sub>0</sub>N<sub>t</sub>I/g≈0.503 T</i>.</p><p><b>Interpretation.</b> A small gap can consume nearly all ampere-turns.</p><p><b>Verification.</b> Doubling the gap would halve the field.</p><p><b>Extension.</b> Include core <i>H<sub>c</sub>l<sub>c</sub></i> using a measured <i>B</i>-<i>H</i> curve.</p>",
+    "heading": "Worked Example 8 - Gap-dominated field",
+    "kind": "example"
+   },
+   {
+    "body": "<p><b>Problem.</b> A circuit has total reluctance <i>4.0×10<sup>6</sup> A/Wb</i> and <i>N<sub>t</sub>I=1200 A</i>. Find flux.</p><p><b>Plan.</b> Use the linear magnetic-circuit analogy.</p><p><b>Solution.</b> <i>Φ=N<sub>t</sub>I/R=3.0×10<sup>−4</sup> Wb</i>.</p><p><b>Interpretation.</b> Reluctance summarizes core and gap drops only within the assumed linear leakage-free model.</p><p><b>Verification.</b> Ampere-turns divided by amperes per weber gives webers.</p><p><b>Extension.</b> The gap field is <i>B=Φ/A</i> for a known effective area.</p>",
+    "heading": "Worked Example 9 - Magnetic-circuit flux",
+    "kind": "example"
+   },
+   {
+    "body": "<p><b>Problem.</b> A uniform gap has <i>B=0.80 T</i> over <i>A=3.0×10<sup>−4</sup> m<sup>2</sup></i>. Estimate attraction.</p><p><b>Plan.</b> Multiply magnetic pressure by area.</p><p><b>Solution.</b> <i>F≈ B<sup>2</sup>A/(2μ<sub>0</sub>)≈76 N</i>.</p><p><b>Interpretation.</b> Force depends on field squared and is insensitive to current polarity.</p><p><b>Verification.</b> The magnetic pressure is about <i>2.55×10<sup>5</sup> Pa</i>.</p><p><b>Extension.</b> Fringing changes the effective area.</p>",
+    "heading": "Worked Example 10 - Gap force",
+    "kind": "example"
+   },
+   {
+    "body": "<p><b>Problem.</b> Above <i>T<sub>C</sub>=600 K</i>, a material has <i>χ=C/(T-T<sub>C</sub>)</i>. Compare susceptibility at <i>700 K</i> and <i>800 K</i>.</p><p><b>Plan.</b> Take the ratio of temperature offsets.</p><p><b>Solution.</b> <i>χ(700)/χ(800)=(800-600)/(700-600)=2</i>.</p><p><b>Interpretation.</b> Interactions shift the divergence scale away from absolute zero.</p><p><b>Verification.</b> The closer temperature has the larger susceptibility.</p><p><b>Extension.</b> Very near the transition, mean-field critical behavior is only approximate.</p>",
+    "heading": "Worked Example 11 - Curie-Weiss ratio",
+    "kind": "example"
+   },
+   {
+    "body": "<p><b>Problem.</b> At zero applied field the dimensionless equation is <i>m=tanh(am)</i>. Determine when a nonzero solution can appear.</p><p><b>Plan.</b> Compare slopes at the origin.</p><p><b>Solution.</b> The left side has slope one and the right side has slope <i>a</i>; nonzero symmetry-related stable solutions emerge when <i>a&gt;1</i>.</p><p><b>Interpretation.</b> The critical point is a loss of stability of the zero-order state.</p><p><b>Verification.</b> For <i>a&lt;1</i>, the two curves meet only at zero.</p><p><b>Extension.</b> A small applied field breaks the plus-minus symmetry.</p>",
+    "heading": "Worked Example 12 - Mean-field stability threshold",
+    "kind": "example"
+   },
+   {
+    "body": "<p><b>Question.</b> Why does uniform magnetization have a surface current but no bulk bound current?</p>",
+    "heading": "Concept Check 1",
+    "kind": "check",
+    "answer": "<p><b>Answer.</b> Neighboring microscopic loops cancel in the interior, while no outside neighbor cancels the loop current at the boundary; mathematically the bulk curl vanishes but <b><i>M</i></b> <i>×</i> <b><i>n</i></b> does not.</p>"
+   },
+   {
+    "body": "<p><b>Question.</b> What does an amperian loop of <i>H</i> count in modern SI?</p>",
+    "heading": "Concept Check 2",
+    "kind": "check",
+    "answer": "<p><b>Answer.</b> It counts enclosed free current, plus displacement current in time-dependent form; bound magnetization current has been absorbed into the definition of <i>H</i>.</p>"
+   },
+   {
+    "body": "<p><b>Question.</b> Can one number called permeability characterize a full ferromagnetic cycle?</p>",
+    "heading": "Concept Check 3",
+    "kind": "check",
+    "answer": "<p><b>Answer.</b> No. The response is nonlinear and history-dependent, and chord, differential, initial, maximum, and effective permeabilities describe different operations.</p>"
+   },
+   {
+    "body": "<p><b>Question.</b> What physical quantity is the area of a <i>B</i>-<i>H</i> loop?</p>",
+    "heading": "Concept Check 4",
+    "kind": "check",
+    "answer": "<p><b>Answer.</b> Its magnitude is energy dissipated per unit volume in one quasistatic hysteresis cycle; multiplying by volume and frequency gives hysteresis power.</p>"
+   },
+   {
+    "body": "<p><b>Question.</b> Why can a short air gap dominate an electromagnet?</p>",
+    "heading": "Concept Check 5",
+    "kind": "check",
+    "answer": "<p><b>Answer.</b> Air has far lower permeability than the core, so the gap requires a large <i>H=B/μ<sub>0</sub></i> and consumes most of the available ampere-turns.</p>"
+   },
+   {
+    "body": "<p><b>Question.</b> Does saturation make <i>B</i> stop increasing?</p>",
+    "heading": "Concept Check 6",
+    "kind": "check",
+    "answer": "<p><b>Answer.</b> No. It makes <i>M</i> change little; the vacuum contribution <i>μ<sub>0</sub>H</i> continues to increase.</p>"
+   },
+   {
+    "body": "<p><b>Question.</b> Why is the ordinary dipole field not the origin of common ferromagnetism?</p>",
+    "heading": "Concept Check 7",
+    "kind": "check",
+    "answer": "<p><b>Answer.</b> Its predicted interaction energy and Curie temperature are orders of magnitude too small; quantum exchange provides the effective alignment interaction.</p>"
+   },
+   {
+    "body": "<p><b>Question.</b> Can a ferromagnet be locally ordered but have almost zero external moment?</p>",
+    "heading": "Concept Check 8",
+    "kind": "check",
+    "answer": "<p><b>Answer.</b> Yes. Oppositely magnetized domains can reduce the macroscopic average and stray field while each domain remains spontaneously magnetized.</p>"
+   }
+  ]
+ },
+ {
+  "id": "review",
+  "title": "Review and reference",
+  "page": 25,
+  "groups": [
+   {
+    "body": "<p>Magnetization currents are equivalent coarse-grained sources, not literal smooth electron streams. Uniform <i>M</i> can have zero bulk curl and still have a decisive surface current. <i>B</i>, <i>H</i>, and <i>M</i> are related but not interchangeable; a convention and units must be declared before formulas or data are compared. Ferromagnetic <i>B</i> is not a single-valued function of instantaneous <i>H</i>, so no universal constant permeability applies. Chord permeability predicts an origin-to-point ratio, whereas differential permeability predicts a local incremental response. Hysteresis-loop area is energy density per cycle, not power by itself. A gap may be physically short yet dominate reluctance and stored energy. Saturation limits changes in <i>M</i>, not all change in <i>B</i>. Spontaneous magnetization can be hidden by domains, and the Weiss molecular field is an effective exchange model rather than a literal giant classical dipole field.</p>",
+    "heading": "Common mistake",
+    "kind": "alert"
+   },
+   {
+    "body": "<p>A magnetization distribution can be replaced macroscopically by bound volume current ∇ <i>×</i> <b><i>M</i></b> and surface current <b><i>M</i></b> <i>×</i> <b><i>n</i></b>. Defining modern SI <b><i>H</i></b> <i>=</i> <b><i>B</i></b> <i>/μ<sub>0</sub>-</i> <b><i>M</i></b> makes its circulation count free current, while <i>B</i> retains the flux and induction roles. Toroidal measurements reveal nonlinear, saturating, history-dependent material curves with distinct remanence, coercivity, chord slope, tangent slope, and hysteresis energy. A linear core gives <i>L=μ N<sub>t</sub><sup>2</sup>A/l</i>, but biased and cyclic devices require incremental linkage and full loop information. Electromagnets divide ampere-turns between core and gap; the gap often dominates reluctance, energy, and force. A self-consistent mean field captures a Curie transition and Curie-Weiss response, but a classical cavity field misses observed ordering scales by orders of magnitude. Quantum exchange and domain organization supply the deeper physics developed in the next chapter.</p>",
+    "heading": "Chapter summary",
+    "major": true
+   },
+   {
+    "heading": "Formula sheet",
+    "kind": "part",
+    "body": ""
+   },
+   {
+    "body": "<span class=\"fl-display\">\\mathbf J_b=\\nabla \\times\\mathbf M,\\quad\\mathbf K_b=\\mathbf M\\times\\mathbf n,\\quad\\mathbf J_\\mathrm{matter}=\\mathbf J_\\mathrm{free}+\\mathbf J_b+\\frac{\\partial \\mathbf P}{\\partial t}</span>",
+    "heading": "36-1 Magnetization currents"
+   },
+   {
+    "body": "<span class=\"fl-display\">\\mathbf B=\\mu_0 (\\mathbf H+\\mathbf M),\\quad\\nabla \\times\\mathbf H=\\mathbf J_\\mathrm{free}+\\frac{\\partial \\mathbf D}{\\partial t},\\quad\\nabla \\cdot \\mathbf B=0</span>",
+    "heading": "36-2 The field H"
+   },
+   {
+    "body": "<span class=\"fl-display\">H\\approx\\frac{N_t I}l,\\quad B=\\mu_0 (H+M),\\quad\\mu _\\mathrm{ch}=\\frac BH,\\quad\\mu _\\mathrm{diff}=\\frac{dB}{dH}</span>",
+    "heading": "36-3 The magnetization curve"
+   },
+   {
+    "body": "<span class=\"fl-display\">\\lambda =N_t BA,\\quad v=\\frac{d\\lambda }{dt},\\quad L_\\mathrm{lin}=\\frac{\\mu  N_t^2 A}l,\\quad L_\\mathrm{inc}=\\frac{d\\lambda }{dI}</span>",
+    "heading": "36-4 Iron-core inductances"
+   },
+   {
+    "body": "<span class=\"fl-display\">N_t I=H_c l_c+\\frac{Bg}{\\mu_0 },\\quad\\mathcal R=\\frac{l_c}{\\mu _c A}+\\frac g{\\mu_0  A},\\quad\\Phi=\\frac{N_t I}{\\mathcal R},\\quad F\\approx\\frac{B^2 A}{2\\mu_0 }</span>",
+    "heading": "36-5 Electromagnets"
+   },
+   {
+    "body": "<span class=\"fl-display\">M=M_s\\tanh\\left(\\frac{\\mu_0 \\mu (H+\\lambda  M)}{k_BT}\\right),\\quad k_BT_C=\\mu_0 \\mu \\lambda  M_s,\\quad\\chi \\approx\\frac C{T-T_C}</span>",
+    "heading": "36-6 Spontaneous magnetization"
+   },
+   {
+    "body": "<ul><li><b>Magnetization.</b> Magnetic dipole moment per unit volume.</li><li><b>Bound current.</b> Equivalent macroscopic current associated with spatial magnetization.</li><li><b>Surface current density.</b> Current per transverse length on a surface, in amperes per meter.</li><li><b>H field.</b> Auxiliary field defined in modern SI by <b><i>H</i></b> <i>=</i> <b><i>B</i></b> <i>/μ<sub>0</sub>-</i> <b><i>M</i></b>.</li><li><b>Free current.</b> Current kept explicitly on the source side of the <i>H</i>-field circulation law.</li><li><b>Constitutive relation.</b> Material relation connecting response variables such as <i>M</i>, <i>H</i>, and <i>B</i>.</li><li><b>Initial magnetization curve.</b> Path followed from a controlled demagnetized state as field first increases.</li><li><b>Hysteresis.</b> Dependence of present state on prior field history.</li><li><b>Remanence.</b> Residual magnetic response at zero applied magnetizing field.</li><li><b>Coercivity.</b> Reverse field scale needed to bring a chosen response through zero.</li><li><b>Saturation.</b> Regime where magnetization changes little with further field.</li><li><b>Chord permeability.</b> Ratio <i>B/H</i> from the origin to an operating point.</li><li><b>Differential permeability.</b> Local derivative <i>dB/dH</i> along an active branch.</li><li><b>Flux linkage.</b> Sum of magnetic flux linked by all winding turns.</li><li><b>Incremental inductance.</b> Derivative <i>dλ/dI</i> about an operating point.</li><li><b>Magnetic reluctance.</b> Linear magnetic-circuit ratio of magnetomotive drop to flux.</li><li><b>Fringing.</b> Spreading of flux lines near a gap edge.</li><li><b>Curie temperature.</b> Temperature at which ferromagnetic order disappears in zero field.</li><li><b>Molecular field.</b> Effective mean field representing microscopic aligning interactions.</li><li><b>Exchange interaction.</b> Quantum-mechanical interaction responsible for strong spin alignment in ferromagnets.</li></ul>",
+    "heading": "Glossary",
+    "major": true
+   }
+  ]
+ }
+]);

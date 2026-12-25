@@ -1,0 +1,602 @@
+Feynman.add('2-26', 'answers', {
+ "MCQ-01": {
+  "answer": "C",
+  "page": 5,
+  "why": "<p>A stationary point charge has the Coulomb scalar potential and no current-generated vector potential in this gauge.</p><p><b>Reasoning path.</b> Start in the source rest frame. Name the frames and observation event; resolve parallel and transverse directions; apply the complete potential, tensor, or proper-time relation; then check dimensions, the low-speed limit, and an inverse boost. A component result is not credible until its source and detector descriptions are consistent.</p><p><b>Transfer check.</b> State the electric field derived there. Predict the direction and invariant outcome before calculating. If a field is transformed, also verify <i>E<sup>2</sup>-c<sup>2</sup>B<sup>2</sup></i> and <b><i>E</i></b> <i>·</i> <b><i>B</i></b>; if a force is involved, verify the power component and distinguish source velocity from test-particle velocity.</p>",
+  "other": {
+   "A": "<p>The charge velocity is zero in its rest frame.</p>",
+   "B": "<p>Coulomb potential varies as inverse distance.</p>",
+   "D": "<p>This swaps field and potential roles.</p>"
+  }
+ },
+ "MCQ-02": {
+  "answer": "A",
+  "page": 5,
+  "why": "<p>The four-potential transforms as one Lorentz vector.</p><p><b>Reasoning path.</b> Transform the complete four-potential. Name the frames and observation event; resolve parallel and transverse directions; apply the complete potential, tensor, or proper-time relation; then check dimensions, the low-speed limit, and an inverse boost. A component result is not credible until its source and detector descriptions are consistent.</p><p><b>Transfer check.</b> Reverse the boost and predict the sign. Predict the direction and invariant outcome before calculating. If a field is transformed, also verify <i>E<sup>2</sup>-c<sup>2</sup>B<sup>2</sup></i> and <b><i>E</i></b> <i>·</i> <b><i>B</i></b>; if a force is involved, verify the power component and distinguish source velocity from test-particle velocity.</p>",
+  "other": {
+   "B": "<p>Gauge freedom does not demand nonzero components.</p>",
+   "C": "<p>Magnetic field is frame dependent.</p>",
+   "D": "<p>Changing frames does not physically accelerate the source.</p>"
+  }
+ },
+ "MCQ-03": {
+  "answer": "C",
+  "page": 6,
+  "why": "<p>It follows from boosting <i>A<sup>μ</sup>=(φ/c,</i> <b><i>A</i></b> <i>)</i>.</p><p><b>Reasoning path.</b> Use units and boost direction. Name the frames and observation event; resolve parallel and transverse directions; apply the complete potential, tensor, or proper-time relation; then check dimensions, the low-speed limit, and an inverse boost. A component result is not credible until its source and detector descriptions are consistent.</p><p><b>Transfer check.</b> Take <i>v→0</i>. Predict the direction and invariant outcome before calculating. If a field is transformed, also verify <i>E<sup>2</sup>-c<sup>2</sup>B<sup>2</sup></i> and <b><i>E</i></b> <i>·</i> <b><i>B</i></b>; if a force is involved, verify the power component and distinguish source velocity from test-particle velocity.</p>",
+  "other": {
+   "A": "<p>A scalar cannot be crossed with a vector.</p>",
+   "B": "<p>The dimensions and scaling are wrong.</p>",
+   "D": "<p>Division by a vector is undefined.</p>"
+  }
+ },
+ "MCQ-04": {
+  "answer": "A",
+  "page": 6,
+  "why": "<p>Only the longitudinal event coordinate transforms with gamma.</p><p><b>Reasoning path.</b> Transform one spacetime event. Name the frames and observation event; resolve parallel and transverse directions; apply the complete potential, tensor, or proper-time relation; then check dimensions, the low-speed limit, and an inverse boost. A component result is not credible until its source and detector descriptions are consistent.</p><p><b>Transfer check.</b> Evaluate on the transverse plane. Predict the direction and invariant outcome before calculating. If a field is transformed, also verify <i>E<sup>2</sup>-c<sup>2</sup>B<sup>2</sup></i> and <b><i>E</i></b> <i>·</i> <b><i>B</i></b>; if a force is involved, verify the power component and distinguish source velocity from test-particle velocity.</p>",
+  "other": {
+   "B": "<p>Gamma is wrongly applied transversely.</p>",
+   "C": "<p>The moving charge position is omitted.</p>",
+   "D": "<p>This ignores direction and source motion.</p>"
+  }
+ },
+ "MCQ-05": {
+  "answer": "C",
+  "page": 6,
+  "why": "<p>The source-to-observer separation equals light travel distance.</p><p><b>Reasoning path.</b> Connect the source event by a null signal. Name the frames and observation event; resolve parallel and transverse directions; apply the complete potential, tensor, or proper-time relation; then check dimensions, the low-speed limit, and an inverse boost. A component result is not credible until its source and detector descriptions are consistent.</p><p><b>Transfer check.</b> Solve it for a stationary charge. Predict the direction and invariant outcome before calculating. If a field is transformed, also verify <i>E<sup>2</sup>-c<sup>2</sup>B<sup>2</sup></i> and <b><i>E</i></b> <i>·</i> <b><i>B</i></b>; if a force is involved, verify the power component and distinguish source velocity from test-particle velocity.</p>",
+  "other": {
+   "A": "<p>That would imply instantaneous propagation.</p>",
+   "B": "<p>The right side is dimensionless rather than time.</p>",
+   "D": "<p>That is advanced rather than retarded and ignores source position.</p>"
+  }
+ },
+ "MCQ-06": {
+  "answer": "A",
+  "page": 7,
+  "why": "<p>Known uniform motion links retarded and present positions algebraically.</p><p><b>Reasoning path.</b> Separate representation from propagation. Name the frames and observation event; resolve parallel and transverse directions; apply the complete potential, tensor, or proper-time relation; then check dimensions, the low-speed limit, and an inverse boost. A component result is not credible until its source and detector descriptions are consistent.</p><p><b>Transfer check.</b> Explain why acceleration spoils the shortcut. Predict the direction and invariant outcome before calculating. If a field is transformed, also verify <i>E<sup>2</sup>-c<sup>2</sup>B<sup>2</sup></i> and <b><i>E</i></b> <i>·</i> <b><i>B</i></b>; if a force is involved, verify the power component and distinguish source velocity from test-particle velocity.</p>",
+  "other": {
+   "B": "<p>They are generally different.</p>",
+   "C": "<p>Causal propagation remains at <i>c</i>.</p>",
+   "D": "<p>Lorenz-gauge retarded potentials are causal.</p>"
+  }
+ },
+ "MCQ-07": {
+  "answer": "D",
+  "page": 7,
+  "why": "<p>It packages retarded position and velocity for the potential formula.</p><p><b>Reasoning path.</b> Label actual, retarded, and projected points. Name the frames and observation event; resolve parallel and transverse directions; apply the complete potential, tensor, or proper-time relation; then check dimensions, the low-speed limit, and an inverse boost. A component result is not credible until its source and detector descriptions are consistent.</p><p><b>Transfer check.</b> State what data determine it. Predict the direction and invariant outcome before calculating. If a field is transformed, also verify <i>E<sup>2</sup>-c<sup>2</sup>B<sup>2</sup></i> and <b><i>E</i></b> <i>·</i> <b><i>B</i></b>; if a force is involved, verify the power component and distinguish source velocity from test-particle velocity.</p>",
+  "other": {
+   "A": "<p>It refers to source history.</p>",
+   "B": "<p>The real trajectory may bend after the retarded event.</p>",
+   "C": "<p>It is a construction, not a signal.</p>"
+  }
+ },
+ "MCQ-08": {
+  "answer": "C",
+  "page": 8,
+  "why": "<p>Retardation and the four-potential structure are additional physical assumptions.</p><p><b>Reasoning path.</b> Expose hidden assumptions. Name the frames and observation event; resolve parallel and transverse directions; apply the complete potential, tensor, or proper-time relation; then check dimensions, the low-speed limit, and an inverse boost. A component result is not credible until its source and detector descriptions are consistent.</p><p><b>Transfer check.</b> List the role of superposition. Predict the direction and invariant outcome before calculating. If a field is transformed, also verify <i>E<sup>2</sup>-c<sup>2</sup>B<sup>2</sup></i> and <b><i>E</i></b> <i>·</i> <b><i>B</i></b>; if a force is involved, verify the power component and distinguish source velocity from test-particle velocity.</p>",
+  "other": {
+   "A": "<p>That follows once the transformation law is accepted.</p>",
+   "B": "<p>That is Coulomb's law.</p>",
+   "D": "<p>That is supplied by relativity.</p>"
+  }
+ },
+ "MCQ-09": {
+  "answer": "A",
+  "page": 8,
+  "why": "<p>The retarded arguments depend on the observation event.</p><p><b>Reasoning path.</b> Differentiate implicit retarded data. Name the frames and observation event; resolve parallel and transverse directions; apply the complete potential, tensor, or proper-time relation; then check dimensions, the low-speed limit, and an inverse boost. A component result is not credible until its source and detector descriptions are consistent.</p><p><b>Transfer check.</b> Identify the far-zone term. Predict the direction and invariant outcome before calculating. If a field is transformed, also verify <i>E<sup>2</sup>-c<sup>2</sup>B<sup>2</sup></i> and <b><i>E</i></b> <i>·</i> <b><i>B</i></b>; if a force is involved, verify the power component and distinguish source velocity from test-particle velocity.</p>",
+  "other": {
+   "B": "<p>The quantities have different dimensions and roles.</p>",
+   "C": "<p>The radiation field is gauge invariant.</p>",
+   "D": "<p>They are derivatives of the potentials.</p>"
+  }
+ },
+ "MCQ-10": {
+  "answer": "C",
+  "page": 8,
+  "why": "<p>Components are meaningful only at a specified event with consistently transformed sources.</p><p><b>Reasoning path.</b> Use an event ledger. Name the frames and observation event; resolve parallel and transverse directions; apply the complete potential, tensor, or proper-time relation; then check dimensions, the low-speed limit, and an inverse boost. A component result is not credible until its source and detector descriptions are consistent.</p><p><b>Transfer check.</b> Transform a detector worldline. Predict the direction and invariant outcome before calculating. If a field is transformed, also verify <i>E<sup>2</sup>-c<sup>2</sup>B<sup>2</sup></i> and <b><i>E</i></b> <i>·</i> <b><i>B</i></b>; if a force is involved, verify the power component and distinguish source velocity from test-particle velocity.</p>",
+  "other": {
+   "A": "<p>Components depend on frame.</p>",
+   "B": "<p>Charge is invariant, while event and current components transform.</p>",
+   "D": "<p>All inertial frames use the same <i>c</i>.</p>"
+  }
+ },
+ "MCQ-11": {
+  "answer": "D",
+  "page": 9,
+  "why": "<p>Both scalar gradient and vector-potential time derivative contribute.</p><p><b>Reasoning path.</b> Reconstruct fields from potentials. Name the frames and observation event; resolve parallel and transverse directions; apply the complete potential, tensor, or proper-time relation; then check dimensions, the low-speed limit, and an inverse boost. A component result is not credible until its source and detector descriptions are consistent.</p><p><b>Transfer check.</b> Verify gauge invariance. Predict the direction and invariant outcome before calculating. If a field is transformed, also verify <i>E<sup>2</sup>-c<sup>2</sup>B<sup>2</sup></i> and <b><i>E</i></b> <i>·</i> <b><i>B</i></b>; if a force is involved, verify the power component and distinguish source velocity from test-particle velocity.</p>",
+  "other": {
+   "A": "<p>Both signs are reversed.</p>",
+   "B": "<p>That defines magnetic field.</p>",
+   "C": "<p>This is not a vector and omits spatial variation.</p>"
+  }
+ },
+ "MCQ-12": {
+  "answer": "B",
+  "page": 9,
+  "why": "<p>It combines with the scalar-potential derivative to give the correct relativistic factor.</p><p><b>Reasoning path.</b> Keep both contributions to <b><i>E</i></b>. Name the frames and observation event; resolve parallel and transverse directions; apply the complete potential, tensor, or proper-time relation; then check dimensions, the low-speed limit, and an inverse boost. A component result is not credible until its source and detector descriptions are consistent.</p><p><b>Transfer check.</b> Predict the error if it is omitted. Predict the direction and invariant outcome before calculating. If a field is transformed, also verify <i>E<sup>2</sup>-c<sup>2</sup>B<sup>2</sup></i> and <b><i>E</i></b> <i>·</i> <b><i>B</i></b>; if a force is involved, verify the power component and distinguish source velocity from test-particle velocity.</p>",
+  "other": {
+   "A": "<p>Both vanish for the stated potential.</p>",
+   "C": "<p>Source derivatives are not added to the field definition.</p>",
+   "D": "<p>This is a field constraint, not a potential term.</p>"
+  }
+ },
+ "MCQ-13": {
+  "answer": "A",
+  "page": 10,
+  "why": "<p>Every component is proportional to the corresponding displacement component.</p><p><b>Reasoning path.</b> Separate direction from magnitude. Name the frames and observation event; resolve parallel and transverse directions; apply the complete potential, tensor, or proper-time relation; then check dimensions, the low-speed limit, and an inverse boost. A component result is not credible until its source and detector descriptions are consistent.</p><p><b>Transfer check.</b> Sketch four representative points. Predict the direction and invariant outcome before calculating. If a field is transformed, also verify <i>E<sup>2</sup>-c<sup>2</sup>B<sup>2</sup></i> and <b><i>E</i></b> <i>·</i> <b><i>B</i></b>; if a force is involved, verify the power component and distinguish source velocity from test-particle velocity.</p>",
+  "other": {
+   "B": "<p>Direction depends on observation point.</p>",
+   "C": "<p>It has longitudinal components except on the transverse plane.</p>",
+   "D": "<p>That is not the direction of the uniform-motion result.</p>"
+  }
+ },
+ "MCQ-14": {
+  "answer": "C",
+  "page": 10,
+  "why": "<p>The longitudinal field is suppressed.</p><p><b>Reasoning path.</b> Use the axial limit. Name the frames and observation event; resolve parallel and transverse directions; apply the complete potential, tensor, or proper-time relation; then check dimensions, the low-speed limit, and an inverse boost. A component result is not credible until its source and detector descriptions are consistent.</p><p><b>Transfer check.</b> Evaluate at <i>β=0.8</i>. Predict the direction and invariant outcome before calculating. If a field is transformed, also verify <i>E<sup>2</sup>-c<sup>2</sup>B<sup>2</sup></i> and <b><i>E</i></b> <i>·</i> <b><i>B</i></b>; if a force is involved, verify the power component and distinguish source velocity from test-particle velocity.</p>",
+  "other": {
+   "A": "<p>It diverges incorrectly at low speed.</p>",
+   "B": "<p>This predicts enhancement rather than suppression.</p>",
+   "D": "<p>That is the transverse enhancement factor.</p>"
+  }
+ },
+ "MCQ-15": {
+  "answer": "B",
+  "page": 10,
+  "why": "<p>The transverse field is enhanced by the Lorentz factor.</p><p><b>Reasoning path.</b> Use the transverse limit. Name the frames and observation event; resolve parallel and transverse directions; apply the complete potential, tensor, or proper-time relation; then check dimensions, the low-speed limit, and an inverse boost. A component result is not credible until its source and detector descriptions are consistent.</p><p><b>Transfer check.</b> Compare at <i>β=0.6</i>. Predict the direction and invariant outcome before calculating. If a field is transformed, also verify <i>E<sup>2</sup>-c<sup>2</sup>B<sup>2</sup></i> and <b><i>E</i></b> <i>·</i> <b><i>B</i></b>; if a force is involved, verify the power component and distinguish source velocity from test-particle velocity.</p>",
+  "other": {
+   "A": "<p>That applies on the axis.</p>",
+   "C": "<p>This would eliminate the static Coulomb limit.</p>",
+   "D": "<p>The dependence must be even under velocity reversal.</p>"
+  }
+ },
+ "MCQ-16": {
+  "answer": "C",
+  "page": 11,
+  "why": "<p>Gauss's law depends on enclosed charge, not the field's angular distribution.</p><p><b>Reasoning path.</b> Distinguish local field strength from total flux. Name the frames and observation event; resolve parallel and transverse directions; apply the complete potential, tensor, or proper-time relation; then check dimensions, the low-speed limit, and an inverse boost. A component result is not credible until its source and detector descriptions are consistent.</p><p><b>Transfer check.</b> Integrate over a sphere conceptually. Predict the direction and invariant outcome before calculating. If a field is transformed, also verify <i>E<sup>2</sup>-c<sup>2</sup>B<sup>2</sup></i> and <b><i>E</i></b> <i>·</i> <b><i>B</i></b>; if a force is involved, verify the power component and distinguish source velocity from test-particle velocity.</p>",
+  "other": {
+   "A": "<p>A nonzero enclosed charge remains.</p>",
+   "B": "<p>Local enhancement is balanced by suppression elsewhere.</p>",
+   "D": "<p>A closed surface enclosing the charge gives the same flux at that lab time.</p>"
+  }
+ },
+ "MCQ-17": {
+  "answer": "D",
+  "page": 11,
+  "why": "<p>The curl of <b><i>A</i></b> <i>=</i> <b><i>v</i></b> <i>φ/c<sup>2</sup></i> gives this relation.</p><p><b>Reasoning path.</b> Use force-law dimensions and right-hand rule. Name the frames and observation event; resolve parallel and transverse directions; apply the complete potential, tensor, or proper-time relation; then check dimensions, the low-speed limit, and an inverse boost. A component result is not credible until its source and detector descriptions are consistent.</p><p><b>Transfer check.</b> Find the field on the motion axis. Predict the direction and invariant outcome before calculating. If a field is transformed, also verify <i>E<sup>2</sup>-c<sup>2</sup>B<sup>2</sup></i> and <b><i>E</i></b> <i>·</i> <b><i>B</i></b>; if a force is involved, verify the power component and distinguish source velocity from test-particle velocity.</p>",
+  "other": {
+   "A": "<p>The SI factor is inverted.</p>",
+   "B": "<p>A dot product is scalar.</p>",
+   "C": "<p>It has wrong units and, without <i>c<sup>−2</sup></i>, wrong scale.</p>"
+  }
+ },
+ "MCQ-18": {
+  "answer": "D",
+  "page": 12,
+  "why": "<p>There <b><i>E</i></b> <i>parallel to</i> <b><i>v</i></b>, so the cross product vanishes.</p><p><b>Reasoning path.</b> Use cross-product geometry. Name the frames and observation event; resolve parallel and transverse directions; apply the complete potential, tensor, or proper-time relation; then check dimensions, the low-speed limit, and an inverse boost. A component result is not credible until its source and detector descriptions are consistent.</p><p><b>Transfer check.</b> Move slightly off axis. Predict the direction and invariant outcome before calculating. If a field is transformed, also verify <i>E<sup>2</sup>-c<sup>2</sup>B<sup>2</sup></i> and <b><i>E</i></b> <i>·</i> <b><i>B</i></b>; if a force is involved, verify the power component and distinguish source velocity from test-particle velocity.</p>",
+  "other": {
+   "A": "<p>That relation applies to radiation, not the axis here.</p>",
+   "B": "<p>It is defined away from the point charge and equals zero.</p>",
+   "C": "<p>A magnetic field cannot result from a parallel cross product.</p>"
+  }
+ },
+ "MCQ-19": {
+  "answer": "D",
+  "page": 12,
+  "why": "<p>The special uniform Coulomb geometry happens to make the sketch work.</p><p><b>Reasoning path.</b> Separate visual mnemonic from law. Name the frames and observation event; resolve parallel and transverse directions; apply the complete potential, tensor, or proper-time relation; then check dimensions, the low-speed limit, and an inverse boost. A component result is not credible until its source and detector descriptions are consistent.</p><p><b>Transfer check.</b> Add a background magnetic field. Predict the direction and invariant outcome before calculating. If a field is transformed, also verify <i>E<sup>2</sup>-c<sup>2</sup>B<sup>2</sup></i> and <b><i>E</i></b> <i>·</i> <b><i>B</i></b>; if a force is involved, verify the power component and distinguish source velocity from test-particle velocity.</p>",
+  "other": {
+   "A": "<p>They do transform and mix with magnetic fields.</p>",
+   "B": "<p>Lorentz contraction is valid for suitable spatial measurements.</p>",
+   "C": "<p>They are visualization conventions.</p>"
+  }
+ },
+ "MCQ-20": {
+  "answer": "A",
+  "page": 13,
+  "why": "<p>Particles alone are not a closed momentum subsystem.</p><p><b>Reasoning path.</b> Include field momentum. Name the frames and observation event; resolve parallel and transverse directions; apply the complete potential, tensor, or proper-time relation; then check dimensions, the low-speed limit, and an inverse boost. A component result is not credible until its source and detector descriptions are consistent.</p><p><b>Transfer check.</b> Relate this to Chapter 27. Predict the direction and invariant outcome before calculating. If a field is transformed, also verify <i>E<sup>2</sup>-c<sup>2</sup>B<sup>2</sup></i> and <b><i>E</i></b> <i>·</i> <b><i>B</i></b>; if a force is involved, verify the power component and distinguish source velocity from test-particle velocity.</p>",
+  "other": {
+   "B": "<p>It is a definite cross product.</p>",
+   "C": "<p>Charged particles have relativistic momentum.</p>",
+   "D": "<p>Total local momentum is conserved.</p>"
+  }
+ },
+ "MCQ-21": {
+  "answer": "B",
+  "page": 13,
+  "why": "<p>The Lorentz transformation mixes time only with the parallel coordinate, leaving this field-tensor combination unchanged.</p><p><b>Reasoning path.</b> Resolve fields relative to the boost. Name the frames and observation event; resolve parallel and transverse directions; apply the complete potential, tensor, or proper-time relation; then check dimensions, the low-speed limit, and an inverse boost. A component result is not credible until its source and detector descriptions are consistent.</p><p><b>Transfer check.</b> Repeat for magnetic field. Predict the direction and invariant outcome before calculating. If a field is transformed, also verify <i>E<sup>2</sup>-c<sup>2</sup>B<sup>2</sup></i> and <b><i>E</i></b> <i>·</i> <b><i>B</i></b>; if a force is involved, verify the power component and distinguish source velocity from test-particle velocity.</p>",
+  "other": {
+   "A": "<p>Parallel components are invariant for this boost.</p>",
+   "C": "<p>Magnitude is not generally invariant.</p>",
+   "D": "<p>Transverse components mix with magnetic field.</p>"
+  }
+ },
+ "MCQ-22": {
+  "answer": "B",
+  "page": 13,
+  "why": "<p>This matches the convention that <i>S'</i> moves with <b><i>v</i></b> relative to <i>S</i>.</p><p><b>Reasoning path.</b> Write the frame sentence first. Name the frames and observation event; resolve parallel and transverse directions; apply the complete potential, tensor, or proper-time relation; then check dimensions, the low-speed limit, and an inverse boost. A component result is not credible until its source and detector descriptions are consistent.</p><p><b>Transfer check.</b> Reverse the boost. Predict the direction and invariant outcome before calculating. If a field is transformed, also verify <i>E<sup>2</sup>-c<sup>2</sup>B<sup>2</sup></i> and <b><i>E</i></b> <i>·</i> <b><i>B</i></b>; if a force is involved, verify the power component and distinguish source velocity from test-particle velocity.</p>",
+  "other": {
+   "A": "<p>A velocity alone cannot be subtracted from electric field.</p>",
+   "C": "<p>It omits magnetic mixing.</p>",
+   "D": "<p>Fields have different SI units.</p>"
+  }
+ },
+ "MCQ-23": {
+  "answer": "C",
+  "page": 14,
+  "why": "<p>The <i>c<sup>−2</sup></i> factor gives magnetic units.</p><p><b>Reasoning path.</b> Use dimensions and inverse transformation. Name the frames and observation event; resolve parallel and transverse directions; apply the complete potential, tensor, or proper-time relation; then check dimensions, the low-speed limit, and an inverse boost. A component result is not credible until its source and detector descriptions are consistent.</p><p><b>Transfer check.</b> Apply to a pure electric field. Predict the direction and invariant outcome before calculating. If a field is transformed, also verify <i>E<sup>2</sup>-c<sup>2</sup>B<sup>2</sup></i> and <b><i>E</i></b> <i>·</i> <b><i>B</i></b>; if a force is involved, verify the power component and distinguish source velocity from test-particle velocity.</p>",
+  "other": {
+   "A": "<p>The sign and SI units are wrong.</p>",
+   "B": "<p>That relation is not general.</p>",
+   "D": "<p>Electric mixing is omitted.</p>"
+  }
+ },
+ "MCQ-24": {
+  "answer": "B",
+  "page": 14,
+  "why": "<p>The boost mixes the relevant tensor components.</p><p><b>Reasoning path.</b> Apply both transverse formulas. Name the frames and observation event; resolve parallel and transverse directions; apply the complete potential, tensor, or proper-time relation; then check dimensions, the low-speed limit, and an inverse boost. A component result is not credible until its source and detector descriptions are consistent.</p><p><b>Transfer check.</b> Check invariant <i>I<sub>1</sub></i>. Predict the direction and invariant outcome before calculating. If a field is transformed, also verify <i>E<sup>2</sup>-c<sup>2</sup>B<sup>2</sup></i> and <b><i>E</i></b> <i>·</i> <b><i>B</i></b>; if a force is involved, verify the power component and distinguish source velocity from test-particle velocity.</p>",
+  "other": {
+   "A": "<p>A finite boost cannot remove this electric-dominated field entirely.</p>",
+   "C": "<p>The generated magnetic field is perpendicular to both boost and electric field.</p>",
+   "D": "<p>That ignores transverse transformation.</p>"
+  }
+ },
+ "MCQ-25": {
+  "answer": "A",
+  "page": 15,
+  "why": "<p>The cross product <b><i>v</i></b> <i>×</i> <b><i>E</i></b> vanishes and the electric parallel component stays fixed.</p><p><b>Reasoning path.</b> Use parallel-versus-perpendicular structure. Name the frames and observation event; resolve parallel and transverse directions; apply the complete potential, tensor, or proper-time relation; then check dimensions, the low-speed limit, and an inverse boost. A component result is not credible until its source and detector descriptions are consistent.</p><p><b>Transfer check.</b> Tilt the boost slightly. Predict the direction and invariant outcome before calculating. If a field is transformed, also verify <i>E<sup>2</sup>-c<sup>2</sup>B<sup>2</sup></i> and <b><i>E</i></b> <i>·</i> <b><i>B</i></b>; if a force is involved, verify the power component and distinguish source velocity from test-particle velocity.</p>",
+  "other": {
+   "B": "<p>The transformation does not generate one.</p>",
+   "C": "<p>The result is unambiguously zero.</p>",
+   "D": "<p>No cross product exists to generate it.</p>"
+  }
+ },
+ "MCQ-26": {
+  "answer": "A",
+  "page": 15,
+  "why": "<p>A four-dimensional antisymmetric tensor has <i>4·3/2=6</i> independent pairs.</p><p><b>Reasoning path.</b> Count distinct index pairs. Name the frames and observation event; resolve parallel and transverse directions; apply the complete potential, tensor, or proper-time relation; then check dimensions, the low-speed limit, and an inverse boost. A component result is not credible until its source and detector descriptions are consistent.</p><p><b>Transfer check.</b> Map them to <b><i>E</i></b> <i>,</i> <b><i>B</i></b>. Predict the direction and invariant outcome before calculating. If a field is transformed, also verify <i>E<sup>2</sup>-c<sup>2</sup>B<sup>2</sup></i> and <b><i>E</i></b> <i>·</i> <b><i>B</i></b>; if a force is involved, verify the power component and distinguish source velocity from test-particle velocity.</p>",
+  "other": {
+   "B": "<p>That is a four-vector count.</p>",
+   "C": "<p>Antisymmetry removes diagonal and duplicate entries.</p>",
+   "D": "<p>That is a general three-by-three tensor count.</p>"
+  }
+ },
+ "MCQ-27": {
+  "answer": "C",
+  "page": 15,
+  "why": "<p>Boosts mix electric and magnetic parts with a six-component pattern.</p><p><b>Reasoning path.</b> Identify the transformation object. Name the frames and observation event; resolve parallel and transverse directions; apply the complete potential, tensor, or proper-time relation; then check dimensions, the low-speed limit, and an inverse boost. A component result is not credible until its source and detector descriptions are consistent.</p><p><b>Transfer check.</b> Compare with angular momentum in three dimensions. Predict the direction and invariant outcome before calculating. If a field is transformed, also verify <i>E<sup>2</sup>-c<sup>2</sup>B<sup>2</sup></i> and <b><i>E</i></b> <i>·</i> <b><i>B</i></b>; if a force is involved, verify the power component and distinguish source velocity from test-particle velocity.</p>",
+  "other": {
+   "A": "<p>Four-potential and four-current are examples.</p>",
+   "B": "<p>Each three-field has three components.</p>",
+   "D": "<p>Their components transform.</p>"
+  }
+ },
+ "MCQ-28": {
+  "answer": "B",
+  "page": 16,
+  "why": "<p>Each index receives one Lorentz matrix.</p><p><b>Reasoning path.</b> Transform once per free index. Name the frames and observation event; resolve parallel and transverse directions; apply the complete potential, tensor, or proper-time relation; then check dimensions, the low-speed limit, and an inverse boost. A component result is not credible until its source and detector descriptions are consistent.</p><p><b>Transfer check.</b> Expand one electric-magnetic pair. Predict the direction and invariant outcome before calculating. If a field is transformed, also verify <i>E<sup>2</sup>-c<sup>2</sup>B<sup>2</sup></i> and <b><i>E</i></b> <i>·</i> <b><i>B</i></b>; if a force is involved, verify the power component and distinguish source velocity from test-particle velocity.</p>",
+  "other": {
+   "A": "<p>The second index is not transformed.</p>",
+   "C": "<p>Only scalar contractions are invariant.</p>",
+   "D": "<p>That is a vector transformation with one index.</p>"
+  }
+ },
+ "MCQ-29": {
+  "answer": "C",
+  "page": 16,
+  "why": "<p>It is proportional to a complete contraction of the field tensor.</p><p><b>Reasoning path.</b> Use tensor contractions. Name the frames and observation event; resolve parallel and transverse directions; apply the complete potential, tensor, or proper-time relation; then check dimensions, the low-speed limit, and an inverse boost. A component result is not credible until its source and detector descriptions are consistent.</p><p><b>Transfer check.</b> Evaluate for a plane wave. Predict the direction and invariant outcome before calculating. If a field is transformed, also verify <i>E<sup>2</sup>-c<sup>2</sup>B<sup>2</sup></i> and <b><i>E</i></b> <i>·</i> <b><i>B</i></b>; if a force is involved, verify the power component and distinguish source velocity from test-particle velocity.</p>",
+  "other": {
+   "A": "<p>A field component is frame dependent.</p>",
+   "B": "<p>That is energy-density-like and changes under boosts.</p>",
+   "D": "<p>This is not a scalar contraction.</p>"
+  }
+ },
+ "MCQ-30": {
+  "answer": "B",
+  "page": 17,
+  "why": "<p>It is a pseudoscalar contraction of the field tensor and its dual.</p><p><b>Reasoning path.</b> Look for a complete scalar product. Name the frames and observation event; resolve parallel and transverse directions; apply the complete potential, tensor, or proper-time relation; then check dimensions, the low-speed limit, and an inverse boost. A component result is not credible until its source and detector descriptions are consistent.</p><p><b>Transfer check.</b> Use it to rule out a pure-field frame. Predict the direction and invariant outcome before calculating. If a field is transformed, also verify <i>E<sup>2</sup>-c<sup>2</sup>B<sup>2</sup></i> and <b><i>E</i></b> <i>·</i> <b><i>B</i></b>; if a force is involved, verify the power component and distinguish source velocity from test-particle velocity.</p>",
+  "other": {
+   "A": "<p>This sum is not invariant.</p>",
+   "C": "<p>That is a vector related to energy flow.</p>",
+   "D": "<p>It depends on sources and derivatives at the event.</p>"
+  }
+ },
+ "MCQ-31": {
+  "answer": "D",
+  "page": 17,
+  "why": "<p>A zero field would force the invariant dot product to zero.</p><p><b>Reasoning path.</b> Use invariants as impossibility tests. Name the frames and observation event; resolve parallel and transverse directions; apply the complete potential, tensor, or proper-time relation; then check dimensions, the low-speed limit, and an inverse boost. A component result is not credible until its source and detector descriptions are consistent.</p><p><b>Transfer check.</b> Consider parallel fields. Predict the direction and invariant outcome before calculating. If a field is transformed, also verify <i>E<sup>2</sup>-c<sup>2</sup>B<sup>2</sup></i> and <b><i>E</i></b> <i>·</i> <b><i>B</i></b>; if a force is involved, verify the power component and distinguish source velocity from test-particle velocity.</p>",
+  "other": {
+   "A": "<p>A nonzero dot product means they are not perpendicular.</p>",
+   "B": "<p>Plane waves have zero dot invariant.</p>",
+   "C": "<p>That contradicts the nonzero invariant.</p>"
+  }
+ },
+ "MCQ-32": {
+  "answer": "C",
+  "page": 18,
+  "why": "<p>The configuration is electric dominated.</p><p><b>Reasoning path.</b> Classify by invariant sign. Name the frames and observation event; resolve parallel and transverse directions; apply the complete potential, tensor, or proper-time relation; then check dimensions, the low-speed limit, and an inverse boost. A component result is not credible until its source and detector descriptions are consistent.</p><p><b>Transfer check.</b> Reverse the inequality. Predict the direction and invariant outcome before calculating. If a field is transformed, also verify <i>E<sup>2</sup>-c<sup>2</sup>B<sup>2</sup></i> and <b><i>E</i></b> <i>·</i> <b><i>B</i></b>; if a force is involved, verify the power component and distinguish source velocity from test-particle velocity.</p>",
+  "other": {
+   "A": "<p>The positive invariant forbids both zero.</p>",
+   "B": "<p>That would make the first invariant negative.</p>",
+   "D": "<p>A suitable subluminal frame may exist.</p>"
+  }
+ },
+ "MCQ-33": {
+  "answer": "D",
+  "page": 18,
+  "why": "<p>A pure nonzero electric or magnetic field would have a nonzero first invariant.</p><p><b>Reasoning path.</b> Evaluate both invariants. Name the frames and observation event; resolve parallel and transverse directions; apply the complete potential, tensor, or proper-time relation; then check dimensions, the low-speed limit, and an inverse boost. A component result is not credible until its source and detector descriptions are consistent.</p><p><b>Transfer check.</b> Apply a boost along propagation. Predict the direction and invariant outcome before calculating. If a field is transformed, also verify <i>E<sup>2</sup>-c<sup>2</sup>B<sup>2</sup></i> and <b><i>E</i></b> <i>·</i> <b><i>B</i></b>; if a force is involved, verify the power component and distinguish source velocity from test-particle velocity.</p>",
+  "other": {
+   "A": "<p>They have transverse electric and magnetic fields.</p>",
+   "B": "<p>They are perpendicular.</p>",
+   "C": "<p>They do; no rest frame moves at <i>c</i>.</p>"
+  }
+ },
+ "MCQ-34": {
+  "answer": "A",
+  "page": 18,
+  "why": "<p>It is the leading transverse electric-field mixing term.</p><p><b>Reasoning path.</b> Expand exact transformations for small beta. Name the frames and observation event; resolve parallel and transverse directions; apply the complete potential, tensor, or proper-time relation; then check dimensions, the low-speed limit, and an inverse boost. A component result is not credible until its source and detector descriptions are consistent.</p><p><b>Transfer check.</b> Connect to motional emf. Predict the direction and invariant outcome before calculating. If a field is transformed, also verify <i>E<sup>2</sup>-c<sup>2</sup>B<sup>2</sup></i> and <b><i>E</i></b> <i>·</i> <b><i>B</i></b>; if a force is involved, verify the power component and distinguish source velocity from test-particle velocity.</p>",
+  "other": {
+   "B": "<p>A scalar cannot be added to electric field.</p>",
+   "C": "<p>Vector structure and velocity are missing.</p>",
+   "D": "<p>This omits mixing and is not leading order.</p>"
+  }
+ },
+ "MCQ-35": {
+  "answer": "A",
+  "page": 19,
+  "why": "<p>Independent checks expose sign and event errors.</p><p><b>Reasoning path.</b> Use redundant verification. Name the frames and observation event; resolve parallel and transverse directions; apply the complete potential, tensor, or proper-time relation; then check dimensions, the low-speed limit, and an inverse boost. A component result is not credible until its source and detector descriptions are consistent.</p><p><b>Transfer check.</b> Design a numerical residual. Predict the direction and invariant outcome before calculating. If a field is transformed, also verify <i>E<sup>2</sup>-c<sup>2</sup>B<sup>2</sup></i> and <b><i>E</i></b> <i>·</i> <b><i>B</i></b>; if a force is involved, verify the power component and distinguish source velocity from test-particle velocity.</p>",
+  "other": {
+   "B": "<p>It is not invariant.</p>",
+   "C": "<p>Index and convention errors remain possible.</p>",
+   "D": "<p>Gamma can appear in an incorrect formula.</p>"
+  }
+ },
+ "MCQ-36": {
+  "answer": "D",
+  "page": 19,
+  "why": "<p>Momentum, not <i>m</i> <b><i>u</i></b>, must be differentiated.</p><p><b>Reasoning path.</b> Differentiate relativistic momentum. Name the frames and observation event; resolve parallel and transverse directions; apply the complete potential, tensor, or proper-time relation; then check dimensions, the low-speed limit, and an inverse boost. A component result is not credible until its source and detector descriptions are consistent.</p><p><b>Transfer check.</b> Take the low-speed limit. Predict the direction and invariant outcome before calculating. If a field is transformed, also verify <i>E<sup>2</sup>-c<sup>2</sup>B<sup>2</sup></i> and <b><i>E</i></b> <i>·</i> <b><i>B</i></b>; if a force is involved, verify the power component and distinguish source velocity from test-particle velocity.</p>",
+  "other": {
+   "A": "<p>External fields accelerate the particle.</p>",
+   "B": "<p>This omits relativistic momentum and magnetic force.</p>",
+   "C": "<p>Rest energy and magnetic field are misused.</p>"
+  }
+ },
+ "MCQ-37": {
+  "answer": "C",
+  "page": 20,
+  "why": "<p>It determines the magnetic part of the force.</p><p><b>Reasoning path.</b> Separate source, frame, and particle velocities. Name the frames and observation event; resolve parallel and transverse directions; apply the complete potential, tensor, or proper-time relation; then check dimensions, the low-speed limit, and an inverse boost. A component result is not credible until its source and detector descriptions are consistent.</p><p><b>Transfer check.</b> Consider a stationary test charge. Predict the direction and invariant outcome before calculating. If a field is transformed, also verify <i>E<sup>2</sup>-c<sup>2</sup>B<sup>2</sup></i> and <b><i>E</i></b> <i>·</i> <b><i>B</i></b>; if a force is involved, verify the power component and distinguish source velocity from test-particle velocity.</p>",
+  "other": {
+   "A": "<p>The force uses the particle's local velocity.</p>",
+   "B": "<p>A massive test charge generally has <i>u&lt;c</i>.</p>",
+   "D": "<p>Source velocity determines fields, not test-particle force directly.</p>"
+  }
+ },
+ "MCQ-38": {
+  "answer": "A",
+  "page": 20,
+  "why": "<p>Magnetic force is perpendicular to velocity and does no work.</p><p><b>Reasoning path.</b> Dot the force with velocity. Name the frames and observation event; resolve parallel and transverse directions; apply the complete potential, tensor, or proper-time relation; then check dimensions, the low-speed limit, and an inverse boost. A component result is not credible until its source and detector descriptions are consistent.</p><p><b>Transfer check.</b> Choose perpendicular electric field. Predict the direction and invariant outcome before calculating. If a field is transformed, also verify <i>E<sup>2</sup>-c<sup>2</sup>B<sup>2</sup></i> and <b><i>E</i></b> <i>·</i> <b><i>B</i></b>; if a force is involved, verify the power component and distinguish source velocity from test-particle velocity.</p>",
+  "other": {
+   "B": "<p>Magnetic field does not contribute this scalar power.</p>",
+   "C": "<p>Orientation and particle speed matter.</p>",
+   "D": "<p>Power uses a dot product.</p>"
+  }
+ },
+ "MCQ-39": {
+  "answer": "D",
+  "page": 20,
+  "why": "<p>The denominator selects one observer's slicing.</p><p><b>Reasoning path.</b> Inspect the differentiation parameter. Name the frames and observation event; resolve parallel and transverse directions; apply the complete potential, tensor, or proper-time relation; then check dimensions, the low-speed limit, and an inverse boost. A component result is not credible until its source and detector descriptions are consistent.</p><p><b>Transfer check.</b> Replace it with proper time. Predict the direction and invariant outcome before calculating. If a field is transformed, also verify <i>E<sup>2</sup>-c<sup>2</sup>B<sup>2</sup></i> and <b><i>E</i></b> <i>·</i> <b><i>B</i></b>; if a force is involved, verify the power component and distinguish source velocity from test-particle velocity.</p>",
+  "other": {
+   "A": "<p>It is a four-vector.</p>",
+   "B": "<p>Its components share momentum units.</p>",
+   "C": "<p>Proper-time differentiation is covariant.</p>"
+  }
+ },
+ "MCQ-40": {
+  "answer": "A",
+  "page": 21,
+  "why": "<p>A moving clock accumulates less proper time than laboratory coordinate time.</p><p><b>Reasoning path.</b> Use the interval along the worldline. Name the frames and observation event; resolve parallel and transverse directions; apply the complete potential, tensor, or proper-time relation; then check dimensions, the low-speed limit, and an inverse boost. A component result is not credible until its source and detector descriptions are consistent.</p><p><b>Transfer check.</b> Evaluate at <i>u=0.6c</i>. Predict the direction and invariant outcome before calculating. If a field is transformed, also verify <i>E<sup>2</sup>-c<sup>2</sup>B<sup>2</sup></i> and <b><i>E</i></b> <i>·</i> <b><i>B</i></b>; if a force is involved, verify the power component and distinguish source velocity from test-particle velocity.</p>",
+  "other": {
+   "B": "<p>The factor is inverted.</p>",
+   "C": "<p>The units do not match.</p>",
+   "D": "<p>Timelike worldlines have nonzero proper time.</p>"
+  }
+ },
+ "MCQ-41": {
+  "answer": "B",
+  "page": 21,
+  "why": "<p>Differentiation with respect to invariant proper time preserves four-vector character.</p><p><b>Reasoning path.</b> Use proper-time derivative. Name the frames and observation event; resolve parallel and transverse directions; apply the complete potential, tensor, or proper-time relation; then check dimensions, the low-speed limit, and an inverse boost. A component result is not credible until its source and detector descriptions are consistent.</p><p><b>Transfer check.</b> Expand its components. Predict the direction and invariant outcome before calculating. If a field is transformed, also verify <i>E<sup>2</sup>-c<sup>2</sup>B<sup>2</sup></i> and <b><i>E</i></b> <i>·</i> <b><i>B</i></b>; if a force is involved, verify the power component and distinguish source velocity from test-particle velocity.</p>",
+  "other": {
+   "A": "<p>A chosen coordinate is not the worldline invariant parameter.</p>",
+   "C": "<p>Multiplication is not momentum-change rate.</p>",
+   "D": "<p>That is a three-vector and lacks a time component.</p>"
+  }
+ },
+ "MCQ-42": {
+  "answer": "D",
+  "page": 22,
+  "why": "<p>Because <i>d/dτ=γ<sub>u</sub> d/dt</i>.</p><p><b>Reasoning path.</b> Convert derivatives carefully. Name the frames and observation event; resolve parallel and transverse directions; apply the complete potential, tensor, or proper-time relation; then check dimensions, the low-speed limit, and an inverse boost. A component result is not credible until its source and detector descriptions are consistent.</p><p><b>Transfer check.</b> Take the rest limit. Predict the direction and invariant outcome before calculating. If a field is transformed, also verify <i>E<sup>2</sup>-c<sup>2</sup>B<sup>2</sup></i> and <b><i>E</i></b> <i>·</i> <b><i>B</i></b>; if a force is involved, verify the power component and distinguish source velocity from test-particle velocity.</p>",
+  "other": {
+   "A": "<p>The conversion factor is inverted.</p>",
+   "B": "<p>External fields can produce nonzero force.</p>",
+   "C": "<p>A speed cannot be added to force.</p>"
+  }
+ },
+ "MCQ-43": {
+  "answer": "A",
+  "page": 22,
+  "why": "<p>It is gamma times power divided by <i>c</i>.</p><p><b>Reasoning path.</b> Connect energy derivative to power. Name the frames and observation event; resolve parallel and transverse directions; apply the complete potential, tensor, or proper-time relation; then check dimensions, the low-speed limit, and an inverse boost. A component result is not credible until its source and detector descriptions are consistent.</p><p><b>Transfer check.</b> Check a pure magnetic force. Predict the direction and invariant outcome before calculating. If a field is transformed, also verify <i>E<sup>2</sup>-c<sup>2</sup>B<sup>2</sup></i> and <b><i>E</i></b> <i>·</i> <b><i>B</i></b>; if a force is involved, verify the power component and distinguish source velocity from test-particle velocity.</p>",
+  "other": {
+   "B": "<p>That is related to rest-frame momentum, not force.</p>",
+   "C": "<p>A cross product is spatial vector, not time component.</p>",
+   "D": "<p>Magnetic magnitude alone is not power.</p>"
+  }
+ },
+ "MCQ-44": {
+  "answer": "C",
+  "page": 23,
+  "why": "<p>Tensor contraction leaves one free index and yields a four-vector.</p><p><b>Reasoning path.</b> Audit free indices. Name the frames and observation event; resolve parallel and transverse directions; apply the complete potential, tensor, or proper-time relation; then check dimensions, the low-speed limit, and an inverse boost. A component result is not credible until its source and detector descriptions are consistent.</p><p><b>Transfer check.</b> Expand spatial and temporal parts. Predict the direction and invariant outcome before calculating. If a field is transformed, also verify <i>E<sup>2</sup>-c<sup>2</sup>B<sup>2</sup></i> and <b><i>E</i></b> <i>·</i> <b><i>B</i></b>; if a force is involved, verify the power component and distinguish source velocity from test-particle velocity.</p>",
+  "other": {
+   "A": "<p>That is a scalar, not four-force.</p>",
+   "B": "<p>The extra tensor index remains uncontracted.</p>",
+   "D": "<p>Potential is not directly the force.</p>"
+  }
+ },
+ "MCQ-45": {
+  "answer": "B",
+  "page": 23,
+  "why": "<p>Their complete contraction cancels pairwise.</p><p><b>Reasoning path.</b> Use symmetry under index exchange. Name the frames and observation event; resolve parallel and transverse directions; apply the complete potential, tensor, or proper-time relation; then check dimensions, the low-speed limit, and an inverse boost. A component result is not credible until its source and detector descriptions are consistent.</p><p><b>Transfer check.</b> Relate it to constant rest mass. Predict the direction and invariant outcome before calculating. If a field is transformed, also verify <i>E<sup>2</sup>-c<sup>2</sup>B<sup>2</sup></i> and <b><i>E</i></b> <i>·</i> <b><i>B</i></b>; if a force is involved, verify the power component and distinguish source velocity from test-particle velocity.</p>",
+  "other": {
+   "A": "<p>Orthogonality does not imply a zero vector.</p>",
+   "C": "<p>Massive four-velocity has square <i>c<sup>2</sup></i>.</p>",
+   "D": "<p>Electric fields can do work.</p>"
+  }
+ },
+ "MCQ-46": {
+  "answer": "B",
+  "page": 23,
+  "why": "<p>Magnetic force is perpendicular to velocity and does no work.</p><p><b>Reasoning path.</b> Separate magnitude from direction. Name the frames and observation event; resolve parallel and transverse directions; apply the complete potential, tensor, or proper-time relation; then check dimensions, the low-speed limit, and an inverse boost. A component result is not credible until its source and detector descriptions are consistent.</p><p><b>Transfer check.</b> Find the orbit radius relation. Predict the direction and invariant outcome before calculating. If a field is transformed, also verify <i>E<sup>2</sup>-c<sup>2</sup>B<sup>2</sup></i> and <b><i>E</i></b> <i>·</i> <b><i>B</i></b>; if a force is involved, verify the power component and distinguish source velocity from test-particle velocity.</p>",
+  "other": {
+   "A": "<p>Magnetic force changes direction.</p>",
+   "C": "<p>Components change during bending.</p>",
+   "D": "<p>The particle moves.</p>"
+  }
+ },
+ "MCQ-47": {
+  "answer": "D",
+  "page": 24,
+  "why": "<p>Differentiating relativistic momentum gives three gamma factors along the velocity.</p><p><b>Reasoning path.</b> Decompose the momentum derivative. Name the frames and observation event; resolve parallel and transverse directions; apply the complete potential, tensor, or proper-time relation; then check dimensions, the low-speed limit, and an inverse boost. A component result is not credible until its source and detector descriptions are consistent.</p><p><b>Transfer check.</b> Compare effectiveness near <i>c</i>. Predict the direction and invariant outcome before calculating. If a field is transformed, also verify <i>E<sup>2</sup>-c<sup>2</sup>B<sup>2</sup></i> and <b><i>E</i></b> <i>·</i> <b><i>B</i></b>; if a force is involved, verify the power component and distinguish source velocity from test-particle velocity.</p>",
+  "other": {
+   "A": "<p>That is the transverse relation.</p>",
+   "B": "<p>The factor is inverted.</p>",
+   "C": "<p>A finite force can still change speed.</p>"
+  }
+ },
+ "MCQ-48": {
+  "answer": "B",
+  "page": 24,
+  "why": "<p>Only one gamma factor multiplies transverse acceleration.</p><p><b>Reasoning path.</b> Resolve acceleration relative to velocity. Name the frames and observation event; resolve parallel and transverse directions; apply the complete potential, tensor, or proper-time relation; then check dimensions, the low-speed limit, and an inverse boost. A component result is not credible until its source and detector descriptions are consistent.</p><p><b>Transfer check.</b> Apply to magnetic bending. Predict the direction and invariant outcome before calculating. If a field is transformed, also verify <i>E<sup>2</sup>-c<sup>2</sup>B<sup>2</sup></i> and <b><i>E</i></b> <i>·</i> <b><i>B</i></b>; if a force is involved, verify the power component and distinguish source velocity from test-particle velocity.</p>",
+  "other": {
+   "A": "<p>The factor is inverted.</p>",
+   "C": "<p>Energy units do not equal force.</p>",
+   "D": "<p>That is the longitudinal factor.</p>"
+  }
+ },
+ "MCQ-49": {
+  "answer": "B",
+  "page": 25,
+  "why": "<p>A rest frame exists locally and <i>dτ&gt;0</i>.</p><p><b>Reasoning path.</b> Classify the interval. Name the frames and observation event; resolve parallel and transverse directions; apply the complete potential, tensor, or proper-time relation; then check dimensions, the low-speed limit, and an inverse boost. A component result is not credible until its source and detector descriptions are consistent.</p><p><b>Transfer check.</b> Explain why photons need another parameter. Predict the direction and invariant outcome before calculating. If a field is transformed, also verify <i>E<sup>2</sup>-c<sup>2</sup>B<sup>2</sup></i> and <b><i>E</i></b> <i>·</i> <b><i>B</i></b>; if a force is involved, verify the power component and distinguish source velocity from test-particle velocity.</p>",
+  "other": {
+   "A": "<p>It cannot be a massive particle trajectory.</p>",
+   "C": "<p>Null worldlines have no proper time accumulation.</p>",
+   "D": "<p>Moving massive particles also accumulate proper time.</p>"
+  }
+ },
+ "MCQ-50": {
+  "answer": "D",
+  "page": 25,
+  "why": "<p>The covariant equation is a differential law, not a complete solution.</p><p><b>Reasoning path.</b> Separate law from solution data. Name the frames and observation event; resolve parallel and transverse directions; apply the complete potential, tensor, or proper-time relation; then check dimensions, the low-speed limit, and an inverse boost. A component result is not credible until its source and detector descriptions are consistent.</p><p><b>Transfer check.</b> Plan a numerical integration. Predict the direction and invariant outcome before calculating. If a field is transformed, also verify <i>E<sup>2</sup>-c<sup>2</sup>B<sup>2</sup></i> and <b><i>E</i></b> <i>·</i> <b><i>B</i></b>; if a force is involved, verify the power component and distinguish source velocity from test-particle velocity.</p>",
+  "other": {
+   "A": "<p>That removes the physical interaction.</p>",
+   "B": "<p>Initial position and momentum are necessary.</p>",
+   "C": "<p>No preferred frame is needed.</p>"
+  }
+ },
+ "FRQ-01": {
+  "page": 26,
+  "why": "<p><b>(a)</b> <i>A'<sup>μ</sup>=(q/(4πε<sub>0</sub>cr'),0,0,0)</i>.</p><p><b>(b)</b> <i>φ=γφ'</i>, <i>A<sub>x</sub>=vφ/c<sup>2</sup></i>, with transverse components zero for the stated convention.</p><p><b>(c)</b> <i>r'<sup>2</sup>=γ<sup>2</sup>(x-vt)<sup>2</sup>+y<sup>2</sup>+z<sup>2</sup></i>.</p><p><b>(d)</b> As <i>v→0</i>, <i>γ→1</i>, <i>φ</i> becomes Coulomb and <b><i>A</i></b> <i>→0</i>; <i>A/φ</i> has inverse-speed units.</p>",
+  "review": "<ul><li><b>Part (a), 3 points:</b> Award 1 point for naming the governing relation and frames, 1 point for correct algebra or geometry, and 1 point for interpretation, dimensions, or a limit. Expected substance: <i>A'<sup>μ</sup>=(q/(4πε<sub>0</sub>cr'),0,0,0)</i>.</li><li><b>Part (b), 3 points:</b> Award 1 point for naming the governing relation and frames, 1 point for correct algebra or geometry, and 1 point for interpretation, dimensions, or a limit. Expected substance: <i>φ=γφ'</i>, <i>A<sub>x</sub>=vφ/c<sup>2</sup></i>, with transverse components zero for the stated convention.</li><li><b>Part (c), 3 points:</b> Award 1 point for naming the governing relation and frames, 1 point for correct algebra or geometry, and 1 point for interpretation, dimensions, or a limit. Expected substance: <i>r'<sup>2</sup>=γ<sup>2</sup>(x-vt)<sup>2</sup>+y<sup>2</sup>+z<sup>2</sup></i>.</li><li><b>Part (d), 3 points:</b> Award 1 point for naming the governing relation and frames, 1 point for correct algebra or geometry, and 1 point for interpretation, dimensions, or a limit. Expected substance: As <i>v→0</i>, <i>γ→1</i>, <i>φ</i> becomes Coulomb and <b><i>A</i></b> <i>→0</i>; <i>A/φ</i> has inverse-speed units.</li></ul><p><b>Acceptable alternatives.</b> An opposite boost convention is valid if its arrow and vector-potential sign are consistent. Different metric or field-tensor conventions are acceptable only if the student states them and recovers the same measurable three-force and field invariants.</p><p><b>Common errors and why they fail.</b> Mixing events; applying gamma to transverse coordinates; treating phi as invariant. Also deduct for comparing different spacetime events, omitting a required vector-potential derivative, or using source velocity in place of test-particle velocity.</p><p><b>Extension.</b> Differentiate the result to obtain one field component. A strong extension should predict direction and invariant signs before calculation, then verify with an inverse boost, limiting case, or independent route.</p>"
+ },
+ "FRQ-02": {
+  "page": 27,
+  "why": "<p><b>(a)</b> The source event obeys <i>c(t-t<sub>r</sub>)=|</i> <b><i>x</i></b> <i>-</i> <b><i>x</i></b><i><sub>q</sub>(t<sub>r</sub>)|</i>.</p><p><b>(b)</b> A straight known trajectory algebraically relates retarded and present source positions, so retarded variables can be eliminated without changing causality.</p><p><b>(c)</b> Extend the retarded velocity uniformly from the retarded event to observation time; this constructed point need not equal the actual source position.</p><p><b>(d)</b> One assumes a four-potential, causal retarded boundary conditions, linear superposition, and dependence on retarded position and velocity.</p>",
+  "review": "<ul><li><b>Part (a), 3 points:</b> Award 1 point for naming the governing relation and frames, 1 point for correct algebra or geometry, and 1 point for interpretation, dimensions, or a limit. Expected substance: The source event obeys <i>c(t-t<sub>r</sub>)=|</i> <b><i>x</i></b> <i>-</i> <b><i>x</i></b><i><sub>q</sub>(t<sub>r</sub>)|</i>.</li><li><b>Part (b), 3 points:</b> Award 1 point for naming the governing relation and frames, 1 point for correct algebra or geometry, and 1 point for interpretation, dimensions, or a limit. Expected substance: A straight known trajectory algebraically relates retarded and present source positions, so retarded variables can be eliminated without changing causality.</li><li><b>Part (c), 3 points:</b> Award 1 point for naming the governing relation and frames, 1 point for correct algebra or geometry, and 1 point for interpretation, dimensions, or a limit. Expected substance: Extend the retarded velocity uniformly from the retarded event to observation time; this constructed point need not equal the actual source position.</li><li><b>Part (d), 3 points:</b> Award 1 point for naming the governing relation and frames, 1 point for correct algebra or geometry, and 1 point for interpretation, dimensions, or a limit. Expected substance: One assumes a four-potential, causal retarded boundary conditions, linear superposition, and dependence on retarded position and velocity.</li></ul><p><b>Acceptable alternatives.</b> A spacetime-diagram construction may replace algebra. Different metric or field-tensor conventions are acceptable only if the student states them and recovers the same measurable three-force and field invariants.</p><p><b>Common errors and why they fail.</b> Calling the projected point real; claiming instantaneous action; omitting hidden assumptions. Also deduct for comparing different spacetime events, omitting a required vector-potential derivative, or using source velocity in place of test-particle velocity.</p><p><b>Extension.</b> Describe how acceleration enters the differentiated fields. A strong extension should predict direction and invariant signs before calculation, then verify with an inverse boost, limiting case, or independent route.</p>"
+ },
+ "FRQ-03": {
+  "page": 27,
+  "why": "<p><b>(a)</b> Use <i>φ=qγ/[4πε<sub>0</sub>(γ<sup>2</sup>R<sub>∥</sub> <sup>2</sup>+R<sub>⊥</sub> <sup>2</sup>)<sup>1/2</sup>]</i> and <b><i>A</i></b> <i>=</i> <b><i>v</i></b> <i>φ/c<sup>2</sup></i>.</p><p><b>(b)</b> Transverse components arise from <i>-</i> ∇ <i><sub>⊥</sub> φ</i> because <b><i>A</i></b><i><sub>⊥</sub> =0</i>.</p><p><b>(c)</b> For the parallel component, <i>-∂<sub>∥</sub> φ</i> combines with <i>-∂<sub>t</sub></i> <b><i>A</i></b>; omitting the latter gives an extra wrong factor.</p><p><b>(d)</b> <b><i>E</i></b> <i>=q(1-β<sup>2</sup>)</i> <b><i>R</i></b> <i>/[4πε<sub>0</sub>(R<sub>∥</sub> <sup>2</sup>+(1-β<sup>2</sup>)R<sub>⊥</sub> <sup>2</sup>)<sup>3/2</sup>]</i>.</p>",
+  "review": "<ul><li><b>Part (a), 3 points:</b> Award 1 point for naming the governing relation and frames, 1 point for correct algebra or geometry, and 1 point for interpretation, dimensions, or a limit. Expected substance: Use <i>φ=qγ/[4πε<sub>0</sub>(γ<sup>2</sup>R<sub>∥</sub> <sup>2</sup>+R<sub>⊥</sub> <sup>2</sup>)<sup>1/2</sup>]</i> and <b><i>A</i></b> <i>=</i> <b><i>v</i></b> <i>φ/c<sup>2</sup></i>.</li><li><b>Part (b), 3 points:</b> Award 1 point for naming the governing relation and frames, 1 point for correct algebra or geometry, and 1 point for interpretation, dimensions, or a limit. Expected substance: Transverse components arise from <i>-</i> ∇ <i><sub>⊥</sub> φ</i> because <b><i>A</i></b><i><sub>⊥</sub> =0</i>.</li><li><b>Part (c), 3 points:</b> Award 1 point for naming the governing relation and frames, 1 point for correct algebra or geometry, and 1 point for interpretation, dimensions, or a limit. Expected substance: For the parallel component, <i>-∂<sub>∥</sub> φ</i> combines with <i>-∂<sub>t</sub></i> <b><i>A</i></b>; omitting the latter gives an extra wrong factor.</li><li><b>Part (d), 3 points:</b> Award 1 point for naming the governing relation and frames, 1 point for correct algebra or geometry, and 1 point for interpretation, dimensions, or a limit. Expected substance: <b><i>E</i></b> <i>=q(1-β<sup>2</sup>)</i> <b><i>R</i></b> <i>/[4πε<sub>0</sub>(R<sub>p</sub>arallel to <sup>2</sup>+(1-β<sup>2</sup>)R<sub>⊥</sub> <sup>2</sup>)<sup>3/2</sup>]</i>.</li></ul><p><b>Acceptable alternatives.</b> A direct tensor transformation of the Coulomb field is accepted. Different metric or field-tensor conventions are acceptable only if the student states them and recovers the same measurable three-force and field invariants.</p><p><b>Common errors and why they fail.</b> Dropping vector-potential time derivative; using retarded displacement in the present-position formula. Also deduct for comparing different spacetime events, omitting a required vector-potential derivative, or using source velocity in place of test-particle velocity.</p><p><b>Extension.</b> Recover the angular magnitude formula. A strong extension should predict direction and invariant signs before calculation, then verify with an inverse boost, limiting case, or independent route.</p>"
+ },
+ "FRQ-04": {
+  "page": 28,
+  "why": "<p><b>(a)</b> <i>E<sub>axis</sub>=E<sub>C</sub>(1-β<sup>2</sup>)=E<sub>C</sub>/γ<sup>2</sup></i>.</p><p><b>(b)</b> <i>E<sub>side</sub>=γ E<sub>C</sub></i>.</p><p><b>(c)</b> At <i>0.8c</i>, the factors are <i>0.36</i> and <i>5/3</i>, respectively.</p><p><b>(d)</b> Gauss's law fixes total flux; angular enhancement is balanced by suppression.</p>",
+  "review": "<ul><li><b>Part (a), 3 points:</b> Award 1 point for naming the governing relation and frames, 1 point for correct algebra or geometry, and 1 point for interpretation, dimensions, or a limit. Expected substance: <i>E<sub>axis</sub>=E<sub>C</sub>(1-β<sup>2</sup>)=E<sub>C</sub>/γ<sup>2</sup></i>.</li><li><b>Part (b), 3 points:</b> Award 1 point for naming the governing relation and frames, 1 point for correct algebra or geometry, and 1 point for interpretation, dimensions, or a limit. Expected substance: <i>E<sub>side</sub>=γ E<sub>C</sub></i>.</li><li><b>Part (c), 3 points:</b> Award 1 point for naming the governing relation and frames, 1 point for correct algebra or geometry, and 1 point for interpretation, dimensions, or a limit. Expected substance: At <i>0.8c</i>, the factors are <i>0.36</i> and <i>5/3</i>, respectively.</li><li><b>Part (d), 3 points:</b> Award 1 point for naming the governing relation and frames, 1 point for correct algebra or geometry, and 1 point for interpretation, dimensions, or a limit. Expected substance: Gauss's law fixes total flux; angular enhancement is balanced by suppression.</li></ul><p><b>Acceptable alternatives.</b> A field-line density argument is acceptable if tied to Gauss's law. Different metric or field-tensor conventions are acceptable only if the student states them and recovers the same measurable three-force and field invariants.</p><p><b>Common errors and why they fail.</b> Reversing enhancement factors; claiming total flux gains gamma. Also deduct for comparing different spacetime events, omitting a required vector-potential derivative, or using source velocity in place of test-particle velocity.</p><p><b>Extension.</b> Estimate the angular width of the ultrarelativistic pancake. A strong extension should predict direction and invariant signs before calculation, then verify with an inverse boost, limiting case, or independent route.</p>"
+ },
+ "FRQ-05": {
+  "page": 29,
+  "why": "<p><b>(a)</b> With constant <b><i>v</i></b>, ∇ <i>×(</i> <b><i>v</i></b> <i>φ/c<sup>2</sup>)=</i> ∇ <i>φ×</i> <b><i>v</i></b> <i>/c<sup>2</sup>=</i> <b><i>v</i></b> <i>×</i> <b><i>E</i></b> <i>/c<sup>2</sup></i> after the field relation is used.</p><p><b>(b)</b> The required relation is <b><i>B</i></b> <i>=</i> <b><i>v</i></b> <i>×</i> <b><i>E</i></b> <i>/c<sup>2</sup></i>.</p><p><b>(c)</b> Use the right-hand rule; the field circles the motion axis and vanishes on it.</p><p><b>(d)</b> Replace <b><i>E</i></b> by Coulomb to recover the leading moving-charge or current field.</p>",
+  "review": "<ul><li><b>Part (a), 3 points:</b> Award 1 point for naming the governing relation and frames, 1 point for correct algebra or geometry, and 1 point for interpretation, dimensions, or a limit. Expected substance: With constant <b><i>v</i></b>, ∇ <i>×(</i> <b><i>v</i></b> <i>φ/c<sup>2</sup>)=</i> ∇ <i>φ×</i> <b><i>v</i></b> <i>/c<sup>2</sup>=</i> <b><i>v</i></b> <i>×</i> <b><i>E</i></b> <i>/c<sup>2</sup></i> after the field relation is used.</li><li><b>Part (b), 3 points:</b> Award 1 point for naming the governing relation and frames, 1 point for correct algebra or geometry, and 1 point for interpretation, dimensions, or a limit. Expected substance: The required relation is <b><i>B</i></b> <i>=</i> <b><i>v</i></b> <i>×</i> <b><i>E</i></b> <i>/c<sup>2</sup></i>.</li><li><b>Part (c), 3 points:</b> Award 1 point for naming the governing relation and frames, 1 point for correct algebra or geometry, and 1 point for interpretation, dimensions, or a limit. Expected substance: Use the right-hand rule; the field circles the motion axis and vanishes on it.</li><li><b>Part (d), 3 points:</b> Award 1 point for naming the governing relation and frames, 1 point for correct algebra or geometry, and 1 point for interpretation, dimensions, or a limit. Expected substance: Replace <b><i>E</i></b> by Coulomb to recover the leading moving-charge or current field.</li></ul><p><b>Acceptable alternatives.</b> Component curl calculation is accepted. Different metric or field-tensor conventions are acceptable only if the student states them and recovers the same measurable three-force and field invariants.</p><p><b>Common errors and why they fail.</b> Missing <i>c<sup>−2</sup></i>; reversing cross-product order; applying the formula to arbitrary fields. Also deduct for comparing different spacetime events, omitting a required vector-potential derivative, or using source velocity in place of test-particle velocity.</p><p><b>Extension.</b> Superpose many charges to obtain a wire current. A strong extension should predict direction and invariant signs before calculation, then verify with an inverse boost, limiting case, or independent route.</p>"
+ },
+ "FRQ-06": {
+  "page": 30,
+  "why": "<p><b>(a)</b> Choose noncollinear velocities so one particle has an extra magnetic force at the chosen lab time.</p><p><b>(b)</b> Relativistic equal-time particle forces need not form an isolated Newtonian pair.</p><p><b>(c)</b> The electromagnetic field stores and transports momentum.</p><p><b>(d)</b> Integrate matter force density <i>ρ</i> <b><i>E</i></b> <i>+</i> <b><i>J</i></b> <i>×</i> <b><i>B</i></b> and compare it with field-momentum change plus stress flux.</p>",
+  "review": "<ul><li><b>Part (a), 3 points:</b> Award 1 point for naming the governing relation and frames, 1 point for correct algebra or geometry, and 1 point for interpretation, dimensions, or a limit. Expected substance: Choose noncollinear velocities so one particle has an extra magnetic force at the chosen lab time.</li><li><b>Part (b), 3 points:</b> Award 1 point for naming the governing relation and frames, 1 point for correct algebra or geometry, and 1 point for interpretation, dimensions, or a limit. Expected substance: Relativistic equal-time particle forces need not form an isolated Newtonian pair.</li><li><b>Part (c), 3 points:</b> Award 1 point for naming the governing relation and frames, 1 point for correct algebra or geometry, and 1 point for interpretation, dimensions, or a limit. Expected substance: The electromagnetic field stores and transports momentum.</li><li><b>Part (d), 3 points:</b> Award 1 point for naming the governing relation and frames, 1 point for correct algebra or geometry, and 1 point for interpretation, dimensions, or a limit. Expected substance: Integrate matter force density <i>ρ</i> <b><i>E</i></b> <i>+</i> <b><i>J</i></b> <i>×</i> <b><i>B</i></b> and compare it with field-momentum change plus stress flux.</li></ul><p><b>Acceptable alternatives.</b> A qualitative spacetime argument is acceptable. Different metric or field-tensor conventions are acceptable only if the student states them and recovers the same measurable three-force and field invariants.</p><p><b>Common errors and why they fail.</b> Claiming total momentum failure; assuming magnetic forces are pairwise central. Also deduct for comparing different spacetime events, omitting a required vector-potential derivative, or using source velocity in place of test-particle velocity.</p><p><b>Extension.</b> Preview the Maxwell stress tensor. A strong extension should predict direction and invariant signs before calculation, then verify with an inverse boost, limiting case, or independent route.</p>"
+ },
+ "FRQ-07": {
+  "page": 30,
+  "why": "<p><b>(a)</b> Project each field along and perpendicular to frame velocity <b><i>v</i></b>.</p><p><b>(b)</b> <b><i>E</i></b> <i>'<sub>∥</sub> =</i> <b><i>E</i></b><i><sub>∥</sub></i>, <b><i>B</i></b> <i>'<sub>∥</sub> =</i> <b><i>B</i></b><i><sub>∥</sub></i>.</p><p><b>(c)</b> <b><i>E</i></b> <i>'<sub>⊥</sub> =γ(</i> <b><i>E</i></b> <i>+</i> <b><i>v</i></b> <i>×</i> <b><i>B</i></b> <i>)<sub>⊥</sub></i>, <b><i>B</i></b> <i>'<sub>⊥</sub> =γ(</i> <b><i>B</i></b> <i>-</i> <b><i>v</i></b> <i>×</i> <b><i>E</i></b> <i>/c<sup>2</sup>)<sub>⊥</sub></i>.</p><p><b>(d)</b> Apply the inverse boost and verify both field invariants.</p>",
+  "review": "<ul><li><b>Part (a), 3 points:</b> Award 1 point for naming the governing relation and frames, 1 point for correct algebra or geometry, and 1 point for interpretation, dimensions, or a limit. Expected substance: Project each field along and perpendicular to frame velocity <b><i>v</i></b>.</li><li><b>Part (b), 3 points:</b> Award 1 point for naming the governing relation and frames, 1 point for correct algebra or geometry, and 1 point for interpretation, dimensions, or a limit. Expected substance: <b><i>E</i></b> <i>'<sub>∥</sub> =</i> <b><i>E</i></b><i><sub>∥</sub></i>, <b><i>B</i></b> <i>'<sub>∥</sub> =</i> <b><i>B</i></b><i><sub>∥</sub></i>.</li><li><b>Part (c), 3 points:</b> Award 1 point for naming the governing relation and frames, 1 point for correct algebra or geometry, and 1 point for interpretation, dimensions, or a limit. Expected substance: <b><i>E</i></b> <i>'<sub>⊥</sub> =γ(</i> <b><i>E</i></b> <i>+</i> <b><i>v</i></b> <i>×</i> <b><i>B</i></b> <i>)<sub>⊥</sub></i>, <b><i>B</i></b> <i>'<sub>⊥</sub> =γ(</i> <b><i>B</i></b> <i>-</i> <b><i>v</i></b> <i>×</i> <b><i>E</i></b> <i>/c<sup>2</sup>)<sub>⊥</sub></i>.</li><li><b>Part (d), 3 points:</b> Award 1 point for naming the governing relation and frames, 1 point for correct algebra or geometry, and 1 point for interpretation, dimensions, or a limit. Expected substance: Apply the inverse boost and verify both field invariants.</li></ul><p><b>Acceptable alternatives.</b> Full vector transformation formulas are accepted. Different metric or field-tensor conventions are acceptable only if the student states them and recovers the same measurable three-force and field invariants.</p><p><b>Common errors and why they fail.</b> Undefined boost direction; applying gamma to parallel fields; missing electric-magnetic mixing. Also deduct for comparing different spacetime events, omitting a required vector-potential derivative, or using source velocity in place of test-particle velocity.</p><p><b>Extension.</b> Derive one pair from the tensor matrix. A strong extension should predict direction and invariant signs before calculation, then verify with an inverse boost, limiting case, or independent route.</p>"
+ },
+ "FRQ-08": {
+  "page": 31,
+  "why": "<p><b>(a)</b> Take <b><i>v</i></b> <i>=vx̂</i>, <b><i>E</i></b> <i>=E<sub>0</sub>ŷ</i>, <b><i>B</i></b> <i>=0</i>.</p><p><b>(b)</b> <b><i>E</i></b> <i>'=γ E<sub>0</sub>ŷ</i>, <b><i>B</i></b> <i>'=-γ vE<sub>0</sub>ẑ/c<sup>2</sup></i>.</p><p><b>(c)</b> <i>E'<sup>2</sup>-c<sup>2</sup>B'<sup>2</sup>=E<sub>0</sub><sup>2</sup></i> and <b><i>E</i></b> <i>'·</i> <b><i>B</i></b> <i>'=0</i>.</p><p><b>(d)</b> The moving observer sees transformed charge density and current, so the same field tensor has a magnetic part.</p>",
+  "review": "<ul><li><b>Part (a), 3 points:</b> Award 1 point for naming the governing relation and frames, 1 point for correct algebra or geometry, and 1 point for interpretation, dimensions, or a limit. Expected substance: Take <b><i>v</i></b> <i>=vx̂</i>, <b><i>E</i></b> <i>=E<sub>0</sub>ŷ</i>, <b><i>B</i></b> <i>=0</i>.</li><li><b>Part (b), 3 points:</b> Award 1 point for naming the governing relation and frames, 1 point for correct algebra or geometry, and 1 point for interpretation, dimensions, or a limit. Expected substance: <b><i>E</i></b> <i>'=γ E<sub>0</sub>ŷ</i>, <b><i>B</i></b> <i>'=-γ vE<sub>0</sub>ẑ/c<sup>2</sup></i>.</li><li><b>Part (c), 3 points:</b> Award 1 point for naming the governing relation and frames, 1 point for correct algebra or geometry, and 1 point for interpretation, dimensions, or a limit. Expected substance: <i>E'<sup>2</sup>-c<sup>2</sup>B'<sup>2</sup>=E<sub>0</sub><sup>2</sup></i> and <b><i>E</i></b> <i>'·</i> <b><i>B</i></b> <i>'=0</i>.</li><li><b>Part (d), 3 points:</b> Award 1 point for naming the governing relation and frames, 1 point for correct algebra or geometry, and 1 point for interpretation, dimensions, or a limit. Expected substance: The moving observer sees transformed charge density and current, so the same field tensor has a magnetic part.</li></ul><p><b>Acceptable alternatives.</b> Any orthogonal axes are acceptable. Different metric or field-tensor conventions are acceptable only if the student states them and recovers the same measurable three-force and field invariants.</p><p><b>Common errors and why they fail.</b> Wrong cross-product sign; omitting gamma; treating magnetism as newly created substance. Also deduct for comparing different spacetime events, omitting a required vector-potential derivative, or using source velocity in place of test-particle velocity.</p><p><b>Extension.</b> Apply the inverse boost explicitly. A strong extension should predict direction and invariant signs before calculation, then verify with an inverse boost, limiting case, or independent route.</p>"
+ },
+ "FRQ-09": {
+  "page": 32,
+  "why": "<p><b>(a)</b> Take <b><i>v</i></b> <i>=vx̂</i>, <b><i>B</i></b> <i>=B<sub>0</sub>ẑ</i>, <b><i>E</i></b> <i>=0</i>.</p><p><b>(b)</b> <b><i>B</i></b> <i>'=γ B<sub>0</sub>ẑ</i>, <b><i>E</i></b> <i>'=-γ vB<sub>0</sub>ŷ</i>.</p><p><b>(c)</b> <i>E'<sup>2</sup>-c<sup>2</sup>B'<sup>2</sup>=-c<sup>2</sup>B<sub>0</sub><sup>2</sup></i>.</p><p><b>(d)</b> For small <i>v/c</i>, <b><i>E</i></b> <i>'≈</i> <b><i>v</i></b> <i>×</i> <b><i>B</i></b>.</p>",
+  "review": "<ul><li><b>Part (a), 3 points:</b> Award 1 point for naming the governing relation and frames, 1 point for correct algebra or geometry, and 1 point for interpretation, dimensions, or a limit. Expected substance: Take <b><i>v</i></b> <i>=vx̂</i>, <b><i>B</i></b> <i>=B<sub>0</sub>ẑ</i>, <b><i>E</i></b> <i>=0</i>.</li><li><b>Part (b), 3 points:</b> Award 1 point for naming the governing relation and frames, 1 point for correct algebra or geometry, and 1 point for interpretation, dimensions, or a limit. Expected substance: <b><i>B</i></b> <i>'=γ B<sub>0</sub>ẑ</i>, <b><i>E</i></b> <i>'=-γ vB<sub>0</sub>ŷ</i>.</li><li><b>Part (c), 3 points:</b> Award 1 point for naming the governing relation and frames, 1 point for correct algebra or geometry, and 1 point for interpretation, dimensions, or a limit. Expected substance: <i>E'<sup>2</sup>-c<sup>2</sup>B'<sup>2</sup>=-c<sup>2</sup>B<sub>0</sub><sup>2</sup></i>.</li><li><b>Part (d), 3 points:</b> Award 1 point for naming the governing relation and frames, 1 point for correct algebra or geometry, and 1 point for interpretation, dimensions, or a limit. Expected substance: For small <i>v/c</i>, <b><i>E</i></b> <i>'≈</i> <b><i>v</i></b> <i>×</i> <b><i>B</i></b>.</li></ul><p><b>Acceptable alternatives.</b> Sign follows the declared frame convention. Different metric or field-tensor conventions are acceptable only if the student states them and recovers the same measurable three-force and field invariants.</p><p><b>Common errors and why they fail.</b> Using <i>c<sup>−2</sup></i> in the electric mixing term; losing vector direction. Also deduct for comparing different spacetime events, omitting a required vector-potential derivative, or using source velocity in place of test-particle velocity.</p><p><b>Extension.</b> Connect to a moving conductor's emf. A strong extension should predict direction and invariant signs before calculation, then verify with an inverse boost, limiting case, or independent route.</p>"
+ },
+ "FRQ-10": {
+  "page": 33,
+  "why": "<p><b>(a)</b> <i>F<sup>μν</sup>=∂<sup>μ</sup> A<sup>ν</sup>-∂<sup>ν</sup> A<sup>μ</sup></i>.</p><p><b>(b)</b> Exchange indices to obtain a minus sign; six independent index pairs remain.</p><p><b>(c)</b> Time-space pairs encode electric field and space-space pairs encode magnetic field, with declared signs and <i>c</i> factors.</p><p><b>(d)</b> <i>F'<sup>μν</sup>=Λ<sup>μ</sup><sub>α</sub>Λ<sup>ν</sup><sub>β</sub> F<sup>αβ</sup></i>.</p>",
+  "review": "<ul><li><b>Part (a), 3 points:</b> Award 1 point for naming the governing relation and frames, 1 point for correct algebra or geometry, and 1 point for interpretation, dimensions, or a limit. Expected substance: <i>F<sup>μν</sup>=∂<sup>μ</sup> A<sup>ν</sup>-∂<sup>ν</sup> A<sup>μ</sup></i>.</li><li><b>Part (b), 3 points:</b> Award 1 point for naming the governing relation and frames, 1 point for correct algebra or geometry, and 1 point for interpretation, dimensions, or a limit. Expected substance: Exchange indices to obtain a minus sign; six independent index pairs remain.</li><li><b>Part (c), 3 points:</b> Award 1 point for naming the governing relation and frames, 1 point for correct algebra or geometry, and 1 point for interpretation, dimensions, or a limit. Expected substance: Time-space pairs encode electric field and space-space pairs encode magnetic field, with declared signs and <i>c</i> factors.</li><li><b>Part (d), 3 points:</b> Award 1 point for naming the governing relation and frames, 1 point for correct algebra or geometry, and 1 point for interpretation, dimensions, or a limit. Expected substance: <i>F'<sup>μν</sup>=Λ<sup>μ</sup><sub>α</sub>Λ<sup>ν</sup><sub>β</sub> F<sup>αβ</sup></i>.</li></ul><p><b>Acceptable alternatives.</b> Covariant-index or differential-form notation is accepted. Different metric or field-tensor conventions are acceptable only if the student states them and recovers the same measurable three-force and field invariants.</p><p><b>Common errors and why they fail.</b> Calling it a four-vector; counting sixteen independent entries; mixing conventions. Also deduct for comparing different spacetime events, omitting a required vector-potential derivative, or using source velocity in place of test-particle velocity.</p><p><b>Extension.</b> Write the explicit matrix in one convention. A strong extension should predict direction and invariant signs before calculation, then verify with an inverse boost, limiting case, or independent route.</p>"
+ },
+ "FRQ-11": {
+  "page": 33,
+  "why": "<p><b>(a)</b> <i>I<sub>1</sub>=E<sup>2</sup>-c<sup>2</sup>B<sup>2</sup></i>, <i>I<sub>2</sub>=</i> <b><i>E</i></b> <i>·</i> <b><i>B</i></b>.</p><p><b>(b)</b> If <i>I<sub>2</sub>=0</i>, <i>I<sub>1</sub>&gt;0</i>, a frame with <b><i>B</i></b> <i>'=0</i> may exist.</p><p><b>(c)</b> If <i>I<sub>2</sub>=0</i>, <i>I<sub>1</sub>&lt;0</i>, a frame with <b><i>E</i></b> <i>'=0</i> may exist.</p><p><b>(d)</b> If <i>I<sub>2</sub>≠0</i>, neither field can vanish because that would set the invariant dot product to zero.</p>",
+  "review": "<ul><li><b>Part (a), 3 points:</b> Award 1 point for naming the governing relation and frames, 1 point for correct algebra or geometry, and 1 point for interpretation, dimensions, or a limit. Expected substance: <i>I<sub>1</sub>=E<sup>2</sup>-c<sup>2</sup>B<sup>2</sup></i>, <i>I<sub>2</sub>=</i> <b><i>E</i></b> <i>·</i> <b><i>B</i></b>.</li><li><b>Part (b), 3 points:</b> Award 1 point for naming the governing relation and frames, 1 point for correct algebra or geometry, and 1 point for interpretation, dimensions, or a limit. Expected substance: If <i>I<sub>2</sub>=0</i>, <i>I<sub>1</sub>&gt;0</i>, a frame with <b><i>B</i></b> <i>'=0</i> may exist.</li><li><b>Part (c), 3 points:</b> Award 1 point for naming the governing relation and frames, 1 point for correct algebra or geometry, and 1 point for interpretation, dimensions, or a limit. Expected substance: If <i>I<sub>2</sub>=0</i>, <i>I<sub>1</sub>&lt;0</i>, a frame with <b><i>E</i></b> <i>'=0</i> may exist.</li><li><b>Part (d), 3 points:</b> Award 1 point for naming the governing relation and frames, 1 point for correct algebra or geometry, and 1 point for interpretation, dimensions, or a limit. Expected substance: If <i>I<sub>2</sub>≠0</i>, neither field can vanish because that would set the invariant dot product to zero.</li></ul><p><b>Acceptable alternatives.</b> Equivalent normalized invariants receive full credit. Different metric or field-tensor conventions are acceptable only if the student states them and recovers the same measurable three-force and field invariants.</p><p><b>Common errors and why they fail.</b> Using energy density as invariant; claiming conditions guarantee both fields vanish. Also deduct for comparing different spacetime events, omitting a required vector-potential derivative, or using source velocity in place of test-particle velocity.</p><p><b>Extension.</b> Solve for the pure-field boost velocity. A strong extension should predict direction and invariant signs before calculation, then verify with an inverse boost, limiting case, or independent route.</p>"
+ },
+ "FRQ-12": {
+  "page": 34,
+  "why": "<p><b>(a)</b> <b><i>E</i></b> <i>perpendicular to</i> <b><i>B</i></b> <i>perpendicular to</i> <b><i>k</i></b>, <i>E=cB</i>.</p><p><b>(b)</b> Both <i>E<sup>2</sup>-c<sup>2</sup>B<sup>2</sup></i> and <b><i>E</i></b> <i>·</i> <b><i>B</i></b> vanish.</p><p><b>(c)</b> A frame removing one nonzero field would contradict the invariants; reaching wave speed would require <i>v=c</i>.</p><p><b>(d)</b> Frequency and amplitudes Doppler shift while <i>E'=cB'</i> and propagation at <i>c</i> remain.</p>",
+  "review": "<ul><li><b>Part (a), 3 points:</b> Award 1 point for naming the governing relation and frames, 1 point for correct algebra or geometry, and 1 point for interpretation, dimensions, or a limit. Expected substance: <b><i>E</i></b> <i>perpendicular to</i> <b><i>B</i></b> <i>perpendicular to</i> <b><i>k</i></b>, <i>E=cB</i>.</li><li><b>Part (b), 3 points:</b> Award 1 point for naming the governing relation and frames, 1 point for correct algebra or geometry, and 1 point for interpretation, dimensions, or a limit. Expected substance: Both <i>E<sup>2</sup>-c<sup>2</sup>B<sup>2</sup></i> and <b><i>E</i></b> <i>·</i> <b><i>B</i></b> vanish.</li><li><b>Part (c), 3 points:</b> Award 1 point for naming the governing relation and frames, 1 point for correct algebra or geometry, and 1 point for interpretation, dimensions, or a limit. Expected substance: A frame removing one nonzero field would contradict the invariants; reaching wave speed would require <i>v=c</i>.</li><li><b>Part (d), 3 points:</b> Award 1 point for naming the governing relation and frames, 1 point for correct algebra or geometry, and 1 point for interpretation, dimensions, or a limit. Expected substance: Frequency and amplitudes Doppler shift while <i>E'=cB'</i> and propagation at <i>c</i> remain.</li></ul><p><b>Acceptable alternatives.</b> A field-tensor null classification is accepted. Different metric or field-tensor conventions are acceptable only if the student states them and recovers the same measurable three-force and field invariants.</p><p><b>Common errors and why they fail.</b> Calling zero invariants zero field; proposing a photon rest frame. Also deduct for comparing different spacetime events, omitting a required vector-potential derivative, or using source velocity in place of test-particle velocity.</p><p><b>Extension.</b> Relate amplitude shift to frequency shift. A strong extension should predict direction and invariant signs before calculation, then verify with an inverse boost, limiting case, or independent route.</p>"
+ },
+ "FRQ-13": {
+  "page": 35,
+  "why": "<p><b>(a)</b> <i>dτ<sup>2</sup>=dt<sup>2</sup>-d</i> <b><i>x</i></b> <i><sup>2</sup>/c<sup>2</sup>=dt<sup>2</sup>(1-u<sup>2</sup>/c<sup>2</sup>)</i>.</p><p><b>(b)</b> <i>d/dτ=γ<sub>u</sub> d/dt</i>.</p><p><b>(c)</b> <i>K<sup>μ</sup>=γ<sub>u</sub>(</i> <b><i>F</i></b> <i>·</i> <b><i>u</i></b> <i>/c,</i> <b><i>F</i></b> <i>)</i>.</p><p><b>(d)</b> At <i>u=0</i>, <i>γ<sub>u</sub>=1</i>, power vanishes instantaneously, and spatial four-force equals three-force.</p>",
+  "review": "<ul><li><b>Part (a), 3 points:</b> Award 1 point for naming the governing relation and frames, 1 point for correct algebra or geometry, and 1 point for interpretation, dimensions, or a limit. Expected substance: <i>dτ<sup>2</sup>=dt<sup>2</sup>-d</i> <b><i>x</i></b> <i><sup>2</sup>/c<sup>2</sup>=dt<sup>2</sup>(1-u<sup>2</sup>/c<sup>2</sup>)</i>.</li><li><b>Part (b), 3 points:</b> Award 1 point for naming the governing relation and frames, 1 point for correct algebra or geometry, and 1 point for interpretation, dimensions, or a limit. Expected substance: <i>d/dτ=γ<sub>u</sub> d/dt</i>.</li><li><b>Part (c), 3 points:</b> Award 1 point for naming the governing relation and frames, 1 point for correct algebra or geometry, and 1 point for interpretation, dimensions, or a limit. Expected substance: <i>K<sup>μ</sup>=γ<sub>u</sub>(</i> <b><i>F</i></b> <i>·</i> <b><i>u</i></b> <i>/c,</i> <b><i>F</i></b> <i>)</i>.</li><li><b>Part (d), 3 points:</b> Award 1 point for naming the governing relation and frames, 1 point for correct algebra or geometry, and 1 point for interpretation, dimensions, or a limit. Expected substance: At <i>u=0</i>, <i>γ<sub>u</sub>=1</i>, power vanishes instantaneously, and spatial four-force equals three-force.</li></ul><p><b>Acceptable alternatives.</b> The lecture's <i>s</i> notation is accepted when identified as proper time. Different metric or field-tensor conventions are acceptable only if the student states them and recovers the same measurable three-force and field invariants.</p><p><b>Common errors and why they fail.</b> Using frame velocity instead of particle velocity; inverting gamma. Also deduct for comparing different spacetime events, omitting a required vector-potential derivative, or using source velocity in place of test-particle velocity.</p><p><b>Extension.</b> Compute for <i>u=0.8c</i>. A strong extension should predict direction and invariant signs before calculation, then verify with an inverse boost, limiting case, or independent route.</p>"
+ },
+ "FRQ-14": {
+  "page": 35,
+  "why": "<p><b>(a)</b> <i>K<sup>μ</sup>=qF<sup>μν</sup>U<sub>ν</sub></i>.</p><p><b>(b)</b> Expansion yields <i>d</i> <b><i>p</i></b> <i>/dt=q(</i> <b><i>E</i></b> <i>+</i> <b><i>u</i></b> <i>×</i> <b><i>B</i></b> <i>)</i>.</p><p><b>(c)</b> The time component gives <i>dE/dt=q</i> <b><i>E</i></b> <i>·</i> <b><i>u</i></b>.</p><p><b>(d)</b> <i>U<sub>μ</sub> K<sup>μ</sup>=qU<sub>μ</sub> F<sup>μν</sup>U<sub>ν</sub>=0</i> by antisymmetry.</p>",
+  "review": "<ul><li><b>Part (a), 3 points:</b> Award 1 point for naming the governing relation and frames, 1 point for correct algebra or geometry, and 1 point for interpretation, dimensions, or a limit. Expected substance: <i>K<sup>μ</sup>=qF<sup>μν</sup>U<sub>ν</sub></i>.</li><li><b>Part (b), 3 points:</b> Award 1 point for naming the governing relation and frames, 1 point for correct algebra or geometry, and 1 point for interpretation, dimensions, or a limit. Expected substance: Expansion yields <i>d</i> <b><i>p</i></b> <i>/dt=q(</i> <b><i>E</i></b> <i>+</i> <b><i>u</i></b> <i>×</i> <b><i>B</i></b> <i>)</i>.</li><li><b>Part (c), 3 points:</b> Award 1 point for naming the governing relation and frames, 1 point for correct algebra or geometry, and 1 point for interpretation, dimensions, or a limit. Expected substance: The time component gives <i>dE/dt=q</i> <b><i>E</i></b> <i>·</i> <b><i>u</i></b>.</li><li><b>Part (d), 3 points:</b> Award 1 point for naming the governing relation and frames, 1 point for correct algebra or geometry, and 1 point for interpretation, dimensions, or a limit. Expected substance: <i>U<sub>μ</sub> K<sup>μ</sup>=qU<sub>μ</sub> F<sup>μν</sup>U<sub>ν</sub>=0</i> by antisymmetry.</li></ul><p><b>Acceptable alternatives.</b> Any consistent tensor-sign convention is accepted. Different metric or field-tensor conventions are acceptable only if the student states them and recovers the same measurable three-force and field invariants.</p><p><b>Common errors and why they fail.</b> Leaving an index unmatched; confusing source and particle velocity; claiming magnetic work. Also deduct for comparing different spacetime events, omitting a required vector-potential derivative, or using source velocity in place of test-particle velocity.</p><p><b>Extension.</b> Show rest mass remains constant. A strong extension should predict direction and invariant signs before calculation, then verify with an inverse boost, limiting case, or independent route.</p>"
+ },
+ "FRQ-15": {
+  "page": 36,
+  "why": "<p><b>(a)</b> For collinear motion, <i>d(γ<sub>u</sub>m u)/dt=γ<sub>u</sub><sup>3</sup>ma<sub>∥</sub></i>.</p><p><b>(b)</b> <i>F<sub>∥</sub> =γ<sub>u</sub><sup>3</sup>ma<sub>∥</sub></i>.</p><p><b>(c)</b> For fixed force, speed changes ever more slowly as <i>u→ c</i>.</p><p><b>(d)</b> Power is <i>F<sub>∥</sub> u=d(γ<sub>u</sub>mc<sup>2</sup>)/dt</i>, providing an independent check.</p>",
+  "review": "<ul><li><b>Part (a), 3 points:</b> Award 1 point for naming the governing relation and frames, 1 point for correct algebra or geometry, and 1 point for interpretation, dimensions, or a limit. Expected substance: For collinear motion, <i>d(γ<sub>u</sub>m u)/dt=γ<sub>u</sub><sup>3</sup>ma<sub>∥</sub></i>.</li><li><b>Part (b), 3 points:</b> Award 1 point for naming the governing relation and frames, 1 point for correct algebra or geometry, and 1 point for interpretation, dimensions, or a limit. Expected substance: <i>F<sub>∥</sub> =γ<sub>u</sub><sup>3</sup>ma<sub>∥</sub></i>.</li><li><b>Part (c), 3 points:</b> Award 1 point for naming the governing relation and frames, 1 point for correct algebra or geometry, and 1 point for interpretation, dimensions, or a limit. Expected substance: For fixed force, speed changes ever more slowly as <i>u→ c</i>.</li><li><b>Part (d), 3 points:</b> Award 1 point for naming the governing relation and frames, 1 point for correct algebra or geometry, and 1 point for interpretation, dimensions, or a limit. Expected substance: Power is <i>F<sub>∥</sub> u=d(γ<sub>u</sub>mc<sup>2</sup>)/dt</i>, providing an independent check.</li></ul><p><b>Acceptable alternatives.</b> An energy-first derivation is accepted. Different metric or field-tensor conventions are acceptable only if the student states them and recovers the same measurable three-force and field invariants.</p><p><b>Common errors and why they fail.</b> Using transverse gamma factor; saying acceleration is exactly zero below <i>c</i>. Also deduct for comparing different spacetime events, omitting a required vector-potential derivative, or using source velocity in place of test-particle velocity.</p><p><b>Extension.</b> Solve constant-force motion using momentum. A strong extension should predict direction and invariant signs before calculation, then verify with an inverse boost, limiting case, or independent route.</p>"
+ },
+ "FRQ-16": {
+  "page": 37,
+  "why": "<p><b>(a)</b> For <b><i>u</i></b> <i>perpendicular to</i> <b><i>B</i></b>, <b><i>F</i></b> <i>=q</i> <b><i>u</i></b> <i>×</i> <b><i>B</i></b>.</p><p><b>(b)</b> <b><i>F</i></b> <i>·</i> <b><i>u</i></b> <i>=0</i>, so <i>γ<sub>u</sub></i> is constant.</p><p><b>(c)</b> <i>F<sub>⊥</sub> =γ<sub>u</sub> m a<sub>⊥</sub></i>.</p><p><b>(d)</b> Equating momentum-direction change gives <i>r=p/(|q|B)=γ<sub>u</sub> m u/(|q|B)</i>.</p>",
+  "review": "<ul><li><b>Part (a), 3 points:</b> Award 1 point for naming the governing relation and frames, 1 point for correct algebra or geometry, and 1 point for interpretation, dimensions, or a limit. Expected substance: For <b><i>u</i></b> <i>perpendicular to</i> <b><i>B</i></b>, <b><i>F</i></b> <i>=q</i> <b><i>u</i></b> <i>×</i> <b><i>B</i></b>.</li><li><b>Part (b), 3 points:</b> Award 1 point for naming the governing relation and frames, 1 point for correct algebra or geometry, and 1 point for interpretation, dimensions, or a limit. Expected substance: <b><i>F</i></b> <i>·</i> <b><i>u</i></b> <i>=0</i>, so <i>γ<sub>u</sub></i> is constant.</li><li><b>Part (c), 3 points:</b> Award 1 point for naming the governing relation and frames, 1 point for correct algebra or geometry, and 1 point for interpretation, dimensions, or a limit. Expected substance: <i>F<sub>⊥</sub> =γ<sub>u</sub> m a<sub>⊥</sub></i>.</li><li><b>Part (d), 3 points:</b> Award 1 point for naming the governing relation and frames, 1 point for correct algebra or geometry, and 1 point for interpretation, dimensions, or a limit. Expected substance: Equating momentum-direction change gives <i>r=p/(|q|B)=γ<sub>u</sub> m u/(|q|B)</i>.</li></ul><p><b>Acceptable alternatives.</b> A momentum-curvature derivation is accepted. Different metric or field-tensor conventions are acceptable only if the student states them and recovers the same measurable three-force and field invariants.</p><p><b>Common errors and why they fail.</b> Using <i>r=m u/(|q|B)</i> at relativistic speed; claiming no acceleration. Also deduct for comparing different spacetime events, omitting a required vector-potential derivative, or using source velocity in place of test-particle velocity.</p><p><b>Extension.</b> Compute cyclotron angular frequency. A strong extension should predict direction and invariant signs before calculation, then verify with an inverse boost, limiting case, or independent route.</p>"
+ },
+ "FRQ-17": {
+  "page": 38,
+  "why": "<p><b>(a)</b> Require <b><i>E</i></b> <i>+</i> <b><i>u</i></b> <i>×</i> <b><i>B</i></b> <i>=0</i>.</p><p><b>(b)</b> For <b><i>E</i></b> <i>perpendicular to</i> <b><i>B</i></b>, choose <b><i>u</i></b> <i>=</i> <b><i>E</i></b> <i>×</i> <b><i>B</i></b> <i>/B<sup>2</sup></i> with orientation verified by triple products.</p><p><b>(c)</b> The magnitude <i>u=E/B</i> must be less than <i>c</i>, so this applies to magnetic-dominated fields.</p><p><b>(d)</b> It is the velocity of a frame in which the electric field can vanish under the invariant conditions.</p>",
+  "review": "<ul><li><b>Part (a), 3 points:</b> Award 1 point for naming the governing relation and frames, 1 point for correct algebra or geometry, and 1 point for interpretation, dimensions, or a limit. Expected substance: Require <b><i>E</i></b> <i>+</i> <b><i>u</i></b> <i>×</i> <b><i>B</i></b> <i>=0</i>.</li><li><b>Part (b), 3 points:</b> Award 1 point for naming the governing relation and frames, 1 point for correct algebra or geometry, and 1 point for interpretation, dimensions, or a limit. Expected substance: For <b><i>E</i></b> <i>perpendicular to</i> <b><i>B</i></b>, choose <b><i>u</i></b> <i>=</i> <b><i>E</i></b> <i>×</i> <b><i>B</i></b> <i>/B<sup>2</sup></i> with orientation verified by triple products.</li><li><b>Part (c), 3 points:</b> Award 1 point for naming the governing relation and frames, 1 point for correct algebra or geometry, and 1 point for interpretation, dimensions, or a limit. Expected substance: The magnitude <i>u=E/B</i> must be less than <i>c</i>, so this applies to magnetic-dominated fields.</li><li><b>Part (d), 3 points:</b> Award 1 point for naming the governing relation and frames, 1 point for correct algebra or geometry, and 1 point for interpretation, dimensions, or a limit. Expected substance: It is the velocity of a frame in which the electric field can vanish under the invariant conditions.</li></ul><p><b>Acceptable alternatives.</b> Sign-adjusted axis choices are accepted. Different metric or field-tensor conventions are acceptable only if the student states them and recovers the same measurable three-force and field invariants.</p><p><b>Common errors and why they fail.</b> Using <i>B/E</i>; ignoring <i>u&lt;c</i>; confusing source velocity. Also deduct for comparing different spacetime events, omitting a required vector-potential derivative, or using source velocity in place of test-particle velocity.</p><p><b>Extension.</b> Relate to velocity selectors. A strong extension should predict direction and invariant signs before calculation, then verify with an inverse boost, limiting case, or independent route.</p>"
+ },
+ "FRQ-18": {
+  "page": 38,
+  "why": "<p><b>(a)</b> Record metric, boost matrix, field-tensor component convention, source data, and one observation event.</p><p><b>(b)</b> Compute <i>x'=Λ x</i> and <i>F'=Λ FΛ<sup>T</sup></i> with index placement handled consistently.</p><p><b>(c)</b> Read electric and magnetic entries using the same mapping used to build <i>F</i>.</p><p><b>(d)</b> Check inverse-boost recovery, both invariants, analytic component formulas, and convergence or precision sensitivity.</p>",
+  "review": "<ul><li><b>Part (a), 3 points:</b> Award 1 point for naming the governing relation and frames, 1 point for correct algebra or geometry, and 1 point for interpretation, dimensions, or a limit. Expected substance: Record metric, boost matrix, field-tensor component convention, source data, and one observation event.</li><li><b>Part (b), 3 points:</b> Award 1 point for naming the governing relation and frames, 1 point for correct algebra or geometry, and 1 point for interpretation, dimensions, or a limit. Expected substance: Compute <i>x'=Λ x</i> and <i>F'=Λ FΛ<sup>T</sup></i></li></ul><p>with index placement handled consistently.</p><ul><li><b>Part (c), 3 points:</b> Award 1 point for naming the governing relation and frames, 1 point for correct algebra or geometry, and 1 point for interpretation, dimensions, or a limit. Expected substance: Read electric and magnetic entries using the same mapping used to build <i>F</i>.</li><li><b>Part (d), 3 points:</b> Award 1 point for naming the governing relation and frames, 1 point for correct algebra or geometry, and 1 point for interpretation, dimensions, or a limit. Expected substance: Check inverse-boost recovery, both invariants, analytic component formulas, and convergence or precision sensitivity.</li></ul><p><b>Acceptable alternatives.</b> A symbolic audit is accepted if it includes numerical spot checks. Different metric or field-tensor conventions are acceptable only if the student states them and recovers the same measurable three-force and field invariants.</p><p><b>Common errors and why they fail.</b> Transforming fields but not the event; silently switching tensor conventions. Also deduct for comparing different spacetime events, omitting a required vector-potential derivative, or using source velocity in place of test-particle velocity.</p><p><b>Extension.</b> Stress test at <i>β=0.999</i>. A strong extension should predict direction and invariant signs before calculation, then verify with an inverse boost, limiting case, or independent route.</p>"
+ },
+ "FRQ-19": {
+  "page": 39,
+  "why": "<p><b>(a)</b> <b><i>f</i></b><i><sub>matter</sub>=ρ</i> <b><i>E</i></b> <i>+</i> <b><i>J</i></b> <i>×</i> <b><i>B</i></b>.</p><p><b>(b)</b> Retarded interactions and magnetic terms mean equal-time forces on separated particles need not be central or opposite.</p><p><b>(c)</b> The field contributes momentum density and stress-mediated flux.</p><p><b>(d)</b> Matter momentum change plus field momentum change plus boundary momentum flux sums to zero for a closed local balance.</p>",
+  "review": "<ul><li><b>Part (a), 3 points:</b> Award 1 point for naming the governing relation and frames, 1 point for correct algebra or geometry, and 1 point for interpretation, dimensions, or a limit. Expected substance: <b><i>f</i></b><i><sub>matter</sub>=ρ</i> <b><i>E</i></b> <i>+</i> <b><i>J</i></b> <i>×</i> <b><i>B</i></b>.</li><li><b>Part (b), 3 points:</b> Award 1 point for naming the governing relation and frames, 1 point for correct algebra or geometry, and 1 point for interpretation, dimensions, or a limit. Expected substance: Retarded interactions and magnetic terms mean equal-time forces on separated particles need not be central or opposite.</li><li><b>Part (c), 3 points:</b> Award 1 point for naming the governing relation and frames, 1 point for correct algebra or geometry, and 1 point for interpretation, dimensions, or a limit. Expected substance: The field contributes momentum density and stress-mediated flux.</li><li><b>Part (d), 3 points:</b> Award 1 point for naming the governing relation and frames, 1 point for correct algebra or geometry, and 1 point for interpretation, dimensions, or a limit. Expected substance: Matter momentum change plus field momentum change plus boundary momentum flux sums to zero for a closed local balance.</li></ul><p><b>Acceptable alternatives.</b> A stress-energy tensor statement is accepted. Different metric or field-tensor conventions are acceptable only if the student states them and recovers the same measurable three-force and field invariants.</p><p><b>Common errors and why they fail.</b> Invoking Newton's third law only for particles; forgetting boundary flux. Also deduct for comparing different spacetime events, omitting a required vector-potential derivative, or using source velocity in place of test-particle velocity.</p><p><b>Extension.</b> Use Chapter 27's <b><i>g</i></b> <i>=</i> <b><i>S</i></b> <i>/c<sup>2</sup></i>. A strong extension should predict direction and invariant signs before calculation, then verify with an inverse boost, limiting case, or independent route.</p>"
+ },
+ "FRQ-20": {
+  "page": 40,
+  "why": "<p><b>(a)</b> Identify retarded source data, boost the complete four-potential, and keep all coordinates at one event.</p><p><b>(b)</b> Use either <i>F'=Λ FΛ<sup>T</sup></i> or the parallel-perpendicular rules with an explicit arrow.</p><p><b>(c)</b> Evaluate <i>q(</i> <b><i>E</i></b> <i>'+</i> <b><i>u</i></b> <i>'×</i> <b><i>B</i></b> <i>')</i>, using the transformed test-particle velocity.</p><p><b>(d)</b> Check dimensions, <i>β→0</i>, symmetry axes, inverse boost, both field invariants, source continuity, electric power, and domain assumptions.</p>",
+  "review": "<ul><li><b>Part (a), 3 points:</b> Award 1 point for naming the governing relation and frames, 1 point for correct algebra or geometry, and 1 point for interpretation, dimensions, or a limit. Expected substance: Identify retarded source data, boost the complete four-potential, and keep all coordinates at one event.</li><li><b>Part (b), 3 points:</b> Award 1 point for naming the governing relation and frames, 1 point for correct algebra or geometry, and 1 point for interpretation, dimensions, or a limit. Expected substance: Use either <i>F'=Λ FΛ<sup>T</sup></i> or the parallel-perpendicular rules with an explicit arrow.</li><li><b>Part (c), 3 points:</b> Award 1 point for naming the governing relation and frames, 1 point for correct algebra or geometry, and 1 point for interpretation, dimensions, or a limit. Expected substance: Evaluate <i>q(</i> <b><i>E</i></b> <i>'+</i> <b><i>u</i></b> <i>'×</i> <b><i>B</i></b> <i>')</i>, using the transformed test-particle velocity.</li><li><b>Part (d), 3 points:</b> Award 1 point for naming the governing relation and frames, 1 point for correct algebra or geometry, and 1 point for interpretation, dimensions, or a limit. Expected substance: Check dimensions, <i>β→0</i>, symmetry axes, inverse boost, both field invariants, source continuity, electric power, and domain assumptions.</li></ul><p><b>Acceptable alternatives.</b> A fully worked numerical instance is accepted. Different metric or field-tensor conventions are acceptable only if the student states them and recovers the same measurable three-force and field invariants.</p><p><b>Common errors and why they fail.</b> Mixing frames within one equation; reusing source velocity as test velocity; skipping causality. Also deduct for comparing different spacetime events, omitting a required vector-potential derivative, or using source velocity in place of test-particle velocity.</p><p><b>Extension.</b> Turn the checklist into a reusable simulation test. A strong extension should predict direction and invariant signs before calculation, then verify with an inverse boost, limiting case, or independent route.</p>"
+ }
+});

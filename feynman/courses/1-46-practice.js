@@ -1,0 +1,674 @@
+Feynman.add('1-46', 'practice', {
+ "questions": [
+  {
+   "id": "MCQ-01",
+   "page": 4,
+   "prompt": "<p>Why does an idealized ratchet fail to extract steady work from one equilibrium heat bath?</p>",
+   "choices": [
+    "The vanes never move",
+    "The pawl and wheel also fluctuate, restoring backward steps",
+    "Energy is not conserved",
+    "Sawtooth wheels cannot rotate"
+   ]
+  },
+  {
+   "id": "MCQ-02",
+   "page": 4,
+   "prompt": "<p>What is the spring's essential role in the ratchet?</p>",
+   "choices": [
+    "It cools the vanes",
+    "It supplies unlimited work",
+    "It removes Brownian motion",
+    "It returns the pawl toward the teeth after lifting"
+   ]
+  },
+  {
+   "id": "MCQ-03",
+   "page": 4,
+   "prompt": "<p>Why is damping relevant to the ratchet paradox?</p>",
+   "choices": [
+    "It settles pawl bouncing but converts mechanical energy to heat",
+    "It violates time reversal at the fundamental level",
+    "It makes the pawl perfectly rigid",
+    "It removes the need for a reservoir"
+   ]
+  },
+  {
+   "id": "MCQ-04",
+   "page": 4,
+   "prompt": "<p>A barrier equals <i>7kT</i>. Its Boltzmann factor is closest to</p>",
+   "choices": [
+    "<i>7</i>",
+    "<i>0.143</i>",
+    "<i>9.12×10<sup>−4</sup></i>",
+    "<i>e<sup>7</sup></i>"
+   ]
+  },
+  {
+   "id": "MCQ-05",
+   "page": 5,
+   "prompt": "<p>At equal temperature and zero load, the ratchet's long-time mean angular velocity is</p>",
+   "choices": [
+    "always clockwise",
+    "zero, although it continues to jiggle",
+    "always counterclockwise",
+    "infinite"
+   ]
+  },
+  {
+   "id": "MCQ-06",
+   "page": 5,
+   "prompt": "<p>Forward and reverse rates are both <i>90 s<sup>−1</sup></i>. What is the total event activity?</p>",
+   "choices": [
+    "<i>180 s<sup>−1</sup></i>",
+    "<i>90 s<sup>−1</sup></i>",
+    "zero",
+    "<i>-180 s<sup>−1</sup></i>"
+   ]
+  },
+  {
+   "id": "MCQ-07",
+   "page": 5,
+   "prompt": "<p>Can greater tooth asymmetry alone generate equilibrium rotation?</p>",
+   "choices": [
+    "Yes, if the teeth are sharp enough",
+    "Yes, because geometry is energy",
+    "Yes, if observed briefly",
+    "No; complete pathways still satisfy detailed balance"
+   ]
+  },
+  {
+   "id": "MCQ-08",
+   "page": 5,
+   "prompt": "<p>With no load and <i>T<sub>1</sub>&gt;T<sub>2</sub></i>, the ideal ratchet tends to move</p>",
+   "choices": [
+    "nowhere under all conditions",
+    "randomly with an infinite rate",
+    "in the designed forward direction",
+    "only if both baths are removed"
+   ]
+  },
+  {
+   "id": "MCQ-09",
+   "page": 5,
+   "prompt": "<p>For a loaded forward step, the activation energy drawn from the vane side is</p>",
+   "choices": [
+    "<i>ε+Lθ</i>",
+    "<i>ε-Lθ</i>",
+    "<i>L/θ</i>",
+    "<i>k(T<sub>1</sub>-T<sub>2</sub>)</i>"
+   ]
+  },
+  {
+   "id": "MCQ-10",
+   "page": 6,
+   "prompt": "<p>In the simplified model, a backward step is initiated by the ratchet side supplying barrier energy</p>",
+   "choices": [
+    "<i>Lθ+ε</i>",
+    "<i>ε</i>",
+    "zero",
+    "<i>kT<sub>1</sub></i> exactly"
+   ]
+  },
+  {
+   "id": "MCQ-11",
+   "page": 6,
+   "prompt": "<p>A forward step takes <i>ε+Lθ</i> from the hot side and does work <i>Lθ</i>. Heat delivered to the cold side is</p>",
+   "choices": [
+    "zero",
+    "<i>Lθ</i>",
+    "<i>2ε+Lθ</i>",
+    "<i>ε</i>"
+   ]
+  },
+  {
+   "id": "MCQ-12",
+   "page": 6,
+   "prompt": "<p>Which expression is the modeled forward rate?</p>",
+   "choices": [
+    "<i>τ e<sup>+(ε+Lθ)/(kT</sup><sub>1</sub><sup>)</sup></i>",
+    "<i>e<sup>−ε/(kT</sup><sub>2</sub><sup>)</sup></i>",
+    "<i>τ<sup>−1</sup>e<sup>−(ε+Lθ)/(kT</sup><sub>1</sub><sup>)</sup></i>",
+    "<i>Lθ/τ</i>"
+   ]
+  },
+  {
+   "id": "MCQ-13",
+   "page": 6,
+   "prompt": "<p>At reversible stall, which condition holds?</p>",
+   "choices": [
+    "Both event rates are zero",
+    "Forward and backward rates are equal",
+    "The hot bath is absent",
+    "Efficiency is zero by definition"
+   ]
+  },
+  {
+   "id": "MCQ-14",
+   "page": 6,
+   "prompt": "<p>Equal activated rates imply which reversible heat ratio?</p>",
+   "choices": [
+    "<i>Q<sub>2</sub>/Q<sub>1</sub>=T<sub>2</sub>/T<sub>1</sub></i>",
+    "<i>Q<sub>2</sub>/Q<sub>1</sub>=T<sub>1</sub>/T<sub>2</sub></i>",
+    "<i>Q<sub>2</sub>/Q<sub>1</sub>=1</i> always",
+    "<i>Q<sub>2</sub>/Q<sub>1</sub>=Lθ/ε</i>"
+   ]
+  },
+  {
+   "id": "MCQ-15",
+   "page": 7,
+   "prompt": "<p>A reversible ratchet works between <i>450 K</i> and <i>300 K</i>. Its efficiency is</p>",
+   "choices": [
+    "0.667",
+    "0.500",
+    "0.333",
+    "0.150"
+   ]
+  },
+  {
+   "id": "MCQ-16",
+   "page": 7,
+   "prompt": "<p>Let <i>T<sub>1</sub>=400 K</i>, <i>T<sub>2</sub>=320 K</i>, and <i>ε=9.0×10<sup>−21</sup> J</i>. Reversible work per step is</p>",
+   "choices": [
+    "<i>9.0×10<sup>−21</sup> J</i>",
+    "<i>7.2×10<sup>−21</sup> J</i>",
+    "<i>1.8×10<sup>−21</sup> J</i>",
+    "<i>2.25×10<sup>−21</sup> J</i>"
+   ]
+  },
+  {
+   "id": "MCQ-17",
+   "page": 7,
+   "prompt": "<p>If <i>r<sub>+</sub>=80 s<sup>−1</sup></i>, <i>r<sub>-</sub>=50 s<sup>−1</sup></i>, and <i>θ=0.015 rad</i>, then <i>ω</i> is</p>",
+   "choices": [
+    "<i>0.45 rad s<sup>−1</sup></i>",
+    "<i>1.95 rad s<sup>−1</sup></i>",
+    "<i>30 rad s<sup>−1</sup></i>",
+    "<i>-0.45 rad s<sup>−1</sup></i>"
+   ]
+  },
+  {
+   "id": "MCQ-18",
+   "page": 7,
+   "prompt": "<p>Why is mechanical power zero at reversible stall?</p>",
+   "choices": [
+    "The load torque is necessarily zero",
+    "Every heat transfer vanishes",
+    "Entropy is infinite",
+    "Mean angular velocity is zero"
+   ]
+  },
+  {
+   "id": "MCQ-19",
+   "page": 7,
+   "prompt": "<p>At one temperature with a positive resisting load, the simple model predicts average drift that is</p>",
+   "choices": [
+    "forward because of tooth shape",
+    "backward under the applied load",
+    "zero for every nonzero load",
+    "unrelated to the load"
+   ]
+  },
+  {
+   "id": "MCQ-20",
+   "page": 8,
+   "prompt": "<p>For <i>|Lθ|&lt;&lt; kT</i>, the factor <i>e<sup>−Lθ/(kT)</sup>-1</i> is approximately</p>",
+   "choices": [
+    "<i>-Lθ/(kT)</i>",
+    "<i>+Lθ/(kT)</i>",
+    "1",
+    "<i>(Lθ/kT)<sup>2</sup></i> only"
+   ]
+  },
+  {
+   "id": "MCQ-21",
+   "page": 8,
+   "prompt": "<p>What does the electrical rectifier analogy demonstrate?</p>",
+   "choices": [
+    "Every diode violates the second law",
+    "Current has no thermal noise",
+    "Nonlinear asymmetric response does not by itself create equilibrium dc power",
+    "Voltage is a temperature"
+   ]
+  },
+  {
+   "id": "MCQ-22",
+   "page": 8,
+   "prompt": "<p>If the ratchet side is hotter than the vane side and no load is attached, the idealized drift</p>",
+   "choices": [
+    "must still be forward",
+    "must vanish by geometry",
+    "becomes infinite",
+    "can reverse direction"
+   ]
+  },
+  {
+   "id": "MCQ-23",
+   "page": 8,
+   "prompt": "<p>For position-dependent Newtonian forces, time reversal maps a solution <b><i>x</i></b> <i>(t)</i> to</p>",
+   "choices": [
+    "<b><i>x</i></b> <i>(-t)</i>",
+    "<i>-</i> <b><i>x</i></b> <i>(t)</i>",
+    "<b><i>x</i></b> <i>(t)+t</i>",
+    "no solution"
+   ]
+  },
+  {
+   "id": "MCQ-24",
+   "page": 8,
+   "prompt": "<p>Under time reversal, an ordinary particle's velocity changes sign while its acceleration</p>",
+   "choices": [
+    "must become zero",
+    "changes sign twice and is unchanged",
+    "becomes infinite",
+    "is replaced by position"
+   ]
+  },
+  {
+   "id": "MCQ-25",
+   "page": 9,
+   "prompt": "<p>Why must claims that a complicated system explores all states be qualified?</p>",
+   "choices": [
+    "Temperature is imaginary",
+    "Mechanics has no solutions",
+    "Entropy never changes",
+    "Conservation laws and inaccessible phase-space regions restrict motion"
+   ]
+  },
+  {
+   "id": "MCQ-26",
+   "page": 9,
+   "prompt": "<p>A finite Maxwell demon must be treated thermodynamically because</p>",
+   "choices": [
+    "it is a physical controller with fluctuating memory and mechanisms",
+    "it exists outside the universe",
+    "it can see without interaction",
+    "its memory is infinite by definition"
+   ]
+  },
+  {
+   "id": "MCQ-27",
+   "page": 9,
+   "prompt": "<p>The ideal minimum heat for erasing one maximally unknown bit at temperature <i>T</i> is</p>",
+   "choices": [
+    "<i>k/T</i>",
+    "zero under all conditions",
+    "<i>T/k</i>",
+    "<i>kTln2</i>"
+   ]
+  },
+  {
+   "id": "MCQ-28",
+   "page": 9,
+   "prompt": "<p>Which modern statement about measurement is most accurate?</p>",
+   "choices": [
+    "Every observation must dissipate exactly <i>kTln2</i>",
+    "Measurement can be reversible in principle; cyclic memory reset carries the robust erasure bound",
+    "Information is not physical",
+    "A demon never needs memory"
+   ]
+  },
+  {
+   "id": "MCQ-29",
+   "page": 9,
+   "prompt": "<p>Macroscopic irreversibility arises primarily because</p>",
+   "choices": [
+    "Newton's laws contain friction as a fundamental one-way term",
+    "reverse trajectories are mathematically forbidden",
+    "high-multiplicity macrostates represent overwhelmingly more microstates",
+    "energy is destroyed"
+   ]
+  },
+  {
+   "id": "MCQ-30",
+   "page": 10,
+   "prompt": "<p>One mole of ideal gas expands isothermally from <i>V</i> to <i>2V</i>. Its entropy change is</p>",
+   "choices": [
+    "<i>Rln2</i>",
+    "<i>-Rln2</i>",
+    "zero",
+    "<i>2R</i>"
+   ]
+  },
+  {
+   "id": "MCQ-31",
+   "page": 10,
+   "prompt": "<p>An ideal gas freely expands into vacuum in an insulated container. Which statement is correct?</p>",
+   "choices": [
+    "Heat enters and entropy falls",
+    "Work is positive and temperature always doubles",
+    "Entropy is zero because heat is zero",
+    "For an ideal gas, <i>Q=W=Δ U=0</i> but <i>Δ S&gt;0</i>"
+   ]
+  },
+  {
+   "id": "MCQ-32",
+   "page": 10,
+   "prompt": "<p>One mole of gas A and one mole of distinguishable gas B mix from equal separate volumes. The ideal entropy change is</p>",
+   "choices": [
+    "<i>Rln2</i>",
+    "<i>2Rln2</i>",
+    "zero",
+    "<i>4Rln2</i>"
+   ]
+  },
+  {
+   "id": "MCQ-33",
+   "page": 10,
+   "prompt": "<p>Removing a partition between identical ideal gases at the same state produces mixing entropy that is</p>",
+   "choices": [
+    "infinite",
+    "<i>2Rln2</i>",
+    "zero",
+    "negative"
+   ]
+  },
+  {
+   "id": "MCQ-34",
+   "page": 10,
+   "prompt": "<p>Boltzmann entropy is written</p>",
+   "choices": [
+    "<i>S=klnΩ+constant</i>",
+    "<i>S=Ω/k</i>",
+    "<i>S=k/Ω</i>",
+    "<i>S=ln k</i>"
+   ]
+  },
+  {
+   "id": "MCQ-35",
+   "page": 11,
+   "prompt": "<p>Why does entropy use a logarithm of multiplicity?</p>",
+   "choices": [
+    "To make all entropies zero",
+    "Because logarithms remove temperature",
+    "Because particles are imaginary",
+    "Products of independent multiplicities become sums of entropies"
+   ]
+  },
+  {
+   "id": "MCQ-36",
+   "page": 11,
+   "prompt": "<p>Six distinguishable particles can be left or right. The multiplicity of exactly three on the left is</p>",
+   "choices": [
+    "6",
+    "12",
+    "20",
+    "64"
+   ]
+  },
+  {
+   "id": "MCQ-37",
+   "page": 11,
+   "prompt": "<p>A macrostate has entropy <i>10k</i> below equilibrium. Its probability ratio to equilibrium is approximately</p>",
+   "choices": [
+    "<i>e<sup>10</sup></i>",
+    "<i>10</i>",
+    "<i>0.10</i>",
+    "<i>e<sup>−10</sup>=4.54×10<sup>−5</sup></i>"
+   ]
+  },
+  {
+   "id": "MCQ-38",
+   "page": 11,
+   "prompt": "<p>Why can a time-reversed mixing movie obey mechanics yet look impossible?</p>",
+   "choices": [
+    "Every molecule has specially correlated position and velocity data",
+    "Newton's laws change during playback",
+    "Energy grows without bound",
+    "The molecules become distinguishable"
+   ]
+  },
+  {
+   "id": "MCQ-39",
+   "page": 11,
+   "prompt": "<p>Detailed balance between states <i>i</i> and <i>j</i> requires</p>",
+   "choices": [
+    "<i>p<sub>i</sub>=p<sub>j</sub></i> always",
+    "<i>w<sub>ij</sub>=0</i>",
+    "<i>p<sub>i</sub>w<sub>i→ j</sub>=p<sub>j</sub>w<sub>j→ i</sub></i>",
+    "<i>p<sub>i</sub>+p<sub>j</sub>=0</i>"
+   ]
+  },
+  {
+   "id": "MCQ-40",
+   "page": 12,
+   "prompt": "<p>Which can maintain a Brownian motor's nonequilibrium current?</p>",
+   "choices": [
+    "An asymmetric potential alone in one bath",
+    "A chemical free-energy drop",
+    "A perfectly isolated wheel at equilibrium",
+    "A static coordinate label"
+   ]
+  },
+  {
+   "id": "MCQ-41",
+   "page": 12,
+   "prompt": "<p>If one forward event produces reservoir entropy <i>3k</i>, local detailed balance predicts <i>r<sub>+</sub>/r<sub>-</sub></i> equal to</p>",
+   "choices": [
+    "<i>e<sup>3</sup></i>",
+    "<i>3</i>",
+    "<i>e<sup>−3</sup></i>",
+    "zero"
+   ]
+  },
+  {
+   "id": "MCQ-42",
+   "page": 12,
+   "prompt": "<p>A synthetic Brownian motor in one-temperature water can operate steadily if it</p>",
+   "choices": [
+    "has triangular teeth only",
+    "ignores damping",
+    "consumes another free-energy source such as light or fuel",
+    "is observed for less than a second"
+   ]
+  },
+  {
+   "id": "MCQ-43",
+   "page": 12,
+   "prompt": "<p>What does Poincare recurrence imply for macroscopic irreversibility?</p>",
+   "choices": [
+    "Mixing must reverse every minute",
+    "The second law is algebraically false",
+    "One bath can power an engine",
+    "Ideal finite systems may return after fantastically long times without enabling practical cyclic work"
+   ]
+  },
+  {
+   "id": "MCQ-44",
+   "page": 12,
+   "prompt": "<p>Why do retarded electromagnetic fields not prove a fundamental thermodynamic arrow by themselves?</p>",
+   "choices": [
+    "Electromagnetism has no waves",
+    "Maxwell's equations also admit time-reversed solutions; boundary conditions select the usual retarded form",
+    "Light has zero entropy",
+    "Advanced fields are identical point by point"
+   ]
+  },
+  {
+   "id": "MCQ-45",
+   "page": 13,
+   "prompt": "<p>The observed macroscopic arrow of time ultimately requires</p>",
+   "choices": [
+    "a special low-entropy past boundary condition",
+    "asymmetric tooth geometry in the universe",
+    "violation of energy conservation",
+    "negative absolute temperature everywhere"
+   ]
+  },
+  {
+   "id": "MCQ-46",
+   "page": 13,
+   "prompt": "<p>Can entropy decrease temporarily in a small subsystem?</p>",
+   "choices": [
+    "Never under any circumstances",
+    "Only if Newton's laws stop",
+    "Yes, as a fluctuation, while total accounting and probability laws remain consistent",
+    "Yes, allowing unlimited one-bath work"
+   ]
+  },
+  {
+   "id": "MCQ-47",
+   "page": 13,
+   "prompt": "<p>Coarse graining means</p>",
+   "choices": [
+    "destroying particles",
+    "grouping many detailed microstates under the same measured macrostate",
+    "setting energy to zero",
+    "reversing every velocity"
+   ]
+  },
+  {
+   "id": "MCQ-48",
+   "page": 13,
+   "prompt": "<p>At equilibrium, forward and backward event currents can each be nonzero while their net is</p>",
+   "choices": [
+    "infinite",
+    "positive",
+    "negative",
+    "zero"
+   ]
+  },
+  {
+   "id": "MCQ-49",
+   "page": 13,
+   "prompt": "<p>A parasitic heat leak from hot to cold in a ratchet engine generally</p>",
+   "choices": [
+    "raises efficiency above Carnot",
+    "creates free work",
+    "lowers overall efficiency because extra hot heat produces no work",
+    "makes temperatures unnecessary"
+   ]
+  },
+  {
+   "id": "MCQ-50",
+   "page": 14,
+   "prompt": "<p>Which conclusion best summarizes the chapter?</p>",
+   "choices": [
+    "Directed work requires a consumed nonequilibrium resource, while microscopic reversibility is compatible with statistical entropy increase",
+    "All asymmetric devices are stationary",
+    "Entropy is visual untidiness",
+    "Reverse events are impossible"
+   ]
+  },
+  {
+   "id": "FRQ-01",
+   "page": 14,
+   "title": "One-temperature mechanism audit",
+   "prompt": "<p><b>(a) (3 points)</b> Draw and label the vanes, axle, teeth, pawl, spring, damping region, and load.</p><p><b>(b) (3 points)</b> Explain why the spring and damping are both necessary to the proposed operation.</p><p><b>(c) (3 points)</b> Use a barrier <i>ε</i> to compare forward and reverse thermal opportunities at one temperature.</p><p><b>(d) (3 points)</b> Conclude what happens to mean drift and state what microscopic motion remains.</p>"
+  },
+  {
+   "id": "FRQ-02",
+   "page": 14,
+   "title": "Boltzmann rates and activity",
+   "prompt": "<p><b>(a) (3 points)</b> Write the activated event rate for barrier <i>E<sub>b</sub></i>, attempt time <i>τ</i>, and temperature <i>T</i>.</p><p><b>(b) (3 points)</b> Calculate the rate for <i>E<sub>b</sub>=9kT</i> and <i>τ=10<sup>−5</sup> s</i>.</p><p><b>(c) (3 points)</b> If the same rate occurs forward and backward with step angle <i>0.010 rad</i>, find mean velocity.</p><p><b>(d) (3 points)</b> Find the total event activity and explain what an angle trace would look like.</p>"
+  },
+  {
+   "id": "FRQ-03",
+   "page": 14,
+   "title": "Two-temperature step ledger",
+   "prompt": "<p><b>(a) (3 points)</b> Write <i>r<sub>+</sub></i> and <i>r<sub>-</sub></i> for temperatures <i>T<sub>1</sub></i>, <i>T<sub>2</sub></i>, barrier <i>ε</i>, torque <i>L</i>, and step <i>θ</i>.</p><p><b>(b) (3 points)</b> List hot heat, cold heat, and work for one completed forward step.</p><p><b>(c) (3 points)</b> Reverse the ledger for a backward step.</p><p><b>(d) (3 points)</b> Derive the inequality for positive forward drift.</p>"
+  },
+  {
+   "id": "FRQ-04",
+   "page": 15,
+   "title": "Stall and Carnot limit",
+   "prompt": "<p><b>(a) (3 points)</b> Set the rates equal and derive the stall condition.</p><p><b>(b) (3 points)</b> Solve for <i>L<sub>st</sub>θ</i>.</p><p><b>(c) (3 points)</b> Derive the reversible heat ratio and efficiency.</p><p><b>(d) (3 points)</b> Explain why stall is reversible yet produces zero power.</p>"
+  },
+  {
+   "id": "FRQ-05",
+   "page": 15,
+   "title": "Numerical ratchet engine",
+   "prompt": "<p><b>(a) (3 points)</b> For <i>T<sub>1</sub>=500 K</i>, <i>T<sub>2</sub>=350 K</i>, and <i>ε=1.40×10<sup>−20</sup> J</i>, find reversible work per step.</p><p><b>(b) (3 points)</b> Find hot heat and cold heat per step.</p><p><b>(c) (3 points)</b> Find efficiency by two routes.</p><p><b>(d) (3 points)</b> Explain the exact reversible power. Then, for a substall operating point with work <i>4.00×10<sup>−21</sup> J</i> per net step and net rate <i>2.0×10<sup>4</sup> s<sup>−1</sup></i>, find the finite power.</p>"
+  },
+  {
+   "id": "FRQ-06",
+   "page": 15,
+   "title": "Torque-speed response",
+   "prompt": "<p><b>(a) (3 points)</b> Derive the one-temperature expression for <i>ω(L)</i>.</p><p><b>(b) (3 points)</b> Linearize it for <i>|Lθ|&lt;&lt; kT</i>.</p><p><b>(c) (3 points)</b> Interpret the sign for a positive resisting load.</p><p><b>(d) (3 points)</b> Explain the rectifier analogy and why it does not permit equilibrium power generation.</p>"
+  },
+  {
+   "id": "FRQ-07",
+   "page": 15,
+   "title": "Microscopic time reversal",
+   "prompt": "<p><b>(a) (3 points)</b> State the assumptions under which <b><i>x</i></b> <i>(-t)</i> is a solution when <b><i>x</i></b> <i>(t)</i> is.</p><p><b>(b) (3 points)</b> Show how velocity and acceleration transform.</p><p><b>(c) (3 points)</b> Apply the transformation to an elastic two-body collision.</p><p><b>(d) (3 points)</b> Name two qualifications to the claim that a complex system explores all configurations.</p>"
+  },
+  {
+   "id": "FRQ-08",
+   "page": 15,
+   "title": "Mechanical Maxwell demon",
+   "prompt": "<p><b>(a) (3 points)</b> Describe the molecule-sorting goal of Maxwell's demon.</p><p><b>(b) (3 points)</b> Explain why a spring trapdoor behaves like the ratchet pawl.</p><p><b>(c) (3 points)</b> Include the finite controller in a complete thermodynamic boundary.</p><p><b>(d) (3 points)</b> State the modern information-thermodynamic refinement.</p>"
+  },
+  {
+   "id": "FRQ-09",
+   "page": 16,
+   "title": "Landauer calculation",
+   "prompt": "<p><b>(a) (3 points)</b> Calculate <i>kTln2</i> at <i>T=300 K</i>.</p><p><b>(b) (3 points)</b> Find the ideal heat for erasing one trillion maximally unknown bits.</p><p><b>(c) (3 points)</b> Explain why a known bit can have a lower reset cost.</p><p><b>(d) (3 points)</b> Explain why storing data forever without reset is not a cyclic engine.</p>"
+  },
+  {
+   "id": "FRQ-10",
+   "page": 16,
+   "title": "Isothermal expansion entropy",
+   "prompt": "<p><b>(a) (3 points)</b> Derive <i>Δ S=Nkln(V<sub>2</sub>/V<sub>1</sub>)</i> for a reversible ideal-gas path.</p><p><b>(b) (3 points)</b> Calculate the change for <i>2.00 mol</i> expanding from <i>5.00 L</i> to <i>15.0 L</i>.</p><p><b>(c) (3 points)</b> State the change for an insulated free expansion between the same endpoints.</p><p><b>(d) (3 points)</b> Explain why <i>Q=0</i> on the actual free expansion does not make entropy change zero.</p>"
+  },
+  {
+   "id": "FRQ-11",
+   "page": 16,
+   "title": "Mixing distinguishable and identical gases",
+   "prompt": "<p><b>(a) (3 points)</b> Derive the ideal mixing entropy for one mole each of two distinguishable gases initially in equal halves.</p><p><b>(b) (3 points)</b> Give a reversible semipermeable-membrane comparison path.</p><p><b>(c) (3 points)</b> State the result if both sides contain the same ideal gas at the same state.</p><p><b>(d) (3 points)</b> Explain the counting principle behind the difference.</p>"
+  },
+  {
+   "id": "FRQ-12",
+   "page": 16,
+   "title": "Multiplicity and additivity",
+   "prompt": "<p><b>(a) (3 points)</b> Define macrostate, microstate, and multiplicity <i>Ω</i>.</p><p><b>(b) (3 points)</b> Explain why <i>S=klnΩ</i> is additive for independent systems.</p><p><b>(c) (3 points)</b> For five left-right particles, find total assignments and the multiplicity of exactly two left.</p><p><b>(d) (3 points)</b> Compare the all-left and most probable occupancy qualitatively.</p>"
+  },
+  {
+   "id": "FRQ-13",
+   "page": 16,
+   "title": "Fluctuation probability",
+   "prompt": "<p><b>(a) (3 points)</b> Derive <i>P<sub>B</sub>/P<sub>A</sub>=e<sup>(S</sup><sub>B</sub><sup>−S</sup><sub>A</sub><sup>)/k</sup></i> from multiplicities.</p><p><b>(b) (3 points)</b> Find the ratio for a state lower by <i>15k</i>.</p><p><b>(c) (3 points)</b> Interpret the result for a nanosystem sampled many times.</p><p><b>(d) (3 points)</b> Explain why a comparable macroscopic fluctuation is effectively absent.</p>"
+  },
+  {
+   "id": "FRQ-14",
+   "page": 17,
+   "title": "Detailed balance network",
+   "prompt": "<p><b>(a) (3 points)</b> State detailed balance for two states with probabilities <i>p<sub>A</sub>,p<sub>B</sub></i> and rates <i>w<sub>AB</sub>,w<sub>BA</sub></i>.</p><p><b>(b) (3 points)</b> If <i>p<sub>A</sub>=0.25</i>, <i>p<sub>B</sub>=0.75</i>, and <i>w<sub>AB</sub>=60 s<sup>−1</sup></i>, find <i>w<sub>BA</sub></i>.</p><p><b>(c) (3 points)</b> Find each directional probability current and the net.</p><p><b>(d) (3 points)</b> Explain how a maintained resource can break detailed balance.</p>"
+  },
+  {
+   "id": "FRQ-15",
+   "page": 17,
+   "title": "Trajectory entropy and rate ratio",
+   "prompt": "<p><b>(a) (3 points)</b> Derive <i>r<sub>+</sub>/r<sub>-</sub>=e<sup>Δ S</sup><sub>res</sub><sup>/k</sup></i> for one ratchet step.</p><p><b>(b) (3 points)</b> Evaluate the ratio for <i>Δ S<sub>res</sub>=4k</i>.</p><p><b>(c) (3 points)</b> Interpret reverse events.</p><p><b>(d) (3 points)</b> State one qualification needed for a full fluctuation theorem.</p>"
+  },
+  {
+   "id": "FRQ-16",
+   "page": 17,
+   "title": "Simulation audit",
+   "prompt": "<p><b>(a) (3 points)</b> List four time series or statistics needed to distinguish drift from equilibrium diffusion.</p><p><b>(b) (3 points)</b> State equilibrium tests for a numerical ratchet model.</p><p><b>(c) (3 points)</b> Explain what goes wrong if damping is added without noise.</p><p><b>(d) (3 points)</b> Design a control that identifies a hidden temperature or chemical gradient.</p>"
+  },
+  {
+   "id": "FRQ-17",
+   "page": 17,
+   "title": "Driven Brownian motor",
+   "prompt": "<p><b>(a) (3 points)</b> Name three resources that can drive a Brownian motor.</p><p><b>(b) (3 points)</b> Explain why a static asymmetric potential plus one equilibrium bath is insufficient.</p><p><b>(c) (3 points)</b> A fuel cycle supplies <i>25kT</i> and delivers <i>15kT</i> of work. Find ledger efficiency and remaining free-energy loss.</p><p><b>(d) (3 points)</b> State what must be measured to claim complete thermodynamic consistency.</p>"
+  },
+  {
+   "id": "FRQ-18",
+   "page": 17,
+   "title": "Retarded fields and low-entropy past",
+   "prompt": "<p><b>(a) (3 points)</b> Explain why retarded fields are usually selected in radiation problems.</p><p><b>(b) (3 points)</b> Explain why Maxwell's equations do not by themselves provide the thermodynamic arrow.</p><p><b>(c) (3 points)</b> Contrast a local equilibrium fluctuation origin of current order with a low-entropy past.</p><p><b>(d) (3 points)</b> State what new astronomical observations imply in the lecture's argument.</p>"
+  },
+  {
+   "id": "FRQ-19",
+   "page": 18,
+   "title": "Heat leak and efficiency",
+   "prompt": "<p><b>(a) (3 points)</b> An ideal step engine absorbs <i>Q<sub>1,s</sub>=5.0 pJ</i>, rejects <i>3.5 pJ</i>, and does <i>1.5 pJ</i> of work. Find event efficiency.</p><p><b>(b) (3 points)</b> A parasitic <i>2.0 pJ</i> heat leak accompanies each net event. Find overall efficiency.</p><p><b>(c) (3 points)</b> Compare both with an appropriate Carnot ceiling if the temperatures are <i>500 K</i> and <i>350 K</i>.</p><p><b>(d) (3 points)</b> Explain why minimizing leaks does not guarantee finite power near reversibility.</p>"
+  },
+  {
+   "id": "FRQ-20",
+   "page": 18,
+   "title": "Chapter synthesis",
+   "prompt": "<p><b>(a) (3 points)</b> Explain the failure of the one-temperature ratchet in microscopic terms.</p><p><b>(b) (3 points)</b> Explain how two temperatures yield Carnot's reversible bound.</p><p><b>(c) (3 points)</b> Reconcile time-reversible mechanics with entropy increase.</p><p><b>(d) (3 points)</b> Give a five-ledger audit for any claimed molecular motor or demon.</p>"
+  }
+ ]
+});

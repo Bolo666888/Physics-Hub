@@ -1,0 +1,674 @@
+Feynman.add('2-04', 'practice', {
+ "questions": [
+  {
+   "id": "MCQ-01",
+   "page": 4,
+   "prompt": "<p>Which condition is required for a single-valued electrostatic potential in a simply connected region?</p>",
+   "choices": [
+    "∇ <i>·</i> <b><i>E</i></b> <i>=0</i> everywhere",
+    "<b><i>E</i></b> <i>=</i> <b><i>0</i></b> everywhere",
+    "∇ <i>×</i> <b><i>E</i></b> <i>=</i> <b><i>0</i></b>",
+    "Every charge must be mechanically unconstrained"
+   ]
+  },
+  {
+   "id": "MCQ-02",
+   "page": 4,
+   "prompt": "<p>A student analyzing electrostatic limit claims: ' ∇ <i>·</i> <b><i>E</i></b> <i>=0</i> everywhere' Which assessment is most precise?</p>",
+   "choices": [
+    "The claim fails because zero curl makes the closed-loop line integral vanish, whereas divergence is fixed by charge and a static field may be nonzero",
+    "The claim is fully correct; any difference is only a notation choice.",
+    "Changing the units would make the claim physically correct without changing its logic.",
+    "The claim becomes true for every static field, regardless of geometry or boundary data."
+   ]
+  },
+  {
+   "id": "MCQ-03",
+   "page": 4,
+   "prompt": "<p>A negative test charge is placed in a previously mapped electric field. Which statement is correct?</p>",
+   "choices": [
+    "Both field and force reverse because the test charge is negative.",
+    "The field disappears because negative charges cannot probe it.",
+    "The force is always toward lower potential regardless of charge sign.",
+    "The field is unchanged and the force points opposite to the field."
+   ]
+  },
+  {
+   "id": "MCQ-04",
+   "page": 4,
+   "prompt": "<p>A student analyzing field versus force claims: 'Both field and force reverse because the test charge is negative.' Which assessment is most precise?</p>",
+   "choices": [
+    "The claim is fully correct; any difference is only a notation choice.",
+    "The claim fails because the source configuration defines the field, while multiplying by a negative test charge reverses only the force",
+    "Changing the units would make the claim physically correct without changing its logic.",
+    "The claim becomes true for every static field, regardless of geometry or boundary data."
+   ]
+  },
+  {
+   "id": "MCQ-05",
+   "page": 5,
+   "prompt": "<p>For a source at <b><i>r</i></b> <i>'</i>, which vector factor gives its field at <b><i>r</i></b>?</p>",
+   "choices": [
+    "<i>(</i> <b><i>r</i></b> <i>'-</i> <b><i>r</i></b> <i>)/|</i> <b><i>r</i></b> <i>-</i> <b><i>r</i></b> <i>'|<sup>2</sup></i>",
+    "<i>(</i> <b><i>r</i></b> <i>-</i> <b><i>r</i></b> <i>')/|</i> <b><i>r</i></b> <i>-</i> <b><i>r</i></b> <i>'|<sup>3</sup></i>",
+    "<i>(</i> <b><i>r</i></b> <i>+</i> <b><i>r</i></b> <i>')/|</i> <b><i>r</i></b> <i>+</i> <b><i>r</i></b> <i>'|<sup>3</sup></i>",
+    "<i>(</i> <b><i>r</i></b> <i>-</i> <b><i>r</i></b> <i>')/|</i> <b><i>r</i></b> <i>-</i> <b><i>r</i></b> <i>'|</i>"
+   ]
+  },
+  {
+   "id": "MCQ-06",
+   "page": 5,
+   "prompt": "<p>A student analyzing coulomb direction claims: '<i>(</i> <b><i>r</i></b> <i>'-</i> <b><i>r</i></b> <i>)/|</i> <b><i>r</i></b> <i>-</i> <b><i>r</i></b> <i>'|<sup>2</sup></i>' Which assessment is most precise?</p>",
+   "choices": [
+    "The claim fails because the displacement must point from source to observation and include the inverse-square magnitude",
+    "The claim is fully correct; any difference is only a notation choice.",
+    "Changing the units would make the claim physically correct without changing its logic.",
+    "The claim becomes true for every static field, regardless of geometry or boundary data."
+   ]
+  },
+  {
+   "id": "MCQ-07",
+   "page": 5,
+   "prompt": "<p>How must fields from several point charges be combined?</p>",
+   "choices": [
+    "Add only their positive magnitudes.",
+    "Average the fields before resolving components.",
+    "Add their vector components, including charge signs.",
+    "Compute pair forces among sources and call the sum the field."
+   ]
+  },
+  {
+   "id": "MCQ-08",
+   "page": 5,
+   "prompt": "<p>A student analyzing superposition claims: 'Add only their positive magnitudes.' Which assessment is most precise?</p>",
+   "choices": [
+    "The claim is fully correct; any difference is only a notation choice.",
+    "Changing the units would make the claim physically correct without changing its logic.",
+    "The claim becomes true for every static field, regardless of geometry or boundary data.",
+    "The claim fails because electric field is linear and directional, so contributions add as vectors at the same observation point"
+   ]
+  },
+  {
+   "id": "MCQ-09",
+   "page": 5,
+   "prompt": "<p>On the perpendicular bisector of two equal positive charges, which components cancel?</p>",
+   "choices": [
+    "The components parallel to the line joining the charges cancel.",
+    "All components cancel at every point.",
+    "The perpendicular components cancel and parallel ones add.",
+    "No components cancel because both charges are positive."
+   ]
+  },
+  {
+   "id": "MCQ-10",
+   "page": 6,
+   "prompt": "<p>A student analyzing equal-charge pair claims: 'All components cancel at every point.' Which assessment is most precise?</p>",
+   "choices": [
+    "The claim is fully correct; any difference is only a notation choice.",
+    "Changing the units would make the claim physically correct without changing its logic.",
+    "The claim fails because reflection symmetry reverses the component along the source axis while preserving the perpendicular component",
+    "The claim becomes true for every static field, regardless of geometry or boundary data."
+   ]
+  },
+  {
+   "id": "MCQ-11",
+   "page": 6,
+   "prompt": "<p>Which expression gives the electrostatic potential change from <i>A</i> to <i>B</i>?</p>",
+   "choices": [
+    "<i>+∫<sub>A</sub><sup>B</sup></i> <b><i>E</i></b> <i>· d</i> <b><i>ℓ</i></b>",
+    "<i>-∫<sub>A</sub><sup>B</sup></i> <b><i>E</i></b> <i>· d</i> <b><i>ℓ</i></b>",
+    "<i>q∫<sub>A</sub><sup>B</sup></i> <b><i>E</i></b> <i>· d</i> <b><i>ℓ</i></b>",
+    "<i>∫<sub>A</sub><sup>B</sup>|</i> <b><i>E</i></b> <i>| dℓ</i> for every path"
+   ]
+  },
+  {
+   "id": "MCQ-12",
+   "page": 6,
+   "prompt": "<p>A student analyzing potential difference claims: '<i>+∫<sub>A</sub><sup>B</sup></i> <b><i>E</i></b> <i>· d</i> <b><i>ℓ</i></b>' Which assessment is most precise?</p>",
+   "choices": [
+    "The claim is fully correct; any difference is only a notation choice.",
+    "Changing the units would make the claim physically correct without changing its logic.",
+    "The claim becomes true for every static field, regardless of geometry or boundary data.",
+    "The claim fails because potential decreases in the field direction and is energy per charge, so no test-charge factor belongs in its definition"
+   ]
+  },
+  {
+   "id": "MCQ-13",
+   "page": 6,
+   "prompt": "<p>What changes when a constant is added to <i>φ</i> everywhere?</p>",
+   "choices": [
+    "The electric field gains a uniform component.",
+    "Every charge experiences additional force.",
+    "No electric field, force, or potential difference changes.",
+    "Gauss' law acquires an extra enclosed charge."
+   ]
+  },
+  {
+   "id": "MCQ-14",
+   "page": 6,
+   "prompt": "<p>A student analyzing potential reference claims: 'The electric field gains a uniform component.' Which assessment is most precise?</p>",
+   "choices": [
+    "The claim fails because the gradient removes an additive constant and observables depend on differences",
+    "The claim is fully correct; any difference is only a notation choice.",
+    "Changing the units would make the claim physically correct without changing its logic.",
+    "The claim becomes true for every static field, regardless of geometry or boundary data."
+   ]
+  },
+  {
+   "id": "MCQ-15",
+   "page": 7,
+   "prompt": "<p>Which relation connects a charge's potential energy to electrostatic potential?</p>",
+   "choices": [
+    "<i>U=φ/q</i>",
+    "<i>U=qφ</i>",
+    "<i>U=q|</i> <b><i>E</i></b> <i>|</i>",
+    "<i>U=-qφ</i> for every convention"
+   ]
+  },
+  {
+   "id": "MCQ-16",
+   "page": 7,
+   "prompt": "<p>A student analyzing energy and potential claims: '<i>U=φ/q</i>' Which assessment is most precise?</p>",
+   "choices": [
+    "The claim is fully correct; any difference is only a notation choice.",
+    "Changing the units would make the claim physically correct without changing its logic.",
+    "The claim becomes true for every static field, regardless of geometry or boundary data.",
+    "The claim fails because potential is defined as potential energy per unit charge with a consistent reference"
+   ]
+  },
+  {
+   "id": "MCQ-17",
+   "page": 7,
+   "prompt": "<p>A potential increases most rapidly toward <i>+x</i>. What can be inferred?</p>",
+   "choices": [
+    "The electric field has a component toward <i>-x</i>.",
+    "The electric field must point toward <i>+x</i>.",
+    "The field is zero where potential is positive.",
+    "Only the divergence, not direction, can be inferred."
+   ]
+  },
+  {
+   "id": "MCQ-18",
+   "page": 7,
+   "prompt": "<p>A student analyzing negative gradient claims: 'The electric field must point toward <i>+x</i>.' Which assessment is most precise?</p>",
+   "choices": [
+    "The claim is fully correct; any difference is only a notation choice.",
+    "Changing the units would make the claim physically correct without changing its logic.",
+    "The claim fails because the electric field is the negative spatial gradient of potential",
+    "The claim becomes true for every static field, regardless of geometry or boundary data."
+   ]
+  },
+  {
+   "id": "MCQ-19",
+   "page": 7,
+   "prompt": "<p>At a point where <i>φ=0</i>, which conclusion is always valid?</p>",
+   "choices": [
+    "The electric field is zero.",
+    "The charge density is zero.",
+    "No conclusion about <b><i>E</i></b> follows from that value alone.",
+    "The point is an equilibrium for every test charge."
+   ]
+  },
+  {
+   "id": "MCQ-20",
+   "page": 8,
+   "prompt": "<p>A student analyzing zero potential claims: 'The electric field is zero.' Which assessment is most precise?</p>",
+   "choices": [
+    "The claim is fully correct; any difference is only a notation choice.",
+    "The claim fails because field depends on spatial derivatives, while the zero of potential is conventional",
+    "Changing the units would make the claim physically correct without changing its logic.",
+    "The claim becomes true for every static field, regardless of geometry or boundary data."
+   ]
+  },
+  {
+   "id": "MCQ-21",
+   "page": 8,
+   "prompt": "<p>How is <b><i>E</i></b> oriented relative to a smooth equipotential surface?</p>",
+   "choices": [
+    "It is tangent and points toward increasing potential.",
+    "It forms a fixed <i>45<sup>°</sup></i> angle.",
+    "Its orientation depends on the test-charge sign.",
+    "It is normal to the surface and points toward decreasing potential."
+   ]
+  },
+  {
+   "id": "MCQ-22",
+   "page": 8,
+   "prompt": "<p>A student analyzing equipotential direction claims: 'It is tangent and points toward increasing potential.' Which assessment is most precise?</p>",
+   "choices": [
+    "The claim fails because a tangential step has zero potential change, so the gradient and field are normal",
+    "The claim is fully correct; any difference is only a notation choice.",
+    "Changing the units would make the claim physically correct without changing its logic.",
+    "The claim becomes true for every static field, regardless of geometry or boundary data."
+   ]
+  },
+  {
+   "id": "MCQ-23",
+   "page": 8,
+   "prompt": "<p>What does electric flux through an open surface measure?</p>",
+   "choices": [
+    "<i>∫|</i> <b><i>E</i></b> <i>| dA</i> without orientation",
+    "<i>∫</i> <b><i>E</i></b> <i>· d</i> <b><i>a</i></b>, including orientation",
+    "The number of drawn field lines crossing it exactly.",
+    "Only the charge physically located on the surface."
+   ]
+  },
+  {
+   "id": "MCQ-24",
+   "page": 8,
+   "prompt": "<p>A student analyzing flux definition claims: '<i>∫|</i> <b><i>E</i></b> <i>| dA</i> without orientation' Which assessment is most precise?</p>",
+   "choices": [
+    "The claim is fully correct; any difference is only a notation choice.",
+    "Changing the units would make the claim physically correct without changing its logic.",
+    "The claim fails because flux is the surface integral of the normal field component and is not a literal line count",
+    "The claim becomes true for every static field, regardless of geometry or boundary data."
+   ]
+  },
+  {
+   "id": "MCQ-25",
+   "page": 9,
+   "prompt": "<p>A cube in a uniform field contains no charge. What is its net electric flux?</p>",
+   "choices": [
+    "Positive, because the field magnitude is nonzero.",
+    "Negative, because outward normals point in several directions.",
+    "Equal to the field magnitude times all six face areas.",
+    "Zero, because opposite-face contributions cancel."
+   ]
+  },
+  {
+   "id": "MCQ-26",
+   "page": 9,
+   "prompt": "<p>A student analyzing uniform-field cube claims: 'Positive, because the field magnitude is nonzero.' Which assessment is most precise?</p>",
+   "choices": [
+    "The claim is fully correct; any difference is only a notation choice.",
+    "The claim fails because closed-surface flux depends on enclosed net charge; nonzero local field can have zero net flux",
+    "Changing the units would make the claim physically correct without changing its logic.",
+    "The claim becomes true for every static field, regardless of geometry or boundary data."
+   ]
+  },
+  {
+   "id": "MCQ-27",
+   "page": 9,
+   "prompt": "<p>A point charge inside any closed surface contributes what total flux?</p>",
+   "choices": [
+    "<i>q/ε<sub>0</sub></i>",
+    "<i>q/(4πε<sub>0</sub>)</i>",
+    "<i>4πε<sub>0</sub>q</i>",
+    "A shape-dependent amount"
+   ]
+  },
+  {
+   "id": "MCQ-28",
+   "page": 9,
+   "prompt": "<p>A student analyzing solid angle claims: '<i>q/(4πε<sub>0</sub>)</i>' Which assessment is most precise?</p>",
+   "choices": [
+    "The claim is fully correct; any difference is only a notation choice.",
+    "Changing the units would make the claim physically correct without changing its logic.",
+    "The claim becomes true for every static field, regardless of geometry or boundary data.",
+    "The claim fails because the surface subtends a total signed solid angle of <i>4π</i> at an interior point"
+   ]
+  },
+  {
+   "id": "MCQ-29",
+   "page": 9,
+   "prompt": "<p>What is the net Gauss-law flux due to a charge outside a closed surface?</p>",
+   "choices": [
+    "<i>q/ε<sub>0</sub></i>",
+    "Always positive because flux enters and leaves.",
+    "Zero, although its field may cross the surface locally.",
+    "Undefined unless the surface is spherical."
+   ]
+  },
+  {
+   "id": "MCQ-30",
+   "page": 10,
+   "prompt": "<p>A student analyzing external charge claims: '<i>q/ε<sub>0</sub></i>' Which assessment is most precise?</p>",
+   "choices": [
+    "The claim fails because field entering and leaving gives canceling signed flux when the source is not enclosed",
+    "The claim is fully correct; any difference is only a notation choice.",
+    "Changing the units would make the claim physically correct without changing its logic.",
+    "The claim becomes true for every static field, regardless of geometry or boundary data."
+   ]
+  },
+  {
+   "id": "MCQ-31",
+   "page": 10,
+   "prompt": "<p>Which source appears on the right side of Gauss' law for a closed surface?</p>",
+   "choices": [
+    "All charge anywhere in the universe.",
+    "Net charge enclosed by that surface.",
+    "Only positive enclosed charge.",
+    "Charge multiplied by the surface area."
+   ]
+  },
+  {
+   "id": "MCQ-32",
+   "page": 10,
+   "prompt": "<p>A student analyzing gauss integral law claims: 'All charge anywhere in the universe.' Which assessment is most precise?</p>",
+   "choices": [
+    "The claim is fully correct; any difference is only a notation choice.",
+    "Changing the units would make the claim physically correct without changing its logic.",
+    "The claim fails because the divergence theorem links the boundary flux to the volume source inside and preserves algebraic sign",
+    "The claim becomes true for every static field, regardless of geometry or boundary data."
+   ]
+  },
+  {
+   "id": "MCQ-33",
+   "page": 10,
+   "prompt": "<p>What is the local source equation for electrostatic divergence?</p>",
+   "choices": [
+    "∇ <i>·</i> <b><i>E</i></b> <i>=ρ/ε<sub>0</sub></i>",
+    "∇ <i>×</i> <b><i>E</i></b> <i>=ρ/ε<sub>0</sub></i>",
+    "∇ <i>·</i> <b><i>E</i></b> <i>=0</i> even in charge",
+    "∇ <i>φ=ρ/ε<sub>0</sub></i>"
+   ]
+  },
+  {
+   "id": "MCQ-34",
+   "page": 10,
+   "prompt": "<p>A student analyzing gauss differential law claims: ' ∇ <i>×</i> <b><i>E</i></b> <i>=ρ/ε<sub>0</sub></i>' Which assessment is most precise?</p>",
+   "choices": [
+    "The claim is fully correct; any difference is only a notation choice.",
+    "Changing the units would make the claim physically correct without changing its logic.",
+    "The claim becomes true for every static field, regardless of geometry or boundary data.",
+    "The claim fails because divergence measures local outward flux density and equals volume charge density divided by permittivity"
+   ]
+  },
+  {
+   "id": "MCQ-35",
+   "page": 11,
+   "prompt": "<p>When does Gauss' law most directly determine <i>E</i> algebraically?</p>",
+   "choices": [
+    "Whenever any closed surface can be drawn.",
+    "When source symmetry fixes field direction and constancy on surface pieces.",
+    "Only when no charge is enclosed.",
+    "Only for conducting sources."
+   ]
+  },
+  {
+   "id": "MCQ-36",
+   "page": 11,
+   "prompt": "<p>A student analyzing use of symmetry claims: 'Whenever any closed surface can be drawn.' Which assessment is most precise?</p>",
+   "choices": [
+    "The claim is fully correct; any difference is only a notation choice.",
+    "Changing the units would make the claim physically correct without changing its logic.",
+    "The claim becomes true for every static field, regardless of geometry or boundary data.",
+    "The claim fails because the law is universal but extracting field magnitude requires symmetry control of the surface integral"
+   ]
+  },
+  {
+   "id": "MCQ-37",
+   "page": 11,
+   "prompt": "<p>Away from a point charge, what is the divergence of its <i>1/r<sup>2</sup></i> field?</p>",
+   "choices": [
+    "<i>q/ε<sub>0</sub></i> at every point",
+    "Infinite throughout space.",
+    "Zero; the source is represented by a singular contribution at the charge.",
+    "Equal to the field magnitude."
+   ]
+  },
+  {
+   "id": "MCQ-38",
+   "page": 11,
+   "prompt": "<p>A student analyzing point-source divergence claims: '<i>q/ε<sub>0</sub></i> at every point' Which assessment is most precise?</p>",
+   "choices": [
+    "The claim fails because any small volume excluding the charge encloses no source even though the field is nonzero",
+    "The claim is fully correct; any difference is only a notation choice.",
+    "Changing the units would make the claim physically correct without changing its logic.",
+    "The claim becomes true for every static field, regardless of geometry or boundary data."
+   ]
+  },
+  {
+   "id": "MCQ-39",
+   "page": 11,
+   "prompt": "<p>How does <i>E(r)</i> vary inside a uniformly charged solid sphere?</p>",
+   "choices": [
+    "It varies as <i>1/r<sup>2</sup></i> down to the center.",
+    "It is constant throughout the interior.",
+    "It is zero throughout because outer shells cancel.",
+    "It grows linearly from zero at the center."
+   ]
+  },
+  {
+   "id": "MCQ-40",
+   "page": 12,
+   "prompt": "<p>A student analyzing uniform sphere interior claims: 'It varies as <i>1/r<sup>2</sup></i> down to the center.' Which assessment is most precise?</p>",
+   "choices": [
+    "The claim is fully correct; any difference is only a notation choice.",
+    "The claim fails because enclosed charge grows as <i>r<sup>3</sup></i> while Gaussian area grows as <i>r<sup>2</sup></i>",
+    "Changing the units would make the claim physically correct without changing its logic.",
+    "The claim becomes true for every static field, regardless of geometry or boundary data."
+   ]
+  },
+  {
+   "id": "MCQ-41",
+   "page": 12,
+   "prompt": "<p>Outside a spherically symmetric charge distribution, its field equals that of what source?</p>",
+   "choices": [
+    "A point charge equal only to the outermost shell.",
+    "A uniform field independent of radius.",
+    "A point charge equal to the total charge at the center.",
+    "No field, because spherical shells cancel everywhere."
+   ]
+  },
+  {
+   "id": "MCQ-42",
+   "page": 12,
+   "prompt": "<p>A student analyzing spherical exterior claims: 'A point charge equal only to the outermost shell.' Which assessment is most precise?</p>",
+   "choices": [
+    "The claim is fully correct; any difference is only a notation choice.",
+    "Changing the units would make the claim physically correct without changing its logic.",
+    "The claim becomes true for every static field, regardless of geometry or boundary data.",
+    "The claim fails because Gauss' law encloses the total charge and rotational symmetry fixes a radial inverse-square field"
+   ]
+  },
+  {
+   "id": "MCQ-43",
+   "page": 12,
+   "prompt": "<p>With finite volume density and no singular surface layer, how does the normal field behave at the sphere's boundary?</p>",
+   "choices": [
+    "It is continuous across the boundary.",
+    "It jumps by the total charge divided by area without <i>ε<sub>0</sub></i>.",
+    "It reverses direction automatically.",
+    "It becomes zero on both sides."
+   ]
+  },
+  {
+   "id": "MCQ-44",
+   "page": 12,
+   "prompt": "<p>A student analyzing sphere boundary claims: 'It jumps by the total charge divided by area without <i>ε<sub>0</sub></i>.' Which assessment is most precise?</p>",
+   "choices": [
+    "The claim is fully correct; any difference is only a notation choice.",
+    "Changing the units would make the claim physically correct without changing its logic.",
+    "The claim fails because a normal-field jump requires a surface charge density, which the stated model excludes",
+    "The claim becomes true for every static field, regardless of geometry or boundary data."
+   ]
+  },
+  {
+   "id": "MCQ-45",
+   "page": 13,
+   "prompt": "<p>Why cannot two electrostatic field lines cross at a regular point?</p>",
+   "choices": [
+    "Lines repel one another mechanically.",
+    "A unique field vector cannot have two tangent directions at one point.",
+    "Gauss' law forbids all curved lines.",
+    "Potential is necessarily zero at a crossing."
+   ]
+  },
+  {
+   "id": "MCQ-46",
+   "page": 13,
+   "prompt": "<p>A student analyzing field-line crossings claims: 'Lines repel one another mechanically.' Which assessment is most precise?</p>",
+   "choices": [
+    "The claim fails because field lines are integral curves of a single-valued vector field, not physical strands",
+    "The claim is fully correct; any difference is only a notation choice.",
+    "Changing the units would make the claim physically correct without changing its logic.",
+    "The claim becomes true for every static field, regardless of geometry or boundary data."
+   ]
+  },
+  {
+   "id": "MCQ-47",
+   "page": 13,
+   "prompt": "<p>What does the drawn density of field lines conventionally indicate?</p>",
+   "choices": [
+    "A unique integer number of physical filaments.",
+    "The sign of the test charge.",
+    "The local potential value rather than its gradient.",
+    "Relative field magnitude, after a drawing scale is chosen."
+   ]
+  },
+  {
+   "id": "MCQ-48",
+   "page": 13,
+   "prompt": "<p>A student analyzing field-line density claims: 'A unique integer number of physical filaments.' Which assessment is most precise?</p>",
+   "choices": [
+    "The claim is fully correct; any difference is only a notation choice.",
+    "The claim fails because line count is arbitrary but spacing can consistently visualize magnitude",
+    "Changing the units would make the claim physically correct without changing its logic.",
+    "The claim becomes true for every static field, regardless of geometry or boundary data."
+   ]
+  },
+  {
+   "id": "MCQ-49",
+   "page": 13,
+   "prompt": "<p>Is an electrostatic field line generally the trajectory of a released massive charge?</p>",
+   "choices": [
+    "Yes, for every mass and initial velocity.",
+    "Yes, because potential is constant along each field line.",
+    "No; inertia can make velocity differ from the instantaneous field direction.",
+    "No, because electric fields exert no force."
+   ]
+  },
+  {
+   "id": "MCQ-50",
+   "page": 14,
+   "prompt": "<p>A student analyzing particle paths claims: 'Yes, for every mass and initial velocity.' Which assessment is most precise?</p>",
+   "choices": [
+    "The claim fails because a field line gives acceleration direction for a positive charge, not necessarily its velocity path",
+    "The claim is fully correct; any difference is only a notation choice.",
+    "Changing the units would make the claim physically correct without changing its logic.",
+    "The claim becomes true for every static field, regardless of geometry or boundary data."
+   ]
+  },
+  {
+   "id": "FRQ-01",
+   "page": 14,
+   "title": "Path independence: analytic model",
+   "prompt": "<p>Two insulated routes connect points <i>A</i> and <i>B</i> in a settled electrostatic apparatus.</p><p><b>(a)</b> <b>[3 points]</b> Define the system, observation region, sign conventions, and the electrostatic law that controls the problem.</p><p><b>(b)</b> <b>[3 points]</b> Starting from ∇ <i>×</i> <b><i>E</i></b> <i>=</i> <b><i>0</i></b> and Stokes' theorem, derive or justify the relation <i>φ<sub>B</sub>-φ<sub>A</sub>=-∫<sub>A</sub><sup>B</sup></i> <b><i>E</i></b> <i>· d</i> <b><i>ℓ</i></b>. Do not quote the final result without connecting steps.</p><p><b>(c)</b> <b>[3 points]</b> Use the relation to determine the requested field, potential, flux, force, or scaling behavior, and interpret its direction or sign.</p><p><b>(d)</b> <b>[3 points]</b> Test the result with a limiting case and assess the assumptions the magnetic flux through the comparison loop is not changing. Explain how the conclusion would change if one assumption failed.</p>"
+  },
+  {
+   "id": "FRQ-02",
+   "page": 14,
+   "title": "Path independence: experimental audit",
+   "prompt": "<p>Two insulated routes connect points <i>A</i> and <i>B</i> in a settled electrostatic apparatus. A second team proposes to test the conclusion with field probes and potential measurements.</p><p><b>(a)</b> <b>[3 points]</b> Describe a diagram and measurement protocol that separates source geometry, observation coordinate, and probe response.</p><p><b>(b)</b> <b>[3 points]</b> Predict a graph that would test <i>φ<sub>B</sub>-φ<sub>A</sub>=-∫<sub>A</sub><sup>B</sup></i> <b><i>E</i></b> <i>· d</i> <b><i>ℓ</i></b>; label axes, sign, and the limiting behavior.</p><p><b>(c)</b> <b>[3 points]</b> A student obtains a result inconsistent with both routes yield the same potential difference. Identify two conceptual or systematic errors that could produce the discrepancy and show how each would affect the data.</p><p><b>(d)</b> <b>[3 points]</b> Propose a modified geometry or boundary condition that tests reverse one route and show that the resulting closed-loop integral is zero, and explain what outcome would support the electrostatic model.</p>"
+  },
+  {
+   "id": "FRQ-03",
+   "page": 14,
+   "title": "Two-charge superposition: analytic model",
+   "prompt": "<p>Two known point charges lie on an axis and the field is requested on their perpendicular bisector.</p><p><b>(a)</b> <b>[3 points]</b> Define the system, observation region, sign conventions, and the electrostatic law that controls the problem.</p><p><b>(b)</b> <b>[3 points]</b> Starting from Coulomb's law and vector superposition, derive or justify the relation <b><i>E</i></b> <i>=Σ<sub>i</sub> kq<sub>i</sub>(</i> <b><i>r</i></b> <i>-</i> <b><i>r</i></b><i><sub>i</sub>)/|</i> <b><i>r</i></b> <i>-</i> <b><i>r</i></b><i><sub>i</sub>|<sup>3</sup></i>. Do not quote the final result without connecting steps.</p><p><b>(c)</b> <b>[3 points]</b> Use the relation to determine the requested field, potential, flux, force, or scaling behavior, and interpret its direction or sign.</p><p><b>(d)</b> <b>[3 points]</b> Test the result with a limiting case and assess the assumptions the charges are pointlike and the medium is vacuum. Explain how the conclusion would change if one assumption failed.</p>"
+  },
+  {
+   "id": "FRQ-04",
+   "page": 15,
+   "title": "Two-charge superposition: experimental audit",
+   "prompt": "<p>Two known point charges lie on an axis and the field is requested on their perpendicular bisector. A second team proposes to test the conclusion with field probes and potential measurements.</p><p><b>(a)</b> <b>[3 points]</b> Describe a diagram and measurement protocol that separates source geometry, observation coordinate, and probe response.</p><p><b>(b)</b> <b>[3 points]</b> Predict a graph that would test <b><i>E</i></b> <i>=Σ<sub>i</sub> kq<sub>i</sub>(</i> <b><i>r</i></b> <i>-</i> <b><i>r</i></b><i><sub>i</sub>)/|</i> <b><i>r</i></b> <i>-</i> <b><i>r</i></b><i><sub>i</sub>|<sup>3</sup></i>; label axes, sign, and the limiting behavior.</p><p><b>(c)</b> <b>[3 points]</b> A student obtains a result inconsistent with symmetry cancels one component and retains the other. Identify two conceptual or systematic errors that could produce the discrepancy and show how each would affect the data.</p><p><b>(d)</b> <b>[3 points]</b> Propose a modified geometry or boundary condition that tests take the far limit and recover the field of the net charge or leading dipole, and explain what outcome would support the electrostatic model.</p>"
+  },
+  {
+   "id": "FRQ-05",
+   "page": 15,
+   "title": "Potential energy conversion: analytic model",
+   "prompt": "<p>A small charged bead moves between two labeled equipotentials without dissipative forces.</p><p><b>(a)</b> <b>[3 points]</b> Define the system, observation region, sign conventions, and the electrostatic law that controls the problem.</p><p><b>(b)</b> <b>[3 points]</b> Starting from energy conservation with <i>U=qφ</i>, derive or justify the relation <i>Δ K=-qΔφ</i>. Do not quote the final result without connecting steps.</p><p><b>(c)</b> <b>[3 points]</b> Use the relation to determine the requested field, potential, flux, force, or scaling behavior, and interpret its direction or sign.</p><p><b>(d)</b> <b>[3 points]</b> Test the result with a limiting case and assess the assumptions the source configuration remains fixed and radiation is negligible. Explain how the conclusion would change if one assumption failed.</p>"
+  },
+  {
+   "id": "FRQ-06",
+   "page": 15,
+   "title": "Potential energy conversion: experimental audit",
+   "prompt": "<p>A small charged bead moves between two labeled equipotentials without dissipative forces. A second team proposes to test the conclusion with field probes and potential measurements.</p><p><b>(a)</b> <b>[3 points]</b> Describe a diagram and measurement protocol that separates source geometry, observation coordinate, and probe response.</p><p><b>(b)</b> <b>[3 points]</b> Predict a graph that would test <i>Δ K=-qΔφ</i>; label axes, sign, and the limiting behavior.</p><p><b>(c)</b> <b>[3 points]</b> A student obtains a result inconsistent with the bead gains kinetic energy when its electric potential energy decreases. Identify two conceptual or systematic errors that could produce the discrepancy and show how each would affect the data.</p><p><b>(d)</b> <b>[3 points]</b> Propose a modified geometry or boundary condition that tests reverse the bead's charge and predict the reversed acceleration, and explain what outcome would support the electrostatic model.</p>"
+  },
+  {
+   "id": "FRQ-07",
+   "page": 16,
+   "title": "Gradient map: analytic model",
+   "prompt": "<p>A smooth two-dimensional function <i>φ(x,y)</i> is supplied as a measured potential map.</p><p><b>(a)</b> <b>[3 points]</b> Define the system, observation region, sign conventions, and the electrostatic law that controls the problem.</p><p><b>(b)</b> <b>[3 points]</b> Starting from <b><i>E</i></b> <i>=-</i> ∇ <i>φ</i>, derive or justify the relation <i>E<sub>x</sub>=-∂φ/∂ x, E<sub>y</sub>=-∂φ/∂ y</i>. Do not quote the final result without connecting steps.</p><p><b>(c)</b> <b>[3 points]</b> Use the relation to determine the requested field, potential, flux, force, or scaling behavior, and interpret its direction or sign.</p><p><b>(d)</b> <b>[3 points]</b> Test the result with a limiting case and assess the assumptions the interpolation is differentiable and measurements do not load the system. Explain how the conclusion would change if one assumption failed.</p>"
+  },
+  {
+   "id": "FRQ-08",
+   "page": 16,
+   "title": "Gradient map: experimental audit",
+   "prompt": "<p>A smooth two-dimensional function <i>φ(x,y)</i> is supplied as a measured potential map. A second team proposes to test the conclusion with field probes and potential measurements.</p><p><b>(a)</b> <b>[3 points]</b> Describe a diagram and measurement protocol that separates source geometry, observation coordinate, and probe response.</p><p><b>(b)</b> <b>[3 points]</b> Predict a graph that would test <i>E<sub>x</sub>=-∂φ/∂ x, E<sub>y</sub>=-∂φ/∂ y</i>; label axes, sign, and the limiting behavior.</p><p><b>(c)</b> <b>[3 points]</b> A student obtains a result inconsistent with the field points normal to contours toward lower potential. Identify two conceptual or systematic errors that could produce the discrepancy and show how each would affect the data.</p><p><b>(d)</b> <b>[3 points]</b> Propose a modified geometry or boundary condition that tests compare a finite potential difference with the local derivative as spacing shrinks, and explain what outcome would support the electrostatic model.</p>"
+  },
+  {
+   "id": "FRQ-09",
+   "page": 16,
+   "title": "Open-surface flux: analytic model",
+   "prompt": "<p>A tilted planar sensor of area <i>A</i> is placed in an approximately uniform electric field.</p><p><b>(a)</b> <b>[3 points]</b> Define the system, observation region, sign conventions, and the electrostatic law that controls the problem.</p><p><b>(b)</b> <b>[3 points]</b> Starting from the oriented flux definition, derive or justify the relation <i>Φ<sub>E</sub>=EAcosθ</i>. Do not quote the final result without connecting steps.</p><p><b>(c)</b> <b>[3 points]</b> Use the relation to determine the requested field, potential, flux, force, or scaling behavior, and interpret its direction or sign.</p><p><b>(d)</b> <b>[3 points]</b> Test the result with a limiting case and assess the assumptions the field is uniform over the sensor and <i>θ</i> is the angle to its normal. Explain how the conclusion would change if one assumption failed.</p>"
+  },
+  {
+   "id": "FRQ-10",
+   "page": 16,
+   "title": "Open-surface flux: experimental audit",
+   "prompt": "<p>A tilted planar sensor of area <i>A</i> is placed in an approximately uniform electric field. A second team proposes to test the conclusion with field probes and potential measurements.</p><p><b>(a)</b> <b>[3 points]</b> Describe a diagram and measurement protocol that separates source geometry, observation coordinate, and probe response.</p><p><b>(b)</b> <b>[3 points]</b> Predict a graph that would test <i>Φ<sub>E</sub>=EAcosθ</i>; label axes, sign, and the limiting behavior.</p><p><b>(c)</b> <b>[3 points]</b> A student obtains a result inconsistent with flux is maximal for a normal parallel to the field and zero for a tangent field. Identify two conceptual or systematic errors that could produce the discrepancy and show how each would affect the data.</p><p><b>(d)</b> <b>[3 points]</b> Propose a modified geometry or boundary condition that tests rotate the sensor through <i>180<sup>°</sup></i> and verify the sign reversal, and explain what outcome would support the electrostatic model.</p>"
+  },
+  {
+   "id": "FRQ-11",
+   "page": 17,
+   "title": "Closed-surface Gauss law: analytic model",
+   "prompt": "<p>An irregular closed balloon encloses several positive and negative point charges.</p><p><b>(a)</b> <b>[3 points]</b> Define the system, observation region, sign conventions, and the electrostatic law that controls the problem.</p><p><b>(b)</b> <b>[3 points]</b> Starting from Gauss' integral law, derive or justify the relation <i>∮</i> <b><i>E</i></b> <i>· d</i> <b><i>a</i></b> <i>=Q<sub>enc</sub>/ε<sub>0</sub></i>. Do not quote the final result without connecting steps.</p><p><b>(c)</b> <b>[3 points]</b> Use the relation to determine the requested field, potential, flux, force, or scaling behavior, and interpret its direction or sign.</p><p><b>(d)</b> <b>[3 points]</b> Test the result with a limiting case and assess the assumptions the surface is closed and no charge lies exactly on its ideal boundary. Explain how the conclusion would change if one assumption failed.</p>"
+  },
+  {
+   "id": "FRQ-12",
+   "page": 17,
+   "title": "Closed-surface Gauss law: experimental audit",
+   "prompt": "<p>An irregular closed balloon encloses several positive and negative point charges. A second team proposes to test the conclusion with field probes and potential measurements.</p><p><b>(a)</b> <b>[3 points]</b> Describe a diagram and measurement protocol that separates source geometry, observation coordinate, and probe response.</p><p><b>(b)</b> <b>[3 points]</b> Predict a graph that would test <i>∮</i> <b><i>E</i></b> <i>· d</i> <b><i>a</i></b> <i>=Q<sub>enc</sub>/ε<sub>0</sub></i>; label axes, sign, and the limiting behavior.</p><p><b>(c)</b> <b>[3 points]</b> A student obtains a result inconsistent with only the algebraic enclosed charge sets net flux. Identify two conceptual or systematic errors that could produce the discrepancy and show how each would affect the data.</p><p><b>(d)</b> <b>[3 points]</b> Propose a modified geometry or boundary condition that tests move an external charge and show that local flux changes but total flux does not, and explain what outcome would support the electrostatic model.</p>"
+  },
+  {
+   "id": "FRQ-13",
+   "page": 17,
+   "title": "Local divergence: analytic model",
+   "prompt": "<p>A small calibrated cube samples the electric field near a smooth volume charge distribution.</p><p><b>(a)</b> <b>[3 points]</b> Define the system, observation region, sign conventions, and the electrostatic law that controls the problem.</p><p><b>(b)</b> <b>[3 points]</b> Starting from the divergence theorem and Gauss' law, derive or justify the relation <i>V<sup>−1</sup>∮</i> <b><i>E</i></b> <i>· d</i> <b><i>a</i></b> <i>→ρ/ε<sub>0</sub></i> as the cube shrinks. Do not quote the final result without connecting steps.</p><p><b>(c)</b> <b>[3 points]</b> Use the relation to determine the requested field, potential, flux, force, or scaling behavior, and interpret its direction or sign.</p><p><b>(d)</b> <b>[3 points]</b> Test the result with a limiting case and assess the assumptions the field is differentiable across the shrinking cube. Explain how the conclusion would change if one assumption failed.</p>"
+  },
+  {
+   "id": "FRQ-14",
+   "page": 17,
+   "title": "Local divergence: experimental audit",
+   "prompt": "<p>A small calibrated cube samples the electric field near a smooth volume charge distribution. A second team proposes to test the conclusion with field probes and potential measurements.</p><p><b>(a)</b> <b>[3 points]</b> Describe a diagram and measurement protocol that separates source geometry, observation coordinate, and probe response.</p><p><b>(b)</b> <b>[3 points]</b> Predict a graph that would test <i>V<sup>−1</sup>∮</i> <b><i>E</i></b> <i>· d</i> <b><i>a</i></b> <i>→ρ/ε<sub>0</sub></i> as the cube shrinks; label axes, sign, and the limiting behavior.</p><p><b>(c)</b> <b>[3 points]</b> A student obtains a result inconsistent with net outward flux per small volume measures local charge density. Identify two conceptual or systematic errors that could produce the discrepancy and show how each would affect the data.</p><p><b>(d)</b> <b>[3 points]</b> Propose a modified geometry or boundary condition that tests place the cube near a point charge and explain why a distributional treatment is required, and explain what outcome would support the electrostatic model.</p>"
+  },
+  {
+   "id": "FRQ-15",
+   "page": 18,
+   "title": "Uniform solid sphere: analytic model",
+   "prompt": "<p>A nonconducting sphere of radius <i>R</i> carries uniform volume charge density.</p><p><b>(a)</b> <b>[3 points]</b> Define the system, observation region, sign conventions, and the electrostatic law that controls the problem.</p><p><b>(b)</b> <b>[3 points]</b> Starting from spherical symmetry and Gauss' law, derive or justify the relation <i>E(r)=ρ r/(3ε<sub>0</sub>)</i> for <i>r&lt;R</i>. Do not quote the final result without connecting steps.</p><p><b>(c)</b> <b>[3 points]</b> Use the relation to determine the requested field, potential, flux, force, or scaling behavior, and interpret its direction or sign.</p><p><b>(d)</b> <b>[3 points]</b> Test the result with a limiting case and assess the assumptions the charge remains fixed rather than redistributing as on a conductor. Explain how the conclusion would change if one assumption failed.</p>"
+  },
+  {
+   "id": "FRQ-16",
+   "page": 18,
+   "title": "Uniform solid sphere: experimental audit",
+   "prompt": "<p>A nonconducting sphere of radius <i>R</i> carries uniform volume charge density. A second team proposes to test the conclusion with field probes and potential measurements.</p><p><b>(a)</b> <b>[3 points]</b> Describe a diagram and measurement protocol that separates source geometry, observation coordinate, and probe response.</p><p><b>(b)</b> <b>[3 points]</b> Predict a graph that would test <i>E(r)=ρ r/(3ε<sub>0</sub>)</i> for <i>r&lt;R</i>; label axes, sign, and the limiting behavior.</p><p><b>(c)</b> <b>[3 points]</b> A student obtains a result inconsistent with the field rises linearly inside and joins an inverse-square exterior. Identify two conceptual or systematic errors that could produce the discrepancy and show how each would affect the data.</p><p><b>(d)</b> <b>[3 points]</b> Propose a modified geometry or boundary condition that tests check continuity at <i>r=R</i> and zero field at <i>r=0</i>, and explain what outcome would support the electrostatic model.</p>"
+  },
+  {
+   "id": "FRQ-17",
+   "page": 18,
+   "title": "Spherical potential: analytic model",
+   "prompt": "<p>The potential of a uniformly charged sphere is set to zero at infinity.</p><p><b>(a)</b> <b>[3 points]</b> Define the system, observation region, sign conventions, and the electrostatic law that controls the problem.</p><p><b>(b)</b> <b>[3 points]</b> Starting from <i>dφ/dr=-E<sub>r</sub></i>, derive or justify the relation <i>φ(r)=-∫<sub>∞</sub><sup>r</sup> E<sub>r</sub>(s) ds</i>. Do not quote the final result without connecting steps.</p><p><b>(c)</b> <b>[3 points]</b> Use the relation to determine the requested field, potential, flux, force, or scaling behavior, and interpret its direction or sign.</p><p><b>(d)</b> <b>[3 points]</b> Test the result with a limiting case and assess the assumptions there is no singular surface dipole layer. Explain how the conclusion would change if one assumption failed.</p>"
+  },
+  {
+   "id": "FRQ-18",
+   "page": 18,
+   "title": "Spherical potential: experimental audit",
+   "prompt": "<p>The potential of a uniformly charged sphere is set to zero at infinity. A second team proposes to test the conclusion with field probes and potential measurements.</p><p><b>(a)</b> <b>[3 points]</b> Describe a diagram and measurement protocol that separates source geometry, observation coordinate, and probe response.</p><p><b>(b)</b> <b>[3 points]</b> Predict a graph that would test <i>φ(r)=-∫<sub>∞</sub><sup>r</sup> E<sub>r</sub>(s) ds</i>; label axes, sign, and the limiting behavior.</p><p><b>(c)</b> <b>[3 points]</b> A student obtains a result inconsistent with potential is continuous and has a finite central value. Identify two conceptual or systematic errors that could produce the discrepancy and show how each would affect the data.</p><p><b>(d)</b> <b>[3 points]</b> Propose a modified geometry or boundary condition that tests differentiate the piecewise potential to recover both inside and outside fields, and explain what outcome would support the electrostatic model.</p>"
+  },
+  {
+   "id": "FRQ-19",
+   "page": 19,
+   "title": "Field-line map: analytic model",
+   "prompt": "<p>A student draws field lines and equipotentials for a mixed-sign charge configuration.</p><p><b>(a)</b> <b>[3 points]</b> Define the system, observation region, sign conventions, and the electrostatic law that controls the problem.</p><p><b>(b)</b> <b>[3 points]</b> Starting from <b><i>E</i></b> <i>=-</i> ∇ <i>φ</i> and uniqueness of field direction, derive or justify the relation <i>d</i> <b><i>r</i></b> <i>/ds parallel to</i> <b><i>E</i></b> with <b><i>E</i></b> <i>perpendicular to</i> equipotentials. Do not quote the final result without connecting steps.</p><p><b>(c)</b> <b>[3 points]</b> Use the relation to determine the requested field, potential, flux, force, or scaling behavior, and interpret its direction or sign.</p><p><b>(d)</b> <b>[3 points]</b> Test the result with a limiting case and assess the assumptions the drawing avoids singular source points and uses a consistent line-density scale. Explain how the conclusion would change if one assumption failed.</p>"
+  },
+  {
+   "id": "FRQ-20",
+   "page": 19,
+   "title": "Field-line map: experimental audit",
+   "prompt": "<p>A student draws field lines and equipotentials for a mixed-sign charge configuration. A second team proposes to test the conclusion with field probes and potential measurements.</p><p><b>(a)</b> <b>[3 points]</b> Describe a diagram and measurement protocol that separates source geometry, observation coordinate, and probe response.</p><p><b>(b)</b> <b>[3 points]</b> Predict a graph that would test <i>d</i> <b><i>r</i></b> <i>/ds parallel to</i> <b><i>E</i></b> with <b><i>E</i></b> <i>perpendicular to</i> equipotentials; label axes, sign, and the limiting behavior.</p><p><b>(c)</b> <b>[3 points]</b> A student obtains a result inconsistent with lines do not cross and point from higher toward lower potential. Identify two conceptual or systematic errors that could produce the discrepancy and show how each would affect the data.</p><p><b>(d)</b> <b>[3 points]</b> Propose a modified geometry or boundary condition that tests release charges of opposite sign and distinguish their acceleration from the field-line geometry, and explain what outcome would support the electrostatic model.</p>"
+  }
+ ]
+});

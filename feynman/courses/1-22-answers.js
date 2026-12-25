@@ -1,0 +1,602 @@
+Feynman.add('1-22', 'answers', {
+ "MCQ-01": {
+  "answer": "C",
+  "page": 3,
+  "why": "<p>Associativity permits regrouping while preserving the ordered sequence of operands.</p><p><b>Diagnostic connection:</b> Parentheses may move under associativity but cannot be ignored for an operation that lacks this law.</p>",
+  "other": {
+   "A": "<p>Closure asks whether results remain in a set; it does not describe regrouping three additions.</p>",
+   "B": "<p>Commutativity exchanges operand order, as in <i>a+b=b+a</i>.</p>",
+   "D": "<p>Distributivity connects two different operations, usually multiplication over addition.</p>"
+  }
+ },
+ "MCQ-02": {
+  "answer": "B",
+  "page": 3,
+  "why": "<p>The difference of any two integers is another integer.</p><p><b>Diagnostic connection:</b> Closure belongs to a named set and operation. A set closed under one operation may fail under another.</p>",
+  "other": {
+   "A": "<p>Subtracting a larger positive integer from a smaller one produces a nonpositive result outside the set.</p>",
+   "C": "<p>Positive rationals can produce zero or a negative rational under subtraction.</p>",
+   "D": "<p>Two irrational numbers can differ by a rational number, such as <i>√(2)-√(2)=0</i>.</p>"
+  }
+ },
+ "MCQ-03": {
+  "answer": "A",
+  "page": 3,
+  "why": "<p>Multiplying any real number by <i>1</i> leaves it unchanged.</p><p><b>Diagnostic connection:</b> Identity is operation specific: <i>0</i> serves addition, while <i>1</i> serves multiplication.</p>",
+  "other": {
+   "B": "<p>Zero is the additive identity and annihilates ordinary products.</p>",
+   "C": "<p>Multiplication by <i>-1</i> changes sign except for zero.</p>",
+   "D": "<p>Multiplication by <i>i</i> rotates a complex number rather than leaving every real number fixed.</p>"
+  }
+ },
+ "MCQ-04": {
+  "answer": "D",
+  "page": 4,
+  "why": "<p>Composition order matters, yet regrouping a compatible product does not.</p><p><b>Diagnostic connection:</b> Never infer commutativity from the multiplication symbol. Test the law for the actual objects and operation.</p>",
+  "other": {
+   "A": "<p>Matrix multiplication has the opposite combination: it is associative but generally noncommutative.</p>",
+   "B": "<p>Square matrices have an identity matrix of the same size.</p>",
+   "C": "<p>Matrix multiplication distributes over matrix addition on both appropriate sides.</p>"
+  }
+ },
+ "MCQ-05": {
+  "answer": "B",
+  "page": 4,
+  "why": "<p>The factor <i>a</i> is distributed across both terms of the sum.</p><p><b>Diagnostic connection:</b> Naming the law makes a symbolic step reproducible and clarifies which generalizations preserve it.</p>",
+  "other": {
+   "A": "<p>This exchanges addends and illustrates commutativity.</p>",
+   "C": "<p>This changes grouping and illustrates associativity.</p>",
+   "D": "<p>This identifies the additive identity.</p>"
+  }
+ },
+ "MCQ-06": {
+  "answer": "C",
+  "page": 4,
+  "why": "<p>Fractional scaling, matrix composition, and operator products cannot be defined adequately as a positive integer count of additions.</p><p><b>Diagnostic connection:</b> A useful extension keeps structural laws while expanding the operation's domain beyond its introductory interpretation.</p>",
+  "other": {
+   "A": "<p>Addition is associative in ordinary number systems and can underlie repeated addition.</p>",
+   "B": "<p>Positive integers support multiplication perfectly well.</p>",
+   "D": "<p>Repeated addition of integers remains integer; it does not automatically create irrational numbers.</p>"
+  }
+ },
+ "MCQ-07": {
+  "answer": "D",
+  "page": 4,
+  "why": "<p>A joule equals a newton-metre, so the terms share energy dimensions.</p><p><b>Diagnostic connection:</b> Dimensional consistency is necessary, though not sufficient, for physical equality.</p>",
+  "other": {
+   "A": "<p>Length and time have different dimensions and cannot be added.</p>",
+   "B": "<p>Mass and force are dimensionally different.</p>",
+   "C": "<p>Velocity and displacement differ by a time dimension.</p>"
+  }
+ },
+ "MCQ-08": {
+  "answer": "A",
+  "page": 5,
+  "why": "<p>Squaring after isolating the root gives <i>T<sup>2</sup>=4π<sup>2</sup>m/k</i>, hence <i>k=4π<sup>2</sup>m/T<sup>2</sup></i>.</p><p><b>Diagnostic connection:</b> Substitute the rearranged result back into the original relation and check <i>kg s<sup>−2</sup></i> units.</p>",
+  "other": {
+   "B": "<p>This places stiffness proportional to period squared, reversing the model's dependence.</p>",
+   "C": "<p>It fails to square both the period factor and <i>2π</i>.</p>",
+   "D": "<p>It puts mass in the denominator and has incorrect stiffness dimensions.</p>"
+  }
+ },
+ "MCQ-09": {
+  "answer": "C",
+  "page": 5,
+  "why": "<p>An inverse <i>q</i> would require <i>0q=1</i>, contradicting the multiplication rule <i>0q=0</i>.</p><p><b>Diagnostic connection:</b> Restrictions are part of algebraic statements. Omitting <i>b≠0</i> from cancellation can discard or invent solutions.</p>",
+  "other": {
+   "A": "<p>Zero has no ordinary multiplicative reciprocal, not two.</p>",
+   "B": "<p>Zero is rational and integer; classification as irrational is irrelevant.</p>",
+   "D": "<p>Division by a nonzero quantity is precisely multiplication's inverse operation.</p>"
+  }
+ },
+ "MCQ-10": {
+  "answer": "D",
+  "page": 5,
+  "why": "<p>Squaring maps positive and negative inputs to the same output and can create candidates that fail the original equation.</p><p><b>Diagnostic connection:</b> After a non-one-to-one step, return every candidate to the original equation rather than trusting only the transformed equation.</p>",
+  "other": {
+   "A": "<p>Addition of the same defined quantity is reversible by subtraction.</p>",
+   "B": "<p>A known nonzero constant has a reciprocal, making the step reversible.</p>",
+   "C": "<p>Subtraction is reversed by addition.</p>"
+  }
+ },
+ "MCQ-11": {
+  "answer": "A",
+  "page": 5,
+  "why": "<p>Solving <i>y=2x+3</i> for <i>x</i> gives <i>x=(y-3)/2</i>.</p><p><b>Diagnostic connection:</b> Composition checks the result: <i>f<sup>−1</sup>(f(x))=[(2x+3)-3]/2=x</i>.</p>",
+  "other": {
+   "B": "<p>This is a reciprocal expression, not the inverse function.</p>",
+   "C": "<p>It does not undo the original scaling and shift in reverse order.</p>",
+   "D": "<p>The shift must be subtracted before dividing.</p>"
+  }
+ },
+ "MCQ-12": {
+  "answer": "B",
+  "page": 6,
+  "why": "<p>Two inputs with opposite signs share one square, so a global single-valued inverse cannot select the original.</p><p><b>Diagnostic connection:</b> Restricting to <i>x≥0</i> or <i>x≤0</i> creates a one-to-one branch with a corresponding inverse.</p>",
+  "other": {
+   "A": "<p>Squaring produces all nonnegative real outputs.</p>",
+   "C": "<p>The derivative exists everywhere, although it vanishes at zero.</p>",
+   "D": "<p>Addition closure does not determine one-to-one behavior.</p>"
+  }
+ },
+ "MCQ-13": {
+  "answer": "C",
+  "page": 6,
+  "why": "<p><i>f<sup>−1</sup></i> reverses the input-output mapping, whereas <i>1/f(x)</i> reciprocates each nonzero output.</p><p><b>Diagnostic connection:</b> Superscript <i>-1</i> is overloaded notation, so the surrounding object and definition must determine meaning.</p>",
+  "other": {
+   "A": "<p>They coincide only in special accidental cases, not by definition.</p>",
+   "B": "<p>A reciprocal reverses nonzero multiplication, not addition.</p>",
+   "D": "<p>Non-one-to-one functions require domain restriction, and some mappings lack an inverse on the intended codomain.</p>"
+  }
+ },
+ "MCQ-14": {
+  "answer": "D",
+  "page": 6,
+  "why": "<p>Substitution detects extraneous candidates created by squaring.</p><p><b>Diagnostic connection:</b> Record radical-domain and sign restrictions before squaring; they can eliminate impossible candidates early.</p>",
+  "other": {
+   "A": "<p>Division by zero is never a validation step.</p>",
+   "B": "<p>Sign cannot be chosen without checking the original radical equation and its domain.</p>",
+   "C": "<p>Repeating an irreversible operation does not restore equivalence.</p>"
+  }
+ },
+ "MCQ-15": {
+  "answer": "A",
+  "page": 6,
+  "why": "<p>By definition, <i>r=log<sub>b</sub>x</i> means <i>b<sup>r</sup>=x</i>.</p><p><b>Diagnostic connection:</b> The restrictions on <i>b</i> and <i>x</i> ensure the real exponential is one-to-one and its output positive.</p>",
+  "other": {
+   "B": "<p>A reciprocal exponential is <i>b<sup>−x</sup></i>, not a logarithm.</p>",
+   "C": "<p>A square root is one particular power and does not invert arbitrary exponentiation.</p>",
+   "D": "<p>Remainders belong to division algorithms, not logarithmic inversion.</p>"
+  }
+ },
+ "MCQ-16": {
+  "answer": "B",
+  "page": 7,
+  "why": "<p>Products add exponents, so their logarithms add.</p><p><b>Diagnostic connection:</b> Test with <i>x=y=b</i>: the product law gives <i>log<sub>b</sub>(b<sup>2</sup>)=2=1+1</i>.</p>",
+  "other": {
+   "A": "<p>Logarithms do not turn addition inside an argument into addition of logarithms.</p>",
+   "C": "<p>Multiplying logarithms has no general product-law basis.</p>",
+   "D": "<p>A quotient produces subtraction: <i>log<sub>b</sub>x-log<sub>b</sub>y</i>.</p>"
+  }
+ },
+ "MCQ-17": {
+  "answer": "D",
+  "page": 7,
+  "why": "<p>Abstraction extracts laws that can apply to numbers, functions, matrices, and transformations.</p><p><b>Diagnostic connection:</b> A responsible abstraction states which properties are retained and which familiar properties are not assumed.</p>",
+  "other": {
+   "A": "<p>Abstraction preserves selected differences and structures rather than declaring all objects identical.</p>",
+   "B": "<p>Some useful products remain noncommutative.</p>",
+   "C": "<p>Terminology organizes calculation but does not replace it.</p>"
+  }
+ },
+ "MCQ-18": {
+  "answer": "B",
+  "page": 7,
+  "why": "<p>Integers are closed under addition, have identity zero and additive inverses, associate, and commute.</p><p><b>Diagnostic connection:</b> Verify every axiom with the stated set; one counterexample is enough to reject the classification.</p>",
+  "other": {
+   "A": "<p>Positive integers lack additive inverses and an additive identity within the set if zero is excluded.</p>",
+   "C": "<p>Nonzero reals are not closed under addition because opposites sum to zero.</p>",
+   "D": "<p>Singular matrices lack multiplicative inverses, and matrix multiplication is not commutative.</p>"
+  }
+ },
+ "MCQ-19": {
+  "answer": "A",
+  "page": 7,
+  "why": "<p>Linearity preserves sums and scalar multiples, while the zero function supplies the additive identity.</p><p><b>Diagnostic connection:</b> \"Vector\" in vector space means an element obeying structural laws, not necessarily a spatial displacement.</p>",
+  "other": {
+   "B": "<p>Products of solutions commonly generate new frequencies and leave the solution set.</p>",
+   "C": "<p>Vector-space elements need not be geometric arrows.</p>",
+   "D": "<p>Division by a function is not a vector-space operation and may be undefined.</p>"
+  }
+ },
+ "MCQ-20": {
+  "answer": "D",
+  "page": 8,
+  "why": "<p><i>a∗1=a·1=a</i>.</p><p><b>Diagnostic connection:</b> Identities belong to operations. Renaming multiplication with another symbol does not change its identity.</p>",
+  "other": {
+   "A": "<p>Zero is not in the positive-real set and would annihilate multiplication.</p>",
+   "B": "<p>Multiplication by <i>-1</i> changes sign and leaves the set.</p>",
+   "C": "<p>The imaginary unit is not a positive real number.</p>"
+  }
+ },
+ "MCQ-21": {
+  "answer": "B",
+  "page": 8,
+  "why": "<p>Definitions specify the objects and operations from which valid consequences follow.</p><p><b>Diagnostic connection:</b> Before manipulating a new symbol, locate its defining laws and domain rather than importing every familiar arithmetic rule.</p>",
+  "other": {
+   "A": "<p>Shape and typography do not establish algebraic behavior.</p>",
+   "C": "<p>Symbols can denote vectors, functions, matrices, complex numbers, or operations.</p>",
+   "D": "<p>A change of name alone leaves the operation's relation unchanged.</p>"
+  }
+ },
+ "MCQ-22": {
+  "answer": "C",
+  "page": 8,
+  "why": "<p>Ordinary vector division is not defined, and a shared-looking factor may not support cancellation.</p><p><b>Diagnostic connection:</b> Cancellation is multiplication by an inverse. If the relevant inverse or operation is undefined, the cancellation has no justification.</p>",
+  "other": {
+   "A": "<p>A known nonzero scalar has a reciprocal and can be canceled legitimately.</p>",
+   "B": "<p>Vector addition has inverses, so subtracting the same vector is valid.</p>",
+   "D": "<p>An invertible matrix has a two-sided inverse, though multiplication order must be preserved.</p>"
+  }
+ },
+ "MCQ-23": {
+  "answer": "A",
+  "page": 8,
+  "why": "<p>Nonlinear equations generate cross terms, so sums of solutions generally fail to remain solutions.</p><p><b>Diagnostic connection:</b> Superposition is powerful precisely because it has hypotheses. Apply it only after classifying the governing equation.</p>",
+  "other": {
+   "B": "<p>This is the standard homogeneous superposition principle.</p>",
+   "C": "<p>Constant scaling is also preserved by a homogeneous linear operator.</p>",
+   "D": "<p>Preserving addition is part of the definition of linearity.</p>"
+  }
+ },
+ "MCQ-24": {
+  "answer": "D",
+  "page": 9,
+  "why": "<p>Squaring the endpoints gives values below and above <i>2</i>.</p><p><b>Diagnostic connection:</b> A bracket is stronger than an unqualified rounded decimal because it explicitly states a guaranteed interval.</p>",
+  "other": {
+   "A": "<p><i>√(2)≈1.4142</i> is larger than <i>1.4</i>.</p>",
+   "B": "<p>It is larger than <i>1.41</i>.</p>",
+   "C": "<p>It is smaller than <i>1.415</i>, so this lower bound fails.</p>"
+  }
+ },
+ "MCQ-25": {
+  "answer": "B",
+  "page": 9,
+  "why": "<p>Choosing the half that retains the root reduces width by exactly two.</p><p><b>Diagnostic connection:</b> Robust linear convergence is slower than Newton iteration but comes with a simple guaranteed error bound.</p>",
+  "other": {
+   "A": "<p>Interval width changes linearly by a factor, not by squaring.</p>",
+   "C": "<p>Decimal-digit improvement depends on how interval width aligns with base ten.</p>",
+   "D": "<p>A finite number of bisections usually produces an approximation, not an exact irrational value.</p>"
+  }
+ },
+ "MCQ-26": {
+  "answer": "C",
+  "page": 9,
+  "why": "<p>Newton's method for <i>x<sup>2</sup>-N=0</i> simplifies to the average of <i>x<sub>n</sub></i> and <i>N/x<sub>n</sub></i>.</p><p><b>Diagnostic connection:</b> Substitution into the general Newton formula <i>x<sub>n+1</sub>=x<sub>n</sub>-f(x<sub>n</sub>)/f'(x<sub>n</sub>)</i> verifies the update.</p>",
+  "other": {
+   "A": "<p>It omits the derivative denominator and is not Newton's update.</p>",
+   "B": "<p>This scales the estimate rather than balancing it with a reciprocal partner.</p>",
+   "D": "<p>This expression is the residual, not the next estimate.</p>"
+  }
+ },
+ "MCQ-27": {
+  "answer": "A",
+  "page": 9,
+  "why": "<p>For positive values, <i>x<sub>n</sub>&gt;√(N)</i> implies <i>N/x<sub>n</sub>&lt;√(N)</i>.</p><p><b>Diagnostic connection:</b> Averaging the high and low partner explains the iteration geometrically and helps catch sign or reciprocal errors.</p>",
+  "other": {
+   "B": "<p>Their product is fixed at <i>N</i>, placing them on opposite sides of the root.</p>",
+   "C": "<p>Positive <i>N</i> divided by a finite positive estimate is not zero.</p>",
+   "D": "<p>It is defined whenever <i>x<sub>n</sub>≠0</i>.</p>"
+  }
+ },
+ "MCQ-28": {
+  "answer": "D",
+  "page": 10,
+  "why": "<p>A bracket or residual connects displayed digits to a quantitative error test.</p><p><b>Diagnostic connection:</b> Stable digits can be an artifact of rounding or finite precision; independent verification prevents false confidence.</p>",
+  "other": {
+   "A": "<p>Irrational real numbers are ordered and can be bracketed.</p>",
+   "B": "<p>Decimal approximations are useful when their precision is stated.</p>",
+   "C": "<p>Newton's method often converges rapidly from suitable starts.</p>"
+  }
+ },
+ "MCQ-29": {
+  "answer": "B",
+  "page": 10,
+  "why": "<p>The sequence is <i>1/2,1/4,1/8,..</i>, so the third factor carries <i>1/8</i>.</p><p><b>Diagnostic connection:</b> These powers form binary place weights. Their selectable sums build increasingly fine exponent approximations.</p>",
+  "other": {
+   "A": "<p>Successive square roots halve exponents rather than creating thirds.</p>",
+   "C": "<p><i>1/6</i> does not follow repeated halving.</p>",
+   "D": "<p><i>3/2</i> is larger than one and not a successive-root exponent.</p>"
+  }
+ },
+ "MCQ-30": {
+  "answer": "A",
+  "page": 10,
+  "why": "<p>Multiplying equal-base powers adds their exponents.</p><p><b>Diagnostic connection:</b> The construction turns multiplicative comparison into additive binary exponent selection, revealing the logarithm's structure.</p>",
+  "other": {
+   "B": "<p>Adding powers does not generally combine into a single power with summed exponent.</p>",
+   "C": "<p>Square roots generate the factor table; the exponential product law performs the bookkeeping.</p>",
+   "D": "<p>A factor is a numerical power of ten, not equal to its exponent label.</p>"
+  }
+ },
+ "MCQ-31": {
+  "answer": "C",
+  "page": 10,
+  "why": "<p>If <i>10<sup>r</sup></i> approaches <i>y</i>, the accumulated exponent <i>r</i> approaches <i>log<sub>10</sub>y</i>.</p><p><b>Diagnostic connection:</b> Check by exponentiation: <i>10<sup>0.30103</sup></i> is approximately <i>2</i>.</p>",
+  "other": {
+   "A": "<p>Squaring the target is unrelated to the selected exponent total.</p>",
+   "B": "<p>A reciprocal would require negating the logarithm, not summing positive selected weights.</p>",
+   "D": "<p>Square root is one exponent operation, not the final exponent label.</p>"
+  }
+ },
+ "MCQ-32": {
+  "answer": "D",
+  "page": 11,
+  "why": "<p>The decision fixes that binary place at zero and proceeds to the next finer weight.</p><p><b>Diagnostic connection:</b> Include/exclude decisions maintain a lower approximation while later smaller roots narrow the remaining gap.</p>",
+  "other": {
+   "A": "<p>Including the same factor twice changes the intended binary digit and overshoots further.</p>",
+   "B": "<p>The target defines the logarithm problem and should remain fixed.</p>",
+   "C": "<p>Smaller factors can still refine the exponent after one factor is rejected.</p>"
+  }
+ },
+ "MCQ-33": {
+  "answer": "A",
+  "page": 11,
+  "why": "<p>Finite binary fractions become arbitrarily fine as more powers of <i>1/2</i> are admitted.</p><p><b>Diagnostic connection:</b> Density supports approximation; convergence and a stopping rule determine how accurately a target exponent is represented.</p>",
+  "other": {
+   "B": "<p>Many real numbers have infinite, not finite, binary expansions.</p>",
+   "C": "<p>Irrational exponents remain noninteger.</p>",
+   "D": "<p>Choosing base ten changes labels but does not remove finite-stage error.</p>"
+  }
+ },
+ "MCQ-34": {
+  "answer": "B",
+  "page": 11,
+  "why": "<p>Add components: <i>3+1=4</i> and <i>2-5=-3</i>.</p><p><b>Diagnostic connection:</b> Rectangular complex addition is ordinary vector-component addition in the complex plane.</p>",
+  "other": {
+   "A": "<p>It subtracts real parts and adds imaginary magnitudes incorrectly.</p>",
+   "C": "<p>The imaginary parts have opposite signs and sum to <i>-3</i>, not <i>7</i>.</p>",
+   "D": "<p>The real parts add rather than subtract.</p>"
+  }
+ },
+ "MCQ-35": {
+  "answer": "C",
+  "page": 11,
+  "why": "<p>The imaginary unit is defined by <i>i<sup>2</sup>=-1</i>.</p><p><b>Diagnostic connection:</b> Consequences such as <i>i<sup>3</sup>=-i</i> and <i>i<sup>4</sup>=1</i> follow by ordinary associative multiplication.</p>",
+  "other": {
+   "A": "<p>Defining <i>i<sup>2</sup>=1</i> would not extend real roots of <i>-1</i>.</p>",
+   "B": "<p>A square changes power and cannot equal the original unit by definition.</p>",
+   "D": "<p><i>-i</i> is a fourth power-related direction, not the square.</p>"
+  }
+ },
+ "MCQ-36": {
+  "answer": "A",
+  "page": 12,
+  "why": "<p>Distribution gives <i>6-2i+3i-i<sup>2</sup>=7+i</i>.</p><p><b>Diagnostic connection:</b> Treat <i>i</i> algebraically through distribution, then reduce powers using <i>i<sup>2</sup>=-1</i>.</p>",
+  "other": {
+   "B": "<p>It fails to replace <i>-i<sup>2</sup></i> by <i>+1</i>.</p>",
+   "C": "<p>The cross terms combine to <i>+i</i>, not <i>-i</i>.</p>",
+   "D": "<p>Both the real correction and imaginary sign are wrong.</p>"
+  }
+ },
+ "MCQ-37": {
+  "answer": "B",
+  "page": 12,
+  "why": "<p>It keeps <i>4</i> and reverses the sign of the imaginary component.</p><p><b>Diagnostic connection:</b> Multiplying <i>4-3i</i> by <i>4+3i</i> gives real <i>25</i>.</p>",
+  "other": {
+   "A": "<p>Conjugation does not reverse the real part.</p>",
+   "C": "<p>This is the original multiplied by <i>-1</i>, not its conjugate.</p>",
+   "D": "<p>Reciprocal involves conjugation plus division by modulus squared.</p>"
+  }
+ },
+ "MCQ-38": {
+  "answer": "D",
+  "page": 12,
+  "why": "<p><i>|3+4i|=√(3<sup>2</sup>+4<sup>2</sup>)=5</i>.</p><p><b>Diagnostic connection:</b> Modulus is distance from the origin and is always nonnegative.</p>",
+  "other": {
+   "A": "<p>Adding component magnitudes ignores Euclidean geometry.</p>",
+   "B": "<p><i>25</i> is modulus squared.</p>",
+   "C": "<p>The number is not on the unit circle.</p>"
+  }
+ },
+ "MCQ-39": {
+  "answer": "A",
+  "page": 12,
+  "why": "<p>Multiplication by the denominator's conjugate makes its product <i>a<sup>2</sup>+b<sup>2</sup></i>, which is real.</p><p><b>Diagnostic connection:</b> Multiply numerator and denominator by the same nonzero conjugate to preserve the quotient.</p>",
+  "other": {
+   "B": "<p>Complex division can yield noninteger real and imaginary parts.</p>",
+   "C": "<p>The method preserves and recombines both components rather than simply removing the real part.</p>",
+   "D": "<p>Root branches require argument analysis, not merely conjugation.</p>"
+  }
+ },
+ "MCQ-40": {
+  "answer": "C",
+  "page": 12,
+  "why": "<p><i>r<sub>1</sub>e<sup>iθ</sup><sub>1</sub>r<sub>2</sub>e<sup>iθ</sup><sub>2</sub>=r<sub>1</sub>r<sub>2</sub>e<sup>i(θ</sup><sub>1</sub><sup>+θ</sup><sub>2</sub><sup>)</sup></i>.</p><p><b>Diagnostic connection:</b> Polar form turns multiplication into radial scaling plus rotation.</p>",
+  "other": {
+   "A": "<p>It reverses the correct roles of radial scale and angular phase.</p>",
+   "B": "<p>Subtraction and division describe neither a general product nor its geometry.</p>",
+   "D": "<p>Both modulus and argument generally change.</p>"
+  }
+ },
+ "MCQ-41": {
+  "answer": "B",
+  "page": 13,
+  "why": "<p>Dividing argument branches <i>2π k</i> by three gives <i>0,2π/3,4π/3</i>.</p><p><b>Diagnostic connection:</b> The roots are equally spaced on the unit circle and form an equilateral triangle.</p>",
+  "other": {
+   "A": "<p>These angles are separated by <i>π/3</i>, not the required <i>2π/3</i>.</p>",
+   "C": "<p>The angle <i>π</i> cubes to argument <i>3π</i>, giving <i>-1</i>, not <i>1</i>.</p>",
+   "D": "<p>These are not equally spaced by <i>2π/3</i>.</p>"
+  }
+ },
+ "MCQ-42": {
+  "answer": "D",
+  "page": 13,
+  "why": "<p>A nonzero complex number has <i>n</i> distinct <i>n</i>th roots.</p><p><b>Diagnostic connection:</b> Use <i>k=0,...,n-1</i>; later integer values repeat earlier directions.</p>",
+  "other": {
+   "A": "<p>A principal root is a convention, not the complete solution set.</p>",
+   "B": "<p>Two is correct only when <i>n=2</i>.</p>",
+   "C": "<p>Arguments differing by <i>2π n</i> collapse to the same <i>n</i> distinct root directions.</p>"
+  }
+ },
+ "MCQ-43": {
+  "answer": "A",
+  "page": 13,
+  "why": "<p>Full turns do not change a direction, so <i>θ</i> and <i>θ+2π k</i> describe the same number.</p><p><b>Diagnostic connection:</b> Argument periodicity is the source of multiple logarithm and root branches in complex analysis.</p>",
+  "other": {
+   "B": "<p>Modulus is conventionally nonnegative.</p>",
+   "C": "<p>Conjugation reverses the argument sign and imaginary component.</p>",
+   "D": "<p>The complex plane has ordinary plane angles.</p>"
+  }
+ },
+ "MCQ-44": {
+  "answer": "C",
+  "page": 13,
+  "why": "<p>Power-series grouping gives <i>e<sup>iθ</sup>=cosθ+isinθ</i>.</p><p><b>Diagnostic connection:</b> The identity unites exponential multiplication with angle addition and rotation.</p>",
+  "other": {
+   "A": "<p>A real exponential lacks the imaginary unit in the exponent and does not trace the unit circle.</p>",
+   "B": "<p>Hyperbolic functions describe a different decomposition.</p>",
+   "D": "<p>The base and right-side form are not Euler's relation.</p>"
+  }
+ },
+ "MCQ-45": {
+  "answer": "D",
+  "page": 14,
+  "why": "<p><i>cosπ=-1</i> and <i>sinπ=0</i>.</p><p><b>Diagnostic connection:</b> This gives the compact identity <i>e<sup>iπ</sup>+1=0</i>.</p>",
+  "other": {
+   "A": "<p><i>e<sup>i2π</sup>=1</i>, not the half-turn value.</p>",
+   "B": "<p><i>i</i> occurs at argument <i>π/2</i>.</p>",
+   "C": "<p>Complex exponentials are never zero.</p>"
+  }
+ },
+ "MCQ-46": {
+  "answer": "A",
+  "page": 14,
+  "why": "<p><i>cos<sup>2</sup>θ+sin<sup>2</sup>θ=1</i>, so the unit-circle point has modulus one.</p><p><b>Diagnostic connection:</b> Imaginary exponent changes phase while real exponent changes magnitude.</p>",
+  "other": {
+   "B": "<p>Argument and modulus are distinct.</p>",
+   "C": "<p>That is the magnitude behavior of a real exponential <i>e<sup>θ</sup></i>, not an imaginary exponent.</p>",
+   "D": "<p>A complex exponential is nonzero.</p>"
+  }
+ },
+ "MCQ-47": {
+  "answer": "B",
+  "page": 14,
+  "why": "<p>Both trigonometric components repeat when <i>θ</i> advances by <i>2π</i>.</p><p><b>Diagnostic connection:</b> Periodicity also follows from <i>e<sup>i(θ+2π)</sup>=e<sup>iθ</sup>e<sup>i2π</sup>=e<sup>iθ</sup></i>.</p>",
+  "other": {
+   "A": "<p>The exponent varies with <i>θ</i>.</p>",
+   "C": "<p>Nonconstant real exponentials are not periodic.</p>",
+   "D": "<p>Multiplication by <i>i</i> advances phase by a quarter turn rather than destroying it.</p>"
+  }
+ },
+ "MCQ-48": {
+  "answer": "D",
+  "page": 14,
+  "why": "<p>Chain rule gives the factor <i>iω</i>.</p><p><b>Diagnostic connection:</b> Each derivative rotates phase by a quarter cycle and multiplies magnitude by <i>ω</i>.</p>",
+  "other": {
+   "A": "<p>It omits the imaginary unit from the chain-rule derivative.</p>",
+   "B": "<p>This is the second derivative.</p>",
+   "C": "<p>It resembles integration rather than differentiation.</p>"
+  }
+ },
+ "MCQ-49": {
+  "answer": "A",
+  "page": 15,
+  "why": "<p>Euler's relation makes the real component exactly <i>Acos(ω t-φ)</i>.</p><p><b>Diagnostic connection:</b> Always state whether the real or imaginary part represents the physical observable.</p>",
+  "other": {
+   "B": "<p>Modulus removes oscillatory phase and stays <i>A</i>.</p>",
+   "C": "<p>The imaginary unit alone contains neither amplitude nor time dependence.</p>",
+   "D": "<p>Setting time to zero discards the motion.</p>"
+  }
+ },
+ "MCQ-50": {
+  "answer": "C",
+  "page": 15,
+  "why": "<p>One complex coefficient packages two real coefficients and makes multiplication, differentiation, and phase addition efficient.</p><p><b>Diagnostic connection:</b> A representation simplifies reasoning only when the map back to observables is explicit.</p>",
+  "other": {
+   "A": "<p>Complex representation is calculational; the defined measured output remains real.</p>",
+   "B": "<p>Phase convention remains essential for interpreting complex amplitudes.</p>",
+   "D": "<p>Complex methods are especially effective for linear harmonic systems.</p>"
+  }
+ },
+ "FRQ-01": {
+  "page": 19,
+  "why": "<p><b>(a)</b> Closure means integer inputs give an integer sum. Associativity is <i>a+(b+c)=(a+b)+c</i>. Commutativity is <i>a+b=b+a</i>. These are separate statements about set membership, grouping, and order.</p><p><b>(b)</b> Additive identity is <i>0</i>, with inverse <i>-a</i>. Multiplicative identity is <i>1</i>. Integer <i>a</i> has an integer multiplicative inverse only for <i>a=±1</i>; general reciprocals leave the integers.</p><p><b>(c)</b> Arrange <i>a</i> rows with <i>b+c</i> objects. Splitting each row into blocks of <i>b</i> and <i>c</i> gives <i>a(b+c)=ab+ac</i>.</p><p><b>(d)</b> Positive integers remain closed under addition and multiplication, but additive identity <i>0</i>, additive inverses, and subtraction closure are lost.</p>",
+  "review": "<ul><li><b>(a), 3 points:</b> Three accurate definitions/examples (1 each).</li><li><b>(b), 3 points:</b> Both identities (1), additive inverse (1), integer reciprocal limitation (1).</li><li><b>(c), 3 points:</b> Coherent array/repeated-sum model (2), correct identity (1).</li><li><b>(d), 3 points:</b> Two preserved properties (1), two lost properties (2).</li></ul><p><b>Acceptable alternatives:</b> A set-partition or symbolic repeated-sum proof of distributivity is acceptable.</p><p><b>Common errors:</b> Confusing closure with associativity; claiming every nonzero integer has integer reciprocal; including zero among positive integers without saying so.</p>"
+ },
+ "FRQ-02": {
+  "page": 19,
+  "why": "<p><b>(a)</b></p><span data-pending=\"1-22A-19-19\"></span><p><b>(b)</b></p><span data-pending=\"1-22A-20-15\"></span><p><b>(c)</b> The unequal products disprove commutativity. They say nothing against associativity, which compares <i>(</i><b><i>AB</i></b><i>)</i><b><i>C</i></b> with <b><i>A</i></b><i>(</i><b><i>BC</i></b><i>)</i> without changing order.</p><p><b>(d)</b> Matrices can represent successive shears; reversing their order changes the final transformation. Real-number cancellation and reordering cannot be imported unless an inverse exists and order is preserved.</p>",
+  "review": "<ul><li><b>(a), 3 points:</b> Four correct entries with multiplication shown (3).</li><li><b>(b), 3 points:</b> Four correct entries with multiplication shown (3).</li><li><b>(c), 3 points:</b> Noncommutativity (1), defines associativity (1), distinguishes tests (1).</li><li><b>(d), 3 points:</b> Transformation interpretation (2), valid limitation (1).</li></ul><p><b>Acceptable alternatives:</b> Acting on a test vector can demonstrate order dependence.</p><p><b>Common errors:</b> Entrywise multiplication; comparing groupings while reversing order; assuming every nonzero matrix is invertible.</p>"
+ },
+ "FRQ-03": {
+  "page": 20,
+  "why": "<p><b>(a)</b> Squaring gives <i>T<sup>2</sup>=4π<sup>2</sup>L/g</i>, so</p><span data-pending=\"1-22A-20-16\"></span><p><b>(b)</b> Radians and <i>4π<sup>2</sup></i> are dimensionless; <i>[L/T<sup>2</sup>]=m s<sup>−2</sup></i>.</p><p><b>(c)</b></p><span data-pending=\"1-22A-20-17\"></span><p><b>(d)</b> Since <i>g∼ LT<sup>−2</sup></i>,</p><span data-pending=\"1-22A-21-22\"></span><p>so <i>u<sub>g</sub>/g=1.02%</i>, about <i>0.10 m s<sup>−2</sup></i>. Finite amplitude, length definition, drag, or pivot friction limits the simple model.</p>",
+  "review": "<ul><li><b>(a), 3 points:</b> Isolates root (1), squares correctly (1), final formula (1).</li><li><b>(b), 3 points:</b> Dimensionless factors (1), dimension calculation (1), correct unit (1).</li><li><b>(c), 3 points:</b> Substitution (1), arithmetic (1), <i>9.76</i> with units (1).</li><li><b>(d), 3 points:</b> Sensitivity factors (1), <i>1.02%</i> or <i>0.10</i> (1), model limit (1).</li></ul><p><b>Acceptable alternatives:</b> Worst-case linear addition is acceptable if labeled rather than called standard uncertainty.</p><p><b>Common errors:</b> Forgetting the square on <i>T</i>; adding length and timing percentages without factor two; treating extra digits as accuracy.</p>"
+ },
+ "FRQ-04": {
+  "page": 21,
+  "why": "<p><b>(a)</b> Require <i>x+4≥0</i> and <i>x-2≥0</i>, hence <i>x≥2</i>.</p><p><b>(b)</b> Squaring gives</p><span data-pending=\"1-22A-21-23\"></span><p>so <i>x<sup>2</sup>-5x=0</i> and candidates are <i>x=0,5</i>.</p><p><b>(c)</b> <i>x=0</i> violates <i>x≥2</i> and gives <i>2≠-2</i>. For <i>x=5</i>, <i>3=3</i>, so the only solution is <i>5</i>.</p><p><b>(d)</b> Squaring is many-to-one because <i>a</i> and <i>-a</i> share a square. Absolute value and cosine over unrestricted domains are other many-to-one operations.</p>",
+  "review": "<ul><li><b>(a), 3 points:</b> Radical domain (1), sign condition (1), combined <i>x≥2</i> (1).</li><li><b>(b), 3 points:</b> Correct square (1), quadratic (1), both candidates (1).</li><li><b>(c), 3 points:</b> Rejects zero (1), verifies five (1), final set (1).</li><li><b>(d), 3 points:</b> Many-to-one reasoning (2), valid second example (1).</li></ul><p><b>Acceptable alternatives:</b> Domain rejection alone is enough for <i>x=0</i>, though substitution remains good practice.</p><p><b>Common errors:</b> Writing <i>√(x+4)=|x-2|</i> after losing the original sign; retaining both quadratic roots; expanding the square incorrectly.</p>"
+ },
+ "FRQ-05": {
+  "page": 22,
+  "why": "<p><b>(a)</b> From <i>y=3x-5</i>, <i>x=(y+5)/3</i>, so</p><span data-pending=\"1-22A-22-19\"></span><p>Both <i>f<sup>−1</sup>(f(x))=[3x-5+5]/3=x</i> and <i>f(f<sup>−1</sup>(y))=y</i>.</p><p><b>(b)</b></p><span data-pending=\"1-22A-22-20\"></span><p><b>(c)</b> The inverse function undoes the input-output mapping; the reciprocal multiplies a nonzero output to one. Their formulas and domains differ.</p><p><b>(d)</b> <i>g(x)=x<sup>2</sup></i> needs restriction, for example <i>x≥0</i>, giving <i>g<sup>−1</sup>(y)=√(y)</i> for <i>y≥0</i>.</p>",
+  "review": "<ul><li><b>(a), 3 points:</b> Derivation (1), formula (1), both compositions (1).</li><li><b>(b), 3 points:</b> Reciprocal formula (2), excluded point (1).</li><li><b>(c), 3 points:</b> Two correct definitions (2), distinction (1).</li><li><b>(d), 3 points:</b> Suitable function (1), valid restricted domain (1), inverse/range (1).</li></ul><p><b>Acceptable alternatives:</b> Any one-to-one restriction of a familiar many-to-one function is valid.</p><p><b>Common errors:</b> Using <i>(3x-5)<sup>−1</sup></i> ambiguously; omitting the reciprocal's pole; giving <i>±√(y)</i> as a single-valued inverse.</p>"
+ },
+ "FRQ-06": {
+  "page": 22,
+  "why": "<p><b>(a)</b> Let <i>p=log<sub>b</sub>x</i> and <i>q=log<sub>b</sub>y</i>. Then <i>x=b<sup>p</sup>,y=b<sup>q</sup></i>, so <i>xy=b<sup>p+q</sup></i>, giving <i>log<sub>b</sub>(xy)=p+q</i>.</p><p><b>(b)</b> Similarly <i>x/y=b<sup>p-q</sup></i>, so logs subtract. Also <i>x<sup>r</sup>=b<sup>pr</sup></i>, so <i>log<sub>b</sub>(x<sup>r</sup>)=rlog<sub>b</sub>x</i> when real domains permit.</p><p><b>(c)</b></p><span data-pending=\"1-22A-22-21\"></span><p><b>(d)</b> Require <i>b&gt;0,b≠1,x&gt;0,y&gt;0</i>. In part (c), bases and exponential outputs are positive. Real <i>x<sup>r</sup></i> needs appropriate domain when <i>r</i> is not integer.</p>",
+  "review": "<ul><li><b>(a), 3 points:</b> Defines exponents (1), product law (1), conclusion (1).</li><li><b>(b), 3 points:</b> Quotient law (1), power law (1), domain caveat (1).</li><li><b>(c), 3 points:</b> Log step (1), ratio (1), <i>x=1.7894</i> (1).</li><li><b>(d), 3 points:</b> Base restrictions (1), argument restrictions (1), power-domain care (1).</li></ul><p><b>Acceptable alternatives:</b> Common logarithms produce the same result.</p><p><b>Common errors:</b> Applying a log to a sum termwise; omitting the <i>-1</i>; using a negative log argument; rounding the ratio too early.</p>"
+ },
+ "FRQ-07": {
+  "page": 23,
+  "why": "<p><b>(a)</b> Identity is <i>1</i> because <i>a∗1=a</i>. The <i>∗</i>-inverse of <i>a&gt;0</i> is <i>1/a</i>.</p><p><b>(b)</b> <i>(a∗ b)∗ c=(ab)c=a(bc)=a∗(b∗ c)</i>, and <i>a∗ b=ab=ba=b∗ a</i>.</p><p><b>(c)</b></p><span data-pending=\"1-22A-23-22\"></span><p>Thus logarithm maps positive multiplication to real addition.</p><p><b>(d)</b> The identity and inverse depend on the defined operation, not its printed symbol or informal name. Abstraction preserves a relation while changing representation.</p>",
+  "review": "<ul><li><b>(a), 3 points:</b> Identity with check (1), inverse (1), positive-domain note (1).</li><li><b>(b), 3 points:</b> Associativity proof (2), commutativity proof (1).</li><li><b>(c), 3 points:</b> Applies definition (1), log law (1), structural interpretation (1).</li><li><b>(d), 3 points:</b> Operation-specific meaning (2), abstraction lesson (1).</li></ul><p><b>Acceptable alternatives:</b> Base-<i>b</i> logarithm works equally well.</p><p><b>Common errors:</b> Choosing zero as identity; additive inverse <i>-a</i>; claiming the map is <i>ln(ab)=ln aln b</i>.</p>"
+ },
+ "FRQ-08": {
+  "page": 24,
+  "why": "<p><b>(a)</b> If <i>L[y]=y''+9y</i>, then <i>L[af+bg]=aL[f]+bL[g]=0</i>. Therefore sums and scalar multiples remain in <i>V</i>.</p><p><b>(b)</b> The zero function solves the equation and is additive identity. The inverse of <i>f</i> is <i>-f</i>, also a solution.</p><p><b>(c)</b> Choose <i>f=g=cos3t</i>. Their product is</p><span data-pending=\"1-22A-24-21\"></span><p>which does not satisfy <i>y''+9y=0</i>.</p><p><b>(d)</b> \"Vector\" means an element of a vector space obeying addition and scalar laws. It need not be a spatial arrow; here it is an entire function.</p>",
+  "review": "<ul><li><b>(a), 3 points:</b> Operator linearity (1), sum (1), scalar closure (1).</li><li><b>(b), 3 points:</b> Zero (1), inverse (1), verifies membership (1).</li><li><b>(c), 3 points:</b> Valid solution pair (1), product identity (1), failure check (1).</li><li><b>(d), 3 points:</b> Structural definition (2), function interpretation (1).</li></ul><p><b>Acceptable alternatives:</b> <i>sin3tcos3t</i> or another explicit counterexample is acceptable.</p><p><b>Common errors:</b> Assuming products are required vector-space operations; calling zero a number rather than zero function; failing to test the product.</p>"
+ },
+ "FRQ-09": {
+  "page": 24,
+  "why": "<p><b>(a)</b> Start <i>[2,3]</i>. <i>2.5<sup>2</sup>=6.25&gt;5</i>, giving <i>[2,2.5]</i>. <i>2.25<sup>2</sup>=5.0625&gt;5</i>, giving <i>[2,2.25]</i>. <i>2.125<sup>2</sup>=4.515625&lt;5</i>, giving <i>[2.125,2.25]</i>. <i>2.1875<sup>2</sup>=4.785156&lt;5</i>, giving <i>[2.1875,2.25]</i>.</p><p><b>(b)</b> Midpoint is <i>2.21875</i>.</p><p><b>(c)</b> The root lies within half the width of the midpoint:</p><span data-pending=\"1-22A-24-22\"></span><p><b>(d)</b> Width halves each iteration, giving linear convergence. Bisection retains a guaranteed bracket and is robust even when derivatives are poor.</p>",
+  "review": "<ul><li><b>(a), 3 points:</b> Four correct midpoints/tests (2), bracket updates (1).</li><li><b>(b), 3 points:</b> Final bracket (1), midpoint calculation (1), ordered result (1).</li><li><b>(c), 3 points:</b> Width (1), half-width logic (1), bound (1).</li><li><b>(d), 3 points:</b> Halving rate (1), robustness advantage (1), comparison (1).</li></ul><p><b>Acceptable alternatives:</b> Reporting the full-width bound is acceptable if explicitly conservative.</p><p><b>Common errors:</b> Selecting the wrong half; assuming midpoint is exact; giving decimal places without a bound.</p>"
+ },
+ "FRQ-10": {
+  "page": 25,
+  "why": "<p><b>(a)</b> For <i>f(x)=x<sup>2</sup>-7</i>, Newton gives</p><span data-pending=\"1-22A-25-13\"></span><p><b>(b)</b></p><span data-pending=\"1-22A-25-14\"></span><span data-pending=\"1-22A-25-15\"></span><span data-pending=\"1-22A-25-16\"></span><p><b>(c)</b> Carrying the exact iterate <i>x<sub>3</sub>=32257/12192</i> gives</p><span data-pending=\"1-22A-25-17\"></span><p>Thus the iterate satisfies the defining equation to a residual below <i>7×10<sup>−9</sup></i>. If only the displayed decimal <i>2.645751312</i> is squared, the final digits vary slightly because that decimal has already been rounded.</p><p><b>(d)</b> Newton is locally quadratic and much faster, but it lacks bisection's automatic bracket and can fail from poor starts in general problems. Stop when residual and successive change are below tolerances compatible with arithmetic precision.</p>",
+  "review": "<ul><li><b>(a), 3 points:</b> General formula (1), derivative (1), simplified update (1).</li><li><b>(b), 3 points:</b> Three accurate iterates (1 each).</li><li><b>(c), 3 points:</b> Squares estimate (1), residual scale (1), interpretation (1).</li><li><b>(d), 3 points:</b> Rate comparison (1), robustness caveat (1), stopping rule (1).</li></ul><p><b>Acceptable alternatives:</b> Nearby final digits from rounded intermediate arithmetic earn credit if method is clear.</p><p><b>Common errors:</b> Omitting the average factor; replacing <i>7/x<sub>n</sub></i> by <i>7x<sub>n</sub></i>; reporting stable digits without a residual.</p>"
+ },
+ "FRQ-11": {
+  "page": 26,
+  "why": "<p><b>(a)</b> Repeated square roots halve exponents: <i>10→10<sup>1/2</sup>→10<sup>1/4</sup>→10<sup>1/8</sup></i>. Products add selected binary weights.</p><p><b>(b)</b> Start with <i>10<sup>1/4</sup>=1.77828&lt;2</i>, include <i>1/4</i>. The <i>1/8</i> factor gives <i>2.3714&gt;2</i>, exclude. The <i>1/16</i> factor gives <i>2.0535&gt;2</i>, exclude. Include <i>1/32</i>: product <i>1.91095</i>. Include <i>1/64</i>: product <i>1.98095</i>.</p><p><b>(c)</b> Selected exponent is</p><span data-pending=\"1-22A-26-24\"></span><p>It is <i>0.004155</i> below <i>0.30103</i>.</p><p><b>(d)</b> Later factors approach one and provide ever finer binary weights. Maintain a lower included product and an upper exponent obtained by tentatively adding the next remaining geometric tail or by bracketing the next include decision.</p>",
+  "review": "<ul><li><b>(a), 3 points:</b> Halving sequence (1), binary labels (1), product/exponent law (1).</li><li><b>(b), 3 points:</b> Correct decisions through <i>1/64</i> (2), running products (1).</li><li><b>(c), 3 points:</b> Weight sum (1), decimal (1), comparison (1).</li><li><b>(d), 3 points:</b> Refinement argument (1), convergence concept (1), valid upper-bound method (1).</li></ul><p><b>Acceptable alternatives:</b> Small differences in running products from rounded factors are acceptable.</p><p><b>Common errors:</b> Including an overshooting factor; adding numerical factors instead of multiplying; calling <i>0.296875</i> exact.</p>"
+ },
+ "FRQ-12": {
+  "page": 26,
+  "why": "<p><b>(a)</b> Generate <i>10<sup>1/2</sup>,10<sup>1/4</sup>,10<sup>1/8</sup>,..</i> by repeated square roots, retaining more arithmetic precision than the final result.</p><p><b>(b)</b> Maintain product <i>P≤7</i> and exponent sum <i>r</i>. At weight <i>2<sup>−n</sup></i>, include its factor if <i>P</i> times that factor remains at most <i>7</i>; otherwise exclude. The invariant is <i>P=10<sup>r</sup>≤7</i>.</p><p><b>(c)</b> Stop when remaining exponent tail is below a requested log tolerance, or when upper and lower products imply an exponent bracket narrower than that tolerance.</p><p><b>(d)</b> Rounded roots bias later products; very many products can underflow toward one or accumulate error. Use guard digits, periodic recomputation, interval bounds, and compare by exponentiating the final result. Input uncertainty in <i>7</i> limits meaningful digits.</p>",
+  "review": "<ul><li><b>(a), 3 points:</b> Correct root sequence (2), guard precision (1).</li><li><b>(b), 3 points:</b> Include/exclude rule (1), updates (1), invariant (1).</li><li><b>(c), 3 points:</b> Quantitative stopping criterion (2), ties to target accuracy (1).</li><li><b>(d), 3 points:</b> Two limitations (1), two checks/mitigations (2).</li></ul><p><b>Acceptable alternatives:</b> Maintaining both explicit lower and upper exponent bounds is equivalent.</p><p><b>Common errors:</b> Replacing multiplication by addition; stopping after one rejected factor; ignoring accumulated rounding; claiming more digits than the input supports.</p>"
+ },
+ "FRQ-13": {
+  "page": 27,
+  "why": "<p><b>(a)</b></p><span data-pending=\"1-22A-27-16\"></span><p><b>(b)</b></p><span data-pending=\"1-22A-27-17\"></span><p><b>(c)</b> Multiply by <i>w^*=-1-3i</i>:</p><span data-pending=\"1-22A-27-18\"></span><p><b>(d)</b></p><span data-pending=\"1-22A-28-18\"></span>",
+  "review": "<ul><li><b>(a), 3 points:</b> Sum (1), difference (1), component signs (1).</li><li><b>(b), 3 points:</b> Distribution (1), <i>i<sup>2</sup></i> reduction (1), <i>13+11i</i> (1).</li><li><b>(c), 3 points:</b> Conjugate method (1), real denominator (1), quotient (1).</li><li><b>(d), 3 points:</b> Product setup (1), arithmetic (1), recovers <i>z</i> (1).</li></ul><p><b>Acceptable alternatives:</b> Polar division earns full credit if conversion is accurate.</p><p><b>Common errors:</b> Using <i>i<sup>2</sup>=1</i>; conjugating only numerator; denominator <i>-8</i>; failing to verify.</p>"
+ },
+ "FRQ-14": {
+  "page": 28,
+  "why": "<p><b>(a)</b></p><span data-pending=\"1-22A-28-19\"></span><p>The point is in quadrant II with reference angle <i>π/3</i>, so principal argument is <i>2π/3</i>.</p><p><b>(b)</b></p><span data-pending=\"1-22A-28-20\"></span><p><b>(c)</b></p><span data-pending=\"1-22A-28-21\"></span><p><b>(d)</b> Conjugation reflects across the real axis: <i>z^*=-3-3√(3) i</i>. Then <i>zz^*=|z|<sup>2</sup>=36</i>.</p>",
+  "review": "<ul><li><b>(a), 3 points:</b> Modulus (1), quadrant (1), argument (1).</li><li><b>(b), 3 points:</b> Three consistent forms (1 each).</li><li><b>(c), 3 points:</b> Modulus power (1), angle reduction (1), rectangular result (1).</li><li><b>(d), 3 points:</b> Reflection (1), conjugate (1), product (1).</li></ul><p><b>Acceptable alternatives:</b> Argument <i>-4π/3</i> is equivalent when labeled nonprincipal.</p><p><b>Common errors:</b> Choosing quadrant I; raising modulus only to two; forgetting angle periodicity; claiming conjugation changes modulus.</p>"
+ },
+ "FRQ-15": {
+  "page": 29,
+  "why": "<p><b>(a)</b></p><span data-pending=\"1-22A-29-19\"></span><p><b>(b)</b> Fourth-root modulus is <i>2</i>. Arguments are</p><span data-pending=\"1-22A-29-20\"></span><p><b>(c)</b> The roots are</p><span data-pending=\"1-22A-29-21\"></span><p><b>(d)</b> They are spaced by <i>π/2</i> on radius <i>2</i>. For <i>z=√(2)(1+i)=2e<sup>iπ/4</sup></i>, <i>z<sup>4</sup>=16e<sup>iπ</sup>=-16</i>.</p>",
+  "review": "<ul><li><b>(a), 3 points:</b> Modulus (1), branch arguments (2).</li><li><b>(b), 3 points:</b> Root modulus (1), formula (1), four angles (1).</li><li><b>(c), 3 points:</b> Four rectangular roots (2), signs/scale (1).</li><li><b>(d), 3 points:</b> Spacing (1), chosen-root power (1), returns <i>-16</i> (1).</li></ul><p><b>Acceptable alternatives:</b> Listing polar roots is acceptable if part (c) conversion is otherwise demonstrated.</p><p><b>Common errors:</b> Giving one principal root; using modulus <i>4</i>; dividing only <i>π</i> but not branch terms by four.</p>"
+ },
+ "FRQ-16": {
+  "page": 29,
+  "why": "<p><b>(a)</b></p><span data-pending=\"1-22A-30-14\"></span><p><b>(b)</b> From <i>1=e<sup>i2π k</sup></i>, roots have arguments <i>0,2π/3,4π/3</i>:</p><span data-pending=\"1-22A-30-15\"></span><p><b>(c)</b> Their sum is <i>1-1/2-1/2=0</i>. The conjugate pair product is <i>1</i>, so total product is <i>1</i>, consistent with the polynomial coefficients.</p><p><b>(d)</b> They are equally spaced vertices of an equilateral triangle on the unit circle. Reporting only <i>1</i> confuses a principal convention with the complete cubic solution.</p>",
+  "review": "<ul><li><b>(a), 3 points:</b> Correct factorization (2), multiplication check (1).</li><li><b>(b), 3 points:</b> Argument method (1), all roots (2).</li><li><b>(c), 3 points:</b> Sum (1), product (1), coefficient connection (1).</li><li><b>(d), 3 points:</b> Equal spacing (1), triangle/unit circle (1), completeness explanation (1).</li></ul><p><b>Acceptable alternatives:</b> Quadratic formula for the nonreal pair is acceptable.</p><p><b>Common errors:</b> Omitting conjugate root; incorrect product sign; treating <i>2π</i> as a distinct point.</p>"
+ },
+ "FRQ-17": {
+  "page": 30,
+  "why": "<p><b>(a)</b></p><span data-pending=\"1-22A-30-16\"></span><span data-pending=\"1-22A-30-17\"></span><p><b>(b)</b> Substitute <i>iθ</i>. Even powers alternate real signs; odd powers equal <i>i</i> times the alternating sine terms.</p><p><b>(c)</b> Therefore</p><span data-pending=\"1-22A-31-20\"></span><p>Values are <i>1,i,-1</i> at <i>0,π/2,π</i>.</p><p><b>(d)</b> These power series converge for all finite complex arguments, permitting regrouping into even and odd series. The identity is a derived equality of analytic functions, not an unsupported mnemonic.</p>",
+  "review": "<ul><li><b>(a), 3 points:</b> Three correct series (1 each).</li><li><b>(b), 3 points:</b> Powers of <i>i</i> (1), even grouping (1), odd grouping (1).</li><li><b>(c), 3 points:</b> Euler relation (1), three values (2).</li><li><b>(d), 3 points:</b> Convergence/regrouping (2), interpretation (1).</li></ul><p><b>Acceptable alternatives:</b> A differential-equation uniqueness derivation is acceptable.</p><p><b>Common errors:</b> Losing alternating signs; omitting <i>i</i> from odd terms; assuming the result rather than deriving it.</p>"
+ },
+ "FRQ-18": {
+  "page": 31,
+  "why": "<p><b>(a)</b></p><span data-pending=\"1-22A-31-21\"></span><p><b>(b)</b></p><span data-pending=\"1-22A-31-22\"></span><p><b>(c)</b> Hence <i>z''+9z=0</i>. Multiplication by <i>i</i> advances the complex velocity by <i>π/2</i> relative to <i>z</i>, with magnitude multiplied by <i>3</i>.</p><p><b>(d)</b> It may represent a <i>4</i>-unit-amplitude harmonic displacement through <i>x(t)=Rez(t)</i>. The readout convention must be stated; another system might use the imaginary component.</p>",
+  "review": "<ul><li><b>(a), 3 points:</b> Correct real part (1), imaginary part (1), phase (1).</li><li><b>(b), 3 points:</b> First derivative (1), second derivative (1), chain factors (1).</li><li><b>(c), 3 points:</b> Equation check (1), quarter-cycle phase (1), magnitude factor (1).</li><li><b>(d), 3 points:</b> Plausible physical quantity (1), explicit readout (1), real-observable explanation (1).</li></ul><p><b>Acceptable alternatives:</b> Voltage, field, or oscillator coordinate examples are valid.</p><p><b>Common errors:</b> Taking modulus as the oscillating output; dropping <i>i</i> in the first derivative; calling <i>z</i> itself necessarily measured.</p>"
+ },
+ "FRQ-19": {
+  "page": 32,
+  "why": "<p><b>(a)</b></p><span data-pending=\"1-22A-32-16\"></span><span data-pending=\"1-22A-32-17\"></span><p><b>(b)</b> <i>Z=4.529-3.672i</i>. Thus</p><span data-pending=\"1-22A-32-18\"></span><p><b>(c)</b> With real-part convention,</p><span data-pending=\"1-22A-32-19\"></span><p><b>(d)</b> Bound is <i>2≤|Z|≤8</i>; <i>5.83</i> fits. Positive real and negative imaginary parts require quadrant IV. Measurement phase can be biased by channel delay or low signal-to-noise.</p>",
+  "review": "<ul><li><b>(a), 3 points:</b> Two correct rectangular conversions (1 each), signs (1).</li><li><b>(b), 3 points:</b> Sum (1), magnitude (1), quadrant/argument (1).</li><li><b>(c), 3 points:</b> Amplitude (1), phase (1), real time form (1).</li><li><b>(d), 3 points:</b> Bound (1), quadrant check (1), limitation (1).</li></ul><p><b>Acceptable alternatives:</b> Nearby rounding or a sine readout convention earns credit when consistent.</p><p><b>Common errors:</b> Adding polar magnitudes directly; ignoring negative imaginary component; wrong argument quadrant; no readout convention.</p>"
+ },
+ "FRQ-20": {
+  "page": 33,
+  "why": "<p><b>(a)</b> Matrix products provide a counterexample: two shears can satisfy <b><i>AB</i></b><i>≠</i><b><i>BA</i></b>. A product symbol does not guarantee commutativity.</p><p><b>(b)</b> Squaring both sides is many-to-one and can introduce extraneous roots; dividing by an expression can discard cases where that expression is zero. Equivalence requires reversible steps and domain checks.</p><p><b>(c)</b> Bisection provides rational brackets for irrational roots, while Newton iteration supplies rapid residual-checked estimates. Successive roots <i>10<sup>1/2<sup>n</sup></sup></i> carry binary exponent weights; selected products approach a target and selected weights approach its logarithm.</p><p><b>(d)</b> Euler's relation makes <i>e<sup>iθ</sup></i> a periodic unit-circle representation. Complex powers and roots require argument branches. A physical signal is recovered by a stated real or imaginary part, so complex notation does not make the measurement nonreal.</p>",
+  "review": "<ul><li><b>(a), 3 points:</b> Valid noncommutative example (1), explanation (1), structural conclusion (1).</li><li><b>(b), 3 points:</b> Extraneous-root issue (1), zero/domain issue (1), reversible-step principle (1).</li><li><b>(c), 3 points:</b> Bounded irrational approximation (1), successive-root mechanics (1), logarithm conclusion (1).</li><li><b>(d), 3 points:</b> Euler periodicity (1), branch care (1), real readout (1).</li></ul><p><b>Acceptable alternatives:</b> Transformation composition or quantum operators may replace matrices. Other convergent root algorithms are acceptable if error evidence is included.</p><p><b>Common errors:</b> Treating one counterexample as failure of all multiplication laws; equating irrational with unknowable; giving only a principal complex root; omitting the observable map.</p>"
+ }
+});

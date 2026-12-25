@@ -1,0 +1,674 @@
+Feynman.add('3-10', 'practice', {
+ "questions": [
+  {
+   "id": "MCQ-01",
+   "page": 4,
+   "prompt": "<p>For a two-center electronic coupling <i>-J</i> with <i>J&gt;0</i>, which orbital is lower?</p>",
+   "choices": [
+    "The antisymmetric combination with energy <i>α-J</i>. despite its nodal symmetry.",
+    "Either localized orbital with energy <i>α-2J</i>.",
+    "Both combinations remain degenerate for nonzero <i>J</i>.",
+    "The symmetric combination with electronic energy <i>α-J</i>."
+   ]
+  },
+  {
+   "id": "MCQ-02",
+   "page": 4,
+   "prompt": "<p>What condition demonstrates a stable molecular-ion bond?</p>",
+   "choices": [
+    "A minimum of the complete energy curve below the dissociation limit.",
+    "A negative off-diagonal matrix element by itself.",
+    "Any finite electron density between protons.",
+    "A proton-proton repulsion that grows without bound."
+   ]
+  },
+  {
+   "id": "MCQ-03",
+   "page": 4,
+   "prompt": "<p>What happens to the molecular-ion bonding split as <i>R→∞</i>?</p>",
+   "choices": [
+    "It grows linearly with <i>R</i>.",
+    "It approaches the proton rest energy.",
+    "It remains exactly <i>2J(0)</i>.",
+    "It tends to zero as orbital overlap and coupling vanish."
+   ]
+  },
+  {
+   "id": "MCQ-04",
+   "page": 4,
+   "prompt": "<p>What range is associated with exchange of mass <i>m</i>?</p>",
+   "choices": [
+    "<i>λ=</i>ℏ<i>/(mc)</i>",
+    "<i>λ=mc/</i>ℏ",
+    "<i>λ=</i>ℏ <i>c/m<sup>2</sup></i>",
+    "<i>λ=m/</i>ℏ <i>c</i>"
+   ]
+  },
+  {
+   "id": "MCQ-05",
+   "page": 5,
+   "prompt": "<p>Which factor characterizes the historical Yukawa large-distance form?</p>",
+   "choices": [
+    "<i>e<sup>+R/λ</sup>/R</i>",
+    "<i>e<sup>−R/λ</sup>/R</i>",
+    "<i>R<sup>2</sup></i> with no decay",
+    "<i>cos(R/λ)</i> with constant magnitude"
+   ]
+  },
+  {
+   "id": "MCQ-06",
+   "page": 5,
+   "prompt": "<p>How should the one-boson Yukawa potential be described today?</p>",
+   "choices": [
+    "As a historically important effective long-range model, not the complete fundamental nuclear force.",
+    "As an exact replacement for QCD at every distance.",
+    "As proof that nuclear force has no spin dependence.",
+    "As a classical trajectory of visible pions between fixed nucleons."
+   ]
+  },
+  {
+   "id": "MCQ-07",
+   "page": 5,
+   "prompt": "<p>For two electrons in a spin singlet, what spatial symmetry is required?</p>",
+   "choices": [
+    "Both spatial and spin factors are antisymmetric.",
+    "No definite exchange symmetry.",
+    "Zero spatial wavefunction everywhere.",
+    "Symmetric."
+   ]
+  },
+  {
+   "id": "MCQ-08",
+   "page": 5,
+   "prompt": "<p>What does the Pauli principle forbid?</p>",
+   "choices": [
+    "A total two-electron state that is symmetric under exchange.",
+    "Two opposite-spin electrons sharing any spatial orbital.",
+    "Every spin singlet.",
+    "All molecular bonding between identical fermions."
+   ]
+  },
+  {
+   "id": "MCQ-09",
+   "page": 5,
+   "prompt": "<p>What is electron exchange energy in the hydrogen molecule?</p>",
+   "choices": [
+    "A new classical force carried by electron name labels.",
+    "A collision energy that exists only when trajectories cross.",
+    "An interference consequence of indistinguishable assignment amplitudes and required symmetry.",
+    "A violation of electron-electron repulsion."
+   ]
+  },
+  {
+   "id": "MCQ-10",
+   "page": 6,
+   "prompt": "<p>How should the two Kekulé drawings of benzene be interpreted?</p>",
+   "choices": [
+    "As structures that the molecule classically flips between at a measured rate.",
+    "As useful basis configurations contributing to stationary delocalized states.",
+    "As the only two electronic states benzene possesses.",
+    "As six isolated double bonds with no quantum coupling."
+   ]
+  },
+  {
+   "id": "MCQ-11",
+   "page": 6,
+   "prompt": "<p>Why is overlap <i>S</i> included when normalizing two valence-bond configurations?</p>",
+   "choices": [
+    "The two configuration states need not be orthogonal.",
+    "Their energies have different physical units.",
+    "Probability conservation requires <i>S=1</i>.",
+    "Overlap represents photon intensity."
+   ]
+  },
+  {
+   "id": "MCQ-12",
+   "page": 6,
+   "prompt": "<p>What additional criterion besides an energy gap is required for electric-dipole absorption?</p>",
+   "choices": [
+    "A permanent dipole in both stationary states.",
+    "A classical alternation between Kekulé drawings.",
+    "A nonzero transition dipole matrix element with the proper symmetry.",
+    "A negative absolute energy."
+   ]
+  },
+  {
+   "id": "MCQ-13",
+   "page": 6,
+   "prompt": "<p>What generally happens when effective conjugation length increases?</p>",
+   "choices": [
+    "Every transition shifts to higher energy with no exception.",
+    "All oscillator strengths become zero.",
+    "The molecule must emit rather than absorb visible light.",
+    "Some electronic spacings decrease, often shifting absorption to longer wavelengths."
+   ]
+  },
+  {
+   "id": "MCQ-14",
+   "page": 6,
+   "prompt": "<p>If a molecular modification shifts absorption to a longer wavelength, how has the corresponding photon-energy gap changed?</p>",
+   "choices": [
+    "It increased.",
+    "It decreased.",
+    "It stayed fixed because color is classical.",
+    "It became negative."
+   ]
+  },
+  {
+   "id": "MCQ-15",
+   "page": 7,
+   "prompt": "<p>Why might a molecule with a visible-range gap still be weakly colored?</p>",
+   "choices": [
+    "Visible photons cannot interact with molecules.",
+    "Only the absolute ground energy controls intensity.",
+    "Conjugation guarantees probability one absorption.",
+    "Its transition dipole can be small or symmetry forbidden."
+   ]
+  },
+  {
+   "id": "MCQ-16",
+   "page": 7,
+   "prompt": "<p>Which matrix represents <i>H=-μ</i> <b><i>B</i></b> <i>·</i> <b><i>σ</i></b> in the <i>z</i> basis?</p>",
+   "choices": [
+    "<i>H<sub>11</sub>=H<sub>22</sub>=-μ B<sub>z</sub>, H<sub>12</sub>=0</i> for every field",
+    "<i>H<sub>11</sub>=-μ B<sub>z</sub>, H<sub>22</sub>=+μ B<sub>z</sub>, H<sub>12</sub>=-μ(B<sub>x</sub>-iB<sub>y</sub>)</i>",
+    "<i>H<sub>12</sub>=-μ B<sub>z</sub>, H<sub>11</sub>=-μ B<sub>x</sub></i>",
+    "<i>H<sub>12</sub>=-μ(B<sub>x</sub>+iB<sub>y</sub>)</i> and <i>H<sub>21</sub></i> identical without conjugation for every field orientation."
+   ]
+  },
+  {
+   "id": "MCQ-17",
+   "page": 7,
+   "prompt": "<p>What are the energies of the magnetic two-state Hamiltonian?</p>",
+   "choices": [
+    "<i>-/+μ B<sub>z</sub></i> for every field direction",
+    "<i>±μ|</i> <b><i>B</i></b> <i>|<sup>2</sup></i>",
+    "<i>-/+μ|</i> <b><i>B</i></b> <i>|</i>",
+    "Both zero whenever <i>B<sub>y</sub>=0</i>."
+   ]
+  },
+  {
+   "id": "MCQ-18",
+   "page": 7,
+   "prompt": "<p>Which spinor points along field angles <i>(θ,φ)</i> in the stated convention?</p>",
+   "choices": [
+    "<i>cosθ|+z</i>⟩<i>+sinθ|-z</i>⟩",
+    "<i>sin(θ/2)|+z</i>⟩<i>+e<sup>iφ</sup>sin(θ/2)|-z</i>⟩ with no independent normalization correction.",
+    "<i>cos(θ/2)|+z</i>⟩<i>+e<sup>iφ</sup>sin(θ/2)|-z</i>⟩",
+    "<i>cos(φ/2)|+z</i>⟩<i>+e<sup>iθ</sup>sin(φ/2)|-z</i>⟩"
+   ]
+  },
+  {
+   "id": "MCQ-19",
+   "page": 7,
+   "prompt": "<p>What is the gap of <i>H=-μ</i> <b><i>B</i></b> <i>·</i> <b><i>σ</i></b>?</p>",
+   "choices": [
+    "<i>μ B</i>",
+    "<i>2μ B</i>",
+    "<i>2μ B<sup>2</sup></i>",
+    "<i>μ/B</i>"
+   ]
+  },
+  {
+   "id": "MCQ-20",
+   "page": 8,
+   "prompt": "<p>For a real electron, why must the magnetic-moment sign be handled explicitly?</p>",
+   "choices": [
+    "Spin has no magnetic moment.",
+    "The electron has positive electric charge.",
+    "Its magnetic moment is opposite its spin because the electron charge is negative.",
+    "Every convention assigns <i>μ&gt;0</i> as a signed vector coefficient."
+   ]
+  },
+  {
+   "id": "MCQ-21",
+   "page": 8,
+   "prompt": "<p>What does a uniform magnetic field do to a transverse spin state?</p>",
+   "choices": [
+    "It spatially separates spin components without a gradient.",
+    "It changes total probability.",
+    "It changes the relative phase and rotates the Bloch expectation about the field.",
+    "It makes the field-axis populations oscillate in their own eigenbasis."
+   ]
+  },
+  {
+   "id": "MCQ-22",
+   "page": 8,
+   "prompt": "<p>Which general form represents every Hermitian two-state Hamiltonian?</p>",
+   "choices": [
+    "<i>H=h<sub>0</sub>I</i> only",
+    "<i>H=h<sub>0</sub>I+</i> <b><i>h</i></b> <i>·</i> <b><i>σ</i></b> with real <i>h<sub>0</sub>,</i> <b><i>h</i></b>.",
+    "<i>H=</i> <b><i>h</i></b> <i>·</i> <b><i>σ</i></b> with arbitrary complex eigenvalues",
+    "<i>H=|h<sub>0</sub>|<sup>2</sup>+Σ<sub>i</sub>|h<sub>i</sub>|<sup>2</sup></i> as a scalar"
+   ]
+  },
+  {
+   "id": "MCQ-23",
+   "page": 8,
+   "prompt": "<p>At what angular rate does the Bloch vector rotate under <i>H=h<sub>0</sub>I+</i> <b><i>h</i></b> <i>·</i> <b><i>σ</i></b>?</p>",
+   "choices": [
+    "<i>|</i> <b><i>h</i></b> <i>|/</i>ℏ",
+    "<i>2h<sub>0</sub>/</i>ℏ",
+    "<i>|</i> <b><i>h</i></b> <i>|<sup>2</sup>/</i>ℏ",
+    "<i>2|</i> <b><i>h</i></b> <i>|/</i>ℏ"
+   ]
+  },
+  {
+   "id": "MCQ-24",
+   "page": 8,
+   "prompt": "<p>Which classical picture of electron spin is misleading?</p>",
+   "choices": [
+    "A tiny extended charged ball literally spinning to generate the intrinsic moment.",
+    "A two-component spinor evolving under a Hermitian Hamiltonian.",
+    "Discrete Stern-Gerlach outcomes.",
+    "Relative phase causing transverse precession."
+   ]
+  },
+  {
+   "id": "MCQ-25",
+   "page": 9,
+   "prompt": "<p>Across molecular bonding, nuclear exchange, benzene, dyes, and spin, which statement correctly separates systems sharing two-state mathematics?</p>",
+   "choices": [
+    "Hydrogen bonding, nuclear exchange, benzene color, and spin all have the same microscopic force.",
+    "Any two-state Hamiltonian is exact at all energies.",
+    "A matching energy spectrum guarantees matching transition strengths.",
+    "They share matrix kinematics, but their basis states, couplings, observables, and validity limits are system specific."
+   ]
+  },
+  {
+   "id": "MCQ-26",
+   "page": 9,
+   "prompt": "<p>The sign convention for <i>|R</i>⟩ is reversed. Which quantity is invariant?</p>",
+   "choices": [
+    "The lower and upper energies exchange.",
+    "The splitting disappears.",
+    "Only one localized-center energy stays invariant.",
+    "The bonding and antibonding energy spectrum."
+   ]
+  },
+  {
+   "id": "MCQ-27",
+   "page": 9,
+   "prompt": "<p>The minimum lies above the separated-atom energy. What is the conclusion?</p>",
+   "choices": [
+    "It is automatically the stable ground-state bond.",
+    "It is at best a metastable feature, not a stable bound ground state against dissociation.",
+    "The dissociation limit becomes irrelevant.",
+    "Proton repulsion may be omitted once a local minimum appears."
+   ]
+  },
+  {
+   "id": "MCQ-28",
+   "page": 9,
+   "prompt": "<p>The nuclei are moved closer from very large separation. What first qualitative trend occurs?</p>",
+   "choices": [
+    "The splitting initially decreases further.",
+    "It stays exactly zero until the protons coincide.",
+    "Overlap and bonding-antibonding splitting increase.",
+    "It becomes independent of orbital overlap."
+   ]
+  },
+  {
+   "id": "MCQ-29",
+   "page": 9,
+   "prompt": "<p>The mediator mass doubles. What happens to range?</p>",
+   "choices": [
+    "It doubles.",
+    "It halves.",
+    "It remains fixed.",
+    "It decreases by a factor of four."
+   ]
+  },
+  {
+   "id": "MCQ-30",
+   "page": 10,
+   "prompt": "<p>Take the mediator mass toward zero. What qualitative form remains?</p>",
+   "choices": [
+    "The exponential suppression disappears, leaving a long-range <i>1/R</i>-type behavior.",
+    "The exponential becomes stronger and the force shorter ranged.",
+    "The potential vanishes at every nonzero distance.",
+    "The form becomes <i>R<sup>2</sup></i>."
+   ]
+  },
+  {
+   "id": "MCQ-31",
+   "page": 10,
+   "prompt": "<p>A calculation probes very short nucleon separation. What approach is needed?</p>",
+   "choices": [
+    "A regulated modern nuclear interaction with contact and many-body terms, constrained by QCD symmetries and data.",
+    "The same scalar tail extrapolated without change.",
+    "A purely classical pion orbit.",
+    "An exact two-state nucleon Hamiltonian with no regulator."
+   ]
+  },
+  {
+   "id": "MCQ-32",
+   "page": 10,
+   "prompt": "<p>For a triplet spin state, what spatial symmetry is required?</p>",
+   "choices": [
+    "Symmetric.",
+    "Undefined because triplets violate Pauli exclusion.",
+    "Antisymmetric.",
+    "Zero at all electron coordinates."
+   ]
+  },
+  {
+   "id": "MCQ-33",
+   "page": 10,
+   "prompt": "<p>Two electrons occupy the same spatial orbital. Which spin state is allowed?</p>",
+   "choices": [
+    "A symmetric triplet.",
+    "The antisymmetric singlet.",
+    "Any of the four two-spin states.",
+    "No spin state can accompany same-orbital occupancy."
+   ]
+  },
+  {
+   "id": "MCQ-34",
+   "page": 10,
+   "prompt": "<p>The protons are pulled far apart. What happens to exchange splitting?</p>",
+   "choices": [
+    "It approaches a nonzero universal constant.",
+    "It grows with proton separation.",
+    "It vanishes with orbital overlap.",
+    "It changes sign periodically with no decay."
+   ]
+  },
+  {
+   "id": "MCQ-35",
+   "page": 11,
+   "prompt": "<p>A measurement finds equal carbon-carbon bond lengths. What does the model suggest?</p>",
+   "choices": [
+    "One fixed Kekulé drawing has become exact.",
+    "The ring is classically switching faster than measurement.",
+    "The stationary electronic state is delocalized rather than one fixed Kekulé drawing.",
+    "All pi-electron coupling has vanished."
+   ]
+  },
+  {
+   "id": "MCQ-36",
+   "page": 11,
+   "prompt": "<p>If <i>S=0</i>, what normalization does the equal sum use?</p>",
+   "choices": [
+    "<i>1/√(2)</i>",
+    "<i>1/2</i>.",
+    "<i>1/√(2(1+S))</i> with <i>S=1</i>.",
+    "No normalization is required."
+   ]
+  },
+  {
+   "id": "MCQ-37",
+   "page": 11,
+   "prompt": "<p>The naive two-Kekulé model gives a zero dipole for a proposed ultraviolet line. What follows?</p>",
+   "choices": [
+    "The line must still be bright because the gap matches.",
+    "All benzene absorption is impossible.",
+    "The permanent ground-state dipole alone fixes intensity.",
+    "That transition is dark within the toy model; richer electronic states or vibronic symmetry breaking are needed."
+   ]
+  },
+  {
+   "id": "MCQ-38",
+   "page": 11,
+   "prompt": "<p>Conjugation is interrupted by twisting adjacent orbitals out of overlap. What trend is expected?</p>",
+   "choices": [
+    "Absorption red-shifts because the gap necessarily shrinks.",
+    "Effective delocalization shortens and absorption often blue-shifts.",
+    "No spectral change can occur.",
+    "Every transition becomes exactly forbidden."
+   ]
+  },
+  {
+   "id": "MCQ-39",
+   "page": 11,
+   "prompt": "<p>When the strongest absorbed band moves from blue toward red, which spectral term names the wavelength shift?</p>",
+   "choices": [
+    "A blue shift.",
+    "A change only in intensity with no wavelength shift.",
+    "A negative absorption energy.",
+    "A red shift."
+   ]
+  },
+  {
+   "id": "MCQ-40",
+   "page": 12,
+   "prompt": "<p>A vibration breaks the forbidding symmetry. What can happen?</p>",
+   "choices": [
+    "The line must remain exactly dark.",
+    "The gap alone forces unit oscillator strength.",
+    "The molecule loses all stationary states.",
+    "The line can borrow intensity through vibronic coupling."
+   ]
+  },
+  {
+   "id": "MCQ-41",
+   "page": 12,
+   "prompt": "<p>Set <i>B<sub>x</sub>=B<sub>y</sub>=0</i>. What happens to <i>z</i>-basis populations?</p>",
+   "choices": [
+    "They exchange because any nonzero <i>B<sub>z</sub></i> is off diagonal.",
+    "They remain fixed while the two components acquire opposite phases.",
+    "They both decay.",
+    "They become unequal probabilities even for a field-axis eigenstate without mixing."
+   ]
+  },
+  {
+   "id": "MCQ-42",
+   "page": 12,
+   "prompt": "<p>The magnetic field is reversed. What happens?</p>",
+   "choices": [
+    "The energy eigenstates swap their alignment relative to the fixed laboratory labels while the gap magnitude remains <i>2μ</i> <i>B</i>.",
+    "The gap changes sign and becomes negative.",
+    "The gap magnitude doubles.",
+    "Both eigenstates remain attached to the same laboratory spin labels."
+   ]
+  },
+  {
+   "id": "MCQ-43",
+   "page": 12,
+   "prompt": "<p>Set <i>θ=π/2,φ=0</i>. Which state results?</p>",
+   "choices": [
+    "<i>(|+z</i>⟩<i>+|-z</i>⟩<i>)/√(2)</i>, the <i>+x</i> state.",
+    "<i>(|+z</i>⟩<i>+i|-z</i>⟩<i>)/√(2)</i>.",
+    "<i>|+z</i>⟩.",
+    "<i>(|+z</i>⟩<i>-|-z</i>⟩<i>)/√(2)</i>."
+   ]
+  },
+  {
+   "id": "MCQ-44",
+   "page": 12,
+   "prompt": "<p>For <i>H=-μ</i> <b><i>B</i></b> <i>·</i> <b><i>σ</i></b>, what is the Bloch-vector precession-frequency magnitude?</p>",
+   "choices": [
+    "<i>μ B/</i>ℏ.",
+    "<i>2μ B/</i>ℏ",
+    "<i>2</i>ℏ<i>/(μ B)</i>.",
+    "<i>2μ B<sup>2</sup>/</i>ℏ."
+   ]
+  },
+  {
+   "id": "MCQ-45",
+   "page": 13,
+   "prompt": "<p>The field direction is reversed. What happens to electron precession sense?</p>",
+   "choices": [
+    "It is unchanged because frequency magnitude is unchanged.",
+    "It stops for every reversed field.",
+    "It reverses for fixed signed gyromagnetic ratio.",
+    "Only the field-axis populations reverse while phase sense does not."
+   ]
+  },
+  {
+   "id": "MCQ-46",
+   "page": 13,
+   "prompt": "<p>A field gradient is added. What new effect appears?</p>",
+   "choices": [
+    "Only a faster global phase.",
+    "No new effect because spin is neutral.",
+    "Loss of total normalization.",
+    "Spin-dependent force can correlate the internal state with spatial paths."
+   ]
+  },
+  {
+   "id": "MCQ-47",
+   "page": 13,
+   "prompt": "<p>What does <i>h<sub>0</sub>I</i> do to closed-system probabilities?</p>",
+   "choices": [
+    "It adds only a common phase.",
+    "It changes the eigenvalue gap.",
+    "It rotates the Bloch vector about a new axis.",
+    "It changes transition probabilities even in a closed isolated system."
+   ]
+  },
+  {
+   "id": "MCQ-48",
+   "page": 13,
+   "prompt": "<p>The state is initially aligned with <b><i>h</i></b>. What trajectory follows?</p>",
+   "choices": [
+    "It precesses at the maximum rate around itself.",
+    "Its Bloch direction remains fixed while the ket gains only phase.",
+    "It moves to the antipodal state immediately.",
+    "It loses normalization."
+   ]
+  },
+  {
+   "id": "MCQ-49",
+   "page": 13,
+   "prompt": "<p>What part of the classical analogy remains useful?</p>",
+   "choices": [
+    "A vector precessing under torque can visualize expectation-value direction, if it is not treated as microscopic mechanism.",
+    "The electron is literally an extended sphere after all.",
+    "All three spin components become simultaneously definite.",
+    "The half-angle and <i>4π</i> features disappear."
+   ]
+  },
+  {
+   "id": "MCQ-50",
+   "page": 14,
+   "prompt": "<p>A new physical system has <i>H=h<sub>0</sub>I+</i> <b><i>h</i></b> <i>·</i> <b><i>σ</i></b>. What can be inferred without microscopic details?</p>",
+   "choices": [
+    "The microscopic coupling mechanism and measured operator are determined uniquely.",
+    "The model is guaranteed exact at arbitrary energy.",
+    "Its two energies, gap, eigenstate axis, and ideal Bloch rotation can be inferred, but not the physical meaning of its observables.",
+    "Every transition intensity follows from the gap alone."
+   ]
+  },
+  {
+   "id": "FRQ-01",
+   "page": 14,
+   "title": "Hydrogen molecular-ion diagonalization",
+   "prompt": "<p>Two orthonormalized localized orbitals have diagonal energy <i>α(R)</i> and coupling <i>-J(R)</i>.</p><p><b>(a) (3 points)</b> Construct normalized symmetry eigenstates.</p><p><b>(b) (3 points)</b> Derive their two electronic eigenenergies.</p><p><b>(c) (3 points)</b> Add nuclear repulsion and state a binding test.</p><p><b>(d) (3 points)</b> Take <i>R→∞</i> and interpret the result.</p>"
+  },
+  {
+   "id": "FRQ-02",
+   "page": 14,
+   "title": "Complete molecular potential",
+   "prompt": "<p>An electronic calculation reports a large bonding lowering at small proton separation.</p><p><b>(a) (3 points)</b> List every major energy term omitted by the statement.</p><p><b>(b) (3 points)</b> Write the force and equilibrium conditions from the full curve.</p><p><b>(c) (3 points)</b> Explain why a minimum above dissociation is insufficient.</p><p><b>(d) (3 points)</b> Shrink the separation further and assess the basis.</p>"
+  },
+  {
+   "id": "FRQ-03",
+   "page": 14,
+   "title": "Two-state asymmetry in a molecular ion",
+   "prompt": "<p>A heteronuclear one-electron model, motivated by comparing two protons with a proton-<i>Li<sup>+</sup></i> pair, changes localized orbital energies to <i>α+δ</i> and <i>α-δ</i>.</p><p><b>(a) (3 points)</b> Write the effective two-state Hamiltonian.</p><p><b>(b) (3 points)</b> Derive eigenvalues and mixing trend.</p><p><b>(c) (3 points)</b> Compare <i>δ=0</i> and <i>|δ|&gt;&gt; J</i>, interpreting electron sharing.</p><p><b>(d) (3 points)</b> Reverse <i>δ</i> and predict localization.</p>"
+  },
+  {
+   "id": "FRQ-04",
+   "page": 15,
+   "title": "Yukawa range estimate",
+   "prompt": "<p>A historical model attributes a nuclear-force tail of characteristic range <i>1.4 fm</i> to a mediator of mass <i>m</i>; use ℏ <i>c≈197 MeV fm</i>.</p><p><b>(a) (3 points)</b> Define the characteristic range and its assumptions.</p><p><b>(b) (3 points)</b> Estimate the mediator rest-energy scale and compare potential magnitudes at <i>R</i> and <i>R+λ</i>.</p><p><b>(c) (3 points)</b> Take the massless limit and connect it to virtual-photon Coulomb exchange.</p><p><b>(d) (3 points)</b> State explicitly what modern physics must add.</p>"
+  },
+  {
+   "id": "FRQ-05",
+   "page": 15,
+   "title": "Historical exchange-model audit",
+   "prompt": "<p>A student says a proton and neutron bind because a classical pion shuttles between them along a definite route.</p><p><b>(a) (3 points)</b> Identify the conceptual category error.</p><p><b>(b) (3 points)</b> Replace it with an amplitude-level exchange statement.</p><p><b>(c) (3 points)</b> Explain what the Yukawa tail successfully predicts.</p><p><b>(d) (3 points)</b> Describe where the account fails.</p>"
+  },
+  {
+   "id": "FRQ-06",
+   "page": 15,
+   "title": "Hydrogen spin-space symmetry",
+   "prompt": "<p>Two electrons occupy a two-center ground-configuration model for <i>H<sub>2</sub></i>, whose measured ground-state equilibrium separation is about <i>0.74</i> Å.</p><p><b>(a) (3 points)</b> Write the two electron-assignment amplitudes.</p><p><b>(b) (3 points)</b> Construct symmetric and antisymmetric spatial combinations.</p><p><b>(c) (3 points)</b> Pair each with allowed spin symmetry.</p><p><b>(d) (3 points)</b> Explain why opposite spins permit the bonding sector while parallel spins forbid double occupancy of that same symmetric bonding state.</p>"
+  },
+  {
+   "id": "FRQ-07",
+   "page": 15,
+   "title": "Pauli-principle correction",
+   "prompt": "<p>A report claims two electrons can never share the same spatial orbital.</p><p><b>(a) (3 points)</b> State the correct total-state antisymmetry rule.</p><p><b>(b) (3 points)</b> Construct the allowed same-orbital spin state.</p><p><b>(c) (3 points)</b> Show its exchange sign.</p><p><b>(d) (3 points)</b> Apply the result to one chemical example.</p>"
+  },
+  {
+   "id": "FRQ-08",
+   "page": 16,
+   "title": "Exchange is not a classical force",
+   "prompt": "<p>Singlet and triplet hydrogen energy curves differ even without an explicit spin term.</p><p><b>(a) (3 points)</b> Identify the indistinguishable alternatives.</p><p><b>(b) (3 points)</b> Show how their plus or minus interference changes spatial density.</p><p><b>(c) (3 points)</b> Connect spatial symmetry to Hamiltonian expectation values.</p><p><b>(d) (3 points)</b> Increase separation and predict the splitting.</p>"
+  },
+  {
+   "id": "FRQ-09",
+   "page": 16,
+   "title": "Benzene resonance states",
+   "prompt": "<p>Two nonorthogonal Kekulé configurations have overlap <i>S</i> and equivalent diagonal energy.</p><p><b>(a) (3 points)</b> Normalize their symmetric and antisymmetric combinations.</p><p><b>(b) (3 points)</b> Explain the origin of resonance splitting.</p><p><b>(c) (3 points)</b> Relate the ground state to equal bond lengths.</p><p><b>(d) (3 points)</b> State why the two-state basis is quantitatively incomplete.</p>"
+  },
+  {
+   "id": "FRQ-10",
+   "page": 16,
+   "title": "Benzene optical-selection caveat",
+   "prompt": "<p>A naive two-Kekulé model predicts a partner roughly <i>3 eV</i> above the ground configuration, on a violet/near-ultraviolet scale, but gives zero electric-dipole matrix element.</p><p><b>(a) (3 points)</b> Distinguish transition energy from oscillator strength.</p><p><b>(b) (3 points)</b> Use symmetry to interpret the zero matrix element.</p><p><b>(c) (3 points)</b> Explain why observed absorption does not vindicate the two-state transition.</p><p><b>(d) (3 points)</b> Substitute one ring site and predict how unequal configuration energies affect amplitudes and selection rules.</p>"
+  },
+  {
+   "id": "FRQ-11",
+   "page": 16,
+   "title": "Conjugated-chain scaling",
+   "prompt": "<p>A dye model lengthens a delocalized pi-electron chain while keeping comparable local couplings.</p><p><b>(a) (3 points)</b> Identify the approximate model and its assumptions.</p><p><b>(b) (3 points)</b> Predict the qualitative gap trend.</p><p><b>(c) (3 points)</b> Convert the gap shift to wavelength.</p><p><b>(d) (3 points)</b> List three reasons a real dye may depart from the trend.</p>"
+  },
+  {
+   "id": "FRQ-12",
+   "page": 16,
+   "title": "Dye color and intensity",
+   "prompt": "<p>Two related resonance-dye structures, represented by magenta and malachite-green examples, move the effective charge center and redistribute configuration weights; a third chromophore has a visible gap but appears nearly colorless.</p><p><b>(a) (3 points)</b> State the two distinct requirements for a strong absorption band.</p><p><b>(b) (3 points)</b> Write the transition-dipole dependence of oscillator strength.</p><p><b>(c) (3 points)</b> Explain how a charge-center shift can change both gap and superposition weights.</p><p><b>(d) (3 points)</b> Explain perceived color under white illumination and why the nearly colorless molecule is possible.</p>"
+  },
+  {
+   "id": "FRQ-13",
+   "page": 17,
+   "title": "Spin Hamiltonian construction",
+   "prompt": "<p>A spin-one-half magnetic moment with positive projection magnitude <i>μ</i> sits in arbitrary uniform <b><i>B</i></b>.</p><p><b>(a) (3 points)</b> Declare the sign convention and <i>z</i>-basis.</p><p><b>(b) (3 points)</b> Derive all four matrix entries.</p><p><b>(c) (3 points)</b> Verify Hermiticity and obtain eigenenergies.</p><p><b>(d) (3 points)</b> Reverse the field and interpret the result.</p>"
+  },
+  {
+   "id": "FRQ-14",
+   "page": 17,
+   "title": "Field-direction eigenspinors",
+   "prompt": "<p>The field direction has polar angles <i>θ,φ</i>.</p><p><b>(a) (3 points)</b> Write a normalized lower-energy aligned spinor.</p><p><b>(b) (3 points)</b> Construct its orthogonal partner.</p><p><b>(c) (3 points)</b> Verify limiting directions and overlap.</p><p><b>(d) (3 points)</b> Rotate <i>φ</i> by <i>2π</i> and distinguish direction from global phase.</p>"
+  },
+  {
+   "id": "FRQ-15",
+   "page": 17,
+   "title": "Longitudinal spin phase",
+   "prompt": "<p>A <i>+x</i> state evolves under <i>H=-μ B<sub>0</sub>σ<sub>z</sub></i>, after which a weak transverse field <i>B<sub>1</sub>cosω t</i> is applied.</p><p><b>(a) (3 points)</b> Resolve the initial state in the static-field energy basis.</p><p><b>(b) (3 points)</b> Evolve both amplitudes with correct signs.</p><p><b>(c) (3 points)</b> Project onto transverse analyzers and obtain the Larmor frequency.</p><p><b>(d) (3 points)</b> Tune the transverse drive near resonance and explain the connection to stimulated spin flips and a spin maser.</p>"
+  },
+  {
+   "id": "FRQ-16",
+   "page": 17,
+   "title": "Electron sign convention",
+   "prompt": "<p>A real electron has <b><i>μ</i></b><i><sub>e</sub>=γ<sub>e</sub></i> <b><i>S</i></b> with <i>γ<sub>e</sub>&lt;0</i>.</p><p><b>(a) (3 points)</b> Relate the signed electron moment to the positive-magnitude model.</p><p><b>(b) (3 points)</b> Derive the energy ordering for field along <i>+z</i>.</p><p><b>(c) (3 points)</b> State precession magnitude and sense.</p><p><b>(d) (3 points)</b> Replace electron with a particle of positive <i>γ</i>.</p>"
+  },
+  {
+   "id": "FRQ-17",
+   "page": 18,
+   "title": "General Bloch-vector dynamics",
+   "prompt": "<p>A two-state system has <i>H=h<sub>0</sub>I+</i> <b><i>h</i></b> <i>·</i> <b><i>σ</i></b>.</p><p><b>(a) (3 points)</b> Identify the physical role of <i>h<sub>0</sub></i> and <b><i>h</i></b>.</p><p><b>(b) (3 points)</b> Derive eigenenergies and gap.</p><p><b>(c) (3 points)</b> Obtain the Bloch rotation axis and rate.</p><p><b>(d) (3 points)</b> Set the initial state parallel and perpendicular to <b><i>h</i></b>.</p>"
+  },
+  {
+   "id": "FRQ-18",
+   "page": 18,
+   "title": "Uniform field versus gradient",
+   "prompt": "<p>Two identical spin beams encounter, respectively, a uniform field and a field with a strong spatial gradient.</p><p><b>(a) (3 points)</b> Write the internal Hamiltonian in each region.</p><p><b>(b) (3 points)</b> Predict uniform-field population and phase behavior.</p><p><b>(c) (3 points)</b> Derive the gradient force on field-axis eigenstates.</p><p><b>(d) (3 points)</b> Recombine separated paths coherently and state a requirement for interference.</p>"
+  },
+  {
+   "id": "FRQ-19",
+   "page": 18,
+   "title": "Classical-spin analogy audit",
+   "prompt": "<p>A model treats the electron as a charged solid sphere spinning to make its magnetic moment.</p><p><b>(a) (3 points)</b> List which observed features the picture fails to explain.</p><p><b>(b) (3 points)</b> State the correct quantum degrees of freedom.</p><p><b>(c) (3 points)</b> Explain why vector precession remains a useful analogy.</p><p><b>(d) (3 points)</b> Propose a measurement of spinor rather than classical-vector structure.</p>"
+  },
+  {
+   "id": "FRQ-20",
+   "page": 18,
+   "title": "Cross-system two-state comparison",
+   "prompt": "<p>A molecular ion, a biased ammonia doublet, and a spin in a field are each written as <i>h<sub>0</sub>I+</i> <b><i>h</i></b> <i>·</i> <b><i>σ</i></b>.</p><p><b>(a) (3 points)</b> Map basis states and effective-vector components in all three cases.</p><p><b>(b) (3 points)</b> Derive the universal spectrum.</p><p><b>(c) (3 points)</b> Identify one different observable for each system.</p><p><b>(d) (3 points)</b> State one separate breakdown mechanism for each model.</p>"
+  }
+ ]
+});

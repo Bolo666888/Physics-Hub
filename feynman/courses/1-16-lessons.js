@@ -1,0 +1,517 @@
+Feynman.add('1-16', 'lessons', [
+ {
+  "id": "1",
+  "title": "Relativity and the philosophers",
+  "page": 4,
+  "groups": [
+   {
+    "body": "<p>Relativity is sometimes summarized as \"everything depends on the observer.\" That is too weak to be useful and too broad to be true. The theory distinguishes:</p><ul><li><b>coordinate-dependent quantities</b>, such as energy, momentum, coordinate time, and distant simultaneity;</li><li><b>invariants</b>, such as spacetime interval, proper time along a specified path, invariant mass, and causal class; and</li><li><b>covariant laws</b>, whose form is preserved while components transform.</li></ul><p>Two observers can disagree about the energy of a particle and still describe one objective four-momentum. They can disagree about whether spacelike events are simultaneous and still agree that no causal signal connects them. A transformation rule makes the disagreement testable.</p><p>Philosophical claims become physics when they specify operations and predictions. \"At the same time\" requires a synchronization procedure. \"At the same place\" requires a coordinate lattice or local detector. \"The same mass\" requires distinguishing invariant system mass from frame energy divided by <i>c<sup>2</sup></i>.</p>",
+    "heading": "What \"relative\" means in physics"
+   },
+   {
+    "body": "<p>What reaches an observer's eye or detector has propagation delay. A frame coordinate is assigned after correcting for signal travel under an agreed procedure. The relativistic Doppler effect concerns transformed wave four-momentum; the relativity of simultaneity concerns synchronized distant clocks. Confusing these levels creates false paradoxes.</p><p>The one-way speed of light involves a distant-clock synchronization convention, but closed-path experiments, clock reunions, collision products, and phase comparisons remain quantitative. Conventional coordinate choices do not make physical predictions arbitrary.</p>",
+    "heading": "Observation is not raw appearance"
+   },
+   {
+    "body": "<p>A particle of invariant mass <i>m</i> is at rest in <i>S</i>. Then</p><span class=\"fl-display\">E=mc^2,\\quad \\mathbf p=\\mathbf 0</span><p>Frame <i>S'</i> moves at <i>0.80c</i>, so it sees the particle moving at <i>-0.80c</i> with <i>γ=1.667</i>:</p><span class=\"fl-display\">E'\\approx1.667\\,mc^2,\\quad p'_x\\approx-1.333\\,mc</span><p>Although energy and momentum differ, both frames calculate</p><span class=\"fl-display\">E^2-p^2c^2=m^2c^4</span><p>The invariant mass is objective; its frame components are not individually invariant.</p>",
+    "heading": "Worked Example 1 - Different energy, same invariant mass",
+    "kind": "example"
+   },
+   {
+    "body": "<p>Does coordinate dependence mean an observer may choose any energy value?</p>",
+    "heading": "Concept check 1",
+    "kind": "check",
+    "answer": "<p>No. Once the relative frame is specified, Lorentz transformation fixes the value. Relativity constrains disagreement.</p><p><b>Misconception - Relativity proves there are no facts.</b> It supplies invariant facts and precise relations among frame-dependent measurements.</p>"
+   }
+  ]
+ },
+ {
+  "id": "2",
+  "title": "The twin paradox",
+  "page": 5,
+  "groups": [
+   {
+    "body": "<p>Twin A remains in one inertial frame. Twin B travels outward, changes velocity, and returns. They begin and end together, so their elapsed clock readings are proper times along two different paths between the same reunion events:</p><span class=\"fl-display\">\\tau=\\int\\sqrt{1-\\frac{v(t)^2}{c^2}}\\,dt</span><p>In flat spacetime, the inertial straight worldline between fixed timelike events maximizes proper time. The path with turnaround accumulates less.</p><p>The scenario is not symmetric because A stays in one inertial frame while B changes inertial frames. Acceleration identifies that difference, but the elapsed-time gap can be calculated even if turnaround acceleration is arbitrarily brief. It is the complete path geometry, not mechanical damage proportional to acceleration, that determines proper time.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/1-16T-06-15.webp\" alt=\"Earth twin · turnaround · Different worldlines between reunions accumulate different proper times\"></button><figcaption>Two worldlines leave one event and reunite; the inertial path accumulates more proper time.</figcaption></figure>",
+    "heading": "One pair of reunion events, two worldlines"
+   },
+   {
+    "body": "<p>Twin B travels to a star <i>8.00</i> light-years away in Earth's frame at <i>0.80c</i>, immediately reverses, and returns at the same speed.</p><p>Earth-frame time per leg is</p><span class=\"fl-display\">\\Delta t_{\\mathrm{leg}}=\\frac{8.00\\ \\mathrm{ly}}{0.80c}=10.0\\ \\mathrm{yr}</span><p>Earth twin A ages <i>20.0</i> years. With <i>γ=1.667</i>, traveler time per leg is</p><span class=\"fl-display\">\\Delta\\tau_{\\mathrm{leg}}\\approx\\frac{10.0}{1.667}\\approx6.00\\ \\mathrm{yr}</span><p>so B ages <i>12.0</i> years. The difference is <i>8.00</i> years.</p><p><b>Check.</b> The traveler sees the Earth-star distance contracted to <i>8.00/1.667=4.80</i> light-years, traversed in <i>6.00</i> years at <i>0.80c</i>, agreeing with the proper-time result.</p>",
+    "heading": "Worked Example 2 - Instantaneous-turnaround model",
+    "kind": "example"
+   },
+   {
+    "body": "<p>During the outbound inertial leg, B uses one set of distant events as simultaneous with the current spacecraft event. After turning around, B uses a different inertial frame and a different simultaneity slice. In the idealized instantaneous-turnaround description, the Earth time assigned as \"now\" jumps forward.</p><p>For the preceding example, at the turnaround event Earth-frame coordinates are <i>x=8.00 ly</i>, <i>t=10.0 yr</i>. The outbound frame assigns Earth events simultaneous with turnaround using one tilted line; the inbound frame uses the opposite tilt. The difference between assigned Earth times is</p><span class=\"fl-display\">\\Delta t_{\\mathrm{jump}}=\\frac{2vL}{c^2}=2(0.80)(8.00)\\ \\mathrm{yr}=12.8\\ \\mathrm{yr}</span><p>Along the outbound and inbound coasting segments, B says Earth clocks run slow; the changed simultaneity assignment accounts for the net asymmetry.</p>",
+    "heading": "The simultaneity jump"
+   },
+   {
+    "body": "<p>The twins can avoid distant simultaneity language by exchanging regular light pulses. Outbound B receives Earth pulses at a redshifted rate. After turnaround, B receives them blueshifted. The periods of redshift and blueshift differ, and the total received pulse count agrees with the final clock readings.</p><p>For recession at speed <i>β</i>, the frequency factor is</p><span class=\"fl-display\">k_-=\\sqrt{\\frac{1-\\beta}{1+\\beta}}</span><p>For approach,</p><span class=\"fl-display\">k_+=\\sqrt{\\frac{1+\\beta}{1-\\beta}}=\\frac1{k_-}</span><p>This account is operational, but the abrupt change in received frequency after turnaround is delayed by signal travel. It describes observation history, whereas the proper-time integral describes path geometry. Both agree at reunion.</p>",
+    "heading": "Doppler-signal account"
+   },
+   {
+    "body": "<p>Let Earth transmit one pulse per Earth year throughout the <i>20</i>-year journey at <i>β=0.80</i>. Then</p><span class=\"fl-display\">k_-=\\sqrt{\\frac{0.20}{1.80}}=\\frac13,\\quad k_+=3</span><p>The traveler's total proper time is <i>12</i> years. To determine how long each received frequency lasts, use the light-cone intersections rather than merely dividing the trip into outbound and inbound travel legs. For an emission at Earth time <i>t<sub>e</sub></i>, outbound reception satisfies</p><span class=\"fl-display\">ct_r-vt_r=ct_e\\quad\\Rightarrow\\quad t_r=\\frac{t_e}{1-\\beta}</span><p>The last outbound-received Earth pulse at the turnaround <i>t<sub>r</sub>=10 yr</i> was emitted at <i>t<sub>e</sub>=2 yr</i>. Thus B receives the pulses representing the first <i>2</i> years of Earth time during the <i>6</i>-year outbound proper time, at the redshifted rate <i>1/3</i>.</p><p>After turnaround, the pulses representing Earth times from <i>2</i> through <i>20</i> years-an <i>18</i>-year emission interval-arrive during the <i>6</i>-year inbound proper time, at the blueshifted rate <i>3</i>. The total transmitted Earth-time interval represented is therefore</p><span class=\"fl-display\">N_{\\mathrm{represented}}=2+18=20\\ \\text{years}</span><p>With one pulse emitted per year, the traveler receives the full <i>20</i>-pulse sequence, apart from whichever endpoint-counting convention is chosen. This agrees with the Doppler factors and reunion ages. The exercise also exposes a useful distinction: turnaround changes the traveler's velocity immediately, but pulses already in flight preserve the causal order fixed at emission.</p>",
+    "heading": "Worked Example 3 - Pulse counting",
+    "kind": "example"
+   },
+   {
+    "body": "<p>If turnaround lasts finite time, integrate the clock rate through it. Different acceleration profiles can yield the same endpoint worldline or different ones. Acceleration need not be large to produce a large age difference: a long journey at high speed with gentle turns can accumulate substantial proper-time difference.</p><p>General relativity is not required to compute the flat-spacetime worldline, but an accelerating traveler may use an effective gravitational description during turnaround. That description reproduces the changing distant-clock assignment if applied consistently.</p>",
+    "heading": "Acceleration with finite duration"
+   },
+   {
+    "body": "<p>If both twins accelerate symmetrically along mirror-image paths and reunite, must one be younger?</p>",
+    "heading": "Concept check 2",
+    "kind": "check",
+    "answer": "<p>No. Symmetric worldlines have equal proper time. \"Who accelerates?\" is not a magic label; the full paths matter.</p>"
+   }
+  ]
+ },
+ {
+  "id": "3",
+  "title": "Transformation of velocities",
+  "page": 8,
+  "groups": [
+   {
+    "body": "<p>The Lorentz transformation gives</p><span class=\"fl-display\">dx'=\\gamma(dx-v\\,dt)</span><span class=\"fl-display\">dt'=\\gamma\\left(dt-\\frac{v\\,dx}{c^2}\\right)</span><p>Therefore the longitudinal velocity transforms as</p><span class=\"fl-display\">u'_x=\\frac{u_x-v}{1-u_xv/c^2}</span><p>For transverse motion, <i>dy'=dy</i>, but time still transforms:</p><span class=\"fl-display\">u'_y=\\frac{u_y}{\\gamma_v(1-u_xv/c^2)}</span><span class=\"fl-display\">u'_z=\\frac{u_z}{\\gamma_v(1-u_xv/c^2)}</span><p>The inverse uses <i>v→-v</i>.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/1-16T-09-16.webp\" alt=\"frame speed u object speed v&#x27; · combined speed remains below c · Relativistic velocity composition replaces simple addition\"></button><figcaption>Longitudinal and transverse velocity components transform through a common Lorentz time denominator.</figcaption></figure>",
+    "heading": "Derivation by differentiating coordinates"
+   },
+   {
+    "body": "<p>If <i>u<sub>x</sub>=c</i>, then</p><span class=\"fl-display\">u'_x=\\frac{c-v}{1-v/c}=c</span><p>If <i>|u<sub>x</sub>|&lt;c</i> and <i>|v|&lt;c</i>, the result remains below <i>c</i>. Rapidity makes this transparent because collinear rapidities add while <i>tanhφ</i> always lies between <i>-1</i> and <i>1</i>.</p>",
+    "heading": "Invariant speed and subluminal closure"
+   },
+   {
+    "body": "<p>A spacecraft moves at <i>0.80c</i> relative to Earth and launches a probe forward at <i>0.70c</i> relative to the spacecraft. Earth measures</p><span class=\"fl-display\">u=\\frac{0.80c+0.70c}{1+(0.80)(0.70)}=\\frac{1.50}{1.56}c\\approx0.9615c</span><p>The Galilean value <i>1.50c</i> is impossible. The relativistic result is faster than either input but below <i>c</i>.</p>",
+    "heading": "Worked Example 4 - Spacecraft launches a probe",
+    "kind": "example"
+   },
+   {
+    "body": "<p>A ship moves at <i>v=0.60c</i> along <i>+x</i>. In the ship frame, a probe is launched purely along <i>+y'</i> at <i>u<sub>y</sub>'=0.80c</i>, so <i>u<sub>x</sub>'=0</i>. Transform to Earth using the inverse:</p><span class=\"fl-display\">u_x=\\frac{u'_x+v}{1+u'_xv/c^2}=0.60c</span><span class=\"fl-display\">u_y=\\frac{u'_y}{\\gamma_v(1+u'_xv/c^2)}=\\frac{0.80c}{1.25}=0.64c</span><p>The Earth-frame speed is</p><span class=\"fl-display\">u=\\sqrt{0.60^2+0.64^2}\\,c\\approx0.877c</span><p>The direction is not transverse in Earth's frame. This change of angle is related to aberration.</p>",
+    "heading": "Worked Example 5 - Transverse launch",
+    "kind": "example"
+   },
+   {
+    "body": "<p>For a light ray, set <i>|</i><b><i>u</i></b><i>|=c</i>. Velocity-component transformation changes its direction while maintaining magnitude <i>c</i>. If <i>θ</i> is the ray angle in <i>S</i>,</p><span class=\"fl-display\">\\cos\\theta'=\\frac{\\cos\\theta-\\beta}{1-\\beta\\cos\\theta}</span><p>Aberration concentrates incoming directions toward the direction of motion for a rapidly moving observer. It is distinct from Doppler shift, though both arise from transforming the photon four-vector.</p>",
+    "heading": "Light aberration"
+   },
+   {
+    "body": "<p>Can a particle purely transverse in one frame be purely transverse in another frame moving along <i>x</i>?</p>",
+    "heading": "Concept check 3",
+    "kind": "check",
+    "answer": "<p>Generally no. The inverse transformation adds the frame's <i>x</i>-velocity component.</p><p><b>Misconception - Transverse velocity is unchanged because</b> <i>y'=y</i><b>.</b> Although transverse coordinate is unchanged, <i>dt'≠ dt</i>, so <i>dy'/dt'</i> changes.</p>"
+   }
+  ]
+ },
+ {
+  "id": "4",
+  "title": "Relativistic mass",
+  "page": 11,
+  "groups": [
+   {
+    "body": "<p>Newtonian momentum <b><i>p</i></b><i>=m</i><b><i>v</i></b> is conserved in all Galilean frames if mass is constant. Under Lorentz velocity transformation, that expression does not remain a valid conserved quantity at high speeds. Collision symmetry points to</p><span class=\"fl-display\">\\mathbf p=\\gamma m\\mathbf v</span><p>Historically one could write <b><i>p</i></b><i>=m<sub>rel</sub></i><b><i>v</i></b>, where</p><span class=\"fl-display\">m_{\\mathrm{rel}}=\\gamma m</span><p>The numerical factor is frame-dependent and equals total energy divided by <i>c<sup>2</sup></i>. Modern language assigns the <i>γ</i> to momentum and energy, leaving <i>m</i> invariant.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/1-16T-11-18.webp\" alt=\"speed approaching c · momentum · mv · relativistic p\"></button><figcaption>A symmetric collision remains momentum-conserving after a Lorentz boost only with p=gamma mv.</figcaption></figure>",
+    "heading": "The conservation problem"
+   },
+   {
+    "body": "<p>Consider two identical particles in their center-of-momentum frame. They approach with equal and opposite velocities and scatter elastically in a symmetric way. Choose a configuration in which a small transverse momentum component reverses while the total transverse momentum remains zero. Now view the same collision from a frame boosted along <i>x</i>.</p><p>The transverse velocity transformation contains</p><span class=\"fl-display\">u'_y=\\frac{u_y}{\\gamma_v(1-u_xv/c^2)}</span><p>The particles' transverse velocities change by factors that depend on their longitudinal velocities. If momentum were simply <i>m</i><b><i>u</i></b> with a speed-independent coefficient, the boosted before-and-after transverse momentum balance would generally fail. Requiring the same collision to conserve momentum in every inertial frame fixes the coefficient to be proportional to <i>γ<sub>u</sub></i>:</p><span class=\"fl-display\">p_y=\\gamma_u mu_y</span><p>Rotational symmetry in a particle's own frame then gives</p><span class=\"fl-display\">\\mathbf p=\\gamma_u m\\mathbf u</span><p>The argument is not that conservation is assumed in one frame and hoped for in another. Lorentz covariance demands a momentum definition whose components transform consistently, and collision symmetry supplies an operational test.</p>",
+    "heading": "Transverse-collision argument"
+   },
+   {
+    "body": "<p>Suppose a particle with dominant <i>x</i>-velocity <i>u</i> receives a small transverse impulse, changing <i>u<sub>y</sub></i> by <i>δ u<sub>y</sub></i> without appreciably changing speed. Its transverse momentum change is</p><span class=\"fl-display\">\\delta p_y=\\gamma_u m\\,\\delta u_y</span><p>View the event from a frame moving at <i>v=u</i>, so the particle is momentarily longitudinally at rest. The transverse velocity transforms approximately as</p><span class=\"fl-display\">\\delta u'_y=\\frac{\\delta u_y}{\\gamma_u(1-u^2/c^2)}=\\gamma_u\\delta u_y</span><p>In that momentary frame, low-speed transverse response is <i>mδ u<sub>y</sub>'</i>. Transforming the impulse consistently reproduces the factor <i>γ<sub>u</sub></i> in the original transverse momentum. The detailed force transformation matters, but the collision construction avoids assigning a preferred frame.</p>",
+    "heading": "A more explicit small-deflection comparison"
+   },
+   {
+    "body": "<p>Now let two identical particles of invariant mass <i>m</i> approach with equal and opposite velocities <i>± u</i> in their center-of-momentum frame and stick. Initial total momentum is zero. Each has energy <i>γ<sub>u</sub> mc<sup>2</sup></i>, so the stationary composite has invariant mass</p><span class=\"fl-display\">M=2\\gamma_u m</span><p>This exceeds <i>2m</i> because the initial kinetic energy becomes internal energy:</p><span class=\"fl-display\">(M-2m)c^2=2(\\gamma_u-1)mc^2</span><p>Historical language says the moving particles carried increased relativistic mass. Modern language says their total center-of-momentum energy becomes the invariant mass of the composite. If energy later escapes as heat or radiation, the final composite mass decreases accordingly.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/1-16T-13-20.webp\" alt=\"rest mass m · invariant mass · rest energy E0 · mc^2 · conversion factor c^2 · Mass differences account for binding and reaction energy\"></button><figcaption>Two equal opposite momenta stick; kinetic energy becomes internal energy and increases composite invariant mass.</figcaption></figure>",
+    "heading": "Inelastic collision and composite mass"
+   },
+   {
+    "body": "<p>Two particles each have invariant mass <i>1.00 kg</i> and speeds <i>0.60c</i> in opposite directions. With <i>γ=1.25</i>, they stick at rest. The composite mass is</p><span class=\"fl-display\">M=2(1.25)(1.00)=2.50\\ \\mathrm{kg}</span><p>The original rest-mass sum was <i>2.00 kg</i>. The additional <i>0.50 kg</i> is the mass equivalent of the initial kinetic energy:</p><span class=\"fl-display\">K_{\\mathrm{total}}=2(0.25)(1.00\\ \\mathrm{kg})c^2=(0.50\\ \\mathrm{kg})c^2</span><p>This ideal example uses enormous macroscopic energy, but its bookkeeping is exact.</p>",
+    "heading": "Worked Example 6 - Perfectly inelastic relativistic collision",
+    "kind": "example"
+   },
+   {
+    "body": "<p>If one insists on Newton-like <i>F=ma</i>, different effective factors appear:</p><span class=\"fl-display\">F_\\parallel=\\gamma^3 ma_\\parallel,\\quad F_\\perp=\\gamma ma_\\perp</span><p>This direction dependence is incompatible with one scalar velocity-dependent \"mass\" simplifying every force equation. Four-force and four-momentum provide the cleaner covariant structure.</p>",
+    "heading": "Longitudinal and transverse inertia"
+   },
+   {
+    "body": "<p>If two particles stick and no energy escapes, can final invariant mass exceed the sum of constituent invariant masses?</p>",
+    "heading": "Concept check 4",
+    "kind": "check",
+    "answer": "<p>Yes. Center-of-momentum kinetic energy becomes internal energy and contributes to the composite mass.</p>"
+   }
+  ]
+ },
+ {
+  "id": "5",
+  "title": "Relativistic energy",
+  "page": 14,
+  "groups": [
+   {
+    "body": "<p>Keep the work-energy definition</p><span class=\"fl-display\">dK=\\mathbf F\\cdot d\\mathbf x</span><p>In one dimension,</p><span class=\"fl-display\">dK=v\\,dp</span><p>Using <i>p=γ mv</i>,</p><span class=\"fl-display\">dp=m\\gamma^3\\,dv</span><p>so</p><span class=\"fl-display\">dK=m\\gamma^3 v\\,dv</span><p>Since</p><span class=\"fl-display\">d\\gamma=\\gamma^3\\frac{v\\,dv}{c^2}</span><p>integration from rest gives</p><span class=\"fl-display\">K=(\\gamma-1)mc^2</span><p>Adding rest energy defines</p><span class=\"fl-display\">E=\\gamma mc^2</span><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/1-16T-16-16.webp\" alt=\"momentum p · total energy E · rest energy · Total energy includes rest energy and kinetic energy\"></button><figcaption>Work increases gamma, so kinetic energy approaches the classical form at low speed and diverges near c.</figcaption></figure>",
+    "heading": "Derivation from work"
+   },
+   {
+    "body": "<p>For <i>β&lt;&lt;1</i>,</p><span class=\"fl-display\">\\gamma=1+\\frac12\\beta^2+\\frac38\\beta^4+\\cdots</span><p>so</p><span class=\"fl-display\">K=\\frac12mv^2+\\frac38m\\frac{v^4}{c^2}+\\cdots</span><p>Classical kinetic energy is the leading term. The next term estimates when corrections matter.</p>",
+    "heading": "Low-speed expansion"
+   },
+   {
+    "body": "<p>From <i>E=γ mc<sup>2</sup></i> and <i>p=γ mv</i>,</p><span class=\"fl-display\">E^2-p^2c^2=\\gamma^2 m^2c^4(1-\\beta^2)=m^2c^4</span><p>Therefore</p><span class=\"fl-display\">E^2=p^2c^2+m^2c^4</span><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/1-16T-17-14.webp\" alt=\"pc · mc^2 · E · Energy and momentum form one invariant relation\"></button><figcaption>Energy and momentum are components of four-momentum constrained to an invariant mass shell.</figcaption></figure><p>For a massless particle,</p><span class=\"fl-display\">E=pc</span><p>For a massive particle,</p><span class=\"fl-display\">\\mathbf v=\\frac{\\mathbf p c^2}E</span>",
+    "heading": "Energy-momentum relation"
+   },
+   {
+    "body": "<p>At <i>v=0.90c</i>,</p><span class=\"fl-display\">\\gamma=\\frac1{\\sqrt{1-0.90^2}}\\approx2.294</span><p>Thus</p><span class=\"fl-display\">K\\approx(2.294-1)mc^2=1.294\\,mc^2</span><p>Classically,</p><span class=\"fl-display\">K_{\\mathrm{cl}}=\\frac12m(0.90c)^2=0.405\\,mc^2</span><p>only <i>31%</i> of the relativistic result. High-speed energy is far more sensitive than speed itself.</p>",
+    "heading": "Worked Example 7 - Kinetic energy at 0.90c",
+    "kind": "example"
+   },
+   {
+    "body": "<p>A proton has momentum <i>p=2.00 GeV/c</i> and rest energy <i>m<sub>p</sub>c<sup>2</sup>=0.938 GeV</i>.</p><span class=\"fl-display\">E=\\sqrt{(2.00)^2+(0.938)^2}\\ \\mathrm{GeV}\\approx2.209\\ \\mathrm{GeV}</span><span class=\"fl-display\">K=E-m_pc^2\\approx1.271\\ \\mathrm{GeV}</span><p>The speed is</p><span class=\"fl-display\">\\beta=\\frac{pc}E\\approx\\frac{2.00}{2.209}\\approx0.905</span>",
+    "heading": "Worked Example 8 - Energy from momentum",
+    "kind": "example"
+   },
+   {
+    "body": "<p>For a system with total energy <i>E<sub>tot</sub></i> and total momentum <b><i>P</i></b>,</p><span class=\"fl-display\">M_{\\mathrm{sys}}^2c^4=E_{\\mathrm{tot}}^2-P^2c^2</span><p>The center-of-momentum frame has <b><i>P</i></b><i>=0</i>, so</p><span class=\"fl-display\">E_{\\mathrm{CM}}=M_{\\mathrm{sys}}c^2</span><p>This is the energy available for creating rest mass and internal excitation after satisfying conservation laws.</p>",
+    "heading": "Center-of-momentum energy"
+   },
+   {
+    "body": "<p>Suppose a projectile of energy <i>E</i> hits an identical target of mass <i>m</i> at rest. The invariant squared center-of-momentum energy is</p><span class=\"fl-display\">s=(p_1+p_2)^2 c^2=2m^2c^4+2mc^2E</span><p>Even if <i>E</i> is huge, center-of-momentum energy grows only as <i>√(E)</i> because much laboratory energy remains in center-of-momentum motion.</p><p>For equal and opposite colliding beams, total momentum can vanish in the laboratory, so nearly all beam energy is center-of-momentum energy. This is why colliders are effective for producing heavy particles.</p>",
+    "heading": "Fixed target versus colliding beams"
+   },
+   {
+    "body": "<p>Two proton beams each have total proton energy <i>7.00 TeV</i> and collide head-on. Neglecting crossing angle,</p><span class=\"fl-display\">E_{\\mathrm{CM}}=14.0\\ \\mathrm{TeV}</span><p>If a <i>7.00 TeV</i> proton instead hits a stationary proton,</p><span class=\"fl-display\">E_{\\mathrm{CM}}\\approx\\sqrt{2m_p c^2E}</span><p>at high energy. With <i>m<sub>p</sub>c<sup>2</sup>=0.938 GeV</i> and <i>E=7000 GeV</i>,</p><span class=\"fl-display\">E_{\\mathrm{CM}}\\approx\\sqrt{2(0.938)(7000)}\\ \\mathrm{GeV}\\approx115\\ \\mathrm{GeV}</span><p>The collider provides over one hundred times more center-of-momentum energy from the same projectile energy scale.</p>",
+    "heading": "Worked Example 9 - Collider advantage",
+    "kind": "example"
+   },
+   {
+    "body": "<p>At threshold in the center-of-momentum frame, final products have no relative kinetic energy; they move together only as required by total momentum. Let the sum of final invariant masses be <i>M<sub>f</sub></i>. Threshold requires</p><span class=\"fl-display\">s_{\\mathrm{threshold}}=M_f^2c^4</span><p>For projectile <i>a</i> hitting target <i>b</i> at rest,</p><span class=\"fl-display\">s=m_a^2c^4+m_b^2c^4+2m_bc^2E_a</span><p>Solving this invariant equation gives the minimum projectile total energy.</p>",
+    "heading": "Threshold reactions"
+   },
+   {
+    "body": "<p>Consider</p><span class=\"fl-display\">p+p\\to p+p+\\pi^0</span><p>with one proton initially at rest. Use <i>m<sub>p</sub>c<sup>2</sup>=938.3 MeV</i> and <i>m<sub>π</sub> c<sup>2</sup>=135.0 MeV</i>. At threshold,</p><span class=\"fl-display\">s_f=(2m_p+m_\\pi)^2c^4</span><p>Initial</p><span class=\"fl-display\">s_i=2m_p^2c^4+2m_pc^2E_{\\mathrm{beam}}</span><p>Thus</p><span class=\"fl-display\">E_{\\mathrm{beam}}=\\frac{(2m_p+m_\\pi)^2-2m_p^2}{2m_p}c^2\\approx1218.0\\ \\mathrm{MeV}</span><p>The kinetic threshold is</p><span class=\"fl-display\">K_{\\mathrm{beam}}=E_{\\mathrm{beam}}-m_pc^2\\approx279.7\\ \\mathrm{MeV}</span><p>This exceeds the pion rest energy <i>135.0 MeV</i> because momentum conservation requires final center-of-momentum motion in the laboratory.</p>",
+    "heading": "Worked Example 10 - Creating an extra pion",
+    "kind": "example"
+   },
+   {
+    "body": "<p>Four-momentum transforms under a boost along <i>x</i>:</p><span class=\"fl-display\">E'=\\gamma_v(E-vp_x)</span><span class=\"fl-display\">p'_x=\\gamma_v\\left(p_x-\\frac{vE}{c^2}\\right)</span><span class=\"fl-display\">p'_y=p_y,\\quad p'_z=p_z</span><p>Energy is not invariant, but energy-momentum conservation is covariant. If sums match before and after a reaction in one frame, transforming every term preserves equality.</p>",
+    "heading": "Energy transformation"
+   },
+   {
+    "body": "<p>A system has total energy <i>E=10.0 GeV</i> and total momentum <i>P<sub>x</sub>=6.00 GeV/c</i>. Set <i>P<sub>x</sub>'=0</i>:</p><span class=\"fl-display\">0=P_x-\\frac{vE}{c^2}\\quad\\Rightarrow\\quad\\frac vc=\\frac{P_x c}E=0.600</span><p>Its invariant mass energy is</p><span class=\"fl-display\">Mc^2=\\sqrt{E^2-P^2c^2}=\\sqrt{100-36}=8.00\\ \\mathrm{GeV}</span><p>Transforming energy with <i>γ=1.25</i>:</p><span class=\"fl-display\">E'=1.25(10.0-0.600\\times6.00)=8.00\\ \\mathrm{GeV}</span><p>as required in the center-of-momentum frame.</p>",
+    "heading": "Worked Example 11 - Finding the center-of-momentum frame",
+    "kind": "example"
+   },
+   {
+    "body": "<p>The power relation remains</p><span class=\"fl-display\">\\frac{dE}{dt}=\\mathbf F\\cdot \\mathbf v</span><p>A magnetic force perpendicular to velocity changes momentum direction but does no work, so energy and speed remain constant in the ideal case. An electric field parallel to velocity changes energy. Radiation emitted by accelerated charges carries four-momentum, so the particle-plus-field system must be used for exact conservation.</p>",
+    "heading": "Power and radiation"
+   },
+   {
+    "body": "<p>If a magnetic field bends a relativistic particle without changing speed, does its momentum change?</p>",
+    "heading": "Concept check 5",
+    "kind": "check",
+    "answer": "<p>Yes. The vector direction changes even though magnitude and energy remain constant.</p>"
+   }
+  ]
+ },
+ {
+  "id": "deeper",
+  "title": "Further derivations and applications",
+  "page": 22,
+  "groups": [
+   {
+    "heading": "Deeper synthesis",
+    "kind": "part",
+    "body": ""
+   },
+   {
+    "body": "<p>For collinear motion define rapidity <i>φ</i> by <i>β=tanhφ</i>. A boost subtracts rapidities:</p><span class=\"fl-display\">\\phi'=\\phi-\\phi_v</span><p>Then</p><span class=\"fl-display\">\\tanh(\\phi-\\phi_v)=\\frac{\\tanh\\phi-\\tanh\\phi_v}{1-\\tanh\\phi\\tanh\\phi_v}</span><p>which is the longitudinal velocity transformation. Rapidity ranges from <i>-∞</i> to <i>+∞</i>, while velocity remains between <i>-c</i> and <i>+c</i>.</p><p>Proper velocity, sometimes called celerity, is</p><span class=\"fl-display\">\\mathbf w=\\gamma\\mathbf v=\\frac{d\\mathbf x}{d\\tau}</span><p>It can exceed <i>c</i> numerically because it is distance in one frame divided by traveler proper time; it is not a signal speed measured in one frame. Momentum is simply <b><i>p</i></b><i>=m</i><b><i>w</i></b>.</p>",
+    "heading": "Rapidity and velocity transformation"
+   },
+   {
+    "body": "<p>At <i>v=0.80c</i>, <i>γ=1.667</i>, so</p><span class=\"fl-display\">w=\\gamma v\\approx1.333c</span><p>This does not violate the speed limit because coordinate speed remains <i>0.80c</i>. A traveler covers <i>1.333</i> light-years of Earth-frame distance per traveler year during uniform motion.</p>",
+    "heading": "Worked Example 12 - Proper velocity",
+    "kind": "example"
+   },
+   {
+    "body": "<p>For particles <i>i</i>,</p><span class=\"fl-display\">P^\\mu=\\sum_i p_i^\\mu</span><p>The system mass is</p><span class=\"fl-display\">M^2c^4=\\left(\\sum_i E_i\\right)^2-c^2\\left|\\sum_i\\mathbf p_i\\right|^2</span><p>It includes kinetic energy in the center-of-momentum frame, binding energy, excitation, and thermal energy. It is not generally <i>Σ<sub>i</sub> m<sub>i</sub></i>.</p><p>If the system emits a photon and the photon escapes the chosen boundary, the remaining system energy and momentum change, so its invariant mass changes. If the boundary includes the photon, total four-momentum and total invariant mass remain those of the original isolated system.</p>",
+    "heading": "Invariant mass of many-particle systems"
+   },
+   {
+    "body": "<p>A sealed box contains gas with an additional <i>1.00×10<sup>9</sup> J</i> of random thermal energy. In the box center-of-momentum frame, random molecular momenta sum to zero on average, but energies add. The mass increase is</p><span class=\"fl-display\">\\Delta M=\\frac{10^9}{c^2}\\approx1.11\\times10^{-8}\\ \\mathrm{kg}</span><p>Cooling the box by radiating that energy lowers the remaining box mass; box plus escaped radiation retains the original total four-momentum.</p>",
+    "heading": "Worked Example 13 - Heated gas in a box",
+    "kind": "example"
+   },
+   {
+    "body": "<p>Experimental particle physics often measures charged-particle momentum from curvature and energy from calorimeters. Candidate decay products are combined:</p><span class=\"fl-display\">M_{\\mathrm{candidate}}^2c^4=\\left(\\sum_i E_i\\right)^2-c^2\\left|\\sum_i\\mathbf p_i\\right|^2</span><p>A peak in reconstructed invariant mass can reveal a short-lived parent even though the parent decayed before direct detection. This modern practice is a direct application of the chapter's energy-momentum geometry.</p>",
+    "heading": "Collision reconstruction"
+   },
+   {
+    "body": "<p>Two massless decay products have energies <i>3.00 GeV</i> and <i>4.00 GeV</i>, with angle <i>60.0°</i> between momenta. For massless particles,</p><span class=\"fl-display\">M^2c^4=2E_1E_2(1-\\cos\\theta)</span><p>Thus</p><span class=\"fl-display\">Mc^2=\\sqrt{2(3.00)(4.00)(1-0.500)}=\\sqrt{12.0}\\approx3.46\\ \\mathrm{GeV}</span><p>The parent invariant mass is <i>3.46 GeV/c<sup>2</sup></i>, independent of laboratory boost.</p>",
+    "heading": "Worked Example 14 - Reconstructing a parent",
+    "kind": "example"
+   },
+   {
+    "body": "<p>The collision example clarifies the chapter's opening. Different laboratories can measure different daughter energies and angles, yet reconstruct the same parent invariant mass. Objectivity resides in the covariant structure, not in one privileged list of components.</p><p>Likewise, the twins need not agree on distant simultaneity during the trip, but they agree on reunion events and each clock's reading. Relativity turns frame dependence into cross-checkable prediction.</p>",
+    "heading": "Philosophical discipline revisited"
+   },
+   {
+    "heading": "Extended development and transfer",
+    "kind": "part",
+    "body": ""
+   },
+   {
+    "body": "<p>Physics needs definitions that connect symbols to possible procedures. A coordinate time can be assigned by a lattice of synchronized clocks. A radar distance can be assigned from emission and reception times. Energy can be inferred from work, calorimetry, curvature in a magnetic field together with momentum relations, or complete reaction kinematics.</p><p>No single procedure is sacred. Different procedures are physically equivalent when theory predicts the same result after all corrections. For example, a particle momentum may be measured by magnetic bending or reconstructed from decay products. Agreement tests both detector models and relativistic dynamics.</p><p>Coordinate convention also differs from physical arbitrariness. One may choose metres or feet, Cartesian or polar axes, or either standard metric signature. Those choices change components, not outcomes. One may choose a distant-clock synchronization convention, but closed-loop light timing, proper time at reunion, and collision invariants remain constrained. The theory's content lies partly in the transformation group and invariant relations.</p><p>This distinction helps evaluate philosophical statements:</p><ul><li>\"Measurements depend on the observer\" is incomplete because it omits the transformation law.</li><li>\"Only what is directly seen is real\" confuses received signals with reconstructed events.</li><li>\"All descriptions are equally valid\" is false when one description violates invariants or conservation.</li><li>\"An invariant is the only real quantity\" is also too strong; frame-dependent energy is measurable and predicts detector response.</li></ul><p>Relativity is neither naive absolutism nor unrestricted relativism. It is structured perspectival description.</p>",
+    "heading": "Operational definitions without philosophical overreach"
+   },
+   {
+    "body": "<p>An observer sends a pulse at wristwatch time <i>2.00 s</i>, and the reflected pulse returns at <i>8.00 s</i>. In that observer's inertial radar coordinates, the reflection event has</p><span class=\"fl-display\">t_{\\mathrm{radar}}=\\frac{2.00+8.00}2=5.00\\ \\mathrm s</span><span class=\"fl-display\">r_{\\mathrm{radar}}=\\frac{c(8.00-2.00)}2=3.00c\\ \\mathrm s\\approx9.00\\times10^8\\ \\mathrm m</span><p>The reception time <i>8.00 s</i> is not the assigned remote-event time. Subtracting propagation delay is part of coordinate reconstruction.</p>",
+    "heading": "Worked Example 15 - Radar assignment",
+    "kind": "example"
+   },
+   {
+    "body": "<p>Return to the <i>8.00</i>-light-year trip at <i>0.80c</i>. Use units where <i>c=1 ly/yr</i>. The outbound worldline is</p><span class=\"fl-display\">x=0.80t,\\quad 0\\le t\\le10</span><p>The inbound worldline is</p><span class=\"fl-display\">x=8.00-0.80(t-10)=16.0-0.80t,\\quad 10\\le t\\le20</span><p>For either coasting segment,</p><span class=\"fl-display\">d\\tau=dt\\sqrt{1-0.80^2}=0.60\\,dt</span><p>Thus each 10-year Earth segment contributes 6 traveler years.</p><p>The Minkowski interval between departure <i>(0,0)</i> and reunion <i>(20,0)</i> is</p><span class=\"fl-display\">\\Delta s^2=(20\\ \\mathrm{ly})^2</span><p>Earth follows the inertial path connecting those endpoints and records <i>τ<sub>A</sub>=20 yr</i>. The traveler's broken path contains two timelike pieces, each with interval <i>6 ly</i>, yielding <i>τ<sub>B</sub>=12 yr</i>. Proper times along different paths need not add to the direct interval as Euclidean distances would.</p>",
+    "heading": "Twin geometry in coordinates"
+   },
+   {
+    "body": "<p>For the outbound frame moving at <i>+v</i>, events simultaneous with turnaround satisfy</p><span class=\"fl-display\">t'=\\gamma(t-vx/c^2)=\\text{constant}</span><p>At the turnaround event <i>(t<sub>T</sub>,L)</i>, find the Earth event <i>(t<sub>E</sub>,0)</i> with the same <i>t'</i>:</p><span class=\"fl-display\">\\gamma t_E=\\gamma\\left(t_T-\\frac{vL}{c^2}\\right)</span><span class=\"fl-display\">t_{E,\\mathrm{out}}=t_T-\\frac{vL}{c^2}</span><p>With <i>t<sub>T</sub>=10 yr</i>, <i>v=0.80c</i>, <i>L=8.00 ly</i>:</p><span class=\"fl-display\">t_{E,\\mathrm{out}}=10-6.4=3.6\\ \\mathrm{yr}</span><p>For the inbound frame with velocity <i>-v</i>,</p><span class=\"fl-display\">t_{E,\\mathrm{in}}=t_T+\\frac{vL}{c^2}=16.4\\ \\mathrm{yr}</span><p>The change is <i>12.8</i> years. During outbound coasting, the traveler says Earth has aged only <i>3.6</i> years by the turnaround simultaneity slice. Immediately after the idealized frame switch, the assigned Earth time is <i>16.4</i> years. Earth itself does not jump or run discontinuously; the traveler changes the distant simultaneity convention.</p>",
+    "heading": "Simultaneity assignment at turnaround"
+   },
+   {
+    "body": "<p>A traveler moves at <i>0.60c</i> for <i>20.0</i> Earth years outbound and the same inbound. With <i>γ=1.25</i>, Earth ages <i>40.0</i> years while the traveler ages</p><span class=\"fl-display\">\\tau=2\\frac{20.0}{1.25}=32.0\\ \\mathrm{yr}</span><p>The distance reached is <i>12.0</i> light-years. The simultaneity jump at turnaround is</p><span class=\"fl-display\">\\Delta t_{\\mathrm{jump}}=\\frac{2vL}{c^2}=2(0.60)(12.0)=14.4\\ \\mathrm{yr}</span><p>The age difference is <i>8.0</i> years, not equal to the simultaneity jump; the jump is combined with slow-rate assignments along both inertial legs.</p>",
+    "heading": "Worked Example 16 - A slower, longer twin trip",
+    "kind": "example"
+   },
+   {
+    "body": "<p>An accelerometer carried by the traveler measures proper acceleration <i>α</i>. For constant proper acceleration along one dimension from rest,</p><span class=\"fl-display\">v(t)=\\frac{\\alpha t}{\\sqrt{1+(\\alpha t/c)^2}}</span><span class=\"fl-display\">\\gamma(t)=\\sqrt{1+\\left(\\frac{\\alpha t}c\\right)^2}</span><span class=\"fl-display\">\\tau=\\frac c\\alpha\\operatorname{arsinh}\\left(\\frac{\\alpha t}c\\right)</span><p>Coordinate speed approaches <i>c</i> while proper acceleration remains finite. A realistic twin trajectory can use such segments, coasting, and symmetric deceleration. Integrating <i>dτ</i> still gives the age.</p><p>Acceleration is locally measurable, unlike uniform speed. Yet age difference cannot be inferred from peak acceleration alone. A short intense turnaround and a long gentle turnaround can be arranged to connect nearly the same endpoints and yield similar proper times.</p>",
+    "heading": "Finite acceleration and proper acceleration"
+   },
+   {
+    "body": "<p>Two travelers leave Earth in opposite directions with identical speed histories and return symmetrically. Which traveler is younger?</p>",
+    "heading": "Concept check 6",
+    "kind": "check",
+    "answer": "<p>Neither; their worldlines are mirror images with equal proper-time integrals.</p>"
+   },
+   {
+    "body": "<p>The component formulas can also be derived from four-velocity. A particle has</p><span class=\"fl-display\">U^\\mu=\\gamma_u(c,u_x,u_y,u_z)</span><p>Under an <i>x</i>-boost,</p><span class=\"fl-display\">{U'}^0=\\gamma_v\\gamma_u(c-\\beta_vu_x)</span><span class=\"fl-display\">{U'}^1=\\gamma_v\\gamma_u(u_x-v)</span><span class=\"fl-display\">{U'}^2=\\gamma_u u_y</span><p>Because <i>u<sub>i</sub>'=cU'<sup>i</sup>/U'<sup>0</sup></i>, division produces the velocity formulas. This derivation shows why transverse components share the longitudinal denominator: all are divided by the transformed temporal component.</p><p>It also gives the particle Lorentz-factor transformation:</p><span class=\"fl-display\">\\gamma_{u'}=\\gamma_v\\gamma_u\\left(1-\\frac{u_xv}{c^2}\\right)</span><p>This identity is valuable for checking energy transformations because <i>E'=γ<sub>u'</sub>mc<sup>2</sup></i>.</p>",
+    "heading": "General velocity transformation from four-velocity"
+   },
+   {
+    "body": "<p>In <i>S</i>, a particle has <i>u<sub>x</sub>=0.60c</i> and <i>u<sub>y</sub>=0.30c</i>. Frame <i>S'</i> moves at <i>v=0.40c</i>.</p><span class=\"fl-display\">u'_x=\\frac{0.60-0.40}{1-(0.60)(0.40)}c=\\frac{0.20}{0.76}c\\approx0.263c</span><p>With <i>γ<sub>v</sub>=1/√(0.84)=1.091</i>,</p><span class=\"fl-display\">u'_y\\approx\\frac{0.30c}{(1.091)(0.76)}\\approx0.362c</span><p>Thus</p><span class=\"fl-display\">u'\\approx\\sqrt{0.263^2+0.362^2}\\,c\\approx0.447c</span><p>The original speed was <i>√(0.60<sup>2</sup>+0.30<sup>2</sup>)c=0.671c</i>. A chasing frame measures a lower speed and a changed direction.</p><p>Check with Lorentz factors:</p><span class=\"fl-display\">\\gamma_u=1/\\sqrt{1-0.45}\\approx1.348</span><span class=\"fl-display\">\\gamma_{u'}=\\frac{0.76}{\\sqrt{0.84}\\sqrt{0.55}}\\approx1.118</span><p>which corresponds to <i>u'=c√(1-1/1.118<sup>2</sup>)=0.447c</i>.</p>",
+    "heading": "Worked Example 17 - Oblique particle transformation",
+    "kind": "example"
+   },
+   {
+    "body": "<p>Use four-velocity norm:</p><span class=\"fl-display\">U^\\mu U_\\mu=c^2</span><p>Lorentz transformations preserve the norm and future time direction. Therefore</p><span class=\"fl-display\">\\gamma_{u'}^2(c^2-u'^2)=c^2</span><p>Finite positive <i>γ<sub>u'</sub></i> implies <i>u'<sup>2</sup>&lt;c<sup>2</sup></i>. The proof works for arbitrary directions and avoids lengthy component algebra.</p>",
+    "heading": "Proof that a subluminal velocity stays subluminal"
+   },
+   {
+    "body": "<p>For light, let direction cosine <i>n<sub>x</sub>=cosθ</i>. The transformation gives</p><span class=\"fl-display\">\\cos\\theta'=\\frac{\\cos\\theta-\\beta}{1-\\beta\\cos\\theta}</span><p>The inverse with <i>v→-v</i> describes how radiation directions transform into a moving observer's frame. At relativistic speeds, much of an initially broad angular distribution concentrates into a forward cone, often called relativistic beaming or the headlight effect. Intensity also changes through Doppler and solid-angle factors; direction change alone is not the full radiative transformation.</p>",
+    "heading": "Aberration and headlight effect"
+   },
+   {
+    "body": "<p>A light ray is transverse in <i>S</i>, so <i>cosθ=0</i>. Frame <i>S'</i> moves at <i>+0.60c</i>:</p><span class=\"fl-display\">\\cos\\theta'=\\frac{0-0.60}{1-0}=-0.60</span><p>Thus</p><span class=\"fl-display\">\\theta'=\\cos^{-1}(-0.60)\\approx126.9^\\circ</span><p>measured from <i>+x'</i>. The ray remains at speed <i>c</i>, but its direction is no longer transverse.</p>",
+    "heading": "Worked Example 18 - Aberration of a transverse ray",
+    "kind": "example"
+   },
+   {
+    "body": "<p>Assume an isotropic momentum law</p><span class=\"fl-display\">\\mathbf p=f(u)\\mathbf u</span><p>where <i>f(u)→ m</i> at low speed. Consider a symmetric elastic collision and view it from two frames related by a longitudinal boost. Before and after collision, the transverse components reverse in a controlled way. Because the same interaction cannot violate momentum conservation merely by changing inertial frame, the transverse impulse calculated in one frame must map into a conserved transverse balance in the other.</p><p>Velocity transformation contributes a factor</p><span class=\"fl-display\">\\frac1{\\gamma_v(1-u_xv/c^2)}</span><p>The particle speed and hence <i>f</i> also change. The functional equation required for all boost speeds has solution</p><span class=\"fl-display\">f(u)=\\frac m{\\sqrt{1-u^2/c^2}}=\\gamma_u m</span><p>Thus</p><span class=\"fl-display\">\\mathbf p=\\gamma_u m\\mathbf u</span><p>The collision argument is historically important because it derives the velocity-dependent coefficient from relativity plus conservation, rather than importing four-vectors first.</p>",
+    "heading": "Collision covariance in more detail"
+   },
+   {
+    "body": "<p>Imagine two identical particles moving with equal and opposite small <i>y</i>-components while sharing a large <i>x</i>-motion. A symmetric apparatus reverses their <i>y</i>-components. In a frame comoving with the common <i>x</i>-motion, the collision is purely transverse and ordinary low-speed transverse momentum balance uses invariant mass <i>m</i>.</p><p>In the original frame, transverse velocities are smaller by the Lorentz time factor, but the transverse momentum change must transform so the apparatus recoil balances. The multiplier <i>γ</i> restores frame-independent conservation. Calling <i>γ m</i> \"transverse relativistic mass\" is possible, but the quantity changes with the chosen common boost.</p><p>The same momentum law also conserves longitudinal momentum. Four-vector notation later makes this automatic:</p><span class=\"fl-display\">p^\\mu=mU^\\mu</span>",
+    "heading": "Transverse collision thought experiment"
+   },
+   {
+    "body": "<p>In the center-of-momentum frame, two equal particles stick at rest with</p><span class=\"fl-display\">M=2\\gamma_u m</span><p>Now boost the whole event at speed <i>V</i>. Before collision, total four-momentum transforms to</p><span class=\"fl-display\">P^\\mu_{\\mathrm{before}}=\\left(\\frac{\\gamma_VMc^2}c,\\gamma_VM\\mathbf V\\right)</span><p>After collision, the composite of invariant mass <i>M</i> moves at <b><i>V</i></b>, with exactly the same four-momentum. Energy and momentum conservation therefore hold in every frame.</p><p>Historical relativistic-mass language says the moving composite has</p><span class=\"fl-display\">m_{\\mathrm{rel,composite}}=\\gamma_V M</span><p>Modern language says its invariant mass is <i>M</i>, its energy is <i>γ<sub>V</sub>Mc<sup>2</sup></i>, and its momentum is <i>γ<sub>V</sub>M</i><b><i>V</i></b>. The latter avoids changing the meaning of mass between sentences.</p>",
+    "heading": "Inelastic collision viewed from another frame"
+   },
+   {
+    "body": "<p>Use the two <i>1.00 kg</i> particles at <i>±0.60c</i>, giving <i>M=2.50 kg</i>. View the entire collision from a frame where the center of momentum moves at <i>0.80c</i>, <i>γ<sub>V</sub>=1.667</i>.</p><p>The composite after collision has the mass-equivalent energy</p><span class=\"fl-display\">E_f/c^2=\\frac53(2.50\\ \\mathrm{kg})\\approx4.167\\ \\mathrm{kg}</span><p>and momentum</p><span class=\"fl-display\">p_f=\\frac53(2.50\\ \\mathrm{kg})(0.80c)\\approx3.333\\ \\mathrm{kg}\\,c</span><p>Transforming the two initial particle four-momenta and adding gives the same totals. The system invariant remains</p><span class=\"fl-display\">\\sqrt{E_f^2-p_f^2c^2}/c^2=2.50\\ \\mathrm{kg}</span>",
+    "heading": "Worked Example 19 - Inelastic collision in a boosted frame",
+    "kind": "example"
+   },
+   {
+    "body": "<p>Because four-momentum is <i>p<sup>μ</sup>=(E/c,</i><b><i>p</i></b><i>)</i>, a boost along <i>x</i> gives</p><span class=\"fl-display\">\\frac{E'}c=\\gamma_v\\left(\\frac Ec-\\beta_vp_x\\right)</span><p>Multiplying by <i>c</i>,</p><span class=\"fl-display\">E'=\\gamma_v(E-vp_x)</span><p>Likewise,</p><span class=\"fl-display\">p'_x=\\gamma_v\\left(p_x-\\frac{vE}{c^2}\\right)</span><p>The transverse momentum components are unchanged by the boost, though transverse velocity is not. The distinction follows because momentum includes the transforming factor <i>γ<sub>u</sub></i>.</p><p>For a particle at rest in <i>S</i>, <i>p<sub>x</sub>=0</i>, <i>E=mc<sup>2</sup></i>, so</p><span class=\"fl-display\">E'=\\gamma_v mc^2,\\quad p'_x=-\\gamma_v mv</span><p>This recovers the energy and momentum assigned by a frame in which the particle moves in <i>-x</i>.</p>",
+    "heading": "Deriving energy transformation from momentum"
+   },
+   {
+    "body": "<p>In <i>S</i>, a particle has <i>E=5.00 GeV</i> and <i>p<sub>x</sub>=3.00 GeV/c</i>. Transform to a frame moving at <i>+0.60c</i>, <i>γ=1.25</i>:</p><span class=\"fl-display\">E'=1.25(5.00-0.60\\times3.00)=4.00\\ \\mathrm{GeV}</span><span class=\"fl-display\">p'_x=1.25(3.00-0.60\\times5.00)\\ \\mathrm{GeV}/c=0</span><p>Thus <i>S'</i> is the particle rest frame, and its rest energy is <i>4.00 GeV</i>. Check:</p><span class=\"fl-display\">E^2-p^2c^2=(25-9)\\ \\mathrm{GeV}^2=16\\ \\mathrm{GeV}^2</span><p>so <i>mc<sup>2</sup>=4.00 GeV</i>.</p>",
+    "heading": "Worked Example 20 - Transforming a massive particle",
+    "kind": "example"
+   },
+   {
+    "body": "<p>Suppose an isolated collision satisfies</p><span class=\"fl-display\">\\sum_i E_i^{\\mathrm{before}}=\\sum_f E_f^{\\mathrm{after}}</span><p>and the three momentum-component equalities in <i>S</i>. Transform every four-momentum by the same Lorentz matrix. Linearity guarantees that transformed sums also match. Energy is conserved in <i>S'</i>, although its common before-and-after value may differ from the value in <i>S</i>.</p><p>This resolves a frequent wording error. \"Conserved\" means unchanged through a physical process for a closed system in one frame. \"Invariant\" means unchanged when the same state is described in another frame. Total energy is conserved but not invariant; system mass is invariant but may change if one changes which subsystem is selected.</p>",
+    "heading": "Energy conservation versus energy invariance"
+   },
+   {
+    "body": "<p>For projectile <i>a</i> and target <i>b</i> at rest,</p><span class=\"fl-display\">P_a^\\mu=\\left(\\frac{E_a}c,\\mathbf p_a\\right),\\quad P_b^\\mu=(m_bc,\\mathbf 0)</span><p>Then</p><span class=\"fl-display\">s=(P_a+P_b)^2c^2=m_a^2c^4+m_b^2c^4+2m_bc^2E_a</span><p>At threshold, final particles have no relative motion in the center-of-momentum frame, so their combined invariant mass is the sum <i>M<sub>f</sub>=Σ m<sub>f</sub></i>. Set</p><span class=\"fl-display\">s=M_f^2c^4</span><p>and solve:</p><span class=\"fl-display\">E_{a,\\mathrm{th}}=\\frac{M_f^2-m_a^2-m_b^2}{2m_b}c^2</span><p>The threshold kinetic energy is <i>K<sub>a,th</sub>=E<sub>a,th</sub>-m<sub>a</sub>c<sup>2</sup></i>.</p>",
+    "heading": "Threshold derivation step by step"
+   },
+   {
+    "body": "<p>A photon produces an electron-positron pair near a heavy nucleus:</p><span class=\"fl-display\">\\gamma+Z\\to e^-+e^++Z</span><p>Ignoring small nuclear recoil energy, the threshold is slightly above</p><span class=\"fl-display\">2m_ec^2=1.022\\ \\mathrm{MeV}</span><p>A free photon cannot produce the pair in empty space because one initial null four-momentum cannot equal the timelike total four-momentum of the pair. The nucleus absorbs recoil momentum. Even if its kinetic energy is small due to large mass, its momentum role is essential.</p>",
+    "heading": "Worked Example 21 - Pair production near a nucleus",
+    "kind": "example"
+   },
+   {
+    "body": "<p>Center-of-momentum energy determines which final masses are kinematically accessible. It does not determine how often a process occurs. Event rate also depends on luminosity, cross section, detector acceptance, and efficiency. A higher-energy collider may open a channel, while high luminosity supplies enough collisions to observe a rare process.</p><p>This separation mirrors the chapter's philosophical discipline: kinematics states what is possible under conservation; dynamics and quantum theory determine probabilities.</p>",
+    "heading": "Collider luminosity versus energy"
+   },
+   {
+    "body": "<p>Charged-particle momentum in a known magnetic field follows from curvature:</p><span class=\"fl-display\">p_\\perp=|q|Br</span><p>in appropriate relativistic units and geometry. Calorimeters measure deposited energy. Time-of-flight and Cherenkov detectors constrain speed. Combining <i>p</i>, <i>E</i>, and <i>v</i> tests</p><span class=\"fl-display\">E^2-p^2c^2=m^2c^4</span><p>and identifies particles.</p><p>Systematic effects include magnetic-field calibration, alignment, energy leakage, inactive material, timing offsets, and background combinations. Invariant-mass peaks must be compared with resolution and background models; a plotted bump alone is not sufficient evidence.</p>",
+    "heading": "Experimental measurements of energy and momentum"
+   },
+   {
+    "body": "<p>A particle has <i>p=1.20 GeV/c</i> and total energy <i>E=1.50 GeV</i>. Then</p><span class=\"fl-display\">mc^2=\\sqrt{E^2-p^2c^2}=\\sqrt{1.50^2-1.20^2}\\ \\mathrm{GeV}=0.900\\ \\mathrm{GeV}</span><p>Its speed is</p><span class=\"fl-display\">\\beta=\\frac{pc}E=0.800</span><p>The values are internally consistent because <i>γ=E/(mc<sup>2</sup>)=1.667</i>.</p>",
+    "heading": "Worked Example 22 - Mass from detector measurements",
+    "kind": "example"
+   },
+   {
+    "body": "<p>Can two frames disagree about a particle's total energy but agree whether a proposed decay conserves energy?</p>",
+    "heading": "Concept check 7",
+    "kind": "check",
+    "answer": "<p>Yes. They obtain different component values, but transforming all initial and final four-momenta preserves equality.</p>"
+   },
+   {
+    "body": "<p>Suppose a parent of invariant mass <i>M</i> decays at rest into daughters of masses <i>m<sub>1</sub></i> and <i>m<sub>2</sub></i>. Momentum conservation requires equal and opposite daughter momenta of magnitude <i>p^*</i>. Energy conservation gives</p><span class=\"fl-display\">Mc^2=\\sqrt{(p^*)^2c^2+m_1^2c^4}+\\sqrt{(p^*)^2c^2+m_2^2c^4}</span><p>Solving yields</p><span class=\"fl-display\">p^*c=\\frac{c^2}{2M}\\sqrt{M^2-(m_1+m_2)^2}\\,\\allowbreak\\sqrt{M^2-(m_1-m_2)^2}</span><p>For two massless daughters, <i>p^*c=Mc<sup>2</sup>/2</i>, so each carries half the parent rest energy. For unequal masses, daughter momenta remain equal in magnitude but energies differ.</p>",
+    "heading": "Two-body decay kinematics"
+   },
+   {
+    "body": "<p>A parent has rest energy <i>5.00 GeV</i> and decays into daughters with rest energies <i>3.00 GeV</i> and <i>1.00 GeV</i>. Then</p><span class=\"fl-display\">p^*c=\\frac{\\sqrt{[25-(3+1)^2][25-(3-1)^2]}}{2(5)}\\ \\mathrm{GeV}</span><span class=\"fl-display\">p^*c=\\frac{\\sqrt{(9)(21)}}{10}\\ \\mathrm{GeV}\\approx1.375\\ \\mathrm{GeV}</span><p>Daughter energies are</p><span class=\"fl-display\">E_1\\approx\\sqrt{1.375^2+3.00^2}\\approx3.300\\ \\mathrm{GeV}</span><span class=\"fl-display\">E_2\\approx\\sqrt{1.375^2+1.00^2}\\approx1.700\\ \\mathrm{GeV}</span><p>They sum to <i>5.00 GeV</i>, while momenta cancel. The available kinetic energy is <i>1.00 GeV</i>, divided unequally because the same momentum produces different kinetic energy for different masses.</p>",
+    "heading": "Worked Example 23 - Two-body decay at rest",
+    "kind": "example"
+   },
+   {
+    "body": "<p>In an elastic collision, the set of particle invariant masses is unchanged and total kinetic energy is conserved in the center-of-momentum frame. In an inelastic collision, kinetic energy can become internal excitation, new rest mass, or radiation. Total four-momentum is conserved in both.</p><p>The invariant momentum transfer</p><span class=\"fl-display\">t=(p_{\\mathrm{final}}-p_{\\mathrm{initial}})^2c^2</span><p>is useful because it does not depend on laboratory frame. Scattering angles and energies change under boosts, but <i>s</i>, <i>t</i>, and related invariants organize reaction kinematics. This chapter emphasizes <i>s</i>, the total center-of-momentum energy squared, while later courses develop the full invariant set.</p>",
+    "heading": "Elastic scattering and invariants"
+   },
+   {
+    "body": "<p>A photon scatters from a massive target initially at rest. If one tried to lower photon energy without giving the target recoil momentum, total momentum would fail. The target's small kinetic energy can accompany substantial momentum when its mass is large:</p><span class=\"fl-display\">K_{\\mathrm{recoil}}\\approx\\frac{p_{\\mathrm{recoil}}^2}{2M}</span><p>in the nonrelativistic recoil limit. This is why a heavy nucleus can absorb momentum with little energy in pair production, but cannot be omitted entirely.</p>",
+    "heading": "Worked Example 24 - Elastic recoil check",
+    "kind": "example"
+   },
+   {
+    "body": "<p>The twin scenario is not limited to imaginary humans. Unstable particles act as clocks through proper decay probability. Atomic clocks transported along different trajectories accumulate different proper times. Satellite clocks combine motion and gravitational potential effects. Storage-ring particles undergo continuous acceleration yet exhibit time dilation based on their speed and proper time, showing that acceleration does not simply \"reset\" or destroy the clock effect.</p><p>When interpreting a clock experiment:</p><ul><li>1 identify the worldline of each clock;</li><li>2 integrate special-relativistic proper time along motion;</li><li>3 include gravitational potential and curvature if required;</li><li>4 model environmental shifts such as temperature, magnetic field, and acceleration sensitivity;</li><li>5 compare clocks locally or transfer time with calibrated signal delay.</li></ul><p>The age difference is a path observable after reunion or reliable time transfer. A visual comparison from afar includes Doppler and propagation effects that must be separated.</p>",
+    "heading": "Clock experiments and the twin geometry"
+   },
+   {
+    "body": "<p>Ignore gravity and Earth rotation details. A clock moves at <i>300 m s<sup>−1</sup></i> for <i>10.0</i> hours relative to an inertial laboratory. For <i>β&lt;&lt;1</i>,</p><span class=\"fl-display\">\\Delta t-\\Delta\\tau\\approx\\frac12\\frac{v^2}{c^2}\\Delta t</span><p>With <i>Δ t=3.60×10<sup>4</sup> s</i>,</p><span class=\"fl-display\">\\Delta t-\\Delta\\tau\\approx\\frac12\\frac{(300)^2}{(3.00\\times10^8)^2}(3.60\\times10^4)=1.80\\times10^{-8}\\ \\mathrm s</span><p>The moving clock loses about <i>18 ns</i> from special-relativistic motion in this simplified model. A real flight also needs gravitational altitude and rotating-Earth corrections.</p>",
+    "heading": "Worked Example 25 - Circumnavigating clock estimate",
+    "kind": "example"
+   },
+   {
+    "body": "<p>The invariant-mass convention is not merely fashionable. It allows particle tables to list one mass for a particle, independent of accelerator frame. It makes the mass shell</p><span class=\"fl-display\">p^\\mu p_\\mu=m^2c^2</span><p>geometric. It avoids statements such as \"a photon has mass because it has energy,\" which blur zero invariant mass with nonzero <i>E/c<sup>2</sup></i>.</p><p>Historical relativistic mass can still be useful when reading older texts:</p><span class=\"fl-display\">m_{\\mathrm{rel}}=\\frac E{c^2}=\\gamma m</span><p>Then <b><i>p</i></b><i>=m<sub>rel</sub></i><b><i>v</i></b>. But one must remember:</p><ul><li><i>m<sub>rel</sub></i> depends on frame;</li><li>a composite's <i>E/c<sup>2</sup></i> depends on system momentum as well as invariant mass;</li><li>force is not generally <i>m<sub>rel</sub></i><b><i>a</i></b>;</li><li>light has <i>m<sub>rel</sub>=E/c<sup>2</sup></i> in this language but zero invariant mass.</li></ul><p>Translating rather than dismissing the historical terminology preserves the source argument while preventing convention mixing.</p>",
+    "heading": "Mass language across subfields"
+   },
+   {
+    "body": "<p>Relativistic conservation applies to particles plus fields. When charged particles interact electromagnetically, fields carry energy and momentum. Radiation reaction, emitted photons, and stored field energy can make particle-only momentum appear nonconserved if the system boundary is incomplete.</p><p>A compressed spring, charged capacitor, heated cavity, and stressed solid all have energy contributions to system mass. Pressure and stress also enter the relativistic energy-momentum tensor in a full field description. The simple particle four-vector is the entry point to this broader framework.</p>",
+    "heading": "Energy in fields and complete systems"
+   },
+   {
+    "body": "<p>A charged isolated capacitor stores <i>U=500 J</i>. Relative to the same discharged complete device, its invariant mass is larger by</p><span class=\"fl-display\">\\Delta M=\\frac U{c^2}\\approx\\frac{500}{8.99\\times10^{16}}\\approx5.56\\times10^{-15}\\ \\mathrm{kg}</span><p>The electric field energy is part of the device system. Discharging into an internal resistor converts field energy to heat without changing complete-system mass until energy leaves as radiation or conduction.</p>",
+    "heading": "Worked Example 26 - Capacitor mass increase",
+    "kind": "example"
+   },
+   {
+    "body": "<p>Relativistic formulas can be exact within a model and still omit relevant physics. A point-particle collision may ignore radiation. A twin calculation may ignore gravity. A threshold calculation may ignore binding energy and target thermal motion. A detector reconstruction may assume massless particles or perfect calibration.</p><p>A good solution states:</p><ul><li>which system is isolated;</li><li>which masses are invariant inputs;</li><li>whether quantities are total or kinetic;</li><li>which frame defines the given values;</li><li>whether a low-speed or high-energy approximation is used; and</li><li>which omitted effect would dominate the next correction.</li></ul>",
+    "heading": "Approximation hierarchy"
+   },
+   {
+    "body": "<p>A reaction conserves total energy in the laboratory. Must the numerical total energy be the same in the center-of-momentum frame?</p>",
+    "heading": "Concept check 8",
+    "kind": "check",
+    "answer": "<p>No. Energy is frame-dependent, while conservation holds separately in both frames and system invariant mass links them.</p>"
+   },
+   {
+    "body": "<p>Relativistic dynamics is tested every time accelerator magnets steer a beam whose speed is already extremely close to <i>c</i> while momentum continues to rise. Beam energy, radio-frequency work, magnetic rigidity, collision products, and reconstructed invariant masses form redundant checks. If momentum were <i>m</i><b><i>v</i></b>, high-energy curvature would be radically different. If energy were only <i>(1)/(2)mv<sup>2</sup></i>, reaction thresholds and calorimeter totals would fail.</p><p>Cosmic rays supply natural high-energy beams. Their atmospheric showers require relativistic energy-momentum conservation, particle lifetimes, and center-of-momentum transformations. Precision clocks and unstable-particle decay test proper time. No one experiment establishes the entire framework; agreement across dynamics, timing, spectroscopy, and reactions gives the theory its strength.</p><p>Null tests also matter. Experiments search for energy-dependent light speed, preferred directions, anomalous dispersion, or species-dependent transformations. Results are stated as bounds within explicit models. The continued success of Lorentz symmetry does not eliminate the scientific value of testing it at higher energy or precision.</p>",
+    "heading": "Modern evidence portfolio"
+   },
+   {
+    "body": "<p>An antiproton of total energy <i>10.0 GeV</i> hits a proton at rest. Treat both rest energies as <i>0.938 GeV</i>. The invariant is</p><span class=\"fl-display\">s=2m_p^2c^4+2m_pc^2E_{\\bar p}</span><p>Numerically,</p><span class=\"fl-display\">s=2(0.938)^2+2(0.938)(10.0)\\approx20.52\\ \\mathrm{GeV}^2</span><p>Therefore</p><span class=\"fl-display\">E_{\\mathrm{CM}}=\\sqrt s\\approx4.53\\ \\mathrm{GeV}</span><p>Although laboratory total energy including the target is <i>10.938 GeV</i>, only <i>4.53 GeV</i> is center-of-momentum energy. The remainder is associated with motion of the center of momentum.</p><p>If instead two <i>10.0 GeV</i> beams collide head-on, the laboratory is the center-of-momentum frame and <i>E<sub>CM</sub>=20.0 GeV</i>. This comparison isolates the collider advantage without invoking a specific reaction.</p>",
+    "heading": "Worked Example 27 - Fixed-target center-of-momentum energy",
+    "kind": "example"
+   },
+   {
+    "body": "<p>Relativistic answers should obey several inequalities:</p><ul><li>for a massive particle, <i>E&gt;pc</i> and <i>E≥ mc<sup>2</sup></i>;</li><li><i>K≥0</i>;</li><li><i>|</i><b><i>v</i></b><i>|=pc<sup>2</sup>/E&lt;c</i>;</li><li>system invariant mass satisfies <i>Mc<sup>2</sup>≤ E<sub>tot</sub></i>, with equality only in the center-of-momentum frame;</li><li>a fixed-target threshold exceeds the naive new-rest-mass energy when recoil is required;</li><li>a traveler's proper time on a moving inertial segment is no greater than that frame's coordinate time.</li></ul><p>These checks catch sign errors before detailed recalculation. For example, obtaining <i>E&lt;pc</i> for a massive particle makes <i>m<sup>2</sup>&lt;0</i> in the stated theory. Obtaining a fixed-target pion threshold equal to the pion rest energy ignores momentum conservation. Obtaining twin proper time greater than Earth time for the specified straight Earth path indicates an inverted <i>γ</i>.</p>",
+    "heading": "Numerical reasonableness checks"
+   },
+   {
+    "body": "<p>The chapter's apparently separate formulas are one geometric structure. Proper time comes from the spacetime displacement norm. Velocity comes from four-velocity ratios. Momentum is invariant mass times four-velocity. Energy is the temporal component of four-momentum. The mass shell is its norm. Collision conservation is vector addition in Minkowski spacetime.</p><p>Chapter 17 makes that geometry explicit. The practical benefit is already visible: an invariant calculation can replace a complicated sequence of velocity transformations, and a spacetime diagram can expose a twin or signal error before algebra begins.</p>",
+    "heading": "From components to geometry"
+   },
+   {
+    "body": "<p>A numerical answer should identify whether an energy is total, kinetic, rest, or center-of-momentum energy. A quoted mass should identify whether it is invariant mass or the historical <i>E/c<sup>2</sup></i>. A velocity should name both the object and the frame. A collision should state the system boundary and whether radiation escapes.</p><p>Graphs also need interpretation. A plot of kinetic energy against speed rises gently at low speed and steeply near <i>c</i>; it does not cross a vertical barrier at finite energy. A momentum vector diagram must add components, not magnitudes. A spacetime worldline slope depends on axis convention, so a diagram should label <i>ct</i> and <i>x</i>.</p><p>When reading older sources, translate notation before comparing formulas. If \"mass\" means <i>γ m</i>, then <i>E=mc<sup>2</sup></i> in that notation describes total energy, while modern <i>E=mc<sup>2</sup></i> with invariant <i>m</i> describes rest energy only. Both can be algebraically consistent, but mixing them within one calculation double-counts <i>γ</i>.</p><p>Clear language is therefore part of conservation bookkeeping. It prevents a frame-dependent component from being mistaken for an invariant and keeps historical insight compatible with modern practice.</p><p>Every worked result should end with an invariant, a limiting case, or a conservation check; doing so turns notation discipline into an independent verification method.</p><p>That final check is especially valuable when several frames and energy definitions appear together.</p><p>In collaborative work, write the frame label on every intermediate energy and momentum until all terms are combined. Transform the completed four-vector, not isolated numbers copied from another frame. This simple habit prevents most hidden inconsistencies in threshold, decay, and twin calculations.</p>",
+    "heading": "Communication habits for relativistic dynamics"
+   },
+   {
+    "heading": "Problem-solving framework",
+    "kind": "part",
+    "body": ""
+   },
+   {
+    "body": "<p>For twins, specify departure, turnaround, and reunion. For signals, distinguish emission from reception. For collisions, define initial and final system boundaries.</p>",
+    "heading": "Define worldlines and events"
+   },
+   {
+    "body": "<p>The center-of-momentum frame simplifies reactions. A particle rest frame simplifies proper time. A target-rest laboratory frame may match the apparatus. Invariants connect them.</p>",
+    "heading": "Choose the useful frame"
+   },
+   {
+    "body": "<p>Velocity components share a denominator. Energy mixes with longitudinal momentum. Do not transform energy while leaving momentum in the old frame.</p>",
+    "heading": "Transform complete components"
+   },
+   {
+    "body": "<span class=\"fl-display\">E^2-p^2c^2=m^2c^4,\\quad s=(P_{\\mathrm{total}})^2c^2</span><p>Invariants often solve threshold and reconstruction problems without finding every velocity.</p>",
+    "heading": "Use invariants"
+   },
+   {
+    "body": "<p>When <i>β&lt;&lt;1</i>,</p><span class=\"fl-display\">\\mathbf p\\approx m\\mathbf v,\\quad K\\approx\\frac12mv^2</span><p>If a formula does not recover these, inspect signs and <i>c</i> factors.</p>",
+    "heading": "Check the classical limit"
+   },
+   {
+    "body": "<p>Ask whether radiation, heat, or products remain inside the chosen system. Mass of a subsystem may change while total four-momentum of an isolated larger system is conserved.</p>",
+    "heading": "Interpret system mass"
+   }
+  ]
+ },
+ {
+  "id": "review",
+  "title": "Review and reference",
+  "page": 42,
+  "groups": [
+   {
+    "body": "<ul><li>1 <b>\"The twin effect is caused by clocks being damaged by acceleration.\"</b> Proper time depends on the full worldline; brief acceleration marks a frame change but need not cause mechanical damage.</li><li>2 <b>\"Each twin sees the other slow, so reunion is impossible to predict.\"</b> Reciprocity applies within inertial segments; the paths and simultaneity assignments are not globally symmetric.</li><li>3 <b>\"Velocity components transform independently.\"</b> All components share transformed time, so transverse velocity also changes.</li><li>4 <b>\"Two large subluminal speeds can add above</b> <i>c</i><b>.\"</b> Lorentz velocity addition remains subluminal.</li><li>5 <b>\"Relativistic mass is a second kind of invariant mass.\"</b> It is the frame-dependent quantity <i>E/c<sup>2</sup></i>.</li><li>6 <b>\"Momentum conservation must be changed in relativity.\"</b> The definition of momentum changes so total four-momentum remains conserved.</li><li>7 <b>\"Kinetic energy is conserved in every collision.\"</b> Only elastic collisions conserve total kinetic energy; total energy and momentum are conserved generally.</li><li>8 <b>\"A fixed-target beam's entire energy creates new particles.\"</b> Much energy remains as center-of-momentum motion.</li><li>9 <b>\"A composite mass is the sum of constituent masses.\"</b> Internal kinetic and binding energy alter system invariant mass.</li><li>10 <b>\"Energy is invariant because it is conserved.\"</b> Conservation compares states in one frame; invariance compares frames.</li></ul>",
+    "heading": "Misconception clinic",
+    "kind": "alert"
+   },
+   {
+    "body": "<ul><li>Relativity distinguishes transformed components, invariants, and covariant laws; it does not make measurements arbitrary.</li><li>Twin elapsed times are proper-time lengths of different worldlines between shared events.</li><li>Turnaround changes the traveler's inertial frame and simultaneity assignment; acceleration is not a universal clock-damage cause.</li><li>Longitudinal velocity transforms by <i>(u<sub>x</sub>-v)/(1-u<sub>x</sub>v/c<sup>2</sup>)</i>.</li><li>Transverse velocity changes because time transforms even though transverse coordinate does not.</li><li>Relativistic velocity addition preserves <i>c</i> and keeps material speeds subluminal.</li><li>Collision covariance motivates <b><i>p</i></b><i>=γ m</i><b><i>v</i></b>.</li><li>Historical relativistic mass <i>m<sub>rel</sub>=γ m=E/c<sup>2</sup></i> is frame-dependent; invariant mass is preferred.</li><li>In a perfectly inelastic center-of-momentum collision, kinetic energy increases composite invariant mass.</li><li>Work integration gives <i>K=(γ-1)mc<sup>2</sup></i> and <i>E=γ mc<sup>2</sup></i>.</li><li>Energy and momentum satisfy <i>E<sup>2</sup>=p<sup>2</sup>c<sup>2</sup>+m<sup>2</sup>c<sup>4</sup></i>.</li><li>Center-of-momentum energy, not laboratory energy alone, controls production thresholds.</li><li>Colliding beams use energy more efficiently than fixed-target beams.</li><li>Many-particle invariant mass is built from total four-momentum and can reveal unseen short-lived parents.</li></ul>",
+    "heading": "Chapter summary",
+    "major": true
+   },
+   {
+    "heading": "Formula sheet",
+    "kind": "part",
+    "body": ""
+   },
+   {
+    "body": "<span class=\"fl-display\">d\\tau=dt\\sqrt{1-\\frac{v^2}{c^2}}</span><span class=\"fl-display\">k_{\\mathrm{recede}}=\\sqrt{\\frac{1-\\beta}{1+\\beta}},\\quad k_{\\mathrm{approach}}=\\frac1{k_{\\mathrm{recede}}}</span>",
+    "heading": "Proper time and Doppler factors"
+   },
+   {
+    "body": "<span class=\"fl-display\">u'_x=\\frac{u_x-v}{1-u_xv/c^2}</span><span class=\"fl-display\">u'_y=\\frac{u_y}{\\gamma_v(1-u_xv/c^2)},\\quad u'_z=\\frac{u_z}{\\gamma_v(1-u_xv/c^2)}</span>",
+    "heading": "Velocity transformation"
+   },
+   {
+    "body": "<span class=\"fl-display\">\\mathbf p=\\gamma m\\mathbf v,\\quad E=\\gamma mc^2,\\quad K=(\\gamma-1)mc^2</span><span class=\"fl-display\">E^2=p^2c^2+m^2c^4,\\quad \\mathbf v=\\frac{\\mathbf p c^2}E</span>",
+    "heading": "Momentum and energy"
+   },
+   {
+    "body": "<span class=\"fl-display\">E'=\\gamma_v(E-vp_x)</span><span class=\"fl-display\">p'_x=\\gamma_v\\left(p_x-\\frac{vE}{c^2}\\right),\\quad p'_y=p_y,\\quad p'_z=p_z</span>",
+    "heading": "Energy-momentum transformation"
+   },
+   {
+    "body": "<span class=\"fl-display\">M_{\\mathrm{sys}}^2c^4=E_{\\mathrm{tot}}^2-P_{\\mathrm{tot}}^2c^2</span><span class=\"fl-display\">s=m_a^2c^4+m_b^2c^4+2m_bc^2E_a\\quad\\text{for target }b\\text{ at rest}</span>",
+    "heading": "System invariants"
+   },
+   {
+    "body": "<p><b>Aberration</b> - Frame-dependent change in a light ray's observed direction.</p><p><b>Center-of-momentum frame</b> - Frame where vector total momentum of a system is zero.</p><p><b>Center-of-momentum energy</b> - Total energy in the center-of-momentum frame, equal to system invariant mass times <i>c<sup>2</sup></i>.</p><p><b>Covariance</b> - Preservation of a law's form under an allowed coordinate transformation.</p><p><b>Doppler factor</b> - Ratio connecting received and emitted frequency for specified relative motion and geometry.</p><p><b>Invariant mass</b> - Frame-independent norm of a particle or system total four-momentum.</p><p><b>Proper time</b> - Clock time accumulated along a timelike worldline.</p><p><b>Proper velocity</b> - <i>γ</i><b><i>v</i></b><i>=d</i><b><i>x</i></b><i>/dτ</i>, not a one-frame signal speed.</p><p><b>Rapidity</b> - Hyperbolic boost parameter <i>φ</i> satisfying <i>tanhφ=v/c</i>.</p><p><b>Relativistic mass</b> - Historical frame-dependent quantity <i>E/c<sup>2</sup>=γ m</i>.</p><p><b>Threshold energy</b> - Minimum incident energy permitting a reaction while conserving total four-momentum.</p><p><b>Twin effect</b> - Different proper times accumulated on different worldlines between reunion events.</p><p><b>Velocity addition</b> - Lorentz-compatible composition law for velocities between inertial frames.</p>",
+    "heading": "Glossary",
+    "major": true
+   }
+  ]
+ }
+]);

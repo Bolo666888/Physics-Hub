@@ -1,0 +1,680 @@
+Feynman.add('1-49', 'practice', {
+ "questions": [
+  {
+   "id": "MCQ-01",
+   "page": 4,
+   "prompt": "<p>A pulse reflecting from an ideal fixed end of a string returns with</p>",
+   "choices": [
+    "unchanged displacement sign",
+    "inverted displacement",
+    "zero energy",
+    "twice the incident speed"
+   ]
+  },
+  {
+   "id": "MCQ-02",
+   "page": 4,
+   "prompt": "<p>The general one-dimensional wave solution is</p>",
+   "choices": [
+    "<i>F(x)G(t)</i> only",
+    "<i>F(x-ct)G(x+ct)</i>",
+    "<i>F(x)+ct</i>",
+    "<i>F(x-ct)+G(x+ct)</i>"
+   ]
+  },
+  {
+   "id": "MCQ-03",
+   "page": 4,
+   "prompt": "<p>For a string clamped at <i>x=0</i>, the boundary condition is</p>",
+   "choices": [
+    "<i>y(0,t)=0</i> for every <i>t</i>",
+    "<i>∂ y/∂ x=0</i> at <i>x=0</i>",
+    "<i>y(x,0)=0</i> for every <i>x</i>",
+    "<i>∂ y/∂ t=c</i>"
+   ]
+  },
+  {
+   "id": "MCQ-04",
+   "page": 5,
+   "prompt": "<p>An image wave beyond a fixed boundary is useful because it</p>",
+   "choices": [
+    "adds a second physical string",
+    "changes the medium wave speed",
+    "constructs cancellation at the real boundary",
+    "removes the incident wave before arrival"
+   ]
+  },
+  {
+   "id": "MCQ-05",
+   "page": 5,
+   "prompt": "<p>A fixed-end reflected sinusoid acquires a phase shift of</p>",
+   "choices": [
+    "zero",
+    "<i>π/2</i>",
+    "<i>π</i>",
+    "<i>2π</i>"
+   ]
+  },
+  {
+   "id": "MCQ-06",
+   "page": 5,
+   "prompt": "<p>In a standing wave, a node is a position where</p>",
+   "choices": [
+    "energy is necessarily absent everywhere nearby",
+    "displacement is zero at all times",
+    "a crest travels through once per period",
+    "frequency becomes zero"
+   ]
+  },
+  {
+   "id": "MCQ-07",
+   "page": 5,
+   "prompt": "<p>Adjacent nodes of a sinusoidal standing wave are separated by</p>",
+   "choices": [
+    "<i>λ</i>",
+    "<i>λ/4</i>",
+    "<i>2λ</i>",
+    "<i>λ/2</i>"
+   ]
+  },
+  {
+   "id": "MCQ-08",
+   "page": 5,
+   "prompt": "<p>The ideal free-end string condition is most closely represented by</p>",
+   "choices": [
+    "<i>∂ y/∂ x=0</i>",
+    "<i>y=0</i>",
+    "<i>∂<sup>2</sup>y/∂ t<sup>2</sup>=0</i>",
+    "<i>k=0</i>"
+   ]
+  },
+  {
+   "id": "MCQ-09",
+   "page": 6,
+   "prompt": "<p>A standing wave can be formed by</p>",
+   "choices": [
+    "one pulse that never reflects",
+    "two arbitrary waves multiplied together",
+    "waves with no phase relation and different media",
+    "equal-frequency waves traveling in opposite directions"
+   ]
+  },
+  {
+   "id": "MCQ-10",
+   "page": 6,
+   "prompt": "<p>At an ideal immovable support, reflected energy is not negative because</p>",
+   "choices": [
+    "the support creates new energy",
+    "energy is quadratic even though displacement amplitude changes sign",
+    "the incident energy vanishes",
+    "negative amplitude always means zero amplitude"
+   ]
+  },
+  {
+   "id": "MCQ-11",
+   "page": 6,
+   "prompt": "<p>For a string fixed at <i>x=0</i> and <i>x=L</i>, allowed wave numbers satisfy</p>",
+   "choices": [
+    "<i>k<sub>n</sub>L=2nπ</i> only",
+    "<i>k<sub>n</sub>L=(n+1/2)π</i>",
+    "<i>k<sub>n</sub>L=nπ</i>",
+    "<i>k<sub>n</sub>L=1/n</i>"
+   ]
+  },
+  {
+   "id": "MCQ-12",
+   "page": 6,
+   "prompt": "<p>The wavelengths of fixed-string modes are</p>",
+   "choices": [
+    "<i>λ<sub>n</sub>=2L/n</i>",
+    "<i>λ<sub>n</sub>=L/n</i>",
+    "<i>λ<sub>n</sub>=2nL</i>",
+    "<i>λ<sub>n</sub>=n/(2L)</i>"
+   ]
+  },
+  {
+   "id": "MCQ-13",
+   "page": 6,
+   "prompt": "<p>A uniform fixed string has natural frequencies</p>",
+   "choices": [
+    "<i>f<sub>n</sub>=c/(2nL)</i>",
+    "<i>f<sub>n</sub>=2nL/c</i>",
+    "<i>f<sub>n</sub>=nc/(2L)</i>",
+    "<i>f<sub>n</sub>=n<sup>2</sup>c/L</i>"
+   ]
+  },
+  {
+   "id": "MCQ-14",
+   "page": 7,
+   "prompt": "<p>The <i>n=4</i> fixed-string mode has how many interior nodes?</p>",
+   "choices": [
+    "4",
+    "5",
+    "2",
+    "3"
+   ]
+  },
+  {
+   "id": "MCQ-15",
+   "page": 7,
+   "prompt": "<p>The same <i>n=4</i> mode contains how many loops?</p>",
+   "choices": [
+    "3",
+    "4",
+    "5",
+    "8"
+   ]
+  },
+  {
+   "id": "MCQ-16",
+   "page": 7,
+   "prompt": "<p>If string tension increases by a factor of four at fixed <i>μ</i> and <i>L</i>, every ideal mode frequency</p>",
+   "choices": [
+    "doubles",
+    "quadruples",
+    "halves",
+    "stays fixed"
+   ]
+  },
+  {
+   "id": "MCQ-17",
+   "page": 7,
+   "prompt": "<p>Doubling the string length with wave speed fixed makes the fundamental frequency</p>",
+   "choices": [
+    "twice as large",
+    "half as large",
+    "four times as large",
+    "unchanged"
+   ]
+  },
+  {
+   "id": "MCQ-18",
+   "page": 7,
+   "prompt": "<p>A nonsinusoidal initial string shape can solve the linear wave equation because it</p>",
+   "choices": [
+    "forces the boundary to move",
+    "has no natural frequencies",
+    "is a superposition of allowed modes",
+    "violates superposition"
+   ]
+  },
+  {
+   "id": "MCQ-19",
+   "page": 8,
+   "prompt": "<p>If <i>y(x,0)=Asin(2π x/L)</i> and initial velocity is zero, the ideal motion excites</p>",
+   "choices": [
+    "all even modes equally",
+    "only mode <i>n=1</i>",
+    "no mode",
+    "only mode <i>n=2</i>"
+   ]
+  },
+  {
+   "id": "MCQ-20",
+   "page": 8,
+   "prompt": "<p>For a string mode, adjacent loops oscillate</p>",
+   "choices": [
+    "in opposite phase",
+    "at different frequencies",
+    "with identical signed displacement",
+    "only once and then stop"
+   ]
+  },
+  {
+   "id": "MCQ-21",
+   "page": 8,
+   "prompt": "<p>The exact harmonic spacing of a string relies most directly on</p>",
+   "choices": [
+    "linear dispersion <i>ω=ck</i> and uniform boundaries",
+    "two-dimensional confinement",
+    "strong bending stiffness",
+    "large-amplitude nonlinear motion"
+   ]
+  },
+  {
+   "id": "MCQ-22",
+   "page": 8,
+   "prompt": "<p>Modal coefficients for a fixed string are extracted using</p>",
+   "choices": [
+    "frequency addition only",
+    "endpoint values alone",
+    "random sampling without a basis",
+    "orthogonality of the sine mode shapes"
+   ]
+  },
+  {
+   "id": "MCQ-23",
+   "page": 8,
+   "prompt": "<p>A rectangular membrane fixed on all edges has spatial modes proportional to</p>",
+   "choices": [
+    "<i>cos(nπ x/a)+cos(mπ y/b)</i>",
+    "<i>sin(nπ xy/ab)</i>",
+    "<i>sin(nπ x/a)sin(mπ y/b)</i>",
+    "a time function only"
+   ]
+  },
+  {
+   "id": "MCQ-24",
+   "page": 9,
+   "prompt": "<p>Rectangular membrane frequencies satisfy</p>",
+   "choices": [
+    "<i>ω<sub>nm</sub>=π c(n/a+m/b)</i>",
+    "<i>ω<sub>nm</sub>=π c√((n/a)<sup>2</sup>+(m/b)<sup>2</sup>)</i>",
+    "<i>ω<sub>nm</sub>=π c nm/(ab)</i>",
+    "<i>ω<sub>nm</sub>=c/(n+m)</i>"
+   ]
+  },
+  {
+   "id": "MCQ-25",
+   "page": 9,
+   "prompt": "<p>A membrane mode <i>(n,m)=(3,2)</i> has</p>",
+   "choices": [
+    "3 vertical and 2 horizontal",
+    "1 vertical and 2 horizontal",
+    "6 vertical and no horizontal",
+    "2 interior vertical and 1 interior horizontal nodal lines"
+   ]
+  },
+  {
+   "id": "MCQ-26",
+   "page": 9,
+   "prompt": "<p>The number of sign-alternating regions in membrane mode <i>(n,m)</i> is</p>",
+   "choices": [
+    "<i>nm</i>",
+    "<i>n+m</i>",
+    "<i>(n-1)(m-1)</i>",
+    "<i>n<sup>2</sup>+m<sup>2</sup></i>"
+   ]
+  },
+  {
+   "id": "MCQ-27",
+   "page": 9,
+   "prompt": "<p>On a square membrane, modes <i>(1,2)</i> and <i>(2,1)</i> are</p>",
+   "choices": [
+    "the same spatial function",
+    "degenerate",
+    "necessarily separated by an octave",
+    "forbidden"
+   ]
+  },
+  {
+   "id": "MCQ-28",
+   "page": 9,
+   "prompt": "<p>On a non-square rectangle, swapping <i>n</i> and <i>m</i> generally</p>",
+   "choices": [
+    "leaves every frequency unchanged",
+    "changes no nodal pattern",
+    "changes the frequency",
+    "makes the mode nonlinear"
+   ]
+  },
+  {
+   "id": "MCQ-29",
+   "page": 10,
+   "prompt": "<p>Distinct membrane frequencies are generally not integer multiples because</p>",
+   "choices": [
+    "membranes have no boundaries",
+    "wave speed has no units",
+    "two squared index contributions combine under a square root",
+    "all modes are degenerate"
+   ]
+  },
+  {
+   "id": "MCQ-30",
+   "page": 10,
+   "prompt": "<p>If sound speed in a fixed cavity rises by a factor of two, ideal cavity mode frequencies</p>",
+   "choices": [
+    "rise by a factor of two",
+    "fall by a factor of two",
+    "rise by a factor of four",
+    "remain unchanged"
+   ]
+  },
+  {
+   "id": "MCQ-31",
+   "page": 10,
+   "prompt": "<p>Vowel quality is influenced by cavity modes because the vocal tract</p>",
+   "choices": [
+    "sets every vocal-cord frequency to zero",
+    "removes all overtones equally",
+    "changes sound into light",
+    "selectively enhances source harmonics near its resonances"
+   ]
+  },
+  {
+   "id": "MCQ-32",
+   "page": 10,
+   "prompt": "<p>In two-dimensional separation, <i>k<sup>2</sup></i> equals</p>",
+   "choices": [
+    "<i>k<sub>x</sub>+k<sub>y</sub></i>",
+    "<i>k<sub>x</sub><sup>2</sup>+k<sub>y</sub> <sup>2</sup></i>",
+    "<i>k<sub>x</sub>k<sub>y</sub></i>",
+    "<i>k<sub>x</sub><sup>2</sup>-k<sub>y</sub> <sup>2</sup></i> always"
+   ]
+  },
+  {
+   "id": "MCQ-33",
+   "page": 10,
+   "prompt": "<p>Any linear combination of two degenerate mode shapes is</p>",
+   "choices": [
+    "necessarily a different frequency",
+    "also a mode at their shared frequency",
+    "not a solution",
+    "always the zero field"
+   ]
+  },
+  {
+   "id": "MCQ-34",
+   "page": 11,
+   "prompt": "<p>For identical coupled pendulums, the in-phase mode has frequency</p>",
+   "choices": [
+    "<i>√(ω<sub>0</sub><sup>2</sup>+2k/m)</i>",
+    "zero",
+    "<i>2ω<sub>0</sub></i>",
+    "<i>ω<sub>0</sub></i>"
+   ]
+  },
+  {
+   "id": "MCQ-35",
+   "page": 11,
+   "prompt": "<p>The out-of-phase coupled-pendulum mode has frequency squared</p>",
+   "choices": [
+    "<i>ω<sub>0</sub><sup>2</sup>+2k/m</i>",
+    "<i>ω<sub>0</sub><sup>2</sup></i>",
+    "<i>ω<sub>0</sub><sup>2</sup>-k/m</i>",
+    "<i>2ω<sub>0</sub><sup>2</sup>+k/m</i>"
+   ]
+  },
+  {
+   "id": "MCQ-36",
+   "page": 11,
+   "prompt": "<p>The in-phase mode vector is proportional to</p>",
+   "choices": [
+    "<i>(1,-1)</i>",
+    "<i>(1,0)</i>",
+    "<i>(1,1)</i>",
+    "<i>(0,0)</i>"
+   ]
+  },
+  {
+   "id": "MCQ-37",
+   "page": 11,
+   "prompt": "<p>Normal coordinates for equal coupled oscillators can be chosen as</p>",
+   "choices": [
+    "<i>xy</i> and <i>x/y</i>",
+    "<i>(d(x)/dt)</i> and <i>(d(y)/dt)</i> only",
+    "<i>x+k</i> and <i>y-k</i>",
+    "<i>(x+y)/√(2)</i> and <i>(x-y)/√(2)</i>"
+   ]
+  },
+  {
+   "id": "MCQ-38",
+   "page": 11,
+   "prompt": "<p>If coupling <i>k→0</i>, the two coupled-pendulum frequencies</p>",
+   "choices": [
+    "both diverge",
+    "become degenerate at <i>ω<sub>0</sub></i>",
+    "both become zero",
+    "remain permanently split"
+   ]
+  },
+  {
+   "id": "MCQ-39",
+   "page": 12,
+   "prompt": "<p>Starting with only one of two identical coupled pendulums displaced excites</p>",
+   "choices": [
+    "both normal modes",
+    "only the in-phase mode",
+    "only the out-of-phase mode",
+    "no normal mode"
+   ]
+  },
+  {
+   "id": "MCQ-40",
+   "page": 12,
+   "prompt": "<p>First complete energy transfer between weakly coupled identical oscillators occurs after</p>",
+   "choices": [
+    "one carrier period",
+    "twice the inverse splitting",
+    "half the inverse modal frequency splitting in hertz",
+    "zero time for any coupling"
+   ]
+  },
+  {
+   "id": "MCQ-41",
+   "page": 12,
+   "prompt": "<p>In the coupled algebraic equations, the overall modal amplitude is undetermined because</p>",
+   "choices": [
+    "frequency is arbitrary",
+    "homogeneous equations determine only amplitude ratios",
+    "mass is absent",
+    "the zero vector is the desired solution"
+   ]
+  },
+  {
+   "id": "MCQ-42",
+   "page": 12,
+   "prompt": "<p>If the two pendulums have different lengths, their mode shapes are generally</p>",
+   "choices": [
+    "neither exactly symmetric nor exactly antisymmetric",
+    "always <i>(1,1)</i> and <i>(1,-1)</i>",
+    "nonexistent",
+    "independent of coupling"
+   ]
+  },
+  {
+   "id": "MCQ-43",
+   "page": 12,
+   "prompt": "<p>A finite conservative system with <i>N</i> independent coordinates generally has</p>",
+   "choices": [
+    "<i>2N</i> frequencies necessarily",
+    "one mode only",
+    "infinitely many modes regardless of <i>N</i>",
+    "<i>N</i> normal modes"
+   ]
+  },
+  {
+   "id": "MCQ-44",
+   "page": 13,
+   "prompt": "<p>The general matrix mode equation is</p>",
+   "choices": [
+    "<i>(</i> <b><i>K</i></b> <i>+ω</i> <b><i>M</i></b> <i>)</i> <b><i>a</i></b> <i>=</i> <b><i>1</i></b>",
+    "<b><i>K</i></b> <b><i>M</i></b> <i>=ω</i>",
+    "<i>(</i> <b><i>K</i></b> <i>-ω<sup>2</sup></i> <b><i>M</i></b> <i>)</i> <b><i>a</i></b> <i>=0</i>",
+    "<b><i>a</i></b> <i>=0</i> only"
+   ]
+  },
+  {
+   "id": "MCQ-45",
+   "page": 13,
+   "prompt": "<p>Nontrivial mode vectors require</p>",
+   "choices": [
+    "the determinant to equal one",
+    "<b><i>K</i></b> <i>=</i> <b><i>M</i></b> <i>=0</i>",
+    "every coordinate to be equal",
+    "<i>|</i> <b><i>K</i></b> <i>-ω<sup>2</sup></i> <b><i>M</i></b> <i>|=0</i>"
+   ]
+  },
+  {
+   "id": "MCQ-46",
+   "page": 13,
+   "prompt": "<p>Distinct conservative modes are often orthogonal with respect to</p>",
+   "choices": [
+    "the mass-weighted inner product",
+    "ordinary multiplication of frequencies",
+    "the maximum component only",
+    "random signs"
+   ]
+  },
+  {
+   "id": "MCQ-47",
+   "page": 13,
+   "prompt": "<p>A mode shape can be multiplied by <i>-1</i> without changing the mode because</p>",
+   "choices": [
+    "negative displacement is forbidden",
+    "eigenvectors have arbitrary overall scale and sign",
+    "frequency also changes sign physically",
+    "the stiffness matrix disappears"
+   ]
+  },
+  {
+   "id": "MCQ-48",
+   "page": 13,
+   "prompt": "<p>A drive couples weakly to a mode when applied at</p>",
+   "choices": [
+    "an antinode",
+    "every point equally by definition",
+    "the resonant frequency only",
+    "a node of that mode"
+   ]
+  },
+  {
+   "id": "MCQ-49",
+   "page": 14,
+   "prompt": "<p>In quantum mechanics, a definite-energy state corresponds structurally to</p>",
+   "choices": [
+    "a random classical force",
+    "a boundary with no wavefunction",
+    "a normal mode with one phase frequency",
+    "an arbitrary nonlinear trajectory"
+   ]
+  },
+  {
+   "id": "MCQ-50",
+   "page": 14,
+   "prompt": "<p>A quantum superposition of energies <i>E<sub>1</sub>,E<sub>2</sub></i> has relative angular phase rate</p>",
+   "choices": [
+    "<i>(E<sub>2</sub>-E<sub>1</sub>)/</i>ℏ",
+    "<i>(E<sub>1</sub>+E<sub>2</sub>)</i>ℏ",
+    "ℏ<i>/(E<sub>2</sub>-E<sub>1</sub>)</i>",
+    "zero for all unequal energies"
+   ]
+  },
+  {
+   "id": "FRQ-01",
+   "page": 14,
+   "title": "Fixed-end pulse reflection",
+   "prompt": "<p>A string occupies <i>x≥0</i> and is clamped at <i>x=0</i>. An incident pulse has shape <i>F(x+ct)</i>.</p><p><b>(a) (3 points)</b> Construct a reflected term that enforces the clamp.</p><p><b>(b) (3 points)</b> Verify the boundary condition for every time.</p><p><b>(c) (3 points)</b> State the displacement phase change and energy interpretation.</p><p><b>(d) (3 points)</b> Contrast the result with an ideal free endpoint.</p>"
+  },
+  {
+   "id": "FRQ-02",
+   "page": 15,
+   "title": "Standing wave from reflection",
+   "prompt": "<p>An incident harmonic wave <i>Ae<sup>i(ω t-kx)</sup></i> reflects from a clamp with equal magnitude.</p><p><b>(a) (3 points)</b> Write the complex total wave.</p><p><b>(b) (3 points)</b> Reduce it to a standing-wave spatial and temporal product.</p><p><b>(c) (3 points)</b> Locate all nodes and the nearest antinode.</p><p><b>(d) (3 points)</b> Explain why every moving point has one frequency although amplitudes differ.</p>"
+  },
+  {
+   "id": "FRQ-03",
+   "page": 15,
+   "title": "Fixed-string natural spectrum",
+   "prompt": "<p>A uniform string of length <i>L=0.80 m</i> is fixed at both ends and has wave speed <i>c=160 m s<sup>−1</sup></i>.</p><p><b>(a) (3 points)</b> Derive the allowed wave numbers.</p><p><b>(b) (3 points)</b> Find the first four frequencies.</p><p><b>(c) (3 points)</b> Find wavelength and interior-node count for <i>n=3</i>.</p><p><b>(d) (3 points)</b> State three assumptions behind exact harmonic spacing.</p>"
+  },
+  {
+   "id": "FRQ-04",
+   "page": 15,
+   "title": "Tension and density scaling",
+   "prompt": "<p>A <i>1.20 m</i> string has <i>μ=5.00×10<sup>−3</sup> kg m<sup>−1</sup></i> and tension <i>T=45.0 N</i>.</p><p><b>(a) (3 points)</b> Calculate wave speed.</p><p><b>(b) (3 points)</b> Calculate fundamental and third-harmonic frequencies.</p><p><b>(c) (3 points)</b> Predict the frequencies if tension becomes <i>80.0 N</i>.</p><p><b>(d) (3 points)</b> Use dimensions and a physical limit to check the result.</p>"
+  },
+  {
+   "id": "FRQ-05",
+   "page": 15,
+   "title": "Mode identification from nodes",
+   "prompt": "<p>A fixed string shows five loops at resonance. Its length is <i>1.50 m</i>, and the measured frequency is <i>250 Hz</i>.</p><p><b>(a) (3 points)</b> Identify mode number and interior nodes.</p><p><b>(b) (3 points)</b> Find the wavelength.</p><p><b>(c) (3 points)</b> Infer wave speed and fundamental frequency.</p><p><b>(d) (3 points)</b> Predict the effect of doubling length while preserving tension and density.</p>"
+  },
+  {
+   "id": "FRQ-06",
+   "page": 15,
+   "title": "Two-mode initial conditions",
+   "prompt": "<p>A fixed string has <i>y(x,0)=asin(π x/L)+bsin(2π x/L)</i> and <i>(d(y)/dt)(x,0)=0</i>.</p><p><b>(a) (3 points)</b> Write the subsequent ideal motion.</p><p><b>(b) (3 points)</b> Verify both boundary conditions.</p><p><b>(c) (3 points)</b> Verify initial displacement and velocity.</p><p><b>(d) (3 points)</b> Describe when the whole shape first exactly repeats.</p>"
+  },
+  {
+   "id": "FRQ-07",
+   "page": 16,
+   "title": "Orthogonal projection",
+   "prompt": "<p>On <i>0&lt;x&lt;L</i>, an initial shape <i>f(x)</i> is to be expanded as <i>f=Σ a<sub>n</sub>sin(nπ x/L)</i>.</p><p><b>(a) (3 points)</b> State the orthogonality integral.</p><p><b>(b) (3 points)</b> Derive the coefficient formula.</p><p><b>(c) (3 points)</b> Find <i>a<sub>1</sub>,a<sub>2</sub></i> for <i>f=3sin(π x/L)-2sin(2π x/L)</i>.</p><p><b>(d) (3 points)</b> Explain why endpoint samples alone cannot determine coefficients.</p>"
+  },
+  {
+   "id": "FRQ-08",
+   "page": 16,
+   "title": "Rectangular membrane derivation",
+   "prompt": "<p>A membrane of sides <i>a,b</i> is fixed on all four edges and obeys <i>u<sub>tt</sub>=c<sup>2</sup>(u<sub>xx</sub>+u<sub>yy</sub>)</i>.</p><p><b>(a) (3 points)</b> Use separation to propose the spatial mode shape.</p><p><b>(b) (3 points)</b> Enforce all four boundaries.</p><p><b>(c) (3 points)</b> Derive <i>ω<sub>nm</sub></i>.</p><p><b>(d) (3 points)</b> Explain why the spectrum is generally nonharmonic.</p>"
+  },
+  {
+   "id": "FRQ-09",
+   "page": 16,
+   "title": "Membrane nodal map",
+   "prompt": "<p>A rectangular membrane mode is labeled <i>(n,m)=(4,3)</i>.</p><p><b>(a) (3 points)</b> Count and locate interior vertical nodal lines.</p><p><b>(b) (3 points)</b> Count and locate interior horizontal nodal lines.</p><p><b>(c) (3 points)</b> Count sign regions and describe adjacent phases.</p><p><b>(d) (3 points)</b> Sketch or describe the full nodal grid including boundaries.</p>"
+  },
+  {
+   "id": "FRQ-10",
+   "page": 16,
+   "title": "Square-membrane degeneracy",
+   "prompt": "<p>A square membrane has side <i>a</i> and wave speed <i>c</i>. Compare modes <i>(1,2)</i>, <i>(2,1)</i>, and <i>(2,2)</i>.</p><p><b>(a) (3 points)</b> Calculate all three frequencies.</p><p><b>(b) (3 points)</b> Identify degeneracy and explain its symmetry origin.</p><p><b>(c) (3 points)</b> Give two independent combinations within the degenerate subspace.</p><p><b>(d) (3 points)</b> Predict what a small rectangular distortion does.</p>"
+  },
+  {
+   "id": "FRQ-11",
+   "page": 17,
+   "title": "Two-to-one membrane calculation",
+   "prompt": "<p>A membrane has <i>a=0.80 m</i>, <i>b=0.40 m</i>, and <i>c=120 m s<sup>−1</sup></i>.</p><p><b>(a) (3 points)</b> Calculate <i>f<sub>11</sub></i>.</p><p><b>(b) (3 points)</b> Calculate <i>f<sub>21</sub></i> and <i>f<sub>12</sub></i>.</p><p><b>(c) (3 points)</b> Order the three modes and test for degeneracy.</p><p><b>(d) (3 points)</b> Explain how all frequencies scale if wave speed rises by <i>25%</i>.</p>"
+  },
+  {
+   "id": "FRQ-12",
+   "page": 17,
+   "title": "Cavity resonance and voice",
+   "prompt": "<p>A vocal-tract cavity is approximated as a fixed geometry whose acoustic wave speed changes from <i>343</i> to <i>686 m s<sup>−1</sup></i>.</p><p><b>(a) (3 points)</b> Predict the ideal cavity-frequency scaling.</p><p><b>(b) (3 points)</b> Distinguish vocal-cord source frequency from cavity resonances.</p><p><b>(c) (3 points)</b> Explain qualitatively why perceived quality changes.</p><p><b>(d) (3 points)</b> State safety and model limitations.</p>"
+  },
+  {
+   "id": "FRQ-13",
+   "page": 17,
+   "title": "Coupled-pendulum eigenproblem",
+   "prompt": "<p>Equal pendulums obey <i>m(d²(x)/dt²)=-mω<sub>0</sub><sup>2</sup>x-k(x-y)</i> and the corresponding equation for <i>y</i>.</p><p><b>(a) (3 points)</b> Insert <i>x=Ae<sup>iω t</sup>,y=Be<sup>iω t</sup></i>.</p><p><b>(b) (3 points)</b> Find both eigenfrequencies.</p><p><b>(c) (3 points)</b> Find both amplitude ratios.</p><p><b>(d) (3 points)</b> Explain the frequency ordering through spring extension.</p>"
+  },
+  {
+   "id": "FRQ-14",
+   "page": 17,
+   "title": "Normal-coordinate transformation",
+   "prompt": "<p>For the equal coupled pendulums, define <i>q<sub>s</sub>=(x+y)/√(2)</i> and <i>q<sub>a</sub>=(x-y)/√(2)</i>.</p><p><b>(a) (3 points)</b> Invert the transformation.</p><p><b>(b) (3 points)</b> Derive the equation for <i>q<sub>s</sub></i>.</p><p><b>(c) (3 points)</b> Derive the equation for <i>q<sub>a</sub></i>.</p><p><b>(d) (3 points)</b> Explain why the transformation is called diagonalization.</p>"
+  },
+  {
+   "id": "FRQ-15",
+   "page": 17,
+   "title": "Modal energy exchange",
+   "prompt": "<p>Two mode frequencies are <i>f<sub>1</sub>=1.00 Hz</i> and <i>f<sub>2</sub>=1.06 Hz</i>. Only pendulum <i>x</i> is initially displaced.</p><p><b>(a) (3 points)</b> Write <i>x(t)</i> and <i>y(t)</i> as sums of mode cosines.</p><p><b>(b) (3 points)</b> Find first complete-transfer time.</p><p><b>(c) (3 points)</b> Find full recurrence time.</p><p><b>(d) (3 points)</b> Explain the difference between ideal transfer and damping.</p>"
+  },
+  {
+   "id": "FRQ-16",
+   "page": 18,
+   "title": "Unequal coupled oscillators",
+   "prompt": "<p>Two linearly coupled pendulums have slightly different uncoupled frequencies.</p><p><b>(a) (3 points)</b> Explain why exact symmetric and antisymmetric vectors no longer follow.</p><p><b>(b) (3 points)</b> Describe how to find the modes algebraically.</p><p><b>(c) (3 points)</b> Predict the weak-coupling, large-detuning limit.</p><p><b>(d) (3 points)</b> Discuss energy-transfer completeness and an experimental signature.</p>"
+  },
+  {
+   "id": "FRQ-17",
+   "page": 18,
+   "title": "Generalized eigenvalue problem",
+   "prompt": "<p>A finite conservative system obeys <b><i>M</i></b> <i>(d²(</i> <b><i>x</i></b> <i>)/dt²)+</i> <b><i>K</i></b> <b><i>x</i></b> <i>=0</i>, with symmetric positive mass matrix.</p><p><b>(a) (3 points)</b> Derive the generalized eigenvalue equation.</p><p><b>(b) (3 points)</b> State the determinant condition.</p><p><b>(c) (3 points)</b> Explain mode count for <i>N</i> degrees of freedom.</p><p><b>(d) (3 points)</b> Interpret a zero or negative eigenvalue.</p>"
+  },
+  {
+   "id": "FRQ-18",
+   "page": 18,
+   "title": "Mode orthogonality and projection",
+   "prompt": "<p>Two modes satisfy <b><i>K</i></b> <b><i>a</i></b><i><sub>r</sub>=ω<sub>r</sub><sup>2</sup></i> <b><i>M</i></b> <b><i>a</i></b><i><sub>r</sub></i> with symmetric <b><i>K</i></b> <i>,</i> <b><i>M</i></b>.</p><p><b>(a) (3 points)</b> Derive mass orthogonality for distinct frequencies.</p><p><b>(b) (3 points)</b> Explain normalization freedom.</p><p><b>(c) (3 points)</b> Project <b><i>x</i></b><i><sub>0</sub></i> onto mass-normalized modes.</p><p><b>(d) (3 points)</b> Explain what changes for degeneracy.</p>"
+  },
+  {
+   "id": "FRQ-19",
+   "page": 18,
+   "title": "Forced-mode experiment",
+   "prompt": "<p>Design a safe experiment to measure the first four modes of a string and test both frequency scaling and spatial mode shapes.</p><p><b>(a) (3 points)</b> Specify apparatus, controls, and independent variables.</p><p><b>(b) (3 points)</b> Describe how to measure frequencies and node positions.</p><p><b>(c) (3 points)</b> Give two quantitative scaling tests.</p><p><b>(d) (3 points)</b> Identify uncertainties and signs of model breakdown.</p>"
+  },
+  {
+   "id": "FRQ-20",
+   "page": 19,
+   "title": "Quantum mode connection",
+   "prompt": "<p>A quantum state is <i>ψ=c<sub>1</sub>φ<sub>1</sub>e<sup>−iE</sup><sub>1</sub><sup>t/</sup></i><sup>ℏ</sup><i>+c<sub>2</sub>φ<sub>2</sub>e<sup>−iE</sup><sub>2</sub><sup>t/</sup></i><sup>ℏ</sup>.</p><p><b>(a) (3 points)</b> Identify the modal analogy.</p><p><b>(b) (3 points)</b> Find the relative angular phase rate.</p><p><b>(c) (3 points)</b> State what happens if only one coefficient is nonzero.</p><p><b>(d) (3 points)</b> Give one important limit of the classical analogy.</p>"
+  },
+  {
+   "id": "Extension",
+   "page": 19,
+   "title": "Integrated claim audit",
+   "prompt": "<p>A report claims: fixed-end reflections do not invert; every confined spectrum is harmonic; coupling raises both identical-pendulum frequencies; and a linear system must move at one frequency.</p><p><b>Prompt A.</b> Repair the reflection claim.</p><p><b>Prompt B.</b> Repair the spectrum claim with string and membrane examples.</p><p><b>Prompt C.</b> Repair the coupling claim using both modes.</p><p><b>Prompt D.</b> Repair the linearity claim and state the chapter's general principle.</p>"
+  }
+ ]
+});

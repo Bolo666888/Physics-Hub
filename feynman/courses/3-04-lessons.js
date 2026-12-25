@@ -1,0 +1,554 @@
+Feynman.add('3-04', 'lessons', [
+ {
+  "id": "1",
+  "title": "Bose particles and Fermi particles",
+  "page": 3,
+  "groups": [
+   {
+    "body": "<p>How can the exchange of two identical particles change a many-particle amplitude when no permanent physical label distinguishes the particles?</p>"
+   },
+   {
+    "body": "<p>Let <i>P<sub>12</sub></i> exchange two dummy particle slots in a complete two-particle state. Applying the exchange twice returns the original configuration. In ordinary three-dimensional quantum mechanics, identical-particle states can therefore be symmetric, <i>P<sub>12</sub>|Ψ</i>⟩<i>=+|Ψ</i>⟩, or antisymmetric, <i>P<sub>12</sub>|Ψ</i>⟩<i>=-|Ψ</i>⟩. Bosons use the plus sign and fermions the minus sign. The relativistic spin-statistics theorem links integer spin with bosons and half-integer spin with fermions, but that theorem is not derived by the nonrelativistic exchange argument alone.</p><span class=\"fl-display\">\\mathcal A_B(\\theta )=f(\\theta )+f(\\pi-\\theta ),\\quad\\mathcal A_F(\\theta )=f(\\theta )-f(\\pi-\\theta ),\\quad P_{12}^2=I</span>",
+    "heading": "Experimental model and notation"
+   },
+   {
+    "body": "<p>Start with direct and exchanged assignments for a complete detection event. Since particle names are not observable, the alternatives combine coherently. Exchanging twice gives a factor <i>η<sup>2</sup>=1</i>, hence <i>η=±1</i> in the ordinary setting. Symmetric and antisymmetric sectors are preserved by any Hamiltonian that treats identical particles identically. If two purportedly identical particles carry orthogonal internal records, their complete states are distinguishable in that experiment and the exchange cross term is reduced. The classification concerns complete states including spatial, spin, and other internal variables.</p>",
+    "heading": "Derivation"
+   },
+   {
+    "body": "<p>In the scattering experiment used in the lectures, two detectors at complementary angles cannot reveal which outgoing particle is which. The direct assignment contributes <i>f(θ)</i>; the exchanged assignment contributes <i>f(π-θ)</i>. Bosons add the two amplitudes and fermions subtract them. At <i>90<sup>°</sup></i>, the two spatial amplitudes coincide, so a spinless-fermion amplitude vanishes while the boson amplitude doubles. Spin must be included in the complete alternative. For an unpolarized spin-one-half beam, the parallel-spin subensembles show fermion exchange interference, whereas opposite-spin alternatives carry distinguishable spin records and contribute without that cross term. One must average those experimentally distinct subensembles as probabilities, not average their amplitudes.</p><p>Composite statistics follow the same exchange bookkeeping when internal structure is unresolved. Exchanging two composites exchanges every constituent fermion. An even number of constituent fermions supplies an even number of minus signs and the composite behaves as a boson; an odd number supplies one net minus sign and the composite behaves as a fermion. Alpha-particle scattering shows why the unresolved qualification matters. A channel in which the two alphas exchange one pair of neutrons acquires one fermionic minus sign relative to the no-exchange channel. At sufficiently low collision energy, internal transfer is negligible and exchanging the two alphas means exchanging all four corresponding nucleon pairs, so four minus signs give an overall plus sign. An alpha particle and a helium-4 atom are therefore standard even-fermion bosonic composites in their unresolved regimes. This parity argument is useful, but it does not replace the relativistic spin-statistics theorem for elementary particles.</p>",
+    "heading": "Official-lecture details that complete the argument"
+   },
+   {
+    "body": "<p>For an exchange problem, first define the complete final event. Write the direct and exchanged assignments explicitly, including spin, polarization, internal state, and any apparatus record. If the records are orthogonal, add probabilities after tracing or sorting those records. If no record distinguishes the assignments, add <i>f<sub>direct</sub>+η f<sub>exchange</sub></i>, with <i>η=+1</i> for bosons or <i>η=-1</i> for fermions, and only then take the absolute square. A minus sign changes interference; it is not a repulsive force.</p>",
+    "heading": "Interpreting the result"
+   },
+   {
+    "body": "<p>A reliable exchange calculation can be organized as a four-line decision table. First name the recorded event, not the imagined trajectories. Second write one amplitude <i>A<sub>d</sub></i> for the direct assignment and one <i>A<sub>x</sub></i> for the exchanged assignment. Third attach any internal or apparatus records <i>|R<sub>d</sub></i>⟩ and <i>|R<sub>x</sub></i>⟩. The interference term is then weighted by the overlap ⟨ <i>R<sub>d</sub>|R<sub>x</sub></i>⟩. Identical records preserve full interference; orthogonal records eliminate it; partial overlap produces intermediate visibility. Fourth insert the species sign only after the complete alternatives are known. This protocol also clarifies the unpolarized-fermion example: the parallel-spin quarter plus the other parallel-spin quarter retain exchange cancellation at equal amplitudes, whereas the two opposite-spin quarters contribute incoherently. A probability-weighted ensemble average is therefore essential. If a proposed solution averages spin amplitudes before specifying records, stop and rebuild the event description.</p>",
+    "heading": "Putting the ideas together"
+   },
+   {
+    "body": "<p>Exchange symmetry is a kinematic structure, not an extra force. Bosonic amplitudes tend to reinforce when assignments coincide, while fermionic amplitudes tend to cancel. These tendencies create radically different collective behavior even when the particles have the same mass and ordinary interaction potential.</p>",
+    "heading": "What we can measure"
+   },
+   {
+    "body": "<p>Relabelling slots leaves every probability unchanged. Exchanging twice restores the original state. A fermionic state with two identical complete one-particle factors is zero, while a bosonic state survives. Orthogonal internal states can remove a particular exchange interference term.</p>",
+    "heading": "Checks and limiting cases"
+   },
+   {
+    "body": "<p>More general anyonic exchange occurs in two dimensions. Composite particles act as bosons or fermions only when their internal structure remains unresolved and the relevant energy and density scales support that approximation.</p>",
+    "heading": "Domain of validity"
+   },
+   {
+    "body": "<p>Boson and fermion do not mean \"particles that attract\" and \"particles that repel.\" Bunching and exclusion arise from signed amplitude addition even without a mechanical interaction.</p>",
+    "heading": "Common mistake",
+    "kind": "alert"
+   },
+   {
+    "body": "<p>Exchange symmetry organizes atomic structure, solids, radiation, superfluids, superconductors, ultracold gases, and quantum-statistical correlations.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/3-04T-05-21.webp\" alt=\"Exchange Symmetry · Bosons · exchange: same sign · Fermions · exchange: opposite sign 1 2 · + · 1 2 · -\"></button><figcaption>Exchange leaves a bosonic state unchanged but reverses a fermionic state's sign.</figcaption></figure>",
+    "heading": "Application"
+   }
+  ]
+ },
+ {
+  "id": "2",
+  "title": "States with two Bose particles",
+  "page": 6,
+  "groups": [
+   {
+    "body": "<p>How is a normalized two-boson state built when the particles occupy different or identical one-particle states?</p>"
+   },
+   {
+    "body": "<p>Use normalized one-particle states <i>|a</i>⟩, <i>|b</i>⟩. For orthogonal <i>a≠ b</i>, symmetrize the labelled tensor products. If both bosons occupy <i>a</i>, the two terms are the same and the normalized occupation state must not be double counted. Creation-operator notation automatically supplies the correct normalization.</p><span class=\"fl-display\">\\mathcal A_B(a,b)=\\mathcal A(1\\to a,2\\to b)+\\mathcal A(1\\to b,2\\to a),\\quad P_B(a,a)=2P_\\mathrm{different}(a,a)</span>",
+    "heading": "Experimental model and notation"
+   },
+   {
+    "body": "<p>For orthogonal <i>a,b</i>, the direct and exchanged product kets have zero overlap, so the sum has squared norm two and requires <i>1/√(2)</i>. If <i>a=b</i>, the two product terms coincide; inserting <i>a=b</i> into the orthogonal-state formula without recomputing normalization gives a misleading factor. Occupation notation treats \"two in mode <i>a</i>\" as one physical state. Acting once with the creation operator makes <i>|1<sub>a</sub></i>⟩; acting again gives a factor <i>√(2)</i>, so division by <i>√(2!)</i> normalizes the result.</p>",
+    "heading": "Derivation"
+   },
+   {
+    "body": "<p>The enhancement factor can be derived without introducing creation operators. Define one coarse-grained unordered coincidence and suppose its two possible source-to-detector assignments each have amplitude <i>a</i>. For distinguishable particles the assignments end in orthogonal identity records, so their probabilities add: <i>P<sub>D</sub>=|a|<sup>2</sup>+|a|<sup>2</sup>=2|a|<sup>2</sup></i>. For identical bosons no identity record distinguishes the assignments, so their amplitudes add: <i>P<sub>B</sub>=|a+a|<sup>2</sup>=4|a|<sup>2</sup></i>. Thus <i>P<sub>B</sub>/P<sub>D</sub>=2</i>. No additional factor of one half is applied in this convention because the coarse-grained event was defined once at the start. A coordinate-density derivation can instead integrate over ordered detector coordinates and use a symmetry factor, but mixing that separate bookkeeping convention into this calculation would double-correct the same event.</p><p>If the one-particle states are nonorthogonal with overlap <i>s=</i>⟨ <i>a|b</i>⟩, the normalized symmetric ket is <i>(|a</i>⟩<i>|b</i>⟩<i>+|b</i>⟩<i>|a</i>⟩<i>)/√(2(1+|s|<sup>2</sup>))</i>. It reduces to the familiar <i>1/√(2)</i> form for orthogonal states and to one normalized product when the states coincide. The normalization must be recalculated rather than inherited from the orthogonal case.</p>",
+    "heading": "Official-lecture details that complete the argument"
+   },
+   {
+    "body": "<p>Keep separate the normalization of a state and the counting of an experimental coincidence. In state language, normalize using overlaps of the product kets. In detector language, define the coarse-grained event once and state whether identity or apparatus records distinguish its alternatives. For the convention used here, distinguishable probabilities give <i>2|a|<sup>2</sup></i>, boson amplitudes give <i>4|a|<sup>2</sup></i>, and their ratio is two without another symmetry factor. The state-normalization calculation and the event-probability calculation solve different problems.</p>",
+    "heading": "Interpreting the result"
+   },
+   {
+    "body": "<p>Use two separate audits whenever a factor of two appears. The state audit asks whether the proposed ket has norm one. For overlap <i>s</i>, expand all four inner products and keep the two cross terms <i>|s|<sup>2</sup></i>; this gives the denominator <i>√(2(1+|s|<sup>2</sup>))</i>. The event audit begins by defining one coarse-grained unordered coincidence. If two identity-resolved alternatives each have amplitude <i>a</i>, distinguishable probabilities add to <i>2|a|<sup>2</sup></i>. If no record distinguishes them, boson amplitudes add to give <i>4|a|<sup>2</sup></i>. Their ratio is two, and no further factor is permitted after the event has already been defined once. State normalization and event coarse-graining solve different problems and must not be blended. Check both extreme overlaps. At <i>s=0</i>, two product terms are orthogonal; at <i>s=1</i>, the normalized state becomes one product rather than a doubled state.</p>",
+    "heading": "Putting the ideas together"
+   },
+   {
+    "body": "<p>There are not two versions, \"particle 1 in <i>a</i>\" and \"particle 2 in <i>a</i>.\" There is one occupation pattern. Symmetrization removes unphysical persistent names while retaining correlations between detections. When different wave packets overlap, exchange terms can change joint probabilities even though one-particle probabilities look ordinary.</p>",
+    "heading": "What we can measure"
+   },
+   {
+    "body": "<p>Applying exchange leaves the state unchanged. The orthogonal different-mode state has norm one. The same-mode state is not zero for bosons. If one boson is detected, the conditional state of the other follows from the symmetrized joint amplitude rather than a hidden label.</p>",
+    "heading": "Checks and limiting cases"
+   },
+   {
+    "body": "<p>The formulas assume ideal identical bosons and orthonormal modes. Nonorthogonal wave packets require explicit overlap normalization; interactions can entangle modes so a single occupation pattern is not an energy eigenstate.</p>",
+    "heading": "Domain of validity"
+   },
+   {
+    "body": "<p>The factor <i>1/√(2)</i> is not universal for every displayed two-term sum; normalization depends on whether the product terms are orthogonal or identical.</p>",
+    "heading": "Common mistake",
+    "kind": "alert"
+   },
+   {
+    "body": "<p>Normalized two-boson states describe photon pairs, atom pairs, bunching experiments, pair correlations, and the building blocks of many-boson occupation space.</p>",
+    "heading": "Application"
+   }
+  ]
+ },
+ {
+  "id": "3",
+  "title": "States with n Bose particles",
+  "page": 7,
+  "groups": [
+   {
+    "body": "<p>How does occupation-number notation replace particle labels and generate the characteristic square-root enhancement factors?</p>"
+   },
+   {
+    "body": "<p>For orthonormal modes indexed by <i>r</i>, an occupation state is <i>|n<sub>1</sub>,n<sub>2</sub>,..</i>⟩. The vacuum has every occupation zero. Creation raises one occupation; annihilation lowers it. The square-root coefficients follow from normalization and the bosonic commutation relation. For one mode, the normalized <i>n</i>-boson state is produced by repeated creation divided by <i>√(n!)</i>.</p><span class=\"fl-display\">P_n^\\mathrm{Bose}=n!\\,P_n^\\mathrm{different},\\quad\\frac{P_{n+1}^\\mathrm{Bose}}{P_n^\\mathrm{Bose}}=(n+1)\\frac{P_{n+1}^\\mathrm{different}}{P_n^\\mathrm{different}},\\quad a^\\dagger |n\\rangle =\\sqrt{n+1}|n+1\\rangle</span>",
+    "heading": "Experimental model and notation"
+   },
+   {
+    "body": "<p>Assume <i>|n</i>⟩ is normalized. Define creation so <i>a</i><sup>†</sup><i>|n</i>⟩<i>=C<sub>n</sub>|n+1</i>⟩. Consistency with <i>aa</i><sup>†</sup><i>-a</i><sup>†</sup> <i>a=I</i> and the vacuum gives <i>|C<sub>n</sub>|<sup>2</sup>=n+1</i>. Repeated application yields the factorial normalization. The number operator <i>N=a</i><sup>†</sup> <i>a</i> then satisfies <i>N|n</i>⟩<i>=n|n</i>⟩. For many modes, the total state is specified by occupations, and total number is the sum of mode occupations.</p>",
+    "heading": "Derivation"
+   },
+   {
+    "body": "<p>If <i>n</i> distinguishable particles reach <i>n</i> equivalent final slots, there are <i>n!</i> assignments. For bosons whose assignment amplitudes are equal, all <i>n!</i> amplitudes add before squaring. Relative to the distinguishable probability sum, the unordered Bose coincidence is enhanced by <i>n!</i>. Comparing the <i>n+1</i> and <i>n</i> cases cancels the large common factorial and leaves the experimentally useful factor <i>n+1</i> in probability, or <i>√(n+1)</i> in amplitude. This conditional enhancement is the bridge from permutation counting to occupation-number ladder operators.</p><p>For several modes the normalized Fock state can be written explicitly as <i>(a<sub>1</sub></i><sup>†</sup><i>)<sup>n</sup><sub>1</sub>(a<sub>2</sub></i><sup>†</sup><i>)<sup>n</sup><sub>2</sub>...|0</i>⟩<i>/√(n<sub>1</sub>!n<sub>2</sub>!...)</i>. The mode label is physical; the particle label is not. Adding a particle to mode <i>r</i> changes only <i>n<sub>r</sub></i> and produces <i>√(n<sub>r</sub>+1)</i>. The factorials therefore encode exactly the same permutation counting as the detector argument.</p>",
+    "heading": "Official-lecture details that complete the argument"
+   },
+   {
+    "body": "<p>When a problem asks for an absolute <i>n</i>-fold coincidence, count permutations and specify whether detector records are ordered. When it asks for the effect of adding one boson to an already occupied mode, take the ratio of consecutive cases; this exposes <i>n+1</i> without carrying an unnecessary <i>n!</i>. Always distinguish the amplitude multiplier <i>√(n+1)</i> from the probability or rate multiplier <i>n+1</i>.</p>",
+    "heading": "Interpreting the result"
+   },
+   {
+    "body": "<p>The factorial rule is easiest to remember through a small reconstruction. Three distinguishable particles can fill three equivalent final slots in <i>3!=6</i> assignments. If all six alternatives have the same bosonic phase, their amplitudes reinforce. Matching the event-count convention leaves a sixfold probability enhancement. Repeating the comparison after one more boson is added does not leave a factor <i>4!</i>; the common <i>3!</i> cancels, so the conditional rate increases by four. Taking a square root converts that rate factor into the creation amplitude two. In a multimode state, repeat the reasoning independently for each occupation: adding to mode <i>r</i> knows <i>n<sub>r</sub></i>, not the total number elsewhere. A useful self-test is to derive the ladder coefficient from normalization, then apply annihilation and verify that the number operator returns <i>n<sub>r</sub></i>. This connects combinatorics, normalized states, and measurable transition rates without treating them as separate facts.</p>",
+    "heading": "Putting the ideas together"
+   },
+   {
+    "body": "<p>The factor <i>√(n+1)</i> is amplitude enhancement for adding a boson to an occupied mode; the corresponding rate factor is <i>n+1</i>. This is the algebraic origin of stimulated emission and bosonic bunching. It is not caused by particles recognizing one another.</p>",
+    "heading": "What we can measure"
+   },
+   {
+    "body": "<p>The vacuum is annihilated by <i>a</i>. Applying annihilation to <i>|n</i>⟩ gives zero only for <i>n=0</i>. The creation and annihilation norms yield nonnegative integer occupation. Repeated creation preserves the expected factorial normalization.</p>",
+    "heading": "Checks and limiting cases"
+   },
+   {
+    "body": "<p>Occupation modes must be specified; they may be spatial, momentum, polarization, or interacting quasiparticle modes. Fixed-particle-number nonrelativistic systems differ from fields in which quanta can be emitted and absorbed.</p>",
+    "heading": "Domain of validity"
+   },
+   {
+    "body": "<p>The amplitude factor is <i>√(n+1)</i>, while the transition probability or rate factor is <i>n+1</i>. Confusing them produces an extra square.</p>",
+    "heading": "Common mistake",
+    "kind": "alert"
+   },
+   {
+    "body": "<p>Fock-space notation is the natural language of photons, phonons, cold atoms, quantum optics, and many-body field theory.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/3-04T-09-25.webp\" alt=\"Bose Occupation · Creation ladder · n=0 · n=1 · n=2 · amplitude √1 · amplitude √2 · Normalized occupation · state n = n creations on vacuum, divided by √(n!) · a† on state n gives √(n+1) times state n+1 · probability or rate factor: n+1 · ladder amplitudes carry square roots; repeated creation produces factorial normalization\"></button><figcaption>Occupation ladders carry square-root amplitudes and factorial normalization.</figcaption></figure>",
+    "heading": "Application"
+   }
+  ]
+ },
+ {
+  "id": "4",
+  "title": "Emission and absorption of photons",
+  "page": 9,
+  "groups": [
+   {
+    "body": "<p>Why is photon emission enhanced by existing occupation, why can emission occur into an empty mode, and how does absorption scale?</p>"
+   },
+   {
+    "body": "<p>Treat one radiation mode of angular frequency <i>ω</i> as a bosonic occupation oscillator. Matter has an initial and final state coupled to the field. Emission raises photon number from <i>n</i> to <i>n+1</i>; absorption lowers it from <i>n</i> to <i>n-1</i>. The field matrix element provides factors <i>√(n+1)</i> and <i>√(n)</i>, respectively, multiplied by a matter transition amplitude and energy-conservation resonance.</p><span class=\"fl-display\">\\langle  f;n+1|H_\\mathrm{int}|i;n\\rangle =\\sqrt{n+1}\\,M_{fi},\\quad\\langle  i;n|H_\\mathrm{int}|f;n+1\\rangle =\\sqrt{n+1}\\,M_{fi}^*</span>",
+    "heading": "Experimental model and notation"
+   },
+   {
+    "body": "<p>Apply the creation operator to the initial field state for emission and the annihilation operator for absorption. Squaring the field matrix elements gives rate factors. The <i>+1</i> in emission remains at <i>n=0</i>, producing spontaneous emission into vacuum modes. The part proportional to <i>n</i> is stimulated emission. Absorption requires an initial photon and vanishes for an empty mode. A full rate also includes density of final modes, polarization, selection rules, line shape, and the matter matrix element.</p>",
+    "heading": "Derivation"
+   },
+   {
+    "body": "<p>Hermiticity gives the reciprocity relation ⟨<i>χ|H|φ</i>⟩<i>=</i>⟨<i>φ|H|χ</i>⟩<i><sup>*</sup></i>. Therefore the same matter-field coupling governs a transition and its reverse. The occupation factor can be remembered as the square root of the larger photon occupation before and after the transition: emission connects <i>n</i> and <i>n+1</i> and carries <i>√(n+1)</i>; absorption connects <i>n</i> and <i>n-1</i> and carries <i>√(n)</i>.</p><p>After squaring, emission contains a spontaneous term <i>1</i> and an induced term <i>n</i>, whereas absorption is proportional to <i>n</i>. When photon number in a mode is used as the measure of intensity, the induced-emission and absorption coefficients are equal for the time-reversed pair, apart from level degeneracies and the matter populations. Spontaneous emission remains at <i>n=0</i>, while absorption cannot occur from an empty mode. Density of modes and polarization selection still determine the total rate in free space.</p>",
+    "heading": "Official-lecture details that complete the argument"
+   },
+   {
+    "body": "<p>Draw the initial and final occupation beside the matter transition. Choose <i>a</i><sup>†</sup> for emission and <i>a</i> for absorption, apply the ladder coefficient, and keep the matter matrix element separate. Use Hermitian conjugacy to compare reverse processes. Only after squaring should you identify spontaneous, stimulated, and absorption contributions; this prevents confusing <i>√(n)</i> amplitudes with <i>n</i> rates.</p>",
+    "heading": "Interpreting the result"
+   },
+   {
+    "body": "<p>Before computing a photon transition, make a three-column ledger: matter state, initial photon occupation, and final photon occupation. Emission raises the field occupation, so its field amplitude is <i>√(n+1)</i>; absorption lowers it, so its field amplitude is <i>√(n)</i>. The matter matrix element, polarization selection rule, and density of available modes remain separate multiplicative ingredients. For <i>n=0</i>, the ledger predicts nonzero emission and zero absorption. For <i>n=3</i>, the corresponding field rate factors are four and three. For very large <i>n</i>, their relative difference becomes small even though the additive vacuum term remains conceptually decisive. Hermiticity compares the transition with its exact reverse, which connects the same two number states, and gives equal matrix-element magnitudes. It does not say that total observed rates are equal when matter populations, level degeneracies, linewidths, or available final modes differ. This distinction prevents an occupation-factor result from being mistaken for a complete lifetime calculation.</p>",
+    "heading": "Putting the ideas together"
+   },
+   {
+    "body": "<p>Vacuum is not a classical field of zero mathematical structure; it is the lowest occupation state on which creation can act. Stimulated emission produces a photon in the same mode, meaning the same frequency, wave vector, polarization, and spatial profile. A mode label alone does not assign an absolute optical phase to a number state. When the stimulating field is coherent, however, amplification can preserve its phase coherence.</p>",
+    "heading": "What we can measure"
+   },
+   {
+    "body": "<p>At <i>n=0</i>, absorption vanishes and emission remains possible. For large <i>n</i>, emission and absorption field factors become nearly symmetric, recovering a classical-field scaling. Energy difference must match ℏ<i>ω</i> within the transition linewidth.</p>",
+    "heading": "Checks and limiting cases"
+   },
+   {
+    "body": "<p>The proportionalities omit coupling constants and the continuum of electromagnetic modes. Strong coupling, cavities, reabsorption, non-Markovian dynamics, and multiphoton processes require more complete models.</p>",
+    "heading": "Domain of validity"
+   },
+   {
+    "body": "<p>Spontaneous emission is not obtained by setting a classical stimulating intensity to one; it is the vacuum <i>+1</i> in the quantum creation matrix element.</p>",
+    "heading": "Common mistake",
+    "kind": "alert"
+   },
+   {
+    "body": "<p>These occupation factors govern lasers, masers, optical amplifiers, cavity quantum electrodynamics, radiative lifetimes, and photon counting.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/3-04T-11-21.webp\" alt=\"Photon Transitions · low · high · low · high · low · high · absorption spontaneous stimulated\"></button><figcaption>Creation and annihilation factors separate spontaneous, stimulated, and absorption rates.</figcaption></figure>",
+    "heading": "Application"
+   }
+  ]
+ },
+ {
+  "id": "5",
+  "title": "The blackbody spectrum",
+  "page": 11,
+  "groups": [
+   {
+    "body": "<p>How do photon mode density, Bose occupation, and energy quantization produce Planck's finite thermal spectrum?</p>"
+   },
+   {
+    "body": "<p>Electromagnetic modes in a large cavity have two polarizations and frequency density per volume <i>g(ω)=ω<sup>2</sup>/(π<sup>2</sup>c<sup>3</sup>)</i>. Photon number is not conserved in thermal equilibrium, so the chemical potential is zero. Each mode has mean thermal occupation <i>n̄=1/(e</i><sup>ℏ</sup><i><sup>ω/(k</sup><sub>B</sub><sup>T)</sup>-1)</i>. Multiplying mode density by energy ℏ<i>ωn̄</i> gives spectral energy density above the temperature-independent vacuum term.</p><span class=\"fl-display\">N_g\\bar n=N_e(\\bar n+1),\\quad\\bar n=\\frac1{e^{\\hbar \\omega /(k_BT)}-1},\\quad u(\\omega )=\\frac{\\hbar \\omega ^3}{\\pi^2 c^3}\\bar n</span>",
+    "heading": "Experimental model and notation"
+   },
+   {
+    "body": "<p>Thermal weights for occupation <i>n</i> are proportional to <i>e<sup>−n</sup></i><sup>ℏ</sup><i><sup>ω/(k</sup><sub>B</sub><sup>T)</sup></i>. Summing the geometric series and its first moment gives <i>n̄=1/(e<sup>x</sup>-1)</i>, where <i>x=</i>ℏ<i>ω/(k<sub>B</sub>T)</i>. Counting standing-wave modes in a large cavity supplies <i>g(ω)</i>. Their product produces Planck's law. At low frequency <i>x&lt;&lt;1</i>, <i>n̄≈1/x</i> and <i>u≈ k<sub>B</sub>Tω<sup>2</sup>/(π<sup>2</sup>c<sup>3</sup>)</i>, the Rayleigh-Jeans limit. At high frequency the exponential suppresses occupation and prevents the ultraviolet catastrophe.</p>",
+    "heading": "Derivation"
+   },
+   {
+    "body": "<p>Detailed balance supplies a physical derivation of the Planck occupation. Let <i>N<sub>g</sub></i> and <i>N<sub>e</sub></i> be equilibrium populations of two nondegenerate matter levels separated by ℏ<i>ω</i>. Absorption events scale as <i>N<sub>g</sub>n̄</i>; downward events scale as <i>N<sub>e</sub>(n̄+1)</i>. Setting the rates equal and using <i>N<sub>e</sub>/N<sub>g</sub>=e<sup>−</sup></i><sup>ℏ</sup><i><sup>ω/(k</sup><sub>B</sub><sup>T)</sup></i> gives <i>n̄=1/(e</i><sup>ℏ</sup><i><sup>ω/(k</sup><sub>B</sub><sup>T)</sup>-1)</i>. The photon-number states of one electromagnetic normal mode have energies <i>n</i>ℏ<i>ω</i>, exactly the equally spaced excitation spectrum of a quantum harmonic oscillator above its vacuum term.</p><p>For mode counting, first take a one-dimensional cavity of length <i>L</i>. Nodes at both ends require <i>k<sub>j</sub>=jπ/L</i>, so adjacent standing-wave values are separated by <i>Δ k=π/L</i> and a positive-<i>k</i> interval of width <i>dk</i> contains <i>L dk/π</i> standing modes. In travelling-wave language the two directions are represented by signed values <i>+k</i> and <i>-k</i>; the density per signed-<i>k</i> interval is <i>L/(2π)</i>, and integration over both signs returns the same total count. In three dimensions, periodic boundaries in a cube of volume <i>V</i> give one travelling-wave state per <i>(2π)<sup>3</sup>/V</i> in wave-vector space. A spherical shell contains <i>4π k<sup>2</sup>dk</i>, and two transverse polarizations double the result. Thus <i>dN/V=k<sup>2</sup>dk/π<sup>2</sup>=ω<sup>2</sup>dω/(π<sup>2</sup>c<sup>3</sup>)</i>. Multiplication by the mean thermal energy ℏ<i>ωn̄</i> yields Planck's spectral energy density. The standing- and travelling-wave conventions therefore agree when their direction ranges are handled consistently.</p>",
+    "heading": "Official-lecture details that complete the argument"
+   },
+   {
+    "body": "<p>Keep three factors visibly separate: number of modes per volume and frequency, mean photons per mode, and energy per photon. Derive or quote each with its measure. When changing from angular frequency to ordinary frequency or wavelength, transform the density with the correct Jacobian. Check the low-frequency Rayleigh-Jeans limit, the exponential high-frequency tail, and the <i>T<sup>4</sup></i> scaling after integration.</p>",
+    "heading": "Interpreting the result"
+   },
+   {
+    "body": "<p>Reconstruct Planck's spectrum from units as well as algebra. Counting states in a <i>k</i>-space shell gives modes per volume per angular-frequency interval, proportional to <i>ω<sup>2</sup>/c<sup>3</sup></i>. The oscillator calculation gives mean photons per mode, <i>1/(e<sup>x</sup>-1)</i>, with <i>x=</i>ℏ<i>ω/(k<sub>B</sub>T)</i>. Multiplying by photon energy ℏ<i>ω</i> then produces energy per volume per angular-frequency interval. None of the three factors may be added or omitted. At small <i>x</i>, replacing <i>e<sup>x</sup>-1</i> by <i>x</i> recovers the Rayleigh-Jeans form; at large <i>x</i>, exponential suppression dominates the polynomial mode growth. For the total energy, substitute <i>x</i> before integrating: three powers of temperature arise from the spectral frequency factor and one more from the differential. Finally, remember that a density changes under coordinates. Frequency and wavelength spectra describe equal energy in corresponding intervals only after multiplication by the absolute Jacobian, so their plotted maxima are not simple reciprocals.</p>",
+    "heading": "Putting the ideas together"
+   },
+   {
+    "body": "<p>The spectrum is a competition between rapidly increasing mode count and exponentially decreasing occupation. Temperature shifts the peak and increases total radiated energy. The discreteness of energy exchange and bosonic occupancy are both essential.</p>",
+    "heading": "What we can measure"
+   },
+   {
+    "body": "<p>Low- and high-frequency limits match the stated forms. Units of <i>u(ω)</i> are energy per volume per angular-frequency interval. Integrating scales as <i>T<sup>4</sup></i>. Converting to wavelength requires a Jacobian; the peak wavelength is not obtained by simply substituting <i>ω=2π c/λ</i> into the frequency density.</p>",
+    "heading": "Checks and limiting cases"
+   },
+   {
+    "body": "<p>The ideal blackbody is in equilibrium, optically thick, and large enough for continuum mode counting. Real emissivity, finite geometry, nonequilibrium sources, media dispersion, and boundaries modify the spectrum.</p>",
+    "heading": "Domain of validity"
+   },
+   {
+    "body": "<p>The peak of a per-frequency spectrum and the peak of a per-wavelength spectrum are not the same set of photons expressed with a simple axis relabel; densities transform with the interval measure.</p>",
+    "heading": "Common mistake",
+    "kind": "alert"
+   },
+   {
+    "body": "<p>Planck's law supports thermometry, astronomy, climate radiation balance, thermal imaging, and the historical foundation of energy quantization.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/3-04T-13-21.webp\" alt=\"Blackbody Spectrum · frequency · energy density · cool · warm · hot · quantized photon occupation yields the finite Planck spectrum\"></button><figcaption>Growing photon mode density competes with exponentially falling Bose occupation to form Planck's spectrum.</figcaption></figure>",
+    "heading": "Application"
+   }
+  ]
+ },
+ {
+  "id": "6",
+  "title": "Liquid helium",
+  "page": 13,
+  "groups": [
+   {
+    "body": "<p>How does bosonic quantum statistics contribute to the extraordinary low-temperature behavior of helium-4, and why is an ideal-gas picture insufficient?</p>"
+   },
+   {
+    "body": "<p>A helium-4 atom contains an even number of constituent fermions and behaves as a composite boson when internal structure is not resolved. At low temperature its thermal de Broglie wavelength becomes comparable with interatomic spacing, making exchange and collective quantum coherence important. Liquid helium is strongly interacting; superfluidity is described by macroscopic phase coherence and a spectrum of collective excitations, not by a noninteracting gas alone.</p><span class=\"fl-display\">\\lambda _\\mathrm{th}=\\frac{h}{\\sqrt{2\\pi m k_BT}},\\quad n\\lambda _\\mathrm{th}^3\\ge1</span>",
+    "heading": "Experimental model and notation"
+   },
+   {
+    "body": "<p>The thermal wavelength grows as temperature falls. When the phase-space density <i>nλ<sub>th</sub><sup>3</sup></i> reaches order one, particle wave packets overlap and permutations cease to be negligible. Bosonic symmetry permits large occupation of a common collective state. In helium-4, strong repulsion prevents the simple ideal-gas condensate from being quantitatively exact, but long-range phase coherence and quantized circulation organize superfluid flow. Excitation energies determine heat capacity and critical-velocity behavior.</p>",
+    "heading": "Derivation"
+   },
+   {
+    "body": "<p>Helium-4 contains an even number of constituent fermions and is a boson at energies that do not resolve its internal structure. Below the lambda transition it exhibits superfluid behavior: flow through narrow channels, persistent currents, and unusual heat transport reveal collective quantum organization. Helium-3 is a fermionic atom and does not enter the same phase at the same temperature; its much lower-temperature superfluidity arises only after atoms pair.</p><p>The ideal Bose-gas picture supplies intuition but not a quantitative theory of liquid helium. The liquid is dense and strongly interacting. Its condensate fraction is not unity, and phonon-roton excitations, vortices, boundaries, and critical velocities determine observable response. Bose symmetry is indispensable, yet interactions choose the detailed spectrum and hydrodynamics.</p>",
+    "heading": "Official-lecture details that complete the argument"
+   },
+   {
+    "body": "<p>Use the degeneracy parameter only as an overlap diagnostic. Exchange becomes important when <i>nλ<sub>th</sub><sup>3</sup></i> is of order one or larger; the displayed relation is only a renderer-safe order-of-magnitude reminder, not an exact transition equation for interacting helium. Connect microscopic statistics to a measurable macroscopic signature such as isotope dependence, quantized circulation, or a critical-velocity threshold.</p>",
+    "heading": "Interpreting the result"
+   },
+   {
+    "body": "<p>Treat thermal-wavelength overlap as the beginning of the analysis, not its conclusion. Because <i>λ<sub>th</sub></i> grows as <i>T<sup>−1/2</sup></i>, the phase-space-density indicator <i>nλ<sub>th</sub><sup>3</sup></i> grows as <i>T<sup>−3/2</sup></i> at fixed density. A change from <i>4 K</i> to <i>1 K</i> therefore multiplies it by eight. Reaching a value of order one or larger means exchange cycles can no longer be neglected, but it does not calculate the transition temperature of dense liquid helium. To move from the indicator to observable physics, identify the particle statistics, the interactions, and the relevant excitations. Helium-4 atoms are bosons directly; helium-3 atoms are fermions and require pairing before a bosonic collective order is possible. In the liquid, phonons, rotons, vortices, boundaries, and critical velocities control experiments. A strong answer therefore states both the universal symmetry input and the material-dependent dynamics, rather than calling the liquid an ideal gas.</p>",
+    "heading": "Putting the ideas together"
+   },
+   {
+    "body": "<p>Superfluidity is a many-body quantum phase, not ordinary friction merely becoming small. Flow can persist because allowed excitations and circulation are constrained, yet dissipation occurs when critical conditions permit vortices or excitations. Helium-3 is a fermion and becomes superfluid only at much lower temperatures through paired composite bosons.</p>",
+    "heading": "What we can measure"
+   },
+   {
+    "body": "<p>Thermal wavelength increases as <i>T<sup>−1/2</sup></i>. The degeneracy parameter is dimensionless. Helium-4 and helium-3 differ dramatically despite similar chemistry, confirming the role of quantum statistics. Quantized circulation scales with <i>h/m</i>.</p>",
+    "heading": "Checks and limiting cases"
+   },
+   {
+    "body": "<p>The degeneracy criterion is an order-of-magnitude guide. Real helium has strong correlations, a nontrivial condensate fraction, roton-like excitations, surfaces, vortices, and finite-size effects.</p>",
+    "heading": "Domain of validity"
+   },
+   {
+    "body": "<p>Liquid helium is not accurately described as every atom motionless in one noninteracting single-particle orbital. Interaction and collective excitations remain essential.</p>",
+    "heading": "Common mistake",
+    "kind": "alert"
+   },
+   {
+    "body": "<p>Helium illustrates Bose statistics, superfluid hydrodynamics, quantized vortices, macroscopic coherence, and analogies with cold-atom condensates.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/3-04T-15-17.webp\" alt=\"Liquid Helium · macroscopic Bose occupation supports coherent, nearly frictionless flow\"></button><figcaption>Thermal wavelength overlap and collective phase coherence organize superfluid helium.</figcaption></figure>",
+    "heading": "Application"
+   }
+  ]
+ },
+ {
+  "id": "7",
+  "title": "The exclusion principle",
+  "page": 15,
+  "groups": [
+   {
+    "body": "<p>How does antisymmetry forbid repeated occupation of a complete one-particle state and thereby organize atoms and bulk matter?</p>"
+   },
+   {
+    "body": "<p>For fermions, swapping any two particle slots reverses the many-body state. A state built from one-particle spin-orbitals vanishes if any two spin-orbitals are identical. Occupation numbers are therefore zero or one per complete fermionic mode. Electrons may share a spatial orbital only when their spin states differ, making the complete spin-orbitals distinct.</p><span class=\"fl-display\">|a,b\\rangle _F=\\frac{|a\\rangle |b\\rangle -|b\\rangle |a\\rangle }{\\sqrt2},\\quad|a,a\\rangle _F=0,\\quad n_r\\in\\{0,1\\}</span>",
+    "heading": "Experimental model and notation"
+   },
+   {
+    "body": "<p>Antisymmetrize a two-particle product: <i>|a</i>⟩<i>|b</i>⟩<i>-|b</i>⟩<i>|a</i>⟩. Setting <i>b=a</i> makes the two terms identical and opposite, giving zero. Extending to many particles gives signed sums over permutations; repeated one-particle states make pairs of terms cancel. Filling the lowest available spin-orbitals creates shells and a Fermi sea. Compressing fermions forces occupation of higher-momentum states, producing degeneracy pressure even at zero temperature.</p>",
+    "heading": "Derivation"
+   },
+   {
+    "body": "<p>Atomic evidence makes exclusion concrete. Hydrogen binds one electron in its lowest orbital. Helium can place a second electron in the same spatial orbital only with the opposite spin, giving a tightly bound closed shell. A third lithium electron must enter a higher spatial state and is therefore more weakly bound; this shell structure explains the large change in ionization energy and the recurrence of chemical valence. In a covalent bond, two electrons may occupy the same bonding spatial orbital when their spin state is antisymmetric. Parallel spins force an antisymmetric spatial state with a node or reduced overlap, changing the energy.</p><p>The same exchange-energy distinction appears in excited helium: singlet and triplet spin combinations require spatial factors of opposite symmetry and consequently have different Coulomb energies. In solids, the energy preference associated with exchange and interactions can favor aligned spins, contributing to ferromagnetism. Nuclear binding requires both symmetry and a channel-dependent force. The approximately <i>2.2 MeV</i> deuteron occupies a predominantly symmetric low-angular-momentum spatial state with parallel proton-neutron spins and an antisymmetric isospin factor; the nuclear attraction in this triplet channel is strong enough to bind. For a low-energy proton-proton state, the symmetric spatial and isospin factors instead require the spin singlet. That channel is not sufficiently attractive to make a bound diproton, and Coulomb repulsion further disfavors binding; the analogous dineutron is also unbound. Symmetry determines which channels are allowed, while the interaction determines whether an allowed channel actually binds. Exclusion also prevents all electrons in bulk matter from collapsing into the lowest orbital, providing much of ordinary matter's size and stability.</p>",
+    "heading": "Official-lecture details that complete the argument"
+   },
+   {
+    "body": "<p>Apply exclusion to complete one-particle states, never to position alone. Factor the two-fermion state into spatial and spin parts and require the total product to be antisymmetric. If the spin part is antisymmetric, the spatial part may be symmetric; if the spin part is symmetric, the spatial part must be antisymmetric. Then connect the required node or orbital promotion to an energy or observable spectrum.</p>",
+    "heading": "Interpreting the result"
+   },
+   {
+    "body": "<p>Apply exclusion by multiplying exchange signs. A two-electron total state must be antisymmetric. If its spin factor is the antisymmetric singlet, its spatial factor may be symmetric and both electrons may share a bonding or atomic spatial orbital. If its spin factor is a symmetric triplet, its spatial factor must be antisymmetric, usually introducing a node or reducing overlap. The Hamiltonian then assigns different energies to those allowed spatial patterns; exclusion itself is not an extra force with a universal potential. This sequence explains several examples with one method. Helium closes the lowest spatial shell with opposite spins, lithium promotes its third electron, singlet and triplet helium levels split through different interaction integrals, and exchange-sensitive interactions can favor ferromagnetic alignment in some solids. In nuclei, total spin, spatial, and isospin symmetry must be combined before deciding which low-energy channel is allowed. In bulk matter, forced occupation of higher modes creates degeneracy pressure and resists collapse even at zero temperature.</p>",
+    "heading": "Putting the ideas together"
+   },
+   {
+    "body": "<p>Exclusion is not a short-range repulsive potential: it operates through the allowed state space and can matter when particles never undergo a classical collision. It explains spatial structure because low-energy states have limited occupancy. A spatial orbital is not a complete electron state until spin and other quantum numbers are specified.</p>",
+    "heading": "What we can measure"
+   },
+   {
+    "body": "<p>Two electrons with the same complete quantum numbers give zero state. Two opposite-spin electrons in one spatial orbital are allowed. At low temperature, adding another fermion requires an unoccupied state, often at higher energy. The exclusion rule is basis independent within the one-particle state space.</p>",
+    "heading": "Checks and limiting cases"
+   },
+   {
+    "body": "<p>Particles must be identical and fermionic. At high temperature and low phase-space density, exchange effects may be negligible. Relativistic many-body systems and interacting quasiparticles require field-theoretic refinements.</p>",
+    "heading": "Domain of validity"
+   },
+   {
+    "body": "<p>\"No two electrons can be in the same place\" is false. The rule forbids the same complete one-particle quantum state, not coincident position detections in every circumstance.</p>",
+    "heading": "Common mistake",
+    "kind": "alert"
+   },
+   {
+    "body": "<p>Pauli exclusion explains periodic-table structure, chemical valence, electrical conduction, white-dwarf support, neutron stars, and Fermi-gas pressure.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/3-04T-17-22.webp\" alt=\"Pauli Exclusion · Allowed · opposite spin in one orbital · Forbidden · identical fermion state\"></button><figcaption>Antisymmetry cancels repeated complete fermion states and forces higher-mode occupation.</figcaption></figure>",
+    "heading": "Application"
+   }
+  ]
+ },
+ {
+  "id": "examples",
+  "title": "Worked examples and concept checks",
+  "page": 17,
+  "groups": [
+   {
+    "body": "<p><b>Problem.</b> Bosons occupy orthogonal states <i>a</i> and <i>b</i>. Normalize the symmetric labelled expression.</p><p><b>Plan.</b> Check overlap of the two product kets.</p><p><b>Calculation.</b> The products are orthogonal, so <i>(|a</i>⟩<i>|b</i>⟩<i>+|b</i>⟩<i>|a</i>⟩<i>)/√(2)</i> has unit norm.</p><p><b>Interpretation.</b> Labels disappear from physical predictions while exchange correlation remains.</p><p><b>Check.</b> Exchange leaves the state unchanged.</p><p><b>Next step.</b> For nonorthogonal modes include cross overlap in normalization.</p>",
+    "heading": "Worked Example 1 - Normalize two orthogonal boson modes",
+    "kind": "example"
+   },
+   {
+    "body": "<p><b>Problem.</b> Construct the normalized state of two bosons in mode <i>a</i>.</p><p><b>Plan.</b> Use occupation creation rather than double counting labelled products.</p><p><b>Calculation.</b> <i>|2<sub>a</sub></i>⟩<i>=(a<sub>a</sub></i><sup>†</sup><i>)<sup>2</sup>|0</i>⟩<i>/√(2!)</i>.</p><p><b>Interpretation.</b> There is one occupation pattern, not two assignments.</p><p><b>Check.</b> Annihilation gives <i>a|2</i>⟩<i>=√(2)|1</i>⟩.</p><p><b>Next step.</b> Interactions can make this occupation state not an energy eigenstate.</p>",
+    "heading": "Worked Example 2 - Two bosons in one mode",
+    "kind": "example"
+   },
+   {
+    "body": "<p><b>Problem.</b> Apply creation to a mode containing <i>n=8</i> bosons.</p><p><b>Plan.</b> Use <i>a</i><sup>†</sup><i>|n</i>⟩<i>=√(n+1)|n+1</i>⟩.</p><p><b>Calculation.</b> The amplitude factor is <i>3</i>, and the corresponding rate factor is <i>9</i>.</p><p><b>Interpretation.</b> Existing occupation enhances transition probability into the same mode.</p><p><b>Check.</b> Squaring the amplitude gives <i>n+1</i>.</p><p><b>Next step.</b> Compare with a transition into an empty orthogonal mode.</p>",
+    "heading": "Worked Example 3 - Creation enhancement",
+    "kind": "example"
+   },
+   {
+    "body": "<p><b>Problem.</b> Compare absorption from <i>|0</i>⟩ and <i>|5</i>⟩.</p><p><b>Plan.</b> Apply <i>a|n</i>⟩<i>=√(n)|n-1</i>⟩.</p><p><b>Calculation.</b> Vacuum absorption amplitude is zero. From five photons the field factor is <i>√(5)</i>, giving rate factor five.</p><p><b>Interpretation.</b> Absorption requires an initial quantum in that mode.</p><p><b>Check.</b> No negative occupation appears.</p><p><b>Next step.</b> Detector dark counts arise from other physics, not ideal annihilation of vacuum.</p>",
+    "heading": "Worked Example 4 - Annihilation from vacuum",
+    "kind": "example"
+   },
+   {
+    "body": "<p><b>Problem.</b> Compare emission rates into a mode with <i>n=0</i> and <i>n=20</i>, holding other factors fixed.</p><p><b>Plan.</b> Use rate proportional to <i>n+1</i>.</p><p><b>Calculation.</b> The factors are 1 and 21, so the occupied-mode rate is 21 times the empty-mode spontaneous rate.</p><p><b>Interpretation.</b> The empty-mode <i>+1</i> is spontaneous emission; the additional 20 is stimulated.</p><p><b>Check.</b> Large-<i>n</i> scaling approaches classical intensity proportionality.</p><p><b>Next step.</b> Total rate also depends on mode density and matter coupling.</p>",
+    "heading": "Worked Example 5 - Spontaneous and stimulated emission",
+    "kind": "example"
+   },
+   {
+    "body": "<p><b>Problem.</b> Find mean photon occupation when ℏ<i>ω=k<sub>B</sub>T</i>.</p><p><b>Plan.</b> Set the dimensionless ratio <i>x=1</i>.</p><p><b>Calculation.</b> <i>n̄=1/(e-1)≈0.582</i>.</p><p><b>Interpretation.</b> Thermal occupation is already below one when photon energy equals thermal energy.</p><p><b>Check.</b> It is positive and decreases as frequency rises.</p><p><b>Next step.</b> At <i>x&lt;&lt;1</i>, occupation approaches <i>1/x</i>.</p>",
+    "heading": "Worked Example 6 - Planck occupation",
+    "kind": "example"
+   },
+   {
+    "body": "<p><b>Problem.</b> Derive the low-frequency form of <i>u(ω)</i>.</p><p><b>Plan.</b> Expand <i>e<sup>x</sup>-1≈ x</i>.</p><p><b>Calculation.</b> <i>u≈[</i>ℏ<i>ω<sup>3</sup>/(π<sup>2</sup>c<sup>3</sup>)] [k<sub>B</sub>T/(</i>ℏ<i>ω)]=k<sub>B</sub>Tω<sup>2</sup>/(π<sup>2</sup>c<sup>3</sup>)</i>.</p><p><b>Interpretation.</b> Each mode carries approximately <i>k<sub>B</sub>T</i>, reproducing the classical limit.</p><p><b>Check.</b> Planck's constant cancels in this limit.</p><p><b>Next step.</b> The approximation fails when ℏ<i>ω</i> is not small compared with <i>k<sub>B</sub>T</i>.</p>",
+    "heading": "Worked Example 7 - Low-frequency Planck limit",
+    "kind": "example"
+   },
+   {
+    "body": "<p><b>Problem.</b> Estimate Planck occupation for ℏ<i>ω=10k<sub>B</sub>T</i>.</p><p><b>Plan.</b> Use <i>e<sup>10</sup>&gt;&gt;1</i>.</p><p><b>Calculation.</b> <i>n̄≈ e<sup>−10</sup>≈4.54×10<sup>−5</sup></i>.</p><p><b>Interpretation.</b> Exponential suppression cures the ultraviolet divergence.</p><p><b>Check.</b> The approximation agrees with exact denominator to high accuracy.</p><p><b>Next step.</b> Nonthermal pumping can create high-frequency occupation beyond this equilibrium value.</p>",
+    "heading": "Worked Example 8 - High-frequency suppression",
+    "kind": "example"
+   },
+   {
+    "body": "<p><b>Problem.</b> Temperature falls by factor four at fixed helium mass. How does thermal wavelength change?</p><p><b>Plan.</b> Use <i>λ<sub>th</sub> ∝ T<sup>−1/2</sup></i>.</p><p><b>Calculation.</b> The wavelength doubles and the phase-space density parameter grows by factor eight.</p><p><b>Interpretation.</b> Cooling increases wave-packet overlap and exchange importance.</p><p><b>Check.</b> The degeneracy parameter is dimensionless.</p><p><b>Next step.</b> Density changes must also be included in a real path through phase space.</p>",
+    "heading": "Worked Example 9 - Thermal helium wavelength scaling",
+    "kind": "example"
+   },
+   {
+    "body": "<p><b>Problem.</b> Antisymmetrize two identical one-particle states <i>a</i>.</p><p><b>Plan.</b> Subtract the exchanged product.</p><p><b>Calculation.</b> <i>|a</i>⟩<i>|a</i>⟩<i>-|a</i>⟩<i>|a</i>⟩<i>=0</i>.</p><p><b>Interpretation.</b> The complete repeated fermionic state does not exist.</p><p><b>Check.</b> Exchange reverses sign but cannot change the identical product, forcing zero.</p><p><b>Next step.</b> Opposite spins create distinct complete spin-orbitals.</p>",
+    "heading": "Worked Example 10 - Fermion same-state cancellation",
+    "kind": "example"
+   },
+   {
+    "body": "<p><b>Problem.</b> Can two electrons occupy the same spatial orbital <i>φ</i>?</p><p><b>Plan.</b> Include spin in the complete state.</p><p><b>Calculation.</b> Yes, if one occupies <i>φ<sub>+</sub></i> and the other <i>φ<sub>-</sub></i>, where the subscripts label two orthogonal spin states. The antisymmetric complete state can use a symmetric spatial factor with an antisymmetric spin factor.</p><p><b>Interpretation.</b> Exclusion applies to complete spin-orbitals, not spatial shape alone.</p><p><b>Check.</b> The two spin states are orthogonal.</p><p><b>Next step.</b> Parallel spins require an antisymmetric spatial factor.</p>",
+    "heading": "Worked Example 11 - Spatial orbital with opposite spins",
+    "kind": "example"
+   },
+   {
+    "body": "<p><b>Problem.</b> Why does compressing a zero-temperature ideal Fermi gas raise energy even without ordinary repulsion?</p><p><b>Plan.</b> Count available momentum states and enforce one fermion per complete mode.</p><p><b>Calculation.</b> Smaller volume increases the Fermi momentum scale, approximately <i>p<sub>F</sub> ∝ n<sup>1/3</sup></i>, so kinetic energy and pressure rise.</p><p><b>Interpretation.</b> The pressure is statistical and kinematic, not a two-body contact force.</p><p><b>Check.</b> Lower density lowers the Fermi momentum.</p><p><b>Next step.</b> Relativistic density changes the energy-momentum relation and pressure scaling.</p>",
+    "heading": "Worked Example 12 - Degeneracy-pressure scaling",
+    "kind": "example"
+   },
+   {
+    "body": "<p><b>Problem.</b> Direct and exchanged scalar amplitudes are both <i>a</i> at <i>90<sup>°</sup></i>. Compare bosons, spinless fermions, and distinguishable particles.</p><p><b>Plan.</b> Add coherent assignments for identical particles and probabilities for distinguishable ones.</p><p><b>Calculation.</b> Bosons give amplitude <i>2a</i> and probability <i>4|a|<sup>2</sup></i>; spinless fermions give zero; distinguishable particles give <i>2|a|<sup>2</sup></i>. With the same coarse-grained unordered-event convention, the boson rate is twice the distinguishable rate and no additional symmetry factor is applied.</p><p><b>Interpretation.</b> The plus or minus exchange sign changes an interference term rather than an interaction energy.</p><p><b>Check.</b> The three results are nonnegative and the fermion cancellation follows only because the complete amplitudes coincide.</p><p><b>Next step.</b> Repeat with orthogonal final spin records, for which the exchange cross term vanishes.</p>",
+    "heading": "Worked Example 13 - Exchange scattering at ninety degrees",
+    "kind": "example"
+   },
+   {
+    "body": "<p><b>Problem.</b> Three bosons reach three equivalent final slots, so there are <i>3!=6</i> permutation assignments. Suppose every assignment amplitude equals <i>a</i>; compare identical bosons with distinguishable particles.</p><p><b>Plan.</b> Count all six permutations and use one consistent unordered coincidence convention.</p><p><b>Calculation.</b> The distinguishable probability is proportional to <i>6|a|<sup>2</sup></i>. The six boson amplitudes sum to <i>6a</i>, whose square is <i>36|a|<sup>2</sup></i>, so the ratio is <i>3!=6</i>. Adding a fourth boson increases the conditional rate by a factor four.</p><p><b>Interpretation.</b> The factorial absolute enhancement and the <i>n+1</i> conditional enhancement are two views of one permutation count.</p><p><b>Check.</b> At <i>n=1</i>, the conditional factor becomes two, matching the two-boson case.</p><p><b>Next step.</b> Translate the calculation into <i>a</i><sup>†</sup><i>|3</i>⟩<i>=2|4</i>⟩.</p>",
+    "heading": "Worked Example 14 - Three-boson coincidence enhancement",
+    "kind": "example"
+   },
+   {
+    "body": "<p><b>Problem.</b> Two nondegenerate atomic levels are separated by ℏ<i>ω</i>. Derive the equilibrium mean photon number.</p><p><b>Plan.</b> Set absorption <i>N<sub>g</sub>n̄</i> equal to downward emission <i>N<sub>e</sub>(n̄+1)</i> and use the Boltzmann population ratio.</p><p><b>Calculation.</b> From <i>N<sub>g</sub>n̄=N<sub>e</sub>(n̄+1)</i> and <i>N<sub>e</sub>/N<sub>g</sub>=e<sup>−x</sup></i>, one obtains <i>n̄=e<sup>−x</sup>/(1-e<sup>−x</sup>)=1/(e<sup>x</sup>-1)</i>, where <i>x=</i>ℏ<i>ω/(k<sub>B</sub>T)</i>.</p><p><b>Interpretation.</b> The spontaneous one in the emission factor is essential to a finite equilibrium occupation.</p><p><b>Check.</b> The answer is positive, approaches <i>1/x</i> for small <i>x</i>, and is exponentially small for large <i>x</i>.</p><p><b>Next step.</b> Include level degeneracies and derive the corresponding population factors.</p>",
+    "heading": "Worked Example 15 - Detailed balance for a thermal photon mode",
+    "kind": "example"
+   },
+   {
+    "body": "<p><b>Problem.</b> Find the number of photon modes per volume between <i>ω</i> and <i>ω+dω</i>.</p><p><b>Plan.</b> Count <i>k</i>-states in a spherical shell and include two polarizations.</p><p><b>Calculation.</b> The state density is <i>V/(2π)<sup>3</sup></i>. Thus <i>dN=2[V/(2π)<sup>3</sup>]4π k<sup>2</sup>dk</i>. Dividing by <i>V</i> and using <i>k=ω/c</i> gives <i>dN/V=ω<sup>2</sup>dω/(π<sup>2</sup>c<sup>3</sup>)</i>.</p><p><b>Interpretation.</b> Mode density grows quadratically with frequency even while thermal occupation falls.</p><p><b>Check.</b> The factor two is polarization, and units are modes per volume per angular-frequency interval.</p><p><b>Next step.</b> Repeat using standing waves in a conducting cube and reconcile the counting conventions.</p>",
+    "heading": "Worked Example 16 - Electromagnetic mode count",
+    "kind": "example"
+   },
+   {
+    "body": "<p><b>Problem.</b> Two electrons occupy different spatial orbitals <i>a</i> and <i>b</i>. Relate spin symmetry to spatial symmetry.</p><p><b>Plan.</b> Require the total two-electron state to be antisymmetric.</p><p><b>Calculation.</b> The antisymmetric spin singlet multiplies the symmetric spatial combination <i>(|a,b</i>⟩<i>+|b,a</i>⟩<i>)/√(2)</i>. Each symmetric-spin triplet multiplies the antisymmetric spatial combination with a minus sign.</p><p><b>Interpretation.</b> Different spatial overlap changes the Coulomb and exchange energies, producing spectroscopically distinct levels.</p><p><b>Check.</b> Exchange of the complete state gives minus one in both cases.</p><p><b>Next step.</b> Use the same logic to explain why two parallel-spin electrons cannot share one spatial orbital.</p>",
+    "heading": "Worked Example 17 - Helium singlet and triplet spatial symmetry",
+    "kind": "example"
+   },
+   {
+    "body": "<p><b>Question.</b> What survives after exchanging bosons?</p>",
+    "heading": "Concept Check 1",
+    "kind": "check",
+    "answer": "<p><b>Answer.</b> The complete state is unchanged; a fermionic state changes sign.</p>"
+   },
+   {
+    "body": "<p><b>Question.</b> Does exchange symmetry describe a new force?</p>",
+    "heading": "Concept Check 2",
+    "kind": "check",
+    "answer": "<p><b>Answer.</b> No. It constrains allowed amplitudes and states even without mechanical interaction.</p>"
+   },
+   {
+    "body": "<p><b>Question.</b> Why does adding a boson give <i>√(n+1)</i>?</p>",
+    "heading": "Concept Check 3",
+    "kind": "check",
+    "answer": "<p><b>Answer.</b> Normalization and bosonic creation algebra require it; the rate enhancement is its square.</p>"
+   },
+   {
+    "body": "<p><b>Question.</b> Why can spontaneous emission occur at <i>n=0</i>?</p>",
+    "heading": "Concept Check 4",
+    "kind": "check",
+    "answer": "<p><b>Answer.</b> Creation acts on vacuum with factor one, giving the <i>+1</i> emission term.</p>"
+   },
+   {
+    "body": "<p><b>Question.</b> Why does Planck's spectrum remain finite at high frequency?</p>",
+    "heading": "Concept Check 5",
+    "kind": "check",
+    "answer": "<p><b>Answer.</b> Bose thermal occupation decreases exponentially when ℏ<i>ω&gt;&gt; k<sub>B</sub>T</i>.</p>"
+   },
+   {
+    "body": "<p><b>Question.</b> Why is helium-4 not simply an ideal condensate?</p>",
+    "heading": "Concept Check 6",
+    "kind": "check",
+    "answer": "<p><b>Answer.</b> It is strongly interacting, so collective correlations and excitations are essential.</p>"
+   },
+   {
+    "body": "<p><b>Question.</b> What does exclusion forbid?</p>",
+    "heading": "Concept Check 7",
+    "kind": "check",
+    "answer": "<p><b>Answer.</b> Two identical fermions occupying the same complete one-particle state.</p>"
+   },
+   {
+    "body": "<p><b>Question.</b> Can opposite-spin electrons share a spatial orbital?</p>",
+    "heading": "Concept Check 8",
+    "kind": "check",
+    "answer": "<p><b>Answer.</b> Yes. Their complete spin-orbitals are distinct.</p>"
+   }
+  ]
+ },
+ {
+  "id": "review",
+  "title": "Review and reference",
+  "page": 27,
+  "groups": [
+   {
+    "body": "<p>Exchange statistics is not a mechanical attraction or repulsion. A symmetrization factor must be recomputed when one-particle modes are nonorthogonal or identical. The bosonic creation amplitude is <i>√(n+1)</i>, not <i>n+1</i>; the latter is the rate factor. Vacuum permits spontaneous emission but not ideal absorption. Planck densities per frequency and wavelength require a Jacobian and have different peak coordinates. Helium-4 is strongly interacting and cannot be reduced to a noninteracting condensate slogan. Pauli exclusion forbids repeated complete spin-orbitals, not two electron detections at the same position or two opposite-spin electrons in one spatial orbital.</p>",
+    "heading": "Common mistake",
+    "kind": "alert"
+   },
+   {
+    "body": "<p>Identical particles are represented without persistent physical names. Boson states are symmetric, allowing reinforcing permutation amplitudes and repeated mode occupation; fermion states are antisymmetric, cancelling repeated complete states. Occupation algebra yields factorial normalization and square-root ladder factors. Photon creation and annihilation turn those factors into spontaneous and stimulated emission and absorption. Thermal Bose occupation combined with electromagnetic mode density gives Planck's finite spectrum. At low temperature, statistics becomes macroscopic in helium and Fermi systems. Interactions refine these phenomena, but exchange symmetry remains their organizing principle.</p>",
+    "heading": "Chapter summary",
+    "major": true
+   },
+   {
+    "heading": "Formula sheet",
+    "kind": "part",
+    "body": ""
+   },
+   {
+    "body": "<span class=\"fl-display\">\\mathcal A_B(\\theta )=f(\\theta )+f(\\pi-\\theta ),\\quad\\mathcal A_F(\\theta )=f(\\theta )-f(\\pi-\\theta ),\\quad P_{12}^2=I</span>",
+    "heading": "4-1 Bose particles and Fermi particles"
+   },
+   {
+    "body": "<span class=\"fl-display\">\\mathcal A_B(a,b)=\\mathcal A(1\\to a,2\\to b)+\\mathcal A(1\\to b,2\\to a),\\quad P_B(a,a)=2P_\\mathrm{different}(a,a)</span>",
+    "heading": "4-2 States with two Bose particles"
+   },
+   {
+    "body": "<span class=\"fl-display\">P_n^\\mathrm{Bose}=n!\\,P_n^\\mathrm{different},\\quad\\frac{P_{n+1}^\\mathrm{Bose}}{P_n^\\mathrm{Bose}}=(n+1)\\frac{P_{n+1}^\\mathrm{different}}{P_n^\\mathrm{different}},\\quad a^\\dagger |n\\rangle =\\sqrt{n+1}|n+1\\rangle</span>",
+    "heading": "4-3 States with n Bose particles"
+   },
+   {
+    "body": "<span class=\"fl-display\">\\langle  f;n+1|H_\\mathrm{int}|i;n\\rangle =\\sqrt{n+1}\\,M_{fi},\\quad\\langle  i;n|H_\\mathrm{int}|f;n+1\\rangle =\\sqrt{n+1}\\,M_{fi}^*</span>",
+    "heading": "4-4 Emission and absorption of photons"
+   },
+   {
+    "body": "<span class=\"fl-display\">N_g\\bar n=N_e(\\bar n+1),\\quad\\bar n=\\frac1{e^{\\hbar \\omega /(k_BT)}-1},\\quad u(\\omega )=\\frac{\\hbar \\omega ^3}{\\pi^2 c^3}\\bar n</span>",
+    "heading": "4-5 The blackbody spectrum"
+   },
+   {
+    "body": "<span class=\"fl-display\">\\lambda _\\mathrm{th}=\\frac{h}{\\sqrt{2\\pi m k_BT}},\\quad n\\lambda _\\mathrm{th}^3\\ge1</span>",
+    "heading": "4-6 Liquid helium"
+   },
+   {
+    "body": "<span class=\"fl-display\">|a,b\\rangle _F=\\frac{|a\\rangle |b\\rangle -|b\\rangle |a\\rangle }{\\sqrt2},\\quad|a,a\\rangle _F=0,\\quad n_r\\in\\{0,1\\}</span>",
+    "heading": "4-7 The exclusion principle"
+   },
+   {
+    "body": "<ul><li><b>Exchange operator.</b> The operation interchanging two dummy particle slots in a many-particle state.</li><li><b>Boson.</b> A particle represented by states symmetric under exchange.</li><li><b>Fermion.</b> A particle represented by states antisymmetric under exchange.</li><li><b>Occupation number.</b> The number of identical particles assigned to one specified mode.</li><li><b>Fock state.</b> A normalized state labelled by mode occupations.</li><li><b>Creation operator.</b> An operator raising one bosonic occupation with amplitude <i>√(n+1)</i>.</li><li><b>Annihilation operator.</b> An operator lowering occupation with amplitude <i>√(n)</i>.</li><li><b>Number operator.</b> The operator <i>a</i><sup>†</sup> <i>a</i> with eigenvalue <i>n</i>.</li><li><b>Spontaneous emission.</b> Emission into a mode arising from the vacuum one in the <i>n+1</i> rate factor.</li><li><b>Stimulated emission.</b> The occupation-proportional enhancement of photon emission into an already occupied mode.</li><li><b>Planck distribution.</b> The thermal mean boson occupation <i>1/(e</i><sup>ℏ</sup><i><sup>ω/(k</sup><sub>B</sub><sup>T)</sup>-1)</i> for zero chemical potential.</li><li><b>Blackbody.</b> An ideal equilibrium absorber and emitter with universal thermal spectrum.</li><li><b>Thermal wavelength.</b> A quantum wave-packet scale growing as temperature decreases.</li><li><b>Superfluid.</b> A phase with macroscopic quantum coherence, quantized circulation, and constrained dissipation.</li><li><b>Pauli exclusion.</b> The vanishing of a fermionic state with repeated complete one-particle modes.</li></ul>",
+    "heading": "Glossary",
+    "major": true
+   }
+  ]
+ }
+]);

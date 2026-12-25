@@ -1,0 +1,452 @@
+Feynman.add('1-17', 'lessons', [
+ {
+  "id": "1",
+  "title": "The geometry of space-time",
+  "page": 4,
+  "groups": [
+   {
+    "body": "<p>An <b>event</b> is an idealized occurrence at one place and one time. \"The detector clicks at <i>x=2.00 m</i> when its clock reads <i>7.00 ns</i>\" specifies an event. \"The detector\" by itself is an object, not an event. A persistent particle or apparatus occupies a sequence of events called a <b>worldline</b>.</p><p>In a one-space-dimensional diagram, plot <i>x</i> horizontally and <i>ct</i> vertically. Multiplying time by <i>c</i> puts both axes in length units. A stationary object has constant <i>x</i>, so its worldline is vertical. Uniform motion <i>x=x<sub>0</sub>+ut</i> is a straight line. Its slope in a <i>ct</i>-versus-<i>x</i> graph is</p><span class=\"fl-display\">\\frac{\\Delta(ct)}{\\Delta x}=\\frac cu</span><p>A massive particle has <i>|u|&lt;c</i>, so its worldline is steeper than a light ray. Light satisfies <i>x=± ct+constant</i> and appears at <i>45°</i> when the axes share the same scale. An accelerating particle follows a curve whose tangent gives its instantaneous velocity. A decay is a vertex at which one incoming worldline ends and multiple outgoing worldlines begin. A collision reverses that pattern or combines both.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/1-17T-04-14.webp\" alt=\"rest moving light · Worldlines encode positions through time\"></button><figcaption>Events form worldlines; rest is vertical, light lies at 45 degrees, and interactions appear as vertices.</figcaption></figure><p>A spacetime diagram is not a photograph. Its vertical direction represents time, and the full line represents the history of an object. Nor does diagram angle by itself have meaning until axis scales are stated. If <i>t</i>, rather than <i>ct</i>, is placed vertically, a light ray has slope <i>1/c</i>, not <i>1</i>.</p>",
+    "heading": "Events and worldlines"
+   },
+   {
+    "body": "<p>On a graph with <i>ct</i> vertical and <i>x</i> horizontal, a straight worldline passes from event <i>A=(0,0)</i> to event <i>B=(900 m,1500 m)</i>, where the ordered entries are <i>(x,ct)</i>.</p><p>The coordinate speed is</p><span class=\"fl-display\">u=c\\frac{\\Delta x}{\\Delta(ct)}=c\\frac{900}{1500}=0.600c</span><p>The elapsed coordinate time is</p><span class=\"fl-display\">\\Delta t=\\frac{1500\\ \\mathrm m}c\\approx5.00\\ \\mu\\mathrm s</span><p>Because the worldline is steeper than the light line, the speed is subluminal. A quick check is <i>Δ x&lt;Δ(ct)</i>, which must hold for a massive particle.</p>",
+    "heading": "Worked Example 1 - Reading worldline slopes",
+    "kind": "example"
+   },
+   {
+    "body": "<p>Under a rotation of spatial axes, new components mix old components while the Euclidean length remains fixed. For a rotation in the <i>xy</i>-plane,</p><span class=\"fl-display\">x'=x\\cos\\theta+y\\sin\\theta,\\quad y'=y\\cos\\theta-x\\sin\\theta</span><p>A Lorentz boost along <i>x</i> also mixes two coordinates:</p><span class=\"fl-display\">ct'=\\gamma_V(ct-\\beta_V x),\\quad x'=\\gamma_V(x-\\beta_V ct)</span><p>where <i>β<sub>V</sub>=V/c</i> and <i>γ<sub>V</sub>=(1-β<sub>V</sub><sup>2</sup>)<sup>−1/2</sup></i>. The mixing is between <i>ct</i> and <i>x</i>, not between two spatial coordinates. The preserved quadratic form contains a minus sign:</p><span class=\"fl-display\">\\text{Lorentz invariant}\\quad(ct)^2-x^2,\\quad \\text{rotation invariant}\\quad x^2+y^2</span><p>That sign difference makes a boost a <b>hyperbolic rotation</b>. Define rapidity <i>η</i> by</p><span class=\"fl-display\">\\tanh\\eta=\\beta_V,\\quad \\cosh\\eta=\\gamma_V,\\quad \\sinh\\eta=\\gamma_V\\beta_V</span><p>Then</p><span class=\"fl-display\">\\begin{pmatrix}ct'\\\\x'\\end{pmatrix}=\\begin{pmatrix}\\cosh\\eta&amp;-\\sinh\\eta\\\\-\\sinh\\eta&amp;\\cosh\\eta\\end{pmatrix}\\begin{pmatrix}ct\\\\x\\end{pmatrix}</span><p>The identity <i>cosh<sup>2</sup>η-sinh<sup>2</sup>η=1</i> replaces <i>cos<sup>2</sup>θ+sin<sup>2</sup>θ=1</i>. Collinear rapidities add, which is why boosts form a group even though velocities do not add arithmetically.</p>",
+    "heading": "A boost resembles-but is not-an ordinary rotation"
+   },
+   {
+    "body": "<p>The <i>ct'</i>-axis consists of events at <i>x'=0</i>. From <i>x'=γ(x-β ct)</i>,</p><span class=\"fl-display\">x=\\beta_V ct</span><p>It is the worldline of the moving primed origin and tilts toward the <i>+x</i> light ray. The <i>x'</i>-axis consists of events at <i>t'=0</i>, giving</p><span class=\"fl-display\">ct=\\beta_Vx</span><p>It is the primed frame's simultaneity line and tilts upward toward the same light ray. The axes look symmetrically inclined around the light diagonal if <i>ct</i> and <i>x</i> share scale, but coordinates cannot be read by ordinary perpendicular projection. One projects parallel to the other primed axis, or more safely, uses the Lorentz equations.</p><p>The light lines do not rotate under a boost. Substituting <i>x=± ct</i> gives <i>x'=± ct'</i>. This fixed light-cone structure separates Lorentz geometry from ordinary Euclidean rotation.</p>",
+    "heading": "Tilted axes and projections"
+   },
+   {
+    "body": "<p>Event <i>Q</i> has <i>x=600 m</i> and <i>ct=1000 m</i>. Let <i>S'</i> move at <i>V=0.60c</i>, so <i>γ<sub>V</sub>=1.25</i>.</p><span class=\"fl-display\">ct'=1.25(1000-0.60\\times600)\\ \\mathrm m=800\\ \\mathrm m</span><span class=\"fl-display\">x'=1.25(600-0.60\\times1000)\\ \\mathrm m=0</span><p>Thus <i>Q</i> lies on the <i>ct'</i>-axis: it occurs at the moving origin. Its primed time is <i>t'=800/c=2.67 μs</i>. The interval check is</p><span class=\"fl-display\">(1000^2-600^2)\\ \\mathrm m^2=640\\,000\\ \\mathrm m^2</span><p>and</p><span class=\"fl-display\">(800^2-0^2)\\ \\mathrm m^2=640\\,000\\ \\mathrm m^2</span><p>The event did not move physically when frames changed; only its coordinate description changed.</p>",
+    "heading": "Worked Example 2 - Coordinates from tilted axes",
+    "kind": "example"
+   },
+   {
+    "body": "<p>A rigid-looking object at one instant becomes a world-tube when its entire history is represented. A flashing sign is a patterned set of emission events in that tube. Different inertial frames slice the tube with different simultaneity planes, explaining length contraction without requiring a moving material to experience a local squeeze. Similarly, a particle that exists for a finite lifetime occupies a finite worldline segment. Its proper lifetime is a geometric measure along that segment.</p><p>This viewpoint changes the question from \"Which snapshot is real?\" to \"What invariant spacetime pattern do the different snapshots cut?\" The complete pattern does not privilege a frame, but particular measurements still require an operational slicing rule.</p>",
+    "heading": "Objects as spacetime patterns"
+   },
+   {
+    "body": "<p>A line on a <i>ct</i>-versus-<i>x</i> diagram becomes less steep while remaining inside the light cone. Is the object slowing down or speeding up?</p>",
+    "heading": "Concept check 1",
+    "kind": "check",
+    "answer": "<p><b>Answer.</b> It is speeding up because the slope is <i>c/u</i>. Less steep means larger <i>|u|</i>. A graph with <i>x</i> vertical and <i>t</i> horizontal would reverse this visual intuition, so axes must always be read first.</p>"
+   }
+  ]
+ },
+ {
+  "id": "2",
+  "title": "Space-time intervals",
+  "page": 7,
+  "groups": [
+   {
+    "body": "<p>Ordinary rotations preserve squared distance. Lorentz boosts preserve the squared spacetime interval between events <i>A</i> and <i>B</i>:</p><span class=\"fl-display\">\\Delta s^2=c^2\\Delta t^2-\\Delta x^2-\\Delta y^2-\\Delta z^2</span><p>Writing differences is essential. The norm of a coordinate position relative to an arbitrarily chosen origin is less physically general than the separation of two actual events. Translations change each event's coordinates but cancel from the differences.</p><p>For a boost along <i>x</i>,</p><span class=\"fl-display\">c\\Delta t'=\\gamma(c\\Delta t-\\beta\\Delta x),\\quad \\Delta x'=\\gamma(\\Delta x-\\beta c\\Delta t)</span><p>Then</p><span class=\"fl-display\">c^2(\\Delta t')^2-(\\Delta x')^2=\\gamma^2[(c\\Delta t-\\beta\\Delta x)^2-(\\Delta x-\\beta c\\Delta t)^2]=\\gamma^2(1-\\beta^2)(c^2\\Delta t^2-\\Delta x^2)=c^2\\Delta t^2-\\Delta x^2</span><p>Since <i>Δ y'=Δ y</i> and <i>Δ z'=Δ z</i>, the full interval is invariant.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/1-17T-08-16.webp\" alt=\"space x · time ct · Hyperbolas replace circles for constant time-like interval\"></button><figcaption>A Lorentz boost changes coordinate projections while preserving the signed spacetime interval between events.</figcaption></figure>",
+    "heading": "From Euclidean distance to Minkowski interval"
+   },
+   {
+    "body": "<p>The combination <i>cΔ t</i> is a time interval expressed as a distance. One second corresponds to <i>299 792 458 m</i>, and one meter of light-travel time is approximately <i>3.34 ns</i>. In <b>natural units</b>, set <i>c=1</i> after measuring time and distance compatibly:</p><span class=\"fl-display\">\\Delta s^2=\\Delta t^2-\\Delta x^2-\\Delta y^2-\\Delta z^2\\quad(c=1)</span><p>Natural units simplify structure but do not excuse dimensional confusion. To restore <i>c</i>, inspect dimensions. A term <i>1-v<sup>2</sup></i> must become <i>1-v<sup>2</sup>/c<sup>2</sup></i>; an energy-momentum relation <i>E<sup>2</sup>=p<sup>2</sup>+m<sup>2</sup></i> becomes</p><span class=\"fl-display\">E^2=p^2c^2+m^2c^4</span><p>The constants are conversion factors between conventional units, not optional physical corrections.</p>",
+    "heading": "Matching units and natural units"
+   },
+   {
+    "body": "<p>With the adopted signature:</p><ul><li><b>Timelike:</b> <i>Δ s<sup>2</sup>&gt;0</i>, or <i>c|Δ t|&gt;|Δ</i><b><i>x</i></b><i>|</i>. A subluminal object can travel between the events. There is a frame in which they occur at the same place.</li><li><b>Spacelike:</b> <i>Δ s<sup>2</sup>&lt;0</i>, or <i>c|Δ t|&lt;|Δ</i><b><i>x</i></b><i>|</i>. No causal signal traveling at or below <i>c</i> can connect them. There is a frame in which they are simultaneous.</li><li><b>Null or lightlike:</b> <i>Δ s<sup>2</sup>=0</i>. A vacuum light ray can connect them. No inertial frame makes two distinct null events coincide spatially or temporally.</li></ul><p>These classes are invariant because the interval is invariant. A boost can change magnitudes and sometimes signs of coordinate differences, but it cannot turn a timelike separation into a spacelike one.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/1-17T-09-17.webp\" alt=\"future · elsewhere · Light rays form the causal boundary\"></button><figcaption>Null rays bound the timelike interior from the spacelike exterior and keep the same 45 degrees lines under boosts.</figcaption></figure>",
+    "heading": "Three interval classes"
+   },
+   {
+    "body": "<p>Events have <i>Δ t=5.00 μs</i>, <i>Δ x=1200 m</i>, and no transverse separation. Since</p><span class=\"fl-display\">c\\Delta t=(3.00\\times10^8)(5.00\\times10^{-6})=1500\\ \\mathrm m</span><span class=\"fl-display\">\\Delta s^2=(1500)^2-(1200)^2=8.10\\times10^5\\ \\mathrm m^2&gt;0</span><p>The pair is timelike. Its proper-time separation is</p><span class=\"fl-display\">\\Delta\\tau=\\frac{\\sqrt{\\Delta s^2}}c\\approx\\frac{900\\ \\mathrm m}{3.00\\times10^8\\ \\mathrm{m\\,s^{-1}}}=3.00\\ \\mu\\mathrm s</span><p>The coordinate speed of the frame in which the events share a place is</p><span class=\"fl-display\">V=\\frac{\\Delta x}{\\Delta t}=0.800c</span><p>All results cohere: a subluminal frame exists and measures the invariant proper time between the events.</p>",
+    "heading": "Worked Example 3 - Classifying a pair",
+    "kind": "example"
+   },
+   {
+    "body": "<p>For events on one clock's worldline,</p><span class=\"fl-display\">c^2d\\tau^2=c^2dt^2-|d\\mathbf x|^2=c^2dt^2\\left(1-\\frac{v^2}{c^2}\\right)</span><p>Thus</p><span class=\"fl-display\">d\\tau=dt\\sqrt{1-\\frac{v^2}{c^2}}</span><p>Proper time is not \"the time in whichever frame we like.\" It is the reading difference of a clock physically present at both events. For a curved worldline, integrate segment by segment. The invariant interval between endpoints equals the proper time only for the inertial straight path connecting them; a clock on a different path has its own integral.</p>",
+    "heading": "Proper time for timelike intervals"
+   },
+   {
+    "body": "<p>In a laboratory, a probe travels for <i>4.00 h</i> at <i>0.60c</i> and then <i>3.00 h</i> at <i>0.80c</i>. Neglect the short acceleration.</p><span class=\"fl-display\">\\Delta\\tau_1=4.00(0.80)=3.20\\ \\mathrm h</span><span class=\"fl-display\">\\Delta\\tau_2=3.00(0.60)=1.80\\ \\mathrm h</span><p>The clock records <i>5.00 h</i> while the laboratory records <i>7.00 h</i>. It would be wrong to form one endpoint interval if the worldline bends and then call its square root the probe time; the integral follows the actual path.</p>",
+    "heading": "Worked Example 4 - A piecewise worldline",
+    "kind": "example"
+   },
+   {
+    "body": "<p>For a spacelike pair, define the invariant proper distance</p><span class=\"fl-display\">\\Delta\\ell=\\sqrt{-\\Delta s^2}</span><p>It equals the spatial separation in the frame where the two events are simultaneous. Setting <i>Δ t'=0</i> in</p><span class=\"fl-display\">\\Delta t'=\\gamma\\left(\\Delta t-\\frac{V\\Delta x}{c^2}\\right)</span><p>gives</p><span class=\"fl-display\">V=\\frac{c^2\\Delta t}{\\Delta x}</span><p>The condition <i>|V|&lt;c</i> is exactly the spacelike condition <i>|cΔ t|&lt;|Δ x|</i>.</p>",
+    "heading": "Proper distance for spacelike intervals"
+   },
+   {
+    "body": "<p>Two events have <i>Δ x=1000 m</i> and <i>Δ t=2.00 μs</i>, so <i>cΔ t=600 m</i>. The interval is</p><span class=\"fl-display\">\\Delta s^2=600^2-1000^2=-6.40\\times10^5\\ \\mathrm m^2</span><p>The invariant proper distance is <i>800 m</i>. The simultaneous-frame speed is</p><span class=\"fl-display\">V=\\frac{c(600\\ \\mathrm m)}{1000\\ \\mathrm m}=0.600c</span><p>Transforming,</p><span class=\"fl-display\">\\Delta x'=1.25(1000-0.60\\times600)\\ \\mathrm m=800\\ \\mathrm m</span><p>while <i>Δ t'=0</i>. The numerical match verifies the geometric interpretation.</p>",
+    "heading": "Worked Example 5 - The simultaneous frame",
+    "kind": "example"
+   },
+   {
+    "body": "<p>If a light signal connects two events, <i>c<sup>2</sup>Δ t<sup>2</sup>=Δ</i><b><i>x</i></b><i><sup>2</sup></i>, so <i>Δ s<sup>2</sup>=0</i>. Because the interval remains zero after any Lorentz boost,</p><span class=\"fl-display\">c^2(\\Delta t')^2=|\\Delta \\mathbf x'|^2</span><p>Therefore every inertial frame measures the signal speed as <i>c</i>. Interval invariance and invariant light speed are two views of the same null-cone structure.</p><p>A null interval does not mean the two events are identical. It means their separation vector has zero Minkowski norm. Nonzero null vectors are possible because the time contribution cancels the spatial contribution; this never occurs in a positive-definite Euclidean metric.</p>",
+    "heading": "Null separation and invariant light speed"
+   },
+   {
+    "body": "<p>Can a timelike pair be simultaneous in any inertial frame?</p>",
+    "heading": "Concept check 2",
+    "kind": "check",
+    "answer": "<p><b>Answer.</b> No. The required speed <i>V=c<sup>2</sup>Δ t/Δ x</i> would have magnitude greater than <i>c</i> for a timelike pair. A timelike pair instead has a frame in which the events occur at the same place.</p>"
+   }
+  ]
+ },
+ {
+  "id": "3",
+  "title": "Past, present, and future",
+  "page": 12,
+  "groups": [
+   {
+    "body": "<p>Choose an event <i>O</i>. Its future light cone contains future-directed null rays and encloses events reachable from <i>O</i> by signals slower than or equal to light. Its past light cone contains events capable of influencing <i>O</i>. Events outside both cones are spacelike separated from <i>O</i>.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/1-17T-12-20.webp\" alt=\"time-like · can be causal · space-like · no signal link · space-like · no signal link · Interval sign separates causal and noncausal event pairs\"></button><figcaption>Past and future cones contain possible causes and effects; the spacelike exterior has frame-dependent time order.</figcaption></figure><p>The terms <b>causal future</b> and <b>causal past</b> are stronger than coordinate labels. If event <i>A</i> is timelike or null before event <i>B</i> in one proper orthochronous inertial frame, every such frame preserves that order. Lorentz boosts do not exchange future and past cones. A frame may relabel distant spacelike events, but it cannot make an effect precede its timelike cause.</p><p>The spacelike exterior is different. No allowed signal can connect <i>A</i> and <i>B</i>, and some frames assign <i>Δ t'&gt;0</i>, another assigns <i>Δ t'=0</i>, and others assign <i>Δ t'&lt;0</i>. This order reversal is not a causal paradox precisely because neither event can influence the other within relativity.</p>",
+    "heading": "Causal regions around an event"
+   },
+   {
+    "body": "<p>Let event <i>B</i> occur <i>1.00 μs</i> after event <i>A</i> and <i>600 m</i> to the right in frame <i>S</i>. Here <i>cΔ t=300 m</i>, so the pair is spacelike. A frame moving at <i>V=0.80c</i> gives</p><span class=\"fl-display\">\\Delta t'=\\gamma_V\\left(\\Delta t-\\frac{V\\Delta x}{c^2}\\right)</span><p>Since <i>Δ x/c=2.00 μs</i>,</p><span class=\"fl-display\">\\Delta t'=\\frac53[1.00-0.80(2.00)]\\ \\mu\\mathrm s=-1.00\\ \\mu\\mathrm s</span><p>The order reverses. The simultaneous frame would have <i>V=0.50c</i>. Because a <i>600 m</i> influence in <i>1.00 μs</i> would require <i>2c</i>, the events cannot be cause and effect.</p>",
+    "heading": "Worked Example 6 - Reversing a spacelike order",
+    "kind": "example"
+   },
+   {
+    "body": "<p>\"What is happening on a star right now?\" requires a simultaneity convention. In a chosen inertial frame, synchronized clocks define a spatial hypersurface of constant <i>t</i>. Another moving frame uses a different hypersurface. Neither observer sees the distant present directly; light arriving now was emitted in the past light cone.</p><p>This does not make nearby current observations unknowable in a practical sense. At short distances the light delay and relativity-of-simultaneity offset may be negligible for the desired accuracy. It does mean that a universal present across spacelike distances is not an invariant physical layer.</p>",
+    "heading": "The distant present is frame-dependent"
+   },
+   {
+    "body": "<p>A star is <i>4.00 ly</i> away and momentarily at rest in Earth's frame. Light received on Earth at Earth year <i>10.0</i> was emitted at star year <i>6.0</i>, assuming synchronized Earth-frame clocks and negligible motion. Earth assigns the star event at year <i>10.0</i> as simultaneous with reception, but information about that event will not arrive until year <i>14.0</i>.</p><p>An observer moving at <i>0.60c</i> along the Earth-star direction uses a different simultaneity slice. For events separated by <i>Δ x=4.00 ly</i> at equal Earth time,</p><span class=\"fl-display\">\\Delta t'=-\\gamma\\frac{V\\Delta x}{c^2}=-1.25(0.60)(4.00)\\ \\mathrm{yr}=-3.00\\ \\mathrm{yr}</span><p>This is a coordinate comparison, not a change to what the telescope has already received.</p>",
+    "heading": "Worked Example 7 - Observation versus assigned present",
+    "kind": "example"
+   },
+   {
+    "body": "<p>Suppose a controllable signal could travel faster than <i>c</i>. Its emission and reception would be spacelike separated, so some inertial frame would see reception first. Order reversal alone is not yet a loop. But if the receiver could immediately return another superluminal signal under a rule that looks the same in its own frame, the reply can arrive before the original emission in the first frame. Then information could be used to prevent its own sending.</p><p>The contradiction arises from combining Lorentz symmetry, controllable faster-than-light influence, and ordinary causal response. It is not caused by spacelike order reversal for unrelated events. Quantum entanglement correlations do not provide a controllable superluminal message and therefore do not enable this construction.</p>",
+    "heading": "Superluminal signaling and causal loops"
+   },
+   {
+    "body": "<p>An explosion occurs <i>9.00×10<sup>11</sup> m</i> from a station. What is the earliest the station can respond to information from the explosion?</p><span class=\"fl-display\">\\Delta t_{\\min}=\\frac{\\Delta x}c\\approx\\frac{9.00\\times10^{11}}{3.00\\times10^8}=3.00\\times10^3\\ \\mathrm s=50.0\\ \\mathrm{min}</span><p>Any response claimed earlier is outside the explosion's future light cone unless some earlier cause or prearranged prediction supplied the information. Uncertainty in where the explosion occurred would broaden the arrival-time prediction, but it cannot move a causal signal outside the light cone.</p>",
+    "heading": "Worked Example 8 - Earliest possible influence",
+    "kind": "example"
+   },
+   {
+    "body": "<p>Two spacelike-separated alarms sound. Frame <i>S</i> says the left alarm sounds first, while <i>S'</i> says the right alarm sounds first. Must either clock be faulty?</p>",
+    "heading": "Concept check 3",
+    "kind": "check",
+    "answer": "<p><b>Answer.</b> No. The frames use different simultaneity conventions, and the alarms cannot be causally linked at subluminal speed. Each frame's coordinates transform consistently, while both agree on the alarm events and their spacelike interval.</p>"
+   },
+   {
+    "body": "<p>Before solving a signal problem, mark emissions and receptions and draw null lines. A received message must lie on or inside the sender event's future cone. A proposed massive trajectory must stay strictly inside. A simultaneity line may cross the spacelike exterior but should never be mistaken for a light signal.</p><p>In three spatial dimensions, a light ray from a point forms an expanding sphere at each later time; stacking those spheres creates a cone in spacetime. The familiar two-dimensional \"V\" is a slice. Causal classification depends on the full spatial separation</p><span class=\"fl-display\">\\Delta r=\\sqrt{\\Delta x^2+\\Delta y^2+\\Delta z^2}</span><p>not only the plotted component.</p>",
+    "heading": "Causal diagrams as error detectors"
+   }
+  ]
+ },
+ {
+  "id": "4",
+  "title": "More about four-vectors",
+  "page": 14,
+  "groups": [
+   {
+    "body": "<p>A four-vector is not simply a list containing four numbers. It is an object whose components transform by the Lorentz transformation. For a boost <i>V</i> along <i>x</i>, a contravariant four-vector <i>A<sup>μ</sup>=(A<sup>0</sup>,A<sup>1</sup>,A<sup>2</sup>,A<sup>3</sup>)</i> obeys</p><span class=\"fl-display\">\\begin{aligned}{A'}^0&amp;=\\gamma_V(A^0-\\beta_V A^1)\\\\{A'}^1&amp;=\\gamma_V(A^1-\\beta_V A^0)\\\\{A'}^2&amp;=A^2\\\\{A'}^3&amp;=A^3\\end{aligned}</span><p>Four-position <i>x<sup>μ</sup>=(ct,</i><b><i>x</i></b><i>)</i> is the defining example. Differences of four-position are also four-vectors. The tangent to a particle worldline with respect to invariant proper time is four-velocity:</p><span class=\"fl-display\">U^\\mu=\\frac{dx^\\mu}{d\\tau}=\\gamma_u(c,\\mathbf u)</span><p>Its norm is</p><span class=\"fl-display\">U^\\mu U_\\mu=\\gamma_u^2(c^2-u^2)=c^2</span><p>Multiplying by invariant mass gives four-momentum:</p><span class=\"fl-display\">p^\\mu=mU^\\mu=\\left(\\frac Ec,\\mathbf p\\right)</span><p>where <i>E=γ<sub>u</sub>mc<sup>2</sup></i> and <b><i>p</i></b><i>=γ<sub>u</sub>m</i><b><i>u</i></b>.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/1-17T-15-19.webp\" alt=\"x · ct · X · spatial component · time component · A four-vector transforms as one geometric object\"></button><figcaption>Four-momentum is tangent to a massive worldline; boosts change its components while preserving its mass-shell norm.</figcaption></figure>",
+    "heading": "What makes four entries a four-vector?"
+   },
+   {
+    "body": "<p>Let a particle move along <i>x</i> at velocity <i>u</i> in <i>S</i>. Let <i>S'</i> move at <i>+V</i>. Velocity addition gives</p><span class=\"fl-display\">u'=\\frac{u-V}{1-uV/c^2}</span><p>We first derive the transformed Lorentz factor rather than assuming energy is a four-vector. Squaring and subtracting from one,</p><span class=\"fl-display\">1-\\frac{(u')^2}{c^2}=1-\\frac{(u-V)^2/c^2}{(1-uV/c^2)^2}=\\frac{(1-uV/c^2)^2-(u-V)^2/c^2}{(1-uV/c^2)^2}=\\frac{(1-u^2/c^2)(1-V^2/c^2)}{(1-uV/c^2)^2}</span><p>For future-directed subluminal motion, the denominator is positive. Taking reciprocal square roots gives</p><span class=\"fl-display\">\\gamma_{u'}=\\gamma_V\\gamma_u\\left(1-\\frac{uV}{c^2}\\right)</span><p>Multiply by <i>mc<sup>2</sup></i>:</p><span class=\"fl-display\">\\begin{aligned}E'&amp;=\\gamma_{u'}mc^2\\\\&amp;=\\gamma_V(\\gamma_umc^2-V\\gamma_umu)\\\\&amp;=\\gamma_V(E-Vp_x)\\end{aligned}</span><p>The energy component transforms exactly like <i>ct</i>, with <i>E/c</i> in the time-like position.</p>",
+    "heading": "Explicit derivation of the energy transformation"
+   },
+   {
+    "body": "<p>Use <i>p'<sub>x</sub>=γ<sub>u'</sub>μ'</i>:</p><span class=\"fl-display\">\\begin{aligned}p'_x&amp;=\\gamma_V\\gamma_u\\left(1-\\frac{uV}{c^2}\\right)m\\frac{u-V}{1-uV/c^2}\\\\&amp;=\\gamma_V\\gamma_um(u-V)\\\\&amp;=\\gamma_V\\left(p_x-\\frac{VE}{c^2}\\right)\\end{aligned}</span><p>For general particle motion, the transverse velocity formula is</p><span class=\"fl-display\">u'_y=\\frac{u_y}{\\gamma_V(1-u_x V/c^2)}</span><p>The transformed particle Lorentz factor is</p><span class=\"fl-display\">\\gamma_{u'}=\\gamma_V\\gamma_u(1-u_xV/c^2)</span><p>Therefore</p><span class=\"fl-display\">p'_y=\\gamma_{u'}mu'_y=\\gamma_umu_y=p_y</span><p>and similarly <i>p'<sub>z</sub>=p<sub>z</sub></i>. The complete result is</p><span class=\"fl-display\">\\begin{aligned}E'&amp;=\\gamma_V(E-Vp_x)\\\\p'_x&amp;=\\gamma_V\\left(p_x-\\frac{VE}{c^2}\\right)\\\\p'_y&amp;=p_y\\\\p'_z&amp;=p_z\\end{aligned}</span><p>This derivation establishes, rather than merely announces, that energy and three-momentum form one four-vector.</p>",
+    "heading": "Explicit derivation of the momentum transformation"
+   },
+   {
+    "body": "<p>In <i>S</i>, a particle has <i>E=5.00 GeV</i>, <i>p<sub>x</sub>=3.00 GeV/c</i>, and <i>p<sub>y</sub>=2.00 GeV/c</i>. Let <i>S'</i> move at <i>0.60c</i>, so <i>γ<sub>V</sub>=1.25</i>.</p><span class=\"fl-display\">E'=1.25[5.00-0.60(3.00)]\\ \\mathrm{GeV}=4.00\\ \\mathrm{GeV}</span><span class=\"fl-display\">p'_x c=1.25[3.00-0.60(5.00)]\\ \\mathrm{GeV}=0</span><p>and <i>p'<sub>y</sub>=2.00 GeV/c</i>. The particle is not at rest in <i>S'</i>; only its longitudinal momentum vanishes.</p><p>The invariant rest energy is</p><span class=\"fl-display\">mc^2=\\sqrt{5.00^2-3.00^2-2.00^2}=\\sqrt{12.0}\\approx3.464\\ \\mathrm{GeV}</span><p>and in <i>S'</i>,</p><span class=\"fl-display\">\\sqrt{4.00^2-0^2-2.00^2}=\\sqrt{12.0}\\ \\mathrm{GeV}</span><p>The agreement checks every component and sign.</p>",
+    "heading": "Worked Example 9 - Transforming a massive particle",
+    "kind": "example"
+   },
+   {
+    "body": "<p>For a photon moving along <i>+x</i>, <i>p<sub>x</sub>=E/c</i>. The energy transformation becomes</p><span class=\"fl-display\">E'=\\gamma_VE(1-\\beta_V)=E\\sqrt{\\frac{1-\\beta_V}{1+\\beta_V}}</span><p>Since <i>E=hν</i>, the frequency transforms by the same factor. Chasing the photon produces a redshift. A photon moving along <i>-x</i> has <i>p<sub>x</sub>=-E/c</i>, producing the reciprocal blueshift.</p><p>The photon has zero invariant mass:</p><span class=\"fl-display\">p^\\mu p_\\mu=\\frac{E^2}{c^2}-p^2=0</span><p>Zero norm does not mean zero four-vector. A photon can carry nonzero energy and momentum, but no inertial boost reaches a rest frame because that would require <i>V=c</i>.</p>",
+    "heading": "Photon energy and the Doppler effect"
+   },
+   {
+    "body": "<p>A <i>500 nm</i> photon travels along <i>+x</i>. An observer moves along <i>+x</i> at <i>0.80c</i>. The frequency factor is</p><span class=\"fl-display\">\\sqrt{\\frac{1-0.80}{1+0.80}}=\\frac13</span><p>Thus <i>ν'=ν/3</i>. Since wavelength in vacuum is <i>c/ν</i>, the observer measures</p><span class=\"fl-display\">\\lambda'=3(500\\ \\mathrm{nm})=1500\\ \\mathrm{nm}</span><p>The result is a redshift because the observer moves in the propagation direction. Reversing the observer velocity gives a <i>3</i>-fold blueshift.</p>",
+    "heading": "Worked Example 10 - Photon Doppler shift",
+    "kind": "example"
+   },
+   {
+    "body": "<p>The spatial momentum <b><i>p</i></b> rotates normally when spatial axes rotate. Under a boost, it mixes with <i>E/c</i>. Energy is therefore not a Lorentz scalar even though it is a scalar under ordinary spatial rotations. The words \"scalar\" and \"vector\" must name the transformation group: three-scalar, three-vector, Lorentz scalar, or four-vector.</p><p>Four-acceleration <i>A<sup>μ</sup>=dU<sup>μ</sup>/dτ</i> is another four-vector. Differentiating the fixed norm <i>U<sup>μ</sup> U<sub>μ</sub>=c<sup>2</sup></i> gives</p><span class=\"fl-display\">U^\\mu A_\\mu=0</span><p>Minkowski orthogonality does not imply a visually right Euclidean angle. In the momentary rest frame, <i>U<sup>μ</sup>=(c,</i><b><i>0</i></b><i>)</i>, so <i>A<sup>0</sup>=0</i> and the four-acceleration is purely spatial there.</p>",
+    "heading": "Four-vector versus three-vector geometry"
+   },
+   {
+    "body": "<p>If a boost makes <i>p'<sub>x</sub>=0</i>, has it necessarily reached the particle rest frame?</p>",
+    "heading": "Concept check 4",
+    "kind": "check",
+    "answer": "<p><b>Answer.</b> No. Transverse momentum may remain, as Worked Example 9 shows. A rest frame requires all three spatial momentum components to vanish.</p>"
+   }
+  ]
+ },
+ {
+  "id": "5",
+  "title": "Four-vector algebra",
+  "page": 19,
+  "groups": [
+   {
+    "body": "<p>Use Greek indices <i>μ,ν∈{0,1,2,3}</i> for spacetime components and Latin indices <i>i,j∈{1,2,3}</i> for spatial components. A contravariant vector is</p><span class=\"fl-display\">A^\\mu=(A^0,A^1,A^2,A^3)</span><p>For the <i>(+,-,-,-)</i> signature, the metric matrix is</p><span class=\"fl-display\">g_{\\mu\\nu}=\\begin{pmatrix}1&amp;0&amp;0&amp;0\\\\0&amp;-1&amp;0&amp;0\\\\0&amp;0&amp;-1&amp;0\\\\0&amp;0&amp;0&amp;-1\\end{pmatrix}</span><p>Lowering an index means</p><span class=\"fl-display\">A_\\mu=g_{\\mu\\nu}A^\\nu</span><p>so</p><span class=\"fl-display\">A_\\mu=(A^0,-A^1,-A^2,-A^3)</span><p>Upper and lower components are not two different physical vectors. They are two component forms linked by the metric. With the opposite metric signature, all signs reverse systematically.</p>",
+    "heading": "Components, indices, and the metric"
+   },
+   {
+    "body": "<p>Four-vectors add component by component:</p><span class=\"fl-display\">(A+B)^\\mu=A^\\mu+B^\\mu</span><p>An equation <i>A<sup>μ</sup>=B<sup>μ</sup></i> means four component equations in any chosen frame. Because Lorentz transformations are linear, if the equation holds in one inertial frame it holds after applying the same transformation to both sides.</p><p>This is why energy conservation and momentum conservation belong together:</p><span class=\"fl-display\">\\sum_{\\mathrm{in}}p^\\mu=\\sum_{\\mathrm{out}}p^\\mu</span><p>Its time component is energy conservation, and its three spatial components are momentum conservation. Conserving only three-momentum without energy would be like asserting equality of only selected components of an ordinary vector: a boost would mix an omitted component back in.</p>",
+    "heading": "Addition and equality"
+   },
+   {
+    "body": "<p>A parent at rest has mass <i>5.00 GeV/c<sup>2</sup></i> and decays into two products. In the parent rest frame suppose one daughter has</p><span class=\"fl-display\">p_1^\\mu=(3.00,2.00,0,0)\\ \\mathrm{GeV}/c</span><p>Four-momentum conservation requires</p><span class=\"fl-display\">p_2^\\mu=(5.00,\\mathbf0)-(3.00,2.00,0,0)=(2.00,-2.00,0,0)\\ \\mathrm{GeV}/c</span><p>The second vector has zero norm because <i>2.00<sup>2</sup>-2.00<sup>2</sup>=0</i>, so it can describe a photon. The first daughter's norm is <i>3.00<sup>2</sup>-2.00<sup>2</sup>=5.00</i>, giving mass <i>√(5) GeV/c<sup>2</sup></i>. Energy and vector momentum both balance.</p>",
+    "heading": "Worked Example 11 - Component conservation",
+    "kind": "example"
+   },
+   {
+    "body": "<p>The invariant scalar product of four-vectors <i>A<sup>μ</sup></i> and <i>B<sup>μ</sup></i> is</p><span class=\"fl-display\">A\\cdot B=g_{\\mu\\nu}A^\\mu B^\\nu=A^0B^0-A^1B^1-A^2B^2-A^3B^3</span><p>In compact Einstein notation, a repeated upper-lower index is summed:</p><span class=\"fl-display\">A\\cdot B=A^\\mu B_\\mu</span><p>The squared norm is <i>A<sup>2</sup>=A· A</i>. Unlike a Euclidean length squared, it can be positive, negative, or zero for a nonzero vector.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/1-17T-22-18.webp\" alt=\"space · time · A · B · A · B · frame invariant · The Minkowski scalar product is preserved by Lorentz transformations\"></button><figcaption>The Minkowski dot product adds time components and subtracts aligned spatial components to form a Lorentz scalar.</figcaption></figure>",
+    "heading": "Minkowski scalar product"
+   },
+   {
+    "body": "<p>Consider only <i>0</i> and <i>1</i> components under an <i>x</i>-boost:</p><span class=\"fl-display\">{A'}^0=\\gamma(A^0-\\beta A^1),\\quad {A'}^1=\\gamma(A^1-\\beta A^0)</span><p>and similarly for <i>B</i>. Then</p><span class=\"fl-display\">\\begin{aligned}&amp;{A'}^0{B'}^0-{A'}^1{B'}^1\\\\&amp;=\\gamma^2[(A^0-\\beta A^1)(B^0-\\beta B^1)\\\\&amp;\\qquad-(A^1-\\beta A^0)(B^1-\\beta B^0)]\\\\&amp;=\\gamma^2(1-\\beta^2)(A^0B^0-A^1B^1)\\\\&amp;=A^0B^0-A^1B^1\\end{aligned}</span><p>The transverse contributions are unchanged, so the full scalar product is invariant. This component algebra is the operational heart of four-vector methods.</p>",
+    "heading": "Explicit invariance of a dot product"
+   },
+   {
+    "body": "<p>Let</p><span class=\"fl-display\">A^\\mu=(5,3,0,0),\\quad B^\\mu=(4,1,2,0)</span><p>Their scalar product is</p><span class=\"fl-display\">A\\cdot B=5(4)-3(1)-0(2)=17</span><p>Boost at <i>β=0.60</i>, <i>γ=1.25</i>:</p><span class=\"fl-display\">A'=(4.00,0,0,0)</span><span class=\"fl-display\">B'=(4.25,-1.75,2,0)</span><p>Then</p><span class=\"fl-display\">A'\\cdot B'=4.00(4.25)-0(-1.75)-0(2)=17</span><p>The equal scalar is a stronger check than comparing individual components, which plainly changed.</p>",
+    "heading": "Worked Example 12 - A scalar-product check",
+    "kind": "example"
+   },
+   {
+    "body": "<p>For one particle,</p><span class=\"fl-display\">p^\\mu p_\\mu=\\frac{E^2}{c^2}-\\mathbf p^2=m^2c^2</span><p>Multiplying by <i>c<sup>2</sup></i> yields</p><span class=\"fl-display\">E^2=p^2c^2+m^2c^4</span><p>A massive particle has future-directed timelike four-momentum. A photon has future-directed null four-momentum. A proposed isolated physical state with <i>E&lt;|</i><b><i>p</i></b><i>|c</i> would have spacelike total four-momentum and signals missing information, wrong units, measurement error, or an incompletely defined subsystem.</p><p>The set of allowed four-momenta for a fixed mass forms a mass shell in energy-momentum space. Boosts move a particle to another point on the same shell. Interactions can move energy among particles, but each stable outgoing particle still lies on its own mass shell.</p>",
+    "heading": "Four-momentum norm and mass shell"
+   },
+   {
+    "body": "<p>A particle has <i>E=13.0 GeV</i> and <i>p=12.0 GeV/c</i>. Then</p><span class=\"fl-display\">mc^2=\\sqrt{13.0^2-12.0^2}\\ \\mathrm{GeV}=5.00\\ \\mathrm{GeV}</span><p>Its speed is</p><span class=\"fl-display\">\\beta=\\frac{pc}E=\\frac{12}{13}\\approx0.923</span><p>Its Lorentz factor is <i>E/(mc<sup>2</sup>)=13/5=2.60</i>, and</p><span class=\"fl-display\">\\sqrt{1-\\gamma^{-2}}\\approx0.923</span><p>confirms the speed.</p>",
+    "heading": "Worked Example 13 - Inferring mass and speed",
+    "kind": "example"
+   },
+   {
+    "body": "<p>For a system,</p><span class=\"fl-display\">P^\\mu_{\\mathrm{tot}}=\\sum_i p_i^\\mu=\\left(\\frac{E_{\\mathrm{tot}}}c,\\mathbf P_{\\mathrm{tot}}\\right)</span><p>Its invariant mass is</p><span class=\"fl-display\">M^2c^4=E_{\\mathrm{tot}}^2-\\mathbf P_{\\mathrm{tot}}^2c^2</span><p>One must sum four-vectors first and then take the norm. Summing individual masses generally fails because relative kinetic energy, binding energy, fields, and momentum cancellation affect the system norm.</p>",
+    "heading": "System four-momentum and invariant mass"
+   },
+   {
+    "body": "<p>Two photons each have energy <i>2.00 MeV</i>.</p><p>If they move in opposite directions, total momentum is zero and total energy is <i>4.00 MeV</i>. Thus</p><span class=\"fl-display\">M=\\frac{4.00\\ \\mathrm{MeV}}{c^2}</span><p>If they move in the same direction, total momentum magnitude is <i>4.00 MeV/c</i>, giving</p><span class=\"fl-display\">M^2c^4=(4.00)^2-(4.00)^2=0</span><p>Individually massless photons can therefore form either a massive or a null system depending on their relative directions. For general angle <i>θ</i>,</p><span class=\"fl-display\">M^2c^4=2E_1E_2(1-\\cos\\theta)</span>",
+    "heading": "Worked Example 14 - Two photons as a massive system",
+    "kind": "example"
+   },
+   {
+    "body": "<p>Scalar products make threshold and scattering calculations compact. If <i>P<sup>μ</sup>=p<sub>1</sub><sup>μ</sup>+p<sub>2</sub><sup>μ</sup></i>, then</p><span class=\"fl-display\">P^2=p_1^2+p_2^2+2p_1\\cdot p_2</span><p>Each one-particle norm supplies its mass, while the cross term captures relative energy and direction. In a fixed-target experiment with projectile energy <i>E<sub>b</sub></i> and equal target mass <i>m</i>, the system invariant in mass-squared units is</p><span class=\"fl-display\">M_{\\mathrm{sys}}^2=2m^2+\\frac{2mE_b}{c^2}</span><p>Equivalently, in energy-squared units,</p><span class=\"fl-display\">E_{\\mathrm{CM}}^2=2m^2c^4+2mc^2E_b</span><p>The two forms are identical after multiplying the first by <i>c<sup>4</sup></i>. Stating the convention prevents a common dimensional mistake.</p>",
+    "heading": "Scalar products in collision kinematics"
+   },
+   {
+    "body": "<p>A <i>10.0 GeV</i> proton strikes a proton at rest. Using <i>m<sub>p</sub>c<sup>2</sup>=0.938 GeV</i>,</p><span class=\"fl-display\">E_{\\mathrm{CM}}=\\sqrt{2(0.938)^2+2(0.938)(10.0)}\\ \\mathrm{GeV}\\approx4.53\\ \\mathrm{GeV}</span><p>The center-of-momentum energy is much less than the laboratory total <i>10.938 GeV</i> because the system carries forward momentum. The invariant calculation already includes that recoil requirement.</p>",
+    "heading": "Worked Example 15 - Fixed-target invariant",
+    "kind": "example"
+   },
+   {
+    "body": "<p><b>Conserved</b> means unchanged between initial and final states of a closed process. <b>Invariant</b> means unchanged when the same object is described in another inertial frame. Total energy is conserved for an isolated collision but not invariant. A particle's invariant mass is invariant but need not be a conserved sum across a reaction, because rest energy can become kinetic or internal energy.</p><p>Four-momentum conservation requires a complete system. Electromagnetic fields carry energy and momentum; radiation can escape; a support can take recoil. If particles alone appear not to conserve four-momentum, inspect the boundary before revising the law.</p>",
+    "heading": "Conservation, invariance, and subsystems"
+   },
+   {
+    "body": "<p>An initial state in its center-of-momentum frame has</p><span class=\"fl-display\">P_{\\mathrm{in}}^\\mu=(10.0,\\mathbf 0)\\ \\mathrm{GeV}/c</span><p>Detected products sum to</p><span class=\"fl-display\">P_{\\mathrm{vis}}^\\mu=(7.00,3.00,0,0)\\ \\mathrm{GeV}/c</span><p>The missing four-momentum is</p><span class=\"fl-display\">P_{\\mathrm{miss}}^\\mu=P_{\\mathrm{in}}^\\mu-P_{\\mathrm{vis}}^\\mu=(3.00,-3.00,0,0)\\ \\mathrm{GeV}/c</span><p>Its norm is zero, consistent with one photon moving in the <i>-x</i> direction. This does not prove the missing object is a photon: multiple collinear massless particles or measurement loss could mimic it. Repeated events and detector controls are required.</p>",
+    "heading": "Worked Example 16 - Missing four-momentum",
+    "kind": "example"
+   },
+   {
+    "body": "<p>For a timelike unit four-velocity <i>U<sup>μ</sup>/c</i>, the energy measured by an observer with four-velocity <i>W<sup>μ</sup></i> can be written</p><span class=\"fl-display\">E_{\\mathrm{observed}}=p^\\mu W_\\mu</span><p>The sign is positive with the chosen signature and future-directed vectors. In the observer rest frame, <i>W<sup>μ</sup>=(c,</i><b><i>0</i></b><i>)</i>, giving <i>p· W=E</i>. This formula shows that energy is a scalar product of the particle four-momentum with a specified observer four-velocity. Energy is frame-dependent because the observer vector is part of the question.</p><p>Spatial momentum relative to that observer is the portion of <i>p<sup>μ</sup></i> orthogonal to <i>W<sup>μ</sup></i>. This modern geometric statement generalizes \"time component versus space components\" without choosing global coordinates first.</p>",
+    "heading": "Orthogonality and projection"
+   },
+   {
+    "body": "<p>A particle of mass <i>m</i> is at rest in <i>S</i>, so <i>p<sup>μ</sup>=(mc,</i><b><i>0</i></b><i>)</i>. An observer moves at <i>0.60c</i> along <i>+x</i>, with</p><span class=\"fl-display\">W^\\mu=\\gamma(c,0.60c,0,0)=(1.25c,0.75c,0,0)</span><p>Then</p><span class=\"fl-display\">p\\cdot W=(mc)(1.25c)=1.25mc^2</span><p>The moving observer measures energy <i>1.25mc<sup>2</sup></i>, exactly as expected for a particle moving at <i>0.60c</i> relative to that observer. The scalar product is invariant, but it includes two physical vectors; changing the observer changes <i>W<sup>μ</sup></i> and thus changes the measured energy.</p>",
+    "heading": "Worked Example 17 - Observer-measured energy",
+    "kind": "example"
+   },
+   {
+    "body": "<p>If <i>A<sup>2</sup>=0</i>, must <i>A<sup>μ</sup></i> be the zero vector?</p>",
+    "heading": "Concept check 5",
+    "kind": "check",
+    "answer": "<p><b>Answer.</b> No. A nonzero null vector has equal time-component magnitude and spatial magnitude. Photon four-momentum is the central example. Positive-definite Euclidean intuition does not apply.</p>"
+   }
+  ]
+ },
+ {
+  "id": "deeper",
+  "title": "Further derivations and applications",
+  "page": 27,
+  "groups": [
+   {
+    "heading": "Extended applications and synthesis",
+    "kind": "part",
+    "body": ""
+   },
+   {
+    "body": "<p>For one-dimensional motion,</p><span class=\"fl-display\">U^\\mu=c(\\cosh\\eta,\\sinh\\eta,0,0)</span><p>and</p><span class=\"fl-display\">p^\\mu=mc(\\cosh\\eta,\\sinh\\eta,0,0)</span><p>The energy and momentum are</p><span class=\"fl-display\">E=mc^2\\cosh\\eta,\\quad p_x=mc\\sinh\\eta</span><p>The invariant follows immediately from the hyperbolic identity. A boost subtracts its rapidity from the particle rapidity, explaining why the same matrix transforms positions, velocities through their tangents, and four-momenta.</p>",
+    "heading": "Rapidity and four-vector components"
+   },
+   {
+    "body": "<p>One spacecraft moves at <i>0.60c</i> relative to Earth, for which</p><span class=\"fl-display\">\\eta_1=\\operatorname{artanh}(0.60)\\approx0.693</span><p>A probe moves at <i>0.60c</i> forward relative to the craft, with the same rapidity. Earth assigns total rapidity <i>1.386</i>, so</p><span class=\"fl-display\">\\beta_{\\mathrm{total}}\\approx\\tanh(1.386)\\approx0.882</span><p>Direct velocity addition gives</p><span class=\"fl-display\">\\frac{0.60+0.60}{1+0.36}\\approx0.882</span><p>confirming the result. Adding ordinary velocities would incorrectly give <i>1.20c</i>.</p>",
+    "heading": "Worked Example 18 - Adding rapidities",
+    "kind": "example"
+   },
+   {
+    "body": "<p>At a decay vertex, four-momentum conservation means the incoming arrow equals the vector sum of outgoing arrows in energy-momentum space. The spacetime worldlines and momentum arrows occupy different mathematical spaces, but they are linked: momentum is tangent to a free massive worldline, while an interaction changes that tangent.</p><p>For a two-body decay of a parent of mass <i>M</i> at rest, the daughter momenta are equal and opposite. Dot-product algebra yields</p><span class=\"fl-display\">E_1=\\frac{M^2+m_1^2-m_2^2}{2M}c^2,\\quad E_2=\\frac{M^2+m_2^2-m_1^2}{2M}c^2</span><p>These expressions assume masses are all written in the same units. They reveal that unequal daughter masses produce unequal energies even though momentum magnitudes match.</p>",
+    "heading": "Decay geometry"
+   },
+   {
+    "body": "<p>Let <i>M=5.00 GeV/c<sup>2</sup></i>, <i>m<sub>1</sub>=3.00 GeV/c<sup>2</sup></i>, and <i>m<sub>2</sub>=1.00 GeV/c<sup>2</sup></i>. In natural units,</p><span class=\"fl-display\">E_1=\\frac{25+9-1}{10}=3.30\\ \\mathrm{GeV}</span><span class=\"fl-display\">E_2=\\frac{25+1-9}{10}=1.70\\ \\mathrm{GeV}</span><p>The common momentum magnitude is</p><span class=\"fl-display\">pc=\\sqrt{E_1^2-m_1^2c^4}=\\sqrt{10.89-9.00}\\approx1.375\\ \\mathrm{GeV}</span><p>The energy sum is <i>5.00 GeV</i>, and momenta cancel, satisfying all four component equations.</p>",
+    "heading": "Worked Example 19 - Unequal-mass decay",
+    "kind": "example"
+   },
+   {
+    "body": "<p>In experimental work, four-vectors are reconstructed from detector measurements with uncertainty. The invariant mass calculated from a sum is nonlinear, so uncertainties in energy, momentum magnitude, and angle can correlate. A negative reconstructed <i>M<sup>2</sup></i> for a supposedly massive state does not establish a spacelike particle; it usually indicates resolution, missing products, background, or an ill-defined subsystem.</p><p>Frame invariance provides a calibration check but not immunity to bias. If every energy is scaled incorrectly while momentum is not, reconstructed norms shift. Analysts use control reactions, redundant detector subsystems, covariance matrices, and simulations to estimate such effects.</p>",
+    "heading": "Measurement uncertainty and invariant reconstruction"
+   },
+   {
+    "body": "<p>Two photons each have energy <i>1.00 GeV</i> and meet at angle <i>θ=60°</i>. Their invariant mass is</p><span class=\"fl-display\">M^2c^4=2(1.00)(1.00)(1-\\cos60^\\circ)=1.00\\ \\mathrm{GeV}^2</span><p>so <i>M=1.00 GeV/c<sup>2</sup></i>.</p><p>If the angle were mistakenly reconstructed as <i>55°</i>,</p><span class=\"fl-display\">Mc^2=\\sqrt{2[1-\\cos55^\\circ]}\\ \\mathrm{GeV}\\approx0.923\\ \\mathrm{GeV}</span><p>An angular bias of <i>5°</i> would shift the inferred mass by about <i>7.7%</i>, showing why detector geometry matters.</p>",
+    "heading": "Worked Example 20 - Sensitivity to opening angle",
+    "kind": "example"
+   },
+   {
+    "body": "<p>Spacetime coordinates are not labels pasted onto nature without a measurement procedure. An inertial observer can assign a distant event radar coordinates by sending a light pulse at proper time <i>τ<sub>-</sub></i>, receiving its echo at <i>τ<sub>+</sub></i>, and defining</p><span class=\"fl-display\">t_{\\mathrm{radar}}=\\frac{\\tau_++\\tau_-}2,\\quad r_{\\mathrm{radar}}=\\frac{c(\\tau_+-\\tau_-)}2</span><p>The average assigns time; half the round-trip light distance assigns range. For an inertial observer in flat spacetime, this procedure reproduces Einstein synchronization. Another moving observer has a different worldline, emission time, and return time, so a spacelike event receives different coordinates. The event itself and any intersection of physical worldlines remain common.</p><p>Radar coordinates also clarify why one-way speed measurements require synchronized separated clocks while round-trip speed measurements need only one clock. The invariant <i>c</i> is not based on assuming that every remote clock happens to agree; a synchronization convention is constructed so that the two directions are symmetric in an inertial frame, and Lorentz transformations connect consistent constructions.</p>",
+    "heading": "Operational coordinates by radar"
+   },
+   {
+    "body": "<p>An observer emits a pulse at <i>τ<sub>-</sub>=4.00 μs</i> and receives the reflection at <i>τ<sub>+</sub>=10.0 μs</i>. The assigned radar time is</p><span class=\"fl-display\">t_{\\mathrm{radar}}=7.00\\ \\mu\\mathrm s</span><p>and range is</p><span class=\"fl-display\">r_{\\mathrm{radar}}=\\frac{(3.00\\times10^8)(6.00\\times10^{-6})}2=900\\ \\mathrm m</span><p>The reflecting event is not observed at <i>7.00 μs</i>; the return is observed at <i>10.0 μs</i>. The earlier value is an inferred coordinate based on the two light legs.</p>",
+    "heading": "Worked Example 21 - Radar ranging",
+    "kind": "example"
+   },
+   {
+    "body": "<p>Events at fixed timelike interval from the origin satisfy</p><span class=\"fl-display\">(ct)^2-x^2=c^2\\tau^2</span><p>They lie on a hyperbola, not a Euclidean circle. Every event on the future branch can be reached by an inertial clock that departed the origin and accumulated the same proper time <i>τ</i>, though the coordinate time and position differ among those clocks.</p><p>Similarly, a fixed spacelike proper distance satisfies</p><span class=\"fl-display\">x^2-(ct)^2=\\ell^2</span><p>These hyperbolae provide calibration curves for a Minkowski diagram. Ordinary tick marks copied perpendicularly onto tilted axes would be wrong because the geometry is not Euclidean. The hyperbolae locate events whose primed coordinate equals a selected unit while preserving the light diagonals.</p>",
+    "heading": "Hyperbolae and clock calibration"
+   },
+   {
+    "body": "<p>Take <i>τ=3.00 μs</i>, so <i>cτ=900 m</i>. An event on the same hyperbola at <i>x=1200 m</i> must satisfy</p><span class=\"fl-display\">ct=\\sqrt{x^2+(c\\tau)^2}=\\sqrt{1200^2+900^2}=1500\\ \\mathrm m</span><p>Thus <i>t=5.00 μs</i>. The inertial speed joining the origin to the event is <i>x/t=0.80c</i>, and <i>t/γ=5.00/(5/3)=3.00 μs</i>, confirming the hyperbola's meaning.</p>",
+    "heading": "Worked Example 22 - One proper-time hyperbola",
+    "kind": "example"
+   },
+   {
+    "body": "<p>For two timelike-separated events <i>A</i> and <i>B</i>, the intersection of the future cone of <i>A</i> with the past cone of <i>B</i> is a <b>causal</b> <b>diamond</b>. It contains all events that can both be influenced by <i>A</i> and influence <i>B</i>. Any apparatus that begins at <i>A</i>, performs intermediate operations, and reports by <i>B</i> must keep those operations inside the diamond.</p><p>This construction is useful for distributed experiments. A laboratory may schedule measurements at spacelike separation, but neither station can condition its setting on the other's just-generated outcome until a light-speed or slower message arrives. Results can later be brought together inside the common causal future. Correlation discovered later does not imply a controllable signal crossed the spacelike gap.</p><p>The diamond also helps separate prediction from influence. A station can correctly predict an event outside its current future cone using earlier shared information; accuracy alone does not prove that information traveled from the predicted event backward or faster than light.</p>",
+    "heading": "Causal diamonds and finite experiments"
+   },
+   {
+    "body": "<p>An inertial observer with four-velocity <i>W<sup>μ</sup></i> calls two nearby events simultaneous when their separation <i>Δ x<sup>μ</sup></i> is Minkowski-orthogonal to the observer's time direction:</p><span class=\"fl-display\">W_\\mu\\Delta x^\\mu=0</span><p>In the observer rest frame <i>W<sup>μ</sup>=(c,</i><b><i>0</i></b><i>)</i>, this reduces to <i>c<sup>2</sup>Δ t=0</i>. In another coordinate frame where the observer moves at <b><i>V</i></b>,</p><span class=\"fl-display\">W^\\mu=\\gamma_V(c,\\mathbf V)</span><p>and the condition becomes</p><span class=\"fl-display\">c\\Delta t-\\frac{\\mathbf V\\cdot \\Delta \\mathbf x}c=0</span><p>or</p><span class=\"fl-display\">\\Delta t=\\frac{\\mathbf V\\cdot \\Delta \\mathbf x}{c^2}</span><p>This is the familiar tilted simultaneity plane expressed without restricting motion to one spatial direction.</p>",
+    "heading": "Relativity of simultaneity from a scalar equation"
+   },
+   {
+    "body": "<p>Some four-component objects arise naturally as gradients and are covectors. If <i>φ(x)</i> is a Lorentz scalar field, then</p><span class=\"fl-display\">\\partial_\\mu\\phi=\\left(\\frac1c\\frac{\\partial\\phi}{\\partial t},\\nabla\\phi\\right)</span><p>with sign details controlled by whether the index is upper or lower. Covectors transform with the inverse Lorentz matrix so that contraction with a four-vector remains scalar.</p><p>A plane wave has invariant phase</p><span class=\"fl-display\">\\Phi=k_\\mu x^\\mu=\\omega t-\\mathbf k\\cdot \\mathbf x</span><p>Thus the wave four-vector can be written</p><span class=\"fl-display\">k^\\mu=\\left(\\frac\\omega c,\\mathbf k\\right)</span><p>For a photon, <i>p<sup>μ</sup>=ℏ k<sup>μ</sup></i>, connecting spacetime phase geometry with energy and momentum through <i>E=ℏω</i> and <b><i>p</i></b><i>=ℏ</i><b><i>k</i></b>. Doppler shift and aberration are therefore different component changes of one wave four-vector.</p>",
+    "heading": "Covectors and invariant phase"
+   },
+   {
+    "body": "<p>A wave travels along <i>+x</i>, so <i>k=ω/c</i>. Under a boost <i>+V</i>,</p><span class=\"fl-display\">\\frac{\\omega'}c=\\gamma_V\\left(\\frac\\omega c-\\beta_V k\\right)=\\gamma_V\\frac\\omega c(1-\\beta_V)</span><p>Therefore</p><span class=\"fl-display\">\\omega'=\\omega\\sqrt{\\frac{1-\\beta_V}{1+\\beta_V}}</span><p>For <i>V=0.60c</i>, the factor is <i>1/2</i>. At any event,</p><span class=\"fl-display\">\\omega't'-k'x'=\\omega t-kx</span><p>so every observer assigns the same phase to the same wave crest even while disagreeing about frequency and wavelength.</p>",
+    "heading": "Worked Example 23 - Phase invariance and Doppler shift",
+    "kind": "example"
+   },
+   {
+    "body": "<p>For a physical system with future-directed timelike total four-momentum</p><span class=\"fl-display\">P^\\mu=\\left(\\frac Ec,\\mathbf P\\right)</span><p>choose a boost parallel to <b><i>P</i></b>. The longitudinal transformation is</p><span class=\"fl-display\">P'_\\parallel=\\gamma_V\\left(P-\\frac{VE}{c^2}\\right)</span><p>Setting <i>P'<sub>∥</sub>=0</i> gives</p><span class=\"fl-display\">\\mathbf V_{\\mathrm{CM}}=\\frac{c^2\\mathbf P}E</span><p>Because a timelike system satisfies <i>Pc&lt;E</i>, the speed is below <i>c</i>. In that frame, <i>P'<sup>μ</sup>=(Mc,</i><b><i>0</i></b><i>)</i>, so total energy is the invariant center-of-momentum energy <i>Mc<sup>2</sup></i>.</p><p>A null system, such as several perfectly parallel photons, satisfies <i>Pc=E</i>. The formula would require <i>V<sub>CM</sub>=c</i>, so no inertial center-of-momentum frame exists. Nonparallel photons usually form a timelike system and do have such a frame.</p>",
+    "heading": "Center-of-momentum frame from four-vector algebra"
+   },
+   {
+    "body": "<p>A system has total energy <i>E=10.0 GeV</i> and total momentum</p><span class=\"fl-display\">\\mathbf P=(3.00,4.00,0)\\ \\mathrm{GeV}/c</span><p>The momentum magnitude is <i>5.00 GeV/c</i>, so</p><span class=\"fl-display\">\\mathbf V_{\\mathrm{CM}}=\\frac{c^2\\mathbf P}E=(0.300,0.400,0)c</span><p>with magnitude <i>0.500c</i>. The system invariant mass is</p><span class=\"fl-display\">Mc^2=\\sqrt{10.0^2-5.00^2}\\ \\mathrm{GeV}\\approx8.66\\ \\mathrm{GeV}</span><p>The corresponding boost factor is <i>1/√(1-0.50<sup>2</sup>)=1.155</i>. Transforming along the momentum direction yields zero total spatial momentum and energy <i>8.66 GeV</i>, as required.</p>",
+    "heading": "Worked Example 24 - Finding a system rest frame",
+    "kind": "example"
+   },
+   {
+    "body": "<p>Long verbal arguments about which clock runs slowly or which particle \"really\" has more energy become fragile when several frames or products are involved. Four-vector algebra replaces them with a small set of rules: transform linearly, contract with the metric, and conserve complete system vectors. The method does not eliminate physical interpretation; it organizes it.</p><p>The algebra also exposes what must be specified. A scalar product needs two four-vectors. A system norm needs a boundary. An observer-measured energy needs an observer four-velocity. A proper time needs a worldline. When a problem statement omits one of these ingredients, the missing information cannot be repaired by manipulating symbols more vigorously.</p>",
+    "heading": "Why component algebra scales well"
+   },
+   {
+    "body": "<p>The <i>x</i>-boost can be written as <i>A'<sup>μ</sup>=Λ<sup>μ</sup><sub>ν</sub> A<sup>ν</sup></i>, with</p><span class=\"fl-display\">\\Lambda(V)=\\begin{pmatrix}\\gamma&amp;-\\gamma\\beta&amp;0&amp;0\\\\-\\gamma\\beta&amp;\\gamma&amp;0&amp;0\\\\0&amp;0&amp;1&amp;0\\\\0&amp;0&amp;0&amp;1\\end{pmatrix}</span><p>The metric-preservation statement is</p><span class=\"fl-display\">\\Lambda^{\\mathrm T}g\\Lambda=g</span><p>This one matrix equation guarantees preservation of every Minkowski scalar product. It is the Lorentz analogue of the Euclidean rotation condition <i>R<sup>T</sup>R=I</i>, with <i>g</i> replacing the identity matrix.</p><p>The inverse boost is obtained by reversing velocity:</p><span class=\"fl-display\">\\Lambda^{-1}(V)=\\Lambda(-V)</span><p>Multiplying the two matrices produces the identity because <i>γ<sup>2</sup>(1-β<sup>2</sup>)=1</i>. This provides a practical check on a transformation: applying <i>+V</i> and then <i>-V</i> must recover every component, not just the norm.</p><p>The boosts used here are <b>proper</b> and <b>orthochronous</b>. \"Proper\" means determinant <i>+1</i>, so spatial handedness is not reflected. \"Orthochronous\" means a future-directed timelike vector remains future-directed, so a positive-energy massive particle does not acquire negative time orientation under an ordinary inertial boost. Spatial parity and time reversal can also preserve the quadratic form, but they are discrete transformations and are not generated by smoothly changing an inertial velocity.</p>",
+    "heading": "Lorentz matrices and consistency tests"
+   },
+   {
+    "body": "<p>Start with</p><span class=\"fl-display\">A^\\mu=(10,6,2,0)</span><p>and boost at <i>β=0.60</i>, <i>γ=1.25</i>. Then</p><span class=\"fl-display\">{A'}^0=1.25(10-0.60\\times6)=8.00</span><span class=\"fl-display\">{A'}^1=1.25(6-0.60\\times10)=0</span><p>while <i>A'<sup>2</sup>=2</i>. Apply the inverse:</p><span class=\"fl-display\">A^0=1.25(8.00+0.60\\times0)=10.0</span><span class=\"fl-display\">A^1=1.25(0+0.60\\times8.00)=6.00</span><p>Both the original components and the norm</p><span class=\"fl-display\">A_\\mu A^\\mu=10^2-6^2-2^2=60</span><p>are recovered. Checking only the norm would not detect every possible component permutation, so inverse recovery and norm recovery complement one another.</p>",
+    "heading": "Worked Example 25 - Matrix inverse audit",
+    "kind": "example"
+   },
+   {
+    "body": "<p>Suppressing transverse coordinates in a diagram is a visualization choice, not a physical assumption. If two events differ by</p><span class=\"fl-display\">(c\\Delta t,\\Delta x,\\Delta y,\\Delta z)=(1300,600,800,0)\\ \\mathrm m</span><p>their spatial separation is <i>1000 m</i> and</p><span class=\"fl-display\">\\Delta s^2=1300^2-600^2-800^2=6.90\\times10^5\\ \\mathrm m^2</span><p>The pair is timelike, with proper time</p><span class=\"fl-display\">\\Delta\\tau=\\frac{\\sqrt{6.90\\times10^5}\\ \\mathrm m}c\\approx2.77\\ \\mu\\mathrm s</span><p>The same-place frame moves with velocity vector</p><span class=\"fl-display\">\\mathbf V=\\frac{\\Delta \\mathbf x}{\\Delta t}=c\\left(\\frac{600}{1300},\\frac{800}{1300},0\\right)</span><p>whose magnitude is <i>0.769c</i>. Using only the plotted <i>x</i>-component would incorrectly suggest <i>0.462c</i> and would fail to make the full spatial displacement vanish.</p><p>This example generalizes a recurring lesson: an invariant uses every relevant component. A two-dimensional sketch can guide reasoning, but the calculation must restore any suppressed directions before classification, conservation, or reconstruction.</p>",
+    "heading": "Three-dimensional interval practice"
+   },
+   {
+    "heading": "Problem-solving framework",
+    "kind": "part",
+    "body": ""
+   },
+   {
+    "body": "<ul><li>Name the two events physically.</li><li>Write <i>(cΔ t,Δ x,Δ y,Δ z)</i> in one frame and one unit system.</li><li>Calculate <i>Δ s<sup>2</sup></i> before transforming.</li><li>Use the sign to decide which special frame can exist.</li><li>Draw light lines and reject any proposed causal path outside them.</li><li>Transform only after the invariant classification is clear.</li><li>Check the result by recomputing the interval.</li></ul>",
+    "heading": "Event and causality problems"
+   },
+   {
+    "body": "<ul><li>Define the system boundary and reference frame.</li><li>Write every four-momentum with a consistent component order.</li><li>Check each on-shell relation <i>p<sub>i</sub><sup>2</sup>=m<sub>i</sub><sup>2</sup>c<sup>2</sup></i>.</li><li>Add energy components and momentum vectors, not momentum magnitudes.</li><li>Use the total norm to find center-of-momentum energy or system mass.</li><li>Apply four-vector conservation across the interaction.</li><li>Transform components with one declared boost sign convention.</li><li>Check units, invariant norms, limiting cases, and physical energy signs.</li></ul>",
+    "heading": "Four-momentum problems"
+   },
+   {
+    "body": "<p>When <i>c=1</i>, speed is dimensionless, mass is quoted in energy units, and momentum is quoted in the same numerical unit as energy. To restore conventional particle-physics units:</p><ul><li>a mass number in <i>GeV</i> becomes <i>GeV/c<sup>2</sup></i>;</li><li>a momentum number becomes <i>GeV/c</i>;</li><li><i>E<sup>2</sup>=p<sup>2</sup>+m<sup>2</sup></i> becomes <i>E<sup>2</sup>=p<sup>2</sup>c<sup>2</sup>+m<sup>2</sup>c<sup>4</sup></i>;</li><li><i>p=vE</i> becomes <b><i>p</i></b><i>=</i><b><i>v</i></b><i>E/c<sup>2</sup></i>.</li></ul><p>Never restore <i>c</i> by memorized pattern alone. Verify that every additive term has the same dimensions.</p>",
+    "heading": "Natural-unit restoration"
+   },
+   {
+    "body": "<p>Before using a borrowed formula, compare its component order and metric signature with this chapter's choices. A source using <i>(-,+,+,+)</i> writes the four-momentum norm as <i>-m<sup>2</sup>c<sup>2</sup></i>, while obtaining the same energy and momentum predictions. A source may order coordinates as <i>(x,y,z,ct)</i> rather than <i>(ct,x,y,z)</i>. Neither is wrong, but copying one line without translating the surrounding convention can reverse a sign or place a factor in the wrong matrix entry.</p><p>Boost direction also needs a sentence. Here <i>S'</i> moves at <i>+V</i> relative to <i>S</i>, so a particle at rest in <i>S</i> has velocity <i>-V</i> in <i>S'</i>. This immediately checks the sign of</p><span class=\"fl-display\">p'_x=\\gamma_V\\left(p_x-\\frac{VE}{c^2}\\right)</span><p>Setting <i>p<sub>x</sub>=0</i> gives negative <i>p'<sub>x</sub></i>, as it should. Similarly, chasing a <i>+x</i> photon must reduce its energy, so <i>E'=γ(E-Vp<sub>x</sub>)</i> has the correct minus sign.</p><p>For interval classification, calculate the sign before taking any square root. Writing <i>√(Δ s<sup>2</sup>)</i> for a spacelike separation invites imaginary-number confusion; write <i>Δℓ=√(-Δ s<sup>2</sup>)</i> instead. For momentum reconstruction, retain the vector norm:</p><span class=\"fl-display\">\\mathbf P^2=P_x^2+P_y^2+P_z^2</span><p>Replacing it by <i>(P<sub>x</sub>+P<sub>y</sub>+P<sub>z</sub>)<sup>2</sup></i> invents cross terms and makes the result coordinate-axis dependent.</p>",
+    "heading": "Sign and convention discipline"
+   },
+   {
+    "body": "<p>A book uses the opposite metric signature and reports <i>p<sup>μ</sup> p<sub>μ</sub>=-m<sup>2</sup>c<sup>2</sup></i>. Does it predict a different mass?</p>",
+    "heading": "Concept check 6",
+    "kind": "check",
+    "answer": "<p><b>Answer.</b> No. Its metric reverses the sign of every norm. After translating the convention, the same components obey the same mass-shell energy relation and yield the same positive invariant mass.</p>"
+   },
+   {
+    "body": "<p>Can two observers disagree about a particle's energy yet agree about the scalar <i>p· W</i>?</p>",
+    "heading": "Concept check 7",
+    "kind": "check",
+    "answer": "<p><b>Answer.</b> They agree on <i>p· W</i> only when <i>W<sup>μ</sup></i> specifies the same physical observer in both coordinate descriptions. Choosing a different observer changes <i>W<sup>μ</sup></i> physically and can change the measured energy. Coordinate invariance of a contraction does not mean independence from which physical vectors are contracted.</p>"
+   }
+  ]
+ },
+ {
+  "id": "review",
+  "title": "Review and reference",
+  "page": 38,
+  "groups": [
+   {
+    "body": "<ul><li>1 <b>\"A spacetime diagram is what an observer sees.\"</b> It is a coordinate map of events, not an optical image.</li><li>2 <b>\"Boosts are ordinary rotations.\"</b> They are hyperbolic transformations preserving a signed norm, not a positive Euclidean distance.</li><li>3 <b>\"A zero interval means the same event.\"</b> Distinct events joined by light have a nonzero separation vector with zero norm.</li><li>4 <b>\"Negative interval squared is unphysical.\"</b> With this signature it labels a spacelike separation.</li><li>5 <b>\"All frames disagree about causal order.\"</b> Timelike and null order is preserved; only spacelike order can reverse.</li><li>6 <b>\"The distant present is directly observable.\"</b> Reception shows a past emission; distant simultaneity requires a frame.</li><li>7 <b>\"Any four numbers make a four-vector.\"</b> Transformation law, not list length, defines a four-vector.</li><li>8 <b>\"Energy is a Lorentz scalar.\"</b> It is the time component of four-momentum and depends on the observer.</li><li>9 <b>\"Zero invariant mass means zero energy.\"</b> Photons have null but nonzero four-momentum.</li><li>10 <b>\"If one momentum component vanishes, the particle is at rest.\"</b> All three spatial components must vanish.</li><li>11 <b>\"Conserved and invariant mean the same thing.\"</b> They compare different states and different frames, respectively.</li><li>12 <b>\"System mass is the sum of particle masses.\"</b> Sum four-momenta first; internal energy and relative motion matter.</li><li>13 <b>\"Natural units eliminate dimensions.\"</b> They suppress conversion factors; dimensional relations remain.</li><li>14 <b>\"A negative reconstructed mass squared proves exotic physics.\"</b> Measurement, missing particles, and subsystem definition must be audited first.</li></ul>",
+    "heading": "Misconception clinic",
+    "kind": "alert"
+   },
+   {
+    "body": "<ul><li>An event is a spacetime point; an object's history is a worldline.</li><li>On a <i>ct</i>-versus-<i>x</i> graph, light lies at <i>45°</i> and massive paths lie inside the light cone.</li><li>Lorentz boosts mix time and one spatial coordinate like hyperbolic rotations.</li><li>The interval <i>c<sup>2</sup>Δ t<sup>2</sup>-Δ</i><b><i>x</i></b><i><sup>2</sup></i> is invariant.</li><li>Timelike pairs have a same-place frame, spacelike pairs have a simultaneous frame, and null pairs are connected by light.</li><li>Past and future light cones define invariant causal accessibility; distant spacelike \"now\" depends on frame.</li><li>Four-position, four-velocity, four-momentum, and four-acceleration transform as four-vectors.</li><li>Energy and momentum transform together:</li></ul><span class=\"fl-display\">E'=\\gamma_V(E-Vp_x),\\quad p'_x=\\gamma_V\\left(p_x-\\frac{VE}{c^2}\\right)</span><ul><li>The Minkowski scalar product is <i>A· B=A<sup>0</sup>B<sup>0</sup>-</i><b><i>A</i></b><i>·</i><b><i>B</i></b>.</li><li>The four-momentum norm gives <i>E<sup>2</sup>=p<sup>2</sup>c<sup>2</sup>+m<sup>2</sup>c<sup>4</sup></i>.</li><li>Four-momentum conservation combines energy conservation with all three momentum-component equations.</li><li>A system's invariant mass is the norm of the summed four-momentum.</li><li>A photon has nonzero null four-momentum, <i>E=pc</i>, and no inertial rest frame.</li></ul>",
+    "heading": "Chapter summary",
+    "major": true
+   },
+   {
+    "heading": "Formula sheet",
+    "kind": "part",
+    "body": ""
+   },
+   {
+    "body": "<span class=\"fl-display\">\\begin{aligned}ct'&amp;=\\gamma_V(ct-\\beta_V x)\\\\x'&amp;=\\gamma_V(x-\\beta_Vct)\\\\y'&amp;=y,\\quad z'=z\\end{aligned}</span><span class=\"fl-display\">\\gamma_V=\\frac1{\\sqrt{1-\\beta_V^2}},\\quad \\beta_V=\\frac Vc</span>",
+    "heading": "Lorentz boost along x"
+   },
+   {
+    "body": "<span class=\"fl-display\">\\Delta s^2=c^2\\Delta t^2-|\\Delta \\mathbf x|^2</span><span class=\"fl-display\">\\begin{aligned}\\Delta s^2&gt;0&amp;\\quad\\text{timelike}\\\\\\Delta s^2=0&amp;\\quad\\text{null}\\\\\\Delta s^2&lt;0&amp;\\quad\\text{spacelike}\\end{aligned}</span><span class=\"fl-display\">\\Delta\\tau=\\frac{\\sqrt{\\Delta s^2}}c\\quad\\text{for a timelike inertial segment}</span><span class=\"fl-display\">\\Delta\\ell=\\sqrt{-\\Delta s^2}\\quad\\text{for a spacelike pair}</span>",
+    "heading": "Spacetime interval"
+   },
+   {
+    "body": "<span class=\"fl-display\">U^\\mu=\\gamma_u(c,\\mathbf u),\\quad U^\\mu U_\\mu=c^2</span><span class=\"fl-display\">p^\\mu=mU^\\mu=\\left(\\frac Ec,\\mathbf p\\right)</span><span class=\"fl-display\">E=\\gamma_umc^2,\\quad \\mathbf p=\\gamma_um\\mathbf u</span>",
+    "heading": "Four-velocity and four-momentum"
+   },
+   {
+    "body": "<span class=\"fl-display\">\\begin{aligned}E'&amp;=\\gamma_V(E-Vp_x)\\\\p'_x&amp;=\\gamma_V\\left(p_x-\\frac{VE}{c^2}\\right)\\\\p'_y&amp;=p_y,\\quad p'_z=p_z\\end{aligned}</span>",
+    "heading": "Four-momentum transformation"
+   },
+   {
+    "body": "<span class=\"fl-display\">g_{\\mu\\nu}=\\operatorname{diag}(1,-1,-1,-1)</span><span class=\"fl-display\">A_\\mu=g_{\\mu\\nu}A^\\nu</span><span class=\"fl-display\">A\\cdot B=A^\\mu B_\\mu=A^0B^0-\\mathbf A\\cdot \\mathbf B</span>",
+    "heading": "Metric and scalar products"
+   },
+   {
+    "body": "<span class=\"fl-display\">p^\\mu p_\\mu=m^2c^2</span><span class=\"fl-display\">E^2=p^2c^2+m^2c^4</span><span class=\"fl-display\">P^\\mu_{\\mathrm{tot}}=\\sum_i p_i^\\mu</span><span class=\"fl-display\">M^2c^4=E_{\\mathrm{tot}}^2-\\mathbf P_{\\mathrm{tot}}^2c^2</span><span class=\"fl-display\">\\sum_{\\mathrm{in}}p^\\mu=\\sum_{\\mathrm{out}}p^\\mu</span>",
+    "heading": "Mass shell and systems"
+   },
+   {
+    "body": "<span class=\"fl-display\">E=h\\nu,\\quad p=\\frac h\\lambda,\\quad E=pc</span><span class=\"fl-display\">M_{\\gamma\\gamma}^2c^4=2E_1E_2(1-\\cos\\theta)</span>",
+    "heading": "Photon relations"
+   },
+   {
+    "body": "<ul><li><b>Boost:</b> Lorentz transformation between inertial frames in relative motion without a spatial-axis rotation.</li><li><b>Causal future:</b> Events reachable from a chosen event by future-directed timelike or null paths.</li><li><b>Causal past:</b> Events capable of influencing a chosen event by future-directed timelike or null paths.</li><li><b>Contravariant component:</b> Upper-index component transforming directly with the Lorentz matrix.</li><li><b>Covariant component:</b> Lower-index component obtained with the metric; spatial signs reverse in the adopted convention.</li><li><b>Event:</b> Idealized occurrence with one spacetime coordinate quadruple in each frame.</li><li><b>Four-momentum:</b> <i>p<sup>μ</sup>=(E/c,</i><b><i>p</i></b><i>)</i>, the Lorentz vector joining energy and momentum.</li><li><b>Four-position:</b> <i>x<sup>μ</sup>=(ct,</i><b><i>x</i></b><i>)</i>.</li><li><b>Four-vector:</b> Object whose components obey the Lorentz-vector transformation law.</li><li><b>Four-velocity:</b> Proper-time tangent <i>U<sup>μ</sup>=dx<sup>μ</sup>/dτ</i>.</li><li><b>Hyperbolic rotation:</b> Geometric interpretation of a boost that preserves a signed Minkowski norm.</li><li><b>Invariant:</b> Quantity unchanged under the relevant transformation.</li><li><b>Light cone:</b> Null boundary separating timelike-reachable events from spacelike-separated events.</li><li><b>Mass shell:</b> Set of four-momenta satisfying <i>p<sup>2</sup>=m<sup>2</sup>c<sup>2</sup></i> for fixed invariant mass.</li><li><b>Metric:</b> Bilinear rule assigning spacetime scalar products and index signs.</li><li><b>Minkowski scalar product:</b> Lorentz-invariant contraction <i>A<sup>0</sup>B<sup>0</sup>-</i><b><i>A</i></b><i>·</i><b><i>B</i></b>.</li><li><b>Natural units:</b> Unit convention setting <i>c=1</i>, often also setting other constants to one in advanced contexts.</li><li><b>Null:</b> Having zero Minkowski norm; also called lightlike.</li><li><b>Proper distance:</b> Invariant spatial distance for a spacelike pair, measured in its simultaneous frame.</li><li><b>Proper time:</b> Time recorded along a clock's worldline.</li><li><b>Rapidity:</b> Hyperbolic boost parameter satisfying <i>tanhη=v/c</i>.</li><li><b>Spacelike:</b> Interval class with <i>Δ s<sup>2</sup>&lt;0</i> under the adopted signature.</li><li><b>Timelike:</b> Interval class with <i>Δ s<sup>2</sup>&gt;0</i>.</li><li><b>Worldline:</b> Curve representing an object's sequence of events.</li><li><b>World-tube:</b> Four-dimensional region occupied by an extended object's history.</li></ul>",
+    "heading": "Glossary",
+    "major": true
+   }
+  ]
+ }
+]);

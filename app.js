@@ -94,6 +94,7 @@ for (const example of experiments) {
 }
 
 // Cards and rows provide a single index for the search and bookmark lists.
+const normalize = text => text.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/®/g, '').replace(/[^a-z0-9]+/g, ' ').trim();
 const pages = all('.page');
 const items = new Map();
 const storageKey = 'physics-hub:bookmarks';
@@ -168,6 +169,7 @@ for (const link of all('.card-link, .resource')) {
     row.append(resource, bookmarkButton(item));
   }
 }
+Feynman.init();
 updateButtons();
 
 function itemLink(item, className) {
@@ -215,7 +217,7 @@ $('.skip').addEventListener('click', event => {
 });
 
 function navigate(focusPage) {
-  const [route, topic] = location.hash.slice(1).split('/');
+  const [route, topic, ...path] = location.hash.slice(1).split('/');
   const page = pages.find(section => section.id === route) || $('#home');
   for (const section of pages) section.hidden = section !== page;
   for (const link of all('nav a')) {
@@ -223,6 +225,8 @@ function navigate(focusPage) {
     else link.removeAttribute('aria-current');
   }
   if (page.id === 'bookmarks') renderBookmarks();
+  if (page.id === 'feynman') Feynman.render(topic, ...path);
+  else Feynman.leave();
   document.title = page.id === 'home' ? 'Physics Hub' : page.querySelector('h1').textContent + ' · Physics Hub';
   $('.sky').classList.toggle('dim', page.id !== 'home');
   if (focusPage) $('#main').focus({preventScroll: true});
@@ -249,13 +253,13 @@ navigate(false);
 const finder = $('#finder');
 const query = $('#query');
 const results = $('#results');
-const normalize = text => text.toLowerCase().replace(/®/g, '').replace(/[^a-z0-9]+/g, ' ').trim();
 
 function search() {
   const terms = normalize(query.value).split(' ');
   const matches = [...items.values()].filter(item => {
     if (!terms[0]) return item.group === 'Section';
-    const content = normalize([item.title, item.group, item.keywords].join(' '));
+    if (item.practiceItem) return false;
+    const content = item.terms ??= normalize([item.title, item.group, item.keywords].join(' '));
     return terms.every(term => content.includes(term));
   });
   // Prefer a topic named in the query to a passing mention in a course description.

@@ -1,0 +1,674 @@
+Feynman.add('2-08', 'practice', {
+ "questions": [
+  {
+   "id": "MCQ-01",
+   "page": 6,
+   "prompt": "<p>Which statement about unordered pair counting is correct?</p>",
+   "choices": [
+    "An unordered pair sum uses <i>i&lt;j</i>.",
+    "The result is zero for every geometry and charge choice.",
+    "It requires an additional factor of two.",
+    "No boundary condition or constraint is ever needed."
+   ]
+  },
+  {
+   "id": "MCQ-02",
+   "page": 6,
+   "prompt": "<p>Which consequence or diagnostic best follows from An unordered pair sum uses <i>i&lt;j</i>.</p>",
+   "choices": [
+    "It requires an additional factor of two.",
+    "The conclusion becomes impossible because electrostatic energy is not conserved.",
+    "It includes each interaction exactly once.",
+    "The result must be independent of charge, distance, and geometry."
+   ]
+  },
+  {
+   "id": "MCQ-03",
+   "page": 6,
+   "prompt": "<p>Which statement about pair-energy sign is correct?</p>",
+   "choices": [
+    "Their mutual energy is always positive.",
+    "The result is zero for every geometry and charge choice.",
+    "No boundary condition or constraint is ever needed.",
+    "Two opposite charges contribute negative mutual energy."
+   ]
+  },
+  {
+   "id": "MCQ-04",
+   "page": 6,
+   "prompt": "<p>Which consequence or diagnostic best follows from Two opposite charges contribute negative mutual energy.</p>",
+   "choices": [
+    "The conclusion becomes impossible because electrostatic energy is not conserved.",
+    "Their mutual energy is always positive.",
+    "Separating them to infinity requires positive work.",
+    "The result must be independent of charge, distance, and geometry."
+   ]
+  },
+  {
+   "id": "MCQ-05",
+   "page": 7,
+   "prompt": "<p>Which statement about continuous factor is correct?</p>",
+   "choices": [
+    "The result is zero for every geometry and charge choice.",
+    "No boundary condition or constraint is ever needed.",
+    "The one half comes from a spherical volume formula.",
+    "Continuous charge energy contains <i>½∫ρφ dV</i>."
+   ]
+  },
+  {
+   "id": "MCQ-06",
+   "page": 7,
+   "prompt": "<p>Which consequence or diagnostic best follows from Continuous charge energy contains <i>½∫ρφ dV</i>.</p>",
+   "choices": [
+    "The result must be independent of charge, distance, and geometry.",
+    "The one half removes double counting by total potential.",
+    "The conclusion becomes impossible because electrostatic energy is not conserved.",
+    "The one half comes from a spherical volume formula."
+   ]
+  },
+  {
+   "id": "MCQ-07",
+   "page": 7,
+   "prompt": "<p>Which statement about uniform sphere is correct?</p>",
+   "choices": [
+    "The result is zero for every geometry and charge choice.",
+    "Doubling radius doubles the energy.",
+    "No boundary condition or constraint is ever needed.",
+    "A uniform charged sphere has <i>U=(3/5)Q<sup>2</sup>/(4πε<sub>0</sub>a)</i>."
+   ]
+  },
+  {
+   "id": "MCQ-08",
+   "page": 7,
+   "prompt": "<p>Which consequence or diagnostic best follows from A uniform charged sphere has <i>U=(3/5)Q<sup>2</sup>/(4πε<sub>0</sub>a)</i>.</p>",
+   "choices": [
+    "Doubling radius at fixed charge halves the energy.",
+    "The result must be independent of charge, distance, and geometry.",
+    "The conclusion becomes impossible because electrostatic energy is not conserved.",
+    "Doubling radius doubles the energy."
+   ]
+  },
+  {
+   "id": "MCQ-09",
+   "page": 7,
+   "prompt": "<p>Which statement about sphere profile is correct?</p>",
+   "choices": [
+    "A uniform volume sphere has more energy than a same-radius charged shell.",
+    "The shell has the larger coefficient.",
+    "No boundary condition or constraint is ever needed.",
+    "The result is zero for every geometry and charge choice."
+   ]
+  },
+  {
+   "id": "MCQ-10",
+   "page": 8,
+   "prompt": "<p>Which consequence or diagnostic best follows from A uniform volume sphere has more energy than a same-radius charged shell.</p>",
+   "choices": [
+    "The shell has the larger coefficient.",
+    "The conclusion becomes impossible because electrostatic energy is not conserved.",
+    "Their coefficient ratio is <i>6/5</i>.",
+    "The result must be independent of charge, distance, and geometry."
+   ]
+  },
+  {
+   "id": "MCQ-11",
+   "page": 8,
+   "prompt": "<p>Which statement about capacitor charging is correct?</p>",
+   "choices": [
+    "Every charge element crosses the final voltage.",
+    "The result is zero for every geometry and charge choice.",
+    "No boundary condition or constraint is ever needed.",
+    "Linear-capacitor energy is <i>Q<sup>2</sup>/(2C)</i>."
+   ]
+  },
+  {
+   "id": "MCQ-12",
+   "page": 8,
+   "prompt": "<p>Which consequence or diagnostic best follows from Linear-capacitor energy is <i>Q<sup>2</sup>/(2C)</i>.</p>",
+   "choices": [
+    "The result must be independent of charge, distance, and geometry.",
+    "The voltage rises during charge transfer.",
+    "Every charge element crosses the final voltage.",
+    "The conclusion becomes impossible because electrostatic energy is not conserved."
+   ]
+  },
+  {
+   "id": "MCQ-13",
+   "page": 8,
+   "prompt": "<p>Which statement about equivalent capacitor forms is correct?</p>",
+   "choices": [
+    "No boundary condition or constraint is ever needed.",
+    "The three forms predict different stored energies.",
+    "The result is zero for every geometry and charge choice.",
+    "<i>Q<sup>2</sup>/(2C)</i>, <i>QV/2</i>, and <i>CV<sup>2</sup>/2</i> describe one state."
+   ]
+  },
+  {
+   "id": "MCQ-14",
+   "page": 8,
+   "prompt": "<p>Which consequence or diagnostic best follows from <i>Q<sup>2</sup>/(2C)</i>, <i>QV/2</i>, and <i>CV<sup>2</sup>/2</i> describe one state.</p>",
+   "choices": [
+    "The conclusion becomes impossible because electrostatic energy is not conserved.",
+    "The result must be independent of charge, distance, and geometry.",
+    "The best form depends on the fixed variable.",
+    "The three forms predict different stored energies."
+   ]
+  },
+  {
+   "id": "MCQ-15",
+   "page": 9,
+   "prompt": "<p>Which statement about fixed charge force is correct?</p>",
+   "choices": [
+    "At fixed isolated charge, electric force is minus the energy gradient.",
+    "The result is zero for every geometry and charge choice.",
+    "No boundary condition or constraint is ever needed.",
+    "The force is plus the gradient by definition in every convention."
+   ]
+  },
+  {
+   "id": "MCQ-16",
+   "page": 9,
+   "prompt": "<p>Which consequence or diagnostic best follows from At fixed isolated charge, electric force is minus the energy gradient.</p>",
+   "choices": [
+    "The system moves toward lower stored energy.",
+    "The force is plus the gradient by definition in every convention.",
+    "The conclusion becomes impossible because electrostatic energy is not conserved.",
+    "The result must be independent of charge, distance, and geometry."
+   ]
+  },
+  {
+   "id": "MCQ-17",
+   "page": 9,
+   "prompt": "<p>Which statement about fixed voltage ledger is correct?</p>",
+   "choices": [
+    "A battery exchanges energy when capacitance changes at fixed voltage.",
+    "Connecting a battery reverses capacitor attraction.",
+    "No boundary condition or constraint is ever needed.",
+    "The result is zero for every geometry and charge choice."
+   ]
+  },
+  {
+   "id": "MCQ-18",
+   "page": 9,
+   "prompt": "<p>Which consequence or diagnostic best follows from A battery exchanges energy when capacitance changes at fixed voltage.</p>",
+   "choices": [
+    "The result must be independent of charge, distance, and geometry.",
+    "The conclusion becomes impossible because electrostatic energy is not conserved.",
+    "Battery work must be included in mechanical balance.",
+    "Connecting a battery reverses capacitor attraction."
+   ]
+  },
+  {
+   "id": "MCQ-19",
+   "page": 10,
+   "prompt": "<p>Which statement about surface pressure is correct?</p>",
+   "choices": [
+    "No boundary condition or constraint is ever needed.",
+    "It is <i>ε<sub>0</sub>E<sup>2</sup></i> without one half.",
+    "Vacuum electrostatic pressure is <i>ε<sub>0</sub>E<sup>2</sup>/2</i>.",
+    "The result is zero for every geometry and charge choice."
+   ]
+  },
+  {
+   "id": "MCQ-20",
+   "page": 10,
+   "prompt": "<p>Which consequence or diagnostic best follows from Vacuum electrostatic pressure is <i>ε<sub>0</sub>E<sup>2</sup>/2</i>.</p>",
+   "choices": [
+    "It equals the local vacuum field-energy density.",
+    "The conclusion becomes impossible because electrostatic energy is not conserved.",
+    "The result must be independent of charge, distance, and geometry.",
+    "It is <i>ε<sub>0</sub>E<sup>2</sup></i> without one half."
+   ]
+  },
+  {
+   "id": "MCQ-21",
+   "page": 10,
+   "prompt": "<p>Which statement about Madelung sign is correct?</p>",
+   "choices": [
+    "No boundary condition or constraint is ever needed.",
+    "Every neighboring pair contributes attraction.",
+    "An alternating ionic lattice has negative leading Coulomb energy.",
+    "The result is zero for every geometry and charge choice."
+   ]
+  },
+  {
+   "id": "MCQ-22",
+   "page": 10,
+   "prompt": "<p>Which consequence or diagnostic best follows from An alternating ionic lattice has negative leading Coulomb energy.</p>",
+   "choices": [
+    "The result must be independent of charge, distance, and geometry.",
+    "Negative energy indicates binding relative to separated ions.",
+    "The conclusion becomes impossible because electrostatic energy is not conserved.",
+    "Every neighboring pair contributes attraction."
+   ]
+  },
+  {
+   "id": "MCQ-23",
+   "page": 10,
+   "prompt": "<p>Which statement about Madelung geometry is correct?</p>",
+   "choices": [
+    "It is a universal value for every ionic solid.",
+    "The Madelung constant depends on lattice geometry.",
+    "The result is zero for every geometry and charge choice.",
+    "No boundary condition or constraint is ever needed."
+   ]
+  },
+  {
+   "id": "MCQ-24",
+   "page": 11,
+   "prompt": "<p>Which consequence or diagnostic best follows from The Madelung constant depends on lattice geometry.</p>",
+   "choices": [
+    "The conclusion becomes impossible because electrostatic energy is not conserved.",
+    "It is a universal value for every ionic solid.",
+    "Changing crystal structure changes the dimensionless sum.",
+    "The result must be independent of charge, distance, and geometry."
+   ]
+  },
+  {
+   "id": "MCQ-25",
+   "page": 11,
+   "prompt": "<p>Which statement about crystal equilibrium is correct?</p>",
+   "choices": [
+    "No boundary condition or constraint is ever needed.",
+    "Short-range repulsion is required for finite equilibrium spacing.",
+    "The result is zero for every geometry and charge choice.",
+    "Pure Coulomb attraction creates a stable minimum by itself."
+   ]
+  },
+  {
+   "id": "MCQ-26",
+   "page": 11,
+   "prompt": "<p>Which consequence or diagnostic best follows from Short-range repulsion is required for finite equilibrium spacing.</p>",
+   "choices": [
+    "Pure Coulomb attraction creates a stable minimum by itself.",
+    "The result must be independent of charge, distance, and geometry.",
+    "The conclusion becomes impossible because electrostatic energy is not conserved.",
+    "Attraction and repulsion balance at an energy minimum."
+   ]
+  },
+  {
+   "id": "MCQ-27",
+   "page": 11,
+   "prompt": "<p>Which statement about mirror spectra is correct?</p>",
+   "choices": [
+    "The result is zero for every geometry and charge choice.",
+    "No boundary condition or constraint is ever needed.",
+    "They prove proton charge is zero.",
+    "Similar mirror-nucleus level patterns support approximate strong-force charge symmetry."
+   ]
+  },
+  {
+   "id": "MCQ-28",
+   "page": 11,
+   "prompt": "<p>Which consequence or diagnostic best follows from Similar mirror-nucleus level patterns support approximate strong-force charge symmetry.</p>",
+   "choices": [
+    "The conclusion becomes impossible because electrostatic energy is not conserved.",
+    "An overall offset can expose smaller Coulomb effects.",
+    "The result must be independent of charge, distance, and geometry.",
+    "They prove proton charge is zero."
+   ]
+  },
+  {
+   "id": "MCQ-29",
+   "page": 12,
+   "prompt": "<p>Which statement about proton counting is correct?</p>",
+   "choices": [
+    "It must use <i>Z<sup>2</sup>+Z</i>.",
+    "No boundary condition or constraint is ever needed.",
+    "The result is zero for every geometry and charge choice.",
+    "A small-nucleus Coulomb estimate uses <i>Z(Z-1)</i>."
+   ]
+  },
+  {
+   "id": "MCQ-30",
+   "page": 12,
+   "prompt": "<p>Which consequence or diagnostic best follows from A small-nucleus Coulomb estimate uses <i>Z(Z-1)</i>.</p>",
+   "choices": [
+    "The result must be independent of charge, distance, and geometry.",
+    "It must use <i>Z<sup>2</sup>+Z</i>.",
+    "It excludes proton self-pairs.",
+    "The conclusion becomes impossible because electrostatic energy is not conserved."
+   ]
+  },
+  {
+   "id": "MCQ-31",
+   "page": 12,
+   "prompt": "<p>Which statement about nuclear radius is correct?</p>",
+   "choices": [
+    "The result is zero for every geometry and charge choice.",
+    "Approximately constant nuclear density gives <i>R ∝ A<sup>1/3</sup></i>.",
+    "An eightfold mass number gives eight times the radius.",
+    "No boundary condition or constraint is ever needed."
+   ]
+  },
+  {
+   "id": "MCQ-32",
+   "page": 12,
+   "prompt": "<p>Which consequence or diagnostic best follows from Approximately constant nuclear density gives <i>R ∝ A<sup>1/3</sup></i>.</p>",
+   "choices": [
+    "An eightfold mass number gives twice the radius.",
+    "The result must be independent of charge, distance, and geometry.",
+    "An eightfold mass number gives eight times the radius.",
+    "The conclusion becomes impossible because electrostatic energy is not conserved."
+   ]
+  },
+  {
+   "id": "MCQ-33",
+   "page": 13,
+   "prompt": "<p>Which statement about charge representation is correct?</p>",
+   "choices": [
+    "For suitable localized sources, <i>U=½∫ρφ dV</i>.",
+    "The result is zero for every geometry and charge choice.",
+    "No boundary condition or constraint is ever needed.",
+    "Charge-free space can never contain energy."
+   ]
+  },
+  {
+   "id": "MCQ-34",
+   "page": 13,
+   "prompt": "<p>Which consequence or diagnostic best follows from For suitable localized sources, <i>U=½∫ρφ dV</i>.</p>",
+   "choices": [
+    "The conclusion becomes impossible because electrostatic energy is not conserved.",
+    "The result must be independent of charge, distance, and geometry.",
+    "Charge-free space can never contain energy.",
+    "Charge-bearing volume elements provide a global energy ledger."
+   ]
+  },
+  {
+   "id": "MCQ-35",
+   "page": 13,
+   "prompt": "<p>Which statement about field representation is correct?</p>",
+   "choices": [
+    "Vacuum field energy is <i>(ε<sub>0</sub>/2)∫ E<sup>2</sup>dV</i>.",
+    "The result is zero for every geometry and charge choice.",
+    "Only points with nonzero <i>ρ</i> contribute.",
+    "No boundary condition or constraint is ever needed."
+   ]
+  },
+  {
+   "id": "MCQ-36",
+   "page": 13,
+   "prompt": "<p>Which consequence or diagnostic best follows from Vacuum field energy is <i>(ε<sub>0</sub>/2)∫ E<sup>2</sup>dV</i>.</p>",
+   "choices": [
+    "The conclusion becomes impossible because electrostatic energy is not conserved.",
+    "A charge-free region may contribute if its field is nonzero.",
+    "The result must be independent of charge, distance, and geometry.",
+    "Only points with nonzero <i>ρ</i> contribute."
+   ]
+  },
+  {
+   "id": "MCQ-37",
+   "page": 13,
+   "prompt": "<p>Which statement about integration boundary is correct?</p>",
+   "choices": [
+    "The charge-to-field derivation produces a surface term.",
+    "The result is zero for every geometry and charge choice.",
+    "No boundary condition or constraint is ever needed.",
+    "Every divergence integral is automatically zero."
+   ]
+  },
+  {
+   "id": "MCQ-38",
+   "page": 14,
+   "prompt": "<p>Which consequence or diagnostic best follows from The charge-to-field derivation produces a surface term.</p>",
+   "choices": [
+    "It vanishes at infinity only with adequate falloff.",
+    "The conclusion becomes impossible because electrostatic energy is not conserved.",
+    "The result must be independent of charge, distance, and geometry.",
+    "Every divergence integral is automatically zero."
+   ]
+  },
+  {
+   "id": "MCQ-39",
+   "page": 14,
+   "prompt": "<p>Which statement about local conservation is correct?</p>",
+   "choices": [
+    "Static electrostatics alone supplies the full wave energy-flux law.",
+    "No boundary condition or constraint is ever needed.",
+    "Field-energy language supports local energy accounting.",
+    "The result is zero for every geometry and charge choice."
+   ]
+  },
+  {
+   "id": "MCQ-40",
+   "page": 14,
+   "prompt": "<p>Which consequence or diagnostic best follows from Field-energy language supports local energy accounting.</p>",
+   "choices": [
+    "The conclusion becomes impossible because electrostatic energy is not conserved.",
+    "Static electrostatics alone supplies the full wave energy-flux law.",
+    "The result must be independent of charge, distance, and geometry.",
+    "Later dynamics can describe energy flow through empty space."
+   ]
+  },
+  {
+   "id": "MCQ-41",
+   "page": 14,
+   "prompt": "<p>Which statement about point divergence is correct?</p>",
+   "choices": [
+    "No boundary condition or constraint is ever needed.",
+    "The divergence comes from infinite distance.",
+    "Point-charge field energy diverges at small radius.",
+    "The result is zero for every geometry and charge choice."
+   ]
+  },
+  {
+   "id": "MCQ-42",
+   "page": 14,
+   "prompt": "<p>Which consequence or diagnostic best follows from Point-charge field energy diverges at small radius.</p>",
+   "choices": [
+    "The result must be independent of charge, distance, and geometry.",
+    "The shell integrand behaves as <i>dr/r<sup>2</sup></i>.",
+    "The conclusion becomes impossible because electrostatic energy is not conserved.",
+    "The divergence comes from infinite distance."
+   ]
+  },
+  {
+   "id": "MCQ-43",
+   "page": 15,
+   "prompt": "<p>Which statement about cutoff scaling is correct?</p>",
+   "choices": [
+    "The result is zero for every geometry and charge choice.",
+    "Exterior self-energy scales as <i>1/r<sub>c</sub></i>.",
+    "Halving the cutoff halves energy.",
+    "No boundary condition or constraint is ever needed."
+   ]
+  },
+  {
+   "id": "MCQ-44",
+   "page": 15,
+   "prompt": "<p>Which consequence or diagnostic best follows from Exterior self-energy scales as <i>1/r<sub>c</sub></i>.</p>",
+   "choices": [
+    "The result must be independent of charge, distance, and geometry.",
+    "Halving the cutoff doubles energy.",
+    "Halving the cutoff halves energy.",
+    "The conclusion becomes impossible because electrostatic energy is not conserved."
+   ]
+  },
+  {
+   "id": "MCQ-45",
+   "page": 15,
+   "prompt": "<p>Which statement about regularization is correct?</p>",
+   "choices": [
+    "No boundary condition or constraint is ever needed.",
+    "It proves an elementary charge has that radius.",
+    "The result is zero for every geometry and charge choice.",
+    "A finite-radius charge model regularizes the classical integral."
+   ]
+  },
+  {
+   "id": "MCQ-46",
+   "page": 15,
+   "prompt": "<p>Which consequence or diagnostic best follows from A finite-radius charge model regularizes the classical integral.</p>",
+   "choices": [
+    "Its coefficient depends on the assumed distribution.",
+    "The result must be independent of charge, distance, and geometry.",
+    "It proves an elementary charge has that radius.",
+    "The conclusion becomes impossible because electrostatic energy is not conserved."
+   ]
+  },
+  {
+   "id": "MCQ-47",
+   "page": 15,
+   "prompt": "<p>Which statement about energy dimensions is correct?</p>",
+   "choices": [
+    "Field squared alone always has joule units.",
+    "Charge times potential has units of energy.",
+    "No boundary condition or constraint is ever needed.",
+    "The result is zero for every geometry and charge choice."
+   ]
+  },
+  {
+   "id": "MCQ-48",
+   "page": 16,
+   "prompt": "<p>Which consequence or diagnostic best follows from Charge times potential has units of energy.</p>",
+   "choices": [
+    "The result must be independent of charge, distance, and geometry.",
+    "Field squared alone always has joule units.",
+    "The conclusion becomes impossible because electrostatic energy is not conserved.",
+    "<i>ε<sub>0</sub>E<sup>2</sup></i> has units of energy density."
+   ]
+  },
+  {
+   "id": "MCQ-49",
+   "page": 16,
+   "prompt": "<p>Which statement about system boundary is correct?</p>",
+   "choices": [
+    "The result is zero for every geometry and charge choice.",
+    "No boundary condition or constraint is ever needed.",
+    "A valid energy calculation names its system boundary.",
+    "Every external reservoir may be ignored without consequence."
+   ]
+  },
+  {
+   "id": "MCQ-50",
+   "page": 16,
+   "prompt": "<p>Which consequence or diagnostic best follows from A valid energy calculation names its system boundary.</p>",
+   "choices": [
+    "Every external reservoir may be ignored without consequence.",
+    "Sources and supports can exchange energy with the field system.",
+    "The result must be independent of charge, distance, and geometry.",
+    "The conclusion becomes impossible because electrostatic energy is not conserved."
+   ]
+  },
+  {
+   "id": "FRQ-01",
+   "page": 16,
+   "title": "Discrete pair energy",
+   "prompt": "<p><b>(a) (3 points)</b> Write the unordered-pair expression and explain its reference state.</p><p><b>(b) (3 points)</b> Compute the energy of three specified charges symbolically.</p><p><b>(c) (3 points)</b> Show assembly-order independence.</p><p><b>(d) (3 points)</b> Discuss self-energy exclusion.</p>"
+  },
+  {
+   "id": "FRQ-02",
+   "page": 17,
+   "title": "Continuous energy",
+   "prompt": "<p><b>(a) (3 points)</b> Derive the one-half factor in <i>U=½∫ρφ dV</i>.</p><p><b>(b) (3 points)</b> Apply it to two separated charge clouds qualitatively.</p><p><b>(c) (3 points)</b> Explain potential-reference independence for zero net charge.</p><p><b>(d) (3 points)</b> Identify a divergence risk.</p>"
+  },
+  {
+   "id": "FRQ-03",
+   "page": 17,
+   "title": "Uniform sphere assembly",
+   "prompt": "<p><b>(a) (3 points)</b> Find enclosed charge and shell charge at radius <i>r</i>.</p><p><b>(b) (3 points)</b> Derive the full energy integral.</p><p><b>(c) (3 points)</b> Express the result in terms of total <i>Q</i> and radius <i>a</i>.</p><p><b>(d) (3 points)</b> Compare with a shell.</p>"
+  },
+  {
+   "id": "FRQ-04",
+   "page": 17,
+   "title": "Capacitor charging",
+   "prompt": "<p><b>(a) (3 points)</b> Derive <i>U=Q<sup>2</sup>/(2C)</i> from incremental work.</p><p><b>(b) (3 points)</b> Obtain the other two standard forms.</p><p><b>(c) (3 points)</b> Calculate energy for given <i>C</i> and <i>V</i>.</p><p><b>(d) (3 points)</b> State assumptions.</p>"
+  },
+  {
+   "id": "FRQ-05",
+   "page": 17,
+   "title": "Parallel-plate force at fixed charge",
+   "prompt": "<p><b>(a) (3 points)</b> Write capacitance and energy versus spacing.</p><p><b>(b) (3 points)</b> Differentiate for force magnitude and direction.</p><p><b>(c) (3 points)</b> Express the answer using <i>σ</i> and field.</p><p><b>(d) (3 points)</b> Audit edge effects.</p>"
+  },
+  {
+   "id": "FRQ-06",
+   "page": 17,
+   "title": "Fixed-voltage energy ledger",
+   "prompt": "<p><b>(a) (3 points)</b> Find capacitor energy change when <i>C</i> changes at fixed <i>V</i>.</p><p><b>(b) (3 points)</b> Find source work.</p><p><b>(c) (3 points)</b> Infer mechanical work and force sign.</p><p><b>(d) (3 points)</b> Explain the apparent paradox.</p>"
+  },
+  {
+   "id": "FRQ-07",
+   "page": 18,
+   "title": "Surface pressure",
+   "prompt": "<p><b>(a) (3 points)</b> Derive pressure using average field on a surface layer.</p><p><b>(b) (3 points)</b> Recover it from field-energy density.</p><p><b>(c) (3 points)</b> Compute a numerical pressure.</p><p><b>(d) (3 points)</b> State when the result needs modification.</p>"
+  },
+  {
+   "id": "FRQ-08",
+   "page": 18,
+   "title": "Ionic lattice sum",
+   "prompt": "<p><b>(a) (3 points)</b> Explain the signs of nearest and next-nearest neighbors.</p><p><b>(b) (3 points)</b> Define the Madelung constant.</p><p><b>(c) (3 points)</b> Estimate energy from <i>α</i>, spacing, and charge.</p><p><b>(d) (3 points)</b> Explain missing ten-percent-scale physics.</p>"
+  },
+  {
+   "id": "FRQ-09",
+   "page": 18,
+   "title": "Crystal equilibrium model",
+   "prompt": "<p><b>(a) (3 points)</b> Analyze <i>U=-A/a+B/a<sup>n</sup></i>.</p><p><b>(b) (3 points)</b> Find the equilibrium condition.</p><p><b>(c) (3 points)</b> Relate curvature to compressibility.</p><p><b>(d) (3 points)</b> Discuss limitations of the power law.</p>"
+  },
+  {
+   "id": "FRQ-10",
+   "page": 18,
+   "title": "Mirror nuclei",
+   "prompt": "<p><b>(a) (3 points)</b> Explain why corresponding level patterns form a controlled comparison.</p><p><b>(b) (3 points)</b> Separate rest-mass and Coulomb contributions.</p><p><b>(c) (3 points)</b> Use a Coulomb shift to infer a radius symbolically.</p><p><b>(d) (3 points)</b> List structural corrections.</p>"
+  },
+  {
+   "id": "FRQ-11",
+   "page": 18,
+   "title": "Finite nuclear counting",
+   "prompt": "<p><b>(a) (3 points)</b> Derive why <i>Z<sup>2</sup></i> becomes <i>Z(Z-1)</i>.</p><p><b>(b) (3 points)</b> Evaluate the correction ratio for a stated <i>Z</i>.</p><p><b>(c) (3 points)</b> Combine with <i>R=r<sub>0</sub>A<sup>1/3</sup></i>.</p><p><b>(d) (3 points)</b> Predict qualitative growth across nuclei.</p>"
+  },
+  {
+   "id": "FRQ-12",
+   "page": 19,
+   "title": "Field-energy derivation",
+   "prompt": "<p><b>(a) (3 points)</b> Insert Poisson's equation into charge energy.</p><p><b>(b) (3 points)</b> Apply the vector identity and Gauss theorem.</p><p><b>(c) (3 points)</b> State the boundary falloff that removes the surface term.</p><p><b>(d) (3 points)</b> Reach field-energy density.</p>"
+  },
+  {
+   "id": "FRQ-13",
+   "page": 19,
+   "title": "Capacitor field cross-check",
+   "prompt": "<p><b>(a) (3 points)</b> Write field and active volume between plates.</p><p><b>(b) (3 points)</b> Integrate field density.</p><p><b>(c) (3 points)</b> Show agreement with capacitance energy.</p><p><b>(d) (3 points)</b> Discuss fringe energy.</p>"
+  },
+  {
+   "id": "FRQ-14",
+   "page": 19,
+   "title": "Surface-term audit",
+   "prompt": "<p><b>(a) (3 points)</b> Write the finite-volume energy identity including its boundary term.</p><p><b>(b) (3 points)</b> Explain its sign and orientation dependence.</p><p><b>(c) (3 points)</b> Give a case where it cannot be dropped.</p><p><b>(d) (3 points)</b> Propose a numerical check.</p>"
+  },
+  {
+   "id": "FRQ-15",
+   "page": 19,
+   "title": "Local energy",
+   "prompt": "<p><b>(a) (3 points)</b> Distinguish global and local conservation.</p><p><b>(b) (3 points)</b> Explain why field location is useful.</p><p><b>(c) (3 points)</b> Connect energy density to gravitational sourcing conceptually.</p><p><b>(d) (3 points)</b> State what electrostatics cannot supply.</p>"
+  },
+  {
+   "id": "FRQ-16",
+   "page": 19,
+   "title": "Point self-energy",
+   "prompt": "<p><b>(a) (3 points)</b> Insert the Coulomb field into energy density.</p><p><b>(b) (3 points)</b> Integrate spherical shells with cutoff.</p><p><b>(c) (3 points)</b> Identify which limit diverges.</p><p><b>(d) (3 points)</b> Compare with a finite shell.</p>"
+  },
+  {
+   "id": "FRQ-17",
+   "page": 20,
+   "title": "Regularized distributions",
+   "prompt": "<p><b>(a) (3 points)</b> Compare shell and uniform-sphere coefficients.</p><p><b>(b) (3 points)</b> Explain profile dependence.</p><p><b>(c) (3 points)</b> Analyze the zero-radius limit.</p><p><b>(d) (3 points)</b> Discuss what regularization establishes.</p>"
+  },
+  {
+   "id": "FRQ-18",
+   "page": 20,
+   "title": "Energy-method experiment",
+   "prompt": "<p><b>(a) (3 points)</b> Design a variable-capacitance force experiment.</p><p><b>(b) (3 points)</b> Specify fixed-charge and fixed-voltage runs.</p><p><b>(c) (3 points)</b> Measure the source ledger.</p><p><b>(d) (3 points)</b> List uncertainty controls.</p>"
+  },
+  {
+   "id": "FRQ-19",
+   "page": 20,
+   "title": "Lattice-to-nucleus comparison",
+   "prompt": "<p><b>(a) (3 points)</b> Identify the shared Coulomb scale.</p><p><b>(b) (3 points)</b> Explain why signs and corrections differ.</p><p><b>(c) (3 points)</b> Compare useful experimental inputs.</p><p><b>(d) (3 points)</b> State a model-selection lesson.</p>"
+  },
+  {
+   "id": "FRQ-20",
+   "page": 20,
+   "title": "Capstone energy audit",
+   "prompt": "<p><b>(a) (3 points)</b> Choose the most efficient energy representation for four scenarios.</p><p><b>(b) (3 points)</b> Explain one factor-of-two trap.</p><p><b>(c) (3 points)</b> Explain one omitted-reservoir trap.</p><p><b>(d) (3 points)</b> Explain one divergence trap.</p>"
+  }
+ ]
+});

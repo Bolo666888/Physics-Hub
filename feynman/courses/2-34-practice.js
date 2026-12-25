@@ -1,0 +1,674 @@
+Feynman.add('2-34', 'practice', {
+ "questions": [
+  {
+   "id": "MCQ-01",
+   "page": 4,
+   "prompt": "<p>In the weak linear regime, which sign of magnetic susceptibility describes a diamagnet?</p>",
+   "choices": [
+    "<i>χ<sub>m</sub>&gt;0</i>.",
+    "<i>χ<sub>m</sub>=1</i> for every diamagnet.",
+    "<i>χ<sub>m</sub>&lt;0</i>.",
+    "The sign is undefined because a diamagnet has no magnetic response."
+   ]
+  },
+  {
+   "id": "MCQ-02",
+   "page": 4,
+   "prompt": "<p>For a small weakly susceptible sample in an imposed field, which quantity controls the leading translational force?</p>",
+   "choices": [
+    "The sign of <i>B</i> alone.",
+    "A uniform value of <i>B</i> with no gradient.",
+    "The spatial gradient ∇ <i>B<sup>2</sup></i>.",
+    "The time derivative <i>dB/dt</i> even after equilibrium is reached."
+   ]
+  },
+  {
+   "id": "MCQ-03",
+   "page": 4,
+   "prompt": "<p>Why does an ideal small magnetic sample experience no net translational force in a perfectly uniform field?</p>",
+   "choices": [
+    "A uniform field is necessarily zero.",
+    "Its magnetic energy has no spatial gradient.",
+    "All magnetic moments vanish in a uniform field.",
+    "The sample's mass becomes infinite."
+   ]
+  },
+  {
+   "id": "MCQ-04",
+   "page": 4,
+   "prompt": "<p>What is the orbital gyromagnetic relation for a nonrelativistic particle of charge <i>q</i> and mass <i>m</i>?</p>",
+   "choices": [
+    "<b><i>μ</i></b><i><sub>L</sub>=(2m)/(q)</i> <b><i>L</i></b>.",
+    "<b><i>μ</i></b><i><sub>L</sub>=q m</i> <b><i>L</i></b>.",
+    "<b><i>μ</i></b><i><sub>L</sub>=(q)/(2m)</i> <b><i>L</i></b>.",
+    "<b><i>μ</i></b><i><sub>L</sub></i> is independent of <b><i>L</i></b>."
+   ]
+  },
+  {
+   "id": "MCQ-05",
+   "page": 4,
+   "prompt": "<p>How are an electron's orbital magnetic moment and orbital angular momentum oriented?</p>",
+   "choices": [
+    "They are always parallel.",
+    "They are always perpendicular.",
+    "They are antiparallel.",
+    "They have unrelated directions even in a definite orbital state."
+   ]
+  },
+  {
+   "id": "MCQ-06",
+   "page": 5,
+   "prompt": "<p>Which expression defines the Bohr magneton?</p>",
+   "choices": [
+    "<i>μ<sub>B</sub>=(2m<sub>e</sub>)/(e</i>ℏ<i>)</i>.",
+    "<i>μ<sub>B</sub>=(e</i>ℏ<i>)/(2m<sub>e</sub>)</i>.",
+    "<i>μ<sub>B</sub>=e</i>ℏ <i>m<sub>e</sub></i>.",
+    "<i>μ<sub>B</sub>=(eB)/(2m<sub>e</sub>)</i>."
+   ]
+  },
+  {
+   "id": "MCQ-07",
+   "page": 5,
+   "prompt": "<p>What is the sound interpretation of the electron spin <i>g</i>-factor near two?</p>",
+   "choices": [
+    "It is a quantum coupling coefficient relating intrinsic angular momentum to magnetic moment.",
+    "It proves the electron is a classical charged shell rotating twice per orbit.",
+    "It says spin has no angular momentum.",
+    "It makes the electron's magnetic moment independent of spin."
+   ]
+  },
+  {
+   "id": "MCQ-08",
+   "page": 5,
+   "prompt": "<p>Which equation governs an ideal magnetic moment rigidly proportional to angular momentum in a uniform field?</p>",
+   "choices": [
+    "<i>(d</i> <b><i>J</i></b> <i>)/(dt)=</i> <b><i>μ</i></b> <i>·</i> <b><i>B</i></b>.",
+    "<i>(d</i> <b><i>J</i></b> <i>)/(dt)=</i> <b><i>J</i></b> <i>B<sup>2</sup></i>.",
+    "<i>(d</i> <b><i>J</i></b> <i>)/(dt)=</i> <b><i>μ</i></b> <i>×</i> <b><i>B</i></b>.",
+    "<i>(d</i> <b><i>J</i></b> <i>)/(dt)=0</i> for every orientation."
+   ]
+  },
+  {
+   "id": "MCQ-09",
+   "page": 5,
+   "prompt": "<p>If <b><i>μ</i></b> <i>=γ</i> <b><i>J</i></b>, what is the magnitude of the ideal precession frequency?</p>",
+   "choices": [
+    "<i>ω<sub>p</sub>=|γ|B</i>.",
+    "<i>ω<sub>p</sub>=γ/B</i>.",
+    "<i>ω<sub>p</sub>=B<sup>2</sup>/|γ|</i>.",
+    "<i>ω<sub>p</sub></i> is independent of field."
+   ]
+  },
+  {
+   "id": "MCQ-10",
+   "page": 5,
+   "prompt": "<p>Why does magnetic torque alone not align an isolated atomic gyroscope with a static field?</p>",
+   "choices": [
+    "The torque is perpendicular to <b><i>J</i></b>, so it turns the direction without dissipating energy.",
+    "The torque is always zero.",
+    "Alignment is forbidden even when relaxation exists.",
+    "The magnetic moment cannot interact with a field."
+   ]
+  },
+  {
+   "id": "MCQ-11",
+   "page": 6,
+   "prompt": "<p>A slowly increasing uniform <i>B</i> along <i>z</i> creates what azimuthal electric field at radius <i>r<sub>⊥</sub></i>?</p>",
+   "choices": [
+    "<i>E<sub>φ</sub>=+(2)/(r<sub>⊥</sub> )(dB)/(dt)</i>.",
+    "<i>E<sub>φ</sub>=0</i> because <i>B</i> is spatially uniform.",
+    "<i>E<sub>φ</sub>=-(r<sub>⊥</sub> )/(2)(dB)/(dt)</i>.",
+    "<i>E<sub>φ</sub>=-r<sub>⊥</sub> B<sup>2</sup></i>."
+   ]
+  },
+  {
+   "id": "MCQ-12",
+   "page": 6,
+   "prompt": "<p>What sign has the field-induced orbital moment of a bound electron in the elementary diamagnetic calculation?</p>",
+   "choices": [
+    "It opposes the applied magnetic field.",
+    "It reinforces the field for every electron.",
+    "It is perpendicular to the field.",
+    "Its sign is random and averages to zero."
+   ]
+  },
+  {
+   "id": "MCQ-13",
+   "page": 6,
+   "prompt": "<p>For an isotropic electronic cloud, what relation is used in the elementary diamagnetic average?</p>",
+   "choices": [
+    "<i>mean(r<sub>⊥</sub> <sup>2</sup>)=(2)/(3)mean(r<sup>2</sup>)</i>.",
+    "<i>mean(r<sub>⊥</sub> <sup>2</sup>)=(1)/(3)mean(r<sup>2</sup>)</i>.",
+    "<i>mean(r<sub>⊥</sub> <sup>2</sup>)=2mean(r<sup>2</sup>)</i>.",
+    "<i>mean(r<sub>⊥</sub> <sup>2</sup>)=0</i>."
+   ]
+  },
+  {
+   "id": "MCQ-14",
+   "page": 6,
+   "prompt": "<p>What angular velocity makes the first-order magnetic force cancel the Coriolis force in Larmor's theorem?</p>",
+   "choices": [
+    "<b><i>ω</i></b><i><sub>L</sub>=+(q)/(m)</i> <b><i>B</i></b>.",
+    "<b><i>ω</i></b><i><sub>L</sub>=-(2m)/(q)</i> <b><i>B</i></b>.",
+    "<b><i>ω</i></b><i><sub>L</sub>=0</i> for a charged particle.",
+    "<b><i>ω</i></b><i><sub>L</sub>=-(q)/(2m)</i> <b><i>B</i></b>."
+   ]
+  },
+  {
+   "id": "MCQ-15",
+   "page": 6,
+   "prompt": "<p>Which assumption is essential to the simplest form of Larmor's theorem?</p>",
+   "choices": [
+    "Arbitrarily strong fields with all relativistic terms retained.",
+    "Only intrinsic spin with no orbital motion.",
+    "Weak uniform field and particles sharing the same charge-to-mass ratio in central-force motion.",
+    "A different charge-to-mass ratio for every particle is required."
+   ]
+  },
+  {
+   "id": "MCQ-16",
+   "page": 7,
+   "prompt": "<p>What does the Bohr-van Leeuwen theorem predict for a classical material in complete canonical thermal equilibrium?</p>",
+   "choices": [
+    "It must be strongly ferromagnetic.",
+    "It has universal negative susceptibility.",
+    "Its equilibrium magnetization is zero.",
+    "Its magnetization is quantized in half-integers."
+   ]
+  },
+  {
+   "id": "MCQ-17",
+   "page": 7,
+   "prompt": "<p>Which momentum must be shifted in the phase-space proof of the Bohr-van Leeuwen theorem?</p>",
+   "choices": [
+    "Only mechanical momentum while leaving the Hamiltonian unchanged.",
+    "Angular momentum quantum number <i>m<sub>j</sub></i>.",
+    "Photon momentum.",
+    "Canonical momentum."
+   ]
+  },
+  {
+   "id": "MCQ-18",
+   "page": 7,
+   "prompt": "<p>Why can a semiclassical induced-orbit argument give a useful diamagnetic response while classical equilibrium still gives zero magnetization?</p>",
+   "choices": [
+    "The two claims are identical contradictions with no resolution.",
+    "The orbit argument is a partial dynamical response picture, whereas the equilibrium theorem includes all phase-space and boundary cancellations.",
+    "The equilibrium theorem applies only when <i>B=0</i>.",
+    "Faraday's law is quantum mechanical."
+   ]
+  },
+  {
+   "id": "MCQ-19",
+   "page": 7,
+   "prompt": "<p>For total angular-momentum quantum number <i>j</i>, which set lists the allowed <i>m<sub>j</sub></i> values?</p>",
+   "choices": [
+    "Only <i>0</i> and <i>j</i>.",
+    "Every real number between <i>-j</i> and <i>j</i>.",
+    "<i>-j<sup>2</sup>,-j<sup>2</sup>+1,...,j<sup>2</sup></i>.",
+    "<i>-j,-j+1,...,j-1,j</i>."
+   ]
+  },
+  {
+   "id": "MCQ-20",
+   "page": 7,
+   "prompt": "<p>How many magnetic substates are in one angular-momentum multiplet with quantum number <i>j</i>?</p>",
+   "choices": [
+    "<i>j</i>.",
+    "<i>2j+1</i>.",
+    "<i>j<sup>2</sup></i>.",
+    "An infinite continuum."
+   ]
+  },
+  {
+   "id": "MCQ-21",
+   "page": 8,
+   "prompt": "<p>Which values may the quantum number <i>j</i> take?</p>",
+   "choices": [
+    "Nonnegative integers or half-integers.",
+    "Only positive irrational numbers.",
+    "Only even integers.",
+    "Any negative real number."
+   ]
+  },
+  {
+   "id": "MCQ-22",
+   "page": 8,
+   "prompt": "<p>What is the eigenvalue of total angular-momentum squared in a <i>j</i> multiplet?</p>",
+   "choices": [
+    "<b><i>J</i></b> <i><sup>2</sup>=j<sup>2</sup></i>ℏ<i><sup>2</sup></i>.",
+    "<b><i>J</i></b> <i><sup>2</sup>=m<sub>j</sub><sup>2</sup></i>ℏ<i><sup>2</sup></i> for every state.",
+    "<b><i>J</i></b> <i><sup>2</sup>=(2j+1)</i>ℏ.",
+    "<b><i>J</i></b> <i><sup>2</sup>=j(j+1)</i>ℏ<i><sup>2</sup></i>."
+   ]
+  },
+  {
+   "id": "MCQ-23",
+   "page": 8,
+   "prompt": "<p>For finite <i>j&gt;0</i>, how does the largest possible component <i>J<sub>z</sub>=j</i>ℏ compare with the total magnitude?</p>",
+   "choices": [
+    "It is larger.",
+    "It is exactly equal for every finite <i>j</i>.",
+    "The total magnitude is zero.",
+    "It is smaller than <i>√(j(j+1))</i>ℏ."
+   ]
+  },
+  {
+   "id": "MCQ-24",
+   "page": 8,
+   "prompt": "<p>In the simple weak-field Zeeman model with <b><i>μ</i></b> <i>=-gμ<sub>B</sub></i> <b><i>J</i></b> <i>/</i>ℏ, what is the energy of state <i>m<sub>j</sub></i>?</p>",
+   "choices": [
+    "<i>U<sub>m</sub><sub>j</sub></i> <i>=gμ<sub>B</sub>m<sub>j</sub>B</i>.",
+    "<i>U<sub>m</sub><sub>j</sub></i> <i>=-gμ<sub>B</sub>m<sub>j</sub>B</i> under the stated electron-moment convention.",
+    "<i>U<sub>m</sub><sub>j</sub></i> <i>=gμ<sub>B</sub>B/m<sub>j</sub></i>.",
+    "<i>U<sub>m</sub><sub>j</sub></i> is independent of <i>m<sub>j</sub></i>."
+   ]
+  },
+  {
+   "id": "MCQ-25",
+   "page": 8,
+   "prompt": "<p>What is the adjacent-level spacing in the simple linear Zeeman multiplet?</p>",
+   "choices": [
+    "<i>Δ U=gμ<sub>B</sub>/B</i>.",
+    "<i>Δ U=gμ<sub>B</sub>B</i>.",
+    "<i>Δ U=g<sup>2</sup>μ<sub>B</sub>B<sup>2</sup></i> in every weak field.",
+    "<i>Δ U=0</i> for all <i>B</i>."
+   ]
+  },
+  {
+   "id": "MCQ-26",
+   "page": 9,
+   "prompt": "<p>Where does a small diamagnetic sample move in a nonuniform field?</p>",
+   "choices": [
+    "The altered condition has no consequence in the stated model.",
+    "Toward the region of smaller <i>B<sup>2</sup></i>.",
+    "The governing trend reverses even though no directed quantity or sign was reversed.",
+    "The chapter's governing relation cannot address this case at all."
+   ]
+  },
+  {
+   "id": "MCQ-27",
+   "page": 9,
+   "prompt": "<p>What happens to the force if the applied field reverses while <i>B<sup>2</sup>(</i> <b><i>r</i></b> <i>)</i> is unchanged?</p>",
+   "choices": [
+    "Its direction and magnitude are unchanged.",
+    "The altered condition has no consequence in the stated model.",
+    "The governing trend reverses even though no directed quantity or sign was reversed.",
+    "The chapter's governing relation cannot address this case at all."
+   ]
+  },
+  {
+   "id": "MCQ-28",
+   "page": 9,
+   "prompt": "<p>Can a uniform field still exert torque on a misaligned permanent moment?</p>",
+   "choices": [
+    "The altered condition has no consequence in the stated model.",
+    "The governing trend reverses even though no directed quantity or sign was reversed.",
+    "Yes; <b><i>τ</i></b> <i>=</i> <b><i>μ</i></b> <i>×</i> <b><i>B</i></b>.",
+    "The chapter's governing relation cannot address this case at all."
+   ]
+  },
+  {
+   "id": "MCQ-29",
+   "page": 9,
+   "prompt": "<p>Does this ratio depend on circular-orbit radius or speed?</p>",
+   "choices": [
+    "The altered condition has no consequence in the stated model.",
+    "No; both quantities contain the same factor <i>vr</i>.",
+    "The governing trend reverses even though no directed quantity or sign was reversed.",
+    "The chapter's governing relation cannot address this case at all."
+   ]
+  },
+  {
+   "id": "MCQ-30",
+   "page": 9,
+   "prompt": "<p>How would the orientation change for a positive particle in the same orbit?</p>",
+   "choices": [
+    "The altered condition has no consequence in the stated model.",
+    "The governing trend reverses even though no directed quantity or sign was reversed.",
+    "The chapter's governing relation cannot address this case at all.",
+    "Moment and angular momentum would be parallel."
+   ]
+  },
+  {
+   "id": "MCQ-31",
+   "page": 10,
+   "prompt": "<p>Why is the nuclear magneton much smaller?</p>",
+   "choices": [
+    "The altered condition has no consequence in the stated model.",
+    "The governing trend reverses even though no directed quantity or sign was reversed.",
+    "The chapter's governing relation cannot address this case at all.",
+    "Its mass denominator is the much larger proton mass."
+   ]
+  },
+  {
+   "id": "MCQ-32",
+   "page": 10,
+   "prompt": "<p>Does a pure orbital electron contribution have the same ideal <i>g</i>-factor?</p>",
+   "choices": [
+    "The altered condition has no consequence in the stated model.",
+    "No; the orbital value is <i>g<sub>L</sub>=1</i>, while electron spin has <i>g<sub>s</sub></i> close to <i>2</i>.",
+    "The governing trend reverses even though no directed quantity or sign was reversed.",
+    "The chapter's governing relation cannot address this case at all."
+   ]
+  },
+  {
+   "id": "MCQ-33",
+   "page": 10,
+   "prompt": "<p>What geometrical direction has the torque?</p>",
+   "choices": [
+    "The altered condition has no consequence in the stated model.",
+    "Perpendicular to both <b><i>μ</i></b> and <b><i>B</i></b>.",
+    "The governing trend reverses even though no directed quantity or sign was reversed.",
+    "The chapter's governing relation cannot address this case at all."
+   ]
+  },
+  {
+   "id": "MCQ-34",
+   "page": 10,
+   "prompt": "<p>What happens to the precession direction when <b><i>B</i></b> reverses?</p>",
+   "choices": [
+    "The altered condition has no consequence in the stated model.",
+    "The governing trend reverses even though no directed quantity or sign was reversed.",
+    "The chapter's governing relation cannot address this case at all.",
+    "It reverses, while the positive frequency magnitude remains the same."
+   ]
+  },
+  {
+   "id": "MCQ-35",
+   "page": 10,
+   "prompt": "<p>What additional ingredient permits thermal alignment?</p>",
+   "choices": [
+    "The altered condition has no consequence in the stated model.",
+    "The governing trend reverses even though no directed quantity or sign was reversed.",
+    "A dissipative relaxation channel that exchanges energy and angular momentum with the environment.",
+    "The chapter's governing relation cannot address this case at all."
+   ]
+  },
+  {
+   "id": "MCQ-36",
+   "page": 11,
+   "prompt": "<p>Why does spatially uniform but time-varying <i>B</i> still create this field?</p>",
+   "choices": [
+    "Its changing flux through the loop is nonzero.",
+    "The altered condition has no consequence in the stated model.",
+    "The governing trend reverses even though no directed quantity or sign was reversed.",
+    "The chapter's governing relation cannot address this case at all."
+   ]
+  },
+  {
+   "id": "MCQ-37",
+   "page": 11,
+   "prompt": "<p>What happens to the induced moment when the applied field reverses?</p>",
+   "choices": [
+    "The altered condition has no consequence in the stated model.",
+    "The governing trend reverses even though no directed quantity or sign was reversed.",
+    "The chapter's governing relation cannot address this case at all.",
+    "It reverses too, continuing to oppose the new field."
+   ]
+  },
+  {
+   "id": "MCQ-38",
+   "page": 11,
+   "prompt": "<p>What induced moment follows for one electron?</p>",
+   "choices": [
+    "The altered condition has no consequence in the stated model.",
+    "<i>mean(Δμ<sub>z</sub>)=-e<sup>2</sup>mean(r<sup>2</sup>) B/(6m<sub>e</sub>)</i>.",
+    "The governing trend reverses even though no directed quantity or sign was reversed.",
+    "The chapter's governing relation cannot address this case at all."
+   ]
+  },
+  {
+   "id": "MCQ-39",
+   "page": 11,
+   "prompt": "<p>For an electron, how does the signed rotation compare with that for a positive charge?</p>",
+   "choices": [
+    "It reverses because <i>q</i> changes sign.",
+    "The altered condition has no consequence in the stated model.",
+    "The governing trend reverses even though no directed quantity or sign was reversed.",
+    "The chapter's governing relation cannot address this case at all."
+   ]
+  },
+  {
+   "id": "MCQ-40",
+   "page": 11,
+   "prompt": "<p>Why are centrifugal terms omitted in this approximation?</p>",
+   "choices": [
+    "The altered condition has no consequence in the stated model.",
+    "They are second order in the small rotation rate and therefore in <i>B</i>.",
+    "The governing trend reverses even though no directed quantity or sign was reversed.",
+    "The chapter's governing relation cannot address this case at all."
+   ]
+  },
+  {
+   "id": "MCQ-41",
+   "page": 12,
+   "prompt": "<p>Does the theorem deny classical cyclotron or precessional motion?</p>",
+   "choices": [
+    "The altered condition has no consequence in the stated model.",
+    "The governing trend reverses even though no directed quantity or sign was reversed.",
+    "The chapter's governing relation cannot address this case at all.",
+    "No; it concerns complete equilibrium magnetization, not every classical magnetic trajectory or transient."
+   ]
+  },
+  {
+   "id": "MCQ-42",
+   "page": 12,
+   "prompt": "<p>What key property of the integration domain makes the shift harmless?</p>",
+   "choices": [
+    "The altered condition has no consequence in the stated model.",
+    "The governing trend reverses even though no directed quantity or sign was reversed.",
+    "Each momentum integral covers the full momentum space.",
+    "The chapter's governing relation cannot address this case at all."
+   ]
+  },
+  {
+   "id": "MCQ-43",
+   "page": 12,
+   "prompt": "<p>What ingredient allows real equilibrium material magnetism?</p>",
+   "choices": [
+    "Quantum mechanics, including discrete states, statistics, and intrinsic moments.",
+    "The altered condition has no consequence in the stated model.",
+    "The governing trend reverses even though no directed quantity or sign was reversed.",
+    "The chapter's governing relation cannot address this case at all."
+   ]
+  },
+  {
+   "id": "MCQ-44",
+   "page": 12,
+   "prompt": "<p>What are the values for <i>j=3/2</i>?</p>",
+   "choices": [
+    "<i>m<sub>j</sub>=-3/2,-1/2,1/2,3/2</i>.",
+    "The altered condition has no consequence in the stated model.",
+    "The governing trend reverses even though no directed quantity or sign was reversed.",
+    "The chapter's governing relation cannot address this case at all."
+   ]
+  },
+  {
+   "id": "MCQ-45",
+   "page": 12,
+   "prompt": "<p>How many substates does <i>j=2</i> have?</p>",
+   "choices": [
+    "The altered condition has no consequence in the stated model.",
+    "The governing trend reverses even though no directed quantity or sign was reversed.",
+    "Five.",
+    "The chapter's governing relation cannot address this case at all."
+   ]
+  },
+  {
+   "id": "MCQ-46",
+   "page": 13,
+   "prompt": "<p>Why is <i>2j+1</i> always an integer?</p>",
+   "choices": [
+    "The altered condition has no consequence in the stated model.",
+    "The governing trend reverses even though no directed quantity or sign was reversed.",
+    "The chapter's governing relation cannot address this case at all.",
+    "Because <i>2j</i> is an integer for both integer and half-integer <i>j</i>."
+   ]
+  },
+  {
+   "id": "MCQ-47",
+   "page": 13,
+   "prompt": "<p>For <i>j=1/2</i>, what is <b><i>J</i></b> <i><sup>2</sup></i>?</p>",
+   "choices": [
+    "The altered condition has no consequence in the stated model.",
+    "The governing trend reverses even though no directed quantity or sign was reversed.",
+    "The chapter's governing relation cannot address this case at all.",
+    "<i>3</i>ℏ<i><sup>2</sup>/4</i>."
+   ]
+  },
+  {
+   "id": "MCQ-48",
+   "page": 13,
+   "prompt": "<p>What happens to the relative difference as <i>j</i> becomes very large?</p>",
+   "choices": [
+    "It becomes small, supporting an approximate classical limit.",
+    "The altered condition has no consequence in the stated model.",
+    "The governing trend reverses even though no directed quantity or sign was reversed.",
+    "The chapter's governing relation cannot address this case at all."
+   ]
+  },
+  {
+   "id": "MCQ-49",
+   "page": 13,
+   "prompt": "<p>For positive <i>gB</i>, which <i>m<sub>j</sub></i> has the lower energy: <i>+j</i> or <i>-j</i>?</p>",
+   "choices": [
+    "The altered condition has no consequence in the stated model.",
+    "<i>-j</i>.",
+    "The governing trend reverses even though no directed quantity or sign was reversed.",
+    "The chapter's governing relation cannot address this case at all."
+   ]
+  },
+  {
+   "id": "MCQ-50",
+   "page": 13,
+   "prompt": "<p>What happens to all substates at <i>B=0</i> in this model?</p>",
+   "choices": [
+    "The altered condition has no consequence in the stated model.",
+    "They become degenerate.",
+    "The governing trend reverses even though no directed quantity or sign was reversed.",
+    "The chapter's governing relation cannot address this case at all."
+   ]
+  },
+  {
+   "id": "FRQ-01",
+   "page": 14,
+   "title": "Weak-susceptibility force",
+   "prompt": "<p>A small isotropic sample of volume <i>V</i> and susceptibility <i>χ<sub>m</sub></i> sits in a slowly varying externally imposed magnetic field.</p><p><b>(a) (3 points)</b> Identify the moment, angular momentum, sign convention, physical regime, and classical or quantum status.</p><p><b>(b) (3 points)</b> Derive the requested moment ratio, precession, induced response, equilibrium theorem, quantization, or energy relation.</p><p><b>(c) (3 points)</b> Apply the result and interpret direction, state count, field dependence, force, or level splitting.</p><p><b>(d) (3 points)</b> Change one assumption, predict the result, and state a historical or domain-of-validity caution.</p>"
+  },
+  {
+   "id": "FRQ-02",
+   "page": 14,
+   "title": "Orbital moment-to-angular-momentum ratio",
+   "prompt": "<p>A particle of signed charge <i>q</i>, mass <i>m</i>, speed <i>v</i>, and circular-orbit radius <i>r</i> carries both current and mechanical angular momentum.</p><p><b>(a) (3 points)</b> Identify the moment, angular momentum, sign convention, physical regime, and classical or quantum status.</p><p><b>(b) (3 points)</b> Derive the requested moment ratio, precession, induced response, equilibrium theorem, quantization, or energy relation.</p><p><b>(c) (3 points)</b> Apply the result and interpret direction, state count, field dependence, force, or level splitting.</p><p><b>(d) (3 points)</b> Change one assumption, predict the result, and state a historical or domain-of-validity caution.</p>"
+  },
+  {
+   "id": "FRQ-03",
+   "page": 14,
+   "title": "Bohr and nuclear magneton scales",
+   "prompt": "<p>Compare the characteristic magnetic moments generated by one quantum of angular momentum for an electron and a proton.</p><p><b>(a) (3 points)</b> Identify the moment, angular momentum, sign convention, physical regime, and classical or quantum status.</p><p><b>(b) (3 points)</b> Derive the requested moment ratio, precession, induced response, equilibrium theorem, quantization, or energy relation.</p><p><b>(c) (3 points)</b> Apply the result and interpret direction, state count, field dependence, force, or level splitting.</p><p><b>(d) (3 points)</b> Change one assumption, predict the result, and state a historical or domain-of-validity caution.</p>"
+  },
+  {
+   "id": "FRQ-04",
+   "page": 14,
+   "title": "Quantum meaning of a g-factor",
+   "prompt": "<p>An atomic level has total angular momentum <b><i>J</i></b> and magnetic moment represented by <b><i>μ</i></b> <i>=-gμ<sub>B</sub></i> <b><i>J</i></b> <i>/</i>ℏ.</p><p><b>(a) (3 points)</b> Identify the moment, angular momentum, sign convention, physical regime, and classical or quantum status.</p><p><b>(b) (3 points)</b> Derive the requested moment ratio, precession, induced response, equilibrium theorem, quantization, or energy relation.</p><p><b>(c) (3 points)</b> Apply the result and interpret direction, state count, field dependence, force, or level splitting.</p><p><b>(d) (3 points)</b> Change one assumption, predict the result, and state a historical or domain-of-validity caution.</p>"
+  },
+  {
+   "id": "FRQ-05",
+   "page": 15,
+   "title": "Signed magnetic precession",
+   "prompt": "<p>A uniform field acts on a moment satisfying <b><i>μ</i></b> <i>=γ</i> <b><i>J</i></b>, where <i>γ</i> may be positive or negative.</p><p><b>(a) (3 points)</b> Identify the moment, angular momentum, sign convention, physical regime, and classical or quantum status.</p><p><b>(b) (3 points)</b> Derive the requested moment ratio, precession, induced response, equilibrium theorem, quantization, or energy relation.</p><p><b>(c) (3 points)</b> Apply the result and interpret direction, state count, field dependence, force, or level splitting.</p><p><b>(d) (3 points)</b> Change one assumption, predict the result, and state a historical or domain-of-validity caution.</p>"
+  },
+  {
+   "id": "FRQ-06",
+   "page": 15,
+   "title": "Precession, invariants, and relaxation",
+   "prompt": "<p>An initially tilted atomic moment is placed in a static uniform field, first in isolation and then weakly coupled to a thermal environment.</p><p><b>(a) (3 points)</b> Identify the moment, angular momentum, sign convention, physical regime, and classical or quantum status.</p><p><b>(b) (3 points)</b> Derive the requested moment ratio, precession, induced response, equilibrium theorem, quantization, or energy relation.</p><p><b>(c) (3 points)</b> Apply the result and interpret direction, state count, field dependence, force, or level splitting.</p><p><b>(d) (3 points)</b> Change one assumption, predict the result, and state a historical or domain-of-validity caution.</p>"
+  },
+  {
+   "id": "FRQ-07",
+   "page": 15,
+   "title": "Faraday-induction route to diamagnetism",
+   "prompt": "<p>A weak uniform <i>B(t)</i> along <i>z</i> is turned on slowly around a bound electron whose transverse distance from the axis is <i>r<sub>⊥</sub></i>.</p><p><b>(a) (3 points)</b> Identify the moment, angular momentum, sign convention, physical regime, and classical or quantum status.</p><p><b>(b) (3 points)</b> Derive the requested moment ratio, precession, induced response, equilibrium theorem, quantization, or energy relation.</p><p><b>(c) (3 points)</b> Apply the result and interpret direction, state count, field dependence, force, or level splitting.</p><p><b>(d) (3 points)</b> Change one assumption, predict the result, and state a historical or domain-of-validity caution.</p>"
+  },
+  {
+   "id": "FRQ-08",
+   "page": 15,
+   "title": "Isotropic diamagnetic average",
+   "prompt": "<p>An electronic state has a spherically symmetric probability distribution with known <i>mean(r<sup>2</sup>)</i>.</p><p><b>(a) (3 points)</b> Identify the moment, angular momentum, sign convention, physical regime, and classical or quantum status.</p><p><b>(b) (3 points)</b> Derive the requested moment ratio, precession, induced response, equilibrium theorem, quantization, or energy relation.</p><p><b>(c) (3 points)</b> Apply the result and interpret direction, state count, field dependence, force, or level splitting.</p><p><b>(d) (3 points)</b> Change one assumption, predict the result, and state a historical or domain-of-validity caution.</p>"
+  },
+  {
+   "id": "FRQ-09",
+   "page": 16,
+   "title": "From atomic induced moments to bulk susceptibility",
+   "prompt": "<p>A dilute material contains number density <i>N</i> of identical closed-shell atoms, each with several bound electrons of known mean-square radii.</p><p><b>(a) (3 points)</b> Identify the moment, angular momentum, sign convention, physical regime, and classical or quantum status.</p><p><b>(b) (3 points)</b> Derive the requested moment ratio, precession, induced response, equilibrium theorem, quantization, or energy relation.</p><p><b>(c) (3 points)</b> Apply the result and interpret direction, state count, field dependence, force, or level splitting.</p><p><b>(d) (3 points)</b> Change one assumption, predict the result, and state a historical or domain-of-validity caution.</p>"
+  },
+  {
+   "id": "FRQ-10",
+   "page": 16,
+   "title": "Deriving Larmor's rotating frame",
+   "prompt": "<p>Identical charged particles with charge-to-mass ratio <i>q/m</i> move under central forces in a weak uniform magnetic field.</p><p><b>(a) (3 points)</b> Identify the moment, angular momentum, sign convention, physical regime, and classical or quantum status.</p><p><b>(b) (3 points)</b> Derive the requested moment ratio, precession, induced response, equilibrium theorem, quantization, or energy relation.</p><p><b>(c) (3 points)</b> Apply the result and interpret direction, state count, field dependence, force, or level splitting.</p><p><b>(d) (3 points)</b> Change one assumption, predict the result, and state a historical or domain-of-validity caution.</p>"
+  },
+  {
+   "id": "FRQ-11",
+   "page": 16,
+   "title": "Limits of Larmor's theorem",
+   "prompt": "<p>A student applies the simple Larmor rotation to intrinsic electron spin in a strong nonuniform field inside a solid.</p><p><b>(a) (3 points)</b> Identify the moment, angular momentum, sign convention, physical regime, and classical or quantum status.</p><p><b>(b) (3 points)</b> Derive the requested moment ratio, precession, induced response, equilibrium theorem, quantization, or energy relation.</p><p><b>(c) (3 points)</b> Apply the result and interpret direction, state count, field dependence, force, or level splitting.</p><p><b>(d) (3 points)</b> Change one assumption, predict the result, and state a historical or domain-of-validity caution.</p>"
+  },
+  {
+   "id": "FRQ-12",
+   "page": 16,
+   "title": "Bohr-van Leeuwen partition proof",
+   "prompt": "<p>Classical charges in a fixed container are in canonical equilibrium at temperature <i>T</i> with Hamiltonian <i>H=Σ<sub>a</sub>[</i> <b><i>p</i></b><i><sub>a</sub>-q<sub>a</sub></i> <b><i>A</i></b> <i>(</i> <b><i>r</i></b><i><sub>a</sub>)]<sup>2</sup>/(2m<sub>a</sub>)+V</i>.</p><p><b>(a) (3 points)</b> Identify the moment, angular momentum, sign convention, physical regime, and classical or quantum status.</p><p><b>(b) (3 points)</b> Derive the requested moment ratio, precession, induced response, equilibrium theorem, quantization, or energy relation.</p><p><b>(c) (3 points)</b> Apply the result and interpret direction, state count, field dependence, force, or level splitting.</p><p><b>(d) (3 points)</b> Change one assumption, predict the result, and state a historical or domain-of-validity caution.</p>"
+  },
+  {
+   "id": "FRQ-13",
+   "page": 17,
+   "title": "Transient orbit versus classical equilibrium",
+   "prompt": "<p>One calculation predicts a current while a magnetic field is being turned on, but the Bohr-van Leeuwen theorem predicts zero equilibrium magnetization.</p><p><b>(a) (3 points)</b> Identify the moment, angular momentum, sign convention, physical regime, and classical or quantum status.</p><p><b>(b) (3 points)</b> Derive the requested moment ratio, precession, induced response, equilibrium theorem, quantization, or energy relation.</p><p><b>(c) (3 points)</b> Apply the result and interpret direction, state count, field dependence, force, or level splitting.</p><p><b>(d) (3 points)</b> Change one assumption, predict the result, and state a historical or domain-of-validity caution.</p>"
+  },
+  {
+   "id": "FRQ-14",
+   "page": 17,
+   "title": "Enumerating a quantum multiplet",
+   "prompt": "<p>A level has total angular-momentum quantum number <i>j=2</i>, and <i>z</i> is chosen as the measurement axis.</p><p><b>(a) (3 points)</b> Identify the moment, angular momentum, sign convention, physical regime, and classical or quantum status.</p><p><b>(b) (3 points)</b> Derive the requested moment ratio, precession, induced response, equilibrium theorem, quantization, or energy relation.</p><p><b>(c) (3 points)</b> Apply the result and interpret direction, state count, field dependence, force, or level splitting.</p><p><b>(d) (3 points)</b> Change one assumption, predict the result, and state a historical or domain-of-validity caution.</p>"
+  },
+  {
+   "id": "FRQ-15",
+   "page": 17,
+   "title": "Half-integer angular momentum",
+   "prompt": "<p>A spin-<i>3/2</i> level enters a Stern-Gerlach-type field gradient.</p><p><b>(a) (3 points)</b> Identify the moment, angular momentum, sign convention, physical regime, and classical or quantum status.</p><p><b>(b) (3 points)</b> Derive the requested moment ratio, precession, induced response, equilibrium theorem, quantization, or energy relation.</p><p><b>(c) (3 points)</b> Apply the result and interpret direction, state count, field dependence, force, or level splitting.</p><p><b>(d) (3 points)</b> Change one assumption, predict the result, and state a historical or domain-of-validity caution.</p>"
+  },
+  {
+   "id": "FRQ-16",
+   "page": 17,
+   "title": "Recovering the j(j+1) magnitude",
+   "prompt": "<p>Use rotational symmetry and the uniformly averaged <i>m<sub>j</sub></i> values of one <i>j</i> multiplet to infer the total angular-momentum magnitude.</p><p><b>(a) (3 points)</b> Identify the moment, angular momentum, sign convention, physical regime, and classical or quantum status.</p><p><b>(b) (3 points)</b> Derive the requested moment ratio, precession, induced response, equilibrium theorem, quantization, or energy relation.</p><p><b>(c) (3 points)</b> Apply the result and interpret direction, state count, field dependence, force, or level splitting.</p><p><b>(d) (3 points)</b> Change one assumption, predict the result, and state a historical or domain-of-validity caution.</p>"
+  },
+  {
+   "id": "FRQ-17",
+   "page": 18,
+   "title": "Linear Zeeman multiplet",
+   "prompt": "<p>An electron-based atomic level has <i>j=1</i>, positive <i>g</i>, and a weak field <i>B</i> along <i>z</i>.</p><p><b>(a) (3 points)</b> Identify the moment, angular momentum, sign convention, physical regime, and classical or quantum status.</p><p><b>(b) (3 points)</b> Derive the requested moment ratio, precession, induced response, equilibrium theorem, quantization, or energy relation.</p><p><b>(c) (3 points)</b> Apply the result and interpret direction, state count, field dependence, force, or level splitting.</p><p><b>(d) (3 points)</b> Change one assumption, predict the result, and state a historical or domain-of-validity caution.</p>"
+  },
+  {
+   "id": "FRQ-18",
+   "page": 18,
+   "title": "Moment from an energy slope",
+   "prompt": "<p>A spectroscopic line from one magnetic substate has weak-field energy <i>U(B)=U<sub>0</sub>+α B</i>.</p><p><b>(a) (3 points)</b> Identify the moment, angular momentum, sign convention, physical regime, and classical or quantum status.</p><p><b>(b) (3 points)</b> Derive the requested moment ratio, precession, induced response, equilibrium theorem, quantization, or energy relation.</p><p><b>(c) (3 points)</b> Apply the result and interpret direction, state count, field dependence, force, or level splitting.</p><p><b>(d) (3 points)</b> Change one assumption, predict the result, and state a historical or domain-of-validity caution.</p>"
+  },
+  {
+   "id": "FRQ-19",
+   "page": 18,
+   "title": "Field reversal and thermal scale",
+   "prompt": "<p>A <i>j</i> multiplet with positive <i>g</i> is in a field and weakly coupled to a heat bath at temperature <i>T</i>.</p><p><b>(a) (3 points)</b> Identify the moment, angular momentum, sign convention, physical regime, and classical or quantum status.</p><p><b>(b) (3 points)</b> Derive the requested moment ratio, precession, induced response, equilibrium theorem, quantization, or energy relation.</p><p><b>(c) (3 points)</b> Apply the result and interpret direction, state count, field dependence, force, or level splitting.</p><p><b>(d) (3 points)</b> Change one assumption, predict the result, and state a historical or domain-of-validity caution.</p>"
+  },
+  {
+   "id": "FRQ-20",
+   "page": 18,
+   "title": "Classical-quantum model audit",
+   "prompt": "<p>A report claims that a literal classical electron orbit, Larmor's theorem, and a continuous orientation distribution fully explain all atomic magnetism and Zeeman spectra.</p><p><b>(a) (3 points)</b> Identify the moment, angular momentum, sign convention, physical regime, and classical or quantum status.</p><p><b>(b) (3 points)</b> Derive the requested moment ratio, precession, induced response, equilibrium theorem, quantization, or energy relation.</p><p><b>(c) (3 points)</b> Apply the result and interpret direction, state count, field dependence, force, or level splitting.</p><p><b>(d) (3 points)</b> Change one assumption, predict the result, and state a historical or domain-of-validity caution.</p>"
+  }
+ ]
+});

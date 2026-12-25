@@ -1,0 +1,402 @@
+Feynman.add('3-19', 'lessons', [
+ {
+  "id": "1",
+  "title": "Schrödinger's equation for the hydrogen atom",
+  "page": 3,
+  "groups": [
+   {
+    "body": "<p>How does a three-dimensional wave equation turn the attraction between one proton and one electron into a calculable stationary-state problem?</p>"
+   },
+   {
+    "body": "<p>Treat the proton as fixed at the origin, neglect electron spin, relativity, recoil, and magnetic interactions, and measure energy from a separated electron and proton. The electron then has mass <i>m<sub>e</sub></i> and moves in a central potential. To keep units transparent, write <i>κ=e<sup>2</sup>/(4πε<sub>0</sub>)</i> in SI; the official chapter writes the same Coulomb strength simply as <i>e<sup>2</sup></i>. The stationary spatial amplitude is not a material density. Its absolute square is a probability density after normalization.</p><span class=\"fl-display\">i\\hbar \\frac{\\partial \\Psi}{\\partial t}=\\left[-\\frac{\\hbar ^2}{2m_e}\\nabla ^2-\\frac\\kappa r\\right]\\Psi,\\quad\\Psi(\\mathbf r,t)=e^{-iEt/\\hbar }\\psi (\\mathbf r)</span>",
+    "heading": "Building the model"
+   },
+   {
+    "body": "<p>Insert the stationary time factor and cancel it to obtain <i>-</i>ℏ<i><sup>2</sup></i> ∇ <i><sup>2</sup>ψ/(2m<sub>e</sub>)=(E+κ/r)ψ</i>. Because the potential depends only on <i>r</i>, use <i>x=rsinθcosφ</i>, <i>y=rsinθsinφ</i>, and <i>z=rcosθ</i>. The spherical Laplacian separates into a radial term <i>r<sup>−1</sup>∂<sub>r</sub><sup>2</sup>(rψ)</i> and an angular term divided by <i>r<sup>2</sup></i>. The central form implies rotational symmetry and conservation of orbital angular momentum. The omitted spin-orbit and relativistic effects later split levels that this approximation calls degenerate; replacing <i>m<sub>e</sub></i> by the reduced mass supplies the leading recoil correction.</p>",
+    "heading": "Derivation"
+   },
+   {
+    "body": "<p>The Coulomb field selects the radial coordinate, while rotational symmetry organizes angular dependence. A stationary state has a time-independent probability density even though its complex phase advances. Negative energy means only that the bound state lies below the chosen zero at infinite separation. Spectral lines arise from differences between allowed stationary energies, not from a classical electron radiating while circling the nucleus.</p>",
+    "heading": "What we can measure"
+   },
+   {
+    "body": "<p>Every Hamiltonian term has energy units. At large <i>r</i>, the potential tends to zero and a bound solution must decay. A global phase leaves all probabilities unchanged. If <i>κ</i> is set to zero, no discrete Coulomb bound spectrum remains. The spherical and Cartesian Laplacians must agree when applied to a test function such as <i>r<sup>2</sup>=x<sup>2</sup>+y<sup>2</sup>+z<sup>2</sup></i>.</p>",
+    "heading": "Independent checks"
+   },
+   {
+    "body": "<p>Finite proton mass, intrinsic spin, fine structure, radiative shifts, and external fields are outside this Hamiltonian. The central-field treatment is nevertheless the correct foundation for the large hydrogen energy scale and orbital shapes.</p>",
+    "heading": "Domain of validity"
+   },
+   {
+    "body": "<p>A stationary wavefunction is not a classical orbit or a charge cloud continuously smeared through space. It predicts a distribution of localized detection events, and its complex phase is essential even when its density is steady.</p>",
+    "heading": "Common mistake",
+    "kind": "alert"
+   },
+   {
+    "body": "<p>This setup supports atomic spectroscopy, separation in central potentials, orbital-angular-momentum classification, and controlled estimates of recoil or relativistic corrections.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/3-19T-05-17.webp\" alt=\"Spherical Coordinates · x · y · z · theta · r · spherical coordinates separate radial Coulomb motion from angular momentum\"></button><figcaption>Spherical coordinates align Coulomb symmetry with radial and angular pieces of the Laplacian.</figcaption></figure>",
+    "heading": "Applications"
+   }
+  ]
+ },
+ {
+  "id": "2",
+  "title": "Spherically symmetric solutions",
+  "page": 5,
+  "groups": [
+   {
+    "body": "<p>Why does requiring a finite, normalizable <i>s</i>-state convert a continuous family of formal solutions into the discrete hydrogen energies?</p>"
+   },
+   {
+    "body": "<p>For an angularly independent state, orbital angular momentum is zero and the angular part of the Laplacian vanishes. Define the Bohr scale <i>a<sub>0</sub>=</i>ℏ<i><sup>2</sup>/(m<sub>e</sub>κ)</i>, the Rydberg energy <i>E<sub>R</sub>=m<sub>e</sub>κ<sup>2</sup>/(2</i>ℏ<i><sup>2</sup>)</i>, the dimensionless radius <i>ρ=r/a<sub>0</sub></i>, and <i>ε=E/E<sub>R</sub></i>. With <i>f=ρψ</i>, the radial equation contains no dimensional constants. A bound state has <i>ε&lt;0</i>, is regular at the origin, and tends to zero at infinity.</p><span class=\"fl-display\">\\frac{d^2 f}{d\\rho ^2}=-\\left(\\varepsilon+\\frac2\\rho \\right)f,\\quad f=e^{-\\alpha \\rho }\\sum_{k=1}^\\infty a_k\\rho ^k,\\quad a_{k+1}=\\frac{2(\\alpha  k-1)}{k(k+1)}a_k</span>",
+    "heading": "Building the model"
+   },
+   {
+    "body": "<p>Choose <i>α<sup>2</sup>=-ε</i> so that the exponential supplies the desired large-radius decay. Substitution of the power series gives the recurrence. For generic <i>α</i>, its large-<i>k</i> coefficients reconstruct an <i>e<sup>2αρ</sup></i> contribution; after multiplication by <i>e<sup>−αρ</sup></i>, the result grows and is not normalizable. The escape occurs only when <i>α n=1</i> for a positive integer <i>n</i>, making <i>a<sub>n+1</sub></i> and all later coefficients zero. Thus <i>E<sub>n</sub>=-E<sub>R</sub>/n<sup>2</sup></i>. Choosing an overall coefficient later enforces normalization. The first unnormalized shapes are <i>e<sup>−ρ</sup></i>, <i>(1-ρ/2)e<sup>−ρ/2</sup></i>, and <i>(1-2ρ/3+2ρ<sup>2</sup>/27)e<sup>−ρ/3</sup></i>.</p>",
+    "heading": "Derivation"
+   },
+   {
+    "body": "<p>Quantization is a boundary-value result: acceptable behavior at both the origin and infinity is possible only for selected energies. The amplitude may change sign across radial nodes, but probability remains nonnegative. For an <i>s</i>-state, the probability in a shell is <i>4π r<sup>2</sup>|ψ|<sup>2</sup>dr</i>. Consequently the <i>1s</i> probability density is largest at the origin while the radial probability is zero there and reaches its maximum at one Bohr radius.</p>",
+    "heading": "What we can measure"
+   },
+   {
+    "body": "<p>The energy approaches zero from below as <i>n→∞</i>. The <i>n=1</i> polynomial has no radial node, <i>n=2</i> has one, and <i>n=3</i> has two. Substitution of each displayed shape into the dimensionless equation checks both coefficients and energy. Multiplying by a constant changes normalization but not nodes or energy.</p>",
+    "heading": "Independent checks"
+   },
+   {
+    "body": "<p>This construction treats only <i>l=0</i>. Continuum states with <i>E&gt;0</i> are not obtained by the terminating bound-state series, and finite-size or relativistic effects slightly alter the ideal spectrum.</p>",
+    "heading": "Domain of validity"
+   },
+   {
+    "body": "<p>A formal infinite series is not automatically a physical state. Normalizability is a separate condition, and the most probable radius must not be confused with the point at which the density is largest.</p>",
+    "heading": "Common mistake",
+    "kind": "alert"
+   },
+   {
+    "body": "<p>The method illustrates nondimensionalization, asymptotic factoring, power-series recurrences, boundary-induced quantization, radial probability distributions, and node counting.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/3-19T-06-19.webp\" alt=\"S State Radial Functions · radius · radial amplitude · 1s 2s 3s · higher s states acquire radial nodes while remaining finite at the proton\"></button><figcaption>The first three s-state amplitudes terminate, decay, and acquire successive radial nodes.</figcaption></figure>",
+    "heading": "Applications"
+   }
+  ]
+ },
+ {
+  "id": "3",
+  "title": "States with an angular dependence",
+  "page": 6,
+  "groups": [
+   {
+    "body": "<p>How can rotational symmetry determine the allowed angular patterns without solving every angular differential equation from scratch?</p>"
+   },
+   {
+    "body": "<p>A state of orbital angular momentum <i>l</i>ℏ has <i>2l+1</i> possible projections <i>m</i>ℏ, where <i>m=-l,-l+1,...,l</i>. Orbital <i>l</i> is an integer because a spatial wavefunction must admit an <i>m=0</i> component about any direction on which the particle can be found. Along a chosen axis, a particle at nonzero radius has zero orbital angular momentum about that axis, so only the projection-zero component contributes there. Rotating the original <i>z</i>-axis onto the observation direction converts this fact into the full angular amplitude.</p><span class=\"fl-display\">\\psi _{lm}(r,\\theta ,\\phi )=\\langle  l,0|R_y(\\theta )R_z(\\phi )|l,m\\rangle  F_l(r)=\\sqrt{\\frac{4\\pi}{2l+1}}Y_{lm}(\\theta ,\\phi )F_l(r)</span>",
+    "heading": "Building the model"
+   },
+   {
+    "body": "<p>For <i>l=1</i>, the three angular factors in the chapter's phase convention are <i>-sinθ e<sup>iφ</sup>/√(2)</i>, <i>cosθ</i>, and <i>sinθ e<sup>−iφ</sup>/√(2)</i> for <i>m=+1,0,-1</i>. Their absolute squares give observable angular distributions; their relative phases matter in coherent linear combinations. The spectroscopic letters are <i>s,p,d,f,g,h</i> for <i>l=0,1,2,3,4,5</i>. Inversion sends <i>(θ,φ)</i> to the opposite direction and multiplies every state of a fixed <i>l</i> by <i>(-1)<sup>l</sup></i>. The same rotation-amplitude reasoning describes an emitted spin-zero particle carrying orbital angular momentum away from an excited nucleus.</p>",
+    "heading": "Derivation"
+   },
+   {
+    "body": "<p>An orbital picture is a signed or complex amplitude pattern, not a hard-edged lobe occupied by an electron. The <i>m=0 p</i>-state has a nodal plane and opposite amplitude phase on its two sides, although both lobes have positive probability. Rotated real orbitals such as <i>p<sub>x</sub></i> and <i>p<sub>y</sub></i> are coherent combinations of the complex <i>m=±1</i> states, not those states separately.</p>",
+    "heading": "What we can measure"
+   },
+   {
+    "body": "<p>For fixed <i>l</i>, count exactly <i>2l+1</i> values of <i>m</i>. The squared <i>l=1,m=0</i> angular factor is proportional to <i>cos<sup>2</sup>θ</i> and vanishes in the equatorial plane. Inversion flips every <i>p</i>-amplitude and preserves every <i>d</i>-amplitude. Any normalized rotation among degenerate <i>m</i>-states preserves total probability.</p>",
+    "heading": "Independent checks"
+   },
+   {
+    "body": "<p>The discussion concerns orbital rather than intrinsic electron spin. External nonspherical fields can select an axis and mix or split angular states. Radial behavior remains to be determined from the radial equation.</p>",
+    "heading": "Domain of validity"
+   },
+   {
+    "body": "<p>The sign on an orbital lobe is not electric charge and not a negative probability. It records amplitude phase, which becomes observable through interference or matrix elements.</p>",
+    "heading": "Common mistake",
+    "kind": "alert"
+   },
+   {
+    "body": "<p>Spherical harmonics organize atomic orbitals, angular emission patterns, selection-rule reasoning, multipoles, and rotations of degenerate quantum states.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/3-19T-08-13.webp\" alt=\"Angular Orbitals · p-x p-y p-z · real p orbitals are linear combinations inside the degenerate l=1 subspace\"></button><figcaption>Spherical-harmonic phase patterns distinguish s, p, and d angular states from their probabilities.</figcaption></figure>",
+    "heading": "Applications"
+   }
+  ]
+ },
+ {
+  "id": "4",
+  "title": "The general solution for hydrogen",
+  "page": 8,
+  "groups": [
+   {
+    "body": "<p>How do separation of variables and regularity combine the radial and angular results into every nonrelativistic hydrogen bound state?</p>"
+   },
+   {
+    "body": "<p>Write the stationary wavefunction as a radial factor times a spherical harmonic. Substitution into the spherical Schrödinger equation separates all angle dependence from all radius dependence, so both sides equal a constant <i>K<sub>l</sub></i>. Evaluating the angular equation on a convenient highest-<i>m</i> harmonic gives <i>K<sub>l</sub>=l(l+1)</i>. The radial equation then resembles the <i>s</i>-equation plus a positive centrifugal pseudopotential.</p><span class=\"fl-display\">\\frac1r\\frac{d^2(rF_l)}{dr^2}=-\\frac{2m_e}{\\hbar ^2}\\left[E+\\frac\\kappa r-\\frac{l(l+1)\\hbar ^2}{2m_e r^2}\\right]F_l,\\quad E_n=-\\frac{E_R}{n^2}</span>",
+    "heading": "Building the model"
+   },
+   {
+    "body": "<p>The angular eigenvalue follows from <i>Y<sub>ll</sub></i> being proportional to <i>e<sup>ilφ</sup>sin<sup>l</sup>θ</i>. In the radial power series, the new recurrence is <i>a<sub>k+1</sub>=2(α k-1)a<sub>k</sub>/[k(k+1)-l(l+1)]</i>. The singular lowest-power condition sets coefficients below <i>a<sub>l+1</sub></i> to zero, while normalizability still terminates the polynomial at <i>k=n</i> with <i>α=1/n</i>. Therefore <i>l=0,1,...,n-1</i>, and <i>m=-l,...,l</i>. Near the origin, <i>F<sub>nl</sub></i> behaves as <i>r<sup>l</sup></i>. In a semiclassical comparison, <i>L<sup>2</sup>/(2m<sub>e</sub>r<sup>2</sup>)</i> becomes <i>l(l+1)</i>ℏ<i><sup>2</sup>/(2m<sub>e</sub>r<sup>2</sup>)</i>, explaining why nonzero angular momentum suppresses central amplitude.</p>",
+    "heading": "Derivation"
+   },
+   {
+    "body": "<p>The pure Coulomb energy depends on <i>n</i>, not separately on <i>l</i> or <i>m</i>. This degeneracy is special to the <i>1/r</i> potential. The quantum centrifugal term is not a new physical interaction; it is the radial bookkeeping of angular kinetic energy. A complete state needs all three integers and a normalization, while any coherent combination inside a degenerate energy subspace is also stationary as a ray.</p>",
+    "heading": "What we can measure"
+   },
+   {
+    "body": "<p>The allowed range <i>l≤ n-1</i> makes the lowest <i>p</i>-state <i>n=2</i> and the lowest <i>d</i>-state <i>n=3</i>. Summing <i>2l+1</i> over <i>l=0</i> through <i>n-1</i> gives <i>n<sup>2</sup></i> spatial states before spin. Setting <i>l=0</i> recovers the previous recurrence and radial equation. The centrifugal term dominates as <i>r→0</i> for <i>l&gt;0</i>.</p>",
+    "heading": "Independent checks"
+   },
+   {
+    "body": "<p>The <i>n</i>-only degeneracy is broken by spin-orbit coupling, relativistic corrections, radiative effects, external fields, and non-Coulomb screening in many-electron atoms.</p>",
+    "heading": "Domain of validity"
+   },
+   {
+    "body": "<p>The quantum number <i>m</i> does not alter the radial function or Coulomb energy here, and the appearance of <i>l(l+1)</i> must not be replaced by a classical <i>l<sup>2</sup></i> guess.</p>",
+    "heading": "Common mistake",
+    "kind": "alert"
+   },
+   {
+    "body": "<p>The result supplies the complete orbital basis used in atomic structure, perturbation theory, spectroscopy, chemical bonding, and central-potential scattering.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/3-19T-09-20.webp\" alt=\"Centrifugal Effective Potential · radius · effective potential · l &gt; 0 barrier · Coulomb tail · the l(l+1) centrifugal term suppresses high-l amplitude near the origin\"></button><figcaption>The positive inverse-square angular kinetic term suppresses high-l amplitude near the origin.</figcaption></figure>",
+    "heading": "Applications"
+   }
+  ]
+ },
+ {
+  "id": "5",
+  "title": "The hydrogen wave functions",
+  "page": 9,
+  "groups": [
+   {
+    "body": "<p>What spatial information is encoded by <i>n,l,m</i>, and how should orbital pictures, degeneracy, and nodes be interpreted?</p>"
+   },
+   {
+    "body": "<p>The principal number <i>n≥1</i> sets the ideal Coulomb energy. For each <i>n</i>, <i>l</i> ranges from zero to <i>n-1</i>, and each <i>l</i> has <i>2l+1</i> projections. The number of radial nodes is <i>n-l-1</i>; angular nodes supply the remaining structure. The <i>1s</i> state is nondegenerate spatially, spherically symmetric, and finite at the origin. Higher <i>s</i>-states alternate amplitude sign across spherical nodes. A <i>p</i>-state has one angular nodal plane in a suitably oriented real combination, while <i>d</i>-states have more complicated angular nodes.</p><span class=\"fl-display\">\\psi _{nlm}(r,\\theta ,\\phi )=R_{nl}(r)Y_{lm}(\\theta ,\\phi ),\\quad N_\\mathrm{spatial}(n)=\\sum_{l=0}^{n-1}(2l+1)=n^2,\\quad R_{nl}(r)\\sim r^l</span>",
+    "heading": "Building the model"
+   },
+   {
+    "body": "<p>For <i>n=2</i>, the spatial states are <i>2s</i> and three <i>2p</i> projections. Because all share one Coulomb energy, any normalized combination of the <i>p</i>-triplet is stationary. Choosing <i>p<sub>z</sub>=|1,0</i>⟩, one convenient phase convention gives <i>p<sub>x</sub>=-(|1,+1</i>⟩<i>-|1,-1</i>⟩<i>)/√(2)</i> and <i>p<sub>y</sub>=-(|1,+1</i>⟩<i>+|1,-1</i>⟩<i>)/(i√(2))</i>. The phase lobes rotate with the chosen combination. The factor <i>r<sup>l</sup></i> makes all <i>l&gt;0</i> amplitudes vanish at the nucleus and increasingly suppresses small-radius probability as <i>l</i> grows.</p>",
+    "heading": "Derivation"
+   },
+   {
+    "body": "<p>Orbital drawings usually show isosurfaces or qualitative high-density regions and encode phase by colors or signs. They are not electron trajectories, containers, or measurements of a permanent classical shape in an isolated spherically symmetric ensemble. Degenerate combinations allow an orbital aligned with an apparatus or bond even though the <i>L<sub>z</sub></i> basis uses complex angular functions.</p>",
+    "heading": "What we can measure"
+   },
+   {
+    "body": "<p>For <i>n=3</i>, state counting gives one <i>3s</i>, three <i>3p</i>, and five <i>3d</i> spatial states. Their radial-node counts are two, one, and zero. Every <i>l&gt;0</i> radial amplitude vanishes at <i>r=0</i>. A unitary change from <i>m</i>-states to real orbitals preserves orthonormality and total probability.</p>",
+    "heading": "Independent checks"
+   },
+   {
+    "body": "<p>Pictures omit electron spin and usually suppress radial normalization and exact contour values. Weak perturbations can select particular combinations and lift degeneracy, so the preferred orbital basis depends on the physical question.</p>",
+    "heading": "Domain of validity"
+   },
+   {
+    "body": "<p>The <i>p<sub>x</sub></i> and <i>p<sub>y</sub></i> orbitals are not the <i>m=+1</i> and <i>m=-1</i> eigenstates. They are coherent superpositions, and their opposite lobe signs represent phase rather than charge.</p>",
+    "heading": "Common mistake",
+    "kind": "alert"
+   },
+   {
+    "body": "<p>Node counting and real-orbital construction guide chemical hybridization, transition amplitudes, field-induced splitting, and qualitative interpretation of atomic images.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/3-19T-11-18.webp\" alt=\"Hydrogen Energy Levels · n=1 · n=2 · n=3 · n=4 · n=5 · ionization · Coulomb levels depend on n alone and crowd toward zero energy\"></button><figcaption>Allowed l multiplets and degeneracies assemble under each ideal Coulomb principal energy.</figcaption></figure>",
+    "heading": "Applications"
+   }
+  ]
+ },
+ {
+  "id": "6",
+  "title": "The periodic table",
+  "page": 11,
+  "groups": [
+   {
+    "body": "<p>How far can hydrogenic orbitals, Pauli exclusion, screening, and electron repulsion explain recurring chemical behavior in many-electron atoms?</p>"
+   },
+   {
+    "body": "<p>An exact <i>Z</i>-electron wavefunction depends on all electron coordinates and contains nucleus-electron attractions plus every electron-electron repulsion. The working approximation replaces the other electrons by an average spherically symmetric field, so each electron occupies a hydrogen-like central-field orbital. Angular labels remain <i>l,m</i>, but the radial potential is no longer exactly <i>1/r</i>, so energies depend on both <i>n</i> and <i>l</i>. Including two spin projections gives each subshell capacity <i>2(2l+1)</i>. The exclusion principle permits at most one electron in each one-particle spin orbital.</p><span class=\"fl-display\">H=\\sum_i\\left[-\\frac{\\hbar ^2}{2m_e}\\nabla _i^2-\\frac{Z\\kappa}{r_i}\\right]+\\sum_{i&lt;j}\\frac{\\kappa}{r_{ij}},\\quad C_l=2(2l+1)</span>",
+    "heading": "Building the model"
+   },
+   {
+    "body": "<p>Two helium electrons fill <i>1s</i> with opposite spins. In lithium, a <i>2s</i> electron penetrates the screened core and samples more nuclear charge than a <i>2p</i> electron, placing <i>2s</i> lower. Filling <i>2s</i> and <i>2p</i> through neon explains the large noble-gas ionization energy and recurrence from sodium through argon. Within a partly filled <i>p</i>-shell, occupying different spatial orientations first reduces repulsion; the first forced pairing at oxygen and sulfur makes an electron easier to remove than a smooth trend suggests. After argon, <i>4s</i> lies just below <i>3d</i>, but their ordering shifts with occupancy. This near-degeneracy produces <i>3d<sup>5</sup>4s<sup>1</sup></i> chromium, <i>3d<sup>10</sup>4s<sup>1</sup></i> copper, and variable transition-metal valence. Gallium through krypton then fills <i>4p</i>.</p>",
+    "heading": "Derivation"
+   },
+   {
+    "body": "<p>Chemical periodicity reflects repeating outer-shell patterns, but configuration labels are an approximation to correlated many-electron states. Filled low-energy shells resist both loss and gain of electrons, explaining noble-gas inactivity. A filled <i>s</i>-subshell alone is not enough: beryllium and magnesium remain reactive because their occupied outer subshells are relatively high in energy. Ionization energy is an energetic removal cost, not a direct count of filled boxes.</p>",
+    "heading": "What we can measure"
+   },
+   {
+    "body": "<p>Capacities are two for <i>s</i>, six for <i>p</i>, and ten for <i>d</i>. H and Li have low-occupancy outer <i>s</i>-states, while He, Ne, Ar, and Kr complete low-energy shells. Nitrogen's three <i>p</i>-electrons can occupy distinct orientations before oxygen must pair. The Cr and Cu configurations test whether near-degenerate <i>4s</i> and <i>3d</i> energies are treated flexibly rather than as an inflexible filling slogan.</p>",
+    "heading": "Independent checks"
+   },
+   {
+    "body": "<p>The mean central field omits detailed correlation, nonspherical interactions, relativistic effects, and environment-dependent orbital energies. It gives a qualitative map rather than exact ionization energies or universal configuration orderings.</p>",
+    "heading": "Domain of validity"
+   },
+   {
+    "body": "<p>Hydrogen's <i>n</i>-only energy rule does not survive screening, and the periodic table cannot be derived by blindly filling an immutable list of isolated-atom levels.</p>",
+    "heading": "Common mistake",
+    "kind": "alert"
+   },
+   {
+    "body": "<p>The model explains shell capacities, ionization trends, valence, noble gases, transition-metal exceptions, and why orbital penetration matters in chemical structure.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/3-19T-12-18.webp\" alt=\"Periodic Shell Filling · 1s 2s 2p 3s 3p 4s/3d · filling order shaped by screening and penetration · subshell capacities and near-degeneracies organize periodic chemistry\"></button><figcaption>Screening, capacity, p-shell pairing, and close 4s-3d competition organize the first 36 elements.</figcaption></figure>",
+    "heading": "Applications"
+   }
+  ]
+ },
+ {
+  "id": "examples",
+  "title": "Worked examples and concept checks",
+  "page": 12,
+  "groups": [
+   {
+    "body": "<p><b>Problem.</b> Compute the natural length and energy from <i>κ=e<sup>2</sup>/(4πε<sub>0</sub>)</i>, and explain how the chapter's <i>e<sup>2</sup></i> shorthand relates to SI.</p><p><b>Representation.</b> Balance kinetic scale ℏ<i><sup>2</sup>/(2m<sub>e</sub>a<sup>2</sup>)</i> against Coulomb scale <i>κ/a</i>, then retain the same Coulomb-strength symbol consistently.</p><p><b>Solution.</b> The balance gives <i>a<sub>0</sub>=</i>ℏ<i><sup>2</sup>/(m<sub>e</sub>κ)</i>. Substitution gives <i>E<sub>R</sub>=m<sub>e</sub>κ<sup>2</sup>/(2</i>ℏ<i><sup>2</sup>)</i>, approximately <i>13.6 eV</i>. In Gaussian-style notation one writes <i>κ</i> as <i>e<sup>2</sup></i>; inserting another <i>4πε<sub>0</sub></i> afterward would double-count the conversion.</p><p><b>Physical interpretation.</b> Nondimensionalization exposes the physical size and binding scale before any series algebra.</p><p><b>Verification.</b> <i>a<sub>0</sub></i> has length units and <i>E<sub>R</sub>a<sub>0</sub>=κ/2</i>.</p><p><b>Extension.</b> Replace <i>m<sub>e</sub></i> by the electron-proton reduced mass and estimate the fractional spectral shift.</p><p><b>Why this solution is trustworthy.</b> The independent check is: <i>a<sub>0</sub></i> has length units and <i>E<sub>R</sub>a<sub>0</sub>=κ/2</i>. For the extension-Replace <i>m<sub>e</sub></i> by the electron-proton reduced mass and estimate the fractional spectral shift.-identify the first equation or modeling assumption that changes before recomputing the result.</p>",
+    "heading": "Worked Example 1 - Atomic units without unit mixing",
+    "kind": "example"
+   },
+   {
+    "body": "<p><b>Problem.</b> Use the s-state recurrence with <i>α=1/2</i> and <i>a<sub>1</sub>=1</i> to obtain the polynomial.</p><p><b>Representation.</b> Evaluate the recurrence at <i>k=1</i> and then test the next coefficient.</p><p><b>Solution.</b> The recurrence gives <i>a<sub>2</sub>=2(1/2-1)/(1·2)=-1/2</i>. At <i>k=2</i>, the numerator vanishes, so all later coefficients vanish. Thus <i>ψ<sub>2s</sub></i> is proportional to <i>(1-ρ/2)e<sup>−ρ/2</sup></i>, with one node at <i>ρ=2</i>.</p><p><b>Physical interpretation.</b> A discrete energy is what turns the divergent infinite series into a decaying polynomial times an exponential.</p><p><b>Verification.</b> Substitution into the dimensionless radial equation gives <i>ε=-1/4</i>.</p><p><b>Extension.</b> Repeat for <i>n=3</i> and verify two positive radial roots.</p><p><b>Why this solution is trustworthy.</b> The independent check is: Substitution into the dimensionless radial equation gives <i>ε=-1/4</i>. For the extension-Repeat for <i>n=3</i> and verify two positive radial roots.-identify the first equation or modeling assumption that changes before recomputing the result.</p>",
+    "heading": "Worked Example 2 - Termination of the 2s series",
+    "kind": "example"
+   },
+   {
+    "body": "<p><b>Problem.</b> For normalized <i>1s</i>, compare the pointwise density with the shell probability.</p><p><b>Representation.</b> Use <i>|ψ|<sup>2</sup> ∝ e<sup>−2r/a</sup><sub>0</sub></i> and multiply by the spherical volume factor.</p><p><b>Solution.</b> The density decreases monotonically and is largest at <i>r=0</i>. The radial density is proportional to <i>r<sup>2</sup>e<sup>−2r/a</sup><sub>0</sub></i>. Its derivative contains <i>2r(1-r/a<sub>0</sub>)e<sup>−2r/a</sup><sub>0</sub></i>, so the nonzero maximum is <i>r=a<sub>0</sub></i>.</p><p><b>Physical interpretation.</b> A finite density at one point does not make a finite probability at that zero-volume point.</p><p><b>Verification.</b> The radial density vanishes at both <i>r=0</i> and infinity.</p><p><b>Extension.</b> Find the mean radius and compare it with the most probable radius.</p><p><b>Why this solution is trustworthy.</b> The independent check is: The radial density vanishes at both <i>r=0</i> and infinity. For the extension-Find the mean radius and compare it with the most probable radius.-identify the first equation or modeling assumption that changes before recomputing the result.</p>",
+    "heading": "Worked Example 3 - Density maximum versus radial maximum",
+    "kind": "example"
+   },
+   {
+    "body": "<p><b>Problem.</b> Find relative detection probabilities along the z-axis and in the equatorial plane for <i>Y<sub>10</sub> ∝ cosθ</i>.</p><p><b>Representation.</b> Square the amplitude only after identifying its phase and angular node.</p><p><b>Solution.</b> The relative angular probability is <i>cos<sup>2</sup>θ</i>. It is maximal at <i>θ=0,π</i> and zero at <i>θ=π/2</i>. The amplitude changes sign across the equatorial plane, whereas the probability does not.</p><p><b>Physical interpretation.</b> The nodal plane is an amplitude-interference feature, not a sheet repelling a classical electron.</p><p><b>Verification.</b> The distribution is independent of <i>φ</i> and has odd orbital parity.</p><p><b>Extension.</b> Rotate the orbital to the x-axis and state its expression in the m-basis.</p><p><b>Why this solution is trustworthy.</b> The independent check is: The distribution is independent of <i>φ</i> and has odd orbital parity. For the extension-Rotate the orbital to the x-axis and state its expression in the m-basis.-identify the first equation or modeling assumption that changes before recomputing the result.</p>",
+    "heading": "Worked Example 4 - Angular probability of a pz state",
+    "kind": "example"
+   },
+   {
+    "body": "<p><b>Problem.</b> Verify <i>K<sub>l</sub>=l(l+1)</i> using <i>Y<sub>ll</sub> ∝ e<sup>ilφ</sup>sin<sup>l</sup>θ</i>.</p><p><b>Representation.</b> Apply the angular differential operator and collect the common function.</p><p><b>Solution.</b> The phi derivative contributes <i>-l<sup>2</sup>/sin<sup>2</sup>θ</i>. Combining it with the differentiated <i>sin<sup>l</sup>θ</i> terms cancels the angle-dependent pieces and leaves <i>-l(l+1)Y<sub>ll</sub></i>. Hence the radial equation uses <i>K<sub>l</sub>=l(l+1)</i>.</p><p><b>Physical interpretation.</b> Rotational representation theory and differential separation yield the same eigenvalue.</p><p><b>Verification.</b> For <i>l=0</i>, the constant is zero; for <i>l=1</i>, it is two.</p><p><b>Extension.</b> Verify the <i>l=1,m=0</i> case directly with <i>Y ∝ cosθ</i>.</p><p><b>Why this solution is trustworthy.</b> The independent check is: For <i>l=0</i>, the constant is zero; for <i>l=1</i>, it is two. For the extension-Verify the <i>l=1,m=0</i> case directly with <i>Y ∝ cosθ</i>.-identify the first equation or modeling assumption that changes before recomputing the result.</p>",
+    "heading": "Worked Example 5 - Finding the angular separation constant",
+    "kind": "example"
+   },
+   {
+    "body": "<p><b>Problem.</b> Compare the small-r behavior of s, p, and d radial amplitudes.</p><p><b>Representation.</b> Keep the most singular inverse-square term and test a power <i>F~ r<sup>s</sup></i>.</p><p><b>Solution.</b> The leading radial equation requires <i>s(s+1)=l(l+1)</i>; regularity selects <i>s=l</i>, not the singular <i>s=-l-1</i>. Thus s, p, and d amplitudes behave as <i>1,r,r<sup>2</sup></i> near the center.</p><p><b>Physical interpretation.</b> Angular kinetic energy makes high-l states avoid the nucleus without invoking a new force.</p><p><b>Verification.</b> Only the <i>l=0</i> regular solution can remain nonzero at <i>r=0</i>.</p><p><b>Extension.</b> Predict which orbital is most affected by a contact perturbation at the nucleus.</p><p><b>Why this solution is trustworthy.</b> The independent check is: Only the <i>l=0</i> regular solution can remain nonzero at <i>r=0</i>. For the extension-Predict which orbital is most affected by a contact perturbation at the nucleus.-identify the first equation or modeling assumption that changes before recomputing the result.</p>",
+    "heading": "Worked Example 6 - Centrifugal suppression near the origin",
+    "kind": "example"
+   },
+   {
+    "body": "<p><b>Problem.</b> Count spatial and spin states for ideal hydrogen with <i>n=3</i>.</p><p><b>Representation.</b> List <i>l=0,1,2</i>, count <i>2l+1</i>, then include two spin projections separately.</p><p><b>Solution.</b> The spatial counts are <i>1+3+5=9=n<sup>2</sup></i>. Including electron spin doubles this to eighteen states before fine structure or external fields are considered.</p><p><b>Physical interpretation.</b> Degeneracy is a property of the Hamiltonian and retained degrees of freedom.</p><p><b>Verification.</b> Every listed l obeys <i>l≤ n-1</i>.</p><p><b>Extension.</b> Describe which interactions can split this manifold.</p><p><b>Why this solution is trustworthy.</b> The independent check is: Every listed l obeys <i>l≤ n-1</i>. For the extension-Describe which interactions can split this manifold.-identify the first equation or modeling assumption that changes before recomputing the result.</p>",
+    "heading": "Worked Example 7 - Counting the n=3 manifold",
+    "kind": "example"
+   },
+   {
+    "body": "<p><b>Problem.</b> Build real axis-oriented orbitals from <i>|1,+1</i>⟩ and <i>|1,-1</i>⟩.</p><p><b>Representation.</b> Combine complex-conjugate angular factors with phases that isolate x/r or y/r.</p><p><b>Solution.</b> One convention is <i>p<sub>x</sub>=-(|1,+1</i>⟩<i>-|1,-1</i>⟩<i>)/√(2)</i> and <i>p<sub>y</sub>=-(|1,+1</i>⟩<i>+|1,-1</i>⟩<i>)/(i√(2))</i>. They are normalized and mutually orthogonal.</p><p><b>Physical interpretation.</b> Geometry may favor a real basis even though <i>L<sub>z</sub></i> favors complex eigenstates.</p><p><b>Verification.</b> The change-of-basis matrix is unitary.</p><p><b>Extension.</b> Determine whether either real orbital has a definite <i>L<sub>z</sub></i>.</p><p><b>Why this solution is trustworthy.</b> The independent check is: The change-of-basis matrix is unitary. For the extension-Determine whether either real orbital has a definite <i>L<sub>z</sub></i>.-identify the first equation or modeling assumption that changes before recomputing the result.</p>",
+    "heading": "Worked Example 8 - Constructing real px and py orbitals",
+    "kind": "example"
+   },
+   {
+    "body": "<p><b>Problem.</b> Write the two-electron Hamiltonian and identify the term preventing two independent hydrogen equations.</p><p><b>Representation.</b> Separate one-electron kinetic and nuclear attractions from mutual repulsion.</p><p><b>Solution.</b> The Hamiltonian contains <i>κ/r<sub>12</sub></i> in addition to the two <i>-2κ/r<sub>i</sub></i> attractions. Since <i>r<sub>12</sub>=|</i> <b><i>r</i></b><i><sub>1</sub>-</i> <b><i>r</i></b><i><sub>2</sub>|</i> depends on both coordinates, independently solved products miss correlation.</p><p><b>Physical interpretation.</b> The central-field model replaces a coupled many-body problem by an average potential.</p><p><b>Verification.</b> Removing electron repulsion makes the Hamiltonian a sum of two commuting pieces.</p><p><b>Extension.</b> Explain why opposite spins allow both electrons in the 1s spatial orbital.</p><p><b>Why this solution is trustworthy.</b> The independent check is: Removing electron repulsion makes the Hamiltonian a sum of two commuting pieces. For the extension-Explain why opposite spins allow both electrons in the 1s spatial orbital.-identify the first equation or modeling assumption that changes before recomputing the result.</p>",
+    "heading": "Worked Example 9 - Why helium is not separable",
+    "kind": "example"
+   },
+   {
+    "body": "<p><b>Problem.</b> Explain the third electron's orbital choice in lithium.</p><p><b>Representation.</b> Compare small-radius amplitudes and effective nuclear charge sampled inside the 1s shell.</p><p><b>Solution.</b> A 2s wavefunction has nonzero inner-region amplitude, while <i>2p~ r</i> vanishes at the center. The 2s electron penetrates screening and samples more of the <i>+3e</i> attraction, lowering its energy.</p><p><b>Physical interpretation.</b> Once the potential is not Coulombic, equal-n states need not remain degenerate.</p><p><b>Verification.</b> The conclusion is consistent with <i>1s<sup>2</sup>2s<sup>1</sup></i> and low ionization energy.</p><p><b>Extension.</b> Predict the analogous beginning of the sodium period.</p><p><b>Why this solution is trustworthy.</b> The independent check is: The conclusion is consistent with <i>1s<sup>2</sup>2s<sup>1</sup></i> and low ionization energy. For the extension-Predict the analogous beginning of the sodium period.-identify the first equation or modeling assumption that changes before recomputing the result.</p>",
+    "heading": "Worked Example 10 - Penetration orders 2s below 2p",
+    "kind": "example"
+   },
+   {
+    "body": "<p><b>Problem.</b> Use spatial occupancy to explain why oxygen's last electron is less tightly held than a smooth trend suggests.</p><p><b>Representation.</b> Fill the three 2p spatial orientations before forcing a pair.</p><p><b>Solution.</b> Nitrogen can place three electrons in three spatial p orbitals. Oxygen's fourth p electron must share one orbital with opposite spin, and extra repulsion increases its removal tendency. Phosphorus and sulfur repeat the pattern.</p><p><b>Physical interpretation.</b> Electron interaction refines the independent-particle shell trend.</p><p><b>Verification.</b> The reasoning obeys capacity and total fermion antisymmetry.</p><p><b>Extension.</b> Contrast the trend with the closed shell at neon.</p><p><b>Why this solution is trustworthy.</b> The independent check is: The reasoning obeys capacity and total fermion antisymmetry. For the extension-Contrast the trend with the closed shell at neon.-identify the first equation or modeling assumption that changes before recomputing the result.</p>",
+    "heading": "Worked Example 11 - The nitrogen-to-oxygen ionization break",
+    "kind": "example"
+   },
+   {
+    "body": "<p><b>Problem.</b> Explain chromium and copper exceptions without treating filling order as arbitrary.</p><p><b>Representation.</b> Recognize that 4s and 3d energies shift with occupation and mutual repulsion.</p><p><b>Solution.</b> Potassium and calcium begin 4s because it is initially lower. Small interaction shifts favor <i>3d<sup>5</sup>4s<sup>1</sup></i> chromium and <i>3d<sup>10</sup>4s<sup>1</sup></i> copper. Close alternatives also support variable valence.</p><p><b>Physical interpretation.</b> Aufbau arrows summarize a trend; they do not replace a total-energy comparison.</p><p><b>Verification.</b> The configurations retain the correct electron counts for Z=24 and Z=29.</p><p><b>Extension.</b> Explain why neighboring transition metals can have similar chemistry.</p><p><b>Why this solution is trustworthy.</b> The independent check is: The configurations retain the correct electron counts for Z=24 and Z=29. For the extension-Explain why neighboring transition metals can have similar chemistry.-identify the first equation or modeling assumption that changes before recomputing the result.</p>",
+    "heading": "Worked Example 12 - Near-degenerate 4s and 3d configurations",
+    "kind": "example"
+   },
+   {
+    "body": "<p><b>Question.</b> What selects the discrete hydrogen energies?</p>",
+    "heading": "Concept Check 1",
+    "kind": "check",
+    "answer": "<p><b>Answer.</b> Regularity and normalizability at the origin and infinity force the radial series to terminate.</p>"
+   },
+   {
+    "body": "<p><b>Question.</b> Why does a p-state vanish at the nucleus?</p>",
+    "heading": "Concept Check 2",
+    "kind": "check",
+    "answer": "<p><b>Answer.</b> Its regular radial factor behaves as <i>r<sup>1</sup></i>, reflecting angular kinetic energy.</p>"
+   },
+   {
+    "body": "<p><b>Question.</b> What does an orbital's plus or minus lobe mean?</p>",
+    "heading": "Concept Check 3",
+    "kind": "check",
+    "answer": "<p><b>Answer.</b> It marks relative amplitude phase, not electric charge or probability sign.</p>"
+   },
+   {
+    "body": "<p><b>Question.</b> Why may real px be stationary in ideal hydrogen?</p>",
+    "heading": "Concept Check 4",
+    "kind": "check",
+    "answer": "<p><b>Answer.</b> It is a linear combination of degenerate <i>m=±1</i> states.</p>"
+   },
+   {
+    "body": "<p><b>Question.</b> Why is 2s lower than 2p in lithium?</p>",
+    "heading": "Concept Check 5",
+    "kind": "check",
+    "answer": "<p><b>Answer.</b> Core penetration and screening lift the non-Coulomb l-degeneracy.</p>"
+   },
+   {
+    "body": "<p><b>Question.</b> How many states fit in a d-subshell?</p>",
+    "heading": "Concept Check 6",
+    "kind": "check",
+    "answer": "<p><b>Answer.</b> Five spatial projections times two spin projections give ten.</p>"
+   },
+   {
+    "body": "<p><b>Question.</b> Why is a filled s-subshell not sufficient for inertness?</p>",
+    "heading": "Concept Check 7",
+    "kind": "check",
+    "answer": "<p><b>Answer.</b> Chemical stability also requires that the filled subshell be sufficiently low in energy.</p>"
+   },
+   {
+    "body": "<p><b>Question.</b> What is the periodic-table model's strongest warning?</p>",
+    "heading": "Concept Check 8",
+    "kind": "check",
+    "answer": "<p><b>Answer.</b> It is a qualitative central-field approximation to a correlated many-electron problem.</p>"
+   }
+  ]
+ },
+ {
+  "id": "review",
+  "title": "Review and reference",
+  "page": 23,
+  "groups": [
+   {
+    "body": "<p>Quantization follows boundary conditions, not classical orbit closure. The chapter's Coulomb notation must not be mixed with an extra SI factor. A stationary amplitude is not a path, a lobe sign is phase rather than charge, and point density differs from radial probability. Orbital l is integral, m is a projection, and the centrifugal term contains l(l+1). Real p orbitals are coherent combinations of magnetic states. Hydrogen's n-only degeneracy is special to the Coulomb potential and is lifted by screening. Pauli exclusion constrains complete spin orbitals; opposite-spin electrons may share one spatial orbital. Periodic trends are central-field approximations plus repulsion, not exact consequences of a rigid filling mnemonic.</p>",
+    "heading": "Common mistake",
+    "kind": "alert"
+   },
+   {
+    "body": "<p>The fixed-proton Coulomb Hamiltonian separates in spherical coordinates. Scaling introduces the Bohr radius and Rydberg energy; a decaying exponential times a radial series is normalizable only when the series terminates, yielding <i>E<sub>n</sub>=-E<sub>R</sub>/n<sup>2</sup></i>. Rotations produce spherical harmonics with integer l, <i>2l+1</i> projections, and parity <i>(-1)<sup>l</sup></i>. Separation gives <i>l(l+1)</i>, an inverse-square centrifugal term, regular behavior <i>R<sub>nl</sub>~ r<sup>l</sup></i>, and ranges <i>l&lt;n</i>, <i>|m|≤ l</i>. In many-electron atoms, screening breaks l-degeneracy, penetration orders subshells, spin doubles capacity, and repulsion refines filling. These ingredients explain recurring periods, noble-gas stability, p-shell ionization anomalies, and close 4s-3d configurations within stated limits.</p>",
+    "heading": "Chapter summary",
+    "major": true
+   },
+   {
+    "heading": "Formula sheet",
+    "kind": "part",
+    "body": ""
+   },
+   {
+    "body": "<span class=\"fl-display\">i\\hbar \\frac{\\partial \\Psi}{\\partial t}=\\left[-\\frac{\\hbar ^2}{2m_e}\\nabla ^2-\\frac\\kappa r\\right]\\Psi,\\quad\\Psi(\\mathbf r,t)=e^{-iEt/\\hbar }\\psi (\\mathbf r)</span>",
+    "heading": "19-1 Schrödinger's equation for the hydrogen atom"
+   },
+   {
+    "body": "<span class=\"fl-display\">\\frac{d^2 f}{d\\rho ^2}=-\\left(\\varepsilon+\\frac2\\rho \\right)f,\\quad f=e^{-\\alpha \\rho }\\sum_{k=1}^\\infty a_k\\rho ^k,\\quad a_{k+1}=\\frac{2(\\alpha  k-1)}{k(k+1)}a_k</span>",
+    "heading": "19-2 Spherically symmetric solutions"
+   },
+   {
+    "body": "<span class=\"fl-display\">\\psi _{lm}(r,\\theta ,\\phi )=\\langle  l,0|R_y(\\theta )R_z(\\phi )|l,m\\rangle  F_l(r)=\\sqrt{\\frac{4\\pi}{2l+1}}Y_{lm}(\\theta ,\\phi )F_l(r)</span>",
+    "heading": "19-3 States with an angular dependence"
+   },
+   {
+    "body": "<span class=\"fl-display\">\\frac1r\\frac{d^2(rF_l)}{dr^2}=-\\frac{2m_e}{\\hbar ^2}\\left[E+\\frac\\kappa r-\\frac{l(l+1)\\hbar ^2}{2m_e r^2}\\right]F_l,\\quad E_n=-\\frac{E_R}{n^2}</span>",
+    "heading": "19-4 The general solution for hydrogen"
+   },
+   {
+    "body": "<span class=\"fl-display\">\\psi _{nlm}(r,\\theta ,\\phi )=R_{nl}(r)Y_{lm}(\\theta ,\\phi ),\\quad N_\\mathrm{spatial}(n)=\\sum_{l=0}^{n-1}(2l+1)=n^2,\\quad R_{nl}(r)\\sim r^l</span>",
+    "heading": "19-5 The hydrogen wave functions"
+   },
+   {
+    "body": "<span class=\"fl-display\">H=\\sum_i\\left[-\\frac{\\hbar ^2}{2m_e}\\nabla _i^2-\\frac{Z\\kappa}{r_i}\\right]+\\sum_{i&lt;j}\\frac{\\kappa}{r_{ij}},\\quad C_l=2(2l+1)</span>",
+    "heading": "19-6 The periodic table"
+   },
+   {
+    "body": "<ul><li><b>Stationary state.</b> Energy eigenstate whose probability density is time independent.</li><li><b>Central potential.</b> Potential depending only on distance from one center.</li><li><b>Bohr radius.</b> Natural Coulomb length of hydrogen.</li><li><b>Rydberg energy.</b> Hydrogen binding scale in this chapter.</li><li><b>Radial probability.</b> Probability per unit radius including spherical volume.</li><li><b>Normalizability.</b> Requirement that integrated probability be finite.</li><li><b>Spherical harmonic.</b> Allowed angular function <i>Y<sub>lm</sub></i>.</li><li><b>Magnetic quantum number.</b> Projection label from <i>-l</i> through <i>l</i>.</li><li><b>Orbital parity.</b> Inversion eigenvalue <i>(-1)<sup>l</sup></i>.</li><li><b>Centrifugal pseudopotential.</b> Radial representation of angular kinetic energy.</li><li><b>Radial node.</b> Spherical surface where radial amplitude vanishes.</li><li><b>Angular node.</b> Surface where angular amplitude vanishes.</li><li><b>Degeneracy.</b> Distinct states with one energy.</li><li><b>Subshell.</b> States sharing n and l in a central field.</li><li><b>Screening.</b> Reduction of nuclear attraction by other electrons.</li><li><b>Penetration.</b> Orbital access inside a screening cloud.</li><li><b>Ionization energy.</b> Cost to remove the least-bound electron.</li><li><b>Central-field approximation.</b> Average spherical replacement for correlated forces.</li><li><b>Spin orbital.</b> Combined spatial and spin one-electron state.</li><li><b>Configuration.</b> Approximate orbital occupancy pattern.</li></ul>",
+    "heading": "Glossary",
+    "major": true
+   }
+  ]
+ }
+]);

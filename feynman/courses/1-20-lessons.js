@@ -1,0 +1,483 @@
+Feynman.add('1-20', 'lessons', [
+ {
+  "id": "1",
+  "title": "Torques in three dimensions",
+  "page": 5,
+  "groups": [
+   {
+    "body": "<p>Let force <b><i>F</i></b><i>=(F<sub>x</sub>,F<sub>y</sub>,F<sub>z</sub>)</i> act at position <b><i>r</i></b><i>=(x,y,z)</i> relative to origin <i>O</i>. Looking along the <i>+z</i>-axis, the familiar signed planar torque is</p><span class=\"fl-display\">\\tau_z=xF_y-yF_x</span><p>Looking along <i>+x</i>, the relevant plane is <i>yz</i>:</p><span class=\"fl-display\">\\tau_x=yF_z-zF_y</span><p>Looking along <i>+y</i>, a right-handed cyclic ordering gives</p><span class=\"fl-display\">\\tau_y=zF_x-xF_z</span><p>Together,</p><span class=\"fl-display\">\\boldsymbol\\tau=(yF_z-zF_y,zF_x-xF_z,xF_y-yF_x)</span><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/1-20T-06-14.webp\" alt=\"r · F tau Torque r x F is perpendicular to the plane of r and F\"></button><figcaption>A force and lever arm project into three coordinate planes; show all right-handed torque components and signs.</figcaption></figure><p>The middle sign is a common source of error. The cyclic sequence <i>x→ y→ z→ x</i> is positive:</p><span class=\"fl-display\">\\tau_x=yF_z-zF_y,\\quad \\tau_y=zF_x-xF_z,\\quad \\tau_z=xF_y-yF_x</span>",
+    "heading": "Three planar moments become one object",
+    "major": true
+   },
+   {
+    "body": "<p>It is not enough to place three numbers in a column and call them a vector. Their components must transform appropriately when the coordinate axes are rotated.</p><p>Consider a rotation of the coordinate axes through angle <i>φ</i> about <i>z</i>:</p><span class=\"fl-display\">x'=x\\cos\\phi+y\\sin\\phi,\\quad y'=-x\\sin\\phi+y\\cos\\phi</span><p>and the same relations for force components. Compute</p><span class=\"fl-display\">\\tau'_z=x'F'_y-y'F'_x</span><p>After substitution, terms proportional to <i>sinφcosφ</i> cancel and <i>cos<sup>2</sup>φ+sin<sup>2</sup>φ=1</i>, leaving</p><span class=\"fl-display\">\\tau'_z=\\tau_z</span><p>This is correct because the rotation leaves the <i>z</i>-axis itself unchanged. The other two components mix:</p><span class=\"fl-display\">\\tau'_x=\\tau_x\\cos\\phi+\\tau_y\\sin\\phi</span><span class=\"fl-display\">\\tau'_y=-\\tau_x\\sin\\phi+\\tau_y\\cos\\phi</span><p>They transform exactly like the components of a vector under this proper rotation. Similar checks about other axes establish the full result.</p><p>The construction is right-handed. Reverse the handedness of the coordinate system and the sign relationships change. This is why torque direction is tied to an oriented axis, not merely a line.</p>",
+    "heading": "Why the components transform like a vector",
+    "major": true
+   },
+   {
+    "body": "<p>A force <b><i>F</i></b><i>=(4,-2,5) N</i> acts at <b><i>r</i></b><i>=(3,1,-2) m</i>. Then</p><span class=\"fl-display\">\\tau_x=(1)(5)-(-2)(-2)=1\\ \\mathrm{N\\,m}</span><span class=\"fl-display\">\\tau_y=(-2)(4)-(3)(5)=-23\\ \\mathrm{N\\,m}</span><span class=\"fl-display\">\\tau_z=(3)(-2)-(1)(4)=-10\\ \\mathrm{N\\,m}</span><p>Thus <b><i>τ</i></b><i>=(1,-23,-10) N m</i>. Its magnitude is <i>√(630)=25.1 N m</i>. A component sign check using projected turning tendencies guards against determinant mistakes.</p>",
+    "heading": "Worked example 1 - Torque components",
+    "kind": "example"
+   },
+   {
+    "body": "<p>Position, velocity, momentum, and force are polar vectors: under spatial inversion <b><i>r</i></b><i>→-</i><b><i>r</i></b>, their components reverse. Torque and angular momentum are cross products of two polar vectors. Under inversion both factors reverse:</p><span class=\"fl-display\">(-\\mathbf r)\\times(-\\mathbf F)=\\mathbf r\\times\\mathbf F</span><p>Torque therefore does not reverse under inversion. It is an <b>axial vector</b> or <b>pseudovector</b>. Under proper rotations it transforms like an ordinary vector, which is all most mechanics calculations require. Under reflections, its behavior differs from a polar vector.</p><p>The right-hand rule encodes orientation: curl fingers from <b><i>r</i></b> toward the tangential component of <b><i>F</i></b>; thumb gives <b><i>τ</i></b>. The rule is not an additional force law. It is a mnemonic for the orientation convention embedded in the cross product.</p>",
+    "heading": "Axial vectors and reflections",
+    "major": true
+   },
+   {
+    "body": "<p>If both <b><i>r</i></b> and <b><i>F</i></b> reverse under inversion, why does torque not reverse?</p>",
+    "heading": "Concept check 1",
+    "kind": "check",
+    "answer": "<p><b>Answer:</b> The cross product is bilinear. Two minus signs cancel, so an axial vector is unchanged by inversion even though each polar input reverses.</p>"
+   },
+   {
+    "body": "<p>Shift the origin by constant vector <b><i>a</i></b>. Then <b><i>r</i></b><i><sub>i</sub>'=</i><b><i>r</i></b><i><sub>i</sub>-</i><b><i>a</i></b>, and total torque becomes</p><span class=\"fl-display\">\\boldsymbol\\tau'=\\sum_i(\\mathbf r_i-\\mathbf a)\\times\\mathbf F_i=\\boldsymbol\\tau-\\mathbf a\\times\\mathbf F_{\\mathrm{net}}</span><p>If net force is zero, torque is independent of translated origin. A three-dimensional force couple-equal opposite forces on parallel separated lines-has zero net force and a nonzero free torque vector. Its direction is perpendicular to the plane containing force and separation.</p>",
+    "heading": "Origin dependence and couples in space",
+    "major": true
+   },
+   {
+    "body": "<p>Force <b><i>F</i></b><i>=(0,10,0) N</i> acts at <i>(0,0,0.20) m</i>, and <i>-</i><b><i>F</i></b> acts at the origin. Total force is zero. Torque about the origin is</p><span class=\"fl-display\">\\boldsymbol\\tau=(0,0,0.20)\\times(0,10,0)=(-2.0,0,0)\\ \\mathrm{N\\,m}</span><p>Shifting the origin leaves the same torque because <b><i>F</i></b><i><sub>net</sub>=0</i>. The couple tends to rotate about the <i>x</i>-axis.</p>",
+    "heading": "Worked example 2 - A spatial force couple",
+    "kind": "example"
+   },
+   {
+    "body": "<p>For a rigid body at rest in an inertial frame,</p><span class=\"fl-display\">\\sum\\mathbf F=\\mathbf0,\\quad \\sum\\boldsymbol\\tau_O=\\mathbf0</span><p>These are six scalar conditions: three force components and three torque components. If force balance holds, torque balance is origin-independent. In constrained structures, some reaction components may be eliminated by taking torque about points or axes through their lines of action.</p><p>Spatial equilibrium requires a complete force model. A ball-and-socket joint can exert three force components but ideally no couple. A fixed support can exert force and torque components. Replacing one support model by another changes the unknowns and potentially the solvability.</p>",
+    "heading": "Three-dimensional equilibrium",
+    "major": true
+   },
+   {
+    "body": "<p>A cable pulls with <b><i>F</i></b><i>=(12,5,-4) N</i> along a line passing through the origin. At any point <b><i>r</i></b> on that line, <b><i>r</i></b> is parallel to <b><i>F</i></b>, so <b><i>r</i></b><i>×</i><b><i>F</i></b><i>=</i><b><i>0</i></b>. The force can change translation but produces no torque about that origin. About a displaced origin not on the line, its torque is generally nonzero.</p>",
+    "heading": "Worked example 3 - Force through the origin",
+    "kind": "example"
+   }
+  ]
+ },
+ {
+  "id": "2",
+  "title": "The rotation equations using cross products",
+  "page": 9,
+  "groups": [
+   {
+    "body": "<p>The magnitude of a cross product is</p><span class=\"fl-display\">|\\mathbf A\\times\\mathbf B|=AB\\sin\\phi</span><p>where <i>φ</i> is the smaller angle from <b><i>A</i></b> to <b><i>B</i></b>. Its direction is perpendicular to their plane by the right-hand rule. It is anticommutative:</p><span class=\"fl-display\">\\mathbf A\\times\\mathbf B=-\\mathbf B\\times\\mathbf A</span><p>It distributes over addition and is bilinear in scalar multiplication. Parallel vectors have zero cross product. Perpendicular vectors maximize its magnitude.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/1-20T-10-16.webp\" alt=\"A · B · A x B · The right-hand rule fixes cross-product direction\"></button><figcaption>Two vectors form a parallelogram; show its right-hand normal, component projections, and reversal when order is swapped.</figcaption></figure>",
+    "heading": "Cross-product geometry",
+    "major": true
+   },
+   {
+    "body": "<p>Let <b><i>A</i></b><i>=(2,-1,3)</i> and <b><i>B</i></b><i>=(1,4,-2)</i>. Then</p><span class=\"fl-display\">\\mathbf A\\times\\mathbf B=((-1)(-2)-3(4),\\,3(1)-2(-2),\\,2(4)-(-1)(1))=(-10,7,9)</span><p>The dot products <i>(-10,7,9)·(2,-1,3)=0</i> and <i>(-10,7,9)·(1,4,-2)=0</i> verify perpendicularity. Reversing order gives <i>(10,-7,-9)</i>.</p>",
+    "heading": "Worked example 4 - Cross product by components and geometry",
+    "kind": "example"
+   },
+   {
+    "body": "<p>The component formulas are compressed by</p><span class=\"fl-display\">\\boldsymbol\\tau=\\mathbf r\\times\\mathbf F</span><span class=\"fl-display\">\\mathbf L=\\mathbf r\\times\\mathbf p</span><p>Both require a specified origin. Magnitudes are <i>rF<sub>⊥</sub>=Fℓ</i> and <i>rp<sub>⊥</sub>=pℓ<sub>p</sub></i>, respectively.</p><p>For many particles,</p><span class=\"fl-display\">\\mathbf L_O=\\sum_i\\mathbf r_i\\times\\mathbf p_i,\\quad \\boldsymbol\\tau_O^{\\mathrm{ext}}=\\sum_i\\mathbf r_i\\times\\mathbf F_i^{\\mathrm{ext}}</span><p>Internal central force pairs cancel in total torque. In more complete field theories, fields may carry angular momentum, so the system boundary must include all relevant carriers.</p>",
+    "heading": "Torque and angular momentum",
+    "major": true
+   },
+   {
+    "body": "<p>A <i>2.0 kg</i> particle at <b><i>r</i></b><i>=(1,2,-1) m</i> moves with <b><i>v</i></b><i>=(3,-1,4) m s<sup>−1</sup></i>. Momentum is <i>(6,-2,8) kg m s<sup>−1</sup></i>. Thus</p><span class=\"fl-display\">\\mathbf L=\\mathbf r\\times\\mathbf p=(14,-14,-14)\\ \\mathrm{kg\\,m^2\\,s^{-1}}</span><p>The result is perpendicular to both <b><i>r</i></b> and <b><i>p</i></b>. Its value would generally change if the origin were shifted.</p>",
+    "heading": "Worked example 5 - Angular momentum of a particle",
+    "kind": "example"
+   },
+   {
+    "body": "<p>For a particle about a fixed inertial origin,</p><span class=\"fl-display\">\\frac{d\\mathbf L}{dt}=\\frac d{dt}(\\mathbf r\\times\\mathbf p)=\\mathbf v\\times\\mathbf p+\\mathbf r\\times\\frac{d\\mathbf p}{dt}</span><p>Because <b><i>p</i></b><i>=m</i><b><i>v</i></b>, the first term is zero. Newton's second law gives <i>d</i><b><i>p</i></b><i>/dt=</i><b><i>F</i></b>, so</p><span class=\"fl-display\">\\frac{d\\mathbf L}{dt}=\\mathbf r\\times\\mathbf F=\\boldsymbol\\tau</span><p>For a many-particle system with ordinary central internal forces,</p><span class=\"fl-display\">\\frac{d\\mathbf L_O}{dt}=\\boldsymbol\\tau_O^{\\mathrm{ext}}</span><p>This equation concerns vector change. A torque perpendicular to <b><i>L</i></b> can change direction without changing magnitude; a parallel torque changes magnitude.</p>",
+    "heading": "Deriving the torque law",
+    "major": true
+   },
+   {
+    "body": "<p>If <b><i>τ</i></b><i>·</i><b><i>L</i></b><i>=0</i>, can angular momentum change?</p>",
+    "heading": "Concept check 2",
+    "kind": "check",
+    "answer": "<p><b>Answer:</b> Yes. Its magnitude has instantaneous derivative zero, but its direction can change. Gyroscopic precession is the central example.</p>"
+   },
+   {
+    "body": "<p>For an infinitesimal rigid rotation, the axis and rate are represented by axial vector <b><i>ω</i></b>. The velocity of a point relative to a point on the axis is</p><span class=\"fl-display\">\\mathbf v=\\boldsymbol\\omega\\times\\mathbf r</span><p>Only the component of <b><i>r</i></b> perpendicular to the axis contributes. The speed is <i>ω r<sub>⊥</sub></i>, and direction is tangential.</p><p>If <b><i>ω</i></b> is constant in an inertial frame,</p><span class=\"fl-display\">\\mathbf a=\\boldsymbol\\omega\\times(\\boldsymbol\\omega\\times\\mathbf r)</span><p>which points inward toward the axis. If angular velocity changes,</p><span class=\"fl-display\">\\mathbf a=\\dot{\\boldsymbol\\omega}\\times\\mathbf r+\\boldsymbol\\omega\\times(\\boldsymbol\\omega\\times\\mathbf r)</span>",
+    "heading": "Angular velocity as a vector",
+    "major": true
+   },
+   {
+    "body": "<p>Let <b><i>ω</i></b><i>=(0,0,5) rad s<sup>−1</sup></i> and <b><i>r</i></b><i>=(0.30,0.40,0.20) m</i>. Then</p><span class=\"fl-display\">\\mathbf v=\\boldsymbol\\omega\\times\\mathbf r=(-2.0,1.5,0)\\ \\mathrm{m\\,s^{-1}}</span><p>The <i>z</i>-coordinate does not affect distance from the <i>z</i>-axis. Speed is <i>2.5 m s<sup>−1</sup>=5√(0.30<sup>2</sup>+0.40<sup>2</sup>)</i>.</p>",
+    "heading": "Worked example 6 - Velocity from a spatial angular velocity",
+    "kind": "example"
+   },
+   {
+    "body": "<p>For a small rotation vector <i>d</i><b><i>θ</i></b>, rotational work is</p><span class=\"fl-display\">dW=\\boldsymbol\\tau\\cdot d\\boldsymbol\\theta</span><p>Therefore power is</p><span class=\"fl-display\">P=\\boldsymbol\\tau\\cdot \\boldsymbol\\omega</span><p>Only the torque component parallel to angular velocity transfers rotational energy instantaneously. A perpendicular torque can redirect angular momentum while doing no work in the ideal steady-precession limit.</p>",
+    "heading": "Work and power in vector form",
+    "major": true
+   },
+   {
+    "body": "<p>A rotor has <b><i>ω</i></b><i>=(0,0,100) rad s<sup>−1</sup></i>. Applied torque is <i>(3,4,2) N m</i>. Power is</p><span class=\"fl-display\">P=\\boldsymbol\\tau\\cdot \\boldsymbol\\omega=200\\ \\mathrm W</span><p>The <i>x</i> and <i>y</i> torque components change angular-momentum direction or transverse motion but contribute no instantaneous dot-product power with this <b><i>ω</i></b>.</p>",
+    "heading": "Worked example 7 - Power from a tilted torque",
+    "kind": "example"
+   },
+   {
+    "body": "<p>A vector <b><i>A</i></b> of constant magnitude rotating with angular velocity <b><i>Ω</i></b> satisfies</p><span class=\"fl-display\">\\left(\\frac{d\\mathbf A}{dt}\\right)_{\\mathrm{inertial}}=\\boldsymbol\\Omega\\times\\mathbf A</span><p>when its change is solely due to rotation. This relation follows from the infinitesimal displacement <i>d</i><b><i>A</i></b><i>=d</i><b><i>θ</i></b><i>×</i><b><i>A</i></b>, with <i>d</i><b><i>θ</i></b><i>=</i><b><i>Ω</i></b> <i>dt</i>.</p><p>It is the bridge to gyroscopes. If <b><i>L</i></b> rotates around a vertical axis with angular velocity <b><i>Ω</i></b>, then</p><span class=\"fl-display\">\\boldsymbol\\tau=\\frac{d\\mathbf L}{dt}=\\boldsymbol\\Omega\\times\\mathbf L</span><p>The equation specifies directions as well as magnitudes.</p>",
+    "heading": "Time-dependent rotating directions",
+    "major": true
+   },
+   {
+    "body": "<p>Let a coordinate frame rotate with angular velocity <b><i>ω</i></b><i><sub>f</sub></i> relative to an inertial frame, and let <b><i>v</i></b><i><sub>R</sub></i> be a particle's velocity measured in that rotating frame. The Coriolis contribution to the particle's <b>inertial acceleration</b> is</p><span class=\"fl-display\">\\mathbf a_{\\mathrm{Cor},I}=2\\boldsymbol\\omega_f\\times\\mathbf v_R</span><p>When Newton's second law is instead written entirely in rotating-frame variables, that acceleration term moves to the force side. The resulting Coriolis pseudo force is therefore</p><span class=\"fl-display\">\\mathbf F_{\\mathrm{Cor}}=-2m\\boldsymbol\\omega_f\\times\\mathbf v_R=2m\\mathbf v_R\\times\\boldsymbol\\omega_f</span><p>Thus the form <i>2m</i><b><i>v</i></b><i><sub>R</sub>×</i><b><i>ω</i></b><i><sub>f</sub></i> names the <b>pseudo force in the rotating-frame equation</b>, not an additional physical interaction. The sign looks opposite when one instead names the corresponding term in inertial acceleration; stating the frame, the measured velocity, and the side of the equation removes the ambiguity.</p>",
+    "heading": "Coriolis force and its sign convention"
+   },
+   {
+    "body": "<p>Can a torque do zero instantaneous work and still have an observable effect?</p>",
+    "heading": "Concept check 3",
+    "kind": "check",
+    "answer": "<p><b>Answer:</b> Yes. If it is perpendicular to <b><i>ω</i></b>, its dot-product power is zero, yet it can change the direction of angular momentum and produce precession.</p>"
+   }
+  ]
+ },
+ {
+  "id": "3",
+  "title": "The gyroscope",
+  "page": 14,
+  "groups": [
+   {
+    "body": "<p>A person sits on a freely rotating chair holding a spinning bicycle wheel. Initially the combined vertical angular momentum may be zero: the chair is still and the wheel's spin axis is horizontal. If the person turns the wheel axis so its angular momentum gains an upward component, the chair-person system acquires an equal downward angular momentum. When the wheel is returned, the chair response reverses.</p><p>The person's forces on the wheel are internal to the combined chair-person-wheel system. With negligible external vertical torque from the bearing, total vertical angular momentum is constant:</p><span class=\"fl-display\">L_{z,\\text{chair}+\\text{person}}+L_{z,\\text{wheel}}=\\text{constant}</span><p>The demonstration does not create angular momentum. It redistributes it. The chair may rotate even though the wheel's spin speed changes little, because changing the direction of the wheel's <b><i>L</i></b> changes its vertical component.</p>",
+    "heading": "The wheel-and-chair demonstration",
+    "major": true
+   },
+   {
+    "body": "<p>A wheel has spin angular momentum magnitude <i>12 kg m<sup>2</sup> s<sup>−1</sup></i>. Its axis is turned from horizontal to vertical upward. Chair plus person have vertical inertia <i>I<sub>c</sub>=4.0 kg m<sup>2</sup></i> and start at rest. Neglecting external vertical torque,</p><span class=\"fl-display\">I_c\\Omega_c+12=0</span><p>so</p><span class=\"fl-display\">\\Omega_c=-3.0\\ \\mathrm{rad\\,s^{-1}}</span><p>The negative sign means chair rotation opposite the wheel's newly upward angular momentum. Energy need not be conserved by the mechanical degrees of freedom because the person does work while reorienting the wheel.</p>",
+    "heading": "Worked example 8 - Chair recoil",
+    "kind": "example"
+   },
+   {
+    "body": "<p>Consider a rapidly spinning wheel whose axle has one end supported at a pivot. The wheel's center of mass is distance <i>d</i> from the pivot. Gravity produces torque</p><span class=\"fl-display\">\\boldsymbol\\tau=\\mathbf r_{\\mathrm{CM}}\\times M\\mathbf g</span><p>If the axle is horizontal, torque is perpendicular to the approximately axle-directed spin angular momentum. Over short time <i>dt</i>,</p><span class=\"fl-display\">d\\mathbf L=\\boldsymbol\\tau\\,dt</span><p>The increment points sideways. It changes the direction of <b><i>L</i></b>, causing the axle to precess around the vertical rather than initially move in the direction of gravity.</p><p><b>precession</b></p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/1-20T-15-16.webp\" alt=\"weight · Gravity changes angular-momentum direction, producing precession\"></button><figcaption>A supported wheel shows spin angular momentum, weight, gravitational torque, sideways change in L, and vertical-axis precession.</figcaption></figure><p>The pivot force balances much of the weight translationally, while gravity and pivot together create the force system needed for curved center-of-mass motion. Saying \"the gyroscope does not fall because of angular momentum\" is incomplete: external forces are present, and the center can move. The angular-momentum equation predicts how the orientation changes.</p>",
+    "heading": "A supported spinning wheel under gravity",
+    "major": true
+   },
+   {
+    "body": "<p>Suppose <b><i>L</i></b> keeps constant magnitude and a fixed tilt while rotating around a vertical axis with precession angular velocity <b><i>Ω</i></b>. Then</p><span class=\"fl-display\">\\boldsymbol\\tau=\\frac{d\\mathbf L}{dt}=\\boldsymbol\\Omega\\times\\mathbf L</span><p>If <b><i>Ω</i></b> is vertical and the axle makes angle <i>θ</i> from vertical,</p><span class=\"fl-display\">\\tau=\\Omega L\\sin\\theta</span><p>Gravity torque magnitude is</p><span class=\"fl-display\">\\tau=Mgd\\sin\\theta</span><p>Canceling the common <i>sinθ</i> for nonvertical orientation gives the slow-precession result</p><span class=\"fl-display\">\\Omega=\\frac{Mgd}L</span><p>For a symmetric rapidly spinning wheel, <i>L≈ I<sub>s</sub>ω<sub>s</sub></i>:</p><span class=\"fl-display\">\\Omega\\approx\\frac{Mgd}{I_s\\omega_s}</span><p>Faster spin gives slower gravitational precession. The approximation assumes spin angular momentum dominates other angular-momentum components and the tilt changes slowly.</p>",
+    "heading": "Steady precession",
+    "major": true
+   },
+   {
+    "body": "<p>A wheel has mass <i>2.0 kg</i>, center distance <i>d=0.30 m</i> from the pivot, spin inertia <i>I<sub>s</sub>=0.080 kg m<sup>2</sup></i>, and spin speed <i>150 rad s<sup>−1</sup></i>. Then</p><span class=\"fl-display\">L\\approx(0.080)(150)=12.0\\ \\mathrm{kg\\,m^2\\,s^{-1}}</span><span class=\"fl-display\">\\Omega\\approx\\frac{(2.0)(9.80)(0.30)}{12.0}=0.490\\ \\mathrm{rad\\,s^{-1}}</span><p>Reversing wheel spin reverses <b><i>L</i></b>, so the precession direction reverses for the same gravitational torque.</p>",
+    "heading": "Worked example 9 - Precession rate",
+    "kind": "example"
+   },
+   {
+    "body": "<p>Direction should be determined from the vector equation, not memorized as \"left\" or \"right.\" Proceed in this order:</p><ul><li>Draw <b><i>r</i></b><i><sub>CM</sub></i> from pivot to center.</li><li>Draw <i>M</i><b><i>g</i></b> downward.</li><li>Use <b><i>τ</i></b><i>=</i><b><i>r</i></b><i><sub>CM</sub>× M</i><b><i>g</i></b>.</li><li>Draw the wheel's <b><i>L</i></b> from its spin sense.</li><li>Find <b><i>Ω</i></b> satisfying <b><i>τ</i></b><i>=</i><b><i>Ω</i></b><i>×</i><b><i>L</i></b>.</li></ul><p>The torque points in the direction of <i>d</i><b><i>L</i></b><i>/dt</i>, not in the direction the axle itself points. A change perpendicular to the tip of <b><i>L</i></b> moves that tip tangentially around a circle.</p>",
+    "heading": "Direction reasoning",
+    "major": true
+   },
+   {
+    "body": "<p>Let the pivot be at the origin, wheel center at <i>+x</i>, and gravity along <i>-z</i>. Then</p><span class=\"fl-display\">\\boldsymbol\\tau=(d,0,0)\\times(0,0,-Mg)=(0,Mgd,0)</span><p>so torque points <i>+y</i>. If spin angular momentum points <i>+x</i>, a vertical precession vector <i>+</i><b><i>z</i></b><i>̂</i> satisfies</p><span class=\"fl-display\">(0,0,\\Omega)\\times(L,0,0)=(0,\\Omega L,0)</span><p>matching the torque. Thus precession is positive about <i>z</i>. Reversing spin makes <b><i>Ω</i></b> negative.</p>",
+    "heading": "Worked example 10 - Direction at one instant",
+    "kind": "example"
+   },
+   {
+    "body": "<p>The wheel center traces a horizontal circle during steady precession, so it has inward acceleration. The pivot force is not merely an upward force equal to weight; it generally has horizontal components that supply center-of-mass acceleration. A complete analysis must satisfy both</p><span class=\"fl-display\">M\\mathbf a_{\\mathrm{CM}}=\\mathbf F_{\\mathrm{pivot}}+M\\mathbf g</span><p>and</p><span class=\"fl-display\">\\frac{d\\mathbf L_O}{dt}=\\boldsymbol\\tau_O^{\\mathrm{ext}}</span><p>Taking moments about the pivot removes the pivot force from the torque equation, but it remains essential in translation. This illustrates a general strategy: a force can have zero torque about a chosen point while still determining center-of-mass motion and structural load.</p><p>The axle and bearings transmit internal forces and torques that maintain approximate rigid rotation. Real gyroscopes experience bearing friction, air drag, shaft bending, and spin decay. As <i>L</i> decreases, the slow-precession formula predicts increasing <i>Ω</i>, but eventual motion may depart strongly from steady precession.</p>",
+    "heading": "Forces during precession",
+    "major": true
+   },
+   {
+    "body": "<p>Steady precession is a special motion, not the generic immediate response to arbitrary release. If a supported gyroscope is held with no precession and then released, gravity initially creates angular-momentum change inconsistent with the steady-precession state. The axle typically dips and rises while precessing. This oscillation of the tilt angle is <b>nutation</b>.</p><p>In the idealized fast-gyroscope picture, the first downward motion generates sideways precession; that sideways motion overshoots the steady value, and the axle rises again. Combining this repeated dip-and-rise with the sideways drift makes the end of the axle trace a cycloidal path, like a point on the rim of a rolling wheel. The precise curve is an approximation for this release regime, not a universal trajectory for every top.</p><p>A clean steady state requires initial conditions that already contain the appropriate precession. Otherwise the motion is a superposition of spin, precession, and nutation. Friction can damp nutation, converting mechanical energy into heat and leaving motion closer to steady precession. The common classroom observation that a gyroscope \"settles\" is therefore dissipative; an ideal frictionless gyroscope would retain its nutational oscillation.</p><p>After damping, the steady axle can sit slightly lower than its initially horizontal direction. Precession gives the body a small angular-momentum component about the vertical axis. If the pivot supplies no external torque about vertical, total vertical angular momentum must retain its initial value, so the lowered spin axis supplies an opposing vertical component of spin angular momentum. The small drop is therefore part of the angular-momentum balance required for the steady precessing state.</p><p>There is a rapid small nutation often superposed on slow precession for a fast top. Exact motion requires the full rigid-body equations and conserved energy/angular momentum where appropriate. The simple <i>Ω=Mgd/L</i> formula captures the slow steady component, not every transient.</p>",
+    "heading": "Nutation and release transients",
+    "major": true
+   },
+   {
+    "body": "<p>Suppose the wheel in Worked example 9 loses spin angular momentum slowly from <i>12.0</i> to <i>8.0 kg m<sup>2</sup> s<sup>−1</sup></i> while <i>Mgd=5.88 N m</i>. The slow-precession estimate increases from <i>0.490</i> to</p><span class=\"fl-display\">\\Omega=\\frac{5.88}{8.0}=0.735\\ \\mathrm{rad\\,s^{-1}}</span><p>This trend does not imply energy conservation. Drag removes spin energy, and the changing precession and nutation can exchange energy with gravitational potential.</p>",
+    "heading": "Worked example 11 - Spin decay and precession",
+    "kind": "example"
+   },
+   {
+    "body": "<p>Why is a gyroscope released from rest in precession not guaranteed to enter perfectly steady precession immediately?</p>",
+    "heading": "Concept check 4",
+    "kind": "check",
+    "answer": "<p><b>Answer:</b> Its initial conditions lack the sideways angular-momentum change required by steady precession. The mismatch excites nutation; damping can later reduce it.</p>"
+   },
+   {
+    "body": "<p>In the ideal slow-precession picture, gravitational torque can be perpendicular to the dominant spin angular velocity, so its instantaneous power on the fast spin is approximately zero. The center-of-mass height and spin energy remain nearly constant in steady motion. But the body also has angular velocity associated with precession, and a complete energy calculation includes all components through the inertia tensor.</p><p>If the center dips during nutation, gravitational potential energy changes and exchanges with rotational kinetic energy. Frictional settling reduces mechanical energy while total angular momentum changes according to whatever external friction torque acts. One cannot infer the entire energy ledger solely from <b><i>τ</i></b><i>⊥</i><b><i>L</i></b>, because <b><i>L</i></b> and <b><i>ω</i></b> need not be parallel in general.</p>",
+    "heading": "Energy during ideal steady precession",
+    "major": true
+   },
+   {
+    "body": "<p>At one instant, let <b><i>τ</i></b><i>=(0,6,0) N m</i> and dominant spin <b><i>ω</i></b><i>=(100,0,0) rad s<sup>−1</sup></i>. Then</p><span class=\"fl-display\">P=\\boldsymbol\\tau\\cdot \\boldsymbol\\omega=0</span><p>Yet <i>d</i><b><i>L</i></b><i>/dt=(0,6,0)</i> is nonzero, so angular-momentum direction changes. Zero power does not mean zero dynamics.</p>",
+    "heading": "Worked example 12 - Zero power from a perpendicular idealized torque",
+    "kind": "example"
+   },
+   {
+    "body": "<p>Spinning wheels contribute to bicycle stability and steering response, but they are not the sole reason a bicycle can balance. Steering geometry, trail, mass distribution, rider control, and contact forces matter; specially designed bicycles can remain partly self-stable even with wheel gyroscopic effects canceled. The gyroscope model explains a real torque response but should not be inflated into a complete bicycle theory.</p>",
+    "heading": "Gyroscopes and bicycles: a qualification",
+    "major": true
+   },
+   {
+    "body": "<p>If a wheel's spin direction reverses while gravity torque is unchanged, what happens to slow precession direction?</p>",
+    "heading": "Concept check 5",
+    "kind": "check",
+    "answer": "<p><b>Answer:</b> <b><i>L</i></b> reverses. To preserve <b><i>τ</i></b><i>=</i><b><i>Ω</i></b><i>×</i><b><i>L</i></b>, <b><i>Ω</i></b> reverses.</p>"
+   }
+  ]
+ },
+ {
+  "id": "4",
+  "title": "Angular momentum of a solid body",
+  "page": 20,
+  "groups": [
+   {
+    "body": "<p>For a rigid body rotating about a fixed point,</p><span class=\"fl-display\">\\mathbf v_i=\\boldsymbol\\omega\\times\\mathbf r_i</span><p>Total angular momentum is</p><span class=\"fl-display\">\\mathbf L=\\sum_i\\mathbf r_i\\times m_i\\mathbf v_i=\\sum_i m_i\\mathbf r_i\\times(\\boldsymbol\\omega\\times\\mathbf r_i)</span><p>Using the vector triple-product identity,</p><span class=\"fl-display\">\\mathbf r\\times(\\boldsymbol\\omega\\times\\mathbf r)=r^2\\boldsymbol\\omega-(\\mathbf r\\cdot \\boldsymbol\\omega)\\mathbf r</span><p>Thus</p><span class=\"fl-display\">\\mathbf L=\\sum_i m_i[r_i^2\\boldsymbol\\omega-(\\mathbf r_i\\cdot \\boldsymbol\\omega)\\mathbf r_i]</span><p>This relation is linear in <b><i>ω</i></b>, but generally not a scalar multiple of it. The linear map is the inertia tensor.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/1-20T-21-09.webp\" alt=\"A free rigid body can change orientation while conserving angular momentum\"></button><figcaption>An asymmetric body rotates about a fixed point; show particle velocity omega cross r and particle angular-momentum contributions.</figcaption></figure>",
+    "heading": "Summing particle angular momenta",
+    "major": true
+   },
+   {
+    "body": "<p>Write</p><span class=\"fl-display\">\\mathbf L=\\mathbf I\\boldsymbol\\omega</span><p>where, in Cartesian components,</p><span class=\"fl-display\">\\mathbf I=\\int\\begin{pmatrix}y^2+z^2&amp;-xy&amp;-xz\\\\-xy&amp;x^2+z^2&amp;-yz\\\\-xz&amp;-yz&amp;x^2+y^2\\end{pmatrix}\\,dm</span><p>The diagonal terms are familiar moments about the coordinate axes. The off-diagonal terms, sometimes expressed through products of inertia, couple one angular-velocity component to a different angular-momentum component.</p><p>The matrix is real and symmetric. Therefore it possesses three mutually perpendicular eigenvectors. These are the <b>principal axes</b>, and the eigenvalues <i>A,B,C</i> are the <b>principal moments</b>.</p><p><b>2</b></p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/1-20T-22-16.webp\" alt=\"1 · 3 · Principal axes diagonalize the inertia tensor\"></button><figcaption>At an asymmetric body's center, contrast arbitrary coordinates with orthogonal principal axes and moments A, B, and C.</figcaption></figure><p>About a principal axis, <b><i>L</i></b><i>∥</i><b><i>ω</i></b>. For a sphere, every diameter is principal because all three moments are equal. For an axially symmetric body, the symmetry axis is principal and any two perpendicular axes in the equatorial plane may serve as the other pair.</p>",
+    "heading": "The inertia tensor",
+    "major": true
+   },
+   {
+    "body": "<p>Choose body-fixed principal axes. Then the tensor is diagonal:</p><span class=\"fl-display\">L_1=A\\omega_1,\\quad L_2=B\\omega_2,\\quad L_3=C\\omega_3</span><p>If <b><i>ω</i></b> has components along more than one principal axis and <i>A,B,C</i> differ, scaling those components by different factors changes direction. Hence <b><i>L</i></b> and <b><i>ω</i></b> are generally not parallel.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/1-20T-22-19.webp\" alt=\"omega · L · For a nonsymmetric body, angular velocity and angular momentum need not align\"></button><figcaption>In principal axes, omega and L point differently because unequal principal moments rescale their components.</figcaption></figure>",
+    "heading": "Principal-axis components",
+    "major": true
+   },
+   {
+    "body": "<p>Let principal moments be</p><span class=\"fl-display\">A=2\\ \\mathrm{kg\\,m^2},\\quad B=3\\ \\mathrm{kg\\,m^2},\\quad C=5\\ \\mathrm{kg\\,m^2}</span><p>and let</p><span class=\"fl-display\">\\boldsymbol\\omega=(1,2,0)\\ \\mathrm{rad\\,s^{-1}}</span><p>Then</p><span class=\"fl-display\">\\mathbf L=(2,6,0)\\ \\mathrm{kg\\,m^2\\,s^{-1}}</span><p>The ratios <i>L<sub>1</sub>/ω<sub>1</sub>=2</i> and <i>L<sub>2</sub>/ω<sub>2</sub>=3</i> differ, so the vectors are not parallel. Their dot product is <i>14</i>, magnitudes are <i>√(5)</i> and <i>√(40)</i>, and the angle satisfies</p><span class=\"fl-display\">\\cos\\gamma=\\frac{14}{\\sqrt5\\sqrt{40}}=\\frac{14}{\\sqrt{200}}\\approx0.990</span><p>so <i>γ≈8.13°</i>.</p>",
+    "heading": "Worked example 13 - Misalignment in a principal frame",
+    "kind": "example"
+   },
+   {
+    "body": "<p>If a body rotates exactly about one principal axis, must <b><i>L</i></b> be parallel to <b><i>ω</i></b>?</p>",
+    "heading": "Concept check 6",
+    "kind": "check",
+    "answer": "<p><b>Answer:</b> Yes. Only one component is nonzero, so the inertia tensor scales that component without changing direction.</p>"
+   },
+   {
+    "body": "<p>If external torque is zero about the center of mass,</p><span class=\"fl-display\">\\left(\\frac{d\\mathbf L}{dt}\\right)_{\\mathrm{inertial}}=\\mathbf0</span><p>Thus <b><i>L</i></b> is fixed in inertial space. The body axes rotate, however, so components of that fixed vector in the body frame can change. Since <b><i>L</i></b><i>=</i><b><i>Iω</i></b> in the rotating body frame, <b><i>ω</i></b> can change direction relative to the body even though inertial <b><i>L</i></b> remains constant.</p><p>For any vector,</p><span class=\"fl-display\">\\left(\\frac{d\\mathbf A}{dt}\\right)_{\\mathrm{inertial}}=\\left(\\frac{d\\mathbf A}{dt}\\right)_{\\mathrm{body}}+\\boldsymbol\\omega\\times\\mathbf A</span><p>Apply this to <b><i>L</i></b> and set the inertial derivative equal to torque:</p><span class=\"fl-display\">\\boldsymbol\\tau=\\left(\\frac{d\\mathbf L}{dt}\\right)_{\\mathrm{body}}+\\boldsymbol\\omega\\times\\mathbf L</span><p>In principal components this yields Euler's equations:</p><span class=\"fl-display\">\\tau_1=A\\dot\\omega_1+(C-B)\\omega_2\\omega_3</span><span class=\"fl-display\">\\tau_2=B\\dot\\omega_2+(A-C)\\omega_3\\omega_1</span><span class=\"fl-display\">\\tau_3=C\\dot\\omega_3+(B-A)\\omega_1\\omega_2</span><p>Even with <b><i>τ</i></b><i>=</i><b><i>0</i></b>, the component derivatives need not vanish.</p>",
+    "heading": "Why torque-free motion can look complicated",
+    "major": true
+   },
+   {
+    "body": "<p>Take <i>A=2</i>, <i>B=3</i>, <i>C=5 kg m<sup>2</sup></i> and <b><i>ω</i></b><i>=(1,2,3) rad s<sup>−1</sup></i>. With zero torque,</p><span class=\"fl-display\">\\dot\\omega_1=-\\frac{C-B}A\\omega_2\\omega_3=-\\frac22(2)(3)=-6\\ \\mathrm{rad\\,s^{-2}}</span><span class=\"fl-display\">\\dot\\omega_2=-\\frac{A-C}B\\omega_3\\omega_1=-\\frac{-3}3(3)(1)=3\\ \\mathrm{rad\\,s^{-2}}</span><span class=\"fl-display\">\\dot\\omega_3=-\\frac{B-A}C\\omega_1\\omega_2=-\\frac15(1)(2)=-0.4\\ \\mathrm{rad\\,s^{-2}}</span><p>Zero torque does not mean constant body-frame angular-velocity components.</p>",
+    "heading": "Worked example 14 - Instantaneous torque-free component change",
+    "kind": "example"
+   },
+   {
+    "body": "<p>Sum particle kinetic energies:</p><span class=\"fl-display\">K=\\frac12\\sum_i m_i|\\boldsymbol\\omega\\times\\mathbf r_i|^2</span><p>Using the inertia tensor gives</p><span class=\"fl-display\">K=\\frac12\\boldsymbol\\omega\\cdot \\mathbf L=\\frac12\\boldsymbol\\omega\\cdot \\mathbf I\\boldsymbol\\omega</span><p>In principal components,</p><span class=\"fl-display\">K=\\frac12(A\\omega_1^2+B\\omega_2^2+C\\omega_3^2)</span><p>This remains valid when <b><i>L</i></b> and <b><i>ω</i></b> are not parallel. The scalar formula <i>Iω<sup>2</sup>/2</i> is recovered for rotation about a principal axis with moment <i>I</i>.</p>",
+    "heading": "Rotational kinetic energy in space",
+    "major": true
+   },
+   {
+    "body": "<p>For Worked example 13,</p><span class=\"fl-display\">K=\\frac12[2(1)^2+3(2)^2]=7.0\\ \\mathrm J</span><p>Also,</p><span class=\"fl-display\">\\frac12\\boldsymbol\\omega\\cdot \\mathbf L=\\frac12[(1)(2)+(2)(6)]=7.0\\ \\mathrm J</span><p>Using <i>(1)/(2)Lω</i> with magnitudes would give <i>(1)/(2)√(40)√(5)=√(50)=7.07 J</i>, slightly wrong because it assumes the vectors are parallel.</p>",
+    "heading": "Worked example 15 - Energy with misaligned vectors",
+    "kind": "example"
+   },
+   {
+    "body": "<p>For fixed energy,</p><span class=\"fl-display\">A\\omega_1^2+B\\omega_2^2+C\\omega_3^2=2K</span><p>which is an ellipsoid in <b><i>ω</i></b>-component space. Fixed angular-momentum magnitude gives</p><span class=\"fl-display\">A^2\\omega_1^2+B^2\\omega_2^2+C^2\\omega_3^2=L^2</span><p>another ellipsoid. Torque-free motion lies on their intersection.</p><p>In physical space, <b><i>L</i></b> remains fixed while the body rotates around it. The body-axis path can be visualized with inertia ellipsoids or polhodes, but the essential facts are already available: <i>L</i> and energy are conserved, and the body-frame components evolve according to Euler's equations.</p>",
+    "heading": "Geometric interpretation in angular-velocity space",
+    "major": true
+   },
+   {
+    "body": "<p>Torque-free rotation about the axes with smallest and largest principal moments is stable to small perturbations. Rotation about the intermediate-moment axis is unstable: a small transverse component grows and the body tumbles before returning in a characteristic flip. This is the intermediate-axis theorem, familiar from tossing a book or phone.</p><p>A compact energy argument helps. At fixed <i>L</i>, pure rotation about moment <i>I</i> has</p><span class=\"fl-display\">K=\\frac{L^2}{2I}</span><p>The largest-moment axis minimizes energy and the smallest maximizes it under the constraint; both are extrema. The intermediate axis is a saddle, so perturbations are not confined in the same way. A complete local proof comes from linearizing Euler's equations.</p>",
+    "heading": "Stability of principal-axis rotation",
+    "major": true
+   },
+   {
+    "body": "<p>A rectangular block has <i>A&lt;B&lt;C</i>. At equal angular-momentum magnitude, energy about each pure principal axis is</p><span class=\"fl-display\">K_A=\\frac{L^2}{2A},\\quad K_B=\\frac{L^2}{2B},\\quad K_C=\\frac{L^2}{2C}</span><p>Thus <i>K<sub>A</sub>&gt;K<sub>B</sub>&gt;K<sub>C</sub></i>. The <i>A</i>- and <i>C</i>-axis rotations are stable, while the <i>B</i>-axis rotation is unstable. Stability is not determined simply by lowest energy alone; the constrained phase-space extrema at both ends are stable.</p>",
+    "heading": "Worked example 16 - Principal-axis ranking",
+    "kind": "example"
+   },
+   {
+    "body": "<p>For a body symmetric around body axis <i>3</i>,</p><span class=\"fl-display\">A=B\\ne C</span><p>Then</p><span class=\"fl-display\">L_1=A\\omega_1,\\quad L_2=A\\omega_2,\\quad L_3=C\\omega_3</span><p>If <b><i>ω</i></b> is not exactly along the symmetry axis, <b><i>L</i></b> is generally misaligned. In torque-free motion, the symmetry axis precesses around fixed <b><i>L</i></b>. With a fixed point and gravity, spin, precession, and nutation interact as in the gyroscope section.</p><p>For rapid spin with <i>|Cω<sub>3</sub>|</i> dominant, <b><i>L</i></b> is nearly along the symmetry axis. This is the approximation used in the elementary slow-precession formula. The approximation becomes poorer when transverse rotation is not small.</p>",
+    "heading": "Symmetric top as an instructive special case",
+    "major": true
+   },
+   {
+    "body": "<p>Let <i>A=B=1.0</i>, <i>C=2.0 kg m<sup>2</sup></i>, and <b><i>ω</i></b><i>=(0.20,0,10.0) rad s<sup>−1</sup></i>. Then</p><span class=\"fl-display\">\\mathbf L=(0.20,0,20.0)\\ \\mathrm{kg\\,m^2\\,s^{-1}}</span><p>Both vectors are close to the symmetry axis, but not exactly parallel: transverse-to-axial ratios are <i>0.020</i> for <b><i>ω</i></b> and <i>0.010</i> for <b><i>L</i></b>. Faster dominant spin makes the approximation visually compelling but does not turn it into an identity.</p>",
+    "heading": "Worked example 17 - Symmetric-top misalignment",
+    "kind": "example"
+   },
+   {
+    "body": "<p>For a free rigid body,</p><span class=\"fl-display\">K=\\frac12MV_{\\mathrm{CM}}^2+\\frac12\\boldsymbol\\omega\\cdot \\mathbf I_{\\mathrm{CM}}\\boldsymbol\\omega</span><p>Total angular momentum about an inertial origin separates into</p><span class=\"fl-display\">\\mathbf L_O=\\mathbf R_{\\mathrm{CM}}\\times M\\mathbf V_{\\mathrm{CM}}+\\mathbf L_{\\mathrm{CM}}</span><p>The first term is orbital angular momentum of the center of mass; the second is spin about it. This separation depends on the chosen origin for the orbital term, while the spin term uses center-relative coordinates.</p>",
+    "heading": "Center-of-mass translation plus spatial rotation",
+    "major": true
+   },
+   {
+    "body": "<p>A <i>4.0 kg</i> satellite has center position <i>(10,0,0) m</i> and velocity <i>(0,3,0) m s<sup>−1</sup></i>. Its spin angular momentum about its center is <i>(0,0,5) kg m<sup>2</sup> s<sup>−1</sup></i>. Orbital contribution is</p><span class=\"fl-display\">\\mathbf R\\times M\\mathbf V=(10,0,0)\\times(0,12,0)=(0,0,120)</span><p>Thus total about the origin is <i>(0,0,125) kg m<sup>2</sup> s<sup>−1</sup></i>.</p>",
+    "heading": "Worked example 18 - Orbital plus spin angular momentum",
+    "kind": "example"
+   },
+   {
+    "body": "<p>Does zero external torque imply <b><i>ω</i></b> is constant for every rigid body?</p>",
+    "heading": "Concept check 7",
+    "kind": "check",
+    "answer": "<p><b>Answer:</b> No. It makes inertial <b><i>L</i></b> constant. For an asymmetric body, body-frame <b><i>ω</i></b> components can evolve while <b><i>L</i></b> stays fixed.</p>"
+   }
+  ]
+ },
+ {
+  "id": "deeper",
+  "title": "Further derivations and applications",
+  "page": 28,
+  "groups": [
+   {
+    "heading": "Deepening studies: vector structure and experimental reasoning",
+    "kind": "part",
+    "body": ""
+   },
+   {
+    "body": "<p>The cross product can be written with the Levi-Civita symbol:</p><span class=\"fl-display\">(\\mathbf A\\times\\mathbf B)_i=\\sum_{j,k}\\varepsilon_{ijk}A_jB_k</span><p>The symbol is <i>+1</i> for even cyclic permutations of <i>xyz</i>, <i>-1</i> for odd permutations, and zero when any index repeats. This compact form encodes the right-handed sign pattern. Under a proper rotation with matrix <b><i>Q</i></b>, both polar vectors transform as <b><i>A</i></b><i>'=</i><b><i>QA</i></b>, <b><i>B</i></b><i>'=</i><b><i>QB</i></b>, and the cross product transforms as <b><i>A</i></b><i>'×</i><b><i>B</i></b><i>'=</i><b><i>Q</i></b><i>(</i><b><i>A</i></b><i>×</i><b><i>B</i></b><i>)</i>.</p><p>Under an improper transformation such as reflection, an additional determinant sign appears. That is the algebraic origin of axial-vector behavior. In ordinary mechanics using one right-handed laboratory frame, the distinction is easy to overlook; it matters in parity arguments and when comparing mirrored coordinate conventions.</p>",
+    "heading": "Component tests beyond memorizing a determinant",
+    "major": true
+   },
+   {
+    "body": "<p>Suppose <b><i>τ</i></b><i>=(3,4,5) N m</i>. Rotate coordinate axes by <i>90°</i> counterclockwise about <i>z</i>, using</p><span class=\"fl-display\">\\tau'_x=\\tau_y,\\quad \\tau'_y=-\\tau_x,\\quad \\tau'_z=\\tau_z</span><p>Then</p><span class=\"fl-display\">\\boldsymbol\\tau'=(4,-3,5)\\ \\mathrm{N\\,m}</span><p>Magnitude remains <i>√(50) N m</i>. The components change, but the physical torque does not. If a component rule changed the magnitude under a mere coordinate rotation, it could not describe a vector.</p>",
+    "heading": "Worked example 19 - Rotation of torque components",
+    "kind": "example"
+   },
+   {
+    "body": "<p>Let a rotating basis have angular velocity <b><i>Ω</i></b>. A vector expanded in that basis changes in an inertial frame for two reasons: its components may change and the basis vectors rotate. The transport theorem is</p><span class=\"fl-display\">\\left(\\frac{d\\mathbf A}{dt}\\right)_I=\\left(\\frac{d\\mathbf A}{dt}\\right)_R+\\boldsymbol\\Omega\\times\\mathbf A</span><p>For a vector fixed in the rotating frame, the first term on the right vanishes, leaving <i>d</i><b><i>A</i></b><i>/dt=</i><b><i>Ω</i></b><i>×</i><b><i>A</i></b>. For rigid-body angular momentum, the rotating frame is the body frame and <b><i>Ω</i></b><i>=</i><b><i>ω</i></b>. This yields Euler's equations.</p><p>Applying the transport theorem twice to position produces the Coriolis, centrifugal, and angular-acceleration terms of rotating-frame kinematics. They are not needed for every gyroscope calculation, but they show that cross products are the natural language of spatial rotation.</p><p>The distinction between precession angular velocity <b><i>Ω</i></b> and body angular velocity <b><i>ω</i></b> is important. A spinning top's instantaneous <b><i>ω</i></b> can contain fast spin about its symmetry axis plus slower precession about vertical and nutation-related components. The vector sum determines particle velocities.</p>",
+    "heading": "Differentiation in a rotating frame",
+    "major": true
+   },
+   {
+    "body": "<p>The slow-precession formula</p><span class=\"fl-display\">\\Omega=\\frac{Mgd}{I_s\\omega_s}</span><p>is strongest when <i>ω<sub>s</sub></i> is large, precession is slow compared with spin, the wheel is nearly symmetric, the pivot is effectively fixed, and the tilt is nearly constant. It predicts trends:</p><ul><li>doubling spin speed halves slow precession rate;</li><li>doubling mass or lever arm doubles rate if <i>I<sub>s</sub></i> and spin are fixed;</li><li>reversing spin reverses precession direction;</li><li>letting spin decay tends to accelerate precession.</li></ul><p>Yet some scalings are coupled. If wheel mass doubles without changing geometry, <i>I<sub>s</sub></i> also doubles, so <i>M/I<sub>s</sub></i> may stay constant. One cannot vary a parameter physically while pretending related parameters remain fixed unless the change is specified.</p>",
+    "heading": "Precession estimates and their boundaries",
+    "major": true
+   },
+   {
+    "body": "<p>Two geometrically identical wheels have the same material density but linear sizes <i>R</i> and <i>2R</i>, and both spin with the same angular speed. Mass scales as <i>R<sup>3</sup></i>, lever arm as <i>R</i>, and spin inertia as <i>MR<sup>2</sup>∝ R<sup>5</sup></i>. Therefore</p><span class=\"fl-display\">\\Omega\\sim\\frac{Mgd}{I\\omega}\\propto\\frac{R^3R}{R^5\\omega}\\propto\\frac1{R\\omega}</span><p>The doubled wheel precesses at half the rate under geometrically similar support and equal spin angular speed. Treating <i>M</i> and <i>I</i> as independent would miss this scaling.</p><p>For a top released without the correct precession, gravitational potential, spin, transverse rotation, and nutation exchange energy. A measured <i>Ω</i> that oscillates should not be compared with the steady formula at one arbitrary instant. Average over the slow motion after separating nutation frequency, or fit a full model.</p>",
+    "heading": "Worked example 20 - Similar wheels",
+    "kind": "example"
+   },
+   {
+    "body": "<p>For point masses,</p><span class=\"fl-display\">I_{xx}=\\sum m(y^2+z^2),\\quad I_{yy}=\\sum m(x^2+z^2),\\quad I_{zz}=\\sum m(x^2+y^2)</span><span class=\"fl-display\">I_{xy}=I_{yx}=-\\sum mxy</span><p>with analogous <i>xz</i> and <i>yz</i> terms. The origin is usually the center of mass for rotational dynamics. Symmetry can force products of inertia to zero: if every mass at <i>+x</i> has an equal partner at <i>-x</i> with the same <i>y,z</i>, then <i>Σ mxy</i> and <i>Σ mxz</i> cancel.</p>",
+    "heading": "Computing an inertia tensor from point masses",
+    "major": true
+   },
+   {
+    "body": "<p>Two equal masses <i>m</i> are at <i>(a,b,0)</i> and <i>(-a,-b,0)</i>, so the center is the origin. The tensor is</p><span class=\"fl-display\">\\mathbf I=2m\\begin{pmatrix}b^2&amp;-ab&amp;0\\\\-ab&amp;a^2&amp;0\\\\0&amp;0&amp;a^2+b^2\\end{pmatrix}</span><p>The line through the two masses is a principal axis with zero moment in the ideal point-mass connector model. An in-plane perpendicular axis has moment <i>2m(a<sup>2</sup>+b<sup>2</sup>)</i>, and the normal axis has the same moment. The nonzero <i>xy</i> term appears only because the chosen <i>x,y</i> axes are not aligned with the mass line.</p><p>Diagonalizing the tensor does not change the body. It selects axes in which the angular-momentum response has no cross-component coupling. The eigenvectors are orthogonal because the tensor is symmetric.</p>",
+    "heading": "Worked example 21 - A two-mass tensor",
+    "kind": "example"
+   },
+   {
+    "body": "<p>Imagine forcing an asymmetric rotor to maintain constant <b><i>ω</i></b> about a nonprincipal body-fixed axis. In the body frame, <b><i>L</i></b> is constant relative to the body but misaligned with <b><i>ω</i></b>. In the inertial frame, that <b><i>L</i></b> rotates with the body:</p><span class=\"fl-display\">\\frac{d\\mathbf L}{dt}=\\boldsymbol\\omega\\times\\mathbf L</span><p>An external torque must therefore be supplied by bearings or constraints. Even though angular speed is constant, the bearing experiences a rotating torque and vibration. Dynamic balancing aligns a rotation axis with a principal axis through the center of mass to reduce such loads.</p>",
+    "heading": "Why L∦ω creates bearing loads",
+    "major": true
+   },
+   {
+    "body": "<p>Use <i>A=2</i>, <i>B=3</i>, <i>C=5 kg m<sup>2</sup></i> and fixed body-frame <b><i>ω</i></b><i>=(1,2,0) rad s<sup>−1</sup></i>, so <b><i>L</i></b><i>=(2,6,0)</i>. The torque required to keep these body components constant is</p><span class=\"fl-display\">\\boldsymbol\\tau=\\boldsymbol\\omega\\times\\mathbf L=(1,2,0)\\times(2,6,0)=(0,0,2)\\ \\mathrm{N\\,m}</span><p>Because <b><i>τ</i></b><i>·</i><b><i>ω</i></b><i>=0</i>, this ideal constraint torque does no instantaneous work but continually redirects <b><i>L</i></b>.</p>",
+    "heading": "Worked example 22 - Torque required for constrained rotation",
+    "kind": "example"
+   },
+   {
+    "body": "<p>With zero external torque, inertial <b><i>L</i></b> and rotational energy are constant:</p><span class=\"fl-display\">L^2=A^2\\omega_1^2+B^2\\omega_2^2+C^2\\omega_3^2</span><span class=\"fl-display\">2K=A\\omega_1^2+B\\omega_2^2+C\\omega_3^2</span><p>To see stability, let <i>A&lt;B&lt;C</i> and consider mostly rotation about axis <i>2</i>: <i>ω<sub>2</sub>≈Ω<sub>0</sub></i>, with small <i>ω<sub>1</sub>,ω<sub>3</sub></i>. Linearized torque-free Euler equations give</p><span class=\"fl-display\">A\\dot\\omega_1+(C-B)\\Omega_0\\omega_3=0</span><span class=\"fl-display\">C\\dot\\omega_3+(B-A)\\Omega_0\\omega_1=0</span><p>Differentiating the first and substituting the second produces</p><span class=\"fl-display\">\\ddot\\omega_1=\\frac{(C-B)(B-A)}{AC}\\Omega_0^2\\omega_1</span><p>The coefficient is positive, so perturbations grow exponentially rather than oscillate: intermediate-axis rotation is unstable. Performing the same analysis about the smallest or largest axis gives a negative coefficient and bounded oscillations.</p><p>The instability does not violate energy or angular-momentum conservation. The body changes orientation and redistributes angular-velocity components while staying on both invariant surfaces.</p>",
+    "heading": "Torque-free invariants and intermediate-axis instability",
+    "major": true
+   },
+   {
+    "body": "<p>A modern experiment may combine:</p><ul><li>motion capture or inertial sensors for body orientation and <b><i>ω</i></b><i>(t)</i>;</li><li>force sensors and measured lever arms for external torque;</li><li>a spin encoder for a gyroscope wheel;</li><li>mass and geometry data for an inertia tensor;</li><li>synchronized video for precession and nutation angles.</li></ul><p>Orientation should be represented without singular coordinate artifacts when possible, using rotation matrices or quaternions in computation. Euler angles are intuitive for spin, precession, and nutation but can have coordinate singularities. Regardless of representation, calibrate handedness and axis conventions; a swapped sensor axis can imitate a physics sign reversal.</p><p>To test <b><i>τ</i></b><i>=d</i><b><i>L</i></b><i>/dt</i>, compute <b><i>L</i></b><i>(t)=</i><b><i>I</i></b><i>(t)</i><b><i>ω</i></b><i>(t)</i> in a consistent frame and compare its inertial derivative with measured external torque. Differentiating noisy orientation twice is unstable, so fit smooth trajectories and propagate sensor uncertainty.</p>",
+    "heading": "Measuring spatial rotation",
+    "major": true
+   },
+   {
+    "body": "<p>A wheel has predicted slow precession <i>0.50 rad s<sup>−1</sup></i>. Measured azimuth rate oscillates between <i>0.42</i> and <i>0.62 rad s<sup>−1</sup></i> while tilt oscillates at the same frequency. The mean may agree with slow precession, while correlated oscillations indicate nutation rather than random noise. If oscillation amplitude decays and bearing temperature rises, damping and mechanical-energy conversion provide a coherent explanation.</p>",
+    "heading": "Worked example 23 - Precession-data diagnosis",
+    "kind": "example"
+   },
+   {
+    "body": "<p>Use the simplest model whose assumptions match the question:</p><ul><li>1 <b>Particle model:</b> <b><i>L</i></b><i>=</i><b><i>r</i></b><i>×</i><b><i>p</i></b>.</li><li>2 <b>Planar fixed-axis rigid body:</b> <i>L=Iω</i> as a signed scalar.</li><li>3 <b>Spatial rotation about a principal axis:</b> <b><i>L</i></b><i>=I</i><b><i>ω</i></b> with parallel vectors.</li><li>4 <b>General rigid body:</b> <b><i>L</i></b><i>=</i><b><i>Iω</i></b>.</li><li>5 <b>Deformable or fluid body:</b> time-dependent distribution and internal modes require more variables.</li></ul><p>Moving upward in the hierarchy adds complexity only when observations demand it. Applying a scalar <i>Iω</i> to a tumbling asymmetric body is under-modeling; using a full tensor for a thin disk spinning exactly about symmetry can hide simple physics without improving accuracy.</p>",
+    "heading": "Model hierarchy",
+    "major": true
+   },
+   {
+    "body": "<p>Integrating the torque law gives</p><span class=\"fl-display\">\\mathbf L(t_2)-\\mathbf L(t_1)=\\int_{t_1}^{t_2}\\boldsymbol\\tau_{\\mathrm{ext}}\\,dt</span><p>Unlike a scalar impulse, contributions in different directions must be added vectorially. If torque direction changes, integrating its magnitude alone overestimates or misdirects the result. The tip of <b><i>L</i></b> traces a path in angular-momentum space whose tangent is <b><i>τ</i></b>.</p><p>For constant torque perpendicular to initial <b><i>L</i></b>, the exact finite-time result is <b><i>L</i></b><i>=</i><b><i>L</i></b><i><sub>0</sub>+</i><b><i>τ</i></b> <i>t</i>. Its magnitude grows as <i>√(L<sub>0</sub><sup>2</sup>+τ<sup>2</sup>t<sup>2</sup>)</i>, so torque is not perpendicular to the new <b><i>L</i></b> forever. Perfect constant-magnitude precession instead requires the torque direction to rotate continuously so it stays tangential to the <b><i>L</i></b>-tip circle.</p>",
+    "heading": "Angular impulse as a vector path",
+    "major": true
+   },
+   {
+    "body": "<p>A rotor begins with <b><i>L</i></b><i><sub>0</sub>=(0,0,10) kg m<sup>2</sup> s<sup>−1</sup></i>. Torque <i>(2,0,0) N m</i> acts for <i>3.0 s</i>, followed by <i>(0,-1,0) N m</i> for <i>4.0 s</i>. The angular impulses are <i>(6,0,0)</i> and <i>(0,-4,0)</i>, so</p><span class=\"fl-display\">\\mathbf L_f=(6,-4,10)\\ \\mathrm{kg\\,m^2\\,s^{-1}}</span><p>Its magnitude is <i>√(152)=12.3 kg m<sup>2</sup> s<sup>−1</sup></i>. Adding impulse magnitudes <i>6+4</i> to the initial magnitude would be physically wrong.</p><p>This viewpoint also distinguishes a torque couple from a force impulse. A couple can change <b><i>L</i></b> while giving no linear impulse. A force through the center can change linear momentum without spin angular impulse about the center. General forces can change both.</p>",
+    "heading": "Worked example 24 - Two-stage angular impulse",
+    "kind": "example"
+   },
+   {
+    "body": "<p>For a symmetric top with one fixed point, three coordinates are often described as spin angle, precession azimuth, and nutation tilt. Gravity potential is</p><span class=\"fl-display\">U=Mgd\\cos\\theta</span><p>up to sign and reference convention. The exact kinetic energy contains spin, tilt-rate, and precession terms. Two angular-momentum components associated with symmetries can remain conserved even while <i>θ</i> oscillates.</p><p>The elementary steady solution selects constant <i>θ</i> and constant rates. A gyroscope held stationary in azimuth and released generally does not possess the angular velocities required for that solution. Gravity first produces a sideways <i>d</i><b><i>L</i></b>; the axle begins moving, overshoots the steady relation, and nutates. Damping removes the oscillatory energy. Because damping also reduces spin, the \"settled\" precession rate can drift.</p>",
+    "heading": "A closer look at gyroscope energy and release",
+    "major": true
+   },
+   {
+    "body": "<p>A gyroscope spins at <i>ω<sub>s</sub>=200 rad s<sup>−1</sup></i> and is predicted to precess at <i>Ω=0.40 rad s<sup>−1</sup></i>. The ratio</p><span class=\"fl-display\">\\frac\\Omega{\\omega_s}=0.002</span><p>is small, supporting separation of fast spin and slow precession. If spin falls to <i>10 rad s<sup>−1</sup></i> while other quantities stay comparable, the predicted precession might approach <i>8 rad s<sup>−1</sup></i>, no longer slow compared with spin. Using the same approximation would then be self-inconsistent even before comparing with data.</p><p>Direction and energy are complementary. The cross-product equation predicts the direction of precession; energy constrains allowable tilt and rates. Neither alone gives the entire time dependence for arbitrary release.</p>",
+    "heading": "Worked example 25 - Testing a slow-precession approximation",
+    "kind": "example"
+   },
+   {
+    "body": "<p>The scalar parallel-axis theorem generalizes to tensors. Let <b><i>I</i></b><i><sub>CM</sub></i> be about parallel axes through the center of mass, and let the new origin be displaced by vector <b><i>d</i></b>. Then</p><span class=\"fl-display\">\\mathbf I_O=\\mathbf I_{\\mathrm{CM}}+M[(\\mathbf d\\cdot \\mathbf d)\\mathbf1-\\mathbf d\\mathbf d^{\\mathrm T}]</span><p>Here <b><i>1</i></b> is the identity matrix and <b><i>dd</i></b><i><sup>T</sup></i> is an outer product. For an axis with unit direction <b><i>n</i></b><i>̂</i>, the added scalar moment is</p><span class=\"fl-display\">\\hat{\\mathbf n}\\cdot  M[d^2\\mathbf1-\\mathbf d\\mathbf d^{\\mathrm T}]\\hat{\\mathbf n}=M[d^2-(\\mathbf d\\cdot \\hat{\\mathbf n})^2]=Md_\\perp^2</span><p>recovering the familiar theorem.</p>",
+    "heading": "Shifting a three-dimensional inertia tensor",
+    "major": true
+   },
+   {
+    "body": "<p>Suppose a body's center tensor is diagonal:</p><span class=\"fl-display\">\\mathbf I_{\\mathrm{CM}}=\\begin{pmatrix}2&amp;0&amp;0\\\\0&amp;3&amp;0\\\\0&amp;0&amp;4\\end{pmatrix}\\ \\mathrm{kg\\,m^2}</span><p>with mass <i>M=5 kg</i>. Shift origin by <b><i>d</i></b><i>=(0.20,0,0) m</i>. The added tensor is</p><span class=\"fl-display\">M\\begin{pmatrix}0&amp;0&amp;0\\\\0&amp;0.04&amp;0\\\\0&amp;0&amp;0.04\\end{pmatrix}=\\begin{pmatrix}0&amp;0&amp;0\\\\0&amp;0.20&amp;0\\\\0&amp;0&amp;0.20\\end{pmatrix}</span><p>Thus <b><i>I</i></b><i><sub>O</sub>=diag(2,3.2,4.2) kg m<sup>2</sup></i>. Shifting along the <i>x</i>-axis does not change inertia about the same <i>x</i>-directed axis, because its perpendicular distance is zero; it increases moments about <i>y</i> and <i>z</i>.</p><p>The principal axes of a center-of-mass tensor need not remain principal after an arbitrary off-axis shift. Products of inertia can appear. This is why spacecraft attitude models specify both reference point and body axes carefully.</p>",
+    "heading": "Worked example 26 - Tensor shift along x",
+    "kind": "example"
+   },
+   {
+    "body": "<p>For every spatial-rotation problem:</p><ul><li>Define a right-handed frame and origin.</li><li>Draw <b><i>r</i></b>, force, torque, <b><i>ω</i></b>, and <b><i>L</i></b> separately.</li><li>Decide whether a particle, scalar principal-axis body, symmetric top, or full tensor model is required.</li><li>Compute directions before magnitudes.</li><li>Use <b><i>τ</i></b><i>=d</i><b><i>L</i></b><i>/dt</i> in one consistent frame.</li><li>Test power independently with <b><i>τ</i></b><i>·</i><b><i>ω</i></b>.</li><li>State whether motion is steady, slowly precessing, nutating, torque-free, or constrained.</li><li>Check conservation of vector <b><i>L</i></b> and scalar energy separately.</li></ul>",
+    "heading": "A structured solution protocol",
+    "major": true
+   },
+   {
+    "body": "<p>A constrained asymmetric rotor turns at constant body-frame <b><i>ω</i></b> about a nonprincipal axis. Does constant angular speed imply zero torque?</p>",
+    "heading": "Concept check 8",
+    "kind": "check",
+    "answer": "<p><b>Answer:</b> No. Its misaligned <b><i>L</i></b> rotates in inertial space, requiring <b><i>τ</i></b><i>=</i><b><i>ω</i></b><i>×</i><b><i>L</i></b>, even if that torque does no work.</p>"
+   },
+   {
+    "body": "<p>Without looking, reconstruct the torque component cycle, cross-product torque law, rotating-vector derivative, steady-precession relation, tensor mapping, and spatial energy formula. For each, state whether the output is polar, axial, or scalar and identify the frame. Then analyze a tossed asymmetric book: predict which axis is unstable, which inertial vector stays fixed, and why the visible body axes tumble. Finally, design a sensor test that could distinguish nutation from random angular noise. If you can move between components, geometry, dynamics, energy, and measurement, the chapter has become usable knowledge.</p>",
+    "heading": "Retrieval practice protocol"
+   },
+   {
+    "body": "<p>Angular-velocity vectors add cleanly because they describe infinitesimal change at one instant. Finite rotations in space do not generally commute. Rotate a book <i>90°</i> about the laboratory <i>x</i>-axis and then <i>90°</i> about <i>y</i>; reversing the order produces a different final orientation. Therefore one cannot represent arbitrary finite orientation by simply adding three rotation vectors without specifying convention and order.</p><p>For a small rotation <i>d</i><b><i>θ</i></b>, a vector changes by</p><span class=\"fl-display\">d\\mathbf r=d\\boldsymbol\\theta\\times\\mathbf r</span><p>Products of two infinitesimal angles are second order and can be neglected, so infinitesimal rotations commute to first order. Dividing by <i>dt</i> yields <b><i>v</i></b><i>=</i><b><i>ω</i></b><i>×</i><b><i>r</i></b>. This is why angular velocity behaves as a vector even though finite rotations require rotation matrices, quaternions, or ordered angles.</p>",
+    "heading": "Infinitesimal rotations versus finite rotations",
+    "major": true
+   },
+   {
+    "body": "<p>Begin with a body-fixed unit vector along <i>+</i><b><i>z</i></b><i>̂</i>. First rotate the body <i>90°</i> about laboratory <i>x</i>; the vector moves to <i>-</i><b><i>y</i></b><i>̂</i>. Then rotate <i>90°</i> about laboratory <i>y</i>; <i>-</i><b><i>y</i></b><i>̂</i> remains unchanged.</p><p>Reverse the order. First rotating <i>+</i><b><i>z</i></b><i>̂</i> by <i>90°</i> about laboratory <i>y</i> moves it to <i>+</i><b><i>x</i></b><i>̂</i>. Rotating that by <i>90°</i> about laboratory <i>x</i> leaves <i>+</i><b><i>x</i></b><i>̂</i> unchanged. The final vectors <i>-</i><b><i>y</i></b><i>̂</i> and <i>+</i><b><i>x</i></b><i>̂</i> differ.</p><p>The example also warns about frame labels. Rotations about laboratory-fixed axes and rotations about body-fixed axes follow different composition conventions. In experiments, orientation software must document which convention is used. A mathematically correct sequence in the wrong convention can look like a sign or torque error.</p><p>Noncommutativity does not invalidate vector torque or angular velocity. Those equations concern instantaneous rates and vector angular momentum in a specified inertial frame. It does explain why three-dimensional attitude cannot be reduced to three independent copies of planar angle. Spatial rotation is one coupled geometric structure.</p><p>This distinction is practical in gyroscope data. A sensor may report three body-axis rate components, but integrating each as an independent angle accumulates error because the axes themselves turn. The correct update composes small rotations in time order and regularly enforces an orthogonal rotation representation. Bias in one rate component can leak into all reported orientation coordinates. For textbook calculations over a short interval, <i>d</i><b><i>L</i></b><i>=</i><b><i>τ</i></b> <i>dt</i> is sufficient; for long numerical trajectories, ordered attitude integration is essential.</p><p>As a final consistency test, distinguish three statements: <b><i>ω</i></b> is an instantaneous axial vector; <b><i>θ</i></b> is a convenient infinitesimal rotation vector; a finite orientation is not generally a single globally additive vector. Confusing them leads to false componentwise kinematics and incorrect precession composition. Keeping them separate preserves the simplicity of cross-product rates without erasing the genuine geometry of spatial rotation.</p><p>When checking a proposed solution, rotate the coordinate axes mentally and ask whether its prediction describes the same physical motion. Scalar energy should remain unchanged, vector components should mix while magnitude and geometry remain consistent, and axial directions should follow the right-handed convention. Then reflect the setup conceptually to see whether polar and axial quantities have been distinguished. These covariance checks reach deeper than memorized signs: they test whether the equations describe physical objects rather than accidental coordinates. Practice them until every sign has a geometric reason. Reliable spatial mechanics depends on this disciplined frame awareness at every analytical step.</p>",
+    "heading": "Worked example 27 - Noncommuting finite rotations",
+    "kind": "example"
+   }
+  ]
+ },
+ {
+  "id": "review",
+  "title": "Review and reference",
+  "page": 37,
+  "groups": [
+   {
+    "body": "<p><b>1. Three component formulas automatically form a vector.</b> Transformation under proper rotations must be verified; torque passes that test.</p><p><b>2. Torque is a polar vector like force.</b> It is an axial vector, unchanged under full spatial inversion.</p><p><b>3.</b> <b><i>A</i></b><i>×</i><b><i>B</i></b><i>=</i><b><i>B</i></b><i>×</i><b><i>A</i>.</b> Cross products reverse sign when order is exchanged.</p><p><b>4. Cross-product direction is in the plane of its inputs.</b> It is perpendicular to their plane.</p><p><b>5. Torque and angular momentum are origin-independent.</b> They generally depend on origin; torque becomes translation-invariant when net force is zero.</p><p><b>6. Zero torque means zero angular momentum.</b> It means constant angular momentum.</p><p><b>7. Torque must be parallel to angular momentum.</b> A perpendicular torque changes direction, producing precession.</p><p><b>8. Zero rotational power means no effect.</b> A perpendicular torque can redirect <b><i>L</i></b> without changing energy instantaneously.</p><p><b>9. A gyroscope experiences no force of gravity.</b> Gravity supplies the torque; pivot forces supply translational acceleration and support.</p><p><b>10. Every released gyroscope precesses steadily at once.</b> Generic initial conditions excite nutation.</p><p><b>11. Friction creates precession.</b> Gravity can cause precession; friction often damps nutation and spin.</p><p><b>12. Faster spin makes faster slow precession.</b> For fixed <i>Mgd</i> and <i>I<sub>s</sub></i>, <i>Ω∝1/ω<sub>s</sub></i>.</p><p><b>13.</b> <b><i>L</i></b> <b>is always parallel to</b> <b><i>ω</i>.</b> This is true for a principal-axis rotation, not a general asymmetric-body rotation.</p><p><b>14. Zero external torque makes</b> <b><i>ω</i></b> <b>constant.</b> It fixes inertial <b><i>L</i></b>; body-frame <b><i>ω</i></b> can vary.</p><p><b>15. The inertia tensor is three unrelated moments.</b> Off-diagonal products couple components; principal axes diagonalize one coherent linear map.</p><p><b>16.</b> <i>K=Lω/2</i> <b>using magnitudes is always valid.</b> The general formula is <i>K=</i><b><i>ω</i></b><i>·</i><b><i>L</i></b><i>/2</i>.</p><p><b>17. All principal-axis rotations are equally stable.</b> The intermediate-moment axis is unstable to perturbations.</p>",
+    "heading": "Misconception clinic",
+    "kind": "alert"
+   },
+   {
+    "body": "<ul><li>Spatial torque components are</li></ul><span class=\"fl-display\">\\boldsymbol\\tau=(yF_z-zF_y,zF_x-xF_z,xF_y-yF_x)</span><ul><li>They transform as a right-handed axial vector under coordinate rotations.</li><li>Cross products encode oriented area:</li></ul><span class=\"fl-display\">|\\mathbf A\\times\\mathbf B|=AB\\sin\\phi</span><ul><li>Torque and particle angular momentum are</li></ul><span class=\"fl-display\">\\boldsymbol\\tau=\\mathbf r\\times\\mathbf F,\\quad \\mathbf L=\\mathbf r\\times\\mathbf p</span><ul><li>About a fixed inertial origin,</li></ul><span class=\"fl-display\">\\boldsymbol\\tau_{\\mathrm{ext}}=\\frac{d\\mathbf L}{dt}</span><ul><li>Rigid-point velocity is <b><i>v</i></b><i>=</i><b><i>ω</i></b><i>×</i><b><i>r</i></b>; in a frame rotating with <b><i>ω</i></b><i><sub>f</sub></i>, the Coriolis pseudo force is <b><i>F</i></b><i><sub>Cor</sub>=2m</i><b><i>v</i></b><i><sub>R</sub>×</i><b><i>ω</i></b><i><sub>f</sub></i>.</li><li>Rotational power is <i>P=</i><b><i>τ</i></b><i>·</i><b><i>ω</i></b>.</li><li>For a vector precessing with constant magnitude,</li></ul><span class=\"fl-display\">\\frac{d\\mathbf L}{dt}=\\boldsymbol\\Omega\\times\\mathbf L</span><ul><li>A rapidly spinning supported symmetric wheel has slow precession</li></ul><span class=\"fl-display\">\\Omega\\approx\\frac{Mgd}{I_s\\omega_s}</span><ul><li>Generic release can excite nutation and a cycloidal axis-tip path; after damping, a small lowering can supply the spin angular-momentum component that balances vertical precession angular momentum.</li><li>A solid body's general relation is</li></ul><span class=\"fl-display\">\\mathbf L=\\mathbf I\\boldsymbol\\omega</span><ul><li>Principal axes diagonalize the inertia tensor:</li></ul><span class=\"fl-display\">L_1=A\\omega_1,\\quad L_2=B\\omega_2,\\quad L_3=C\\omega_3</span><ul><li>Unequal principal moments make <b><i>L</i></b> and <b><i>ω</i></b> nonparallel for mixed-axis rotation.</li><li>Spatial rotational energy is</li></ul><span class=\"fl-display\">K=\\frac12\\boldsymbol\\omega\\cdot \\mathbf L</span><ul><li>Torque-free inertial <b><i>L</i></b> can coexist with changing body-frame angular-velocity components.</li></ul>",
+    "heading": "Chapter summary"
+   },
+   {
+    "heading": "Formula sheet",
+    "kind": "part",
+    "body": ""
+   },
+   {
+    "body": "<span class=\"fl-display\">\\mathbf A\\times\\mathbf B=(A_yB_z-A_zB_y,\\,A_zB_x-A_xB_z,\\,A_xB_y-A_yB_x)</span><span class=\"fl-display\">\\boldsymbol\\tau=\\mathbf r\\times\\mathbf F,\\quad \\mathbf L=\\mathbf r\\times\\mathbf p</span><span class=\"fl-display\">\\boldsymbol\\tau'=\\boldsymbol\\tau-\\mathbf a\\times\\mathbf F_{\\mathrm{net}}</span>",
+    "heading": "Cross products and spatial torque",
+    "major": true
+   },
+   {
+    "body": "<span class=\"fl-display\">\\mathbf v=\\boldsymbol\\omega\\times\\mathbf r</span><span class=\"fl-display\">\\mathbf a=\\dot{\\boldsymbol\\omega}\\times\\mathbf r+\\boldsymbol\\omega\\times(\\boldsymbol\\omega\\times\\mathbf r)</span><span class=\"fl-display\">\\left(\\frac{d\\mathbf A}{dt}\\right)_I=\\left(\\frac{d\\mathbf A}{dt}\\right)_R+\\boldsymbol\\Omega\\times\\mathbf A</span><span class=\"fl-display\">\\mathbf F_{\\mathrm{Cor}}=-2m\\boldsymbol\\omega_f\\times\\mathbf v_R=2m\\mathbf v_R\\times\\boldsymbol\\omega_f\\quad\\text{(rotating-frame pseudoforce)}</span><span class=\"fl-display\">P=\\boldsymbol\\tau\\cdot \\boldsymbol\\omega</span>",
+    "heading": "Rigid rotation and derivatives",
+    "major": true
+   },
+   {
+    "body": "<span class=\"fl-display\">\\boldsymbol\\tau=\\boldsymbol\\Omega\\times\\mathbf L</span><span class=\"fl-display\">\\Omega\\approx\\frac{Mgd}L\\approx\\frac{Mgd}{I_s\\omega_s}</span>",
+    "heading": "Gyroscope",
+    "major": true
+   },
+   {
+    "body": "<span class=\"fl-display\">\\mathbf L=\\mathbf I\\boldsymbol\\omega</span><span class=\"fl-display\">L_1=A\\omega_1,\\quad L_2=B\\omega_2,\\quad L_3=C\\omega_3</span><span class=\"fl-display\">K=\\frac12\\boldsymbol\\omega\\cdot \\mathbf L=\\frac12(A\\omega_1^2+B\\omega_2^2+C\\omega_3^2)</span>",
+    "heading": "Solid body",
+    "major": true
+   },
+   {
+    "body": "<p><b>Angular velocity vector:</b> Axial vector specifying instantaneous rotation axis and rate.</p><p><b>Axial vector:</b> Quantity transforming like a vector under proper rotations but differently under reflection; torque and angular momentum are examples.</p><p><b>Cross product:</b> Anticommutative vector product perpendicular to its two inputs.</p><p><b>Coriolis force:</b> Rotating-frame pseudo force <b><i>F</i></b><i><sub>Cor</sub>=2m</i><b><i>v</i></b><i><sub>R</sub>×</i><b><i>ω</i></b><i><sub>f</sub></i>, where <b><i>v</i></b><i><sub>R</sub></i> is measured in the frame rotating with <b><i>ω</i></b><i><sub>f</sub></i>.</p><p><b>Euler's equations:</b> Component equations for rigid-body rotation in a body-fixed principal frame.</p><p><b>Inertia tensor:</b> Symmetric linear map relating angular velocity to angular momentum.</p><p><b>Intermediate-axis theorem:</b> Instability of torque-free rotation about the principal axis with intermediate moment.</p><p><b>Nutation:</b> Oscillation of a spinning body's tilt superposed on precession; after release, its dip-and-rise plus drift can produce a cycloidal axis-tip path.</p><p><b>Polar vector:</b> Ordinary directed quantity such as position, velocity, force, or momentum.</p><p><b>Precession:</b> Rotation of a spin or symmetry axis about another direction.</p><p><b>Principal axes:</b> Orthogonal directions that diagonalize the inertia tensor.</p><p><b>Principal moments:</b> Inertia-tensor eigenvalues <i>A,B,C</i>.</p><p><b>Pseudovector:</b> Another name for axial vector.</p><p><b>Right-handed basis:</b> Oriented coordinates satisfying <b><i>x</i></b><i>̂×</i><b><i>y</i></b><i>̂=</i><b><i>z</i></b><i>̂</i>.</p><p><b>Steady precession:</b> Precession at constant tilt and approximately constant rates.</p><p><b>Transport theorem:</b> Relation between inertial and rotating-frame derivatives.</p>",
+    "heading": "Glossary"
+   }
+  ]
+ }
+]);

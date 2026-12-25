@@ -1,0 +1,674 @@
+Feynman.add('3-17', 'practice', {
+ "questions": [
+  {
+   "id": "MCQ-01",
+   "page": 4,
+   "prompt": "<p>What operator relation expresses an exact symmetry of a time-independent Hamiltonian?</p>",
+   "choices": [
+    "<i>[Q,H]=0</i>.",
+    "<i>QH=-HQ</i> for every symmetry.",
+    "<i>Q</i> must leave every state vector unchanged.",
+    "The Hamiltonian must equal the identity."
+   ]
+  },
+  {
+   "id": "MCQ-02",
+   "page": 4,
+   "prompt": "<p>If <i>Q|ψ</i>⟩<i>=q|ψ</i>⟩ and <i>[Q,H]=0</i>, what is true later?</p>",
+   "choices": [
+    "The state must remain numerically identical.",
+    "The evolved state remains in the same <i>q</i> eigenspace.",
+    "Its energy must be zero.",
+    "The eigenvalue becomes <i>q+t</i>."
+   ]
+  },
+  {
+   "id": "MCQ-03",
+   "page": 4,
+   "prompt": "<p>What eigenvalues can parity have?</p>",
+   "choices": [
+    "<i>0</i> and <i>1</i>.",
+    "Every complex phase independently.",
+    "<i>+1</i> and <i>-1</i>.",
+    "Only <i>+1</i> because inversion twice is identity."
+   ]
+  },
+  {
+   "id": "MCQ-04",
+   "page": 4,
+   "prompt": "<p>When does a commuting parity operator force an energy eigenstate to have definite parity?</p>",
+   "choices": [
+    "Whenever the Hamiltonian has any degeneracy.",
+    "Only when the wavefunction is everywhere positive.",
+    "When the energy eigenstate is nondegenerate.",
+    "Never, because parity and energy are unrelated."
+   ]
+  },
+  {
+   "id": "MCQ-05",
+   "page": 5,
+   "prompt": "<p>Under full spatial inversion, how does angular momentum <b><i>L</i></b> <i>=</i> <b><i>r</i></b> <i>×</i> <b><i>p</i></b> transform?</p>",
+   "choices": [
+    "It remains unchanged as an axial vector.",
+    "It reverses like a polar position vector.",
+    "It becomes zero for every state.",
+    "It changes sign only for even states."
+   ]
+  },
+  {
+   "id": "MCQ-06",
+   "page": 5,
+   "prompt": "<p>Which statement distinguishes full parity inversion from one mirror reflection?</p>",
+   "choices": [
+    "They are the same operation in every dimension.",
+    "Parity reverses only time.",
+    "Full inversion reverses all three polar coordinates, while a mirror reverses one normal component.",
+    "A mirror always leaves handedness unchanged."
+   ]
+  },
+  {
+   "id": "MCQ-07",
+   "page": 5,
+   "prompt": "<p>What phase does a <i>J<sub>z</sub>=m</i>ℏ eigenstate acquire under <i>R<sub>z</sub>(φ)</i> in the chapter convention?</p>",
+   "choices": [
+    "<i>e<sup>−Et/</sup></i><sup>ℏ</sup>.",
+    "<i>e<sup>ipx/</sup></i><sup>ℏ</sup> with no angle.",
+    "<i>e<sup>imφ</sup></i>.",
+    "A real factor <i>mφ</i> without exponentiation."
+   ]
+  },
+  {
+   "id": "MCQ-08",
+   "page": 5,
+   "prompt": "<p>Which generator belongs to spatial translations?</p>",
+   "choices": [
+    "Energy.",
+    "Momentum <i>p<sub>x</sub></i>.",
+    "Parity.",
+    "Photon number in every system."
+   ]
+  },
+  {
+   "id": "MCQ-09",
+   "page": 5,
+   "prompt": "<p>Which generator belongs to time translations?</p>",
+   "choices": [
+    "Position.",
+    "The Hamiltonian <i>H</i>.",
+    "Parity alone.",
+    "The identity multiplied by distance."
+   ]
+  },
+  {
+   "id": "MCQ-10",
+   "page": 6,
+   "prompt": "<p>Why can two sources quote opposite infinitesimal rotation signs without disagreeing physically?</p>",
+   "choices": [
+    "They may use active and passive conventions related by inverse transformations.",
+    "Signs never matter in any amplitude.",
+    "One source must violate unitarity.",
+    "Angular momentum has no orientation."
+   ]
+  },
+  {
+   "id": "MCQ-11",
+   "page": 6,
+   "prompt": "<p>How much axial angular momentum does one circularly polarized photon carry?</p>",
+   "choices": [
+    "<i>±</i>ℏ, with sign set by helicity.",
+    "<i>0</i> because light is massless.",
+    "<i>±</i>ℏ<i>/2</i>.",
+    "<i>±2</i>ℏ for every optical photon."
+   ]
+  },
+  {
+   "id": "MCQ-12",
+   "page": 6,
+   "prompt": "<p>What is a linearly polarized one-photon state?</p>",
+   "choices": [
+    "A photon with forbidden helicity zero.",
+    "An incoherent mixture in every preparation.",
+    "Two photons, one of each helicity.",
+    "A coherent equal-magnitude superposition of the two helicities with a definite relative phase."
+   ]
+  },
+  {
+   "id": "MCQ-13",
+   "page": 6,
+   "prompt": "<p>How many helicity states does a free massless photon have?</p>",
+   "choices": [
+    "Three, including a physical longitudinal zero-helicity state.",
+    "One because only right circular light exists.",
+    "Two transverse states, <i>+1</i> and <i>-1</i>.",
+    "Four because electric and magnetic fields count separately."
+   ]
+  },
+  {
+   "id": "MCQ-14",
+   "page": 6,
+   "prompt": "<p>A circular beam reverses helicity at fixed absorbed power. What changes?</p>",
+   "choices": [
+    "The torque and power both become negative.",
+    "Nothing changes because helicity is a convention.",
+    "The frequency must reverse sign.",
+    "The torque reverses sign while its magnitude stays <i>P/ω</i>."
+   ]
+  },
+  {
+   "id": "MCQ-15",
+   "page": 7,
+   "prompt": "<p>In polarized <i>Λ<sup>0</sup></i> decay, why are the two proton-spin contributions added as probabilities?</p>",
+   "choices": [
+    "They correspond to orthogonal final spin records.",
+    "They are two indistinguishable paths to the identical complete final state.",
+    "Quantum amplitudes are never added in decay.",
+    "The pion measures a classical path before emission."
+   ]
+  },
+  {
+   "id": "MCQ-16",
+   "page": 7,
+   "prompt": "<p>What is <i>f(0)</i> for the Lambda distribution?</p>",
+   "choices": [
+    "<i>|b|<sup>2</sup></i>.",
+    "<i>|a|<sup>2</sup></i>.",
+    "<i>(|a|<sup>2</sup>+|b|<sup>2</sup>)/2</i>.",
+    "Zero for every parity-conserving decay."
+   ]
+  },
+  {
+   "id": "MCQ-17",
+   "page": 7,
+   "prompt": "<p>How is the Lambda asymmetry parameter defined?</p>",
+   "choices": [
+    "<i>α=|a+b|<sup>2</sup></i>.",
+    "<i>α=(|a|<sup>2</sup>-|b|<sup>2</sup>)/(|a|<sup>2</sup>+|b|<sup>2</sup>)</i>.",
+    "<i>α=(a-b)/(a+b)</i> without absolute squares.",
+    "It is an unrestricted detector calibration constant."
+   ]
+  },
+  {
+   "id": "MCQ-18",
+   "page": 7,
+   "prompt": "<p>Why must <i>|α|≤1</i>?</p>",
+   "choices": [
+    "It is the difference of two nonnegative intensities divided by their sum.",
+    "Because every angle is less than one radian.",
+    "Because parity sets <i>α=1</i>.",
+    "No bound exists for an angular coefficient."
+   ]
+  },
+  {
+   "id": "MCQ-19",
+   "page": 7,
+   "prompt": "<p>If parity were conserved in the stated polarized Lambda decay, what angular pattern would follow?</p>",
+   "choices": [
+    "Only forward protons would be allowed.",
+    "The rate would be proportional to <i>cosθ</i> alone.",
+    "Both amplitudes would vanish.",
+    "The distribution would be isotropic, requiring <i>|a|=|b|</i>."
+   ]
+  },
+  {
+   "id": "MCQ-20",
+   "page": 8,
+   "prompt": "<p>Under inversion, how does the correlation <b><i>S</i></b> <i>·</i> <b><i>p</i></b> transform?</p>",
+   "choices": [
+    "It remains even because both vectors reverse.",
+    "It changes sign because spin is axial and momentum polar.",
+    "It becomes a vector rather than a scalar.",
+    "It is undefined for spin one-half."
+   ]
+  },
+  {
+   "id": "MCQ-21",
+   "page": 8,
+   "prompt": "<p>Which spin-half amplitude gives the probability to remain up after a <i>y</i> rotation by <i>θ</i>?</p>",
+   "choices": [
+    "<i>cosθ</i>.",
+    "<i>cos(θ/2)</i>.",
+    "<i>sin(θ/2)</i>.",
+    "One for every angle."
+   ]
+  },
+  {
+   "id": "MCQ-22",
+   "page": 8,
+   "prompt": "<p>What happens to a spin-half state under a <i>2π</i> rotation?</p>",
+   "choices": [
+    "It becomes orthogonal to itself.",
+    "Its probability norm becomes negative.",
+    "It acquires helicity zero.",
+    "The state vector gains a global factor <i>-1</i>."
+   ]
+  },
+  {
+   "id": "MCQ-23",
+   "page": 8,
+   "prompt": "<p>For spin one, what must the squared amplitudes in any rotation-matrix column sum to?</p>",
+   "choices": [
+    "Three because there are three outcomes.",
+    "Zero because amplitudes cancel.",
+    "One.",
+    "The rotation angle in radians."
+   ]
+  },
+  {
+   "id": "MCQ-24",
+   "page": 8,
+   "prompt": "<p>What must be declared before using a rotation table?</p>",
+   "choices": [
+    "Only the numerical angle; all other choices are universal.",
+    "Basis order, basis phases, rotation axis, and active or passive convention.",
+    "The detector efficiency instead of the state basis.",
+    "A classical trajectory for each spin component."
+   ]
+  },
+  {
+   "id": "MCQ-25",
+   "page": 9,
+   "prompt": "<p>Why is the historical statement 'a massless neutrino has one helicity' not a general modern parity theorem?</p>",
+   "choices": [
+    "Every particle must have both helicities with equal weak rates.",
+    "Photon helicity proves neutrinos are spin one.",
+    "Historical conventions can replace experimental evidence.",
+    "Neutrino mass and weak-interaction chirality require a more careful modern treatment."
+   ]
+  },
+  {
+   "id": "MCQ-26",
+   "page": 9,
+   "prompt": "<p>A perturbation <i>ε V</i> is added with <i>[Q,V]≠0</i>. What follows?</p>",
+   "choices": [
+    "The symmetry is broken at order controlled by <i>ε</i>, allowing formerly forbidden mixing.",
+    "The symmetry remains exact for every nonzero <i>ε</i>.",
+    "Every conservation law disappears at once.",
+    "Only the notation for <i>Q</i> changes."
+   ]
+  },
+  {
+   "id": "MCQ-27",
+   "page": 9,
+   "prompt": "<p>Several states share <i>q</i>. Can evolution mix them?</p>",
+   "choices": [
+    "No, a conserved label freezes every coefficient.",
+    "Yes, it may mix states inside the same conserved eigenspace.",
+    "Only if <i>Q</i> becomes nonunitary.",
+    "Mixing changes <i>q</i> into a probability."
+   ]
+  },
+  {
+   "id": "MCQ-28",
+   "page": 9,
+   "prompt": "<p>A state changes sign under inversion. What parity does it have?</p>",
+   "choices": [
+    "Even parity, <i>+1</i>.",
+    "No parity because sign changed.",
+    "Zero parity.",
+    "Odd parity, <i>-1</i>."
+   ]
+  },
+  {
+   "id": "MCQ-29",
+   "page": 9,
+   "prompt": "<p>An energy level is degenerate and parity commutes with <i>H</i>. What should be done?</p>",
+   "choices": [
+    "Assign every basis vector even parity without calculation.",
+    "Conclude parity is not conserved.",
+    "Diagonalize parity within that energy subspace.",
+    "Remove one state to eliminate degeneracy."
+   ]
+  },
+  {
+   "id": "MCQ-30",
+   "page": 10,
+   "prompt": "<p>Under the same inversion, how does linear momentum transform?</p>",
+   "choices": [
+    "It remains unchanged like angular momentum.",
+    "It becomes complex.",
+    "Its magnitude must vanish.",
+    "It reverses sign."
+   ]
+  },
+  {
+   "id": "MCQ-31",
+   "page": 10,
+   "prompt": "<p>A pseudoscalar is tested under full inversion. What happens?</p>",
+   "choices": [
+    "It is unchanged by definition.",
+    "It becomes a vector.",
+    "Its value is forced to zero in every state.",
+    "It changes sign."
+   ]
+  },
+  {
+   "id": "MCQ-32",
+   "page": 10,
+   "prompt": "<p>A spin-half <i>m=1/2</i> state rotates through <i>2π</i>. What state factor results?</p>",
+   "choices": [
+    "<i>+1</i> for every state vector.",
+    "Zero.",
+    "<i>-1</i>.",
+    "<i>i</i> independent of angle."
+   ]
+  },
+  {
+   "id": "MCQ-33",
+   "page": 10,
+   "prompt": "<p>Translation symmetry is broken by a fixed wall. What quantity need not be conserved for the particle alone?</p>",
+   "choices": [
+    "Momentum perpendicular to the wall.",
+    "Energy must also fail for a static wall.",
+    "Parity must always be conserved.",
+    "Spin becomes undefined."
+   ]
+  },
+  {
+   "id": "MCQ-34",
+   "page": 10,
+   "prompt": "<p>The Hamiltonian depends explicitly on time because of a drive. What follows?</p>",
+   "choices": [
+    "Energy remains exact regardless of the drive.",
+    "The subsystem energy need not be conserved.",
+    "Momentum becomes the time generator.",
+    "Evolution ceases to be unitary."
+   ]
+  },
+  {
+   "id": "MCQ-35",
+   "page": 11,
+   "prompt": "<p>A calculation uses an active state formula but a passive analyzer formula without conversion. What risk appears?</p>",
+   "choices": [
+    "Spurious phase or sign errors in predicted amplitudes.",
+    "Automatic cancellation of every error.",
+    "A new conservation law.",
+    "A longitudinal photon state."
+   ]
+  },
+  {
+   "id": "MCQ-36",
+   "page": 11,
+   "prompt": "<p>A target absorbs photon energy at rate <i>P</i> from one helicity. What torque magnitude is predicted?</p>",
+   "choices": [
+    "<i>Pω</i>.",
+    "<i>P/</i>ℏ.",
+    "<i>P/ω</i>.",
+    "Zero because energy absorption cannot transfer angular momentum."
+   ]
+  },
+  {
+   "id": "MCQ-37",
+   "page": 11,
+   "prompt": "<p>The relative phase is randomized between trials. What does the ensemble become?</p>",
+   "choices": [
+    "The same pure linear state.",
+    "A longitudinal photon.",
+    "A state of definite nonzero mean helicity.",
+    "An incoherent helicity mixture with no fixed linear polarization."
+   ]
+  },
+  {
+   "id": "MCQ-38",
+   "page": 11,
+   "prompt": "<p>A hypothetical massive spin-one particle is considered at rest. How many spin projections can it have?</p>",
+   "choices": [
+    "Only two for every spin-one particle.",
+    "One after normalization.",
+    "Infinitely many continuous projections.",
+    "Three: <i>m=+1,0,-1</i>."
+   ]
+  },
+  {
+   "id": "MCQ-39",
+   "page": 11,
+   "prompt": "<p>A beam is an equal incoherent mixture of helicities. What mean torque is expected on an ideal absorber?</p>",
+   "choices": [
+    "Torque <i>P/ω</i> of one fixed sign.",
+    "Zero mean torque, with photon-to-photon angular-momentum fluctuations.",
+    "A forbidden deterministic half torque.",
+    "No energy absorption."
+   ]
+  },
+  {
+   "id": "MCQ-40",
+   "page": 12,
+   "prompt": "<p>A spin analyzer projects both final components onto one common axis. Can interference become relevant?</p>",
+   "choices": [
+    "No, orthogonal bases can never be recombined.",
+    "Yes, if the selected final record receives coherent amplitudes from both components.",
+    "Only if parity is exact.",
+    "Interference requires energy nonconservation."
+   ]
+  },
+  {
+   "id": "MCQ-41",
+   "page": 12,
+   "prompt": "<p>What is <i>f(π)</i>?</p>",
+   "choices": [
+    "<i>|b|<sup>2</sup></i>.",
+    "<i>|a|<sup>2</sup></i>.",
+    "Always zero.",
+    "The coherent square <i>|a+b|<sup>2</sup></i>."
+   ]
+  },
+  {
+   "id": "MCQ-42",
+   "page": 12,
+   "prompt": "<p>Measured <i>α=0</i>. What does the simple distribution become?</p>",
+   "choices": [
+    "Purely forward.",
+    "Negative for half the sphere.",
+    "Isotropic in <i>θ</i>.",
+    "A coherent spin interference fringe."
+   ]
+  },
+  {
+   "id": "MCQ-43",
+   "page": 12,
+   "prompt": "<p>An efficiency error produces a fitted <i>|α|&gt;1</i>. What is indicated?</p>",
+   "choices": [
+    "A new physical probability larger than one.",
+    "Certain proof of maximal parity violation.",
+    "A change of global phase.",
+    "The fit, acceptance correction, or model assumptions are inconsistent."
+   ]
+  },
+  {
+   "id": "MCQ-44",
+   "page": 12,
+   "prompt": "<p>A nonzero <i>α</i> remains after acceptance correction. What conclusion follows?</p>",
+   "choices": [
+    "The weak decay violates parity.",
+    "The rotation convention is necessarily wrong.",
+    "The initial particle must have spin zero.",
+    "Angular momentum conservation has failed."
+   ]
+  },
+  {
+   "id": "MCQ-45",
+   "page": 13,
+   "prompt": "<p>The initial polarization is averaged to zero. What happens to the measured first-order asymmetry?</p>",
+   "choices": [
+    "It becomes maximal.",
+    "It is diluted to zero even if the decay dynamics violates parity.",
+    "Momentum stops being polar.",
+    "The weak Hamiltonian becomes parity conserving."
+   ]
+  },
+  {
+   "id": "MCQ-46",
+   "page": 13,
+   "prompt": "<p>At <i>θ=π</i>, what is the up-to-up probability?</p>",
+   "choices": [
+    "Zero.",
+    "One.",
+    "One half.",
+    "Negative one."
+   ]
+  },
+  {
+   "id": "MCQ-47",
+   "page": 13,
+   "prompt": "<p>The rotated spinor interferes with an unrotated reference path. Can the sign matter?</p>",
+   "choices": [
+    "No global phase can ever become relative.",
+    "Only for a photon.",
+    "Yes, as a relative phase between the paths.",
+    "It violates rotational symmetry."
+   ]
+  },
+  {
+   "id": "MCQ-48",
+   "page": 13,
+   "prompt": "<p>At <i>θ=π/2</i>, a rotated <i>m=0</i> state has zero central amplitude. Where is its probability?</p>",
+   "choices": [
+    "Shared equally between <i>m=+1</i> and <i>m=-1</i>.",
+    "Lost from the Hilbert space.",
+    "Entirely in <i>m=0</i>.",
+    "Converted to photon number."
+   ]
+  },
+  {
+   "id": "MCQ-49",
+   "page": 13,
+   "prompt": "<p>A basis vector is rephased. What changes?</p>",
+   "choices": [
+    "The physical rotation changes.",
+    "Angular momentum ceases to be conserved.",
+    "Every eigenvalue changes magnitude.",
+    "Some matrix-element phases or signs change, but consistently computed probabilities do not."
+   ]
+  },
+  {
+   "id": "MCQ-50",
+   "page": 14,
+   "prompt": "<p>A highly relativistic massive neutrino is observed. What approximate relation holds?</p>",
+   "choices": [
+    "The mass becomes exactly zero.",
+    "Parity is restored in weak interactions.",
+    "Helicity is strongly correlated with weak chirality but not an exact Lorentz-invariant identity.",
+    "Three photon polarizations appear."
+   ]
+  },
+  {
+   "id": "FRQ-01",
+   "page": 14,
+   "title": "Commutation and conserved sectors",
+   "prompt": "<p>A state is prepared in one eigenvalue sector of a unitary symmetry <i>Q</i>.</p><p><b>(a) (3 points)</b> State the symmetry criterion.</p><p><b>(b) (3 points)</b> Prove the sector is preserved.</p><p><b>(c) (3 points)</b> Discuss degeneracy within the sector.</p><p><b>(d) (3 points)</b> Add a weak breaking perturbation and predict a transition.</p>"
+  },
+  {
+   "id": "FRQ-02",
+   "page": 14,
+   "title": "Symmetric law, asymmetric state",
+   "prompt": "<p>A rotationally invariant Hamiltonian evolves a localized directional packet.</p><p><b>(a) (3 points)</b> Explain why the state need not be invariant.</p><p><b>(b) (3 points)</b> Relate rotated preparations.</p><p><b>(c) (3 points)</b> Identify conserved information.</p><p><b>(d) (3 points)</b> Describe an ensemble test.</p>"
+  },
+  {
+   "id": "FRQ-03",
+   "page": 14,
+   "title": "Parity and nondegeneracy",
+   "prompt": "<p>A one-dimensional even potential has a nondegenerate bound energy.</p><p><b>(a) (3 points)</b> Define the parity operation.</p><p><b>(b) (3 points)</b> Prove definite parity.</p><p><b>(c) (3 points)</b> Classify an example with one node.</p><p><b>(d) (3 points)</b> Explain the degeneracy caveat.</p>"
+  },
+  {
+   "id": "FRQ-04",
+   "page": 15,
+   "title": "Polar and axial vectors",
+   "prompt": "<p>A parity transformation acts on <b><i>r</i></b> <i>,</i> <b><i>p</i></b> <i>,</i> <b><i>L</i></b>, and spin.</p><p><b>(a) (3 points)</b> Classify the four quantities.</p><p><b>(b) (3 points)</b> Derive the result for orbital angular momentum.</p><p><b>(c) (3 points)</b> Classify <b><i>S</i></b> <i>·</i> <b><i>p</i></b>.</p><p><b>(d) (3 points)</b> Connect the result to a decay asymmetry.</p>"
+  },
+  {
+   "id": "FRQ-05",
+   "page": 15,
+   "title": "Rotation generator",
+   "prompt": "<p>A state has <i>J<sub>z</sub>=m</i>ℏ.</p><p><b>(a) (3 points)</b> State the infinitesimal convention.</p><p><b>(b) (3 points)</b> Integrate to a finite phase.</p><p><b>(c) (3 points)</b> Evaluate <i>2π</i> for integer and half-integer <i>m</i>.</p><p><b>(d) (3 points)</b> Explain an interference test of the spinor sign.</p>"
+  },
+  {
+   "id": "FRQ-06",
+   "page": 15,
+   "title": "Translation and momentum",
+   "prompt": "<p>A wave is actively displaced to the right along <i>x</i>.</p><p><b>(a) (3 points)</b> Write the translation phase for definite momentum.</p><p><b>(b) (3 points)</b> Derive the generator relation and coordinate action.</p><p><b>(c) (3 points)</b> Explain momentum conservation from homogeneous space.</p><p><b>(d) (3 points)</b> Break homogeneity with a wall.</p>"
+  },
+  {
+   "id": "FRQ-07",
+   "page": 15,
+   "title": "Time translation and energy",
+   "prompt": "<p>A coherent state contains energies <i>E<sub>1</sub>,E<sub>2</sub></i>.</p><p><b>(a) (3 points)</b> Write each time phase.</p><p><b>(b) (3 points)</b> Find the relative beat frequency.</p><p><b>(c) (3 points)</b> Explain energy conservation from time homogeneity.</p><p><b>(d) (3 points)</b> Add an external periodic drive.</p>"
+  },
+  {
+   "id": "FRQ-08",
+   "page": 15,
+   "title": "Active and passive rotations",
+   "prompt": "<p>Two derivations use opposite rotation signs.</p><p><b>(a) (3 points)</b> Define the two viewpoints.</p><p><b>(b) (3 points)</b> Show why probabilities can agree.</p><p><b>(c) (3 points)</b> Diagnose a mixed calculation.</p><p><b>(d) (3 points)</b> Give a safe workflow.</p>"
+  },
+  {
+   "id": "FRQ-09",
+   "page": 16,
+   "title": "Photon helicity phase",
+   "prompt": "<p>A one-photon state propagates along <i>z</i>.</p><p><b>(a) (3 points)</b> Identify circular rotation eigenstates.</p><p><b>(b) (3 points)</b> Relate their phases to angular momentum.</p><p><b>(c) (3 points)</b> Construct a linear polarization.</p><p><b>(d) (3 points)</b> Compare a coherent superposition with a mixture.</p>"
+  },
+  {
+   "id": "FRQ-10",
+   "page": 16,
+   "title": "Optical torque",
+   "prompt": "<p>A circular beam of frequency <i>ω</i> is fully absorbed.</p><p><b>(a) (3 points)</b> Relate photon energy and angular momentum.</p><p><b>(b) (3 points)</b> Derive torque from power.</p><p><b>(c) (3 points)</b> Reverse helicity.</p><p><b>(d) (3 points)</b> State two limitations.</p>"
+  },
+  {
+   "id": "FRQ-11",
+   "page": 16,
+   "title": "Photon state counting",
+   "prompt": "<p>Compare massless photons with a hypothetical massive spin-one particle.</p><p><b>(a) (3 points)</b> Count physical polarizations.</p><p><b>(b) (3 points)</b> Explain the missing photon longitudinal state.</p><p><b>(c) (3 points)</b> Classify linear polarization.</p><p><b>(d) (3 points)</b> Discuss the massive limit.</p>"
+  },
+  {
+   "id": "FRQ-12",
+   "page": 16,
+   "title": "Spin-half rotation",
+   "prompt": "<p>A spin-up state is analyzed after a <i>y</i> rotation.</p><p><b>(a) (3 points)</b> Write component amplitudes.</p><p><b>(b) (3 points)</b> Find analyzer probabilities.</p><p><b>(c) (3 points)</b> Check special angles.</p><p><b>(d) (3 points)</b> Change a basis phase.</p>"
+  },
+  {
+   "id": "FRQ-13",
+   "page": 17,
+   "title": "Spin-one rotation",
+   "prompt": "<p>A spin-one <i>m=0</i> state is rotated about <i>y</i>.</p><p><b>(a) (3 points)</b> State its three coefficient magnitudes and signs in one convention.</p><p><b>(b) (3 points)</b> Verify normalization.</p><p><b>(c) (3 points)</b> Evaluate <i>θ=π/2</i>.</p><p><b>(d) (3 points)</b> Explain reconstruction from two spin halves.</p>"
+  },
+  {
+   "id": "FRQ-14",
+   "page": 17,
+   "title": "Lambda decay amplitudes",
+   "prompt": "<p>A polarized <i>Λ<sup>0</sup></i> decays at rest to a proton and pion.</p><p><b>(a) (3 points)</b> Identify the two final-spin alternatives.</p><p><b>(b) (3 points)</b> Write their angular amplitudes.</p><p><b>(c) (3 points)</b> Form the rate.</p><p><b>(d) (3 points)</b> Explain why there is no cross term.</p>"
+  },
+  {
+   "id": "FRQ-15",
+   "page": 17,
+   "title": "Lambda asymmetry form",
+   "prompt": "<p>The same decay rate is to be fitted as a constant plus a cosine.</p><p><b>(a) (3 points)</b> Rewrite the half-angle rate.</p><p><b>(b) (3 points)</b> Define <i>β</i> and <i>α</i>.</p><p><b>(c) (3 points)</b> Prove positivity bounds.</p><p><b>(d) (3 points)</b> Interpret endpoints.</p>"
+  },
+  {
+   "id": "FRQ-16",
+   "page": 17,
+   "title": "Parity null test",
+   "prompt": "<p>A polarized Lambda sample is used to test parity.</p><p><b>(a) (3 points)</b> Transform the spin and proton momentum.</p><p><b>(b) (3 points)</b> Predict the parity-conserving rate.</p><p><b>(c) (3 points)</b> Interpret nonzero <i>α</i>.</p><p><b>(d) (3 points)</b> Control detector acceptance.</p>"
+  },
+  {
+   "id": "FRQ-17",
+   "page": 17,
+   "title": "Incomplete Lambda polarization",
+   "prompt": "<p>The initial ensemble has polarization magnitude <i>P<sub>Λ</sub>&lt;1</i>.</p><p><b>(a) (3 points)</b> Describe the mixed preparation.</p><p><b>(b) (3 points)</b> Modify the angular rate.</p><p><b>(c) (3 points)</b> Separate dilution from dynamics.</p><p><b>(d) (3 points)</b> Design a calibration.</p>"
+  },
+  {
+   "id": "FRQ-18",
+   "page": 18,
+   "title": "Rotation-table audit",
+   "prompt": "<p>A calculation combines spin-half, spin-one, and photon tables.</p><p><b>(a) (3 points)</b> List conventions that must match.</p><p><b>(b) (3 points)</b> Give identity checks.</p><p><b>(c) (3 points)</b> Give composition checks.</p><p><b>(d) (3 points)</b> Explain which signs are unobservable alone.</p>"
+  },
+  {
+   "id": "FRQ-19",
+   "page": 18,
+   "title": "Broken rotational symmetry",
+   "prompt": "<p>A weak fixed field picks a <i>z</i> direction in an otherwise rotationally invariant system.</p><p><b>(a) (3 points)</b> Identify the remaining symmetry.</p><p><b>(b) (3 points)</b> Predict conserved components.</p><p><b>(c) (3 points)</b> Describe multiplet splitting.</p><p><b>(d) (3 points)</b> Restore total conservation conceptually.</p>"
+  },
+  {
+   "id": "FRQ-20",
+   "page": 18,
+   "title": "Symmetry-based experiment",
+   "prompt": "<p>A new interaction may violate a proposed discrete symmetry.</p><p><b>(a) (3 points)</b> Define a symmetry-odd correlation.</p><p><b>(b) (3 points)</b> Construct a null observable.</p><p><b>(c) (3 points)</b> List reversal controls.</p><p><b>(d) (3 points)</b> State what a nonzero result establishes.</p>"
+  }
+ ]
+});

@@ -1,0 +1,602 @@
+Feynman.add('1-17', 'answers', {
+ "MCQ-01": {
+  "answer": "B",
+  "page": 3,
+  "why": "<p>A click localized to one position and one clock reading specifies an idealized event.</p><p><b>Diagnostic note.</b> Ask whether the description can receive one coordinate quadruple. If it requires a history or spatial extent, it is not a single event.</p>",
+  "other": {
+   "A": "<p>A spacecraft lasting ten years is an extended object with a world-tube, not one spacetime point.</p>",
+   "C": "<p>An orbit is a worldline containing many events.</p>",
+   "D": "<p>A coordinate grid labels events but is not itself one localized occurrence.</p>"
+  }
+ },
+ "MCQ-02": {
+  "answer": "D",
+  "page": 3,
+  "why": "<p>Since <i>Δ x=uΔ t</i>, <i>u=c Δ x/Δ(ct)</i>.</p><p><b>Diagnostic note.</b> A steeper <i>ct</i>-versus-<i>x</i> worldline means a smaller coordinate speed; vertical represents rest.</p>",
+  "other": {
+   "A": "<p>This multiplies by the plotted slope rather than taking its reciprocal.</p>",
+   "B": "<p>It is dimensionally a speed only if <i>ct</i> is misread as time.</p>",
+   "C": "<p>This ratio is dimensionless and equals <i>u/c</i>, not <i>u</i>.</p>"
+  }
+ },
+ "MCQ-03": {
+  "answer": "A",
+  "page": 3,
+  "why": "<p>Light satisfies <i>Δ x=± cΔ t=±Δ(ct)</i>, giving slopes <i>±1</i> with equal axis scales.</p><p><b>Diagnostic note.</b> The <i>45°</i> appearance depends on plotting <i>ct</i> and <i>x</i> at equal scale; it is not an angle measured by a camera.</p>",
+  "other": {
+   "B": "<p>Massive worldlines are steeper than the light lines.</p>",
+   "C": "<p>No inertial frame places a photon at rest.</p>",
+   "D": "<p>A boost preserves light lines rather than rotating every path to them.</p>"
+  }
+ },
+ "MCQ-04": {
+  "answer": "B",
+  "page": 4,
+  "why": "<p>The tangent to the worldline encodes instantaneous velocity, so changing tangent means acceleration.</p><p><b>Diagnostic note.</b> Curvature in the drawing must be interpreted after confirming axis conventions; it represents changing velocity, not spatial bending alone.</p>",
+  "other": {
+   "A": "<p>A free particle's invariant mass does not change merely because its worldline bends.</p>",
+   "C": "<p>A physical massive curve remains inside the local light cone.</p>",
+   "D": "<p>Smooth curvature is ordinary accelerated motion, not a coordinate failure.</p>"
+  }
+ },
+ "MCQ-05": {
+  "answer": "C",
+  "page": 4,
+  "why": "<p>Rapidity parametrizes a hyperbolic rotation whose invariant follows from <i>cosh<sup>2</sup>η-sinh<sup>2</sup>η=1</i>.</p><p><b>Diagnostic note.</b> Treating boosts as literal paper rotations leads to wrong projections and calibration marks.</p>",
+  "other": {
+   "A": "<p>A boost preserves <i>(ct)<sup>2</sup>-x<sup>2</sup></i>, not a Euclidean sum.</p>",
+   "B": "<p>The sign structure cannot be removed by merely changing measurement units.</p>",
+   "D": "<p>Component mixing, invariant norms, and additive parameters make the analogy useful when its limits are stated.</p>"
+  }
+ },
+ "MCQ-06": {
+  "answer": "A",
+  "page": 4,
+  "why": "<p>On the primed time axis <i>x'=0</i>, so <i>x-β<sub>V</sub>ct=0</i>.</p><p><b>Diagnostic note.</b> The <i>ct'</i>-axis is physically the worldline of the <i>S'</i> origin, which moves at <i>x=Vt</i>.</p>",
+  "other": {
+   "B": "<p>This is the primed spatial axis, where <i>t'=0</i>.</p>",
+   "C": "<p>It is algebraically the lightward reciprocal line and does not describe the moving origin.</p>",
+   "D": "<p><i>x=0</i> is the unprimed time axis.</p>"
+  }
+ },
+ "MCQ-07": {
+  "answer": "A",
+  "page": 4,
+  "why": "<p>Setting <i>t'=0</i> in <i>ct'=γ(ct-β x)</i> gives <i>ct=β x</i>.</p><p><b>Diagnostic note.</b> The tilted <i>x'</i>-axis is the set of events simultaneous at <i>t'=0</i>, not a material ruler traveling through the diagram.</p>",
+  "other": {
+   "B": "<p>This instead sets <i>x'=0</i>.</p>",
+   "C": "<p>It has the reciprocal slope and approaches the light line incorrectly at low speed.</p>",
+   "D": "<p>Only the unprimed <i>x</i>-axis has <i>t=0</i>.</p>"
+  }
+ },
+ "MCQ-08": {
+  "answer": "B",
+  "page": 5,
+  "why": "<p>The hyperbolic tangent addition identity converts velocity addition into ordinary addition of signed rapidities.</p><p><b>Diagnostic note.</b> At low speed <i>η≈ v/c</i>; at high speed finite rapidity always maps through <i>tanh</i> to <i>|v|&lt;c</i>.</p>",
+  "other": {
+   "A": "<p>Rapidity is a dimensionless boost parameter, not mass.</p>",
+   "C": "<p>The Minkowski metric remains indefinite.</p>",
+   "D": "<p>Different relative frames assign different rapidities.</p>"
+  }
+ },
+ "MCQ-09": {
+  "answer": "D",
+  "page": 5,
+  "why": "<p><i>x'=1.25(600-600)=0</i> and <i>ct'=1.25(1000-360)=800 m</i>.</p><p><b>Diagnostic note.</b> The invariant is <i>1000<sup>2</sup>-600<sup>2</sup>=800<sup>2</sup></i>, providing an immediate numerical audit.</p>",
+  "other": {
+   "A": "<p>It uses plus signs as if applying an inverse boost and gives inconsistent interval change.</p>",
+   "B": "<p>Although <i>x'=0</i>, the transformed time lacks the required Lorentz factor.</p>",
+   "C": "<p>It multiplies both original coordinates by <i>γ</i> without mixing them.</p>"
+  }
+ },
+ "MCQ-10": {
+  "answer": "D",
+  "page": 5,
+  "why": "<p>The signed quadratic interval is preserved under all Lorentz transformations.</p><p><b>Diagnostic note.</b> Include all three spatial components; suppressing <i>y,z</i> is valid only when their differences are actually zero.</p>",
+  "other": {
+   "A": "<p>One null coordinate combination can rescale under a boost and is not generally invariant.</p>",
+   "B": "<p>The Euclidean plus sign is not preserved by Lorentz boosts.</p>",
+   "C": "<p>This ratio encodes coordinate velocity and changes between frames.</p>"
+  }
+ },
+ "MCQ-11": {
+  "answer": "D",
+  "page": 5,
+  "why": "<p>Multiplication by <i>c</i> converts a time interval into the distance light travels during it.</p><p><b>Diagnostic note.</b> Matching units exposes the geometry and makes dimensional restoration of <i>c</i> systematic.</p>",
+  "other": {
+   "A": "<p>Time and space retain different metric signs and operational roles.</p>",
+   "B": "<p>Only null-separated events lie on light rays.</p>",
+   "C": "<p>Clocks remain the instruments defining time coordinates and proper time.</p>"
+  }
+ },
+ "MCQ-12": {
+  "answer": "A",
+  "page": 6,
+  "why": "<p>The time contribution dominates, so <i>Δ s<sup>2</sup>&gt;0</i> under the stated signature.</p><p><b>Diagnostic note.</b> Interval class is invariant even though the numerical time and space differences separately change.</p>",
+  "other": {
+   "B": "<p>Spacelike separation requires spatial distance to dominate.</p>",
+   "C": "<p>Null separation requires equality.</p>",
+   "D": "<p>Coincident events require every coordinate difference to vanish.</p>"
+  }
+ },
+ "MCQ-13": {
+  "answer": "A",
+  "page": 6,
+  "why": "<p>In the same-place frame <i>Δ s<sup>2</sup>=c<sup>2</sup>Δτ<sup>2</sup></i>, giving the stated relation.</p><p><b>Diagnostic note.</b> The formula applies directly to a straight timelike interval; an accelerated clock requires integrating along its actual worldline.</p>",
+  "other": {
+   "B": "<p>This defines proper distance for a spacelike pair.</p>",
+   "C": "<p>For a moving clock <i>Δτ=Δ t/γ</i>, not <i>γΔ t</i>.</p>",
+   "D": "<p>Spatial distance divided by <i>c</i> is not general proper time.</p>"
+  }
+ },
+ "MCQ-14": {
+  "answer": "A",
+  "page": 6,
+  "why": "<p>Choosing <i>V=Δ x/Δ t</i> makes <i>Δ x'=0</i>, and timelike separation ensures <i>|V|&lt;c</i>.</p><p><b>Diagnostic note.</b> The same-place frame measures the invariant proper-time separation.</p>",
+  "other": {
+   "B": "<p>A simultaneous frame exists for spacelike separation.</p>",
+   "C": "<p>A speed-<i>c</i> frame is not inertial.</p>",
+   "D": "<p>Distinct events cannot be transformed into one event by an invertible Lorentz transformation.</p>"
+  }
+ },
+ "MCQ-15": {
+  "answer": "C",
+  "page": 6,
+  "why": "<p>Setting <i>Δ t'=0</i> requires <i>|V|&lt;c</i> exactly when the separation is spacelike.</p><p><b>Diagnostic note.</b> In the simultaneous frame, spatial separation equals the invariant proper distance <i>√(-Δ s<sup>2</sup>)</i>.</p>",
+  "other": {
+   "A": "<p>No subluminal worldline can pass through both spacelike events.</p>",
+   "B": "<p>Interval value and sign are invariant.</p>",
+   "D": "<p>A light signal requires a null interval.</p>"
+  }
+ },
+ "MCQ-16": {
+  "answer": "A",
+  "page": 7,
+  "why": "<p>Making either difference zero would make a distinct null interval impossible; the required transformation would approach light speed.</p><p><b>Diagnostic note.</b> \"Zero norm\" and \"zero vector\" are equivalent in Euclidean geometry but not in Minkowski geometry.</p>",
+  "other": {
+   "B": "<p>Its norm is zero, but the separation vector is nonzero.</p>",
+   "C": "<p>A massive clock follows a timelike worldline.</p>",
+   "D": "<p>Proper orthochronous boosts preserve future-directed null order.</p>"
+  }
+ },
+ "MCQ-17": {
+  "answer": "D",
+  "page": 7,
+  "why": "<p><i>Δ s<sup>2</sup>=300<sup>2</sup>-600<sup>2</sup>&lt;0</i>, so the pair is spacelike.</p><p><b>Diagnostic note.</b> A hypothetical direct influence would need <i>600 m/(1 μs)=2c</i>.</p>",
+  "other": {
+   "A": "<p>A positive time coordinate does not determine interval class.</p>",
+   "B": "<p>Light covers only <i>300 m</i> during the interval, not <i>600 m</i>.</p>",
+   "C": "<p>Converting <i>cΔ t</i> places both contributions in meters.</p>"
+  }
+ },
+ "MCQ-18": {
+  "answer": "D",
+  "page": 7,
+  "why": "<p>Proper times are <i>4.00(0.80)=3.20</i> hours and <i>3.00(0.60)=1.80</i> hours, totaling <i>5.00</i> hours.</p><p><b>Diagnostic note.</b> Proper time is path-dependent and additive along the actual piecewise worldline.</p>",
+  "other": {
+   "A": "<p>Seven hours is laboratory coordinate time.</p>",
+   "B": "<p>This value applies an unsuitable single factor or arithmetic average.</p>",
+   "C": "<p>It misassigns the time-dilation factors to the segment durations.</p>"
+  }
+ },
+ "MCQ-19": {
+  "answer": "B",
+  "page": 7,
+  "why": "<p>Future-directed null or timelike paths carry signals from <i>O</i> at speeds at or below <i>c</i>.</p><p><b>Diagnostic note.</b> Causal future is invariant under ordinary Lorentz transformations; a coordinate future half-space is not.</p>",
+  "other": {
+   "A": "<p>The cone surface contains null reachability, but massive causal paths fill its interior.</p>",
+   "C": "<p>Some later-coordinate-time events are spacelike and unreachable.</p>",
+   "D": "<p>The spacelike exterior is not causally reachable from <i>O</i> at that event.</p>"
+  }
+ },
+ "MCQ-20": {
+  "answer": "A",
+  "page": 7,
+  "why": "<p>The causal past consists of events linked to <i>O</i> by future-directed timelike or null paths ending at <i>O</i>.</p><p><b>Diagnostic note.</b> Every event in the causal past can in principle send influence to <i>O</i>; spacelike events cannot yet do so.</p>",
+  "other": {
+   "B": "<p>Optical reception order alone can reflect propagation delays and does not define the full causal region.</p>",
+   "C": "<p>Past events may be spatially separated if a signal can reach <i>O</i>.</p>",
+   "D": "<p>Spatial sign is unrelated to past versus future.</p>"
+  }
+ },
+ "MCQ-21": {
+  "answer": "B",
+  "page": 8,
+  "why": "<p>Spacelike pairs have a simultaneous frame and frames on opposite sides of it assign opposite time order.</p><p><b>Diagnostic note.</b> Order reversal is harmless for events that cannot be causally connected under the light-speed limit.</p>",
+  "other": {
+   "A": "<p>Timelike order is invariant because reversing it would require a superluminal boost.</p>",
+   "C": "<p>Consistent clocks can produce the transformed order.</p>",
+   "D": "<p>Null and timelike separated events may have different positions yet keep order.</p>"
+  }
+ },
+ "MCQ-22": {
+  "answer": "C",
+  "page": 8,
+  "why": "<p>A distant present is a constant-time slice defined by a stated inertial frame and synchronization procedure.</p><p><b>Diagnostic note.</b> Distinguish coordinate assignment from information available at the reception event.</p>",
+  "other": {
+   "A": "<p>Arriving light reports an earlier emission event, not a distant simultaneous state.</p>",
+   "B": "<p>Relativity provides no universal synchronization shared by moving frames.</p>",
+   "D": "<p>No faster-than-light signal is required to define coordinates, though the assigned state is not observed immediately.</p>"
+  }
+ },
+ "MCQ-23": {
+  "answer": "C",
+  "page": 8,
+  "why": "<p>Since spacelike order can reverse, a reciprocal FTL response rule can return information before the initiating emission in another frame.</p><p><b>Diagnostic note.</b> Uncontrollable correlations do not supply the selectable messages needed to build such a loop.</p>",
+  "other": {
+   "A": "<p>Faster-than-light connections are spacelike, not timelike.</p>",
+   "B": "<p>Photon energy depends on frequency and need not vanish.</p>",
+   "D": "<p>Spacelike order reversal is central to the loop construction.</p>"
+  }
+ },
+ "MCQ-24": {
+  "answer": "D",
+  "page": 9,
+  "why": "<p><i>Δ t=Δ x/c=3000 s=50.0 min</i>.</p><p><b>Diagnostic note.</b> Any earlier causal claim requires prior information, a shorter actual distance, or physics outside the assumed signal limit.</p>",
+  "other": {
+   "A": "<p>This is smaller by a factor of one thousand.</p>",
+   "B": "<p>Three hundred seconds covers only <i>9.00×10<sup>10</sup> m</i>.</p>",
+   "C": "<p>Thirty minutes is <i>1800 s</i>, too short.</p>"
+  }
+ },
+ "MCQ-25": {
+  "answer": "C",
+  "page": 9,
+  "why": "<p>A four-vector is defined by linear transformation with the Lorentz matrix.</p><p><b>Diagnostic note.</b> Transformation behavior is the test; component count is necessary but not sufficient.</p>",
+  "other": {
+   "A": "<p>Four unrelated scalars do not become a vector by packaging.</p>",
+   "B": "<p>Four-vector components generally change between frames.</p>",
+   "D": "<p>Four-momentum and four-position commonly have nonzero spatial components.</p>"
+  }
+ },
+ "MCQ-26": {
+  "answer": "B",
+  "page": 9,
+  "why": "<p><i>U<sup>2</sup>=γ<sup>2</sup>(c<sup>2</sup>-u<sup>2</sup>)=c<sup>2</sup></i>.</p><p><b>Diagnostic note.</b> Differentiating <i>U<sup>2</sup>=c<sup>2</sup></i> later yields <i>U· A=0</i> for four-acceleration.</p>",
+  "other": {
+   "A": "<p>Zero norm describes a photon-like null direction, not a massive particle's four-velocity.</p>",
+   "C": "<p>Coordinate speed is frame-dependent and has the wrong invariant behavior.</p>",
+   "D": "<p>Expanding the norm cancels the extra <i>γ</i> dependence.</p>"
+  }
+ },
+ "MCQ-27": {
+  "answer": "B",
+  "page": 9,
+  "why": "<p>Every component then has momentum units and transforms like <i>x<sup>μ</sup>=(ct,</i><b><i>x</i></b><i>)</i>.</p><p><b>Diagnostic note.</b> Writing the component order at the start prevents energy and momentum from being placed in the wrong boost equations.</p>",
+  "other": {
+   "A": "<p>The time component is total energy divided by <i>c</i>, not invariant mass times <i>c</i> except in the rest frame.</p>",
+   "C": "<p>These entries have energy units, but the stated four-position analogy and SI component convention use <i>E/c</i>.</p>",
+   "D": "<p>A vector order can differ by convention only if it is declared and its matrices change consistently.</p>"
+  }
+ },
+ "MCQ-28": {
+  "answer": "C",
+  "page": 10,
+  "why": "<p>Energy is the time component of four-momentum: <i>E'=γ(E-Vp<sub>x</sub>)</i>.</p><p><b>Diagnostic note.</b> Chasing a <i>+x</i> photon must redshift it, which immediately checks the minus sign.</p>",
+  "other": {
+   "A": "<p>It omits the Lorentz factor.</p>",
+   "B": "<p>The plus sign describes the inverse boost or an oppositely directed convention.</p>",
+   "D": "<p>Momentum direction affects the energy change; it is not pure time dilation.</p>"
+  }
+ },
+ "MCQ-29": {
+  "answer": "A",
+  "page": 10,
+  "why": "<p>This is the spatial partner of the energy transformation and has correct momentum units.</p><p><b>Diagnostic note.</b> Setting <i>p<sub>x</sub>=0</i> gives negative <i>p'<sub>x</sub></i>, as expected when the primed observer sees an originally resting particle move backward.</p>",
+  "other": {
+   "B": "<p>It resembles Galilean momentum subtraction and fails at high speed.</p>",
+   "C": "<p>It uses the inverse-boost sign.</p>",
+   "D": "<p>Momentum mixes with energy and cannot transform by a lone scale factor.</p>"
+  }
+ },
+ "MCQ-30": {
+  "answer": "D",
+  "page": 10,
+  "why": "<p><i>p<sub>y</sub>,p<sub>z</sub></i> remain unchanged, although <i>u<sub>y</sub>,u<sub>z</sub></i> generally do not.</p><p><b>Diagnostic note.</b> Distinguishing momentum from velocity is crucial in the source's derivation of the complete four-vector.</p>",
+  "other": {
+   "A": "<p>This is closer to a special transverse-velocity factor, not momentum.</p>",
+   "B": "<p>The particle Lorentz-factor change cancels the transverse-velocity denominator.</p>",
+   "C": "<p>An <i>x</i>-boost does not mix energy with a <i>y</i>-component.</p>"
+  }
+ },
+ "MCQ-31": {
+  "answer": "B",
+  "page": 10,
+  "why": "<p>It follows by substituting velocity addition into <i>1-u'<sup>2</sup>/c<sup>2</sup></i> and taking the reciprocal square root.</p><p><b>Diagnostic note.</b> Multiplying this identity by <i>mc<sup>2</sup></i> produces <i>E'=γ<sub>V</sub>(E-Vp<sub>x</sub>)</i> without assuming the answer.</p>",
+  "other": {
+   "A": "<p>It omits dependence on the particle's direction and is generally false.</p>",
+   "C": "<p>Lorentz factors do not add.</p>",
+   "D": "<p>This can be less than one and lacks both Lorentz factors.</p>"
+  }
+ },
+ "MCQ-32": {
+  "answer": "C",
+  "page": 10,
+  "why": "<p><i>E'=1.25(5-1.8)=4.00 GeV</i> and <i>p'<sub>x</sub>c=1.25(3-3)=0</i>.</p><p><b>Diagnostic note.</b> The particle is not at rest because <i>p'<sub>y</sub>=2.00 GeV/c</i>.</p>",
+  "other": {
+   "A": "<p>It subtracts components without the correct Lorentz mixing.</p>",
+   "B": "<p>Transverse momentum remains <i>2.00 GeV/c</i>, but that is not <i>p'<sub>x</sub></i>.</p>",
+   "D": "<p>Energy still changes even when the transformed longitudinal momentum vanishes.</p>"
+  }
+ },
+ "MCQ-33": {
+  "answer": "B",
+  "page": 11,
+  "why": "<p>A photon carries energy and momentum satisfying <i>E<sup>2</sup>-p<sup>2</sup>c<sup>2</sup>=0</i>.</p><p><b>Diagnostic note.</b> A nonzero null vector is one of the defining departures from Euclidean geometry.</p>",
+  "other": {
+   "A": "<p>Zero invariant mass means zero norm, not zero components.</p>",
+   "C": "<p>Positive energy does not make a vector timelike; the spatial momentum exactly matches <i>E/c</i>.</p>",
+   "D": "<p>Eliminating photon momentum would require a boost at <i>c</i>.</p>"
+  }
+ },
+ "MCQ-34": {
+  "answer": "D",
+  "page": 11,
+  "why": "<p><i>√((1-0.8)/(1+0.8))=1/3</i>.</p><p><b>Diagnostic note.</b> The wavelength therefore becomes three times longer in the chasing observer's frame.</p>",
+  "other": {
+   "A": "<p>Three is the blueshift for moving toward the photon.</p>",
+   "B": "<p><i>5/3</i> is the observer's Lorentz factor, not the full Doppler factor.</p>",
+   "C": "<p><i>3/5=1/γ</i> omits propagation-direction mixing.</p>"
+  }
+ },
+ "MCQ-35": {
+  "answer": "B",
+  "page": 11,
+  "why": "<p>Ordinary rotations leave the time component alone, while boosts mix <i>E/c</i> with longitudinal momentum.</p><p><b>Diagnostic note.</b> Always specify the group when saying scalar or vector: a three-scalar need not be a Lorentz scalar.</p>",
+  "other": {
+   "A": "<p>Units do not decide transformation type.</p>",
+   "C": "<p>Invariant mass remains unchanged under rotations and boosts.</p>",
+   "D": "<p>Nonzero quantities such as mass and scalar products can be Lorentz scalars.</p>"
+  }
+ },
+ "MCQ-36": {
+  "answer": "C",
+  "page": 11,
+  "why": "<p>Multiplication by <i>g<sub>μν</sub>=diag(1,-1,-1,-1)</i> reverses the three spatial signs.</p><p><b>Diagnostic note.</b> Another signature changes the pattern, which is why formulas must be translated as a complete convention.</p>",
+  "other": {
+   "A": "<p>It corresponds to reversing only the time sign.</p>",
+   "B": "<p>Upper and lower components are not numerically identical with this metric.</p>",
+   "D": "<p>It reverses all four signs rather than applying the metric.</p>"
+  }
+ },
+ "MCQ-37": {
+  "answer": "C",
+  "page": 12,
+  "why": "<p>The metric adds the time-component product and subtracts the spatial dot product.</p><p><b>Diagnostic note.</b> The scalar can be positive, negative, or zero; its name does not imply positivity.</p>",
+  "other": {
+   "A": "<p>This is a Euclidean four-component dot product and is not boost-invariant.</p>",
+   "B": "<p>It is not bilinear and does not produce a scalar number from component products.</p>",
+   "D": "<p>Division by a spatial dot product is neither linear nor generally defined.</p>"
+  }
+ },
+ "MCQ-38": {
+  "answer": "C",
+  "page": 12,
+  "why": "<p>Lorentz-vector addition is componentwise just like ordinary vector addition.</p><p><b>Diagnostic note.</b> Sum four-momenta first, then take the norm of the result.</p>",
+  "other": {
+   "A": "<p>Norms lose directional information, so their sum cannot reconstruct the vector sum.</p>",
+   "B": "<p>Subtraction enters covariant components and contractions, not basic vector addition.</p>",
+   "D": "<p>Transforming to scalars would discard the information needed for conservation.</p>"
+  }
+ },
+ "MCQ-39": {
+  "answer": "B",
+  "page": 12,
+  "why": "<p>The time component is energy conservation, and the three spatial components are momentum conservation.</p><p><b>Diagnostic note.</b> The combined equation is covariant because boosts mix energy with longitudinal momentum.</p>",
+  "other": {
+   "A": "<p>Invariant masses need not add or remain the same across an inelastic reaction.</p>",
+   "C": "<p>Kinetic energy may become rest or internal energy.</p>",
+   "D": "<p>A four-vector equality holding in one frame holds in every inertial frame.</p>"
+  }
+ },
+ "MCQ-40": {
+  "answer": "C",
+  "page": 12,
+  "why": "<p><i>E<sup>2</sup>/c<sup>2</sup>-</i><b><i>p</i></b><i><sup>2</sup>=m<sup>2</sup>c<sup>2</sup></i> is the mass-shell norm.</p><p><b>Diagnostic note.</b> Multiplying by <i>c<sup>2</sup></i> gives the familiar <i>E<sup>2</sup>=p<sup>2</sup>c<sup>2</sup>+m<sup>2</sup>c<sup>4</sup></i>.</p>",
+  "other": {
+   "A": "<p>The spatial contribution has the wrong sign.</p>",
+   "B": "<p>Only zero-invariant-mass particles have null four-momentum.</p>",
+   "D": "<p>This has momentum rather than momentum-squared units.</p>"
+  }
+ },
+ "MCQ-41": {
+  "answer": "A",
+  "page": 13,
+  "why": "<p><i>mc<sup>2</sup>=√(13<sup>2</sup>-12<sup>2</sup>)=√(25)=5.00 GeV</i>.</p><p><b>Diagnostic note.</b> The speed check is <i>β=pc/E=12/13=0.923&lt;1</i>.</p>",
+  "other": {
+   "B": "<p>Subtracting <i>13-12</i> ignores the quadratic invariant.</p>",
+   "C": "<p>This resembles an average and has no mass-shell basis.</p>",
+   "D": "<p>Adding energy and momentum numbers is dimensionally and physically wrong.</p>"
+  }
+ },
+ "MCQ-42": {
+  "answer": "D",
+  "page": 13,
+  "why": "<p><i>P<sup>μ</sup><sub>tot</sub>=Σ p<sub>i</sub><sup>μ</sup></i>, followed by <i>M<sup>2</sup>c<sup>2</sup>=P<sub>tot</sub><sup>2</sup></i>.</p><p><b>Diagnostic note.</b> The order of operations is essential: norm of a sum is not the sum of norms.</p>",
+  "other": {
+   "A": "<p>Relative kinetic and binding energy make system mass nonadditive.</p>",
+   "B": "<p>Averaging destroys the extensive total four-momentum.</p>",
+   "C": "<p>Momentum is a vector, so magnitudes cannot be substituted for component sums.</p>"
+  }
+ },
+ "MCQ-43": {
+  "answer": "D",
+  "page": 13,
+  "why": "<p>With <i>P<sub>tot</sub>=0</i>, <i>Mc<sup>2</sup>=E<sub>tot</sub>=4.00 MeV</i>.</p><p><b>Diagnostic note.</b> If the photons were parallel, the same total energy would accompany momentum <i>4.00 MeV/c</i>, giving zero system mass.</p>",
+  "other": {
+   "A": "<p>Opposite photon momenta cancel, leaving a timelike total four-vector.</p>",
+   "B": "<p>This accounts for only one photon energy.</p>",
+   "C": "<p>It resembles quadrature addition of energies rather than four-vector addition.</p>"
+  }
+ },
+ "MCQ-44": {
+  "answer": "C",
+  "page": 13,
+  "why": "<p>The system satisfies <i>Pc=E</i>, so <i>V<sub>CM</sub>=c<sup>2</sup>P/E=c</i>, which no inertial frame can attain.</p><p><b>Diagnostic note.</b> Nonparallel photon momenta usually yield positive system invariant mass and a valid center-of-momentum frame.</p>",
+  "other": {
+   "A": "<p>Their energies add to a positive value.</p>",
+   "B": "<p>Parallel momenta add rather than cancel.</p>",
+   "D": "<p>Photon energy and momentum transform normally as a null four-vector.</p>"
+  }
+ },
+ "MCQ-45": {
+  "answer": "A",
+  "page": 14,
+  "why": "<p>Setting transformed total momentum to zero gives the vector relation <b><i>V</i></b><i><sub>CM</sub>=c<sup>2</sup></i><b><i>P</i></b><i>/E</i>.</p><p><b>Diagnostic note.</b> Timelike <i>Pc&lt;E</i> guarantees <i>|</i><b><i>V</i></b><i><sub>CM</sub>|&lt;c</i>.</p>",
+  "other": {
+   "B": "<p>It has incorrect dimensions.</p>",
+   "C": "<p>It is essentially reciprocal and exceeds <i>c</i> for a timelike system.</p>",
+   "D": "<p>Its powers of <i>c</i> are inverted.</p>"
+  }
+ },
+ "MCQ-46": {
+  "answer": "A",
+  "page": 14,
+  "why": "<p>Squaring <i>p<sub>b</sub><sup>μ</sup>+p<sub>t</sub><sup>μ</sup></i> with <i>p<sub>t</sub><sup>μ</sup>=(mc,</i><b><i>0</i></b><i>)</i> yields the stated invariant.</p><p><b>Diagnostic note.</b> The fixed-target result grows roughly as <i>√(E<sub>b</sub>)</i> at high energy because much energy remains in bulk motion.</p>",
+  "other": {
+   "B": "<p>This is laboratory total energy, not center-of-momentum energy.</p>",
+   "C": "<p>It omits the target cross term and has the wrong structure.</p>",
+   "D": "<p>This would describe neither a fixed-target nor a symmetric collider setup.</p>"
+  }
+ },
+ "MCQ-47": {
+  "answer": "B",
+  "page": 14,
+  "why": "<p>Invariance asks how one object compares across frames; conservation asks how a closed system compares before and after.</p><p><b>Diagnostic note.</b> A quantity may be invariant without being a conserved sum, conserved without being invariant, both, or neither.</p>",
+  "other": {
+   "A": "<p>Energy is conserved for a closed system but takes different component values in different frames.</p>",
+   "C": "<p>Rest mass can be converted to kinetic or internal energy, and subsystem invariant mass can change.</p>",
+   "D": "<p>Energy is frame-dependent; both energy and momentum participate in four-vector conservation.</p>"
+  }
+ },
+ "MCQ-48": {
+  "answer": "B",
+  "page": 14,
+  "why": "<p>Component subtraction gives <i>(10-7,0-3,0,0)=(3,-3,0,0)</i>, whose norm is zero.</p><p><b>Diagnostic note.</b> A null missing vector is consistent with a photon but does not uniquely prove one without detector and event context.</p>",
+  "other": {
+   "A": "<p>It adds visible momentum rather than subtracting it from the initial value.</p>",
+   "C": "<p>It adds the initial and visible states instead of taking the missing balance.</p>",
+   "D": "<p>It omits the required recoil momentum.</p>"
+  }
+ },
+ "MCQ-49": {
+  "answer": "A",
+  "page": 15,
+  "why": "<p>Phase at a physical event is scalar, so <i>(ω/c,</i><b><i>k</i></b><i>)</i> transforms as a wave four-vector.</p><p><b>Diagnostic note.</b> For photons, multiplying the wave four-vector by <i>ℏ</i> yields four-momentum.</p>",
+  "other": {
+   "B": "<p>Frequency changes by Doppler shift.</p>",
+   "C": "<p>A vacuum light wave has null, not positive Euclidean, wave-vector norm.</p>",
+   "D": "<p>Wavelength changes with observer motion and direction.</p>"
+  }
+ },
+ "MCQ-50": {
+  "answer": "D",
+  "page": 15,
+  "why": "<p>This sequence fixes physical meaning, exploits invariants, and ends with independent consistency checks.</p><p><b>Diagnostic note.</b> The best calculation is not merely short; it makes its system boundary, component order, boost sign, and approximation domain auditable.</p>",
+  "other": {
+   "A": "<p>Transforming unidentified quantities invites frame and event mismatches.</p>",
+   "B": "<p>Diagram slopes and projections depend on labels and scale.</p>",
+   "C": "<p>Masses and momentum magnitudes do not form a conserved four-vector, and conventions cannot be chosen after algebra.</p>"
+  }
+ },
+ "FRQ-01": {
+  "page": 20,
+  "why": "<p><b>(a)</b> An event is one idealized occurrence with one spacetime coordinate quadruple in each frame. A worldline is an object's sequence of events. An interaction vertex is an event where worldlines begin, end, or change partners. <i>A</i> is an event, segment <i>AB</i> is part of a worldline, and a decay at <i>B</i> is a vertex with one incoming and multiple outgoing worldlines.</p><p><b>(b)</b> Since <i>x=u t</i>,</p><span data-pending=\"1-17A-20-19\"></span><p>Thus <i>u=0.600c</i>. On this axis convention, plotted slope is <i>c/u</i>, so steeper lines mean slower motion.</p><p><b>(c)</b> Rest is a vertical line at constant <i>x</i>. Light is a <i>45°</i> null line when axis scales match. A massive accelerated path curves but keeps each tangent inside the light cone; a massive inertial path is straight and steeper than light.</p><p><b>(d)</b> The diagram is a history map, not light arriving at an eye, and it suppresses <i>y,z</i>. Before interpreting angle, verify which variable is vertical and whether <i>ct,x</i> use equal scales. Also restore suppressed components before interval classification.</p>",
+  "review": "<ul><li><b>(a), 3 points:</b> event (1); worldline (1); correctly maps vertex/descriptions (1).</li><li><b>(b), 3 points:</b> ratio setup (1); <i>0.600c</i> (1); reciprocal-slope explanation (1).</li><li><b>(c), 3 points:</b> rest (1); light (1); accelerated massive path (1).</li><li><b>(d), 3 points:</b> not a photograph (1); suppressed dimensions (1); two diagram checks (1).</li></ul><p><b>Acceptable alternatives.</b> A correctly labeled sketch may support parts (c) and (d).</p><p><b>Common errors.</b> Calling an entire spacecraft an event, using slope directly as <i>u/c</i>, or inferring superluminal motion from an unlabeled drawing.</p>"
+ },
+ "FRQ-02": {
+  "page": 20,
+  "why": "<p><b>(a)</b> The <i>ct'</i>-axis has <i>x'=0</i>:</p><span data-pending=\"1-17A-21-11\"></span><p>The <i>x'</i>-axis has <i>t'=0</i>:</p><span data-pending=\"1-17A-21-12\"></span><p><b>(b)</b> With <i>β=0.60</i>, <i>γ=1.25</i>,</p><span data-pending=\"1-17A-21-13\"></span><span data-pending=\"1-17A-21-14\"></span><p><b>(c)</b> The inverse uses plus signs:</p><span data-pending=\"1-17A-21-15\"></span><span data-pending=\"1-17A-21-16\"></span><p><b>(d)</b> Both rotations and boosts mix components while preserving a quadratic form. A boost preserves <i>(ct)<sup>2</sup>-x<sup>2</sup></i> and can be parameterized by <i>tanhη=β</i>, <i>coshη=γ</i>, not by circular trigonometry. The primed axes are oblique in the Euclidean drawing, so coordinates require projection parallel to the other primed axis or direct equations, not perpendicular projection.</p>",
+  "review": "<ul><li><b>(a), 3 points:</b> sets <i>x'=0</i> (1); time-axis equation (1); space-axis equation (1).</li><li><b>(b), 3 points:</b> gamma (1); <i>x'=0</i> (1); <i>ct'=800 m</i> (1).</li><li><b>(c), 3 points:</b> correct inverse signs (1); recovers <i>x</i> (1); recovers <i>ct</i> (1).</li><li><b>(d), 3 points:</b> invariant-form analogy (1); hyperbolic distinction (1); projection warning (1).</li></ul><p><b>Acceptable alternatives.</b> A rapidity matrix derivation is acceptable.</p><p><b>Common errors.</b> Swapping axes, using inverse signs in the forward transform, or treating a boost as a literal paper rotation.</p>"
+ },
+ "FRQ-03": {
+  "page": 22,
+  "why": "<p><b>(a)</b> For an <i>x</i>-boost,</p><span data-pending=\"1-17A-22-15\"></span><p>with <i>Δ y'=Δ y</i>, <i>Δ z'=Δ z</i>.</p><p><b>(b)</b></p><span data-pending=\"1-17A-22-16\"></span><p>The cross terms cancel.</p><p><b>(c)</b> Subtract unchanged transverse squares:</p><span data-pending=\"1-17A-22-17\"></span><p><b>(d)</b> A coordinate norm from the origin changes if the origin is translated. Differences between two specified events are translation-independent because the same shift cancels. They therefore represent physical separation without requiring either event to be the coordinate origin.</p>",
+  "review": "<ul><li><b>(a), 3 points:</b> correct time difference (1); longitudinal difference (1); transverse statements (1).</li><li><b>(b), 3 points:</b> expansion (1); cross-term cancellation/factorization (1); uses <i>γ<sup>2</sup>(1-β<sup>2</sup>)=1</i> (1).</li><li><b>(c), 3 points:</b> full four terms (2); invariant equality (1).</li><li><b>(d), 3 points:</b> mentions translations (1); cancellation in differences (1); physical generality (1).</li></ul><p><b>Acceptable alternatives.</b> A matrix proof <i>Λ<sup>T</sup>gΛ=g</i> earns full credit if expanded enough to show the sign structure.</p><p><b>Common errors.</b> Using plus signs, transforming only coordinates and not differences, or dropping transverse terms without stating they vanish.</p>"
+ },
+ "FRQ-04": {
+  "page": 23,
+  "why": "<p><b>(a)</b> Here <i>cΔ t=600 m</i>, so</p><span data-pending=\"1-17A-23-14\"></span><p>The pair is spacelike.</p><p><b>(b)</b> Set</p><span data-pending=\"1-17A-23-15\"></span><p>Then</p><span data-pending=\"1-17A-23-16\"></span><p><b>(c)</b> With <i>γ=1.25</i>,</p><span data-pending=\"1-17A-23-17\"></span><p>This equals</p><span data-pending=\"1-17A-23-18\"></span><p><b>(d)</b> Direct travel would require <i>Δ x/Δ t=1000 m/(2 μs)=1.67c</i>, forbidden for causal influence. Since the pair is spacelike, frames with boost speeds above or below <i>0.60c</i> can assign opposite time-order signs without reversing any possible causal chain.</p>",
+  "review": "<ul><li><b>(a), 3 points:</b> converts time (1); interval (1); spacelike classification (1).</li><li><b>(b), 3 points:</b> simultaneous condition (1); solves formula (1); <i>0.600c</i> (1).</li><li><b>(c), 3 points:</b> Lorentz factor (1); <i>800 m</i> (1); proper-distance link (1).</li><li><b>(d), 3 points:</b> required <i>1.67c</i> (1); no causal connection (1); order-reversal interpretation (1).</li></ul><p><b>Acceptable alternatives.</b> Interval-sign reasoning alone can prove no subluminal link if quantitatively stated.</p><p><b>Common errors.</b> Searching for a same-place frame, taking <i>√(Δ s<sup>2</sup>)</i> without the minus sign, or calling order reversal a clock fault.</p>"
+ },
+ "FRQ-05": {
+  "page": 24,
+  "why": "<p><b>(a)</b></p><span data-pending=\"1-17A-24-17\"></span><span data-pending=\"1-17A-24-18\"></span><p>The subtotal is <i>5.00 h</i>.</p><p><b>(b)</b> If acceleration begins at <i>t<sub>0</sub></i>,</p><span data-pending=\"1-17A-24-19\"></span><p>and <i>τ<sub>total</sub>=5.00 h+τ<sub>acc</sub></i>.</p><p><b>(c)</b> The endpoint interval measures the straight inertial connection, not a bent worldline's accumulated length. Also, the square-root clock rate is nonlinear, so the rate at average speed is not the average rate. Direction changes make vector average velocity even less useful.</p><p><b>(d)</b> Divide the velocity record into short time bins, compute <i>Δτ<sub>i</sub>=Δ t<sub>i</sub>√(1-v<sub>i</sub><sup>2</sup>/c<sup>2</sup>)</i>, and sum. Propagate timing and speed uncertainties, including correlations, by linear covariance or resampling. Repeat with smaller bins or alternative interpolation; discretization is acceptable when changes fall below measurement uncertainty.</p>",
+  "review": "<ul><li><b>(a), 3 points:</b> first segment (1); second segment (1); subtotal (1).</li><li><b>(b), 3 points:</b> correct integrand (1); bounds (1); complete total (1).</li><li><b>(c), 3 points:</b> path dependence (1); nonlinearity (1); direction/average issue (1).</li><li><b>(d), 3 points:</b> numerical sum (1); uncertainty method (1); convergence check (1).</li></ul><p><b>Acceptable alternatives.</b> Simpson quadrature or direct integration of sampled <i>γ<sup>−1</sup>(t)</i> is valid.</p><p><b>Common errors.</b> Integrating <i>γ dt</i>, adding laboratory time as proper time, or omitting the accelerating interval entirely.</p>"
+ },
+ "FRQ-06": {
+  "page": 25,
+  "why": "<p><b>(a)</b></p><span data-pending=\"1-17A-25-14\"></span><span data-pending=\"1-17A-25-15\"></span><p><b>(b)</b> Reflection is the distant event where the outgoing light reverses. Reception is the local event at <i>10.0 μs</i>. The <i>7.00 μs</i> value is an inferred coordinate assigned from emission and reception, not a third observed clock reading arriving then.</p><p><b>(c)</b> With <i>c=1</i>,</p><span data-pending=\"1-17A-25-16\"></span><p>Time and distance, and energy, momentum, and mass, use compatible units.</p><p><b>(d)</b> Dimensional restoration yields</p><span data-pending=\"1-17A-25-17\"></span><span data-pending=\"1-17A-25-18\"></span><p>Natural units set conversion factors numerically to one; they do not remove dimensions, eliminate clocks, or make metric signs Euclidean.</p>",
+  "review": "<ul><li><b>(a), 3 points:</b> radar-time formula/value (1); range formula (1); <i>900 m</i> (1).</li><li><b>(b), 3 points:</b> reflection (1); reception (1); inferred assignment (1).</li><li><b>(c), 3 points:</b> interval (1); mass shell (1); compatible-unit interpretation (1).</li><li><b>(d), 3 points:</b> restores interval <i>c</i> (1); restores mass-shell factors (1); physical interpretation (1).</li></ul><p><b>Acceptable alternatives.</b> Light-years and years may be used if the conversion is explicit.</p><p><b>Common errors.</b> Calling <i>7 μs</i> the echo reception, omitting the factor <i>1/2</i>, or restoring only one power of <i>c</i> in the mass term.</p>"
+ },
+ "FRQ-07": {
+  "page": 26,
+  "why": "<p><b>(a)</b> <i>cΔ t=300 m</i>, so</p><span data-pending=\"1-17A-26-16\"></span><p><i>B</i> is spacelike separated and outside <i>A</i>'s future light cone despite having later <i>S</i>-time.</p><p><b>(b)</b></p><span data-pending=\"1-17A-26-17\"></span><p><b>(c)</b> For <i>V=0.80c</i>, <i>γ=5/3</i>, and <i>Δ x/c=2.00 μs</i>:</p><span data-pending=\"1-17A-26-18\"></span><p>Thus <i>S'</i> places <i>B</i> before <i>A</i>.</p><p><b>(d)</b> A causal signal would require <i>2c</i>, so neither event can influence the other. Changing their order cannot create a cause-before-effect contradiction. For a timelike or null pair, the light-cone orientation keeps all future-directed boosts in the same order; reversing it would require a superluminal frame.</p>",
+  "review": "<ul><li><b>(a), 3 points:</b> interval (1); spacelike (1); outside-cone location (1).</li><li><b>(b), 3 points:</b> formula (1); conversion (1); <i>0.500c</i> (1).</li><li><b>(c), 3 points:</b> gamma/substitution (1); <i>-1.00 μs</i> (1); order interpretation (1).</li><li><b>(d), 3 points:</b> no causal link (1); harmless reversal (1); timelike/null contrast (1).</li></ul><p><b>Acceptable alternatives.</b> A correctly scaled diagram may establish part (c) if supported by transformation logic.</p><p><b>Common errors.</b> Treating \"later in <i>S</i>\" as causal future, using <i>0.80c</i> without gamma, or claiming ordinary boosts reverse photon order.</p>"
+ },
+ "FRQ-08": {
+  "page": 27,
+  "why": "<p><b>(a)</b> Light needs <i>4.00</i> years to travel, so starlight received at Earth year <i>10.0</i> was emitted at star year <i>6.0</i>, using synchronized Earth-frame clocks.</p><p><b>(b)</b> Earth coordinates call the star event at year <i>10.0</i> simultaneous with reception. Light emitted at that star event reaches Earth at year <i>14.0</i>. The year-10 star state is assigned now but not yet observed at Earth.</p><p><b>(c)</b> Compare Earth and star events at equal Earth time with <i>Δ x=4.00 ly</i>, <i>Δ t=0</i>. At <i>V=0.60c</i>, <i>γ=1.25</i>:</p><span data-pending=\"1-17A-27-19\"></span><p>The moving frame does not call the selected distant event simultaneous.</p><p><b>(d)</b> A universal distant present is not observable because information arrives along the past light cone and different inertial frames slice spacetime differently. Synchronized coordinates remain operationally useful: a declared frame can assign times, plan signals, and compare distributed data consistently. Frame dependence is structured, not arbitrary.</p>",
+  "review": "<ul><li><b>(a), 3 points:</b> travel delay (1); emission year <i>6.0</i> (1); synchronization assumption (1).</li><li><b>(b), 3 points:</b> simultaneous star year (1); arrival year <i>14.0</i> (1); assignment/observation distinction (1).</li><li><b>(c), 3 points:</b> formula (1); gamma/substitution (1); <i>-3.00 yr</i> (1).</li><li><b>(d), 3 points:</b> past-light-cone limitation (1); frame-dependent slices (1); operational usefulness (1).</li></ul><p><b>Acceptable alternatives.</b> Opposite axis direction changes the sign if declared consistently.</p><p><b>Common errors.</b> Calling the year-6 emission simultaneous with reception, using Galilean time, or concluding that distant coordinates are meaningless.</p>"
+ },
+ "FRQ-09": {
+  "page": 27,
+  "why": "<p><b>(a)</b> A signal speed <i>w&gt;c</i> gives <i>|Δ x|&gt;c|Δ t|</i>, hence <i>Δ s<sup>2</sup>&lt;0</i>. A boost satisfying <i>V&gt;c<sup>2</sup>Δ t/Δ x=c<sup>2</sup>/w</i> while remaining below <i>c</i> makes <i>Δ t'&lt;0</i>, so reception precedes emission in that frame.</p><p><b>(b)</b> Let receiver <i>B</i>, in the frame where it receives first, immediately send an FTL reply toward sender <i>A</i> under the same rest-frame rule. With suitable separation and speeds, transforming the reply event back to <i>A</i>'s frame places its arrival before <i>A</i>'s original send event. <i>A</i> can then condition sending on whether the reply arrived, producing a self-contradictory loop.</p><p><b>(c)</b> The construction combines Lorentz symmetry without a preferred frame, controllable FTL signaling, and the ability to respond with a reciprocal signal. A correlation that cannot encode a freely selected message cannot trigger the reply and is insufficient.</p><p><b>(d)</b> Mark original emission <i>E</i>, first reception <i>R</i>, reply emission <i>R'</i>, and reply arrival <i>A</i>. Draw light lines through each. Calculate every segment slope and Lorentz-transform the event times. A causal loop exists if the FTL legs are spacelike and <i>t<sub>A</sub>&lt;t<sub>E</sub></i> in the original frame. Ordinary material or light legs must remain inside or on their cones.</p>",
+  "review": "<ul><li><b>(a), 3 points:</b> spacelike proof (1); valid boost condition (1); order reversal (1).</li><li><b>(b), 3 points:</b> reciprocal reply (1); transformation back (1); arrival before send/contradiction (1).</li><li><b>(c), 3 points:</b> Lorentz symmetry (1); controllability (1); explains correlation insufficiency (1).</li><li><b>(d), 3 points:</b> identifies four events (1); checks slopes/transforms (1); loop criterion (1).</li></ul><p><b>Acceptable alternatives.</b> A numerical tachyon-antitelephone example is acceptable.</p><p><b>Common errors.</b> Treating order reversal alone as a completed loop, confusing entanglement with messaging, or drawing an ordinary reply outside its light cone.</p>"
+ },
+ "FRQ-10": {
+  "page": 28,
+  "why": "<p><b>(a)</b> Four-position is <i>x<sup>μ</sup>=(ct,</i><b><i>x</i></b><i>)</i>. Since</p><span data-pending=\"1-17A-28-14\"></span><span data-pending=\"1-17A-28-15\"></span><p><b>(b)</b></p><span data-pending=\"1-17A-28-16\"></span><p><b>(c)</b> With <i>A<sup>μ</sup>=dU<sup>μ</sup>/dτ</i>,</p><span data-pending=\"1-17A-28-17\"></span><p>Therefore <i>U· A=0</i>.</p><p><b>(d)</b> In the instantaneous rest frame, <i>U<sup>μ</sup>=(c,</i><b><i>0</i></b><i>)</i>. Orthogonality gives <i>cA<sup>0</sup>=0</i>, so four-acceleration is purely spatial at that instant. Minkowski orthogonality uses a signed scalar product; it is not read as a Euclidean <i>90°</i> angle between arrows on an ordinary paper diagram.</p>",
+  "review": "<ul><li><b>(a), 3 points:</b> proper-time relation (1); derivative setup (1); final four-velocity (1).</li><li><b>(b), 3 points:</b> metric contraction (1); gamma substitution (1); norm <i>c<sup>2</sup></i> (1).</li><li><b>(c), 3 points:</b> differentiates norm (1); factor of two/contraction (1); zero result (1).</li><li><b>(d), 3 points:</b> rest-frame <i>U</i> (1); <i>A<sup>0</sup>=0</i> (1); Minkowski-versus-Euclidean interpretation (1).</li></ul><p><b>Acceptable alternatives.</b> A rapidity representation <i>U<sup>μ</sup>=c(coshη,sinhη)</i> proves the norm directly.</p><p><b>Common errors.</b> Differentiating with coordinate time while calling the result four-acceleration, using a Euclidean plus norm, or concluding that three-acceleration vanishes.</p>"
+ },
+ "FRQ-11": {
+  "page": 29,
+  "why": "<p><b>(a)</b> The general longitudinal rule is</p><span data-pending=\"1-17A-29-14\"></span><p>Combining it with the transverse rules and simplifying gives</p><span data-pending=\"1-17A-29-15\"></span><p>Taking positive reciprocal square roots for future-directed subluminal motion,</p><span data-pending=\"1-17A-29-16\"></span><p><b>(b)</b></p><span data-pending=\"1-17A-30-10\"></span><p><b>(c)</b></p><span data-pending=\"1-17A-30-11\"></span><p><b>(d)</b> Since</p><span data-pending=\"1-17A-30-12\"></span><span data-pending=\"1-17A-30-13\"></span><p>and similarly <i>p'<sub>z</sub>=p<sub>z</sub></i>. Together, <i>p'<sup>μ</sup>=(E'/c,p'<sub>x</sub>,p<sub>y</sub>,p<sub>z</sub>)</i> obeys the Lorentz four-vector transformation.</p>",
+  "review": "<ul><li><b>(a), 3 points:</b> velocity formula (1); factored identity (1); transformed gamma (1).</li><li><b>(b), 3 points:</b> starts with primed energy (1); substitutes definitions (1); final energy transform (1).</li><li><b>(c), 3 points:</b> starts with primed momentum (1); cancellation (1); final longitudinal transform (1).</li><li><b>(d), 3 points:</b> transverse velocity (1); cancellation to <i>p<sub>y</sub></i> (1); complete transformation (1).</li></ul><p><b>Acceptable alternatives.</b> A four-velocity matrix derivation is acceptable if it does not assume four-momentum transformation without proof.</p><p><b>Common errors.</b> Dropping the directional factor in <i>γ<sub>u'</sub></i>, using a plus sign for the forward boost, or asserting transverse velocity is unchanged.</p>"
+ },
+ "FRQ-12": {
+  "page": 31,
+  "why": "<p><b>(a)</b> With <i>β<sub>V</sub>=0.60</i>, <i>γ<sub>V</sub>=1.25</i>,</p><span data-pending=\"1-17A-31-09\"></span><span data-pending=\"1-17A-31-10\"></span><span data-pending=\"1-17A-31-11\"></span><p>Thus <i>p'<sup>μ</sup>=(4.00,0,2.00,0) GeV/c</i>.</p><p><b>(b)</b> In <i>S</i>,</p><span data-pending=\"1-17A-31-12\"></span><p>In <i>S'</i>,</p><span data-pending=\"1-17A-31-13\"></span><p><b>(c)</b> Transverse momentum remains. The total primed momentum magnitude is <i>2.00 GeV/c</i>, so</p><span data-pending=\"1-17A-31-14\"></span><p>The particle moves along <i>+y'</i>, not at rest.</p><p><b>(d)</b> Apply the inverse:</p><span data-pending=\"1-17A-31-15\"></span><span data-pending=\"1-17A-32-13\"></span><p>This detects using a minus sign in the inverse or treating <i>p<sub>y</sub></i> as scaled.</p>",
+  "review": "<ul><li><b>(a), 3 points:</b> energy (1); longitudinal momentum (1); transverse components (1).</li><li><b>(b), 3 points:</b> original norm (1); primed norm (1); common mass (1).</li><li><b>(c), 3 points:</b> identifies transverse motion (1); uses <i>pc/E</i> (1); <i>0.500c</i> (1).</li><li><b>(d), 3 points:</b> inverse energy (1); inverse momentum (1); identifies detected error (1).</li></ul><p><b>Acceptable alternatives.</b> Observer four-velocity contraction may replace the inverse check.</p><p><b>Common errors.</b> Declaring rest from <i>p'<sub>x</sub>=0</i>, transforming <i>p<sub>y</sub></i> like velocity, or forgetting to subtract both spatial components in the norm.</p>"
+ },
+ "FRQ-13": {
+  "page": 32,
+  "why": "<p><b>(a)</b> Since</p><span data-pending=\"1-17A-32-14\"></span><span data-pending=\"1-17A-32-15\"></span><p>Therefore</p><span data-pending=\"1-17A-32-16\"></span><p><b>(b)</b> For propagation along <i>+x</i>, <i>p<sub>x</sub>=E/c</i>. Thus</p><span data-pending=\"1-17A-32-17\"></span><p>Because <i>E=hν</i>, frequency has the same factor.</p><p><b>(c)</b> At <i>β=0.80</i>, the factor is <i>1/3</i>. Hence <i>ν'=ν/3</i> and</p><span data-pending=\"1-17A-33-16\"></span><p><b>(d)</b> Zero invariant mass means zero Minkowski norm, not zero vector. The photon still has positive <i>E</i> and <i>p=E/c</i>. A rest frame would need to transform <i>p</i> to zero, requiring <i>V=c</i>, which is not an inertial frame. Finite boosts redshift but never stop the photon.</p>",
+  "review": "<ul><li><b>(a), 3 points:</b> combines wave relations (1); <i>E=pc</i> (1); null norm (1).</li><li><b>(b), 3 points:</b> substitutes photon momentum (1); Doppler factor (1); frequency link (1).</li><li><b>(c), 3 points:</b> factor <i>1/3</i> (1); frequency/wavelength relation (1); <i>1500 nm</i> (1).</li><li><b>(d), 3 points:</b> zero norm versus vector (1); positive energy/momentum (1); no finite rest boost (1).</li></ul><p><b>Acceptable alternatives.</b> Transforming the wave four-vector gives the same result.</p><p><b>Common errors.</b> Setting <i>E=0</i>, using the approach blueshift, or calling wavelength invariant because <i>c</i> is invariant.</p>"
+ },
+ "FRQ-14": {
+  "page": 33,
+  "why": "<p><b>(a)</b></p><span data-pending=\"1-17A-33-17\"></span><p>The metric reverses spatial component signs.</p><p><b>(b)</b></p><span data-pending=\"1-17A-33-18\"></span><span data-pending=\"1-17A-33-19\"></span><p><b>(c)</b> With <i>β=0.60,γ=1.25</i>,</p><span data-pending=\"1-17A-34-15\"></span><span data-pending=\"1-17A-34-16\"></span><p>Then</p><span data-pending=\"1-17A-34-17\"></span><p>matching the unprimed value. Also <i>B'<sup>2</sup>=4.25<sup>2</sup>-1.75<sup>2</sup>-2<sup>2</sup>=11</i>.</p><p><b>(d)</b> Einstein summation means a repeated upper-lower index is summed, as in <i>A<sup>μ</sup> B<sub>μ</sub></i>. Bilinearity gives <i>A·(B+C)=A· B+A· C</i>. Vector addition itself is <i>(A+B)<sup>μ</sup>=A<sup>μ</sup>+B<sup>μ</sup></i>; metric signs appear in lowering and contraction, not addition.</p>",
+  "review": "<ul><li><b>(a), 3 points:</b> lowers <i>A</i> (1); lowers <i>B</i> (1); metric explanation (1).</li><li><b>(b), 3 points:</b> dot product (1); <i>A<sup>2</sup></i> (1); <i>B<sup>2</sup></i> (1).</li><li><b>(c), 3 points:</b> transformed vectors (1); recomputed dot (1); invariant check (1).</li><li><b>(d), 3 points:</b> summation meaning (1); bilinearity (1); addition distinction (1).</li></ul><p><b>Acceptable alternatives.</b> A direct matrix proof may supplement the numerical boost.</p><p><b>Common errors.</b> Subtracting components during vector addition, lowering only the time index, or using a Euclidean dot product.</p>"
+ },
+ "FRQ-15": {
+  "page": 34,
+  "why": "<p><b>(a)</b> The parent has</p><span data-pending=\"1-17A-34-18\"></span><p>Therefore</p><span data-pending=\"1-17A-34-19\"></span><p><b>(b)</b></p><span data-pending=\"1-17A-35-15\"></span><p>while</p><span data-pending=\"1-17A-35-16\"></span><p>The second daughter is kinematically consistent with a photon.</p><p><b>(c)</b> The vector equation expands to</p><span data-pending=\"1-17A-35-17\"></span><span data-pending=\"1-17A-35-18\"></span><p>Numerically <i>5=3+2</i>, <i>0=2-2</i>, and both transverse equations are <i>0=0</i>.</p><p><b>(d)</b> Lorentz transformations are linear, so applying one matrix to both equal total vectors preserves equality. Kinetic energy alone may change because rest/internal energy can be converted, while the time component conserves total energy including rest energy.</p>",
+  "review": "<ul><li><b>(a), 3 points:</b> parent vector (1); component subtraction (1); correct result (1).</li><li><b>(b), 3 points:</b> first norm/mass (1); second norm (1); photon interpretation (1).</li><li><b>(c), 3 points:</b> energy equation (1); longitudinal equation (1); both transverse equations (1).</li><li><b>(d), 3 points:</b> linearity (1); all-frame covariance (1); total-versus-kinetic energy (1).</li></ul><p><b>Acceptable alternatives.</b> Natural units without displayed <i>c</i> are acceptable when component units are declared.</p><p><b>Common errors.</b> Adding momentum magnitudes, assigning the second daughter negative energy, or demanding invariant-mass-sum conservation.</p>"
+ },
+ "FRQ-16": {
+  "page": 35,
+  "why": "<p><b>(a)</b></p><span data-pending=\"1-17A-36-13\"></span><p>Thus <i>m=5.00 GeV/c<sup>2</sup></i>.</p><p><b>(b)</b></p><span data-pending=\"1-17A-36-14\"></span><span data-pending=\"1-17A-36-15\"></span><p>The independent check</p><span data-pending=\"1-17A-36-16\"></span><p>agrees.</p><p><b>(c)</b> For fixed <i>m</i>, allowed future-directed four-momenta satisfy</p><span data-pending=\"1-17A-36-17\"></span><p>This hyperboloid is the mass shell. A boost changes <i>E,</i><b><i>p</i></b> and moves the representative point along the same shell without changing <i>m</i>.</p><p><b>(d)</b> Slight negative reconstructed <i>m<sup>2</sup></i> commonly reflects finite resolution, calibration mismatch, missing products, or an incorrectly defined subsystem. Before an exotic claim, check detector energy/momentum scales with control samples and propagate the full covariance; also repeat with improved acceptance, alternative reconstruction, and known conservation constraints.</p>",
+  "review": "<ul><li><b>(a), 3 points:</b> invariant formula (1); <i>5.00 GeV</i> rest energy (1); mass units (1).</li><li><b>(b), 3 points:</b> beta (1); gamma (1); independent consistency check (1).</li><li><b>(c), 3 points:</b> shell equation (1); future branch (1); boost interpretation (1).</li><li><b>(d), 3 points:</b> plausible ordinary causes (1); two diagnostics (1); cautious interpretation (1).</li></ul><p><b>Acceptable alternatives.</b> A rapidity parametrization of the shell is acceptable.</p><p><b>Common errors.</b> Using <i>E-pc</i>, treating one negative estimator as a physical spacelike particle, or ignoring measurement correlations.</p>"
+ },
+ "FRQ-17": {
+  "page": 37,
+  "why": "<p><b>(a)</b> Each photon has <i>p<sub>i</sub><sup>2</sup>=0</i>. Therefore</p><span data-pending=\"1-17A-37-14\"></span><p>With spatial angle <i>θ</i>,</p><span data-pending=\"1-17A-37-15\"></span><p>Since <i>P<sup>2</sup>=M<sup>2</sup>c<sup>2</sup></i>,</p><span data-pending=\"1-17A-37-16\"></span><p><b>(b)</b> For opposite photons, <i>θ=180°</i>:</p><span data-pending=\"1-17A-37-17\"></span><p>so <i>M=4.00 MeV/c<sup>2</sup></i>.</p><p><b>(c)</b> For parallel photons, <i>θ=0</i>, so <i>M=0</i>. Their momenta add with <i>Pc=E</i>; eliminating momentum would require <i>V=c</i>, so no inertial center-of-momentum frame exists.</p><p><b>(d)</b> With <i>E<sub>1</sub>=E<sub>2</sub>=1.00 GeV</i> and <i>60°</i>,</p><span data-pending=\"1-17A-37-18\"></span><p>At <i>55°</i>, <i>Mc<sup>2</sup>=√(2(1-cos55°))=0.923 GeV</i>, a downward shift of about <i>7.7%</i>.</p>",
+  "review": "<ul><li><b>(a), 3 points:</b> expands sum norm (1); cross product with angle (1); final formula (1).</li><li><b>(b), 3 points:</b> opposite angle (1); arithmetic (1); <i>4.00 MeV/c<sup>2</sup></i> (1).</li><li><b>(c), 3 points:</b> zero norm (1); parallel momentum relation (1); no CM frame (1).</li><li><b>(d), 3 points:</b> <i>1.00 GeV/c<sup>2</sup></i> (1); <i>0.923 GeV/c<sup>2</sup></i> (1); percent interpretation (1).</li></ul><p><b>Acceptable alternatives.</b> Direct addition of the two four-momenta earns full credit.</p><p><b>Common errors.</b> Concluding system mass is zero because each photon is massless, omitting the factor two, or using degrees as radians in a numerical tool.</p>"
+ },
+ "FRQ-18": {
+  "page": 38,
+  "why": "<p><b>(a)</b> In the laboratory,</p><span data-pending=\"1-17A-38-11\"></span><p>Then</p><span data-pending=\"1-17A-38-12\"></span><p><b>(b)</b></p><span data-pending=\"1-17A-38-13\"></span><p><b>(c)</b> Beam momentum satisfies</p><span data-pending=\"1-17A-38-14\"></span><p>Total laboratory energy is <i>10.938 GeV</i>, so</p><span data-pending=\"1-17A-38-15\"></span><p><b>(d)</b> Laboratory total energy exceeds <i>E<sub>CM</sub></i> because the complete system carries large forward momentum. A boost to the CM frame removes bulk momentum and leaves invariant energy <i>4.53 GeV</i> available for rest mass, internal energy, and relative motion. The rest is not lost; it is frame-dependent bulk kinetic energy.</p>",
+  "review": "<ul><li><b>(a), 3 points:</b> beam/target vectors (1); expands norm (1); correct invariant relation (1).</li><li><b>(b), 3 points:</b> substitution (1); square root (1); <i>4.53 GeV</i> (1).</li><li><b>(c), 3 points:</b> beam momentum (1); total energy (1); <i>0.910c</i> (1).</li><li><b>(d), 3 points:</b> identifies bulk momentum (1); CM interpretation (1); no energy loss (1).</li></ul><p><b>Acceptable alternatives.</b> Mass-squared units may be used consistently.</p><p><b>Common errors.</b> Setting <i>E<sub>CM</sub>=10.938 GeV</i>, omitting target rest energy, or using <i>p<sub>b</sub>=E<sub>b</sub>/c</i> exactly for a massive proton.</p>"
+ },
+ "FRQ-19": {
+  "page": 39,
+  "why": "<p><b>(a)</b></p><span data-pending=\"1-17A-39-18\"></span><p>Its norm is</p><span data-pending=\"1-17A-39-19\"></span><p>It is future-directed and null.</p><p><b>(b)</b> It could be one photon of <i>3.00 GeV</i> moving along <i>-x</i>. It could also be multiple exactly collinear massless particles whose energies sum to <i>3.00 GeV</i>. Detector loss of an ordinary shower may produce the same reconstructed balance even if the underlying final state is different.</p><p><b>(c)</b> Acceptance gaps can let visible particles escape. An energy-scale bias changes the time component, misalignment changes momentum direction, and finite resolution broadens the missing-norm distribution. Pileup or background can add unrelated energy. Therefore a null reconstructed vector is a kinematic constraint, not unique identification.</p><p><b>(d)</b> Analyze many events and compare the missing direction with instrumented blind regions. Validate energy and momentum scales using reactions with known final states, propagate covariance, and require closure of all four components in control samples. Repeat selections and detector subsystems; a genuine signal should remain consistent within quantified systematic uncertainty.</p>",
+  "review": "<ul><li><b>(a), 3 points:</b> subtraction (1); correct vector (1); null norm (1).</li><li><b>(b), 3 points:</b> one-photon possibility (1); distinct alternative (1); recognizes nonuniqueness (1).</li><li><b>(c), 3 points:</b> acceptance (1); calibration/resolution (1); interpretation (1).</li><li><b>(d), 3 points:</b> repeated-event strategy (1); controls/calibration (1); conservation/systematic checks (1).</li></ul><p><b>Acceptable alternatives.</b> A neutrino-like nearly massless state is acceptable if its small mass and resolution are discussed.</p><p><b>Common errors.</b> Subtracting only energies, declaring a photon proven from one event, or ignoring the sign of missing momentum.</p>"
+ },
+ "FRQ-20": {
+  "page": 40,
+  "why": "<p><b>(a)</b> A four-vector is defined by its Lorentz transformation, not its length as a list. Boosts are hyperbolic transformations preserving a signed metric, not Euclidean rotations. Energy is a frame-dependent component of four-momentum. System mass is the norm of the summed four-momentum and can include relative kinetic, field, and binding energy.</p><p><b>(b)</b> Name events and classify their interval; draw light cones to test causal possibilities. Declare frame, metric, boost sign, and component order. Define a closed reaction system, write every <i>p<sub>i</sub><sup>μ</sup>=(E<sub>i</sub>/c,</i><b><i>p</i></b><i><sub>i</sub>)</i>, check each mass shell, add incoming and outgoing vectors, impose conservation, and use total norms or a CM boost. Transform only required components and recheck invariants.</p><p><b>(c)</b> Plane-wave phase is</p><span data-pending=\"1-17A-40-19\"></span><p>a Lorentz scalar. Therefore <i>k<sup>μ</sup>=(ω/c,</i><b><i>k</i></b><i>)</i> is a four-vector. For a photon <i>p<sup>μ</sup>=ℏ k<sup>μ</sup></i>, yielding <i>E=ℏω</i> and <b><i>p</i></b><i>=ℏ</i><b><i>k</i></b>; Doppler shift and aberration are component transformations.</p><p><b>(d)</b> Four independent audits are: translate metric and component signs consistently; verify every term's dimensions and restore <i>c</i>; apply the inverse boost and recover original components; recompute interval or four-momentum norms. Also valid are checking massive speeds below <i>c</i>, causal paths inside cones, energy positivity, low-speed limits, and all four conservation components.</p>",
+  "review": "<ul><li><b>(a), 3 points:</b> corrects four-vector/boost claims (1); energy claim (1); system-mass claim (1).</li><li><b>(b), 3 points:</b> event/causal stage (1); system/four-momentum stage (1); conservation/invariant checks (1).</li><li><b>(c), 3 points:</b> invariant phase (1); wave four-vector (1); photon momentum connection (1).</li><li><b>(d), 3 points:</b> four distinct valid audits (<i>0.75</i> each, maximum 3).</li></ul><p><b>Acceptable alternatives.</b> Observer-energy projection <i>E=p· W</i> may replace the wave-phase extension if the requested phase relation is still stated.</p><p><b>Common errors.</b> Mixing metric signatures mid-solution, conserving mass instead of four-momentum, adding momentum magnitudes, or using a diagram without scale.</p>"
+ }
+});

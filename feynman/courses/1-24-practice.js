@@ -1,0 +1,674 @@
+Feynman.add('1-24', 'practice', {
+ "questions": [
+  {
+   "id": "MCQ-01",
+   "page": 5,
+   "prompt": "<p>If a real sinusoid is represented by <i>A(t)=Re[Â e<sup>iω t</sup>]</i>, what is its cycle mean square?</p>",
+   "choices": [
+    "<i>|Â|<sup>2</sup></i>",
+    "<i>0</i>",
+    "<i>(1)/(2)|Â|<sup>2</sup></i>",
+    "<i>(1)/(4)|Â|<sup>2</sup></i>"
+   ]
+  },
+  {
+   "id": "MCQ-02",
+   "page": 5,
+   "prompt": "<p>Why must one take the real part of a complex representative before squaring to calculate a physical mean square?</p>",
+   "choices": [
+    "The square of every complex number is purely real.",
+    "In general, <i>Re(z<sup>2</sup>)≠[Re(z)]<sup>2</sup></i>, and the former misses the constant mean-square contribution.",
+    "Squaring a complex representative changes its dimensions.",
+    "Taking a real part always changes the sinusoid's amplitude by a factor of two."
+   ]
+  },
+  {
+   "id": "MCQ-03",
+   "page": 5,
+   "prompt": "<p>For the steady motion <i>x=x<sub>0</sub>cos(ω t-φ)</i> of an oscillator with viscous force <i>-c(d(x)/dt)</i>, what average power is dissipated?</p>",
+   "choices": [
+    "<i>(1)/(2)cω<sup>2</sup>x<sub>0</sub><sup>2</sup></i>",
+    "<i>cω x<sub>0</sub></i>",
+    "<i>(1)/(2)cx<sub>0</sub><sup>2</sup></i>",
+    "<i>cω<sup>2</sup>x<sub>0</sub><sup>2</sup></i>"
+   ]
+  },
+  {
+   "id": "MCQ-04",
+   "page": 5,
+   "prompt": "<p>For that same steady driven motion, what is the cycle-average mechanical energy stored in the mass and spring?</p>",
+   "choices": [
+    "<i>(1)/(2)mω<sub>0</sub><sup>2</sup>x<sub>0</sub> <sup>2</sup></i>",
+    "<i>(1)/(2)mω<sup>2</sup>x<sub>0</sub><sup>2</sup></i>",
+    "<i>(1)/(2)m(ω<sup>2</sup>+ω<sub>0</sub><sup>2</sup>)x<sub>0</sub><sup>2</sup></i>",
+    "<i>(1)/(4)m(ω<sup>2</sup>+ω<sub>0</sub><sup>2</sup>)x<sub>0</sub><sup>2</sup></i>"
+   ]
+  },
+  {
+   "id": "MCQ-05",
+   "page": 6,
+   "prompt": "<p>Let <i>γ=c/m</i>. Using <i>Q=2πmean(E)/W<sub>cycle</sub></i>, what is the energy-defined quality factor of the steady driven oscillator at angular frequency <i>ω</i>?</p>",
+   "choices": [
+    "<i>(ω<sub>0</sub>)/(2γ)</i>",
+    "<i>(ω<sup>2</sup>+ω<sub>0</sub><sup>2</sup>)/(2γω)</i>",
+    "<i>(2γω)/(ω<sup>2</sup>+ω<sub>0</sub><sup>2</sup>)</i>",
+    "<i>(ω<sup>2</sup>-ω<sub>0</sub><sup>2</sup>)/(2γω)</i>"
+   ]
+  },
+  {
+   "id": "MCQ-06",
+   "page": 6,
+   "prompt": "<p>If displacement oscillates at frequency <i>f<sub>0</sub></i>, kinetic energy oscillates at</p>",
+   "choices": [
+    "<i>f<sub>0</sub>/2</i>.",
+    "<i>f<sub>0</sub></i>.",
+    "<i>2f<sub>0</sub></i>.",
+    "zero frequency only."
+   ]
+  },
+  {
+   "id": "MCQ-07",
+   "page": 6,
+   "prompt": "<p>Why can energy determine only speed magnitude at an intermediate position?</p>",
+   "choices": [
+    "Spring stiffness is unknown.",
+    "Energy changes sign each half-cycle.",
+    "Displacement has no sign.",
+    "Kinetic energy contains <i>v<sup>2</sup></i>, so both velocity directions have the same energy."
+   ]
+  },
+  {
+   "id": "MCQ-08",
+   "page": 6,
+   "prompt": "<p>What does an ideal oscillator trace in an <i>x</i>-versus-<i>v</i> phase plane?</p>",
+   "choices": [
+    "An ellipse of constant energy.",
+    "A straight decay line.",
+    "An outward spiral.",
+    "A hyperbola of constant power."
+   ]
+  },
+  {
+   "id": "MCQ-09",
+   "page": 6,
+   "prompt": "<p>For <i>m(d²(x)/dt²)+c(d(x)/dt)+kx=0</i>, the exact energy rate is</p>",
+   "choices": [
+    "<i>+cv<sup>2</sup></i>.",
+    "<i>-cx<sup>2</sup></i>.",
+    "<i>-cv<sup>2</sup></i>.",
+    "zero despite damping."
+   ]
+  },
+  {
+   "id": "MCQ-10",
+   "page": 7,
+   "prompt": "<p>The damping coefficient <i>c</i> has SI units</p>",
+   "choices": [
+    "<i>N m<sup>−1</sup></i>.",
+    "<i>kg m s<sup>−1</sup></i>.",
+    "<i>J s</i>.",
+    "<i>N s m<sup>−1</sup></i>."
+   ]
+  },
+  {
+   "id": "MCQ-11",
+   "page": 7,
+   "prompt": "<p>Which characteristic equation follows from <i>x=e<sup>rt</sup></i>?</p>",
+   "choices": [
+    "<i>r<sup>2</sup>+2β r+ω<sub>0</sub><sup>2</sup>=0</i>",
+    "<i>r+2β+ω<sub>0</sub>=0</i>",
+    "<i>r<sup>2</sup>-2β r-ω<sub>0</sub><sup>2</sup>=0</i>",
+    "<i>r<sup>2</sup>+ω<sub>0</sub>r+2β=0</i>"
+   ]
+  },
+  {
+   "id": "MCQ-12",
+   "page": 7,
+   "prompt": "<p>How is <i>β</i> defined for mechanical viscous damping?</p>",
+   "choices": [
+    "<i>c/m</i>",
+    "<i>c/(2m)</i>",
+    "<i>k/c</i>",
+    "<i>√(k/m)</i>"
+   ]
+  },
+  {
+   "id": "MCQ-13",
+   "page": 7,
+   "prompt": "<p>An oscillator is underdamped when</p>",
+   "choices": [
+    "<i>β&gt;ω<sub>0</sub></i>.",
+    "<i>β=ω<sub>0</sub></i>.",
+    "<i>β&lt;ω<sub>0</sub></i>.",
+    "<i>c=0</i> only."
+   ]
+  },
+  {
+   "id": "MCQ-14",
+   "page": 7,
+   "prompt": "<p>What is the underdamped angular frequency?</p>",
+   "choices": [
+    "<i>√(ω<sub>0</sub><sup>2</sup>+β<sup>2</sup>)</i>",
+    "<i>ω<sub>0</sub>+β</i>",
+    "<i>ω<sub>0</sub>-β</i>",
+    "<i>√(ω<sub>0</sub><sup>2</sup>-β<sup>2</sup>)</i>"
+   ]
+  },
+  {
+   "id": "MCQ-15",
+   "page": 8,
+   "prompt": "<p>Critical damping corresponds to</p>",
+   "choices": [
+    "a repeated real characteristic root.",
+    "two purely imaginary roots.",
+    "one positive root.",
+    "zero stiffness."
+   ]
+  },
+  {
+   "id": "MCQ-16",
+   "page": 8,
+   "prompt": "<p>What is the critical mechanical damping coefficient?</p>",
+   "choices": [
+    "<i>√(mk)</i>",
+    "<i>2√(mk)</i>",
+    "<i>2m/k</i>",
+    "<i>k/(2m)</i>"
+   ]
+  },
+  {
+   "id": "MCQ-17",
+   "page": 8,
+   "prompt": "<p>An overdamped free response is generally</p>",
+   "choices": [
+    "a constant-amplitude sinusoid.",
+    "a growing exponential.",
+    "a sinusoid inside an exponential envelope.",
+    "a sum of two decaying real exponentials."
+   ]
+  },
+  {
+   "id": "MCQ-18",
+   "page": 8,
+   "prompt": "<p>Why can very large damping make return slower than critical damping?</p>",
+   "choices": [
+    "It makes stiffness negative.",
+    "One real characteristic root approaches zero in magnitude.",
+    "It restores an undamped sinusoid.",
+    "It forces energy to increase."
+   ]
+  },
+  {
+   "id": "MCQ-19",
+   "page": 8,
+   "prompt": "<p>For <i>x=e<sup>−β t</sup>[Ccosω<sub>d</sub>t+Dsinω<sub>d</sub>t]</i>, release from <i>x(0)=C&gt;0</i> with <i>v(0)=0</i> requires</p>",
+   "choices": [
+    "<i>D=β C/ω<sub>d</sub></i>.",
+    "<i>D=0</i>.",
+    "<i>D=-ω<sub>d</sub>C/β</i>.",
+    "<i>C=0</i>."
+   ]
+  },
+  {
+   "id": "MCQ-20",
+   "page": 9,
+   "prompt": "<p>Which statement about an underdamped exponential envelope is correct?</p>",
+   "choices": [
+    "It equals displacement at every time.",
+    "It decays with the energy time constant.",
+    "It fixes every peak time independently of phase.",
+    "It bounds the oscillatory displacement magnitude."
+   ]
+  },
+  {
+   "id": "MCQ-21",
+   "page": 9,
+   "prompt": "<p>The logarithmic decrement from same-sign peaks <i>N</i> cycles apart is</p>",
+   "choices": [
+    "<i>Nln|x<sub>n</sub>/x<sub>n+N</sub>|</i>.",
+    "<i>(1/N)ln|x<sub>n</sub>/x<sub>n+N</sub>|</i>.",
+    "<i>|x<sub>n</sub>-x<sub>n+N</sub>|/N</i>.",
+    "<i>ln N |x<sub>n</sub>/x<sub>n+N</sub>|</i>."
+   ]
+  },
+  {
+   "id": "MCQ-22",
+   "page": 9,
+   "prompt": "<p>For weak damping, <i>Q</i> is approximately</p>",
+   "choices": [
+    "<i>2β/ω<sub>0</sub></i>.",
+    "<i>β/ω<sub>0</sub></i>.",
+    "<i>ω<sub>0</sub>/(2β)</i>.",
+    "<i>ω<sub>0</sub>β</i>."
+   ]
+  },
+  {
+   "id": "MCQ-23",
+   "page": 9,
+   "prompt": "<p>A high-<i>Q</i> free oscillator generally has</p>",
+   "choices": [
+    "a long ringdown time.",
+    "no stored energy.",
+    "a very fast monotonic return.",
+    "a low natural frequency by definition."
+   ]
+  },
+  {
+   "id": "MCQ-24",
+   "page": 9,
+   "prompt": "<p>If amplitude decays as <i>e<sup>−β t</sup></i>, the weak-damping energy envelope decays as</p>",
+   "choices": [
+    "<i>e<sup>−β t/2</sup></i>.",
+    "<i>e<sup>+β t</sup></i>.",
+    "a constant.",
+    "<i>e<sup>−2β t</sup></i>."
+   ]
+  },
+  {
+   "id": "MCQ-25",
+   "page": 10,
+   "prompt": "<p>Across a finite ideal switch step, which pair is continuous?</p>",
+   "choices": [
+    "Resistor voltage and resistor current.",
+    "Capacitor voltage and inductor current.",
+    "Capacitor current and inductor voltage.",
+    "Every circuit voltage and current."
+   ]
+  },
+  {
+   "id": "MCQ-26",
+   "page": 10,
+   "prompt": "<p>In the series RLC-mechanical analogy, charge corresponds to</p>",
+   "choices": [
+    "force.",
+    "damping.",
+    "displacement.",
+    "velocity."
+   ]
+  },
+  {
+   "id": "MCQ-27",
+   "page": 10,
+   "prompt": "<p>For a series RLC circuit, the decay parameter is</p>",
+   "choices": [
+    "<i>α=R/(2L)</i>.",
+    "<i>α=L/(2R)</i>.",
+    "<i>α=1/(2RC)</i>.",
+    "<i>α=R/L</i>."
+   ]
+  },
+  {
+   "id": "MCQ-28",
+   "page": 10,
+   "prompt": "<p>What is the critical series resistance?</p>",
+   "choices": [
+    "<i>√(LC)</i>",
+    "<i>2/√(LC)</i>",
+    "<i>√(L/C)/2</i>",
+    "<i>2√(L/C)</i>"
+   ]
+  },
+  {
+   "id": "MCQ-29",
+   "page": 10,
+   "prompt": "<p>For <i>α&lt;1/√(LC)</i>, the zero-input circuit response is</p>",
+   "choices": [
+    "unstable.",
+    "underdamped and oscillatory.",
+    "critically damped.",
+    "purely first order."
+   ]
+  },
+  {
+   "id": "MCQ-30",
+   "page": 11,
+   "prompt": "<p>The series RLC quality factor is</p>",
+   "choices": [
+    "<i>Q=ω<sub>0</sub>L/R</i>.",
+    "<i>Q=R/(ω<sub>0</sub>L)</i>.",
+    "<i>Q=ω<sub>0</sub>RC</i>.",
+    "<i>Q=R√(C/L)</i>."
+   ]
+  },
+  {
+   "id": "MCQ-31",
+   "page": 11,
+   "prompt": "<p>While a series RLC circuit remains underdamped, increasing <i>R</i> generally</p>",
+   "choices": [
+    "increases <i>Q</i> and overshoot.",
+    "leaves decay unchanged.",
+    "increases decay rate and reduces <i>Q</i>.",
+    "increases damped frequency above <i>ω<sub>0</sub></i>."
+   ]
+  },
+  {
+   "id": "MCQ-32",
+   "page": 11,
+   "prompt": "<p>Far beyond critical damping, still increasing <i>R</i> can</p>",
+   "choices": [
+    "restore ringing.",
+    "make current discontinuous.",
+    "create a positive unstable root.",
+    "make the slow return even more sluggish."
+   ]
+  },
+  {
+   "id": "MCQ-33",
+   "page": 11,
+   "prompt": "<p>For a DC step applied to a series RLC circuit, the long-time capacitor voltage ideally approaches</p>",
+   "choices": [
+    "the source step voltage.",
+    "zero.",
+    "twice the source voltage.",
+    "an indefinite sinusoid."
+   ]
+  },
+  {
+   "id": "MCQ-34",
+   "page": 11,
+   "prompt": "<p>Why can capacitor voltage overshoot the source in an underdamped step response?</p>",
+   "choices": [
+    "Charge is not conserved.",
+    "Inductor energy continues driving current after the capacitor first reaches the source voltage.",
+    "Resistance supplies extra energy.",
+    "Kirchhoff's rule fails during switching."
+   ]
+  },
+  {
+   "id": "MCQ-35",
+   "page": 12,
+   "prompt": "<p>An initially uncharged capacitor subjected to a finite voltage step has</p>",
+   "choices": [
+    "an infinite final voltage.",
+    "an immediate voltage equal to the source.",
+    "<i>v<sub>C</sub>(0<sup>+</sup>)=0</i>.",
+    "a negative time constant."
+   ]
+  },
+  {
+   "id": "MCQ-36",
+   "page": 12,
+   "prompt": "<p>An initially current-free inductor subjected to a finite circuit voltage step has</p>",
+   "choices": [
+    "<i>i<sub>L</sub>(0<sup>+</sup>)=0</i>.",
+    "immediate final current.",
+    "infinite stored energy.",
+    "zero voltage at every time."
+   ]
+  },
+  {
+   "id": "MCQ-37",
+   "page": 12,
+   "prompt": "<p>What can inadequate oscilloscope analog bandwidth do?</p>",
+   "choices": [
+    "Increase the physical circuit <i>Q</i>.",
+    "Round fast edges and suppress observed high-frequency content.",
+    "Improve time resolution beyond the probe limit.",
+    "Remove probe loading."
+   ]
+  },
+  {
+   "id": "MCQ-38",
+   "page": 12,
+   "prompt": "<p>Why is high sample rate not a substitute for adequate analog bandwidth?</p>",
+   "choices": [
+    "Sample rate changes component resistance.",
+    "Bandwidth matters only for DC.",
+    "A high sample rate always lowers <i>Q</i>.",
+    "Information filtered out before digitization cannot be restored by more samples."
+   ]
+  },
+  {
+   "id": "MCQ-39",
+   "page": 12,
+   "prompt": "<p>Which statement about a voltage probe is correct?</p>",
+   "choices": [
+    "Its resistance and capacitance can change the transient being measured.",
+    "It is always an infinite impedance.",
+    "It changes only plot color.",
+    "A ground clip is safe on every node."
+   ]
+  },
+  {
+   "id": "MCQ-40",
+   "page": 13,
+   "prompt": "<p>How can current be inferred with a series sense resistor?</p>",
+   "choices": [
+    "Divide capacitor voltage by capacitance.",
+    "Differentiate source voltage only.",
+    "Use <i>i=v<sub>R</sub>/R</i> with calibrated polarity and resistance.",
+    "Multiply inductor voltage by <i>L</i>."
+   ]
+  },
+  {
+   "id": "MCQ-41",
+   "page": 13,
+   "prompt": "<p>The RC time constant is</p>",
+   "choices": [
+    "<i>R/C</i>.",
+    "<i>RC</i>.",
+    "<i>C/R</i>.",
+    "<i>1/(RC)</i>."
+   ]
+  },
+  {
+   "id": "MCQ-42",
+   "page": 13,
+   "prompt": "<p>After one RC charging time constant from zero, capacitor voltage reaches</p>",
+   "choices": [
+    "<i>36.8%</i> of its final value.",
+    "<i>50.0%</i>.",
+    "<i>100%</i>.",
+    "<i>63.2%</i>."
+   ]
+  },
+  {
+   "id": "MCQ-43",
+   "page": 13,
+   "prompt": "<p>The RL time constant is</p>",
+   "choices": [
+    "<i>L/R</i>.",
+    "<i>LR</i>.",
+    "<i>R/L</i>.",
+    "<i>1/(LR)</i>."
+   ]
+  },
+  {
+   "id": "MCQ-44",
+   "page": 13,
+   "prompt": "<p>A flyback diode across an inductive load primarily</p>",
+   "choices": [
+    "makes inductor current jump to zero.",
+    "eliminates stored magnetic energy instantly.",
+    "provides a current path and limits switch voltage, while changing decay.",
+    "converts the circuit into an ideal undamped oscillator."
+   ]
+  },
+  {
+   "id": "MCQ-45",
+   "page": 14,
+   "prompt": "<p>Why can neither an RC nor an RL circuit reproduce series RLC ringing?</p>",
+   "choices": [
+    "They contain no resistance.",
+    "They are nonlinear.",
+    "Their time constants have no units.",
+    "Each has only one independent energy store and one first-order root."
+   ]
+  },
+  {
+   "id": "MCQ-46",
+   "page": 14,
+   "prompt": "<p>Which plot most directly tests a single exponential peak envelope?</p>",
+   "choices": [
+    "<i>ln|x<sub>peak</sub>|</i> versus time.",
+    "Raw amplitude versus frequency only.",
+    "Energy versus displacement at one instant.",
+    "Trigger time versus sample number."
+   ]
+  },
+  {
+   "id": "MCQ-47",
+   "page": 14,
+   "prompt": "<p>Successive same-sign RLC voltage deviations are <i>4.0</i>, <i>2.0</i>, and <i>1.0 V</i>. The per-cycle logarithmic decrement is</p>",
+   "choices": [
+    "<i>2</i>.",
+    "<i>ln2</i>.",
+    "<i>1/2</i>.",
+    "<i>ln4</i>."
+   ]
+  },
+  {
+   "id": "MCQ-48",
+   "page": 14,
+   "prompt": "<p>In a fitted ringdown, alternating residual phase drift that grows with time most directly suggests</p>",
+   "choices": [
+    "a constant baseline offset only.",
+    "correct frequency and wrong amplitude only.",
+    "clipping at each peak.",
+    "a fitted damped frequency error."
+   ]
+  },
+  {
+   "id": "MCQ-49",
+   "page": 14,
+   "prompt": "<p>If fitted <i>α</i> versus added series resistance is linear with a nonzero intercept, the intercept most plausibly represents</p>",
+   "choices": [
+    "unlisted source, winding, switch, and wiring resistance.",
+    "negative capacitance.",
+    "an infinite oscilloscope bandwidth.",
+    "zero stored energy."
+   ]
+  },
+  {
+   "id": "MCQ-50",
+   "page": 15,
+   "prompt": "<p>Which workflow best characterizes changing-<i>Q</i> RLC transients?</p>",
+   "choices": [
+    "Record one untriggered trace and quote its highest voltage.",
+    "Replace the RLC circuit with an RC circuit.",
+    "Predict roots, acquire calibrated traces for several <i>R</i>, fit waveforms, and inspect residuals.",
+    "Ignore probe and source impedance."
+   ]
+  },
+  {
+   "id": "FRQ-01",
+   "page": 16,
+   "title": "Oscillator energy",
+   "prompt": "<p>A <i>0.300 kg</i> mass on a <i>75.0 N m<sup>−1</sup></i> spring has amplitude <i>0.120 m</i>.</p><p><b>(a) (3 points)</b> Derive energy conservation from the equation of motion.</p><p><b>(b) (3 points)</b> Calculate total energy and maximum speed.</p><p><b>(c) (3 points)</b> Find both possible velocities at <i>x=0.0800 m</i>.</p><p><b>(d) (3 points)</b> Explain why energy cannot choose the velocity sign and give a phase or measurement check.</p>"
+  },
+  {
+   "id": "FRQ-02",
+   "page": 16,
+   "title": "Driven-oscillator averages and quality factor",
+   "prompt": "<p>A mechanical oscillator obeys <i>m(d²(x)/dt²)+c(d(x)/dt)+mω<sub>0</sub><sup>2</sup>x=F(t)</i>. Its steady response is <i>x(t)=Re[x̂ e<sup>iω t</sup>]</i>, where <i>m=0.500 kg</i>, <i>ω<sub>0</sub>=20.0 rad s<sup>−1</sup></i>, <i>c=0.400 N s m<sup>−1</sup></i>, <i>ω=18.0 rad s<sup>−1</sup></i>, and <i>x<sub>0</sub>=|x̂|=0.0300 m</i>.</p><p><b>(a) (3 points)</b> Derive <i>mean(x<sup>2</sup>)=|x̂|<sup>2</sup>/2</i>. Explain why taking <i>Re[(x̂ e<sup>iω t</sup>)<sup>2</sup>]</i> is not a valid substitute for squaring the physical displacement.</p><p><b>(b) (3 points)</b> Calculate the cycle-average stored mechanical energy and the average power dissipated by viscous damping.</p><p><b>(c) (3 points)</b> With <i>γ=c/m</i>, calculate the energy-defined <i>Q</i> at the stated drive frequency and the corresponding resonant value. Interpret their closeness.</p><p><b>(d) (3 points)</b> In the electrical analogue, a resistor <i>R=12.0 Ω</i> carries sinusoidal current with peak amplitude <i>I<sub>0</sub>=0.250 A</i> at <i>f=1.00 kHz</i>. Calculate its average heating power and energy dissipated per cycle, then state the energy/work-per-cycle definition of <i>Q</i>.</p>"
+  },
+  {
+   "id": "FRQ-03",
+   "page": 16,
+   "title": "Impulsive start",
+   "prompt": "<p>A <i>0.800 kg</i> oscillator with <i>k=32.0 N m<sup>−1</sup></i> starts at equilibrium and rest. It receives impulse <i>J=0.400 N s</i>.</p><p><b>(a) (3 points)</b> Determine <i>x(0<sup>+</sup>)</i> and <i>v(0<sup>+</sup>)</i>.</p><p><b>(b) (3 points)</b> Find the energy and resulting ideal amplitude.</p><p><b>(c) (3 points)</b> Write the subsequent displacement with correct phase.</p><p><b>(d) (3 points)</b> State which state is discontinuous and explain a limitation of the impulse approximation.</p>"
+  },
+  {
+   "id": "FRQ-04",
+   "page": 16,
+   "title": "Damped energy law",
+   "prompt": "<p>For <i>m(d²(x)/dt²)+c(d(x)/dt)+kx=0</i>:</p><p><b>(a) (3 points)</b> Derive <i>dE/dt=-c(d(x)/dt)<sup>2</sup></i>.</p><p><b>(b) (3 points)</b> Explain where in a cycle instantaneous loss is greatest and zero.</p><p><b>(c) (3 points)</b> Relate an <i>e<sup>−β t</sup></i> amplitude envelope to the weak-damping energy envelope.</p><p><b>(d) (3 points)</b> Describe a peak-data plot that tests exponential decay and two causes of curvature.</p>"
+  },
+  {
+   "id": "FRQ-05",
+   "page": 17,
+   "title": "Underdamped initial conditions",
+   "prompt": "<p>Let <i>m=0.500 kg</i>, <i>k=50.0 N m<sup>−1</sup></i>, <i>c=2.00 N s m<sup>−1</sup></i>, <i>x(0)=0.0600 m</i>, and <i>v(0)=-0.100 m s<sup>−1</sup></i>.</p><p><b>(a) (3 points)</b> Calculate <i>ω<sub>0</sub></i>, <i>β</i>, and <i>ω<sub>d</sub></i>.</p><p><b>(b) (3 points)</b> Find <i>C</i> and <i>D</i> in the underdamped solution.</p><p><b>(c) (3 points)</b> Write <i>x(t)</i> and verify both initial conditions.</p><p><b>(d) (3 points)</b> State amplitude and energy envelope time constants and distinguish them.</p>"
+  },
+  {
+   "id": "FRQ-06",
+   "page": 17,
+   "title": "Classify roots",
+   "prompt": "<p>A system has <i>m=0.200 kg</i> and <i>k=80.0 N m<sup>−1</sup></i>.</p><p><b>(a) (3 points)</b> Calculate <i>ω<sub>0</sub></i> and <i>c<sub>crit</sub></i>.</p><p><b>(b) (3 points)</b> Classify <i>c=4.00</i>, <i>8.00</i>, and <i>16.0 N s m<sup>−1</sup></i>.</p><p><b>(c) (3 points)</b> For <i>c=16.0</i>, calculate both characteristic roots.</p><p><b>(d) (3 points)</b> Use the slow root to explain why overdamping can be sluggish.</p>"
+  },
+  {
+   "id": "FRQ-07",
+   "page": 17,
+   "title": "Critical response",
+   "prompt": "<p>A critically damped oscillator has <i>ω<sub>0</sub>=5.00 s<sup>−1</sup></i>, <i>x(0)=0.100 m</i>, and <i>v(0)=0</i>.</p><p><b>(a) (3 points)</b> Derive the repeated-root solution form.</p><p><b>(b) (3 points)</b> Determine both constants.</p><p><b>(c) (3 points)</b> Find the time and value of any extremum after <i>t=0</i>.</p><p><b>(d) (3 points)</b> Compare its qualitative return with under- and overdamped cases and qualify \"fastest.\"</p>"
+  },
+  {
+   "id": "FRQ-08",
+   "page": 17,
+   "title": "Logarithmic decrement",
+   "prompt": "<p>Same-sign peaks are <i>12.0 mm</i> and, four cycles later, <i>6.00 mm</i>. The elapsed time is <i>0.320 s</i>.</p><p><b>(a) (3 points)</b> Find the per-cycle logarithmic decrement.</p><p><b>(b) (3 points)</b> Determine <i>T<sub>d</sub></i>, <i>ω<sub>d</sub></i>, and <i>β</i>.</p><p><b>(c) (3 points)</b> Determine <i>ω<sub>0</sub></i> and weak-damping <i>Q</i>.</p><p><b>(d) (3 points)</b> Give two uncertainties or model checks for this inference.</p>"
+  },
+  {
+   "id": "FRQ-09",
+   "page": 18,
+   "title": "Ringdown settling",
+   "prompt": "<p>A mechanical mode has <i>f<sub>0</sub>=1.50 kHz</i> and <i>Q=300</i>.</p><p><b>(a) (3 points)</b> Estimate the amplitude decay time.</p><p><b>(b) (3 points)</b> Find the wait needed for the envelope to fall below <i>0.5%</i>.</p><p><b>(c) (3 points)</b> Estimate its frequency-domain full width.</p><p><b>(d) (3 points)</b> Explain the time-bandwidth connection and one reason measured values may disagree.</p>"
+  },
+  {
+   "id": "FRQ-10",
+   "page": 18,
+   "title": "Mechanical ringdown experiment",
+   "prompt": "<p>Design a release-and-record experiment for an unknown damped oscillator.</p><p><b>(a) (3 points)</b> Specify displacement/velocity measurements and initial-condition control.</p><p><b>(b) (3 points)</b> Give sampling, trigger, duration, and repeat procedures.</p><p><b>(c) (3 points)</b> Explain how to fit frequency and envelope with uncertainty.</p><p><b>(d) (3 points)</b> Match residual patterns to baseline, wrong frequency, multiple modes, and nonlinear damping.</p>"
+  },
+  {
+   "id": "FRQ-11",
+   "page": 18,
+   "title": "Series RLC roots",
+   "prompt": "<p>A source-free series circuit has <i>L=50.0 mH</i>, <i>C=5.00 μF</i>, and <i>R=60.0 Ω</i>.</p><p><b>(a) (3 points)</b> Derive the charge characteristic equation.</p><p><b>(b) (3 points)</b> Calculate <i>ω<sub>0</sub></i>, <i>α</i>, and classify the response.</p><p><b>(c) (3 points)</b> Calculate <i>ω<sub>d</sub></i>, ring period, and <i>Q</i>.</p><p><b>(d) (3 points)</b> Calculate <i>R<sub>crit</sub></i> and predict the change if <i>R</i> is raised to it.</p>"
+  },
+  {
+   "id": "FRQ-12",
+   "page": 18,
+   "title": "RLC initial-value ringdown",
+   "prompt": "<p>For the circuit in the preceding problem, let <i>v<sub>C</sub>(0)=10.0 V</i> and <i>i(0)=0</i>.</p><p><b>(a) (3 points)</b> Write the underdamped capacitor-voltage form.</p><p><b>(b) (3 points)</b> Apply both initial conditions to find its coefficients.</p><p><b>(c) (3 points)</b> Write current <i>i=C dv<sub>C</sub>/dt</i> and evaluate its initial derivative.</p><p><b>(d) (3 points)</b> Check initial energy and state where it is dissipated.</p>"
+  },
+  {
+   "id": "FRQ-13",
+   "page": 18,
+   "title": "RLC step response",
+   "prompt": "<p>A series circuit has <i>L=10.0 mH</i>, <i>C=10.0 μF</i>, <i>R=20.0 Ω</i>, and an initially uncharged capacitor. A <i>5.00 V</i> step is applied.</p><p><b>(a) (3 points)</b> Calculate <i>ω<sub>0</sub></i>, <i>α</i>, <i>ω<sub>d</sub></i>, and <i>Q</i>.</p><p><b>(b) (3 points)</b> Write <i>v<sub>C</sub>(t)</i> for zero initial current.</p><p><b>(c) (3 points)</b> Calculate first overshoot fraction, peak voltage, and peak time.</p><p><b>(d) (3 points)</b> Check initial and final values and identify one nonideal effect.</p>"
+  },
+  {
+   "id": "FRQ-14",
+   "page": 19,
+   "title": "Change resistance and Q",
+   "prompt": "<p>Use the <i>L</i> and <i>C</i> in the preceding problem for total series resistances <i>20.0</i>, <i>63.2</i>, and <i>200 Ω</i>.</p><p><b>(a) (3 points)</b> Calculate <i>R<sub>crit</sub></i> and classify all three.</p><p><b>(b) (3 points)</b> For underdamped cases, calculate <i>Q</i>, <i>α</i>, and <i>ω<sub>d</sub></i>.</p><p><b>(c) (3 points)</b> For <i>200 Ω</i>, calculate both real roots and identify the slow time scale.</p><p><b>(d) (3 points)</b> Describe the three capacitor-voltage traces and explain why more resistance is not always faster.</p>"
+  },
+  {
+   "id": "FRQ-15",
+   "page": 19,
+   "title": "Oscilloscope plan",
+   "prompt": "<p>You must measure capacitor voltage and current during repeated RLC steps.</p><p><b>(a) (3 points)</b> Choose safe voltage/current sensing and discuss ground reference.</p><p><b>(b) (3 points)</b> Specify bandwidth, sample-rate, trigger, and record-length criteria.</p><p><b>(c) (3 points)</b> Explain probe/source loading and how to estimate total series resistance.</p><p><b>(d) (3 points)</b> Give calibration, repeat, and uncertainty steps that make fitted <i>Q</i> defensible.</p>"
+  },
+  {
+   "id": "FRQ-16",
+   "page": 19,
+   "title": "Interpret two traces",
+   "prompt": "<p>In a series RLC step, channel 1 measures <i>v<sub>C</sub></i> and channel 2 measures <i>v<sub>R</sub></i> across a known resistor.</p><p><b>(a) (3 points)</b> State which state each channel represents and how to infer current.</p><p><b>(b) (3 points)</b> Predict both values at <i>0<sup>+</sup></i> for an initially uncharged, current-free circuit.</p><p><b>(c) (3 points)</b> Predict long-time values under a DC step.</p><p><b>(d) (3 points)</b> Explain phase and energy exchange during underdamped ringing and one trace artifact.</p>"
+  },
+  {
+   "id": "FRQ-17",
+   "page": 19,
+   "title": "RC extension",
+   "prompt": "<p>A <i>9.00 V</i> step charges <i>C=20.0 μF</i> through <i>R=15.0 kΩ</i>.</p><p><b>(a) (3 points)</b> Derive the charging equation and calculate <i>τ</i>.</p><p><b>(b) (3 points)</b> Find <i>v<sub>C</sub></i> and current at one time constant.</p><p><b>(c) (3 points)</b> Find time to reach <i>99.0%</i> of final voltage.</p><p><b>(d) (3 points)</b> Explain probe-loading and why this first-order trace cannot ring.</p>"
+  },
+  {
+   "id": "FRQ-18",
+   "page": 20,
+   "title": "RL extension and protection",
+   "prompt": "<p>A <i>24.0 V</i> source drives <i>L=120 mH</i> through <i>R=48.0 Ω</i>.</p><p><b>(a) (3 points)</b> Derive current buildup, final current, and time constant.</p><p><b>(b) (3 points)</b> Calculate current and inductor voltage at one time constant.</p><p><b>(c) (3 points)</b> Explain what happens when the source is opened and how a flyback path changes it.</p><p><b>(d) (3 points)</b> Identify two nonideal parameters and why this first-order circuit cannot reproduce RLC ringing.</p>"
+  },
+  {
+   "id": "FRQ-19",
+   "page": 20,
+   "title": "Fit a measured ringdown",
+   "prompt": "<p>Positive deviations from final capacitor voltage are <i>3.20</i>, <i>2.40</i>, <i>1.80</i>, and <i>1.35 V</i>, spaced by <i>0.500 ms</i>.</p><p><b>(a) (3 points)</b> Test whether peak ratios support one exponential and find <i>α</i>.</p><p><b>(b) (3 points)</b> Determine <i>ω<sub>d</sub></i>, <i>ω<sub>0</sub></i>, and <i>Q</i>.</p><p><b>(c) (3 points)</b> For <i>L=8.00 mH</i>, infer total <i>R</i> and <i>C</i>.</p><p><b>(d) (3 points)</b> Give a residual-based check and two uncertainty sources.</p>"
+  },
+  {
+   "id": "FRQ-20",
+   "page": 20,
+   "title": "Transient synthesis",
+   "prompt": "<p>Compare ideal mechanical energy exchange, damped mechanical ringdown, and switched series RLC response.</p><p><b>(a) (3 points)</b> Map state variables, energy stores, loss, and characteristic roots.</p><p><b>(b) (3 points)</b> Explain continuity at mechanical release and electrical switching.</p><p><b>(c) (3 points)</b> Connect <i>Q</i>, decay time, frequency width, overshoot, and changing resistance.</p><p><b>(d) (3 points)</b> Give a complete measurement and model-validation checklist, including why RC/RL are extensions rather than substitutes.</p>"
+  }
+ ]
+});

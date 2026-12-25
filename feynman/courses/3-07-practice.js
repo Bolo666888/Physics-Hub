@@ -1,0 +1,674 @@
+Feynman.add('3-07', 'practice', {
+ "questions": [
+  {
+   "id": "MCQ-01",
+   "page": 4,
+   "prompt": "<p>How does an exact energy eigenstate evolve under a time-independent Hamiltonian?</p>",
+   "choices": [
+    "Its probability norm grows exponentially.",
+    "It remains numerically identical with no phase change.",
+    "It jumps randomly among all energies.",
+    "It gains the phase <i>e<sup>−iEt/</sup></i><sup>ℏ</sup>."
+   ]
+  },
+  {
+   "id": "MCQ-02",
+   "page": 4,
+   "prompt": "<p>Why is an energy eigenstate called stationary?</p>",
+   "choices": [
+    "Its amplitude has no time dependence.",
+    "Its probabilities for time-independent observables do not change.",
+    "The particle has a known classical position.",
+    "Its energy must be zero."
+   ]
+  },
+  {
+   "id": "MCQ-03",
+   "page": 4,
+   "prompt": "<p>What produces observable quantum beats?</p>",
+   "choices": [
+    "One isolated energy component alone.",
+    "A coherent superposition of components with different energies.",
+    "A global energy shift applied equally to all components.",
+    "Adding probabilities before amplitudes."
+   ]
+  },
+  {
+   "id": "MCQ-04",
+   "page": 4,
+   "prompt": "<p>What is the effect of adding the same constant <i>A</i> to every energy?</p>",
+   "choices": [
+    "Every transition frequency increases by <i>A/</i>ℏ.",
+    "All probabilities decay.",
+    "The momentum necessarily doubles.",
+    "The whole state gains a global factor <i>e<sup>−iAt/</sup></i><sup>ℏ</sup>."
+   ]
+  },
+  {
+   "id": "MCQ-05",
+   "page": 5,
+   "prompt": "<p>Why is a finite-lived excited atom not an exact stationary level of the atom alone?</p>",
+   "choices": [
+    "Its energy is exactly zero.",
+    "It cannot have any phase.",
+    "Energy conservation fails during decay.",
+    "It couples to lower atom states plus radiation and has a finite energy width."
+   ]
+  },
+  {
+   "id": "MCQ-06",
+   "page": 5,
+   "prompt": "<p>What phase describes a free momentum eigenstate?</p>",
+   "choices": [
+    "<i>e<sup>−(p</sup><sub>2</sub><sup>+r</sup><sub>2</sub><sup>)t</sup></i>.",
+    "<i>e<sup>i(</sup></i> <b><i><sup>p</sup></i></b> <i><sup>·</sup></i> <b><i><sup>r</sup></i></b> <i><sup>−Et)/</sup></i><sup>ℏ</sup>.",
+    "<i>cos(</i> <b><i>p</i></b> <i>·</i> <b><i>r</i></b> <i>)</i> alone.",
+    "<i>e<sup>i(E</sup></i> <b><i><sup>r</sup></i></b> <i><sup>−</sup></i> <b><i><sup>p</sup></i></b> <i><sup>t)/</sup></i><sup>ℏ</sup>."
+   ]
+  },
+  {
+   "id": "MCQ-07",
+   "page": 5,
+   "prompt": "<p>What is the de Broglie wavelength?</p>",
+   "choices": [
+    "<i>λ=p/h</i>.",
+    "<i>λ=</i>ℏ <i>p</i>.",
+    "<i>λ=h/p</i>.",
+    "<i>λ=hc/E</i> for every massive nonrelativistic particle."
+   ]
+  },
+  {
+   "id": "MCQ-08",
+   "page": 5,
+   "prompt": "<p>What is the nonrelativistic group velocity for <i>E=p<sup>2</sup>/(2M)</i>?</p>",
+   "choices": [
+    "<i>E/p=p/(2M)</i>.",
+    "<i>Mc<sup>2</sup>/p</i>.",
+    "Always <i>c</i>.",
+    "<i>p/M</i>."
+   ]
+  },
+  {
+   "id": "MCQ-09",
+   "page": 5,
+   "prompt": "<p>Why cannot one plane wave represent a localized particle?</p>",
+   "choices": [
+    "Its energy is undefined.",
+    "Its momentum is always zero.",
+    "Its probability density is uniform throughout space.",
+    "Its phase is real."
+   ]
+  },
+  {
+   "id": "MCQ-10",
+   "page": 6,
+   "prompt": "<p>What moves at the group velocity?</p>",
+   "choices": [
+    "The envelope of a narrow wave packet.",
+    "Every individual phase crest necessarily.",
+    "A classical hidden particle independent of the amplitude.",
+    "The global phase of a stationary state."
+   ]
+  },
+  {
+   "id": "MCQ-11",
+   "page": 6,
+   "prompt": "<p>What does a universal constant potential <i>V<sub>0</sub></i> do?</p>",
+   "choices": [
+    "It adds the common phase <i>e<sup>−iV</sup><sub>0</sub><sup>t/</sup></i><sup>ℏ</sup> and no force.",
+    "It accelerates the particle because <i>V<sub>0</sub>≠0</i>.",
+    "It changes every relative energy spacing.",
+    "It destroys normalization."
+   ]
+  },
+  {
+   "id": "MCQ-12",
+   "page": 6,
+   "prompt": "<p>In a time-independent potential, what remains the same across static regions?</p>",
+   "choices": [
+    "The local momentum in every region.",
+    "The de Broglie wavelength in every region.",
+    "The potential energy alone.",
+    "The total energy and temporal frequency."
+   ]
+  },
+  {
+   "id": "MCQ-13",
+   "page": 6,
+   "prompt": "<p>What happens to local momentum when <i>E&lt;V</i> in a constant one-dimensional region?</p>",
+   "choices": [
+    "It becomes an arbitrarily large real number.",
+    "It becomes imaginary in the stationary solution.",
+    "It is exactly unchanged.",
+    "Energy conservation ceases."
+   ]
+  },
+  {
+   "id": "MCQ-14",
+   "page": 6,
+   "prompt": "<p>Which expression is the forbidden-region decay constant?</p>",
+   "choices": [
+    "<i>κ=√(2M(V-E))/</i>ℏ.",
+    "<i>κ=</i>ℏ<i>/√(2M(V-E))</i>.",
+    "<i>κ=2M(V+E)</i>ℏ.",
+    "<i>κ=V-E</i> with energy units."
+   ]
+  },
+  {
+   "id": "MCQ-15",
+   "page": 7,
+   "prompt": "<p>Does tunneling require energy violation?</p>",
+   "choices": [
+    "Yes; the particle borrows exactly <i>V-E</i> for a fixed time.",
+    "Yes; energy is undefined inside every barrier.",
+    "No, because the barrier potential is secretly zero.",
+    "No; a stationary tunneling state has the same conserved energy throughout."
+   ]
+  },
+  {
+   "id": "MCQ-16",
+   "page": 7,
+   "prompt": "<p>What exact Ehrenfest relation governs mean momentum?</p>",
+   "choices": [
+    "<i>d</i>⟨ <b><i>p</i></b> ⟩<i>/dt=-</i>⟨ ∇ <i>V</i>⟩.",
+    "<i>d</i>⟨ <b><i>p</i></b> ⟩<i>/dt=-</i> ∇ <i>V(</i>⟨ <b><i>r</i></b> ⟩<i>)</i> always exactly.",
+    "<i>d</i>⟨ <b><i>p</i></b> ⟩<i>/dt=0</i> for every potential.",
+    "<i>d</i>⟨ <b><i>p</i></b> ⟩<i>/dt=</i>⟨ <i>V</i>⟩."
+   ]
+  },
+  {
+   "id": "MCQ-17",
+   "page": 7,
+   "prompt": "<p>What additional condition is needed for Ehrenfest averages to trace one Newtonian path?</p>",
+   "choices": [
+    "Only normalization is needed.",
+    "The packet must be infinitely broad.",
+    "The potential must be discontinuous on subwavelength scales.",
+    "The state must remain sufficiently localized in a smooth potential."
+   ]
+  },
+  {
+   "id": "MCQ-18",
+   "page": 7,
+   "prompt": "<p>For which potentials do Ehrenfest equations often close exactly at the level of first moments?</p>",
+   "choices": [
+    "Linear or quadratic potentials.",
+    "Only infinitely jagged potentials.",
+    "No potential ever.",
+    "Only constant complex potentials with gain."
+   ]
+  },
+  {
+   "id": "MCQ-19",
+   "page": 7,
+   "prompt": "<p>In the model <i>H=-μ Bσ<sub>z</sub></i>, what are the two energies?</p>",
+   "choices": [
+    "Both are <i>-μ B</i>.",
+    "Both are zero.",
+    "<i>-μ B<sup>2</sup></i> and <i>+μ B<sup>2</sup></i>.",
+    "<i>-μ B</i> and <i>+μ B</i>."
+   ]
+  },
+  {
+   "id": "MCQ-20",
+   "page": 8,
+   "prompt": "<p>What happens to the <i>z</i>-basis populations in a uniform <i>z</i>-field?</p>",
+   "choices": [
+    "They exchange sinusoidally even with no transverse field.",
+    "Both decay to zero.",
+    "They remain constant while their phases evolve oppositely.",
+    "They become classical probabilities without phase."
+   ]
+  },
+  {
+   "id": "MCQ-21",
+   "page": 8,
+   "prompt": "<p>A <i>+x</i> spin evolves in a uniform <i>z</i>-field. What is <i>P(+x,t)</i>?</p>",
+   "choices": [
+    "<i>cos(μ Bt/</i>ℏ<i>)</i> as a probability.",
+    "<i>cos<sup>2</sup>(μ Bt/</i>ℏ<i>)</i>.",
+    "<i>e<sup>−2μ Bt/</sup></i><sup>ℏ</sup>.",
+    "Always one."
+   ]
+  },
+  {
+   "id": "MCQ-22",
+   "page": 8,
+   "prompt": "<p>What is the Bloch-vector precession angular frequency in the stated spin model?</p>",
+   "choices": [
+    "<i>μ B/</i>ℏ.",
+    "<i>2</i>ℏ<i>/(μ B)</i>.",
+    "<i>μ B<sup>2</sup>/</i>ℏ.",
+    "<i>ω<sub>L</sub>=2μ B/</i>ℏ."
+   ]
+  },
+  {
+   "id": "MCQ-23",
+   "page": 8,
+   "prompt": "<p>What does reversing the magnetic field do in the ideal precession model?</p>",
+   "choices": [
+    "It reverses the precession sense but leaves the frequency magnitude unchanged.",
+    "It stops precession.",
+    "It doubles every <i>z</i>-population.",
+    "It makes probabilities complex."
+   ]
+  },
+  {
+   "id": "MCQ-24",
+   "page": 8,
+   "prompt": "<p>Why is spin precession not evidence for a literal rotating charged sphere?</p>",
+   "choices": [
+    "Because the spin has no angular momentum.",
+    "Because magnetic fields do not affect spin.",
+    "It is the geometric evolution of quantum amplitudes and measurement probabilities generated by a two-level Hamiltonian.",
+    "Because all precession probabilities are constant."
+   ]
+  },
+  {
+   "id": "MCQ-25",
+   "page": 9,
+   "prompt": "<p>Which statement best describes the classical limit developed here?</p>",
+   "choices": [
+    "Quantum phases and expectation values reproduce Newtonian motion under localization and smooth-potential conditions.",
+    "Quantum mechanics is discarded when objects are large.",
+    "Every amplitude becomes a classical probability automatically.",
+    "The uncertainty principle becomes mathematically false."
+   ]
+  },
+  {
+   "id": "MCQ-26",
+   "page": 9,
+   "prompt": "<p>For one exact energy eigenstate and a time-independent observable, how does the expectation value depend on time?</p>",
+   "choices": [
+    "It oscillates at <i>E/</i>ℏ even when the observable is time independent.",
+    "It remains constant.",
+    "It decays because the state phase rotates.",
+    "It is defined only when the eigenvalue is zero."
+   ]
+  },
+  {
+   "id": "MCQ-27",
+   "page": 9,
+   "prompt": "<p>Can a stationary state have nonzero momentum?</p>",
+   "choices": [
+    "No; stationarity requires zero momentum.",
+    "Only if the total energy is zero.",
+    "Only during the instant of a momentum measurement.",
+    "Yes."
+   ]
+  },
+  {
+   "id": "MCQ-28",
+   "page": 9,
+   "prompt": "<p>What is the beat angular frequency for <i>E<sub>1</sub>,E<sub>2</sub></i>?</p>",
+   "choices": [
+    "<i>(E<sub>1</sub>+E<sub>2</sub>)/</i>ℏ.",
+    "<i>|E<sub>2</sub>-E<sub>1</sub>|/</i>ℏ.",
+    "<i>E<sub>1</sub>E<sub>2</sub>/</i>ℏ.",
+    "Zero for every superposition of energy eigenstates."
+   ]
+  },
+  {
+   "id": "MCQ-29",
+   "page": 9,
+   "prompt": "<p>A coherent state <i>a|1</i>⟩<i>+b|2</i>⟩ receives an energy offset <i>A</i> only on <i>|2</i>⟩ for time <i>T</i>. What observable change can result?</p>",
+   "choices": [
+    "It is still only a global phase.",
+    "The affected component loses normalization.",
+    "The relative component phase gains <i>e<sup>−iAT/</sup></i><sup>ℏ</sup> and can shift interference.",
+    "The offset automatically destroys coherence."
+   ]
+  },
+  {
+   "id": "MCQ-30",
+   "page": 10,
+   "prompt": "<p>How does a shorter lifetime affect linewidth qualitatively?</p>",
+   "choices": [
+    "It narrows the natural line.",
+    "It leaves lifetime width unchanged.",
+    "It moves the transition frequency to zero without broadening.",
+    "It broadens the line."
+   ]
+  },
+  {
+   "id": "MCQ-31",
+   "page": 10,
+   "prompt": "<p>For the plane wave <i>e<sup>i(</sup></i> <b><i><sup>p</sup></i></b> <i><sup>·</sup></i> <b><i><sup>r</sup></i></b> <i><sup>−Et)/</sup></i><sup>ℏ</sup>, which operator derivatives return momentum and energy?</p>",
+   "choices": [
+    "Momentum from spatial gradient and energy from time derivative.",
+    "The spatial gradient extracts energy and the time derivative extracts momentum.",
+    "Both derivatives return position.",
+    "A plane wave is an eigenfunction of neither generator."
+   ]
+  },
+  {
+   "id": "MCQ-32",
+   "page": 10,
+   "prompt": "<p>What happens to wavelength as momentum increases?</p>",
+   "choices": [
+    "It increases in direct proportion.",
+    "It decreases.",
+    "It remains fixed.",
+    "It becomes imaginary for every increase in momentum."
+   ]
+  },
+  {
+   "id": "MCQ-33",
+   "page": 10,
+   "prompt": "<p>What happens when momentum reverses?</p>",
+   "choices": [
+    "It remains in the original direction.",
+    "Group velocity reverses.",
+    "It becomes exactly <i>c</i>.",
+    "It changes the particle mass instead of velocity."
+   ]
+  },
+  {
+   "id": "MCQ-34",
+   "page": 10,
+   "prompt": "<p>How is localization produced?</p>",
+   "choices": [
+    "By selecting one exact momentum eigenstate.",
+    "By averaging energies without coherent phases.",
+    "By superposing a range of momenta.",
+    "By measuring a global phase."
+   ]
+  },
+  {
+   "id": "MCQ-35",
+   "page": 11,
+   "prompt": "<p>When can the group-velocity description fail?</p>",
+   "choices": [
+    "For a very broad or strongly dispersive packet.",
+    "For every infinitely narrow momentum distribution.",
+    "Only when the packet is an exact stationary energy state.",
+    "Whenever the particle has nonzero mass, regardless of bandwidth."
+   ]
+  },
+  {
+   "id": "MCQ-36",
+   "page": 11,
+   "prompt": "<p>When can a constant potential produce an observable interferometric effect?</p>",
+   "choices": [
+    "It remains unobservable because constant potentials can never create relative phase.",
+    "When applied to only one coherent path or component.",
+    "It accelerates that arm despite zero spatial gradient.",
+    "It removes probability from the affected arm."
+   ]
+  },
+  {
+   "id": "MCQ-37",
+   "page": 11,
+   "prompt": "<p>If the potential decreases, what happens to nonrelativistic momentum?</p>",
+   "choices": [
+    "It decreases.",
+    "It is unchanged.",
+    "It increases.",
+    "It must become imaginary."
+   ]
+  },
+  {
+   "id": "MCQ-38",
+   "page": 11,
+   "prompt": "<p>In a constant classically forbidden region with <i>E&lt;V</i>, the stationary wave number is <i>k=iκ</i>. What spatial behavior follows?</p>",
+   "choices": [
+    "A faster spatial oscillation.",
+    "A uniform nonzero amplitude with no spatial change.",
+    "A delta function at the boundary.",
+    "An exponential evanescent amplitude."
+   ]
+  },
+  {
+   "id": "MCQ-39",
+   "page": 11,
+   "prompt": "<p>How does penetration length change as <i>V-E</i> grows?</p>",
+   "choices": [
+    "It increases.",
+    "It decreases.",
+    "It is unchanged.",
+    "It becomes a negative length."
+   ]
+  },
+  {
+   "id": "MCQ-40",
+   "page": 12,
+   "prompt": "<p>What makes transmission through a finite barrier nonzero?</p>",
+   "choices": [
+    "The particle temporarily borrows the missing energy.",
+    "The finite barrier is mathematically equivalent to zero potential.",
+    "The evanescent tail reaches and matches to a propagating solution on the far side.",
+    "A hidden classical path crosses the forbidden region."
+   ]
+  },
+  {
+   "id": "MCQ-41",
+   "page": 12,
+   "prompt": "<p>Under what localization and smooth-force conditions can <i>-</i> ∇ <i>V(</i>⟨ <b><i>r</i></b> ⟩<i>)</i> approximate the exact Ehrenfest mean force?</p>",
+   "choices": [
+    "When the packet is narrow across a smoothly varying force.",
+    "For every normalized state.",
+    "Only for an extremely broad packet.",
+    "Only for a potential discontinuous within one wavelength."
+   ]
+  },
+  {
+   "id": "MCQ-42",
+   "page": 12,
+   "prompt": "<p>What can decoherence contribute?</p>",
+   "choices": [
+    "It guarantees the packet becomes narrow.",
+    "It violates unitarity of the full system.",
+    "It can suppress interference between robust branches, though it does not by itself guarantee a narrow packet.",
+    "It increases interference between recorded branches."
+   ]
+  },
+  {
+   "id": "MCQ-43",
+   "page": 12,
+   "prompt": "<p>What is the force for a constant potential?</p>",
+   "choices": [
+    "Zero.",
+    "It equals <i>-V<sub>0</sub></i>.",
+    "It is infinite at every point.",
+    "It is purely imaginary."
+   ]
+  },
+  {
+   "id": "MCQ-44",
+   "page": 12,
+   "prompt": "<p>For <i>H=-μ Bσ<sub>z</sub></i>, the <i>+z</i> and <i>-z</i> energies are <i>-μ B</i> and <i>+μ B</i>. What is <i>E<sub>-</sub> - E<sub>+</sub></i>?</p>",
+   "choices": [
+    "<i>μ B</i>.",
+    "<i>2μ B</i>.",
+    "Zero.",
+    "<i>2μ B<sup>2</sup></i>."
+   ]
+  },
+  {
+   "id": "MCQ-45",
+   "page": 13,
+   "prompt": "<p>A coherent spinor in a uniform <i>z</i>-directed field keeps its <i>z</i>-basis populations fixed while the relative <i>+z/-z</i> phase evolves. Which measurements reveal that relative phase?</p>",
+   "choices": [
+    "Repeated measurements in the <i>z</i> basis alone.",
+    "Monitoring only the conserved total norm.",
+    "Transverse spin measurements.",
+    "Measuring the absolute global phase of one component."
+   ]
+  },
+  {
+   "id": "MCQ-46",
+   "page": 13,
+   "prompt": "<p>For <i>P(+x,t)=cos<sup>2</sup>(μ Bt/</i>ℏ<i>)</i>, what is the earliest positive time at which the <i>+x</i> probability vanishes?</p>",
+   "choices": [
+    "<i>π</i>ℏ<i>/(4μ B)</i>.",
+    "<i>π</i>ℏ<i>/(μ B)</i>.",
+    "<i>t=π</i>ℏ<i>/(2μ B)</i>.",
+    "It never vanishes in a closed field."
+   ]
+  },
+  {
+   "id": "MCQ-47",
+   "page": 13,
+   "prompt": "<p>For fixed <i>μ</i>, the precession angular frequency is <i>ω<sub>L</sub>=2μ B/</i>ℏ. What happens to this frequency when <i>B</i> doubles?</p>",
+   "choices": [
+    "It is halved.",
+    "The precession frequency doubles.",
+    "It is quadrupled.",
+    "It remains unchanged."
+   ]
+  },
+  {
+   "id": "MCQ-48",
+   "page": 13,
+   "prompt": "<p>What happens to <i>P(+x,t)</i> under field reversal?</p>",
+   "choices": [
+    "It becomes the complementary probability.",
+    "It becomes complex.",
+    "It is unchanged.",
+    "It freezes at its initial value for every time."
+   ]
+  },
+  {
+   "id": "MCQ-49",
+   "page": 13,
+   "prompt": "<p>What experimental quantity can measure the precession?</p>",
+   "choices": [
+    "Oscillating directional count rates or decay asymmetries.",
+    "A total-particle counter insensitive to spin direction.",
+    "A detector of one isolated global phase.",
+    "A position screen with no spin-dependent preparation or analysis."
+   ]
+  },
+  {
+   "id": "MCQ-50",
+   "page": 14,
+   "prompt": "<p>What phenomenon signals failure of a single classical path?</p>",
+   "choices": [
+    "Wave-packet splitting or interference between separated branches.",
+    "Simple normalization of a localized packet.",
+    "Large mass alone with no branching or interference.",
+    "Motion in a smooth linear potential while the packet remains narrow."
+   ]
+  },
+  {
+   "id": "FRQ-01",
+   "page": 14,
+   "title": "Exact stationary phase",
+   "prompt": "<p>A closed system is prepared in one nondegenerate energy eigenstate of a time-independent Hamiltonian.</p><p><b>(a) (3 points)</b> Relate the eigenvalue to the time phase and, for an exactly resting atom, to <i>Mc<sup>2</sup>=</i>ℏ<i>ω</i>.</p><p><b>(b) (3 points)</b> Solve the one-component Schrödinger equation rather than citing its answer.</p><p><b>(c) (3 points)</b> Prove a time-independent expectation value is fixed and explain why exact <i>p=0</i> is delocalized.</p><p><b>(d) (3 points)</b> Add <i>AI</i> and separate the resulting global phase from any measurable energy difference.</p>"
+  },
+  {
+   "id": "FRQ-02",
+   "page": 14,
+   "title": "Two-energy quantum beat",
+   "prompt": "<p>A prepared state is <i>a|E<sub>1</sub></i>⟩<i>+b|E<sub>2</sub></i>⟩, and an observable has a nonzero off-diagonal matrix element.</p><p><b>(a) (3 points)</b> Normalize the prepared state explicitly as <i>|a|<sup>2</sup>+|b|<sup>2</sup>=1</i>, state the coherence condition, and identify the off-diagonal observable element required for a beat.</p><p><b>(b) (3 points)</b> Expand the full expectation value and display both conjugate cross terms.</p><p><b>(c) (3 points)</b> Extract the beat frequency and prove a common energy offset cancels.</p><p><b>(d) (3 points)</b> Average over an uncontrolled initial relative phase and identify which terms disappear.</p>"
+  },
+  {
+   "id": "FRQ-03",
+   "page": 14,
+   "title": "Finite lifetime and linewidth",
+   "prompt": "<p>An excited atomic level decays radiatively with characteristic lifetime <i>τ</i>.</p><p><b>(a) (3 points)</b> Identify the closed atom-plus-field system and the open excited-atom subsystem.</p><p><b>(b) (3 points)</b> Write a decaying amplitude whose absolute square has lifetime <i>τ</i>.</p><p><b>(c) (3 points)</b> Fourier-analyze its time dependence to obtain the characteristic frequency and energy widths.</p><p><b>(d) (3 points)</b> Take the infinite-lifetime limit and compare lifetime, collision, and inhomogeneous broadening.</p>"
+  },
+  {
+   "id": "FRQ-04",
+   "page": 15,
+   "title": "Energy-origin invariance",
+   "prompt": "<p>Two laboratories use Hamiltonians <i>H</i> and <i>H+AI</i> for the same isolated system.</p><p><b>(a) (3 points)</b> Write both Hamiltonians and identify the identity offset.</p><p><b>(b) (3 points)</b> Factor the two evolution operators exactly.</p><p><b>(c) (3 points)</b> Prove equality of all closed transition probabilities and energy gaps.</p><p><b>(d) (3 points)</b> Apply the offset to only one interferometer arm and derive the measured relative phase.</p>"
+  },
+  {
+   "id": "FRQ-05",
+   "page": 15,
+   "title": "Free-particle phase",
+   "prompt": "<p>A massive particle has definite three-momentum <b><i>p</i></b> in free space.</p><p><b>(a) (3 points)</b> Begin in the rest frame and identify the four-vectors whose contraction is invariant.</p><p><b>(b) (3 points)</b> Lorentz-transform the scalar phase to derive <i>(</i> <b><i>p</i></b> <i>·</i> <b><i>r</i></b> <i>-Et)/</i>ℏ.</p><p><b>(c) (3 points)</b> Extract energy, momentum, wavelength, and the uniform plane-wave density.</p><p><b>(d) (3 points)</b> Explain why constructing a localized packet is an additional momentum superposition, not another boost.</p>"
+  },
+  {
+   "id": "FRQ-06",
+   "page": 15,
+   "title": "Relativistic group velocity",
+   "prompt": "<p>A narrow packet is centered at momentum <i>p<sub>0</sub></i> with relativistic energy <i>E=√(p<sup>2</sup>c<sup>2</sup>+M<sup>2</sup>c<sup>4</sup>)</i>.</p><p><b>(a) (3 points)</b> Write the on-shell relativistic dispersion and define a narrow packet.</p><p><b>(b) (3 points)</b> Expand the phase about <i>p<sub>0</sub></i> and derive the envelope velocity.</p><p><b>(c) (3 points)</b> Show <i>dE/dp=pc<sup>2</sup>/E</i> equals the particle speed and has the correct limits.</p><p><b>(d) (3 points)</b> Contrast this group velocity with phase velocity and signal causality.</p>"
+  },
+  {
+   "id": "FRQ-07",
+   "page": 15,
+   "title": "Wave-packet spreading",
+   "prompt": "<p>A minimum-uncertainty Gaussian has initial position standard deviation <i>σ<sub>0</sub></i>, mean position <i>x<sub>0</sub></i>, and mean momentum <i>p<sub>0</sub></i>.</p><p><b>(a) (3 points)</b> Specify an initial one-dimensional Gaussian width and its momentum spread.</p><p><b>(b) (3 points)</b> Expand the free dispersion through second order and propagate the Gaussian.</p><p><b>(c) (3 points)</b> Derive the time-dependent variance and distinguish center motion from spreading.</p><p><b>(d) (3 points)</b> Change mass and take a linear-dispersion limit as independent checks.</p>"
+  },
+  {
+   "id": "FRQ-08",
+   "page": 15,
+   "title": "Constant potential",
+   "prompt": "<p>A universal constant potential <i>V<sub>0</sub></i> is switched on for duration <i>T</i> in a closed one-particle system.</p><p><b>(a) (3 points)</b> Identify <i>V<sub>0</sub>I</i>, its commutation property, and its zero gradient.</p><p><b>(b) (3 points)</b> Factor the exact evolution during duration <i>T</i>.</p><p><b>(c) (3 points)</b> Show explicitly why force, population, and closed relative phases are unchanged.</p><p><b>(d) (3 points)</b> Apply the potential to one arm only and derive the fringe phase <i>V<sub>0</sub>T/</i>ℏ.</p>"
+  },
+  {
+   "id": "FRQ-09",
+   "page": 16,
+   "title": "Static step and energy conservation",
+   "prompt": "<p>A wave of energy <i>E</i> meets a one-dimensional step from <i>V<sub>1</sub></i> to <i>V<sub>2</sub></i>, first with <i>E&gt;V<sub>2</sub></i>.</p><p><b>(a) (3 points)</b> Write incident, reflected, and transmitted stationary waves with one shared temporal frequency.</p><p><b>(b) (3 points)</b> Use boundary continuity and total-energy conservation to relate their wave numbers.</p><p><b>(c) (3 points)</b> Solve the above-step reflection and transmission flux coefficients for equal masses.</p><p><b>(d) (3 points)</b> Move the step in time and explain how the external source invalidates one-frequency conservation.</p>"
+  },
+  {
+   "id": "FRQ-10",
+   "page": 16,
+   "title": "Finite barrier tunneling",
+   "prompt": "<p>A particle of energy <i>E&lt;V<sub>0</sub></i> meets a rectangular barrier occupying <i>0&lt;x&lt;a</i>, with equal mass and zero exterior potential.</p><p><b>(a) (3 points)</b> Write the complete stationary solution in the incident, barrier, and transmitted regions.</p><p><b>(b) (3 points)</b> For barrier width <i>a</i>, write all four continuity equations for <i>ψ</i> and <i>ψ'</i> at <i>x=0</i> and <i>x=a</i>.</p><p><b>(c) (3 points)</b> State the exact transmission coefficient in terms of <i>a</i> and reduce it to the thick-barrier exponential scale.</p><p><b>(d) (3 points)</b> Take the <i>a→0</i> and <i>a→∞</i> limits, identifying which amplitudes and fluxes survive.</p>"
+  },
+  {
+   "id": "FRQ-11",
+   "page": 16,
+   "title": "Alpha-decay logic",
+   "prompt": "<p>An alpha cluster of energy <i>E</i> is trapped by an external Coulomb barrier between turning points <i>r<sub>1</sub>,r<sub>2</sub></i>.</p><p><b>(a) (3 points)</b> Define turning points, nuclear attempt frequency, and the conserved alpha energy.</p><p><b>(b) (3 points)</b> Derive the WKB action <i>G</i> through the Coulomb-forbidden interval.</p><p><b>(c) (3 points)</b> Combine <i>e<sup>−2G</sup></i> with an illustrative attempt rate to estimate a geological lifetime.</p><p><b>(d) (3 points)</b> Increase the decay energy and explain quantitatively why the lifetime changes exponentially.</p>"
+  },
+  {
+   "id": "FRQ-12",
+   "page": 16,
+   "title": "Exact Ehrenfest equations",
+   "prompt": "<p>A normalized wave packet evolves under <i>H=-</i>ℏ<i><sup>2</sup>∂<sub>x</sub><sup>2</sup>/(2M)+V(x)</i> and vanishes with its needed derivatives at spatial infinity.</p><p><b>(a) (3 points)</b> Write ⟨ <i>x</i>⟩ and ⟨ <i>p</i>⟩ as wavefunction integrals with boundary assumptions.</p><p><b>(b) (3 points)</b> Differentiate both integrals, substitute the Schrödinger equation and its conjugate, and display the integration-by-parts boundary terms that yield both first-moment equations.</p><p><b>(c) (3 points)</b> Obtain the two exact first-moment equations and state exactly what they do not prove.</p><p><b>(d) (3 points)</b> Apply them to a quadratic potential and derive one variance equation absent from Newtonian first moments.</p>"
+  },
+  {
+   "id": "FRQ-13",
+   "page": 17,
+   "title": "Narrow-packet classical limit",
+   "prompt": "<p>A packet is centered at <i>x<sub>c</sub>=</i>⟨ <i>x</i>⟩ with variance <i>σ<sub>x</sub><sup>2</sup></i> in a smooth potential.</p><p><b>(a) (3 points)</b> Define the packet center, variance, and potential smoothness scale.</p><p><b>(b) (3 points)</b> Taylor-expand <i>V'(x)</i> around the center through the leading correction.</p><p><b>(c) (3 points)</b> Derive Newton's equation for the center and state a quantitative small-correction condition.</p><p><b>(d) (3 points)</b> Increase width or split the packet and explain why the single-trajectory description fails.</p>"
+  },
+  {
+   "id": "FRQ-14",
+   "page": 17,
+   "title": "Phase-front deflection",
+   "prompt": "<p>A high-momentum beam of longitudinal momentum <i>p</i> and speed <i>v</i> crosses a strip of width <i>w</i> where <i>V(y)</i> varies slowly.</p><p><b>(a) (3 points)</b> Compute the transit time through a strip of width <i>w</i> at speed <i>v</i>.</p><p><b>(b) (3 points)</b> Derive the accumulated phase <i>-V(y)w/(</i>ℏ <i>v)</i> and its transverse gradient.</p><p><b>(c) (3 points)</b> Convert the wave-number gradient to <i>δθ=-wV'(y)/(pv)</i> and match it to impulse.</p><p><b>(d) (3 points)</b> Shrink the device below a wavelength and identify which approximations fail.</p>"
+  },
+  {
+   "id": "FRQ-15",
+   "page": 17,
+   "title": "Broad split packet",
+   "prompt": "<p>A wave packet encounters a symmetric barrier and separates into reflected and transmitted branches.</p><p><b>(a) (3 points)</b> Write reflected and transmitted branch projectors and conditional probabilities.</p><p><b>(b) (3 points)</b> Express the total mean position in terms of branch weights and conditional means.</p><p><b>(c) (3 points)</b> Explain how the total mean can lie where no detection occurs while Ehrenfest remains valid.</p><p><b>(d) (3 points)</b> Entangle branches with environmental records and derive the condition for suppressed interference.</p>"
+  },
+  {
+   "id": "FRQ-16",
+   "page": 17,
+   "title": "Spin phases in a z field",
+   "prompt": "<p>A <i>+x</i> spin enters a uniform <i>+z</i>-directed field described by <i>H=-μ Bσ<sub>z</sub></i>, with <i>μ B&gt;0</i>.</p><p><b>(a) (3 points)</b> Resolve <i>+x</i> into <i>z</i>-energy states under <i>H=-μ Bσ<sub>z</sub></i>.</p><p><b>(b) (3 points)</b> Evolve both components and derive the signed Bloch azimuth in the standard spinor convention.</p><p><b>(c) (3 points)</b> Calculate <i>+x,+y,-y</i> probabilities and identify the first quarter-cycle direction.</p><p><b>(d) (3 points)</b> Reverse <i>B</i> and state which signals change and which remain even.</p>"
+  },
+  {
+   "id": "FRQ-17",
+   "page": 17,
+   "title": "Transverse return probability",
+   "prompt": "<p>Use the evolved state from a <i>+x</i> preparation to predict a later <i>+x</i> measurement.</p><p><b>(a) (3 points)</b> Identify the two coherent <i>z</i>-basis routes to a <i>+x</i> detector event.</p><p><b>(b) (3 points)</b> Add their amplitudes and obtain the return and complementary probabilities.</p><p><b>(c) (3 points)</b> Relate the probability period to the signed Bloch precession rate.</p><p><b>(d) (3 points)</b> Insert complete and partial dephasing and derive the loss of contrast.</p>"
+  },
+  {
+   "id": "FRQ-18",
+   "page": 18,
+   "title": "Bloch precession",
+   "prompt": "<p>An arbitrary pure state <i>cos(θ/2)|+z</i>⟩<i>+e<sup>iφ</sup><sub>0</sub>sin(θ/2)|-z</i>⟩ evolves under <i>H=-μ Bσ<sub>z</sub></i>.</p><p><b>(a) (3 points)</b> Parameterize the initial spinor by polar angle and azimuth.</p><p><b>(b) (3 points)</b> Evolve its component ratio and derive <i>dφ/dt=-2μ B/</i>ℏ for the declared convention.</p><p><b>(c) (3 points)</b> Describe the latitude trajectory and all conserved quantities.</p><p><b>(d) (3 points)</b> Add relaxation and dephasing separately and predict detector-count envelopes.</p>"
+  },
+  {
+   "id": "FRQ-19",
+   "page": 18,
+   "title": "Uniform field versus gradient",
+   "prompt": "<p>Compare a spin beam in a spatially uniform field <i>B</i> with the same beam in a field gradient, using <i>H=-μ B(z)σ<sub>z</sub></i>.</p><p><b>(a) (3 points)</b> Write the position-dependent spin energies for uniform and nonuniform <i>B(z)</i>.</p><p><b>(b) (3 points)</b> For arbitrary initial <i>C<sub>+</sub>(0),C<sub>-</sub>(0)</i>, derive both component phases and their ratio in a uniform field.</p><p><b>(c) (3 points)</b> Differentiate the nonuniform energies to obtain Stern-Gerlach forces and path entanglement.</p><p><b>(d) (3 points)</b> Specify coherent recombination and spin-echo conditions that can restore a phase signal.</p>"
+  },
+  {
+   "id": "FRQ-20",
+   "page": 18,
+   "title": "Integrated time-evolution audit",
+   "prompt": "<p>A student claims that definite energy localizes a particle, a constant potential accelerates it, and spin precession occurs at <i>μ B/</i>ℏ.</p><p><b>(a) (3 points)</b> Diagnose the exact-rest localization, constant-potential force, and precession-frequency claims separately.</p><p><b>(b) (3 points)</b> Replace each claim with its correct amplitude or expectation-value equation.</p><p><b>(c) (3 points)</b> Derive explicit measurable predictions for packet translation, a one-arm constant-potential phase, and signed spin precession.</p><p><b>(d) (3 points)</b> Add finite localization, dephasing, and a potential gradient and state how all three ideal results change.</p>"
+  }
+ ]
+});

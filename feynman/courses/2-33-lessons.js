@@ -1,0 +1,396 @@
+Feynman.add('2-33', 'lessons', [
+ {
+  "id": "1",
+  "title": "Reflection and refraction of light",
+  "page": 3,
+  "groups": [
+   {
+    "body": "<p>What universal geometric and polarization-dependent facts describe a monochromatic wave meeting a sharp planar interface?</p>"
+   },
+   {
+    "body": "<p>Take two homogeneous, isotropic, nonmagnetic media with a stationary planar interface, refractive indexes <i>n<sub>1</sub></i> and <i>n<sub>2</sub></i>, and no deliberately added surface sheet. Angles are measured from the surface normal. The plane of incidence contains the incident wave vector and the normal. <i>s</i> polarization has electric field perpendicular to that plane; <i>p</i> polarization lies within it. The interface transition is much thinner than a wavelength.</p><span class=\"fl-display\">\\theta _r=\\theta _i,\\quad n_1\\sin \\theta _i=n_2\\sin \\theta _t,\\quad R_s=|r_s|^2,\\quad R_p=|r_p|^2</span>",
+    "heading": "Building the model"
+   },
+   {
+    "body": "<p>Time-translation invariance of a stationary interface preserves frequency. Translation invariance parallel to the surface preserves tangential phase, hence tangential wave number. The reflected wave has the incident wave-number magnitude in medium one and the opposite normal component, yielding equal angles. Equating transmitted tangential wave number gives Snell's law for real lossless indexes. Boundary matching then sets amplitudes separately for <i>s</i> and <i>p</i> polarizations. Any input polarization is a linear combination of those two independent cases.</p>",
+    "heading": "Derivation"
+   },
+   {
+    "body": "<p>Reflection amplitude is an interface property, not a bulk property of either material alone. It depends on both wave impedances, incidence angle, polarization, and the microscopic or layered transition profile. A coating can change reflection without changing either distant bulk index, while a sufficiently gradual index variation can suppress reflection.</p>",
+    "heading": "Physical interpretation"
+   },
+   {
+    "body": "<p>At normal incidence the two polarizations become physically equivalent and <i>R=[(n<sub>1</sub>-n<sub>2</sub>)/(n<sub>1</sub>+n<sub>2</sub>)]<sup>2</sup></i> for real nonmagnetic media. If the media are identical, reflection vanishes. Reversing the interface direction changes amplitude phases but reciprocal lossless power relations remain consistent.</p>",
+    "heading": "Independent checks"
+   },
+   {
+    "body": "<p>The simple Fresnel interface assumes planarity, homogeneity, linearity, and an abrupt transition. Roughness, thin films, gratings, anisotropy, nonlinearity, motion, or spatially graded index require additional waves or phase matching.</p>",
+    "heading": "Domain of validity"
+   },
+   {
+    "body": "<p>Refractive index belongs to a bulk propagation law, whereas reflection depends on how two bulk media are joined and can be engineered with an intermediate layer.</p>",
+    "heading": "Common mistake",
+    "kind": "alert"
+   },
+   {
+    "body": "<p>These laws organize lenses, windows, coatings, remote sensing, fiber optics, microscopy, polarization optics, and radar returns.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/2-33T-05-14.webp\" alt=\"Reflection Refraction · phase matching fixes directions; boundary conditions fix amplitudes\"></button><figcaption>Incident, reflected, and transmitted wave vectors define angles and polarization bases.</figcaption></figure>",
+    "heading": "Applications"
+   }
+  ]
+ },
+ {
+  "id": "2",
+  "title": "Waves in dense materials",
+  "page": 5,
+  "groups": [
+   {
+    "body": "<p>How does the plane-wave phasor turn Maxwell's differential equations into algebra and reveal what phase must match along an interface?</p>"
+   },
+   {
+    "body": "<p>Represent fields by phasors proportional to <i>e<sup>i(</sup></i> <b><i><sup>k</sup></i></b> <i><sup>·</sup></i> <b><i><sup>r</sup></i></b> <i><sup>−ω t)</sup></i>. Then <i>∂/∂ t</i> becomes <i>-iω</i> and ∇ becomes <i>i</i> <b><i>k</i></b>. In an isotropic nonmagnetic medium, <i>k=ñω/c</i>, possibly complex. Maxwell-Faraday gives <b><i>B</i></b> <i>=</i> <b><i>k</i></b> <i>×</i> <b><i>E</i></b> <i>/ω</i>, and a source-free transverse wave has <b><i>k</i></b> <i>·</i> <b><i>D</i></b> <i>=0</i>.</p><span class=\"fl-display\">\\nabla \\longrightarrow i\\mathbf k,\\quad\\frac{\\partial }{\\partial t}\\longrightarrow-i\\omega ,\\quad\\mathbf B=\\frac{\\mathbf k\\times\\mathbf E}{\\omega },\\quad\\mathbf k_{\\parallel i}=\\mathbf k_{\\parallel r}=\\mathbf k_{\\parallel t}</span>",
+    "heading": "Building the model"
+   },
+   {
+    "body": "<p>Differentiate the exponential to replace every spatial derivative with a component of <i>i</i> <b><i>k</i></b>. Faraday's equation <i>i</i> <b><i>k</i></b> <i>×</i> <b><i>E</i></b> <i>=iω</i> <b><i>B</i></b> gives the magnetic field and its direction. At a planar stationary boundary, incident, reflected, and transmitted fields must satisfy one equality at every time and every point along the surface. Distinct temporal frequencies or distinct tangential spatial frequencies could not cancel everywhere, so all frequencies and tangential wave-vector components match. The normal components are then fixed by each medium's dispersion relation and by selecting waves that leave the interface or decay away from it.</p>",
+    "heading": "Derivation"
+   },
+   {
+    "body": "<p>Phase matching is the deeper statement behind equal reflection angle and Snell's law. It survives complex refractive indexes, where a complex normal wave number is more useful than a geometrical transmitted angle. The wave vector controls phase; in lossy or anisotropic media it need not point in the same direction as energy flow.</p>",
+    "heading": "Physical interpretation"
+   },
+   {
+    "body": "<p>The cross product makes <b><i>E</i></b>, <b><i>B</i></b>, and <b><i>k</i></b> mutually oriented for an isotropic transverse wave. Reflected normal wave number changes sign; its tangential component does not. In a passive half-space, the selected transmitted normal component gives decay rather than exponential growth.</p>",
+    "heading": "Independent checks"
+   },
+   {
+    "body": "<p>Anisotropic media require the dielectric tensor, may have <b><i>D</i></b> rather than <b><i>E</i></b> transverse, and can support multiple transmitted modes. A periodically patterned surface conserves tangential wave number only modulo a reciprocal-lattice vector.</p>",
+    "heading": "Domain of validity"
+   },
+   {
+    "body": "<p>Snell's law is not an independent ray rule imposed on Maxwell theory; it follows from phase continuity along a translationally invariant interface.</p>",
+    "heading": "Common mistake",
+    "kind": "alert"
+   },
+   {
+    "body": "<p>The phasor method handles reflection, diffraction, waveguides, multilayers, evanescent fields, and anisotropic optics.</p>",
+    "heading": "Applications"
+   }
+  ]
+ },
+ {
+  "id": "3",
+  "title": "The boundary conditions",
+  "page": 7,
+  "groups": [
+   {
+    "body": "<p>Which field components can jump at an interface, and how do Maxwell's integral or differential equations determine the jumps?</p>"
+   },
+   {
+    "body": "<p>Let <b><i>n</i></b> point from medium one into medium two. The most general macroscopic boundary can carry free surface charge <i>σ<sub>f</sub></i> and free surface current <b><i>K</i></b><i><sub>f</sub></i>. Apply shrinking loops and pillboxes, or integrate the differential equations through a thin transition layer. For the ordinary dielectric interface used later, set both free surface sources to zero.</p><span class=\"fl-display\">\\mathbf n\\times(\\mathbf E_2-\\mathbf E_1)=\\mathbf 0,\\quad\\mathbf n\\times(\\mathbf H_2-\\mathbf H_1)=\\mathbf K_f,\\quad\\mathbf n\\cdot (\\mathbf D_2-\\mathbf D_1)=\\sigma _f,\\quad\\mathbf n\\cdot (\\mathbf B_2-\\mathbf B_1)=0</span>",
+    "heading": "Building the model"
+   },
+   {
+    "body": "<p>A narrow loop crossing the interface has vanishing magnetic-flux area, so Faraday's law makes tangential <b><i>E</i></b> continuous. Ampere-Maxwell law gives the tangential <b><i>H</i></b> jump from a surface current. A pillbox gives the normal <b><i>D</i></b> jump from free surface charge, while absence of magnetic monopoles makes normal <b><i>B</i></b> continuous. In nonmagnetic media with equal permeability and no sheet current, tangential <b><i>B</i></b> is also continuous, matching the special result emphasized in the lecture. A rapid-transition derivation reaches the same conclusions by balancing the largest normal derivatives.</p>",
+    "heading": "Derivation"
+   },
+   {
+    "body": "<p>Boundary conditions do not say every component is continuous. Normal <i>E</i> can jump because polarization bound charge changes, while tangential <i>E</i> remains continuous. Similarly, it is <i>H</i> whose tangential jump is controlled by free sheet current and <i>B</i> whose normal component is always continuous.</p>",
+    "heading": "Physical interpretation"
+   },
+   {
+    "body": "<p>Units of <i>σ<sub>f</sub></i> match a jump in <i>D<sub>n</sub></i>; units of <b><i>K</i></b><i><sub>f</sub></i> match a jump in tangential <i>H</i>. If the two media and all fields are identical, every jump vanishes. Reversing <b><i>n</i></b> reverses both sides of each oriented jump law.</p>",
+    "heading": "Independent checks"
+   },
+   {
+    "body": "<p>Surface polarization, magnetization sheets, conducting films, metasurfaces, or spatial dispersion can add effective sheet sources and generalized boundary conditions. Singular microscopic fields require a stated macroscopic averaging convention.</p>",
+    "heading": "Domain of validity"
+   },
+   {
+    "body": "<p>Tangential <i>B</i> is not universally continuous; that special conclusion assumes no free surface current and equal magnetic permeability.</p>",
+    "heading": "Common mistake",
+    "kind": "alert"
+   },
+   {
+    "body": "<p>These conditions determine reflection, transmission, capacitor fields, magnetic interfaces, antenna sheets, and numerical domain matching.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/2-33T-08-16.webp\" alt=\"Boundary Conditions · medium 1 medium 2 tangential E and H and normal D and B obey interface jump laws\"></button><figcaption>Shrinking loops and pillboxes determine which electromagnetic components can jump.</figcaption></figure>",
+    "heading": "Applications"
+   }
+  ]
+ },
+ {
+  "id": "4",
+  "title": "The reflected and transmitted waves",
+  "page": 8,
+  "groups": [
+   {
+    "body": "<p>How do phase matching and field continuity determine Fresnel amplitudes and the corresponding power fractions?</p>"
+   },
+   {
+    "body": "<p>Use nonmagnetic lossless media first. Choose a common <i>s</i>-unit vector perpendicular to the incidence plane and define each <i>p</i>-unit vector by <b><i>e</i></b><i><sub>p</sub>=</i> <b><i>e</i></b><i><sub>s</sub>×</i> <b><i>k</i></b> <i>̂</i>. With this oriented basis, the familiar <i>p</i>-amplitude sign at normal incidence differs from the <i>s</i>-amplitude sign because the reflected <i>p</i>-basis vector itself reverses. Measurable reflectance is unaffected.</p><span class=\"fl-display\">r_s=\\frac{n_1\\cos \\theta _i-n_2\\cos \\theta _t}{n_1\\cos \\theta _i+n_2\\cos \\theta _t},\\quad r_p=\\frac{n_2\\cos \\theta _i-n_1\\cos \\theta _t}{n_2\\cos \\theta _i+n_1\\cos \\theta _t},\\quad T_q=\\frac{n_2\\cos \\theta _t}{n_1\\cos \\theta _i}|t_q|^2</span>",
+    "heading": "Building the model"
+   },
+   {
+    "body": "<p>For <i>s</i> polarization, continuity of tangential <i>E</i> gives <i>1+r<sub>s</sub>=t<sub>s</sub></i>; continuity of tangential <i>H</i> gives the second equation with optical admittances proportional to <i>ncosθ</i>. Solving yields <i>r<sub>s</sub></i> and <i>t<sub>s</sub>=2n<sub>1</sub>cosθ<sub>i</sub>/(n<sub>1</sub>cosθ<sub>i</sub>+n<sub>2</sub>cosθ<sub>t</sub>)</i>. Repeating with the <i>p</i>-basis gives the stated <i>r<sub>p</sub></i> and <i>t<sub>p</sub>=2n<sub>1</sub>cosθ<sub>i</sub>/(n<sub>2</sub>cosθ<sub>i</sub>+n<sub>1</sub>cosθ<sub>t</sub>)</i>. Power is the normal Poynting flux, so transmitted power needs the ratio <i>n<sub>2</sub>cosθ<sub>t</sub>/(n<sub>1</sub>cosθ<sub>i</sub>)</i>, not merely <i>|t|<sup>2</sup></i>.</p>",
+    "heading": "Derivation"
+   },
+   {
+    "body": "<p>A negative amplitude is a phase reversal relative to the declared basis, not a negative intensity. At the Brewster angle, <i>r<sub>p</sub>=0</i> and reflected light lacks <i>p</i> polarization; for nonmagnetic lossless media, <i>tanθ<sub>B</sub>=n<sub>2</sub>/n<sub>1</sub></i>. No analogous zero generally exists for <i>s</i> polarization.</p>",
+    "heading": "Physical interpretation"
+   },
+   {
+    "body": "<p>For a lossless interface, <i>R<sub>q</sub>+T<sub>q</sub>=1</i>. At normal incidence, both physical polarizations have <i>R=[(n<sub>1</sub>-n<sub>2</sub>)/(n<sub>1</sub>+n<sub>2</sub>)]<sup>2</sup></i>. If <i>n<sub>1</sub>=n<sub>2</sub></i>, both reflection amplitudes vanish. The reflected and transmitted frequencies equal the incident frequency.</p>",
+    "heading": "Independent checks"
+   },
+   {
+    "body": "<p>For absorbing media, indexes, angles, amplitudes, and admittances can be complex; use the real normal Poynting flux rather than the simple real-index <i>T</i> factor. Layered structures require multiple-reflection interference.</p>",
+    "heading": "Domain of validity"
+   },
+   {
+    "body": "<p>Transmittance is not generally <i>|t|<sup>2</sup></i> because equal electric-field amplitude can carry different normal power in media with different admittance and propagation angle.</p>",
+    "heading": "Common mistake",
+    "kind": "alert"
+   },
+   {
+    "body": "<p>Fresnel coefficients predict glare, polarization by reflection, Brewster windows, antireflection strategies, and interface energy budgets.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/2-33T-10-12.webp\" alt=\"Fresnel Amplitudes · phase matching fixes directions; boundary conditions fix amplitudes\"></button><figcaption>Separate s and p boundary systems produce distinct Fresnel amplitude coefficients.</figcaption></figure><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/2-33T-10-13.webp\" alt=\"Energy Flux · phase matching fixes directions; boundary conditions fix amplitudes\"></button><figcaption>Electric amplitude ratios require admittance and angle factors to become power fractions.</figcaption></figure>",
+    "heading": "Applications"
+   }
+  ]
+ },
+ {
+  "id": "5",
+  "title": "Reflection from metals",
+  "page": 10,
+  "groups": [
+   {
+    "body": "<p>Why do strongly absorbing conductors often reflect most incident light before much of it can enter?</p>"
+   },
+   {
+    "body": "<p>At normal incidence from a transparent medium of real index <i>n<sub>1</sub></i> into a passive metal with <i>ñ<sub>2</sub>=n+iκ</i>, use the same boundary solution but take the modulus squared. The transmitted field decays within the metal. A large extinction coefficient usually creates a large optical-impedance mismatch.</p><span class=\"fl-display\">r=\\frac{n_1-\\widetilde n_2}{n_1+\\widetilde n_2},\\quad R=|r|^2=\\frac{(n_1-n)^2+\\kappa^2}{(n_1+n)^2+\\kappa^2},\\quad A=1-R</span>",
+    "heading": "Building the model"
+   },
+   {
+    "body": "<p>Substitute the complex index into the normal-incidence amplitude coefficient. Multiplying numerator and denominator by the complex conjugate gives the real reflectance formula. If the index is nearly pure imaginary and its magnitude is large, numerator and denominator have nearly equal modulus and <i>R</i> approaches one. The fraction that enters is attenuated and ultimately dissipated in a thick metal, so for a semi-infinite opaque sample the energy balance is <i>A=1-R</i>. Strong microscopic loss can therefore coexist with small total absorbed fraction because little field crosses the surface.</p>",
+    "heading": "Derivation"
+   },
+   {
+    "body": "<p>Shininess is a boundary-and-bulk combination: free carriers produce a complex bulk response, and the mismatch produces surface reflection. Strong absorption does not logically require high reflection in every engineered structure; matching layers, thin films, or resonant critical coupling can deliver energy into a lossy region.</p>",
+    "heading": "Physical interpretation"
+   },
+   {
+    "body": "<p>Reflectance lies between zero and one for a passive semi-infinite interface. Setting <i>κ=0</i> returns the dielectric normal-incidence result. For <i>κ</i> much larger than both real indexes, <i>R</i> tends to one. The complex amplitude phase still affects interference even when only <i>R</i> is measured.</p>",
+    "heading": "Independent checks"
+   },
+   {
+    "body": "<p>Real metals have interband response, roughness, oxide layers, finite thickness, and frequency-dependent permeability. For a thin film, transmitted power is nonzero and <i>A</i> is not simply <i>1-R</i>.</p>",
+    "heading": "Domain of validity"
+   },
+   {
+    "body": "<p>A material can be intrinsically lossy yet absorb little incident power when impedance mismatch reflects the wave before it penetrates.</p>",
+    "heading": "Common mistake",
+    "kind": "alert"
+   },
+   {
+    "body": "<p>Complex Fresnel reflection explains metallic color, mirrors, absorbing dyes, optical coatings, plasmonic interfaces, and emissivity trends.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/2-33T-12-15.webp\" alt=\"Metal Reflection · phase + attenuation · a complex index advances phase while its imaginary part attenuates amplitude\"></button><figcaption>A complex metal index combines surface mismatch with rapid bulk attenuation.</figcaption></figure>",
+    "heading": "Applications"
+   }
+  ]
+ },
+ {
+  "id": "6",
+  "title": "Total internal reflection",
+  "page": 12,
+  "groups": [
+   {
+    "body": "<p>What replaces the propagating transmitted wave above the critical angle, and how can energy cross a sufficiently thin gap?</p>"
+   },
+   {
+    "body": "<p>Let real <i>n<sub>1</sub>&gt;n<sub>2</sub></i> and incidence from medium one. The tangential wave number remains <i>k<sub>∥</sub> =n<sub>1</sub>(ω/c)sinθ<sub>i</sub></i>. When <i>sinθ<sub>i</sub>&gt;n<sub>2</sub>/n<sub>1</sub></i>, the transmitted normal wave number is imaginary. Choose the sign that decays into medium two. Assume lossless media for ideal total internal reflection.</p><span class=\"fl-display\">\\sin \\theta _c=\\frac{n_2}{n_1},\\quad k_{2\\perp}=i\\kappa_e,\\quad\\kappa_e=\\frac\\omega  c\\sqrt{n_1^2\\sin ^2\\theta _i-n_2^2},\\quad E_t\\sim e^{-\\kappa_e z}</span>",
+    "heading": "Building the model"
+   },
+   {
+    "body": "<p>Phase matching fixes <i>k<sub>∥</sub></i>. The dispersion relation gives <i>k<sub>2 ⊥</sub> <sup>2</sup>=(n<sub>2</sub>ω/c)<sup>2</sup>-k<sub>∥</sub> <sup>2</sup></i>, which becomes negative above the critical angle. The passive root makes an evanescent field that decays over <i>1/κ<sub>e</sub></i>. For a single lossless interface, it carries no time-averaged power normal to the surface, so <i>|r<sub>s</sub>|=|r<sub>p</sub>|=1</i>, but the reflection coefficients have polarization-dependent phases. If a second high-index body enters the evanescent tail, boundary matching across the finite gap produces a transmitted wave: frustrated total internal reflection.</p>",
+    "heading": "Derivation"
+   },
+   {
+    "body": "<p>Total refers to far-field power reflection, not to absence of field outside. The evanescent field stores and transports energy parallel to the interface and can interact with nearby matter. Its penetration grows near the critical angle and shrinks for larger incidence angle.</p>",
+    "heading": "Physical interpretation"
+   },
+   {
+    "body": "<p>At the critical angle <i>κ<sub>e</sub></i> tends to zero and the penetration length grows. Above critical angle the reflection magnitude is one in the ideal lossless case. Bringing a second prism far away restores total reflection; reducing the gap to a few decay lengths permits tunneling-like transfer.</p>",
+    "heading": "Independent checks"
+   },
+   {
+    "body": "<p>Absorption, roughness, curvature, finite beams, and nearby bodies make reflection less than unity. Beam shifts and phase effects require more than a single plane-wave ray picture.</p>",
+    "heading": "Domain of validity"
+   },
+   {
+    "body": "<p>Total internal reflection does not set the external field to zero; it replaces a propagating transmitted wave with an evanescent one.</p>",
+    "heading": "Common mistake",
+    "kind": "alert"
+   },
+   {
+    "body": "<p>Evanescent coupling powers prisms, fiber confinement, near-field microscopy, attenuated-total-reflection spectroscopy, and optical tunneling devices.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/2-33T-13-15.webp\" alt=\"Total Internal Reflection · evanescent field · phase matching fixes directions; boundary conditions fix amplitudes\"></button><figcaption>Above critical angle the second-medium wave is evanescent and can couple across a narrow gap.</figcaption></figure>",
+    "heading": "Applications"
+   }
+  ]
+ },
+ {
+  "id": "examples",
+  "title": "Worked examples and concept checks",
+  "page": 14,
+  "groups": [
+   {
+    "body": "<p><b>Problem.</b> Derive refraction for a stationary flat interface.</p><p><b>Plan.</b> Equate frequency and tangential wave number.</p><p><b>Solution.</b> <i>k<sub>1</sub>sinθ<sub>i</sub>=k<sub>2</sub>sinθ<sub>t</sub></i>, so <i>n<sub>1</sub>sinθ<sub>i</sub>=n<sub>2</sub>sinθ<sub>t</sub></i>.</p><p><b>Interpretation.</b> Translation symmetry along the surface determines the law.</p><p><b>Verification.</b> Frequency cancels because it is common.</p><p><b>Extension.</b> Use complex normal wave number for an absorbing second medium.</p>",
+    "heading": "Worked Example 1 - Snell from phase matching",
+    "kind": "example"
+   },
+   {
+    "body": "<p><b>Problem.</b> Find the reflected normal wave-number component.</p><p><b>Plan.</b> Keep tangential phase and the medium-one dispersion relation.</p><p><b>Solution.</b> <i>k <sub>∥ r</sub>=k <sub>∥ i</sub></i> and <i>k <sub>⊥ r</sub>=-k <sub>⊥ i</sub></i>, hence <i>θ<sub>r</sub>=θ<sub>i</sub></i>.</p><p><b>Interpretation.</b> The sign selects an outgoing rather than a second incoming wave.</p><p><b>Verification.</b> Both wave vectors have equal magnitude.</p><p><b>Extension.</b> Reverse the chosen surface normal.</p>",
+    "heading": "Worked Example 2 - Reflection angle",
+    "kind": "example"
+   },
+   {
+    "body": "<p><b>Problem.</b> Find <b><i>B</i></b> from a known <b><i>E</i></b> and <b><i>k</i></b>.</p><p><b>Plan.</b> Apply Maxwell-Faraday in phasor form.</p><p><b>Solution.</b> <b><i>B</i></b> <i>=</i> <b><i>k</i></b> <i>×</i> <b><i>E</i></b> <i>/ω</i>.</p><p><b>Interpretation.</b> The cross product fixes direction and relative amplitude.</p><p><b>Verification.</b> <b><i>B</i></b> is perpendicular to both <b><i>k</i></b> and <b><i>E</i></b>.</p><p><b>Extension.</b> Explain what changes in an anisotropic mode.</p>",
+    "heading": "Worked Example 3 - Magnetic field of a plane wave",
+    "kind": "example"
+   },
+   {
+    "body": "<p><b>Problem.</b> Light goes from <i>n<sub>1</sub>=1</i> to <i>n<sub>2</sub>=1.5</i>.</p><p><b>Plan.</b> Use the real normal-incidence formula.</p><p><b>Solution.</b> <i>R=[(1-1.5)/(1+1.5)]<sup>2</sup>=0.04</i>.</p><p><b>Interpretation.</b> About four percent of normal incident power reflects at one bare air-glass surface.</p><p><b>Verification.</b> The result lies between zero and one.</p><p><b>Extension.</b> Estimate two-surface loss without interference.</p>",
+    "heading": "Worked Example 4 - Normal-incidence reflectance",
+    "kind": "example"
+   },
+   {
+    "body": "<p><b>Problem.</b> A lossless interface has known <i>t<sub>s</sub></i>. Find transmitted power.</p><p><b>Plan.</b> Compare normal Poynting fluxes.</p><p><b>Solution.</b> <i>T<sub>s</sub>=[n<sub>2</sub>cosθ<sub>t</sub>/(n<sub>1</sub>cosθ<sub>i</sub>)]|t<sub>s</sub>|<sup>2</sup></i>.</p><p><b>Interpretation.</b> Amplitude squared alone misses admittance and projection.</p><p><b>Verification.</b> Together with <i>R<sub>s</sub></i>, the result must sum to one.</p><p><b>Extension.</b> State the modification for complex admittance.</p>",
+    "heading": "Worked Example 5 - Power transmission factor",
+    "kind": "example"
+   },
+   {
+    "body": "<p><b>Problem.</b> Find the angle where <i>p</i>-reflection vanishes.</p><p><b>Plan.</b> Set the numerator of <i>r<sub>p</sub></i> to zero and combine with Snell's law.</p><p><b>Solution.</b> For lossless nonmagnetic media, <i>tanθ<sub>B</sub>=n<sub>2</sub>/n<sub>1</sub></i>, and <i>θ<sub>B</sub>+θ<sub>t</sub>=90<sup>°</sup></i>.</p><p><b>Interpretation.</b> The reflected beam is purely <i>s</i>-polarized when both input components are present.</p><p><b>Verification.</b> No analogous generic zero occurs for <i>s</i>.</p><p><b>Extension.</b> Explain why absorption spoils an exact zero.</p>",
+    "heading": "Worked Example 6 - Brewster angle",
+    "kind": "example"
+   },
+   {
+    "body": "<p><b>Problem.</b> No free surface charge is present, but polarization normal to an interface changes.</p><p><b>Plan.</b> Use continuity of <i>D<sub>n</sub></i>, not <i>E<sub>n</sub></i>.</p><p><b>Solution.</b> <i>ε<sub>0</sub>E<sub>2n</sub>+P<sub>2n</sub>=ε<sub>0</sub>E<sub>1n</sub>+P<sub>1n</sub></i>, so <i>E<sub>n</sub></i> generally jumps.</p><p><b>Interpretation.</b> Bound surface charge accounts for the electric-field discontinuity.</p><p><b>Verification.</b> If polarization is identical, <i>E<sub>n</sub></i> is continuous.</p><p><b>Extension.</b> Add a free sheet charge.</p>",
+    "heading": "Worked Example 7 - Surface-charge field jump",
+    "kind": "example"
+   },
+   {
+    "body": "<p><b>Problem.</b> A metal has <i>ñ<sub>2</sub>=0.5+4i</i> and air has <i>n<sub>1</sub>=1</i>.</p><p><b>Plan.</b> Use the normal-incidence modulus formula.</p><p><b>Solution.</b> <i>R=[(1-0.5)<sup>2</sup>+16]/[(1+0.5)<sup>2</sup>+16]</i>, which is about <i>0.89</i>.</p><p><b>Interpretation.</b> Large extinction produces strong reflection but not perfect reflection.</p><p><b>Verification.</b> The remaining fraction enters and is absorbed in a thick sample.</p><p><b>Extension.</b> Increase <i>κ</i> and predict the limit.</p>",
+    "heading": "Worked Example 8 - Metal reflectance",
+    "kind": "example"
+   },
+   {
+    "body": "<p><b>Problem.</b> Light goes from <i>n<sub>1</sub>=1.50</i> to <i>n<sub>2</sub>=1.00</i>.</p><p><b>Plan.</b> Set the transmitted angle to ninety degrees.</p><p><b>Solution.</b> <i>sinθ<sub>c</sub>=2/3</i>, so <i>θ<sub>c</sub></i> is about <i>41.8<sup>°</sup></i>.</p><p><b>Interpretation.</b> Larger angles create an evanescent second-medium field.</p><p><b>Verification.</b> Critical angle exists only from higher to lower real index.</p><p><b>Extension.</b> Repeat for water to air.</p>",
+    "heading": "Worked Example 9 - Critical angle",
+    "kind": "example"
+   },
+   {
+    "body": "<p><b>Problem.</b> Find decay length above critical angle.</p><p><b>Plan.</b> Use the imaginary normal wave number.</p><p><b>Solution.</b> <i>ℓ=1/κ<sub>e</sub>=c/[ω√(n<sub>1</sub><sup>2</sup>sin<sup>2</sup>θ<sub>i</sub>-n<sub>2</sub><sup>2</sup>)]</i>.</p><p><b>Interpretation.</b> Penetration is finite even though normal transmitted power vanishes.</p><p><b>Verification.</b> The length grows near the critical angle.</p><p><b>Extension.</b> Compare <i>s</i> and <i>p</i> field amplitudes.</p>",
+    "heading": "Worked Example 10 - Evanescent penetration",
+    "kind": "example"
+   },
+   {
+    "body": "<p><b>Problem.</b> A second high-index prism is separated by gap <i>d</i>.</p><p><b>Plan.</b> Compare gap width with evanescent decay length.</p><p><b>Solution.</b> The field at the second prism scales roughly as <i>e<sup>−κ</sup><sub>e</sub> <sup>d</sup></i>, so transmitted power becomes appreciable for gaps of a few decay lengths or less.</p><p><b>Interpretation.</b> Near-field coupling converts the tail into a propagating wave.</p><p><b>Verification.</b> Transmission vanishes exponentially as the gap becomes large.</p><p><b>Extension.</b> Relate the effect to quantum tunneling mathematically.</p>",
+    "heading": "Worked Example 11 - Frustrated total reflection",
+    "kind": "example"
+   },
+   {
+    "body": "<p><b>Problem.</b> A reflection coefficient is <i>r=-0.2</i>.</p><p><b>Plan.</b> Separate complex amplitude from power.</p><p><b>Solution.</b> The reflected field has a phase reversal and <i>R=|r|<sup>2</sup>=0.04</i>.</p><p><b>Interpretation.</b> Negative field amplitude never means negative power.</p><p><b>Verification.</b> Reflectance is nonnegative.</p><p><b>Extension.</b> Replace <i>r</i> by <i>0.2i</i> and compare power and phase.</p>",
+    "heading": "Worked Example 12 - Amplitude phase versus intensity",
+    "kind": "example"
+   },
+   {
+    "body": "<p><b>Question.</b> What is conserved parallel to a uniform interface?</p>",
+    "heading": "Concept Check 1",
+    "kind": "check",
+    "answer": "<p><b>Answer.</b> Frequency and tangential wave vector are shared by incident, reflected, and transmitted waves.</p>"
+   },
+   {
+    "body": "<p><b>Question.</b> Are all field components continuous?</p>",
+    "heading": "Concept Check 2",
+    "kind": "check",
+    "answer": "<p><b>Answer.</b> No. With no free sheets, tangential <i>E</i> and <i>H</i>, normal <i>D</i>, and normal <i>B</i> obey the continuity laws.</p>"
+   },
+   {
+    "body": "<p><b>Question.</b> Why is <i>T≠|t|<sup>2</sup></i> in general?</p>",
+    "heading": "Concept Check 3",
+    "kind": "check",
+    "answer": "<p><b>Answer.</b> Transmitted normal power also depends on wave admittance and the cosine projection of propagation.</p>"
+   },
+   {
+    "body": "<p><b>Question.</b> What does a negative Fresnel amplitude mean?</p>",
+    "heading": "Concept Check 4",
+    "kind": "check",
+    "answer": "<p><b>Answer.</b> It means a phase reversal relative to the declared polarization basis, not negative intensity.</p>"
+   },
+   {
+    "body": "<p><b>Question.</b> Why can a highly absorbing metal reflect strongly?</p>",
+    "heading": "Concept Check 5",
+    "kind": "check",
+    "answer": "<p><b>Answer.</b> Its complex response creates a large impedance mismatch, so little field enters to be dissipated.</p>"
+   },
+   {
+    "body": "<p><b>Question.</b> Is the field zero outside a totally reflecting interface?</p>",
+    "heading": "Concept Check 6",
+    "kind": "check",
+    "answer": "<p><b>Answer.</b> No. A decaying evanescent field exists and can couple to nearby matter.</p>"
+   },
+   {
+    "body": "<p><b>Question.</b> What makes reflection a surface property?</p>",
+    "heading": "Concept Check 7",
+    "kind": "check",
+    "answer": "<p><b>Answer.</b> Layers, roughness, and transition profile affect matching even when the distant bulk indexes are unchanged.</p>"
+   }
+  ]
+ },
+ {
+  "id": "review",
+  "title": "Review and reference",
+  "page": 24,
+  "groups": [
+   {
+    "body": "<p>Reflection is not determined by one bulk index alone; the entire interface profile matters. A stationary flat surface conserves frequency and tangential, not normal, wave vector. Maxwell conditions do not make every field component continuous. Tangential <i>B</i> continuity is a special nonmagnetic result, while the general law concerns <i>H</i>. Fresnel amplitudes are signed or complex field ratios, and their phases must not be mistaken for negative power. Transmittance needs a normal-flux factor. Strong intrinsic loss can produce high reflection and low delivered absorption. Total internal reflection leaves a nonzero evanescent field, and a nearby body can frustrate the reflection.</p>",
+    "heading": "Common mistake",
+    "kind": "alert"
+   },
+   {
+    "body": "<p>A stationary uniform interface enforces common frequency and tangential wave vector, yielding equal reflection angle and Snell's law for real indexes. Plane-wave Maxwell equations give <b><i>B</i></b> <i>=</i> <b><i>k</i></b> <i>×</i> <b><i>E</i></b> <i>/ω</i>. Boundary loops and pillboxes make tangential <i>E</i> and <i>H</i>, normal <i>D</i>, and normal <i>B</i> continuous when their associated free sheets vanish. Solving these conditions separately for <i>s</i> and <i>p</i> waves yields Fresnel amplitudes; power transmission also includes admittance and angle. Brewster incidence eliminates ideal p reflection. A metal's complex index produces both mismatch reflection and attenuation after entry. Above the critical angle, the transmitted normal wave number is imaginary: the external field is evanescent, reflection magnitude is one in the ideal lossless case, and a nearby second body can receive energy by frustrated total internal reflection.</p>",
+    "heading": "Chapter summary",
+    "major": true
+   },
+   {
+    "heading": "Formula sheet",
+    "kind": "part",
+    "body": ""
+   },
+   {
+    "body": "<span class=\"fl-display\">\\theta _r=\\theta _i,\\quad n_1\\sin \\theta _i=n_2\\sin \\theta _t,\\quad R_s=|r_s|^2,\\quad R_p=|r_p|^2</span>",
+    "heading": "33-1 Reflection and refraction of light"
+   },
+   {
+    "body": "<span class=\"fl-display\">\\nabla \\longrightarrow i\\mathbf k,\\quad\\frac{\\partial }{\\partial t}\\longrightarrow-i\\omega ,\\quad\\mathbf B=\\frac{\\mathbf k\\times\\mathbf E}{\\omega },\\quad\\mathbf k_{\\parallel i}=\\mathbf k_{\\parallel r}=\\mathbf k_{\\parallel t}</span>",
+    "heading": "33-2 Waves in dense materials"
+   },
+   {
+    "body": "<span class=\"fl-display\">\\mathbf n\\times(\\mathbf E_2-\\mathbf E_1)=\\mathbf 0,\\quad\\mathbf n\\times(\\mathbf H_2-\\mathbf H_1)=\\mathbf K_f,\\quad\\mathbf n\\cdot (\\mathbf D_2-\\mathbf D_1)=\\sigma _f,\\quad\\mathbf n\\cdot (\\mathbf B_2-\\mathbf B_1)=0</span>",
+    "heading": "33-3 The boundary conditions"
+   },
+   {
+    "body": "<span class=\"fl-display\">r_s=\\frac{n_1\\cos \\theta _i-n_2\\cos \\theta _t}{n_1\\cos \\theta _i+n_2\\cos \\theta _t},\\quad r_p=\\frac{n_2\\cos \\theta _i-n_1\\cos \\theta _t}{n_2\\cos \\theta _i+n_1\\cos \\theta _t},\\quad T_q=\\frac{n_2\\cos \\theta _t}{n_1\\cos \\theta _i}|t_q|^2</span>",
+    "heading": "33-4 The reflected and transmitted waves"
+   },
+   {
+    "body": "<span class=\"fl-display\">r=\\frac{n_1-\\widetilde n_2}{n_1+\\widetilde n_2},\\quad R=|r|^2=\\frac{(n_1-n)^2+\\kappa^2}{(n_1+n)^2+\\kappa^2},\\quad A=1-R</span>",
+    "heading": "33-5 Reflection from metals"
+   },
+   {
+    "body": "<span class=\"fl-display\">\\sin \\theta _c=\\frac{n_2}{n_1},\\quad k_{2\\perp}=i\\kappa_e,\\quad\\kappa_e=\\frac\\omega  c\\sqrt{n_1^2\\sin ^2\\theta _i-n_2^2},\\quad E_t\\sim e^{-\\kappa_e z}</span>",
+    "heading": "33-6 Total internal reflection"
+   },
+   {
+    "body": "<ul><li><b>Plane of incidence.</b> Plane containing incident wave vector and surface normal.</li><li><b>s polarization.</b> Electric field perpendicular to the plane of incidence.</li><li><b>p polarization.</b> Electric field parallel to the plane of incidence.</li><li><b>Phase matching.</b> Equality of frequency and tangential wave vector at a stationary uniform interface.</li><li><b>Boundary condition.</b> Jump relation obtained by integrating field equations across an interface.</li><li><b>Fresnel amplitude.</b> Complex reflected or transmitted field ratio for a specified polarization basis.</li><li><b>Reflectance.</b> Reflected normal power divided by incident normal power.</li><li><b>Transmittance.</b> Transmitted normal power divided by incident normal power.</li><li><b>Optical admittance.</b> Field ratio that connects electric amplitude to normal power flow.</li><li><b>Brewster angle.</b> Lossless incidence angle at which p reflection vanishes.</li><li><b>Complex index.</b> Bulk propagation constant encoding phase and attenuation.</li><li><b>Critical angle.</b> Incidence angle at which the lower-index transmitted ray becomes grazing.</li><li><b>Evanescent field.</b> Nonpropagating normal dependence that decays exponentially away from an interface.</li><li><b>Penetration depth.</b> Inverse evanescent decay constant.</li><li><b>Frustrated total internal reflection.</b> Transfer across a narrow gap by coupling through an evanescent field.</li><li><b>Surface impedance mismatch.</b> Difference in field ratios that produces reflected amplitude.</li></ul>",
+    "heading": "Glossary",
+    "major": true
+   }
+  ]
+ }
+]);

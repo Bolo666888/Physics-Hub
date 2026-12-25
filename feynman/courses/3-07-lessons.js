@@ -1,0 +1,364 @@
+Feynman.add('3-07', 'lessons', [
+ {
+  "id": "1",
+  "title": "Atoms at rest; stationary states",
+  "page": 3,
+  "groups": [
+   {
+    "body": "<p>How does a definite energy determine time dependence, and why can an amplitude change while every probability remains stationary?</p>"
+   },
+   {
+    "body": "<p>Take a time-independent Hamiltonian <i>H</i> and an ideal energy eigenstate <i>|E</i>⟩ satisfying <i>H|E</i>⟩<i>=E|E</i>⟩. For an atom exactly at rest, the relativistic energy is its rest energy <i>E=Mc<sup>2</sup>=</i>ℏ<i>ω</i>. Exact rest also means exact center-of-mass momentum <i>p=0</i> and <i>Δ p=0</i>; by Fourier duality this ideal state is spatially delocalized rather than an atom pinned at one place. A real localized or finite-lived atom is a packet or an open resonance, not this single ideal component.</p><span class=\"fl-display\">E=\\hbar \\omega =Mc^2,\\quad |\\psi (t)\\rangle =e^{-iEt/\\hbar }|E\\rangle ,\\quad\\Delta p=0\\Rightarrow\\Delta x\\to\\infty,\\quad\\Delta\\omega =\\frac{E_2-E_1}\\hbar</span>",
+    "heading": "Building the model"
+   },
+   {
+    "body": "<p>The one-component Schrödinger equation <i>i</i>ℏ <i>dC/dt=EC</i> gives <i>C(t)=C(0)e<sup>−iEt/</sup></i><sup>ℏ</sup>. In the rest frame this phase turns at <i>ω=Mc<sup>2</sup>/</i>ℏ, but its absolute square remains one. Every time-independent expectation value is stationary because the phase and conjugate cancel. A coherent two-energy state instead contains the explicit cross term <i>a<sup>*</sup>b O<sub>12</sub>e<sup>−i(E</sup><sub>2</sub><sup>−E</sup><sub>1</sub><sup>)t/</sup></i><sup>ℏ</sup> plus its conjugate, producing a real beat at the Bohr frequency. Adding <i>A I</i> supplies only <i>e<sup>−iAt/</sup></i><sup>ℏ</sup>. Finally, a momentum eigenfunction with <i>p=0</i> has constant spatial magnitude, so exact rest and exact localization cannot be imposed simultaneously.</p><p><b>Reasoning audit for Atoms at rest; stationary states.</b> Rebuild the argument around its controlling question: How does a definite energy determine time dependence, and why can an amplitude change while every probability remains stationary? Name the prepared state or model space, identify the mathematical quantity that is propagated, and locate the first step at which an observable probability is formed. If alternatives contribute to one detector event, state whether a physical record distinguishes them before choosing amplitude or probability addition. Finally identify the approximation in the displayed derivation whose removal would change the prediction.</p>",
+    "heading": "Derivation"
+   },
+   {
+    "body": "<p>Stationary means stationary probability distributions, not frozen amplitudes or stopped internal classical motion. Observable time dependence requires at least two coherent energy components, a time-dependent observable, or coupling to additional degrees of freedom. Finite lifetime and radiative decay signal that the atom alone is not a closed exact energy eigenstate; the larger atom-plus-field system carries conserved total energy.</p><p><b>Operational reading.</b> In Atoms at rest; stationary states, the preparation licenses a particular state, basis, or Hamiltonian; the evolution rule turns it into amplitudes for specified final events; and repeated detector counts test their absolute squares. Keep those three layers distinct. The practical destination of this section is Energy phases determine spectroscopy, atomic clocks, quantum beats, Ramsey interferometry, and the distinction between stable levels and resonances. That application is meaningful only when the state description and the actual measurement basis are both stated.</p>",
+    "heading": "What we can measure"
+   },
+   {
+    "body": "<p>At <i>t=0</i> the initial state is recovered. Norm is constant. <i>Mc<sup>2</sup>/</i>ℏ has angular-frequency units. If <i>E<sub>1</sub>=E<sub>2</sub></i>, no beat develops. An energy offset affects no transition frequency. The exact <i>p=0</i> spatial density is uniform, while localizing the atom requires <i>Δ p&gt;0</i>. A lifetime <i>τ</i> suggests width of order ℏ<i>/τ</i>.</p><p><b>Targeted audit.</b> For Atoms at rest; stationary states, carry out the checks above before trusting the interpretation. In addition, verify that every complex phase enters only through a convention-invariant combination, every reported probability is normalized, and every dimensional quantity has the stated units. Then take one simple limit suggested by the model and confirm that the equation approaches the expected special case. This guards directly against the section's characteristic error: A stationary state does not mean its probability amplitude is constant in time. It means all components share one common phase so probabilities and time-independent expectation values remain fixed.</p>",
+    "heading": "Independent checks"
+   },
+   {
+    "body": "<p>The pure phase is exact only for an eigenstate of a time-independent closed Hamiltonian. Decay, collisions, driving, time-dependent fields, and measurements entangle or mix components. A plane-wave particle at rest is delocalized; a localized atom necessarily involves momentum spread.</p>",
+    "heading": "Domain of validity"
+   },
+   {
+    "body": "<p>A stationary state does not mean its probability amplitude is constant in time. It means all components share one common phase so probabilities and time-independent expectation values remain fixed.</p>",
+    "heading": "Common mistake",
+    "kind": "alert"
+   },
+   {
+    "body": "<p>Energy phases determine spectroscopy, atomic clocks, quantum beats, Ramsey interferometry, and the distinction between stable levels and resonances.</p><p><b>Transfer task.</b> Starting from Atoms at rest; stationary states, change one apparatus setting or one model parameter in this application: Energy phases determine spectroscopy, atomic clocks, quantum beats, Ramsey interferometry, and the distinction between stable levels and resonances. Predict first which amplitude or matrix element changes, then which probability changes, and finally which recorded frequency would reveal it. This sequence turns the section into a reusable method rather than an isolated formula.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/3-07T-05-12.webp\" alt=\"Stationary Phase · t0 t1 t2 · a stationary state&#x27;s measurable profile is fixed while its phase rotates\"></button><figcaption>A single energy component changes only by global phase while two energies develop an observable relative phase.</figcaption></figure><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/3-07T-06-15.webp\" alt=\"Time Evolution Unitary · state at t state later · unitary U(t) · unitary evolution rotates state vectors without changing their norm\"></button><figcaption>Time-independent Hermitian evolution preserves norm while energy components accumulate different phases.</figcaption></figure>",
+    "heading": "Applications"
+   }
+  ]
+ },
+ {
+  "id": "2",
+  "title": "Uniform motion",
+  "page": 6,
+  "groups": [
+   {
+    "body": "<p>How are energy and momentum encoded in the time and space phases of a freely moving quantum amplitude?</p>"
+   },
+   {
+    "body": "<p>Begin with one free momentum eigenstate, not yet a packet. In the particle rest frame its phase is <i>-Mc<sup>2</sup>t'/</i>ℏ. Energy-momentum <i>P<sup>μ</sup>=(E/c,</i> <b><i>p</i></b> <i>)</i> and spacetime <i>X<sup>μ</sup>=(ct,</i> <b><i>r</i></b> <i>)</i> are four-vectors, so their Minkowski contraction gives a Lorentz-scalar phase. Only after this plane-wave result is established may one make the additional physical construction of a localized packet by superposing different four-momenta on the same mass shell.</p><span class=\"fl-display\">\\Phi=-\\frac{P_\\mu  X^\\mu }\\hbar =\\frac{\\mathbf p\\cdot \\mathbf r-Et}\\hbar ,\\quad E^2=p^2c^2+M^2c^4,\\quad\\mathbf v_g=\\nabla _{\\mathbf p}E</span>",
+    "heading": "Building the model"
+   },
+   {
+    "body": "<p>In the rest frame, <i>P'<sup>μ</sup>=(Mc,</i> <b><i>0</i></b> <i>)</i>, so <i>-P'<sub>μ</sub> X'<sup>μ</sup>/</i>ℏ<i>=-Mc<sup>2</sup>t'/</i>ℏ. Lorentz transformations preserve <i>P<sub>μ</sub> X<sup>μ</sup></i>, giving <i>Φ=(</i> <b><i>p</i></b> <i>·</i> <b><i>r</i></b> <i>-Et)/</i>ℏ in any inertial frame. Gradients identify <b><i>k</i></b> <i>=</i> <b><i>p</i></b> <i>/</i>ℏ and <i>ω=E/</i>ℏ, while the mass-shell invariant gives the relativistic dispersion. This derivation produces one delocalized momentum eigenstate. Localization is a separate superposition <i>ψ=∫ d<sup>3</sup>p a(</i> <b><i>p</i></b> <i>)e<sup>i(</sup></i><b><i><sup>p</sup></i></b> <i><sup>·</sup></i> <b><i><sup>r</sup></i></b> <i><sup>−E(</sup></i> <b><i><sup>p</sup></i></b> <i><sup>)t)/</sup></i><sup>ℏ</sup>. Expanding <i>E(</i> <b><i>p</i></b> <i>)</i> about the central momentum shows the envelope velocity is ∇ <b><i><sub>p</sub></i></b> <i>E</i> and curvature produces spreading. Nonrelativistically it is <b><i>p</i></b> <i>/M</i>; relativistically it is <b><i>p</i></b> <i>c<sup>2</sup>/E</i>.</p><p><b>Reasoning audit for Uniform motion.</b> Rebuild the argument around its controlling question: How are energy and momentum encoded in the time and space phases of a freely moving quantum amplitude? Name the prepared state or model space, identify the mathematical quantity that is propagated, and locate the first step at which an observable probability is formed. If alternatives contribute to one detector event, state whether a physical record distinguishes them before choosing amplitude or probability addition. Finally identify the approximation in the displayed derivation whose removal would change the prediction.</p>",
+    "heading": "Derivation"
+   },
+   {
+    "body": "<p>A momentum eigenstate has uniform probability density and cannot represent a particle localized at one point. Motion of a probability lump comes from interference among momentum components. Phase velocity need not equal particle velocity and can exceed <i>c</i> without transporting information; group or signal propagation is the relevant comparison.</p><p><b>Operational reading.</b> In Uniform motion, the preparation licenses a particular state, basis, or Hamiltonian; the evolution rule turns it into amplitudes for specified final events; and repeated detector counts test their absolute squares. Keep those three layers distinct. The practical destination of this section is Momentum phases govern matter-wave diffraction, wave packets, electron microscopy, atom interferometry, and semiclassical transport. That application is meaningful only when the state description and the actual measurement basis are both stated.</p>",
+    "heading": "What we can measure"
+   },
+   {
+    "body": "<p>The exponent is dimensionless. Differentiating <i>E(p)</i> gives velocity units. In the nonrelativistic small-<i>p</i> limit, the group velocity becomes <i>p/M</i>. Opposite momentum reverses spatial phase gradient and packet motion. Removing rest energy changes only a common rapid phase.</p><p><b>Targeted audit.</b> For Uniform motion, carry out the checks above before trusting the interpretation. In addition, verify that every complex phase enters only through a convention-invariant combination, every reported probability is normalized, and every dimensional quantity has the stated units. Then take one simple limit suggested by the model and confirm that the equation approaches the expected special case. This guards directly against the section's characteristic error: The oscillatory plane wave is not a continuously distributed classical particle density. Individual detections remain localized; the amplitude predicts their distribution.</p>",
+    "heading": "Independent checks"
+   },
+   {
+    "body": "<p>A Lorentz boost of one plane wave does not create a localized packet; momentum superposition is extra input. A narrow-band group velocity describes a packet only while its spectral spread is modest. Interactions, pair creation, and localization near a Compton wavelength require quantum field theory. A plane wave is an idealization with nonnormalizable spatial extent.</p>",
+    "heading": "Domain of validity"
+   },
+   {
+    "body": "<p>The oscillatory plane wave is not a continuously distributed classical particle density. Individual detections remain localized; the amplitude predicts their distribution.</p>",
+    "heading": "Common mistake",
+    "kind": "alert"
+   },
+   {
+    "body": "<p>Momentum phases govern matter-wave diffraction, wave packets, electron microscopy, atom interferometry, and semiclassical transport.</p><p><b>Transfer task.</b> Starting from Uniform motion, change one apparatus setting or one model parameter in this application: Momentum phases govern matter-wave diffraction, wave packets, electron microscopy, atom interferometry, and semiclassical transport. Predict first which amplitude or matrix element changes, then which probability changes, and finally which recorded frequency would reveal it. This sequence turns the section into a reusable method rather than an isolated formula.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/3-07T-08-13.webp\" alt=\"Uniform Translation · earlier later · a uniform momentum phase gradient translates a wave packet\"></button><figcaption>Nearby momentum phases interfere to form a packet whose envelope moves at group velocity.</figcaption></figure>",
+    "heading": "Applications"
+   }
+  ]
+ },
+ {
+  "id": "3",
+  "title": "Potential energy; energy conservation",
+  "page": 8,
+  "groups": [
+   {
+    "body": "<p>How does potential energy alter phase, enforce energy conservation in static conditions, and permit amplitude in classically forbidden regions?</p>"
+   },
+   {
+    "body": "<p>For a nonrelativistic particle use <i>H=</i> <b><i>p</i></b> <i><sup>2</sup>/(2M)+V(</i> <b><i>r</i></b> <i>,t)</i>, or in position space <i>H=-</i>ℏ<i><sup>2</sup></i> ∇ <i><sup>2</sup>/(2M)+V</i>. First consider a constant or slowly varying time-independent potential. A static interface preserves temporal frequency, while spatial momentum changes to keep total energy fixed. Where <i>E&lt;V</i>, the local momentum is imaginary and the stationary amplitude is evanescent.</p><span class=\"fl-display\">i\\hbar \\frac{\\partial \\psi }{\\partial t}=\\left[-\\frac{\\hbar ^2}{2M}\\nabla ^2+V\\right]\\psi ,\\quad E=\\frac{p^2}{2M}+V,\\quad\\kappa=\\frac{\\sqrt{2M(V-E)}}\\hbar</span>",
+    "heading": "Building the model"
+   },
+   {
+    "body": "<p>A constant <i>V<sub>0</sub></i> adds phase <i>e<sup>−iV</sup><sub>0</sub><sup>t/</sup></i><sup>ℏ</sup> to every component of the same charged object, so only energy differences matter. In a time-independent but spatially changing potential, the stationary time factor has one frequency everywhere; hence kinetic plus potential energy is constant. If <i>E&lt;V</i>, write <i>p=i</i>ℏ<i>κ</i>; the spatial solution decays as <i>e<sup>−κ x</sup></i> rather than oscillating. Across a finite forbidden width <i>a</i>, nonzero tail amplitude can reach the far side, producing tunneling whose leading probability is exponentially sensitive to <i>2κ a</i>.</p><p><b>Reasoning audit for Potential energy; energy conservation.</b> Rebuild the argument around its controlling question: How does potential energy alter phase, enforce energy conservation in static conditions, and permit amplitude in classically forbidden regions? Name the prepared state or model space, identify the mathematical quantity that is propagated, and locate the first step at which an observable probability is formed. If alternatives contribute to one detector event, state whether a physical record distinguishes them before choosing amplitude or probability addition. Finally identify the approximation in the displayed derivation whose removal would change the prediction.</p>",
+    "heading": "Derivation"
+   },
+   {
+    "body": "<p>Classical energy conservation reappears as constancy of quantum temporal frequency in a static environment. Tunneling does not borrow energy; the state keeps energy <i>E</i> while its spatial form becomes evanescent. For alpha decay, a semiclassical barrier factor <i>T ≈ e<sup>−2G</sup></i>, with <i>G=∫<sub>r</sub><sub>1</sub><sup>r</sup><sub>2</sub>√(2M<sub>α</sub>[V(r)-E]) dr/</i>ℏ, multiplies a nuclear attempt frequency. An illustrative <i>ν~10<sup>21</sup> s<sup>−1</sup></i> and <i>T~10<sup>−38</sup></i> give a decay rate near <i>10<sup>−17</sup> s<sup>−1</sup></i>, or a lifetime near <i>10<sup>17</sup> s</i>, several billion years. A small change in <i>G</i> therefore changes lifetime by orders of magnitude.</p><p><b>Operational reading.</b> In Potential energy; energy conservation, the preparation licenses a particular state, basis, or Hamiltonian; the evolution rule turns it into amplitudes for specified final events; and repeated detector counts test their absolute squares. Keep those three layers distinct. The practical destination of this section is Barrier penetration explains alpha decay, scanning tunneling microscopy, semiconductor junctions, fusion probabilities, and molecular inversion. That application is meaningful only when the state description and the actual measurement basis are both stated.</p>",
+    "heading": "What we can measure"
+   },
+   {
+    "body": "<p>Adding a universal constant to <i>V</i> and <i>E</i> leaves <i>E-V</i>, momentum, and probabilities unchanged. <i>κ</i> has inverse-length units. As <i>V-E</i> or barrier width grows, transmission decreases. The illustrative alpha rate is <i>10<sup>21</sup>×10<sup>−38</sup>=10<sup>−17</sup> s<sup>−1</sup></i>. Increasing <i>2G</i> by <i>ln 10</i> lengthens the lifetime by a factor ten.</p><p><b>Targeted audit.</b> For Potential energy; energy conservation, carry out the checks above before trusting the interpretation. In addition, verify that every complex phase enters only through a convention-invariant combination, every reported probability is normalized, and every dimensional quantity has the stated units. Then take one simple limit suggested by the model and confirm that the equation approaches the expected special case. This guards directly against the section's characteristic error: Tunneling is not a classical particle following an allowed hidden path through the barrier, and it does not require temporary violation of energy conservation.</p>",
+    "heading": "Independent checks"
+   },
+   {
+    "body": "<p>The local momentum picture assumes the potential varies slowly on a wavelength or is matched with exact boundary conditions at sharp steps. The simple exponential omits prefactors, reflections, resonances, multidimensional paths, and time-dependent driving. Measurement of traversal time requires a separate operational definition.</p>",
+    "heading": "Domain of validity"
+   },
+   {
+    "body": "<p>Tunneling is not a classical particle following an allowed hidden path through the barrier, and it does not require temporary violation of energy conservation.</p>",
+    "heading": "Common mistake",
+    "kind": "alert"
+   },
+   {
+    "body": "<p>Barrier penetration explains alpha decay, scanning tunneling microscopy, semiconductor junctions, fusion probabilities, and molecular inversion.</p><p><b>Transfer task.</b> Starting from Potential energy; energy conservation, change one apparatus setting or one model parameter in this application: Barrier penetration explains alpha decay, scanning tunneling microscopy, semiconductor junctions, fusion probabilities, and molecular inversion. Predict first which amplitude or matrix element changes, then which probability changes, and finally which recorded frequency would reveal it. This sequence turns the section into a reusable method rather than an isolated formula.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/3-07T-10-14.webp\" alt=\"Potential Phase Energy · position · potential · potential energy changes the local phase rate and therefore later interference\"></button><figcaption>Static potential changes local wavelength or produces evanescent decay while conserving temporal frequency.</figcaption></figure>",
+    "heading": "Applications"
+   }
+  ]
+ },
+ {
+  "id": "4",
+  "title": "Forces; the classical limit",
+  "page": 10,
+  "groups": [
+   {
+    "body": "<p>Under what conditions do quantum phases and expectation values reproduce Newtonian force and trajectory laws?</p>"
+   },
+   {
+    "body": "<p>Consider a wave packet narrow in position and momentum compared with the scale over which <i>V(</i> <b><i>r</i></b> <i>)</i> changes. The exact Ehrenfest relations connect expectation values to the potential gradient. The stronger classical approximation replaces the average of the gradient by the gradient at the average position. Phase fronts or WKB rays offer a complementary local-momentum picture.</p><span class=\"fl-display\">\\frac{d\\langle \\mathbf r\\rangle }{dt}=\\frac{\\langle \\mathbf p\\rangle }M,\\quad\\frac{d\\langle \\mathbf p\\rangle }{dt}=-\\langle \\nabla  V\\rangle ,\\quad\\langle \\nabla  V\\rangle \\simeq\\nabla  V(\\langle \\mathbf r\\rangle )</span>",
+    "heading": "Building the model"
+   },
+   {
+    "body": "<p>Use the Schrödinger equation and its conjugate to differentiate ⟨ <i>x</i>⟩<i>=∫ψ<sup>*</sup>xψ dx</i>; integration by parts gives <i>d</i>⟨ <i>x</i>⟩<i>/dt=</i>⟨ <i>p</i>⟩<i>/M</i>. Repeating for ⟨ <i>p</i>⟩<i>=∫ψ<sup>*</sup>(-i</i>ℏ<i>∂<sub>x</sub>)ψ dx</i> cancels the kinetic terms and yields <i>d</i>⟨ <i>p</i>⟩<i>/dt=-</i>⟨ <i>V'(x)</i>⟩. For a narrow packet, expand the gradient about its center to obtain Newton's law at leading order. Independently, let a beam cross a strip of longitudinal width <i>w</i> at speed <i>v</i>. The transit phase is <i>δφ(y)=-V(y)w/(</i>ℏ <i>v)</i>, so <i>δ k<sub>y</sub>=∂<sub>y</sub>δφ=-[w/(</i>ℏ <i>v)] dV/dy</i>. With <i>k<sub>x</sub>=p/</i>ℏ, the small tilt is <i>δθ=δ k<sub>y</sub>/k<sub>x</sub>=-[w/(pv)] dV/dy</i>, identical to impulse <i>Δ p<sub>y</sub>=F<sub>y</sub>w/v</i>.</p><p><b>Reasoning audit for Forces; the classical limit.</b> Rebuild the argument around its controlling question: Under what conditions do quantum phases and expectation values reproduce Newtonian force and trajectory laws? Name the prepared state or model space, identify the mathematical quantity that is propagated, and locate the first step at which an observable probability is formed. If alternatives contribute to one detector event, state whether a physical record distinguishes them before choosing amplitude or probability addition. Finally identify the approximation in the displayed derivation whose removal would change the prediction.</p>",
+    "heading": "Derivation"
+   },
+   {
+    "body": "<p>Classical mechanics is an emergent approximation to quantum evolution, not a separate microscopic trajectory inserted into the theory. Ehrenfest's theorem alone is not enough: a broad or split wave packet can have an average position that follows no individual classical path. Decoherence can suppress interference between macroscopically separated branches but does not by itself make every packet narrow.</p><p><b>Operational reading.</b> In Forces; the classical limit, the preparation licenses a particular state, basis, or Hamiltonian; the evolution rule turns it into amplitudes for specified final events; and repeated detector counts test their absolute squares. Keep those three layers distinct. The practical destination of this section is The classical limit supports beam optics, atom deflection, molecular dynamics approximations, and semiclassical scattering. The explicit phase-gradient formula turns a measurable wavefront angle into the force law rather than merely assuming a trajectory. That application is meaningful only when the state description and the actual measurement basis are both stated.</p>",
+    "heading": "What we can measure"
+   },
+   {
+    "body": "<p>For linear or quadratic potentials the expectation equations often close exactly. A constant potential gives zero force. Dimensions of <i>-</i> ∇ <i>V</i> are force. In the short-interaction limit, momentum change equals the time integral of force. Corrections grow with packet variance and higher derivatives of <i>V</i>.</p><p><b>Targeted audit.</b> For Forces; the classical limit, carry out the checks above before trusting the interpretation. In addition, verify that every complex phase enters only through a convention-invariant combination, every reported probability is normalized, and every dimensional quantity has the stated units. Then take one simple limit suggested by the model and confirm that the equation approaches the expected special case. This guards directly against the section's characteristic error: Ehrenfest's equation does not prove that every quantum particle possesses a hidden Newtonian trajectory. It governs expectation values and becomes trajectory-like only with additional localization conditions.</p>",
+    "heading": "Independent checks"
+   },
+   {
+    "body": "<p>Newtonian behavior requires smooth potentials, localized packets, limited spreading, and usually environmental decoherence for robust classical alternatives. Near caustics, barriers, diffraction apertures, chaotic stretching, or sharp potentials, interference and packet structure remain important.</p>",
+    "heading": "Domain of validity"
+   },
+   {
+    "body": "<p>Ehrenfest's equation does not prove that every quantum particle possesses a hidden Newtonian trajectory. It governs expectation values and becomes trajectory-like only with additional localization conditions.</p>",
+    "heading": "Common mistake",
+    "kind": "alert"
+   },
+   {
+    "body": "<p>The classical limit supports beam optics, atom deflection, molecular dynamics approximations, and semiclassical scattering. The explicit phase-gradient formula turns a measurable wavefront angle into the force law rather than merely assuming a trajectory.</p><p><b>Transfer task.</b> Starting from Forces; the classical limit, change one apparatus setting or one model parameter in this application: The classical limit supports beam optics, atom deflection, molecular dynamics approximations, and semiclassical scattering. The explicit phase-gradient formula turns a measurable wavefront angle into the force law rather than merely assuming a trajectory. Predict first which amplitude or matrix element changes, then which probability changes, and finally which recorded frequency would reveal it. This sequence turns the section into a reusable method rather than an isolated formula.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/3-07T-12-14.webp\" alt=\"Classical Limit Force · position · V · for a narrow packet, the center accelerates approximately by the classical force\"></button><figcaption>A narrow packet in a smooth potential connects exact Ehrenfest averages to Newtonian force.</figcaption></figure>",
+    "heading": "Applications"
+   }
+  ]
+ },
+ {
+  "id": "5",
+  "title": "The \"precession\" of a spin one-half particle",
+  "page": 12,
+  "groups": [
+   {
+    "body": "<p>How do opposite energy phases in a uniform magnetic field generate the observable precession of a spin-one-half state?</p>"
+   },
+   {
+    "body": "<p>Choose <i>z</i> along a uniform field and let <i>μ&gt;0</i> denote the magnitude of the two magnetic-moment projections. Use <i>H=-μ Bσ<sub>z</sub></i>, so the <i>+z</i> and <i>-z</i> basis energies are <i>-μ B</i> and <i>+μ B</i>. Start with a coherent transverse state and ignore relaxation, field gradients, and orbital motion.</p><span class=\"fl-display\">C_+(t)=C_+(0)e^{i\\mu  Bt/\\hbar },\\quad C_-(t)=C_-(0)e^{-i\\mu  Bt/\\hbar },\\quad\\frac{d\\phi }{dt}=-\\frac{2\\mu  B}\\hbar ,\\quad|\\omega _L|=\\frac{2\\mu  B}\\hbar</span>",
+    "heading": "Building the model"
+   },
+   {
+    "body": "<p>Use the standard spin-direction convention <i>|+</i> <b><i>n</i></b> ⟩<i>=cos(θ/2)|+z</i>⟩<i>+e<sup>iφ</sup>sin(θ/2)|-z</i>⟩. A <i>+x</i> state begins with equal real amplitudes. Under <i>H=-μ Bσ<sub>z</sub></i>, their phases become <i>e<sup>+iat</sup></i> and <i>e<sup>−iat</sup></i>, where <i>a=μ B/</i>ℏ; their ratio is <i>e<sup>−2iat</sup></i>, so the Bloch azimuth obeys <i>dφ/dt=-2μ B/</i>ℏ. Thus positive <i>μ B</i> carries <i>+x</i> toward <i>-y</i>. The return probability is <i>cos<sup>2</sup>(at)</i>, while <i>P(+y)=[1-sin(2at)]/2</i>. At the first quarter direction-cycle <i>t=π</i>ℏ<i>/(4μ B)</i>, the state is <i>-y</i>, giving <i>P(+y)=0</i>.</p><p><b>Reasoning audit for The \"precession\" of a spin one-half particle.</b> Rebuild the argument around its controlling question: How do opposite energy phases in a uniform magnetic field generate the observable precession of a spin-one-half state? Name the prepared state or model space, identify the mathematical quantity that is propagated, and locate the first step at which an observable probability is formed. If alternatives contribute to one detector event, state whether a physical record distinguishes them before choosing amplitude or probability addition. Finally identify the approximation in the displayed derivation whose removal would change the prediction.</p>",
+    "heading": "Derivation"
+   },
+   {
+    "body": "<p>Precession is evolving measurement probability, not a classical spinning sphere. Muon experiments make this operational: polarized muons have mean lifetime about <i>2.2 μs</i>, and parity-violating decay produces a directional electron or positron count asymmetry correlated with spin. Opposed detectors can see a signal of the form <i>N<sub>±</sub>(t)=N<sub>0</sub>e<sup>−t/τ</sup><sub>μ</sub>[1±Acos(ω<sub>L</sub>t+φ<sub>0</sub>)]</i>, so the exponential survival envelope and oscillating spin phase are separately visible.</p><p><b>Operational reading.</b> In The \"precession\" of a spin one-half particle, the preparation licenses a particular state, basis, or Hamiltonian; the evolution rule turns it into amplitudes for specified final events; and repeated detector counts test their absolute squares. Keep those three layers distinct. The practical destination of this section is Spin precession enables magnetic resonance, muon lifetime experiments, magnetometry, Ramsey spectroscopy, and coherent qubit phase control. That application is meaningful only when the state description and the actual measurement basis are both stated.</p>",
+    "heading": "What we can measure"
+   },
+   {
+    "body": "<p>At <i>t=0</i>, <i>P(+x)=1</i> and <i>P(+y)=1/2</i>. The <i>z</i>-basis populations remain one half. For <i>μ B&gt;0</i>, a quarter cycle gives <i>-y</i>, not <i>+y</i>. Reversing <i>B</i> reverses the azimuthal sense and swaps the <i>+y</i> trend, while <i>P(+x)</i> remains even in <i>B</i>. Doubling <i>B</i> doubles the frequency magnitude.</p><p><b>Targeted audit.</b> For The \"precession\" of a spin one-half particle, carry out the checks above before trusting the interpretation. In addition, verify that every complex phase enters only through a convention-invariant combination, every reported probability is normalized, and every dimensional quantity has the stated units. Then take one simple limit suggested by the model and confirm that the equation approaches the expected special case. This guards directly against the section's characteristic error: The probability <i>cos<sup>2</sup>(μ Bt/</i>ℏ<i>)</i> oscillates at <i>2μ B/</i>ℏ, not at <i>μ B/</i>ℏ. Confusing amplitude phase with probability loses the factor of two.</p>",
+    "heading": "Independent checks"
+   },
+   {
+    "body": "<p>Relaxation, inhomogeneous fields, collisions, finite lifetime, and time-dependent transverse fields change the ideal oscillation. For real electrons the sign of magnetic moment relative to spin must be handled carefully; the positive <i>μ</i> convention here labels energy magnitudes.</p>",
+    "heading": "Domain of validity"
+   },
+   {
+    "body": "<p>The probability <i>cos<sup>2</sup>(μ Bt/</i>ℏ<i>)</i> oscillates at <i>2μ B/</i>ℏ, not at <i>μ B/</i>ℏ. Confusing amplitude phase with probability loses the factor of two.</p>",
+    "heading": "Common mistake",
+    "kind": "alert"
+   },
+   {
+    "body": "<p>Spin precession enables magnetic resonance, muon lifetime experiments, magnetometry, Ramsey spectroscopy, and coherent qubit phase control.</p><p><b>Transfer task.</b> Starting from The \"precession\" of a spin one-half particle, change one apparatus setting or one model parameter in this application: Spin precession enables magnetic resonance, muon lifetime experiments, magnetometry, Ramsey spectroscopy, and coherent qubit phase control. Predict first which amplitude or matrix element changes, then which probability changes, and finally which recorded frequency would reveal it. This sequence turns the section into a reusable method rather than an isolated formula.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/3-07T-14-20.webp\" alt=\"Spin Precession · field · opposite energy phases make the spin expectation precess about the field\"></button><figcaption>Opposite magnetic-energy phases rotate the transverse Bloch direction about the field.</figcaption></figure>",
+    "heading": "Applications"
+   }
+  ]
+ },
+ {
+  "id": "examples",
+  "title": "Worked examples and concept checks",
+  "page": 14,
+  "groups": [
+   {
+    "body": "<p><b>Problem.</b> An atom exactly at rest has mass <i>M</i> and one sharp internal energy. Find its phase and discuss localization.</p><p><b>Representation.</b> Use <i>E=Mc<sup>2</sup>=</i>ℏ<i>ω</i>, solve the one-component equation, then inspect the exact momentum state.</p><p><b>Solution.</b> From <i>i</i>ℏ<i>(d(C)/dt)=Mc<sup>2</sup>C</i>, separation gives <i>dC/C=-iMc<sup>2</sup>dt/</i>ℏ, hence <i>C(t)=C(0)e<sup>−iMc</sup><sub>2</sub><sup>t/</sup></i><sup>ℏ</sup>. Its modulus is constant. Exact rest means <i>p=0,Δ p=0</i>; the spatial plane wave is constant, so the ideal atom is delocalized and a localized atom needs a momentum superposition.</p><p><b>Physical interpretation.</b> Stationary probability and rapidly evolving phase coexist; exact rest is not a localized classical atom.</p><p><b>Verification.</b> <i>ω=Mc<sup>2</sup>/</i>ℏ has inverse-time units and <i>Δ xΔ p≥</i>ℏ<i>/2</i> forbids finite <i>Δ x</i> at <i>Δ p=0</i>.</p><p><b>Extension.</b> Remove the common rest-energy phase and retain a narrow center-of-mass packet.</p><p><b>Solution audit for Stationary phase.</b> Use this representation: Use <i>E=Mc<sup>2</sup>=</i>ℏ<i>ω</i>, solve the one-component equation, then inspect the exact momentum state. Verify it independently: <i>ω=Mc<sup>2</sup>/</i>ℏ has inverse-time units and <i>Δ xΔ p≥</i>ℏ<i>/2</i> forbids finite <i>Δ x</i> at <i>Δ p=0</i>. Add coherent alternatives before squaring, but name the record before adding distinguishable probabilities. Preserve units and normalization. For the extension-Remove the common rest-energy phase and retain a narrow center-of-mass packet.-identify the first equation changed.</p>",
+    "heading": "Worked Example 1 - Stationary phase",
+    "kind": "example"
+   },
+   {
+    "body": "<p><b>Problem.</b> A state <i>a|E<sub>1</sub></i>⟩<i>+b|E<sub>2</sub></i>⟩ is measured with observable <i>O</i> having <i>O<sub>12</sub>≠0</i>. Derive its time-dependent term.</p><p><b>Representation.</b> Evolve both components, expand ⟨ <i>O</i>⟩, and keep the conjugate pair.</p><p><b>Solution.</b> The cross terms are <i>a<sup>*</sup>b O<sub>12</sub>e<sup>−i(E</sup><sub>2</sub><sup>−E</sup><sub>1</sub><sup>)t/</sup></i><sup>ℏ</sup><i>+b<sup>*</sup>a O<sub>21</sub>e<sup>+i(E</sup><sub>2</sub><sup>−E</sup><sub>1</sub><sup>)t/</sup></i><sup>ℏ</sup><i>=2 Re[a<sup>*</sup>bO<sub>12</sub>e<sup>−iΔ Et/</sup></i><sup>ℏ</sup><i>]</i>. Therefore the signal beats at <i>|Δ E|/</i>ℏ.</p><p><b>Physical interpretation.</b> Only coherent energy differences, together with an observable that connects them, create a beat.</p><p><b>Verification.</b> Hermiticity gives <i>O<sub>21</sub>=O<sub>12</sub><sup>*</sup></i>, so the expectation is real; degeneracy removes time dependence.</p><p><b>Extension.</b> Multiply the cross term by <i>e<sup>−t/T</sup><sub>2</sub></i> to model dephasing.</p><p><b>Solution audit for Quantum beat.</b> Use this representation: Evolve both components, expand ⟨ <i>O</i>⟩, and keep the conjugate pair. Verify it independently: Hermiticity gives <i>O<sub>21</sub>=O<sub>12</sub><sup>*</sup></i>, so the expectation is real; degeneracy removes time dependence. Add coherent alternatives before squaring, but name the record before adding distinguishable probabilities. Preserve units and normalization. For the extension-Multiply the cross term by <i>e<sup>−t/T</sup><sub>2</sub></i> to model dephasing.-identify the first equation changed.</p>",
+    "heading": "Worked Example 2 - Quantum beat",
+    "kind": "example"
+   },
+   {
+    "body": "<p><b>Problem.</b> Every energy is increased by <i>A</i>.</p><p><b>Representation.</b> Factor the common time phase from the full state.</p><p><b>Solution.</b> The state gains <i>e<sup>−iAt/</sup></i><sup>ℏ</sup>, leaving all closed probabilities unchanged.</p><p><b>Physical interpretation.</b> The zero of energy is conventional for an isolated system.</p><p><b>Verification.</b> Transition frequencies do not change.</p><p><b>Extension.</b> Let the offset depend on which internal state is occupied.</p><p><b>Solution audit for Energy-zero shift.</b> Use this representation: Factor the common time phase from the full state. Verify it independently: Transition frequencies do not change. Add coherent alternatives before squaring, but name the record before adding distinguishable probabilities. Preserve units and normalization. For the extension-Let the offset depend on which internal state is occupied.-identify the first equation changed.</p>",
+    "heading": "Worked Example 3 - Energy-zero shift",
+    "kind": "example"
+   },
+   {
+    "body": "<p><b>Problem.</b> Derive the moving-particle phase from the rest-frame phase and identify its wavelength.</p><p><b>Representation.</b> Use the Lorentz scalar <i>-P<sub>μ</sub> X<sup>μ</sup>/</i>ℏ, then read the spatial wave number.</p><p><b>Solution.</b> In the rest frame <i>Φ'=-Mc<sup>2</sup>t'/</i>ℏ. Lorentz invariance gives <i>Φ=(</i> <b><i>p</i></b> <i>·</i> <b><i>r</i></b> <i>-Et)/</i>ℏ. Along the momentum direction <i>k=p/</i>ℏ, so <i>λ=2π/k=h/p</i>. This remains one delocalized plane wave; localization requires an additional integral over momenta.</p><p><b>Physical interpretation.</b> Energy and momentum are the temporal and spatial components of one four-vector phase gradient.</p><p><b>Verification.</b> The invariant relation <i>E<sup>2</sup>-p<sup>2</sup>c<sup>2</sup>=M<sup>2</sup>c<sup>4</sup></i> returns <i>E=Mc<sup>2</sup></i> at rest.</p><p><b>Extension.</b> Superpose a narrow Gaussian distribution of momenta and derive its envelope speed.</p><p><b>Solution audit for De Broglie wavelength.</b> Use this representation: Use the Lorentz scalar <i>-P<sub>μ</sub> X<sup>μ</sup>/</i>ℏ, then read the spatial wave number. Verify it independently: The invariant relation <i>E<sup>2</sup>-p<sup>2</sup>c<sup>2</sup>=M<sup>2</sup>c<sup>4</sup></i> returns <i>E=Mc<sup>2</sup></i> at rest. Add coherent alternatives before squaring, but name the record before adding distinguishable probabilities. Preserve units and normalization. For the extension-Superpose a narrow Gaussian distribution of momenta and derive its envelope speed.-identify the first equation changed.</p>",
+    "heading": "Worked Example 4 - De Broglie wavelength",
+    "kind": "example"
+   },
+   {
+    "body": "<p><b>Problem.</b> Find the packet velocity for <i>E=p<sup>2</sup>/(2M)</i>.</p><p><b>Representation.</b> Differentiate dispersion with respect to momentum.</p><p><b>Solution.</b> <i>v<sub>g</sub>=dE/dp=p/M</i>.</p><p><b>Physical interpretation.</b> A narrow probability envelope moves at the classical speed.</p><p><b>Verification.</b> The result reverses with <i>p</i>.</p><p><b>Extension.</b> Use relativistic <i>E=√(p<sup>2</sup>c<sup>2</sup>+M<sup>2</sup>c<sup>4</sup>)</i>.</p><p><b>Solution audit for Nonrelativistic group velocity.</b> Use this representation: Differentiate dispersion with respect to momentum. Verify it independently: The result reverses with <i>p</i>. Add coherent alternatives before squaring, but name the record before adding distinguishable probabilities. Preserve units and normalization. For the extension-Use relativistic <i>E=√(p<sup>2</sup>c<sup>2</sup>+M<sup>2</sup>c<sup>4</sup>)</i>.-identify the first equation changed.</p>",
+    "heading": "Worked Example 5 - Nonrelativistic group velocity",
+    "kind": "example"
+   },
+   {
+    "body": "<p><b>Problem.</b> A constant <i>V<sub>0</sub></i> is applied to all components for time <i>T</i>.</p><p><b>Representation.</b> Treat it as an energy offset.</p><p><b>Solution.</b> The state gains <i>e<sup>−iV</sup><sub>0</sub><sup>T/</sup></i><sup>ℏ</sup>.</p><p><b>Physical interpretation.</b> No force or internal relative phase results from a universal constant potential.</p><p><b>Verification.</b> ∇ <i>V<sub>0</sub>=0</i>.</p><p><b>Extension.</b> Apply the potential to one interferometer arm only.</p><p><b>Solution audit for Constant potential phase.</b> Use this representation: Treat it as an energy offset. Verify it independently: ∇ <i>V<sub>0</sub>=0</i>. Add coherent alternatives before squaring, but name the record before adding distinguishable probabilities. Preserve units and normalization. For the extension-Apply the potential to one interferometer arm only.-identify the first equation changed.</p>",
+    "heading": "Worked Example 6 - Constant potential phase",
+    "kind": "example"
+   },
+   {
+    "body": "<p><b>Problem.</b> A particle crosses from <i>V<sub>1</sub></i> to <i>V<sub>2</sub></i> without time-dependent driving.</p><p><b>Representation.</b> Set total energy equal on both sides.</p><p><b>Solution.</b> <i>p<sub>2</sub><sup>2</sup>=p<sub>1</sub> <sup>2</sup>+2M(V<sub>1</sub>-V<sub>2</sub>)</i>.</p><p><b>Physical interpretation.</b> Temporal frequency is conserved while spatial wavelength changes.</p><p><b>Verification.</b> Lower potential gives larger momentum.</p><p><b>Extension.</b> Choose <i>V<sub>2</sub></i> high enough to make <i>p<sub>2</sub></i> imaginary.</p><p><b>Solution audit for Momentum in two static regions.</b> Use this representation: Set total energy equal on both sides. Verify it independently: Lower potential gives larger momentum. Add coherent alternatives before squaring, but name the record before adding distinguishable probabilities. Preserve units and normalization. For the extension-Choose <i>V<sub>2</sub></i> high enough to make <i>p<sub>2</sub></i> imaginary.-identify the first equation changed.</p>",
+    "heading": "Worked Example 7 - Momentum in two static regions",
+    "kind": "example"
+   },
+   {
+    "body": "<p><b>Problem.</b> A rectangular barrier has <i>V<sub>0</sub>&gt;E</i> and width <i>a</i>. Derive the internal form and leading thick-barrier transmission scale.</p><p><b>Representation.</b> Solve the stationary equation in all three regions and enforce continuity of <i>ψ</i> and <i>ψ'</i> at both boundaries.</p><p><b>Solution.</b> Outside, <i>k=√(2ME)/</i>ℏ; inside, <i>κ=√(2M(V<sub>0</sub>-E))/</i>ℏ and <i>ψ=Be<sup>κ x</sup>+Ce<sup>−κ x</sup></i>. Matching at <i>0</i> and <i>a</i> connects the decaying tail to a transmitted wave. For <i>κ a&gt;&gt;1</i>, the dominant scale is <i>T ∝ e<sup>−2κ a</sup></i>, with a boundary-matching prefactor that cannot be obtained from the exponent alone.</p><p><b>Physical interpretation.</b> Nonzero transmission comes from a globally matched stationary amplitude, not a classically allowed hidden path.</p><p><b>Verification.</b> The semi-infinite limit removes the transmitted region and rejects the growing asymptotic branch; <i>a→0</i> removes exponential suppression.</p><p><b>Extension.</b> Derive the exact rectangular-barrier prefactor.</p><p><b>Solution audit for Forbidden-region decay.</b> Use this representation: Solve the stationary equation in all three regions and enforce continuity of <i>ψ</i> and <i>ψ'</i> at both boundaries. Verify it independently: The semi-infinite limit removes the transmitted region and rejects the growing asymptotic branch; <i>a→0</i> removes exponential suppression. Add coherent alternatives before squaring, but name the record before adding distinguishable probabilities. Preserve units and normalization. For the extension-Derive the exact rectangular-barrier prefactor.-identify the first equation changed.</p>",
+    "heading": "Worked Example 8 - Forbidden-region decay",
+    "kind": "example"
+   },
+   {
+    "body": "<p><b>Problem.</b> For <i>H=p<sup>2</sup>/(2M)+V(x)</i>, derive both first-moment equations from expectation integrals.</p><p><b>Representation.</b> Differentiate each integral, substitute Schrödinger and conjugate equations, and integrate by parts with vanishing boundary terms.</p><p><b>Solution.</b> For ⟨ <i>x</i>⟩<i>=∫ψ<sup>*</sup>xψ dx</i>, the potential terms cancel and kinetic integration by parts gives <i>d</i>⟨ <i>x</i>⟩<i>/dt=</i>⟨ <i>p</i>⟩<i>/M</i>. For ⟨ <i>p</i>⟩<i>=∫ψ<sup>*</sup>(-i</i>ℏ<i>∂<sub>x</sub>)ψ dx</i>, kinetic terms cancel and the remaining potential derivative gives <i>d</i>⟨ <i>p</i>⟩<i>/dt=-</i>⟨ <i>V'(x)</i>⟩.</p><p><b>Physical interpretation.</b> The mean feels the mean force exactly, but one Newtonian path needs the extra narrow-packet approximation.</p><p><b>Verification.</b> For <i>V=ax<sup>2</sup>/2</i>, ⟨ <i>V'(x)</i>⟩<i>=a</i>⟨ <i>x</i>⟩, so first moments close exactly.</p><p><b>Extension.</b> Differentiate ⟨ <i>x<sup>2</sup></i>⟩<i>-</i>⟨ <i>x</i>⟩<i><sup>2</sup></i> to expose packet spreading.</p><p><b>Solution audit for Ehrenfest force.</b> Use this representation: Differentiate each integral, substitute Schrödinger and conjugate equations, and integrate by parts with vanishing boundary terms. Verify it independently: For <i>V=ax<sup>2</sup>/2</i>, ⟨ <i>V'(x)</i>⟩<i>=a</i>⟨ <i>x</i>⟩, so first moments close exactly. Add coherent alternatives before squaring, but name the record before adding distinguishable probabilities. Preserve units and normalization. For the extension-Differentiate ⟨ <i>x<sup>2</sup></i>⟩<i>-</i>⟨ <i>x</i>⟩<i><sup>2</sup></i> to expose packet spreading.-identify the first equation changed.</p>",
+    "heading": "Worked Example 9 - Ehrenfest force",
+    "kind": "example"
+   },
+   {
+    "body": "<p><b>Problem.</b> A beam of momentum <i>p</i> and speed <i>v</i> crosses a strip of width <i>w</i> with slowly varying transverse potential <i>V(y)</i>. Derive its small deflection.</p><p><b>Representation.</b> Compute the position-dependent transit phase, differentiate it to get transverse wave number, and divide by the longitudinal wave number.</p><p><b>Solution.</b> The interaction time is <i>w/v</i>, so <i>δφ(y)=-V(y)w/(</i>ℏ <i>v)</i>. Therefore <i>δ k<sub>y</sub>=∂<sub>y</sub>δφ=-wV'(y)/(</i>ℏ <i>v)</i>. Since <i>k<sub>x</sub>=p/</i>ℏ, <i>δθ ≈ δ k<sub>y</sub>/k<sub>x</sub>=-wV'(y)/(pv)</i>. Equivalently ℏ<i>δ k<sub>y</sub>=F<sub>y</sub>w/v</i>.</p><p><b>Physical interpretation.</b> A force law emerges quantitatively from a measurable phase gradient.</p><p><b>Verification.</b> <i>[wV']=[energy]</i>, while <i>pv</i> is also energy, so the angle is dimensionless.</p><p><b>Extension.</b> Let the force vary enough across the beam to focus or aberrate the wavefront.</p><p><b>Solution audit for Phase-front deflection.</b> Use this representation: Compute the position-dependent transit phase, differentiate it to get transverse wave number, and divide by the longitudinal wave number. Verify it independently: <i>[wV']=[energy]</i>, while <i>pv</i> is also energy, so the angle is dimensionless. Add coherent alternatives before squaring, but name the record before adding distinguishable probabilities. Preserve units and normalization. For the extension-Let the force vary enough across the beam to focus or aberrate the wavefront.-identify the first equation changed.</p>",
+    "heading": "Worked Example 10 - Phase-front deflection",
+    "kind": "example"
+   },
+   {
+    "body": "<p><b>Problem.</b> A <i>+x</i> spin enters a positive <i>z</i>-field with <i>H=-μ Bσ<sub>z</sub></i>. Determine its signed azimuth and <i>+y</i> probability.</p><p><b>Representation.</b> Evolve the two energy components, form their ratio in the standard direction-spinor convention, and project onto <i>+y</i>.</p><p><b>Solution.</b> With <i>a=μ B/</i>ℏ, <i>C<sub>±</sub>=2<sup>−1/2</sup>e<sup>± iat</sup></i>, so <i>C<sub>-</sub>/C<sub>+</sub>=e<sup>−2iat</sup>=e<sup>iφ</sup></i> and <i>φ=-2at</i>. Projection gives <i>P(+y)=[1-sin(2at)]/2</i>. At <i>t=π/(4a)</i>, the state points along <i>-y</i> and <i>P(+y)=0</i>.</p><p><b>Physical interpretation.</b> The sign of the relative phase fixes precession sense; the magnitude <i>2μ B/</i>ℏ alone is incomplete.</p><p><b>Verification.</b> At <i>t=0</i>, both <i>y</i> outcomes have probability one half, while reversing <i>B</i> reverses the sine term.</p><p><b>Extension.</b> Multiply detector counts by a muon survival envelope <i>e<sup>−t/τ</sup><sub>μ</sub></i> with <i>τ<sub>μ</sub>≈2.2 μs</i>.</p><p><b>Solution audit for Spin phase evolution.</b> Use this representation: Evolve the two energy components, form their ratio in the standard direction-spinor convention, and project onto <i>+y</i>. Verify it independently: At <i>t=0</i>, both <i>y</i> outcomes have probability one half, while reversing <i>B</i> reverses the sine term. Add coherent alternatives before squaring, but name the record before adding distinguishable probabilities. Preserve units and normalization. For the extension-Multiply detector counts by a muon survival envelope <i>e<sup>−t/τ</sup><sub>μ</sub></i> with <i>τ<sub>μ</sub>≈2.2 μs</i>.-identify the first equation changed.</p>",
+    "heading": "Worked Example 11 - Spin phase evolution",
+    "kind": "example"
+   },
+   {
+    "body": "<p><b>Problem.</b> Find the chance that the previous spin remains <i>+x</i> after time <i>t</i>.</p><p><b>Representation.</b> Add the two return amplitudes before squaring.</p><p><b>Solution.</b> <i>P(+x,t)=cos<sup>2</sup>(μ Bt/</i>ℏ<i>)</i>.</p><p><b>Physical interpretation.</b> The Bloch direction precesses at <i>2μ B/</i>ℏ.</p><p><b>Verification.</b> The probability lies between zero and one.</p><p><b>Extension.</b> Reverse <i>B</i> and compare directional evolution.</p><p><b>Solution audit for Precession probability.</b> Use this representation: Add the two return amplitudes before squaring. Verify it independently: The probability lies between zero and one. Add coherent alternatives before squaring, but name the record before adding distinguishable probabilities. Preserve units and normalization. For the extension-Reverse <i>B</i> and compare directional evolution.-identify the first equation changed.</p>",
+    "heading": "Worked Example 12 - Precession probability",
+    "kind": "example"
+   },
+   {
+    "body": "<p><b>Problem.</b> A metastable alpha cluster strikes its barrier about <i>10<sup>21</sup></i> times per second and has WKB transmission <i>10<sup>−38</sup></i> per encounter. Estimate its lifetime.</p><p><b>Representation.</b> Treat escape attempts as a small independent rate <i>Γ=ν T</i>, then invert the rate.</p><p><b>Solution.</b> <i>Γ~10<sup>21</sup>×10<sup>−38</sup>=10<sup>−17</sup> s<sup>−1</sup></i>. Thus <i>τ~1/Γ=10<sup>17</sup> s≈3×10<sup>9</sup></i> years. If the WKB exponent <i>2G</i> increases by <i>ln10</i>, <i>T</i> drops by ten and the lifetime grows by ten.</p><p><b>Physical interpretation.</b> An ordinary microscopic attempt time becomes a geological lifetime because of exponential barrier sensitivity.</p><p><b>Verification.</b> Rate has inverse-time units and the quoted lifetime conversion uses about <i>3.16×10<sup>7</sup></i> seconds per year.</p><p><b>Extension.</b> Explain qualitatively why a larger alpha energy shortens the forbidden interval and lifetime.</p><p><b>Solution audit for Alpha lifetime scale.</b> Use this representation: Treat escape attempts as a small independent rate <i>Γ=ν T</i>, then invert the rate. Verify it independently: Rate has inverse-time units and the quoted lifetime conversion uses about <i>3.16×10<sup>7</sup></i> seconds per year. Add coherent alternatives before squaring, but name the record before adding distinguishable probabilities. Preserve units and normalization. For the extension-Explain qualitatively why a larger alpha energy shortens the forbidden interval and lifetime.-identify the first equation changed.</p>",
+    "heading": "Worked Example 13 - Alpha lifetime scale",
+    "kind": "example"
+   },
+   {
+    "body": "<p><b>Question.</b> Why can a stationary state have a time-dependent amplitude?</p>",
+    "heading": "Concept Check 1",
+    "kind": "check",
+    "answer": "<p><b>Answer.</b> Its entire state gains one common unit-modulus phase, which cancels from probabilities.</p>"
+   },
+   {
+    "body": "<p><b>Question.</b> Why is a finite-lived excited level not an exact energy eigenstate?</p>",
+    "heading": "Concept Check 2",
+    "kind": "check",
+    "answer": "<p><b>Answer.</b> Decay couples it to atom-plus-field states and gives a finite spectral width.</p>"
+   },
+   {
+    "body": "<p><b>Question.</b> What moves at the group velocity?</p>",
+    "heading": "Concept Check 3",
+    "kind": "check",
+    "answer": "<p><b>Answer.</b> The envelope of a narrow superposition of nearby momenta, which carries the probability lump.</p>"
+   },
+   {
+    "body": "<p><b>Question.</b> Does a constant potential cause a force?</p>",
+    "heading": "Concept Check 4",
+    "kind": "check",
+    "answer": "<p><b>Answer.</b> No. It adds a common phase when it acts equally on all relevant components, because its gradient is zero.</p>"
+   },
+   {
+    "body": "<p><b>Question.</b> Does tunneling violate energy conservation?</p>",
+    "heading": "Concept Check 5",
+    "kind": "check",
+    "answer": "<p><b>Answer.</b> No. A stationary tunneling state retains one total energy while its wave number becomes imaginary in the barrier.</p>"
+   },
+   {
+    "body": "<p><b>Question.</b> When does Ehrenfest motion look Newtonian?</p>",
+    "heading": "Concept Check 6",
+    "kind": "check",
+    "answer": "<p><b>Answer.</b> When the packet remains narrow and the potential gradient varies little across it.</p>"
+   },
+   {
+    "body": "<p><b>Question.</b> Why is a broad packet's mean not automatically a classical trajectory?</p>",
+    "heading": "Concept Check 7",
+    "kind": "check",
+    "answer": "<p><b>Answer.</b> The mean may lie between separated branches and need not describe any localized outcome.</p>"
+   },
+   {
+    "body": "<p><b>Question.</b> What sets spin-precession frequency in the stated model?</p>",
+    "heading": "Concept Check 8",
+    "kind": "check",
+    "answer": "<p><b>Answer.</b> The relative energy splitting <i>2μ B</i>, giving angular frequency <i>2μ B/</i>ℏ.</p>"
+   }
+  ]
+ },
+ {
+  "id": "review",
+  "title": "Review and reference",
+  "page": 27,
+  "groups": [
+   {
+    "body": "<p>Stationary does not mean phase-free, spatially fixed, or classically motionless; it means that a single energy phase cancels from time-independent probabilities. A finite-lived excited atom is not an exact isolated energy eigenstate. A plane wave is not a localized particle, and phase velocity is not the packet or signal velocity. A constant potential produces no force when it acts universally, though a path-dependent potential creates measurable relative phase. Tunneling neither borrows energy nor supplies a hidden classical route through the barrier. Ehrenfest's theorem governs averages and yields one Newtonian trajectory only with localization and smoothness assumptions. Spin precession is quantum relative-phase evolution; the level splitting is <i>2μ B</i>, so the direction precesses at <i>2μ B/</i>ℏ.</p>",
+    "heading": "Common mistake",
+    "kind": "alert"
+   },
+   {
+    "body": "<p>Time-independent energy eigenstates evolve by <i>e<sup>−iEt/</sup></i><sup>ℏ</sup>, leaving their probabilities stationary; coherent energy differences produce beats. Free momentum states have phase <i>e<sup>i(</sup></i> <b><i><sup>p</sup></i></b> <i><sup>·</sup></i> <b><i><sup>r</sup></i></b> <i><sup>−Et)/</sup></i><sup>ℏ</sup>, wavelength <i>h/p</i>, and packet group velocity ∇ <b><i><sub>p</sub></i></b> <i>E</i>. Potential energy enters the Hamiltonian and phase: universal constants are global offsets, static spatial changes conserve total energy, and forbidden regions have exponential scale <i>κ=√(2M(V-E))/</i>ℏ. Ehrenfest relations are exact for first moments, while Newton's law requires a narrow packet in a smooth potential. In a uniform magnetic field, two spin components acquire opposite phases; their relative rate <i>2μ B/</i>ℏ rotates the Bloch direction and produces transverse probabilities such as <i>cos<sup>2</sup>(μ Bt/</i>ℏ<i>)</i>.</p>",
+    "heading": "Chapter summary",
+    "major": true
+   },
+   {
+    "heading": "Formula sheet",
+    "kind": "part",
+    "body": ""
+   },
+   {
+    "body": "<span class=\"fl-display\">E=\\hbar \\omega =Mc^2,\\quad |\\psi (t)\\rangle =e^{-iEt/\\hbar }|E\\rangle ,\\quad\\Delta p=0\\Rightarrow\\Delta x\\to\\infty,\\quad\\Delta\\omega =\\frac{E_2-E_1}\\hbar</span>",
+    "heading": "7-1 Atoms at rest; stationary states"
+   },
+   {
+    "body": "<span class=\"fl-display\">\\Phi=-\\frac{P_\\mu  X^\\mu }\\hbar =\\frac{\\mathbf p\\cdot \\mathbf r-Et}\\hbar ,\\quad E^2=p^2c^2+M^2c^4,\\quad\\mathbf v_g=\\nabla _{\\mathbf p}E</span>",
+    "heading": "7-2 Uniform motion"
+   },
+   {
+    "body": "<span class=\"fl-display\">i\\hbar \\frac{\\partial \\psi }{\\partial t}=\\left[-\\frac{\\hbar ^2}{2M}\\nabla ^2+V\\right]\\psi ,\\quad E=\\frac{p^2}{2M}+V,\\quad\\kappa=\\frac{\\sqrt{2M(V-E)}}\\hbar</span>",
+    "heading": "7-3 Potential energy; energy conservation"
+   },
+   {
+    "body": "<span class=\"fl-display\">\\frac{d\\langle \\mathbf r\\rangle }{dt}=\\frac{\\langle \\mathbf p\\rangle }M,\\quad\\frac{d\\langle \\mathbf p\\rangle }{dt}=-\\langle \\nabla  V\\rangle ,\\quad\\langle \\nabla  V\\rangle \\simeq\\nabla  V(\\langle \\mathbf r\\rangle )</span>",
+    "heading": "7-4 Forces; the classical limit"
+   },
+   {
+    "body": "<span class=\"fl-display\">C_+(t)=C_+(0)e^{i\\mu  Bt/\\hbar },\\quad C_-(t)=C_-(0)e^{-i\\mu  Bt/\\hbar },\\quad\\frac{d\\phi }{dt}=-\\frac{2\\mu  B}\\hbar ,\\quad|\\omega _L|=\\frac{2\\mu  B}\\hbar</span>",
+    "heading": "7-5 The \"precession\" of a spin one-half particle"
+   },
+   {
+    "body": "<ul><li><b>Stationary state.</b> Energy eigenstate whose time dependence is one common phase.</li><li><b>Dynamical phase.</b> Factor <i>e<sup>−iEt/</sup></i><sup>ℏ</sup> accumulated by an energy component.</li><li><b>Quantum beat.</b> Observable oscillation from interference of different energy components.</li><li><b>Lifetime broadening.</b> Energy or frequency width associated with finite survival time.</li><li><b>Plane wave.</b> Ideal definite-momentum amplitude of uniform spatial magnitude.</li><li><b>De Broglie wavelength.</b> Matter-wave wavelength <i>h/p</i>.</li><li><b>Group velocity.</b> Derivative of energy with respect to momentum for a narrow packet.</li><li><b>Wave packet.</b> Localized interference envelope built from multiple momenta.</li><li><b>Potential energy.</b> Position- and possibly time-dependent Hamiltonian contribution.</li><li><b>Evanescent amplitude.</b> Exponential spatial solution in a classically forbidden region.</li><li><b>Tunneling.</b> Nonzero transmission through a finite forbidden region.</li><li><b>Ehrenfest theorem.</b> Exact equations relating rates of expectation values to mean velocity and force.</li><li><b>Classical limit.</b> Regime where localized quantum evolution approximates classical motion.</li><li><b>Phase gradient.</b> Spatial rate of quantum phase associated with momentum.</li><li><b>Magnetic-energy splitting.</b> Difference between spin-component energies in a field.</li><li><b>Larmor precession.</b> Rotation of spin measurement direction caused by relative magnetic phases.</li></ul>",
+    "heading": "Glossary",
+    "major": true
+   }
+  ]
+ }
+]);

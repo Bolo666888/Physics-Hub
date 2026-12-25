@@ -1,0 +1,674 @@
+Feynman.add('3-08', 'practice', {
+ "questions": [
+  {
+   "id": "MCQ-01",
+   "page": 4,
+   "prompt": "<p>For a preparation <i>|ψ</i>⟩ and outcome test <i>|φ</i>⟩, which ordered inner product is the transition amplitude?</p>",
+   "choices": [
+    "⟨<i>ψ|φ</i>⟩ without conjugation",
+    "<i>|</i>⟨<i>φ|ψ</i>⟩<i>|</i>",
+    "⟨<i>φ|ψ</i>⟩",
+    "⟨<i>ψ|ψ</i>⟩<i>+</i>⟨<i>φ|φ</i>⟩"
+   ]
+  },
+  {
+   "id": "MCQ-02",
+   "page": 4,
+   "prompt": "<p>What is the norm of a normalized ket?</p>",
+   "choices": [
+    "⟨<i>ψ|ψ</i>⟩<i>=1</i>",
+    "It equals an arbitrary complex phase.",
+    "It must be zero because bras and kets cancel.",
+    "It equals the Hilbert-space dimension."
+   ]
+  },
+  {
+   "id": "MCQ-03",
+   "page": 4,
+   "prompt": "<p>Which relation expresses completeness of an orthonormal discrete basis?</p>",
+   "choices": [
+    "<i>Σ<sub>i</sub>|i</i>⟩<i>=I</i>",
+    "<i>Σ<sub>i</sub>|i</i>⟩⟨ <i>i|=I</i>",
+    "<i>Σ<sub>i</sub></i>⟨ <i>i|i</i>⟩<i>=1</i> for every dimension",
+    "<i>|i</i>⟩⟨ <i>j|=0</i> for all indices"
+   ]
+  },
+  {
+   "id": "MCQ-04",
+   "page": 4,
+   "prompt": "<p>If <i>C<sub>i</sub>=</i>⟨ <i>i|ψ</i>⟩, what is the probability of basis outcome <i>i</i>?</p>",
+   "choices": [
+    "<i>C<sub>i</sub><sup>2</sup></i> even when complex",
+    "<i>C<sub>i</sub></i>",
+    "<i>1-C<sub>i</sub></i>",
+    "<i>|C<sub>i</sub>|<sup>2</sup></i>"
+   ]
+  },
+  {
+   "id": "MCQ-05",
+   "page": 5,
+   "prompt": "<p>For component columns <i>C</i> and <i>D</i>, which inner product is correct?</p>",
+   "choices": [
+    "<i>D<sup>T</sup>C</i> in every complex problem",
+    "<i>C</i><sup>†</sup> <i>D</i> with no change in meaning",
+    "<i>D</i><sup>†</sup> <i>C=Σ<sub>i</sub>D<sub>i</sub><sup>*</sup>C<sub>i</sub></i>",
+    "<i>Σ<sub>i</sub>|D<sub>i</sub>C<sub>i</sub>|</i>"
+   ]
+  },
+  {
+   "id": "MCQ-06",
+   "page": 5,
+   "prompt": "<p>What property must a basis-change matrix have to preserve every inner product?</p>",
+   "choices": [
+    "It must be unitary.",
+    "It must have only positive entries.",
+    "It must be diagonal in the old basis.",
+    "Its entries must sum to one."
+   ]
+  },
+  {
+   "id": "MCQ-07",
+   "page": 5,
+   "prompt": "<p>A two-state and a three-state system are combined. What is the joint dimension?</p>",
+   "choices": [
+    "Five.",
+    "Six.",
+    "Three.",
+    "Two unless the systems interact."
+   ]
+  },
+  {
+   "id": "MCQ-08",
+   "page": 5,
+   "prompt": "<p>Which basis is universally privileged by the abstract quantum formalism?</p>",
+   "choices": [
+    "Only position.",
+    "No single basis; usefulness depends on the Hamiltonian and question.",
+    "Only energy.",
+    "Only the detector's classical pointer coordinates at all times."
+   ]
+  },
+  {
+   "id": "MCQ-09",
+   "page": 5,
+   "prompt": "<p>What does an effective Hilbert-space truncation risk omitting?</p>",
+   "choices": [
+    "Leakage into additional internal, continuum, or high-energy states.",
+    "Only an irrelevant global phase.",
+    "The complex conjugate of every retained state.",
+    "Unitarity within every enlarged physical situation automatically."
+   ]
+  },
+  {
+   "id": "MCQ-10",
+   "page": 6,
+   "prompt": "<p>Which propagator relation expresses evolution through an intermediate time?</p>",
+   "choices": [
+    "<i>U(t<sub>3</sub>,t<sub>1</sub>)=U(t<sub>2</sub>,t<sub>1</sub>)U(t<sub>3</sub>,t<sub>2</sub>)</i> regardless of order",
+    "<i>U(t<sub>3</sub>,t<sub>1</sub>)=U(t<sub>3</sub>,t<sub>2</sub>)+U(t<sub>2</sub>,t<sub>1</sub>)</i>",
+    "<i>U(t<sub>3</sub>,t<sub>1</sub>)=U(t<sub>3</sub>,t<sub>2</sub>)U(t<sub>2</sub>,t<sub>1</sub>)</i>",
+    "<i>U(t<sub>3</sub>,t<sub>1</sub>)=|U(t<sub>3</sub>,t<sub>2</sub>)|<sup>2</sup></i>"
+   ]
+  },
+  {
+   "id": "MCQ-11",
+   "page": 6,
+   "prompt": "<p>What does unitarity conserve?</p>",
+   "choices": [
+    "Every individual basis probability separately.",
+    "All inner products and therefore total probability.",
+    "Only the Hamiltonian's diagonal entries.",
+    "The numerical components in every basis."
+   ]
+  },
+  {
+   "id": "MCQ-12",
+   "page": 6,
+   "prompt": "<p>What is the first-order short-time propagator for Hamiltonian <i>H</i>?</p>",
+   "choices": [
+    "<i>I+HΔ t</i> with no factor of <i>i/</i>ℏ",
+    "<i>I-iHΔ t/</i>ℏ<i>+O(Δ t<sup>2</sup>)</i>",
+    "<i>H-iIΔ t/</i>ℏ",
+    "<i>|H|<sup>2</sup>Δ t</i>"
+   ]
+  },
+  {
+   "id": "MCQ-13",
+   "page": 6,
+   "prompt": "<p>Which component equation follows from the Hamiltonian matrix?</p>",
+   "choices": [
+    "<i>i</i>ℏ<i>(d(C)/dt)<sub>i</sub>=Σ<sub>j</sub>H<sub>ij</sub>C<sub>j</sub></i>",
+    "<i>(d(C)/dt)<sub>i</sub>=|H<sub>ii</sub>|<sup>2</sup>C<sub>i</sub></i> only",
+    "<i>i</i>ℏ<i>(d(C)/dt)<sub>i</sub>=Σ<sub>j</sub>|H<sub>ij</sub>|<sup>2</sup></i>",
+    "<i>C<sub>i</sub>=H<sub>ii</sub></i> at every time"
+   ]
+  },
+  {
+   "id": "MCQ-14",
+   "page": 6,
+   "prompt": "<p>What condition on <i>H</i> guarantees norm conservation for every closed-system state?</p>",
+   "choices": [
+    "<i>H=-H</i><sup>†</sup>",
+    "<i>H<sub>ij</sub>≥0</i> for every entry",
+    "<i>H<sup>2</sup>=0</i>",
+    "<i>H=H</i><sup>†</sup>"
+   ]
+  },
+  {
+   "id": "MCQ-15",
+   "page": 7,
+   "prompt": "<p>What happens when <i>E<sub>c</sub>I</i> is added to a closed Hamiltonian?</p>",
+   "choices": [
+    "All transition probabilities double.",
+    "Every state gains the same global dynamical phase.",
+    "Every energy gap increases by <i>E<sub>c</sub></i>.",
+    "The Hamiltonian ceases to be Hermitian."
+   ]
+  },
+  {
+   "id": "MCQ-16",
+   "page": 7,
+   "prompt": "<p>What are Hamiltonian eigenvectors physically?</p>",
+   "choices": [
+    "Always localized detector paths.",
+    "Stationary directions that acquire only dynamical phase under time-independent evolution.",
+    "Matrices with zero norm.",
+    "Probabilities rather than state vectors."
+   ]
+  },
+  {
+   "id": "MCQ-17",
+   "page": 7,
+   "prompt": "<p>In the ammonia localized basis, what symmetry relation holds?</p>",
+   "choices": [
+    "<i>H<sub>11</sub>=-H<sub>22</sub></i> necessarily",
+    "<i>H<sub>12</sub>=0</i> because the configurations are distinct",
+    "<i>H<sub>11</sub>=H<sub>12</sub></i> by normalization",
+    "<i>H<sub>11</sub>=H<sub>22</sub>=E<sub>0</sub></i>"
+   ]
+  },
+  {
+   "id": "MCQ-18",
+   "page": 7,
+   "prompt": "<p>With off-diagonal entries <i>-A</i>, which ammonia state has lower energy?</p>",
+   "choices": [
+    "The antisymmetric state, with <i>E<sub>0</sub>-A</i>.",
+    "The symmetric state, with <i>E<sub>0</sub>-A</i>.",
+    "Both localized states separately remain exact eigenstates.",
+    "The symmetric state, with <i>E<sub>0</sub>+A</i>."
+   ]
+  },
+  {
+   "id": "MCQ-19",
+   "page": 7,
+   "prompt": "<p>What is the ammonia inversion-doublet energy gap?</p>",
+   "choices": [
+    "<i>A</i>",
+    "<i>E<sub>0</sub></i>",
+    "<i>2E<sub>0</sub></i>",
+    "<i>2A</i>"
+   ]
+  },
+  {
+   "id": "MCQ-20",
+   "page": 8,
+   "prompt": "<p>Ammonia starts in <i>|1</i>⟩. What is <i>P<sub>2</sub>(t)</i> in the ideal model?</p>",
+   "choices": [
+    "<i>sin<sup>2</sup>(At/</i>ℏ<i>)</i>",
+    "<i>sin<sup>2</sup>(2At/</i>ℏ<i>)</i>",
+    "<i>e<sup>−2At/</sup></i><sup>ℏ</sup>",
+    "Zero at every time."
+   ]
+  },
+  {
+   "id": "MCQ-21",
+   "page": 8,
+   "prompt": "<p>At what earliest time is ideal localized-state transfer complete?</p>",
+   "choices": [
+    "<i>t=π</i>ℏ<i>/A</i>",
+    "<i>t=</i>ℏ<i>/A</i> exactly",
+    "<i>t=0</i>",
+    "<i>t=π</i>ℏ<i>/(2A)</i>"
+   ]
+  },
+  {
+   "id": "MCQ-22",
+   "page": 8,
+   "prompt": "<p>Why is the common ammonia energy <i>E<sub>0</sub></i> absent from localized probabilities?</p>",
+   "choices": [
+    "It is assumed to be zero by measurement collapse.",
+    "It cancels because energies are not physical.",
+    "It produces the same global phase in both stationary components.",
+    "It is smaller than <i>A</i> in every molecule."
+   ]
+  },
+  {
+   "id": "MCQ-23",
+   "page": 8,
+   "prompt": "<p>What is an off-diagonal Hamiltonian element in a chosen basis?</p>",
+   "choices": [
+    "The probability that a measurement instantly jumps.",
+    "A complex energy-valued coupling that transfers amplitude between basis components.",
+    "A basis-independent energy eigenvalue.",
+    "Necessarily a positive real number."
+   ]
+  },
+  {
+   "id": "MCQ-24",
+   "page": 8,
+   "prompt": "<p>When may an effective Hamiltonian be non-Hermitian?</p>",
+   "choices": [
+    "For any isolated system with exact probability conservation.",
+    "Whenever a basis has complex components.",
+    "Only when every eigenvalue is real.",
+    "When eliminated decay channels are intentionally represented by norm loss in a subsystem."
+   ]
+  },
+  {
+   "id": "MCQ-25",
+   "page": 9,
+   "prompt": "<p>Which statement best describes the two-state ammonia approximation?</p>",
+   "choices": [
+    "It proves ammonia literally has only two states.",
+    "It includes every rotational, vibrational, and collision channel exactly.",
+    "It freezes other molecular degrees of freedom and retains the inversion doublet.",
+    "It is valid at arbitrary energy and field strength."
+   ]
+  },
+  {
+   "id": "MCQ-26",
+   "page": 9,
+   "prompt": "<p>If the preparation and tested outcome are exchanged, what is the new amplitude?</p>",
+   "choices": [
+    "The same amplitude rather than its conjugate.",
+    "⟨<i>ψ|φ</i>⟩<i>=</i>⟨<i>φ|ψ</i>⟩<i><sup>*</sup></i>",
+    "The negative of the amplitude for every pair of states.",
+    "A real number independent of the states."
+   ]
+  },
+  {
+   "id": "MCQ-27",
+   "page": 9,
+   "prompt": "<p>A ket is multiplied by <i>e<sup>iα</sup></i>. What happens to its norm?</p>",
+   "choices": [
+    "It remains one.",
+    "It doubles.",
+    "It acquires the phase <i>e<sup>iα</sup></i>.",
+    "It becomes zero."
+   ]
+  },
+  {
+   "id": "MCQ-28",
+   "page": 9,
+   "prompt": "<p>When <i>Σ<sub>i</sub>|i</i>⟩⟨ <i>i|</i> acts on an arbitrary ket <i>|ψ</i>⟩, which reconstructed expression results?</p>",
+   "choices": [
+    "Only the largest basis component survives.",
+    "The ket becomes the identity operator.",
+    "Every component is replaced by its absolute square.",
+    "<i>|ψ</i>⟩<i>=Σ<sub>i</sub>|i</i>⟩⟨ <i>i|ψ</i>⟩"
+   ]
+  },
+  {
+   "id": "MCQ-29",
+   "page": 9,
+   "prompt": "<p>A unitary basis change is made. What happens to the component list?</p>",
+   "choices": [
+    "It changes, while correctly computed probabilities for a specified physical measurement remain invariant.",
+    "It remains numerically identical.",
+    "It becomes a basis-independent list of probabilities.",
+    "It loses normalization."
+   ]
+  },
+  {
+   "id": "MCQ-30",
+   "page": 10,
+   "prompt": "<p>All components happen to be real. Which simplification is allowed?</p>",
+   "choices": [
+    "The Hermitian rule may be discarded permanently.",
+    "The transpose must be replaced by an absolute value.",
+    "The overlap becomes independent of component order.",
+    "The conjugation becomes numerically invisible, though the Hermitian-inner-product rule remains the reason."
+   ]
+  },
+  {
+   "id": "MCQ-31",
+   "page": 10,
+   "prompt": "<p>Adopt the passive coordinate convention <i>C'=S</i><sup>†</sup> <i>C</i>, where the columns of unitary <i>S</i> are the new orthonormal basis kets written in the old basis. Which operator transformation keeps <i>C'</i><sup>†</sup> <i>A'C'=C</i><sup>†</sup> <i>AC</i>?</p>",
+   "choices": [
+    "<i>A'=SAS</i><sup>†</sup> while the state uses the same stated convention.",
+    "<i>A'=A+S</i>.",
+    "<i>A'=S</i><sup>†</sup> <i>A S</i>, for the stated coordinate convention.",
+    "<i>A'=|S|<sup>2</sup>A</i>."
+   ]
+  },
+  {
+   "id": "MCQ-32",
+   "page": 10,
+   "prompt": "<p>If the joint coefficients cannot factor, what is the state called?</p>",
+   "choices": [
+    "A classical mixture.",
+    "A separable product state.",
+    "Entangled.",
+    "A state with zero norm."
+   ]
+  },
+  {
+   "id": "MCQ-33",
+   "page": 10,
+   "prompt": "<p>For a time-independent Hamiltonian, which basis often simplifies evolution most?</p>",
+   "choices": [
+    "An energy eigenbasis.",
+    "The localized basis in every problem.",
+    "The position basis even when no position degree is retained.",
+    "Any randomly selected incomplete basis."
+   ]
+  },
+  {
+   "id": "MCQ-34",
+   "page": 10,
+   "prompt": "<p>A hydrogen atom is probed at energies well below roughly <i>10 eV</i>, with no internal transition driven. Which truncation is often useful?</p>",
+   "choices": [
+    "Resolve ionized proton-electron continuum states even though the probe cannot reach them.",
+    "Assume the one-object model remains exact above every excitation and ionization threshold.",
+    "Treat the ground-state atom as one effective object while monitoring the omitted internal gap.",
+    "Delete center-of-mass motion because internal excitation is energetically inaccessible."
+   ]
+  },
+  {
+   "id": "MCQ-35",
+   "page": 11,
+   "prompt": "<p>A state passes first through device <i>A</i> and then through device <i>B</i>. Which total operator acts on the input ket?</p>",
+   "choices": [
+    "<i>BA</i>.",
+    "<i>AB</i>, with the first device written leftmost.",
+    "<i>A+B</i>, because serial amplitudes add directly.",
+    "<i>|B|<sup>2</sup>|A|<sup>2</sup></i>, with each device converted to probabilities first."
+   ]
+  },
+  {
+   "id": "MCQ-36",
+   "page": 11,
+   "prompt": "<p>A closed system evolves backward from <i>t<sub>2</sub></i> to <i>t<sub>1</sub></i>. What is the inverse?</p>",
+   "choices": [
+    "<i>U(t<sub>2</sub>,t<sub>1</sub>)</i> itself.",
+    "<i>-U(t<sub>2</sub>,t<sub>1</sub>)</i>.",
+    "<i>U(t<sub>1</sub>,t<sub>2</sub>)=U(t<sub>2</sub>,t<sub>1</sub>)</i><sup>†</sup>",
+    "<i>|U(t<sub>2</sub>,t<sub>1</sub>)|<sup>2</sup></i>."
+   ]
+  },
+  {
+   "id": "MCQ-37",
+   "page": 11,
+   "prompt": "<p>For constant <i>H</i>, what finite-time map follows?</p>",
+   "choices": [
+    "<i>I+iHt/</i>ℏ.",
+    "<i>U(t)=e<sup>−iHt/</sup></i><sup>ℏ</sup>",
+    "<i>H<sup>2</sup>t</i>.",
+    "<i>e<sup>−iIt/</sup></i><sup>ℏ</sup> independent of <i>H</i>."
+   ]
+  },
+  {
+   "id": "MCQ-38",
+   "page": 11,
+   "prompt": "<p>If every off-diagonal Hamiltonian entry vanishes in a chosen basis, how does each component evolve?</p>",
+   "choices": [
+    "Every component remains constant rather than acquiring phase.",
+    "Each component evolves independently by its diagonal energy phase.",
+    "All diagonal energies must be equal.",
+    "The state instantly becomes one eigenbasis vector."
+   ]
+  },
+  {
+   "id": "MCQ-39",
+   "page": 11,
+   "prompt": "<p>If <i>H<sub>12</sub>=re<sup>iθ</sup></i>, what is <i>H<sub>21</sub></i>?</p>",
+   "choices": [
+    "<i>re<sup>iθ</sup></i>.",
+    "<i>-re<sup>−iθ</sup></i>.",
+    "<i>r<sup>2</sup></i>.",
+    "<i>re<sup>−iθ</sup></i>"
+   ]
+  },
+  {
+   "id": "MCQ-40",
+   "page": 12,
+   "prompt": "<p>The offset is applied only to one basis state. What can happen?</p>",
+   "choices": [
+    "Only an unobservable global phase changes.",
+    "The relative phase remains fixed because the Hamiltonian is diagonal.",
+    "Both basis populations must become equal.",
+    "A relative phase or detuning changes observable dynamics."
+   ]
+  },
+  {
+   "id": "MCQ-41",
+   "page": 12,
+   "prompt": "<p>A coherent superposition contains two different energy eigenvalues. What can develop?</p>",
+   "choices": [
+    "An observable relative phase at the energy-gap frequency.",
+    "No time dependence because both components are stationary separately.",
+    "Only a common phase at <i>(E<sub>1</sub>+E<sub>2</sub>)/</i>ℏ.",
+    "An irreversible decay with rate <i>|E<sub>2</sub>-E<sub>1</sub>|/</i>ℏ."
+   ]
+  },
+  {
+   "id": "MCQ-42",
+   "page": 12,
+   "prompt": "<p>An external static bias distinguishes the two sides. What changes first?</p>",
+   "choices": [
+    "The off-diagonal coupling becomes zero.",
+    "The two diagonal energies remain equal by normalization.",
+    "The two diagonal energies become unequal.",
+    "The Hamiltonian ceases to be Hermitian."
+   ]
+  },
+  {
+   "id": "MCQ-43",
+   "page": 12,
+   "prompt": "<p>Rephase <i>|2</i>⟩<i>→-|2</i>⟩. What remains invariant?</p>",
+   "choices": [
+    "The energy eigenvalues and all probabilities remain invariant, although displayed coupling and eigenvector signs change.",
+    "The symmetric and antisymmetric labels exchange physical energies.",
+    "The gap changes sign and becomes observable as a negative probability.",
+    "The localized probabilities change despite consistent rephasing."
+   ]
+  },
+  {
+   "id": "MCQ-44",
+   "page": 12,
+   "prompt": "<p>What is the relative phase angular rate of the two stationary states?</p>",
+   "choices": [
+    "<i>2A/</i>ℏ",
+    "<i>A/</i>ℏ.",
+    "<i>E<sub>0</sub>/</i>ℏ.",
+    "<i>2E<sub>0</sub>/</i>ℏ."
+   ]
+  },
+  {
+   "id": "MCQ-45",
+   "page": 13,
+   "prompt": "<p>Set <i>A=0</i>. What result follows?</p>",
+   "choices": [
+    "It continues to oscillate at the original rate.",
+    "The molecule remains in its initial localized basis state.",
+    "It transfers completely at every nonzero time.",
+    "It decays exponentially from state 1."
+   ]
+  },
+  {
+   "id": "MCQ-46",
+   "page": 13,
+   "prompt": "<p>For ammonia inversion with first complete transfer at <i>t=π</i>ℏ<i>/(2A)</i>, where is the population after twice the transfer time?</p>",
+   "choices": [
+    "Back in the initial localized state.",
+    "It remains entirely in the opposite state.",
+    "It becomes an incoherent equal mixture.",
+    "Its norm becomes two."
+   ]
+  },
+  {
+   "id": "MCQ-47",
+   "page": 13,
+   "prompt": "<p>A side-dependent field adds opposite diagonal shifts. Which quantity becomes observable?</p>",
+   "choices": [
+    "Only the common <i>E<sub>0</sub></i> phase becomes observable.",
+    "No relative phase changes.",
+    "The relative energy shift and the resulting changed mixing and phases.",
+    "The two localized states remain exactly degenerate."
+   ]
+  },
+  {
+   "id": "MCQ-48",
+   "page": 13,
+   "prompt": "<p>The basis is changed to diagonalize <i>H</i>. What becomes of the off-diagonal couplings?</p>",
+   "choices": [
+    "They remain as physical forces even though the matrix is diagonal.",
+    "The eigenvalues become zero.",
+    "They vanish in that energy eigenbasis, while their physical effect appears in the relation between energy and original basis states.",
+    "The localized basis and energy basis become the same without changing coordinates."
+   ]
+  },
+  {
+   "id": "MCQ-49",
+   "page": 13,
+   "prompt": "<p>The decay products are added back to the Hilbert space. What should happen to the full Hamiltonian?</p>",
+   "choices": [
+    "It remains non-Hermitian but total probability is somehow conserved.",
+    "All decay products lose their norms too.",
+    "The full Hamiltonian must have complex diagonal energies.",
+    "It should be Hermitian and conserve total probability."
+   ]
+  },
+  {
+   "id": "MCQ-50",
+   "page": 14,
+   "prompt": "<p>A drive approaches another molecular transition. What concern arises?</p>",
+   "choices": [
+    "The original two-state model becomes more exact.",
+    "The drive can couple only the retained states by definition.",
+    "Leakage is forbidden by normalization.",
+    "Population can leak outside the inversion doublet, requiring a larger basis."
+   ]
+  },
+  {
+   "id": "FRQ-01",
+   "page": 14,
+   "title": "Ordered complex amplitude",
+   "prompt": "<p>Two normalized states have a nonreal overlap <i>z=</i>⟨<i>φ|ψ</i>⟩.</p><p><b>(a) (3 points)</b> Label <i>|ψ</i>⟩ as the preparation and <i>|φ</i>⟩ as the tested outcome, then define the ordered amplitude and its normalization assumptions.</p><p><b>(b) (3 points)</b> Expand both ordered inner products in components and show which one is conjugated.</p><p><b>(c) (3 points)</b> Square both ordered amplitudes, compare the probabilities, and explain where the nonreal phase can still matter in a larger coherent product.</p><p><b>(d) (3 points)</b> Rephase <i>|ψ</i>⟩ and <i>|φ</i>⟩ independently and track the open amplitude, its modulus, and a closed three-state product.</p>"
+  },
+  {
+   "id": "FRQ-02",
+   "page": 14,
+   "title": "Normalization and ray equivalence",
+   "prompt": "<p>A qubit is written as <i>(1,i)<sup>T</sup></i> before normalization.</p><p><b>(a) (3 points)</b> In the declared orthonormal basis, distinguish the column <i>(1,i)<sup>T</sup></i>, its normalized ket, its bra, and the physical ray.</p><p><b>(b) (3 points)</b> Normalize the column with its Hermitian norm and construct the corresponding bra.</p><p><b>(c) (3 points)</b> Calculate both basis probabilities and prove that multiplication of the whole ket by <i>e<sup>iχ</sup></i> leaves them unchanged.</p><p><b>(d) (3 points)</b> Change only the second component's phase and identify a transverse basis whose probabilities reveal the change.</p>"
+  },
+  {
+   "id": "FRQ-03",
+   "page": 14,
+   "title": "Completeness derivation",
+   "prompt": "<p>An unknown ket is described in a complete orthonormal basis <i>|i</i>⟩.</p><p><b>(a) (3 points)</b> Write the orthonormality and completeness relations and define <i>C<sub>i</sub>=</i>⟨ <i>i|ψ</i>⟩.</p><p><b>(b) (3 points)</b> Insert the identity and derive the reconstruction formula term by term.</p><p><b>(c) (3 points)</b> Take the reconstructed ket's norm and derive the exhaustive probability sum, including a positivity check.</p><p><b>(d) (3 points)</b> Remove one basis projector and express the missing probability in terms of the omitted component.</p>"
+  },
+  {
+   "id": "FRQ-04",
+   "page": 15,
+   "title": "Inner product in components",
+   "prompt": "<p>States have component columns <i>C</i> and <i>D</i> in one orthonormal basis.</p><p><b>(a) (3 points)</b> Label <i>C</i> as the prepared-state column and <i>D</i> as the outcome-state column, including which column becomes a conjugated row.</p><p><b>(b) (3 points)</b> Expand both states and use orthonormality to derive the ordered component sum.</p><p><b>(c) (3 points)</b> Verify conjugate symmetry and Cauchy-Schwarz, then identify the transition probability represented by the overlap.</p><p><b>(d) (3 points)</b> Apply one unitary basis change to both columns and prove the component inner product is unchanged.</p>"
+  },
+  {
+   "id": "FRQ-05",
+   "page": 15,
+   "title": "Unitary basis transformation",
+   "prompt": "<p>Two analysts use bases related by unitary matrix <i>S</i>.</p><p><b>(a) (3 points)</b> Declare whether <i>S</i> changes coordinates passively or states actively and write the corresponding component convention.</p><p><b>(b) (3 points)</b> Transform both a state and an operator and prove the expectation value is invariant.</p><p><b>(c) (3 points)</b> Calculate the transformed expectation value and verify invariance of norm and eigenvalues.</p><p><b>(d) (3 points)</b> Replace <i>S</i> by an invertible nonunitary coordinate matrix and derive why a Gram metric is required.</p>"
+  },
+  {
+   "id": "FRQ-06",
+   "page": 15,
+   "title": "Composite basis and entanglement",
+   "prompt": "<p>Two two-state systems have joint amplitudes <i>C<sub>ij</sub></i>.</p><p><b>(a) (3 points)</b> List the four tensor-product basis kets and state the coefficient-matrix condition for a product state.</p><p><b>(b) (3 points)</b> Write the joint coefficient matrix and test whether it factors into subsystem columns.</p><p><b>(c) (3 points)</b> Apply the factorization test to a Bell coefficient matrix and explain why no independent subsystem kets exist.</p><p><b>(d) (3 points)</b> Rotate the measurement basis of subsystem <i>A</i> and derive the conditional states and probabilities of subsystem <i>B</i>.</p>"
+  },
+  {
+   "id": "FRQ-07",
+   "page": 15,
+   "title": "Choosing the model space",
+   "prompt": "<p>A low-energy molecular experiment is proposed with a two-level description.</p><p><b>(a) (3 points)</b> Name the two retained molecular levels, the omitted rotational and vibrational sectors, the energy cutoff, and the measured observables.</p><p><b>(b) (3 points)</b> Construct the projection onto the proposed subspace and identify measurable leakage.</p><p><b>(c) (3 points)</b> Give two empirical tests of the two-level truncation: retained-subspace normalization and spectral convergence or unexplained lines.</p><p><b>(d) (3 points)</b> Raise the drive near one named omitted level and predict leakage, lost retained-space normalization, and the required basis enlargement.</p>"
+  },
+  {
+   "id": "FRQ-08",
+   "page": 16,
+   "title": "Propagator composition",
+   "prompt": "<p>A system evolves from <i>t<sub>1</sub></i> to <i>t<sub>3</sub></i> through an unrecorded basis at <i>t<sub>2</sub></i>.</p><p><b>(a) (3 points)</b> Define <i>U<sub>ij</sub>(t<sub>b</sub>,t<sub>a</sub>)</i>, all three time-labelled bases, and why no record distinguishes the <i>t<sub>2</sub></i> alternatives.</p><p><b>(b) (3 points)</b> Insert a complete intermediate basis and derive the ordered matrix product.</p><p><b>(c) (3 points)</b> Explain why the intermediate sum is coherent, verify chronological matrix order, and check the equal-time identity limit.</p><p><b>(d) (3 points)</b> Store an orthogonal record of <i>k</i> and replace the coherent endpoint amplitude with the appropriate conditional or incoherent statistics.</p>"
+  },
+  {
+   "id": "FRQ-09",
+   "page": 16,
+   "title": "Unitarity from probability conservation",
+   "prompt": "<p>A linear closed-system propagator must preserve the norm of every initial ket.</p><p><b>(a) (3 points)</b> State linearity, closed-system scope, and norm preservation for every input ket rather than one test state.</p><p><b>(b) (3 points)</b> Use norm preservation for every input state to prove <i>U</i><sup>†</sup> <i>U=I</i>.</p><p><b>(c) (3 points)</b> Derive preservation of inner products and explain how basis populations may change while their sum remains one.</p><p><b>(d) (3 points)</b> Postselect one outcome and explain where the missing norm resides in the full measurement description.</p>"
+  },
+  {
+   "id": "FRQ-10",
+   "page": 16,
+   "title": "Short-time Hamiltonian",
+   "prompt": "<p>A differentiable propagator is known over a very small interval.</p><p><b>(a) (3 points)</b> Define <i>Δ t</i>, the identity limit of <i>U</i>, the generator <i>H</i>, and the units of each <i>H<sub>ij</sub></i>.</p><p><b>(b) (3 points)</b> Take the difference quotient of the short-time propagator and derive the component equation.</p><p><b>(c) (3 points)</b> Interpret a diagonal and an off-diagonal <i>H<sub>ij</sub></i>, and verify the dimensions and zero-time limit of the component equation.</p><p><b>(d) (3 points)</b> Let <i>H(t<sub>1</sub>)</i> and <i>H(t<sub>2</sub>)</i> fail to commute and explain why chronological short-step products are required.</p>"
+  },
+  {
+   "id": "FRQ-11",
+   "page": 16,
+   "title": "Hermiticity derivation",
+   "prompt": "<p>The component equation is <i>i</i>ℏ<i>(d(C)/dt)=HC</i> for an isolated finite system.</p><p><b>(a) (3 points)</b> Write total probability <i>C</i><sup>†</sup> <i>C</i> and impose its time derivative as zero for every component column.</p><p><b>(b) (3 points)</b> Differentiate total norm and require cancellation for arbitrary component columns.</p><p><b>(c) (3 points)</b> Infer the constraints on diagonal and off-diagonal entries and connect Hermiticity to real energy eigenvalues.</p><p><b>(d) (3 points)</b> Give one level a negative imaginary energy, derive its norm decay, and identify the omitted decay-product channel.</p>"
+  },
+  {
+   "id": "FRQ-12",
+   "page": 17,
+   "title": "Energy offset invariance",
+   "prompt": "<p>A Hamiltonian is replaced by <i>H+E<sub>c</sub>I</i>.</p><p><b>(a) (3 points)</b> Identify <i>E<sub>c</sub>I</i> as a universal identity shift and specify the unchanged preparation, duration, and final measurement.</p><p><b>(b) (3 points)</b> Factor the identity offset from the finite-time exponential.</p><p><b>(c) (3 points)</b> Show cancellation of the extra phase in a transition probability and verify that every energy gap is unchanged.</p><p><b>(d) (3 points)</b> Apply opposite offsets to the two basis states and derive the relative phase that a Ramsey measurement can detect.</p>"
+  },
+  {
+   "id": "FRQ-13",
+   "page": 17,
+   "title": "Diagonalization and beats",
+   "prompt": "<p>A Hermitian two-state Hamiltonian has distinct eigenvalues <i>E<sub>1</sub>,E<sub>2</sub></i>.</p><p><b>(a) (3 points)</b> Define orthonormal energy eigenstates, coefficients <i>a,b</i>, and the off-diagonal observable element needed for a beat.</p><p><b>(b) (3 points)</b> Evolve both eigencomponents and display the observable interference cross term.</p><p><b>(c) (3 points)</b> Compute the Bohr beat frequency and state precisely which observable matrix elements make the oscillation visible.</p><p><b>(d) (3 points)</b> Average over a uniform distribution of initial relative phases and identify exactly which expectation-value terms vanish.</p>"
+  },
+  {
+   "id": "FRQ-14",
+   "page": 17,
+   "title": "Ammonia matrix construction",
+   "prompt": "<p>Two localized ammonia configurations are mirror images and tunnel through the inversion barrier.</p><p><b>(a) (3 points)</b> Define the two localized inversion kets, reflection operation, frozen degrees of freedom, and phase choice <i>A&gt;0</i>.</p><p><b>(b) (3 points)</b> Use reflection and Hermiticity to determine all four localized-basis entries.</p><p><b>(c) (3 points)</b> Check Hermiticity, reflection symmetry, energy units, and the <i>A→0</i> degeneracy limit.</p><p><b>(d) (3 points)</b> Add opposite static diagonal shifts and derive how reflection breaking changes the eigenstate weights.</p>"
+  },
+  {
+   "id": "FRQ-15",
+   "page": 18,
+   "title": "Ammonia energy eigenstates",
+   "prompt": "<p>Use the ideal inversion Hamiltonian with equal diagonal entries and coupling (-A).</p><p><b>(a) (3 points)</b> Write the localized-basis matrix and the normalized symmetric and antisymmetric trial columns.</p><p><b>(b) (3 points)</b> Apply the matrix to equal and opposite normalized columns.</p><p><b>(c) (3 points)</b> Verify orthogonality, the trace/eigenvalue-sum relation, and the splitting <i>2A</i>.</p><p><b>(d) (3 points)</b> Rephase <i>|2</i>⟩<i>→-|2</i>⟩, track the coupling and eigenvector signs, and prove the spectrum is unchanged.</p>"
+  },
+  {
+   "id": "FRQ-16",
+   "page": 18,
+   "title": "Localized ammonia evolution",
+   "prompt": "<p>At <i>t=0</i>, the molecule is prepared in localized state <i>|1</i>⟩.</p><p><b>(a) (3 points)</b> Resolve the initial <i>|1</i>⟩ preparation into <i>|s</i>⟩<i>,|a</i>⟩ and state the closed-doublet assumption.</p><p><b>(b) (3 points)</b> Resolve the localized preparation into energy states, evolve, and recombine.</p><p><b>(c) (3 points)</b> Calculate <i>P<sub>1</sub>(t)</i> and <i>P<sub>2</sub>(t)</i>, verify normalization, and find the first complete-transfer time.</p><p><b>(d) (3 points)</b> Insert complete energy-basis dephasing and derive the resulting time-independent localized probabilities.</p>"
+  },
+  {
+   "id": "FRQ-17",
+   "page": 18,
+   "title": "Detuned two-state Hamiltonian",
+   "prompt": "<p>The localized ammonia energies become <i>E<sub>0</sub>+ε</i> and <i>E<sub>0</sub>-ε</i>, while coupling remains (-A).</p><p><b>(a) (3 points)</b> Write the localized-basis Hamiltonian and identify its common energy, diagonal detuning, and tunneling coupling.</p><p><b>(b) (3 points)</b> Solve the characteristic quadratic and derive a normalized eigenvector ratio.</p><p><b>(c) (3 points)</b> Compare zero detuning with <i>|ε|&gt;&gt; A</i>, quantifying the gap and localization trend.</p><p><b>(d) (3 points)</b> Reverse <i>ε</i>, identify which localized weights swap, and prove the eigenvalue gap is unchanged.</p>"
+  },
+  {
+   "id": "FRQ-18",
+   "page": 18,
+   "title": "Matrix-element measurement logic",
+   "prompt": "<p>A student interprets <i>|H<sub>12</sub>|<sup>2</sup></i> as an instantaneous transition probability.</p><p><b>(a) (3 points)</b> Separate the energy-valued element <i>H<sub>12</sub></i>, the dimensionless propagator element <i>U<sub>12</sub></i>, and the detector probability.</p><p><b>(b) (3 points)</b> Expand the short-time propagator through the order required by unitarity.</p><p><b>(c) (3 points)</b> Use units and the <i>Δ t→0</i> limit to show why <i>|H<sub>12</sub>|<sup>2</sup></i> alone cannot be a probability.</p><p><b>(d) (3 points)</b> Add one intermediate state coupled to both endpoints and write the coherent second-order path sum.</p>"
+  },
+  {
+   "id": "FRQ-19",
+   "page": 18,
+   "title": "Open versus closed descriptions",
+   "prompt": "<p>An inversion state collides with an environment that records which localized configuration occurred.</p><p><b>(a) (3 points)</b> Name the molecule and record kets and distinguish the closed joint state from the reduced molecular state.</p><p><b>(b) (3 points)</b> Write the entangled molecule-record state and trace out the record.</p><p><b>(c) (3 points)</b> Show that joint norm stays one while record overlap controls the reduced localized-oscillation contrast.</p><p><b>(d) (3 points)</b> Make the two record states identical and predict which coherence and oscillation terms are restored.</p>"
+  },
+  {
+   "id": "FRQ-20",
+   "page": 19,
+   "title": "Integrated chapter audit",
+   "prompt": "<p>A proposed solution uses <i>C<sup>T</sup>D</i>, adds propagators across successive times, and calls localized ammonia states stationary.</p><p><b>(a) (3 points)</b> Classify the proposed transpose, propagator-addition, and localized-eigenstate claims as three distinct errors before correcting them.</p><p><b>(b) (3 points)</b> Correct the inner product, propagator composition, and ammonia eigenbasis algebra explicitly.</p><p><b>(c) (3 points)</b> State how the three corrections restore conjugate symmetry, chronological composition, norm conservation, and the inversion gap.</p><p><b>(d) (3 points)</b> Choose an all-real special case, show how it hides the transpose error, and then add one complex component that exposes it.</p>"
+  }
+ ]
+});

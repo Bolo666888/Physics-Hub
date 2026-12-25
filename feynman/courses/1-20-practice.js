@@ -1,0 +1,674 @@
+Feynman.add('1-20', 'practice', {
+ "questions": [
+  {
+   "id": "MCQ-01",
+   "page": 5,
+   "prompt": "<p>The <i>z</i>-component of torque <b><i>r</i></b><i>×</i><b><i>F</i></b> is</p>",
+   "choices": [
+    "<i>xF<sub>x</sub>+yF<sub>y</sub></i>.",
+    "<i>yF<sub>z</sub>-zF<sub>y</sub></i>.",
+    "<i>xF<sub>y</sub>-yF<sub>x</sub></i>.",
+    "<i>zF<sub>x</sub>-xF<sub>z</sub></i>."
+   ]
+  },
+  {
+   "id": "MCQ-02",
+   "page": 5,
+   "prompt": "<p>The correct cyclic expression for <i>τ<sub>y</sub></i> is</p>",
+   "choices": [
+    "<i>zF<sub>x</sub>-xF<sub>z</sub></i>.",
+    "<i>xF<sub>z</sub>-zF<sub>x</sub></i>.",
+    "<i>xF<sub>y</sub>-yF<sub>x</sub></i>.",
+    "<i>yF<sub>z</sub>-zF<sub>y</sub></i>."
+   ]
+  },
+  {
+   "id": "MCQ-03",
+   "page": 5,
+   "prompt": "<p>Why is checking component transformation under coordinate rotation important?</p>",
+   "choices": [
+    "It proves torque has no units.",
+    "It makes every component invariant.",
+    "It eliminates the need for an origin.",
+    "Three listed numbers form a vector only if they transform with the vector rule."
+   ]
+  },
+  {
+   "id": "MCQ-04",
+   "page": 5,
+   "prompt": "<p>Under a proper rotation about the <i>z</i>-axis, which statement is correct?</p>",
+   "choices": [
+    "<i>τ<sub>z</sub></i> changes sign.",
+    "<i>τ<sub>z</sub></i> stays fixed while <i>τ<sub>x</sub>,τ<sub>y</sub></i> mix as vector components.",
+    "All torque components vanish.",
+    "Torque becomes a scalar."
+   ]
+  },
+  {
+   "id": "MCQ-05",
+   "page": 6,
+   "prompt": "<p>Torque is called an axial vector because under complete spatial inversion</p>",
+   "choices": [
+    "it reverses like position.",
+    "it remains unchanged while polar vectors reverse.",
+    "it becomes zero.",
+    "its magnitude becomes negative."
+   ]
+  },
+  {
+   "id": "MCQ-06",
+   "page": 6,
+   "prompt": "<p>Total torque is independent of translated origin when</p>",
+   "choices": [
+    "every individual force is zero.",
+    "angular velocity is constant.",
+    "the center of mass is at the origin.",
+    "net force is zero."
+   ]
+  },
+  {
+   "id": "MCQ-07",
+   "page": 6,
+   "prompt": "<p>A force couple consists of</p>",
+   "choices": [
+    "two equal and opposite parallel forces acting along distinct lines, producing zero net force and nonzero torque.",
+    "equal parallel forces in the same direction.",
+    "one force through the origin.",
+    "three mutually perpendicular forces."
+   ]
+  },
+  {
+   "id": "MCQ-08",
+   "page": 6,
+   "prompt": "<p>Spatial static equilibrium of a free rigid body requires</p>",
+   "choices": [
+    "only <i>Σ F<sub>z</sub>=0</i>.",
+    "only <i>Σ</i><b><i>τ</i></b><i>=0</i>.",
+    "<i>Σ</i><b><i>F</i></b><i>=</i><b><i>0</i></b> and <i>Σ</i><b><i>τ</i></b><i>=</i><b><i>0</i></b>.",
+    "<b><i>L</i></b><i>=</i><b><i>0</i></b>."
+   ]
+  },
+  {
+   "id": "MCQ-09",
+   "page": 6,
+   "prompt": "<p>A force whose line of action passes through origin <i>O</i> has torque about <i>O</i></p>",
+   "choices": [
+    "zero.",
+    "equal to its magnitude.",
+    "parallel to the force.",
+    "dependent only on mass."
+   ]
+  },
+  {
+   "id": "MCQ-10",
+   "page": 7,
+   "prompt": "<p>If net force is nonzero and the torque origin is shifted by <b><i>a</i></b>, the new torque is</p>",
+   "choices": [
+    "<b><i>τ</i></b><i>+</i><b><i>F</i></b><i><sub>net</sub></i>.",
+    "<b><i>τ</i></b><i>-</i><b><i>a</i></b><i>×</i><b><i>F</i></b><i><sub>net</sub></i>.",
+    "always unchanged.",
+    "<b><i>a</i></b><i>·</i><b><i>F</i></b><i><sub>net</sub></i>."
+   ]
+  },
+  {
+   "id": "MCQ-11",
+   "page": 7,
+   "prompt": "<p>The magnitude of <b><i>A</i></b><i>×</i><b><i>B</i></b> is</p>",
+   "choices": [
+    "<i>ABcosφ</i>.",
+    "<i>A+B</i>.",
+    "<i>ABsinφ</i>.",
+    "<b><i>A</i></b><i>·</i><b><i>B</i></b>."
+   ]
+  },
+  {
+   "id": "MCQ-12",
+   "page": 7,
+   "prompt": "<p>Which identity is correct?</p>",
+   "choices": [
+    "<b><i>A</i></b><i>×</i><b><i>B</i></b><i>=</i><b><i>B</i></b><i>×</i><b><i>A</i></b>.",
+    "<b><i>A</i></b><i>×</i><b><i>A</i></b><i>=A<sup>2</sup></i>.",
+    "<b><i>A</i></b><i>×</i><b><i>B</i></b> lies in their plane.",
+    "<b><i>A</i></b><i>×</i><b><i>B</i></b><i>=-</i><b><i>B</i></b><i>×</i><b><i>A</i></b>."
+   ]
+  },
+  {
+   "id": "MCQ-13",
+   "page": 7,
+   "prompt": "<p>Particle angular momentum about an origin is</p>",
+   "choices": [
+    "<b><i>L</i></b><i>=</i><b><i>r</i></b><i>×</i><b><i>p</i></b>.",
+    "<b><i>L</i></b><i>=</i><b><i>r</i></b><i>·</i><b><i>p</i></b>.",
+    "<b><i>L</i></b><i>=</i><b><i>p</i></b><i>×</i><b><i>F</i></b>.",
+    "<b><i>L</i></b><i>=m</i><b><i>r</i></b>."
+   ]
+  },
+  {
+   "id": "MCQ-14",
+   "page": 7,
+   "prompt": "<p>For a particle about a fixed inertial origin, Newtonian mechanics gives</p>",
+   "choices": [
+    "<b><i>τ</i></b><i>=</i><b><i>L</i></b><i>×</i><b><i>ω</i></b>.",
+    "<b><i>τ</i></b><i>=</i><b><i>0</i></b> always.",
+    "<b><i>τ</i></b><i>=d</i><b><i>L</i></b><i>/dt</i>.",
+    "<b><i>τ</i></b><i>=d</i><b><i>ω</i></b><i>/d</i><b><i>L</i></b>."
+   ]
+  },
+  {
+   "id": "MCQ-15",
+   "page": 8,
+   "prompt": "<p>Why does <b><i>v</i></b><i>×</i><b><i>p</i></b> vanish in the torque-law derivation?</p>",
+   "choices": [
+    "Velocity is zero.",
+    "<b><i>p</i></b><i>=m</i><b><i>v</i></b>, so the vectors are parallel.",
+    "Momentum is perpendicular to velocity.",
+    "Cross products always vanish."
+   ]
+  },
+  {
+   "id": "MCQ-16",
+   "page": 8,
+   "prompt": "<p>The velocity of a rigid-body point relative to an axis point is</p>",
+   "choices": [
+    "<b><i>r</i></b><i>×</i><b><i>ω</i></b>.",
+    "<b><i>ω</i></b><i>·</i><b><i>r</i></b>.",
+    "<i>ω</i><b><i>r</i></b> in every direction.",
+    "<b><i>ω</i></b><i>×</i><b><i>r</i></b>."
+   ]
+  },
+  {
+   "id": "MCQ-17",
+   "page": 8,
+   "prompt": "<p>Rotational power in spatial motion is</p>",
+   "choices": [
+    "<i>P=</i><b><i>τ</i></b><i>·</i><b><i>ω</i></b>.",
+    "<i>P=</i><b><i>τ</i></b><i>×</i><b><i>ω</i></b>.",
+    "<i>P=τ/ω</i>.",
+    "<i>P=Lω</i>."
+   ]
+  },
+  {
+   "id": "MCQ-18",
+   "page": 8,
+   "prompt": "<p>A torque perpendicular to angular momentum can</p>",
+   "choices": [
+    "do nothing.",
+    "change only mass.",
+    "change angular-momentum direction without instantaneously changing its magnitude.",
+    "force angular momentum to zero."
+   ]
+  },
+  {
+   "id": "MCQ-19",
+   "page": 8,
+   "prompt": "<p>If a vector of fixed body-relative direction rotates with <b><i>Ω</i></b>, its inertial derivative is</p>",
+   "choices": [
+    "<b><i>A</i></b><i>·</i><b><i>Ω</i></b>.",
+    "<b><i>A</i></b><i>/Ω</i>.",
+    "<b><i>0</i></b> in every frame.",
+    "<b><i>Ω</i></b><i>×</i><b><i>A</i></b>."
+   ]
+  },
+  {
+   "id": "MCQ-20",
+   "page": 9,
+   "prompt": "<p>For constant <b><i>ω</i></b>, point acceleration is</p>",
+   "choices": [
+    "<b><i>ω</i></b><i>×</i><b><i>r</i></b>.",
+    "<b><i>ω</i></b><i>×(</i><b><i>ω</i></b><i>×</i><b><i>r</i></b><i>)</i>.",
+    "<b><i>r</i></b><i>×</i><b><i>F</i></b>.",
+    "<i>ω<sup>2</sup></i><b><i>r</i></b> outward."
+   ]
+  },
+  {
+   "id": "MCQ-21",
+   "page": 9,
+   "prompt": "<p>Which pair distinguishes the two rotational integrals?</p>",
+   "choices": [
+    "<i>∫</i><b><i>τ</i></b> <i>dt</i> changes <b><i>L</i></b>; <i>∫</i><b><i>τ</i></b><i>· d</i><b><i>θ</i></b> is work.",
+    "Both always equal energy.",
+    "Both always equal angular momentum.",
+    "Time and angle can be interchanged dimensionlessly."
+   ]
+  },
+  {
+   "id": "MCQ-22",
+   "page": 9,
+   "prompt": "<p>The cross product of parallel vectors is</p>",
+   "choices": [
+    "their dot product.",
+    "a unit vector.",
+    "zero.",
+    "maximum."
+   ]
+  },
+  {
+   "id": "MCQ-23",
+   "page": 9,
+   "prompt": "<p>In the wheel-and-chair demonstration, chair rotation results from</p>",
+   "choices": [
+    "creation of angular momentum by the person.",
+    "gravitational potential alone.",
+    "friction with the air only.",
+    "redistribution of angular momentum within the combined system."
+   ]
+  },
+  {
+   "id": "MCQ-24",
+   "page": 9,
+   "prompt": "<p>For a supported wheel, gravitational torque about the pivot is</p>",
+   "choices": [
+    "<b><i>r</i></b><i><sub>CM</sub>× M</i><b><i>g</i></b>.",
+    "<i>M</i><b><i>g</i></b><i>·</i><b><i>r</i></b><i><sub>CM</sub></i>.",
+    "always zero.",
+    "parallel to gravity."
+   ]
+  },
+  {
+   "id": "MCQ-25",
+   "page": 10,
+   "prompt": "<p>For steady precession of constant-magnitude <b><i>L</i></b>,</p>",
+   "choices": [
+    "<b><i>τ</i></b><i>=</i><b><i>L</i></b><i>/Ω</i>.",
+    "<b><i>τ</i></b><i>=</i><b><i>L</i></b><i>×</i><b><i>Ω</i></b>.",
+    "<b><i>τ</i></b><i>=</i><b><i>Ω</i></b><i>+</i><b><i>L</i></b>.",
+    "<b><i>τ</i></b><i>=</i><b><i>Ω</i></b><i>×</i><b><i>L</i></b>."
+   ]
+  },
+  {
+   "id": "MCQ-26",
+   "page": 10,
+   "prompt": "<p>The slow-precession magnitude for a rapidly spinning supported symmetric wheel is approximately</p>",
+   "choices": [
+    "<i>I<sub>s</sub>ω<sub>s</sub>/(Mgd)</i>.",
+    "<i>Mgd I<sub>s</sub>ω<sub>s</sub></i>.",
+    "<i>Mgd/(I<sub>s</sub>ω<sub>s</sub>)</i>.",
+    "<i>Mgd/ω<sub>s</sub><sup>2</sup></i>."
+   ]
+  },
+  {
+   "id": "MCQ-27",
+   "page": 10,
+   "prompt": "<p>If wheel spin direction reverses while gravity torque is unchanged, slow precession direction</p>",
+   "choices": [
+    "stays unchanged.",
+    "reverses.",
+    "becomes undefined because gravity vanishes.",
+    "always points downward."
+   ]
+  },
+  {
+   "id": "MCQ-28",
+   "page": 10,
+   "prompt": "<p>Why does faster spin usually produce slower gravitational precession in the simple model?</p>",
+   "choices": [
+    "Larger <i>L</i> requires a smaller directional rate for the same torque.",
+    "Gravity decreases with spin.",
+    "The lever arm becomes zero.",
+    "Mass disappears."
+   ]
+  },
+  {
+   "id": "MCQ-29",
+   "page": 10,
+   "prompt": "<p>Nutation is</p>",
+   "choices": [
+    "loss of all spin.",
+    "pure center-of-mass translation.",
+    "a coordinate reflection.",
+    "oscillation of the gyroscope's tilt superposed on precession."
+   ]
+  },
+  {
+   "id": "MCQ-30",
+   "page": 11,
+   "prompt": "<p>Why can a gyroscope released with zero precession nutate?</p>",
+   "choices": [
+    "Its initial conditions do not match the steady-precession solution.",
+    "Angular momentum is not defined.",
+    "Gravity has no torque.",
+    "Its inertia tensor becomes zero."
+   ]
+  },
+  {
+   "id": "MCQ-31",
+   "page": 11,
+   "prompt": "<p>Frictional settling of nutation</p>",
+   "choices": [
+    "conserves mechanical energy exactly.",
+    "removes angular momentum without torque.",
+    "converts mechanical energy and can reduce oscillation amplitude.",
+    "proves nutation was random noise."
+   ]
+  },
+  {
+   "id": "MCQ-32",
+   "page": 11,
+   "prompt": "<p>During steady precession, the pivot force</p>",
+   "choices": [
+    "must equal weight with no horizontal component.",
+    "is always zero.",
+    "produces the gravitational torque about itself.",
+    "can include horizontal components that accelerate the center of mass."
+   ]
+  },
+  {
+   "id": "MCQ-33",
+   "page": 11,
+   "prompt": "<p>Which statement about ideal perpendicular torque is correct?</p>",
+   "choices": [
+    "It must increase spin energy.",
+    "It can have zero power while redirecting angular momentum.",
+    "It cannot change motion.",
+    "It makes <b><i>L</i></b><i>∥</i><b><i>τ</i></b>."
+   ]
+  },
+  {
+   "id": "MCQ-34",
+   "page": 11,
+   "prompt": "<p>The simple <i>Ω=Mgd/L</i> result is least reliable when</p>",
+   "choices": [
+    "spin is rapid and precession slow.",
+    "the wheel is nearly symmetric.",
+    "precession is comparable to spin and nutation is large.",
+    "the pivot is approximately fixed."
+   ]
+  },
+  {
+   "id": "MCQ-35",
+   "page": 12,
+   "prompt": "<p>Reversing <b><i>L</i></b> while holding <b><i>τ</i></b> fixed requires, in <b><i>τ</i></b><i>=</i><b><i>Ω</i></b><i>×</i><b><i>L</i></b>,</p>",
+   "choices": [
+    "reversing <b><i>Ω</i></b>.",
+    "doubling mass only.",
+    "setting <b><i>Ω</i></b><i>=</i><b><i>0</i></b>.",
+    "changing the right-hand rule."
+   ]
+  },
+  {
+   "id": "MCQ-36",
+   "page": 12,
+   "prompt": "<p>Which claim about bicycles is best?</p>",
+   "choices": [
+    "Wheel gyroscopic effects are the sole source of stability.",
+    "Gyroscopes are irrelevant to steering.",
+    "A bicycle cannot balance without large wheel angular momentum.",
+    "Gyroscopic effects matter, but steering geometry, mass distribution, contact forces, and control also matter."
+   ]
+  },
+  {
+   "id": "MCQ-37",
+   "page": 12,
+   "prompt": "<p>The general rigid-body relation about a fixed point is</p>",
+   "choices": [
+    "<b><i>L</i></b><i>=</i><b><i>Iω</i></b>.",
+    "<b><i>L</i></b><i>=I</i><b><i>ω</i></b> with one scalar for every axis.",
+    "<b><i>L</i></b><i>=</i><b><i>ω</i></b><i>×</i><b><i>I</i></b>.",
+    "<b><i>L</i></b><i>=</i><b><i>0</i></b>."
+   ]
+  },
+  {
+   "id": "MCQ-38",
+   "page": 12,
+   "prompt": "<p>Principal axes are</p>",
+   "choices": [
+    "any three drawn axes.",
+    "orthogonal eigenvector directions that diagonalize the inertia tensor.",
+    "always laboratory axes.",
+    "axes on which inertia is zero."
+   ]
+  },
+  {
+   "id": "MCQ-39",
+   "page": 12,
+   "prompt": "<p>In principal components,</p>",
+   "choices": [
+    "<i>L<sub>1</sub>=A/ω<sub>1</sub></i>.",
+    "<i>L<sub>1</sub>=Bω<sub>1</sub></i>.",
+    "<i>L<sub>1</sub>=Aω<sub>1</sub></i>, with analogous relations for <i>2,3</i>.",
+    "<i>L<sub>1</sub>=ω<sub>2</sub>ω<sub>3</sub></i>."
+   ]
+  },
+  {
+   "id": "MCQ-40",
+   "page": 13,
+   "prompt": "<p>When are <b><i>L</i></b> and <b><i>ω</i></b> guaranteed parallel?</p>",
+   "choices": [
+    "For every asymmetric-body motion",
+    "Whenever energy is nonzero",
+    "Whenever torque is nonzero",
+    "For rotation exactly about one principal axis"
+   ]
+  },
+  {
+   "id": "MCQ-41",
+   "page": 13,
+   "prompt": "<p>General spatial rotational kinetic energy is</p>",
+   "choices": [
+    "<i>K=</i><b><i>ω</i></b><i>·</i><b><i>L</i></b><i>/2</i>.",
+    "<i>K=|</i><b><i>ω</i></b><i>||</i><b><i>L</i></b><i>|/2</i> always.",
+    "<i>K=</i><b><i>L</i></b><i>×</i><b><i>ω</i></b>.",
+    "<i>K=Iω</i>."
+   ]
+  },
+  {
+   "id": "MCQ-42",
+   "page": 13,
+   "prompt": "<p>With zero external torque on an asymmetric free body,</p>",
+   "choices": [
+    "body-frame <b><i>ω</i></b> must be constant.",
+    "energy must be zero.",
+    "inertial <b><i>L</i></b> is constant while body-frame <b><i>ω</i></b> components can change.",
+    "all principal moments become equal."
+   ]
+  },
+  {
+   "id": "MCQ-43",
+   "page": 13,
+   "prompt": "<p>Torque-free rotation is unstable about</p>",
+   "choices": [
+    "the largest-moment principal axis.",
+    "the intermediate-moment principal axis.",
+    "the smallest-moment principal axis.",
+    "every principal axis."
+   ]
+  },
+  {
+   "id": "MCQ-44",
+   "page": 13,
+   "prompt": "<p>For an asymmetric rotor constrained to constant body-frame <b><i>ω</i></b> about a nonprincipal axis, required torque is</p>",
+   "choices": [
+    "always zero.",
+    "<b><i>I</i></b><i>+</i><b><i>ω</i></b>.",
+    "<b><i>L</i></b><i>·</i><b><i>ω</i></b>.",
+    "<b><i>ω</i></b><i>×</i><b><i>L</i></b>."
+   ]
+  },
+  {
+   "id": "MCQ-45",
+   "page": 14,
+   "prompt": "<p>An off-diagonal inertia-tensor term arises from</p>",
+   "choices": [
+    "products such as <i>-∫ xy dm</i>.",
+    "total mass only.",
+    "angular speed squared only.",
+    "gravitational acceleration."
+   ]
+  },
+  {
+   "id": "MCQ-46",
+   "page": 14,
+   "prompt": "<p>For a sphere centered at the origin, which statement is correct?</p>",
+   "choices": [
+    "No diameter is principal.",
+    "Every diameter is a principal axis because the tensor is isotropic.",
+    "<b><i>L</i></b> is always perpendicular to <b><i>ω</i></b>.",
+    "The inertia tensor has one zero diagonal."
+   ]
+  },
+  {
+   "id": "MCQ-47",
+   "page": 14,
+   "prompt": "<p>Total angular momentum about origin <i>O</i> for a translating, spinning body separates into</p>",
+   "choices": [
+    "energy plus torque.",
+    "force plus impulse.",
+    "<b><i>R</i></b><i><sub>CM</sub>× M</i><b><i>V</i></b><i><sub>CM</sub>+</i><b><i>L</i></b><i><sub>CM</sub></i>.",
+    "<i>M</i><b><i>V</i></b><i><sub>CM</sub></i> only."
+   ]
+  },
+  {
+   "id": "MCQ-48",
+   "page": 14,
+   "prompt": "<p>Finite spatial rotations generally</p>",
+   "choices": [
+    "do not commute, though infinitesimal angular-velocity vectors add to first order.",
+    "commute in every order.",
+    "are ordinary polar vectors.",
+    "can be integrated as three independent scalar angles without convention."
+   ]
+  },
+  {
+   "id": "MCQ-49",
+   "page": 14,
+   "prompt": "<p>A measured precession rate oscillates in phase with tilt. The most physics-based first hypothesis is</p>",
+   "choices": [
+    "torque has ceased to exist.",
+    "every sensor is broken.",
+    "the inertia tensor is scalar.",
+    "nutation is superposed on precession."
+   ]
+  },
+  {
+   "id": "MCQ-50",
+   "page": 15,
+   "prompt": "<p>Which statement best summarizes spatial rigid-body rotation?</p>",
+   "choices": [
+    "Three-dimensional motion is three unrelated planar rotations.",
+    "Cross-product dynamics and the inertia tensor connect torque, angular momentum, angular velocity, precession, and energy.",
+    "Angular momentum is always parallel to angular velocity.",
+    "Gyroscopes violate gravity."
+   ]
+  },
+  {
+   "id": "FRQ-01",
+   "page": 16,
+   "title": "Torque components and coordinate rotation",
+   "prompt": "<p>A force <b><i>F</i></b><i>=(4,5,-2) N</i> acts at <b><i>r</i></b><i>=(2,-1,3) m</i>.</p><p><b>(a)</b> Compute <i>τ<sub>x</sub>,τ<sub>y</sub>,τ<sub>z</sub></i> from the cyclic component formulas. <b>(3 points)</b></p><p><b>(b)</b> Verify the result using <b><i>r</i></b><i>×</i><b><i>F</i></b>. <b>(3 points)</b></p><p><b>(c)</b> Rotate coordinate axes <i>90°</i> about <i>+z</i>, using <i>τ<sub>x</sub>'=τ<sub>y</sub>,τ<sub>y</sub>'=-τ<sub>x</sub></i>, and find the new components. <b>(3 points)</b></p><p><b>(d)</b> Show that torque magnitude is unchanged and explain what this demonstrates. <b>(3 points)</b></p>"
+  },
+  {
+   "id": "FRQ-02",
+   "page": 16,
+   "title": "Origin shift and a force couple",
+   "prompt": "<p>Force <b><i>F</i></b><i>=(0,6,0) N</i> acts at <b><i>r</i></b><i>=(1,0,2) m</i>.</p><p><b>(a)</b> Find torque about the origin. <b>(3 points)</b></p><p><b>(b)</b> Shift the origin by <b><i>a</i></b><i>=(1,0,0) m</i> and calculate torque directly. <b>(3 points)</b></p><p><b>(c)</b> Verify the shift theorem <b><i>τ</i></b><i>'=</i><b><i>τ</i></b><i>-</i><b><i>a</i></b><i>×</i><b><i>F</i></b>. <b>(3 points)</b></p><p><b>(d)</b> Add <i>-</i><b><i>F</i></b> at the original origin and explain why the resulting couple torque is origin-independent. <b>(3 points)</b></p>"
+  },
+  {
+   "id": "FRQ-03",
+   "page": 16,
+   "title": "Spatial equilibrium and support reactions",
+   "prompt": "<p>Force <b><i>F</i></b><i><sub>1</sub>=(10,0,0) N</i> acts at <b><i>r</i></b><i><sub>1</sub>=(0,2,0) m</i>. Force <b><i>F</i></b><i><sub>2</sub>=(0,0,-8) N</i> acts at <b><i>r</i></b><i><sub>2</sub>=(1,0,0) m</i>.</p><p><b>(a)</b> Find total applied force. <b>(3 points)</b></p><p><b>(b)</b> Find total applied torque about the origin. <b>(3 points)</b></p><p><b>(c)</b> Find the reaction force and reaction couple required at a fixed support at the origin. <b>(3 points)</b></p><p><b>(d)</b> Explain why an ideal ball-and-socket joint at the origin cannot hold this body in static equilibrium by itself. <b>(3 points)</b></p>"
+  },
+  {
+   "id": "FRQ-04",
+   "page": 16,
+   "title": "Cross-product geometry",
+   "prompt": "<p>Let <b><i>A</i></b><i>=(2,-1,3)</i> and <b><i>B</i></b><i>=(1,4,-2)</i>.</p><p><b>(a)</b> Calculate <b><i>A</i></b><i>×</i><b><i>B</i></b>. <b>(3 points)</b></p><p><b>(b)</b> Verify it is perpendicular to both inputs. <b>(3 points)</b></p><p><b>(c)</b> Find its magnitude and connect it to <i>ABsinφ</i>. <b>(3 points)</b></p><p><b>(d)</b> State <b><i>B</i></b><i>×</i><b><i>A</i></b> and explain the sign reversal geometrically. <b>(3 points)</b></p>"
+  },
+  {
+   "id": "FRQ-05",
+   "page": 17,
+   "title": "Particle angular momentum and torque",
+   "prompt": "<p>A <i>2.0 kg</i> particle is at <b><i>r</i></b><i>=(1,2,-1) m</i>, moving with <b><i>v</i></b><i>=(3,-1,4) m s<sup>−1</sup></i>. Force <b><i>F</i></b><i>=(5,0,-3) N</i> acts.</p><p><b>(a)</b> Find momentum and angular momentum about the origin. <b>(3 points)</b></p><p><b>(b)</b> Find torque and state <i>d</i><b><i>L</i></b><i>/dt</i>. <b>(3 points)</b></p><p><b>(c)</b> Derive why the velocity-momentum product-rule term vanishes. <b>(3 points)</b></p><p><b>(d)</b> Shift origin by <i>(1,0,0) m</i> and find the new angular momentum. <b>(3 points)</b></p>"
+  },
+  {
+   "id": "FRQ-06",
+   "page": 17,
+   "title": "Spatial rigid-point kinematics",
+   "prompt": "<p>At one instant, <b><i>ω</i></b><i>=(0,0,4) rad s<sup>−1</sup></i>, <i>(d(</i><b><i>ω</i></b><i>)/dt)=(0,0,2) rad s<sup>−2</sup></i>, and <b><i>r</i></b><i>=(0.30,0.40,0.50) m</i>.</p><p><b>(a)</b> Find point velocity. <b>(3 points)</b></p><p><b>(b)</b> Find tangential acceleration. <b>(3 points)</b></p><p><b>(c)</b> Find inward acceleration and total acceleration. <b>(3 points)</b></p><p><b>(d)</b> Verify geometric directions and explain why <i>z</i> does not affect speed about the <i>z</i>-axis. <b>(3 points)</b></p>"
+  },
+  {
+   "id": "FRQ-07",
+   "page": 17,
+   "title": "Vector power and torque decomposition",
+   "prompt": "<p>A body has <b><i>ω</i></b><i>=(1,2,5) rad s<sup>−1</sup></i> and applied torque <b><i>τ</i></b><i>=(3,4,2) N m</i>.</p><p><b>(a)</b> Find instantaneous power. <b>(3 points)</b></p><p><b>(b)</b> Decompose torque into components parallel and perpendicular to <b><i>ω</i></b>. <b>(3 points)</b></p><p><b>(c)</b> Identify which component transfers energy. <b>(3 points)</b></p><p><b>(d)</b> Explain why the perpendicular component can still alter angular motion. <b>(3 points)</b></p>"
+  },
+  {
+   "id": "FRQ-08",
+   "page": 17,
+   "title": "Vector angular impulse",
+   "prompt": "<p>A rotor begins with <b><i>L</i></b><i><sub>0</sub>=(0,0,10) kg m<sup>2</sup> s<sup>−1</sup></i>. Torque <i>(2,0,0) N m</i> acts for <i>3.0 s</i>, then <i>(0,-1,0) N m</i> acts for <i>4.0 s</i>.</p><p><b>(a)</b> Find each angular impulse. <b>(3 points)</b></p><p><b>(b)</b> Find final angular momentum vector and magnitude. <b>(3 points)</b></p><p><b>(c)</b> Explain why adding magnitudes is wrong. <b>(3 points)</b></p><p><b>(d)</b> State what additional information is needed to find rotational-energy change. <b>(3 points)</b></p>"
+  },
+  {
+   "id": "FRQ-09",
+   "page": 17,
+   "title": "Wheel and chair",
+   "prompt": "<p>A wheel has angular momentum magnitude <i>12 kg m<sup>2</sup> s<sup>−1</sup></i>. A person on a chair of combined vertical inertia <i>4.0 kg m<sup>2</sup></i> turns the wheel axis from horizontal to vertically upward.</p><p><b>(a)</b> Define the system and conservation condition. <b>(3 points)</b></p><p><b>(b)</b> Find the chair's final angular velocity. <b>(3 points)</b></p><p><b>(c)</b> Predict the result if the wheel is turned vertically downward. <b>(3 points)</b></p><p><b>(d)</b> Explain why mechanical energy need not be conserved during the maneuver. <b>(3 points)</b></p>"
+  },
+  {
+   "id": "FRQ-10",
+   "page": 18,
+   "title": "Slow gyroscope precession",
+   "prompt": "<p>A wheel has <i>M=2.0 kg</i>, pivot-center distance <i>d=0.30 m</i>, spin inertia <i>I<sub>s</sub>=0.080 kg m<sup>2</sup></i>, and spin speed <i>150 rad s<sup>−1</sup></i>.</p><p><b>(a)</b> Find spin angular momentum. <b>(3 points)</b></p><p><b>(b)</b> Find gravitational torque magnitude for a horizontal axle. <b>(3 points)</b></p><p><b>(c)</b> Find slow-precession rate. <b>(3 points)</b></p><p><b>(d)</b> Predict changes from reversing spin and from doubling spin speed; state the approximation. <b>(3 points)</b></p>"
+  },
+  {
+   "id": "FRQ-11",
+   "page": 18,
+   "title": "Gyroscope direction and pivot force",
+   "prompt": "<p>At one instant a supported wheel center is at <i>+x</i>, gravity is <i>-z</i>, spin angular momentum is <i>+x</i>, and precession is steady.</p><p><b>(a)</b> Find gravitational torque direction. <b>(3 points)</b></p><p><b>(b)</b> Find precession direction satisfying <b><i>τ</i></b><i>=</i><b><i>Ω</i></b><i>×</i><b><i>L</i></b>. <b>(3 points)</b></p><p><b>(c)</b> For precession radius <i>d</i> and rate <i>Ω</i>, find center acceleration direction and magnitude. <b>(3 points)</b></p><p><b>(d)</b> Find the vector form of pivot force and explain why it is not simply <i>Mg</i><b><i>z</i></b><i>̂</i>. <b>(3 points)</b></p>"
+  },
+  {
+   "id": "FRQ-12",
+   "page": 18,
+   "title": "Nutation experiment",
+   "prompt": "<p>Design an experiment comparing steady-precession theory with a real released gyroscope.</p><p><b>(a)</b> Specify measurements of spin, tilt, and azimuth. <b>(3 points)</b></p><p><b>(b)</b> Describe signatures distinguishing nutation from random noise. <b>(3 points)</b></p><p><b>(c)</b> Explain how damping and spin decay should appear. <b>(3 points)</b></p><p><b>(d)</b> State how to test whether <i>Ω=Mgd/(I<sub>s</sub>ω<sub>s</sub>)</i> is self-consistent. <b>(3 points)</b></p>"
+  },
+  {
+   "id": "FRQ-13",
+   "page": 18,
+   "title": "Inertia tensor of two masses",
+   "prompt": "<p>Two <i>1.0 kg</i> point masses lie at <i>(0.30,0.40,0)</i> and <i>(-0.30,-0.40,0) m</i>.</p><p><b>(a)</b> Calculate all inertia-tensor components about the origin. <b>(3 points)</b></p><p><b>(b)</b> Write the tensor matrix. <b>(3 points)</b></p><p><b>(c)</b> Identify principal axes and moments. <b>(3 points)</b></p><p><b>(d)</b> Explain the nonzero <i>xy</i> term in the original axes and how a rotated basis removes it. <b>(3 points)</b></p>"
+  },
+  {
+   "id": "FRQ-14",
+   "page": 19,
+   "title": "Misaligned angular momentum",
+   "prompt": "<p>An asymmetric body has principal moments <i>A=2</i>, <i>B=3</i>, <i>C=5 kg m<sup>2</sup></i> and <b><i>ω</i></b><i>=(1,2,0) rad s<sup>−1</sup></i>.</p><p><b>(a)</b> Find <b><i>L</i></b>. <b>(3 points)</b></p><p><b>(b)</b> Find the angle between <b><i>L</i></b> and <b><i>ω</i></b>. <b>(3 points)</b></p><p><b>(c)</b> Find torque needed to hold the body-frame angular velocity constant. <b>(3 points)</b></p><p><b>(d)</b> Find torque power and explain the result. <b>(3 points)</b></p>"
+  },
+  {
+   "id": "FRQ-15",
+   "page": 19,
+   "title": "Tensor energy and power",
+   "prompt": "<p>The same body has <b><i>ω</i></b><i>=(1,2,3) rad s<sup>−1</sup></i>. At one instant torque is <i>(4,-1,2) N m</i>.</p><p><b>(a)</b> Find angular momentum. <b>(3 points)</b></p><p><b>(b)</b> Find rotational kinetic energy two equivalent ways. <b>(3 points)</b></p><p><b>(c)</b> Find instantaneous power. <b>(3 points)</b></p><p><b>(d)</b> Explain why <i>Lω/2</i> using magnitudes is generally invalid. <b>(3 points)</b></p>"
+  },
+  {
+   "id": "FRQ-16",
+   "page": 19,
+   "title": "Torque-free Euler equations",
+   "prompt": "<p>For <i>A=2,B=3,C=5 kg m<sup>2</sup></i>, a torque-free body has <b><i>ω</i></b><i>=(1,2,3) rad s<sup>−1</sup></i>.</p><p><b>(a)</b> Write the three torque-free Euler equations. <b>(3 points)</b></p><p><b>(b)</b> Find <i>(d(ω)/dt)<sub>1</sub>,(d(ω)/dt)<sub>2</sub>,(d(ω)/dt)<sub>3</sub></i> at this instant. <b>(3 points)</b></p><p><b>(c)</b> Verify instantaneous conservation of kinetic energy. <b>(3 points)</b></p><p><b>(d)</b> Verify instantaneous conservation of <i>L<sup>2</sup></i> and explain the frame distinction. <b>(3 points)</b></p>"
+  },
+  {
+   "id": "FRQ-17",
+   "page": 19,
+   "title": "Intermediate-axis stability",
+   "prompt": "<p>Let <i>A&lt;B&lt;C</i> and consider torque-free rotation mostly about axis <i>2</i>.</p><p><b>(a)</b> Linearize Euler's equations for small <i>ω<sub>1</sub>,ω<sub>3</sub></i>. <b>(3 points)</b></p><p><b>(b)</b> Derive the second-order equation for <i>ω<sub>1</sub></i>. <b>(3 points)</b></p><p><b>(c)</b> Explain why its sign implies instability. <b>(3 points)</b></p><p><b>(d)</b> Compare with smallest- and largest-axis rotation and connect to an observable tossed-book experiment. <b>(3 points)</b></p>"
+  },
+  {
+   "id": "FRQ-18",
+   "page": 19,
+   "title": "Constrained nonprincipal rotor",
+   "prompt": "<p>An asymmetric rotor has the values of FRQ-14 and is constrained to maintain <b><i>ω</i></b><i>=(1,2,0) rad s<sup>−1</sup></i> in its body frame.</p><p><b>(a)</b> Find <b><i>L</i></b> and show misalignment. <b>(3 points)</b></p><p><b>(b)</b> Use the transport theorem to derive required torque. <b>(3 points)</b></p><p><b>(c)</b> Calculate torque and power. <b>(3 points)</b></p><p><b>(d)</b> Explain the bearing-load and dynamic-balancing significance. <b>(3 points)</b></p>"
+  },
+  {
+   "id": "FRQ-19",
+   "page": 20,
+   "title": "Orbital plus spin angular momentum",
+   "prompt": "<p>A <i>4.0 kg</i> satellite has <b><i>R</i></b><i><sub>CM</sub>=(10,0,0) m</i>, <b><i>V</i></b><i><sub>CM</sub>=(0,3,0) m s<sup>−1</sup></i>, and <b><i>L</i></b><i><sub>CM</sub>=(0,0,5) kg m<sup>2</sup> s<sup>−1</sup></i>.</p><p><b>(a)</b> Find orbital angular momentum about the origin. <b>(3 points)</b></p><p><b>(b)</b> Find total angular momentum. <b>(3 points)</b></p><p><b>(c)</b> Shift origin by <i>(2,0,0) m</i> and recompute. <b>(3 points)</b></p><p><b>(d)</b> Verify the origin-shift relation and distinguish orbital from spin terms. <b>(3 points)</b></p>"
+  },
+  {
+   "id": "FRQ-20",
+   "page": 20,
+   "title": "Experimental tensor and torque test",
+   "prompt": "<p>Design an experiment to test <b><i>τ</i></b><i>=d</i><b><i>L</i></b><i>/dt</i> for an asymmetric rigid body.</p><p><b>(a)</b> Specify measurements and coordinate/frame calibration. <b>(3 points)</b></p><p><b>(b)</b> Describe how to determine or fit the inertia tensor. <b>(3 points)</b></p><p><b>(c)</b> Explain how to compare measured torque with inertial <i>d</i><b><i>L</i></b><i>/dt</i> despite noisy data. <b>(3 points)</b></p><p><b>(d)</b> Identify residual patterns indicating drag, nutation, sensor-axis error, or deformation. <b>(3 points)</b></p>"
+  }
+ ]
+});

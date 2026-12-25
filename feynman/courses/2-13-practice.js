@@ -1,0 +1,674 @@
+Feynman.add('2-13', 'practice', {
+ "questions": [
+  {
+   "id": "MCQ-01",
+   "page": 6,
+   "prompt": "<p>Which statement about Lorentz force is correct?</p>",
+   "choices": [
+    "The result is zero for every source, geometry, and reference frame.",
+    "The electromagnetic force is <i>q(</i> <b><i>E</i></b> <i>+</i> <b><i>v</i></b> <i>×</i> <b><i>B</i></b> <i>)</i>.",
+    "The magnetic force is always parallel to velocity.",
+    "No orientation, boundary, symmetry, or steady-current condition is ever needed."
+   ]
+  },
+  {
+   "id": "MCQ-02",
+   "page": 6,
+   "prompt": "<p>Which consequence or diagnostic best follows from The electromagnetic force is <i>q(</i> <b><i>E</i></b> <i>+</i> <b><i>v</i></b> <i>×</i> <b><i>B</i></b> <i>)</i>.</p>",
+   "choices": [
+    "The conclusion violates charge conservation in every possible circuit.",
+    "The magnetic force is always parallel to velocity.",
+    "The prediction must be independent of charge, current, distance, and reference frame.",
+    "Reversing the test charge reverses both electric and magnetic parts."
+   ]
+  },
+  {
+   "id": "MCQ-03",
+   "page": 6,
+   "prompt": "<p>Which statement about magnetic work is correct?</p>",
+   "choices": [
+    "A static magnetic force has zero instantaneous power on an ideal point charge.",
+    "The result is zero for every source, geometry, and reference frame.",
+    "Zero magnetic power requires zero magnetic force.",
+    "No orientation, boundary, symmetry, or steady-current condition is ever needed."
+   ]
+  },
+  {
+   "id": "MCQ-04",
+   "page": 6,
+   "prompt": "<p>Which consequence or diagnostic best follows from A static magnetic force has zero instantaneous power on an ideal point charge.</p>",
+   "choices": [
+    "Zero magnetic power requires zero magnetic force.",
+    "The prediction must be independent of charge, current, distance, and reference frame.",
+    "The conclusion violates charge conservation in every possible circuit.",
+    "It may change momentum direction while leaving speed unchanged."
+   ]
+  },
+  {
+   "id": "MCQ-05",
+   "page": 7,
+   "prompt": "<p>Which statement about magnetic-field unit is correct?</p>",
+   "choices": [
+    "No orientation, boundary, symmetry, or steady-current condition is ever needed.",
+    "One tesla is one newton-second per coulomb-meter.",
+    "One tesla is one newton per coulomb.",
+    "The result is zero for every source, geometry, and reference frame."
+   ]
+  },
+  {
+   "id": "MCQ-06",
+   "page": 7,
+   "prompt": "<p>Which consequence or diagnostic best follows from One tesla is one newton-second per coulomb-meter.</p>",
+   "choices": [
+    "The conclusion violates charge conservation in every possible circuit.",
+    "One tesla is one newton per coulomb.",
+    "Velocity times tesla has electric-field units.",
+    "The prediction must be independent of charge, current, distance, and reference frame."
+   ]
+  },
+  {
+   "id": "MCQ-07",
+   "page": 7,
+   "prompt": "<p>Which statement about current density is correct?</p>",
+   "choices": [
+    "The result is zero for every source, geometry, and reference frame.",
+    "No orientation, boundary, symmetry, or steady-current condition is ever needed.",
+    "Current direction always equals negative-carrier velocity.",
+    "For one species, <b><i>j</i></b> <i>=nq</i> <b><i>v</i></b>."
+   ]
+  },
+  {
+   "id": "MCQ-08",
+   "page": 7,
+   "prompt": "<p>Which consequence or diagnostic best follows from For one species, <b><i>j</i></b> <i>=nq</i> <b><i>v</i></b>.</p>",
+   "choices": [
+    "The prediction must be independent of charge, current, distance, and reference frame.",
+    "The conclusion violates charge conservation in every possible circuit.",
+    "Current direction always equals negative-carrier velocity.",
+    "Electron conventional current points opposite electron drift."
+   ]
+  },
+  {
+   "id": "MCQ-09",
+   "page": 7,
+   "prompt": "<p>Which statement about current flux is correct?</p>",
+   "choices": [
+    "Current is <i>I=∫<sub>S</sub></i> <b><i>j</i></b> <i>· d</i> <b><i>a</i></b>.",
+    "No orientation, boundary, symmetry, or steady-current condition is ever needed.",
+    "The result is zero for every source, geometry, and reference frame.",
+    "Only the tangential component of current density contributes."
+   ]
+  },
+  {
+   "id": "MCQ-10",
+   "page": 8,
+   "prompt": "<p>Which consequence or diagnostic best follows from Current is <i>I=∫<sub>S</sub></i> <b><i>j</i></b> <i>· d</i> <b><i>a</i></b>.</p>",
+   "choices": [
+    "The conclusion violates charge conservation in every possible circuit.",
+    "Only the tangential component of current density contributes.",
+    "The prediction must be independent of charge, current, distance, and reference frame.",
+    "Reversing the chosen surface normal reverses signed current."
+   ]
+  },
+  {
+   "id": "MCQ-11",
+   "page": 8,
+   "prompt": "<p>Which statement about integral continuity is correct?</p>",
+   "choices": [
+    "No orientation, boundary, symmetry, or steady-current condition is ever needed.",
+    "Positive outward current increases enclosed positive charge.",
+    "The result is zero for every source, geometry, and reference frame.",
+    "Net outward current equals the negative rate of enclosed-charge change."
+   ]
+  },
+  {
+   "id": "MCQ-12",
+   "page": 8,
+   "prompt": "<p>Which consequence or diagnostic best follows from Net outward current equals the negative rate of enclosed-charge change.</p>",
+   "choices": [
+    "Positive outward current increases enclosed positive charge.",
+    "Positive net outward current lowers the enclosed charge.",
+    "The conclusion violates charge conservation in every possible circuit.",
+    "The prediction must be independent of charge, current, distance, and reference frame."
+   ]
+  },
+  {
+   "id": "MCQ-13",
+   "page": 8,
+   "prompt": "<p>Which statement about local continuity is correct?</p>",
+   "choices": [
+    "Divergence-free current must vanish everywhere.",
+    "∇ <i>·</i> <b><i>j</i></b> <i>=-∂ρ/∂ t</i>.",
+    "The result is zero for every source, geometry, and reference frame.",
+    "No orientation, boundary, symmetry, or steady-current condition is ever needed."
+   ]
+  },
+  {
+   "id": "MCQ-14",
+   "page": 8,
+   "prompt": "<p>Which consequence or diagnostic best follows from ∇ <i>·</i> <b><i>j</i></b> <i>=-∂ρ/∂ t</i>.</p>",
+   "choices": [
+    "The conclusion violates charge conservation in every possible circuit.",
+    "A steady current has divergence-free current density.",
+    "The prediction must be independent of charge, current, distance, and reference frame.",
+    "Divergence-free current must vanish everywhere."
+   ]
+  },
+  {
+   "id": "MCQ-15",
+   "page": 9,
+   "prompt": "<p>Which statement about force density is correct?</p>",
+   "choices": [
+    "Magnetic force density is <b><i>j</i></b> <i>×</i> <b><i>B</i></b>.",
+    "It is <b><i>B</i></b> <i>×</i> <b><i>j</i></b> with the same sign.",
+    "No orientation, boundary, symmetry, or steady-current condition is ever needed.",
+    "The result is zero for every source, geometry, and reference frame."
+   ]
+  },
+  {
+   "id": "MCQ-16",
+   "page": 9,
+   "prompt": "<p>Which consequence or diagnostic best follows from Magnetic force density is <b><i>j</i></b> <i>×</i> <b><i>B</i></b>.</p>",
+   "choices": [
+    "Reversing either current or field reverses the force density.",
+    "The conclusion violates charge conservation in every possible circuit.",
+    "It is <b><i>B</i></b> <i>×</i> <b><i>j</i></b> with the same sign.",
+    "The prediction must be independent of charge, current, distance, and reference frame."
+   ]
+  },
+  {
+   "id": "MCQ-17",
+   "page": 9,
+   "prompt": "<p>Which statement about wire force is correct?</p>",
+   "choices": [
+    "No orientation, boundary, symmetry, or steady-current condition is ever needed.",
+    "A thin current element feels <i>d</i> <b><i>F</i></b> <i>=I d</i> <b><i>ℓ</i></b> <i>×</i> <b><i>B</i></b>.",
+    "The result is zero for every source, geometry, and reference frame.",
+    "An additional electron-charge sign must always be inserted."
+   ]
+  },
+  {
+   "id": "MCQ-18",
+   "page": 9,
+   "prompt": "<p>Which consequence or diagnostic best follows from A thin current element feels <i>d</i> <b><i>F</i></b> <i>=I d</i> <b><i>ℓ</i></b> <i>×</i> <b><i>B</i></b>.</p>",
+   "choices": [
+    "An additional electron-charge sign must always be inserted.",
+    "The conclusion violates charge conservation in every possible circuit.",
+    "The carrier sign and drift details enter through conventional current.",
+    "The prediction must be independent of charge, current, distance, and reference frame."
+   ]
+  },
+  {
+   "id": "MCQ-19",
+   "page": 10,
+   "prompt": "<p>Which statement about closed loop force is correct?</p>",
+   "choices": [
+    "Every segment has zero magnetic force.",
+    "The result is zero for every source, geometry, and reference frame.",
+    "A closed current loop in a uniform magnetic field has zero net force.",
+    "No orientation, boundary, symmetry, or steady-current condition is ever needed."
+   ]
+  },
+  {
+   "id": "MCQ-20",
+   "page": 10,
+   "prompt": "<p>Which consequence or diagnostic best follows from A closed current loop in a uniform magnetic field has zero net force.</p>",
+   "choices": [
+    "Separated forces may still produce a torque.",
+    "Every segment has zero magnetic force.",
+    "The prediction must be independent of charge, current, distance, and reference frame.",
+    "The conclusion violates charge conservation in every possible circuit."
+   ]
+  },
+  {
+   "id": "MCQ-21",
+   "page": 10,
+   "prompt": "<p>Which statement about magnetic divergence is correct?</p>",
+   "choices": [
+    "∇ <i>·</i> <b><i>B</i></b> <i>=0</i>.",
+    "Magnetic field must be zero inside every closed surface.",
+    "No orientation, boundary, symmetry, or steady-current condition is ever needed.",
+    "The result is zero for every source, geometry, and reference frame."
+   ]
+  },
+  {
+   "id": "MCQ-22",
+   "page": 10,
+   "prompt": "<p>Which consequence or diagnostic best follows from ∇ <i>·</i> <b><i>B</i></b> <i>=0</i>.</p>",
+   "choices": [
+    "The prediction must be independent of charge, current, distance, and reference frame.",
+    "Magnetic field must be zero inside every closed surface.",
+    "The conclusion violates charge conservation in every possible circuit.",
+    "Net magnetic flux through a closed surface is zero."
+   ]
+  },
+  {
+   "id": "MCQ-23",
+   "page": 10,
+   "prompt": "<p>Which statement about magnetostatic curl is correct?</p>",
+   "choices": [
+    "∇ <i>×</i> <b><i>B</i></b> <i>=μ<sub>0</sub></i> <b><i>j</i></b> for steady fields.",
+    "No orientation, boundary, symmetry, or steady-current condition is ever needed.",
+    "The result is zero for every source, geometry, and reference frame.",
+    "It remains complete for a charging capacitor without modification."
+   ]
+  },
+  {
+   "id": "MCQ-24",
+   "page": 11,
+   "prompt": "<p>Which consequence or diagnostic best follows from ∇ <i>×</i> <b><i>B</i></b> <i>=μ<sub>0</sub></i> <b><i>j</i></b> for steady fields.</p>",
+   "choices": [
+    "The conclusion violates charge conservation in every possible circuit.",
+    "Its divergence requires ∇ <i>·</i> <b><i>j</i></b> <i>=0</i>.",
+    "It remains complete for a charging capacitor without modification.",
+    "The prediction must be independent of charge, current, distance, and reference frame."
+   ]
+  },
+  {
+   "id": "MCQ-25",
+   "page": 11,
+   "prompt": "<p>Which statement about Ampere circulation is correct?</p>",
+   "choices": [
+    "<i>∮</i> <b><i>B</i></b> <i>· d</i> <b><i>ℓ</i></b> <i>=μ<sub>0</sub>I<sub>through</sub></i>.",
+    "The result is zero for every source, geometry, and reference frame.",
+    "No orientation, boundary, symmetry, or steady-current condition is ever needed.",
+    "All currents near the path count even if they do not thread it."
+   ]
+  },
+  {
+   "id": "MCQ-26",
+   "page": 11,
+   "prompt": "<p>Which consequence or diagnostic best follows from <i>∮</i> <b><i>B</i></b> <i>· d</i> <b><i>ℓ</i></b> <i>=μ<sub>0</sub>I<sub>through</sub></i>.</p>",
+   "choices": [
+    "All currents near the path count even if they do not thread it.",
+    "The prediction must be independent of charge, current, distance, and reference frame.",
+    "The current is signed by the paired loop-surface orientation.",
+    "The conclusion violates charge conservation in every possible circuit."
+   ]
+  },
+  {
+   "id": "MCQ-27",
+   "page": 11,
+   "prompt": "<p>Which statement about Ampere symmetry is correct?</p>",
+   "choices": [
+    "Symmetry is needed to turn circulation into a simple local field value.",
+    "Ampere's law guarantees constant <i>B</i> on every chosen loop.",
+    "No orientation, boundary, symmetry, or steady-current condition is ever needed.",
+    "The result is zero for every source, geometry, and reference frame."
+   ]
+  },
+  {
+   "id": "MCQ-28",
+   "page": 11,
+   "prompt": "<p>Which consequence or diagnostic best follows from Symmetry is needed to turn circulation into a simple local field value.</p>",
+   "choices": [
+    "The prediction must be independent of charge, current, distance, and reference frame.",
+    "The conclusion violates charge conservation in every possible circuit.",
+    "An off-center loop may have correct circulation without constant field magnitude.",
+    "Ampere's law guarantees constant <i>B</i> on every chosen loop."
+   ]
+  },
+  {
+   "id": "MCQ-29",
+   "page": 12,
+   "prompt": "<p>Which statement about straight-wire field is correct?</p>",
+   "choices": [
+    "No orientation, boundary, symmetry, or steady-current condition is ever needed.",
+    "Outside a long straight wire, <i>B=μ<sub>0</sub>I/(2π r)</i>.",
+    "The field falls as inverse square of distance.",
+    "The result is zero for every source, geometry, and reference frame."
+   ]
+  },
+  {
+   "id": "MCQ-30",
+   "page": 12,
+   "prompt": "<p>Which consequence or diagnostic best follows from Outside a long straight wire, <i>B=μ<sub>0</sub>I/(2π r)</i>.</p>",
+   "choices": [
+    "The field falls as inverse square of distance.",
+    "The conclusion violates charge conservation in every possible circuit.",
+    "Doubling distance halves the ideal field.",
+    "The prediction must be independent of charge, current, distance, and reference frame."
+   ]
+  },
+  {
+   "id": "MCQ-31",
+   "page": 12,
+   "prompt": "<p>Which statement about parallel currents is correct?</p>",
+   "choices": [
+    "Long parallel currents in the same direction attract.",
+    "Both same and opposite currents attract.",
+    "The result is zero for every source, geometry, and reference frame.",
+    "No orientation, boundary, symmetry, or steady-current condition is ever needed."
+   ]
+  },
+  {
+   "id": "MCQ-32",
+   "page": 12,
+   "prompt": "<p>Which consequence or diagnostic best follows from Long parallel currents in the same direction attract.</p>",
+   "choices": [
+    "Both same and opposite currents attract.",
+    "The prediction must be independent of charge, current, distance, and reference frame.",
+    "Reversing only one current makes them repel.",
+    "The conclusion violates charge conservation in every possible circuit."
+   ]
+  },
+  {
+   "id": "MCQ-33",
+   "page": 12,
+   "prompt": "<p>Which statement about solenoid field is correct?</p>",
+   "choices": [
+    "No orientation, boundary, symmetry, or steady-current condition is ever needed.",
+    "The ideal interior field is proportional to solenoid radius.",
+    "The result is zero for every source, geometry, and reference frame.",
+    "A long ideal solenoid has <i>B≈μ<sub>0</sub>nI</i> inside."
+   ]
+  },
+  {
+   "id": "MCQ-34",
+   "page": 13,
+   "prompt": "<p>Which consequence or diagnostic best follows from A long ideal solenoid has <i>B≈μ<sub>0</sub>nI</i> inside.</p>",
+   "choices": [
+    "Turns per length, not total turns alone, sets the ideal field.",
+    "The conclusion violates charge conservation in every possible circuit.",
+    "The prediction must be independent of charge, current, distance, and reference frame.",
+    "The ideal interior field is proportional to solenoid radius."
+   ]
+  },
+  {
+   "id": "MCQ-35",
+   "page": 13,
+   "prompt": "<p>Which statement about atomic magnetism is correct?</p>",
+   "choices": [
+    "Aligned microscopic electron moments can produce permanent magnetism.",
+    "No orientation, boundary, symmetry, or steady-current condition is ever needed.",
+    "The result is zero for every source, geometry, and reference frame.",
+    "Permanent magnets require isolated magnetic charge."
+   ]
+  },
+  {
+   "id": "MCQ-36",
+   "page": 13,
+   "prompt": "<p>Which consequence or diagnostic best follows from Aligned microscopic electron moments can produce permanent magnetism.</p>",
+   "choices": [
+    "The prediction must be independent of charge, current, distance, and reference frame.",
+    "Permanent magnets require isolated magnetic charge.",
+    "A uniformly magnetized bar is macroscopically current-like.",
+    "The conclusion violates charge conservation in every possible circuit."
+   ]
+  },
+  {
+   "id": "MCQ-37",
+   "page": 13,
+   "prompt": "<p>Which statement about frame dependence is correct?</p>",
+   "choices": [
+    "No orientation, boundary, symmetry, or steady-current condition is ever needed.",
+    "There is one privileged frame in which magnetic field must be defined.",
+    "A force may be magnetic in one inertial frame and electric in another.",
+    "The result is zero for every source, geometry, and reference frame."
+   ]
+  },
+  {
+   "id": "MCQ-38",
+   "page": 13,
+   "prompt": "<p>Which consequence or diagnostic best follows from A force may be magnetic in one inertial frame and electric in another.</p>",
+   "choices": [
+    "The combined electromagnetic prediction remains consistent.",
+    "There is one privileged frame in which magnetic field must be defined.",
+    "The conclusion violates charge conservation in every possible circuit.",
+    "The prediction must be independent of charge, current, distance, and reference frame."
+   ]
+  },
+  {
+   "id": "MCQ-39",
+   "page": 14,
+   "prompt": "<p>Which statement about charge invariance is correct?</p>",
+   "choices": [
+    "No orientation, boundary, symmetry, or steady-current condition is ever needed.",
+    "Particle charge is invariant while charge density can change between frames.",
+    "The result is zero for every source, geometry, and reference frame.",
+    "Each moving particle acquires a larger electric charge."
+   ]
+  },
+  {
+   "id": "MCQ-40",
+   "page": 14,
+   "prompt": "<p>Which consequence or diagnostic best follows from Particle charge is invariant while charge density can change between frames.</p>",
+   "choices": [
+    "The conclusion violates charge conservation in every possible circuit.",
+    "The prediction must be independent of charge, current, distance, and reference frame.",
+    "Each moving particle acquires a larger electric charge.",
+    "Length contraction changes the occupied volume."
+   ]
+  },
+  {
+   "id": "MCQ-41",
+   "page": 14,
+   "prompt": "<p>Which statement about moving wire is correct?</p>",
+   "choices": [
+    "No orientation, boundary, symmetry, or steady-current condition is ever needed.",
+    "The result is zero for every source, geometry, and reference frame.",
+    "A neutral current-carrying wire may be charged in a boosted frame.",
+    "Neutrality of a current is invariant under every boost."
+   ]
+  },
+  {
+   "id": "MCQ-42",
+   "page": 14,
+   "prompt": "<p>Which consequence or diagnostic best follows from A neutral current-carrying wire may be charged in a boosted frame.</p>",
+   "choices": [
+    "Neutrality of a current is invariant under every boost.",
+    "The prediction must be independent of charge, current, distance, and reference frame.",
+    "Positive and negative populations transform differently because their velocities differ.",
+    "The conclusion violates charge conservation in every possible circuit."
+   ]
+  },
+  {
+   "id": "MCQ-43",
+   "page": 15,
+   "prompt": "<p>Which statement about four-current is correct?</p>",
+   "choices": [
+    "No orientation, boundary, symmetry, or steady-current condition is ever needed.",
+    "Charge and current form <i>J<sup>μ</sup>=(cρ,</i> <b><i>j</i></b> <i>)</i>.",
+    "The result is zero for every source, geometry, and reference frame.",
+    "Transverse current always mixes with density under an <i>x</i>-boost."
+   ]
+  },
+  {
+   "id": "MCQ-44",
+   "page": 15,
+   "prompt": "<p>Which consequence or diagnostic best follows from Charge and current form <i>J<sup>μ</sup>=(cρ,</i> <b><i>j</i></b> <i>)</i>.</p>",
+   "choices": [
+    "Transverse current always mixes with density under an <i>x</i>-boost.",
+    "A boost along <i>x</i> mixes density with longitudinal current.",
+    "The prediction must be independent of charge, current, distance, and reference frame.",
+    "The conclusion violates charge conservation in every possible circuit."
+   ]
+  },
+  {
+   "id": "MCQ-45",
+   "page": 15,
+   "prompt": "<p>Which statement about density transformation is correct?</p>",
+   "choices": [
+    "No orientation, boundary, symmetry, or steady-current condition is ever needed.",
+    "<i>ρ'=γ<sub>u</sub>(ρ-u j<sub>x</sub>/c<sup>2</sup>)</i> for the stated <i>x</i>-boost.",
+    "The correct density term is <i>ρ-u j<sub>x</sub></i> without <i>c<sup>2</sup></i>.",
+    "The result is zero for every source, geometry, and reference frame."
+   ]
+  },
+  {
+   "id": "MCQ-46",
+   "page": 15,
+   "prompt": "<p>Which consequence or diagnostic best follows from <i>ρ'=γ<sub>u</sub>(ρ-u j<sub>x</sub>/c<sup>2</sup>)</i> for the stated <i>x</i>-boost.</p>",
+   "choices": [
+    "The conclusion violates charge conservation in every possible circuit.",
+    "The prediction must be independent of charge, current, distance, and reference frame.",
+    "The correct density term is <i>ρ-u j<sub>x</sub></i> without <i>c<sup>2</sup></i>.",
+    "The factor <i>c<sup>2</sup></i> makes the mixed terms dimensionally consistent."
+   ]
+  },
+  {
+   "id": "MCQ-47",
+   "page": 15,
+   "prompt": "<p>Which statement about magnetic superposition is correct?</p>",
+   "choices": [
+    "The result is zero for every source, geometry, and reference frame.",
+    "Magnetic-field magnitudes always add as positive scalars.",
+    "No orientation, boundary, symmetry, or steady-current condition is ever needed.",
+    "Fields from prescribed steady currents add vectorially."
+   ]
+  },
+  {
+   "id": "MCQ-48",
+   "page": 16,
+   "prompt": "<p>Which consequence or diagnostic best follows from Fields from prescribed steady currents add vectorially.</p>",
+   "choices": [
+    "The prediction must be independent of charge, current, distance, and reference frame.",
+    "Two nonzero fields may cancel at a point.",
+    "The conclusion violates charge conservation in every possible circuit.",
+    "Magnetic-field magnitudes always add as positive scalars."
+   ]
+  },
+  {
+   "id": "MCQ-49",
+   "page": 16,
+   "prompt": "<p>Which statement about axial-vector handedness is correct?</p>",
+   "choices": [
+    "A left-handed convention reverses every physical attraction into repulsion.",
+    "The result is zero for every source, geometry, and reference frame.",
+    "Magnetic field is axial while force is polar.",
+    "No orientation, boundary, symmetry, or steady-current condition is ever needed."
+   ]
+  },
+  {
+   "id": "MCQ-50",
+   "page": 16,
+   "prompt": "<p>Which consequence or diagnostic best follows from Magnetic field is axial while force is polar.</p>",
+   "choices": [
+    "A left-handed convention reverses every physical attraction into repulsion.",
+    "The conclusion violates charge conservation in every possible circuit.",
+    "The prediction must be independent of charge, current, distance, and reference frame.",
+    "Changing handed convention consistently leaves observed acceleration unchanged."
+   ]
+  },
+  {
+   "id": "FRQ-01",
+   "page": 16,
+   "title": "Lorentz-force reconstruction",
+   "prompt": "<p><b>(a) (3 points)</b> State the operational Lorentz-force law and identify what is measured in one frame.</p><p><b>(b) (3 points)</b> For a particle with velocity perpendicular to a uniform magnetic field, derive the magnetic-force magnitude and direction procedure.</p><p><b>(c) (3 points)</b> Prove that the magnetic part does no instantaneous work.</p><p><b>(d) (3 points)</b> Explain what changes when the particle charge is reversed and what does not.</p>"
+  },
+  {
+   "id": "FRQ-02",
+   "page": 17,
+   "title": "Magnetic orbit and model limits",
+   "prompt": "<p><b>(a) (3 points)</b> Derive the nonrelativistic radius of a charge moving perpendicular to a uniform magnetic field.</p><p><b>(b) (3 points)</b> Find how the radius changes when speed, charge magnitude, or field magnitude is doubled separately.</p><p><b>(c) (3 points)</b> Discuss the motion when velocity also has a component parallel to the field.</p><p><b>(d) (3 points)</b> Identify two assumptions whose failure requires a more advanced model.</p>"
+  },
+  {
+   "id": "FRQ-03",
+   "page": 17,
+   "title": "Current density from carriers",
+   "prompt": "<p><b>(a) (3 points)</b> Derive <b><i>j</i></b> <i>=ρ</i> <b><i>v</i></b> by considering charge swept through an oriented area.</p><p><b>(b) (3 points)</b> Extend the formula to several carrier species and explain conventional-current direction for electrons.</p><p><b>(c) (3 points)</b> Calculate current through a cross-section when current density is uniform but tilted relative to its normal.</p><p><b>(d) (3 points)</b> Explain why large thermal speeds need not imply a large net current.</p>"
+  },
+  {
+   "id": "FRQ-04",
+   "page": 17,
+   "title": "Continuity from global to local",
+   "prompt": "<p><b>(a) (3 points)</b> Write an inventory equation for charge inside an arbitrary closed surface.</p><p><b>(b) (3 points)</b> Use the divergence theorem to obtain the differential continuity equation.</p><p><b>(c) (3 points)</b> Apply the result to a steady junction with three branches.</p><p><b>(d) (3 points)</b> Explain why a charging capacitor is not a complete magnetostatic circuit model.</p>"
+  },
+  {
+   "id": "FRQ-05",
+   "page": 17,
+   "title": "Force density to wire force",
+   "prompt": "<p><b>(a) (3 points)</b> Derive <b><i>f</i></b> <i>=</i> <b><i>j</i></b> <i>×</i> <b><i>B</i></b> from carrier forces.</p><p><b>(b) (3 points)</b> Reduce the expression to the force on a thin wire element.</p><p><b>(c) (3 points)</b> Evaluate the vector direction for a specified current and field using components rather than a mnemonic.</p><p><b>(d) (3 points)</b> Explain how the lattice of a metal experiences force even though conduction carriers are mobile.</p>"
+  },
+  {
+   "id": "FRQ-06",
+   "page": 17,
+   "title": "Closed loop in a uniform field",
+   "prompt": "<p><b>(a) (3 points)</b> Prove that a closed wire loop has zero net force in a spatially uniform magnetic field.</p><p><b>(b) (3 points)</b> Explain how a nonzero torque can coexist with zero net force.</p><p><b>(c) (3 points)</b> Predict what changes if the field has a spatial gradient.</p><p><b>(d) (3 points)</b> Give two vector checks that prevent a false net-force result.</p>"
+  },
+  {
+   "id": "FRQ-07",
+   "page": 18,
+   "title": "Magnetostatic equations and consistency",
+   "prompt": "<p><b>(a) (3 points)</b> State the two differential equations of magnetostatics and their physical interpretations.</p><p><b>(b) (3 points)</b> Take the divergence of the curl equation and connect it to continuity.</p><p><b>(c) (3 points)</b> Convert the divergence equation to an integral law.</p><p><b>(d) (3 points)</b> State precisely what the adjective steady requires.</p>"
+  },
+  {
+   "id": "FRQ-08",
+   "page": 18,
+   "title": "Ampere law from Stokes theorem",
+   "prompt": "<p><b>(a) (3 points)</b> Derive the magnetostatic circulation law from the local curl equation.</p><p><b>(b) (3 points)</b> Explain the orientation convention connecting loop direction and surface normal.</p><p><b>(c) (3 points)</b> Show why two spanning surfaces give the same linked current for steady flow.</p><p><b>(d) (3 points)</b> Explain why the integral law alone does not determine local field.</p>"
+  },
+  {
+   "id": "FRQ-09",
+   "page": 18,
+   "title": "Straight-wire field",
+   "prompt": "<p><b>(a) (3 points)</b> Use symmetry to identify the direction and constancy of the field around a long straight wire.</p><p><b>(b) (3 points)</b> Derive the exterior field magnitude with Ampere's law.</p><p><b>(c) (3 points)</b> For a wire of radius <i>a</i> with uniform current density, derive the field at <i>r&lt;a</i>.</p><p><b>(d) (3 points)</b> Check continuity at the wire surface and identify idealization limits.</p>"
+  },
+  {
+   "id": "FRQ-10",
+   "page": 18,
+   "title": "Parallel-wire interaction",
+   "prompt": "<p><b>(a) (3 points)</b> Find the field made by wire 1 at wire 2 for two long parallel wires.</p><p><b>(b) (3 points)</b> Derive the force per length on wire 2 and its direction for parallel currents.</p><p><b>(c) (3 points)</b> Show what changes for antiparallel currents and when both currents reverse.</p><p><b>(d) (3 points)</b> Discuss action-reaction language and the role of the electromagnetic field.</p>"
+  },
+  {
+   "id": "FRQ-11",
+   "page": 18,
+   "title": "Long-solenoid field",
+   "prompt": "<p><b>(a) (3 points)</b> State the idealizations used for a long tightly wound solenoid.</p><p><b>(b) (3 points)</b> Choose an Amperian loop and derive the interior field.</p><p><b>(c) (3 points)</b> Explain the exterior return field using zero magnetic divergence.</p><p><b>(d) (3 points)</b> Predict how the result changes if total turns is fixed while length doubles.</p>"
+  },
+  {
+   "id": "FRQ-12",
+   "page": 19,
+   "title": "Permanent magnets as organized moments",
+   "prompt": "<p><b>(a) (3 points)</b> Explain why microscopic magnetic moments can be treated as current-like sources.</p><p><b>(b) (3 points)</b> Describe cancellation in ordinary unmagnetized matter and reinforcement in a ferromagnet.</p><p><b>(c) (3 points)</b> Relate a uniformly magnetized bar to an effective surface current and a solenoid.</p><p><b>(d) (3 points)</b> Explain why electron spin must not be interpreted as literal classical rotation.</p>"
+  },
+  {
+   "id": "FRQ-13",
+   "page": 19,
+   "title": "Two-frame current-wire argument",
+   "prompt": "<p><b>(a) (3 points)</b> Describe the wire and moving test charge in the wire rest frame.</p><p><b>(b) (3 points)</b> Describe why the particle rest frame requires an electric field.</p><p><b>(c) (3 points)</b> Use transformed carrier densities to obtain the sign of the wire's net charge in that special frame.</p><p><b>(d) (3 points)</b> State the lesson about electric and magnetic classifications.</p>"
+  },
+  {
+   "id": "FRQ-14",
+   "page": 19,
+   "title": "Charge invariance and experimental logic",
+   "prompt": "<p><b>(a) (3 points)</b> Distinguish invariant particle charge from frame-dependent charge density.</p><p><b>(b) (3 points)</b> Derive the density transformation for a population observed moving at speed <i>v</i>.</p><p><b>(c) (3 points)</b> Explain qualitatively why speed-dependent electron charge would make heating matter electrically dramatic.</p><p><b>(d) (3 points)</b> Discuss why two populations in a wire must be transformed separately.</p>"
+  },
+  {
+   "id": "FRQ-15",
+   "page": 19,
+   "title": "Force-time consistency across frames",
+   "prompt": "<p><b>(a) (3 points)</b> Explain why transverse three-force can have different magnitude in two frames.</p><p><b>(b) (3 points)</b> Relate corresponding coordinate-time intervals in the special wire example.</p><p><b>(c) (3 points)</b> Show that the transverse momentum increments agree for corresponding events.</p><p><b>(d) (3 points)</b> State one error that results from mixing quantities from different frames.</p>"
+  },
+  {
+   "id": "FRQ-16",
+   "page": 19,
+   "title": "Four-current transformation",
+   "prompt": "<p><b>(a) (3 points)</b> Motivate why <i>cρ</i> and <b><i>j</i></b> form a four-vector.</p><p><b>(b) (3 points)</b> Write their transformation for a boost of speed <i>u</i> in the positive <i>x</i>-direction.</p><p><b>(c) (3 points)</b> Check the formula by boosting a single population into its rest frame.</p><p><b>(d) (3 points)</b> Use the formula to show that a neutral longitudinal current acquires charge density.</p>"
+  },
+  {
+   "id": "FRQ-17",
+   "page": 20,
+   "title": "Field lines and frames",
+   "prompt": "<p><b>(a) (3 points)</b> Define what a field-line drawing represents at one time in one frame.</p><p><b>(b) (3 points)</b> Use the moving-wire example to show why field lines are not material threads.</p><p><b>(c) (3 points)</b> Explain the phrase 'a field pattern travels' using a string-wave analogy.</p><p><b>(d) (3 points)</b> Give two rules for using field-line visualizations responsibly.</p>"
+  },
+  {
+   "id": "FRQ-18",
+   "page": 20,
+   "title": "Superposition design problem",
+   "prompt": "<p><b>(a) (3 points)</b> Prove magnetic superposition from the differential equations.</p><p><b>(b) (3 points)</b> Analyze the magnetic field at the midpoint between equal parallel currents in the same direction.</p><p><b>(c) (3 points)</b> Explain why zero midpoint field does not imply zero force between the wires.</p><p><b>(d) (3 points)</b> State a circumstance in matter where naive source-to-field proportionality can become nonlinear.</p>"
+  },
+  {
+   "id": "FRQ-19",
+   "page": 20,
+   "title": "Axial vectors and handedness",
+   "prompt": "<p><b>(a) (3 points)</b> Distinguish polar and axial vectors under a spatial reflection.</p><p><b>(b) (3 points)</b> Explain why magnetic field is axial using its source relation.</p><p><b>(c) (3 points)</b> Repeat the two-wire logic after switching every handed convention and show the observation is unchanged.</p><p><b>(d) (3 points)</b> Separate electromagnetic reflection symmetry from a claim about all laws of nature.</p>"
+  },
+  {
+   "id": "FRQ-20",
+   "page": 20,
+   "title": "Capstone magnetostatic audit",
+   "prompt": "<p><b>(a) (3 points)</b> Choose the correct tool for a moving point charge in a known field, a steady junction, a long wire, and a boosted current distribution.</p><p><b>(b) (3 points)</b> Explain one cross-product sign trap and one surface-orientation trap.</p><p><b>(c) (3 points)</b> Explain one symmetry trap and one magnetostatic-domain trap.</p><p><b>(d) (3 points)</b> Build a verification checklist that could be applied to any Chapter 13 problem.</p>"
+  }
+ ]
+});

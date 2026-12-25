@@ -1,0 +1,674 @@
+Feynman.add('3-05', 'practice', {
+ "questions": [
+  {
+   "id": "MCQ-01",
+   "page": 4,
+   "prompt": "<p>What is the main purpose of the lecture's ideal three-magnet Stern-Gerlach apparatus?</p>",
+   "choices": [
+    "It measures a continuous distribution of classical magnetic orientations while leaving every path separated.",
+    "It permanently accelerates each projection state to a different final speed for later identification.",
+    "It converts a spin-one atom into three independent particles that can be counted separately.",
+    "It separates the three paths and then recombines them at one place with matched final motion."
+   ]
+  },
+  {
+   "id": "MCQ-02",
+   "page": 4,
+   "prompt": "<p>Which projection values appear in an ideal spin-one Stern-Gerlach analyzer along axis <i>S</i>?</p>",
+   "choices": [
+    "Only <i>+</i>ℏ and <i>-</i>ℏ, because zero is not magnetic.",
+    "Every value between <i>-</i>ℏ and <i>+</i>ℏ, as for a classical arrow.",
+    "<i>+</i>ℏ<i>/2</i>, <i>0</i>, and <i>-</i>ℏ<i>/2</i>, because all atoms contain electrons.",
+    "<i>+</i>ℏ, <i>0</i>, and <i>-</i>ℏ."
+   ]
+  },
+  {
+   "id": "MCQ-03",
+   "page": 4,
+   "prompt": "<p>How many transition amplitudes are needed to relate the three pure states of one analyzer basis to the three pure states of another?</p>",
+   "choices": [
+    "Nine amplitudes arranged as three output rows by three input columns.",
+    "Three probabilities, one for each output, independent of the prepared input state.",
+    "Six real angles, because every amplitude must be an ordinary spatial direction.",
+    "Twenty-seven amplitudes, one for every imagined three-filter history before measurement."
+   ]
+  },
+  {
+   "id": "MCQ-04",
+   "page": 4,
+   "prompt": "<p>A <i>+S</i> state is analyzed by a <i>T</i> apparatus rotated through <i>90<sup>°</sup></i> about the common <i>y</i>-axis. What are the <i>+T,0T,-T</i> probabilities?</p>",
+   "choices": [
+    "<i>(1/3, 1/3, 1/3)</i>, because there are three outputs.",
+    "<i>(1/4, 1/2, 1/4)</i>.",
+    "<i>(1/2, 0, 1/2)</i>, because the zero path is assumed inactive.",
+    "<i>(1, 0, 0)</i>, because the incoming state was already pure."
+   ]
+  },
+  {
+   "id": "MCQ-05",
+   "page": 5,
+   "prompt": "<p>For the stated <i>y</i>-rotation convention, what is ⟨ <i>0T|+S</i>⟩?</p>",
+   "choices": [
+    "<i>-sinα/√(2)</i>.",
+    "<i>+sinα/√(2)</i>, with the relative sign removed.",
+    "<i>-sin<sup>2</sup>α/2</i>, after prematurely converting to probability.",
+    "<i>cosα</i>, which belongs to the <i>0S</i> input and <i>0T</i> output."
+   ]
+  },
+  {
+   "id": "MCQ-06",
+   "page": 5,
+   "prompt": "<p>An initial beam is filtered to <i>+S</i>, then selected into <i>0T</i>, and finally analyzed by <i>R</i>. What determines the normalized distribution of <i>R</i> outcomes after the <i>0T</i> filter?</p>",
+   "choices": [
+    "The original <i>+S</i> label alone, because the atom permanently remembers its first filter.",
+    "Only the prepared state <i>0T</i> and the orientation of the <i>R</i> analyzer.",
+    "The product of all earlier beam intensities without any conditional normalization.",
+    "A uniform one-third distribution, because the middle label is zero."
+   ]
+  },
+  {
+   "id": "MCQ-07",
+   "page": 5,
+   "prompt": "<p>Which amplitude describes the selected serial history <i>sS→ tT→ rR</i>?</p>",
+   "choices": [
+    "⟨ <i>rR|tT</i>⟩<i>+</i>⟨ <i>tT|sS</i>⟩, adding successive steps.",
+    "<i>|</i>⟨ <i>rR|tT</i>⟩<i>|<sup>2</sup>|</i>⟨ <i>tT|sS</i>⟩<i>|<sup>2</sup></i>, already a probability.",
+    "⟨ <i>tT|rR</i>⟩⟨ <i>sS|tT</i>⟩, reversing both transitions without conjugation.",
+    "⟨ <i>rR|tT</i>⟩⟨ <i>tT|sS</i>⟩."
+   ]
+  },
+  {
+   "id": "MCQ-08",
+   "page": 5,
+   "prompt": "<p>Which operational test best supports the claim that a selected beam is one pure base state of a good filter?</p>",
+   "choices": [
+    "A detector measures equal counts in all three channels of a rotated apparatus.",
+    "The selected spot has zero transverse width despite diffraction and velocity spread.",
+    "A repeated identical filter transmits only the same selected channel with unit probability.",
+    "Opening two masks gives the same count as opening one mask in every later experiment."
+   ]
+  },
+  {
+   "id": "MCQ-09",
+   "page": 5,
+   "prompt": "<p>When does a wide-open ideal <i>T</i> apparatus act like no spin apparatus at all?</p>",
+   "choices": [
+    "When all three paths are transmitted, mode matched, and recombined without unequal phase or loss.",
+    "Whenever all three paths reach any detector, even if each leaves a permanent orthogonal record.",
+    "Whenever each separated path has the same measured intensity, regardless of relative phase.",
+    "Whenever no human reads the masks, even if two paths are physically blocked."
+   ]
+  },
+  {
+   "id": "MCQ-10",
+   "page": 6,
+   "prompt": "<p>Why can opening all three intermediate paths yield fewer atoms in one selected final channel than opening only one path?</p>",
+   "choices": [
+    "Each open path mechanically repels atoms away from every other path before recombination.",
+    "The detector divides its efficiency by the number of available paths in a classical counting rule.",
+    "Probability conservation requires every individual output count to decrease whenever another path opens.",
+    "The added channel amplitudes can cancel the amplitude already reaching that final event."
+   ]
+  },
+  {
+   "id": "MCQ-11",
+   "page": 6,
+   "prompt": "<p>At <i>α=π/2</i>, what is the coherent amplitude from <i>+S</i> through all <i>T</i> channels to final <i>0S</i> in the ideal balanced apparatus?</p>",
+   "choices": [
+    "<i>1/√(2)</i>, retaining only one middle-channel magnitude.",
+    "<i>1/2</i>, adding the outer path probabilities instead of amplitudes.",
+    "Zero.",
+    "One, because every wide-open apparatus sends every final channel all incident atoms."
+   ]
+  },
+  {
+   "id": "MCQ-12",
+   "page": 6,
+   "prompt": "<p>Which identity correctly inserts a complete intermediate basis <i>{|i</i>⟩<i>}</i> into a transition amplitude?</p>",
+   "choices": [
+    "⟨<i>χ|φ</i>⟩<i>=Σ<sub>i</sub>|</i>⟨<i>χ|i</i>⟩<i>|<sup>2</sup>|</i>⟨ <i>i|φ</i>⟩<i>|<sup>2</sup></i>.",
+    "⟨<i>χ|φ</i>⟩<i>=Σ<sub>i</sub></i>⟨<i>χ|i</i>⟩⟨ <i>i|φ</i>⟩.",
+    "⟨<i>χ|φ</i>⟩<i>=</i>⟨<i>χ|i</i>⟩<i>+</i>⟨ <i>i|φ</i>⟩ for one arbitrary <i>i</i>.",
+    "⟨<i>χ|φ</i>⟩<i>=Σ<sub>i</sub></i>⟨ <i>i|χ</i>⟩⟨ <i>i|φ</i>⟩ without conjugating the first factor."
+   ]
+  },
+  {
+   "id": "MCQ-13",
+   "page": 6,
+   "prompt": "<p>For base states <i>|i</i>⟩ and <i>|j</i>⟩ of one ideal filter, what does ⟨ <i>j|i</i>⟩<i>=δ<sub>ji</sub></i> mean?</p>",
+   "choices": [
+    "The amplitude is one for the same state and zero for distinct base states.",
+    "Every pair has equal magnitude <i>1/√(3)</i> because the basis has three members.",
+    "The amplitude is a classical conditional probability that must be squared again.",
+    "Only neighboring channel labels are orthogonal; the two outer channels overlap."
+   ]
+  },
+  {
+   "id": "MCQ-14",
+   "page": 6,
+   "prompt": "<p>A spin-one pure state has <i>S</i>-basis components <i>c<sub>+</sub>,c<sub>0</sub>,c<sub>-</sub></i>. What is the probability of the <i>0S</i> outcome?</p>",
+   "choices": [
+    "<i>c<sub>0</sub></i>, even when that amplitude is complex.",
+    "<i>|c<sub>+</sub>|<sup>2</sup>+|c<sub>-</sub>|<sup>2</sup></i>, the probability of the other channels.",
+    "<i>|c<sub>0</sub>|<sup>2</sup></i>.",
+    "<i>|c<sub>+</sub>+c<sub>0</sub>+c<sub>-</sub>|<sup>2</sup></i>, adding distinct final outcomes coherently."
+   ]
+  },
+  {
+   "id": "MCQ-15",
+   "page": 7,
+   "prompt": "<p>Two normalized states have <i>S</i>-basis components <i>(1,1,1)/√(3)</i> and <i>(1,1,-1)/√(3)</i>. Which statement is correct?</p>",
+   "choices": [
+    "They have identical direct <i>S</i>-basis probabilities but can differ after coherent basis mixing.",
+    "They are the same state because each component has the same magnitude.",
+    "They are the same unpolarized mixture because both show three equal direct counts.",
+    "They must be orthogonal because exactly one component has the opposite sign."
+   ]
+  },
+  {
+   "id": "MCQ-16",
+   "page": 7,
+   "prompt": "<p>In one chosen basis, what do the nine numbers <i>A<sub>ji</sub>=</i>⟨ <i>j|A|i</i>⟩ describe?</p>",
+   "choices": [
+    "The nine classical probabilities of three independent atoms moving through the apparatus together.",
+    "Only the eigenvalues of one Hermitian observable, repeated three times in each row.",
+    "The spatial coordinates of three magnets, with no information about state transformation.",
+    "The amplitudes for apparatus <i>A</i> to map every base-state input <i>i</i> to every output <i>j</i>."
+   ]
+  },
+  {
+   "id": "MCQ-17",
+   "page": 7,
+   "prompt": "<p>Apparatus <i>A</i> acts first and apparatus <i>B</i> acts second. Which matrix represents the series?</p>",
+   "choices": [
+    "<i>AB</i>, placing the first physical device on the left.",
+    "<i>BA</i>.",
+    "<i>A+B</i>, treating successive devices as alternative routes.",
+    "<i>|B|<sup>2</sup>|A|<sup>2</sup></i>, converting each device to probabilities first."
+   ]
+  },
+  {
+   "id": "MCQ-18",
+   "page": 7,
+   "prompt": "<p>If <i>U<sub>ji</sub>=</i>⟨ <i>jT|iS</i>⟩, how are the <i>T</i>-basis components <i>c'<sub>j</sub></i> related to the <i>S</i>-basis components <i>c<sub>i</sub></i>?</p>",
+   "choices": [
+    "<i>c'<sub>j</sub>=Σ<sub>i</sub>|U<sub>ji</sub>|<sup>2</sup>c<sub>i</sub></i>, replacing amplitudes by probabilities.",
+    "<i>c'<sub>j</sub>=c<sub>j</sub></i> for every pair of analyzer orientations.",
+    "<i>c'<sub>j</sub>=Σ<sub>i</sub>U<sub>ji</sub>c<sub>i</sub></i>.",
+    "<i>c'<sub>j</sub>=Σ<sub>i</sub>U<sub>ij</sub>c<sub>i</sub></i> without checking the row-column convention."
+   ]
+  },
+  {
+   "id": "MCQ-19",
+   "page": 7,
+   "prompt": "<p>At <i>α=π/2</i>, which ordered row is correct for the <i>+T</i> outputs from inputs <i>+S,0S,-S</i>?</p>",
+   "choices": [
+    "<i>(1/2, -1/√(2), 1/2)</i>, using the sign of the <i>0T</i> row.",
+    "<i>(1/2, 1/√(2), 1/2)</i>.",
+    "<i>(1/√(2), 0, -1/√(2))</i>, which has the wrong endpoint magnitudes.",
+    "<i>(1/4, 1/2, 1/4)</i>, substituting probabilities for amplitudes."
+   ]
+  },
+  {
+   "id": "MCQ-20",
+   "page": 8,
+   "prompt": "<p>Under the chapter's convention, what does a rotation of the apparatus about the common <i>z</i>-axis by <i>β</i> do to the <i>+S,0S,-S</i> components?</p>",
+   "choices": [
+    "It cyclically permutes the three components without any phases.",
+    "It multiplies every component by the same <i>e<sup>iβ</sup></i> global phase.",
+    "It multiplies them by <i>e<sup>+iβ</sup>,1,e<sup>−iβ</sup></i>, respectively.",
+    "It changes their magnitudes to <i>cos<sup>2</sup>β,sin<sup>2</sup>β,cos<sup>2</sup>β</i>."
+   ]
+  },
+  {
+   "id": "MCQ-21",
+   "page": 8,
+   "prompt": "<p>Which combinations of <i>C<sub>+</sub>,C<sub>0</sub>,C<sub>-</sub></i> transform like Cartesian vector components in the chapter?</p>",
+   "choices": [
+    "<i>C<sub>x</sub>=-(C<sub>+</sub>-C<sub>-</sub>)/√(2), C<sub>y</sub>=-i(C<sub>+</sub>+C<sub>-</sub>)/√(2), C<sub>z</sub>=C<sub>0</sub></i>.",
+    "<i>C<sub>x</sub>=C<sub>+</sub>, C<sub>y</sub>=C<sub>0</sub>, C<sub>z</sub>=C<sub>-</sub></i>, merely renaming the magnetic labels.",
+    "<i>C<sub>x</sub>=|C<sub>+</sub>|<sup>2</sup>, C<sub>y</sub>=|C<sub>0</sub>|<sup>2</sup>, C<sub>z</sub>=|C<sub>-</sub>|<sup>2</sup></i>, using probabilities.",
+    "<i>C<sub>x</sub>=C<sub>y</sub>=C<sub>z</sub>=(C<sub>+</sub>+C<sub>0</sub>+C<sub>-</sub>)/3</i>, averaging all amplitudes."
+   ]
+  },
+  {
+   "id": "MCQ-22",
+   "page": 8,
+   "prompt": "<p>For a quantum system with <i>n</i> base states, how many amplitudes specify a pure state and how many specify a general apparatus in one basis?</p>",
+   "choices": [
+    "<i>n<sup>2</sup></i> state probabilities and <i>n</i> apparatus eigenvalues only.",
+    "Three state amplitudes and nine apparatus amplitudes for every possible system.",
+    "<i>n</i> state amplitudes and <i>n<sup>2</sup></i> apparatus amplitudes.",
+    "One state amplitude and <i>2n</i> real apparatus angles, independent of loss."
+   ]
+  },
+  {
+   "id": "MCQ-23",
+   "page": 8,
+   "prompt": "<p>An unpolarized spin-one furnace beam is modeled as equal probabilities for <i>+S,0S,-S</i>. Which final probability is correct for apparatus <i>A</i> and test <i>χ</i>?</p>",
+   "choices": [
+    "<i>|(1)/(√(3))Σ<sub>i</sub></i>⟨<i>χ|A|iS</i>⟩<i>|<sup>2</sup></i>, a coherent sum.",
+    "<i>(1)/(3)Σ<sub>i=+,0,-</sub>|</i>⟨<i>χ|A|iS</i>⟩<i>|<sup>2</sup></i>.",
+    "<i>(1)/(3)|Σ<sub>i</sub></i>⟨<i>χ|A|iS</i>⟩<i>|</i>, without squaring.",
+    "<i>Σ<sub>i</sub>|</i>⟨<i>χ|A|iS</i>⟩<i>|<sup>2</sup></i>, omitting the classical weights."
+   ]
+  },
+  {
+   "id": "MCQ-24",
+   "page": 8,
+   "prompt": "<p>A final state has overlaps <i>(1,1,-1)/√(3)</i> with the <i>S</i> basis. What probability does an equal incoherent mixture assign to that test?</p>",
+   "choices": [
+    "<i>1/9</i>, which is the coherent equal-superposition result.",
+    "<i>1</i>, because the three squared overlaps sum to one before weighting.",
+    "<i>0</i>, because the negative overlap cancels the two positive overlaps.",
+    "<i>1/3</i>."
+   ]
+  },
+  {
+   "id": "MCQ-25",
+   "page": 9,
+   "prompt": "<p>Which map correctly represents a middle filter that selects only state <i>|t</i>⟩ and then renormalizes a transmitted pure state?</p>",
+   "choices": [
+    "The identity operator, because every transmitted atom remains a quantum state.",
+    "A complete incoherent sum over all three projectors, even though two paths are blocked.",
+    "A unitary phase on each path, because selection never changes amplitude magnitude.",
+    "The projector <i>|t</i>⟩⟨ <i>t|</i>, followed by normalization conditional on transmission."
+   ]
+  },
+  {
+   "id": "MCQ-26",
+   "page": 9,
+   "prompt": "<p>A <i>+S</i> path is selected and immediately tested by an identical <i>S</i> filter. What is the ideal transmission through its <i>+S</i> channel?</p>",
+   "choices": [
+    "One third, because three channels remain possible in every apparatus.",
+    "One half, because recombination erases the earlier selection.",
+    "One hundred percent.",
+    "Zero, because two identical filters cancel each other's magnetic fields."
+   ]
+  },
+  {
+   "id": "MCQ-27",
+   "page": 9,
+   "prompt": "<p>In an ideal spin-one Stern-Gerlach analyzer aligned along axis <i>S</i>, what physical state travels in the central, undeflected output channel?</p>",
+   "choices": [
+    "It is the genuine zero-projection eigenstate for that analyzer axis.",
+    "It contains atoms that missed the magnetic interaction and remain unmeasured.",
+    "It is a classical mixture containing equal numbers of the outer states.",
+    "It is forbidden once the incident beam is properly collimated."
+   ]
+  },
+  {
+   "id": "MCQ-28",
+   "page": 9,
+   "prompt": "<p>For a fixed input <i>iS</i>, which normalization condition must its <i>T</i>-basis amplitude column satisfy?</p>",
+   "choices": [
+    "<i>Σ<sub>j</sub></i>⟨ <i>jT|iS</i>⟩<i>=1</i> for every phase convention.",
+    "<i>Σ<sub>j=+,0,-</sub>|</i>⟨ <i>jT|iS</i>⟩<i>|<sup>2</sup>=1</i>.",
+    "<i>Σ<sub>j</sub>|</i>⟨ <i>jT|iS</i>⟩<i>|=1</i> without squaring.",
+    "<i>|</i>⟨ <i>+T|iS</i>⟩<i>|<sup>2</sup>=1</i> for every relative orientation."
+   ]
+  },
+  {
+   "id": "MCQ-29",
+   "page": 9,
+   "prompt": "<p>At <i>60<sup>°</sup></i>, what probability does the same <i>+S</i> input have to leave through <i>+T</i>?</p>",
+   "choices": [
+    "<i>3/4</i>, obtained by squaring only one cosine factor.",
+    "<i>3/8</i>, which is the central-channel probability.",
+    "<i>9/16</i>.",
+    "<i>1/16</i>, which is the opposite outer-channel probability."
+   ]
+  },
+  {
+   "id": "MCQ-30",
+   "page": 10,
+   "prompt": "<p>Why can measuring only the corresponding <i>T</i>-channel count after preparing <i>|+S</i>⟩ fail to reveal an erroneous plus sign in the amplitude ⟨ <i>0T|+S</i>⟩<i>=-1/√(2)</i>?</p>",
+   "choices": [
+    "The sign is a global phase shared by every matrix entry in all experiments.",
+    "Its channel probability depends on the squared magnitude, but later interference depends on the sign.",
+    "Probabilities are linear in the signed amplitude and therefore reveal it directly.",
+    "The sign changes the number of Stern-Gerlach channels from three to two."
+   ]
+  },
+  {
+   "id": "MCQ-31",
+   "page": 10,
+   "prompt": "<p>Two inputs reach <i>0T</i> with probabilities <i>0.20</i> and <i>0.45</i>. If <i>P(+R|0T)=1/4</i>, what are their joint <i>+R</i> throughputs?</p>",
+   "choices": [
+    "<i>0.25</i> and <i>0.25</i>, ignoring the chance of reaching <i>0T</i>.",
+    "<i>0.20</i> and <i>0.45</i>, ignoring the final <i>R</i> selection.",
+    "<i>0.80</i> and <i>1.80</i>, dividing rather than multiplying probabilities.",
+    "<i>0.05</i> and <i>0.1125</i>."
+   ]
+  },
+  {
+   "id": "MCQ-32",
+   "page": 10,
+   "prompt": "<p>Why is <i>P(rR,tT|sS)/P(qR,tT|sS)</i> independent of the first selected <i>S</i> state?</p>",
+   "choices": [
+    "The first filter always transmits exactly one third of every input beam.",
+    "The two final overlaps must be equal for any analyzer orientation.",
+    "Quantum probabilities ignore every apparatus placed before the last one.",
+    "The common factor <i>|</i>⟨ <i>tT|sS</i>⟩<i>|<sup>2</sup></i> cancels from the ratio."
+   ]
+  },
+  {
+   "id": "MCQ-33",
+   "page": 10,
+   "prompt": "<p>What would overlapping output spots in the first filter imply about the nominally selected spin-only state?</p>",
+   "choices": [
+    "The atom has ceased to possess any quantum state whatsoever.",
+    "The mask can transmit unwanted spin-motion components, so repeat filtering may not be perfectly deterministic.",
+    "The three base-state amplitudes must all be exactly equal and coherent.",
+    "The apparatus becomes an ideal projective filter with greater purity."
+   ]
+  },
+  {
+   "id": "MCQ-34",
+   "page": 10,
+   "prompt": "<p>A phase shifter adds <i>e<sup>iδ</sup></i> only to the <i>0T</i> path of a wide-open filter. What is the safest conclusion?</p>",
+   "choices": [
+    "The device remains exactly the identity because no atom is absorbed.",
+    "Only the direct <i>T</i>-basis populations can change before recombination.",
+    "The atom becomes an incoherent one-third mixture for every nonzero phase.",
+    "Transmission can remain complete while later spin interference changes with <i>δ</i>."
+   ]
+  },
+  {
+   "id": "MCQ-35",
+   "page": 11,
+   "prompt": "<p>If an orthogonal detector record labels each intermediate path and the record is ignored, how should the final probability be formed?</p>",
+   "choices": [
+    "Add the three signed path amplitudes exactly as if the records were identical.",
+    "Keep only the path with the largest amplitude and discard the others.",
+    "Add the three path probabilities; the cross terms are removed by orthogonal records.",
+    "Set the final probability to zero because nobody looked at the records."
+   ]
+  },
+  {
+   "id": "MCQ-36",
+   "page": 11,
+   "prompt": "<p>An initial <i>+S</i> state passes through a wide-open, balanced <i>T</i> analyzer-recombiner at <i>α=π/2</i> and is finally tested in <i>+S</i>. What is the coherent amplitude, using the conventional common phase?</p>",
+   "choices": [
+    "Zero, because the three paths always cancel after recombination.",
+    "<i>1/3</i>, because three paths contribute equally as probabilities.",
+    "One.",
+    "<i>√(3)</i>, obtained by adding three normalized path magnitudes."
+   ]
+  },
+  {
+   "id": "MCQ-37",
+   "page": 11,
+   "prompt": "<p>For propagation from <i>|i</i>⟩ to <i>|f</i>⟩ through a complete basis <i>{|j</i>⟩<i>}</i>, what is the likely consequence of omitting one allowed term from <i>Σ<sub>j</sub></i>⟨ <i>f|j</i>⟩⟨ <i>j|i</i>⟩?</p>",
+   "choices": [
+    "The reconstructed amplitude can be wrong and normalization can make probability appear to be lost.",
+    "The remaining amplitudes automatically rescale themselves to give the exact same answer.",
+    "Only a global phase changes, so every probability is guaranteed unchanged.",
+    "The omitted state becomes distinguishable and therefore contributes twice."
+   ]
+  },
+  {
+   "id": "MCQ-38",
+   "page": 11,
+   "prompt": "<p>Which reciprocity law relates two arbitrary state overlaps?</p>",
+   "choices": [
+    "⟨<i>φ|χ</i>⟩<i>=</i>⟨<i>χ|φ</i>⟩ with no conjugation in every convention.",
+    "⟨<i>φ|χ</i>⟩<i>=-</i>⟨<i>χ|φ</i>⟩ for all spin-one states.",
+    "⟨<i>φ|χ</i>⟩<i>=</i>⟨<i>χ|φ</i>⟩<i><sup>*</sup></i>.",
+    "⟨<i>φ|χ</i>⟩<i>=|</i>⟨<i>χ|φ</i>⟩<i>|<sup>2</sup></i>, replacing amplitude by probability."
+   ]
+  },
+  {
+   "id": "MCQ-39",
+   "page": 11,
+   "prompt": "<p>Multiplying all three components by <i>e<sup>iγ</sup></i> has what effect on all measurement probabilities?</p>",
+   "choices": [
+    "None; it is one common global phase.",
+    "It rotates every analyzer physically through angle <i>γ</i>.",
+    "It converts the pure state into an equal incoherent mixture.",
+    "It multiplies every probability by <i>e<sup>2iγ</sup></i>."
+   ]
+  },
+  {
+   "id": "MCQ-40",
+   "page": 12,
+   "prompt": "<p>A prepared state has ordered <i>S</i>-basis components <i>(1,1,1)/√(3)</i>. A test state has overlaps <i>(1,1,-1)/√(3)</i> with that basis. What is the probability for the prepared state to pass the test?</p>",
+   "choices": [
+    "<i>1/9</i>.",
+    "<i>1/3</i>, obtained by averaging the three path probabilities.",
+    "<i>1</i>, because the component magnitudes match exactly.",
+    "<i>0</i>, because one path has an opposite sign."
+   ]
+  },
+  {
+   "id": "MCQ-41",
+   "page": 12,
+   "prompt": "<p>Which expression gives a general amplitude through <i>A</i> from <i>|φ</i>⟩ to a tested <i>|χ</i>⟩?</p>",
+   "choices": [
+    "<i>Σ<sub>i</sub>|</i>⟨ <i>i|φ</i>⟩<i>|<sup>2</sup></i>, ignoring both apparatus and final test.",
+    "<i>Σ<sub>i,j</sub></i>⟨<i>χ|j</i>⟩ <i>A<sub>ji</sub></i>⟨ <i>i|φ</i>⟩.",
+    "<i>Σ<sub>i,j</sub>|A<sub>ji</sub>|<sup>2</sup></i>, adding every matrix-entry probability.",
+    "⟨<i>χ|φ</i>⟩<i>+Σ<sub>i,j</sub>A<sub>ji</sub></i>, adding unrelated amplitudes."
+   ]
+  },
+  {
+   "id": "MCQ-42",
+   "page": 12,
+   "prompt": "<p>What does <i>AB≠ BA</i> mean operationally for two noncommuting filters?</p>",
+   "choices": [
+    "Their determinants must have different physical units.",
+    "One order violates probability conservation while the other always preserves it.",
+    "Reversing their physical order can change the prepared state and the final counts.",
+    "The two matrices cannot be represented in the same three-state basis."
+   ]
+  },
+  {
+   "id": "MCQ-43",
+   "page": 12,
+   "prompt": "<p>Why must the overlap matrix between two orthonormal complete bases be unitary?</p>",
+   "choices": [
+    "Its columns and rows are orthonormal, so it preserves every state norm and inner product.",
+    "Every entry has magnitude one, so all nine probabilities equal one.",
+    "It is diagonal for every relative analyzer orientation.",
+    "It preserves only the sum of component amplitudes, not squared norm."
+   ]
+  },
+  {
+   "id": "MCQ-44",
+   "page": 12,
+   "prompt": "<p>Which quick test most directly reveals a missing relative sign in the full rotation matrix?</p>",
+   "choices": [
+    "Take the inner product of two distinct rows or columns and verify that it is zero.",
+    "Add all nine entries and demand that the sum equal one.",
+    "Square every entry and demand that each individual entry equal one.",
+    "Ignore signs and check only the first column's three probabilities."
+   ]
+  },
+  {
+   "id": "MCQ-45",
+   "page": 13,
+   "prompt": "<p>Why can a direct <i>S</i>-basis analyzer show unchanged populations even though the state has changed?</p>",
+   "choices": [
+    "The state has not changed in any physically meaningful experiment.",
+    "The diagonal phases preserve component magnitudes but alter relative phases visible after basis mixing.",
+    "The analyzer secretly averages the three populations to one third.",
+    "Relative phase can never affect a later measurement probability."
+   ]
+  },
+  {
+   "id": "MCQ-46",
+   "page": 13,
+   "prompt": "<p>Why is spin one sometimes called a vector-particle representation?</p>",
+   "choices": [
+    "The particle is literally an extended classical arrow with a measured direction on every trial.",
+    "A particular linear combination of its three amplitudes transforms like a three-dimensional vector.",
+    "Every qutrit automatically carries spatial-vector rotation laws regardless of implementation.",
+    "Its three Stern-Gerlach probabilities are the three Cartesian coordinates of position."
+   ]
+  },
+  {
+   "id": "MCQ-47",
+   "page": 13,
+   "prompt": "<p>Can the number of base states in the general theory be infinite?</p>",
+   "choices": [
+    "Yes; many physical representations require an infinite complete basis.",
+    "No; quantum mechanics permits at most three states because space has three dimensions.",
+    "Only if every amplitude is equal and real.",
+    "Only for classical probability distributions, never for quantum states."
+   ]
+  },
+  {
+   "id": "MCQ-48",
+   "page": 13,
+   "prompt": "<p>Why is the equally weighted unpolarized mixture independent of which orthonormal input basis is used?</p>",
+   "choices": [
+    "Every pure state has equal amplitudes in every basis.",
+    "Changing basis physically randomizes any incoming pure state.",
+    "The three transformation amplitudes are all identical numbers.",
+    "Unitarity makes the complete sum of squared overlaps invariant, corresponding to the state <i>I/3</i>."
+   ]
+  },
+  {
+   "id": "MCQ-49",
+   "page": 13,
+   "prompt": "<p>What physical resource distinguishes the coherent equal superposition from the equal mixture?</p>",
+   "choices": [
+    "A larger total particle number in the coherent beam.",
+    "A stable relative phase among the three preparation amplitudes.",
+    "A different set of direct <i>S</i>-basis populations.",
+    "A detector that permanently records which initial state occurred before all tests."
+   ]
+  },
+  {
+   "id": "MCQ-50",
+   "page": 14,
+   "prompt": "<p>Which map describes a three-channel analyzer whose paths leave mutually orthogonal physical records when the record is ignored at prediction time?</p>",
+   "choices": [
+    "The coherent identity sum with every cross term preserved.",
+    "The same one-channel projector regardless of which record occurred.",
+    "A common global phase multiplying the original pure state.",
+    "An incoherent mixture obtained by summing the three projected branch probabilities."
+   ]
+  },
+  {
+   "id": "FRQ-01",
+   "page": 14,
+   "title": "The modified Stern-Gerlach filter",
+   "prompt": "<p>An ideal spin-one device uses three successive high-gradient magnets, optional masks in the separated region, and ideal stages that match the input and output motion.</p><p><b>(a) (3 points)</b> Sketch or describe the role of each magnet and explain why the second magnet has reversed polarity and greater length.</p><p><b>(b) (3 points)</b> List the three <i>S</i>-projection values and construct the nine same-axis amplitudes ⟨ <i>jS|iS</i>⟩.</p><p><b>(c) (3 points)</b> A mask passes only <i>0S</i>. Predict all three channel probabilities in an immediate repeated <i>S</i> filter and explain which operation prepared the state.</p><p><b>(d) (3 points)</b> Remove every mask. State the additional balance conditions needed for the complete device to act as identity, and name two realistic failure mechanisms.</p>"
+  },
+  {
+   "id": "FRQ-02",
+   "page": 14,
+   "title": "Nine amplitudes for a tilted analyzer",
+   "prompt": "<p>A <i>+S</i> state enters a <i>T</i> analyzer rotated by <i>α=π/3</i> about the common <i>y</i>-axis. Use the chapter's signed convention.</p><p><b>(a) (3 points)</b> Define <i>T<sub>ji</sub>=</i>⟨ <i>jT|iS</i>⟩, explain why there are nine such amplitudes, and state the normalization for every input column.</p><p><b>(b) (3 points)</b> Derive the <i>+S</i> column <i>((1+cosα)/2,-sinα/√(2),(1-cosα)/2)</i>.</p><p><b>(c) (3 points)</b> Evaluate the three amplitudes and probabilities at the stated angle and verify their sum.</p><p><b>(d) (3 points)</b> Explain why the probability data from this one prepared column cannot determine all nine phases and signs.</p>"
+  },
+  {
+   "id": "FRQ-03",
+   "page": 14,
+   "title": "The signed right-angle rotation matrix",
+   "prompt": "<p>At <i>α=π/2</i>, use row order <i>+T,0T,-T</i> and column order <i>+S,0S,-S</i>.</p><p><b>(a) (3 points)</b> Write the complete signed three-by-three transformation as three ordered row triples.</p><p><b>(b) (3 points)</b> Verify the norm of every row and compute the inner product of the first two rows.</p><p><b>(c) (3 points)</b> Apply the matrix to <i>|+S</i>⟩ and recover the probability triple <i>1/4,1/2,1/4</i>.</p><p><b>(d) (3 points)</b> Explain which sign errors would survive part (c) but fail part (b), and why that matters experimentally.</p>"
+  },
+  {
+   "id": "FRQ-04",
+   "page": 15,
+   "title": "History independence after selection",
+   "prompt": "<p>Input A and input B reach a selected <i>0T</i> path with probabilities <i>0.18</i> and <i>0.42</i>. From a pure <i>0T</i> state, the final <i>R</i> analyzer has probabilities <i>1/4,1/2,1/4</i>. Each source sends <i>10,000</i> atoms.</p><p><b>(a) (3 points)</b> Compute how many atoms leave the <i>0T</i> filter for each input.</p><p><b>(b) (3 points)</b> Compute the expected final counts in all three <i>R</i> channels for each input.</p><p><b>(c) (3 points)</b> Normalize each final count triple by the number that left <i>0T</i>, and identify the history-independent result.</p><p><b>(d) (3 points)</b> Explain why this conclusion would change if the middle device passed two coherent channels instead of selecting one.</p>"
+  },
+  {
+   "id": "FRQ-05",
+   "page": 15,
+   "title": "Selected-filter ratios",
+   "prompt": "<p>A history <i>sS→0T→ R</i> has <i>P(0T|sS)=p</i>, <i>P(+R|0T)=0.20</i>, <i>P(0R|0T)=0.50</i>, and <i>P(-R|0T)=0.30</i>.</p><p><b>(a) (3 points)</b> Write the three joint probabilities in terms of <i>p</i>.</p><p><b>(b) (3 points)</b> Derive <i>P(0R,0T|sS)/P(+R,0T|sS)</i> and show where the first-stage factor cancels.</p><p><b>(c) (3 points)</b> Evaluate the same ratio for two different inputs with <i>p=0.10</i> and <i>p=0.70</i>, including absolute joint probabilities.</p><p><b>(d) (3 points)</b> State two conditions required for interpreting this as a pure middle-state reset.</p>"
+  },
+  {
+   "id": "FRQ-06",
+   "page": 15,
+   "title": "Testing a nominal base state",
+   "prompt": "<p>A mask intended to prepare <i>+S</i> actually transmits the normalized state <i>√(0.95)|+S</i>⟩<i>+√(0.05)e<sup>iδ</sup>|0S</i>⟩.</p><p><b>(a) (3 points)</b> Predict the three probabilities in an immediate ideal repeated <i>S</i> analyzer.</p><p><b>(b) (3 points)</b> Explain which observed statistic diagnoses the impurity and which information about <i>δ</i> the repeated analyzer cannot reveal.</p><p><b>(c) (3 points)</b> Choose a coherent test state <i>(|+S</i>⟩<i>+|0S</i>⟩<i>)/√(2)</i> and derive its transmission probability as a function of <i>δ</i>.</p><p><b>(d) (3 points)</b> Distinguish this coherent leakage from an incoherent 95%-5% mixture using the same test.</p>"
+  },
+  {
+   "id": "FRQ-07",
+   "page": 15,
+   "title": "Coherent recombination versus an unread record",
+   "prompt": "<p>A <i>+S</i> state is split by a <i>90<sup>°</sup> T</i> apparatus and then returned to an <i>S</i> analyzer. Compare perfect coherent recombination with a path detector that leaves orthogonal records which are ignored.</p><p><b>(a) (3 points)</b> State the <i>T</i>-path probabilities immediately after the split.</p><p><b>(b) (3 points)</b> Use completeness to predict the final <i>S</i>-basis distribution for perfect coherent recombination.</p><p><b>(c) (3 points)</b> For orthogonal unread records, calculate the final <i>S</i>-basis distribution by summing conditional path probabilities.</p><p><b>(d) (3 points)</b> Explain why nobody needs to read the detector for the two predictions to differ.</p>"
+  },
+  {
+   "id": "FRQ-08",
+   "page": 16,
+   "title": "Opening a path and closing an output",
+   "prompt": "<p>At a right-angle <i>T</i> split, the channel products from initial <i>+S</i> to final <i>0S</i> are <i>-1/(2√(2))</i>, <i>0</i>, and <i>+1/(2√(2))</i>. A controllable phase <i>e<sup>iδ</sup></i> is added to the last path.</p><p><b>(a) (3 points)</b> Find the final amplitude and probability when only the first path is open.</p><p><b>(b) (3 points)</b> Open the first and last paths with <i>δ=0</i>. Find the result and explain why more transmission paths produced fewer selected counts.</p><p><b>(c) (3 points)</b> Derive the probability with both outer paths open for general <i>δ</i>, and evaluate it at <i>δ=π</i>.</p><p><b>(d) (3 points)</b> Describe the result if an orthogonal record marks the two outer paths instead of a stable phase shifter.</p>"
+  },
+  {
+   "id": "FRQ-09",
+   "page": 16,
+   "title": "The three amplitude laws",
+   "prompt": "<p>A complete base <i>{|i</i>⟩<i>}</i> is used to analyze arbitrary states <i>|φ</i>⟩ and <i>|χ</i>⟩.</p><p><b>(a) (3 points)</b> State orthonormality, completeness in amplitude form, and conjugate reciprocity.</p><p><b>(b) (3 points)</b> Set <i>|φ</i>⟩<i>=|j</i>⟩ in completeness and show how orthonormality collapses the sum.</p><p><b>(c) (3 points)</b> Set <i>χ=φ</i>, use reciprocity, and derive <i>Σ<sub>i</sub>|</i>⟨ <i>i|φ</i>⟩<i>|<sup>2</sup>=1</i> for a normalized state.</p><p><b>(d) (3 points)</b> Explain why omitting one base state can look like probability loss and why a different complete basis gives the same inner product.</p>"
+  },
+  {
+   "id": "FRQ-10",
+   "page": 16,
+   "title": "State components, expectation, and phase",
+   "prompt": "<p>A prepared spin-one state has <i>S</i>-basis components proportional to <i>(1,i,2)</i>, ordered as <i>+S,0S,-S</i>.</p><p><b>(a) (3 points)</b> Normalize the state and find all direct <i>S</i>-basis probabilities.</p><p><b>(b) (3 points)</b> Using eigenvalues <i>+</i>ℏ<i>,0,-</i>ℏ, calculate ⟨ <i>S<sub>S</sub></i>⟩.</p><p><b>(c) (3 points)</b> Show that multiplying the full state by <i>e<sup>iγ</sup></i> changes no probability, and distinguish this from changing only the middle component's phase.</p><p><b>(d) (3 points)</b> A test ket has components <i>(1,1,-1)/√(3)</i>. Calculate the transmission probability.</p>"
+  },
+  {
+   "id": "FRQ-11",
+   "page": 16,
+   "title": "A controlled three-path phase",
+   "prompt": "<p>Three coherent channel products to one selected final output are initially <i>1/3,1/3,1/3</i>. The middle path acquires phase <i>e<sup>iδ</sup></i>.</p><p><b>(a) (3 points)</b> Find the original amplitude and probability.</p><p><b>(b) (3 points)</b> Derive the amplitude and probability for general <i>δ</i>.</p><p><b>(c) (3 points)</b> Evaluate the result at <i>δ=π</i> and compare it with the original.</p><p><b>(d) (3 points)</b> If independent phase noise fully destroys coherence while retaining every path, find the output probability from the self terms.</p>"
+  },
+  {
+   "id": "FRQ-12",
+   "page": 17,
+   "title": "Partial which-path records",
+   "prompt": "<p>Two channel amplitudes to one final detector are <i>a=b=1/2</i>. Their normalized apparatus records have real overlap ⟨ <i>D<sub>b</sub>|D<sub>a</sub></i>⟩<i>=g</i>, with <i>0≤ g≤1</i>.</p><p><b>(a) (3 points)</b> Write the joint state contribution and derive the detector probability after the records are ignored.</p><p><b>(b) (3 points)</b> Evaluate the probability for <i>g=1</i>, <i>g=1/2</i>, and <i>g=0</i>.</p><p><b>(c) (3 points)</b> Interpret the three cases in terms of interference visibility and distinguishability.</p><p><b>(d) (3 points)</b> Explain how conditioning on a superposition measurement of the record can reveal interference subsets even when the unsorted result has reduced contrast.</p>"
+  },
+  {
+   "id": "FRQ-13",
+   "page": 17,
+   "title": "Constructing an apparatus matrix",
+   "prompt": "<p>An apparatus <i>A</i> maps <i>|+</i>⟩ to <i>(|+</i>⟩<i>+|0</i>⟩<i>)/√(2)</i>, maps <i>|0</i>⟩ to <i>(|+</i>⟩<i>-|0</i>⟩<i>)/√(2)</i>, and maps <i>|-</i>⟩ to <i>e<sup>iφ</sup>|-</i>⟩.</p><p><b>(a) (3 points)</b> Write the three output columns and hence the full apparatus matrix as three row triples.</p><p><b>(b) (3 points)</b> Verify that the columns are orthonormal and interpret the result.</p><p><b>(c) (3 points)</b> Apply <i>A</i> to <i>(|+</i>⟩<i>+|-</i>⟩<i>)/√(2)</i>.</p><p><b>(d) (3 points)</b> Test the output with <i>(|+</i>⟩<i>+|-</i>⟩<i>)/√(2)</i> and derive the probability as a function of <i>φ</i>.</p>"
+  },
+  {
+   "id": "FRQ-14",
+   "page": 17,
+   "title": "The double-sum apparatus rule",
+   "prompt": "<p>In the <i>S</i> basis, <i>|φ</i>⟩<i>=(|+</i>⟩<i>+i|0</i>⟩<i>)/√(2)</i>, <i>|χ</i>⟩<i>=(|+</i>⟩<i>+|0</i>⟩<i>)/√(2)</i>, and <i>A</i> is diagonal with entries <i>1,e<sup>iδ</sup>,-1</i>.</p><p><b>(a) (3 points)</b> Derive ⟨<i>χ|A|φ</i>⟩<i>=Σ<sub>i,j</sub></i>⟨<i>χ|j</i>⟩ <i>A<sub>ji</sub></i>⟨ <i>i|φ</i>⟩ by inserting completeness before and after <i>A</i>.</p><p><b>(b) (3 points)</b> Identify which index pairs survive for this diagonal apparatus.</p><p><b>(c) (3 points)</b> Calculate the final amplitude and probability as functions of <i>δ</i>.</p><p><b>(d) (3 points)</b> Evaluate the probability at <i>δ=π/2</i> and <i>δ=-π/2</i>, and interpret the phase sensitivity.</p>"
+  },
+  {
+   "id": "FRQ-15",
+   "page": 17,
+   "title": "Order of a swap and a phase device",
+   "prompt": "<p>Device <i>A</i> swaps <i>|+</i>⟩ and <i>|0</i>⟩ and leaves <i>|-</i>⟩ unchanged. Device <i>B</i> multiplies the ordered basis states by <i>1,i,-1</i>. The input is <i>(|+</i>⟩<i>+|-</i>⟩<i>)/√(2)</i>.</p><p><b>(a) (3 points)</b> Write <i>A</i> and <i>B</i> as row triples and state the product for <i>A</i> first, <i>B</i> second.</p><p><b>(b) (3 points)</b> Calculate the output of <i>BA</i> on the given input.</p><p><b>(c) (3 points)</b> Reverse the devices, calculate <i>AB|ψ</i>⟩, and show the two output states are not related by one global phase.</p><p><b>(d) (3 points)</b> Use the test state <i>(|0</i>⟩<i>+|-</i>⟩<i>)/√(2)</i> to compute a count probability for each order.</p>"
+  },
+  {
+   "id": "FRQ-16",
+   "page": 18,
+   "title": "Changing representation with overlaps",
+   "prompt": "<p>The overlap matrix from <i>S</i> to <i>T</i> is the signed <i>y</i>-rotation at <i>α=π/2</i>. An <i>S</i>-basis state has components <i>(1,0,-1)/√(2)</i>.</p><p><b>(a) (3 points)</b> Derive <i>c'<sub>j</sub>=Σ<sub>i</sub></i>⟨ <i>jT|iS</i>⟩ <i>c<sub>i</sub></i> from completeness.</p><p><b>(b) (3 points)</b> Transform the specified component column into the <i>T</i> basis.</p><p><b>(c) (3 points)</b> Verify norm preservation and identify the certain <i>T</i>-basis outcome.</p><p><b>(d) (3 points)</b> Explain how the operator matrix of a fixed observable must change under the same passive convention.</p>"
+  },
+  {
+   "id": "FRQ-17",
+   "page": 18,
+   "title": "Phases from a z-axis rotation",
+   "prompt": "<p>A state starts as <i>(|+S</i>⟩<i>+|0S</i>⟩<i>+|-S</i>⟩<i>)/√(3)</i>. An apparatus rotation about the common <i>z</i>-axis supplies phases <i>e<sup>iβ</sup>,1,e<sup>−iβ</sup></i>.</p><p><b>(a) (3 points)</b> Write the transformed component column and its direct <i>S</i>-basis probabilities.</p><p><b>(b) (3 points)</b> Show that two such rotations through <i>β<sub>1</sub></i> and <i>β<sub>2</sub></i> compose to the same form with angle <i>β<sub>1</sub>+β<sub>2</sub></i>.</p><p><b>(c) (3 points)</b> For the final test <i>(|+S</i>⟩<i>+|0S</i>⟩<i>+|-S</i>⟩<i>)/√(3)</i>, derive the transmission probability.</p><p><b>(d) (3 points)</b> Evaluate the result at <i>β=0,π/2,π</i> and explain why fixed direct populations do not imply a stationary state.</p>"
+  },
+  {
+   "id": "FRQ-18",
+   "page": 18,
+   "title": "Why the spin-one representation is vector-like",
+   "prompt": "<p>A spin-one state has magnetic-basis components <i>C<sub>+</sub>=1/√(2)</i>, <i>C<sub>0</sub>=0</i>, <i>C<sub>-</sub>=i/√(2)</i>.</p><p><b>(a) (3 points)</b> Use <i>C<sub>x</sub>=-(C<sub>+</sub>-C<sub>-</sub>)/√(2)</i>, <i>C<sub>y</sub>=-i(C<sub>+</sub>+C<sub>-</sub>)/√(2)</i>, and <i>C<sub>z</sub>=C<sub>0</sub></i> to find its vector-like components.</p><p><b>(b) (3 points)</b> Verify that the squared component magnitudes sum to one in both descriptions.</p><p><b>(c) (3 points)</b> Apply a <i>z</i>-rotation phase <i>C<sub>+</sub>→ e<sup>iβ</sup>C<sub>+</sub></i>, <i>C<sub>-</sub>→ e<sup>−iβ</sup>C<sub>-</sub></i> and state what should happen to <i>C<sub>x</sub>,C<sub>y</sub></i>.</p><p><b>(d) (3 points)</b> Explain precisely what \"vector particle\" means here and what classical-arrow claim it does not justify.</p>"
+  },
+  {
+   "id": "FRQ-19",
+   "page": 18,
+   "title": "Generalizing the machinery to n states",
+   "prompt": "<p>A system has <i>n</i> orthonormal base states and an apparatus <i>A</i> with amplitudes <i>A<sub>ji</sub></i>.</p><p><b>(a) (3 points)</b> State how many amplitudes specify a pure state and a general apparatus in that base.</p><p><b>(b) (3 points)</b> Write the <i>n</i>-state completeness and apparatus-amplitude formulas.</p><p><b>(c) (3 points)</b> Show that two apparatuses still compose by matrix multiplication and explain the index order.</p><p><b>(d) (3 points)</b> Discuss what changes when <i>n</i> is infinite and which spin-one-specific formulas must not be imported into a generic system.</p>"
+  },
+  {
+   "id": "FRQ-20",
+   "page": 18,
+   "title": "Unpolarized mixture and basis independence",
+   "prompt": "<p>An unpolarized spin-one beam assigns probability <i>1/3</i> to each <i>S</i>-basis state. A final normalized test has <i>S</i>-basis overlaps <i>u<sub>+</sub>,u<sub>0</sub>,u<sub>-</sub></i>.</p><p><b>(a) (3 points)</b> Derive the final probability by averaging over the unknown pure preparation.</p><p><b>(b) (3 points)</b> Use test-state normalization to simplify the result.</p><p><b>(c) (3 points)</b> Prove that resolving the same mixture in a rotated <i>T</i> basis gives the same probability.</p><p><b>(d) (3 points)</b> Contrast the result with the coherent state <i>(|+S</i>⟩<i>+|0S</i>⟩<i>+|-S</i>⟩<i>)/√(3)</i> for overlaps <i>(1,1,-1)/√(3)</i>.</p>"
+  }
+ ]
+});

@@ -1,0 +1,498 @@
+Feynman.add('2-22', 'lessons', [
+ {
+  "id": "1",
+  "title": "Impedances",
+  "page": 3,
+  "groups": [
+   {
+    "body": "<p>How can a sinusoidally driven resistor, capacitor, and inductor be treated with one algebraic law while preserving their different phase relations? The answer is a complex ratio between voltage and current phasors. It compresses the time derivative or time integral into multiplication by a frequency-dependent number, but it does not erase the physical distinction between dissipation and reversible energy storage.</p>"
+   },
+   {
+    "body": "<p>Assume a linear element in sinusoidal steady state at angular frequency <i>ω</i>. Use physical signals equal to real parts of complex amplitudes proportional to <i>e<sup>iω t</sup></i>. Reference voltage and current directions obey the passive sign convention. Initial transients have decayed, element values are independent of amplitude, and connecting wires have negligible impedance unless explicitly modeled.</p><span class=\"fl-display\">\\widetilde V=Z\\widetilde I,\\quad Z_R=R,\\quad Z_L=i\\omega  L,\\quad Z_C=\\frac1{i\\omega  C}</span>",
+    "heading": "Building the model"
+   },
+   {
+    "body": "<p>For a resistor, the instantaneous relation is already algebraic. For an inductor, differentiating the trial current multiplies its complex amplitude by the imaginary unit times angular frequency. For a capacitor, the current is the time derivative of charge, so eliminating charge divides voltage by that same factor. The resulting phases are not optional bookkeeping: inductor voltage leads current by one quarter cycle, whereas capacitor voltage lags it by one quarter cycle with the stated convention.</p>",
+    "heading": "Derivation"
+   },
+   {
+    "body": "<p>The real part of impedance is associated with average conversion of electrical energy to heat or another irreversible channel. The imaginary part represents alternating storage and return of energy. Series impedances add because the same current crosses each element and voltages add. Parallel admittances add because the same voltage appears across each branch and currents add. A negative reactance is not negative resistance; it encodes a direction of phase rotation.</p>",
+    "heading": "Physical interpretation"
+   },
+   {
+    "body": "<p>At zero frequency an ideal inductor approaches a short circuit and an ideal capacitor approaches an open circuit. The product of inductance and angular frequency has units of ohms, and the reciprocal of capacitance times angular frequency has the same units. Setting reactances equal in magnitude gives the familiar resonant scale and provides a sign-sensitive check.</p>",
+    "heading": "Independent checks"
+   },
+   {
+    "body": "<p>A physical component has resistance, inductance, capacitance, radiation, and geometry. The ideal one-parameter descriptions apply only over a frequency band where unwanted effects are small and the component dimensions are much shorter than the wavelength. Complex amplitudes describe linear steady state; they do not directly describe switching transients or nonlinear distortion.</p>",
+    "heading": "Domain of validity"
+   },
+   {
+    "body": "<p>Impedance is not a force that consumes current. It is a complex ratio under a stated sinusoidal convention. Adding absolute values destroys cancellation between inductive and capacitive reactance, and interpreting the imaginary part as lost energy contradicts the fact that ideal reactive elements return their stored energy each cycle.</p>",
+    "heading": "Common mistake",
+    "kind": "alert"
+   },
+   {
+    "body": "<p>Impedance methods turn differential equations into simultaneous algebraic equations for audio networks, sensors, resonators, power systems, and matching circuits. A useful workflow is to choose one frequency, label reference directions, convert every element to impedance or admittance, solve the network, and only then recover amplitudes and phases of real time signals.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/2-22T-05-15.webp\" alt=\"Impedance Phasor · real · reactive · complex-plane geometry keeps amplitude and phase together\"></button><figcaption>Voltage-current phasors for resistance, inductance, and capacitance under one convention.</figcaption></figure>",
+    "heading": "Applications"
+   }
+  ]
+ },
+ {
+  "id": "2",
+  "title": "Generators",
+  "page": 5,
+  "groups": [
+   {
+    "body": "<p>What voltage reaches a load when a real source has its own impedance, and how should source amplitude and phase be represented? A generator is modeled by an ideal sinusoidal electromotive force together with an internal series impedance. Loading then becomes a voltage-divider problem in the complex plane rather than a statement that the source voltage is fixed under all conditions.</p>"
+   },
+   {
+    "body": "<p>Represent the source by an open-circuit phasor <i>V-tilde<sub>s</sub></i> in series with internal impedance <i>Z<sub>s</sub></i>, driving load <i>Z<sub>L</sub></i>. Reference current flows from the source into the load. Both impedances are linear at the selected frequency, and the wires do not add appreciable delay. Peak or rms amplitudes may be used, but one convention must be retained throughout.</p><span class=\"fl-display\">\\widetilde I=\\frac{\\widetilde V_s}{Z_s+Z_L},\\quad\\widetilde V_L=\\widetilde V_s\\frac{Z_L}{Z_s+Z_L}</span>",
+    "heading": "Building the model"
+   },
+   {
+    "body": "<p>Apply Kirchhoff's voltage rule around the loop: the ideal source rise equals the drops across internal and load impedances. Since one phasor current flows through both series elements, factor it out and solve. Multiplying by the load impedance gives terminal voltage. The same algebra predicts amplitude reduction and phase shift. Open circuit means zero current and hence no internal drop; short circuit makes current limited by the internal impedance rather than infinite for a real source.</p>",
+    "heading": "Derivation"
+   },
+   {
+    "body": "<p>A source specification is incomplete unless the load or the open-circuit condition is known. High input impedance makes a measuring instrument disturb the source less, while deliberate impedance matching trades voltage, current, bandwidth, reflection, and available power. The internal impedance may itself be complex, so the greatest load voltage and the greatest average load power are different optimization questions.</p>",
+    "heading": "Physical interpretation"
+   },
+   {
+    "body": "<p>Let the load magnitude become very large: current approaches zero and terminal voltage approaches the open-circuit source. Let the load approach zero: terminal voltage approaches zero while current approaches source voltage divided by internal impedance. These limits reveal whether the divider was inverted. Power computed from the load voltage and current must be nonnegative for a passive load.</p>",
+    "heading": "Independent checks"
+   },
+   {
+    "body": "<p>The Thevenin source model is local to a pair of terminals, a frequency, and a linear operating range. Actual generators can saturate, clip, heat, change output impedance with frequency, or include feedback. Maximum-power results assume the source can safely supply the corresponding current and that efficiency is not the only goal.</p>",
+    "heading": "Domain of validity"
+   },
+   {
+    "body": "<p>An ideal voltage label on a schematic is not automatically the voltage measured after a load is attached. Nor does matching mean making two complex impedances simply equal in every context; for maximum average power from a fixed Thevenin source, the load is the complex conjugate of the source impedance.</p>",
+    "heading": "Common mistake",
+    "kind": "alert"
+   },
+   {
+    "body": "<p>The model explains oscilloscope loading, signal-generator amplitude settings, sensor readout, amplifier interconnection, and power transfer. Measure open-circuit voltage and short-circuit current only when safe; their ratio gives an effective source impedance. A safer alternative uses two known loads and solves the divider equations.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/2-22T-07-18.webp\" alt=\"Generator Load · AC · network · equivalent seen here · terminal behavior can replace internal complexity\"></button><figcaption>A Thevenin generator drives a complex load, exposing internal voltage drop and phase.</figcaption></figure>",
+    "heading": "Applications"
+   }
+  ]
+ },
+ {
+  "id": "3",
+  "title": "Networks of ideal elements; Kirchhoff's rules",
+  "page": 7,
+  "groups": [
+   {
+    "body": "<p>How do the ordinary node and loop rules survive when currents and voltages are out of phase? Charge conservation still gives zero net phasor current at a node, and the electroquasistatic loop rule still gives zero net phasor voltage around a lumped circuit. Complex numbers change the arithmetic, not the conservation statements from which the rules arise.</p>"
+   },
+   {
+    "body": "<p>Treat the network as lumped: each element has a well-defined terminal voltage, each connecting node is effectively equipotential, and propagation time across the circuit is negligible compared with <i>2π/ω</i>. Replace each ideal element by its impedance and choose current directions before writing equations. Dependent or independent sources may be included linearly.</p><span class=\"fl-display\">\\sum_k\\widetilde I_k=0\\quad\\text{at a node},\\quad\\sum_k\\widetilde V_k=0\\quad\\text{around a loop}</span>",
+    "heading": "Building the model"
+   },
+   {
+    "body": "<p>The node equation is the sinusoidal form of charge continuity when negligible charge accumulates in the junction volume. The loop equation follows when magnetic flux not already assigned to an inductor does not produce a significant distributed electromotive force around the chosen path. Substituting each branch relation yields complex linear equations. Nodal analysis solves node voltages through admittances; mesh analysis solves loop currents through impedances.</p>",
+    "heading": "Derivation"
+   },
+   {
+    "body": "<p>Every phasor equation is two real equations, one for in-phase and one for quadrature components. A network can therefore redistribute both magnitude and phase while satisfying conservation at every instant. Kirchhoff equations do not say branch current magnitudes add; the complex amplitudes add vectorially, and two large out-of-phase branch currents can produce a small source current.</p>",
+    "heading": "Physical interpretation"
+   },
+   {
+    "body": "<p>Count independent unknowns and equations before solving. Verify each term in a node equation has current units and every loop term has voltage units. After solving, substitute into an unused equation or reconstruct a node balance. At very low frequency, capacitor and inductor limits should reduce the topology to a familiar direct-current circuit.</p>",
+    "heading": "Independent checks"
+   },
+   {
+    "body": "<p>At frequencies high enough that wire length is not negligible compared with wavelength, nodes cease to be equipotential and loops can enclose significant changing flux. Then distributed transmission-line or field descriptions replace the simple Kirchhoff model. Parasitic coupling can cause this failure earlier than a naive wavelength estimate.</p>",
+    "heading": "Domain of validity"
+   },
+   {
+    "body": "<p>Kirchhoff's rules are not purely mathematical axioms valid for every drawn schematic. They are controlled approximations derived from Maxwell's equations. A crossing of lines is not necessarily a node, and a current direction chosen for analysis need not match the final physical direction; a negative solution simply reverses the initial reference.</p>",
+    "heading": "Common mistake",
+    "kind": "alert"
+   },
+   {
+    "body": "<p>Complex nodal analysis handles multi-branch filters, bridge circuits, sensor interfaces, and feedback networks efficiently. The reliable sequence is topology first, reference directions second, constitutive laws third, equations fourth, and numerical calculation last. Computer algebra can solve the linear system, but it cannot repair a missing branch or an invalid lumped approximation.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/2-22T-09-14.webp\" alt=\"Kirchhoff Phasor Network · real · reactive · complex-plane geometry keeps amplitude and phase together\"></button><figcaption>Complex node currents and loop voltages satisfy conservation in a lumped network.</figcaption></figure>",
+    "heading": "Applications"
+   }
+  ]
+ },
+ {
+  "id": "4",
+  "title": "Equivalent circuits",
+  "page": 9,
+  "groups": [
+   {
+    "body": "<p>Can a complicated linear network be replaced, at two accessible terminals, by a simpler source and impedance without changing the load's experience? Yes. Its open-circuit voltage and driving-point impedance determine a Thevenin equivalent; an equivalent current source in parallel with the same impedance gives the Norton form.</p>"
+   },
+   {
+    "body": "<p>Consider a linear two-terminal network at one angular frequency. Independent sources, dependent linear sources, and impedances may appear internally. The load sees only terminal voltage and current. Define <i>V-tilde<sub>th</sub></i> as open-circuit voltage and <i>Z<sub>th</sub></i> as the terminal impedance found with independent sources deactivated or by a test source when dependent sources remain.</p><span class=\"fl-display\">\\widetilde V=\\widetilde V_\\mathrm{th}-Z_\\mathrm{th}\\widetilde I,\\quad\\widetilde I_N=\\frac{\\widetilde V_\\mathrm{th}}{Z_\\mathrm{th}}</span>",
+    "heading": "Building the model"
+   },
+   {
+    "body": "<p>Linearity makes the terminal voltage an affine function of terminal current. Its intercept at zero current is open-circuit voltage; its slope is minus the driving-point impedance. This relation is exactly the terminal law of an ideal voltage source in series with that impedance. Rearrangement produces the Norton source. Once the equivalent is known, any linear load can be attached without solving the internal network again.</p>",
+    "heading": "Derivation"
+   },
+   {
+    "body": "<p>Equivalence is a statement about terminal behavior, not internal fields, currents, heat, or stored energy. Two networks may look and behave very differently inside yet give identical voltage-current pairs at the chosen port. The equivalent also depends on frequency: a single resistor generally cannot replace a reactive network over an entire band.</p>",
+    "heading": "Physical interpretation"
+   },
+   {
+    "body": "<p>Open the port and confirm the equivalent returns the measured open-circuit voltage. Short the port when safe and verify the predicted current. Attach a test load and compare both terminal voltage and current. The dimensions of the slope are ohms, and passive networks should not acquire negative dissipation through an algebra mistake.</p>",
+    "heading": "Independent checks"
+   },
+   {
+    "body": "<p>Nonlinear components do not have a global Thevenin equivalent, though a small-signal linearization can have a local one. Time-varying networks can mix frequencies, so independent single-frequency equivalents fail. Multiport networks require matrices rather than one impedance number.</p>",
+    "heading": "Domain of validity"
+   },
+   {
+    "body": "<p>Equivalent does not mean identical everywhere. Deactivating an ideal voltage source means replacing it with a short circuit, while deactivating an ideal current source means an open circuit; deleting both without regard to type changes the topology. Dependent sources must remain active during a test-source calculation.</p>",
+    "heading": "Common mistake",
+    "kind": "alert"
+   },
+   {
+    "body": "<p>Equivalent circuits simplify repeated load studies, measurement loading estimates, matching, fault analysis, and sensor calibration. They also expose which parameter is actually measurable at the port and keep a large schematic from obscuring the physical relation between source, internal impedance, and load.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/2-22T-11-16.webp\" alt=\"Thevenin Equivalent · AC · network · equivalent seen here · terminal behavior can replace internal complexity\"></button><figcaption>A complicated linear two-terminal network and its terminally equivalent source model.</figcaption></figure>",
+    "heading": "Applications"
+   }
+  ]
+ },
+ {
+  "id": "5",
+  "title": "Energy",
+  "page": 11,
+  "groups": [
+   {
+    "body": "<p>How is energy transfer represented when voltage and current are not in phase? Instantaneous power is still their product. Cycle averaging separates the in-phase component, which transfers net energy, from the quadrature component, which represents energy borrowed and returned by electric or magnetic storage.</p>"
+   },
+   {
+    "body": "<p>Use rms phasors for sinusoidal steady state, with load voltage <i>V-tilde</i>, current <i>I-tilde</i>, and impedance <i>Z=R+iX</i>. Passive reference directions are assumed. The conjugate appears because average power must depend on the phase difference rather than the sum of phases. Reactive power is a signed bookkeeping quantity, not additional conserved energy.</p><span class=\"fl-display\">\\widetilde S=\\widetilde V\\widetilde I^*=P+iQ,\\quad P=V_{\\mathrm{rms}}I_{\\mathrm{rms}}\\cos \\phi =I_{\\mathrm{rms}}^2R</span>",
+    "heading": "Building the model"
+   },
+   {
+    "body": "<p>Multiply the real sinusoidal voltage and current and use the product-to-sum identity. One term oscillates at twice the driving frequency and averages to zero; the constant term is one half the product of peak amplitudes times the cosine of their phase difference. Using rms amplitudes removes the one-half. Algebraically the same result is the real part of voltage times conjugate current.</p>",
+    "heading": "Derivation"
+   },
+   {
+    "body": "<p>A resistor has positive average power because voltage and current are in phase. An ideal inductor or capacitor has zero average power, even though instantaneous power alternates in sign and stored energy changes. The magnitude of complex power combines real and reactive components, while power factor measures how effectively current amplitude contributes to average transfer.</p>",
+    "heading": "Physical interpretation"
+   },
+   {
+    "body": "<p>For a pure resistor, phase is zero and the familiar direct-current power formula returns. For an ideal reactance, phase is plus or minus one quarter cycle and the cosine vanishes. The average power delivered by the source must equal the sum dissipated in passive resistances. Never mix peak voltage with rms current in the same formula.</p>",
+    "heading": "Independent checks"
+   },
+   {
+    "body": "<p>The compact formulas assume single-frequency sinusoids. Nonsinusoidal signals require a Fourier sum and careful treatment of harmonics. Reactive power terminology is useful for periodic power systems but does not replace a time-domain energy balance or account automatically for nonlinear devices.</p>",
+    "heading": "Domain of validity"
+   },
+   {
+    "body": "<p>Current can be large while average power is zero in a purely reactive element; this does not mean no energy moves. Energy flows into storage during part of the cycle and returns later. Conversely, using the magnitude of complex power as heat overestimates dissipation whenever power factor is below one.</p>",
+    "heading": "Common mistake",
+    "kind": "alert"
+   },
+   {
+    "body": "<p>Power-factor correction adds reactance that cancels unwanted source-current quadrature at a chosen frequency. Wattmeters measure the in-phase energy transfer, while voltage and current meters alone cannot determine it without phase information. Energy reasoning also checks whether a proposed equivalent circuit is passive and physically plausible.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/2-22T-13-16.webp\" alt=\"Ac Power Triangle · real · reactive · complex-plane geometry keeps amplitude and phase together\"></button><figcaption>Real, reactive, and apparent power form a phase-sensitive right triangle.</figcaption></figure>",
+    "heading": "Applications"
+   }
+  ]
+ },
+ {
+  "id": "6",
+  "title": "A ladder network",
+  "page": 13,
+  "groups": [
+   {
+    "body": "<p>What happens when a repeating series-shunt cell is extended many times? A ladder network is a bridge between a small lumped circuit and a distributed line. Its input impedance can approach a fixed value because removing the first cell leaves a network identical to the original infinite remainder.</p>"
+   },
+   {
+    "body": "<p>Take an infinite periodic ladder with series impedance <i>Z<sub>1</sub></i> followed by shunt impedance <i>Z<sub>2</sub></i>, repeated indefinitely. Let <i>Z<sub>in</sub></i> be the impedance looking into a cell. The network is linear and the chosen frequency lies in a range where each cell is lumped. Select the solution branch consistent with passivity and a finite positive-real input.</p><span class=\"fl-display\">Z_\\mathrm{in}=Z_1+\\frac{Z_2Z_\\mathrm{in}}{Z_2+Z_\\mathrm{in}}</span>",
+    "heading": "Building the model"
+   },
+   {
+    "body": "<p>After the first series element, the shunt element is in parallel with the entire remaining ladder. Self-similarity makes the remainder's impedance equal to the original input impedance. Combining the parallel pair and then the series element gives a quadratic equation. Its two mathematical roots are not always both physical; limiting behavior and positive average power select the admissible branch.</p>",
+    "heading": "Derivation"
+   },
+   {
+    "body": "<p>Energy can propagate cell by cell into an infinite lossless ladder even when the input impedance is real. From the input, energy never returns because it travels toward ever more distant cells. A finite ladder eventually reflects energy from its termination, revealing the connection between iterative circuits, characteristic impedance, and wave propagation.</p>",
+    "heading": "Physical interpretation"
+   },
+   {
+    "body": "<p>Set a component to a limiting open or short value and verify the quadratic reduces correctly. Substitute the selected root back into the recurrence. For a passive ladder the real part of input impedance cannot be negative. Compare a long finite ladder terminated in the fixed-point impedance; its input should become nearly independent of length.</p>",
+    "heading": "Independent checks"
+   },
+   {
+    "body": "<p>An actually finite ladder depends on its termination and can show resonances. At frequencies where a cell is no longer electrically small, the assumed lumped element model fails. Component loss and tolerance change the fixed point and smooth ideal pass-stop transitions.</p>",
+    "heading": "Domain of validity"
+   },
+   {
+    "body": "<p>A real input impedance does not prove that resistors are present locally. It can represent irreversible escape of energy to infinity or, in practice, to a matched termination. Selecting a quadratic root only because it is positive numerically can be wrong when impedance is complex; passivity and limiting cases decide.</p>",
+    "heading": "Common mistake",
+    "kind": "alert"
+   },
+   {
+    "body": "<p>Iterated networks model artificial transmission lines, delay structures, filters, and impedance transformers. The self-consistency method is also a general tool for recursive physical systems: identify the repeated remainder, write a fixed-point equation, and use physics to choose among algebraic solutions.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/2-22T-14-14.webp\" alt=\"Ladder Filter · repeated cells become a distributed wave medium\"></button><figcaption>A repeated ladder links self-consistent input impedance with frequency filtering.</figcaption></figure>",
+    "heading": "Applications"
+   }
+  ]
+ },
+ {
+  "id": "7",
+  "title": "Filters",
+  "page": 15,
+  "groups": [
+   {
+    "body": "<p>How can a circuit pass selected frequency ranges while suppressing others? Frequency-dependent impedances redistribute voltage and current. Poles, zeros, and asymptotic limits reveal low-pass, high-pass, band-pass, or stop-band behavior without requiring a separate time-domain solution for every sinusoid.</p>"
+   },
+   {
+    "body": "<p>Define transfer function <i>H(iω)=V-tilde<sub>out</sub>/V-tilde<sub>in</sub></i> for a linear time-invariant network with specified source and load impedances. Begin with ideal components, then include loading and loss. A frequency response includes both magnitude and phase; cutoff conventions must be stated.</p><span class=\"fl-display\">H_{RC}(i\\omega )=\\frac1{1+i\\omega  RC},\\quad |H_{RC}|=\\frac1{\\sqrt{1+(\\omega  RC)^2}}</span>",
+    "heading": "Building the model"
+   },
+   {
+    "body": "<p>For the series resistor and shunt capacitor low-pass circuit, form a complex voltage divider using capacitor impedance. Simplification gives a dimensionless ratio. Its magnitude follows from multiplying numerator and denominator by the complex conjugate. At the half-power angular frequency, magnitude is the reciprocal of square root of two and phase is minus one eighth of a cycle.</p>",
+    "heading": "Derivation"
+   },
+   {
+    "body": "<p>A filter does not label a frequency as absolutely present or absent; it gives a continuous amplitude and phase response under specified loading. First-order circuits roll off gradually. Resonant networks can produce sharper selection because inductive and capacitive effects cancel near a central frequency, while loss sets bandwidth and peak height.</p>",
+    "heading": "Physical interpretation"
+   },
+   {
+    "body": "<p>At zero frequency the low-pass capacitor is open and output approaches input. At very high frequency it approaches a short and output tends to zero. The combination angular frequency times resistance times capacitance is dimensionless. At cutoff the squared magnitude equals one half, matching the half-power definition only for unchanged load resistance.</p>",
+    "heading": "Independent checks"
+   },
+   {
+    "body": "<p>Ideal transfer functions omit source resistance, load impedance, parasitics, saturation, noise, and component tolerances. A sharp transition requires greater order or an active process and generally brings phase delay. Causality constrains magnitude and phase together; one cannot specify them independently over all frequencies.</p>",
+    "heading": "Domain of validity"
+   },
+   {
+    "body": "<p>Cutoff does not mean output suddenly becomes zero. The minus-three-decibel point is a convention for a simple response, and decibels for voltage ratios use a different logarithmic factor from power ratios. A filter's behavior can change substantially when a measuring instrument loads its output.</p>",
+    "heading": "Common mistake",
+    "kind": "alert"
+   },
+   {
+    "body": "<p>Plotting response on logarithmic axes exposes break frequencies and slopes. Filters isolate signals, suppress noise, shape feedback, and define measurement bandwidth. A disciplined design includes source and load impedances and checks time-domain consequences such as settling, overshoot, and pulse distortion.</p>",
+    "heading": "Applications"
+   }
+  ]
+ },
+ {
+  "id": "8",
+  "title": "Other circuit elements",
+  "page": 16,
+  "groups": [
+   {
+    "body": "<p>How can transformers, mutual inductors, controlled sources, and practical devices enter the same complex-network language? Each linear element contributes terminal relations that may couple more than one branch. Impedance then becomes a matrix or a transformed load rather than a single isolated number.</p>"
+   },
+   {
+    "body": "<p>For two magnetically coupled coils, use self-inductances <i>L<sub>1</sub>,L<sub>2</sub></i>, mutual inductance <i>M</i>, dot conventions, and linear magnetic response. An ideal transformer has turns ratio <i>n=N<sub>1</sub>/N<sub>2</sub></i>, no leakage, no loss, and perfect coupling. Real devices require winding resistance, leakage inductance, magnetizing inductance, and core loss.</p><span class=\"fl-display\">\\widetilde V_1=i\\omega  L_1\\widetilde I_1+i\\omega  M\\widetilde I_2,\\quad Z_\\mathrm{seen}=n^2Z_L</span>",
+    "heading": "Building the model"
+   },
+   {
+    "body": "<p>Changing flux links both windings, so each voltage depends on both phasor currents. Dot orientation fixes the sign of mutual terms. In an ideal transformer, voltage ratio follows turns ratio and current ratio follows its reciprocal so instantaneous power is conserved. Eliminating secondary variables reflects the load to the primary multiplied by the square of the turns ratio.</p>",
+    "heading": "Derivation"
+   },
+   {
+    "body": "<p>Coupled elements transfer energy without direct conductive connection and can transform impedance as well as voltage. Matrix terminal laws are the natural extension of scalar impedance. Real transformers demonstrate why an element symbol is a model: different imperfections dominate at low frequency, midband, high frequency, and large amplitude.</p>",
+    "heading": "Physical interpretation"
+   },
+   {
+    "body": "<p>Reflected impedance has units of ohms and scales with the square, not the first power, of turns ratio. In the ideal model input power equals output power. Mutual inductance magnitude cannot exceed the geometric mean of self-inductances for a passive pair. Reversing one dot reverses the mutual sign but not the self terms.</p>",
+    "heading": "Independent checks"
+   },
+   {
+    "body": "<p>Core nonlinearity, hysteresis, eddy currents, leakage flux, interwinding capacitance, insulation, and finite bandwidth limit the ideal transformer. Controlled sources and active elements require an external energy supply and can present negative incremental resistance without violating global energy conservation.</p>",
+    "heading": "Domain of validity"
+   },
+   {
+    "body": "<p>A transformer does not create power when it raises voltage; current falls correspondingly in the ideal case. Impedance reflection uses the square of turns ratio. A negative small-signal resistance is not an ordinary passive resistor with a forbidden sign but a terminal behavior powered by another source.</p>",
+    "heading": "Common mistake",
+    "kind": "alert"
+   },
+   {
+    "body": "<p>Transformers match loads, isolate circuits, reject common-mode signals, and move voltage-current levels. Coupled-inductor models also describe sensors and communication links. Always declare dots, current directions, and the frequency band before applying a two-port relation.</p>",
+    "heading": "Applications"
+   }
+  ]
+ },
+ {
+  "id": "examples",
+  "title": "Worked examples and concept checks",
+  "page": 17,
+  "groups": [
+   {
+    "body": "<p><b>Problem.</b> A resistor and capacitor in series are driven at angular frequency one over their product scale.</p><p><b>Plan.</b> Use complex series impedance and a fixed current reference.</p><p><b>Solution.</b> Write <i>Z=R+1/(iω C)</i> and evaluate its real and imaginary parts before taking magnitude. At the stated frequency the resistance and capacitive-reactance magnitudes are equal, so current leads source voltage by one eighth cycle.</p><p><b>Interpretation.</b> At the stated frequency the resistance and capacitive-reactance magnitudes are equal, so current leads source voltage by one eighth cycle.</p><p><b>Extension.</b> Doubling frequency reduces capacitive reactance by one half and moves current phase closer to the voltage.</p>",
+    "heading": "Worked Example 1 - Series RC phasor",
+    "kind": "example"
+   },
+   {
+    "body": "<p><b>Problem.</b> A series resistor, inductor, and capacitor are driven through a frequency sweep.</p><p><b>Plan.</b> Add complex impedances before taking a magnitude.</p><p><b>Solution.</b> Use <i>Z=R+i(ω L-1/(ω C))</i> and set the imaginary part to zero. Resonance occurs at <i>ω<sub>0</sub>=1/√(LC)</i>, where current is limited by resistance.</p><p><b>Interpretation.</b> Resonance occurs at <i>ω<sub>0</sub>=1/√(LC)</i>, where current is limited by resistance.</p><p><b>Extension.</b> Added series resistance lowers the peak and broadens the response without shifting the ideal cancellation frequency.</p>",
+    "heading": "Worked Example 2 - Series RLC resonance",
+    "kind": "example"
+   },
+   {
+    "body": "<p><b>Problem.</b> A resistor and capacitor are connected in parallel to a known rms voltage.</p><p><b>Plan.</b> Add admittances because branch voltage is common.</p><p><b>Solution.</b> Use <i>Y=1/R+iω C</i> and <i>I-tilde=YV-tilde</i>. The source current is the vector sum of an in-phase resistive current and a leading capacitive current.</p><p><b>Interpretation.</b> The source current is the vector sum of an in-phase resistive current and a leading capacitive current.</p><p><b>Extension.</b> Increasing frequency rotates total current toward the capacitive direction and increases its magnitude.</p>",
+    "heading": "Worked Example 3 - Parallel branch current",
+    "kind": "example"
+   },
+   {
+    "body": "<p><b>Problem.</b> A source with real internal resistance drives a real load.</p><p><b>Plan.</b> Use the complete source-load voltage divider.</p><p><b>Solution.</b> Solve <i>I=V<sub>s</sub>/(R<sub>s</sub>+R<sub>L</sub>)</i>, then <i>V<sub>L</sub>=IR<sub>L</sub></i>. The load voltage is below open-circuit voltage whenever current creates an internal drop.</p><p><b>Interpretation.</b> The load voltage is below open-circuit voltage whenever current creates an internal drop.</p><p><b>Extension.</b> As load resistance increases, terminal voltage rises but delivered power eventually falls.</p>",
+    "heading": "Worked Example 4 - Loaded generator",
+    "kind": "example"
+   },
+   {
+    "body": "<p><b>Problem.</b> A source has internal impedance with positive resistance and inductive reactance.</p><p><b>Plan.</b> Maximize average load power by canceling total reactance and matching real parts.</p><p><b>Solution.</b> Set <i>Z<sub>L</sub>=Z<sub>s</sub><sup>*</sup></i> so the series reactances cancel and differentiate power with respect to load resistance. The load resistance equals source resistance and load reactance has the opposite sign.</p><p><b>Interpretation.</b> The load resistance equals source resistance and load reactance has the opposite sign.</p><p><b>Extension.</b> If efficiency rather than available power is the priority, a larger load resistance can be preferable.</p>",
+    "heading": "Worked Example 5 - Conjugate matching",
+    "kind": "example"
+   },
+   {
+    "body": "<p><b>Problem.</b> Terminal voltages are known for two loads connected to the same unknown source.</p><p><b>Plan.</b> Apply the Thevenin divider twice to the same unknown source parameters.</p><p><b>Solution.</b> Write one complex divider equation for each load and solve the simultaneous equations. The inferred source voltage and impedance predict any third linear load at that frequency.</p><p><b>Interpretation.</b> The inferred source voltage and impedance predict any third linear load at that frequency.</p><p><b>Extension.</b> Repeating at several frequencies produces a source-impedance spectrum rather than one universal number.</p>",
+    "heading": "Worked Example 6 - Two-load source measurement",
+    "kind": "example"
+   },
+   {
+    "body": "<p><b>Problem.</b> A three-node reactive-resistive network is driven from one node.</p><p><b>Plan.</b> Assign node phasors and write admittance-weighted current balance.</p><p><b>Solution.</b> Each branch current is <i>(V-tilde<sub>j</sub>-V-tilde<sub>k</sub>)Y<sub>jk</sub></i>; their sum at an internal node is zero. The complex linear system determines every magnitude and phase without separate differential equations.</p><p><b>Interpretation.</b> The complex linear system determines every magnitude and phase without separate differential equations.</p><p><b>Extension.</b> If a branch is removed, its admittance is zero and the corresponding matrix term disappears.</p>",
+    "heading": "Worked Example 7 - Nodal AC bridge",
+    "kind": "example"
+   },
+   {
+    "body": "<p><b>Problem.</b> A black box is known to be linear and is measured at one frequency.</p><p><b>Plan.</b> Open-circuit voltage and a test-source slope determine the terminal affine law.</p><p><b>Solution.</b> Use <i>Z<sub>th</sub>=(V<sub>oc</sub>-V)/I</i> with declared current direction. The resulting Thevenin model reproduces terminal voltage and current for every linear load.</p><p><b>Interpretation.</b> The resulting Thevenin model reproduces terminal voltage and current for every linear load.</p><p><b>Extension.</b> A different frequency generally requires a different equivalent impedance.</p>",
+    "heading": "Worked Example 8 - Equivalent-port test",
+    "kind": "example"
+   },
+   {
+    "body": "<p><b>Problem.</b> An rms voltage and current have a measured phase separation.</p><p><b>Plan.</b> Use the real part of complex power, not the product of magnitudes alone.</p><p><b>Solution.</b> Compute <i>P=V<sub>rms</sub>I<sub>rms</sub>cosφ</i>. Only the in-phase current component transfers net energy to the passive load.</p><p><b>Interpretation.</b> Only the in-phase current component transfers net energy to the passive load.</p><p><b>Extension.</b> Correcting the phase toward zero reduces source current for fixed real power and voltage.</p>",
+    "heading": "Worked Example 9 - Average AC power",
+    "kind": "example"
+   },
+   {
+    "body": "<p><b>Problem.</b> An ideal inductor carries sinusoidal current.</p><p><b>Plan.</b> Compare instantaneous power with stored magnetic energy.</p><p><b>Solution.</b> Use <i>p=vi=L(di/dt)i=d(Li<sup>2</sup>/2)/dt</i>. Positive and negative power intervals alternately store and return energy, so the cycle average is zero.</p><p><b>Interpretation.</b> Positive and negative power intervals alternately store and return energy, so the cycle average is zero.</p><p><b>Extension.</b> Adding winding resistance makes the average positive while the reversible exchange remains.</p>",
+    "heading": "Worked Example 10 - Reactive energy exchange",
+    "kind": "example"
+   },
+   {
+    "body": "<p><b>Problem.</b> An infinite series-shunt ladder repeats one cell.</p><p><b>Plan.</b> Replace the remainder after the first cell by the original input impedance.</p><p><b>Solution.</b> Combine the first series impedance with the parallel combination of the shunt and repeated remainder. A quadratic fixed-point equation results, and passivity plus limits select the physical root.</p><p><b>Interpretation.</b> A quadratic fixed-point equation results, and passivity plus limits select the physical root.</p><p><b>Extension.</b> Terminating a finite ladder in that root suppresses reflections at the input.</p>",
+    "heading": "Worked Example 11 - Infinite ladder fixed point",
+    "kind": "example"
+   },
+   {
+    "body": "<p><b>Problem.</b> A first-order RC low-pass is driven through a frequency sweep.</p><p><b>Plan.</b> Use the capacitor voltage divider and define cutoff by half power.</p><p><b>Solution.</b> From <i>H=1/(1+iω RC)</i>, set <i>|H|<sup>2</sup>=1/2</i>. The cutoff is <i>ω<sub>c</sub>=1/(RC)</i>, with magnitude reduced by square root of two.</p><p><b>Interpretation.</b> The cutoff is <i>ω<sub>c</sub>=1/(RC)</i>, with magnitude reduced by square root of two.</p><p><b>Extension.</b> Adding a finite load changes the effective resistance and therefore shifts the observed cutoff.</p>",
+    "heading": "Worked Example 12 - RC low-pass cutoff",
+    "kind": "example"
+   },
+   {
+    "body": "<p><b>Problem.</b> Output is taken across the resistor in a series capacitor-resistor circuit.</p><p><b>Plan.</b> Form the complex divider with the resistor in the numerator.</p><p><b>Solution.</b> The transfer function is <i>H=iω RC/(1+iω RC)</i>. Low frequencies are suppressed and high frequencies approach unit gain.</p><p><b>Interpretation.</b> Low frequencies are suppressed and high frequencies approach unit gain.</p><p><b>Extension.</b> A step response initially transmits the rapid change and then decays on the product time scale.</p>",
+    "heading": "Worked Example 13 - CR high-pass",
+    "kind": "example"
+   },
+   {
+    "body": "<p><b>Problem.</b> Output is measured across the resistor of a series RLC circuit.</p><p><b>Plan.</b> Relate output to current and identify reactance cancellation.</p><p><b>Solution.</b> Divide resistor impedance by total series impedance and inspect magnitude about resonance. The response peaks near the cancellation frequency; resistance sets damping and bandwidth.</p><p><b>Interpretation.</b> The response peaks near the cancellation frequency; resistance sets damping and bandwidth.</p><p><b>Extension.</b> Lower resistance sharpens the ideal peak but increases sensitivity to loss and source impedance.</p>",
+    "heading": "Worked Example 14 - Band-pass RLC",
+    "kind": "example"
+   },
+   {
+    "body": "<p><b>Question.</b> Why may impedances add in series even when voltages are out of phase?</p>",
+    "heading": "Concept Check 1",
+    "kind": "check",
+    "answer": "<p><b>Answer.</b> The same phasor current crosses each element, while Kirchhoff's loop law adds the complex voltage amplitudes.</p>"
+   },
+   {
+    "body": "<p><b>Question.</b> Can an ideal capacitor dissipate positive average power?</p>",
+    "heading": "Concept Check 2",
+    "kind": "check",
+    "answer": "<p><b>Answer.</b> No. It stores electric energy and returns it; its cycle-average power is zero in the ideal model.</p>"
+   },
+   {
+    "body": "<p><b>Question.</b> Why is open-circuit source voltage not always the loaded terminal voltage?</p>",
+    "heading": "Concept Check 3",
+    "kind": "check",
+    "answer": "<p><b>Answer.</b> Load current creates a complex voltage drop across the source's internal impedance.</p>"
+   },
+   {
+    "body": "<p><b>Question.</b> What makes a Thevenin equivalent equivalent?</p>",
+    "heading": "Concept Check 4",
+    "kind": "check",
+    "answer": "<p><b>Answer.</b> It reproduces every terminal voltage-current pair at the chosen port, frequency, and linear operating point.</p>"
+   },
+   {
+    "body": "<p><b>Question.</b> Why does an infinite lossless ladder sometimes have a real input impedance?</p>",
+    "heading": "Concept Check 5",
+    "kind": "check",
+    "answer": "<p><b>Answer.</b> Energy can propagate indefinitely away from the input and never return, just as on a matched line.</p>"
+   },
+   {
+    "body": "<p><b>Question.</b> What does a negative capacitor reactance mean?</p>",
+    "heading": "Concept Check 6",
+    "kind": "check",
+    "answer": "<p><b>Answer.</b> It encodes phase with the chosen complex convention; it is not negative dissipation.</p>"
+   },
+   {
+    "body": "<p><b>Question.</b> Why does cutoff not mean complete rejection?</p>",
+    "heading": "Concept Check 7",
+    "kind": "check",
+    "answer": "<p><b>Answer.</b> A finite-order filter changes response continuously; cutoff is a specified reference level.</p>"
+   },
+   {
+    "body": "<p><b>Question.</b> When do ordinary Kirchhoff equations become unreliable?</p>",
+    "heading": "Concept Check 8",
+    "kind": "check",
+    "answer": "<p><b>Answer.</b> When propagation delay, distributed flux, radiation, or parasitic coupling makes nodes and branches non-lumped.</p>"
+   }
+  ]
+ },
+ {
+  "id": "review",
+  "title": "Review and reference",
+  "page": 33,
+  "groups": [
+   {
+    "body": "<p>Impedance is a frequency-dependent complex ratio, not resistance with decorative symbols. Current is not used up at a load. Complex amplitudes add, while their magnitudes generally do not. An open-circuit source rating need not survive loading. A Thevenin equivalent reproduces port behavior, not internal state. Ideal reactances exchange energy without net cycle loss. Filter cutoff is a convention on a continuous response. The infinite ladder's real input can represent outward energy transport. Finally, Kirchhoff's lumped rules are controlled consequences of Maxwell's equations, not universally valid at arbitrary frequency or size.</p>",
+    "heading": "Common mistake",
+    "kind": "alert"
+   },
+   {
+    "body": "<p>Sinusoidal steady state converts derivatives into multiplication and gives every linear element a complex terminal law. Source impedance and load form a complex divider. Kirchhoff's node and loop rules remain conservation statements when phasors replace instantaneous amplitudes. Linearity makes a two-terminal network equivalent to a source plus one impedance at the selected frequency. Average power is the in-phase part of voltage times conjugate current; ideal reactive energy returns. A periodic ladder reveals characteristic impedance and propagation, while voltage-divider algebra yields filter magnitude and phase. Coupled elements extend scalar impedance to multiport relations. Each result is trustworthy only within its linear, lumped, single-frequency domain.</p>",
+    "heading": "Chapter summary",
+    "major": true
+   },
+   {
+    "heading": "Formula sheet",
+    "kind": "part",
+    "body": ""
+   },
+   {
+    "body": "<span class=\"fl-display\">\\widetilde V=Z\\widetilde I,\\quad Z_R=R,\\quad Z_L=i\\omega  L,\\quad Z_C=\\frac1{i\\omega  C}</span>",
+    "heading": "22-1 Impedances"
+   },
+   {
+    "body": "<span class=\"fl-display\">\\widetilde I=\\frac{\\widetilde V_s}{Z_s+Z_L},\\quad\\widetilde V_L=\\widetilde V_s\\frac{Z_L}{Z_s+Z_L}</span>",
+    "heading": "22-2 Generators"
+   },
+   {
+    "body": "<span class=\"fl-display\">\\sum_k\\widetilde I_k=0\\quad\\text{at a node},\\quad\\sum_k\\widetilde V_k=0\\quad\\text{around a loop}</span>",
+    "heading": "22-3 Networks of ideal elements; Kirchhoff's rules"
+   },
+   {
+    "body": "<span class=\"fl-display\">\\widetilde V=\\widetilde V_\\mathrm{th}-Z_\\mathrm{th}\\widetilde I,\\quad\\widetilde I_N=\\frac{\\widetilde V_\\mathrm{th}}{Z_\\mathrm{th}}</span>",
+    "heading": "22-4 Equivalent circuits"
+   },
+   {
+    "body": "<span class=\"fl-display\">\\widetilde S=\\widetilde V\\widetilde I^*=P+iQ,\\quad P=V_{\\mathrm{rms}}I_{\\mathrm{rms}}\\cos \\phi =I_{\\mathrm{rms}}^2R</span>",
+    "heading": "22-5 Energy"
+   },
+   {
+    "body": "<span class=\"fl-display\">Z_\\mathrm{in}=Z_1+\\frac{Z_2Z_\\mathrm{in}}{Z_2+Z_\\mathrm{in}}</span>",
+    "heading": "22-6 A ladder network"
+   },
+   {
+    "body": "<span class=\"fl-display\">H_{RC}(i\\omega )=\\frac1{1+i\\omega  RC},\\quad |H_{RC}|=\\frac1{\\sqrt{1+(\\omega  RC)^2}}</span>",
+    "heading": "22-7 Filters"
+   },
+   {
+    "body": "<span class=\"fl-display\">\\widetilde V_1=i\\omega  L_1\\widetilde I_1+i\\omega  M\\widetilde I_2,\\quad Z_\\mathrm{seen}=n^2Z_L</span>",
+    "heading": "22-8 Other circuit elements"
+   },
+   {
+    "body": "<ul><li><b>phasor.</b> A complex amplitude encoding the magnitude and phase of a sinusoid at one frequency.</li><li><b>impedance.</b> The complex voltage-to-current ratio at a specified frequency and port.</li><li><b>admittance.</b> The reciprocal of impedance; parallel admittances add directly.</li><li><b>reactance.</b> The imaginary part of impedance, associated ideally with reversible storage.</li><li><b>passive sign convention.</b> Reference directions for which positive power means energy enters an element.</li><li><b>rms amplitude.</b> The sinusoidal amplitude convention that gives direct average-power formulas.</li><li><b>Thevenin equivalent.</b> An ideal voltage source in series with a port impedance.</li><li><b>Norton equivalent.</b> An ideal current source in parallel with the corresponding port impedance.</li><li><b>complex power.</b> Voltage phasor times conjugate current phasor, whose real part is average power.</li><li><b>power factor.</b> The ratio of real power to apparent power for a sinusoidal load.</li><li><b>ladder network.</b> A circuit made by repeating a series-shunt cell.</li><li><b>fixed-point impedance.</b> An input impedance unchanged when one repeated cell is removed.</li><li><b>transfer function.</b> The complex output-to-input ratio under specified source and load conditions.</li><li><b>cutoff frequency.</b> A declared response reference, often the half-power point for a simple filter.</li><li><b>mutual inductance.</b> The proportionality connecting changing current in one coil to voltage in another.</li><li><b>reflected impedance.</b> A load transformed to another transformer port by the squared turns ratio.</li><li><b>lumped model.</b> An approximation that assigns localized voltages and currents while neglecting propagation delay.</li></ul>",
+    "heading": "Glossary",
+    "major": true
+   }
+  ]
+ }
+]);

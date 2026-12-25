@@ -1,0 +1,352 @@
+Feynman.add('1-39', 'answers', {
+ "MCQ-01": {
+  "answer": "B",
+  "page": 3,
+  "why": "<p>Probability compresses immense microscopic detail into robust bulk predictions. The decisive check is: an average describes an ensemble, not each member.</p>"
+ },
+ "MCQ-02": {
+  "answer": "B",
+  "page": 3,
+  "why": "<p>Force is momentum-transfer rate and pressure is force per area. The decisive check is: start from impulse before invoking gas laws.</p>"
+ },
+ "MCQ-03": {
+  "answer": "D",
+  "page": 4,
+  "why": "<p>The molecule changes by <i>-2mv<sub>x</sub></i>, so the wall receives the opposite impulse. The decisive check is: distinguish momentum from kinetic energy.</p>"
+ },
+ "MCQ-04": {
+  "answer": "D",
+  "page": 5,
+  "why": "<p>In time <i>dt</i>, candidates occupy a slab of thickness <i>v<sub>x</sub>dt</i>. The decisive check is: collision frequency and impulse both depend on normal motion.</p>"
+ },
+ "MCQ-05": {
+  "answer": "D",
+  "page": 5,
+  "why": "<p>The three Cartesian mean squares are equal and sum to the total mean square. The decisive check is: isotropy concerns squared components, not zero mean speed.</p>"
+ },
+ "MCQ-06": {
+  "answer": "C",
+  "page": 6,
+  "why": "<p>Momentum transfer and collision rate together produce a squared normal speed. The decisive check is: mean normal velocity vanishes but pressure does not.</p>"
+ },
+ "MCQ-07": {
+  "answer": "B",
+  "page": 6,
+  "why": "<p>All internal energy is translational, and <i>P=2nmean(K)/3</i>. The decisive check is: track whether the factor multiplies pressure or energy.</p>"
+ },
+ "MCQ-08": {
+  "answer": "C",
+  "page": 7,
+  "why": "<p>The external agent transfers positive energy into the gas during compression. The decisive check is: declare the work sign convention.</p>"
+ },
+ "MCQ-09": {
+  "answer": "C",
+  "page": 7,
+  "why": "<p>Adiabatic means <i>Q=0</i>; work may change internal energy and temperature. The decisive check is: do not equate adiabatic with isothermal.</p>"
+ },
+ "MCQ-10": {
+  "answer": "A",
+  "page": 8,
+  "why": "<p>With <i>PV=(γ-1)U</i> and <i>PV=2U/3</i>, <i>γ=5/3</i>. The decisive check is: connect the exponent to energy storage.</p>"
+ },
+ "MCQ-11": {
+  "answer": "C",
+  "page": 9,
+  "why": "<p>Energy conservation and the equation of state integrate to the stated power law. The decisive check is: isothermal and adiabatic compression have different curves.</p>"
+ },
+ "MCQ-12": {
+  "answer": "B",
+  "page": 9,
+  "why": "<p>From <i>P<sub>2</sub>/P<sub>1</sub>=(V<sub>1</sub>/V<sub>2</sub>)<sup>γ</sup></i>, use <i>γ=5/3</i>. The decisive check is: invert the volume ratio correctly.</p>"
+ },
+ "MCQ-13": {
+  "answer": "A",
+  "page": 10,
+  "why": "<p>The result follows from normal momentum transfer plus an angular average. The decisive check is: use momentum appropriate to the particle regime.</p>"
+ },
+ "MCQ-14": {
+  "answer": "A",
+  "page": 10,
+  "why": "<p>Momentum and velocity are parallel, with <i>pc=E</i>. The decisive check is: keep the factor of light speed consistent.</p>"
+ },
+ "MCQ-15": {
+  "answer": "A",
+  "page": 11,
+  "why": "<p>Angular averaging of the normal momentum flux gives one third of energy density. The decisive check is: do not use a directed-beam formula for isotropic radiation.</p>"
+ },
+ "MCQ-16": {
+  "answer": "C",
+  "page": 11,
+  "why": "<p>Since <i>PV=U/3=(γ-1)U</i>, <i>γ=4/3</i>. The decisive check is: distinguish gamma from gamma minus one.</p>"
+ },
+ "MCQ-17": {
+  "answer": "D",
+  "page": 12,
+  "why": "<p>Insert the radiation adiabatic exponent into the general power law. The decisive check is: radiation and monatomic matter store energy differently.</p>"
+ },
+ "MCQ-18": {
+  "answer": "D",
+  "page": 12,
+  "why": "<p>A directed flux and an isotropic equilibrium field have different averages of normal momentum. The decisive check is: state radiation geometry before choosing a pressure formula.</p>"
+ },
+ "MCQ-19": {
+  "answer": "B",
+  "page": 13,
+  "why": "<p>Collisions exchange energy until <i>mean(mv<sup>2</sup>/2)</i> matches across species. The decisive check is: thermal equilibrium does not equalize speeds.</p>"
+ },
+ "MCQ-20": {
+  "answer": "C",
+  "page": 14,
+  "why": "<p>Since <i>mv<sub>rms</sub><sup>2</sup>=3kT</i>, speed scales as <i>m<sup>−1/2</sup></i>. The decisive check is: mass changes speed scale, not mean translational energy.</p>"
+ },
+ "MCQ-21": {
+  "answer": "B",
+  "page": 14,
+  "why": "<p>A piston may have zero mean force while its jitter mediates net energy exchange. The decisive check is: mechanical equilibrium and thermal equilibrium are distinct conditions.</p>"
+ },
+ "MCQ-22": {
+  "answer": "D",
+  "page": 15,
+  "why": "<p>Angular randomization eliminates the average cross correlation used in the energy-equality proof. The decisive check is: identify the statistical assumption behind equipartition.</p>"
+ },
+ "MCQ-23": {
+  "answer": "A",
+  "page": 15,
+  "why": "<p>Each independent quadratic Cartesian component contributes <i>kT/2</i>. The decisive check is: count the three translational degrees.</p>"
+ },
+ "MCQ-24": {
+  "answer": "B",
+  "page": 16,
+  "why": "<p>Equipartition assigns half <i>kT</i> to one quadratic term. The decisive check is: do not assign the full three-dimensional energy to one component.</p>"
+ },
+ "MCQ-25": {
+  "answer": "A",
+  "page": 17,
+  "why": "<p>A proportional relationship is destroyed by an arbitrary additive temperature offset. The decisive check is: use kelvin in state equations.</p>"
+ },
+ "MCQ-26": {
+  "answer": "D",
+  "page": 17,
+  "why": "<p>Molecule count multiplies Boltzmann's constant. The decisive check is: match counting units with the correct constant.</p>"
+ },
+ "MCQ-27": {
+  "answer": "D",
+  "page": 18,
+  "why": "<p>Amount in moles multiplies the molar gas constant <i>R=N<sub>A</sub>k</i>. The decisive check is: do not mix molar and molecular forms.</p>"
+ },
+ "MCQ-28": {
+  "answer": "A",
+  "page": 18,
+  "why": "<p>Solving <i>PV=NkT</i> fixes <i>N</i> independently of chemical identity. The decisive check is: Avogadro's result is about count, not mass or speed.</p>"
+ },
+ "MCQ-29": {
+  "answer": "C",
+  "page": 19,
+  "why": "<p>One mole contains <i>N<sub>A</sub></i> molecules, so one mole's worth of molecular energy scale is <i>N<sub>A</sub>kT</i>. The decisive check is: use dimensions to distinguish molar and particle constants.</p>"
+ },
+ "MCQ-30": {
+  "answer": "A",
+  "page": 19,
+  "why": "<p>The mole is an amount-of-substance counting unit. The decisive check is: do not define amount by a condition-dependent gas volume.</p>"
+ },
+ "MCQ-31": {
+  "answer": "B",
+  "page": 20,
+  "why": "<p>The ideal-gas law gives <i>P ∝ 1/V</i> under isothermal conditions. The decisive check is: hold the stated variables fixed.</p>"
+ },
+ "MCQ-32": {
+  "answer": "C",
+  "page": 21,
+  "why": "<p>The number-density form is <i>P=nkT</i>. The decisive check is: temperature proportionality uses kelvin.</p>"
+ },
+ "MCQ-33": {
+  "answer": "B",
+  "page": 21,
+  "why": "<p>From <i>v<sub>rms</sub>=√(3kT/m)</i>, the dependence is square-root. The decisive check is: energy scales as speed squared.</p>"
+ },
+ "MCQ-34": {
+  "answer": "D",
+  "page": 22,
+  "why": "<p>Speed varies as inverse square root of mass. The decisive check is: apply the square root to mass ratios.</p>"
+ },
+ "MCQ-35": {
+  "answer": "C",
+  "page": 22,
+  "why": "<p>Internal modes store energy but the translational center-of-mass impacts still give <i>PV=NkT</i> for an ideal gas. The decisive check is: separate pressure degrees from internal storage.</p>"
+ },
+ "MCQ-36": {
+  "answer": "B",
+  "page": 23,
+  "why": "<p>Internal forces cancel in total momentum, while wall collisions act on center-of-mass motion. The decisive check is: center-of-mass translation is distinct from internal motion.</p>"
+ },
+ "MCQ-37": {
+  "answer": "C",
+  "page": 23,
+  "why": "<p>Ideal behavior assumes particles occupy negligible volume and have negligible potential energy between collisions. The decisive check is: model validity depends on density and interaction scale.</p>"
+ },
+ "MCQ-38": {
+  "answer": "D",
+  "page": 24,
+  "why": "<p>Relative statistical fluctuations generally shrink with increasing event count. The decisive check is: smooth pressure emerges from discrete impacts statistically.</p>"
+ },
+ "MCQ-39": {
+  "answer": "B",
+  "page": 25,
+  "why": "<p>Opposite velocity directions cancel in the first moment but both contribute positively to <i>v<sub>x</sub><sup>2</sup></i> on their respective impacts. The decisive check is: distinguish first and second moments.</p>"
+ },
+ "MCQ-40": {
+  "answer": "A",
+  "page": 25,
+  "why": "<p>Stopping changes momentum by one incoming momentum rather than reversing it through twice that amount. The decisive check is: boundary interaction affects momentum transfer.</p>"
+ },
+ "MCQ-41": {
+  "answer": "A",
+  "page": 26,
+  "why": "<p>Collision flux is proportional to the population available in the near-wall slab. The decisive check is: separate collision count from impulse per collision.</p>"
+ },
+ "MCQ-42": {
+  "answer": "C",
+  "page": 26,
+  "why": "<p>Temperature controls mean-square speed, while pressure provides a bulk readout. The decisive check is: design must control density and allow equilibrium.</p>"
+ },
+ "MCQ-43": {
+  "answer": "B",
+  "page": 27,
+  "why": "<p>Momentum transfers from independent species add at the wall. The decisive check is: forces add linearly even when species have different speeds.</p>"
+ },
+ "MCQ-44": {
+  "answer": "A",
+  "page": 27,
+  "why": "<p>Some work no longer remains entirely as internal energy, invalidating the adiabatic derivation. The decisive check is: energy boundary terms determine process equations.</p>"
+ },
+ "MCQ-45": {
+  "answer": "D",
+  "page": 28,
+  "why": "<p>The integration treats <i>γ</i> as independent of state over the interval. The decisive check is: state dependence can invalidate simple power laws.</p>"
+ },
+ "MCQ-46": {
+  "answer": "C",
+  "page": 29,
+  "why": "<p>All photons carry momentum, and an isotropic energy density yields <i>u/3</i> pressure. The decisive check is: equilibrium does not eliminate momentum flux.</p>"
+ },
+ "MCQ-47": {
+  "answer": "A",
+  "page": 29,
+  "why": "<p>For a normal absorbed beam, all momentum is aligned with the surface normal. The decisive check is: geometry selects the angular factor.</p>"
+ },
+ "MCQ-48": {
+  "answer": "D",
+  "page": 30,
+  "why": "<p>The <i>3kT/2</i> statement is an ensemble mean, not an individual constraint. The decisive check is: do not replace a distribution with its mean.</p>"
+ },
+ "MCQ-49": {
+  "answer": "B",
+  "page": 30,
+  "why": "<p>The two descriptions operate at different levels and are mutually informative within their domains. The decisive check is: distinguish explanatory level from empirical consistency.</p>"
+ },
+ "MCQ-50": {
+  "answer": "A",
+  "page": 31,
+  "why": "<p>The translational pressure theory is powerful, but discrete molecular spectra control temperature-dependent internal energy and heat capacity. The decisive check is: state the domain of the classical ideal-gas approximation.</p>"
+ },
+ "FRQ-01": {
+  "page": 32,
+  "why": "<p><b>(a)</b> In time <i>dt</i>, candidates lie in volume <i>Av<sub>x</sub>dt</i>. If <i>n</i> is the total density of a class with velocities <i>± v<sub>x</sub></i> occurring equally often, the toward-wall half contains <i>(n/2)Av<sub>x</sub>dt</i> particles. Its collision rate per area is therefore <i>nv<sub>x</sub>/2</i>.</p><p><b>(b)</b> Each reflection gives the wall <i>2mv<sub>x</sub></i>. Collision rate times impulse divided by area produces the one-class contribution proportional to <i>nmv<sub>x</sub><sup>2</sup></i>.</p><p><b>(c)</b> Averaging gives <i>P=nmmean(v<sub>x</sub><sup>2</sup>)=nmmean(v<sup>2</sup>)/3</i>.</p><p><b>(d)</b> Assumptions include dilute particles, elastic wall impacts, isotropy, equilibrium, negligible molecular size and attraction, and a stationary macroscopic wall.</p>",
+  "review": "<ul><li><b>(a), 3 points:</b> one point for identifying the appropriate physical principle or balance; one for a correct symbolic setup; one for the justified conclusion corresponding to \"Derive the collision flux for molecules with one positive normal speed <i>v<sub>x</sub></i>.\"</li><li><b>(b), 3 points:</b> one point for the correct relation or substitution; one for transparent intermediate reasoning; one for the result and interpretation corresponding to \"Multiply by impulse to obtain their pressure contribution.\"</li><li><b>(c), 3 points:</b> one point for the relevant comparison, calculation, or limit; one for consistent execution; one for the physical meaning corresponding to \"Generalize to a velocity distribution and isotropy.\"</li><li><b>(d), 3 points:</b> one point for a valid limitation, design feature, or synthesis claim; one for explaining why it matters; one for a concrete check corresponding to \"State three assumptions that could fail in a real gas.\"</li></ul><h4>Acceptable alternatives</h4><p>An algebraically equivalent derivation, a graph-based argument that preserves the same assumptions, or a correctly normalized probability treatment is acceptable. Opposite axis signs receive full credit when declared and used consistently. A numerical simulation or carefully described experiment may replace an analytic step when it clearly demonstrates the requested relation and includes a convergence, calibration, or limiting check.</p><h4>Common errors</h4><p>Common errors include substituting before defining symbols, mixing a component distribution with a magnitude distribution, reversing an energy or volume ratio, dropping a geometric or state-count factor, reporting a dimensional exponent, and treating an ensemble mean as the value of every member. Another frequent error is naming an ideal-model limitation without explaining its effect. A correction should point to the first invalid step, not merely replace the final number.</p>"
+ },
+ "FRQ-02": {
+  "page": 33,
+  "why": "<p><b>(a)</b> The pressure is <i>nmv<sub>rms</sub><sup>2</sup>/3=1.02×10<sup>5</sup> Pa</i>.</p><p><b>(b)</b> Mean energy is <i>mv<sub>rms</sub><sup>2</sup>/2=6.14×10<sup>−21</sup> J</i>.</p><p><b>(c)</b> From <i>3kT/2=6.14×10<sup>−21</sup> J</i>, <i>T≈296 K</i>.</p><p><b>(d)</b> The ideal law gives <i>P=(2.5×10<sup>25</sup>)(1.380649×10<sup>−23</sup>)(296)=1.02×10<sup>5</sup> Pa</i>, agreeing within rounded input precision.</p>",
+  "review": "<ul><li><b>(a), 3 points:</b> one point for identifying the appropriate physical principle or balance; one for a correct symbolic setup; one for the justified conclusion corresponding to \"Calculate pressure from kinetic theory.\"</li><li><b>(b), 3 points:</b> one point for the correct relation or substitution; one for transparent intermediate reasoning; one for the result and interpretation corresponding to \"Calculate mean translational kinetic energy.\"</li><li><b>(c), 3 points:</b> one point for the relevant comparison, calculation, or limit; one for consistent execution; one for the physical meaning corresponding to \"Infer temperature.\"</li><li><b>(d), 3 points:</b> one point for a valid limitation, design feature, or synthesis claim; one for explaining why it matters; one for a concrete check corresponding to \"Check pressure with <i>P=nkT</i> and comment on rounding.\"</li></ul><h4>Acceptable alternatives</h4><p>An algebraically equivalent derivation, a graph-based argument that preserves the same assumptions, or a correctly normalized probability treatment is acceptable. Opposite axis signs receive full credit when declared and used consistently. A numerical simulation or carefully described experiment may replace an analytic step when it clearly demonstrates the requested relation and includes a convergence, calibration, or limiting check.</p><h4>Common errors</h4><p>Common errors include substituting before defining symbols, mixing a component distribution with a magnitude distribution, reversing an energy or volume ratio, dropping a geometric or state-count factor, reporting a dimensional exponent, and treating an ensemble mean as the value of every member. Another frequent error is naming an ideal-model limitation without explaining its effect. A correction should point to the first invalid step, not merely replace the final number.</p>"
+ },
+ "FRQ-03": {
+  "page": 34,
+  "why": "<p><b>(a)</b> For <i>dW<sub>on</sub>=-P dV</i> and <i>dQ=0</i>, the first-law statement here is <i>dU=-P dV</i>.</p><p><b>(b)</b> Since <i>U=PV/(γ-1)</i>, differentiation and substitution give <i>dP/P+γ dV/V=0</i>.</p><p><b>(c)</b> Integrating yields <i>ln P+γln V=constant</i>, or <i>PV<sup>γ</sup>=constant</i>.</p><p><b>(d)</b> The derivation assumes a sequence of equilibrium states and uniform pressure. Shock, turbulence, viscosity, state-dependent <i>γ</i>, or heat exchange can invalidate the reversible path equation.</p>",
+  "review": "<ul><li><b>(a), 3 points:</b> one point for identifying the appropriate physical principle or balance; one for a correct symbolic setup; one for the justified conclusion corresponding to \"Write the differential energy balance with the work-on-gas convention.\"</li><li><b>(b), 3 points:</b> one point for the correct relation or substitution; one for transparent intermediate reasoning; one for the result and interpretation corresponding to \"Eliminate <i>U</i> and derive a differential relation for <i>P,V</i>.\"</li><li><b>(c), 3 points:</b> one point for the relevant comparison, calculation, or limit; one for consistent execution; one for the physical meaning corresponding to \"Integrate to obtain the adiabatic power law.\"</li><li><b>(d), 3 points:</b> one point for a valid limitation, design feature, or synthesis claim; one for explaining why it matters; one for a concrete check corresponding to \"Explain why a rapid irreversible compression may not follow the same simple path.\"</li></ul><h4>Acceptable alternatives</h4><p>An algebraically equivalent derivation, a graph-based argument that preserves the same assumptions, or a correctly normalized probability treatment is acceptable. Opposite axis signs receive full credit when declared and used consistently. A numerical simulation or carefully described experiment may replace an analytic step when it clearly demonstrates the requested relation and includes a convergence, calibration, or limiting check.</p><h4>Common errors</h4><p>Common errors include substituting before defining symbols, mixing a component distribution with a magnitude distribution, reversing an energy or volume ratio, dropping a geometric or state-count factor, reporting a dimensional exponent, and treating an ensemble mean as the value of every member. Another frequent error is naming an ideal-model limitation without explaining its effect. A correction should point to the first invalid step, not merely replace the final number.</p>"
+ },
+ "FRQ-04": {
+  "page": 35,
+  "why": "<p><b>(a)</b> With <i>γ-1=2/3</i>, <i>T<sub>2</sub>=300(2)<sup>2/3</sup>=476 K</i>.</p><p><b>(b)</b> For one mole, <i>U=3RT/2</i>, so <i>Δ U=(3R/2)(176)=2.19×10<sup>3</sup> J</i>.</p><p><b>(c)</b> Because <i>Q=0</i>, work on the gas equals <i>Δ U=2.19 kJ</i>.</p><p><b>(d)</b> Isothermal compression exports heat and keeps <i>T</i> fixed; its final pressure ratio is two rather than <i>2<sup>5/3</sup></i>, and its work is smaller for the same endpoints in volume.</p>",
+  "review": "<ul><li><b>(a), 3 points:</b> one point for identifying the appropriate physical principle or balance; one for a correct symbolic setup; one for the justified conclusion corresponding to \"Find the final temperature using <i>TV<sup>γ-1</sup>=constant</i>.\"</li><li><b>(b), 3 points:</b> one point for the correct relation or substitution; one for transparent intermediate reasoning; one for the result and interpretation corresponding to \"Find the change in internal energy.\"</li><li><b>(c), 3 points:</b> one point for the relevant comparison, calculation, or limit; one for consistent execution; one for the physical meaning corresponding to \"Find work done on the gas.\"</li><li><b>(d), 3 points:</b> one point for a valid limitation, design feature, or synthesis claim; one for explaining why it matters; one for a concrete check corresponding to \"Compare qualitatively with isothermal compression to the same volume.\"</li></ul><h4>Acceptable alternatives</h4><p>An algebraically equivalent derivation, a graph-based argument that preserves the same assumptions, or a correctly normalized probability treatment is acceptable. Opposite axis signs receive full credit when declared and used consistently. A numerical simulation or carefully described experiment may replace an analytic step when it clearly demonstrates the requested relation and includes a convergence, calibration, or limiting check.</p><h4>Common errors</h4><p>Common errors include substituting before defining symbols, mixing a component distribution with a magnitude distribution, reversing an energy or volume ratio, dropping a geometric or state-count factor, reporting a dimensional exponent, and treating an ensemble mean as the value of every member. Another frequent error is naming an ideal-model limitation without explaining its effect. A correction should point to the first invalid step, not merely replace the final number.</p>"
+ },
+ "FRQ-05": {
+  "page": 36,
+  "why": "<p><b>(a)</b> For each photon <b><i>p</i></b> <i>·</i> <b><i>v</i></b> <i>=pc=E</i>. Summing and applying the isotropic one-third factor gives <i>PV=U/3</i>.</p><p><b>(b)</b> Thus <i>γ-1=1/3</i> and <i>γ=4/3</i>.</p><p><b>(c)</b> Adiabatic behavior gives <i>P<sub>2</sub>/P<sub>1</sub>=(V<sub>1</sub>/V<sub>2</sub>)<sup>4/3</sup>=10<sup>4/3</sup>=21.5</i>.</p><p><b>(d)</b> The cavity uses an angularly isotropic distribution and <i>P=u/3</i>; a normal absorbed beam directs all momentum at the wall and gives <i>P=I/c</i>.</p>",
+  "review": "<ul><li><b>(a), 3 points:</b> one point for identifying the appropriate physical principle or balance; one for a correct symbolic setup; one for the justified conclusion corresponding to \"Use the general pressure formula to derive <i>PV=U/3</i>.\"</li><li><b>(b), 3 points:</b> one point for the correct relation or substitution; one for transparent intermediate reasoning; one for the result and interpretation corresponding to \"Find <i>γ</i> in <i>PV=(γ-1)U</i>.\"</li><li><b>(c), 3 points:</b> one point for the relevant comparison, calculation, or limit; one for consistent execution; one for the physical meaning corresponding to \"Find the pressure factor for compression to one tenth the volume.\"</li><li><b>(d), 3 points:</b> one point for a valid limitation, design feature, or synthesis claim; one for explaining why it matters; one for a concrete check corresponding to \"Contrast this cavity with a normally incident absorbed beam.\"</li></ul><h4>Acceptable alternatives</h4><p>An algebraically equivalent derivation, a graph-based argument that preserves the same assumptions, or a correctly normalized probability treatment is acceptable. Opposite axis signs receive full credit when declared and used consistently. A numerical simulation or carefully described experiment may replace an analytic step when it clearly demonstrates the requested relation and includes a convergence, calibration, or limiting check.</p><h4>Common errors</h4><p>Common errors include substituting before defining symbols, mixing a component distribution with a magnitude distribution, reversing an energy or volume ratio, dropping a geometric or state-count factor, reporting a dimensional exponent, and treating an ensemble mean as the value of every member. Another frequent error is naming an ideal-model limitation without explaining its effect. A correction should point to the first invalid step, not merely replace the final number.</p>"
+ },
+ "FRQ-06": {
+  "page": 37,
+  "why": "<p><b>(a)</b> Pressures add: <i>P=P<sub>g</sub>+P<sub>r</sub></i>, with <i>P<sub>g</sub>=2u<sub>g</sub>/3</i> for monatomic translational energy and <i>P<sub>r</sub>=u<sub>r</sub>/3</i>.</p><p><b>(b)</b> Equality requires <i>2u<sub>g</sub>/3=u<sub>r</sub>/3</i>, hence <i>u<sub>r</sub>=2u<sub>g</sub></i>.</p><p><b>(c)</b> Separate adiabatic laws give exponents <i>5/3</i> for monatomic gas and <i>4/3</i> for radiation, so material pressure rises faster with decreasing volume under those assumptions.</p><p><b>(d)</b> Matter and radiation exchange energy, opacity can trap or release photons, ionization changes degrees of freedom, and gravity makes conditions spatially nonuniform.</p>",
+  "review": "<ul><li><b>(a), 3 points:</b> one point for identifying the appropriate physical principle or balance; one for a correct symbolic setup; one for the justified conclusion corresponding to \"Write total pressure and each component in terms of suitable energy densities.\"</li><li><b>(b), 3 points:</b> one point for the correct relation or substitution; one for transparent intermediate reasoning; one for the result and interpretation corresponding to \"If <i>P<sub>g</sub>=P<sub>r</sub></i>, compare material and radiation energy densities.\"</li><li><b>(c), 3 points:</b> one point for the relevant comparison, calculation, or limit; one for consistent execution; one for the physical meaning corresponding to \"Predict which component grows faster under separate adiabatic compression.\"</li><li><b>(d), 3 points:</b> one point for a valid limitation, design feature, or synthesis claim; one for explaining why it matters; one for a concrete check corresponding to \"State two reasons the components may not compress independently in a real star.\"</li></ul><h4>Acceptable alternatives</h4><p>An algebraically equivalent derivation, a graph-based argument that preserves the same assumptions, or a correctly normalized probability treatment is acceptable. Opposite axis signs receive full credit when declared and used consistently. A numerical simulation or carefully described experiment may replace an analytic step when it clearly demonstrates the requested relation and includes a convergence, calibration, or limiting check.</p><h4>Common errors</h4><p>Common errors include substituting before defining symbols, mixing a component distribution with a magnitude distribution, reversing an energy or volume ratio, dropping a geometric or state-count factor, reporting a dimensional exponent, and treating an ensemble mean as the value of every member. Another frequent error is naming an ideal-model limitation without explaining its effect. A correction should point to the first invalid step, not merely replace the final number.</p>"
+ },
+ "FRQ-07": {
+  "page": 38,
+  "why": "<p><b>(a)</b> Both have <i>mean(K<sub>tr</sub>)=3kT/2</i>.</p><p><b>(b)</b> Since <i>v<sub>rms</sub> ∝ m<sup>−1/2</sup></i>, species 2 has one third the RMS speed of species 1.</p><p><b>(c)</b> Since <i>p<sub>rms</sub>=mv<sub>rms</sub>=√(3mkT)</i>, species 2 has three times the RMS momentum.</p><p><b>(d)</b> Elastic collisions randomize relative directions and exchange energy until no species has a systematic net transfer. Equal energy, rather than equal speed or momentum, is the stationary balance.</p>",
+  "review": "<ul><li><b>(a), 3 points:</b> one point for identifying the appropriate physical principle or balance; one for a correct symbolic setup; one for the justified conclusion corresponding to \"Compare their mean translational kinetic energies.\"</li><li><b>(b), 3 points:</b> one point for the correct relation or substitution; one for transparent intermediate reasoning; one for the result and interpretation corresponding to \"Compare RMS speeds.\"</li><li><b>(c), 3 points:</b> one point for the relevant comparison, calculation, or limit; one for consistent execution; one for the physical meaning corresponding to \"Compare RMS momentum magnitudes.\"</li><li><b>(d), 3 points:</b> one point for a valid limitation, design feature, or synthesis claim; one for explaining why it matters; one for a concrete check corresponding to \"Explain physically how collisions produce these relations.\"</li></ul><h4>Acceptable alternatives</h4><p>An algebraically equivalent derivation, a graph-based argument that preserves the same assumptions, or a correctly normalized probability treatment is acceptable. Opposite axis signs receive full credit when declared and used consistently. A numerical simulation or carefully described experiment may replace an analytic step when it clearly demonstrates the requested relation and includes a convergence, calibration, or limiting check.</p><h4>Common errors</h4><p>Common errors include substituting before defining symbols, mixing a component distribution with a magnitude distribution, reversing an energy or volume ratio, dropping a geometric or state-count factor, reporting a dimensional exponent, and treating an ensemble mean as the value of every member. Another frequent error is naming an ideal-model limitation without explaining its effect. A correction should point to the first invalid step, not merely replace the final number.</p>"
+ },
+ "FRQ-08": {
+  "page": 39,
+  "why": "<p><b>(a)</b> Repeated scattering erases a preferred orientation of relative velocity with respect to center-of-mass motion, so the mean cosine and dot product vanish.</p><p><b>(b)</b> Direct expansion gives</p><span data-pending=\"1-39A-39-17\"></span><p><b>(c)</b> With <i>mean(</i><b><i>v</i></b><i><sub>1</sub>·</i> <b><i>v</i></b><i><sub>2</sub>)=0</i>, the zero dot product yields <i>m<sub>1</sub>mean(v<sub>1</sub><sup>2</sup>)=m<sub>2</sub>mean(v<sub>2</sub><sup>2</sup>)</i>.</p><p><b>(d)</b> A beam, shear flow, shock, or externally driven correlated motion selects directions; the equilibrium angular-randomization assumption then fails.</p>",
+  "review": "<ul><li><b>(a), 3 points:</b> one point for identifying the appropriate physical principle or balance; one for a correct symbolic setup; one for the justified conclusion corresponding to \"Explain why equilibrium isotropy gives <i>mean(</i><b><i>w</i></b> <i>·</i> <b><i>V</i></b><i>)=0</i>.\"</li><li><b>(b), 3 points:</b> one point for the correct relation or substitution; one for transparent intermediate reasoning; one for the result and interpretation corresponding to \"Expand this dot product.\"</li><li><b>(c), 3 points:</b> one point for the relevant comparison, calculation, or limit; one for consistent execution; one for the physical meaning corresponding to \"State the additional uncorrelated-velocity condition and derive equal mean kinetic energies.\"</li><li><b>(d), 3 points:</b> one point for a valid limitation, design feature, or synthesis claim; one for explaining why it matters; one for a concrete check corresponding to \"Identify a case where directed flow would invalidate the reasoning.\"</li></ul><h4>Acceptable alternatives</h4><p>An algebraically equivalent derivation, a graph-based argument that preserves the same assumptions, or a correctly normalized probability treatment is acceptable. Opposite axis signs receive full credit when declared and used consistently. A numerical simulation or carefully described experiment may replace an analytic step when it clearly demonstrates the requested relation and includes a convergence, calibration, or limiting check.</p><h4>Common errors</h4><p>Common errors include substituting before defining symbols, mixing a component distribution with a magnitude distribution, reversing an energy or volume ratio, dropping a geometric or state-count factor, reporting a dimensional exponent, and treating an ensemble mean as the value of every member. Another frequent error is naming an ideal-model limitation without explaining its effect. A correction should point to the first invalid step, not merely replace the final number.</p>"
+ },
+ "FRQ-09": {
+  "page": 40,
+  "why": "<p><b>(a)</b> Equal pressures make the average momentum flux from both sides equal, so the partition has no systematic initial acceleration.</p><p><b>(b)</b> Impacts are discrete. Rare energetic kicks can make the object move and deliver energy to the other side, while reverse events occur at a different rate until balance.</p><p><b>(c)</b> At equilibrium both sides share the same temperature and hence the same <i>3kT/2</i> mean translational energy per molecule.</p><p><b>(d)</b> Monitor no long-term energy drift, a stationary partition fluctuation spectrum, and time-independent velocity distributions consistent with one inferred temperature.</p>",
+  "review": "<ul><li><b>(a), 3 points:</b> one point for identifying the appropriate physical principle or balance; one for a correct symbolic setup; one for the justified conclusion corresponding to \"Explain why the object can have zero mean force initially.\"</li><li><b>(b), 3 points:</b> one point for the correct relation or substitution; one for transparent intermediate reasoning; one for the result and interpretation corresponding to \"Explain how its fluctuations can still transfer energy.\"</li><li><b>(c), 3 points:</b> one point for the relevant comparison, calculation, or limit; one for consistent execution; one for the physical meaning corresponding to \"State the final equilibrium condition for mean translational energy.\"</li><li><b>(d), 3 points:</b> one point for a valid limitation, design feature, or synthesis claim; one for explaining why it matters; one for a concrete check corresponding to \"Propose an observable indicating that equilibration is complete.\"</li></ul><h4>Acceptable alternatives</h4><p>An algebraically equivalent derivation, a graph-based argument that preserves the same assumptions, or a correctly normalized probability treatment is acceptable. Opposite axis signs receive full credit when declared and used consistently. A numerical simulation or carefully described experiment may replace an analytic step when it clearly demonstrates the requested relation and includes a convergence, calibration, or limiting check.</p><h4>Common errors</h4><p>Common errors include substituting before defining symbols, mixing a component distribution with a magnitude distribution, reversing an energy or volume ratio, dropping a geometric or state-count factor, reporting a dimensional exponent, and treating an ensemble mean as the value of every member. Another frequent error is naming an ideal-model limitation without explaining its effect. A correction should point to the first invalid step, not merely replace the final number.</p>"
+ },
+ "FRQ-10": {
+  "page": 41,
+  "why": "<p><b>(a)</b> Using <i>N=PV/(kT)</i> gives <i>N=(1.50×10<sup>5</sup>)(2.00×10<sup>−3</sup>)/[(1.380649×10<sup>−23</sup>)(350)]=6.21×10<sup>22</sup></i>.</p><p><b>(b)</b> The molar route gives <i>n=PV/(RT)=0.103 mol</i>, and multiplying by <i>N<sub>A</sub></i> reproduces the count.</p><p><b>(c)</b> Nothing changes in the ideal model; count is fixed by the same state variables regardless of chemical identity.</p><p><b>(d)</b> Finite molecular volume, attractions, adsorption to walls, pressure calibration, temperature gradients, or leakage cause departures.</p>",
+  "review": "<ul><li><b>(a), 3 points:</b> one point for identifying the appropriate physical principle or balance; one for a correct symbolic setup; one for the justified conclusion corresponding to \"Find the molecule count.\"</li><li><b>(b), 3 points:</b> one point for the correct relation or substitution; one for transparent intermediate reasoning; one for the result and interpretation corresponding to \"Find amount in moles by a second route.\"</li><li><b>(c), 3 points:</b> one point for the relevant comparison, calculation, or limit; one for consistent execution; one for the physical meaning corresponding to \"If the gas is replaced by helium at unchanged <i>P,V,T</i>, what changes in count?\"</li><li><b>(d), 3 points:</b> one point for a valid limitation, design feature, or synthesis claim; one for explaining why it matters; one for a concrete check corresponding to \"List two reasons a real measurement might depart from the ideal value.\"</li></ul><h4>Acceptable alternatives</h4><p>An algebraically equivalent derivation, a graph-based argument that preserves the same assumptions, or a correctly normalized probability treatment is acceptable. Opposite axis signs receive full credit when declared and used consistently. A numerical simulation or carefully described experiment may replace an analytic step when it clearly demonstrates the requested relation and includes a convergence, calibration, or limiting check.</p><h4>Common errors</h4><p>Common errors include substituting before defining symbols, mixing a component distribution with a magnitude distribution, reversing an energy or volume ratio, dropping a geometric or state-count factor, reporting a dimensional exponent, and treating an ensemble mean as the value of every member. Another frequent error is naming an ideal-model limitation without explaining its effect. A correction should point to the first invalid step, not merely replace the final number.</p>"
+ },
+ "FRQ-11": {
+  "page": 41,
+  "why": "<p><b>(a)</b> At one temperature, <i>v<sub>rms,Ne</sub>/v<sub>rms,Xe</sub>=√(M<sub>Xe</sub>/M<sub>Ne</sub>)</i>.</p><p><b>(b)</b> The numerical ratio is <i>√(131.3/20.2)=2.55</i>.</p><p><b>(c)</b> Equilibrium molecules have a Maxwell distribution; RMS is one moment, while the detector's measured arrival distribution can be additionally flux weighted.</p><p><b>(d)</b> Aperture selection, collisions, detector timing, and unequal temperatures are systematics. Calibrate timing with a known beam and alternate gases in the same geometry.</p>",
+  "review": "<ul><li><b>(a), 3 points:</b> one point for identifying the appropriate physical principle or balance; one for a correct symbolic setup; one for the justified conclusion corresponding to \"Derive the expected RMS-speed ratio in terms of molar masses.\"</li><li><b>(b), 3 points:</b> one point for the correct relation or substitution; one for transparent intermediate reasoning; one for the result and interpretation corresponding to \"Evaluate it for <i>M<sub>Ne</sub>=20.2</i> and <i>M<sub>Xe</sub>=131.3 g mol<sup>−1</sup></i>.\"</li><li><b>(c), 3 points:</b> one point for the relevant comparison, calculation, or limit; one for consistent execution; one for the physical meaning corresponding to \"Explain why a time-of-flight detector samples a distribution rather than one speed.\"</li><li><b>(d), 3 points:</b> one point for a valid limitation, design feature, or synthesis claim; one for explaining why it matters; one for a concrete check corresponding to \"Describe two systematic effects and a control.\"</li></ul><h4>Acceptable alternatives</h4><p>An algebraically equivalent derivation, a graph-based argument that preserves the same assumptions, or a correctly normalized probability treatment is acceptable. Opposite axis signs receive full credit when declared and used consistently. A numerical simulation or carefully described experiment may replace an analytic step when it clearly demonstrates the requested relation and includes a convergence, calibration, or limiting check.</p><h4>Common errors</h4><p>Common errors include substituting before defining symbols, mixing a component distribution with a magnitude distribution, reversing an energy or volume ratio, dropping a geometric or state-count factor, reporting a dimensional exponent, and treating an ensemble mean as the value of every member. Another frequent error is naming an ideal-model limitation without explaining its effect. A correction should point to the first invalid step, not merely replace the final number.</p>"
+ },
+ "FRQ-12": {
+  "page": 42,
+  "why": "<p><b>(a)</b> Use <i>P<sub>i</sub>=N<sub>i</sub>kT/V</i>: helium contributes <i>4.14×10<sup>4</sup> Pa</i>, nitrogen <i>8.28×10<sup>4</sup> Pa</i>.</p><p><b>(b)</b> Total pressure is <i>1.24×10<sup>5</sup> Pa</i>.</p><p><b>(c)</b> Each molecule has the same <i>3kT/2</i> mean translational energy, but helium's lower mass gives a larger RMS speed.</p><p><b>(d)</b> At high density, strong cross-interactions, chemical reaction, condensation, or significant nonideal wall effects make simple independent partial pressures inaccurate.</p>",
+  "review": "<ul><li><b>(a), 3 points:</b> one point for identifying the appropriate physical principle or balance; one for a correct symbolic setup; one for the justified conclusion corresponding to \"Find each partial pressure.\"</li><li><b>(b), 3 points:</b> one point for the correct relation or substitution; one for transparent intermediate reasoning; one for the result and interpretation corresponding to \"Find total pressure.\"</li><li><b>(c), 3 points:</b> one point for the relevant comparison, calculation, or limit; one for consistent execution; one for the physical meaning corresponding to \"Compare mean translational energies and RMS speeds qualitatively.\"</li><li><b>(d), 3 points:</b> one point for a valid limitation, design feature, or synthesis claim; one for explaining why it matters; one for a concrete check corresponding to \"State when Dalton addition would fail.\"</li></ul><h4>Acceptable alternatives</h4><p>An algebraically equivalent derivation, a graph-based argument that preserves the same assumptions, or a correctly normalized probability treatment is acceptable. Opposite axis signs receive full credit when declared and used consistently. A numerical simulation or carefully described experiment may replace an analytic step when it clearly demonstrates the requested relation and includes a convergence, calibration, or limiting check.</p><h4>Common errors</h4><p>Common errors include substituting before defining symbols, mixing a component distribution with a magnitude distribution, reversing an energy or volume ratio, dropping a geometric or state-count factor, reporting a dimensional exponent, and treating an ensemble mean as the value of every member. Another frequent error is naming an ideal-model limitation without explaining its effect. A correction should point to the first invalid step, not merely replace the final number.</p>"
+ },
+ "FRQ-13": {
+  "page": 43,
+  "why": "<p><b>(a)</b> Isothermal ideal-gas behavior gives <i>P<sub>2</sub>/P<sub>1</sub>=V<sub>1</sub>/V<sub>2</sub>=3</i>.</p><p><b>(b)</b> The adiabatic ratio is <i>3<sup>5/3</sup>=6.24</i>.</p><p><b>(c)</b> Isothermal temperature is unchanged; adiabatic temperature rises by <i>3<sup>2/3</sup>=2.08</i>.</p><p><b>(d)</b> Both curves rise on compression, with the adiabatic curve steeper and above the isotherm. The magnitude of <i>∫ P dV</i> is boundary work, with sign set by convention.</p>",
+  "review": "<ul><li><b>(a), 3 points:</b> one point for identifying the appropriate physical principle or balance; one for a correct symbolic setup; one for the justified conclusion corresponding to \"Find the isothermal pressure ratio.\"</li><li><b>(b), 3 points:</b> one point for the correct relation or substitution; one for transparent intermediate reasoning; one for the result and interpretation corresponding to \"Find the monatomic adiabatic pressure ratio.\"</li><li><b>(c), 3 points:</b> one point for the relevant comparison, calculation, or limit; one for consistent execution; one for the physical meaning corresponding to \"Compare final temperatures.\"</li><li><b>(d), 3 points:</b> one point for a valid limitation, design feature, or synthesis claim; one for explaining why it matters; one for a concrete check corresponding to \"Sketch both paths qualitatively on a <i>P-V</i> plane and explain the area meaning.\"</li></ul><h4>Acceptable alternatives</h4><p>An algebraically equivalent derivation, a graph-based argument that preserves the same assumptions, or a correctly normalized probability treatment is acceptable. Opposite axis signs receive full credit when declared and used consistently. A numerical simulation or carefully described experiment may replace an analytic step when it clearly demonstrates the requested relation and includes a convergence, calibration, or limiting check.</p><h4>Common errors</h4><p>Common errors include substituting before defining symbols, mixing a component distribution with a magnitude distribution, reversing an energy or volume ratio, dropping a geometric or state-count factor, reporting a dimensional exponent, and treating an ensemble mean as the value of every member. Another frequent error is naming an ideal-model limitation without explaining its effect. A correction should point to the first invalid step, not merely replace the final number.</p>"
+ },
+ "FRQ-14": {
+  "page": 44,
+  "why": "<p><b>(a)</b> Elastic reversal transfers <i>2p<sub>x</sub></i>; immediate stopping transfers <i>p<sub>x</sub></i> for a normally incident molecule.</p><p><b>(b)</b> Thermal re-emission carries outgoing momentum drawn from the wall's temperature distribution, so net pressure requires both incident and outgoing fluxes.</p><p><b>(c)</b> A molecule reflecting from a moving wall can gain or lose kinetic energy depending on wall velocity at impact; this enables thermal exchange through piston jitter.</p><p><b>(d)</b> The simplest derivation assumes stationary, smooth, perfectly elastic walls and an isotropic equilibrium gas with negligible residence time.</p>",
+  "review": "<ul><li><b>(a), 3 points:</b> one point for identifying the appropriate physical principle or balance; one for a correct symbolic setup; one for the justified conclusion corresponding to \"Compare immediate normal impulse for elastic reflection and stopping.\"</li><li><b>(b), 3 points:</b> one point for the correct relation or substitution; one for transparent intermediate reasoning; one for the result and interpretation corresponding to \"Explain how later re-emission affects long-time momentum balance.\"</li><li><b>(c), 3 points:</b> one point for the relevant comparison, calculation, or limit; one for consistent execution; one for the physical meaning corresponding to \"Predict how a moving wall changes molecular energy.\"</li><li><b>(d), 3 points:</b> one point for a valid limitation, design feature, or synthesis claim; one for explaining why it matters; one for a concrete check corresponding to \"Identify what the ideal piston derivation assumes.\"</li></ul><h4>Acceptable alternatives</h4><p>An algebraically equivalent derivation, a graph-based argument that preserves the same assumptions, or a correctly normalized probability treatment is acceptable. Opposite axis signs receive full credit when declared and used consistently. A numerical simulation or carefully described experiment may replace an analytic step when it clearly demonstrates the requested relation and includes a convergence, calibration, or limiting check.</p><h4>Common errors</h4><p>Common errors include substituting before defining symbols, mixing a component distribution with a magnitude distribution, reversing an energy or volume ratio, dropping a geometric or state-count factor, reporting a dimensional exponent, and treating an ensemble mean as the value of every member. Another frequent error is naming an ideal-model limitation without explaining its effect. A correction should point to the first invalid step, not merely replace the final number.</p>"
+ },
+ "FRQ-15": {
+  "page": 45,
+  "why": "<p><b>(a)</b> Poisson-like relative fluctuations scale as <i>1/√(N<sub>c</sub>)</i>.</p><p><b>(b)</b> If collision count grows with time, one hundred times longer gives ten times smaller fractional fluctuations.</p><p><b>(c)</b> Mean impulse rate is proportional to <i>N<sub>c</sub></i>, while the standard deviation grows only as <i>√(N<sub>c</sub>)</i>; their ratio therefore stabilizes.</p><p><b>(d)</b> Collective flow, sound waves, repeated correlated rebounds, clustering, or detector dead time can make impacts nonindependent.</p>",
+  "review": "<ul><li><b>(a), 3 points:</b> one point for identifying the appropriate physical principle or balance; one for a correct symbolic setup; one for the justified conclusion corresponding to \"State the expected scaling of fractional counting fluctuations.\"</li><li><b>(b), 3 points:</b> one point for the correct relation or substitution; one for transparent intermediate reasoning; one for the result and interpretation corresponding to \"Predict the effect of increasing averaging time by a factor of one hundred.\"</li><li><b>(c), 3 points:</b> one point for the relevant comparison, calculation, or limit; one for consistent execution; one for the physical meaning corresponding to \"Explain why mean pressure remains finite as fluctuations shrink.\"</li><li><b>(d), 3 points:</b> one point for a valid limitation, design feature, or synthesis claim; one for explaining why it matters; one for a concrete check corresponding to \"Describe one correlation that would invalidate the simple estimate.\"</li></ul><h4>Acceptable alternatives</h4><p>An algebraically equivalent derivation, a graph-based argument that preserves the same assumptions, or a correctly normalized probability treatment is acceptable. Opposite axis signs receive full credit when declared and used consistently. A numerical simulation or carefully described experiment may replace an analytic step when it clearly demonstrates the requested relation and includes a convergence, calibration, or limiting check.</p><h4>Common errors</h4><p>Common errors include substituting before defining symbols, mixing a component distribution with a magnitude distribution, reversing an energy or volume ratio, dropping a geometric or state-count factor, reporting a dimensional exponent, and treating an ensemble mean as the value of every member. Another frequent error is naming an ideal-model limitation without explaining its effect. A correction should point to the first invalid step, not merely replace the final number.</p>"
+ },
+ "FRQ-16": {
+  "page": 46,
+  "why": "<p><b>(a)</b> Write <i>PV=N<sub>molecules</sub>kT</i> and <i>PV=n<sub>mol</sub>RT</i>.</p><p><b>(b)</b> Since <i>N<sub>molecules</sub>=n<sub>mol</sub>N<sub>A</sub></i> and <i>R=N<sub>A</sub>k</i>, the right sides are equal.</p><p><b>(c)</b> Boltzmann's constant has joules per kelvin; <i>R</i> has joules per mole-kelvin. Multiplying either by the wrong count leaves an uncanceled mole unit or enormous numerical error.</p><p><b>(d)</b> Define symbols once, reserve uppercase <i>N</i> for entity count and lowercase <i>n<sub>mol</sub></i> for amount, and always attach units to constants.</p>",
+  "review": "<ul><li><b>(a), 3 points:</b> one point for identifying the appropriate physical principle or balance; one for a correct symbolic setup; one for the justified conclusion corresponding to \"Write unambiguous molecular and molar equations.\"</li><li><b>(b), 3 points:</b> one point for the correct relation or substitution; one for transparent intermediate reasoning; one for the result and interpretation corresponding to \"Show their equivalence.\"</li><li><b>(c), 3 points:</b> one point for the relevant comparison, calculation, or limit; one for consistent execution; one for the physical meaning corresponding to \"Use dimensions to detect the mix-up.\"</li><li><b>(d), 3 points:</b> one point for a valid limitation, design feature, or synthesis claim; one for explaining why it matters; one for a concrete check corresponding to \"Recommend a notation policy for a laboratory report.\"</li></ul><h4>Acceptable alternatives</h4><p>An algebraically equivalent derivation, a graph-based argument that preserves the same assumptions, or a correctly normalized probability treatment is acceptable. Opposite axis signs receive full credit when declared and used consistently. A numerical simulation or carefully described experiment may replace an analytic step when it clearly demonstrates the requested relation and includes a convergence, calibration, or limiting check.</p><h4>Common errors</h4><p>Common errors include substituting before defining symbols, mixing a component distribution with a magnitude distribution, reversing an energy or volume ratio, dropping a geometric or state-count factor, reporting a dimensional exponent, and treating an ensemble mean as the value of every member. Another frequent error is naming an ideal-model limitation without explaining its effect. A correction should point to the first invalid step, not merely replace the final number.</p>"
+ },
+ "FRQ-17": {
+  "page": 47,
+  "why": "<p><b>(a)</b> The compressibility factor <i>Z=0.75</i> is below the ideal value one, so measured pressure is lower than ideal at the same <i>N,V,T</i>.</p><p><b>(b)</b> Attractions reduce wall momentum flux because molecules pull one another inward and spend time in correlated configurations.</p><p><b>(c)</b> Finite molecular size reduces available volume and can raise pressure at sufficiently high density.</p><p><b>(d)</b> Measure <i>Z</i> over a grid of density and temperature, especially above and below the attraction scale, and fit a controlled real-gas equation rather than one point.</p>",
+  "review": "<ul><li><b>(a), 3 points:</b> one point for identifying the appropriate physical principle or balance; one for a correct symbolic setup; one for the justified conclusion corresponding to \"Interpret the dimensionless ratio relative to ideal behavior.\"</li><li><b>(b), 3 points:</b> one point for the correct relation or substitution; one for transparent intermediate reasoning; one for the result and interpretation corresponding to \"Give one attractive-interaction explanation.\"</li><li><b>(c), 3 points:</b> one point for the relevant comparison, calculation, or limit; one for consistent execution; one for the physical meaning corresponding to \"Give one excluded-volume effect that can push in the opposite direction.\"</li><li><b>(d), 3 points:</b> one point for a valid limitation, design feature, or synthesis claim; one for explaining why it matters; one for a concrete check corresponding to \"Propose measurements that separate the two effects.\"</li></ul><h4>Acceptable alternatives</h4><p>An algebraically equivalent derivation, a graph-based argument that preserves the same assumptions, or a correctly normalized probability treatment is acceptable. Opposite axis signs receive full credit when declared and used consistently. A numerical simulation or carefully described experiment may replace an analytic step when it clearly demonstrates the requested relation and includes a convergence, calibration, or limiting check.</p><h4>Common errors</h4><p>Common errors include substituting before defining symbols, mixing a component distribution with a magnitude distribution, reversing an energy or volume ratio, dropping a geometric or state-count factor, reporting a dimensional exponent, and treating an ensemble mean as the value of every member. Another frequent error is naming an ideal-model limitation without explaining its effect. A correction should point to the first invalid step, not merely replace the final number.</p>"
+ },
+ "FRQ-18": {
+  "page": 48,
+  "why": "<p><b>(a)</b> Both have <i>P=NkT/V</i> in the ideal regime, so pressures are equal.</p><p><b>(b)</b> Each whole molecule carries mean center-of-mass translational energy <i>3kT/2</i>.</p><p><b>(c)</b> The diatomic gas stores additional rotational energy and therefore has greater internal energy at the same temperature if those modes are active.</p><p><b>(d)</b> Calorimetry measures energy required per temperature change and exposes internal degrees; pressure at fixed state variables reflects only translational momentum flux.</p>",
+  "review": "<ul><li><b>(a), 3 points:</b> one point for identifying the appropriate physical principle or balance; one for a correct symbolic setup; one for the justified conclusion corresponding to \"Compare pressures.\"</li><li><b>(b), 3 points:</b> one point for the correct relation or substitution; one for transparent intermediate reasoning; one for the result and interpretation corresponding to \"Compare translational center-of-mass energies.\"</li><li><b>(c), 3 points:</b> one point for the relevant comparison, calculation, or limit; one for consistent execution; one for the physical meaning corresponding to \"Compare total internal energies qualitatively.\"</li><li><b>(d), 3 points:</b> one point for a valid limitation, design feature, or synthesis claim; one for explaining why it matters; one for a concrete check corresponding to \"Explain what calorimetry would reveal that a pressure measurement alone does not.\"</li></ul><h4>Acceptable alternatives</h4><p>An algebraically equivalent derivation, a graph-based argument that preserves the same assumptions, or a correctly normalized probability treatment is acceptable. Opposite axis signs receive full credit when declared and used consistently. A numerical simulation or carefully described experiment may replace an analytic step when it clearly demonstrates the requested relation and includes a convergence, calibration, or limiting check.</p><h4>Common errors</h4><p>Common errors include substituting before defining symbols, mixing a component distribution with a magnitude distribution, reversing an energy or volume ratio, dropping a geometric or state-count factor, reporting a dimensional exponent, and treating an ensemble mean as the value of every member. Another frequent error is naming an ideal-model limitation without explaining its effect. A correction should point to the first invalid step, not merely replace the final number.</p>"
+ },
+ "FRQ-19": {
+  "page": 49,
+  "why": "<p><b>(a)</b> The isotropic cavity gives <i>P=u/3</i>.</p><p><b>(b)</b> For a unidirectional vacuum beam, <i>I=uc</i>; absorption gives <i>P=I/c=u</i>.</p><p><b>(c)</b> Perfect normal reflection reverses momentum, giving <i>P=2I/c=2u</i>.</p><p><b>(d)</b> Pressure is a tensorial momentum-flux effect. Isotropic, incident, transmitted, absorbed, and reflected fields carry different normal momentum balances despite equal scalar energy density.</p>",
+  "review": "<ul><li><b>(a), 3 points:</b> one point for identifying the appropriate physical principle or balance; one for a correct symbolic setup; one for the justified conclusion corresponding to \"Find cavity pressure.\"</li><li><b>(b), 3 points:</b> one point for the correct relation or substitution; one for transparent intermediate reasoning; one for the result and interpretation corresponding to \"Relate beam intensity to energy density and find absorbed pressure.\"</li><li><b>(c), 3 points:</b> one point for the relevant comparison, calculation, or limit; one for consistent execution; one for the physical meaning corresponding to \"Find reflected-beam pressure.\"</li><li><b>(d), 3 points:</b> one point for a valid limitation, design feature, or synthesis claim; one for explaining why it matters; one for a concrete check corresponding to \"Explain why energy density alone is insufficient without angular and boundary information.\"</li></ul><h4>Acceptable alternatives</h4><p>An algebraically equivalent derivation, a graph-based argument that preserves the same assumptions, or a correctly normalized probability treatment is acceptable. Opposite axis signs receive full credit when declared and used consistently. A numerical simulation or carefully described experiment may replace an analytic step when it clearly demonstrates the requested relation and includes a convergence, calibration, or limiting check.</p><h4>Common errors</h4><p>Common errors include substituting before defining symbols, mixing a component distribution with a magnitude distribution, reversing an energy or volume ratio, dropping a geometric or state-count factor, reporting a dimensional exponent, and treating an ensemble mean as the value of every member. Another frequent error is naming an ideal-model limitation without explaining its effect. A correction should point to the first invalid step, not merely replace the final number.</p>"
+ },
+ "FRQ-20": {
+  "page": 50,
+  "why": "<p><b>(a)</b> Wall collisions give <i>P=nmmean(v<sub>x</sub><sup>2</sup>)</i>.</p><p><b>(b)</b> Equipartition gives <i>mmean(v<sub>x</sub><sup>2</sup>)/2=kT/2</i>, hence <i>mmean(v<sub>x</sub><sup>2</sup>)=kT</i>.</p><p><b>(c)</b> Therefore <i>P=(N/V)kT</i>, or <i>PV=NkT</i>.</p><p><b>(d)</b> Units are energy per volume, equal to pascals. At fixed <i>N,V</i>, pressure tends to zero as classical <i>T→0</i>; at fixed <i>T,V</i>, doubling particle count doubles pressure.</p>",
+  "review": "<ul><li><b>(a), 3 points:</b> wall-flux principle; correct component formula; interpretation.</li><li><b>(b), 3 points:</b> equipartition relation; substitution; component-energy result.</li><li><b>(c), 3 points:</b> number-density substitution; ideal-gas equation; physical meaning.</li><li><b>(d), 3 points:</b> units; classical low-temperature limit; particle-number limit.</li></ul><h4>Acceptable alternatives</h4><p>Equivalent algebra, a graph preserving the assumptions, or a normalized statistical derivation earns credit. A simulation may replace an analytic step if it demonstrates the relation and includes a convergence or limiting check.</p><h4>Common errors</h4><p>Common errors include confusing a velocity component with speed, reversing a density ratio, dropping the wall-flux factor, or treating an ensemble mean as every molecule's value. Correct the first invalid step. For transfer, change one assumption and name the altered equation, surviving trend, and new measurement.</p>"
+ }
+});

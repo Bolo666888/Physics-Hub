@@ -1,0 +1,674 @@
+Feynman.add('2-27', 'practice', {
+ "questions": [
+  {
+   "id": "MCQ-01",
+   "page": 6,
+   "prompt": "<p>What distinguishes local conservation from global constancy?</p>",
+   "choices": [
+    "Local conservation requires density change to be connected to boundary flux.",
+    "Local conservation forbids any density change.",
+    "Global constancy always supplies a current.",
+    "Local conservation applies only to the whole universe."
+   ]
+  },
+  {
+   "id": "MCQ-02",
+   "page": 6,
+   "prompt": "<p>Which equation expresses local charge conservation?</p>",
+   "choices": [
+    "<i>∂<sub>t</sub>ρ+</i> ∇ <i>·</i> <b><i>J</i></b> <i>=0</i>",
+    "<i>ρ+</i> <b><i>J</i></b> <i>=0</i>",
+    "∇ <i>·</i> <b><i>J</i></b> <i>=ρ</i>",
+    "<i>∂<sub>t</sub>ρ=</i> ∇ <i>×</i> <b><i>J</i></b>"
+   ]
+  },
+  {
+   "id": "MCQ-03",
+   "page": 6,
+   "prompt": "<p>With outward normal, what does positive <i>∮</i> <b><i>J</i></b> <i>·</i> <b><i>n</i></b> <i>̂ da</i> mean?</p>",
+   "choices": [
+    "Net charge is leaving the volume.",
+    "Enclosed charge must increase.",
+    "Charge is necessarily created inside.",
+    "The current vanishes."
+   ]
+  },
+  {
+   "id": "MCQ-04",
+   "page": 6,
+   "prompt": "<p>Why is distant simultaneous disappearance and appearance troublesome in relativity?</p>",
+   "choices": [
+    "Charge has no units.",
+    "Lorentz transformations forbid all distant events.",
+    "Distant simultaneity depends on inertial frame.",
+    "Every observer agrees on simultaneity."
+   ]
+  },
+  {
+   "id": "MCQ-05",
+   "page": 7,
+   "prompt": "<p>What mathematical tool converts surface flux to a volume term?</p>",
+   "choices": [
+    "The quadratic formula.",
+    "The chain rule.",
+    "The divergence theorem.",
+    "Stokes's theorem for a line integral only."
+   ]
+  },
+  {
+   "id": "MCQ-06",
+   "page": 7,
+   "prompt": "<p>When can an arbitrary-volume integral balance imply a pointwise equation?</p>",
+   "choices": [
+    "Whenever one chosen surface gives zero flux.",
+    "Only when the volume is the entire universe.",
+    "When it holds for every sufficiently small volume and fields are regular enough.",
+    "Only for constant densities."
+   ]
+  },
+  {
+   "id": "MCQ-07",
+   "page": 7,
+   "prompt": "<p>What changes for a moving control volume?</p>",
+   "choices": [
+    "Every flux becomes zero.",
+    "Boundary motion adds a transport term.",
+    "Conservation becomes invalid.",
+    "The outward normal ceases to exist."
+   ]
+  },
+  {
+   "id": "MCQ-08",
+   "page": 7,
+   "prompt": "<p>Why does momentum flux require a tensor?</p>",
+   "choices": [
+    "Tensors are needed only for gravity.",
+    "Momentum has no direction.",
+    "Flux is always a scalar.",
+    "Each of three momentum components can cross in three spatial directions."
+   ]
+  },
+  {
+   "id": "MCQ-09",
+   "page": 7,
+   "prompt": "<p>What is the first step in a control-volume conservation problem?</p>",
+   "choices": [
+    "Assume steady state.",
+    "Set every divergence to zero.",
+    "Ignore matter crossing the surface.",
+    "Declare the subsystem and orient the complete boundary."
+   ]
+  },
+  {
+   "id": "MCQ-10",
+   "page": 8,
+   "prompt": "<p>What is the covariant charge-continuity form?</p>",
+   "choices": [
+    "<i>∂<sup>μ</sup>=J<sup>μ</sup></i>",
+    "<i>∂<sub>μ</sub> J<sup>μ</sup>=0</i>",
+    "<i>J<sup>μ</sup>=0</i>",
+    "<i>J<sub>μ</sub> J<sup>μ</sup>=0</i> always"
+   ]
+  },
+  {
+   "id": "MCQ-11",
+   "page": 8,
+   "prompt": "<p>What is the power delivered by electromagnetic force to one particle?</p>",
+   "choices": [
+    "<i>q</i> <b><i>E</i></b> <i>·</i> <b><i>v</i></b>",
+    "<i>q</i> <b><i>B</i></b> <i>·</i> <b><i>v</i></b>",
+    "<i>qEc</i> regardless of motion",
+    "<i>q|</i> <b><i>E</i></b> <i>×</i> <b><i>v</i></b> <i>|</i>"
+   ]
+  },
+  {
+   "id": "MCQ-12",
+   "page": 8,
+   "prompt": "<p>What is field-to-matter power per volume?</p>",
+   "choices": [
+    "<b><i>J</i></b> <i>×</i> <b><i>E</i></b>",
+    "∇ <i>·</i> <b><i>E</i></b>",
+    "<b><i>J</i></b> <i>·</i> <b><i>E</i></b>",
+    "<i>ρ</i> <b><i>B</i></b>"
+   ]
+  },
+  {
+   "id": "MCQ-13",
+   "page": 8,
+   "prompt": "<p>If <b><i>J</i></b> <i>·</i> <b><i>E</i></b> <i>&gt;0</i>, who gains energy?</p>",
+   "choices": [
+    "Only the magnetic field gains energy.",
+    "No subsystem gains energy.",
+    "The field necessarily gains energy.",
+    "Matter gains energy from the field."
+   ]
+  },
+  {
+   "id": "MCQ-14",
+   "page": 8,
+   "prompt": "<p>Which local field-energy balance is correct?</p>",
+   "choices": [
+    "<i>u+</i> <b><i>S</i></b> <i>=</i> <b><i>J</i></b>",
+    "<i>∂<sub>t</sub>u+</i> ∇ <i>·</i> <b><i>S</i></b> <i>=-</i> <b><i>J</i></b> <i>·</i> <b><i>E</i></b>",
+    "<i>∂<sub>t</sub>u=0</i> in all fields",
+    "<i>∂<sub>t</sub>u-</i> ∇ <i>·</i> <b><i>S</i></b> <i>=</i> <b><i>J</i></b> <i>·</i> <b><i>E</i></b>"
+   ]
+  },
+  {
+   "id": "MCQ-15",
+   "page": 9,
+   "prompt": "<p>In a steady resistor volume, what supplies positive Joule heating?</p>",
+   "choices": [
+    "Net inward Poynting flux.",
+    "Net outward Poynting flux.",
+    "Magnetic work on stationary charges.",
+    "Field energy grows forever."
+   ]
+  },
+  {
+   "id": "MCQ-16",
+   "page": 9,
+   "prompt": "<p>What does <b><i>J</i></b> <i>·</i> <b><i>E</i></b> <i>&lt;0</i> indicate?</p>",
+   "choices": [
+    "Energy conservation fails.",
+    "Matter is supplying energy to the electromagnetic field.",
+    "Magnetic monopoles are present.",
+    "The current must vanish."
+   ]
+  },
+  {
+   "id": "MCQ-17",
+   "page": 9,
+   "prompt": "<p>What extra flux belongs in a matter-plus-field energy balance if particles cross the boundary?</p>",
+   "choices": [
+    "Only charge flux, regardless of energy.",
+    "No boundary term.",
+    "Energy carried by the particles.",
+    "A gauge function alone."
+   ]
+  },
+  {
+   "id": "MCQ-18",
+   "page": 9,
+   "prompt": "<p>What is the role of the local energy equation before <i>u</i> and <b><i>S</i></b> are identified?</p>",
+   "choices": [
+    "It determines all boundary conditions.",
+    "It states the balance form the field expressions must satisfy.",
+    "It uniquely proves one microscopic location of energy.",
+    "It eliminates matter exchange."
+   ]
+  },
+  {
+   "id": "MCQ-19",
+   "page": 9,
+   "prompt": "<p>Which law begins the Poynting derivation by expressing current?</p>",
+   "choices": [
+    "Faraday's law alone.",
+    "Gauss's magnetic law.",
+    "Ampere-Maxwell law.",
+    "Coulomb's force law."
+   ]
+  },
+  {
+   "id": "MCQ-20",
+   "page": 10,
+   "prompt": "<p>What vector identity is central to Poynting's theorem?</p>",
+   "choices": [
+    "∇ <i>·(</i> <b><i>E</i></b> <i>×</i> <b><i>B</i></b> <i>)=</i> <b><i>E</i></b> <i>·</i> <b><i>B</i></b>",
+    "<b><i>E</i></b> <i>×</i> <b><i>B</i></b> <i>=</i> ∇ <i>E</i>",
+    "∇ <i>·(</i> <b><i>E</i></b> <i>×</i> <b><i>B</i></b> <i>)=</i> <b><i>B</i></b> <i>·</i> ∇ <i>×</i> <b><i>E</i></b> <i>-</i> <b><i>E</i></b> <i>·</i> ∇ <i>×</i> <b><i>B</i></b>",
+    "∇ <i>×(</i> <b><i>E</i></b> <i>×</i> <b><i>B</i></b> <i>)=0</i> always"
+   ]
+  },
+  {
+   "id": "MCQ-21",
+   "page": 10,
+   "prompt": "<p>Which law converts the remaining magnetic curl term into a time derivative?</p>",
+   "choices": [
+    "Ohm's law.",
+    "The Lorenz gauge condition.",
+    "Gauss's electric law.",
+    "Faraday's law."
+   ]
+  },
+  {
+   "id": "MCQ-22",
+   "page": 10,
+   "prompt": "<p>What is the standard vacuum field energy density?</p>",
+   "choices": [
+    "<i>u=</i> <b><i>E</i></b> <i>×</i> <b><i>B</i></b>",
+    "<i>u=ε<sub>0</sub>E+B/μ<sub>0</sub></i>",
+    "<i>u=ε<sub>0</sub>E<sup>2</sup>/2+B<sup>2</sup>/(2μ<sub>0</sub>)</i>",
+    "<i>u=ε<sub>0</sub>E<sup>2</sup>/2-B<sup>2</sup>/(2μ<sub>0</sub>)</i>"
+   ]
+  },
+  {
+   "id": "MCQ-23",
+   "page": 10,
+   "prompt": "<p>What is Poynting vector in vacuum?</p>",
+   "choices": [
+    "<b><i>S</i></b> <i>=</i> <b><i>E</i></b> <i>·</i> <b><i>B</i></b>",
+    "<b><i>S</i></b> <i>=ε<sub>0</sub>(E<sup>2</sup>+B<sup>2</sup>)</i>",
+    "<b><i>S</i></b> <i>=</i> <b><i>B</i></b> <i>×</i> <b><i>E</i></b>",
+    "<b><i>S</i></b> <i>=</i> <b><i>E</i></b> <i>×</i> <b><i>B</i></b> <i>/μ<sub>0</sub></i>"
+   ]
+  },
+  {
+   "id": "MCQ-24",
+   "page": 10,
+   "prompt": "<p>If nonzero <b><i>E</i></b> and <b><i>B</i></b> are parallel, what is true?</p>",
+   "choices": [
+    "Flux is maximal.",
+    "Only magnetic density is allowed.",
+    "Both density and flux vanish.",
+    "Energy density is positive but Poynting vector is zero."
+   ]
+  },
+  {
+   "id": "MCQ-25",
+   "page": 11,
+   "prompt": "<p>What are the SI units of Poynting vector?</p>",
+   "choices": [
+    "Watts per square metre.",
+    "Joules per cubic metre.",
+    "Amperes per metre.",
+    "Newtons per coulomb."
+   ]
+  },
+  {
+   "id": "MCQ-26",
+   "page": 11,
+   "prompt": "<p>What is a strong numerical use of Poynting's theorem?</p>",
+   "choices": [
+    "It permits inconsistent sources.",
+    "An energy residual checking accumulation, boundary flux, and material work.",
+    "It removes the need for boundary conditions.",
+    "It guarantees zero discretization error."
+   ]
+  },
+  {
+   "id": "MCQ-27",
+   "page": 11,
+   "prompt": "<p>Which statement about media is safest?</p>",
+   "choices": [
+    "The vacuum formula always includes every material degree of freedom.",
+    "Polarization has no energy.",
+    "Poynting theorem never applies to media.",
+    "Field-matter energy splitting can depend on constitutive convention and material dynamics."
+   ]
+  },
+  {
+   "id": "MCQ-28",
+   "page": 11,
+   "prompt": "<p>Why are <i>u</i> and <b><i>S</i></b> not uniquely fixed by the balance equation alone?</p>",
+   "choices": [
+    "Fields have no energy.",
+    "Linked divergence and time-derivative additions can cancel.",
+    "Every arbitrary function is allowed independently.",
+    "Energy conservation is false."
+   ]
+  },
+  {
+   "id": "MCQ-29",
+   "page": 11,
+   "prompt": "<p>Which linked redistribution preserves the balance?</p>",
+   "choices": [
+    "<i>u'=u+</i> ∇ <i>·</i> <b><i>C</i></b> <i>,</i> <b><i>S</i></b> <i>'=</i> <b><i>S</i></b> <i>-∂<sub>t</sub></i> <b><i>C</i></b>",
+    "<i>u'=u+</i> <b><i>C</i></b> <i>,</i> <b><i>S</i></b> <i>'=</i> <b><i>S</i></b>",
+    "<i>u'=u+∂<sub>t</sub></i> <b><i>C</i></b> <i>,</i> <b><i>S</i></b> <i>'=</i> <b><i>S</i></b> <i>+</i> ∇ <i>·</i> <b><i>C</i></b>",
+    "<i>u'=0,</i> <b><i>S</i></b> <i>'=0</i> always"
+   ]
+  },
+  {
+   "id": "MCQ-30",
+   "page": 12,
+   "prompt": "<p>When does the integrated energy remain unchanged under the redistribution?</p>",
+   "choices": [
+    "For every <b><i>C</i></b> with no boundary consideration.",
+    "Only when fields vanish everywhere.",
+    "Never.",
+    "When the added boundary term vanishes or is consistently included."
+   ]
+  },
+  {
+   "id": "MCQ-31",
+   "page": 12,
+   "prompt": "<p>Why is the standard density widely used?</p>",
+   "choices": [
+    "It is the only algebraic pair imaginable.",
+    "It is simple, local in the fields, positive, and dynamically successful.",
+    "It makes Poynting vector always zero.",
+    "It depends on an arbitrary gauge potential."
+   ]
+  },
+  {
+   "id": "MCQ-32",
+   "page": 12,
+   "prompt": "<p>What is true of <i>U=½∫ρφ dV</i> in electrostatics?</p>",
+   "choices": [
+    "It requires a magnetic field.",
+    "It is always zero.",
+    "Under suitable boundaries it equals <i>(ε<sub>0</sub>)/(2)∫ E<sup>2</sup>dV</i>.",
+    "It proves <i>ρφ/2</i> is the unique dynamic local density."
+   ]
+  },
+  {
+   "id": "MCQ-33",
+   "page": 12,
+   "prompt": "<p>Is density-flux ambiguity the same as electromagnetic gauge freedom?</p>",
+   "choices": [
+    "No, because gauge freedom is physically observable.",
+    "Yes, and both change measured work.",
+    "Yes, because energy density is a potential.",
+    "No; the standard density and flux are already gauge invariant."
+   ]
+  },
+  {
+   "id": "MCQ-34",
+   "page": 12,
+   "prompt": "<p>For a vacuum plane wave, what is the relation between field magnitudes?</p>",
+   "choices": [
+    "<i>E=cB</i>",
+    "<i>E=B</i> in SI",
+    "<i>E=B/c</i>",
+    "<i>E=0</i> whenever <i>B≠0</i>"
+   ]
+  },
+  {
+   "id": "MCQ-35",
+   "page": 13,
+   "prompt": "<p>For a vacuum plane wave, which relation holds instantaneously?</p>",
+   "choices": [
+    "<i>S=cu</i>",
+    "<i>S=c<sup>2</sup>u</i>",
+    "<i>S=0</i>",
+    "<i>S=u/c</i>"
+   ]
+  },
+  {
+   "id": "MCQ-36",
+   "page": 13,
+   "prompt": "<p>What is the average intensity for peak amplitude <i>E<sub>0</sub></i>?</p>",
+   "choices": [
+    "<i>ε<sub>0</sub>cE<sub>0</sub><sup>2</sup></i>",
+    "<i>E<sub>0</sub><sup>2</sup>/(2μ<sub>0</sub>)</i>",
+    "<i>mean(S)=ε<sub>0</sub>cE<sub>0</sub><sup>2</sup>/2</i>",
+    "<i>ε<sub>0</sub>E<sub>0</sub>/(2c)</i>"
+   ]
+  },
+  {
+   "id": "MCQ-37",
+   "page": 13,
+   "prompt": "<p>Where does energy enter the gap of an idealized charging capacitor?</p>",
+   "choices": [
+    "Only axially through the metal plates.",
+    "Radially through the cylindrical side between the plates.",
+    "It enters from future times.",
+    "It appears uniformly with no flux."
+   ]
+  },
+  {
+   "id": "MCQ-38",
+   "page": 13,
+   "prompt": "<p>What magnetic field exists at the rim <i>r=a</i> of the quasistatic capacitor?</p>",
+   "choices": [
+    "<i>B=2c<sup>2</sup>/(a(d(E)/dt))</i>",
+    "<i>B=E/c</i>",
+    "<i>B=0</i> during charging",
+    "<i>B=a(d(E)/dt)/(2c<sup>2</sup>)</i>"
+   ]
+  },
+  {
+   "id": "MCQ-39",
+   "page": 13,
+   "prompt": "<p>Around a resistive wire, which way does Poynting vector point?</p>",
+   "choices": [
+    "Along the magnetic field.",
+    "Generally inward through the wire surface.",
+    "Always outward from the wire.",
+    "It vanishes because current is steady."
+   ]
+  },
+  {
+   "id": "MCQ-40",
+   "page": 14,
+   "prompt": "<p>Where does Poynting vector point in an ideal coaxial cable carrying power?</p>",
+   "choices": [
+    "Inside the metal only.",
+    "Along the cable in the dielectric between conductors.",
+    "Radially into the empty dielectric only.",
+    "It is zero for steady current."
+   ]
+  },
+  {
+   "id": "MCQ-41",
+   "page": 14,
+   "prompt": "<p>Can static crossed electric and magnetic fields have nonzero <b><i>S</i></b>?</p>",
+   "choices": [
+    "Only if energy is created.",
+    "Only in a plane wave.",
+    "Yes, with divergence-free circulation.",
+    "No, because every static derivative vanishes."
+   ]
+  },
+  {
+   "id": "MCQ-42",
+   "page": 14,
+   "prompt": "<p>Why must every control-volume face be included?</p>",
+   "choices": [
+    "Net flux is the sum over the complete closed boundary.",
+    "Gauss's theorem applies to open surfaces only.",
+    "Energy density determines flux without boundaries.",
+    "Only one face has a normal."
+   ]
+  },
+  {
+   "id": "MCQ-43",
+   "page": 14,
+   "prompt": "<p>What is electromagnetic momentum density?</p>",
+   "choices": [
+    "<b><i>g</i></b> <i>=u</i> <b><i>S</i></b>",
+    "<b><i>g</i></b> <i>=</i> <b><i>S</i></b> <i>/c</i>",
+    "<b><i>g</i></b> <i>=c<sup>2</sup></i> <b><i>S</i></b>",
+    "<b><i>g</i></b> <i>=</i> <b><i>S</i></b> <i>/c<sup>2</sup></i>"
+   ]
+  },
+  {
+   "id": "MCQ-44",
+   "page": 14,
+   "prompt": "<p>Which equivalent field expression gives momentum density?</p>",
+   "choices": [
+    "<b><i>g</i></b> <i>=ε<sub>0</sub>(E<sup>2</sup>+B<sup>2</sup>)</i>",
+    "<b><i>g</i></b> <i>=μ<sub>0</sub></i> <b><i>E</i></b> <i>×</i> <b><i>B</i></b>",
+    "<b><i>g</i></b> <i>=ε<sub>0</sub></i> <b><i>E</i></b> <i>×</i> <b><i>B</i></b>",
+    "<b><i>g</i></b> <i>=</i> <b><i>E</i></b> <i>·</i> <b><i>B</i></b>"
+   ]
+  },
+  {
+   "id": "MCQ-45",
+   "page": 15,
+   "prompt": "<p>What momentum does a light pulse of energy <i>U</i> carry?</p>",
+   "choices": [
+    "<i>U/c</i>",
+    "<i>U/c<sup>2</sup></i>",
+    "Zero.",
+    "<i>Uc</i>"
+   ]
+  },
+  {
+   "id": "MCQ-46",
+   "page": 15,
+   "prompt": "<p>What pressure does a normally incident perfectly absorbing beam of intensity <i>I</i> exert?</p>",
+   "choices": [
+    "<i>I/c</i>",
+    "<i>I/c<sup>2</sup></i>",
+    "<i>2I/c</i>",
+    "<i>Ic</i>"
+   ]
+  },
+  {
+   "id": "MCQ-47",
+   "page": 15,
+   "prompt": "<p>Why does perfect reflection ideally double radiation pressure?</p>",
+   "choices": [
+    "The normal momentum reverses rather than merely being absorbed.",
+    "The speed of light doubles.",
+    "The reflected energy doubles.",
+    "The field momentum vanishes before impact."
+   ]
+  },
+  {
+   "id": "MCQ-48",
+   "page": 15,
+   "prompt": "<p>What object describes electromagnetic momentum flux?</p>",
+   "choices": [
+    "Poynting vector with no further structure.",
+    "The scalar potential alone.",
+    "Charge density.",
+    "The Maxwell stress tensor."
+   ]
+  },
+  {
+   "id": "MCQ-49",
+   "page": 15,
+   "prompt": "<p>What resolves unequal and nonopposite forces between moving charges?</p>",
+   "choices": [
+    "Forces are actually always Newtonian pairs.",
+    "Charge changes sign under motion.",
+    "Field momentum change and momentum flux through the boundary.",
+    "Momentum conservation is abandoned."
+   ]
+  },
+  {
+   "id": "MCQ-50",
+   "page": 16,
+   "prompt": "<p>Can a static charge-magnet system contain field momentum?</p>",
+   "choices": [
+    "No, because every object is stationary.",
+    "Yes, and matter may contain compensating hidden mechanical momentum.",
+    "No, because electric and magnetic fields cannot coexist.",
+    "Only if energy is not conserved."
+   ]
+  },
+  {
+   "id": "FRQ-01",
+   "page": 16,
+   "title": "Local charge balance",
+   "prompt": "<p><b>(a) [3 points]</b> Write differential continuity.</p><p><b>(b) [3 points]</b> Integrate it over a fixed volume.</p><p><b>(c) [3 points]</b> Interpret the outward sign.</p><p><b>(d) [3 points]</b> Construct a global-but-nonlocal counterexample.</p>"
+  },
+  {
+   "id": "FRQ-02",
+   "page": 16,
+   "title": "Moving control volume",
+   "prompt": "<p><b>(a) [3 points]</b> State why the fixed-volume law is insufficient.</p><p><b>(b) [3 points]</b> Identify the boundary-motion contribution.</p><p><b>(c) [3 points]</b> Relate relative flux to accumulation.</p><p><b>(d) [3 points]</b> Give one physical example.</p>"
+  },
+  {
+   "id": "FRQ-03",
+   "page": 16,
+   "title": "Matter power density",
+   "prompt": "<p><b>(a) [3 points]</b> Start from Lorentz force.</p><p><b>(b) [3 points]</b> Dot with particle velocity.</p><p><b>(c) [3 points]</b> Sum over a charge distribution.</p><p><b>(d) [3 points]</b> Interpret positive and negative signs.</p>"
+  },
+  {
+   "id": "FRQ-04",
+   "page": 17,
+   "title": "Integral field-energy balance",
+   "prompt": "<p><b>(a) [3 points]</b> Write the field-only integral equation.</p><p><b>(b) [3 points]</b> Convert to local form.</p><p><b>(c) [3 points]</b> Explain each sign.</p><p><b>(d) [3 points]</b> Add matter to obtain total conservation.</p>"
+  },
+  {
+   "id": "FRQ-05",
+   "page": 17,
+   "title": "Derivation of Poynting's theorem",
+   "prompt": "<p><b>(a) [3 points]</b> Use Ampere-Maxwell law to express <b><i>J</i></b> <i>·</i> <b><i>E</i></b>.</p><p><b>(b) [3 points]</b> Apply the vector identity.</p><p><b>(c) [3 points]</b> Use Faraday's law.</p><p><b>(d) [3 points]</b> Identify <i>u</i> and <b><i>S</i></b>.</p>"
+  },
+  {
+   "id": "FRQ-06",
+   "page": 17,
+   "title": "Units and limiting cases",
+   "prompt": "<p><b>(a) [3 points]</b> Find units of <i>u</i>.</p><p><b>(b) [3 points]</b> Find units of <b><i>S</i></b>.</p><p><b>(c) [3 points]</b> Evaluate parallel static fields.</p><p><b>(d) [3 points]</b> Evaluate a source-free steady region.</p>"
+  },
+  {
+   "id": "FRQ-07",
+   "page": 17,
+   "title": "Energy conservation residual",
+   "prompt": "<p><b>(a) [3 points]</b> Define a finite-volume residual.</p><p><b>(b) [3 points]</b> List needed numerical data.</p><p><b>(c) [3 points]</b> State convergence expectation.</p><p><b>(d) [3 points]</b> Diagnose three possible nonzero causes.</p>"
+  },
+  {
+   "id": "FRQ-08",
+   "page": 18,
+   "title": "Density-flux ambiguity",
+   "prompt": "<p><b>(a) [3 points]</b> State an admissible redistribution.</p><p><b>(b) [3 points]</b> Prove the balance is unchanged.</p><p><b>(c) [3 points]</b> Analyze the total energy boundary term.</p><p><b>(d) [3 points]</b> Explain what remains measurable.</p>"
+  },
+  {
+   "id": "FRQ-09",
+   "page": 18,
+   "title": "Electrostatic energy identities",
+   "prompt": "<p><b>(a) [3 points]</b> Write source and field total forms.</p><p><b>(b) [3 points]</b> Sketch their equivalence.</p><p><b>(c) [3 points]</b> State boundary assumptions.</p><p><b>(d) [3 points]</b> Explain why local dynamic equivalence does not follow.</p>"
+  },
+  {
+   "id": "FRQ-10",
+   "page": 18,
+   "title": "Plane-wave energy",
+   "prompt": "<p><b>(a) [3 points]</b> State wave field relations.</p><p><b>(b) [3 points]</b> Find instantaneous <i>u</i> and <i>S</i>.</p><p><b>(c) [3 points]</b> Average a sinusoid.</p><p><b>(d) [3 points]</b> Connect flux to propagation speed.</p>"
+  },
+  {
+   "id": "FRQ-11",
+   "page": 18,
+   "title": "Charging capacitor",
+   "prompt": "<p><b>(a) [3 points]</b> Find stored energy and its rate.</p><p><b>(b) [3 points]</b> Use displacement current for rim <i>B</i>.</p><p><b>(c) [3 points]</b> Find Poynting direction.</p><p><b>(d) [3 points]</b> Integrate flux and compare.</p>"
+  },
+  {
+   "id": "FRQ-12",
+   "page": 19,
+   "title": "Coaxial cable power",
+   "prompt": "<p><b>(a) [3 points]</b> Derive radial electric field.</p><p><b>(b) [3 points]</b> Derive azimuthal magnetic field.</p><p><b>(c) [3 points]</b> Find Poynting vector.</p><p><b>(d) [3 points]</b> Integrate to obtain circuit power.</p>"
+  },
+  {
+   "id": "FRQ-13",
+   "page": 19,
+   "title": "Energy flow into a resistor",
+   "prompt": "<p><b>(a) [3 points]</b> Identify field directions near a wire.</p><p><b>(b) [3 points]</b> Find Poynting direction.</p><p><b>(c) [3 points]</b> Relate surface flux to heating.</p><p><b>(d) [3 points]</b> Explain the circuit-field complementarity.</p>"
+  },
+  {
+   "id": "FRQ-14",
+   "page": 19,
+   "title": "Static circulating energy",
+   "prompt": "<p><b>(a) [3 points]</b> Describe a charge-magnet field pattern.</p><p><b>(b) [3 points]</b> Show how <b><i>S</i></b> <i>≠0</i>.</p><p><b>(c) [3 points]</b> Reconcile with no accumulation.</p><p><b>(d) [3 points]</b> Discuss physical interpretation and ambiguity.</p>"
+  },
+  {
+   "id": "FRQ-15",
+   "page": 19,
+   "title": "Field momentum density",
+   "prompt": "<p><b>(a) [3 points]</b> State the energy-flux relation.</p><p><b>(b) [3 points]</b> Rewrite it in fields.</p><p><b>(c) [3 points]</b> Check with a particle stream.</p><p><b>(d) [3 points]</b> Check with light.</p>"
+  },
+  {
+   "id": "FRQ-16",
+   "page": 20,
+   "title": "Radiation pressure",
+   "prompt": "<p><b>(a) [3 points]</b> Find pressure for absorption.</p><p><b>(b) [3 points]</b> Find pressure for reflection.</p><p><b>(c) [3 points]</b> Explain the factor two.</p><p><b>(d) [3 points]</b> Generalize to partial reflection and transmission.</p>"
+  },
+  {
+   "id": "FRQ-17",
+   "page": 20,
+   "title": "Contextual Maxwell stress extension",
+   "prompt": "<p><b>(a) [3 points]</b> Explain why a tensor is needed.</p><p><b>(b) [3 points]</b> Write one vacuum convention.</p><p><b>(c) [3 points]</b> Interpret traction.</p><p><b>(d) [3 points]</b> Connect to local momentum balance and state the chapter-scope caveat.</p>"
+  },
+  {
+   "id": "FRQ-18",
+   "page": 20,
+   "title": "Unequal particle forces",
+   "prompt": "<p><b>(a) [3 points]</b> Describe why Newtonian pairs may fail.</p><p><b>(b) [3 points]</b> Write matter force density.</p><p><b>(c) [3 points]</b> Identify field momentum.</p><p><b>(d) [3 points]</b> Give the complete momentum ledger.</p>"
+  },
+  {
+   "id": "FRQ-19",
+   "page": 20,
+   "title": "Static field and hidden momentum",
+   "prompt": "<p><b>(a) [3 points]</b> Identify possible static field momentum.</p><p><b>(b) [3 points]</b> Explain how it can change.</p><p><b>(c) [3 points]</b> State why matter may carry hidden momentum.</p><p><b>(d) [3 points]</b> Describe a closed-system test.</p>"
+  },
+  {
+   "id": "FRQ-20",
+   "page": 21,
+   "title": "Comprehensive Chapter 27 audit",
+   "prompt": "<p><b>(a) [3 points]</b> Choose a device and define subsystem.</p><p><b>(b) [3 points]</b> Compute or derive <i>u,</i> <b><i>S</i></b>.</p><p><b>(c) [3 points]</b> Include momentum density and flux.</p><p><b>(d) [3 points]</b> List validation checks and limitations.</p>"
+  }
+ ]
+});

@@ -1,0 +1,602 @@
+Feynman.add('1-24', 'answers', {
+ "MCQ-01": {
+  "answer": "C",
+  "page": 3,
+  "why": "<p>Writing <i>Â=|Â|e<sup>iθ</sup></i> gives <i>A=|Â|cos(ω t+θ)</i>, so <i>mean(A<sup>2</sup>)=|Â|<sup>2</sup>mean(cos<sup>2</sup>)=|Â|<sup>2</sup>/2</i>.</p><p>Equivalently, <i>A<sub>rms</sub>=|Â|/√(2)</i>. The hat denotes a complex peak phasor here, not an rms phasor.</p>",
+  "other": {
+   "A": "<p><i>|Â|</i> is the peak amplitude, not the rms amplitude; using its square without the factor <i>1/2</i> doubles the mean square.</p>",
+   "B": "<p>The sinusoid itself averages to zero, but its square is nonnegative and has a nonzero mean.</p>",
+   "D": "<p>A factor <i>1/4</i> would correspond to incorrectly halving the peak amplitude before squaring.</p>"
+  }
+ },
+ "MCQ-02": {
+  "answer": "B",
+  "page": 3,
+  "why": "<p>If <i>z=Â e<sup>iω t</sup></i>, then <i>[Rez]<sup>2</sup>=(1)/(4)(z<sup>2</sup>+2zz^*+z<sup>*2</sup>)</i>. The middle term supplies the constant contribution whose average is <i>|Â|<sup>2</sup>/2</i>, whereas <i>Re(z<sup>2</sup>)</i> averages to zero.</p><p>The safe order is: construct the physical real signal, square it, and then average. An equivalent phasor identity may be used only if the complex conjugate is retained.</p>",
+  "other": {
+   "A": "<p>A complex square generally contains both real and imaginary parts; it is not automatically a physical real observable.</p>",
+   "C": "<p>Squaring changes the dimensions in the expected way for either a real or complex quantity; dimensional change is not the problem.</p>",
+   "D": "<p>Taking the real part selects the physical sinusoid and does not automatically halve its peak amplitude.</p>"
+  }
+ },
+ "MCQ-03": {
+  "answer": "A",
+  "page": 3,
+  "why": "<p>The loss rate is <i>c(d(x)/dt)<sup>2</sup></i>. Since the velocity has peak magnitude <i>ω x<sub>0</sub></i>, its mean square is <i>ω<sup>2</sup>x<sub>0</sub><sup>2</sup>/2</i>, giving <i>mean(P)=cmean((d(x)/dt)<sup>2</sup>)=(1)/(2)cω<sup>2</sup>x<sub>0</sub><sup>2</sup></i>.</p><p>In a steady state, the drive supplies this same average power because the stored energy returns to its original value after each cycle.</p>",
+  "other": {
+   "B": "<p>It is linear in both peak speed and amplitude and therefore lacks the squared-velocity dependence of viscous dissipation.</p>",
+   "C": "<p>It omits the two powers of angular frequency required when <i>(d(x)/dt)</i> is squared.</p>",
+   "D": "<p>It uses the correct dependencies but treats a peak-square value as an average; <i>mean(sin<sup>2</sup>)=1/2</i>.</p>"
+  }
+ },
+ "MCQ-04": {
+  "answer": "D",
+  "page": 3,
+  "why": "<p><i>mean(K)=(1)/(4)mω<sup>2</sup>x<sub>0</sub><sup>2</sup></i> and <i>mean(U)=(1)/(4)mω<sub>0</sub><sup>2</sup>x<sub>0</sub><sup>2</sup></i>, so their sum is <i>(1)/(4)m(ω<sup>2</sup>+ω<sub>0</sub><sup>2</sup>)x<sub>0</sub><sup>2</sup></i>.</p><p>Off resonance, <i>mean(K)/mean(U)=ω<sup>2</sup>/ω<sub>0</sub><sup>2</sup></i>; equal average kinetic and spring energies are therefore not a general driven-state rule.</p>",
+  "other": {
+   "A": "<p>It equals the maximum spring energy and ignores the time average as well as the kinetic contribution.</p>",
+   "B": "<p>It equals the maximum kinetic energy and ignores the time average as well as the spring contribution.</p>",
+   "C": "<p>It adds the two peak energy expressions but fails to multiply each by <i>mean(sin<sup>2</sup>)=mean(cos<sup>2</sup>)=1/2</i>.</p>"
+  }
+ },
+ "MCQ-05": {
+  "answer": "B",
+  "page": 4,
+  "why": "<p>With <i>W<sub>cycle</sub>=mean(P)(2π/ω)</i>, one has <i>Q=ωmean(E)/mean(P)</i>. Substituting the driven averages gives <i>Q=(ω<sup>2</sup>+ω<sub>0</sub><sup>2</sup>)/(2γω)</i>.</p><p>At resonance, <i>ω=ω<sub>0</sub></i>, this reduces to <i>Q=ω<sub>0</sub>/γ=mω<sub>0</sub>/c</i>. Because conventions sometimes define damping with <i>2β=c/m</i>, this same result is <i>Q=ω<sub>0</sub>/(2β)</i>.</p>",
+  "other": {
+   "A": "<p>It is one half of the resonant result and contains no dependence on the actual drive frequency, so it cannot be the general expression.</p>",
+   "C": "<p>It is the reciprocal of the correct quality factor; it grows with loss instead of shrinking with loss.</p>",
+   "D": "<p>Stored kinetic and potential energies add, so the numerator contains a sum, not their frequency-squared difference.</p>"
+  }
+ },
+ "MCQ-06": {
+  "answer": "C",
+  "page": 4,
+  "why": "<p><i>sin<sup>2</sup>ω<sub>0</sub>t</i> contains a cosine term at <i>2ω<sub>0</sub></i>.</p><p>Their cycle averages are each half the total.</p>",
+  "other": {
+   "A": "<p>Squaring does not halve frequency.</p>",
+   "B": "<p>The sign-insensitive energy pattern repeats twice per displacement cycle.</p>",
+   "D": "<p>Energy components vary even though their sum is constant.</p>"
+  }
+ },
+ "MCQ-07": {
+  "answer": "D",
+  "page": 4,
+  "why": "<p>Squaring erases velocity direction.</p><p>Phase or a second nearby observation supplies the missing sign.</p>",
+  "other": {
+   "A": "<p>Known <i>m,k,A,x</i> can determine the speed magnitude.</p>",
+   "B": "<p>Energy is nonnegative and constant in the ideal model.</p>",
+   "C": "<p>Signed displacement is retained in the state.</p>"
+  }
+ },
+ "MCQ-08": {
+  "answer": "A",
+  "page": 5,
+  "why": "<p>Constant quadratic energy becomes an ellipse in scaled <i>x,v</i> coordinates.</p><p>Damping turns nested constant-energy ellipses into an inward spiral.</p>",
+  "other": {
+   "B": "<p>A straight decay is not ideal periodic motion.</p>",
+   "C": "<p>An outward spiral would require energy gain.</p>",
+   "D": "<p>Constant power does not define the trajectory.</p>"
+  }
+ },
+ "MCQ-09": {
+  "answer": "C",
+  "page": 5,
+  "why": "<p>Multiplying the damped equation by velocity gives <i>dE/dt=-cv<sup>2</sup></i>.</p><p>Loss rate vanishes instantaneously at turning points.</p>",
+  "other": {
+   "A": "<p>Positive damping cannot systematically add energy.</p>",
+   "B": "<p>Viscous loss depends on speed, not displacement.</p>",
+   "D": "<p>Only the undamped model conserves mechanical energy.</p>"
+  }
+ },
+ "MCQ-10": {
+  "answer": "D",
+  "page": 5,
+  "why": "<p><i>c=F/v</i> has <i>N s m<sup>−1</sup></i>, equivalent to <i>kg s<sup>−1</sup></i>.</p><p>Multiplying by velocity restores force units.</p>",
+  "other": {
+   "A": "<p>These are stiffness units.</p>",
+   "B": "<p>These are momentum units.</p>",
+   "C": "<p>These are not force divided by velocity.</p>"
+  }
+ },
+ "MCQ-11": {
+  "answer": "A",
+  "page": 5,
+  "why": "<p>Substitution produces <i>r<sup>2</sup>+(c/m)r+k/m=0=r<sup>2</sup>+2β r+ω<sub>0</sub><sup>2</sup></i>.</p><p>Root real parts must be nonpositive for positive damping.</p>",
+  "other": {
+   "B": "<p>A second-order equation requires a quadratic characteristic equation.</p>",
+   "C": "<p>Its signs imply growth rather than passive decay.</p>",
+   "D": "<p>It places quantities in dimensionally wrong coefficients.</p>"
+  }
+ },
+ "MCQ-12": {
+  "answer": "B",
+  "page": 5,
+  "why": "<p>The normalized velocity coefficient is <i>2β=c/m</i>.</p><p>The amplitude envelope time is <i>1/β</i>.</p>",
+  "other": {
+   "A": "<p><i>c/m=2β</i>.</p>",
+   "C": "<p>This ratio is not the envelope decay rate.</p>",
+   "D": "<p>This is the undamped angular frequency.</p>"
+  }
+ },
+ "MCQ-13": {
+  "answer": "C",
+  "page": 6,
+  "why": "<p>The square-root term is imaginary, producing decaying oscillation.</p><p>The damped frequency is real only in this regime.</p>",
+  "other": {
+   "A": "<p>This produces two real roots and overdamping.</p>",
+   "B": "<p>Equality is critical damping.</p>",
+   "D": "<p>Nonzero damping can remain undercritical.</p>"
+  }
+ },
+ "MCQ-14": {
+  "answer": "D",
+  "page": 6,
+  "why": "<p>Imaginary root magnitude is <i>√(ω<sub>0</sub><sup>2</sup>-β<sup>2</sup>)</i>.</p><p>For weak damping it lies just below <i>ω<sub>0</sub></i>.</p>",
+  "other": {
+   "A": "<p>Damping lowers rather than raises the ring frequency.</p>",
+   "B": "<p>Frequencies do not add this way.</p>",
+   "C": "<p>Linear subtraction is not the root formula.</p>"
+  }
+ },
+ "MCQ-15": {
+  "answer": "A",
+  "page": 6,
+  "why": "<p>The discriminant vanishes, giving <i>r=-ω<sub>0</sub></i> twice.</p><p>The repeated-root solution includes a <i>te<sup>−ω</sup><sub>0</sub><sup>t</sup></i> term.</p>",
+  "other": {
+   "B": "<p>Pure imaginary roots describe no damping.</p>",
+   "C": "<p>A positive root would be unstable.</p>",
+   "D": "<p>Critical damping can occur with positive stiffness.</p>"
+  }
+ },
+ "MCQ-16": {
+  "answer": "B",
+  "page": 6,
+  "why": "<p>Setting <i>c/(2m)=√(k/m)</i> gives <i>c=2√(mk)</i>.</p><p>Units reduce to <i>kg s<sup>−1</sup></i>.</p>",
+  "other": {
+   "A": "<p>It is half the required value.</p>",
+   "C": "<p>It has wrong dimensions.</p>",
+   "D": "<p>It is a rate-squared-like ratio, not damping coefficient.</p>"
+  }
+ },
+ "MCQ-17": {
+  "answer": "D",
+  "page": 7,
+  "why": "<p>Two distinct negative real roots produce two nonoscillatory decays.</p><p>Their coefficients depend on both initial displacement and velocity.</p>",
+  "other": {
+   "A": "<p>Damping removes constant amplitude.</p>",
+   "B": "<p>Positive passive parameters give negative roots.</p>",
+   "C": "<p>This is underdamping.</p>"
+  }
+ },
+ "MCQ-18": {
+  "answer": "B",
+  "page": 7,
+  "why": "<p>In the large-<i>β</i> limit, the slow root is near <i>-ω<sub>0</sub><sup>2</sup>/(2β)</i>.</p><p>Critical damping balances fast return against avoiding oscillation.</p>",
+  "other": {
+   "A": "<p>Damping does not change positive stiffness into negative stiffness.</p>",
+   "C": "<p>Real roots do not restore sinusoidal ringing.</p>",
+   "D": "<p>Energy remains nonincreasing.</p>"
+  }
+ },
+ "MCQ-19": {
+  "answer": "A",
+  "page": 7,
+  "why": "<p><i>v(0)=-β C+ω<sub>d</sub>D=0</i> gives <i>D=β C/ω<sub>d</sub></i>.</p>",
+  "other": {
+   "B": "<p>It would leave the envelope's negative initial slope uncompensated.</p>",
+   "C": "<p>It has the wrong relation and often wrong dimensions.</p>",
+   "D": "<p>It violates the stated initial displacement.</p><p>\"Released from rest\" does not always mean a pure decaying cosine.</p>"
+  }
+ },
+ "MCQ-20": {
+  "answer": "D",
+  "page": 7,
+  "why": "<p>The exponential factor supplies an amplitude bound.</p><p>Peak fitting should use the full waveform or true extrema.</p>",
+  "other": {
+   "A": "<p>The waveform oscillates between the two bounds.</p>",
+   "B": "<p>Energy decays twice as fast in exponent under weak damping.</p>",
+   "C": "<p>Phase and coefficient mixture affect peak timing.</p>"
+  }
+ },
+ "MCQ-21": {
+  "answer": "B",
+  "page": 8,
+  "why": "<p>Dividing the total log ratio by <i>N</i> gives per-cycle decrement.</p><p>Using several cycles improves signal separation when peaks are noisy.</p>",
+  "other": {
+   "A": "<p>It multiplies rather than averages the log loss per cycle.</p>",
+   "C": "<p>Linear differences depend on amplitude scale.</p>",
+   "D": "<p>This is not a valid logarithm arrangement.</p>"
+  }
+ },
+ "MCQ-22": {
+  "answer": "C",
+  "page": 8,
+  "why": "<p><i>Q≈ω<sub>0</sub>/(2β)</i> for weak damping.</p><p>The same <i>Q</i> predicts a long ringdown and narrow resonance.</p>",
+  "other": {
+   "A": "<p>It is the inverse <i>Q</i>-like fractional rate.</p>",
+   "B": "<p>It also inverts the dependence and misses two.</p>",
+   "D": "<p>It has inverse-time-squared units.</p>"
+  }
+ },
+ "MCQ-23": {
+  "answer": "A",
+  "page": 8,
+  "why": "<p>Small fractional loss makes stored energy and amplitude persist.</p><p>High <i>Q</i> also requires longer settling in driven measurements.</p>",
+  "other": {
+   "B": "<p>High <i>Q</i> concerns slow loss of stored energy.</p>",
+   "C": "<p>That describes strong monotonic damping.</p>",
+   "D": "<p><i>Q</i> is a ratio and does not alone set frequency.</p>"
+  }
+ },
+ "MCQ-24": {
+  "answer": "D",
+  "page": 8,
+  "why": "<p>Energy is quadratic in amplitude, so the exponent doubles.</p><p>Thus the energy time constant is half the amplitude time constant.</p>",
+  "other": {
+   "A": "<p>It decays more slowly than amplitude.</p>",
+   "B": "<p>Passive energy cannot grow.</p>",
+   "C": "<p>Damping removes energy.</p>"
+  }
+ },
+ "MCQ-25": {
+  "answer": "B",
+  "page": 8,
+  "why": "<p>Finite current and voltage keep <i>v<sub>C</sub></i> and <i>i<sub>L</sub></i> continuous.</p><p>Impulsive ideal sources are an explicitly different limit.</p>",
+  "other": {
+   "A": "<p>A resistor stores no state, so its voltage and current may jump.</p>",
+   "C": "<p>Capacitor current and inductor voltage may change abruptly.</p>",
+   "D": "<p>Loop constraints often require some variables to jump.</p>"
+  }
+ },
+ "MCQ-26": {
+  "answer": "C",
+  "page": 9,
+  "why": "<p>Charge satisfies the same second-order position-like equation.</p><p>The analogy preserves equation structure and stored-energy roles.</p>",
+  "other": {
+   "A": "<p>Source voltage maps to generalized force.</p>",
+   "B": "<p>Resistance maps to damping.</p>",
+   "D": "<p>Current, the derivative of charge, maps to velocity.</p>"
+  }
+ },
+ "MCQ-27": {
+  "answer": "A",
+  "page": 9,
+  "why": "<p>Normalizing by <i>L</i> gives the first-derivative coefficient <i>R/L=2α</i>.</p><p>The underdamped envelope is <i>e<sup>−α t</sup></i>.</p>",
+  "other": {
+   "B": "<p>It has time units rather than inverse time.</p>",
+   "C": "<p>This belongs to neither the series RLC root coefficient nor its dimensions generally.</p>",
+   "D": "<p>It is twice the amplitude decay rate.</p>"
+  }
+ },
+ "MCQ-28": {
+  "answer": "D",
+  "page": 9,
+  "why": "<p>Setting <i>R/(2L)=1/√(LC)</i> gives <i>R=2√(L/C)</i>.</p><p>Total series resistance, not only the added resistor, controls the regime.</p>",
+  "other": {
+   "A": "<p>It has time units.</p>",
+   "B": "<p>It has inverse-time units, not ohms.</p>",
+   "C": "<p>It misses a factor of four relative to the stated form.</p>"
+  }
+ },
+ "MCQ-29": {
+  "answer": "B",
+  "page": 9,
+  "why": "<p>Complex roots produce an exponentially damped sinusoid.</p><p>The ring frequency is <i>√(1/(LC)-α<sup>2</sup>)</i>.</p>",
+  "other": {
+   "A": "<p>Positive <i>R,L,C</i> yield stable decay.</p>",
+   "C": "<p>Critical damping requires equality.</p>",
+   "D": "<p>Two state variables make the system second order.</p>"
+  }
+ },
+ "MCQ-30": {
+  "answer": "A",
+  "page": 10,
+  "why": "<p>Center frequency divided by series bandwidth gives <i>ω<sub>0</sub>L/R</i>.</p><p>Equivalently <i>Q=ω<sub>0</sub>/(2α)</i>.</p>",
+  "other": {
+   "B": "<p>It is the reciprocal.</p>",
+   "C": "<p>At resonance it also reduces to the reciprocal correct form.</p>",
+   "D": "<p>This equals <i>1/Q</i>.</p>"
+  }
+ },
+ "MCQ-31": {
+  "answer": "C",
+  "page": 10,
+  "why": "<p><i>α=R/(2L)</i> rises and <i>Q=ω<sub>0</sub>L/R</i> falls.</p><p>This trend holds until the circuit reaches the critical boundary.</p>",
+  "other": {
+   "A": "<p>Resistance increases loss, lowering both <i>Q</i> and overshoot.</p>",
+   "B": "<p>Envelope decay rate is proportional to total <i>R</i>.</p>",
+   "D": "<p>Damped frequency falls below <i>ω<sub>0</sub></i>.</p>"
+  }
+ },
+ "MCQ-32": {
+  "answer": "D",
+  "page": 10,
+  "why": "<p>The dominant overdamped root approaches zero magnitude as <i>R</i> becomes very large.</p><p>Large resistance restricts charge redistribution.</p>",
+  "other": {
+   "A": "<p>More positive resistance does not recreate complex roots.</p>",
+   "B": "<p>Inductor-current continuity still holds.</p>",
+   "C": "<p>Passive roots remain negative.</p>"
+  }
+ },
+ "MCQ-33": {
+  "answer": "A",
+  "page": 10,
+  "why": "<p>At DC steady state current is zero and the capacitor holds the source voltage.</p><p>The inductor becomes a zero-drop element after current stops changing.</p>",
+  "other": {
+   "B": "<p>Zero is the initial capacitor voltage for an uncharged circuit.</p>",
+   "C": "<p>Overshoot is temporary, not final.</p>",
+   "D": "<p>Positive resistance removes ringing.</p>"
+  }
+ },
+ "MCQ-34": {
+  "answer": "B",
+  "page": 11,
+  "why": "<p>Magnetic energy sustains current and temporarily charges the capacitor past its final value.</p><p>Greater damping reduces this overshoot.</p>",
+  "other": {
+   "A": "<p>Circuit charge bookkeeping remains valid.</p>",
+   "C": "<p>Resistance dissipates rather than supplies energy.</p>",
+   "D": "<p>Phasor and time-domain Kirchhoff laws remain valid.</p>"
+  }
+ },
+ "MCQ-35": {
+  "answer": "C",
+  "page": 11,
+  "why": "<p>Continuity preserves the pre-step zero capacitor voltage.</p><p>Other element voltages initially satisfy the source loop.</p>",
+  "other": {
+   "A": "<p>Finite source and passive elements give a finite voltage.</p>",
+   "B": "<p>An instantaneous capacitor jump would require impulsive current.</p>",
+   "D": "<p>Positive components yield positive time scales.</p>"
+  }
+ },
+ "MCQ-36": {
+  "answer": "A",
+  "page": 11,
+  "why": "<p>Finite voltage cannot deliver an impulsive change of inductor current.</p><p>Current continuity is the electrical analogue of momentum-like state continuity.</p>",
+  "other": {
+   "B": "<p>Current approaches its final value over a transient.</p>",
+   "C": "<p>Initially zero current means zero magnetic energy.</p>",
+   "D": "<p>Inductor voltage may initially carry much of the source step.</p>"
+  }
+ },
+ "MCQ-37": {
+  "answer": "B",
+  "page": 11,
+  "why": "<p>Analog filtering removes rapid changes and high-frequency ring content before digitization.</p><p>Compare instrument rise time with the expected circuit edge time.</p>",
+  "other": {
+   "A": "<p>Display bandwidth does not increase the physical resonator's quality factor.</p>",
+   "C": "<p>Probe and front-end limits remain.</p>",
+   "D": "<p>Input impedance continues to load the circuit.</p>"
+  }
+ },
+ "MCQ-38": {
+  "answer": "D",
+  "page": 11,
+  "why": "<p>Digitization cannot reconstruct frequencies the analog front end already suppressed.</p><p>Bandwidth and sample rate are distinct links in the acquisition chain.</p>",
+  "other": {
+   "A": "<p>Sampling settings do not change physical component resistance.</p>",
+   "B": "<p>Bandwidth is especially relevant to changing signals.</p>",
+   "C": "<p><i>Q</i> belongs to circuit dynamics, though measurement may bias its estimate.</p>"
+  }
+ },
+ "MCQ-39": {
+  "answer": "A",
+  "page": 12,
+  "why": "<p>Finite input resistance and capacitance alter effective <i>R</i>, <i>C</i>, damping, or frequency.</p><p>Probe choice is part of the circuit model.</p>",
+  "other": {
+   "B": "<p>Infinite impedance is an idealization.</p>",
+   "C": "<p>The connection changes more than display appearance.</p>",
+   "D": "<p>Earth-referenced grounds can short a non-ground node and create danger.</p>"
+  }
+ },
+ "MCQ-40": {
+  "answer": "C",
+  "page": 12,
+  "why": "<p>Ohm's law converts measured sense-resistor voltage to current.</p><p>Polarity fixes the current sign.</p>",
+  "other": {
+   "A": "<p>Capacitor voltage divided by capacitance has wrong dimensions for current.</p>",
+   "B": "<p>Source derivative does not isolate branch current.</p>",
+   "D": "<p>Inductor voltage divided by <i>L</i>, not multiplied, gives <i>di/dt</i>, not current directly.</p>"
+  }
+ },
+ "MCQ-41": {
+  "answer": "B",
+  "page": 12,
+  "why": "<p><i>RC</i> has seconds and sets capacitor approach or decay.</p><p>Effective parallel resistance and total capacitance must be used when probes load the node.</p>",
+  "other": {
+   "A": "<p>It has units inconsistent with time.</p>",
+   "C": "<p>It is not a circuit time constant.</p>",
+   "D": "<p>It is a rate, the reciprocal of the time constant.</p>"
+  }
+ },
+ "MCQ-42": {
+  "answer": "D",
+  "page": 12,
+  "why": "<p><i>1-e<sup>−1</sup>=0.632</i>.</p><p>After five time constants the remaining error is about <i>0.674%</i>.</p>",
+  "other": {
+   "A": "<p>This is the fraction still missing or remaining during discharge.</p>",
+   "B": "<p>Half charge occurs at <i>t=τln2</i>, not at one <i>τ</i>.</p>",
+   "C": "<p>Exponential approach reaches the ideal final value only asymptotically.</p>"
+  }
+ },
+ "MCQ-43": {
+  "answer": "A",
+  "page": 13,
+  "why": "<p>Normalizing <i>L di/dt+Ri=V</i> gives decay rate <i>R/L</i> and time <i>L/R</i>.</p><p>Increasing resistance shortens an isolated series RL time constant.</p>",
+  "other": {
+   "B": "<p>It has incorrect dimensions.</p>",
+   "C": "<p>This is the inverse time constant.</p>",
+   "D": "<p>It is not dimensionally a time.</p>"
+  }
+ },
+ "MCQ-44": {
+  "answer": "C",
+  "page": 13,
+  "why": "<p>The diode supplies a safe continuation path and clamps voltage, while modifying the decay rate.</p><p>Protection components must be included when interpreting the measured waveform.</p>",
+  "other": {
+   "A": "<p>Inductor current remains continuous at switching.</p>",
+   "B": "<p>Stored energy dissipates over the diode-path transient.</p>",
+   "D": "<p>The protected loop is dissipative, not an ideal oscillator.</p>"
+  }
+ },
+ "MCQ-45": {
+  "answer": "D",
+  "page": 13,
+  "why": "<p>One energy state produces one exponential root rather than energy exchange between two stores.</p><p>RLC ringing requires both inductive and capacitive storage.</p>",
+  "other": {
+   "A": "<p>Both first-order circuits normally include resistance.</p>",
+   "B": "<p>Ideal RC and RL equations are linear.</p>",
+   "C": "<p>Their time constants have seconds.</p>"
+  }
+ },
+ "MCQ-46": {
+  "answer": "A",
+  "page": 13,
+  "why": "<p>A single exponential envelope becomes a straight line with slope <i>-β</i> or <i>-α</i>.</p><p>Curvature can reveal offsets, multiple modes, or changing damping.</p>",
+  "other": {
+   "B": "<p>A frequency sweep does not directly test time-envelope exponentiality.</p>",
+   "C": "<p>One instant contains no decay history.</p>",
+   "D": "<p>Sample indexing tests acquisition timing, not amplitude decay law.</p>"
+  }
+ },
+ "MCQ-47": {
+  "answer": "B",
+  "page": 14,
+  "why": "<p>Each same-sign peak falls by factor two, so decrement is <i>ln2</i>.</p><p>Using all three peaks confirms a constant ratio.</p>",
+  "other": {
+   "A": "<p>Two is the amplitude ratio, not its logarithm.</p>",
+   "C": "<p>It is the remaining fraction.</p>",
+   "D": "<p><i>ln4</i> would apply across two cycles without dividing by two.</p>"
+  }
+ },
+ "MCQ-48": {
+  "answer": "D",
+  "page": 14,
+  "why": "<p>A small frequency mismatch accumulates phase, reversing residual sign through successive cycles.</p><p>Refit frequency and inspect whether the alternating pattern disappears.</p>",
+  "other": {
+   "A": "<p>A constant baseline gives a nonalternating offset.</p>",
+   "B": "<p>Correct frequency would not accumulate phase drift.</p>",
+   "C": "<p>Clipping produces flattened extrema localized at amplitude limits.</p>"
+  }
+ },
+ "MCQ-49": {
+  "answer": "A",
+  "page": 14,
+  "why": "<p>At zero added resistor, real circuits retain winding, source, switch, and wiring loss.</p><p>The slope also checks the assumed inductance through <i>1/(2L)</i>.</p>",
+  "other": {
+   "B": "<p>Capacitance sign is unrelated to the resistance-axis intercept.</p>",
+   "C": "<p>Scope bandwidth does not create physical series resistance this way.</p>",
+   "D": "<p>A ringing circuit stores energy.</p>"
+  }
+ },
+ "MCQ-50": {
+  "answer": "C",
+  "page": 14,
+  "why": "<p>Prediction, calibrated acquisition, controlled resistance variation, waveform fitting, and residuals form a reproducible test.</p><p>The workflow connects component values, time-domain roots, and <i>Q</i>.</p>",
+  "other": {
+   "A": "<p>One trace cannot establish parameter trends or stable triggering.</p>",
+   "B": "<p>A first-order substitute deletes the required energy exchange.</p>",
+   "D": "<p>Probe and source impedance can dominate the measured damping.</p>"
+  }
+ },
+ "FRQ-01": {
+  "page": 23,
+  "why": "<p><b>(a)</b> Multiplying <i>m(d²(x)/dt²)+kx=0</i> by <i>(d(x)/dt)</i> gives</p><span data-pending=\"1-24A-23-15\"></span><p><b>(b)</b></p><span data-pending=\"1-24A-23-16\"></span><span data-pending=\"1-24A-23-17\"></span><p><b>(c)</b></p><span data-pending=\"1-24A-23-18\"></span><p><b>(d)</b> Energy contains <i>v<sup>2</sup></i> and cannot distinguish direction. A phase value, two closely spaced position samples, or a velocity sensor selects the sign.</p>",
+  "review": "<ul><li><b>(a), 3 points:</b> Multiply by velocity (1), total derivatives (1), constant energy (1).</li><li><b>(b), 3 points:</b> Energy (1), <i>ω<sub>0</sub></i> (1), maximum speed/units (1).</li><li><b>(c), 3 points:</b> Energy rearrangement (1), magnitude (1), both signs (1).</li><li><b>(d), 3 points:</b> Squared-speed explanation (1), valid extra information (1), direction interpretation (1).</li></ul><p><b>Acceptable alternatives:</b> Direct substitution of the sinusoidal solution can establish constancy.</p><p><b>Common errors:</b> Using <i>x/A</i> rather than its square; giving one velocity sign; confusing force with energy.</p>"
+ },
+ "FRQ-02": {
+  "page": 24,
+  "why": "<p><b>(a)</b> Let <i>z=x̂ e<sup>iω t</sup></i>, so the measurable displacement is</p><span data-pending=\"1-24A-24-11\"></span><p>Therefore</p><span data-pending=\"1-24A-24-12\"></span><p>The first and last terms oscillate at <i>2ω</i> and average to zero, while <i>zz^*=|x̂|<sup>2</sup></i>. Hence</p><span data-pending=\"1-24A-24-13\"></span><p>Taking <i>Re(z<sup>2</sup>)</i> instead would retain only a double-frequency term, whose average is zero. In general, <i>Re(z<sup>2</sup>)≠[Rez]<sup>2</sup></i>. The real physical signal must be formed before it is squared, or an equivalent conjugate-product identity must be used.</p><p><b>(b)</b> For the stated steady sinusoid,</p><span data-pending=\"1-24A-24-14\"></span><p>Numerically,</p><span data-pending=\"1-24A-24-15\"></span><p>The viscous element removes instantaneous power <i>c(d(x)/dt)<sup>2</sup></i>, so</p><span data-pending=\"1-24A-24-16\"></span><p>In steady state, the drive supplies the same average power.</p><p><b>(c)</b> The damping rate in the convention requested is</p><span data-pending=\"1-24A-25-08\"></span><p>Since <i>W<sub>cycle</sub>=mean(P)(2π/ω)</i>,</p><span data-pending=\"1-24A-25-09\"></span><p>Thus</p><span data-pending=\"1-24A-25-10\"></span><p>At resonance,</p><span data-pending=\"1-24A-25-11\"></span><p>The values are close because the drive frequency is near <i>ω<sub>0</sub></i>. The small off-resonance difference is expected from the exact energy definition; it is not evidence that the arithmetic should be forced to the resonant formula.</p><p><b>(d)</b> For a current whose stated amplitude is the peak value,</p><span data-pending=\"1-24A-25-12\"></span><p>Therefore</p><span data-pending=\"1-24A-25-13\"></span><p>At <i>f=1.00×10<sup>3</sup> Hz</i>, one cycle lasts <i>1/f</i>, so</p><span data-pending=\"1-24A-25-14\"></span><p>For either the electrical or mechanical resonator, the energy definition is</p><span data-pending=\"1-24A-26-12\"></span>",
+  "review": "<ul><li><b>(a), 3 points:</b> Writes the real-part/conjugate expansion or an equivalent cosine form (1), obtains <i>|x̂|<sup>2</sup>/2</i> (1), explains why real-part-after-squaring fails (1).</li><li><b>(b), 3 points:</b> Correct stored-energy expression and value (1), correct dissipated-power expression and value (1), units or steady-state power-balance statement (1).</li><li><b>(c), 3 points:</b> Calculates <i>γ</i> (1), obtains <i>Q(18.0)=25.14</i> and <i>Q<sub>res</sub>=25.0</i> (1), gives the near-resonance interpretation (1).</li><li><b>(d), 3 points:</b> Calculates <i>0.375 W</i> with the peak-to-rms factor (1), calculates <i>3.75×10<sup>−4</sup> J</i> per cycle (1), states the correct energy/work-per-cycle definition (1).</li></ul><p><b>Acceptable alternatives:</b> In part (a), writing <i>x=x<sub>0</sub>cos(ω t+θ)</i> and using <i>mean(cos<sup>2</sup>)=1/2</i> is fully acceptable if the ordering warning is also explained. In part (c), direct use of <i>Q=ωmean(E)/mean(P)</i> earns full credit. Rounding the numerical results to three significant figures is acceptable.</p><p><b>Common errors:</b> Squaring the complex exponential and taking its real part; omitting the <i>1/2</i> mean-square factor; using <i>ω<sub>0</sub></i> instead of the actual <i>ω</i> in the kinetic energy or damping loss; assuming <i>mean(K)=mean(U)</i> off resonance; using peak current directly as rms current; or defining <i>Q</i> without the factor <i>2π</i>.</p>"
+ },
+ "FRQ-03": {
+  "page": 26,
+  "why": "<p><b>(a)</b> Position stays continuous, <i>x(0<sup>+</sup>)=0</i>. Momentum changes by <i>J</i>:</p><span data-pending=\"1-24A-26-13\"></span><p><b>(b)</b></p><span data-pending=\"1-24A-26-14\"></span><span data-pending=\"1-24A-26-15\"></span><p><b>(c)</b> With <i>ω<sub>0</sub>=√(32.0/0.800)=6.325 rad s<sup>−1</sup></i>,</p><span data-pending=\"1-24A-27-19\"></span><p><b>(d)</b> Velocity is discontinuous in the impulse idealization; position is not. A real force has finite duration, during which spring force and displacement may matter.</p>",
+  "review": "<ul><li><b>(a), 3 points:</b> Position continuity (1), impulse relation (1), velocity (1).</li><li><b>(b), 3 points:</b> Energy (1), amplitude relation (1), value (1).</li><li><b>(c), 3 points:</b> Frequency (1), phase form (1), units/initial check (1).</li><li><b>(d), 3 points:</b> Discontinuous state (1), continuous state (1), limitation (1).</li></ul><p><b>Acceptable alternatives:</b> A cosine with phase <i>-π/2</i> is equivalent.</p><p><b>Common errors:</b> Making position jump; using <i>J</i> as energy; choosing negative initial velocity.</p>"
+ },
+ "FRQ-04": {
+  "page": 27,
+  "why": "<p><b>(a)</b> Multiply the equation by <i>v=(d(x)/dt)</i>:</p><span data-pending=\"1-24A-27-20\"></span><p><b>(b)</b> Loss rate magnitude is largest near equilibrium where speed is greatest and zero at turning points where speed vanishes.</p><p><b>(c)</b> If amplitude is proportional to <i>e<sup>−β t</sup></i>, weak-damping energy envelope is proportional to amplitude squared:</p><span data-pending=\"1-24A-27-21\"></span><p><b>(d)</b> Plot <i>ln|x<sub>peak</sub>|</i> against peak time; one exponential gives a straight line. Curvature can come from a noise floor or baseline, amplitude-dependent damping, or multiple modes.</p>",
+  "review": "<ul><li><b>(a), 3 points:</b> Multiplication (1), energy derivatives (1), loss law (1).</li><li><b>(b), 3 points:</b> Equilibrium maximum (1), turning zero (1), speed reasoning (1).</li><li><b>(c), 3 points:</b> Quadratic energy (1), doubled exponent (1), time-scale distinction (1).</li><li><b>(d), 3 points:</b> Log plot (1), straight-line criterion (1), two causes (1).</li></ul><p><b>Acceptable alternatives:</b> Energy-versus-time fitting is acceptable when the factor-of-two slope is stated.</p><p><b>Common errors:</b> Using <i>-cx<sup>2</sup></i>; claiming smooth instantaneous exponential energy at all damping levels.</p>"
+ },
+ "FRQ-05": {
+  "page": 28,
+  "why": "<p><b>(a)</b></p><span data-pending=\"1-24A-28-15\"></span><span data-pending=\"1-24A-28-16\"></span><p><b>(b)</b> <i>C=x(0)=0.0600 m</i>. From</p><span data-pending=\"1-24A-28-17\"></span><span data-pending=\"1-24A-28-18\"></span><p><b>(c)</b></p><span data-pending=\"1-24A-28-19\"></span><p>At zero it gives <i>0.0600 m</i>; differentiation gives <i>-0.100 m s<sup>−1</sup></i>.</p><p><b>(d)</b> Amplitude time is <i>1/β=0.500 s</i>; weak-damping energy time is <i>1/(2β)=0.250 s</i>.</p>",
+  "review": "<ul><li><b>(a), 3 points:</b> Three frequencies/rates (1 each).</li><li><b>(b), 3 points:</b> <i>C</i> (1), velocity equation (1), <i>D</i> (1).</li><li><b>(c), 3 points:</b> Complete solution (1), displacement check (1), velocity check (1).</li><li><b>(d), 3 points:</b> Amplitude time (1), energy time (1), distinction (1).</li></ul><p><b>Acceptable alternatives:</b> Amplitude-phase form earns credit after correct conversion.</p><p><b>Common errors:</b> Setting <i>D=v<sub>0</sub>/ω<sub>d</sub></i> and ignoring envelope derivative; equating amplitude and energy time constants.</p>"
+ },
+ "FRQ-06": {
+  "page": 29,
+  "why": "<p><b>(a)</b></p><span data-pending=\"1-24A-29-18\"></span><span data-pending=\"1-24A-29-19\"></span><p><b>(b)</b> <i>4.00</i> is underdamped, <i>8.00</i> critical, and <i>16.0</i> overdamped.</p><p><b>(c)</b> For <i>c=16.0</i>, <i>β=c/(2m)=40.0 s<sup>−1</sup></i>:</p><span data-pending=\"1-24A-29-20\"></span><p>so <i>r<sub>1</sub>=-5.36 s<sup>−1</sup></i> and <i>r<sub>2</sub>=-74.6 s<sup>−1</sup></i>.</p><p><b>(d)</b> The slow component has time scale <i>1/5.36=0.187 s</i>. Very strong damping suppresses the motion needed to return, leaving a slow mode.</p>",
+  "review": "<ul><li><b>(a), 3 points:</b> <i>ω<sub>0</sub></i> (1), critical formula (1), value/units (1).</li><li><b>(b), 3 points:</b> Three classifications (1 each).</li><li><b>(c), 3 points:</b> <i>β</i> (1), root expression (1), both values (1).</li><li><b>(d), 3 points:</b> Slow root (1), time scale (1), physical explanation (1).</li></ul><p><b>Acceptable alternatives:</b> Comparing discriminants directly is acceptable.</p><p><b>Common errors:</b> Calling critical \"most damped\"; selecting the fast root as settling controller.</p>"
+ },
+ "FRQ-07": {
+  "page": 29,
+  "why": "<p><b>(a)</b> A repeated root <i>r=-ω<sub>0</sub>=-5.00 s<sup>−1</sup></i> gives</p><span data-pending=\"1-24A-30-15\"></span><p><b>(b)</b> <i>C=0.100 m</i>. Since <i>v(0)=D-5C=0</i>, <i>D=0.500 m s<sup>−1</sup></i>.</p><p><b>(c)</b> Differentiation yields</p><span data-pending=\"1-24A-30-16\"></span><p>For <i>t&gt;0</i> this is negative, so there is no later finite extremum; the only maximum is <i>x(0)=0.100 m</i>.</p><p><b>(d)</b> Underdamping crosses and rings; overdamping returns without ringing but can be slower. \"Fastest\" applies to monotonic return under the specified linear initial/step criterion, not every possible performance measure.</p>",
+  "review": "<ul><li><b>(a), 3 points:</b> Repeated root (1), generalized second solution (1), form (1).</li><li><b>(b), 3 points:</b> <i>C</i> (1), derivative condition (1), <i>D</i> (1).</li><li><b>(c), 3 points:</b> Derivative (1), sign (1), extremum conclusion (1).</li><li><b>(d), 3 points:</b> Under comparison (1), over comparison (1), qualified fastest claim (1).</li></ul><p><b>Acceptable alternatives:</b> A limit of two distinct roots is acceptable.</p><p><b>Common errors:</b> Omitting <i>t e<sup>−ω</sup><sub>0</sub><sup>t</sup></i>; inventing a later overshoot.</p>"
+ },
+ "FRQ-08": {
+  "page": 30,
+  "why": "<p><b>(a)</b></p><span data-pending=\"1-24A-30-17\"></span><p><b>(b)</b> <i>T<sub>d</sub>=0.320/4=0.0800 s</i>,</p><span data-pending=\"1-24A-30-18\"></span><span data-pending=\"1-24A-30-19\"></span><p><b>(c)</b></p><span data-pending=\"1-24A-31-14\"></span><span data-pending=\"1-24A-31-15\"></span><p><b>(d)</b> Peak noise, baseline offset, timebase error, nonexponential decay, or multiple modes should be checked. More peaks and a log-linear residual plot help.</p>",
+  "review": "<ul><li><b>(a), 3 points:</b> Ratio/log (1), divide by four (1), value (1).</li><li><b>(b), 3 points:</b> Period (1), <i>ω<sub>d</sub></i> (1), <i>β</i> (1).</li><li><b>(c), 3 points:</b> <i>ω<sub>0</sub></i> relation/value (1), <i>Q</i> relation (1), value (1).</li><li><b>(d), 3 points:</b> Two sources (2), diagnostic (1).</li></ul><p><b>Acceptable alternatives:</b> A direct exponential fit to all peaks is acceptable.</p><p><b>Common errors:</b> Using the four-cycle log ratio as one-cycle decrement; confusing hertz and radians per second.</p>"
+ },
+ "FRQ-09": {
+  "page": 31,
+  "why": "<p><b>(a)</b></p><span data-pending=\"1-24A-31-16\"></span><p><b>(b)</b> Require <i>e<sup>−t/τ</sup><sub>A</sub>&lt;0.005</i>:</p><span data-pending=\"1-24A-31-17\"></span><p><b>(c)</b></p><span data-pending=\"1-24A-31-18\"></span><p><b>(d)</b> Low fractional loss produces both long memory and narrow response. Loading, frequency-dependent damping, multiple modes, or inconsistent full-width/amplitude conventions can cause disagreement.</p>",
+  "review": "<ul><li><b>(a), 3 points:</b> Relation (1), value (1), units (1).</li><li><b>(b), 3 points:</b> Threshold equation (1), logarithm (1), value (1).</li><li><b>(c), 3 points:</b> Relation (1), value (1), hertz (1).</li><li><b>(d), 3 points:</b> Connection (2), reason (1).</li></ul><p><b>Acceptable alternatives:</b> Using angular frequency throughout is acceptable.</p><p><b>Common errors:</b> Waiting <i>0.5τ</i> for <i>0.5%</i>; mixing energy and amplitude thresholds.</p>"
+ },
+ "FRQ-10": {
+  "page": 32,
+  "why": "<p><b>(a)</b> Set a reproducible displacement with negligible initial velocity or measure both initial states. Record calibrated displacement; infer velocity through a validated derivative or measure it independently.</p><p><b>(b)</b> Trigger on release, retain pretrigger baseline, sample well above ring frequency, record several decay times, repeat releases, and monitor environmental drift.</p><p><b>(c)</b> Fit the full damped sinusoid with baseline and time-zero terms, or fit peaks and phase jointly. Use repeat scatter, timebase/gain calibration, covariance, and fit-range sensitivity; inspect residuals.</p><p><b>(d)</b> Constant residual means baseline; alternating phase drift means wrong frequency; beats mean multiple modes; curved log-envelope or drive-dependent decay suggests nonlinear damping.</p>",
+  "review": "<ul><li><b>(a), 3 points:</b> Initial control (1), displacement (1), velocity method (1).</li><li><b>(b), 3 points:</b> Trigger/pretrigger (1), sampling/duration (1), repeats (1).</li><li><b>(c), 3 points:</b> Fit model (1), uncertainty (1), residuals (1).</li><li><b>(d), 3 points:</b> Baseline/frequency (1), multiple mode (1), nonlinear decay (1).</li></ul><p><b>Acceptable alternatives:</b> Laser vibrometry, encoder, or accelerometer methods are acceptable with calibration/integration limits.</p><p><b>Common errors:</b> Measuring too briefly; fitting envelope without subtracting offset; calling beats damping.</p>"
+ },
+ "FRQ-11": {
+  "page": 32,
+  "why": "<p><b>(a)</b> With <i>i=(d(q)/dt)</i>, the source-free loop gives</p><span data-pending=\"1-24A-33-13\"></span><p>and <i>s<sup>2</sup>+(R/L)s+1/(LC)=0</i>.</p><p><b>(b)</b></p><span data-pending=\"1-24A-33-14\"></span><p>Since <i>α&lt;ω<sub>0</sub></i>, it is underdamped.</p><p><b>(c)</b></p><span data-pending=\"1-24A-33-15\"></span><span data-pending=\"1-24A-33-16\"></span><p><b>(d)</b></p><span data-pending=\"1-24A-33-17\"></span><p>At this resistance, ringing and overshoot vanish in the ideal repeated-root response.</p>",
+  "review": "<ul><li><b>(a), 3 points:</b> Loop equation (1), exponential trial (1), characteristic equation (1).</li><li><b>(b), 3 points:</b> <i>ω<sub>0</sub></i> (1), <i>α</i> (1), class (1).</li><li><b>(c), 3 points:</b> Frequency (1), period (1), <i>Q</i> (1).</li><li><b>(d), 3 points:</b> formula (1), value (1), prediction (1).</li></ul><p><b>Acceptable alternatives:</b> Current-based roots are acceptable.</p><p><b>Common errors:</b> Using only added rather than total <i>R</i>; setting <i>ω<sub>d</sub>=ω<sub>0</sub></i>.</p>"
+ },
+ "FRQ-12": {
+  "page": 34,
+  "why": "<p><b>(a)</b></p><span data-pending=\"1-24A-34-15\"></span><p><b>(b)</b> <i>A=10.0 V</i>. Since <i>i=C dv<sub>C</sub>/dt</i> and <i>i(0)=0</i>,</p><span data-pending=\"1-24A-34-16\"></span><p><b>(c)</b> The derivative simplifies to</p><span data-pending=\"1-24A-34-17\"></span><p>Thus <i>i(0)=0</i>, and from the loop equation</p><span data-pending=\"1-24A-34-18\"></span><p><b>(d)</b> Initial energy is</p><span data-pending=\"1-24A-34-19\"></span><p>It exchanges with inductor energy and is ultimately dissipated as resistor heat.</p>",
+  "review": "<ul><li><b>(a), 3 points:</b> Envelope (1), sine/cosine (1), numerical rates (1).</li><li><b>(b), 3 points:</b> <i>A</i> (1), current condition (1), <i>B</i> (1).</li><li><b>(c), 3 points:</b> current relation (1), derivative equation (1), value/units (1).</li><li><b>(d), 3 points:</b> energy formula (1), value (1), exchange/dissipation (1).</li></ul><p><b>Acceptable alternatives:</b> Charge coefficients earn full credit after conversion.</p><p><b>Common errors:</b> Setting <i>B=0</i> despite envelope derivative; making current discontinuous.</p>"
+ },
+ "FRQ-13": {
+  "page": 35,
+  "why": "<p><b>(a)</b></p><span data-pending=\"1-24A-35-17\"></span><p><b>(b)</b></p><span data-pending=\"1-24A-35-18\"></span><p><b>(c)</b></p><span data-pending=\"1-24A-35-19\"></span><p>The first peak is <i>5.00(1+0.351)=6.75 V</i> at</p><span data-pending=\"1-24A-35-20\"></span><p><b>(d)</b> The formula gives <i>v<sub>C</sub>(0)=0</i>, <i>dv<sub>C</sub>/dt(0)=0</i>, and <i>v<sub>C</sub>(∞)=5.00 V</i>. Source resistance, winding loss, probe loading, or finite step rise changes the result.</p>",
+  "review": "<ul><li><b>(a), 3 points:</b> Four values, with one point for each two correct values and one for regime/units (3).</li><li><b>(b), 3 points:</b> Final value (1), exponential bracket (1), coefficient (1).</li><li><b>(c), 3 points:</b> overshoot (1), peak voltage (1), peak time (1).</li><li><b>(d), 3 points:</b> initial check (1), final check (1), nonideality (1).</li></ul><p><b>Acceptable alternatives:</b> A homogeneous-deviation derivation is acceptable.</p><p><b>Common errors:</b> Treating <i>M<sub>p</sub></i> as total peak ratio; omitting the sine term.</p>"
+ },
+ "FRQ-14": {
+  "page": 35,
+  "why": "<p><b>(a)</b></p><span data-pending=\"1-24A-36-18\"></span><p><i>20.0 Ω</i> is underdamped, <i>63.2 Ω</i> is just under critical within its rounding, and <i>200 Ω</i> is overdamped.</p><p><b>(b)</b> For <i>20.0 Ω</i>: <i>Q=1.581</i>, <i>α=1000 s<sup>−1</sup></i>, <i>ω<sub>d</sub>=3000 rad s<sup>−1</sup></i>. For <i>63.2 Ω</i>: <i>Q=0.5004</i>, <i>α=3160 s<sup>−1</sup></i>, and <i>ω<sub>d</sub>≈120 rad s<sup>−1</sup></i>; treating <i>63.2</i> as rounded critical gives <i>ω<sub>d</sub>≈0</i>.</p><p><b>(c)</b> At <i>200 Ω</i>, <i>α=10 000 s<sup>−1</sup></i>:</p><span data-pending=\"1-24A-36-19\"></span><p>or <i>-513</i> and <i>-19 487 s<sup>−1</sup></i>. The slow time is <i>1/513=1.95 ms</i>.</p><p><b>(d)</b> The first trace rings and overshoots; the near-critical trace approaches rapidly without visible ringing; the overdamped trace is a two-exponential monotonic return with a slow tail. Excessive <i>R</i> limits current and makes the slow root smaller in magnitude.</p>",
+  "review": "<ul><li><b>(a), 3 points:</b> Critical value (1), three classes (2).</li><li><b>(b), 3 points:</b> <i>20 Ω</i> set (1), <i>63.2 Ω</i> set (1), rounding comment (1).</li><li><b>(c), 3 points:</b> root setup (1), roots (1), slow time (1).</li><li><b>(d), 3 points:</b> three trace descriptions (2), large-<i>R</i> explanation (1).</li></ul><p><b>Acceptable alternatives:</b> Treating <i>63.2 Ω</i> exactly as critical earns full credit because the value is rounded.</p><p><b>Common errors:</b> Calling <i>200 Ω</i> fastest; predicting ringing above critical.</p>"
+ },
+ "FRQ-15": {
+  "page": 36,
+  "why": "<p><b>(a)</b> Use a high-impedance probe or suitable differential probe for <i>v<sub>C</sub></i>, and infer current from a calibrated low-inductance sense resistor. Keep an earth-referenced ground clip only at circuit ground; otherwise use a rated differential/isolated method.</p><p><b>(b)</b> Analog bandwidth should exceed ring and edge content; sample rate should provide many points per fastest feature. Trigger on the step, preserve pretrigger baseline, and record several envelope times.</p><p><b>(c)</b> Include probe <i>R,C</i>, generator resistance, winding and switch resistance. Fit <i>α=R<sub>total</sub>/(2L)</i> versus added <i>R</i>; the intercept estimates hidden series loss.</p><p><b>(d)</b> Calibrate timebase, gains, probe attenuation, and phase/polarity. Repeat resistances and directions, propagate component and fit uncertainty, inspect residuals, and compare <i>Q</i> from decay with component prediction.</p>",
+  "review": "<ul><li><b>(a), 3 points:</b> Voltage probe (1), current method (1), grounding safety (1).</li><li><b>(b), 3 points:</b> Bandwidth/sample (1), trigger (1), record length (1).</li><li><b>(c), 3 points:</b> Loading list (1), <i>α</i> relation (1), intercept inference (1).</li><li><b>(d), 3 points:</b> Calibration (1), repeats/uncertainty (1), residual/independent check (1).</li></ul><p><b>Acceptable alternatives:</b> A rated current probe may replace the sense resistor.</p><p><b>Common errors:</b> Grounding a floating node; relying on sample rate while ignoring analog bandwidth.</p>"
+ },
+ "FRQ-16": {
+  "page": 37,
+  "why": "<p><b>(a)</b> Channel 1 represents the charge state through <i>q=Cv<sub>C</sub></i>. Channel 2 gives current:</p><span data-pending=\"1-24A-37-21\"></span><p>with signed probe polarity.</p><p><b>(b)</b> At <i>0<sup>+</sup></i>, <i>v<sub>C</sub>=0</i> and <i>i=0</i>, so ideal <i>v<sub>R</sub>=0</i>. The source step initially appears mainly across the inductor.</p><p><b>(c)</b> At long DC time, <i>v<sub>C</sub>=V<sub>0</sub></i>, current and <i>v<sub>R</sub></i> are zero.</p><p><b>(d)</b> Capacitor electric and inductor magnetic energies exchange; current peaks between capacitor-voltage extrema, while resistance shrinks the envelope. Probe delay, AC-coupling baseline, clipping, or bandwidth can distort the apparent relation.</p>",
+  "review": "<ul><li><b>(a), 3 points:</b> Charge link (1), current equation (1), polarity (1).</li><li><b>(b), 3 points:</b> Capacitor value (1), current/resistor value (1), inductor interpretation (1).</li><li><b>(c), 3 points:</b> Capacitor final (1), current final (1), resistor final (1).</li><li><b>(d), 3 points:</b> Energy exchange (1), phase relation (1), artifact (1).</li></ul><p><b>Acceptable alternatives:</b> Direct current-probe interpretation is acceptable.</p><p><b>Common errors:</b> Assuming capacitor voltage instantly equals source; treating resistor voltage as charge.</p>"
+ },
+ "FRQ-17": {
+  "page": 38,
+  "why": "<p><b>(a)</b> Kirchhoff's rule gives</p><span data-pending=\"1-24A-38-13\"></span><span data-pending=\"1-24A-38-14\"></span><p><b>(b)</b> At <i>t=τ</i>,</p><span data-pending=\"1-24A-38-15\"></span><span data-pending=\"1-24A-38-16\"></span><p><b>(c)</b></p><span data-pending=\"1-24A-38-17\"></span><p><b>(d)</b> Scope input resistance parallels <i>R</i> and probe capacitance adds to <i>C</i>. The ideal circuit has one state and one real root, so no inductive energy exchange or ringing occurs.</p>",
+  "review": "<ul><li><b>(a), 3 points:</b> Equation (1), solution (1), time constant (1).</li><li><b>(b), 3 points:</b> Voltage (1), current form (1), value/units (1).</li><li><b>(c), 3 points:</b> remaining-error equation (1), logarithm (1), time (1).</li><li><b>(d), 3 points:</b> two loading effects (2), one-state explanation (1).</li></ul><p><b>Acceptable alternatives:</b> Charge form is acceptable.</p><p><b>Common errors:</b> Using <i>R/C</i>; calling <i>36.8%</i> the charged fraction.</p>"
+ },
+ "FRQ-18": {
+  "page": 39,
+  "why": "<p><b>(a)</b></p><span data-pending=\"1-24A-39-16\"></span><span data-pending=\"1-24A-39-17\"></span><p><b>(b)</b> At one <i>τ</i>,</p><span data-pending=\"1-24A-39-18\"></span><span data-pending=\"1-24A-39-19\"></span><p><b>(c)</b> Opening the path forces the inductor to generate a potentially large voltage to maintain current. A flyback path allows current continuity and dissipates energy over a controlled, usually slower transient.</p><p><b>(d)</b> Winding resistance, core loss/saturation, parasitic capacitance, and diode drop are nonideal. One inductive store plus resistance gives one first-order root; RLC ringing requires capacitor exchange.</p>",
+  "review": "<ul><li><b>(a), 3 points:</b> Equation/solution (1), final current (1), time constant (1).</li><li><b>(b), 3 points:</b> current (1), voltage relation (1), value/units (1).</li><li><b>(c), 3 points:</b> continuity/high voltage (1), flyback path (1), changed decay (1).</li><li><b>(d), 3 points:</b> two nonidealities (2), no-ringing explanation (1).</li></ul><p><b>Acceptable alternatives:</b> A snubber or clamp may replace the diode if its path is explained.</p><p><b>Common errors:</b> Making current jump to zero; claiming the diode removes energy instantly.</p>"
+ },
+ "FRQ-19": {
+  "page": 39,
+  "why": "<p><b>(a)</b> Each ratio is <i>0.750</i>, supporting one exponential over these peaks. Thus</p><span data-pending=\"1-24A-40-10\"></span><p><b>(b)</b></p><span data-pending=\"1-24A-40-11\"></span><span data-pending=\"1-24A-40-12\"></span><span data-pending=\"1-24A-40-13\"></span><p><b>(c)</b></p><span data-pending=\"1-24A-40-14\"></span><span data-pending=\"1-24A-40-15\"></span><p><b>(d)</b> Fit all samples and inspect log-envelope linearity and alternating residuals. Voltage noise/baseline, timebase, peak interpolation, extra modes, or component tolerance contribute uncertainty.</p>",
+  "review": "<ul><li><b>(a), 3 points:</b> Ratios (1), decrement (1), <i>α</i> (1).</li><li><b>(b), 3 points:</b> <i>ω<sub>d</sub></i> (1), <i>ω<sub>0</sub></i> (1), <i>Q</i> (1).</li><li><b>(c), 3 points:</b> resistance (1), capacitance relation (1), value/units (1).</li><li><b>(d), 3 points:</b> residual test (1), two sources (2).</li></ul><p><b>Acceptable alternatives:</b> A nonlinear fit with confidence intervals is acceptable.</p><p><b>Common errors:</b> Using adjacent opposite-sign peaks; forgetting total rather than added resistance.</p>"
+ },
+ "FRQ-20": {
+  "page": 41,
+  "why": "<p><b>(a)</b> Mechanical <i>x,v</i> map to electrical <i>q,i</i>. Spring/capacitor and mass/inductor store potential/electric and kinetic/magnetic energy; damper/resistor dissipates. Both second-order characteristic equations have under-, critical-, and overdamped roots.</p><p><b>(b)</b> Ordinary release keeps position and velocity continuous unless there is impulse; force and acceleration may jump. Finite electrical switching keeps capacitor voltage and inductor current continuous; resistor or inductor voltage may jump.</p><p><b>(c)</b> Weak loss gives high <i>Q</i>, long ringdown, narrow bandwidth, and large overshoot. In series RLC, raising total <i>R</i> raises <i>α</i>, lowers <i>Q</i>, lowers <i>ω<sub>d</sub></i>, and reduces overshoot until critical; excessive <i>R</i> creates a slow overdamped root.</p><p><b>(d)</b> Predict roots and state limits; calibrate components, drive, probes, timebase, bandwidth, and sample rate; trigger with prehistory; record several decay times; repeat several <i>R</i>; fit full complex/state traces; inspect residuals; include loading and uncertainty. RC and RL validate individual continuity/time constants but lack two-store exchange.</p>",
+  "review": "<ul><li><b>(a), 3 points:</b> State mapping (1), energy/loss mapping (1), roots (1).</li><li><b>(b), 3 points:</b> Mechanical continuity (1), electrical continuity (1), jump distinction (1).</li><li><b>(c), 3 points:</b> Time-frequency <i>Q</i> link (1), resistance trends (1), overdamped caveat (1).</li><li><b>(d), 3 points:</b> Acquisition/calibration (1), fitting/validation (1), RC/RL distinction (1).</li></ul><p><b>Acceptable alternatives:</b> Flux/current state variables or a parallel resonator are acceptable if mapped consistently.</p><p><b>Common errors:</b> Replacing RLC with one exponential; ignoring probe/source loading; assuming more resistance always settles faster.</p>"
+ }
+});

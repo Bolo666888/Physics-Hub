@@ -1,0 +1,674 @@
+Feynman.add('2-15', 'practice', {
+ "questions": [
+  {
+   "id": "MCQ-01",
+   "page": 6,
+   "prompt": "<p>What is the magnetic moment of one planar loop with current <i>I</i> and oriented area <i>A</i> <b><i>n</i></b> <i>̂</i>?</p>",
+   "choices": [
+    "<b><i>μ</i></b> <i>=IA</i> <b><i>n</i></b> <i>̂</i>",
+    "<b><i>μ</i></b> <i>=A</i> <b><i>B</i></b>",
+    "<b><i>μ</i></b> <i>=I/A</i>",
+    "<b><i>μ</i></b> <i>=I</i> <b><i>B</i></b>"
+   ]
+  },
+  {
+   "id": "MCQ-02",
+   "page": 6,
+   "prompt": "<p>What is the torque on a small magnetic dipole in a uniform external field?</p>",
+   "choices": [
+    "<b><i>τ</i></b> <i>=</i> <b><i>μ</i></b> <i>×</i> <b><i>B</i></b>",
+    "<b><i>τ</i></b> <i>=</i> <b><i>μ</i></b> <i>+</i> <b><i>B</i></b>",
+    "<b><i>τ</i></b> <i>=</i> ∇ <i>·</i> <b><i>B</i></b>",
+    "<b><i>τ</i></b> <i>=</i> <b><i>B</i></b> <i>×</i> <b><i>μ</i></b>"
+   ]
+  },
+  {
+   "id": "MCQ-03",
+   "page": 6,
+   "prompt": "<p>A closed loop lies in a spatially uniform magnetic field. Which statement is generally correct?</p>",
+   "choices": [
+    "Its net force is <i>IAB</i> along the field.",
+    "It cannot experience magnetic force on any segment.",
+    "Its net force is zero, although its torque may be nonzero.",
+    "Both net force and torque must be nonzero."
+   ]
+  },
+  {
+   "id": "MCQ-04",
+   "page": 6,
+   "prompt": "<p>For a fixed moment in a fixed uniform field, which orientation minimizes the mechanical potential?</p>",
+   "choices": [
+    "The moment parallel to the field.",
+    "Every orientation has the same value.",
+    "The moment perpendicular to the field.",
+    "The moment antiparallel to the field."
+   ]
+  },
+  {
+   "id": "MCQ-05",
+   "page": 7,
+   "prompt": "<p>Which leading expression gives force on a constrained small dipole in a slowly varying external field?</p>",
+   "choices": [
+    "<b><i>F</i></b> <i>≈</i> ∇ <i>(</i> <b><i>μ</i></b> <i>·</i> <b><i>B</i></b> <i>)</i>",
+    "<b><i>F</i></b> <i>=</i> <b><i>μ</i></b> <i>×</i> <b><i>B</i></b>",
+    "<b><i>F</i></b> <i>=</i> <b><i>μ</i></b> <i>·</i> <b><i>B</i></b>",
+    "<b><i>F</i></b> <i>=</i> ∇ <i>×</i> <b><i>B</i></b> for every dipole"
+   ]
+  },
+  {
+   "id": "MCQ-06",
+   "page": 7,
+   "prompt": "<p>What happens to loop torque if both current and external magnetic field are reversed?</p>",
+   "choices": [
+    "It becomes zero.",
+    "Its magnitude doubles.",
+    "It reverses once.",
+    "It is unchanged."
+   ]
+  },
+  {
+   "id": "MCQ-07",
+   "page": 7,
+   "prompt": "<p>Which SI unit is equivalent to magnetic dipole moment?</p>",
+   "choices": [
+    "<i>T m</i>",
+    "<i>J m<sup>−1</sup></i>",
+    "<i>C m<sup>−2</sup></i>",
+    "<i>A m<sup>2</sup></i>"
+   ]
+  },
+  {
+   "id": "MCQ-08",
+   "page": 7,
+   "prompt": "<p>When is the small-loop dipole approximation most reliable?</p>",
+   "choices": [
+    "When the loop is larger than every field scale.",
+    "Only when the external field is exactly zero.",
+    "Only when the loop current changes rapidly.",
+    "When loop size is much smaller than the external-field variation length."
+   ]
+  },
+  {
+   "id": "MCQ-09",
+   "page": 7,
+   "prompt": "<p>Why is magnetic power on an ideal point charge zero?</p>",
+   "choices": [
+    "<b><i>v</i></b> is perpendicular to <b><i>v</i></b> <i>×</i> <b><i>B</i></b>, so their dot product vanishes.",
+    "Magnetic force itself is always zero.",
+    "The charge has no kinetic energy.",
+    "Magnetic field is always perpendicular to electric field."
+   ]
+  },
+  {
+   "id": "MCQ-10",
+   "page": 8,
+   "prompt": "<p>How can a current-carrying wire exchange mechanical power in a steady field despite zero magnetic point-charge power?</p>",
+   "choices": [
+    "The wire must have zero current while moving.",
+    "Constraints, electric fields, and the current source exchange energy between drift and bulk motion.",
+    "Each carrier gains kinetic energy directly from its magnetic force.",
+    "The magnetic field creates energy from nothing."
+   ]
+  },
+  {
+   "id": "MCQ-11",
+   "page": 8,
+   "prompt": "<p>Which function predicts mechanical torque of a maintained-current loop?</p>",
+   "choices": [
+    "<i>U<sub>mech</sub>=B<sup>2</sup>/μ</i>",
+    "<i>U<sub>mech</sub>=-</i> <b><i>μ</i></b> <i>·</i> <b><i>B</i></b>",
+    "<i>U<sub>mech</sub>=+</i> <b><i>μ</i></b> <i>·</i> <b><i>B</i></b>",
+    "<i>U<sub>mech</sub>=μ/B</i>"
+   ]
+  },
+  {
+   "id": "MCQ-12",
+   "page": 8,
+   "prompt": "<p>Why can total prescribed-current cross energy have the opposite sign from the mechanical potential?</p>",
+   "choices": [
+    "Magnetic field has negative units.",
+    "Mechanical energy is never conserved.",
+    "The cross product is noncommutative.",
+    "Current regulators do electrical work while geometry and mutual flux change."
+   ]
+  },
+  {
+   "id": "MCQ-13",
+   "page": 8,
+   "prompt": "<p>For an isolated capacitor with fixed charge, which stored energy is differentiated for force?</p>",
+   "choices": [
+    "<i>U=QV<sup>2</sup></i>",
+    "<i>U=Q<sup>2</sup>/(2C)</i>",
+    "<i>U=-CV<sup>2</sup>/2</i>",
+    "<i>U=C/(2Q<sup>2</sup>)</i>"
+   ]
+  },
+  {
+   "id": "MCQ-14",
+   "page": 8,
+   "prompt": "<p>At fixed voltage, which reduced mechanical potential accounts for source work?</p>",
+   "choices": [
+    "<i>U<sub>mech,V</sub>=CV</i>",
+    "<i>U<sub>mech,V</sub>=+CV<sup>2</sup>/2</i>",
+    "<i>U<sub>mech,V</sub>=Q<sup>2</sup>/(2C)</i> with <i>Q</i> fixed",
+    "<i>U<sub>mech,V</sub>=-CV<sup>2</sup>/2</i>"
+   ]
+  },
+  {
+   "id": "MCQ-15",
+   "page": 9,
+   "prompt": "<p>A wire moves through the same distance at half the speed in an ideal quasistatic setup. What happens to total exchanged energy?</p>",
+   "choices": [
+    "It becomes zero in the slow limit.",
+    "It doubles because time doubles.",
+    "It halves because power halves.",
+    "It is unchanged while power halves and time doubles."
+   ]
+  },
+  {
+   "id": "MCQ-16",
+   "page": 9,
+   "prompt": "<p>What must be stated before an energy derivative is used to find force?</p>",
+   "choices": [
+    "The system boundary, controlled variables, and relevant reservoirs.",
+    "The chemical color of the source.",
+    "Only the numerical value of magnetic field.",
+    "Only whether coordinates are Cartesian."
+   ]
+  },
+  {
+   "id": "MCQ-17",
+   "page": 9,
+   "prompt": "<p>What is the steady-current mutual cross energy for loop 1 in flux <i>Φ<sub>21</sub></i> from loop 2?</p>",
+   "choices": [
+    "<i>U<sub>12</sub>=Φ<sub>21</sub>/I<sub>1</sub></i>",
+    "<i>U<sub>12</sub>=I<sub>1</sub><sup>2</sup>Φ<sub>21</sub></i>",
+    "<i>U<sub>12</sub>=I<sub>1</sub>/(2Φ<sub>21</sub>)</i>",
+    "<i>U<sub>12</sub>=I<sub>1</sub>Φ<sub>21</sub></i>"
+   ]
+  },
+  {
+   "id": "MCQ-18",
+   "page": 9,
+   "prompt": "<p>Which equality follows from Stokes' theorem for a circuit boundary <i>C</i>?</p>",
+   "choices": [
+    "<i>∮ <sub>C</sub></i> <b><i>A</i></b> <i>· d</i> <b><i>ℓ</i></b> <i>=∫<sub>S</sub></i> <b><i>B</i></b> <i>· d</i> <b><i>a</i></b>",
+    "<i>∮ <sub>C</sub></i> <b><i>B</i></b> <i>· d</i> <b><i>ℓ</i></b> <i>=∫<sub>S</sub></i> <b><i>A</i></b> <i>· d</i> <b><i>a</i></b>",
+    "<i>∮ <sub>C</sub></i> <b><i>A</i></b> <i>· d</i> <b><i>ℓ</i></b> <i>=0</i> always",
+    "<i>∫<sub>S</sub></i> <b><i>B</i></b> <i>· d</i> <b><i>a</i></b> <i>=</i> ∇ <i>·</i> <b><i>A</i></b>"
+   ]
+  },
+  {
+   "id": "MCQ-19",
+   "page": 9,
+   "prompt": "<p>Why does <i>U=½∫</i> <b><i>j</i></b> <i>·</i> <b><i>A</i></b> <i>dV</i> contain one half?</p>",
+   "choices": [
+    "A total-potential sum counts each unordered source pair twice.",
+    "Only one spatial dimension contributes.",
+    "Half the current produces no field.",
+    "The vector potential has a factor-two error."
+   ]
+  },
+  {
+   "id": "MCQ-20",
+   "page": 10,
+   "prompt": "<p>What is vacuum magnetostatic energy density?</p>",
+   "choices": [
+    "<i>u<sub>B</sub>=μ<sub>0</sub>B/2</i>",
+    "<i>u<sub>B</sub>=-B<sup>2</sup>/(2μ<sub>0</sub>)</i>",
+    "<i>u<sub>B</sub>=B/(2μ<sub>0</sub>)</i>",
+    "<i>u<sub>B</sub>=B<sup>2</sup>/(2μ<sub>0</sub>)</i>"
+   ]
+  },
+  {
+   "id": "MCQ-21",
+   "page": 10,
+   "prompt": "<p>A linear inductor current doubles. How does stored magnetic energy change?</p>",
+   "choices": [
+    "It halves.",
+    "It is unchanged.",
+    "It doubles.",
+    "It becomes four times as large."
+   ]
+  },
+  {
+   "id": "MCQ-22",
+   "page": 10,
+   "prompt": "<p>Can a mutual magnetic cross term be negative?</p>",
+   "choices": [
+    "Only if vacuum permeability is negative.",
+    "No; every expansion term must be positive separately.",
+    "Yes; orientation can make it negative while total field energy remains nonnegative.",
+    "Only when both currents are zero."
+   ]
+  },
+  {
+   "id": "MCQ-23",
+   "page": 10,
+   "prompt": "<p>What boundary behavior is used to derive field-squared energy from the source-potential integral?</p>",
+   "choices": [
+    "Vector potential is zero at every point.",
+    "Fields and potentials decay so the remote surface term vanishes.",
+    "Current density is infinite at the boundary.",
+    "Flux through every open surface is zero."
+   ]
+  },
+  {
+   "id": "MCQ-24",
+   "page": 11,
+   "prompt": "<p>Why can <i>B<sup>2</sup>/(2μ<sub>0</sub>)</i> require additional matter accounting in a hysteretic material?</p>",
+   "choices": [
+    "All material currents vanish.",
+    "Matter stores and dissipates energy according to its constitutive history.",
+    "Vacuum permeability loses its units.",
+    "Magnetic field loses direction."
+   ]
+  },
+  {
+   "id": "MCQ-25",
+   "page": 11,
+   "prompt": "<p>Which relation defines a vector potential for magnetic field?</p>",
+   "choices": [
+    "<b><i>B</i></b> <i>=</i> ∇ <i>·</i> <b><i>A</i></b>",
+    "<b><i>B</i></b> <i>=∂</i> <b><i>A</i></b> <i>/∂ t</i> always",
+    "<b><i>B</i></b> <i>=-</i> ∇ <b><i>A</i></b>",
+    "<b><i>B</i></b> <i>=</i> ∇ <i>×</i> <b><i>A</i></b>"
+   ]
+  },
+  {
+   "id": "MCQ-26",
+   "page": 11,
+   "prompt": "<p>Which is a gauge transformation of the vector potential?</p>",
+   "choices": [
+    "<b><i>A</i></b> <i>'=</i> <b><i>A</i></b> <i>+</i> ∇ <i>χ</i>",
+    "<b><i>A</i></b> <i>'=</i> <b><i>A</i></b> <i>+</i> <b><i>B</i></b>",
+    "<b><i>A</i></b> <i>'=χ</i> <b><i>B</i></b> for any <i>χ</i>",
+    "<b><i>A</i></b> <i>'=</i> ∇ <i>×</i> <b><i>A</i></b>"
+   ]
+  },
+  {
+   "id": "MCQ-27",
+   "page": 11,
+   "prompt": "<p>Why is a closed circulation of <b><i>A</i></b> gauge invariant for a smooth single-valued gauge?</p>",
+   "choices": [
+    "The magnetic field changes by the same amount.",
+    "Closed paths contain no vector potential.",
+    "The closed integral of ∇ <i>χ</i> is zero.",
+    "The gauge function must be zero everywhere."
+   ]
+  },
+  {
+   "id": "MCQ-28",
+   "page": 11,
+   "prompt": "<p>What happens to an open-path integral of <b><i>A</i></b> under a gauge change?</p>",
+   "choices": [
+    "It becomes magnetic energy.",
+    "It must vanish for every path.",
+    "It changes by the gauge-function difference between endpoints.",
+    "It is always invariant by itself."
+   ]
+  },
+  {
+   "id": "MCQ-29",
+   "page": 12,
+   "prompt": "<p>Which magnetostatic source integral is valid in unbounded vacuum under a standard steady gauge?</p>",
+   "choices": [
+    "<b><i>A</i></b> <i>(</i> <b><i>r</i></b> <i>)=μ<sub>0</sub>(4π)<sup>−1</sup>∫</i> <b><i>j</i></b> <i>(</i> <b><i>r</i></b> <i>')/|</i> <b><i>r</i></b> <i>-</i> <b><i>r</i></b> <i>'| dV'</i>",
+    "<b><i>A</i></b> <i>=</i> ∇ <i>·</i> <b><i>j</i></b>",
+    "<b><i>A</i></b> <i>=∫ B<sup>2</sup>dV</i>",
+    "<b><i>A</i></b> <i>=μ<sub>0</sub>ε<sub>0</sub></i> <b><i>j</i></b> pointwise"
+   ]
+  },
+  {
+   "id": "MCQ-30",
+   "page": 12,
+   "prompt": "<p>Why can direct calculation of <b><i>B</i></b> be easier than using <b><i>A</i></b> at a symmetry point?</p>",
+   "choices": [
+    "Vector potential never exists at a symmetry point.",
+    "Taking a curl may require off-axis knowledge of <b><i>A</i></b> even when symmetry fixes <b><i>B</i></b> directly.",
+    "Magnetic field has one component in all problems.",
+    "Gauge transformations forbid differentiation."
+   ]
+  },
+  {
+   "id": "MCQ-31",
+   "page": 12,
+   "prompt": "<p>Which statement about a point value of <b><i>A</i></b> is best?</p>",
+   "choices": [
+    "It is always zero outside current.",
+    "It is the uniquely measurable magnetic field.",
+    "It is gauge-dependent and not an observable by itself.",
+    "It has no role in physical theory."
+   ]
+  },
+  {
+   "id": "MCQ-32",
+   "page": 12,
+   "prompt": "<p>Why is topology relevant to a field-free region around excluded flux?</p>",
+   "choices": [
+    "Topology makes vacuum permeability vanish.",
+    "It removes gauge invariance.",
+    "A loop encircling the exclusion cannot be contracted to a point within the allowed region.",
+    "It forces local magnetic field to be infinite."
+   ]
+  },
+  {
+   "id": "MCQ-33",
+   "page": 12,
+   "prompt": "<p>Which nonrelativistic Hamiltonian shows minimal electromagnetic coupling?</p>",
+   "choices": [
+    "<i>H=(</i> <b><i>p</i></b> <i>-q</i> <b><i>A</i></b> <i>)<sup>2</sup>/(2m)+qφ</i>",
+    "<i>H=q</i> <b><i>A</i></b> <i>·</i> <b><i>B</i></b>",
+    "<i>H=</i> <b><i>p</i></b> <i><sup>2</sup>/(2m)-q</i> <b><i>B</i></b> for every particle",
+    "<i>H=m</i> <b><i>A</i></b> <i><sup>2</sup>/q</i>"
+   ]
+  },
+  {
+   "id": "MCQ-34",
+   "page": 13,
+   "prompt": "<p>How are canonical and kinetic momentum related in the stated convention?</p>",
+   "choices": [
+    "<i>m</i> <b><i>v</i></b> <i>=</i> <b><i>A</i></b> <i>-</i> <b><i>p</i></b>",
+    "<i>m</i> <b><i>v</i></b> <i>=</i> <b><i>p</i></b> <i>+q</i> <b><i>B</i></b>",
+    "<i>m</i> <b><i>v</i></b> <i>=</i> <b><i>p</i></b> <i>-q</i> <b><i>A</i></b>",
+    "<i>m</i> <b><i>v</i></b> <i>=q</i> <b><i>p</i></b>"
+   ]
+  },
+  {
+   "id": "MCQ-35",
+   "page": 13,
+   "prompt": "<p>What magnetic phase contribution is accumulated along a path?</p>",
+   "choices": [
+    "<i>(q/</i>ℏ<i>)∫</i> <b><i>B</i></b> <i>· d</i> <b><i>ℓ</i></b>",
+    "<i>(q/</i>ℏ<i>)∫</i> <b><i>A</i></b> <i>· d</i> <b><i>ℓ</i></b>",
+    "<i>q</i>ℏ<i>∫ A<sup>2</sup>dt</i>",
+    "<i>∫</i> ∇ <i>·</i> <b><i>A</i></b> <i>dt</i> without constants"
+   ]
+  },
+  {
+   "id": "MCQ-36",
+   "page": 13,
+   "prompt": "<p>What is the scalar-potential phase contribution in the same convention?</p>",
+   "choices": [
+    "<i>∫φ<sup>2</sup>dt</i>",
+    "<i>-(q/</i>ℏ<i>)∫φ dt</i>",
+    "<i>q∫φ d</i> <b><i>ℓ</i></b>",
+    "<i>(q/</i>ℏ<i>)∫φ dt</i>"
+   ]
+  },
+  {
+   "id": "MCQ-37",
+   "page": 13,
+   "prompt": "<p>What extra relative phase arises for two paths enclosing magnetic flux <i>Φ<sub>B</sub></i>?</p>",
+   "choices": [
+    "<i>q/(</i>ℏ<i>Φ<sub>B</sub>)</i>",
+    "<i>qΦ<sub>B</sub>/</i>ℏ",
+    "<i>qB<sup>2</sup>/(2μ<sub>0</sub>)</i>",
+    "ℏ<i>Φ<sub>B</sub>/q</i>"
+   ]
+  },
+  {
+   "id": "MCQ-38",
+   "page": 13,
+   "prompt": "<p>What flux change produces a <i>2π</i> phase period for charge magnitude <i>|q|</i>?</p>",
+   "choices": [
+    "<i>|q|/h</i>",
+    "<i>h/|q|</i>",
+    "<i>2π h|q|</i>",
+    "ℏ<i>/|q|</i>"
+   ]
+  },
+  {
+   "id": "MCQ-39",
+   "page": 14,
+   "prompt": "<p>What is distinctive about the ideal Aharonov-Bohm geometry?</p>",
+   "choices": [
+    "Phase depends on an absolute gauge value at one point.",
+    "Particles pass through the strongest field.",
+    "Particles travel where local <b><i>B</i></b> is negligible while their paths enclose inaccessible flux.",
+    "Coherent interference is unnecessary."
+   ]
+  },
+  {
+   "id": "MCQ-40",
+   "page": 14,
+   "prompt": "<p>If solenoid current reverses in an Aharonov-Bohm experiment, what happens ideally?</p>",
+   "choices": [
+    "The electron charge reverses.",
+    "The pattern cannot change.",
+    "The flux and phase shift reverse sign.",
+    "The phase magnitude becomes zero."
+   ]
+  },
+  {
+   "id": "MCQ-41",
+   "page": 14,
+   "prompt": "<p>How does a wavefunction participate in a gauge transformation?</p>",
+   "choices": [
+    "Its phase changes so gauge-covariant probabilities and currents remain invariant.",
+    "Its mass changes.",
+    "Its probability becomes gauge-dependent.",
+    "It must vanish everywhere."
+   ]
+  },
+  {
+   "id": "MCQ-42",
+   "page": 14,
+   "prompt": "<p>A charge crosses a thin field strip of width <i>w</i>. What transverse impulse appears in the weak classical limit?</p>",
+   "choices": [
+    "<i>Δ p<sub>⊥</sub> =0</i> for every strip",
+    "<i>Δ p<sub>⊥</sub> =qBw</i>",
+    "<i>Δ p<sub>⊥</sub> =qB/w</i>",
+    "<i>Δ p<sub>⊥</sub> =qvBw</i>"
+   ]
+  },
+  {
+   "id": "MCQ-43",
+   "page": 14,
+   "prompt": "<p>What is the general relation between electric field and potentials?</p>",
+   "choices": [
+    "<b><i>E</i></b> <i>=∂φ/∂ t</i>",
+    "<b><i>E</i></b> <i>=-</i> ∇ <i>φ-∂</i> <b><i>A</i></b> <i>/∂ t</i>",
+    "<b><i>E</i></b> <i>=</i> ∇ <i>×</i> <b><i>A</i></b>",
+    "<b><i>E</i></b> <i>=-</i> ∇ <i>φ</i> always"
+   ]
+  },
+  {
+   "id": "MCQ-44",
+   "page": 15,
+   "prompt": "<p>Which law replaces ∇ <i>×</i> <b><i>E</i></b> <i>=0</i> in general dynamics?</p>",
+   "choices": [
+    "∇ <i>×</i> <b><i>E</i></b> <i>=</i> <b><i>B</i></b>",
+    "∇ <i>×</i> <b><i>E</i></b> <i>=ρ/ε<sub>0</sub></i>",
+    "∇ <i>×</i> <b><i>E</i></b> <i>=μ<sub>0</sub></i> <b><i>j</i></b>",
+    "∇ <i>×</i> <b><i>E</i></b> <i>=-∂</i> <b><i>B</i></b> <i>/∂ t</i>"
+   ]
+  },
+  {
+   "id": "MCQ-45",
+   "page": 15,
+   "prompt": "<p>What term completes Ampere's law for a changing electric field?</p>",
+   "choices": [
+    "<i>ρ</i> <b><i>E</i></b>",
+    "<i>B<sup>2</sup>/(2μ<sub>0</sub>)</i>",
+    "<i>μ<sub>0</sub>ε<sub>0</sub> ∂</i> <b><i>E</i></b> <i>/∂ t</i>",
+    "<i>-</i> ∇ <i>φ</i>"
+   ]
+  },
+  {
+   "id": "MCQ-46",
+   "page": 15,
+   "prompt": "<p>Why is <i>½∫</i> <b><i>j</i></b> <i>·</i> <b><i>A</i></b> <i>dV</i> not a general dynamical energy formula?</p>",
+   "choices": [
+    "Vector potential cannot exist in dynamics.",
+    "The factor one half changes with time units.",
+    "Fields can carry and transport energy through source-free regions during radiation.",
+    "Current density vanishes in static problems."
+   ]
+  },
+  {
+   "id": "MCQ-47",
+   "page": 15,
+   "prompt": "<p>A plane electromagnetic wave travels through source-free vacuum. What is true?</p>",
+   "choices": [
+    "Its electric curl is zero at every instant.",
+    "It is electrostatic potential only.",
+    "It has nonzero field energy and Poynting flux although local <i>ρ</i> and <b><i>j</i></b> vanish.",
+    "It has zero energy because there are no local sources."
+   ]
+  },
+  {
+   "id": "MCQ-48",
+   "page": 15,
+   "prompt": "<p>What does <i>η=ω L/c&lt;&lt;1</i> suggest?</p>",
+   "choices": [
+    "Retardation across a device may be small enough for a quasistatic approximation.",
+    "All time derivatives vanish exactly.",
+    "Magnetic field is exactly uniform.",
+    "The device is necessarily quantum mechanical."
+   ]
+  },
+  {
+   "id": "MCQ-49",
+   "page": 16,
+   "prompt": "<p>Which statement is general in classical electromagnetism rather than static only?</p>",
+   "choices": [
+    "<b><i>E</i></b> <i>=-</i> ∇ <i>φ</i>",
+    "<b><i>F</i></b> <i>=q(</i> <b><i>E</i></b> <i>+</i> <b><i>v</i></b> <i>×</i> <b><i>B</i></b> <i>)</i>",
+    "∇ <i>×</i> <b><i>E</i></b> <i>=0</i>",
+    "∇ <i>×</i> <b><i>B</i></b> <i>=μ<sub>0</sub></i> <b><i>j</i></b> without displacement current"
+   ]
+  },
+  {
+   "id": "MCQ-50",
+   "page": 16,
+   "prompt": "<p>Which workflow best audits a proposed magnetostatic solution?</p>",
+   "choices": [
+    "Ignore boundaries when dimensions are correct.",
+    "Assume every drawn field is static.",
+    "Use any energy formula without controlled variables.",
+    "State sources and reservoirs, estimate dynamic scale ratios, solve reduced laws, then check conservation, gauge invariance, and limits."
+   ]
+  },
+  {
+   "id": "FRQ-01",
+   "page": 16,
+   "title": "Rectangular loop torque",
+   "prompt": "<p><b>Context.</b> A rigid rectangular loop of sides <i>a</i> and <i>b</i> carries steady current <i>I</i> in a uniform field <b><i>B</i></b>. Its area normal makes angle <i>θ</i> with the field.</p><p><b>(a) (3 points)</b> Use the wire-force law to identify which sides form the torque-producing couple.</p><p><b>(b) (3 points)</b> Derive the torque magnitude and express the result using magnetic moment.</p><p><b>(c) (3 points)</b> Determine equilibrium orientations and classify their stability.</p><p><b>(d) (3 points)</b> Explain why net force can vanish while torque remains nonzero.</p>"
+  },
+  {
+   "id": "FRQ-02",
+   "page": 16,
+   "title": "Mechanical dipole potential",
+   "prompt": "<p><b>Context.</b> A maintained-current magnetic dipole of fixed magnitude rotates quasistatically in a uniform external field.</p><p><b>(a) (3 points)</b> Derive the reduced mechanical potential from torque.</p><p><b>(b) (3 points)</b> Use it to calculate the external work required to rotate from parallel to perpendicular.</p><p><b>(c) (3 points)</b> Explain why the result is not automatically the total energy change of all circuits and sources.</p><p><b>(d) (3 points)</b> Predict the effect of reversing current during the perpendicular configuration before release.</p>"
+  },
+  {
+   "id": "FRQ-03",
+   "page": 17,
+   "title": "Dipole translation in a field gradient",
+   "prompt": "<p><b>Context.</b> A small rigid loop with constrained moment moves along <i>x</i> through an external field <i>B(x)</i> parallel to its moment.</p><p><b>(a) (3 points)</b> Derive the leading force by subtracting forces on opposite sides.</p><p><b>(b) (3 points)</b> Recover the same force from virtual work.</p><p><b>(c) (3 points)</b> Find the work done by the field between positions <i>x<sub>1</sub></i> and <i>x<sub>2</sub></i>.</p><p><b>(d) (3 points)</b> State the dipole and quasistatic assumptions and one correction when they fail.</p>"
+  },
+  {
+   "id": "FRQ-04",
+   "page": 17,
+   "title": "Zero magnetic work and motor power",
+   "prompt": "<p><b>Context.</b> A conducting segment moves perpendicular to itself and to a steady magnetic field while an ideal source holds its current constant.</p><p><b>(a) (3 points)</b> Prove that the magnetic term does zero instantaneous work on each point charge.</p><p><b>(b) (3 points)</b> Decompose carrier motion into drift and bulk wire motion and explain mechanical power.</p><p><b>(c) (3 points)</b> Relate mechanical power magnitude to the ideal source exchange.</p><p><b>(d) (3 points)</b> Explain how resistance changes the energy ledger.</p>"
+  },
+  {
+   "id": "FRQ-05",
+   "page": 17,
+   "title": "Two maintained circuits and source work",
+   "prompt": "<p><b>Context.</b> Two steady-current loops move relative to one another while ideal regulators maintain <i>I<sub>1</sub></i> and <i>I<sub>2</sub></i>.</p><p><b>(a) (3 points)</b> Write the signed mutual flux relations and cross energy.</p><p><b>(b) (3 points)</b> Explain why relative motion induces electrical source work.</p><p><b>(c) (3 points)</b> Reconcile the positive prescribed-current cross energy with the negative reduced mechanical potential.</p><p><b>(d) (3 points)</b> Give a complete conservation statement for a quasistatic displacement.</p>"
+  },
+  {
+   "id": "FRQ-06",
+   "page": 17,
+   "title": "Fixed-charge and fixed-voltage capacitor",
+   "prompt": "<p><b>Context.</b> A parallel-plate capacitor changes geometry under either isolated fixed charge or ideal fixed voltage.</p><p><b>(a) (3 points)</b> Derive the force-related energy change at fixed charge.</p><p><b>(b) (3 points)</b> Derive the reduced mechanical potential at fixed voltage, including source work.</p><p><b>(c) (3 points)</b> Show why both ensembles predict the same attraction for the same instantaneous state.</p><p><b>(d) (3 points)</b> Map the lesson to maintained-current magnetics.</p>"
+  },
+  {
+   "id": "FRQ-07",
+   "page": 18,
+   "title": "Mutual energy from flux and vector potential",
+   "prompt": "<p><b>Context.</b> A circuit <i>C<sub>1</sub></i> carrying <i>I<sub>1</sub></i> is placed in the magnetostatic field of a separate circuit <i>C<sub>2</sub></i>.</p><p><b>(a) (3 points)</b> Build the arbitrary-loop interaction by tiling a spanning surface with small loops.</p><p><b>(b) (3 points)</b> Convert the flux integral to a vector-potential circulation.</p><p><b>(c) (3 points)</b> Explain gauge invariance of the closed circulation.</p><p><b>(d) (3 points)</b> State when reciprocity <i>I<sub>1</sub>Φ<sub>21</sub>=I<sub>2</sub>Φ<sub>12</sub></i> is expected.</p>"
+  },
+  {
+   "id": "FRQ-08",
+   "page": 18,
+   "title": "Distributed current energy and gauge audit",
+   "prompt": "<p><b>Context.</b> A localized, divergence-free steady current density generates its own vector potential in vacuum.</p><p><b>(a) (3 points)</b> Explain the origin of the factor one half in the source-potential energy.</p><p><b>(b) (3 points)</b> Show that the total integral is gauge invariant under suitable boundary conditions.</p><p><b>(c) (3 points)</b> Explain why its integrand is not a unique local energy density.</p><p><b>(d) (3 points)</b> Identify two ways the formula can fail or diverge.</p>"
+  },
+  {
+   "id": "FRQ-09",
+   "page": 18,
+   "title": "Field energy and inductance",
+   "prompt": "<p><b>Context.</b> A localized linear magnetostatic current distribution is in vacuum.</p><p><b>(a) (3 points)</b> Transform the source-potential energy into the field-squared expression.</p><p><b>(b) (3 points)</b> Derive <i>U=LI<sup>2</sup>/2</i> by building current from zero.</p><p><b>(c) (3 points)</b> Explain how signed mutual terms coexist with positive total energy.</p><p><b>(d) (3 points)</b> State modifications needed for magnetic matter or infinite ideal geometries.</p>"
+  },
+  {
+   "id": "FRQ-10",
+   "page": 18,
+   "title": "Coupled-circuit energy matrix and stability",
+   "prompt": "<p><b>Context.</b> Two linear reciprocal circuits have self-inductances <i>L<sub>1</sub>,L<sub>2</sub>&gt;0</i>, signed mutual inductance <i>M</i>, and independently prescribed currents <i>I<sub>1</sub>,I<sub>2</sub></i>.</p><p><b>(a) (3 points)</b> Write the complete magnetostatic energy and explain the coefficient of the mutual term.</p><p><b>(b) (3 points)</b> Use positivity for every current pair to derive a bound on <i>M</i>.</p><p><b>(c) (3 points)</b> Interpret equality in the bound and identify what makes the sign of <i>M</i> change.</p><p><b>(d) (3 points)</b> Explain why a negative mutual term need not imply negative total energy.</p>"
+  },
+  {
+   "id": "FRQ-11",
+   "page": 18,
+   "title": "Gauge transformation and observable audit",
+   "prompt": "<p><b>Context.</b> In a simply connected magnetostatic region, two descriptions are related by <b><i>A</i></b> <i>'=</i> <b><i>A</i></b> <i>+</i> ∇ <i>χ</i>, where <i>χ</i> is smooth and single-valued.</p><p><b>(a) (3 points)</b> Show directly that both descriptions produce the same magnetic field.</p><p><b>(b) (3 points)</b> Compare open-path and closed-path integrals of the two vector potentials.</p><p><b>(c) (3 points)</b> Show why the steady-current total <i>½∫</i> <b><i>j</i></b> <i>·</i> <b><i>A</i></b> <i>dV</i> is unchanged for a localized divergence-free current.</p><p><b>(d) (3 points)</b> Classify a point value of <b><i>A</i></b>, magnetic flux, and a closed quantum phase as representation-dependent or observable.</p>"
+  },
+  {
+   "id": "FRQ-12",
+   "page": 19,
+   "title": "Vector potential outside a long solenoid",
+   "prompt": "<p><b>Context.</b> An ideal long solenoid of radius <i>R</i> carries steady current and has uniform interior field <i>B<sub>0</sub></i> <b><i>z</i></b> <i>̂</i> with negligible exterior magnetic field.</p><p><b>(a) (3 points)</b> Use circular symmetry and Stokes' theorem to find a convenient azimuthal vector potential for <i>r&lt;R</i>.</p><p><b>(b) (3 points)</b> Find the corresponding vector potential for <i>r&gt;R</i>.</p><p><b>(c) (3 points)</b> Verify the exterior curl is zero while the circulation is nonzero.</p><p><b>(d) (3 points)</b> Explain why the exterior potential cannot be dismissed as physically irrelevant in a coherent quantum experiment.</p>"
+  },
+  {
+   "id": "FRQ-13",
+   "page": 19,
+   "title": "Choosing between B and A",
+   "prompt": "<p><b>Context.</b> A research team must solve three magnetostatic tasks: force on a wire in a known field, flux linkage of a complicated loop, and the phase difference of two coherent charged-particle paths.</p><p><b>(a) (3 points)</b> Choose the most direct primary representation for each task and justify it.</p><p><b>(b) (3 points)</b> Explain how symmetry can make a direct field calculation shorter at a special point.</p><p><b>(c) (3 points)</b> Explain how a vector-potential calculation can be shorter for flux, energy, or phase.</p><p><b>(d) (3 points)</b> Propose a cross-check that prevents gauge or sign mistakes in each representation.</p>"
+  },
+  {
+   "id": "FRQ-14",
+   "page": 19,
+   "title": "Minimal coupling and momentum",
+   "prompt": "<p><b>Context.</b> A nonrelativistic particle of charge <i>q</i> moves in prescribed electromagnetic potentials with Hamiltonian <i>H=(</i> <b><i>p</i></b> <i>-q</i> <b><i>A</i></b> <i>)<sup>2</sup>/(2m)+qφ</i>.</p><p><b>(a) (3 points)</b> Identify canonical and kinetic momentum and derive the velocity from Hamilton's equation.</p><p><b>(b) (3 points)</b> Explain how a gauge transformation changes canonical quantities while leaving mechanical velocity invariant.</p><p><b>(c) (3 points)</b> Write the electromagnetic contribution to phase along a spacetime path.</p><p><b>(d) (3 points)</b> Recover the qualitative Lorentz-force content and state why <b><i>A</i></b> is not merely a calculation trick.</p>"
+  },
+  {
+   "id": "FRQ-15",
+   "page": 19,
+   "title": "Closed-path phase and magnetic flux",
+   "prompt": "<p><b>Context.</b> Two coherent paths from source <i>S</i> to detector <i>D</i> form a closed contour when one path is traversed forward and the other backward. The enclosed magnetic flux is <i>Φ<sub>B</sub></i>.</p><p><b>(a) (3 points)</b> Derive the magnetic relative phase in terms of a closed vector-potential circulation.</p><p><b>(b) (3 points)</b> Use Stokes' theorem to express the result through flux and determine its sign dependence.</p><p><b>(c) (3 points)</b> Find the flux period that returns the interference pattern to itself for charge magnitude <i>|q|</i>.</p><p><b>(d) (3 points)</b> Explain why the phase is observable although either open-path integral is gauge-dependent.</p>"
+  },
+  {
+   "id": "FRQ-16",
+   "page": 20,
+   "title": "Aharonov-Bohm experiment and controls",
+   "prompt": "<p><b>Context.</b> A coherent electron beam is split around a magnetically shielded long solenoid and recombined on a position-sensitive detector.</p><p><b>(a) (3 points)</b> Predict the ideal signal as solenoid flux varies and explain the underlying phase.</p><p><b>(b) (3 points)</b> State why the result is not explained by a local classical magnetic force along the arms.</p><p><b>(c) (3 points)</b> Design at least three controls that distinguish flux phase from stray-field or electrostatic artifacts.</p><p><b>(d) (3 points)</b> Explain what the experiment establishes about potentials, gauge invariance, and topology.</p>"
+  },
+  {
+   "id": "FRQ-17",
+   "page": 20,
+   "title": "Thin magnetic strip and the classical limit",
+   "prompt": "<p><b>Context.</b> A charged particle of longitudinal speed <i>v</i> crosses a narrow region of uniform transverse magnetic field <i>B</i> and width <i>w</i>. Deflection is small.</p><p><b>(a) (3 points)</b> Calculate the transverse classical impulse.</p><p><b>(b) (3 points)</b> Relate the same result to the transverse gradient of accumulated quantum phase.</p><p><b>(c) (3 points)</b> State the approximations that make the comparison valid.</p><p><b>(d) (3 points)</b> Explain how the result differs conceptually from an ideal field-free Aharonov-Bohm path.</p>"
+  },
+  {
+   "id": "FRQ-18",
+   "page": 20,
+   "title": "Static and dynamic law classification",
+   "prompt": "<p><b>Context.</b> A student proposes using electrostatic and magnetostatic shortcuts in a device whose currents vary sinusoidally.</p><p><b>(a) (3 points)</b> Classify four relations: <b><i>B</i></b> <i>=</i> ∇ <i>×</i> <b><i>A</i></b>, <b><i>E</i></b> <i>=-</i> ∇ <i>φ</i>, ∇ <i>×</i> <b><i>B</i></b> <i>=μ<sub>0</sub></i> <b><i>j</i></b>, and the Lorentz force.</p><p><b>(b) (3 points)</b> Write the general replacements for the two static-only field relations.</p><p><b>(c) (3 points)</b> Use charge conservation to explain why displacement current is necessary.</p><p><b>(d) (3 points)</b> Give a dimensionless criterion for a quasistatic approximation and explain what it does not prove.</p>"
+  },
+  {
+   "id": "FRQ-19",
+   "page": 20,
+   "title": "Dynamic field energy and Poynting flux",
+   "prompt": "<p><b>Context.</b> A finite electromagnetic pulse travels through a source-free vacuum region where <i>ρ=0</i> and <b><i>j</i></b> <i>=0</i>.</p><p><b>(a) (3 points)</b> Write the local energy density and energy-flux vector.</p><p><b>(b) (3 points)</b> State Poynting's theorem and interpret it for the source-free region.</p><p><b>(c) (3 points)</b> Explain why a static source-potential energy formula cannot describe the pulse by itself.</p><p><b>(d) (3 points)</b> Propose a control-volume energy test for a numerical simulation of the pulse.</p>"
+  },
+  {
+   "id": "FRQ-20",
+   "page": 21,
+   "title": "Quasistatic capstone audit",
+   "prompt": "<p><b>Context.</b> A laboratory coil is moved and rotated near a driven source coil. A proposed analysis uses dipole force, mutual inductance, fixed-current energy, and instantaneous magnetostatic fields.</p><p><b>(a) (3 points)</b> Construct a system-boundary and reservoir ledger before any calculation.</p><p><b>(b) (3 points)</b> List the scale ratios and physical assumptions required for the proposed model.</p><p><b>(c) (3 points)</b> Give a calculation sequence that cross-checks force, energy, flux, and gauge invariance.</p><p><b>(d) (3 points)</b> Describe the first corrections needed when the quasistatic model fails.</p>"
+  }
+ ]
+});

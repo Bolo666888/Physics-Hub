@@ -1,0 +1,602 @@
+Feynman.add('1-37', 'answers', {
+ "MCQ-01": {
+  "answer": "C",
+  "page": 7,
+  "why": "<p>Each electron creates one localized detection, yet many detections form a phase-dependent fringe distribution. This combination is neither a classical bullet mixture nor continuous classical charge deposition.</p><p>It states both event localization and amplitude-based statistics.</p>",
+  "other": {
+   "A": "<p>Detectors record whole electron events, not fractional charge smeared across the screen.</p>",
+   "B": "<p>Ordinary unknown classical routes would make probabilities add without the observed cross term.</p>",
+   "D": "<p>A run yields one recorded location, not simultaneous deposits at every fringe.</p>"
+  }
+ },
+ "MCQ-02": {
+  "answer": "A",
+  "page": 7,
+  "why": "<p>Quantum probabilities refer to operationally specified preparation and outcome conditions, including any marker or environmental record included in the event.</p><p>It defines what is repeated and what counts as the outcome.</p>",
+  "other": {
+   "B": "<p>An unmeasured trajectory picture need not correspond to an event.</p>",
+   "C": "<p>Brand does not specify physical preparation or final state.</p>",
+   "D": "<p>Expectation alone does not create the experimental event.</p>"
+  }
+ },
+ "MCQ-03": {
+  "answer": "D",
+  "page": 8,
+  "why": "<p>At fixed electron energy and apparatus, lowering current spreads the same type of events farther apart in time. Charge per electron and click calibration remain unchanged.</p><p>It separates event rate from quantum event size.</p>",
+  "other": {
+   "A": "<p>Elementary charge does not scale with beam rate.</p>",
+   "B": "<p>Source intensity does not reconfigure the barrier.</p>",
+   "C": "<p>Planck's constant is universal.</p>"
+  }
+ },
+ "MCQ-04": {
+  "answer": "B",
+  "page": 8,
+  "why": "<p>Quantum objects have localized detection events but use complex superposition to predict probabilities. Neither classical category alone includes both rules.</p><p>It replaces metaphor with operational structure.</p>",
+  "other": {
+   "A": "<p>Electron detections contradict a continuous water-wave model.</p>",
+   "C": "<p>Classical particles add probabilities, while waves add amplitudes.</p>",
+   "D": "<p>The phrase does not supply an exact next-click prediction.</p>"
+  }
+ },
+ "MCQ-05": {
+  "answer": "A",
+  "page": 8,
+  "why": "<p>For a specified state and measurement, quantum mechanics calculates outcome probabilities. Repeated frequencies approach those values within statistical fluctuation.</p><p>Probabilistic prediction is the central operational claim.</p>",
+  "other": {
+   "B": "<p>Apparatus color is irrelevant to the general theory.</p>",
+   "C": "<p>Quantum predictions are among the most reproducible in science.</p>",
+   "D": "<p>The rules presented do not supply exact hidden trajectories.</p>"
+  }
+ },
+ "MCQ-06": {
+  "answer": "C",
+  "page": 8,
+  "why": "<p>Each bullet uses one exclusive route, and the both-open ensemble is an ordinary mixture when route weights are built into <i>P<sub>1</sub></i> and <i>P<sub>2</sub></i>.</p><p>It is the lecture's no-interference benchmark.</p>",
+  "other": {
+   "A": "<p>Classical bullet probabilities have no relative phase to cancel.</p>",
+   "B": "<p>Exclusive alternatives contribute positively.</p>",
+   "D": "<p>Squaring a probability sum confuses probabilities with amplitudes.</p>"
+  }
+ },
+ "MCQ-07": {
+  "answer": "B",
+  "page": 9,
+  "why": "<p>Use total probability:</p><span data-pending=\"1-37A-09-28\"></span><p>It includes both mutually exclusive route frequencies.</p>",
+  "other": {
+   "A": "<p>It adds conditional values without route weights.</p>",
+   "C": "<p>It results from subtracting rather than adding one contribution.</p>",
+   "D": "<p>It omits the dominant route-1 contribution.</p>"
+  }
+ },
+ "MCQ-08": {
+  "answer": "D",
+  "page": 9,
+  "why": "<p>The count fraction estimates probability mass in the bin. Dividing by bin width converts that mass into probability per unit <i>x</i>.</p><p>Its integral-like sum <i>Σ<sub>i</sub>p̂<sub>i</sub>Δ x</i> equals one.</p>",
+  "other": {
+   "A": "<p>It inverts the observed fraction.</p>",
+   "B": "<p>Multiplying counts cannot produce a normalized density.</p>",
+   "C": "<p>This estimates bin probability, not density when widths matter.</p>"
+  }
+ },
+ "MCQ-09": {
+  "answer": "D",
+  "page": 9,
+  "why": "<p>Poisson count standard deviation is approximately <i>√(N)</i>. Dividing by mean count gives relative fluctuation <i>1/√(N)</i>.</p><p>Quadrupling counts roughly halves relative noise.</p>",
+  "other": {
+   "A": "<p>Relative uncertainty decreases, rather than grows linearly, with data.</p>",
+   "B": "<p>It grows even faster and has the wrong behavior.</p>",
+   "C": "<p>Statistical improvement is not as fast as <i>1/N<sup>2</sup></i>.</p>"
+  }
+ },
+ "MCQ-10": {
+  "answer": "A",
+  "page": 9,
+  "why": "<p>The detector receives indivisible bullets of fixed type. Lower rate creates fewer impacts, not weaker fragments.</p><p>It captures the discrete-arrival property used in the comparison.</p>",
+  "other": {
+   "B": "<p>The probability distribution spans many positions.</p>",
+   "C": "<p>Random firing and scattering need not be periodic.</p>",
+   "D": "<p>Counting many impacts measures the curve.</p>"
+  }
+ },
+ "MCQ-11": {
+  "answer": "C",
+  "page": 10,
+  "why": "<p>Conditional distributions (P(x|1)) and (P(x|2)) each integrate to one. Their mixture must be weighted by (P<i>1</i>) and (P<i>2</i>).</p><p>It identifies the normalization mismatch.</p>",
+  "other": {
+   "A": "<p>Ordinary conditional probabilities are real nonnegative numbers.</p>",
+   "B": "<p>The scenario is the classical no-interference benchmark.</p>",
+   "D": "<p>Bin width matters for density but does not remove route weighting.</p>"
+  }
+ },
+ "MCQ-12": {
+  "answer": "B",
+  "page": 10,
+  "why": "<p>The Poisson scale is</p><span data-pending=\"1-37A-10-27\"></span><p>It is the square root of the expected count.</p>",
+  "other": {
+   "A": "<p>It gives the mean rather than its standard-deviation scale.</p>",
+   "C": "<p>It is twice the correct value.</p>",
+   "D": "<p>It squares rather than square-roots the count.</p>"
+  }
+ },
+ "MCQ-13": {
+  "answer": "A",
+  "page": 10,
+  "why": "<p>Linear wave equations superpose displacements or complex amplitudes. Intensity is calculated after the total amplitude is formed.</p><p>This ordering creates interference.</p>",
+  "other": {
+   "B": "<p>Adding intensities prematurely removes phase dependence.</p>",
+   "C": "<p>Wavelength squares are not superposed fields.</p>",
+   "D": "<p>Classical wave intensity is not a detector-event probability in this comparison.</p>"
+  }
+ },
+ "MCQ-14": {
+  "answer": "D",
+  "page": 10,
+  "why": "<p>Writing amplitudes in magnitude-phase form and multiplying the sum by its complex conjugate gives the real cross term <i>2√(I<sub>1</sub>I<sub>2</sub>)cosδ</i>.</p><p>It supplies constructive and destructive signs through cosine.</p>",
+  "other": {
+   "A": "<p>It has wrong dimensions for an intensity cross term.</p>",
+   "B": "<p>Difference alone ignores phase.</p>",
+   "C": "<p>It does not arise from complex expansion.</p>"
+  }
+ },
+ "MCQ-15": {
+  "answer": "B",
+  "page": 11,
+  "why": "<p>Equal in-phase amplitudes each have magnitude <i>√(I<sub>0</sub>)</i>. Their sum has magnitude <i>2√(I<sub>0</sub>)</i>, whose square is <i>4I<sub>0</sub></i>.</p><p>Coherent amplitude doubling produces intensity quadrupling locally.</p>",
+  "other": {
+   "A": "<p>It ignores the second wave.</p>",
+   "C": "<p><i>2I<sub>0</sub></i> is the incoherent sum.</p>",
+   "D": "<p>Zero occurs for opposite phase.</p>"
+  }
+ },
+ "MCQ-16": {
+  "answer": "C",
+  "page": 11,
+  "why": "<p>A phase of <i>π</i> reverses one equal amplitude, so their vector sum is zero at that position.</p><p>It states the ideal local cancellation.</p>",
+  "other": {
+   "A": "<p>Maximum occurs at equal phase.</p>",
+   "B": "<p>Twice the incoherent sum is the constructive equal-path maximum.</p>",
+   "D": "<p>The result is precisely defined given equal amplitudes and phase.</p>"
+  }
+ },
+ "MCQ-17": {
+  "answer": "D",
+  "page": 11,
+  "why": "<p>Amplitude magnitudes are <i>3</i> and <i>2</i>, so</p><span data-pending=\"1-37A-11-25\"></span><p>It uses the coherent maximum formula.</p>",
+  "other": {
+   "A": "<p><i>13</i> is the incoherent sum <i>9+4</i>.</p>",
+   "B": "<p>It subtracts intensities rather than adding amplitudes.</p>",
+   "C": "<p>It squares the intensity sum.</p>"
+  }
+ },
+ "MCQ-18": {
+  "answer": "A",
+  "page": 11,
+  "why": "<p>Equal coherent amplitudes can range from zero to the full constructive maximum, so normalized contrast is</p><span data-pending=\"1-37A-11-26\"></span><p>It is maximum possible visibility.</p>",
+  "other": {
+   "B": "<p>It understates ideal contrast.</p>",
+   "C": "<p>Visibility defined this way cannot exceed one.</p>",
+   "D": "<p>Zero describes no fringe contrast.</p>"
+  }
+ },
+ "MCQ-19": {
+  "answer": "C",
+  "page": 12,
+  "why": "<p>Phase from path difference is <i>2πΔ r/λ</i>. With <i>Δ r=λ/2</i>, the phase is <i>π</i>.</p><p>Half a wavelength reverses phase.</p>",
+  "other": {
+   "A": "<p>It corresponds to a quarter-wavelength path difference.</p>",
+   "B": "<p>It corresponds to one whole wavelength.</p>",
+   "D": "<p>It corresponds to two wavelengths.</p>"
+  }
+ },
+ "MCQ-20": {
+  "answer": "B",
+  "page": 12,
+  "why": "<p>The cross term is proportional to <i>cosδ</i>. Since <i>cos(π/2)=0</i>, it vanishes at that location.</p><p>It follows directly from the cosine.</p>",
+  "other": {
+   "A": "<p>Maximum positive occurs at <i>δ=0</i>.</p>",
+   "C": "<p>Maximum negative occurs at <i>δ=π</i>.</p>",
+   "D": "<p>The cross term is not the simple intensity product.</p>"
+  }
+ },
+ "MCQ-21": {
+  "answer": "B",
+  "page": 12,
+  "why": "<p>Wave or quantum interference changes the spatial distribution. Regions of suppression are balanced by enhanced regions, leaving the integrated total consistent with conservation and normalization.</p><p>Redistribution is the correct global accounting.</p>",
+  "other": {
+   "A": "<p>Interference does not convert missing counts into rest mass.</p>",
+   "C": "<p>Detectors record nonnegative events only.</p>",
+   "D": "<p>Probability distributions must be normalized.</p>"
+  }
+ },
+ "MCQ-22": {
+  "answer": "A",
+  "page": 12,
+  "why": "<p>Fixed click size and one-detector-at-a-time events show that charge is deposited in localized identical units while rate changes.</p><p>It states the quantum's detection signature.</p>",
+  "other": {
+   "B": "<p>A continuous fluid would permit arbitrarily small proportional deposits.</p>",
+   "C": "<p>Electron rest mass does not depend on beam current.</p>",
+   "D": "<p>Classical wave height is continuous rather than equal lump detection.</p>"
+  }
+ },
+ "MCQ-23": {
+  "answer": "D",
+  "page": 13,
+  "why": "<p>Self-interference does not require overlapping electrons. Each trial samples the same coherent probability distribution, and many independent dots reveal it.</p><p>It is observed in low-flux interference experiments.</p>",
+  "other": {
+   "A": "<p>The bullet sum applies to distinguishable classical routes.</p>",
+   "B": "<p>Repetition defines the statistical distribution.</p>",
+   "C": "<p>One electron produces one whole screen event.</p>"
+  }
+ },
+ "MCQ-24": {
+  "answer": "C",
+  "page": 13,
+  "why": "<p>Matter wavelength is inversely proportional to momentum:</p><span data-pending=\"1-37A-13-26\"></span><p>It is de Broglie's relation.</p>",
+  "other": {
+   "A": "<p>It is inverse wavelength.</p>",
+   "B": "<p>Its dimensions are not length.</p>",
+   "D": "<p>It inserts an unnecessary speed of light.</p>"
+  }
+ },
+ "MCQ-25": {
+  "answer": "D",
+  "page": 13,
+  "why": "<p>Small-angle maxima satisfy <i>dθ≈ mλ</i>, and <i>x≈ Lθ</i>. Adjacent orders are separated by <i>λ L/d</i>.</p><p>It has correct units and limits.</p>",
+  "other": {
+   "A": "<p>It is inverse length rather than length.</p>",
+   "B": "<p>It grows with slit separation in the wrong direction.</p>",
+   "C": "<p>It uses <i>d/L</i> rather than <i>L/d</i>.</p>"
+  }
+ },
+ "MCQ-26": {
+  "answer": "B",
+  "page": 13,
+  "why": "<p>Convert <i>0.10 nm=1.0×10<sup>−10</sup> m</i>:</p><span data-pending=\"1-37A-14-27\"></span><p>It follows the paraxial formula.</p>",
+  "other": {
+   "A": "<p>It is larger by <i>10<sup>5</sup></i>.</p>",
+   "C": "<p>It is larger by <i>100</i>.</p>",
+   "D": "<p>It ignores geometric magnification <i>L/d</i>.</p>"
+  }
+ },
+ "MCQ-27": {
+  "answer": "C",
+  "page": 14,
+  "why": "<p>Indistinguishable alternatives interfere, so complex amplitudes combine before the Born rule is applied.</p><p>It preserves phase and generates the cross term.</p>",
+  "other": {
+   "A": "<p>It is valid for distinguishable or decohered alternatives, not always.</p>",
+   "B": "<p>Complex absolute squares, not raw squares, give probability.</p>",
+   "D": "<p>Adding magnitudes discards relative phase.</p>"
+  }
+ },
+ "MCQ-28": {
+  "answer": "A",
+  "page": 14,
+  "why": "<p>The amplitudes cancel exactly: <i>φ<sub>1</sub>+φ<sub>2</sub>=0</i>, so the weight is <i>|0|<sup>2</sup>=0</i>.</p><p>Opposite equal amplitudes produce a dark point.</p>",
+  "other": {
+   "B": "<p><i>0.18</i> is the sum of separate probabilities.</p>",
+   "C": "<p>It adds magnitudes but does not square.</p>",
+   "D": "<p>It keeps only one path's probability.</p>"
+  }
+ },
+ "MCQ-29": {
+  "answer": "B",
+  "page": 14,
+  "why": "<p>The Born rule maps many amplitudes with different phases to the same probability. A later reference amplitude can reveal those hidden relative phases through a cross term.</p><p>Absolute squaring loses the needed relational angle.</p>",
+  "other": {
+   "A": "<p>Probabilities contain no phase.</p>",
+   "C": "<p>Proper probability sets are normalized.</p>",
+   "D": "<p>Complex amplitude addition is fundamental.</p>"
+  }
+ },
+ "MCQ-30": {
+  "answer": "D",
+  "page": 14,
+  "why": "<p>It explains how less available path can yield more local counts.</p>",
+  "other": {
+   "A": "<p>Electron number is conserved; no multiplication is required.</p>",
+   "B": "<p>The detector geometry need not change.</p>",
+   "C": "<p>The full distribution remains normalized.</p>"
+  }
+ },
+ "MCQ-31": {
+  "answer": "C",
+  "page": 15,
+  "why": "<p>The scattered photon becomes correlated with slit location. If the two photon states are distinguishable, ignoring them removes the electron cross term.</p><p>Path-correlated records are the physical criterion.</p>",
+  "other": {
+   "A": "<p>The electron remains detectable at the screen.</p>",
+   "B": "<p><i>h</i> is unchanged.</p>",
+   "D": "<p>Slits can remain physically open while coherence is lost.</p>"
+  }
+ },
+ "MCQ-32": {
+  "answer": "A",
+  "page": 15,
+  "why": "<p>Interference depends on the complete physical state, not on awareness. An unread but distinguishable environmental record still correlates with path.</p><p>It removes anthropocentric consciousness from the mechanism.</p>",
+  "other": {
+   "B": "<p>Quantum detection occurs in automated apparatus.</p>",
+   "C": "<p>Photon momentum is set by wavelength.</p>",
+   "D": "<p>Distinguishable records reduce rather than strengthen direct interference.</p>"
+  }
+ },
+ "MCQ-33": {
+  "answer": "D",
+  "page": 15,
+  "why": "<p>Fixed wavelength fixes energy <i>hc/λ</i> and momentum <i>h/λ</i> per photon. Lower intensity means fewer photons per time, so fewer electrons are tagged.</p><p>It identifies the probabilistic tagged fraction.</p>",
+  "other": {
+   "A": "<p>Individual photon energy does not scale with source intensity.</p>",
+   "B": "<p>Individual momentum is also fixed.</p>",
+   "C": "<p>Illumination intensity does not change aperture geometry.</p>"
+  }
+ },
+ "MCQ-34": {
+  "answer": "B",
+  "page": 15,
+  "why": "<p>It states the compensating limitation.</p>",
+  "other": {
+   "A": "<p>Spatial resolution worsens with increasing wavelength.</p>",
+   "C": "<p>Photon momentum decreases, not increases.</p>",
+   "D": "<p>Long wavelength undermines path knowledge.</p>"
+  }
+ },
+ "MCQ-35": {
+  "answer": "A",
+  "page": 16,
+  "why": "<p>For a photon,</p><span data-pending=\"1-37A-16-26\"></span><p>It follows both Planck and relativistic energy-momentum relations.</p>",
+  "other": {
+   "B": "<p>It has wrong dimensions and wavelength trend.</p>",
+   "C": "<p>It is the reciprocal of the correct expression times constants.</p>",
+   "D": "<p><i>hc/λ</i> is energy, not momentum.</p>"
+  }
+ },
+ "MCQ-36": {
+  "answer": "C",
+  "page": 16,
+  "why": "<p>Normalized identical marker states satisfy <i>D<sub>1</sub>=D<sub>2</sub></i>, so their inner product has magnitude one. They carry no path distinction.</p><p>No marker distinction leaves the ideal path cross term intact.</p>",
+  "other": {
+   "A": "<p>Zero overlap corresponds to orthogonal, perfectly distinguishable records.</p>",
+   "B": "<p>There is no universal half-overlap.</p>",
+   "D": "<p>Normalized state overlaps cannot be infinite.</p>"
+  }
+ },
+ "MCQ-37": {
+  "answer": "B",
+  "page": 16,
+  "why": "<p>Orthogonal marker states are perfectly distinguishable and have inner product zero. Tracing over the marker multiplies the electron cross term by zero.</p><p>It connects orthogonality to lost direct interference.</p>",
+  "other": {
+   "A": "<p>Unit overlap means identical markers.</p>",
+   "C": "<p>Normalized overlap magnitude cannot be two.</p>",
+   "D": "<p>Complex overlap does not create negative event counts.</p>"
+  }
+ },
+ "MCQ-38": {
+  "answer": "D",
+  "page": 17,
+  "why": "<p>If <i>30%</i> retains full fringes and <i>70%</i> contributes a comparable no-fringe background, the modulation is diluted to at most about <i>0.30</i> of full contrast.</p><p>It follows the weighted-mixture estimate.</p>",
+  "other": {
+   "A": "<p>The incoherent majority prevents full unconditioned visibility.</p>",
+   "B": "<p>It confuses tagged fraction with coherent fraction.</p>",
+   "C": "<p>It introduces an extra factor of ten.</p>"
+  }
+ },
+ "MCQ-39": {
+  "answer": "C",
+  "page": 17,
+  "why": "<p>Ordinary deletion changes a macroscopic record representation but does not reverse the many uncontrolled physical correlations created during measurement.</p><p>Decoherence concerns physical states, not human access to a file.</p>",
+  "other": {
+   "A": "<p>Coherence is not restored by forgetting or file deletion.</p>",
+   "B": "<p>Past scattering dynamics are not time reversed.</p>",
+   "D": "<p>Electron amplitudes are not set to zero by deletion.</p>"
+  }
+ },
+ "MCQ-40": {
+  "answer": "A",
+  "page": 17,
+  "why": "<p>When no complete-state record distinguishes the ways, their complex contributions lead to the same event and must be summed before applying <i>P=|φ|<sup>2</sup></i>.</p><p>It is the central superposition rule.</p>",
+  "other": {
+   "B": "<p>Post-measurement labels are not the predictive combination.</p>",
+   "C": "<p>Multiplying probabilities describes neither alternatives nor sequential conditional events here.</p>",
+   "D": "<p>Small amplitudes can be essential through interference.</p>"
+  }
+ },
+ "MCQ-41": {
+  "answer": "D",
+  "page": 17,
+  "why": "<p>Distinguishable final records define mutually exclusive complete events. An observer who ignores the record marginalizes by adding their nonnegative probabilities.</p><p>It is the exclusive-alternative rule.</p>",
+  "other": {
+   "A": "<p>Phase alone cannot combine exclusive recorded outcomes.</p>",
+   "B": "<p>Orthogonality removes the relevant cross term.</p>",
+   "C": "<p>Squaring probabilities is not the Born rule.</p>"
+  }
+ },
+ "MCQ-42": {
+  "answer": "C",
+  "page": 18,
+  "why": "<p>Total raw weight is <i>1+1+2=4</i>, so the third normalized probability is <i>2/4=1/2</i>.</p><p>It divides by the full weight sum.</p>",
+  "other": {
+   "A": "<p>Raw weight is not yet a probability and exceeds one.</p>",
+   "B": "<p>It would follow from equal three-way weights.</p>",
+   "D": "<p>This is the probability of either first outcome.</p>"
+  }
+ },
+ "MCQ-43": {
+  "answer": "B",
+  "page": 18,
+  "why": "<p>If every electron carried a fixed route and landing position independent of the other slit's state, the both-open distribution would be an ordinary mixture, contradicting the fringe.</p><p>It states exactly the simple model rejected.</p>",
+  "other": {
+   "A": "<p>More general contextual theories require additional assumptions and tests.</p>",
+   "C": "<p>Electron charge is measured independently and remains elementary.</p>",
+   "D": "<p>Empirical predictions do not uniquely select one interpretation.</p>"
+  }
+ },
+ "MCQ-44": {
+  "answer": "A",
+  "page": 18,
+  "why": "<p>Conditioning on marker result <i>m</i> selects (P(x|m)), which can differ from the unconditioned sum <i>Σ<sub>m</sub>P(m)P(x|m)</i>. Complementary subensembles may contain shifted fringes.</p><p>It describes how selection changes the statistical question.</p>",
+  "other": {
+   "B": "<p>Fundamental constants do not depend on data filtering.</p>",
+   "C": "<p>Charge is unchanged by postselection.</p>",
+   "D": "<p>Every conditional distribution still requires normalization.</p>"
+  }
+ },
+ "MCQ-45": {
+  "answer": "C",
+  "page": 18,
+  "why": "<p>The idealization removes uncontrolled external variables and specifies relevant endpoints. It does not mean one particular outcome is certain.</p><p>It matches the operational definition used for amplitude rules.</p>",
+  "other": {
+   "A": "<p>Quantum ideal experiments can remain intrinsically probabilistic.</p>",
+   "B": "<p>Apparatus can be massive and still well characterized.</p>",
+   "D": "<p>Probability is the primary predicted quantity.</p>"
+  }
+ },
+ "MCQ-46": {
+  "answer": "D",
+  "page": 19,
+  "why": "<p>For standard deviations of position and the corresponding momentum component,</p><span data-pending=\"1-37A-19-23\"></span><p>It is Heisenberg's position-momentum bound.</p>",
+  "other": {
+   "A": "<p>Adding quantities with different units is meaningless.</p>",
+   "B": "<p>The ratio has inappropriate dimensions.</p>",
+   "C": "<p>Simultaneously zero spreads are forbidden.</p>"
+  }
+ },
+ "MCQ-47": {
+  "answer": "A",
+  "page": 19,
+  "why": "<p>A spatially narrow state needs many wave-number components. Since <i>p<sub>x</sub>=</i>ℏ <i>k<sub>x</sub></i>, greater wave-number width means greater momentum spread.</p><p>It gives the Fourier origin of uncertainty.</p>",
+  "other": {
+   "B": "<p>Planck's constant is not adjustable.</p>",
+   "C": "<p>One wave number produces an extended plane wave, not localization.</p>",
+   "D": "<p>A trajectory does not remove the quantum width relation.</p>"
+  }
+ },
+ "MCQ-48": {
+  "answer": "B",
+  "page": 19,
+  "why": "<p>Calculate</p><span data-pending=\"1-37A-19-24\"></span><p>It has the proper magnitude and momentum units.</p>",
+  "other": {
+   "A": "<p>It divides by the position incorrectly by another <i>10<sup>18</sup></i>.</p>",
+   "C": "<p>It repeats the scale of ℏ without dividing by length.</p>",
+   "D": "<p>It has the wrong exponent and dimensional reasoning.</p>"
+  }
+ },
+ "MCQ-49": {
+  "answer": "C",
+  "page": 19,
+  "why": "<p>It explains why path precision removes visible interference.</p>",
+  "other": {
+   "A": "<p>Narrow momentum and exact position would violate the uncertainty bound.</p>",
+   "B": "<p>The proposal relies on momentum conservation.</p>",
+   "D": "<p>Electron wavelength is set by its momentum, not made infinite by plate uncertainty.</p>"
+  }
+ },
+ "MCQ-50": {
+  "answer": "D",
+  "page": 20,
+  "why": "<p>Macroscopic momentum makes <i>h/p</i> extraordinarily small. Finite detectors average over fine fringes, while thermal and environmental interactions rapidly carry path information.</p><p>It combines scale, resolution, and decoherence into the observed classical limit.</p>",
+  "other": {
+   "A": "<p>Quantum theory applies universally; classical mechanics is an effective limit.</p>",
+   "B": "<p>Every finite-momentum object has a de Broglie wavelength.</p>",
+   "C": "<p>Optical brightness of a click is irrelevant to matter-wave coherence.</p>"
+  }
+ },
+ "FRQ-01": {
+  "page": 25,
+  "why": "<p><b>(a)</b> Exclusive routes partition the ensemble, so</p><span data-pending=\"1-37A-25-17\"></span><p>This is the law of total probability, not amplitude superposition.</p><p><b>(b)</b></p><span data-pending=\"1-37A-25-18\"></span><p><b>(c)</b> Each registered object is one complete indestructible bullet. Lower source rate increases time between impacts but does not change mass or impact-unit size.</p><p><b>(d)</b> Routes must be mutually exclusive and exhaustive, route weights stable, detector response linear, and opening the other hole must not alter a route's conditional scattering distribution beyond the weights used.</p>",
+  "review": "<ul><li><b>(a), 3 points:</b> partition; weighted formula; probability interpretation.</li><li><b>(b), 3 points:</b> both products; addition; <i>0.060</i>.</li><li><b>(c), 3 points:</b> whole arrival; rate distinction; fixed event size.</li><li><b>(d), 3 points:</b> three relevant assumptions.</li></ul><p><b>Acceptable alternatives:</b> Equivalent phase conventions, normalized amplitude notations, or physically specified interferometers earn full credit when they predict the same recorded events. <b>Common errors:</b> Adding probabilities before coherent alternatives are complete, omitting normalization or units, or treating human knowledge as a which-path interaction.</p>"
+ },
+ "FRQ-02": {
+  "page": 25,
+  "why": "<p><b>(a)</b> Probability mass is</p><span data-pending=\"1-37A-25-19\"></span><p><b>(b)</b></p><span data-pending=\"1-37A-26-18\"></span><p><b>(c)</b> Count uncertainty is <i>√(125)=11.2</i>, with relative uncertainty <i>11.2/125=0.0894</i>, about <i>8.9%</i>. Density inherits the same fractional counting uncertainty before normalization covariance.</p><p><b>(d)</b> Fit a smooth no-fringe model and a phase-dependent fringe model to all bins using Poisson likelihood, inspect residual periodicity, replicate phase shifts, and compare improvement against preregistered significance or information criteria.</p>",
+  "review": "<ul><li><b>(a), 3 points:</b> fraction; arithmetic; interpretation.</li><li><b>(b), 3 points:</b> divide by width; value; units.</li><li><b>(c), 3 points:</b> square root; relative value; propagation statement.</li><li><b>(d), 3 points:</b> null model; statistical comparison; replication/control.</li></ul><p><b>Acceptable alternatives:</b> Equivalent phase conventions, normalized amplitude notations, or physically specified interferometers earn full credit when they predict the same recorded events. <b>Common errors:</b> Adding probabilities before coherent alternatives are complete, omitting normalization or units, or treating human knowledge as a which-path interaction.</p>"
+ },
+ "FRQ-03": {
+  "page": 26,
+  "why": "<p><b>(a)</b> With amplitudes <i>3e<sup>iφ</sup><sub>1</sub></i> and <i>2e<sup>iφ</sup><sub>2</sub></i>,</p><span data-pending=\"1-37A-26-19\"></span><p><b>(b)</b> <i>I<sub>max</sub>=25</i> at <i>δ=0</i>, and <i>I<sub>min</sub>=1</i> at <i>δ=π</i>.</p><p><b>(c)</b></p><span data-pending=\"1-37A-26-20\"></span><p><b>(d)</b> The cross term changes sign across position. Integrated over a complete symmetric pattern, constructive redistribution balances destructive redistribution; source power is not locally annihilated.</p>",
+  "review": "<ul><li><b>(a), 3 points:</b> amplitude roots; expansion; final phase formula.</li><li><b>(b), 3 points:</b> both phases; both values; interpretation.</li><li><b>(c), 3 points:</b> formula; substitution; result.</li><li><b>(d), 3 points:</b> spatial redistribution; global balance; conservation statement.</li></ul><p><b>Acceptable alternatives:</b> Equivalent phase conventions, normalized amplitude notations, or physically specified interferometers earn full credit when they predict the same recorded events. <b>Common errors:</b> Adding probabilities before coherent alternatives are complete, omitting normalization or units, or treating human knowledge as a which-path interaction.</p>"
+ },
+ "FRQ-04": {
+  "page": 27,
+  "why": "<p><b>(a)</b> Electrical work (eV) becomes kinetic energy:</p><span data-pending=\"1-37A-27-14\"></span><p><b>(b)</b> Substitution gives <i>p=6.61×10<sup>−24</sup> kg m s<sup>−1</sup></i> and</p><span data-pending=\"1-37A-27-15\"></span><p><b>(c)</b></p><span data-pending=\"1-37A-27-16\"></span><p><b>(d)</b> Need narrow energy spread, transverse coherence across both slits, stable relative phase, detector resolution finer than a fringe, paraxial far-field geometry, and negligible path-marking environment. The <i>150 V</i> nonrelativistic approximation is adequate.</p>",
+  "review": "<ul><li><b>(a), 3 points:</b> energy relation; solve momentum; de Broglie relation.</li><li><b>(b), 3 points:</b> momentum; wavelength; units.</li><li><b>(c), 3 points:</b> formula; substitution; result.</li><li><b>(d), 3 points:</b> three requirements including coherence and resolution.</li></ul><p><b>Acceptable alternatives:</b> Equivalent phase conventions, normalized amplitude notations, or physically specified interferometers earn full credit when they predict the same recorded events. <b>Common errors:</b> Adding probabilities before coherent alternatives are complete, omitting normalization or units, or treating human knowledge as a which-path interaction.</p>"
+ },
+ "FRQ-05": {
+  "page": 28,
+  "why": "<p><b>(a)</b> <i>P<sub>1</sub>=|0.30|<sup>2</sup>=0.09</i> and <i>P<sub>2</sub>=|0.40|<sup>2</sup>=0.16</i>.</p><p><b>(b)</b></p><span data-pending=\"1-37A-28-21\"></span><p><b>(c)</b> The incoherent sum is <i>0.09+0.16=0.25</i>, smaller by <i>0.12</i> because it omits constructive phase correlation.</p><p><b>(d)</b> Absolute squaring retains magnitude but discards relative complex phase. That phase controls the sign and size of a later cross term.</p>",
+  "review": "<ul><li><b>(a), 3 points:</b> both squares; both values; probability-weight meaning.</li><li><b>(b), 3 points:</b> cross-term formula; cosine; <i>0.37</i>.</li><li><b>(c), 3 points:</b> sum; difference; interpretation.</li><li><b>(d), 3 points:</b> phase loss; relational nature; interference consequence.</li></ul><p><b>Acceptable alternatives:</b> Equivalent phase conventions, normalized amplitude notations, or physically specified interferometers earn full credit when they predict the same recorded events. <b>Common errors:</b> Adding probabilities before coherent alternatives are complete, omitting normalization or units, or treating human knowledge as a which-path interaction.</p>"
+ },
+ "FRQ-06": {
+  "page": 28,
+  "why": "<p><b>(a)</b></p><span data-pending=\"1-37A-28-22\"></span><p><b>(b)</b> Each one-open probability is <i>a<sup>2</sup></i>; their incoherent sum is <i>2a<sup>2</sup></i>.</p><p><b>(c)</b> Closing either slit removes one cancelling amplitude, so the remaining amplitude gives nonzero <i>a<sup>2</sup></i>. Fewer open alternatives can therefore yield more events at this selected point.</p><p><b>(d)</b> Other locations become less constructive or retain different phase. Integrating the normalized distribution over all final positions still gives one for a transmitted electron.</p>",
+  "review": "<ul><li><b>(a), 3 points:</b> amplitude sum; cancellation; zero square.</li><li><b>(b), 3 points:</b> both path values; sum; distinction from coherent case.</li><li><b>(c), 3 points:</b> removed amplitude; local increase; no electron creation.</li><li><b>(d), 3 points:</b> global distribution; redistribution; normalization.</li></ul><p><b>Acceptable alternatives:</b> Equivalent phase conventions, normalized amplitude notations, or physically specified interferometers earn full credit when they predict the same recorded events. <b>Common errors:</b> Adding probabilities before coherent alternatives are complete, omitting normalization or units, or treating human knowledge as a which-path interaction.</p>"
+ },
+ "FRQ-07": {
+  "page": 29,
+  "why": "<p><b>(a)</b> Let magnitudes be <i>√(P<sub>1</sub>)</i> and <i>√(P<sub>2</sub>)</i>. Equal and opposite phases give</p><span data-pending=\"1-37A-29-15\"></span><p><b>(b)</b> Substitution into the contrast definition gives</p><span data-pending=\"1-37A-29-16\"></span><p><b>(c)</b></p><span data-pending=\"1-37A-29-17\"></span><p><b>(d)</b> A uniform incoherent background increases denominator without modulation. Phase drift averages the cosine toward zero; both reduce measured visibility below the ideal amplitude-imbalance value.</p>",
+  "review": "<ul><li><b>(a), 3 points:</b> amplitude roots; two extrema; signs/phases.</li><li><b>(b), 3 points:</b> contrast definition; algebra; formula.</li><li><b>(c), 3 points:</b> substitution; numerator/denominator; <i>0.60</i>.</li><li><b>(d), 3 points:</b> background effect; phase averaging; observed-versus-ideal distinction.</li></ul><p><b>Acceptable alternatives:</b> Equivalent phase conventions, normalized amplitude notations, or physically specified interferometers earn full credit when they predict the same recorded events. <b>Common errors:</b> Adding probabilities before coherent alternatives are complete, omitting normalization or units, or treating human knowledge as a which-path interaction.</p>"
+ },
+ "FRQ-08": {
+  "page": 30,
+  "why": "<p><b>(a)</b> A single click samples one random outcome. It contains no visible information about neighboring probabilities or fringe periodicity; an ensemble histogram is required.</p><p><b>(b)</b> Coherence concerns alternatives within each electron's state, not interactions among simultaneous electrons. Low flux removes interparticle overlap while preserving the single-particle amplitude pattern.</p><p><b>(c)</b> Calibrate detector efficiency, collect fixed incident exposure, bin positions, subtract independently measured background, divide by total accepted events and bin width, and attach Poisson confidence intervals.</p><p><b>(d)</b> Shift phase or slit spacing and watch fringes move; take one-slit and blocked-source data; vary detector position/order; test flat-field response; repeat at different low rates.</p>",
+  "review": "<ul><li><b>(a), 3 points:</b> one sample; no local curve; ensemble need.</li><li><b>(b), 3 points:</b> within-particle alternatives; no electron-electron requirement; preserved coherence.</li><li><b>(c), 3 points:</b> binning; normalization; background/uncertainty.</li><li><b>(d), 3 points:</b> three meaningful controls including phase-dependent movement.</li></ul><p><b>Acceptable alternatives:</b> Equivalent phase conventions, normalized amplitude notations, or physically specified interferometers earn full credit when they predict the same recorded events. <b>Common errors:</b> Adding probabilities before coherent alternatives are complete, omitting normalization or units, or treating human knowledge as a which-path interaction.</p>"
+ },
+ "FRQ-09": {
+  "page": 30,
+  "why": "<p><b>(a)</b> Illuminate the slit region with wavelength short enough to resolve their separation. Detect a scattered photon in a spatial mode correlated with slit 1 or slit 2 while recording the electron screen position.</p><p><b>(b)</b> Path-tagged final states are distinguishable. Sorting yields (P(x,1)) and (P(x,2)); ignoring the tag gives <i>P(x)=P(x,1)+P(x,2)</i> without the original cross term.</p><p><b>(c)</b> A detector or uncontrolled environment can store the tag automatically. Human awareness occurs later and is irrelevant to state distinguishability.</p><p><b>(d)</b> Recoil describes momentum exchange in a particular setup. Entanglement describes correlation of electron and photon states. Distinguishability is the information criterion; interference can be lost through entanglement even when a simple classical kick story is inadequate.</p>",
+  "review": "<ul><li><b>(a), 3 points:</b> resolving illumination; scattering; correlated record.</li><li><b>(b), 3 points:</b> distinguishability; joint probabilities; summed distribution.</li><li><b>(c), 3 points:</b> physical storage; no consciousness; timing independence.</li><li><b>(d), 3 points:</b> define all three; relationship; nonidentity.</li></ul><p><b>Acceptable alternatives:</b> Equivalent phase conventions, normalized amplitude notations, or physically specified interferometers earn full credit when they predict the same recorded events. <b>Common errors:</b> Adding probabilities before coherent alternatives are complete, omitting normalization or units, or treating human knowledge as a which-path interaction.</p>"
+ },
+ "FRQ-10": {
+  "page": 31,
+  "why": "<p><b>(a)</b> At fixed wavelength, dimming lowers photon flux and scattering probability. It does not lower <i>hc/λ</i> energy or <i>h/λ</i> momentum per photon.</p><p><b>(b)</b></p><span data-pending=\"1-37A-31-18\"></span><p>where <i>P<sub>N</sub></i> is tagged no-fringe response and <i>P<sub>I</sub></i> is untagged coherent response.</p><p><b>(c)</b> With comparable mean levels and unit visibility in the coherent subset, total visibility is at most roughly <i>0.30</i>.</p><p><b>(d)</b> Tagged events sorted by slit show probability addition and no direct fringe. Untagged events can retain fringes. The unconditioned distribution is their weighted mixture.</p>",
+  "review": "<ul><li><b>(a), 3 points:</b> flux change; fixed energy; fixed momentum.</li><li><b>(b), 3 points:</b> correct weights; named components; normalization.</li><li><b>(c), 3 points:</b> coherent fraction; visibility estimate; assumptions.</li><li><b>(d), 3 points:</b> both subsets; predicted patterns; mixture link.</li></ul><p><b>Acceptable alternatives:</b> Equivalent phase conventions, normalized amplitude notations, or physically specified interferometers earn full credit when they predict the same recorded events. <b>Common errors:</b> Adding probabilities before coherent alternatives are complete, omitting normalization or units, or treating human knowledge as a which-path interaction.</p>"
+ },
+ "FRQ-11": {
+  "page": 31,
+  "why": "<p><b>(a)</b> From Planck and massless energy-momentum relations,</p><span data-pending=\"1-37A-31-19\"></span><p><b>(b)</b> Increasing <i>λ</i> decreases photon momentum, so a typical scattering recoil scale is smaller.</p><p><b>(c)</b> Spatial resolution is diffraction limited to an angle or position scale proportional to wavelength. When <i>λ</i> is comparable to or exceeds slit separation, scattered states from the two locations overlap and cannot reliably label the path.</p><p><b>(d)</b> Interference and distinguishable route information cannot both be made ideal in the same arrangement. The general reason is alternative-state overlap and entanglement, not merely ignorance of a classical disturbance.</p>",
+  "review": "<ul><li><b>(a), 3 points:</b> both formulas; derivation link; units/trend.</li><li><b>(b), 3 points:</b> longer wavelength; smaller momentum; recoil interpretation.</li><li><b>(c), 3 points:</b> diffraction; separation comparison; record failure.</li><li><b>(d), 3 points:</b> complementarity; state distinguishability; beyond-kick qualification.</li></ul><p><b>Acceptable alternatives:</b> Equivalent phase conventions, normalized amplitude notations, or physically specified interferometers earn full credit when they predict the same recorded events. <b>Common errors:</b> Adding probabilities before coherent alternatives are complete, omitting normalization or units, or treating human knowledge as a which-path interaction.</p>"
+ },
+ "FRQ-12": {
+  "page": 32,
+  "why": "<p><b>(a)</b> The labels <i>1,2</i> denote electron alternatives; <i>D<sub>1</sub>,D<sub>2</sub></i> are correlated marker states; <i>φ<sub>j</sub></i> are amplitudes. The total state is entangled if marker states differ and cannot be factored.</p><p><b>(b)</b> Squaring the total state for electron detection pairs the path-1 contribution with the conjugate of path 2, producing a term proportional to <i>φ<sub>1</sub><sup>*</sup>φ<sub>2</sub>γ</i> plus its conjugate, where <i>γ</i> is the complex overlap of marker states <i>D<sub>1</sub>,D<sub>2</sub></i>.</p><p><b>(c)</b> Overlap one gives no path distinction, while zero gives orthogonal perfect markers and no direct cross term. More generally <i>V=V<sub>0</sub>|γ|</i>, where <i>V<sub>0</sub></i> is the visibility before marking. Thus overlap magnitude <i>0.60</i> gives <i>0.60</i> visibility only for balanced pure paths with otherwise unit intrinsic visibility; in other cases it scales the pre-marker visibility by <i>0.60</i>.</p><p><b>(d)</b> Macroscopic recording spreads correlations into many degrees of freedom. Deleting a symbol does not coherently reverse those interactions and restore marker overlap.</p>",
+  "review": "<ul><li><b>(a), 3 points:</b> electron factors; marker factors; entanglement criterion.</li><li><b>(b), 3 points:</b> cross pairing; overlap factor; conjugate/real probability.</li><li><b>(c), 3 points:</b> all three cases and visibility meaning.</li><li><b>(d), 3 points:</b> distributed correlations; deletion distinction; reversal requirement.</li></ul><p><b>Acceptable alternatives:</b> Equivalent phase conventions, normalized amplitude notations, or physically specified interferometers earn full credit when they predict the same recorded events. <b>Common errors:</b> Adding probabilities before coherent alternatives are complete, omitting normalization or units, or treating human knowledge as a which-path interaction.</p>"
+ },
+ "FRQ-13": {
+  "page": 33,
+  "why": "<p><b>(a)</b> An event amplitude <i>φ</i> gives probability</p><span data-pending=\"1-37A-33-13\"></span><p><b>(b)</b> For indistinguishable alternatives to the same complete event,</p><span data-pending=\"1-37A-33-14\"></span><p>before squaring.</p><p><b>(c)</b> For exclusive alternatives with distinguishable records,</p><span data-pending=\"1-37A-33-15\"></span><p><b>(d)</b> Without a marker, detection at <i>x</i> has <i>P=|φ<sub>1</sub>(x)+φ<sub>2</sub>(x)|<sup>2</sup></i>. With orthogonal path records, joint outcomes have <i>|φ<sub>1</sub>|<sup>2</sup></i> and <i>|φ<sub>2</sub>|<sup>2</sup></i>; ignoring the record gives their sum.</p>",
+  "review": "<ul><li><b>(a), 3 points:</b> amplitude; absolute square; probability.</li><li><b>(b), 3 points:</b> condition; sum; square afterward.</li><li><b>(c), 3 points:</b> record condition; exclusivity; probability sum.</li><li><b>(d), 3 points:</b> unmarked formula; marked formula; comparison.</li></ul><p><b>Acceptable alternatives:</b> Equivalent phase conventions, normalized amplitude notations, or physically specified interferometers earn full credit when they predict the same recorded events. <b>Common errors:</b> Adding probabilities before</p><p>coherent alternatives are complete, omitting normalization or units, or treating human knowledge as a which-path interaction.</p>"
+ },
+ "FRQ-14": {
+  "page": 34,
+  "why": "<p><b>(a)</b> Raw weights are <i>|1|<sup>2</sup>=1</i>, <i>|i|<sup>2</sup>=1</i>, and <i>|1+i|<sup>2</sup>=2</i>.</p><p><b>(b)</b> Total weight is four, so</p><span data-pending=\"1-37A-34-16\"></span><p><b>(c)</b> The detector labels are mutually exclusive final outcomes. Their amplitudes do not lead to the same event, so probabilities rather than amplitudes are combined across labels.</p><p><b>(d)</b> If marker results are ignored,</p><span data-pending=\"1-37A-34-17\"></span>",
+  "review": "<ul><li><b>(a), 3 points:</b> all three magnitudes/weights.</li><li><b>(b), 3 points:</b> total; each normalized value; sum check.</li><li><b>(c), 3 points:</b> exclusive labels; different events; probability rule.</li><li><b>(d), 3 points:</b> total-probability formula; conditional or joint form; interpretation.</li></ul><p><b>Acceptable alternatives:</b> Equivalent phase conventions, normalized amplitude notations, or physically specified interferometers earn full credit when they predict the same recorded events. <b>Common errors:</b> Adding probabilities before coherent alternatives are complete, omitting normalization or units, or treating human knowledge as a which-path interaction.</p>"
+ },
+ "FRQ-15": {
+  "page": 34,
+  "why": "<p><b>(a)</b> If each electron carries a preassigned route independent of the other slit and route-conditioned landing distributions stay fixed, total probability must be a weighted mixture:</p><span data-pending=\"1-37A-34-18\"></span><p>with weights absorbed.</p><p><b>(b)</b> Experiment instead yields</p><span data-pending=\"1-37A-35-17\"></span><p>including positive and negative cross terms. Some bins exceed and others fall below the mixture.</p><p><b>(c)</b> The rejected model is an ordinary context-independent classical mixture of definite route and landing behavior unaffected by the alternative opening.</p><p><b>(d)</b> Contextual trajectory interpretations can reproduce amplitudes, and other interpretations make different ontological commitments with identical predictions. Bell and related no-go results require additional assumptions and correlation experiments.</p>",
+  "review": "<ul><li><b>(a), 3 points:</b> assumptions; mixture formula; weight qualification.</li><li><b>(b), 3 points:</b> amplitude formula; cross term; empirical mismatch.</li><li><b>(c), 3 points:</b> definite route; context independence; limited scope.</li><li><b>(d), 3 points:</b> interpretation underdetermination; contextual possibility; separate no-go requirements.</li></ul><p><b>Acceptable alternatives:</b> Equivalent phase conventions, normalized amplitude notations, or physically specified interferometers earn full credit when they predict the same recorded events. <b>Common errors:</b> Adding probabilities before coherent alternatives are complete, omitting normalization or units, or treating human knowledge as a which-path interaction.</p>"
+ },
+ "FRQ-16": {
+  "page": 35,
+  "why": "<p><b>(a)</b></p><span data-pending=\"1-37A-35-18\"></span><p><b>(b)</b></p><span data-pending=\"1-37A-35-19\"></span><p>The minimum transverse spread is about (0.290p).</p><p><b>(c)</b> Prepare many nominally identical states, measure position on one ensemble and momentum on another, and calculate standard deviations of the outcome distributions.</p><p><b>(d)</b> The inequality constrains the state distributions even with perfect instruments. Instrument resolution adds uncertainty but cannot create a state with a smaller intrinsic product.</p>",
+  "review": "<ul><li><b>(a), 3 points:</b> formula; substitution; result/unit.</li><li><b>(b), 3 points:</b> momentum; ratio; interpretation.</li><li><b>(c), 3 points:</b> repeated preparation; distributions; standard deviations.</li><li><b>(d), 3 points:</b> state-level bound; perfect-instrument statement; error distinction.</li></ul><p><b>Acceptable alternatives:</b> Equivalent phase conventions, normalized amplitude notations, or physically specified interferometers earn full credit when they predict the same recorded events. <b>Common errors:</b> Adding probabilities before coherent alternatives are complete, omitting normalization or units, or treating human knowledge as a which-path interaction.</p>"
+ },
+ "FRQ-17": {
+  "page": 36,
+  "why": "<p><b>(a)</b> Transmission confines transverse position to a region set by slit width, so a state-width estimate is <i>Δ x~ a</i>, with an order-one factor depending on aperture profile and standard-deviation definition.</p><p><b>(b)</b> Uncertainty gives</p><span data-pending=\"1-37A-36-18\"></span><p><b>(c)</b> For small angles, <i>Δθ~Δ p<sub>x</sub>/p</i>, hence</p><span data-pending=\"1-37A-36-19\"></span><p>using <i>p=h/λ</i>. Exact single-slit minima use a different width measure and order-one factor.</p><p><b>(d)</b> A hard rectangular aperture produces a sinc distribution whose momentum variance can be subtle; <i>a</i>, RMS width, first-minimum angle, and FWHM are not interchangeable. Only scaling <i>λ/a</i> is claimed.</p>",
+  "review": "<ul><li><b>(a), 3 points:</b> localization; <i>a</i> scale; definition caveat.</li><li><b>(b), 3 points:</b> uncertainty setup; estimate; units.</li><li><b>(c), 3 points:</b> angle relation; substitute de Broglie; scaling.</li><li><b>(d), 3 points:</b> order-one factors; width criteria; model limitation.</li></ul><p><b>Acceptable alternatives:</b> Equivalent phase conventions, normalized amplitude notations, or physically specified interferometers earn full credit when they predict the same recorded events. <b>Common errors:</b> Adding probabilities before coherent alternatives are complete, omitting normalization or units, or treating human knowledge as a which-path interaction.</p>"
+ },
+ "FRQ-18": {
+  "page": 37,
+  "why": "<p><b>(a)</b></p><span data-pending=\"1-37A-37-17\"></span><p><b>(b)</b> An electron deflected from different slit positions transfers different transverse momentum to the plate. Measuring final minus initial plate momentum could classify the route.</p><p><b>(c)</b> The required narrow initial momentum makes slit position uncertain by about a micrometer. Trial-dependent aperture displacement changes path difference or fringe origin, averaging maxima and minima together.</p><p><b>(d)</b> Clamping the plate localizes its position and stabilizes phase, but produces broad uncontrollable plate momentum. The small route-dependent recoil cannot be resolved, so path information is unavailable and interference can remain.</p>",
+  "review": "<ul><li><b>(a), 3 points:</b> bound; substitution; value/unit.</li><li><b>(b), 3 points:</b> momentum conservation; path-dependent kick; classification.</li><li><b>(c), 3 points:</b> position spread; phase/pattern shift; averaging.</li><li><b>(d), 3 points:</b> localization; broad momentum; restored indistinguishability.</li></ul><p><b>Acceptable alternatives:</b> Equivalent phase conventions, normalized amplitude notations, or physically specified interferometers earn full credit when they predict the same recorded events. <b>Common errors:</b> Adding probabilities before coherent alternatives are complete, omitting normalization or units, or treating human knowledge as a which-path interaction.</p>"
+ },
+ "FRQ-19": {
+  "page": 37,
+  "why": "<p><b>(a)</b> Momentum is <i>10<sup>−3</sup> kg m s<sup>−1</sup></i>, so</p><span data-pending=\"1-37A-37-18\"></span><p><b>(b)</b> Resulting fringes vary on scales far below aperture stability and detector pixels. Spatial and temporal averaging integrates over many alternating phases, leaving a smooth distribution.</p><p><b>(c)</b> Air molecules, thermal radiation, internal vibrations, and support interactions correlate with alternative configurations extremely rapidly, making environmental marker states effectively orthogonal.</p><p><b>(d)</b> The quantum amplitude rules still apply. Under tiny wavelength, uncontrolled records, and coarse observation, cross terms become unobservable and classical probability is an excellent effective description.</p>",
+  "review": "<ul><li><b>(a), 3 points:</b> momentum; de Broglie formula; value/unit.</li><li><b>(b), 3 points:</b> fine scale; finite detector; averaging result.</li><li><b>(c), 3 points:</b> two environments; correlation; lost overlap.</li><li><b>(d), 3 points:</b> universal quantum rule; limiting conditions; effective-classical conclusion.</li></ul><p><b>Acceptable alternatives:</b> Equivalent phase conventions, normalized amplitude notations, or physically specified interferometers earn full credit when they predict the same recorded events. <b>Common errors:</b> Adding probabilities before coherent alternatives are complete, omitting normalization or units, or treating human knowledge as a which-path interaction.</p>"
+ },
+ "FRQ-20": {
+  "page": 38,
+  "why": "<p><b>(a)</b> Example: prepare monochromatic single photons, split them in a stable Mach-Zehnder interferometer, control relative phase with a calibrated phase shifter, recombine, and time-tag two output detectors. Keep mean occupancy low.</p><p><b>(b)</b> A complete event includes source herald, apparatus setting, detector port, time window, and marker state. Coherent outputs vary sinusoidally with phase. A polarization marker correlated orthogonally with arms removes unconditioned port fringes; projecting markers onto a common basis can reveal conditional fringes.</p><p><b>(c)</b> Subtract dark counts, correct documented efficiency, normalize per herald, fit binomial/Poisson likelihood, report visibility with intervals, and verify probabilities sum to one. Scan multiple phase cycles and compare marked/unmarked preregistered models.</p><p><b>(d)</b> Control vibration, bandwidth, drift, multiphoton events, detector dead time, polarization leakage, and scattering; use enclosed beams and interlocks. Falsification requires stable nonzero unconditioned visibility despite verified orthogonal durable markers, or Born-rule count deviations beyond systematic uncertainty.</p>",
+  "review": "<ul><li><b>(a), 3 points:</b> coherent preparation; two paths/phase control; detector.</li><li><b>(b), 3 points:</b> complete event; two predictions; marker implementation.</li><li><b>(c), 3 points:</b> normalization; visibility/statistics; uncertainty/model comparison.</li><li><b>(d), 3 points:</b> three decoherence/systematic sources; safety; falsification criterion.</li></ul><p><b>Acceptable alternatives and common errors:</b> Equivalent electron, neutron, atom, or molecule interferometers earn credit with specified sources and safety. Detector inefficiency is not decoherence, and a path record requires a physical marker.</p>"
+ }
+});

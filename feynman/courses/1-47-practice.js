@@ -1,0 +1,674 @@
+Feynman.add('1-47', 'practice', {
+ "questions": [
+  {
+   "id": "MCQ-01",
+   "page": 4,
+   "prompt": "<p>Which statement best distinguishes a wave from a single oscillator?</p>",
+   "choices": [
+    "A wave must be sinusoidal",
+    "A wave transports all medium particles from source to receiver",
+    "A wave has no local time variation",
+    "A wave combines local variation with a spatially propagating disturbance"
+   ]
+  },
+  {
+   "id": "MCQ-02",
+   "page": 4,
+   "prompt": "<p>The profile <i>y(x,t)=F(x-7t)</i> moves</p>",
+   "choices": [
+    "right at <i>7 m s<sup>−1</sup></i>",
+    "left at <i>7 m s<sup>−1</sup></i>",
+    "right with unknown speed",
+    "nowhere because the form is arbitrary"
+   ]
+  },
+  {
+   "id": "MCQ-03",
+   "page": 4,
+   "prompt": "<p>What does nondispersive propagation mean over the frequency range of interest?</p>",
+   "choices": [
+    "Amplitude is always zero",
+    "Only one frequency is allowed",
+    "All relevant components share a common propagation speed, so a pulse can retain its shape",
+    "The medium contains no particles"
+   ]
+  },
+  {
+   "id": "MCQ-04",
+   "page": 4,
+   "prompt": "<p>Which observation most directly illustrates linear superposition of sound?</p>",
+   "choices": [
+    "A shock front steepens",
+    "Two voices remain separately recognizable while occupying the same room",
+    "A microphone saturates",
+    "A gas heats during strong compression"
+   ]
+  },
+  {
+   "id": "MCQ-05",
+   "page": 5,
+   "prompt": "<p>Tones at <i>512 Hz</i> and <i>517 Hz</i> produce how many loudness maxima per second?</p>",
+   "choices": [
+    "5",
+    "2.5",
+    "512",
+    "1029"
+   ]
+  },
+  {
+   "id": "MCQ-06",
+   "page": 5,
+   "prompt": "<p>Which motion is longitudinal?</p>",
+   "choices": [
+    "A string element moving perpendicular to the string",
+    "An electromagnetic electric field perpendicular to propagation",
+    "A surface ripple with only vertical motion",
+    "Air displacement parallel to the direction in which sound travels"
+   ]
+  },
+  {
+   "id": "MCQ-07",
+   "page": 5,
+   "prompt": "<p>Why may air be treated as a continuum for ordinary audible sound?</p>",
+   "choices": [
+    "Every molecule follows the same path",
+    "A cell can contain many molecules while remaining much smaller than a wavelength",
+    "Mean free path is larger than wavelength",
+    "Pressure is defined for one molecule"
+   ]
+  },
+  {
+   "id": "MCQ-08",
+   "page": 5,
+   "prompt": "<p>Air has mean free path <i>70 nm</i> and a sound wavelength <i>0.070 m</i>. The ratio <i>λ/ℓ<sub>mfp</sub></i> is</p>",
+   "choices": [
+    "<i>10<sup>−6</sup></i>",
+    "<i>10<sup>3</sup></i>",
+    "<i>10<sup>6</sup></i>",
+    "<i>10<sup>9</sup></i>"
+   ]
+  },
+  {
+   "id": "MCQ-09",
+   "page": 5,
+   "prompt": "<p>A plane-wave approximation is most defensible when</p>",
+   "choices": [
+    "the wavelength is exactly zero",
+    "the observer is inside one molecule",
+    "the source is necessarily infinite",
+    "transverse variation across the region of interest is negligible"
+   ]
+  },
+  {
+   "id": "MCQ-10",
+   "page": 6,
+   "prompt": "<p>In the chapter's notation, particle velocity is</p>",
+   "choices": [
+    "<i>c<sub>s</sub></i>",
+    "<i>u=∂χ/∂ t</i>",
+    "<i>∂χ/∂ x</i>",
+    "<i>P<sub>e</sub>/ρ<sub>e</sub></i>"
+   ]
+  },
+  {
+   "id": "MCQ-11",
+   "page": 6,
+   "prompt": "<p>A pressure amplitude equals <i>200P<sub>ref</sub></i>. Its pressure level is closest to</p>",
+   "choices": [
+    "<i>46.0 dB</i>",
+    "<i>23.0 dB</i>",
+    "<i>200 dB</i>",
+    "<i>4000 dB</i>"
+   ]
+  },
+  {
+   "id": "MCQ-12",
+   "page": 6,
+   "prompt": "<p>Why does pressure level use a factor of 20 rather than 10?</p>",
+   "choices": [
+    "Pressure has twenty dimensions",
+    "The reference pressure is twenty pascals",
+    "Intensity is proportional to squared pressure amplitude",
+    "Sound speed equals twenty"
+   ]
+  },
+  {
+   "id": "MCQ-13",
+   "page": 6,
+   "prompt": "<p>The lecture's coefficient <i>κ=dP/dρ</i> has SI units</p>",
+   "choices": [
+    "<i>Pa<sup>−1</sup></i>",
+    "<i>m<sup>2</sup> s<sup>−2</sup></i>",
+    "<i>kg m<sup>−3</sup></i>",
+    "<i>N m<sup>−1</sup></i>"
+   ]
+  },
+  {
+   "id": "MCQ-14",
+   "page": 6,
+   "prompt": "<p>If <i>∂χ/∂ x&gt;0</i> in a small region, mass conservation predicts</p>",
+   "choices": [
+    "positive density excess because the region is compressed",
+    "no density change",
+    "infinite pressure",
+    "negative density excess because the material is stretched"
+   ]
+  },
+  {
+   "id": "MCQ-15",
+   "page": 7,
+   "prompt": "<p>The linear one-dimensional mass-conservation relation is</p>",
+   "choices": [
+    "<i>ρ<sub>e</sub>=ρ<sub>0</sub>χ<sub>t</sub></i>",
+    "<i>ρ<sub>e</sub>=P<sub>e</sub>/c<sub>s</sub></i>",
+    "<i>ρ<sub>e</sub>=-ρ<sub>0</sub>χ<sub>x</sub></i>",
+    "<i>ρ<sub>e</sub>=ρ<sub>0</sub>c<sub>s</sub><sup>2</sup></i>"
+   ]
+  },
+  {
+   "id": "MCQ-16",
+   "page": 7,
+   "prompt": "<p>Why is the exact density relation linearized?</p>",
+   "choices": [
+    "Products of small disturbance quantities are second order and are neglected",
+    "Mass is not conserved exactly",
+    "Pressure becomes zero",
+    "Only sine waves are permitted"
+   ]
+  },
+  {
+   "id": "MCQ-17",
+   "page": 7,
+   "prompt": "<p>What produces the net force on a thin acoustic slab?</p>",
+   "choices": [
+    "Its absolute pressure on one face",
+    "Its displacement alone",
+    "Its equilibrium density alone",
+    "The pressure difference between its two faces"
+   ]
+  },
+  {
+   "id": "MCQ-18",
+   "page": 7,
+   "prompt": "<p>If excess pressure decreases as <i>x</i> increases, then <i>∂ P<sub>e</sub>/∂ x&lt;0</i>. The local acceleration is</p>",
+   "choices": [
+    "necessarily zero",
+    "toward negative <i>x</i>",
+    "undefined",
+    "toward positive <i>x</i>"
+   ]
+  },
+  {
+   "id": "MCQ-19",
+   "page": 7,
+   "prompt": "<p>Combine <i>P<sub>e</sub>=κρ<sub>e</sub></i>, <i>ρ<sub>e</sub>=-ρ<sub>0</sub>χ<sub>x</sub></i>, and <i>ρ<sub>0</sub>χ<sub>tt</sub>=-P<sub>e,x</sub></i>. The result is</p>",
+   "choices": [
+    "<i>χ<sub>tt</sub>=κχ<sub>xx</sub></i>",
+    "<i>χ<sub>t</sub>=κχ<sub>x</sub></i>",
+    "<i>χ<sub>tt</sub>=-κχ<sub>xx</sub></i>",
+    "<i>χ<sub>xx</sub>=0</i>"
+   ]
+  },
+  {
+   "id": "MCQ-20",
+   "page": 8,
+   "prompt": "<p>For <i>χ=Acos(kx-ω t)</i>, the wave equation requires</p>",
+   "choices": [
+    "<i>ω=-c<sub>s</sub>k</i> only",
+    "<i>ω<sup>2</sup>=c<sub>s</sub><sup>2</sup>k<sup>2</sup></i>",
+    "<i>ω=k+c<sub>s</sub></i>",
+    "<i>A=c<sub>s</sub></i>"
+   ]
+  },
+  {
+   "id": "MCQ-21",
+   "page": 8,
+   "prompt": "<p>Which is the general twice-differentiable solution of the one-dimensional nondispersive wave equation?</p>",
+   "choices": [
+    "<i>χ=f(x)g(t)</i> only",
+    "<i>χ=f(x-c<sub>s</sub>t)g(x+c<sub>s</sub>t)</i>",
+    "<i>χ=f(x-c<sub>s</sub>t)+g(x+c<sub>s</sub>t)</i>",
+    "<i>χ=f(c<sub>s</sub>)+g(t)</i>"
+   ]
+  },
+  {
+   "id": "MCQ-22",
+   "page": 8,
+   "prompt": "<p>A string of initial displacement is released from rest on an infinite nondispersive medium. What happens in the ideal d'Alembert solution?</p>",
+   "choices": [
+    "The entire profile moves right",
+    "Half-amplitude copies move right and left",
+    "It remains motionless forever",
+    "Its amplitude instantly doubles"
+   ]
+  },
+  {
+   "id": "MCQ-23",
+   "page": 8,
+   "prompt": "<p>A standing wave is produced most directly by</p>",
+   "choices": [
+    "one static pressure field",
+    "a single molecule moving once",
+    "destroying all reflections",
+    "superposing equal-frequency waves traveling in opposite directions"
+   ]
+  },
+  {
+   "id": "MCQ-24",
+   "page": 8,
+   "prompt": "<p>Two equal waves yield <i>2Asin(kx)cos(ω t)</i>. Displacement nodes occur where</p>",
+   "choices": [
+    "<i>cos(ω t)=1</i>",
+    "<i>A=0</i> only",
+    "<i>sin(kx)=0</i>",
+    "<i>k=0</i>"
+   ]
+  },
+  {
+   "id": "MCQ-25",
+   "page": 9,
+   "prompt": "<p>For <i>χ=Acos(kx-ω t)</i>, particle velocity is</p>",
+   "choices": [
+    "<i>Aωsin(kx-ω t)</i>",
+    "<i>-Aksin(kx-ω t)</i>",
+    "<i>-Aωsin(kx-ω t)</i>",
+    "<i>Aωcos(kx-ω t)</i>"
+   ]
+  },
+  {
+   "id": "MCQ-26",
+   "page": 9,
+   "prompt": "<p>For a right-going plane sound wave, excess pressure and particle velocity are</p>",
+   "choices": [
+    "always ninety degrees out of phase",
+    "unrelated",
+    "opposite in phase with negative impedance",
+    "in phase with amplitude ratio <i>P<sub>e</sub>/u=ρ<sub>0</sub>c<sub>s</sub></i>"
+   ]
+  },
+  {
+   "id": "MCQ-27",
+   "page": 9,
+   "prompt": "<p>A plane wave has <i>P<sub>rms</sub>=0.20 Pa</i>, <i>ρ<sub>0</sub>=1.20 kg m<sup>−3</sup></i>, and <i>c<sub>s</sub>=340 m s<sup>−1</sup></i>. Its intensity is closest to</p>",
+   "choices": [
+    "<i>0.068 W m<sup>−2</sup></i>",
+    "<i>9.8×10<sup>−5</sup> W m<sup>−2</sup></i>",
+    "<i>16 W m<sup>−2</sup></i>",
+    "<i>1.7×10<sup>3</sup> W m<sup>−2</sup></i>"
+   ]
+  },
+  {
+   "id": "MCQ-28",
+   "page": 9,
+   "prompt": "<p>If pressure amplitude doubles in the same plane-wave medium, average intensity changes by a factor of</p>",
+   "choices": [
+    "4",
+    "2",
+    "one half",
+    "8"
+   ]
+  },
+  {
+   "id": "MCQ-29",
+   "page": 9,
+   "prompt": "<p>What material property controls sound speed in a fluid?</p>",
+   "choices": [
+    "Color divided by volume",
+    "Viscosity alone",
+    "Restoring stiffness relative to mass density",
+    "The observer's speed alone"
+   ]
+  },
+  {
+   "id": "MCQ-30",
+   "page": 10,
+   "prompt": "<p>Why is ordinary gas sound approximately adiabatic rather than isothermal?</p>",
+   "choices": [
+    "The gas has no temperature",
+    "Pressure changes are infinitely slow",
+    "Heat capacity is zero",
+    "Compression and rarefaction occur too rapidly for enough heat to flow between neighboring regions"
+   ]
+  },
+  {
+   "id": "MCQ-31",
+   "page": 10,
+   "prompt": "<p>For an ideal gas undergoing small adiabatic changes, <i>dP/dρ</i> equals</p>",
+   "choices": [
+    "<i>γ P/ρ</i>",
+    "<i>P/(γρ)</i>",
+    "<i>γρ/P</i>",
+    "<i>Pρ</i>"
+   ]
+  },
+  {
+   "id": "MCQ-32",
+   "page": 10,
+   "prompt": "<p>The ideal-gas sound speed can be written</p>",
+   "choices": [
+    "<i>γ RT/μ</i>",
+    "<i>√(γ RT/μ)</i>",
+    "<i>√(μ/(γ RT))</i>",
+    "<i>RT/(γμ)</i>"
+   ]
+  },
+  {
+   "id": "MCQ-33",
+   "page": 10,
+   "prompt": "<p>At fixed composition, ideal-gas sound speed scales with absolute temperature as</p>",
+   "choices": [
+    "<i>T</i>",
+    "<i>1/T</i>",
+    "<i>√(T)</i>",
+    "<i>T<sup>2</sup></i>"
+   ]
+  },
+  {
+   "id": "MCQ-34",
+   "page": 10,
+   "prompt": "<p>Sound speed is <i>343 m s<sup>−1</sup></i> at <i>293 K</i>. At <i>330 K</i>, with unchanged composition, it is closest to</p>",
+   "choices": [
+    "<i>386 m s<sup>−1</sup></i>",
+    "<i>364 m s<sup>−1</sup></i>",
+    "<i>305 m s<sup>−1</sup></i>",
+    "<i>343 m s<sup>−1</sup></i>"
+   ]
+  },
+  {
+   "id": "MCQ-35",
+   "page": 11,
+   "prompt": "<p>At fixed temperature, why is sound faster in helium than in air?</p>",
+   "choices": [
+    "Helium has smaller molar mass and a favorable heat-capacity ratio",
+    "Helium is always at higher pressure",
+    "Helium has no molecular motion",
+    "Air is a vacuum"
+   ]
+  },
+  {
+   "id": "MCQ-36",
+   "page": 11,
+   "prompt": "<p>For a fixed ideal-gas temperature and composition, increasing equilibrium pressure while allowing density to rise proportionally makes sound speed</p>",
+   "choices": [
+    "double",
+    "halve",
+    "grow without bound",
+    "approximately unchanged"
+   ]
+  },
+  {
+   "id": "MCQ-37",
+   "page": 11,
+   "prompt": "<p>For a monatomic ideal gas, <i>c<sub>s</sub>/v<sub>rms</sub></i> equals</p>",
+   "choices": [
+    "<i>√(3/γ)</i>",
+    "<i>γ/3</i>",
+    "<i>√(γ/3)</i>",
+    "<i>3γ</i>"
+   ]
+  },
+  {
+   "id": "MCQ-38",
+   "page": 11,
+   "prompt": "<p>A liquid has adiabatic bulk modulus <i>B<sub>S</sub>=2.2×10<sup>9</sup> Pa</i> and density <i>1000 kg m<sup>−3</sup></i>. Its sound speed is closest to</p>",
+   "choices": [
+    "<i>1.48×10<sup>3</sup> m s<sup>−1</sup></i>",
+    "<i>2.2×10<sup>6</sup> m s<sup>−1</sup></i>",
+    "<i>47 m s<sup>−1</sup></i>",
+    "<i>2.2×10<sup>12</sup> m s<sup>−1</sup></i>"
+   ]
+  },
+  {
+   "id": "MCQ-39",
+   "page": 11,
+   "prompt": "<p>At a rigidly closed end of a narrow air column, the longitudinal displacement is approximately</p>",
+   "choices": [
+    "an antinode only",
+    "unconstrained",
+    "infinite",
+    "a node because air cannot move through the wall"
+   ]
+  },
+  {
+   "id": "MCQ-40",
+   "page": 12,
+   "prompt": "<p>At an ideal open end of a narrow tube, excess pressure is approximately</p>",
+   "choices": [
+    "a permanent maximum",
+    "a node because the pressure matches the surrounding atmosphere",
+    "infinite",
+    "equal to equilibrium density"
+   ]
+  },
+  {
+   "id": "MCQ-41",
+   "page": 12,
+   "prompt": "<p>For the chapter's nondispersive relation <i>ω=c<sub>s</sub>k</i>, phase speed and group speed are</p>",
+   "choices": [
+    "both equal to <i>c<sub>s</sub></i>",
+    "both zero",
+    "opposite and infinite",
+    "undefined for every pulse"
+   ]
+  },
+  {
+   "id": "MCQ-42",
+   "page": 12,
+   "prompt": "<p>Which effect lies outside the ideal linear wave equation but becomes important for very intense sound?</p>",
+   "choices": [
+    "Mass conservation",
+    "Pressure forces",
+    "Amplitude-dependent speed and shock steepening",
+    "The existence of time"
+   ]
+  },
+  {
+   "id": "MCQ-43",
+   "page": 12,
+   "prompt": "<p>When wavelength approaches molecular mean free path, the leading concern is</p>",
+   "choices": [
+    "gravity turns off",
+    "the gas becomes exactly incompressible",
+    "frequency becomes negative",
+    "local equilibrium and continuum fields cease to be reliable"
+   ]
+  },
+  {
+   "id": "MCQ-44",
+   "page": 12,
+   "prompt": "<p>A sound pulse travels <i>17.2 m</i> in air at <i>344 m s<sup>−1</sup></i>. Its travel time is</p>",
+   "choices": [
+    "<i>5.00 s</i>",
+    "<i>0.0500 s</i>",
+    "<i>19.8 s</i>",
+    "<i>0.00500 s</i>"
+   ]
+  },
+  {
+   "id": "MCQ-45",
+   "page": 13,
+   "prompt": "<p>Two media have equal acoustic impedance <i>Z=ρ c</i>. For normal incidence in the elementary pressure-amplitude model, the reflection coefficient is</p>",
+   "choices": [
+    "1",
+    "-1",
+    "0",
+    "2"
+   ]
+  },
+  {
+   "id": "MCQ-46",
+   "page": 13,
+   "prompt": "<p>Ignoring absorption, a point source radiates fixed power uniformly. Doubling distance changes intensity by a factor of</p>",
+   "choices": [
+    "2",
+    "one half",
+    "4",
+    "one quarter"
+   ]
+  },
+  {
+   "id": "MCQ-47",
+   "page": 13,
+   "prompt": "<p>Which equation is a direct consequence of the displacement wave equation for the acoustic pressure disturbance?</p>",
+   "choices": [
+    "<i>P<sub>e,tt</sub>=c<sub>s</sub><sup>2</sup>P<sub>e,xx</sub></i>",
+    "<i>P<sub>e,t</sub>=0</i>",
+    "<i>P<sub>e</sub>=ρ<sub>0</sub></i> always",
+    "<i>P<sub>e,xx</sub>=1</i>"
+   ]
+  },
+  {
+   "id": "MCQ-48",
+   "page": 13,
+   "prompt": "<p>A right-going sinusoid has <i>f=680 Hz</i> and <i>c<sub>s</sub>=340 m s<sup>−1</sup></i>. Its wavelength is</p>",
+   "choices": [
+    "<i>2.0 m</i>",
+    "<i>0.50 m</i>",
+    "<i>340 m</i>",
+    "<i>0.0020 m</i>"
+   ]
+  },
+  {
+   "id": "MCQ-49",
+   "page": 13,
+   "prompt": "<p>Which statement correctly relates phase in a right-going sinusoidal sound wave?</p>",
+   "choices": [
+    "Compression occurs where displacement strain is negative",
+    "Compression occurs where displacement is necessarily maximum",
+    "Pressure is unrelated to density",
+    "Particle speed equals molecular root-mean-square speed"
+   ]
+  },
+  {
+   "id": "MCQ-50",
+   "page": 14,
+   "prompt": "<p>A measured pressure ratio is <i>10<sup>4</sup></i> relative to the reference. The pressure level is</p>",
+   "choices": [
+    "<i>40 dB</i>",
+    "<i>400 dB</i>",
+    "<i>80 dB</i>",
+    "<i>10<sup>4</sup> dB</i>"
+   ]
+  },
+  {
+   "id": "FRQ-01",
+   "page": 14,
+   "title": "Traveling pulse and local motion",
+   "prompt": "<p><b>(a) (3 points)</b> A displacement pulse is <i>χ(x,t)=2.0 mmexp[-(x-(6.0 m s<sup>−1</sup>)t)<sup>2</sup>/(0.40 m)<sup>2</sup>]</i>. State its direction and speed.</p><p><b>(b) (3 points)</b> Locate the center at <i>t=0.75 s</i> and find its displacement there.</p><p><b>(c) (3 points)</b> Explain how a marked material particle behaves as the pulse passes.</p><p><b>(d) (3 points)</b> State two assumptions needed for the pulse to keep this shape in a material medium.</p>"
+  },
+  {
+   "id": "FRQ-02",
+   "page": 14,
+   "title": "Beats and envelope interpretation",
+   "prompt": "<p><b>(a) (3 points)</b> Use a trigonometric identity to rewrite <i>Acos[2π(440 Hz)t]+Acos[2π(446 Hz)t]</i>.</p><p><b>(b) (3 points)</b> Identify the carrier frequency and audible beat frequency.</p><p><b>(c) (3 points)</b> Find the time between successive loudness maxima. Taking <i>t=0</i> as a maximum, how many subsequent maxima occur in <i>0&lt;t≤5.00 s</i>?</p><p><b>(d) (3 points)</b> Explain why the signed amplitude envelope and the loudness recurrence can appear to differ by a factor of two.</p>"
+  },
+  {
+   "id": "FRQ-03",
+   "page": 14,
+   "title": "Continuum and plane-wave audit",
+   "prompt": "<p><b>(a) (3 points)</b> For air with <i>ℓ<sub>mfp</sub>=70 nm</i>, find the wavelength of a <i>20.0 kHz</i> sound at <i>c<sub>s</sub>=340 m s<sup>−1</sup></i>.</p><p><b>(b) (3 points)</b> Compute <i>λ/ℓ<sub>mfp</sub></i> and propose a valid continuum cell size <i>Δ x</i>.</p><p><b>(c) (3 points)</b> Explain what physical breakdown occurs as the wavelength approaches mean free path.</p><p><b>(d) (3 points)</b> Give two geometric circumstances in which the one-dimensional plane-wave approximation could fail even though the continuum approximation remains excellent.</p>"
+  },
+  {
+   "id": "FRQ-04",
+   "page": 15,
+   "title": "Decibels, particle velocity, and intensity",
+   "prompt": "<p><b>(a) (3 points)</b> A plane sound wave in air has <i>P<sub>rms</sub>=0.0632 Pa</i>. Find its level relative to <i>P<sub>ref</sub>=2.00×10<sup>−5</sup> Pa</i>.</p><p><b>(b) (3 points)</b> With <i>ρ<sub>0</sub>=1.20 kg m<sup>−3</sup></i> and <i>c<sub>s</sub>=343 m s<sup>−1</sup></i>, find root-mean-square particle velocity.</p><p><b>(c) (3 points)</b> Find average intensity and verify it by two equivalent expressions.</p><p><b>(d) (3 points)</b> If pressure amplitude doubles, state the new level and intensity.</p>"
+  },
+  {
+   "id": "FRQ-05",
+   "page": 15,
+   "title": "Mass conservation from a material element",
+   "prompt": "<p><b>(a) (3 points)</b> Take equilibrium labels <i>x</i> and <i>x+Δ x</i>. Write their displaced separation in terms of <i>χ</i>.</p><p><b>(b) (3 points)</b> Equate mass before and after displacement and write the exact local density relation.</p><p><b>(c) (3 points)</b> Linearize to show <i>ρ<sub>e</sub>=-ρ<sub>0</sub>∂χ/∂ x</i>.</p><p><b>(d) (3 points)</b> For <i>χ=Acos(kx-ω t)</i>, find <i>ρ<sub>e</sub></i> and identify where compression occurs.</p>"
+  },
+  {
+   "id": "FRQ-06",
+   "page": 15,
+   "title": "Newton's law for a thin slab",
+   "prompt": "<p><b>(a) (3 points)</b> For a slab of area <i>S</i> and equilibrium width <i>Δ x</i>, write the pressure forces on its two faces.</p><p><b>(b) (3 points)</b> Take the small-width limit to obtain the force in terms of the pressure gradient.</p><p><b>(c) (3 points)</b> Apply Newton's second law to derive the local acceleration equation.</p><p><b>(d) (3 points)</b> If <i>P<sub>e</sub>=P<sub>a</sub>cos(kx-ω t)</i>, write the acceleration and state its direction at a point where <i>sin(kx-ω t)&gt;0</i>.</p>"
+  },
+  {
+   "id": "FRQ-07",
+   "page": 15,
+   "title": "Complete derivation of the sound wave equation",
+   "prompt": "<p><b>(a) (3 points)</b> Linearize <i>P=P(ρ)</i> around equilibrium and define <i>κ</i>.</p><p><b>(b) (3 points)</b> Combine the constitutive relation with mass conservation to express pressure in terms of displacement strain.</p><p><b>(c) (3 points)</b> Insert the result into Newton's law and derive the displacement wave equation.</p><p><b>(d) (3 points)</b> Interpret the characteristic speed and list four assumptions used.</p>"
+  },
+  {
+   "id": "FRQ-08",
+   "page": 15,
+   "title": "Sinusoidal verification and field phases",
+   "prompt": "<p><b>(a) (3 points)</b> Verify that <i>χ=Acos(kx-ω t)</i> solves the wave equation and derive its dispersion relation.</p><p><b>(b) (3 points)</b> Find particle velocity, density excess, and pressure excess.</p><p><b>(c) (3 points)</b> Show the pressure-to-particle-velocity ratio for the right-going wave.</p><p><b>(d) (3 points)</b> For <i>A=1.0 μ m</i>, <i>f=500 Hz</i>, <i>c<sub>s</sub>=340 m s<sup>−1</sup></i>, and <i>ρ<sub>0</sub>=1.2 kg m<sup>−3</sup></i>, find peak particle speed and peak pressure.</p>"
+  },
+  {
+   "id": "FRQ-09",
+   "page": 16,
+   "title": "D'Alembert solution and initial data",
+   "prompt": "<p><b>(a) (3 points)</b> State the general solution of <i>χ<sub>tt</sub>=c<sub>s</sub><sup>2</sup>χ<sub>xx</sub></i>.</p><p><b>(b) (3 points)</b> For initial displacement <i>χ(x,0)=h(x)</i> and zero initial velocity, determine the two traveling functions.</p><p><b>(c) (3 points)</b> Describe the later field and explain the half-amplitude result.</p><p><b>(d) (3 points)</b> If instead <i>χ(x,0)=0</i> and <i>χ<sub>t</sub>(x,0)=q(x)</i>, state a valid integral form of the solution.</p>"
+  },
+  {
+   "id": "FRQ-10",
+   "page": 16,
+   "title": "Standing waves and acoustic boundaries",
+   "prompt": "<p><b>(a) (3 points)</b> Add <i>Acos(kx-ω t)</i> and <i>Acos(kx+ω t)</i> to obtain a standing wave.</p><p><b>(b) (3 points)</b> Locate displacement nodes and antinodes.</p><p><b>(c) (3 points)</b> Relate displacement and pressure node locations in this ideal standing wave.</p><p><b>(d) (3 points)</b> For a tube closed at both ends with length <i>L=0.85 m</i> and <i>c<sub>s</sub>=340 m s<sup>−1</sup></i>, find the fundamental frequency.</p>"
+  },
+  {
+   "id": "FRQ-11",
+   "page": 16,
+   "title": "Pressure, density, velocity, and energy ledger",
+   "prompt": "<p><b>(a) (3 points)</b> For a right-going plane wave, derive <i>P<sub>e</sub>=ρ<sub>0</sub>c<sub>s</sub>u</i> from a traveling displacement.</p><p><b>(b) (3 points)</b> Show that <i>ρ<sub>e</sub>=(ρ<sub>0</sub>/c<sub>s</sub>)u</i> and interpret the phase relations.</p><p><b>(c) (3 points)</b> Given <i>P<sub>rms</sub>=0.300 Pa</i>, <i>ρ<sub>0</sub>=1.18 kg m<sup>−3</sup></i>, and <i>c<sub>s</sub>=346 m s<sup>−1</sup></i>, find <i>u<sub>rms</sub></i> and <i>ρ<sub>e,rms</sub></i>.</p><p><b>(d) (3 points)</b> Find the average intensity and explain why it represents propagation rather than bulk airflow.</p>"
+  },
+  {
+   "id": "FRQ-12",
+   "page": 16,
+   "title": "Adiabatic ideal-gas sound speed",
+   "prompt": "<p><b>(a) (3 points)</b> Starting with <i>Pρ<sup>−γ</sup>=constant</i>, derive <i>(dP/dρ)<sub>S</sub></i>.</p><p><b>(b) (3 points)</b> Use the ideal-gas equation to express speed in terms of temperature and molar mass.</p><p><b>(c) (3 points)</b> Calculate the speed for <i>γ=1.40</i>, <i>T=293 K</i>, and <i>μ=0.02897 kg mol<sup>−1</sup></i>.</p><p><b>(d) (3 points)</b> Compare with the isothermal prediction and explain the physical difference.</p>"
+  },
+  {
+   "id": "FRQ-13",
+   "page": 16,
+   "title": "Temperature and travel-time experiment",
+   "prompt": "<p><b>(a) (3 points)</b> A pulse travels <i>100.0 m</i> through air at <i>293 K</i>, where <i>c<sub>s</sub>=343 m s<sup>−1</sup></i>. Find the travel time.</p><p><b>(b) (3 points)</b> Predict speed and travel time at <i>323 K</i> for unchanged composition.</p><p><b>(c) (3 points)</b> Find the arrival-time shift between the two states.</p><p><b>(d) (3 points)</b> Design a two-microphone experiment and name three systematic effects that must be controlled.</p>"
+  },
+  {
+   "id": "FRQ-14",
+   "page": 17,
+   "title": "Gas composition and molecular speed",
+   "prompt": "<p><b>(a) (3 points)</b> At the same temperature compare helium <i>(γ=1.667, μ=0.00400 kg mol<sup>−1</sup>)</i> with air <i>(γ=1.40, μ=0.02897 kg mol<sup>−1</sup>)</i>. Find <i>c<sub>He</sub>/c<sub>air</sub></i>.</p><p><b>(b) (3 points)</b> If air speed is <i>343 m s<sup>−1</sup></i>, estimate helium speed.</p><p><b>(c) (3 points)</b> Derive <i>c<sub>s</sub>/v<sub>rms</sub>=√(γ/3)</i> for one molecular species.</p><p><b>(d) (3 points)</b> Explain why molecular random speeds do not carry a coherent sound pattern ballistically from source to receiver.</p>"
+  },
+  {
+   "id": "FRQ-15",
+   "page": 17,
+   "title": "Liquid stiffness and impedance",
+   "prompt": "<p><b>(a) (3 points)</b> Water has <i>B<sub>S</sub>=2.20×10<sup>9</sup> Pa</i> and <i>ρ=998 kg m<sup>−3</sup></i>. Find its sound speed.</p><p><b>(b) (3 points)</b> Find its acoustic impedance and compare it with air impedance <i>412 Pa s m<sup>−1</sup></i>.</p><p><b>(c) (3 points)</b> Calculate the normal-incidence pressure reflection coefficient from air to water in the elementary model.</p><p><b>(d) (3 points)</b> Explain why high water speed does not by itself determine the large reflection.</p>"
+  },
+  {
+   "id": "FRQ-16",
+   "page": 17,
+   "title": "Boundary reflection and a tube mode",
+   "prompt": "<p><b>(a) (3 points)</b> State the ideal pressure and displacement conditions at rigid closed and pressure-release open ends.</p><p><b>(b) (3 points)</b> For a tube closed at one end and open at the other, derive the fundamental wavelength in terms of length <i>L</i>.</p><p><b>(c) (3 points)</b> For <i>L=0.425 m</i> and <i>c<sub>s</sub>=340 m s<sup>−1</sup></i>, find the fundamental frequency and next allowed resonance.</p><p><b>(d) (3 points)</b> Explain one real-end correction and how it changes the ideal frequency.</p>"
+  },
+  {
+   "id": "FRQ-17",
+   "page": 17,
+   "title": "Linearity and nonlinear failure",
+   "prompt": "<p><b>(a) (3 points)</b> Identify the small quantities discarded in deriving the linear acoustic equations.</p><p><b>(b) (3 points)</b> Explain why the sum of two linear solutions is also a solution.</p><p><b>(c) (3 points)</b> Describe how finite-amplitude compression can make a waveform steepen into a shock.</p><p><b>(d) (3 points)</b> Propose two measurements that would distinguish nonlinear distortion from ordinary attenuation.</p>"
+  },
+  {
+   "id": "FRQ-18",
+   "page": 17,
+   "title": "Dispersion, attenuation, and spreading diagnosis",
+   "prompt": "<p><b>(a) (3 points)</b> Define dispersion, attenuation, and geometric spreading in operational terms.</p><p><b>(b) (3 points)</b> A pulse broadens but total measured spectral energy changes little. Identify the leading effect and justify it.</p><p><b>(c) (3 points)</b> A spherical wave's pressure amplitude falls by a factor of three when distance triples. Explain the result without invoking absorption.</p><p><b>(d) (3 points)</b> Design observations that distinguish material absorption from inverse-distance spreading.</p>"
+  },
+  {
+   "id": "FRQ-19",
+   "page": 18,
+   "title": "Experimental determination of sound speed and modulus",
+   "prompt": "<p><b>(a) (3 points)</b> Two microphones separated by <i>d=2.000 m</i> record a pulse delay <i>5.830 ms</i>. Find sound speed and an uncertainty estimate if distance uncertainty is <i>2 mm</i> and delay uncertainty is <i>5 μ s</i>.</p><p><b>(b) (3 points)</b> With density <i>1.205 kg m<sup>−3</sup></i>, infer the effective adiabatic bulk modulus.</p><p><b>(c) (3 points)</b> For dry air at <i>T=293 K</i>, use <i>γ=1.40</i> and <i>μ=0.02897 kg mol<sup>−1</sup></i> to compare the measured speed with the ideal-gas prediction; then list causes of discrepancy.</p><p><b>(d) (3 points)</b> Explain why multiple separations and both propagation directions improve the experiment.</p>"
+  },
+  {
+   "id": "FRQ-20",
+   "page": 18,
+   "title": "Comprehensive wave-model synthesis",
+   "prompt": "<p><b>(a) (3 points)</b> Build a five-link explanation from molecular collisions to a propagating acoustic pressure signal.</p><p><b>(b) (3 points)</b> Derive the governing equation and its general one-dimensional solution in a uniform lossless medium.</p><p><b>(c) (3 points)</b> Connect a gas's thermodynamic state to speed and connect pressure measurement to particle velocity, density, intensity, and decibels.</p><p><b>(d) (3 points)</b> Give a structured validity audit for applying the model to a new acoustic problem.</p>"
+  }
+ ]
+});

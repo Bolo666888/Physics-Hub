@@ -1,0 +1,674 @@
+Feynman.add('2-20', 'practice', {
+ "questions": [
+  {
+   "id": "MCQ-01",
+   "page": 6,
+   "prompt": "<p>What does source-free vacuum mean in a wave problem?</p>",
+   "choices": [
+    "The fields must be static.",
+    "All electric and magnetic fields must vanish everywhere.",
+    "No source has ever existed anywhere.",
+    "The local region has zero charge and current, but nonzero fields may enter from earlier sources or boundaries."
+   ]
+  },
+  {
+   "id": "MCQ-02",
+   "page": 6,
+   "prompt": "<p>Which is a source-free Maxwell equation in vacuum?</p>",
+   "choices": [
+    "∇ <i>·</i> <b><i>B</i></b> <i>=1</i>",
+    "∇ <i>×</i> <b><i>E</i></b> <i>=∂</i> <b><i>B</i></b> <i>/∂ t</i>",
+    "∇ <i>·</i> <b><i>E</i></b> <i>=ρ/ε<sub>0</sub></i> with nonzero <i>ρ</i>",
+    "∇ <i>×</i> <b><i>B</i></b> <i>=c<sup>−2</sup>∂</i> <b><i>E</i></b> <i>/∂ t</i>"
+   ]
+  },
+  {
+   "id": "MCQ-03",
+   "page": 6,
+   "prompt": "<p>Which identity is central to deriving the electric-field wave equation?</p>",
+   "choices": [
+    "∇ <i>(</i> ∇ <i>·</i> <b><i>E</i></b> <i>)=</i> <b><i>E</i></b>",
+    "∇ <i>·(</i> ∇ <i>×</i> <b><i>E</i></b> <i>)=</i> ∇ <i><sup>2</sup></i> <b><i>E</i></b>",
+    "∇ <i>×(</i> ∇ <i>×</i> <b><i>E</i></b> <i>)=</i> ∇ <i><sup>2</sup></i> <b><i>E</i></b> always.",
+    "∇ <i>×(</i> ∇ <i>×</i> <b><i>E</i></b> <i>)=</i> ∇ <i>(</i> ∇ <i>·</i> <b><i>E</i></b> <i>)-</i> ∇ <i><sup>2</sup></i> <b><i>E</i></b>"
+   ]
+  },
+  {
+   "id": "MCQ-04",
+   "page": 6,
+   "prompt": "<p>Why is satisfying the vector wave equation not sufficient to make a candidate a Maxwell field?</p>",
+   "choices": [
+    "Only scalar fields can be waves.",
+    "Divergence and first-order electric-magnetic curl constraints must also hold.",
+    "Maxwell fields cannot satisfy wave equations.",
+    "The wave equation has no time derivative."
+   ]
+  },
+  {
+   "id": "MCQ-05",
+   "page": 7,
+   "prompt": "<p>For a dynamic plane wave depending only on <i>x</i> and <i>t</i>, what happens to <i>E<sub>x</sub></i>?</p>",
+   "choices": [
+    "It may be any function of <i>x-ct</i>.",
+    "Its wave part is zero; only a uniform static longitudinal background may remain.",
+    "It grows linearly with <i>x</i>.",
+    "It must equal <i>cB<sub>x</sub></i>."
+   ]
+  },
+  {
+   "id": "MCQ-06",
+   "page": 7,
+   "prompt": "<p>If a positive-<i>x</i> plane wave has only <i>E<sub>y</sub></i>, which dynamic magnetic component accompanies it?</p>",
+   "choices": [
+    "<i>B<sub>x</sub></i>",
+    "<i>B<sub>z</sub></i>",
+    "No magnetic field.",
+    "<i>B<sub>y</sub></i>"
+   ]
+  },
+  {
+   "id": "MCQ-07",
+   "page": 7,
+   "prompt": "<p>What direction does <i>f(x-ct)</i> travel?</p>",
+   "choices": [
+    "Toward negative <i>x</i> at speed <i>c</i>.",
+    "Toward positive <i>x</i> at speed <i>c</i>.",
+    "It is stationary.",
+    "Toward positive <i>x</i> at speed <i>1/c</i>."
+   ]
+  },
+  {
+   "id": "MCQ-08",
+   "page": 7,
+   "prompt": "<p>What direction does <i>g(x+ct)</i> travel?</p>",
+   "choices": [
+    "Toward negative <i>x</i> at speed <i>c</i>.",
+    "It has no propagation direction.",
+    "It expands spherically.",
+    "Toward positive <i>x</i>."
+   ]
+  },
+  {
+   "id": "MCQ-09",
+   "page": 7,
+   "prompt": "<p>What is the general one-dimensional solution of the ideal wave equation?</p>",
+   "choices": [
+    "<i>ψ=f(x)+g(t)</i> always.",
+    "<i>ψ=0</i> only.",
+    "<i>ψ=f(x-ct)+g(x+ct)</i>",
+    "<i>ψ=f(x<sup>2</sup>-c<sup>2</sup>t<sup>2</sup>)</i> only."
+   ]
+  },
+  {
+   "id": "MCQ-10",
+   "page": 8,
+   "prompt": "<p>How can <i>2cos kxcosω t</i> satisfy the one-dimensional wave equation when <i>ω=ck</i>?</p>",
+   "choices": [
+    "It is the sum of equal waves traveling in opposite directions.",
+    "The speed must be infinite.",
+    "It secretly has zero frequency.",
+    "Standing waves violate the general solution."
+   ]
+  },
+  {
+   "id": "MCQ-11",
+   "page": 8,
+   "prompt": "<p>What does retarded time <i>t-x/c</i> represent?</p>",
+   "choices": [
+    "The earlier time associated with a signal that traveled distance <i>x</i> at speed <i>c</i>.",
+    "A dimensionless phase by itself.",
+    "A future source time.",
+    "The observation time with no delay."
+   ]
+  },
+  {
+   "id": "MCQ-12",
+   "page": 8,
+   "prompt": "<p>For a single plane wave traveling along unit vector <b><i>n</i></b> <i>̂</i>, what is <b><i>B</i></b>?</p>",
+   "choices": [
+    "<b><i>B</i></b> <i>=</i> <b><i>n</i></b> <i>̂·</i> <b><i>E</i></b>",
+    "<b><i>B</i></b> <i>=c</i> <b><i>n</i></b> <i>̂×</i> <b><i>E</i></b>",
+    "<b><i>B</i></b> <i>=</i> <b><i>E</i></b>",
+    "<b><i>B</i></b> <i>=c<sup>−1</sup></i> <b><i>n</i></b> <i>̂×</i> <b><i>E</i></b>"
+   ]
+  },
+  {
+   "id": "MCQ-13",
+   "page": 8,
+   "prompt": "<p>For a single traveling vacuum plane wave, what direction does <b><i>E</i></b> <i>×</i> <b><i>B</i></b> point?</p>",
+   "choices": [
+    "Along the propagation direction.",
+    "Opposite propagation in every convention.",
+    "It has no direction because it is scalar.",
+    "Along the electric field."
+   ]
+  },
+  {
+   "id": "MCQ-14",
+   "page": 8,
+   "prompt": "<p>Which amplitude relation is correct in SI units for a traveling vacuum plane wave?</p>",
+   "choices": [
+    "<i>E<sub>0</sub>=cB<sub>0</sub></i>",
+    "<i>E<sub>0</sub>=B<sub>0</sub>/c</i>",
+    "<i>E<sub>0</sub>=B<sub>0</sub></i>",
+    "<i>E<sub>0</sub>=c<sup>2</sup>B<sub>0</sub><sup>2</sup></i>"
+   ]
+  },
+  {
+   "id": "MCQ-15",
+   "page": 9,
+   "prompt": "<p>What dispersion relation follows for a harmonic vacuum plane wave?</p>",
+   "choices": [
+    "<i>ω=c/|</i> <b><i>k</i></b> <i>|</i>",
+    "<i>ω=0</i> for all waves.",
+    "<i>ω=c|</i> <b><i>k</i></b> <i>|</i>",
+    "<i>ω=|</i> <b><i>k</i></b> <i>|/c</i>"
+   ]
+  },
+  {
+   "id": "MCQ-16",
+   "page": 9,
+   "prompt": "<p>What is wavelength in terms of wave-number magnitude?</p>",
+   "choices": [
+    "<i>λ=2π/|</i> <b><i>k</i></b> <i>|</i>",
+    "<i>λ=|</i> <b><i>k</i></b> <i>|/2π</i>",
+    "<i>λ=c|</i> <b><i>k</i></b> <i>|</i>",
+    "<i>λ=1/ω<sup>2</sup></i>"
+   ]
+  },
+  {
+   "id": "MCQ-17",
+   "page": 9,
+   "prompt": "<p>What are constant-phase surfaces of <i>cos(</i> <b><i>k</i></b> <i>·</i> <b><i>r</i></b> <i>-ω t)</i> at fixed time?</p>",
+   "choices": [
+    "Spheres centered at the origin.",
+    "Random surfaces determined by amplitude.",
+    "Planes perpendicular to <b><i>k</i></b>.",
+    "Lines parallel to <b><i>E</i></b> only."
+   ]
+  },
+  {
+   "id": "MCQ-18",
+   "page": 9,
+   "prompt": "<p>What does the direction of <b><i>k</i></b> specify under phase <b><i>k</i></b> <i>·</i> <b><i>r</i></b> <i>-ω t</i>?</p>",
+   "choices": [
+    "The direction of phase propagation.",
+    "The electric-field direction.",
+    "The magnetic-field direction.",
+    "The direction of every source current."
+   ]
+  },
+  {
+   "id": "MCQ-19",
+   "page": 9,
+   "prompt": "<p>How many independent electric polarization components does a nonzero vacuum plane-wave mode have?</p>",
+   "choices": [
+    "Three independent electric components.",
+    "One longitudinal component only.",
+    "Six independent electric and magnetic components.",
+    "Two transverse components."
+   ]
+  },
+  {
+   "id": "MCQ-20",
+   "page": 10,
+   "prompt": "<p>What produces linear polarization?</p>",
+   "choices": [
+    "Any two unrelated frequencies.",
+    "Equal components with a quarter-cycle phase difference.",
+    "Transverse components oscillating in phase or antiphase so their ratio is fixed.",
+    "A longitudinal electric component."
+   ]
+  },
+  {
+   "id": "MCQ-21",
+   "page": 10,
+   "prompt": "<p>What conditions produce circular polarization?</p>",
+   "choices": [
+    "One transverse component only.",
+    "Equal amplitudes with identical phase.",
+    "Equal transverse amplitudes and a quarter-cycle phase difference.",
+    "Unequal amplitudes and zero phase difference."
+   ]
+  },
+  {
+   "id": "MCQ-22",
+   "page": 10,
+   "prompt": "<p>What generally produces elliptical polarization?</p>",
+   "choices": [
+    "Two orthogonal, same-frequency transverse components whose amplitude and phase relation is neither the linear nor circular special case.",
+    "A zero electric field.",
+    "A scalar wave with no vector components.",
+    "Only a static magnetic background."
+   ]
+  },
+  {
+   "id": "MCQ-23",
+   "page": 10,
+   "prompt": "<p>Why can total standing-wave fields fail the pointwise relation <i>E=cB</i>?</p>",
+   "choices": [
+    "The speed of light changes at nodes.",
+    "Standing waves contain no magnetic field.",
+    "Opposite traveling constituents have opposite magnetic signs before the fields are added.",
+    "Maxwell equations stop applying in standing waves."
+   ]
+  },
+  {
+   "id": "MCQ-24",
+   "page": 10,
+   "prompt": "<p>What is the electromagnetic energy-flux vector in vacuum?</p>",
+   "choices": [
+    "<b><i>S</i></b> <i>=</i> <b><i>E</i></b> <i>+</i> <b><i>B</i></b>",
+    "<b><i>S</i></b> <i>=μ<sub>0</sub><sup>−1</sup></i> <b><i>E</i></b> <i>×</i> <b><i>B</i></b>",
+    "<b><i>S</i></b> <i>=</i> ∇ <i>·</i> <b><i>E</i></b>",
+    "<b><i>S</i></b> <i>=ε<sub>0</sub></i> <b><i>E</i></b> <i>·</i> <b><i>B</i></b>"
+   ]
+  },
+  {
+   "id": "MCQ-25",
+   "page": 11,
+   "prompt": "<p>For a single traveling vacuum plane wave, how do electric and magnetic energy densities compare?</p>",
+   "choices": [
+    "Their ratio is arbitrary for one mode.",
+    "They are equal.",
+    "Magnetic energy is always zero.",
+    "Electric energy is <i>c</i> times magnetic energy."
+   ]
+  },
+  {
+   "id": "MCQ-26",
+   "page": 11,
+   "prompt": "<p>What does the three-dimensional vector wave equation imply about vacuum directions?</p>",
+   "choices": [
+    "All wavefronts must be spherical.",
+    "Only the positive <i>x</i>-direction is allowed.",
+    "No spatial direction is intrinsically preferred.",
+    "Waves must follow the electric-field direction."
+   ]
+  },
+  {
+   "id": "MCQ-27",
+   "page": 11,
+   "prompt": "<p>For a Fourier plane-wave mode, what does <b><i>k</i></b> <i>·</i> <b><i>E</i></b><i><sub>0</sub>=0</i> express?</p>",
+   "choices": [
+    "The electric field has zero magnitude.",
+    "Frequency is zero.",
+    "Electric amplitude is parallel to propagation.",
+    "Electric transversality."
+   ]
+  },
+  {
+   "id": "MCQ-28",
+   "page": 11,
+   "prompt": "<p>Which Fourier-mode relation follows from Maxwell-Faraday law?</p>",
+   "choices": [
+    "<b><i>k</i></b> <i>·</i> <b><i>E</i></b><i><sub>0</sub>=ω</i> <b><i>B</i></b><i><sub>0</sub></i>",
+    "<b><i>k</i></b> <i>×</i> <b><i>E</i></b><i><sub>0</sub>=ω</i> <b><i>B</i></b><i><sub>0</sub></i>",
+    "<b><i>B</i></b><i><sub>0</sub>=</i> <b><i>0</i></b> for all modes.",
+    "<b><i>E</i></b><i><sub>0</sub>=ω</i> <b><i>k</i></b>"
+   ]
+  },
+  {
+   "id": "MCQ-29",
+   "page": 12,
+   "prompt": "<p>Why can general three-dimensional source-free waves be built from plane-wave modes?</p>",
+   "choices": [
+    "Every real source is an infinite flat sheet.",
+    "Linearity and Fourier completeness allow superposition of transverse modes.",
+    "Spherical waves cannot exist.",
+    "Maxwell equations are nonlinear."
+   ]
+  },
+  {
+   "id": "MCQ-30",
+   "page": 12,
+   "prompt": "<p>Why does a sharply localized pulse require a broad Fourier spectrum?</p>",
+   "choices": [
+    "Localization needs many spatial frequencies and phases.",
+    "All pulses are exactly monochromatic.",
+    "Wave speed becomes zero.",
+    "Transversality forbids localization."
+   ]
+  },
+  {
+   "id": "MCQ-31",
+   "page": 12,
+   "prompt": "<p>When two coherent waves overlap, why may their intensities not simply add?</p>",
+   "choices": [
+    "Energy ceases to be conserved.",
+    "Energy is quadratic in total fields and contains interference cross terms.",
+    "Maxwell equations become nonlinear.",
+    "The magnetic fields vanish."
+   ]
+  },
+  {
+   "id": "MCQ-32",
+   "page": 12,
+   "prompt": "<p>When do interference cross terms often average to zero?</p>",
+   "choices": [
+    "Only when both fields are zero.",
+    "Whenever waves have the same frequency and stable phase.",
+    "Whenever the detector is ideal and instantaneous.",
+    "When phases vary randomly or frequencies differ enough over the detector averaging interval."
+   ]
+  },
+  {
+   "id": "MCQ-33",
+   "page": 12,
+   "prompt": "<p>How can many electromagnetic signals occupy the same room?</p>",
+   "choices": [
+    "Their fields add at every point; frequency, direction, phase, and polarization distinguish components.",
+    "Only the strongest field exists.",
+    "Each signal owns a separate microscopic tunnel.",
+    "They annihilate one another permanently."
+   ]
+  },
+  {
+   "id": "MCQ-34",
+   "page": 13,
+   "prompt": "<p>Why might rotating an antenna change a detected plane-wave signal?</p>",
+   "choices": [
+    "Rotation creates the distant source.",
+    "Rotation changes the wave's vacuum speed.",
+    "The antenna responds to a projection of electric field along its sensitive axis.",
+    "Antenna orientation affects only gravity."
+   ]
+  },
+  {
+   "id": "MCQ-35",
+   "page": 13,
+   "prompt": "<p>What best characterizes scientific imagination in physics?</p>",
+   "choices": [
+    "Freedom from all prior evidence.",
+    "Any vivid picture that feels intuitive.",
+    "Only direct unaided sensory images.",
+    "Creative models constrained by established laws, quantitative predictions, and tests."
+   ]
+  },
+  {
+   "id": "MCQ-36",
+   "page": 13,
+   "prompt": "<p>Why should field lines not be treated as material threads?</p>",
+   "choices": [
+    "Because electric fields are unreal.",
+    "They encode local vector directions and can change under superposition or representation.",
+    "Because Maxwell equations contain no vectors.",
+    "Because diagrams are never useful."
+   ]
+  },
+  {
+   "id": "MCQ-37",
+   "page": 13,
+   "prompt": "<p>What is a responsible use of a mechanical-medium analogy?</p>",
+   "choices": [
+    "Reject every analogy before using it.",
+    "Map shared equations and explicitly record where the physical correspondence fails.",
+    "Infer a preferred rest frame from any wave sketch.",
+    "Assume the medium literally exists because the picture is convenient."
+   ]
+  },
+  {
+   "id": "MCQ-38",
+   "page": 13,
+   "prompt": "<p>In a measurement model <i>d=R[</i> <b><i>E</i></b> <i>,</i> <b><i>B</i></b> <i>]+η</i>, what does <i>R</i> represent?</p>",
+   "choices": [
+    "Noise alone.",
+    "The source-free wave equation.",
+    "A universal extra electromagnetic field.",
+    "The detector response that maps fields to data."
+   ]
+  },
+  {
+   "id": "MCQ-39",
+   "page": 14,
+   "prompt": "<p>What can an intensity-versus-wavelength graph reveal beyond unaided vision?</p>",
+   "choices": [
+    "Quantitative spectral structure in bands, angles, or details the eye cannot resolve.",
+    "A proof that all models are literal pictures.",
+    "Nothing physical because a graph is abstract.",
+    "Only the artistic preference of the experimenter."
+   ]
+  },
+  {
+   "id": "MCQ-40",
+   "page": 14,
+   "prompt": "<p>For a spherically symmetric scalar <i>ψ(r)</i>, what is its Laplacian for <i>r&gt;0</i>?</p>",
+   "choices": [
+    "∇ <i><sup>2</sup>ψ=∂<sub>r</sub><sup>2</sup>ψ+(2/r)∂<sub>r</sub>ψ</i>",
+    "∇ <i><sup>2</sup>ψ=0</i> for every radial function.",
+    "∇ <i><sup>2</sup>ψ=∂<sub>r</sub><sup>2</sup>ψ</i> only.",
+    "∇ <i><sup>2</sup>ψ=(2/r)ψ</i>"
+   ]
+  },
+  {
+   "id": "MCQ-41",
+   "page": 14,
+   "prompt": "<p>Why define <i>u(r,t)=rψ(r,t)</i> for a radial wave?</p>",
+   "choices": [
+    "It makes the origin automatically source-free.",
+    "It changes the physical speed to <i>rc</i>.",
+    "It makes <i>u</i> satisfy a one-dimensional wave equation.",
+    "It removes all time dependence."
+   ]
+  },
+  {
+   "id": "MCQ-42",
+   "page": 14,
+   "prompt": "<p>Which term represents an outgoing spherical profile?</p>",
+   "choices": [
+    "<i>f(t)/r<sup>2</sup></i>",
+    "<i>g(t+r/c)/r</i>",
+    "<i>f(t-r/c)/r</i>",
+    "<i>rf(t-r/c)</i>"
+   ]
+  },
+  {
+   "id": "MCQ-43",
+   "page": 14,
+   "prompt": "<p>Which term represents an incoming spherical profile?</p>",
+   "choices": [
+    "<i>g(t)/r<sup>3</sup></i>",
+    "<i>g(t+r/c)/r</i>",
+    "<i>g(r)/t</i>",
+    "<i>g(t-r/c)/r</i>"
+   ]
+  },
+  {
+   "id": "MCQ-44",
+   "page": 15,
+   "prompt": "<p>How does far-zone spherical-wave field amplitude scale with radius?</p>",
+   "choices": [
+    "As <i>1/r<sup>2</sup></i>.",
+    "It remains constant globally.",
+    "As <i>1/r</i>.",
+    "As <i>r<sup>2</sup></i>."
+   ]
+  },
+  {
+   "id": "MCQ-45",
+   "page": 15,
+   "prompt": "<p>How does far-zone intensity from a fixed angular radiation pattern scale with radius?</p>",
+   "choices": [
+    "As <i>1/r</i>.",
+    "As <i>1/r<sup>4</sup></i> for all radiation.",
+    "As <i>1/r<sup>2</sup></i>.",
+    "As a constant while area grows."
+   ]
+  },
+  {
+   "id": "MCQ-46",
+   "page": 15,
+   "prompt": "<p>Why is an outgoing rather than incoming solution normally selected for an isolated driven source?</p>",
+   "choices": [
+    "Maxwell equations algebraically forbid incoming waves.",
+    "Incoming waves have imaginary speed.",
+    "Initial and boundary conditions specify no coordinated incoming wave from infinity.",
+    "Energy conservation requires only inward flux."
+   ]
+  },
+  {
+   "id": "MCQ-47",
+   "page": 15,
+   "prompt": "<p>Why does <i>f(t-r/c)/r</i> reveal an omitted source at the origin?</p>",
+   "choices": [
+    "The wave equation is invalid everywhere.",
+    "The origin has infinite radius.",
+    "One-over-radius is always constant.",
+    "It diverges there, and the derivation is valid only for positive radius."
+   ]
+  },
+  {
+   "id": "MCQ-48",
+   "page": 15,
+   "prompt": "<p>Why is a scalar spherical wave not by itself a complete electromagnetic radiation field?</p>",
+   "choices": [
+    "Real Maxwell radiation needs transverse vector and angular structure.",
+    "Electromagnetic fields can never spread outward.",
+    "Scalars cannot satisfy any wave equation.",
+    "The <i>1/r</i> factor is always wrong."
+   ]
+  },
+  {
+   "id": "MCQ-49",
+   "page": 16,
+   "prompt": "<p>Which observation most strongly indicates far-zone radiation rather than reactive near field?</p>",
+   "choices": [
+    "A purely longitudinal field proportional to <i>1/r<sup>3</sup></i>.",
+    "Field behavior independent of source and distance at all scales.",
+    "Energy oscillating locally with zero average outward flux.",
+    "Transverse fields proportional to <i>1/r</i>, nearly in phase with <i>E=cB</i>, and outward <i>1/r<sup>2</sup></i> average flux."
+   ]
+  },
+  {
+   "id": "MCQ-50",
+   "page": 16,
+   "prompt": "<p>What is the most reliable final audit of a proposed electromagnetic wave?</p>",
+   "choices": [
+    "Trust a vivid animation without equations.",
+    "Check only that one component resembles a sine.",
+    "Check only the scalar wave equation and ignore boundaries.",
+    "Check domain and sources, all Maxwell constraints, propagation and polarization, detector response, and energy scaling."
+   ]
+  },
+  {
+   "id": "FRQ-01",
+   "page": 16,
+   "title": "Deriving the vacuum wave equations",
+   "prompt": "<p><b>(a) (3 points)</b> Write Maxwell's four equations in a region containing no charge or current.</p><p><b>(b) (3 points)</b> Take the curl of Maxwell-Faraday law and use a vector identity to derive the electric-field wave equation.</p><p><b>(c) (3 points)</b> Derive or state the corresponding magnetic-field wave equation.</p><p><b>(d) (3 points)</b> Explain why satisfying these second-order equations is necessary but not sufficient for a valid electromagnetic field.</p>"
+  },
+  {
+   "id": "FRQ-02",
+   "page": 16,
+   "title": "Retarded source history from a current sheet",
+   "prompt": "<p><b>(a) (3 points)</b> Explain qualitatively how a switched infinite current sheet launches a plane field front moving at <i>c</i>.</p><p><b>(b) (3 points)</b> Use superposition of step changes to explain how an arbitrary source waveform is encoded in the distant field.</p><p><b>(c) (3 points)</b> A detector at <i>x=1.50 km</i> records a feature at <i>12.0 μ s</i>. Find the ideal source time.</p><p><b>(d) (3 points)</b> List four limitations of reconstructing a real source history from one detector.</p>"
+  },
+  {
+   "id": "FRQ-03",
+   "page": 17,
+   "title": "Plane-wave transversality and coupled components",
+   "prompt": "<p><b>(a) (3 points)</b> Assume fields depend only on <i>x,t</i>. Use divergence laws to constrain dynamic <i>E<sub>x</sub></i> and <i>B<sub>x</sub></i>.</p><p><b>(b) (3 points)</b> For <i>E<sub>y</sub>(x,t)</i> with other dynamic electric components zero, derive the two coupled equations for <i>E<sub>y</sub></i> and <i>B<sub>z</sub></i>.</p><p><b>(c) (3 points)</b> Eliminate one field to obtain the one-dimensional wave equation.</p><p><b>(d) (3 points)</b> Explain which additional static fields may be superposed and why they are not part of the propagating disturbance.</p>"
+  },
+  {
+   "id": "FRQ-04",
+   "page": 17,
+   "title": "An arbitrary traveling electromagnetic pulse",
+   "prompt": "<p><b>(a) (3 points)</b> Verify structurally that <i>E<sub>y</sub>(x,t)=E<sub>0</sub>h(x-ct)</i> satisfies the one-dimensional wave equation for a smooth <i>h</i>.</p><p><b>(b) (3 points)</b> Find the associated magnetic field and Poynting direction.</p><p><b>(c) (3 points)</b> Repeat for <i>E<sub>y</sub>=E<sub>0</sub>h(x+ct)</i> and compare the magnetic sign.</p><p><b>(d) (3 points)</b> Explain what initial measurements are needed to distinguish a right-moving pulse from a left-moving pulse.</p>"
+  },
+  {
+   "id": "FRQ-05",
+   "page": 17,
+   "title": "Harmonic plane-wave calculation",
+   "prompt": "<p><b>(a) (3 points)</b> A vacuum wave has <i>E<sub>0</sub>=120 V m<sup>−1</sup></i>, frequency <i>75.0 MHz</i>, electric polarization along <i>z</i>, and propagation along positive <i>y</i>. Find wavelength and wave-number magnitude.</p><p><b>(b) (3 points)</b> Write real electric and magnetic field expressions with zero initial phase.</p><p><b>(c) (3 points)</b> Find magnetic amplitude and time-averaged intensity.</p><p><b>(d) (3 points)</b> Find the phase difference between points separated by <i>0.50 m</i> along propagation and between points separated by the same distance along <i>x</i>.</p>"
+  },
+  {
+   "id": "FRQ-06",
+   "page": 17,
+   "title": "Polarization ellipse and basis change",
+   "prompt": "<p><b>(a) (3 points)</b> Let <i>E<sub>y</sub>=Acosχ</i> and <i>E<sub>z</sub>=Bcos(χ+δ)</i>. State conditions for linear, circular, and general elliptical polarization.</p><p><b>(b) (3 points)</b> For <i>A=B=E<sub>0</sub></i> and <i>δ=π/2</i>, eliminate phase to show the trajectory.</p><p><b>(c) (3 points)</b> Find the magnetic components for propagation along positive <i>x</i>.</p><p><b>(d) (3 points)</b> Explain why handedness must be tied to an explicit viewing and phase convention.</p>"
+  },
+  {
+   "id": "FRQ-07",
+   "page": 17,
+   "title": "Standing-wave fields and energy",
+   "prompt": "<p><b>(a) (3 points)</b> Superpose two equal <i>y</i>-polarized waves traveling in opposite <i>x</i> directions and derive the total electric field.</p><p><b>(b) (3 points)</b> Derive the total magnetic field with correct direction signs.</p><p><b>(c) (3 points)</b> Locate electric and magnetic nodes and describe their spatial offset.</p><p><b>(d) (3 points)</b> Discuss instantaneous and time-averaged energy flux without claiming the fields are absent.</p>"
+  },
+  {
+   "id": "FRQ-08",
+   "page": 18,
+   "title": "Validating an arbitrary-direction mode",
+   "prompt": "<p><b>(a) (3 points)</b> For <b><i>E</i></b> <i>=Re[</i> <b><i>E</i></b><i><sub>0</sub>e<sup>i(</sup></i> <b><i><sup>k</sup></i></b> <i><sup>·</sup></i> <b><i><sup>r</sup></i></b> <i><sup>−ω t)</sup>]</i>, translate the divergence and curl equations into algebraic mode constraints.</p><p><b>(b) (3 points)</b> Let <b><i>k</i></b> <i>=k(</i> <b><i>x</i></b> <i>̂+</i> <b><i>y</i></b> <i>̂)/√(2)</i> and <b><i>E</i></b><i><sub>0</sub>=E<sub>0</sub>(</i> <b><i>x</i></b> <i>̂-</i> <b><i>y</i></b> <i>̂)/√(2)</i>. Check transversality.</p><p><b>(c) (3 points)</b> Find the magnetic amplitude and Poynting direction.</p><p><b>(d) (3 points)</b> Explain how to construct the second independent polarization for the same wave vector.</p>"
+  },
+  {
+   "id": "FRQ-09",
+   "page": 18,
+   "title": "Fourier packet and interference",
+   "prompt": "<p><b>(a) (3 points)</b> Explain why a localized three-dimensional pulse requires a distribution of wave vectors and frequencies.</p><p><b>(b) (3 points)</b> State the transversality condition imposed on each spectral amplitude.</p><p><b>(c) (3 points)</b> For two close collinear modes, derive the carrier-envelope product form using a trigonometric identity.</p><p><b>(d) (3 points)</b> Explain when detector averaging removes the interference term and when it does not.</p>"
+  },
+  {
+   "id": "FRQ-10",
+   "page": 18,
+   "title": "Detector response and inference in a room full of fields",
+   "prompt": "<p><b>(a) (3 points)</b> List at least five physically different electromagnetic contributions that may coexist in one room.</p><p><b>(b) (3 points)</b> Explain how a detector selects only part of the total field.</p><p><b>(c) (3 points)</b> Propose measurements that estimate direction, frequency, and polarization of one component.</p><p><b>(d) (3 points)</b> Distinguish direct data from the inference that a remote source produced them.</p>"
+  },
+  {
+   "id": "FRQ-11",
+   "page": 18,
+   "title": "A disciplined scientific-imagination audit",
+   "prompt": "<p><b>(a) (3 points)</b> State four requirements that make an unseen-field model scientific rather than unconstrained fantasy.</p><p><b>(b) (3 points)</b> Apply the requirements to a proposed picture of electromagnetic waves as elastic threads.</p><p><b>(c) (3 points)</b> Explain how mathematics and instruments compensate for limits of literal visualization.</p><p><b>(d) (3 points)</b> Design one falsifiable prediction that follows from the Maxwell field model but not from a generic thread picture.</p>"
+  },
+  {
+   "id": "FRQ-12",
+   "page": 18,
+   "title": "Designing an honest field visualization",
+   "prompt": "<p><b>(a) (3 points)</b> Design a static figure for one linearly polarized plane wave and state what every graphical element encodes.</p><p><b>(b) (3 points)</b> Add a second panel for circular polarization without implying material corkscrew motion.</p><p><b>(c) (3 points)</b> Add a third panel for a standing wave and represent electric and magnetic nodes.</p><p><b>(d) (3 points)</b> List four captions or warnings that prevent predictable misconceptions.</p>"
+  },
+  {
+   "id": "FRQ-13",
+   "page": 19,
+   "title": "Spectral data outside direct vision",
+   "prompt": "<p><b>(a) (3 points)</b> Explain how intensity versus wavelength and angle can represent an otherwise unseen radiation pattern.</p><p><b>(b) (3 points)</b> Design a measurement of a wavelength peak that shifts with observation angle.</p><p><b>(c) (3 points)</b> Separate data, calibration model, physical explanation, and aesthetic judgment.</p><p><b>(d) (3 points)</b> State how symmetry in the wave equation can motivate deeper theory without itself proving that theory.</p>"
+  },
+  {
+   "id": "FRQ-14",
+   "page": 19,
+   "title": "Deriving the radial Laplacian",
+   "prompt": "<p><b>(a) (3 points)</b> Let <i>r=√(x<sup>2</sup>+y<sup>2</sup>+z<sup>2</sup>)</i> and <i>ψ=ψ(r)</i>. Derive <i>∂ψ/∂ x</i>.</p><p><b>(b) (3 points)</b> Derive <i>∂<sup>2</sup>ψ/∂ x<sup>2</sup></i> and state the analogous terms for <i>y,z</i>.</p><p><b>(c) (3 points)</b> Sum the terms to obtain the radial Laplacian.</p><p><b>(d) (3 points)</b> Verify the compact form <i>r<sup>−1</sup>d<sup>2</sup>(rψ)/dr<sup>2</sup></i> and state the domain restriction.</p>"
+  },
+  {
+   "id": "FRQ-15",
+   "page": 19,
+   "title": "Solving the scalar spherical wave equation",
+   "prompt": "<p><b>(a) (3 points)</b> Insert the radial Laplacian into the scalar wave equation and define a simplifying variable.</p><p><b>(b) (3 points)</b> Solve for the general outward-plus-inward radial form.</p><p><b>(c) (3 points)</b> Determine propagation directions from the two characteristic arguments.</p><p><b>(d) (3 points)</b> Explain why the scalar form teaches essential physics but does not alone specify a complete electromagnetic field.</p>"
+  },
+  {
+   "id": "FRQ-16",
+   "page": 19,
+   "title": "Spherical amplitude, intensity, and power",
+   "prompt": "<p><b>(a) (3 points)</b> Use the radial solution to derive amplitude scaling for a fixed retarded-time feature.</p><p><b>(b) (3 points)</b> Use energy conservation to derive intensity scaling independently.</p><p><b>(c) (3 points)</b> A field amplitude is <i>30 V m<sup>−1</sup></i> at <i>r=8.0 m</i>. Find amplitude and intensity ratio at <i>r=40 m</i>.</p><p><b>(d) (3 points)</b> State conditions under which these scalings fail or require modification.</p>"
+  },
+  {
+   "id": "FRQ-17",
+   "page": 19,
+   "title": "Outgoing versus incoming radiation conditions",
+   "prompt": "<p><b>(a) (3 points)</b> Explain why the homogeneous wave equation permits both outward and inward spherical waves.</p><p><b>(b) (3 points)</b> State the physical condition normally used for an isolated driven source.</p><p><b>(c) (3 points)</b> Describe how an incoming spherical wave could be approximated experimentally.</p><p><b>(d) (3 points)</b> Discuss time reversal and why boundary conditions, not only local laws, select the observed arrow.</p>"
+  },
+  {
+   "id": "FRQ-18",
+   "page": 20,
+   "title": "The source hidden at the spherical origin",
+   "prompt": "<p><b>(a) (3 points)</b> Explain why <i>f(t-r/c)/r</i> is singular at <i>r=0</i>.</p><p><b>(b) (3 points)</b> Compare the issue with the electrostatic potential <i>1/r</i>.</p><p><b>(c) (3 points)</b> Use energy flux to argue that a source or inner boundary must be present.</p><p><b>(d) (3 points)</b> Replace the point idealization by a finite source and describe which far-zone result survives.</p>"
+  },
+  {
+   "id": "FRQ-19",
+   "page": 20,
+   "title": "Near field and far radiation",
+   "prompt": "<p><b>(a) (3 points)</b> List four diagnostics distinguishing far-zone radiation from reactive near fields.</p><p><b>(b) (3 points)</b> A source field contains terms proportional to <i>1/r<sup>3</sup></i>, <i>1/r<sup>2</sup></i>, and <i>1/r</i>. Which dominates far away and why?</p><p><b>(c) (3 points)</b> Explain the local plane-wave approximation to a spherical far field.</p><p><b>(d) (3 points)</b> Design a multi-radius measurement that estimates the start of the far zone.</p>"
+  },
+  {
+   "id": "FRQ-20",
+   "page": 20,
+   "title": "Complete audit of a remote radiator",
+   "prompt": "<p><b>(a) (3 points)</b> A localized transmitter emits a finite polarized pulse. Specify the source, field, and detector variables needed for a model.</p><p><b>(b) (3 points)</b> Construct the plane-wave or Fourier description appropriate near the detector.</p><p><b>(c) (3 points)</b> Construct the spherical spreading and energy audit from source to detector.</p><p><b>(d) (3 points)</b> Propose at least five measurements that can falsify or refine the model.</p>"
+  }
+ ]
+});

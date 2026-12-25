@@ -1,0 +1,674 @@
+Feynman.add('2-10', 'practice', {
+ "questions": [
+  {
+   "id": "MCQ-01",
+   "page": 4,
+   "prompt": "<p>A linear dielectric completely fills a capacitor. How does its capacitance compare with vacuum?</p>",
+   "choices": [
+    "<i>C=C<sub>0</sub>/κ</i>",
+    "<i>C=κ C<sub>0</sub></i>",
+    "<i>C=C<sub>0</sub></i> for every material",
+    "<i>C=κ<sup>2</sup>C<sub>0</sub></i>"
+   ]
+  },
+  {
+   "id": "MCQ-02",
+   "page": 4,
+   "prompt": "<p>A student analyzing dielectric capacitance claims: '<i>C=C<sub>0</sub>/κ</i>' Which assessment is most precise?</p>",
+   "choices": [
+    "The claim fails because relative permittivity multiplies the charge-to-voltage ratio for fixed geometry",
+    "The claim is fully correct; any difference is only a notation choice.",
+    "Changing the units would make the claim physically correct without changing its logic.",
+    "The claim becomes true for every static field, regardless of geometry or boundary data."
+   ]
+  },
+  {
+   "id": "MCQ-03",
+   "page": 4,
+   "prompt": "<p>A dielectric fills an isolated charged capacitor. What happens to voltage?</p>",
+   "choices": [
+    "It rises to <i>κ V<sub>0</sub></i>.",
+    "It falls to <i>V<sub>0</sub>/κ</i>.",
+    "It remains fixed because charge is fixed.",
+    "It becomes zero for every dielectric."
+   ]
+  },
+  {
+   "id": "MCQ-04",
+   "page": 4,
+   "prompt": "<p>A student analyzing isolated capacitor claims: 'It rises to <i>κ V<sub>0</sub></i>.' Which assessment is most precise?</p>",
+   "choices": [
+    "The claim is fully correct; any difference is only a notation choice.",
+    "Changing the units would make the claim physically correct without changing its logic.",
+    "The claim becomes true for every static field, regardless of geometry or boundary data.",
+    "The claim fails because fixed free charge and increased capacitance require voltage to decrease by the same factor"
+   ]
+  },
+  {
+   "id": "MCQ-05",
+   "page": 4,
+   "prompt": "<p>A voltage source remains attached while dielectric fills the capacitor. What happens to free plate charge?</p>",
+   "choices": [
+    "It rises to <i>κ Q<sub>0</sub></i>.",
+    "It falls to <i>Q<sub>0</sub>/κ</i>.",
+    "It remains fixed.",
+    "It becomes bound charge only."
+   ]
+  },
+  {
+   "id": "MCQ-06",
+   "page": 5,
+   "prompt": "<p>A student analyzing fixed-voltage capacitor claims: 'It falls to <i>Q<sub>0</sub>/κ</i>.' Which assessment is most precise?</p>",
+   "choices": [
+    "The claim is fully correct; any difference is only a notation choice.",
+    "The claim fails because the source supplies charge because <i>Q=CV</i> and capacitance rises at controlled voltage",
+    "Changing the units would make the claim physically correct without changing its logic.",
+    "The claim becomes true for every static field, regardless of geometry or boundary data."
+   ]
+  },
+  {
+   "id": "MCQ-07",
+   "page": 5,
+   "prompt": "<p>How does stored field energy change when dielectric fills an isolated capacitor?</p>",
+   "choices": [
+    "It rises to <i>κ U<sub>0</sub></i>.",
+    "It remains <i>U<sub>0</sub></i>.",
+    "It falls to <i>U<sub>0</sub>/κ</i>.",
+    "It falls to <i>U<sub>0</sub>/κ<sup>2</sup></i>."
+   ]
+  },
+  {
+   "id": "MCQ-08",
+   "page": 5,
+   "prompt": "<p>A student analyzing fixed-charge energy claims: 'It rises to <i>κ U<sub>0</sub></i>.' Which assessment is most precise?</p>",
+   "choices": [
+    "The claim is fully correct; any difference is only a notation choice.",
+    "Changing the units would make the claim physically correct without changing its logic.",
+    "The claim becomes true for every static field, regardless of geometry or boundary data.",
+    "The claim fails because at fixed charge <i>U=Q<sup>2</sup>/(2C)</i>, so multiplying capacitance by <i>κ</i> divides energy by <i>κ</i>"
+   ]
+  },
+  {
+   "id": "MCQ-09",
+   "page": 5,
+   "prompt": "<p>Which statement about <i>κ</i> is most accurate?</p>",
+   "choices": [
+    "It is one universal scalar for a material under all conditions.",
+    "It must be less than one for ordinary passive static matter.",
+    "It can depend on frequency, temperature, direction, and field strength.",
+    "It has units of farads per metre."
+   ]
+  },
+  {
+   "id": "MCQ-10",
+   "page": 5,
+   "prompt": "<p>A student analyzing dielectric constant scope claims: 'It is one universal scalar for a material under all conditions.' Which assessment is most precise?</p>",
+   "choices": [
+    "The claim is fully correct; any difference is only a notation choice.",
+    "The claim fails because relative permittivity is dimensionless but is a constitutive response measured under specified conditions",
+    "Changing the units would make the claim physically correct without changing its logic.",
+    "The claim becomes true for every static field, regardless of geometry or boundary data."
+   ]
+  },
+  {
+   "id": "MCQ-11",
+   "page": 6,
+   "prompt": "<p>What does <b><i>P</i></b> measure?</p>",
+   "choices": [
+    "Electric dipole moment per unit volume.",
+    "Free charge per unit area.",
+    "Force per unit test charge.",
+    "Energy per unit polarization."
+   ]
+  },
+  {
+   "id": "MCQ-12",
+   "page": 6,
+   "prompt": "<p>A student analyzing polarization definition claims: 'Free charge per unit area.' Which assessment is most precise?</p>",
+   "choices": [
+    "The claim is fully correct; any difference is only a notation choice.",
+    "Changing the units would make the claim physically correct without changing its logic.",
+    "The claim becomes true for every static field, regardless of geometry or boundary data.",
+    "The claim fails because coarse-grained molecular dipole moments add vectorially and are divided by representative volume"
+   ]
+  },
+  {
+   "id": "MCQ-13",
+   "page": 6,
+   "prompt": "<p>Which way does a microscopic electric dipole moment point?</p>",
+   "choices": [
+    "From positive toward negative.",
+    "Always opposite the electric field.",
+    "Tangentially to every material surface.",
+    "From effective negative charge toward effective positive charge."
+   ]
+  },
+  {
+   "id": "MCQ-14",
+   "page": 6,
+   "prompt": "<p>A student analyzing polarization direction claims: 'From positive toward negative.' Which assessment is most precise?</p>",
+   "choices": [
+    "The claim is fully correct; any difference is only a notation choice.",
+    "Changing the units would make the claim physically correct without changing its logic.",
+    "The claim fails because the standard dipole convention sets direction from negative to positive charge",
+    "The claim becomes true for every static field, regardless of geometry or boundary data."
+   ]
+  },
+  {
+   "id": "MCQ-15",
+   "page": 6,
+   "prompt": "<p>What is the isotropic linear constitutive relation for polarization?</p>",
+   "choices": [
+    "<b><i>P</i></b> <i>=χ<sub>e</sub></i> <b><i>E</i></b> <i>/ε<sub>0</sub></i>",
+    "<b><i>P</i></b> <i>=ε<sub>0</sub>χ<sub>e</sub></i> <b><i>E</i></b>",
+    "<b><i>P</i></b> <i>=ρ<sub>free</sub></i> <b><i>E</i></b>",
+    "<b><i>P</i></b> <i>=ε<sub>0</sub></i> ∇ <i>·</i> <b><i>E</i></b>"
+   ]
+  },
+  {
+   "id": "MCQ-16",
+   "page": 7,
+   "prompt": "<p>A student analyzing linear susceptibility claims: '<b><i>P</i></b> <i>=χ<sub>e</sub></i> <b><i>E</i></b> <i>/ε<sub>0</sub></i>' Which assessment is most precise?</p>",
+   "choices": [
+    "The claim is fully correct; any difference is only a notation choice.",
+    "The claim fails because electric susceptibility multiplies field with <i>ε<sub>0</sub></i> to produce dipole moment per volume",
+    "Changing the units would make the claim physically correct without changing its logic.",
+    "The claim becomes true for every static field, regardless of geometry or boundary data."
+   ]
+  },
+  {
+   "id": "MCQ-17",
+   "page": 7,
+   "prompt": "<p>For a linear isotropic dielectric, how are <i>κ</i> and <i>χ<sub>e</sub></i> related?</p>",
+   "choices": [
+    "<i>κ=1+χ<sub>e</sub></i>",
+    "<i>κ=χ<sub>e</sub>-1</i>",
+    "<i>κ=1/χ<sub>e</sub></i>",
+    "<i>κ=ε<sub>0</sub>χ<sub>e</sub></i>"
+   ]
+  },
+  {
+   "id": "MCQ-18",
+   "page": 7,
+   "prompt": "<p>A student analyzing relative permittivity claims: '<i>κ=χ<sub>e</sub>-1</i>' Which assessment is most precise?</p>",
+   "choices": [
+    "The claim fails because vacuum contribution one and material susceptibility add in <b><i>D</i></b> <i>=ε<sub>0</sub>(1+χ<sub>e</sub>)</i> <b><i>E</i></b>",
+    "The claim is fully correct; any difference is only a notation choice.",
+    "Changing the units would make the claim physically correct without changing its logic.",
+    "The claim becomes true for every static field, regardless of geometry or boundary data."
+   ]
+  },
+  {
+   "id": "MCQ-19",
+   "page": 7,
+   "prompt": "<p>Why may a molecule's local field differ from macroscopic <b><i>E</i></b>?</p>",
+   "choices": [
+    "Maxwell's equations forbid a macroscopic field.",
+    "The local field has different physical units.",
+    "Nearby discrete dipoles create microscopic variations removed by coarse graining.",
+    "Only free charge produces local fields."
+   ]
+  },
+  {
+   "id": "MCQ-20",
+   "page": 7,
+   "prompt": "<p>A student analyzing local field caveat claims: 'Maxwell's equations forbid a macroscopic field.' Which assessment is most precise?</p>",
+   "choices": [
+    "The claim is fully correct; any difference is only a notation choice.",
+    "The claim fails because macroscopic averaging smooths near-neighbor structure that can matter to one molecule",
+    "Changing the units would make the claim physically correct without changing its logic.",
+    "The claim becomes true for every static field, regardless of geometry or boundary data."
+   ]
+  },
+  {
+   "id": "MCQ-21",
+   "page": 8,
+   "prompt": "<p>What bound volume charge is associated with polarization?</p>",
+   "choices": [
+    "<i>ρ<sub>b</sub>=+</i> ∇ <i>·</i> <b><i>P</i></b>",
+    "<i>ρ<sub>b</sub>=</i> ∇ <i>×</i> <b><i>P</i></b>",
+    "<i>ρ<sub>b</sub>=-</i> ∇ <i>·</i> <b><i>P</i></b>",
+    "<i>ρ<sub>b</sub>=|</i> <b><i>P</i></b> <i>|<sup>2</sup></i>"
+   ]
+  },
+  {
+   "id": "MCQ-22",
+   "page": 8,
+   "prompt": "<p>A student analyzing bound volume charge claims: '<i>ρ<sub>b</sub>=+</i> ∇ <i>·</i> <b><i>P</i></b>' Which assessment is most precise?</p>",
+   "choices": [
+    "The claim is fully correct; any difference is only a notation choice.",
+    "Changing the units would make the claim physically correct without changing its logic.",
+    "The claim fails because spatial loss of outward polarization corresponds to uncompensated bound charge with the negative divergence sign",
+    "The claim becomes true for every static field, regardless of geometry or boundary data."
+   ]
+  },
+  {
+   "id": "MCQ-23",
+   "page": 8,
+   "prompt": "<p>What is bound surface charge on a dielectric with outward normal <b><i>n</i></b> <i>-hat</i>?</p>",
+   "choices": [
+    "<i>σ<sub>b</sub>=</i> <b><i>P</i></b> <i>·</i> <b><i>n</i></b> <i>-hat</i>",
+    "<i>σ<sub>b</sub>=-|</i> <b><i>P</i></b> <i>|</i> always",
+    "<i>σ<sub>b</sub>=</i> <b><i>P</i></b> <i>×</i> <b><i>n</i></b> <i>-hat</i>",
+    "<i>σ<sub>b</sub>=ε<sub>0</sub>|</i> <b><i>E</i></b> <i>|</i> for every interface"
+   ]
+  },
+  {
+   "id": "MCQ-24",
+   "page": 8,
+   "prompt": "<p>A student analyzing bound surface charge claims: '<i>σ<sub>b</sub>=-|</i> <b><i>P</i></b> <i>|</i> always' Which assessment is most precise?</p>",
+   "choices": [
+    "The claim fails because only the outward normal polarization component leaves an uncanceled end of the microscopic dipole array",
+    "The claim is fully correct; any difference is only a notation choice.",
+    "Changing the units would make the claim physically correct without changing its logic.",
+    "The claim becomes true for every static field, regardless of geometry or boundary data."
+   ]
+  },
+  {
+   "id": "MCQ-25",
+   "page": 8,
+   "prompt": "<p>What is <i>ρ<sub>b</sub></i> inside a uniformly polarized homogeneous region?</p>",
+   "choices": [
+    "A constant equal to <i>|</i> <b><i>P</i></b> <i>|</i>.",
+    "Infinite everywhere.",
+    "Equal to free charge density.",
+    "Zero."
+   ]
+  },
+  {
+   "id": "MCQ-26",
+   "page": 9,
+   "prompt": "<p>A student analyzing uniform polarization bulk claims: 'A constant equal to <i>|</i> <b><i>P</i></b> <i>|</i>.' Which assessment is most precise?</p>",
+   "choices": [
+    "The claim is fully correct; any difference is only a notation choice.",
+    "The claim fails because uniform polarization has zero divergence even though its terminating surface may carry bound charge",
+    "Changing the units would make the claim physically correct without changing its logic.",
+    "The claim becomes true for every static field, regardless of geometry or boundary data."
+   ]
+  },
+  {
+   "id": "MCQ-27",
+   "page": 9,
+   "prompt": "<p>A cylinder is uniformly polarized along its axis. Where is bound surface charge largest?</p>",
+   "choices": [
+    "On its end faces with opposite signs.",
+    "Only on the curved side.",
+    "Uniformly throughout its volume.",
+    "Nowhere because uniform polarization has no effects."
+   ]
+  },
+  {
+   "id": "MCQ-28",
+   "page": 9,
+   "prompt": "<p>A student analyzing polarized cylinder ends claims: 'Only on the curved side.' Which assessment is most precise?</p>",
+   "choices": [
+    "The claim is fully correct; any difference is only a notation choice.",
+    "Changing the units would make the claim physically correct without changing its logic.",
+    "The claim fails because the end normals have nonzero projection on <b><i>P</i></b>, whereas the side normal is perpendicular",
+    "The claim becomes true for every static field, regardless of geometry or boundary data."
+   ]
+  },
+  {
+   "id": "MCQ-29",
+   "page": 9,
+   "prompt": "<p>What is the total bound charge of a finite body whose polarization simply terminates at its boundary?</p>",
+   "choices": [
+    "Always positive.",
+    "Zero when volume and surface contributions are both included.",
+    "Always equal to its free charge.",
+    "Undefined because bound charge is not real."
+   ]
+  },
+  {
+   "id": "MCQ-30",
+   "page": 9,
+   "prompt": "<p>A student analyzing net bound charge claims: 'Always positive.' Which assessment is most precise?</p>",
+   "choices": [
+    "The claim is fully correct; any difference is only a notation choice.",
+    "Changing the units would make the claim physically correct without changing its logic.",
+    "The claim becomes true for every static field, regardless of geometry or boundary data.",
+    "The claim fails because the divergence theorem makes the surface integral of <b><i>P</i></b> cancel the volume integral of <i>-</i> ∇ <i>·</i> <b><i>P</i></b>"
+   ]
+  },
+  {
+   "id": "MCQ-31",
+   "page": 10,
+   "prompt": "<p>How is electric displacement defined?</p>",
+   "choices": [
+    "<b><i>D</i></b> <i>=ε<sub>0</sub></i> <b><i>E</i></b> <i>-</i> <b><i>P</i></b>",
+    "<b><i>D</i></b> <i>=</i> <b><i>E</i></b> <i>/ε<sub>0</sub></i>",
+    "<b><i>D</i></b> <i>=ε<sub>0</sub></i> <b><i>E</i></b> <i>+</i> <b><i>P</i></b>",
+    "<b><i>D</i></b> <i>=ρ<sub>free</sub></i> <b><i>E</i></b>"
+   ]
+  },
+  {
+   "id": "MCQ-32",
+   "page": 10,
+   "prompt": "<p>A student analyzing displacement definition claims: '<b><i>D</i></b> <i>=ε<sub>0</sub></i> <b><i>E</i></b> <i>-</i> <b><i>P</i></b>' Which assessment is most precise?</p>",
+   "choices": [
+    "The claim fails because collecting vacuum field contribution and polarization makes its divergence track free charge",
+    "The claim is fully correct; any difference is only a notation choice.",
+    "Changing the units would make the claim physically correct without changing its logic.",
+    "The claim becomes true for every static field, regardless of geometry or boundary data."
+   ]
+  },
+  {
+   "id": "MCQ-33",
+   "page": 10,
+   "prompt": "<p>Which charge appears in <b><i>a</i></b> <i>bla·</i> <b><i>D</i></b>?</p>",
+   "choices": [
+    "Bound charge only.",
+    "Total charge divided by <i>ε<sub>0</sub></i>.",
+    "Free charge density.",
+    "No charge in matter."
+   ]
+  },
+  {
+   "id": "MCQ-34",
+   "page": 10,
+   "prompt": "<p>A student analyzing d gauss law claims: 'Bound charge only.' Which assessment is most precise?</p>",
+   "choices": [
+    "The claim fails because the definition of <b><i>D</i></b> algebraically absorbs the bound-charge divergence",
+    "The claim is fully correct; any difference is only a notation choice.",
+    "Changing the units would make the claim physically correct without changing its logic.",
+    "The claim becomes true for every static field, regardless of geometry or boundary data."
+   ]
+  },
+  {
+   "id": "MCQ-35",
+   "page": 10,
+   "prompt": "<p>Which field gives the force <i>q</i> <b><i>E</i></b> on a small test charge?</p>",
+   "choices": [
+    "<b><i>D</i></b> regardless of material",
+    "<b><i>P</i></b> alone",
+    "<b><i>E</i></b>, sourced fundamentally by all charge",
+    "The scalar dielectric constant."
+   ]
+  },
+  {
+   "id": "MCQ-36",
+   "page": 11,
+   "prompt": "<p>A student analyzing fundamental field claims: '<b><i>D</i></b> regardless of material' Which assessment is most precise?</p>",
+   "choices": [
+    "The claim is fully correct; any difference is only a notation choice.",
+    "Changing the units would make the claim physically correct without changing its logic.",
+    "The claim fails because displacement is bookkeeping for free charge, while Lorentz force and total-charge Gauss law use <b><i>E</i></b>",
+    "The claim becomes true for every static field, regardless of geometry or boundary data."
+   ]
+  },
+  {
+   "id": "MCQ-37",
+   "page": 11,
+   "prompt": "<p>Why does <i>abla·</i> <b><i>D</i></b> <i>=ρ<sub>free</sub></i> not by itself solve a dielectric problem?</p>",
+   "choices": [
+    "A constitutive law, curl condition for <b><i>E</i></b>, and boundary data are still needed.",
+    "Because free charge never exists.",
+    "Because <b><i>D</i></b> must always be zero.",
+    "Because polarization has no relation to fields."
+   ]
+  },
+  {
+   "id": "MCQ-38",
+   "page": 11,
+   "prompt": "<p>A student analyzing d closure claims: 'Because free charge never exists.' Which assessment is most precise?</p>",
+   "choices": [
+    "The claim is fully correct; any difference is only a notation choice.",
+    "Changing the units would make the claim physically correct without changing its logic.",
+    "The claim becomes true for every static field, regardless of geometry or boundary data.",
+    "The claim fails because one scalar divergence equation cannot determine the vector fields or material response"
+   ]
+  },
+  {
+   "id": "MCQ-39",
+   "page": 11,
+   "prompt": "<p>What is the normal displacement jump across an interface?</p>",
+   "choices": [
+    "<i>(</i> <b><i>D</i></b><i><sub>2</sub>+</i> <b><i>D</i></b><i><sub>1</sub>)·</i> <b><i>n</i></b> <i>-hat=σ<sub>b</sub></i>",
+    "<b><i>D</i></b><i><sub>2</sub>=</i> <b><i>D</i></b><i><sub>1</sub></i> even with free surface charge",
+    "<i>(</i> <b><i>E</i></b><i><sub>2</sub>-</i> <b><i>E</i></b><i><sub>1</sub>)·</i> <b><i>n</i></b> <i>-hat=0</i> always",
+    "<i>(</i> <b><i>D</i></b><i><sub>2</sub>-</i> <b><i>D</i></b><i><sub>1</sub>)·</i> <b><i>n</i></b> <i>-hat=σ<sub>free</sub></i>"
+   ]
+  },
+  {
+   "id": "MCQ-40",
+   "page": 11,
+   "prompt": "<p>A student analyzing normal d boundary claims: '<i>(</i> <b><i>D</i></b><i><sub>2</sub>+</i> <b><i>D</i></b><i><sub>1</sub>)·</i> <b><i>n</i></b> <i>-hat=σ<sub>b</sub></i>' Which assessment is most precise?</p>",
+   "choices": [
+    "The claim fails because a pillbox applied to displacement flux encloses deliberately supplied free surface charge",
+    "The claim is fully correct; any difference is only a notation choice.",
+    "Changing the units would make the claim physically correct without changing its logic.",
+    "The claim becomes true for every static field, regardless of geometry or boundary data."
+   ]
+  },
+  {
+   "id": "MCQ-41",
+   "page": 12,
+   "prompt": "<p>What happens to tangential <b><i>E</i></b> across an electrostatic interface?</p>",
+   "choices": [
+    "It jumps by <i>σ<sub>free</sub>/ε<sub>0</sub></i>.",
+    "It is continuous when no singular time-varying magnetic flux is present.",
+    "It must vanish on every dielectric surface.",
+    "It equals tangential <b><i>D</i></b> in all matter."
+   ]
+  },
+  {
+   "id": "MCQ-42",
+   "page": 12,
+   "prompt": "<p>A student analyzing tangential e boundary claims: 'It jumps by <i>σ<sub>free</sub>/ε<sub>0</sub></i>.' Which assessment is most precise?</p>",
+   "choices": [
+    "The claim is fully correct; any difference is only a notation choice.",
+    "The claim fails because a shrinking electrostatic loop has zero circulation and therefore no tangential field jump",
+    "Changing the units would make the claim physically correct without changing its logic.",
+    "The claim becomes true for every static field, regardless of geometry or boundary data."
+   ]
+  },
+  {
+   "id": "MCQ-43",
+   "page": 12,
+   "prompt": "<p>When may a point-charge field be written with <i>ε=κε<sub>0</sub></i> in the denominator?</p>",
+   "choices": [
+    "In an infinite homogeneous linear isotropic dielectric under the constitutive assumptions.",
+    "Near every arbitrary interface and nonlinear material.",
+    "Only in vacuum.",
+    "Whenever free charge is zero."
+   ]
+  },
+  {
+   "id": "MCQ-44",
+   "page": 12,
+   "prompt": "<p>A student analyzing homogeneous dielectric coulomb law claims: 'Near every arbitrary interface and nonlinear material.' Which assessment is most precise?</p>",
+   "choices": [
+    "The claim is fully correct; any difference is only a notation choice.",
+    "The claim fails because the simple scaling presumes uniform material response and no boundary polarization geometry",
+    "Changing the units would make the claim physically correct without changing its logic.",
+    "The claim becomes true for every static field, regardless of geometry or boundary data."
+   ]
+  },
+  {
+   "id": "MCQ-45",
+   "page": 12,
+   "prompt": "<p>What is the quasistatic energy of a scalar induced dipole <b><i>p</i></b> <i>=α</i> <b><i>E</i></b>?</p>",
+   "choices": [
+    "<i>U=-α E<sup>2</sup></i>",
+    "<i>U=+½α E<sup>2</sup></i>",
+    "<i>U=-α E</i>",
+    "<i>U=-½α E<sup>2</sup></i>"
+   ]
+  },
+  {
+   "id": "MCQ-46",
+   "page": 13,
+   "prompt": "<p>A student analyzing induced dipole energy claims: '<i>U=-α E<sup>2</sup></i>' Which assessment is most precise?</p>",
+   "choices": [
+    "The claim is fully correct; any difference is only a notation choice.",
+    "Changing the units would make the claim physically correct without changing its logic.",
+    "The claim fails because the induced moment grows from zero during field assembly, producing the factor one-half",
+    "The claim becomes true for every static field, regardless of geometry or boundary data."
+   ]
+  },
+  {
+   "id": "MCQ-47",
+   "page": 13,
+   "prompt": "<p>How does a small neutral polarizable object move in a nonuniform electrostatic field?</p>",
+   "choices": [
+    "Always toward smaller <i>E<sup>2</sup></i>.",
+    "It feels no force because its net charge is zero.",
+    "Perpendicular to every field gradient.",
+    "Toward larger <i>E<sup>2</sup></i> for positive scalar polarizability."
+   ]
+  },
+  {
+   "id": "MCQ-48",
+   "page": 13,
+   "prompt": "<p>A student analyzing neutral dielectric force claims: 'Always toward smaller <i>E<sup>2</sup></i>.' Which assessment is most precise?</p>",
+   "choices": [
+    "The claim is fully correct; any difference is only a notation choice.",
+    "Changing the units would make the claim physically correct without changing its logic.",
+    "The claim becomes true for every static field, regardless of geometry or boundary data.",
+    "The claim fails because unequal forces on induced opposite charges give <b><i>F</i></b> <i>≈½α</i> ∇ <i>E<sup>2</sup></i>"
+   ]
+  },
+  {
+   "id": "MCQ-49",
+   "page": 13,
+   "prompt": "<p>What direction is a free dielectric slab pulled when partially inserted into a capacitor?</p>",
+   "choices": [
+    "Out of the capacitor for every control condition.",
+    "Toward greater insertion because that increases capacitance.",
+    "No direction because the slab is neutral.",
+    "Toward smaller capacitance only at fixed voltage."
+   ]
+  },
+  {
+   "id": "MCQ-50",
+   "page": 13,
+   "prompt": "<p>A student analyzing dielectric insertion claims: 'Out of the capacitor for every control condition.' Which assessment is most precise?</p>",
+   "choices": [
+    "The claim is fully correct; any difference is only a notation choice.",
+    "Changing the units would make the claim physically correct without changing its logic.",
+    "The claim becomes true for every static field, regardless of geometry or boundary data.",
+    "The claim fails because both fixed-charge and source-inclusive fixed-voltage energy ledgers favor larger capacitance"
+   ]
+  },
+  {
+   "id": "FRQ-01",
+   "page": 14,
+   "title": "Isolated dielectric capacitor: analytic model",
+   "prompt": "<p>An ideal parallel-plate capacitor is charged, disconnected, and then completely filled with a linear dielectric.</p><p><b>(a)</b> <b>[3 points]</b> Define the system, observation region, sign conventions, and the electrostatic law that controls the problem.</p><p><b>(b)</b> <b>[3 points]</b> Starting from capacitance definition and fixed free charge, derive or justify the relation <i>C=κ C<sub>0</sub>, V=V<sub>0</sub>/κ, U=U<sub>0</sub>/κ</i>. Do not quote the final result without connecting steps.</p><p><b>(c)</b> <b>[3 points]</b> Use the relation to determine the requested field, potential, flux, force, or scaling behavior, and interpret its direction or sign.</p><p><b>(d)</b> <b>[3 points]</b> Test the result with a limiting case and assess the assumptions the dielectric fills the field region and fringing is negligible. Explain how the conclusion would change if one assumption failed.</p>"
+  },
+  {
+   "id": "FRQ-02",
+   "page": 14,
+   "title": "Isolated dielectric capacitor: experimental audit",
+   "prompt": "<p>An ideal parallel-plate capacitor is charged, disconnected, and then completely filled with a linear dielectric. A second team proposes to test the conclusion with field probes and potential measurements.</p><p><b>(a)</b> <b>[3 points]</b> Describe a diagram and measurement protocol that separates source geometry, observation coordinate, and probe response.</p><p><b>(b)</b> <b>[3 points]</b> Predict a graph that would test <i>C=κ C<sub>0</sub>, V=V<sub>0</sub>/κ, U=U<sub>0</sub>/κ</i>; label axes, sign, and the limiting behavior.</p><p><b>(c)</b> <b>[3 points]</b> A student obtains a result inconsistent with polarization reduces the field and voltage while free plate charge remains fixed. Identify two conceptual or systematic errors that could produce the discrepancy and show how each would affect the data.</p><p><b>(d)</b> <b>[3 points]</b> Propose a modified geometry or boundary condition that tests reconnect a voltage source and contrast the charge and energy changes, and explain what outcome would support the electrostatic model.</p>"
+  },
+  {
+   "id": "FRQ-03",
+   "page": 14,
+   "title": "Source-connected capacitor: analytic model",
+   "prompt": "<p>A capacitor stays connected to a battery while a dielectric is inserted quasistatically.</p><p><b>(a)</b> <b>[3 points]</b> Define the system, observation region, sign conventions, and the electrostatic law that controls the problem.</p><p><b>(b)</b> <b>[3 points]</b> Starting from fixed voltage with <i>Q=CV</i> and a source-inclusive energy ledger, derive or justify the relation <i>Q=κ Q<sub>0</sub></i> for complete filling and <i>F<sub>x</sub>=½V<sup>2</sup>dC/dx</i>. Do not quote the final result without connecting steps.</p><p><b>(c)</b> <b>[3 points]</b> Use the relation to determine the requested field, potential, flux, force, or scaling behavior, and interpret its direction or sign.</p><p><b>(d)</b> <b>[3 points]</b> Test the result with a limiting case and assess the assumptions the source is ideal and mechanical dissipation is negligible. Explain how the conclusion would change if one assumption failed.</p>"
+  },
+  {
+   "id": "FRQ-04",
+   "page": 15,
+   "title": "Source-connected capacitor: experimental audit",
+   "prompt": "<p>A capacitor stays connected to a battery while a dielectric is inserted quasistatically. A second team proposes to test the conclusion with field probes and potential measurements.</p><p><b>(a)</b> <b>[3 points]</b> Describe a diagram and measurement protocol that separates source geometry, observation coordinate, and probe response.</p><p><b>(b)</b> <b>[3 points]</b> Predict a graph that would test <i>Q=κ Q<sub>0</sub></i> for complete filling and <i>F<sub>x</sub>=½V<sup>2</sup>dC/dx</i>; label axes, sign, and the limiting behavior.</p><p><b>(c)</b> <b>[3 points]</b> A student obtains a result inconsistent with the source supplies charge and the dielectric is pulled toward greater capacitance. Identify two conceptual or systematic errors that could produce the discrepancy and show how each would affect the data.</p><p><b>(d)</b> <b>[3 points]</b> Propose a modified geometry or boundary condition that tests disconnect before insertion and derive the same force direction from fixed-charge energy, and explain what outcome would support the electrostatic model.</p>"
+  },
+  {
+   "id": "FRQ-05",
+   "page": 15,
+   "title": "Microscopic polarization: analytic model",
+   "prompt": "<p>A molecular medium has number density <i>n</i> and induced molecular polarizability <i>α</i>.</p><p><b>(a)</b> <b>[3 points]</b> Define the system, observation region, sign conventions, and the electrostatic law that controls the problem.</p><p><b>(b)</b> <b>[3 points]</b> Starting from dipole moment per volume, derive or justify the relation <b><i>P</i></b> <i>=nα</i> <b><i>E</i></b><i><sub>loc</sub></i>. Do not quote the final result without connecting steps.</p><p><b>(c)</b> <b>[3 points]</b> Use the relation to determine the requested field, potential, flux, force, or scaling behavior, and interpret its direction or sign.</p><p><b>(d)</b> <b>[3 points]</b> Test the result with a limiting case and assess the assumptions the representative volume contains many molecules and the response is linear. Explain how the conclusion would change if one assumption failed.</p>"
+  },
+  {
+   "id": "FRQ-06",
+   "page": 15,
+   "title": "Microscopic polarization: experimental audit",
+   "prompt": "<p>A molecular medium has number density <i>n</i> and induced molecular polarizability <i>α</i>. A second team proposes to test the conclusion with field probes and potential measurements.</p><p><b>(a)</b> <b>[3 points]</b> Describe a diagram and measurement protocol that separates source geometry, observation coordinate, and probe response.</p><p><b>(b)</b> <b>[3 points]</b> Predict a graph that would test <b><i>P</i></b> <i>=nα</i> <b><i>E</i></b><i><sub>loc</sub></i>; label axes, sign, and the limiting behavior.</p><p><b>(c)</b> <b>[3 points]</b> A student obtains a result inconsistent with macroscopic susceptibility needs a relation between local and averaged fields. Identify two conceptual or systematic errors that could produce the discrepancy and show how each would affect the data.</p><p><b>(d)</b> <b>[3 points]</b> Propose a modified geometry or boundary condition that tests increase temperature for permanent dipoles and predict reduced orientational alignment, and explain what outcome would support the electrostatic model.</p>"
+  },
+  {
+   "id": "FRQ-07",
+   "page": 15,
+   "title": "Uniform polarized body: analytic model",
+   "prompt": "<p>A finite cylinder is uniformly polarized along its symmetry axis.</p><p><b>(a)</b> <b>[3 points]</b> Define the system, observation region, sign conventions, and the electrostatic law that controls the problem.</p><p><b>(b)</b> <b>[3 points]</b> Starting from bound-charge equivalence, derive or justify the relation <i>ρ<sub>b</sub>=0, σ<sub>b</sub>=</i> <b><i>P</i></b> <i>·</i> <b><i>n</i></b> <i>-hat</i>. Do not quote the final result without connecting steps.</p><p><b>(c)</b> <b>[3 points]</b> Use the relation to determine the requested field, potential, flux, force, or scaling behavior, and interpret its direction or sign.</p><p><b>(d)</b> <b>[3 points]</b> Test the result with a limiting case and assess the assumptions polarization is uniform and terminates sharply at the surface. Explain how the conclusion would change if one assumption failed.</p>"
+  },
+  {
+   "id": "FRQ-08",
+   "page": 16,
+   "title": "Uniform polarized body: experimental audit",
+   "prompt": "<p>A finite cylinder is uniformly polarized along its symmetry axis. A second team proposes to test the conclusion with field probes and potential measurements.</p><p><b>(a)</b> <b>[3 points]</b> Describe a diagram and measurement protocol that separates source geometry, observation coordinate, and probe response.</p><p><b>(b)</b> <b>[3 points]</b> Predict a graph that would test <i>ρ<sub>b</sub>=0, σ<sub>b</sub>=</i> <b><i>P</i></b> <i>·</i> <b><i>n</i></b> <i>-hat</i>; label axes, sign, and the limiting behavior.</p><p><b>(c)</b> <b>[3 points]</b> A student obtains a result inconsistent with opposite end faces carry bound charge while the side carries none. Identify two conceptual or systematic errors that could produce the discrepancy and show how each would affect the data.</p><p><b>(d)</b> <b>[3 points]</b> Propose a modified geometry or boundary condition that tests replace uniform polarization by one that increases along the axis and find the bulk-sign change, and explain what outcome would support the electrostatic model.</p>"
+  },
+  {
+   "id": "FRQ-09",
+   "page": 16,
+   "title": "Nonuniform polarization: analytic model",
+   "prompt": "<p>A one-dimensional dielectric has <b><i>P</i></b> <i>(z)=P<sub>0</sub>(1-z/L)</i> <b><i>z</i></b> <i>-hat</i> in a stated slab.</p><p><b>(a)</b> <b>[3 points]</b> Define the system, observation region, sign conventions, and the electrostatic law that controls the problem.</p><p><b>(b)</b> <b>[3 points]</b> Starting from bound volume and surface charge formulas, derive or justify the relation <i>ρ<sub>b</sub>=-dP<sub>z</sub>/dz=P<sub>0</sub>/L</i>. Do not quote the final result without connecting steps.</p><p><b>(c)</b> <b>[3 points]</b> Use the relation to determine the requested field, potential, flux, force, or scaling behavior, and interpret its direction or sign.</p><p><b>(d)</b> <b>[3 points]</b> Test the result with a limiting case and assess the assumptions the piecewise polarization and outward normals are explicitly defined. Explain how the conclusion would change if one assumption failed.</p>"
+  },
+  {
+   "id": "FRQ-10",
+   "page": 16,
+   "title": "Nonuniform polarization: experimental audit",
+   "prompt": "<p>A one-dimensional dielectric has <b><i>P</i></b> <i>(z)=P<sub>0</sub>(1-z/L)</i> <b><i>z</i></b> <i>-hat</i> in a stated slab. A second team proposes to test the conclusion with field probes and potential measurements.</p><p><b>(a)</b> <b>[3 points]</b> Describe a diagram and measurement protocol that separates source geometry, observation coordinate, and probe response.</p><p><b>(b)</b> <b>[3 points]</b> Predict a graph that would test <i>ρ<sub>b</sub>=-dP<sub>z</sub>/dz=P<sub>0</sub>/L</i>; label axes, sign, and the limiting behavior.</p><p><b>(c)</b> <b>[3 points]</b> A student obtains a result inconsistent with bulk and endpoint surface charges together conserve total bound charge. Identify two conceptual or systematic errors that could produce the discrepancy and show how each would affect the data.</p><p><b>(d)</b> <b>[3 points]</b> Propose a modified geometry or boundary condition that tests smooth the termination and show the integrated charge remains unchanged, and explain what outcome would support the electrostatic model.</p>"
+  },
+  {
+   "id": "FRQ-11",
+   "page": 16,
+   "title": "Free-charge Gaussian law: analytic model",
+   "prompt": "<p>A coaxial dielectric region surrounds a free line charge and has a known constitutive response.</p><p><b>(a)</b> <b>[3 points]</b> Define the system, observation region, sign conventions, and the electrostatic law that controls the problem.</p><p><b>(b)</b> <b>[3 points]</b> Starting from Gauss' law for displacement, derive or justify the relation <i>∮</i> <b><i>D</i></b> <i>· d</i> <b><i>a</i></b> <i>=Q<sub>free,enc</sub></i>. Do not quote the final result without connecting steps.</p><p><b>(c)</b> <b>[3 points]</b> Use the relation to determine the requested field, potential, flux, force, or scaling behavior, and interpret its direction or sign.</p><p><b>(d)</b> <b>[3 points]</b> Test the result with a limiting case and assess the assumptions the dielectric is homogeneous, linear, isotropic, and far from ends. Explain how the conclusion would change if one assumption failed.</p>"
+  },
+  {
+   "id": "FRQ-12",
+   "page": 17,
+   "title": "Free-charge Gaussian law: experimental audit",
+   "prompt": "<p>A coaxial dielectric region surrounds a free line charge and has a known constitutive response. A second team proposes to test the conclusion with field probes and potential measurements.</p><p><b>(a)</b> <b>[3 points]</b> Describe a diagram and measurement protocol that separates source geometry, observation coordinate, and probe response.</p><p><b>(b)</b> <b>[3 points]</b> Predict a graph that would test <i>∮</i> <b><i>D</i></b> <i>· d</i> <b><i>a</i></b> <i>=Q<sub>free,enc</sub></i>; label axes, sign, and the limiting behavior.</p><p><b>(c)</b> <b>[3 points]</b> A student obtains a result inconsistent with cylindrical symmetry determines <i>D<sub>s</sub></i>, after which the constitutive law determines <i>E<sub>s</sub></i>. Identify two conceptual or systematic errors that could produce the discrepancy and show how each would affect the data.</p><p><b>(d)</b> <b>[3 points]</b> Propose a modified geometry or boundary condition that tests replace it with radial <i>ε(s)</i> and retain the same free-charge flux while changing <i>E</i>, and explain what outcome would support the electrostatic model.</p>"
+  },
+  {
+   "id": "FRQ-13",
+   "page": 17,
+   "title": "Dielectric interface: analytic model",
+   "prompt": "<p>Two linear isotropic dielectrics meet at a plane with a specified free surface density.</p><p><b>(a)</b> <b>[3 points]</b> Define the system, observation region, sign conventions, and the electrostatic law that controls the problem.</p><p><b>(b)</b> <b>[3 points]</b> Starting from pillbox law for <b><i>D</i></b> and loop law for <b><i>E</i></b>, derive or justify the relation <i>D<sub>2n</sub>-D<sub>1n</sub>=σ<sub>free</sub></i>, <i>E<sub>2t</sub>=E<sub>1t</sub></i>. Do not quote the final result without connecting steps.</p><p><b>(c)</b> <b>[3 points]</b> Use the relation to determine the requested field, potential, flux, force, or scaling behavior, and interpret its direction or sign.</p><p><b>(d)</b> <b>[3 points]</b> Test the result with a limiting case and assess the assumptions fields are electrostatic and interface thickness is negligible macroscopically. Explain how the conclusion would change if one assumption failed.</p>"
+  },
+  {
+   "id": "FRQ-14",
+   "page": 17,
+   "title": "Dielectric interface: experimental audit",
+   "prompt": "<p>Two linear isotropic dielectrics meet at a plane with a specified free surface density. A second team proposes to test the conclusion with field probes and potential measurements.</p><p><b>(a)</b> <b>[3 points]</b> Describe a diagram and measurement protocol that separates source geometry, observation coordinate, and probe response.</p><p><b>(b)</b> <b>[3 points]</b> Predict a graph that would test <i>D<sub>2n</sub>-D<sub>1n</sub>=σ<sub>free</sub></i>, <i>E<sub>2t</sub>=E<sub>1t</sub></i>; label axes, sign, and the limiting behavior.</p><p><b>(c)</b> <b>[3 points]</b> A student obtains a result inconsistent with normal electric field can jump because permittivities differ. Identify two conceptual or systematic errors that could produce the discrepancy and show how each would affect the data.</p><p><b>(d)</b> <b>[3 points]</b> Propose a modified geometry or boundary condition that tests set free surface charge to zero and derive the field-angle refraction relation, and explain what outcome would support the electrostatic model.</p>"
+  },
+  {
+   "id": "FRQ-15",
+   "page": 18,
+   "title": "Constitutive limitations: analytic model",
+   "prompt": "<p>An anisotropic crystal responds linearly but polarization is not generally parallel to field.</p><p><b>(a)</b> <b>[3 points]</b> Define the system, observation region, sign conventions, and the electrostatic law that controls the problem.</p><p><b>(b)</b> <b>[3 points]</b> Starting from tensor constitutive response with Maxwell equations, derive or justify the relation <i>P<sub>i</sub>=ε<sub>0</sub>Σ<sub>j</sub>χ<sub>ij</sub>E<sub>j</sub></i>. Do not quote the final result without connecting steps.</p><p><b>(c)</b> <b>[3 points]</b> Use the relation to determine the requested field, potential, flux, force, or scaling behavior, and interpret its direction or sign.</p><p><b>(d)</b> <b>[3 points]</b> Test the result with a limiting case and assess the assumptions the response is local and linear over the tested range. Explain how the conclusion would change if one assumption failed.</p>"
+  },
+  {
+   "id": "FRQ-16",
+   "page": 18,
+   "title": "Constitutive limitations: experimental audit",
+   "prompt": "<p>An anisotropic crystal responds linearly but polarization is not generally parallel to field. A second team proposes to test the conclusion with field probes and potential measurements.</p><p><b>(a)</b> <b>[3 points]</b> Describe a diagram and measurement protocol that separates source geometry, observation coordinate, and probe response.</p><p><b>(b)</b> <b>[3 points]</b> Predict a graph that would test <i>P<sub>i</sub>=ε<sub>0</sub>Σ<sub>j</sub>χ<sub>ij</sub>E<sub>j</sub></i>; label axes, sign, and the limiting behavior.</p><p><b>(c)</b> <b>[3 points]</b> A student obtains a result inconsistent with displacement and electric field need not be parallel even though <i>abla×</i> <b><i>E</i></b> <i>=0</i>. Identify two conceptual or systematic errors that could produce the discrepancy and show how each would affect the data.</p><p><b>(d)</b> <b>[3 points]</b> Propose a modified geometry or boundary condition that tests increase field until nonlinearity appears and explain why one scalar <i>κ</i> fails, and explain what outcome would support the electrostatic model.</p>"
+  },
+  {
+   "id": "FRQ-17",
+   "page": 18,
+   "title": "Dielectric rise: analytic model",
+   "prompt": "<p>A liquid dielectric rises into the gap of a vertical capacitor.</p><p><b>(a)</b> <b>[3 points]</b> Define the system, observation region, sign conventions, and the electrostatic law that controls the problem.</p><p><b>(b)</b> <b>[3 points]</b> Starting from virtual work with the correct electrical control, derive or justify the relation <i>F<sub>x</sub>=½V<sup>2</sup>dC/dx</i> at fixed voltage. Do not quote the final result without connecting steps.</p><p><b>(c)</b> <b>[3 points]</b> Use the relation to determine the requested field, potential, flux, force, or scaling behavior, and interpret its direction or sign.</p><p><b>(d)</b> <b>[3 points]</b> Test the result with a limiting case and assess the assumptions fringing is controlled and hydrostatic and surface energies are included. Explain how the conclusion would change if one assumption failed.</p>"
+  },
+  {
+   "id": "FRQ-18",
+   "page": 18,
+   "title": "Dielectric rise: experimental audit",
+   "prompt": "<p>A liquid dielectric rises into the gap of a vertical capacitor. A second team proposes to test the conclusion with field probes and potential measurements.</p><p><b>(a)</b> <b>[3 points]</b> Describe a diagram and measurement protocol that separates source geometry, observation coordinate, and probe response.</p><p><b>(b)</b> <b>[3 points]</b> Predict a graph that would test <i>F<sub>x</sub>=½V<sup>2</sup>dC/dx</i> at fixed voltage; label axes, sign, and the limiting behavior.</p><p><b>(c)</b> <b>[3 points]</b> A student obtains a result inconsistent with electrical attraction toward larger capacitance balances gravity at equilibrium. Identify two conceptual or systematic errors that could produce the discrepancy and show how each would affect the data.</p><p><b>(d)</b> <b>[3 points]</b> Propose a modified geometry or boundary condition that tests repeat at fixed free charge using <i>U=Q<sup>2</sup>/(2C)</i>, and explain what outcome would support the electrostatic model.</p>"
+  },
+  {
+   "id": "FRQ-19",
+   "page": 19,
+   "title": "Neutral particle attraction: analytic model",
+   "prompt": "<p>A small neutral polarizable bead lies in a slowly varying nonuniform field.</p><p><b>(a)</b> <b>[3 points]</b> Define the system, observation region, sign conventions, and the electrostatic law that controls the problem.</p><p><b>(b)</b> <b>[3 points]</b> Starting from induced-dipole energy, derive or justify the relation <i>U=-½α E<sup>2</sup>,</i> <b><i>F</i></b> <i>=½α</i> ∇ <i>(E<sup>2</sup>)</i>. Do not quote the final result without connecting steps.</p><p><b>(c)</b> <b>[3 points]</b> Use the relation to determine the requested field, potential, flux, force, or scaling behavior, and interpret its direction or sign.</p><p><b>(d)</b> <b>[3 points]</b> Test the result with a limiting case and assess the assumptions the bead is small, response is linear, and gradients vary slowly across it. Explain how the conclusion would change if one assumption failed.</p>"
+  },
+  {
+   "id": "FRQ-20",
+   "page": 19,
+   "title": "Neutral particle attraction: experimental audit",
+   "prompt": "<p>A small neutral polarizable bead lies in a slowly varying nonuniform field. A second team proposes to test the conclusion with field probes and potential measurements.</p><p><b>(a)</b> <b>[3 points]</b> Describe a diagram and measurement protocol that separates source geometry, observation coordinate, and probe response.</p><p><b>(b)</b> <b>[3 points]</b> Predict a graph that would test <i>U=-½α E<sup>2</sup>,</i> <b><i>F</i></b> <i>=½α</i> ∇ <i>(E<sup>2</sup>)</i>; label axes, sign, and the limiting behavior.</p><p><b>(c)</b> <b>[3 points]</b> A student obtains a result inconsistent with positive polarizability pulls the bead toward the stronger-field region. Identify two conceptual or systematic errors that could produce the discrepancy and show how each would affect the data.</p><p><b>(d)</b> <b>[3 points]</b> Propose a modified geometry or boundary condition that tests compare with a permanent dipole and identify torque and thermal-orientation effects, and explain what outcome would support the electrostatic model.</p>"
+  }
+ ]
+});

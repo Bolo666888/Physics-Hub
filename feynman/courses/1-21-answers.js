@@ -1,0 +1,602 @@
+Feynman.add('1-21', 'answers', {
+ "MCQ-01": {
+  "answer": "B",
+  "page": 3,
+  "why": "<p>A differential equation relates an unknown function to derivatives with respect to one or more independent variables, so its solution is a function rather than one number.</p><p><b>Diagnostic connection:</b> Ask what kind of object is unknown. If the unknown is an entire time history <i>x(t)</i>, the equation can constrain slopes or curvatures at every time.</p>",
+  "other": {
+   "A": "<p>An algebraic equation can have only numbers and unknown constants, but a differential equation is specifically about a function and its rates of change.</p>",
+   "C": "<p>\"Linear\" refers to the way the unknown function enters the operator. Curved sine and exponential graphs can solve linear differential equations.</p>",
+   "D": "<p>Differential equations commonly describe families of motions. Initial or boundary data are what select the member appropriate to a physical preparation.</p>"
+  }
+ },
+ "MCQ-02": {
+  "answer": "D",
+  "page": 3,
+  "why": "<p>The unknown and its derivatives occur only to the first power with fixed coefficients, and the right side is zero.</p><p><b>Diagnostic connection:</b> Order, linearity, and homogeneity are separate classifications. A second-order equation can be linear or nonlinear, and a linear equation can be homogeneous or driven.</p>",
+  "other": {
+   "A": "<p>The square <i>x<sup>2</sup></i> prevents superposition; substituting a sum generates a cross term that is absent for the individual functions.</p>",
+   "B": "<p>This equation is linear, but the nonzero cosine on the right makes it nonhomogeneous or driven.</p>",
+   "C": "<p>Multiplying <i>x</i> by its own second derivative is nonlinear in the unknown function.</p>"
+  }
+ },
+ "MCQ-03": {
+  "answer": "A",
+  "page": 4,
+  "why": "<p>A linear homogeneous operator maps any constant combination of two zero-output solutions to the same constant combination of zeros.</p><p><b>Diagnostic connection:</b> Superposition permits addition and constant multiplication. It does not permit arbitrary multiplication, squaring, or shifting by a constant unless separately verified.</p>",
+  "other": {
+   "B": "<p>Products of solutions are not guaranteed solutions; differentiating the product introduces cross terms.</p>",
+   "C": "<p>Squaring solutions is a nonlinear operation and generally creates constant and double-frequency terms.</p>",
+   "D": "<p>A nonzero constant has second derivative zero but contributes <i>9(3)</i>, so it does not satisfy the homogeneous equation.</p>"
+  }
+ },
+ "MCQ-04": {
+  "answer": "C",
+  "page": 4,
+  "why": "<p>Linearity gives <i>L[x<sub>p</sub>+x<sub>h</sub>]=L[x<sub>p</sub>]+L[x<sub>h</sub>]=F(t)+0</i>.</p><p><b>Diagnostic connection:</b> This decomposition supplies the general driven solution: one particular response handles the input, while the homogeneous freedom enforces initial conditions.</p>",
+  "other": {
+   "A": "<p>The particular part still produces <i>F(t)</i>, so adding a homogeneous motion cannot make the forcing disappear.</p>",
+   "B": "<p>Only one summand produces the forcing; the homogeneous summand contributes zero rather than another copy of <i>F(t)</i>.</p>",
+   "D": "<p>A definite result follows precisely because the same linear operator acts on both functions.</p>"
+  }
+ },
+ "MCQ-05": {
+  "answer": "C",
+  "page": 4,
+  "why": "<p>A second-order linear oscillator solution contains two independent constants, commonly fixed by initial position and initial velocity.</p><p><b>Diagnostic connection:</b> Position alone is insufficient because the same position can be crossed in two directions. The pair <i>(x,v)</i> specifies a state for the ideal oscillator.</p>",
+  "other": {
+   "A": "<p>Derivatives do not each represent a new force. The second derivative here is acceleration, while forces enter through the modeled equation.</p>",
+   "B": "<p>One reference instant is sufficient; two different state values can be specified at that same instant.</p>",
+   "D": "<p>Initial data select a solution within a model; they do not remove nonlinearities or make an approximation exact.</p>"
+  }
+ },
+ "MCQ-06": {
+  "answer": "A",
+  "page": 5,
+  "why": "<p>Differentiating twice multiplies the cosine by <i>-4<sup>2</sup>=-16</i>, so <i>x''+16x=0</i>.</p><p><b>Diagnostic connection:</b> Frequency is the square root of the coefficient multiplying displacement. Always verify a proposed solution through derivatives rather than visual resemblance.</p>",
+  "other": {
+   "B": "<p>Its second derivative contributes <i>-16<sup>2</sup>x</i>, which does not cancel <i>16x</i>.</p>",
+   "C": "<p>The second derivative is <i>16x</i>, so the left side becomes <i>32x</i>, not zero.</p>",
+   "D": "<p>A quadratic has constant second derivative, and <i>16x</i> remains time dependent.</p>"
+  }
+ },
+ "MCQ-07": {
+  "answer": "D",
+  "page": 5,
+  "why": "<p>The cubic term fails the linear-operator test because the cube of a sum is not the sum of cubes.</p><p><b>Diagnostic connection:</b> Real springs and pendulums often acquire nonlinear terms at larger amplitude. Small-amplitude linearity is a domain-limited approximation, not a universal identity.</p>",
+  "other": {
+   "A": "<p>A linear differential equation may be of first, second, or higher order; derivative order does not itself determine linearity.</p>",
+   "B": "<p>Constant coefficients are fully compatible with linearity and often make solution methods simpler.</p>",
+   "C": "<p>A zero right side establishes homogeneity but does not guarantee linearity.</p>"
+  }
+ },
+ "MCQ-08": {
+  "answer": "B",
+  "page": 5,
+  "why": "<p>A constant-coefficient linear system driven at angular frequency <i>2</i> has a same-frequency particular response when that trial is not homogeneous.</p><p><b>Diagnostic connection:</b> Trial functions should be closed under the derivatives in the operator and should match the drive's functional form without duplicating a homogeneous solution.</p>",
+  "other": {
+   "A": "<p>A quadratic trial does not match the sinusoidal forcing and would generate an unwanted polynomial contribution through <i>9x</i>.</p>",
+   "C": "<p><i>cos3t</i> solves the homogeneous equation, so applying the operator gives zero rather than the required drive.</p>",
+   "D": "<p>A constant produces a constant left side and cannot equal <i>20cos2t</i> for every time.</p>"
+  }
+ },
+ "MCQ-09": {
+  "answer": "D",
+  "page": 5,
+  "why": "<p>If <i>L[x<sub>1</sub>]=F</i> and <i>L[x<sub>2</sub>]=F</i>, then <i>L[x<sub>1</sub>-x<sub>2</sub>]=F-F=0</i>.</p><p><b>Diagnostic connection:</b> This fact supports uniqueness. Two solutions with identical initial data have a difference satisfying the homogeneous equation with zero initial state.</p>",
+  "other": {
+   "A": "<p>Adding the two solutions would produce twice the forcing; subtraction cancels it.</p>",
+   "B": "<p>The difference remains governed by the same linear operator, so no new nonlinearity appears.</p>",
+   "C": "<p>The original time-dependent forcing cancels exactly, not merely to a constant.</p>"
+  }
+ },
+ "MCQ-10": {
+  "answer": "B",
+  "page": 6,
+  "why": "<p>Comparing with <i>x''+ω<sub>0</sub><sup>2</sup>x=0</i> gives <i>ω<sub>0</sub>=√(25)=5 rad s<sup>−1</sup></i>.</p><p><b>Diagnostic connection:</b> The natural period would be <i>2π/5 s</i>, showing why the coefficient, angular frequency, ordinary frequency, and period must remain distinct.</p>",
+  "other": {
+   "A": "<p>The coefficient <i>25</i> is the square of angular frequency, not angular frequency itself.</p>",
+   "C": "<p>This expression confuses the period conversion with extracting angular frequency.</p>",
+   "D": "<p><i>1/5</i> has time units if the coefficient has inverse-time-squared units; it resembles a time scale, not angular frequency.</p>"
+  }
+ },
+ "MCQ-11": {
+  "answer": "C",
+  "page": 6,
+  "why": "<p><i>ω<sub>0</sub>=√(k/m)=√(18.0/2.00)=3.00 rad s<sup>−1</sup></i>.</p><p><b>Diagnostic connection:</b> Stiffness divided by mass has units inverse time squared. The dimensional square root is a quick safeguard against reporting <i>k/m</i> as a frequency.</p>",
+  "other": {
+   "A": "<p>Dividing <i>k</i> by <i>m</i> gives <i>9.00 s<sup>−2</sup></i>, which is <i>ω<sub>0</sub><sup>2</sup></i>, not <i>ω<sub>0</sub></i>.</p>",
+   "B": "<p>This value does not follow from the required square root and would imply <i>ω<sub>0</sub><sup>2</sup>=36 s<sup>−2</sup></i>.</p>",
+   "D": "<p>It takes a reciprocal after the square root, reversing the physical result.</p>"
+  }
+ },
+ "MCQ-12": {
+  "answer": "A",
+  "page": 6,
+  "why": "<p>The signed force always tends to reduce the signed displacement in the ideal restoring regime.</p><p><b>Diagnostic connection:</b> Test the sign with cases: positive <i>x</i> must give negative force, while negative <i>x</i> must give positive force.</p>",
+  "other": {
+   "B": "<p>Force magnitude is nonnegative. The coordinate component can be positive or negative depending on displacement.</p>",
+   "C": "<p>Stable linear stiffness is positive; the explicit minus sign supplies the restoring direction.</p>",
+   "D": "<p>An ideal spring stores and returns energy. Dissipation requires a separate damping or friction model.</p>"
+  }
+ },
+ "MCQ-13": {
+  "answer": "A",
+  "page": 6,
+  "why": "<p>Since <i>T<sub>0</sub>=2π√(m/k)</i>, multiplying mass by four multiplies period by <i>√(4)=2</i>.</p><p><b>Diagnostic connection:</b> Scaling arguments are often faster and safer than substituting arbitrary numbers. State which parameter is held fixed before applying them.</p>",
+  "other": {
+   "B": "<p>Halving would correspond to multiplying stiffness, not mass, by four.</p>",
+   "C": "<p>Period depends on the square root of mass rather than mass directly.</p>",
+   "D": "<p>Greater inertia changes the time scale even though the equilibrium and stiffness remain the same.</p>"
+  }
+ },
+ "MCQ-14": {
+  "answer": "C",
+  "page": 7,
+  "why": "<p><i>ω<sub>0</sub>=√(k/m)</i>, so a factor of nine in <i>k</i> gives a factor of three in frequency.</p><p><b>Diagnostic connection:</b> The period changes inversely, becoming one third as large. Frequency and period must respond in opposite directions.</p>",
+  "other": {
+   "A": "<p>Increasing stiffness cannot make the restoring response nine times slower in this model.</p>",
+   "B": "<p>Dividing by three reverses the direction of the frequency change.</p>",
+   "D": "<p>The square-root dependence prevents a full factor of nine.</p>"
+  }
+ },
+ "MCQ-15": {
+  "answer": "B",
+  "page": 7,
+  "why": "<p>At positive maximum displacement, <i>v=0</i> and <i>a=-ω<sub>0</sub><sup>2</sup>C</i>, directed toward equilibrium.</p><p><b>Diagnostic connection:</b> A momentary stop does not imply zero net force. The nonzero acceleration reverses the velocity immediately after the turning point.</p>",
+  "other": {
+   "A": "<p>Velocity vanishes at the turning point, but acceleration has maximum magnitude there.</p>",
+   "C": "<p>Speed and kinetic energy are zero at a turning point and maximal at equilibrium.</p>",
+   "D": "<p>A stable restoring force points inward, not farther away from equilibrium.</p>"
+  }
+ },
+ "MCQ-16": {
+  "answer": "D",
+  "page": 7,
+  "why": "<p>Conservation of energy puts all ideal oscillator energy into kinetic form at equilibrium, giving maximum speed.</p><p><b>Diagnostic connection:</b> The oscillator's important extrema do not occur together: displacement and acceleration peak at turning points, while speed peaks at equilibrium.</p>",
+  "other": {
+   "A": "<p>With the conventional spring reference, potential energy is zero at equilibrium and maximal at the turning points.</p>",
+   "B": "<p>Equilibrium is <i>x=0</i>, so displacement magnitude is smallest.</p>",
+   "C": "<p>Restoring acceleration is proportional to displacement and therefore zero at equilibrium.</p>"
+  }
+ },
+ "MCQ-17": {
+  "answer": "B",
+  "page": 7,
+  "why": "<p><i>U/E=(x/C)<sup>2</sup>=(1/2)<sup>2</sup>=1/4</i>.</p><p><b>Diagnostic connection:</b> At one position there are two possible velocity signs but the same kinetic-energy magnitude, because energy depends on <i>v<sup>2</sup></i>.</p>",
+  "other": {
+   "A": "<p>This treats energy as proportional to displacement rather than displacement squared.</p>",
+   "C": "<p><i>3/4</i> is the kinetic fraction at this position, not the potential fraction.</p>",
+   "D": "<p>No cubic dependence appears in the ideal spring energy.</p>"
+  }
+ },
+ "MCQ-18": {
+  "answer": "D",
+  "page": 8,
+  "why": "<p>At a turning point <i>E=(1)/(2)kC<sup>2</sup></i>, so energy is proportional to amplitude squared.</p><p><b>Diagnostic connection:</b> Doubling amplitude requires four times the energy. Amplitude independence of period must not be confused with energy independence.</p>",
+  "other": {
+   "A": "<p>Linear scaling would contradict the quadratic spring-potential expression at a turning point.</p>",
+   "B": "<p>Different amplitudes correspond to different energy contours even though their periods match in the ideal model.</p>",
+   "C": "<p>Energy increases rather than decreases when the oscillator is pulled farther from equilibrium.</p>"
+  }
+ },
+ "MCQ-19": {
+  "answer": "C",
+  "page": 8,
+  "why": "<p>The first derivative vanishes at equilibrium, and a positive second derivative gives the leading quadratic potential and linear force.</p><p><b>Diagnostic connection:</b> The effective stiffness is the curvature <i>U''(x<sub>0</sub>)</i>. Measuring amplitude-dependent residuals tests when neglected higher derivatives matter.</p>",
+  "other": {
+   "A": "<p>A smooth potential is only approximately quadratic near a suitable minimum; higher terms matter farther away.</p>",
+   "B": "<p>Damping can remain present near equilibrium and is not the reason for a linear restoring term.</p>",
+   "D": "<p>Effective restoring forces can arise from many microscopic mechanisms; harmonic behavior concerns local form, not fundamental classification.</p>"
+  }
+ },
+ "MCQ-20": {
+  "answer": "B",
+  "page": 8,
+  "why": "<p>Systematic period variation with amplitude directly probes the leading nonlinear correction to the small-angle model.</p><p><b>Diagnostic connection:</b> Use several amplitudes, repeat trials, control length and release method, and compare residuals with timing uncertainty rather than relying on visual similarity.</p>",
+  "other": {
+   "A": "<p>Mass is part of the pendulum system but does not test the approximation <i>sinθ≈θ</i>.</p>",
+   "C": "<p>Downward gravity is required for the model but does not establish that the angle is small enough.</p>",
+   "D": "<p>One measurement cannot reveal an amplitude trend or separate random variation from nonlinearity.</p>"
+  }
+ },
+ "MCQ-21": {
+  "answer": "C",
+  "page": 9,
+  "why": "<p>Differentiating <i>Ccosω<sub>0</sub>t</i> gives <i>-ω<sub>0</sub>Csinω<sub>0</sub>t</i>.</p><p><b>Diagnostic connection:</b> Each time derivative multiplies amplitude by <i>ω<sub>0</sub></i> and advances phase by a quarter cycle. Two derivatives produce the restoring minus sign.</p>",
+  "other": {
+   "A": "<p>It omits the angular-frequency factor and has the wrong sign for the derivative of cosine.</p>",
+   "B": "<p>This keeps cosine rather than applying the quarter-cycle derivative shift.</p>",
+   "D": "<p>This is the acceleration expression, not velocity.</p>"
+  }
+ },
+ "MCQ-22": {
+  "answer": "D",
+  "page": 9,
+  "why": "<p>The defining oscillator equation is <i>a=-ω<sub>0</sub><sup>2</sup>x</i>.</p><p><b>Diagnostic connection:</b> Acceleration and displacement are half a cycle apart. This relation determines the sinusoidal motion and marks stability through the negative sign.</p>",
+  "other": {
+   "A": "<p>Acceleration is sometimes parallel and sometimes antiparallel to velocity; their relation changes during a cycle.</p>",
+   "B": "<p>Its value varies sinusoidally even though its proportionality to displacement is fixed.</p>",
+   "C": "<p>Ideal restoring acceleration depends on displacement, not scalar speed.</p>"
+  }
+ },
+ "MCQ-23": {
+  "answer": "B",
+  "page": 9,
+  "why": "<p>A circular coordinate is <i>Ccosω t</i> or <i>Csinω t</i>, exactly the form of simple harmonic motion.</p><p><b>Diagnostic connection:</b> The circle is a geometric representation of phase. It need not imply that an unseen physical point controls every real oscillator.</p>",
+  "other": {
+   "A": "<p>The projection slows at extremes and reverses, so its speed along the diameter is not constant.</p>",
+   "C": "<p>Projected acceleration changes magnitude and direction with the projected coordinate.</p>",
+   "D": "<p>Constant-radius circular motion produces periodic rather than decaying projection.</p>"
+  }
+ },
+ "MCQ-24": {
+  "answer": "A",
+  "page": 9,
+  "why": "<p>One full cycle is <i>2π</i>, so one quarter is <i>2π/4=π/2</i>.</p><p><b>Diagnostic connection:</b> Convert phase and time with <i>Δφ=ωΔ t</i>. The same angular phase corresponds to different time delays at different frequencies.</p>",
+  "other": {
+   "B": "<p><i>π/4</i> is one eighth of a full cycle.</p>",
+   "C": "<p><i>π</i> is a half-cycle shift and reverses a sinusoid's sign.</p>",
+   "D": "<p><i>2π</i> is a full-cycle shift and produces the same phase.</p>"
+  }
+ },
+ "MCQ-25": {
+  "answer": "D",
+  "page": 10,
+  "why": "<p>Perpendicular phasors add by the Pythagorean relation, giving <i>√(3<sup>2</sup>+4<sup>2</sup>)=5</i>.</p><p><b>Diagnostic connection:</b> A resultant amplitude must lie between the absolute difference and sum of component amplitudes. Relative phase determines where within that range it falls.</p>",
+  "other": {
+   "A": "<p>The amplitude difference applies when the components oppose with a phase difference of <i>π</i>, not <i>π/2</i>.</p>",
+   "B": "<p>Averaging amplitudes has no phasor-addition basis.</p>",
+   "C": "<p>The sum applies when the components are in phase.</p>"
+  }
+ },
+ "MCQ-26": {
+  "answer": "C",
+  "page": 10,
+  "why": "<p>Eliminating phase gives <i>(x/C)<sup>2</sup>+[v/(ω<sub>0</sub>C)]<sup>2</sup>=1</i>, the equation of an ellipse.</p><p><b>Diagnostic connection:</b> Each ellipse is an energy contour. Ideal damping would make the state spiral inward, while a sustained input can balance loss or enlarge the orbit.</p>",
+  "other": {
+   "A": "<p>A parabola does not represent the quadratic sum of normalized position and velocity fixed by oscillator energy.</p>",
+   "B": "<p>Position and velocity are not linearly proportional throughout a cycle; one vanishes when the other is extremal.</p>",
+   "D": "<p>An outward spiral would require net energy gain rather than free conservative motion.</p>"
+  }
+ },
+ "MCQ-27": {
+  "answer": "B",
+  "page": 10,
+  "why": "<p>From <i>a=-ω<sub>0</sub><sup>2</sup>C&lt;0</i>, the phase point leaves the rightmost turning point toward negative velocity.</p><p><b>Diagnostic connection:</b> Arrows on a phase curve require the differential equation, not just the ellipse's shape. The same geometric ellipse could be traversed in either direction mathematically.</p>",
+  "other": {
+   "A": "<p>At positive displacement the acceleration is negative, so velocity begins to become negative rather than positive.</p>",
+   "C": "<p>The system is already at maximum positive <i>x</i>; restoring motion takes it toward smaller <i>x</i>.</p>",
+   "D": "<p>Zero velocity is instantaneous. Nonzero acceleration prevents the state from remaining fixed.</p>"
+  }
+ },
+ "MCQ-28": {
+  "answer": "A",
+  "page": 10,
+  "why": "<p>A phasor packages the two coefficients of a same-frequency sinusoid as a length and angle, simplifying addition and phase comparison.</p><p><b>Diagnostic connection:</b> Representation and ontology differ. A diagram can calculate observables reliably without claiming that every line in the diagram is a separate physical object.</p>",
+  "other": {
+   "B": "<p>The rotating representation need not be a literal hidden mechanism inside the physical oscillator.</p>",
+   "C": "<p>Phasors describe conservative and driven sinusoids, not dissipation alone.</p>",
+   "D": "<p>A phasor description still requires a common angular frequency to specify how its phase advances.</p>"
+  }
+ },
+ "MCQ-29": {
+  "answer": "A",
+  "page": 11,
+  "why": "<p>At <i>t=0</i>, cosine is one and sine is zero, leaving <i>x(0)=A</i>.</p><p><b>Diagnostic connection:</b> Choosing time zero conveniently makes the sine-cosine coefficients direct state information: <i>A=x<sub>0</sub></i> and <i>B=v<sub>0</sub>/ω<sub>0</sub></i>.</p>",
+  "other": {
+   "B": "<p><i>B</i> controls the initial velocity contribution, not initial displacement in this basis.</p>",
+   "C": "<p>The sine term vanishes at the reference instant, so the coefficients are not simply added.</p>",
+   "D": "<p><i>Bω<sub>0</sub></i> has velocity units and equals <i>v(0)</i>.</p>"
+  }
+ },
+ "MCQ-30": {
+  "answer": "B",
+  "page": 11,
+  "why": "<p>Differentiation gives <i>v=-Aω<sub>0</sub>sinω<sub>0</sub>t+Bω<sub>0</sub>cosω<sub>0</sub>t</i>, hence <i>v(0)=Bω<sub>0</sub></i>.</p><p><b>Diagnostic connection:</b> Dimensional checks distinguish coefficients quickly: both <i>A</i> and <i>B</i> are lengths, so a time derivative must supply an angular-frequency factor.</p>",
+  "other": {
+   "A": "<p>The cosine derivative term contains a sine that vanishes at <i>t=0</i>, so <i>A</i> contributes no initial velocity.</p>",
+   "C": "<p><i>A/ω<sub>0</sub></i> has displacement-time units, not velocity units.</p>",
+   "D": "<p>Adding two displacement coefficients cannot directly produce velocity.</p>"
+  }
+ },
+ "MCQ-31": {
+  "answer": "C",
+  "page": 11,
+  "why": "<p>Dividing <i>v<sub>0</sub></i> by <i>ω<sub>0</sub></i> converts it to a length; the two perpendicular coefficient components then combine quadratically.</p><p><b>Diagnostic connection:</b> The formula is also an energy statement. Multiplying its square by <i>k/2</i> reproduces initial spring plus kinetic energy.</p>",
+  "other": {
+   "A": "<p>Initial position and velocity have different units and cannot be added.</p>",
+   "B": "<p>Squaring does not repair the unit mismatch between displacement and velocity.</p>",
+   "D": "<p>This product does not follow from the amplitude-phase coefficient relations and has incorrect dimensions.</p>"
+  }
+ },
+ "MCQ-32": {
+  "answer": "D",
+  "page": 11,
+  "why": "<p>The signs of both sine and cosine coefficients are needed to distinguish opposite quadrants with equal tangent.</p><p><b>Diagnostic connection:</b> Use a two-argument arctangent or inspect both coefficient signs. Keeping sine-cosine form is often the safest way to avoid phase-convention errors.</p>",
+  "other": {
+   "A": "<p>Phase is dimensionless, while the amplitude coefficients carry length units.</p>",
+   "B": "<p>Frequency sets phase evolution, but the initial quadrant problem exists even when frequency is known exactly.</p>",
+   "C": "<p>Tangent is useful, but its periodicity makes multiple angles share one numerical ratio.</p>"
+  }
+ },
+ "MCQ-33": {
+  "answer": "C",
+  "page": 12,
+  "why": "<p>Physical initial data constrain the observed total motion, so particular contributions must be included before solving for homogeneous constants.</p><p><b>Diagnostic connection:</b> Equivalently set <i>x<sub>h</sub>(0)=x<sub>0</sub>-x<sub>p</sub>(0)</i> and <i>v<sub>h</sub>(0)=v<sub>0</sub>-v<sub>p</sub>'(0)</i>. This explicit subtraction prevents a frequent error.</p>",
+  "other": {
+   "A": "<p>A particular solution satisfies the drive equation but generally fails the stated release position or velocity.</p>",
+   "B": "<p>The homogeneous component is only one part of the actual displacement after forcing is included.</p>",
+   "D": "<p>The force is prescribed by the problem; initial conditions here specify the response state.</p>"
+  }
+ },
+ "MCQ-34": {
+  "answer": "A",
+  "page": 12,
+  "why": "<p>Their difference is a homogeneous solution with zero initial position and velocity, which uniqueness makes identically zero.</p><p><b>Diagnostic connection:</b> Uniqueness is model dependent. It assumes a well-posed equation with suitable coefficients, not every imaginable discontinuous or underspecified rule.</p>",
+  "other": {
+   "B": "<p>Adding an arbitrary sinusoid would alter at least one initial datum unless its coefficients both vanished.</p>",
+   "C": "<p>Deterministic equality follows immediately throughout the modeled interval, not only after a period.</p>",
+   "D": "<p>Identical state and parameters imply identical ideal energy as well as identical motion.</p>"
+  }
+ },
+ "MCQ-35": {
+  "answer": "D",
+  "page": 12,
+  "why": "<p>A small angular-frequency error accumulates phase error approximately as <i>t δω</i>, growing with elapsed time.</p><p><b>Diagnostic connection:</b> High cycle-count predictions require precise parameter estimation. An apparently tiny relative frequency uncertainty can become a large timing error after many periods.</p>",
+  "other": {
+   "A": "<p>Superposition is an exact structural property of the linear model and does not itself create uncertainty.</p>",
+   "B": "<p>Ideal energy conservation constrains amplitude but does not guarantee exact long-term phase prediction.</p>",
+   "C": "<p>Radian measure is merely the conventional dimensionless phase unit.</p>"
+  }
+ },
+ "MCQ-36": {
+  "answer": "B",
+  "page": 13,
+  "why": "<p>Substitution of <i>Ccosω t</i> gives <i>(k-mω<sup>2</sup>)C=F<sub>0</sub></i>.</p><p><b>Diagnostic connection:</b> Writing the denominator as <i>m(ω<sub>0</sub><sup>2</sup>-ω<sup>2</sup>)</i> makes the resonance and low- versus high-frequency sign change transparent.</p>",
+  "other": {
+   "A": "<p>The stiffness and inertial term oppose in the sinusoidal substitution; they do not add for an undamped displacement response.</p>",
+   "C": "<p>This expression has the wrong dimensions for displacement and omits stiffness.</p>",
+   "D": "<p>It reverses response and forcing and lacks the inertial frequency dependence.</p>"
+  }
+ },
+ "MCQ-37": {
+  "answer": "A",
+  "page": 13,
+  "why": "<p>As <i>ω→0</i>, inertia becomes negligible and the oscillator follows the instantaneous static balance <i>kx≈ F</i>.</p><p><b>Diagnostic connection:</b> Limiting cases audit formulas without a full recalculation. Low frequency tests stiffness control; high frequency tests inertial control.</p>",
+  "other": {
+   "B": "<p>A slowly varying nonzero force produces a finite displacement rather than zero response.</p>",
+   "C": "<p>The inertial approximation applies at frequencies far above, not below, the natural frequency.</p>",
+   "D": "<p>Linearity makes the response directly proportional to force amplitude.</p>"
+  }
+ },
+ "MCQ-38": {
+  "answer": "D",
+  "page": 13,
+  "why": "<p>A negative cosine coefficient equals a positive amplitude with an added phase shift of <i>π</i>.</p><p><b>Diagnostic connection:</b> Reporting amplitude magnitude and phase separately is clearer than calling an amplitude negative. Above resonance, displacement opposes the applied force in this ideal particular response.</p>",
+  "other": {
+   "A": "<p>Displacement is signed, but the issue is not an impossible negative distance or amplitude magnitude.</p>",
+   "B": "<p>The physical mass remains positive; the sign arises from the dynamic denominator.</p>",
+   "C": "<p>The ideal driven equation still conserves energy when the driver and oscillator are included in the accounting.</p>"
+  }
+ },
+ "MCQ-39": {
+  "answer": "B",
+  "page": 13,
+  "why": "<p>Superposing nearby free and driven frequencies produces slow constructive and destructive interference called beats.</p><p><b>Diagnostic connection:</b> The beat envelope is not an independent mysterious oscillation. Its time scale is set by the difference between the two component frequencies.</p>",
+  "other": {
+   "A": "<p>A constant offset cannot generate a waxing-and-waning envelope.</p>",
+   "C": "<p>A static force shifts equilibrium without creating two close oscillatory frequencies.</p>",
+   "D": "<p>Negative stiffness signals instability, not the standard beat mechanism.</p>"
+  }
+ },
+ "MCQ-40": {
+  "answer": "C",
+  "page": 14,
+  "why": "<p><i>T<sub>beat</sub>=2π/|Δω|=2π/0.50=4π s</i>.</p><p><b>Diagnostic connection:</b> As component frequencies approach one another, the beat period must grow. That qualitative trend immediately rejects formulas proportional to the difference.</p>",
+  "other": {
+   "A": "<p>The angular-frequency difference itself is not a time.</p>",
+   "B": "<p>Taking a simple reciprocal omits the <i>2π</i> needed for a full phase cycle.</p>",
+   "D": "<p>Multiplying by the frequency difference has the wrong inverse dependence and wrong units.</p>"
+  }
+ },
+ "MCQ-41": {
+  "answer": "D",
+  "page": 14,
+  "why": "<p>The resonant particular solution contains <i>tsinω<sub>0</sub>t</i>, giving an envelope proportional to elapsed time.</p><p><b>Diagnostic connection:</b> Since energy scales with amplitude squared, ideal resonant energy grows quadratically with time while the driver continuously supplies work.</p>",
+  "other": {
+   "A": "<p>Exponential growth is not the particular behavior of the ideal additively forced harmonic oscillator at resonance.</p>",
+   "B": "<p>The displacement envelope, rather than energy, grows linearly in the ideal resonant solution.</p>",
+   "C": "<p>Exact resonance produces cumulative growth, not relaxation toward a smaller static displacement.</p>"
+  }
+ },
+ "MCQ-42": {
+  "answer": "B",
+  "page": 14,
+  "why": "<p>Properly phased force and velocity yield positive average power, transferring energy from the driver cycle after cycle.</p><p><b>Diagnostic connection:</b> Always name the system. Oscillator mechanical energy is not conserved under external work, while a larger closed system can conserve total energy.</p>",
+  "other": {
+   "A": "<p>The oscillator does not create energy; its boundary excludes the source that is doing work.</p>",
+   "C": "<p>Spring potential energy is nonnegative relative to its equilibrium reference and need not be redefined to explain the transfer.</p>",
+   "D": "<p>Energy accounting applies at resonance as everywhere else.</p>"
+  }
+ },
+ "MCQ-43": {
+  "answer": "A",
+  "page": 15,
+  "why": "<p>Damping removes energy and produces a finite frequency-response peak in the long-time driven state.</p><p><b>Diagnostic connection:</b> Nonlinearity, finite drive duration, and actuator limits also bound real response, but damping is the standard effect that rounds the steady linear resonance curve.</p>",
+  "other": {
+   "B": "<p>Unit choice cannot regularize a physical singularity.</p>",
+   "C": "<p>Shifting the coordinate origin changes notation but not resonant dynamics.</p>",
+   "D": "<p>Second-order inertia is essential to oscillation and does not by itself limit ideal buildup.</p>"
+  }
+ },
+ "MCQ-44": {
+  "answer": "C",
+  "page": 15,
+  "why": "<p>The in-phase product contains a positive <i>cos<sup>2</sup></i> term with nonzero positive average.</p><p><b>Diagnostic connection:</b> Power depends on force-velocity phase, not displacement amplitude alone. In a damped steady state, supplied average power balances dissipated average power.</p>",
+  "other": {
+   "A": "<p>A force opposite displacement is related to stiffness and can exchange stored energy without necessarily supplying positive average power.</p>",
+   "B": "<p>A force in quadrature with velocity has an average product of zero over a cycle.</p>",
+   "D": "<p>Static force on a stationary system has zero mechanical power despite its nonzero magnitude.</p>"
+  }
+ },
+ "MCQ-45": {
+  "answer": "B",
+  "page": 15,
+  "why": "<p>With parameters and frequency fixed, response amplitude is directly proportional to <i>F<sub>0</sub></i>.</p><p><b>Diagnostic connection:</b> Testing several force amplitudes at fixed frequency is a direct linearity check. Structured deviations can reveal nonlinear stiffness, saturation, or heating.</p>",
+  "other": {
+   "A": "<p>Force independence would contradict the linear particular-solution coefficient.</p>",
+   "C": "<p>Quadratic scaling describes oscillator energy versus amplitude, not amplitude versus drive force in a linear equation.</p>",
+   "D": "<p>Halving would reverse the observed causal scaling.</p>"
+  }
+ },
+ "MCQ-46": {
+  "answer": "D",
+  "page": 15,
+  "why": "<p>An amplitude-dependent period or resonance shift is a characteristic sign that the restoring relation is no longer purely linear.</p><p><b>Diagnostic connection:</b> Repeat measurements in randomized amplitude order so slow drift is not mistaken for nonlinearity, and inspect waveform harmonics as an additional diagnostic.</p>",
+  "other": {
+   "A": "<p>Direct proportionality is evidence supporting a linear response within that tested range.</p>",
+   "B": "<p>Random scatter consistent with uncertainty does not establish a systematic amplitude effect.</p>",
+   "C": "<p>Reporting conventional units says nothing about nonlinearity.</p>"
+  }
+ },
+ "MCQ-47": {
+  "answer": "C",
+  "page": 16,
+  "why": "<p>Starting conditions add a transient that may not yet have decayed to the intended driven long-time behavior.</p><p><b>Diagnostic connection:</b> A narrow resonance can have a long settling time. Sweep rate is therefore part of the experimental protocol and can bias measured amplitude and phase.</p>",
+  "other": {
+   "A": "<p>Frequency can be measured throughout a run; waiting is about system response, not definitional impossibility.</p>",
+   "B": "<p>Ordinary oscillation does not change invariant mass appreciably at these scales.</p>",
+   "D": "<p>Superposition does not require integer-valued frequencies.</p>"
+  }
+ },
+ "MCQ-48": {
+  "answer": "A",
+  "page": 16,
+  "why": "<p>In a normal mode, all coordinates follow a fixed relative pattern with a single natural angular frequency.</p><p><b>Diagnostic connection:</b> General small motion is a superposition of modes. A drive couples strongly only when both its frequency and spatial force pattern overlap a mode.</p>",
+  "other": {
+   "B": "<p>Constant-velocity motion is not an oscillatory normal mode of a stable coupled system, except special zero-frequency symmetries.</p>",
+   "C": "<p>Normal modes belong to the linearized system rather than being large-amplitude corrections.</p>",
+   "D": "<p>Unit conversion contains no spatial motion pattern.</p>"
+  }
+ },
+ "MCQ-49": {
+  "answer": "B",
+  "page": 16,
+  "why": "<p>Fourier decomposition plus linear superposition lets each frequency response be found separately and then recombined.</p><p><b>Diagnostic connection:</b> Frequency response is a reusable system description. It predicts filtering of periodic inputs without solving the time-domain differential equation from scratch each time.</p>",
+  "other": {
+   "A": "<p>A general periodic waveform usually contains multiple sinusoidal harmonics rather than one cosine.</p>",
+   "C": "<p>Nonlinear systems mix frequencies and do not generally permit componentwise superposition.</p>",
+   "D": "<p>Fourier components include phase as well as amplitude information.</p>"
+  }
+ },
+ "MCQ-50": {
+  "answer": "D",
+  "page": 16,
+  "why": "<p>Linearization near stable equilibrium makes the oscillator widely applicable, but its assumptions and error pattern must be tested.</p><p><b>Diagnostic connection:</b> A useful approximation is neither \"merely false\" nor universally exact. Its scientific value comes from explicit scope, quantitative prediction, and identifiable failure modes.</p>",
+  "other": {
+   "A": "<p>Large displacement, material limits, nonlinear geometry, and damping can all invalidate exact harmonic behavior.</p>",
+   "B": "<p>A second-order free motion needs two initial data, while a driven motion also needs a specified input.</p>",
+   "C": "<p>The model begins with forces or energy curvature and makes testable predictions beyond a fitted sinusoid.</p>"
+  }
+ },
+ "FRQ-01": {
+  "page": 19,
+  "why": "<p><b>(a)</b> The highest derivative is second, so the equation is second order. The unknown and its derivatives appear to first power with fixed coefficients, so it is linear. The right side is nonzero, so it is nonhomogeneous or driven.</p><p><b>(b)</b> For <i>Acos2t</i>, the second derivative is <i>-4Acos2t</i>, which cancels <i>4Acos2t</i>. The same calculation holds for <i>Bsin2t</i>. Linearity makes their sum a homogeneous solution.</p><p><b>(c)</b> Try <i>x<sub>p</sub>=Ccos3t</i>. Then <i>x<sub>p</sub>''=-9Ccos3t</i>, so</p><span data-pending=\"1-21A-19-19\"></span><p>giving <i>C=-6/5=-1.20</i>. Thus <i>x<sub>p</sub>=-1.20cos3t</i>.</p><p><b>(d)</b> One particular solution satisfies the forcing but generally not a specified initial position and velocity. The two homogeneous constants supply the freedom to match those two data. The full family is <i>x=Acos2t+Bsin2t-1.20cos3t</i>.</p>",
+  "review": "<ul><li><b>(a), 3 points:</b> Order (1), linearity with reason (1), nonhomogeneous classification (1).</li><li><b>(b), 3 points:</b> Two correct second derivatives (1), cancellation (1), superposition conclusion (1).</li><li><b>(c), 3 points:</b> Same-frequency trial (1), coefficient equation (1), <i>C=-1.20</i> (1).</li><li><b>(d), 3 points:</b> Initial-condition need (1), two homogeneous constants (1), correct full family (1).</li></ul><p><b>Acceptable alternatives:</b> Complex exponentials or direct operator notation are acceptable. A phase-shifted positive amplitude for the particular motion is equivalent.</p><p><b>Common errors:</b> Calling a driven equation homogeneous; using natural frequency <i>2</i> as the particular trial; losing the negative denominator; applying initial conditions to <i>x<sub>p</sub></i> alone.</p>"
+ },
+ "FRQ-02": {
+  "page": 19,
+  "why": "<p><b>(a)</b> Direct differentiation gives</p><span data-pending=\"1-21A-20-16\"></span><p>The constants must not depend on time for this simple statement.</p><p><b>(b)</b> Linearity gives <i>L[x<sub>1</sub>-x<sub>2</sub>]=F-F=0</i> and <i>L[x<sub>1</sub>+x<sub>2</sub>]=F+F=2F</i>. Therefore the difference is homogeneous, while the sum solves an equation with twice the original drive.</p><p><b>(c)</b> For a nonlinear operator containing <i>α x<sup>3</sup></i>,</p><span data-pending=\"1-21A-20-17\"></span><p>contains terms proportional to <i>x<sub>1</sub><sup>2</sup>x<sub>2</sub></i> and <i>x<sub>1</sub>x<sub>2</sub><sup>2</sup></i>. Those cross terms are absent from <i>aL[x<sub>1</sub>]+bL[x<sub>2</sub>]</i>, so the equality fails in general.</p><p><b>(d)</b> A pendulum is linear only when <i>sinθ≈θ</i>. Measure periods at several amplitudes using the same length and release method. A systematic period trend beyond uncertainty marks breakdown of the small-angle approximation.</p>",
+  "review": "<ul><li><b>(a), 3 points:</b> Expands both derivative and stiffness terms (2); states constant-coefficient result (1).</li><li><b>(b), 3 points:</b> Difference equation (1), sum equation (1), interpretation (1).</li><li><b>(c), 3 points:</b> Expands or names cross terms (2); connects them to failed superposition (1).</li><li><b>(d), 3 points:</b> Valid physical example (1), controlled variable test (1), uncertainty-based criterion (1).</li></ul><p><b>Acceptable alternatives:</b> A real spring, large-amplitude molecular vibration, or Duffing oscillator is acceptable with a concrete proportionality or frequency-shift test.</p><p><b>Common errors:</b> Assuming nonzero forcing preserves same-force addition; treating derivative order as nonlinearity; giving an example without explaining how the range would be tested.</p>"
+ },
+ "FRQ-03": {
+  "page": 20,
+  "why": "<p><b>(a)</b> Let <i>x</i> be displacement to the right from equilibrium. The spring force is <i>-kx</i>, so Newton's law gives <i>mx''=-kx</i>, or</p><span data-pending=\"1-21A-20-18\"></span><p><b>(b)</b></p><span data-pending=\"1-21A-21-14\"></span><span data-pending=\"1-21A-21-15\"></span><p><b>(c)</b> Since <i>T<sub>0</sub>∝√(m)</i>, doubling mass multiplies period by <i>√(2)</i>. The new period is <i>1.12 s</i>.</p><p><b>(d)</b> Track friction or air drag would produce a decaying amplitude and possibly a small frequency change. Spring nonlinearity could make period depend on amplitude or distort the waveform. Sensor friction, spring mass, or track tilt are other credible limitations.</p>",
+  "review": "<ul><li><b>(a), 3 points:</b> Coordinate/equilibrium (1), signed force law (1), differential equation (1).</li><li><b>(b), 3 points:</b> <i>ω<sub>0</sub></i> (1), <i>f<sub>0</sub></i> (1), <i>T<sub>0</sub></i> with units (1).</li><li><b>(c), 3 points:</b> Square-root scaling (1), factor <i>√(2)</i> (1), <i>1.12 s</i> (1).</li><li><b>(d), 3 points:</b> Two distinct omissions <i>1 each</i>, observable consequence for at least one (1).</li></ul><p><b>Acceptable alternatives:</b> Equivalent rounding is acceptable. Spring mass and finite cart rotation may replace drag or nonlinearity if their data signatures are explained.</p><p><b>Common errors:</b> Using <i>k/m</i> as <i>ω<sub>0</sub></i>; omitting <i>2π</i>; doubling period when mass doubles; listing \"human error\" without a physical mechanism.</p>"
+ },
+ "FRQ-04": {
+  "page": 21,
+  "why": "<p><b>(a)</b> The initial-value form is</p><span data-pending=\"1-21A-21-16\"></span><p>so</p><span data-pending=\"1-21A-21-17\"></span><p><b>(b)</b></p><span data-pending=\"1-21A-22-16\"></span><p><b>(c)</b> For <i>Ccos(5t-φ)</i>, <i>Ccosφ=0.0600</i> and <i>Csinφ=-0.0400</i>. Thus <i>φ=-0.588 rad</i>, or equivalently <i>5.695 rad</i>.</p><p><b>(d)</b> At <i>t=0</i>, <i>x=0.0600 m</i>. Differentiating gives <i>v=-0.300sin5t-0.200cos5t</i>, so <i>v(0)=-0.200 m s<sup>−1</sup></i>. It starts on the positive side moving toward equilibrium.</p>",
+  "review": "<ul><li><b>(a), 3 points:</b> Initial-value formula (1), cosine coefficient (1), sine coefficient with units/sign (1).</li><li><b>(b), 3 points:</b> Quadrature setup (1), arithmetic (1), <i>0.0721 m</i> (1).</li><li><b>(c), 3 points:</b> Both coefficient relations (1), correct quadrant (1), phase value (1).</li><li><b>(d), 3 points:</b> Position check (1), velocity check (1), physical direction (1).</li></ul><p><b>Acceptable alternatives:</b> <i>x=Ccos(5t+0.588)</i> is identical. Keeping sine-cosine form after correctly establishing amplitude earns phase credit if the convention is explicit.</p><p><b>Common errors:</b> Adding <i>0.0600</i> and <i>-0.200</i>; omitting division by frequency; choosing positive <i>φ</i> from a one-argument tangent; failing to differentiate for the velocity check.</p>"
+ },
+ "FRQ-05": {
+  "page": 22,
+  "why": "<p><b>(a)</b> Multiply <i>mx''=-kx</i> by <i>x'=v</i>:</p><span data-pending=\"1-21A-22-17\"></span><p>This equals the time derivative of <i>(1)/(2)mv<sup>2</sup>+(1)/(2)kx<sup>2</sup></i>, so that sum is constant.</p><p><b>(b)</b></p><span data-pending=\"1-21A-22-18\"></span><p>The angular frequency is <i>√(90.0/0.400)=15.0 rad s<sup>−1</sup></i>, so <i>v<sub>max</sub>=ω<sub>0</sub>C=1.80 m s<sup>−1</sup></i>.</p><p><b>(c)</b></p><span data-pending=\"1-21A-22-19\"></span><p><b>(d)</b> The values are <i>v=+1.34</i> and <i>-1.34 m s<sup>−1</sup></i>. Energy contains <i>v<sup>2</sup></i>, so it fixes speed but not whether the mass is traveling right or left.</p>",
+  "review": "<ul><li><b>(a), 3 points:</b> Multiplies by velocity (1), recognizes two total derivatives (1), states conservation (1).</li><li><b>(b), 3 points:</b> Energy (1), angular frequency (1), maximum speed (1).</li><li><b>(c), 3 points:</b> Energy relation (1), substitution (1), <i>1.34 m s<sup>−1</sup></i> (1).</li><li><b>(d), 3 points:</b> Both signs (1), squared-velocity explanation (1), direction interpretation (1).</li></ul><p><b>Acceptable alternatives:</b> Direct substitution of the sinusoidal solution is acceptable for the derivation if every step is shown. Slight rounding differences earn full credit.</p><p><b>Common errors:</b> Using <i>kx<sup>2</sup></i> without one half; reporting only one velocity; using <i>C-x</i> rather than <i>C<sup>2</sup>-x<sup>2</sup></i>; confusing maximum acceleration with maximum speed.</p>"
+ },
+ "FRQ-06": {
+  "page": 23,
+  "why": "<p><b>(a)</b> Taking the initial angular position as <i>π/6</i>, the horizontal coordinate is</p><span data-pending=\"1-21A-23-16\"></span><p><b>(b)</b></p><span data-pending=\"1-21A-23-17\"></span><span data-pending=\"1-21A-23-18\"></span><p><b>(c)</b> Using <i>cosπ/6=√(3)/2</i> and <i>sinπ/6=1/2</i>,</p><span data-pending=\"1-21A-23-19\"></span><p><b>(d)</b> The circle represents phase, amplitude, and sinusoidal projection. It provides a geometric construction but does not require a literal hidden point or wheel to exist inside a spring oscillator.</p>",
+  "review": "<ul><li><b>(a), 3 points:</b> Radius/amplitude (1), angular frequency (1), initial phase sign/convention (1).</li><li><b>(b), 3 points:</b> Velocity (1), acceleration (1), <i>a=-ω<sup>2</sup>x</i> link (1).</li><li><b>(c), 3 points:</b> Correct <i>x<sub>0</sub></i>, <i>v<sub>0</sub></i>, and <i>a<sub>0</sub> 1 each</i>.</li><li><b>(d), 3 points:</b> Phase representation (1), projection insight (1), no literal-mechanism claim (1).</li></ul><p><b>Acceptable alternatives:</b> Measuring the starting angle clockwise changes the phase sign if all evaluated values and direction statements are adjusted consistently.</p><p><b>Common errors:</b> Omitting frequency factors on derivatives; using <i>8</i> rather than <i>64</i> in acceleration; treating circular speed as projected speed at all phases.</p>"
+ },
+ "FRQ-07": {
+  "page": 24,
+  "why": "<p><b>(a)</b> With <i>x=Ccosψ</i> and <i>v=-ω<sub>0</sub>Csinψ</i>, squaring normalized expressions and adding gives</p><span data-pending=\"1-21A-24-21\"></span><p><b>(b)</b> At phase <i>0</i>: <i>(C,0)</i>. At <i>π/2</i>: <i>(0,-ω<sub>0</sub>C)</i>. At <i>π</i>: <i>(-C,0)</i>. At <i>3π/2</i>: <i>(0,+ω<sub>0</sub>C)</i>.</p><p><b>(c)</b> At <i>(C,0)</i>, acceleration is negative, so <i>v</i> becomes negative. The sequence in part (b) shows clockwise traversal when <i>x</i> is horizontal and <i>v</i> vertical upward.</p><p><b>(d)</b> Multiplying the ellipse equation appropriately gives <i>(1)/(2)kx<sup>2</sup>+(1)/(2)mv<sup>2</sup>=E</i>. Larger ellipses mean larger energy. Weak damping removes energy, so successive states spiral inward toward <i>(0,0)</i>.</p>",
+  "review": "<ul><li><b>(a), 3 points:</b> Correct parameterization (1), elimination (1), ellipse equation (1).</li><li><b>(b), 3 points:</b> All four states (2), signs/axes clear (1).</li><li><b>(c), 3 points:</b> Uses acceleration sign (1), correct direction (1), explanatory link (1).</li><li><b>(d), 3 points:</b> Energy contours (1), size interpretation (1), inward damped spiral (1).</li></ul><p><b>Acceptable alternatives:</b> Reversing the vertical velocity axis reverses the drawn orientation if explicitly labeled. An energy derivation directly from the conservation law is acceptable.</p><p><b>Common errors:</b> Drawing a circle without scaled axes; reversing velocity signs; inferring direction from ellipse geometry alone; calling damping an outward spiral.</p>"
+ },
+ "FRQ-08": {
+  "page": 24,
+  "why": "<p><b>(a)</b> Since</p><span data-pending=\"1-21A-25-15\"></span><p>the total coefficients are <i>5.00-1.00=4.00 cm</i> for cosine and <i>√(3)=1.732 cm</i> for sine.</p><p><b>(b)</b></p><span data-pending=\"1-21A-25-16\"></span><p><b>(c)</b> In <i>Ccos(ω t-φ)</i>, <i>Ccosφ=4.00</i> and <i>Csinφ=1.732</i>. Therefore</p><span data-pending=\"1-21A-25-17\"></span><p><b>(d)</b> Triangle bounds give <i>3.00≤ C≤7.00 cm</i>; <i>4.36 cm</i> fits. The phase separation makes the second phasor partly oppose the first, so the result is less than the in-phase sum.</p>",
+  "review": "<ul><li><b>(a), 3 points:</b> Correct identity/components (2), combined coefficients (1).</li><li><b>(b), 3 points:</b> Quadrature setup (1), arithmetic (1), <i>4.36 cm</i> (1).</li><li><b>(c), 3 points:</b> Phase relations (1), correct quadrant (1), <i>0.409 rad</i> (1).</li><li><b>(d), 3 points:</b> Both bounds (1), verifies value (1), interference interpretation (1).</li></ul><p><b>Acceptable alternatives:</b> Direct law-of-cosines phasor addition or complex-exponential calculation is acceptable.</p><p><b>Common errors:</b> Using <i>5+2=7</i> regardless of phase; assigning the wrong sine sign; averaging amplitudes; choosing a phase in an inconsistent quadrant.</p>"
+ },
+ "FRQ-09": {
+  "page": 25,
+  "why": "<p><b>(a)</b> For angles small compared with one radian, <i>sinθ≈θ</i>, so</p><span data-pending=\"1-21A-25-18\"></span><p><b>(b)</b></p><span data-pending=\"1-21A-26-15\"></span><p><b>(c)</b> For positive angle, <i>sinθ&lt;θ</i> at finite amplitude, so the exact restoring acceleration is weaker than the linear model predicts over part of the swing. The motion takes longer and period grows.</p><p><b>(d)</b> Use one bob and fixed measured length, release without push at several randomized amplitudes, record many cycles with a photogate or video, divide elapsed time by cycle count, repeat each amplitude, and compare period trends with timing and angle uncertainties.</p>",
+  "review": "<ul><li><b>(a), 3 points:</b> States approximation (1), obtains linear equation (1), identifies frequency (1).</li><li><b>(b), 3 points:</b> Period formula (1), substitution (1), <i>2.20 s</i> (1).</li><li><b>(c), 3 points:</b> Correct sine comparison (1), weaker restoring interpretation (1), longer-period conclusion (1).</li><li><b>(d), 3 points:</b> Amplitude protocol (1), two meaningful controls (1), repeats/uncertainty analysis (1).</li></ul><p><b>Acceptable alternatives:</b> A rotary sensor may replace timing gates. A fit to the exact elliptic-integral prediction is acceptable if the small-angle baseline remains clear.</p><p><b>Common errors:</b> Using degrees directly in a series approximation; claiming period decreases at high amplitude; changing length with amplitude; timing a single swing without repeats.</p>"
+ },
+ "FRQ-10": {
+  "page": 26,
+  "why": "<p><b>(a)</b></p><span data-pending=\"1-21A-26-16\"></span><p>with force in newtons when <i>x</i> is in metres.</p><p><b>(b)</b> The linear force is <i>-kx</i>, so <i>k=24.0 N m<sup>−1</sup></i>. Then</p><span data-pending=\"1-21A-26-17\"></span><p><b>(c)</b> Set <i>160x<sup>3</sup>=0.10(24.0x)</i> for <i>x&gt;0</i>. Then</p><span data-pending=\"1-21A-27-17\"></span><p><b>(d)</b> Measure force or period at randomized positive and negative amplitudes with repeats. Random noise changes sign irregularly and averages down; a cubic correction creates a systematic magnitude-dependent residual with the predicted odd symmetry and approximately quadratic fractional growth.</p>",
+  "review": "<ul><li><b>(a), 3 points:</b> Differentiates quadratic (1), quartic (1), applies negative gradient/sign (1).</li><li><b>(b), 3 points:</b> <i>k=24.0</i> (1), frequency setup (1), <i>8.94 rad s<sup>−1</sup></i> (1).</li><li><b>(c), 3 points:</b> Ratio equation (1), solves <i>x<sup>2</sup></i> (1), <i>0.122 m</i> (1).</li><li><b>(d), 3 points:</b> Repeats/randomization (1), residual symmetry or scaling (1), uncertainty distinction (1).</li></ul><p><b>Acceptable alternatives:</b> Fit the full potential or force model with confidence intervals. A period-amplitude test earns credit if its connection to hardening stiffness is explained.</p><p><b>Common errors:</b> Missing the negative force sign; identifying <i>12</i> rather than <i>24</i> as stiffness; comparing energy terms instead of requested force terms; using one data point to claim nonlinearity.</p>"
+ },
+ "FRQ-11": {
+  "page": 27,
+  "why": "<p><b>(a)</b></p><span data-pending=\"1-21A-27-18\"></span><p><b>(b)</b> Try <i>x<sub>p</sub>=Ccos6t</i>. Substitution into <i>mx''+kx=F<sub>0</sub>cos6t</i> gives</p><span data-pending=\"1-21A-27-19\"></span><p><b>(c)</b> The denominator is positive, so the particular displacement is in phase with the cosine force in this undamped model.</p><p><b>(d)</b> The static scale is <i>F<sub>0</sub>/k=0.03125 m</i>. The drive lies below but fairly near <i>ω<sub>0</sub></i>, so dynamic amplification above the static value is plausible. As <i>ω→0</i>, the formula reduces exactly to <i>F<sub>0</sub>/k</i>.</p>",
+  "review": "<ul><li><b>(a), 3 points:</b> Correct ratio (1), square root (1), <i>8.00 rad s<sup>−1</sup></i> (1).</li><li><b>(b), 3 points:</b> Trial/substitution (1), denominator (1), <i>0.0714 m</i> (1).</li><li><b>(c), 3 points:</b> Uses denominator sign (1), in-phase conclusion (1), identifies particular response (1).</li><li><b>(d), 3 points:</b> Static value (1), comparison (1), low-frequency limit (1).</li></ul><p><b>Acceptable alternatives:</b> Writing <i>C=(F<sub>0</sub>/m)/(ω<sub>0</sub><sup>2</sup>-ω<sup>2</sup>)</i> is equivalent. A negative-amplitude phase convention earns full credit when used consistently.</p><p><b>Common errors:</b> Adding <i>mω<sup>2</sup></i> to <i>k</i>; omitting mass in the inertial term; calling <i>C</i> total motion amplitude before initial conditions; interpreting positive denominator as a quarter-cycle phase.</p>"
+ },
+ "FRQ-12": {
+  "page": 28,
+  "why": "<p><b>(a)</b> From the preceding problem, <i>x<sub>p</sub>=(1/14)cos6t m</i>. The full form is</p><span data-pending=\"1-21A-28-18\"></span><p><b>(b)</b> At <i>t=0</i>, <i>0=A+1/14</i>, so <i>A=-1/14 m</i>. Differentiating and evaluating at zero gives <i>0=8B</i>, so <i>B=0</i>.</p><p><b>(c)</b></p><span data-pending=\"1-21A-28-19\"></span><p>At <i>t=0</i> the cosines cancel. Its derivative is <i>(1/14)(-6sin6t+8sin8t)</i>, which also vanishes initially.</p><p><b>(d)</b> The drive creates a frequency-<i>6</i> particular response, while the homogeneous frequency <i>8</i> is required to cancel its initial displacement. In an undamped system that free component persists rather than decaying.</p>",
+  "review": "<ul><li><b>(a), 3 points:</b> Both homogeneous functions (1), particular value (1), combined form (1).</li><li><b>(b), 3 points:</b> Position condition (1), velocity condition (1), constants (1).</li><li><b>(c), 3 points:</b> Final motion (1), position check (1), velocity check (1).</li><li><b>(d), 3 points:</b> Drive-frequency origin (1), natural-frequency origin (1), undamped persistence (1).</li></ul><p><b>Acceptable alternatives:</b> Decimal coefficients or beat-product form are acceptable. A shifted time origin earns credit if initial conditions are demonstrated.</p><p><b>Common errors:</b> Applying zero initial position to the homogeneous part alone; setting <i>A=0</i>; dropping the natural-frequency term; assuming \"steady state\" means the free term vanishes without damping.</p>"
+ },
+ "FRQ-13": {
+  "page": 29,
+  "why": "<p><b>(a)</b></p><span data-pending=\"1-21A-29-17\"></span><p><b>(b)</b></p><span data-pending=\"1-21A-29-18\"></span><p><b>(c)</b></p><span data-pending=\"1-21A-29-19\"></span><p>The magnitude is <i>2.50 mm</i>, with phase reversal <i>π</i>.</p><p><b>(d)</b> When <i>mω<sup>2</sup>&gt;&gt; k</i>, <i>C≈-F<sub>0</sub>/(mω<sup>2</sup>)</i>. Numerically this gives <i>-0.500/[0.250(900)]=-0.00222 m</i>, within about <i>11%</i> of the exact result; <i>ω=3ω<sub>0</sub></i> is high but not asymptotically infinite.</p>",
+  "review": "<ul><li><b>(a), 3 points:</b> Frequency (2), static scale (1).</li><li><b>(b), 3 points:</b> Denominator (1), arithmetic (1), <i>0.02083 m</i> (1).</li><li><b>(c), 3 points:</b> Signed coefficient (1), magnitude (1), phase (1).</li><li><b>(d), 3 points:</b> Approximation derivation (1), numerical value (1), comparison/limitation (1).</li></ul><p><b>Acceptable alternatives:</b> Phase may be reported through a positive amplitude multiplying <i>cos(30t-π)</i>. Relative-error calculations with nearby rounding are acceptable.</p><p><b>Common errors:</b> Using ordinary hertz; losing the negative high-frequency sign; treating the approximation as exact; comparing magnitudes without noting phase.</p>"
+ },
+ "FRQ-14": {
+  "page": 29,
+  "why": "<p><b>(a)</b> Use <i>cos a-cos b=-2sin[(a+b)/2]sin[(a-b)/2]</i>:</p><span data-pending=\"1-21A-30-15\"></span><p>The two minus signs from the identity and negative half-difference cancel.</p><p><b>(b)</b> The carrier angular frequency is <i>10.00 rad s<sup>−1</sup></i>. The component difference is <i>0.400 rad s<sup>−1</sup></i>, so</p><span data-pending=\"1-21A-30-16\"></span><p><b>(c)</b> Envelope magnitude vanishes when <i>sin0.200t=0</i>, so the first two positive zeros are</p><span data-pending=\"1-21A-30-17\"></span><p><b>(d)</b> The slow factor arises algebraically from interference of the two component phases. The underlying solution still contains only angular frequencies <i>9.80</i> and <i>10.20 rad s<sup>−1</sup></i>; the envelope describes their relative phase.</p>",
+  "review": "<ul><li><b>(a), 3 points:</b> Correct identity (1), carrier factor (1), envelope factor/amplitude (1).</li><li><b>(b), 3 points:</b> Carrier (1), difference (1), <i>15.7 s</i> (1).</li><li><b>(c), 3 points:</b> Zero condition (1), first time (1), second time (1).</li><li><b>(d), 3 points:</b> Interference explanation (1), names two actual frequencies (1), rejects independent-mode claim (1).</li></ul><p><b>Acceptable alternatives:</b> Defining successive maxima of envelope magnitude gives the same beat period. A global sign change in the product is immaterial.</p><p><b>Common errors:</b> Using the half-difference as the beat angular frequency without accounting for envelope magnitude; reporting <i>2π/10</i>; treating the envelope as a third force.</p>"
+ },
+ "FRQ-15": {
+  "page": 30,
+  "why": "<p><b>(a)</b> <i>Ccosω<sub>0</sub>t</i> is homogeneous. Applying <i>d<sup>2</sup>/dt<sup>2</sup>+ω<sub>0</sub><sup>2</sup></i> gives zero for any <i>C</i>, so it cannot equal a nonzero resonant drive.</p><p><b>(b)</b> A suitable particular solution is</p><span data-pending=\"1-21A-30-18\"></span><p>Differentiating <i>tsinω<sub>0</sub>t</i> twice and adding <i>ω<sub>0</sub><sup>2</sup>tsinω<sub>0</sub>t</i> leaves <i>2ω<sub>0</sub>cosω<sub>0</sub>t</i>. Multiplication by the coefficient yields <i>F<sub>0</sub>/mcosω<sub>0</sub>t</i>.</p><p><b>(c)</b></p><span data-pending=\"1-21A-31-16\"></span><p><b>(d)</b> Damping dissipates energy, nonlinear stiffness shifts frequency, and finite actuator force or travel saturates. Material failure and finite drive duration also matter. Stop using the linear prediction before displacement reaches a regime where the force law, geometry, or apparatus limits are not validated.</p>",
+  "review": "<ul><li><b>(a), 3 points:</b> Identifies duplicate homogeneous trial (1), operator gives zero (1), cannot match drive (1).</li><li><b>(b), 3 points:</b> Correct form (1), derivative residual <i>2ω<sub>0</sub>cos</i> (1), coefficient verification (1).</li><li><b>(c), 3 points:</b> Envelope formula (1), substitution (1), <i>0.400 m</i> (1).</li><li><b>(d), 3 points:</b> Three valid mechanisms (2), explicit domain/stop criterion (1).</li></ul><p><b>Acceptable alternatives:</b> Variation of parameters or a near-resonance limiting derivation is acceptable. Any three distinct physical limits earn credit.</p><p><b>Common errors:</b> Dividing by the zero off-resonance denominator; omitting the factor <i>2ω<sub>0</sub></i>; calling the envelope the instantaneous displacement; accepting arbitrarily large extension despite an untested spring law.</p>"
+ },
+ "FRQ-16": {
+  "page": 31,
+  "why": "<p><b>(a)</b></p><span data-pending=\"1-21A-31-17\"></span><p>Using the product identity, the double-frequency term averages to zero and</p><span data-pending=\"1-21A-31-18\"></span><p><b>(b)</b> At <i>δ=0</i>, the result is <i>+F<sub>0</sub>V/2</i>. At <i>π/2</i>, it is zero. At <i>π</i>, it is <i>-F<sub>0</sub>V/2</i>.</p><p><b>(c)</b> Positive power means net energy flows from driver to oscillator; zero means energy is alternately exchanged with no cycle net; negative means the oscillator returns net energy to the agent represented by the force.</p><p><b>(d)</b> Displacement amplitude does not determine velocity amplitude without frequency and does not determine force-velocity phase. Both quantities and their phase are required for the time-averaged product.</p>",
+  "review": "<ul><li><b>(a), 3 points:</b> Starts with <i>Fv</i> average (1), product identity/average (1), final formula (1).</li><li><b>(b), 3 points:</b> Correct values at all three phases <i>1 each</i>.</li><li><b>(c), 3 points:</b> Positive, zero, and negative energy-flow interpretations <i>1 each</i>.</li><li><b>(d), 3 points:</b> Mentions velocity magnitude/frequency (1), phase (1), insufficiency conclusion (1).</li></ul><p><b>Acceptable alternatives:</b> Phasor or complex-amplitude derivations are acceptable if the factor <i>1/2</i> convention is handled correctly.</p><p><b>Common errors:</b> Averaging force and velocity separately; using displacement phase in place of velocity phase; declaring zero average power means zero instantaneous work; losing the sign at <i>π</i>.</p>"
+ },
+ "FRQ-17": {
+  "page": 32,
+  "why": "<p><b>(a)</b> Measure actuator force and cart displacement versus a common time reference at each frequency. Fit their sinusoidal fundamental components to obtain force amplitude, displacement amplitude, angular frequency, and relative phase after checking waveform residuals.</p><p><b>(b)</b> Begin below resonance, change frequency in randomized or both upward and downward sequences, and wait several measured decay times before recording. Near resonance use finer frequency spacing and longer settling because the transient can be slow.</p><p><b>(c)</b> Calibrate position scale, timing, and force amplitude with independent standards. Repeat each setting. Include sensor noise, force calibration, frequency accuracy, support friction, drift, and fit covariance in uncertainty estimates.</p><p><b>(d)</b> Finite rounded peak and smooth phase turn indicate damping. Amplitude-dependent peak position or harmonics indicate nonlinearity. Order-dependent offset suggests drift or hysteresis. Flattened peaks and clipped waveforms suggest sensor or actuator saturation.</p>",
+  "review": "<ul><li><b>(a), 3 points:</b> Common time data (1), amplitude extraction (1), phase extraction (1).</li><li><b>(b), 3 points:</b> Settling criterion (1), sweep-order control (1), fine/long near-resonance protocol (1).</li><li><b>(c), 3 points:</b> Calibration (1), repeats (1), at least two uncertainty sources (1).</li><li><b>(d), 3 points:</b> Correctly links at least three distinct residual patterns to mechanisms (3).</li></ul><p><b>Acceptable alternatives:</b> Lock-in detection, photogates, or frequency-domain fitting are acceptable. A carefully interleaved reference-frequency protocol may replace randomized order.</p><p><b>Common errors:</b> Measuring amplitude without phase; sweeping continuously too fast; fitting only a peak height; treating all deviations as random \"human error.\"</p>"
+ },
+ "FRQ-18": {
+  "page": 33,
+  "why": "<p><b>(a)</b> The first two compliances are <i>3.0/0.20=15.0</i> and <i>6.1/0.40=15.25 mm N<sup>−1</sup></i>. A reasonable low-force estimate is <i>15.1 mm N<sup>−1</sup></i>.</p><p><b>(b)</b> Predictions are <i>9.08 mm</i> at <i>0.60 N</i> and <i>12.1 mm</i> at <i>0.80 N</i>. Data-minus-model residuals are about <i>-0.28</i> and <i>-1.9 mm</i>.</p><p><b>(c)</b> The first residual is about <i>1.4</i> stated standard uncertainties before including fit uncertainty; it is not decisive alone. The final residual is roughly <i>9.5</i> reading uncertainties and is not credibly random under the simple stated model.</p><p><b>(d)</b> Repeat forces in randomized order to expose slow drift. Measure force directly and inspect actuator output for saturation. Repeat the sweep at another frequency and measure period or harmonics versus amplitude to identify nonlinear stiffness.</p>",
+  "review": "<ul><li><b>(a), 3 points:</b> Two ratios (1), combined estimate (1), units (1).</li><li><b>(b), 3 points:</b> Two predictions (1), two signed residuals (1), arithmetic clarity (1).</li><li><b>(c), 3 points:</b> Compares with uncertainty (1), nuanced third-point judgment (1), strong fourth-point conclusion (1).</li><li><b>(d), 3 points:</b> Randomized repeat (1), saturation test (1), nonlinear-stiffness test (1).</li></ul><p><b>Acceptable alternatives:</b> A through-origin fit to the first two points with propagated uncertainty is preferred but not required. Nearby rounding earns full credit.</p><p><b>Common errors:</b> Fitting all points and then claiming linearity; using unsigned residuals; declaring every nonzero residual significant; proposing more repeats without a mechanism-discriminating change.</p>"
+ },
+ "FRQ-19": {
+  "page": 33,
+  "why": "<p><b>(a)</b> Put <i>x<sub>1</sub>=x<sub>2</sub>=q</i>. Either equation becomes</p><span data-pending=\"1-21A-33-19\"></span><p>so <i>ω<sub>+</sub>=√(k/m)</i>.</p><p><b>(b)</b> Put <i>x<sub>1</sub>=q,x<sub>2</sub>=-q</i>. The first equation gives</p><span data-pending=\"1-21A-33-20\"></span><p>and the second is consistent, so <i>ω<sub>-</sub>=√(3k/m)</i>.</p><p><b>(c)</b> The symmetry patterns are eigenvectors of the coupling relation. Substitution makes both coordinate equations copies of one scalar oscillator equation, so the mode coordinate evolves without mixing into the other pattern.</p><p><b>(d)</b> Equal forces on both masses have the spatial pattern <i>(1,1)</i>, matching the in-phase mode and having zero ideal overlap with the antisymmetric <i>(1,-1)</i> mode. Therefore the in-phase mode is driven more strongly.</p>",
+  "review": "<ul><li><b>(a), 3 points:</b> In-phase substitution (1), scalar equation (1), <i>√(k/m)</i> (1).</li><li><b>(b), 3 points:</b> Out-of-phase substitution (1), scalar equation (1), <i>√(3k/m)</i> (1).</li><li><b>(c), 3 points:</b> Symmetry/eigenpattern idea (1), identical scalar equations (1), decoupling statement (1).</li><li><b>(d), 3 points:</b> Identifies in-phase mode (1), overlap/symmetry reason (1), antisymmetric cancellation (1).</li></ul><p><b>Acceptable alternatives:</b> Matrix eigenvalue notation is welcome. Drawing force patterns earns equivalent reasoning credit.</p><p><b>Common errors:</b> Assuming both frequencies equal; missing the center-spring stretch in the antisymmetric mode; claiming frequency match alone guarantees coupling; adding force magnitudes without spatial signs.</p>"
+ },
+ "FRQ-20": {
+  "page": 34,
+  "why": "<p><b>(a)</b> The homogeneous response is the natural-frequency motion needed to satisfy the measured initial state. The particular response follows the drive. Their sum must match <i>x<sub>0</sub>,v<sub>0</sub></i>; in a damped system the homogeneous part normally decays.</p><p><b>(b)</b> Near resonance the driver's force has a component in phase with velocity, so it supplies positive average power and amplitude grows. As amplitude rises, dissipative power rises until it balances input, producing a finite long-time level.</p><p><b>(c)</b> A peak-frequency shift with drive amplitude violates an amplitude-independent linear stiffness model. Add a nonlinear restoring term, for example <i>α x<sup>3</sup></i>, and possibly amplitude-dependent damping; then test whether the shift and waveform harmonics follow the extension.</p><p><b>(d)</b> Measure calibrated force and displacement amplitude and phase over randomized frequencies and several drive levels. Fit with parameter covariance, inspect time- and frequency-domain residuals, repeat to measure drift, withhold some trials for prediction, and independently measure free-decay frequency and damping for comparison.</p>",
+  "review": "<ul><li><b>(a), 3 points:</b> Homogeneous role (1), particular role (1), initial-condition sum/decay (1).</li><li><b>(b), 3 points:</b> Positive-power phase (1), growth (1), input-loss balance (1).</li><li><b>(c), 3 points:</b> Identifies failed linear prediction (1), suitable nonlinear term (1), testable consequence (1).</li><li><b>(d), 3 points:</b> Amplitude/phase multi-level data (1), uncertainty/residual/withheld prediction (1), independent free-decay check (1).</li></ul><p><b>Acceptable alternatives:</b> A nonlinear pendulum or piecewise spring model may replace the cubic law if it predicts the observed shift. Bayesian or frequentist uncertainty analyses are both acceptable.</p><p><b>Common errors:</b> Calling the plateau energy conservation without damping; applying initial conditions only to one component; changing stiffness ad hoc at every point; judging adequacy from a smooth curve alone.</p>"
+ }
+});

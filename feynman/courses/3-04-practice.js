@@ -1,0 +1,674 @@
+Feynman.add('3-04', 'practice', {
+ "questions": [
+  {
+   "id": "MCQ-01",
+   "page": 4,
+   "prompt": "<p>Two identical spin-zero particles scatter into counters at angles <i>θ</i> and <i>π-θ</i>. Which boson amplitude is correct?</p>",
+   "choices": [
+    "<i>|f(θ)|<sup>2</sup>+|f(π-θ)|<sup>2</sup></i>.",
+    "<i>f(θ)-f(π-θ)</i>.",
+    "<i>f(θ)+f(π-θ)</i>.",
+    "<i>2f(θ)f(π-θ)</i>."
+   ]
+  },
+  {
+   "id": "MCQ-02",
+   "page": 4,
+   "prompt": "<p>Direct and exchanged boson amplitudes have equal magnitude <i>a</i> and phase difference <i>δ</i>. Which probability is proportional to the count rate?</p>",
+   "choices": [
+    "<i>2a<sup>2</sup>(1-cosδ)</i>, the antisymmetric exchange result.",
+    "<i>2a<sup>2</sup></i>.",
+    "<i>4a<sup>2</sup>sin<sup>2</sup>δ</i>.",
+    "<i>2a<sup>2</sup>(1+cosδ)</i>."
+   ]
+  },
+  {
+   "id": "MCQ-03",
+   "page": 4,
+   "prompt": "<p>A tightly bound composite contains six constituent fermions and is exchanged with an identical composite. How does it behave when its internal structure is unresolved?</p>",
+   "choices": [
+    "As a fermion, because each exchanged constituent is individually fermionic and contributes a lasting minus sign.",
+    "As distinguishable, because it has internal structure.",
+    "Its statistics changes with temperature alone.",
+    "As a boson, because six exchange minus signs multiply to plus one."
+   ]
+  },
+  {
+   "id": "MCQ-04",
+   "page": 4,
+   "prompt": "<p>What does the nonrelativistic exchange-twice argument establish by itself?</p>",
+   "choices": [
+    "The full relativistic spin-statistics theorem.",
+    "That integer spin dynamically attracts particles.",
+    "Only the symmetric or antisymmetric exchange alternatives in ordinary three dimensions.",
+    "That every exchange phase is allowed in ordinary space without a topological restriction."
+   ]
+  },
+  {
+   "id": "MCQ-05",
+   "page": 5,
+   "prompt": "<p>Bosons occupy orthogonal one-particle states <i>|a</i>⟩ and <i>|b</i>⟩. Which normalized ket is correct?</p>",
+   "choices": [
+    "<i>(|a</i>⟩<i>|b</i>⟩<i>-|b</i>⟩<i>|a</i>⟩<i>)/√(2)</i>.",
+    "<i>(|a</i>⟩<i>|b</i>⟩<i>+|b</i>⟩<i>|a</i>⟩<i>)/√(2)</i>.",
+    "<i>(|a</i>⟩<i>|b</i>⟩<i>+|b</i>⟩<i>|a</i>⟩<i>)/2</i>, using equal arithmetic weights.",
+    "<i>|a</i>⟩<i>|b</i>⟩."
+   ]
+  },
+  {
+   "id": "MCQ-06",
+   "page": 5,
+   "prompt": "<p>Two equal bosonic assignment amplitudes feed one unordered same-mode coincidence. Relative to distinguishable particles, what is the probability enhancement?</p>",
+   "choices": [
+    "A factor of four.",
+    "No enhancement.",
+    "A factor of one half.",
+    "A factor of two."
+   ]
+  },
+  {
+   "id": "MCQ-07",
+   "page": 5,
+   "prompt": "<p>For <i>n</i> bosons reaching <i>n</i> equivalent final slots, there are <i>n!</i> permutation assignments with equal amplitudes. How does the unordered boson coincidence compare with distinguishable particles?</p>",
+   "choices": [
+    "It is enhanced by <i>n</i>.",
+    "It is enhanced by <i>n!</i>.",
+    "It is enhanced by <i>√(n!)</i>.",
+    "It is unchanged."
+   ]
+  },
+  {
+   "id": "MCQ-08",
+   "page": 5,
+   "prompt": "<p>A mode contains eight bosons. What coefficient appears in <i>a</i><sup>†</sup><i>|8</i>⟩?</p>",
+   "choices": [
+    "Three.",
+    "Eight.",
+    "Nine.",
+    "<i>√(8)</i>."
+   ]
+  },
+  {
+   "id": "MCQ-09",
+   "page": 5,
+   "prompt": "<p>An excited atom emits into a mode initially containing five photons. Holding all other factors fixed, what field rate factor applies?</p>",
+   "choices": [
+    "Five.",
+    "Six.",
+    "<i>√(5)</i>.",
+    "<i>√(6)</i>."
+   ]
+  },
+  {
+   "id": "MCQ-10",
+   "page": 6,
+   "prompt": "<p>A ground-state atom absorbs from a mode containing four photons. Which amplitude factor comes from the field?</p>",
+   "choices": [
+    "Four.",
+    "<i>√(5)</i>.",
+    "Five.",
+    "Two."
+   ]
+  },
+  {
+   "id": "MCQ-11",
+   "page": 6,
+   "prompt": "<p>Equilibrium absorption and downward emission obey <i>N<sub>g</sub>n̄=N<sub>e</sub>(n̄+1)</i>. If <i>N<sub>e</sub>/N<sub>g</sub>=e<sup>−x</sup></i>, what is <i>n̄</i>?</p>",
+   "choices": [
+    "<i>1/(e<sup>x</sup>+1)</i>.",
+    "<i>1/(e<sup>x</sup>-1)</i>.",
+    "<i>e<sup>x</sup>-1</i>.",
+    "<i>e<sup>−x</sup></i>."
+   ]
+  },
+  {
+   "id": "MCQ-12",
+   "page": 6,
+   "prompt": "<p>What is the electromagnetic mode density per volume per angular-frequency interval in a large three-dimensional cavity?</p>",
+   "choices": [
+    "<i>ω<sup>2</sup>/(2π<sup>2</sup>c<sup>3</sup>)</i>.",
+    "<i>ω/(π c<sup>2</sup>)</i>.",
+    "<i>2ω<sup>3</sup>/(π<sup>2</sup>c<sup>3</sup>)</i>.",
+    "<i>ω<sup>2</sup>/(π<sup>2</sup>c<sup>3</sup>)</i>."
+   ]
+  },
+  {
+   "id": "MCQ-13",
+   "page": 6,
+   "prompt": "<p>Which three factors must be multiplied to obtain the blackbody spectral energy density per angular frequency?</p>",
+   "choices": [
+    "Mode density, mean photon occupation, and energy per photon.",
+    "Mode density, wavelength, and cavity volume, with no thermal occupation factor included.",
+    "Mean occupation, pressure, and photon mass.",
+    "Energy per photon, intensity, and level population."
+   ]
+  },
+  {
+   "id": "MCQ-14",
+   "page": 6,
+   "prompt": "<p>For ℏ<i>ω&gt;&gt; k<sub>B</sub>T</i>, which factor controls the Planck tail?</p>",
+   "choices": [
+    "<i>k<sub>B</sub>T/(</i>ℏ<i>ω)</i>.",
+    "<i>e<sup>+</sup></i><sup>ℏ</sup><i><sup>ω/(k</sup><sub>B</sub><sup>T)</sup></i>.",
+    "<i>1+</i>ℏ<i>ω/(k<sub>B</sub>T)</i>.",
+    "<i>e<sup>−</sup></i><sup>ℏ</sup><i><sup>ω/(k</sup><sub>B</sub><sup>T)</sup></i>."
+   ]
+  },
+  {
+   "id": "MCQ-15",
+   "page": 7,
+   "prompt": "<p>A spectrum <i>u<sub>ω</sub></i> is given per angular-frequency interval. Which conversion gives the density per wavelength?</p>",
+   "choices": [
+    "<i>u<sub>λ</sub>=u<sub>ω</sub>λ/ω</i>.",
+    "<i>u<sub>λ</sub>=u<sub>ω</sub></i> after substituting variables.",
+    "<i>u<sub>λ</sub>=u<sub>ω</sub>|dλ/dω|</i>.",
+    "<i>u<sub>λ</sub>=u<sub>ω</sub>|dω/dλ|</i>."
+   ]
+  },
+  {
+   "id": "MCQ-16",
+   "page": 7,
+   "prompt": "<p>Why does a helium-4 atom behave as a boson when its internal structure is unresolved?</p>",
+   "choices": [
+    "Its two electrons are assumed to have opposite spin in every possible preparation and measurement.",
+    "Its nucleus has no electric charge.",
+    "It contains an even total number of constituent fermions.",
+    "All neutral atoms are bosons."
+   ]
+  },
+  {
+   "id": "MCQ-17",
+   "page": 7,
+   "prompt": "<p>At fixed number density, temperature is reduced by a factor four. How does <i>nλ<sub>th</sub><sup>3</sup></i> change?</p>",
+   "choices": [
+    "It increases by a factor eight.",
+    "It increases by a factor two.",
+    "It decreases by a factor eight.",
+    "It remains unchanged."
+   ]
+  },
+  {
+   "id": "MCQ-18",
+   "page": 7,
+   "prompt": "<p>Which statement correctly applies Pauli exclusion?</p>",
+   "choices": [
+    "Two electrons can never be detected at the same position.",
+    "Two fermions always exert a new repulsive force.",
+    "Two identical fermions cannot occupy the same complete one-particle state.",
+    "Two electrons cannot share any spatial orbital."
+   ]
+  },
+  {
+   "id": "MCQ-19",
+   "page": 7,
+   "prompt": "<p>Two electrons are in a symmetric spin triplet. What symmetry must their spatial state have?</p>",
+   "choices": [
+    "Antisymmetric.",
+    "Symmetric.",
+    "No definite exchange symmetry.",
+    "Symmetric only at large separation."
+   ]
+  },
+  {
+   "id": "MCQ-20",
+   "page": 8,
+   "prompt": "<p>Why is lithium's outer electron much easier to remove than helium's second electron in the simplest shell picture?</p>",
+   "choices": [
+    "Lithium electrons cease to be fermions.",
+    "Exclusion forces the third electron into a higher spatial orbital.",
+    "Helium has no electron-electron interaction.",
+    "The lithium nucleus has smaller positive charge."
+   ]
+  },
+  {
+   "id": "MCQ-21",
+   "page": 8,
+   "prompt": "<p>Which statement best describes the role of exchange in ferromagnetism?</p>",
+   "choices": [
+    "Exchange symmetry changes spatial correlations, and interactions can then favor aligned spins.",
+    "Pauli exclusion alone creates a universal magnetic force.",
+    "Aligned spins allow unlimited occupation of one orbital.",
+    "Ferromagnetism requires particles to be bosons."
+   ]
+  },
+  {
+   "id": "MCQ-22",
+   "page": 8,
+   "prompt": "<p>Why can a proton-neutron deuteron bind in a low-energy channel although no directly analogous two-proton diproton bound state exists?</p>",
+   "choices": [
+    "Proton-neutron internal labels permit spin-spatial combinations forbidden to two identical protons.",
+    "The neutron is a boson.",
+    "Pauli exclusion removes the nuclear force between protons.",
+    "Electric charge alone fully explains the channel difference."
+   ]
+  },
+  {
+   "id": "MCQ-23",
+   "page": 8,
+   "prompt": "<p>At zero temperature, why does compressing an ideal spin-one-half Fermi gas raise its pressure?</p>",
+   "choices": [
+    "The pressure is the classical collision pressure <i>nk<sub>B</sub>T</i>, evaluated using the larger compressed density.",
+    "Distinct momentum states must be filled up to a larger Fermi momentum.",
+    "A new Pauli pair potential grows at short range.",
+    "Every fermion moves into the same zero-momentum state."
+   ]
+  },
+  {
+   "id": "MCQ-24",
+   "page": 8,
+   "prompt": "<p>Two bosons with identical internal states reach the same output mode. What correlation is expected relative to distinguishable particles?</p>",
+   "choices": [
+    "Enhanced coincidence, or bunching.",
+    "Suppressed coincidence, or antibunching.",
+    "Exactly unchanged coincidence in every state.",
+    "A deterministic classical attraction."
+   ]
+  },
+  {
+   "id": "MCQ-25",
+   "page": 9,
+   "prompt": "<p>A thermal mode has <i>n̄=3</i>. What are the field rate factors for absorption and total emission?</p>",
+   "choices": [
+    "Four and three, respectively.",
+    "Three and four, respectively.",
+    "Three and three, respectively.",
+    "<i>√(3)</i> and <i>2</i>, respectively."
+   ]
+  },
+  {
+   "id": "MCQ-26",
+   "page": 9,
+   "prompt": "<p>At <i>90<sup>°</sup></i>, the two spatial amplitudes are both <i>a</i>. What is the spinless-fermion probability?</p>",
+   "choices": [
+    "The one-path value <i>|a|<sup>2</sup></i>, because the exchange route is omitted.",
+    "<i>2|a|<sup>2</sup></i>.",
+    "Zero, because <i>a-a=0</i>.",
+    "<i>4|a|<sup>2</sup></i>."
+   ]
+  },
+  {
+   "id": "MCQ-27",
+   "page": 9,
+   "prompt": "<p>An orthogonal internal marker is attached to the exchanged assignment. What becomes of the boson cross term when that marker is ignored?</p>",
+   "choices": [
+    "It vanishes because the complete alternatives are orthogonal.",
+    "It doubles because the unused marker contributes another independent probability route.",
+    "It changes sign but keeps its magnitude.",
+    "It becomes a global phase."
+   ]
+  },
+  {
+   "id": "MCQ-28",
+   "page": 9,
+   "prompt": "<p>Which unresolved helium isotope is a composite fermion?</p>",
+   "choices": [
+    "Helium-4, because a spin-zero nucleus is assumed to fix the exchange sign of the entire atom.",
+    "Helium-3, whose atom contains an odd total number of constituent fermions.",
+    "Both isotopes, because electrons are fermions.",
+    "Neither isotope, because atoms are always bosons."
+   ]
+  },
+  {
+   "id": "MCQ-29",
+   "page": 9,
+   "prompt": "<p>Why can two-dimensional systems evade the simple plus-or-minus classification?</p>",
+   "choices": [
+    "Their exchanges can form topologically distinct braids, allowing anyonic phases.",
+    "Exchange no longer changes a quantum state.",
+    "All particles become distinguishable on a plane because each path is assumed to label its particle.",
+    "The Pauli principle forces phase zero."
+   ]
+  },
+  {
+   "id": "MCQ-30",
+   "page": 10,
+   "prompt": "<p>If ⟨ <i>a|b</i>⟩<i>=s</i>, which denominator normalizes the same symmetric numerator?</p>",
+   "choices": [
+    "<i>√(2(1-|s|<sup>2</sup>))</i>, because exchange is assumed to subtract the overlap.",
+    "<i>1+|s|</i>.",
+    "<i>√(2(1+|s|<sup>2</sup>))</i>.",
+    "<i>√(2)</i> for every overlap."
+   ]
+  },
+  {
+   "id": "MCQ-31",
+   "page": 10,
+   "prompt": "<p>Under the convention <i>P<sub>D</sub>=2|a|<sup>2</sup></i> and <i>P<sub>B</sub>=4|a|<sup>2</sup></i>, why is no additional factor of one half applied to the boson result?</p>",
+   "choices": [
+    "Boson probabilities never require normalization.",
+    "Each detector records half of each particle.",
+    "The exchange phase has already been averaged randomly.",
+    "The unordered coincidence was defined once before its alternative assignments were combined."
+   ]
+  },
+  {
+   "id": "MCQ-32",
+   "page": 10,
+   "prompt": "<p>When one boson is added to a mode already containing <i>n</i>, what conditional rate factor remains after consecutive factorials cancel?</p>",
+   "choices": [
+    "<i>n+1</i>.",
+    "<i>n</i>.",
+    "<i>(n+1)!</i>.",
+    "<i>√(n+1)</i>."
+   ]
+  },
+  {
+   "id": "MCQ-33",
+   "page": 10,
+   "prompt": "<p>A multimode state is <i>|n<sub>a</sub>,n<sub>b</sub></i>⟩<i>=|2,5</i>⟩. What is the coefficient for creating in mode <i>a</i>?</p>",
+   "choices": [
+    "<i>√(6)</i>.",
+    "<i>√(8)</i>.",
+    "<i>√(3)</i>.",
+    "Three."
+   ]
+  },
+  {
+   "id": "MCQ-34",
+   "page": 10,
+   "prompt": "<p>Compare emission into modes with occupations zero and twenty. What is the rate ratio?</p>",
+   "choices": [
+    "Twenty to one.",
+    "Twenty-one to one.",
+    "Square-root twenty-one to one.",
+    "Four hundred to one."
+   ]
+  },
+  {
+   "id": "MCQ-35",
+   "page": 11,
+   "prompt": "<p>Which relation connects a transition matrix element with its reverse for a Hermitian interaction <i>H</i>?</p>",
+   "choices": [
+    "⟨ <i>f|H|i</i>⟩<i>=</i>⟨ <i>i|H|f</i>⟩<i><sup>*</sup></i>.",
+    "⟨ <i>f|H|i</i>⟩<i>=-</i>⟨ <i>i|H|f</i>⟩.",
+    "⟨ <i>f|H|i</i>⟩<i>=|</i>⟨ <i>i|H|f</i>⟩<i>|<sup>2</sup></i>.",
+    "⟨ <i>f|H|i</i>⟩<i>=0</i> for reverse processes."
+   ]
+  },
+  {
+   "id": "MCQ-36",
+   "page": 11,
+   "prompt": "<p>At ℏ<i>ω=k<sub>B</sub>T</i>, what is the mean photon occupation to three significant figures?</p>",
+   "choices": [
+    "About 1.00.",
+    "About 1.72.",
+    "About 0.582.",
+    "About 2.72."
+   ]
+  },
+  {
+   "id": "MCQ-37",
+   "page": 11,
+   "prompt": "<p>The bulk electromagnetic mode density <i>g(ω)=ω<sup>2</sup>/(π<sup>2</sup>c<sup>3</sup>)</i> includes two polarizations. If only one polarization is allowed, how does this density change before geometric-confinement corrections?</p>",
+   "choices": [
+    "It doubles.",
+    "It is unchanged.",
+    "It is halved.",
+    "It becomes frequency independent."
+   ]
+  },
+  {
+   "id": "MCQ-38",
+   "page": 11,
+   "prompt": "<p>For ℏ<i>ω&lt;&lt; k<sub>B</sub>T</i>, what does Planck's <i>u(ω)</i> approach?</p>",
+   "choices": [
+    "ℏ<i>ω<sup>3</sup>/(π<sup>2</sup>c<sup>3</sup>)</i>.",
+    "<i>k<sub>B</sub>T/(π<sup>2</sup>c<sup>3</sup>ω)</i>.",
+    "ℏ<i>ω<sup>3</sup>e<sup>−</sup></i><sup>ℏ</sup><i><sup>ω/(k</sup><sub>B</sub><sup>T)</sup></i>.",
+    "<i>k<sub>B</sub>Tω<sup>2</sup>/(π<sup>2</sup>c<sup>3</sup>)</i>."
+   ]
+  },
+  {
+   "id": "MCQ-39",
+   "page": 11,
+   "prompt": "<p>After integrating Planck's spectrum over angular frequency, how does total equilibrium energy density scale with temperature?</p>",
+   "choices": [
+    "As <i>T</i>.",
+    "As <i>T<sup>2</sup></i>.",
+    "As <i>T<sup>3</sup></i>.",
+    "As <i>T<sup>4</sup></i>."
+   ]
+  },
+  {
+   "id": "MCQ-40",
+   "page": 12,
+   "prompt": "<p>Why do the wavelength and frequency forms of Planck's spectrum have peaks at nonreciprocal coordinates?</p>",
+   "choices": [
+    "Photons change energy during conversion because the wavelength coordinate is assumed to alter each quantum.",
+    "The cavity temperature changes with units.",
+    "The Jacobian reshapes the density as well as relabelling the axis.",
+    "One form includes polarization and the other does not."
+   ]
+  },
+  {
+   "id": "MCQ-41",
+   "page": 12,
+   "prompt": "<p>Why is helium-3 superfluidity found at a much lower temperature than helium-4 superfluidity?</p>",
+   "choices": [
+    "Helium-3 is assumed to have no exchange statistics once its atomic structure is unresolved.",
+    "Helium-3 atoms are heavier by a factor four.",
+    "Helium-4 must first ionize.",
+    "Helium-3 atoms are fermions and must pair before a bosonic condensate-like order can form."
+   ]
+  },
+  {
+   "id": "MCQ-42",
+   "page": 12,
+   "prompt": "<p>What is the correct interpretation of the condition <i>nλ<sub>th</sub><sup>3</sup></i> being of order one or larger in liquid helium?</p>",
+   "choices": [
+    "It signals important wave-packet overlap, not an exact transition equation.",
+    "It proves every atom occupies one noninteracting orbital and that all correlation effects may be discarded.",
+    "It predicts the exact lambda temperature without interactions.",
+    "It means exchange effects are negligible."
+   ]
+  },
+  {
+   "id": "MCQ-43",
+   "page": 12,
+   "prompt": "<p>Can two electrons share the hydrogenic <i>1s</i> spatial orbital?</p>",
+   "choices": [
+    "No, because the spatial functions coincide.",
+    "Yes, if their spin states are orthogonal.",
+    "Yes, only if they have equal spin.",
+    "Yes, but only at high temperature."
+   ]
+  },
+  {
+   "id": "MCQ-44",
+   "page": 12,
+   "prompt": "<p>Why can singlet and triplet excited-helium levels have different energies even with the same occupied orbitals?</p>",
+   "choices": [
+    "Their electrons have different electric charges.",
+    "Pauli exclusion adds a constant triplet force.",
+    "Only the photon detector changes the energy.",
+    "Their required spatial symmetries produce different Coulomb and exchange integrals."
+   ]
+  },
+  {
+   "id": "MCQ-45",
+   "page": 13,
+   "prompt": "<p>Why may two electrons occupy one covalent bonding orbital?</p>",
+   "choices": [
+    "Bonding cancels fermion statistics.",
+    "Opposite-spin electrons can form an antisymmetric spin state with a symmetric spatial orbital.",
+    "Both electrons acquire identical complete states.",
+    "The nuclei make the electrons distinguishable."
+   ]
+  },
+  {
+   "id": "MCQ-46",
+   "page": 13,
+   "prompt": "<p>What additional information is required before predicting whether a solid is ferromagnetic?</p>",
+   "choices": [
+    "Only the electron count parity.",
+    "Only the sign of the electron charge.",
+    "Its orbital structure and interaction-dependent exchange energies.",
+    "Only the room temperature."
+   ]
+  },
+  {
+   "id": "MCQ-47",
+   "page": 13,
+   "prompt": "<p>Two identical nucleons occupy a symmetric low-angular-momentum spatial state. What must be true of their remaining internal state?</p>",
+   "choices": [
+    "Its combined spin-isospin factor must be antisymmetric.",
+    "It must also be symmetric.",
+    "It may have arbitrary symmetry.",
+    "It must vanish for every spin."
+   ]
+  },
+  {
+   "id": "MCQ-48",
+   "page": 13,
+   "prompt": "<p>How does nonrelativistic degeneracy pressure scale with number density?</p>",
+   "choices": [
+    "As <i>n</i>.",
+    "As <i>n<sup>4/3</sup></i>.",
+    "As <i>n<sup>5/3</sup></i>.",
+    "As <i>n<sup>2</sup></i>."
+   ]
+  },
+  {
+   "id": "MCQ-49",
+   "page": 13,
+   "prompt": "<p>The bosons are prepared in orthogonal polarizations that the detector does not erase. What happens to exchange visibility?</p>",
+   "choices": [
+    "It becomes twice as large.",
+    "It is reduced to zero for perfectly orthogonal polarization records.",
+    "It changes from bosonic to fermionic.",
+    "It remains perfect because both particles are bosons."
+   ]
+  },
+  {
+   "id": "MCQ-50",
+   "page": 14,
+   "prompt": "<p>For a cavity mode with ℏ<i>ω=3k<sub>B</sub>T</i>, which approximation best estimates <i>n̄</i>?</p>",
+   "choices": [
+    "<i>1/3</i>, from the low-frequency limit.",
+    "<i>e<sup>−3</sup></i>, because the occupation is already in the Wien regime.",
+    "<i>e<sup>3</sup></i>, because occupation grows with energy.",
+    "One, because each mode carries one photon."
+   ]
+  },
+  {
+   "id": "FRQ-01",
+   "page": 14,
+   "title": "Direct and exchange scattering",
+   "prompt": "<p>Two identical spin-zero particles scatter into complementary counters. At one setting the direct amplitude is <i>a=2</i> and the exchanged amplitude is <i>b=2e<sup>iπ/3</sup></i>, in common arbitrary units.</p><p><b>(a) (3 points)</b> Draw and label the two indistinguishable assignments that lead to the same two-counter event. State the exchange sign for bosons and for fermions.</p><p><b>(b) (3 points)</b> Derive <i>P<sub>B</sub>=|a+b|<sup>2</sup></i>, <i>P<sub>F</sub>=|a-b|<sup>2</sup></i>, and the distinguishable-particle reference <i>P<sub>D</sub>=|a|<sup>2</sup>+|b|<sup>2</sup></i>.</p><p><b>(c) (3 points)</b> Evaluate all three numbers and identify which measured comparison reveals the exchange cross term.</p><p><b>(d) (3 points)</b> Repeat the comparison when an internal-state detector makes the assignment records orthogonal, and explain the change without invoking an exchange force.</p>"
+  },
+  {
+   "id": "FRQ-02",
+   "page": 14,
+   "title": "Unpolarized fermion exchange",
+   "prompt": "<p>An unpolarized spin-one-half beam contains the four ordered spin preparations <i>|+z,+z</i>⟩, <i>|+z,-z</i>⟩, <i>|-z,+z</i>⟩, and <i>|-z,-z</i>⟩, with equal probabilities. At <i>90<sup>°</sup></i>, the two spatial scattering amplitudes are equal to <i>a</i>. Spin is not measured at the counters.</p><p><b>(a) (3 points)</b> Classify which spin preparations retain exchange interference and which carry orthogonal spin assignments.</p><p><b>(b) (3 points)</b> Find the <i>90<sup>°</sup></i> spatial probability for each preparation, using the fermion exchange rule and complete spin records.</p><p><b>(c) (3 points)</b> Average the four subensemble probabilities and compare with a spinless-fermion beam and with distinguishable particles.</p><p><b>(d) (3 points)</b> Predict how preparing a fully polarized beam changes the result and state an experimental polarization check.</p>"
+  },
+  {
+   "id": "FRQ-03",
+   "page": 14,
+   "title": "Composite-particle exchange parity",
+   "prompt": "<p>Treat a tightly bound composite as unresolved. Composite A contains four constituent fermions; composite B contains five. Each is exchanged with an identical copy.</p><p><b>(a) (3 points)</b> Derive the net exchange sign for each composite by following all constituent exchanges.</p><p><b>(b) (3 points)</b> Classify alpha particles, helium-4 atoms, and helium-3 atoms by the same parity rule.</p><p><b>(c) (3 points)</b> Explain why the parity rule is consistent with, but does not derive, the elementary spin-statistics theorem.</p><p><b>(d) (3 points)</b> State what can fail when collision energy resolves internal structure and propose an observable symptom.</p>"
+  },
+  {
+   "id": "FRQ-04",
+   "page": 15,
+   "title": "Nonorthogonal two-boson state",
+   "prompt": "<p>Two normalized one-particle states satisfy ⟨ <i>a|b</i>⟩<i>=s=1/2</i>, taken real. Construct the symmetric two-boson state.</p><p><b>(a) (3 points)</b> Write the unnormalized direct-plus-exchange ket and list all four inner products contributing to its norm.</p><p><b>(b) (3 points)</b> Derive the normalization <i>1/√(2(1+|s|<sup>2</sup>))</i> without assuming orthogonality.</p><p><b>(c) (3 points)</b> Evaluate the numerical normalization coefficient and check the limits <i>s=0</i> and <i>s=1</i>.</p><p><b>(d) (3 points)</b> Explain how an orthogonal internal marker attached to one wave packet alters a coincidence measurement even though the spatial overlap stays one half.</p>"
+  },
+  {
+   "id": "FRQ-05",
+   "page": 15,
+   "title": "The two-boson coincidence factor",
+   "prompt": "<p>Two bosons reach two infinitesimal detector elements that approach the same outgoing mode. Each direct or exchanged assignment has amplitude <i>a</i>. Compare with distinguishable particles using unordered coincidences.</p><p><b>(a) (3 points)</b> Define one coarse-grained unordered coincidence and calculate its distinguishable-particle probability by adding the two exclusive assignment probabilities.</p><p><b>(b) (3 points)</b> For bosons, add the same two assignment amplitudes and square. Explain why no further factor of one half is applied in this convention.</p><p><b>(c) (3 points)</b> Obtain the physical enhancement factor and evaluate it for <i>|a|<sup>2</sup>=0.01</i>.</p><p><b>(d) (3 points)</b> Separate the detector elements into different outgoing directions. Write the general boson probability, identify which equal-amplitude step no longer applies, and state the additional condition required for the exchange cross term to vanish.</p>"
+  },
+  {
+   "id": "FRQ-06",
+   "page": 15,
+   "title": "Factorials and occupation ladders",
+   "prompt": "<p>Four bosons are to occupy one final mode. All permutation assignment amplitudes have the same value before normalization.</p><p><b>(a) (3 points)</b> Count the assignments and derive the absolute coincidence enhancement relative to distinguishable particles.</p><p><b>(b) (3 points)</b> Use consecutive factorials to derive the conditional probability factor for adding the fourth boson to a mode containing three.</p><p><b>(c) (3 points)</b> Translate that factor into the creation matrix element and verify <i>(a</i><sup>†</sup><i>)<sup>4</sup>|0</i>⟩<i>=√(4!)|4</i>⟩.</p><p><b>(d) (3 points)</b> Generalize the normalized state to occupations <i>(n<sub>a</sub>,n<sub>b</sub>)=(3,2)</i> and give both creation coefficients.</p>"
+  },
+  {
+   "id": "FRQ-07",
+   "page": 16,
+   "title": "Reciprocal photon transitions",
+   "prompt": "<p>A two-level atom couples to one field mode through a Hermitian interaction. The mode initially has <i>n=8</i> photons.</p><p><b>(a) (3 points)</b> Write the initial and final matter-field states for emission and for the exact reverse absorption process.</p><p><b>(b) (3 points)</b> Derive both field matrix elements and relate the matter matrix elements by Hermitian conjugacy.</p><p><b>(c) (3 points)</b> Evaluate the amplitude and rate factors for emission from eight photons and absorption from the reverse nine-photon state.</p><p><b>(d) (3 points)</b> Separate spontaneous and induced emission and explain the large-occupation classical limit.</p>"
+  },
+  {
+   "id": "FRQ-08",
+   "page": 16,
+   "title": "Population inversion and net gain",
+   "prompt": "<p>A single radiation mode crosses a medium with 600 atoms in an upper nondegenerate level and 400 in the lower level. The mode occupation is <i>n=25</i>. Ignore loss and spontaneous photons entering other modes.</p><p><b>(a) (3 points)</b> Write the stimulated-emission, absorption, and spontaneous-emission event factors for this mode.</p><p><b>(b) (3 points)</b> Compute the net stimulated event factor and the total downward-minus-upward factor including spontaneous emission into this mode.</p><p><b>(c) (3 points)</b> Interpret the signs as small-signal gain and identify the population-inversion condition.</p><p><b>(d) (3 points)</b> Add a cavity loss equivalent to 6,000 event-factor units and determine whether this example remains above threshold.</p>"
+  },
+  {
+   "id": "FRQ-09",
+   "page": 16,
+   "title": "Planck occupation from detailed balance",
+   "prompt": "<p>Matter levels separated by ℏ<i>ω</i> are in equilibrium at temperature <i>T</i>, with <i>N<sub>e</sub>/N<sub>g</sub>=e<sup>−x</sup></i> and <i>x=</i>ℏ<i>ω/(k<sub>B</sub>T)</i>.</p><p><b>(a) (3 points)</b> Explain why upward events scale as <i>N<sub>g</sub>n̄</i> and downward events as <i>N<sub>e</sub>(n̄+1)</i>.</p><p><b>(b) (3 points)</b> Solve the detailed-balance equation for <i>n̄</i> step by step.</p><p><b>(c) (3 points)</b> Evaluate <i>n̄</i> for <i>x=ln3</i>, and verify the same result from normalized geometric occupation probabilities.</p><p><b>(d) (3 points)</b> Remove the spontaneous one hypothetically and show why the resulting balance cannot determine the observed finite Planck occupation.</p>"
+  },
+  {
+   "id": "FRQ-10",
+   "page": 16,
+   "title": "Counting photon modes",
+   "prompt": "<p>Electromagnetic waves occupy a periodic cube of volume <i>V=L<sup>3</sup></i>. Count modes with wave-vector magnitude between <i>k</i> and <i>k+dk</i>.</p><p><b>(a) (3 points)</b> Show that one allowed travelling-wave state occupies volume <i>(2π)<sup>3</sup>/V</i> in <i>k</i>-space.</p><p><b>(b) (3 points)</b> Count the states in a spherical shell, include two transverse polarizations, and simplify <i>dN/V</i>.</p><p><b>(c) (3 points)</b> Use <i>ω=ck</i> to derive <i>g(ω)=ω<sup>2</sup>/(π<sup>2</sup>c<sup>3</sup>)</i> and check its dimensions.</p><p><b>(d) (3 points)</b> Explain how standing-wave boundary conditions produce the same continuum result and what changes in a small cavity.</p>"
+  },
+  {
+   "id": "FRQ-11",
+   "page": 17,
+   "title": "Planck spectrum and its limits",
+   "prompt": "<p>Use <i>u(ω)=</i>ℏ<i>ω<sup>3</sup>/[π<sup>2</sup>c<sup>3</sup>(e<sup>x</sup>-1)]</i>, where <i>x=</i>ℏ<i>ω/(k<sub>B</sub>T)</i>.</p><p><b>(a) (3 points)</b> Identify the mode-density, photon-energy, and mean-occupation factors in this expression.</p><p><b>(b) (3 points)</b> Derive the Rayleigh-Jeans limit through the first nonzero term in the exponential expansion.</p><p><b>(c) (3 points)</b> Derive the Wien limit and compare both approximations at <i>x=0.05</i> and <i>x=8</i>.</p><p><b>(d) (3 points)</b> Explain the ultraviolet catastrophe and state exactly which quantum factor repairs it.</p>"
+  },
+  {
+   "id": "FRQ-12",
+   "page": 17,
+   "title": "Frequency-to-wavelength conversion",
+   "prompt": "<p>A spectral energy density is known per angular-frequency interval as <i>u<sub>ω</sub>(ω)</i>. Use <i>ω=2π c/λ</i>.</p><p><b>(a) (3 points)</b> Derive the Jacobian magnitude relating <i>dω</i> and <i>dλ</i>.</p><p><b>(b) (3 points)</b> Construct <i>u<sub>λ</sub>(λ)</i> from <i>u<sub>ω</sub></i> and simplify the wavelength-form Planck spectrum.</p><p><b>(c) (3 points)</b> Explain mathematically why the peaks of <i>u<sub>ω</sub></i> and <i>u<sub>λ</sub></i> are not reciprocal coordinates.</p><p><b>(d) (3 points)</b> A detector has equal-width bins in wavelength. Explain why plotting its counts directly against frequency without rebinning distorts the density.</p>"
+  },
+  {
+   "id": "FRQ-13",
+   "page": 17,
+   "title": "Stefan-Boltzmann scaling",
+   "prompt": "<p>Integrate the Planck energy density over all angular frequencies without evaluating the dimensionless integral numerically.</p><p><b>(a) (3 points)</b> Make the substitution <i>x=</i>ℏ<i>ω/(k<sub>B</sub>T)</i> and transform <i>dω</i>.</p><p><b>(b) (3 points)</b> Factor every dimensional constant and all temperature dependence out of the integral.</p><p><b>(c) (3 points)</b> Derive the <i>T<sup>4</sup></i> energy-density scaling and relate isotropic cavity energy density to outward surface flux.</p><p><b>(d) (3 points)</b> Explain how a frequency-dependent emissivity can spoil a simple <i>T<sup>4</sup></i> fit over a restricted measurement band.</p>"
+  },
+  {
+   "id": "FRQ-14",
+   "page": 17,
+   "title": "Helium degeneracy and interactions",
+   "prompt": "<p>A helium-4 sample at fixed density is cooled from <i>T<sub>1</sub>=4.0 K</i> to <i>T<sub>2</sub>=1.0 K</i>. At <i>T<sub>1</sub></i>, <i>nλ<sub>th</sub><sup>3</sup>=0.30</i>.</p><p><b>(a) (3 points)</b> Derive the temperature scaling of the thermal wavelength and degeneracy parameter.</p><p><b>(b) (3 points)</b> Calculate the parameter at <i>T<sub>2</sub></i> and interpret whether exchange is likely important.</p><p><b>(c) (3 points)</b> Explain why this calculation does not predict the exact lambda transition or a unit condensate fraction.</p><p><b>(d) (3 points)</b> Name two measurable consequences that require the interacting excitation spectrum rather than ideal-gas occupation alone.</p>"
+  },
+  {
+   "id": "FRQ-15",
+   "page": 18,
+   "title": "Quantized circulation",
+   "prompt": "<p>A helium-4 superfluid order parameter is <i>Ψ=|Ψ|e<sup>iφ</sup></i>, with velocity <b><i>v</i></b> <i>=(</i>ℏ<i>/m)</i> ∇ <i>φ</i>. A loop encloses one vortex.</p><p><b>(a) (3 points)</b> Use single-valuedness to derive the allowed phase change around the loop.</p><p><b>(b) (3 points)</b> Derive the circulation quantum and evaluate the speed at radius <i>r</i> for winding number one.</p><p><b>(c) (3 points)</b> For <i>r=1.0 mm</i>, use the helium-4 atomic mass <i>m<sub>4</sub>=6.6465×10<sup>−27</sup> kg</i> to evaluate <i>h/(2π m<sub>4</sub>r)</i>, and state how the speed scales with radius.</p><p><b>(d) (3 points)</b> Explain how vortex nucleation supplies a dissipation channel above a critical flow condition.</p>"
+  },
+  {
+   "id": "FRQ-16",
+   "page": 18,
+   "title": "Helium isotope statistics",
+   "prompt": "<p>Compare neutral helium-3 and helium-4 atoms at low energy, including their constituent parity and routes to superfluidity.</p><p><b>(a) (3 points)</b> Count constituent fermions and classify each atom.</p><p><b>(b) (3 points)</b> Explain why macroscopic occupation is directly permitted for helium-4 but not for unpaired helium-3 atoms.</p><p><b>(c) (3 points)</b> Describe the pairing step in helium-3 and compare its transition energy scale qualitatively with helium-4.</p><p><b>(d) (3 points)</b> Design an isotope-comparison observation that distinguishes statistics from nearly similar interatomic forces.</p>"
+  },
+  {
+   "id": "FRQ-17",
+   "page": 18,
+   "title": "Hydrogen, helium, and lithium shells",
+   "prompt": "<p>Use a simple independent-orbital picture with electron spin to compare the ground configurations and first ionization trends of hydrogen, helium, and lithium.</p><p><b>(a) (3 points)</b> List the occupied spin-orbitals for one, two, and three electrons, enforcing exclusion.</p><p><b>(b) (3 points)</b> Explain why two electrons may share the lowest spatial orbital but the third may not.</p><p><b>(c) (3 points)</b> Relate orbital promotion and screening to lithium's relatively weakly bound outer electron.</p><p><b>(d) (3 points)</b> Identify the next closed-shell atom after helium as neon and give its configuration. Then state the orbital begun by sodium and one limitation of the independent-orbital picture.</p>"
+  },
+  {
+   "id": "FRQ-18",
+   "page": 18,
+   "title": "Singlet, triplet, and bonding symmetry",
+   "prompt": "<p>Two electrons occupy spatial orbitals <i>a</i> and <i>b</i>. Construct total states with definite exchange symmetry and relate them to helium level splitting and a two-electron bond.</p><p><b>(a) (3 points)</b> Write the normalized spin singlet and one triplet state and state their exchange signs.</p><p><b>(b) (3 points)</b> Construct the required symmetric and antisymmetric spatial combinations of <i>a</i> and <i>b</i>.</p><p><b>(c) (3 points)</b> Pair spin and spatial factors to make the total state antisymmetric, and explain the resulting exchange-energy difference.</p><p><b>(d) (3 points)</b> Take <i>a=b</i> for one bonding orbital. Determine which spin sector survives and connect it to covalent bonding.</p>"
+  },
+  {
+   "id": "FRQ-19",
+   "page": 19,
+   "title": "Exchange, ferromagnetism, and nuclei",
+   "prompt": "<p>Compare two electrons in neighboring solid-state orbitals and two low-energy nucleons. Focus on what antisymmetry fixes and what the interaction Hamiltonian must still decide.</p><p><b>(a) (3 points)</b> Explain how parallel versus antiparallel electron spin constrains spatial symmetry and interaction expectation values.</p><p><b>(b) (3 points)</b> State why this can favor ferromagnetic alignment in some materials but not universally.</p><p><b>(c) (3 points)</b> For a symmetric low-angular-momentum spatial state of two identical nucleons, determine the required symmetry of the remaining spin-isospin factor.</p><p><b>(d) (3 points)</b> Explain why deuteron binding versus the absence of an analogous simple diproton bound state requires both symmetry and force details.</p>"
+  },
+  {
+   "id": "FRQ-20",
+   "page": 19,
+   "title": "Fermi momentum and degeneracy pressure",
+   "prompt": "<p>A zero-temperature, nonrelativistic, spin-one-half ideal Fermi gas has number density <i>n</i>. Use one state per phase-space cell and two spin states.</p><p><b>(a) (3 points)</b> Count occupied momentum states inside a Fermi sphere and derive the scaling <i>p<sub>F</sub> ∝</i> ℏ <i>n<sup>1/3</sup></i>.</p><p><b>(b) (3 points)</b> Use nonrelativistic kinetic energy to derive the density scaling of Fermi energy and energy density.</p><p><b>(c) (3 points)</b> Obtain the pressure scaling and explain why it persists at zero temperature without a repulsive pair potential.</p><p><b>(d) (3 points)</b> Replace the energy by the ultrarelativistic form <i>E≈ pc</i> and derive the changed pressure scaling.</p>"
+  }
+ ]
+});

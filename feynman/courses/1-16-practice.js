@@ -1,0 +1,674 @@
+Feynman.add('1-16', 'practice', {
+ "questions": [
+  {
+   "id": "MCQ-01",
+   "page": 4,
+   "prompt": "<p>Which statement best captures the role of relativity in physical explanation?</p>",
+   "choices": [
+    "Every observer must assign the same energy to a particle.",
+    "Only quantities measured in the laboratory frame are physically meaningful.",
+    "Laws and invariant relations are frame-independent even when components differ.",
+    "Coordinate-dependent quantities should never appear in a theory."
+   ]
+  },
+  {
+   "id": "MCQ-02",
+   "page": 4,
+   "prompt": "<p>An astronomer sees a distant flash today. Which distinction is essential?</p>",
+   "choices": [
+    "The observation event today is not the same as the distant emission event.",
+    "The flash must also have been emitted today in every frame.",
+    "Light travel time is a property only of accelerated observers.",
+    "A telescope directly measures the distant source's present coordinate time."
+   ]
+  },
+  {
+   "id": "MCQ-03",
+   "page": 4,
+   "prompt": "<p>Earth and a star are <i>8.00 ly</i> apart in the Earth frame. A traveler goes to the star at <i>0.80c</i>, turns around instantly, and returns at the same speed. How much proper time elapses for the traveler?</p>",
+   "choices": [
+    "<i>6.00 yr</i>",
+    "<i>12.0 yr</i>",
+    "<i>16.0 yr</i>",
+    "<i>20.0 yr</i>"
+   ]
+  },
+  {
+   "id": "MCQ-04",
+   "page": 4,
+   "prompt": "<p>What removes the apparent symmetry in the idealized twin scenario?</p>",
+   "choices": [
+    "The traveler changes inertial frames at turnaround while Earth remains in one inertial frame.",
+    "Earth clocks cease to be physical during the outbound leg.",
+    "Light travels faster toward the returning traveler.",
+    "Time dilation applies only to the traveler and never to Earth."
+   ]
+  },
+  {
+   "id": "MCQ-05",
+   "page": 5,
+   "prompt": "<p>For the <i>8.00 ly</i>, <i>0.80c</i> twin trip, what is the jump in the Earth time assigned as simultaneous when the traveler switches from the outbound to inbound comoving frame?</p>",
+   "choices": [
+    "<i>12.8 yr</i>",
+    "<i>6.40 yr</i>",
+    "<i>3.60 yr</i>",
+    "<i>16.4 yr</i>"
+   ]
+  },
+  {
+   "id": "MCQ-06",
+   "page": 5,
+   "prompt": "<p>At <i>β=0.80</i>, what relativistic Doppler frequency factor applies to light received from a receding Earth?</p>",
+   "choices": [
+    "<i>1/3</i>",
+    "<i>3/5</i>",
+    "<i>5/3</i>",
+    "<i>3</i>"
+   ]
+  },
+  {
+   "id": "MCQ-07",
+   "page": 5,
+   "prompt": "<p>A clock follows two inertial segments lasting <i>5.00 h</i> at <i>0.60c</i> and <i>4.00 h</i> at <i>0.80c</i>, as measured in one laboratory frame. What proper time does it accumulate, neglecting the turn?</p>",
+   "choices": [
+    "<i>9.00 h</i>",
+    "<i>7.80 h</i>",
+    "<i>5.00 h</i>",
+    "<i>6.40 h</i>"
+   ]
+  },
+  {
+   "id": "MCQ-08",
+   "page": 5,
+   "prompt": "<p>Two travelers leave Earth together, follow mirror-image routes at identical speed histories, and reunite. Neglecting gravity, how do their elapsed proper times compare?</p>",
+   "choices": [
+    "They are equal.",
+    "The traveler moving initially to the right is younger.",
+    "The traveler whose turnaround is farther away is necessarily older.",
+    "Their ages cannot be compared at reunion."
+   ]
+  },
+  {
+   "id": "MCQ-09",
+   "page": 5,
+   "prompt": "<p>Frame <i>S'</i> moves at <i>+0.60c</i> relative to <i>S</i>. A particle moves at <i>+0.80c</i> in <i>S</i>. What is its velocity in <i>S'</i>?</p>",
+   "choices": [
+    "<i>0.20c</i>",
+    "<i>0.385c</i>",
+    "<i>0.50c</i>",
+    "<i>0.946c</i>"
+   ]
+  },
+  {
+   "id": "MCQ-10",
+   "page": 6,
+   "prompt": "<p>If a light ray has <i>u<sub>x</sub>=c</i> in <i>S</i>, the relativistic velocity transformation gives</p>",
+   "choices": [
+    "<i>u'<sub>x</sub>=c-v</i>.",
+    "<i>u'<sub>x</sub>=c</i>.",
+    "<i>u'<sub>x</sub>=c/γ</i>.",
+    "<i>u'<sub>x</sub>=γ c</i>."
+   ]
+  },
+  {
+   "id": "MCQ-11",
+   "page": 6,
+   "prompt": "<p>For a boost at speed <i>v</i> along <i>x</i>, which transverse-velocity transformation is correct?</p>",
+   "choices": [
+    "<i>u'<sub>y</sub>=u<sub>y</sub>/[γ<sub>v</sub>(1-u<sub>x</sub>v/c<sup>2</sup>)]</i>",
+    "<i>u'<sub>y</sub>=u<sub>y</sub>-v</i>",
+    "<i>u'<sub>y</sub>=γ<sub>v</sub>u<sub>y</sub>(1-u<sub>x</sub>v/c<sup>2</sup>)</i>",
+    "<i>u'<sub>y</sub>=u<sub>y</sub>/(1-u<sub>y</sub>v/c<sup>2</sup>)</i>"
+   ]
+  },
+  {
+   "id": "MCQ-12",
+   "page": 6,
+   "prompt": "<p>A probe moves at <i>u'<sub>y</sub>=0.60c</i> with <i>u'<sub>x</sub>=0</i> in a spacecraft frame. The spacecraft moves at <i>0.80c</i> along <i>+x</i> relative to Earth. Which Earth-frame velocity components are correct?</p>",
+   "choices": [
+    "<i>u<sub>x</sub>=0, u<sub>y</sub>=0.60c</i>",
+    "<i>u<sub>x</sub>=0.80c, u<sub>y</sub>=0.60c</i>",
+    "<i>u<sub>x</sub>=0.48c, u<sub>y</sub>=0.36c</i>",
+    "<i>u<sub>x</sub>=0.80c, u<sub>y</sub>=0.36c</i>"
+   ]
+  },
+  {
+   "id": "MCQ-13",
+   "page": 6,
+   "prompt": "<p>A light ray is transverse, <i>u<sub>x</sub>=0, u<sub>y</sub>=c</i>, in <i>S</i>. In <i>S'</i>, which relation holds for a boost <i>+v</i> along <i>x</i>?</p>",
+   "choices": [
+    "<i>u'<sub>x</sub>=0, u'<sub>y</sub>=c</i>",
+    "<i>u'<sub>x</sub>=-v, u'<sub>y</sub>=c/γ<sub>v</sub></i>, with total speed <i>c</i>",
+    "<i>u'<sub>x</sub>=v, u'<sub>y</sub>=c</i>, with total speed greater than <i>c</i>",
+    "<i>u'<sub>x</sub>=-v/γ<sub>v</sub>, u'<sub>y</sub>=c</i>"
+   ]
+  },
+  {
+   "id": "MCQ-14",
+   "page": 6,
+   "prompt": "<p>Rapidity <i>η</i> is defined by <i>β=tanhη</i>. Why is it useful for collinear boosts?</p>",
+   "choices": [
+    "It equals kinetic energy divided by rest energy.",
+    "It is invariant for all observers.",
+    "Successive collinear boosts add their rapidities.",
+    "It replaces the need to specify a direction."
+   ]
+  },
+  {
+   "id": "MCQ-15",
+   "page": 7,
+   "prompt": "<p>The magnitude of proper velocity is <i>w=γ u</i>. Which statement is true?</p>",
+   "choices": [
+    "<i>w</i> can never exceed <i>c</i>.",
+    "<i>w</i> can exceed <i>c</i> although coordinate speed <i>u</i> cannot.",
+    "<i>w</i> is the speed measured by any inertial observer.",
+    "<i>w=c/γ</i> for every massive particle."
+   ]
+  },
+  {
+   "id": "MCQ-16",
+   "page": 7,
+   "prompt": "<p>What is the modern relativistic momentum of a particle of invariant mass <i>m</i> and coordinate velocity <b><i>u</i></b>?</p>",
+   "choices": [
+    "<b><i>p</i></b><i>=γ<sub>u</sub>m</i><b><i>u</i></b>",
+    "<b><i>p</i></b><i>=m</i><b><i>u</i></b><i>/γ<sub>u</sub></i>",
+    "<b><i>p</i></b><i>=γ<sub>u</sub>mc<sup>2</sup></i>",
+    "<b><i>p</i></b><i>=m</i><b><i>u</i></b> at every speed"
+   ]
+  },
+  {
+   "id": "MCQ-17",
+   "page": 7,
+   "prompt": "<p>Which expression is the leading low-speed limit of relativistic momentum?</p>",
+   "choices": [
+    "<b><i>p</i></b><i>≈ m</i><b><i>u</i></b>",
+    "<b><i>p</i></b><i>≈ mc<sup>2</sup></i>",
+    "<b><i>p</i></b><i>≈ (1)/(2)m u<sup>2</sup></i>",
+    "<b><i>p</i></b><i>≈ m</i><b><i>u</i></b><i>/(1-u<sup>2</sup>/c<sup>2</sup>)</i>"
+   ]
+  },
+  {
+   "id": "MCQ-18",
+   "page": 7,
+   "prompt": "<p>In the historical transverse-collision argument, two equal particles approach symmetrically while the experiment is viewed from a boosted frame. What requirement motivates a velocity-dependent factor in momentum?</p>",
+   "choices": [
+    "The collision must occur at different events in different frames.",
+    "The transverse coordinates must Lorentz-contract.",
+    "Momentum conservation must remain valid after transforming the velocities.",
+    "The particles' invariant masses must change during the boost."
+   ]
+  },
+  {
+   "id": "MCQ-19",
+   "page": 7,
+   "prompt": "<p>The historical \"relativistic mass\" of a particle is <i>m<sub>rel</sub>=γ m</i>. What modern quantity is exactly <i>m<sub>rel</sub>c<sup>2</sup></i>?</p>",
+   "choices": [
+    "Kinetic energy",
+    "Total energy",
+    "Invariant rest energy",
+    "Momentum magnitude times <i>c</i> for every particle"
+   ]
+  },
+  {
+   "id": "MCQ-20",
+   "page": 8,
+   "prompt": "<p>Two particles, each of invariant mass <i>m</i>, move at equal and opposite speed <i>u</i> and stick. What is the invariant mass <i>M</i> of the composite if no energy escapes?</p>",
+   "choices": [
+    "<i>2m/γ<sub>u</sub></i>",
+    "<i>2m</i>",
+    "<i>2γ<sub>u</sub>m</i>",
+    "<i>γ<sub>u</sub>m</i>"
+   ]
+  },
+  {
+   "id": "MCQ-21",
+   "page": 8,
+   "prompt": "<p>Why need <b><i>F</i></b><i>=d</i><b><i>p</i></b><i>/dt</i> not be parallel to acceleration at relativistic speed?</p>",
+   "choices": [
+    "Momentum has no direction.",
+    "Mass becomes a tensor.",
+    "The velocity dependence of <i>γ</i> affects longitudinal and transverse changes differently.",
+    "Newton's third law forbids parallel vectors."
+   ]
+  },
+  {
+   "id": "MCQ-22",
+   "page": 8,
+   "prompt": "<p>Starting with <i>dE=</i><b><i>v</i></b><i>· d</i><b><i>p</i></b> and <b><i>p</i></b><i>=γ m</i><b><i>v</i></b>, what total energy results when <i>E(0)=mc<sup>2</sup></i>?</p>",
+   "choices": [
+    "<i>E=(1)/(2)mv<sup>2</sup></i>",
+    "<i>E=γ mc<sup>2</sup></i>",
+    "<i>E=γ mv<sup>2</sup></i>",
+    "<i>E=pc</i> for every massive particle"
+   ]
+  },
+  {
+   "id": "MCQ-23",
+   "page": 8,
+   "prompt": "<p>Which expression gives relativistic kinetic energy?</p>",
+   "choices": [
+    "<i>K=(γ-1)mc<sup>2</sup></i>",
+    "<i>K=γ mc<sup>2</sup></i>",
+    "<i>K=pc</i>",
+    "<i>K=mc<sup>2</sup>/γ</i>"
+   ]
+  },
+  {
+   "id": "MCQ-24",
+   "page": 8,
+   "prompt": "<p>What is the first correction beyond <i>(1)/(2)mv<sup>2</sup></i> in the low-speed expansion of kinetic energy?</p>",
+   "choices": [
+    "<i>(1)/(2)mv<sup>4</sup>/c<sup>2</sup></i>",
+    "<i>(3)/(8)mv<sup>4</sup>/c<sup>2</sup></i>",
+    "<i>mv<sup>3</sup>/c</i>",
+    "<i>-(1)/(8)mv<sup>4</sup>/c<sup>2</sup></i>"
+   ]
+  },
+  {
+   "id": "MCQ-25",
+   "page": 9,
+   "prompt": "<p>Which energy-momentum relation is correct for a particle of invariant mass <i>m</i>?</p>",
+   "choices": [
+    "<i>E<sup>2</sup>=p<sup>2</sup>c<sup>2</sup>-m<sup>2</sup>c<sup>4</sup></i>",
+    "<i>E=pc+mc<sup>2</sup></i>",
+    "<i>E<sup>2</sup>=p<sup>2</sup>c<sup>4</sup>+m<sup>2</sup>c<sup>2</sup></i>",
+    "<i>E<sup>2</sup>=p<sup>2</sup>c<sup>2</sup>+m<sup>2</sup>c<sup>4</sup></i>"
+   ]
+  },
+  {
+   "id": "MCQ-26",
+   "page": 9,
+   "prompt": "<p>A particle has total energy <i>E=5.00 GeV</i> and momentum magnitude <i>p=4.00 GeV/c</i>. What is its speed?</p>",
+   "choices": [
+    "<i>0.60c</i>",
+    "<i>0.75c</i>",
+    "<i>0.80c</i>",
+    "<i>1.25c</i>"
+   ]
+  },
+  {
+   "id": "MCQ-27",
+   "page": 9,
+   "prompt": "<p>For a photon in vacuum, which relation follows from zero invariant mass?</p>",
+   "choices": [
+    "<i>E=pc</i>",
+    "<i>E=mc<sup>2</sup></i> with nonzero <i>m</i>",
+    "<i>p=0</i>",
+    "<i>E=p/c</i>"
+   ]
+  },
+  {
+   "id": "MCQ-28",
+   "page": 9,
+   "prompt": "<p>Under a boost <i>+v</i> along <i>x</i>, how does a particle's energy transform?</p>",
+   "choices": [
+    "<i>E'=E-vp<sub>x</sub></i>",
+    "<i>E'=γ<sub>v</sub>(E+vp<sub>x</sub>)</i>",
+    "<i>E'=γ<sub>v</sub>(E-vp<sub>x</sub>)</i>",
+    "<i>E'=E/γ<sub>v</sub></i>"
+   ]
+  },
+  {
+   "id": "MCQ-29",
+   "page": 9,
+   "prompt": "<p>For a system with total energy <i>E</i> and total momentum <i>P<sub>x</sub></i>, what boost speed along <i>x</i> reaches its center-of-momentum frame, when such a frame exists?</p>",
+   "choices": [
+    "<i>V=cE/P<sub>x</sub></i>",
+    "<i>V=P<sub>x</sub>/E</i>",
+    "<i>V=c<sup>2</sup>P<sub>x</sub>/E</i>",
+    "<i>V=E/(cP<sub>x</sub>)</i>"
+   ]
+  },
+  {
+   "id": "MCQ-30",
+   "page": 10,
+   "prompt": "<p>Which formula gives the invariant mass <i>M</i> of a closed system?</p>",
+   "choices": [
+    "<i>Mc<sup>2</sup>=Σ<sub>i</sub> m<sub>i</sub>c<sup>2</sup></i>",
+    "<i>M=Σ<sub>i</sub>γ<sub>i</sub>m<sub>i</sub></i>",
+    "<i>M<sup>2</sup>c<sup>2</sup>=E<sup>2</sup>-P<sup>2</sup></i>",
+    "<i>M<sup>2</sup>c<sup>4</sup>=E<sub>tot</sub><sup>2</sup>-|</i><b><i>P</i></b><i><sub>tot</sub>|<sup>2</sup>c<sup>2</sup></i>"
+   ]
+  },
+  {
+   "id": "MCQ-31",
+   "page": 10,
+   "prompt": "<p>Why are equal-energy head-on colliders efficient for creating new particles?</p>",
+   "choices": [
+    "Each beam's momentum increases the laboratory rest energy.",
+    "Opposite momenta cancel, so nearly all beam energy is center-of-momentum energy.",
+    "Their invariant mass is simply the sum of constituent invariant masses.",
+    "Relativistic kinetic energy is not conserved."
+   ]
+  },
+  {
+   "id": "MCQ-32",
+   "page": 10,
+   "prompt": "<p>A high-energy particle of total energy <i>E<sub>b</sub></i> strikes an identical target particle of mass <i>m</i> at rest. Which invariant is correct?</p>",
+   "choices": [
+    "<i>s=E<sub>b</sub><sup>2</sup>/c<sup>4</sup></i>",
+    "<i>s=(E<sub>b</sub>+mc<sup>2</sup>)<sup>2</sup>/c<sup>4</sup></i>",
+    "<i>s=2mE<sub>b</sub>/c<sup>2</sup></i> with no rest-mass terms",
+    "<i>s=2m<sup>2</sup>+2mE<sub>b</sub>/c<sup>2</sup></i>, where <i>s</i> has units of mass squared"
+   ]
+  },
+  {
+   "id": "MCQ-33",
+   "page": 10,
+   "prompt": "<p>For <i>p+parrow p+p+π<sup>0</sup></i> with one proton initially at rest, the threshold beam kinetic energy is closest to</p>",
+   "choices": [
+    "<i>280 MeV</i>",
+    "<i>135 MeV</i>",
+    "<i>73 MeV</i>",
+    "<i>1.22 GeV</i>"
+   ]
+  },
+  {
+   "id": "MCQ-34",
+   "page": 10,
+   "prompt": "<p>Why can a single photon not create an electron-positron pair in otherwise empty space?</p>",
+   "choices": [
+    "A photon has no energy.",
+    "Electric charge would not be conserved.",
+    "Electron invariant mass depends on frame.",
+    "One initial null four-momentum cannot equal the timelike total four-momentum of two massive particles."
+   ]
+  },
+  {
+   "id": "MCQ-35",
+   "page": 11,
+   "prompt": "<p>Two detected particles have total energy <i>E<sub>tot</sub></i> and total momentum <b><i>P</i></b><i><sub>tot</sub></i>. Which observable reconstructs a possible parent resonance mass?</p>",
+   "choices": [
+    "<i>E<sub>tot</sub>/c<sup>2</sup></i> in every frame",
+    "<i>√(E<sub>tot</sub><sup>2</sup>-|</i><b><i>P</i></b><i><sub>tot</sub>|<sup>2</sup>c<sup>2</sup>)/c<sup>2</sup></i>",
+    "<i>|</i><b><i>P</i></b><i><sub>tot</sub>|/c</i>",
+    "The arithmetic mean of the daughter masses"
+   ]
+  },
+  {
+   "id": "MCQ-36",
+   "page": 11,
+   "prompt": "<p>Which statement correctly distinguishes conservation from invariance?</p>",
+   "choices": [
+    "A conserved quantity must have the same value in every frame.",
+    "An invariant quantity must remain constant during every interaction.",
+    "Four-momentum is conserved across an isolated interaction, while its components transform between frames.",
+    "Energy is invariant but not conserved."
+   ]
+  },
+  {
+   "id": "MCQ-37",
+   "page": 11,
+   "prompt": "<p>A charged particle moves in a static magnetic field. Why does the magnetic force alone do no work?</p>",
+   "choices": [
+    "Relativistic particles have no kinetic energy.",
+    "Magnetic fields vanish in the particle frame.",
+    "<b><i>F</i></b><i>=q</i><b><i>v</i></b><i>×</i><b><i>B</i></b> is perpendicular to <b><i>v</i></b>, so <i>dE/dt=</i><b><i>F</i></b><i>·</i><b><i>v</i></b><i>=0</i>.",
+    "Momentum remains a constant vector."
+   ]
+  },
+  {
+   "id": "MCQ-38",
+   "page": 11,
+   "prompt": "<p>A sealed box is heated while remaining at rest as a whole. What happens to its invariant mass?</p>",
+   "choices": [
+    "It decreases because thermal velocities cancel.",
+    "It stays fixed because the number of particles is fixed.",
+    "It increases by <i>Δ E<sub>internal</sub>/c<sup>2</sup></i>.",
+    "It becomes frame-dependent."
+   ]
+  },
+  {
+   "id": "MCQ-39",
+   "page": 11,
+   "prompt": "<p>Why is a composite system's invariant mass generally not the sum of constituent invariant masses?</p>",
+   "choices": [
+    "Invariant mass is not additive under any conditions.",
+    "Constituents cease to have mass inside a system.",
+    "Only kinetic energy matters, never binding energy.",
+    "Internal kinetic, field, and binding energies contribute to the system four-momentum."
+   ]
+  },
+  {
+   "id": "MCQ-40",
+   "page": 12,
+   "prompt": "<p>A parent of mass <i>M</i> at rest decays into daughters of masses <i>m<sub>1</sub></i> and <i>m<sub>2</sub></i>. What constraint follows in the parent rest frame?</p>",
+   "choices": [
+    "The daughters have equal and opposite momenta.",
+    "The daughters must have equal energies.",
+    "Each daughter is at rest.",
+    "The total daughter kinetic energy must vanish."
+   ]
+  },
+  {
+   "id": "MCQ-41",
+   "page": 12,
+   "prompt": "<p>Two photons of energies <i>E<sub>1</sub></i> and <i>E<sub>2</sub></i> meet at angle <i>θ</i>. What is their combined invariant mass?</p>",
+   "choices": [
+    "<i>M<sup>2</sup>c<sup>4</sup>=E<sub>1</sub>E<sub>2</sub>(1-cosθ)</i>",
+    "<i>M<sup>2</sup>c<sup>4</sup>=2E<sub>1</sub>E<sub>2</sub>(1-cosθ)</i>",
+    "<i>M<sup>2</sup>c<sup>4</sup>=(E<sub>1</sub>+E<sub>2</sub>)<sup>2</sup></i> for every angle",
+    "<i>M=0</i> because each photon is massless"
+   ]
+  },
+  {
+   "id": "MCQ-42",
+   "page": 12,
+   "prompt": "<p>Which detector measurement set is sufficient in principle to test four-momentum conservation in a collision?</p>",
+   "choices": [
+    "Energies and three-momenta of all incoming and outgoing products, including inferred missing components",
+    "Only the rest masses of visible particles",
+    "Only the largest outgoing kinetic energy",
+    "The collision location and clock time without momentum data"
+   ]
+  },
+  {
+   "id": "MCQ-43",
+   "page": 12,
+   "prompt": "<p>In particle-physics units with <i>c=1</i>, which pairing is dimensionally conventional?</p>",
+   "choices": [
+    "Momentum in joules and energy in seconds",
+    "Mass in meters and momentum in kilograms",
+    "Energy in electronvolts and momentum in newtons",
+    "Mass, energy, and momentum quoted in corresponding powers of electronvolts, with suppressed <i>c</i> factors"
+   ]
+  },
+  {
+   "id": "MCQ-44",
+   "page": 12,
+   "prompt": "<p>Which wording best follows modern particle-physics convention?</p>",
+   "choices": [
+    "A particle's mass rises with speed, and its total energy remains fixed.",
+    "Rest mass and relativistic mass are two independent intrinsic properties.",
+    "Mass means <i>E/c<sup>2</sup></i> in every sentence.",
+    "Invariant mass <i>m</i> is fixed; energy <i>E=γ mc<sup>2</sup></i> and momentum <b><i>p</i></b><i>=γ m</i><b><i>v</i></b> depend on frame."
+   ]
+  },
+  {
+   "id": "MCQ-45",
+   "page": 13,
+   "prompt": "<p>For a force parallel to a particle's velocity, which relation holds in one inertial frame?</p>",
+   "choices": [
+    "<i>F<sub>∥</sub>=ma<sub>∥</sub></i>",
+    "<i>F<sub>∥</sub>=γ ma<sub>∥</sub></i>",
+    "<i>F<sub>∥</sub>=γ<sup>2</sup>ma<sub>∥</sub></i>",
+    "<i>F<sub>∥</sub>=γ<sup>3</sup>ma<sub>∥</sub></i>"
+   ]
+  },
+  {
+   "id": "MCQ-46",
+   "page": 13,
+   "prompt": "<p>Which statement correctly marks the domain of the Chapter 16 twin analysis?</p>",
+   "choices": [
+    "Special relativity cannot treat accelerated worldlines at all.",
+    "Flat-spacetime proper time handles accelerated paths, while gravity or curved spacetime requires general relativity.",
+    "Any turnaround automatically creates spacetime curvature.",
+    "A gravitational potential is required for all time dilation."
+   ]
+  },
+  {
+   "id": "MCQ-47",
+   "page": 13,
+   "prompt": "<p>For an isolated reaction, the <i>Q</i>-value in the center-of-momentum frame is most directly related to</p>",
+   "choices": [
+    "the laboratory coordinate time of collision.",
+    "the difference between initial and final total rest-energy requirements.",
+    "the velocity of the chosen observer.",
+    "the sum of momenta without their directions."
+   ]
+  },
+  {
+   "id": "MCQ-48",
+   "page": 13,
+   "prompt": "<p>Which collision can convert kinetic energy into increased composite invariant mass?</p>",
+   "choices": [
+    "A perfectly elastic collision with unchanged internal states only",
+    "Uniform motion of a single free particle",
+    "A coordinate transformation of an unchanged event",
+    "A perfectly inelastic collision in which particles stick and retain internal energy"
+   ]
+  },
+  {
+   "id": "MCQ-49",
+   "page": 13,
+   "prompt": "<p>When checking relativistic conservation for charged matter, why may fields need to be included?</p>",
+   "choices": [
+    "Fields are coordinate conventions with no energy.",
+    "Particle invariant masses already contain all macroscopic field energy.",
+    "Momentum conservation fails for electromagnetism.",
+    "Electromagnetic fields carry energy and momentum, so particles alone may not form a closed system."
+   ]
+  },
+  {
+   "id": "MCQ-50",
+   "page": 14,
+   "prompt": "<p>Which workflow is most reliable for a relativistic reaction problem?</p>",
+   "choices": [
+    "Add speeds, calculate a velocity-dependent mass, and ignore recoil.",
+    "Conserve kinetic energy in every collision and then transform time.",
+    "Define the system and frame, add four-momenta, use invariant norms, and check limits and units.",
+    "Transform each invariant mass before adding it to the energy."
+   ]
+  },
+  {
+   "id": "FRQ-01",
+   "page": 15,
+   "title": "Relativity, observations, and invariants",
+   "prompt": "<p>Two inertial observers describe one particle and a distant astronomical flash.</p><p><b>(a) [3 points]</b> Explain which features of a physical law should be observer-independent and which measured components may differ.</p><p><b>(b) [3 points]</b> Distinguish the flash's emission event, its reception event, and an event judged simultaneous with reception at the source.</p><p><b>(c) [3 points]</b> Give one example each of a Lorentz scalar, a four-vector, and a frame-dependent component from this chapter.</p><p><b>(d) [3 points]</b> Critique the claim \"relativity says every description is equally true,\" replacing it with a precise operational statement.</p>"
+  },
+  {
+   "id": "FRQ-02",
+   "page": 15,
+   "title": "A complete twin trip",
+   "prompt": "<p>A traveler moves from Earth to a star <i>8.00 ly</i> away in the Earth frame at <i>0.80c</i>, turns around over a negligibly short time, and returns at <i>0.80c</i>.</p><p><b>(a) [3 points]</b> Calculate the Earth-frame duration of each leg and the complete trip.</p><p><b>(b) [3 points]</b> Calculate the traveler's proper time on each leg and overall.</p><p><b>(c) [3 points]</b> Calculate the star distance in either coasting traveler frame and use it to reproduce the one-way traveler time.</p><p><b>(d) [3 points]</b> Explain precisely why the usual \"each sees the other slow\" symmetry does not predict equal ages at reunion.</p>"
+  },
+  {
+   "id": "FRQ-03",
+   "page": 15,
+   "title": "Twin signals and simultaneity",
+   "prompt": "<p>For the itinerary in FRQ-02, Earth emits one numbered light pulse per Earth year.</p><p><b>(a) [3 points]</b> Calculate the recession and approach Doppler factors.</p><p><b>(b) [3 points]</b> Use a light-cone equation to find the Earth emission time of the pulse received at turnaround.</p><p><b>(c) [3 points]</b> Show how the outbound and inbound reception intervals account for the full Earth pulse sequence.</p><p><b>(d) [3 points]</b> Calculate the traveler's simultaneity-assignment jump for Earth at turnaround and explain why no Earth clock physically jumps.</p>"
+  },
+  {
+   "id": "FRQ-04",
+   "page": 16,
+   "title": "Proper time for a variable path",
+   "prompt": "<p>In one inertial laboratory, a probe travels <i>3.00 h</i> at <i>0.60c</i>, <i>4.00 h</i> at <i>0.80c</i>, and then accelerates with speed <i>v(t)</i> for a coordinate duration <i>T</i>.</p><p><b>(a) [3 points]</b> Calculate the proper time on the first two segments.</p><p><b>(b) [3 points]</b> Write the exact proper-time integral for the accelerating segment.</p><p><b>(c) [3 points]</b> Explain why inserting the ordinary average of all speeds into one time-dilation formula is generally invalid.</p><p><b>(d) [3 points]</b> State how a numerical velocity record and its uncertainties could be used to estimate the total clock reading.</p>"
+  },
+  {
+   "id": "FRQ-05",
+   "page": 16,
+   "title": "Longitudinal velocity transformation",
+   "prompt": "<p>Frame <i>S'</i> moves at <i>+0.60c</i> relative to <i>S</i>. In <i>S'</i>, a probe moves at <i>+0.70c</i>.</p><p><b>(a) [3 points]</b> Derive the inverse longitudinal velocity transformation from the inverse Lorentz coordinate equations.</p><p><b>(b) [3 points]</b> Calculate the probe velocity in <i>S</i>.</p><p><b>(c) [3 points]</b> Reverse the calculation to recover <i>0.70c</i>.</p><p><b>(d) [3 points]</b> Compare with Galilean addition and explain how the relativistic denominator enforces the speed limit.</p>"
+  },
+  {
+   "id": "FRQ-06",
+   "page": 16,
+   "title": "Transverse launch and aberration",
+   "prompt": "<p>A spacecraft moves at <i>0.80c</i> along <i>+x</i> relative to Earth. It launches a massive probe at <i>0.60c</i> along <i>+y'</i> in its own frame.</p><p><b>(a) [3 points]</b> Find the probe's Earth-frame velocity components.</p><p><b>(b) [3 points]</b> Find the Earth-frame speed and direction.</p><p><b>(c) [3 points]</b> Repeat the component transformation for a light ray emitted along <i>+y'</i> and verify that Earth measures speed <i>c</i>.</p><p><b>(d) [3 points]</b> Explain why treating transverse velocity as unchanged would be inconsistent.</p>"
+  },
+  {
+   "id": "FRQ-07",
+   "page": 16,
+   "title": "Deriving velocity transformation",
+   "prompt": "<p>The differential Lorentz transformation for a boost along <i>x</i> is supplied.</p><p><b>(a) [3 points]</b> Derive <i>u'<sub>x</sub>=(u<sub>x</sub>-v)/(1-u<sub>x</sub>v/c<sup>2</sup>)</i>.</p><p><b>(b) [3 points]</b> Derive <i>u'<sub>y</sub>=u<sub>y</sub>/[γ<sub>v</sub>(1-u<sub>x</sub>v/c<sup>2</sup>)]</i>.</p><p><b>(c) [3 points]</b> Show that a particle with speed below <i>c</i> transforms to another speed below <i>c</i>.</p><p><b>(d) [3 points]</b> Introduce rapidity for collinear motion and demonstrate why successive rapidities add.</p>"
+  },
+  {
+   "id": "FRQ-08",
+   "page": 17,
+   "title": "Historical transverse-collision reasoning",
+   "prompt": "<p>Two identical particles approach symmetrically in a center-of-momentum frame and collide elastically. A second observer views the apparatus after a boost parallel to <i>x</i>.</p><p><b>(a) [3 points]</b> Explain why Newtonian <b><i>p</i></b><i>=m</i><b><i>u</i></b> combined with transformed velocities does not preserve the required momentum balance at high speed.</p><p><b>(b) [3 points]</b> Sketch the small-deflection transverse-momentum comparison that motivates a common velocity-dependent factor.</p><p><b>(c) [3 points]</b> State the resulting historical \"relativistic mass\" and modern momentum formulas.</p><p><b>(d) [3 points]</b> Explain why invariant-mass and four-vector language is now preferred, while acknowledging what the historical argument established.</p>"
+  },
+  {
+   "id": "FRQ-09",
+   "page": 17,
+   "title": "Inelastic collision and composite mass",
+   "prompt": "<p>Two particles of invariant mass <i>1.00 kg</i> move at <i>±0.60c</i> in their center-of-momentum frame and stick, with no radiation escaping.</p><p><b>(a) [3 points]</b> Calculate each initial energy and the total momentum.</p><p><b>(b) [3 points]</b> Calculate the composite invariant mass.</p><p><b>(c) [3 points]</b> View the final composite from a frame in which it moves at <i>0.80c</i>; calculate its energy and momentum.</p><p><b>(d) [3 points]</b> Translate the result into historical relativistic-mass language and explain why the invariant mass has not changed under the boost.</p>"
+  },
+  {
+   "id": "FRQ-10",
+   "page": 17,
+   "title": "Momentum, force, and acceleration",
+   "prompt": "<p>A particle of invariant mass <i>m</i> moves along <i>x</i>.</p><p><b>(a) [3 points]</b> Starting from <i>p<sub>x</sub>=γ mv</i>, derive <i>F<sub>x</sub>=γ<sup>3</sup>ma<sub>x</sub></i>.</p><p><b>(b) [3 points]</b> State the corresponding relation for acceleration transverse to the velocity.</p><p><b>(c) [3 points]</b> Explain why a finite constant parallel force cannot accelerate a massive particle through <i>c</i>.</p><p><b>(d) [3 points]</b> Describe a magnetic-force case in which momentum direction changes but total energy does not, including the relevant power equation.</p>"
+  },
+  {
+   "id": "FRQ-11",
+   "page": 17,
+   "title": "Deriving relativistic energy",
+   "prompt": "<p>Use <b><i>p</i></b><i>=γ m</i><b><i>v</i></b> and the work relation <i>dE=</i><b><i>v</i></b><i>· d</i><b><i>p</i></b>.</p><p><b>(a) [3 points]</b> Derive <i>dE=mc<sup>2</sup> dγ</i>.</p><p><b>(b) [3 points]</b> Integrate and fix the constant to obtain total and kinetic energy.</p><p><b>(c) [3 points]</b> Expand kinetic energy through order <i>v<sup>4</sup>/c<sup>2</sup></i>.</p><p><b>(d) [3 points]</b> Calculate the kinetic energy of a <i>1.00 kg</i> object at <i>0.0100c</i>, compare with the Newtonian value, and interpret the difference.</p>"
+  },
+  {
+   "id": "FRQ-12",
+   "page": 18,
+   "title": "Energy, momentum, and speed",
+   "prompt": "<p>A particle has total energy <i>10.0 GeV</i> and momentum <i>8.00 GeV/c</i>.</p><p><b>(a) [3 points]</b> Calculate its invariant rest energy and invariant mass in <i>GeV/c<sup>2</sup></i>.</p><p><b>(b) [3 points]</b> Calculate <i>γ</i>, <i>β</i>, and kinetic energy.</p><p><b>(c) [3 points]</b> Verify <i>β=pc/E</i> from the definitions.</p><p><b>(d) [3 points]</b> Describe the massless limit and explain why a massive particle cannot satisfy <i>E=pc</i> exactly.</p>"
+  },
+  {
+   "id": "FRQ-13",
+   "page": 18,
+   "title": "Transforming four-momentum",
+   "prompt": "<p>In <i>S</i>, a particle has <i>E=5.00 GeV</i> and <i>p<sub>x</sub>=4.00 GeV/c</i>. Frame <i>S'</i> moves at <i>+0.60c</i>.</p><p><b>(a) [3 points]</b> Derive the energy and longitudinal-momentum transformation from four-vector form.</p><p><b>(b) [3 points]</b> Calculate <i>E'</i> and <i>p'<sub>x</sub></i>.</p><p><b>(c) [3 points]</b> Verify the invariant rest energy in both frames.</p><p><b>(d) [3 points]</b> Find the boost that takes the particle to rest and reconcile it with the particle speed found from <i>pc/E</i>.</p>"
+  },
+  {
+   "id": "FRQ-14",
+   "page": 18,
+   "title": "Fixed target versus collider",
+   "prompt": "<p>Compare a <i>7.00 TeV</i> proton striking a stationary proton with two <i>7.00 TeV</i> protons colliding head-on. Treat the quoted values as total energies.</p><p><b>(a) [3 points]</b> Derive <i>s</i> for the fixed-target case.</p><p><b>(b) [3 points]</b> Calculate the fixed-target center-of-momentum energy.</p><p><b>(c) [3 points]</b> Calculate the collider center-of-momentum energy.</p><p><b>(d) [3 points]</b> Quantify the advantage and explain where the fixed-target energy goes.</p>"
+  },
+  {
+   "id": "FRQ-15",
+   "page": 18,
+   "title": "Pion-production threshold",
+   "prompt": "<p>Consider <i>p+parrow p+p+π<sup>0</sup></i> with one initial proton at rest.</p><p><b>(a) [3 points]</b> State the threshold condition in the center-of-momentum frame.</p><p><b>(b) [3 points]</b> Use invariant <i>s</i> to derive the threshold beam total energy.</p><p><b>(c) [3 points]</b> Calculate the threshold beam kinetic energy.</p><p><b>(d) [3 points]</b> Explain why simply supplying <i>135.0 MeV</i> of kinetic energy is insufficient and identify a likely experimental uncertainty.</p>"
+  },
+  {
+   "id": "FRQ-16",
+   "page": 19,
+   "title": "Pair production and recoil",
+   "prompt": "<p>A photon is proposed to create <i>e<sup>−</sup>+e<sup>+</sup></i>.</p><p><b>(a) [3 points]</b> Prove with four-momentum norms that the process cannot occur for one photon in empty space.</p><p><b>(b) [3 points]</b> Explain how a nearby nucleus permits the reaction.</p><p><b>(c) [3 points]</b> State the approximate minimum photon energy for a very heavy recoil nucleus and why it is slightly above <i>2m<sub>e</sub>c<sup>2</sup></i> for finite nuclear mass.</p><p><b>(d) [3 points]</b> Explain why two photons can create the pair and derive their system invariant mass for collision angle <i>θ</i>.</p>"
+  },
+  {
+   "id": "FRQ-17",
+   "page": 19,
+   "title": "Two-body decay",
+   "prompt": "<p>A parent particle of mass <i>5.00 GeV/c<sup>2</sup></i> at rest decays into daughters of masses <i>3.00 GeV/c<sup>2</sup></i> and <i>1.00 GeV/c<sup>2</sup></i>.</p><p><b>(a) [3 points]</b> Use conservation to show that daughter momenta are equal in magnitude and opposite in direction.</p><p><b>(b) [3 points]</b> Derive or apply the two-body momentum formula and calculate the momentum magnitude.</p><p><b>(c) [3 points]</b> Calculate both daughter energies and verify energy conservation.</p><p><b>(d) [3 points]</b> State the condition for the decay to be kinematically allowed and explain how detector resolution would affect a reconstructed mass peak.</p>"
+  },
+  {
+   "id": "FRQ-18",
+   "page": 19,
+   "title": "Reconstructing a resonance",
+   "prompt": "<p>Two detected particles have <i>E<sub>1</sub>=4.00 GeV</i>, <b><i>p</i></b><i><sub>1</sub>=(3.00,0,0) GeV/c</i>, <i>E<sub>2</sub>=3.00 GeV</i>, and <b><i>p</i></b><i><sub>2</sub>=(-1.00,2.00,0) GeV/c</i>.</p><p><b>(a) [3 points]</b> Calculate the total energy and three-momentum.</p><p><b>(b) [3 points]</b> Calculate the pair invariant mass.</p><p><b>(c) [3 points]</b> Find the velocity of the pair center-of-momentum frame.</p><p><b>(d) [3 points]</b> Explain how missing products, calibration bias, and repeated events affect a resonance interpretation.</p>"
+  },
+  {
+   "id": "FRQ-19",
+   "page": 19,
+   "title": "Energy stored in a system",
+   "prompt": "<p>A sealed box initially has invariant mass <i>100.000 kg</i>. It absorbs <i>5.00 MJ</i> while remaining at rest and loses no radiation.</p><p><b>(a) [3 points]</b> Calculate the mass increase.</p><p><b>(b) [3 points]</b> Explain microscopically why random internal momenta do not cancel their energy contribution.</p><p><b>(c) [3 points]</b> Contrast heating with negative binding energy and state how each changes system mass.</p><p><b>(d) [3 points]</b> Define a system boundary that makes four-momentum conservation explicit during the energy transfer, including fields or radiation as needed.</p>"
+  },
+  {
+   "id": "FRQ-20",
+   "page": 20,
+   "title": "Relativistic-reaction synthesis",
+   "prompt": "<p>A proposed calculation for an inelastic collision says, \"Add the incoming speeds, multiply each rest mass by <i>γ</i>, conserve those relativistic masses, and ignore outgoing recoil.\"</p><p><b>(a) [3 points]</b> Identify and correct three conceptual flaws.</p><p><b>(b) [3 points]</b> Give a covariant workflow based on incoming and outgoing four-momenta.</p><p><b>(c) [3 points]</b> List four independent checks on the algebra or physics of a final result.</p><p><b>(d) [3 points]</b> Explain how to translate a historically stated velocity-dependent-mass result into modern invariant-mass terminology without changing its empirical prediction.</p>"
+  }
+ ]
+});

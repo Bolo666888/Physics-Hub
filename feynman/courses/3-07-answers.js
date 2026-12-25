@@ -1,0 +1,602 @@
+Feynman.add('3-07', 'answers', {
+ "MCQ-01": {
+  "answer": "D",
+  "page": 3,
+  "why": "<p>The one-component Schrödinger equation integrates to a unit-modulus dynamical phase.</p>",
+  "other": {
+   "A": "<p>Unitary evolution preserves norm.</p>",
+   "B": "<p>The amplitude changes even when probabilities are stationary.</p>",
+   "C": "<p>A closed eigenstate does not randomly change energy.</p>"
+  }
+ },
+ "MCQ-02": {
+  "answer": "B",
+  "page": 3,
+  "why": "<p>Only a common phase evolves, so absolute squares and expectation values are fixed.</p>",
+  "other": {
+   "A": "<p>The amplitude phase does change.</p>",
+   "C": "<p>Definite energy often implies delocalization rather than known position.</p>",
+   "D": "<p>Any eigenvalue can define a stationary state.</p>"
+  }
+ },
+ "MCQ-03": {
+  "answer": "B",
+  "page": 3,
+  "why": "<p>Different dynamical phase rates create a time-dependent relative phase.</p>",
+  "other": {
+   "A": "<p>One phase is global.</p>",
+   "C": "<p>A common shift cancels from energy differences.</p>",
+   "D": "<p>Beats are interference and require amplitudes.</p>"
+  }
+ },
+ "MCQ-04": {
+  "answer": "D",
+  "page": 4,
+  "why": "<p>The added phase is common to every component and cancels from observables.</p>",
+  "other": {
+   "A": "<p>Energy differences are unchanged.</p>",
+   "B": "<p>A unit phase does not decay probability.</p>",
+   "C": "<p>A constant energy origin does not set momentum.</p>"
+  }
+ },
+ "MCQ-05": {
+  "answer": "D",
+  "page": 4,
+  "why": "<p>A decaying subsystem is not closed and cannot retain a single infinitely sharp atomic energy forever.</p>",
+  "other": {
+   "A": "<p>Excited energies are nonzero.</p>",
+   "B": "<p>Decay still has quantum phases.</p>",
+   "C": "<p>The total atom-plus-field energy is conserved.</p>"
+  }
+ },
+ "MCQ-06": {
+  "answer": "B",
+  "page": 4,
+  "why": "<p>Spatial and temporal phase coefficients are momentum and energy with the required scalar units.</p>",
+  "other": {
+   "A": "<p>The form has no correct quantum phase relation.</p>",
+   "C": "<p>A real cosine alone does not carry the stated traveling complex phase.</p>",
+   "D": "<p>Energy and momentum multiply the wrong coordinates.</p>"
+  }
+ },
+ "MCQ-07": {
+  "answer": "C",
+  "page": 5,
+  "why": "<p>Wave number is <i>p/</i>ℏ, so wavelength is <i>2π</i>ℏ<i>/p=h/p</i>.</p>",
+  "other": {
+   "A": "<p>This has inverse-length units.</p>",
+   "B": "<p>The product has wrong dimensions.</p>",
+   "D": "<p>The photon relation is not the general massive-particle expression.</p>"
+  }
+ },
+ "MCQ-08": {
+  "answer": "D",
+  "page": 5,
+  "why": "<p>The envelope velocity is <i>dE/dp</i>, which equals <i>p/M</i>.</p>",
+  "other": {
+   "A": "<p>Energy divided by momentum is phase velocity here.</p>",
+   "B": "<p>The expression belongs to a different scale.</p>",
+   "C": "<p>Massive nonrelativistic packets move below <i>c</i>.</p>"
+  }
+ },
+ "MCQ-09": {
+  "answer": "C",
+  "page": 6,
+  "why": "<p>Definite momentum gives a delocalized constant-magnitude amplitude.</p>",
+  "other": {
+   "A": "<p>The plane wave has definite energy under free dispersion.</p>",
+   "B": "<p>Momentum can be nonzero.</p>",
+   "D": "<p>Its phase is generally complex.</p>"
+  }
+ },
+ "MCQ-10": {
+  "answer": "A",
+  "page": 6,
+  "why": "<p>Nearby spectral components interfere to produce a slowly varying packet envelope.</p>",
+  "other": {
+   "B": "<p>Phase velocity can differ.</p>",
+   "C": "<p>Quantum theory predicts detection statistics rather than adding a hidden trajectory.</p>",
+   "D": "<p>A global phase has no spatial envelope.</p>"
+  }
+ },
+ "MCQ-11": {
+  "answer": "A",
+  "page": 6,
+  "why": "<p>Force depends on the gradient, and a common energy offset supplies only global phase.</p>",
+  "other": {
+   "B": "<p>A nonzero constant has zero gradient.</p>",
+   "C": "<p>All levels shift together.</p>",
+   "D": "<p>The phase has unit modulus.</p>"
+  }
+ },
+ "MCQ-12": {
+  "answer": "D",
+  "page": 7,
+  "why": "<p>Time-translation invariance fixes one stationary frequency, while kinetic energy adjusts with <i>V</i>.</p>",
+  "other": {
+   "A": "<p>Momentum changes when <i>E-V</i> changes.</p>",
+   "B": "<p>Wavelength follows momentum.</p>",
+   "C": "<p>Potential and kinetic contributions trade.</p>"
+  }
+ },
+ "MCQ-13": {
+  "answer": "B",
+  "page": 7,
+  "why": "<p>From <i>p<sup>2</sup>=2M(E-V)</i>, negative <i>E-V</i> gives <i>p=i</i>ℏ<i>κ</i>.</p>",
+  "other": {
+   "A": "<p>The square is negative, not large positive.</p>",
+   "C": "<p>The potential changes the dispersion.</p>",
+   "D": "<p>The total energy remains fixed.</p>"
+  }
+ },
+ "MCQ-14": {
+  "answer": "A",
+  "page": 7,
+  "why": "<p>Solving the stationary Schrödinger equation gives an inverse length from mass times energy under the square root divided by ℏ.</p>",
+  "other": {
+   "B": "<p>This is the penetration length, not its inverse.</p>",
+   "C": "<p>The dimensions and sign are wrong.</p>",
+   "D": "<p>A decay constant must have inverse-length units.</p>"
+  }
+ },
+ "MCQ-15": {
+  "answer": "D",
+  "page": 8,
+  "why": "<p>The spatial wave number becomes imaginary while the temporal phase still carries energy <i>E</i>.</p>",
+  "other": {
+   "A": "<p>Borrowing language is not the stationary derivation.</p>",
+   "B": "<p>Energy can remain well defined.</p>",
+   "C": "<p>The barrier remains present.</p>"
+  }
+ },
+ "MCQ-16": {
+  "answer": "A",
+  "page": 8,
+  "why": "<p>The exact force is the expectation value of the potential gradient.</p>",
+  "other": {
+   "B": "<p>Moving the gradient outside the average needs a narrow-packet approximation.</p>",
+   "C": "<p>Nonconstant potentials change mean momentum.</p>",
+   "D": "<p>Potential energy does not have force units.</p>"
+  }
+ },
+ "MCQ-17": {
+  "answer": "D",
+  "page": 8,
+  "why": "<p>A broad or split packet's average need not correspond to any localized branch.</p>",
+  "other": {
+   "A": "<p>All states are normalized but not classical.</p>",
+   "B": "<p>Broadness undermines one-position approximation.</p>",
+   "C": "<p>Sharp structure enhances quantum diffraction.</p>"
+  }
+ },
+ "MCQ-18": {
+  "answer": "A",
+  "page": 9,
+  "why": "<p>Their gradients are at most linear, so averaging commutes with evaluating the gradient at the mean.</p>",
+  "other": {
+   "B": "<p>Jagged potentials generate higher-moment sensitivity.</p>",
+   "C": "<p>The theorem has exact useful cases.</p>",
+   "D": "<p>Gain is outside the closed Hermitian model.</p>"
+  }
+ },
+ "MCQ-19": {
+  "answer": "D",
+  "page": 9,
+  "why": "<p>The two eigenvalues of <i>σ<sub>z</sub></i> are <i>+1</i> and <i>-1</i>, giving opposite energies.</p>",
+  "other": {
+   "A": "<p>Equal energies would produce no relative phase.</p>",
+   "B": "<p>A field splits the levels.</p>",
+   "C": "<p>The coupling is linear in weak field.</p>"
+  }
+ },
+ "MCQ-20": {
+  "answer": "C",
+  "page": 10,
+  "why": "<p>The Hamiltonian is diagonal in this basis.</p>",
+  "other": {
+   "A": "<p>Off-diagonal coupling would be needed for population transfer.</p>",
+   "B": "<p>Unitarity preserves total norm.</p>",
+   "D": "<p>Relative phase remains coherent.</p>"
+  }
+ },
+ "MCQ-21": {
+  "answer": "B",
+  "page": 10,
+  "why": "<p>The return amplitude is the sum of two opposite phases and equals a cosine; probability is its square.</p>",
+  "other": {
+   "A": "<p>A cosine can be negative and is an amplitude.</p>",
+   "C": "<p>Closed uniform evolution is oscillatory, not decay.</p>",
+   "D": "<p>Relative phase changes the transverse direction.</p>"
+  }
+ },
+ "MCQ-22": {
+  "answer": "D",
+  "page": 10,
+  "why": "<p>The Bloch azimuth is the relative phase between components, whose energy separation is <i>2μ B</i>.</p>",
+  "other": {
+   "A": "<p>This is one component's phase rate, not the relative rate.</p>",
+   "B": "<p>The units are time, not inverse time.</p>",
+   "C": "<p>The weak magnetic energy is linear in field.</p>"
+  }
+ },
+ "MCQ-23": {
+  "answer": "A",
+  "page": 11,
+  "why": "<p>The signed relative phase rate reverses with <i>B</i>, while its absolute magnitude is unchanged.</p>",
+  "other": {
+   "B": "<p>Only zero field stops it.</p>",
+   "C": "<p>Populations remain normalized.</p>",
+   "D": "<p>Measured probabilities are real.</p>"
+  }
+ },
+ "MCQ-24": {
+  "answer": "C",
+  "page": 11,
+  "why": "<p>Intrinsic spin is a quantum degree of freedom; the Bloch vector summarizes outcomes rather than a material surface.</p>",
+  "other": {
+   "A": "<p>Spin is angular momentum.</p>",
+   "B": "<p>Magnetic coupling drives its phases.</p>",
+   "D": "<p>Transverse probabilities vary.</p>"
+  }
+ },
+ "MCQ-25": {
+  "answer": "A",
+  "page": 11,
+  "why": "<p>The limit is an approximation derived within quantum evolution.</p>",
+  "other": {
+   "B": "<p>The underlying theory remains quantum.</p>",
+   "C": "<p>Coherence may survive unless physically suppressed.</p>",
+   "D": "<p>Uncertainty does not become false.</p>"
+  }
+ },
+ "MCQ-26": {
+  "answer": "B",
+  "page": 12,
+  "why": "<p>The common phase cancels between bra and ket.</p>",
+  "other": {
+   "A": "<p>A common eigenstate phase cancels from the expectation.</p>",
+   "C": "<p>Unit-modulus phase does not cause decay.</p>",
+   "D": "<p>Stationarity does not require zero energy.</p>"
+  }
+ },
+ "MCQ-27": {
+  "answer": "D",
+  "page": 12,
+  "why": "<p>Stationary refers to probability behavior, not necessarily zero momentum.</p>",
+  "other": {
+   "A": "<p>A momentum-energy plane wave can be stationary in its density.</p>",
+   "B": "<p>Zero energy is not required.</p>",
+   "C": "<p>Stationarity is an evolution property, not a measurement instant.</p>"
+  }
+ },
+ "MCQ-28": {
+  "answer": "B",
+  "page": 13,
+  "why": "<p>Relative phase accumulates at the energy difference divided by ℏ.</p>",
+  "other": {
+   "A": "<p>Beats use a difference, not a sum.</p>",
+   "C": "<p>This has wrong dimensions for angular frequency.</p>",
+   "D": "<p>Different coherent phase rates generally produce a beat.</p>"
+  }
+ },
+ "MCQ-29": {
+  "answer": "C",
+  "page": 13,
+  "why": "<p>A state-selective energy offset is not global: it preserves both magnitudes but changes the phase compared with the unshifted component.</p>",
+  "other": {
+   "A": "<p>A state-selective shift changes a relative phase.</p>",
+   "B": "<p>Unitary phase evolution preserves each component magnitude.</p>",
+   "D": "<p>A coherent Hamiltonian shift does not itself dephase.</p>"
+  }
+ },
+ "MCQ-30": {
+  "answer": "D",
+  "page": 13,
+  "why": "<p>Lifetime and energy resolution are inversely related.</p>",
+  "other": {
+   "A": "<p>Shorter time means poorer energy resolution.</p>",
+   "B": "<p>Lifetime and linewidth are linked.</p>",
+   "C": "<p>Broadening is not the same as shifting the line to zero.</p>"
+  }
+ },
+ "MCQ-31": {
+  "answer": "A",
+  "page": 14,
+  "why": "<p>The exponential is an eigenfunction of both generators.</p>",
+  "other": {
+   "B": "<p>The assignments are reversed.</p>",
+   "C": "<p>The translation generators do not both equal position.</p>",
+   "D": "<p>The plane wave is an eigenfunction of both energy and momentum generators.</p>"
+  }
+ },
+ "MCQ-32": {
+  "answer": "B",
+  "page": 14,
+  "why": "<p>The relation is inverse.</p>",
+  "other": {
+   "A": "<p>The relation is inverse.</p>",
+   "C": "<p>A momentum change changes wave number.</p>",
+   "D": "<p>Real momentum remains real merely because its magnitude grows.</p>"
+  }
+ },
+ "MCQ-33": {
+  "answer": "B",
+  "page": 14,
+  "why": "<p>The derivative is odd in <i>p</i>.</p>",
+  "other": {
+   "A": "<p>For <i>p<sup>2</sup>/(2M)</i>, velocity is odd in momentum.</p>",
+   "C": "<p>The nonrelativistic model does not force speed <i>c</i>.</p>",
+   "D": "<p>Reversing momentum does not alter mass.</p>"
+  }
+ },
+ "MCQ-34": {
+  "answer": "C",
+  "page": 15,
+  "why": "<p>Interference creates an envelope concentrated in space.</p>",
+  "other": {
+   "A": "<p>One exact momentum is delocalized.</p>",
+   "B": "<p>Localization is coherent interference, not an energy average.</p>",
+   "D": "<p>Global phase carries no position information.</p>"
+  }
+ },
+ "MCQ-35": {
+  "answer": "A",
+  "page": 15,
+  "why": "<p>Different spectral parts then do not share one envelope speed.</p>",
+  "other": {
+   "B": "<p>A narrow distribution is where one group speed works best.</p>",
+   "C": "<p>Stationarity is not the stated breakdown mechanism.</p>",
+   "D": "<p>Bandwidth and dispersion, not mass alone, decide.</p>"
+  }
+ },
+ "MCQ-36": {
+  "answer": "B",
+  "page": 16,
+  "why": "<p>Then the phase is relative rather than global.</p>",
+  "other": {
+   "A": "<p>A path-limited constant phase is relative and observable.</p>",
+   "C": "<p>Force needs spatial gradient.</p>",
+   "D": "<p>A unitary phase shifter preserves norm.</p>"
+  }
+ },
+ "MCQ-37": {
+  "answer": "C",
+  "page": 16,
+  "why": "<p>Fixed total energy leaves more kinetic energy.</p>",
+  "other": {
+   "A": "<p>Lower potential leaves more kinetic energy.</p>",
+   "B": "<p>Energy conservation requires momentum adjustment.</p>",
+   "D": "<p>Imaginary momentum occurs only when <i>E&lt;V</i>.</p>"
+  }
+ },
+ "MCQ-38": {
+  "answer": "D",
+  "page": 16,
+  "why": "<p>Substituting an imaginary wave number converts <i>e<sup>ikx</sup></i> into growing or decaying exponentials; boundary conditions select the physical branch.</p>",
+  "other": {
+   "A": "<p>Negative kinetic term gives evanescence, not faster oscillation.</p>",
+   "B": "<p>The stationary equation imposes spatial variation.</p>",
+   "C": "<p>Boundary conditions do not create a delta solution.</p>"
+  }
+ },
+ "MCQ-39": {
+  "answer": "B",
+  "page": 17,
+  "why": "<p>The penetration length is <i>1/κ</i>.</p>",
+  "other": {
+   "A": "<p>Penetration length is <i>1/κ</i>.</p>",
+   "C": "<p>It depends on <i>V-E</i>.</p>",
+   "D": "<p>A physical decay length is positive.</p>"
+  }
+ },
+ "MCQ-40": {
+  "answer": "C",
+  "page": 17,
+  "why": "<p>The amplitude need not vanish at the first boundary.</p>",
+  "other": {
+   "A": "<p>The stationary energy remains conserved.</p>",
+   "B": "<p>The barrier is still present.</p>",
+   "D": "<p>No classical forbidden path is inserted.</p>"
+  }
+ },
+ "MCQ-41": {
+  "answer": "A",
+  "page": 17,
+  "why": "<p>Then the gradient is nearly constant over the packet.</p>",
+  "other": {
+   "B": "<p>Moving the gradient outside the average needs localization.</p>",
+   "C": "<p>Broadness worsens the approximation.</p>",
+   "D": "<p>Smoothness, not discontinuity, is required.</p>"
+  }
+ },
+ "MCQ-42": {
+  "answer": "C",
+  "page": 18,
+  "why": "<p>Environmental records reduce cross terms.</p>",
+  "other": {
+   "A": "<p>Decoherence and localization are distinct.</p>",
+   "B": "<p>The enlarged system remains unitary.</p>",
+   "D": "<p>A record suppresses rather than enhances cross terms.</p>"
+  }
+ },
+ "MCQ-43": {
+  "answer": "A",
+  "page": 18,
+  "why": "<p>Its gradient vanishes.</p>",
+  "other": {
+   "B": "<p>A constant has zero derivative.</p>",
+   "C": "<p>No divergence follows.</p>",
+   "D": "<p>A real scalar potential gives a real zero force.</p>"
+  }
+ },
+ "MCQ-44": {
+  "answer": "B",
+  "page": 18,
+  "why": "<p>Subtracting <i>-μ B</i> from <i>+μ B</i> gives the positive energy gap <i>2μ B</i>.</p>",
+  "other": {
+   "A": "<p>This is one level magnitude, not the gap.</p>",
+   "C": "<p>The levels are split.</p>",
+   "D": "<p>The magnetic energy is linear in weak field.</p>"
+  }
+ },
+ "MCQ-45": {
+  "answer": "C",
+  "page": 19,
+  "why": "<p>An <i>x</i>- or <i>y</i>-basis analyzer recombines the two <i>z</i> amplitudes, converting their relative phase into channel probabilities.</p>",
+  "other": {
+   "A": "<p>Field-axis populations do not reveal their relative phase.</p>",
+   "B": "<p>Norm carries no azimuthal information.</p>",
+   "D": "<p>An isolated global phase is not observable.</p>"
+  }
+ },
+ "MCQ-46": {
+  "answer": "C",
+  "page": 19,
+  "why": "<p>The cosine argument first reaches <i>π/2</i>.</p>",
+  "other": {
+   "A": "<p>That is the quarter-direction time, when the state points along <i>-y</i>.</p>",
+   "B": "<p>At this later time the <i>+x</i> probability has returned.</p>",
+   "D": "<p>The cosine-squared signal reaches zero.</p>"
+  }
+ },
+ "MCQ-47": {
+  "answer": "B",
+  "page": 19,
+  "why": "<p>The angular frequency is linear in <i>B</i>; this question concerns frequency, not the first zero time, which would be halved.</p>",
+  "other": {
+   "A": "<p>The rate is directly proportional to field.</p>",
+   "C": "<p>No square-law appears in the ideal splitting.</p>",
+   "D": "<p>The energy gap changes with field.</p>"
+  }
+ },
+ "MCQ-48": {
+  "answer": "C",
+  "page": 20,
+  "why": "<p>Cosine squared is even in <i>B</i>, though other phase-sensitive directional observables track the reversed sense.</p>",
+  "other": {
+   "A": "<p>Cosine squared is even rather than complementary.</p>",
+   "B": "<p>Probabilities remain real.</p>",
+   "D": "<p>Reversal changes sense but not the ongoing oscillation.</p>"
+  }
+ },
+ "MCQ-49": {
+  "answer": "A",
+  "page": 20,
+  "why": "<p>A spin-sensitive analyzer converts phase evolution to frequencies.</p>",
+  "other": {
+   "B": "<p>Spin-insensitive totals contain no phase-to-direction conversion.</p>",
+   "C": "<p>Global phase cannot be read alone.</p>",
+   "D": "<p>A spin-sensitive preparation or analyzer is required.</p>"
+  }
+ },
+ "MCQ-50": {
+  "answer": "A",
+  "page": 21,
+  "why": "<p>One mean can no longer represent all outcomes.</p>",
+  "other": {
+   "B": "<p>Normalization alone does not guarantee a trajectory.</p>",
+   "C": "<p>Large mass helps but does not eliminate coherent branches by itself.</p>",
+   "D": "<p>This is a regime where a single classical path can remain accurate.</p>"
+  }
+ },
+ "FRQ-01": {
+  "page": 21,
+  "why": "<p><b>(a)</b> Identify <i>|E</i>⟩, its eigenvalue <i>E</i>, a time-independent observable, and the closed-system assumption. The equality <i>E=Mc<sup>2</sup>=</i>ℏ<i>ω</i> describes the internal rest-energy phase; it does not localize the center of mass.</p><p><b>(b)</b> Solve <i>i</i>ℏ <i>d|ψ</i>⟩<i>/dt=E|ψ</i>⟩ to get <i>e<sup>−iEt/</sup></i><sup>ℏ</sup><i>|E</i>⟩. Separating variables gives <i>dC/C=-iE dt/</i>ℏ, and integration with <i>C(0)=1</i> fixes the exponential.</p><p><b>(c)</b> The norm and every time-independent expectation value remain constant because the phase cancels with its conjugate. For time-independent <i>O</i>, the factors <i>e<sup>+iEt/</sup></i><sup>ℏ</sup> and <i>e<sup>−iEt/</sup></i><sup>ℏ</sup> cancel in ⟨ <i>E|O|E</i>⟩, while <i>Δ p=0</i> makes the spatial plane-wave magnitude uniform.</p><p><b>(d)</b> Add a constant <i>A</i> to the Hamiltonian and show that only a global phase changes. The shifted evolution is <i>e<sup>−iAt/</sup></i><sup>ℏ</sup><i>e<sup>−iHt/</sup></i><sup>ℏ</sup>; only a difference of offsets between alternatives can enter an interference term.</p>",
+  "review": "<ul><li><b>Part (a), 3 points:</b> 1 point for the physical setup and assumptions of Exact stationary phase; 1 point for the requested definitions; 1 point for the explicit result: Identify <i>|E</i>⟩, its eigenvalue <i>E</i>, a time-independent observable,</li></ul><p>and the closed-system assumption. The equality <i>E=Mc<sup>2</sup>=</i>ℏ<i>ω</i> describes the internal rest-energy phase; it does not localize the center of mass.</p><ul><li><b>Part (b), 3 points:</b> 1 point for a correct starting equation; 1 point for intermediate algebra specific to Exact stationary phase; 1 point for the derived result: Solve <i>i</i>ℏ <i>d|ψ</i>⟩<i>/dt=E|ψ</i>⟩ to get <i>e<sup>−iEt/</sup></i><sup>ℏ</sup><i>|E</i>⟩. Separating variables gives <i>dC/C=-iE dt/</i>ℏ, and integration with <i>C(0)=1</i> fixes the exponential.</li><li><b>Part (c), 3 points:</b> 1 point for the requested calculation; 1 point for a units, normalization, or limiting check; 1 point for the interpretation: The norm and every time-independent expectation value remain constant because the phase cancels with its conjugate. For time-independent <i>O</i>, the factors <i>e<sup>+iEt/</sup></i><sup>ℏ</sup> and <i>e<sup>−iEt/</sup></i><sup>ℏ</sup> cancel in ⟨ <i>E|O|E</i>⟩, while <i>Δ p=0</i> makes the spatial plane-wave magnitude uniform.</li><li><b>Part (d), 3 points:</b> 1 point for implementing the changed condition; 1 point for the resulting prediction; 1 point for its limitation or diagnostic: Add a constant <i>A</i> to the Hamiltonian and show that only a global phase changes. The shifted evolution is <i>e<sup>−iAt/</sup></i><sup>ℏ</sup><i>e<sup>−iHt/</sup></i><sup>ℏ</sup>; only a difference of offsets between alternatives can enter an interference term.</li></ul><h4>Acceptable alternatives</h4><p>An energy-basis or direct differential-equation solution is acceptable if exact rest is distinguished from localization. An equivalent phase convention, basis, diagram, or normalized state earns full credit when it is declared and used consistently. A verbal derivation is acceptable only if every amplitude relation and observable implication is unambiguous.</p><h4>Common errors</h4><p>Do not infer localization from <i>p=0</i>, or treat a common dynamical phase as a changing probability. Other common errors are adding probabilities for coherent alternatives, squaring before summing amplitudes, omitting a complex conjugate, treating a global phase as measurable, and reporting a probability outside the interval from zero to one.</p>"
+ },
+ "FRQ-02": {
+  "page": 22,
+  "why": "<p><b>(a)</b> Orthonormality gives ⟨<i>ψ|ψ</i>⟩<i>=|a|<sup>2</sup>+|b|<sup>2</sup>=1</i>. A beat requires a stable relative phase between <i>a</i> and <i>b</i>, both coefficients nonzero, and <i>O<sub>12</sub>=</i>⟨ <i>E<sub>1</sub>|O|E<sub>2</sub></i>⟩<i>≠0</i>. If either coefficient or <i>O<sub>12</sub></i> vanishes, the off-diagonal product is zero even though the state remains normalized. Normalization and coherence are therefore separate requirements.</p><p><b>(b)</b> Evolve each component and compute the expectation cross term proportional to <i>a<sup>*</sup>b e<sup>−i(E</sup><sub>2</sub><sup>−E</sup><sub>1</sub><sup>)t/</sup></i><sup>ℏ</sup>. The two cross terms are complex conjugates, so their sum is <i>2Re[a<sup>*</sup>bO<sub>12</sub>e<sup>−i(E</sup><sub>2</sub><sup>−E</sup><sub>1</sub><sup>)t/</sup></i><sup>ℏ</sup><i>]</i> and the expectation remains real.</p><p><b>(c)</b> The signal oscillates at <i>|E<sub>2</sub>-E<sub>1</sub>|/</i>ℏ; adding one common energy offset changes no beat. Replacing each energy by <i>E<sub>j</sub>+A</i> leaves <i>E<sub>2</sub>-E<sub>1</sub></i> and therefore the beat frequency unchanged.</p><p><b>(d)</b> Average over a distribution of uncontrolled phases and predict the disappearance of the beat. Uniform phase averaging sets ⟨ <i>e<sup>iφ</sup></i>⟩<i>=0</i>, deleting the off-diagonal terms but not the diagonal populations.</p>",
+  "review": "<ul><li><b>Part (a), 3 points:</b> 1 point for the physical setup and assumptions of Two-energy quantum beat; 1 point for the requested definitions; 1 point for the explicit result: Orthonormality gives ⟨<i>ψ|ψ</i>⟩<i>=|a|<sup>2</sup>+|b|<sup>2</sup>=1</i>. A beat requires a</li></ul><p>stable relative phase between <i>a</i> and <i>b</i>, both coefficients nonzero, and <i>O<sub>12</sub>=</i>⟨ <i>E<sub>1</sub>|O|E<sub>2</sub></i>⟩<i>≠0</i>. If either coefficient or <i>O<sub>12</sub></i> vanishes, the off-diagonal product is zero even though the state remains normalized. Normalization and coherence are therefore separate requirements.</p><ul><li><b>Part (b), 3 points:</b> 1 point for a correct starting equation; 1 point for intermediate algebra specific to Two-energy quantum beat; 1 point for the derived result: Evolve each component and compute the expectation cross term proportional to <i>a<sup>*</sup>b e<sup>−i(E</sup><sub>2</sub><sup>−E</sup><sub>1</sub><sup>)t/</sup></i><sup>ℏ</sup>. The two cross terms are complex conjugates, so their sum is <i>2Re[a<sup>*</sup>bO<sub>12</sub>e<sup>−i(E</sup><sub>2</sub><sup>−E</sup><sub>1</sub><sup>)t/</sup></i><sup>ℏ</sup><i>]</i> and the expectation remains real.</li><li><b>Part (c), 3 points:</b> 1 point for the requested calculation; 1 point for a units, normalization, or limiting check; 1 point for the interpretation: The signal oscillates at <i>|E<sub>2</sub>-E<sub>1</sub>|/</i>ℏ; adding one common energy offset changes no beat. Replacing each energy by <i>E<sub>j</sub>+A</i> leaves <i>E<sub>2</sub>-E<sub>1</sub></i> and therefore the beat frequency unchanged.</li><li><b>Part (d), 3 points:</b> 1 point for implementing the changed condition; 1 point for the resulting prediction; 1 point for its limitation or diagnostic: Average over a distribution of uncontrolled phases and predict the disappearance of the beat. Uniform phase averaging sets ⟨ <i>e<sup>iφ</sup></i>⟩<i>=0</i>, deleting the off-diagonal terms but not the diagonal populations.</li></ul><h4>Acceptable alternatives</h4><p>A density-matrix derivation is acceptable if the off-diagonal coherence and Bohr frequency are explicit. An equivalent phase convention, basis, diagram, or normalized state earns full credit when it is declared and used consistently. A verbal derivation is acceptable only if every amplitude relation and observable implication is unambiguous.</p><h4>Common errors</h4><p>Do not omit the conjugate cross term or use the sum of energies as the beat frequency. Other common errors are adding probabilities for coherent alternatives, squaring before summing amplitudes, omitting a complex conjugate, treating a global phase as measurable, and reporting a probability outside the interval from zero to one.</p>"
+ },
+ "FRQ-03": {
+  "page": 23,
+  "why": "<p><b>(a)</b> Treat the atom alone as an open subsystem and the atom plus field as the larger energy-conserving system. Probability lost from the atomic excited subspace appears in correlated lower-atom and photon states of the closed larger system.</p><p><b>(b)</b> Model the excited amplitude approximately as <i>e<sup>−iE</sup><sub>0</sub><sup>t/</sup></i><sup>ℏ</sup><i>e<sup>−t/(2τ)</sup></i> and explain why it is not a pure stationary phase. The factor <i>1/2</i> in the amplitude decay is required because <i>|e<sup>−t/(2τ)</sup>|<sup>2</sup>=e<sup>−t/τ</sup></i>.</p><p><b>(c)</b> The survival probability decays as <i>e<sup>−t/τ</sup></i>, and the finite duration produces a frequency width of order <i>1/τ</i>. The transform contains a denominator proportional to <i>1/(2τ)-i(ω-ω<sub>0</sub>)</i>, so its squared magnitude is Lorentzian with width of order <i>1/τ</i>, or energy width of order ℏ<i>/τ</i>.</p><p><b>(d)</b> Take <i>τ→∞</i> and recover the ideal sharp stationary level. As <i>τ→∞</i> the line approaches a delta-like ideal level; collisions and ensemble variation can broaden it even when radiative lifetime is long.</p>",
+  "review": "<ul><li><b>Part (a), 3 points:</b> 1 point for the physical setup and assumptions of Finite lifetime and linewidth; 1 point for the requested definitions; 1 point for the explicit result: Treat the atom alone as an open subsystem and the atom plus field as the larger energy-conserving system. Probability lost from the atomic excited subspace appears in correlated lower-atom and photon states of the closed larger system.</li><li><b>Part (b), 3 points:</b> 1 point for a correct starting equation; 1 point for intermediate algebra specific to Finite lifetime and linewidth; 1 point for the derived result: Model the excited amplitude approximately as <i>e<sup>−iE</sup><sub>0</sub><sup>t/</sup></i><sup>ℏ</sup><i>e<sup>−t/(2τ)</sup></i> and explain why it is not a pure stationary phase. The factor <i>1/2</i> in the amplitude decay is required because <i>|e<sup>−t/(2τ)</sup>|<sup>2</sup>=e<sup>−t/τ</sup></i>.</li><li><b>Part (c), 3 points:</b> 1 point for the requested calculation; 1 point for a units, normalization, or limiting check; 1 point for the interpretation: The survival probability decays as <i>e<sup>−t/τ</sup></i>, and the finite duration produces a frequency width of order <i>1/τ</i>. The transform contains a denominator proportional to <i>1/(2τ)-i(ω-ω<sub>0</sub>)</i>, so its squared magnitude is Lorentzian with width of order <i>1/τ</i>, or energy width of order ℏ<i>/τ</i>.</li><li><b>Part (d), 3 points:</b> 1 point for implementing the changed condition; 1 point for the resulting prediction; 1 point for its limitation or diagnostic: Take <i>τ→∞</i> and recover the ideal sharp stationary level. As <i>τ→∞</i> the line approaches a delta-like ideal level; collisions and ensemble variation can broaden it even when radiative lifetime is long.</li></ul><h4>Acceptable alternatives</h4><p>A one-sided Fourier transform or pole-of-the-propagator argument is acceptable with a stated width convention. An equivalent phase convention, basis, diagram, or normalized state earns full credit when it is declared and used consistently. A verbal derivation is acceptable only if every amplitude relation and observable implication is unambiguous.</p><h4>Common errors</h4><p>Do not put <i>e<sup>−t/τ</sup></i> in the amplitude and then call <i>τ</i> the probability lifetime. Other common errors are adding probabilities for coherent alternatives, squaring before summing amplitudes, omitting a complex conjugate, treating a global phase as measurable, and reporting a probability outside the interval from zero to one.</p>"
+ },
+ "FRQ-04": {
+  "page": 24,
+  "why": "<p><b>(a)</b> Identify the common identity offset and the same preparation and measurement. Because <i>I</i> commutes with <i>H</i>, the exponential can be factored without approximation.</p><p><b>(b)</b> Show <i>U'(t)=e<sup>−iAt/</sup></i><sup>ℏ</sup><i>U(t)</i>, so every transition amplitude gains one common phase. Acting on any state gives <i>U'(t)|ψ</i>⟩<i>=e<sup>−iAt/</sup></i><sup>ℏ</sup><i>U(t)|ψ</i>⟩, a common phase for the entire closed alternative.</p><p><b>(c)</b> Absolute squares, expectation values, and energy differences agree in both descriptions. In <i>|</i>⟨ <i>f|U'|i</i>⟩<i>|<sup>2</sup></i> the new phase cancels, and every gap satisfies <i>(E<sub>m</sub>+A)-(E<sub>n</sub>+A)=E<sub>m</sub>-E<sub>n</sub></i>.</p><p><b>(d)</b> Apply different offsets to two interferometer arms and explain why the effect is no longer a removable global phase. If only one arm receives the offset, the arm ratio gains <i>e<sup>−iAT/</sup></i><sup>ℏ</sup>, so a recombiner converts the relative phase into shifted counts.</p>",
+  "review": "<ul><li><b>Part (a), 3 points:</b> 1 point for the physical setup and assumptions of Energy-origin invariance; 1 point for the requested definitions; 1 point for the explicit result: Identify the common identity offset and the same preparation and measurement. Because <i>I</i> commutes with <i>H</i>, the exponential can be factored without approximation.</li><li><b>Part (b), 3 points:</b> 1 point for a correct starting equation; 1 point for intermediate algebra specific to Energy-origin invariance; 1 point for the derived result: Show <i>U'(t)=e<sup>−iAt/</sup></i><sup>ℏ</sup><i>U(t)</i>, so every transition amplitude gains one common phase. Acting on any state gives <i>U'(t)|ψ</i>⟩<i>=e<sup>−iAt/</sup></i><sup>ℏ</sup><i>U(t)|ψ</i>⟩, a common phase for the entire closed alternative.</li><li><b>Part (c), 3 points:</b> 1 point for the requested calculation; 1 point for a units, normalization, or limiting check; 1 point for the interpretation: Absolute squares, expectation values, and energy differences agree in both descriptions. In <i>|</i>⟨ <i>f|U'|i</i>⟩<i>|<sup>2</sup></i> the new phase cancels, and every gap satisfies <i>(E<sub>m</sub>+A)-(E<sub>n</sub>+A)=E<sub>m</sub>-E<sub>n</sub></i>.</li><li><b>Part (d), 3 points:</b> 1 point for implementing the changed condition; 1 point for the resulting prediction; 1 point for its limitation or diagnostic: Apply different offsets to two interferometer arms and explain why the effect is no longer a removable global phase. If only one arm receives the offset, the arm ratio gains <i>e<sup>−iAT/</sup></i><sup>ℏ</sup>, so a recombiner converts the relative phase into shifted counts.</li></ul><h4>Acceptable alternatives</h4><p>Operator-factorization or path-amplitude reasoning is acceptable if universal and arm-dependent offsets are separated. An equivalent phase convention, basis, diagram, or normalized state earns full credit when it is declared and used consistently. A verbal derivation is acceptable only if every amplitude relation and observable implication is unambiguous.</p><h4>Common errors</h4><p>Do not remove an offset that acts on only one coherent branch as though it were global. Other common errors are adding probabilities for coherent alternatives, squaring before summing amplitudes, omitting a complex conjugate, treating a global phase as measurable, and reporting a probability outside the interval from zero to one.</p>"
+ },
+ "FRQ-05": {
+  "page": 25,
+  "why": "<p><b>(a)</b> Choose the phase convention <i>e<sup>i(</sup></i> <b><i><sup>p</sup></i></b> <i><sup>·</sup></i> <b><i><sup>r</sup></i></b> <i><sup>−Et)/</sup></i><sup>ℏ</sup> and state the dispersion regime. With metric convention declared, the invariant action phase is <i>-P<sub>μ</sub> X<sup>μ</sup>/</i>ℏ<i>=(</i> <b><i>p</i></b> <i>·</i> <b><i>r</i></b> <i>-Et)/</i>ℏ.</p><p><b>(b)</b> Differentiate the phase to identify <b><i>k</i></b> <i>=</i> <b><i>p</i></b> <i>/</i>ℏ, <i>ω=E/</i>ℏ, and <i>λ=h/p</i>. A Lorentz boost changes the components of <i>P<sup>μ</sup></i> and <i>X<sup>μ</sup></i> while preserving their contraction, producing the moving plane-wave phase from the rest phase.</p><p><b>(c)</b> The probability density of one ideal plane wave is uniform, so it is a momentum state rather than a localized particle packet. Spatial and temporal gradients give <b><i>p</i></b> <i>=</i>ℏ <b><i>k</i></b> and <i>E=</i>ℏ<i>ω</i>, while constant magnitude confirms delocalization.</p><p><b>(d)</b> Reverse <b><i>p</i></b> and track the spatial phase and propagation direction. A localized packet instead integrates plane waves over different momenta; a single boost of one exact rest eigenstate still yields one exact momentum state.</p>",
+  "review": "<ul><li><b>Part (a), 3 points:</b> 1 point for the physical setup and assumptions of Free-particle phase; 1 point for the requested definitions; 1 point for the explicit result: Choose the phase convention <i>e<sup>i(</sup></i> <b><i><sup>p</sup></i></b> <i><sup>·</sup></i> <b><i><sup>r</sup></i></b> <i><sup>−Et)/</sup></i><sup>ℏ</sup> and state the dispersion regime. With metric convention declared, the invariant action phase is <i>-P<sub>μ</sub> X<sup>μ</sup>/</i>ℏ<i>=(</i> <b><i>p</i></b> <i>·</i> <b><i>r</i></b> <i>-Et)/</i>ℏ.</li><li><b>Part (b), 3 points:</b> 1 point for a correct starting equation; 1 point for intermediate algebra specific to Free-particle phase; 1 point for the derived result: Differentiate the phase to identify <b><i>k</i></b> <i>=</i> <b><i>p</i></b> <i>/</i>ℏ, <i>ω=E/</i>ℏ, and <i>λ=h/p</i>. A Lorentz boost changes the components of <i>P<sup>μ</sup></i> and <i>X<sup>μ</sup></i> while preserving their contraction, producing the moving plane-wave phase from the rest phase.</li><li><b>Part (c), 3 points:</b> 1 point for the requested calculation; 1 point for a units, normalization, or limiting check; 1 point for the interpretation: The probability density of one ideal plane wave is uniform, so it is a momentum state rather than a localized particle packet. Spatial and temporal gradients give <b><i>p</i></b> <i>=</i>ℏ <b><i>k</i></b> and <i>E=</i>ℏ<i>ω</i>, while constant magnitude confirms delocalization.</li><li><b>Part (d), 3 points:</b> 1 point for implementing the changed condition; 1 point for the resulting prediction; 1 point for its limitation or diagnostic: Reverse <b><i>p</i></b> and track the spatial phase and propagation direction. A localized packet instead integrates plane waves over different momenta; a single boost of one exact rest eigenstate still yields one exact momentum state.</li></ul><h4>Acceptable alternatives</h4><p>Either covariant four-vector notation or an explicit Lorentz transformation is acceptable with the metric convention declared. An equivalent phase convention, basis, diagram, or normalized state earns full credit when it is declared and used consistently. A verbal derivation is acceptable only if every amplitude relation and observable implication is unambiguous.</p><h4>Common errors</h4><p>Do not claim that a Lorentz boost alone creates a localized momentum superposition. Other common errors are adding probabilities for coherent alternatives, squaring before summing amplitudes, omitting a complex conjugate, treating a global phase as measurable, and reporting a probability outside the interval from zero to one.</p>"
+ },
+ "FRQ-06": {
+  "page": 26,
+  "why": "<p><b>(a)</b> Distinguish phase velocity, group velocity, and signal transport. Use <i>E(p)=√(p<sup>2</sup>c<sup>2</sup>+M<sup>2</sup>c<sup>4</sup>)</i> and assume the momentum envelope is narrow around <i>p<sub>0</sub></i>.</p><p><b>(b)</b> Differentiate to obtain <i>v<sub>g</sub>=dE/dp=pc<sup>2</sup>/E</i>. The first-order expansion <i>E(p) ≈ E<sub>0</sub>+(p-p<sub>0</sub>)E'<sub>0</sub></i> makes the envelope depend on <i>x-E'<sub>0</sub>t</i>.</p><p><b>(c)</b> Using relativistic momentum and energy, this equals the particle velocity and remains below <i>c</i> for nonzero mass. Differentiation gives <i>E'<sub>0</sub>=p<sub>0</sub>c<sup>2</sup>/E<sub>0</sub>=v</i>; it tends to <i>p<sub>0</sub>/M</i> at low speed and to <i>c</i> from below at high momentum.</p><p><b>(d)</b> Take <i>p&lt;&lt; Mc</i> and recover <i>p/M</i>. The phase velocity <i>E/p</i> can exceed <i>c</i>, but it carries no localized signal; the causal packet front is governed by the relativistic dispersion.</p>",
+  "review": "<ul><li><b>Part (a), 3 points:</b> 1 point for the physical setup and assumptions of Relativistic group velocity; 1 point for the requested definitions; 1 point for the explicit result: Distinguish phase velocity, group velocity, and signal transport. Use <i>E(p)=√(p<sup>2</sup>c<sup>2</sup>+M<sup>2</sup>c<sup>4</sup>)</i> and assume the momentum envelope is narrow around <i>p<sub>0</sub></i>.</li><li><b>Part (b), 3 points:</b> 1 point for a correct starting equation; 1 point for intermediate algebra specific to Relativistic group velocity; 1 point for the derived result: Differentiate to obtain <i>v<sub>g</sub>=dE/dp=pc<sup>2</sup>/E</i>. The first-order expansion <i>E(p) ≈ E<sub>0</sub>+(p-p<sub>0</sub>)E'<sub>0</sub></i> makes the envelope depend on <i>x-E'<sub>0</sub>t</i>.</li><li><b>Part (c), 3 points:</b> 1 point for the requested calculation; 1 point for a units, normalization, or limiting check; 1 point for the interpretation: Using relativistic momentum and energy, this equals the particle velocity and remains below <i>c</i> for nonzero mass. Differentiation gives <i>E'<sub>0</sub>=p<sub>0</sub>c<sup>2</sup>/E<sub>0</sub>=v</i>; it tends to <i>p<sub>0</sub>/M</i> at low speed and to <i>c</i> from below at high momentum.</li><li><b>Part (d), 3 points:</b> 1 point for implementing the changed condition; 1 point for the resulting prediction; 1 point for its limitation or diagnostic: Take <i>p&lt;&lt; Mc</i> and recover <i>p/M</i>. The phase velocity <i>E/p</i> can exceed <i>c</i>, but it carries no localized signal; the causal packet front is governed by the relativistic dispersion.</li></ul><h4>Acceptable alternatives</h4><p>A stationary-phase or narrow-envelope derivation is acceptable if it obtains <i>dE/dp</i>. An equivalent phase convention, basis, diagram, or normalized state earns full credit when it is declared and used consistently. A verbal derivation is acceptable only if every amplitude relation and observable implication is unambiguous.</p><h4>Common errors</h4><p>Do not identify <i>E/p</i> with the packet or signal speed. Other common errors are adding probabilities for coherent alternatives, squaring before summing amplitudes, omitting a complex conjugate, treating a global phase as measurable, and reporting a probability outside the interval from zero to one.</p>"
+ },
+ "FRQ-07": {
+  "page": 27,
+  "why": "<p><b>(a)</b> Use <i>a(p) ∝ exp[-σ<sub>0</sub><sup>2</sup>(p-p<sub>0</sub>)<sup>2</sup>/</i>ℏ<i><sup>2</sup>]e<sup>−ipx</sup><sub>0</sub><sup>/</sup></i><sup>ℏ</sup>, with <i>Δ p=</i>ℏ<i>/(2σ<sub>0</sub>)</i>. For a minimum-uncertainty Gaussian with position standard deviation <i>σ<sub>0</sub></i>, take <i>Δ p=</i>ℏ<i>/(2σ<sub>0</sub>)</i>.</p><p><b>(b)</b> Writing <i>p=p<sub>0</sub>+q</i>, expand <i>E=E<sub>0</sub>+(p<sub>0</sub>/M)q+q<sup>2</sup>/(2M)</i>. The linear term translates the packet, and Gaussian integration of the quadratic phase gives <i>σ<sub>x</sub><sup>2</sup>(t)=σ<sub>0</sub><sup>2</sup>+[</i>ℏ <i>t/(2Mσ<sub>0</sub>)]<sup>2</sup></i>. The quadratic term in <i>E(p)=p<sup>2</sup>/(2M)</i> makes different momentum components acquire unequal curvature phases.</p><p><b>(c)</b> The center is <i>x<sub>0</sub>+p<sub>0</sub>t/M</i>, while width grows even though momentum variance stays fixed. The probability remains normalized because free evolution is unitary. Direct Gaussian propagation yields <i>σ<sub>x</sub><sup>2</sup>(t)=σ<sub>0</sub><sup>2</sup>[1+(</i>ℏ <i>t/(2Mσ<sub>0</sub><sup>2</sup>))<sup>2</sup>]</i>, while the center moves at <i>p<sub>0</sub>/M</i>.</p><p><b>(d)</b> At fixed <i>σ<sub>0</sub>,t</i>, larger <i>M</i> reduces the second term. For exactly linear dispersion the quadratic term vanishes and an ideal narrow packet does not spread. Larger <i>M</i> slows spreading; exactly linear dispersion has no second derivative and therefore no quadratic-dispersion broadening in this ideal model.</p>",
+  "review": "<ul><li><b>Part (a), 3 points:</b> 1 point for the physical setup and assumptions of Wave-packet spreading; 1 point for the requested definitions; 1 point for the explicit result: Use <i>a(p) ∝ exp[-σ<sub>0</sub><sup>2</sup>(p-p<sub>0</sub>)<sup>2</sup>/</i>ℏ<i><sup>2</sup>]e<sup>−ipx</sup><sub>0</sub><sup>/</sup></i><sup>ℏ</sup>, with <i>Δ p=</i>ℏ<i>/(2σ<sub>0</sub>)</i>. For a minimum-uncertainty Gaussian with position standard deviation <i>σ<sub>0</sub></i>, take <i>Δ p=</i>ℏ<i>/(2σ<sub>0</sub>)</i>.</li><li><b>Part (b), 3 points:</b> 1 point for a correct starting equation; 1 point for intermediate algebra specific to Wave-packet spreading; 1 point for the derived result: Writing <i>p=p<sub>0</sub>+q</i>, expand <i>E=E<sub>0</sub>+(p<sub>0</sub>/M)q+q<sup>2</sup>/(2M)</i>. The linear term translates the packet, and Gaussian integration of the quadratic phase gives <i>σ<sub>x</sub><sup>2</sup>(t)=σ<sub>0</sub><sup>2</sup>+[</i>ℏ <i>t/(2Mσ<sub>0</sub>)]<sup>2</sup></i>. The quadratic term in <i>E(p)=p<sup>2</sup>/(2M)</i> makes different momentum components acquire unequal curvature phases.</li><li><b>Part (c), 3 points:</b> 1 point for the requested calculation; 1 point for a units, normalization, or limiting check; 1 point for the interpretation: The center is <i>x<sub>0</sub>+p<sub>0</sub>t/M</i>, while width grows even though momentum variance stays fixed. The probability remains normalized because free evolution is unitary. Direct Gaussian propagation yields <i>σ<sub>x</sub><sup>2</sup>(t)=σ<sub>0</sub> <sup>2</sup>[1+(</i>ℏ <i>t/(2Mσ<sub>0</sub><sup>2</sup>))<sup>2</sup>]</i>, while the center moves at <i>p<sub>0</sub>/M</i>.</li><li><b>Part (d), 3 points:</b> 1 point for implementing the changed condition; 1 point for the resulting prediction; 1 point for its limitation or diagnostic: At fixed <i>σ<sub>0</sub>,t</i>, larger <i>M</i> reduces the second term. For exactly linear dispersion the quadratic term vanishes and an ideal narrow packet does not spread. Larger <i>M</i> slows spreading; exactly linear dispersion has no second derivative and therefore no quadratic-dispersion broadening in this ideal model.</li></ul><h4>Acceptable alternatives</h4><p>Fourier integration or covariance evolution is acceptable if the initial-width convention is stated. An equivalent phase convention, basis, diagram, or normalized state earns full credit when it is declared and used consistently. A verbal derivation is acceptable only if every amplitude relation and observable implication is unambiguous.</p><h4>Common errors</h4><p>Do not confuse center translation with variance growth or omit the factor set by the width convention. Other common errors are adding probabilities for coherent alternatives, squaring before summing amplitudes, omitting a complex conjugate, treating a global phase as measurable, and reporting a probability outside the interval from zero to one.</p>"
+ },
+ "FRQ-08": {
+  "page": 28,
+  "why": "<p><b>(a)</b> State that <i>V<sub>0</sub>I</i> commutes with the rest of the Hamiltonian and has zero spatial gradient. The Hamiltonian is <i>H<sub>0</sub>+V<sub>0</sub>I</i>, and ∇ <i>V<sub>0</sub>=0</i> makes the force vanish.</p><p><b>(b)</b> Factor the evolution into <i>e<sup>−iV</sup><sub>0</sub><sup>T/</sup></i><sup>ℏ</sup> times the zero-potential evolution. Commutation gives <i>U(T)=e<sup>−iV</sup><sub>0</sub><sup>T/</sup></i><sup>ℏ</sup><i>e<sup>−iH</sup><sub>0</sub><sup>T/</sup></i><sup>ℏ</sup> exactly.</p><p><b>(c)</b> No force, population change, or internal relative phase occurs; the energy origin has shifted. The common factor cancels from probabilities and expectation values, so neither acceleration nor internal population transfer follows.</p><p><b>(d)</b> Apply the same pulse only in one spatial arm and derive relative phase <i>V<sub>0</sub>T/</i>ℏ. For one arm only, the relative phase is <i>Δφ=-V<sub>0</sub>T/</i>ℏ; balanced-output probabilities then vary sinusoidally with that phase.</p>",
+  "review": "<ul><li><b>Part (a), 3 points:</b> 1 point for the physical setup and assumptions of Constant potential; 1 point for the requested definitions; 1 point for the explicit result: State that <i>V<sub>0</sub>I</i> commutes with the rest of the Hamiltonian and has zero spatial gradient. The Hamiltonian is <i>H<sub>0</sub>+V<sub>0</sub>I</i>, and ∇ <i>V<sub>0</sub>=0</i> makes the force vanish.</li><li><b>Part (b), 3 points:</b> 1 point for a correct starting equation; 1 point for intermediate algebra specific to Constant potential; 1 point for the derived result: Factor the evolution into <i>e<sup>−iV</sup><sub>0</sub><sup>T/</sup></i><sup>ℏ</sup> times the zero-potential evolution. Commutation gives <i>U(T)=e<sup>−iV</sup><sub>0</sub><sup>T/</sup></i><sup>ℏ</sup><i>e<sup>−iH</sup><sub>0</sub><sup>T/</sup></i><sup>ℏ</sup> exactly.</li><li><b>Part (c), 3 points:</b> 1 point for the requested calculation; 1 point for a units, normalization, or limiting check; 1 point for the interpretation: No force, population change, or internal relative phase occurs; the energy origin has shifted. The common factor cancels from probabilities and expectation values, so neither acceleration nor internal population transfer follows.</li><li><b>Part (d), 3 points:</b> 1 point for implementing the changed condition; 1 point for the resulting prediction; 1 point for its limitation or diagnostic: Apply the same pulse only in one spatial arm and derive relative phase <i>V<sub>0</sub>T/</i>ℏ. For one arm only, the relative phase is <i>Δφ=-V<sub>0</sub>T/</i>ℏ; balanced-output probabilities then vary sinusoidally with that phase.</li></ul><h4>Acceptable alternatives</h4><p>Evolution-operator or action-phase reasoning is acceptable if the zero force and one-arm phase are both addressed. An equivalent phase convention, basis, diagram, or normalized state earns full credit when it is declared and used consistently. A verbal derivation is acceptable only if every amplitude relation and observable implication is unambiguous.</p><h4>Common errors</h4><p>Do not assign acceleration to a potential with zero spatial gradient. Other common errors are adding probabilities for coherent alternatives, squaring before summing amplitudes, omitting a complex conjugate, treating a global phase as measurable, and reporting a probability outside the interval from zero to one.</p>"
+ },
+ "FRQ-09": {
+  "page": 29,
+  "why": "<p><b>(a)</b> Use <i>ψ<sub>1</sub>=e<sup>ik</sup><sub>1</sub><sup>x</sup>+r e<sup>−ik</sup><sub>1</sub><sup>x</sup></i>, <i>ψ<sub>2</sub>=t e<sup>ik</sup><sub>2</sub><sup>x</sup></i>, and the shared factor <i>e<sup>−iEt/</sup></i><sup>ℏ</sup>. Use <i>e<sup>−iEt/</sup></i><sup>ℏ</sup> in every region: <i>e<sup>ik</sup><sub>1</sub><sup>x</sup>+r e<sup>−ik</sup><sub>1</sub><sup>x</sup></i> on the left and <i>t e<sup>ik</sup><sub>2</sub><sup>x</sup></i> on the right.</p><p><b>(b)</b> Energy gives <i>k<sub>j</sub>=√(2M(E-V<sub>j</sub>))/</i>ℏ. Continuity of <i>ψ</i> and <i>ψ'</i> at the step gives <i>1+r=t</i> and <i>k<sub>1</sub>(1-r)=k<sub>2</sub>t</i>, hence <i>r=(k<sub>1</sub>-k<sub>2</sub>)/(k<sub>1</sub>+k<sub>2</sub>)</i> and <i>t=2k<sub>1</sub>/(k<sub>1</sub>+k<sub>2</sub>)</i>. Continuity of <i>ψ</i> and <i>ψ'</i> gives <i>1+r=t</i> and <i>k<sub>1</sub>(1-r)=k<sub>2</sub>t</i>, with ℏ<i><sup>2</sup>k<sub>1</sub><sup>2</sup>/(2M)=E</i> and ℏ<i><sup>2</sup>k<sub>2</sub><sup>2</sup>/(2M)=E-V<sub>0</sub></i>.</p><p><b>(c)</b> The flux coefficients are <i>R=|r|<sup>2</sup></i> and <i>T=(k<sub>2</sub>/k<sub>1</sub>)|t|<sup>2</sup>=4k<sub>1</sub>k<sub>2</sub>/(k<sub>1</sub>+k<sub>2</sub>)<sup>2</sup></i>, so <i>R+T=1</i>. If <i>E&lt;V<sub>2</sub></i>, <i>k<sub>2</sub>=iκ</i> and a semi-infinite step has evanescent penetration but zero asymptotic transmitted flux. Thus <i>R=[(k<sub>1</sub>-k<sub>2</sub>)/(k<sub>1</sub>+k<sub>2</sub>)]<sup>2</sup></i> and <i>T=4k<sub>1</sub>k<sub>2</sub>/(k<sub>1</sub>+k<sub>2</sub>)<sup>2</sup></i>, including the flux factor so <i>R+T=1</i>.</p><p><b>(d)</b> A time-dependent step can exchange energy with its source, creating sideband frequencies; the stationary one-frequency matching no longer applies. A time-dependent step can exchange energy with its external actuator; one stationary frequency is then not a valid global ansatz.</p>",
+  "review": "<ul><li><b>Part (a), 3 points:</b> 1 point for the physical setup and assumptions of Static step and energy conservation; 1 point for the requested definitions; 1 point for the explicit result: Use <i>ψ<sub>1</sub>=e<sup>ik</sup><sub>1</sub><sup>x</sup>+r e<sup>−ik</sup><sub>1</sub><sup>x</sup></i>, <i>ψ<sub>2</sub>=t e<sup>ik</sup><sub>2</sub><sup>x</sup></i>, and the shared factor <i>e<sup>−iEt/</sup></i><sup>ℏ</sup>. Use <i>e<sup>−iEt/</sup></i><sup>ℏ</sup> in every region: <i>e<sup>ik</sup><sub>1</sub><sup>x</sup>+r e<sup>−ik</sup><sub>1</sub><sup>x</sup></i> on the left and <i>t e<sup>ik</sup><sub>2</sub><sup>x</sup></i> on the right.</li><li><b>Part (b), 3 points:</b> 1 point for a correct starting equation; 1 point for intermediate algebra specific to Static step and energy conservation; 1 point for the derived result: Energy gives <i>k<sub>j</sub>=√(2M(E-V<sub>j</sub>))/</i>ℏ. Continuity of <i>ψ</i> and <i>ψ'</i> at the step gives <i>1+r=t</i> and <i>k<sub>1</sub>(1-r)=k<sub>2</sub>t</i>, hence <i>r=(k<sub>1</sub>-k<sub>2</sub>)/(k<sub>1</sub>+k<sub>2</sub>)</i> and <i>t=2k<sub>1</sub>/(k<sub>1</sub>+k<sub>2</sub>)</i>. Continuity of <i>ψ</i> and <i>ψ'</i> gives <i>1+r=t</i> and <i>k<sub>1</sub>(1-r)=k<sub>2</sub>t</i>, with ℏ<i><sup>2</sup>k<sub>1</sub><sup>2</sup>/(2M)=E</i> and ℏ<i><sup>2</sup>k<sub>2</sub><sup>2</sup>/(2M)=E-V<sub>0</sub></i>.</li><li><b>Part (c), 3 points:</b> 1 point for the requested calculation; 1 point for a units, normalization, or limiting check; 1 point for the interpretation: The flux coefficients are <i>R=|r|<sup>2</sup></i> and <i>T=(k<sub>2</sub>/k<sub>1</sub>)|t|<sup>2</sup>=4k<sub>1</sub>k<sub>2</sub>/(k<sub>1</sub>+k<sub>2</sub>)<sup>2</sup></i>, so <i>R+T=1</i>. If <i>E&lt;V<sub>2</sub></i>, <i>k<sub>2</sub>=iκ</i> and a semi-infinite step has evanescent penetration but zero asymptotic transmitted flux. Thus <i>R=[(k<sub>1</sub>-k<sub>2</sub>)/(k<sub>1</sub>+k<sub>2</sub>)]<sup>2</sup></i></li></ul><p>and <i>T=4k<sub>1</sub>k<sub>2</sub>/(k<sub>1</sub>+k<sub>2</sub>)<sup>2</sup></i>, including the flux factor so <i>R+T=1</i>.</p><ul><li><b>Part (d), 3 points:</b> 1 point for implementing the changed condition; 1 point for the resulting prediction; 1 point for its limitation or diagnostic: A time-dependent step can exchange energy with its source, creating sideband frequencies; the stationary one-frequency matching no longer applies. A time-dependent step can exchange energy with its external actuator; one stationary frequency is then not a valid global ansatz.</li></ul><h4>Acceptable alternatives</h4><p>Direct boundary matching or transfer-matrix algebra is acceptable if probability flux is used. An equivalent phase convention, basis, diagram, or normalized state earns full credit when it is declared and used consistently. A verbal derivation is acceptable only if every amplitude relation and observable implication is unambiguous.</p><h4>Common errors</h4><p>Do not equate squared amplitudes with transmitted flux when the wave numbers differ. Other common errors are adding probabilities for coherent alternatives, squaring before summing amplitudes, omitting a complex conjugate, treating a global phase as measurable, and reporting a probability outside the interval from zero to one.</p>"
+ },
+ "FRQ-10": {
+  "page": 30,
+  "why": "<p><b>(a)</b> Write <i>ψ<sub>I</sub>=e<sup>ikx</sup>+r e<sup>−ikx</sup></i>, <i>ψ<sub>II</sub>=A e<sup>κ x</sup>+B e<sup>−κ x</sup></i>, and <i>ψ<sub>III</sub>=t e<sup>ikx</sup></i>, with <i>k=√(2ME)/</i>ℏ, <i>κ=√(2M(V<sub>0</sub>-E))/</i>ℏ, and one shared factor <i>e<sup>−iEt/</sup></i><sup>ℏ</sup>. One common temporal factor <i>e<sup>−iEt/</sup></i><sup>ℏ</sup> appears in all three regions, so tunneling preserves the stationary energy even though the middle-region spatial exponent is real.</p><p><b>(b)</b> At <i>x=0</i>, continuity gives <i>1+r=A+B</i> and <i>ik(1-r)=κ(A-B)</i>. At <i>x=a</i>, it gives <i>Ae<sup>κ a</sup>+Be<sup>−κ a</sup>=t e<sup>ika</sup></i> and <i>κ(Ae<sup>κ a</sup>-Be<sup>−κ a</sup>)=ik t e<sup>ika</sup></i>. Both exponentials are required inside a finite barrier before elimination. The derivative signs distinguish the growing and decaying exponentials. Dropping the growing term before imposing the <i>x=a</i> conditions would generally make the four-equation system inconsistent.</p><p><b>(c)</b> Eliminating <i>r,A,B</i> gives <i>T=[1+V<sub>0</sub><sup>2</sup>sinh<sup>2</sup>(κ a)/(4E(V<sub>0</sub>-E))]<sup>−1</sup></i>. For <i>κ a&gt;&gt;1</i>, <i>sinh<sup>2</sup>(κ a) ≈ e<sup>2κ a</sup>/4</i>, so <i>T ≈ 16E(V<sub>0</sub>-E)e<sup>−2κ a</sup>/V<sub>0</sub><sup>2</sup></i>. The exponential is the dominant width dependence, but the energy-dependent prefactor is fixed by boundary matching and cannot be recovered from a decay-length argument alone.</p><p><b>(d)</b> As <i>a→0</i>, the boundaries merge, <i>r→0</i>, and <i>T→1</i>. As <i>a→∞</i>, the transmitted flux tends to zero and the physical semi-infinite continuation keeps only a decaying tail far inside, although its boundary amplitude is nonzero. The zero-width limit checks removal of the device. The infinite-width limit becomes a semi-infinite step: reflection flux approaches one while finite penetration remains near the first boundary.</p>",
+  "review": "<ul><li><b>Part (a), 3 points:</b> 1 point for the physical setup and assumptions of Finite barrier tunneling; 1 point for the requested definitions; 1 point for the explicit result: Write <i>ψ<sub>I</sub>=e<sup>ikx</sup>+r e<sup>−ikx</sup></i>, <i>ψ<sub>II</sub>=A e<sup>κ x</sup>+B e<sup>−κ x</sup></i>, and <i>ψ<sub>III</sub>=t e<sup>ikx</sup></i>, with <i>k=√(2ME)/</i>ℏ, <i>κ=√(2M(V<sub>0</sub>-E))/</i>ℏ, and one shared factor <i>e<sup>−iEt/</sup></i><sup>ℏ</sup>. One common temporal factor <i>e<sup>−iEt/</sup></i><sup>ℏ</sup> appears in all three regions, so tunneling preserves the stationary energy even though the middle-region spatial exponent is real.</li><li><b>Part (b), 3 points:</b> 1 point for a correct starting equation; 1 point for intermediate algebra specific to Finite barrier tunneling; 1 point for the derived result: At <i>x=0</i>, continuity gives <i>1+r=A+B</i> and <i>ik(1-r)=κ(A-B)</i>. At <i>x=a</i>, it gives <i>Ae<sup>κ</sup><sup>a</sup>+Be<sup>−κ a</sup>=t e<sup>ika</sup></i> and <i>κ(Ae<sup>κ a</sup>-Be<sup>−κ a</sup>)=ik t e<sup>ika</sup></i>. Both exponentials are required inside a finite barrier before elimination. The derivative signs distinguish the growing and decaying exponentials. Dropping the growing term before imposing the <i>x=a</i> conditions would generally make the four-equation system inconsistent.</li><li><b>Part (c), 3 points:</b> 1 point for the requested calculation; 1 point for a units, normalization, or limiting check; 1 point for the interpretation: Eliminating <i>r,A,B</i> gives <i>T=[1+V<sub>0</sub><sup>2</sup>sinh<sup>2</sup>(κ a)/(4E(V<sub>0</sub>-E))]<sup>−1</sup></i>. For <i>κ a&gt;&gt;1</i>, <i>sinh<sup>2</sup>(κ a) ≈ e<sup>2κ a</sup>/4</i>, so <i>T ≈ 16E(V<sub>0</sub>-E)e<sup>−2κ a</sup>/V<sub>0</sub><sup>2</sup></i>. The exponential is the dominant width dependence, but the energy-dependent prefactor is fixed by boundary matching and cannot be recovered from a decay-length argument alone.</li><li><b>Part (d), 3 points:</b> 1 point for implementing the changed condition; 1 point for the resulting prediction; 1 point for its limitation or diagnostic: As <i>a→0</i>, the boundaries merge, <i>r→0</i>, and <i>T→1</i>. As <i>a→∞</i>, the transmitted flux tends to zero and the physical semi-infinite continuation keeps only a decaying tail far inside, although its boundary amplitude is nonzero. The zero-width limit checks removal of the device. The infinite-width limit becomes a semi-infinite step: reflection flux approaches one while finite penetration remains near the first boundary.</li></ul><h4>Acceptable alternatives</h4><p>A transfer matrix or four-equation boundary solution is acceptable if it reproduces the exact coefficient and limits. An equivalent phase convention, basis, diagram, or normalized state earns full credit when it is declared and used consistently. A verbal derivation is acceptable only if every amplitude relation and observable implication is unambiguous.</p><h4>Common errors</h4><p>Do not discard the growing exponential inside a finite barrier before enforcing the far boundary. Other common errors are adding probabilities for coherent alternatives, squaring before summing amplitudes, omitting a complex conjugate, treating a global phase as measurable, and reporting a probability outside the interval from zero to one.</p>"
+ },
+ "FRQ-11": {
+  "page": 31,
+  "why": "<p><b>(a)</b> Treat the alpha as a metastable component with conserved <i>E</i> and nuclear attempt frequency <i>ν</i>. The turning points satisfy <i>V(r<sub>j</sub>)=E</i>, and <i>ν</i> counts encounters with the forbidden region rather than supplying extra energy.</p><p><b>(b)</b> The WKB action is <i>G=∫<sub>r</sub><sub>1</sub><sup>r</sup><sub>2</sub>√(2M<sub>α</sub>[V(r)-E]) dr/</i>ℏ, so the escape probability per encounter is approximately <i>e<sup>−2G</sup></i>. The WKB exponent is <i>G=</i>ℏ<i><sup>−1</sup>∫<sub>r</sub><sub>1</sub><sup>r</sup><sub>2</sub>√(2M<sub>α</sub>[V(r)-E]) dr</i>, so one encounter transmits with probability approximately <i>e<sup>−2G</sup></i>.</p><p><b>(c)</b> The decay rate is <i>Γ ≈ ν e<sup>−2G</sup></i>. For illustrative <i>ν=10<sup>21</sup> s<sup>−1</sup></i> and <i>e<sup>−2G</sup>=10<sup>−38</sup></i>, <i>Γ=10<sup>−17</sup> s<sup>−1</sup></i> and <i>τ~10<sup>17</sup></i> <i>s≈3×10<sup>9</sup></i> years. With <i>ν=10<sup>21</sup> s<sup>−1</sup></i> and <i>e<sup>−2G</sup>=10<sup>−38</sup></i>, the rate is <i>10<sup>−17</sup> s<sup>−1</sup></i> and the lifetime is about <i>10<sup>17</sup> s≈3×10<sup>9</sup></i> years.</p><p><b>(d)</b> Raising <i>E</i> moves the outer turning point inward and lowers the integrand, decreasing <i>G</i>; changing <i>2G</i> by <i>ln10</i> changes lifetime by one decade. Increasing <i>E</i> lowers the integrand and moves the outer turning point inward; reducing <i>2G</i> by <i>ln 10</i> shortens the lifetime by one decade.</p>",
+  "review": "<ul><li><b>Part (a), 3 points:</b> 1 point for the physical setup and assumptions of Alpha-decay logic; 1 point for the requested definitions; 1 point for the explicit result: Treat the alpha as a metastable component with conserved <i>E</i> and nuclear attempt frequency <i>ν</i>. The turning points satisfy <i>V(r<sub>j</sub>)=E</i>, and <i>ν</i> counts encounters with the forbidden region rather than supplying extra energy.</li><li><b>Part (b), 3 points:</b> 1 point for a correct starting equation; 1 point for intermediate algebra specific to Alpha-decay logic; 1 point for the derived result: The WKB action is <i>G=∫<sub>r</sub><sub>1</sub><sup>r</sup><sub>2</sub>√(2M<sub>α</sub>[V(r)-E]) dr/</i>ℏ, so the escape probability per encounter is approximately <i>e<sup>−2G</sup></i>. The WKB exponent is <i>G=</i>ℏ<i><sup>−1</sup>∫<sub>r</sub><sub>1</sub><sup>r</sup><sub>2</sub>√(2M<sub>α</sub>[V(r)-E]) dr</i>, so one encounter transmits with probability approximately <i>e<sup>−2G</sup></i>.</li><li><b>Part (c), 3 points:</b> 1 point for the requested calculation; 1 point for a units, normalization, or limiting check; 1 point for the interpretation: The decay rate is <i>Γ ≈ ν e<sup>−2G</sup></i>. For illustrative <i>ν=10<sup>21</sup> s<sup>−1</sup></i> and <i>e<sup>−2G</sup>=10<sup>−38</sup></i>, <i>Γ=10<sup>−17</sup> s<sup>−1</sup></i> and <i>τ~10<sup>17</sup> s≈3×10<sup>9</sup></i> years. With <i>ν=10<sup>21</sup> s<sup>−1</sup></i> and <i>e<sup>−2G</sup>=10<sup>−38</sup></i>, the rate is <i>10<sup>−17</sup> s<sup>−1</sup></i> and the lifetime is about <i>10<sup>17</sup> s≈3×10<sup>9</sup></i> years.</li><li><b>Part (d), 3 points:</b> 1 point for implementing the changed condition; 1 point for the resulting prediction; 1 point for its limitation or diagnostic: Raising <i>E</i> moves the outer turning point inward and lowers the integrand, decreasing <i>G</i>; changing <i>2G</i> by <i>ln10</i> changes lifetime by one decade. Increasing <i>E</i> lowers the integrand and moves the outer turning point inward; reducing <i>2G</i> by <i>ln 10</i> shortens the lifetime by one decade.</li></ul><h4>Acceptable alternatives</h4><p>A Gamow-factor or general WKB derivation is acceptable if the turning points and factor of two are explicit. An equivalent phase convention, basis, diagram, or normalized state earns full credit when it is declared and used consistently. A verbal derivation is acceptable only if every amplitude relation and observable implication is unambiguous.</p><h4>Common errors</h4><p>Do not describe tunneling as borrowed energy or omit the factor <i>e<sup>−2G</sup></i> in probability. Other common errors are adding probabilities for coherent alternatives, squaring before summing amplitudes, omitting a complex conjugate, treating a global phase as measurable, and reporting a probability outside the interval from zero to one.</p>"
+ },
+ "FRQ-12": {
+  "page": 33,
+  "why": "<p><b>(a)</b> Define ⟨ <i>x</i>⟩<i>=∫ψ<sup>*</sup>xψ dx</i> and ⟨ <i>p</i>⟩<i>=∫ψ<sup>*</sup>(-i</i>ℏ<i>∂<sub>x</sub>)ψ dx</i>, and state that all boundary products vanish at both infinities. Assume <i>ψ</i> and its derivatives vanish fast enough at infinity that every boundary term from integration by parts is zero.</p><p><b>(b)</b> For position, substitution gives <i>d</i>⟨ <i>x</i>⟩<i>/dt=(i</i>ℏ<i>/2M)∫ x(ψ<sup>*</sup>ψ''-ψ<sup>*''</sup>ψ)dx</i>. Integration by parts gives <i>∫(ψ<sup>*'</sup>ψ-ψ<sup>*</sup>ψ')dx=-2∫ψ<sup>*</sup>ψ' dx</i>, so <i>d</i>⟨ <i>x</i>⟩<i>/dt=</i>⟨ <i>p</i>⟩<i>/M</i>. For momentum, the kinetic term <i>(</i>ℏ<i><sup>2</sup>/2M)∫(ψ<sup>*</sup>ψ'''-ψ<sup>*''</sup>ψ')dx</i> reduces to the vanished boundary products <i>ψ<sup>*</sup>ψ''</i> and <i>ψ<sup>*'</sup>ψ'</i>. Product differentiation of <i>Vψ</i> cancels the <i>Vψ<sup>*</sup>ψ'</i> pair and leaves <i>-∫|ψ|<sup>2</sup>V'(x)dx</i>. The cancellation is not an appeal to classical mechanics: it follows from Hermiticity plus the stated domain. If the boundary products did not vanish, surface terms would have to be retained and interpreted.</p><p><b>(c)</b> Thus <i>d</i>⟨ <i>x</i>⟩<i>/dt=</i>⟨ <i>p</i>⟩<i>/M</i> and <i>d</i>⟨ <i>p</i>⟩<i>/dt=-</i>⟨ <i>V'(x)</i>⟩. These exact average equations do not assert a hidden trajectory or prevent packet splitting. Therefore <i>d</i>⟨ <i>x</i>⟩<i>/dt=</i>⟨ <i>p</i>⟩<i>/M</i> and <i>d</i>⟨ <i>p</i>⟩<i>/dt=-</i>⟨ <i>V'</i>⟩, statements about ensemble means rather than hidden trajectories.</p><p><b>(d)</b> For <i>V=Mω<sup>2</sup>x<sup>2</sup>/2</i>, first moments obey <i>(d²(</i>⟨ <i>x</i>⟩<i>)/dt²)+ω<sup>2</sup></i>⟨ <i>x</i>⟩<i>=0</i>. Meanwhile <i>dσ<sub>x</sub><sup>2</sup>/dt=</i>⟨ <i>xp+px</i>⟩<i>/M-2</i>⟨ <i>x</i>⟩⟨ <i>p</i>⟩<i>/M</i>, showing extra state information. For <i>V=Mω<sup>2</sup>x<sup>2</sup>/2</i>, the center obeys the classical oscillator equation, while <i>dσ<sub>x</sub><sup>2</sup>/dt=[</i>⟨ <i>xp+px</i>⟩<i>-2</i>⟨ <i>x</i>⟩⟨ <i>p</i>⟩<i>]/M</i> tracks independent spreading information.</p>",
+  "review": "<ul><li><b>Part (a), 3 points:</b> 1 point for the physical setup and assumptions of Exact Ehrenfest equations; 1 point for the requested definitions; 1 point for the explicit result: Define ⟨ <i>x</i>⟩<i>=∫ψ<sup>*</sup>xψ dx</i> and ⟨ <i>p</i>⟩<i>=∫ψ<sup>*</sup>(-i</i>ℏ<i>∂<sub>x</sub>)ψ dx</i>, and state that all boundary products vanish at both infinities. Assume <i>ψ</i> and its derivatives vanish fast enough at infinity that every boundary term from integration by parts is zero.</li><li><b>Part (b), 3 points:</b> 1 point for a correct starting equation; 1 point for intermediate algebra specific to Exact Ehrenfest equations; 1 point for the derived result: For position, substitution gives <i>d</i>⟨ <i>x</i>⟩<i>/dt=(i</i>ℏ<i>/2M)∫ x(ψ<sup>*</sup>ψ''-ψ<sup>*''</sup>ψ)dx</i>. Integration by parts gives <i>∫(ψ<sup>*'</sup>ψ-ψ<sup>*</sup>ψ')dx=-2∫ψ<sup>*</sup>ψ' dx</i>, so <i>d</i>⟨ <i>x</i>⟩<i>/dt=</i>⟨ <i>p</i>⟩<i>/M</i>. For momentum, the kinetic term <i>(</i>ℏ<i><sup>2</sup>/2M)∫(ψ<sup>*</sup>ψ'''-ψ<sup>*''</sup>ψ')dx</i> reduces to the vanished boundary products <i>ψ<sup>*</sup>ψ''</i> and <i>ψ<sup>*'</sup>ψ'</i>. Product differentiation of <i>Vψ</i> cancels the <i>Vψ<sup>*</sup>ψ'</i> pair and leaves <i>-∫|ψ|<sup>2</sup>V'(x)dx</i>. The cancellation is not an appeal to classical mechanics: it follows from Hermiticity plus the stated domain. If the boundary products did not vanish, surface terms would have to be retained and interpreted.</li><li><b>Part (c), 3 points:</b> 1 point for the requested calculation; 1 point for a units, normalization, or limiting check; 1 point for the interpretation: Thus <i>d</i>⟨ <i>x</i>⟩<i>/dt=</i>⟨ <i>p</i>⟩<i>/M</i> and <i>d</i>⟨ <i>p</i>⟩<i>/dt=-</i>⟨ <i>V'(x)</i>⟩. These exact average equations do not assert a hidden trajectory or prevent packet splitting. Therefore <i>d</i>⟨ <i>x</i>⟩<i>/dt=</i>⟨ <i>p</i>⟩<i>/M</i> and <i>d</i>⟨ <i>p</i>⟩<i>/dt=-</i>⟨ <i>V'</i>⟩, statements about ensemble means rather than hidden trajectories.</li><li><b>Part (d), 3 points:</b> 1 point for implementing the changed condition; 1 point for the resulting prediction; 1 point for its limitation or diagnostic: For <i>V=Mω<sup>2</sup>x<sup>2</sup>/2</i>, first moments obey <i>(d²(</i>⟨ <i>x</i>⟩<i>)/dt²)+ω<sup>2</sup></i>⟨ <i>x</i>⟩<i>=0</i>. Meanwhile <i>dσ<sub>x</sub><sup>2</sup>/dt=</i>⟨ <i>xp+px</i>⟩<i>/M-2</i>⟨ <i>x</i>⟩⟨ <i>p</i>⟩<i>/M</i>, showing extra state information. For <i>V=Mω<sup>2</sup>x<sup>2</sup>/2</i>, the center obeys the classical oscillator equation, while <i>dσ<sub>x</sub><sup>2</sup>/dt=[</i>⟨ <i>xp+px</i>⟩<i>-2</i>⟨ <i>x</i>⟩⟨ <i>p</i>⟩<i>]/M</i> tracks independent spreading information.</li></ul><h4>Acceptable alternatives</h4><p>The commutator derivation is acceptable in place of integration by parts if domain and boundary assumptions are stated. An equivalent phase convention, basis, diagram, or normalized state earns full credit when it is declared and used consistently. A verbal derivation is acceptable only if every amplitude relation and observable implication is unambiguous.</p><h4>Common errors</h4><p>Do not replace ⟨ <i>V'(x)</i>⟩ by <i>V'(</i>⟨ <i>x</i>⟩<i>)</i> without a narrow-packet check. Other common errors are adding probabilities for coherent alternatives, squaring before summing amplitudes, omitting a complex conjugate, treating a global phase as measurable, and reporting a probability outside the interval from zero to one.</p>"
+ },
+ "FRQ-13": {
+  "page": 34,
+  "why": "<p><b>(a)</b> Require <i>σ<sub>x</sub></i> be small relative to the scale over which the force changes appreciably. Let <i>x<sub>c</sub>=</i>⟨ <i>x</i>⟩, <i>σ<sub>x</sub><sup>2</sup>=</i>⟨<i>(x-x<sub>c</sub>)<sup>2</sup></i>⟩, and require the force to vary little across the packet.</p><p><b>(b)</b> Taylor expansion gives <i>V'(x)=V'(x<sub>c</sub>)+V''(x<sub>c</sub>)(x-x<sub>c</sub>)+½V'''(x<sub>c</sub>)(x-x<sub>c</sub>)<sup>2</sup>+..</i> Averaging removes the linear displacement term and gives ⟨ <i>V'</i>⟩<i>=V'(x<sub>c</sub>)+½V'''(x<sub>c</sub>)σ<sub>x</sub><sup>2</sup>+..</i> Averaging <i>V'(x<sub>c</sub>)+V''(x<sub>c</sub>)(x-x<sub>c</sub>)+½V'''(x<sub>c</sub>)(x-x<sub>c</sub>)<sup>2</sup>+..</i> removes the linear displacement term.</p><p><b>(c)</b> If <i>|V'''(x<sub>c</sub>)|σ<sub>x</sub><sup>2</sup>/2&lt;&lt;|V'(x<sub>c</sub>)|</i>, then <i>M(d²(x)/dt²)<sub>c</sub> ≈ -V'(x<sub>c</sub>)</i>. This is a controlled approximation to the exact Ehrenfest result. Hence <i>M(d²(x)/dt²)<sub>c</sub>=-V'(x<sub>c</sub>)-½V'''(x<sub>c</sub>)σ<sub>x</sub><sup>2</sup>+..</i>, so the Newtonian approximation needs <i>|V'''|σ<sub>x</sub><sup>2</sup>/2&lt;&lt;|V'|</i> when the denominator is nonzero.</p><p><b>(d)</b> Increasing variance, nonlinear derivatives, or splitting into separated branches invalidates one center trajectory; decoherence can stabilize branches but does not itself make them narrow. Broadening, strong nonlinearity, or separated branches makes one center coordinate insufficient even though the exact Ehrenfest equations still hold.</p>",
+  "review": "<ul><li><b>Part (a), 3 points:</b> 1 point for the physical setup and assumptions of Narrow-packet classical limit; 1 point for the requested definitions; 1 point for the explicit result: Require <i>σ<sub>x</sub></i> be small relative to the scale over which the force changes appreciably. Let <i>x<sub>c</sub>=</i>⟨ <i>x</i>⟩, <i>σ<sub>x</sub><sup>2</sup>=</i>⟨<i>(x-x<sub>c</sub>)<sup>2</sup></i>⟩, and require the force to vary little across the packet.</li><li><b>Part (b), 3 points:</b> 1 point for a correct starting equation; 1 point for intermediate algebra specific to Narrow-packet classical limit; 1 point for the derived result: Taylor expansion gives <i>V'(x)=V'(x<sub>c</sub>)+V''(x<sub>c</sub>)(x-x<sub>c</sub>)+½V'''(x<sub>c</sub>)(x-x<sub>c</sub>)<sup>2</sup>+..</i> Averaging removes the linear displacement term and gives ⟨ <i>V'</i>⟩<i>=V'(x<sub>c</sub>)+½V'''(x<sub>c</sub>)σ<sub>x</sub><sup>2</sup>+..</i> Averaging <i>V'(x<sub>c</sub>)+V''(x<sub>c</sub>)(x-x<sub>c</sub>)+½V'''(x<sub>c</sub>)(x-x<sub>c</sub>)<sup>2</sup>+..</i> removes the linear displacement term.</li><li><b>Part (c), 3 points:</b> 1 point for the requested calculation; 1 point for a units, normalization, or limiting check; 1 point for the interpretation: If <i>|V'''(x<sub>c</sub>)|σ<sub>x</sub><sup>2</sup>/2&lt;&lt;|V'(x<sub>c</sub>)|</i>, then <i>M(d²(x)/dt²)<sub>c</sub> ≈ -V'(x<sub>c</sub>)</i>. This is a controlled approximation to the exact Ehrenfest result. Hence <i>M(d²(x)/dt²)<sub>c</sub>=-V'(x<sub>c</sub>)-½V'''(x<sub>c</sub>)σ<sub>x</sub><sup>2</sup>+..</i>, so the Newtonian approximation needs <i>|V'''|σ<sub>x</sub><sup>2</sup>/2&lt;&lt;|V'|</i> when the denominator is nonzero.</li><li><b>Part (d), 3 points:</b> 1 point for implementing the changed condition; 1 point for the resulting prediction; 1 point for its limitation or diagnostic: Increasing variance, nonlinear derivatives, or splitting into separated branches invalidates one center trajectory; decoherence can stabilize branches but does not itself make them narrow. Broadening, strong nonlinearity, or separated branches makes one center coordinate insufficient even though the exact Ehrenfest equations still hold.</li></ul><h4>Acceptable alternatives</h4><p>A moment expansion or force-curvature estimate is acceptable if the leading width correction is quantified. An equivalent phase convention, basis, diagram, or normalized state earns full credit when it is declared and used consistently. A verbal derivation is acceptable only if every amplitude relation and observable implication is unambiguous.</p><h4>Common errors</h4><p>Do not invoke Newton's equation after the packet becomes broad or splits into branches. Other common errors are adding probabilities for coherent alternatives, squaring before summing amplitudes, omitting a complex conjugate, treating a global phase as measurable, and reporting a probability outside the interval from zero to one.</p>"
+ },
+ "FRQ-14": {
+  "page": 35,
+  "why": "<p><b>(a)</b> The transit time is <i>Δ t=w/v</i>, and the potential is nearly constant along each narrow ray during transit. The thin-strip approximation gives the interaction time <i>Δ t=w/v</i>.</p><p><b>(b)</b> The extra phase is <i>δφ(y)=-V(y)Δ t/</i>ℏ<i>=-V(y)w/(</i>ℏ <i>v)</i>. Its gradient gives <i>δ k<sub>y</sub>=∂<sub>y</sub>δφ=-wV'(y)/(</i>ℏ <i>v)</i>. The extra action divided by ℏ is <i>δφ(y)=-V(y)w/(</i>ℏ <i>v)</i>, and differentiation gives <i>δ k<sub>y</sub>=-wV'(y)/(</i>ℏ <i>v)</i>.</p><p><b>(c)</b> With <i>k<sub>x</sub>=p/</i>ℏ, <i>δθ ≈ δ k<sub>y</sub>/k<sub>x</sub>=-wV'(y)/(pv)</i>. Since <i>F<sub>y</sub>=-V'(y)</i>, the transverse impulse is <i>Δ p<sub>y</sub>=F<sub>y</sub>w/v=</i>ℏ<i>δ k<sub>y</sub></i>, exactly matching the phase result. Dividing by <i>k<sub>x</sub>=p/</i>ℏ gives <i>δθ=-wV'(y)/(pv)</i>; multiplying by <i>p</i> reproduces the classical impulse <i>F<sub>y</sub>w/v</i>.</p><p><b>(d)</b> If <i>w</i> or the transverse variation is subwavelength, local-ray phase and small-angle assumptions fail; solve diffraction or exact wave matching instead. Large angles, rapid variation, or subwavelength width require full diffraction or wave matching rather than a local ray phase.</p>",
+  "review": "<ul><li><b>Part (a), 3 points:</b> 1 point for the physical setup and assumptions of Phase-front deflection; 1 point for the requested definitions; 1 point for the explicit result: The transit time is <i>Δ t=w/v</i>, and the potential is nearly constant along each narrow ray during transit. The thin-strip approximation gives the interaction time <i>Δ t=w/v</i>.</li><li><b>Part (b), 3 points:</b> 1 point for a correct starting equation; 1 point for intermediate algebra specific to Phase-front deflection; 1 point for the derived result: The extra phase is <i>δφ(y)=-V(y)Δ t/</i>ℏ<i>=-V(y)w/(</i>ℏ <i>v)</i>. Its gradient gives <i>δ k<sub>y</sub>=∂<sub>y</sub>δφ=-wV'(y)/(</i>ℏ <i>v)</i>. The extra action divided by ℏ is <i>δφ(y)=-V(y)w/(</i>ℏ <i>v)</i>, and differentiation gives <i>δ k<sub>y</sub>=-wV'(y)/(</i>ℏ <i>v)</i>.</li><li><b>Part (c), 3 points:</b> 1 point for the requested calculation; 1 point for a units, normalization, or limiting check; 1 point for the interpretation: With <i>k<sub>x</sub>=p/</i>ℏ, <i>δθ ≈ δ k<sub>y</sub>/k<sub>x</sub>=-wV'(y)/(pv)</i>. Since <i>F<sub>y</sub>=-V'(y)</i>, the transverse impulse is <i>Δ p<sub>y</sub>=F<sub>y</sub>w/v=</i>ℏ<i>δ k<sub>y</sub></i>, exactly matching the phase result. Dividing by <i>k<sub>x</sub>=p/</i>ℏ gives <i>δθ=-wV'(y)/(pv)</i>; multiplying by <i>p</i> reproduces the classical impulse <i>F<sub>y</sub>w/v</i>.</li><li><b>Part (d), 3 points:</b> 1 point for implementing the changed condition; 1 point for the resulting prediction; 1 point for its limitation or diagnostic: If <i>w</i> or the transverse variation is subwavelength, local-ray phase and small-angle assumptions fail; solve diffraction or exact wave matching instead. Large angles, rapid variation, or subwavelength width require full diffraction or wave matching rather than a local ray phase.</li></ul><h4>Acceptable alternatives</h4><p>A momentum-impulse derivation is acceptable if it is explicitly matched to the phase-gradient result. An equivalent phase convention, basis, diagram, or normalized state earns full credit when it is declared and used consistently. A verbal derivation is acceptable only if every amplitude relation and observable implication is unambiguous.</p><h4>Common errors</h4><p>Do not lose the minus sign from <i>δφ=-VΔ t/</i>ℏ or confuse <i>k<sub>y</sub></i> with momentum. Other common errors are adding probabilities for coherent alternatives, squaring before summing amplitudes, omitting a complex conjugate, treating a global phase as measurable, and reporting a probability outside the interval from zero to one.</p>"
+ },
+ "FRQ-15": {
+  "page": 36,
+  "why": "<p><b>(a)</b> Identify the two spatially separated alternatives and distinguish the expectation value from branch-conditioned detections. Use projectors <i>P<sub>R</sub>,P<sub>T</sub></i>, probabilities <i>p<sub>j</sub>=</i>⟨ <i>P<sub>j</sub></i>⟩, and conditional means <i>x<sub>j</sub>=</i>⟨ <i>P<sub>j</sub>xP<sub>j</sub></i>⟩<i>/p<sub>j</sub></i> after spatial separation.</p><p><b>(b)</b> The exact state is a superposition; ⟨ <i>x</i>⟩ may lie between the branches and need not coincide with either detected packet. Negligible branch overlap gives ⟨ <i>x</i>⟩ <i>≈ p<sub>R</sub>x<sub>R</sub>+p<sub>T</sub>x<sub>T</sub></i>.</p><p><b>(c)</b> Ehrenfest's theorem still holds for the total mean, but a single Newtonian path is a poor description. That weighted mean may lie in the empty region between packets; it summarizes the distribution and is not the location of an individual detection.</p><p><b>(d)</b> Couple branch position to an environment and predict suppression of later interference while each branch remains quantum. Environmental record overlap <i>q=</i>⟨ <i>e<sub>T</sub>|e<sub>R</sub></i>⟩ multiplies the off-diagonal branch term, so <i>q=0</i> removes later interference without selecting a classical pre-existing path.</p>",
+  "review": "<ul><li><b>Part (a), 3 points:</b> 1 point for the physical setup and assumptions of Broad split packet; 1 point for the requested definitions; 1 point for the explicit result: Identify the two spatially separated alternatives and distinguish the expectation value from branch-conditioned detections. Use projectors <i>P<sub>R</sub>,P<sub>T</sub></i>, probabilities <i>p<sub>j</sub>=</i>⟨ <i>P<sub>j</sub></i>⟩, and conditional means <i>x<sub>j</sub>=</i>⟨ <i>P<sub>j</sub>xP<sub>j</sub></i>⟩<i>/p<sub>j</sub></i> after spatial separation.</li><li><b>Part (b), 3 points:</b> 1 point for a correct starting equation; 1 point for intermediate algebra specific to Broad split packet; 1 point for the derived result: The exact state is a superposition; ⟨ <i>x</i>⟩ may lie between the branches and need not coincide with either detected packet. Negligible branch overlap gives ⟨ <i>x</i>⟩ <i>≈ p<sub>R</sub>x<sub>R</sub>+p<sub>T</sub>x<sub>T</sub></i>.</li><li><b>Part (c), 3 points:</b> 1 point for the requested calculation; 1 point for a units, normalization, or limiting check; 1 point for the interpretation: Ehrenfest's theorem still holds for the total mean, but a single Newtonian path is a poor description. That weighted mean may lie in the empty region between packets; it summarizes the distribution and is not the location of an individual detection.</li><li><b>Part (d), 3 points:</b> 1 point for implementing the changed condition; 1 point for the resulting prediction; 1 point for its limitation or diagnostic: Couple branch position to an environment and predict suppression of later interference</li></ul><p>while each branch remains quantum. Environmental record overlap <i>q=</i>⟨ <i>e<sub>T</sub>|e<sub>R</sub></i>⟩ multiplies the off-diagonal branch term, so <i>q=0</i> removes later interference without selecting a classical pre-existing path.</p><h4>Acceptable alternatives</h4><p>Conditional-state or density-matrix language is acceptable if the empty-region mean and coherence factor are explained. An equivalent phase convention, basis, diagram, or normalized state earns full credit when it is declared and used consistently. A verbal derivation is acceptable only if every amplitude relation and observable implication is unambiguous.</p><h4>Common errors</h4><p>Do not interpret an expectation value between separated branches as a likely single detection position. Other common errors are adding probabilities for coherent alternatives, squaring before summing amplitudes, omitting a complex conjugate, treating a global phase as measurable, and reporting a probability outside the interval from zero to one.</p>"
+ },
+ "FRQ-16": {
+  "page": 37,
+  "why": "<p><b>(a)</b> The initial components are <i>C<sub>+</sub>(0)=C<sub>-</sub>(0)=1/√(2)</i>, and direction spinors use relative phase <i>e<sup>iφ</sup></i>. The <i>+x</i> state is <i>(|+z</i>⟩<i>+|-z</i>⟩<i>)/√(2)</i>, and the energies are <i>-μ B</i> and <i>+μ B</i>.</p><p><b>(b)</b> Evolution gives <i>C<sub>±</sub>=2<sup>−1/2</sup>e<sup>± iat</sup></i>, <i>a=μ B/</i>ℏ. Therefore <i>C<sub>-</sub>/C<sub>+</sub>=e<sup>−2iat</sup></i> and <i>φ(t)=-2at</i>: the Bloch direction moves from <i>+x</i> toward <i>-y</i>. Evolution gives components <i>e<sup>+iat</sup>/√(2)</i> and <i>e<sup>−iat</sup>/√(2)</i>, so their ratio has azimuth <i>φ=-2at</i>, with <i>a=μ B/</i>ℏ.</p><p><b>(c)</b> <i>P(+x)=cos<sup>2</sup>(at)</i>, <i>P(+y)=[1-sin(2at)]/2</i>, and <i>P(-y)=[1+sin(2at)]/2</i>. At <i>t=π/(4a)</i>, the direction is <i>-y</i>. Projection gives <i>P(+x)=cos<sup>2</sup>at</i>, <i>P(+y)=[1-sin(2at)]/2</i>, and <i>P(-y)=[1+sin(2at)]/2</i>; the first quarter turn points toward <i>-y</i>.</p><p><b>(d)</b> Reversing <i>B</i> reverses the signed azimuth and swaps the <i>y</i> probabilities, while the even function <i>P(+x)</i> is unchanged. Reversing <i>B</i> exchanges the signed <i>y</i> signals but leaves the even <i>+x</i> return probability unchanged.</p>",
+  "review": "<ul><li><b>Part (a), 3 points:</b> 1 point for the physical setup and assumptions of Spin phases in a z field; 1 point for the requested definitions; 1 point for the explicit result: The initial components are <i>C<sub>+</sub>(0)=C<sub>-</sub>(0)=1/√(2)</i>, and direction spinors use relative phase <i>e<sup>iφ</sup></i>. The <i>+x</i> state is <i>(|+z</i>⟩<i>+|-z</i>⟩<i>)/√(2)</i>, and the energies are <i>-μ B</i> and <i>+μ B</i>.</li><li><b>Part (b), 3 points:</b> 1 point for a correct starting equation; 1 point for intermediate algebra specific to Spin phases in a z field; 1 point for the derived result: Evolution gives <i>C<sub>±</sub>=2<sup>−1/2</sup>e<sup>± iat</sup></i>, <i>a=μ B/</i>ℏ. Therefore <i>C<sub>-</sub>/C<sub>+</sub>=e<sup>−2iat</sup></i> and <i>φ(t)=-2at</i>: the Bloch direction moves from <i>+x</i> toward <i>-y</i>. Evolution gives components <i>e<sup>+iat</sup>/√(2)</i> and <i>e<sup>−iat</sup>/√(2)</i>, so their ratio has azimuth <i>φ=-2at</i>, with <i>a=μ B/</i>ℏ.</li><li><b>Part (c), 3 points:</b> 1 point for the requested calculation; 1 point for a units, normalization, or limiting check; 1 point for the interpretation: <i>P(+x)=cos<sup>2</sup>(at)</i>, <i>P(+y)=[1-sin(2at)]/2</i>, and <i>P(-y)=[1+sin(2at)]/2</i>. At <i>t=π/(4a)</i>, the direction is <i>-y</i>. Projection gives <i>P(+x)=cos<sup>2</sup>at</i>, <i>P(+y)=[1-sin(2at)]/2</i>, and <i>P(-y)=[1+sin(2at)]/2</i>; the first quarter turn points toward <i>-y</i>.</li><li><b>Part (d), 3 points:</b> 1 point for implementing the changed condition; 1 point for the resulting prediction; 1 point for its limitation or diagnostic: Reversing <i>B</i> reverses the signed azimuth and swaps the <i>y</i> probabilities, while the even function <i>P(+x)</i> is unchanged. Reversing <i>B</i> exchanges the signed <i>y</i> signals but leaves the even <i>+x</i> return probability unchanged.</li></ul><h4>Acceptable alternatives</h4><p>State-vector, Pauli-operator, or Bloch-vector propagation is acceptable with the signed convention stated. An equivalent phase convention, basis, diagram, or normalized state earns full credit when it is declared and used consistently. A verbal derivation is acceptable only if every amplitude relation and observable implication is unambiguous.</p><h4>Common errors</h4><p>Do not miss the factor of two or reverse the <i>+y</i> and <i>-y</i> quarter-cycle result. Other common errors are adding probabilities for coherent alternatives, squaring before summing amplitudes, omitting a complex conjugate, treating a global phase as measurable, and reporting a probability outside the interval from zero to one.</p>"
+ },
+ "FRQ-17": {
+  "page": 38,
+  "why": "<p><b>(a)</b> Identify the indistinguishable <i>+z</i> and <i>-z</i> routes to the same <i>+x</i> detector event. The indistinguishable <i>+z</i> and <i>-z</i> histories must be added before the absolute square is taken.</p><p><b>(b)</b> Add the two amplitudes to obtain <i>A<sub>+x</sub>=cos(μ Bt/</i>ℏ<i>)</i>, then square. Their sum is <i>A<sub>+x</sub>=(e<sup>iat</sup>+e<sup>−iat</sup>)/2=cos at</i>, so <i>P(+x)=cos<sup>2</sup>at</i> and <i>P(-x)=sin<sup>2</sup>at</i>.</p><p><b>(c)</b> <i>P<sub>+x</sub>=cos<sup>2</sup>(μ Bt/</i>ℏ<i>)</i>, with complementary probability <i>sin<sup>2</sup>(μ Bt/</i>ℏ<i>)</i> and angular repetition rate <i>2μ B/</i>ℏ. The probability repeats when <i>at</i> changes by <i>π</i>, while the signed Bloch azimuth changes at angular rate <i>2a</i>.</p><p><b>(d)</b> Insert complete dephasing between <i>z</i> components and predict constant one-half transverse probability. Complete dephasing gives <i>1/2</i>; partial coherence <i>q</i> changes the return signal to <i>[1+Re(q e<sup>2iat</sup>)]/2</i>.</p>",
+  "review": "<ul><li><b>Part (a), 3 points:</b> 1 point for the physical setup and assumptions of Transverse return probability; 1 point for the requested definitions; 1 point for the explicit result: Identify the indistinguishable <i>+z</i> and <i>-z</i> routes to the same <i>+x</i> detector event. The indistinguishable <i>+z</i> and <i>-z</i> histories must be added before the absolute square is taken.</li><li><b>Part (b), 3 points:</b> 1 point for a correct starting equation; 1 point for intermediate algebra specific to Transverse return probability; 1 point for the derived result: Add the two amplitudes to obtain <i>A<sub>+x</sub>=cos(μ Bt/</i>ℏ<i>)</i>, then square. Their sum is <i>A<sub>+x</sub>=(e<sup>iat</sup>+e<sup>−iat</sup>)/2=cos at</i>, so <i>P(+x)=cos<sup>2</sup>at</i> and <i>P(-x)=sin<sup>2</sup>at</i>.</li><li><b>Part (c), 3 points:</b> 1 point for the requested calculation; 1 point for a units, normalization, or limiting check; 1 point for the interpretation: <i>P<sub>+x</sub>=cos<sup>2</sup>(μ Bt/</i>ℏ<i>)</i>, with complementary probability <i>sin<sup>2</sup>(μ Bt/</i>ℏ<i>)</i> and angular repetition rate <i>2μ B/</i>ℏ. The probability repeats when <i>at</i> changes by <i>π</i>, while the signed Bloch azimuth changes at angular rate <i>2a</i>.</li><li><b>Part (d), 3 points:</b> 1 point for implementing the changed condition; 1 point for the resulting prediction; 1 point for its limitation or diagnostic: Insert complete dephasing between <i>z</i> components and predict constant one-half transverse probability. Complete dephasing gives <i>1/2</i>; partial coherence <i>q</i> changes the return signal to <i>[1+Re(q e<sup>2iat</sup>)]/2</i>.</li></ul><h4>Acceptable alternatives</h4><p>Amplitude-path or Bloch-projection reasoning is acceptable if dephasing is treated separately. An equivalent phase convention, basis, diagram, or normalized state earns full credit when it is declared and used consistently. A verbal derivation is acceptable only if every amplitude relation and observable implication is unambiguous.</p><h4>Common errors</h4><p>Do not square each <i>z</i>-route before adding when no which-route record exists. Other common errors are adding probabilities for coherent alternatives, squaring before summing amplitudes, omitting a complex conjugate, treating a global phase as measurable, and reporting a probability outside the interval from zero to one.</p>"
+ },
+ "FRQ-18": {
+  "page": 39,
+  "why": "<p><b>(a)</b> The initial polar angle is fixed by populations; <i>φ<sub>0</sub></i> is the relative phase, not a global phase. Write <i>|ψ(0)</i>⟩<i>=cos(θ/2)|+z</i>⟩<i>+e<sup>iφ</sup><sub>0</sub>sin(θ/2)|-z</i>⟩.</p><p><b>(b)</b> After time <i>t</i>, dividing the lower component by the upper gives <i>e<sup>i[φ</sup><sub>0</sub><sup>−2μ Bt/</sup></i><sup>ℏ</sup><i><sup>]</sup></i>, so <i>φ(t)=φ<sub>0</sub>-2μ Bt/</i>ℏ. The component ratio becomes <i>e<sup>i(φ</sup><sub>0</sub><sup>−2μ Bt/</sup></i><sup>ℏ</sup><i><sup>)</sup>tan(θ/2)</i>, directly fixing the signed azimuth.</p><p><b>(c)</b> The Bloch vector remains at polar angle <i>θ</i>, conserves <i>s<sub>z</sub>=cosθ</i>, and rotates in the negative-azimuthal sense for <i>μ B&gt;0</i>. The polar angle, norm, energy populations, and <i>s<sub>z</sub>=cosθ</i> remain fixed under this longitudinal field.</p><p><b>(d)</b> Longitudinal relaxation changes <i>s<sub>z</sub></i> toward equilibrium; pure dephasing damps <i>s<sub>x</sub>,s<sub>y</sub></i> without initially changing <i>s<sub>z</sub></i>. Reversing <i>B</i> reverses the phase sense. Pure dephasing damps transverse contrast at fixed populations; longitudinal relaxation also moves <i>s<sub>z</sub></i> toward its equilibrium value.</p>",
+  "review": "<ul><li><b>Part (a), 3 points:</b> 1 point for the physical setup and assumptions of Bloch precession; 1 point for the requested definitions; 1 point for the explicit result: The initial polar angle is fixed by populations; <i>φ<sub>0</sub></i> is the relative phase, not a global phase. Write <i>|ψ(0)</i>⟩<i>=cos(θ/2)|+z</i>⟩<i>+e<sup>iφ</sup><sub>0</sub>sin(θ/2)|-z</i>⟩.</li><li><b>Part (b), 3 points:</b> 1 point for a correct starting equation; 1 point for intermediate algebra specific to Bloch precession; 1 point for the derived result: After time <i>t</i>, dividing the lower component by the upper gives <i>e<sup>i[φ</sup><sub>0</sub><sup>−2μ Bt/</sup></i><sup>ℏ</sup><i><sup>]</sup></i>, so <i>φ(t)=φ<sub>0</sub>-2μ Bt/</i>ℏ. The component ratio becomes <i>e<sup>i(φ</sup><sub>0</sub><sup>−2μ Bt/</sup></i><sup>ℏ</sup><i><sup>)</sup>tan(θ/2)</i>, directly fixing the signed azimuth.</li><li><b>Part (c), 3 points:</b> 1 point for the requested calculation; 1 point for a units, normalization, or limiting check; 1 point for the interpretation: The Bloch vector remains at polar angle <i>θ</i>, conserves <i>s<sub>z</sub>=cosθ</i>, and rotates in the negative-azimuthal sense for <i>μ B&gt;0</i>. The polar angle, norm, energy populations, and <i>s<sub>z</sub>=cosθ</i> remain fixed under this longitudinal field.</li><li><b>Part (d), 3 points:</b> 1 point for implementing the changed condition; 1 point for the resulting prediction; 1 point for its limitation or diagnostic: Longitudinal relaxation changes <i>s<sub>z</sub></i> toward equilibrium; pure dephasing damps <i>s<sub>x</sub>,s<sub>y</sub></i> without initially changing <i>s<sub>z</sub></i>. Reversing <i>B</i> reverses the phase sense. Pure dephasing damps transverse contrast at fixed populations; longitudinal relaxation also moves <i>s<sub>z</sub></i> toward its equilibrium value.</li></ul><h4>Acceptable alternatives</h4><p>A commutator or component-ratio derivation is acceptable if it gives the signed rate and conserved latitude. An equivalent phase convention, basis, diagram, or normalized state earns full credit when it is declared and used consistently. A verbal derivation is acceptable only if every amplitude relation and observable implication is unambiguous.</p><h4>Common errors</h4><p>Do not treat the global phase as azimuth or let pure dephasing change the longitudinal population by definition. Other common errors are adding probabilities for coherent alternatives, squaring before summing amplitudes, omitting a complex conjugate, treating a global phase as measurable, and reporting a probability outside the interval from zero to one.</p>"
+ },
+ "FRQ-19": {
+  "page": 40,
+  "why": "<p><b>(a)</b> The local energies are <i>E<sub>±</sub>(z)=-/+μ B(z)</i>. A uniform <i>B</i> has zero spatial gradient, whereas nonuniform <i>B(z)</i> can exert opposite center-of-mass forces. For local eigenstates, <i>E<sub>±</sub>(z)=-/+μ B(z)</i>; constant <i>B</i> has no spatial energy gradient.</p><p><b>(b)</b> For arbitrary initial amplitudes, uniform-field evolution gives <i>C<sub>+</sub>(t)=C<sub>+</sub>(0)e<sup>+iμ Bt/</sup></i><sup>ℏ</sup> and <i>C<sub>-</sub>(t)=C<sub>-</sub>(0)e<sup>−iμ Bt/</sup></i><sup>ℏ</sup>. Therefore <i>C<sub>-</sub>(t)/C<sub>+</sub>(t)=[C<sub>-</sub>(0)/C<sub>+</sub>(0)]e<sup>−2iμ Bt/</sup></i><sup>ℏ</sup>: populations remain fixed while transverse phase rotates. The factor of two belongs to the relative phase because the two component phases have opposite signs. A uniform field changes no center-of-mass momentum in this ideal model because both energy gradients vanish.</p><p><b>(c)</b> A gradient gives <i>F<sub>±</sub>=-dE<sub>±</sub>/dz=±μ dB/dz</i>, correlating the two spin labels with distinct path packets and potentially leaving which-path information. A gradient gives <i>F<sub>±</sub>=-∂<sub>z</sub>E<sub>±</sub>=±μ dB/dz</i>, correlating spin labels with distinct path wave packets.</p><p><b>(d)</b> Recovering the phase signal requires recombining the spatial modes with matched phases and erasing all path records; a spin echo can refocus reversible static phase spread but not an orthogonal environmental record. Recovering a fringe requires overlapping the spatial modes and erasing every path record; an echo can refocus reversible static phase spread but not an irreversible record.</p>",
+  "review": "<ul><li><b>Part (a), 3 points:</b> 1 point for the physical setup and assumptions of Uniform field versus gradient; 1 point for the requested definitions; 1 point for the explicit result: The local energies are <i>E<sub>±</sub>(z)=-/+μ B(z)</i>. A uniform <i>B</i> has zero spatial gradient, whereas nonuniform <i>B(z)</i> can exert opposite center-of-mass forces. For local eigenstates, <i>E<sub>±</sub>(z)=-/+μ B(z)</i>; constant <i>B</i> has no spatial energy gradient.</li><li><b>Part (b), 3 points:</b> 1 point for a correct starting equation; 1 point for intermediate algebra specific to Uniform field versus gradient; 1 point for the derived result: For arbitrary initial amplitudes, uniform-field evolution gives</li></ul><p><i>C<sub>+</sub>(t)=C<sub>+</sub>(0)e<sup>+iμ Bt/</sup></i><sup>ℏ</sup> and <i>C<sub>-</sub>(t)=C<sub>-</sub>(0)e<sup>−iμ Bt/</sup></i><sup>ℏ</sup>. Therefore <i>C<sub>-</sub>(t)/C<sub>+</sub>(t)=[C<sub>-</sub>(0)/C<sub>+</sub>(0)]e<sup>−2iμ Bt/</sup></i><sup>ℏ</sup>: populations remain fixed while transverse phase rotates. The factor of two belongs to the relative phase because the two component phases have opposite signs. A uniform field changes no center-of-mass momentum in this ideal model because both energy gradients vanish.</p><ul><li><b>Part (c), 3 points:</b> 1 point for the requested calculation; 1 point for a units, normalization, or limiting check; 1 point for the interpretation: A gradient gives <i>F<sub>±</sub>=-dE<sub>±</sub>/dz=±μ dB/dz</i>, correlating the two spin labels with distinct path packets and potentially leaving which-path information. A gradient gives <i>F<sub>±</sub>=-∂<sub>z</sub>E<sub>±</sub>=±μ dB/dz</i>, correlating spin labels with distinct path wave packets.</li><li><b>Part (d), 3 points:</b> 1 point for implementing the changed condition; 1 point for the resulting prediction; 1 point for its limitation or diagnostic: Recovering the phase signal requires recombining the spatial modes with matched phases and erasing all path records; a spin echo can refocus reversible static phase spread but not an orthogonal environmental record. Recovering a fringe requires overlapping the spatial modes and erasing every path record; an echo can refocus reversible static phase spread but not an irreversible record.</li></ul><h4>Acceptable alternatives</h4><p>Energy-gradient or wave-packet phase-gradient reasoning is acceptable if internal and translational effects are separated. An equivalent phase convention, basis, diagram, or normalized state earns full credit when it is declared and used consistently. A verbal derivation is acceptable only if every amplitude relation and observable implication is unambiguous.</p><h4>Common errors</h4><p>Do not claim a spatially uniform field produces Stern-Gerlach separation. Other common errors are adding probabilities for coherent alternatives, squaring before summing amplitudes, omitting a complex conjugate, treating a global phase as measurable, and reporting a probability outside the interval from zero to one.</p>"
+ },
+ "FRQ-20": {
+  "page": 41,
+  "why": "<p><b>(a)</b> Identify the three distinct model errors and the relevant observable in each claim. Exact rest means an extended momentum eigenstate, a constant potential has zero gradient, and transverse spin follows the energy difference rather than either component phase alone.</p><p><b>(b)</b> A definite momentum-energy plane wave is delocalized; force is <i>-</i> ∇ <i>V</i>, so a universal constant potential contributes only global phase; spin direction depends on the relative phase of levels split by <i>2μ B</i>. Use the plane-wave Fourier relation, Ehrenfest force equation, and component ratio under <i>H=-μ Bσ<sub>z</sub></i> as three independent corrections.</p><p><b>(c)</b> For a narrow free packet, ⟨ <i>x</i>⟩<i>(t)=x<sub>0</sub>+p<sub>0</sub>t/M</i>, while its width evolves separately. Applying constant <i>V<sub>0</sub></i> to one arm for time <i>T</i> gives <i>Δφ=-V<sub>0</sub>T/</i>ℏ and balanced-port probability <i>P<sub>+</sub>=[1+cos(Δφ)]/2</i>. For a <i>+x</i> spin, <i>C<sub>-</sub>/C<sub>+</sub>=e<sup>−2iμ Bt/</sup></i><sup>ℏ</sup>, so <i>φ(t)=-2μ Bt/</i>ℏ and <i>P(+x)=cos<sup>2</sup>(μ Bt/</i>ℏ<i>)</i>. These are translation, one-arm phase, and signed-precession predictions. These observables test three different structures: the phase gradient fixes packet motion, a branch-dependent scalar offset fixes interferometer phase, and an internal energy difference fixes the signed spin azimuth. None follows from a universal global-phase slogan alone.</p><p><b>(d)</b> A finite packet translates and spreads; a potential gradient adds acceleration or deflection; dephasing multiplies the transverse spin contrast by a coherence envelope without changing the ideal Hamiltonian frequency. A finite packet spreads, a gradient accelerates or deflects it, and dephasing reduces spin-fringe contrast without changing the unitary precession frequency itself.</p>",
+  "review": "<ul><li><b>Part (a), 3 points:</b> 1 point for the physical setup and assumptions of Integrated time-evolution audit; 1 point for the requested definitions; 1 point for the explicit result: Identify the three distinct model errors and the relevant observable in each claim. Exact rest means an extended momentum eigenstate, a constant potential has zero gradient, and transverse spin follows the energy difference rather than either component phase alone.</li><li><b>Part (b), 3 points:</b> 1 point for a correct starting equation; 1 point for intermediate algebra specific to Integrated time-evolution audit; 1 point for the derived result: A definite momentum-energy plane wave is delocalized; force is <i>-</i> ∇ <i>V</i>, so a universal constant potential contributes only global phase; spin direction depends on the relative phase of levels split by <i>2μ B</i>. Use the plane-wave Fourier relation, Ehrenfest force equation, and component ratio under <i>H=-μ Bσ<sub>z</sub></i> as three independent corrections.</li><li><b>Part (c), 3 points:</b> 1 point for the requested calculation; 1 point for a units, normalization, or limiting check; 1 point for the interpretation: For a narrow free packet, ⟨ <i>x</i>⟩<i>(t)=x<sub>0</sub>+p<sub>0</sub>t/M</i>, while its width evolves separately. Applying constant <i>V<sub>0</sub></i> to one arm for time <i>T</i> gives <i>Δφ=-V<sub>0</sub>T/</i>ℏ and balanced-port probability <i>P<sub>+</sub>=[1+cos(Δφ)]/2</i>. For a <i>+x</i> spin, <i>C<sub>-</sub>/C<sub>+</sub>=e<sup>−2iμ Bt/</sup></i><sup>ℏ</sup>, so <i>φ(t)=-2μ Bt/</i>ℏ and <i>P(+x)=cos<sup>2</sup>(μ Bt/</i>ℏ<i>)</i>. These are translation, one-arm phase, and signed-precession predictions. These observables test three different structures: the phase gradient fixes packet motion, a branch-dependent scalar offset fixes interferometer phase, and an internal energy difference fixes the signed spin azimuth. None follows from a universal global-phase slogan alone.</li><li><b>Part (d), 3 points:</b> 1 point for implementing the changed condition; 1 point for the resulting prediction; 1 point for its limitation or diagnostic: A finite packet translates and spreads; a potential gradient adds acceleration or deflection; dephasing multiplies the transverse spin contrast by a coherence envelope without changing the ideal Hamiltonian frequency. A finite packet spreads, a gradient accelerates or deflects it, and dephasing reduces spin-fringe contrast without changing the unitary precession frequency itself.</li></ul><h4>Acceptable alternatives</h4><p>Any coherent synthesis is acceptable if all three claims are corrected by distinct equations and observable tests. An equivalent phase convention, basis, diagram, or normalized state earns full credit when it is declared and used consistently. A verbal derivation is acceptable only if every amplitude relation and observable implication is unambiguous.</p><h4>Common errors</h4><p>Do not use one generic phase slogan in place of the three distinct localization, force, and spin calculations. Other common errors are adding probabilities for coherent alternatives, squaring before summing amplitudes, omitting a complex conjugate, treating a global phase as measurable, and reporting a probability outside the interval from zero to one.</p>"
+ }
+});

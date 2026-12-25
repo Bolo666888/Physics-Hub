@@ -1,0 +1,602 @@
+Feynman.add('3-21', 'answers', {
+ "MCQ-01": {
+  "answer": "B",
+  "page": 3,
+  "why": "<p>Minimal magnetic coupling attaches the dimensionless signed phase <i>q∫</i> <b><i>A</i></b> <i>· d</i> <b><i>s</i></b> <i>/</i>ℏ to a path amplitude. Deeper check: Reverse the loop orientation and track the interference phase without changing the enclosed flux magnitude.</p>",
+  "other": {
+   "A": "<p>Magnetic field naturally integrates through an area, and the proposed inverse charge has incorrect dimensions.</p>",
+   "C": "<p>A static vector potential modifies phase rather than exponentially absorbing probability.</p>",
+   "D": "<p>Scalar potential contributes through time evolution, not the displayed spatial vector line integral.</p>"
+  }
+ },
+ "MCQ-02": {
+  "answer": "C",
+  "page": 3,
+  "why": "<p>Mechanical momentum is canonical momentum minus <i>q</i> <b><i>A</i></b>, and kinetic energy is its ordered square divided by <i>2m</i>. Deeper check: Set both electromagnetic potentials to zero and recover the free Schrödinger equation.</p>",
+  "other": {
+   "A": "<p>A first power of momentum divided by mass is velocity and cannot be the Hamiltonian.</p>",
+   "B": "<p>Expanding the square includes derivative-A and A-derivative cross terms plus <i>q<sup>2</sup>A<sup>2</sup>/(2m)</i>.</p>",
+   "D": "<p>A vector magnetic field cannot simply be added to a scalar orbital Hamiltonian without a coupling such as a moment.</p>"
+  }
+ },
+ "MCQ-03": {
+  "answer": "A",
+  "page": 3,
+  "why": "<p>The phase gradient adds <i>q</i> ∇ <i>χ</i>, canceling the added vector potential in <i>(-i</i>ℏ ∇ <i>-q</i> <b><i>A</i></b> <i>')ψ'</i>. Deeper check: Use the invariant combination to prove current is gauge independent.</p>",
+  "other": {
+   "B": "<p>A real exponential would alter probability density under a gauge convention change.</p>",
+   "C": "<p>Scalar and vector quantities cannot be added in the proposed way.</p>",
+   "D": "<p>Leaving the wavefunction unchanged makes covariant momentum and current gauge dependent.</p>"
+  }
+ },
+ "MCQ-04": {
+  "answer": "B",
+  "page": 4,
+  "why": "<p>Local A changes with gauge, but line-integral phase around a loop is tied to magnetic flux and can shift coherent fringes. Deeper check: Explain why gauge redundancy is a consistency principle rather than experimental indeterminacy.</p>",
+  "other": {
+   "A": "<p>A point value of A can be changed by adding a gradient without changing fields.</p>",
+   "C": "<p>Field-free paths can retain a nontrivial relative phase when their closed loop encloses flux.</p>",
+   "D": "<p>Neutral particles have q=0 in this minimal orbital coupling, and force depends on fields rather than A alone.</p>"
+  }
+ },
+ "MCQ-05": {
+  "answer": "B",
+  "page": 4,
+  "why": "<p>Coordinate-dependent multiplication by A does not commute with differentiation; the product rule creates derivative-of-A and A-gradient terms. Deeper check: Expand the one-dimensional operator on a test wavefunction to display every term.</p>",
+  "other": {
+   "A": "<p>A is a potential field, not a probability.</p>",
+   "C": "<p>The noncommutation is mathematical and changes the resulting differential operator.</p>",
+   "D": "<p>Ordered expansion still contains the positive <i>q<sup>2</sup>A<sup>2</sup></i> contribution.</p>"
+  }
+ },
+ "MCQ-06": {
+  "answer": "C",
+  "page": 4,
+  "why": "<p>The divergence is net outward flux per volume, so a density decrease balances positive outward flow. Deeper check: Apply the integral form to a detector absorbing all outward probability.</p>",
+  "other": {
+   "A": "<p>A scalar continuity balance needs the divergence of current.</p>",
+   "B": "<p>Closed quantum evolution has no arbitrary unit source and cannot depend on A alone.</p>",
+   "D": "<p>Density gradient and current time derivative do not share the continuity equation's dimensions.</p>"
+  }
+ },
+ "MCQ-07": {
+  "answer": "C",
+  "page": 4,
+  "why": "<p>The antisymmetric derivative combination is real after division by i, and the A term makes the result gauge invariant. Deeper check: Show explicitly how gauge-dependent pieces cancel.</p>",
+  "other": {
+   "A": "<p>The symmetric derivative measures a density gradient and the plus A sign fails the stated minimal-coupling convention.</p>",
+   "B": "<p>A alone is gauge dependent and cannot describe all current.</p>",
+   "D": "<p>Charge density is not a vector probability flux.</p>"
+  }
+ },
+ "MCQ-08": {
+  "answer": "B",
+  "page": 5,
+  "why": "<p>Continuity with <i>∂<sub>t</sub>ρ=0</i> requires only ∇ <i>·</i> <b><i>j</i></b> <i>=0</i>; uniform or circulating steady flow qualifies. Deeper check: Put the plane wave on a ring and determine the allowed k values.</p>",
+  "other": {
+   "A": "<p>Current entering and leaving a small region can balance.</p>",
+   "C": "<p>A stationary density can accompany a spatial phase gradient.</p>",
+   "D": "<p>Physical probability current is real.</p>"
+  }
+ },
+ "MCQ-09": {
+  "answer": "D",
+  "page": 5,
+  "why": "<p>Each unit of probability transports signed charge q, so multiplying preserves direction conventions and supplies charge-current units. Deeper check: Compare electron current with positive Cooper-pair-hole conventions and state the signed charge used.</p>",
+  "other": {
+   "A": "<p>Neutral probability flow should give zero charge current rather than divergence.</p>",
+   "B": "<p>Squaring loses direction and has incorrect units.</p>",
+   "C": "<p>Mass multiplication is related to mass transport, not electric charge transport.</p>"
+  }
+ },
+ "MCQ-10": {
+  "answer": "A",
+  "page": 5,
+  "why": "<p>The canonical Lagrangian momentum is <i>m</i> <b><i>v</i></b> <i>+q</i> <b><i>A</i></b>, so mass times velocity is the stated difference. Deeper check: Explain why canonical momentum remains useful as a translation generator.</p>",
+  "other": {
+   "B": "<p>Electromagnetic coupling is proportional to charge and qA has momentum units.</p>",
+   "C": "<p>Charge multiplication has wrong dimensions and omits A.</p>",
+   "D": "<p>Equality holds only when the relevant A vanishes.</p>"
+  }
+ },
+ "MCQ-11": {
+  "answer": "D",
+  "page": 6,
+  "why": "<p>At the instant, <i>-i</i>ℏ ∇ <i>ψ</i> is continuous, while <i>p<sub>mech</sub>=p<sub>can</sub>-qA</i> changes by <i>-qΔ A</i>. Deeper check: Integrate the electric force over the rapid change and recover the mechanical-momentum impulse.</p>",
+  "other": {
+   "A": "<p>A time-changing A produces an electric field and can impart mechanical impulse.</p>",
+   "B": "<p>Probability density remains nonnegative and is not set by vector direction.</p>",
+   "C": "<p>Mass is a fixed parameter in this model.</p>"
+  }
+ },
+ "MCQ-12": {
+  "answer": "B",
+  "page": 6,
+  "why": "<p>With <b><i>π</i></b> <i>=</i> <b><i>p</i></b> <i>-q</i> <b><i>A</i></b>, canonical commutators with coordinate-dependent A leave <i>i</i>ℏ <i>q</i> times the magnetic-field component. Deeper check: Connect the noncommutation to quantized cyclotron motion without deriving the full spectrum.</p>",
+  "other": {
+   "A": "<p>Canonical derivatives still commute in ordinary Cartesian coordinates.</p>",
+   "C": "<p>Mass remains a scalar parameter.</p>",
+   "D": "<p>Normalization does not impose equality of velocity components.</p>"
+  }
+ },
+ "MCQ-13": {
+  "answer": "C",
+  "page": 6,
+  "why": "<p>The Born rule predicts frequencies of localized outcomes from repeated identical preparations; density is not literal divisibility of one particle. Deeper check: Explain how many repetitions reconstruct the two-lobe density.</p>",
+  "other": {
+   "A": "<p>Detection arrives in whole-particle charge units rather than fractional pieces of one event.</p>",
+   "B": "<p>The amplitude is <i>ψ</i>, while its absolute square discards absolute phase.</p>",
+   "D": "<p>A single-particle state does not count multiple particles.</p>"
+  }
+ },
+ "MCQ-14": {
+  "answer": "D",
+  "page": 7,
+  "why": "<p>The complex field summarizes collective coherence of many overlapping pairs; its phase gradient controls current. Deeper check: Distinguish global phase convention from a measurable phase difference across a junction.</p>",
+  "other": {
+   "A": "<p>One electron cannot account for macroscopic pair density and stiffness.</p>",
+   "B": "<p>Removing phase would erase supercurrent, winding, and interference.</p>",
+   "C": "<p>An exact many-electron state depends on all particle coordinates or equivalent field variables.</p>"
+  }
+ },
+ "MCQ-15": {
+  "answer": "B",
+  "page": 7,
+  "why": "<p>Two correlated electrons contribute their charges while their combined quantum numbers permit bosonic collective behavior. Deeper check: Explain how the superfluid-density decrease affects penetration depth.</p>",
+  "other": {
+   "A": "<p>Pairing combines two electrons rather than changing one electron's charge.</p>",
+   "C": "<p>Conventional pairs are extended and strongly overlap in a dense electronic system.</p>",
+   "D": "<p>Spin cancellation does not cancel two equal negative electric charges.</p>"
+  }
+ },
+ "MCQ-16": {
+  "answer": "C",
+  "page": 7,
+  "why": "<p>The coherent many-body state lacks accessible low-energy decay channels for the current under subcritical conditions. Deeper check: Discuss how temperature and sample geometry affect the phase-slip rate.</p>",
+  "other": {
+   "A": "<p>Interactions help create pairing and need not vanish.</p>",
+   "B": "<p>Zero resistance means no sustained voltage is required for steady current, not infinite field.</p>",
+   "D": "<p>Pairs have finite effective mass and respond dynamically.</p>"
+  }
+ },
+ "MCQ-17": {
+  "answer": "D",
+  "page": 8,
+  "why": "<p>A perfect conductor can preserve initial flux, whereas a superconductor develops screening current and approaches a field-expelled equilibrium state. Deeper check: Explain why this thermodynamic history test separates superconductivity from ideal conductivity.</p>",
+  "other": {
+   "A": "<p>Persistent current is precisely possible after voltage is removed.</p>",
+   "B": "<p>Flux freezing is the perfect-conductor expectation that Meissner behavior goes beyond.</p>",
+   "C": "<p>Gauge choice can leave nonzero A even when bulk B is screened.</p>"
+  }
+ },
+ "MCQ-18": {
+  "answer": "B",
+  "page": 8,
+  "why": "<p>The penetration equation has two exponentials; bounded bulk behavior selects the decaying solution with length <i>λ<sub>L</sub></i>. Deeper check: Compare penetration depth just below the transition with its low-temperature value.</p>",
+  "other": {
+   "A": "<p>The growing branch violates the thick-sample boundary condition.</p>",
+   "C": "<p>A linear approximation is valid only very near the surface and not globally.</p>",
+   "D": "<p>Finite penetration depth implies continuous nonzero field near the surface.</p>"
+  }
+ },
+ "MCQ-19": {
+  "answer": "A",
+  "page": 8,
+  "why": "<p>The order parameter must return to the same complex value, so its phase may change by any integer multiple of <i>2π</i>. Deeper check: Relate phase slips to voltage pulses through the phase-evolution relation.</p>",
+  "other": {
+   "B": "<p>Multiply connected loops can have nonzero integer winding.</p>",
+   "C": "<p>Phase is dimensionless and its direct line integral is not the winding relation.</p>",
+   "D": "<p>Single-valuedness selects integer multiples, not reciprocal fractions.</p>"
+  }
+ },
+ "MCQ-20": {
+  "answer": "C",
+  "page": 9,
+  "why": "<p>Zero-current phase winding gives <i>|q<sub>pair</sub>|Φ=nh</i>, and <i>|q<sub>pair</sub>|=2e</i>. Deeper check: Explain how the measured period supports charge-<i>2e</i> pairing.</p>",
+  "other": {
+   "A": "<p>An h/e period would correspond to coherent charge magnitude e in this simple derivation.</p>",
+   "B": "<p>The product has wrong flux dimensions.</p>",
+   "D": "<p>Since <i>h=2π</i>ℏ, one quantum is <i>2π</i>ℏ<i>/(2e)=h/(2e)</i>, not the smaller value.</p>"
+  }
+ },
+ "MCQ-21": {
+  "answer": "A",
+  "page": 9,
+  "why": "<p>Phase winding quantizes <i>m∮</i> <b><i>v</i></b> <i>· d</i> <b><i>l</i></b> <i>+qΦ</i>; bare flux alone follows only when the circulation term is negligible. Deeper check: Draw contours in a ring and identify which support persistent fluxoid sectors.</p>",
+  "other": {
+   "B": "<p>Finite penetration or thin geometry can leave nonzero current and shift bare flux.</p>",
+   "C": "<p>Quantization applies to an integrated topological quantity, not local field magnitude.</p>",
+   "D": "<p>Single-point canonical momentum is gauge dependent and not a winding invariant.</p>"
+  }
+ },
+ "MCQ-22": {
+  "answer": "D",
+  "page": 9,
+  "why": "<p>The imaginary part of Schrödinger's equation yields continuity with current <i>ρ</i> <b><i>v</i></b>. Deeper check: Use the derivative to expand the acceleration of a one-dimensional velocity field.</p>",
+  "other": {
+   "A": "<p>A divergence is required to turn vector flux into local scalar balance.</p>",
+   "B": "<p>Phase gradient contributes through velocity but is not itself the complete flux.</p>",
+   "C": "<p>Quantum pressure belongs to the real phase equation and does not create probability.</p>"
+  }
+ },
+ "MCQ-23": {
+  "answer": "D",
+  "page": 10,
+  "why": "<p>Separating the real Schrödinger equation leaves a density-curvature term with energy dimensions and explicit ℏ<i><sup>2</sup></i>. Deeper check: Estimate the magnitude of Q for density varying on length L.</p>",
+  "other": {
+   "A": "<p>The Lorentz magnetic force is separate and vector valued.</p>",
+   "B": "<p>Density rate does not have energy units under the proposed multiplication.</p>",
+   "C": "<p>Interactions can add pressure, but the named quantum term specifically comes from amplitude gradients.</p>"
+  }
+ },
+ "MCQ-24": {
+  "answer": "B",
+  "page": 10,
+  "why": "<p>Weak coherent pair tunneling produces a <i>2π</i>-periodic odd function whose leading ideal form is <i>J<sub>c</sub>sinδ</i>. Deeper check: Distinguish the zero-voltage dc effect from the constant-voltage ac effect.</p>",
+  "other": {
+   "A": "<p>A squared phase is neither periodic nor odd.</p>",
+   "C": "<p>Normal quasiparticle current can coexist, but it is not the Josephson supercurrent relation.</p>",
+   "D": "<p>Hyperbolic cosine is unbounded and even, contradicting the ideal junction symmetry.</p>"
+  }
+ },
+ "MCQ-25": {
+  "answer": "A",
+  "page": 10,
+  "why": "<p>Endpoint order-parameter phases shift under gauge transformations, while the link integral shifts oppositely, preserving the physical junction phase. Deeper check: Derive the symmetric two-junction envelope <i>2J<sub>c</sub>|cos(πΦ/Φ<sub>0</sub>)|</i>.</p>",
+  "other": {
+   "B": "<p>Normalization concerns amplitude magnitude and does not repair gauge phase.</p>",
+   "C": "<p>Absolute phase depends on convention; only appropriate differences are observable.</p>",
+   "D": "<p>Magnetic phase directly modulates coherent tunneling.</p>"
+  }
+ },
+ "MCQ-26": {
+  "answer": "A",
+  "page": 11,
+  "why": "<p>The difference of path integrals is the closed integral <i>q∮</i> <b><i>A</i></b> <i>· d</i> <b><i>l</i></b> <i>/</i>ℏ<i>=qΦ/</i>ℏ by Stokes' theorem. Deeper check: Reverse the loop orientation and track the interference phase without changing the enclosed flux magnitude.</p>",
+  "other": {
+   "B": "<p>Probability is squared only after adding amplitudes; the phase itself remains linear in flux.</p>",
+   "C": "<p>The proposed reciprocal expression is not dimensionless.</p>",
+   "D": "<p>A gauge can remove local A in some regions but cannot erase a nonzero gauge-invariant closed-loop phase.</p>"
+  }
+ },
+ "MCQ-27": {
+  "answer": "B",
+  "page": 11,
+  "why": "<p>Electric potential energy is signed charge times scalar potential, consistent with <b><i>E</i></b> <i>=-</i> ∇ <i>φ-∂<sub>t</sub></i> <b><i>A</i></b>. Deeper check: Set both electromagnetic potentials to zero and recover the free Schrödinger equation.</p>",
+  "other": {
+   "A": "<p>Potential divided by charge is not an energy.</p>",
+   "C": "<p>The gradient produces part of the electric force, not the Hamiltonian's scalar potential energy.</p>",
+   "D": "<p>Minimal electromagnetic coupling contains a term linear in <i>φ</i>, not the proposed square.</p>"
+  }
+ },
+ "MCQ-28": {
+  "answer": "D",
+  "page": 11,
+  "why": "<p>Gauge transformation adds <i>q</i> ∇ <i>χ</i> to ℏ ∇ <i>θ</i> and the same amount to <i>q</i> <b><i>A</i></b>, so their difference remains fixed. Deeper check: Use the invariant combination to prove current is gauge independent.</p>",
+  "other": {
+   "A": "<p>The sum doubles the gauge-dependent addition rather than canceling it.</p>",
+   "B": "<p>A phase and an energy-like <i>qA<sup>2</sup></i> term cannot form the velocity momentum.</p>",
+   "C": "<p>Density is invariant already and does not supply the compensating phase gradient.</p>"
+  }
+ },
+ "MCQ-29": {
+  "answer": "A",
+  "page": 11,
+  "why": "<p>Consistent transformation changes intermediate phases but preserves complete amplitudes and their absolute-square detector probabilities. Deeper check: Explain why gauge redundancy is a consistency principle rather than experimental indeterminacy.</p>",
+  "other": {
+   "B": "<p>The wavefunction phase must transform, so its canonical gradient does not remain fixed.</p>",
+   "C": "<p>An open-path integral is gauge dependent; endpoint state phases complete the invariant prediction.</p>",
+   "D": "<p>Representations and state components must transform together to preserve matrix predictions.</p>"
+  }
+ },
+ "MCQ-30": {
+  "answer": "C",
+  "page": 12,
+  "why": "<p>Spatial derivatives of a constant A are zero, although A still multiplies momentum and contributes its square. Deeper check: Expand the one-dimensional operator on a test wavefunction to display every term.</p>",
+  "other": {
+   "A": "<p>Uniform A commutes with derivatives but leaves two equal cross terms.</p>",
+   "B": "<p>In simply connected free space it may be gauged away, yet topology or boundary conditions can retain a phase effect.</p>",
+   "D": "<p>A nonzero constant vector has a nonzero square.</p>"
+  }
+ },
+ "MCQ-31": {
+  "answer": "B",
+  "page": 12,
+  "why": "<p>The divergence theorem converts the volume integral of ∇ <i>·</i> <b><i>j</i></b> into <i>∮</i> <b><i>j</i></b> <i>· d</i> <b><i>S</i></b>. Deeper check: Apply the integral form to a detector absorbing all outward probability.</p>",
+  "other": {
+   "A": "<p>Subregion probability can change while global normalization remains fixed.</p>",
+   "C": "<p>Flux balances the rate of change, not the probability itself.</p>",
+   "D": "<p>Quantum amplitude flow can cross a boundary regardless of whether local B is present.</p>"
+  }
+ },
+ "MCQ-32": {
+  "answer": "C",
+  "page": 12,
+  "why": "<p>Substitution cancels amplitude-gradient terms and leaves density times gauge-invariant mechanical velocity. Deeper check: Show explicitly how gauge-dependent pieces cancel.</p>",
+  "other": {
+   "A": "<p>Only phase gradient carries momentum dimensions; absolute phase cannot define velocity.</p>",
+   "B": "<p>The two proposed terms have incompatible dimensions and wrong gauge behavior.</p>",
+   "D": "<p>Both phase and A terms are required with a relative minus sign.</p>"
+  }
+ },
+ "MCQ-33": {
+  "answer": "B",
+  "page": 13,
+  "why": "<p>The plane-wave phase gradient yields <i>j=ρ<sub>0</sub></i>ℏ <i>k/m</i> while its absolute square stays constant. Deeper check: Put the plane wave on a ring and determine the allowed k values.</p>",
+  "other": {
+   "A": "<p>A constant phase produces zero velocity.</p>",
+   "C": "<p>A real standing wave combines opposite momenta and has no net current.</p>",
+   "D": "<p>The zero state is not normalized and carries no flow.</p>"
+  }
+ },
+ "MCQ-34": {
+  "answer": "A",
+  "page": 13,
+  "why": "<p>For electrons <i>q=-e</i>, so <b><i>J</i></b> <i>=q</i> <b><i>j</i></b> reverses the probability-flow direction. Deeper check: Compare electron current with positive Cooper-pair-hole conventions and state the signed charge used.</p>",
+  "other": {
+   "B": "<p>Signed charge makes charge and probability currents opposite.</p>",
+   "C": "<p>Negative charge reverses current direction; it does not eliminate transport.</p>",
+   "D": "<p>No perpendicular direction follows unless a field and dynamics are specified.</p>"
+  }
+ },
+ "MCQ-35": {
+  "answer": "D",
+  "page": 13,
+  "why": "<p>Kinetic energy is <i>p<sub>mech</sub><sup>2</sup>/(2m)</i> and velocity is <i>p<sub>mech</sub>/m</i>. Deeper check: Explain why canonical momentum remains useful as a translation generator.</p>",
+  "other": {
+   "A": "<p>Canonical momentum is gauge dependent and must combine with A for velocity.</p>",
+   "B": "<p>No averaging rule produces the covariant momentum.</p>",
+   "C": "<p>Magnetic field and momentum have different units and roles.</p>"
+  }
+ },
+ "MCQ-36": {
+  "answer": "C",
+  "page": 14,
+  "why": "<p>Electromagnetic definitions give <b><i>E</i></b> <i>=-</i> ∇ <i>φ-∂<sub>t</sub></i> <b><i>A</i></b>, so time variation matters even with zero curl. Deeper check: Integrate the electric force over the rapid change and recover the mechanical-momentum impulse.</p>",
+  "other": {
+   "A": "<p>Magnetic field is ∇ <i>× A</i>, not its negative time derivative.</p>",
+   "B": "<p>The curl of A is B.</p>",
+   "D": "<p>Zero instantaneous B does not imply zero electric field during a changing A.</p>"
+  }
+ },
+ "MCQ-37": {
+  "answer": "D",
+  "page": 14,
+  "why": "<p>The commutator depends on the curl of A, namely B; zero B removes the local noncommutation term. Deeper check: Connect the noncommutation to quantized cyclotron motion without deriving the full spectrum.</p>",
+  "other": {
+   "A": "<p>No mass-only term arises from canonical algebra.</p>",
+   "B": "<p>Derivative-A contributions cancel when the curl is zero.</p>",
+   "C": "<p>The mechanical commutator is gauge invariant rather than arbitrary.</p>"
+  }
+ },
+ "MCQ-38": {
+  "answer": "A",
+  "page": 14,
+  "why": "<p>Superposition distributes detection probabilities, not the indivisible charge recorded in a single event. Deeper check: Explain how many repetitions reconstruct the two-lobe density.</p>",
+  "other": {
+   "B": "<p>Lobe weights are probabilities rather than fractional detected charge.</p>",
+   "C": "<p>Multiple amplitude regions do not create additional particles.</p>",
+   "D": "<p>Gauge choice cannot determine whether a detector clicks.</p>"
+  }
+ },
+ "MCQ-39": {
+  "answer": "C",
+  "page": 15,
+  "why": "<p>Macroscopic occupation suppresses some relative fluctuations, but ℏ still fixes current, flux, and Josephson relations. Deeper check: Distinguish global phase convention from a measurable phase difference across a junction.</p>",
+  "other": {
+   "A": "<p>Flux and Josephson quanta explicitly contain h.</p>",
+   "B": "<p>Coherence is a collective amplitude, not identical named trajectories.</p>",
+   "D": "<p>Gauge-invariant phase differences and windings produce definite measurements.</p>"
+  }
+ },
+ "MCQ-40": {
+  "answer": "A",
+  "page": 15,
+  "why": "<p>Thermal quasiparticles reduce the superfluid density while a coherent component persists below the transition. Deeper check: Explain how the superfluid-density decrease affects penetration depth.</p>",
+  "other": {
+   "B": "<p>Finite temperature can populate excitations, so complete condensation is not required.</p>",
+   "C": "<p>Pairing reorganizes states near the Fermi surface rather than erasing fermionic structure.</p>",
+   "D": "<p>Charge is fixed; it is the superfluid density and gap that vary.</p>"
+  }
+ },
+ "MCQ-41": {
+  "answer": "B",
+  "page": 15,
+  "why": "<p>Changing winding requires loss of phase rigidity locally, such as an order-parameter zero or vortex crossing. Deeper check: Discuss how temperature and sample geometry affect the phase-slip rate.</p>",
+  "other": {
+   "A": "<p>Gauge relabeling cannot change physical winding or current.</p>",
+   "C": "<p>Global phase leaves all phase gradients unchanged.</p>",
+   "D": "<p>A nondisturbing ideal result does not supply the required transition mechanism.</p>"
+  }
+ },
+ "MCQ-42": {
+  "answer": "C",
+  "page": 16,
+  "why": "<p>Screening currents oppose the applied field so the equilibrium interior approaches zero over the London depth. Deeper check: Explain why this thermodynamic history test separates superconductivity from ideal conductivity.</p>",
+  "other": {
+   "A": "<p>Unchanged flux would demonstrate ideal flux freezing rather than expulsion.</p>",
+   "B": "<p>The bounded London solution decays inward and requires surface current.</p>",
+   "D": "<p>Simple London screening is smooth on its macroscopic length scale.</p>"
+  }
+ },
+ "MCQ-43": {
+  "answer": "A",
+  "page": 16,
+  "why": "<p>The length scales as <i>1/√(ρ<sub>s</sub>)</i>, so greater current response screens field over a shorter distance. Deeper check: Compare penetration depth just below the transition with its low-temperature value.</p>",
+  "other": {
+   "B": "<p>More superfluid carriers strengthen screening rather than carry field deeper.</p>",
+   "C": "<p>Density appears explicitly in the denominator.</p>",
+   "D": "<p>All quantities inside the square root are positive in this model.</p>"
+  }
+ },
+ "MCQ-44": {
+  "answer": "A",
+  "page": 16,
+  "why": "<p>Different integers are topological sectors while phase remains defined and nonzero; transition requires a singular point or broken coherent path. Deeper check: Relate phase slips to voltage pulses through the phase-evolution relation.</p>",
+  "other": {
+   "B": "<p>Gauge transformations preserve gauge-invariant winding and fluxoid.</p>",
+   "C": "<p>An integer cannot vary continuously within one nonsingular sector.</p>",
+   "D": "<p>A global phase has zero gradient and adds no winding.</p>"
+  }
+ },
+ "MCQ-45": {
+  "answer": "C",
+  "page": 17,
+  "why": "<p>Pair charge gives a closed-loop phase change <i>2πΦ/Φ<sub>0</sub></i>; adding one quantum adds <i>2π</i>. Deeper check: Explain how the measured period supports charge-<i>2e</i> pairing.</p>",
+  "other": {
+   "A": "<p>Half a quantum adds <i>π</i>; a full quantum restores the phase.</p>",
+   "B": "<p>Flux periodicity is a signature of coherence rather than its destruction.</p>",
+   "D": "<p>Coherent amplitudes return to the same phase relation after one period.</p>"
+  }
+ },
+ "MCQ-46": {
+  "answer": "D",
+  "page": 17,
+  "why": "<p>A noncontractible loop cannot shrink to a point without leaving the superconducting region, so integer winding may be topologically protected. Deeper check: Draw contours in a ring and identify which support persistent fluxoid sectors.</p>",
+  "other": {
+   "A": "<p>Phase remains single valued modulo <i>2π</i> on the material.</p>",
+   "B": "<p>Topology does not alter fundamental charge.</p>",
+   "C": "<p>A regular vortex-free contractible loop lies entirely in nonzero density and has zero winding.</p>"
+  }
+ },
+ "MCQ-47": {
+  "answer": "A",
+  "page": 17,
+  "why": "<p>The spatial advection term accounts for the element entering regions with different velocity or fields. Deeper check: Use the derivative to expand the acceleration of a one-dimensional velocity field.</p>",
+  "other": {
+   "B": "<p>A fixed-point derivative would contain only <i>∂<sub>t</sub></i>.</p>",
+   "C": "<p>Gauge transformation is distinct from hydrodynamic advection.</p>",
+   "D": "<p>The expression is a differential operation, not a sequential measurement probability.</p>"
+  }
+ },
+ "MCQ-48": {
+  "answer": "D",
+  "page": 18,
+  "why": "<p>Constant <i>√(ρ)</i> has zero Laplacian, so Q is zero independent of phase or charge. Deeper check: Estimate the magnitude of Q for density varying on length L.</p>",
+  "other": {
+   "A": "<p>Phase winding affects velocity, not the density-curvature numerator directly.</p>",
+   "B": "<p>No critical-field condition appears in Q.</p>",
+   "C": "<p>Q contains no q and does not vanish by charge sign.</p>"
+  }
+ },
+ "MCQ-49": {
+  "answer": "B",
+  "page": 18,
+  "why": "<p>Voltage makes phase advance linearly, and the sine of that phase oscillates; its ideal unrectified time average is zero. Deeper check: Distinguish the zero-voltage dc effect from the constant-voltage ac effect.</p>",
+  "other": {
+   "A": "<p>Current depends on sine of phase, not directly and constantly on voltage.</p>",
+   "C": "<p>Coherence can persist under a voltage while producing the ac effect.</p>",
+   "D": "<p>A bounded sine prevents unbounded growth.</p>"
+  }
+ },
+ "MCQ-50": {
+  "answer": "D",
+  "page": 18,
+  "why": "<p>The closed-loop phase is <i>2πΦ/Φ<sub>0</sub></i>; interference between junction paths changes the maximum net current periodically. Deeper check: Derive the symmetric two-junction envelope <i>2J<sub>c</sub>|cos(πΦ/Φ<sub>0</sub>)|</i>.</p>",
+  "other": {
+   "A": "<p>Probability addition would remove the SQUID interference modulation.</p>",
+   "B": "<p>Fundamental pair charge remains fixed.</p>",
+   "C": "<p>Spatial translation of the apparatus is irrelevant to stationary enclosed flux in this model.</p>"
+  }
+ },
+ "FRQ-01": {
+  "page": 19,
+  "why": "<p><b>(a)</b> For an oriented link C, the factor is <i>exp[(iq/</i>ℏ<i>)∫<sub>C</sub></i> <b><i>A</i></b> <i>· d</i> <b><i>s</i></b> <i>]</i>. Reversing orientation reverses the integral, producing the complex conjugate factor. Its magnitude remains one, so the link changes phase without absorbing probability.</p><p><b>(b)</b> Multiplying phases adds their exponents. Around a closed plaquette the line integrals form <i>∮</i> <b><i>A</i></b> <i>· d</i> <b><i>l</i></b>, which equals the magnetic flux through the plaquette by Stokes' theorem. The gauge-invariant loop factor is therefore <i>exp(iqΦ/</i>ℏ<i>)</i>.</p><p><b>(c)</b> Expanding neighboring links yields the covariant momentum <b><i>π</i></b> <i>=-i</i>ℏ ∇ <i>-q</i> <b><i>A</i></b>. The orbital Hamiltonian is <i>H=</i> <b><i>π</i></b> <i><sup>2</sup>/(2m)+qφ</i>, with operator order retained because derivatives can act on A. It reduces to ordinary kinetic energy when the potentials vanish.</p><p><b>(d)</b> A scalar effective mass presumes a suitable isolated band near an extremum and a slowly varying envelope compared with the lattice spacing. Strong interband mixing, anisotropic dispersion, rapid fields, or spin magnetic coupling require a tensor, multiple bands, or additional terms.</p>",
+  "review": "<ul><li><b>Part (a), 3 points:</b> For From path phase to minimal coupling: 1 point for the correct charged-state model; 1 point for signed conventions and assumptions; 1 point for the part-(a) conclusion.</li><li><b>Part (b), 3 points:</b> For From path phase to minimal coupling: 1 point for a valid phase, current, momentum, or field equation; 1 point for transparent algebra; 1 point for the part-(b) result.</li><li><b>Part (c), 3 points:</b> For From path phase to minimal coupling: 1 point for the requested observable; 1 point for a gauge, units, or topology check; 1 point for physical interpretation.</li><li><b>Part (d), 3 points:</b> For From path phase to minimal coupling: 1 point for altering the specified condition; 1 point for the justified response; 1 point for an experimental or limiting-case diagnostic.</li></ul><h4>Acceptable alternatives</h4><p>An opposite sign convention for the link is acceptable if charge, path orientation, gauge phase, and covariant derivative are all changed consistently. An equivalent convention, basis, diagram, or normalized representation earns full credit when it is declared and used consistently.</p><h4>Common errors</h4><p>Common errors include integrating B along a link, turning the phase into real damping, dropping q's sign, or expanding the covariant square as if A commuted with derivatives.</p>"
+ },
+ "FRQ-02": {
+  "page": 20,
+  "why": "<p><b>(a)</b> The state must transform as <i>ψ'=e<sup>iqχ/</sup></i><sup>ℏ</sup><i>ψ</i>. Its magnitude is unchanged, while its phase gains <i>qχ/</i>ℏ. This sign is paired with the convention <i>-i</i>ℏ ∇ <i>-q</i> <b><i>A</i></b> and with the stated scalar-potential transformation.</p><p><b>(b)</b> The product rule gives <i>-i</i>ℏ ∇ <i>(e<sup>iqχ/</sup></i><sup>ℏ</sup><i>ψ)=e<sup>iqχ/</sup></i><sup>ℏ</sup><i>(q</i> ∇ <i>χ ψ-i</i>ℏ ∇ <i>ψ)</i>. Subtracting <i>q(</i> <b><i>A</i></b> <i>+</i> ∇ <i>χ)</i> cancels the new gradient, leaving <i>e<sup>iqχ/</sup></i><sup>ℏ</sup><i>(-i</i>ℏ ∇ <i>-q</i> <b><i>A</i></b> <i>)ψ</i>.</p><p><b>(c)</b> The time derivative of the phase contributes <i>-q∂<sub>t</sub>χ</i> on the left after multiplication by <i>i</i>ℏ. That term cancels the change <i>qφ'=qφ-q∂<sub>t</sub>χ</i> on the right. Both sides therefore acquire only the common phase.</p><p><b>(d)</b> Density, probability current, electromagnetic fields, mechanical momentum, and closed-loop phase are invariant. The numerical local vector potential and wavefunction phase are not; an open-path A integral also changes unless endpoint phases are included.</p>",
+  "review": "<ul><li><b>Part (a), 3 points:</b> For Gauge-covariant Schrödinger equation: 1 point for the correct charged-state model; 1 point for signed conventions and assumptions; 1 point for the part-(a) conclusion.</li><li><b>Part (b), 3 points:</b> For Gauge-covariant Schrödinger equation: 1 point for a valid phase, current, momentum, or field equation; 1 point for transparent algebra; 1 point for the part-(b) result.</li><li><b>Part (c), 3 points:</b> For Gauge-covariant Schrödinger equation: 1 point for the requested observable; 1 point for a gauge, units, or topology check; 1 point for physical interpretation.</li><li><b>Part (d), 3 points:</b> For Gauge-covariant Schrödinger equation: 1 point for altering the specified condition; 1 point for the justified response; 1 point for an experimental or limiting-case diagnostic.</li></ul><h4>Acceptable alternatives</h4><p>A passive gauge convention with the opposite wavefunction exponent is acceptable if both potential rules are adjusted correspondingly. An equivalent convention, basis, diagram, or normalized representation earns full credit when it is declared and used consistently.</p><h4>Common errors</h4><p>Errors include transforming A but not psi, forgetting the scalar-potential time term, or claiming local A and absolute theta are direct gauge-independent observables.</p>"
+ },
+ "FRQ-03": {
+  "page": 20,
+  "why": "<p><b>(a)</b> The density is <i>ρ=ψ<sup>*</sup>ψ</i>, so <i>∂<sub>t</sub>ρ=ψ<sup>*</sup>∂<sub>t</sub>ψ+ψ∂<sub>t</sub>ψ<sup>*</sup></i>. Schrödinger's equation and its conjugate are multiplied by <i>ψ<sup>*</sup></i> and <i>ψ</i>, respectively, then subtracted. Real scalar-potential contributions cancel exactly.</p><p><b>(b)</b> Reorganizing the covariant kinetic terms gives <i>∂<sub>t</sub>ρ=-</i> ∇ <i>·</i> <b><i>j</i></b>, where <b><i>j</i></b> <i>=</i>ℏ<i>(ψ<sup>*</sup></i> ∇ <i>ψ-ψ</i> ∇ <i>ψ<sup>*</sup>)/(2mi)-(q/m)</i> <b><i>A</i></b> <i>|ψ|<sup>2</sup></i>. The A term is required for gauge invariance.</p><p><b>(c)</b> Volume integration and the divergence theorem give <i>dP<sub>V</sub>/dt=-∮ <sub>∂ V</sub></i> <b><i>j</i></b> <i>· d</i> <b><i>S</i></b>. Positive outward flux reduces probability inside, while inward flux increases it. For all space and decaying or periodic boundaries, total probability remains one.</p><p><b>(d)</b> If <i>V</i> contains a negative imaginary part, the potential no longer cancels its conjugate and a sink term appears in continuity. Such a non-Hermitian effective description models absorption or an open system rather than closed unitary probability conservation.</p>",
+  "review": "<ul><li><b>Part (a), 3 points:</b> For Deriving probability continuity: 1 point for the correct charged-state model; 1 point for signed conventions and assumptions; 1 point for the part-(a) conclusion.</li><li><b>Part (b), 3 points:</b> For Deriving probability continuity: 1 point for a valid phase, current, momentum, or field equation; 1 point for transparent algebra; 1 point for the part-(b) result.</li><li><b>Part (c), 3 points:</b> For Deriving probability continuity: 1 point for the requested observable; 1 point for a gauge, units, or topology check; 1 point for physical interpretation.</li><li><b>Part (d), 3 points:</b> For Deriving probability continuity: 1 point for altering the specified condition; 1 point for the justified response; 1 point for an experimental or limiting-case diagnostic.</li></ul><h4>Acceptable alternatives</h4><p>A derivation using covariant derivatives rather than expanded components is acceptable and can make gauge covariance clearer. An equivalent convention, basis, diagram, or normalized representation earns full credit when it is declared and used consistently.</p><h4>Common errors</h4><p>Errors include adding the equation and conjugate instead of subtracting, identifying charge current as probability current, or calling a designed absorbing sink a violation of all quantum conservation.</p>"
+ },
+ "FRQ-04": {
+  "page": 21,
+  "why": "<p><b>(a)</b> Differentiation gives ∇ <i>ψ=e<sup>iθ</sup>(</i> ∇ <i>√(ρ)+i√(ρ)</i> ∇ <i>θ)</i>. In the antisymmetric current combination, only the phase term remains. Thus <b><i>j</i></b> <i>=ρ</i> <b><i>v</i></b> with <i>m</i> <b><i>v</i></b> <i>=</i>ℏ ∇ <i>θ-q</i> <b><i>A</i></b>.</p><p><b>(b)</b> The products <i>ψ<sup>*</sup></i> ∇ <i>ψ</i> and <i>ψ</i> ∇ <i>ψ<sup>*</sup></i> each contain <i>√(ρ)</i> ∇ <i>√(ρ)</i> with the same sign; subtraction removes them. Their phase-gradient terms have opposite signs and add after division by i.</p><p><b>(c)</b> Gauge transformation sends <i>θ→θ+qχ/</i>ℏ and <b><i>A</i></b> <i>→</i> <b><i>A</i></b> <i>+</i> ∇ <i>χ</i>. Therefore ℏ ∇ <i>θ-q</i> <b><i>A</i></b> gains <i>q</i> ∇ <i>χ-q</i> ∇ <i>χ=0</i>, so velocity and current are unchanged.</p><p><b>(d)</b> In zero A, <i>ψ=√(ρ<sub>0</sub>)e<sup>ikx-iω t</sup></i> has constant density and constant current <i>ρ<sub>0</sub></i>ℏ <i>k/m</i>. Its divergence is zero, satisfying continuity even though the current is nonzero.</p>",
+  "review": "<ul><li><b>Part (a), 3 points:</b> For Phase-gradient current and gauge test: 1 point for the correct charged-state model; 1 point for signed conventions and assumptions; 1 point for the part-(a) conclusion.</li><li><b>Part (b), 3 points:</b> For Phase-gradient current and gauge test: 1 point for a valid phase, current, momentum, or field equation; 1 point for transparent algebra; 1 point for the part-(b) result.</li><li><b>Part (c), 3 points:</b> For Phase-gradient current and gauge test: 1 point for the requested observable; 1 point for a gauge, units, or topology check; 1 point for physical interpretation.</li><li><b>Part (d), 3 points:</b> For Phase-gradient current and gauge test: 1 point for altering the specified condition; 1 point for the justified response; 1 point for an experimental or limiting-case diagnostic.</li></ul><h4>Acceptable alternatives</h4><p>A circulating phase on a ring is an acceptable steady-current example if its integer winding and periodicity are given. An equivalent convention, basis, diagram, or normalized representation earns full credit when it is declared and used consistently.</p><h4>Common errors</h4><p>Common errors are retaining a density-gradient contribution to ordinary Schrödinger current, omitting A from velocity, or concluding steady density requires zero current.</p>"
+ },
+ "FRQ-05": {
+  "page": 22,
+  "why": "<p><b>(a)</b> The conjugate momentum is <b><i>p</i></b><i><sub>can</sub>=∂ L/∂</i> <b><i>v</i></b> <i>=m</i> <b><i>v</i></b> <i>+q</i> <b><i>A</i></b>. Mechanical momentum is <i>m</i> <b><i>v</i></b> <i>=</i> <b><i>p</i></b><i><sub>can</sub>-q</i> <b><i>A</i></b>. Only the latter is directly tied to kinetic velocity.</p><p><b>(b)</b> Canonical quantization gives <b><i>p</i></b><i><sub>can</sub>→-i</i>ℏ ∇. Solving for velocity and Legendre transforming produces <i>H=(-i</i>ℏ ∇ <i>-q</i> <b><i>A</i></b> <i>)<sup>2</sup>/(2m)+qφ</i>, with operator ordering inherited from the covariant square.</p><p><b>(c)</b> Canonical momentum generates spatial translations and shifts under a gauge-dependent phase convention. Mechanical momentum is gauge covariant and determines kinetic energy, current, and Lorentz response. Measurements inferred from velocity therefore access the mechanical combination.</p><p><b>(d)</b> At the instant of a rapid change, the continuous phase gradient leaves canonical momentum unchanged. Mechanical momentum changes by <i>Δ</i> <b><i>p</i></b><i><sub>mech</sub>=-qΔ</i> <b><i>A</i></b>. The associated electric field impulse supplies exactly that physical velocity change.</p>",
+  "review": "<ul><li><b>Part (a), 3 points:</b> For Canonical versus mechanical momentum: 1 point for the correct charged-state model; 1 point for signed conventions and assumptions; 1 point for the part-(a) conclusion.</li><li><b>Part (b), 3 points:</b> For Canonical versus mechanical momentum: 1 point for a valid phase, current, momentum, or field equation; 1 point for transparent algebra; 1 point for the part-(b) result.</li><li><b>Part (c), 3 points:</b> For Canonical versus mechanical momentum: 1 point for the requested observable; 1 point for a gauge, units, or topology check; 1 point for physical interpretation.</li><li><b>Part (d), 3 points:</b> For Canonical versus mechanical momentum: 1 point for altering the specified condition; 1 point for the justified response; 1 point for an experimental or limiting-case diagnostic.</li></ul><h4>Acceptable alternatives</h4><p>A Hamiltonian rather than Lagrangian derivation is acceptable if the two momenta and signed charge are clearly separated. An equivalent convention, basis, diagram, or normalized representation earns full credit when it is declared and used consistently.</p><h4>Common errors</h4><p>Errors include setting canonical p equal to mv in every gauge, changing the wavefunction phase discontinuously without dynamics, or using pair charge when the scenario specifies one particle.</p>"
+ },
+ "FRQ-06": {
+  "page": 23,
+  "why": "<p><b>(a)</b> Canonical components commute, but their commutators with coordinate-dependent A remain. With a consistent orientation, <i>[π<sub>x</sub>,π<sub>y</sub>]=i</i>ℏ <i>qB<sub>z</sub></i>. Reversing charge or field reverses the sign; the magnitude is gauge invariant.</p><p><b>(b)</b> From the canonical position relation, <i>(d(x)/dt)=(i/</i>ℏ<i>)[H,x]=π<sub>x</sub>/m</i>, and similarly for other components. Thus the velocity operator is mechanical momentum divided by mass, confirming which momentum enters kinetic motion.</p><p><b>(c)</b> Because <i>π<sub>x</sub></i> and <i>π<sub>y</sub></i> form a conjugate-like pair rather than simultaneous numbers, their quadratic sum has oscillator-like discrete levels. This is the algebraic seed of Landau or cyclotron quantization, not a consequence of noncommuting canonical derivatives.</p><p><b>(d)</b> For q=0 or B=0, the transverse commutator vanishes and mechanical equals canonical momentum when the coupling disappears. A neutral particle may still have separate magnetic-moment interactions, but those are outside this orbital minimal-coupling term.</p>",
+  "review": "<ul><li><b>Part (a), 3 points:</b> For Mechanical-momentum algebra and magnetic force: 1 point for the correct charged-state model; 1 point for signed conventions and assumptions; 1 point for the part-(a) conclusion.</li><li><b>Part (b), 3 points:</b> For Mechanical-momentum algebra and magnetic force: 1 point for a valid phase, current, momentum, or field equation; 1 point for transparent algebra; 1 point for the part-(b) result.</li><li><b>Part (c), 3 points:</b> For Mechanical-momentum algebra and magnetic force: 1 point for the requested observable; 1 point for a gauge, units, or topology check; 1 point for physical interpretation.</li><li><b>Part (d), 3 points:</b> For Mechanical-momentum algebra and magnetic force: 1 point for altering the specified condition; 1 point for the justified response; 1 point for an experimental or limiting-case diagnostic.</li></ul><h4>Acceptable alternatives</h4><p>The opposite sign for <i>[π<sub>x</sub>,π<sub>y</sub>]</i> is acceptable if axis orientation, charge convention, or commutator order is consistently reversed. An equivalent convention, basis, diagram, or normalized representation earns full credit when it is declared and used consistently.</p><h4>Common errors</h4><p>Common errors are blaming noncommutation on curved coordinates, treating B as a momentum, or forgetting that signed q controls orientation.</p>"
+ },
+ "FRQ-07": {
+  "page": 24,
+  "why": "<p><b>(a)</b> One ideal detection registers one localized electron event in one lobe, not two fractional events. Over many identical preparations, frequencies approach 0.3 and 0.7. The normalization refers to mutually exclusive outcomes for one prepared particle.</p><p><b>(b)</b> Born density predicts where an indivisible charge is found. A detector records the full electron charge per event; spatial probabilities need not be literal material fractions. A classical smeared charge model would predict simultaneous partial local response that single-event detection does not.</p><p><b>(c)</b> If the lobes are coherently recombined, their amplitudes overlap and a relative-phase cross term shifts fringes. Position probabilities before recombination can be unchanged while a later interference measurement distinguishes phases; global phase remains unobservable.</p><p><b>(d)</b> An exact N-electron wavefunction depends on all N coordinates and spin labels and must be antisymmetric. One three-dimensional orbital may be a useful factor or mean-field object, but it does not encode every correlation or jointly localized outcome.</p>",
+  "review": "<ul><li><b>Part (a), 3 points:</b> For Born meaning without charge smearing: 1 point for the correct charged-state model; 1 point for signed conventions and assumptions; 1 point for the part-(a) conclusion.</li><li><b>Part (b), 3 points:</b> For Born meaning without charge smearing: 1 point for a valid phase, current, momentum, or field equation; 1 point for transparent algebra; 1 point for the part-(b) result.</li><li><b>Part (c), 3 points:</b> For Born meaning without charge smearing: 1 point for the requested observable; 1 point for a gauge, units, or topology check; 1 point for physical interpretation.</li><li><b>Part (d), 3 points:</b> For Born meaning without charge smearing: 1 point for altering the specified condition; 1 point for the justified response; 1 point for an experimental or limiting-case diagnostic.</li></ul><h4>Acceptable alternatives</h4><p>A density-matrix treatment is acceptable and may contrast the coherent superposition with an incoherent 0.3/0.7 mixture. An equivalent convention, basis, diagram, or normalized representation earns full credit when it is declared and used consistently.</p><h4>Common errors</h4><p>Common errors are predicting partial electron charges in one run, dismissing all phase as unobservable, or representing an interacting many-electron state by one coordinate exactly.</p>"
+ },
+ "FRQ-08": {
+  "page": 25,
+  "why": "<p><b>(a)</b> The amplitude encodes a conventionally normalized density or stiffness of the coherent pair component, while theta is its collective phase. The field is an order parameter summarizing a many-body state of overlapping charge-<i>2e</i> pairs, not the normalized orbital of one sample-sized particle.</p><p><b>(b)</b> Minimal coupling gives <i>m<sub>pair</sub></i> <b><i>v</i></b> <i>=</i>ℏ ∇ <i>θ-q<sub>pair</sub></i> <b><i>A</i></b>. Probability-like pair flow is <i>ρ<sub>s</sub></i> <b><i>v</i></b>, and electric current is <b><i>J</i></b> <i>=q<sub>pair</sub>ρ<sub>s</sub></i> <b><i>v</i></b>. The signed pair charge fixes current direction.</p><p><b>(c)</b> Adding one constant to theta multiplies the entire order parameter by a global phase and leaves gradients, current, and probabilities unchanged. Spatial phase difference, completed by vector-potential line integrals, is gauge invariant and affects current and interference.</p><p><b>(d)</b> Persistent supercurrent requires phase rigidity; flux quantization requires integer phase winding; Josephson tunneling requires phase difference; SQUID modulation requires coherent addition around two paths. Meissner screening also follows from the phase-current relation.</p>",
+  "review": "<ul><li><b>Part (a), 3 points:</b> For Macroscopic order parameter: 1 point for the correct charged-state model; 1 point for signed conventions and assumptions; 1 point for the part-(a) conclusion.</li><li><b>Part (b), 3 points:</b> For Macroscopic order parameter: 1 point for a valid phase, current, momentum, or field equation; 1 point for transparent algebra; 1 point for the part-(b) result.</li><li><b>Part (c), 3 points:</b> For Macroscopic order parameter: 1 point for the requested observable; 1 point for a gauge, units, or topology check; 1 point for physical interpretation.</li><li><b>Part (d), 3 points:</b> For Macroscopic order parameter: 1 point for altering the specified condition; 1 point for the justified response; 1 point for an experimental or limiting-case diagnostic.</li></ul><h4>Acceptable alternatives</h4><p>Using a condensate density differing by a factor of two is acceptable if pair density and electron density conventions are stated. An equivalent convention, basis, diagram, or normalized representation earns full credit when it is declared and used consistently.</p><h4>Common errors</h4><p>Errors include normalizing the macroscopic field to one electron, omitting the signed pair charge, or treating absolute phase at one point as a direct meter reading.</p>"
+ },
+ "FRQ-09": {
+  "page": 26,
+  "why": "<p><b>(a)</b> An effective lattice-mediated attraction correlates two electrons near the Fermi surface, commonly with opposite momenta and a paired spin state. The pair carries charge <i>-2e</i>, has integer total spin, and can be spatially extended far beyond interelectron spacing.</p><p><b>(b)</b> The pairs strongly overlap, so they are not distinguishable molecules occupying separate cells. Their composite bosonic channel supports a shared many-body phase, while the full electronic state still respects fermionic antisymmetry. Collective phase stiffness produces coherent current.</p><p><b>(c)</b> At nonzero temperature, quasiparticle excitations and unpaired normal response can coexist with the condensate. The superfluid density counts the stiffness-carrying component relevant to London current and is generally smaller than the total electron density.</p><p><b>(d)</b> Because <i>λ<sub>L</sub><sup>2</sup>=m/(μ<sub>0</sub>ρ<sub>s</sub>q<sup>2</sup>)</i>, reduced <i>ρ<sub>s</sub></i> increases penetration depth. It also weakens phase stiffness and lowers the maximum sustainable screening or transport current, eventually disappearing at the transition in the simple picture.</p>",
+  "review": "<ul><li><b>Part (a), 3 points:</b> For Cooper pairs and finite-temperature components: 1 point for the correct charged-state model; 1 point for signed conventions and assumptions; 1 point for the part-(a) conclusion.</li><li><b>Part (b), 3 points:</b> For Cooper pairs and finite-temperature components: 1 point for a valid phase, current, momentum, or field equation; 1 point for transparent algebra; 1 point for the part-(b) result.</li><li><b>Part (c), 3 points:</b> For Cooper pairs and finite-temperature components: 1 point for the requested observable; 1 point for a gauge, units, or topology check; 1 point for physical interpretation.</li><li><b>Part (d), 3 points:</b> For Cooper pairs and finite-temperature components: 1 point for altering the specified condition; 1 point for the justified response; 1 point for an experimental or limiting-case diagnostic.</li></ul><h4>Acceptable alternatives</h4><p>A microscopic phonon explanation is not required beyond an effective attraction; unconventional mechanisms are acceptable only if identified as outside the conventional model. An equivalent convention, basis, diagram, or normalized representation earns full credit when it is declared and used consistently.</p><h4>Common errors</h4><p>Common errors are treating pairs as nonoverlapping point molecules, canceling electric charge with opposite spin, or assuming every electron belongs to the superfluid at finite temperature.</p>"
+ },
+ "FRQ-10": {
+  "page": 26,
+  "why": "<p><b>(a)</b> Phase winding is an integer while the order parameter stays nonzero around the ring. A continuous small reduction of current cannot generally change that integer, and the energy gap and phase stiffness suppress dissipative excitations. The sector is therefore metastable.</p><p><b>(b)</b> For fixed flux, different integers require different gauge-invariant phase gradients and hence different mechanical velocities. Their kinetic and magnetic energies form separate branches; the prepared branch can be a local rather than global minimum.</p><p><b>(c)</b> A phase slip temporarily drives the order-parameter magnitude to zero at one location, allowing phase to unwind by <i>2π</i>. A vortex crossing the ring wall provides a related path. Thermal activation or quantum tunneling can enable the barrier crossing.</p><p><b>(d)</b> An ordinary metal has scattering channels that transfer carrier momentum to lattice excitations, requiring electric field to maintain current and producing dissipation. The superconducting ring supports a coherent current at zero voltage within a protected winding sector.</p>",
+  "review": "<ul><li><b>Part (a), 3 points:</b> For Persistent current and energy barriers: 1 point for the correct charged-state model; 1 point for signed conventions and assumptions; 1 point for the part-(a) conclusion.</li><li><b>Part (b), 3 points:</b> For Persistent current and energy barriers: 1 point for a valid phase, current, momentum, or field equation; 1 point for transparent algebra; 1 point for the part-(b) result.</li><li><b>Part (c), 3 points:</b> For Persistent current and energy barriers: 1 point for the requested observable; 1 point for a gauge, units, or topology check; 1 point for physical interpretation.</li><li><b>Part (d), 3 points:</b> For Persistent current and energy barriers: 1 point for altering the specified condition; 1 point for the justified response; 1 point for an experimental or limiting-case diagnostic.</li></ul><h4>Acceptable alternatives</h4><p>An equivalent free-energy landscape versus winding or fluxoid earns full credit if local minima and barrier crossing are explicit. An equivalent convention, basis, diagram, or normalized representation earns full credit when it is declared and used consistently.</p><h4>Common errors</h4><p>Errors include saying no interactions occur, allowing n to drift continuously, or identifying a gauge transformation as a physical phase slip.</p>"
+ },
+ "FRQ-11": {
+  "page": 27,
+  "why": "<p><b>(a)</b> In a vortex-free region, curl of ℏ ∇ <i>θ</i> vanishes. From <i>m</i> <b><i>v</i></b> <i>=</i>ℏ ∇ <i>θ-q</i> <b><i>A</i></b> and <b><i>J</i></b> <i>=ρ<sub>s</sub>q</i> <b><i>v</i></b>, one obtains ∇ <i>×</i> <b><i>J</i></b> <i>=-(ρ<sub>s</sub>q<sup>2</sup>/m)</i> <b><i>B</i></b>. Charge sign disappears through <i>q<sup>2</sup></i>.</p><p><b>(b)</b> With ∇ <i>×</i> <b><i>B</i></b> <i>=μ<sub>0</sub></i> <b><i>J</i></b>, take a curl and use ∇ <i>·</i> <b><i>B</i></b> <i>=0</i>: <i>-</i> ∇ <i><sup>2</sup></i> <b><i>B</i></b> <i>=μ<sub>0</sub></i> ∇ <i>×</i> <b><i>J</i></b>. Substitution gives ∇ <i><sup>2</sup></i> <b><i>B</i></b> <i>=</i> <b><i>B</i></b> <i>/λ<sub>L</sub><sup>2</sup></i>, where <i>λ<sub>L</sub><sup>2</sup>=m/(μ<sub>0</sub>ρ<sub>s</sub>q<sup>2</sup>)</i>.</p><p><b>(c)</b> In one dimension, the solutions are growing and decaying exponentials. Boundedness deep in the sample selects <i>B(x)=B(0)e<sup>−x/λ</sup><sub>L</sub></i>. Current concentrated within several penetration depths creates the opposing magnetic field that screens the bulk.</p><p><b>(d)</b> Larger pair mass increases <i>λ<sub>L</sub></i>, weakening acceleration response. Larger charge magnitude or superfluid density decreases <i>λ<sub>L</sub></i>, strengthening screening. The dependence on charge is through magnitude squared, so electron sign does not make the length imaginary.</p>",
+  "review": "<ul><li><b>Part (a), 3 points:</b> For London equation and Meissner penetration: 1 point for the correct charged-state model; 1 point for signed conventions and assumptions; 1 point for the part-(a) conclusion.</li><li><b>Part (b), 3 points:</b> For London equation and Meissner penetration: 1 point for a valid phase, current, momentum, or field equation; 1 point for transparent algebra; 1 point for the part-(b) result.</li><li><b>Part (c), 3 points:</b> For London equation and Meissner penetration: 1 point for the requested observable; 1 point for a gauge, units, or topology check; 1 point for physical interpretation.</li><li><b>Part (d), 3 points:</b> For London equation and Meissner penetration: 1 point for altering the specified condition; 1 point for the justified response; 1 point for an experimental or limiting-case diagnostic.</li></ul><h4>Acceptable alternatives</h4><p>A derivation in terms of an inverse penetration parameter is acceptable if the final length convention is made explicit. An equivalent convention, basis, diagram, or normalized representation earns full credit when it is declared and used consistently.</p><h4>Common errors</h4><p>Common errors are retaining curl of a smooth phase as nonzero without a vortex, choosing the growing solution, or confusing <i>λ<sub>L</sub></i> with its inverse.</p>"
+ },
+ "FRQ-12": {
+  "page": 28,
+  "why": "<p><b>(a)</b> An ideal perfect conductor preserves its initial internal flux because changing flux would induce undamped currents opposing the change. A superconductor tends toward the Meissner equilibrium state, expelling weak bulk field regardless of whether the field was applied before or after cooling.</p><p><b>(b)</b> Zero resistivity makes induced current persistent, but it provides no thermodynamic rule selecting zero internal B from all possible frozen-flux histories. London phase stiffness and the superconducting free energy supply the additional equilibrium response.</p><p><b>(c)</b> Cool both samples through the transition or zero-resistance onset while a weak field is present, then measure internal field. Persistent initial flux is compatible with perfect conduction; exponential expulsion except near the surface identifies Meissner behavior.</p><p><b>(d)</b> Applied field above a critical value destroys or penetrates superconductivity. Type-II materials admit vortices between critical fields, and finite geometry or samples thinner than penetration depth can retain substantial field. Defects and trapped flux also alter ideal expulsion.</p>",
+  "review": "<ul><li><b>Part (a), 3 points:</b> For Meissner effect versus perfect conduction: 1 point for the correct charged-state model; 1 point for signed conventions and assumptions; 1 point for the part-(a) conclusion.</li><li><b>Part (b), 3 points:</b> For Meissner effect versus perfect conduction: 1 point for a valid phase, current, momentum, or field equation; 1 point for transparent algebra; 1 point for the part-(b) result.</li><li><b>Part (c), 3 points:</b> For Meissner effect versus perfect conduction: 1 point for the requested observable; 1 point for a gauge, units, or topology check; 1 point for physical interpretation.</li><li><b>Part (d), 3 points:</b> For Meissner effect versus perfect conduction: 1 point for altering the specified condition; 1 point for the justified response; 1 point for an experimental or limiting-case diagnostic.</li></ul><h4>Acceptable alternatives</h4><p>A magnetic-susceptibility measurement is an acceptable experimental design if preparation history and field range are stated. An equivalent convention, basis, diagram, or normalized representation earns full credit when it is declared and used consistently.</p><h4>Common errors</h4><p>Errors include asserting zero resistance mathematically forces B=0, claiming superconductors exclude all fields at any strength, or ignoring trapped vortices and sample geometry.</p>"
+ },
+ "FRQ-13": {
+  "page": 29,
+  "why": "<p><b>(a)</b> Returning to the same point must return the same complex order parameter, so the phase change is <i>2π n</i> with integer n. Thus <i>∮</i> ∇ <i>θ· d</i> <b><i>l</i></b> <i>=2π n</i>; nonzero n is allowed around the central hole.</p><p><b>(b)</b> Integrating <i>m</i> <b><i>v</i></b> <i>=</i>ℏ ∇ <i>θ-q</i> <b><i>A</i></b> gives <i>m∮</i> <b><i>v</i></b> <i>· d</i> <b><i>l</i></b> <i>=nh-qΦ</i>, or <i>m∮</i> <b><i>v</i></b> <i>· d</i> <b><i>l</i></b> <i>+qΦ=nh</i>. Stokes' theorem identifies the A integral as flux.</p><p><b>(c)</b> Deep in the thick material, negligible current means negligible v on the contour. Hence <i>qΦ=nh</i>. With <i>q=-2e</i>, orientation affects sign but adjacent flux magnitudes differ by <i>Φ<sub>0</sub>=h/(2e)</i>.</p><p><b>(d)</b> An h/(2e) period identifies coherent mobile charge magnitude <i>2e</i>, supporting electron pairing. The hole prevents the loop from shrinking to a point inside superconducting material; a contractible vortex-free loop would have n=0.</p>",
+  "review": "<ul><li><b>Part (a), 3 points:</b> For Flux quantization in a thick ring: 1 point for the correct charged-state model; 1 point for signed conventions and assumptions; 1 point for the part-(a) conclusion.</li><li><b>Part (b), 3 points:</b> For Flux quantization in a thick ring: 1 point for a valid phase, current, momentum, or field equation; 1 point for transparent algebra; 1 point for the part-(b) result.</li><li><b>Part (c), 3 points:</b> For Flux quantization in a thick ring: 1 point for the requested observable; 1 point for a gauge, units, or topology check; 1 point for physical interpretation.</li><li><b>Part (d), 3 points:</b> For Flux quantization in a thick ring: 1 point for altering the specified condition; 1 point for the justified response; 1 point for an experimental or limiting-case diagnostic.</li></ul><h4>Acceptable alternatives</h4><p>Using signed flux and negative n for the electron-pair charge is acceptable; the reported quantum magnitude must be positive. An equivalent convention, basis, diagram, or normalized representation earns full credit when it is declared and used consistently.</p><h4>Common errors</h4><p>Common errors are using h/e, omitting the circulation term before justifying it, or applying nonzero winding to every contractible loop.</p>"
+ },
+ "FRQ-14": {
+  "page": 30,
+  "why": "<p><b>(a)</b> Single-valued phase still yields <i>m∮</i> <b><i>v</i></b> <i>· d</i> <b><i>l</i></b> <i>+qΦ=nh</i>. Since v is nonzero, the exactly quantized object is the combination of flux and mechanical circulation, often called fluxoid. Bare <i>Φ</i> need not equal <i>nh/q</i>.</p><p><b>(b)</b> Current flows throughout a thin cross-section rather than only in a negligible surface layer. Its kinetic energy and magnetic self-flux contribute an effective inductance, so the circulation term stores energy and shifts internal flux away from the integer value.</p><p><b>(c)</b> For each integer n, current adjusts approximately in proportion to <i>nΦ<sub>0</sub>-Φ<sub>ext</sub></i>, producing a family of parabolic free-energy branches. The lowest branch changes near crossings, while metastability can keep the system on a higher branch.</p><p><b>(d)</b> A thermal or quantum phase slip, or vortex crossing, temporarily removes phase definition at a point and changes winding by one. Smooth gauge evolution with nonzero order parameter cannot change the integer sector.</p>",
+  "review": "<ul><li><b>Part (a), 3 points:</b> For Fluxoid in a thin ring: 1 point for the correct charged-state model; 1 point for signed conventions and assumptions; 1 point for the part-(a) conclusion.</li><li><b>Part (b), 3 points:</b> For Fluxoid in a thin ring: 1 point for a valid phase, current, momentum, or field equation; 1 point for transparent algebra; 1 point for the part-(b) result.</li><li><b>Part (c), 3 points:</b> For Fluxoid in a thin ring: 1 point for the requested observable; 1 point for a gauge, units, or topology check; 1 point for physical interpretation.</li><li><b>Part (d), 3 points:</b> For Fluxoid in a thin ring: 1 point for altering the specified condition; 1 point for the justified response; 1 point for an experimental or limiting-case diagnostic.</li></ul><h4>Acceptable alternatives</h4><p>A circuit-inductance formula <i>E<sub>n</sub>=(Φ<sub>ext</sub>-nΦ<sub>0</sub>)<sup>2</sup>/(2L)</i> is acceptable as a qualitative reduced model. An equivalent convention, basis, diagram, or normalized representation earns full credit when it is declared and used consistently.</p><h4>Common errors</h4><p>Errors include calling bare flux exactly quantized in all geometries, letting the winding integer vary continuously, or omitting self-induced flux and current energy.</p>"
+ },
+ "FRQ-15": {
+  "page": 31,
+  "why": "<p><b>(a)</b> The imaginary part yields <i>∂<sub>t</sub>ρ+</i> ∇ <i>·(ρ</i> <b><i>v</i></b> <i>)=0</i>, with <b><i>v</i></b> <i>=(</i>ℏ ∇ <i>θ-q</i> <b><i>A</i></b> <i>)/m</i>. It is exactly the same gauge-invariant probability or pair-density current relation derived earlier.</p><p><b>(b)</b> The real part can be arranged as ℏ<i>∂<sub>t</sub>θ+qφ+m v<sup>2</sup>/2+Q=0</i>, where <i>Q=-</i>ℏ<i><sup>2</sup></i> ∇ <i><sup>2</sup>√(ρ)/(2m√(ρ))</i>, up to any additional interaction chemical potential included in a richer model.</p><p><b>(c)</b> Taking a gradient and combining derivatives of A and phi yields <i>m(∂<sub>t</sub>+</i> <b><i>v</i></b> <i>·</i> ∇ <i>)</i> <b><i>v</i></b> <i>=q(</i> <b><i>E</i></b> <i>+</i> <b><i>v</i></b> <i>×</i> <b><i>B</i></b> <i>)-</i> ∇ <i>Q</i>. The phase pieces combine into gauge-invariant velocity and electromagnetic fields.</p><p><b>(d)</b> The convective derivative follows a moving density element in a continuum description. It predicts collective field evolution, not individually labeled Cooper-pair paths; quantum statistics, phase winding, interference, and density spread remain part of the state.</p>",
+  "review": "<ul><li><b>Part (a), 3 points:</b> For Amplitude-phase hydrodynamics: 1 point for the correct charged-state model; 1 point for signed conventions and assumptions; 1 point for the part-(a) conclusion.</li><li><b>Part (b), 3 points:</b> For Amplitude-phase hydrodynamics: 1 point for a valid phase, current, momentum, or field equation; 1 point for transparent algebra; 1 point for the part-(b) result.</li><li><b>Part (c), 3 points:</b> For Amplitude-phase hydrodynamics: 1 point for the requested observable; 1 point for a gauge, units, or topology check; 1 point for physical interpretation.</li><li><b>Part (d), 3 points:</b> For Amplitude-phase hydrodynamics: 1 point for altering the specified condition; 1 point for the justified response; 1 point for an experimental or limiting-case diagnostic.</li></ul><h4>Acceptable alternatives</h4><p>An equivalent Bernoulli equation with a stated interaction chemical potential is acceptable and may better model compressibility. An equivalent convention, basis, diagram, or normalized representation earns full credit when it is declared and used consistently.</p><h4>Common errors</h4><p>Common errors include losing quantum pressure, using partial instead of convective acceleration, or treating the order-parameter fluid as distinguishable classical particles.</p>"
+ },
+ "FRQ-16": {
+  "page": 32,
+  "why": "<p><b>(a)</b> Since two derivatives of <i>√(ρ)</i> scale as <i>√(ρ)/L<sup>2</sup></i>, the magnitude of Q is of order ℏ<i><sup>2</sup>/(2mL<sup>2</sup>)</i>, multiplied by a dimensionless curvature factor set by the density profile.</p><p><b>(b)</b> The corresponding force is roughly ℏ<i><sup>2</sup>/(mL<sup>3</sup>)</i>. It may be neglected when this is small compared with the external or interaction force over the occupied region and when density varies on lengths much larger than the microscopic healing scale.</p><p><b>(c)</b> Constant nonzero density has zero curvature and therefore Q=0. Near a boundary, vortex core, interference node, or phase-slip center, density varies rapidly and the denominator may amplify the term, regularizing structures that a purely classical fluid would sharpen.</p><p><b>(d)</b> The model omits the normal component, quasiparticle dissipation, stochastic noise, lattice momentum exchange, and pair breaking. It also requires an interaction or equation-of-state term for realistic compressible collective modes.</p>",
+  "review": "<ul><li><b>Part (a), 3 points:</b> For Quantum pressure and density scale: 1 point for the correct charged-state model; 1 point for signed conventions and assumptions; 1 point for the part-(a) conclusion.</li><li><b>Part (b), 3 points:</b> For Quantum pressure and density scale: 1 point for a valid phase, current, momentum, or field equation; 1 point for transparent algebra; 1 point for the part-(b) result.</li><li><b>Part (c), 3 points:</b> For Quantum pressure and density scale: 1 point for the requested observable; 1 point for a gauge, units, or topology check; 1 point for physical interpretation.</li><li><b>Part (d), 3 points:</b> For Quantum pressure and density scale: 1 point for altering the specified condition; 1 point for the justified response; 1 point for an experimental or limiting-case diagnostic.</li></ul><h4>Acceptable alternatives</h4><p>A calculation with a specific smooth profile, such as a hyperbolic tangent, is acceptable if it confirms the <i>1/L<sup>2</sup></i> scaling. An equivalent convention, basis, diagram, or normalized representation earns full credit when it is declared and used consistently.</p><h4>Common errors</h4><p>Errors include treating Q as charge-dependent Lorentz force, declaring it zero whenever phase is uniform, or dropping it exactly at a density node where the simple estimate needs care.</p>"
+ },
+ "FRQ-17": {
+  "page": 32,
+  "why": "<p><b>(a)</b> The endpoint phase difference alone changes under gauge transformation. The link phase contains a compensating line integral, for example <i>δ=θ<sub>2</sub>-θ<sub>1</sub>-(q/</i>ℏ<i>)∫<sub>1</sub><sup>2</sup></i> <b><i>A</i></b> <i>· d</i> <b><i>l</i></b> in a consistent orientation. This completed delta is observable.</p><p><b>(b)</b> An off-diagonal tunneling energy is proportional to <i>-cosδ</i> for the simplest symmetric weak link. Pair-number transfer is the derivative of energy with respect to phase, producing <i>J=J<sub>c</sub>sinδ</i>. It is odd and <i>2π</i>-periodic.</p><p><b>(c)</b> At zero voltage, delta can be stationary and a constant dc supercurrent flows. Its magnitude is bounded by <i>J<sub>c</sub></i>, reached near <i>δ=π/2</i> modulo <i>2π</i>; at delta zero or pi the ideal sine current vanishes.</p><p><b>(d)</b> A thicker or higher barrier reduces wavefunction overlap and pair-tunneling amplitude, generally lowering <i>J<sub>c</sub></i> exponentially in a simple tunneling regime. Quasiparticle resistance and capacitance may change simultaneously in real junctions.</p>",
+  "review": "<ul><li><b>Part (a), 3 points:</b> For Two-mode Josephson coupling: 1 point for the correct charged-state model; 1 point for signed conventions and assumptions; 1 point for the part-(a) conclusion.</li><li><b>Part (b), 3 points:</b> For Two-mode Josephson coupling: 1 point for a valid phase, current, momentum, or field equation; 1 point for transparent algebra; 1 point for the part-(b) result.</li><li><b>Part (c), 3 points:</b> For Two-mode Josephson coupling: 1 point for the requested observable; 1 point for a gauge, units, or topology check; 1 point for physical interpretation.</li><li><b>Part (d), 3 points:</b> For Two-mode Josephson coupling: 1 point for altering the specified condition; 1 point for the justified response; 1 point for an experimental or limiting-case diagnostic.</li></ul><h4>Acceptable alternatives</h4><p>An alternative sign for delta or J is acceptable when current direction and line-integral orientation are defined consistently. An equivalent convention, basis, diagram, or normalized representation earns full credit when it is declared and used consistently.</p><h4>Common errors</h4><p>Common errors include using absolute phase, predicting current proportional to delta without periodicity, or assuming zero voltage implies zero supercurrent.</p>"
+ },
+ "FRQ-18": {
+  "page": 33,
+  "why": "<p><b>(a)</b> The electrochemical-potential difference changes relative phase according to <i>(d(δ)/dt)=qV/</i>ℏ, with sign fixed by endpoint convention. For constant V, <i>δ(t)=δ<sub>0</sub>+qVt/</i>ℏ. The phase therefore advances uniformly rather than settling.</p><p><b>(b)</b> The current is <i>J(t)=J<sub>c</sub>sin(δ<sub>0</sub>+qVt/</i>ℏ<i>)</i>. Its angular-frequency magnitude is <i>|qV|/</i>ℏ<i>=2e|V|/</i>ℏ, and its ordinary frequency is <i>f<sub>J</sub>=2e|V|/h</i> for electron pairs.</p><p><b>(c)</b> Over an integer number of periods, the sine averages to zero. Thus a constant dc voltage creates an ac ideal supercurrent, not a constant dc Josephson current. Additional resistive circuit current can have a nonzero average but is a separate channel.</p><p><b>(d)</b> A microwave periodically drives the junction phase. When the intrinsic Josephson frequency locks to an integer multiple or rational relation of the drive frequency, stable phase evolution occurs at voltages <i>V<sub>n</sub>=nhf<sub>drive</sub>/(2e)</i> in the simplest sequence, producing steps.</p>",
+  "review": "<ul><li><b>Part (a), 3 points:</b> For AC Josephson effect and microwave locking: 1 point for the correct charged-state model; 1 point for signed conventions and assumptions; 1 point for the part-(a) conclusion.</li><li><b>Part (b), 3 points:</b> For AC Josephson effect and microwave locking: 1 point for a valid phase, current, momentum, or field equation; 1 point for transparent algebra; 1 point for the part-(b) result.</li><li><b>Part (c), 3 points:</b> For AC Josephson effect and microwave locking: 1 point for the requested observable; 1 point for a gauge, units, or topology check; 1 point for physical interpretation.</li><li><b>Part (d), 3 points:</b> For AC Josephson effect and microwave locking: 1 point for altering the specified condition; 1 point for the justified response; 1 point for an experimental or limiting-case diagnostic.</li></ul><h4>Acceptable alternatives</h4><p>Using negative q and a negative phase-advance direction is acceptable; measured frequency and step voltage should be quoted as magnitudes. An equivalent convention, basis, diagram, or normalized representation earns full credit when it is declared and used consistently.</p><h4>Common errors</h4><p>Common errors include omitting the <i>2π</i> conversion, predicting a constant ideal current under dc voltage, or confusing quasiparticle current with Josephson supercurrent.</p>"
+ },
+ "FRQ-19": {
+  "page": 34,
+  "why": "<p><b>(a)</b> Single-valued phase around the loop gives <i>δ<sub>2</sub>-δ<sub>1</sub>=2πΦ/Φ<sub>0</sub></i> up to orientation and an integer absorbed modulo <i>2π</i>. This relation includes vector-potential line integrals, so it is gauge invariant.</p><p><b>(b)</b> Write <i>δ<sub>1,2</sub>=δ̄-/+πΦ/Φ<sub>0</sub></i>. Then <i>I=I<sub>c</sub>[sinδ<sub>1</sub>+sinδ<sub>2</sub>]=2I<sub>c</sub>sinδ̄cos(πΦ/Φ<sub>0</sub>)</i>. Maximizing over the adjustable mean phase gives <i>I<sub>c,loop</sub>=2I<sub>c</sub>|cos(πΦ/Φ<sub>0</sub>)|</i>.</p><p><b>(c)</b> The absolute envelope repeats when <i>Φ→Φ+Φ<sub>0</sub></i>. It reaches <i>2I<sub>c</sub></i> at integer flux quanta and vanishes ideally at half-integer quanta, where the two coherent path currents cancel.</p><p><b>(d)</b> Finite inductance makes total flux depend on circulating current and distorts the simple relation. Unequal junction critical currents prevent complete zeros, while thermal or quantum phase noise rounds modulation. These corrections become calibration parameters in practical SQUIDs.</p>",
+  "review": "<ul><li><b>Part (a), 3 points:</b> For SQUID flux interference: 1 point for the correct charged-state model; 1 point for signed conventions and assumptions; 1 point for the part-(a) conclusion.</li><li><b>Part (b), 3 points:</b> For SQUID flux interference: 1 point for a valid phase, current, momentum, or field equation; 1 point for transparent algebra; 1 point for the part-(b) result.</li><li><b>Part (c), 3 points:</b> For SQUID flux interference: 1 point for the requested observable; 1 point for a gauge, units, or topology check; 1 point for physical interpretation.</li><li><b>Part (d), 3 points:</b> For SQUID flux interference: 1 point for altering the specified condition; 1 point for the justified response; 1 point for an experimental or limiting-case diagnostic.</li></ul><h4>Acceptable alternatives</h4><p>Adding complex tunneling amplitudes before extracting current is an acceptable alternative derivation of the cosine envelope. An equivalent convention, basis, diagram, or normalized representation earns full credit when it is declared and used consistently.</p><h4>Common errors</h4><p>Errors include adding junction probabilities incoherently, assigning period h/e, or treating the local A value rather than enclosed flux as the modulation control.</p>"
+ },
+ "FRQ-20": {
+  "page": 35,
+  "why": "<p><b>(a)</b> The charge magnitude <i>2e</i> and dissipationless current are useful clues. However pairs are extended and overlapping, interactions create them, perfect conductivity alone misses Meissner equilibrium, and an order parameter includes phase topology rather than a gas of distinguishable point trajectories.</p><p><b>(b)</b> The corrected model uses <i>Ψ=√(ρ<sub>s</sub>)e<sup>iθ</sup></i>, pair charge <i>q=-2e</i>, and mechanical momentum <i>m</i> <b><i>v</i></b> <i>=</i>ℏ ∇ <i>θ-q</i> <b><i>A</i></b>. Current is <i>qρ<sub>s</sub></i> <b><i>v</i></b>, and only gauge-invariant phase gradients, line-integral differences, fields, and currents are observable.</p><p><b>(c)</b> Curl of the current relation plus Maxwell theory gives exponential Meissner screening. Closed-loop phase winding gives fluxoid quantization and the <i>h/(2e)</i> quantum. A weak link converts gauge-invariant phase difference to <i>J<sub>c</sub>sinδ</i>, while voltage sets its time evolution.</p><p><b>(d)</b> The effective model omits microscopic pairing details for diverse materials, normal quasiparticle dissipation, strong fields and pair breaking, nonlocal electromagnetic response, fluctuation-driven phase slips, junction capacitance and resistance, and detailed vortex-core structure. Its domain must be stated for quantitative use.</p>",
+  "review": "<ul><li><b>Part (a), 3 points:</b> For Integrated superconductivity model audit: 1 point for the correct charged-state model; 1 point for signed conventions and assumptions; 1 point for the part-(a) conclusion.</li><li><b>Part (b), 3 points:</b> For Integrated superconductivity model audit: 1 point for a valid phase, current, momentum, or field equation; 1 point for transparent algebra; 1 point for the part-(b) result.</li><li><b>Part (c), 3 points:</b> For Integrated superconductivity model audit: 1 point for the requested observable; 1 point for a gauge, units, or topology check; 1 point for physical interpretation.</li><li><b>Part (d), 3 points:</b> For Integrated superconductivity model audit: 1 point for altering the specified condition; 1 point for the justified response; 1 point for an experimental or limiting-case diagnostic.</li></ul><h4>Acceptable alternatives</h4><p>A Ginzburg-Landau, BCS, or two-fluid vocabulary is acceptable when every added term is accurately tied to the chapter-level relations. An equivalent convention, basis, diagram, or normalized representation earns full credit when it is declared and used consistently.</p><h4>Common errors</h4><p>Common errors include accepting h/e flux periodicity, treating A as absolute, equating zero resistance with complete Meissner expulsion, or claiming every electron belongs to an isolated pair.</p>"
+ }
+});

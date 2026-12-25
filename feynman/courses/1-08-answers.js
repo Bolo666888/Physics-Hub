@@ -1,0 +1,602 @@
+Feynman.add('1-08', 'answers', {
+ "MCQ-01": {
+  "answer": "C",
+  "page": 3,
+  "why": "<p>A point-particle model is appropriate when the object's dimensions, orientation, and internal motion do not affect the requested position-scale result. The criterion is relative scale and purpose, not literal zero size.</p>",
+  "other": {
+   "A": "<p>Wheel rotation is precisely a case where a point model of the whole car can omit information needed by the question. Zero translation does not by itself justify ignoring rotation.</p>",
+   "B": "<p>Dimensionality alone does not justify the model; an extended aircraft may require orientation even in three-dimensional motion.</p>",
+   "D": "<p>Different points on a rigid translating-and-rotating body generally have different velocities. Requiring identical atomic velocities is unnecessary and would exclude ordinary useful point models.</p>"
+  }
+ },
+ "MCQ-02": {
+  "answer": "B",
+  "page": 3,
+  "why": "<p>Displacement depends only on endpoints: <i>5-2=+3 m</i>. Distance adds both positive segment lengths: <i>|9-2|+|5-9|=7+4=11 m</i>. Reversal is why the two quantities differ.</p>",
+  "other": {
+   "A": "<p>It correctly totals path length <i>7+4=11 m</i> but uses the outward leg as displacement.</p>",
+   "C": "<p>The <i>7 m</i> outbound segment is not the net displacement, and <i>3 m</i> is not the full path. This option stops the calculation at intermediate positions.</p>",
+   "D": "<p>It gets displacement right, <i>5-2=+3 m</i>, but omits most of the travel.</p>"
+  }
+ },
+ "MCQ-03": {
+  "answer": "D",
+  "page": 3,
+  "why": "<p>Equal endpoint positions guarantee <i>Δ x=x(4)-x(3)=0</i>. This is the only conclusion requiring no interpolation assumption.</p>",
+  "other": {
+   "A": "<p>Distance traveled is at least zero but may be positive if motion occurred between samples.</p>",
+   "B": "<p>Acceleration could be nonzero during an excursion or reversal. The table supplies two positions, not the complete velocity or acceleration history.</p>",
+   "C": "<p>The object could move away and return, so instantaneous velocity need not vanish throughout. Even if motion is differentiable, zero net change does not impose zero slope at every time.</p>"
+  }
+ },
+ "MCQ-04": {
+  "answer": "B",
+  "page": 4,
+  "why": "<p>Functions such as <i>x<sub>1</sub>=t</i> and <i>x<sub>2</sub>=t+0.2sin(2π t)</i> agree at every integer time but differ between integers. Sampling loses unobserved temporal detail unless further assumptions constrain it.</p>",
+  "other": {
+   "A": "<p>Integer-time positions can be measured; the problem is what happens between them.</p>",
+   "C": "<p>A trajectory need not be a polynomial. Trigonometric, exponential, numerical, or piecewise models can all describe motion. Algebraic convenience does not determine physical existence.</p>",
+   "D": "<p>Connecting samples by constant-velocity segments is one interpolation model, not a property forced by the data.</p>"
+  }
+ },
+ "MCQ-05": {
+  "answer": "C",
+  "page": 4,
+  "why": "<p>Substitute before rounding: <i>s=16(2.50)<sup>2</sup>=16(6.25)=100 ft</i>. The result sensibly lies between <i>64 ft</i> at <i>2 s</i> and <i>144 ft</i> at <i>3 s</i>.</p>",
+  "other": {
+   "A": "<p><i>256 ft</i> is the distance at <i>4 s</i>, not <i>2.5 s</i>.</p>",
+   "B": "<p><i>160 ft</i> resembles <i>32t<sup>2</sup>/2</i> with a mistaken factor or a velocity-position mix.</p>",
+   "D": "<p><i>40 ft</i> comes from multiplying <i>16</i> by <i>2.5</i> and forgetting the square.</p>"
+  }
+ },
+ "MCQ-06": {
+  "answer": "D",
+  "page": 4,
+  "why": "<p>Net displacement is <i>100-100=0</i>, so average velocity is zero. Total path length is <i>200 m</i>, so average speed is <i>200/50=4.0 m s<sup>−1</sup></i>. Average speed uses unsigned travel.</p>",
+  "other": {
+   "A": "<p>Returning to the start makes net displacement and average velocity zero; the path is not zero.</p>",
+   "B": "<p>It treats one leg as displacement and understates the full round-trip speed.</p>",
+   "C": "<p>Its average velocity is correct, but <i>200/50=4.0</i>, not <i>2.0 m s<sup>−1</sup></i>.</p>"
+  }
+ },
+ "MCQ-07": {
+  "answer": "C",
+  "page": 4,
+  "why": "<p>The stages form <i>100+10+1+·s</i>, whose ratio is <i>0.1</i> and sum is <i>100/(1-0.1)</i>. Infinitely many terms do not imply an infinite total.</p>",
+  "other": {
+   "A": "<p>A smallest classical time is neither required nor established by the paradox. A continuous interval can be subdivided indefinitely while retaining finite measure.</p>",
+   "B": "<p>The tortoise may maintain constant nonzero speed. Convergence, not forced stopping, explains the catch.</p>",
+   "D": "<p>Achilles completes every conceptual stage; no stage needs to be skipped.</p>"
+  }
+ },
+ "MCQ-08": {
+  "answer": "B",
+  "page": 5,
+  "why": "<p>Dimensional conversion gives</p><span data-pending=\"1-08A-05-24\"></span><p>The canceled units verify the setup.</p>",
+  "other": {
+   "A": "<p><i>60 ft s<sup>−1</sup></i> copies the number while ignoring unit conversion.</p>",
+   "C": "<p><i>72 ft s<sup>−1</sup></i> can arise from using an incorrect mile length or time conversion.</p>",
+   "D": "<p><i>100 ft s<sup>−1</sup></i> is about <i>68.2 mi h<sup>−1</sup></i>, not <i>60</i>.</p>"
+  }
+ },
+ "MCQ-09": {
+  "answer": "D",
+  "page": 5,
+  "why": "<p>Velocity is operationally defined by the limiting rate of position change. A speedometer is calibrated to estimate that quantity, so its reading can be judged against independent distance-time measurements.</p>",
+  "other": {
+   "A": "<p>Wheel rotation requires tire circumference and slip corrections; it is not automatically equal to vehicle speed.</p>",
+   "B": "<p>Legal units standardize reporting but do not make one dashboard instrument define physical motion.</p>",
+   "C": "<p>Instantaneous speed is physically meaningful through a derivative even though actual instruments estimate it over finite response times.</p>"
+  }
+ },
+ "MCQ-10": {
+  "answer": "A",
+  "page": 5,
+  "why": "<p>The correct difference quotient compares nearby positions, divides by the nonzero time increment, and then takes the limit. This yields <i>dx/dt</i> when the limit exists.</p>",
+  "other": {
+   "B": "<p>Adding endpoint positions has no displacement meaning and gives unsuitable units after division.</p>",
+   "C": "<p><i>x/t</i> depends on arbitrary origins and is generally not a local rate. It equals average velocity only in special cases with <i>x(0)=0</i>.</p>",
+   "D": "<p>It omits subtraction of <i>x(t)</i>; the numerator does not approach zero and the quotient generally diverges.</p>"
+  }
+ },
+ "MCQ-11": {
+  "answer": "C",
+  "page": 5,
+  "why": "<p>A secant slope is <i>Δ x/Δ t</i>; its limiting tangent slope is the instantaneous derivative <i>dx/dt</i>.</p>",
+  "other": {
+   "A": "<p>Area under a position curve has units <i>m s</i>, not velocity. Area has kinematic meaning when the vertical axis is velocity or acceleration.</p>",
+   "B": "<p>The coordinate tells location, not rate of change.</p>",
+   "D": "<p>Curvature is related to change of slope and, with care, acceleration; it cannot replace the tangent slope when finding velocity.</p>"
+  }
+ },
+ "MCQ-12": {
+  "answer": "A",
+  "page": 6,
+  "why": "<span data-pending=\"1-08A-06-25\"></span><p>The forward estimate is slightly high because velocity is increasing.</p>",
+  "other": {
+   "B": "<p><i>144.0 ft s<sup>−1</sup></i> is the average over <i>4</i> to <i>5 s</i>, not the requested forward interval.</p>",
+   "C": "<p><i>176.0</i> results from an incorrect expansion or interval.</p>",
+   "D": "<p><i>160.0</i> is the exact derivative at <i>5.0 s</i>, not the finite forward estimate.</p>"
+  }
+ },
+ "MCQ-13": {
+  "answer": "B",
+  "page": 6,
+  "why": "<p>The quotient <i>[s(5)-s(4)]/(5-4)=144 ft s<sup>−1</sup></i> uses endpoints of a one-second interval, so it is an average velocity.</p>",
+  "other": {
+   "A": "<p>Velocity changes continuously from <i>128</i> to <i>160 ft s<sup>−1</sup></i>, so it cannot equal <i>144</i> throughout. For this linear velocity, <i>144</i> is the midpoint-time value, but that special fact is not the definition.</p>",
+   "C": "<p>Instantaneous velocity at <i>5 s</i> is <i>32(5)=160 ft s<sup>−1</sup></i>.</p>",
+   "D": "<p>Acceleration is <i>32 ft s<sup>−2</sup></i>; both value and unit differ.</p>"
+  }
+ },
+ "MCQ-14": {
+  "answer": "A",
+  "page": 6,
+  "why": "<p>Taylor expansions on either side contain leading errors with opposite signs. Averaging them through the central quotient cancels that leading term. For a quadratic with exact samples, the cancellation makes the central estimate exact.</p>",
+  "other": {
+   "B": "<p>Position and time scales still require calibration. Symmetry cannot remove a shared scale bias.</p>",
+   "C": "<p>Finite-difference velocity still uses signed displacement. It does not convert the quantity into path length.</p>",
+   "D": "<p>Accuracy comes from symmetry, not from changing the unit or merely lengthening the interval.</p>"
+  }
+ },
+ "MCQ-15": {
+  "answer": "D",
+  "page": 6,
+  "why": "<p>A difference between two noisy positions has finite uncertainty. Dividing by smaller <i>h</i> scales that noise contribution roughly as <i>1/h</i>, so experimental error can grow even while mathematical truncation error shrinks.</p>",
+  "other": {
+   "A": "<p>Smooth macroscopic motion can remain differentiable; the issue is estimation, not existence.</p>",
+   "B": "<p>True displacement generally becomes smaller with a smaller interval. The difficulty is resolving it against finite noise, not a larger displacement.</p>",
+   "C": "<p>Velocity units remain length per time for every nonzero interval.</p>"
+  }
+ },
+ "MCQ-16": {
+  "answer": "A",
+  "page": 7,
+  "why": "<p><i>Δ x=x<sub>2-x1</sub></i> and <i>Δ t=t<sub>2</sub>−t<sub>1</sub></i> are complete differences. The matching symbol names the operation and cannot be algebraically canceled.</p>",
+  "other": {
+   "B": "<p>Many function ratios can be simplified when they share genuine factors. The prohibition here has a specific reason, not a universal ban.</p>",
+   "C": "<p>The symbol does not denote a vector product.</p>",
+   "D": "<p>Delta is not an unknown numerical coefficient carrying units; <i>Δ x</i> as a whole has <i>x</i>'s units.</p>"
+  }
+ },
+ "MCQ-17": {
+  "answer": "B",
+  "page": 7,
+  "why": "<p>The power rule and linearity give</p><span data-pending=\"1-08A-07-25\"></span><p>The constant <i>C</i> vanishes.</p>",
+  "other": {
+   "A": "<p>Differentiating <i>t<sup>3</sup></i> produces <i>3t<sup>2</sup></i>, so this option misses the factor <i>3</i>.</p>",
+   "C": "<p>It lowers the cubic power too far, retains the constant, and does not follow any valid derivative rule.</p>",
+   "D": "<p>The derivative of <i>Bt</i> is <i>B</i>, not <i>Bt</i>.</p>"
+  }
+ },
+ "MCQ-18": {
+  "answer": "D",
+  "page": 7,
+  "why": "<p>A constant has zero change for every time increment, so its difference quotient is <i>(C-C)/Δ t=0</i>. Physically, shifting all positions by a fixed origin offset changes neither velocity nor acceleration.</p>",
+  "other": {
+   "A": "<p>Multiplying by time is an integration-like operation, not differentiation.</p>",
+   "B": "<p>The derivative of <i>t</i> is <i>1</i>, but a constant is not the variable <i>t</i>.</p>",
+   "C": "<p><i>C/t</i> would depend on the arbitrary time origin and is not a derivative.</p>"
+  }
+ },
+ "MCQ-19": {
+  "answer": "C",
+  "page": 7,
+  "why": "<p>Every term in a sum for position must have length units. Since <i>At<sup>3</sup></i> must be metres, <i>[A]=m/s<sup>3</sup>=m s<sup>−3</sup></i>.</p>",
+  "other": {
+   "A": "<p><i>m s<sup>−2</sup></i> times <i>t<sup>3</sup></i> would give <i>m s</i>, not length.</p>",
+   "B": "<p>Cubing the length unit has no basis; the exponent applies to time, not to <i>A</i>'s spatial dimension. Dimensional consistency is a direct way to reject it.</p>",
+   "D": "<p>Those are <i>B</i>'s units because <i>Bt</i> must be a length.</p>"
+  }
+ },
+ "MCQ-20": {
+  "answer": "D",
+  "page": 8,
+  "why": "<p>The object moves in the positive direction because <i>dx/dt&gt;0</i>, while its velocity decreases because <i>d<sup>2</sup>x/dt<sup>2</sup>&lt;0</i>. It is moving forward and slowing at that time.</p>",
+  "other": {
+   "A": "<p>Positive graph slope means positive, not negative, velocity.</p>",
+   "B": "<p>Bending downward means the slope is decreasing, so acceleration is negative rather than positive for a smooth position graph.</p>",
+   "C": "<p>A horizontal tangent would be required for zero velocity; the prompt explicitly gives positive slope.</p>"
+  }
+ },
+ "MCQ-21": {
+  "answer": "C",
+  "page": 8,
+  "why": "<p>For <i>t&lt;0</i>, the slope is <i>-1</i>; for <i>t&gt;0</i>, it is <i>+1</i>. Since the one-sided derivative limits disagree, no single derivative exists at the corner.</p>",
+  "other": {
+   "A": "<p>Constant positive acceleration would produce a smooth quadratic position, not an instantaneous slope jump. The corner idealizes an abrupt velocity reversal.</p>",
+   "B": "<p><i>|t|</i> is continuous at zero because both one-sided values approach <i>0</i>.</p>",
+   "D": "<p>Position value zero does not imply velocity zero. Location and rate are distinct.</p>"
+  }
+ },
+ "MCQ-22": {
+  "answer": "B",
+  "page": 8,
+  "why": "<p>At the top of an ideal vertical toss, the vertical velocity passes through zero while gravitational acceleration remains approximately <i>-g</i>. This distinguishes instantaneous state from its rate of change and refutes the idea that zero velocity forces zero acceleration.</p>",
+  "other": {
+   "A": "<p>No net force yields constant velocity in Newtonian mechanics, so acceleration is zero.</p>",
+   "C": "<p>Permanent rest means both velocity and acceleration are zero in the stated frame.</p>",
+   "D": "<p>Constant nonzero velocity has zero acceleration.</p>"
+  }
+ },
+ "MCQ-23": {
+  "answer": "B",
+  "page": 8,
+  "why": "<p>The product rule has two terms because either factor can change: <i>d(uw)/dt=u dw/dt+w du/dt</i>. It follows from adding and subtracting an intermediate product in the difference quotient.</p>",
+  "other": {
+   "A": "<p>Multiplying derivatives has wrong behavior when one factor is constant; it would falsely give zero for <i>d(cw)/dt</i>.</p>",
+   "C": "<p>It pairs each function with its own derivative instead of the other factor.</p>",
+   "D": "<p><i>u/w</i> is a quotient, not a derivative, and has no change-rate units.</p>"
+  }
+ },
+ "MCQ-24": {
+  "answer": "C",
+  "page": 9,
+  "why": "<p>With <i>u=ω t</i>, the chain rule gives</p><span data-pending=\"1-08A-09-23\"></span><p>Units are length per time.</p>",
+  "other": {
+   "A": "<p>It drops <i>ω</i> from the argument and still omits the chain factor.</p>",
+   "B": "<p>It misses both the minus sign from <i>d(cos u)/du=-sin u</i> and the chain factor.</p>",
+   "D": "<p>This resembles the original position and does not differentiate the cosine correctly.</p>"
+  }
+ },
+ "MCQ-25": {
+  "answer": "B",
+  "page": 9,
+  "why": "<p>Each term <i>v(t<sub>i</sub>)Δ t</i> approximates a small displacement. Their sum approximates total signed displacement, converging to <i>∫ v dt</i> as sampling is refined under suitable conditions.</p>",
+  "other": {
+   "A": "<p>A sum has no reason to equal a velocity ratio.</p>",
+   "C": "<p>Acceleration would require a slope or velocity difference divided by time, not a sum of velocity-time products.</p>",
+   "D": "<p>Finite sampling and changing velocity make the terms approximations; the sum is an accumulation, not a derivative at every sample.</p>"
+  }
+ },
+ "MCQ-26": {
+  "answer": "C",
+  "page": 9,
+  "why": "<p>The Fundamental Theorem gives</p><span data-pending=\"1-08A-09-24\"></span><p>Negative velocity contributes negative area, correctly accounting for direction.</p>",
+  "other": {
+   "A": "<p><i>∫ x dt</i> has units <i>m s</i> and is not displacement.</p>",
+   "B": "<p>Final minus initial velocity is a velocity change and equals <i>∫ a dt</i>.</p>",
+   "D": "<p>Integrating <i>|v<sub>x</sub>|</i> gives path length, not signed displacement when reversal occurs.</p>"
+  }
+ },
+ "MCQ-27": {
+  "answer": "D",
+  "page": 9,
+  "why": "<p>Signed displacement is <i>15+(-9)=+6 m</i>. Distance adds absolute areas: <i>15+9=24 m</i>.</p>",
+  "other": {
+   "A": "<p>It assigns the sign of the smaller negative area to the net result; the positive area dominates.</p>",
+   "B": "<p>It uses net area for both quantities and ignores the travel represented below the axis. Reversal is exactly when absolute area matters.</p>",
+   "C": "<p>It swaps displacement and distance, even though distance cannot be less than displacement magnitude.</p>"
+  }
+ },
+ "MCQ-28": {
+  "answer": "C",
+  "page": 10,
+  "why": "<p>If <i>x(t)</i> is one antiderivative, then <i>x(t)+C</i> has the same velocity for any constant <i>C</i>. One position value fixes the coordinate offset.</p>",
+  "other": {
+   "A": "<p>Acceleration is obtained by differentiation and need not be unknown merely because position is being recovered.</p>",
+   "B": "<p>Velocity already has valid units. The constant represents missing position information, not unit repair.</p>",
+   "D": "<p>Definite integrals are routinely evaluated numerically; that issue is unrelated to the integration constant.</p>"
+  }
+ },
+ "MCQ-29": {
+  "answer": "A",
+  "page": 10,
+  "why": "<span data-pending=\"1-08A-10-25\"></span><p>and the initial condition makes the constant zero. Differentiation returns <i>32t</i>, checking the answer.</p>",
+  "other": {
+   "B": "<p>It omits the factor <i>1/2</i> introduced by integrating <i>t</i>.</p>",
+   "C": "<p>A constant position would have zero velocity.</p>",
+   "D": "<p><i>16t</i> differentiates to <i>16</i>, not <i>32t</i>, and has the wrong time dependence for uniformly accelerated fall.</p>"
+  }
+ },
+ "MCQ-30": {
+  "answer": "A",
+  "page": 10,
+  "why": "<p>Linear growth has average velocity <i>(0+20)/2=10 m s<sup>−1</sup></i>. Thus displacement is <i>10(5)=50 m</i>, equal to the triangular area <i>(1)/(2)(5)(20)</i>.</p>",
+  "other": {
+   "B": "<p>It uses <i>20×5</i> and assumes final velocity held for the entire interval.</p>",
+   "C": "<p>It could arise from multiplying an incorrect average velocity <i>8</i> by time.</p>",
+   "D": "<p>This copies the final velocity as though it were a distance.</p>"
+  }
+ },
+ "MCQ-31": {
+  "answer": "B",
+  "page": 10,
+  "why": "<p>The definite integral is defined as a limit of sums and can exist even when no elementary symbolic antiderivative is available. Numerical quadrature can approximate it to controlled accuracy.</p>",
+  "other": {
+   "A": "<p>Numerical integration is especially valuable when closed forms are unavailable. This distractor reverses the purpose of computation.</p>",
+   "C": "<p>Lack of a familiar formula does not erase physical accumulation.</p>",
+   "D": "<p>Differentiability of the velocity is a separate question; a continuous velocity may be integrable regardless.</p>"
+  }
+ },
+ "MCQ-32": {
+  "answer": "A",
+  "page": 11,
+  "why": "<p>Acceleration is the time derivative of velocity and therefore the second derivative of position: <i>a<sub>x</sub>=dv<sub>x</sub>/dt=d<sup>2</sup>x/dt<sup>2</sup></i>.</p>",
+  "other": {
+   "B": "<p><i>x/t<sup>2</sup></i> equals acceleration only in special origin and initial-condition cases, and may miss factors such as <i>2</i>. It is not the definition.</p>",
+   "C": "<p><i>dx/dt</i> is velocity.</p>",
+   "D": "<p><i>∫ v<sub>xdt</sub></i> gives position change. The inverse relationship would be <i>Δ v=∫ a<sub>xdt</sub></i>.</p>"
+  }
+ },
+ "MCQ-33": {
+  "answer": "D",
+  "page": 11,
+  "why": "<p>The object moves in the negative direction because <i>v<sub>x</sub>&lt;0</i>. Negative acceleration makes <i>v<sub>x</sub></i> decrease further, so speed <i>|v<sub>x</sub>|</i> increases.</p>",
+  "other": {
+   "A": "<p>With both velocity and acceleration negative, velocity becomes more negative, so its magnitude grows rather than shrinks.</p>",
+   "B": "<p>The velocity is explicitly <i>-5.0 m s<sup>−1</sup></i>, so the object is not at rest. This item separates \"negative\" from \"slowing.\"</p>",
+   "C": "<p>Velocity sign, not acceleration sign, sets the instantaneous direction.</p>"
+  }
+ },
+ "MCQ-34": {
+  "answer": "B",
+  "page": 11,
+  "why": "<p>From <i>v<sub>x</sub>=3At<sup>2</sup>+B</i>,</p><span data-pending=\"1-08A-11-23\"></span><p>The constant velocity contribution <i>B</i> has zero derivative, while <i>C</i> disappeared one derivative earlier.</p>",
+  "other": {
+   "A": "<p>This differentiates neither the power nor coefficient and also drops <i>B</i> without completing the first derivative.</p>",
+   "C": "<p>This is the velocity, the first derivative, not acceleration.</p>",
+   "D": "<p>Differentiating <i>3At<sup>2</sup></i> gives <i>6At</i>, so time cannot be omitted.</p>"
+  }
+ },
+ "MCQ-35": {
+  "answer": "B",
+  "page": 12,
+  "why": "<p>Integrating constant acceleration gives <i>v=v<sub>0</sub>+at</i>; integrating again with <i>x(0)=x<sub>0</sub></i> gives <i>x=x<sub>0</sub>+v<sub>0</sub>t+(1)/(2)at<sup>2</sup></i>. Every term has length units.</p>",
+  "other": {
+   "A": "<p>It assigns the square to <i>v<sub>0t</sub></i> and leaves the acceleration term linear, producing dimensional inconsistency.</p>",
+   "C": "<p>This is velocity, not position; its units are <i>m s<sup>−1</sup></i>.</p>",
+   "D": "<p>It omits initial velocity and the factor <i>1/2</i>; it applies only to no standard constant-acceleration initial-value problem.</p>"
+  }
+ },
+ "MCQ-36": {
+  "answer": "D",
+  "page": 12,
+  "why": "<p>Combining the two constant-acceleration time equations or integrating <i>a=v dv/dx</i> gives <i>v<sup>2</sup>=v<sub>0</sub><sup>2</sup>+2a(x-x<sub>0</sub>)</i>, which relates speed and displacement without <i>t</i>.</p>",
+  "other": {
+   "A": "<p>It has incorrect units: displacement divided by time is velocity, not acceleration. It also omits initial conditions and does not follow from constant acceleration.</p>",
+   "B": "<p>The position-time equation also contains time.</p>",
+   "C": "<p>This equation explicitly contains time.</p>"
+  }
+ },
+ "MCQ-37": {
+  "answer": "A",
+  "page": 12,
+  "why": "<p>With fixed Cartesian unit vectors, differentiate component by component:</p><span data-pending=\"1-08A-12-22\"></span><p>Each component is a signed velocity along one axis.</p>",
+  "other": {
+   "B": "<p><i>√(x<sup>2</sup>+y<sup>2</sup>)</i> is distance from the coordinate origin, a scalar, and does not specify the direction or time rate of position.</p>",
+   "C": "<p>This repeats the position vector rather than taking its time derivative.</p>",
+   "D": "<p>Second derivatives are acceleration components.</p>"
+  }
+ },
+ "MCQ-38": {
+  "answer": "A",
+  "page": 12,
+  "why": "<p>Orthogonal components combine by the Pythagorean theorem:</p><span data-pending=\"1-08A-12-23\"></span><p>The familiar <i>3</i>-<i>4</i>-<i>5</i> triangle provides a reasonableness check: speed lies between the largest component and their sum.</p>",
+  "other": {
+   "B": "<p>Adding <i>3+4</i> treats perpendicular components as collinear in the same direction.</p>",
+   "C": "<p>Averaging components gives neither vector magnitude nor speed.</p>",
+   "D": "<p>Subtracting component magnitudes has no general vector-magnitude basis.</p>"
+  }
+ },
+ "MCQ-39": {
+  "answer": "C",
+  "page": 13,
+  "why": "<p>Velocity is a vector. Its tangent direction changes around the circle, so <i>d</i><b><i>v</i></b><i>/dt≠0</i> even though <i>|</i><b><i>v</i></b><i>|</i> is constant. The acceleration points inward with magnitude <i>v<sup>2</sup>/R</i>.</p>",
+  "other": {
+   "A": "<p>Inward acceleration is perpendicular to velocity and changes direction, not speed.</p>",
+   "B": "<p>Equal magnitude does not make vectors equal; direction is part of velocity. This option confuses speed with velocity.</p>",
+   "D": "<p>Constant speed eliminates tangential acceleration, not normal acceleration.</p>"
+  }
+ },
+ "MCQ-40": {
+  "answer": "A",
+  "page": 13,
+  "why": "<p>Differentiating <i>v=√(</i><b><i>v</i></b><i>·</i><b><i>v</i></b><i>)</i> yields</p><span data-pending=\"1-08A-13-23\"></span><p>The dot product selects tangential acceleration.</p>",
+  "other": {
+   "B": "<p>Only the acceleration component parallel to velocity changes speed; perpendicular acceleration can turn the velocity with no speed change.</p>",
+   "C": "<p><i>v<sup>2</sup>/R</i> is normal acceleration for curved motion, not the general rate of change of speed.</p>",
+   "D": "<p>A cross product produces a vector perpendicular to both inputs and has the wrong role.</p>"
+  }
+ },
+ "MCQ-41": {
+  "answer": "C",
+  "page": 13,
+  "why": "<p>Both balls begin with the same height and zero vertical velocity and share <i>a<sub>y</sub>=-g</i>. Their vertical position functions are identical, so they reach the ground simultaneously.</p>",
+  "other": {
+   "A": "<p>Greater total speed does not mean a faster vertical coordinate change. The launched ball's extra speed is horizontal initially.</p>",
+   "B": "<p>Horizontal velocity does not reduce vertical acceleration in the ideal component model.</p>",
+   "D": "<p>Horizontal speed affects range but not fall time under the stated assumptions. Drag could couple components, but it was explicitly neglected.</p>"
+  }
+ },
+ "MCQ-42": {
+  "answer": "C",
+  "page": 14,
+  "why": "<p>Substitute <i>t=x/u</i> into <i>y=-(1)/(2)gt<sup>2</sup></i>:</p><span data-pending=\"1-08A-14-21\"></span><p>The quadratic relation is a parabola.</p>",
+  "other": {
+   "A": "<p>It has only one power of <i>u</i>; <i>gx<sup>2</sup>/u</i> has units <i>m<sup>2</sup> s<sup>−1</sup></i>, not length.</p>",
+   "B": "<p>It is linear in <i>x</i>, so it cannot follow from <i>t<sup>2</sup></i> vertical motion and <i>t</i> horizontal motion.</p>",
+   "D": "<p>It inverts the roles of <i>g</i> and <i>u</i> and is dimensionally inconsistent.</p>"
+  }
+ },
+ "MCQ-43": {
+  "answer": "D",
+  "page": 14,
+  "why": "<p>For equal heights, flight time is <i>2v<sub>0</sub>sinθ/g</i>. Multiplying by horizontal speed <i>v<sub>0</sub>cosθ</i> gives</p><span data-pending=\"1-08A-14-22\"></span>",
+  "other": {
+   "A": "<p>This is flight time, with seconds rather than metres.</p>",
+   "B": "<p>It uses cosine where the product of sine and cosine is required and includes an incorrect factor.</p>",
+   "C": "<p>It also has time units and omits the vertical component governing duration.</p>"
+  }
+ },
+ "MCQ-44": {
+  "answer": "A",
+  "page": 14,
+  "why": "<p>The position vector is <b><i>r</i></b><i>(t)=x(t)</i><b><i>i</i></b><i>̂+y(t)</i><b><i>j</i></b><i>̂</i>. Both components use the same time parameter and together identify each event on one trajectory.</p>",
+  "other": {
+   "B": "<p>Component evolution is simultaneous. Treating it sequentially would give a different path and wrong landing time.</p>",
+   "C": "<p>The coordinates label one particle's location; they are not separate objects.</p>",
+   "D": "<p>Unrelated time origins would pair horizontal and vertical coordinates from different events. A consistent common clock is required unless a transformation is explicitly made.</p>"
+  }
+ },
+ "MCQ-45": {
+  "answer": "B",
+  "page": 14,
+  "why": "<p>With fixed independent position uncertainty,</p><span data-pending=\"1-08A-15-20\"></span><p>Replacing <i>h</i> by <i>h/2</i> doubles this noise contribution. Symmetry reduces truncation error but cannot eliminate random position uncertainty.</p>",
+  "other": {
+   "A": "<p>Dividing position by time still yields velocity units for every nonzero <i>h</i>.</p>",
+   "C": "<p>The uncertainty behaves inversely with <i>h</i>, so it does not halve.</p>",
+   "D": "<p>Central symmetry cancels certain deterministic Taylor terms, not independent measurement noise.</p>"
+  }
+ },
+ "MCQ-46": {
+  "answer": "D",
+  "page": 15,
+  "why": "<p>A constant velocity offset integrates linearly:</p><span data-pending=\"1-08A-15-21\"></span><p>Using more numerical time steps reproduces the same systematic drift; calibration is required.</p>",
+  "other": {
+   "A": "<p>It is too small by a factor of ten.</p>",
+   "B": "<p>It is too large by a factor of ten.</p>",
+   "C": "<p>This would divide by time rather than integrate the bias.</p>"
+  }
+ },
+ "MCQ-47": {
+  "answer": "B",
+  "page": 15,
+  "why": "<p>Differentiate <i>x'=x-Ut</i>: <i>v<sub>x</sub>'=v<sub>x</sub>−U</i>. Differentiate again with constant <i>U</i>: <i>a<sub>x</sub>'=a<sub>x</sub></i>. Classical inertial frames agree on acceleration under this transformation.</p>",
+  "other": {
+   "A": "<p>Velocities differ by <i>U</i>, so they are not generally equal.</p>",
+   "C": "<p>Subtracting velocity from acceleration is dimensionally invalid.</p>",
+   "D": "<p>Positions differ by <i>Ut</i> except at times or locations where that shift happens to vanish. Coordinate dependence is expected, not an error.</p>"
+  }
+ },
+ "MCQ-48": {
+  "answer": "D",
+  "page": 15,
+  "why": "<p>Since <i>a=dv/dt</i>,</p><span data-pending=\"1-08A-16-21\"></span><p>Negative area reduces the signed velocity.</p>",
+  "other": {
+   "A": "<p>Final position requires an initial position and integration of velocity; acceleration generally must be integrated twice with two initial conditions.</p>",
+   "B": "<p>Distance requires integrating speed, not acceleration.</p>",
+   "C": "<p>Displacement is area under velocity, one integration level lower.</p>"
+  }
+ },
+ "MCQ-49": {
+  "answer": "C",
+  "page": 16,
+  "why": "<p>Integrating acceleration once yields velocity plus a constant fixed by <i>v<sub>0</sub></i>. Integrating again yields position plus another constant fixed by <i>x<sub>0</sub></i>. Without both, infinitely many trajectories share the same acceleration.</p>",
+  "other": {
+   "A": "<p>Their graphs are linked by second derivative, not identical shape in general.</p>",
+   "B": "<p>Acceleration can be integrated analytically or numerically.</p>",
+   "D": "<p>Acceleration is a vector in multiple dimensions and signed in one dimension, so it does have direction information.</p>"
+  }
+ },
+ "MCQ-50": {
+  "answer": "A",
+  "page": 16,
+  "why": "<p>This accurately summarizes the structure: derivatives map position to velocity to acceleration; integrals reverse the chain with initial conditions; vector components extend the definitions to motion in planes and space.</p>",
+  "other": {
+   "B": "<p>The statement reverses local and accumulated roles: derivatives give instantaneous rates, while integrals accumulate across intervals.</p>",
+   "C": "<p>The quantities occupy different derivative levels and their graphs have different units and meanings.</p>",
+   "D": "<p>Cartesian components let the same one-dimensional calculus operate on each coordinate, after which vector magnitude and direction are assembled.</p>"
+  }
+ },
+ "FRQ-01": {
+  "page": 22,
+  "why": "<p><b>(a)</b> For each interval, <i>v̄=Δ x/Δ t</i>:</p><span data-pending=\"1-08A-22-09\"></span><span data-pending=\"1-08A-22-10\"></span><span data-pending=\"1-08A-22-11\"></span><span data-pending=\"1-08A-22-12\"></span><p><b>(b)</b> Endpoint displacement is</p><span data-pending=\"1-08A-22-13\"></span><p>The minimum path consistent with the samples is the sum of absolute endpoint changes:</p><span data-pending=\"1-08A-22-14\"></span><p>Actual distance could be larger if unobserved reversals occurred.</p><p><b>(c)</b> The plotted samples rise steeply to <i>t=4</i>, rise only slightly to <i>t=6</i>, and then fall by <i>t=8</i>. Net motion is positive on the first three sampled intervals and negative on the last. If the trajectory is differentiable, positive and negative average slopes imply some transition through zero velocity between the positive-moving and negative-moving behavior. The precise reversal time, number of reversals, and curve shape are not supplied by the table.</p><p><b>(d)</b> One model is straight-line interpolation on every two-second interval; its velocity at <i>t=3</i> is <i>7.0 m s<sup>−1</sup></i>. A second continuous model can add <i>Asin(π t)</i> to that baseline. The added term is zero at all even sample times but has derivative <i>-Aπ</i> at <i>t=3</i>, changing instantaneous velocity without changing the table. Samples constrain endpoints, not all between-sample motion.</p>",
+  "review": "<div class=\"fl-table\" tabindex=\"0\"><table><tr><th><b>Part</b></th><th><b>Points</b></th><th><b>Criteria</b></th></tr><tr><th>(a)</th><td>3</td><td>Four correct interval velocities (2); signs and units (1)</td></tr><tr><th>(b)</th><td>3</td><td><i>14 m</i> displacement (1); <i>30 m</i> minimum distance (1); notes possible extra travel (1)</td></tr><tr><th>(c)</th><td>3</td><td>Correct graph trend (1); distinguishes average from instantaneous direction (1); states interpolation limitation (1)</td></tr><tr><th>(d)</th><td>3</td><td>Two valid continuous motions (1); different <i>v(3)</i> (1); clear sampling conclusion (1)</td></tr></table></div><p><b>Acceptable alternatives:</b> Smooth polynomial or spline curves with an added zero-at-samples function are acceptable. <b>Common errors:</b> Calling <i>30 m</i> displacement; claiming the car was stationary between close samples; assuming linear interpolation is observed fact.</p>"
+ },
+ "FRQ-02": {
+  "page": 23,
+  "why": "<p><b>(a)</b> Expand:</p><span data-pending=\"1-08A-23-14\"></span><p>Subtracting <i>x(t)</i> gives</p><span data-pending=\"1-08A-23-15\"></span><p>For <i>Δ t≠0</i>,</p><span data-pending=\"1-08A-24-14\"></span><p><b>(b)</b> Taking the limit,</p><span data-pending=\"1-08A-24-15\"></span><p><b>(c)</b> At <i>t=3.0 s</i>, exact velocity is</p><span data-pending=\"1-08A-24-16\"></span><p>The forward quotient is <i>28+5Δ t</i>. Thus for <i>0.10 s</i>, it is <i>28.5 m s<sup>−1</sup></i>; for <i>0.010 s</i>, it is <i>28.05 m s<sup>−1</sup></i>. Both approach <i>28.0</i>, with the smaller interval ten times less high in this exact model.</p><p><b>(d)</b> At <i>Δ t=0</i>, the original numerator and denominator are both zero, producing the indeterminate form <i>0/0</i>. The derivative asks about values for nonzero increments arbitrarily near zero. Algebra simplifies the quotient on that punctured neighborhood; the simplified expression has the limit <i>10t-2</i>. A limit is not division by zero.</p>",
+  "review": "<div class=\"fl-table\" tabindex=\"0\"><table><tr><th><b>Part</b></th><th><b>Points</b></th><th><b>Criteria</b></th></tr><tr><th>(a)</th><td>3</td><td>Correct expansion (1); subtraction (1); simplified quotient (1)</td></tr><tr><th>(b)</th><td>3</td><td>Limit statement (1); <i>10t-2</i> (1); units/interpretation (1)</td></tr><tr><th>(c)</th><td>3</td><td>Exact <i>28.0</i> (1); both estimates (1); convergence comparison (1)</td></tr><tr><th>(d)</th><td>3</td><td>Identifies <i>0/0</i> (1); nonzero-neighborhood reasoning (1); distinguishes limit from substitution (1)</td></tr></table></div><p><b>Acceptable alternatives:</b> The power rule may check part (b), but the requested limit work must appear. <b>Common errors:</b> Canceling <i>Δ</i> symbols; setting <i>Δ t=0</i> before division; dropping the <i>-2</i> derivative.</p>"
+ },
+ "FRQ-03": {
+  "page": 24,
+  "why": "<p><b>(a)</b> Choose A's start as <i>x=0</i>:</p><span data-pending=\"1-08A-25-08\"></span><p>At the catch,</p><span data-pending=\"1-08A-25-09\"></span><p>so</p><span data-pending=\"1-08A-25-10\"></span><p><b>(b)</b> A first runs <i>90.0 m</i> to T's starting point. During that time T travels <i>90(3/12)=22.5 m</i>. Subsequent A stages are</p><span data-pending=\"1-08A-25-11\"></span><p>The common ratio is <i>r=3/12=0.25</i>.</p><p><b>(c)</b> The total A distance is</p><span data-pending=\"1-08A-25-12\"></span><p>Dividing by A's speed gives</p><span data-pending=\"1-08A-25-13\"></span><p>matching the direct solution.</p><p><b>(d)</b> \"Infinite number of terms\" describes how finely the finite interval is partitioned; it does not determine the sum. Here stage lengths and durations shrink by <i>0.25</i>. A geometric series with <i>|r|&lt;1</i> converges. The partial sums approach finite limits, so all conceptual stages fit before the catch event.</p>",
+  "review": "<div class=\"fl-table\" tabindex=\"0\"><table><tr><th><b>Part</b></th><th><b>Points</b></th><th><b>Criteria</b></th></tr><tr><th>(a)</th><td>3</td><td>Correct position equations (1); <i>10.0 s</i> (1); <i>120 m</i> (1)</td></tr><tr><th>(b)</th><td>3</td><td>First four distances (2); identifies <i>r=0.25</i> (1)</td></tr><tr><th>(c)</th><td>3</td><td>Geometric sum setup (1); <i>120 m</i> (1); time agreement (1)</td></tr><tr><th>(d)</th><td>3</td><td>Separates infinite count from sum (1); convergence condition (1); applies to time (1)</td></tr></table></div><p><b>Acceptable alternatives:</b> Summing stage times directly is equivalent. <b>Common errors:</b> Using speed ratio <i>4</i> instead of <i>1/4</i>; adding only finitely many stages; saying motion requires a smallest time interval.</p>"
+ },
+ "FRQ-04": {
+  "page": 26,
+  "why": "<p><b>(a)</b> Since <i>x(0)=0</i> and <i>x(4)=64-96+36=4 m</i>,</p><span data-pending=\"1-08A-26-14\"></span><p><b>(b)</b></p><span data-pending=\"1-08A-26-15\"></span><p>The particle is at rest at <i>t=1.0 s</i> and <i>t=3.0 s</i>.</p><p><b>(c)</b> The velocity sign is positive on <i>0&lt;t&lt;1</i>, negative on <i>1&lt;t&lt;3</i>, and positive on <i>3&lt;t&lt;4</i>. Positions at turning times are</p><span data-pending=\"1-08A-26-16\"></span><p>Distance is</p><span data-pending=\"1-08A-26-17\"></span><p><b>(d)</b> Average speed is <i>12/4=3.0 m s<sup>−1</sup></i>, while magnitude of average velocity is <i>1.0 m s<sup>−1</sup></i>. The latter uses net displacement and cancels the middle return; the former counts all travel.</p>",
+  "review": "<div class=\"fl-table\" tabindex=\"0\"><table><tr><th><b>Part</b></th><th><b>Points</b></th><th><b>Criteria</b></th></tr><tr><th>(a)</th><td>3</td><td>Endpoint positions (1); quotient (1); <i>1.0 m s-1</i> (1)</td></tr><tr><th>(b)</th><td>3</td><td>Correct derivative (1); factorization (1); both rest times (1)</td></tr><tr><th>(c)</th><td>3</td><td>Direction intervals (1); turning positions (1); <i>12 m</i> (1)</td></tr><tr><th>(d)</th><td>3</td><td>Average speed <i>3.0</i> (1); magnitude average velocity <i>1.0</i> (1); cancellation explanation (1)</td></tr></table></div><p><b>Acceptable alternatives:</b> An integral of <i>|v|</i> split at <i>t=1,3</i> earns full credit. <b>Common errors:</b> Using <i>x(4)</i> as distance; ignoring direction reversals; claiming average velocity equals midpoint velocity.</p>"
+ },
+ "FRQ-05": {
+  "page": 27,
+  "why": "<p><b>(a)</b> For <i>h=0.10 s</i>,</p><span data-pending=\"1-08A-27-14\"></span><p><b>(b)</b> For <i>h=0.20 s</i>,</p><span data-pending=\"1-08A-27-15\"></span><p>Agreement suggests local near-linearity or well-behaved symmetric data, but it is not proof of zero model error.</p><p><b>(c)</b> With <i>u<sub>x</sub>=0.02 m</i>,</p><span data-pending=\"1-08A-27-16\"></span><span data-pending=\"1-08A-28-13\"></span><p><b>(d)</b> Larger <i>h</i> reduces position-noise amplification but averages over more curvature; smaller <i>h</i> follows local change better but divides noise by a small interval. A defensible strategy is to fit a low-order local polynomial over several points, vary the fitting window, propagate measurement uncertainty, and report stability across reasonable choices.</p>",
+  "review": "<div class=\"fl-table\" tabindex=\"0\"><table><tr><th><b>Part</b></th><th><b>Points</b></th><th><b>Criteria</b></th></tr><tr><th>(a)</th><td>3</td><td>Central formula (1); subtraction/division (1); <i>8.00</i> with units (1)</td></tr><tr><th>(b)</th><td>3</td><td>Correct wider formula (1); <i>8.00</i> (1); comparison (1)</td></tr><tr><th>(c)</th><td>3</td><td><i>0.141</i> (1); <i>0.0707</i> (1); units/relative interpretation (1)</td></tr><tr><th>(d)</th><td>3</td><td>Truncation explanation (1); noise explanation (1); defensible strategy (1)</td></tr></table></div><p><b>Acceptable alternatives:</b> Savitzky-Golay fitting or a physics-based trajectory fit is acceptable when validation is stated. <b>Common errors:</b> Dividing by <i>h</i> rather than <i>2h</i>; assuming agreement proves exact velocity; claiming smaller <i>h</i> always lowers every uncertainty.</p>"
+ },
+ "FRQ-06": {
+  "page": 28,
+  "why": "<p><b>(a)</b></p><span data-pending=\"1-08A-28-14\"></span><p>With units retained,</p><span data-pending=\"1-08A-28-15\"></span><span data-pending=\"1-08A-28-16\"></span><p><b>(b)</b> At <i>t=2.00 s</i>,</p><span data-pending=\"1-08A-29-14\"></span><span data-pending=\"1-08A-29-15\"></span><span data-pending=\"1-08A-29-16\"></span><p><b>(c)</b> Set acceleration zero:</p><span data-pending=\"1-08A-29-17\"></span><p>Acceleration changes from negative to positive, so velocity has a local minimum there. This does not say velocity itself is zero.</p><p><b>(d)</b> <i>D</i> is a fixed position translation; differentiation removes it immediately. <i>C t</i> differentiates to constant velocity <i>C</i>, then differentiating again removes it. These constants encode initial position and part of initial velocity rather than the acceleration history.</p>",
+  "review": "<div class=\"fl-table\" tabindex=\"0\"><table><tr><th><b>Part</b></th><th><b>Points</b></th><th><b>Criteria</b></th></tr><tr><th>(a)</th><td>3</td><td>Correct <i>v</i> (1); correct <i>a</i> (1); units retained (1)</td></tr><tr><th>(b)</th><td>3</td><td>Correct <i>x=6.40</i> (1); <i>v=3.00</i> (1); <i>a=2.40</i> with units (1)</td></tr><tr><th>(c)</th><td>3</td><td><i>t=1.00</i> (1); sign change (1); velocity-minimum interpretation (1)</td></tr><tr><th>(d)</th><td>3</td><td>Effect of <i>D</i> (1); effect of <i>C</i> on velocity (1); initial-condition interpretation (1)</td></tr></table></div><p><b>Acceptable alternatives:</b> A graph of <i>v(t)</i> may support the minimum classification. <b>Common errors:</b> Differentiating <i>Bt<sup>2</sup></i></p><p>as <i>B t</i>; saying <i>a=0</i> makes <i>v=0</i>; dropping coefficient units.</p>"
+ },
+ "FRQ-07": {
+  "page": 29,
+  "why": "<p><b>(a)</b></p><span data-pending=\"1-08A-30-17\"></span><span data-pending=\"1-08A-30-18\"></span><p><b>(b)</b></p><div class=\"fl-table\" tabindex=\"0\"><table><tr><th><i>t</i></th><th><i>x</i></th><th><i>vx</i></th><th><i>ax</i></th></tr><tr><th>0</th><td><i>4</i></td><td><i>0</i></td><td><i>-π2</i></td></tr><tr><th>1</th><td><i>0</i></td><td><i>-2π</i></td><td><i>0</i></td></tr><tr><th>2</th><td><i>-4</i></td><td><i>0</i></td><td><i>+π2</i></td></tr><tr><th>3</th><td><i>0</i></td><td><i>+2π</i></td><td><i>0</i></td></tr><tr><th>4</th><td><i>4</i></td><td><i>0</i></td><td><i>-π2</i></td></tr></table></div><p>Position is in metres, velocity in <i>m s<sup>−1</sup></i>, and acceleration in <i>m s<sup>−2</sup></i>.</p><p><b>(c)</b> Position maxima at <i>t=0,4</i> and the minimum at <i>t=2</i> have horizontal tangents, so velocity is zero. The steepest descending crossing at <i>t=1</i> gives most negative velocity; the steepest rising crossing at <i>t=3</i> gives most positive velocity.</p><p><b>(d)</b> <i>x(4)-x(0)=0</i>, so displacement is zero. The path is <i>4→0→-4→0→4</i>, four segments of <i>4 m</i>, so distance is <i>16 m</i>. Integration of <i>|v|</i> gives the same result.</p>",
+  "review": "<div class=\"fl-table\" tabindex=\"0\"><table><tr><th><b>Part</b></th><th><b>Points</b></th><th><b>Criteria</b></th></tr><tr><th>(a)</th><td>3</td><td>Velocity including chain factor (1); acceleration (1); units/signs (1)</td></tr><tr><th>(b)</th><td>3</td><td>Position row values (1); velocity values (1); acceleration values (1)</td></tr><tr><th>(c)</th><td>3</td><td>Extrema/zero velocity (1); descending relation (1); rising relation (1)</td></tr><tr><th>(d)</th><td>3</td><td>Zero displacement (1); <i>16 m</i> distance (1); explanation (1)</td></tr></table></div><p><b>Acceptable alternatives:</b> A clearly labeled sketch can replace the table if all values are identifiable. <b>Common errors:</b> Missing <i>π/2</i> chain factors; treating amplitude as distance traveled; reporting displacement <i>8 m</i>.</p>"
+ },
+ "FRQ-08": {
+  "page": 31,
+  "why": "<p><b>(a)</b> Left endpoints <i>t=0,1,2,3</i> have velocities <i>0,32,64,96 ft s<sup>−1</sup></i>:</p><span data-pending=\"1-08A-31-15\"></span><p><b>(b)</b> Right endpoints <i>t=1,2,3,4</i> give</p><span data-pending=\"1-08A-31-16\"></span><p>Because velocity increases monotonically, each left rectangle lies below the line and each right rectangle lies above, so the exact area is bracketed.</p><p><b>(c)</b></p><span data-pending=\"1-08A-31-17\"></span><p>The trapezoidal average is</p><span data-pending=\"1-08A-31-18\"></span><p>It is exact because velocity is linear.</p><p><b>(d)</b> Partition the interval into widths <i>Δ t</i>, choose a velocity sample in each, and sum <i>v(t<sub>i</sub>)Δ t</i>. As the maximum width approaches zero, approximation error from within-interval change vanishes under standard integrability conditions. The limiting signed sum defines <i>∫ v dt</i>.</p>",
+  "review": "<div class=\"fl-table\" tabindex=\"0\"><table><tr><th><b>Part</b></th><th><b>Points</b></th><th><b>Criteria</b></th></tr><tr><th>(a)</th><td>3</td><td>Correct left velocities (1); sum setup (1); <i>192 ft</i> (1)</td></tr><tr><th>(b)</th><td>3</td><td>Correct right sum (2); monotonic bracketing reason (1)</td></tr><tr><th>(c)</th><td>3</td><td>Integral <i>256</i> (1); trapezoid <i>256</i> (1); linear-exact explanation (1)</td></tr><tr><th>(d)</th><td>3</td><td>Partition/samples (1); refinement limit (1); accumulation meaning (1)</td></tr></table></div><p><b>Acceptable alternatives:</b> A geometric triangle area <i>(1)/(2)(4)(128)</i> verifies the exact integral. <b>Common errors:</b> Adding velocities without multiplying by time width; averaging left and right velocities rather than areas inconsistently; calling the result speed.</p>"
+ },
+ "FRQ-09": {
+  "page": 32,
+  "why": "<p><b>(a)</b> For <i>t&gt;2</i>,</p><span data-pending=\"1-08A-32-10\"></span><p>Set <i>v=0</i>:</p><span data-pending=\"1-08A-32-11\"></span><p><b>(b)</b> From <i>0</i> to <i>2</i>, area is a triangle:</p><span data-pending=\"1-08A-32-12\"></span><p>From <i>2</i> to <i>3.5</i>, positive area is <i>(1)/(2)(1.5)(6)=4.5 m</i>. From <i>3.5</i> to <i>5</i>, negative area is <i>-4.5 m</i>. Thus</p><span data-pending=\"1-08A-32-13\"></span><p><b>(c)</b> Distance adds absolute areas:</p><span data-pending=\"1-08A-32-14\"></span><p><b>(d)</b></p><span data-pending=\"1-08A-32-15\"></span><p>The velocity history fixes only the <i>6.0 m</i> change; <i>x(0)</i> selects the absolute coordinate.</p>",
+  "review": "<div class=\"fl-table\" tabindex=\"0\"><table><tr><th><b>Part</b></th><th><b>Points</b></th><th><b>Criteria</b></th></tr><tr><th>(a)</th><td>3</td><td>Simplified branch (1); equation (1); <i>3.50 s</i> (1)</td></tr><tr><th>(b)</th><td>3</td><td>First area (1); later signed areas (1); <i>6.0 m</i> (1)</td></tr><tr><th>(c)</th><td>3</td><td>Absolute-area method (2); <i>15.0 m</i> (1)</td></tr><tr><th>(d)</th><td>3</td><td>Adds initial position (1); <i>2.0 m</i> (1); constant explanation (1)</td></tr></table></div><p><b>Acceptable alternatives:</b> Direct piecewise integration is equivalent. <b>Common errors:</b> Using <i>14-4t=0</i> as <i>t=2.5</i>; subtracting negative area when finding distance; setting final position equal to displacement.</p>"
+ },
+ "FRQ-10": {
+  "page": 33,
+  "why": "<p><b>(a)</b> With <i>h=1.0 s</i>,</p><span data-pending=\"1-08A-33-14\"></span><p>The bracket is <i>1.2+10.2=11.4</i>, so</p><span data-pending=\"1-08A-33-15\"></span><p><b>(b)</b> The left sum uses <i>1.0,1.8,2.7,3.1,2.6</i>:</p><span data-pending=\"1-08A-33-16\"></span><p>It is <i>0.2 m</i> below the trapezoidal estimate. Because velocity first rises and later falls, neither method has a one-direction global error guarantee without more information.</p><p><b>(c)</b> A constant bias integrates over the five-second duration:</p><span data-pending=\"1-08A-33-17\"></span><p><b>(d)</b> One-second sampling can miss rapid oscillation, a brief stop/reversal, impact, or sharp acceleration pulse. A validation could use higher-frame-rate position tracking, a Doppler sensor, or landmarks. Comparing integrated velocity with independently measured endpoint displacement tests drift and missed behavior.</p>",
+  "review": "<div class=\"fl-table\" tabindex=\"0\"><table><tr><th><b>Part</b></th><th><b>Points</b></th><th><b>Criteria</b></th></tr><tr><th>(a)</th><td>3</td><td>Trapezoid formula (1); arithmetic (1); <i>11.4 m</i> (1)</td></tr><tr><th>(b)</th><td>3</td><td>Correct left samples (1); <i>11.2 m</i> (1); comparison (1)</td></tr><tr><th>(c)</th><td>3</td><td>Bias-times-duration model (2); <i>0.25 m</i> (1)</td></tr><tr><th>(d)</th><td>3</td><td>Two missed motions (2); valid independent check (1)</td></tr></table></div><p><b>Acceptable alternatives:</b> Simpson-like interpolation is acceptable as an additional estimate but does not replace the requested sums. <b>Common errors:</b> Using six one-second intervals instead of five; averaging all six velocities without endpoint weighting; assuming finer computation removes sensor bias.</p>"
+ },
+ "FRQ-11": {
+  "page": 34,
+  "why": "<p><b>(a)</b></p><span data-pending=\"1-08A-34-14\"></span><span data-pending=\"1-08A-34-15\"></span><p><b>(b)</b> Velocity is zero at <i>t=1.0 s</i> and <i>t=2.0 s</i>. Acceleration is zero when</p><span data-pending=\"1-08A-34-16\"></span><p><b>(c)</b> At <i>t=1</i>, acceleration is <i>-6 m s<sup>−2</sup></i> and velocity changes from positive to negative, so position has a local maximum. At <i>t=2</i>, acceleration is <i>+6 m s<sup>−2</sup></i> and velocity changes from negative to positive, so position has a local minimum.</p><p><b>(d)</b> <i>a=0</i> at one instant means the slope of the velocity graph is zero there. Since <i>a(t)=12t-18</i> changes continuously and is nonzero nearby, velocity has a local extremum rather than remaining constant on an interval. Constant velocity over a finite interval requires <i>a=0</i> throughout that interval.</p>",
+  "review": "<div class=\"fl-table\" tabindex=\"0\"><table><tr><th><b>Part</b></th><th><b>Points</b></th><th><b>Criteria</b></th></tr><tr><th>(a)</th><td>3</td><td>Correct velocity (2); correct acceleration (1)</td></tr><tr><th>(b)</th><td>3</td><td>Both velocity-zero times (2); acceleration-zero time (1)</td></tr><tr><th>(c)</th><td>3</td><td>Maximum at <i>1</i> with reason (1.5); minimum at <i>2</i> with reason (1.5)</td></tr><tr><th>(d)</th><td>3</td><td>Instant versus interval distinction (1); velocity-extremum meaning (1); correct condition for constant velocity (1)</td></tr></table></div><p><b>Acceptable alternatives:</b> A velocity sign chart earns full credit for classification. <b>Common errors:</b> Classifying <i>t=1.5</i> as rest; assuming <i>a=0</i> always gives a position extremum; omitting one velocity root.</p>"
+ },
+ "FRQ-12": {
+  "page": 35,
+  "why": "<p><b>(a)</b></p><span data-pending=\"1-08A-35-13\"></span><p><b>(b)</b></p><span data-pending=\"1-08A-35-14\"></span><p><b>(c)</b></p><span data-pending=\"1-08A-35-15\"></span><span data-pending=\"1-08A-35-16\"></span><p><b>(d)</b> During reaction,</p><span data-pending=\"1-08A-36-14\"></span><p>Total is</p><span data-pending=\"1-08A-36-15\"></span><p>Limitations include constant braking acceleration, level track, no wheel slip, unchanged reaction speed, negligible train-length/end effects, and no brake buildup or fading.</p>",
+  "review": "<div class=\"fl-table\" tabindex=\"0\"><table><tr><th><b>Part</b></th><th><b>Points</b></th><th><b>Criteria</b></th></tr><tr><th>(a)</th><td>3</td><td>Velocity equation (1); solution (1); <i>20.0 s</i> units (1)</td></tr><tr><th>(b)</th><td>3</td><td>Correct relation (1); substitution/sign (1); <i>300 m</i> (1)</td></tr><tr><th>(c)</th><td>3</td><td>Time-free relation (1); algebra (1); agreement (1)</td></tr><tr><th>(d)</th><td>3</td><td><i>24.0 m</i> reaction (1); <i>324 m</i> total (1); limitations (1)</td></tr></table></div><p><b>Acceptable alternatives:</b> Average braking velocity <i>(30+0)/2=15 m s<sup>−1</sup></i> times <i>20 s</i> is valid. <b>Common errors:</b> Applying braking during reaction delay; using negative stopping distance; adding reaction time but not reaction distance.</p>"
+ },
+ "FRQ-13": {
+  "page": 36,
+  "why": "<p><b>(a)</b> Integrate:</p><span data-pending=\"1-08A-36-16\"></span><p>Since <i>v<sub>x</sub>(0)=5.0</i>,</p><span data-pending=\"1-08A-36-17\"></span><p><b>(b)</b> Integrate again:</p><span data-pending=\"1-08A-37-10\"></span><p>Since <i>x(0)=-2.0</i>,</p><span data-pending=\"1-08A-37-11\"></span><p><b>(c)</b> At <i>t=2.0 s</i>,</p><span data-pending=\"1-08A-37-12\"></span><span data-pending=\"1-08A-37-13\"></span><span data-pending=\"1-08A-37-14\"></span><p><b>(d)</b> Changing <i>v<sub>0</sub></i> adds a constant to every velocity and a term proportional to <i>t</i> to position. Changing <i>x<sub>0</sub></i> translates the entire position trajectory without changing velocity or acceleration. The same acceleration belongs to a two-parameter family of motions.</p>",
+  "review": "<div class=\"fl-table\" tabindex=\"0\"><table><tr><th><b>Part</b></th><th><b>Points</b></th><th><b>Criteria</b></th></tr><tr><th>(a)</th><td>3</td><td>Antiderivative (1); applies <i>v0</i> (1); final velocity with units (1)</td></tr><tr><th>(b)</th><td>3</td><td>Second antiderivative (1); applies <i>x0</i> (1); final position (1)</td></tr><tr><th>(c)</th><td>3</td><td>Correct <i>a=8</i> (1); <i>v=9</i> (1); <i>x=8</i> with units (1)</td></tr><tr><th>(d)</th><td>3</td><td>Effect of <i>v0</i> (1); effect of <i>x0</i> (1); family interpretation (1)</td></tr></table></div><p><b>Acceptable alternatives:</b> Definite integrals from zero avoid explicit constants and are fully acceptable. <b>Common errors:</b> Losing the initial velocity during the second integration; adding <i>x<sub>0</sub></i> to velocity; evaluating <i>a(2)</i> as <i>4</i>.</p>"
+ },
+ "FRQ-14": {
+  "page": 38,
+  "why": "<p><b>(a)</b></p><span data-pending=\"1-08A-38-06\"></span><span data-pending=\"1-08A-38-07\"></span><p><b>(b)</b> At <i>t=1</i>,</p><span data-pending=\"1-08A-38-08\"></span><span data-pending=\"1-08A-38-09\"></span><span data-pending=\"1-08A-38-10\"></span><p>Speed is</p><span data-pending=\"1-08A-38-11\"></span><p><b>(c)</b></p><span data-pending=\"1-08A-38-12\"></span><span data-pending=\"1-08A-38-13\"></span><p><b>(d)</b> Acceleration magnitude is <i>√(52)=7.21 m s<sup>−2</sup></i>, larger than <i>dv/dt</i>. The component parallel to velocity changes speed; the perpendicular component changes direction. Only when acceleration is parallel or antiparallel to velocity does <i>|dv/dt|=|</i><b><i>a</i></b><i>|</i>.</p>",
+  "review": "<div class=\"fl-table\" tabindex=\"0\"><table><tr><th><b>Part</b></th><th><b>Points</b></th><th><b>Criteria</b></th></tr><tr><th>(a)</th><td>3</td><td>Correct velocity components (2); acceleration (1)</td></tr><tr><th>(b)</th><td>3</td><td>Position (1); vectors (1); speed <i>7.21</i> (1)</td></tr><tr><th>(c)</th><td>3</td><td>Dot product <i>20</i> (1); division by speed (1); <i>2.77</i> with units (1)</td></tr><tr><th>(d)</th><td>3</td><td>Parallel component (1); perpendicular component (1); equality condition (1)</td></tr></table></div><p><b>Acceptable alternatives:</b> Projection using a unit tangent vector is equivalent. <b>Common errors:</b> Adding components for speed; using <i>|</i><b><i>a</i></b><i>|</i> as speed-change rate automatically; omitting the negative <i>a<sub>y</sub></i>.</p>"
+ },
+ "FRQ-15": {
+  "page": 39,
+  "why": "<p><b>(a)</b> The speed-increase rate is the tangential component:</p><span data-pending=\"1-08A-39-15\"></span><p><b>(b)</b></p><span data-pending=\"1-08A-39-16\"></span><p>It points inward toward the local center of curvature.</p><p><b>(c)</b></p><span data-pending=\"1-08A-39-17\"></span><p>Measured inward from the forward tangent,</p><span data-pending=\"1-08A-40-14\"></span><p><b>(d)</b> <i>a<sub>t</sub></i> changes speed because it is parallel to velocity. <i>a<sub>n</sub></i> changes direction because it is perpendicular. If <i>a<sub>t</sub>=0</i> while <i>a<sub>n</sub></i> remains, speed is instantaneously constant but the vehicle still accelerates inward and follows the curve.</p>",
+  "review": "<div class=\"fl-table\" tabindex=\"0\"><table><tr><th><b>Part</b></th><th><b>Points</b></th><th><b>Criteria</b></th></tr><tr><th>(a)</th><td>3</td><td>Identifies tangential component (1); value (1); units/meaning (1)</td></tr><tr><th>(b)</th><td>3</td><td>Formula (1); <i>5.40</i> (1); inward direction (1)</td></tr><tr><th>(c)</th><td>3</td><td>Magnitude <i>5.53</i> (1.5); angle <i>77.5°</i> with convention (1.5)</td></tr><tr><th>(d)</th><td>3</td><td>Speed role (1); direction role (1); zero-<i>at</i> interpretation (1)</td></tr></table></div><p><b>Acceptable alternatives:</b> An angle <i>12.5°</i> forward from the inward normal is equivalent if labeled. <b>Common errors:</b> Adding components linearly; using <i>v/R</i>; saying normal acceleration increases speed.</p>"
+ },
+ "FRQ-16": {
+  "page": 40,
+  "why": "<p><b>(a)</b> Differentiate each fixed Cartesian component of position:</p><span data-pending=\"1-08A-40-15\"></span><p>The speed is the magnitude of this vector:</p><span data-pending=\"1-08A-40-16\"></span><p>Thus the speed is independent of time. If <i>ω</i> is defined as a positive angular speed, this is simply <i>v=Rω</i>. The velocity is tangent to the circle because <b><i>r</i></b><i>·</i><b><i>v</i></b><i>=0</i>.</p><p><b>(b)</b> Differentiate velocity:</p><span data-pending=\"1-08A-40-17\"></span><p>Since <b><i>r</i></b> points from the origin to the particle, <i>-</i><b><i>r</i></b> points from the particle toward the origin. The acceleration is therefore centripetal: it is radially inward at every instant.</p><p><b>(c)</b> The acceleration magnitude is</p><span data-pending=\"1-08A-41-12\"></span><p>Because <i>v=R|ω|</i>,</p><span data-pending=\"1-08A-41-13\"></span><p>This relation gives the normal acceleration required for motion of speed <i>v</i> on a circle of radius <i>R</i>.</p><p><b>(d)</b> Constant speed fixes only the length of the velocity vector. Acceleration is the time derivative of the entire velocity vector, including its direction. Here the tangent direction continuously rotates, so the difference between nearby velocity vectors is nonzero even though their lengths agree. Acceleration is perpendicular to velocity, and</p><span data-pending=\"1-08A-41-14\"></span><p>but <b><i>a</i></b><i>≠</i><b><i>0</i></b>. The motion therefore directly disproves the claim: constant <b>velocity</b> implies zero acceleration, whereas constant <b>speed</b> need not.</p>",
+  "review": "<div class=\"fl-table\" tabindex=\"0\"><table><tr><th><b>Part</b></th><th><b>Points</b></th><th><b>Criteria</b></th></tr><tr><th>(a)</th><td>3</td><td>Correct component derivative (1); magnitude calculation (1); conclusion <i>R|ω|</i> is constant (1)</td></tr><tr><th>(b)</th><td>3</td><td>Correct second derivative (1); writes <i>-ω2</i><b><i>r</i></b> or equivalent (1); explains inward direction (1)</td></tr><tr><th>(c)</th><td>3</td><td>Finds <i>Rω2</i> (1); substitutes <i>v=R|ω|</i> (1); establishes <i>v2/R</i> (1)</td></tr><tr><th>(d)</th><td>3</td><td>Distinguishes speed from velocity (1); identifies direction change (1); explains perpendicular nonzero acceleration (1)</td></tr></table></div><p><b>Acceptable alternatives:</b> A geometric proof using two velocity vectors separated by a small angle is acceptable. A solution may take <i>ω&gt;0</i> from the outset and write <i>v=Rω</i>. <b>Common errors:</b> Dropping a factor of <i>ω</i> in the second derivative; calling velocity radial; claiming <i>dv/dt=0</i> means <b><i>a</i></b><i>=0</i>; using <i>v/R</i> rather than <i>v<sup>2</sup>/R</i>.</p>"
+ },
+ "FRQ-17": {
+  "page": 42,
+  "why": "<p><b>(a)</b> Put the launch point at <i>(0,0)</i>, choose positive <i>x</i> horizontally outward, and choose positive <i>y</i> upward. The initial components are <i>v<sub>0x</sub>=15.0 m s<sup>−1</sup></i> and <i>v<sub>0y</sub>=0</i>. With <i>g=9.80 m s<sup>−2</sup></i>,</p><span data-pending=\"1-08A-42-10\"></span><span data-pending=\"1-08A-42-11\"></span><p>The ground is at <i>y=-30.0 m</i>, not at <i>y=0</i>.</p><p><b>(b)</b> At impact,</p><span data-pending=\"1-08A-42-12\"></span><p>Only the positive root is a physical time after release. The range is</p><span data-pending=\"1-08A-42-13\"></span><p><b>(c)</b> The impact components are</p><span data-pending=\"1-08A-42-14\"></span><p>Hence</p><span data-pending=\"1-08A-42-15\"></span><p>If <i>φ</i> is measured below the positive horizontal,</p><span data-pending=\"1-08A-43-13\"></span><p>Thus the velocity is about <i>58.3°</i> below horizontal.</p><p><b>(d)</b> From <i>x=15.0t</i>, <i>t=x/15.0</i>. Substitution into <i>y=-gt<sup>2</sup>/2</i> gives</p><span data-pending=\"1-08A-43-14\"></span><p>with <i>x</i> and <i>y</i> in metres. This is a downward-opening parabola because horizontal motion is uniform while vertical acceleration is constant. Air drag, a horizontal wind, aerodynamic lift from spin, substantial height-dependent gravity, or a noninertial observation frame would spoil the exact ideal parabola. Any two well-explained effects earn credit.</p>",
+  "review": "<div class=\"fl-table\" tabindex=\"0\"><table><tr><th><b>Part</b></th><th><b>Points</b></th><th><b>Criteria</b></th></tr><tr><th>(a)</th><td>3</td><td>Correct positions (1); correct velocity components (1); consistent signs/origin (1)</td></tr><tr><th>(b)</th><td>3</td><td>Ground condition and time <i>2.47 s</i> (1.5); range <i>37.1 m</i> (1.5)</td></tr><tr><th>(c)</th><td>3</td><td>Components (1); speed <i>28.5 m s-1</i> (1); direction <i>58.3°</i> below horizontal (1)</td></tr><tr><th>(d)</th><td>3</td><td>Eliminates time correctly (1); parabolic equation (1); two justified nonideal effects (1)</td></tr></table></div><p><b>Acceptable alternatives:</b> Taking downward as positive is acceptable if every equation and reported direction is consistent. Values based on <i>g=9.81 m s<sup>−2</sup></i> may differ slightly. <b>Common errors:</b> Setting <i>y=+30 m</i> with upward positive; using the total impact speed to find range; adding <i>g</i> to the horizontal equation; reporting <i>tan<sup>−1</sup>(15/24.2)</i> as an angle below horizontal; forgetting that the launch point, not the ground, is the chosen origin.</p>"
+ },
+ "FRQ-18": {
+  "page": 43,
+  "why": "<p><b>(a)</b> Resolve the initial vector with the angle measured above horizontal:</p><span data-pending=\"1-08A-43-15\"></span><span data-pending=\"1-08A-44-07\"></span><p><b>(b)</b> For vertical motion,</p><span data-pending=\"1-08A-44-08\"></span><p>The nonzero root of <i>y=0</i> is</p><span data-pending=\"1-08A-44-09\"></span><p>At maximum height <i>v<sub>y</sub>=0</i>, so</p><span data-pending=\"1-08A-44-10\"></span><p><b>(c)</b> Method 1 uses constant horizontal velocity:</p><span data-pending=\"1-08A-44-11\"></span><p>Method 2 substitutes the components into the same-height range identity:</p><span data-pending=\"1-08A-44-12\"></span><p>Agreement is expected because both methods follow from the same no-drag, constant-<i>g</i>, level-ground model.</p><p><b>(d)</b> A headwind makes the projectile's air-relative velocity larger in the forward direction and produces a backward drag force. Thus <i>v<sub>x</sub></i> is no longer constant and the range is generally smaller. Drag depends on the full air-relative velocity vector, so the horizontal and vertical equations are no longer independent constant-acceleration equations: the horizontal drag changes as both velocity components evolve, and the vertical drag changes sign between ascent and descent. The descending path is not the time reverse of the ascending path; impact speed and launch speed at the same height are not equal, the peak need not occur at half the total flight time, and the flight time itself can shift. A wind also selects a preferred direction, destroying the left-right symmetry of the vacuum model.</p>",
+  "review": "<div class=\"fl-table\" tabindex=\"0\"><table><tr><th><b>Part</b></th><th><b>Points</b></th><th><b>Criteria</b></th></tr><tr><th>(a)</th><td>3</td><td>Correct cosine component (1); sine component (1); values/units (1)</td></tr><tr><th>(b)</th><td>3</td><td>Flight-time relation and <i>3.15 s</i> (1.5); height relation and <i>12.1 m</i> (1.5)</td></tr><tr><th>(c)</th><td>3</td><td>Component-time method (1); range-formula method (1); common value <i>57.9 m</i> and consistency (1)</td></tr><tr><th>(d)</th><td>3</td><td>Reduced/nonconstant horizontal motion (1); broken ascent-descent symmetry (1); explains coupled drag-dependent components or changed flight time (1)</td></tr></table></div><p><b>Acceptable alternatives:</b> A numerical drag model or a force-diagram argument may replace the qualitative discussion. Using more retained digits throughout is acceptable. <b>Common errors:</b> Interchanging sine and cosine; using <i>v<sub>0</sub></i> rather than <i>v<sub>0x</sub></i> for range; using the range identity when landing height differs; claiming a headwind changes gravitational acceleration; assuming the two component equations remain uncoupled once drag depends on total velocity.</p>"
+ },
+ "FRQ-19": {
+  "page": 45,
+  "why": "<p><b>(a)</b> Mark one small, high-contrast point fixed to the cart, preferably near its center, and track that same material point in every frame. Define the <i>x</i>-axis along the rail, choose an origin at a visible fiducial mark, and define positive direction before collecting data. Let <i>t=0</i> be the first analyzed frame or a reproducible release event. Place the metre scale in the plane of motion, parallel to the rail, so its image supplies a length calibration without parallax. Mount the phone steadily with its optical axis as nearly perpendicular to that plane as possible. Record the frame rate, use adequate lighting and a short exposure, collect many equally spaced frames, and repeat several trials.</p><p><b>(b)</b> Convert tracked pixel coordinates to metres and frame numbers to seconds. Plot <i>x(t)</i> first and inspect residuals and outliers. Estimate velocity by fitting a local low-order polynomial or a physically justified smooth model to a time window and differentiating the fitted function analytically. Estimate acceleration from the second derivative of that fit, or fit velocity estimates over a broader window. Change the window width or model order and require the result to be stable within uncertainty. This procedure avoids applying two raw finite differences, which would strongly amplify pixel noise. If a constant-acceleration model is justified, a fit of <i>x=x<sub>0+v0t+at</sub><sup>2</sup>/2</i> estimates all three parameters together.</p><p><b>(c)</b> Two random uncertainties are frame-to-frame pixel localization and small trial-to-trial release variations. Repeating the tracking or trials and examining the scatter diagnoses them; random residuals should have no persistent sign or position pattern. Two systematic uncertainties are perspective/parallax from a misaligned scale and an incorrect time scale from nominal or variable frame rate. Move the scale into the cart plane and compare calibrations at several image positions to test perspective. Film a clock, flashing light, or other known-frequency signal to test timing. Lens distortion and rolling shutter are additional systematic candidates. Plotting residuals against image position, time, or cart speed can reveal structured bias that repeated averaging would not remove.</p><p><b>(d)</b> Place two calibrated photogates a known distance apart, or attach an encoder, Doppler sensor, or independent motion detector. Compare its interval speed or acceleration estimate with the camera-based prediction over the same time interval.</p><p>Agreement within combined uncertainties supports the calibration, time base, tracking choice, and smoothing model; it does not prove every assumption, but it removes several plausible failures. A constant fractional discrepancy suggests a distance- or time-scale calibration error. A lag suggests synchronization error. A discrepancy that grows with speed suggests motion blur, rolling shutter, drag, or a model that is too simple. The pattern of disagreement is therefore diagnostically more valuable than a bare statement that the numbers differ.</p>",
+  "review": "<div class=\"fl-table\" tabindex=\"0\"><table><tr><th><b>Part</b></th><th><b>Points</b></th><th><b>Criteria</b></th></tr><tr><th>(a)</th><td>3</td><td>Defines tracked point/coordinates/time (1); scale and camera geometry (1); adequate sampling/repeats (1)</td></tr><tr><th>(b)</th><td>3</td><td>Calibrates and plots data (1); uses justified fitting/smoothing (1); explains noise control or stability check (1)</td></tr><tr><th>(c)</th><td>3</td><td>Two valid random sources (1); two valid systematic sources (1); meaningful diagnostics for both categories (1)</td></tr><tr><th>(d)</th><td>3</td><td>Independent instrument/method (1); matched comparison with uncertainty (1); interprets agreement and patterned disagreement (1)</td></tr></table></div><p><b>Acceptable alternatives:</b> A motion sensor may be the main instrument and video the cross-check, provided both yield comparable quantities. Central finite differences with explicit uncertainty propagation and smoothing can earn full credit. <b>Common errors:</b> Tracking a different visual edge as the cart rotates or blurs; placing the scale closer to the camera than the cart; treating manufacturer frame rate as exact; calling a repeatable calibration bias \"random\"; smoothing until the residual structure is hidden; claiming agreement proves the physical model with certainty.</p>"
+ },
+ "FRQ-20": {
+  "page": 46,
+  "why": "<p><b>(a)</b> Differentiate component by component:</p><span data-pending=\"1-08A-46-12\"></span><span data-pending=\"1-08A-46-13\"></span><p>The speed is</p><span data-pending=\"1-08A-47-07\"></span><p><b>(b)</b> The horizontal component satisfies <i>v<sub>x</sub>=3t(t-2)=0</i> at <i>t=0</i> and <i>t=2 s</i>. Because the given interval begins at <i>t=0</i>, that endpoint is not a demonstrated reversal: immediately afterward <i>v<sub>x</sub>&lt;0</i>, but no earlier in-domain sign is available. At <i>t=2 s</i>, <i>v<sub>x</sub></i> changes from negative to positive, so the <i>x</i>-component reverses there. The full particle is never at rest because <i>v<sub>y</sub>=4 m s<sup>−1</sup></i> at every time, including when <i>v<sub>x</sub>=0</i>.</p><p><b>(c)</b> The endpoints are</p><span data-pending=\"1-08A-47-08\"></span><p>Therefore</p><span data-pending=\"1-08A-47-09\"></span><p>Total path length uses speed rather than displacement:</p><span data-pending=\"1-08A-47-10\"></span><p>It must exceed <i>12 m</i> because the particle also moves left and then right while continually moving upward.</p><p><b>(d)</b> Let the primed frame move with velocity <b><i>U</i></b><i>=2</i><b><i>j</i></b><i>̂ m s<sup>−1</sup></i>, and let the origins coincide at <i>t=0</i>. The classical Galilean transformation is</p><span data-pending=\"1-08A-47-11\"></span><p>Thus</p><span data-pending=\"1-08A-47-12\"></span><span data-pending=\"1-08A-47-13\"></span><p>Position and velocity change because the primed origin moves, but acceleration is unchanged because <b><i>U</i></b> is constant. The spatial curve is also frame-dependent: eliminating time now relates <i>x'</i> to <i>y'=2t</i>, rather than to <i>y=4t</i>, and the primed speed and path length differ. The <i>x</i>-component and its reversal at <i>t=2 s</i> are unchanged because the frame shift is purely in <i>y</i>.</p>",
+  "review": "<div class=\"fl-table\" tabindex=\"0\"><table><tr><th><b>Part</b></th><th><b>Points</b></th><th><b>Criteria</b></th></tr><tr><th>(a)</th><td>3</td><td>Correct velocity (1); acceleration (1); speed magnitude (1)</td></tr><tr><th>(b)</th><td>3</td><td>Finds zeros at <i>0,2</i> (1); identifies genuine in-interval reversal at <i>2</i> with sign reasoning (1); explains never at rest using <i>vy</i> (1)</td></tr><tr><th>(c)</th><td>3</td><td>Endpoint displacement vector (1); magnitude <i>12 m</i> (1); correct path-length integral (1)</td></tr><tr><th>(d)</th><td>3</td><td>Correct position transformation (1); velocity and invariant acceleration (1); explains frame-dependent path/speed and unchanged <i>x</i>-reversal (1)</td></tr></table></div><p><b>Acceptable alternatives:</b> A student may call <i>t=0</i> an \"instantaneous zero of <i>v<sub>x</sub></i>\" as long as they explicitly distinguish it from a sign-confirmed reversal within the supplied domain. A primed origin with a constant initial offset is acceptable if stated; it adds only that constant to position. <b>Common errors:</b> Treating zero <i>v<sub>x</sub></i> as rest; using displacement magnitude as path length; integrating a component rather than speed for length; adding rather than subtracting frame velocity; changing acceleration under a constant-velocity Galilean transformation; claiming the geometric path is the same merely because acceleration is invariant.</p>"
+ }
+});

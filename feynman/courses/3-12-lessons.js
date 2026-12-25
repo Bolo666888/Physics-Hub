@@ -1,0 +1,402 @@
+Feynman.add('3-12', 'lessons', [
+ {
+  "id": "1",
+  "title": "Base states for a system with two spin one-half particles",
+  "page": 4,
+  "groups": [
+   {
+    "body": "<p>How is the four-dimensional space of electron and proton spins constructed from two two-dimensional spaces?</p>"
+   },
+   {
+    "body": "<p>Work in the ordered tensor-product basis with the electron label first. A one-particle operator is extended by an identity on the other factor, so subsystem labels remain visible in every matrix element.</p><span class=\"fl-display\">|{+}{+}\\rangle ,\\,|{+}{-}\\rangle ,\\,|{-}{+}\\rangle ,\\,|{-}{-}\\rangle ,\\quad |m_e m_p\\rangle =|m_e\\rangle \\otimes|m_p\\rangle</span>",
+    "heading": "Building the model"
+   },
+   {
+    "body": "<p>Take the electron label first and the proton label second. An electron operator acts as <i>σ<sub>e i</sub>=σ<sub>i</sub></i> ⊗ <i>I</i>, whereas a proton operator is <i>σ<sub>p i</sub>=I</i> ⊗ <i>σ<sub>i</sub></i>. Operators on different factors commute. The four products are orthonormal and complete. A general pure state has four complex coefficients with total squared magnitude one, modulo one global phase. Parallel and antiparallel product labels are convenient coordinates but are not yet total-spin eigenstates. <b>Coordinate and</b> <b>measurement consequences.</b> Write a general state as <i>|ψ</i>⟩<i>=c<sub>++</sub>|++</i>⟩<i>+c<sub>+-</sub>|+-</i>⟩<i>+c<sub>-+</sub>|-+</i>⟩<i>+c<sub>--</sub>|--</i>⟩, with <i>Σ|c<sub>m</sub><sub>e</sub><sub>m</sub><sub>p</sub></i></p><p><i>|<sup>2</sup>=1</i>. The four complex numbers contain eight real parameters; normalization removes one and an unobservable global phase removes another, leaving six real parameters for a general pure ray. A z measurement of both spins has four projectors <i>|m<sub>e</sub>m<sub>p</sub></i>⟩⟨ <i>m<sub>e</sub>m<sub>p</sub>|</i>, so its outcome probabilities are the four squared component magnitudes. A different analyzer direction changes the projectors, not the prepared ray. This distinction prevents a basis coordinate from being mistaken for a physical property. Product states factor as <i>c<sub>m</sub><sub>e</sub><sub>m</sub><sub>p</sub></i></p><p><i>=u<sub>m</sub><sub>e</sub></i> <i>v<sub>m</sub><sub>p</sub></i></p><p>; a generic coefficient table does not factor and is entangled. One quick test is <i>c<sub>++</sub>c<sub>--</sub>-c<sub>+-</sub>c<sub>-+</sub></i>: it vanishes for a nonzero separable pure state and can be nonzero for an entangled one. A basis reordering uses a permutation matrix Q. Coordinates become <i>Q|ψ</i>⟩, operators become <i>QOQ</i><sup>†</sup>, and probabilities remain unchanged because the Q factors cancel inside expectation values. This is why stating the electron-first convention is essential for readable matrices but cannot alter measured energies or counts.</p>",
+    "heading": "Derivation"
+   },
+   {
+    "body": "<p>Tensor products preserve which physical subsystem an operator addresses. They also show why two spin-one-half particles require four amplitudes, not two, even though later symmetry reduces parts of the calculation to smaller blocks.</p>",
+    "heading": "What we can measure"
+   },
+   {
+    "body": "<p>Apply each z operator to all four states, verify electron and proton operators commute, and confirm the completeness sum. Exchange the two particles only after remembering that they are physically distinguishable in hydrogen.</p>",
+    "heading": "Independent checks"
+   },
+   {
+    "body": "<p>The spin-only space omits orbital, radiative, and relativistic degrees of freedom. The ground-state discussion assumes the orbital wavefunction is fixed and spherically symmetric.</p>",
+    "heading": "Domain of validity"
+   },
+   {
+    "body": "<p>The two signs in a ket do not form one two-component spinor; they label two tensor factors in a four-dimensional space.</p>",
+    "heading": "Common mistake",
+    "kind": "alert"
+   },
+   {
+    "body": "<p>Coupled electron-nuclear spins, hyperfine qubits, and magnetic-resonance level diagrams begin with this product basis.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/3-12T-06-21.webp\" alt=\"Product Spin Basis · up up · product state · up down · product state · down up · product state · down down · product state · four basis states = two choices times two choices · the product basis is convenient even when the energy eigenstates are mixtures\"></button><figcaption>Two spin-one-half factors form four ordered product basis states.</figcaption></figure>",
+    "heading": "Applications"
+   }
+  ]
+ },
+ {
+  "id": "2",
+  "title": "The Hamiltonian for the ground state of hydrogen",
+  "page": 6,
+  "groups": [
+   {
+    "body": "<p>What rotationally invariant spin interaction produces the hydrogen hyperfine splitting?</p>"
+   },
+   {
+    "body": "<p>Freeze the spherically symmetric ground orbital and retain the leading rotational scalar coupling between electron and proton Pauli vectors. The real constant A sets the energy scale.</p><span class=\"fl-display\">H=A\\boldsymbol\\sigma _e\\cdot \\boldsymbol\\sigma _p=A(\\sigma _{ex}\\sigma _{px}+\\sigma _{ey}\\sigma _{py}+\\sigma _{ez}\\sigma _{pz})</span>",
+    "heading": "Building the model"
+   },
+   {
+    "body": "<p>Rotational invariance allows a scalar product of the two Pauli vectors. Acting on the ordered basis leaves <i>|++</i>⟩ and <i>|--</i>⟩ unchanged with eigenvalue <i>A</i>. On <i>|+-</i>⟩ or <i>|-+</i>⟩, the z term contributes <i>-A</i> and the x-y terms flip both spins with total coefficient <i>2A</i>. Thus the middle block has diagonal entries <i>-A</i> and off-diagonal entries <i>2A</i>. Equivalently, <b><i>σ</i></b><i><sub>e</sub>·</i> <b><i>σ</i></b><i><sub>p</sub>=2P-I</i>, where P exchanges the two spin labels in the product coordinates. <b>Full matrix and exchange structure.</b> In the declared basis the Hamiltonian is <i>H=A(1,0,0,0;0,-1,2,0;0,2,-1,0;0,0,0,1)</i>. The diagonal z product assigns plus one to parallel signs and minus one to antiparallel signs. For <i>|+-</i>⟩, the x product gives <i>|-+</i>⟩. The y product gives the same final ket: the electron flip contributes i or minus i, the proton flip contributes the opposite phase, and their product is plus one. The two transverse terms therefore add coherently to 2A. No entry connects sectors with different total z projection. The exchange operator P has matrix <i>(1,0,0,0;0,0,1,0;0,1,0,0;0,0,0,1)</i>. Direct comparison gives <b><i>σ</i></b><i><sub>e</sub>·</i> <b><i>σ</i></b><i><sub>p</sub>=2P-I</i>, making symmetry transparent: P equals plus one on symmetric states and minus one on the antisymmetric state. The corresponding projectors are <i>P<sub>T</sub>=(I+P)/2</i> and <i>P<sub>S</sub>=(I-P)/2</i>, so <i>H=AP<sub>T</sub>-3AP<sub>S</sub></i>. This form proves the degeneracies without further matrix multiplication. It also exposes the model boundary: any added term that fails to commute with exchange can mix the zero-projection triplet and singlet even though the four-dimensional state space remains unchanged.</p>",
+    "heading": "Derivation"
+   },
+   {
+    "body": "<p>The Hamiltonian separates symmetric triplet spin states from the antisymmetric singlet. The constant A is fixed experimentally; its sign determines which multiplet lies higher.</p>",
+    "heading": "What we can measure"
+   },
+   {
+    "body": "<p>Check Hermiticity, rotational invariance, the trace, and the action on symmetric and antisymmetric middle combinations. The three symmetric states must share one energy at zero field.</p>",
+    "heading": "Independent checks"
+   },
+   {
+    "body": "<p>The simple contact form applies to the hydrogen ground orbital and neglects smaller corrections such as Lamb-shift, nuclear-structure, and higher-order relativistic effects.</p>",
+    "heading": "Domain of validity"
+   },
+   {
+    "body": "<p>Spin flips in the matrix do not mean angular momentum disappears; the interaction transfers projection between electron and proton while conserving total projection.</p>",
+    "heading": "Common mistake",
+    "kind": "alert"
+   },
+   {
+    "body": "<p>This model explains the hyperfine doublet and supplies the starting Hamiltonian for the hydrogen maser and 21-centimeter astronomy.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/3-12T-07-23.webp\" alt=\"Hyperfine Hamiltonian · A 0 0 0 · 0 -A 2A 0 · 0 2A -A 0 · 0 0 0 A · hyperfine Hamiltonian in the product basis · only the opposite-spin pair mixes; parallel-spin states are already eigenstates\"></button><figcaption>The scalar hyperfine Hamiltonian couples only the two antiparallel product states.</figcaption></figure>",
+    "heading": "Applications"
+   }
+  ]
+ },
+ {
+  "id": "3",
+  "title": "The energy levels",
+  "page": 7,
+  "groups": [
+   {
+    "body": "<p>How do the four product amplitudes reorganize into a triplet and singlet, and what fixes the transition frequency?</p>"
+   },
+   {
+    "body": "<p>Exploit exchange symmetry to diagonalize the zero-projection block. The symmetric and antisymmetric combinations are normalized stationary states, and their energy difference is the observable spectroscopic quantity.</p><span class=\"fl-display\">E_T=A,\\quad E_S=-3A,\\quad\\Delta E=E_T-E_S=4A=h\\nu</span>",
+    "heading": "Building the model"
+   },
+   {
+    "body": "<p>The parallel states are already eigenstates. Diagonalizing the middle two-by-two block gives the symmetric combination <i>(|+-</i>⟩<i>+|-+</i>⟩<i>)/√(2)</i> with energy A and the antisymmetric combination <i>(|+-</i>⟩<i>-|-+</i>⟩<i>)/√(2)</i> with energy <i>-3A</i>. Together with the two parallel states, the symmetric state forms a threefold triplet with total spin one; the antisymmetric state is a total-spin-zero singlet. The observed wavelength near 21 centimeters fixes the small hyperfine gap through <i>hν=hc/λ</i>. <b>Diagonalization, dynamics, and the radio line.</b> The antiparallel characteristic equation is <i>(-A-E)<sup>2</sup>-4A<sup>2</sup>=0</i>, whose roots are A and minus 3A. The corresponding coefficient ratios are plus one and minus one, giving normalized <i>|T<sub>0</sub></i>⟩<i>=(|+-</i>⟩<i>+|-+</i>⟩<i>)/√(2)</i> and <i>|S</i>⟩<i>=(|+-</i>⟩<i>-|-+</i>⟩<i>)/√(2)</i>. Along with <i>|T<sub>+</sub></i>⟩<i>=|++</i>⟩ and <i>|T<sub>-</sub></i>⟩<i>=|--</i>⟩, the first root occurs three times. If a product ket <i>|+-</i>⟩ is prepared rather than an energy eigenket, then <i>|+-</i>⟩<i>=(|T<sub>0</sub></i>⟩<i>+|S</i>⟩<i>)/√(2)</i>. Evolution supplies relative phase at angular rate <i>(E<sub>T</sub>-E<sub>S</sub>)/</i>ℏ<i>=4A/</i>ℏ, so the probabilities of the two antiparallel product outcomes oscillate even at zero applied field. Spectroscopy measures the same energy difference through a photon. With <i>λ≈0.21 m</i>, <i>ν=c/λ≈1.42 GHz</i>, <i>Δ E=hν≈5.9 μeV</i>, and <i>A=Δ E/4</i>. The line position fixes the gap, while its astronomical brightness also depends on populations, transition rates, optical depth, and the observing environment. Thus an energy diagram answers the frequency question but not the full intensity question.</p>",
+    "heading": "Derivation"
+   },
+   {
+    "body": "<p>Degeneracy reflects rotational symmetry: without an external direction, the three projections of total spin one must be energetically equivalent. The singlet is rotationally invariant.</p>",
+    "heading": "What we can measure"
+   },
+   {
+    "body": "<p>Normalize each combination, verify orthogonality, apply the full matrix, and confirm the weighted trace <i>3A-3A=0</i>. Convert wavelength to frequency and energy with consistent units.</p>",
+    "heading": "Independent checks"
+   },
+   {
+    "body": "<p>The four-level picture does not by itself give radiative transition rates or interstellar population dynamics; those require field coupling and environmental kinetics.</p>",
+    "heading": "Domain of validity"
+   },
+   {
+    "body": "<p>The middle product states are not stationary at zero field; their symmetric and antisymmetric coherent combinations are.</p>",
+    "heading": "Common mistake",
+    "kind": "alert"
+   },
+   {
+    "body": "<p>Hyperfine spectroscopy and the neutral-hydrogen radio line use the triplet-singlet gap as a precise physical clock and astronomical tracer.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/3-12T-09-16.webp\" alt=\"Triplet Singlet Levels · triplet: three states, E = A · singlet: one state, E = -3A · gap 4A · exchange symmetry organizes total spin · the 21-centimeter transition measures the hyperfine energy difference\"></button><figcaption>Exchange symmetry separates a threefold triplet from a singlet by an energy gap of four A.</figcaption></figure>",
+    "heading": "Applications"
+   }
+  ]
+ },
+ {
+  "id": "4",
+  "title": "The Zeeman splitting",
+  "page": 9,
+  "groups": [
+   {
+    "body": "<p>How does a magnetic field break the triplet degeneracy while retaining hyperfine mixing?</p>"
+   },
+   {
+    "body": "<p>Take a uniform static field along z and use positive moment magnitudes with their energy signs written explicitly. Total z projection remains conserved, leaving two one-dimensional blocks and one coupled two-dimensional block.</p><span class=\"fl-display\">E_{++}=A+(\\mu -\\mu _p)B,\\quad E_{--}=A-(\\mu -\\mu _p)B,\\quad E_\\pm=-A\\pm\\sqrt{4A^2+(\\mu +\\mu _p)^2B^2}</span>",
+    "heading": "Building the model"
+   },
+   {
+    "body": "<p>Choose the field along z and write <i>H=A</i> <b><i>σ</i></b><i><sub>e</sub>·</i> <b><i>σ</i></b><i><sub>p</sub>+μ Bσ<sub>ez</sub>-μ<sub>p</sub>Bσ<sub>pz</sub></i>. Because the electron's charge is negative, its magnetic-energy sign differs from the proton contribution when positive magnitudes <i>μ,μ<sub>p</sub></i> are used. The parallel product states are exact eigenstates for every field, with <i>E<sub>++</sub>=A+(μ-μ<sub>p</sub>)B</i> and <i>E<sub>--</sub>=A-(μ-μ<sub>p</sub>)B</i>. In the ordered antiparallel basis, the remaining block is <i>(-A+(μ+μ<sub>p</sub>)B,2A;2A,-A-(μ+μ<sub>p</sub>)B)</i>. Diagonalizing it gives <i>E<sub>±</sub>=-A±√(4A<sup>2</sup>+(μ+μ<sub>p</sub>)<sup>2</sup>B<sup>2</sup>)</i>. These four expressions are the complete spectrum, not merely a sketch of its slopes. <b>Block solution and limiting tests.</b> The complete field-dependent matrix is <i>H=(A+(μ-μ<sub>p</sub>)B,0,0,0;0,-A+(μ+μ<sub>p</sub>)B,2A,0;0,2A,-A-(μ+μ<sub>p</sub>)B,0;0,0,0,A-(μ-μ<sub>p</sub>)B)</i>. The first and fourth basis kets form one-dimensional blocks, which is why their stated energies are exact straight lines. For the middle block, subtracting its mean minus A leaves <i>(μ'B,2A;2A,-μ'B)</i>. Squaring this traceless matrix gives <i>(μ'<sup>2</sup>B<sup>2</sup>+4A<sup>2</sup>)I</i>, so its eigenvalue offsets are the positive and negative square roots. At B=0, the upper mixed root joins the two parallel energies at A and the lower root returns to minus 3A. Near zero field, <i>E<sub>+</sub>=A+μ'<sup>2</sup>B<sup>2</sup>/(4A)+O(B<sup>4</sup>)</i> and <i>E<sub>-</sub>=-3A-μ'<sup>2</sup>B<sup>2</sup>/(4A)+O(B<sup>4</sup>)</i> for positive A; the missing linear term matches the zero magnetic expectation of the zero-field states. At strong field, the mixed roots approach minus A plus or minus <i>|μ'B|</i>, while their eigenvectors approach antiparallel products. Finally, the trace of all four energies remains zero for every B, furnishing a global algebra check on signs and coefficients.</p>",
+    "heading": "Derivation"
+   },
+   {
+    "body": "<p>A field selects a quantization axis and turns exact zero-field multiplet labels into adiabatic labels. Some levels shift linearly; the mixed pair has an avoided crossing and quadratic leading shift near zero.</p>",
+    "heading": "What we can measure"
+   },
+   {
+    "body": "<p>At zero field recover one singlet and three triplet energies. At strong field recover nearly independent electron and proton projections. Confirm that the mixed eigenvalues never cross when A is nonzero.</p>",
+    "heading": "Independent checks"
+   },
+   {
+    "body": "<p>Uniform static-field formulas omit spatial gradients, line broadening, driven transitions, and orbital magnetic effects.</p>",
+    "heading": "Domain of validity"
+   },
+   {
+    "body": "<p>Drawing four straight Zeeman lines is incorrect near the avoided crossing because hyperfine coupling continues to mix the zero-projection product states.</p>",
+    "heading": "Common mistake",
+    "kind": "alert"
+   },
+   {
+    "body": "<p>Atomic clocks, field calibration, and magnetic-resonance selection rules are organized by the hyperfine-Zeeman diagram.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/3-12T-10-23.webp\" alt=\"Zeeman Levels · m=+1 · m=0 · m=-1 · singlet · a magnetic field resolves projections and can mix the two m=0 states\"></button><figcaption>A z-directed magnetic field splits parallel states and produces an avoided crossing in the mixed block.</figcaption></figure>",
+    "heading": "Applications"
+   }
+  ]
+ },
+ {
+  "id": "5",
+  "title": "The states in a magnetic field",
+  "page": 10,
+  "groups": [
+   {
+    "body": "<p>How do eigenvectors evolve continuously from total-spin states at weak field to product states at strong field?</p>"
+   },
+   {
+    "body": "<p>Represent a zero-projection eigenket by two amplitudes in the ordered antiparallel basis. An eigenvalue equation fixes their ratio; normalization and one arbitrary global phase then fix a convenient representative.</p><span class=\"fl-display\">\\frac{C_2}{C_3}=\\frac{E+A+\\mu ' B}{2A},\\quad |C_2|^2+|C_3|^2=1</span>",
+    "heading": "Building the model"
+   },
+   {
+    "body": "<p>Only the <i>|+-</i>⟩<i>,|-+</i>⟩ block needs diagonalization. Either row gives a component ratio; normalization and a declared overall phase finish the eigenvector. At zero field the ratios are plus or minus one, producing triplet-zero and singlet states. As <i>|μ'B/A|</i> grows, each eigenvector approaches one product state because the diagonal Zeeman separation dominates the fixed coupling. The probability weights, not the raw ratio alone, show this crossover. The two levels remain orthogonal for every field. <b>Normalized eigenvectors and a mixing angle.</b> For the block <i>(-A+μ'B,2A;2A,-A-μ'B)</i>, the first row gives <i>C<sub>2</sub>/C<sub>3</sub>=2A/(E+A-μ'B)</i>; the second gives <i>(E+A+μ'B)/(2A)</i>. Equality of the two forms is precisely the characteristic equation. If the ratio is r, a convenient normalized representative is <i>(C<sub>2</sub>,C<sub>3</sub>)=(r,1)/√(1+|r|<sup>2</sup>)</i>. Alternatively define a real mixing angle by <i>tan2θ=2A/(μ'B)</i>, with the branch quadrant fixed continuously. At B=0 the weights are equal and the eigenstates are maximally entangled singlet and triplet-zero states. At large positive field one weight approaches one while the minority amplitude scales as <i>A/(μ'B)</i>, so its probability scales as <i>A<sup>2</sup>/(μ'<sup>2</sup>B<sup>2</sup>)</i>. The constituent polarization ⟨<i>σ<sub>ez</sub></i>⟩<i>=|C<sub>2</sub>|<sup>2</sup>-|C<sub>3</sub>|<sup>2</sup></i> measures the imbalance, while ⟨<i>σ<sub>ez</sub>+σ<sub>pz</sub></i>⟩<i>=0</i> remains exact throughout this block. Differentiating an exact energy with respect to B supplies the same magnetic expectation by the Hellmann-Feynman relation. This cross-check ties the slope of the level diagram directly to the normalized eigenvector rather than to an unnormalized component ratio.</p>",
+    "heading": "Derivation"
+   },
+   {
+    "body": "<p>The field does not abruptly convert one good quantum number into another. It continuously rotates the eigenbasis through an avoided crossing, and adiabatic preparation can follow one branch.</p>",
+    "heading": "What we can measure"
+   },
+   {
+    "body": "<p>Substitute each ratio into both coupled equations, normalize, verify orthogonality, and examine B equal to zero, positive infinity, and negative infinity. Track state labels by continuity rather than by sorted energy alone.</p>",
+    "heading": "Independent checks"
+   },
+   {
+    "body": "<p>If the field changes rapidly, transitions between instantaneous eigenstates may occur; the static eigenvector calculation alone does not establish adiabatic following.</p>",
+    "heading": "Domain of validity"
+   },
+   {
+    "body": "<p>A large component ratio is not itself a probability and does not permit discarding normalization.</p>",
+    "heading": "Common mistake",
+    "kind": "alert"
+   },
+   {
+    "body": "<p>Adiabatic state preparation, level anticrossings, and Breit-Rabi spectroscopy rely on field-dependent mixing coefficients.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/3-12T-12-14.webp\" alt=\"Field State Crossover · field strength · energy · avoided crossing · weak-field total-spin labels evolve continuously into strong-field product labels\"></button><figcaption>Field-dependent eigenvectors interpolate continuously between total-spin and product-spin descriptions.</figcaption></figure>",
+    "heading": "Applications"
+   }
+  ]
+ },
+ {
+  "id": "6",
+  "title": "The projection matrix for spin one",
+  "page": 12,
+  "groups": [
+   {
+    "body": "<p>How is the spin-one rotation matrix built from two spin-one-half rotations, and why is the singlet unchanged?</p>"
+   },
+   {
+    "body": "<p>Let column spinors transform actively as <i>|ψ'</i>⟩<i>=U|ψ</i>⟩, with <i>U=(a,b;c,d)</i>. Apply <i>U</i> ⊗ <i>U</i> and express the result in the ordered triplet column basis <i>(|++</i>⟩<i>,|T<sub>0</sub></i>⟩<i>,|--</i>⟩<i>)<sup>T</sup></i>.</p><span class=\"fl-display\">D^{(1)}=\\begin{pmatrix} a^2&amp;\\sqrt2ab&amp;b^2\\\\\\sqrt2 ac&amp;ad+bc&amp;\\sqrt2bd\\\\c^2&amp;\\sqrt2cd&amp;d^2\\end{pmatrix}</span>",
+    "heading": "Building the model"
+   },
+   {
+    "body": "<p>Adopt the active column-vector convention <i>(|+</i>⟩<i>',|-</i>⟩<i>')<sup>T</sup>=U(|+</i>⟩<i>,|-</i>⟩<i>)<sup>T</sup></i> with <i>U=(a,b;c,d)</i>, so <i>|+</i>⟩<i>'=a|+</i>⟩<i>+c|-</i>⟩ and <i>|-</i>⟩<i>'=b|+</i>⟩<i>+d|-</i>⟩. Apply the same transformation to both factors, expand each product, and collect columns in the symmetric triplet order <i>m=+1,0,-1</i>. The result is <i>D<sup>(1)</sup>=(a<sup>2</sup>,√(2)ab,b<sup>2</sup>;√(2)ac,ad+bc,√(2)bd;c<sup>2</sup>,√(2)cd,d<sup>2</sup>)</i>. For a real y rotation, <i>a=d=cos(α/2)</i>, <i>b=-sin(α/2)</i>, and <i>c=sin(α/2)</i>. Applying <i>U</i> ⊗ <i>U</i> to the antisymmetric singlet multiplies it by <i>ad-bc=1</i>. Declaring the convention matters: the passive overlap convention would display the transpose or adjoint matrix instead. <b>Deriving the three columns.</b> Under the stated active convention, <i>U|+</i>⟩<i>=a|+</i>⟩<i>+c|-</i>⟩ and <i>U|-</i>⟩<i>=b|+</i>⟩<i>+d|-</i>⟩. Applying <i>U</i> ⊗ <i>U</i> to <i>|++</i>⟩ yields coefficients <i>(a<sup>2</sup>,√(2)ac,c<sup>2</sup>)<sup>T</sup></i>; these form the first column of <i>D<sup>(1)</sup></i>. Transforming <i>|T<sub>0</sub></i>⟩ gives <i>(√(2)ab,ad+bc,√(2)cd)<sup>T</sup></i>, the second column. Transforming <i>|--</i>⟩ gives <i>(b<sup>2</sup>,√(2)bd,d<sup>2</sup>)<sup>T</sup></i>, the third. Reading those columns produces the displayed matrix and resolves the apparent transpose ambiguity. With <i>a=d=cos(α/2)</i>, <i>b=-sin(α/2)</i>, and <i>c=sin(α/2)</i>, its middle column gives probabilities <i>sin<sup>2</sup>α/2,cos<sup>2</sup>α,sin<sup>2</sup>α/2</i> for a rotated initial m=0 state. They sum to one. The antisymmetric combination transforms differently: its parallel terms cancel and its remaining coefficient is <i>ad-bc</i>, equal to one for a proper spin rotation. Thus a common rotation preserves triplet and singlet sectors separately. Unequal local rotations use <i>U<sub>e</sub></i> ⊗ <i>U<sub>p</sub></i>; the cancellation no longer factors into one determinant, and triplet-singlet mixing is generally allowed. Passive basis overlaps use the adjoint representation, so a transpose or conjugate transpose is legitimate only when that alternative convention is declared and used consistently.</p>",
+    "heading": "Derivation"
+   },
+   {
+    "body": "<p>Composite angular momentum is not an extra postulate here: its rotation law follows by transforming both constituent spinors and reorganizing the symmetric subspace.</p>",
+    "heading": "What we can measure"
+   },
+   {
+    "body": "<p>Set the angle to zero, test a half turn, verify unitarity, and confirm the singlet is invariant. Compose two rotations and compare with the product of their spin-one matrices.</p>",
+    "heading": "Independent checks"
+   },
+   {
+    "body": "<p>The construction assumes both spins undergo the same spatial rotation. Different local rotations mix singlet and triplet sectors and are not represented by one spin-one matrix.</p>",
+    "heading": "Domain of validity"
+   },
+   {
+    "body": "<p>The three triplet components do not transform as three unrelated probabilities; their complex amplitudes mix coherently.</p>",
+    "heading": "Common mistake",
+    "kind": "alert"
+   },
+   {
+    "body": "<p>Vector-boson polarization, angular-momentum coupling, and triplet-state control use the spin-one representation derived from constituent spinors.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/3-12T-13-19.webp\" alt=\"Spin One Rotation · m=+1 m=0 m=-1 · spin-one rotations follow from the symmetric composition of two spinors\"></button><figcaption>Common constituent rotations generate the three-dimensional spin-one matrix while leaving the singlet invariant.</figcaption></figure>",
+    "heading": "Applications"
+   }
+  ]
+ },
+ {
+  "id": "examples",
+  "title": "Worked examples and concept checks",
+  "page": 13,
+  "groups": [
+   {
+    "body": "<p><b>Problem.</b> Evaluate <i>σ<sub>ex</sub>σ<sub>pz</sub>|+-</i>⟩.</p><p><b>Representation.</b> Act on the named tensor slot one factor at a time, keep the electron-first ket order visible, and multiply every eigenvalue or phase before simplifying the final ket.</p><p><b>Solution.</b> The proton z operator first contributes minus one; the electron x operator flips the first sign, giving <i>-|--</i>⟩. The minus sign is a proton z eigenvalue, not a new phase convention. Because the two factors commute, reversing their written order reproduces the same output and supplies an immediate check.</p><p><b>Physical interpretation.</b> Tensor factors identify which label changes.</p><p><b>Verification.</b> Reverse the commuting factor order and obtain the same ket.</p><p><b>Extension.</b> Replace the proton z operation with proton y.</p><p><b>Why this solution is trustworthy.</b> The independent check is: Reverse the commuting factor order and obtain the same ket. For the extension-Replace the proton z operation with proton y.-identify the first equation or modeling assumption that changes before recomputing the result.</p>",
+    "heading": "Worked Example 1 - Product-operator action",
+    "kind": "example"
+   },
+   {
+    "body": "<p><b>Problem.</b> Construct the four columns of the zero-field Hamiltonian.</p><p><b>Representation.</b> Use each ordered basis ket as an input, evaluate all three Pauli products, and place the resulting output coefficients in the corresponding matrix column.</p><p><b>Solution.</b> The parallel columns contain A on their own rows. Each antiparallel column has <i>-A</i> on itself and <i>2A</i> on the other antiparallel row. The x and y products both flip an antiparallel pair to the same final ket. Their phases multiply to the same positive coefficient, explaining why the coupling is 2A rather than A.</p><p><b>Physical interpretation.</b> Columns are operator images of ordered basis kets.</p><p><b>Verification.</b> The matrix is Hermitian and its trace vanishes.</p><p><b>Extension.</b> Change the basis order and permute rows and columns consistently.</p><p><b>Why this solution is trustworthy.</b> The independent check is: The matrix is Hermitian and its trace vanishes. For the extension-Change the basis order and permute rows and columns consistently.-identify the first equation or modeling assumption that changes before recomputing the result.</p>",
+    "heading": "Worked Example 2 - Hyperfine matrix columns",
+    "kind": "example"
+   },
+   {
+    "body": "<p><b>Problem.</b> Diagonalize the antiparallel block.</p><p><b>Representation.</b> Restrict the Hamiltonian to the antiparallel block, exploit its exchange symmetry, and normalize the plus and minus coefficient vectors before reading their energies.</p><p><b>Solution.</b> The normalized symmetric vector has energy A; the normalized antisymmetric vector has energy <i>-3A</i>. The block's equal diagonal entries make the exchange-even and exchange-odd vectors inevitable. Applying the block directly distinguishes their energies and prevents a symmetric state from being assigned the singlet value.</p><p><b>Physical interpretation.</b> Exchange symmetry resolves the block immediately.</p><p><b>Verification.</b> Apply the matrix to both vectors explicitly.</p><p><b>Extension.</b> Add a small diagonal detuning.</p><p><b>Why this solution is trustworthy.</b> The independent check is: Apply the matrix to both vectors explicitly. For the extension-Add a small diagonal detuning.-identify the first equation or modeling assumption that changes before recomputing the result.</p>",
+    "heading": "Worked Example 3 - Triplet-singlet diagonalization",
+    "kind": "example"
+   },
+   {
+    "body": "<p><b>Problem.</b> Convert the wavelength 21 cm to frequency and energy.</p><p><b>Representation.</b> Convert the wavelength to meters, calculate frequency before photon energy, and divide the measured triplet-singlet gap by four to obtain the coupling A.</p><p><b>Solution.</b> Use <i>ν=c/λ</i>, then <i>Δ E=hν</i> and <i>A=Δ E/4</i>. The resulting gigahertz frequency, micro-electron-volt energy, and sub-kelvin equivalent temperature should be checked together. A mismatch among those scales usually reveals an exponent or unit conversion error.</p><p><b>Physical interpretation.</b> A radio wavelength measures a tiny atomic splitting.</p><p><b>Verification.</b> Check that shorter wavelength would mean larger energy.</p><p><b>Extension.</b> Estimate the equivalent temperature <i>Δ E/k</i>.</p><p><b>Why this solution is trustworthy.</b> The independent check is: Check that shorter wavelength would mean larger energy. For the extension-Estimate the equivalent temperature <i>Δ E/k</i>.-identify the first equation or modeling assumption that changes before recomputing the result.</p>",
+    "heading": "Worked Example 4 - Twenty-one-centimeter energy",
+    "kind": "example"
+   },
+   {
+    "body": "<p><b>Problem.</b> Find the field shifts of the two parallel product states.</p><p><b>Representation.</b> Evaluate the diagonal hyperfine and magnetic contributions on each parallel ket separately, retaining the different electron and proton signs and moment magnitudes.</p><p><b>Solution.</b> They remain exact eigenstates because the hyperfine flip terms cannot change total z projection; add the electron and proton diagonal magnetic energies with their distinct signs. Conservation of total z projection makes these one-dimensional sectors, so no approximation is involved in their linear energies. The word exact matters when comparing them with the curved mixed branches.</p><p><b>Physical interpretation.</b> Linear slopes identify spin projections.</p><p><b>Verification.</b> At zero field both return to energy A.</p><p><b>Extension.</b> Reverse B and track the state labels.</p><p><b>Why this solution is trustworthy.</b> The independent check is: At zero field both return to energy A. For the extension-Reverse B and track the state labels.-identify the first equation or modeling assumption that changes before recomputing the result.</p>",
+    "heading": "Worked Example 5 - Parallel Zeeman states",
+    "kind": "example"
+   },
+   {
+    "body": "<p><b>Problem.</b> Solve the two zero-projection energies in a field.</p><p><b>Representation.</b> Subtract the block mean, square the remaining traceless two-by-two matrix, and add the mean back to the positive and negative eigenvalue offsets.</p><p><b>Solution.</b> Subtract the block trace, square the traceless part, and obtain <i>-A±√(4A<sup>2</sup>+μ'<sup>2</sup>B<sup>2</sup>)</i>. The square of the traceless block is proportional to the identity, making the root calculation shorter than a full determinant expansion. At zero field the result must return A and minus 3A.</p><p><b>Physical interpretation.</b> Nonzero coupling creates an avoided crossing.</p><p><b>Verification.</b> At B equal to zero recover A and minus 3A.</p><p><b>Extension.</b> Expand for weak field.</p><p><b>Why this solution is trustworthy.</b> The independent check is: At B equal to zero recover A and minus 3A. For the extension-Expand for weak field.-identify the first equation or modeling assumption that changes before recomputing the result.</p>",
+    "heading": "Worked Example 6 - Mixed-block roots",
+    "kind": "example"
+   },
+   {
+    "body": "<p><b>Problem.</b> Expand the square root for small field.</p><p><b>Representation.</b> Factor 2A from the exact square root, define a dimensionless small parameter, and keep the first nonzero even power while recording the expansion's validity condition.</p><p><b>Solution.</b> Using <i>√(1+x)≈1+x/2</i>, the mixed levels have no first-order field shift and acquire opposite terms proportional to <i>B<sup>2</sup></i>. The absence of a linear term is also predicted by first-order perturbation theory because both zero-field mixed states have zero expectation of the diagonal Zeeman operator.</p><p><b>Physical interpretation.</b> Zero mean magnetic projection removes the linear term.</p><p><b>Verification.</b> The two quadratic shifts sum to zero about their block center.</p><p><b>Extension.</b> Retain the fourth-order correction.</p><p><b>Why this solution is trustworthy.</b> The independent check is: The two quadratic shifts sum to zero about their block center. For the extension-Retain the fourth-order correction.-identify the first equation or modeling assumption that changes before recomputing the result.</p>",
+    "heading": "Worked Example 7 - Weak-field quadratic shift",
+    "kind": "example"
+   },
+   {
+    "body": "<p><b>Problem.</b> Find the leading product-state content for large positive B.</p><p><b>Representation.</b> Compare off-diagonal coupling with diagonal detuning, obtain the minority coefficient by first-order eigenvector balance, and square only after normalizing the state.</p><p><b>Solution.</b> The diagonal Zeeman gap dominates 2A, so one eigenvector approaches <i>|+-</i>⟩ and the other <i>|-+</i>⟩, with the minority amplitude of order <i>A/(μ'B)</i>. The amplitude falls inversely with field, but the minority probability falls with the inverse square. Keeping that distinction prevents a quantitative error in estimates of residual entanglement.</p><p><b>Physical interpretation.</b> Hyperfine entanglement becomes small but not identically zero.</p><p><b>Verification.</b> Normalize before quoting probabilities.</p><p><b>Extension.</b> Reverse the field.</p><p><b>Why this solution is trustworthy.</b> The independent check is: Normalize before quoting probabilities. For the extension-Reverse the field.-identify the first equation or modeling assumption that changes before recomputing the result.</p>",
+    "heading": "Worked Example 8 - Strong-field mixing",
+    "kind": "example"
+   },
+   {
+    "body": "<p><b>Problem.</b> Compute ⟨<i>σ<sub>ez</sub></i>⟩ for <i>C<sub>2</sub>|+-</i>⟩<i>+C<sub>3</sub>|-+</i>⟩.</p><p><b>Representation.</b> Apply the diagonal electron z operator to both antiparallel components, weight its eigenvalues by normalized component probabilities, and compare with the proton and total expectations.</p><p><b>Solution.</b> The result is <i>|C<sub>2</sub>|<sup>2</sup>-|C<sub>3</sub>|<sup>2</sup></i>; the proton expectation has the opposite sign. The electron and proton polarizations are opposite in this subspace, so their sum remains zero for arbitrary normalized coefficients even though each constituent polarization varies with field.</p><p><b>Physical interpretation.</b> The mixed sector keeps total z projection zero.</p><p><b>Verification.</b> Their sum vanishes for every normalized pair.</p><p><b>Extension.</b> Relate the slope of energy to magnetic moment.</p><p><b>Why this solution is trustworthy.</b> The independent check is: Their sum vanishes for every normalized pair. For the extension-Relate the slope of energy to magnetic moment.-identify the first equation or modeling assumption that changes before recomputing the result.</p>",
+    "heading": "Worked Example 9 - Field-dependent expectation",
+    "kind": "example"
+   },
+   {
+    "body": "<p><b>Problem.</b> Insert the spinor half-angle coefficients into the spin-one matrix.</p><p><b>Representation.</b> Insert the declared half-angle spinor entries into the active-column spin-one matrix, reduce products with double-angle identities, and test special rotation angles.</p><p><b>Solution.</b> The entries reduce to squared half-angle terms, products proportional to <i>sinα/√(2)</i>, and a middle element <i>cosα</i>. A half turn exchanges the outer triplet projections up to convention-dependent phases, while a right-angle rotation sends an initial m=0 state into equal outer probabilities and zero central probability.</p><p><b>Physical interpretation.</b> Two spinors produce full-angle spin-one behavior.</p><p><b>Verification.</b> At zero angle the matrix is the identity.</p><p><b>Extension.</b> Evaluate a ninety-degree rotation.</p><p><b>Why this solution is trustworthy.</b> The independent check is: At zero angle the matrix is the identity. For the extension-Evaluate a ninety-degree rotation.-identify the first equation or modeling assumption that changes before recomputing the result.</p>",
+    "heading": "Worked Example 10 - Triplet rotation about y",
+    "kind": "example"
+   },
+   {
+    "body": "<p><b>Problem.</b> Rotate both constituents and simplify the singlet.</p><p><b>Representation.</b> Expand the common product rotation on both terms of the antisymmetric ket, group parallel and antiparallel outputs, and identify the surviving determinant factor.</p><p><b>Solution.</b> The antisymmetric coefficient becomes <i>ad-bc=1</i>, while symmetric cross terms cancel, so the state is unchanged. The cancellation depends on applying the same matrix to both tensor factors. Different local rotations remain unitary but generally fail to preserve the antisymmetric one-dimensional sector.</p><p><b>Physical interpretation.</b> Total spin zero has no preferred spatial direction.</p><p><b>Verification.</b> Try the stated y-rotation coefficients.</p><p><b>Extension.</b> Apply different rotations to the two spins.</p><p><b>Why this solution is trustworthy.</b> The independent check is: Try the stated y-rotation coefficients. For the extension-Apply different rotations to the two spins.-identify the first equation or modeling assumption that changes before recomputing the result.</p>",
+    "heading": "Worked Example 11 - Singlet invariance",
+    "kind": "example"
+   },
+   {
+    "body": "<p><b>Problem.</b> Identify which level differences can be measured after weak field splitting.</p><p><b>Representation.</b> List exact final-minus-initial energy differences first, then calculate drive matrix elements and populations separately so possible frequencies are not confused with line intensities.</p><p><b>Solution.</b> Subtract the exact energies before approximating; selection rules and driving polarization then determine which nonzero matrix elements produce lines. Energy conservation locates a candidate resonance, whereas the bra-drive-ket overlap determines whether it is allowed. Initial population, drive power, relaxation, and linewidth then set the observed strength.</p><p><b>Physical interpretation.</b> A level diagram predicts possible frequencies, not intensities by itself.</p><p><b>Verification.</b> All lines coalesce into the hyperfine gap as B tends to zero when allowed.</p><p><b>Extension.</b> Include finite linewidth.</p><p><b>Why this solution is trustworthy.</b> The independent check is: All lines coalesce into the hyperfine gap as B tends to zero when allowed. For the extension-Include finite linewidth.-identify the first equation or modeling assumption that changes before recomputing the result.</p>",
+    "heading": "Worked Example 12 - Transition-frequency audit",
+    "kind": "example"
+   },
+   {
+    "body": "<p><b>Question.</b> Why is the hydrogen spin space four-dimensional?</p>",
+    "heading": "Concept Check 1",
+    "kind": "check",
+    "answer": "<p><b>Answer.</b> Each of two independent spin-one-half factors contributes dimension two, and tensor-product dimensions multiply.</p>"
+   },
+   {
+    "body": "<p><b>Question.</b> Which basis label comes first here?</p>",
+    "heading": "Concept Check 2",
+    "kind": "check",
+    "answer": "<p><b>Answer.</b> The electron projection comes first and the proton projection second.</p>"
+   },
+   {
+    "body": "<p><b>Question.</b> Why are there three triplet states?</p>",
+    "heading": "Concept Check 3",
+    "kind": "check",
+    "answer": "<p><b>Answer.</b> A symmetric pair of spin-one-half particles transforms as total spin one with three projections.</p>"
+   },
+   {
+    "body": "<p><b>Question.</b> Why is the singlet field-insensitive to first order near zero?</p>",
+    "heading": "Concept Check 4",
+    "kind": "check",
+    "answer": "<p><b>Answer.</b> Its mean electron and proton z projections vanish, so the leading diagonal Zeeman expectation cancels.</p>"
+   },
+   {
+    "body": "<p><b>Question.</b> What causes the avoided crossing?</p>",
+    "heading": "Concept Check 5",
+    "kind": "check",
+    "answer": "<p><b>Answer.</b> The nonzero hyperfine off-diagonal element couples the two zero-projection product states.</p>"
+   },
+   {
+    "body": "<p><b>Question.</b> Does a component ratio equal a probability?</p>",
+    "heading": "Concept Check 6",
+    "kind": "check",
+    "answer": "<p><b>Answer.</b> No. Normalize the eigenvector and square the component magnitude.</p>"
+   },
+   {
+    "body": "<p><b>Question.</b> Why is the singlet invariant under common rotations?</p>",
+    "heading": "Concept Check 7",
+    "kind": "check",
+    "answer": "<p><b>Answer.</b> Its antisymmetric tensor is multiplied by the unit determinant of the spinor rotation.</p>"
+   },
+   {
+    "body": "<p><b>Question.</b> What does the 21-centimeter line determine?</p>",
+    "heading": "Concept Check 8",
+    "kind": "check",
+    "answer": "<p><b>Answer.</b> It determines the triplet-singlet energy gap through photon frequency.</p>"
+   }
+  ]
+ },
+ {
+  "id": "review",
+  "title": "Review and reference",
+  "page": 24,
+  "groups": [
+   {
+    "body": "<p>Do not reverse electron and proton labels, omit identity factors, confuse a product basis with total-spin eigenstates, lose the coherent factor of two in the transverse hyperfine coupling, assign identical magnetic moments to electron and proton, draw a true crossing where coupling produces an avoided crossing, quote an unnormalized component ratio as a probability, or infer spectral intensity from energy gaps alone.</p>",
+    "heading": "Common mistake",
+    "kind": "alert"
+   },
+   {
+    "body": "<p>Two spin-one-half degrees of freedom form four product states. The rotational scalar <i>A</i> <b><i>σ</i></b><i><sub>e</sub>·</i> <b><i>σ</i></b><i><sub>p</sub></i> reorganizes them into a triplet at energy A and a singlet at energy minus 3A, producing the 21-centimeter gap. A magnetic field leaves the parallel products exact while mixing the zero-projection pair, whose square-root energies and normalized eigenvectors interpolate between coupled total-spin states and strong-field products. Transforming both constituent spinors derives the spin-one triplet rotation matrix; the antisymmetric singlet remains invariant under common rotations.</p>",
+    "heading": "Chapter summary",
+    "major": true
+   },
+   {
+    "heading": "Formula sheet",
+    "kind": "part",
+    "body": ""
+   },
+   {
+    "body": "<span class=\"fl-display\">|{+}{+}\\rangle ,\\,|{+}{-}\\rangle ,\\,|{-}{+}\\rangle ,\\,|{-}{-}\\rangle ,\\quad |m_e m_p\\rangle =|m_e\\rangle \\otimes|m_p\\rangle</span>",
+    "heading": "12-1 Base states for a system with two spin one-half particles"
+   },
+   {
+    "body": "<span class=\"fl-display\">H=A\\boldsymbol\\sigma _e\\cdot \\boldsymbol\\sigma _p=A(\\sigma _{ex}\\sigma _{px}+\\sigma _{ey}\\sigma _{py}+\\sigma _{ez}\\sigma _{pz})</span>",
+    "heading": "12-2 The Hamiltonian for the ground state of hydrogen"
+   },
+   {
+    "body": "<span class=\"fl-display\">E_T=A,\\quad E_S=-3A,\\quad\\Delta E=E_T-E_S=4A=h\\nu</span>",
+    "heading": "12-3 The energy levels"
+   },
+   {
+    "body": "<span class=\"fl-display\">E_{++}=A+(\\mu -\\mu _p)B,\\quad E_{--}=A-(\\mu -\\mu _p)B,\\quad E_\\pm=-A\\pm\\sqrt{4A^2+(\\mu +\\mu _p)^2B^2}</span>",
+    "heading": "12-4 The Zeeman splitting"
+   },
+   {
+    "body": "<span class=\"fl-display\">\\frac{C_2}{C_3}=\\frac{E+A+\\mu ' B}{2A},\\quad |C_2|^2+|C_3|^2=1</span>",
+    "heading": "12-5 The states in a magnetic field"
+   },
+   {
+    "body": "<span class=\"fl-display\">D^{(1)}=\\begin{pmatrix} a^2&amp;\\sqrt2ab&amp;b^2\\\\\\sqrt2 ac&amp;ad+bc&amp;\\sqrt2bd\\\\c^2&amp;\\sqrt2cd&amp;d^2\\end{pmatrix}</span>",
+    "heading": "12-6 The projection matrix for spin one"
+   },
+   {
+    "body": "<ul><li><b>product basis.</b> Basis formed from every ordered pair of one-particle basis states.</li><li><b>tensor factor.</b> Subsystem slot on which a single-particle operator acts.</li><li><b>hyperfine interaction.</b> Coupling between electron and nuclear spins.</li><li><b>triplet.</b> Symmetric total-spin-one subspace with three projections.</li><li><b>singlet.</b> Antisymmetric total-spin-zero state.</li><li><b>Zeeman term.</b> Magnetic-field energy proportional to a spin projection.</li><li><b>avoided crossing.</b> Closest approach of coupled energy branches that cannot cross.</li><li><b>mixing coefficient.</b> Normalized amplitude of a basis ket in an eigenstate.</li><li><b>adiabatic branch.</b> Instantaneous eigenstate followed under sufficiently slow parameter change.</li><li><b>spin-one representation.</b> Three-dimensional rotation action on the triplet subspace.</li><li><b>common rotation.</b> Same spatial rotation applied to both constituent spins.</li><li><b>transition matrix element.</b> Operator overlap that controls spectral line strength.</li><li><b>21-centimeter line.</b> Photon line associated with hydrogen ground-state hyperfine structure.</li><li><b>Breit-Rabi behavior.</b> Field dependence of coupled hyperfine-Zeeman levels.</li><li><b>exchange symmetry.</b> Behavior of a two-spin state when tensor labels are interchanged.</li></ul>",
+    "heading": "Glossary",
+    "major": true
+   }
+  ]
+ }
+]);

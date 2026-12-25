@@ -1,0 +1,609 @@
+Feynman.add('3-05', 'lessons', [
+ {
+  "id": "1",
+  "title": "Filtering atoms with a Stern-Gerlach apparatus",
+  "page": 3,
+  "groups": [
+   {
+    "body": "<p>How can a nonuniform magnetic field separate a beam of spin-one atoms into three discrete components and prepare a chosen spin state?</p>"
+   },
+   {
+    "body": "<p>Consider neutral atoms with total angular momentum quantum number <i>j=1</i> and magnetic moment proportional to angular momentum. In a magnetic field with a gradient along analyzer axis <b><i>n</i></b> <i>̂</i>, the interaction energy depends on the projected magnetic moment, and the force depends on its spatial derivative. Quantum spin-one projection has three eigenvalues <i>m</i>ℏ with <i>m=+1,0,-1</i>. An ideal analyzer spatially separates three beams; a filter transmits one selected channel and blocks the others.</p><span class=\"fl-display\">S_S|mS\\rangle =m\\hbar |mS\\rangle ,\\quad m=+1,0,-1,\\quad P(+S\\mid+S)=P(0S\\mid0S)=P(-S\\mid-S)=1</span>",
+    "heading": "Apparatus, states, and notation"
+   },
+   {
+    "body": "<p>The magnetic interaction is approximately <i>U=-</i> <b><i>μ</i></b> <i>·</i> <b><i>B</i></b>. Along an adiabatically defined analyzer direction, force is <i>-dU/dn</i>, so different moment projections follow different transverse paths. Unlike a classical random-vector model, the ideal spin-one beam does not form a continuous smear: it yields three discrete output channels. Blocking two channels and passing one prepares the corresponding analyzer eigenstate for downstream experiments. Probabilities are inferred from relative beam intensities after correcting efficiencies.</p>",
+    "heading": "Derivation"
+   },
+   {
+    "body": "<p>The lecture replaces the ordinary deflecting Stern-Gerlach magnet by an idealized three-magnet apparatus. The first high-gradient magnet separates the <i>+S</i>, <i>0S</i>, and <i>-S</i> paths. A longer reversed magnet bends the three trajectories back toward the axis, and a third magnet recombines them. Ideal acceleration and deceleration stages let every transmitted atom begin at the same point at rest and finish at another common point at rest. This construction removes irrelevant motional bookkeeping and lets the discussion focus on the spin condition.</p><p>A mask inserted while the paths are separated turns the device into a filter. Passing only one path prepares a pure state. A second identically oriented device then sends every transmitted atom through the same path: ⟨ <i>+S|+S</i>⟩<i>=1</i>, while ⟨ <i>-S|+S</i>⟩<i>=0</i>, and similarly for the other channels. With all masks absent and no unequal path disturbance, the three paths recombine to implement the identity on the spin state. The device is idealized but possible in principle; real diffraction, imperfect separation, and path-dependent fields must be controlled.</p>",
+    "heading": "Official-lecture details that complete the argument"
+   },
+   {
+    "body": "<p>Draw the device as split, optional mask, reverse bending, and recombination. State whether the question concerns the separated paths, a selected path, or the recombined exit. For a repeated filter, identify the prepared eigenstate first and then use orthonormality. Do not interpret the three paths as permanent varieties carried independently of every later apparatus orientation.</p>",
+    "heading": "How to read the experiment"
+   },
+   {
+    "body": "<p>Build a truth table for two identical <i>S</i> filters in series. The rows are the state selected by the first filter and the columns are the channel passed by the second. The diagonal entries are one and the six off-diagonal entries are zero, giving the identity matrix of nine same-axis amplitudes. Then distinguish that abstract table from the trajectories inside one modified apparatus: its three paths may be simultaneously open, yet they recombine into one exit and are not three classical alternatives to be probability-averaged. Finally ask what information survives. A one-channel mask creates an irreversible selection in the ideal spin description. A wide-open, balanced apparatus preserves relative phases and hence the original state. An unbalanced phase on one path can change later interference even when every atom is transmitted. This sequence ties geometry, preparation, amplitude, and observable count into one operational model.</p>",
+    "heading": "Putting the ideas together"
+   },
+   {
+    "body": "<p>The apparatus performs both analysis and preparation. An incoming state determines three channel probabilities, while selection of one channel creates a new state with a definite projection along that analyzer axis. The central zero-deflection channel is a genuine spin-one outcome, not atoms that failed to interact.</p>",
+    "heading": "What we can measure"
+   },
+   {
+    "body": "<p>Channel probabilities are nonnegative and sum to one. Repeating the same ideal filter immediately transmits the selected channel with probability one. Reversing the field gradient reverses spatial deflections but does not change the abstract projection eigenvalues. A spin-one-half beam would show two channels, not three.</p>",
+    "heading": "Checks and limiting cases"
+   },
+   {
+    "body": "<p>Real analyzers have finite gradients, transit-time effects, nonadiabatic transitions, velocity spread, overlapping spots, and state-dependent loss. The ideal filter assumes channels are resolved and selection does not mix them.</p>",
+    "heading": "Domain of validity"
+   },
+   {
+    "body": "<p>Spin one does not mean a classical arrow with only three allowed physical orientations. It means a three-dimensional quantum state space for projection along any chosen axis.</p>",
+    "heading": "Common mistake",
+    "kind": "alert"
+   },
+   {
+    "body": "<p>Stern-Gerlach filters prepare and analyze atomic spin, molecular rotation, polarized beams, magnetic resonance states, and three-level quantum systems.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/3-05T-05-19.webp\" alt=\"Stern Gerlach Split · +1 · 0 · -1 · a field gradient maps three spin-one projections to three separated beams\"></button><figcaption>A nonuniform magnetic field separates a spin-one beam into plus, zero, and minus projection channels.</figcaption></figure>",
+    "heading": "Application"
+   }
+  ]
+ },
+ {
+  "id": "2",
+  "title": "Experiments with filtered atoms",
+  "page": 5,
+  "groups": [
+   {
+    "body": "<p>What do repeated and rotated analyzer experiments reveal about state preparation, measurement probabilities, and the failure of a classical orientation model?</p>"
+   },
+   {
+    "body": "<p>Prepare atoms by transmitting one output, such as <i>|+<sub>z</sub></i>⟩, then send them into a second analyzer oriented along <b><i>n</i></b> <i>̂</i>. The second analyzer probabilities are squared transformation amplitudes <i>|</i>⟨ <i>m</i> <b><i><sub>n</sub></i></b> <i>|+<sub>z</sub></i>⟩<i>|<sup>2</sup></i>. For an axis at polar angle <i>θ</i> to <i>z</i>, ideal spin-one rotation gives three characteristic probabilities.</p><span class=\"fl-display\">T_{ji}=\\langle  jT|iS\\rangle ,\\quad\\sum_{j=+,0,-}|T_{ji}|^2=1,\\quad P(jT\\mid iS)=|T_{ji}|^2</span>",
+    "heading": "Apparatus, states, and notation"
+   },
+   {
+    "body": "<p>Rotate the spin-one basis from <i>z</i> to <b><i>n</i></b> <i>̂</i> and project the prepared state. The amplitudes are, up to phase convention, <i>cos<sup>2</sup>(θ/2)</i>, <i>sinθ/√(2)</i>, and <i>sin<sup>2</sup>(θ/2)</i>. Squaring yields the three channel probabilities. At <i>θ=0</i>, the original <i>+</i> channel is certain. At <i>θ=π/2</i>, probabilities are <i>1/4,1/2,1/4</i>. At <i>θ=π</i>, the label relative to the reversed axis becomes <i>-</i> with certainty. These nonlinear angular laws differ from sorting a classical ensemble by a pre-existing projection.</p>",
+    "heading": "Derivation"
+   },
+   {
+    "body": "<p>Tilting the second apparatus replaces the same-axis identity table by nine generally nonzero amplitudes: one amplitude for each input state <i>iS</i> and each output state <i>jT</i>. A complete theory must determine all nine, not only the column produced by <i>+S</i>. For any fixed input column, the absolute squares sum to one because every atom must leave through one of the three resolved <i>T</i> channels. The same normalization holds for input <i>0S</i> and input <i>-S</i>.</p><p>For a rotation through angle <i>α</i> about the common <i>y</i>-axis, the <i>+S</i> column has amplitudes <i>(1+cosα)/2</i>, <i>-sinα/√(2)</i>, and <i>(1-cosα)/2</i>, in the <i>+T,0T,-T</i> order for the convention used here. Squaring gives <i>cos<sup>4</sup>(α/2)</i>, <i>sin<sup>2</sup>α/2</i>, and <i>sin<sup>4</sup>(α/2)</i>. The sign of the middle amplitude is invisible in this single analyzer's probabilities but is essential after later coherent recombination. At <i>90<sup>°</sup></i>, the probabilities are <i>1/4,1/2,1/4</i>.</p>",
+    "heading": "Official-lecture details that complete the argument"
+   },
+   {
+    "body": "<p>Organize the nine amplitudes as a table whose columns name prepared <i>S</i> states and whose rows name tested <i>T</i> states. Normalize each input column. When only probabilities are requested, square the amplitude magnitudes once. When a later interferometer is present, retain every sign and phase instead of replacing the amplitude table by its probability table.</p>",
+    "heading": "How to read the experiment"
+   },
+   {
+    "body": "<p>Use a column audit before trusting any rotated-filter calculation. For a prepared <i>+S</i> state, set <i>c=cosα</i> and <i>s=sinα</i>. The three amplitudes are <i>(1+c)/2</i>, <i>-s/√(2)</i>, and <i>(1-c)/2</i>. Their squared magnitudes add to one: the outer terms contribute <i>(1+c<sup>2</sup>)/2</i>, while the center contributes <i>s<sup>2</sup>/2</i>. Check three physical endpoints. At zero tilt the first channel is certain; at a right angle the distribution is symmetric; at a reversed axis the last label is certain. Next keep the unsquared amplitudes. Changing the sign of the center entry would leave this one column's analyzer counts unchanged but would generally change a later coherent sum. Thus normalization tests probability conservation, whereas an interference test determines phase convention and relative signs. A complete nine-amplitude matrix needs both kinds of evidence.</p>",
+    "heading": "Putting the ideas together"
+   },
+   {
+    "body": "<p>A filtered state is sharp only for the selected analyzer component. Rotating the analyzer creates a new three-outcome distribution. The state is not ignorance about one fixed three-dimensional arrow; different axes correspond to different bases whose components interfere in later experiments.</p>",
+    "heading": "What we can measure"
+   },
+   {
+    "body": "<p>The three displayed probabilities sum to one by trigonometric identity. Endpoint angles give deterministic relabelling. Symmetry at <i>90<sup>°</sup></i> makes the outer probabilities equal. Repeating the same analyzer after selection reproduces the selected outcome.</p>",
+    "heading": "Checks and limiting cases"
+   },
+   {
+    "body": "<p>The formulas assume a pure selected input and a rotation in a plane with irrelevant azimuthal phase for probabilities. Imperfect selection, field noise, mixed states, and unresolved channels alter observed fractions.</p>",
+    "heading": "Domain of validity"
+   },
+   {
+    "body": "<p>Filtering along <i>z</i> does not reveal what the atom \"really was\" along every other axis. It prepares a state whose other-axis probabilities must be calculated.</p>",
+    "heading": "Common mistake",
+    "kind": "alert"
+   },
+   {
+    "body": "<p>Rotated-filter experiments calibrate spin rotations, test state purity, perform quantum-state tomography, and build qutrit control sequences.</p>",
+    "heading": "Application"
+   }
+  ]
+ },
+ {
+  "id": "3",
+  "title": "Stern-Gerlach filters in series",
+  "page": 7,
+  "groups": [
+   {
+    "body": "<p>Why does inserting an intermediate analyzer change later outcomes, and when must intermediate channel amplitudes be added coherently rather than treated as measured probabilities?</p>"
+   },
+   {
+    "body": "<p>An ideal sequence alternates state preparation, unitary propagation, and projection. If one intermediate channel is selected, the outgoing state is that eigenstate. If all intermediate channels are kept spatially coherent and recombined with their relative phases preserved, they are alternative amplitudes for a later event. If channel information remains recorded or beams are irreversibly separated, the later unsorted state is a mixture.</p><span class=\"fl-display\">P(rR,tT\\mid sS)=|\\langle  rR|tT\\rangle |^2|\\langle  tT|sS\\rangle |^2,\\quad\\frac{P(rR,tT\\mid sS)}{P(qR,tT\\mid sS)}=\\frac{|\\langle  rR|tT\\rangle |^2}{|\\langle  qR|tT\\rangle |^2}</span>",
+    "heading": "Apparatus, states, and notation"
+   },
+   {
+    "body": "<p>Insert the completeness relation for the intermediate analyzer basis. With coherent recombination, the sum over all three <i>x</i> channels reconstructs the direct amplitude; an ideal complete analyzer followed by its inverse need not disturb the state. Selecting one channel retains only one product. Recording the channel and ignoring its value yields a probability sum across orthogonal records. Thus \"putting in a filter\" is not one operation: selection, coherent splitting-recombination, and unresolved measurement have distinct mathematical maps.</p>",
+    "heading": "Derivation"
+   },
+   {
+    "body": "<p>When the middle filter passes exactly one <i>T</i> channel, amplitudes multiply along the selected history. The amplitude for <i>sS</i> to pass <i>tT</i> and then <i>rR</i> is ⟨ <i>rR|tT</i>⟩⟨ <i>tT|sS</i>⟩. Its probability factors into two absolute squares. Ratios among final <i>R</i> outcomes cancel the common first-stage factor, so the conditional distribution after the <i>tT</i> selection depends only on <i>tT</i> and the final analyzer, not on which <i>S</i> channel supplied the atoms. Absolute throughput can change with the first preparation; normalized downstream fractions cannot.</p><p>This is the lecture's operational meaning of a base state having no memory of its previous history. The statement requires a pure selected middle channel. It does not say that physical records vanish magically, and it does not apply when several middle paths remain coherently open. Selection, coherent recombination, and an unread recorded measurement are three distinct maps that must not share one verbal label.</p>",
+    "heading": "Official-lecture details that complete the argument"
+   },
+   {
+    "body": "<p>Translate the apparatus order from left to right but multiply amplitudes from the initial ket toward the final bra. For a selected middle state, write one product. To prove history independence, form a ratio or conditional probability so the first overlap cancels. If more than one middle channel is open, stop: decide whether their records are erased or retained before choosing an amplitude sum or a probability sum.</p>",
+    "heading": "How to read the experiment"
+   },
+   {
+    "body": "<p>To diagnose a serial-filter problem, mark every irreversible selection with a vertical line in the amplitude tree. Before that line, the input determines how often the selected branch is reached. After that line, the normalized state is the selected base state alone. For example, if <i>P(0T|+S)=1/2</i> and <i>P(+R|0T)=1/3</i>, then the joint throughput is <i>1/6</i>, while the fraction of atoms leaving the <i>0T</i> filter that later pass <i>+R</i> is <i>1/3</i>. Replacing <i>+S</i> by another input changes the first factor but not that conditional fraction. This cancellation is a calculation, not merely a slogan about disturbance. It also reveals the boundary: if the middle device passes two coherent branches, there is no unique selected base state, and their products must be added before squaring. If it records the branches, conditional subensembles and an unsorted mixture must be distinguished.</p>",
+    "heading": "Putting the ideas together"
+   },
+   {
+    "body": "<p>Order matters because spin components along different axes have different eigenbases. A <i>+z</i> filter followed by an <i>x</i> analyzer gives three outputs, and selection of one changes a subsequent <i>z</i> distribution. The intermediate device creates a new preparation rather than merely uncovering a dormant value.</p>",
+    "heading": "What we can measure"
+   },
+   {
+    "body": "<p>With all coherent channels recombined by the exact inverse, the original state returns. Blocking every channel gives zero transmission. Passing all channels but preserving a path record removes cross terms and need not reproduce coherent output. Probabilities across final exhaustive channels normalize.</p>",
+    "heading": "Checks and limiting cases"
+   },
+   {
+    "body": "<p>Perfect recombination requires phase stability and mode matching. Fringing fields, path-dependent phases, loss, finite resolution, and uncontrolled path records can make an intended unitary sequence partially decoherent.</p>",
+    "heading": "Domain of validity"
+   },
+   {
+    "body": "<p>Adding intensities from split beams is wrong if the beams are later coherently recombined; adding amplitudes is wrong if orthogonal channel records remain.</p>",
+    "heading": "Common mistake",
+    "kind": "alert"
+   },
+   {
+    "body": "<p>Series filters model interferometers, quantum circuits, sequential measurements, state-reset operations, and coherence diagnostics.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/3-05T-09-22.webp\" alt=\"Filter Sequence · Selected channel Coherent all paths Recorded, unread · projector -&gt; pure state amplitudes -&gt; identity · D+ · D0 · D- · mix · probabilities -&gt; mixture · selection, coherent recombination, and unread records are three different maps\"></button><figcaption>Sequential selection, coherent recombination, and recorded channels implement different quantum maps.</figcaption></figure>",
+    "heading": "Application"
+   }
+  ]
+ },
+ {
+  "id": "4",
+  "title": "Base states",
+  "page": 9,
+  "groups": [
+   {
+    "body": "<p>How can three spin-one eigenstates along one axis serve as coordinates for every possible spin state?</p>"
+   },
+   {
+    "body": "<p>Choose the <i>z</i>-projection eigenstates <i>|+<sub>z</sub></i>⟩<i>,|0<sub>z</sub></i>⟩<i>,|-<sub>z</sub></i>⟩ as an orthonormal basis. Any pure spin state has three complex components. Normalization fixes one real condition and global phase is unobservable. Inner products give expansion coefficients and measurement amplitudes.</p><span class=\"fl-display\">\\langle  j|i\\rangle =\\delta _{ij},\\quad\\langle \\chi |\\phi \\rangle =\\sum_i\\langle \\chi |i\\rangle \\langle  i|\\phi \\rangle ,\\quad\\langle \\phi |\\chi \\rangle =\\langle \\chi |\\phi \\rangle ^*</span>",
+    "heading": "Apparatus, states, and notation"
+   },
+   {
+    "body": "<p>Completeness gives <i>I=|+<sub>z</sub></i>⟩⟨<i>+<sub>z</sub>|+|0<sub>z</sub></i>⟩⟨<i>0<sub>z</sub>|+|-<sub>z</sub></i>⟩⟨<i>-<sub>z</sub>|</i>. Acting on <i>|ψ</i>⟩ yields the expansion and identifies each coefficient as an inner product. The direct <i>z</i>-analyzer probabilities are squared component magnitudes. Relative phases do not affect that one basis measurement but affect measurements after a basis-changing rotation. A global common phase leaves all amplitudes for physical outcomes changed only by the same factor and hence all probabilities invariant.</p>",
+    "heading": "Derivation"
+   },
+   {
+    "body": "<p>A set of base states is defined operationally by a good filter: each selected state passes the same channel of a repeated identical filter with certainty and the other channels with zero probability. The future statistics of that pure state depend on the state just prepared, not on its earlier history. Different apparatus orientations supply equally valid bases; no basis is uniquely fundamental. Real diffraction, unresolved internal excitation, and incomplete separation can prevent a physical filter from preparing the ideal spin-only base state.</p><p>The lecture summarizes three amplitude laws. Base states are orthonormal, expressed by the Kronecker delta. A complete set resolves any transition amplitude into products through all base states. Reversing an amplitude conjugates it. Completeness and conjugate reciprocity secure probability conservation. Crucially, opening every path of a balanced intermediate filter retains the coherent sum; it does not create a classical mixture. A furnace beam is different: its random preparation is a classical distribution over pure inputs and is treated at the end of the chapter by probability averaging.</p>",
+    "heading": "Official-lecture details that complete the argument"
+   },
+   {
+    "body": "<p>Test a proposed basis operationally with a repeated filter, then mathematically with orthonormality and completeness. Apply the amplitude sum only over a complete set. When using conjugate reciprocity, reverse the initial and final states and take a complex conjugate. Keep pure superpositions separate from classical uncertainty over which pure state was prepared.</p>",
+    "heading": "How to read the experiment"
+   },
+   {
+    "body": "<p>Memorize the three amplitude laws by function rather than by name. Orthonormality answers whether two base states are distinguishable by the same ideal filter. Completeness answers how all mutually exclusive intermediate base channels combine when their paths are coherently erased. Conjugate reciprocity answers how the reverse transition amplitude is related to the forward one. Use them in that order on a consistency check. If a state has components <i>c<sub>i</sub>=</i>⟨ <i>i|φ</i>⟩, completeness with <i>χ=φ</i> gives a sum of products ⟨<i>φ|i</i>⟩ <i>c<sub>i</sub></i>. Reciprocity changes the first factor to <i>c<sub>i</sub><sup>*</sup></i>, yielding the normalization sum of absolute squares. This derivation explains why an omitted base state can make particles appear to be lost. It also explains why the base is not unique: a unitary transformation preserves the same inner product and gives another complete orthonormal set.</p>",
+    "heading": "Putting the ideas together"
+   },
+   {
+    "body": "<p>A basis is a coordinate choice in state space, not a claim that the state secretly occupies one basis vector. The same state has different component triples in <i>x</i>, <i>y</i>, or any rotated basis, just as one geometric vector has different coordinates-except that quantum probabilities use complex inner products.</p>",
+    "heading": "What we can measure"
+   },
+   {
+    "body": "<p>Basis kets are orthonormal and complete. Component probabilities sum to one. Rephasing basis kets changes component phases inversely and leaves the state and predictions unchanged. If one coefficient has magnitude one, the other two must vanish.</p>",
+    "heading": "Checks and limiting cases"
+   },
+   {
+    "body": "<p>Pure-state components do not describe classical mixture weights. A mixed beam requires a density matrix. The spin-only model assumes motional and internal degrees of freedom are factored or controlled.</p>",
+    "heading": "Domain of validity"
+   },
+   {
+    "body": "<p>Three complex components are not three simultaneous classical projection values. They are amplitudes relative to one chosen measurement basis.</p>",
+    "heading": "Common mistake",
+    "kind": "alert"
+   },
+   {
+    "body": "<p>State-vector coordinates support qutrits, polarization analogies, angular-momentum coupling, tomography, and matrix mechanics.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/3-05T-11-20.webp\" alt=\"Spin One Base States · |+1&gt; · basis state · |0&gt; · basis state · |-1&gt; · basis state · a complete orthonormal basis supplies three amplitudes for every spin-one state\"></button><figcaption>Three orthonormal spin-one base states provide complex coordinates for every pure state.</figcaption></figure>",
+    "heading": "Application"
+   }
+  ]
+ },
+ {
+  "id": "5",
+  "title": "Interfering amplitudes",
+  "page": 11,
+  "groups": [
+   {
+    "body": "<p>How do relative phases among three spin channels affect a final analyzer even when the separate-channel probabilities are unchanged?</p>"
+   },
+   {
+    "body": "<p>Let a coherent device split a state into spin-one basis channels, apply phases <i>e<sup>iφ</sup><sub>m</sub></i>, and recombine them before a final projection. The amplitude for final outcome <i>f</i> is the sum of channel products. Direct measurement of the separated channels sees only <i>|c<sub>m</sub>|<sup>2</sup></i>, but recombination exposes their relative phases through cross terms.</p><span class=\"fl-display\">\\sum_i\\langle  0S|iT\\rangle \\langle  iT|{+}S\\rangle =0,\\quad\\sum_i\\langle {+}S|iT\\rangle \\langle  iT|{+}S\\rangle =1</span>",
+    "heading": "Apparatus, states, and notation"
+   },
+   {
+    "body": "<p>Each channel is one alternative chain: initial preparation to <i>m</i>, phase evolution along that channel, and transition to final outcome <i>f</i>. Multiply within the chain, add channels if no record distinguishes them, then square. Changing one phase rotates one phasor and redistributes output probabilities. Multiplying all channels by the same phase changes no result. Blocking a channel deletes its amplitude; measuring the channel and discarding the result deletes cross terms but retains each channel probability.</p>",
+    "heading": "Derivation"
+   },
+   {
+    "body": "<p>The lecture gives two decisive three-path sums. With an initial <i>+S</i> state, a wide-open balanced <i>T</i> apparatus, and a final <i>0S</i> test, the three nonzero channel products cancel and the total amplitude is zero. With the same input and intermediate device but a final <i>+S</i> test, the three products add to an amplitude of unit magnitude, conventionally chosen as one. Thus opening all three paths can reduce a selected-output count from a nonzero one-path value to zero.</p><p>The general statement is ⟨<i>χ|φ</i>⟩<i>=Σ<sub>i</sub></i>⟨<i>χ|i</i>⟩⟨ <i>i|φ</i>⟩ for every complete intermediate basis. A wide-open filter changes nothing only when it transmits every channel, recombines them into the same final motional mode, and introduces no unequal phase or attenuation. A path-dependent electric or magnetic field can alter a phase without blocking atoms and thereby change the interference. If a stable record distinguishes the paths, cross terms disappear and the map is no longer the coherent identity.</p>",
+    "heading": "Official-lecture details that complete the argument"
+   },
+   {
+    "body": "<p>Write one product for each complete channel history. Retain the sign and phase of every factor, add all open indistinguishable histories, and square only once. Use the two target checks: the <i>0S</i> sum must cancel and the <i>+S</i> sum must have unit magnitude for an ideal balanced recombiner. If either fails, locate a missing channel, wrong sign, path phase, loss, or record.</p>",
+    "heading": "How to read the experiment"
+   },
+   {
+    "body": "<p>A safe interference calculation has three columns. In the first, list the amplitude from the preparation to each <i>T</i> channel. In the second, list any channel phase or attenuation. In the third, list the amplitude from that channel to the final test. Multiply across each row and then add down. At <i>90<sup>°</sup></i>, the signed middle entries are what make the final <i>0S</i> rows cancel. Replacing every amplitude by its magnitude would incorrectly predict transmission. Now perform two interventions. Blocking a row removes both its self term and all cross terms involving it. Recording a row retains its self term in the unsorted probability but removes its cross terms with the other records. These operations therefore need not have the same count. The final normalization check must sum over all final outputs, not demand that one chosen output grow whenever another path is opened.</p>",
+    "heading": "Putting the ideas together"
+   },
+   {
+    "body": "<p>Interference belongs to alternative histories leading to one complete event, not to material beams exerting forces on one another. Three-path interference remains pairwise in the standard absolute-square rule: the probability expansion contains self terms and pair cross terms, although all three amplitudes contribute to the total phasor.</p>",
+    "heading": "What we can measure"
+   },
+   {
+    "body": "<p>A common phase is invisible. Setting all phases to those of the inverse splitter must recover the expected input in an ideal interferometer. Summing final probabilities gives one under unitary evolution. Orthogonal path records remove cross terms.</p>",
+    "heading": "Checks and limiting cases"
+   },
+   {
+    "body": "<p>Phase noise, magnetic-field inhomogeneity, unequal path loss, imperfect recombination, and entanglement with motion reduce contrast. A density matrix is needed for partial coherence.</p>",
+    "heading": "Domain of validity"
+   },
+   {
+    "body": "<p>Equal separated beam intensities do not imply a unique state; different relative phases can produce entirely different final analyzer statistics.</p>",
+    "heading": "Common mistake",
+    "kind": "alert"
+   },
+   {
+    "body": "<p>Spin-channel interference enables phase sensing, Ramsey spectroscopy, geometric-phase measurements, coherent control, and qutrit gates.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/3-05T-13-19.webp\" alt=\"Interfering Amplitudes · S · +1 · 0 · -1 · D · when intermediate alternatives are recombined coherently, their phases matter\"></button><figcaption>Channel phases rotate three phasors whose sum determines a final analyzer probability.</figcaption></figure>",
+    "heading": "Application"
+   }
+  ]
+ },
+ {
+  "id": "6",
+  "title": "The machinery of quantum mechanics",
+  "page": 13,
+  "groups": [
+   {
+    "body": "<p>What compact mathematical machinery turns preparations, transformations, and measurements into quantitative spin-one predictions?</p>"
+   },
+   {
+    "body": "<p>A pure state is a normalized vector in a three-dimensional complex Hilbert space. A physical closed transformation is unitary. An observable is represented by a Hermitian operator with real eigenvalues and orthogonal eigenstates. Measurement probability is the squared projection amplitude, and an ideal selected outcome prepares the corresponding eigenstate. Expectation values are ensemble averages, not necessarily values possessed on each trial.</p><span class=\"fl-display\">\\langle \\chi |A|\\phi \\rangle =\\sum_{i,j}\\langle \\chi |j\\rangle  A_{ji}\\langle  i|\\phi \\rangle ,\\quad C_{ji}=\\sum_k B_{jk} A_{ki},\\quad C=BA</span>",
+    "heading": "Apparatus, states, and notation"
+   },
+   {
+    "body": "<p>Expand state and operators in a chosen basis. Matrix multiplication implements amplitude sum-and-product rules. Hermiticity ensures eigenvalues are real and supplies an orthonormal eigenbasis when nondegenerate complications are handled. Unitarity preserves inner products and normalization: ⟨<i>ψ'|ψ'</i>⟩<i>=</i>⟨<i>ψ|U</i><sup>†</sup> <i>U|ψ</i>⟩<i>=1</i>. Projection onto <i>|a</i>⟩ gives the outcome amplitude. A sequence of devices is represented by an ordered product of transformations and projections.</p>",
+    "heading": "Derivation"
+   },
+   {
+    "body": "<p>A spin-one preparation is completely specified, relative to one chosen base, by three complex amplitudes ⟨ <i>i|φ</i>⟩. An arbitrary apparatus <i>A</i> is completely specified by nine complex amplitudes <i>A<sub>ji</sub>=</i>⟨ <i>j|A|i</i>⟩: one for every base-state input and output. Inserting complete filters before and after the apparatus yields a double sum for any general input <i>φ</i> and final test <i>χ</i>. This is the operational origin of a three-component state vector and a three-by-three apparatus matrix.</p><p>If an apparatus <i>C</i> consists of <i>A</i> first and <i>B</i> second, insert a complete base between them. The component rule is <i>C<sub>ji</sub>=Σ<sub>k</sub> B<sub>jk</sub>A<sub>ki</sub></i>, so <i>C=BA</i>. The first physical device appears on the right. Matrix noncommutativity is therefore an experimental statement about order, not a notation accident. The lecture's machinery is more general than unitary evolution or Hermitian observables: masks and arbitrary \"junk\" can also be represented by transition-amplitude matrices, with loss and postselection handled by the resulting nonunitary map and subsequent normalization.</p>",
+    "heading": "Official-lecture details that complete the argument"
+   },
+   {
+    "body": "<p>Represent the input as a three-entry column and the apparatus as a row-output, column-input matrix. For a general detected state, attach its bra on the left. In a sequence, write physical order first, then reverse that order in the matrix product so the first device acts on the state column first. Verify each internal index is summed exactly once.</p>",
+    "heading": "How to read the experiment"
+   },
+   {
+    "body": "<p>Read a matrix element from right to left: <i>A<sub>ji</sub></i> is the amplitude to enter <i>A</i> in base state <i>i</i> and leave in base state <i>j</i>. The input state supplies one amplitude for reaching each <i>i</i>; the final test supplies one amplitude from each <i>j</i> into the accepted state. Summing over both indices accounts for every indistinguishable chain through the apparatus. For two devices, draw an intermediate index <i>k</i> between them. The factor <i>A<sub>ki</sub></i> acts first and <i>B<sub>jk</sub></i> acts second, fixing the product <i>BA</i>. A dimensional check helps: a three-entry column multiplied by a three-by-three matrix remains a three-entry column. A physical check helps more: two selected filters with different axes generally prepare different final states when their order is reversed. Any calculation producing <i>AB=BA</i> without a symmetry reason should be challenged with an explicit test state.</p>",
+    "heading": "Putting the ideas together"
+   },
+   {
+    "body": "<p>The formalism is a disciplined map from apparatus to statistics. State, operator, and basis play different roles: the state encodes preparation; the operator and its eigenvectors encode possible outcomes; the basis supplies coordinates. An expectation value summarizes many trials and need not coincide with any single eigenvalue outcome.</p>",
+    "heading": "What we can measure"
+   },
+   {
+    "body": "<p>Probabilities normalize, Hermitian eigenvalues are real, and unitary transformations preserve inner products. Reordering noncommuting matrices generally changes predictions, matching order-dependent filter experiments. Global phase cancels.</p>",
+    "heading": "Checks and limiting cases"
+   },
+   {
+    "body": "<p>Not every laboratory device is a closed unitary on spin alone. Loss, postselection, decoherence, and measurement require enlarged systems or quantum operations. Infinite-dimensional and relativistic systems require further mathematical care.</p>",
+    "heading": "Domain of validity"
+   },
+   {
+    "body": "<p>A column of amplitudes is not a classical probability vector: phases matter, and transformations act before absolute squaring.</p>",
+    "heading": "Common mistake",
+    "kind": "alert"
+   },
+   {
+    "body": "<p>This machinery generalizes immediately to all finite-level quantum systems, quantum computation, spectroscopy, and angular momentum.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/3-05T-15-20.webp\" alt=\"State Vector Machinery · Preparation · state vector · Operator · matrix action · Measurement · probabilities · state, transformation, and projection form one predictive chain\"></button><figcaption>Preparation vectors, unitary transformations, Hermitian observables, and projections form a complete prediction chain.</figcaption></figure>",
+    "heading": "Application"
+   }
+  ]
+ },
+ {
+  "id": "7",
+  "title": "Transforming to a different base",
+  "page": 15,
+  "groups": [
+   {
+    "body": "<p>How are state components and operator matrices changed between spin bases without changing physical predictions?</p>"
+   },
+   {
+    "body": "<p>Let <i>|m</i> <b><i><sub>n</sub></i></b> ⟩ and <i>|r<sub>z</sub></i>⟩ be orthonormal bases. The change-of-basis matrix has elements <i>U<sub>mr</sub>=</i>⟨ <i>m</i> <b><i><sub>n</sub></i></b> <i>|r<sub>z</sub></i>⟩ and is unitary. State components transform as <i>c'<sub>m</sub>=Σ<sub>r</sub>U<sub>mr</sub>c<sub>r</sub></i>; an operator matrix transforms by unitary similarity. For a spin-one rotation through angle <i>θ</i>, the column representing <i>|+<sub>z</sub></i>⟩ has magnitudes <i>cos<sup>2</sup>(θ/2), |sinθ|/√(2), sin<sup>2</sup>(θ/2)</i>.</p><span class=\"fl-display\">(d_{++},d_{+0},d_{+-})=(a,b,q),\\quad (d_{0+},d_{00},d_{0-})=(-b,c,b),\\quad (d_{-+},d_{-0},d_{--})=(q,-b,a)</span>",
+    "heading": "Apparatus, states, and notation"
+   },
+   {
+    "body": "<p>Insert the old-basis completeness relation into <i>c'<sub>m</sub>=</i>⟨ <i>m</i> <b><i><sub>n</sub></i></b> <i>|ψ</i>⟩. This yields matrix multiplication by overlaps. Orthonormality of both bases makes <i>U</i> unitary. For operators, demand that matrix elements and expectation values remain invariant, producing <i>A'=UAU</i><sup>†</sup> with the stated component convention. The spin-one rotation amplitudes generate the angular probabilities of Section 5-2 and pass endpoint and normalization checks.</p>",
+    "heading": "Derivation"
+   },
+   {
+    "body": "<p>For a rotation of apparatus <i>T</i> about the common <i>y</i>-axis by <i>α</i>, define <i>a=(1+cosα)/2</i>, <i>q=(1-cosα)/2</i>, <i>b=sinα/√(2)</i>, and <i>c=cosα</i>. In row order <i>+T,0T,-T</i> and column order <i>+S,0S,-S</i>, the signed rows are <i>(a,b,q)</i>, <i>(-b,c,b)</i>, and <i>(q,-b,a)</i>. The signs are fixed by a convention and are essential for composition and interference. This matrix is real and orthogonal, hence unitary.</p><p>For a rotation about the common <i>z</i>-axis by <i>β</i>, the matrix is diagonal: the <i>+S</i>, <i>0S</i>, and <i>-S</i> components acquire factors <i>e<sup>+iβ</sup></i>, <i>1</i>, and <i>e<sup>−iβ</sup></i>. General rotations can be composed from these cases. The lecture also introduces vector-like components <i>C<sub>x</sub>=-(C<sub>+</sub>-C<sub>-</sub>)/√(2)</i>, <i>C<sub>y</sub>=-i(C<sub>+</sub>+C<sub>-</sub>)/√(2)</i>, and <i>C<sub>z</sub>=C<sub>0</sub></i>; these transform like Cartesian vector components, motivating the term \"vector particle.\"</p>",
+    "heading": "Official-lecture details that complete the argument"
+   },
+   {
+    "body": "<p>Declare row and column order before using the signed rotation table. Test it at <i>α=0</i>, check each column norm and pairwise column orthogonality, and verify that composition respects apparatus order. For a <i>z</i>-rotation, do not discard diagonal phases merely because one <i>S</i>-basis analyzer cannot see them; a later basis change can.</p>",
+    "heading": "How to read the experiment"
+   },
+   {
+    "body": "<p>At <i>α=π/2</i>, the abbreviations become <i>a=q=1/2</i>, <i>b=1/√(2)</i>, and <i>c=0</i>. Write the three signed rows and take their dot products. Each norm is one, and the positive and negative cross contributions cancel. That cancellation is the quickest detector of a missing sign. Next distinguish two uses of the table. As a passive transformation it converts the same abstract state into new basis components. As an active device it rotates the state relative to a fixed analyzer. The chosen convention determines whether the matrix or its inverse appears, but all complete probability predictions agree. Finally inspect a <i>z</i>-rotation: its diagonal phases leave the three <i>S</i>-basis populations unchanged. Converting to another basis mixes those phases and produces observable oscillation. \"No population change\" therefore does not mean \"no state change.\"</p>",
+    "heading": "Putting the ideas together"
+   },
+   {
+    "body": "<p>A basis transformation can mean passive coordinate change or active physical rotation; the matrices may appear inverse depending on which is intended. Declaring the operation prevents sign and order errors. Physical probabilities are invariant when state, operator, and basis are transformed consistently.</p>",
+    "heading": "What we can measure"
+   },
+   {
+    "body": "<p>At <i>θ=0</i>, <i>U=I</i>. Unitarity preserves component norm. Applying a transform and its inverse restores the original components. The <i>+z</i> rotation probabilities sum to one and exchange the outer channels at <i>θ=π</i>.</p>",
+    "heading": "Checks and limiting cases"
+   },
+   {
+    "body": "<p>The simple polar-angle column omits azimuthal phases. General rotations use three angles and spin-one rotation matrices. Degenerate subspaces permit extra basis freedom without changing the observable.</p>",
+    "heading": "Domain of validity"
+   },
+   {
+    "body": "<p>Changing coordinates is not the same as physically rotating the state relative to a fixed analyzer. Confusing passive and active transformations reverses matrix order.</p>",
+    "heading": "Common mistake",
+    "kind": "alert"
+   },
+   {
+    "body": "<p>Basis changes connect Stern-Gerlach axes, polarization bases, energy and position representations, rotating frames, and quantum-gate descriptions.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/3-05T-17-20.webp\" alt=\"Basis Transform · x · z · state · x&#x27; · z&#x27; · same state · changing basis changes components, not the physical state\"></button><figcaption>A unitary overlap matrix changes state and operator coordinates while preserving physical probabilities.</figcaption></figure>",
+    "heading": "Application"
+   }
+  ]
+ },
+ {
+  "id": "8",
+  "title": "Other situations",
+  "page": 17,
+  "groups": [
+   {
+    "body": "<p>Which parts of the spin-one analysis are special to angular momentum, and which apply to every three-state quantum system?</p>"
+   },
+   {
+    "body": "<p>Any three-level system can use a normalized complex state vector, orthonormal bases, Hermitian observables, unitary transformations, and projection probabilities. Spin one adds a specific rotation representation and angular-momentum commutation relations. Other qutrits may have different Hamiltonians and physical meanings for their basis labels.</p><span class=\"fl-display\">P(\\chi )=\\frac13\\sum_{i=1}^3 |\\langle \\chi |A|i\\rangle |^2,\\quad\\sum_{i=1}^n|i\\rangle \\langle  i|=I_n</span>",
+    "heading": "Apparatus, states, and notation"
+   },
+   {
+    "body": "<p>For spin one, total angular momentum has eigenvalue <i>j(j+1)</i>ℏ<i><sup>2</sup>=2</i>ℏ<i><sup>2</sup></i>. The component commutators generate rotations. A Hamiltonian such as <i>H=-</i> <b><i>μ</i></b> <i>·</i> <b><i>B</i></b> produces phase evolution and precession; diagonalizing <i>H</i> identifies stationary components. In a generic qutrit, the same linear-algebra machinery applies even if the three states are energy levels, paths, photon modes, or internal atomic states rather than magnetic projections.</p>",
+    "heading": "Derivation"
+   },
+   {
+    "body": "<p>The three-state construction generalizes directly: an <i>n</i>-state system needs <i>n</i> preparation amplitudes, an <i>n</i>-by-<i>n</i> apparatus matrix, and sums over every member of a complete base. The number <i>n</i> can be larger than three or infinite. The spin-one rotation formulas are not universal; only the amplitude sum, orthonormality, conjugate reciprocity, and basis-transformation structure transfer automatically.</p><p>An unpolarized furnace beam illustrates classical uncertainty about the preparation. If the three spin-one base states are equally likely, the final probability is one third of the three separate output probabilities. It is not the absolute square of one coherent amplitude containing three factors <i>1/√(3)</i>. For a completely random beam the result is independent of which orthonormal base is used for the initial mixture. Modern density-matrix notation expresses this as the state <i>I/3</i>, but the lecture's probability average already contains the essential distinction between a mixture and a superposition.</p>",
+    "heading": "Official-lecture details that complete the argument"
+   },
+   {
+    "body": "<p>For an <i>n</i>-state problem, replace every three-term complete sum by all <i>n</i> states and every apparatus table by an <i>n</i>-by-<i>n</i> matrix. For a statistical mixture, calculate the conditional probability for each possible pure preparation and then average with classical weights. Never add their amplitudes unless the source maintains a definite relative phase.</p>",
+    "heading": "How to read the experiment"
+   },
+   {
+    "body": "<p>Use the law of total probability only after naming the preparation alternatives. For an unpolarized beam, the source produces <i>+S</i>, <i>0S</i>, and <i>-S</i> with classical weights one third. Run the apparatus calculation separately for each input and average the three resulting probabilities. A coherent equal superposition is a single preparation with phase-locked amplitudes and must instead be propagated once before taking an absolute square. The two beams can have identical <i>S</i>-basis counts yet different counts after a mixing device. Basis independence of the maximally random mixture follows from unitarity: summing the squared transition amplitudes over a complete input row or column gives one. In <i>n</i> dimensions the same argument replaces one third by <i>1/n</i>. If the weights are unequal, the mixture is generally not basis independent, although it remains an incoherent probability average.</p>",
+    "heading": "Putting the ideas together"
+   },
+   {
+    "body": "<p>The power of quantum machinery lies in its abstraction: systems with different laboratory embodiments share the same state-space calculations. The physical interpretation returns through how devices prepare states, implement transformations, and register outcomes.</p>",
+    "heading": "What we can measure"
+   },
+   {
+    "body": "<p>The Casimir value has units of angular momentum squared. Commutators cycle under coordinate rotation. A Hamiltonian proportional to identity produces only global phase. Hermitian Hamiltonians generate unitary evolution.</p>",
+    "heading": "Checks and limiting cases"
+   },
+   {
+    "body": "<p>An effective three-state model fails when leakage to other levels, strong driving, decay, or unresolved motional coupling becomes important. Open systems need more than Schrödinger evolution on three components.</p>",
+    "heading": "Domain of validity"
+   },
+   {
+    "body": "<p>Mathematical equivalence of three-dimensional state spaces does not make all qutrits physically identical; allowed controls, noise, and observables depend on implementation.</p>",
+    "heading": "Common mistake",
+    "kind": "alert"
+   },
+   {
+    "body": "<p>Spin-one methods transfer to qutrit computing, three-level spectroscopy, polarization of vector particles, rotational states, and coherent population transfer.</p>",
+    "heading": "Application"
+   }
+  ]
+ },
+ {
+  "id": "examples",
+  "title": "Worked examples and concept checks",
+  "page": 18,
+  "groups": [
+   {
+    "body": "<p><b>Problem.</b> A pure spin-one beam enters an analyzer along <i>z</i>. What projection values and spatial channels occur?</p><p><b>Plan.</b> Use eigenvalues of <i>S<sub>z</sub></i>.</p><p><b>Calculation.</b> The projections are <i>+</i>ℏ<i>,0,-</i>ℏ, producing three resolved channels in an ideal field gradient.</p><p><b>Interpretation.</b> The central channel is a real quantum outcome rather than no interaction.</p><p><b>Check.</b> Probabilities across the channels sum to one.</p><p><b>Next step.</b> A spin-one-half beam would give two channels.</p>",
+    "heading": "Worked Example 1 - Three Stern-Gerlach channels",
+    "kind": "example"
+   },
+   {
+    "body": "<p><b>Problem.</b> Atoms selected in <i>|0<sub>z</sub></i>⟩ immediately enter another ideal <i>z</i> analyzer.</p><p><b>Plan.</b> Project an eigenstate onto the same basis.</p><p><b>Calculation.</b> The <i>0<sub>z</sub></i> output occurs with probability one, and outer outputs have probability zero.</p><p><b>Interpretation.</b> An ideal filter both measured and prepared the transmitted state.</p><p><b>Check.</b> Normalization is immediate.</p><p><b>Next step.</b> Field noise or nonadiabatic propagation can reduce repeatability.</p>",
+    "heading": "Worked Example 2 - Repeat a selected filter",
+    "kind": "example"
+   },
+   {
+    "body": "<p><b>Problem.</b> Prepare <i>|+<sub>z</sub></i>⟩ and analyze along <i>x</i>.</p><p><b>Plan.</b> Set <i>θ=π/2</i> in spin-one rotation probabilities.</p><p><b>Calculation.</b> The probabilities for <i>+<sub>x</sub>,0<sub>x</sub>,-<sub>x</sub></i> are <i>1/4,1/2,1/4</i>.</p><p><b>Interpretation.</b> A sharp <i>z</i> projection is not sharp along <i>x</i>.</p><p><b>Check.</b> The probabilities sum to one and outer channels are symmetric.</p><p><b>Next step.</b> A mixed input can produce the same one-basis probabilities but differ under further tests.</p>",
+    "heading": "Worked Example 3 - Rotate a plus state by ninety degrees",
+    "kind": "example"
+   },
+   {
+    "body": "<p><b>Problem.</b> Prepare <i>|+<sub>z</sub></i>⟩ and analyze along axis <i>-z</i>.</p><p><b>Plan.</b> Use <i>θ=π</i>.</p><p><b>Calculation.</b> Relative to the reversed axis, the result labelled <i>-<sub>-z</sub></i> is certain because the physical projection vector is unchanged while the axis label reverses.</p><p><b>Interpretation.</b> Outcome labels depend on analyzer orientation.</p><p><b>Check.</b> The formulas give outer-channel exchange and zero central probability.</p><p><b>Next step.</b> Separately reversing field gradient only swaps spatial deflection positions.</p>",
+    "heading": "Worked Example 4 - Reverse analyzer axis",
+    "kind": "example"
+   },
+   {
+    "body": "<p><b>Problem.</b> Start with a beam filtered to <i>|0<sub>x</sub></i>⟩, then use a <i>z</i> analyzer.</p><p><b>Plan.</b> Use the spin-one basis relation <i>|0<sub>x</sub></i>⟩<i>=(|+<sub>z</sub></i>⟩<i>-|-<sub>z</sub></i>⟩<i>)/√(2)</i> up to phase.</p><p><b>Calculation.</b> The <i>+z</i> and <i>-z</i> outcomes each have probability one half, and <i>0<sub>z</sub></i> has probability zero.</p><p><b>Interpretation.</b> An intermediate filter creates a state with distinctive later statistics.</p><p><b>Check.</b> Probabilities normalize and outer symmetry is expected.</p><p><b>Next step.</b> Adding a relative phase between outer components changes measurements in another basis.</p>",
+    "heading": "Worked Example 5 - Select zero along x then analyze z",
+    "kind": "example"
+   },
+   {
+    "body": "<p><b>Problem.</b> A <i>+z</i> state is split into all three <i>x</i> components and perfectly recombined with the inverse device.</p><p><b>Plan.</b> Insert the complete <i>x</i> basis coherently.</p><p><b>Calculation.</b> <i>Σ<sub>m</sub>|m<sub>x</sub></i>⟩⟨ <i>m<sub>x</sub>|+<sub>z</sub></i>⟩<i>=|+<sub>z</sub></i>⟩, so a final <i>z</i> analyzer returns <i>+z</i> with certainty.</p><p><b>Interpretation.</b> Splitting is not automatically measurement if no record remains and coherence is restored.</p><p><b>Check.</b> The completeness relation equals identity.</p><p><b>Next step.</b> Blocking or dephasing one channel spoils restoration.</p>",
+    "heading": "Worked Example 6 - Coherent completeness restoration",
+    "kind": "example"
+   },
+   {
+    "body": "<p><b>Problem.</b> Normalize components proportional to <i>(1,i,2)</i> in the <i>z</i> basis.</p><p><b>Plan.</b> Sum squared magnitudes.</p><p><b>Calculation.</b> The norm squared is <i>1+1+4=6</i>, so components are <i>(1,i,2)/√(6)</i> and <i>z</i>-probabilities are <i>1/6,1/6,2/3</i>.</p><p><b>Interpretation.</b> The phase of the middle component is invisible in direct <i>z</i> measurement but matters after mixing.</p><p><b>Check.</b> Probabilities sum to one.</p><p><b>Next step.</b> Multiply all components by a common phase and verify invariance.</p>",
+    "heading": "Worked Example 7 - Normalize a qutrit state",
+    "kind": "example"
+   },
+   {
+    "body": "<p><b>Problem.</b> For the normalized state <i>(1,i,2)/√(6)</i>, find ⟨ <i>S<sub>z</sub></i>⟩.</p><p><b>Plan.</b> Weight eigenvalues <i>+</i>ℏ<i>,0,-</i>ℏ by probabilities.</p><p><b>Calculation.</b> ⟨ <i>S<sub>z</sub></i>⟩<i>=</i>ℏ<i>(1/6)-</i>ℏ<i>(4/6)=-</i>ℏ<i>/2</i>.</p><p><b>Interpretation.</b> The expectation is an ensemble average and is not one of the three possible single-shot outcomes in this case.</p><p><b>Check.</b> It lies between <i>-</i>ℏ and <i>+</i>ℏ.</p><p><b>Next step.</b> Compute variance using ⟨ <i>S<sub>z</sub><sup>2</sup></i>⟩.</p>",
+    "heading": "Worked Example 8 - Expectation of the z-spin component",
+    "kind": "example"
+   },
+   {
+    "body": "<p><b>Problem.</b> Three coherent channel contributions to an output are <i>A,A,A</i>. A phase <i>π</i> is applied to one.</p><p><b>Plan.</b> Add phasors before squaring.</p><p><b>Calculation.</b> Original amplitude is <i>3A</i>; shifted amplitude is <i>A+A-A=A</i>. The local probability changes from <i>9|A|<sup>2</sup></i> to <i>|A|<sup>2</sup></i>, before global normalization across outputs.</p><p><b>Interpretation.</b> Equal separated intensities do not determine recombined probability without phases.</p><p><b>Check.</b> A common phase on all three would preserve the probability.</p><p><b>Next step.</b> Orthogonal path records would replace this calculation by a probability sum.</p>",
+    "heading": "Worked Example 9 - One-channel phase shift",
+    "kind": "example"
+   },
+   {
+    "body": "<p><b>Problem.</b> A normalized component column is transformed by unitary <i>U</i>. Show it remains normalized.</p><p><b>Plan.</b> Use <i>U</i><sup>†</sup> <i>U=I</i>.</p><p><b>Calculation.</b> ⟨<i>ψ'|ψ'</i>⟩<i>=</i>⟨<i>ψ|U</i><sup>†</sup> <i>U|ψ</i>⟩<i>=1</i>.</p><p><b>Interpretation.</b> A lossless closed spin manipulation redistributes amplitudes without changing total probability.</p><p><b>Check.</b> Inner products between any two states are also preserved.</p><p><b>Next step.</b> A lossy selected filter is not unitary on transmitted spin states alone.</p>",
+    "heading": "Worked Example 10 - Unitary norm preservation",
+    "kind": "example"
+   },
+   {
+    "body": "<p><b>Problem.</b> Prepare <i>+z</i> and choose analyzer angle <i>60<sup>°</sup></i>.</p><p><b>Plan.</b> Use half-angle spin-one probabilities.</p><p><b>Calculation.</b> <i>P<sub>+</sub>=cos<sup>4</sup> 30<sup>°</sup>=9/16</i>, <i>P<sub>0</sub>=½sin<sup>2</sup> 60<sup>°</sup>=3/8</i>, and <i>P<sub>-</sub>=sin<sup>4</sup> 30<sup>°</sup>=1/16</i>.</p><p><b>Interpretation.</b> The central channel can carry substantial probability while outer channels are asymmetric.</p><p><b>Check.</b> The fractions sum to one.</p><p><b>Next step.</b> Changing azimuth does not affect these probabilities for the axially symmetric prepared <i>+z</i> state.</p>",
+    "heading": "Worked Example 11 - Basis probabilities for a tilted analyzer",
+    "kind": "example"
+   },
+   {
+    "body": "<p><b>Problem.</b> A three-state Hamiltonian is <i>H=E<sub>0</sub>I</i>. Find evolution.</p><p><b>Plan.</b> Solve Schrödinger evolution for a scalar Hamiltonian.</p><p><b>Calculation.</b> <i>|ψ(t)</i>⟩<i>=e<sup>−iE</sup><sub>0</sub><sup>t/</sup></i><sup>ℏ</sup><i>|ψ(0)</i>⟩. All measurement probabilities are unchanged.</p><p><b>Interpretation.</b> One common energy shift supplies only global phase.</p><p><b>Check.</b> Unit norm is preserved.</p><p><b>Next step.</b> Unequal diagonal energies create observable relative phases after recombination.</p>",
+    "heading": "Worked Example 12 - Hamiltonian global phase",
+    "kind": "example"
+   },
+   {
+    "body": "<p><b>Problem.</b> Two inputs reach a selected <i>0T</i> channel with probabilities <i>0.20</i> and <i>0.45</i>. From <i>0T</i>, a final analyzer gives <i>P(+R)=1/4</i> and <i>P(0R)=1/2</i>. Compare joint and conditional results.</p><p><b>Plan.</b> Multiply along each selected history, then divide final joint probabilities by the common probability of reaching <i>0T</i>.</p><p><b>Calculation.</b> For the first input, the joint probabilities are <i>0.05</i> and <i>0.10</i>; for the second they are <i>0.1125</i> and <i>0.225</i>. In both cases their ratio is <i>1:2</i>, and conditioning on transmission through <i>0T</i> restores <i>1/4</i> and <i>1/2</i>.</p><p><b>Interpretation.</b> The first filter controls throughput, while the pure middle preparation controls normalized downstream fractions.</p><p><b>Check.</b> The common first-stage factor cancels exactly.</p><p><b>Next step.</b> Repeat when two middle channels remain coherently open; the cancellation no longer has this form.</p>",
+    "heading": "Worked Example 13 - Selected-channel conditional ratio",
+    "kind": "example"
+   },
+   {
+    "body": "<p><b>Problem.</b> At a <i>90<sup>°</sup> y</i>-rotation, send <i>+S</i> through a wide-open <i>T</i> device and test <i>0S</i>. Evaluate the three channel products.</p><p><b>Plan.</b> Use the signed <i>90<sup>°</sup></i> rotation rows and add the three products coherently.</p><p><b>Calculation.</b> The products are <i>-1/(2√(2))</i>, <i>0</i>, and <i>+1/(2√(2))</i>, so the total amplitude is zero. If only the <i>+T</i> path were open, the selected-output probability would be <i>1/8</i>.</p><p><b>Interpretation.</b> Opening the compensating path reduces this one output from a nonzero count to zero by interference.</p><p><b>Check.</b> The two nonzero terms have equal magnitude and opposite sign.</p><p><b>Next step.</b> Insert a phase <i>δ</i> on the <i>-T</i> path and find the fringe.</p>",
+    "heading": "Worked Example 14 - Opening all channels can close one output",
+    "kind": "example"
+   },
+   {
+    "body": "<p><b>Problem.</b> A first device swaps <i>+S</i> and <i>0S</i>, and a second applies phases <i>1,i,-1</i> to the ordered channels. Find the series matrix.</p><p><b>Plan.</b> Write the swap matrix <i>A</i>, the diagonal phase matrix <i>B</i>, and multiply in physical order as <i>BA</i>.</p><p><b>Calculation.</b> The column for input <i>+S</i> is first sent by <i>A</i> to <i>0S</i> and then multiplied by <i>i</i>; the column for <i>0S</i> is sent to <i>+S</i> and retains phase one; the <i>-S</i> column gains phase minus one. Reversing the devices gives <i>AB</i>, which attaches phases to different channels.</p><p><b>Interpretation.</b> The first device appears on the right because it acts on the input column first.</p><p><b>Check.</b> Both products preserve norm, but their relative phases differ.</p><p><b>Next step.</b> Choose a final superposition test that distinguishes the two orders.</p>",
+    "heading": "Worked Example 15 - Compose two apparatus matrices",
+    "kind": "example"
+   },
+   {
+    "body": "<p><b>Problem.</b> Evaluate the full <i>y</i>-axis transformation at <i>α=π/2</i>.</p><p><b>Plan.</b> Set <i>a=q=1/2</i>, <i>b=1/√(2)</i>, and <i>c=0</i> in the three signed rows.</p><p><b>Calculation.</b> The rows are <i>(1/2,1/√(2),1/2)</i>, <i>(-1/√(2),0,1/√(2))</i>, and <i>(1/2,-1/√(2),1/2)</i>. Each row and column has norm one, and distinct rows have zero inner product.</p><p><b>Interpretation.</b> The relative minus signs make the table unitary and determine later cancellation.</p><p><b>Check.</b> The dot product of the first and second rows is zero.</p><p><b>Next step.</b> Apply the matrix twice and compare with a rotation through <i>π</i>.</p>",
+    "heading": "Worked Example 16 - Signed spin-one rotation at ninety degrees",
+    "kind": "example"
+   },
+   {
+    "body": "<p><b>Problem.</b> A final test state has overlaps <i>1/√(3),1/√(3),-1/√(3)</i> with the ordered <i>S</i> basis. Compare an unpolarized input with the coherent equal superposition.</p><p><b>Plan.</b> Average probabilities for the mixture; add amplitudes for the pure superposition.</p><p><b>Calculation.</b> The unpolarized mixture gives <i>(1)/(3)(1/3+1/3+1/3)=1/3</i>. The coherent state gives amplitude <i>(1+1-1)/3=1/3</i>, hence probability <i>1/9</i>.</p><p><b>Interpretation.</b> Identical direct-basis populations do not imply identical physics when one source fixes relative phases and the other does not.</p><p><b>Check.</b> Both probabilities lie between zero and one and use the same overlap data.</p><p><b>Next step.</b> Change the last overlap sign and compare the two sources again.</p>",
+    "heading": "Worked Example 17 - Unpolarized mixture versus equal superposition",
+    "kind": "example"
+   },
+   {
+    "body": "<p><b>Question.</b> How many ideal outputs does a spin-one Stern-Gerlach analyzer have?</p>",
+    "heading": "Concept Check 1",
+    "kind": "check",
+    "answer": "<p><b>Answer.</b> Three, corresponding to projection quantum numbers <i>+1,0,-1</i>.</p>"
+   },
+   {
+    "body": "<p><b>Question.</b> What does selecting one channel do?</p>",
+    "heading": "Concept Check 2",
+    "kind": "check",
+    "answer": "<p><b>Answer.</b> It prepares the corresponding analyzer eigenstate for downstream experiments.</p>"
+   },
+   {
+    "body": "<p><b>Question.</b> Why can an intermediate analyzer alter a later result?</p>",
+    "heading": "Concept Check 3",
+    "kind": "check",
+    "answer": "<p><b>Answer.</b> Selection or record creation changes the state; noncommuting analyzer bases do not reveal one fixed set of values.</p>"
+   },
+   {
+    "body": "<p><b>Question.</b> What is a base state?</p>",
+    "heading": "Concept Check 4",
+    "kind": "check",
+    "answer": "<p><b>Answer.</b> One member of an orthonormal complete set used to express every state as complex components.</p>"
+   },
+   {
+    "body": "<p><b>Question.</b> Do equal channel intensities fix the state?</p>",
+    "heading": "Concept Check 5",
+    "kind": "check",
+    "answer": "<p><b>Answer.</b> No. Relative phases can differ and produce different results after recombination.</p>"
+   },
+   {
+    "body": "<p><b>Question.</b> What does a unitary matrix preserve?</p>",
+    "heading": "Concept Check 6",
+    "kind": "check",
+    "answer": "<p><b>Answer.</b> Norms and inner products, hence exhaustive probabilities under closed evolution.</p>"
+   },
+   {
+    "body": "<p><b>Question.</b> How do passive and active rotations differ?</p>",
+    "heading": "Concept Check 7",
+    "kind": "check",
+    "answer": "<p><b>Answer.</b> A passive change relabels coordinates; an active rotation changes state relative to fixed apparatus, producing inverse-looking matrix orders.</p>"
+   },
+   {
+    "body": "<p><b>Question.</b> What transfers from spin one to any qutrit?</p>",
+    "heading": "Concept Check 8",
+    "kind": "check",
+    "answer": "<p><b>Answer.</b> Normalized complex states, basis changes, Hermitian observables, unitary dynamics, and projection probabilities.</p>"
+   }
+  ]
+ },
+ {
+  "id": "review",
+  "title": "Review and reference",
+  "page": 28,
+  "groups": [
+   {
+    "body": "<p>Spin one is not a classical arrow restricted to three orientations; it is a three-dimensional quantum representation for every analyzer axis. The zero SG channel is a genuine eigenvalue, not a failed interaction. A selected filter changes preparation, while a coherent splitter whose channels are perfectly recombined need not act as a measurement. Equal channel intensities do not specify relative phases. A component column is not a classical probability vector, and an expectation value need not be a possible single-shot outcome. Finally, passive coordinate transformation and active physical rotation are different operations and must not be mixed.</p>",
+    "heading": "Common mistake",
+    "kind": "alert"
+   },
+   {
+    "body": "<p>A spin-one analyzer yields three projection outcomes and can select any one as a downstream preparation. Rotated axes give characteristic three-channel probabilities, and serial filters expose noncommuting bases. Coherent intermediate channels add as amplitudes; recorded channels form mixtures. Every pure state is a normalized three-component complex vector in any chosen base. Hermitian operators define observables, unitary matrices define closed transformations, and projection amplitudes produce probabilities. Unitary basis changes preserve the abstract state and all predictions. These rules transfer to general qutrits, while angular-momentum rotations and commutators remain spin-specific.</p>",
+    "heading": "Chapter summary",
+    "major": true
+   },
+   {
+    "heading": "Formula sheet",
+    "kind": "part",
+    "body": ""
+   },
+   {
+    "body": "<span class=\"fl-display\">S_S|mS\\rangle =m\\hbar |mS\\rangle ,\\quad m=+1,0,-1,\\quad P(+S\\mid+S)=P(0S\\mid0S)=P(-S\\mid-S)=1</span>",
+    "heading": "5-1 Filtering atoms with a Stern-Gerlach apparatus"
+   },
+   {
+    "body": "<span class=\"fl-display\">T_{ji}=\\langle  jT|iS\\rangle ,\\quad\\sum_{j=+,0,-}|T_{ji}|^2=1,\\quad P(jT\\mid iS)=|T_{ji}|^2</span>",
+    "heading": "5-2 Experiments with filtered atoms"
+   },
+   {
+    "body": "<span class=\"fl-display\">P(rR,tT\\mid sS)=|\\langle  rR|tT\\rangle |^2|\\langle  tT|sS\\rangle |^2,\\quad\\frac{P(rR,tT\\mid sS)}{P(qR,tT\\mid sS)}=\\frac{|\\langle  rR|tT\\rangle |^2}{|\\langle  qR|tT\\rangle |^2}</span>",
+    "heading": "5-3 Stern-Gerlach filters in series"
+   },
+   {
+    "body": "<span class=\"fl-display\">\\langle  j|i\\rangle =\\delta _{ij},\\quad\\langle \\chi |\\phi \\rangle =\\sum_i\\langle \\chi |i\\rangle \\langle  i|\\phi \\rangle ,\\quad\\langle \\phi |\\chi \\rangle =\\langle \\chi |\\phi \\rangle ^*</span>",
+    "heading": "5-4 Base states"
+   },
+   {
+    "body": "<span class=\"fl-display\">\\sum_i\\langle  0S|iT\\rangle \\langle  iT|{+}S\\rangle =0,\\quad\\sum_i\\langle {+}S|iT\\rangle \\langle  iT|{+}S\\rangle =1</span>",
+    "heading": "5-5 Interfering amplitudes"
+   },
+   {
+    "body": "<span class=\"fl-display\">\\langle \\chi |A|\\phi \\rangle =\\sum_{i,j}\\langle \\chi |j\\rangle  A_{ji}\\langle  i|\\phi \\rangle ,\\quad C_{ji}=\\sum_k B_{jk} A_{ki},\\quad C=BA</span>",
+    "heading": "5-6 The machinery of quantum mechanics"
+   },
+   {
+    "body": "<span class=\"fl-display\">(d_{++},d_{+0},d_{+-})=(a,b,q),\\quad (d_{0+},d_{00},d_{0-})=(-b,c,b),\\quad (d_{-+},d_{-0},d_{--})=(q,-b,a)</span>",
+    "heading": "5-7 Transforming to a different base"
+   },
+   {
+    "body": "<span class=\"fl-display\">P(\\chi )=\\frac13\\sum_{i=1}^3 |\\langle \\chi |A|i\\rangle |^2,\\quad\\sum_{i=1}^n|i\\rangle \\langle  i|=I_n</span>",
+    "heading": "5-8 Other situations"
+   },
+   {
+    "body": "<ul><li><b>Stern-Gerlach analyzer.</b> A nonuniform magnetic apparatus spatially separating magnetic-moment projection eigenstates.</li><li><b>Spin one.</b> The angular-momentum representation with <i>j=1</i> and three component outcomes.</li><li><b>Filter.</b> An analyzer plus channel selection that transmits and prepares one outcome.</li><li><b>Base states.</b> An orthonormal complete set used as coordinates for a state.</li><li><b>Completeness.</b> The identity resolution obtained by summing projectors over a full basis.</li><li><b>State vector.</b> A normalized complex vector encoding preparation amplitudes.</li><li><b>Projector.</b> An operator selecting an outcome subspace.</li><li><b>Hermitian operator.</b> An observable operator with real eigenvalues and orthogonal eigenspaces.</li><li><b>Unitary operator.</b> A norm- and inner-product-preserving closed transformation.</li><li><b>Expectation value.</b> The ensemble mean ⟨<i>ψ|A|ψ</i>⟩.</li><li><b>Relative phase.</b> A component-phase difference observable after basis mixing.</li><li><b>Coherent recombination.</b> Rejoining alternative channels while preserving their phase relationship and erasing path distinction.</li><li><b>Basis transformation.</b> A unitary change of state and operator coordinates.</li><li><b>Active rotation.</b> A physical transformation of the state relative to fixed apparatus.</li><li><b>Qutrit.</b> A general three-level quantum information system.</li></ul>",
+    "heading": "Glossary",
+    "major": true
+   }
+  ]
+ }
+]);

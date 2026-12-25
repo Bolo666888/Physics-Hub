@@ -1,0 +1,434 @@
+Feynman.add('3-20', 'lessons', [
+ {
+  "id": "1",
+  "title": "Operations and operators",
+  "page": 4,
+  "groups": [
+   {
+    "body": "<p>How can a physical operation on a quantum state be represented independently of the basis used to write its components?</p>"
+   },
+   {
+    "body": "<p>A linear operator <i>A</i> maps an input ket to an output ket: <i>|φ</i>⟩<i>=A|ψ</i>⟩. In a discrete orthonormal basis, <i>ψ<sub>j</sub>=</i>⟨ <i>j|ψ</i>⟩, <i>φ<sub>i</sub>=</i>⟨ <i>i|φ</i>⟩, and <i>A<sub>ij</sub>=</i>⟨ <i>i|A|j</i>⟩. The matrix is therefore a representation of the operator, not the operator itself. A change of basis alters components and matrix entries together while leaving the physical map unchanged. Operator order matters: <i>AB|ψ</i>⟩ means that <i>B</i> acts first.</p><span class=\"fl-display\">\\phi _i=\\sum_j A_{ij}\\psi _j,\\quad A_{ij}=\\langle  i|A|j\\rangle ,\\quad(A^\\dagger )_{ij}=A_{ji}^*</span>",
+    "heading": "Building the model"
+   },
+   {
+    "body": "<p>Insert completeness between the bra and the transformed ket: ⟨ <i>i|A|ψ</i>⟩<i>=Σ<sub>j</sub></i>⟨ <i>i|A|j</i>⟩⟨ <i>j|ψ</i>⟩. This is matrix multiplication. The adjoint reverses bras and kets and complex conjugates amplitudes. Observables are represented by Hermitian operators <i>A=A</i><sup>†</sup>, which have real expectation values and orthogonal eigenvectors for distinct eigenvalues. Linearity preserves coherent superpositions: <i>A(c<sub>1</sub>|ψ<sub>1</sub></i>⟩<i>+c<sub>2</sub>|ψ<sub>2</sub></i>⟩<i>)=c<sub>1</sub>A|ψ<sub>1</sub></i>⟩<i>+c<sub>2</sub>A|ψ<sub>2</sub></i>⟩.</p>",
+    "heading": "Derivation"
+   },
+   {
+    "body": "<p>An operator is a rule connecting preparations or state descriptions. Its eigenvalues are possible sharp outcomes only when the operator represents the measured observable. A matrix column records the output from one basis vector; a row label names the analyzed output component. Similarity under unitary basis change preserves eigenvalues and expectation values.</p>",
+    "heading": "What we can measure"
+   },
+   {
+    "body": "<p>Verify dimensions of <i>A|ψ</i>⟩, confirm column-by-column matrix action, and test linearity on two basis states. For a Hermitian matrix, diagonal elements are real and <i>A<sub>ij</sub>=A<sub>ji</sub><sup>*</sup></i>. Reversing <i>AB</i> is legitimate only after checking the commutator.</p>",
+    "heading": "Independent checks"
+   },
+   {
+    "body": "<p>Not every mathematical operator is an observable, and not every physical transformation is represented by a Hermitian operator. Time evolution is unitary, while measurement updates require additional specification of outcomes.</p>",
+    "heading": "Domain of validity"
+   },
+   {
+    "body": "<p>Calling a displayed matrix 'the operator' can hide basis dependence. The invariant object is the linear map; entries acquire meaning only after both input and output bases are named.</p>",
+    "heading": "Common mistake",
+    "kind": "alert"
+   },
+   {
+    "body": "<p>Operator language unifies rotations, translations, Hamiltonian evolution, measurement moments, and changes between coordinate and energy representations.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/3-20T-05-20.webp\" alt=\"Operator Representation Map · abstract A · basis independent · choose basis · take matrix elements · matrix Aij · basis dependent · one physical operator can have many matrices connected by basis transformations\"></button><figcaption>One abstract linear map appears as matrices, kernels, or differential rules in different bases.</figcaption></figure>",
+    "heading": "Applications"
+   }
+  ]
+ },
+ {
+  "id": "2",
+  "title": "Average energies",
+  "page": 5,
+  "groups": [
+   {
+    "body": "<p>How does a state expanded in energy eigenstates determine an ensemble's mean energy without asserting that each member carries the mean?</p>"
+   },
+   {
+    "body": "<p>Let <i>H|n</i>⟩<i>=E<sub>n</sub>|n</i>⟩ and <i>|ψ</i>⟩<i>=Σ<sub>n</sub> C<sub>n</sub>|n</i>⟩, with <i>Σ<sub>n</sub>|C<sub>n</sub>|<sup>2</sup>=1</i>. An ideal energy measurement returns <i>E<sub>n</sub></i> with probability <i>|C<sub>n</sub>|<sup>2</sup></i>. The expectation is the probability-weighted mean ⟨ <i>E</i>⟩<i>=Σ<sub>n</sub>|C<sub>n</sub>|<sup>2</sup>E<sub>n</sub>=</i>⟨<i>ψ|H|ψ</i>⟩. A single result need not equal this number. The variance ⟨ <i>H<sup>2</sup></i>⟩<i>-</i>⟨ <i>H</i>⟩<i><sup>2</sup></i> distinguishes a sharp-energy state from a superposition with the same mean.</p><span class=\"fl-display\">\\langle  H\\rangle =\\frac{\\langle \\psi |H|\\psi \\rangle }{\\langle \\psi |\\psi \\rangle }=\\sum_n p_n E_n,\\quad p_n=\\frac{|C_n|^2}{\\sum_j|C_j|^2}</span>",
+    "heading": "Building the model"
+   },
+   {
+    "body": "<p>Expand bra and ket in the energy basis. The matrix element ⟨ <i>m|H|n</i>⟩<i>=E<sub>n</sub>δ<sub>mn</sub></i> removes cross terms, leaving the weighted sum. The ratio form is valid for an unnormalized trial vector because numerator and denominator scale equally. A stationary energy eigenstate has zero energy variance. A coherent superposition generally has time-dependent relative phases, but its energy probabilities and mean remain constant when <i>H</i> is time independent.</p>",
+    "heading": "Derivation"
+   },
+   {
+    "body": "<p>Expectation value is an ensemble statistic predicted for many identical preparations. It is not a hidden energy assigned between eigenvalues to each atom. Coherence may be invisible in the energy probability distribution yet visible in measurements of operators not diagonal in the energy basis.</p>",
+    "heading": "What we can measure"
+   },
+   {
+    "body": "<p>Probabilities sum to one; the mean lies between the smallest and largest occupied eigenvalues; multiplying the state by any nonzero constant leaves the ratio unchanged. Computing ⟨ <i>H<sup>2</sup></i>⟩ checks whether the mean represents a sharp value.</p>",
+    "heading": "Independent checks"
+   },
+   {
+    "body": "<p>The formula presumes the measurement is of the Hamiltonian associated with the stated system and time. Degeneracy and continuous spectra require appropriate sums, integrals, and projectors but do not change the logic.</p>",
+    "heading": "Domain of validity"
+   },
+   {
+    "body": "<p>An expectation value need not be an allowed individual outcome. A 50-50 superposition of two energies yields their midpoint as a mean even if no measurement can return the midpoint.</p>",
+    "heading": "Common mistake",
+    "kind": "alert"
+   },
+   {
+    "body": "<p>Energy expectations evaluate prepared superpositions, variational trial states, thermal mixtures, transition experiments, and energy uncertainty.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/3-20T-06-22.webp\" alt=\"Energy Expectation Ensemble · prepare psi · repeat identically · E1 E2 E3 · outcome frequencies · the expectation is a probability-weighted ensemble mean, not generally one allowed outcome\"></button><figcaption>Energy eigenvalue frequencies combine into an ensemble mean and variance, not a new outcome.</figcaption></figure>",
+    "heading": "Applications"
+   }
+  ]
+ },
+ {
+  "id": "3",
+  "title": "The average energy of an atom",
+  "page": 6,
+  "groups": [
+   {
+    "body": "<p>How is the energy expectation written as a spatial integral, and why can it estimate the ground energy before the exact wavefunction is known?</p>"
+   },
+   {
+    "body": "<p>In position representation, the Hamiltonian is the differential operator <i>H=-</i>ℏ<i><sup>2</sup></i> ∇ <i><sup>2</sup>/(2m)+V(</i> <b><i>r</i></b> <i>)</i>. For a normalized amplitude, ⟨ <i>E</i>⟩<i>=∫ψ<sup>*</sup>Hψ d<sup>3</sup>r</i>. For an unnormalized trial function divide by <i>∫|ψ|<sup>2</sup>d<sup>3</sup>r</i>. Integration by parts, with vanishing boundary terms, rewrites the kinetic expectation as a manifestly nonnegative gradient integral.</p><span class=\"fl-display\">\\langle  E\\rangle =\\frac{\\int\\psi ^*[-\\frac{\\hbar ^2}{2m}\\nabla ^2+V]\\psi \\,d^3r}{\\int|\\psi |^2 d^3r},\\quad\\langle  T\\rangle =\\frac{\\hbar ^2}{2m}\\frac{\\int|\\nabla \\psi |^2 d^3r}{\\int|\\psi |^2d^3r}</span>",
+    "heading": "Building the model"
+   },
+   {
+    "body": "<p>Insert position completeness on both sides of <i>H</i> or act directly with the coordinate representation. Boundary terms vanish for suitable bound states or periodic conditions. Expanding any trial state in exact energy eigenstates gives ⟨ <i>H</i>⟩<i>=Σ<sub>n</sub> p<sub>n</sub>E<sub>n</sub>≥ E<sub>0</sub></i>. Therefore minimizing the Rayleigh quotient over a chosen trial family yields an upper bound to the true ground energy. The equality case occurs only when the trial state lies entirely in the ground eigenspace.</p>",
+    "heading": "Derivation"
+   },
+   {
+    "body": "<p>The variational principle turns expectation into a design tool: a trial function balances localization kinetic cost against potential gain. The quality of the bound depends on the flexibility and physical appropriateness of the trial family. A low expectation does not prove every local feature of the trial function is accurate.</p>",
+    "heading": "What we can measure"
+   },
+   {
+    "body": "<p>Normalize or use the quotient, confirm the kinetic term is nonnegative after integration by parts, and verify the result has energy units. Scale the trial function to see whether the energy has a stable minimum. The reported value must not fall below a known exact ground energy.</p>",
+    "heading": "Independent checks"
+   },
+   {
+    "body": "<p>Boundary behavior and differentiability matter. A restricted trial family can give a poor upper bound, and excited states need orthogonality constraints rather than unconstrained minimization.</p>",
+    "heading": "Domain of validity"
+   },
+   {
+    "body": "<p>The variational estimate is an upper bound on the ground energy, not necessarily on an excited energy, and a lower numerical energy is better only when all states obey the same Hamiltonian and domain.</p>",
+    "heading": "Common mistake",
+    "kind": "alert"
+   },
+   {
+    "body": "<p>Spatial energy functionals estimate atomic size, binding, molecular orbitals, confined states, and approximate many-body ground energies.</p>",
+    "heading": "Applications"
+   }
+  ]
+ },
+ {
+  "id": "4",
+  "title": "The position operator",
+  "page": 7,
+  "groups": [
+   {
+    "body": "<p>What rule represents position as an operator, and how do its moments encode a measured spatial distribution?</p>"
+   },
+   {
+    "body": "<p>In coordinate representation, <i>x̂</i> multiplies a wavefunction: <i>(x̂ψ)(x)=xψ(x)</i>. Its generalized eigenkets satisfy <i>x̂|x</i>⟩<i>=x|x</i>⟩ and ⟨ <i>x|x'</i>⟩<i>=δ(x-x')</i>. The kernel is ⟨ <i>x|x̂|x'</i>⟩<i>=xδ(x-x')</i>. Position expectation and higher moments follow from the Born density.</p><span class=\"fl-display\">\\langle  x\\rangle =\\frac{\\int x|\\psi (x)|^2dx}{\\int|\\psi (x)|^2dx},\\quad(\\Delta x)^2=\\langle  x^2\\rangle -\\langle  x\\rangle ^2</span>",
+    "heading": "Building the model"
+   },
+   {
+    "body": "<p>Insert the coordinate identity into ⟨<i>ψ|x̂|ψ</i>⟩; the delta kernel collapses the double integral. Multiplication by <i>x<sup>n</sup></i> similarly represents <i>x̂<sup>n</sup></i>. In three dimensions, each Cartesian component multiplies by its coordinate, and a function <i>f(</i> <b><i>r</i></b> <i>)</i> becomes multiplication by that function. Position operators commute with one another.</p>",
+    "heading": "Derivation"
+   },
+   {
+    "body": "<p>The expectation is the center of an ensemble distribution, not generally the location obtained in one run. The standard deviation measures spread about that center. Translation of the entire packet by <i>a</i> adds <i>a</i> to ⟨ <i>x</i>⟩ but leaves <i>Δ x</i> unchanged.</p>",
+    "heading": "What we can measure"
+   },
+   {
+    "body": "<p>For a normalized state, verify the density integrates to one. Symmetry can make ⟨ <i>x</i>⟩<i>=0</i> even when ⟨ <i>x<sup>2</sup></i>⟩<i>&gt;0</i>. The position kernel has dimensions consistent with the delta function. Multiplication operators commute pointwise.</p>",
+    "heading": "Independent checks"
+   },
+   {
+    "body": "<p>Position eigenkets are idealized and not square-normalizable. Relativistic localization and constrained geometries require additional care, but the nonrelativistic coordinate representation is the chapter's domain.</p>",
+    "heading": "Domain of validity"
+   },
+   {
+    "body": "<p>Zero mean position does not mean the particle is certainly at the origin; it may describe a broad symmetric or even two-peaked distribution.</p>",
+    "heading": "Common mistake",
+    "kind": "alert"
+   },
+   {
+    "body": "<p>Position operators describe centroids, widths, multipole moments, wavepacket motion, spatial correlations, and coordinate-dependent potentials.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/3-20T-09-18.webp\" alt=\"Position Momentum Actions · position action · multiply by x · momentum action · differentiate in x · multiplication and differentiation do not commute because the product rule adds a term\"></button><figcaption>Position multiplies while momentum differentiates, making their operation order observable.</figcaption></figure>",
+    "heading": "Applications"
+   }
+  ]
+ },
+ {
+  "id": "5",
+  "title": "The momentum operator",
+  "page": 9,
+  "groups": [
+   {
+    "body": "<p>Why is momentum represented by a derivative, and what do translation symmetry and boundary terms contribute to that conclusion?</p>"
+   },
+   {
+    "body": "<p>An infinitesimal translation changes a wavefunction by its spatial derivative. With the convention <i>T(a)=e<sup>−iap̂/</sup></i><sup>ℏ</sup>, its coordinate action is <i>(T(a)ψ)(x)=ψ(x-a)</i>. Expanding both sides gives <i>p̂=-i</i>ℏ <i>d/dx</i>. In three dimensions <b><i>p</i></b> <i>̂=-i</i>ℏ ∇, and total momentum is the sum over particles.</p><span class=\"fl-display\">(\\hat p_x\\psi )(x)=-i\\hbar \\frac{d\\psi }{dx},\\quad\\langle  p_x\\rangle =\\frac{\\int\\psi ^*(-i\\hbar \\partial _x)\\psi \\,dx}{\\int|\\psi |^2dx},\\quad[\\hat x,\\hat p_x]=i\\hbar</span>",
+    "heading": "Building the model"
+   },
+   {
+    "body": "<p>Taylor expansion gives <i>ψ(x-a)=ψ(x)-aψ'(x)</i>, while the unitary exponential gives <i>ψ-iap̂ψ/</i>ℏ; comparison yields the derivative rule. Integration by parts shows Hermiticity when boundary terms vanish or match under the domain's boundary conditions. Acting on <i>e<sup>ikx</sup></i> gives eigenvalue ℏ <i>k</i>. Applying <i>xp-px</i> to an arbitrary test function leaves <i>i</i>ℏ<i>ψ</i>, proving the canonical commutator.</p>",
+    "heading": "Derivation"
+   },
+   {
+    "body": "<p>Momentum generates spatial translations. The derivative acts on everything to its right within its defined scope, so operator order matters. A real wavefunction can have zero mean momentum while retaining nonzero momentum spread. Hermiticity depends on both the formula and the domain.</p>",
+    "heading": "What we can measure"
+   },
+   {
+    "body": "<p>Plane waves test the sign convention and units. Integration by parts checks real expectation values. Direct action on a test function verifies the commutator. Translating by <i>a</i> and then by <i>b</i> should equal translation by <i>a+b</i>.</p>",
+    "heading": "Independent checks"
+   },
+   {
+    "body": "<p>Plane waves are generalized eigenstates. On a finite interval, different boundary conditions define different operator domains; a formal derivative alone does not settle self-adjointness.</p>",
+    "heading": "Domain of validity"
+   },
+   {
+    "body": "<p>The symbol <i>-i</i>ℏ<i>∂<sub>x</sub></i> is an instruction to differentiate the state on its right, not an ordinary number that can be commuted freely through <i>x</i>.</p>",
+    "heading": "Common mistake",
+    "kind": "alert"
+   },
+   {
+    "body": "<p>Momentum operators connect wavelength with motion, generate translations, build kinetic energy, define currents, and expose uncertainty through noncommutation.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/3-20T-10-20.webp\" alt=\"Translation Rotation Generators · psi psi · translation: p · rotation: L · momentum and angular momentum generate infinitesimal spatial transformations\"></button><figcaption>Infinitesimal translations and rotations expose momentum and angular-momentum generators.</figcaption></figure>",
+    "heading": "Applications"
+   }
+  ]
+ },
+ {
+  "id": "6",
+  "title": "Angular momentum",
+  "page": 10,
+  "groups": [
+   {
+    "body": "<p>How does the generator of rotations become the orbital angular-momentum operator, and why are its components incompatible?</p>"
+   },
+   {
+    "body": "<p>A small rotation changes spatial coordinates, so its generator is built from position and momentum. Orbital angular momentum is <b><i>L</i></b> <i>=</i> <b><i>r</i></b> <i>×</i> <b><i>p</i></b>. In coordinate representation, <i>L<sub>z</sub>=-i</i>ℏ<i>(x∂<sub>y</sub>-y∂<sub>x</sub>)=-i</i>ℏ<i>∂<sub>φ</sub></i>. The operator concerns orbital motion; intrinsic spin is a separate degree of freedom even though it obeys analogous rotation algebra.</p><span class=\"fl-display\">\\hat{\\mathbf L}=\\hat{\\mathbf r}\\times\\hat{\\mathbf p},\\quad[L_x,L_y]=i\\hbar  L_z,\\quad L^2|l,m\\rangle =l(l+1)\\hbar ^2|l,m\\rangle</span>",
+    "heading": "Building the model"
+   },
+   {
+    "body": "<p>An infinitesimal rotation about z sends <i>x</i> and <i>y</i> into linear combinations whose action on a scalar wavefunction is generated by <i>x∂<sub>y</sub>-y∂<sub>x</sub></i>. Substituting momentum operators yields <i>L<sub>z</sub>=xp<sub>y</sub>-yp<sub>x</sub></i>. Canonical position-momentum commutators produce the cyclic angular algebra. Because <i>L<sup>2</sup></i> commutes with every component while distinct components do not commute, one may specify <i>l</i> and one chosen projection m simultaneously.</p>",
+    "heading": "Derivation"
+   },
+   {
+    "body": "<p>Angular momentum generates rotations rather than representing a classical orbiting bead. Noncommuting components prevent a state from having three sharp Cartesian projections. Rotating the measurement axis changes projection probabilities according to unitary rotation amplitudes.</p>",
+    "heading": "What we can measure"
+   },
+   {
+    "body": "<p>Test <i>L<sub>z</sub></i> on <i>e<sup>imφ</sup></i>, verify the units are angular momentum, and compute one commutator using canonical relations. <i>L<sub>z</sub></i> annihilates a spherically symmetric function. Cyclic permutation of x,y,z must preserve signs.</p>",
+    "heading": "Independent checks"
+   },
+   {
+    "body": "<p>The formula <b><i>r</i></b> <i>×</i> <b><i>p</i></b> is orbital only. Spin requires its own operators, and magnetic fields may couple orbital and spin angular momenta.</p>",
+    "heading": "Domain of validity"
+   },
+   {
+    "body": "<p>A sharp <i>L<sub>z</sub></i> does not mean the angular-momentum vector points classically along z; <i>L<sup>2</sup></i> exceeds <i>L<sub>z</sub><sup>2</sup></i> except at trivial l.</p>",
+    "heading": "Common mistake",
+    "kind": "alert"
+   },
+   {
+    "body": "<p>Rotation generators organize atomic states, selection rules, rotational dynamics, magnetic moments, and transformation between measurement axes.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/3-20T-11-22.webp\" alt=\"Commutator Order · x then p · p then x · subtract · commutator · i h-bar · times state · operator order leaves a measurable quantum remainder\"></button><figcaption>Two operation sequences differ by a commutator, with canonical and angular examples.</figcaption></figure>",
+    "heading": "Applications"
+   }
+  ]
+ },
+ {
+  "id": "7",
+  "title": "The change of averages with time",
+  "page": 12,
+  "groups": [
+   {
+    "body": "<p>How does Schrödinger evolution determine the motion of expectation values, and in what sense does classical mechanics emerge?</p>"
+   },
+   {
+    "body": "<p>For a possibly time-dependent operator <i>A</i>, differentiate ⟨ <i>A</i>⟩<i>=</i>⟨<i>ψ|A|ψ</i>⟩ and use the Schrödinger equation for ket and bra. The result is the Ehrenfest relation. The commutator measures how the observable fails to be conserved by the Hamiltonian, while explicit time dependence supplies a separate contribution.</p><span class=\"fl-display\">\\frac{d\\langle  A\\rangle }{dt}=\\frac i\\hbar \\langle [H,A]\\rangle +\\langle \\frac{\\partial  A}{\\partial t}\\rangle ,\\quad\\frac{d\\langle  x\\rangle }{dt}=\\frac{\\langle  p\\rangle }m,\\quad\\frac{d\\langle  p\\rangle }{dt}=-\\left\\langle \\frac{dV}{dx}\\right\\rangle</span>",
+    "heading": "Building the model"
+   },
+   {
+    "body": "<p>Differentiating gives three terms. Schrödinger evolution turns the ket derivative into <i>-iH|ψ</i>⟩<i>/</i>ℏ and the bra derivative into <i>+i</i>⟨<i>ψ|H/</i>ℏ, yielding <i>(i/</i>ℏ<i>)</i>⟨ <i>HA-AH</i>⟩. For <i>H=p<sup>2</sup>/(2m)+V(x)</i>, canonical commutators give <i>[H,x]=-i</i>ℏ <i>p/m</i> and <i>[H,p]=i</i>ℏ <i>V'(x)</i>. Thus mean position and momentum satisfy equations resembling Hamilton's laws.</p>",
+    "heading": "Derivation"
+   },
+   {
+    "body": "<p>Ehrenfest's theorem governs ensemble centroids, not hidden point trajectories. Generally ⟨ <i>V'(x)</i>⟩<i>≠ V'(</i>⟨ <i>x</i>⟩<i>)</i>, so the means close into Newton's equation only for potentials at most quadratic or sufficiently narrow packets. If <i>[H,A]=0</i> and <i>A</i> has no explicit time dependence, its expectation is conserved.</p>",
+    "heading": "What we can measure"
+   },
+   {
+    "body": "<p>For a free particle, mean momentum is constant and mean position moves uniformly. For a harmonic oscillator, <i>V'=mω<sup>2</sup>x</i> closes exactly. Check the sign using force <i>F=-V'</i>, and keep the explicit partial derivative separate from state evolution.</p>",
+    "heading": "Independent checks"
+   },
+   {
+    "body": "<p>Centroid equations do not specify wavepacket spreading or higher moments. Classical behavior requires more than similar first-moment equations, especially in nonlinear potentials.</p>",
+    "heading": "Domain of validity"
+   },
+   {
+    "body": "<p>Ehrenfest's theorem does not say every quantum particle follows Newton's law at every instant. It supplies laws for expectation values under stated closure conditions.</p>",
+    "heading": "Common mistake",
+    "kind": "alert"
+   },
+   {
+    "body": "<p>The theorem links quantum dynamics to forces, identifies conserved quantities, tracks wavepacket centers, and tests numerical time evolution.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/3-20T-13-29.webp\" alt=\"Ehrenfest Flow · Hamiltonian · expectation · commutator · expectation · time change · expectation · x-dot = p/m; p-dot = force · Ehrenfest equations connect operator dynamics to classical-looking averages without hidden trajectories\"></button><figcaption>Hamiltonian commutators drive expectation values and connect centroids to force laws.</figcaption></figure>",
+    "heading": "Applications"
+   }
+  ]
+ },
+ {
+  "id": "examples",
+  "title": "Worked examples and concept checks",
+  "page": 13,
+  "groups": [
+   {
+    "body": "<p><b>Problem.</b> Given <i>A|1</i>⟩<i>=2|1</i>⟩<i>-i|2</i>⟩ and <i>A|2</i>⟩<i>=3|1</i>⟩, construct <i>A</i>.</p><p><b>Representation.</b> Use output coefficients as matrix columns in the ordered basis.</p><p><b>Solution.</b> The first column is <i>(2,-i)<sup>T</sup></i> and the second is <i>(3,0)<sup>T</sup></i>. Thus the first row is <i>(2,3)</i> and the second row is <i>(-i,0)</i>.</p><p><b>Physical interpretation.</b> Column j is the image of input basis vector j.</p><p><b>Verification.</b> Multiply the matrix by each basis column.</p><p><b>Extension.</b> Compute <i>A</i><sup>†</sup> and decide whether A is Hermitian.</p><p><b>Why this solution is trustworthy.</b> The independent check is: Multiply the matrix by each basis column. For the extension-Compute <i>A</i><sup>†</sup> and decide whether A is Hermitian.-identify the first equation or modeling assumption that changes before recomputing the result.</p>",
+    "heading": "Worked Example 1 - Columns of an operator matrix",
+    "kind": "example"
+   },
+   {
+    "body": "<p><b>Problem.</b> A state has energy probabilities <i>1/4</i> at <i>E<sub>1</sub></i> and <i>3/4</i> at <i>E<sub>2</sub></i>. Find its mean.</p><p><b>Representation.</b> Use the probability-weighted eigenvalue sum.</p><p><b>Solution.</b> ⟨ <i>E</i>⟩<i>=(E<sub>1</sub>+3E<sub>2</sub>)/4</i>. Unless this equals an eigenvalue accidentally, no single measurement returns that mean.</p><p><b>Physical interpretation.</b> Expectations summarize ensembles rather than adding a new allowed outcome.</p><p><b>Verification.</b> The mean lies between <i>E<sub>1</sub></i> and <i>E<sub>2</sub></i>.</p><p><b>Extension.</b> Find the variance.</p><p><b>Why this solution is trustworthy.</b> The independent check is: The mean lies between <i>E<sub>1</sub></i> and <i>E<sub>2</sub></i>. For the extension-Find the variance.-identify the first equation or modeling assumption that changes before recomputing the result.</p>",
+    "heading": "Worked Example 2 - A mean that is not an outcome",
+    "kind": "example"
+   },
+   {
+    "body": "<p><b>Problem.</b> For normalized amplitudes <i>√(3)/2</i> and <i>1/2</i>, calculate <i>(Δ E)<sup>2</sup></i>.</p><p><b>Representation.</b> Compute first and second energy moments.</p><p><b>Solution.</b> ⟨ <i>E</i>⟩<i>=(3E<sub>1</sub>+E<sub>2</sub>)/4</i>, ⟨ <i>E<sup>2</sup></i>⟩<i>=(3E<sub>1</sub><sup>2</sup>+E<sub>2</sub><sup>2</sup>)/4</i>, and <i>(Δ E)<sup>2</sup>=3(E<sub>2</sub>-E<sub>1</sub>)<sup>2</sup>/16</i>.</p><p><b>Physical interpretation.</b> Only an eigenstate has zero energy spread.</p><p><b>Verification.</b> The result is symmetric under relabeling with probabilities relabeled.</p><p><b>Extension.</b> Track the relative phase and show the variance is constant.</p><p><b>Why this solution is trustworthy.</b> The independent check is: The result is symmetric under relabeling with probabilities relabeled. For the extension-Track the relative phase and show the variance is constant.-identify the first equation or modeling assumption that changes before recomputing the result.</p>",
+    "heading": "Worked Example 3 - Energy variance of a two-level state",
+    "kind": "example"
+   },
+   {
+    "body": "<p><b>Problem.</b> Estimate a one-dimensional bound-state energy with <i>ψ ∝ e<sup>−x</sup><sub>2</sub><sup>/(2a</sup><sub>2</sub><sup>)</sup></i>.</p><p><b>Representation.</b> Evaluate kinetic and potential moments as functions of a, then minimize.</p><p><b>Solution.</b> The kinetic term scales as ℏ<i><sup>2</sup>/(ma<sup>2</sup>)</i>; a smooth confining potential supplies its own power of a. Their competition selects an optimal width and an upper bound.</p><p><b>Physical interpretation.</b> Variational calculus converts a wavefunction guess into a controlled energy estimate.</p><p><b>Verification.</b> The energy must rise for extreme localization.</p><p><b>Extension.</b> Apply the method exactly to a harmonic oscillator.</p><p><b>Why this solution is trustworthy.</b> The independent check is: The energy must rise for extreme localization. For the extension-Apply the method exactly to a harmonic oscillator.-identify the first equation or modeling assumption that changes before recomputing the result.</p>",
+    "heading": "Worked Example 4 - A Gaussian variational scale",
+    "kind": "example"
+   },
+   {
+    "body": "<p><b>Problem.</b> A normalized density is even about zero. Determine ⟨ <i>x</i>⟩ and interpret <i>Δ x</i>.</p><p><b>Representation.</b> Use parity of the integrands.</p><p><b>Solution.</b> The integrand <i>x|ψ|<sup>2</sup></i> is odd, so ⟨ <i>x</i>⟩<i>=0</i>. The width is <i>√(</i>⟨ <i>x<sup>2</sup></i>⟩<i>)</i>, generally nonzero.</p><p><b>Physical interpretation.</b> Zero centroid is not perfect localization.</p><p><b>Verification.</b> <i>x<sup>2</sup>|ψ|<sup>2</sup></i> is nonnegative and even.</p><p><b>Extension.</b> Translate the packet by a and recompute both quantities.</p><p><b>Why this solution is trustworthy.</b> The independent check is: <i>x<sup>2</sup>|ψ|<sup>2</sup></i> is nonnegative and even. For the extension-Translate the packet by a and recompute both quantities.-identify the first equation or modeling assumption that changes before recomputing the result.</p>",
+    "heading": "Worked Example 5 - Mean and width of a symmetric packet",
+    "kind": "example"
+   },
+   {
+    "body": "<p><b>Problem.</b> Apply <i>-i</i>ℏ <i>d/dx</i> to <i>e<sup>ikx</sup></i>.</p><p><b>Representation.</b> Differentiate before multiplying constants.</p><p><b>Solution.</b> The derivative is <i>ik e<sup>ikx</sup></i>, so the momentum eigenvalue is ℏ <i>k</i>.</p><p><b>Physical interpretation.</b> Spatial phase gradient encodes momentum.</p><p><b>Verification.</b> The sign agrees with the chosen translation convention.</p><p><b>Extension.</b> Repeat for <i>e<sup>−ikx</sup></i>.</p><p><b>Why this solution is trustworthy.</b> The independent check is: The sign agrees with the chosen translation convention. For the extension-Repeat for <i>e<sup>−ikx</sup></i>.-identify the first equation or modeling assumption that changes before recomputing the result.</p>",
+    "heading": "Worked Example 6 - Momentum of a plane wave",
+    "kind": "example"
+   },
+   {
+    "body": "<p><b>Problem.</b> Evaluate <i>(xp-px)ψ(x)</i>.</p><p><b>Representation.</b> Let the derivative act on every factor to its right.</p><p><b>Solution.</b> <i>xpψ=-i</i>ℏ <i>xψ'</i>, while <i>pxψ=-i</i>ℏ<i>(ψ+xψ')</i>. Their difference is <i>i</i>ℏ<i>ψ</i>.</p><p><b>Physical interpretation.</b> Noncommutation comes from the product rule.</p><p><b>Verification.</b> The answer is independent of the test function.</p><p><b>Extension.</b> Find <i>[x,p<sup>2</sup>]</i>.</p><p><b>Why this solution is trustworthy.</b> The independent check is: The answer is independent of the test function. For the extension-Find <i>[x,p<sup>2</sup>]</i>.-identify the first equation or modeling assumption that changes before recomputing the result.</p>",
+    "heading": "Worked Example 7 - Canonical commutator by direct action",
+    "kind": "example"
+   },
+   {
+    "body": "<p><b>Problem.</b> Show when <i>-i</i>ℏ <i>d/dx</i> has a real expectation.</p><p><b>Representation.</b> Integrate by parts and inspect the boundary term.</p><p><b>Solution.</b> The difference between ⟨<i>φ|pψ</i>⟩ and ⟨ <i>pφ|ψ</i>⟩ is <i>-i</i>ℏ<i>[φ<sup>*</sup>ψ]<sub>boundary</sub></i>. It vanishes for compatible domains.</p><p><b>Physical interpretation.</b> An operator formula and its domain jointly define an observable.</p><p><b>Verification.</b> Periodic boundary values cancel at the endpoints.</p><p><b>Extension.</b> Compare with hard-wall boundary conditions.</p><p><b>Why this solution is trustworthy.</b> The independent check is: Periodic boundary values cancel at the endpoints. For the extension-Compare with hard-wall boundary conditions.-identify the first equation or modeling assumption that changes before recomputing the result.</p>",
+    "heading": "Worked Example 8 - Hermiticity needs boundaries",
+    "kind": "example"
+   },
+   {
+    "body": "<p><b>Problem.</b> Apply <i>L<sub>z</sub>=-i</i>ℏ<i>∂<sub>φ</sub></i> to <i>e<sup>imφ</sup></i>.</p><p><b>Representation.</b> Differentiate the angular phase.</p><p><b>Solution.</b> The result is <i>m</i>ℏ <i>e<sup>imφ</sup></i>, so the phase factor is an <i>L<sub>z</sub></i> eigenfunction.</p><p><b>Physical interpretation.</b> Angular phase winding determines projection.</p><p><b>Verification.</b> Single-valuedness requires integer m for orbital motion.</p><p><b>Extension.</b> Explain why spin projections evade this spatial single-valued argument.</p><p><b>Why this solution is trustworthy.</b> The independent check is: Single-valuedness requires integer m for orbital motion. For the extension-Explain why spin projections evade this spatial single-valued argument.-identify the first equation or modeling assumption that changes before recomputing the result.</p>",
+    "heading": "Worked Example 9 - Rotation generator about z",
+    "kind": "example"
+   },
+   {
+    "body": "<p><b>Problem.</b> Use <i>V=mω<sup>2</sup>x<sup>2</sup>/2</i> to derive the centroid equation.</p><p><b>Representation.</b> Combine the two first-moment equations.</p><p><b>Solution.</b> <i>d</i>⟨ <i>x</i>⟩<i>/dt=</i>⟨ <i>p</i>⟩<i>/m</i> and <i>d</i>⟨ <i>p</i>⟩<i>/dt=-mω<sup>2</sup></i>⟨ <i>x</i>⟩, hence <i>d<sup>2</sup></i>⟨ <i>x</i>⟩<i>/dt<sup>2</sup>=-ω<sup>2</sup></i>⟨ <i>x</i>⟩.</p><p><b>Physical interpretation.</b> Quadratic forces make the centroid obey the classical oscillator equation exactly.</p><p><b>Verification.</b> The dimensions and force sign are correct.</p><p><b>Extension.</b> Contrast with a quartic potential.</p><p><b>Why this solution is trustworthy.</b> The independent check is: The dimensions and force sign are correct. For the extension-Contrast with a quartic potential.-identify the first equation or modeling assumption that changes before recomputing the result.</p>",
+    "heading": "Worked Example 10 - Ehrenfest motion in a harmonic potential",
+    "kind": "example"
+   },
+   {
+    "body": "<p><b>Problem.</b> If <i>[H,A]=0</i> and <i>A</i> has no explicit time dependence, find <i>d</i>⟨ <i>A</i>⟩<i>/dt</i>.</p><p><b>Representation.</b> Apply the full Ehrenfest formula.</p><p><b>Solution.</b> Both the commutator and explicit derivative terms vanish, so the expectation is constant for every evolving state.</p><p><b>Physical interpretation.</b> Commuting symmetries generate conservation laws.</p><p><b>Verification.</b> The statement applies to superpositions as well as eigenstates.</p><p><b>Extension.</b> Ask whether zero derivative of one state's expectation proves an operator commutes with H.</p><p><b>Why this solution is trustworthy.</b> The independent check is: The statement applies to superpositions as well as eigenstates. For the extension-Ask whether zero derivative of one state's expectation proves an operator commutes with H.-identify the first equation or modeling assumption that changes before recomputing the result.</p>",
+    "heading": "Worked Example 11 - A conserved expectation",
+    "kind": "example"
+   },
+   {
+    "body": "<p><b>Question.</b> Operator or matrix?</p>",
+    "heading": "Concept Check 1",
+    "kind": "check",
+    "answer": "<p><b>Answer.</b> The operator is the basis-independent linear map; a matrix is its representation after basis vectors are chosen.</p>"
+   },
+   {
+    "body": "<p><b>Question.</b> Expectation or outcome?</p>",
+    "heading": "Concept Check 2",
+    "kind": "check",
+    "answer": "<p><b>Answer.</b> An expectation is an ensemble mean and need not belong to the observable's spectrum.</p>"
+   },
+   {
+    "body": "<p><b>Question.</b> Why is the variational result an upper bound?</p>",
+    "heading": "Concept Check 3",
+    "kind": "check",
+    "answer": "<p><b>Answer.</b> An energy average is a nonnegative weighted sum of exact eigenvalues and cannot fall below the ground value.</p>"
+   },
+   {
+    "body": "<p><b>Question.</b> Why does momentum differentiate?</p>",
+    "heading": "Concept Check 4",
+    "kind": "check",
+    "answer": "<p><b>Answer.</b> Momentum is the generator of spatial translations, whose infinitesimal action is a derivative.</p>"
+   },
+   {
+    "body": "<p><b>Question.</b> Why does operator order matter?</p>",
+    "heading": "Concept Check 5",
+    "kind": "check",
+    "answer": "<p><b>Answer.</b> Derivatives and noncommuting generators act differently when their sequence is reversed.</p>"
+   },
+   {
+    "body": "<p><b>Question.</b> When is an expectation conserved?</p>",
+    "heading": "Concept Check 6",
+    "kind": "check",
+    "answer": "<p><b>Answer.</b> It is conserved when the operator has no explicit time dependence and commutes with the Hamiltonian.</p>"
+   },
+   {
+    "body": "<p><b>Question.</b> Does Ehrenfest give a trajectory?</p>",
+    "heading": "Concept Check 7",
+    "kind": "check",
+    "answer": "<p><b>Answer.</b> No; it governs ensemble moments and omits spread and higher correlations.</p>"
+   }
+  ]
+ },
+ {
+  "id": "review",
+  "title": "Review and reference",
+  "page": 24,
+  "groups": [
+   {
+    "body": "<p>An operator is not tied to one matrix. Hermitian operators describe observables, while unitary operators describe reversible transformations. An expectation is not necessarily an outcome. The variational quotient requires a valid domain and bounds the ground energy from above. Position multiplication and momentum differentiation cannot be reordered freely. A derivative acts on its full operand, and Hermiticity depends on boundary conditions. Orbital angular momentum is distinct from spin. A vanishing commutator is a conservation statement only when explicit time dependence is also absent. Ehrenfest equations govern ensemble averages, not hidden Newtonian trajectories.</p>",
+    "heading": "Common mistake",
+    "kind": "alert"
+   },
+   {
+    "body": "<p>A linear operator maps kets and acquires matrices or kernels only in chosen bases. Hermitian operators have the structure required of observables. Expanding in energy eigenstates gives ⟨ <i>H</i>⟩<i>=Σ p<sub>n</sub>E<sub>n</sub></i>, while coordinate representation gives a spatial energy functional and the variational upper bound. Position multiplies; momentum differentiates because it generates translations, producing <i>[x,p]=i</i>ℏ. Orbital angular momentum generates rotations and satisfies noncommuting component algebra. Differentiating an expectation under Schrödinger evolution yields <i>d</i>⟨ <i>A</i>⟩<i>/dt=(i/</i>ℏ<i>)</i>⟨<i>[H,A]</i>⟩<i>+</i>⟨<i>∂ A/∂ t</i>⟩. Position and momentum means then resemble classical mechanics, with exact closure only under appropriate potentials or narrow-state approximations.</p>",
+    "heading": "Chapter summary",
+    "major": true
+   },
+   {
+    "heading": "Formula sheet",
+    "kind": "part",
+    "body": ""
+   },
+   {
+    "body": "<span class=\"fl-display\">\\phi _i=\\sum_j A_{ij}\\psi _j,\\quad A_{ij}=\\langle  i|A|j\\rangle ,\\quad(A^\\dagger )_{ij}=A_{ji}^*</span>",
+    "heading": "20-1 Operations and operators"
+   },
+   {
+    "body": "<span class=\"fl-display\">\\langle  H\\rangle =\\frac{\\langle \\psi |H|\\psi \\rangle }{\\langle \\psi |\\psi \\rangle }=\\sum_n p_n E_n,\\quad p_n=\\frac{|C_n|^2}{\\sum_j|C_j|^2}</span>",
+    "heading": "20-2 Average energies"
+   },
+   {
+    "body": "<span class=\"fl-display\">\\langle  E\\rangle =\\frac{\\int\\psi ^*[-\\frac{\\hbar ^2}{2m}\\nabla ^2+V]\\psi \\,d^3r}{\\int|\\psi |^2 d^3r},\\quad\\langle  T\\rangle =\\frac{\\hbar ^2}{2m}\\frac{\\int|\\nabla \\psi |^2 d^3r}{\\int|\\psi |^2d^3r}</span>",
+    "heading": "20-3 The average energy of an atom"
+   },
+   {
+    "body": "<span class=\"fl-display\">\\langle  x\\rangle =\\frac{\\int x|\\psi (x)|^2dx}{\\int|\\psi (x)|^2dx},\\quad(\\Delta x)^2=\\langle  x^2\\rangle -\\langle  x\\rangle ^2</span>",
+    "heading": "20-4 The position operator"
+   },
+   {
+    "body": "<span class=\"fl-display\">(\\hat p_x\\psi )(x)=-i\\hbar \\frac{d\\psi }{dx},\\quad\\langle  p_x\\rangle =\\frac{\\int\\psi ^*(-i\\hbar \\partial _x)\\psi \\,dx}{\\int|\\psi |^2dx},\\quad[\\hat x,\\hat p_x]=i\\hbar</span>",
+    "heading": "20-5 The momentum operator"
+   },
+   {
+    "body": "<span class=\"fl-display\">\\hat{\\mathbf L}=\\hat{\\mathbf r}\\times\\hat{\\mathbf p},\\quad[L_x,L_y]=i\\hbar  L_z,\\quad L^2|l,m\\rangle =l(l+1)\\hbar ^2|l,m\\rangle</span>",
+    "heading": "20-6 Angular momentum"
+   },
+   {
+    "body": "<span class=\"fl-display\">\\frac{d\\langle  A\\rangle }{dt}=\\frac i\\hbar \\langle [H,A]\\rangle +\\langle \\frac{\\partial  A}{\\partial t}\\rangle ,\\quad\\frac{d\\langle  x\\rangle }{dt}=\\frac{\\langle  p\\rangle }m,\\quad\\frac{d\\langle  p\\rangle }{dt}=-\\left\\langle \\frac{dV}{dx}\\right\\rangle</span>",
+    "heading": "20-7 The change of averages with time"
+   },
+   {
+    "body": "<ul><li><b>Linear operator.</b> Map preserving superposition.</li><li><b>Representation.</b> Components of an abstract object in a chosen basis.</li><li><b>Matrix element.</b> Amplitude ⟨ <i>i|A|j</i>⟩ connecting basis states.</li><li><b>Adjoint.</b> Bra-ket reversed, complex-conjugated operator.</li><li><b>Hermitian operator.</b> Operator equal to its adjoint on the stated domain.</li><li><b>Expectation value.</b> Ensemble mean predicted for repeated preparations.</li><li><b>Variance.</b> Mean squared deviation from an expectation.</li><li><b>Rayleigh quotient.</b> Normalized quadratic form for an operator.</li><li><b>Variational principle.</b> Ground-energy upper bound from trial states.</li><li><b>Position operator.</b> Coordinate multiplication in position representation.</li><li><b>Momentum operator.</b> Translation generator <i>-i</i>ℏ ∇.</li><li><b>Commutator.</b> Ordered difference <i>AB-BA</i>.</li><li><b>Generator.</b> Operator producing an infinitesimal continuous transformation.</li><li><b>Orbital angular momentum.</b> Rotation generator <b><i>r</i></b> <i>×</i> <b><i>p</i></b>.</li><li><b>Operator domain.</b> States on which an operator and boundary conditions are defined.</li><li><b>Ehrenfest theorem.</b> Equation governing time derivatives of expectations.</li><li><b>Conserved observable.</b> Time-independent operator commuting with the Hamiltonian.</li><li><b>Centroid.</b> Expectation of position or momentum.</li><li><b>Kernel.</b> Continuous-basis matrix element.</li><li><b>Completeness.</b> Resolution of identity by a full basis.</li></ul>",
+    "heading": "Glossary",
+    "major": true
+   }
+  ]
+ }
+]);

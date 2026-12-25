@@ -1,0 +1,502 @@
+Feynman.add('1-34', 'lessons', [
+ {
+  "id": "1",
+  "title": "Moving sources",
+  "page": 5,
+  "groups": [
+   {
+    "body": "<p>A distant observer does not see where a charge is \"now\" in the observer's coordinate time. Information arriving at the detector left the charge earlier. In the far zone, the radiation field can be represented in the lecture's geometric form as proportional to the second derivative of the unit vector pointing toward the charge's retarded apparent position:</p><span class=\"fl-display\">\\mathbf E_{\\mathrm{rad}}=-\\frac q{4\\pi\\epsilon _0c^2}\\frac{d^2\\mathbf e_{R'}}{dt^2}</span><p>The associated magnetic field is transverse:</p><span class=\"fl-display\">\\mathbf B_{\\mathrm{rad}}=-\\frac{\\mathbf e_{R'}\\times\\mathbf E_{\\mathrm{rad}}}c</span><p>The far observer is at a nearly fixed large distance <i>R<sub>0</sub></i>, so variations of <i>1/R</i> can be neglected compared with changes in the retarded direction. Since the transverse components of the unit vector are approximately <i>x'/R<sub>0</sub></i> and <i>y'/R<sub>0</sub></i>, differentiating the unit vector supplies the one factor of <i>1/R<sub>0</sub></i>. Choose <i>z</i> along the line of sight and <i>x,y</i> transverse. To leading far-zone order,</p><span class=\"fl-display\">E_x=-\\frac q{4\\pi\\epsilon _0c^2R_0}\\frac{d^2x'}{dt^2},\\quad  E_y=-\\frac q{4\\pi\\epsilon _0c^2R_0}\\frac{d^2y'}{dt^2}</span><p>Primes here label apparent transverse coordinates as functions of detector time; they do not yet mean an inertial reference frame.</p>",
+    "heading": "Radiation depends on retarded apparent direction",
+    "major": true
+   },
+   {
+    "body": "<p>Let <i>τ</i> be the emission time along the charge's trajectory. With the chapter's sign convention for <i>z</i>, observation time satisfies</p><span class=\"fl-display\">t=\\tau +\\frac{R_0}c+\\frac{z(\\tau )}c</span><p>The constant <i>R<sub>0</sub>/c</i> delays everything equally and can be removed by shifting the origin of observation time. The important relation is then</p><span class=\"fl-display\">t=\\tau +\\frac{z(\\tau )}c,\\quad  x'(t)=x(\\tau ),\\quad  y'(t)=y(\\tau )</span><p>Differentiate the time relation:</p><span class=\"fl-display\">\\frac{dt}{d\\tau }=1+\\frac{v_z}c</span><p>If the coordinate is chosen so motion toward the observer has <i>v<sub>z</sub>&lt;0</i>, then <i>dt/dτ&lt;1</i>: a long interval of source motion arrives in a shorter detector interval. This is arrival-time compression. Motion away gives expansion. The sign is geometry dependent, so it is safer to derive <i>dt/dτ</i> than to memorize a plus or minus.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/1-34T-06-17.webp\" alt=\"Source motion compresses wavefronts ahead and spreads them behind · compressed ahead · spread behind · source velocity\"></button><figcaption>Successive emissions from a moving charge have unequal path lengths, compressing wavefront arrivals ahead of the motion.</figcaption></figure><p>The derivatives in the radiation field are with respect to detector time, not source time. The chain rule gives</p><span class=\"fl-display\">\\frac d{dt}=\\frac1{dt/d\\tau }\\frac d{d\\tau }</span><p>When <i>dt/dτ</i> is small, one time derivative is amplified; a second derivative can be amplified even more. This is the mathematical seed of relativistic beaming and sharp pulses.</p>",
+    "heading": "The retarded-time map",
+    "major": true
+   },
+   {
+    "body": "<p><b>Problem.</b> During a laboratory interval <i>Δτ=10.0 ns</i>, a prescribed source pattern moves directly toward a distant detector at <i>v=0.80c</i>. Ignore any internal clock effect and find the arrival interval caused solely by changing path length.</p><p><b>Calculation.</b> The source advances <i>vΔτ</i>, reducing the next signal's travel time by <i>vΔτ/c</i>. Therefore</p><span class=\"fl-display\">\\Delta t_{\\mathrm{arrival}}=\\Delta\\tau \\left(1-\\frac vc\\right)=(10.0\\ \\mathrm{ns})(0.20)=2.00\\ \\mathrm{ns}</span><p><b>Interpretation.</b> Five source events per laboratory time interval arrive packed into one fifth the interval. This is a geometrical propagation effect, not yet the relativistic slowing of an internal oscillator.</p><p><b>Reasonableness check.</b> At <i>v=0</i>, the factor becomes one. As <i>v→ c</i> toward the observer, the idealized interval tends toward zero.</p>",
+    "heading": "Worked Example 1 - Arrival compression without time dilation",
+    "kind": "example"
+   },
+   {
+    "body": "<p>Why can uniform motion along the line of sight matter even though the far radiation field is transverse?</p>",
+    "heading": "Concept Check 1",
+    "kind": "check",
+    "answer": "<p><b>Resolution.</b> Longitudinal position changes the retarded-time map. It changes how rapidly transverse apparent motion is traversed as a function of detector time, amplifying or stretching the derivatives that determine the transverse radiation.</p>"
+   },
+   {
+    "body": "<p>The detector must be much farther away than the source trajectory's scale, permitting nearly constant <i>R<sub>0</sub></i> and a fixed observation direction. The formula isolates radiation terms that fall as <i>1/R<sub>0</sub></i>; near-field terms fall faster and can matter close to the charge. The source is a point charge in classical electrodynamics. Quantum recoil, discrete photons, and radiation reaction are not part of the construction. None of these limitations diminishes the central retarded-time insight.</p>",
+    "heading": "Assumptions in the geometric far-field description",
+    "major": true
+   }
+  ]
+ },
+ {
+  "id": "2",
+  "title": "Finding the \"apparent\" motion",
+  "page": 7,
+  "groups": [
+   {
+    "body": "<p>After dropping the constant delay, the relation</p><span class=\"fl-display\">ct=c\\tau +z(\\tau )</span><p>has a simple geometric interpretation. Take the charge's true trajectory and add a displacement <i>cτ</i> along the line-of-sight coordinate. This \"opens out\" the curve. The transverse coordinates of the resulting curve, read against <i>ct</i>, are <i>x'(t)</i> and <i>y'(t)</i>. Its curvature with respect to detector time determines the far electric field.</p><p>The construction is not an additional physical motion and does not describe a material curve moving through space. It is a graphing transformation that incorporates retarded time. Calling it apparent motion is helpful if one remembers this qualification.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/1-34T-08-15.webp\" alt=\"Light-travel delay can magnify apparent transverse motion · actual displacement · unequal light-travel times · observer\"></button><figcaption>Adding the light-speed translation opens the true trajectory into an apparent curve whose curvature sets the radiation pulse.</figcaption></figure>",
+    "heading": "Opening the trajectory with a light-speed translation",
+    "major": true
+   },
+   {
+    "body": "<p>For slow circular motion, the opened curve is gently wavy, and a distant observer sees a nearly sinusoidal field. When <i>v</i> approaches <i>c</i>, the opened curve develops narrow, almost cusped regions. The charge cannot reach <i>c</i>, so the cusp remains rounded. Nevertheless, the apparent transverse coordinate changes direction extremely rapidly near the moment when velocity points toward the observer. Its second derivative becomes large, producing a short radiation pulse.</p><p>Only a small arc of the orbit contributes strongly to a particular observer. While the velocity points within roughly <i>1/γ</i> of the line of sight, arrival times are compressed and radiation is beamed toward the observer. On the opposite side of the orbit, the charge moves away and its apparent curve changes slowly; the observer receives much weaker radiation.</p><p>Here</p><span class=\"fl-display\">\\beta =\\frac vc,\\quad \\gamma =\\frac1{\\sqrt{1-\\beta ^2}}</span><p>For <i>γ&gt;&gt;1</i>, useful approximations are</p><span class=\"fl-display\">1-\\beta \\simeq\\frac1{2\\gamma ^2},\\quad \\theta _{\\mathrm{beam}}\\sim\\frac1{\\gamma }</span><p>The first relation shows how severe forward arrival compression becomes. The second gives the angular scale of the beam, not a hard-edged cone.</p>",
+    "heading": "Circular motion becomes a curtate-cycloid-like curve",
+    "major": true
+   },
+   {
+    "body": "<p><b>Problem.</b> An electron has <i>γ=100</i>. Estimate <i>1-β</i> and the characteristic beaming angle.</p><p><b>Calculation.</b></p><span class=\"fl-display\">1-\\beta \\simeq\\frac1{2\\gamma ^2}=\\frac1{2(100)^2}=5.0\\times10^{-5}</span><span class=\"fl-display\">\\theta _{\\mathrm{beam}}\\sim\\frac1{100}=0.010\\ \\mathrm{rad}=0.57^\\circ</span><p><b>Interpretation.</b> Radiation aimed toward an observer arrives on a time scale tens of thousands of times shorter than an uncompressed laboratory interval, while most power is concentrated within about half a degree.</p><p><b>Reasonableness check.</b> Both quantities shrink as <i>γ</i> grows; neither approximation is appropriate for <i>γ</i> near one.</p>",
+    "heading": "Worked Example 2 - Relativistic compression factors",
+    "kind": "example"
+   },
+   {
+    "body": "<p>Does the sharp apparent cusp mean the electron moves faster than <i>c</i>?</p>",
+    "heading": "Concept Check 2",
+    "kind": "check",
+    "answer": "<p><b>Resolution.</b> No. The apparent curve is a retarded-time construction, not the physical trajectory. The physical electron remains subluminal. The sharpness arises because emission events occur at different positions and their signals have changing travel times.</p>"
+   }
+  ]
+ },
+ {
+  "id": "3",
+  "title": "Synchrotron radiation",
+  "page": 9,
+  "groups": [
+   {
+    "body": "<p>A charge in a uniform magnetic field experiences</p><span class=\"fl-display\">\\mathbf F=q\\mathbf v\\times\\mathbf B</span><p>If velocity is perpendicular to <b><i>B</i></b>, the force is perpendicular to motion. It changes momentum direction without doing work, because <b><i>F</i></b><i>·</i><b><i>v</i></b><i>=0</i>. For circular motion of radius <i>R</i>, a small change in momentum direction <i>dθ</i> satisfies</p><span class=\"fl-display\">\\frac{dp_\\perp}{dt}=\\frac{p\\,d\\theta }{dt}=|q|vB</span><p>Since <i>v=R dθ/dt</i>,</p><span class=\"fl-display\">p=|q|BR</span><p>The orbital angular frequency is</p><span class=\"fl-display\">\\omega _{\\mathrm{orb}}=\\frac vR=\\frac{|q|vB}p</span><p>Relativistically <i>p=γ mv</i>, so</p><span class=\"fl-display\">\\omega _{\\mathrm{orb}}=\\frac{|q|B}{\\gamma  m}</span><p>Increasing energy at fixed field increases radius and slows the orbital angular frequency relative to the nonrelativistic cyclotron value.</p>",
+    "heading": "Circular motion in a magnetic field",
+    "major": true
+   },
+   {
+    "body": "<p><b>Problem.</b> An ultrarelativistic electron follows a circle in a <i>1.00 T</i> field with radius <i>3.34 m</i>. Find <i>pc</i> in electron-volts and estimate total energy.</p><p><b>Calculation.</b></p><span class=\"fl-display\">pc=|q|BRc=(1.602\\times10^{-19}\\ \\mathrm C)(1.00\\ \\mathrm T)\\allowbreak(3.34\\ \\mathrm m)(2.998\\times10^8\\ \\mathrm{m\\,s^{-1}})=1.60\\times10^{-10}\\ \\mathrm J</span><p>Dividing by <i>1.602×10<sup>−19</sup> J eV<sup>−1</sup></i>,</p><span class=\"fl-display\">pc=1.00\\times10^9\\ \\mathrm{eV}=1.00\\ \\mathrm{GeV}</span><p>The electron rest energy is <i>0.511 MeV</i>, negligible on this scale, so</p><span class=\"fl-display\">E=\\sqrt{p^2c^2+m^2c^4}\\simeq1.00\\ \\mathrm{GeV}</span><p><b>Interpretation.</b> The product <i>BR</i> measures accelerator momentum, often called magnetic rigidity.</p><p><b>Reasonableness check.</b> The convenient relation <i>p[GeV/c]~eq0.2998 |q/e|B[T]R[m]</i> gives <i>1.00 GeV/c</i>.</p>",
+    "heading": "Worked Example 3 - Momentum from magnetic rigidity",
+    "kind": "example"
+   },
+   {
+    "body": "<p>A nonrelativistic charge completing a circle produces a field dominated by its orbital frequency. A highly relativistic charge sends a narrow pulse to an observer once per orbit. A periodic train of narrow pulses requires many Fourier harmonics. The shorter each pulse, the higher the significant frequencies.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/1-34T-11-16.webp\" alt=\"Relativistic circular motion beams radiation near the forward tangent · narrow cone about tangent · curved relativistic path\"></button><figcaption>A relativistic charge on a curved orbit sweeps a narrow radiation cone past an observer, producing a short pulse.</figcaption></figure><p>A modern characteristic angular-frequency estimate for perpendicular circular motion is</p><span class=\"fl-display\">\\omega _c=\\frac32\\frac{c\\gamma ^3}R</span><p>This result contains the <i>γ<sup>3</sup></i> scaling that refines a naive \"differentiate the cusp twice\" estimate. It is a characteristic spectral scale, not a single monochromatic frequency. Synchrotron radiation has a broad continuum and an angular, spectral, and polarization distribution.</p><p>The radiation is linearly polarized in the orbit plane geometry described by the lecture, with electric field associated with transverse apparent acceleration. For helical motion, projection and pitch-angle distributions shape the observed polarization. Magnetic force alone does no work, but the accelerating charge radiates; an accelerator's electric system must replenish the energy lost.</p>",
+    "heading": "Pulse beaming and a broad spectrum",
+    "major": true
+   },
+   {
+    "body": "<p><b>Problem.</b> Find <i>γ</i> and the beaming angle for an electron with total energy <i>1.00 GeV</i>.</p><p><b>Calculation.</b></p><span class=\"fl-display\">\\gamma =\\frac E{mc^2}=\\frac{1000\\ \\mathrm{MeV}}{0.511\\ \\mathrm{MeV}}=1.96\\times10^3</span><span class=\"fl-display\">\\theta _{\\mathrm{beam}}\\sim\\frac1{\\gamma }=5.11\\times10^{-4}\\ \\mathrm{rad}=0.0293^\\circ</span><p><b>Interpretation.</b> An observer sees radiation only while the electron velocity points within roughly half a milliradian of the line of sight.</p><p><b>Reasonableness check.</b> A much more energetic electron must beam more narrowly; the inverse-<i>γ</i> dependence does so.</p>",
+    "heading": "Worked Example 4 - Beaming by a one-GeV electron",
+    "kind": "example"
+   },
+   {
+    "body": "<p><b>Problem.</b> Use <i>R=3.34 m</i> and <i>γ=1.96×10<sup>3</sup></i>. Estimate <i>ω<sub>c</sub></i> and the corresponding vacuum wavelength <i>2π c/ω<sub>c</sub></i>.</p><p><b>Calculation.</b></p><span class=\"fl-display\">\\omega _c=\\frac32\\frac{(2.998\\times10^8)(1.957\\times10^3)^3}{3.34}\\simeq1.01\\times10^{18}\\ \\mathrm{rad\\,s^{-1}}</span><p>Then</p><span class=\"fl-display\">\\lambda _c=\\frac{2\\pi c}{\\omega _c}=\\frac{2\\pi(2.998\\times10^8)}{1.01\\times10^{18}}=1.87\\times10^{-9}\\ \\mathrm m</span><p><b>Interpretation.</b> The orbital circumference is metres, yet relativistic time compression produces nanometre-scale x rays.</p><p><b>Reasonableness check.</b> The <i>γ<sup>3</sup></i> factor is about <i>7.5×10<sup>9</sup></i>, explaining the enormous separation between orbit and radiation time scales.</p>",
+    "heading": "Worked Example 5 - Characteristic synchrotron wavelength",
+    "kind": "example"
+   },
+   {
+    "body": "<p>A sharp pulse is not colorless. Fourier analysis says that a short time feature contains a wide frequency range. A diffraction grating redirects different frequency components into different angles. The lecture's time-domain picture imagines the pulse driving successive grating elements; their delayed secondary pulses add into oscillatory trains in particular directions. A smoother, slowly varying incident pulse produces far less high-frequency structure because delayed replicas differ only slightly.</p>",
+    "heading": "A grating analyzes a pulse",
+    "major": true
+   },
+   {
+    "body": "<p>How can radiation emitted once per orbit contain x-ray frequencies far above the orbit frequency?</p>",
+    "heading": "Concept Check 3",
+    "kind": "check",
+    "answer": "<p><b>Resolution.</b> Once-per-orbit periodicity sets the spacing of Fourier harmonics, not the highest harmonic. A very narrow pulse within each period requires a broad harmonic spectrum extending to high frequencies.</p>"
+   }
+  ]
+ },
+ {
+  "id": "4",
+  "title": "Cosmic synchrotron radiation",
+  "page": 13,
+  "groups": [
+   {
+    "body": "<p>The Crab Nebula offers the lecture's astrophysical example. Some filaments show atomic emission lines: discrete frequencies associated with transitions in gas. The central diffuse region has a broad continuum and significant linear polarization. A continuous spectrum that is polarized and emitted by a transparent region points toward relativistic electrons spiraling in magnetic fields rather than ordinary thermal line emission alone.</p><p>The observed electric-vector orientation is related to the magnetic field projected on the sky. In the simple optically thin synchrotron picture, the electric polarization tends to be perpendicular to the projected magnetic-field direction. Spatially resolved images through different polarizer angles can therefore map ordered field structure. Real inference must consider line-of-sight integration, Faraday rotation, tangled fields, optical depth, and instrument response.</p><p>The electrons may also have velocity along <b><i>B</i></b>, creating helical trajectories. The magnetic force has no component parallel to the field. Radiation comes from the transverse curvature, while the parallel motion transports the radiating particle through the region.</p>",
+    "heading": "A continuum with polarization",
+    "major": true
+   },
+   {
+    "body": "<p><b>Problem.</b> In an optically thin region at a wavelength where Faraday rotation is negligible, the measured synchrotron electric vector is oriented east-west. What simple projected magnetic-field direction is inferred, and what caveat should accompany it?</p><p><b>Solution.</b> The simple synchrotron relation places the projected magnetic field north-south, perpendicular to the electric vector. The inference is local only if one emitting region dominates. Multiple field orientations along the line of sight can depolarize or rotate the net signal, and propagation effects can change the observed angle.</p><p><b>Reasonableness check.</b> Rotating a linear analyzer by <i>90°</i> should interchange bright and dim regions for a strongly ordered polarization field.</p>",
+    "heading": "Worked Example 6 - Polarization as a field diagnostic",
+    "kind": "example"
+   },
+   {
+    "body": "<p>Relativistic electrons lose energy by radiating, so a persistent nebular source needs continuing particle injection or acceleration. The lecture correctly identifies the longevity problem as physically important. Modern pulsar-wind models attribute much of the Crab's high-energy particle supply to the central neutron star and its wind, while the detailed conversion of electromagnetic energy into the observed particle distribution remains an active plasma-physics problem.</p><p>The continuum's shape encodes the electron energy distribution and magnetic field, but the inference is not one-to-one without assumptions. Synchrotron cooling steepens energetic-particle spectra; self-absorption can turn over low frequencies; inverse-Compton losses can compete. The chapter's central evidential chain remains robust: continuum plus polarization plus morphology is strong evidence for relativistic charges and organized magnetic fields.</p>",
+    "heading": "Energy supply and modern context",
+    "major": true
+   },
+   {
+    "body": "<p>Why does a continuous spectrum alone not prove synchrotron radiation?</p>",
+    "heading": "Concept Check 4",
+    "kind": "check",
+    "answer": "<p><b>Resolution.</b> Thermal matter, scattering by dust, and other mechanisms can also produce continua. Polarization, spectral shape, transparency, variability, and morphology provide the combined evidence needed to distinguish mechanisms.</p>"
+   }
+  ]
+ },
+ {
+  "id": "5",
+  "title": "Bremsstrahlung",
+  "page": 14,
+  "groups": [
+   {
+    "body": "<p>The German word <b>bremsstrahlung</b> means braking radiation. The name includes radiation from acceleration in the broader vector sense: a charge can radiate when its velocity changes direction even if its speed changes little. A fast electron passing near a nucleus feels a strong Coulomb force and its trajectory bends. In the electron's apparent-motion curve, that small physical kink can become a short, high-curvature feature when the electron moves nearly toward the observer. The radiated field is correspondingly brief and strong.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/1-34T-14-13.webp\" alt=\"Acceleration makes a pulse whose observed frequency depends on motion · deflection launches a pulse forward Doppler compression\"></button><figcaption>A relativistic electron deflected near a nucleus emits a forward pulse; compressed arrival times raise observed frequencies.</figcaption></figure><p>The radiation is concentrated mainly within an angular scale of order <i>1/γ</i> around the instantaneous electron velocity. This is not because radiation exists only forward in the electron's rest frame. Lorentz transformation of angles and arrival times concentrates radiation into the laboratory forward cone. A target therefore produces a beam roughly aligned with the incident high-energy electrons.</p>",
+    "heading": "Radiation from a rapid deflection",
+    "major": true
+   },
+   {
+    "body": "<p>A brief, nonperiodic acceleration produces a continuum of frequencies rather than discrete orbital harmonics. In the quantum description, an electron can emit photons with a range of energies up to a kinematic endpoint no greater than the incident kinetic energy, aside from small nuclear recoil and other target processes:</p><span class=\"fl-display\">E_{\\gamma ,\\max}\\lesssim K_e</span><p>The nuclear electric field provides the large acceleration. A heavy nucleus is useful because its strong Coulomb field increases production probability and its large mass accepts momentum with relatively little recoil energy. High-atomic-number materials such as tungsten are therefore common x-ray and high-energy photon targets. Actual yield, angular distribution, energy loss, multiple scattering, heating, and shielding require quantum electrodynamics and transport calculations; the apparent-motion construction supplies the classical reason for forward pulsing.</p><p>Bremsstrahlung differs from synchrotron radiation in geometry. Synchrotron radiation comes from sustained curvature in a magnetic field and can form a periodic pulse train. Bremsstrahlung comes from discrete deflections in matter and is generally nonperiodic. Both are caused by accelerated charges and both are forward-beamed when the emitter is ultrarelativistic.</p>",
+    "heading": "Spectrum, energy, and target",
+    "major": true
+   },
+   {
+    "body": "<p><b>Problem.</b> A <i>5.00 MeV</i> electron is stopped in a target. Ignoring recoil, find the shortest possible photon wavelength if all kinetic energy entered one photon.</p><p><b>Calculation.</b></p><span class=\"fl-display\">\\lambda _{\\min}=\\frac{hc}{E_{\\max}}</span><p>Using <i>hc=1.23984×10<sup>−6</sup> eV m</i>,</p><span class=\"fl-display\">\\lambda _{\\min}=\\frac{1.23984\\times10^{-6}\\ \\mathrm{eV\\,m}}{5.00\\times10^6\\ \\mathrm{eV}}=2.48\\times10^{-13}\\ \\mathrm m</span><p><b>Interpretation.</b> This is a high-energy gamma-ray wavelength. Most photons have lower energy; the result is a kinematic endpoint, not the spectrum's average.</p><p><b>Reasonableness check.</b> A <i>1 keV</i> x ray has wavelength about <i>1.24 nm</i>. Increasing energy by <i>5000</i> reduces wavelength to about <i>2.5×10<sup>−4</sup> nm</i>, consistent with the result.</p>",
+    "heading": "Worked Example 7 - Bremsstrahlung endpoint wavelength",
+    "kind": "example"
+   },
+   {
+    "body": "<p>Does \"braking radiation\" require the electron's speed to decrease?</p>",
+    "heading": "Concept Check 5",
+    "kind": "check",
+    "answer": "<p><b>Resolution.</b> No. Radiation occurs whenever velocity changes, including a change in direction. A transverse Coulomb deflection can radiate strongly even if the speed before and after is nearly the same.</p>"
+   },
+   {
+    "body": "<p>High-energy bremsstrahlung penetrates matter and can create secondary particles or showers. A laboratory source needs shielding, interlocks, thermal design, and radiation monitoring. A worked energy endpoint is not a design prescription. The classical chapter also cannot predict discrete photon statistics, quantum screening, the exact nuclear form factor, or pair-production cascades. These are modern limits, not defects in the retarded-time lesson.</p>",
+    "heading": "Safety and model limits",
+    "major": true
+   }
+  ]
+ },
+ {
+  "id": "6",
+  "title": "The Doppler effect",
+  "page": 16,
+  "groups": [
+   {
+    "body": "<p>Suppose an atom has proper oscillation frequency <i>ω<sub>0</sub></i>, measured in its own rest frame, and moves directly toward an observer at speed <i>v</i>. There are two distinct factors.</p><ul><li>1 <b>Arrival-time compression:</b> during one laboratory source interval, the source moves closer, so the next crest has a shorter path. This contributes <i>1/(1-β)</i>.</li><li>2 <b>Time dilation:</b> the moving atom's internal clock runs slowly in the observer frame. Its laboratory oscillation frequency is <i>ω<sub>0</sub>/γ=ω<sub>0</sub>√(1-β<sup>2</sup>)</i>.</li></ul><p>Multiplying gives</p><span class=\"fl-display\">\\frac{\\omega _{\\mathrm{obs}}}{\\omega_0 }=\\frac{\\sqrt{1-\\beta ^2}}{1-\\beta }=\\sqrt{\\frac{1+\\beta }{1-\\beta }}=\\gamma (1+\\beta )</span><p>for direct approach. For direct recession,</p><span class=\"fl-display\">\\frac{\\omega _{\\mathrm{obs}}}{\\omega_0 }=\\sqrt{\\frac{1-\\beta }{1+\\beta }}=\\gamma (1-\\beta )</span><p>These formulas are reciprocal. Approach produces a blueshift; recession produces a redshift.</p><p>At low speed,</p><span class=\"fl-display\">\\sqrt{\\frac{1+\\beta }{1-\\beta }}\\simeq1+\\beta +\\frac{\\beta ^2}2+\\cdots</span><p>The first-order term is the familiar classical Doppler shift. The second-order structure contains relativistic time dilation.</p>",
+    "heading": "Two effects must be combined",
+    "major": true
+   },
+   {
+    "body": "<p><b>Problem.</b> A source approaches directly at <i>v=0.600c</i> and emits a rest-frame spectral line at <i>500 nm</i>. Find the observed frequency factor and wavelength.</p><p><b>Calculation.</b></p><span class=\"fl-display\">D=\\sqrt{\\frac{1+0.600}{1-0.600}}=\\sqrt{\\frac{1.600}{0.400}}=2.000</span><p>Frequency doubles, so wavelength halves:</p><span class=\"fl-display\">\\lambda _{\\mathrm{obs}}=\\frac{500\\ \\mathrm{nm}}{2.000}=250\\ \\mathrm{nm}</span><p><b>Interpretation.</b> The visible rest-frame line is observed in the ultraviolet. The factor two includes both path compression and time dilation.</p><p><b>Reasonableness check.</b> An approaching source must blueshift, and the formula tends to unity as <i>β→0</i>.</p>",
+    "heading": "Worked Example 8 - A factor-of-two relativistic blueshift",
+    "kind": "example"
+   },
+   {
+    "body": "<p><b>Problem.</b> The same <i>500 nm</i> line is emitted by a source receding at <i>0.100c</i>. Find its observed wavelength.</p><p><b>Calculation.</b> Frequency factor is</p><span class=\"fl-display\">D_{\\mathrm{rec}}=\\sqrt{\\frac{0.900}{1.100}}=0.9045</span><p>Therefore</p><span class=\"fl-display\">\\lambda _{\\mathrm{obs}}=\\frac{500\\ \\mathrm{nm}}{0.9045}=553\\ \\mathrm{nm}</span><p><b>Interpretation.</b> Recession shifts the line toward longer, redder wavelength.</p><p><b>Reasonableness check.</b> The low-speed estimate <i>λ<sub>obs</sub>~eqλ<sub>0</sub>(1+β)=550 nm</i> is close; the exact result contains higher-order corrections.</p>",
+    "heading": "Worked Example 9 - Relativistic recession",
+    "kind": "example"
+   },
+   {
+    "body": "<p>In a medium such as air, sound distinguishes source motion from observer motion because the medium selects a preferred rest frame. In vacuum special relativity has no preferred inertial frame. A source approaching an observer and an observer approaching a source at the same relative speed must yield the same measured frequency ratio when rest-frame frequencies and directions are described consistently.</p><p>One physical derivation counts phase crossings. A stationary wave in frame <i>S</i> has phase <i>ω t-kx</i>. An observer moving through it samples both temporal oscillation and spatial phase. The observer's proper time differs from coordinate time by <i>γ</i>, producing a relativistic combination of <i>ω</i> and <i>k</i>. That combination leads naturally to the wave four-vector.</p>",
+    "heading": "Moving source versus moving observer",
+    "major": true
+   },
+   {
+    "body": "<p>Sign conventions become treacherous for oblique rays. Define them explicitly. Let frame <i>S'</i> move with velocity <i>+v</i><b><i>x</i></b> relative to <i>S</i>, using</p><span class=\"fl-display\">x'=\\gamma(x-vt),\\quad t'=\\gamma\\left(t-\\frac{vx}{c^2}\\right)</span><p>Let a light wave in <i>S</i> propagate at angle <i>θ</i> from <i>+</i><b><i>x</i></b><i>̂</i>, so <i>k<sub>x</sub>=(ω/c)cosθ</i>. Phase invariance gives</p><span class=\"fl-display\">\\omega '=\\gamma (\\omega -vk_x)=\\gamma \\omega (1-\\beta \\cos \\theta )</span><p>If light travels toward the moving observer from the <i>+</i><b><i>x</i></b><i>̂</i> direction, its propagation vector points along <i>-</i><b><i>x</i></b><i>̂</i>, so <i>cosθ=-1</i> and</p><span class=\"fl-display\">\\omega '=\\gamma \\omega (1+\\beta )</span><p>The formula's sign now follows from a drawn propagation arrow rather than the vague word \"toward.\"</p>",
+    "heading": "General Doppler formula with a declared boost",
+    "major": true
+   },
+   {
+    "body": "<p><b>Problem.</b> In frame <i>S</i>, a wave travels at <i>θ=120°</i> from <i>+</i><b><i>x</i></b><i>̂</i>. Frame <i>S'</i> moves at <i>+0.300c</i>. Find <i>ω'/ω</i>.</p><p><b>Calculation.</b> With <i>cos120°=-0.500</i> and</p><span class=\"fl-display\">\\gamma =\\frac1{\\sqrt{1-0.300^2}}=1.048</span><span class=\"fl-display\">\\frac{\\omega '}{\\omega }=\\gamma [1-\\beta \\cos \\theta ]=(1.048)[1-(0.300)(-0.500)]=1.205</span><p><b>Interpretation.</b> The observer moves partly into the oncoming propagation, so the wave is blueshifted.</p><p><b>Reasonableness check.</b> If the ray instead traveled along <i>+</i><b><i>x</i></b><i>̂</i>, the factor would be <i>γ(1-β)&lt;1</i>, because the observer would chase the wave.</p>",
+    "heading": "Worked Example 10 - Oblique Doppler shift",
+    "kind": "example"
+   },
+   {
+    "body": "<p>Why is <i>ω<sub>0</sub>/(1-β)</i> not the complete Doppler formula for an approaching atom?</p>",
+    "heading": "Concept Check 6",
+    "kind": "check",
+    "answer": "<p><b>Resolution.</b> It includes changing path length but treats the atom's laboratory oscillation frequency as though it equaled its proper frequency. Time dilation contributes the additional factor <i>1/γ=√(1-β<sup>2</sup>)</i>.</p>"
+   }
+  ]
+ },
+ {
+  "id": "7",
+  "title": "The ω,k four-vector",
+  "page": 19,
+  "groups": [
+   {
+    "body": "<p>A plane wave can be written</p><span class=\"fl-display\">\\Psi(\\mathbf r,t)=A\\cos (\\omega  t-\\mathbf k\\cdot \\mathbf r+\\phi _0)</span><p>All observers describing the same event must agree on the wave phase there. A crest cannot be a crest in one inertial frame and an unrelated phase at the identical spacetime event in another. Therefore</p><span class=\"fl-display\">\\Phi=\\omega  t-\\mathbf k\\cdot \\mathbf r</span><p>is Lorentz invariant.</p><p>Write the spacetime event and wave four-vector as</p><span class=\"fl-display\">X^\\mu=(ct,\\mathbf r),\\quad  K^\\mu=\\left(\\frac{\\omega }c,\\mathbf k\\right)</span><p>With metric sign convention <i>+---</i>,</p><span class=\"fl-display\">K_\\mu X^\\mu=\\omega  t-\\mathbf k\\cdot \\mathbf r=\\Phi</span><p>Because the scalar phase is invariant and <i>X<sup>μ</sup></i> is a four-vector, <i>K<sup>μ</sup></i> must transform as a four-vector.</p>",
+    "heading": "Phase is an invariant",
+    "major": true
+   },
+   {
+    "body": "<p>The wave vector points in the propagation direction and has magnitude</p><span class=\"fl-display\">k=\\frac{2\\pi}{\\lambda }</span><p>Its Cartesian components describe spatial phase gradients:</p><span class=\"fl-display\">k_x=k\\cos \\alpha _x,\\quad  k_y=k\\cos \\alpha _y,\\quad  k_z=k\\cos \\alpha _z</span><p>If one defines the distance in <i>x</i> over which phase changes by <i>2π</i>,</p><span class=\"fl-display\">\\lambda _x=\\frac{2\\pi}{|k_x|}=\\frac{\\lambda }{|\\cos \\alpha _x|}</span><p>This projected wavelength is not a different physical wavelength along the ray. It is the spacing of equal-phase intersections along the chosen coordinate axis.</p>",
+    "heading": "Components and projected wavelengths",
+    "major": true
+   },
+   {
+    "body": "<p>For the boost convention of Section 34-6,</p><span class=\"fl-display\">\\omega '=\\gamma (\\omega -vk_x)</span><span class=\"fl-display\">k'_x=\\gamma \\left(k_x-\\frac{v\\omega }{c^2}\\right),\\quad  k'_y=k_y,\\quad  k'_z=k_z</span><p>Frequency mixes with the parallel wave-number component just as energy mixes with parallel momentum. Transverse components remain unchanged under a boost along <i>x</i>.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/1-34T-21-17.webp\" alt=\"Frequency and direction form one transformed wave four-vector · frame S frame S prime · Lorentz boost · K = (omega/c, k): frequency and direction transform together\"></button><figcaption>A Lorentz boost mixes frequency with longitudinal wave number, changing both color and propagation angle while phase stays invariant.</figcaption></figure><p>For light in vacuum, <i>k=ω/c</i>, so the wave four-vector is lightlike:</p><span class=\"fl-display\">K_\\mu K^\\mu=\\left(\\frac{\\omega }c\\right)^2-k^2=0</span><p>Lorentz transformations preserve this invariant. Consequently the transformed quantities also satisfy <i>ω'=ck'</i>, consistent with every inertial observer measuring the same vacuum light speed.</p>",
+    "heading": "Lorentz transformation of frequency and wave number",
+    "major": true
+   },
+   {
+    "body": "<p><b>Problem.</b> A wave travels along <i>+</i><b><i>x</i></b><i>̂</i> in <i>S</i>. Frame <i>S'</i> moves along <i>+</i><b><i>x</i></b><i>̂</i> at <i>0.600c</i>. Find <i>ω'/ω</i>, <i>k<sub>x</sub>'/k<sub>x</sub></i>, and verify the null relation.</p><p><b>Calculation.</b> Here <i>k<sub>x</sub>=ω/c</i> and <i>γ=1.25</i>:</p><span class=\"fl-display\">\\frac{\\omega '}{\\omega }=\\gamma (1-\\beta )=(1.25)(0.400)=0.500</span><span class=\"fl-display\">\\frac{k'_x}{k_x}=\\gamma \\left(1-\\frac{v\\omega /c^2}{\\omega /c}\\right)=\\gamma (1-\\beta )=0.500</span><p>Thus <i>ω'=0.500ω</i> and <i>k<sub>x</sub>'=0.500k<sub>x</sub></i>, so</p><span class=\"fl-display\">\\left(\\frac{\\omega '}c\\right)^2-(k'_x)^2=0</span><p><b>Interpretation.</b> The moving frame chases the wave, measuring lower frequency and smaller wave number while still obtaining <i>ω'/k'=c</i>.</p><p><b>Reasonableness check.</b> The factor is the longitudinal recession Doppler factor <i>√((1-β)/(1+β))=√(0.4/1.6)=0.5</i>.</p>",
+    "heading": "Worked Example 11 - Transforming a one-dimensional light wave",
+    "kind": "example"
+   },
+   {
+    "body": "<p>If <i>k<sub>y</sub></i> is unchanged by an <i>x</i>-directed boost, why can the ray angle change?</p>",
+    "heading": "Concept Check 7",
+    "kind": "check",
+    "answer": "<p><b>Resolution.</b> The longitudinal component <i>k<sub>x</sub></i> and total magnitude <i>k=ω/c</i> do change. The ratio <i>k<sub>y</sub>/k<sub>x</sub></i>, which sets direction, therefore changes even though <i>k<sub>y</sub></i> alone does not.</p>"
+   },
+   {
+    "body": "<p>Separate Doppler and aberration formulas are consequences of one transformation. This unity supplies checks:</p><ul><li>transformed frequency and wave number must keep <i>K<sup>2</sup>=0</i> for light;</li><li>transforming forward and then with <i>-v</i> must recover the original;</li><li>the scalar phase at an event must agree in both frames;</li><li>low-speed limits must reduce to classical first-order shifts;</li><li>multiplying the wave four-vector by <i>ℏ</i> must produce the photon energy-momentum four-vector.</li></ul><p>These checks are especially useful because sign errors in verbal \"moving toward\" descriptions are common.</p>",
+    "heading": "The four-vector viewpoint as an error-checker",
+    "major": true
+   }
+  ]
+ },
+ {
+  "id": "8",
+  "title": "Aberration",
+  "page": 22,
+  "groups": [
+   {
+    "body": "<p>Aberration is the change in a ray's measured direction between relatively moving observers. It is not caused by a slow flight through a telescope tube in an absolute ether. It follows from Lorentz transformation of the wave four-vector.</p><p>Continue with <i>S'</i> moving at <i>+v</i><b><i>x</i></b><i>̂</i> relative to <i>S</i>. Let the light propagation direction in <i>S</i> make angle <i>θ</i> with <i>+</i><b><i>x</i></b><i>̂</i>:</p><span class=\"fl-display\">k_x=\\frac{\\omega }c\\cos \\theta ,\\quad  k_y=\\frac{\\omega }c\\sin \\theta</span><p>Using the transformations and dividing components by <i>k'=ω'/c</i> gives</p><span class=\"fl-display\">\\cos \\theta '=\\frac{\\cos \\theta -\\beta }{1-\\beta \\cos \\theta }</span><span class=\"fl-display\">\\sin \\theta '=\\frac{\\sin \\theta }{\\gamma (1-\\beta \\cos \\theta )}</span><p>These formulas describe the propagation vector. The direction from which an astronomer says the light \"comes\" is opposite to that vector, so a diagram is important when interpreting a telescope pointing angle.</p><p>For small <i>β</i>, a ray transverse to the motion shifts by an angle of order <i>v/c</i>. The intuitive tilted-telescope picture captures this first-order size: while light crosses the instrument, the detector moves sideways. The exact relativistic result also includes length contraction and the transformation of simultaneity.</p>",
+    "heading": "A boost changes the apparent direction of light",
+    "major": true
+   },
+   {
+    "body": "<p>Suppose in <i>S</i> a wave propagates exactly along <i>+</i><b><i>y</i></b><i>̂</i>, so <i>cosθ=0</i>. Then</p><span class=\"fl-display\">\\cos \\theta '=-\\beta ,\\quad \\sin \\theta '=\\frac1{\\gamma }</span><p>If <i>α</i> is the small tilt away from the transverse direction, then <i>sinα=β</i>, equivalent to</p><span class=\"fl-display\">\\tan\\alpha =\\gamma \\beta =\\frac{\\beta }{\\sqrt{1-\\beta ^2}}</span><p>At terrestrial orbital speeds, <i>γ</i> differs from one negligibly, and <i>α~eq v/c</i>.</p>",
+    "heading": "The special transverse geometry",
+    "major": true
+   },
+   {
+    "body": "<p>Earth's orbital velocity reverses its transverse component relative to a given star over six months. The required telescope direction therefore traces a small annual ellipse on the sky. The angular scale is set by Earth's orbital speed divided by <i>c</i>, not by the star's distance. This distinguishes aberration from parallax: parallax scales inversely with distance, while aberration is a velocity effect shared in scale by distant sources.</p>",
+    "heading": "Annual stellar aberration",
+    "major": true
+   },
+   {
+    "body": "<p><b>Problem.</b> Estimate the maximum stellar aberration angle from Earth's orbital speed <i>v=29.8 km s<sup>−1</sup></i>.</p><p><b>Calculation.</b></p><span class=\"fl-display\">\\beta =\\frac{29.8\\times10^3\\ \\mathrm{m\\,s^{-1}}}{2.998\\times10^8\\ \\mathrm{m\\,s^{-1}}}=9.94\\times10^{-5}</span><p>For this small speed, <i>α~eqβ</i> radians. Since one radian is <i>206265</i> arcseconds,</p><span class=\"fl-display\">\\alpha =(9.94\\times10^{-5})(206265)=20.5\\ \\mathrm{arcsec}</span><p><b>Interpretation.</b> A telescope's apparent stellar direction shifts by tens of arcseconds over the annual velocity cycle, readily separable from many stellar parallaxes.</p><p><b>Reasonableness check.</b> The angle is tiny in radians but significant astronomically; <i>10<sup>−4</sup> rad</i> is about <i>20</i> arcseconds.</p>",
+    "heading": "Worked Example 12 - The annual aberration scale",
+    "kind": "example"
+   },
+   {
+    "body": "<p><b>Problem.</b> Revisit a ray at <i>θ=120°</i> in <i>S</i> and a boost <i>β=0.300</i> along <i>+x</i>. Find its propagation angle in <i>S'</i> and confirm the frequency shift from Worked Example 10.</p><p><b>Calculation.</b></p><span class=\"fl-display\">\\cos \\theta '=\\frac{-0.500-0.300}{1-(0.300)(-0.500)}=\\frac{-0.800}{1.150}=-0.6957</span><p>Therefore <i>θ'=134.1°</i>. The Doppler factor is</p><span class=\"fl-display\">\\frac{\\omega '}{\\omega }=\\gamma (1-\\beta \\cos \\theta )=(1.048)(1.150)=1.205</span><p><b>Interpretation.</b> The same boost changes color and direction. Treating Doppler shift and aberration as unrelated tricks would miss their common four-vector origin.</p><p><b>Reasonableness check.</b> Using <i>k<sub>y</sub>'=k<sub>y</sub></i> and <i>k'=ω'/c</i> gives</p><span class=\"fl-display\">\\sin \\theta '=\\frac{\\sin 120^\\circ }{1.2055}\\approx 0.718</span><p>consistent with <i>134.1°</i>.</p>",
+    "heading": "Worked Example 13 - Doppler shift and aberration together",
+    "kind": "example"
+   },
+   {
+    "body": "<p>Why does annual aberration not reveal stellar distance by itself?</p>",
+    "heading": "Concept Check 8",
+    "kind": "check",
+    "answer": "<p><b>Resolution.</b> Its leading angular scale is Earth's velocity divided by <i>c</i>, independent of distance for a distant plane wave. Parallax instead comes from viewing geometry across Earth's orbital baseline and decreases with distance.</p>"
+   }
+  ]
+ },
+ {
+  "id": "9",
+  "title": "The momentum of light",
+  "page": 24,
+  "groups": [
+   {
+    "body": "<p>Let a plane wave propagate along <i>+</i><b><i>z</i></b><i>̂</i>, with electric field along <i>x</i> and magnetic field along <i>y</i>. The electric field drives a charge with transverse velocity <i>u<sub>x</sub></i>. The magnetic part of the Lorentz force has a longitudinal component:</p><span class=\"fl-display\">\\mathbf F_B=q\\mathbf u\\times\\mathbf B</span><p>For a vacuum plane wave <i>B=E/c</i>. The average forward force is therefore</p><span class=\"fl-display\">\\langle F_z\\rangle=\\frac1c\\langle qEu_x\\rangle</span><p>But <i>qE</i> is the transverse electric force and <i>qEu<sub>x</sub></i> is its instantaneous power delivered to the charge. Hence</p><span class=\"fl-display\">\\langle F_z\\rangle=\\frac1c\\frac{dW_{\\mathrm{abs}}}{dt}</span><p>Light delivering absorbed energy <i>W</i> also delivers momentum</p><span class=\"fl-display\">p_{\\mathrm{delivered}}=\\frac Wc</span><p>This classical argument is broad: it does not depend on a particular oscillator strength. It assumes the energy is absorbed and tracks the accompanying longitudinal magnetic force.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/1-34T-25-15.webp\" alt=\"Radiation transfers momentum when it is absorbed or reflected · absorption: p = E/c reflection transfers twice the normal momentum\"></button><figcaption>Electric force transfers energy to a driven charge while magnetic force pushes forward, giving light momentum E/c.</figcaption></figure>",
+    "heading": "Magnetic force turns absorbed energy into forward momentum",
+    "major": true
+   },
+   {
+    "body": "<p>For normally incident intensity <i>I=P/A</i>, a perfectly absorbing surface experiences pressure</p><span class=\"fl-display\">p_{\\mathrm{rad,abs}}=\\frac Ic</span><p>A perfectly reflecting mirror reverses the light momentum. The momentum change is twice the incident value, so</p><span class=\"fl-display\">p_{\\mathrm{rad,refl}}=\\frac{2I}c</span><p>Real surfaces partly absorb, reflect, and transmit. Their pressure follows the net electromagnetic momentum flux. At oblique incidence, normal components and projected area must be included. The simple formulas above are for normal incidence.</p><p>When a source emits radiation in one direction, it recoils oppositely. Momentum conservation applies to the combined source-plus-field system. Radiation pressure is usually small in the laboratory because <i>c</i> is large, yet it matters for optical trapping, precision interferometers, laser cooling, spacecraft, stellar atmospheres, and dusty astrophysical systems.</p>",
+    "heading": "Radiation pressure",
+    "major": true
+   },
+   {
+    "body": "<p><b>Problem.</b> A <i>1000 W m<sup>−2</sup></i> beam illuminates a <i>2.00×10<sup>−2</sup> m<sup>2</sup></i> perfect mirror normally. Find radiation pressure and force.</p><p><b>Calculation.</b></p><span class=\"fl-display\">p_{\\mathrm{rad}}=\\frac{2I}c=\\frac{2(1000)}{2.998\\times10^8}=6.67\\times10^{-6}\\ \\mathrm{Pa}</span><span class=\"fl-display\">F=p_{\\mathrm{rad}}A=(6.67\\times10^{-6})(2.00\\times10^{-2})=1.33\\times10^{-7}\\ \\mathrm N</span><p><b>Interpretation.</b> Twenty watts of reflected optical power produces only a fraction of a micronewton, but such forces are measurable with sensitive suspensions.</p><p><b>Reasonableness check.</b> Directly <i>F=2P/c=2(20 W)/c=1.33×10<sup>−7</sup> N</i>.</p>",
+    "heading": "Worked Example 14 - Force from a reflected beam",
+    "kind": "example"
+   },
+   {
+    "body": "<p>Quantum theory assigns a photon energy</p><span class=\"fl-display\">E_\\gamma =h\\nu=\\hbar \\omega</span><p>and momentum magnitude</p><span class=\"fl-display\">p_\\gamma =\\frac{E_\\gamma }c=\\frac h{\\lambda }=\\hbar  k</span><p>In vector form,</p><span class=\"fl-display\">\\mathbf p_\\gamma =\\hbar \\mathbf k</span><p>The relations combine elegantly:</p><span class=\"fl-display\">P_\\gamma ^\\mu=\\left(\\frac{E_\\gamma }c,\\mathbf p_\\gamma \\right)=\\hbar \\left(\\frac{\\omega }c,\\mathbf k\\right)=\\hbar  K^\\mu</span><p>Because <i>K<sup>μ</sup></i> is lightlike, photon energy-momentum is also lightlike:</p><span class=\"fl-display\">P_\\mu P^\\mu=\\frac{E_\\gamma ^2}{c^2}-p_\\gamma ^2=0</span><p>This is the massless relation <i>E_γ=p_γ c</i>. The same constant <i>ℏ</i> multiplies the temporal and spatial wave components, ensuring consistency between quantum mechanics and relativity.</p>",
+    "heading": "Photon energy and momentum",
+    "major": true
+   },
+   {
+    "body": "<p><b>Problem.</b> Find energy and momentum of a <i>500 nm</i> photon.</p><p><b>Calculation.</b></p><span class=\"fl-display\">E_\\gamma =\\frac{hc}{\\lambda }=\\frac{(6.626\\times10^{-34})(2.998\\times10^8)}{500\\times10^{-9}}=3.97\\times10^{-19}\\ \\mathrm J</span><p>In electron-volts,</p><span class=\"fl-display\">E_\\gamma =2.48\\ \\mathrm{eV}</span><p>Momentum is</p><span class=\"fl-display\">p_\\gamma =\\frac h{\\lambda }=\\frac{6.626\\times10^{-34}}{500\\times10^{-9}}=1.33\\times10^{-27}\\ \\mathrm{kg\\,m\\,s^{-1}}</span><p><b>Interpretation.</b> One photon carries tiny momentum, but an intense beam carries an enormous photon flux.</p><p><b>Reasonableness check.</b> <i>p_γ c=(1.33×10<sup>−27</sup>)(2.998×10<sup>8</sup>)=3.98×10<sup>−19</sup> J</i>, matching the energy.</p>",
+    "heading": "Worked Example 15 - One green photon",
+    "kind": "example"
+   },
+   {
+    "body": "<p><b>Problem.</b> An initially stationary atom emits a <i>2.00 eV</i> photon along <i>+x</i>. Neglect the small change of photon energy due to recoil and find the atom's recoil momentum.</p><p><b>Calculation.</b> The photon energy is</p><span class=\"fl-display\">E_\\gamma =(2.00)(1.602\\times10^{-19})=3.20\\times10^{-19}\\ \\mathrm J</span><p>Thus</p><span class=\"fl-display\">p_\\gamma =\\frac{E_\\gamma }c=1.07\\times10^{-27}\\ \\mathrm{kg\\,m\\,s^{-1}}</span><p>Momentum conservation requires</p><span class=\"fl-display\">\\mathbf p_{\\mathrm{atom}}=-1.07\\times10^{-27}\\hat{\\mathbf x}\\ \\mathrm{kg\\,m\\,s^{-1}}</span><p><b>Interpretation.</b> Emission produces recoil in the direction opposite the photon.</p><p><b>Reasonableness check.</b> Initial total momentum is zero, and the two final momenta sum to zero under the approximation.</p>",
+    "heading": "Worked Example 16 - Recoil from directional emission",
+    "kind": "example"
+   },
+   {
+    "body": "<p>Circularly polarized light also carries angular momentum. In the quantum description, photons have helicity associated with angular momentum projection <i>±ℏ</i> along propagation. The lecture uses this as another bridge between wave polarization and photon properties.</p><p>Neither \"tiny bullet\" nor \"continuous classical wave\" is complete by itself. Classical fields predict interference, diffraction, momentum flux, and radiation pressure. Photon language accounts for discrete detection and quantum emission. The equations <i>E=ℏ ω</i> and <b><i>p</i></b><i>=ℏ</i> <b><i>k</i></b> connect the descriptions rather than choosing one and discarding the other.</p>",
+    "heading": "Angular momentum and the limit of a single picture",
+    "major": true
+   },
+   {
+    "body": "<p>Why does a perfect mirror feel twice the pressure of a perfect absorber at the same normal incident intensity?</p>",
+    "heading": "Concept Check 9",
+    "kind": "check",
+    "answer": "<p><b>Resolution.</b> Absorption changes photon momentum from <i>+E/c</i> to zero, delivering <i>E/c</i>. Reflection changes it from <i>+E/c</i> to <i>-E/c</i>, a change of <i>2E/c</i>.</p>"
+   }
+  ]
+ },
+ {
+  "id": "deeper",
+  "title": "Further derivations and applications",
+  "page": 29,
+  "groups": [
+   {
+    "heading": "Integrating the chapter",
+    "kind": "part",
+    "body": ""
+   },
+   {
+    "body": "<p>The nine sections share a compact logic.</p><ul><li>A moving source is observed at retarded time, so longitudinal motion changes arrival intervals.</li><li>Mapping true motion into apparent transverse motion makes this compression visible geometrically.</li><li>Relativistic circular motion creates sharp forward pulses and a broad synchrotron spectrum.</li><li>Polarized cosmic continuum radiation reveals relativistic electrons and magnetic structure.</li><li>A short Coulomb deflection produces forward-beamed bremsstrahlung.</li><li>Uniform source-observer motion changes frequency through path compression and time dilation.</li><li>Frequency and wave vector are components of one Lorentz four-vector because phase is invariant.</li><li>Transforming that four-vector changes ray direction as well as frequency, producing aberration.</li><li>The magnetic field of light pushes driven charges forward, revealing momentum <i>E/c</i>, while quantum theory identifies <i>P<sup>μ</sup>=ℏ K<sup>μ</sup></i>.</li></ul><p>This chain turns a collection of effects into one theme: spacetime geometry controls how radiation phase, direction, pulse duration, energy, and momentum are described.</p>",
+    "heading": "One chain of ideas",
+    "major": true
+   },
+   {
+    "body": "<p><b>First, draw arrows.</b> Mark the source velocity, light propagation direction, observer velocity, and boost direction. \"Approaching\" is not an algebraic sign.</p><p><b>Second, declare frames.</b> State which frame contains the given frequency and which frame measures the result. Say whether a frequency is a proper transition frequency.</p><p><b>Third, separate mechanisms.</b> For a moving emitter, distinguish source clock rate from changing path length. For radiation pressure, distinguish absorption from reflection.</p><p><b>Fourth, choose the invariant.</b> Wave phase and the norms of four-vectors are powerful checks. For light, verify <i>ω<sup>2</sup>/c<sup>2</sup>-k<sup>2</sup>=0</i>.</p><p><b>Fifth, test limits.</b> When <i>β→0</i>, Doppler factors approach one and aberration vanishes. When <i>γ</i> grows, beaming narrows. When reflectivity changes from zero to one, normal pressure moves from <i>I/c</i> toward <i>2I/c</i>.</p><p><b>Sixth, identify model level.</b> Apparent-motion geometry is classical. Endpoint photons, target yields, and discrete detection require quantum theory. Astrophysical inference additionally requires plasma, transfer, and instrumental models.</p>",
+    "heading": "A problem-solving protocol",
+    "major": true
+   },
+   {
+    "heading": "Four deeper connections",
+    "kind": "part",
+    "body": ""
+   },
+   {
+    "body": "<p>The familiar <i>1/γ</i> beaming angle explains only part of the synchrotron compression. An observer receives strong radiation while the velocity vector sweeps through an angle of order <i>1/γ</i>. The laboratory time for that sweep is roughly</p><span class=\"fl-display\">\\Delta\\tau _{\\mathrm{sweep}}\\sim\\frac R{\\gamma  c}</span><p>During this interval the charge moves almost as rapidly toward the observer as its radiation. The difference between source advance and light travel supplies another compression of order <i>1-β~1/(2γ<sup>2</sup>)</i>. Multiplying scales gives</p><span class=\"fl-display\">\\Delta t_{\\mathrm{pulse}}\\sim\\frac R{\\gamma ^3c}</span><p>apart from numerical factors. The inverse pulse width therefore scales as <i>γ<sup>3</sup>c/R</i>, matching the characteristic-frequency dependence. This argument does not derive the detailed spectrum, but it shows how angular beaming and arrival timing cooperate. Merely saying \"the cone is narrow\" misses two powers of <i>γ</i>.</p>",
+    "heading": "Connection 1 - Pulse width, angular sweep, and γ3"
+   },
+   {
+    "body": "<p>Suppose one transforms frequency but forgets to transform wave number. A longitudinal Doppler shift would then seem to change <i>ω/k</i>, apparently contradicting invariant light speed. The four-vector transformation prevents that mistake. For a one-dimensional light wave,</p><span class=\"fl-display\">\\omega '=\\gamma (\\omega -vk),\\quad  k'=\\gamma \\left(k-\\frac{v\\omega }{c^2}\\right)</span><p>Insert <i>k=ω/c</i>:</p><span class=\"fl-display\">\\omega '=\\gamma \\omega (1-\\beta ),\\quad  k'=\\frac{\\gamma \\omega }c(1-\\beta )</span><p>Their ratio remains</p><span class=\"fl-display\">\\frac{\\omega '}{k'}=c</span><p>Color and wavelength change together. This is the relativistic version of the basic wave relation, and the null invariant packages it into one line.</p>",
+    "heading": "Connection 2 - Why a boost cannot change c"
+   },
+   {
+    "body": "<p>Pressure formulas can be obtained by counting photons, but the classical magnetic-force derivation is deeper than a mnemonic. If a driven charge absorbs power <i>P<sub>abs</sub></i>, its electric force does transverse work. The wave magnetic field couples that transverse velocity into a longitudinal force <i>P<sub>abs</sub>/c</i>. Thus energy transfer and momentum transfer are two faces of the same electromagnetic interaction.</p><p>For a macroscopic absorber receiving energy <i>U</i> during time <i>Δ t</i>,</p><span class=\"fl-display\">\\Delta p=\\frac Uc,\\quad  F=\\frac{\\Delta p}{\\Delta t}=\\frac Pc</span><p>Reflection doubles the result because outgoing light retains energy but reverses normal momentum. Transmission reduces the net transfer because some forward momentum exits. In all cases one should balance incoming and outgoing momentum flux rather than attach <i>I/c</i> blindly.</p>",
+    "heading": "Connection 3 - Momentum flux and energy conservation"
+   },
+   {
+    "body": "<p>A spectrum is often introduced as a list of colors, but here it records time structure and particle dynamics. A periodic smooth orbit produces a narrow set of low harmonics. A periodic sharp pulse produces many harmonics. A single sudden deflection produces a continuum. A population of electrons with many energies and pitch angles produces a broader synchrotron continuum whose shape encodes the particle distribution.</p><p>This connection works in reverse. A measured broad spectrum suggests short time scales, but it does not uniquely identify a mechanism. Synchrotron radiation, bremsstrahlung, thermal emission, and inverse-Compton scattering can overlap in frequency. Polarization, angular beaming, source size, variability, and correlations across bands are needed to reconstruct the physical history.</p>",
+    "heading": "Connection 4 - Spectra are histories in disguise"
+   },
+   {
+    "body": "<p>Consider a proposed answer for an approaching source: <i>ω<sub>obs</sub>=ω<sub>0</sub>/(1-β)</i>. Four tests expose the omission.</p><ul><li>1 <b>Reciprocity test:</b> moving the observer should give the same result at the same relative speed, but an observer transformation includes <i>γ</i>.</li><li>2 <b>Low-speed test:</b> the first-order term is correct, so a low-speed experiment may not reveal the problem.</li><li>3 <b>High-speed test:</b> at <i>β=0.6</i>, the proposed factor is <i>2.5</i>, whereas the correct factor is <i>2.0</i>.</li><li>4 <b>Four-vector test:</b> proper source frequency must be transformed as part of a rest-frame wave or emission process; ignoring time dilation does not preserve the relativistic structure.</li></ul><p>This illustrates why a plausible classical argument can be partially right. Good solutions do not merely quote the relativistic formula; they identify which physical factor repairs the classical result.</p>",
+    "heading": "Mini-investigation - checking a relativistic calculation",
+    "major": true
+   },
+   {
+    "body": "<p>Relativistic formulas are compact enough that a missing <i>c</i> can hide easily. The wave four-vector's temporal component is <i>ω/c</i>, which has the same inverse-length units as <b><i>k</i></b>. The photon four-momentum's temporal component is <i>E/c</i>, which has the same momentum units as <b><i>p</i></b>. The magnetic-rigidity expression <i>qBR</i> has momentum units because a tesla equals force divided by charge times speed. Radiation pressure <i>I/c</i> has units of energy per volume, equivalent to force per area.</p><p>Scale checks are equally powerful. An optical photon carries momentum near <i>10<sup>−27</sup> kg m s<sup>−1</sup></i>, so macroscopic optical force requires a vast photon rate. Earth's orbital <i>β</i> is near <i>10<sup>−4</sup></i>, so annual aberration must be near <i>10<sup>−4</sup></i> radians. A GeV electron has <i>γ</i> near <i>2000</i>, so its beam is submilliradian and its synchrotron spectrum can extend far above its orbital frequency. If a result violates one of these scales by many powers of ten, inspect unit prefixes before inventing new physics.</p><p>A final sign check is to ask whether the observer chases or meets wavefronts. Chasing must redshift; meeting must blueshift. After obtaining the sign physically, use the Lorentz equations for magnitude. This order prevents an algebraic convention from overriding the drawn geometry.</p><p>When numerical data are rounded, preserve extra digits in <i>β</i> and <i>γ</i> until the end. Near <i>v=c</i>, subtracting rounded values can corrupt <i>1-β</i>. Compute <i>γ</i> from energy or use <i>1-β~eq1/(2γ<sup>2</sup>)</i> when its ultrarelativistic conditions are satisfied, and label the approximation.</p>",
+    "heading": "Dimensional and scale checks",
+    "major": true
+   },
+   {
+    "heading": "Worked synthesis - A moving photon source",
+    "kind": "part",
+    "body": ""
+   },
+   {
+    "body": "<p><b>Problem.</b> A source emits <i>2.00 eV</i> photons directly forward in its rest frame. An observer sees the source approaching at <i>0.600c</i>. Find observed photon energy and momentum using both Doppler and four-vector reasoning.</p><p><b>Calculation.</b> The longitudinal factor is <i>D=2.000</i>, so</p><span class=\"fl-display\">E'=DE=4.00\\ \\mathrm{eV}</span><p>The momentum magnitude is</p><span class=\"fl-display\">p'=\\frac{E'}c=\\frac{(4.00)(1.602\\times10^{-19}\\ \\mathrm J)}{2.998\\times10^8\\ \\mathrm{m\\,s^{-1}}}=2.14\\times10^{-27}\\ \\mathrm{kg\\,m\\,s^{-1}}</span><p>Equivalently, <i>P<sup>μ</sup>=ℏ K<sup>μ</sup></i>. The same Lorentz transformation that multiplies <i>ω</i> by two multiplies the forward lightlike momentum component and energy by two.</p><p><b>Interpretation.</b> Doppler shift changes photon energy, not merely a classical wave label. Energy and momentum remain linked by <i>E'=p'c</i>.</p><p><b>Reasonableness check.</b> The original <i>2.00 eV</i> momentum would be <i>1.07×10<sup>−27</sup> kg m s<sup>−1</sup></i>; doubling frequency doubles both energy and momentum.</p>",
+    "heading": "Worked Example 17 - Energy and momentum under a Doppler shift",
+    "kind": "example"
+   }
+  ]
+ },
+ {
+  "id": "review",
+  "title": "Review and reference",
+  "page": 33,
+  "groups": [
+   {
+    "body": "<p><b>Repair.</b> It is the earlier source position whose signal reaches the observer at the stated event. The charge generally moves elsewhere before arrival.</p>",
+    "heading": "Misconception 1: \"Retarded position is the position where the charge is when the field arrives\"",
+    "kind": "alert"
+   },
+   {
+    "body": "<p><b>Repair.</b> It is a geometric reparameterization that combines source motion with light-travel delay. Only the original charge trajectory is physical.</p>",
+    "heading": "Misconception 2: \"The apparent-motion curve is a second physical trajectory\"",
+    "kind": "alert"
+   },
+   {
+    "body": "<p><b>Repair.</b> Magnetic force is perpendicular to velocity and does no work. Electric fields supply energy; the magnetic field bends momentum and sets the orbit.</p>",
+    "heading": "Misconception 3: \"A magnetic field speeds an electron up around a synchrotron\"",
+    "kind": "alert"
+   },
+   {
+    "body": "<p><b>Repair.</b> A narrow pulse repeated once per orbit has Fourier harmonics far above the repetition frequency. Pulse width controls spectral extent.</p>",
+    "heading": "Misconception 4: \"One orbit per microsecond means the spectrum cannot contain higher frequencies\"",
+    "kind": "alert"
+   },
+   {
+    "body": "<p><b>Repair.</b> Polarization is one clue. Spectral shape, morphology, transparency, temporal behavior, and alternative emission or scattering mechanisms must also be assessed.</p>",
+    "heading": "Misconception 5: \"Every polarized continuum is synchrotron radiation\"",
+    "kind": "alert"
+   },
+   {
+    "body": "<p><b>Repair.</b> Acceleration includes directional change. A fast electron bent by a nucleus can radiate even if its speed changes little.</p>",
+    "heading": "Misconception 6: \"Bremsstrahlung happens only when speed decreases\"",
+    "kind": "alert"
+   },
+   {
+    "body": "<p><b>Repair.</b> It includes arrival-time compression but omits time dilation of the moving source clock. The complete direct-approach factor is <i>√((1+β)/(1-β))</i>.</p>",
+    "heading": "Misconception 7: \"The classical factor 1/(1-β) is the relativistic Doppler factor\"",
+    "kind": "alert"
+   },
+   {
+    "body": "<p><b>Repair.</b> Only relative inertial motion matters in vacuum. Apparently different formulas become equal when clock rates, directions, and frames are handled consistently.</p>",
+    "heading": "Misconception 8: \"Moving the source and moving the observer give different vacuum Doppler shifts\"",
+    "kind": "alert"
+   },
+   {
+    "body": "<p><b>Repair.</b> Frequency mixes with the wave-vector component parallel to a boost. The invariant is phase; <i>(ω/c,</i><b><i>k</i></b><i>)</i> is a four-vector.</p>",
+    "heading": "Misconception 9: \"Wave frequency alone is a Lorentz scalar\"",
+    "kind": "alert"
+   },
+   {
+    "body": "<p><b>Repair.</b> The low-speed tilted-tube picture gets the first-order size, but exact aberration follows Lorentz transformation and preserves light speed <i>c</i>.</p>",
+    "heading": "Misconception 10: \"Aberration is ordinary vector addition of c and telescope velocity\"",
+    "kind": "alert"
+   },
+   {
+    "body": "<p><b>Repair.</b> Reflection reverses field momentum. The mirror receives twice the incident normal momentum per reflected energy, even if ideal absorption is zero.</p>",
+    "heading": "Misconception 11: \"A mirror feels no force because it absorbs no energy\"",
+    "kind": "alert"
+   },
+   {
+    "body": "<p><b>Repair.</b> A massless photon obeys <i>E=pc</i>, not <i>p=mv</i>. Its momentum is <i>h/λ=ℏ k</i>.</p>",
+    "heading": "Misconception 12: \"Photons have no momentum because their rest mass is zero\"",
+    "kind": "alert"
+   },
+   {
+    "body": "<ul><li>Distant radiation depends on transverse acceleration evaluated through retarded source motion.</li><li>Longitudinal velocity changes the mapping from source time to detector time.</li><li>The apparent-motion construction adds a light-speed translation to open the trajectory and expose field-producing curvature.</li><li>Relativistic circular motion creates narrow forward pulses rather than a smooth low-frequency sinusoid.</li><li>The characteristic beaming angle is of order <i>1/γ</i>.</li><li>Magnetic bending gives <i>p=|q|BR</i> and <i>ω<sub>orb</sub>=|q|B/(γ m)</i>.</li><li>A narrow periodic pulse train has a broad harmonic spectrum; characteristic synchrotron frequency scales roughly as <i>γ<sup>3</sup>c/R</i>.</li><li>Polarized cosmic continuum radiation can diagnose relativistic electrons and projected magnetic structure.</li><li>Bremsstrahlung is continuum radiation from charged-particle deflection and is forward-beamed at high <i>γ</i>.</li><li>Relativistic Doppler shift combines changing path length with time dilation.</li><li>Direct approach gives <i>ω/ω<sub>0</sub>=√((1+β)/(1-β))</i>; recession gives the reciprocal.</li><li>For a declared boost, the general Doppler factor is <i>γ(1-βcosθ)</i>.</li><li>Plane-wave phase <i>ω t-</i><b><i>k</i></b><i>·</i><b><i>r</i></b> is invariant.</li><li>The wave four-vector is <i>K<sup>μ</sup>=(ω/c,</i><b><i>k</i></b><i>)</i>.</li><li>A vacuum light wave is lightlike: <i>K<sub>μ</sub> K<sup>μ</sup>=0</i>.</li><li>Aberration and Doppler shift are simultaneous consequences of transforming <i>K<sup>μ</sup></i>.</li><li>Annual stellar aberration has scale <i>v <sub>direct-sum</sub> /c</i>, about <i>20.5</i> arcseconds.</li><li>Absorbed light transfers momentum <i>E/c</i>; reflected light can transfer <i>2E/c</i> at normal incidence.</li><li>Photon energy and momentum obey <i>E_γ=ℏ ω</i> and <b><i>p</i></b><i>_γ=ℏ</i> <b><i>k</i></b>.</li><li>The relation <i>P<sup>μ</sup>_γ=ℏ K<sup>μ</sup></i> makes wave mechanics, quantum mechanics, and relativity mutually consistent.</li></ul>",
+    "heading": "Chapter summary"
+   },
+   {
+    "heading": "Formula sheet",
+    "kind": "part",
+    "body": ""
+   },
+   {
+    "body": "<span class=\"fl-display\">t=\\tau +\\frac{R_0}c+\\frac{z(\\tau )}c,\\quad \\frac{dt}{d\\tau }=1+\\frac{v_z}c</span><span class=\"fl-display\">x'(t)=x(\\tau ),\\quad  y'(t)=y(\\tau ),\\quad  ct=c\\tau +z(\\tau )</span><span class=\"fl-display\">(E_x,E_y)=-\\frac q{4\\pi\\epsilon _0c^2R_0}\\frac{d^2(x',y')}{dt^2}</span>",
+    "heading": "Retarded and apparent motion",
+    "major": true
+   },
+   {
+    "body": "<span class=\"fl-display\">\\beta =\\frac vc,\\quad \\gamma =\\frac1{\\sqrt{1-\\beta ^2}},\\quad 1-\\beta \\simeq\\frac1{2\\gamma ^2}</span><span class=\"fl-display\">p=|q|BR,\\quad \\omega _{\\mathrm{orb}}=\\frac{|q|vB}p=\\frac{|q|B}{\\gamma  m}</span><span class=\"fl-display\">E^2=p^2c^2+m^2c^4,\\quad \\theta _{\\mathrm{beam}}\\sim\\frac1{\\gamma }</span><span class=\"fl-display\">\\omega _c=\\frac32\\frac{c\\gamma ^3}R\\quad \\text{for the standard perpendicular circular estimate}</span>",
+    "heading": "Relativistic motion and synchrotron scales",
+    "major": true
+   },
+   {
+    "body": "<span class=\"fl-display\">D_{\\mathrm{approach}}=\\frac{\\omega }{\\omega_0 }=\\sqrt{\\frac{1+\\beta }{1-\\beta }}=\\gamma (1+\\beta )</span><span class=\"fl-display\">D_{\\mathrm{recede}}=\\sqrt{\\frac{1-\\beta }{1+\\beta }}=\\gamma (1-\\beta )</span><p>For <i>S'</i> moving <i>+v</i><b><i>x</i></b><i>̂</i> under the convention stated in the chapter,</p><span class=\"fl-display\">\\omega '=\\gamma (\\omega -vk_x)=\\gamma \\omega (1-\\beta \\cos \\theta )</span>",
+    "heading": "Relativistic Doppler effect",
+    "major": true
+   },
+   {
+    "body": "<span class=\"fl-display\">K^\\mu=\\left(\\frac{\\omega }c,\\mathbf k\\right),\\quad \\Phi=K_\\mu X^\\mu=\\omega  t-\\mathbf k\\cdot \\mathbf r</span><span class=\"fl-display\">\\omega '=\\gamma (\\omega -vk_x),\\quad  k'_x=\\gamma \\left(k_x-\\frac{v\\omega }{c^2}\\right),\\quad  k'_y=k_y,\\quad  k'_z=k_z</span><span class=\"fl-display\">\\left(\\frac{\\omega }c\\right)^2-k^2=0\\quad \\text{for vacuum light}</span><span class=\"fl-display\">\\cos \\theta '=\\frac{\\cos \\theta -\\beta }{1-\\beta \\cos \\theta },\\quad \\sin \\theta '=\\frac{\\sin \\theta }{\\gamma (1-\\beta \\cos \\theta )}</span>",
+    "heading": "Wave four-vector and aberration",
+    "major": true
+   },
+   {
+    "body": "<span class=\"fl-display\">p_{\\mathrm{rad,abs}}=\\frac Ic,\\quad  p_{\\mathrm{rad,refl}}=\\frac{2I}c\\quad \\text{at normal incidence}</span><span class=\"fl-display\">E_\\gamma =h\\nu=\\hbar \\omega ,\\quad \\mathbf p_\\gamma =\\frac{E_\\gamma }c\\mathbf e_k=\\hbar \\mathbf k</span><span class=\"fl-display\">P_\\gamma ^\\mu=\\hbar  K^\\mu,\\quad \\frac{E_\\gamma ^2}{c^2}-p_\\gamma ^2=0</span>",
+    "heading": "Light momentum and pressure",
+    "major": true
+   },
+   {
+    "body": "<p><b>Aberration:</b> Lorentz-frame dependence of the measured direction of a light ray.</p><p><b>Apparent motion:</b> Retarded-time curve obtained by opening a charge trajectory with a light-speed translation; its transverse curvature gives the far field in the lecture's construction.</p><p><b>Arrival-time compression:</b> Reduction of detector interval because a moving source shortens the path of later emissions.</p><p><b>Beaming:</b> Concentration of radiation into a narrow angular region, typically of order <i>1/γ</i> for an ultrarelativistic charge.</p><p><b>Bremsstrahlung:</b> Broad-spectrum radiation produced when a charged particle is accelerated, especially by deflection in a nuclear electric field.</p><p><b>Critical synchrotron frequency:</b> A characteristic spectral scale proportional to <i>γ<sup>3</sup>c/R</i>, not a single emitted line.</p><p><b>Doppler factor:</b> Ratio of observed frequency to emitted rest-frame frequency for specified relative motion and direction.</p><p><b>Four-vector:</b> A four-component object that transforms under Lorentz transformations like spacetime displacement.</p><p><b>Helicity:</b> Angular-momentum projection along a particle's direction of motion; photon helicity connects circular polarization to <i>±ℏ</i>.</p><p><b>Lightlike:</b> Having zero Minkowski norm, as do vacuum wave and photon four-vectors.</p><p><b>Magnetic rigidity:</b> Momentum per charge, measured by <i>BR=p/|q|</i> for perpendicular circular motion.</p><p><b>Phase invariant:</b> The fact that <i>ω t-</i><b><i>k</i></b><i>·</i><b><i>r</i></b> has the same value for all inertial descriptions of the same event.</p><p><b>Photon:</b> Quantum of the electromagnetic field with energy <i>ℏ ω</i> and momentum <i>ℏ</i> <b><i>k</i></b>.</p><p><b>Radiation pressure:</b> Force per area caused by electromagnetic momentum flux.</p><p><b>Retarded time:</b> Earlier source time whose emitted influence reaches a specified observation event.</p><p><b>Synchrotron radiation:</b> Radiation from relativistic charges following curved paths, commonly in magnetic fields.</p><p><b>Wave four-vector:</b> <i>K<sup>μ</sup>=(ω/c,</i><b><i>k</i></b><i>)</i>, whose Lorentz transformation produces Doppler shift and aberration.</p><p><b>Wave vector:</b> Spatial phase-gradient vector of magnitude <i>2π/λ</i> pointing along propagation.</p>",
+    "heading": "Glossary"
+   }
+  ]
+ }
+]);

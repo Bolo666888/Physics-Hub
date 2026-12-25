@@ -1,0 +1,401 @@
+Feynman.add('2-41', 'lessons', [
+ {
+  "id": "1",
+  "title": "Viscosity",
+  "page": 3,
+  "groups": [
+   {
+    "body": "<p>How does a moving Newtonian fluid transmit shear, and why must the stress depend on deformation rate rather than accumulated shear strain?</p>"
+   },
+   {
+    "body": "<p>Experiments show that an ordinary fluid adheres to a solid boundary: its velocity equals the wall velocity at the interface. In planar shear, neighboring layers with a velocity difference exert tangential stress. For a Newtonian fluid the proportionality coefficient is dynamic viscosity <i>η</i>. A rigid-body rotation must create no viscous shear, so the symmetric velocity gradient, not the full gradient, enters the constitutive law.</p><span class=\"fl-display\">\\tau _{xy}=\\eta \\left(\\frac{\\partial v_x}{\\partial y}+\\frac{\\partial v_y}{\\partial x}\\right),\\quad[\\eta ]=\\mathrm{Pa\\,s},\\quad\\nu=\\frac\\eta \\rho</span>",
+    "heading": "Building the model"
+   },
+   {
+    "body": "<p>Move one plate at speed <i>U</i> over a stationary plate separated by <i>h</i>. In slow steady planar Couette flow, no-slip gives a linear profile <i>v<sub>x</sub>=Uy/h</i>, and measured force per area is <i>η U/h</i>. Generalize by forming the symmetric rate tensor <i>D<sub>ij</sub>=(∂<sub>i</sub> v<sub>j</sub>+∂<sub>j</sub> v<sub>i</sub>)/2</i>; deviatoric viscous stress is <i>2η D<sub>ij</sub></i> for incompressible Newtonian flow. The antisymmetric part represents local rotation and must not dissipate energy. Kinematic viscosity <i>ν</i> measures momentum diffusivity.</p>",
+    "heading": "Derivation"
+   },
+   {
+    "body": "<p>Dynamic viscosity compares shear stress with shear rate and has units of pressure times time. Kinematic viscosity divides out inertia and has diffusion units, area per time. Liquids and gases have different temperature trends, so viscosity values require a stated temperature. Newtonian means linear instantaneous dependence on rate, not zero viscosity or incompressibility.</p>",
+    "heading": "Physical interpretation"
+   },
+   {
+    "body": "<p>Uniform translation and rigid rotation give no viscous shear in an unbounded Newtonian fluid. Reversing the velocity gradient reverses shear stress. The dissipation density <i>2η D<sub>ij</sub>D<sub>ij</sub></i> is nonnegative for <i>η&gt;0</i>. The no-slip profile meets both wall velocities.</p>",
+    "heading": "Independent checks"
+   },
+   {
+    "body": "<p>Some polymer solutions, suspensions, pastes, blood models, and granular mixtures are non-Newtonian and may shear-thin, shear-thicken, yield, or remember history. At rarefied-gas scales the continuum no-slip condition can be replaced by velocity slip. Interfaces may support Marangoni stresses.</p>",
+    "heading": "Domain of validity"
+   },
+   {
+    "body": "<p>Viscosity is not simply resistance to speed; it resists relative motion of neighboring layers. A uniformly translating fluid can move fast with zero shear. The symbol <i>ν</i> is not the same quantity or unit as dynamic viscosity <i>η</i>.</p>",
+    "heading": "Common mistake",
+    "kind": "alert"
+   },
+   {
+    "body": "<p>Viscometers, lubrication, coating, blood flow, microfluidics, polymer processing, and momentum-diffusion estimates all begin with the measured relation between stress and rate of strain.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/2-41T-05-15.webp\" alt=\"Viscosity Layers · viscosity transfers tangential momentum across layers and builds a velocity gradient\"></button><figcaption>No-slip layers transmit shear according to the symmetric velocity gradient.</figcaption></figure>",
+    "heading": "Applications"
+   }
+  ]
+ },
+ {
+  "id": "2",
+  "title": "Viscous flow",
+  "page": 5,
+  "groups": [
+   {
+    "body": "<p>How does the divergence of viscous stress modify Euler's equation, and what exact laminar profiles follow when symmetry removes most terms?</p>"
+   },
+   {
+    "body": "<p>Assume a Newtonian fluid with constant <i>η</i> and, for the simplest equation, constant density and zero divergence. The viscous force per volume is the divergence of viscous stress. Adding it to pressure and body force gives Navier-Stokes. In fully developed planar or pipe flow, velocity has one component depending on one transverse coordinate, so the nonlinear convective term can vanish exactly.</p><span class=\"fl-display\">\\rho \\left[\\frac{\\partial \\mathbf v}{\\partial t}+(\\mathbf v\\cdot \\nabla )\\mathbf v\\right]=-\\nabla  p-\\rho \\nabla \\phi +\\eta \\nabla ^2\\mathbf v,\\quad\\nabla \\cdot \\mathbf v=0</span>",
+    "heading": "Building the model"
+   },
+   {
+    "body": "<p>Take <i>∂<sub>j</sub></i> of <i>2η D<sub>ij</sub></i>. With constant viscosity and incompressibility the result is <i>η</i> ∇ <i><sup>2</sup>v<sub>i</sub></i>. For steady pressure-driven flow in a circular pipe, set <i>v<sub>z</sub>=v(r)</i> and <i>dp/dz=-Δ p/L</i>. The axial equation becomes <i>η(1/r)d(rdv/dr)/dr=dp/dz</i>. Finiteness at the axis and no-slip at <i>r=R</i> give a parabola and <i>Q=π R<sup>4</sup>Δ p/(8η L)</i>. Planar Couette flow instead gives a linear profile when pressure gradient vanishes.</p>",
+    "heading": "Derivation"
+   },
+   {
+    "body": "<p>Viscosity diffuses momentum from fast layers to slow layers and irreversibly converts mechanical energy into heat. The fourth-power pipe-radius dependence makes narrow passages extremely resistive. Pressure-driven and wall-driven flows can be superposed in the linear fully developed regime even though general Navier-Stokes dynamics is nonlinear.</p>",
+    "heading": "Physical interpretation"
+   },
+   {
+    "body": "<p>The pipe profile is maximal at the center, zero at the wall, and symmetric with zero slope at the axis. Reversing <i>Δ p</i> reverses flow. Integrating the parabola gives average speed half the centerline speed. The viscous term has force-per-volume units and opposes sharp velocity gradients.</p>",
+    "heading": "Independent checks"
+   },
+   {
+    "body": "<p>Poiseuille flow requires laminar, fully developed, Newtonian, incompressible motion in a straight uniform tube with no slip. Entrance regions, roughness, turbulence, compliance, and non-Newtonian rheology change the relation. Compressible flow also needs bulk-viscosity and thermodynamic terms.</p>",
+    "heading": "Domain of validity"
+   },
+   {
+    "body": "<p>The nonlinear convective term can vanish for a unidirectional profile even when speed is not small. Conversely, small viscosity does not make the viscous term negligible wherever second derivatives become very large, especially near walls.</p>",
+    "heading": "Common mistake",
+    "kind": "alert"
+   },
+   {
+    "body": "<p>Capillary viscometry, intravenous flow, porous-media analogies, lubrication films, and microchannels exploit exact viscous profiles and their strong geometric scaling.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/2-41T-07-14.webp\" alt=\"Poiseuille Profile · no-slip walls and viscous balance create a parabolic pressure-driven profile\"></button><figcaption>Pressure gradient, viscous diffusion, and wall no-slip create a parabolic pipe profile.</figcaption></figure>",
+    "heading": "Applications"
+   }
+  ]
+ },
+ {
+  "id": "3",
+  "title": "The Reynolds number",
+  "page": 7,
+  "groups": [
+   {
+    "body": "<p>Which dimensionless ratio predicts whether inertia or viscosity organizes a flow, and how can scale-model results be transferred responsibly?</p>"
+   },
+   {
+    "body": "<p>Choose characteristic speed <i>V</i>, length <i>L</i>, density <i>ρ</i>, and dynamic viscosity <i>η</i>. Scale the incompressible Navier-Stokes equation using <b><i>x</i></b> <i>=L</i> <b><i>x</i></b> <i><sup>*</sup></i>, <b><i>v</i></b> <i>=V</i> <b><i>v</i></b> <i><sup>*</sup></i>, and <i>t=(L/V)t<sup>*</sup></i>. The ratio of inertial to viscous terms is the Reynolds number.</p><span class=\"fl-display\">\\mathrm{Re}=\\frac{\\rho  VL}\\eta =\\frac{VL}\\nu,\\quad\\frac{\\partial \\mathbf v^*}{\\partial t^*}+(\\mathbf v^*\\cdot \\nabla ^*)\\mathbf v^*=-\\nabla ^*p^*+\\frac1{\\mathrm{Re}}\\nabla ^{*2}\\mathbf v^*</span>",
+    "heading": "Building the model"
+   },
+   {
+    "body": "<p>Inertia scales as <i>ρ V<sup>2</sup>/L</i>, while viscosity scales as <i>η V/L<sup>2</sup></i>; their ratio is <i>ρ VL/η</i>. If geometrically similar flows share Reynolds number and corresponding boundary conditions, their dimensionless incompressible equations match. At very small Reynolds number, inertia can be neglected and the equations become linear and time-reversible in a special kinematic sense. At large Reynolds number, inertia dominates much of the domain but thin viscous regions remain.</p>",
+    "heading": "Derivation"
+   },
+   {
+    "body": "<p>Reynolds number is a similarity parameter, not a universal transition switch independent of geometry and disturbances. Pipe transition, cylinder shedding, boundary-layer transition, and rotating-cylinder instability have different critical values. A wind-tunnel model must also match Mach number when compressibility matters, and free-surface models may need Froude or Weber similarity.</p>",
+    "heading": "Physical interpretation"
+   },
+   {
+    "body": "<p>The ratio is dimensionless. Increasing speed, size, or density raises it; increasing dynamic viscosity lowers it. Two geometrically similar incompressible flows with matched Reynolds number have matched dimensionless velocity and pressure patterns, not necessarily the same dimensional forces or times.</p>",
+    "heading": "Independent checks"
+   },
+   {
+    "body": "<p>One length and one speed may not characterize a multiscale flow. Non-Newtonian rheology, compressibility, stratification, rotation, surface tension, and heat transfer introduce additional nondimensional groups. Transition also depends on roughness and perturbation amplitude.</p>",
+    "heading": "Domain of validity"
+   },
+   {
+    "body": "<p>Large Reynolds number does not mean viscosity is zero everywhere, and small Reynolds number does not mean the fluid moves slowly in absolute terms. The ratio compares terms for a chosen scale and geometry.</p>",
+    "heading": "Common mistake",
+    "kind": "alert"
+   },
+   {
+    "body": "<p>Wind tunnels, ship basins, microfluidics, sedimentation, biological locomotion, and industrial scale-up use Reynolds matching together with any other relevant similarity parameters.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/2-41T-08-15.webp\" alt=\"Reynolds Regimes · wake / boundary layer · Reynolds number compares inertia with viscosity and organizes flow regimes\"></button><figcaption>Nondimensional inertia-to-viscosity balance organizes dynamically similar regimes.</figcaption></figure>",
+    "heading": "Applications"
+   }
+  ]
+ },
+ {
+  "id": "4",
+  "title": "Flow past a circular cylinder",
+  "page": 9,
+  "groups": [
+   {
+    "body": "<p>Why does cylinder flow pass through steady attached, separated, periodic, turbulent, and drag-crisis regimes as Reynolds number rises?</p>"
+   },
+   {
+    "body": "<p>Place a long circular cylinder of diameter <i>D</i> in a uniform stream <i>V</i>. Define drag coefficient using projected area <i>Dl</i>. No-slip creates wall vorticity; pressure gradients and momentum diffusion determine whether the boundary layer remains attached. Reynolds number organizes a family of regimes, but quoted thresholds are approximate and depend on disturbances and geometry.</p><span class=\"fl-display\">C_D=\\frac{F_D}{\\frac12\\rho  V^2 D l},\\quad\\mathrm{Re}_D=\\frac{\\rho  VD}\\eta ,\\quad F_\\mathrm{Stokes}=6\\pi\\eta  aV</span>",
+    "heading": "Building the model"
+   },
+   {
+    "body": "<p>At very small Reynolds number, viscous diffusion dominates and sphere drag is linear in speed according to Stokes' law. As cylinder Reynolds number grows, symmetric recirculation develops behind the body. Near a few tens, the wake undergoes alternating vortex shedding, forming a Kármán street and time-periodic forces. At higher values, boundary layers transition, separation points shift, and the wake becomes three-dimensional and turbulent. A turbulent boundary layer can resist adverse pressure gradient longer, delaying separation and causing a drag crisis.</p>",
+    "heading": "Derivation"
+   },
+   {
+    "body": "<p>One differential equation supports qualitatively different stable and unstable solutions as one parameter changes. Drag coefficient is not constant over all regimes. Vorticity is produced at the no-slip surface, convected into the wake, and diffused by viscosity. The unsteady lift from alternating shedding can excite structures and audible tones.</p>",
+    "heading": "Physical interpretation"
+   },
+   {
+    "body": "<p>At creeping flow, drag is proportional to <i>V</i>, so a coefficient normalized by <i>V<sup>2</sup></i> scales inversely with Reynolds number. Vortex shedding alternates sign across the centerline. Delayed separation narrows the wake and can reduce pressure drag. Exact thresholds should be reported with experimental conditions.</p><p>Estimate an order of magnitude whenever a numerical scale is available. Agreement among these independent checks is stronger evidence than repeating the same algebra.</p>",
+    "heading": "Independent checks"
+   },
+   {
+    "body": "<p>The long-cylinder approximation neglects end effects. Surface roughness, free-stream turbulence, blockage, compressibility, and cylinder motion shift transitions. Stokes' sphere formula is not a general cylinder drag law, and two-dimensional simulations miss three-dimensional wake instabilities.</p>",
+    "heading": "Domain of validity"
+   },
+   {
+    "body": "<p>Turbulence does not always increase drag coefficient; a turbulent boundary layer can delay separation and sharply lower pressure drag over a transition range. Nor does potential-flow symmetry describe the real wake.</p>",
+    "heading": "Common mistake",
+    "kind": "alert"
+   },
+   {
+    "body": "<p>Chimneys, cables, heat exchangers, bridge members, offshore risers, flow meters, sports balls, and biological appendages all face cylinder-like wakes and vortex-induced vibration.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/2-41T-10-17.webp\" alt=\"Cylinder Wake · wake / boundary layer · Reynolds number compares inertia with viscosity and organizes flow regimes\"></button><figcaption>Cylinder wakes evolve from attached flow through recirculation, shedding, turbulence, and drag crisis.</figcaption></figure>",
+    "heading": "Applications"
+   }
+  ]
+ },
+ {
+  "id": "5",
+  "title": "The limit of zero viscosity",
+  "page": 10,
+  "groups": [
+   {
+    "body": "<p>Why does taking viscosity exactly to zero before solving give a different answer from solving viscous flow and then letting viscosity become small?</p>"
+   },
+   {
+    "body": "<p>Navier-Stokes contains the highest spatial derivative multiplied by <i>ν</i>. A no-slip wall requires velocity to change from wall speed to outer speed across a thin layer. If its thickness is <i>δ</i>, second derivatives scale as <i>V/δ<sup>2</sup></i>, so a small coefficient can multiply a large gradient. This is a singular perturbation rather than an ordinary small correction.</p><span class=\"fl-display\">\\nu\\nabla ^2 v\\sim\\frac{\\nu V}{\\delta ^2},\\quad\\frac{V^2}L\\sim\\frac{\\nu V}{\\delta ^2},\\quad\\frac\\delta  L\\sim\\mathrm{Re}^{-1/2}</span>",
+    "heading": "Building the model"
+   },
+   {
+    "body": "<p>Balance streamwise inertia in an attached boundary layer with transverse viscous diffusion. The estimate gives <i>δ~√(ν L/V)</i>. As <i>ν→0</i>, the layer narrows but wall shear and vorticity need not vanish because gradients grow. Outside the layer, nearly irrotational potential flow can be accurate. Inside and downstream, no-slip, separation, vorticity flux, and dissipation determine drag. Removing viscosity first lowers differential order and discards a boundary condition, changing the mathematical problem.</p>",
+    "heading": "Derivation"
+   },
+   {
+    "body": "<p>The limit is nonuniform in space. Ideal flow can be the correct outer approximation while remaining globally wrong about drag and wake topology. Vortex stretching can transfer motion to ever smaller scales until viscosity becomes effective, so high Reynolds number can support turbulence rather than a smooth inviscid solution.</p>",
+    "heading": "Physical interpretation"
+   },
+   {
+    "body": "<p>The estimate makes the boundary layer thinner at larger Reynolds number. The product <i>ν/δ<sup>2</sup></i> remains comparable with inertia under the balance. No-slip and outer velocity are both satisfied only by a layered solution. Energy dissipation can remain finite as gradients intensify.</p>",
+    "heading": "Independent checks"
+   },
+   {
+    "body": "<p>The square-root scaling is a laminar order estimate for an attached layer, not a universal turbulent thickness law. Separation invalidates simple parallel-layer assumptions. Mathematical zero-viscosity convergence depends on boundaries, smoothness, and time interval.</p>",
+    "heading": "Domain of validity"
+   },
+   {
+    "body": "<p>Setting <i>η=0</i> in the equation is not automatically the same as the physical limit <i>η→0<sup>+</sup></i>. The order of solving and taking the limit matters because the highest derivative and wall boundary conditions disappear.</p>",
+    "heading": "Common mistake",
+    "kind": "alert"
+   },
+   {
+    "body": "<p>Airfoil outer flow, drag reduction, separation control, turbulence theory, numerical wall models, and asymptotic matching all depend on the singular zero-viscosity limit.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/2-41T-12-15.webp\" alt=\"Boundary Layer Limit · wake / boundary layer · Reynolds number compares inertia with viscosity and organizes flow regimes\"></button><figcaption>A shrinking wall layer keeps the viscous highest derivative finite as viscosity becomes small.</figcaption></figure>",
+    "heading": "Applications"
+   }
+  ]
+ },
+ {
+  "id": "6",
+  "title": "Couette flow",
+  "page": 12,
+  "groups": [
+   {
+    "body": "<p>How can concentric-cylinder flow be exactly laminar at low rotation yet become cellular, wavy, and turbulent as rotation increases?</p>"
+   },
+   {
+    "body": "<p>Fluid fills the annulus between coaxial cylinders of radii <i>a&lt;b</i>, angular velocities <i>Ω<sub>a</sub>,Ω<sub>b</sub></i>, and length <i>l</i>. For steady axisymmetric azimuthal base flow, <i>v<sub>θ</sub>=v<sub>θ</sub>(r)</i>. No-slip fixes both boundary speeds. Constant torque across cylindrical surfaces determines the radial profile. Stability depends on the distribution of angular momentum, not only on relative angular speed.</p><span class=\"fl-display\">v_\\theta (r)=Ar+\\frac Br,\\quad|\\mathcal T|=4\\pi\\eta  l|B|,\\quad\\omega (r)=\\frac{v_\\theta }r=A+\\frac B{r^2}</span>",
+    "heading": "Building the model"
+   },
+   {
+    "body": "<p>For purely azimuthal steady flow, the relevant shear is <i>τ<sub>rθ</sub>=η(dv<sub>θ</sub>/dr-v<sub>θ</sub>/r)=η r d(v<sub>θ</sub>/r)/dr</i>. Since <i>τ<sub>rθ</sub>=-2η B/r<sup>2</sup></i>, the signed torque associated with an outward-normal traction convention is <i>-4πη lB</i>; its measurable magnitude is <i>4πη l|B|</i>. Constancy of that torque gives angular velocity as a constant plus an inverse-square term and tangential speed as <i>Ar+B/r</i>. Boundary values determine <i>A,B</i>. If the inner cylinder rotates sufficiently fast, radially displaced fluid can find itself centrifugally mismatched, leading to axisymmetric Taylor vortices, then wavy vortices and turbulence.</p>",
+    "heading": "Derivation"
+   },
+   {
+    "body": "<p>The laminar profile may depend only on boundary angular velocities, but its stability distinguishes inner-driven from outer-driven configurations because angular momentum changes differently with radius. A simple apparatus therefore displays bifurcations from steady base flow to organized secondary cells, time-dependent waves, and chaotic motion.</p>",
+    "heading": "Physical interpretation"
+   },
+   {
+    "body": "<p>Rigid co-rotation has <i>B=0</i>, <i>v<sub>θ</sub>=Ω r</i>, and zero viscous shear. The profile meets both no-slip boundaries. Torque magnitude is proportional to viscosity, length, and the magnitude of the angular-velocity difference with a geometry factor; its sign depends on which body's torque and which surface normal are chosen. Swapping which cylinder rotates need not preserve stability.</p>",
+    "heading": "Independent checks"
+   },
+   {
+    "body": "<p>End plates drive secondary circulation unless aspect ratio is large or corrections are made. Exact thresholds depend on radius ratio, axial periodicity, imperfections, and definitions of rotation Reynolds or Taylor number. The displayed base solution assumes Newtonian incompressible laminar motion.</p>",
+    "heading": "Domain of validity"
+   },
+   {
+    "body": "<p>Equal relative angular speed does not guarantee equal stability. Centrifugal effects depend on the absolute radial angular-momentum profile. Also, Couette flow can mean planar wall-driven shear, whereas this section's striking transitions concern cylindrical Taylor-Couette flow.</p>",
+    "heading": "Common mistake",
+    "kind": "alert"
+   },
+   {
+    "body": "<p>Rotational viscometers, bearing clearances, mixers, astrophysical shear analogs, and laboratory studies of hydrodynamic instability use Couette geometry.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/2-41T-14-22.webp\" alt=\"Couette Flow · viscosity transfers tangential momentum across layers and builds a velocity gradient\"></button><figcaption>Concentric-cylinder base shear destabilizes into Taylor cells, waves, and turbulence.</figcaption></figure>",
+    "heading": "Applications"
+   }
+  ]
+ },
+ {
+  "id": "examples",
+  "title": "Worked examples and concept checks",
+  "page": 14,
+  "groups": [
+   {
+    "body": "<p><b>Problem.</b> Two plates of area <i>A</i> are separated by <i>h</i>; the upper moves at <i>U</i>. Find force.</p><p><b>Plan.</b> Use linear no-slip Couette shear.</p><p><b>Solution.</b> <i>v<sub>x</sub>=Uy/h</i>, <i>τ=η U/h</i>, and <i>F=η AU/h</i>.</p><p><b>Interpretation.</b> The experiment directly measures dynamic viscosity.</p><p><b>Verification.</b> Force reverses with <i>U</i> and vanishes for common translation.</p><p><b>Extension.</b> Double the gap while holding all else fixed.</p>",
+    "heading": "Worked Example 1 - Planar viscosity measurement",
+    "kind": "example"
+   },
+   {
+    "body": "<p><b>Problem.</b> A fluid has <i>η=0.90 Pa s</i> and <i>ρ=900 kg m<sup>−3</sup></i>.</p><p><b>Plan.</b> Compute <i>ν=η/ρ</i>.</p><p><b>Solution.</b> <i>ν=1.0×10<sup>−3</sup> m<sup>2</sup> s<sup>−1</sup></i>.</p><p><b>Interpretation.</b> Momentum diffuses much faster than in water.</p><p><b>Verification.</b> The units are area per time.</p><p><b>Extension.</b> At fixed <i>η</i>, halve density.</p>",
+    "heading": "Worked Example 2 - Dynamic to kinematic viscosity",
+    "kind": "example"
+   },
+   {
+    "body": "<p><b>Problem.</b> Let <b><i>v</i></b> <i>=</i> <b><i>Ω</i></b> <i>×</i> <b><i>r</i></b>. Evaluate the symmetric velocity gradient.</p><p><b>Plan.</b> Differentiate and add transpose.</p><p><b>Solution.</b> The gradient is antisymmetric, so <i>D<sub>ij</sub>=0</i> and deviatoric viscous stress vanishes.</p><p><b>Interpretation.</b> Viscosity resists deformation rate, not rotation itself.</p><p><b>Verification.</b> Neighbor distances remain fixed.</p><p><b>Extension.</b> Add radial differential rotation.</p>",
+    "heading": "Worked Example 3 - Rigid rotation stress test",
+    "kind": "example"
+   },
+   {
+    "body": "<p><b>Problem.</b> A pipe of radius <i>R</i> has pressure drop <i>Δ p</i> over length <i>L</i>.</p><p><b>Plan.</b> Solve the fully developed axial Navier-Stokes equation.</p><p><b>Solution.</b> <i>v<sub>z</sub>(r)=Δ p(R<sup>2</sup>-r<sup>2</sup>)/(4η L)</i>.</p><p><b>Interpretation.</b> No-slip and radial momentum diffusion create a parabola.</p><p><b>Verification.</b> The wall speed is zero and center slope vanishes.</p><p><b>Extension.</b> Find the centerline speed.</p>",
+    "heading": "Worked Example 4 - Poiseuille profile",
+    "kind": "example"
+   },
+   {
+    "body": "<p><b>Problem.</b> Integrate the Poiseuille profile.</p><p><b>Plan.</b> Use <i>Q=∫<sub>0</sub><sup>R</sup> v<sub>z</sub> 2π r dr</i>.</p><p><b>Solution.</b> <i>Q=π R<sup>4</sup>Δ p/(8η L)</i>.</p><p><b>Interpretation.</b> A modest radius change strongly affects conductance.</p><p><b>Verification.</b> Average speed is half the center speed.</p><p><b>Extension.</b> Predict the factor when radius doubles.</p>",
+    "heading": "Worked Example 5 - Pipe flow rate",
+    "kind": "example"
+   },
+   {
+    "body": "<p><b>Problem.</b> Water with <i>ν=10<sup>−6</sup> m<sup>2</sup> s<sup>−1</sup></i> flows at <i>0.5 m s<sup>−1</sup></i> past a <i>2 cm</i> cylinder.</p><p><b>Plan.</b> Use <i>Re=VL/ν</i>.</p><p><b>Solution.</b> <i>Re=0.5(0.02)/10<sup>−6</sup>=10<sup>4</sup></i>.</p><p><b>Interpretation.</b> Inertia dominates the outer scale, but viscosity remains crucial at the wall.</p><p><b>Verification.</b> The number is dimensionless.</p><p><b>Extension.</b> Find the speed for <i>Re=1</i>.</p>",
+    "heading": "Worked Example 6 - Reynolds estimate",
+    "kind": "example"
+   },
+   {
+    "body": "<p><b>Problem.</b> A one-tenth-scale incompressible model uses the same fluid as the full object. Match Reynolds number.</p><p><b>Plan.</b> Set <i>V<sub>m</sub>L<sub>m</sub>=V<sub>f</sub>L<sub>f</sub></i>.</p><p><b>Solution.</b> With <i>L<sub>m</sub>=L<sub>f</sub>/10</i>, the model speed must be <i>V<sub>m</sub>=10V<sub>f</sub></i>.</p><p><b>Interpretation.</b> Small models may require impractically high speed when fluid properties are fixed.</p><p><b>Verification.</b> Both Reynolds numbers match.</p><p><b>Extension.</b> Choose a different viscosity instead.</p>",
+    "heading": "Worked Example 7 - Similarity scaling",
+    "kind": "example"
+   },
+   {
+    "body": "<p><b>Problem.</b> A small sphere of radius <i>a</i> settles slowly under effective downward force <i>F</i>.</p><p><b>Plan.</b> Balance force with Stokes drag.</p><p><b>Solution.</b> At terminal speed, <i>F=6πη aV<sub>t</sub></i>, so <i>V<sub>t</sub>=F/(6πη a)</i>.</p><p><b>Interpretation.</b> Creeping-flow drag is linear in speed.</p><p><b>Verification.</b> Higher viscosity lowers terminal speed.</p><p><b>Extension.</b> Insert buoyancy-corrected weight for <i>F</i>.</p>",
+    "heading": "Worked Example 8 - Stokes settling",
+    "kind": "example"
+   },
+   {
+    "body": "<p><b>Problem.</b> A measured cylinder drag is <i>F<sub>D</sub></i>. Form <i>C<sub>D</sub></i>.</p><p><b>Plan.</b> Normalize with dynamic pressure and projected area.</p><p><b>Solution.</b> <i>C<sub>D</sub>=F<sub>D</sub>/(ρ V<sup>2</sup>Dl/2)</i>.</p><p><b>Interpretation.</b> The dimensionless value can be compared across matched regimes.</p><p><b>Verification.</b> Numerator and denominator are forces.</p><p><b>Extension.</b> Explain why <i>C<sub>D</sub></i> changes with Reynolds number.</p>",
+    "heading": "Worked Example 9 - Cylinder drag coefficient",
+    "kind": "example"
+   },
+   {
+    "body": "<p><b>Problem.</b> Estimate laminar boundary-layer thickness after distance <i>L</i>.</p><p><b>Plan.</b> Balance convection and transverse diffusion.</p><p><b>Solution.</b> <i>δ~√(ν L/V)=L/√(Re<sub>L</sub>)</i>.</p><p><b>Interpretation.</b> The small-viscosity region becomes thin, not absent.</p><p><b>Verification.</b> Higher speed makes it thinner.</p><p><b>Extension.</b> Estimate wall shear scaling <i>η V/δ</i>.</p>",
+    "heading": "Worked Example 10 - Boundary-layer thickness",
+    "kind": "example"
+   },
+   {
+    "body": "<p><b>Problem.</b> If <i>δ ∝ √(ν)</i>, estimate <i>ν∂<sub>y</sub><sup>2</sup>v</i>.</p><p><b>Plan.</b> Use <i>∂<sub>y</sub><sup>2</sup>v~ V/δ<sup>2</sup></i>.</p><p><b>Solution.</b> <i>ν V/δ<sup>2</sup></i> remains finite because <i>δ<sup>2</sup> ∝ ν</i>.</p><p><b>Interpretation.</b> Small viscosity can multiply large curvature.</p><p><b>Verification.</b> The balance matches outer inertial scale.</p><p><b>Extension.</b> Explain why dropping viscosity first loses no-slip.</p>",
+    "heading": "Worked Example 11 - Singular viscous term",
+    "kind": "example"
+   },
+   {
+    "body": "<p><b>Problem.</b> An annular base flow has no radial or axial velocity. Find its general tangential form.</p><p><b>Plan.</b> Use constant torque or solve the azimuthal viscous equation.</p><p><b>Solution.</b> <i>v<sub>θ</sub>=Ar+B/r</i>, with <i>A,B</i> fixed by <i>v<sub>θ</sub>(a)=aΩ<sub>a</sub></i> and <i>v<sub>θ</sub>(b)=bΩ<sub>b</sub></i>.</p><p><b>Interpretation.</b> Rigid rotation and free-vortex-like shear form the basis.</p><p><b>Verification.</b> Co-rotation gives <i>B=0</i>.</p><p><b>Extension.</b> Derive the torque from <i>B</i>.</p>",
+    "heading": "Worked Example 12 - Cylindrical Couette profile",
+    "kind": "example"
+   },
+   {
+    "body": "<p><b>Problem.</b> Compare rapidly rotating inner and outer cylinders.</p><p><b>Plan.</b> Track angular momentum of a radially displaced ring.</p><p><b>Solution.</b> Inner-driven profiles can place lower angular momentum outside higher angular momentum, allowing centrifugal exchange and Taylor cells; outer-driven angular momentum often increases outward and is more stable.</p><p><b>Interpretation.</b> Relative speed alone does not set stability.</p><p><b>Verification.</b> The laminar base profiles may look equally simple while their perturbations behave differently.</p><p><b>Extension.</b> Describe the observed sequence to wavy and turbulent states.</p>",
+    "heading": "Worked Example 13 - Taylor instability intuition",
+    "kind": "example"
+   },
+   {
+    "body": "<p><b>Question.</b> Why does viscosity vanish for rigid rotation in the constitutive law?</p>",
+    "heading": "Concept Check 1",
+    "kind": "check",
+    "answer": "<p><b>Answer.</b> Rigid rotation has an antisymmetric velocity gradient and zero symmetric rate of deformation.</p>"
+   },
+   {
+    "body": "<p><b>Question.</b> What is the difference between <i>η</i> and <i>ν</i>?</p>",
+    "heading": "Concept Check 2",
+    "kind": "check",
+    "answer": "<p><b>Answer.</b> Dynamic viscosity relates stress to shear rate; kinematic viscosity is <i>η/ρ</i> and measures momentum diffusivity.</p>"
+   },
+   {
+    "body": "<p><b>Question.</b> Why is pipe conductance so sensitive to radius?</p>",
+    "heading": "Concept Check 3",
+    "kind": "check",
+    "answer": "<p><b>Answer.</b> Poiseuille integration gives a fourth-power radius dependence.</p>"
+   },
+   {
+    "body": "<p><b>Question.</b> Does high Reynolds number permit viscosity to be erased everywhere?</p>",
+    "heading": "Concept Check 4",
+    "kind": "check",
+    "answer": "<p><b>Answer.</b> No. Thin wall and wake regions develop large gradients that keep viscous effects finite.</p>"
+   },
+   {
+    "body": "<p><b>Question.</b> Why can a turbulent boundary layer reduce cylinder pressure drag?</p>",
+    "heading": "Concept Check 5",
+    "kind": "check",
+    "answer": "<p><b>Answer.</b> It can carry higher-momentum fluid toward the wall and delay separation, narrowing the wake.</p>"
+   },
+   {
+    "body": "<p><b>Question.</b> Why is the zero-viscosity limit singular?</p>",
+    "heading": "Concept Check 6",
+    "kind": "check",
+    "answer": "<p><b>Answer.</b> Viscosity multiplies the highest derivative and removing it changes differential order and admissible wall conditions.</p>"
+   },
+   {
+    "body": "<p><b>Question.</b> Why do inner-driven and outer-driven Couette flow have different stability?</p>",
+    "heading": "Concept Check 7",
+    "kind": "check",
+    "answer": "<p><b>Answer.</b> Centrifugal stability depends on the radial angular-momentum distribution, not merely relative rotation.</p>"
+   }
+  ]
+ },
+ {
+  "id": "review",
+  "title": "Review and reference",
+  "page": 25,
+  "groups": [
+   {
+    "body": "<p>Viscosity responds to rate of deformation, not absolute speed or rigid rotation. Dynamic viscosity and kinematic viscosity differ by density and have different units. No-slip is stronger than the inviscid no-penetration condition. The nonlinear Navier-Stokes term can vanish exactly for some unidirectional profiles; this does not make the general theory linear. Reynolds number is geometry- and scale-dependent, and other physics requires other dimensionless numbers. High Reynolds number leaves thin viscous regions rather than erasing viscosity globally. Turbulent transition can sometimes lower pressure drag by delaying separation. Exact zero viscosity and the limit of small positive viscosity are different boundary-value problems. Couette stability depends on absolute angular-momentum distribution, not relative wall speed alone.</p>",
+    "heading": "Common mistake",
+    "kind": "alert"
+   },
+   {
+    "body": "<p>Newtonian viscous stress is proportional to the symmetric velocity gradient, with <i>η</i> measuring dynamic resistance and <i>ν=η/ρ</i> momentum diffusion. Its divergence adds <i>η</i> ∇ <i><sup>2</sup></i> <b><i>v</i></b> to incompressible Navier-Stokes. Symmetry yields linear wall-driven Couette flow and parabolic pressure-driven Poiseuille flow with <i>Q ∝ R<sup>4</sup></i>. Nondimensionalization produces Reynolds number, a conditional similarity parameter. Cylinder flow changes through recirculation, periodic vortex shedding, three-dimensional turbulence, boundary-layer transition, and drag crisis. The limit <i>η→0<sup>+</sup></i> is singular because wall gradients grow while layers shrink, leaving finite vorticity and stress effects. Annular Couette flow has base form <i>Ar+B/r</i>; centrifugal instability of inner-driven profiles produces Taylor vortices, waves, and turbulence without changing the governing equations.</p>",
+    "heading": "Chapter summary",
+    "major": true
+   },
+   {
+    "heading": "Formula sheet",
+    "kind": "part",
+    "body": ""
+   },
+   {
+    "body": "<span class=\"fl-display\">\\tau _{xy}=\\eta \\left(\\frac{\\partial v_x}{\\partial y}+\\frac{\\partial v_y}{\\partial x}\\right),\\quad[\\eta ]=\\mathrm{Pa\\,s},\\quad\\nu=\\frac\\eta \\rho</span>",
+    "heading": "41-1 Viscosity"
+   },
+   {
+    "body": "<span class=\"fl-display\">\\rho \\left[\\frac{\\partial \\mathbf v}{\\partial t}+(\\mathbf v\\cdot \\nabla )\\mathbf v\\right]=-\\nabla  p-\\rho \\nabla \\phi +\\eta \\nabla ^2\\mathbf v,\\quad\\nabla \\cdot \\mathbf v=0</span>",
+    "heading": "41-2 Viscous flow"
+   },
+   {
+    "body": "<span class=\"fl-display\">\\mathrm{Re}=\\frac{\\rho  VL}\\eta =\\frac{VL}\\nu,\\quad\\frac{\\partial \\mathbf v^*}{\\partial t^*}+(\\mathbf v^*\\cdot \\nabla ^*)\\mathbf v^*=-\\nabla ^*p^*+\\frac1{\\mathrm{Re}}\\nabla ^{*2}\\mathbf v^*</span>",
+    "heading": "41-3 The Reynolds number"
+   },
+   {
+    "body": "<span class=\"fl-display\">C_D=\\frac{F_D}{\\frac12\\rho  V^2 D l},\\quad\\mathrm{Re}_D=\\frac{\\rho  VD}\\eta ,\\quad F_\\mathrm{Stokes}=6\\pi\\eta  aV</span>",
+    "heading": "41-4 Flow past a circular cylinder"
+   },
+   {
+    "body": "<span class=\"fl-display\">\\nu\\nabla ^2 v\\sim\\frac{\\nu V}{\\delta ^2},\\quad\\frac{V^2}L\\sim\\frac{\\nu V}{\\delta ^2},\\quad\\frac\\delta  L\\sim\\mathrm{Re}^{-1/2}</span>",
+    "heading": "41-5 The limit of zero viscosity"
+   },
+   {
+    "body": "<span class=\"fl-display\">v_\\theta (r)=Ar+\\frac Br,\\quad|\\mathcal T|=4\\pi\\eta  l|B|,\\quad\\omega (r)=\\frac{v_\\theta }r=A+\\frac B{r^2}</span>",
+    "heading": "41-6 Couette flow"
+   },
+   {
+    "body": "<ul><li><b>No-slip.</b> Equality of fluid and solid velocity at their interface.</li><li><b>Dynamic viscosity.</b> Coefficient relating Newtonian shear stress to shear rate.</li><li><b>Kinematic viscosity.</b> Dynamic viscosity divided by density; momentum diffusivity.</li><li><b>Rate-of-deformation tensor.</b> Symmetric part of velocity gradient.</li><li><b>Navier-Stokes equation.</b> Newtonian momentum balance including viscous stress.</li><li><b>Poiseuille flow.</b> Fully developed pressure-driven laminar flow in a tube or channel.</li><li><b>Reynolds number.</b> Dimensionless ratio of inertial to viscous effects.</li><li><b>Dynamic similarity.</b> Matching nondimensional equations, geometry, and boundaries.</li><li><b>Creeping flow.</b> Very-low-Reynolds flow dominated by viscosity.</li><li><b>Drag coefficient.</b> Drag normalized by dynamic pressure and reference area.</li><li><b>Kármán street.</b> Alternating vortex train shed from a bluff body.</li><li><b>Drag crisis.</b> Sharp drag-coefficient change associated with boundary-layer transition and delayed separation.</li><li><b>Boundary layer.</b> Thin region of strong velocity gradient next to a surface.</li><li><b>Singular perturbation.</b> Small-parameter problem whose limiting equation loses order or boundary conditions.</li><li><b>Couette flow.</b> Shear flow driven by relative wall motion.</li><li><b>Taylor vortex.</b> Toroidal secondary cell arising from centrifugal instability in annular flow.</li><li><b>Bifurcation.</b> Qualitative change in solution or stability as a parameter crosses a threshold.</li></ul>",
+    "heading": "Glossary",
+    "major": true
+   }
+  ]
+ }
+]);

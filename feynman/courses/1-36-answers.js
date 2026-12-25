@@ -1,0 +1,602 @@
+Feynman.add('1-36', 'answers', {
+ "MCQ-01": {
+  "answer": "A",
+  "page": 6,
+  "why": "<p>The local emitted spectrum is held fixed while the surround changes. A different appearance therefore reveals relational adaptation or neural comparison rather than a new local optical component.</p><p>Context changes how the same receptor input is encoded and interpreted.</p>",
+  "other": {
+   "B": "<p>A surrounding field does not insert a spectral line into the center.</p>",
+   "C": "<p>Corneal dispersion would depend on wavelength and geometry, not surrounding color.</p>",
+   "D": "<p>Individual photon energies in the center are unchanged.</p>"
+  }
+ },
+ "MCQ-02": {
+  "answer": "C",
+  "page": 6,
+  "why": "<p>The lamp and printed pattern are achromatic, but rotation creates different temporal sequences across retinal locations. Unequal temporal filtering among channels can generate weak color appearances.</p><p>It identifies spatiotemporal processing as the changed variable.</p>",
+  "other": {
+   "A": "<p>Mechanical rotation does not make black pigment emit colored photons.</p>",
+   "B": "<p>Lens dispersion does not account for direction-dependent temporal color reversal.</p>",
+   "D": "<p>Rods do not transform into three pigment classes.</p>"
+  }
+ },
+ "MCQ-03": {
+  "answer": "B",
+  "page": 7,
+  "why": "<p>An opponent channel increases with one cone signal and decreases with another. The signed difference <i>L-M</i> has exactly that structure.</p><p>Opposite signs make it a red-green-like comparison.</p>",
+  "other": {
+   "A": "<p><i>L+M</i> is luminance-like because both inputs have the same sign.</p>",
+   "C": "<p>A product is not the usual first-order opponent transform.</p>",
+   "D": "<p>Division by a signed difference is neither universal nor stable near equality.</p>"
+  }
+ },
+ "MCQ-04": {
+  "answer": "D",
+  "page": 7,
+  "why": "<p>Receptor number constrains matching dimensionality, not the final phenomenology. Retinal and cortical pathways recode cone responses into opponent, luminance, spatial, and contextual signals.</p><p>Signal transformation explains why yellow is not felt as two separable cone sensations.</p>",
+  "other": {
+   "A": "<p>Cone pigments absorb photons and initiate transduction.</p>",
+   "B": "<p>The three cone sensitivities differ while overlapping.</p>",
+   "C": "<p>Receptor transduction precedes higher perception.</p>"
+  }
+ },
+ "MCQ-05": {
+  "answer": "C",
+  "page": 7,
+  "why": "<p>The retina develops from neural tissue and contains layered circuits. Photoreceptor outputs are combined before ganglion-cell action potentials enter the optic nerve.</p><p>Pretransmission computation is the intended anatomical and functional point.</p>",
+  "other": {
+   "A": "<p>Cornea and lens form an image on the retina.</p>",
+   "B": "<p>The retina contains sensory receptors and interneurons, not only motor neurons.</p>",
+   "D": "<p>Full object recognition is distributed beyond the retina.</p>"
+  }
+ },
+ "MCQ-06": {
+  "answer": "A",
+  "page": 7,
+  "why": "<p>Recognizable spatial correlations help the visual system estimate illumination and surface reflectance. A plausible scene can therefore support constancy-like inferences unavailable in random patches.</p><p>It explains richness through interpretation of correlated spatial information.</p>",
+  "other": {
+   "B": "<p>Neural recognition cannot modify emitted source spectra.</p>",
+   "C": "<p>The apparatus still has only its two physical illuminants.</p>",
+   "D": "<p>Random patches contain light; they lack the same scene constraints.</p>"
+  }
+ },
+ "MCQ-07": {
+  "answer": "D",
+  "page": 8,
+  "why": "<p>Direct subtraction gives</p><span data-pending=\"1-36A-08-26\"></span><p>It uses the signed opponent difference.</p>",
+  "other": {
+   "A": "<p><i>1.1</i> is the sum <i>L+M</i>.</p>",
+   "B": "<p>The sign is reversed relative to the defined expression.</p>",
+   "C": "<p><i>0.28</i> is the product.</p>"
+  }
+ },
+ "MCQ-08": {
+  "answer": "B",
+  "page": 8,
+  "why": "<p>The largest index change normally occurs at the air-cornea boundary, giving it most of the eye's refractive power. The lens fine-tunes focus by accommodation.</p><p>Curvature plus strong index contrast makes the cornea dominant.</p>",
+  "other": {
+   "A": "<p>The optic nerve carries neural output and is not an optical surface.</p>",
+   "C": "<p>Iris pigment controls neither curvature nor principal optical power.</p>",
+   "D": "<p>The retinal interface is not the main focusing element.</p>"
+  }
+ },
+ "MCQ-09": {
+  "answer": "D",
+  "page": 8,
+  "why": "<p>Water's refractive index is close to corneal tissue, greatly reducing bending at the external surface. The remaining lens power is insufficient for normal retinal focus.</p><p>It identifies the lost index contrast and corneal power.</p>",
+  "other": {
+   "A": "<p>Brief water exposure does not destroy the crystalline lens.</p>",
+   "B": "<p>Neural firing can continue while the optical image is blurred.</p>",
+   "C": "<p>Diffraction does not become zero and would not explain defocus.</p>"
+  }
+ },
+ "MCQ-10": {
+  "answer": "C",
+  "page": 8,
+  "why": "<p>Accommodation changes crystalline-lens shape and effective optical power so near and far objects can be focused onto a nearly fixed retinal plane.</p><p>Adjustable lens power is the definition of accommodation.</p>",
+  "other": {
+   "A": "<p>Optic-nerve routing does not change for target distance.</p>",
+   "B": "<p>Photopigment classes remain the same.</p>",
+   "D": "<p>Ordinary accommodation does not alter corneal chemistry.</p>"
+  }
+ },
+ "MCQ-11": {
+  "answer": "A",
+  "page": 9,
+  "why": "<p>Circular area scales as diameter squared:</p><span data-pending=\"1-36A-09-25\"></span><p>Halving diameter quarters area and ideal collected power.</p>",
+  "other": {
+   "B": "<p>It treats area as proportional to diameter.</p>",
+   "C": "<p>Constriction cannot double the aperture area.</p>",
+   "D": "<p>This is the reciprocal of the actual change.</p>"
+  }
+ },
+ "MCQ-12": {
+  "answer": "D",
+  "page": 9,
+  "why": "<p>A smaller aperture blocks marginal rays, often reducing aberration and increasing depth of field. Extreme narrowing eventually makes diffraction more important.</p><p>It states the main optical benefits with appropriate conditions.</p>",
+  "other": {
+   "A": "<p>Diffraction grows as aperture becomes very small.</p>",
+   "B": "<p>Pupil muscles do not create photoreceptors.</p>",
+   "C": "<p>A smaller area collects less light.</p>"
+  }
+ },
+ "MCQ-13": {
+  "answer": "D",
+  "page": 9,
+  "why": "<p>Some retinal fibers feed pretectal and other control pathways rather than contributing only to conscious visual cortex. These pathways drive automatic adjustments of optics and alignment.</p><p>It lists the relevant closed-loop functions.</p>",
+  "other": {
+   "A": "<p>Neural feedback cannot create optical wavelengths.</p>",
+   "B": "<p>Conscious naming involves wider networks.</p>",
+   "C": "<p>The pathways discussed are visual and oculomotor.</p>"
+  }
+ },
+ "MCQ-14": {
+  "answer": "B",
+  "page": 10,
+  "why": "<p>Selective fiber crossing groups information by visual hemifield. The left hemisphere receives primarily the right visual field from both eyes.</p><p>It follows the standard hemifield-routing rule.</p>",
+  "other": {
+   "A": "<p>Post-chiasmal organization combines information from the two eyes.</p>",
+   "C": "<p>The left visual field goes mainly to the right hemisphere.</p>",
+   "D": "<p>Peripheral as well as foveal information follows the pathways.</p>"
+  }
+ },
+ "MCQ-15": {
+  "answer": "C",
+  "page": 10,
+  "why": "<p>Retinotopy preserves neighborhood relationships from retina into neural maps. The scale is strongly distorted, so it is not a photographic projection.</p><p>Approximate adjacency preservation defines retinotopy.</p>",
+  "other": {
+   "A": "<p>Different neurons sample different positions and features.</p>",
+   "B": "<p>Foveal magnification alone disproves uniform geometry.</p>",
+   "D": "<p>Optic-chiasm crossing is compatible with ordered maps.</p>"
+  }
+ },
+ "MCQ-16": {
+  "answer": "A",
+  "page": 10,
+  "why": "<p>Fine central vision receives more ganglion-cell and cortical resources per degree of visual angle than peripheral vision. This allocation is called foveal cortical magnification.</p><p>It states representational enlargement rather than optical enlargement.</p>",
+  "other": {
+   "B": "<p>The fovea is a detector region, not a magnifying lens.</p>",
+   "C": "<p>Both central and peripheral signals reach cortex.</p>",
+   "D": "<p>Fixation does not require a focal-length jump at the cornea.</p>"
+  }
+ },
+ "MCQ-17": {
+  "answer": "B",
+  "page": 10,
+  "why": "<p>Regrown axons recovered ordered connections, yet systematic reversed behavior after eye rotation persisted. This indicates strong positional guidance and incomplete behavioral compensation in that experimental system.</p><p>It gives the appropriately limited developmental conclusion.</p>",
+  "other": {
+   "A": "<p>Persistent reversal contradicts complete remapping.</p>",
+   "C": "<p>Ordered regrowth supports rather than excludes biochemical cues.</p>",
+   "D": "<p>One species and preparation cannot establish universal anatomy.</p>"
+  }
+ },
+ "MCQ-18": {
+  "answer": "D",
+  "page": 11,
+  "why": "<p>Conjugate movements rotate both eyes leftward or rightward together to shift gaze while maintaining binocular alignment.</p><p>Same-direction paired motion defines conjugacy here.</p>",
+  "other": {
+   "A": "<p>Simultaneous outward rotation is not the normal conjugate command.</p>",
+   "B": "<p>Closing one eye is not part of the definition.</p>",
+   "C": "<p>Pupil response is a separate motor function.</p>"
+  }
+ },
+ "MCQ-19": {
+  "answer": "C",
+  "page": 11,
+  "why": "<p>Vergence changes the angle between the two visual axes, typically converging for near targets and becoming more parallel for distant targets.</p><p>Depth-dependent binocular alignment is vergence's central role.</p>",
+  "other": {
+   "A": "<p>Ultraviolet sensitivity depends on photopigments.</p>",
+   "B": "<p>Blind-spot filling is perceptual inference.</p>",
+   "D": "<p>Corneal tissue does not generate optic-nerve spikes in this way.</p>"
+  }
+ },
+ "MCQ-20": {
+  "answer": "A",
+  "page": 11,
+  "why": "<p>Optical power in diopters is inverse focal length in meters:</p><span data-pending=\"1-36A-11-28\"></span><p>It performs the reciprocal with proper units.</p>",
+  "other": {
+   "B": "<p>It repeats focal length rather than optical power.</p>",
+   "C": "<p>It is not the reciprocal of <i>0.020</i>.</p>",
+   "D": "<p>It introduces an extra factor of ten.</p>"
+  }
+ },
+ "MCQ-21": {
+  "answer": "B",
+  "page": 11,
+  "why": "<p>Rod outer segments contain stacks of membrane discs carrying dense rhodopsin. This geometry provides large absorbing area within a narrow receptor.</p><p>It names rhodopsin's characteristic cellular location.</p>",
+  "other": {
+   "A": "<p>Iris muscle controls pupil size and does not store rod pigment.</p>",
+   "C": "<p>Cornea is transparent focusing tissue.</p>",
+   "D": "<p>Myelin supports axons and is not the visual-pigment reservoir.</p>"
+  }
+ },
+ "MCQ-22": {
+  "answer": "C",
+  "page": 12,
+  "why": "<p>Retinal is bound within an opsin and undergoes light-driven isomerization. This conformational change triggers the rod or cone signaling cascade.</p><p>Retinal is the photon-responsive chromophore.</p>",
+  "other": {
+   "A": "<p>Melanin absorbs broadly but is not the rhodopsin chromophore.</p>",
+   "B": "<p>Sodium is an ion involved in currents, not the photoisomerizing molecule.</p>",
+   "D": "<p>Collagen supplies structure, not visual-pigment photochemistry.</p>"
+  }
+ },
+ "MCQ-23": {
+  "answer": "D",
+  "page": 12,
+  "why": "<p>One absorbed photon can activate rhodopsin, transducin, phosphodiesterase, cyclic-GMP changes, and ion-channel modulation. The cascade provides molecular amplification.</p><p>It summarizes the established sequence at the needed level.</p>",
+  "other": {
+   "A": "<p>The historical sliding-electron image is not modern phototransduction.</p>",
+   "B": "<p>Lens motion is controlled at the organ level, not per photon.</p>",
+   "C": "<p>The optic disc lacks photoreceptors.</p>"
+  }
+ },
+ "MCQ-24": {
+  "answer": "A",
+  "page": 12,
+  "why": "<p>Using <i>E=hc/λ</i>,</p><span data-pending=\"1-36A-12-26\"></span><p>It matches the visible-photon electron-volt scale.</p>",
+  "other": {
+   "B": "<p>It is about nine orders of magnitude too large.</p>",
+   "C": "<p>It is far too small for visible light.</p>",
+   "D": "<p>A single visible photon does not carry macroscopic joules.</p>"
+  }
+ },
+ "MCQ-25": {
+  "answer": "B",
+  "page": 12,
+  "why": "<p>Conjugation creates delocalized molecular orbitals with energy separations and transition strengths that can lie in the visible. Protein environment further tunes visual pigments.</p><p>It gives the quantum-chemical reason without overclaiming a classical trajectory.</p>",
+  "other": {
+   "A": "<p>Molecular chains are not macroscopic conducting wires.</p>",
+   "C": "<p>Absorption conserves total energy.</p>",
+   "D": "<p>Molecular electronic absorption is not geometric focusing.</p>"
+  }
+ },
+ "MCQ-26": {
+  "answer": "C",
+  "page": 13,
+  "why": "<p>Retinal is derived from vitamin A chemistry. Insufficient supply can impair visual-pigment regeneration and especially low-light function.</p><p>It identifies the biochemical precursor role.</p>",
+  "other": {
+   "A": "<p>Pupil control is neural and muscular.</p>",
+   "B": "<p>An action potential is an electrical membrane event, not a vitamin.</p>",
+   "D": "<p>Nutrient chemistry does not replace the optical cornea.</p>"
+  }
+ },
+ "MCQ-27": {
+  "answer": "D",
+  "page": 13,
+  "why": "<p>A large onset transient followed by a lower sustained response shows that sensitivity changes during constant stimulation. The channel emphasizes change while retaining some steady information.</p><p>The time course is a classic adaptation signature.</p>",
+  "other": {
+   "A": "<p>Diffraction is spatial spreading by an aperture.</p>",
+   "B": "<p>No two-field color null is described.</p>",
+   "C": "<p>Binocular disparity compares views between eyes.</p>"
+  }
+ },
+ "MCQ-28": {
+  "answer": "D",
+  "page": 13,
+  "why": "<p>An ommatidium is a repeated optical-receptor module in a compound eye, sampling a restricted angular direction.</p><p>It states both unit and function.</p>",
+  "other": {
+   "A": "<p>A photon is a quantum of light, not an anatomical module.</p>",
+   "B": "<p>It is in the eye, not a vertebrate cortical lobe.</p>",
+   "C": "<p>Iris pigment belongs to camera-type eyes and is chemically different.</p>"
+  }
+ },
+ "MCQ-29": {
+  "answer": "B",
+  "page": 13,
+  "why": "<p>Two papers can match human cone responses while differing in near-ultraviolet reflectance. A bee with ultraviolet-sensitive receptors can use the additional spectral dimension.</p><p>It explains the observer-dependent discrimination.</p>",
+  "other": {
+   "A": "<p>Identical ultraviolet reflectance would remove the proposed cue.</p>",
+   "C": "<p>Looking at paper does not change eye radius.</p>",
+   "D": "<p>The task is visual, not acoustic.</p>"
+  }
+ },
+ "MCQ-30": {
+  "answer": "C",
+  "page": 14,
+  "why": "<p>Rayleigh-scattered skylight has a direction-dependent polarization pattern related to solar position. Polarization-sensitive photoreceptors can provide a compass even when the sun is hidden.</p><p>Navigation relative to the sun is the relevant use.</p>",
+  "other": {
+   "A": "<p>Polarization does not directly encode flower mass.</p>",
+   "B": "<p>It is not merely an air-pressure measurement.</p>",
+   "D": "<p>Light polarization contains no direct sound-wavelength information.</p>"
+  }
+ },
+ "MCQ-31": {
+  "answer": "D",
+  "page": 14,
+  "why": "<p>Facet axes separated by size <i>δ</i> over eye radius <i>r</i> subtend an angle of order <i>δ/r</i>. Smaller facets sample directions more finely geometrically.</p><p>It is dimensionless and follows arc-length geometry.</p>",
+  "other": {
+   "A": "<p>It is the reciprocal and grows for smaller facets.</p>",
+   "B": "<p>The product has dimensions of area.</p>",
+   "C": "<p>This product has dimensions of area, not angle.</p>"
+  }
+ },
+ "MCQ-32": {
+  "answer": "A",
+  "page": 14,
+  "why": "<p>Aperture diffraction broadens as wavelength increases and as diameter decreases, producing the scale <i>λ/δ</i> up to an order-one constant.</p><p>It has the correct dimensionless ratio and limiting behavior.</p>",
+  "other": {
+   "B": "<p>It predicts better resolution for shorter apertures in the wrong way.</p>",
+   "C": "<p>Eye radius is not the single-facet diffraction diameter.</p>",
+   "D": "<p>A product of lengths cannot be an angular blur.</p>"
+  }
+ },
+ "MCQ-33": {
+  "answer": "C",
+  "page": 14,
+  "why": "<p>Differentiate and set to zero:</p><span data-pending=\"1-36A-14-26\"></span><p>The positive square root supplies the optimum length.</p>",
+  "other": {
+   "A": "<p>It has dimensions of length squared.</p>",
+   "B": "<p>It is dimensionless, not a diameter.</p>",
+   "D": "<p>It is dimensionless and reverses the radius dependence.</p>"
+  }
+ },
+ "MCQ-34": {
+  "answer": "D",
+  "page": 15,
+  "why": "<p>Convert units and calculate:</p><span data-pending=\"1-36A-15-27\"></span><p>Units and square root are both consistent.</p>",
+  "other": {
+   "A": "<p>It loses four orders of magnitude.</p>",
+   "B": "<p>It is smaller by a factor of ten.</p>",
+   "C": "<p>It is larger by a factor of ten.</p>"
+  }
+ },
+ "MCQ-35": {
+  "answer": "B",
+  "page": 15,
+  "why": "<p>Since <i>δ<sub>opt</sub></i> is proportional to <i>√(r)</i>, multiplying radius by nine multiplies optimum diameter by three.</p><p><i>√(9)=3</i>.</p>",
+  "other": {
+   "A": "<p>It treats the square-root dependence as linear.</p>",
+   "C": "<p>The optimum grows rather than shrinks with radius.</p>",
+   "D": "<p>Radius appears explicitly in the optimum.</p>"
+  }
+ },
+ "MCQ-36": {
+  "answer": "C",
+  "page": 15,
+  "why": "<p>Decreasing facet diameter improves directional sampling but increases <i>λ/δ</i> diffraction. It also reduces collecting area and therefore photon signal.</p><p>It names both optical penalties.</p>",
+  "other": {
+   "A": "<p>The two blur terms change oppositely.</p>",
+   "B": "<p>Anatomical eye radius is not forced to infinity.</p>",
+   "D": "<p>Wavelength existence is independent of facet size.</p>"
+  }
+ },
+ "MCQ-37": {
+  "answer": "D",
+  "page": 15,
+  "why": "<p>Vertebrates and cephalopods independently evolved lens-based image-forming eyes. Similar physical demands produced similar high-level solutions despite separate ancestry.</p><p>Independent arrival at analogous form is convergent evolution.</p>",
+  "other": {
+   "A": "<p>Refraction describes ray bending, not evolutionary similarity.</p>",
+   "B": "<p>Lateral inhibition is a neural computation.</p>",
+   "C": "<p>Metamerism concerns spectral matches.</p>"
+  }
+ },
+ "MCQ-38": {
+  "answer": "A",
+  "page": 16,
+  "why": "<p>Cephalopod photoreceptors face incident light and their wiring exits behind the receptor layer. Vertebrate wiring lies in front and passes through at the optic disc.</p><p>It identifies the well-known orientation and blind-spot difference.</p>",
+  "other": {
+   "B": "<p>Cephalopods possess a focusing lens.</p>",
+   "C": "<p>Vertebrate eyes are camera type, not ommatidial compound arrays.</p>",
+   "D": "<p>Both systems form retinal images.</p>"
+  }
+ },
+ "MCQ-39": {
+  "answer": "B",
+  "page": 16,
+  "why": "<p>Comparative vision varies in receptor number, spectral tuning, polarization sensitivity, and ecological task. Human categories cannot be assumed universal.</p><p>It is broad, testable, and avoids an outdated universal claim.</p>",
+  "other": {
+   "A": "<p>Mammalian color vision includes many dichromats and some trichromats.</p>",
+   "C": "<p>Bird receptor systems often differ substantially from human trichromacy.</p>",
+   "D": "<p>Pollinators may detect ultraviolet reflectance invisible to humans.</p>"
+  }
+ },
+ "MCQ-40": {
+  "answer": "D",
+  "page": 16,
+  "why": "<p>The diffraction-limited angular scale of a circular aperture is approximately <i>1.22λ/D</i>. Larger apertures improve resolution at fixed wavelength.</p><p>The ratio is dimensionless and has correct limiting behavior.</p>",
+  "other": {
+   "A": "<p>It is the reciprocal and predicts worse resolution for larger apertures.</p>",
+   "B": "<p>A product has dimensions of area.</p>",
+   "C": "<p>It has dimensions inverse area.</p>"
+  }
+ },
+ "MCQ-41": {
+  "answer": "A",
+  "page": 16,
+  "why": "<p>Angular diffraction decreases as aperture <i>D</i> grows compared with wavelength. Large eyes can also supply longer focal length and more receptors, though aberrations can still limit performance.</p><p>It identifies the direct diffraction advantage.</p>",
+  "other": {
+   "B": "<p>Action-potential height is not the optical resolution limit.</p>",
+   "C": "<p>Camera eyes use positive converging power overall.</p>",
+   "D": "<p>Resolution requires photoreceptor sampling.</p>"
+  }
+ },
+ "MCQ-42": {
+  "answer": "B",
+  "page": 17,
+  "why": "<p>Action potentials in a given axon have stereotyped amplitude. Stimulus strength is carried through rate, latency, timing pattern, synchrony, and recruitment.</p><p>It names standard neural-code variables.</p>",
+  "other": {
+   "A": "<p>Spike height does not grow without limit as an analog meter.</p>",
+   "C": "<p>Axons do not change the illuminating photon spectrum.</p>",
+   "D": "<p>Anatomical length does not reverse to encode brightness.</p>"
+  }
+ },
+ "MCQ-43": {
+  "answer": "C",
+  "page": 17,
+  "why": "<p>Average firing rate is count divided by duration:</p><span data-pending=\"1-36A-17-26\"></span><p>It uses the correct definition and unit.</p>",
+  "other": {
+   "A": "<p>It multiplies instead of dividing.</p>",
+   "B": "<p>It ignores the subsecond interval.</p>",
+   "D": "<p>It introduces an unsupported factor of six.</p>"
+  }
+ },
+ "MCQ-44": {
+  "answer": "D",
+  "page": 17,
+  "why": "<p>Lateral connections cause activity in nearby units to suppress the recorded unit. Strength generally depends on distance and cell type.</p><p>It is the functional definition of lateral inhibition.</p>",
+  "other": {
+   "A": "<p>Lateral refers to neighboring pathways, not necessarily distant cortex.</p>",
+   "B": "<p>The defining effect is comparison and suppression.</p>",
+   "C": "<p>Light does not carry action potentials through axons backward.</p>"
+  }
+ },
+ "MCQ-45": {
+  "answer": "A",
+  "page": 17,
+  "why": "<p>It gives the neighborhood imbalance that creates edge emphasis.</p>",
+  "other": {
+   "B": "<p>The circuit changes signals; it does not draw on objects.</p>",
+   "C": "<p>Direct excitation remains present.</p>",
+   "D": "<p>Uniform regions are relatively suppressed, not maximally emphasized.</p>"
+  }
+ },
+ "MCQ-46": {
+  "answer": "C",
+  "page": 18,
+  "why": "<p>The two inhibitory contributions total <i>2(0.25)(8)=4</i>, so</p><span data-pending=\"1-36A-18-26\"></span><p>It applies both weights to both neighbors.</p>",
+  "other": {
+   "A": "<p>It adds inhibition rather than subtracting it.</p>",
+   "B": "<p>It subtracts only half the total inhibition.</p>",
+   "D": "<p>It subtracts the neighbor excitations without the stated weights.</p>"
+  }
+ },
+ "MCQ-47": {
+  "answer": "C",
+  "page": 18,
+  "why": "<p>Different optic-nerve fibers respond selectively to spatiotemporal features over receptive fields. The output is already a computed description rather than a raw receptor intensity list.</p><p>It summarizes the experimental feature classes without anthropomorphism.</p>",
+  "other": {
+   "A": "<p>Pooling and selectivity contradict one-pixel transmission.</p>",
+   "B": "<p>Moving-target responses were among the central observations.</p>",
+   "D": "<p>A selective response does not equal conscious object recognition.</p>"
+  }
+ },
+ "MCQ-48": {
+  "answer": "A",
+  "page": 18,
+  "why": "<p>Holding mean luminance fixed while changing edge position separates sensitivity to spatial contrast from sensitivity to average light. Uniform flashes and motion controls test alternative explanations.</p><p>It manipulates the predicted feature while controlling mean input.</p>",
+  "other": {
+   "B": "<p>Corneal curvature reveals no neural selectivity.</p>",
+   "C": "<p>One constant stimulus cannot distinguish competing response models.</p>",
+   "D": "<p>Removing the retina prevents the measurement.</p>"
+  }
+ },
+ "MCQ-49": {
+  "answer": "B",
+  "page": 19,
+  "why": "<p>Center-surround and later filters respond strongly to luminance or color discontinuities. Scene learning uses these enhanced boundaries as efficient shape cues.</p><p>It connects early contrast coding to recognition.</p>",
+  "other": {
+   "A": "<p>Line drawings deliberately omit most surface spectra.</p>",
+   "C": "<p>The blind spot is one fixed missing region, not an outlining mechanism.</p>",
+   "D": "<p>Accommodation focuses images and does not manufacture boundary signals.</p>"
+  }
+ },
+ "MCQ-50": {
+  "answer": "D",
+  "page": 19,
+  "why": "<p>Vision is a cascade: image formation, quantized molecular absorption, receptor and retinal transformation, spike encoding, motor feedback, and distributed later interpretation.</p><p>It integrates the chapter's physical, biological, and computational stages.</p>",
+  "other": {
+   "A": "<p>Retinal output is transformed and incomplete, not a passive photograph.</p>",
+   "B": "<p>Optics supplies input but cannot explain adaptation or feature coding.</p>",
+   "C": "<p>Individual receptors do not generate conscious object or color labels.</p>"
+  }
+ },
+ "FRQ-01": {
+  "page": 23,
+  "why": "<p><b>(a)</b> The central spectra can be identical, so local cone excitations match. Different surrounds alter adaptation baselines and spatial comparison, causing different reported appearance without changing central photons.</p><p><b>(b)</b></p><span data-pending=\"1-36A-23-14\"></span><p><b>(c)</b> A red-biased surround can reduce gain or shift the zero of long-wave-relative channels. The same center is then encoded as relatively less red; a blue surround shifts comparisons oppositely.</p><p><b>(d)</b> Measure central spectra with a spectroradiometer, hold patch size and luminance fixed, swap surrounds spatially, randomize order, track fixation, and collect blinded hue or matching reports.</p>",
+  "review": "<ul><li><b>(a), 3 points:</b> identical local input; different surround; neural/contextual conclusion.</li><li><b>(b), 3 points:</b> one point per correct value.</li><li><b>(c), 3 points:</b> adaptation baseline/gain; signed comparison; predicted direction.</li><li><b>(d), 3 points:</b> spectral verification; controlled surround manipulation; randomized perceptual measure.</li></ul><p><b>Common errors:</b> Claiming a surround adds a local blue wavelength or treating toy opponent equations as a full conscious-color theory.</p><p><b>Acceptable alternatives:</b> Equivalent optical approximations, clearly labeled pathway diagrams, or controlled biological designs earn full credit when their assumptions are stated.</p>"
+ },
+ "FRQ-02": {
+  "page": 24,
+  "why": "<p><b>(a)</b> Air-cornea contrast is <i>1.37-1.00=0.37</i>; water-cornea contrast is only <i>0.04</i>. The ratio indicates much weaker refractive power under water.</p><p><b>(b)</b> Snell's law <i>n<sub>1</sub>sinθ<sub>1</sub>=n<sub>2</sub>sinθ<sub>2</sub></i> gives from air</p><span data-pending=\"1-36A-24-17\"></span><p>From water,</p><span data-pending=\"1-36A-24-18\"></span><p><b>(c)</b> Under water the transmitted ray remains much closer to its incident direction, so corneal convergence falls and the image focus would lie behind the retina without correction.</p><p><b>(d)</b> A mask restores an air-cornea boundary and most normal corneal power. The plane mask also refracts at water-air and changes apparent distance; the calculation used one flat local interface rather than full curved-eye optics.</p>",
+  "review": "<ul><li><b>(a), 3 points:</b> both contrasts; comparison; focusing inference.</li><li><b>(b), 3 points:</b> Snell setup; both angles; correct units.</li><li><b>(c), 3 points:</b> less bending; less convergence; retinal defocus.</li><li><b>(d), 3 points:</b> air layer; restored contrast; one limitation.</li></ul><p><b>Acceptable alternatives:</b> Equivalent optical approximations, clearly labeled pathway diagrams, or controlled biological designs earn full credit when their assumptions are stated. <b>Common errors:</b> Mixing optical, receptor, circuit, and perceptual levels; omitting units or controls; or inferring conscious recognition from one cell.</p>"
+ },
+ "FRQ-03": {
+  "page": 25,
+  "why": "<p><b>(a)</b></p><span data-pending=\"1-36A-25-21\"></span><p>The smaller pupil collects about <i>11.1%</i> as much light ideally.</p><p><b>(b)</b> Constriction reduces aberrations and increases depth of field but admits fewer photons. If extremely small, diffraction broadens the point image.</p><p><b>(c)</b> Accommodation is adjustment of crystalline-lens power to focus different object distances. In a thin-lens approximation <i>P=1/f</i>, with <i>f</i> in meters and <i>P</i> in diopters.</p><p><b>(d)</b> A ninefold change is modest compared with the many orders of visual operating range. Pigment state, receptor gain, convergence, and neural adaptation provide the larger adjustment.</p>",
+  "review": "<ul><li><b>(a), 3 points:</b> square relation; ratio; percentage interpretation.</li><li><b>(b), 3 points:</b> aberration/depth benefit; photon cost; diffraction limit.</li><li><b>(c), 3 points:</b> accommodation definition; formula; units.</li><li><b>(d), 3 points:</b> scale comparison; two nonpupil mechanisms; conclusion.</li></ul><p><b>Acceptable alternatives:</b> Equivalent optical approximations, clearly labeled pathway diagrams, or controlled biological designs earn full credit when their assumptions are stated. <b>Common errors:</b> Mixing optical, receptor, circuit, and perceptual levels; omitting units or controls; or inferring conscious recognition from one cell.</p>"
+ },
+ "FRQ-04": {
+  "page": 25,
+  "why": "<p><b>(a)</b> Retinal illuminance drives a sensory signal to midbrain control nuclei; motor output contracts circular iris muscle; smaller pupil reduces retinal input, closing a negative-feedback loop.</p><p><b>(b)</b> Defocus or binocular-near cues provide error; ciliary control changes lens curvature and power; sharper retinal contrast reduces the error. Convergence and pupil response can be coupled.</p><p><b>(c)</b> Constriction uses parasympathetic pathways through short ocular routes; dilation has strong sympathetic contribution through a longer route. The two muscle systems and pathways act antagonistically.</p><p><b>(d)</b> Apply safe calibrated light steps and near-far targets while recording pupil diameter, focus estimate, and eye position at high temporal resolution. Fit latency, steady gain, overshoot, and adaptation across randomized repetitions.</p>",
+  "review": "<ul><li><b>(a), 3 points:</b> sensor; motor action; negative feedback.</li><li><b>(b), 3 points:</b> error cue; lens change; error reduction.</li><li><b>(c), 3 points:</b> both autonomic contributions; antagonistic muscles; conceptual distinction.</li><li><b>(d), 3 points:</b> controlled steps; time-series measures; safety/repetition.</li></ul><p><b>Acceptable alternatives:</b> Equivalent optical approximations, clearly labeled pathway diagrams, or controlled biological designs earn full credit when their assumptions are stated. <b>Common errors:</b> Mixing optical, receptor, circuit, and perceptual levels; omitting units or controls; or inferring conscious recognition from one cell.</p>"
+ },
+ "FRQ-05": {
+  "page": 26,
+  "why": "<p><b>(a)</b> The right visual field falls on left retinal halves. Nasal and temporal fibers are selectively routed at the chiasm so information from both eyes proceeds through the left post-chiasmal pathway, lateral geniculate nucleus, and left visual cortex.</p><p><b>(b)</b> A sufficiently complete left post-chiasmal lesion produces right homonymous visual-field loss: the right field is impaired in both eyes.</p><p><b>(c)</b> Retinotopy preserves approximate retinal neighborhood in later maps. Foveal cortical magnification gives a small central retinal area a disproportionately large cortical representation.</p><p><b>(d)</b> The map is distorted in scale and represented through diverse feature-selective neurons. Spikes and receptive fields are codes, not light on an inner screen.</p>",
+  "review": "<ul><li><b>(a), 3 points:</b> retinal inversion/halves; chiasmal combination; relay-to-left-cortex path.</li><li><b>(b), 3 points:</b> right field; both eyes; post-chiasmal interpretation.</li><li><b>(c), 3 points:</b> adjacency; foveal allocation; functional link.</li><li><b>(d), 3 points:</b> distortion; feature coding; no inner photograph.</li></ul><p><b>Acceptable alternatives:</b> Equivalent optical approximations, clearly labeled pathway diagrams, or controlled biological designs earn full credit when their assumptions are stated. <b>Common errors:</b> Mixing optical, receptor, circuit, and perceptual levels; omitting units or controls; or inferring conscious recognition from one cell.</p>"
+ },
+ "FRQ-06": {
+  "page": 26,
+  "why": "<p><b>(a)</b> Cut the optic nerve in a species capable of regeneration, allow axons to regrow, then test acuity and visually guided location. Recovered ordered behavior implies re-established topographic connectivity.</p><p><b>(b)</b> Rotate the eye before regrowth. If connections follow molecular retinal identity rather than relearned spatial meaning, stimuli above can continue to drive behavior directed below.</p><p><b>(c)</b> Persistent systematic reversal supports specific neural targeting and shows limited behavioral remapping under those conditions.</p><p><b>(d)</b> The species has unusual regeneration; surgery and development differ from normal learning; some behaviors may still adapt; molecular guidance and activity-dependent refinement coexist; conscious appearance was not measured.</p>",
+  "review": "<ul><li><b>(a), 3 points:</b> lesion/regrowth; behavioral map test; connectivity inference.</li><li><b>(b), 3 points:</b> rotation manipulation; competing predictions; reversed mapping logic.</li><li><b>(c), 3 points:</b> targeting; persistence; appropriately limited scope.</li><li><b>(d), 3 points:</b> three valid limitations.</li></ul><p><b>Acceptable alternatives:</b> Equivalent optical approximations, clearly labeled pathway diagrams, or controlled biological designs earn full credit when their assumptions are stated. <b>Common errors:</b> Mixing optical, receptor, circuit, and perceptual levels; omitting units or controls; or inferring conscious recognition from one cell.</p>"
+ },
+ "FRQ-07": {
+  "page": 27,
+  "why": "<p><b>(a)</b> Conjugate movement rotates both eyes in the same direction to follow a lateral target. Vergence rotates them oppositely, usually inward for nearer fixation and toward parallel for farther fixation.</p><p><b>(b)</b> Conjugacy activates one eye's medial rectus with the other's lateral rectus while relaxing antagonists. Vergence coactivates both medial or both lateral-direction systems in a coordinated depth command.</p><p><b>(c)</b> Muscles permit many theoretical combinations, but premotor circuits expose only certain coupled commands. Voluntary intent cannot directly address every muscle combination.</p><p><b>(d)</b> Track both eyes as a distant target moves horizontally, then as a central target changes depth. Compare version and vergence angles, latency, symmetry, and fixation error under randomized trials.</p>",
+  "review": "<ul><li><b>(a), 3 points:</b> definitions; directions; target examples.</li><li><b>(b), 3 points:</b> paired muscles; antagonist relaxation; different command pattern.</li><li><b>(c), 3 points:</b> mechanical possibility; circuit-access limitation; voluntary consequence.</li><li><b>(d), 3 points:</b> two target trajectories; binocular tracking; quantitative measures.</li></ul><p><b>Acceptable alternatives:</b> Equivalent optical approximations, clearly labeled pathway diagrams, or controlled biological designs earn full credit when their assumptions are stated. <b>Common errors:</b> Mixing optical, receptor, circuit, and perceptual levels; omitting units or controls; or inferring conscious recognition from one cell.</p>"
+ },
+ "FRQ-08": {
+  "page": 27,
+  "why": "<p><b>(a)</b> The rod outer segment contains many membrane discs, packing a large rhodopsin-bearing area into a narrow volume and increasing absorption opportunity.</p><p><b>(b)</b> Rhodopsin is rod opsin bound to retinal. Opsin is the protein environment; 11-cis-retinal is the light-sensitive chromophore that isomerizes.</p><p><b>(c)</b> Activated rhodopsin stimulates transducin, which activates phosphodiesterase, lowering cyclic GMP. Cyclic-nucleotide-gated channels close, membrane current changes, and downstream synaptic release changes; multiple steps amplify the event.</p><p><b>(d)</b> Delocalized-electron intuition helps explain absorption, but no single classical electron simply traverses the entire rod. Quantum molecular transition and biochemical reaction network are essential.</p>",
+  "review": "<ul><li><b>(a), 3 points:</b> discs; pigment packing; absorption advantage.</li><li><b>(b), 3 points:</b> all three molecular identities/roles.</li><li><b>(c), 3 points:</b> photoactivation; at least two cascade links; current/output change.</li><li><b>(d), 3 points:</b> historical intuition; rejection of literal path; modern replacement.</li></ul><p><b>Acceptable alternatives:</b> Equivalent optical approximations, clearly labeled pathway diagrams, or controlled biological designs earn full credit when their assumptions are stated. <b>Common errors:</b> Mixing optical, receptor, circuit, and perceptual levels; omitting units or controls; or inferring conscious recognition from one cell.</p>"
+ },
+ "FRQ-09": {
+  "page": 28,
+  "why": "<p><b>(a)</b></p><span data-pending=\"1-36A-28-19\"></span><p><b>(b)</b></p><span data-pending=\"1-36A-28-20\"></span><p><b>(c)</b> Electron-volt energies match molecular electronic gaps. Opsin tunes retinal so absorption can drive isomerization and initiate a chemical cascade without ordinary ionization.</p><p><b>(d)</b> Vitamin A provides precursor chemistry for retinal; severe deficiency can impair rhodopsin regeneration and night vision. Excess supplementation can be toxic, so diagnosis and treatment require qualified medical care.</p>",
+  "review": "<ul><li><b>(a), 3 points:</b> formula; substitution; joule value.</li><li><b>(b), 3 points:</b> conversion; value; eV unit.</li><li><b>(c), 3 points:</b> molecular scale; tuning/isomerization; cascade link.</li><li><b>(d), 3 points:</b> precursor; night-vision mechanism; safety statement.</li></ul><p><b>Acceptable alternatives:</b> Equivalent optical approximations, clearly labeled pathway diagrams, or controlled biological designs earn full credit when their assumptions are stated. <b>Common errors:</b> Mixing optical, receptor, circuit, and perceptual levels; omitting units or controls; or inferring conscious recognition from one cell.</p>"
+ },
+ "FRQ-10": {
+  "page": 29,
+  "why": "<p><b>(a)</b></p><span data-pending=\"1-36A-29-18\"></span><p><b>(b)</b></p><span data-pending=\"1-36A-29-19\"></span><p><b>(c)</b> Ocular transmission, absorption location, spontaneous pigment events, synaptic noise, pooling, decision criteria, and attention separate one molecular absorption from a reported detection.</p><p><b>(d)</b> The onset burst signals change strongly; the lower sustained rate shows gain adaptation to a constant background. The channel preserves dynamic range while still representing maintained illumination.</p>",
+  "review": "<ul><li><b>(a), 3 points:</b> independent-failure expression; exponent; result.</li><li><b>(b), 3 points:</b> complement rule; subtraction; result.</li><li><b>(c), 3 points:</b> absorption-versus-detection distinction; two noise/loss stages; statistical threshold.</li><li><b>(d), 3 points:</b> transient; adaptation; functional interpretation.</li></ul><p><b>Acceptable alternatives:</b> Equivalent optical approximations, clearly labeled pathway diagrams, or controlled biological designs earn full credit when their assumptions are stated. <b>Common errors:</b> Mixing optical, receptor, circuit, and perceptual levels; omitting units or controls; or inferring conscious recognition from one cell.</p>"
+ },
+ "FRQ-11": {
+  "page": 29,
+  "why": "<p><b>(a)</b> Human cone responses can match even if the papers differ below roughly the human short-wave limit. A bee's ultraviolet-sensitive receptor supplies an additional weighted measurement and breaks the metamerism.</p><p><b>(b)</b> Petal regions can form ultraviolet contrast guides near nectar or pollen. A trained bee can associate those patterns with reward.</p><p><b>(c)</b> Many human-red flowers also reflect blue or ultraviolet, which bees can detect. Truly long-wave-only flowers may instead target other pollinators; human naming does not specify the full spectrum.</p><p><b>(d)</b> Offer equal reward training then unrewarded randomized tests among calibrated targets. Equalize bee-visible brightness, rotate locations, mask odor, replace materials, and vary ultraviolet independently while recording choice statistics.</p>",
+  "review": "<ul><li><b>(a), 3 points:</b> human match; UV difference; receptor explanation.</li><li><b>(b), 3 points:</b> spatial UV pattern; behavioral cue; reward link.</li><li><b>(c), 3 points:</b> full-spectrum qualification; blue/UV reflection; ecological alternative.</li><li><b>(d), 3 points:</b> reward protocol; three controls; quantitative choices.</li></ul><p><b>Acceptable alternatives:</b> Equivalent optical approximations, clearly labeled pathway diagrams, or controlled biological designs earn full credit when their assumptions are stated. <b>Common errors:</b> Mixing optical, receptor, circuit, and perceptual levels; omitting units or controls; or inferring conscious recognition from one cell.</p>"
+ },
+ "FRQ-12": {
+  "page": 30,
+  "why": "<p><b>(a)</b> Scattering of sunlight in the atmosphere produces partial linear polarization whose orientation and degree vary with angle relative to the sun.</p><p><b>(b)</b> Directionally oriented photoreceptor structures can respond differently to electric-field orientation. Sampling multiple sky directions provides a pattern correlated with solar azimuth even behind clouds or obstacles.</p><p><b>(c)</b> Train navigation toward a reward under a controlled overhead field. Rotate a linear-polarization pattern while holding intensity and spectrum fixed; test whether the chosen direction rotates correspondingly. Include depolarized and uniform-intensity controls.</p><p><b>(d)</b> Cloud cover, time of day, field of view, receptor adaptation, intensity artifacts, landmark cues, and species learning can alter results. Any three with relevance suffice.</p>",
+  "review": "<ul><li><b>(a), 3 points:</b> scattering; partial polarization; angular pattern.</li><li><b>(b), 3 points:</b> orientation sensitivity; multi-direction pattern; compass inference.</li><li><b>(c), 3 points:</b> rotated polarization; held intensity/spectrum; controls and predicted rotation.</li><li><b>(d), 3 points:</b> three limitations.</li></ul><p><b>Acceptable alternatives:</b> Equivalent optical approximations, clearly labeled pathway diagrams, or controlled biological designs earn full credit when their assumptions are stated. <b>Common errors:</b> Mixing optical, receptor, circuit, and perceptual levels; omitting units or controls; or inferring conscious recognition from one cell.</p>"
+ },
+ "FRQ-13": {
+  "page": 30,
+  "why": "<p><b>(a)</b> Facet axes separated by arc <i>δ</i> on radius <i>r</i> give sampling angle <i>δ/r</i>, which worsens for large facets. Aperture diffraction gives <i>λ/δ</i>, which diverges for tiny facets.</p><p><b>(b)</b></p><span data-pending=\"1-36A-31-15\"></span><p>The second derivative <i>2λ/δ<sup>3</sup>&gt;0</i> confirms a minimum.</p><p><b>(c)</b> At the optimum both terms equal <i>√(λ/r)</i>, so</p><span data-pending=\"1-36A-31-16\"></span><p><b>(d)</b> Real facets introduce <i>1.22</i>-like constants, waveguiding, receptor acceptance angles, photon noise, packing, neural sampling, aberration, broad spectra, and developmental constraints.</p>",
+  "review": "<ul><li><b>(a), 3 points:</b> both origins; both limits; tradeoff.</li><li><b>(b), 3 points:</b> derivative; solution; minimum check.</li><li><b>(c), 3 points:</b> substitution; equal terms; final expression.</li><li><b>(d), 3 points:</b> three omitted factors.</li></ul><p><b>Acceptable alternatives:</b> Equivalent optical approximations, clearly labeled pathway diagrams, or controlled biological designs earn full credit when their assumptions are stated. <b>Common errors:</b> Mixing optical, receptor, circuit, and perceptual levels; omitting units or controls; or inferring conscious recognition from one cell.</p>"
+ },
+ "FRQ-14": {
+  "page": 31,
+  "why": "<p><b>(a)</b></p><span data-pending=\"1-36A-31-17\"></span><p><b>(b)</b></p><span data-pending=\"1-36A-31-18\"></span><p><b>(c)</b> With <i>r'=4r</i>, optimum diameter doubles and minimum blur halves: <i>69.2 μ m</i> and <i>0.0115 rad=0.661<sup>°</sup></i>.</p><p><b>(d)</b> Order-one diffraction constants, ommatidial optics, neural pooling, facet irregularity, photon noise, motion, and nonmonochromatic sensitivity alter actual acuity.</p>",
+  "review": "<ul><li><b>(a), 3 points:</b> SI substitution; square root; micrometer value.</li><li><b>(b), 3 points:</b> formula; radian value; degree conversion.</li><li><b>(c), 3 points:</b> square-root scaling for both; two results; interpretation.</li><li><b>(d), 3 points:</b> three relevant limitations.</li></ul><p><b>Acceptable alternatives:</b> Equivalent optical approximations, clearly labeled pathway diagrams, or controlled biological designs earn full credit when their assumptions are stated. <b>Common errors:</b> Mixing optical, receptor, circuit, and perceptual levels; omitting units or controls; or inferring conscious recognition from one cell.</p>"
+ },
+ "FRQ-15": {
+  "page": 32,
+  "why": "<p><b>(a)</b> A camera eye uses one aperture-lens system to form a continuous retinal image sampled by receptors. A compound eye uses many facets, each sampling a direction; the mosaic encodes angular space.</p><p><b>(b)</b> Compound eyes provide wide field and shallow depth but small facets suffer diffraction and low photon collection. A miniature camera eye needs focal volume and its small aperture also diffracts; receptor spacing and aberration limit both.</p><p><b>(c)</b> Evolution optimizes survival under size, energy, development, material, and ancestry constraints. Scaling a human design down does not preserve optical performance.</p><p><b>(d)</b> A thin panoramic motion sensor on a microdrone benefits from many directional channels, high temporal response, graceful local failure, and no bulky focal chamber.</p>",
+  "review": "<ul><li><b>(a), 3 points:</b> both image principles; sampling distinction.</li><li><b>(b), 3 points:</b> volume/field; diffraction; sensitivity/receptor constraint.</li><li><b>(c), 3 points:</b> scale physics; multiple constraints; no teleology.</li><li><b>(d), 3 points:</b> plausible task; two advantages; tradeoff acknowledgment.</li></ul><p><b>Acceptable alternatives:</b> Equivalent optical approximations, clearly labeled pathway diagrams, or controlled biological designs earn full credit when their assumptions are stated. <b>Common errors:</b> Mixing optical, receptor, circuit, and perceptual levels; omitting units or controls; or inferring conscious recognition from one cell.</p>"
+ },
+ "FRQ-16": {
+  "page": 32,
+  "why": "<p><b>(a)</b> Both have aperture/iris-like control, lens, fluid chamber, retina, and neural output arranged as a camera eye.</p><p><b>(b)</b> Vertebrate photoreceptors face away from incoming light behind neural layers, and axons pass through at the optic disc. Cephalopod receptors face incoming light with wiring behind, avoiding that exit through the receptor sheet.</p><p><b>(c)</b> Vertebrates have a physiological blind spot; cephalopods lack the analogous optic-disc blind spot. Other tradeoffs in development, receptor type, vasculature, and processing prevent declaring universal perfection.</p><p><b>(d)</b> Measure modulation transfer, aberration, pupil response, receptor spacing, field thresholds, behaviorally resolved angles, and neural receptive fields under matched wavelengths and luminance.</p>",
+  "review": "<ul><li><b>(a), 3 points:</b> three shared components; image-forming conclusion.</li><li><b>(b), 3 points:</b> both orientations; nerve exit; correct contrast.</li><li><b>(c), 3 points:</b> blind-spot consequence; qualification; another tradeoff.</li><li><b>(d), 3 points:</b> optical; receptor; behavioral measures.</li></ul><p><b>Acceptable alternatives:</b> Equivalent optical approximations, clearly labeled pathway diagrams, or controlled biological designs earn full credit when their assumptions are stated. <b>Common errors:</b> Mixing optical, receptor, circuit, and perceptual levels; omitting units or controls; or inferring conscious recognition from one cell.</p>"
+ },
+ "FRQ-17": {
+  "page": 33,
+  "why": "<p><b>(a)</b> Initial rate is <i>18/0.20=90 s<sup>−1</sup></i>. Sustained rate is <i>12/1.0=12 s<sup>−1</sup></i>.</p><p><b>(b)</b> The large onset transient followed by lower steady firing is adaptation and change emphasis. It does not imply the lamp faded unless an independent photometer says so.</p><p><b>(c)</b> An axon's action potentials are regenerative and stereotyped. Once threshold is crossed, greater input normally changes probability and timing of spikes, not their height without limit.</p><p><b>(d)</b> Latency, interspike intervals, synchrony, burst pattern, population recruitment, receptive-field identity, and correlations are valid examples.</p>",
+  "review": "<ul><li><b>(a), 3 points:</b> both divisions; both rates; units.</li><li><b>(b), 3 points:</b> onset transient; adaptation; unchanged-stimulus qualification.</li><li><b>(c), 3 points:</b> all-or-none/regenerative; threshold; rate/timing alternative.</li><li><b>(d), 3 points:</b> four variables with at least one population measure.</li></ul><p><b>Acceptable alternatives:</b> Equivalent optical approximations, clearly labeled pathway diagrams, or controlled biological designs earn full credit when their assumptions are stated. <b>Common errors:</b> Mixing optical, receptor, circuit, and perceptual levels; omitting units or controls; or inferring conscious recognition from one cell.</p>"
+ },
+ "FRQ-18": {
+  "page": 33,
+  "why": "<p><b>(a)</b> With absent outside neighbors zero,</p><span data-pending=\"1-36A-34-15\"></span><span data-pending=\"1-36A-34-16\"></span><span data-pending=\"1-36A-34-17\"></span><span data-pending=\"1-36A-34-18\"></span><p><b>(b)</b> Zero-floor rectification yields ((8,6,8,0,0)).</p><p><b>(c)</b> Bright unit 3 at the edge is enhanced relative to bright interior unit 2, while dark unit 4 is driven below baseline and clipped. The bright-dark contrast is exaggerated.</p><p><b>(d)</b> Real weights span more distances and two dimensions; cells have baselines, saturation, temporal dynamics, multiple pathways, noise, nonlinear synapses, and feedback.</p>",
+  "review": "<ul><li><b>(a), 3 points:</b> correct rule; at least four values; full vector.</li><li><b>(b), 3 points:</b> identify negative output; rectify; correct vector.</li><li><b>(c), 3 points:</b> bright-edge comparison; dark-edge suppression; contrast interpretation.</li><li><b>(d), 3 points:</b> three limitations.</li></ul><p><b>Acceptable alternatives:</b> Equivalent optical approximations, clearly labeled pathway diagrams, or controlled biological designs earn full credit when their assumptions are stated. <b>Common errors:</b> Mixing optical, receptor, circuit, and perceptual levels; omitting units or controls; or inferring conscious recognition from one cell.</p>"
+ },
+ "FRQ-19": {
+  "page": 34,
+  "why": "<p><b>(a)</b> Sustained-edge units respond while a boundary persists; small-object units favor compact moving contrast; change units respond to temporal contrast transitions; dimming units respond to widespread intensity decrease.</p><p><b>(b)</b> Present uniform steps, stationary edges, translated edges, small moving spots, large moving fields, contrast reversals, and global dimming. Match mean luminance and randomized speed, size, and direction.</p><p><b>(c)</b> Move small probes over a grid while measuring change in firing rate and timing, then repeat with opposite contrast and temporal patterns. The stimulus region and sign influencing output define the receptive field.</p><p><b>(d)</b> Selectivity is not conscious recognition. One axon participates in distributed population coding, has false positives, and responds to abstract stimulus features rather than semantic insect identity.</p>",
+  "review": "<ul><li><b>(a), 3 points:</b> four distinctions with temporal/spatial features.</li><li><b>(b), 3 points:</b> diverse battery; equal-mean control; randomization.</li><li><b>(c), 3 points:</b> spatial probing; spike measure; sign/time map.</li><li><b>(d), 3 points:</b> no consciousness; population context; feature-versus-object distinction.</li></ul><p><b>Acceptable alternatives:</b> Equivalent optical approximations, clearly labeled pathway diagrams, or controlled biological designs earn full credit when their assumptions are stated. <b>Common errors:</b> Mixing optical, receptor, circuit, and perceptual levels; omitting units or controls; or inferring conscious recognition from one cell.</p>"
+ },
+ "FRQ-20": {
+  "page": 35,
+  "why": "<p><b>(a)</b> Choose a curved compound array for panoramic low-volume flight, estimate facet diameter near <i>√(λ r)</i>, and use ultraviolet/blue/green channels appropriate to outdoor cues. Add a few larger apertures if low-light sensitivity dominates.</p><p><b>(b)</b> Apply logarithmic gain control, slow background adaptation, spectral opponent differences, and center-surround spatial kernels. Preserve raw channels for calibration and clip only after documented nonlinear stages.</p><p><b>(c)</b> Emit asynchronous threshold-crossing events with timestamps. Parallel channels report optic flow, approaching expansion, small-object motion, edge persistence, and global dimming for collision and landing control.</p><p><b>(d)</b> Test angular resolution, latency, photon threshold, polarization cue accuracy, power use, false alarms, and performance across weather. Tradeoffs include diffraction, noise, bandwidth, and volume. The device is biologically inspired, not a claim to reproduce bee sensation or frog recognition.</p>",
+  "review": "<ul><li><b>(a), 3 points:</b> architecture; scale relation; spectral rationale.</li><li><b>(b), 3 points:</b> adaptation; opponent channel; spatial comparison.</li><li><b>(c), 3 points:</b> event code; two feature channels; behavioral link.</li><li><b>(d), 3 points:</b> three tests/tradeoffs; failure mode; no unwarranted biological equivalence.</li></ul><p><b>Acceptable alternatives:</b> A hybrid camera-compound design can earn full credit if scale and energy are justified. <b>Common errors:</b> Choosing arbitrarily tiny facets, treating event amplitude as unlimited analog intensity, or claiming the robot experiences human-like color.</p><p>For final revision, classify every claim as optical, molecular, cellular, circuit-level, anatomical, behavioral, or perceptual. Then verify that each causal transition is supported by either a calculation or a proposed measurement. Check all limiting cases: equal refractive indices remove interface bending; a vanishing aperture worsens diffraction; a sustained input can yield a changing neural response; missing inhibitory neighbors alter boundary output; and a selective spike train does not by itself establish awareness. These checks turn the answer key into a reusable method for unfamiliar visual-system problems rather than a list of memorized conclusions.</p><p>When self-scoring, award the interpretation point only when the response explains what the result predicts and what it does not establish. This standard is deliberately strict because Chapter 36 moves repeatedly across physics, physiology, and behavior. Precision at those boundaries is part of the knowledge, not an optional disclaimer.</p>"
+ }
+});

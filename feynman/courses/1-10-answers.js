@@ -1,0 +1,602 @@
+Feynman.add('1-10', 'answers', {
+ "MCQ-01": {
+  "answer": "B",
+  "page": 3,
+  "why": "<p>The interaction is table-book contact. Reversing agent and receiver turns \"table on book\" into \"book on table,\" so these forces form the ordered pair <b><i>F</i></b><i><sub>T→ B</sub>=-</i><b><i>F</i></b><i><sub>B→ T</sub></i>.</p><p><b>Diagnostic idea:</b> Test a proposed pair by swapping the agent and receiver, not by checking whether two arrows happen to point oppositely.</p>",
+  "other": {
+   "A": "<p>Weight and normal both act on the book. They may have equal magnitudes while the book is at rest, but equal-and-opposite forces on the same receiver are a force balance, not a third-law pair. The weight's partner is the book's gravitational force on Earth.</p>",
+   "C": "<p>The two named forces do not even describe opposite sides of one interaction, and friction need not be present for a resting mug or book.</p>",
+   "D": "<p>The normal on the book belongs to the table-book interaction; the table's weight belongs to the Earth-table interaction. Different interaction partners cannot form one third-law pair.</p>"
+  }
+ },
+ "MCQ-02": {
+  "answer": "D",
+  "page": 3,
+  "why": "<p>With only cart 1 inside the boundary, cart 2 is an external agent. Its force contributes to <b><i>F</i></b><i><sub>ext</sub></i> and changes cart 1's momentum.</p><p><b>Diagnostic idea:</b> If the system were enlarged to include both carts, the two contact forces would become internal and cancel in the summed momentum equation.</p>",
+  "other": {
+   "A": "<p>\"Internal\" is not a property of an object type. It depends entirely on whether both interacting participants are included inside the declared system boundary.</p>",
+   "B": "<p>The reaction force acts on cart 2, not cart 1. It cannot cancel a force in cart 1's free-body equation, and it is outside the momentum inventory of a one-cart system.</p>",
+   "C": "<p>A brief interaction can deliver a substantial impulse. Duration helps determine whether other external impulses are negligible, but it does not make the collision force irrelevant.</p>"
+  }
+ },
+ "MCQ-03": {
+  "answer": "A",
+  "page": 4,
+  "why": "<p>Constant-force impulse is <i>J=FΔ t=(6.0)(0.25)=1.5 N s=1.5 kg m/s</i>. The momentum change points with the force.</p><p><b>Diagnostic idea:</b> Impulse is the area under a force-time graph. For a rectangle that area is height times width, and <i>N s</i> is exactly a momentum unit.</p>",
+  "other": {
+   "B": "<p>Adding the force magnitude and time, <i>6.0+0.25</i>, is dimensionally meaningless; newtons and seconds cannot be added to obtain momentum.</p>",
+   "C": "<p>Dividing <i>6.0</i> by <i>0.25</i> produces <i>24 N/s</i>, not impulse. This reverses the required multiplication by duration.</p>",
+   "D": "<p>Dividing time by force gives neither the correct magnitude nor the correct dimensions.</p>"
+  }
+ },
+ "MCQ-04": {
+  "answer": "C",
+  "page": 4,
+  "why": "<p>The impulse is the triangle's area: <i>J=(1)/(2)(0.040 s)(200 N)=4.0 N s</i>.</p><p><b>Diagnostic idea:</b> Peak force alone never determines impulse. Shape and duration matter; the same peak can produce different areas and therefore different momentum changes.</p>",
+  "other": {
+   "A": "<p><i>(200)(0.040)=8.0 N s</i> treats the force as <i>200 N</i> throughout the interval. The triangular pulse has only half that area.</p>",
+   "B": "<p>This value is smaller by another factor of five and does not follow from the base-height geometry.</p>",
+   "D": "<p>Dividing peak force by duration computes a force-change rate with units <i>N/s</i>, not an impulse.</p>"
+  }
+ },
+ "MCQ-05": {
+  "answer": "C",
+  "page": 4,
+  "why": "<p>The contact forces are equal in magnitude and opposite in direction. Since <i>|a|=F/m</i>, the lighter car can undergo the greater acceleration.</p><p><b>Diagnostic idea:</b> Equal force does not imply equal acceleration, velocity change, energy transfer, or damage. Those depend on mass and material response.</p>",
+  "other": {
+   "A": "<p>The truck's larger mass does not make its interaction force larger. Newton's third law compares forces, while the second law relates each equal force to a different acceleration.</p>",
+   "B": "<p>Damage depends on structure, deformation, stress distribution, and safety design. It is not a force meter and does not overturn the action-reaction equality.</p>",
+   "D": "<p>Deformation changes the force as a function of time, but at each Newtonian instant the mutual contact forces still form an equal-and-opposite pair.</p>"
+  }
+ },
+ "MCQ-06": {
+  "answer": "A",
+  "page": 4,
+  "why": "<p>Integrating <i>d</i><b><i>P</i></b><i>/dt=</i><b><i>F</i></b><i><sub>ext</sub>,net</i> gives <i>Δ</i><b><i>P</i></b><i>=∫</i><b><i>F</i></b><i><sub>ext</sub>,netdt=</i><b><i>J</i></b><i><sub>ext</sub></i>. It covers isolated and nonisolated systems.</p><p><b>Diagnostic idea:</b> Conservation is the special case <b><i>J</i></b><i><sub>ext</sub>=0</i> of the more general balance law, not an automatic property of the word \"collision.\"</p>",
+  "other": {
+   "B": "<p>Internal impulses redistribute momentum among constituents but cancel in the complete Newtonian system sum; they do not determine the system's total momentum change.</p>",
+   "C": "<p>Collision momentum is constant only when net external impulse is negligible for the chosen system and interval. The statement omits that essential condition.</p>",
+   "D": "<p>Momentum and kinetic energy are different physical quantities with different units. Their changes cannot be equated.</p>"
+  }
+ },
+ "MCQ-07": {
+  "answer": "D",
+  "page": 5,
+  "why": "<p>The vertical impulse is stated to be negligible, so <i>Δ p<sub>y</sub>=J<sub>y</sub>≈0</i>. Momentum conservation can be applied component by component.</p><p><b>Diagnostic idea:</b> A system can be isolated in one direction but not another. Always connect each momentum-component change to the corresponding external-impulse component.</p>",
+  "other": {
+   "A": "<p>The wall's horizontal impulse is precisely what changes the horizontal momentum, often reversing its direction.</p>",
+   "B": "<p>A smooth wall removes tangential impulse, but it does not by itself guarantee elasticity. Deformation or heating can reduce kinetic energy.</p>",
+   "C": "<p>With fixed mass, a changed horizontal momentum means changed horizontal velocity. It is generally the most visibly altered component.</p>"
+  }
+ },
+ "MCQ-08": {
+  "answer": "B",
+  "page": 5,
+  "why": "<p>For the combined horse-cart system, harness forces cancel internally. The ground's forward static-friction force is external and can provide a positive net force and impulse.</p><p><b>Diagnostic idea:</b> Enlarge the system until the puzzling action-reaction pair is internal; then identify what outside agent supplies the momentum change.</p>",
+  "other": {
+   "A": "<p>The harness forces on horse and cart are a third-law pair and have equal magnitudes. Making one slightly larger would contradict the assumed Newtonian interaction model.</p>",
+   "C": "<p>Internal action-reaction pairs cancel when the constituent equations are summed. Adding them as if they acted in the same direction double-counts the interaction.</p>",
+   "D": "<p>Newton's third law applies during acceleration as well as at rest. Motion does not suspend the law.</p>"
+  }
+ },
+ "MCQ-09": {
+  "answer": "D",
+  "page": 5,
+  "why": "<p>Electromagnetic fields store and transport momentum. Delayed field propagation can make the two instantaneous particle forces fail to be simple negatives while particle plus field momentum stays constant.</p><p><b>Diagnostic idea:</b> A failed particle-pair cancellation usually signals an incomplete inventory, not a failure of the broader conservation law.</p>",
+  "other": {
+   "A": "<p>Total momentum remains a fundamental conserved quantity for an isolated charged-matter-plus-field system. Only the particle-only subtotal may change.</p>",
+   "B": "<p>Relativistic particles have momentum <b><i>p</i></b><i>=γ m</i><b><i>v</i></b>, and photons have momentum even with zero invariant mass.</p>",
+   "C": "<p>Energy conservation and momentum conservation are related through spacetime symmetry but remain distinct balance laws with different components and units.</p>"
+  }
+ },
+ "MCQ-10": {
+  "answer": "B",
+  "page": 6,
+  "why": "<p><i>P=(2.0)(+4.0)+(3.0)(-2.0)=8.0-6.0=+2.0 kg m/s</i>, so the total points right.</p><p><b>Diagnostic idea:</b> Write direction into each velocity before multiplying. \"Speed first, direction later\" is a frequent source of sign errors.</p>",
+  "other": {
+   "A": "<p>Adding momentum magnitudes gives <i>8+6=14</i>, but momentum is signed; the leftward contribution must be negative.</p>",
+   "C": "<p>The magnitude <i>2.0</i> is right, but the sign is wrong. The rightward cart contributes more momentum magnitude than the leftward cart.</p>",
+   "D": "<p>This likely subtracts velocities before multiplying by a total or incorrectly chosen mass. Momentum must be calculated for each body and then added.</p>"
+  }
+ },
+ "MCQ-11": {
+  "answer": "C",
+  "page": 6,
+  "why": "<p><i>V<sub>cm</sub>=P/M=(2.0 kg m/s)/(5.0 kg)=+0.40 m/s</i>.</p><p><b>Diagnostic idea:</b> Center-of-mass velocity has the total system momentum divided by total mass. Its value must lie between the individual velocities and nearer the heavier body's velocity.</p>",
+  "other": {
+   "A": "<p><i>2.0 m/s</i> is the total momentum's numerical magnitude, not a velocity; dividing by total mass is still required.</p>",
+   "B": "<p>The center moves right because the signed total momentum of the stated two-cart system is positive, not left.</p>",
+   "D": "<p>Averaging the two velocities without mass weighting would give <i>1.0 m/s</i>, but unequal masses require a weighted average.</p>"
+  }
+ },
+ "MCQ-12": {
+  "answer": "A",
+  "page": 6,
+  "why": "<p>Because <b><i>v</i></b><i><sub>i</sub>'=</i><b><i>v</i></b><i><sub>i</sub>−</i><b><i>u</i></b>, summing <i>m<sub>i</sub></i><b><i>v</i></b><i><sub>i</sub>'</i> gives <b><i>P</i></b><i>'=</i><b><i>P</i></b><i>-(Σ<sub>i</sub> m<sub>i</sub>)</i><b><i>u</i></b><i>=</i><b><i>P</i></b><i>-M</i><b><i>u</i></b>.</p><p><b>Diagnostic idea:</b> Choosing <b><i>u</i></b><i>=</i><b><i>P</i></b><i>/M</i> makes <b><i>P</i></b><i>'=0</i>, which identifies the Newtonian center-of-momentum frame.</p>",
+  "other": {
+   "B": "<p>Velocity divided by mass does not have momentum units, and the transformation must subtract the same frame velocity from every particle velocity.</p>",
+   "C": "<p>Momentum is frame dependent. Its conservation is shared between inertial frames, but its numerical value need not be.</p>",
+   "D": "<p>Multiplying an existing momentum by mass produces incorrect dimensions, and subtracting velocity directly cannot repair them.</p>"
+  }
+ },
+ "MCQ-13": {
+  "answer": "A",
+  "page": 6,
+  "why": "<p>Initial total momentum is zero, so <i>m<sub>1v1</sub>=-m<sub>2v2</sub></i>. With <i>|v<sub>1</sub>|=3|v<sub>2</sub>|</i>, <i>3m<sub>1</sub>=m<sub>2</sub></i>, hence <i>m<sub>1</sub>=m<sub>2</sub>/3</i>.</p><p><b>Diagnostic idea:</b> In zero-total-momentum recoil, momentum magnitudes match, so mass and speed magnitude vary inversely.</p>",
+  "other": {
+   "B": "<p>This reverses the inverse mass-speed relation. The faster recoiling body is lighter, not heavier.</p>",
+   "C": "<p>Equal masses released symmetrically would have equal speed magnitudes. A threefold speed difference indicates unequal masses under the assumptions.</p>",
+   "D": "<p>Momentum conservation does determine the mass ratio when both recoil speeds are known and external impulse is negligible.</p>"
+  }
+ },
+ "MCQ-14": {
+  "answer": "C",
+  "page": 7,
+  "why": "<p>A usable physical quantity requires recoil equality to be transitive and stable under changes in release strength, orientation, and material composition. Experiments establish these properties.</p><p><b>Diagnostic idea:</b> A definition names a procedure, while empirical regularities show that different applications of the procedure yield one consistent quantity.</p>",
+  "other": {
+   "A": "<p>Equal mass does not require equal volume; materials can have different densities. A volume rule would confuse geometry with inertial response.</p>",
+   "B": "<p>Gravity need not vanish. The relevant external impulse must merely cancel or be negligible in the measured direction during the comparison.</p>",
+   "D": "<p>The procedure compares inertial amounts through recoil speeds. It is intended to operationalize mass, not to define force.</p>"
+  }
+ },
+ "MCQ-15": {
+  "answer": "B",
+  "page": 7,
+  "why": "<p>Equal masses give <i>v<sub>f</sub>=(v<sub>1</sub>+v<sub>2</sub>)/2=[5.0+(-1.0)]/2=+2.0 m/s</i>.</p><p><b>Diagnostic idea:</b> A sticking velocity is a mass-weighted average of signed velocities; for positive masses it must lie between them.</p>",
+  "other": {
+   "A": "<p>Adding the signed velocities without dividing by two gives <i>4.0 m/s</i>, but the stuck object's mass is twice either original mass.</p>",
+   "C": "<p>Averaging the speed magnitudes, <i>(5+1)/2</i>, ignores that the carts initially move in opposite directions.</p>",
+   "D": "<p>The initial total momentum is positive, so the shared final velocity cannot point left in an isolated collision.</p>"
+  }
+ },
+ "MCQ-16": {
+  "answer": "D",
+  "page": 7,
+  "why": "<p><i>v<sub>f</sub>=[(1.0)(6.0)+(2.0)(0)]/(1.0+2.0)=2.0 m/s</i> right.</p><p><b>Diagnostic idea:</b> Check <i>P<sub>i</sub>=6.0 kg m/s</i> and <i>P<sub>f</sub>=(3.0)(2.0)=6.0 kg m/s</i>.</p>",
+  "other": {
+   "A": "<p>Keeping the projectile's speed ignores that its momentum is now shared by three kilograms of stuck mass.</p>",
+   "B": "<p>Dividing the incident momentum by only the target's <i>2.0 kg</i> gives <i>3.0 m/s</i>, but both carts move after sticking.</p>",
+   "C": "<p>Dividing the incident velocity by the total mass is dimensionally unjustified and loses the incident mass factor.</p>"
+  }
+ },
+ "MCQ-17": {
+  "answer": "B",
+  "page": 8,
+  "why": "<p><i>v<sub>f</sub>=(m<sub>1v1+m2v2</sub>)/(m<sub>1</sub>+m<sub>2</sub>)</i> uses positive weights that sum to one, so it lies between <i>v<sub>1</sub></i> and <i>v<sub>2</sub></i>.</p><p><b>Diagnostic idea:</b> The \"between\" test is a fast reasonableness check for every one-dimensional perfectly inelastic answer.</p>",
+  "other": {
+   "A": "<p>An arithmetic mean applies only to equal masses. The general result is the mass-weighted average.</p>",
+   "C": "<p>The shared velocity is zero only in the center-of-momentum frame. A laboratory frame can assign the whole stuck system a nonzero velocity.</p>",
+   "D": "<p>Combining mass does not create momentum. A weighted average cannot exceed both endpoints without external impulse or an incorrectly specified final state.</p>"
+  }
+ },
+ "MCQ-18": {
+  "answer": "A",
+  "page": 8,
+  "why": "<p>Equal arrival time requires <i>d<sub>single</sub>/0.90=d<sub>pair</sub>/0.45</i>, hence <i>d<sub>single</sub>:d<sub>pair</sub>=0.90:0.45=2:1</i>.</p><p><b>Diagnostic idea:</b> Distance equals speed times the shared travel time. The faster cart must receive the proportionally longer course.</p>",
+  "other": {
+   "B": "<p>This sends the slower stuck pair along the longer path, so its arrival would be later rather than simultaneous.</p>",
+   "C": "<p>Equal distances require equal speeds for simultaneous arrival, which the stated speeds do not have.</p>",
+   "D": "<p>A fourfold path ratio would correspond to a fourfold speed ratio, while the measured ratio is only two.</p>"
+  }
+ },
+ "MCQ-19": {
+  "answer": "D",
+  "page": 8,
+  "why": "<p>Zero lies within the interval from <i>-0.0010</i> to <i>+0.0050 kg m/s</i>, so the discrepancy is compatible with zero at the stated uncertainty.</p><p><b>Diagnostic idea:</b> Compare residuals with uncertainty and estimated external impulse, not with an impossible demand for perfectly rounded equality.</p>",
+  "other": {
+   "A": "<p>Experimental central values almost never equal the theoretical value exactly. A deviation smaller than its uncertainty is not statistically persuasive evidence of failure.</p>",
+   "B": "<p>Conservation does not license declaring exact agreement regardless of data. Measurements, calibrations, and external impulses must be evaluated honestly.</p>",
+   "C": "<p>Momentum compatibility says nothing by itself about kinetic-energy conservation; a sticky collision can pass a momentum test and lose substantial translational kinetic energy.</p>"
+  }
+ },
+ "MCQ-20": {
+  "answer": "C",
+  "page": 8,
+  "why": "<p>Combining nominally equal units creates rational mass ratios. Symmetry, Galilean transformations, and endpoint tests then support the general mass-weighted momentum sum.</p><p><b>Diagnostic idea:</b> The lecture's route shows how composition and symmetry can expose a conserved quantity before one relies on a detailed microscopic force calculation.</p>",
+  "other": {
+   "A": "<p>Mass and momentum are not restricted to integers. Rational constructions are stepping stones that can approximate general positive ratios.</p>",
+   "B": "<p>The argument still depends on measuring velocities or simultaneous travel, not replacing them with direct force readings.</p>",
+   "D": "<p>Sticky tests are deliberately inelastic, so the construction cannot prove that all collisions conserve kinetic energy.</p>"
+  }
+ },
+ "MCQ-21": {
+  "answer": "C",
+  "page": 9,
+  "why": "<p>Internal deformation, heat, sound, rotation, and excitation can receive energy while equal-and-opposite internal impulses preserve the total momentum vector.</p><p><b>Diagnostic idea:</b> \"Inelastic\" classifies kinetic-energy change, not momentum conservation. Always distinguish total energy from translational kinetic energy.</p>",
+  "other": {
+   "A": "<p>An isolated interaction conserves total energy and total momentum. Only a selected macroscopic form, translational kinetic energy, may decrease.</p>",
+   "B": "<p>Energy in joules cannot be subtracted from momentum in <i>kg m/s</i>. The momentum balance and energy inventory are separate equations.</p>",
+   "D": "<p>This reverses the typical inelastic behavior. Momentum remains conserved under negligible external impulse, while translational kinetic energy is not conserved.</p>"
+  }
+ },
+ "MCQ-22": {
+  "answer": "D",
+  "page": 9,
+  "why": "<p>Sticking sets final relative velocity to zero. For given masses and initial momenta, it removes all center-of-momentum-frame relative kinetic energy, the largest loss compatible with one shared final motion.</p><p><b>Diagnostic idea:</b> The center-of-mass kinetic term is fixed by total momentum; only relative-motion energy is available for conversion during an isolated collision.</p>",
+  "other": {
+   "A": "<p>A superelastic interaction converts stored internal energy into additional translational kinetic energy rather than removing the maximum amount.</p>",
+   "B": "<p>An elastic collision preserves relative-motion kinetic energy, so it does not remove translational kinetic energy.</p>",
+   "C": "<p>\"Glancing\" describes geometry, not a unique kinetic-energy loss. The bodies also need not finish with a common velocity.</p>"
+  }
+ },
+ "MCQ-23": {
+  "answer": "A",
+  "page": 9,
+  "why": "<p><i>μ=m<sub>1m2</sub>/(m<sub>1</sub>+m<sub>2</sub>)=(2.0)(3.0)/5.0=1.2 kg</i>.</p><p><b>Diagnostic idea:</b> Reduced mass is always smaller than either positive constituent mass, so <i>1.2 kg</i> is the only plausible option even before arithmetic.</p>",
+  "other": {
+   "B": "<p><i>2.5 kg</i> is the arithmetic average of the masses, not the reduced mass.</p>",
+   "C": "<p><i>5.0 kg</i> is the total mass. It describes center-of-mass motion rather than the effective inertia of relative motion.</p>",
+   "D": "<p>The product <i>6.0 kg<sup>2</sup></i> has the wrong units until divided by total mass; reporting it as kilograms omits the denominator.</p>"
+  }
+ },
+ "MCQ-24": {
+  "answer": "B",
+  "page": 10,
+  "why": "<p>A sticking collision converts <i>(1)/(2)(1.2)(5.0)<sup>2</sup>=15 J</i> of relative translational kinetic energy to internal forms.</p><p><b>Diagnostic idea:</b> The loss depends on relative speed, not the common drift velocity. It is the same in every Galilean inertial frame.</p>",
+  "other": {
+   "A": "<p><i>30 J</i> omits the factor of one-half in <i>K<sub>rel</sub>=(1)/(2)μ v<sub>rel</sub><sup>2</sup></i>.</p>",
+   "C": "<p>Multiplying reduced mass by relative speed, <i>(1.2)(5.0)</i>, gives a momentum-like value, not energy.</p>",
+   "D": "<p>This does not square the relative speed and therefore underestimates the loss by a factor of five here.</p>"
+  }
+ },
+ "MCQ-25": {
+  "answer": "D",
+  "page": 10,
+  "why": "<p>Momentum and kinetic-energy equations for equal masses imply exchange of velocities. The incident cart stops and the initially stationary target departs at the incident speed.</p><p><b>Diagnostic idea:</b> In the center-of-momentum frame, an elastic collision reverses both equal and opposite velocities; transforming back produces the exchange rule.</p>",
+  "other": {
+   "A": "<p>Shared half-speed is the equal-mass perfectly inelastic result, which conserves momentum but loses kinetic energy.</p>",
+   "B": "<p>If the incident mass simply reversed while the target stayed still, total momentum would reverse and violate conservation.</p>",
+   "C": "<p>Both stopping would erase the nonzero initial momentum without an external impulse.</p>"
+  }
+ },
+ "MCQ-26": {
+  "answer": "C",
+  "page": 10,
+  "why": "<p>Elastic formulas give <i>v<sub>1f</sub>=[(1-3)/(1+3)]4=-2 m/s</i> and <i>v<sub>2f</sub>=[2(1)/(4)]4=+2 m/s</i>.</p><p><b>Diagnostic idea:</b> Check both ledgers: final momentum <i>-2+3(2)=4</i> and final kinetic energy <i>2+6=8 J</i>, matching the initial values.</p>",
+  "other": {
+   "A": "<p>A light incident cart cannot hand its full <i>4.0 m/s</i> speed to a three-times-heavier target while conserving kinetic energy and momentum.</p>",
+   "B": "<p>Equal final velocities mean the carts stick, so this is an inelastic proposal. It also gives total momentum <i>8 kg m/s</i>, twice the initial value.</p>",
+   "D": "<p>Reversing the incident cart while leaving the target stationary reverses total momentum and fails the momentum balance.</p>"
+  }
+ },
+ "MCQ-27": {
+  "answer": "B",
+  "page": 10,
+  "why": "<p>By definition, <i>e</i> is relative separation speed divided by relative approach speed along the line of impact.</p><p><b>Diagnostic idea:</b> Restitution is an empirical kinematic relation, not a conservation law. Momentum remains the accompanying balance equation.</p>",
+  "other": {
+   "A": "<p>Total momentum ratio is one for any isolated collision, so it cannot distinguish elasticity or measure rebound behavior.</p>",
+   "C": "<p>Energy ratios depend on masses and center-of-mass motion. They are not generally equal to <i>e</i>, though relative kinetic energy scales with <i>e<sup>2</sup></i> in the simple model.</p>",
+   "D": "<p>Impulse divided by average force is a time interval, not a dimensionless restitution coefficient.</p>"
+  }
+ },
+ "MCQ-28": {
+  "answer": "A",
+  "page": 11,
+  "why": "<p><i>e=v<sub>sep</sub>/v<sub>app</sub>=2.0/8.0=0.25</i>.</p><p><b>Diagnostic idea:</b> For an ordinary passive collision, <i>0≤ e≤1</i>. The value <i>0.25</i> signals a strongly inelastic rebound but not complete sticking.</p>",
+  "other": {
+   "B": "<p><i>0.40</i> does not follow from the stated ratio and may reflect subtracting or misreading one of the speeds.</p>",
+   "C": "<p><i>4.0</i> reverses the ratio. It would describe separation four times faster than approach, contrary to the data.</p>",
+   "D": "<p>Subtracting the speeds yields <i>6.0 m/s</i>, which has units and therefore cannot be the dimensionless coefficient.</p>"
+  }
+ },
+ "MCQ-29": {
+  "answer": "A",
+  "page": 11,
+  "why": "<p>Internal chemical energy can become kinetic energy. Fragment momenta can be large but sum vectorially to the initial zero total.</p><p><b>Diagnostic idea:</b> Explosions are often called superelastic interactions: translational kinetic energy increases while total energy and total momentum remain conserved.</p>",
+  "other": {
+   "B": "<p>Zero total momentum does not mean every fragment momentum or kinetic energy is zero. Opposite vectors cancel while positive kinetic energies add.</p>",
+   "C": "<p>An isolated system cannot acquire net momentum from its own internal release; the other fragments must balance the largest fragment's momentum.</p>",
+   "D": "<p>An external force is not required for conversion between internal and kinetic energy. It would be required for net system impulse.</p>"
+  }
+ },
+ "MCQ-30": {
+  "answer": "B",
+  "page": 11,
+  "why": "<p>Zero initial momentum gives <i>(0.020)(300)+(3.0)v<sub>L</sub>=0</i>, so <i>v<sub>L</sub>=-6.0/3.0=-2.0 m/s</i>.</p><p><b>Diagnostic idea:</b> The heavier launcher has the smaller speed, yet the two momentum magnitudes are exactly equal under the model.</p>",
+  "other": {
+   "A": "<p>The launcher must recoil opposite the positive projectile direction, so a positive velocity has the wrong sign.</p>",
+   "C": "<p>This likely divides by an incorrect mass or shifts a decimal; its momentum magnitude <i>60 kg m/s</i> would greatly exceed the projectile's <i>6.0</i>.</p>",
+   "D": "<p>The speed magnitude is right, but the sign is wrong. Recoil must oppose the launched momentum.</p>"
+  }
+ },
+ "MCQ-31": {
+  "answer": "C",
+  "page": 12,
+  "why": "<p>Since <i>K=p<sup>2</sup>/(2m)</i>, the smaller mass has the larger kinetic energy at the same <i>|p|</i>. Its speed is correspondingly greater.</p><p><b>Diagnostic idea:</b> Momentum is linear in velocity while kinetic energy is quadratic. Equal-and-opposite momenta do not imply equal shares of released energy.</p>",
+  "other": {
+   "A": "<p>For equal momentum magnitude <i>p</i>, kinetic energy is inversely proportional to mass, not directly proportional to it.</p>",
+   "B": "<p>Equal momenta imply equal kinetic energies only if the masses are also equal. A projectile-launcher pair generally has very unequal masses.</p>",
+   "D": "<p>Direction does not affect the scalar <i>p<sup>2</sup></i>; a backward momentum and forward momentum of equal magnitude give the same kinetic energy for equal mass.</p>"
+  }
+ },
+ "MCQ-32": {
+  "answer": "D",
+  "page": 12,
+  "why": "<p>Exhaust receives backward momentum, while the remaining rocket receives forward momentum. Rocket plus exhaust retains the original total momentum.</p><p><b>Diagnostic idea:</b> A rocket pushes on its exhaust, not on air or \"space.\" The exhaust is the reaction partner and momentum carrier.</p>",
+  "other": {
+   "A": "<p>Vacuum cannot exert an ordinary supporting normal force, and no atmosphere is needed for propulsion.</p>",
+   "B": "<p>A conventional rocket expels material. Mass-energy conversion may power the process, but forward momentum cannot appear without compensating momentum elsewhere.</p>",
+   "C": "<p>Conservation is especially clean in vacuum when external forces are negligible. The rocket alone changes momentum because it is an open system.</p>"
+  }
+ },
+ "MCQ-33": {
+  "answer": "C",
+  "page": 12,
+  "why": "<p><i>Δ v=v<sub>eln</sub>(M<sub>i</sub>/M<sub>f</sub>)=(2.0)ln3=2.197 km/s</i>, which rounds to <i>2.20 km/s</i>.</p><p><b>Diagnostic idea:</b> The logarithm makes delta-v grow slowly with mass ratio; check that <i>ln3≈1.10</i>.</p>",
+  "other": {
+   "A": "<p>Multiplying exhaust speed by mass ratio, <i>(2.0)(3.0)</i>, ignores the logarithm and overstates the ideal delta-v.</p>",
+   "B": "<p>This resembles dividing by a logarithm or mass ratio. It is not the result of the rocket equation.</p>",
+   "D": "<p>Twice the exhaust speed would require <i>ln(M<sub>i</sub>/M<sub>f</sub>)=2</i>, or a mass ratio <i>e<sup>2</sup>≈7.39</i>, not <i>3.0</i>.</p>"
+  }
+ },
+ "MCQ-34": {
+  "answer": "A",
+  "page": 12,
+  "why": "<p>New delta-v minus old delta-v is <i>v<sub>e</sub>[ln(2R)-ln R]=v<sub>e</sub>ln2</i>, where <i>R=M<sub>i</sub>/M<sub>f</sub></i>.</p><p><b>Diagnostic idea:</b> Each additional fixed factor in mass ratio adds a fixed amount of ideal delta-v, illustrating the demanding economics of carrying propellant to accelerate propellant.</p>",
+  "other": {
+   "B": "<p>The logarithm does not preserve simple multiplication: <i>ln(2R)ne2ln R</i> in general.</p>",
+   "C": "<p>The added delta-v is about <i>0.693v<sub>e</sub></i>, not <i>2v<sub>e</sub></i>.</p>",
+   "D": "<p>Momentum conservation is precisely what produces the rocket equation; it does not make mass ratio irrelevant.</p>"
+  }
+ },
+ "MCQ-35": {
+  "answer": "D",
+  "page": 13,
+  "why": "<p>Exhaust crosses the boundary and carries mass, momentum, and energy. A momentum-flux term is therefore required for the rocket-only balance.</p><p><b>Diagnostic idea:</b> Rocket plus all exhaust can be treated as a closed system, while the remaining rocket is a convenient but open changing-mass system.</p>",
+  "other": {
+   "A": "<p>The rocket has positive energy in every ordinary state; open-system status has nothing to do with energy being zero.</p>",
+   "B": "<p>Gravity can act, but even a deep-space rocket with negligible gravity is open when it ejects mass.</p>",
+   "C": "<p>A rocket's instantaneous invariant or ordinary mass can be defined. The issue is that the amount inside the rocket boundary changes.</p>"
+  }
+ },
+ "MCQ-36": {
+  "answer": "B",
+  "page": 13,
+  "why": "<p>At <i>0.60c</i>, <i>γ=1/√(1-0.36)=1.25</i>. Thus <i>p=γ mv=(1.25)m(0.60c)=0.75mc</i>.</p><p><b>Diagnostic idea:</b> Separate the two dimensionless factors: <i>p/(mc)=γβ</i>, not just <i>γ</i>.</p>",
+  "other": {
+   "A": "<p><i>0.60mc</i> is the Newtonian value <i>mv</i>, which omits the Lorentz factor.</p>",
+   "C": "<p><i>1.25</i> is <i>γ</i>, not <i>p/(mc)</i>; it must still be multiplied by <i>v/c=0.60</i>.</p>",
+   "D": "<p><i>1.67</i> is associated with <i>γ</i> at <i>0.80c</i>, not the requested momentum factor at <i>0.60c</i>.</p>"
+  }
+ },
+ "MCQ-37": {
+  "answer": "B",
+  "page": 13,
+  "why": "<p>The invariant mass <i>m</i> stays fixed; observer dependence enters through <i>γ</i>, energy, and momentum. These form the energy-momentum four-vector.</p><p><b>Diagnostic idea:</b> Modern notation changes the formula rather than making intrinsic mass velocity dependent.</p>",
+  "other": {
+   "A": "<p>This is historical \"relativistic mass\" language. It can mimic selected formulas but obscures the frame-invariant mass used in modern particle physics.</p>",
+   "C": "<p><i>m</i><b><i>v</i></b> is only the low-speed approximation. At high speed the required momentum is <i>γ m</i><b><i>v</i></b>.</p>",
+   "D": "<p><i>(1)/(2)mv<sup>2</sup></i> is the low-speed kinetic-energy limit. Relativistically, <i>K=(γ-1)mc<sup>2</sup></i>.</p>"
+  }
+ },
+ "MCQ-38": {
+  "answer": "D",
+  "page": 13,
+  "why": "<p><i>mv=(γ mv)/γ</i>, so Newtonian momentum is the relativistic value multiplied by <i>1/γ</i>.</p><p><b>Diagnostic idea:</b> The fractional underestimate relative to the relativistic value is <i>1-1/γ</i>, and it grows as speed approaches <i>c</i>.</p>",
+  "other": {
+   "A": "<p>Because <i>γ&gt;1</i>, the Newtonian value is smaller, not larger, than the relativistic momentum at the same invariant mass and velocity.</p>",
+   "B": "<p>Invariant mass does not eliminate the Lorentz factor. Equality occurs only in the limiting approximation <i>v≪ c</i>, where <i>γ≈1</i>.</p>",
+   "C": "<p>Both momenta point with the velocity; relativity changes magnitude, not direction for a single particle.</p>"
+  }
+ },
+ "MCQ-39": {
+  "answer": "A",
+  "page": 14,
+  "why": "<p><i>γ=1/√(1-0.80<sup>2</sup>)=1/√(0.36)=1/0.60=1.667</i>.</p><p><b>Diagnostic idea:</b> Check limits: <i>γ</i> equals one at rest and increases without bound near <i>c</i>, so any value below one is impossible.</p>",
+  "other": {
+   "B": "<p><i>1.25</i> is the Lorentz factor for <i>0.60c</i>, a common swapped-speed distractor.</p>",
+   "C": "<p><i>0.600</i> is the square-root denominator, not its reciprocal. A massive moving particle must have <i>γ≥1</i>.</p>",
+   "D": "<p><i>2.778</i> is <i>1/0.36</i>, obtained by forgetting the square root.</p>"
+  }
+ },
+ "MCQ-40": {
+  "answer": "C",
+  "page": 14,
+  "why": "<p>The invariant relation is <i>E<sup>2</sup>=(pc)<sup>2</sup>+(mc<sup>2</sup>)<sup>2</sup></i>. It yields <i>E=mc<sup>2</sup></i> at rest and <i>E=pc</i> for a photon.</p><p><b>Diagnostic idea:</b> Dimensional consistency and the rest and massless limits quickly identify the proper relation.</p>",
+  "other": {
+   "A": "<p>Energy components do not add linearly as <i>pc+mc<sup>2</sup></i>; that expression fails known limits and overestimates total energy.</p>",
+   "B": "<p>The terms do not have common units: <i>p<sup>2</sup></i> is not energy squared unless accompanied by <i>c<sup>2</sup></i>, and <i>mc<sup>2</sup></i> is not squared.</p>",
+   "D": "<p><i>(1)/(2)mv<sup>2</sup></i> is Newtonian kinetic energy, not relativistic total energy and not a momentum-mass invariant.</p>"
+  }
+ },
+ "MCQ-41": {
+  "answer": "D",
+  "page": 14,
+  "why": "<p><i>E=√((3.0 GeV)<sup>2</sup>+(4.0 GeV)<sup>2</sup>)=5.0 GeV</i>, the familiar <i>3</i>-<i>4</i>-<i>5</i> triangle.</p><p><b>Diagnostic idea:</b> The answer must exceed the rest energy <i>4.0 GeV</i>; its excess, <i>1.0 GeV</i>, is kinetic energy.</p>",
+  "other": {
+   "A": "<p><i>1.0 GeV</i> is the kinetic energy after subtracting <i>mc<sup>2</sup></i> from the correct total, not the total energy itself.</p>",
+   "B": "<p>Simply adding <i>pc</i> and <i>mc<sup>2</sup></i> ignores their quadrature relationship in the invariant equation.</p>",
+   "C": "<p>Multiplying <i>3</i> and <i>4</i> has no basis and gives incorrect handling of the squared energy components.</p>"
+  }
+ },
+ "MCQ-42": {
+  "answer": "B",
+  "page": 14,
+  "why": "<p>For zero invariant mass, <i>E<sup>2</sup>=(pc)<sup>2</sup></i>, so positive magnitudes satisfy <i>p=E/c</i>.</p><p><b>Diagnostic idea:</b> The photon formulas <i>E=hf</i> and <i>p=h/λ</i> agree because <i>f=c/λ</i>, giving <i>p=E/c</i>.</p>",
+  "other": {
+   "A": "<p>Multiplying energy by <i>c</i> has units inconsistent with momentum. The massless energy relation is <i>E=pc</i>, which must be solved by division.</p>",
+   "C": "<p>A photon has zero invariant mass, making <i>mc=0</i>, even though its energy and momentum are nonzero.</p>",
+   "D": "<p><i>E/c<sup>2</sup></i> has mass units. It is a mass-equivalent expression, not photon momentum.</p>"
+  }
+ },
+ "MCQ-43": {
+  "answer": "C",
+  "page": 14,
+  "why": "<p>With <i>P<sub>tot</sub>=0</i>, the invariant gives <i>M<sub>sysc</sub><sup>2</sup>=E<sub>tot</sub>&gt;0</i>. The pair has a center-of-momentum frame.</p><p><b>Diagnostic idea:</b> Invariant masses do not simply add. Internal kinetic energy and momentum geometry contribute to the mass of a composite system.</p>",
+  "other": {
+   "A": "<p>Momentum vectors cancel, but photon energies are positive scalars and add to a positive total.</p>",
+   "B": "<p>Equal opposite momenta give zero total momentum, not nonzero momentum; the system invariant mass is positive.</p>",
+   "D": "<p>Each photon individually retains zero invariant mass. System invariant mass is a property of the combined four-momentum, not a change in each constituent.</p>"
+  }
+ },
+ "MCQ-44": {
+  "answer": "A",
+  "page": 15,
+  "why": "<p>Substitution gives <i>M<sub>sys</sub><sup>2</sup>c<sup>4</sup>=E<sub>tot</sub><sup>2</sup>-P<sub>tot</sub><sup>2</sup>c<sup>2</sup>=0</i>, so the co-propagating pair has zero invariant mass.</p><p><b>Diagnostic idea:</b> Opposite photons can form a massive system; parallel photons behave like one larger-energy light packet with no rest frame.</p>",
+  "other": {
+   "B": "<p><i>E<sub>tot</sub>/c<sup>2</sup></i> would be the system mass only in a frame with zero total momentum, which a co-propagating photon pair does not possess.</p>",
+   "C": "<p>This option has energy units, not mass units, and confuses total energy with invariant mass.</p>",
+   "D": "<p>Combined-system invariant mass is well defined by total four-momentum for any number of constituents.</p>"
+  }
+ },
+ "MCQ-45": {
+  "answer": "A",
+  "page": 15,
+  "why": "<p>An absorbed energy <i>E</i> delivers momentum <i>E/c</i>. Per unit time, <i>F=dp/dt=(dE/dt)/c=P/c</i>.</p><p><b>Diagnostic idea:</b> Watts divided by meters per second reduce to newtons: <i>(J/s)/(m/s)=J/m=N</i>.</p>",
+  "other": {
+   "B": "<p>The factor of two applies to ideal backward reflection, where photon momentum reverses, not to simple absorption.</p>",
+   "C": "<p><i>Pc</i> has the wrong dimensions and enormously overstates the extremely small radiation force.</p>",
+   "D": "<p><i>P/c<sup>2</sup></i> has units of mass flow rate rather than force.</p>"
+  }
+ },
+ "MCQ-46": {
+  "answer": "C",
+  "page": 15,
+  "why": "<p>Each reflected photon changes momentum from <i>+p</i> to <i>-p</i>, a magnitude <i>2p</i>; therefore the mirror receives <i>F=2P/c</i>.</p><p><b>Diagnostic idea:</b> Radiation pressure is momentum transfer. Direction reversal doubles transfer compared with absorption at the same incident power.</p>",
+  "other": {
+   "A": "<p>This has incorrect force dimensions and would correspond to converting power to an equivalent mass rate.</p>",
+   "B": "<p><i>P/c</i> is the absorption result. It counts removal of incident momentum but not the equal opposite outgoing momentum.</p>",
+   "D": "<p>Photon speed remains <i>c</i>, but velocity and momentum reverse direction. A vector can change even when its magnitude is constant.</p>"
+  }
+ },
+ "MCQ-47": {
+  "answer": "B",
+  "page": 15,
+  "why": "<p>Matter plus electromagnetic field is the complete isolated inventory. Momentum transfer between these parts preserves their total.</p><p><b>Diagnostic idea:</b> When a conservation law seems to fail, look for a carrier crossing the boundary or an omitted storage mechanism such as a field.</p>",
+  "other": {
+   "A": "<p>Particle momentum alone can change while momentum propagates through an electromagnetic field, so this subtotal is not generally conserved instant by instant.</p>",
+   "C": "<p>Field momentum alone also changes as it exchanges momentum with particles; it is another subtotal, not the complete system.</p>",
+   "D": "<p>Energy terms cannot be substituted into a momentum sum. The complete energy inventory is related but dimensionally distinct.</p>"
+  }
+ },
+ "MCQ-48": {
+  "answer": "D",
+  "page": 16,
+  "why": "<p>The de Broglie relation is <i>p=h/λ=ℏ k</i>, applicable to photons and matter-wave momentum eigenstates.</p><p><b>Diagnostic idea:</b> Shorter wavelength corresponds to larger momentum, a reciprocal relation central to diffraction and localization.</p>",
+  "other": {
+   "A": "<p><i>λ/h</i> is the reciprocal of momentum and has the wrong units.</p>",
+   "B": "<p>Multiplying <i>h</i> by wavelength does not produce momentum and predicts larger momentum for longer wavelength, opposite to observation.</p>",
+   "C": "<p><i>hc/λ</i> is photon energy, not momentum. Dividing it by <i>c</i> gives the required relation.</p>"
+  }
+ },
+ "MCQ-49": {
+  "answer": "B",
+  "page": 16,
+  "why": "<p>If the closed-system laws are unchanged by shifting the entire experiment in space, Noether's theorem yields conservation of linear momentum.</p><p><b>Diagnostic idea:</b> Remember the symmetry-conservation map: space translation to momentum, time translation to energy, and rotation to angular momentum.</p>",
+  "other": {
+   "A": "<p>Rotational symmetry is associated with conservation of angular momentum, not linear momentum.</p>",
+   "C": "<p>Time-translation symmetry is associated with energy conservation.</p>",
+   "D": "<p>Scale symmetry, when present, leads to different relations and is not the general origin of ordinary momentum conservation.</p>"
+  }
+ },
+ "MCQ-50": {
+  "answer": "C",
+  "page": 16,
+  "why": "<p>Three planar velocity vectors contain six scalar components. The two equations <i>Σ p<sub>x</sub>=0</i> and <i>Σ p<sub>y</sub>=0</i> leave four degrees of freedom without added directions or energy data.</p><p><b>Diagnostic idea:</b> Count scalar unknowns and independent equations before solving. Conservation laws constrain outcomes but do not guarantee uniqueness.</p>",
+  "other": {
+   "A": "<p>An internal explosion conserves the total momentum of the isolated complete system even though fragment kinetic energy can increase.</p>",
+   "B": "<p>Planar momentum has two independent components, <i>x</i> and <i>y</i>, and both supply valid equations.</p>",
+   "D": "<p>Momentum conservation constrains mass-weighted vectors, not equal speeds. Unequal masses can have very different speed magnitudes.</p>"
+  }
+ },
+ "FRQ-01": {
+  "page": 18,
+  "why": "<p><b>Model answer</b></p><p><b>(a)</b> The stated force is the person's force on the wall. Its third-law partner is the wall's <i>180 N</i> force on the person, opposite in direction. The partner is not another force on the wall.</p><p><b>(b)</b> For the person alone, the horizontal forces are the wall's force and static contact force from the platform. For the platform alone, the person supplies the opposite static contact force; rolling resistance is negligible. For the combined person-platform system, the two person-platform contact forces are internal and cancel. The wall's force on the person is external because the wall is outside the boundary.</p><p><b>(c)</b> Choose positive toward the wall. Then the wall force is <i>-180 N</i>. The impulse is</p><span data-pending=\"1-10A-18-16\"></span><p>The total moving mass is <i>60+15=75 kg</i>, so</p><span data-pending=\"1-10A-18-17\"></span><p>The person and platform roll away from the wall at <i>1.20 m/s</i>.</p><p><b>(d)</b> The equal partner to the wall's force on the person acts on the wall, not on the person-platform system, so it cannot cancel in that system's momentum equation. If wall and the supporting Earth are included in an approximately isolated larger system, the contact pair becomes internal. The combined total momentum remains zero: person-platform momentum <i>-90 kg m/s</i> is balanced by <i>+90 kg m/s</i> of wall-Earth momentum. Earth's enormous mass makes its velocity imperceptible.</p>",
+  "review": "<p><b>Rubric (12 points)</b></p><ul><li>(a) 2: names the wall-on-person force (1) and equal/opposite relation (1).</li><li>(b) 3: correct person diagram (1), combined-system diagram (1), internal/external classification (1).</li><li>(c) 3: impulse with sign (1), total mass (1), <i>-1.20 m/s</i> with direction (1).</li><li>(d) 4: different receivers (1), correct boundary argument (1), larger-system momentum balance (1), Earth/wall recoil interpretation (1).</li></ul><p><b>Acceptable alternatives:</b> The positive axis may point away from the wall, reversing signs but not the physical direction. A clear labeled sketch may replace prose.</p><p><b>Common errors:</b> Pairing wall-on-person with platform-on-person; using only the person's mass; adding the third-law partner to the same free-body diagram; claiming Earth remains exactly motionless.</p>"
+ },
+ "FRQ-02": {
+  "page": 19,
+  "why": "<p><b>Model answer</b></p><p><b>(a)</b> With <b><i>F</i></b><i><sub>j→ i</sub></i> the force exerted by <i>j</i> on <i>i</i>,</p><span data-pending=\"1-10A-19-13\"></span><p><b>(b)</b> The corresponding equations for particles 2 and 3 contain the other ordered forces. Adding yields</p><span data-pending=\"1-10A-19-14\"></span><p>Each parenthesis is zero by the Newtonian third law. Therefore</p><span data-pending=\"1-10A-19-15\"></span><p><b>(c)</b> Integration gives</p><span data-pending=\"1-10A-19-16\"></span><p>Total particle momentum is conserved if the net external impulse is zero or negligible in the component and interval considered.</p><p><b>(d)</b> For separated charges, electromagnetic influence propagates at finite speed, so the two instantaneous particle forces need not be simple simultaneous negatives. Also, the field itself stores and transports momentum, making a particle-only inventory incomplete. For an isolated system the broader conserved quantity is</p><span data-pending=\"1-10A-19-17\"></span><p>Radiated momentum must also remain inside the chosen boundary or be counted as flux leaving it.</p>",
+  "review": "<p><b>Rubric (12 points)</b></p><ul><li>(a) 2: external term (1) and both ordered internal forces (1).</li><li>(b) 3: summed equation (1), all three pairs shown (1), cancellations and final balance (1).</li><li>(c) 3: correct integration (1), identifies external impulse (1), conservation condition (1).</li><li>(d) 4: finite propagation (1), field storage/transport (1), particle-plus-field inventory (1), boundary/radiation qualification (1).</li></ul><p><b>Acceptable alternatives:</b> A compact double-sum derivation earns full credit if pair cancellation is explicit. Relativistic stress-energy language is acceptable.</p><p><b>Common errors:</b> Canceling forces before summing different particle equations; calling external forces internal; stating that charged-particle momentum is never conserved; adding field energy rather than field momentum.</p>"
+ },
+ "FRQ-03": {
+  "page": 20,
+  "why": "<p><b>Model answer</b></p><p><b>(a)</b> With right positive, the graph is a triangle below the time axis through <i>(0,0)</i>, <i>(0.020 s,-100 N)</i>, and <i>(0.060 s,0)</i>.</p><p><b>(b)</b> Its signed area is</p><span data-pending=\"1-10A-20-16\"></span><p>The unequal rise and fall times do not change the total triangular area.</p><p><b>(c)</b></p><span data-pending=\"1-10A-20-17\"></span><span data-pending=\"1-10A-20-18\"></span><p>to the right.</p><p><b>(d)</b> Three percent of the impulse magnitude is <i>0.03(3.0)=0.09 N s</i>. Worst-case addition with the <i>0.10 kg m/s</i> initial uncertainty gives</p><span data-pending=\"1-10A-20-19\"></span><p>Thus <i>P<sub>f</sub>≈(3.00±0.19) kg m/s</i>. Treating momentum as constant would predict <i>6.0</i> rather than <i>3.0</i>, an error of <i>50%</i> relative to the initial momentum, far beyond <i>5%</i>. Even allowing uncertainty, the <i>3.0 N s</i> external impulse is not negligible.</p>",
+  "review": "<p><b>Rubric (12 points)</b></p><ul><li>(a) 2: correct negative triangular shape (1), correct coordinates/labels (1).</li><li>(b) 3: area method (1), factor <i>1/2</i> (1), <i>-3.0 N s</i> (1).</li><li>(c) 3: impulse-momentum equation (1), final momentum (1), center velocity with direction (1).</li><li>(d) 4: <i>0.09</i> impulse uncertainty (1), <i>0.19</i> combined uncertainty (1), percent comparison (1), justified rejection (1).</li></ul><p><b>Acceptable alternatives:</b> Root-sum-square uncertainty, about <i>0.135 kg m/s</i>, is acceptable if clearly identified instead of the requested conservative rule, with the same conclusion.</p><p><b>Common errors:</b> Using a positive impulse; using only the <i>0.040 s</i> falling interval as the base; treating <i>100 N</i> as constant; dividing momentum by a single-cart mass.</p>"
+ },
+ "FRQ-04": {
+  "page": 21,
+  "why": "<p><b>Model answer</b></p><p><b>(a)</b></p><span data-pending=\"1-10A-21-11\"></span><p><b>(b)</b> Piece C has mass <i>6.0-2.0-1.0=3.0 kg</i>. Its unknown components satisfy</p><span data-pending=\"1-10A-21-12\"></span><span data-pending=\"1-10A-21-13\"></span><p><b>(c)</b> These yield <i>v<sub>Cx</sub>=4.0 m/s</i> and <i>v<sub>Cy</sub>=-2.0 m/s</i>, so</p><span data-pending=\"1-10A-21-14\"></span><p><b>(d)</b> Initially,</p><span data-pending=\"1-10A-21-15\"></span><p>Finally,</p><span data-pending=\"1-10A-21-16\"></span><span data-pending=\"1-10A-22-16\"></span><span data-pending=\"1-10A-22-17\"></span><p>Thus <i>K<sub>f</sub>=75 J</i> and <i>Δ K=+27 J</i>. Stored chemical, elastic, or other internal energy supplied the increased translational kinetic energy; momentum still remained fixed.</p>",
+  "review": "<p><b>Rubric (12 points)</b></p><ul><li>(a) 2: correct magnitude (1) and vector/direction (1).</li><li>(b) 3: finds <i>m<sub>C</sub></i> (1), correct <i>x</i> equation (1), correct <i>y</i> equation (1).</li><li>(c) 3: each component (1 each), complete vector with units (1).</li><li>(d) 4: initial energy (1), final piece energies/total (1), <i>+27 J</i> (1), internal-energy interpretation (1).</li></ul><p><b>Acceptable alternatives:</b> Polar form <i>4.47 m/s</i>, <i>26.6°</i> south of east is equivalent for part (c).</p><p><b>Common errors:</b> Conserving momentum magnitudes rather than components; assigning C mass <i>6.0 kg</i>; omitting velocity-component squares; declaring energy created.</p>"
+ },
+ "FRQ-05": {
+  "page": 22,
+  "why": "<p><b>Model answer</b></p><p><b>(a)</b></p><span data-pending=\"1-10A-22-18\"></span><p>Both point right.</p><p><b>(b)</b> Subtract <i>2.2 m/s</i> from each laboratory velocity:</p><span data-pending=\"1-10A-22-19\"></span><p>The momenta are <i>+9.6</i> and <i>-9.6 kg m/s</i>, so <i>P'=0</i>.</p><p><b>(c)</b> Sticking preserves the center velocity. Thus <i>v<sub>f</sub>=2.2 m/s</i> in the laboratory and <i>v<sub>f</sub>'=0</i> in the center-of-momentum frame.</p><p><b>(d)</b> Laboratory energies are</p><span data-pending=\"1-10A-23-14\"></span><span data-pending=\"1-10A-23-15\"></span><p>so the decrease is <i>38.4 J</i>. In the center frame,</p><span data-pending=\"1-10A-23-16\"></span><p>and <i>K<sub>f</sub>'=0</i>. The laboratory has an extra unchanged center-of-mass term <i>(1)/(2)MV<sub>cm</sub><sup>2</sup>=12.1 J</i>. Absolute energy shifts with frame, but this common term is the same before and after, leaving the kinetic-energy change invariant under a Galilean boost for a fixed-mass isolated collision.</p>",
+  "review": "<p><b>Rubric (12 points)</b></p><ul><li>(a) 2: total momentum (1), center velocity (1).</li><li>(b) 3: both transformed velocities (1), both momenta (1), zero-sum verification (1).</li><li>(c) 3: lab result (1), center-frame result (1), reason tied to <i>V<sub>cm</sub></i> (1).</li><li>(d) 4: lab energies/loss (1), center energies/loss (1), common-motion term (1), frame explanation (1).</li></ul><p><b>Acceptable alternatives:</b> The reduced-mass loss formula yields the same <i>38.4 J</i> and may substitute for one arithmetic route.</p><p><b>Common errors:</b> Using an unweighted average; adding rather than subtracting frame speed; expecting each cart to have zero momentum in the center frame; comparing initial energy in one frame with final energy in another.</p>"
+ },
+ "FRQ-06": {
+  "page": 23,
+  "why": "<p><b>Model answer</b></p><p><b>(a)</b> Starting from zero total momentum gives <i>m<sub>XvX+mYvY</sub>=0</i>, so</p><span data-pending=\"1-10A-23-17\"></span><p>The mean measured speed ratio is <i>1.50</i>; X has about two-thirds Y's mass. This inference assumes negligible external impulse and that the spring release is internal to the two-sample system.</p><p><b>(b)</b> Repeat the experiment at several calibrated spring compressions or stored energies while keeping samples, track orientation, release geometry, photogate locations, and analysis method fixed. Measure both signed recoil velocities on every trial and plot inferred <i>m<sub>X</sub>/m<sub>Y</sub>=|v<sub>Y</sub>|/|v<sub>X</sub>|</i> against compression or released energy. A constant ratio within uncertainty supports strength independence; a systematic slope would challenge it or reveal apparatus bias.</p><p><b>(c)</b> Compare Y with a third sample Z and infer <i>m<sub>Y</sub>/m<sub>Z</sub></i>. The product prediction is</p><span data-pending=\"1-10A-24-15\"></span><p>A direct X-Z recoil test should agree with that product. If it did not, \"equal mass\" or mass ratio would depend on comparison path and would not define one consistent transitive physical quantity.</p><p><b>(d)</b> A track tilt adds the same-direction acceleration to both gliders, biasing signed speeds; reverse the track or launch directions and average paired results. Drag or residual rail friction accumulates with coast time and usually reduces later-measured speeds; place photogates close and symmetrically, measure coast-down acceleration, and extrapolate to release. Other valid issues include unequal spring coupling, sensor timing offset, and miscalibrated flag lengths.</p>",
+  "review": "<p><b>Rubric (12 points)</b></p><ul><li>(a) 2: inverse speed relation (1), ratio <i>0.667</i> with assumption (1).</li><li>(b) 3: varies release strength (1), controls listed (1), quantitative constancy test (1).</li><li>(c) 3: third-sample design (1), product relation (1), explains empirical transitivity (1).</li><li>(d) 4: two systematics (1 each), bias/signature (1), practical mitigations (1).</li></ul><p><b>Acceptable alternatives:</b> A regression with confidence interval or analysis of variance is a strong version of the strength-independence test. Using impulse sensors is acceptable if recoil remains the mass comparison.</p><p><b>Common errors:</b> Reporting <i>1.50</i> instead of its reciprocal; assuming identical spring energy guarantees identical momentum without testing; treating scatter as systematic bias; naming \"human error\" without mechanism or mitigation.</p>"
+ },
+ "FRQ-07": {
+  "page": 24,
+  "why": "<p><b>Model answer</b></p><p><b>(a)</b> The second cart initially has <i>v<sub>2</sub>=-1.0 m/s</i>, so choose frame velocity <i>u=-1.0 m/s</i>. Then</p><span data-pending=\"1-10A-24-16\"></span><p><b>(b)</b> Equal masses stick, so</p><span data-pending=\"1-10A-24-17\"></span><p><b>(c)</b> Since <i>v'=v-u</i>, return by <i>v=v'+u</i>:</p><span data-pending=\"1-10A-25-16\"></span><p>Directly, <i>P<sub>i</sub>=(0.40)(5.0)+(0.40)(-1.0)=1.60 kg m/s</i>. Dividing by <i>0.80 kg</i> again gives <i>2.0 m/s</i>.</p><p><b>(d)</b> For fixed total mass <i>M</i>,</p><span data-pending=\"1-10A-25-17\"></span><p>If <b><i>P</i></b><i><sub>f</sub>=</i><b><i>P</i></b><i><sub>i</sub></i>, then subtracting the same <i>M</i><b><i>u</i></b> from both sides gives <b><i>P</i></b><i><sub>f</sub>'=</i><b><i>P</i></b><i><sub>i</sub>'</i>. Thus momentum values are frame dependent, but equality of initial and final values is preserved across Galilean inertial frames.</p>",
+  "review": "<p><b>Rubric (12 points)</b></p><ul><li>(a) 2: correct <i>u</i> (1), both transformed velocities (1).</li><li>(b) 3: frame momentum equation (1), total mass (1), <i>3.0 m/s</i> (1).</li><li>(c) 3: correct inverse transform (1), <i>2.0 m/s</i> (1), lab verification (1).</li><li>(d) 4: velocity substitution (1), summed derivation (1), initial-final transformation (1), interpretation (1).</li></ul><p><b>Acceptable alternatives:</b> Choosing the center-of-momentum frame initially is acceptable if all requested transformations and the moving-with-cart-2 result are still supplied.</p><p><b>Common errors:</b> Choosing <i>u=+1.0 m/s</i>; adding <i>u</i> in the forward transform; forgetting that total mass doubles after sticking; claiming momentum has the same value in all frames.</p>"
+ },
+ "FRQ-08": {
+  "page": 25,
+  "why": "<p><b>Model answer</b></p><p><b>(a)</b> Starting from rest, opposite momenta have equal magnitudes:</p><span data-pending=\"1-10A-25-18\"></span><p>The single cart is twice as fast as the attached pair.</p><p><b>(b)</b> Equal arrival time requires path lengths proportional to speeds, so</p><span data-pending=\"1-10A-25-19\"></span><p><b>(c)</b> Place calibrated flag-photogate pairs close to each side of the release to measure signed velocities over equal coast distances. Record masses, reverse launch orientation, and take many trials. For each trial compute <i>P<sub>f</sub>=mv+2mV</i> and the speed ratio. Report means and propagated uncertainties, then compare <i>P<sub>f</sub></i> with the zero initial momentum and the ratio with <i>2.00</i>. Endpoint switches at <i>1.60</i> and <i>0.80 m</i> provide an independent simultaneous-arrival check.</p><p><b>(d)</b> A rightward track acceleration adds <i>a<sub>t</sub> t</i> to signed velocity over coast time <i>t</i>:</p><span data-pending=\"1-10A-26-17\"></span><p>When the apparatus or launch directions are reversed, the physical recoil signs reverse but the tilt acceleration in room coordinates does not. The sum or difference of paired measurements separates the persistent bias from the reversing signal. For endpoint timing, the corresponding position correction is <i>(1)/(2)a<sub>t</sub> t<sup>2</sup></i>.</p>",
+  "review": "<p><b>Rubric (12 points)</b></p><ul><li>(a) 2: zero-momentum equation (1), <i>2:1</i> speed ratio (1).</li><li>(b) 3: equal-time relation (1), proportional-distance reasoning (1), <i>1.60 m</i> (1).</li><li>(c) 3: velocity measurements (1), momentum/ratio calculations (1), repetitions and uncertainty comparison (1).</li><li>(d) 4: identifies fixed tilt bias (1), reversal logic (1), <i>a<sub>t</sub> t</i> correction (1), position or first-order qualification (1).</li></ul><p><b>Acceptable alternatives:</b> Video tracking with a calibrated scale and sufficiently high frame rate can replace photogates. Interchanging track ends is equivalent to reversing the apparatus.</p><p><b>Common errors:</b> Giving the slower pair the longer path; measuring only arrival time with no velocity calibration; treating tilt as internal; subtracting the same unsigned correction from both directions.</p>"
+ },
+ "FRQ-09": {
+  "page": 26,
+  "why": "<p><b>Model answer</b></p><p><b>(a)</b> Choose both carts as the system over the short sticking interval. Contact forces are then internal. On a level low-friction track, vertical forces cancel and horizontal friction impulse is assumed negligible.</p><p><b>(b)</b></p><span data-pending=\"1-10A-26-18\"></span><p>Thus</p><span data-pending=\"1-10A-26-19\"></span><p>to the right.</p><p><b>(c)</b></p><span data-pending=\"1-10A-27-14\"></span><span data-pending=\"1-10A-27-15\"></span><p>The internal-energy increase is <i>53.0-6.125=46.875 J</i>, or <i>46.9 J</i>.</p><p><b>(d)</b> Here</p><span data-pending=\"1-10A-27-16\"></span><p>Therefore</p><span data-pending=\"1-10A-27-17\"></span><p>Momentum alone fixes only the mass-weighted sum of final velocities. The sticking condition supplies a shared velocity; without it many separating final states with different kinetic energies would satisfy the same momentum equation.</p>",
+  "review": "<p><b>Rubric (12 points)</b></p><ul><li>(a) 2: both-cart boundary (1), external-impulse justification (1).</li><li>(b) 3: signed momentum (1), total mass (1), <i>+1.75 m/s</i> (1).</li><li>(c) 3: initial energy (1), final energy (1), converted amount (1).</li><li>(d) 4: reduced mass (1), relative speed (1), formula verification (1), insufficiency explanation (1).</li></ul><p><b>Acceptable alternatives:</b> Minor rounding to <i>6.13 J</i> and <i>46.9 J</i> is expected.</p><p><b>Common errors:</b> Adding speed magnitudes in momentum; assuming kinetic energy is conserved; using total mass as reduced mass; calling converted energy \"destroyed.\"</p>"
+ },
+ "FRQ-10": {
+  "page": 27,
+  "why": "<p><b>Model answer</b></p><p><b>(a)</b> From <i>M</i><b><i>V</i></b><i>=m<sub>1</sub></i><b><i>v</i></b><i><sub>1</sub>+m<sub>2</sub></i><b><i>v</i></b><i><sub>2</sub></i>,</p><span data-pending=\"1-10A-27-18\"></span><p><b>(b)</b> Write <b><i>v</i></b><i><sub>i</sub>=</i><b><i>V</i></b><i>+</i><b><i>u</i></b><i><sub>i</sub></i>. Expanding <i>K=Σ(1)/(2)m<sub>i</sub>|</i><b><i>V</i></b><i>+</i><b><i>u</i></b><i><sub>i</sub>|<sup>2</sup></i> gives <i>(1)/(2)MV<sup>2</sup></i>, a cross term <b><i>V</i></b><i>·Σ m<sub>i</sub></i><b><i>u</i></b><i><sub>i</sub>=0</i>, and <i>Σ(1)/(2)m<sub>iui</sub><sup>2</sup></i>. Using the two-body zero-relative-momentum relation reduces the last sum to</p><span data-pending=\"1-10A-28-15\"></span><p>Hence</p><span data-pending=\"1-10A-28-16\"></span><p><b>(c)</b> For an isolated fixed-mass collision, total momentum and therefore <b><i>V</i></b> are fixed. The first term cannot change. Sticking sets final relative speed to zero, the smallest possible value, so it removes the entire initial relative term and produces the maximum translational loss compatible with the fixed total momentum.</p><p><b>(d)</b> Here <i>M=4.0 kg</i>, <i>V=[2(4)+2(-2)]/4=1.0 m/s</i>, <i>μ=(2)(2)/4=1.0 kg</i>, and <i>v<sub>rel</sub>=6.0 m/s</i>. Thus</p><span data-pending=\"1-10A-28-17\"></span><span data-pending=\"1-10A-28-18\"></span><p>The total <i>20 J</i> matches direct calculation. After sticking, the <i>2.0 J</i> common-motion energy remains and <i>18 J</i> becomes internal energy.</p>",
+  "review": "<p><b>Rubric (12 points)</b></p><ul><li>(a) 2: substitutes definition (1), reaches zero (1).</li><li>(b) 3: expansion (1), cross-term cancellation (1), reduced-mass form (1).</li><li>(c) 3: fixed center term (1), zero final relative speed (1), maximum-loss conclusion (1).</li><li>(d) 4: <i>V,μ,v<sub>rel</sub></i> (1), center energy (1), relative energy (1), physical interpretation (1).</li></ul><p><b>Acceptable alternatives:</b> A one-dimensional algebraic derivation is acceptable if the vector generality is acknowledged.</p><p><b>Common errors:</b> Omitting the cross term without justification; using <i>M</i> in the relative term; claiming all kinetic energy disappears; confusing center-of-mass position with velocity.</p>"
+ },
+ "FRQ-11": {
+  "page": 28,
+  "why": "<p><b>Model answer</b></p><p><b>(a)</b> Let final velocities be <i>v<sub>1</sub></i> and <i>v<sub>2</sub></i>. Conservation gives</p><span data-pending=\"1-10A-29-16\"></span><p>After canceling common factors, <i>u=v<sub>1</sub>+v<sub>2</sub></i> and <i>u<sup>2</sup>=v<sub>1</sub><sup>2</sup>+v<sub>2</sub><sup>2</sup></i>.</p><p><b>(b)</b> One route factors energy as</p><span data-pending=\"1-10A-29-17\"></span><p>Momentum says <i>u-v<sub>1</sub>=v<sub>2</sub></i>. Substitution gives <i>v<sub>2</sub>(u+v<sub>1</sub>)=v<sub>2</sub><sup>2</sup></i>, or</p><span data-pending=\"1-10A-29-18\"></span><p>Combined with <i>u=v<sub>1</sub>+v<sub>2</sub></i>, the branches are <i>(v<sub>1</sub>,v<sub>2</sub>)=(u,0)</i> and <i>(0,u)</i>.</p><p><b>(c)</b> The first branch describes no momentum exchange-the pre-collision state-and is mathematically allowed by the before-after equations. A genuine completed collision uses</p><span data-pending=\"1-10A-29-19\"></span><p>The equal masses exchange velocities.</p><p><b>(d)</b> The center frame moves at <i>u/2</i>. Initially the velocities there are <i>+u/2</i> and <i>-u/2</i>. An elastic one-dimensional encounter reverses their relative velocities, producing <i>-u/2</i> and <i>+u/2</i>; adding <i>u/2</i> returns <i>0</i> and <i>u</i>. Real gliders can depart because of friction, imperfectly elastic bumpers, rotation, track tilt, sound, or deformation.</p>",
+  "review": "<p><b>Rubric (12 points)</b></p><ul><li>(a) 2: momentum equation (1), kinetic-energy equation (1).</li><li>(b) 3: factor/substitution (1), identifies two branches (1), correct branch values (1).</li><li>(c) 3: rejects no-interaction branch appropriately (1), both final velocities (1), exchange statement (1).</li><li>(d) 4: center speed (1), initial center-frame velocities (1), reversal/transform (1), realistic limitation (1).</li></ul><p><b>Acceptable alternatives:</b> Subtracting the squared momentum equation from energy to obtain <i>2v<sub>1v2</sub>=0</i> is shorter and fully acceptable.</p><p><b>Common errors:</b> Dividing by <i>v<sub>2</sub></i> and losing the no-interaction branch; assuming sticking; treating speed exchange as momentum exchange without verifying energy; reversing only one center-frame velocity.</p>"
+ },
+ "FRQ-12": {
+  "page": 29,
+  "why": "<p><b>Model answer</b></p><p><b>(a)</b> With right positive,</p><span data-pending=\"1-10A-30-11\"></span><span data-pending=\"1-10A-30-12\"></span><p><b>(b)</b> The general elastic results for a stationary target give</p><span data-pending=\"1-10A-30-13\"></span><span data-pending=\"1-10A-30-14\"></span><p>Equivalently, substitute <i>v<sub>1f</sub>=6-2v<sub>2f</sub></i> into the energy equation and select the post-collision branch.</p><p><b>(c)</b></p><span data-pending=\"1-10A-30-15\"></span><span data-pending=\"1-10A-30-16\"></span><p><b>(d)</b> For <i>m<sub>2</sub>≫ m<sub>1</sub></i>, <i>v<sub>1f</sub>→-u</i> and <i>v<sub>2f</sub>→0</i>: the light body rebounds from an almost immovable wall. For <i>m<sub>2</sub>≪ m<sub>1</sub></i>, <i>v<sub>1f</sub>→ u</i> and <i>v<sub>2f</sub>→2u</i>: the heavy incident body barely changes speed while the very light target can depart at nearly twice <i>u</i>, carrying little momentum and energy because its mass is tiny.</p>",
+  "review": "<p><b>Rubric (12 points)</b></p><ul><li>(a) 2: signed momentum (1), energy equation (1).</li><li>(b) 3: algebraic method (1), <i>-2.0 m/s</i> (1), <i>+4.0 m/s</i> (1).</li><li>(c) 3: momentum check (1), energy check (1), correct units/equality (1).</li><li>(d) 4: heavy-target velocity limits (1), heavy-target interpretation (1), light-target limits (1), light-target interpretation (1).</li></ul><p><b>Acceptable alternatives:</b> Center-of-momentum reversal earns full credit if transformed correctly.</p><p><b>Common errors:</b> Using unsigned velocity in momentum; exchanging velocities despite unequal masses; retaining the no-collision algebraic root; assuming a target speed near <i>2u</i> violates energy without considering its vanishing mass.</p>"
+ },
+ "FRQ-13": {
+  "page": 31,
+  "why": "<p><b>Model answer</b></p><p><b>(a)</b></p><span data-pending=\"1-10A-31-14\"></span><span data-pending=\"1-10A-31-15\"></span><p><b>(b)</b> Insert <i>v<sub>2</sub>=v<sub>1+1</sub>.50</i> into momentum:</p><span data-pending=\"1-10A-31-16\"></span><p>Therefore <i>v<sub>1</sub>=0.30 m/s</i> and <i>v<sub>2</sub>=1.80 m/s</i>, both rightward.</p><p><b>(c)</b></p><span data-pending=\"1-10A-31-17\"></span><span data-pending=\"1-10A-31-18\"></span><p>Thus <i>Δ K=-0.810 J</i>. The separation speed is <i>1.80-0.30=1.50 m/s</i>, and <i>1.50/3.0=0.50=e</i>.</p><p><b>(d)</b> <i>e=0</i> means no relative separation speed in the simple model and corresponds to sticking. <i>e=1</i> is ideal elastic separation. <i>e&gt;1</i> requires stored energy or active propulsion and is superelastic. Restitution is a measured relation between velocities; it does not follow from a symmetry and does not replace momentum conservation. The one-dimensional model can fail for oblique impact, tangential friction, spin, deformation-dependent <i>e</i>, or multiple contacts.</p>",
+  "review": "<p><b>Rubric (12 points)</b></p><ul><li>(a) 2: momentum (1), signed restitution equation (1).</li><li>(b) 3: substitution (1), each final velocity (1 each).</li><li>(c) 3: initial/final energy (1), change (1), relative-speed verification (1).</li><li>(d) 4: meanings of <i>0,1,&gt;1</i> (2), not a conservation law (1), limitation (1).</li></ul><p><b>Acceptable alternatives:</b> General restitution formulas may be used directly if substitution is shown.</p><p><b>Common errors:</b> Reversing approach and separation ratios; setting total kinetic-energy ratio equal to <i>e</i>; forcing the first cart to rebound; interpreting negative <i>Δ K</i> as destroyed energy.</p>"
+ },
+ "FRQ-14": {
+  "page": 32,
+  "why": "<p><b>Model answer</b></p><p><b>(a)</b> The projectile momentum is</p><span data-pending=\"1-10A-32-13\"></span><p>Zero initial momentum requires</p><span data-pending=\"1-10A-32-14\"></span><p><b>(b)</b></p><span data-pending=\"1-10A-32-15\"></span><span data-pending=\"1-10A-32-16\"></span><p><b>(c)</b> The ratio is <i>1215/4.05=300</i>. More generally, for equal momentum magnitude <i>p</i>,</p><span data-pending=\"1-10A-32-17\"></span><p>Here <i>m<sub>L</sub>/m<sub>p</sub>=3.6/0.012=300</i>, confirming the result.</p><p><b>(d)</b> If a person or mount holds the launcher, contact forces transfer recoil momentum to the holder and Earth. The launcher alone then receives external impulse and need not reach <i>-1.50 m/s</i>. A sufficiently complete system includes projectile, launcher, holder/mount, and Earth; over the short firing time its total momentum is approximately conserved. Earth's compensating velocity is minuscule because of its huge mass.</p>",
+  "review": "<p><b>Rubric (12 points)</b></p><ul><li>(a) 2: projectile momentum (1), recoil velocity/sign (1).</li><li>(b) 3: projectile energy (1), launcher energy (1), units (1).</li><li>(c) 3: numerical ratio (1), general derivation (1), mass-ratio check (1).</li><li>(d) 4: external support impulse (1), changed launcher recoil (1), complete system (1), Earth interpretation (1).</li></ul><p><b>Acceptable alternatives:</b> If the projectile speed is interpreted relative to the launcher, a slightly different exact calculation may be discussed, but the prompt explicitly specifies ground-frame velocity.</p><p><b>Common errors:</b> Equalizing kinetic energies because momenta are equal; losing the recoil sign; using launcher mass in projectile energy; claiming the support destroys momentum.</p>"
+ },
+ "FRQ-15": {
+  "page": 33,
+  "why": "<p><b>Model answer</b></p><p><b>(a)</b> Before ejection the momentum is <i>Mv</i>. After a small positive mass <i>dm<sub>out</sub></i> leaves at ground-frame velocity approximately <i>v-v<sub>e</sub></i>,</p><span data-pending=\"1-10A-33-12\"></span><p>Dropping the second-order product <i>dm<sub>out</sub> dv</i> yields</p><span data-pending=\"1-10A-33-13\"></span><p><b>(b)</b> Since rocket mass change <i>dM=-dm<sub>out</sub></i>,</p><span data-pending=\"1-10A-33-14\"></span><p>For constant effective exhaust speed,</p><span data-pending=\"1-10A-33-15\"></span><p><b>(c)</b> The mass ratio is <i>4.00</i>, so</p><span data-pending=\"1-10A-33-16\"></span><p><b>(d)</b> The rocket-only boundary loses matter carrying momentum, so it is open and requires a momentum-flux balance. Real flight includes gravity loss, aerodynamic drag, steering loss, variable exhaust performance, atmospheric pressure effects, and staging transients; any three suffice. A rocket works in vacuum because it accelerates exhaust backward and thereby gains forward momentum. Air is not the reaction partner.</p>",
+  "review": "<p><b>Rubric (12 points)</b></p><ul><li>(a) 2: complete small-step momentum equation (1), first-order result (1).</li><li>(b) 3: sign relation <i>dM=-dm<sub>out</sub></i> (1), separates variables (1), logarithmic equation (1).</li><li>(c) 3: mass ratio (1), substitution (1), <i>4.44 km/s</i> (1).</li><li>(d) 4: open-system explanation (1), three omitted effects (2), vacuum explanation (1).</li></ul><p><b>Acceptable alternatives:</b> Using <i>dM&lt;0</i> directly is acceptable. Delta-v in <i>m/s</i>, <i>4.44×10<sup>3</sup></i>, is equivalent.</p><p><b>Common errors:</b> Multiplying <i>v<sub>e</sub></i> by mass ratio; taking <i>ln(M<sub>f</sub>/M<sub>i</sub>)</i> without the compensating minus sign; retaining second-order products; saying rockets push on atmosphere.</p>"
+ },
+ "FRQ-16": {
+  "page": 34,
+  "why": "<p><b>Model answer</b></p><p><b>(a)</b> Initially only the <i>0.20 kg</i> puck has an eastward momentum arrow of magnitude <i>1.00 kg m/s</i>. Because external impulse is negligible in the horizontal plane, both in-plane momentum components are conserved. Finally, puck 1's arrow points <i>60°</i> north of east and puck 2's arrow closes the vector triangle back to the original eastward total.</p><p><b>(b)</b> Puck 1's final velocity components are <i>(2cos60°,2sin60°)=(1.000,1.732) m/s</i>. Therefore</p><span data-pending=\"1-10A-34-16\"></span><span data-pending=\"1-10A-34-17\"></span><p><b>(c)</b></p><span data-pending=\"1-10A-34-18\"></span><p>Thus</p><span data-pending=\"1-10A-34-19\"></span><p>at <i>tan<sup>−1</sup>(1.155/2.667)=23.4°</i> south of east.</p><p><b>(d)</b></p><span data-pending=\"1-10A-35-13\"></span><p>Final contributions are</p><span data-pending=\"1-10A-35-14\"></span><span data-pending=\"1-10A-35-15\"></span><p>So <i>K<sub>f</sub>≈1.667 J</i>, a decrease of <i>0.833 J</i>; the collision is inelastic. The two momentum-component equations determine the missing vector after puck 1's final direction and speed are specified. They contain no general rule requiring perpendicular final momenta; that geometry occurs only under additional elastic/equal-mass conditions in selected cases, and the computed dot product is not zero here.</p>",
+  "review": "<p><b>Rubric (12 points)</b></p><ul><li>(a) 2: correct initial vector (1), closing final-vector description (1).</li><li>(b) 3: puck-1 components (1), correct <i>x</i> equation (1), correct <i>y</i> equation (1).</li><li>(c) 3: components (1), speed (1), direction (1).</li><li>(d) 4: initial energy (1), final energy (1), inelastic/loss (1), geometry explanation (1).</li></ul><p><b>Acceptable alternatives:</b> Direction <i>-23.4°</i> from east is equivalent. Small differences from trigonometric rounding are acceptable.</p><p><b>Common errors:</b> Treating <i>2.0 m/s</i> as an eastward component; conserving momentum magnitudes; forgetting the target mass when finding velocity; calling the collision elastic because momentum is conserved.</p>"
+ },
+ "FRQ-17": {
+  "page": 35,
+  "why": "<p><b>Model answer</b></p><p><b>(a)</b></p><span data-pending=\"1-10A-35-16\"></span><p><b>(b)</b></p><span data-pending=\"1-10A-35-17\"></span><span data-pending=\"1-10A-36-15\"></span><p><b>(c)</b> Newtonian momentum is <i>p<sub>N</sub>=0.80mc</i>. Using the relativistic value as the reference, the percentage underestimate is</p><span data-pending=\"1-10A-36-16\"></span><p>Relative to the Newtonian estimate, the relativistic value is <i>66.7%</i> larger; this is a different denominator and should not be confused with the requested underestimate.</p><p><b>(d)</b> For <i>β=v/c≪1</i>,</p><span data-pending=\"1-10A-36-17\"></span><p>Then</p><span data-pending=\"1-10A-36-18\"></span><p>Invariant-mass notation keeps the intrinsic mass frame independent and places energy and momentum cleanly in a four-vector. Observer dependence resides in <i>E</i>, <b><i>p</i></b>, and <i>γ</i>, avoiding ambiguity for composite systems.</p>",
+  "review": "<p><b>Rubric (12 points)</b></p><ul><li>(a) 2: formula/substitution (1), <i>1.667</i> (1).</li><li>(b) 3: momentum (1), kinetic-energy formula (1), <i>0.667mc<sup>2</sup></i> (1).</li><li>(c) 3: Newtonian value (1), stated reference denominator (1), <i>40.0%</i> (1).</li><li>(d) 4: expansion (1), substitution in <i>K</i> (1), Newtonian limit (1), notation rationale (1).</li></ul><p><b>Acceptable alternatives:</b> More series terms are welcome. A reported <i>66.7%</i> earns full numerical credit only if explicitly defined relative to the Newtonian value and accompanied by the requested reference comparison.</p><p><b>Common errors:</b> Taking <i>γ=1/(1-β<sup>2</sup>)</i>; reporting <i>p=γ mc</i> without <i>β</i>; using total energy as kinetic energy; saying invariant mass increases.</p>"
+ },
+ "FRQ-18": {
+  "page": 36,
+  "why": "<p><b>Model answer</b></p><p><b>(a)</b> For any system,</p><span data-pending=\"1-10A-37-15\"></span><p>For each photon, <i>p=E/c=3.0 MeV/c</i>.</p><p><b>(b)</b> Opposite equal momenta cancel:</p><span data-pending=\"1-10A-37-16\"></span><p>Therefore</p><span data-pending=\"1-10A-37-17\"></span><p><b>(c)</b> When they co-propagate,</p><span data-pending=\"1-10A-37-18\"></span><p>Thus <i>M<sub>sys</sub><sup>2</sup>c<sup>4</sup>=6.0<sup>2</sup>-6.0<sup>2</sup>=0</i>, so <i>M<sub>sys</sub>=0</i>.</p><p><b>(d)</b> Each photon always has zero individual invariant mass. A system's invariant mass comes from the norm of the <i>sum</i> of constituent four-momenta, not the sum of individual invariant masses. The opposite pair has a center-of-momentum frame-the stated frame-with positive total energy and zero momentum, so its energy appears as system rest energy. The parallel pair has no center-of-momentum rest frame and moves collectively at <i>c</i>, giving a null total four-momentum.</p>",
+  "review": "<p><b>Rubric (12 points)</b></p><ul><li>(a) 2: invariant relation (1), photon momentum (1).</li><li>(b) 3: total energy (1), zero momentum (1), mass <i>6.0 MeV/c<sup>2</sup></i> (1).</li><li>(c) 3: total momentum (1), invariant substitution (1), zero mass (1).</li><li>(d) 4: individual masses unchanged (1), four-momentum-sum principle (1), opposite-pair center frame (1), parallel-pair interpretation (1).</li></ul><p><b>Acceptable alternatives:</b> Natural units with <i>c=1</i> are acceptable if units are restored in final mass statements.</p><p><b>Common errors:</b> Canceling photon energies with opposite momenta; adding zero individual masses to force zero system mass; assigning negative energy to the opposite photon; using ordinary vector magnitude instead of the relativistic invariant.</p>"
+ },
+ "FRQ-19": {
+  "page": 37,
+  "why": "<p><b>Model answer</b></p><p><b>(a)</b> Absorption transfers <i>1/c</i> unit of momentum per unit energy. Straight-back reflection reverses photon momentum and transfers <i>2/c</i> per unit energy.</p><p><b>(b)</b> Reflected power is <i>0.90(5000)=4500 W</i>; absorbed power is <i>500 W</i>. Hence</p><span data-pending=\"1-10A-38-16\"></span><p><b>(c)</b> The impulse over <i>30 s</i> is</p><span data-pending=\"1-10A-38-17\"></span><p>Thus</p><span data-pending=\"1-10A-38-18\"></span><p><b>(d)</b> Electromagnetic fields carry momentum density and can transport it between charges or into radiation. During finite propagation, particle momentum alone can change without an instantaneous equal opposite particle force; matter plus field momentum remains conserved in an isolated boundary. Limitations include external support forces, non-normal or diffuse reflection, transmission, heating and re-radiation, changing reflectivity, beam divergence, and mirror motion. Any two well-explained limitations suffice.</p>",
+  "review": "<p><b>Rubric (12 points)</b></p><ul><li>(a) 2: absorption factor (1), reflection factor (1).</li><li>(b) 3: splits powers (1), combines transfers (1), <i>3.17×10<sup>−5</sup> N</i> (1).</li><li>(c) 3: impulse (1), divides by mass (1), speed change (1).</li><li>(d) 4: field momentum storage/transport (1), complete inventory (1), two limitations (1 each).</li></ul><p><b>Acceptable alternatives:</b> Using <i>2.998×10<sup>8</sup> m/s</i> gives <i>3.169×10<sup>−5</sup> N</i>, an equivalent result.</p><p><b>Common errors:</b> Applying the factor of two to absorbed power; averaging 1 and 2 without power weighting; treating power as energy; omitting the field from the conservation inventory.</p>"
+ },
+ "FRQ-20": {
+  "page": 38,
+  "why": "<p><b>Model answer</b></p><p><b>(a)</b> At least two errors are present: momentum is a vector and is not always <i>m</i><b><i>v</i></b> at relativistic speed; system momentum is conserved only when external impulse is negligible or included; translational kinetic energy is conserved only for elastic interactions; and fields can carry momentum, so particle-force pair cancellation is not universally complete.</p><p><b>(b)</b> A correct sequence is: declare the system and time interval; inventory external impulse component by component; choose axes and write signed/vector momenta; use <b><i>P</i></b><i><sub>f</sub>=</i><b><i>P</i></b><i><sub>i+</sub></i><b><i>J</i></b><i><sub>ext</sub></i>; classify the interaction before adding kinetic-energy conservation, restitution, or a sticking constraint; choose Newtonian <i>m</i><b><i>v</i></b> only when <i>v≪ c</i>, otherwise use relativistic four-momentum; include fields, radiation, or expelled mass crossing the boundary.</p><p><b>(c)</b> Sticking lumps conserve total momentum for an isolated two-lump system and total energy when internal forms are counted, but lose translational kinetic energy. A spring explosion conserves total momentum and total energy while increasing translational kinetic energy at the expense of elastic internal energy. Interacting charges conserve matter-plus-field momentum and total energy; particle momentum alone may temporarily change as the field stores or transports momentum.</p><p><b>(d)</b> Use two photogates around a level low-friction collision region to measure each cart's signed velocity immediately before and after. Calibrate masses and flag lengths. Compute <i>P<sub>i</sub>,P<sub>f</sub>,K<sub>i</sub>,K<sub>f</sub></i>, propagate mass/time/length uncertainties, and compare <i>P<sub>f</sub>−P<sub>i</sub></i> and <i>K<sub>f-Ki</sub></i> with their uncertainty intervals. Momentum compatibility plus kinetic-energy compatibility supports \"elastic\"; momentum compatibility with a significant negative <i>Δ K</i> identifies inelastic behavior. Repeat at several speeds and reverse direction. Limitations include friction/tilt impulse, rotational energy, finite gate averaging, imperfect alignment, sound escaping the system, and speed-dependent bumper response.</p>",
+  "review": "<p><b>Rubric (12 points)</b></p><ul><li>(a) 2: two specific errors or qualifications (1 each).</li><li>(b) 3: system/external impulse (1), vectors and interaction constraint (1), regime/complete inventory (1).</li><li>(c) 3: correct inventories for sticking (1), explosion (1), charged-field case (1).</li><li>(d) 4: required measurements (1), momentum and energy calculations (1), uncertainty decision rule (1), repetitions and at least two limitations (1).</li></ul><p><b>Acceptable alternatives:</b> Video tracking, force sensors plus velocity measurements, or magnetic gliders are acceptable if both conservation tests and uncertainties are explicit.</p><p><b>Common errors:</b> Calling all collisions elastic; testing only speed rather than vector momentum; treating a small nonzero residual as automatic disproof; omitting rotational/internal/field energy from the complete inventory.</p>"
+ }
+});

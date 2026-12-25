@@ -1,0 +1,674 @@
+Feynman.add('1-22', 'practice', {
+ "questions": [
+  {
+   "id": "MCQ-01",
+   "page": 5,
+   "prompt": "<p>Which property is illustrated by <i>a+(b+c)=(a+b)+c</i>?</p>",
+   "choices": [
+    "Closure",
+    "Commutativity",
+    "Associativity",
+    "Distributivity"
+   ]
+  },
+  {
+   "id": "MCQ-02",
+   "page": 5,
+   "prompt": "<p>Which set is closed under subtraction?</p>",
+   "choices": [
+    "Positive integers",
+    "All integers",
+    "Positive rational numbers",
+    "Irrational numbers alone"
+   ]
+  },
+  {
+   "id": "MCQ-03",
+   "page": 5,
+   "prompt": "<p>What is the multiplicative identity for ordinary real multiplication?</p>",
+   "choices": [
+    "<i>1</i>",
+    "<i>0</i>",
+    "<i>-1</i>",
+    "<i>i</i>"
+   ]
+  },
+  {
+   "id": "MCQ-04",
+   "page": 5,
+   "prompt": "<p>Which statement about matrix multiplication is generally true?</p>",
+   "choices": [
+    "It is commutative and not associative.",
+    "It has no identity matrices.",
+    "It distributes only over scalar addition.",
+    "It is associative but need not be commutative."
+   ]
+  },
+  {
+   "id": "MCQ-05",
+   "page": 5,
+   "prompt": "<p>Which transformation uses the distributive law?</p>",
+   "choices": [
+    "<i>a+b=b+a</i>",
+    "<i>a(b+c)=ab+ac</i>",
+    "<i>(ab)c=a(bc)</i>",
+    "<i>a+0=a</i>"
+   ]
+  },
+  {
+   "id": "MCQ-06",
+   "page": 6,
+   "prompt": "<p>Why is interpreting every multiplication as repeated addition inadequate?</p>",
+   "choices": [
+    "Addition is never associative.",
+    "Positive integers have no multiplication.",
+    "Products by fractions, matrices, or operators require a broader definition.",
+    "Repeated addition produces only irrational numbers."
+   ]
+  },
+  {
+   "id": "MCQ-07",
+   "page": 6,
+   "prompt": "<p>Which sum is dimensionally meaningful?</p>",
+   "choices": [
+    "<i>3 m+4 s</i>",
+    "<i>2 kg+5 N</i>",
+    "<i>6 m s<sup>−1</sup>+2 m</i>",
+    "<i>3 J+4 N m</i>"
+   ]
+  },
+  {
+   "id": "MCQ-08",
+   "page": 6,
+   "prompt": "<p>If <i>T=2π√(m/k)</i>, which rearrangement is correct?</p>",
+   "choices": [
+    "<i>k=4π<sup>2</sup>m/T<sup>2</sup></i>",
+    "<i>k=T<sup>2</sup>m/(4π<sup>2</sup>)</i>",
+    "<i>k=2π m/T</i>",
+    "<i>k=T<sup>2</sup>/(4π<sup>2</sup>m)</i>"
+   ]
+  },
+  {
+   "id": "MCQ-09",
+   "page": 6,
+   "prompt": "<p>Why is ordinary division by zero undefined?</p>",
+   "choices": [
+    "Zero has two reciprocals.",
+    "Zero is irrational.",
+    "Multiplying any ordinary number by zero gives zero, never one.",
+    "Division is never an inverse operation."
+   ]
+  },
+  {
+   "id": "MCQ-10",
+   "page": 6,
+   "prompt": "<p>Which equation-solving step can introduce extraneous candidates?</p>",
+   "choices": [
+    "Adding the same number to both sides",
+    "Multiplying both sides by a known nonzero constant",
+    "Subtracting the same expression from both sides",
+    "Squaring both sides"
+   ]
+  },
+  {
+   "id": "MCQ-11",
+   "page": 7,
+   "prompt": "<p>For <i>f(x)=2x+3</i>, what is <i>f<sup>−1</sup>(y)</i>?</p>",
+   "choices": [
+    "<i>(y-3)/2</i>",
+    "<i>1/(2y+3)</i>",
+    "<i>2y-3</i>",
+    "<i>(y+3)/2</i>"
+   ]
+  },
+  {
+   "id": "MCQ-12",
+   "page": 7,
+   "prompt": "<p>Why must <i>x<sup>2</sup></i> be restricted before it has a real inverse function?</p>",
+   "choices": [
+    "It has no real outputs.",
+    "It maps <i>x</i> and <i>-x</i> to the same value.",
+    "Its derivative is never defined.",
+    "It is not closed under addition."
+   ]
+  },
+  {
+   "id": "MCQ-13",
+   "page": 7,
+   "prompt": "<p>Which statement distinguishes reciprocal from inverse function?</p>",
+   "choices": [
+    "They are always identical.",
+    "A reciprocal reverses addition.",
+    "An inverse function exchanges input and output; a reciprocal is <i>1/f(x)</i>.",
+    "An inverse function exists for every function without restriction."
+   ]
+  },
+  {
+   "id": "MCQ-14",
+   "page": 7,
+   "prompt": "<p>Solving <i>√(x)=x-2</i> by squaring produces candidates. What must be done last?</p>",
+   "choices": [
+    "Divide both candidates by zero.",
+    "Keep only the negative candidate.",
+    "Take another square root automatically.",
+    "Substitute each candidate into the original equation."
+   ]
+  },
+  {
+   "id": "MCQ-15",
+   "page": 7,
+   "prompt": "<p>For <i>b&gt;0</i>, <i>b≠1</i>, and <i>x&gt;0</i>, what does <i>log<sub>b</sub>x</i> represent?</p>",
+   "choices": [
+    "The exponent to which <i>b</i> must be raised to obtain <i>x</i>",
+    "The reciprocal of <i>b<sup>x</sup></i>",
+    "The square root of <i>x</i>",
+    "The remainder after dividing <i>x</i> by <i>b</i>"
+   ]
+  },
+  {
+   "id": "MCQ-16",
+   "page": 8,
+   "prompt": "<p>Which logarithm law is correct for positive <i>x,y</i>?</p>",
+   "choices": [
+    "<i>log<sub>b</sub>(x+y)=log<sub>b</sub>x+log<sub>b</sub>y</i>",
+    "<i>log<sub>b</sub>(xy)=log<sub>b</sub>x+log<sub>b</sub>y</i>",
+    "<i>log<sub>b</sub>(xy)=log<sub>b</sub>x log<sub>b</sub>y</i>",
+    "<i>log<sub>b</sub>(x/y)=log<sub>b</sub>x+log<sub>b</sub>y</i>"
+   ]
+  },
+  {
+   "id": "MCQ-17",
+   "page": 8,
+   "prompt": "<p>What is the main purpose of algebraic abstraction?</p>",
+   "choices": [
+    "To erase all differences between objects",
+    "To prove every operation commutative",
+    "To replace calculation with terminology",
+    "To isolate reusable structural relations from irrelevant details"
+   ]
+  },
+  {
+   "id": "MCQ-18",
+   "page": 8,
+   "prompt": "<p>Which set with ordinary addition is an abelian group?</p>",
+   "choices": [
+    "Positive integers",
+    "All integers",
+    "Nonzero real numbers only",
+    "<i>2×2</i> singular matrices under multiplication"
+   ]
+  },
+  {
+   "id": "MCQ-19",
+   "page": 8,
+   "prompt": "<p>Why do solutions of one homogeneous linear differential equation form a vector space?</p>",
+   "choices": [
+    "They are closed under addition and scalar multiplication and include a zero solution.",
+    "Their products always remain solutions.",
+    "Every solution is a geometric arrow.",
+    "They are closed under division by functions."
+   ]
+  },
+  {
+   "id": "MCQ-20",
+   "page": 8,
+   "prompt": "<p>Under the operation <i>a∗ b=ab</i> on positive real numbers, what is the identity?</p>",
+   "choices": [
+    "<i>0</i>",
+    "<i>-1</i>",
+    "<i>i</i>",
+    "<i>1</i>"
+   ]
+  },
+  {
+   "id": "MCQ-21",
+   "page": 9,
+   "prompt": "<p>Which statement about symbols is most accurate?</p>",
+   "choices": [
+    "A symbol has every property suggested by its shape.",
+    "Its algebraic meaning comes from definitions and operation rules.",
+    "Every symbol must denote a real number.",
+    "Renaming an operation changes its mathematical laws."
+   ]
+  },
+  {
+   "id": "MCQ-22",
+   "page": 9,
+   "prompt": "<p>Which cancellation is generally invalid?</p>",
+   "choices": [
+    "Canceling a known nonzero scalar factor from both sides",
+    "Subtracting the same vector from both sides",
+    "\"Dividing\" by an arbitrary vector factor",
+    "Applying an invertible matrix inverse to both sides"
+   ]
+  },
+  {
+   "id": "MCQ-23",
+   "page": 9,
+   "prompt": "<p>Which claim overgeneralizes superposition?</p>",
+   "choices": [
+    "Solutions of a nonlinear equation can always be added to obtain another solution.",
+    "Homogeneous linear solutions can be added.",
+    "Constant multiples of homogeneous linear solutions remain solutions.",
+    "Linear operators preserve addition."
+   ]
+  },
+  {
+   "id": "MCQ-24",
+   "page": 9,
+   "prompt": "<p>Which bracket correctly locates <i>√(2)</i>?</p>",
+   "choices": [
+    "<i>1.3&lt;√(2)&lt;1.4</i>",
+    "<i>1.40&lt;√(2)&lt;1.41</i>",
+    "<i>1.415&lt;√(2)&lt;1.416</i>",
+    "<i>1.414&lt;√(2)&lt;1.415</i>"
+   ]
+  },
+  {
+   "id": "MCQ-25",
+   "page": 9,
+   "prompt": "<p>What is the guaranteed effect of one bisection step on a valid root bracket?</p>",
+   "choices": [
+    "It squares the interval width.",
+    "It halves the interval width.",
+    "It doubles the number of exact decimal digits.",
+    "It finds the exact irrational root."
+   ]
+  },
+  {
+   "id": "MCQ-26",
+   "page": 10,
+   "prompt": "<p>Newton's iteration for <i>√(N)</i> is</p>",
+   "choices": [
+    "<i>x<sub>n+1</sub>=x<sub>n</sub>-N/x<sub>n</sub></i>",
+    "<i>x<sub>n+1</sub>=Nx<sub>n</sub>/2</i>",
+    "<i>x<sub>n+1</sub>=(1)/(2)(x<sub>n</sub>+N/x<sub>n</sub>)</i>",
+    "<i>x<sub>n+1</sub>=x<sub>n</sub><sup>2</sup>-N</i>"
+   ]
+  },
+  {
+   "id": "MCQ-27",
+   "page": 10,
+   "prompt": "<p>If an estimate <i>x<sub>n</sub></i> of <i>√(N)</i> is too large, what is true of <i>N/x<sub>n</sub></i>?</p>",
+   "choices": [
+    "It is too small.",
+    "It is also too large.",
+    "It equals zero.",
+    "It is undefined."
+   ]
+  },
+  {
+   "id": "MCQ-28",
+   "page": 10,
+   "prompt": "<p>Why should a root approximation include a residual or bracket?</p>",
+   "choices": [
+    "Irrational numbers have no order.",
+    "Decimal digits are forbidden.",
+    "Newton's method never converges.",
+    "It provides evidence of numerical accuracy beyond visual digit stability."
+   ]
+  },
+  {
+   "id": "MCQ-29",
+   "page": 10,
+   "prompt": "<p>In the successive-root construction for base <i>10</i>, what exponent labels the third factor when the list begins with <i>10<sup>1/2</sup></i>?</p>",
+   "choices": [
+    "<i>1/3</i>",
+    "<i>1/8</i>",
+    "<i>1/6</i>",
+    "<i>3/2</i>"
+   ]
+  },
+  {
+   "id": "MCQ-30",
+   "page": 10,
+   "prompt": "<p>Why do products of selected successive-root factors add exponent weights?</p>",
+   "choices": [
+    "<i>10<sup>a</sup>10<sup>b</sup>=10<sup>a+b</sup></i>",
+    "<i>10<sup>a</sup>+10<sup>b</sup>=10<sup>a+b</sup></i>",
+    "Square roots turn products into sums directly.",
+    "Every factor equals its exponent."
+   ]
+  },
+  {
+   "id": "MCQ-31",
+   "page": 11,
+   "prompt": "<p>What does the sum of selected weights approach when the running product approaches <i>y&gt;0</i>?</p>",
+   "choices": [
+    "<i>y<sup>2</sup></i>",
+    "<i>1/y</i>",
+    "<i>log<sub>10</sub>y</i>",
+    "<i>√(y)</i>"
+   ]
+  },
+  {
+   "id": "MCQ-32",
+   "page": 11,
+   "prompt": "<p>At a stage in the construction, multiplying by the next factor overshoots the target. What is the appropriate binary decision?</p>",
+   "choices": [
+    "Include it twice.",
+    "Replace the target.",
+    "Stop permanently.",
+    "Exclude that factor and test the next smaller exponent factor."
+   ]
+  },
+  {
+   "id": "MCQ-33",
+   "page": 11,
+   "prompt": "<p>Why can binary fractional exponent sums approximate arbitrary real exponents?</p>",
+   "choices": [
+    "They are dense as more binary places are allowed.",
+    "Every real exponent has a finite binary expansion.",
+    "Irrational exponents are actually integers.",
+    "Base <i>10</i> eliminates approximation error."
+   ]
+  },
+  {
+   "id": "MCQ-34",
+   "page": 11,
+   "prompt": "<p>What is <i>(3+2i)+(1-5i)</i>?</p>",
+   "choices": [
+    "<i>2+7i</i>",
+    "<i>4-3i</i>",
+    "<i>4+7i</i>",
+    "<i>2-3i</i>"
+   ]
+  },
+  {
+   "id": "MCQ-35",
+   "page": 11,
+   "prompt": "<p>What is <i>i<sup>2</sup></i>?</p>",
+   "choices": [
+    "<i>1</i>",
+    "<i>i</i>",
+    "<i>-1</i>",
+    "<i>-i</i>"
+   ]
+  },
+  {
+   "id": "MCQ-36",
+   "page": 12,
+   "prompt": "<p>What is <i>(2+i)(3-i)</i>?</p>",
+   "choices": [
+    "<i>7+i</i>",
+    "<i>5+i</i>",
+    "<i>7-i</i>",
+    "<i>5-i</i>"
+   ]
+  },
+  {
+   "id": "MCQ-37",
+   "page": 12,
+   "prompt": "<p>What is the conjugate of <i>4-3i</i>?</p>",
+   "choices": [
+    "<i>-4+3i</i>",
+    "<i>4+3i</i>",
+    "<i>-4-3i</i>",
+    "<i>1/(4-3i)</i>"
+   ]
+  },
+  {
+   "id": "MCQ-38",
+   "page": 12,
+   "prompt": "<p>What is <i>|3+4i|</i>?</p>",
+   "choices": [
+    "<i>7</i>",
+    "<i>25</i>",
+    "<i>1</i>",
+    "<i>5</i>"
+   ]
+  },
+  {
+   "id": "MCQ-39",
+   "page": 12,
+   "prompt": "<p>Why is the conjugate useful in complex division?</p>",
+   "choices": [
+    "It makes the denominator <i>a<sup>2</sup>+b<sup>2</sup></i>, a real nonnegative number.",
+    "It changes every quotient to an integer.",
+    "It removes the real part.",
+    "It selects all root branches automatically."
+   ]
+  },
+  {
+   "id": "MCQ-40",
+   "page": 12,
+   "prompt": "<p>When two nonzero complex numbers are multiplied in polar form, their</p>",
+   "choices": [
+    "moduli add and arguments multiply.",
+    "moduli subtract and arguments divide.",
+    "moduli multiply and arguments add.",
+    "moduli and arguments both remain unchanged."
+   ]
+  },
+  {
+   "id": "MCQ-41",
+   "page": 13,
+   "prompt": "<p>What are the cube-root arguments of <i>1</i>?</p>",
+   "choices": [
+    "<i>0,π/3,2π/3</i>",
+    "<i>0,2π/3,4π/3</i>",
+    "<i>0,π,2π</i>",
+    "<i>π/2,π,3π/2</i>"
+   ]
+  },
+  {
+   "id": "MCQ-42",
+   "page": 13,
+   "prompt": "<p>How many distinct <i>n</i>th roots does a nonzero complex number have?</p>",
+   "choices": [
+    "One",
+    "Two for every <i>n</i>",
+    "Infinitely many distinct values",
+    "<i>n</i>"
+   ]
+  },
+  {
+   "id": "MCQ-43",
+   "page": 13,
+   "prompt": "<p>Why is a complex argument not unique?</p>",
+   "choices": [
+    "Adding <i>2π k</i> gives the same direction.",
+    "Modulus can be negative.",
+    "Conjugation changes no sign.",
+    "The complex plane has no angles."
+   ]
+  },
+  {
+   "id": "MCQ-44",
+   "page": 13,
+   "prompt": "<p>Which identity is Euler's relation?</p>",
+   "choices": [
+    "<i>e<sup>θ</sup>=cosθ+isinθ</i>",
+    "<i>e<sup>iθ</sup>=coshθ+sinhθ</i>",
+    "<i>e<sup>iθ</sup>=cosθ+isinθ</i>",
+    "<i>i<sup>θ</sup>=cosθ+sinθ</i>"
+   ]
+  },
+  {
+   "id": "MCQ-45",
+   "page": 13,
+   "prompt": "<p>What is <i>e<sup>iπ</sup></i>?</p>",
+   "choices": [
+    "<i>1</i>",
+    "<i>i</i>",
+    "<i>0</i>",
+    "<i>-1</i>"
+   ]
+  },
+  {
+   "id": "MCQ-46",
+   "page": 14,
+   "prompt": "<p>What is the modulus of <i>e<sup>iθ</sup></i> for real <i>θ</i>?</p>",
+   "choices": [
+    "<i>1</i>",
+    "<i>θ</i>",
+    "<i>e<sup>θ</sup></i>",
+    "<i>0</i>"
+   ]
+  },
+  {
+   "id": "MCQ-47",
+   "page": 14,
+   "prompt": "<p>Why is <i>e<sup>iθ</sup></i> periodic?</p>",
+   "choices": [
+    "Its exponent is always zero.",
+    "Its cosine and sine components repeat after <i>2π</i>.",
+    "Real exponentials are periodic.",
+    "Multiplication by <i>i</i> destroys phase."
+   ]
+  },
+  {
+   "id": "MCQ-48",
+   "page": 14,
+   "prompt": "<p>What is <i>d(e<sup>iω t</sup>)/dt</i>?</p>",
+   "choices": [
+    "<i>ω e<sup>iω t</sup></i>",
+    "<i>-ω<sup>2</sup>e<sup>iω t</sup></i>",
+    "<i>e<sup>iω t</sup>/(iω)</i>",
+    "<i>iω e<sup>iω t</sup></i>"
+   ]
+  },
+  {
+   "id": "MCQ-49",
+   "page": 14,
+   "prompt": "<p>How is a real cosine represented with a complex exponential?</p>",
+   "choices": [
+    "As the real part of <i>Ae<sup>i(ω t-φ)</sup></i>",
+    "As the modulus of every complex number",
+    "As the imaginary unit alone",
+    "By replacing time with zero"
+   ]
+  },
+  {
+   "id": "MCQ-50",
+   "page": 14,
+   "prompt": "<p>Which statement best describes complex notation in harmonic physics?</p>",
+   "choices": [
+    "It makes measured displacement literally nonreal.",
+    "It removes the need to state phase conventions.",
+    "It stores two real coefficients and simplifies algebra; the observable is recovered explicitly.",
+    "It applies only to nonlinear motion."
+   ]
+  },
+  {
+   "id": "FRQ-01",
+   "page": 16,
+   "title": "Audit algebraic laws",
+   "prompt": "<p>Consider ordinary integers with addition and multiplication.</p><p><b>(a) (3 points)</b> Define closure, associativity, and commutativity and illustrate each with addition.</p><p><b>(b) (3 points)</b> Identify both identities and the relevant inverse elements.</p><p><b>(c) (3 points)</b> Prove distributivity with a rectangular-array or repeated-sum argument.</p><p><b>(d) (3 points)</b> Explain which statements change when the set is restricted to positive integers.</p>"
+  },
+  {
+   "id": "FRQ-02",
+   "page": 16,
+   "title": "Matrix order",
+   "prompt": "<p>Let</p><span class=\"fl-display\">\\mathbf A=\\begin{pmatrix}1&amp;2\\\\0&amp;1\\end{pmatrix},\\qquad\\mathbf B=\\begin{pmatrix}1&amp;0\\\\3&amp;1\\end{pmatrix}</span><p><b>(a) (3 points)</b> Calculate <b><i>AB</i></b>.</p><p><b>(b) (3 points)</b> Calculate <b><i>BA</i></b>.</p><p><b>(c) (3 points)</b> Use the results to distinguish commutativity from associativity.</p><p><b>(d) (3 points)</b> Give a transformation interpretation and one limitation of transferring real-number algebra to matrices.</p>"
+  },
+  {
+   "id": "FRQ-03",
+   "page": 16,
+   "title": "Algebra with dimensions",
+   "prompt": "<p>A pendulum model gives <i>T=2π√(L/g)</i>.</p><p><b>(a) (3 points)</b> Solve algebraically for <i>g</i>.</p><p><b>(b) (3 points)</b> Check the dimensions of the result.</p><p><b>(c) (3 points)</b> For <i>L=0.950 m</i> and <i>T=1.96 s</i>, calculate <i>g</i>.</p><p><b>(d) (3 points)</b> Propagate small independent relative uncertainties <i>u<sub>L</sub>/L=0.20%</i> and <i>u<sub>T</sub>/T=0.50%</i>, and name one model limitation.</p>"
+  },
+  {
+   "id": "FRQ-04",
+   "page": 17,
+   "title": "Reversible steps",
+   "prompt": "<p>Solve <i>√(x+4)=x-2</i> over the reals.</p><p><b>(a) (3 points)</b> State domain and sign restrictions before transforming.</p><p><b>(b) (3 points)</b> Square and find all algebraic candidates.</p><p><b>(c) (3 points)</b> test each candidate in the original equation.</p><p><b>(d) (3 points)</b> Explain why squaring was not logically reversible and give another many-to-one operation.</p>"
+  },
+  {
+   "id": "FRQ-05",
+   "page": 17,
+   "title": "Inverse function versus reciprocal",
+   "prompt": "<p>Let <i>f(x)=3x-5</i>.</p><p><b>(a) (3 points)</b> Derive <i>f<sup>−1</sup></i> and verify both compositions.</p><p><b>(b) (3 points)</b> Write <i>1/f(x)</i> and state its domain.</p><p><b>(c) (3 points)</b> Explain why <i>f<sup>−1</sup>(x)≠1/f(x)</i>.</p><p><b>(d) (3 points)</b> Give a function that needs domain restriction before inversion and specify a valid restriction.</p>"
+  },
+  {
+   "id": "FRQ-06",
+   "page": 17,
+   "title": "Logarithms as inverse operations",
+   "prompt": "<p>Take base <i>b&gt;1</i> and positive <i>x,y</i>.</p><p><b>(a) (3 points)</b> Derive <i>log<sub>b</sub>(xy)=log<sub>b</sub>x+log<sub>b</sub>y</i> from exponent definitions.</p><p><b>(b) (3 points)</b> derive the quotient and power laws.</p><p><b>(c) (3 points)</b> Solve <i>3<sup>2x-1</sup>=17</i> in logarithmic form and estimate <i>x</i> using <i>ln17=2.8332</i>, <i>ln3=1.0986</i>.</p><p><b>(d) (3 points)</b> State all real-domain restrictions used.</p>"
+  },
+  {
+   "id": "FRQ-07",
+   "page": 17,
+   "title": "Build an abstraction",
+   "prompt": "<p>On positive real numbers define <i>a∗ b=ab</i>.</p><p><b>(a) (3 points)</b> Find the identity and inverse under <i>∗</i>.</p><p><b>(b) (3 points)</b> Verify associativity and commutativity.</p><p><b>(c) (3 points)</b> Show that <i>ln</i> maps <i>∗</i> to ordinary addition.</p><p><b>(d) (3 points)</b> Explain what this example teaches about operation names and abstraction.</p>"
+  },
+  {
+   "id": "FRQ-08",
+   "page": 17,
+   "title": "Linear-solution structure",
+   "prompt": "<p>Let <i>V</i> be the set of real solutions to <i>y''+9y=0</i>.</p><p><b>(a) (3 points)</b> Show closure under addition and real scalar multiplication.</p><p><b>(b) (3 points)</b> Identify the zero element and additive inverse.</p><p><b>(c) (3 points)</b> Show by example that ordinary multiplication of two elements need not remain in <i>V</i>.</p><p><b>(d) (3 points)</b> Explain why calling elements of <i>V</i> \"vectors\" does not make them spatial arrows.</p>"
+  },
+  {
+   "id": "FRQ-09",
+   "page": 18,
+   "title": "Bisection and error",
+   "prompt": "<p>Approximate <i>√(5)</i> starting from bracket <i>[2,3]</i>.</p><p><b>(a) (3 points)</b> Perform four bisection decisions, showing squared midpoints.</p><p><b>(b) (3 points)</b> Give the resulting bracket and midpoint estimate.</p><p><b>(c) (3 points)</b> State an absolute-error bound based on bracket width.</p><p><b>(d) (3 points)</b> Explain the convergence rate and one advantage over a faster unbracketed method.</p>"
+  },
+  {
+   "id": "FRQ-10",
+   "page": 18,
+   "title": "Newton square root",
+   "prompt": "<p>Use <i>x<sub>n+1</sub>=(1)/(2)(x<sub>n</sub>+7/x<sub>n</sub>)</i> with <i>x<sub>0</sub>=3</i>.</p><p><b>(a) (3 points)</b> Derive the iteration from Newton's method.</p><p><b>(b) (3 points)</b> Compute <i>x<sub>1</sub>,x<sub>2</sub>,x<sub>3</sub></i> without rounding early.</p><p><b>(c) (3 points)</b> Evaluate the residual <i>x<sub>3</sub><sup>2</sup>-7</i> and interpret it.</p><p><b>(d) (3 points)</b> Compare Newton convergence with bisection and discuss finite-precision stopping.</p>"
+  },
+  {
+   "id": "FRQ-11",
+   "page": 18,
+   "title": "Successive roots construct a logarithm",
+   "prompt": "<p>Use base <i>10</i> and factors <i>10<sup>1/4</sup>=1.77828</i>, <i>10<sup>1/8</sup>=1.33352</i>, <i>10<sup>1/16</sup>=1.15478</i>, <i>10<sup>1/32</sup>=1.07461</i>, and <i>10<sup>1/64</sup>=1.03663</i> to approach <i>2</i>.</p><p><b>(a) (3 points)</b> Explain why factors have binary fractional exponent labels.</p><p><b>(b) (3 points)</b> Make include/exclude decisions through the <i>1/64</i> factor and record the running product.</p><p><b>(c) (3 points)</b> Give the resulting lower exponent approximation to <i>log<sub>10</sub>2</i> and compare with <i>0.30103</i>.</p><p><b>(d) (3 points)</b> Explain why continuing successive roots converges and how an upper bound could be maintained.</p>"
+  },
+  {
+   "id": "FRQ-12",
+   "page": 18,
+   "title": "Design a root/logarithm computation",
+   "prompt": "<p>You must compute <i>log<sub>10</sub>7</i> without a built-in logarithm, using square roots and multiplication.</p><p><b>(a) (3 points)</b> Describe the table of successive roots to generate.</p><p><b>(b) (3 points)</b> Give the binary include/exclude algorithm and its invariant.</p><p><b>(c) (3 points)</b> Define a stopping rule tied to exponent or product error.</p><p><b>(d) (3 points)</b> Identify rounding, overflow/underflow, and input-precision limitations and propose checks.</p>"
+  },
+  {
+   "id": "FRQ-13",
+   "page": 19,
+   "title": "Rectangular complex arithmetic",
+   "prompt": "<p>Let <i>z=2-5i</i> and <i>w=-1+3i</i>.</p><p><b>(a) (3 points)</b> Calculate <i>z+w</i> and <i>z-w</i>.</p><p><b>(b) (3 points)</b> Calculate <i>zw</i>.</p><p><b>(c) (3 points)</b> Calculate <i>z/w</i> using a conjugate.</p><p><b>(d) (3 points)</b> Verify the quotient by multiplying it by <i>w</i>.</p>"
+  },
+  {
+   "id": "FRQ-14",
+   "page": 19,
+   "title": "Geometry of a complex number",
+   "prompt": "<p>For <i>z=-3+3√(3) i</i>:</p><p><b>(a) (3 points)</b> Find modulus and a principal argument.</p><p><b>(b) (3 points)</b> Write rectangular, trigonometric polar, and exponential forms.</p><p><b>(c) (3 points)</b> Find <i>z<sup>4</sup></i>.</p><p><b>(d) (3 points)</b> Explain how conjugation acts geometrically and calculate <i>zz^*</i>.</p>"
+  },
+  {
+   "id": "FRQ-15",
+   "page": 19,
+   "title": "All roots",
+   "prompt": "<p>Solve <i>z<sup>4</sup>=-16</i>.</p><p><b>(a) (3 points)</b> Express <i>-16</i> with all argument branches.</p><p><b>(b) (3 points)</b> derive the four root moduli and arguments.</p><p><b>(c) (3 points)</b> List the roots in rectangular form.</p><p><b>(d) (3 points)</b> Check their spacing and verify one root by a fourth power.</p>"
+  },
+  {
+   "id": "FRQ-16",
+   "page": 19,
+   "title": "Polynomial and roots of unity",
+   "prompt": "<p>Consider <i>z<sup>3</sup>-1=0</i>.</p><p><b>(a) (3 points)</b> Factor it over the complex numbers.</p><p><b>(b) (3 points)</b> derive the three roots using polar arguments.</p><p><b>(c) (3 points)</b> Show that the roots sum to zero and multiply to one.</p><p><b>(d) (3 points)</b> Explain the geometric symmetry and why one principal-root answer is incomplete.</p>"
+  },
+  {
+   "id": "FRQ-17",
+   "page": 19,
+   "title": "Derive Euler's relation",
+   "prompt": "<p><b>(a) (3 points)</b> Write the power series for <i>e<sup>x</sup>,cos x,sin x</i>.</p><p><b>(b) (3 points)</b> Substitute <i>x=iθ</i> and separate even and odd powers.</p><p><b>(c) (3 points)</b> obtain Euler's relation and evaluate it at <i>0,π/2,π</i>.</p><p><b>(d) (3 points)</b> State convergence/representation assumptions and explain why the identity is more than a mnemonic.</p>"
+  },
+  {
+   "id": "FRQ-18",
+   "page": 20,
+   "title": "Imaginary exponential dynamics",
+   "prompt": "<p>Let <i>z(t)=4e<sup>i(3t-π/6)</sup></i>.</p><p><b>(a) (3 points)</b> Give real and imaginary parts.</p><p><b>(b) (3 points)</b> Calculate first and second derivatives.</p><p><b>(c) (3 points)</b> Show that <i>z''+9z=0</i> and interpret the phase of <i>z'</i>.</p><p><b>(d) (3 points)</b> Identify a real physical motion represented by this expression and state the readout convention.</p>"
+  },
+  {
+   "id": "FRQ-19",
+   "page": 20,
+   "title": "Complex amplitudes",
+   "prompt": "<p>Two same-frequency signals are represented by <i>Z<sub>1</sub>=3e<sup>i20°</sup></i> and <i>Z<sub>2</sub>=5e<sup>−i70°</sup></i>.</p><p><b>(a) (3 points)</b> Convert both to rectangular form.</p><p><b>(b) (3 points)</b> Add them and find resultant magnitude and argument.</p><p><b>(c) (3 points)</b> Write the corresponding real time signal at angular frequency <i>ω</i>.</p><p><b>(d) (3 points)</b> Give a magnitude bound, phase-quadrant check, and one measurement limitation.</p>"
+  },
+  {
+   "id": "FRQ-20",
+   "page": 20,
+   "title": "Synthesis: extension with discipline",
+   "prompt": "<p>A student makes four claims: all products commute; every transformed equation is equivalent to its original; irrational numbers cannot be known; and complex exponentials make physical measurements imaginary.</p><p><b>(a) (3 points)</b> Refute the product claim with a structural counterexample.</p><p><b>(b) (3 points)</b> refute the transformation claim with domain or extraneous-root reasoning.</p><p><b>(c) (3 points)</b> explain approximation with an error guarantee and the successive-root logarithm construction.</p><p><b>(d) (3 points)</b> explain complex representation, Euler periodicity, branch care, and recovery of a real observable.</p>"
+  }
+ ]
+});

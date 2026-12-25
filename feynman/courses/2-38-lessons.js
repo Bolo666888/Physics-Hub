@@ -1,0 +1,369 @@
+Feynman.add('2-38', 'lessons', [
+ {
+  "id": "1",
+  "title": "Hooke's law",
+  "page": 3,
+  "groups": [
+   {
+    "body": "<p>How do stress and strain describe local elastic response independently of specimen size, and what assumptions turn a complicated solid into a linear constitutive law?</p>"
+   },
+   {
+    "body": "<p>Stress is force transmitted per oriented area; strain is dimensionless local deformation. For a uniform bar under small axial load, <i>σ=F/A</i> and <i>ε=Δ L/L</i>, with <i>σ=Yε</i>. Young's modulus <i>Y</i> is a material stiffness, while the specimen spring constant is <i>k=YA/L</i>. Axial strain also produces transverse strain <i>-νε</i>, where <i>ν</i> is Poisson's ratio. In three dimensions, stress and infinitesimal strain are symmetric tensors.</p><span class=\"fl-display\">\\sigma _{ij}=C_{ijkl}\\varepsilon_{kl},\\quad\\varepsilon_{ij}=\\frac12\\left(\\frac{\\partial u_i}{\\partial x_j}+\\frac{\\partial u_j}{\\partial x_i}\\right),\\quad\\sigma =Y\\varepsilon,\\quad\\varepsilon_\\perp=-\\nu\\varepsilon</span>",
+    "heading": "Building the model"
+   },
+   {
+    "body": "<p>Divide force by cross-sectional area and extension by original length so two geometrically similar specimens share the same material relation. Linearity follows from expanding the stress response about an undeformed stable state and keeping first-order terms. Superposition is valid only within that regime. Torque balance makes the Cauchy stress tensor symmetric in an ordinary nonpolar continuum. For an isotropic material, symmetry reduces the many elastic coefficients to two independent constants, often chosen as <i>Y</i> and <i>ν</i>.</p>",
+    "heading": "Derivation"
+   },
+   {
+    "body": "<p>Large modulus means small strain for a given stress; it does not mean a specimen has large load capacity, because strength and geometry are separate. Strain is a field derived from displacement gradients, so rigid translation and infinitesimal rigid rotation produce no elastic strain. Elasticity concerns recoverable response, not every deformation a solid can undergo.</p>",
+    "heading": "Physical interpretation"
+   },
+   {
+    "body": "<p>Stress and modulus both have pascals; strain and Poisson ratio are dimensionless. Doubling bar length halves its spring constant but leaves <i>Y</i> unchanged. Unloading retraces the same path only in an ideal reversible elastic regime.</p>",
+    "heading": "Independent checks"
+   },
+   {
+    "body": "<p>Hooke's law fails after yielding, damage, fracture, large strain, viscoelastic rate dependence, creep, or nonlinear material response. Anisotropic crystals require more independent elastic constants. Near cracks or atomic scales, continuum averaging can fail.</p>",
+    "heading": "Domain of validity"
+   },
+   {
+    "body": "<p>Force is not stress, extension is not strain, and Young's modulus is not the breaking stress. A thin stiff-material wire can have a smaller specimen spring constant than a short thick bar of a softer material.</p>",
+    "heading": "Common mistake",
+    "kind": "alert"
+   },
+   {
+    "body": "<p>Stress-strain laws underlie structural design, vibration, acoustics, geophysics, material testing, finite-element models, and the torsion, bending, and buckling analyses that follow.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/2-38T-05-16.webp\" alt=\"Hooke Law · stress · strain · slope measures stiffness; unloading reveals whether deformation is elastic\"></button><figcaption>Force and extension become geometry-independent stress and strain linked by material modulus.</figcaption></figure>",
+    "heading": "Applications"
+   }
+  ]
+ },
+ {
+  "id": "2",
+  "title": "Uniform strains",
+  "page": 5,
+  "groups": [
+   {
+    "body": "<p>How can superposition of simple uniform loads connect Young's modulus and Poisson ratio to bulk, shear, and constrained longitudinal response?</p>"
+   },
+   {
+    "body": "<p>An isotropic linear solid is characterized by two independent elastic constants. Hydrostatic pressure produces equal normal stresses and a volumetric strain governed by bulk modulus <i>K</i>. Pure shear produces angle change <i>γ</i> governed by shear modulus <i>G</i>. A uniaxially strained but laterally constrained body has a longitudinal modulus larger than <i>Y</i> because transverse Poisson contraction is prevented.</p><span class=\"fl-display\">K=\\frac Y{3(1-2\\nu)},\\quad G=\\frac Y{2(1+\\nu)},\\quad M_L=\\frac{Y(1-\\nu)}{(1+\\nu)(1-2\\nu)}</span>",
+    "heading": "Building the model"
+   },
+   {
+    "body": "<p>Apply three mutually perpendicular compressive stresses <i>-p</i>. Each contributes direct strain <i>-p/Y</i> and transverse strains <i>+ν p/Y</i>, so every normal strain is <i>-(1-2ν)p/Y</i>. Summing the three directions gives volumetric strain <i>-3(1-2ν)p/Y=-p/K</i>. A pure shear state can be rotated into equal tension and compression on diagonal axes; combining their strains gives <i>G=Y/[2(1+ν)]</i>. Setting both transverse strains to zero and solving for the required transverse stresses gives the constrained modulus <i>M<sub>L</sub></i>.</p>",
+    "heading": "Derivation"
+   },
+   {
+    "body": "<p>Bulk modulus resists volume change; shear modulus resists shape change. Nearly incompressible rubber has <i>ν</i> close to one-half and very large <i>K</i> relative to <i>G</i>, but it can still shear readily. Modern stable isotropic elasticity permits <i>-1&lt;ν&lt;1/2</i>; negative-<i>ν</i> auxetic materials expand laterally when stretched, correcting the older claim that Poisson ratio must always be positive.</p>",
+    "heading": "Physical interpretation"
+   },
+   {
+    "body": "<p>All moduli have pascals. Positive elastic energy requires <i>K&gt;0</i> and <i>G&gt;0</i>, yielding the Poisson-ratio bounds. As <i>ν</i> approaches one-half, hydrostatic compression and constrained longitudinal strain become very stiff.</p>",
+    "heading": "Independent checks"
+   },
+   {
+    "body": "<p>The relations assume isotropy, homogeneity, small strain, and linearity. Porous, composite, biological, anisotropic, or frequency-dependent materials can have direction- and rate-dependent effective constants.</p>",
+    "heading": "Domain of validity"
+   },
+   {
+    "body": "<p>Hydrostatic pressure is not the same as uniaxial compression: pressure acts on all faces and transverse Poisson contributions change the result. Pure shear changes shape with negligible first-order volume change.</p>",
+    "heading": "Common mistake",
+    "kind": "alert"
+   },
+   {
+    "body": "<p>Modulus conversions interpret compression tests, confined soils, acoustic-wave measurements, rubber response, pressure vessels, seismic data, and multidirectional loading.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/2-38T-07-14.webp\" alt=\"Uniform Strains · the symmetric strain tensor separates stretch, compression, and shear\"></button><figcaption>Hydrostatic, shear, and constrained strains connect Y,nu,K,G, and the longitudinal modulus.</figcaption></figure>",
+    "heading": "Applications"
+   }
+  ]
+ },
+ {
+  "id": "3",
+  "title": "The torsion bar; shear waves",
+  "page": 7,
+  "groups": [
+   {
+    "body": "<p>How does shear stress vary across a twisted circular shaft, and why does the same shear modulus determine the speed of transverse elastic waves?</p>"
+   },
+   {
+    "body": "<p>A circular shaft of length <i>L</i>, radius <i>a</i>, and end twist <i>φ</i> has engineering shear strain <i>γ(r)=rφ/L</i>. Linear shear stress is <i>τ(r)=Gγ(r)</i>. Integrating the torque of concentric rings gives <i>T=GJ<sub>p</sub>φ/L</i>, where <i>J<sub>p</sub>=π a<sup>4</sup>/2</i> is the polar second moment. If twist angle varies with position and time, torque imbalance accelerates each slice and produces a wave equation.</p><span class=\"fl-display\">T=\\frac{GJ_p}L\\phi ,\\quad J_p=\\frac{\\pi a^4}2,\\quad\\frac{\\partial ^2\\phi }{\\partial z^2}=\\frac\\rho G\\frac{\\partial ^2\\phi }{\\partial t^2},\\quad c_s=\\sqrt{\\frac G\\rho }</span>",
+    "heading": "Building the model"
+   },
+   {
+    "body": "<p>A line at radius <i>r</i> moves circumferential distance <i>rφ</i>, giving strain proportional to radius. A ring of area <i>dA=2π r dr</i> carries tangential force <i>τ dA</i> with lever arm <i>r</i>; integrating <i>rτ dA</i> gives <i>Gφ L<sup>−1</sup>∫ r<sup>2</sup>dA=GJ<sub>p</sub>φ/L</i>. For a slice, the difference between torques at its ends equals its polar mass moment times angular acceleration. Geometric factors cancel, leaving the one-dimensional torsional wave equation and speed independent of shaft diameter.</p>",
+    "heading": "Derivation"
+   },
+   {
+    "body": "<p>Torsional rigidity depends strongly on radius through the fourth power, while the shear-wave speed depends only on material ratio <i>G/ρ</i> in the ideal continuum. General transverse waves share this speed in an unbounded isotropic solid. Longitudinal waves in a bulk solid travel at <i>c<sub>p</sub>=√(M<sub>L</sub>/ρ)</i>, usually faster; a thin rod with free lateral strain instead approaches <i>√(Y/ρ)</i>.</p>",
+    "heading": "Physical interpretation"
+   },
+   {
+    "body": "<p>Maximum shear occurs at the outer radius and vanishes at the axis. Torque has newton-meters. <i>G/ρ</i> has square meters per square second. Doubling radius multiplies torsional stiffness by sixteen without changing ideal wave speed.</p>",
+    "heading": "Independent checks"
+   },
+   {
+    "body": "<p>The circular-shaft formula does not apply unchanged to noncircular warping sections. Large twist, plasticity, damping, dispersion, finite wavelength, anisotropy, and boundaries modify results. Surface waves are neither pure bulk shear nor pure bulk compression.</p>",
+    "heading": "Domain of validity"
+   },
+   {
+    "body": "<p>The polar second moment <i>J<sub>p</sub></i> belongs to torsion and is not generally the same as the bending second moment <i>I</i>. Diameter affects shaft stiffness greatly but cancels from the ideal long-wavelength torsional wave speed.</p>",
+    "heading": "Common mistake",
+    "kind": "alert"
+   },
+   {
+    "body": "<p>These results size drive shafts and torsion fibers, determine torsional resonances, interpret seismological S waves, and extract elastic constants from wave speeds.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/2-38T-08-14.webp\" alt=\"Torsion Bar · torque produces a twist gradient and shear stress that grows with radius\"></button><figcaption>Circular-shaft strain grows with radius and integrates to torque through the polar second moment.</figcaption></figure><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/2-38T-09-12.webp\" alt=\"Shear Wave · elastic disturbances propagate as longitudinal or transverse waves\"></button><figcaption>Torque imbalance or transverse displacement produces a shear wave with speed sqrt(G/rho).</figcaption></figure>",
+    "heading": "Applications"
+   }
+  ]
+ },
+ {
+  "id": "4",
+  "title": "The bent beam",
+  "page": 9,
+  "groups": [
+   {
+    "body": "<p>How do axial tension and compression across a beam section produce a bending moment, and how do geometry and boundary conditions determine deflection?</p>"
+   },
+   {
+    "body": "<p>Euler-Bernoulli beam theory assumes a slender beam, small strains and rotations, linear elasticity, and plane cross sections that remain plane and normal to the neutral axis. Fibers a distance <i>y</i> from the neutral axis have axial strain <i>ε<sub>x</sub>=-yκ</i>. The stress is <i>-Yyκ</i>, and its moment over the section gives <i>M<sub>b</sub>=YIκ</i>, where <i>I=∫ y<sup>2</sup>dA</i> is the second moment of area about the neutral axis.</p><span class=\"fl-display\">M_b=YI\\kappa,\\quad I=\\int_A y^2\\,dA,\\quad\\kappa\\approx\\frac{d^2w}{dx^2},\\quad YI\\frac{d^4w}{dx^4}=q(x)</span>",
+    "heading": "Building the model"
+   },
+   {
+    "body": "<p>Fibers outside the curve lengthen and those inside shorten, producing a linear strain distribution when plane sections remain plane. Zero net axial force locates the neutral axis at the area centroid for a homogeneous section. Integrating stress times lever arm gives moment-curvature. Force and moment equilibrium relate internal shear and moment to distributed load, producing the fourth-order beam equation. Four boundary conditions specify deflection and slope or moment and shear. For an end-loaded cantilever, integration gives tip deflection <i>PL<sup>3</sup>/(3YI)</i>.</p>",
+    "heading": "Derivation"
+   },
+   {
+    "body": "<p>Material stiffness <i>Y</i> and geometric stiffness <i>I</i> enter as a product. Moving material far from the neutral axis increases <i>I</i> strongly, explaining I-beams. The neutral axis has zero axial bending stress but can still carry shear stress. Sign conventions may reverse displayed signs without changing the physical curvature relation.</p>",
+    "heading": "Physical interpretation"
+   },
+   {
+    "body": "<p>Moment-curvature dimensions are newton-meters on both sides. Cantilever tip deflection scales with length cubed and inversely with <i>YI</i>. Boundary conditions for a clamped end are zero deflection and slope; for a free end with no applied end moment or shear, the corresponding internal quantities vanish.</p>",
+    "heading": "Independent checks"
+   },
+   {
+    "body": "<p>Euler-Bernoulli theory neglects transverse shear deformation, rotary inertia, cross-section warping, local buckling, large rotations, residual stress, and material nonlinearity. Deep beams or sandwich structures often require Timoshenko theory.</p>",
+    "heading": "Domain of validity"
+   },
+   {
+    "body": "<p>Second moment of area is a geometric integral with units length to the fourth, not the mass moment of inertia. A larger area near the neutral axis adds less bending stiffness than the same area placed farther away.</p>",
+    "heading": "Common mistake",
+    "kind": "alert"
+   },
+   {
+    "body": "<p>Beam theory predicts bridge, floor, cantilever, instrument, aircraft, and machine deflections and provides the flexural rigidity used in vibration and stability analysis.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/2-38T-11-12.webp\" alt=\"Bent Beam · bending couples curvature to a tension-compression stress gradient\"></button><figcaption>Linear fiber strain about a neutral axis produces moment-curvature and load-deflection relations.</figcaption></figure>",
+    "heading": "Applications"
+   }
+  ]
+ },
+ {
+  "id": "5",
+  "title": "Buckling",
+  "page": 11,
+  "groups": [
+   {
+    "body": "<p>Why can a slender column lose stability below its material crushing strength, and how do end constraints set the Euler critical load?</p>"
+   },
+   {
+    "body": "<p>A perfectly straight slender column under centered compression has a trivial straight equilibrium. A small lateral deflection creates a bending moment proportional to load times deflection. With pinned ends, the linearized equation admits a nonzero sinusoidal shape only at eigenvalues <i>P<sub>n</sub>=n<sup>2</sup>π<sup>2</sup>YI/L<sup>2</sup></i>. The lowest is the Euler load. Other supports are represented by effective length <i>K<sub>e</sub>L</i>.</p><span class=\"fl-display\">P_\\mathrm{cr}=\\frac{\\pi^2YI}{(K_eL)^2},\\quad K_e=1\\ \\text{pinned},\\quad K_e=2\\ \\text{cantilever},\\quad K_e=\\frac12\\ \\text{fixed–fixed}</span>",
+    "heading": "Building the model"
+   },
+   {
+    "body": "<p>For small deflection <i>w</i>, moment equilibrium gives <i>YIw''+Pw=0</i> under a consistent sign convention. Pinned boundary conditions <i>w(0)=w(L)=0</i> permit sine modes only when <i>√(P/(YI))L=nπ</i>. End restraint changes the admissible mode and effective length: fixed-pinned has <i>K<sub>e</sub>≈0.699</i>. Because load scales as inverse effective length squared and with the weak-axis <i>I</i>, boundary details and orientation are decisive.</p>",
+    "heading": "Derivation"
+   },
+   {
+    "body": "<p>Buckling is a loss of stability, not necessarily material failure. An ideal column below <i>P<sub>cr</sub></i> restores toward straightness; at the critical value the linear problem admits a lateral mode. Real initial crookedness and eccentricity create deflection before the ideal load, so design codes use reduction factors and imperfections. Above onset, nonlinear elastica and material yielding determine postbuckling.</p>",
+    "heading": "Physical interpretation"
+   },
+   {
+    "body": "<p>Critical load has newtons. Doubling length quarters the pinned load; fixed-fixed restraint raises it fourfold relative to pinned-pinned; a cantilever has one quarter the pinned load. Use the smaller cross-sectional <i>I</i> for the likely buckling plane.</p>",
+    "heading": "Independent checks"
+   },
+   {
+    "body": "<p>Euler theory requires a slender, initially straight, homogeneous, elastic column with centered load and ideal supports. Short columns crush or yield; intermediate columns require inelastic formulas. Local plate buckling, shear deformation, residual stress, and connection flexibility reduce capacity.</p>",
+    "heading": "Domain of validity"
+   },
+   {
+    "body": "<p>The factor <i>K<sub>e</sub></i> multiplies length before squaring; it is not a universal safety factor. A column can buckle even when average compressive stress is far below yield, and increasing material strength alone may not prevent slenderness-controlled failure.</p>",
+    "heading": "Common mistake",
+    "kind": "alert"
+   },
+   {
+    "body": "<p>Euler stability guides columns, struts, frames, launch vehicles, aircraft panels, microstructures, and any design trading mass against compressive stiffness.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/2-38T-13-22.webp\" alt=\"Buckling · above a boundary-dependent critical load, the straight state buckles\"></button><figcaption>Boundary-dependent sinusoidal modes set Euler effective length and the first critical load.</figcaption></figure>",
+    "heading": "Applications"
+   }
+  ]
+ },
+ {
+  "id": "examples",
+  "title": "Worked examples and concept checks",
+  "page": 13,
+  "groups": [
+   {
+    "body": "<p><b>Problem.</b> A <i>12 kN</i> tensile force acts on <i>60 mm<sup>2</sup></i>; <i>Y=200 GPa</i>. Find stress and strain.</p><p><b>Plan.</b> Divide force by area, then stress by modulus.</p><p><b>Solution.</b> <i>σ=200 MPa</i> and <i>ε=1.0×10<sup>−3</sup></i>.</p><p><b>Interpretation.</b> The strain is one part in one thousand.</p><p><b>Verification.</b> Pascals divided by pascals is dimensionless.</p><p><b>Extension.</b> A two-meter bar extends two millimeters.</p>",
+    "heading": "Worked Example 1 - Bar stress and strain",
+    "kind": "example"
+   },
+   {
+    "body": "<p><b>Problem.</b> A bar has <i>Y=70 GPa</i>, <i>A=100 mm<sup>2</sup></i>, and <i>L=0.50 m</i>. Find axial <i>k</i>.</p><p><b>Plan.</b> Use <i>k=YA/L</i>.</p><p><b>Solution.</b> <i>k=1.4×10<sup>7</sup> N/m</i>.</p><p><b>Interpretation.</b> Geometry converts material modulus to device stiffness.</p><p><b>Verification.</b> Doubling length halves the result.</p><p><b>Extension.</b> Two identical bars in parallel double stiffness.</p>",
+    "heading": "Worked Example 2 - Specimen spring constant",
+    "kind": "example"
+   },
+   {
+    "body": "<p><b>Problem.</b> A bar has axial strain <i>0.0020</i> and <i>ν=0.30</i>. Find transverse strain.</p><p><b>Plan.</b> Apply the signed Poisson relation.</p><p><b>Solution.</b> <i>ε<sub>⊥</sub> =-νε=-6.0×10<sup>−4</sup></i>.</p><p><b>Interpretation.</b> Positive Poisson ratio gives lateral contraction in tension.</p><p><b>Verification.</b> Strain is dimensionless.</p><p><b>Extension.</b> An auxetic material with negative <i>ν</i> would expand laterally.</p>",
+    "heading": "Worked Example 3 - Poisson contraction",
+    "kind": "example"
+   },
+   {
+    "body": "<p><b>Problem.</b> For <i>Y=210 GPa</i> and <i>ν=0.30</i>, find <i>K</i> and <i>G</i>.</p><p><b>Plan.</b> Use isotropic modulus conversions.</p><p><b>Solution.</b> <i>K=175 GPa</i> and <i>G≈80.8 GPa</i>.</p><p><b>Interpretation.</b> Volume change is stiffer than shear for this material.</p><p><b>Verification.</b> Both values are positive and have pressure units.</p><p><b>Extension.</b> As <i>ν→1/2</i>, <i>K</i> diverges while <i>G</i> stays finite.</p>",
+    "heading": "Worked Example 4 - Bulk and shear moduli",
+    "kind": "example"
+   },
+   {
+    "body": "<p><b>Problem.</b> A solid with <i>K=100 GPa</i> experiences pressure <i>50 MPa</i>. Find volumetric strain.</p><p><b>Plan.</b> Use <i>Δ V/V=-p/K</i>.</p><p><b>Solution.</b> <i>Δ V/V=-5.0×10<sup>−4</sup></i>.</p><p><b>Interpretation.</b> Pressure reduces volume.</p><p><b>Verification.</b> The sign is negative and magnitude small.</p><p><b>Extension.</b> Each linear strain is one third for an isotropic hydrostatic state.</p>",
+    "heading": "Worked Example 5 - Hydrostatic volume strain",
+    "kind": "example"
+   },
+   {
+    "body": "<p><b>Problem.</b> A shaft has <i>G=80 GPa</i>, <i>a=10 mm</i>, <i>L=1.0 m</i>, and torque <i>50 N m</i>. Find twist.</p><p><b>Plan.</b> Compute <i>J<sub>p</sub>=π a<sup>4</sup>/2</i>, then <i>φ=TL/(GJ<sub>p</sub>)</i>.</p><p><b>Solution.</b> <i>J<sub>p</sub>=1.57×10<sup>−8</sup> m<sup>4</sup></i> and <i>φ≈0.0398 rad</i>.</p><p><b>Interpretation.</b> Radius to the fourth strongly controls twist.</p><p><b>Verification.</b> The angle is about <i>2.28<sup>°</sup></i>.</p><p><b>Extension.</b> Doubling radius reduces twist by sixteen.</p>",
+    "heading": "Worked Example 6 - Circular-shaft twist",
+    "kind": "example"
+   },
+   {
+    "body": "<p><b>Problem.</b> Using <i>T=50 N m</i>, <i>a=10 mm</i>, and <i>J<sub>p</sub>=1.57×10<sup>−8</sup> m<sup>4</sup></i>, find <i>τ<sub>max</sub></i>.</p><p><b>Plan.</b> Use <i>τ=Tr/J<sub>p</sub></i> at the surface.</p><p><b>Solution.</b> <i>τ<sub>max</sub>≈31.8 MPa</i>.</p><p><b>Interpretation.</b> The center carries no torsional shear while the surface carries the maximum.</p><p><b>Verification.</b> Newton-meter times meter divided by meter to the fourth gives pascals.</p><p><b>Extension.</b> A hollow shaft can place more material at useful large radius.</p>",
+    "heading": "Worked Example 7 - Maximum shaft shear",
+    "kind": "example"
+   },
+   {
+    "body": "<p><b>Problem.</b> A solid has <i>G=30 GPa</i> and <i>ρ=2700 kg/m<sup>3</sup></i>. Find <i>c<sub>s</sub></i>.</p><p><b>Plan.</b> Take the square root of modulus over density.</p><p><b>Solution.</b> <i>c<sub>s</sub>=√(30×10<sup>9</sup>/2700)≈3330 m/s</i>.</p><p><b>Interpretation.</b> Stiffness speeds the wave and inertia slows it.</p><p><b>Verification.</b> The units reduce to meters per second.</p><p><b>Extension.</b> Increasing density by four at fixed <i>G</i> halves speed.</p>",
+    "heading": "Worked Example 8 - Shear-wave speed",
+    "kind": "example"
+   },
+   {
+    "body": "<p><b>Problem.</b> A cantilever has end load <i>P=100 N</i>, <i>L=1.0 m</i>, <i>Y=200 GPa</i>, and <i>I=8.0×10<sup>−7</sup> m<sup>4</sup></i>. Find tip deflection.</p><p><b>Plan.</b> Use <i>PL<sup>3</sup>/(3YI)</i>.</p><p><b>Solution.</b> <i>w<sub>L</sub>≈2.08×10<sup>−4</sup> m</i>.</p><p><b>Interpretation.</b> A modest end load gives about <i>0.21 mm</i> deflection.</p><p><b>Verification.</b> The result scales with length cubed.</p><p><b>Extension.</b> Doubling depth can increase <i>I</i> dramatically.</p>",
+    "heading": "Worked Example 9 - Cantilever tip deflection",
+    "kind": "example"
+   },
+   {
+    "body": "<p><b>Problem.</b> A rectangle has width <i>b=40 mm</i> and depth <i>h=80 mm</i>. Find centroidal <i>I</i> about the width axis.</p><p><b>Plan.</b> Use <i>I=bh<sup>3</sup>/12</i>.</p><p><b>Solution.</b> <i>I=1.71×10<sup>−6</sup> m<sup>4</sup></i>.</p><p><b>Interpretation.</b> Depth enters cubically.</p><p><b>Verification.</b> The units are length to the fourth.</p><p><b>Extension.</b> Rotating the section swaps width and depth and greatly reduces stiffness.</p>",
+    "heading": "Worked Example 10 - Rectangular bending inertia",
+    "kind": "example"
+   },
+   {
+    "body": "<p><b>Problem.</b> A column has <i>Y=200 GPa</i>, <i>I=5.0×10<sup>−6</sup> m<sup>4</sup></i>, and <i>L=3.0 m</i>, pinned at both ends. Find <i>P<sub>cr</sub></i>.</p><p><b>Plan.</b> Use effective length equal to actual length.</p><p><b>Solution.</b> <i>P<sub>cr</sub>=π<sup>2</sup>YI/L<sup>2</sup>≈1.10 MN</i>.</p><p><b>Interpretation.</b> Instability can occur before material crushing.</p><p><b>Verification.</b> Doubling length would reduce the value to one quarter.</p><p><b>Extension.</b> Fixed-fixed ideal restraint multiplies the load by four.</p>",
+    "heading": "Worked Example 11 - Pinned Euler load",
+    "kind": "example"
+   },
+   {
+    "body": "<p><b>Problem.</b> Compare the Euler loads of equal pinned-pinned, fixed-fixed, and fixed-free columns.</p><p><b>Plan.</b> Use <i>P<sub>cr</sub> ∝ 1/K<sub>e</sub><sup>2</sup></i>.</p><p><b>Solution.</b> Relative to pinned <i>K<sub>e</sub>=1</i>, fixed-fixed <i>K<sub>e</sub>=1/2</i> carries four times the ideal load, while fixed-free <i>K<sub>e</sub>=2</i> carries one quarter.</p><p><b>Interpretation.</b> Connections control stability as strongly as material stiffness.</p><p><b>Verification.</b> More rotational restraint shortens effective length.</p><p><b>Extension.</b> Fixed-pinned gives about <i>1/0.699<sup>2</sup>≈2.05</i> times the pinned load.</p>",
+    "heading": "Worked Example 12 - Boundary-factor comparison",
+    "kind": "example"
+   },
+   {
+    "body": "<p><b>Problem.</b> A material has <i>Y=70 GPa</i>, <i>ν=0.33</i>, and <i>ρ=2700 kg/m<sup>3</sup></i>. Compare the ideal thin-rod speed <i>√(Y/ρ)</i> with the bulk speed <i>√(M<sub>L</sub>/ρ)</i>.</p><p><b>Plan.</b> Compute the constrained modulus before taking the second speed.</p><p><b>Solution.</b> The thin-rod value is about <i>5090 m/s</i>. With <i>M<sub>L</sub>=Y(1-ν)/[(1+ν)(1-2ν)]≈104 GPa</i>, the bulk value is about <i>6210 m/s</i>.</p><p><b>Interpretation.</b> Free lateral contraction makes a slender rod more compliant than an unbounded medium for a longitudinal disturbance.</p><p><b>Verification.</b> The bulk value is larger and both have speed units.</p><p><b>Extension.</b> At wavelengths comparable to transverse dimensions, guided-wave dispersion bridges these ideal limits.</p>",
+    "heading": "Worked Example 13 - Thin-rod versus bulk longitudinal speed",
+    "kind": "example"
+   },
+   {
+    "body": "<p><b>Problem.</b> A pinned column has radius of gyration <i>r<sub>g</sub>=√(I/A)=20 mm</i>, <i>Y=200 GPa</i>, and yield stress <i>250 MPa</i>. Estimate the slenderness <i>L/r<sub>g</sub></i> at which Euler average stress equals yield.</p><p><b>Plan.</b> Set <i>π<sup>2</sup>Y/(L/r<sub>g</sub>)<sup>2</sup>=σ<sub>y</sub></i>.</p><p><b>Solution.</b> <i>L/r<sub>g</sub>=π√(Y/σ<sub>y</sub>)≈88.9</i>, corresponding to <i>L≈1.78 m</i>.</p><p><b>Interpretation.</b> Longer columns are governed increasingly by elastic instability; shorter ones approach material yielding or inelastic buckling.</p><p><b>Verification.</b> The ratio is dimensionless and grows with square root of modulus-to-strength ratio.</p><p><b>Extension.</b> Residual stress and code curves make the practical crossover gradual rather than sharp.</p>",
+    "heading": "Worked Example 14 - Buckling slenderness crossover",
+    "kind": "example"
+   },
+   {
+    "body": "<p><b>Question.</b> How can two bars of the same material have different stiffness?</p>",
+    "heading": "Concept Check 1",
+    "kind": "check",
+    "answer": "<p><b>Answer.</b> Young's modulus is the same, but specimen stiffness <i>YA/L</i> depends on cross section and length.</p>"
+   },
+   {
+    "body": "<p><b>Question.</b> Does a rigid-body rotation create infinitesimal elastic strain?</p>",
+    "heading": "Concept Check 2",
+    "kind": "check",
+    "answer": "<p><b>Answer.</b> No. The symmetric displacement gradient removes pure rotation.</p>"
+   },
+   {
+    "body": "<p><b>Question.</b> Why does nearly incompressible rubber still deform easily?</p>",
+    "heading": "Concept Check 3",
+    "kind": "check",
+    "answer": "<p><b>Answer.</b> Its bulk modulus is large, but its shear modulus can be much smaller, so shape change is easy while volume change is hard.</p>"
+   },
+   {
+    "body": "<p><b>Question.</b> Where is torsional shear largest in a solid circular shaft?</p>",
+    "heading": "Concept Check 4",
+    "kind": "check",
+    "answer": "<p><b>Answer.</b> At the outer surface because shear strain grows linearly with radius.</p>"
+   },
+   {
+    "body": "<p><b>Question.</b> Why is a shear wave slower than a bulk longitudinal wave in a stable ordinary isotropic solid?</p>",
+    "heading": "Concept Check 5",
+    "kind": "check",
+    "answer": "<p><b>Answer.</b> The shear wave uses <i>G</i>, while the longitudinal wave uses the larger constrained modulus <i>K+4G/3</i>.</p>"
+   },
+   {
+    "body": "<p><b>Question.</b> Why is an I-beam efficient?</p>",
+    "heading": "Concept Check 6",
+    "kind": "check",
+    "answer": "<p><b>Answer.</b> It places material far from the neutral axis, increasing second moment of area and flexural rigidity.</p>"
+   },
+   {
+    "body": "<p><b>Question.</b> Which <i>I</i> belongs in Euler buckling?</p>",
+    "heading": "Concept Check 7",
+    "kind": "check",
+    "answer": "<p><b>Answer.</b> The smaller second moment for the likely lateral bending plane.</p>"
+   },
+   {
+    "body": "<p><b>Question.</b> Why do real columns deflect before the ideal Euler load?</p>",
+    "heading": "Concept Check 8",
+    "kind": "check",
+    "answer": "<p><b>Answer.</b> Initial crookedness, eccentric load, residual stress, and imperfect supports break the ideal symmetric straight state.</p>"
+   }
+  ]
+ },
+ {
+  "id": "review",
+  "title": "Review and reference",
+  "page": 24,
+  "groups": [
+   {
+    "body": "<p>Stress is force per area, not force; strain is a relative displacement gradient, not extension alone. Young's modulus is a material constant, while <i>YA/L</i> is specimen stiffness and yield stress is a different property. Poisson ratio can be negative in stable auxetic materials; stability requires <i>-1&lt;ν&lt;1/2</i> for isotropic linear elasticity. Hydrostatic, uniaxial, and laterally constrained loading are not interchangeable. The torsional polar moment <i>J<sub>p</sub></i> differs from a bending second moment <i>I</i>. Shaft diameter changes torsional stiffness but cancels from ideal shear-wave speed. Euler-Bernoulli beam theory needs slenderness and small deflection. Euler buckling uses the weak-axis <i>I</i> and effective length <i>K<sub>e</sub>L</i>; real imperfections and yielding lower practical capacity.</p>",
+    "heading": "Common mistake",
+    "kind": "alert"
+   },
+   {
+    "body": "<p>Linear elasticity converts geometry-dependent force and displacement into local stress and strain. Isotropic response needs two constants, from which bulk, shear, and constrained longitudinal moduli follow. A circular shaft has shear strain proportional to radius, torque <i>GJ<sub>p</sub>φ/L</i>, and torsional waves traveling at <i>√(G/ρ)</i>. In a slender beam, axial strain varies linearly about the neutral axis, giving moment-curvature <i>M<sub>b</sub>=YIκ</i> and the fourth-order beam equation. Section geometry matters through distance-squared area weighting, explaining I-beams. A compressed slender column becomes an eigenvalue problem: pinned ends yield <i>π<sup>2</sup>YI/L<sup>2</sup></i>, and other supports enter through effective length. These elegant formulas remain trustworthy only when small strain, linearity, geometry, boundary conditions, and stability assumptions are explicitly checked.</p>",
+    "heading": "Chapter summary",
+    "major": true
+   },
+   {
+    "heading": "Formula sheet",
+    "kind": "part",
+    "body": ""
+   },
+   {
+    "body": "<span class=\"fl-display\">\\sigma _{ij}=C_{ijkl}\\varepsilon_{kl},\\quad\\varepsilon_{ij}=\\frac12\\left(\\frac{\\partial u_i}{\\partial x_j}+\\frac{\\partial u_j}{\\partial x_i}\\right),\\quad\\sigma =Y\\varepsilon,\\quad\\varepsilon_\\perp=-\\nu\\varepsilon</span>",
+    "heading": "38-1 Hooke's law"
+   },
+   {
+    "body": "<span class=\"fl-display\">K=\\frac Y{3(1-2\\nu)},\\quad G=\\frac Y{2(1+\\nu)},\\quad M_L=\\frac{Y(1-\\nu)}{(1+\\nu)(1-2\\nu)}</span>",
+    "heading": "38-2 Uniform strains"
+   },
+   {
+    "body": "<span class=\"fl-display\">T=\\frac{GJ_p}L\\phi ,\\quad J_p=\\frac{\\pi a^4}2,\\quad\\frac{\\partial ^2\\phi }{\\partial z^2}=\\frac\\rho G\\frac{\\partial ^2\\phi }{\\partial t^2},\\quad c_s=\\sqrt{\\frac G\\rho }</span>",
+    "heading": "38-3 The torsion bar; shear waves"
+   },
+   {
+    "body": "<span class=\"fl-display\">M_b=YI\\kappa,\\quad I=\\int_A y^2\\,dA,\\quad\\kappa\\approx\\frac{d^2w}{dx^2},\\quad YI\\frac{d^4w}{dx^4}=q(x)</span>",
+    "heading": "38-4 The bent beam"
+   },
+   {
+    "body": "<span class=\"fl-display\">P_\\mathrm{cr}=\\frac{\\pi^2YI}{(K_eL)^2},\\quad K_e=1\\ \\text{pinned},\\quad K_e=2\\ \\text{cantilever},\\quad K_e=\\frac12\\ \\text{fixed–fixed}</span>",
+    "heading": "38-5 Buckling"
+   },
+   {
+    "body": "<ul><li><b>Stress.</b> Internal force transmitted per oriented area.</li><li><b>Strain.</b> Dimensionless local deformation derived from displacement gradients.</li><li><b>Young's modulus.</b> Uniaxial stress-to-strain ratio in linear elasticity.</li><li><b>Poisson ratio.</b> Negative transverse-to-axial strain ratio in uniaxial loading.</li><li><b>Bulk modulus.</b> Pressure divided by negative volumetric strain.</li><li><b>Shear modulus.</b> Shear stress divided by engineering shear strain.</li><li><b>Auxetic.</b> Material with negative Poisson ratio over a stated regime.</li><li><b>Superposition.</b> Addition of responses valid for linear governing equations and boundary conditions.</li><li><b>Torsional rigidity.</b> Torque per twist angle, <i>GJ<sub>p</sub>/L</i>, for a uniform shaft.</li><li><b>Polar second moment.</b> Area integral of squared radial distance used in circular torsion.</li><li><b>Shear wave.</b> Transverse elastic wave governed by shear stiffness.</li><li><b>Neutral axis.</b> Beam line with zero axial bending strain.</li><li><b>Second moment of area.</b> Area integral <i>I=∫ y<sup>2</sup>dA</i> controlling bending stiffness.</li><li><b>Flexural rigidity.</b> Product <i>YI</i> in beam bending.</li><li><b>Euler-Bernoulli beam.</b> Slender-beam model neglecting transverse shear deformation.</li><li><b>Buckling.</b> Loss of stability to a lateral deformation mode under compression.</li><li><b>Euler load.</b> Ideal elastic critical load for a slender perfect column.</li><li><b>Effective length.</b> Boundary-dependent equivalent pinned-column length.</li><li><b>Slenderness.</b> Length-to-gyration measure governing column instability regime.</li><li><b>Elastica.</b> Nonlinear large-deflection equilibrium curve of a slender elastic rod.</li></ul>",
+    "heading": "Glossary",
+    "major": true
+   }
+  ]
+ }
+]);

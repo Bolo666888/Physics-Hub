@@ -1,0 +1,352 @@
+Feynman.add('1-43', 'answers', {
+ "MCQ-01": {
+  "answer": "D",
+  "page": 3,
+  "why": "<p>A constant hazard yields the differential equation <i>dP/dt=-P/τ</i>, whose normalized solution decays exponentially.</p>"
+ },
+ "MCQ-02": {
+  "answer": "B",
+  "page": 3,
+  "why": "<p>The exponential waiting-time distribution includes many shorter intervals and a long tail of larger intervals.</p>"
+ },
+ "MCQ-03": {
+  "answer": "A",
+  "page": 4,
+  "why": "<p>Substitute one mean time into the exponential survival law. Mean and median are not the same.</p>"
+ },
+ "MCQ-04": {
+  "answer": "B",
+  "page": 4,
+  "why": "<p>Set survival probability equal to one half and solve the logarithm, giving about <i>0.693τ</i>.</p>"
+ },
+ "MCQ-05": {
+  "answer": "B",
+  "page": 5,
+  "why": "<p>The ratio <i>P(s+t)/P(s)</i> equals <i>P(t)</i> for an exponential distribution.</p>"
+ },
+ "MCQ-06": {
+  "answer": "D",
+  "page": 5,
+  "why": "<p>The density is minus the derivative of survival and must have units of inverse time and unit integral.</p>"
+ },
+ "MCQ-07": {
+  "answer": "C",
+  "page": 6,
+  "why": "<p>Collision rate is one per mean time, so expected count is rate multiplied by duration.</p>"
+ },
+ "MCQ-08": {
+  "answer": "A",
+  "page": 7,
+  "why": "<p>A weighted sum of exponentials with distinct rates is generally not one exponential.</p>"
+ },
+ "MCQ-09": {
+  "answer": "C",
+  "page": 7,
+  "why": "<p>At a random instant, the remaining-life distribution of an exponential process is the original distribution.</p>"
+ },
+ "MCQ-10": {
+  "answer": "B",
+  "page": 8,
+  "why": "<p>Representative speed multiplied by representative flight time has dimensions and meaning of distance.</p>"
+ },
+ "MCQ-11": {
+  "answer": "C",
+  "page": 8,
+  "why": "<p>Target density times cross-sectional area has units of inverse length and is the collision probability per path length.</p>"
+ },
+ "MCQ-12": {
+  "answer": "C",
+  "page": 9,
+  "why": "<p>The swept collision tube has volume cross section times distance; multiplying by number density gives a dimensionless expected encounter count.</p>"
+ },
+ "MCQ-13": {
+  "answer": "A",
+  "page": 10,
+  "why": "<p>The test center collides when its impact parameter lies within the sum of the radii, defining a disk of that radius.</p>"
+ },
+ "MCQ-14": {
+  "answer": "D",
+  "page": 10,
+  "why": "<p>The inverse-density relation means more targets shorten the mean distance to collision.</p>"
+ },
+ "MCQ-15": {
+  "answer": "A",
+  "page": 11,
+  "why": "<p>Collision probability per small distance is constant at one over mean free path, producing exponential survival in distance.</p>"
+ },
+ "MCQ-16": {
+  "answer": "B",
+  "page": 11,
+  "why": "<p>The stationary-target derivation omits target motion; relative-velocity averaging supplies an order-one correction.</p>"
+ },
+ "MCQ-17": {
+  "answer": "D",
+  "page": 12,
+  "why": "<p>Long-range forces and quantum scattering make collision probability energy dependent.</p>"
+ },
+ "MCQ-18": {
+  "answer": "A",
+  "page": 12,
+  "why": "<p>Acceleration <i>F/m</i> multiplied by the mean age since randomization <i>τ</i> gives the force-induced mean velocity.</p>"
+ },
+ "MCQ-19": {
+  "answer": "B",
+  "page": 13,
+  "why": "<p>Random-time observations weight longer flights more heavily; the mean age is <i>τ</i> in the exponential reset model.</p>"
+ },
+ "MCQ-20": {
+  "answer": "C",
+  "page": 14,
+  "why": "<p>Mobility is response divided by applied force; its reciprocal is a friction coefficient.</p>"
+ },
+ "MCQ-21": {
+  "answer": "B",
+  "page": 14,
+  "why": "<p>Transport responds to how long directed momentum persists, not merely how often any collision occurs.</p>"
+ },
+ "MCQ-22": {
+  "answer": "D",
+  "page": 15,
+  "why": "<p>Opposing thermal directions nearly cancel in the mean, leaving a small force-induced component.</p>"
+ },
+ "MCQ-23": {
+  "answer": "A",
+  "page": 15,
+  "why": "<p>The scalar linear relation <i>v<sub>d</sub>=μ F</i> is odd in force when mobility is unchanged.</p>"
+ },
+ "MCQ-24": {
+  "answer": "C",
+  "page": 16,
+  "why": "<p>Field heating and energy-dependent scattering can make relaxation time and hence drift response nonlinear.</p>"
+ },
+ "MCQ-25": {
+  "answer": "D",
+  "page": 16,
+  "why": "<p>Electric force is <i>qE</i>, so speed per field equals charge magnitude times speed per force.</p>"
+ },
+ "MCQ-26": {
+  "answer": "C",
+  "page": 17,
+  "why": "<p>The model coarse-grains complex impacts into a decay of directional memory and a continuing thermal distribution.</p>"
+ },
+ "MCQ-27": {
+  "answer": "A",
+  "page": 18,
+  "why": "<p>Current density is <i>nqv<sub>d</sub></i> and drift is <i>μ qE</i>, producing the squared charge.</p>"
+ },
+ "MCQ-28": {
+  "answer": "A",
+  "page": 18,
+  "why": "<p>The product <i>qv<sub>d</sub></i> contains two sign reversals because force is <i>qE</i>.</p>"
+ },
+ "MCQ-29": {
+  "answer": "D",
+  "page": 19,
+  "why": "<p>Potential difference is field times distance for a uniform field, so field is voltage divided by separation.</p>"
+ },
+ "MCQ-30": {
+  "answer": "A",
+  "page": 19,
+  "why": "<p>Multiply conductivity by area over length and voltage; conductance scales with area and inversely with separation.</p>"
+ },
+ "MCQ-31": {
+  "answer": "B",
+  "page": 20,
+  "why": "<p>Twice the cross-sectional area provides twice as many parallel carrier paths.</p>"
+ },
+ "MCQ-32": {
+  "answer": "B",
+  "page": 20,
+  "why": "<p>Linear currents add, and each species' signed drift and charge combine into a positive response magnitude.</p>"
+ },
+ "MCQ-33": {
+  "answer": "D",
+  "page": 21,
+  "why": "<p>The derivation assumes fixed populations, linear mobility, and negligible space charge or recombination change.</p>"
+ },
+ "MCQ-34": {
+  "answer": "D",
+  "page": 21,
+  "why": "<p>Convection contributes <i>n</i> <b><i>u</i></b>, whereas diffusion contributes a down-gradient relative flux.</p>"
+ },
+ "MCQ-35": {
+  "answer": "A",
+  "page": 22,
+  "why": "<p>Flux is proportional to the first spatial gradient and points down it; the second derivative enters the evolution equation after conservation.</p>"
+ },
+ "MCQ-36": {
+  "answer": "B",
+  "page": 23,
+  "why": "<p>The negative sign in Fick's law sends particles from the higher density on the right toward lower density on the left.</p>"
+ },
+ "MCQ-37": {
+  "answer": "D",
+  "page": 23,
+  "why": "<p>A flight length times speed has diffusion units, and isotropic directional averaging supplies one third.</p>"
+ },
+ "MCQ-38": {
+  "answer": "D",
+  "page": 24,
+  "why": "<p>Three equivalent Cartesian components share the total mean squared speed.</p>"
+ },
+ "MCQ-39": {
+  "answer": "C",
+  "page": 24,
+  "why": "<p>Mobility times thermal energy has units of area per time and follows from zero flux in a Boltzmann profile.</p>"
+ },
+ "MCQ-40": {
+  "answer": "B",
+  "page": 25,
+  "why": "<p>The total current is zero, not each microscopic flux component.</p>"
+ },
+ "MCQ-41": {
+  "answer": "A",
+  "page": 25,
+  "why": "<p>Continuity takes the negative divergence of the first-gradient flux, producing a positive spatial second derivative.</p>"
+ },
+ "MCQ-42": {
+  "answer": "C",
+  "page": 26,
+  "why": "<p>The diffusion equation balances inverse time with diffusion coefficient divided by length squared.</p>"
+ },
+ "MCQ-43": {
+  "answer": "D",
+  "page": 27,
+  "why": "<p>Energy per molecule per temperature, carrier density, speed, and sampling distance combine to set heat flux response.</p>"
+ },
+ "MCQ-44": {
+  "answer": "A",
+  "page": 27,
+  "why": "<p>Because <i>nlσ<sub>c</sub>=1</i>, the product of carrier density and flight length cancels for fixed interaction and temperature.</p>"
+ },
+ "MCQ-45": {
+  "answer": "C",
+  "page": 28,
+  "why": "<p>In the free-molecular regime, wall-to-wall flights and accommodation control heat transfer, and the number of carriers ultimately matters directly.</p>"
+ },
+ "MCQ-46": {
+  "answer": "B",
+  "page": 28,
+  "why": "<p>It compares microscopic mean free path with a macroscopic geometry or gradient scale.</p>"
+ },
+ "MCQ-47": {
+  "answer": "C",
+  "page": 29,
+  "why": "<p>Many collisions occur over the macroscopic scale, allowing a local temperature and concentration gradient to be defined.</p>"
+ },
+ "MCQ-48": {
+  "answer": "B",
+  "page": 29,
+  "why": "<p>Representative molecular speed scales as the square root of temperature while density cancels in the bulk expression.</p>"
+ },
+ "MCQ-49": {
+  "answer": "C",
+  "page": 30,
+  "why": "<p>For positive conductivity, the flux vector is antiparallel to the temperature gradient, just as passive diffusive flux is antiparallel to a concentration gradient.</p>"
+ },
+ "MCQ-50": {
+  "answer": "C",
+  "page": 31,
+  "why": "<p>Convection carries particles with the local fluid while diffusion adds relative down-gradient transport; the two vector contributions superpose near equilibrium.</p>"
+ },
+ "FRQ-01": {
+  "page": 32,
+  "why": "<p><b>(a)</b> If <i>N(t)</i> molecules have survived, fraction <i>dt/τ</i> collide in the next small interval. Thus <i>dN=-Ndt/τ</i>, or <i>dN/dt=-N/τ</i>.</p><p><b>(b)</b> Separate variables: <i>dN/N=-dt/τ</i>. With <i>N(0)=N<sub>0</sub></i>, <i>N=N<sub>0</sub>e<sup>−t/τ</sup></i>, so survival probability is <i>P(T&gt;t)=N/N<sub>0</sub>=e<sup>−t/τ</sup></i>.</p><p><b>(c)</b> The density is <i>p(t)=-dP/dt=τ<sup>−1</sup>e<sup>−t/τ</sup></i>. Its integral from zero to infinity is <i>[-e<sup>−t/τ</sup>]<sub>0</sub><sup>∞</sup>=1</i>.</p><p><b>(d)</b> The mean is <i>∫<sub>0</sub><sup>∞</sup> tp(t)dt</i>. Integration by parts or the standard exponential integral gives <i>mean(t)=τ</i>, consistent with the rate definition.</p>",
+  "review": "<ul><li><b>Part (a), 3 points:</b> Translates the hazard into the correct loss equation.</li><li><b>Part (b), 3 points:</b> Solves and normalizes survival.</li><li><b>Part (c), 3 points:</b> Differentiates, units, and normalizes the density.</li><li><b>Part (d), 3 points:</b> Evaluates the first moment or gives a valid equivalent proof.</li></ul><p><b>Acceptable alternatives.</b> A discrete short-time survival product followed by a continuous limit is equivalent. The hazard-function derivation is also acceptable. Equivalent algebra, a clearly labeled graph, or a correct limiting-case argument is acceptable when it reaches the same physical conclusion and preserves the stated convention.</p><p><b>Common errors.</b> Using survival itself as a density without inverse-time units, selecting a growing exponential, or failing to apply the initial condition. A bare numerical answer earns little credit if the ensemble, sign convention, or approximation is not identified.</p><p><b>Further understanding.</b> This problem synthesizes Section 43-1. The important transferable habit is to separate microscopic events from ensemble averages and to separate equilibrium constraints from the kinetics that determine how quickly equilibrium is approached.</p>"
+ },
+ "FRQ-02": {
+  "page": 32,
+  "why": "<p><b>(a)</b> The survival probability is <i>e<sup>−6/4</sup>=e<sup>−1.5</sup>=0.223</i>.</p><p><b>(b)</b> Set <i>e<sup>−t</sup><sub>1/2</sub><sup>/τ</sup>=1/2</i>. Thus <i>t<sub>1/2</sub>=τln2=2.77 ns</i>.</p><p><b>(c)</b> Conditional survival is <i>P(T&gt;8)/P(T&gt;6)=e<sup>−8/4</sup>/e<sup>−6/4</sup>=e<sup>−2/4</sup>=0.607</i>. It depends only on the added time.</p><p><b>(d)</b> The exponential distribution is right skewed. Numerous short intervals place the median below the mean, while rare long intervals pull the arithmetic mean up to <i>4.00 ns</i>.</p>",
+  "review": "<ul><li><b>Part (a), 3 points:</b> Computes exponential survival.</li><li><b>Part (b), 3 points:</b> Solves the logarithmic median.</li><li><b>Part (c), 3 points:</b> Uses conditional probability or memorylessness.</li><li><b>Part (d), 3 points:</b> Explains skew and long-tail weighting.</li></ul><p><b>Acceptable alternatives.</b> Direct use of the memoryless identity is acceptable in part (c). Numerical answers within normal rounding tolerance receive full credit. Equivalent algebra, a clearly labeled graph, or a correct limiting-case argument is acceptable when it reaches the same physical conclusion and preserves the stated convention.</p><p><b>Common errors.</b> Using <i>1-P</i> for survival, setting the median equal to the mean, or claiming previous survival makes collision certain. A bare numerical answer earns little credit if the ensemble, sign convention, or approximation is not identified.</p><p><b>Further understanding.</b> This problem synthesizes Section 43-1. The important transferable habit is to separate microscopic events from ensemble averages and to separate equilibrium constraints from the kinetics that determine how quickly equilibrium is approached.</p>"
+ },
+ "FRQ-03": {
+  "page": 33,
+  "why": "<p><b>(a)</b> The expected count is <i>T/τ=(1.00×10<sup>−6</sup>)/(2.50×10<sup>−10</sup>)=4000</i>.</p><p><b>(b)</b> A Poisson count with mean <i>4000</i> has variance <i>4000</i> and standard deviation <i>√(4000)=63.2</i>.</p><p><b>(c)</b> The relative standard deviation is <i>63.2/4000=0.0158</i>, or <i>1.58%</i>. Long observations stabilize the measured rate.</p><p><b>(d)</b> The count constrains only the total number over the interval. Exponential waiting times fluctuate, and many different sequences of short and long flights can produce the same total count.</p>",
+  "review": "<ul><li><b>Part (a), 3 points:</b> Uses rate times duration.</li><li><b>Part (b), 3 points:</b> Uses Poisson variance correctly.</li><li><b>Part (c), 3 points:</b> Computes and interprets relative fluctuation.</li><li><b>Part (d), 3 points:</b> Separates an average rate from individual intervals.</li></ul><p><b>Acceptable alternatives.</b> The Poisson extension is acceptable because constant independent hazard was specified. Part (a) does not require the Poisson assumption beyond stationarity. Equivalent algebra, a clearly labeled graph, or a correct limiting-case argument is acceptable when it reaches the same physical conclusion and preserves the stated convention.</p><p><b>Common errors.</b> Inverting the count, using the mean as the standard deviation, or treating aggregate count as a fixed collision schedule. A bare numerical answer earns little credit if the ensemble, sign convention, or approximation is not identified.</p><p><b>Further understanding.</b> This problem synthesizes Section 43-1. The important transferable habit is to separate microscopic events from ensemble averages and to separate equilibrium constraints from the kinetics that determine how quickly equilibrium is approached.</p>"
+ },
+ "FRQ-04": {
+  "page": 34,
+  "why": "<p><b>(a)</b> In distance <i>dx</i>, swept volume is <i>σ<sub>c</sub>dx</i>. It contains expected target number <i>n<sub>0</sub>σ<sub>c</sub>dx</i>, so the dilute small-probability result is <i>dP=n<sub>0</sub>σ<sub>c</sub>dx</i>.</p><p><b>(b)</b> Matching <i>dP=dx/l</i> gives <i>l=1/(n<sub>0</sub>σ<sub>c</sub>)=1/[6.00×10<sup>6</sup>]=1.67×10<sup>−7</sup> m</i>.</p><p><b>(c)</b> Using <i>l=vτ</i>, <i>τ=l/v=2.78×10<sup>−10</sup> s</i>.</p><p><b>(d)</b> Distance survival is <i>e<sup>−x/l</sup></i>. At <i>x=3l</i>, the probability is <i>e<sup>−3</sup>=0.0498</i>.</p>",
+  "review": "<ul><li><b>Part (a), 3 points:</b> Uses swept volume and density.</li><li><b>Part (b), 3 points:</b> Computes mean free path with units.</li><li><b>Part (c), 3 points:</b> Converts distance to time.</li><li><b>Part (d), 3 points:</b> Applies exponential distance survival.</li></ul><p><b>Acceptable alternatives.</b> A moving-target correction may be discussed but should not be inserted because the problem defines the stated simple test-target model. Equivalent algebra, a clearly labeled graph, or a correct limiting-case argument is acceptable when it reaches the same physical conclusion and preserves the stated convention.</p><p><b>Common errors.</b> Treating cross section times density as dimensionless rather than inverse length, multiplying instead of dividing for <i>l</i>, or using <i>1-e<sup>−3</sup></i> for survival. A bare numerical answer earns little credit if the ensemble, sign convention, or approximation is not identified.</p><p><b>Further understanding.</b> This problem synthesizes Section 43-2. The important transferable habit is to separate microscopic events from ensemble averages and to separate equilibrium constraints from the kinetics that determine how quickly equilibrium is approached.</p>"
+ },
+ "FRQ-05": {
+  "page": 34,
+  "why": "<p><b>(a)</b> The simple target relation gives <i>σ<sub>c</sub>=1/(n<sub>0</sub>l)=1/[4.00×10<sup>18</sup>]=2.50×10<sup>−19</sup> m<sup>2</sup></i>.</p><p><b>(b)</b> For two equal hard spheres, the center-to-center collision impact radius is <i>2r</i>, so <i>σ<sub>c</sub>=π(2r)<sup>2</sup>=4π r<sup>2</sup></i>.</p><p><b>(c)</b> Therefore <i>r=√(σ<sub>c</sub>/(4π))=1.41×10<sup>−10</sup> m</i>.</p><p><b>(d)</b> Real interactions can be long ranged, quantum mechanical, energy dependent, anisotropic, or inelastic. Target motion also alters the relation between measured rate and a stationary-target cross section.</p>",
+  "review": "<ul><li><b>Part (a), 3 points:</b> Solves for effective area.</li><li><b>Part (b), 3 points:</b> Uses the equal-sphere impact geometry.</li><li><b>Part (c), 3 points:</b> Computes radius with units.</li><li><b>Part (d), 3 points:</b> Names two concrete dynamical or quantum limitations.</li></ul><p><b>Acceptable alternatives.</b> Reporting the effective collision diameter <i>2r</i> is acceptable if clearly labeled. Inclusion of a square-root-of-two moving-target correction is acceptable only if applied consistently and declared. Equivalent algebra, a clearly labeled graph, or a correct limiting-case argument is acceptable when it reaches the same physical conclusion and preserves the stated convention.</p><p><b>Common errors.</b> Using <i>4π r<sup>2</sup></i> without explaining why it arises here, forgetting two radii in the impact distance, or presenting the result as an exact hard boundary. A bare numerical answer earns little credit if the ensemble, sign convention, or approximation is not identified.</p><p><b>Further understanding.</b> This problem synthesizes Section 43-2. The important transferable habit is to separate microscopic events from ensemble averages and to separate equilibrium constraints from the kinetics that determine how quickly equilibrium is approached.</p>"
+ },
+ "FRQ-06": {
+  "page": 35,
+  "why": "<p><b>(a)</b> If the elapsed age since the last reset is <i>a</i>, the added velocity is <i>v<sub>F</sub>=(F/m)a</i>. Random post-collision thermal velocity has zero ensemble component along the force.</p><p><b>(b)</b> For exponential resetting, the age seen at a random stationary observation has mean <i>τ</i>. Hence <i>v<sub>d</sub>=(F/m)mean(a)=Fτ/m</i>.</p><p><b>(c)</b> The incorrect argument replaces all flight durations by <i>τ</i> and averages one artificial linear ramp. A random observation overweights long intervals; it does not sample each completed interval with equal weight at its midpoint.</p><p><b>(d)</b> If one collision removes only part of directed momentum, use momentum-relaxation time <i>τ<sub>p</sub></i> defined by ensemble forgetting. Then <i>v<sub>d</sub>=Fτ<sub>p</sub>/m</i> and force mobility is <i>μ=τ<sub>p</sub>/m</i>.</p>",
+  "review": "<ul><li><b>Part (a), 3 points:</b> Writes acceleration times age.</li><li><b>Part (b), 3 points:</b> Uses the correct stationary mean age.</li><li><b>Part (c), 3 points:</b> Identifies observation weighting as the half-factor error.</li><li><b>Part (d), 3 points:</b> Introduces and interprets momentum-relaxation time.</li></ul><p><b>Acceptable alternatives.</b> A formal renewal-process age distribution or a relaxation equation <i>m dv<sub>d</sub>/dt=F-mv<sub>d</sub>/τ<sub>p</sub></i> is acceptable. Equivalent algebra, a clearly labeled graph, or a correct limiting-case argument is acceptable when it reaches the same physical conclusion and preserves the stated convention.</p><p><b>Common errors.</b> Averaging over a fixed interval, calling random thermal velocity zero for every molecule, or using literal collision time when momentum persists. A bare numerical answer earns little credit if the ensemble, sign convention, or approximation is not identified.</p><p><b>Further understanding.</b> This problem synthesizes Section 43-3. The important transferable habit is to separate microscopic events from ensemble averages and to separate equilibrium constraints from the kinetics that determine how quickly equilibrium is approached.</p>"
+ },
+ "FRQ-07": {
+  "page": 36,
+  "why": "<p><b>(a)</b> Force mobility is <i>μ=τ<sub>p</sub>/m=(1.50×10<sup>−10</sup>)/(6.00×10<sup>−26</sup>)=2.50×10<sup>15</sup> m s<sup>−1</sup> N<sup>−1</sup></i>.</p><p><b>(b)</b> Electric mobility magnitude is <i>μ<sub>E</sub>=eμ=(1.602176634×10<sup>−19</sup>)(2.50×10<sup>15</sup>)=4.01×10<sup>−4</sup> m<sup>2</sup> V<sup>−1</sup> s<sup>−1</sup></i>.</p><p><b>(c)</b> The drift is <i>v<sub>d</sub>=μ<sub>E</sub>E=(4.01×10<sup>−4</sup>)(2.00×10<sup>3</sup>)=0.801 m s<sup>−1</sup></i>.</p><p><b>(d)</b> The drift is only <i>0.160%</i> of the representative thermal speed. Most instantaneous velocities remain random; the small directional imbalance creates measurable ensemble transport.</p>",
+  "review": "<ul><li><b>Part (a), 3 points:</b> Computes force mobility and units.</li><li><b>Part (b), 3 points:</b> Converts mobility with one charge factor.</li><li><b>Part (c), 3 points:</b> Uses field response once.</li><li><b>Part (d), 3 points:</b> Computes a ratio and interprets drift as a small bias.</li></ul><p><b>Acceptable alternatives.</b> Signed drift may be reported for a specified charge sign and field direction; magnitudes were requested here. Equivalent algebra, a clearly labeled graph, or a correct limiting-case argument is acceptable when it reaches the same physical conclusion and preserves the stated convention.</p><p><b>Common errors.</b> Using collision frequency rather than time, adding an extra charge after using electric mobility, or interpreting drift as every ion's speed. A bare numerical answer earns little credit if the ensemble, sign convention, or approximation is not identified.</p><p><b>Further understanding.</b> This problem synthesizes Section 43-3. The important transferable habit is to separate microscopic events from ensemble averages and to separate equilibrium constraints from the kinetics that determine how quickly equilibrium is approached.</p>"
+ },
+ "FRQ-08": {
+  "page": 36,
+  "why": "<p><b>(a)</b> Drift is <i>v<sub>d</sub>=μ qE</i>, and current density is <i>j=n<sub>i</sub>qv<sub>d</sub></i>. Thus <i>j=n<sub>i</sub>q<sup>2</sup>μ E</i> and material conductivity is <i>σ=n<sub>i</sub>q<sup>2</sup>μ</i>.</p><p><b>(b)</b> Numerically, <i>σ=(5.00×10<sup>15</sup>)(1.60218×10<sup>−19</sup>)<sup>2</sup>(1.00×10<sup>15</sup>)=1.28×10<sup>−7</sup> S m<sup>−1</sup></i>. Conductance is <i>G=σ A/b=2.57×10<sup>−8</sup> S</i>.</p><p><b>(c)</b> The current is <i>I=GV=(2.57×10<sup>−8</sup>)(50.0)=1.28×10<sup>−6</sup> A</i>.</p><p><b>(d)</b> Space charge can distort the field; recombination can change <i>n<sub>i</sub></i>; high field can change mobility; electrode collection may be imperfect; ionization can be field dependent; and geometry may make <i>E≠ V/b</i>. Any three identify missing assumptions.</p>",
+  "review": "<ul><li><b>Part (a), 3 points:</b> Derives conductivity from drift and charge flux.</li><li><b>Part (b), 3 points:</b> Computes material and geometric responses.</li><li><b>Part (c), 3 points:</b> Calculates current with units.</li><li><b>Part (d), 3 points:</b> Names three specific non-Ohmic mechanisms.</li></ul><p><b>Acceptable alternatives.</b> One-step substitution into <i>I=nq<sup>2</sup>μ(A/b)V</i> is acceptable if the derivation in part (a) is still explained. Equivalent algebra, a clearly labeled graph, or a correct limiting-case argument is acceptable when it reaches the same physical conclusion and preserves the stated convention.</p><p><b>Common errors.</b> Using <i>q</i> rather than <i>q<sup>2</sup></i> with force mobility, reversing area and length, or omitting field- and density-dependent caveats. A bare numerical answer earns little credit if the ensemble, sign convention, or approximation is not identified.</p><p><b>Further understanding.</b> This problem synthesizes Section 43-4. The important transferable habit is to separate microscopic events from ensemble averages and to separate equilibrium constraints from the kinetics that determine how quickly equilibrium is approached.</p>"
+ },
+ "FRQ-09": {
+  "page": 37,
+  "why": "<p><b>(a)</b> With signed charges <i>q<sub>+</sub>=+e</i> and <i>q<sub>-</sub>=-e</i>, <i>v<sub>+</sub>=μ<sub>+</sub>eE</i> and <i>v<sub>-</sub>=-μ<sub>-</sub>eE</i>.</p><p><b>(b)</b> Current densities are <i>j<sub>+</sub>=n<sub>+</sub>e v<sub>+</sub>=n<sub>+</sub>e<sup>2</sup>μ<sub>+</sub>E</i> and <i>j<sub>-</sub>=n<sub>-</sub>(-e)v<sub>-</sub>=n<sub>-</sub>e<sup>2</sup>μ<sub>-</sub>E</i>. Both point with positive conventional current for <i>E&gt;0</i>.</p><p><b>(c)</b> Therefore <i>j=[n<sub>+</sub>e<sup>2</sup>μ<sub>+</sub>+n<sub>-</sub>e<sup>2</sup>μ<sub>-</sub>]E</i>, so <i>σ=e<sup>2</sup>(n<sub>+</sub>μ<sub>+</sub>+n<sub>-</sub>μ<sub>-</sub>)</i>.</p><p><b>(d)</b> Negative ions move opposite positive ions, but they carry negative charge. Reversing both velocity and charge leaves their charge flux in the same conventional-current direction.</p>",
+  "review": "<ul><li><b>Part (a), 3 points:</b> Uses signed force response for both species.</li><li><b>Part (b), 3 points:</b> Forms signed charge fluxes correctly.</li><li><b>Part (c), 3 points:</b> Sums and identifies total conductivity.</li><li><b>Part (d), 3 points:</b> Explains the two sign reversals verbally.</li></ul><p><b>Acceptable alternatives.</b> Using conventional electric mobilities gives <i>σ=e(n<sub>+</sub>μ<sub>E,+</sub>+n<sub>-</sub>μ<sub>E,-</sub>)</i> and is equivalent when definitions are declared. Equivalent algebra, a clearly labeled graph, or a correct limiting-case argument is acceptable when it reaches the same physical conclusion and preserves the stated convention.</p><p><b>Common errors.</b> Adding signed conductivities destructively, omitting the charge sign in velocity, or mixing force and field mobility formulas. A bare numerical answer earns little credit if the ensemble, sign convention, or approximation is not identified.</p><p><b>Further understanding.</b> This problem synthesizes Section 43-4. The important transferable habit is to separate microscopic events from ensemble averages and to separate equilibrium constraints from the kinetics that determine how quickly equilibrium is approached.</p>"
+ },
+ "FRQ-10": {
+  "page": 37,
+  "why": "<p><b>(a)</b> Since <i>F=qE</i>, <i>v<sub>d</sub>=bqE=uE</i>. For magnitudes, <i>u=|q|b</i>.</p><p><b>(b)</b> With force mobility, <i>j=nq(bqE)=nq<sup>2</sup>bE</i>, so <i>σ=nq<sup>2</sup>b</i>.</p><p><b>(c)</b> With electric mobility magnitude, <i>σ=n|q|u</i>. Substituting <i>u=|q|b</i> recovers the same result.</p><p><b>(d)</b> Force mobility has units metres per second per newton; field mobility has square metres per volt-second. Multiplying <i>nq<sup>2</sup>b</i> by another charge or using <i>nqu</i> with signed <i>q</i> and unsigned speed inconsistently will fail units or sign checks.</p>",
+  "review": "<ul><li><b>Part (a), 3 points:</b> Converts using electric force.</li><li><b>Part (b), 3 points:</b> Derives the force-mobility conductivity.</li><li><b>Part (c), 3 points:</b> Derives and reconciles the field-mobility form.</li><li><b>Part (d), 3 points:</b> Performs a meaningful dimensional and sign diagnostic.</li></ul><p><b>Acceptable alternatives.</b> Signed mobility conventions are acceptable if every vector direction and sign is handled consistently. Equivalent algebra, a clearly labeled graph, or a correct limiting-case argument is acceptable when it reaches the same physical conclusion and preserves the stated convention.</p><p><b>Common errors.</b> Calling the two mobilities numerically identical, using both charge factors at once, or relying on symbols without unit definitions. A bare numerical answer earns little credit if the ensemble, sign convention, or approximation is not identified.</p><p><b>Further understanding.</b> This problem synthesizes Sections 43-3 and 43-4. The important transferable habit is to separate microscopic events from ensemble averages and to separate equilibrium constraints from the kinetics that determine how quickly equilibrium is approached.</p>"
+ },
+ "FRQ-11": {
+  "page": 38,
+  "why": "<p><b>(a)</b> Molecules crossing from left last equilibrated about one flight length to the left, sampling <i>n(x-l)</i>; right-to-left molecules sample <i>n(x+l)</i>. Their unequal traffic produces the net flux.</p><p><b>(b)</b> Taylor expansion gives <i>n(x-l) ≈ n-l dn/dx</i> and <i>n(x+l) ≈ n+l dn/dx</i>, so the left-minus-right density difference is approximately <i>-2l dn/dx</i>.</p><p><b>(c)</b> After correct angular and flight averaging, <i>J<sub>x</sub>=-D dn/dx</i> with <i>D=lv/3</i> in the simple isotropic gas model.</p><p><b>(d)</b> The minus sign sends flux down the concentration gradient. Isotropy shares mean squared speed equally among three coordinates, producing the one-third directional factor rather than three particles or three collisions.</p>",
+  "review": "<ul><li><b>Part (a), 3 points:</b> Identifies source regions for both crossing populations.</li><li><b>Part (b), 3 points:</b> Uses a correct first-order expansion.</li><li><b>Part (c), 3 points:</b> States Fick's law and diffusion coefficient.</li><li><b>Part (d), 3 points:</b> Explains both the sign and angular factor.</li></ul><p><b>Acceptable alternatives.</b> A more formal velocity-distribution integral is acceptable and may bypass the rough factor-two intermediate estimate. Equivalent algebra, a clearly labeled graph, or a correct limiting-case argument is acceptable when it reaches the same physical conclusion and preserves the stated convention.</p><p><b>Common errors.</b> Sampling both sides at the same density, using a second derivative in Fick's first law, or reversing the flux sign. A bare numerical answer earns little credit if the ensemble, sign convention, or approximation is not identified.</p><p><b>Further understanding.</b> This problem synthesizes Section 43-5. The important transferable habit is to separate microscopic events from ensemble averages and to separate equilibrium constraints from the kinetics that determine how quickly equilibrium is approached.</p>"
+ },
+ "FRQ-12": {
+  "page": 39,
+  "why": "<p><b>(a)</b> The kinetic estimate is <i>D=lv/3=(2.00×10<sup>−7</sup>)(450)/3=3.00×10<sup>−5</sup> m<sup>2</sup> s<sup>−1</sup></i>.</p><p><b>(b)</b> Fick's law gives <i>J<sub>x</sub>=-Ddn/dx=-(3.00×10<sup>−5</sup>)(3.00×10<sup>20</sup>)=-9.00×10<sup>15</sup> m<sup>−2</sup> s<sup>−1</sup></i>.</p><p><b>(c)</b> Area is <i>5.00×10<sup>−4</sup> m<sup>2</sup></i>. Net number is <i>|J|At=(9.00×10<sup>15</sup>)(5.00×10<sup>−4</sup>)(2.00)=9.00×10<sup>12</sup></i>.</p><p><b>(d)</b> Density rises toward positive <i>x</i>, so the negative flux points toward lower density. Gross traffic in each direction is large; their small difference is the net flux calculated here.</p>",
+  "review": "<ul><li><b>Part (a), 3 points:</b> Calculates diffusion coefficient and units.</li><li><b>Part (b), 3 points:</b> Applies Fick's sign correctly.</li><li><b>Part (c), 3 points:</b> Converts area and integrates flux.</li><li><b>Part (d), 3 points:</b> Explains down-gradient net versus gross traffic.</li></ul><p><b>Acceptable alternatives.</b> A signed net number <i>-9.00×10<sup>12</sup></i> relative to positive <i>x</i> is acceptable if direction is clearly defined. Equivalent algebra, a clearly labeled graph, or a correct limiting-case argument is acceptable when it reaches the same physical conclusion and preserves the stated convention.</p><p><b>Common errors.</b> Using square centimetres without conversion, dropping one third, or interpreting net flux as the total number of molecular crossings. A bare numerical answer earns little credit if the ensemble, sign convention, or approximation is not identified.</p><p><b>Further understanding.</b> This problem synthesizes Section 43-5. The important transferable habit is to separate microscopic events from ensemble averages and to separate equilibrium constraints from the kinetics that determine how quickly equilibrium is approached.</p>"
+ },
+ "FRQ-13": {
+  "page": 39,
+  "why": "<p><b>(a)</b> Use <i>D=lv/3=v<sup>2</sup>τ/3</i>, <i>μ=τ/m</i>, and equipartition <i>mv<sup>2</sup>=3kT</i>. Then <i>D=(τ/m)kT=μ kT</i>.</p><p><b>(b)</b> Diffusive current is <i>J<sub>d</sub>=-Ddn/dx</i>. Force <i>F</i> gives drift speed <i>μ F</i> and current <i>J<sub>F</sub>=nμ F</i>.</p><p><b>(c)</b> For <i>n=n<sub>0</sub>e<sup>−U/kT</sup></i> and <i>F=-dU/dx</i>, differentiation gives <i>dn/dx=nF/(kT)</i>.</p><p><b>(d)</b> Equilibrium requires <i>-Ddn/dx+nμ F=0</i>. Substitute the gradient to get <i>-DnF/(kT)+nμ F=0</i>, hence <i>D=μ kT</i>. This route relies on equilibrium and linear response, not a particular collision geometry.</p>",
+  "review": "<ul><li><b>Part (a), 3 points:</b> Combines all three kinetic relations correctly.</li><li><b>Part (b), 3 points:</b> Writes both flux contributions.</li><li><b>Part (c), 3 points:</b> Differentiates the Boltzmann profile with force convention.</li><li><b>Part (d), 3 points:</b> Balances total flux and interprets generality.</li></ul><p><b>Acceptable alternatives.</b> A Fokker-Planck derivation is acceptable. Students may denote mobility by <i>b</i> if they define it as speed per force. Equivalent algebra, a clearly labeled graph, or a correct limiting-case argument is acceptable when it reaches the same physical conclusion and preserves the stated convention.</p><p><b>Common errors.</b> Using electric mobility without a charge conversion, losing the force sign in the Boltzmann derivative, or setting each flux separately to zero. A bare numerical answer earns little credit if the ensemble, sign convention, or approximation is not identified.</p><p><b>Further understanding.</b> This problem synthesizes Section 43-5. The important transferable habit is to separate microscopic events from ensemble averages and to separate equilibrium constraints from the kinetics that determine how quickly equilibrium is approached.</p>"
+ },
+ "FRQ-14": {
+  "page": 40,
+  "why": "<p><b>(a)</b> Potential energy is <i>U=m<sub>b</sub>gz</i>, so <i>n(z)=n<sub>0</sub>e<sup>−m</sup><sub>b</sub><sup>gz/kT</sup></i>. For positive <i>m<sub>b</sub></i>, density decreases upward.</p><p><b>(b)</b> Differentiation gives <i>dn/dz=-(m<sub>b</sub>g/kT)n=nF<sub>z</sub>/(kT)</i>.</p><p><b>(c)</b> Zero flux is <i>-Ddn/dz+nμ F<sub>z</sub>=0</i>. Substitution yields <i>-DnF<sub>z</sub>/(kT)+nμ F<sub>z</sub>=0</i>, and therefore <i>D=μ kT</i>.</p><p><b>(d)</b> Write <i>n=n<sub>0</sub>e<sup>−z/H</sup></i> with <i>H=kT/(m<sub>b</sub>g)</i>. Higher temperature increases the height by stronger diffusion, while larger effective weight decreases it by stronger sedimentation.</p>",
+  "review": "<ul><li><b>Part (a), 3 points:</b> Writes the Boltzmann profile with correct potential.</li><li><b>Part (b), 3 points:</b> Differentiates and relates gradient to force.</li><li><b>Part (c), 3 points:</b> Balances fluxes and derives the coefficient relation.</li><li><b>Part (d), 3 points:</b> Defines and interprets the scale height.</li></ul><p><b>Acceptable alternatives.</b> A centrifugal potential or electric potential derivation is equivalent if all force signs are consistent. Equivalent algebra, a clearly labeled graph, or a correct limiting-case argument is acceptable when it reaches the same physical conclusion and preserves the stated convention.</p><p><b>Common errors.</b> Using ordinary mass instead of stated buoyant effective mass, predicting density grows upward for positive weight, or balancing velocities instead of fluxes. A bare numerical answer earns little credit if the ensemble, sign convention, or approximation is not identified.</p><p><b>Further understanding.</b> This problem synthesizes Section 43-5. The important transferable habit is to separate microscopic events from ensemble averages and to separate equilibrium constraints from the kinetics that determine how quickly equilibrium is approached.</p>"
+ },
+ "FRQ-15": {
+  "page": 41,
+  "why": "<p><b>(a)</b> Continuity is <i>∂ n/∂ t=-∂ J/∂ x</i>. With <i>J=-D ∂ n/∂ x</i> and constant <i>D</i>, <i>∂ n/∂ t=D ∂<sup>2</sup>n/∂ x<sup>2</sup></i>.</p><p><b>(b)</b> Scaling derivatives as <i>n/t</i> and <i>n/L<sup>2</sup></i> gives <i>t<sub>D</sub>~ L<sup>2</sup>/D</i>. This is an order-of-magnitude relation; exact eigenvalue factors depend on geometry.</p><p><b>(c)</b> With <i>L=0.0200 m</i>, <i>t<sub>D</sub>=(0.0200)<sup>2</sup>/(1.00×10<sup>−5</sup>)=40.0 s</i>.</p><p><b>(d)</b> Reflecting boundaries impose zero normal flux and conserve particles; absorbing boundaries remove particles; fixed-concentration boundaries supply or remove them. Finite boundaries also determine eigenmodes and long-time saturation.</p>",
+  "review": "<ul><li><b>Part (a), 3 points:</b> Combines continuity and Fick with correct signs.</li><li><b>Part (b), 3 points:</b> Derives the length-squared time scale.</li><li><b>Part (c), 3 points:</b> Evaluates the numerical scale.</li><li><b>Part (d), 3 points:</b> Names two boundary types and their physical effects.</li></ul><p><b>Acceptable alternatives.</b> A Gaussian width argument is acceptable for the scaling. Exact factors for a stated boundary problem may supplement but are not required. Equivalent algebra, a clearly labeled graph, or a correct limiting-case argument is acceptable when it reaches the same physical conclusion and preserves the stated convention.</p><p><b>Common errors.</b> Missing the second derivative, using <i>L/D</i>, failing centimetre conversion, or treating every boundary as reflecting. A bare numerical answer earns little credit if the ensemble, sign convention, or approximation is not identified.</p><p><b>Further understanding.</b> This problem synthesizes Section 43-5. The important transferable habit is to separate microscopic events from ensemble averages and to separate equilibrium constraints from the kinetics that determine how quickly equilibrium is approached.</p>"
+ },
+ "FRQ-16": {
+  "page": 41,
+  "why": "<p><b>(a)</b> The total number flux is <b><i>J</i></b> <i>=n</i> <b><i>u</i></b> <i>-D</i> ∇ <i>n</i>. The first term is convective and the second is molecular diffusion relative to the bulk.</p><p><b>(b)</b> For spatially uniform constant <i>u</i>, the cloud center moves at <i>u</i> while its variance grows as <i>2Dt</i> per coordinate. Convection translates the profile without changing its intrinsic diffusive width.</p><p><b>(c)</b> If displacement is measured relative to the initial position without subtracting mean motion, constant flow adds <i>u<sup>2</sup>t<sup>2</sup></i> to mean-square displacement, producing upward curvature that can be mistaken for superdiffusion.</p><p><b>(d)</b> Track inert background markers or the ensemble center to estimate <b><i>u</i></b>, subtract common motion, analyze central variance, reverse apparatus orientation, suppress thermal gradients, and compare multiple cloud sizes and lag times.</p>",
+  "review": "<ul><li><b>Part (a), 3 points:</b> Writes both flux terms.</li><li><b>Part (b), 3 points:</b> Separates first moment and central variance.</li><li><b>Part (c), 3 points:</b> Identifies the quadratic uncorrected drift contribution.</li><li><b>Part (d), 3 points:</b> Provides a workable common-flow control and variance analysis.</li></ul><p><b>Acceptable alternatives.</b> Solving the advection-diffusion equation for a translated Gaussian is acceptable. Any robust common-flow measurement earns full credit. Equivalent algebra, a clearly labeled graph, or a correct limiting-case argument is acceptable when it reaches the same physical conclusion and preserves the stated convention.</p><p><b>Common errors.</b> Calling center motion diffusion, subtracting only speed magnitude without direction, or using raw mean-square displacement as width. A bare numerical answer earns little credit if the ensemble, sign convention, or approximation is not identified.</p><p><b>Further understanding.</b> This problem synthesizes Section 43-5. The important transferable habit is to separate microscopic events from ensemble averages and to separate equilibrium constraints from the kinetics that determine how quickly equilibrium is approached.</p>"
+ },
+ "FRQ-17": {
+  "page": 42,
+  "why": "<p><b>(a)</b> Molecules crossing from each side last equilibrated about one free path away. Those from the hotter side carry greater mean energy than those from the colder side, so their nearly equal gross traffic has a net energy difference proportional to <i>l dT/dz</i>.</p><p><b>(b)</b> Multiplying carrier density, speed, sampling distance, and energy derivative <i>k/(γ-1)</i> gives <i>κ=knlv/(γ-1)</i> in the chapter's approximate kinetic convention.</p><p><b>(c)</b> Since <i>nlσ<sub>c</sub>=1</i>, <i>κ=kv/[σ<sub>c</sub>(γ-1)]</i>. Density cancels in the bulk dilute-gas regime.</p><p><b>(d)</b> The units are energy per time-length-temperature, or watts per metre-kelvin. In <i>q<sub>z</sub>=-κ dT/dz</i>, positive <i>κ</i> makes heat flow toward lower temperature.</p>",
+  "review": "<ul><li><b>Part (a), 3 points:</b> Explains unequal energy sampling across the plane.</li><li><b>Part (b), 3 points:</b> Builds the transport-coefficient scaling.</li><li><b>Part (c), 3 points:</b> Eliminates density with the mean-free-path relation.</li><li><b>Part (d), 3 points:</b> Checks units and heat-flow direction.</li></ul><p><b>Acceptable alternatives.</b> A factor of one third may appear in alternate kinetic conventions tied to the definition of representative speed and heat capacity. Full credit requires internal consistency and recognition that the lecture emphasizes approximate coefficients. Equivalent algebra, a clearly labeled graph, or a correct limiting-case argument is acceptable when it reaches the same physical conclusion and preserves the stated convention.</p><p><b>Common errors.</b> Using energy rather than its temperature derivative, omitting mean free path, or making heat flow up the gradient without an active process. A bare numerical answer earns little credit if the ensemble, sign convention, or approximation is not identified.</p><p><b>Further understanding.</b> This problem synthesizes Section 43-6. The important transferable habit is to separate microscopic events from ensemble averages and to separate equilibrium constraints from the kinetics that determine how quickly equilibrium is approached.</p>"
+ },
+ "FRQ-18": {
+  "page": 43,
+  "why": "<p><b>(a)</b> Initially <i>Kn=l/L=(1.0×10<sup>−6</sup>)/(1.0×10<sup>−2</sup>)=1.0×10<sup>−4</sup></i>, well within a bulk collision regime.</p><p><b>(b)</b> A density reduction of <i>10<sup>2</sup></i> increases <i>l</i> to <i>1.0×10<sup>−4</sup> m</i>, so <i>Kn=0.010</i>. Bulk behavior may remain approximate but boundary corrections become more visible.</p><p><b>(c)</b> A reduction of <i>10<sup>5</sup></i> gives <i>l=0.10 m</i> and <i>Kn=10</i>, a free-molecular regime with flights exceeding cell size.</p><p><b>(d)</b> The first two cases can show an approximately density-independent conductivity plateau while Kn is small. The last cannot use local Fourier transport; heat transfer depends on carrier density, geometry, and molecule-wall accommodation and tends downward with further evacuation.</p>",
+  "review": "<ul><li><b>Part (a), 3 points:</b> Computes initial dimensionless ratio.</li><li><b>Part (b), 3 points:</b> Updates free path and ratio for <i>10<sup>2</sup></i> reduction.</li><li><b>Part (c), 3 points:</b> Updates them for <i>10<sup>5</sup></i> reduction.</li><li><b>Part (d), 3 points:</b> Connects regimes to the validity and failure of density cancellation.</li></ul><p><b>Acceptable alternatives.</b> Regime labels may use continuum, slip, transition, and free-molecular terminology if thresholds are identified as approximate. Equivalent algebra, a clearly labeled graph, or a correct limiting-case argument is acceptable when it reaches the same physical conclusion and preserves the stated convention.</p><p><b>Common errors.</b> Forgetting the inverse-density scaling of mean free path, comparing with centimetres without conversion, or extending density cancellation to the final case. A bare numerical answer earns little credit if the ensemble, sign convention, or approximation is not identified.</p><p><b>Further understanding.</b> This problem synthesizes Section 43-6. The important transferable habit is to separate microscopic events from ensemble averages and to separate equilibrium constraints from the kinetics that determine how quickly equilibrium is approached.</p>"
+ },
+ "FRQ-19": {
+  "page": 43,
+  "why": "<p><b>(a)</b> With force mobility <i>μ</i>, electric force is <i>qE</i>, so particle flux is <i>J<sub>n</sub>=nμ qE-D dn/dx</i> in one dimension, before adding bulk convection.</p><p><b>(b)</b> Charge current density is <i>j=qJ<sub>n</sub></i>. The field-driven part is <i>nq<sup>2</sup>μ E</i>; a concentration gradient also carries charge through the term <i>-qDdn/dx</i>.</p><p><b>(c)</b> The background conductive heat flux is <i>q<sub>T</sub>=-κ dT/dx</i>, with the chapter's kinetic estimate for <i>κ</i> when bulk-gas assumptions apply.</p><p><b>(d)</b> Assumptions include near equilibrium, weak gradients and field, local common temperature, dilute independent tracers, constant coefficients, negligible space charge and recombination changes, no bulk convection, isotropy, mean free path short relative to gradient scale, and no cross-coupled thermodiffusion. Any five suffice.</p>",
+  "review": "<ul><li><b>Part (a), 3 points:</b> Combines drift and Fick flux with correct signs.</li><li><b>Part (b), 3 points:</b> Converts number flux to charge current and identifies field response.</li><li><b>Part (c), 3 points:</b> States Fourier heat conduction.</li><li><b>Part (d), 3 points:</b> Names five specific linear-response or scale-separation assumptions.</li></ul><p><b>Acceptable alternatives.</b> Vector forms and multi-species sums are acceptable. Cross effects may be mentioned as omissions but should not be inserted without coefficients. Equivalent algebra, a clearly labeled graph, or a correct limiting-case argument is acceptable when it reaches the same physical conclusion and preserves the stated convention.</p><p><b>Common errors.</b> Mixing number and charge flux, using electric mobility as force mobility, or superposing laws despite strong gradients or Knudsen failure. A bare numerical answer earns little credit if the ensemble, sign convention, or approximation is not identified.</p><p><b>Further understanding.</b> This problem synthesizes Chapter integration. The important transferable habit is to separate microscopic events from ensemble averages and to separate equilibrium constraints from the kinetics that determine how quickly equilibrium is approached.</p>"
+ },
+ "FRQ-20": {
+  "page": 44,
+  "why": "<p><b>(a)</b> Mean free path is an ensemble average. Individual flight distances have an exponential distribution in the constant spatial-hazard model, with survival <i>e<sup>−x/l</sup></i>; some are much shorter and some much longer than <i>l</i>.</p><p><b>(b)</b> For exponential complete resets observed at random times, the mean flight age is <i>τ</i>, so <i>v<sub>d</sub>=Fτ/m</i>. The factor one half comes from replacing random intervals by one fixed interval and sampling it incorrectly.</p><p><b>(c)</b> Bulk dilute-gas conductivity can be roughly density independent only while <i>l&lt;&lt; L</i>. At low enough density the Knudsen number becomes order one or larger, wall-to-wall flights dominate, and heat transfer decreases with further evacuation.</p><p><b>(d)</b> Measure a histogram of free-flight distances and its exponential tail; measure signed drift versus weak positive and negative force to obtain slope; and measure heat flux versus pressure while independently estimating <i>l/L</i> to locate departure from the bulk plateau.</p>",
+  "review": "<ul><li><b>Part (a), 3 points:</b> States the distributional meaning of mean free path.</li><li><b>Part (b), 3 points:</b> Explains the observation-weighting correction to drift.</li><li><b>Part (c), 3 points:</b> Uses the Knudsen criterion to limit density independence.</li><li><b>Part (d), 3 points:</b> Provides three distinct, measurable tests aligned with the three claims.</li></ul><p><b>Acceptable alternatives.</b> Other experiments are acceptable if one targets each corrected claim separately and includes calibration or uncertainty controls. Equivalent algebra, a clearly labeled graph, or a correct limiting-case argument is acceptable when it reaches the same physical conclusion and preserves the stated convention.</p><p><b>Common errors and transfer check.</b> Do not replace one universal claim with another, use means without distributions, or vary pressure without tracking temperature and walls. For transfer, alter one regime assumption and name the observable that would reveal its failure.</p>"
+ }
+});

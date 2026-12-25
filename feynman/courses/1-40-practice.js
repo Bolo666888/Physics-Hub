@@ -1,0 +1,674 @@
+Feynman.add('1-40', 'practice', {
+ "questions": [
+  {
+   "id": "MCQ-01",
+   "page": 6,
+   "prompt": "<p>In an isothermal ideal atmosphere, hydrostatic balance gives</p>",
+   "choices": [
+    "<i>dP=-mgn dh</i>",
+    "<i>dP=+mgn dh</i>",
+    "<i>dP=0</i> at every height",
+    "<i>dP=-mg dT</i>"
+   ]
+  },
+  {
+   "id": "MCQ-02",
+   "page": 6,
+   "prompt": "<p>The isothermal barometric density law is</p>",
+   "choices": [
+    "<i>n(h)=n<sub>0</sub>e<sup>+mgh/(kT)</sup></i>",
+    "<i>n(h)=n<sub>0</sub>mgh/(kT)</i>",
+    "<i>n(h)=n<sub>0</sub></i> for all gravity",
+    "<i>n(h)=n<sub>0</sub>e<sup>−mgh/(kT)</sup></i>"
+   ]
+  },
+  {
+   "id": "MCQ-03",
+   "page": 6,
+   "prompt": "<p>Atmospheric scale height is</p>",
+   "choices": [
+    "<i>H=mg/(kT)</i>",
+    "<i>H=kT/(mg)</i>",
+    "<i>H=k/(mgT)</i>",
+    "<i>H=mT/(kg)</i>"
+   ]
+  },
+  {
+   "id": "MCQ-04",
+   "page": 6,
+   "prompt": "<p>At fixed molecular mass, increasing temperature makes an equilibrium atmosphere</p>",
+   "choices": [
+    "More compressed, with smaller scale height.",
+    "Unchanged.",
+    "More extended, with larger scale height.",
+    "Finite only at zero altitude."
+   ]
+  },
+  {
+   "id": "MCQ-05",
+   "page": 6,
+   "prompt": "<p>At one temperature, which species has the smaller scale height?</p>",
+   "choices": [
+    "The lighter species.",
+    "Both always have the same scale height.",
+    "The species with fewer internal modes regardless of mass.",
+    "The heavier molecular species."
+   ]
+  },
+  {
+   "id": "MCQ-06",
+   "page": 7,
+   "prompt": "<p>Why is the real terrestrial atmosphere not exactly described by one barometric exponential?</p>",
+   "choices": [
+    "Molecules do not have mass.",
+    "Temperature, gravity, composition, and nonequilibrium motion vary with altitude.",
+    "Pressure never changes with height.",
+    "Boltzmann's constant is approximate."
+   ]
+  },
+  {
+   "id": "MCQ-07",
+   "page": 7,
+   "prompt": "<p>For conservative force <i>F=-dU/dx</i>, equilibrium density is proportional to</p>",
+   "choices": [
+    "<i>e<sup>−U/(kT)</sup></i>",
+    "<i>e<sup>+U/(kT)</sup></i>",
+    "<i>U/kT</i>",
+    "<i>F<sup>2</sup></i>"
+   ]
+  },
+  {
+   "id": "MCQ-08",
+   "page": 7,
+   "prompt": "<p>Adding the same constant to every energy changes</p>",
+   "choices": [
+    "The normalization constant but not any probability ratio.",
+    "Every physical population ratio.",
+    "Temperature itself.",
+    "The ordering of states."
+   ]
+  },
+  {
+   "id": "MCQ-09",
+   "page": 7,
+   "prompt": "<p>For two nondegenerate states, the upper-to-lower population ratio is</p>",
+   "choices": [
+    "<i>e<sup>+(E</sup><sub>u</sub><sup>−E</sup><sub>l</sub><sup>)/(kT)</sup></i>",
+    "<i>e<sup>−(E</sup><sub>u</sub><sup>−E</sup><sub>l</sub><sup>)/(kT)</sup></i>",
+    "<i>(E<sub>u</sub>-E<sub>l</sub>)/(kT)</i>",
+    "Always one"
+   ]
+  },
+  {
+   "id": "MCQ-10",
+   "page": 7,
+   "prompt": "<p>What does the partition sum do?</p>",
+   "choices": [
+    "Sets every state energy to zero.",
+    "Normalizes Boltzmann weights so probabilities add to one.",
+    "Eliminates temperature.",
+    "Counts only the highest state."
+   ]
+  },
+  {
+   "id": "MCQ-11",
+   "page": 8,
+   "prompt": "<p>If an upper energy has degeneracy <i>g</i>, its total level population is proportional to</p>",
+   "choices": [
+    "<i>e<sup>−gE/(kT)</sup></i>",
+    "<i>g e<sup>−E/(kT)</sup></i>",
+    "<i>E/g</i>",
+    "<i>g/E</i>"
+   ]
+  },
+  {
+   "id": "MCQ-12",
+   "page": 8,
+   "prompt": "<p>The Boltzmann exponent must be</p>",
+   "choices": [
+    "Measured in joules.",
+    "Measured in kelvin.",
+    "Equal to force.",
+    "Dimensionless."
+   ]
+  },
+  {
+   "id": "MCQ-13",
+   "page": 8,
+   "prompt": "<p>Why is a simple equilibrium Boltzmann density impossible for a force that does nonzero work around a closed loop?</p>",
+   "choices": [
+    "No single-valued potential energy exists and continual driving prevents equilibrium.",
+    "Temperature becomes a vector.",
+    "All densities must be zero.",
+    "The ideal-gas law changes sign."
+   ]
+  },
+  {
+   "id": "MCQ-14",
+   "page": 8,
+   "prompt": "<p>At very high temperature compared with a fixed energy gap, two nondegenerate state populations become</p>",
+   "choices": [
+    "Nearly equal.",
+    "Separated by an infinite ratio.",
+    "Both exactly zero.",
+    "Independent of normalization but always opposite in sign."
+   ]
+  },
+  {
+   "id": "MCQ-15",
+   "page": 8,
+   "prompt": "<p>At very low temperature, an excited state with a positive gap is</p>",
+   "choices": [
+    "More populated than the ground state solely because it is higher.",
+    "Exponentially suppressed.",
+    "Equally populated in all cases.",
+    "Assigned negative probability."
+   ]
+  },
+  {
+   "id": "MCQ-16",
+   "page": 9,
+   "prompt": "<p>A molecular pair potential is strongly positive at very short range mainly because</p>",
+   "choices": [
+    "All molecules attract without limit.",
+    "Close overlap is energetically unfavorable and produces strong repulsion.",
+    "Temperature becomes negative.",
+    "The separation has no physical meaning."
+   ]
+  },
+  {
+   "id": "MCQ-17",
+   "page": 9,
+   "prompt": "<p>Why does lowering temperature favor bound molecular configurations?</p>",
+   "choices": [
+    "Every molecule loses all kinetic energy instantly.",
+    "The attractive potential changes sign by definition.",
+    "Entropy and state count never matter.",
+    "Their lower potential energy gains a larger Boltzmann advantage relative to <i>kT</i>."
+   ]
+  },
+  {
+   "id": "MCQ-18",
+   "page": 9,
+   "prompt": "<p>Evaporating molecules are selected primarily from</p>",
+   "choices": [
+    "Only molecules with exactly zero speed.",
+    "The lowest-energy molecules deep in the liquid.",
+    "The high-energy tail near the surface.",
+    "A population with no distribution."
+   ]
+  },
+  {
+   "id": "MCQ-19",
+   "page": 9,
+   "prompt": "<p>Why does evaporation cool the remaining liquid?</p>",
+   "choices": [
+    "They carry negative kinetic energy.",
+    "Escaping molecules carry above-average energy, reducing the mean energy left behind.",
+    "The liquid gains the same energy without exchange.",
+    "Temperature is unrelated to molecular energy."
+   ]
+  },
+  {
+   "id": "MCQ-20",
+   "page": 9,
+   "prompt": "<p>Why is a many-body liquid hard even though its equilibrium weight has a simple exponential form?</p>",
+   "choices": [
+    "The energy depends on an enormous number of correlated coordinates whose integrals are difficult.",
+    "The Boltzmann factor contains no variables.",
+    "Pair forces never exist.",
+    "Probability cannot describe more than two particles."
+   ]
+  },
+  {
+   "id": "MCQ-21",
+   "page": 10,
+   "prompt": "<p>The equilibrium distribution of one Cartesian velocity component is</p>",
+   "choices": [
+    "Uniform from minus infinity to infinity.",
+    "Nonzero only at one speed.",
+    "Gaussian in that component.",
+    "Proportional to positive exponential kinetic energy."
+   ]
+  },
+  {
+   "id": "MCQ-22",
+   "page": 10,
+   "prompt": "<p>Why does the Maxwell speed distribution contain a factor <i>v<sup>2</sup></i>?</p>",
+   "choices": [
+    "Kinetic energy is linear in speed.",
+    "Every molecule has two dimensions only.",
+    "A shell in three-dimensional velocity space has volume proportional to <i>v<sup>2</sup>dv</i>.",
+    "Normalization forbids an exponential."
+   ]
+  },
+  {
+   "id": "MCQ-23",
+   "page": 10,
+   "prompt": "<p>The Maxwell speed density at exactly zero speed is</p>",
+   "choices": [
+    "Zero.",
+    "Its maximum.",
+    "Infinite.",
+    "Negative."
+   ]
+  },
+  {
+   "id": "MCQ-24",
+   "page": 10,
+   "prompt": "<p>Which ordering is correct?</p>",
+   "choices": [
+    "<i>v<sub>rms</sub>&lt;mean(v)&lt;v<sub>mp</sub></i>",
+    "<i>v<sub>mp</sub>&lt;mean(v)&lt;v<sub>rms</sub></i>",
+    "All three are identical.",
+    "<i>mean(v)&lt;v<sub>mp</sub>&lt;v<sub>rms</sub></i>"
+   ]
+  },
+  {
+   "id": "MCQ-25",
+   "page": 10,
+   "prompt": "<p>Most-probable speed is</p>",
+   "choices": [
+    "<i>√(3kT/m)</i>",
+    "<i>√(8kT/(π m))</i>",
+    "<i>√(2kT/m)</i>",
+    "<i>kT/m</i>"
+   ]
+  },
+  {
+   "id": "MCQ-26",
+   "page": 11,
+   "prompt": "<p>Root-mean-square speed is</p>",
+   "choices": [
+    "<i>√(2kT/m)</i>",
+    "<i>√(3kT/m)</i>",
+    "<i>3kT/m</i>",
+    "<i>√(m/(3kT))</i>"
+   ]
+  },
+  {
+   "id": "MCQ-27",
+   "page": 11,
+   "prompt": "<p>The molecules passing through a tiny aperture are biased toward</p>",
+   "choices": [
+    "Exactly zero normal speed.",
+    "Lower mass only, independent of velocity.",
+    "Larger outward normal speeds.",
+    "The same unweighted bulk sample in every respect."
+   ]
+  },
+  {
+   "id": "MCQ-28",
+   "page": 11,
+   "prompt": "<p>A velocity probability density must be integrated over</p>",
+   "choices": [
+    "One exact real number with nonzero probability in a continuous distribution.",
+    "Position only.",
+    "Energy without a Jacobian in every variable.",
+    "A finite velocity range to give a probability."
+   ]
+  },
+  {
+   "id": "MCQ-29",
+   "page": 11,
+   "prompt": "<p>For a classical quadratic degree of freedom, equipartition assigns mean energy</p>",
+   "choices": [
+    "<i>kT</i>",
+    "<i>2kT</i>",
+    "<i>kT/2</i>",
+    "Zero at every nonzero temperature"
+   ]
+  },
+  {
+   "id": "MCQ-30",
+   "page": 11,
+   "prompt": "<p>A monatomic ideal gas has classical <i>γ</i> equal to</p>",
+   "choices": [
+    "<i>7/5</i>",
+    "<i>9/7</i>",
+    "<i>5/3</i>",
+    "<i>1</i>"
+   ]
+  },
+  {
+   "id": "MCQ-31",
+   "page": 12,
+   "prompt": "<p>A rigid linear diatomic gas with rotation active and vibration frozen has</p>",
+   "choices": [
+    "Five active quadratic degrees for energy counting.",
+    "Three only in all circumstances.",
+    "Seven because vibration is active by assumption.",
+    "Infinitely many at any temperature."
+   ]
+  },
+  {
+   "id": "MCQ-32",
+   "page": 12,
+   "prompt": "<p>The corresponding rigid-diatomic heat-capacity ratio is</p>",
+   "choices": [
+    "<i>5/3</i>",
+    "<i>7/5</i>",
+    "<i>9/7</i>",
+    "<i>2</i>"
+   ]
+  },
+  {
+   "id": "MCQ-33",
+   "page": 12,
+   "prompt": "<p>A classical vibrational normal mode contributes</p>",
+   "choices": [
+    "No energy at any temperature.",
+    "Three translational terms.",
+    "One kinetic and one potential quadratic term.",
+    "Only a potential term with no kinetic partner."
+   ]
+  },
+  {
+   "id": "MCQ-34",
+   "page": 12,
+   "prompt": "<p>If a diatomic vibration were fully classical and active in addition to translation and rotation, <i>f</i> would be</p>",
+   "choices": [
+    "Seven.",
+    "Five",
+    "Three",
+    "Nine"
+   ]
+  },
+  {
+   "id": "MCQ-35",
+   "page": 12,
+   "prompt": "<p>Why did measured diatomic specific heats trouble classical physics?</p>",
+   "choices": [
+    "Monatomic gases never agreed with any theory.",
+    "Molecules had no spectra.",
+    "The ideal-gas pressure law contained no temperature.",
+    "Mechanically allowed modes did not contribute the temperature-independent equipartition energy predicted classically."
+   ]
+  },
+  {
+   "id": "MCQ-36",
+   "page": 13,
+   "prompt": "<p>Quantum freeze-out occurs when</p>",
+   "choices": [
+    "Its classical amplitude is exactly one metre.",
+    "Temperature is infinite.",
+    "All levels are continuous.",
+    "A mode's energy spacing is large compared with <i>kT</i>."
+   ]
+  },
+  {
+   "id": "MCQ-37",
+   "page": 13,
+   "prompt": "<p>For a harmonic oscillator, adjacent quantum levels are separated by</p>",
+   "choices": [
+    "ℏ<i>ω</i>",
+    "<i>kT</i> by definition",
+    "ℏ<i>/ω</i>",
+    "Zero"
+   ]
+  },
+  {
+   "id": "MCQ-38",
+   "page": 13,
+   "prompt": "<p>At <i>kT&lt;&lt;</i>ℏ<i>ω</i>, a harmonic vibrational mode contributes little to heat capacity because</p>",
+   "choices": [
+    "Its ground-state energy is negative infinity.",
+    "Its excited populations are exponentially suppressed.",
+    "The oscillator has no atoms.",
+    "Classical equipartition becomes more exact."
+   ]
+  },
+  {
+   "id": "MCQ-39",
+   "page": 13,
+   "prompt": "<p>At high temperature compared with a quantum spacing, the mode tends toward</p>",
+   "choices": [
+    "Permanent freeze-out.",
+    "Negative probability.",
+    "A single inaccessible state.",
+    "The classical equipartition limit."
+   ]
+  },
+  {
+   "id": "MCQ-40",
+   "page": 13,
+   "prompt": "<p>Why cannot a stiffer classical spring explain vibrational freeze-out?</p>",
+   "choices": [
+    "Classical equipartition gives the same average mode energy regardless of stiffness.",
+    "Stiffness removes kinetic energy by algebra.",
+    "A stiff spring has no frequency.",
+    "Temperature changes Planck's constant."
+   ]
+  },
+  {
+   "id": "MCQ-41",
+   "page": 14,
+   "prompt": "<p>The classical ultraviolet catastrophe arises from</p>",
+   "choices": [
+    "Too few field modes.",
+    "Photons having zero frequency only.",
+    "The barometric law.",
+    "Assigning thermal energy to infinitely many high-frequency field modes."
+   ]
+  },
+  {
+   "id": "MCQ-42",
+   "page": 14,
+   "prompt": "<p>Quantum theory cures the high-frequency radiation problem because</p>",
+   "choices": [
+    "Energy quanta ℏ<i>ω</i> make high-frequency excitation improbable when ℏ<i>ω&gt;&gt; kT</i>.",
+    "It deletes electromagnetic waves.",
+    "It makes <i>kT</i> infinite.",
+    "It assigns negative energy to every mode."
+   ]
+  },
+  {
+   "id": "MCQ-43",
+   "page": 14,
+   "prompt": "<p>Which historical lesson follows from the specific-heat failure?</p>",
+   "choices": [
+    "Experiments should be ignored when a theorem is elegant.",
+    "One failed number makes every prior result useless.",
+    "Classical physics was believed complete by every physicist.",
+    "A broadly successful theory can reveal a precise domain boundary through persistent quantitative disagreement."
+   ]
+  },
+  {
+   "id": "MCQ-44",
+   "page": 14,
+   "prompt": "<p>At fixed temperature, increasing a state's energy by <i>kT</i> multiplies its Boltzmann weight by</p>",
+   "choices": [
+    "<i>e</i>",
+    "One",
+    "Zero exactly",
+    "<i>e<sup>−1</sup></i>"
+   ]
+  },
+  {
+   "id": "MCQ-45",
+   "page": 14,
+   "prompt": "<p>A harmonic trap becomes four times stiffer at fixed temperature. Its RMS position becomes</p>",
+   "choices": [
+    "One half as large.",
+    "Four times as large.",
+    "One quarter as large.",
+    "Unchanged."
+   ]
+  },
+  {
+   "id": "MCQ-46",
+   "page": 15,
+   "prompt": "<p>Doubling absolute temperature at fixed molecular mass changes all Maxwell speed scales by</p>",
+   "choices": [
+    "A factor two",
+    "A factor four",
+    "No factor",
+    "A factor <i>√(2)</i>"
+   ]
+  },
+  {
+   "id": "MCQ-47",
+   "page": 15,
+   "prompt": "<p>A state has low energy but extremely small degeneracy; another has slightly higher energy and enormous degeneracy. Which can dominate?</p>",
+   "choices": [
+    "The lower energy always, regardless of state count.",
+    "The higher energy always, regardless of temperature.",
+    "Either, depending on the product of degeneracy and Boltzmann weight.",
+    "Neither because degeneracy is unphysical."
+   ]
+  },
+  {
+   "id": "MCQ-48",
+   "page": 15,
+   "prompt": "<p>Which statement correctly separates equilibrium and kinetics?</p>",
+   "choices": [
+    "A Boltzmann factor alone fixes every collision time.",
+    "Boltzmann weights describe equilibrium populations; rates determine how quickly equilibrium is reached.",
+    "Equilibrium means molecular motion stops.",
+    "Rates determine equilibrium energy ratios independently of detailed balance."
+   ]
+  },
+  {
+   "id": "MCQ-49",
+   "page": 15,
+   "prompt": "<p>Which limit recovers an approximately uniform spatial density in a bounded potential region?</p>",
+   "choices": [
+    "Potential-energy variations much larger than <i>kT</i>.",
+    "Temperature exactly zero.",
+    "Potential-energy variations much smaller than <i>kT</i>.",
+    "Infinite molecular mass at fixed potential."
+   ]
+  },
+  {
+   "id": "MCQ-50",
+   "page": 15,
+   "prompt": "<p>Why is the Maxwell velocity distribution independent of a conservative position potential at equilibrium?</p>",
+   "choices": [
+    "Forces never act on molecules.",
+    "Velocity is the same at every point for each molecule.",
+    "The Boltzmann factor separates into position and momentum parts when total energy is their sum.",
+    "Potential energy equals kinetic energy event by event."
+   ]
+  },
+  {
+   "id": "FRQ-01",
+   "page": 16,
+   "title": "Barometric derivation",
+   "prompt": "<p>An ideal gas of molecular mass <i>m</i> is isothermal in uniform gravity.</p><p><b>(a) (3 points)</b> Write hydrostatic balance for a thin horizontal slab.</p><p><b>(b) (3 points)</b> Use the local ideal-gas law to obtain a differential equation for density.</p><p><b>(c) (3 points)</b> Integrate and identify the scale height.</p><p><b>(d) (3 points)</b> State four limitations for a planetary atmosphere.</p>"
+  },
+  {
+   "id": "FRQ-02",
+   "page": 16,
+   "title": "Planetary comparison",
+   "prompt": "<p>The same molecular species is at equal temperature on planets A and B, with <i>g<sub>B</sub>=0.40g<sub>A</sub></i>.</p><p><b>(a) (3 points)</b> Compare scale heights.</p><p><b>(b) (3 points)</b> Compare density ratios at a common physical height.</p><p><b>(c) (3 points)</b> Predict the effect of doubling temperature on planet B.</p><p><b>(d) (3 points)</b> Explain why escape cannot be decided from scale height alone.</p>"
+  },
+  {
+   "id": "FRQ-03",
+   "page": 16,
+   "title": "Boltzmann normalization",
+   "prompt": "<p>A system has nondegenerate energies <i>0,ε,2ε</i>.</p><p><b>(a) (3 points)</b> Write the partition sum.</p><p><b>(b) (3 points)</b> Write all normalized probabilities.</p><p><b>(c) (3 points)</b> Find the mean energy.</p><p><b>(d) (3 points)</b> Give high- and low-temperature limits.</p>"
+  },
+  {
+   "id": "FRQ-04",
+   "page": 16,
+   "title": "Degeneracy competition",
+   "prompt": "<p>A ground level has energy zero and degeneracy two; an excited level has energy <i>0.060 eV</i> and degeneracy ten at <i>300 K</i>.</p><p><b>(a) (3 points)</b> Find the total excited-to-ground population ratio.</p><p><b>(b) (3 points)</b> Find the fraction in the excited level.</p><p><b>(c) (3 points)</b> Find the temperature at which total level populations are equal.</p><p><b>(d) (3 points)</b> Explain the roles of energy and degeneracy.</p>"
+  },
+  {
+   "id": "FRQ-05",
+   "page": 17,
+   "title": "Conservative-force test",
+   "prompt": "<p>A proposed equilibrium density around a ring obeys <i>dln n/dx=F(x)/(kT)</i>, but <i>∮ Fdx=W<sub>0</sub>≠0</i>.</p><p><b>(a) (3 points)</b> Integrate the equation once around the ring.</p><p><b>(b) (3 points)</b> Explain the contradiction with single-valued density.</p><p><b>(c) (3 points)</b> State the physical implication.</p><p><b>(d) (3 points)</b> Describe one way a steady state could still exist.</p>"
+  },
+  {
+   "id": "FRQ-06",
+   "page": 17,
+   "title": "Harmonic spatial distribution",
+   "prompt": "<p>Particles in one dimension have <i>U(x)=κ x<sup>2</sup>/2</i> at temperature <i>T</i>.</p><p><b>(a) (3 points)</b> Write the unnormalized density.</p><p><b>(b) (3 points)</b> Normalize it.</p><p><b>(c) (3 points)</b> Find the RMS displacement.</p><p><b>(d) (3 points)</b> Predict changes under doubling <i>T</i> and quadrupling <i>κ</i>.</p>"
+  },
+  {
+   "id": "FRQ-07",
+   "page": 17,
+   "title": "Evaporation energy selection",
+   "prompt": "<p>A surface molecule needs outward energy <i>E<sub>b</sub>=0.35 eV</i> to escape from a liquid at <i>350 K</i>.</p><p><b>(a) (3 points)</b> Estimate the Boltzmann suppression factor.</p><p><b>(b) (3 points)</b> Predict the factor change if temperature rises to <i>400 K</i>.</p><p><b>(c) (3 points)</b> Explain evaporative cooling.</p><p><b>(d) (3 points)</b> List effects omitted by this one-factor estimate.</p>"
+  },
+  {
+   "id": "FRQ-08",
+   "page": 17,
+   "title": "Pair-potential reasoning",
+   "prompt": "<p>A pair potential has a minimum <i>-ε</i> at separation <i>r<sub>0</sub></i> and tends to zero far away.</p><p><b>(a) (3 points)</b> Compare Boltzmann weights at <i>r<sub>0</sub></i> and infinity.</p><p><b>(b) (3 points)</b> Evaluate the ratio for <i>ε=4kT</i>.</p><p><b>(c) (3 points)</b> Explain why the probability density need not peak exactly according to energy alone in three dimensions.</p><p><b>(d) (3 points)</b> Connect the result to condensation while naming a limitation.</p>"
+  },
+  {
+   "id": "FRQ-09",
+   "page": 17,
+   "title": "Component distribution",
+   "prompt": "<p>Derive the equilibrium distribution of one velocity component for particles of mass <i>m</i>.</p><p><b>(a) (3 points)</b> Write its Boltzmann form.</p><p><b>(b) (3 points)</b> Normalize it using the Gaussian integral.</p><p><b>(c) (3 points)</b> Find its mean and variance.</p><p><b>(d) (3 points)</b> Explain why collisions do not alter the equilibrium form.</p>"
+  },
+  {
+   "id": "FRQ-10",
+   "page": 18,
+   "title": "Maxwell speed derivation",
+   "prompt": "<p>Start from independent Gaussian distributions for <i>v<sub>x</sub>,v<sub>y</sub>,v<sub>z</sub></i>.</p><p><b>(a) (3 points)</b> Write the joint velocity density.</p><p><b>(b) (3 points)</b> Convert to a speed density using spherical velocity coordinates.</p><p><b>(c) (3 points)</b> Normalize or state the normalization constant.</p><p><b>(d) (3 points)</b> Explain the competing factors that create a nonzero peak.</p>"
+  },
+  {
+   "id": "FRQ-11",
+   "page": 18,
+   "title": "Speed statistics",
+   "prompt": "<p>A gas has molecular mass <i>4.65×10<sup>−26</sup> kg</i> at <i>400 K</i>.</p><p><b>(a) (3 points)</b> Calculate most-probable speed.</p><p><b>(b) (3 points)</b> Calculate mean speed.</p><p><b>(c) (3 points)</b> Calculate RMS speed.</p><p><b>(d) (3 points)</b> Explain and verify their ordering.</p>"
+  },
+  {
+   "id": "FRQ-12",
+   "page": 18,
+   "title": "Effusive sampling",
+   "prompt": "<p>A tiny aperture connects an equilibrium gas to vacuum, with negligible collisions in the hole.</p><p><b>(a) (3 points)</b> Explain why crossing flux is weighted by positive <i>v<sub>x</sub></i>.</p><p><b>(b) (3 points)</b> Write the qualitative flux distribution from the bulk velocity density.</p><p><b>(c) (3 points)</b> Predict whether the effusing sample is faster or slower on average than the bulk.</p><p><b>(d) (3 points)</b> Design a time-of-flight test and list two corrections.</p>"
+  },
+  {
+   "id": "FRQ-13",
+   "page": 18,
+   "title": "Monatomic calorimetry",
+   "prompt": "<p>Two moles of monatomic ideal gas are heated at constant volume from <i>300</i> to <i>350 K</i>.</p><p><b>(a) (3 points)</b> Derive molar <i>C<sub>V</sub></i> from equipartition.</p><p><b>(b) (3 points)</b> Calculate added heat.</p><p><b>(c) (3 points)</b> Find <i>C<sub>P</sub></i> and <i>γ</i>.</p><p><b>(d) (3 points)</b> State when these classical values may fail.</p>"
+  },
+  {
+   "id": "FRQ-14",
+   "page": 19,
+   "title": "Diatomic mode count",
+   "prompt": "<p>Treat a linear diatomic molecule successively as translating only, as a rigid rotor, and as a vibrating rotor.</p><p><b>(a) (3 points)</b> Count <i>f</i> and <i>γ</i> for translation only.</p><p><b>(b) (3 points)</b> Count them with two rotations active.</p><p><b>(c) (3 points)</b> Count them with one harmonic vibration also active.</p><p><b>(d) (3 points)</b> Compare the trend with temperature-dependent measurements.</p>"
+  },
+  {
+   "id": "FRQ-15",
+   "page": 19,
+   "title": "Quantum two-level heat storage",
+   "prompt": "<p>A system has energies <i>0</i> and <i>Δ</i>, each nondegenerate.</p><p><b>(a) (3 points)</b> Write the excited-state probability.</p><p><b>(b) (3 points)</b> Write mean energy.</p><p><b>(c) (3 points)</b> Explain low- and high-temperature heat-capacity behavior.</p><p><b>(d) (3 points)</b> Estimate the crossover condition.</p>"
+  },
+  {
+   "id": "FRQ-16",
+   "page": 19,
+   "title": "Oscillator freeze-out",
+   "prompt": "<p>A molecular vibration has frequency <i>6.0×10<sup>13</sup> Hz</i>.</p><p><b>(a) (3 points)</b> Calculate quantum spacing <i>hf</i> in electron-volts.</p><p><b>(b) (3 points)</b> Find <i>Δ E/(kT)</i> at <i>300 K</i>.</p><p><b>(c) (3 points)</b> Estimate the first-excited to ground ratio.</p><p><b>(d) (3 points)</b> Explain why classical stiffness cannot reproduce the result.</p>"
+  },
+  {
+   "id": "FRQ-17",
+   "page": 19,
+   "title": "Ultraviolet connection",
+   "prompt": "<p>A classical cavity has more electromagnetic modes at higher frequency and equipartition assigns equal mean energy per mode.</p><p><b>(a) (3 points)</b> Explain the predicted high-frequency problem.</p><p><b>(b) (3 points)</b> State the quantum modification of mode energy access.</p><p><b>(c) (3 points)</b> Use a Boltzmann factor to explain suppression.</p><p><b>(d) (3 points)</b> Relate the logic to molecular specific heats while naming the extension.</p>"
+  },
+  {
+   "id": "FRQ-18",
+   "page": 19,
+   "title": "Extracting gamma",
+   "prompt": "<p>Measured reversible adiabatic data obey <i>P<sub>2</sub>/P<sub>1</sub>=3.00</i> when <i>V<sub>1</sub>/V<sub>2</sub>=2.20</i>.</p><p><b>(a) (3 points)</b> Infer <i>γ</i>.</p><p><b>(b) (3 points)</b> Infer effective quadratic degree count <i>f</i> using <i>γ=1+2/f</i>.</p><p><b>(c) (3 points)</b> Interpret the value relative to monatomic and rigid-diatomic limits.</p><p><b>(d) (3 points)</b> Give two reasons effective <i>f</i> may not be an exact integer.</p>"
+  },
+  {
+   "id": "FRQ-19",
+   "page": 20,
+   "title": "Distribution-variable audit",
+   "prompt": "<p>A student treats <i>f(v<sub>x</sub>)</i>, <i>F(v)</i>, and an effusive-beam speed distribution as identical.</p><p><b>(a) (3 points)</b> Distinguish their domains and Jacobians.</p><p><b>(b) (3 points)</b> Explain why <i>f(v<sub>x</sub>)</i> peaks at zero while <i>F(v)</i> does not.</p><p><b>(c) (3 points)</b> Explain the extra effusion weighting.</p><p><b>(d) (3 points)</b> Provide a checklist for transforming probability densities.</p>"
+  },
+  {
+   "id": "FRQ-20",
+   "page": 20,
+   "title": "Statistical-mechanics synthesis",
+   "prompt": "<p>A trapped classical gas has total single-particle energy <i>E(</i> <b><i>r</i></b> <i>,</i> <b><i>p</i></b> <i>)=U(</i> <b><i>r</i></b> <i>)+p<sup>2</sup>/(2m)</i>.</p><p><b>(a) (3 points)</b> Write the equilibrium phase-space weight.</p><p><b>(b) (3 points)</b> Show how it factorizes.</p><p><b>(c) (3 points)</b> State the resulting independence of position and momentum distributions.</p><p><b>(d) (3 points)</b> Identify two conditions that break this simple conclusion.</p>"
+  }
+ ]
+});

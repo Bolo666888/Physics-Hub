@@ -1,0 +1,602 @@
+Feynman.add('1-26', 'answers', {
+ "MCQ-01": {
+  "answer": "C",
+  "page": 4,
+  "why": "<p>Frequency and wavelength vary continuously. Names such as microwave, infrared, and visible partition that continuum historically and practically, not fundamentally.</p><p><b>Diagnostic note.</b> Classify radiation by frequency or vacuum wavelength, then treat band names as approximate descriptors rather than fundamental species.</p>",
+  "other": {
+   "A": "<p>Spectral labels do not meet at boundaries imposed by nature. Reference charts choose approximate borders for convenience, and neighboring applications can overlap.</p>",
+   "B": "<p>Radio waves and visible light are electromagnetic radiation governed by the same basic theory. Their very different wavelengths make different approximations and technologies useful.</p>",
+   "D": "<p>Intensity changes field amplitude or photon rate, not the wave's spectral class. A dim red beam remains red.</p>"
+  }
+ },
+ "MCQ-02": {
+  "answer": "B",
+  "page": 4,
+  "why": "<p>When <i>λ/L&lt;&lt;1</i> for relevant structure scale <i>L</i>, diffraction occupies a narrow angular range and rays approximate propagation well.</p><p><b>Diagnostic note.</b> \"Ray or wave?\" is a scale comparison, not a choice based only on the spectrum label.</p>",
+  "other": {
+   "A": "<p>Large photon energy relative to detector sensitivity makes individual-event behavior more evident; it is not the defining ray criterion.</p>",
+   "C": "<p>An aperture narrower than a wavelength produces strong diffraction, exactly where a single geometrical ray fails.</p>",
+   "D": "<p>Radio, infrared, and x-rays can also be treated geometrically when their wavelengths are small relative to apparatus dimensions.</p>"
+  }
+ },
+ "MCQ-03": {
+  "answer": "D",
+  "page": 5,
+  "why": "<p>Temporal phase must remain matched at a stationary interface, so monochromatic frequency is continuous across it.</p><p><b>Diagnostic note.</b> Use <i>v=fλ</i>: constant <i>f</i> plus smaller <i>v</i> requires smaller <i>λ</i>.</p>",
+  "other": {
+   "A": "<p>Phase speed falls from roughly <i>c</i> to <i>c/1.50</i> in the elementary glass model.</p>",
+   "B": "<p>With frequency fixed and speed reduced, wavelength becomes <i>λ<sub>0</sub>/n</i>, about <i>333 nm</i>.</p>",
+   "C": "<p>Momentum in media requires care and is not the invariant boundary quantity asserted here; different canonical and kinetic conventions exist.</p>"
+  }
+ },
+ "MCQ-04": {
+  "answer": "B",
+  "page": 5,
+  "why": "<p><i>f=c/λ<sub>0</sub>=(3.00×10<sup>8</sup>)/(600×10<sup>−9</sup>)=5.00×10<sup>14</sup> Hz</i>.</p><p><b>Diagnostic note.</b> Converting <i>600 nm</i> to <i>6.00×10<sup>−7</sup> m</i> before dividing prevents the exponent error.</p>",
+  "other": {
+   "A": "<p>Multiplying the small wavelength number by <i>c</i> does not give frequency and produces a grossly wrong scale.</p>",
+   "C": "<p>This resembles a speed, not the optical frequency; its unit and magnitude do not follow from the division.</p>",
+   "D": "<p>This comes from mishandling the nanometre exponent. A visible-light frequency is of order <i>10<sup>14</sup> Hz</i>, not <i>10<sup>17</sup> Hz</i>.</p>"
+  }
+ },
+ "MCQ-05": {
+  "answer": "A",
+  "page": 5,
+  "why": "<p>Maxwell's equations are approximately linear in ordinary optical media, so fields superpose. Direct light-light scattering is negligible at everyday intensities.</p><p><b>Diagnostic note.</b> Noninteraction of crossing rays is a useful ordinary approximation, not proof of classical corpuscles and not an absolute law at every intensity.</p>",
+  "other": {
+   "B": "<p>Beams propagate simultaneously; no stop-and-wait mechanism is required.</p>",
+   "C": "<p>Light carries energy and momentum, as radiation pressure and photodetection demonstrate.</p>",
+   "D": "<p>Crossing does not automatically change either beam's frequency. Nonlinear frequency conversion requires an appropriate material and strong fields.</p>"
+  }
+ },
+ "MCQ-06": {
+  "answer": "B",
+  "page": 5,
+  "why": "<p>Surface and normal are perpendicular, so <i>θ<sub>i</sub>=90°-25°=65°</i>.</p><p><b>Diagnostic note.</b> Draw the normal first. Many Snell-law errors are really complementary-angle errors.</p>",
+  "other": {
+   "A": "<p>This uses the angle to the surface without converting to the standard normal-referenced angle.</p>",
+   "C": "<p>Ninety degrees would describe a ray traveling along the surface, not one at <i>25°</i> to it.</p>",
+   "D": "<p>Standard incidence angles for a ray approaching a plane surface are conventionally between <i>0°</i> and <i>90°</i>.</p>"
+  }
+ },
+ "MCQ-07": {
+  "answer": "C",
+  "page": 6,
+  "why": "<p>Specular reflection has equal normal-referenced incident and reflected angles in the same plane.</p><p><b>Diagnostic note.</b> The direction law does not specify reflected intensity; Fresnel physics supplies that separate information.</p>",
+  "other": {
+   "A": "<p>Refraction involves indices, and even there the exact law uses sines rather than raw angles.</p>",
+   "B": "<p>Incidence and reflection angles can take many equal values; they need not sum to <i>90°</i>.</p>",
+   "D": "<p>Equal angles imply equal sines, not reciprocal sines.</p>"
+  }
+ },
+ "MCQ-08": {
+  "answer": "C",
+  "page": 6,
+  "why": "<p>Snell's law requires <i>sinθ<sub>2</sub>=(n<sub>1</sub>/n<sub>2</sub>)sinθ<sub>1</sub></i>; when <i>n<sub>2</sub>&gt;n<sub>1</sub></i>, the transmitted angle is smaller.</p><p><b>Diagnostic note.</b> \"Slower means closer to the normal\" is a useful check for a single boundary between ordinary media.</p>",
+  "other": {
+   "A": "<p>Oblique incidence into a different index changes direction, and the medium wavelength also changes.</p>",
+   "B": "<p>Higher index corresponds to lower phase speed, and the bend is toward, not away from, the normal.</p>",
+   "D": "<p>Some power may reflect, but a transmitted ray normally exists from lower to higher index.</p>"
+  }
+ },
+ "MCQ-09": {
+  "answer": "D",
+  "page": 6,
+  "why": "<p>Continuity of tangential phase, or stationary optical time, yields <i>n<sub>1</sub>sinθ<sub>1</sub>=n<sub>2</sub>sinθ<sub>2</sub></i>.</p><p><b>Diagnostic note.</b> Substitute equal indices: the correct law returns equal angles, a quick limiting-case check.</p>",
+  "other": {
+   "A": "<p>Standard normal-referenced angles enter as sines, not cosines. Cosines would appear if angles were consistently measured from the surface.</p>",
+   "B": "<p>Angle ratios approximate sine ratios only at small angles and are not exact generally.</p>",
+   "C": "<p>This swaps the angles relative to the indices and predicts bending in the wrong direction.</p>"
+  }
+ },
+ "MCQ-10": {
+  "answer": "B",
+  "page": 6,
+  "why": "<p><i>sinθ<sub>2</sub>=(1/1.333)sin30.0°=0.3751</i>, so <i>θ<sub>2</sub>=22.0°</i>.</p><p><b>Diagnostic note.</b> The answer must be below <i>30°</i> because the ray enters the higher-index water.</p>",
+  "other": {
+   "A": "<p><i>41.8°</i> is the water-to-air critical angle, unrelated to this lower-to-higher-index calculation.</p>",
+   "C": "<p>Equal angles would require equal indices or normal incidence.</p>",
+   "D": "<p>This roughly applies the index factor directly to an angle and overstates the bending; Snell's law acts on sines.</p>"
+  }
+ },
+ "MCQ-11": {
+  "answer": "A",
+  "page": 7,
+  "why": "<p><i>v=c/n=(3.00×10<sup>8</sup>)/1.60=1.875×10<sup>8</sup> m s<sup>−1</sup></i>, rounded to <i>1.88×10<sup>8</sup></i>.</p><p><b>Diagnostic note.</b> Index is dimensionless, so dividing <i>c</i> leaves velocity units.</p>",
+  "other": {
+   "B": "<p>This is the vacuum speed; the phase speed in an index-greater-than-one medium is smaller.</p>",
+   "C": "<p>Multiplying by <i>n</i> instead of dividing produces a super-vacuum value contrary to the stated definition.</p>",
+   "D": "<p>This is the reciprocal of a speed-like number and has neither the correct magnitude nor construction.</p>"
+  }
+ },
+ "MCQ-12": {
+  "answer": "D",
+  "page": 7,
+  "why": "<p>Symmetry keeps the ray on the normal, but <i>v=c/n</i> and <i>λ=λ<sub>0</sub>/n</i> decrease.</p><p><b>Diagnostic note.</b> Direction is only one property of propagation; never equate \"no bend\" with \"no optical effect.\"</p>",
+  "other": {
+   "A": "<p>Absence of angular bending does not imply absence of delay, wavelength change, partial reflection, or phase shift.</p>",
+   "B": "<p>Frequency stays fixed, while wavelength becomes smaller rather than doubling in ordinary glass.</p>",
+   "C": "<p>Total internal reflection requires travel from higher to lower index at sufficiently oblique incidence.</p>"
+  }
+ },
+ "MCQ-13": {
+  "answer": "A",
+  "page": 7,
+  "why": "<p><i>θ<sub>c</sub>=sin<sup>−1</sup>(n<sub>2</sub>/n<sub>1</sub>)=sin<sup>−1</sup>(1/1.50)=41.8°</i>.</p><p><b>Diagnostic note.</b> A critical angle exists only for incidence from the higher-index side.</p>",
+  "other": {
+   "B": "<p>This is the complementary angle, produced by confusing surface and normal conventions.</p>",
+   "C": "<p>Its sine, <i>0.866</i>, is larger than the required ratio <i>0.667</i>.</p>",
+   "D": "<p>Grazing incidence is above the critical angle, not the onset condition for these indices.</p>"
+  }
+ },
+ "MCQ-14": {
+  "answer": "A",
+  "page": 7,
+  "why": "<p>Each small geometrical length contributes its local index times length; integrating gives <i>L=∫ n ds</i>.</p><p><b>Diagnostic note.</b> Because <i>n</i> is dimensionless, optical path has units of length and <i>t=L/c</i>.</p>",
+  "other": {
+   "B": "<p>Dividing by <i>n<sup>2</sup></i> would assign less optical path to a slower medium, opposite the accumulated phase.</p>",
+   "C": "<p>Since <i>ds=(c/n)dt</i>, the expression would introduce an extra index factor and is not the definition.</p>",
+   "D": "<p>Frequency alone does not turn length into optical path; the medium index is essential.</p>"
+  }
+ },
+ "MCQ-15": {
+  "answer": "B",
+  "page": 8,
+  "why": "<p><i>L=(1.00)(2.00)+(1.50)(1.00)=3.50 m</i>.</p><p><b>Diagnostic note.</b> Piecewise uniform optical paths are simple sums <i>Σ<sub>i</sub> n<sub>i</sub>L<sub>i</sub></i>.</p>",
+  "other": {
+   "A": "<p>This subtracts or averages contributions rather than adding index-weighted lengths.</p>",
+   "C": "<p>This is only the total geometrical distance and ignores the glass delay.</p>",
+   "D": "<p>It effectively applies the glass index to all <i>3.00 m</i>, including the air segment.</p>"
+  }
+ },
+ "MCQ-16": {
+  "answer": "B",
+  "page": 8,
+  "why": "<p>Mirror symmetry gives <i>XB=XB'</i>, converting every allowed broken reflected length into <i>AX+XB'</i>.</p><p><b>Diagnostic note.</b> Once unfolded, the minimum broken path becomes an ordinary straight line to the image point.</p>",
+  "other": {
+   "A": "<p>An ideal stationary mirror changes direction, not the propagation speed in the surrounding medium.</p>",
+   "C": "<p>The selected contact point generally has a nonzero incidence angle.</p>",
+   "D": "<p>The image is a geometric construction; no actual emitter or converging light is located behind a plane mirror.</p>"
+  }
+ },
+ "MCQ-17": {
+  "answer": "C",
+  "page": 8,
+  "why": "<p>The physical rays remain in front of the mirror and diverge. Their backward extensions locate the apparent source behind it.</p><p><b>Diagnostic note.</b> A virtual image can be viewed by an eye but cannot be caught on a screen placed at the apparent location without additional optics.</p>",
+  "other": {
+   "A": "<p>Plane-mirror images are visible throughout the ordinary reflected spectrum, not only in ultraviolet.</p>",
+   "B": "<p>Reflection preserves enough directional and phase information to form coherent images; phase is not universally erased.</p>",
+   "D": "<p>Actual convergence behind the mirror would define a real optical focus, which a simple plane-mirror object arrangement does not produce.</p>"
+  }
+ },
+ "MCQ-18": {
+  "answer": "A",
+  "page": 8,
+  "why": "<p>Differentiating the two segment times yields equality of <i>sinθ/v</i> at the stationary crossing.</p><p><b>Diagnostic note.</b> Substituting <i>v=c/n</i> into the correct relation immediately gives Snell's law.</p>",
+  "other": {
+   "B": "<p>This puts velocities in the numerator. It would predict the opposite index dependence.</p>",
+   "C": "<p>Replacing sine by angle is only a small-angle approximation, not the exact variational result.</p>",
+   "D": "<p>The varied horizontal crossing distance projects with sines of normal-referenced angles, not this cosine-velocity product.</p>"
+  }
+ },
+ "MCQ-19": {
+  "answer": "A",
+  "page": 9,
+  "why": "<p>Total time weights each segment by inverse speed. Extra distance in a fast region can compensate for reduced distance in a slow region.</p><p><b>Diagnostic note.</b> The lifeguard analogy captures the mathematics: run farther if doing so substantially reduces slower swimming distance.</p>",
+  "other": {
+   "B": "<p>Geometrical and optical distances are measurable; the issue is which quantity controls travel time.</p>",
+   "C": "<p>Fermat's rule is stationary time and often a local minimum, never a blanket longest-route rule.</p>",
+   "D": "<p>Boundary frequency remains fixed in the standard setup, so frequency change is not the reason.</p>"
+  }
+ },
+ "MCQ-20": {
+  "answer": "C",
+  "page": 9,
+  "why": "<p>The first-order variation vanishes, leaving time changes that begin at second or higher order for nearby allowed paths.</p><p><b>Diagnostic note.</b> The better name is the principle of stationary optical time or stationary optical path.</p>",
+  "other": {
+   "A": "<p>Light travel time is finite and positive; stationarity concerns variation, not the total becoming zero.</p>",
+   "B": "<p>Paths must obey the problem's constraints, and a physical ray need not be the unique global minimum.</p>",
+   "D": "<p>Stationary paths can be minima, maxima, or saddles depending on the system and variation family.</p>"
+  }
+ },
+ "MCQ-21": {
+  "answer": "D",
+  "page": 9,
+  "why": "<p><i>a(2Δ q)<sup>2</sup>=4a(Δ q)<sup>2</sup></i>, so the increase quadruples.</p><p><b>Diagnostic note.</b> Quadratic sensitivity is the simplest signature that the linear variation has vanished.</p>",
+  "other": {
+   "A": "<p>A nonzero quadratic coefficient means time changes with displacement magnitude.</p>",
+   "B": "<p>Doubling would be the behavior of a first-order linear term, which vanishes at stationarity.</p>",
+   "C": "<p>With <i>a&gt;0</i>, every nonzero squared displacement raises the time.</p>"
+  }
+ },
+ "MCQ-22": {
+  "answer": "D",
+  "page": 9,
+  "why": "<p>Time modulation, motion, or magneto-optic bias can distinguish forward and backward propagation, invalidating naive reversal.</p><p><b>Diagnostic note.</b> Reciprocity is powerful because its assumptions are common, but it is not a logical truth independent of material response.</p>",
+  "other": {
+   "A": "<p>An ordinary stationary plate is a standard reciprocal device under the stated approximation.</p>",
+   "B": "<p>Reciprocity is built into the description of a reciprocal isotropic medium.</p>",
+   "C": "<p>Air under ordinary stationary conditions supports reversal of a ray path.</p>"
+  }
+ },
+ "MCQ-23": {
+  "answer": "B",
+  "page": 10,
+  "why": "<p>The outgoing angle equals the incident angle in the same surrounding medium, while the finite internal segment produces lateral shift.</p><p><b>Diagnostic note.</b> \"Parallel out\" describes direction, not position or phase.</p>",
+  "other": {
+   "A": "<p>Parallel interfaces make the second deflection undo the first angular deviation, not rotate it by <i>90°</i>.</p>",
+   "C": "<p>Return along the incident path would require reflection or a special retroreflector.</p>",
+   "D": "<p>Even at normal incidence, the plate adds delay; at oblique incidence it also displaces the ray.</p>"
+  }
+ },
+ "MCQ-24": {
+  "answer": "B",
+  "page": 10,
+  "why": "<p><i>r=sin<sup>−1</sup>[(1/1.50)sin45.0°]=sin<sup>−1</sup>(0.4714)=28.1°</i>.</p><p><b>Diagnostic note.</b> The computed angle is smaller than incidence, satisfying the bend-direction check.</p>",
+  "other": {
+   "A": "<p>This is too close to dividing the angle by the index, which is not Snell's exact rule.</p>",
+   "C": "<p>Equal angles would require equal indices.</p>",
+   "D": "<p>This bends away from the normal even though the ray enters slower, higher-index glass.</p>"
+  }
+ },
+ "MCQ-25": {
+  "answer": "D",
+  "page": 10,
+  "why": "<p>Approximating the gradient as many layers shows successive bends toward the side with slower phase speed and higher index.</p><p><b>Diagnostic note.</b> This local rule helps predict atmospheric and gradient-index paths without invoking a reflecting surface.</p>",
+  "other": {
+   "A": "<p>In an ordinary graded isotropic medium, rays curve toward greater index, not smaller index.</p>",
+   "B": "<p>The size and direction of curvature are controlled by the spatial index gradient.</p>",
+   "C": "<p>A stationary medium can bend a monochromatic ray while its frequency remains fixed.</p>"
+  }
+ },
+ "MCQ-26": {
+  "answer": "D",
+  "page": 10,
+  "why": "<p>Index generally rises toward denser lower atmosphere, curving the ray. Backward tangent extrapolation places the source higher than its geometric location.</p><p><b>Diagnostic note.</b> The often-quoted half-degree horizon correction is approximate and varies with atmospheric profile and wavelength.</p>",
+  "other": {
+   "A": "<p>Vision results from light entering the eye; an emitted eye ray is not part of the physical explanation.</p>",
+   "B": "<p>Rotation affects observation geometry over time but does not create the principal refractive displacement through a huge speed change.</p>",
+   "C": "<p>Horizon refraction occurs over land as well as ocean and does not require a reflecting water surface.</p>"
+  }
+ },
+ "MCQ-27": {
+  "answer": "A",
+  "page": 11,
+  "why": "<p>Hot near-road air has slightly smaller index. Skylight can curve through the gradient and reach the eye from below, mimicking a reflected sky image.</p><p><b>Diagnostic note.</b> The observer assumes straight rays and extrapolates the curved arriving ray backward to an apparent source near the road.</p>",
+  "other": {
+   "B": "<p>No temporary pool is required; the appearance can occur on completely dry pavement.</p>",
+   "C": "<p>Asphalt reflection may add glare, but the displaced sky image characteristic of an inferior mirage is a graded-refraction effect.</p>",
+   "D": "<p>The phenomenon uses ordinary visible skylight, not x-ray conversion.</p>"
+  }
+ },
+ "MCQ-28": {
+  "answer": "C",
+  "page": 11,
+  "why": "<p>Applying Snell's law across many horizontal layers preserves <i>nsinθ</i> and approaches the continuous graded-index result.</p><p><b>Diagnostic note.</b> State the reference direction: for horizontal layers, <i>θ</i> is measured from the vertical normal.</p>",
+  "other": {
+   "A": "<p>The cosine product is neither generally zero nor the correct invariant with normal-referenced angle.</p>",
+   "B": "<p>Dividing by sine reverses the Snell relation and the arbitrary value one lacks physical basis.</p>",
+   "D": "<p>Replacing sine by angle squared has no general derivation and fails outside an invented approximation.</p>"
+  }
+ },
+ "MCQ-29": {
+  "answer": "D",
+  "page": 11,
+  "why": "<p>Equal optical path gives equal phase, modulo full cycles, so contributions from across the aperture reinforce at the image point.</p><p><b>Diagnostic note.</b> Aberrations can be understood as optical-path differences that vary across the pupil.</p>",
+  "other": {
+   "A": "<p>One surviving ray would deliver little aperture and cannot explain coherent convergence of a broad wavefront.</p>",
+   "B": "<p>A monochromatic point source supplies the same frequency along all paths in a stationary system.</p>",
+   "C": "<p>Nonzero source-to-image separation guarantees nonzero path; focusing depends on equality, not zero length.</p>"
+  }
+ },
+ "MCQ-30": {
+  "answer": "A",
+  "page": 12,
+  "why": "<p>The defining ellipse relation <i>r<sub>1</sub>+r<sub>2</sub>=2a</i> makes all ideal one-reflection focus-to-focus path lengths equal.</p><p><b>Diagnostic note.</b> Equal length plus the local reflection law makes the same surface both variationally and geometrically consistent.</p>",
+  "other": {
+   "B": "<p>Equal distance from a center defines a circle, a special shape without two distinct foci.</p>",
+   "C": "<p>Focal distances are positive for ordinary points on an ellipse, so their product does not vanish.</p>",
+   "D": "<p>An ellipse's curvature varies around the curve; constant curvature would again describe a circle.</p>"
+  }
+ },
+ "MCQ-31": {
+  "answer": "B",
+  "page": 12,
+  "why": "<p>Equal distance to a focus and directrix ensures equal path from an incoming plane wavefront to the focus after reflection.</p><p><b>Diagnostic note.</b> Reciprocity also says a source at the parabolic focus produces an on-axis collimated beam.</p>",
+  "other": {
+   "A": "<p>Constant sum to two foci defines an ellipse, not a parabola.</p>",
+   "C": "<p>Some conic sections can be obtained as projections, but this is not the optical focusing property requested.</p>",
+   "D": "<p>Every smooth point on a parabola has a normal; reflection depends on it.</p>"
+  }
+ },
+ "MCQ-32": {
+  "answer": "C",
+  "page": 12,
+  "why": "<p><i>n<sub>w→ g</sub>=n<sub>g</sub>/n<sub>w</sub>=1.520/1.333=1.140</i>.</p><p><b>Diagnostic note.</b> Keep the direction explicit: \"from <i>i</i> to <i>j</i>\" corresponds to <i>n<sub>j</sub>/n<sub>i</sub></i>.</p>",
+  "other": {
+   "A": "<p>This subtracts the two absolute indices, which is not how relative speeds compose.</p>",
+   "B": "<p>Multiplying the indices does not cancel the shared air reference.</p>",
+   "D": "<p>This is the reciprocal, describing glass-to-water rather than water-to-glass relative index.</p>"
+  }
+ },
+ "MCQ-33": {
+  "answer": "D",
+  "page": 12,
+  "why": "<p>With <i>n<sub>water</sub>&gt;n<sub>air</sub></i> and <i>v=c/n</i>, water speed must be lower by the corresponding ratio.</p><p><b>Diagnostic note.</b> This was important because a principle inferred from angle data made a separately testable speed prediction.</p>",
+  "other": {
+   "A": "<p>Bending toward the normal identifies the destination as the higher-index, slower-phase-speed medium in the Fermat model.</p>",
+   "B": "<p>Identical speed would make all absolute indices equal and remove ordinary refraction between materials.</p>",
+   "C": "<p>Speed can be measured by time-of-flight or interference independently of a refraction-angle table.</p>"
+  }
+ },
+ "MCQ-34": {
+  "answer": "C",
+  "page": 13,
+  "why": "<p><i>ΔL=(1.50-1.00)(6.0 mm)=3.0 mm</i>.</p><p><b>Diagnostic note.</b> When material replaces air, use <i>(n-1)d</i>, not simply <i>nd</i>.</p>",
+  "other": {
+   "A": "<p><i>9.0 mm</i> is the entire optical path inside the glass, not the extra amount beyond the replaced air.</p>",
+   "B": "<p>This is the geometrical thickness; air already contributed <i>6.0 mm</i> before replacement.</p>",
+   "D": "<p>This uses half the correct thickness change or an unjustified extra division.</p>"
+  }
+ },
+ "MCQ-35": {
+  "answer": "B",
+  "page": 13,
+  "why": "<p>Off-axis spreading and fringes are wave-interference signatures absent from an ideal straight-ray prediction.</p><p><b>Diagnostic note.</b> Diffraction becomes prominent when <i>a</i> is not very large compared with <i>λ</i>.</p>",
+  "other": {
+   "A": "<p>A passive stationary slit does not reduce transmitted light to zero frequency.</p>",
+   "C": "<p>Some light passes through any open slit; narrowing usually reduces total transmitted power but does not force total reflection.</p>",
+   "D": "<p>A perfectly sharp image would support geometrical optics, whereas real narrow slits blur and fringe.</p>"
+  }
+ },
+ "MCQ-36": {
+  "answer": "D",
+  "page": 13,
+  "why": "<p>The first minimum satisfies <i>sinθ<sub>1</sub>=λ/a</i>, so reducing <i>a</i> raises <i>θ<sub>1</sub></i>.</p><p><b>Diagnostic note.</b> This inverse relation is a clear example of why the ray approximation cannot be extrapolated to arbitrarily small openings.</p>",
+  "other": {
+   "A": "<p>The relation is inverse: a smaller width gives a larger characteristic angle.</p>",
+   "B": "<p>Slit width directly controls path-phase range and therefore the interference envelope.</p>",
+   "C": "<p>Narrowing changes which phases are admitted; it does not make phase differences cease to exist.</p>"
+  }
+ },
+ "MCQ-37": {
+  "answer": "D",
+  "page": 13,
+  "why": "<p><i>sinθ<sub>1</sub>=(0.600 μ m)/(6.00 μ m)=0.100</i>, so <i>θ<sub>1</sub>=5.74°</i>.</p><p><b>Diagnostic note.</b> The small-angle radian estimate <i>0.100 rad=5.73°</i> confirms the calculation.</p>",
+  "other": {
+   "A": "<p>This would require a slit hundreds of wavelengths wide, not ten wavelengths wide.</p>",
+   "B": "<p>Converting the dimensionless ratio directly to degrees without inverse sine gives an inconsistent value.</p>",
+   "C": "<p>A <i>45°</i> first minimum would require <i>λ/a≈0.707</i>, far above <i>0.100</i>.</p>"
+  }
+ },
+ "MCQ-38": {
+  "answer": "C",
+  "page": 14,
+  "why": "<p>At one detector, portions of a wide aperture may have contributed out-of-phase amplitude. Blocking those portions can reduce cancellation locally.</p><p><b>Diagnostic note.</b> Local intensity can rise even while total transmitted power falls; those are different measurements.</p>",
+  "other": {
+   "A": "<p>Passive aperture changes redistribute and reduce transmitted energy; they do not create energy.</p>",
+   "B": "<p>Path amplitudes and phases depend on geometry, and closing the aperture removes alternatives rather than raising each one.</p>",
+   "D": "<p>A stationary slit does not tune the temporal frequency to its width.</p>"
+  }
+ },
+ "MCQ-39": {
+  "answer": "D",
+  "page": 14,
+  "why": "<p>Phase advances at angular rate <i>ω</i>, so a delay <i>Δ t</i> changes phase by <i>ωΔ t</i>.</p><p><b>Diagnostic note.</b> One period <i>T</i> produces <i>ω T=2π</i>, the essential cycle check.</p>",
+  "other": {
+   "A": "<p>Dividing time by angular frequency has units of time squared, not a dimensionless phase.</p>",
+   "B": "<p>This gives a length, the path traveled in the delay, rather than an angle.</p>",
+   "C": "<p>Angular frequency divided by time has units of inverse time squared and grows wrongly as delay shrinks.</p>"
+  }
+ },
+ "MCQ-40": {
+  "answer": "A",
+  "page": 14,
+  "why": "<p>Equal vectors separated by <i>π</i> point oppositely and sum to zero, giving complete destructive interference in the ideal model.</p><p><b>Diagnostic note.</b> Cancellation of amplitude gives zero probability even though each alternative alone would have a nonzero probability.</p>",
+  "other": {
+   "B": "<p>Doubling occurs for zero phase difference, when the vectors align.</p>",
+   "C": "<p>A quarter-cycle phase separation, not a half-cycle one, produces perpendicular arrows.</p>",
+   "D": "<p>Amplitudes are added before squaring; they cannot be relabeled as independent classical probabilities.</p>"
+  }
+ },
+ "MCQ-41": {
+  "answer": "A",
+  "page": 15,
+  "why": "<p>Stationarity removes the linear time change, so nearby routes retain similar phase and their amplitude vectors align.</p><p><b>Diagnostic note.</b> The stationary region has finite width set by wavelength and geometry, not a mathematically isolated point carrying all light.</p>",
+  "other": {
+   "B": "<p>Source and detector separation makes path length nonzero; zero variation is not zero length.</p>",
+   "C": "<p>Neighboring alternatives contribute too. Their coherent sum creates the ray-like result.</p>",
+   "D": "<p>The comparison is usually at a shared monochromatic frequency; changing frequency would reduce coherence rather than explain it.</p>"
+  }
+ },
+ "MCQ-42": {
+  "answer": "C",
+  "page": 15,
+  "why": "<p>Rapid phase rotation makes neighboring complex arrows point around the circle, leaving a small resultant after addition.</p><p><b>Diagnostic note.</b> \"Small net contribution\" must not be confused with \"each contribution is zero.\"</p>",
+  "other": {
+   "A": "<p>Nonstationary alternatives are not individually forbidden in the amplitude sum.</p>",
+   "B": "<p>They can have ordinary finite lengths; the important feature is phase sensitivity to path variation.</p>",
+   "D": "<p>Cancellation is part of the physical amplitude calculation, not an active deletion by the detector.</p>"
+  }
+ },
+ "MCQ-43": {
+  "answer": "B",
+  "page": 15,
+  "why": "<p><i>P=|1/2+i/2|<sup>2</sup>=(1/2)<sup>2</sup>+(1/2)<sup>2</sup>=1/2</i>.</p><p><b>Diagnostic note.</b> Equivalently, <i>P=½(1+cosφ)</i>, which gives <i>1/2</i> at <i>π/2</i>.</p>",
+  "other": {
+   "A": "<p>Zero occurs when <i>φ=π</i>, not <i>π/2</i>.</p>",
+   "C": "<p>Unity occurs for <i>φ=0</i>, when the two half-amplitudes align.</p>",
+   "D": "<p>The normalization bounds this probability at one; two would violate it.</p>"
+  }
+ },
+ "MCQ-44": {
+  "answer": "B",
+  "page": 15,
+  "why": "<p>Quantum amplitudes set event probabilities, and repeated discrete detections sample the smooth interference distribution.</p><p><b>Diagnostic note.</b> Event discreteness and wave-like probability are complementary parts of one quantum description.</p>",
+  "other": {
+   "A": "<p>A detector event is localized and whole; a field amplitude is not a fraction of a recorded click.</p>",
+   "C": "<p>Single-photon interference can occur with events separated in time; photon collisions are unnecessary.</p>",
+   "D": "<p>Low flux slows accumulation of data but does not remove coherent interference if which-path information remains unavailable.</p>"
+  }
+ },
+ "MCQ-45": {
+  "answer": "C",
+  "page": 16,
+  "why": "<p>Monochromatic phase accumulation uses phase index, while a narrow pulse envelope is commonly tracked using group velocity under suitable conditions.</p><p><b>Diagnostic note.</b> Never infer information speed merely by inserting a phase index into <i>c/n</i> in an arbitrary dispersive region.</p>",
+  "other": {
+   "A": "<p>Dispersion means index changes with frequency, and different questions may call for different velocity concepts.</p>",
+   "B": "<p>Phase and group velocities agree only in a nondispersive limit; generally <i>v<sub>g</sub>=dω/dk</i> differs from <i>v<sub>p</sub>=ω/k</i>.</p>",
+   "D": "<p>Strong absorption makes a real scalar travel-time extremum less complete, not more exact.</p>"
+  }
+ },
+ "MCQ-46": {
+  "answer": "A",
+  "page": 16,
+  "why": "<p>The imaginary index component represents attenuation or gain, so phase, amplitude, and boundary response all matter beyond a real time integral.</p><p><b>Diagnostic note.</b> A useful approximation has a domain. Naming its limitation strengthens rather than invalidates it.</p>",
+  "other": {
+   "B": "<p>Snell's law remains broadly useful in transparent regimes and can be generalized for complex media.</p>",
+   "C": "<p>Complex material response does not imply that the vacuum source frequency becomes imaginary.</p>",
+   "D": "<p>Geometrical length retains metres; complex index changes the modeled optical response, not dimensional geometry.</p>"
+  }
+ },
+ "MCQ-47": {
+  "answer": "A",
+  "page": 16,
+  "why": "<p>The phase gradient is perpendicular to surfaces of constant phase, and an isotropic ray follows that normal direction.</p><p><b>Diagnostic note.</b> Anisotropic media can separate phase-normal and energy-flow directions, which is why the isotropic qualification matters.</p>",
+  "other": {
+   "B": "<p>A tangent lies within a constant-phase surface and therefore does not point along phase advance.</p>",
+   "C": "<p>The ray-wavefront relation is one of the central links between geometrical and wave optics.</p>",
+   "D": "<p>Interface normals matter at boundaries, but wavefront normals can point in any propagation direction within a medium.</p>"
+  }
+ },
+ "MCQ-48": {
+  "answer": "C",
+  "page": 17,
+  "why": "<p>The phrase points toward summing alternatives, but anthropomorphic \"trying\" and \"choosing\" should not be read literally.</p><p><b>Diagnostic note.</b> A metaphor is useful only when its limits are stated, especially when moving from rays to quantum mechanics.</p>",
+  "other": {
+   "A": "<p>Standard amplitude calculations do not require a photon to possess one hidden classical route while surveying others.</p>",
+   "B": "<p>Full amplitudes carry path-dependent propagation, interaction, polarization, and normalization factors; identical arrows are only a qualitative simplification.</p>",
+   "D": "<p>Phase is precisely what makes alternative amplitudes reinforce or cancel.</p>"
+  }
+ },
+ "MCQ-49": {
+  "answer": "B",
+  "page": 17,
+  "why": "<p><i>Δ t=(n-1)d/c=(0.50)(0.0100)/(3.00×10<sup>8</sup>)=1.67×10<sup>−11</sup> s=16.7 ps</i>.</p><p><b>Diagnostic note.</b> The wording \"replaces air\" requires subtraction: use <i>(n-1)d/c</i>.</p>",
+  "other": {
+   "A": "<p>This is smaller by a factor of five and does not follow from the index difference.</p>",
+   "C": "<p><i>33.3 ps</i> is the time for light to cross <i>10.0 mm</i> in vacuum, not the extra glass delay.</p>",
+   "D": "<p>This equals <i>nd/c</i>, the total modeled glass time, rather than glass time minus replaced air time.</p>"
+  }
+ },
+ "MCQ-50": {
+  "answer": "A",
+  "page": 17,
+  "why": "<p>Measured ray rules are unified by stationary optical time; wave phase explains that principle's limit; quantum amplitudes extend the description to discrete outcomes.</p><p><b>Diagnostic note.</b> Deeper does not mean the simpler description becomes useless. Each level remains efficient inside its controlled domain.</p>",
+  "other": {
+   "B": "<p>Eye-emission theory is historically rejected, and the list does not form a coherent hierarchy of optical explanation.</p>",
+   "C": "<p>It moves backward inconsistently and inserts denial of the wave evidence supplied by diffraction.</p>",
+   "D": "<p>The first entry is only vocabulary, while the remaining topics do not develop the chapter's optical theory.</p>"
+  }
+ },
+ "FRQ-01": {
+  "page": 19,
+  "why": "<p><b>Model response</b></p><p>(a) Both are oscillating electromagnetic fields. They differ in frequency and wavelength, not in fundamental kind. Names such as microwave and visible describe convenient ranges whose borders are conventional.</p><p>(b) For the <i>3.0 cm</i> wave,</p><span data-pending=\"1-26A-19-11\"></span><p>For visible light,</p><span data-pending=\"1-26A-19-12\"></span><p>The centimetre wave should spread strongly; the visible beam has an extremely narrow diffraction angle at this opening.</p><p>(c) Ray optics traces a nearly straight central direction and is excellent for the visible beam here. Classical wave optics predicts interference and diffraction and is essential for the centimetre wave. A photon account describes discrete detection events whose distribution follows an amplitude-interference pattern; it matters when detector granularity or low flux is important.</p><p>(d) Map intensity versus angle: a broad lobe or fringes contradict a single straight outgoing ray. Vary opening width: inverse growth of angular spread as the opening narrows is a wave prediction. Either measurement can be repeated for both wavelengths.</p>",
+  "review": "<p><b>Rubric (12 points).</b> (a) 1 point common electromagnetic nature, 1 continuous frequency/wavelength distinction, 1 conventional labels. (b) 1 each correct ratio, 1 correct comparison. (c) 1 accurate feature for each of the three models. (d) 1 each for two measurements and 1 for explaining each result collectively. Total: 12.</p><p><b>Acceptable alternatives.</b> Edge-fringe photography or detector-count histograms can replace the two suggested tests.</p><p><b>Common errors.</b> Calling visible and radio fundamentally different; comparing wavelength without using the common aperture; saying ray optics predicts a wide diffraction lobe.</p>"
+ },
+ "FRQ-02": {
+  "page": 20,
+  "why": "<p><b>Model response</b></p><p>(a)</p><span data-pending=\"1-26A-20-13\"></span><p>(b)</p><span data-pending=\"1-26A-20-14\"></span><span data-pending=\"1-26A-20-15\"></span><p>(c) The field phase must have the same time dependence on both sides of a stationary boundary; otherwise boundary conditions could not remain satisfied at all times. The source therefore fixes <i>f</i>. Spatial phase spacing adjusts because <i>v=fλ</i>.</p><p>(d) Real index is dispersive: <i>n=n(f)</i>, and it can also vary with temperature or polarization. Measure refraction angle or interferometric phase delay for several source wavelengths. A changing fitted <i>n</i> exposes dispersion.</p>",
+  "review": "<p><b>Rubric (12 points).</b> (a) 1 formula, 1 conversion, 1 correct value/unit. (b) 1 correct speed, 1 correct wavelength, 1 units/interpretation. (c) 1 stationary-boundary reasoning, 1 fixed frequency, 1 linked wavelength change. (d) 1 valid limitation, 1 viable measurement, 1 expected observation. Total: 12.</p><p><b>Acceptable alternatives.</b> A time-of-flight or spectrometer-plus-prism measurement is acceptable if linked to frequency-dependent response.</p><p><b>Common errors.</b> Dividing frequency by index; claiming color frequency changes at the surface; reporting <i>300 m</i> after dropping the nanometre prefix.</p>"
+ },
+ "FRQ-03": {
+  "page": 21,
+  "why": "<p><b>Model response</b></p><p>(a) Reflect the detector to <i>B'=(6.0,-1.0) m</i>. The line from <i>(-2.0,3.0)</i> to <i>(6.0,-1.0)</i> reaches <i>y=0</i> after fraction <i>3/4</i> of its vertical change. Hence</p><span data-pending=\"1-26A-21-17\"></span><p>The contact point is <i>(4.0,0) m</i>.</p><p>(b) Before reflection, horizontal and vertical displacements have magnitudes <i>6.0 m</i> and <i>3.0 m</i>, so <i>tanθ<sub>i</sub>=6/3=2</i>. After reflection they are <i>2.0 m</i> and <i>1.0 m</i>, so <i>tanθ<sub>r</sub>=2/1=2</i>. Thus both normal-referenced angles are <i>63.4°</i>.</p><p>(c) Actual reflected rays remain above the mirror and diverge. Their backward extensions meet at the reflected source location <i>(-2.0,-3.0) m</i>. Since no light converges there, the image is virtual.</p><p>(d) A tilted mirror changes its normal and shifts the predicted contact point. Level the mirror with a calibrated inclinometer, repeat measurements in both directions, and include angular uncertainty.</p>",
+  "review": "<p><b>Rubric (12 points).</b> (a) 1 image point, 1 line construction, 1 contact coordinate. (b) 1 incident geometry, 1 reflected geometry, 1 equality with correct angle. (c) 1 ray behavior, 1 backward extension, 1 image coordinate. (d) 1 credible uncertainty, 1 directional effect, 1 mitigation. Total: 12.</p><p><b>Acceptable alternatives.</b> Reflecting the source instead of the detector gives the same point.</p><p><b>Common errors.</b> Reflecting both endpoints; measuring angle from the surface; treating the image point as a physical light source.</p>"
+ },
+ "FRQ-04": {
+  "page": 21,
+  "why": "<p><b>Model response</b></p><p>(a)</p><span data-pending=\"1-26A-21-18\"></span><p>Their mean is about <i>1.52</i>, consistent with acrylic.</p><p>(b) Snell's law predicts a straight line through the origin in sine coordinates, with slope <i>n<sub>acrylic</sub>/n<sub>air</sub></i>. Raw angles are not exactly proportional except at small angles, so an angle-angle graph hides the theoretical linear structure.</p><p>(c) Aim the beam radially into the curved face so it enters along a radius, which is also the local normal. It therefore suffers no directional refraction there. Rotate the block about its center, measure incidence and exit angles at the flat face, and repeat.</p><p>(d) Beam-width uncertainty produces random scatter in locating the ray center. A consistently misdrawn normal biases every angle and therefore the fitted slope. Use repeated centroid readings for the first and a carefully aligned normal or calibrated rotation stage for the second.</p>",
+  "review": "<p><b>Rubric (12 points).</b> (a) 1 for at least two correct ratios, 1 third/consistent calculation, 1 estimate. (b) 1 sine-law connection, 1 linear graph, 1 slope meaning. (c) 1 radial entry, 1 zero entry bend explanation, 1 repeatable procedure. (d) 1 random source/effect, 1 systematic source/effect, 1 mitigation. Total: 12.</p><p><b>Acceptable alternatives.</b> A laser turntable with a rectangular block can work if both surfaces are modeled.</p><p><b>Common errors.</b> Averaging raw angle ratios; measuring from the face; labeling all scatter as systematic.</p>"
+ },
+ "FRQ-05": {
+  "page": 22,
+  "why": "<p><b>Model response</b></p><p>(a)</p><span data-pending=\"1-26A-22-15\"></span><p>(b)</p><span data-pending=\"1-26A-22-16\"></span><p>so <i>θ<sub>air</sub>=60.7°</i>.</p><p>(c) At <i>50.0°</i>, Snell's law would require</p><span data-pending=\"1-26A-22-17\"></span><p>which is impossible for a real propagation angle. Geometrical optics therefore predicts total internal reflection.</p><p>(d) The lower-index side contains an evanescent electromagnetic field that decays away from the boundary. It carries no ordinary far-field transmitted ray at a single isolated lossless interface, but a nearby second medium can couple to it in frustrated total internal reflection.</p>",
+  "review": "<p><b>Rubric (12 points).</b> (a) 1 formula, 1 substitution, 1 answer. (b) 1 Snell setup, 1 sine value, 1 angle/direction. (c) 1 numerical test, 1 recognition of value above one, 1 TIR conclusion. (d) 1 evanescent field, 1 decay/no far-field ray, 1 valid coupling qualification. Total: 12.</p><p><b>Acceptable alternatives.</b> Discussion of Goos-Hänchen shift can earn the final qualification point if accurately stated.</p><p><b>Common errors.</b> Using <i>1.52/1.00</i> inside the critical inverse sine; claiming the field is identically zero outside; applying TIR from air into glass.</p>"
+ },
+ "FRQ-06": {
+  "page": 23,
+  "why": "<p><b>Model response</b></p><p>(a)</p><span data-pending=\"1-26A-23-14\"></span><p>(b)</p><span data-pending=\"1-26A-23-15\"></span><p>(c) The first fraction is <i>sinθ<sub>i</sub></i>, since <i>x</i> is horizontal displacement and the angle is measured from the vertical normal. The second is <i>sinθ<sub>r</sub></i>. Stationarity gives <i>sinθ<sub>i</sub>=sinθ<sub>r</sub></i>, hence <i>θ<sub>i</sub>=θ<sub>r</sub></i> for ordinary acute ray angles.</p><p>(d) The physical question specifies a route that reflects from the mirror. Variations must remain within that allowed family. The direct path <i>AB</i> does not touch the mirror and solves a different boundary-value problem. Fermat's principle does not claim that light is forced to reflect when an unobstructed direct route is also being considered as the same output channel.</p>",
+  "review": "<p><b>Rubric (12 points).</b> (a) 1 each correct segment and 1 sum. (b) 1 each derivative term and 1 zero condition. (c) 1 each geometric sine and 1 angle conclusion. (d) 1 constraint identification, 1 valid comparison family, 1 explanation of why direct path is different. Total: 12.</p><p><b>Acceptable alternatives.</b> The image-point straight-line proof earns full credit if it explicitly connects to stationarity.</p><p><b>Common errors.</b> Differentiating the square roots without chain-rule signs; using cosines with normal angles; treating all imaginable curves as allowed reflected variations.</p>"
+ },
+ "FRQ-07": {
+  "page": 23,
+  "why": "<p><b>Model response</b></p><p>(a)</p><span data-pending=\"1-26A-23-16\"></span><p>(b)</p><span data-pending=\"1-26A-24-12\"></span><p>Recognizing the geometric ratios gives</p><span data-pending=\"1-26A-24-13\"></span><p>(c) Since <i>1/v<sub>i</sub>=n<sub>i</sub>/c</i>, multiply by <i>c</i> to obtain</p><span data-pending=\"1-26A-24-14\"></span><p>(d) If <i>v<sub>1</sub>&gt;v<sub>2</sub></i>, speed is greater in medium 1. The fastest route generally allocates more horizontal travel to that upper fast segment, entering the slower medium closer to the detector's vertical line. This reduces slow-medium distance at the cost of a smaller extra fast-medium distance.</p>",
+  "review": "<p><b>Rubric (12 points).</b> (a) 1 each segment time, 1 sum. (b) 1 derivative, 1 zero condition, 1 geometric identification. (c) 1 index definition, 1 substitution, 1 Snell result. (d) 1 correct segment, 1 crossing-direction statement, 1 time rationale. Total: 12.</p><p><b>Acceptable alternatives.</b> A first-order small-displacement gain/loss proof is equivalent.</p><p><b>Common errors.</b> Multiplying distance by speed; missing the minus sign in the second derivative term; saying the path favors the slower region.</p>"
+ },
+ "FRQ-08": {
+  "page": 24,
+  "why": "<p><b>Model response</b></p><p>Let <i>u=q-2.00 mm</i>.</p><p>(a)</p><span data-pending=\"1-26A-24-15\"></span><p>so it vanishes at <i>u=0</i>. The second derivative there is <i>-0.080 ns mm<sup>−2</sup>&lt;0</i>, making it a local maximum along this coordinate.</p><p>(b) At <i>u=0.50 mm</i>,</p><span data-pending=\"1-26A-25-15\"></span><p>Thus <i>t=11.990125 ns</i>.</p><p>(c) The first derivative is zero, so the route satisfies stationarity, yet nearby times initially decrease on either side. Fermat's precise statement is not restricted to minima.</p><p>(d) A surface like <i>t=t<sub>0</sub>+Ax<sup>2</sup>-By<sup>2</sup></i>, with <i>A,B&gt;0</i>, rises along <i>x</i> and falls along <i>y</i>. At the saddle, both first partial derivatives vanish: <i>∂ t/∂ x=∂ t/∂ y=0</i>.</p>",
+  "review": "<p><b>Rubric (12 points).</b> (a) 1 derivative, 1 zero evaluation, 1 classification. (b) 1 substitution, 1 change, 1 total/unit. (c) 1 stationarity, 1 nonminimum observation, 1 corrected principle. (d) 1 valid surface, 1 saddle description, 1 gradient-zero condition. Total: 12.</p><p><b>Acceptable alternatives.</b> A labeled sketch without an equation earns full part (d) if both curvatures and zero slope are clear.</p><p><b>Common errors.</b> Calling a negative second derivative a minimum; ignoring the quartic term; equating stationary with constant time everywhere.</p>"
+ },
+ "FRQ-09": {
+  "page": 25,
+  "why": "<p><b>Model response</b></p><p>(a)</p><span data-pending=\"1-26A-25-16\"></span><p>(b)</p><span data-pending=\"1-26A-25-17\"></span><p>(c) At entry, <i>1.00sin i=1.50sin r</i>. At the parallel exit surface the internal incidence is again <i>r</i>, so <i>1.50sin r=1.00sin e</i>. Combining gives <i>sin e=sin i</i>, hence <i>e=i</i> for the outgoing range.</p><p>(d) Across the same normal thickness at normal incidence, glass time is <i>nd/c=60.0 ps</i>, air time is <i>d/c=40.0 ps</i>, and the added delay is <i>20.0 ps</i>. For the oblique ray, actual internal length is <i>d/cos r</i>, and the comparison air route between consistent endpoints also differs. The normal calculation is therefore illustrative, not the complete oblique delay.</p>",
+  "review": "<p><b>Rubric (12 points).</b> (a) 1 law, 1 substitution, 1 angle. (b) 1 formula, 1 evaluation, 1 units/check. (c) 1 entry law, 1 exit law, 1 parallel conclusion. (d) 1 each time, 1 difference, 1 oblique qualification collectively. Total: 12.</p><p><b>Acceptable alternatives.</b> A geometrical construction proves parallel emergence if it explicitly uses equal surrounding indices and parallel normals.</p><p><b>Common errors.</b> Using plate thickness as internal path for part (d); claiming zero lateral displacement; treating <i>r=i</i>.</p>"
+ },
+ "FRQ-10": {
+  "page": 26,
+  "why": "<p><b>Model response</b></p><p>(a) In stationary reciprocal media, reversing the curve leaves <i>ds</i> and scalar <i>n(</i><b><i>r</i></b><i>)</i> unchanged, so <i>∫<sub>A</sub><sup>B</sup> n ds=∫<sub>B</sub><sup>A</sup> n ds</i>. A first-order variation about the reversed path therefore also vanishes.</p><p>(b) A plane wave parallel to a parabola's axis reflects to the focus. Reversing every ray means a point source at the focus reflects into a collimated beam parallel to the axis.</p><p>(c) An applied magnetic field in a magneto-optic element can break time-reversal symmetry; an explicitly time-modulated index or moving medium can also distinguish directions. Strong nonlinear gain is another possible complication.</p><p>(d) Place fiber-coupled sources/detectors at <i>A</i> and <i>B</i>. Measure the spatial output centroid, angular direction, and transmitted power in both directions without moving the intervening elements. Within calibrated coupling losses, reversed centroids and angles should coincide with the original route. A symmetric transmission coefficient supports reciprocal behavior.</p>",
+  "review": "<p><b>Rubric (12 points).</b> (a) 1 unchanged path integral, 1 reversed variation, 1 conclusion. (b) 1 original focusing, 1 reversal, 1 collimation. (c) 1 each for two valid cases, 1 explanation of broken assumption. (d) 1 viable setup, 1 controlled reversal, 1 quantitative comparison. Total: 12.</p><p><b>Acceptable alternatives.</b> A mirror-and-camera ray test or scattering-parameter comparison is acceptable.</p><p><b>Common errors.</b> Claiming reciprocity means equal intensity despite asymmetric coupling; listing an ordinary static lens as nonreciprocal; confusing reversibility with retracing after a single reflection.</p>"
+ },
+ "FRQ-11": {
+  "page": 26,
+  "why": "<p><b>Model response</b></p><p>(a) Replace the continuous atmosphere by thin horizontal layers. Index increases downward, so at each transition toward the larger index the ray bends slightly toward the vertical normal. In the continuous limit, the sunlight path curves downward.</p><p>(b) The eye receives the final ray and ordinarily interprets it as straight. Backward extension along its local tangent places the Sun above the true curved path and therefore above its geometric unrefracted position. The Sun can appear at the horizon after its geometric disk has begun moving below it.</p><p>(c)</p><span data-pending=\"1-26A-26-16\"></span><p>With <i>L=100 km=1.00×10<sup>5</sup> m</i>,</p><span data-pending=\"1-26A-26-17\"></span><p>This <i>873 m</i> is a straight-baseline scale estimate, not a full atmospheric ray trace.</p><p>(d) Temperature, pressure, humidity, and inversion structure change the density profile. Index is also wavelength dependent, and Earth curvature plus observer elevation affect the geometry.</p>",
+  "review": "<p><b>Rubric (12 points).</b> (a) 1 layered model, 1 bend direction, 1 continuous curvature. (b) 1 arriving ray, 1 backward extrapolation, 1 apparent-position conclusion. (c) 1 radian conversion, 1 setup, 1 result/qualification. (d) 1 each for two valid causes, 1 explanation of variability. Total: 12.</p><p><b>Acceptable alternatives.</b> A drawing with successively rotated normals can replace prose in part (a).</p><p><b>Common errors.</b> Bending toward lower index; treating <i>0.50°</i> as <i>0.50</i> radians; presenting <i>873 m</i> as an exact solar displacement.</p>"
+ },
+ "FRQ-12": {
+  "page": 27,
+  "why": "<p><b>Model response</b></p><p>(a) Downward skylight enters layers of progressively lower index near the hot surface. It bends away from each vertical normal, becoming more nearly horizontal. In a smooth gradient it can reach a turning region and curve upward to the driver.</p><p>(b) Snell's law requires</p><span data-pending=\"1-26A-27-15\"></span><p>A propagating ray exists, at</p><span data-pending=\"1-26A-27-16\"></span><p>slightly farther from the normal. Repeated tiny deflections can accumulate.</p><p>(c) The eye assumes the final arriving segment continued in a straight line. Backward extension places a virtual image below the horizon near the road. Because the contributing light is blue sky, the patch resembles sky reflected by water.</p><p>(d) Prepare a transparent tank with a stable sugar-concentration gradient, add a tiny amount of scatterer, and send a low-power laser horizontally through it with beam safety controls. Photograph the path and measure vertical deflection or local curvature versus distance. Sugar solution avoids a dangerously hot roadway analogue.</p>",
+  "review": "<p><b>Rubric (12 points).</b> (a) 1 index ordering, 1 layer bending, 1 upward turn. (b) 1 setup, 1 numerical sine/feasibility, 1 angle. (c) 1 straight extrapolation, 1 virtual location, 1 sky-color link. (d) 1 safe gradient, 1 optical procedure, 1 measurable variable. Total: 12.</p><p><b>Acceptable alternatives.</b> A temperature-gradient tank is acceptable only with a credible safety and convection-control plan.</p><p><b>Common errors.</b> Calling the road itself a perfect mirror; expecting a large bend at one tiny index step; failing to measure angles from the normal.</p>"
+ },
+ "FRQ-13": {
+  "page": 28,
+  "why": "<p><b>Model response</b></p><p>(a) Replacing air by glass adds <i>(n-1)d</i>. Thus</p><span data-pending=\"1-26A-28-15\"></span><p>(b) Matching optical path makes the propagation phase from object to image nearly equal across the aperture. Neighboring amplitudes therefore reinforce at the image rather than cancel. In ray language, the routes share stationary optical time.</p><p>(c) Monochromatic phase is <i>2πL/λ<sub>0</sub></i>. If paths differ by <i>mλ<sub>0</sub></i>, where <i>m</i> is an integer, their phase difference is <i>2π m</i> and they still arrive in phase. Broadband or pulsed focusing imposes stricter group-delay constraints.</p><p>(d) Spherical surfaces generally leave spherical aberration at large aperture. Dispersion makes index and focal length wavelength dependent, producing chromatic aberration. Surface errors, finite thickness, coma, and diffraction are other limitations.</p>",
+  "review": "<p><b>Rubric (12 points).</b> (a) 1 replacement equation, 1 algebra, 1 result/unit. (b) 1 optical-path matching, 1 phase reinforcement, 1 focus link. (c) 1 phase formula, 1 integer-cycle reasoning, 1 broadband qualification. (d) 1 each for two valid limitations, 1 explanation. Total: 12.</p><p><b>Acceptable alternatives.</b> Discussion of equal time rather than equal phase earns full part (b) in the nondispersive model.</p><p><b>Common errors.</b> Using <i>nd=1.50 mm</i> instead of <i>(n-1)d</i>; claiming every ray must have identical geometric length; treating one index as color independent.</p>"
+ },
+ "FRQ-14": {
+  "page": 28,
+  "why": "<p><b>Model response</b></p><p>(a) Every focus-to-point-to-focus path on the ellipse has length</p><span data-pending=\"1-26A-28-16\"></span><p>The time is</p><span data-pending=\"1-26A-28-17\"></span><p>(b) Because the sum is constant, all reflected routes from one focus to the other have equal geometrical and optical length in one uniform medium. The ellipse's local normals also satisfy equal-angle reflection, so the rays converge coherently at the second focus.</p><p>(c) Points on a parabola are equally distant from its focus and directrix. Choose an incoming plane wavefront parallel to the directrix. The distance from that reference wavefront to any mirror point plus the mirror-point-to-focus distance is constant, so reflected paths reach the focus with equal phase.</p><p>(d) Reversal sends light from the focus into a plane, collimated wave. A finite aperture causes diffraction, and surface errors or an off-axis source cause aberrations and imperfect collimation.</p>",
+  "review": "<p><b>Rubric (12 points).</b> (a) 1 constant-sum formula, 1 length, 1 time. (b) 1 equality, 1 uniform-medium link, 1 focusing conclusion. (c) 1 focus-directrix property, 1 reference plane, 1 equal-path conclusion. (d) 1 reciprocal direction, 1 collimation, 1 valid limitation. Total: 12.</p><p><b>Acceptable alternatives.</b> A diagrammatic equal-time construction can replace the verbal parabola proof.</p><p><b>Common errors.</b> Using <i>a</i> instead of <i>2a</i>; applying the ellipse's two-focus sum to a parabola; claiming a finite mirror makes a mathematically perfect plane wave.</p>"
+ },
+ "FRQ-15": {
+  "page": 29,
+  "why": "<p><b>Model response</b></p><p>(a)</p><span data-pending=\"1-26A-29-12\"></span><p>(b)</p><span data-pending=\"1-26A-29-13\"></span><p>and</p><span data-pending=\"1-26A-29-14\"></span><p>agreeing with the direct ratio, subject to rounding.</p><p>(c)</p><span data-pending=\"1-26A-29-15\"></span><span data-pending=\"1-26A-29-16\"></span><p>(d) Refraction angles were the observations used to infer the stationary-time account. Measuring propagation speed by an independent time-of-flight or interferometric method tests a different observable. Agreement with <i>v=c/n</i> therefore risks less circularity and supports the mechanism connecting all pairwise indices to one speed per medium.</p>",
+  "review": "<p><b>Rubric (12 points).</b> (a) 1 each ratio, 1 direction notation. (b) 1 intermediate ratio, 1 product, 1 agreement. (c) 1 each speed, 1 units/ordering. (d) 1 independent observable, 1 predicted relation, 1 explanation of stronger test. Total: 12.</p><p><b>Acceptable alternatives.</b> Speeds may be reported to three or four significant figures.</p><p><b>Common errors.</b> Reversing relative-index direction; adding indices; multiplying <i>c</i> by index.</p>"
+ },
+ "FRQ-16": {
+  "page": 30,
+  "why": "<p><b>Model response</b></p><p>(a)</p><span data-pending=\"1-26A-30-16\"></span><p>(b) The central maximum spans from <i>-θ<sub>1</sub></i> to <i>+θ<sub>1</sub></i>:</p><span data-pending=\"1-26A-30-17\"></span><p>(c) Halving <i>a</i> doubles <i>λ/a</i> and approximately doubles the width to <i>0.260 m</i>. A narrower aperture admits a smaller spatial region, producing a broader angular spectrum and less ray-like propagation.</p><p>(d) Keep <i>L</i> and <i>λ</i> fixed, measure <i>w</i> for several widths, and plot <i>w</i> vertically against <i>1/a</i> horizontally. The small-angle model predicts a line through the origin with slope</p><span data-pending=\"1-26A-30-18\"></span><p>Include width and screen-position uncertainties in the fit.</p>",
+  "review": "<p><b>Rubric (12 points).</b> (a) 1 ratio, 1 inverse sine, 1 angle. (b) 1 two-sided geometry, 1 calculation, 1 units. (c) 1 doubled prediction, 1 value, 1 physical explanation. (d) 1 controlled variables/axes, 1 line/intercept, 1 slope. Total: 12.</p><p><b>Acceptable alternatives.</b> Exact tangent evaluation is acceptable and differs negligibly here.</p><p><b>Common errors.</b> Reporting half-width as full width; predicting narrower spread; plotting <i>w</i> against <i>a</i> and demanding a straight line.</p>"
+ },
+ "FRQ-17": {
+  "page": 30,
+  "why": "<p><b>Model response</b></p><p>(a)</p><span data-pending=\"1-26A-31-13\"></span><p>which vanishes at <i>x=0</i>. The first optical-path change is quadratic.</p><p>(b) A <i>π</i> phase change requires <i>ΔL=λ<sub>0</sub>/2</i>. Therefore</p><span data-pending=\"1-26A-31-14\"></span><p>(c) Farther out, small changes in <i>x</i> produce rapidly changing optical phase. Neighboring complex-amplitude arrows then span many directions and largely cancel when summed. They are not individually zero.</p><p>(d) The scale is <i>x ∝ √(λ<sub>0</sub>)</i>. Dividing wavelength by four divides the coherent width by two, to about <i>0.474 mm</i>.</p>",
+  "review": "<p><b>Rubric (12 points).</b> (a) 1 derivative, 1 zero evaluation, 1 quadratic interpretation. (b) 1 phase-path relation, 1 algebra, 1 value/unit. (c) 1 rapid phase, 1 vector addition, 1 cancellation distinction. (d) 1 square-root relation, 1 factor, 1 new value. Total: 12.</p><p><b>Acceptable alternatives.</b> Defining the coherent region with a different order-one phase criterion earns credit if scaling is correct.</p><p><b>Common errors.</b> Setting <i>ΔL=πλ</i>; predicting linear wavelength scaling; saying remote paths do not exist.</p>"
+ },
+ "FRQ-18": {
+  "page": 31,
+  "why": "<p><b>Model response</b></p><p>(a)</p><span data-pending=\"1-26A-31-15\"></span><p>(b) Substitution gives <i>P(0)=1</i>, <i>P(π/2)=1/2</i>, and <i>P(π)=0</i>.</p><p>(c) Adding separate probabilities gives <i>|A<sub>1</sub>|<sup>2</sup>+|A<sub>2</sub>|<sup>2</sup>=1/4+1/4=1/2</i> for every phase. It misses both constructive enhancement and destructive cancellation because it discards the interference cross term.</p><p>(d) Each detection is a localized event, but repeated events sample the probability distribution created by the total amplitude. \"Chooses the quickest path\" is not literal: indistinguishable alternatives contribute amplitudes, and stationary paths emerge because nearby phases reinforce while rapidly varying phases cancel.</p>",
+  "review": "<p><b>Rubric (12 points).</b> (a) 1 total amplitude, 1 modulus expansion, 1 simplified formula. (b) 1 for each value. (c) 1 classical sum, 1 constant result, 1 missing cross term. (d) 1 discrete events, 1 statistical pattern, 1 nonliteral stationary-phase explanation. Total: 12.</p><p><b>Acceptable alternatives.</b> A complex-plane diagram earns full derivation credit if magnitudes are computed correctly.</p><p><b>Common errors.</b> Squaring each amplitude before adding; allowing probability above one in this normalization; claiming one photon must collide with another.</p>"
+ },
+ "FRQ-19": {
+  "page": 32,
+  "why": "<p><b>Model response</b></p><p>(a) Phase velocity is <i>v<sub>p</sub>=ω/k</i> and tracks a constant-phase crest. Group velocity is <i>v<sub>g</sub>=dω/dk</i> and, for a sufficiently narrow weakly distorted packet, tracks its envelope. They need not agree in a dispersive material.</p><p>(b) A broad pulse contains many frequencies, each with a different phase index. One real constant <i>n</i> cannot represent all accumulated phases or the pulse's group delay. Absorption also reshapes the spectrum and amplitude, making a pure travel-time calculation incomplete.</p><p>(c) Writing <i>ñ=n+iκ</i> represents both phase accumulation through the real part and exponential attenuation through the imaginary part, with sign convention specified. Interface coefficients also become complex.</p><p>(d) Elementary Fermat optics is reliable when wavelength is much smaller than relevant structures and index-variation scales, the medium is stationary, transparent or weakly absorbing, isotropic, reciprocal, and sufficiently nondispersive for the bandwidth. It then predicts ray geometry through stationary <i>∫ n ds</i>.</p>",
+  "review": "<p><b>Rubric (12 points).</b> (a) 1 each definition, 1 distinction. (b) 1 bandwidth, 1 dispersion, 1 absorption/reshaping. (c) 1 complex form, 1 real-part role, 1 imaginary-part role. (d) 1 scale condition, 1 material assumptions, 1 reliable prediction. Total: 12.</p><p><b>Acceptable alternatives.</b> Careful discussion of signal velocity earns credit but must not equate it automatically with anomalous group velocity.</p><p><b>Common errors.</b> Using group velocity for monochromatic phase without qualification; saying complex index means complex geometric distance; rejecting all Fermat reasoning because dispersion exists.</p>"
+ },
+ "FRQ-20": {
+  "page": 32,
+  "why": "<p><b>Model response</b></p><p>(a) Measure source and detector coordinates relative to the interface, interface position and orientation, water depth, beam direction or endpoint constraints, wavelength, water temperature, and refractive indices of air and water at that wavelength. Record uncertainties and beam width.</p><p>(b) Define</p><span data-pending=\"1-26A-32-17\"></span><p>Evaluate it on a coarse interval, bracket the lowest or relevant stationary region, and refine with a one-dimensional minimizer or solve <i>dt/dx=0</i>. Verify stationarity by checking symmetric nearby points and showing the first-difference slope is consistent with zero; also compare the resulting angles with Snell's law.</p><p>(c) Plausible causes include an interface not level, coordinate-origin/parallax error, finite beam-width centroid bias, wrong temperature or wavelength index, refraction at an unmodeled tank wall, a vertical concentration or temperature gradient, detector misalignment, or uncertainty larger than reported.</p><p>(d) Combine predicted and measured uncertainties to form a residual such as <i>z=|x<sub>meas</sub>-x<sub>pred</sub>|/σ<sub>combined</sub></i>. A repeatable residual well beyond a predeclared threshold, for example <i>z&gt;3</i>, after calibration and independent replication motivates model revision; one mismatch alone does not overturn a principle. If a vertical index gradient is measured, replace two straight segments with a graded-index ray found from <i>n(y)sinθ(y)=constant</i> or a numerical variational ray trace.</p>",
+  "review": "<p><b>Rubric (12 points).</b> (a) 1 geometry set, 1 optical properties, 1 uncertainty/environment. (b) 1 time function, 1 numerical solution method, 1 independent stationarity check. (c) 1 point for at least two credible causes, 1 point for at least four total causes, and 1 point for spanning both measurement and model causes. (d) 1 quantitative rule, 1 replication/calibration condition, 1 graded-index refinement. Total: 12.</p><p><b>Acceptable alternatives.</b> Bayesian posterior predictive checking or a confidence-interval decision is acceptable if specified before examining the discrepancy.</p><p><b>Common errors.</b> Treating <i>4.0 mm</i> as significant without an uncertainty; fitting the index to the same datum and calling it an independent test; adding ad hoc corrections without measuring a gradient.</p>"
+ }
+});

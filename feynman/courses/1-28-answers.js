@@ -1,0 +1,602 @@
+Feynman.add('1-28', 'answers', {
+ "MCQ-01": {
+  "answer": "C",
+  "page": 3,
+  "why": "<p>The predicted wave speed matched light, identifying light as electromagnetic radiation.</p><p>The synthesis was powerful because one field theory explained phenomena previously treated separately and predicted radio-like propagation before its later experimental development.</p>",
+  "other": {
+   "A": "<p>Maxwell unified electricity, magnetism, and optics, not gravitation.</p>",
+   "B": "<p>Time-varying fields are essential to electromagnetic waves.</p>",
+   "D": "<p>Maxwell's theory replaces instantaneous influence with propagation at finite speed.</p>"
+  }
+ },
+ "MCQ-02": {
+  "answer": "C",
+  "page": 3,
+  "why": "<p>Intensity is proportional to <i>E<sup>2</sup></i>, so <i>E ∝ 1/r</i> gives <i>I ∝ 1/r<sup>2</sup></i>.</p><p>Multiplying <i>I ∝ 1/r<sup>2</sup></i> by sphere area <i>4π r<sup>2</sup></i> leaves constant total power in a lossless region.</p>",
+  "other": {
+   "A": "<p>A constant intensity would make power through larger spheres grow without a source.</p>",
+   "B": "<p>This confuses field-amplitude scaling with energy-flux scaling.</p>",
+   "D": "<p>That would follow by squaring a <i>1/r<sup>2</sup></i> field, characteristic of a static point-charge amplitude rather than radiation.</p>"
+  }
+ },
+ "MCQ-03": {
+  "answer": "D",
+  "page": 3,
+  "why": "<p>The Lorentz force is <i>q(</i><b><i>E</i></b><i>+</i><b><i>v</i></b><i>×</i><b><i>B</i></b><i>)</i>.</p><p>The magnetic term is perpendicular to velocity, so it changes direction rather than doing mechanical work on an isolated point charge instantaneously.</p>",
+  "other": {
+   "A": "<p>Electric and magnetic fields have different units and cannot be added directly.</p>",
+   "B": "<p>Reversing the cross-product order reverses the magnetic force.</p>",
+   "C": "<p>Velocity divided by charge is neither a field nor a force.</p>"
+  }
+ },
+ "MCQ-04": {
+  "answer": "B",
+  "page": 3,
+  "why": "<p>Classical linear fields add vectorially at the same position and time.</p><p>Phase, direction, and polarization determine whether the vector sum reinforces, cancels, or rotates.</p>",
+  "other": {
+   "A": "<p>Magnitudes add only for parallel, same-direction vectors.</p>",
+   "C": "<p>Squaring occurs when intensity or energy is calculated, after field addition; it also produces a cross-term.</p>",
+   "D": "<p>A weak field remains part of the sum.</p>"
+  }
+ },
+ "MCQ-05": {
+  "answer": "B",
+  "page": 4,
+  "why": "<p>It is the source time connected to the observation event by light-speed propagation.</p><p>For a nearly stationary localized source at range <i>r</i>, the approximation is <i>t<sub>r</sub>=t-r/c</i>.</p>",
+  "other": {
+   "A": "<p>Retardation uses a past event, not a future extrapolation.</p>",
+   "C": "<p>Detector latency is an additional instrumental delay, not electromagnetic retarded time.</p>",
+   "D": "<p>Direct and reflected paths both have retarded events; reflection is not the definition.</p>"
+  }
+ },
+ "MCQ-06": {
+  "answer": "D",
+  "page": 4,
+  "why": "<p><i>t<sub>r</sub>=t-R(t<sub>r</sub>)/c</i> is the implicit light-cone condition.</p><p>The simpler fixed-distance form is appropriate only when source displacement is negligible relative to range.</p>",
+  "other": {
+   "A": "<p>It points to a future rather than past source time.</p>",
+   "B": "<p>It omits observation time.</p>",
+   "C": "<p>A moving source's distance must be evaluated at its retarded position, not necessarily at time zero.</p>"
+  }
+ },
+ "MCQ-07": {
+  "answer": "A",
+  "page": 4,
+  "why": "<p>The <i>1/r</i> term decreases most slowly and dominates sufficiently far away.</p><p>The separate powers are terms in one solution, not unrelated fields.</p>",
+  "other": {
+   "B": "<p>A <i>1/r<sup>3</sup></i> quasistatic dipole term dominates only near the source.</p>",
+   "C": "<p>The induction term falls faster than radiation.</p>",
+   "D": "<p>A localized source does not produce a nonzero distance-independent far field.</p>"
+  }
+ },
+ "MCQ-08": {
+  "answer": "B",
+  "page": 4,
+  "why": "<p>Average intensity is proportional to squared field amplitude, so <i>2<sup>2</sup>=4</i>.</p><p>The result assumes the detector remains linear in power and impedance or medium conditions stay fixed.</p>",
+  "other": {
+   "A": "<p>This would be true only if intensity were linear in field.</p>",
+   "C": "<p>No cubic dependence appears.</p>",
+   "D": "<p>Doubling a real field cannot leave a square-law detector unchanged.</p>"
+  }
+ },
+ "MCQ-09": {
+  "answer": "D",
+  "page": 4,
+  "why": "<p>In a vacuum far-zone wave, <i>B=E/c</i>.</p><p>Vectorially, <b><i>B</i></b><i>=(1/c)</i><b><i>n</i></b><i>̂×</i><b><i>E</i></b>, which also specifies orientation.</p>",
+  "other": {
+   "A": "<p>It has the wrong dimensions and greatly overestimates <i>B</i>.</p>",
+   "B": "<p>Magnetic field is linear, not quadratic, in <i>E</i>.</p>",
+   "C": "<p><i>ε<sub>0</sub>E</i> has electric-displacement units.</p>"
+  }
+ },
+ "MCQ-10": {
+  "answer": "D",
+  "page": 5,
+  "why": "<p><b><i>a</i></b><i><sub>⊥</sub> =</i><b><i>a</i></b><i>-(</i><b><i>a</i></b><i>·</i><b><i>n</i></b><i>̂)</i><b><i>n</i></b><i>̂</i>.</p><p>Different observers project the same acceleration differently, producing the angular pattern.</p>",
+  "other": {
+   "A": "<p>Parallel acceleration gives the axial null for that observer.</p>",
+   "B": "<p>Projection is essential because radiation is transverse.</p>",
+   "C": "<p>Any transverse acceleration can contribute; it need not be centripetal.</p>"
+  }
+ },
+ "MCQ-11": {
+  "answer": "A",
+  "page": 5,
+  "why": "<p><i>a<sub>⊥</sub> =asin0=0</i> along the acceleration axis.</p><p>The zero is directional; it does not mean the accelerating charge radiates no power into other directions.</p>",
+  "other": {
+   "B": "<p>Maximum field occurs perpendicular to acceleration.</p>",
+   "C": "<p>Nonzero far fields fall as <i>1/r</i>.</p>",
+   "D": "<p>Electromagnetic radiation electric field is transverse to propagation.</p>"
+  }
+ },
+ "MCQ-12": {
+  "answer": "C",
+  "page": 5,
+  "why": "<p><i>P=q<sup>2</sup>a<sup>2</sup>/(6πε<sub>0</sub>c<sup>3</sup>)</i>.</p><p>The Larmor result applies to a nonrelativistic classical point charge.</p>",
+  "other": {
+   "A": "<p>It has the wrong charge and acceleration powers.</p>",
+   "B": "<p>Power must be nonnegative under acceleration reversal, requiring <i>a<sup>2</sup></i>.</p>",
+   "D": "<p>Total radiated power is independent of the radius of the integration sphere.</p>"
+  }
+ },
+ "MCQ-13": {
+  "answer": "D",
+  "page": 5,
+  "why": "<p><i>mean(cos<sup>2</sup>)=1/2</i>, giving <i>mean(S)=ε<sub>0</sub>cE<sub>0</sub><sup>2</sup>/2</i>.</p><p>Using rms field instead gives <i>mean(S)=ε<sub>0</sub>cE<sub>rms</sub><sup>2</sup></i> without the half.</p>",
+  "other": {
+   "A": "<p>Intensity is quadratic, not linear, in field.</p>",
+   "B": "<p>It is the peak instantaneous flux scale and lacks the sinusoidal average factor.</p>",
+   "C": "<p>It omits <i>ε<sub>0</sub></i> and has incorrect dimensions.</p>"
+  }
+ },
+ "MCQ-14": {
+  "answer": "B",
+  "page": 6,
+  "why": "<p>Phase-related microscopic contributions add as fields and can create a macroscopic amplitude.</p><p>Coherent directional intensity can scale like <i>N<sup>2</sup></i>, subject to geometry, mutual coupling, and source power.</p>",
+  "other": {
+   "A": "<p>Every localized far radiator retains <i>1/r</i> amplitude falloff.</p>",
+   "C": "<p>Antenna electrons still have inertia and respond to applied fields.</p>",
+   "D": "<p>A passive receiver converts incident energy; it does not create it.</p>"
+  }
+ },
+ "MCQ-15": {
+  "answer": "B",
+  "page": 6,
+  "why": "<p><i>kλ=(2π/λ)λ=2π</i>.</p><p>Pulse timing can distinguish integer-cycle propagation delays that a single-frequency phase measurement cannot.</p>",
+  "other": {
+   "A": "<p>A quarter wavelength produces <i>π/2</i>.</p>",
+   "C": "<p>A half wavelength produces <i>π</i>.</p>",
+   "D": "<p>The physical phase accumulation is <i>2π</i>, though a monochromatic phase is equivalent modulo <i>2π</i>.</p>"
+  }
+ },
+ "MCQ-16": {
+  "answer": "A",
+  "page": 6,
+  "why": "<p>Dipole moment is the charge-weighted position sum relative to a consistent origin.</p><p>For a neutral pair, <b><i>p</i></b><i>=q</i><b><i>d</i></b>, directed from negative toward positive charge.</p>",
+  "other": {
+   "B": "<p>Reciprocal distance belongs to potentials, not the dipole definition.</p>",
+   "C": "<p>This resembles momentum, not electric dipole moment.</p>",
+   "D": "<p><b><i>E</i></b><i>×</i><b><i>B</i></b> relates to energy flow direction.</p>"
+  }
+ },
+ "MCQ-17": {
+  "answer": "B",
+  "page": 6,
+  "why": "<p>Transverse projection gives <i>E ∝ sinθ</i>.</p><p>The field is maximal broadside at <i>θ=90°</i> and zero at <i>θ=0,π</i>.</p>",
+  "other": {
+   "A": "<p>It is neither the ideal field nor intensity factor.</p>",
+   "C": "<p>Squaring the field gives the intensity factor.</p>",
+   "D": "<p>It would diverge on the axis rather than produce a null.</p>"
+  }
+ },
+ "MCQ-18": {
+  "answer": "B",
+  "page": 7,
+  "why": "<p>Intensity is proportional to <i>E<sup>2</sup></i>, so the dipole factor is <i>sin<sup>2</sup>θ</i>.</p><p>The full far intensity also contains <i>1/r<sup>2</sup></i>.</p>",
+  "other": {
+   "A": "<p>It changes sign, which a passive average intensity cannot do.</p>",
+   "C": "<p>This is the field-amplitude dependence.</p>",
+   "D": "<p>It combines the wrong angular and radial powers.</p>"
+  }
+ },
+ "MCQ-19": {
+  "answer": "B",
+  "page": 7,
+  "why": "<p>Voltage factor is <i>cos60°=1/2</i>; power factor is its square, <i>1/4</i>.</p><p>This is the polarization mismatch factor for a linear receiving dipole.</p>",
+  "other": {
+   "A": "<p>One half is the voltage or field projection, not power.</p>",
+   "C": "<p>That is <i>sin<sup>2</sup> 60°</i>, appropriate to the perpendicular projection.</p>",
+   "D": "<p>The ideal null occurs at <i>90°</i>.</p>"
+  }
+ },
+ "MCQ-20": {
+  "answer": "A",
+  "page": 7,
+  "why": "<p>Size much less than wavelength keeps retardation and current-phase variation across the source small.</p><p>Being short compared with observer distance alone does not guarantee the short-dipole current model.</p>",
+  "other": {
+   "B": "<p>Observation normally occurs far away, not at zero range.</p>",
+   "C": "<p>Real dipoles involve many charges.</p>",
+   "D": "<p>Charge conservation is required, not removed.</p>"
+  }
+ },
+ "MCQ-21": {
+  "answer": "C",
+  "page": 7,
+  "why": "<p>Intensity and total power square that field dependence, yielding <i>ω<sup>4</sup></i>.</p><p>Real antenna current and impedance may change with frequency, so fixed <i>p<sub>0</sub></i> is an important stated condition.</p>",
+  "other": {
+   "A": "<p>One power is far too weak.</p>",
+   "B": "<p>Field amplitude scales as <i>ω<sup>2</sup></i> at fixed <i>p<sub>0</sub></i>.</p>",
+   "D": "<p>It predicts less radiation at higher frequency under fixed <i>p<sub>0</sub></i>.</p>"
+  }
+ },
+ "MCQ-22": {
+  "answer": "D",
+  "page": 7,
+  "why": "<p>Walls and objects support induced currents that reradiate and add at the detector.</p><p>Nulls are especially vulnerable because even a small reflected field can dominate a nearly zero direct field.</p>",
+  "other": {
+   "A": "<p>Superposition is exactly why reflections matter.</p>",
+   "B": "<p>The ideal source pattern does not reverse near walls.</p>",
+   "C": "<p>A receiver is designed to respond to a field projection.</p>"
+  }
+ },
+ "MCQ-23": {
+  "answer": "A",
+  "page": 8,
+  "why": "<p>Equal-phase fields add to <i>NE<sub>1</sub></i>, so directional intensity can be <i>N<sup>2</sup>I<sub>1</sub></i>.</p><p>The enhancement is not necessarily uniform over angle and does not bypass source-energy accounting.</p>",
+  "other": {
+   "B": "<p>This is the averaged scaling for independent random phases.</p>",
+   "C": "<p>It is an rms field scaling, not intensity.</p>",
+   "D": "<p>Adding emitters does not ideally reduce the coherent intensity in the chosen constructive direction.</p>"
+  }
+ },
+ "MCQ-24": {
+  "answer": "A",
+  "page": 8,
+  "why": "<p>Fields add to <i>2E<sub>0</sub></i>, and intensity is proportional to <i>4E<sub>0</sub><sup>2</sup></i>.</p><p>At other directions, propagation phase can produce different interference.</p>",
+  "other": {
+   "B": "<p>It adds intensities while omitting the coherent cross-term.</p>",
+   "C": "<p>It would imply no contribution from the second source.</p>",
+   "D": "<p>Intensity is quadratic, not cubic, in the doubling factor.</p>"
+  }
+ },
+ "MCQ-25": {
+  "answer": "A",
+  "page": 8,
+  "why": "<p>Equal opposite field vectors sum to zero.</p><p>Perfect cancellation additionally requires equal amplitude, matching polarization, frequency, and phase stability.</p>",
+  "other": {
+   "B": "<p>This would occur only if one source were absent.</p>",
+   "C": "<p>Doubling occurs in phase.</p>",
+   "D": "<p>Phase reversal of parallel fields does not rotate their common axis.</p>"
+  }
+ },
+ "MCQ-26": {
+  "answer": "B",
+  "page": 8,
+  "why": "<p>Source phase difference and propagation phase <i>-kΔ r</i> combine under the stated convention.</p><p>Changing the definition of <i>Δ r</i> can reverse the sign, but maxima and minima remain unchanged when the convention is consistent.</p>",
+  "other": {
+   "A": "<p>It subtracts unlike quantities with units of length and angle.</p>",
+   "C": "<p>It has inverse-length-squared dimensions rather than radians.</p>",
+   "D": "<p>A path delay must be multiplied by angular frequency to become phase.</p>"
+  }
+ },
+ "MCQ-27": {
+  "answer": "A",
+  "page": 9,
+  "why": "<p><i>kΔ r=2π m</i> makes the propagation phase an integer number of cycles.</p><p>An additional source phase shifts both maximum and minimum conditions.</p>",
+  "other": {
+   "B": "<p>Odd half-wavelength differences are destructive for equal in-phase sources.</p>",
+   "C": "<p>A quarter wavelength produces quadrature, not a general maximum.</p>",
+   "D": "<p>Interference positions are defined through wavelength.</p>"
+  }
+ },
+ "MCQ-28": {
+  "answer": "B",
+  "page": 9,
+  "why": "<p>Far-zone geometry gives <i>Δ r≈ dsinθ</i> for angle from the perpendicular bisector.</p><p>The approximation assumes range much larger than source separation.</p>",
+  "other": {
+   "A": "<p>Path geometry does not oscillate at the source frequency.</p>",
+   "C": "<p>It has the wrong dependence and does not vanish broadside.</p>",
+   "D": "<p>It is dimensionless and cannot be a path difference.</p>"
+  }
+ },
+ "MCQ-29": {
+  "answer": "A",
+  "page": 9,
+  "why": "<p>Cable phase accumulates according to the guided wave speed or wavelength in that cable.</p><p>The cable's specified velocity factor must be measured or known at the operating frequency.</p>",
+  "other": {
+   "B": "<p>Dielectric cables normally have propagation speed below vacuum <i>c</i>.</p>",
+   "C": "<p>Signal energy and phase propagate electromagnetically much faster than electron drift.</p>",
+   "D": "<p>Acoustic speed is irrelevant to ordinary cable phase.</p>"
+  }
+ },
+ "MCQ-30": {
+  "answer": "C",
+  "page": 9,
+  "why": "<p>Equal in-phase orthogonal components sum along the fixed vector <i>x̂+ŷ</i>, at <i>45°</i>.</p><p>The resultant peak magnitude is <i>√(2)</i> times either component.</p>",
+  "other": {
+   "A": "<p>Circular polarization requires a quarter-cycle phase difference, not equal phase.</p>",
+   "B": "<p>The phase relation is deterministic.</p>",
+   "D": "<p>Perpendicular vectors do not cancel.</p>"
+  }
+ },
+ "MCQ-31": {
+  "answer": "C",
+  "page": 10,
+  "why": "<p>Equal orthogonal amplitudes in quadrature trace a circle.</p><p>Unequal quadrature amplitudes trace an ellipse, and reversing phase sign reverses handedness.</p>",
+  "other": {
+   "A": "<p>A propagating circularly polarized wave still has a magnetic field.</p>",
+   "B": "<p>The field direction rotates with time.</p>",
+   "D": "<p>The relative phase is fixed rather than random.</p>"
+  }
+ },
+ "MCQ-32": {
+  "answer": "C",
+  "page": 10,
+  "why": "<p><i>I<sub>min</sub>=(√(9)-√(4))<sup>2</sup>=(3-2)<sup>2</sup>=1</i>.</p><p>The residual minimum reflects unequal field amplitudes.</p>",
+  "other": {
+   "A": "<p><i>I<sub>1</sub>+I<sub>2</sub>=13</i> is the random-phase average, not a coherent minimum.</p>",
+   "B": "<p>Directly subtracting intensities ignores field amplitude.</p>",
+   "D": "<p><i>25=(3+2)<sup>2</sup></i> is the maximum.</p>"
+  }
+ },
+ "MCQ-33": {
+  "answer": "C",
+  "page": 10,
+  "why": "<p>Substituting coherent maximum and minimum intensities yields <i>2√(I<sub>1</sub>I<sub>2</sub>)/(I<sub>1</sub>+I<sub>2</sub>)</i>.</p><p>Visibility reaches one for equal coherent amplitudes and approaches zero when one source dominates.</p>",
+  "other": {
+   "A": "<p>It can be negative and ignores the field-amplitude cross-term.</p>",
+   "B": "<p>It has intensity units rather than being dimensionless.</p>",
+   "D": "<p>It has square-root intensity units.</p>"
+  }
+ },
+ "MCQ-34": {
+  "answer": "D",
+  "page": 10,
+  "why": "<p><i>mean(cosδ)→0</i>, removing the average cross-term.</p><p>Instantaneous fields still superpose; only the detector's time-averaged interference term vanishes.</p>",
+  "other": {
+   "A": "<p>Maximum interference requires stable zero phase.</p>",
+   "B": "<p>No fixed negative value survives uniform phase averaging.</p>",
+   "C": "<p>Random phase does not double source intensities.</p>"
+  }
+ },
+ "MCQ-35": {
+  "answer": "A",
+  "page": 10,
+  "why": "<p>Destructive directions coexist with constructive directions, and mutual fields can alter power drawn from the sources.</p><p>Global power requires integration over the full pattern and a specified source-drive condition.</p>",
+  "other": {
+   "B": "<p>Classical local energy conservation remains valid.</p>",
+   "C": "<p>Physical intensity is nonnegative.</p>",
+   "D": "<p>The Poynting vector remains defined from the total fields.</p>"
+  }
+ },
+ "MCQ-36": {
+  "answer": "D",
+  "page": 11,
+  "why": "<p>For identical elements under standard assumptions, element pattern and array factor multiply.</p><p>A formal array maximum can be suppressed if the element pattern has a null there.</p>",
+  "other": {
+   "A": "<p>Spacing alone omits each radiator's own angular response.</p>",
+   "B": "<p>The second source introduces phase-dependent array structure.</p>",
+   "C": "<p>Magnitudes do not capture coherent phase.</p>"
+  }
+ },
+ "MCQ-37": {
+  "answer": "D",
+  "page": 11,
+  "why": "<p>Far field scales as <i>1/r</i> and intensity as <i>1/r<sup>2</sup></i>, giving <i>1/3</i> and <i>1/9</i>.</p><p>The result assumes both points remain in the same far-zone direction and medium.</p>",
+  "other": {
+   "A": "<p>It assigns intensity scaling to field and then an excessive power falloff.</p>",
+   "B": "<p>It treats intensity as linear in field.</p>",
+   "C": "<p>It starts from a static <i>1/r<sup>2</sup></i> amplitude.</p>"
+  }
+ },
+ "MCQ-38": {
+  "answer": "B",
+  "page": 11,
+  "why": "<p><i>10log<sub>10</sub>(1/100)=-20 dB</i>.</p><p>A field amplitude decrease by ten also corresponds to <i>-20 dB</i> under equal impedance.</p>",
+  "other": {
+   "A": "<p>It represents a factor of ten power decrease.</p>",
+   "C": "<p>It would result from mistakenly applying a field-ratio coefficient of <i>20</i> to a power ratio.</p>",
+   "D": "<p>The sign must be negative for a decrease.</p>"
+  }
+ },
+ "MCQ-39": {
+  "answer": "B",
+  "page": 11,
+  "why": "<p>Persistent departure from a <i>1/r</i> amplitude trend suggests near-field terms, multipath, or measurement limitations.</p><p>One should increase range and control reflections before assigning the cause solely to field-zone physics.</p>",
+  "other": {
+   "A": "<p>Transversality is expected in the far zone.</p>",
+   "C": "<p>Shared frequency is required for coherent detection and says little about range regime.</p>",
+   "D": "<p>A cable is common and not alone evidence of near field.</p>"
+  }
+ },
+ "MCQ-40": {
+  "answer": "D",
+  "page": 12,
+  "why": "<p>Induced voltage is proportional to <b><i>u</i></b><i>̂·</i><b><i>E</i></b>.</p><p>Received matched power therefore contains a <i>cos<sup>2</sup>α</i> polarization factor.</p>",
+  "other": {
+   "A": "<p>A linear dipole is polarization selective.</p>",
+   "B": "<p>A cross product gives the perpendicular rather than axial projection.</p>",
+   "C": "<p>The antenna first responds to field along its effective length.</p>"
+  }
+ },
+ "MCQ-41": {
+  "answer": "D",
+  "page": 12,
+  "why": "<p>A known pulse envelope has an identifiable launch and arrival time.</p><p>Multiple frequencies or coded modulation can also resolve integer-cycle phase ambiguity.</p>",
+  "other": {
+   "A": "<p>Steady amplitude contains no unique launch-time marker.</p>",
+   "B": "<p>Source resistance is not a propagation clock.</p>",
+   "C": "<p>A static force does not track a traveling disturbance.</p>"
+  }
+ },
+ "MCQ-42": {
+  "answer": "C",
+  "page": 12,
+  "why": "<p><b><i>E</i></b> <i>perpendicular to</i> <b><i>B</i></b> <i>perpendicular to</i> <b><i>n</i></b><i>̂</i>.</p><p>The Poynting vector <b><i>E</i></b><i>×</i><b><i>B</i></b><i>/μ<sub>0</sub></i> points along propagation.</p>",
+  "other": {
+   "A": "<p>Longitudinal parallel fields are not the ideal far-wave geometry.</p>",
+   "B": "<p>Their orientations are fixed by Maxwell's equations and propagation.</p>",
+   "D": "<p>The relation is characteristic of the radiation zone.</p>"
+  }
+ },
+ "MCQ-43": {
+  "answer": "D",
+  "page": 12,
+  "why": "<p>The vector identity gives <i>n̂(n̂· a)-a=-a<sub>⊥</sub></i>.</p><p>The sign of the physical electric field also includes source charge <i>q</i> and the selected formula convention.</p>",
+  "other": {
+   "A": "<p>The double cross product is transverse.</p>",
+   "B": "<p>Projection removes the parallel part.</p>",
+   "C": "<p>A single cross product would be perpendicular to the acceleration-observer plane.</p>"
+  }
+ },
+ "MCQ-44": {
+  "answer": "C",
+  "page": 13,
+  "why": "<p>A <i>π/2</i> source phase of opposite sign cancels <i>kΔ r=π/2</i>.</p><p>This is the basis of phased-array beam steering and cable-delay cancellation.</p>",
+  "other": {
+   "A": "<p>A compensating source phase can cancel rather than reinforce the quarter-wave propagation phase.</p>",
+   "B": "<p>It would be the uncompensated path phase magnitude.</p>",
+   "D": "<p>Source phase explicitly enters relative phase.</p>"
+  }
+ },
+ "MCQ-45": {
+  "answer": "A",
+  "page": 13,
+  "why": "<p>Separate-source measurements determine whether equal field amplitudes, required for a zero minimum, are present.</p><p>Measurements must use the same detector position, polarization, gain, and source settings as the combined trial.</p>",
+  "other": {
+   "B": "<p>Averaging cannot correct a systematic amplitude mismatch.</p>",
+   "C": "<p>Random rotation changes polarization rather than isolating amplitude.</p>",
+   "D": "<p>It assumes the conclusion without testing.</p>"
+  }
+ },
+ "MCQ-46": {
+  "answer": "C",
+  "page": 13,
+  "why": "<p>Fixed-<i>p<sub>0</sub></i> dipole power scales as <i>ω<sup>4</sup></i>, so <i>2<sup>4</sup>=16</i>.</p><p>Real antennas may not hold dipole moment fixed when frequency changes.</p>",
+  "other": {
+   "A": "<p>It uses linear frequency scaling.</p>",
+   "B": "<p>It corresponds to <i>ω<sup>2</sup></i>.</p>",
+   "D": "<p>Frequency is a strong factor in the ideal expression.</p>"
+  }
+ },
+ "MCQ-47": {
+  "answer": "B",
+  "page": 13,
+  "why": "<p>Maxwell's completed equations predict electromagnetic waves and <i>1/r</i> far-field amplitudes.</p><p>The predicted speed's agreement with light was the key synthesis.</p>",
+  "other": {
+   "A": "<p>The new consistency term enabled dynamic propagation.</p>",
+   "C": "<p>Magnetic fields are an essential part of the wave.</p>",
+   "D": "<p>Vacuum wave speed is source-motion independent.</p>"
+  }
+ },
+ "MCQ-48": {
+  "answer": "C",
+  "page": 14,
+  "why": "<p>Pure line-of-sight motion produces no transverse angular acceleration of the apparent direction in the elementary picture.</p><p>Observers broadside to the same acceleration can receive strong radiation.</p>",
+  "other": {
+   "A": "<p>A charge retains electric fields even along the axis.</p>",
+   "B": "<p>Propagation delay remains finite for finite range.</p>",
+   "D": "<p>Gravity is irrelevant to the projection rule.</p>"
+  }
+ },
+ "MCQ-49": {
+  "answer": "A",
+  "page": 14,
+  "why": "<p>The metre is defined using the exact value <i>299 792 458 m s<sup>−1</sup></i>.</p><p>Material phase and group velocities can differ from vacuum <i>c</i> without changing the SI definition.</p>",
+  "other": {
+   "B": "<p><i>3.00×10<sup>8</sup></i> is a useful rounded approximation, not the exact value.</p>",
+   "C": "<p>The listed number in kilometres per second is too large by a factor of one thousand.</p>",
+   "D": "<p>Vacuum <i>c</i> is frequency independent.</p>"
+  }
+ },
+ "MCQ-50": {
+  "answer": "A",
+  "page": 14,
+  "why": "<p>These controls address field zone, receiver projection, detector/source response, and environmental reflections.</p><p>A defensible experiment also records background, distance, angle zero, cable state, noise floor, and repeatability.</p>",
+  "other": {
+   "B": "<p>A single uncontrolled indoor reading cannot map a reliable pattern.</p>",
+   "C": "<p>Near-field placement and saturation invalidate the intended model.</p>",
+   "D": "<p>Simultaneous uncontrolled changes prevent attribution and calibration.</p>"
+  }
+ },
+ "FRQ-01": {
+  "page": 20,
+  "why": "<p><b>(a)</b> Maxwell combined electric and magnetic laws into mutually consistent field equations. They support self-propagating waves with vacuum speed <i>c=1/√(μ<sub>0</sub>ε<sub>0</sub>)</i>. Its agreement with measured light speed identified light as electromagnetic radiation and united optics with electromagnetism.</p><p><b>(b)</b> A static point-charge electric-field amplitude follows <i>1/r<sup>2</sup></i>. A localized far radiator has <i>E,B ∝ 1/r</i>. Since energy flux is quadratic in field, radiation intensity follows <i>1/r<sup>2</sup></i>. Static amplitude and radiative intensity share a distance exponent but are different quantities.</p><p><b>(c)</b></p><span data-pending=\"1-28A-20-15\"></span><p>The intensity ratio is</p><span data-pending=\"1-28A-20-16\"></span><p><b>(d)</b> Sphere area grows as <i>4π r<sup>2</sup></i>, canceling the <i>1/r<sup>2</sup></i> intensity in <i>P=∫ I dA</i>. Absorption, anisotropic angular comparison, obstacles, near-field terms, changing source power, or multipath can invalidate a simple two-range comparison.</p>",
+  "review": "<ul><li><b>(a), 3 points:</b> synthesis (1), wave prediction (1), light-speed connection (1).</li><li><b>(b), 3 points:</b> static amplitude (1), radiation amplitude (1), radiation intensity (1).</li><li><b>(c), 3 points:</b> field ratio/value (1), squares ratio (1), <i>0.0400</i> (1).</li><li><b>(d), 3 points:</b> spherical area (1), power cancellation (1), two valid limitations (1).</li></ul><p><b>Acceptable alternatives:</b> A Poynting-vector derivation is valid. <b>Common errors:</b> Applying <i>1/r<sup>2</sup></i> to far field amplitude; forgetting to square the field ratio; comparing different radiation directions.</p>"
+ },
+ "FRQ-02": {
+  "page": 21,
+  "why": "<p><b>(a)</b> <b><i>E</i></b> <i>parallel to ŷ</i>, <b><i>B</i></b> <i>parallel to ẑ</i>, and <b><i>E</i></b><i>×</i><b><i>B</i></b> <i>parallel to x̂</i>, so the geometry matches propagation. Also</p><span data-pending=\"1-28A-21-13\"></span><p><b>(b)</b> For an electron <i>q=-e</i>,</p><span data-pending=\"1-28A-21-14\"></span><p>Since <i>x̂×ẑ=-ŷ</i>,</p><span data-pending=\"1-28A-21-15\"></span><span data-pending=\"1-28A-21-16\"></span><p><b>(c)</b></p><span data-pending=\"1-28A-21-17\"></span><p>The magnitude ratio is <i>F<sub>B</sub>/F<sub>E</sub>=v/c=0.0100</i>. Here the magnetic force partially opposes the electric force because the electron travels with the wave.</p><p><b>(d)</b> <b><i>F</i></b><i><sub>B</sub>·</i><b><i>v</i></b><i>=q(</i><b><i>v</i></b><i>×</i><b><i>B</i></b><i>)·</i><b><i>v</i></b><i>=0</i>. The plane-wave relations assume a locally far-zone wave; near-source longitudinal and reactive terms are neglected.</p>",
+  "review": "<ul><li><b>(a), 3 points:</b> mutual directions (1), propagation cross product (1), <i>E/B=c</i> (1).</li><li><b>(b), 3 points:</b> electric vector (1), cross product (1), magnetic vector (1).</li><li><b>(c), 3 points:</b> vector sum (1), value (1), <i>0.0100</i> ratio (1).</li><li><b>(d), 3 points:</b> dot product (1), no magnetic work (1), far-zone approximation (1).</li></ul><p><b>Acceptable alternatives:</b> Sign reasoning using conventional current earns credit if converted back to electron force. <b>Common errors:</b> Using <i>B=500c</i>; reversing <b><i>v</i></b><i>×</i><b><i>B</i></b>; forgetting the electron's negative charge.</p>"
+ },
+ "FRQ-03": {
+  "page": 22,
+  "why": "<p><b>(a)</b></p><span data-pending=\"1-28A-22-14\"></span><p>At observation time <i>t</i>, the approximate source time is <i>t<sub>r</sub>=t-1.668×10<sup>−7</sup> s</i>.</p><p><b>(b)</b> With <b><i>n</i></b><i>̂=x̂</i>,</p><span data-pending=\"1-28A-22-15\"></span><p>in <i>m s<sup>−2</sup></i>.</p><p><b>(c)</b> The double cross product is <i>-</i><b><i>a</i></b><i><sub>⊥</sub></i>. Therefore</p><span data-pending=\"1-28A-22-16\"></span><span data-pending=\"1-28A-22-17\"></span><p><b>(d)</b></p><span data-pending=\"1-28A-22-18\"></span><p>Conditions include nonrelativistic source velocity, far-zone range, effectively localized motion, vacuum propagation, and acceleration evaluated at retarded time.</p>",
+  "review": "<ul><li><b>(a), 3 points:</b> <i>r/c</i> (1), value (1), earlier-time statement (1).</li><li><b>(b), 3 points:</b> projection method (1), parallel vector (1), transverse vector (1).</li><li><b>(c), 3 points:</b> double-cross direction (1), prefactor/substitution (1), field vector (1).</li><li><b>(d), 3 points:</b> cross-product direction (1), magnitude (1), two valid conditions (1).</li></ul><p><b>Acceptable alternatives:</b> Writing the field as <i>-q</i><b><i>a</i></b><i><sub>⊥</sub> /(4πε<sub>0</sub>c<sup>2</sup>r)</i> is equivalent. <b>Common errors:</b> Using full acceleration magnitude; omitting <i>c<sup>2</sup></i>; evaluating a future acceleration.</p>"
+ },
+ "FRQ-04": {
+  "page": 23,
+  "why": "<p><b>(a)</b></p><span data-pending=\"1-28A-23-13\"></span><p><b>(b)</b></p><span data-pending=\"1-28A-23-14\"></span><p>The normally intercepted power is</p><span data-pending=\"1-28A-23-15\"></span><p><b>(c)</b> Tripling range divides field by three and intensity by nine:</p><span data-pending=\"1-28A-23-16\"></span><span data-pending=\"1-28A-23-17\"></span><p><b>(d)</b> A detector adds a positive background or noise-equivalent power. When true signal falls below it, the reading approaches a floor instead of continuing downward, so a log-log slope becomes too shallow. Background subtraction and censored-data treatment require calibrated uncertainty.</p>",
+  "review": "<ul><li><b>(a), 3 points:</b> <i>B<sub>0</sub></i> relation/value (1), rms relation (1), value (1).</li><li><b>(b), 3 points:</b> correct average formula (1), intensity (1), aperture power (1).</li><li><b>(c), 3 points:</b> field scaling (1), intensity (1), power (1).</li><li><b>(d), 3 points:</b> noise floor (1), slope effect (1), valid control (1).</li></ul><p><b>Acceptable alternatives:</b> Rms-field calculation gives the same intensity. <b>Common errors:</b> Omitting the half for peak field; scaling aperture power as <i>1/r</i>; treating noise as a negative correction.</p>"
+ },
+ "FRQ-05": {
+  "page": 24,
+  "why": "<p><b>(a)</b> If <i>θ</i> is between <b><i>a</i></b> and <b><i>n</i></b><i>̂</i>,</p><span data-pending=\"1-28A-24-15\"></span><p>Thus <i>E ∝ asinθ/r</i>, and intensity is <i>I ∝ E<sup>2</sup> ∝ a<sup>2</sup>sin<sup>2</sup>θ/r<sup>2</sup></i>.</p><p><b>(b)</b></p><span data-pending=\"1-28A-24-16\"></span><p><b>(c)</b></p><span data-pending=\"1-28A-24-17\"></span><p><b>(d)</b> Intensity falls as <i>1/r<sup>2</sup></i>, while spherical area grows as <i>r<sup>2</sup></i>, leaving the angular integral independent of radius. Limits include <i>v&lt;&lt; c</i>, classical point-particle behavior, vacuum, and neglect of quantum emission or detailed radiation reaction.</p>",
+  "review": "<ul><li><b>(a), 3 points:</b> projection (1), field factor (1), intensity factor (1).</li><li><b>(b), 3 points:</b> ratio expression (1), trigonometric values (1), <i>0.250</i> (1).</li><li><b>(c), 3 points:</b> Larmor formula (1), substitution (1), value/units (1).</li><li><b>(d), 3 points:</b> intensity-area cancellation (1), radius conclusion (1), two limits (1).</li></ul><p><b>Acceptable alternatives:</b> Numerical constants rounded consistently earn full credit. <b>Common errors:</b> Using <i>sin30°</i> instead of its square for intensity; retaining <i>r</i> in total power; applying the formula to ultrarelativistic motion.</p>"
+ },
+ "FRQ-06": {
+  "page": 25,
+  "why": "<p><b>(a)</b> For a localized, electrically short source, path delay across it is negligible. Summing <i>q<sub>j</sub></i><b><i>a</i></b><i><sub>j</sub></i> gives</p><span data-pending=\"1-28A-25-10\"></span><p>Thus coherent point-charge radiation fields combine into a dipole-moment second derivative.</p><p><b>(b)</b> Since <i>(d²(</i><b><i>p</i></b><i>)/dt²)=-ω<sup>2</sup>p<sub>0</sub>cosω t ẑ</i>, its transverse magnitude toward polar angle <i>θ</i> is <i>p<sub>0</sub>ω<sup>2</sup>|cosω t<sub>r</sub>|sinθ</i>. The peak field is</p><span data-pending=\"1-28A-25-11\"></span><p><b>(c)</b></p><span data-pending=\"1-28A-25-12\"></span><p>It has angular power <i>sin<sup>2</sup>θ</i> and distance power <i>1/r<sup>2</sup></i>.</p><p><b>(d)</b> With <i>dΩ=sinθ dθ dφ</i>,</p><span data-pending=\"1-28A-25-13\"></span><p>Therefore</p><span data-pending=\"1-28A-25-14\"></span>",
+  "review": "<ul><li><b>(a), 3 points:</b> coherent/local assumption (1), charge sum (1), <i>(d²(p)/dt²)</i> result (1).</li><li><b>(b), 3 points:</b> second derivative (1), transverse projection (1), field formula (1).</li><li><b>(c), 3 points:</b> peak-to-average (1), full coefficient (1), powers identified (1).</li><li><b>(d), 3 points:</b> solid-angle element (1), <i>8π/3</i> integral (1), total power (1).</li></ul><p><b>Acceptable alternatives:</b> Vector double-cross form is fully valid. <b>Common errors:</b> Using <i>p</i> rather than <i>(d²(p)/dt²)</i>; forgetting the extra <i>sinθ</i> in <i>dΩ</i>; leaving <i>r</i> in total power.</p>"
+ },
+ "FRQ-07": {
+  "page": 26,
+  "why": "<p><b>(a)</b> With <i>ω=2π(20.0×10<sup>6</sup>)</i>,</p><span data-pending=\"1-28A-26-12\"></span><p><b>(b)</b> At <i>30°</i>,</p><span data-pending=\"1-28A-26-13\"></span><span data-pending=\"1-28A-26-14\"></span><p><b>(c)</b></p><span data-pending=\"1-28A-26-15\"></span><p><b>(d)</b> Equatorial intensity is</p><span data-pending=\"1-28A-26-16\"></span><p>The isotropic average is</p><span data-pending=\"1-28A-27-16\"></span><p>Their ratio is <i>1.50</i>, the ideal short-dipole broadside directivity.</p>",
+  "review": "<ul><li><b>(a), 3 points:</b> angular frequency (1), formula (1), value (1).</li><li><b>(b), 3 points:</b> angular field (1), intensity formula (1), value (1).</li><li><b>(c), 3 points:</b> power formula (1), substitution (1), value (1).</li><li><b>(d), 3 points:</b> equatorial intensity (1), isotropic average (1), ratio/interpretation (1).</li></ul><p><b>Acceptable alternatives:</b> Directivity may be quoted as <i>1.76 dBi</i>. <b>Common errors:</b> Using frequency instead of angular frequency; applying <i>sin<sup>2</sup>θ</i> to field; comparing peak intensity with average power.</p>"
+ },
+ "FRQ-08": {
+  "page": 27,
+  "why": "<p><b>(a)</b> The effective-length projection gives</p><span data-pending=\"1-28A-27-17\"></span><p>Matched received power under fixed impedance follows <i>cos<sup>2</sup>α</i>.</p><p><b>(b)</b></p><span data-pending=\"1-28A-27-18\"></span><p>The relative power is</p><span data-pending=\"1-28A-27-19\"></span><p><b>(c)</b> Equal in-phase orthogonal fields share the same time factor. Their resultant is fixed along the vector sum, at <i>45°</i>, with amplitude <i>√(2)</i> times either component. The polarization is linear.</p><p><b>(d)</b> Reflected cross-polarized fields, cable pickup, imperfect antenna symmetry, receiver noise, angular misalignment, finite source cross-polarization, and detector offsets can produce a nonzero minimum.</p>",
+  "review": "<ul><li><b>(a), 3 points:</b> dot-product projection (1), voltage cosine (1), power cosine squared (1).</li><li><b>(b), 3 points:</b> cosine (1), voltage (1), power factor (1).</li><li><b>(c), 3 points:</b> vector sum (1), <i>45°</i> (1), <i>√(2)</i>/linear conclusion (1).</li><li><b>(d), 3 points:</b> three distinct valid causes, one point each.</li></ul><p><b>Acceptable alternatives:</b> An effective-height vector derivation is valid. <b>Common errors:</b> Assigning power a single cosine; calling in-phase orthogonal components circular; interpreting every residual as source radiation.</p>"
+ },
+ "FRQ-09": {
+  "page": 28,
+  "why": "<p><b>(a)</b> Drive a short dipole with stable frequency and monitored power. Place a calibrated short receiver at fixed far-zone radius and rotate through polar angle. Keep its axis aligned with predicted <b><i>E</i></b>. Record a field-proportional voltage and a square-law power reading. Compare normalized amplitude with <i>|sinθ|</i> and power with <i>sin<sup>2</sup>θ</i>.</p><p><b>(b)</b> At selected positions rotate the receiver through <i>90°</i> to map projection. Repeat the entire scan at several source amplitudes. Field-related voltage should scale linearly and normalized pattern should remain unchanged; detector power should scale quadratically without saturation.</p><p><b>(c)</b> Define, for example,</p><span data-pending=\"1-28A-28-18\"></span><p>Plot residual versus angle and repeat scans. A residual spectrum or symmetry comparison between <i>+θ</i> and <i>-θ</i> can reveal reflections and alignment bias.</p><p><b>(d)</b> Near-field terms alter range scaling and polarization; reflections create lobes and fill nulls; angular zero error shifts the pattern; noise floors predominantly fill deep minima. Controls include greater range, absorbers or spatial repeats, mechanical angle calibration, and background/noise measurements.</p>",
+  "review": "<ul><li><b>(a), 3 points:</b> source/range control (1), angular scan/alignment (1), field and power predictions (1).</li><li><b>(b), 3 points:</b> receiver rotation (1), amplitude sweep (1), expected scaling (1).</li><li><b>(c), 3 points:</b> defined residual (1), normalized reference (1), informative plot/repeats (1).</li><li><b>(d), 3 points:</b> all four effects correctly distinguished (2), at least two matched controls (1).</li></ul><p><b>Acceptable alternatives:</b> A full vector network or anechoic-chamber measurement is excellent. <b>Common errors:</b> Renormalizing every scan before checking absolute power; moving radius during angle scan; treating a null as reliable below noise.</p>"
+ },
+ "FRQ-10": {
+  "page": 29,
+  "why": "<p><b>(a)</b> Represent the fields by phasors <i>E<sub>0</sub></i> and <i>E<sub>0</sub>e<sup>iδ</sup></i>:</p><span data-pending=\"1-28A-29-13\"></span><p><b>(b)</b> One-source intensity is</p><span data-pending=\"1-28A-29-14\"></span><p>Thus</p><span data-pending=\"1-28A-29-15\"></span><span data-pending=\"1-28A-29-16\"></span><p><b>(c)</b> In phase, the field is <i>2E<sub>0</sub></i>. Intensity is quadratic, so <i>(2E<sub>0</sub>)<sup>2</sup>=4E<sub>0</sub><sup>2</sup></i>. Directly adding source intensities omits the positive cross-term.</p><p><b>(d)</b> The complete angular pattern has constructive and destructive regions, so power is redistributed. Furthermore, mutual fields can change each antenna's input impedance and generator power. Total energy conservation applies to the sources plus fields, not one detector point.</p>",
+  "review": "<ul><li><b>(a), 3 points:</b> phasor sum (1), magnitude identity (1), final amplitude (1).</li><li><b>(b), 3 points:</b> one-source value (1), three phase cases (2).</li><li><b>(c), 3 points:</b> doubles field (1), squares (1), cross-term explanation (1).</li><li><b>(d), 3 points:</b> angular redistribution (1), mutual loading (1), global accounting (1).</li></ul><p><b>Acceptable alternatives:</b> Direct trigonometric addition earns full credit. <b>Common errors:</b> Adding intensities for coherent sources; giving negative intensity at <i>π</i>; assuming fixed current and fixed generator power simultaneously without stating a drive model.</p>"
+ },
+ "FRQ-11": {
+  "page": 30,
+  "why": "<p><b>(a)</b> Equal-source phasors differ by <i>δ=kdsinθ</i>. Their intensity relative to one-source intensity <i>I<sub>0</sub></i> is</p><span data-pending=\"1-28A-30-14\"></span><p>With <i>d=1.50λ</i>, the argument is <i>1.50πsinθ</i>.</p><p><b>(b)</b> Maxima satisfy <i>dsinθ=mλ</i>, so</p><span data-pending=\"1-28A-30-15\"></span><p>Allowed integers are <i>m=-1,0,1</i>, giving</p><span data-pending=\"1-28A-30-16\"></span><p><b>(c)</b> Minima satisfy</p><span data-pending=\"1-28A-30-17\"></span><p>Allowed values yield</p><span data-pending=\"1-28A-30-18\"></span><p><b>(d)</b> The total pattern is the element pattern times the array factor. If one dipole has zero radiation in a formal array-maximum direction, multiplication by zero removes that maximum.</p>",
+  "review": "<ul><li><b>(a), 3 points:</b> path phase (1), phasor addition (1), intensity factor (1).</li><li><b>(b), 3 points:</b> condition (1), allowed integers (1), all angles (1).</li><li><b>(c), 3 points:</b> minimum condition (1), allowed indices (1), all angles (1).</li><li><b>(d), 3 points:</b> element factor (1), product rule (1), null interpretation (1).</li></ul><p><b>Acceptable alternatives:</b> Angles may be referenced with an explicitly different but consistent angular origin. <b>Common</b> <b>errors:</b> Allowing <i>|sinθ|&gt;1</i>; omitting endpoint minima; confusing <i>sinθ</i> field with array geometry.</p>"
+ },
+ "FRQ-12": {
+  "page": 31,
+  "why": "<p><b>(a)</b></p><span data-pending=\"1-28A-31-14\"></span><span data-pending=\"1-28A-31-15\"></span><p><b>(b)</b> A phase reversal requires half a guided wavelength:</p><span data-pending=\"1-28A-31-16\"></span><p>Its time delay is <i>1/(2f)=3.33 ns</i>.</p><p><b>(c)</b> For a maximum, total relative phase must be <i>0</i> modulo <i>2π</i>. If propagation contributes <i>+π/2</i>, source phase must contribute <i>-π/2</i> modulo <i>2π</i>.</p><p><b>(d)</b> First co-locate the antennas or use an equal-path broadside detector and vary cable length to calibrate guided phase. Then hold cables fixed and move the detector through known free-space path differences. Record fringe shift versus cable addition and detector position. A network analyzer can independently measure cable phase.</p>",
+  "review": "<ul><li><b>(a), 3 points:</b> free-space formula/value (1), guided formula (1), guided value (1).</li><li><b>(b), 3 points:</b> half-cycle principle (1), length (1), optional delay/check (1).</li><li><b>(c), 3 points:</b> total-phase criterion (1), compensating sign (1), modulo statement (1).</li><li><b>(d), 3 points:</b> cable calibration (1), spatial scan (1), independent/controlled comparison (1).</li></ul><p><b>Acceptable alternatives:</b> Any odd multiple of <i>0.667 m</i> reverses phase. <b>Common errors:</b> Using half the free-space wavelength in cable; using electron drift speed; adding rather than compensating the phases.</p>"
+ },
+ "FRQ-13": {
+  "page": 32,
+  "why": "<p><b>(a)</b> Since <i>cos(ω t+π/2)=-sinω t</i>,</p><span data-pending=\"1-28A-32-14\"></span><p>Therefore</p><span data-pending=\"1-28A-32-15\"></span><p><b>(b)</b> This is elliptical polarization with semiaxes <i>8.00</i> and <i>4.00 V m<sup>−1</sup></i>. The sign of the quarter-cycle phase gives a rotation sense, but calling it right- or left-handed also requires the propagation-direction convention.</p><p><b>(c)</b> Orthogonal component powers add:</p><span data-pending=\"1-28A-32-16\"></span><p><b>(d)</b> A receiver axis <i>û=(cosα,sinα)</i> sees</p><span data-pending=\"1-28A-32-17\"></span><p>Thus</p><span data-pending=\"1-28A-32-18\"></span><p>It never vanishes for all time because both ellipse semiaxes are nonzero.</p>",
+  "review": "<ul><li><b>(a), 3 points:</b> phase identity (1), normalized components (1), ellipse equation (1).</li><li><b>(b), 3 points:</b> elliptical type (1), axes (1), handedness qualification (1).</li><li><b>(c), 3 points:</b> component mean squares (1), formula (1), value (1).</li><li><b>(d), 3 points:</b> projection (1), rms expression (1), no permanent null (1).</li></ul><p><b>Acceptable alternatives:</b> Stokes-parameter analysis is valid. <b>Common errors:</b> Adding peak magnitudes; calling unequal quadrature components circular; assigning handedness without propagation convention.</p>"
+ },
+ "FRQ-14": {
+  "page": 33,
+  "why": "<p><b>(a)</b></p><span data-pending=\"1-28A-33-15\"></span><p>in <i>W m<sup>−2</sup></i>.</p><p><b>(b)</b></p><span data-pending=\"1-28A-33-16\"></span><span data-pending=\"1-28A-33-17\"></span><p>Equivalently, these are <i>(4+3)<sup>2</sup></i> and <i>(4-3)<sup>2</sup></i>.</p><p><b>(c)</b></p><span data-pending=\"1-28A-33-18\"></span><p><b>(d)</b> Lower visibility can result from partial phase coherence, polarization mismatch, finite detector area averaging several phases, background or noise, phase drift, unequal amplitudes different from the source-alone calibration, or multipath.</p>",
+  "review": "<ul><li><b>(a), 3 points:</b> general formula (1), square roots (1), <i>25+24cosδ</i> (1).</li><li><b>(b), 3 points:</b> maximum (1), minimum (1), field-amplitude interpretation (1).</li><li><b>(c), 3 points:</b> definition (1), substitution (1), <i>0.960</i> (1).</li><li><b>(d), 3 points:</b> three distinct causes, one point each.</li></ul><p><b>Acceptable alternatives:</b> Visibility derived directly as <i>2√(I<sub>1</sub>I<sub>2</sub>)/(I<sub>1</sub>+I<sub>2</sub>)</i> is valid. <b>Common errors:</b> Using <i>16-9=7</i> as the minimum; allowing negative intensity; assuming all lost visibility is incoherence.</p>"
+ },
+ "FRQ-15": {
+  "page": 34,
+  "why": "<p><b>(a)</b> For equal field scales, instantaneous intensity is</p><span data-pending=\"1-28A-34-14\"></span><p>Averaging the complex phase gives</p><span data-pending=\"1-28A-34-15\"></span><p>With a controllable mean phase <i>φ</i>, write <i>γ=|γ|e<sup>iφ</sup></i>.</p><p><b>(b)</b> For <i>|γ|=0.70</i>,</p><span data-pending=\"1-28A-34-16\"></span><span data-pending=\"1-28A-34-17\"></span><span data-pending=\"1-28A-34-18\"></span><p><b>(c)</b> Independent uniform phase gives <i>γ=0</i>, so the cross-term averages to zero and <i>mean(I)=I<sub>0</sub>+I<sub>0</sub>=2I<sub>0</sub></i>. It does not force instantaneous fields to cancel.</p><p><b>(d)</b> Measure each source alone to establish amplitudes; rotate polarization independently; then scan controlled phase with several detector averaging times or bandwidths. Correct the predicted unequal-amplitude visibility before attributing remaining contrast loss to <i>|γ|&lt;1</i>.</p>",
+  "review": "<ul><li><b>(a), 3 points:</b> field/intensity start (1), complex average (1), final expression (1).</li><li><b>(b), 3 points:</b> maximum (1), minimum (1), visibility (1).</li><li><b>(c), 3 points:</b> random-phase average (1), cross-term zero (1), <i>2I<sub>0</sub></i> explanation (1).</li><li><b>(d), 3 points:</b> separate amplitudes (1), polarization control (1), phase/averaging scan (1).</li></ul><p><b>Acceptable alternatives:</b> A mutual-coherence function derivation earns full credit. <b>Common errors:</b> Concluding random phase gives zero intensity; confusing <i>γ</i> with intensity; ignoring unequal-source contrast.</p>"
+ },
+ "FRQ-16": {
+  "page": 35,
+  "why": "<p><b>(a)</b> Every horizontal observation direction is perpendicular to the vertical dipole axes. Therefore each ideal short dipole has <i>sin<sup>2</sup> 90°=1</i>, its maximum, constant element intensity factor in this cut.</p><p><b>(b)</b> The path phase is</p><span data-pending=\"1-28A-35-17\"></span><p>For equal in-phase elements,</p><span data-pending=\"1-28A-35-18\"></span><p><b>(c)</b> Maxima require <i>sinθ=m</i>, giving <i>θ=-90°,0°,90°</i>. Nulls require <i>sinθ=m+1/2</i>, giving <i>θ=-30°,30°</i> within the range.</p><p><b>(d)</b> In a vertical cut, the dipole element factor varies as <i>sin<sup>2</sup>θ<sub>dip</sub></i> and reaches zero on the dipole axis. The total is the array factor times that element factor, so a formal array lobe can be attenuated or removed by an element null.</p>",
+  "review": "<ul><li><b>(a), 3 points:</b> horizontal geometry (1), dipole angle (1), maximal constant factor (1).</li><li><b>(b), 3 points:</b> path phase (1), phasor factor (1), intensity expression (1).</li><li><b>(c), 3 points:</b> maximum condition/angles (1.5), null condition/angles (1.5).</li><li><b>(d), 3 points:</b> varying element factor (1), product rule (1), null consequence (1).</li></ul><p><b>Acceptable alternatives:</b> A polar plot with correct labeled lobes and nulls is valid. <b>Common errors:</b> Applying a vertical-dipole axial null throughout the horizontal cut; using field rather than intensity factor; missing endpoint maxima.</p>"
+ },
+ "FRQ-17": {
+  "page": 35,
+  "why": "<p><b>(a)</b></p><span data-pending=\"1-28A-35-19\"></span><p><b>(b)</b> The excess is approximately</p><span data-pending=\"1-28A-35-20\"></span><p>Its equivalent vacuum path is</p><span data-pending=\"1-28A-36-15\"></span><p><b>(c)</b> Electronic causes include unequal receiver cable delay, trigger offset, filter group delay, or different digitizer latency. Propagation causes include a reflected longer path, diffraction around an obstacle, different antenna positions, or propagation through a medium with lower group speed.</p><p><b>(d)</b> Measure arrival time at many calibrated ranges and fit</p><span data-pending=\"1-28A-36-16\"></span><p>A constant electronic delay changes intercept <i>t<sub>0</sub></i>; direct propagation sets slope <i>1/c</i>. Reflections appear as secondary arrivals or range-dependent residual branches. Swap receivers/cables to isolate channel delays.</p>",
+  "review": "<ul><li><b>(a), 3 points:</b> range difference (1), divide by <i>c</i> (1), value (1).</li><li><b>(b), 3 points:</b> excess time (1), conversion (1), <i>120 m</i> (1).</li><li><b>(c), 3 points:</b> two electronic (1.5), two propagation causes (1.5).</li><li><b>(d), 3 points:</b> multi-range fit (1), slope/intercept separation (1), reflection/channel control (1).</li></ul><p><b>Acceptable alternatives:</b> Cross-correlation of coded pulses is valid. <b>Common errors:</b> Using total <i>720 m</i> rather than distance difference; interpreting a cable offset as slower light; fitting only two points.</p>"
+ },
+ "FRQ-18": {
+  "page": 36,
+  "why": "<p><b>(a)</b></p><span data-pending=\"1-28A-36-17\"></span><p>Both ranges exceed this approximate geometric criterion, though the nearer point is only modestly beyond it.</p><p><b>(b)</b> From <i>E<sub>1</sub>/E<sub>2</sub>=(r<sub>2</sub>/r<sub>1</sub>)<sup>n</sup></i>,</p><span data-pending=\"1-28A-37-14\"></span><p><b>(c)</b> The fitted exponent is close to the far-field value <i>1</i>, so the pair is supportive. Two points cannot reveal multipath curvature, noise bias, or uncertainty, and <i>4.0 m</i> deserves caution because it is near the practical boundary.</p><p><b>(d)</b> Measure at many ranges beyond several <i>r<sub>F</sub></i>, with fixed angle, polarization, source power, and aperture. Fit <i>ln E=A-nln r</i>, report confidence and residuals, repeat at several heights/lateral positions, measure noise/background, and verify detector linearity.</p>",
+  "review": "<ul><li><b>(a), 3 points:</b> formula (1), substitution (1), value/assessment (1).</li><li><b>(b), 3 points:</b> ratio relation (1), logarithmic expression (1), <i>1.06</i> (1).</li><li><b>(c), 3 points:</b> compares with one (1), supports cautiously (1), two-point limitation (1).</li><li><b>(d), 3 points:</b> multi-range controlled scan (1), fit/uncertainty (1), multipath/noise controls (1).</li></ul><p><b>Acceptable alternatives:</b> Weighted nonlinear fitting in the original variables is valid. <b>Common errors:</b> Computing intensity exponent from field data; declaring proof from two points; changing angular direction with range.</p>"
+ },
+ "FRQ-19": {
+  "page": 37,
+  "why": "<p><b>(a)</b> Directivity multiplies the isotropic average:</p><span data-pending=\"1-28A-37-15\"></span><p><b>(b)</b></p><span data-pending=\"1-28A-37-16\"></span><p>This is <i>0.239 μ W</i>.</p><p><b>(c)</b> Linear polarization mismatch contributes <i>cos<sup>245</sup>°=0.500</i>:</p><span data-pending=\"1-28A-37-17\"></span><p><b>(d)</b> Omitted effects include transmitter efficiency, feeder loss, impedance mismatch, receiving-antenna efficiency/effective aperture variation, atmospheric absorption, obstruction, multipath, polarization impurity, and receiver noise. Free-space spreading changes with distance; fixed feeder loss does not, while multipath and obstruction can vary nonmonotonically with position.</p>",
+  "review": "<ul><li><b>(a), 3 points:</b> isotropic average (1), directivity (1), value (1).</li><li><b>(b), 3 points:</b> aperture multiplication (1), value (1), units/scale (1).</li><li><b>(c), 3 points:</b> polarization factor (1), multiplication (1), value (1).</li><li><b>(d), 3 points:</b> four effects (2), distance-dependence distinction (1).</li></ul><p><b>Acceptable alternatives:</b> A link-budget decibel solution is valid. <b>Common errors:</b> Applying directivity twice; using <i>cos45°</i> for power; assuming geometric aperture equals effective aperture in all real antennas.</p>"
+ },
+ "FRQ-20": {
+  "page": 38,
+  "why": "<p><b>(a)</b> Sweep drive frequency at controlled dipole moment or separately measured current to test the predicted acceleration dependence. Scan range in the far zone for <i>E ∝ 1/r</i>. Rotate source-observer geometry to test <i>E ∝ sinθ</i>. Use pulses or multi-frequency phase to test delay <i>r/c</i>. Record the actual source waveform and receiver vector projection.</p><p><b>(b)</b> Drive two parallel antennas from one oscillator. Scan relative phase from <i>0</i> to <i>2π</i> and test <i>E</i> addition and the intensity cross-term. Then orient source fields orthogonally: in phase they should make a <i>45°</i> linear field, while quadrature should make circular or elliptical polarization. Rotate the vector receiver to reconstruct components.</p><p><b>(c)</b> Budget entries and controls include range calibration/repeated survey; angular zero/mechanical reference; source amplitude drift/power monitor; cable phase/network-analyzer calibration; receiver gain/reference injection; noise/background source-off trace; multipath/spatial and height repeats or absorber; detector nonlinearity/amplitude sweep; polarization misalignment/vector calibration; finite bandwidth/pulse calibration.</p><p><b>(d)</b> Within confirmed slow-motion, localized-source, vacuum, far-zone, coherent, linear-detector conditions, failures of transverse projection, causal delay, <i>1/r</i> field trend, or vector superposition would contradict the stated model. Extra near-field terms at short range, pattern changes for a long antenna, frequency mixing from detector saturation, or washed-out fringes from phase noise show violated assumptions rather than falsification.</p>",
+  "review": "<ul><li><b>(a), 3 points:</b> four distinct tests with suitable controls, approximately <i>0.75</i> each.</li><li><b>(b), 3 points:</b> scalar phase scan (1), vector orientation test (1), receiver reconstruction (1).</li><li><b>(c), 3 points:</b> six error-control pairs (2), includes random and systematic effects (1).</li><li><b>(d), 3 points:</b> genuine within-regime falsifiers (1), assumption violations (1), clear distinction (1).</li></ul><p><b>Acceptable alternatives:</b> An anechoic range, time-domain chamber gating, or calibrated antenna range can implement the design. <b>Common errors:</b> Changing several variables at once; calling every discrepancy falsification; failing to measure the source acceleration or detector transfer function.</p>"
+ }
+});

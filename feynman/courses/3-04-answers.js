@@ -1,0 +1,602 @@
+Feynman.add('3-04', 'answers', {
+ "MCQ-01": {
+  "answer": "C",
+  "page": 3,
+  "why": "<p>The direct and exchanged assignments lead to the same complete event and bosonic exchange supplies a plus sign, so amplitudes add before squaring.</p>",
+  "other": {
+   "A": "<p>This is a probability sum for distinguishable alternatives, not an amplitude.</p>",
+   "B": "<p>The minus sign is the fermion exchange rule.</p>",
+   "D": "<p>Successive processes multiply; these are alternative assignments and must be added.</p>"
+  }
+ },
+ "MCQ-02": {
+  "answer": "D",
+  "page": 3,
+  "why": "<p>Expanding the absolute square of two equal amplitudes gives two self terms and a positive exchange cross term.</p>",
+  "other": {
+   "A": "<p>This has the fermionic sign.</p>",
+   "B": "<p>This discards exchange interference.</p>",
+   "C": "<p>The phase dependence and normalization do not follow from the amplitude sum.</p>"
+  }
+ },
+ "MCQ-03": {
+  "answer": "D",
+  "page": 3,
+  "why": "<p>Exchanging the composites permutes each constituent pair. An even number of fermion signs gives an overall symmetric state.</p>",
+  "other": {
+   "A": "<p>The product, not the identity of one constituent, determines the composite sign.</p>",
+   "B": "<p>Unresolved identical composites still require exchange symmetry.</p>",
+   "C": "<p>Temperature can reveal structure but does not by itself change the parity count.</p>"
+  }
+ },
+ "MCQ-04": {
+  "answer": "C",
+  "page": 4,
+  "why": "<p>From applying the exchange twice one obtains an exchange eigenvalue of plus or minus one; linking that sign to spin requires deeper relativistic theory.</p>",
+  "other": {
+   "A": "<p>The spin-statistics theorem needs relativity and locality.</p>",
+   "B": "<p>Statistics constrains amplitudes and is not an attraction.</p>",
+   "D": "<p>Ordinary three-dimensional exchanges do not permit arbitrary phases.</p>"
+  }
+ },
+ "MCQ-05": {
+  "answer": "B",
+  "page": 4,
+  "why": "<p>The two product kets are orthogonal, so their symmetric sum has norm squared two.</p>",
+  "other": {
+   "A": "<p>The minus sign makes the state fermionic.</p>",
+   "C": "<p>Division by two leaves norm one half.</p>",
+   "D": "<p>A single labelled product is not exchange symmetric.</p>"
+  }
+ },
+ "MCQ-06": {
+  "answer": "D",
+  "page": 4,
+  "why": "<p>For distinguishable particles the two exclusive assignments give <i>P<sub>D</sub>=2|a|<sup>2</sup></i>. For bosons they are indistinguishable amplitudes, so <i>P<sub>B</sub>=|a+a|<sup>2</sup>=4|a|<sup>2</sup></i> and <i>P<sub>B</sub>/P<sub>D</sub>=2</i>.</p>",
+  "other": {
+   "A": "<p>Four compares <i>P<sub>B</sub></i> with one assignment <i>|a|<sup>2</sup></i>, not with the requested distinguishable reference <i>2|a|<sup>2</sup></i>.</p>",
+   "B": "<p>No enhancement discards the constructive exchange cross term.</p>",
+   "C": "<p>One half reverses the enhancement and has no basis in the defined coarse-grained event.</p>"
+  }
+ },
+ "MCQ-07": {
+  "answer": "B",
+  "page": 5,
+  "why": "<p>Coherent addition of <i>n!</i> assignment amplitudes, followed by matching event-count conventions, leaves a probability ratio <i>n!</i>.</p>",
+  "other": {
+   "A": "<p>The number of permutations is factorial, not linear.</p>",
+   "C": "<p>The square root is an amplitude-scale description, not the probability ratio.</p>",
+   "D": "<p>Unchanged probability would ignore permutation interference.</p>"
+  }
+ },
+ "MCQ-08": {
+  "answer": "A",
+  "page": 5,
+  "why": "<p>Creation gives <i>√(n+1)=√(9)=3</i>.</p>",
+  "other": {
+   "B": "<p>Eight is the annihilation rate factor, not the creation amplitude.</p>",
+   "C": "<p>Nine is the creation rate factor.</p>",
+   "D": "<p>The square root of eight is the annihilation amplitude.</p>"
+  }
+ },
+ "MCQ-09": {
+  "answer": "B",
+  "page": 6,
+  "why": "<p>Emission uses the creation amplitude <i>√(n+1)</i>, whose square is the rate factor <i>n+1=6</i>.</p>",
+  "other": {
+   "A": "<p>Five is the absorption rate factor.</p>",
+   "C": "<p>This is the absorption amplitude.</p>",
+   "D": "<p>This is the emission amplitude before squaring.</p>"
+  }
+ },
+ "MCQ-10": {
+  "answer": "D",
+  "page": 6,
+  "why": "<p>Absorption applies <i>a|n</i>⟩<i>=√(n)|n-1</i>⟩, so the coefficient is <i>√(4)=2</i>.</p>",
+  "other": {
+   "A": "<p>Four is the absorption rate factor.</p>",
+   "B": "<p>The plus one belongs to emission.</p>",
+   "C": "<p>Five is neither the absorption amplitude nor its rate.</p>"
+  }
+ },
+ "MCQ-11": {
+  "answer": "B",
+  "page": 6,
+  "why": "<p>Solving <i>n̄=e<sup>−x</sup>(n̄+1)</i> yields the Bose thermal occupation.</p>",
+  "other": {
+   "A": "<p>The plus denominator is the Fermi-Dirac form.</p>",
+   "C": "<p>This is the denominator rather than its reciprocal.</p>",
+   "D": "<p>This is only the dilute high-energy approximation.</p>"
+  }
+ },
+ "MCQ-12": {
+  "answer": "D",
+  "page": 7,
+  "why": "<p>The spherical <i>k</i>-space shell and two transverse polarizations give the stated density.</p>",
+  "other": {
+   "A": "<p>This omits the factor of two from polarization.</p>",
+   "B": "<p>The frequency power and dimensions are wrong for three-dimensional mode counting.</p>",
+   "C": "<p>The extra frequency power is wrong for a mode density; multiplying by photon energy would also require ℏ and would produce an energy density, so the displayed expression has neither the correct quantity nor the correct dimensions.</p>"
+  }
+ },
+ "MCQ-13": {
+  "answer": "A",
+  "page": 7,
+  "why": "<p>The number of modes, photons per mode, and energy carried by each photon form the required product.</p>",
+  "other": {
+   "B": "<p>Wavelength and volume do not replace occupation and photon energy.</p>",
+   "C": "<p>Photons have no rest-mass factor in this derivation.</p>",
+   "D": "<p>Intensity is the result, not an independent microscopic factor.</p>"
+  }
+ },
+ "MCQ-14": {
+  "answer": "D",
+  "page": 7,
+  "why": "<p>At large <i>x</i>, <i>1/(e<sup>x</sup>-1)≈ e<sup>−x</sup></i>.</p>",
+  "other": {
+   "A": "<p>This is the low-frequency approximation.</p>",
+   "B": "<p>This would make high-energy occupation explode.</p>",
+   "C": "<p>A first-order expansion is invalid at large <i>x</i>.</p>"
+  }
+ },
+ "MCQ-15": {
+  "answer": "D",
+  "page": 8,
+  "why": "<p>Equal energy in corresponding intervals requires multiplication by the absolute Jacobian <i>|dω/dλ|</i>.</p>",
+  "other": {
+   "A": "<p>This ratio is not the differential measure.</p>",
+   "B": "<p>A density cannot be relabelled without changing its interval.</p>",
+   "C": "<p>This uses the inverse Jacobian for the stated direction.</p>"
+  }
+ },
+ "MCQ-16": {
+  "answer": "C",
+  "page": 8,
+  "why": "<p>The exchange signs of all constituent fermions multiply to plus one for even parity.</p>",
+  "other": {
+   "A": "<p>A particular electronic configuration is not the general statistics argument.</p>",
+   "B": "<p>Electric charge does not determine exchange symmetry.</p>",
+   "D": "<p>Neutral atoms can be bosons or fermions.</p>"
+  }
+ },
+ "MCQ-17": {
+  "answer": "A",
+  "page": 9,
+  "why": "<p>Thermal wavelength scales as <i>T<sup>−1/2</sup></i>, so its cube scales as <i>T<sup>−3/2</sup></i>.</p>",
+  "other": {
+   "B": "<p>Two is the wavelength factor before cubing.</p>",
+   "C": "<p>Cooling increases rather than decreases overlap.</p>",
+   "D": "<p>The parameter depends strongly on temperature.</p>"
+  }
+ },
+ "MCQ-18": {
+  "answer": "C",
+  "page": 9,
+  "why": "<p>Antisymmetry cancels a repeated complete spin-orbital, including all resolved quantum numbers.</p>",
+  "other": {
+   "A": "<p>Position alone is not a complete one-particle state.</p>",
+   "B": "<p>Exclusion is a state-space constraint, not an added potential.</p>",
+   "D": "<p>Opposite spins make two complete states distinct.</p>"
+  }
+ },
+ "MCQ-19": {
+  "answer": "A",
+  "page": 9,
+  "why": "<p>The product of spin and spatial exchange signs must be negative for identical electrons.</p>",
+  "other": {
+   "B": "<p>Symmetric times symmetric would give a forbidden symmetric total state.</p>",
+   "C": "<p>Identical-fermion states require definite total antisymmetry.</p>",
+   "D": "<p>Separation does not change the exchange requirement.</p>"
+  }
+ },
+ "MCQ-20": {
+  "answer": "B",
+  "page": 10,
+  "why": "<p>The two lowest complete states use the same spatial orbital with opposite spin; a third electron must occupy a higher-energy orbital.</p>",
+  "other": {
+   "A": "<p>Electron statistics does not change between elements.</p>",
+   "C": "<p>Helium still has Coulomb interactions.</p>",
+   "D": "<p>Lithium has the larger nuclear charge.</p>"
+  }
+ },
+ "MCQ-21": {
+  "answer": "A",
+  "page": 10,
+  "why": "<p>Spin alignment fixes spatial symmetry; the resulting interaction energy can favor one alignment in a material-dependent way.</p>",
+  "other": {
+   "B": "<p>There is no universal Pauli force independent of the Hamiltonian.</p>",
+   "C": "<p>Parallel-spin electrons remain limited by exclusion.</p>",
+   "D": "<p>Ferromagnets are electronic fermion systems.</p>"
+  }
+ },
+ "MCQ-22": {
+  "answer": "A",
+  "page": 10,
+  "why": "<p>The proton and neutron can occupy an allowed combined isospin, spin, and spatial state, while identical nucleons face stricter total antisymmetry.</p>",
+  "other": {
+   "B": "<p>Both proton and neutron are fermions.</p>",
+   "C": "<p>The nuclear interaction remains present; exclusion constrains states.</p>",
+   "D": "<p>Coulomb repulsion matters for protons but does not replace the symmetry argument.</p>"
+  }
+ },
+ "MCQ-23": {
+  "answer": "B",
+  "page": 11,
+  "why": "<p>More particles per volume require occupation of higher momenta even without thermal excitation or pair repulsion.</p>",
+  "other": {
+   "A": "<p>The classical expression <i>nk<sub>B</sub>T</i> vanishes at zero temperature and cannot explain degeneracy pressure.</p>",
+   "C": "<p>Exclusion changes state filling rather than adding a potential.</p>",
+   "D": "<p>Common occupation is the bosonic, not fermionic, pattern.</p>"
+  }
+ },
+ "MCQ-24": {
+  "answer": "A",
+  "page": 11,
+  "why": "<p>The symmetric exchange amplitude reinforces coincident assignments.</p>",
+  "other": {
+   "B": "<p>Antibunching is associated with fermionic cancellation in the same complete state.</p>",
+   "C": "<p>Exchange can change coincidences when wave packets overlap.</p>",
+   "D": "<p>The effect is interference, not a new force.</p>"
+  }
+ },
+ "MCQ-25": {
+  "answer": "B",
+  "page": 12,
+  "why": "<p>Absorption scales as <i>n</i>, while emission contains the stimulated <i>n</i> plus the spontaneous one.</p>",
+  "other": {
+   "A": "<p>This reverses annihilation and creation factors.</p>",
+   "C": "<p>This drops spontaneous emission.</p>",
+   "D": "<p>These are amplitude factors, not the requested rates.</p>"
+  }
+ },
+ "MCQ-26": {
+  "answer": "C",
+  "page": 12,
+  "why": "<p>For a spinless fermion the exchanged amplitude has a minus sign. Equal alternatives cancel exactly.</p>",
+  "other": {
+   "A": "<p>One-path probability ignores the second indistinguishable assignment.</p>",
+   "B": "<p>That is the distinguishable-particle probability sum.</p>",
+   "D": "<p>That is the raw equal-amplitude boson result.</p>"
+  }
+ },
+ "MCQ-27": {
+  "answer": "A",
+  "page": 13,
+  "why": "<p>Tracing over orthogonal records multiplies the cross term by their zero overlap.</p>",
+  "other": {
+   "B": "<p>Distinguishability removes rather than enhances interference.</p>",
+   "C": "<p>A sign reversal requires fermionic exchange, not merely a record.</p>",
+   "D": "<p>A physical record distinguishes alternatives; it is not a common phase.</p>"
+  }
+ },
+ "MCQ-28": {
+  "answer": "B",
+  "page": 13,
+  "why": "<p>Counting two electrons plus the nuclear nucleons gives odd parity for helium-3 and even parity for helium-4.</p>",
+  "other": {
+   "A": "<p>Helium-4 is the even-fermion bosonic isotope.</p>",
+   "C": "<p>All constituents must be counted and their signs multiply.</p>",
+   "D": "<p>Atomic statistics depends on total constituent parity, not on being an atom.</p>"
+  }
+ },
+ "MCQ-29": {
+  "answer": "A",
+  "page": 13,
+  "why": "<p>In two dimensions, continuous exchange paths need not reduce to the permutation group alone.</p>",
+  "other": {
+   "B": "<p>Exchange remains physically meaningful.</p>",
+   "C": "<p>Lower dimension does not label identical particles.</p>",
+   "D": "<p>Anyonic phases generalize rather than eliminate statistics.</p>"
+  }
+ },
+ "MCQ-30": {
+  "answer": "C",
+  "page": 14,
+  "why": "<p>The cross overlaps contribute twice the modulus squared of the one-particle overlap.</p>",
+  "other": {
+   "A": "<p>The plus superposition produces a plus overlap term.</p>",
+   "B": "<p>Norms involve squared overlap and a square root.</p>",
+   "D": "<p>The orthogonal-state denominator is not universal.</p>"
+  }
+ },
+ "MCQ-31": {
+  "answer": "D",
+  "page": 14,
+  "why": "<p>The two terms are physical assignment amplitudes for one already-defined event, not duplicate entries of that event.</p>",
+  "other": {
+   "A": "<p>Boson states and probabilities still require normalization under the stated convention.</p>",
+   "B": "<p>Each detection is a whole event, not half a particle.</p>",
+   "C": "<p>Random phase averaging would remove interference rather than justify the stated coherent sum.</p>"
+  }
+ },
+ "MCQ-32": {
+  "answer": "A",
+  "page": 15,
+  "why": "<p>The ratio <i>(n+1)!/n!</i> is <i>n+1</i>.</p>",
+  "other": {
+   "B": "<p>This misses the newly available assignment.</p>",
+   "C": "<p>The common <i>n!</i> cancels in the conditional comparison.</p>",
+   "D": "<p>The square root is the corresponding amplitude factor.</p>"
+  }
+ },
+ "MCQ-33": {
+  "answer": "C",
+  "page": 15,
+  "why": "<p>Only the occupation of the selected mode enters the creation coefficient.</p>",
+  "other": {
+   "A": "<p>This uses the occupation of mode <i>b</i>.</p>",
+   "B": "<p>This incorrectly uses total particle number.</p>",
+   "D": "<p>Three is the rate factor, not the amplitude.</p>"
+  }
+ },
+ "MCQ-34": {
+  "answer": "B",
+  "page": 15,
+  "why": "<p>The emission factors are <i>0+1</i> and <i>20+1</i>.</p>",
+  "other": {
+   "A": "<p>This omits spontaneous emission from the occupied-mode comparison.</p>",
+   "C": "<p>The rate uses the squared ladder coefficient.</p>",
+   "D": "<p>No second squaring of <i>n+1</i> is justified.</p>"
+  }
+ },
+ "MCQ-35": {
+  "answer": "A",
+  "page": 16,
+  "why": "<p>Hermiticity makes reverse matrix elements complex conjugates and therefore gives equal magnitudes.</p>",
+  "other": {
+   "B": "<p>A minus sign is not the Hermiticity rule.</p>",
+   "C": "<p>One side is an amplitude, not a probability.</p>",
+   "D": "<p>Reverse transitions are generally allowed when selection rules permit.</p>"
+  }
+ },
+ "MCQ-36": {
+  "answer": "C",
+  "page": 16,
+  "why": "<p>Setting <i>x=1</i> gives <i>1/(e-1)=0.582..</i></p>",
+  "other": {
+   "A": "<p>This replaces the Planck denominator by one.</p>",
+   "B": "<p>This is <i>e-1</i>, not its reciprocal.</p>",
+   "D": "<p>This is <i>e</i>, not the occupation.</p>"
+  }
+ },
+ "MCQ-37": {
+  "answer": "C",
+  "page": 16,
+  "why": "<p>Removing one of two independent polarizations removes half the states.</p>",
+  "other": {
+   "A": "<p>Fewer polarizations cannot increase the count.</p>",
+   "B": "<p>The factor two is explicitly polarization degeneracy.</p>",
+   "D": "<p>Polarization removal does not erase the <i>k</i>-space shell dependence.</p>"
+  }
+ },
+ "MCQ-38": {
+  "answer": "D",
+  "page": 17,
+  "why": "<p>Using <i>e<sup>x</sup>-1≈ x</i> cancels one power of frequency and Planck's constant.</p>",
+  "other": {
+   "A": "<p>This omits the large low-frequency occupation.</p>",
+   "B": "<p>The frequency power is inverted.</p>",
+   "C": "<p>This is the high-frequency Wien form.</p>"
+  }
+ },
+ "MCQ-39": {
+  "answer": "D",
+  "page": 17,
+  "why": "<p>The substitution <i>x=</i>ℏ<i>ω/(k<sub>B</sub>T)</i> extracts four powers of temperature.</p>",
+  "other": {
+   "A": "<p>One power describes a single classical mode, not the full spectrum.</p>",
+   "B": "<p>The mode density contributes additional powers.</p>",
+   "C": "<p>Photon number density scales as <i>T<sup>3</sup></i>, while energy density has one extra power.</p>"
+  }
+ },
+ "MCQ-40": {
+  "answer": "C",
+  "page": 17,
+  "why": "<p>A coordinate change preserves energy in intervals but changes density height and shape.</p>",
+  "other": {
+   "A": "<p>No physical photon energy changes.</p>",
+   "B": "<p>Unit conversion does not alter temperature.</p>",
+   "D": "<p>Both forms include the same polarizations.</p>"
+  }
+ },
+ "MCQ-41": {
+  "answer": "D",
+  "page": 18,
+  "why": "<p>Pair formation introduces a new low energy scale before collective phase order.</p>",
+  "other": {
+   "A": "<p>Fermionic statistics remains essential.</p>",
+   "B": "<p>The isotope masses are close, not separated by a factor four.</p>",
+   "C": "<p>Ionization is not the superfluid mechanism.</p>"
+  }
+ },
+ "MCQ-42": {
+  "answer": "A",
+  "page": 18,
+  "why": "<p>The parameter is an order-of-magnitude degeneracy diagnostic; strong interactions determine the actual liquid transition.</p>",
+  "other": {
+   "B": "<p>Real helium retains strong correlations.</p>",
+   "C": "<p>An approximate overlap condition cannot set the exact interacting transition.</p>",
+   "D": "<p>Large overlap makes exchange more important.</p>"
+  }
+ },
+ "MCQ-43": {
+  "answer": "B",
+  "page": 18,
+  "why": "<p>Opposite spins form distinct complete spin-orbitals and can combine into an antisymmetric total state.</p>",
+  "other": {
+   "A": "<p>Spatial coincidence alone is not forbidden.</p>",
+   "C": "<p>Equal spin would repeat the complete state in the same orbital.</p>",
+   "D": "<p>The rule does not require thermal activation.</p>"
+  }
+ },
+ "MCQ-44": {
+  "answer": "D",
+  "page": 19,
+  "why": "<p>Spatial plus and minus combinations have different overlap and interaction expectation values.</p>",
+  "other": {
+   "A": "<p>Both particles are electrons with the same charge.</p>",
+   "B": "<p>There is no universal added Pauli potential.</p>",
+   "C": "<p>The level splitting belongs to the atom, not the detector.</p>"
+  }
+ },
+ "MCQ-45": {
+  "answer": "B",
+  "page": 19,
+  "why": "<p>The total state remains antisymmetric even though the spatial factor is shared and symmetric.</p>",
+  "other": {
+   "A": "<p>Chemical bonding does not suspend antisymmetry.</p>",
+   "C": "<p>The spin parts make the complete states distinct.</p>",
+   "D": "<p>Electrons remain identical across the molecule.</p>"
+  }
+ },
+ "MCQ-46": {
+  "answer": "C",
+  "page": 20,
+  "why": "<p>Statistics constrains allowed states, but the Hamiltonian determines which allowed state has lower energy.</p>",
+  "other": {
+   "A": "<p>Parity alone cannot determine a band-structure energy.</p>",
+   "B": "<p>Charge sign is shared by magnetic and nonmagnetic solids.</p>",
+   "D": "<p>Temperature matters after the underlying energy competition is known.</p>"
+  }
+ },
+ "MCQ-47": {
+  "answer": "A",
+  "page": 20,
+  "why": "<p>The total fermion state must change sign, so a symmetric spatial factor requires an antisymmetric complement.</p>",
+  "other": {
+   "B": "<p>Symmetric times symmetric violates total antisymmetry.</p>",
+   "C": "<p>Exchange symmetry fixes the combined sign.</p>",
+   "D": "<p>Allowed antisymmetric internal combinations need not vanish.</p>"
+  }
+ },
+ "MCQ-48": {
+  "answer": "C",
+  "page": 20,
+  "why": "<p>State counting gives <i>p<sub>F</sub> ∝ n<sup>1/3</sup></i>, energy density <i>∝ n<sup>5/3</sup></i>, and the same pressure scaling.</p>",
+  "other": {
+   "A": "<p>Linear scaling omits the increasing Fermi energy.</p>",
+   "B": "<p>The <i>n<sup>4/3</sup></i> form is the ultrarelativistic limit.</p>",
+   "D": "<p>Quadratic scaling is not the ideal three-dimensional Fermi result.</p>"
+  }
+ },
+ "MCQ-49": {
+  "answer": "B",
+  "page": 21,
+  "why": "<p>The total alternatives carry orthogonal records, so the exchange cross term vanishes in the unsorted coincidence.</p>",
+  "other": {
+   "A": "<p>Which-particle information reduces interference.</p>",
+   "C": "<p>Internal distinguishability does not change particle species.</p>",
+   "D": "<p>Bosonic symmetry remains, but the chosen observable has no overlapping alternatives.</p>"
+  }
+ },
+ "MCQ-50": {
+  "answer": "B",
+  "page": 21,
+  "why": "<p>At <i>x=3</i>, the exponential tail <i>1/(e<sup>3</sup>-1)≈ e<sup>−3</sup></i> is the appropriate estimate.</p>",
+  "other": {
+   "A": "<p>The <i>1/x</i> approximation requires <i>x&lt;&lt;1</i>.</p>",
+   "C": "<p>Thermal occupation decreases with energy.</p>",
+   "D": "<p>Equilibrium photon number per mode is not fixed.</p>"
+  }
+ },
+ "FRQ-01": {
+  "page": 22,
+  "why": "<p><b>(a)</b> The direct history sends input 1 to counter A and input 2 to B; the exchanged history reverses those assignments. No persistent particle label is measured. The boson amplitude is <i>a+b</i>, the fermion amplitude is <i>a-b</i>, and distinguishable records require a probability sum.</p><p><b>(b)</b> Since <i>a<sup>*</sup>b=4e<sup>iπ/3</sup></i>, <i>2Re(a<sup>*</sup>b)=8cos(π/3)=4</i>. Hence <i>P<sub>B</sub>=|a|<sup>2</sup>+|b|<sup>2</sup>+4</i>, <i>P<sub>F</sub>=|a|<sup>2</sup>+|b|<sup>2</sup>-4</i>, and <i>P<sub>D</sub>=|a|<sup>2</sup>+|b|<sup>2</sup></i>.</p><p><b>(c)</b> With <i>|a|<sup>2</sup>=|b|<sup>2</sup>=4</i>, the results are <i>P<sub>B</sub>=12</i>, <i>P<sub>D</sub>=8</i>, and <i>P<sub>F</sub>=4</i>. Comparing the identical-particle rate with the distinguishable reference isolates a <i>+4</i> or <i>-4</i> exchange contribution.</p><p><b>(d)</b> Orthogonal internal records multiply the cross term by zero. Both species then give the unsorted value <i>P<sub>D</sub>=8</i> for this observable. The particle statistics is unchanged; the complete alternatives have become distinguishable.</p>",
+  "review": "<ul><li><b>Part (a), 3 points:</b> 1 point for both assignments; 1 for identifying one complete final event; 1 for the plus/minus exchange signs.</li><li><b>Part (b), 3 points:</b> 1 point for each of the boson, fermion, and distinguishable formulas, including the correct cross-term sign.</li><li><b>Part (c), 3 points:</b> 1 point each for 12, 8, and 4 with a clear link to counter rates.</li><li><b>Part (d), 3 points:</b> 1 point for orthogonal records; 1 for removing the cross term and obtaining 8; 1 for distinguishing decoherence from a force.</li></ul><h4>Acceptable alternatives</h4><p>A phasor construction or direct complex-number multiplication earns full credit. An equivalent phase convention, basis, diagram, or normalized state earns full credit when it is declared and used consistently. A verbal derivation is acceptable only if every amplitude relation and observable implication is unambiguous.</p><h4>Common errors</h4><p>Do not add boson or fermion probabilities before combining the two assignment amplitudes. Other common errors are adding probabilities for coherent alternatives, squaring before summing amplitudes, omitting a complex conjugate, treating a global phase as measurable, and reporting a probability outside the interval from zero to one.</p>"
+ },
+ "FRQ-02": {
+  "page": 23,
+  "why": "<p><b>(a)</b> The parallel preparations <i>|+z,+z</i>⟩ and <i>|-z,-z</i>⟩ have identical spin records under direct and exchanged assignments, so their equal spatial amplitudes interfere antisymmetrically. For opposite spins, direct and exchanged alternatives end in orthogonal ordered spin records and do not interfere when spin is ignored.</p><p><b>(b)</b> Each parallel-spin subensemble gives <i>|a-a|<sup>2</sup>=0</i>. Each opposite-spin subensemble gives the distinguishable sum <i>|a|<sup>2</sup>+|a|<sup>2</sup>=2|a|<sup>2</sup></i>. The latter result is a probability sum over orthogonal spin records, not a coherent spatial sum.</p><p><b>(c)</b> The unpolarized average is <i>[0+2|a|<sup>2</sup>+2|a|<sup>2</sup>+0]/4=|a|<sup>2</sup></i>. A spinless or fully polarized fermion beam gives zero at this symmetric angle, while the distinguishable reference is <i>2|a|<sup>2</sup></i>.</p><p><b>(d)</b> Full polarization selects one parallel-spin sector, restoring complete fermion cancellation. Rotate or depolarize the source and monitor the ninety-degree coincidence rate; its dependence on measured polarization tests the spin qualification.</p>",
+  "review": "<ul><li><b>Part (a), 3 points:</b> 1 point for the two parallel sectors; 1 for the two opposite sectors; 1 for explaining record orthogonality.</li><li><b>Part (b), 3 points:</b> 1 point for zero in parallel sectors; 1 for <i>2|a|<sup>2</sup></i> in opposite sectors; 1 for the correct addition rule.</li><li><b>Part (c), 3 points:</b> 1 point for the one-quarter average; 1 for <i>|a|<sup>2</sup></i>; 1 for both requested comparisons.</li><li><b>Part (d), 3 points:</b> 1 point for selecting a parallel sector; 1 for zero; 1 for a measurable polarization scan.</li></ul><h4>Acceptable alternatives</h4><p>A density-matrix trace over spin is an acceptable equivalent derivation. An equivalent phase convention, basis, diagram, or normalized state earns full credit when it is declared and used consistently. A verbal derivation is acceptable only if every amplitude relation and observable implication is unambiguous.</p><h4>Common errors</h4><p>Do not average spin amplitudes from mutually exclusive source preparations. Other common errors are adding probabilities for coherent alternatives, squaring before summing amplitudes, omitting a complex conjugate, treating a global phase as measurable, and reporting a probability outside the interval from zero to one.</p>"
+ },
+ "FRQ-03": {
+  "page": 23,
+  "why": "<p><b>(a)</b> Every constituent-fermion exchange contributes minus one. Composite A gives <i>(-1)<sup>4</sup>=+1</i> and behaves bosonically; composite B gives <i>(-1)<sup>5</sup>=-1</i> and behaves fermionically, provided the internal state remains unchanged and unresolved.</p><p><b>(b)</b> An alpha particle has two protons and two neutrons, so its four-fermion nuclear exchange parity is even. A neutral helium-4 atom adds two electrons for six total and remains bosonic. Helium-3 has three nucleons plus two electrons, an odd total, and is fermionic.</p><p><b>(c)</b> The constituent calculation assumes the statistics of the constituents and multiplies their signs. It predicts a composite's low-energy exchange behavior. The theorem linking an elementary particle's spin to its statistics requires relativistic locality and is not obtained from <i>P<sub>12</sub><sup>2</sup>=I</i> alone.</p><p><b>(d)</b> Resolved excitation, breakup, or distinct internal records can make different exchange histories distinguishable or populate several channels. Energy-dependent loss of bunching or the opening of breakup products would signal failure of the single-composite model.</p>",
+  "review": "<ul><li><b>Part (a), 3 points:</b> 1 point for one sign per constituent exchange; 1 for even parity; 1 for odd parity.</li><li><b>Part (b), 3 points:</b> 1 point each for alpha, helium-4, and helium-3 with correct constituent counts.</li><li><b>Part (c), 3 points:</b> 1 point for stating the result is composite-level; 1 for the theorem's relativistic scope; 1 for avoiding circular derivation.</li><li><b>Part (d), 3 points:</b> 1 point for resolved structure; 1 for distinguishability or breakup; 1 for a concrete observable.</li></ul><h4>Acceptable alternatives</h4><p>Counting total half-integer-spin constituents rather than naming nucleons and electrons is acceptable. An equivalent phase convention, basis, diagram, or normalized state earns full credit when it is declared and used consistently. A verbal derivation is acceptable only if every amplitude relation and observable implication is unambiguous.</p><h4>Common errors</h4><p>Do not classify a composite from only its electrons or only its nucleus when the whole atom is exchanged. Other common errors are adding probabilities for coherent alternatives, squaring before summing amplitudes, omitting a complex conjugate, treating a global phase as measurable, and reporting a probability outside the interval from zero to one.</p>"
+ },
+ "FRQ-04": {
+  "page": 24,
+  "why": "<p><b>(a)</b> Use <i>|Φ</i>⟩<i>=|a</i>⟩<i>|b</i>⟩<i>+|b</i>⟩<i>|a</i>⟩. The two self-products are one each. The cross products are ⟨ <i>a|b</i>⟩⟨ <i>b|a</i>⟩<i>=|s|<sup>2</sup></i> and its equal partner.</p><p><b>(b)</b> Therefore ⟨<i>Φ|Φ</i>⟩<i>=2+2|s|<sup>2</sup>=2(1+|s|<sup>2</sup>)</i>, so <i>|Ψ<sub>B</sub></i>⟩<i>=|Φ</i>⟩<i>/√(2(1+|s|<sup>2</sup>))</i>. This recomputation is essential because the product terms are not orthogonal.</p><p><b>(c)</b> For <i>s=1/2</i>, the denominator is <i>√(5/2)</i>, so the coefficient is <i>√(2/5)</i>. At <i>s=0</i> it becomes <i>1/√(2)</i>. At <i>s=1</i>, the numerator is twice one product and the coefficient reduces it to that normalized product.</p><p><b>(d)</b> If the complete internal states are orthogonal, their overlap multiplies the spatial exchange term by zero. An unsorted detector then loses the exchange cross term despite unchanged spatial overlap. Sorting or erasing the marker can reveal different conditional correlations.</p>",
+  "review": "<ul><li><b>Part (a), 3 points:</b> 1 point for the symmetric numerator; 1 for two self-products; 1 for two cross-products.</li><li><b>Part (b), 3 points:</b> 1 point for each self contribution; 1 for <i>2|s|<sup>2</sup></i>; 1 for the final square-root denominator.</li><li><b>Part (c), 3 points:</b> 1 point for <i>√(2/5)</i>; 1 for the orthogonal limit; 1 for the identical-state limit.</li><li><b>Part (d), 3 points:</b> 1 point for complete-state overlap; 1 for a zero cross term; 1 for a conditional marker test.</li></ul><h4>Acceptable alternatives</h4><p>A creation-operator construction in nonorthogonal modes is acceptable if commutators and normalization are handled explicitly. An equivalent phase convention, basis, diagram, or normalized state earns full credit when it is declared and used consistently. A verbal derivation is acceptable only if every amplitude relation and observable implication is unambiguous.</p><h4>Common errors</h4><p>Do not substitute <i>s=1/2</i> after using an orthogonal-mode normalization. Other common errors are adding probabilities for coherent alternatives, squaring before summing amplitudes, omitting a complex conjugate, treating a global phase as measurable, and reporting a probability outside the interval from zero to one.</p>"
+ },
+ "FRQ-05": {
+  "page": 25,
+  "why": "<p><b>(a)</b> Define the unordered coincidence once. For distinguishable particles, the two source-to-detector assignments end in orthogonal identity records, so their probabilities add: <i>P<sub>D</sub>=|a|<sup>2</sup>+|a|<sup>2</sup>=2|a|<sup>2</sup></i>.</p><p><b>(b)</b> For identical bosons, no identity record separates the assignments. Their amplitudes therefore add, giving <i>P<sub>B</sub>=|a+a|<sup>2</sup>=4|a|<sup>2</sup></i>. No additional factor of one half is applied because the coarse-grained event was already defined once; adding such a factor would import a second counting convention.</p><p><b>(c)</b> The enhancement is <i>P<sub>B</sub>/P<sub>D</sub>=4|a|<sup>2</sup>/(2|a|<sup>2</sup>)=2</i>. For <i>|a|<sup>2</sup>=0.01</i>, <i>P<sub>D</sub>=0.02</i> and <i>P<sub>B</sub>=0.04</i>.</p><p><b>(d)</b> At separated directions the direct and exchanged products generally have different amplitudes, so one must use <i>P<sub>B</sub>=|a<sub>1</sub>b<sub>2</sub>+a<sub>2</sub>b<sub>1</sub>|<sup>2</sup></i>, not the equal-amplitude shortcut <i>|a+a|<sup>2</sup></i>. Orthogonal outgoing directions by themselves do not reveal which identical particle followed which assignment, so the exchange cross term generally remains. It vanishes only when an actual orthogonal identity, internal-state, or apparatus record distinguishes the two complete assignments.</p>",
+  "review": "<ul><li><b>Part (a), 3 points:</b> 1 point for two exclusive assignments; 1 for <i>2|a|<sup>2</sup></i>; 1 for declaring ordered versus unordered counting.</li><li><b>Part (b), 3 points:</b> 1 point for <i>2a</i>; 1 for <i>4|a|<sup>2</sup></i>; 1 for explaining why the once-defined coarse-grained event gets no extra factor.</li><li><b>Part (c), 3 points:</b> 1 point for factor two; 1 for 0.02 reference; 1 for 0.04 boson result.</li><li><b>Part (d), 3 points:</b> 1 point for <i>|a<sub>1</sub>b<sub>2</sub>+a<sub>2</sub>b<sub>1</sub>|<sup>2</sup></i>; 1 for explaining that separated directions invalidate the equal-amplitude approximation rather than automatically removing interference; 1 for requiring an orthogonal identity, internal, or apparatus record before the cross term vanishes.</li></ul><h4>Acceptable alternatives</h4><p>A normalized correlation-function derivation of the same factor is acceptable. An equivalent phase convention, basis, diagram, or normalized state earns full credit when it is declared and used consistently. A verbal derivation is acceptable only if every amplitude relation and observable implication is unambiguous.</p><h4>Common errors</h4><p>Do not divide <i>P<sub>B</sub>=4|a|<sup>2</sup></i> by two after the coarse-grained event has already been defined once, and do not compare it with the one-assignment value instead of <i>P<sub>D</sub>=2|a|<sup>2</sup></i>. Other common errors are adding probabilities for coherent alternatives, squaring before summing amplitudes, omitting a complex conjugate, treating a global phase as measurable, and reporting a probability outside the interval from zero to one.</p>"
+ },
+ "FRQ-06": {
+  "page": 26,
+  "why": "<p><b>(a)</b> There are <i>4!=24</i> assignments. Equal boson amplitudes add coherently, and after using the same unordered-event convention the probability is enhanced by <i>4!=24</i> relative to distinguishable particles.</p><p><b>(b)</b> The four-particle enhancement divided by the three-particle enhancement is <i>4!/3!=4</i>. Thus adding one boson to occupation three multiplies the probability or rate by four.</p><p><b>(c)</b> The amplitude coefficient is the square root, <i>a</i><sup>†</sup><i>|3</i>⟩<i>=2|4</i>⟩. Repeated creation gives coefficients <i>√(1)√(2)√(3)√(4)=√(24)=√(4!)</i>.</p><p><b>(d)</b> The state is <i>(a<sub>a</sub></i><sup>†</sup><i>)<sup>3</sup>(a<sub>b</sub></i><sup>†</sup><i>)<sup>2</sup>|0</i>⟩<i>/√(3!2!)</i>. Creation in mode <i>a</i> has coefficient <i>√(4)=2</i>; creation in mode <i>b</i> has coefficient <i>√(3)</i>.</p>",
+  "review": "<ul><li><b>Part (a), 3 points:</b> 1 point for 24 permutations; 1 for coherent addition; 1 for the enhancement ratio 24.</li><li><b>Part (b), 3 points:</b> 1 point for the factorial ratio; 1 for cancellation of <i>3!</i>; 1 for rate factor four.</li><li><b>Part (c), 3 points:</b> 1 point for amplitude two; 1 for the product of square roots; 1 for <i>√(4!)</i>.</li><li><b>Part (d), 3 points:</b> 1 point for the two-mode state; 1 for coefficient two; 1 for coefficient <i>√(3)</i>.</li></ul><h4>Acceptable alternatives</h4><p>An induction using the bosonic commutator is acceptable for part (c). An equivalent phase convention, basis, diagram, or normalized state earns full credit when it is declared and used consistently. A verbal derivation is acceptable only if every amplitude relation and observable implication is unambiguous.</p><h4>Common errors</h4><p>Do not use <i>n+1</i> as an amplitude or <i>√(n+1)</i> as a rate. Other common errors are adding probabilities for coherent alternatives, squaring before summing amplitudes, omitting a complex conjugate, treating a global phase as measurable, and reporting a probability outside the interval from zero to one.</p>"
+ },
+ "FRQ-07": {
+  "page": 27,
+  "why": "<p><b>(a)</b> Emission is <i>|e;8</i>⟩<i>→|g;9</i>⟩. Its reverse is <i>|g;9</i>⟩<i>→|e;8</i>⟩. The paired transitions connect the same occupation numbers and matter levels in opposite directions.</p><p><b>(b)</b> Emission uses <i>a</i><sup>†</sup><i>|8</i>⟩<i>=3|9</i>⟩; reverse absorption uses <i>a|9</i>⟩<i>=3|8</i>⟩. Hermiticity gives ⟨ <i>g;9|H|e;8</i>⟩<i>=</i>⟨ <i>e;8|H|g;9</i>⟩<i><sup>*</sup></i>, so their magnitudes are equal.</p><p><b>(c)</b> Each field amplitude factor is three and each field rate factor is nine. If absorption instead began from eight photons, its amplitude would be <i>√(8)</i> and rate eight, because that is a different pair of number states.</p><p><b>(d)</b> For emission from occupation eight, rate factor nine equals one spontaneous plus eight stimulated. At large <i>n</i>, <i>n+1</i> and <i>n</i> differ by a small fraction <i>1/n</i>, so induced emission and absorption approach the same classical intensity scaling.</p>",
+  "review": "<ul><li><b>Part (a), 3 points:</b> 1 point for the emission state pair; 1 for the reverse pair; 1 for recognizing they connect 8 and 9.</li><li><b>Part (b), 3 points:</b> 1 point for each ladder action; 1 for the conjugate matrix-element relation.</li><li><b>Part (c), 3 points:</b> 1 point for amplitude three; 1 for rate nine; 1 for distinguishing absorption from an eight-photon initial state.</li><li><b>Part (d), 3 points:</b> 1 point for the spontaneous one; 1 for eight stimulated units; 1 for the <i>1/n</i> relative difference.</li></ul><h4>Acceptable alternatives</h4><p>A diagram with correctly labelled number states and conjugate arrows is acceptable. An equivalent phase convention, basis, diagram, or normalized state earns full credit when it is declared and used consistently. A verbal derivation is acceptable only if every amplitude relation and observable implication is unambiguous.</p><h4>Common errors</h4><p>Do not compare emission from <i>n</i> with absorption from <i>n</i>; exact reverse processes connect <i>n</i> and <i>n+1</i>. Other common errors are adding probabilities for coherent alternatives, squaring before summing amplitudes, omitting a complex conjugate, treating a global phase as measurable, and reporting a probability outside the interval from zero to one.</p>"
+ },
+ "FRQ-08": {
+  "page": 28,
+  "why": "<p><b>(a)</b> Stimulated emission scales as <i>N<sub>e</sub> n=600×25=15,000</i>. Absorption scales as <i>N<sub>g</sub> n=400×25=10,000</i>. Spontaneous emission into the chosen mode contributes <i>N<sub>e</sub>=600</i>, corresponding to the one in <i>n+1</i>.</p><p><b>(b)</b> The net stimulated factor is <i>15,000-10,000=5,000</i>. Including the spontaneous contribution gives total downward-minus-upward factor <i>15,600-10,000=5,600</i>.</p><p><b>(c)</b> The positive stimulated difference means the occupied mode is amplified. For equal degeneracies and equal coupling magnitudes, small-signal stimulated gain requires <i>N<sub>e</sub>&gt;N<sub>g</sub></i>. Spontaneous emission can seed a mode but is not itself the coefficient multiplying the existing intensity.</p><p><b>(d)</b> A loss of 6,000 exceeds the 5,000 stimulated-gain factor and also exceeds the stated 5,600 total event excess. The device is below this simplified threshold. A real threshold must compare rates with common coupling and time units.</p>",
+  "review": "<ul><li><b>Part (a), 3 points:</b> 1 point each for 15,000 stimulated emission, 10,000 absorption, and 600 spontaneous units.</li><li><b>Part (b), 3 points:</b> 1 point for 5,000; 1 for 15,600 downward total; 1 for 5,600 net total.</li><li><b>Part (c), 3 points:</b> 1 point for positive gain; 1 for <i>N<sub>e</sub>&gt;N<sub>g</sub></i>; 1 for separating seed from intensity gain.</li><li><b>Part (d), 3 points:</b> 1 point for comparison with 6,000; 1 for below threshold; 1 for the common-rate qualification.</li></ul><h4>Acceptable alternatives</h4><p>Including explicit Einstein coefficients is acceptable if the same coefficient is used consistently. An equivalent phase convention, basis, diagram, or normalized state earns full credit when it is declared and used consistently. A verbal derivation is acceptable only if every amplitude relation and observable implication is unambiguous.</p><h4>Common errors</h4><p>Do not square the occupation rate factors or count spontaneous emission as proportional to <i>n</i>. Other common errors are adding probabilities for coherent alternatives, squaring before summing amplitudes, omitting a complex conjugate, treating a global phase as measurable, and reporting a probability outside the interval from zero to one.</p>"
+ },
+ "FRQ-09": {
+  "page": 29,
+  "why": "<p><b>(a)</b> Absorption needs a lower-state atom and one photon, giving <i>N<sub>g</sub>n̄</i>. Downward emission acts on an upper-state atom and contains both stimulated occupation and vacuum creation, giving <i>N<sub>e</sub>(n̄+1)</i>. Equal coupling magnitudes follow from reverse-process conjugacy.</p><p><b>(b)</b> Set <i>N<sub>g</sub>n̄=N<sub>e</sub>(n̄+1)</i>. Divide by <i>N<sub>g</sub></i>, substitute <i>N<sub>e</sub>/N<sub>g</sub>=e<sup>−x</sup></i>, and collect terms: <i>n̄(1-e<sup>−x</sup>)=e<sup>−x</sup></i>. Thus <i>n̄=e<sup>−x</sup>/(1-e<sup>−x</sup>)=1/(e<sup>x</sup>-1)</i>.</p><p><b>(c)</b> For <i>e<sup>x</sup>=3</i>, <i>n̄=1/(3-1)=1/2</i>. Geometric probabilities are <i>P<sub>n</sub>=(1-q)q<sup>n</sup></i> with <i>q=e<sup>−x</sup>=1/3</i>; their mean is <i>q/(1-q)=1/2</i>.</p><p><b>(d)</b> Without the one, balance becomes <i>N<sub>g</sub>n̄=N<sub>e</sub>n̄</i>. For nonzero occupation it would demand <i>N<sub>g</sub>=N<sub>e</sub></i>, contrary to the Boltzmann ratio at finite positive energy, while <i>n̄=0</i> would be a trivial solution at every temperature. Spontaneous emission closes the equilibrium relation.</p>",
+  "review": "<ul><li><b>Part (a), 3 points:</b> 1 point for photon-dependent absorption; 1 for stimulated emission; 1 for the spontaneous one.</li><li><b>Part (b), 3 points:</b> 1 point for the balance equation; 1 for collecting <i>n̄</i>; 1 for the Planck result.</li><li><b>Part (c), 3 points:</b> 1 point for one half; 1 for the normalized geometric distribution; 1 for its mean.</li><li><b>Part (d), 3 points:</b> 1 point for the altered equation; 1 for its incorrect population demand; 1 for explaining the trivial zero solution.</li></ul><h4>Acceptable alternatives</h4><p>A partition-function derivation may replace the geometric-series calculation in part (c). An equivalent phase convention, basis, diagram, or normalized state earns full credit when it is declared and used consistently. A verbal derivation is acceptable only if every amplitude relation and observable implication is unambiguous.</p><h4>Common errors</h4><p>Do not use the Fermi-Dirac plus sign in the denominator. Other common errors are adding probabilities for coherent alternatives, squaring before summing amplitudes, omitting a complex conjugate, treating a global phase as measurable, and reporting a probability outside the interval from zero to one.</p>"
+ },
+ "FRQ-10": {
+  "page": 29,
+  "why": "<p><b>(a)</b> Periodic boundary conditions require <i>k<sub>i</sub>=2π n<sub>i</sub>/L</i>. Adjacent grid points are separated by <i>2π/L</i> in each direction, so the cell volume is <i>(2π/L)<sup>3</sup>=(2π)<sup>3</sup>/V</i>.</p><p><b>(b)</b> The shell volume is <i>4π k<sup>2</sup>dk</i>. Multiplying by <i>V/(2π)<sup>3</sup></i> and by two polarizations gives <i>dN=V k<sup>2</sup>dk/π<sup>2</sup></i>, hence <i>dN/V=k<sup>2</sup>dk/π<sup>2</sup></i>.</p><p><b>(c)</b> Since <i>dk=dω/c</i> and <i>k<sup>2</sup>=ω<sup>2</sup>/c<sup>2</sup></i>, <i>dN/V=ω<sup>2</sup>dω/(π<sup>2</sup>c<sup>3</sup>)</i>. Therefore <i>g(ω)</i> has units of time per volume, appropriate for modes per volume per angular-frequency interval.</p><p><b>(d)</b> Standing waves count only positive component indices but encode opposite travelling directions in sine and cosine patterns; consistent boundary counting gives the same bulk density. A small cavity has discrete resonances and a frequency-dependent local density rather than a smooth continuum.</p>",
+  "review": "<ul><li><b>Part (a), 3 points:</b> 1 point for each component spacing; 1 for multiplying three spacings; 1 for <i>(2π)<sup>3</sup>/V</i>.</li><li><b>Part (b), 3 points:</b> 1 point for the shell; 1 for two polarizations; 1 for <i>k<sup>2</sup>dk/π<sup>2</sup></i>.</li><li><b>Part (c), 3 points:</b> 1 point for substituting <i>k</i>; 1 for substituting <i>dk</i>; 1 for formula and dimensions.</li><li><b>Part (d), 3 points:</b> 1 point for consistent standing-wave counting; 1 for the bulk-limit agreement; 1 for discrete small-cavity modes.</li></ul><h4>Acceptable alternatives</h4><p>Counting an octant of standing-wave <i>k</i>-space is acceptable when all degeneracy factors are explicit. An equivalent phase convention, basis, diagram, or normalized state earns full credit when it is declared and used consistently. A verbal derivation is acceptable only if every amplitude relation and observable implication is unambiguous.</p><h4>Common errors</h4><p>Do not omit polarization or mix angular frequency with ordinary frequency without a <i>2π</i> conversion. Other common errors are adding probabilities for coherent alternatives, squaring before summing amplitudes, omitting a complex conjugate, treating a global phase as measurable, and reporting a probability outside the interval from zero to one.</p>"
+ },
+ "FRQ-11": {
+  "page": 30,
+  "why": "<p><b>(a)</b> The mode density is <i>ω<sup>2</sup>/(π<sup>2</sup>c<sup>3</sup>)</i>, energy per photon is ℏ<i>ω</i>, and mean occupation is <i>1/(e<sup>x</sup>-1)</i>. Their product gives the stated energy density.</p><p><b>(b)</b> For <i>x&lt;&lt;1</i>, <i>e<sup>x</sup>-1≈ x</i>. Thus <i>u≈</i>ℏ<i>ω<sup>3</sup>/(π<sup>2</sup>c<sup>3</sup>x)=k<sub>B</sub>Tω<sup>2</sup>/(π<sup>2</sup>c<sup>3</sup>)</i>. Planck's constant cancels, as required in the classical low-frequency limit.</p><p><b>(c)</b> For <i>x&gt;&gt;1</i>, <i>e<sup>x</sup>-1≈ e<sup>x</sup></i>, so <i>u≈</i>ℏ<i>ω<sup>3</sup>e<sup>−x</sup>/(π<sup>2</sup>c<sup>3</sup>)</i>. At <i>x=0.05</i>, the low-frequency occupation <i>1/x=20</i> is close to the exact <i>1/(e<sup>0.05</sup>-1)≈19.5</i>. At <i>x=8</i>, the Wien factor <i>e<sup>−8</sup></i> is accurate.</p><p><b>(d)</b> Classical equipartition assigns about <i>k<sub>B</sub>T</i> to every mode while the number of modes grows as <i>ω<sup>2</sup></i>, making the frequency integral diverge. The Bose occupation factor becomes exponentially small at high photon energy and renders the integral finite.</p>",
+  "review": "<ul><li><b>Part (a), 3 points:</b> 1 point each for mode density, photon energy, and occupation.</li><li><b>Part (b), 3 points:</b> 1 point for the expansion; 1 for substitution; 1 for the final Rayleigh-Jeans form.</li><li><b>Part (c), 3 points:</b> 1 point for the Wien form; 1 for the <i>x=0.05</i> comparison; 1 for the <i>x=8</i> comparison.</li><li><b>Part (d), 3 points:</b> 1 point for equipartition; 1 for growing mode count and divergence; 1 for exponential occupation suppression.</li></ul><h4>Acceptable alternatives</h4><p>Comparisons may use ratios to the exact Planck function rather than the quoted decimal estimates. An equivalent phase convention, basis, diagram, or normalized state earns full credit when it is declared and used consistently. A verbal derivation is acceptable only if every amplitude relation and observable implication is unambiguous.</p><h4>Common errors</h4><p>Do not use the small-<i>x</i> expansion in the high-frequency tail. Other common errors are adding probabilities for coherent alternatives, squaring before summing amplitudes, omitting a complex conjugate, treating a global phase as measurable, and reporting a probability outside the interval from zero to one.</p>"
+ },
+ "FRQ-12": {
+  "page": 31,
+  "why": "<p><b>(a)</b> Differentiate <i>ω=2π c/λ</i>: <i>dω/dλ=-2π c/λ<sup>2</sup></i>. The density uses the magnitude <i>2π c/λ<sup>2</sup></i>.</p><p><b>(b)</b> Energy conservation in paired intervals gives <i>u<sub>λ</sub>=u<sub>ω</sub>|dω/dλ|</i>. Substitution yields <i>u<sub>λ</sub>=8π hc/[λ<sup>5</sup>(e<sup>hc/(λ k</sup><sub>B</sub><sup>T)</sup>-1)]</i> for energy density per wavelength, using ℏ<i>(2π)=h</i>.</p><p><b>(c)</b> The multiplicative <i>1/λ<sup>2</sup></i> Jacobian changes the shape before maximization. The condition <i>du<sub>λ</sub>/dλ=0</i> is therefore not obtained by reciprocal substitution into <i>du<sub>ω</sub>/dω=0</i>.</p><p><b>(d)</b> Equal wavelength intervals correspond to unequal frequency intervals. Counts per bin must be divided by the bin width in the chosen variable or transformed with the Jacobian; otherwise the plotted heights mix density with changing bin size.</p>",
+  "review": "<ul><li><b>Part (a), 3 points:</b> 1 point for differentiation; 1 for the minus sign; 1 for the absolute Jacobian.</li><li><b>Part (b), 3 points:</b> 1 point for interval conservation; 1 for substitution; 1 for the <i>λ<sup>−5</sup></i> Planck form.</li><li><b>Part (c), 3 points:</b> 1 point for the Jacobian shape change; 1 for distinct derivative conditions; 1 for rejecting reciprocal peak mapping.</li><li><b>Part (d), 3 points:</b> 1 point for unequal mapped bins; 1 for dividing by bin width; 1 for the distortion explanation.</li></ul><h4>Acceptable alternatives</h4><p>A derivation beginning with ordinary-frequency radiance is acceptable if its measure and constants are consistent. An equivalent phase convention, basis, diagram, or normalized state earns full credit when it is declared and used consistently. A verbal derivation is acceptable only if every amplitude relation and observable implication is unambiguous.</p><h4>Common errors</h4><p>Do not merely replace <i>ω</i> by <i>2π c/λ</i> while leaving the density unchanged. Other common errors are adding probabilities for coherent alternatives, squaring before summing amplitudes, omitting a complex conjugate, treating a global phase as measurable, and reporting a probability outside the interval from zero to one.</p>"
+ },
+ "FRQ-13": {
+  "page": 32,
+  "why": "<p><b>(a)</b> Use <i>ω=(k<sub>B</sub>T/</i>ℏ<i>)x</i> and <i>dω=(k<sub>B</sub>T/</i>ℏ<i>)dx</i>. The product ℏ<i>ω<sup>3</sup>dω</i> becomes <i>(k<sub>B</sub>T)<sup>4</sup>x<sup>3</sup>dx/</i>ℏ<i><sup>3</sup></i>.</p><p><b>(b)</b> The integral is <i>U/V=(k<sub>B</sub>T)<sup>4</sup>/(π<sup>2</sup></i>ℏ<i><sup>3</sup>c<sup>3</sup>)∫<sub>0</sub><sup>∞</sup> x<sup>3</sup>/(e<sup>x</sup>-1) dx</i>. The remaining integral is dimensionless and independent of temperature.</p><p><b>(c)</b> Therefore total equilibrium radiation energy density is proportional to <i>T<sup>4</sup></i>. For isotropic radiation, the outward flux through a small surface is <i>c/4</i> times the energy density, so ideal blackbody flux also scales as <i>T<sup>4</sup></i>.</p><p><b>(d)</b> A real detector or material may weight only a moving portion of the spectrum. If emissivity varies with frequency, temperature shifts the Planck peak through regions with different weights, producing an effective band-limited scaling unlike the universal bolometric law.</p>",
+  "review": "<ul><li><b>Part (a), 3 points:</b> 1 point for <i>ω(x)</i>; 1 for <i>dω</i>; 1 for the four extracted temperature factors.</li><li><b>Part (b), 3 points:</b> 1 point for the full prefactor; 1 for the correct dimensionless integrand; 1 for temperature independence of the integral.</li><li><b>Part (c), 3 points:</b> 1 point for <i>T<sup>4</sup></i>; 1 for isotropic angular averaging; 1 for the <i>c/4</i> flux relation.</li><li><b>Part (d), 3 points:</b> 1 point for frequency-dependent emissivity; 1 for peak shifting; 1 for band-limited effective scaling.</li></ul><h4>Acceptable alternatives</h4><p>The exact integral <i>π<sup>4</sup>/15</i> may be supplied but is not required. An equivalent phase convention, basis, diagram, or normalized state earns full credit when it is declared and used consistently. A verbal derivation is acceptable only if every amplitude relation and observable implication is unambiguous.</p><h4>Common errors</h4><p>Do not infer <i>T<sup>4</sup></i> from dimensional analysis while omitting the dimensionless change of variable. Other common errors are adding probabilities for coherent alternatives, squaring before summing amplitudes, omitting a complex conjugate, treating a global phase as measurable, and reporting a probability outside the interval from zero to one.</p>"
+ },
+ "FRQ-14": {
+  "page": 33,
+  "why": "<p><b>(a)</b> Since <i>λ<sub>th</sub>=h/√(2π mk<sub>B</sub>T)</i>, it scales as <i>T<sup>−1/2</sup></i>. At fixed density, <i>nλ<sub>th</sub><sup>3</sup></i> scales as <i>T<sup>−3/2</sup></i>.</p><p><b>(b)</b> Cooling by a factor four multiplies the parameter by <i>4<sup>3/2</sup>=8</i>, giving <i>0.30×8=2.4</i>. A value of order one or larger indicates substantial wave-packet overlap and important exchange effects.</p><p><b>(c)</b> Liquid helium is dense and strongly interacting. The overlap parameter is a diagnostic, not an equality defining the transition. Correlations deplete the simple condensate, and the phase boundary depends on the full many-body free energy and excitation spectrum.</p><p><b>(d)</b> Examples include the critical velocity set by phonon-roton and vortex creation, the heat capacity near the transition, quantized vortex response, and second-sound propagation. Any two with a link to interactions earn credit.</p>",
+  "review": "<ul><li><b>Part (a), 3 points:</b> 1 point for <i>T<sup>−1/2</sup></i>; 1 for cubing; 1 for <i>T<sup>−3/2</sup></i>.</li><li><b>Part (b), 3 points:</b> 1 point for factor eight; 1 for 2.4; 1 for the order-one overlap interpretation.</li><li><b>Part (c), 3 points:</b> 1 point for strong interactions; 1 for nonexact threshold; 1 for nonunit condensate/correlations.</li><li><b>Part (d), 3 points:</b> 1 point for each of two valid observables; 1 point for connecting at least one to the excitation spectrum.</li></ul><h4>Acceptable alternatives</h4><p>A different conventional thermal-wavelength factor is acceptable if the same scaling is retained. An equivalent phase convention, basis, diagram, or normalized state earns full credit when it is declared and used consistently. A verbal derivation is acceptable only if every amplitude relation and observable implication is unambiguous.</p><h4>Common errors</h4><p>Do not write <i>nλ<sup>3</sup>=1</i> as an exact interacting-liquid transition law. Other common errors are adding probabilities for coherent alternatives, squaring before summing amplitudes, omitting a complex conjugate, treating a global phase as measurable, and reporting a probability outside the interval from zero to one.</p>"
+ },
+ "FRQ-15": {
+  "page": 34,
+  "why": "<p><b>(a)</b> Returning to the same point must leave <i>Ψ</i> unchanged, so <i>Δφ=2πℓ</i> with integer <i>ℓ</i>. A noninteger winding would make the order parameter multivalued.</p><p><b>(b)</b> Integrating velocity gives <i>∮</i> <b><i>v</i></b> <i>· d</i> <b><i>l</i></b> <i>=(</i>ℏ<i>/m)2πℓ=ℓ h/m</i>. For circular flow, <i>2π rv=ℓ h/m</i>, hence <i>v=ℓ h/(2π mr)</i>.</p><p><b>(c)</b> At one millimetre and <i>ℓ=1</i>, <i>v=h/[2π m<sub>4</sub>(1.0×10<sup>−3</sup> m)]</i>. Using <i>h=6.62607015×10<sup>−34</sup> J s</i> and the stated mass gives <i>v≈1.59×10<sup>−5</sup> m/s</i>. Outside the vortex core, the speed falls as <i>1/r</i>.</p><p><b>(d)</b> Persistent flow is protected while no allowed excitation can carry away the required energy and momentum. Above a geometry- and interaction-dependent threshold, vortices or other excitations can be created, allowing phase slips and converting organized flow energy into excitations.</p>",
+  "review": "<ul><li><b>Part (a), 3 points:</b> 1 point for single-valuedness; 1 for <i>2πℓ</i>; 1 for integer winding.</li><li><b>Part (b), 3 points:</b> 1 point for integrating the gradient; 1 for <i>ℓ h/m</i>; 1 for the circular speed.</li><li><b>Part (c), 3 points:</b> 1 point for substituting <i>r</i> and <i>m<sub>4</sub></i>; 1 for <i>1.59×10<sup>−5</sup> m/s</i> within rounding; 1 for <i>1/r</i> scaling.</li><li><b>Part (d), 3 points:</b> 1 point for excitation threshold; 1 for vortex or phase-slip production; 1 for the dissipation mechanism.</li></ul><h4>Acceptable alternatives</h4><p>A result between <i>1.58×10<sup>−5</sup></i> and <i>1.60×10<sup>−5</sup> m/s</i> earns full numerical credit. An equivalent phase convention, basis, diagram, or normalized state earns full credit when it is declared and used consistently. A verbal derivation is acceptable only if every amplitude relation and observable implication is unambiguous.</p><h4>Common errors</h4><p>Do not claim zero viscosity forbids every possible dissipative excitation. Other common errors are adding probabilities for coherent alternatives, squaring before summing amplitudes, omitting a complex conjugate, treating a global phase as measurable, and reporting a probability outside the interval from zero to one.</p>"
+ },
+ "FRQ-16": {
+  "page": 34,
+  "why": "<p><b>(a)</b> Helium-4 has four nucleons plus two electrons, six constituent fermions, and is bosonic. Helium-3 has three nucleons plus two electrons, five constituent fermions, and is fermionic when internal structure is unresolved.</p><p><b>(b)</b> Bosonic symmetry permits many helium-4 atoms to participate in one coherent order parameter. Identical unpaired helium-3 atoms must occupy distinct complete states and form a Fermi system instead.</p><p><b>(c)</b> At sufficiently low temperature, attractive many-body interactions pair helium-3 fermions. A pair contains an even number of fermions and can form a bosonic collective condensate. Pair binding and phase coherence introduce a much smaller temperature scale than helium-4's direct bosonic ordering.</p><p><b>(d)</b> Measure flow, heat capacity, or transition signatures in samples of the two isotopes under comparable pressure and geometry. A large separation of transition temperatures despite similar chemical potentials and forces identifies quantum statistics and pairing as decisive variables.</p>",
+  "review": "<ul><li><b>Part (a), 3 points:</b> 1 point for each constituent count; 1 for both classifications.</li><li><b>Part (b), 3 points:</b> 1 point for helium-4 common occupation; 1 for helium-3 exclusion; 1 for distinct-state filling.</li><li><b>Part (c), 3 points:</b> 1 point for fermion pairing; 1 for even composite parity; 1 for the lower energy scale.</li><li><b>Part (d), 3 points:</b> 1 point for a controlled isotope comparison; 1 for a measurable transition/flow response; 1 for the statistics inference.</li></ul><h4>Acceptable alternatives</h4><p>Nuclear-spin language is acceptable if total atomic statistics remains correct. An equivalent phase convention, basis, diagram, or normalized state earns full credit when it is declared and used consistently. A verbal derivation is acceptable only if every amplitude relation and observable implication is unambiguous.</p><h4>Common errors</h4><p>Do not call an individual helium-3 atom a boson merely because helium-3 can become superfluid. Other common errors are adding probabilities for coherent alternatives, squaring before summing amplitudes, omitting a complex conjugate, treating a global phase as measurable, and reporting a probability outside the interval from zero to one.</p>"
+ },
+ "FRQ-17": {
+  "page": 35,
+  "why": "<p><b>(a)</b> Hydrogen occupies <i>|1s,+z</i>⟩ or an equivalent spin choice. Helium occupies <i>|1s,+z</i>⟩ and <i>|1s,-z</i>⟩. Lithium retains those two and places its third electron in the next available spatial orbital, conventionally <i>2s</i>, with either spin.</p><p><b>(b)</b> The two <i>1s</i> electrons have orthogonal spin states and therefore distinct complete spin-orbitals; their total state can be antisymmetric. A third electron would repeat one of those two complete states, so it must enter a higher orbital.</p><p><b>(c)</b> Promotion places lithium's valence electron in a more extended, higher-energy orbital. Inner electrons also screen the nuclear charge. Both effects reduce the removal energy relative to a compact closed shell, producing chemical valence and ionization trends.</p><p><b>(d)</b> After helium, the next closed shell is neon with configuration <i>1s<sup>2</sup> 2s<sup>2</sup> 2p<sup>6</sup></i>. The following atom, sodium, begins a new shell with a relatively weakly bound <i>3s</i> valence electron, repeating the inert-shell-plus-one pattern seen from helium to lithium. Electron-electron correlation, self-consistent orbital changes, and relativistic effects limit the independent-orbital picture.</p>",
+  "review": "<ul><li><b>Part (a), 3 points:</b> 1 point for hydrogen; 1 for opposite-spin helium occupation; 1 for promoted lithium occupation.</li><li><b>Part (b), 3 points:</b> 1 point for distinct spin-orbitals; 1 for two allowed states; 1 for exclusion of the third.</li><li><b>Part (c), 3 points:</b> 1 point for higher orbital; 1 for spatial extension/screening; 1 for weaker binding.</li><li><b>Part (d), 3 points:</b> 1 point for the neon closed shell <i>1s<sup>2</sup> 2s<sup>2</sup> 2p<sup>6</sup></i>; 1 for sodium's new <i>3s</i> valence electron and the recurring pattern; 1 for a named model limitation.</li></ul><h4>Acceptable alternatives</h4><p>Spectroscopic orbital notation with magnetic quantum numbers is acceptable. An equivalent phase convention, basis, diagram, or normalized state earns full credit when it is declared and used consistently. A verbal derivation is acceptable only if every amplitude relation and observable implication is unambiguous.</p><h4>Common errors</h4><p>Do not say exclusion forbids two electrons from sharing a spatial function when their spins differ. Other common errors are adding probabilities for coherent alternatives, squaring before summing amplitudes, omitting a complex conjugate, treating a global phase as measurable, and reporting a probability outside the interval from zero to one.</p>"
+ },
+ "FRQ-18": {
+  "page": 36,
+  "why": "<p><b>(a)</b> The singlet is <i>(|+z,-z</i>⟩<i>-|-z,+z</i>⟩<i>)/√(2)</i> and is antisymmetric. A triplet such as <i>|+z,+z</i>⟩, or the symmetric zero-projection combination, is symmetric.</p><p><b>(b)</b> For orthogonal orbitals, <i>Φ<sub>+</sub>=(|a,b</i>⟩<i>+|b,a</i>⟩<i>)/√(2)</i> is symmetric and <i>Φ<sub>-</sub>=(|a,b</i>⟩<i>-|b,a</i>⟩<i>)/√(2)</i> is antisymmetric.</p><p><b>(c)</b> The singlet must multiply <i>Φ<sub>+</sub></i>; the triplet must multiply <i>Φ<sub>-</sub></i>. Their different spatial overlap changes expectation values of the Coulomb Hamiltonian, producing singlet-triplet or exchange splitting without adding a separate Pauli force.</p><p><b>(d)</b> When <i>a=b</i>, the antisymmetric spatial numerator vanishes, so the triplet sector cannot place both electrons in that orbital. The singlet with a symmetric spatial product survives, allowing two opposite-spin electrons to occupy a bonding molecular orbital and lower the energy.</p>",
+  "review": "<ul><li><b>Part (a), 3 points:</b> 1 point for normalized singlet; 1 for a valid triplet; 1 for both exchange signs.</li><li><b>Part (b), 3 points:</b> 1 point for each spatial combination; 1 for normalization/orthogonality assumptions.</li><li><b>Part (c), 3 points:</b> 1 point for correct pairing; 1 for total antisymmetry; 1 for the interaction-energy explanation.</li><li><b>Part (d), 3 points:</b> 1 point for vanishing antisymmetric product; 1 for singlet survival; 1 for the bonding connection.</li></ul><h4>Acceptable alternatives</h4><p>Any triplet component may be used in part (a). An equivalent phase convention, basis, diagram, or normalized state earns full credit when it is declared and used consistently. A verbal derivation is acceptable only if every amplitude relation and observable implication is unambiguous.</p><h4>Common errors</h4><p>Do not assign a symmetric spatial function to a symmetric spin triplet for identical electrons. Other common errors are adding probabilities for coherent alternatives, squaring before summing amplitudes, omitting a complex conjugate, treating a global phase as measurable, and reporting a probability outside the interval from zero to one.</p>"
+ },
+ "FRQ-19": {
+  "page": 37,
+  "why": "<p><b>(a)</b> Parallel electron spin belongs to a symmetric spin sector, so the spatial sector must be antisymmetric. Antiparallel electrons can form either singlet or triplet combinations with the opposite spatial symmetry. Different spatial correlations change Coulomb and kinetic expectation values.</p><p><b>(b)</b> Statistics supplies allowed symmetry sectors, but band structure, orbital overlap, screening, and interactions determine their energies. Only when the aligned-spin sector lowers the total energy enough does ferromagnetic order become favorable.</p><p><b>(c)</b> Identical nucleons are fermions. A symmetric spatial state therefore requires the combined spin-isospin factor to be antisymmetric. Which spin state is allowed depends on the isospin symmetry and vice versa.</p><p><b>(d)</b> A proton and neutron can access a deuteron spin-isospin-spatial channel with attractive nuclear interaction. Two protons have identical-particle restrictions and Coulomb repulsion, but symmetry alone cannot calculate binding; the channel-dependent nuclear potential is also essential.</p>",
+  "review": "<ul><li><b>Part (a), 3 points:</b> 1 point for spin symmetry; 1 for opposite spatial symmetry; 1 for changed interaction expectation.</li><li><b>Part (b), 3 points:</b> 1 point for allowed sectors; 1 for material-dependent Hamiltonian; 1 for a correct ferromagnetic condition.</li><li><b>Part (c), 3 points:</b> 1 point for identical-nucleon antisymmetry; 1 for a symmetric spatial state; 1 for antisymmetric spin-isospin complement.</li><li><b>Part (d), 3 points:</b> 1 point for an allowed deuteron channel; 1 for diproton restrictions/Coulomb; 1 for the need for nuclear-force details.</li></ul><h4>Acceptable alternatives</h4><p>A more formal exchange-integral treatment or explicit isospin kets is acceptable. An equivalent phase convention, basis, diagram, or normalized state earns full credit when it is declared and used consistently. A verbal derivation is acceptable only if every amplitude relation and observable implication is unambiguous.</p><h4>Common errors</h4><p>Do not claim Pauli exclusion alone predicts the sign of every exchange energy or the existence of a nuclear bound state. Other common errors are adding probabilities for coherent alternatives, squaring before summing amplitudes, omitting a complex conjugate, treating a global phase as measurable, and reporting a probability outside the interval from zero to one.</p>"
+ },
+ "FRQ-20": {
+  "page": 38,
+  "why": "<p><b>(a)</b> The number of states is <i>N=2V(4π p<sub>F</sub><sup>3</sup>/3)/(2π</i>ℏ<i>)<sup>3</sup></i>. Therefore <i>n=N/V=p<sub>F</sub><sup>3</sup>/(3π<sup>2</sup></i>ℏ<i><sup>3</sup>)</i>, so <i>p<sub>F</sub>=</i>ℏ<i>(3π<sup>2</sup>n)<sup>1/3</sup></i>.</p><p><b>(b)</b> The Fermi energy is <i>E<sub>F</sub>=p<sub>F</sub><sup>2</sup>/(2m) ∝ n<sup>2/3</sup></i>. The mean filled-state energy is of the same scaling, so energy density scales as <i>nE<sub>F</sub> ∝ n<sup>5/3</sup></i>.</p><p><b>(c)</b> Thermodynamic differentiation or the ideal-gas relation gives pressure proportional to <i>n<sup>5/3</sup></i>. Compression increases the required occupied momentum range because exclusion forbids repeated complete states; thermal motion and a new Pauli potential are unnecessary.</p><p><b>(d)</b> For <i>E≈ pc</i>, the characteristic energy scales as <i>p<sub>F</sub>c ∝ n<sup>1/3</sup></i>. Energy density and pressure then scale as <i>n<sup>4/3</sup></i>, the ultrarelativistic degeneracy-pressure law.</p>",
+  "review": "<ul><li><b>Part (a), 3 points:</b> 1 point for the Fermi sphere; 1 for spin degeneracy and phase-space cell; 1 for the <i>n<sup>1/3</sup></i> result.</li><li><b>Part (b), 3 points:</b> 1 point for <i>E<sub>F</sub> ∝ n<sup>2/3</sup></i>; 1 for multiplying by <i>n</i>; 1 for <i>n<sup>5/3</sup></i> energy density.</li><li><b>Part (c), 3 points:</b> 1 point for <i>n<sup>5/3</sup></i> pressure; 1 for zero-temperature state filling; 1 for rejecting a fictitious pair force.</li><li><b>Part (d), 3 points:</b> 1 point for <i>E ∝ p<sub>F</sub></i>; 1 for energy density; 1 for <i>n<sup>4/3</sup></i> pressure.</li></ul><h4>Acceptable alternatives</h4><p>Exact numerical coefficients beyond <i>p<sub>F</sub></i> are optional if the state count and all scalings are correct. An equivalent phase convention, basis, diagram, or normalized state earns full credit when it is declared and used consistently. A verbal derivation is acceptable only if every amplitude relation and observable implication is unambiguous.</p><h4>Common errors</h4><p>Do not use Maxwell-Boltzmann thermal pressure at zero temperature. Other common errors are adding probabilities for coherent alternatives, squaring before summing amplitudes, omitting a complex conjugate, treating a global phase as measurable, and reporting a probability outside the interval from zero to one.</p>"
+ }
+});

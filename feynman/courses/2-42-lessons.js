@@ -1,0 +1,525 @@
+Feynman.add('2-42', 'lessons', [
+ {
+  "id": "1",
+  "title": "Curved spaces with two dimensions",
+  "page": 3,
+  "groups": [
+   {
+    "body": "<p>How can inhabitants confined to a surface discover curvature using only distances, angles, and paths inside their world?</p>"
+   },
+   {
+    "body": "<p>Geometry is encoded intrinsically by a metric <i>ds<sup>2</sup>=g<sub>ab</sub>dx<sup>a</sup> dx<sup>b</sup></i>. A geodesic is locally straight according to that metric and locally extremizes length. Plane, sphere, and a plane with spatially varying ruler scale can be compared without relying on an observer outside the surface. Intrinsic curvature is detected by failures of Euclidean relations in sufficiently large local experiments.</p><span class=\"fl-display\">C(r)=2\\pi R\\sin \\left(\\frac rR\\right),\\quad\\alpha +\\beta +\\gamma -\\pi=KA\\quad\\text{for constant }K</span>",
+    "heading": "Building the model"
+   },
+   {
+    "body": "<p>On a sphere of radius <i>R</i>, geodesic distance from a pole is <i>r=Rθ</i>, while the latitude circle has circumference <i>2π Rsinθ</i>. It is smaller than <i>2π r</i> for positive curvature. Great-circle triangles have angle excess proportional to enclosed area when curvature is constant. A hot-plate ruler whose scale varies with position defines a nonuniform metric; its shortest measured paths can look curved in an external drawing even though the inhabitants call them straight.</p>",
+    "heading": "Derivation"
+   },
+   {
+    "body": "<p>Curvature can be measured from within. Extrinsic bending describes how a surface sits in a higher-dimensional space, while intrinsic curvature describes its metric. A cylinder is extrinsically bent but locally intrinsically flat because it can be unrolled without stretching. A sphere cannot be flattened without changing distances. Parallel transport around a small loop gives another intrinsic curvature test.</p>",
+    "heading": "Physical interpretation"
+   },
+   {
+    "body": "<p>Let <i>R→∞</i> or <i>r/R→0</i>; circumference tends to <i>2π r</i> and triangle excess tends to zero. A spherical triangle with three right angles has positive excess. Unrolling a cylinder preserves all local distances. Coordinate changes can alter metric components but not measured curvature.</p>",
+    "heading": "Independent checks"
+   },
+   {
+    "body": "<p>Simple circumference and angle formulas assume constant curvature and sufficiently simple regions. A saddle has negative curvature and triangle angle deficit. Global topology can produce noncontractible loops even when local curvature vanishes, so curvature and topology are distinct.</p>",
+    "heading": "Domain of validity"
+   },
+   {
+    "body": "<p>A surface need not visibly bend into an external dimension to be intrinsically curved. Conversely, a visibly bent sheet can remain intrinsically flat. Curved coordinate lines on a flat plane do not make the plane curved.</p>",
+    "heading": "Common mistake",
+    "kind": "alert"
+   },
+   {
+    "body": "<p>Mapmaking, geodesy, shells, lensing analogs, computer graphics, and general relativity use metrics and intrinsic tests rather than an imagined external viewpoint.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/2-42T-05-15.webp\" alt=\"Curved Surface · intrinsic measurements reveal curvature without embedding the surface in another space\"></button><figcaption>Plane, sphere, hot-plate metric, and cylinder compare intrinsic measurements with external appearance.</figcaption></figure>",
+    "heading": "Applications"
+   }
+  ]
+ },
+ {
+  "id": "2",
+  "title": "Curvature in three-dimensional space",
+  "page": 5,
+  "groups": [
+   {
+    "body": "<p>How can curvature be defined and tested inside three-dimensional space when no observer can step into an extra spatial direction?</p>"
+   },
+   {
+    "body": "<p>Measure small geodesic triangles, spheres, and parallel-transport loops using the three-dimensional metric <i>g<sub>ij</sub></i>. Curvature depends on the two-dimensional plane chosen at a point; the Riemann tensor collects these sectional curvatures. A small geodesic ball's circumference, area, or volume deviates from Euclidean prediction by terms involving curvature.</p><span class=\"fl-display\">\\Delta V^\\mu =-\\frac12 R^\\mu {}_{\\nu\\alpha \\beta }V^\\nu\\Sigma^{\\alpha \\beta },\\quad\\frac{D^2\\xi^i}{Ds^2}=-R^i{}_{jkl}u^j\\xi^ku^l</span>",
+    "heading": "Building the model"
+   },
+   {
+    "body": "<p>Transport a vector around an infinitesimal loop with oriented area <i>Σ<sup>αβ</sup></i>. Failure to return records a Riemann-tensor component. Alternatively, launch neighboring geodesics and track their separation <b><i>ξ</i></b>; relative acceleration is geodesic deviation and directly probes curvature. Different loop planes reveal different components, so one average radius-excess measurement is not the whole tensor. No embedding is required.</p>",
+    "heading": "Derivation"
+   },
+   {
+    "body": "<p>Curvature is a local relation among internal measurements. In three spatial dimensions the Riemann tensor has more information than a single scalar average, although in three dimensions it is algebraically determined by the Ricci tensor. A coordinate grid can look distorted in flat space, while true curvature remains after all coordinate relabelings.</p>",
+    "heading": "Physical interpretation"
+   },
+   {
+    "body": "<p>Flat Euclidean space returns transported vectors and parallel geodesics unchanged. Curvature effects scale with loop area or separation and disappear in the infinitesimal flat limit faster than ordinary lengths. Reversing loop orientation reverses the transport difference. Tensor contractions give coordinate-invariant scalars when evaluated consistently.</p>",
+    "heading": "Independent checks"
+   },
+   {
+    "body": "<p>Spatial curvature depends on the chosen spacelike slice of spacetime in relativity; it is not by itself the complete gravitational field. Coordinates can hide or exaggerate spatial metric variation. Large loops mix curvature variations and topology.</p>",
+    "heading": "Domain of validity"
+   },
+   {
+    "body": "<p>Three-dimensional curvature does not require identifying a fourth spatial direction into which space bends. The definition is operational and intrinsic. A single scalar curvature value also does not determine every directional tidal effect in four-dimensional spacetime.</p>",
+    "heading": "Common mistake",
+    "kind": "alert"
+   },
+   {
+    "body": "<p>Geodesic surveying, numerical relativity, cosmological spatial geometry, and tidal measurements reconstruct curvature from relations among nearby paths and transported directions.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/2-42T-07-12.webp\" alt=\"Intrinsic Curvature · intrinsic measurements reveal curvature without embedding the surface in another space\"></button><figcaption>Small loops and neighboring geodesics reveal directional intrinsic curvature without an embedding.</figcaption></figure>",
+    "heading": "Applications"
+   }
+  ]
+ },
+ {
+  "id": "3",
+  "title": "Our space is curved",
+  "page": 7,
+  "groups": [
+   {
+    "body": "<p>What does matter have to do with curvature, and why can gravitational tidal curvature exist in a region containing no local matter?</p>"
+   },
+   {
+    "body": "<p>The lecture motivates curvature using deviations of small spheres from Euclidean radius-area relations. Modern relativity places the statement in four-dimensional spacetime: stress-energy influences spacetime curvature. A chosen three-dimensional space slice may be curved, but gravity is not completely captured by that slice alone. Outside matter, Ricci curvature can vanish while the full Riemann tensor remains nonzero.</p><span class=\"fl-display\">R_{\\mu \\nu}=0\\quad\\text{in vacuum without }\\Lambda,\\quad R^\\mu {}_{\\nu\\alpha \\beta }\\ne0\\quad\\text{can still hold}</span>",
+    "heading": "Building the model"
+   },
+   {
+    "body": "<p>Measure relative acceleration of neighboring freely falling particles. Near a gravitating body, initially parallel trajectories converge or separate differently by direction; geodesic deviation identifies tidal components of spacetime curvature. Inside matter, average curvature is tied to stress-energy, of which mass density is the dominant Newtonian contribution. Outside the body, no local density is present, yet tidal forces persist because the trace-free or Weyl part of curvature carries the external gravitational field.</p>",
+    "heading": "Derivation"
+   },
+   {
+    "body": "<p>Matter and energy source curvature, but the relationship is local, tensorial, and includes momentum flux, pressure, and stress. Saying mass curves space is a useful opening slogan, not the full field equation. A vacuum can contain gravitational waves or the exterior field of a star. The curvature scale near Earth is small, which is why direct spatial-geometric deviations are hard to measure while clock and orbit effects are accessible.</p>",
+    "heading": "Physical interpretation"
+   },
+   {
+    "body": "<p>Far from an isolated source, curvature approaches zero in an asymptotically flat model. At one event a freely falling frame can remove connection-like gravitational acceleration, but not tidal relative acceleration across a finite laboratory. Vacuum <i>R<sub>μν</sub>=0</i> must not be confused with <i>R<sup>μ</sup> <sub>ναβ</sub>=0</i>.</p>",
+    "heading": "Independent checks"
+   },
+   {
+    "body": "<p>The chapter's radius-excess picture is pedagogical and does not replace the full Einstein tensor. Strong fields, cosmology, rotation, gravitational radiation, and nonzero cosmological constant require the complete spacetime description.</p>",
+    "heading": "Domain of validity"
+   },
+   {
+    "body": "<p>Curvature is not confined to the interior of matter. Nor does every spatial slice have a unique observer-independent curvature; slicing spacetime into space and time is partly a coordinate and observer choice. Observable spacetime curvature is the safer invariant statement.</p>",
+    "heading": "Common mistake",
+    "kind": "alert"
+   },
+   {
+    "body": "<p>Planetary tides, satellite orbits, gravitational-wave detectors, black-hole exteriors, and cosmology measure consequences of spacetime curvature even where local matter density is negligible.</p>",
+    "heading": "Applications"
+   }
+  ]
+ },
+ {
+  "id": "4",
+  "title": "Geometry in space-time",
+  "page": 8,
+  "groups": [
+   {
+    "body": "<p>How do clocks and rulers combine into an invariant spacetime interval, and why is proper time the natural length of a timelike worldline?</p>"
+   },
+   {
+    "body": "<p>An event has coordinates <i>x<sup>μ</sup>=(ct,x,y,z)</i>. In flat spacetime with signature <i>(+,-,-,-)</i>, <i>ds<sup>2</sup>=c<sup>2</sup>dt<sup>2</sup>-d</i> <b><i>x</i></b> <i><sup>2</sup></i>. For a timelike worldline, proper time is <i>dτ=ds/c</i>, the time read by a clock traveling on that path. In curved spacetime, replace the constant Minkowski coefficients by a position-dependent metric <i>g<sub>μν</sub>(x)</i>.</p><span class=\"fl-display\">ds^2=g_{\\mu \\nu}dx^\\mu  dx^\\nu,\\quad d\\tau =\\frac1c\\sqrt{g_{\\mu \\nu}dx^\\mu  dx^\\nu},\\quad ds^2=0\\quad\\text{for light}</span>",
+    "heading": "Building the model"
+   },
+   {
+    "body": "<p>In an inertial flat frame, substitute <i>d</i> <b><i>x</i></b> <i>=</i> <b><i>v</i></b> <i>dt</i> to obtain <i>dτ=dt√(1-v<sup>2</sup>/c<sup>2</sup>)</i>. Lorentz transformations change coordinate separations but preserve <i>ds<sup>2</sup></i>. In a curved geometry, infinitesimal neighborhoods remain locally Minkowskian, while metric variation across the region changes accumulated proper times and geodesics. Timelike, null, and spacelike separations are invariant causal categories.</p>",
+    "heading": "Derivation"
+   },
+   {
+    "body": "<p>Coordinates are labels; a metric turns coordinate differences into measured intervals. Two clocks following different worldlines between reunion events can accumulate different proper times without either clock malfunctioning. A photon follows a null path and has zero proper time along it; one must use an affine parameter rather than a photon's rest frame.</p>",
+    "heading": "Physical interpretation"
+   },
+   {
+    "body": "<p>At rest in Minkowski coordinates, <i>dτ=dt</i>. Motion makes <i>dτ&lt;dt</i>. Light gives <i>ds<sup>2</sup>=0</i>. Changing coordinates may introduce off-diagonal or varying metric components even in flat spacetime, so curvature must be tested separately from component appearance.</p>",
+    "heading": "Independent checks"
+   },
+   {
+    "body": "<p>One coordinate chart may not cover an entire curved spacetime. Proper time is defined only along timelike curves. Simultaneity and spatial distance between separated events depend on observer conventions, whereas the interval and a clock's accumulated proper time are invariant.</p>",
+    "heading": "Domain of validity"
+   },
+   {
+    "body": "<p>Time is not a universal scalar flowing identically at every location. Coordinate time is not automatically what a local clock reads. Also, a complicated metric does not by itself prove curvature; accelerated or curvilinear coordinates can complicate flat spacetime.</p>",
+    "heading": "Common mistake",
+    "kind": "alert"
+   },
+   {
+    "body": "<p>Particle lifetimes, navigation, GPS, accelerator timing, twin comparisons, causal diagrams, and relativistic simulations all depend on invariant intervals and path-dependent proper time.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/2-42T-10-14.webp\" alt=\"Spacetime Geometry · light cones organize causal spacetime intervals and the geometry of motion\"></button><figcaption>Timelike, null, and spacelike intervals organize worldlines and proper time.</figcaption></figure>",
+    "heading": "Applications"
+   }
+  ]
+ },
+ {
+  "id": "5",
+  "title": "Gravity and the principle of equivalence",
+  "page": 10,
+  "groups": [
+   {
+    "body": "<p>Which gravitational effects can a freely falling laboratory remove, and why do tidal effects prevent a global identification of gravity with acceleration?</p>"
+   },
+   {
+    "body": "<p>Universality of free fall makes a small freely falling laboratory locally inertial: freely released objects remain at rest or move uniformly relative to it for a short time and small region. Conversely, an accelerating rocket produces weight-like effects. The equivalence is local because a real gravitational field varies in magnitude and direction across space.</p><span class=\"fl-display\">m_\\mathrm i\\mathbf a=m_\\mathrm g\\mathbf g,\\quad m_\\mathrm i=m_\\mathrm g\\Rightarrow\\mathbf a=\\mathbf g</span>",
+    "heading": "Building the model"
+   },
+   {
+    "body": "<p>Compare experiments inside a closed rocket accelerating at <b><i>g</i></b> with experiments in a sufficiently small laboratory supported in a gravitational field. Released bodies accelerate toward the floor in both descriptions. In a freely falling frame, the uniform part disappears. Expand the gravitational field around the lab center: the constant term can be transformed away, but gradients remain and create relative acceleration between separated test bodies.</p>",
+    "heading": "Derivation"
+   },
+   {
+    "body": "<p>The principle is stronger than a numerical equality of two masses: local nongravitational laws take special-relativistic form in a freely falling frame. It does not say a supported laboratory is inertial, that gravity is fictitious globally, or that curvature vanishes. Tidal effects are precisely the invariant remainder.</p>",
+    "heading": "Physical interpretation"
+   },
+   {
+    "body": "<p>A pointlike freely falling observer feels weightless, while an extended swarm can stretch or squeeze. An accelerating rocket with constant proper acceleration reproduces a uniform field only over a limited region. Reversing rocket acceleration reverses the apparent weight direction.</p>",
+    "heading": "Independent checks"
+   },
+   {
+    "body": "<p>Rotation introduces Coriolis and centrifugal signatures; finite laboratories detect gradients; extended time intervals accumulate curvature effects. Quantum probes still obey local equivalence tests but can be sensitive to tidal phase differences.</p>",
+    "heading": "Domain of validity"
+   },
+   {
+    "body": "<p>The principle of equivalence does not claim every gravitational field is globally identical to one accelerated coordinate system. It lets connection effects vanish locally, not the curvature tensor over a finite region.</p>",
+    "heading": "Common mistake",
+    "kind": "alert"
+   },
+   {
+    "body": "<p>Free-fall experiments, inertial navigation, orbiting laboratories, gravitational redshift arguments, and the geometric formulation of gravity all rest on local equivalence.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/2-42T-12-15.webp\" alt=\"Equivalence Elevator · a · locally, uniform acceleration and a uniform gravitational field are equivalent\"></button><figcaption>A small elevator compares supported gravity, acceleration, free fall, and tidal limitations.</figcaption></figure>",
+    "heading": "Applications"
+   }
+  ]
+ },
+ {
+  "id": "6",
+  "title": "The speed of clocks in a gravitational field",
+  "page": 12,
+  "groups": [
+   {
+    "body": "<p>How does local equivalence predict that identical clocks at different gravitational potentials accumulate time at different rates?</p>"
+   },
+   {
+    "body": "<p>Consider a weak, static field with Newtonian potential <i>Φ</i>, more negative deeper in a gravitational well. A clock at rest has <i>dτ/dt≈1+Φ/c<sup>2</sup></i> relative to a chosen distant coordinate time. Only potential differences are observable in a comparison. Higher potential clocks run faster than lower potential clocks.</p><span class=\"fl-display\">\\frac{f_\\text{clock high}-f_\\text{clock low}}{f_\\text{clock low}}\\approx\\frac{\\Phi_\\mathrm{high}-\\Phi_\\mathrm{low}}{c^2},\\quad\\frac{f_\\text{rec high}}{f_\\text{emit low}}\\approx1-\\frac{\\Phi_\\mathrm{high}-\\Phi_\\mathrm{low}}{c^2}</span>",
+    "heading": "Building the model"
+   },
+   {
+    "body": "<p>In an accelerating rocket, a light signal takes time to cross the height while receiver and emitter acquire relative velocity. The first-order Doppler shift is <i>gH/c<sup>2</sup></i>. Local equivalence transfers the result to a weak uniform gravitational field. An energy-conservation argument agrees: an atomic transition changes mass by <i>Δ E/c<sup>2</sup></i>, so moving the excited and ground states through a potential difference requires different work unless photon frequency changes consistently.</p>",
+    "heading": "Derivation"
+   },
+   {
+    "body": "<p>A photon sent upward from lower potential is received with lower frequency relative to the upper clock: gravitational redshift. A signal sent downward is blueshifted. One may describe the photon as changing energy in a stationary-coordinate account or describe different clock rates; the invariant prediction is the ratio measured by emitter and receiver.</p>",
+    "heading": "Physical interpretation"
+   },
+   {
+    "body": "<p>The fractional effect is dimensionless and vanishes for zero height or gravity. Higher clocks accumulate more proper time in the weak static field. Reversing signal direction reverses redshift versus blueshift. Special-relativistic motion of a transported clock must be included separately.</p>",
+    "heading": "Independent checks"
+   },
+   {
+    "body": "<p>The linear formula assumes <i>|ΔΦ|/c<sup>2</sup>&lt;&lt;1</i>, a static field, and clocks held at rest. Strong fields use the full metric. A gravitational potential is coordinate-dependent, but the frequency ratio between specified observers is observable.</p>",
+    "heading": "Domain of validity"
+   },
+   {
+    "body": "<p>Gravitational redshift is not ordinary energy loss in a way independent of observers, and identical clocks do not tick at intrinsically different local rates when each is examined beside itself. The difference appears when separated clocks or exchanged signals are compared.</p>",
+    "heading": "Common mistake",
+    "kind": "alert"
+   },
+   {
+    "body": "<p>Optical-clock height measurements, GPS corrections, atomic interferometry, astrophysical spectral shifts, and precision tests of relativity measure gravitational time dilation.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/2-42T-13-16.webp\" alt=\"Gravitational Clock · lower clock · upper clock · gravitational potential changes proper-time rate and shifts exchanged light\"></button><figcaption>Separated clocks and exchanged light signals show weak-field redshift and blueshift.</figcaption></figure>",
+    "heading": "Applications"
+   }
+  ]
+ },
+ {
+  "id": "7",
+  "title": "The curvature of space-time",
+  "page": 14,
+  "groups": [
+   {
+    "body": "<p>Why do position-dependent clock and ruler relations represent genuine spacetime curvature rather than merely awkward coordinates?</p>"
+   },
+   {
+    "body": "<p>A metric field specifies local interval measurements. At one event one can choose freely falling coordinates with <i>g<sub>μν</sub></i> equal to Minkowski form and first derivatives zero. Across a finite region, second-derivative combinations remain when curvature is present. Parallel transport, geodesic deviation, and failure of small spacetime loops to close provide invariant tests.</p><span class=\"fl-display\">R^\\rho {}_{\\sigma \\mu \\nu}=\\partial _\\mu \\Gamma^\\rho {}_{\\nu\\sigma }-\\partial _\\nu\\Gamma^\\rho {}_{\\mu \\sigma }+\\Gamma^\\rho {}_{\\mu \\lambda }\\Gamma^\\lambda {}_{\\nu\\sigma }-\\Gamma^\\rho {}_{\\nu\\lambda }\\Gamma^\\lambda {}_{\\mu \\sigma }</span>",
+    "heading": "Building the model"
+   },
+   {
+    "body": "<p>Metric derivatives form connection coefficients <i>Γ<sup>ρ</sup><sub>μν</sub></i>, which describe how coordinate basis vectors vary and how freely falling paths appear to accelerate. By a coordinate choice the connection can vanish at one event. Commuting two covariant derivatives or transporting around a tiny loop leaves the Riemann tensor, constructed from connection derivatives and products. If that tensor is nonzero, no single coordinate transformation makes the metric Minkowskian throughout a finite neighborhood.</p>",
+    "heading": "Derivation"
+   },
+   {
+    "body": "<p>Gravitational time dilation is one face of a curved four-dimensional metric; spatial lengths also participate. Curvature is not simply the value of the gravitational acceleration. Uniform acceleration coordinates can have nonzero connection in flat spacetime, while tidal gravity signals nonzero curvature. The spacetime rectangle thought experiment exposes nonclosure when separated clocks accumulate different time.</p>",
+    "heading": "Physical interpretation"
+   },
+   {
+    "body": "<p>Riemann vanishes in flat spacetime even in accelerating coordinates. In local inertial coordinates at one event, connection vanishes but curvature may not. Reversing a transport loop reverses its infinitesimal holonomy. Contracting the Riemann tensor produces Ricci and scalar curvatures but can discard information.</p><p>Estimate an order of magnitude whenever a numerical scale is available. Agreement among these independent checks is stronger evidence than repeating the same algebra.</p>",
+    "heading": "Independent checks"
+   },
+   {
+    "body": "<p>Curvature components depend on sign conventions and basis; invariant observables require fully specified contractions or physical frames. Singular coordinates can make components diverge where curvature invariants stay finite, and genuine singularities require a deeper global analysis.</p>",
+    "heading": "Domain of validity"
+   },
+   {
+    "body": "<p>Christoffel symbols are not themselves a tensor and their nonzero value does not prove gravity is intrinsically present. Curvature is the coordinate-invariant obstruction that cannot be transformed away over a region.</p>",
+    "heading": "Common mistake",
+    "kind": "alert"
+   },
+   {
+    "body": "<p>Orbit precession, light deflection, gravitational waves, black-hole geometry, and relativistic numerical evolution are calculated from metric connection and curvature.</p>",
+    "heading": "Applications"
+   }
+  ]
+ },
+ {
+  "id": "8",
+  "title": "Motion in curved space-time",
+  "page": 15,
+  "groups": [
+   {
+    "body": "<p>How does free motion become a geodesic problem, and what exactly is extremized for massive particles and light?</p>"
+   },
+   {
+    "body": "<p>A freely falling massive test particle follows a timelike geodesic of the spacetime metric. Between nearby timelike events, its path makes proper time stationary and typically locally maximal until conjugate-point complications arise. Light follows null geodesics and has zero proper time. Nongravitational forces cause departure from geodesic motion.</p><span class=\"fl-display\">\\frac{d^2x^\\mu }{d\\tau ^2}+\\Gamma^\\mu {}_{\\alpha \\beta }\\frac{dx^\\alpha }{d\\tau }\\frac{dx^\\beta }{d\\tau }=0,\\quad\\delta \\int d\\tau =0</span>",
+    "heading": "Building the model"
+   },
+   {
+    "body": "<p>Vary the proper-time action between fixed endpoint events. Integration by parts gives the geodesic equation. In a local inertial frame at one point the connection vanishes, so the path is instantaneously straight. In arbitrary coordinates the connection terms reproduce gravitational acceleration. In the weak, slow-motion limit of a static metric with <i>g<sub>00</sub>≈1+2Φ/c<sup>2</sup></i>, the spatial equation reduces to <i>d<sup>2</sup></i> <b><i>x</i></b> <i>/dt<sup>2</sup>=-</i> ∇ <i>Φ</i>.</p>",
+    "heading": "Derivation"
+   },
+   {
+    "body": "<p>Gravity guides free bodies through geometry rather than a force proportional to test mass. A geodesic is locally straight, not necessarily globally shortest or longest. Timelike free paths locally maximize proper time in ordinary segments; spacelike geodesics have different extremal character, and null geodesics cannot be ranked by proper time.</p>",
+    "heading": "Physical interpretation"
+   },
+   {
+    "body": "<p>With zero connection in inertial Minkowski coordinates, velocity is constant. The Newtonian limit recovers mass-independent free fall. An accelerometer on an ideal geodesic reads zero proper acceleration, while one resting on Earth's surface reads upward support acceleration. Nearby geodesics can still accelerate relative to each other through curvature.</p>",
+    "heading": "Independent checks"
+   },
+   {
+    "body": "<p>Test-particle motion neglects the body's self-gravity and radiation reaction. Spin couples to curvature, extended bodies feel tidal forces, and global geodesic optimization can fail after conjugate points. Coordinate acceleration alone is not an invariant force measurement.</p>",
+    "heading": "Domain of validity"
+   },
+   {
+    "body": "<p>Objects in orbit are not force-free in the Newtonian vocabulary but have zero proper acceleration in the relativistic idealization. The slogan longest proper time is local and timelike, not a global rule for all endpoints or for photons.</p>",
+    "heading": "Common mistake",
+    "kind": "alert"
+   },
+   {
+    "body": "<p>Satellite trajectories, free-fall clocks, gravitational lensing, black-hole accretion, and ray tracing are geodesic initial-value problems.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/2-42T-17-14.webp\" alt=\"Geodesic Curvature · free motion follows a geodesic: locally straight, globally shaped by curvature\"></button><figcaption>Connection guides local geodesics while curvature controls relative motion and cannot be removed over a region.</figcaption></figure>",
+    "heading": "Applications"
+   }
+  ]
+ },
+ {
+  "id": "9",
+  "title": "Einstein's theory of gravitation",
+  "page": 17,
+  "groups": [
+   {
+    "body": "<p>How does the Einstein field equation relate spacetime geometry to energy and momentum while preserving local conservation and recovering Newtonian gravity?</p>"
+   },
+   {
+    "body": "<p>Geometry is summarized by the Einstein tensor <i>G<sub>μν</sub>=R<sub>μν</sub>-Rg<sub>μν</sub>/2</i>. Matter is summarized by the stress-energy tensor <i>T<sub>μν</sub></i>, including energy density, momentum density, pressure, and stress. A cosmological constant <i>Λ</i> may be included. The metric determined by the field equation then determines geodesic motion of test bodies.</p><span class=\"fl-display\">G_{\\mu \\nu}+\\Lambda g_{\\mu \\nu}=\\frac{8\\pi G}{c^4}T_{\\mu \\nu},\\quad\\nabla _\\mu  T^{\\mu \\nu}=0,\\quad\\nabla ^2\\Phi=4\\pi G\\rho \\quad\\text{in the Newtonian limit}</span>",
+    "heading": "Building the model"
+   },
+   {
+    "body": "<p>The contracted Bianchi identity gives ∇ <i><sub>μ</sub> G<sup>μν</sup>=0</i>, matching covariant stress-energy conservation. Dimensional coupling and the weak-field slow-motion limit fix the factor <i>8π G/c<sup>4</sup></i>. Linearize a static metric around Minkowski spacetime, let nonrelativistic mass density dominate <i>T<sub>00</sub></i>, and the time-time equation reduces to Poisson's law. In vacuum without <i>Λ</i>, <i>R<sub>μν</sub>=0</i>, yet Weyl curvature can describe tidal fields and gravitational waves.</p>",
+    "heading": "Derivation"
+   },
+   {
+    "body": "<p>Spacetime tells matter how to move through geodesics, while stress-energy tells spacetime how to curve through the field equation. This is shorthand, not two independent substances: matter dynamics and geometry are coupled, and conservation is built into the tensor structure. Pressure gravitates, light carries stress-energy, and gravitational field energy is not generally represented by a unique local tensor.</p>",
+    "heading": "Physical interpretation"
+   },
+   {
+    "body": "<p>The equation is tensorial and coordinate independent. Its divergence is consistent on both sides. The Newtonian limit recovers inverse-square gravity through Poisson's equation. Vacuum does not mean flat. Test-body acceleration is independent of its mass when nongravitational forces and self-effects are neglected.</p>",
+    "heading": "Independent checks"
+   },
+   {
+    "body": "<p>Classical general relativity does not provide a complete quantum theory of gravity. Exact solutions require boundary and initial data, matter equations, and global conditions. Singularities, quantum stress-energy, and cosmological interpretation need tools beyond this introductory treatment.</p>",
+    "heading": "Domain of validity"
+   },
+   {
+    "body": "<p>The source is not merely rest mass, and the field equation is not simply curvature equals density as scalars. The metric need not be a rubber sheet embedded in another space. Einstein's equation determines geometry; the geodesic equation describes test motion within that geometry.</p>",
+    "heading": "Common mistake",
+    "kind": "alert"
+   },
+   {
+    "body": "<p>Cosmological expansion, neutron stars, black holes, gravitational waves, precision timing, lensing, and modern relativistic astrophysics are predictions of this coupled geometric theory.</p>",
+    "heading": "Applications"
+   }
+  ]
+ },
+ {
+  "id": "examples",
+  "title": "Worked examples and concept checks",
+  "page": 18,
+  "groups": [
+   {
+    "body": "<p><b>Problem.</b> On a sphere of radius <i>R</i>, find circumference of a geodesic circle of radius <i>r</i>.</p><p><b>Plan.</b> Use polar angle <i>θ=r/R</i>.</p><p><b>Solution.</b> <i>C=2π Rsin(r/R)</i>, smaller than <i>2π r</i> for <i>0&lt;r&lt;π R</i>.</p><p><b>Interpretation.</b> Internal circumference-radius measurements reveal positive curvature.</p><p><b>Verification.</b> For <i>r/R&lt;&lt;1</i>, <i>C≈2π r[1-r<sup>2</sup>/(6R<sup>2</sup>)]</i>.</p><p><b>Extension.</b> Compare with a negatively curved surface.</p>",
+    "heading": "Worked Example 1 - Spherical circumference",
+    "kind": "example"
+   },
+   {
+    "body": "<p><b>Problem.</b> Construct a triangle from the north pole and two equatorial meridians separated by a quarter turn.</p><p><b>Plan.</b> Use great circles as geodesics.</p><p><b>Solution.</b> All three angles are <i>π/2</i>, so the sum is <i>3π/2</i> and the excess is <i>π/2</i>.</p><p><b>Interpretation.</b> Positive-curvature triangles exceed the Euclidean angle sum.</p><p><b>Verification.</b> The enclosed area is one eighth of a sphere, <i>A=π R<sup>2</sup>/2</i>, and <i>A/R<sup>2</sup>=π/2</i>.</p><p><b>Extension.</b> Shrink the triangle and track the excess.</p>",
+    "heading": "Worked Example 2 - Three-right-angle triangle",
+    "kind": "example"
+   },
+   {
+    "body": "<p><b>Problem.</b> A sheet is rolled into a cylinder without stretching. Is its surface intrinsically curved?</p><p><b>Plan.</b> Test whether local distances can be unrolled isometrically.</p><p><b>Solution.</b> The cylinder has zero Gaussian curvature away from seams: unrolling preserves local distances and Euclidean triangles.</p><p><b>Interpretation.</b> Extrinsic bending is not intrinsic curvature.</p><p><b>Verification.</b> A sphere cannot be flattened this way.</p><p><b>Extension.</b> Discuss the global noncontractible loop around a complete cylinder.</p>",
+    "heading": "Worked Example 3 - Cylinder audit",
+    "kind": "example"
+   },
+   {
+    "body": "<p><b>Problem.</b> A clock moves at constant speed <i>v</i> for coordinate duration <i>T</i>.</p><p><b>Plan.</b> Integrate the Minkowski proper-time relation.</p><p><b>Solution.</b> <i>τ=T√(1-v<sup>2</sup>/c<sup>2</sup>)</i>.</p><p><b>Interpretation.</b> Worldline geometry gives special-relativistic time dilation.</p><p><b>Verification.</b> The result tends to <i>T</i> as <i>v→0</i>.</p><p><b>Extension.</b> Use a piecewise journey and sum each segment.</p>",
+    "heading": "Worked Example 4 - Proper time in flat spacetime",
+    "kind": "example"
+   },
+   {
+    "body": "<p><b>Problem.</b> A light pulse travels distance <i>L</i> in flat spacetime.</p><p><b>Plan.</b> Set <i>dx=c dt</i>.</p><p><b>Solution.</b> <i>ds<sup>2</sup>=c<sup>2</sup>dt<sup>2</sup>-dx<sup>2</sup>=0</i>, so the path is null and its proper time is zero.</p><p><b>Interpretation.</b> A photon has no rest frame or ticking proper clock.</p><p><b>Verification.</b> The coordinate travel time is <i>L/c</i> despite zero proper time.</p><p><b>Extension.</b> Explain why an affine parameter is used.</p>",
+    "heading": "Worked Example 5 - Null interval",
+    "kind": "example"
+   },
+   {
+    "body": "<p><b>Problem.</b> Two freely falling particles initially share velocity but are separated vertically near Earth.</p><p><b>Plan.</b> Compare their gravitational accelerations.</p><p><b>Solution.</b> Their relative acceleration is approximately <i>Δ g≈(2GM/r<sup>3</sup>)Δ r</i> in magnitude along the radial direction, with transverse components of opposite sign.</p><p><b>Interpretation.</b> A freely falling frame removes common acceleration but not curvature.</p><p><b>Verification.</b> The effect vanishes with separation in the pointlike limit.</p><p><b>Extension.</b> Relate it to geodesic deviation.</p>",
+    "heading": "Worked Example 6 - Local tidal test",
+    "kind": "example"
+   },
+   {
+    "body": "<p><b>Problem.</b> Compare clocks separated upward by <i>H=100 m</i> near Earth.</p><p><b>Plan.</b> Use <i>Δ f/f≈ gH/c<sup>2</sup></i>.</p><p><b>Solution.</b> <i>Δ f/f≈(9.81)(100)/(2.998×10<sup>8</sup>)<sup>2</sup>≈1.09×10<sup>−14</sup></i>.</p><p><b>Interpretation.</b> The higher stationary clock runs faster.</p><p><b>Verification.</b> The fraction is dimensionless and tiny.</p><p><b>Extension.</b> Find accumulated difference over one day.</p>",
+    "heading": "Worked Example 7 - Weak-field clock shift",
+    "kind": "example"
+   },
+   {
+    "body": "<p><b>Problem.</b> A lower clock emits light to a higher identical clock.</p><p><b>Plan.</b> Use the sign of potential difference.</p><p><b>Solution.</b> Since <i>Φ<sub>high</sub>&gt;Φ<sub>low</sub></i>, the upper receiver measures <i>f<sub>rec</sub>&lt;f<sub>emit</sub></i>: an upward signal is redshifted.</p><p><b>Interpretation.</b> Clock comparison and photon-frequency descriptions agree.</p><p><b>Verification.</b> A downward signal is blueshifted.</p><p><b>Extension.</b> Separate this from Doppler shift due to receiver motion.</p>",
+    "heading": "Worked Example 8 - Redshift direction",
+    "kind": "example"
+   },
+   {
+    "body": "<p><b>Problem.</b> Compare an accelerometer on a table with one in an ideal freely falling capsule.</p><p><b>Plan.</b> Distinguish coordinate acceleration from proper acceleration.</p><p><b>Solution.</b> The supported instrument reads approximately <i>g</i> upward because the table pushes it off a geodesic; the freely falling instrument reads zero apart from tidal and nonideal effects.</p><p><b>Interpretation.</b> Weight is support force in the local relativistic description.</p><p><b>Verification.</b> Both descriptions recover falling relative to the ground.</p><p><b>Extension.</b> Consider an orbiting satellite.</p>",
+    "heading": "Worked Example 9 - Supported versus falling accelerometer",
+    "kind": "example"
+   },
+   {
+    "body": "<p><b>Problem.</b> Use <i>g<sub>00</sub>≈1+2Φ/c<sup>2</sup></i> for slow motion.</p><p><b>Plan.</b> Keep the leading time-time connection in the spatial geodesic equation.</p><p><b>Solution.</b> The equation reduces to <i>d<sup>2</sup></i> <b><i>x</i></b> <i>/dt<sup>2</sup>=-</i> ∇ <i>Φ</i>.</p><p><b>Interpretation.</b> Newton's gravitational acceleration is the weak-field limit of spacetime geometry.</p><p><b>Verification.</b> Test mass cancels.</p><p><b>Extension.</b> Identify terms neglected at relativistic speed.</p>",
+    "heading": "Worked Example 10 - Newtonian geodesic limit",
+    "kind": "example"
+   },
+   {
+    "body": "<p><b>Problem.</b> A region outside a spherical star contains no matter. Must spacetime be flat?</p><p><b>Plan.</b> Separate Ricci curvature from full Riemann curvature.</p><p><b>Solution.</b> Without cosmological constant, vacuum gives <i>R<sub>μν</sub>=0</i>, but Weyl curvature and tidal components of <i>R<sup>ρ</sup> <sub>σμν</sub></i> remain nonzero.</p><p><b>Interpretation.</b> The exterior gravitational field is curvature in vacuum.</p><p><b>Verification.</b> Far away, curvature decreases toward zero.</p><p><b>Extension.</b> Name another vacuum-curvature phenomenon.</p>",
+    "heading": "Worked Example 11 - Vacuum curvature",
+    "kind": "example"
+   },
+   {
+    "body": "<p><b>Problem.</b> Check the coupling multiplying stress-energy.</p><p><b>Plan.</b> Compare curvature units with energy-density units.</p><p><b>Solution.</b> The factor <i>G/c<sup>4</sup></i> converts <i>T<sub>μν</sub></i> to inverse-length-squared curvature; the geometric normalization is <i>8π G/c<sup>4</sup></i>.</p><p><b>Interpretation.</b> The small coupling explains weak curvature for ordinary densities.</p><p><b>Verification.</b> The Newtonian limit fixes the numerical factor.</p><p><b>Extension.</b> Include a cosmological constant with inverse-length-squared units.</p>",
+    "heading": "Worked Example 12 - Einstein-equation dimensions",
+    "kind": "example"
+   },
+   {
+    "body": "<p><b>Question.</b> Can a cylinder be bent yet intrinsically flat?</p>",
+    "heading": "Concept Check 1",
+    "kind": "check",
+    "answer": "<p><b>Answer.</b> Yes. It is extrinsically curved but can be unrolled without changing its local metric.</p>"
+   },
+   {
+    "body": "<p><b>Question.</b> Can curvature be detected without looking from outside?</p>",
+    "heading": "Concept Check 2",
+    "kind": "check",
+    "answer": "<p><b>Answer.</b> Yes, through internal circumference, angle, parallel-transport, or geodesic-deviation measurements.</p>"
+   },
+   {
+    "body": "<p><b>Question.</b> What remains after choosing a freely falling frame at one event?</p>",
+    "heading": "Concept Check 3",
+    "kind": "check",
+    "answer": "<p><b>Answer.</b> The local connection can vanish, but curvature and finite-size tidal effects remain.</p>"
+   },
+   {
+    "body": "<p><b>Question.</b> Which clock runs faster in a weak static field?</p>",
+    "heading": "Concept Check 4",
+    "kind": "check",
+    "answer": "<p><b>Answer.</b> A clock held at higher gravitational potential.</p>"
+   },
+   {
+    "body": "<p><b>Question.</b> Do photons maximize proper time?</p>",
+    "heading": "Concept Check 5",
+    "kind": "check",
+    "answer": "<p><b>Answer.</b> No. Their proper time is zero; they follow null geodesics parametrized affinely.</p>"
+   },
+   {
+    "body": "<p><b>Question.</b> Does vacuum Einstein curvature mean flat spacetime?</p>",
+    "heading": "Concept Check 6",
+    "kind": "check",
+    "answer": "<p><b>Answer.</b> No. Ricci curvature may vanish while Weyl and full Riemann curvature remain.</p>"
+   },
+   {
+    "body": "<p><b>Question.</b> What sources Einstein's equation?</p>",
+    "heading": "Concept Check 7",
+    "kind": "check",
+    "answer": "<p><b>Answer.</b> The full stress-energy tensor, including energy, momentum, pressure, and stress.</p>"
+   }
+  ]
+ },
+ {
+  "id": "review",
+  "title": "Review and reference",
+  "page": 32,
+  "groups": [
+   {
+    "body": "<p>Intrinsic curvature does not require an external embedding, and extrinsic bending does not imply intrinsic curvature. Complicated coordinates do not prove curvature. Spatial curvature of a chosen slice is not the whole gravitational field. The equivalence principle is local: it removes uniform connection effects at an event, not tides over a region. Coordinate time is not proper time, and a photon has no rest-frame clock. Higher clocks run faster in a weak static field; upward light is redshifted. Christoffel symbols can be nonzero in flat coordinates and are not tensors. Timelike geodesics are locally extremal, not universally globally longest, while light follows null geodesics. Vacuum Ricci curvature can vanish while full tidal curvature remains. Einstein's source is stress-energy, not rest-mass density alone.</p>",
+    "heading": "Common mistake",
+    "kind": "alert"
+   },
+   {
+    "body": "<p>Curvature is intrinsic when internal measurements reveal non-Euclidean circumference, angle, transport, or geodesic-deviation relations. A cylinder is extrinsically bent yet intrinsically flat; a sphere is intrinsically curved. Spacetime geometry uses <i>ds<sup>2</sup>=g<sub>μν</sub>dx<sup>μ</sup> dx<sup>ν</sup></i>; massive clocks accumulate proper time and light follows null paths. Local equivalence makes a tiny freely falling lab inertial but leaves tidal curvature across finite separation. Weak-field clocks at higher potential run faster, producing gravitational redshift for upward signals. Connection coefficients can be removed at one event, whereas the Riemann tensor is the invariant finite-region obstruction. Free massive bodies follow timelike geodesics that locally extremize proper time; the weak limit recovers <i>-</i> ∇ <i>Φ</i>. Einstein's tensor equation relates geometry to full stress-energy, builds in covariant conservation, permits curved vacuum, and reduces to Poisson gravity in the Newtonian limit.</p>",
+    "heading": "Chapter summary",
+    "major": true
+   },
+   {
+    "heading": "Formula sheet",
+    "kind": "part",
+    "body": ""
+   },
+   {
+    "body": "<span class=\"fl-display\">C(r)=2\\pi R\\sin \\left(\\frac rR\\right),\\quad\\alpha +\\beta +\\gamma -\\pi=KA\\quad\\text{for constant }K</span>",
+    "heading": "42-1 Curved spaces with two dimensions"
+   },
+   {
+    "body": "<span class=\"fl-display\">\\Delta V^\\mu =-\\frac12 R^\\mu {}_{\\nu\\alpha \\beta }V^\\nu\\Sigma^{\\alpha \\beta },\\quad\\frac{D^2\\xi^i}{Ds^2}=-R^i{}_{jkl}u^j\\xi^ku^l</span>",
+    "heading": "42-2 Curvature in three-dimensional space"
+   },
+   {
+    "body": "<span class=\"fl-display\">R_{\\mu \\nu}=0\\quad\\text{in vacuum without }\\Lambda,\\quad R^\\mu {}_{\\nu\\alpha \\beta }\\ne0\\quad\\text{can still hold}</span>",
+    "heading": "42-3 Our space is curved"
+   },
+   {
+    "body": "<span class=\"fl-display\">ds^2=g_{\\mu \\nu}dx^\\mu  dx^\\nu,\\quad d\\tau =\\frac1c\\sqrt{g_{\\mu \\nu}dx^\\mu  dx^\\nu},\\quad ds^2=0\\quad\\text{for light}</span>",
+    "heading": "42-4 Geometry in space-time"
+   },
+   {
+    "body": "<span class=\"fl-display\">m_\\mathrm i\\mathbf a=m_\\mathrm g\\mathbf g,\\quad m_\\mathrm i=m_\\mathrm g\\Rightarrow\\mathbf a=\\mathbf g</span>",
+    "heading": "42-5 Gravity and the principle of equivalence"
+   },
+   {
+    "body": "<span class=\"fl-display\">\\frac{f_\\text{clock high}-f_\\text{clock low}}{f_\\text{clock low}}\\approx\\frac{\\Phi_\\mathrm{high}-\\Phi_\\mathrm{low}}{c^2},\\quad\\frac{f_\\text{rec high}}{f_\\text{emit low}}\\approx1-\\frac{\\Phi_\\mathrm{high}-\\Phi_\\mathrm{low}}{c^2}</span>",
+    "heading": "42-6 The speed of clocks in a gravitational field"
+   },
+   {
+    "body": "<span class=\"fl-display\">R^\\rho {}_{\\sigma \\mu \\nu}=\\partial _\\mu \\Gamma^\\rho {}_{\\nu\\sigma }-\\partial _\\nu\\Gamma^\\rho {}_{\\mu \\sigma }+\\Gamma^\\rho {}_{\\mu \\lambda }\\Gamma^\\lambda {}_{\\nu\\sigma }-\\Gamma^\\rho {}_{\\nu\\lambda }\\Gamma^\\lambda {}_{\\mu \\sigma }</span>",
+    "heading": "42-7 The curvature of space-time"
+   },
+   {
+    "body": "<span class=\"fl-display\">\\frac{d^2x^\\mu }{d\\tau ^2}+\\Gamma^\\mu {}_{\\alpha \\beta }\\frac{dx^\\alpha }{d\\tau }\\frac{dx^\\beta }{d\\tau }=0,\\quad\\delta \\int d\\tau =0</span>",
+    "heading": "42-8 Motion in curved space-time"
+   },
+   {
+    "body": "<span class=\"fl-display\">G_{\\mu \\nu}+\\Lambda g_{\\mu \\nu}=\\frac{8\\pi G}{c^4}T_{\\mu \\nu},\\quad\\nabla _\\mu  T^{\\mu \\nu}=0,\\quad\\nabla ^2\\Phi=4\\pi G\\rho \\quad\\text{in the Newtonian limit}</span>",
+    "heading": "42-9 Einstein's theory of gravitation"
+   },
+   {
+    "body": "<ul><li><b>Metric.</b> Rule converting coordinate differences into measured intervals.</li><li><b>Intrinsic curvature.</b> Curvature detectable entirely through measurements within the space.</li><li><b>Extrinsic curvature.</b> Bending relative to an embedding space.</li><li><b>Geodesic.</b> Locally straight metric path satisfying the geodesic equation.</li><li><b>Gaussian curvature.</b> Intrinsic scalar curvature of a two-dimensional surface.</li><li><b>Parallel transport.</b> Rule for carrying a vector without locally turning it.</li><li><b>Holonomy.</b> Net transformation after parallel transport around a loop.</li><li><b>Riemann tensor.</b> Tensor encoding intrinsic curvature and geodesic deviation.</li><li><b>Ricci tensor.</b> Contraction of the Riemann tensor entering the Einstein tensor.</li><li><b>Weyl curvature.</b> Trace-free curvature that can remain in vacuum.</li><li><b>Spacetime interval.</b> Invariant metric separation between nearby events.</li><li><b>Proper time.</b> Time accumulated by a clock along a timelike worldline.</li><li><b>Null geodesic.</b> Zero-interval path followed by light in geometric optics.</li><li><b>Equivalence principle.</b> Local identification of free fall with inertial motion and supported gravity with acceleration.</li><li><b>Gravitational redshift.</b> Frequency comparison caused by differing gravitational clock rates.</li><li><b>Connection.</b> Coordinate-dependent coefficients defining covariant differentiation and geodesics.</li><li><b>Proper acceleration.</b> Acceleration read by an onboard accelerometer.</li><li><b>Stress-energy tensor.</b> Source tensor containing energy, momentum, pressure, and stress.</li><li><b>Einstein tensor.</b> Divergence-free curvature combination <i>R<sub>μν</sub>-Rg<sub>μν</sub>/2</i>.</li><li><b>Cosmological constant.</b> Geometric constant term proportional to the metric in the field equation.</li></ul>",
+    "heading": "Glossary",
+    "major": true
+   }
+  ]
+ }
+]);

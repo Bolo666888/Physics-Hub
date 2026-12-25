@@ -1,0 +1,674 @@
+Feynman.add('3-09', 'practice', {
+ "questions": [
+  {
+   "id": "MCQ-01",
+   "page": 4,
+   "prompt": "<p>Which unperturbed ammonia state is the lower member of the doublet for coupling <i>-A</i>?</p>",
+   "choices": [
+    "The antisymmetric state <i>|I</i>⟩ with energy <i>E<sub>0</sub>-A</i>.",
+    "A localized state with energy <i>E<sub>0</sub>-2A</i>.",
+    "The symmetric state <i>|II</i>⟩ with energy <i>E<sub>0</sub>-A</i>.",
+    "Both parity states with identical energy <i>E<sub>0</sub></i>."
+   ]
+  },
+  {
+   "id": "MCQ-02",
+   "page": 4,
+   "prompt": "<p>What is the inversion-doublet angular frequency?</p>",
+   "choices": [
+    "<i>ω<sub>0</sub>=A/</i>ℏ",
+    "<i>ω<sub>0</sub>=2A/</i>ℏ",
+    "<i>ω<sub>0</sub>=E<sub>0</sub>/</i>ℏ",
+    "<i>ω<sub>0</sub>=2E<sub>0</sub>/</i>ℏ"
+   ]
+  },
+  {
+   "id": "MCQ-03",
+   "page": 4,
+   "prompt": "<p>What is the permanent dipole expectation of either zero-field parity eigenstate?</p>",
+   "choices": [
+    "It is <i>+μ</i> in both states.",
+    "It is <i>-μ</i> in the lower state only.",
+    "Zero.",
+    "It oscillates even in a stationary eigenstate."
+   ]
+  },
+  {
+   "id": "MCQ-04",
+   "page": 4,
+   "prompt": "<p>Which static-field spectrum follows from diagonal shifts <i>±μE</i>?</p>",
+   "choices": [
+    "<i>E<sub>±</sub>=E<sub>0</sub>±(A+μE)</i> exactly",
+    "<i>E<sub>±</sub>=E<sub>0</sub>±√(A<sup>2</sup>+μ<sup>2</sup>E<sup>2</sup>)</i>",
+    "<i>E<sub>±</sub>=E<sub>0</sub>±μE</i> for every field",
+    "<i>E<sub>±</sub>=E<sub>0</sub>±√(A+μE)</i>"
+   ]
+  },
+  {
+   "id": "MCQ-05",
+   "page": 5,
+   "prompt": "<p>What is the leading weak-field Stark correction?</p>",
+   "choices": [
+    "<i>±μ<sup>2</sup>E<sup>2</sup>/(2A)</i>",
+    "<i>±μE</i>",
+    "<i>μE/A</i>",
+    "<i>± A<sup>2</sup>/(2μE)</i>"
+   ]
+  },
+  {
+   "id": "MCQ-06",
+   "page": 5,
+   "prompt": "<p>What is required for a static field to deflect the molecular center of mass?</p>",
+   "choices": [
+    "A perfectly uniform field of any duration.",
+    "Only a nonzero transition frequency.",
+    "A global shift applied equally to all states and positions.",
+    "A spatial gradient of the state-dependent energy."
+   ]
+  },
+  {
+   "id": "MCQ-07",
+   "page": 5,
+   "prompt": "<p>In the weak-field limit, which state is attracted toward larger field magnitude under the stated convention?</p>",
+   "choices": [
+    "The upper-energy state.",
+    "The lower-energy inversion state.",
+    "Both states with equal force direction and magnitude.",
+    "Neither state because molecules are neutral."
+   ]
+  },
+  {
+   "id": "MCQ-08",
+   "page": 5,
+   "prompt": "<p>For <i>E(t)=2E<sub>d</sub>cosω t</i>, what Rabi convention is used here?</p>",
+   "choices": [
+    "<i>Ω=μE<sub>d</sub>/</i>ℏ",
+    "<i>Ω=2A/</i>ℏ for every drive",
+    "<i>Ω=μE<sub>d</sub><sup>2</sup>/</i>ℏ",
+    "<i>Ω=2μE<sub>d</sub>/</i>ℏ"
+   ]
+  },
+  {
+   "id": "MCQ-09",
+   "page": 5,
+   "prompt": "<p>What detuning convention is used?</p>",
+   "choices": [
+    "<i>Δ=ω-ω<sub>0</sub></i>",
+    "<i>Δ=ω+ω<sub>0</sub></i>",
+    "<i>Δ=A-μE<sub>d</sub></i>",
+    "<i>Δ=ωω<sub>0</sub></i>"
+   ]
+  },
+  {
+   "id": "MCQ-10",
+   "page": 6,
+   "prompt": "<p>What does the rotating-wave approximation discard near resonance?</p>",
+   "choices": [
+    "The slowly varying detuning terms.",
+    "All off-diagonal dipole coupling.",
+    "The unperturbed energy gap itself.",
+    "Terms oscillating near <i>ω+ω<sub>0</sub></i>."
+   ]
+  },
+  {
+   "id": "MCQ-11",
+   "page": 6,
+   "prompt": "<p>What is the ideal resonant transition probability from the lower state?</p>",
+   "choices": [
+    "<i>sin<sup>2</sup>(Ω t/2)</i>",
+    "<i>sin<sup>2</sup>(Ω t)</i>",
+    "<i>e<sup>−Ω t</sup></i>",
+    "<i>Ω t</i> for all times"
+   ]
+  },
+  {
+   "id": "MCQ-12",
+   "page": 6,
+   "prompt": "<p>What does a resonant pulse of area <i>π/2</i> prepare from one energy eigenstate?</p>",
+   "choices": [
+    "A completely transferred upper state.",
+    "An incoherent 50-50 mixture.",
+    "The unchanged initial state.",
+    "An equal coherent superposition of the two energy states."
+   ]
+  },
+  {
+   "id": "MCQ-13",
+   "page": 6,
+   "prompt": "<p>After a resonant pulse area <i>2π</i>, what is the population result?</p>",
+   "choices": [
+    "It remains completely transferred.",
+    "It becomes a permanent incoherent mixture.",
+    "Its total probability becomes two.",
+    "The molecule returns to its initial energy-state population."
+   ]
+  },
+  {
+   "id": "MCQ-14",
+   "page": 6,
+   "prompt": "<p>Which exact rotating-wave result applies at constant detuning?</p>",
+   "choices": [
+    "<i>sin<sup>2</sup>(Δ T/2)</i> independent of drive",
+    "<i>(Ω<sup>2</sup>)/(Ω<sup>2</sup>+Δ<sup>2</sup>)sin<sup>2</sup>[(T)/(2)√(Ω<sup>2</sup>+Δ<sup>2</sup>)]</i>",
+    "<i>(Δ<sup>2</sup>)/(Ω<sup>2</sup>)sin<sup>2</sup>(Ω T)</i>",
+    "<i>e<sup>−|Δ|T</sup></i>"
+   ]
+  },
+  {
+   "id": "MCQ-15",
+   "page": 7,
+   "prompt": "<p>What is the maximum possible transition probability at fixed nonzero detuning?</p>",
+   "choices": [
+    "<i>Ω<sup>2</sup>/(Ω<sup>2</sup>+Δ<sup>2</sup>)</i>",
+    "<i>Δ<sup>2</sup>/(Ω<sup>2</sup>+Δ<sup>2</sup>)</i>",
+    "Always one, regardless of coupling.",
+    "<i>Ω/|Δ|</i> with no bound"
+   ]
+  },
+  {
+   "id": "MCQ-16",
+   "page": 7,
+   "prompt": "<p>In the weak finite-pulse limit, which frequency envelope appears?</p>",
+   "choices": [
+    "<i>cosh<sup>2</sup>(Δ T)</i>",
+    "<i>δ(Δ)</i> for every finite <i>T</i>",
+    "<i>1+Δ<sup>2</sup>T<sup>2</sup></i>",
+    "<i>[sin(Δ T/2)/(Δ T/2)]<sup>2</sup></i>"
+   ]
+  },
+  {
+   "id": "MCQ-17",
+   "page": 7,
+   "prompt": "<p>How does the central finite-time linewidth scale?</p>",
+   "choices": [
+    "Approximately as <i>T</i>.",
+    "It is exactly zero for every nonzero <i>T</i>.",
+    "Approximately as <i>1/T</i>.",
+    "It depends only on <i>E<sub>0</sub></i>, not duration."
+   ]
+  },
+  {
+   "id": "MCQ-18",
+   "page": 7,
+   "prompt": "<p>Why is off-resonant excitation usually suppressed?</p>",
+   "choices": [
+    "The field contains no energy away from exact resonance.",
+    "Energy conservation is temporarily violated and then repaired.",
+    "The molecule loses normalization off resonance.",
+    "Successive amplitude contributions acquire changing phase and partly cancel."
+   ]
+  },
+  {
+   "id": "MCQ-19",
+   "page": 7,
+   "prompt": "<p>In weak broadband radiation, what determines the absorption rate at the line?</p>",
+   "choices": [
+    "Total intensity at all frequencies with equal weight.",
+    "Spectral intensity at <i>ω<sub>0</sub></i> times the squared transition-dipole magnitude.",
+    "The permanent parity-state dipole alone.",
+    "The absolute molecular energy <i>E<sub>0</sub></i> squared."
+   ]
+  },
+  {
+   "id": "MCQ-20",
+   "page": 8,
+   "prompt": "<p>What is the relation between absorption and stimulated emission matrix elements?</p>",
+   "choices": [
+    "Absorption uses a dipole, while stimulated emission has no matrix element.",
+    "Stimulated emission is forbidden in a two-state molecule.",
+    "The same dipole coupling governs both reverse processes.",
+    "Their rates can never depend on population."
+   ]
+  },
+  {
+   "id": "MCQ-21",
+   "page": 8,
+   "prompt": "<p>What population condition is needed for small-signal maser amplification?</p>",
+   "choices": [
+    "Thermal equilibrium with more molecules below.",
+    "Equal populations and an empty cavity.",
+    "Only a large permanent dipole in each parity state.",
+    "More molecules in the upper maser state than in the lower state, enough to overcome loss."
+   ]
+  },
+  {
+   "id": "MCQ-22",
+   "page": 8,
+   "prompt": "<p>Which process requires field quantization for a fundamental derivation?</p>",
+   "choices": [
+    "Spontaneous emission.",
+    "Coherent Rabi oscillation in a prescribed classical field.",
+    "The static quadratic Stark shift.",
+    "Unitary diagonalization of the molecular Hamiltonian."
+   ]
+  },
+  {
+   "id": "MCQ-23",
+   "page": 8,
+   "prompt": "<p>What does strong resonant driving do to the weak linear absorption picture?</p>",
+   "choices": [
+    "It leaves the lower population unchanged while rate grows forever.",
+    "It narrows every line without limit.",
+    "It can saturate populations and power-broaden the response.",
+    "It makes transition probability exceed one."
+   ]
+  },
+  {
+   "id": "MCQ-24",
+   "page": 8,
+   "prompt": "<p>Which statement correctly distinguishes a static uniform field from a resonant microwave field?</p>",
+   "choices": [
+    "The static field primarily changes eigenenergies and mixing; the resonant field transfers amplitude between energy states.",
+    "Both only accelerate the center of mass.",
+    "The static field always causes irreversible emission.",
+    "The resonant field only adds a global phase."
+   ]
+  },
+  {
+   "id": "MCQ-25",
+   "page": 9,
+   "prompt": "<p>Which effect is purely a finite-interrogation phenomenon in the ideal model?</p>",
+   "choices": [
+    "The intrinsic doublet gap <i>2A</i>.",
+    "The transition dipole matrix element.",
+    "A resonance width of order <i>1/T</i>.",
+    "The Hermiticity of the Hamiltonian."
+   ]
+  },
+  {
+   "id": "MCQ-26",
+   "page": 9,
+   "prompt": "<p>If the localized basis ket <i>|2</i>⟩ is rephased by a minus sign, which physical ordering results?</p>",
+   "choices": [
+    "The lower and upper energies exchange because a basis sign is measurable.",
+    "The gap collapses to zero.",
+    "Only the localized-state probabilities remain invariant; the spectrum changes.",
+    "The same lower and upper energies; only displayed component signs and the coupling sign change."
+   ]
+  },
+  {
+   "id": "MCQ-27",
+   "page": 9,
+   "prompt": "<p>The coupling <i>A</i> is reduced by a factor of three. What happens to the line frequency?</p>",
+   "choices": [
+    "It increases by a factor of three.",
+    "It is reduced by a factor of three.",
+    "It remains <i>24 GHz</i> for every coupling.",
+    "It decreases by a factor of nine."
+   ]
+  },
+  {
+   "id": "MCQ-28",
+   "page": 9,
+   "prompt": "<p>Why can an electric field nevertheless drive the transition?</p>",
+   "choices": [
+    "Because each parity state has diagonal dipole <i>+μ</i>.",
+    "The off-diagonal dipole matrix element between the parity states is nonzero.",
+    "Because a global phase supplies the missing energy.",
+    "Because the electric field removes Hermiticity."
+   ]
+  },
+  {
+   "id": "MCQ-29",
+   "page": 9,
+   "prompt": "<p>At zero field, what values does the spectrum approach?</p>",
+   "choices": [
+    "<i>E<sub>0</sub>±μE</i>.",
+    "<i>E<sub>0</sub>±2A</i>.",
+    "Two degenerate values <i>E<sub>0</sub></i>.",
+    "<i>E<sub>0</sub>± A</i>"
+   ]
+  },
+  {
+   "id": "MCQ-30",
+   "page": 10,
+   "prompt": "<p>The field direction is reversed while its magnitude is fixed. What happens to the weak shift?</p>",
+   "choices": [
+    "The two weak shifts exchange signs.",
+    "It remains unchanged.",
+    "Both shifts become linear in <i>E</i>.",
+    "The lower branch disappears."
+   ]
+  },
+  {
+   "id": "MCQ-31",
+   "page": 10,
+   "prompt": "<p>The field is uniform but switched suddenly. Which effect can still occur?</p>",
+   "choices": [
+    "A constant center-of-mass acceleration despite zero gradient.",
+    "No internal effect because the field is uniform.",
+    "Internal state mixing or phase evolution can occur even though there is no steady spatial force.",
+    "An irreversible projection into one localized state."
+   ]
+  },
+  {
+   "id": "MCQ-32",
+   "page": 10,
+   "prompt": "<p>The field gradient is reversed. What happens to each force?</p>",
+   "choices": [
+    "Each force reverses direction.",
+    "The forces keep their laboratory directions.",
+    "Only the upper-state force reverses.",
+    "Both forces vanish even though the gradient magnitude is unchanged."
+   ]
+  },
+  {
+   "id": "MCQ-33",
+   "page": 10,
+   "prompt": "<p>If the same physical field is instead denoted <i>E<sub>peak</sub>cosω t</i>, what is <i>Ω</i>?</p>",
+   "choices": [
+    "<i>Ω=2μE<sub>peak</sub>/</i>ℏ.",
+    "<i>Ω=μE<sub>peak</sub>/(2</i>ℏ<i>)</i>.",
+    "<i>Ω=2A/</i>ℏ.",
+    "<i>Ω=μE<sub>peak</sub>/</i>ℏ"
+   ]
+  },
+  {
+   "id": "MCQ-34",
+   "page": 10,
+   "prompt": "<p>The drive frequency is swept from below to above resonance. What happens to <i>Δ</i>?</p>",
+   "choices": [
+    "It crosses from negative through zero to positive.",
+    "It stays positive on both sides of resonance.",
+    "It crosses from positive to negative.",
+    "It remains zero throughout the sweep."
+   ]
+  },
+  {
+   "id": "MCQ-35",
+   "page": 11,
+   "prompt": "<p>The drive becomes comparable to <i>ω<sub>0</sub></i>. What concern arises?</p>",
+   "choices": [
+    "Counter-rotating effects and frequency shifts can no longer be neglected.",
+    "The counter-rotating terms become exactly zero.",
+    "The molecular inversion gap ceases to exist.",
+    "The drive can no longer transfer any amplitude."
+   ]
+  },
+  {
+   "id": "MCQ-36",
+   "page": 11,
+   "prompt": "<p>The pulse area is <i>π</i>. What is the transition probability?</p>",
+   "choices": [
+    "Zero, because a pi pulse returns the population.",
+    "One.",
+    "One half.",
+    "A value larger than one."
+   ]
+  },
+  {
+   "id": "MCQ-37",
+   "page": 11,
+   "prompt": "<p>A phase-sensitive second pulse is added. What information can it reveal?</p>",
+   "choices": [
+    "Only the absolute energy <i>E<sub>0</sub></i>.",
+    "The relative phase of the superposition.",
+    "Whether the first pulse changed total normalization.",
+    "A permanent classical dipole orientation fixed before the pulse."
+   ]
+  },
+  {
+   "id": "MCQ-38",
+   "page": 11,
+   "prompt": "<p>What phase feature may remain even though the populations return?</p>",
+   "choices": [
+    "The state vector can acquire an overall minus sign.",
+    "A measurable change in every one-arm population.",
+    "Complete dephasing of the energy basis.",
+    "A doubling of the inversion gap."
+   ]
+  },
+  {
+   "id": "MCQ-39",
+   "page": 11,
+   "prompt": "<p>Set <i>Δ=0</i>. Which expression is recovered?</p>",
+   "choices": [
+    "<i>sin<sup>2</sup>(Δ T/2)</i>.",
+    "<i>exp(-Ω T)</i>.",
+    "<i>Ω<sup>2</sup>T<sup>2</sup></i> with no bound.",
+    "<i>sin<sup>2</sup>(Ω T/2)</i>"
+   ]
+  },
+  {
+   "id": "MCQ-40",
+   "page": 12,
+   "prompt": "<p>The drive strength is made much larger at fixed detuning while the approximation remains valid. What trend follows?</p>",
+   "choices": [
+    "The upper bound approaches one.",
+    "It approaches zero.",
+    "It stays fixed at one half.",
+    "It becomes larger than one."
+   ]
+  },
+  {
+   "id": "MCQ-41",
+   "page": 12,
+   "prompt": "<p>The rectangular pulse is replaced by a smooth Gaussian envelope. What changes?</p>",
+   "choices": [
+    "It remains sinc-squared with identical sidelobes.",
+    "It becomes a delta function for every finite pulse.",
+    "The detailed spectral envelope becomes approximately Gaussian rather than sinc-squared.",
+    "It becomes a growing hyperbolic response."
+   ]
+  },
+  {
+   "id": "MCQ-42",
+   "page": 12,
+   "prompt": "<p>Molecules pass through a cavity twice as fast. What happens to transit-time width?</p>",
+   "choices": [
+    "It is halved.",
+    "It roughly doubles.",
+    "It is unchanged.",
+    "It narrows by a factor of four."
+   ]
+  },
+  {
+   "id": "MCQ-43",
+   "page": 12,
+   "prompt": "<p>The interaction is shortened substantially. What happens to off-resonant cancellation?</p>",
+   "choices": [
+    "The response narrows because less time is available.",
+    "It becomes less complete, broadening the response.",
+    "Detuned amplitudes cancel more completely.",
+    "The intrinsic gap <i>2A</i> doubles."
+   ]
+  },
+  {
+   "id": "MCQ-44",
+   "page": 12,
+   "prompt": "<p>The spectral intensity at resonance doubles in the unsaturated regime. What happens?</p>",
+   "choices": [
+    "It quadruples.",
+    "It is unchanged.",
+    "The absorption rate doubles.",
+    "It is halved because field amplitude grows."
+   ]
+  },
+  {
+   "id": "MCQ-45",
+   "page": 13,
+   "prompt": "<p>Upper and lower populations are equal. What is the net stimulated gain?</p>",
+   "choices": [
+    "Zero, although transitions occur both ways.",
+    "Maximum positive absorption.",
+    "Maximum gain.",
+    "No stimulated transitions occur in either direction."
+   ]
+  },
+  {
+   "id": "MCQ-46",
+   "page": 13,
+   "prompt": "<p>Cavity loss is increased. What must the pump accomplish?</p>",
+   "choices": [
+    "Nothing; threshold is independent of cavity loss.",
+    "A smaller upper-state population is sufficient.",
+    "A larger inversion or gain is needed to reach threshold.",
+    "The transition dipole must be forced to zero."
+   ]
+  },
+  {
+   "id": "MCQ-47",
+   "page": 13,
+   "prompt": "<p>A resonant cavity mode is quantized. What new dependence appears?</p>",
+   "choices": [
+    "All Rabi frequencies become independent of field state.",
+    "Coupling and oscillation can depend on photon number, including vacuum coupling.",
+    "Spontaneous emission becomes impossible.",
+    "The molecular gap changes with no change of molecule."
+   ]
+  },
+  {
+   "id": "MCQ-48",
+   "page": 13,
+   "prompt": "<p>Which joint condition justifies the finite-pulse first-order formula on resonance?</p>",
+   "choices": [
+    "<i>Ω T&lt;&lt;1</i>, equivalently <i>P ≈ (Ω T/2)<sup>2</sup>&lt;&lt;1</i>.",
+    "<i>Ω T&gt;&gt;1</i> while <i>P&lt;&lt;1</i>.",
+    "A small <i>Ω</i> alone, with arbitrary <i>T</i>.",
+    "A long pulse alone, with arbitrary population transfer."
+   ]
+  },
+  {
+   "id": "MCQ-49",
+   "page": 13,
+   "prompt": "<p>A static field is slowly ramped through a large bias. What additional question matters?</p>",
+   "choices": [
+    "Only the final static field value; ramp speed cannot matter.",
+    "Whether the common energy <i>E<sub>0</sub></i> is set to zero.",
+    "Whether the ramp is adiabatic relative to the changing level gap.",
+    "Whether the field gradient points upward."
+   ]
+  },
+  {
+   "id": "MCQ-50",
+   "page": 14,
+   "prompt": "<p>Increase <i>T</i> while reducing <i>Ω</i> so that <i>Ω T&lt;&lt;1</i> and coherence is maintained. What happens to the normalized central kernel?</p>",
+   "choices": [
+    "Its width remains fixed while the area grows as <i>T</i>.",
+    "It broadens in proportion to <i>T</i>.",
+    "It narrows with area <i>2π/T</i>, approaching a delta-like frequency selector after the corresponding normalization.",
+    "It becomes delta-like even if fixed drive saturates the transition."
+   ]
+  },
+  {
+   "id": "FRQ-01",
+   "page": 14,
+   "title": "Parity states and transition dipole",
+   "prompt": "<p>Localized ammonia configurations have dipoles <i>±μ</i> and tunneling coupling <i>-A</i>.</p><p><b>(a) (3 points)</b> Construct the normalized parity states and assign their two energies.</p><p><b>(b) (3 points)</b> Transform the dipole matrix into the parity basis.</p><p><b>(c) (3 points)</b> Explain why zero permanent dipole does not forbid microwave absorption.</p><p><b>(d) (3 points)</b> Reverse one localized-state phase and identify invariant predictions.</p>"
+  },
+  {
+   "id": "FRQ-02",
+   "page": 14,
+   "title": "Static Stark spectrum",
+   "prompt": "<p>A fixed-orientation molecule sees static field <i>E</i>, with localized shifts <i>±μE</i>.</p><p><b>(a) (3 points)</b> Write every Hamiltonian element and state the sign convention.</p><p><b>(b) (3 points)</b> Derive both exact eigenenergies.</p><p><b>(c) (3 points)</b> Obtain weak- and strong-field limiting forms.</p><p><b>(d) (3 points)</b> Reverse the field and predict energies and orientation.</p>"
+  },
+  {
+   "id": "FRQ-03",
+   "page": 14,
+   "title": "Molecular beam selector",
+   "prompt": "<p>A collimated ammonia beam crosses a region where field magnitude increases upward.</p><p><b>(a) (3 points)</b> Identify which internal energy curves are relevant and why a gradient is required.</p><p><b>(b) (3 points)</b> Derive the force from the exact Stark energies.</p><p><b>(c) (3 points)</b> Give the weak-field force directions for upper and lower states.</p><p><b>(d) (3 points)</b> Remove the gradient but retain the field and predict the beam and internal effects.</p>"
+  },
+  {
+   "id": "FRQ-04",
+   "page": 15,
+   "title": "Induced dipole",
+   "prompt": "<p>The exact static energies are measured as functions of field.</p><p><b>(a) (3 points)</b> Define the induced dipole operationally from an energy derivative.</p><p><b>(b) (3 points)</b> Differentiate the two exact energy branches.</p><p><b>(c) (3 points)</b> Interpret the weak- and strong-field limits.</p><p><b>(d) (3 points)</b> Explain why reversal changes orientation but not branch energy.</p>"
+  },
+  {
+   "id": "FRQ-05",
+   "page": 15,
+   "title": "Drive decomposition",
+   "prompt": "<p>A field <i>2E<sub>d</sub>cosω t</i> drives a selected inversion doublet.</p><p><b>(a) (3 points)</b> Define <i>ω<sub>0</sub>,Δ,Ω</i> under the given amplitude convention.</p><p><b>(b) (3 points)</b> Factor the unperturbed phases and identify slow and fast exponential terms.</p><p><b>(c) (3 points)</b> State and justify the rotating-wave approximation.</p><p><b>(d) (3 points)</b> Increase drive strength toward the carrier frequency and predict corrections.</p>"
+  },
+  {
+   "id": "FRQ-06",
+   "page": 15,
+   "title": "Resonant Rabi flopping",
+   "prompt": "<p>A molecule starts in <i>|II</i>⟩ and sees a spatially uniform resonant field for time <i>t</i>.</p><p><b>(a) (3 points)</b> Write the rotating-frame Hamiltonian and initial component column.</p><p><b>(b) (3 points)</b> Exponentiate it to obtain both amplitudes.</p><p><b>(c) (3 points)</b> Calculate and check both populations.</p><p><b>(d) (3 points)</b> Double the field amplitude while demanding the same final state.</p>"
+  },
+  {
+   "id": "FRQ-07",
+   "page": 15,
+   "title": "Pi and half-pi pulses",
+   "prompt": "<p>A coherent controller can choose the resonant pulse area.</p><p><b>(a) (3 points)</b> State the pulse areas for complete transfer and equal superposition.</p><p><b>(b) (3 points)</b> Find their durations under the chapter's field convention.</p><p><b>(c) (3 points)</b> Explain why an equal population state is not automatically a mixture.</p><p><b>(d) (3 points)</b> Apply a second phase-controlled half-pi pulse and predict phase sensitivity.</p>"
+  },
+  {
+   "id": "FRQ-08",
+   "page": 15,
+   "title": "Detuned constant pulse",
+   "prompt": "<p>A selected molecule is driven with constant <i>Ω</i> and nonzero <i>Δ</i> for duration <i>T</i>.</p><p><b>(a) (3 points)</b> Write the effective rotating-frame Hamiltonian and geometric axis.</p><p><b>(b) (3 points)</b> Derive the generalized Rabi frequency and transition probability.</p><p><b>(c) (3 points)</b> Find the maximum reachable transition probability.</p><p><b>(d) (3 points)</b> Take resonance and far-detuned limits.</p>"
+  },
+  {
+   "id": "FRQ-09",
+   "page": 16,
+   "title": "Weak-pulse sinc line",
+   "prompt": "<p>A weak rectangular microwave pulse interacts for a known transit time <i>T</i>.</p><p><b>(a) (3 points)</b> State the perturbative condition and detuning variable.</p><p><b>(b) (3 points)</b> Derive the time-integral amplitude and its absolute square.</p><p><b>(c) (3 points)</b> Locate the first zeros and infer the width scaling.</p><p><b>(d) (3 points)</b> Replace the rectangular envelope with a Gaussian and predict the spectrum.</p>"
+  },
+  {
+   "id": "FRQ-10",
+   "page": 16,
+   "title": "Transit-time broadening",
+   "prompt": "<p>Two molecular beams traverse the same cavity at speeds <i>v</i> and <i>2v</i>.</p><p><b>(a) (3 points)</b> Relate cavity length to each interaction time.</p><p><b>(b) (3 points)</b> Predict the ratio of their ideal finite-time linewidths.</p><p><b>(c) (3 points)</b> Explain the prediction using phasor cancellation.</p><p><b>(d) (3 points)</b> Name two unrelated broadening mechanisms that could mask the result.</p>"
+  },
+  {
+   "id": "FRQ-11",
+   "page": 16,
+   "title": "Power broadening",
+   "prompt": "<p>The drive strength is increased until <i>Ω</i> is comparable with the detuning range being scanned.</p><p><b>(a) (3 points)</b> Identify why first-order absorption is insufficient.</p><p><b>(b) (3 points)</b> Use the exact detuned Rabi result to identify a coupling-set scale.</p><p><b>(c) (3 points)</b> Predict peak population and apparent width trends.</p><p><b>(d) (3 points)</b> State a strong-drive failure mode beyond two levels.</p>"
+  },
+  {
+   "id": "FRQ-12",
+   "page": 16,
+   "title": "Broadband absorption rate",
+   "prompt": "<p>A weak stationary radiation spectrum varies slowly across the molecular line.</p><p><b>(a) (3 points)</b> Represent the field as frequency components and identify the molecular response kernel.</p><p><b>(b) (3 points)</b> Show why integrating the finite-time kernel produces probability proportional to time.</p><p><b>(c) (3 points)</b> State the resulting dependence of absorption rate.</p><p><b>(d) (3 points)</b> Narrow the source spectrum below the inverse observation time and explain what changes.</p>"
+  },
+  {
+   "id": "FRQ-13",
+   "page": 17,
+   "title": "Absorption versus stimulated emission",
+   "prompt": "<p>An ensemble contains <i>N<sub>I</sub></i> upper-state and <i>N<sub>II</sub></i> lower-state molecules in a resonant field.</p><p><b>(a) (3 points)</b> Identify both stimulated processes and their common matrix element.</p><p><b>(b) (3 points)</b> Write the population-dependent net sign of field energy change.</p><p><b>(c) (3 points)</b> Evaluate equal populations and inversion.</p><p><b>(d) (3 points)</b> Add cavity loss and formulate a gain condition.</p>"
+  },
+  {
+   "id": "FRQ-14",
+   "page": 17,
+   "title": "Spontaneous emission boundary",
+   "prompt": "<p>An excited ammonia molecule is placed in an ideal empty cavity with no prescribed classical field.</p><p><b>(a) (3 points)</b> Explain why the semiclassical driven Hamiltonian predicts no stimulated transition.</p><p><b>(b) (3 points)</b> State what a quantized field adds.</p><p><b>(c) (3 points)</b> Distinguish spontaneous and stimulated scaling.</p><p><b>(d) (3 points)</b> Change the cavity mode density and predict an effect.</p>"
+  },
+  {
+   "id": "FRQ-15",
+   "page": 17,
+   "title": "Maser state selection",
+   "prompt": "<p>A beam contains both inversion states before entering the microwave cavity.</p><p><b>(a) (3 points)</b> Explain how a static gradient sorts the states.</p><p><b>(b) (3 points)</b> Choose which branch to send into the cavity for gain.</p><p><b>(c) (3 points)</b> Describe resonant stimulated emission and the role of the cavity.</p><p><b>(d) (3 points)</b> Reverse the selector and predict cavity behavior.</p>"
+  },
+  {
+   "id": "FRQ-16",
+   "page": 17,
+   "title": "Maser threshold audit",
+   "prompt": "<p>A designer has an inverted beam but observes no sustained oscillation.</p><p><b>(a) (3 points)</b> List the additional elements needed beyond inversion.</p><p><b>(b) (3 points)</b> Formulate the qualitative gain-versus-loss threshold.</p><p><b>(c) (3 points)</b> Name observables that distinguish below and above threshold.</p><p><b>(d) (3 points)</b> Reduce the cavity quality factor and predict the threshold shift.</p>"
+  },
+  {
+   "id": "FRQ-17",
+   "page": 17,
+   "title": "Field-amplitude convention audit",
+   "prompt": "<p>Two notes use <i>E<sub>peak</sub>cosω t</i> and <i>2E<sub>d</sub>cosω t</i> for the same physical field.</p><p><b>(a) (3 points)</b> Relate the two symbols.</p><p><b>(b) (3 points)</b> Derive the Rabi rate in both conventions.</p><p><b>(c) (3 points)</b> Show the pi-pulse time agrees.</p><p><b>(d) (3 points)</b> Explain how a hidden convention error would appear in data.</p>"
+  },
+  {
+   "id": "FRQ-18",
+   "page": 18,
+   "title": "Decohering Rabi experiment",
+   "prompt": "<p>Collisions randomize the inversion-state relative phase during a resonant pulse.</p><p><b>(a) (3 points)</b> Identify the joint molecule-environment description and reduced coherence.</p><p><b>(b) (3 points)</b> Predict the effect on ideal Rabi contrast.</p><p><b>(c) (3 points)</b> Distinguish pure dephasing from population relaxation.</p><p><b>(d) (3 points)</b> Lower gas pressure and predict changes.</p>"
+  },
+  {
+   "id": "FRQ-19",
+   "page": 18,
+   "title": "Adiabatic static-field ramp",
+   "prompt": "<p>A molecule begins in a zero-field parity eigenstate and a static field is slowly increased until <i>|μE|&gt;&gt; A</i>.</p><p><b>(a) (3 points)</b> Sketch the avoided-crossing energy branches and state the initial branch.</p><p><b>(b) (3 points)</b> Use the instantaneous eigenvectors to describe adiabatic following.</p><p><b>(c) (3 points)</b> Predict the final localized orientation.</p><p><b>(d) (3 points)</b> Speed up the ramp and identify nonadiabatic outcomes.</p>"
+  },
+  {
+   "id": "FRQ-20",
+   "page": 18,
+   "title": "Integrated maser diagnosis",
+   "prompt": "<p>A report claims a parity eigenstate has dipole <i>+μ</i>, a uniform static field separates the beam, and a longer cavity broadens the ideal line.</p><p><b>(a) (3 points)</b> Correct the state-versus-dipole statement.</p><p><b>(b) (3 points)</b> Correct the force statement using the Stark energy.</p><p><b>(c) (3 points)</b> Correct the time-frequency statement quantitatively.</p><p><b>(d) (3 points)</b> Design one experiment that tests all three corrections.</p>"
+  }
+ ]
+});

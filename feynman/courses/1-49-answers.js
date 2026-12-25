@@ -1,0 +1,607 @@
+Feynman.add('1-49', 'answers', {
+ "MCQ-01": {
+  "answer": "B",
+  "page": 4,
+  "why": "<p>The zero-displacement boundary requires incident and reflected amplitudes to cancel at the endpoint.</p>",
+  "other": {
+   "A": "<p>That behavior fits an ideal free end, not a clamp.</p>",
+   "C": "<p>Reflection reverses propagation but need not dissipate energy.</p>",
+   "D": "<p>Wave speed is set by the medium, not reflection.</p>"
+  }
+ },
+ "MCQ-02": {
+  "answer": "D",
+  "page": 4,
+  "why": "<p>The two arbitrary functions represent right- and left-moving disturbances at speed <i>c</i>.</p>",
+  "other": {
+   "A": "<p>One separated product is not the most general traveling solution.</p>",
+   "B": "<p>Multiplication does not generally satisfy linear superposition.</p>",
+   "C": "<p>This form lacks the required traveling-wave dependence.</p>"
+  }
+ },
+ "MCQ-03": {
+  "answer": "A",
+  "page": 4,
+  "why": "<p>A perfect clamp cannot move, so its transverse displacement vanishes at all times.</p>",
+  "other": {
+   "B": "<p>Zero slope describes an ideal free-end force condition.</p>",
+   "C": "<p>This would specify one initial shape, not the boundary through time.</p>",
+   "D": "<p>A clamp does not impose wave speed as a transverse velocity.</p>"
+  }
+ },
+ "MCQ-04": {
+  "answer": "C",
+  "page": 4,
+  "why": "<p>The fictitious extension imposes the required odd symmetry without requiring a physical string behind the wall.</p>",
+  "other": {
+   "A": "<p>The image is mathematical, not an added object.</p>",
+   "B": "<p>The boundary construction does not alter <i>c</i>.</p>",
+   "D": "<p>Incident and reflected fields coexist near the boundary.</p>"
+  }
+ },
+ "MCQ-05": {
+  "answer": "C",
+  "page": 5,
+  "why": "<p>Changing the displacement sign is equivalent to adding half a cycle of phase.</p>",
+  "other": {
+   "A": "<p>Zero phase reversal applies to ideal free-end displacement reflection.</p>",
+   "B": "<p>A quarter-cycle shift would not simply invert every displacement.</p>",
+   "D": "<p>A full-cycle shift leaves the sinusoid unchanged.</p>"
+  }
+ },
+ "MCQ-06": {
+  "answer": "B",
+  "page": 5,
+  "why": "<p>Counterpropagating contributions cancel there for every phase of the oscillation.</p>",
+  "other": {
+   "A": "<p>Energy can be stored and flow in the component waves despite zero displacement at one point.</p>",
+   "C": "<p>Nodes are fixed in space.</p>",
+   "D": "<p>All non-nodal points share the mode frequency; a node is an amplitude condition.</p>"
+  }
+ },
+ "MCQ-07": {
+  "answer": "D",
+  "page": 5,
+  "why": "<p>Zeros of the sine spatial factor occur one <i>π</i> change in phase apart.</p>",
+  "other": {
+   "A": "<p>This skips every other node.</p>",
+   "B": "<p>That is a node-to-nearest-antinode distance.</p>",
+   "C": "<p>This spans four node intervals.</p>"
+  }
+ },
+ "MCQ-08": {
+  "answer": "A",
+  "page": 5,
+  "why": "<p>Zero slope makes the transverse tension component vanish at the unconstrained endpoint.</p>",
+  "other": {
+   "B": "<p>That is the fixed-end displacement condition.</p>",
+   "C": "<p>A free endpoint can accelerate and does not require zero temporal curvature.</p>",
+   "D": "<p>The entire wave number need not vanish.</p>"
+  }
+ },
+ "MCQ-09": {
+  "answer": "D",
+  "page": 5,
+  "why": "<p>Their spatial phases combine into a fixed amplitude pattern with sinusoidal time dependence.</p>",
+  "other": {
+   "A": "<p>A lone traveling disturbance does not make fixed nodes.</p>",
+   "B": "<p>Standing-wave construction uses linear addition.</p>",
+   "C": "<p>Stable nodes require coherent matching components.</p>"
+  }
+ },
+ "MCQ-10": {
+  "answer": "B",
+  "page": 6,
+  "why": "<p>Phase inversion changes field sign, while energy density remains nonnegative.</p>",
+  "other": {
+   "A": "<p>An immovable ideal support does no work.</p>",
+   "C": "<p>It is returned in the reflected wave.</p>",
+   "D": "<p>Sign and magnitude are distinct.</p>"
+  }
+ },
+ "MCQ-11": {
+  "answer": "C",
+  "page": 6,
+  "why": "<p>The sine spatial factor must vanish at both ends, so its endpoint phase is an integer multiple of <i>π</i>.</p>",
+  "other": {
+   "A": "<p>This would omit valid odd half-wave counts.</p>",
+   "B": "<p>That spectrum fits one fixed and one free boundary.</p>",
+   "D": "<p>This is dimensionally and trigonometrically unsupported.</p>"
+  }
+ },
+ "MCQ-12": {
+  "answer": "A",
+  "page": 6,
+  "why": "<p>Mode <i>n</i> fits <i>n</i> half-wavelengths into the length.</p>",
+  "other": {
+   "B": "<p>This misses the half-wavelength geometry.</p>",
+   "C": "<p>That grows with mode number instead of shrinking.</p>",
+   "D": "<p>This has inverse-length units.</p>"
+  }
+ },
+ "MCQ-13": {
+  "answer": "C",
+  "page": 6,
+  "why": "<p>Combining <i>k<sub>n</sub>=nπ/L</i> with <i>ω=ck</i> gives the harmonic ladder.</p>",
+  "other": {
+   "A": "<p>This makes higher modes lower in frequency.</p>",
+   "B": "<p>This has time rather than frequency units.</p>",
+   "D": "<p>The ideal nondispersive string is linear in <i>n</i>, not quadratic.</p>"
+  }
+ },
+ "MCQ-14": {
+  "answer": "D",
+  "page": 7,
+  "why": "<p>Mode <i>n</i> has nodes at both ends plus <i>n-1</i> interior nodes.</p>",
+  "other": {
+   "A": "<p>This confuses loop count with interior-node count.</p>",
+   "B": "<p>This counts all nodes including both endpoints.</p>",
+   "C": "<p>This is one fewer than required.</p>"
+  }
+ },
+ "MCQ-15": {
+  "answer": "B",
+  "page": 7,
+  "why": "<p>Each half-wavelength between consecutive nodes forms one loop.</p>",
+  "other": {
+   "A": "<p>This is the interior-node count.</p>",
+   "C": "<p>This is total node count, not loop count.</p>",
+   "D": "<p>This double-counts half-wavelength regions.</p>"
+  }
+ },
+ "MCQ-16": {
+  "answer": "A",
+  "page": 7,
+  "why": "<p>Wave speed and frequency scale as <i>√(T)</i>.</p>",
+  "other": {
+   "B": "<p>This treats frequency as directly proportional to tension.</p>",
+   "C": "<p>Increased restoring force raises, not lowers, frequency.</p>",
+   "D": "<p>Tension sets the wave speed.</p>"
+  }
+ },
+ "MCQ-17": {
+  "answer": "B",
+  "page": 7,
+  "why": "<p>The fundamental is <i>c/(2L)</i>, inversely proportional to length.</p>",
+  "other": {
+   "A": "<p>This reverses the length dependence.</p>",
+   "C": "<p>No squared length appears.</p>",
+   "D": "<p>The boundary spacing selects wavelength.</p>"
+  }
+ },
+ "MCQ-18": {
+  "answer": "C",
+  "page": 7,
+  "why": "<p>Each sine mode satisfies the equation and boundaries, and linear sums remain solutions.</p>",
+  "other": {
+   "A": "<p>A suitable modal sum still vanishes at both ends.</p>",
+   "B": "<p>It generally excites many natural frequencies.</p>",
+   "D": "<p>Superposition is precisely what permits it.</p>"
+  }
+ },
+ "MCQ-19": {
+  "answer": "D",
+  "page": 8,
+  "why": "<p>The initial shape is exactly one spatial eigenfunction and zero velocity selects a cosine time factor.</p>",
+  "other": {
+   "A": "<p>One sine function is already a single basis element.</p>",
+   "B": "<p>The spatial phase completes two half-waves, not one.</p>",
+   "C": "<p>The shape is nonzero and satisfies both boundaries.</p>"
+  }
+ },
+ "MCQ-20": {
+  "answer": "A",
+  "page": 8,
+  "why": "<p>The sine spatial factor changes sign across each node.</p>",
+  "other": {
+   "B": "<p>Every point in one mode shares the same frequency.</p>",
+   "C": "<p>The sign reverses across a node.</p>",
+   "D": "<p>Ideal modal oscillation continues sinusoidally.</p>"
+  }
+ },
+ "MCQ-21": {
+  "answer": "A",
+  "page": 8,
+  "why": "<p>Allowed <i>k<sub>n</sub></i> are evenly spaced and a linear dispersion preserves that spacing in frequency.</p>",
+  "other": {
+   "B": "<p>Two-dimensional spectra are generally nonharmonic.</p>",
+   "C": "<p>Stiffness introduces dispersion and shifts high modes.</p>",
+   "D": "<p>Nonlinearity can mix and shift frequencies.</p>"
+  }
+ },
+ "MCQ-22": {
+  "answer": "D",
+  "page": 8,
+  "why": "<p>Multiplication by one mode and integration removes all distinct-mode cross terms.</p>",
+  "other": {
+   "A": "<p>Frequencies do not directly give spatial coefficients.</p>",
+   "B": "<p>All modes vanish at the endpoints, so those values cannot distinguish them.</p>",
+   "C": "<p>Projection onto the basis is the defining method.</p>"
+  }
+ },
+ "MCQ-23": {
+  "answer": "C",
+  "page": 9,
+  "why": "<p>Each sine factor enforces zero displacement on its pair of opposite edges.</p>",
+  "other": {
+   "A": "<p>Cosines do not vanish at the zero-coordinate edges and a sum does not enforce all four.</p>",
+   "B": "<p>This does not generally vanish on both far edges with independent indices.</p>",
+   "D": "<p>Boundary conditions require spatial structure.</p>"
+  }
+ },
+ "MCQ-24": {
+  "answer": "B",
+  "page": 9,
+  "why": "<p>The Laplacian adds squared component wave numbers before the square root.</p>",
+  "other": {
+   "A": "<p>Component wave numbers combine quadratically, not linearly.</p>",
+   "C": "<p>A product has the wrong dimensions and geometry.</p>",
+   "D": "<p>Higher indices should raise, not lower, frequency.</p>"
+  }
+ },
+ "MCQ-25": {
+  "answer": "D",
+  "page": 9,
+  "why": "<p>The counts are <i>n-1</i> and <i>m-1</i> respectively.</p>",
+  "other": {
+   "A": "<p>This includes an extra line in each direction.</p>",
+   "B": "<p>The index roles are reversed and shifted.</p>",
+   "C": "<p>The product <i>nm</i> counts regions, not nodal lines.</p>"
+  }
+ },
+ "MCQ-26": {
+  "answer": "A",
+  "page": 9,
+  "why": "<p>The nodal grid divides the rectangle into <i>n</i> intervals by <i>m</i> intervals.</p>",
+  "other": {
+   "B": "<p>Adding interval counts does not count grid cells.</p>",
+   "C": "<p>This counts intersections of interior nodal lines, not regions.</p>",
+   "D": "<p>That combination relates to frequency in a square, not region count.</p>"
+  }
+ },
+ "MCQ-27": {
+  "answer": "B",
+  "page": 9,
+  "why": "<p>Interchanging axes leaves both the square domain and <i>1<sup>2</sup>+2<sup>2</sup></i> unchanged.</p>",
+  "other": {
+   "A": "<p>They are distinct shapes despite equal frequency.</p>",
+   "C": "<p>Their frequencies are equal.</p>",
+   "D": "<p>Both satisfy all fixed boundaries.</p>"
+  }
+ },
+ "MCQ-28": {
+  "answer": "C",
+  "page": 10,
+  "why": "<p>The two side lengths weight the indices differently.</p>",
+  "other": {
+   "A": "<p>That symmetry exists only when side lengths match.</p>",
+   "B": "<p>Vertical and horizontal nodal counts swap.</p>",
+   "D": "<p>Index exchange does not change equation linearity.</p>"
+  }
+ },
+ "MCQ-29": {
+  "answer": "C",
+  "page": 10,
+  "why": "<p>The resulting ordered values do not form one evenly spaced ladder.</p>",
+  "other": {
+   "A": "<p>The fixed edges are exactly what select the modes.</p>",
+   "B": "<p>Wave speed retains ordinary speed units.</p>",
+   "D": "<p>Only some symmetric index pairs share frequencies.</p>"
+  }
+ },
+ "MCQ-30": {
+  "answer": "A",
+  "page": 10,
+  "why": "<p>Boundary-selected wave numbers stay fixed while <i>ω=ck</i>.</p>",
+  "other": {
+   "B": "<p>This reverses the speed dependence.</p>",
+   "C": "<p>Frequency is linear in wave speed for fixed geometry.</p>",
+   "D": "<p>Wave speed is part of the dispersion relation.</p>"
+  }
+ },
+ "MCQ-31": {
+  "answer": "D",
+  "page": 10,
+  "why": "<p>Changing mouth shape changes the acoustic filter while pitch can remain similar.</p>",
+  "other": {
+   "A": "<p>The cords remain the source.</p>",
+   "B": "<p>Resonances are frequency selective.</p>",
+   "C": "<p>The phenomenon remains acoustic.</p>"
+  }
+ },
+ "MCQ-32": {
+  "answer": "B",
+  "page": 11,
+  "why": "<p>Second derivatives in the Laplacian contribute squared orthogonal components.</p>",
+  "other": {
+   "A": "<p>This sum has wave-number units but misses Euclidean geometry.</p>",
+   "C": "<p>The Laplacian does not multiply component curvatures.</p>",
+   "D": "<p>Both spatial directions contribute with the same sign.</p>"
+  }
+ },
+ "MCQ-33": {
+  "answer": "B",
+  "page": 11,
+  "why": "<p>Linearity and equal time dependence preserve a single-frequency solution.</p>",
+  "other": {
+   "A": "<p>Both components accumulate the same phase rate.</p>",
+   "C": "<p>Superposition remains valid.</p>",
+   "D": "<p>Only special cancelling coefficients would give zero.</p>"
+  }
+ },
+ "MCQ-34": {
+  "answer": "D",
+  "page": 11,
+  "why": "<p>The coupling spring is unstretched, leaving only the uncoupled restoring force.</p>",
+  "other": {
+   "A": "<p>That is the out-of-phase frequency.</p>",
+   "B": "<p>Gravity still provides restoring force.</p>",
+   "C": "<p>Moving two equal pendulums together does not double each one's frequency.</p>"
+  }
+ },
+ "MCQ-35": {
+  "answer": "A",
+  "page": 11,
+  "why": "<p>Opposite displacements create twice the relative spring extension in each equation.</p>",
+  "other": {
+   "B": "<p>This omits the coupling restoring force.</p>",
+   "C": "<p>Positive coupling stiffens rather than destabilizes this mode.</p>",
+   "D": "<p>The uncoupled term is not doubled this way.</p>"
+  }
+ },
+ "MCQ-36": {
+  "answer": "C",
+  "page": 11,
+  "why": "<p>Both coordinates have equal amplitude and sign.</p>",
+  "other": {
+   "A": "<p>That is the antisymmetric mode.</p>",
+   "B": "<p>One oscillator alone is not a mode when coupling is present.</p>",
+   "D": "<p>The zero vector is not a physical mode shape.</p>"
+  }
+ },
+ "MCQ-37": {
+  "answer": "D",
+  "page": 12,
+  "why": "<p>These symmetric and antisymmetric combinations diagonalize the equations.</p>",
+  "other": {
+   "A": "<p>Products and ratios make the transformation nonlinear.</p>",
+   "B": "<p>Velocities alone do not rotate the coordinate basis.</p>",
+   "C": "<p>Adding a stiffness constant is dimensionally invalid.</p>"
+  }
+ },
+ "MCQ-38": {
+  "answer": "B",
+  "page": 12,
+  "why": "<p>Without coupling, either pendulum can oscillate independently at the same frequency.</p>",
+  "other": {
+   "A": "<p>Removing a spring cannot create infinite stiffness.</p>",
+   "C": "<p>Gravity remains.</p>",
+   "D": "<p>The splitting is proportional to coupling.</p>"
+  }
+ },
+ "MCQ-39": {
+  "answer": "A",
+  "page": 12,
+  "why": "<p>The physical coordinate vector decomposes into equal symmetric and antisymmetric components.</p>",
+  "other": {
+   "B": "<p>That would displace both pendulums equally.</p>",
+   "C": "<p>That would displace them oppositely.</p>",
+   "D": "<p>Every linear initial condition can be decomposed into the mode basis.</p>"
+  }
+ },
+ "MCQ-40": {
+  "answer": "C",
+  "page": 12,
+  "why": "<p>A relative modal phase of <i>π</i> is enough to exchange constructive and destructive coordinate interference.</p>",
+  "other": {
+   "A": "<p>The exchange uses the slow splitting, not mean frequency.</p>",
+   "B": "<p>That exceeds a full recurrence.</p>",
+   "D": "<p>Finite phase accumulation requires finite time.</p>"
+  }
+ },
+ "MCQ-41": {
+  "answer": "B",
+  "page": 13,
+  "why": "<p>Initial conditions set the scale after the eigenvector direction is known.</p>",
+  "other": {
+   "A": "<p>Consistency selects special frequencies.</p>",
+   "C": "<p>Mass appears in the equations.</p>",
+   "D": "<p>A physical mode requires a nonzero vector.</p>"
+  }
+ },
+ "MCQ-42": {
+  "answer": "A",
+  "page": 13,
+  "why": "<p>Broken exchange symmetry changes the eigenvector amplitude ratios.</p>",
+  "other": {
+   "B": "<p>Those forms rely on identical oscillators.</p>",
+   "C": "<p>A linear two-degree system still has two modes.</p>",
+   "D": "<p>Coupling and detuning jointly set the shapes.</p>"
+  }
+ },
+ "MCQ-43": {
+  "answer": "D",
+  "page": 13,
+  "why": "<p>The generalized eigenproblem has one modal direction per degree of freedom, counting degeneracy.</p>",
+  "other": {
+   "A": "<p>Second-order time dependence does not double independent spatial modes in this count.</p>",
+   "B": "<p>Multiple coordinates permit multiple independent patterns.</p>",
+   "C": "<p>Infinity belongs to continuous degrees of freedom.</p>"
+  }
+ },
+ "MCQ-44": {
+  "answer": "C",
+  "page": 13,
+  "why": "<p>Substituting <b><i>x</i></b> <i>=</i> <b><i>a</i></b> <i>e<sup>iω t</sup></i> converts acceleration to <i>-ω<sup>2</sup></i> <b><i>a</i></b>.</p>",
+  "other": {
+   "A": "<p>The free homogeneous problem has no forcing vector and uses <i>ω<sup>2</sup></i>.</p>",
+   "B": "<p>This omits the eigenvector and has incompatible types.</p>",
+   "D": "<p>Modes seek nontrivial vectors at special frequencies.</p>"
+  }
+ },
+ "MCQ-45": {
+  "answer": "D",
+  "page": 13,
+  "why": "<p>A singular coefficient matrix is necessary for a homogeneous system to have nonzero solutions.</p>",
+  "other": {
+   "A": "<p>An invertible matrix would force the zero vector.</p>",
+   "B": "<p>Physical stiffness and inertia need not vanish.</p>",
+   "C": "<p>Only some symmetric systems have equal-coordinate modes.</p>"
+  }
+ },
+ "MCQ-46": {
+  "answer": "A",
+  "page": 14,
+  "why": "<p>Symmetric mass and stiffness matrices imply <b><i>a</i></b><i><sub>r</sub><sup>T</sup></i> <b><i>M</i></b> <b><i>a</i></b><i><sub>s</sub>=0</i> for distinct frequencies.</p>",
+  "other": {
+   "B": "<p>Frequency products do not define spatial orthogonality.</p>",
+   "C": "<p>One entry cannot capture the full coordinate weighting.</p>",
+   "D": "<p>Orthogonality follows from the eigenproblem, not arbitrary choices.</p>"
+  }
+ },
+ "MCQ-47": {
+  "answer": "B",
+  "page": 14,
+  "why": "<p>Only relative coordinate amplitudes define the pattern.</p>",
+  "other": {
+   "A": "<p>Oscillatory coordinates take both signs.</p>",
+   "C": "<p>The natural frequency magnitude is unchanged.</p>",
+   "D": "<p>System properties remain the same.</p>"
+  }
+ },
+ "MCQ-48": {
+  "answer": "D",
+  "page": 14,
+  "why": "<p>Spatial overlap between force and mode shape is small where modal displacement vanishes.</p>",
+  "other": {
+   "A": "<p>That usually gives strong overlap.</p>",
+   "B": "<p>Mode shapes make coupling position dependent.</p>",
+   "C": "<p>Frequency matching alone cannot overcome zero spatial overlap.</p>"
+  }
+ },
+ "MCQ-49": {
+  "answer": "C",
+  "page": 14,
+  "why": "<p>An energy eigenstate accumulates phase at <i>E/</i>ℏ while retaining its eigenfunction shape.</p>",
+  "other": {
+   "A": "<p>The analogy concerns eigenmodes, not forcing.</p>",
+   "B": "<p>Energy states have spatial amplitude patterns.</p>",
+   "D": "<p>The key structure is linear eigenstate evolution.</p>"
+  }
+ },
+ "MCQ-50": {
+  "answer": "A",
+  "page": 15,
+  "why": "<p>Each component accumulates phase at <i>E<sub>n</sub>/</i>ℏ, so subtraction gives the beat rate.</p>",
+  "other": {
+   "B": "<p>This has wrong dimensions and uses a sum.</p>",
+   "C": "<p>This has time units, not angular frequency.</p>",
+   "D": "<p>Unequal energies generate changing relative phase.</p>"
+  }
+ },
+ "FRQ-01": {
+  "page": 20,
+  "why": "<p><b>(a)</b> A suitable total field is <i>y(x,t)=F(x+ct)-F(-x+ct)</i>, with arguments adjusted consistently to the incident-direction convention. The second term is the inverted image that travels away from the wall on the physical side.</p><p><b>(b)</b> At <i>x=0</i>, both shape arguments equal <i>ct</i>, so <i>y(0,t)=F(ct)-F(ct)=0</i> for every <i>t</i>. This direct substitution is the decisive boundary test.</p><p><b>(c)</b> The reflected displacement is inverted, corresponding to a phase shift of <i>π</i> for a sinusoid. Energy is not negative; it depends quadratically on field rate and slope and returns away from the ideal immovable support.</p><p><b>(d)</b> An ideal free endpoint imposes <i>∂ y/∂ x=0</i> rather than <i>y=0</i>. Its displacement reflection has no sign inversion and creates an antinode instead of a node at the boundary.</p>",
+  "review": "<ul><li><b>(a), 3:</b> 1 point for retaining the incident <i>F(x+ct)</i>, 1 point for an oppositely traveling reflected term <i>-F(-x+ct)</i>, and 1 point for a total field whose reflected pulse moves away from the clamp with inverted displacement.</li><li><b>(b), 3:</b> 1 point for substituting <i>x=0</i>, 1 point for showing the two arguments both become <i>ct</i>, and 1 point for proving <i>y(0,t)=0</i> for every time rather than at one instant.</li><li><b>(c), 3:</b> 1 point for identifying displacement inversion or phase shift <i>π</i>, 1 point for noting that energy remains nonnegative because it is quadratic, and 1 point for stating that energy returns along the physical string while the immovable support does no work.</li><li><b>(d), 3:</b> 1 point for the free-end condition <i>∂ y/∂ x=0</i>, 1 point for no displacement inversion, and 1 point for identifying an endpoint antinode rather than the fixed-end node.</li></ul><p><b>Acceptable alternatives.</b> Equivalent traveling-argument conventions earn full credit when the reflected wave moves in the correct direction and cancellation at the wall is shown.</p><p><b>Common errors.</b> Common errors are inventing a physical image string, checking the boundary only at one time, calling negative amplitude negative energy, or assigning the fixed and free phase rules backward.</p>"
+ },
+ "FRQ-02": {
+  "page": 20,
+  "why": "<p><b>(a)</b> The fixed-end reflection coefficient is <i>-1</i>, so <i>y<sub>c</sub>=Ae<sup>i(ω t-kx)</sup>-Ae<sup>i(ω t+kx)</sup></i>.</p><p><b>(b)</b> Factoring gives <i>y<sub>c</sub>=-2iAe<sup>iω t</sup>sin kx</i>. Taking a real component with a suitable overall phase gives an equivalent form such as <i>2Asin kxsinω t</i>.</p><p><b>(c)</b> Nodes satisfy <i>kx=nπ</i>, so <i>x<sub>n</sub>=nπ/k=nλ/2</i>. The first positive antinode is at <i>kx=π/2</i>, or <i>x=λ/4</i>.</p><p><b>(d)</b> The time factor is common to the entire spatial pattern. The sine spatial factor sets each point's amplitude and sign, including zero at nodes, but does not change the shared <i>ω</i>.</p>",
+  "review": "<ul><li><b>(a), 3:</b> 1 point for reflection coefficient <i>-1</i>, 1 point for the reflected factor <i>-Ae<sup>i(ω t+kx)</sup></i>, and 1 point for the total <i>Ae<sup>i(ω</sup><sup>t-kx)</sup>-Ae<sup>i(ω t+kx)</sup></i> satisfying the clamp.</li><li><b>(b), 3:</b> 1 point for factoring out <i>Ae<sup>iω t</sup></i>, 1 point for using the exponential sine identity, and 1 point for an equivalent standing form such as <i>2Asin kxsinω t</i> with a consistent global phase.</li><li><b>(c), 3:</b> 1 point for nodes <i>x<sub>n</sub>=nπ/k=nλ/2</i>, 1 point for the nearest positive antinode <i>x=λ/4</i>, and 1 point for distinguishing the fixed positions from traveling crests.</li><li><b>(d), 3:</b> 1 point for identifying the common time factor at <i>ω</i>, 1 point for explaining that <i>sin kx</i> changes only amplitude and sign, and 1 point for noting that nodes have zero amplitude without having a different local frequency.</li></ul><p><b>Acceptable alternatives.</b> Sine or cosine time factors and an arbitrary global phase are acceptable. Node positions may be listed for the physical half-line only.</p><p><b>Common errors.</b> Common errors are adding reflected amplitudes with the same sign at a clamp, locating nodes one wavelength apart, treating antinodes as moving crests, or assigning different frequencies to different loops.</p>"
+ },
+ "FRQ-03": {
+  "page": 21,
+  "why": "<p><b>(a)</b> A separated sine shape vanishes at <i>x=0</i>. The condition at <i>x=L</i> is <i>sin kL=0</i>, so <i>k<sub>n</sub>=nπ/L</i>, <i>n=1,2,..</i></p><p><b>(b)</b> The fundamental is <i>f<sub>1</sub>=c/(2L)=100 Hz</i>. The first four are <i>100</i>, <i>200</i>, <i>300</i>, and <i>400 Hz</i>.</p><p><b>(c)</b> For <i>n=3</i>, <i>λ<sub>3</sub>=2L/3=0.533 m</i>. It has <i>n-1=2</i> interior nodes and three loops.</p><p><b>(d)</b> Valid assumptions include uniform tension, uniform linear density, small transverse displacement, fixed ideal endpoints, negligible bending stiffness and loss, and nondispersive wave speed. Any three with relevance earn credit.</p>",
+  "review": "<ul><li><b>(a), 3:</b> 1 point for a sine spatial factor that vanishes at <i>x=0</i>, 1 point for imposing <i>sin(kL)=0</i>, and 1 point for <i>k<sub>n</sub>=nπ/L</i> with positive integer <i>n</i>.</li><li><b>(b), 3:</b> 1 point for <i>f<sub>1</sub>=c/(2L)=100 Hz</i>, 1 point for harmonic scaling <i>f<sub>n</sub>=nf<sub>1</sub></i>, and 1 point for listing <i>100,200,300,400 Hz</i>.</li><li><b>(c), 3:</b> 1 point for <i>λ<sub>3</sub>=2L/3=0.533 m</i>, 1 point for two interior nodes, and 1 point for three loops or an equivalent correctly labeled node sketch.</li><li><b>(d), 3:</b> 1 point each for three relevant explained assumptions chosen from uniform tension, uniform linear density, small displacement, ideal fixed ends, negligible bending stiffness or loss, and nondispersive speed.</li></ul><p><b>Acceptable alternatives.</b> A half-wavelength fitting derivation is equivalent to separation of variables. Reasonable rounding is acceptable.</p><p><b>Common errors.</b> Common errors are admitting <i>n=0</i> as a vibrating mode, missing the factor two in wavelength, counting endpoints as interior nodes, or claiming all real strings must be exactly harmonic.</p>"
+ },
+ "FRQ-04": {
+  "page": 22,
+  "why": "<p><b>(a)</b> The speed is <i>c=√(T/μ)=√(45.0/(5.00×10<sup>−3</sup>))=94.87 m s<sup>−1</sup></i>.</p><p><b>(b)</b> The fundamental is <i>f<sub>1</sub>=c/(2L)=39.53 Hz</i>, and <i>f<sub>3</sub>=118.6 Hz</i>.</p><p><b>(c)</b> All frequencies scale as <i>√(T)</i>. The ratio is <i>√(80/45)=4/3</i>, so <i>f<sub>1</sub>'=52.70 Hz</i> and <i>f<sub>3</sub>'=158.1 Hz</i>.</p><p><b>(d)</b> Tension divided by linear density has speed-squared units. As tension tends toward zero, the ideal transverse wave speed and frequencies tend toward zero, matching the formulas.</p>",
+  "review": "<ul><li><b>(a), 3:</b> 1 point for <i>c=√(T/μ)</i>, 1 point for substituting <i>45.0/(5.00×10<sup>−3</sup>)</i>, and 1 point for <i>c=94.87 m s<sup>−1</sup></i>.</li><li><b>(b), 3:</b> 1 point for <i>f<sub>1</sub>=c/(2L)</i>, 1 point for <i>f<sub>1</sub>=39.53 Hz</i>, and 1 point for <i>f<sub>3</sub>=3f<sub>1</sub>=118.6 Hz</i>.</li><li><b>(c), 3:</b> 1 point for the scaling ratio <i>√(80/45)=4/3</i>, 1 point for <i>f<sub>1</sub>'=52.70 Hz</i>, and 1 point for <i>f<sub>3</sub>'=158.1 Hz</i>.</li><li><b>(d), 3:</b> 1 point for reducing <i>T/μ</i> to speed-squared dimensions, 1 point for a correct hertz-versus-speed unit check, and 1 point for the physical limit <i>T→0 ⇒ c,f<sub>n</sub>→0</i>.</li></ul><p><b>Acceptable alternatives.</b> Direct recalculation from the new tension is acceptable. Results using more or fewer significant figures earn full credit.</p><p><b>Common errors.</b> Common errors are using <i>T/μ</i> without a square root, treating frequency as proportional to tension, multiplying rather than dividing by length, or giving hertz to wave speed.</p>"
+ },
+ "FRQ-05": {
+  "page": 22,
+  "why": "<p><b>(a)</b> Five loops mean five half-wavelengths, so <i>n=5</i>. The number of interior nodes is four; the two endpoint nodes are not counted as interior.</p><p><b>(b)</b> The wavelength is <i>2L/n=3.00/5=0.600 m</i>.</p><p><b>(c)</b> Wave speed is <i>c=fλ=(250)(0.600)=150 m s<sup>−1</sup></i>. The fundamental is <i>f<sub>1</sub>=f<sub>5</sub>/5=50.0 Hz</i>.</p><p><b>(d)</b> Doubling length with the same wave speed halves every natural frequency. Mode shapes rescale spatially, and the new fundamental is <i>25.0 Hz</i>.</p>",
+  "review": "<ul><li><b>(a), 3:</b> 1 point for equating five loops with five half-wavelengths, 1 point for <i>n=5</i>, and 1 point for four interior nodes while excluding endpoints.</li><li><b>(b), 3:</b> 1 point for <i>λ<sub>n</sub>=2L/n</i>, 1 point for substituting <i>L=1.50 m</i> and <i>n=5</i>, and 1 point for <i>λ=0.600 m</i>.</li><li><b>(c), 3:</b> 1 point for <i>c=fλ=(250)(0.600)=150 m s<sup>−1</sup></i>, 1 point for <i>f<sub>1</sub>=f<sub>5</sub>/5</i>, and 1 point for <i>f<sub>1</sub>=50.0 Hz</i>.</li><li><b>(d), 3:</b> 1 point for noting that unchanged tension and density keep wave speed fixed, 1 point for inverse-length frequency scaling, and 1 point for all frequencies halving, including a new fundamental <i>25.0 Hz</i>.</li></ul><p><b>Acceptable alternatives.</b> A sketch with labeled nodes and loops may replace part of the verbal counting explanation.</p><p><b>Common errors.</b> Common errors are setting <i>n</i> equal to interior-node count, using <i>λ=L/n</i>, confusing measured fifth-mode frequency with fundamental, or claiming length changes wave speed.</p>"
+ },
+ "FRQ-06": {
+  "page": 23,
+  "why": "<p><b>(a)</b> The motion is <i>y=asin(π x/L)cosω<sub>1</sub>t+bsin(2π x/L)cosω<sub>2</sub>t</i>, with <i>ω<sub>2</sub>=2ω<sub>1</sub></i>.</p><p><b>(b)</b> Each sine factor vanishes at <i>x=0</i> and <i>x=L</i>, so every term and their sum satisfy both clamps for all time.</p><p><b>(c)</b> At <i>t=0</i>, both cosines equal one and reproduce the specified shape. Differentiating gives sine time factors, which vanish at zero and reproduce the zero initial velocity.</p><p><b>(d)</b> The first mode period is <i>T<sub>1</sub>=2π/ω<sub>1</sub></i>; the second completes two cycles in that time. Both cosines return to one after <i>T<sub>1</sub></i>, so the entire displacement and velocity state repeats.</p>",
+  "review": "<ul><li><b>(a), 3:</b> 1 point for retaining the two stated sine spatial modes, 1 point for cosine time factors selected by zero initial velocity, and 1 point for <i>y=asin(π x/L)cosω<sub>1</sub>t+bsin(2π x/L)cosω<sub>2</sub>t</i> with <i>ω<sub>2</sub>=2ω<sub>1</sub></i>.</li><li><b>(b), 3:</b> 1 point for evaluating each sine at <i>x=0</i>, 1 point for evaluating each at <i>x=L</i>, and 1 point for concluding that every term and the sum vanish at both clamps for all time.</li><li><b>(c), 3:</b> 1 point for recovering the stated displacement when both cosines equal one at <i>t=0</i>, 1 point for differentiating the time factors, and 1 point for showing both modal velocities vanish initially.</li><li><b>(d), 3:</b> 1 point for identifying <i>T<sub>1</sub>=2π/ω<sub>1</sub></i>, 1 point for noting that mode 2 completes two cycles during <i>T<sub>1</sub></i>, and 1 point for concluding that the full displacement-and-velocity state first repeats after <i>T<sub>1</sub></i> when both coefficients are nonzero.</li></ul><p><b>Acceptable alternatives.</b> Equivalent phase notation is acceptable. If one coefficient is zero, the shorter corresponding single-mode period may be identified.</p><p><b>Common errors.</b> Common errors are assigning one frequency to both spatial modes, using sine time factors despite zero velocity and nonzero displacement, or checking only one endpoint.</p>"
+ },
+ "FRQ-07": {
+  "page": 23,
+  "why": "<p><b>(a)</b> The sine modes satisfy an integral of zero for distinct indices and <i>L/2</i> for equal positive indices over <i>0</i> to <i>L</i>.</p><p><b>(b)</b> Multiply the series by <i>sin(mπ x/L)</i>, integrate, and use orthogonality. The result is <i>a<sub>m</sub>=(2/L)∫<sub>0</sub><sup>L</sup> f(x)sin(mπ x/L) dx</i>.</p><p><b>(c)</b> Projection immediately gives <i>a<sub>1</sub>=3</i>, <i>a<sub>2</sub>=-2</i>, and all other coefficients zero. The negative sign is a modal phase of <i>π</i>, not a negative energy.</p><p><b>(d)</b> Every fixed-string sine mode vanishes at both endpoints, so endpoint displacement values are identical for all modal combinations. Information throughout the interior is needed to separate coefficients.</p>",
+  "review": "<ul><li><b>(a), 3:</b> 1 point for integrating on <i>[0,L]</i>, 1 point for zero when the positive indices differ, and 1 point for <i>L/2</i> when they are equal.</li><li><b>(b), 3:</b> 1 point for multiplying the expansion by <i>sin(mπ x/L)</i>, 1 point for integrating and eliminating cross terms, and 1 point for <i>a<sub>m</sub>=(2/L)∫<sub>0</sub><sup>L</sup>f(x)sin(mπ x/L) dx</i>.</li><li><b>(c), 3:</b> 1 point for <i>a<sub>1</sub>=3</i>, 1 point for <i>a<sub>2</sub>=-2</i>, and 1 point for stating that all other coefficients vanish or interpreting the negative sign as phase rather than energy.</li><li><b>(d), 3:</b> 1 point for observing that every sine mode vanishes at both endpoints, 1 point for recognizing that all modal sums therefore share identical endpoint samples, and 1 point for explaining why interior information or projection is required.</li></ul><p><b>Acceptable alternatives.</b> A normalized orthonormal basis with factors <i>√(2/L)</i> is acceptable if coefficients are converted consistently.</p><p><b>Common errors.</b> Common errors are omitting the normalization factor, claiming cross terms remain for different integers, squaring coefficients during displacement projection, or using only boundary values.</p>"
+ },
+ "FRQ-08": {
+  "page": 24,
+  "why": "<p><b>(a)</b> Let <i>u=X(x)Y(y)τ(t)</i>. Fixed zero-coordinate edges select sine factors, so a nontrivial mode shape is <i>X Y=sin(nπ x/a)sin(mπ y/b)</i>.</p><p><b>(b)</b> The factors vanish at <i>x=0,a</i> and <i>y=0,b</i> for positive integers <i>n,m</i>. Zero indices give the trivial field under these fixed boundaries.</p><p><b>(c)</b> Spatial second derivatives contribute <i>-[(nπ/a)<sup>2</sup>+(mπ/b)<sup>2</sup>]</i>. Matching the time equation gives <i>ω<sub>nm</sub>=π c√((n/a)<sup>2</sup>+(m/b)<sup>2</sup>)</i>.</p><p><b>(d)</b> Frequencies are ordered square roots of two weighted integer squares, not one evenly spaced integer sequence. Only special pairs have integer ratios or degeneracies.</p>",
+  "review": "<ul><li><b>(a), 3:</b> 1 point for a separated product <i>X(x)Y(y)τ(t)</i>, 1 point for selecting sine dependence in both confined directions, and 1 point for <i>sin(nπ x/a)sin(mπ y/b)</i>.</li><li><b>(b), 3:</b> 1 point for vanishing at <i>x=0,a</i>, 1 point for vanishing at <i>y=0,b</i>, and 1 point for requiring positive integers <i>n,m</i> rather than zero indices.</li><li><b>(c), 3:</b> 1 point for component wave numbers <i>nπ/a</i> and <i>mπ/b</i>, 1 point for adding their squares through the Laplacian, and 1 point for <i>ω<sub>nm</sub>=π c√((n/a)<sup>2</sup>+(m/b)<sup>2</sup>)</i>.</li><li><b>(d), 3:</b> 1 point for identifying the two independent integer indices, 1 point for the square-root combination of weighted squares, and 1 point for concluding that the ordered frequencies are not generally integer multiples despite special degeneracies or ratios.</li></ul><p><b>Acceptable alternatives.</b> A four-reflected-plane-wave derivation earns full credit if it produces the same component conditions and frequency.</p><p><b>Common errors.</b> Common errors are adding sine factors instead of multiplying, allowing zero indices, combining component wave numbers linearly, or assuming every confined system has a harmonic ladder.</p>"
+ },
+ "FRQ-09": {
+  "page": 25,
+  "why": "<p><b>(a)</b> There are <i>n-1=3</i> interior vertical lines at <i>x=a/4,a/2,3a/4</i>.</p><p><b>(b)</b> There are <i>m-1=2</i> interior horizontal lines at <i>y=b/3,2b/3</i>.</p><p><b>(c)</b> The grid has <i>nm=12</i> rectangular regions. Crossing any single nodal line changes the sign of one sine factor, so adjacent regions oscillate in opposite phase.</p><p><b>(d)</b> The four edges are also nodal lines. Together with the three vertical and two horizontal interior lines, they partition the surface into four columns and three rows.</p>",
+  "review": "<ul><li><b>(a), 3:</b> 1 point for <i>n-1=3</i> vertical interior lines, 1 point for their locations <i>a/4,a/2,3a/4</i>, and 1 point for associating them with zeros of the <i>x</i>-dependent sine factor.</li><li><b>(b), 3:</b> 1 point for <i>m-1=2</i> horizontal interior lines, 1 point for their locations <i>b/3,2b/3</i>, and 1 point for associating them with zeros of the <i>y</i>-dependent factor.</li><li><b>(c), 3:</b> 1 point for <i>nm=12</i> sign regions, 1 point for a four-column by three-row grid, and 1 point for explaining the phase reversal on crossing one nodal line.</li><li><b>(d), 3:</b> 1 point for including all four boundary edges as nodes, 1 point for including the five correct interior lines, and 1 point for a complete labeled sketch or equivalent verbal grid without counting boundaries as interior.</li></ul><p><b>Acceptable alternatives.</b> A correctly labeled diagram is preferred and may replace prose in part (d). Axis labels may be swapped if the index convention is declared.</p><p><b>Common errors.</b> Common errors are counting boundaries as interior lines, multiplying interior-line counts to get regions, or saying all regions move in phase.</p>"
+ },
+ "FRQ-10": {
+  "page": 25,
+  "why": "<p><b>(a)</b> The first two have <i>f=(c/2a)√(5)</i>. Mode <i>(2,2)</i> has <i>f=(c/2a)√(8)=(c/a)√(2)</i>.</p><p><b>(b)</b> Modes <i>(1,2)</i> and <i>(2,1)</i> are degenerate because exchanging the equal axes leaves the square and the sum <i>n<sup>2</sup>+m<sup>2</sup></i> unchanged.</p><p><b>(c)</b> The original two shapes are independent, and their sum and difference are another independent pair at the same frequency. Any nonzero linear combinations spanning the two-dimensional subspace are valid.</p><p><b>(d)</b> Making side lengths unequal breaks axis-exchange symmetry. The two frequencies generally split and selected mode orientations align with the new rectangle.</p>",
+  "review": "<ul><li><b>(a), 3:</b> 1 point for <i>f<sub>12</sub>=f<sub>21</sub>=(c/2a)√(5)</i>, 1 point for <i>f<sub>22</sub>=(c/2a)√(8)</i>, and 1 point for keeping ordinary frequency distinct from angular frequency.</li><li><b>(b), 3:</b> 1 point for identifying <i>(1,2)</i> and <i>(2,1)</i> as degenerate, 1 point for the unchanged value of <i>n<sup>2</sup>+m<sup>2</sup></i>, and 1 point for explaining axis-exchange symmetry of the square.</li><li><b>(c), 3:</b> 1 point for naming two independent degenerate shapes, 1 point for noting that their sum and difference or another independent pair are also valid, and 1 point for recognizing arbitrary normalization within the two-dimensional subspace.</li><li><b>(d), 3:</b> 1 point for noting that unequal side lengths break exchange symmetry, 1 point for predicting frequency splitting of the formerly degenerate pair, and 1 point for explaining that the selected patterns align with the distorted rectangle.</li></ul><p><b>Acceptable alternatives.</b> Any two linearly independent combinations earn credit. Normalization and global sign are arbitrary.</p><p><b>Common errors.</b> Common errors are calling degenerate shapes identical, claiming all three frequencies match, treating a sum of degenerate modes as multifrequency motion, or saying asymmetry cannot lift degeneracy.</p>"
+ },
+ "FRQ-11": {
+  "page": 26,
+  "why": "<p><b>(a)</b> <i>f<sub>11</sub>=60√((1/0.80)<sup>2</sup>+(1/0.40)<sup>2</sup>)=167.7 Hz</i>.</p><p><b>(b)</b> <i>f<sub>21</sub>=60√((2/0.80)<sup>2</sup>+(1/0.40)<sup>2</sup>)=212.1 Hz</i>, while <i>f<sub>12</sub>=60√((1/0.80)<sup>2</sup>+(2/0.40)<sup>2</sup>)=309.2 Hz</i>.</p><p><b>(c)</b> The order is <i>f<sub>11</sub>&lt;f<sub>21</sub>&lt;f<sub>12</sub></i>. There is no index-swap degeneracy because the rectangle is not square.</p><p><b>(d)</b> Allowed wave numbers remain fixed by geometry, and frequency is proportional to <i>c</i>. Every value increases by <i>25%</i>; mode shapes and ordering remain the same in the ideal model.</p>",
+  "review": "<ul><li><b>(a), 3:</b> 1 point for <i>f<sub>nm</sub>=(c/2)√((n/a)<sup>2</sup>+(m/b)<sup>2</sup>)</i>, 1 point for the <i>(1,1)</i> substitution, and 1 point for <i>f<sub>11</sub>=167.7 Hz</i>.</li><li><b>(b), 3:</b> 1 point for correctly pairing indices with <i>a=0.80 m</i> and <i>b=0.40 m</i>, 1 point for <i>f<sub>21</sub>=212.1 Hz</i>, and 1 point for <i>f<sub>12</sub>=309.2 Hz</i>.</li><li><b>(c), 3:</b> 1 point for the order <i>f<sub>11</sub>&lt;f<sub>21</sub>&lt;f<sub>12</sub></i>, 1 point for observing that no two calculated values match, and 1 point for explaining that a nonsquare rectangle lacks index-swap degeneracy.</li><li><b>(d), 3:</b> 1 point for holding boundary-selected wave numbers fixed, 1 point for using <i>f ∝ c</i>, and 1 point for concluding that every frequency rises by <i>25%</i> while ideal mode shapes and ordering remain unchanged.</li></ul><p><b>Acceptable alternatives.</b> Small numerical differences from rounding earn full credit. An angular-frequency calculation converted at the end is equivalent.</p><p><b>Common errors.</b> Common errors are swapping dimensions inconsistently, omitting squares, forgetting the factor one half in ordinary frequency, or assuming index swaps are degenerate on every rectangle.</p>"
+ },
+ "FRQ-12": {
+  "page": 26,
+  "why": "<p><b>(a)</b> With geometry fixed, allowed wave numbers are unchanged and <i>ω=ck</i>. Doubling sound speed doubles every ideal cavity-mode frequency.</p><p><b>(b)</b> Vocal cords generate a source with a fundamental and harmonics. The tract is a resonant filter that amplifies or suppresses components; its resonances are not identical to the cord's mechanical fundamental.</p><p><b>(c)</b> Moving resonances changes which source harmonics are emphasized, altering spectral envelope and vowel quality even if source pitch changes less.</p><p><b>(d)</b> Inhaling gases risks oxygen deprivation and is not a safe casual demonstration. The tract has complex geometry, losses, open boundaries, changing temperature, and source-load coupling, so exact uniform scaling is approximate.</p>",
+  "review": "<ul><li><b>(a), 3:</b> 1 point for recognizing fixed geometric wave numbers, 1 point for <i>ω=ck</i>, and 1 point for concluding that changing <i>343</i> to <i>686 m s<sup>−1</sup></i> doubles all ideal cavity frequencies.</li><li><b>(b), 3:</b> 1 point for identifying vocal cords as a harmonic-rich source, 1 point for identifying the tract as a resonant filter, and 1 point for explicitly stating that source pitch and cavity resonances are distinct quantities.</li><li><b>(c), 3:</b> 1 point for connecting shifted resonances to different emphasized source harmonics, 1 point for describing the changed spectral envelope, and 1 point for relating that filtering to vowel or voice quality rather than simply faster speech.</li><li><b>(d), 3:</b> 1 point for warning against inhalation or oxygen-displacement hazards, 1 point for a relevant geometric or open-boundary limitation, and 1 point for a relevant loss, temperature, nonuniform-gas, or source-load-coupling limitation.</li></ul><p><b>Acceptable alternatives.</b> A tube-mode analogy is acceptable if source and filter roles remain distinct. The question does not request an actual inhalation experiment.</p><p><b>Common errors.</b> Common errors are saying speech simply occurs twice as fast, equating resonance frequency with vocal-cord pitch, ignoring open-boundary corrections, or recommending unsafe gas exposure.</p>"
+ },
+ "FRQ-13": {
+  "page": 27,
+  "why": "<p><b>(a)</b> Substitution produces <i>(ω<sup>2</sup>-ω<sub>0</sub><sup>2</sup>-k/m)A=-(k/m)B</i> and the symmetric equation with <i>A,B</i> exchanged.</p><p><b>(b)</b> Consistency gives <i>ω<sub>1</sub><sup>2</sup>=ω<sub>0</sub><sup>2</sup></i> and <i>ω<sub>2</sub><sup>2</sup>=ω<sub>0</sub><sup>2</sup>+2k/m</i>.</p><p><b>(c)</b> For the first frequency, <i>A=B</i>, the symmetric vector. For the second, <i>A=-B</i>, the antisymmetric vector. Overall scale and sign remain arbitrary.</p><p><b>(d)</b> In-phase motion leaves the coupling spring at constant length, so no extra restoring force acts. Out-of-phase motion changes relative displacement by twice one amplitude, stiffening the motion and raising frequency.</p>",
+  "review": "<ul><li><b>(a), 3:</b> 1 point for replacing each second derivative by <i>-ω<sup>2</sup></i>, 1 point for obtaining <i>(ω<sup>2</sup>-ω<sub>0</sub><sup>2</sup>-k/m)A=-(k/m)B</i>, and 1 point for the corresponding exchanged equation for <i>B</i>.</li><li><b>(b), 3:</b> 1 point for a determinant or symmetry consistency condition, 1 point for <i>ω<sub>1</sub><sup>2</sup>=ω<sub>0</sub><sup>2</sup></i>, and 1 point for <i>ω<sub>2</sub><sup>2</sup>=ω<sub>0</sub> <sup>2</sup>+2k/m</i>.</li><li><b>(c), 3:</b> 1 point for <i>A/B=1</i> at the lower frequency, 1 point for <i>A/B=-1</i> at the higher frequency, and 1 point for noting arbitrary overall scale and sign.</li><li><b>(d), 3:</b> 1 point for noting zero coupling-spring extension in the in-phase mode, 1 point for doubled relative extension in the out-of-phase mode, and 1 point for linking the extra restoring force to the higher frequency.</li></ul><p><b>Acceptable alternatives.</b> A determinant calculation or direct substitution of symmetric and antisymmetric patterns is acceptable. Labels 1 and 2 may be interchanged if frequencies and shapes match.</p><p><b>Common errors.</b> Common errors are using <i>A=0</i> as a mode, forgetting the factor two, claiming coupling raises the symmetric frequency, or trying to determine overall amplitude from homogeneous equations.</p>"
+ },
+ "FRQ-14": {
+  "page": 28,
+  "why": "<p><b>(a)</b> Adding and subtracting gives <i>x=(q<sub>s</sub>+q<sub>a</sub>)/√(2)</i> and <i>y=(q<sub>s</sub>-q<sub>a</sub>)/√(2)</i>.</p><p><b>(b)</b> Adding the physical equations cancels coupling and yields <i>(d²(q)/dt²)<sub>s</sub>+ω<sub>0</sub><sup>2</sup>q<sub>s</sub>=0</i>.</p><p><b>(c)</b> Subtracting makes relative spring displacement contribute twice, giving <i>(d²(q)/dt²)<sub>a</sub>+(ω<sub>0</sub><sup>2</sup>+2k/m)q<sub>a</sub>=0</i>.</p><p><b>(d)</b> The original equations couple <i>x</i> and <i>y</i>, but the transformed equations contain only one normal coordinate each. The mass and stiffness operators are diagonal in this modal basis.</p>",
+  "review": "<ul><li><b>(a), 3:</b> 1 point for adding the normal-coordinate definitions, 1 point for subtracting them, and 1 point for <i>x=(q<sub>s</sub>+q<sub>a</sub>)/√(2)</i>, <i>y=(q<sub>s</sub>-q<sub>a</sub>)/√(2)</i>.</li><li><b>(b), 3:</b> 1 point for adding the original physical equations, 1 point for canceling both coupling contributions, and 1 point for <i>(d²(q)/dt²)<sub>s</sub>+ω<sub>0</sub><sup>2</sup>q<sub>s</sub>=0</i>.</li><li><b>(c), 3:</b> 1 point for subtracting the physical equations, 1 point for retaining twice the coupling stiffness, and 1 point for <i>(d²(q)/dt²)<sub>a</sub>+(ω<sub>0</sub><sup>2</sup>+2k/m)q<sub>a</sub>=0</i>.</li><li><b>(d), 3:</b> 1 point for observing that the original <i>x,y</i> equations are coupled, 1 point for observing that each transformed equation contains only one normal coordinate, and 1 point for describing the resulting diagonal mass/stiffness representation.</li></ul><p><b>Acceptable alternatives.</b> Unnormalized sums and differences are acceptable; the square-root normalization merely makes the coordinate rotation orthonormal for equal masses.</p><p><b>Common errors.</b> Common errors are failing to invert consistently, retaining a coupling term in the symmetric equation, assigning the higher frequency to the sum coordinate, or calling a nonlinear product a normal coordinate.</p>"
+ },
+ "FRQ-15": {
+  "page": 28,
+  "why": "<p><b>(a)</b> A representative solution is <i>x=(X/2)[cos(2π f<sub>1</sub>t)+cos(2π f<sub>2</sub>t)]</i> and <i>y=(X/2)[cos(2π f<sub>1</sub>t)-cos(2π f<sub>2</sub>t)]</i>, up to labels and signs.</p><p><b>(b)</b> First transfer needs a relative phase of <i>π</i>, so <i>t=1/[2(0.06 Hz)]=8.33 s</i>.</p><p><b>(c)</b> Full recurrence needs a <i>2π</i> relative phase, giving <i>t=1/0.06=16.7 s</i>.</p><p><b>(d)</b> In the ideal system each mode keeps constant energy; physical-coordinate cancellation shifts visible motion to the other pendulum and later returns it. Damping removes total mechanical energy and shrinks the overall envelope.</p>",
+  "review": "<ul><li><b>(a), 3:</b> 1 point for equal-amplitude contributions of the <i>1.00</i> and <i>1.06 Hz</i> modes in <i>x</i>, 1 point for opposite modal signs in <i>y</i>, and 1 point for verifying the initial one-pendulum displacement and zero-velocity phase convention.</li><li><b>(b), 3:</b> 1 point for <i>Δ f=0.06 Hz</i>, 1 point for a relative phase <i>π</i>, and 1 point for <i>t=1/[2(0.06)]=8.33 s</i>.</li><li><b>(c), 3:</b> 1 point for a full relative phase <i>2π</i>, 1 point for <i>t=1/Δ f</i>, and 1 point for <i>16.7 s</i> with correct distinction from first transfer.</li><li><b>(d), 3:</b> 1 point for conserved ideal modal energy, 1 point for explaining reversible coordinate cancellation and reinforcement, and 1 point for contrasting this with an irreversible decay of the overall envelope under damping.</li></ul><p><b>Acceptable alternatives.</b> Sine phases and exchanged pendulum labels are acceptable if initial conditions are reproduced. Approximate complete transfer is understood for weak ideal coupling.</p><p><b>Common errors.</b> Common errors are using average-frequency period, confusing first transfer with recurrence, claiming modes themselves exchange energy, or treating damping as a reversible phase effect.</p>"
+ },
+ "FRQ-16": {
+  "page": 29,
+  "why": "<p><b>(a)</b> Exchanging pendulum labels no longer leaves the system unchanged, so symmetry does not require equal magnitude components. The eigenvectors generally have unequal amplitudes.</p><p><b>(b)</b> Write the two different diagonal restoring terms in <b><i>K</i></b> <i>-ω<sup>2</sup></i> <b><i>M</i></b>, set its determinant to zero for two frequencies, and substitute each frequency to find amplitude ratios.</p><p><b>(c)</b> When detuning greatly exceeds coupling, one mode is concentrated mostly on one pendulum and the other mode on the other. Frequencies approach the uncoupled values.</p><p><b>(d)</b> An excitation initially on one pendulum may not transfer completely because modal contributions are unbalanced. Measured spectra show an avoided crossing as detuning is varied, and mode shapes exchange character near resonance.</p>",
+  "review": "<ul><li><b>(a), 3:</b> 1 point for recognizing that unequal lengths break exchange symmetry, 1 point for rejecting exact <i>(1,1)</i> and <i>(1,-1)</i> requirements, and 1 point for predicting unequal component amplitudes in the eigenvectors.</li><li><b>(b), 3:</b> 1 point for writing different diagonal restoring terms in <b><i>K</i></b> <i>-ω<sup>2</sup></i> <b><i>M</i></b>, 1 point for setting the two-by-two determinant to zero, and 1 point for substituting each root to obtain its amplitude ratio.</li><li><b>(c), 3:</b> 1 point for comparing detuning with coupling, 1 point for frequencies approaching the two uncoupled values when detuning dominates, and 1 point for modes localized mostly on separate pendulums.</li><li><b>(d), 3:</b> 1 point for predicting incomplete transfer from an initially localized excitation, 1 point for explaining the unbalanced modal mixture, and 1 point for a valid experimental signature such as avoided crossing or exchange of mode character near resonance.</li></ul><p><b>Acceptable alternatives.</b> A qualitative two-by-two matrix discussion is sufficient; an exact formula is not required. Electrical or mass-spring analogies earn credit.</p><p><b>Common errors.</b> Common errors are retaining <i>A=± B</i> without symmetry, saying modes disappear, predicting complete transfer for arbitrarily large detuning, or treating coupling as damping.</p>"
+ },
+ "FRQ-17": {
+  "page": 30,
+  "why": "<p><b>(a)</b> Insert <b><i>x</i></b> <i>=</i> <b><i>a</i></b> <i>e<sup>iω t</sup></i>. Since <i>(d²(</i> <b><i>x</i></b> <i>)/dt²)=-ω<sup>2</sup></i> <b><i>a</i></b> <i>e<sup>iω t</sup></i>, cancellation of the exponential gives <i>(</i> <b><i>K</i></b> <i>-ω<sup>2</sup></i> <b><i>M</i></b> <i>)</i> <b><i>a</i></b> <i>=0</i>.</p><p><b>(b)</b> A nonzero vector requires the coefficient matrix to be singular: <i>|</i> <b><i>K</i></b> <i>-ω<sup>2</sup></i> <b><i>M</i></b> <i>|=0</i>.</p><p><b>(c)</b> Under ordinary complete conservative conditions, the <i>N</i>-dimensional generalized eigenproblem yields <i>N</i> modal directions counting degeneracy. Initial coordinates and velocities expand in that basis.</p><p><b>(d)</b> A zero <i>ω<sup>2</sup></i> can represent free rigid motion with no restoring force. A negative <i>ω<sup>2</sup></i> gives real exponential growth/decay and signals an unstable equilibrium rather than stable oscillation.</p>",
+  "review": "<ul><li><b>(a), 3:</b> 1 point for the modal trial <b><i>x</i></b> <i>=</i> <b><i>a</i></b> <i>e<sup>iω t</sup></i>, 1 point for <i>(d²(</i> <b><i>x</i></b> <i>)/dt²)=-ω<sup>2</sup></i> <b><i>x</i></b>, and 1 point for <i>(</i> <b><i>K</i></b> <i>-ω<sup>2</sup></i> <b><i>M</i></b> <i>)</i> <b><i>a</i></b> <i>=0</i>.</li><li><b>(b), 3:</b> 1 point for requiring a nonzero vector <b><i>a</i></b>, 1 point for recognizing that the coefficient matrix must be singular, and 1 point for <i>|</i> <b><i>K</i></b> <i>-ω<sup>2</sup></i> <b><i>M</i></b> <i>|=0</i>.</li><li><b>(c), 3:</b> 1 point for connecting dimension <i>N</i> to <i>N</i> generalized eigenvalues or modal directions, 1 point for counting degeneracy correctly, and 1 point for stating that general initial coordinates and velocities expand in this basis under the stated conservative assumptions.</li><li><b>(d), 3:</b> 1 point for interpreting <i>ω<sup>2</sup>=0</i> as a free rigid motion or missing restoring force, 1 point for interpreting <i>ω<sup>2</sup>&lt;0</i> as real exponential behavior, and 1 point for identifying the latter as instability rather than stable vibration.</li></ul><p><b>Acceptable alternatives.</b> Equivalent mass-scaled standard eigenproblems are acceptable. Nuance about constraints or singular mass matrices earns credit when clearly stated.</p><p><b>Common errors.</b> Common errors are using <i>ω</i> instead of <i>ω<sup>2</sup></i> after two derivatives, setting determinant to one, doubling the mode count because time equations are second order, or calling instability an ordinary sinusoidal mode.</p>"
+ },
+ "FRQ-18": {
+  "page": 30,
+  "why": "<p><b>(a)</b> Left-multiply one equation by the other vector transpose, reverse the roles, use matrix symmetry, and subtract. The result is <i>(ω<sub>r</sub><sup>2</sup>-ω<sub>s</sub> <sup>2</sup>)</i> <b><i>a</i></b><i><sub>s</sub><sup>T</sup></i> <b><i>M</i></b> <b><i>a</i></b><i><sub>r</sub>=0</i>, so the product vanishes for distinct frequencies.</p><p><b>(b)</b> Multiplying an eigenvector by any nonzero constant leaves the homogeneous equation valid. One may choose unit modal mass, unit ordinary norm, or maximum component one; physical coefficients adjust accordingly.</p><p><b>(c)</b> If <b><i>a</i></b><i><sub>n</sub><sup>T</sup></i> <b><i>M</i></b> <b><i>a</i></b><i><sub>n</sub>=1</i>, the displacement coefficient is <i>q<sub>n</sub>(0)=</i> <b><i>a</i></b><i><sub>n</sub><sup>T</sup></i> <b><i>M</i></b> <b><i>x</i></b><i><sub>0</sub></i>. Velocity projects analogously.</p><p><b>(d)</b> For equal frequencies the subtraction proof gives no constraint. Choose any convenient orthogonal basis within the degenerate subspace; small asymmetry may select and split particular combinations.</p>",
+  "review": "<ul><li><b>(a), 3:</b> 1 point for cross-left-multiplying the two eigenvalue equations, 1 point for using symmetry of <b><i>K</i></b> and <b><i>M</i></b> and subtracting, and 1 point for <i>(ω<sub>r</sub><sup>2</sup>-ω<sub>s</sub><sup>2</sup>)</i> <b><i>a</i></b><i><sub>s</sub><sup>T</sup></i> <b><i>M</i></b> <b><i>a</i></b><i><sub>r</sub>=0</i>, hence mass orthogonality for distinct frequencies.</li><li><b>(b), 3:</b> 1 point for noting the homogeneous eigenvector's arbitrary nonzero scale, 1 point for naming a valid convention such as unit modal mass, and 1 point for explaining that physical modal coefficients change inversely with the chosen normalization.</li><li><b>(c), 3:</b> 1 point for assuming or stating <b><i>a</i></b><i><sub>n</sub><sup>T</sup></i> <b><i>M</i></b> <b><i>a</i></b><i><sub>n</sub>=1</i>, 1 point for the projection <i>q<sub>n</sub>(0)=</i> <b><i>a</i></b><i><sub>n</sub><sup>T</sup></i> <b><i>M</i></b> <b><i>x</i></b><i><sub>0</sub></i>, and 1 point for an analogous velocity projection or reconstruction statement.</li><li><b>(d), 3:</b> 1 point for observing that equal frequencies make the subtraction proof inconclusive, 1 point for choosing an orthogonal basis inside the degenerate subspace, and 1 point for explaining that asymmetry can select and split particular combinations.</li></ul><p><b>Acceptable alternatives.</b> An ordinary dot-product proof is acceptable for <b><i>M</i></b> proportional to identity. Projection formulas may be expressed through a matrix inverse for unnormalized modes.</p><p><b>Common errors.</b> Common errors are claiming all eigenvectors are unique, using ordinary orthogonality with unequal masses without qualification, or assuming degenerate vectors cannot be orthogonalized.</p>"
+ },
+ "FRQ-19": {
+  "page": 31,
+  "why": "<p><b>(a)</b> Use a securely mounted low-tension string, calibrated hanging load or tension sensor, small shaker, camera or stroboscope, and frequency generator. Keep length and density fixed while varying drive frequency and then tension; use small amplitude and guard moving parts.</p><p><b>(b)</b> Locate resonance peaks from response amplitude, then image the string and mark stationary nodes. Compare node positions with <i>jL/n</i> and count loops to assign mode number independently of frequency.</p><p><b>(c)</b> Test <i>f<sub>n</sub>/n</i> for constancy at one tension and <i>f<sub>n</sub> ∝ √(T)</i> across tensions. Independently compute <i>c=2Lf<sub>1</sub></i> and compare with <i>√(T/μ)</i>.</p><p><b>(d)</b> Uncertainties include effective length, tension, density, drive calibration, damping, camera resolution, and endpoint compliance. Systematic high-mode deviations, amplitude-dependent shifts, or broadened/asymmetric peaks indicate stiffness, nonlinearity, or loss.</p>",
+  "review": "<ul><li><b>(a), 3:</b> 1 point for a securely mounted low-tension string with calibrated tension and density, 1 point for a small controlled shaker plus camera or stroboscope, and 1 point for independently varying drive frequency and tension while holding length and density fixed.</li><li><b>(b), 3:</b> 1 point for locating resonance peaks from response amplitude, 1 point for imaging stationary nodes and comparing with <i>jL/n</i>, and 1 point for assigning each of the first four modes from both frequency and loop count.</li><li><b>(c), 3:</b> 1 point for testing <i>f<sub>n</sub>/n</i> constancy, 1 point for testing <i>f<sub>n</sub> ∝ √(T)</i>, and 1 point for a numerical cross-check such as <i>2Lf<sub>1</sub>=√(T/μ)</i>.</li><li><b>(d), 3:</b> 1 point for identifying quantitative uncertainties in effective length, tension, density, drive, or imaging, 1 point for a convergence or repeatability control, and 1 point for a breakdown sign such as high-mode stiffness shifts, amplitude dependence, broad asymmetric peaks, or endpoint compliance.</li></ul><p><b>Acceptable alternatives.</b> A safe acoustic tube or numerical finite-difference experiment is acceptable if it tests boundaries, shapes, and scaling with comparable controls.</p><p><b>Common errors.</b> Common errors are identifying modes from frequency alone, varying multiple parameters without controls, driving at unsafe amplitude, treating resonance width as measurement failure only, or claiming any deviation falsifies wave physics.</p>"
+ },
+ "FRQ-20": {
+  "page": 32,
+  "why": "<p><b>(a)</b> The spatial eigenfunctions <i>φ<sub>n</sub></i> are analogous to classical mode shapes, and energies divided by ℏ are analogous to modal angular frequencies. The complex coefficients set the superposition.</p><p><b>(b)</b> The relative phase is <i>(E<sub>2</sub>-E<sub>1</sub>)t/</i>ℏ, so its angular rate is <i>(E<sub>2</sub>-E<sub>1</sub>)/</i>ℏ. Interference observables may vary at that difference rate.</p><p><b>(c)</b> With one energy component, time evolution is only a global phase for that eigenstate. For a time-independent observable in a stationary state, probability density is unchanged.</p><p><b>(d)</b> Quantum amplitudes govern probabilities and measurement outcomes, not literal mechanical displacements. Superposition does not imply particles follow hidden classical mode trajectories, and measurement has no exact classical counterpart.</p>",
+  "review": "<ul><li><b>(a), 3:</b> 1 point for identifying <i>φ<sub>n</sub></i> as the analogue of a classical mode shape, 1 point for identifying <i>E<sub>n</sub>/</i>ℏ as its phase angular frequency, and 1 point for describing <i>c<sub>n</sub></i> as the complex superposition coefficient.</li><li><b>(b), 3:</b> 1 point for subtracting the two phase exponents, 1 point for the signed rate <i>(E<sub>2</sub>-E<sub>1</sub>)/</i>ℏ up to convention, and 1 point for noting that interference observables can vary at the magnitude of this difference rate.</li><li><b>(c), 3:</b> 1 point for setting one coefficient to zero, 1 point for recognizing that the remaining eigenstate acquires only a global time phase, and 1 point for concluding that its probability density is stationary for the time-independent system.</li><li><b>(d), 3:</b> 1 point for distinguishing probability amplitude from mechanical displacement, 1 point for rejecting literal hidden classical mode trajectories, and 1 point for a valid quantum-specific qualification involving measurement, probabilities, or nonclassical observables.</li></ul><p><b>Acceptable alternatives.</b> Sign conventions in the exponential may reverse phase direction but not the magnitude of the relative rate. More advanced discussion of degeneracy is welcome.</p><p><b>Common errors.</b> Common errors are using an energy sum, multiplying rather than dividing by ℏ, claiming global phase changes probability density, or treating <i>|c<sub>n</sub>|</i> as a classical displacement without qualification.</p>"
+ },
+ "Extension": {
+  "page": 32,
+  "why": "<p><b>(a)</b> A fixed end requires zero displacement, so an equal reflected displacement must invert and contribute a <i>π</i> phase shift. Energy remains positive and is carried back.</p><p><b>(b)</b> A uniform nondispersive fixed string is harmonic because equally spaced <i>k<sub>n</sub></i> pass through linear dispersion. A membrane combines two indices under a square root and is generally nonharmonic.</p><p><b>(c)</b> The in-phase mode does not stretch the spring and remains at <i>ω<sub>0</sub></i>. Only the out-of-phase mode gains the extra <i>2k/m</i> in frequency squared.</p><p><b>(d)</b> Each mode has one frequency, but a general linear motion is a superposition of many modes and therefore may be complex. The far-reaching principle is decomposition into independent exponential or sinusoidal modal motions.</p>",
+  "review": "<ul><li><b>Prompt A:</b> A complete response imposes zero fixed-end displacement, includes reflected displacement inversion or a <i>π</i> phase shift, and keeps reflected energy positive.</li><li><b>Prompt B:</b> A complete response ties the string's harmonic ladder to equally spaced wave numbers plus linear dispersion, then contrasts it with the membrane's two-index square-root spectrum.</li><li><b>Prompt C:</b> A complete response states that the in-phase spring is unstretched and stays at <i>ω<sub>0</sub></i>, whereas only the out-of-phase mode gains the <i>2k/m</i> contribution to frequency squared.</li><li><b>Prompt D:</b> A complete response distinguishes one-frequency modal motion from a general multifrequency superposition and states decomposition into independent linear modes as the chapter-wide principle.</li></ul><p><b>Acceptable alternatives.</b> Well-labeled boundary, nodal, or eigenvector diagrams may replace some prose. Any additional correct counterexample to universal harmonic spacing earns credit.</p><p><b>Common errors.</b> Common errors are merely labeling statements false, confusing reflected sign with energy direction, asserting membranes have no modes, or saying superposition makes frequencies interact in an ideal linear system.</p>"
+ }
+});

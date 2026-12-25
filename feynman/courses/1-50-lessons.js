@@ -1,0 +1,565 @@
+Feynman.add('1-50', 'lessons', [
+ {
+  "id": "1",
+  "title": "Musical tones",
+  "page": 6,
+  "groups": [
+   {
+    "body": "<p>An irregular pressure-time trace is commonly called noise; a sustained musical note has a waveform that repeats approximately. Real sounds are finite, fluctuate, and contain onset noise, so the distinction is not absolute. The useful idealization is that a tone has a recognizable period <i>T</i>, whereas noise lacks one short exact period.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/1-50T-06-20.webp\" alt=\"Different harmonic mixtures give different periodic waveforms · sine · saw · square\"></button><figcaption>An irregular noise trace contrasts with a repeating musical waveform whose period determines its fundamental pitch.</figcaption></figure><p>Musicians distinguish loudness, pitch, and quality. In elementary wave physics:</p><ul><li>greater pressure amplitude generally means greater intensity and often greater perceived loudness;</li><li>shorter period means higher fundamental frequency and generally higher pitch;</li><li>different repeating shapes at the same period and amplitude can sound different, a property called quality or timbre.</li></ul><p>Perception adds nuance. Loudness is nonlinear and frequency dependent. Pitch can be perceived even when the fundamental spectral line is weak or absent. Timbre depends on temporal envelope, spectral evolution, and phase in addition to steady harmonic amplitudes. The chapter's simple assignments are foundations, not complete psychoacoustics.</p>",
+    "heading": "Periodicity, noise, and idealization",
+    "major": true
+   },
+   {
+    "body": "<p><b>Problem.</b> A periodic pressure trace repeats every <i>2.50 ms</i>. Find fundamental frequency and angular frequency.</p><p><b>Solution.</b></p><span class=\"fl-display\">f_0=\\frac1{2.50\\times10^{-3}\\ \\mathrm s}=400\\ \\mathrm{Hz}</span><span class=\"fl-display\">\\omega_0 =2\\pi f_0=2.513\\times10^3\\ \\mathrm{rad\\,s^{-1}}</span><p><b>Check.</b> Millisecond periods correspond to hundreds of hertz, consistent with an audible pitch.</p>",
+    "heading": "Worked Example 1 - Period and pitch",
+    "kind": "example"
+   },
+   {
+    "body": "<p>A disturbance on an ideal fixed string travels to an end, reflects, travels to the other end, and returns to its original position and propagation direction after distance <i>2L</i>. The repetition time is</p><span class=\"fl-display\">T=\\frac{2L}c</span><p>so</p><span class=\"fl-display\">f_0=\\frac c{2L}</span><p>Any initial shape built from the string's natural modes repeats because the modal frequencies are <i>nf<sub>0</sub></i>. During one fundamental period, harmonic <i>n</i> completes exactly <i>n</i> cycles.</p>",
+    "heading": "Why a plucked string repeats",
+    "major": true
+   },
+   {
+    "body": "<p><b>Problem.</b> A string is <i>0.650 m</i> long and has wave speed <i>260 m s<sup>−1</sup></i>. Find repetition period and fundamental.</p><p><b>Solution.</b></p><span class=\"fl-display\">T=\\frac{2(0.650)}{260}=5.00\\ \\mathrm{ms},\\quad  f_0=200\\ \\mathrm{Hz}</span>",
+    "heading": "Worked Example 2 - String repetition",
+    "kind": "example"
+   },
+   {
+    "body": "<p>Does every periodic waveform have to be sinusoidal?</p>",
+    "heading": "Concept Check 1",
+    "kind": "check",
+    "answer": "<p><b>Resolution.</b> No. Periodicity requires repetition, not a sine shape. Fourier analysis represents the general repeating shape as many sinusoidal harmonics.</p>"
+   },
+   {
+    "body": "<p>For equal strings under equal tension and density, frequency is inversely proportional to length. Length ratio <i>2:1</i> gives frequency ratio <i>1:2</i>, an octave. Length ratio <i>3:2</i> gives frequency ratio <i>2:3</i>, corresponding inversely to a musical fifth when ordered from lower to higher as <i>3:2</i>.</p><p>Pythagoras' discovery connected experiment, numerical relationship, and aesthetic response. Physics explains the vibrations and frequency coincidences; it does not deduce a universal theory of beauty from them.</p>",
+    "heading": "Simple frequency ratios",
+    "major": true
+   },
+   {
+    "body": "<p><b>Problem.</b> Two otherwise identical strings have lengths <i>0.60 m</i> and <i>0.40 m</i>. Find the higher-to-lower fundamental-frequency ratio.</p><p><b>Solution.</b></p><span class=\"fl-display\">\\frac{f_{\\mathrm{short}}}{f_{\\mathrm{long}}}=\\frac{L_{\\mathrm{long}}}{L_{\\mathrm{short}}}=\\frac{0.60}{0.40}=\\frac32</span><p>The interval is an ideal just fifth.</p>",
+    "heading": "Worked Example 3 - String-length interval",
+    "kind": "example"
+   }
+  ]
+ },
+ {
+  "id": "2",
+  "title": "The Fourier series",
+  "page": 8,
+  "groups": [
+   {
+    "body": "<p>The fixed string has mode frequencies <i>ω<sub>0</sub>,2ω<sub>0</sub>,3ω<sub>0</sub>,..</i> A general pluck excites them in different amounts. Since harmonic <i>n</i> completes an integer number of cycles during <i>T=2π/ω<sub>0</sub></i>, their sum repeats after <i>T</i>.</p><p>For a general physical periodic function,</p><span class=\"fl-display\">f(t)=a_0+\\sum_{n=1}^\\infty a_n\\cos (n\\omega_0  t)+\\sum_{n=1}^\\infty b_n\\sin (n\\omega_0  t)</span><p>The constant <i>a<sub>0</sub></i> is the mean or zero-frequency component. Each pair <i>a<sub>n</sub>,b<sub>n</sub></i> describes one harmonic with arbitrary phase.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/1-50T-09-15.webp\" alt=\"Sine and cosine harmonics reconstruct a periodic signal · sum\"></button><figcaption>A repeating nonsinusoidal waveform is reconstructed by adding a constant and sinusoidal harmonics with selected amplitudes and phases.</figcaption></figure>",
+    "heading": "Harmonics reconstruct a period",
+    "major": true
+   },
+   {
+    "body": "<p><b>Problem.</b> For</p><span class=\"fl-display\">f(t)=2+3\\cos \\omega_0  t-\\sin 2\\omega_0  t</span><p>list the nonzero coefficients.</p><p><b>Solution.</b> <i>a<sub>0</sub>=2</i>, <i>a<sub>1</sub>=3</i>, and <i>b<sub>2</sub>=-1</i>. All other listed coefficients are zero. The second harmonic has amplitude one and a phase represented by the negative sine sign.</p>",
+    "heading": "Worked Example 4 - Reading a short series",
+    "kind": "example"
+   },
+   {
+    "body": "<p>One harmonic can be written</p><span class=\"fl-display\">a_n\\cos  n\\omega_0  t+b_n\\sin  n\\omega_0  t=A_n\\cos (n\\omega_0  t-\\phi _n)</span><p>where</p><span class=\"fl-display\">A_n=\\sqrt{a_n^2+b_n^2}</span><p>and a consistent phase convention satisfies</p><span class=\"fl-display\">a_n=A_n\\cos \\phi _n,\\quad  b_n=A_n\\sin \\phi _n</span><p>Use a two-argument inverse tangent to place <i>φ<sub>n</sub></i> in the correct quadrant. The amplitude spectrum <i>A<sub>n</sub></i> ignores phase; the full waveform generally does not.</p>",
+    "heading": "Amplitude and phase form",
+    "major": true
+   },
+   {
+    "body": "<p><b>Problem.</b> A harmonic has <i>a<sub>n</sub>=3</i> and <i>b<sub>n</sub>=4</i>. Write it as one shifted cosine.</p><p><b>Solution.</b> The amplitude is <i>A<sub>n</sub>=5</i>. With the convention above,</p><span class=\"fl-display\">\\phi _n=\\tan^{-1}(4/3)=53.13^\\circ</span><p>Thus the term is <i>5cos(nω<sub>0</sub>t-53.13<sup>°</sup>)</i>.</p>",
+    "heading": "Worked Example 5 - Amplitude and phase",
+    "kind": "example"
+   },
+   {
+    "body": "<p>Can two waveforms have the same harmonic amplitudes but different shapes?</p>",
+    "heading": "Concept Check 2",
+    "kind": "check",
+    "answer": "<p><b>Resolution.</b> Yes. Different harmonic phases can move peaks and alter time structure while leaving every <i>A<sub>n</sub></i> unchanged. Human steady-tone timbre may be less phase-sensitive than a microphone waveform, but the mathematical functions differ.</p>"
+   },
+   {
+    "body": "<p>A time shift <i>t→ t-t<sub>0</sub></i> leaves each harmonic amplitude <i>A<sub>n</sub></i> unchanged but rotates its cosine and sine coefficients by phase <i>nω<sub>0</sub>t<sub>0</sub></i>. The spectrum's magnitude is independent of time origin, while phase spectrum records alignment.</p><p>If a function is even about the chosen origin, <i>f(-t)=f(t)</i>, all sine coefficients vanish. If it is odd, <i>f(-t)=-f(t)</i>, the constant and cosine coefficients vanish. If it has half-wave antisymmetry,</p><span class=\"fl-display\">f(t+T/2)=-f(t)</span><p>all even harmonics vanish.</p>",
+    "heading": "Time shifts and symmetry",
+    "major": true
+   },
+   {
+    "body": "<p><b>Problem.</b> A zero-mean square wave is odd and has half-wave antisymmetry. Which coefficient families can survive?</p><p><b>Solution.</b> Odd symmetry removes <i>a<sub>0</sub></i> and every <i>a<sub>n</sub></i>. Half-wave antisymmetry removes even <i>b<sub>n</sub></i>. Only odd-index sine coefficients can remain.</p>",
+    "heading": "Worked Example 6 - Symmetry forecast",
+    "kind": "example"
+   }
+  ]
+ },
+ {
+  "id": "3",
+  "title": "Quality and consonance",
+  "page": 11,
+  "groups": [
+   {
+    "body": "<p>Two instruments playing the same pitch share a fundamental period, but their harmonic amplitudes differ. A nearly pure tone has mostly one sinusoid. A rich tone has substantial higher harmonics. Instrument construction determines how a source excites modes and how efficiently each mode radiates into air.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/1-50T-11-16.webp\" alt=\"A periodic tone has spectral lines at integer multiples of a fundamental · frequency · amplitude · 1f0 2f0 3f0 4f0 5f0 6f0\"></button><figcaption>Two tones with the same fundamental can have different harmonic amplitudes, producing different steady spectral qualities.</figcaption></figure><p>An additive synthesizer recreates timbres by combining oscillators at <i>f<sub>0</sub>,2f<sub>0</sub>,3f<sub>0</sub>,..</i> with chosen amplitudes. Harmonic phases matter to the exact pressure waveform and transients, even though the ear is often less sensitive to phase changes in a steady complex tone than a waveform recorder is.</p>",
+    "heading": "Timbre as harmonic composition",
+    "major": true
+   },
+   {
+    "body": "<p><b>Problem.</b> Tone A has amplitudes <i>A<sub>1</sub>=1,A<sub>2</sub>=0.10,A<sub>3</sub>=0.05</i>. Tone B has <i>A<sub>1</sub>=1,A<sub>2</sub>=0.60,A<sub>3</sub>=0.40</i>. Which is spectrally richer?</p><p><b>Solution.</b> Tone B has much stronger upper harmonics relative to its fundamental and is therefore richer by this spectral definition. This does not uniquely predict subjective preference.</p>",
+    "heading": "Worked Example 7 - Comparing spectra",
+    "kind": "example"
+   },
+   {
+    "body": "<p>Vocal cords provide a harmonic-rich source. The vocal tract acts as a resonant filter. Changing mouth shape emphasizes different frequency regions, called formants in modern speech science. The same vowel can remain recognizable across different pitches even though the harmonic numbers nearest fixed formant frequencies change. Therefore vowel identity is not simply one unchanging ratio of harmonic amplitudes to fundamental.</p>",
+    "heading": "Vowels and resonant filtering",
+    "major": true
+   },
+   {
+    "body": "<p>If two singers produce the same fundamental frequency, must their vowels and timbres match?</p>",
+    "heading": "Concept Check 3",
+    "kind": "check",
+    "answer": "<p><b>Resolution.</b> No. Source spectra, vocal-tract resonances, phase, onset, and radiation differ. Pitch alone fixes only the repetition scale.</p>"
+   },
+   {
+    "body": "<p>Two notes in ratio <i>2:1</i> share every upper harmonic of the higher note with an even harmonic of the lower. Notes in ratio <i>3:2</i> share the lower note's third harmonic with the higher note's second. Coincidences among low-order strong harmonics help explain why simple ratios often sound consonant.</p><p>Near but unequal upper harmonics can create rapid beats and roughness. Yet acoustical coincidence is not a complete theory of aesthetics. Musical culture, tuning, context, spectrum, level, and auditory processing also matter.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/1-50T-12-16.webp\" alt=\"Simple frequency ratios realign after short common periods · ratio 3:2 realigns at a common period\"></button><figcaption>Octave and fifth ratios align low-order harmonics, while slight detuning produces nearby components and audible roughness.</figcaption></figure>",
+    "heading": "Coincident harmonics and simple intervals",
+    "major": true
+   },
+   {
+    "body": "<p><b>Problem.</b> Notes have fundamentals <i>300</i> and <i>450 Hz</i>. Identify the lowest shared harmonic frequency.</p><p><b>Solution.</b> The ratio is <i>3:2</i>. The third harmonic of <i>300 Hz</i> and second harmonic of <i>450 Hz</i> are both</p><span class=\"fl-display\">900\\ \\mathrm{Hz}</span>",
+    "heading": "Worked Example 8 - Shared harmonics",
+    "kind": "example"
+   },
+   {
+    "body": "<p><b>Problem.</b> Fundamentals are <i>300</i> and <i>452 Hz</i>. Compare the lower note's third harmonic with the upper note's second.</p><p><b>Solution.</b> They are <i>900</i> and <i>904 Hz</i>, producing a <i>4 Hz</i> difference. If both harmonics are strong and resolved together, their interference can produce four strength fluctuations per second.</p>",
+    "heading": "Worked Example 9 - Roughness from detuning",
+    "kind": "example"
+   },
+   {
+    "body": "<p>An ideal major triad can use ratio <i>4:5:6</i>. Just intonation builds intervals from simple rational ratios, but one fixed set of ratios cannot make every key equally convenient on a fixed-pitch keyboard.</p><p>Equal temperament divides an octave into twelve equal frequency ratios. Each semitone ratio is</p><span class=\"fl-display\">r=2^{1/12}</span><p>After twelve steps, <i>r<sup>12</sup>=2</i>. An equal-tempered fifth spans seven semitones:</p><span class=\"fl-display\">2^{7/12}=1.4983</span><p>close to the just ratio <i>3/2=1.5000</i>.</p>",
+    "heading": "Just intonation and equal temperament",
+    "major": true
+   },
+   {
+    "body": "<p><b>Problem.</b> Starting from <i>440 Hz</i>, find the frequency seven semitones higher.</p><p><b>Solution.</b></p><span class=\"fl-display\">f=440\\cdot2^{7/12}=659.3\\ \\mathrm{Hz}</span><p>The just fifth would be <i>660 Hz</i>, a small but measurable difference.</p>",
+    "heading": "Worked Example 10 - Equal-tempered note",
+    "kind": "example"
+   },
+   {
+    "body": "<p>If a piano key is held silently so its damper is lifted, sounding a lower note can excite the undamped string when one of the lower note's harmonics matches its natural frequency. After damping the original string, the sympathetically excited string can continue ringing. This demonstrates physical harmonic content and resonant coupling.</p><p>The effect depends on spectral amplitude, coupling through the soundboard and air, damping, and tuning. Failure to hear it does not prove the harmonic is absent; the coupling may be weak or the environment noisy.</p>",
+    "heading": "Sympathetic resonance",
+    "major": true
+   }
+  ]
+ },
+ {
+  "id": "4",
+  "title": "The Fourier coefficients",
+  "page": 13,
+  "groups": [
+   {
+    "body": "<p>Over one period, distinct integer harmonics are orthogonal:</p><span class=\"fl-display\">\\int_0^T\\sin (n\\omega_0  t)\\cos (m\\omega_0  t)\\,dt=0</span><span class=\"fl-display\">\\int_0^T\\cos (n\\omega_0  t)\\cos (m\\omega_0  t)\\,dt=\\begin{cases}0&amp;n\\ne m\\\\T/2&amp;n=m&gt;0\\\\T&amp;n=m=0\\end{cases}</span><p>and the same rule holds for sine-sine products. Every nonzero sine or cosine also averages to zero over the period.</p><p>Therefore</p><span class=\"fl-display\">a_0=\\frac1T\\int_0^Tf(t)\\,dt</span><span class=\"fl-display\">a_n=\\frac2T\\int_0^Tf(t)\\cos (n\\omega_0  t)\\,dt</span><span class=\"fl-display\">b_n=\\frac2T\\int_0^Tf(t)\\sin (n\\omega_0  t)\\,dt</span><p>Multiplication by one harmonic and averaging removes every other harmonic, like a matched filter.</p>",
+    "heading": "Orthogonality as a frequency sieve",
+    "major": true
+   },
+   {
+    "body": "<p><b>Problem.</b> Use integrals conceptually to recover coefficients of <i>f=5-2cos3ω<sub>0</sub>t+7sin4ω<sub>0</sub>t</i>.</p><p><b>Solution.</b> The average gives <i>a<sub>0</sub>=5</i>. Cosine projection at <i>n=3</i> gives <i>a<sub>3</sub>=-2</i>; all other cosine projections vanish. Sine projection at <i>n=4</i> gives <i>b<sub>4</sub>=7</i>; all other sine projections vanish.</p>",
+    "heading": "Worked Example 11 - Coefficients already in series form",
+    "kind": "example"
+   },
+   {
+    "body": "<p>When <i>f(t)</i> is defined by different expressions on subintervals, split the coefficient integral at each change. Symmetry can reduce work before integration. Units of every coefficient match units of <i>f</i>, because trigonometric functions are dimensionless and the factor <i>dt/T</i> is dimensionless.</p>",
+    "heading": "Piecewise functions",
+    "major": true
+   },
+   {
+    "body": "<p><b>Problem.</b> During a period, <i>f=3</i> for the first quarter and <i>f=-1</i> for the remaining three quarters. Find <i>a<sub>0</sub></i>.</p><p><b>Solution.</b></p><span class=\"fl-display\">a_0=\\frac1T\\left[3\\left(\\frac T4\\right)-1\\left(\\frac{3T}4\\right)\\right]=0</span><p>The signal is zero mean despite unequal durations because the signed areas cancel.</p>",
+    "heading": "Worked Example 12 - Mean of a two-level signal",
+    "kind": "example"
+   },
+   {
+    "body": "<p>The real series can be written in a two-sided complex form</p><span class=\"fl-display\">f(t)=\\sum_{n=-\\infty}^\\infty c_ne^{in\\omega_0  t}</span><p>where</p><span class=\"fl-display\">c_n=\\frac1T\\int_0^Tf(t)e^{-in\\omega_0  t}\\,dt</span><p>For real <i>f</i>,</p><span class=\"fl-display\">c_{-n}=c_n^*</span><p>Under the chapter's real convention,</p><span class=\"fl-display\">c_0=a_0,\\quad  c_n=\\frac{a_n-ib_n}2\\quad (n&gt;0)</span><p>The official lecture also uses a one-sided real-part complex notation with a different coefficient scaling. State the convention rather than comparing symbols by appearance.</p>",
+    "heading": "Complex notation",
+    "major": true
+   },
+   {
+    "body": "<p><b>Problem.</b> A harmonic is <i>6cos2ω<sub>0</sub>t-8sin2ω<sub>0</sub>t</i>. Find <i>c<sub>2</sub></i> and <i>c<sub>-2</sub></i> in the two-sided convention.</p><p><b>Solution.</b></p><span class=\"fl-display\">c_2=\\frac{6-i(-8)}2=3+4i,\\quad  c_{-2}=3-4i</span><p>Their conjugate symmetry guarantees a real reconstructed waveform.</p>",
+    "heading": "Worked Example 13 - Real-to-complex conversion",
+    "kind": "example"
+   },
+   {
+    "body": "<p>For a broad class of physical piecewise-smooth functions, the Fourier series reconstructs the function at points of continuity. At a jump from <i>f<sub>-</sub></i> to <i>f<sub>+</sub></i>, it converges to</p><span class=\"fl-display\">\\frac{f_-+f_+}2</span><p>The value assigned to the original function at one isolated jump does not change any integral coefficient. A finite partial sum cannot jump instantly; it develops oscillatory ringing near the discontinuity. The limiting overshoot is called the Gibbs phenomenon. Adding more harmonics narrows the affected region but does not make the maximum relative overshoot vanish.</p>",
+    "heading": "Convergence at jumps",
+    "major": true
+   },
+   {
+    "body": "<p>If a function is redefined at one single time point, do its Fourier coefficients change?</p>",
+    "heading": "Concept Check 4",
+    "kind": "check",
+    "answer": "<p><b>Resolution.</b> No. A single point has zero measure in the integrals. The series' convergence value at a jump is determined by the one-sided limits.</p>"
+   },
+   {
+    "body": "<p>Consider the odd square wave</p><span class=\"fl-display\">f(t)=\\begin{cases}+1&amp;0&lt;t&lt;T/2\\\\-1&amp;-T/2&lt;t&lt;0\\end{cases}</span><p>repeated periodically. Odd symmetry removes <i>a<sub>0</sub></i> and all <i>a<sub>n</sub></i>. Sine projection gives zero for even <i>n</i> and</p><span class=\"fl-display\">b_n=\\frac4{n\\pi}\\quad \\text{for odd }n</span><p>Thus</p><span class=\"fl-display\">f(t)=\\frac4\\pi\\Big[\\sin \\omega_0  t+\\frac13\\sin 3\\omega_0  t+\\frac15\\sin 5\\omega_0  t+\\cdots\\Big]</span><p>At <i>t=T/4</i>, alternating sine signs give</p><span class=\"fl-display\">1=\\frac4\\pi\\Big(1-\\frac13+\\frac15-\\frac17+\\cdots\\Big)</span><p>so the alternating odd reciprocal series equals <i>π/4</i>.</p>",
+    "heading": "The square wave",
+    "major": true
+   },
+   {
+    "body": "<p><b>Problem.</b> Write the three-nonzero-term approximation.</p><p><b>Solution.</b></p><span class=\"fl-display\">f_3(t)=\\frac4\\pi\\Big[\\sin \\omega_0  t+\\frac13\\sin 3\\omega_0  t+\\frac15\\sin 5\\omega_0  t\\Big]</span><p>It contains harmonics <i>1,3,5</i> only. More terms sharpen transitions but add ringing near jumps.</p>",
+    "heading": "Worked Example 14 - First three square-wave harmonics",
+    "kind": "example"
+   },
+   {
+    "body": "<p><b>Problem.</b> The square wave jumps from <i>-1</i> to <i>+1</i> at <i>t=0</i>. What value does its Fourier series take there?</p><p><b>Solution.</b></p><span class=\"fl-display\">\\frac{-1+1}2=0</span><p>Indeed every sine term vanishes at <i>t=0</i>.</p>",
+    "heading": "Worked Example 15 - Midpoint at a jump",
+    "kind": "example"
+   }
+  ]
+ },
+ {
+  "id": "5",
+  "title": "The energy theorem",
+  "page": 18,
+  "groups": [
+   {
+    "body": "<p>For a wave quantity whose energy over a period is proportional to <i>∫<sub>0</sub><sup>T</sup>f<sup>2</sup>dt</i>, insert the Fourier series and expand the square. Orthogonality removes all cross terms between distinct harmonics and between sine and cosine at the same harmonic. Constant and square terms remain:</p><span class=\"fl-display\">\\int_0^Tf^2(t)\\,dt=Ta_0^2+\\frac T2\\sum_{n=1}^\\infty(a_n^2+b_n^2)</span><p>Dividing by <i>T</i> gives mean square:</p><span class=\"fl-display\">\\langle f^2\\rangle=a_0^2+\\frac12\\sum_{n=1}^\\infty(a_n^2+b_n^2)</span><p>This is Parseval's identity for the stated normalization. It says total squared strength equals the sum of squared strengths of orthogonal components.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/1-50T-18-18.webp\" alt=\"Signal energy equals the sum of its Fourier-component energies · n1 n2 n3 n4 n5 · total · sum of squares\"></button><figcaption>Orthogonal Fourier components contribute independent nonnegative shares whose sum equals the waveform's total mean-square strength.</figcaption></figure>",
+    "heading": "Parseval's identity in the chapter convention",
+    "major": true
+   },
+   {
+    "body": "<p><b>Problem.</b> For <i>f=2+3cosω<sub>0</sub>t+4sin2ω<sub>0</sub>t</i>, find <i>mean(f<sup>2</sup>)</i>.</p><p><b>Solution.</b></p><span class=\"fl-display\">\\langle f^2\\rangle=2^2+\\frac12(3^2+4^2)=4+\\frac{25}2=16.5</span><p>Direct expansion would contain cross terms, but every cross term averages to zero over one period.</p>",
+    "heading": "Worked Example 16 - Mean square from coefficients",
+    "kind": "example"
+   },
+   {
+    "body": "<p>For harmonic <i>n</i>, the contribution depends on <i>a<sub>n</sub><sup>2</sup>+b<sub>n</sub><sup>2</sup>=A<sub>n</sub><sup>2</sup></i>, not phase <i>φ<sub>n</sub></i>. Shifting a harmonic in time changes its cosine and sine coefficients but preserves their squared sum. Thus total mean square is time-origin invariant.</p><p>In physical systems, energy may include derivatives or frequency-dependent constants. For a string, kinetic and potential energies require <i>(d(y)/dt)</i> and <i>y<sub>x</sub></i>; each mode's energy includes frequency and wave-number factors. Parseval's core statement remains: orthogonal modes contribute additively when the correct energy inner product is used.</p>",
+    "heading": "Energy distribution and phase",
+    "major": true
+   },
+   {
+    "body": "<p><b>Problem.</b> A zero-mean voltage is <i>v=10cosω<sub>0</sub>t+6sin3ω<sub>0</sub>t</i>. Find RMS voltage.</p><p><b>Solution.</b></p><span class=\"fl-display\">\\langle v^2\\rangle=\\frac12(10^2+6^2)=68\\ \\mathrm V^2</span><span class=\"fl-display\">v_{\\mathrm{rms}}=\\sqrt{68}\\ \\mathrm V=8.246\\ \\mathrm V</span>",
+    "heading": "Worked Example 17 - RMS value",
+    "kind": "example"
+   },
+   {
+    "body": "<p>Can two signals with identical amplitude spectra but different phase spectra have the same mean square?</p>",
+    "heading": "Concept Check 5",
+    "kind": "check",
+    "answer": "<p><b>Resolution.</b> Yes. Parseval depends on harmonic amplitude squares, so phase changes leave total mean square unchanged even though waveform shape can differ.</p>"
+   },
+   {
+    "body": "<p>For the unit square wave, <i>f<sup>2</sup>=1</i> except at isolated jumps, so <i>mean(f<sup>2</sup>)=1</i>. Parseval with <i>b<sub>n</sub>=4/(nπ)</i> for odd <i>n</i> gives</p><span class=\"fl-display\">1=\\frac12\\sum_{n=1,3,5,\\ldots}^\\infty\\frac{16}{n^2\\pi^2}</span><p>Therefore</p><span class=\"fl-display\">\\sum_{n=1,3,5,\\ldots}^\\infty\\frac1{n^2}=\\frac{\\pi^2}8</span><p>This provides an independent check on coefficient normalization.</p>",
+    "heading": "Square-wave energy check",
+    "major": true
+   },
+   {
+    "body": "<p><b>Problem.</b> What fraction of unit square-wave mean square lies in the fundamental?</p><p><b>Solution.</b> The fundamental contribution is</p><span class=\"fl-display\">\\frac12\\left(\\frac4\\pi\\right)^2=\\frac8{\\pi^2}=0.8106</span><p>Thus about <i>81.1%</i> of the mean square is in the fundamental, despite the sharp waveform requiring infinitely many odd harmonics.</p>",
+    "heading": "Worked Example 18 - Energy in the fundamental",
+    "kind": "example"
+   },
+   {
+    "body": "<p>The official chapter gives a second application of the energy theorem. Periodically extend</p><span class=\"fl-display\">g(t)=\\left(t-\\frac T2\\right)^2,\\quad 0\\le t\\le T</span><p>The endpoint values agree, so the periodic extension is continuous, although its slope changes at the join. It is even under periodic reflection about <i>t=0</i>, so its sine coefficients vanish. Direct integration gives</p><span class=\"fl-display\">a_0=\\frac1T\\int_0^T\\left(t-\\frac T2\\right)^2dt=\\frac{T^2}{12}</span><p>Two integrations by parts give, for <i>n≥1</i>,</p><span class=\"fl-display\">a_n=\\frac2T\\int_0^T\\left(t-\\frac T2\\right)^2\\cos \\left(\\frac{2\\pi nt}T\\right)\\,dt=\\frac{T^2}{\\pi^2n^2}</span><p>Thus the coefficients already suggest a reciprocal-square spectrum. To apply Parseval, calculate the mean square directly:</p><span class=\"fl-display\">\\langle g^2\\rangle=\\frac1T\\int_0^T\\left(t-\\frac T2\\right)^4dt=\\frac{T^4}{80}</span><p>Parseval also gives</p><span class=\"fl-display\">\\frac{T^4}{80}=\\left(\\frac{T^2}{12}\\right)^2+\\frac12\\sum_{n=1}^\\infty\\left(\\frac{T^2}{\\pi^2n^2}\\right)^2</span><p>Canceling <i>T<sup>4</sup></i> and solving for the series yields</p><span class=\"fl-display\">\\sum_{n=1}^\\infty\\frac1{n^4}=\\frac{\\pi^4}{90}</span><p>This example illustrates a general strategy: obtain Fourier coefficients for a simple waveform, calculate its squared norm directly, and let Parseval convert the equality into a numerical series identity.</p>",
+    "heading": "A fourth-power sum from a quadratic waveform",
+    "major": true
+   }
+  ]
+ },
+ {
+  "id": "6",
+  "title": "Nonlinear responses",
+  "page": 21,
+  "groups": [
+   {
+    "body": "<p>Fourier analysis decomposes a waveform; it does not by itself say how its components were produced. A linear time-invariant system driven by one sinusoid responds at that same frequency in steady state, changing only amplitude and phase. A memoryless nonlinear element can create new frequencies because output is not strictly proportional to input.</p><p>A simple weakly nonlinear model is</p><span class=\"fl-display\">x_{\\mathrm{out}}(t)=K[x_{\\mathrm{in}}(t)+\\varepsilon x_{\\mathrm{in}}^2(t)]</span><p>where <i>ε</i> is small over the operating range. For <i>x<sub>in</sub>=cosω t</i>,</p><span class=\"fl-display\">x_{\\mathrm{out}}=K[\\cos \\omega  t+\\frac{\\varepsilon}2+\\frac{\\varepsilon}2\\cos 2\\omega  t]</span><p>The output contains the original frequency, a second harmonic, and a nonzero average. Producing a DC or mean shift from an alternating input is called <b>rectification</b>. Because the time waveform is no longer a pure cosine, it is also described as distorted.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/1-50T-22-17.webp\" alt=\"A nonlinear response creates harmonics absent from the input · nonlinear · response · 1f 2f 3f\"></button><figcaption>A nonlinear response reshapes a sinusoid, producing rectification and spectral lines at multiples of the input frequency.</figcaption></figure>",
+    "heading": "Linear response, nonlinear response, and rectification",
+    "major": true
+   },
+   {
+    "body": "<p><b>Problem.</b> Let <i>y=x+α x<sup>2</sup></i> with <i>x=Acosω t</i>. Identify every output frequency and its amplitude scaling.</p><p><b>Solution.</b></p><span class=\"fl-display\">y=A\\cos \\omega  t+\\frac{\\alpha  A^2}2+\\frac{\\alpha  A^2}2\\cos 2\\omega  t</span><p>There are components at zero, <i>ω</i>, and <i>2ω</i>. The linear fundamental scales as <i>A</i>; the rectified DC term and second harmonic scale as <i>A<sup>2</sup></i>. Second-order effects therefore become relatively more important as input level rises.</p>",
+    "heading": "Worked Example 19 - Quadratic nonlinearity",
+    "kind": "example"
+   },
+   {
+    "body": "<p>A polynomial response can include <i>x<sup>3</sup>,x<sup>4</sup>,..</i> Each power can be reduced to a sum of harmonics. For example,</p><span class=\"fl-display\">\\cos ^3\\theta =\\frac34\\cos \\theta +\\frac14\\cos 3\\theta</span><p>A cubic nonlinearity modifies the fundamental and creates a third harmonic, but it creates neither DC nor a second harmonic for a centered single-cosine input. A fourth-order term can create DC, a second harmonic, and a fourth harmonic. Symmetry of the response law therefore helps predict which distortion orders appear.</p>",
+    "heading": "Higher-order harmonic generation",
+    "major": true
+   },
+   {
+    "body": "<p><b>Problem.</b> A measured output contains a fundamental proportional to <i>A</i>, a second harmonic proportional to <i>A<sup>2</sup></i>, and a third harmonic proportional to <i>A<sup>3</sup></i>. What weak response terms are consistent with those slopes?</p><p><b>Solution.</b> A linear term supplies the leading fundamental, a quadratic term supplies the second harmonic and rectified DC, and a cubic term supplies the third harmonic plus a cubic correction to the fundamental. The level slopes are evidence for response order, provided the source spectrum and measurement noise are controlled.</p>",
+    "heading": "Worked Example 20 - Quadratic and cubic signatures",
+    "kind": "example"
+   },
+   {
+    "body": "<p>Let a nonlinear input contain two tones,</p><span class=\"fl-display\">x_{\\mathrm{in}}=A\\cos \\omega _1t+B\\cos \\omega _2t</span><p>The quadratic response contains the cross term</p><span class=\"fl-display\">2AB\\cos \\omega _1t\\cos \\omega _2t=AB\\cos [(\\omega _1+\\omega _2)t]+AB\\cos [(\\omega _1-\\omega _2)t]</span><p>Thus a nonlinearity generates sum and difference frequencies in addition to DC and the two second harmonics. When <i>ω<sub>1</sub>=ω<sub>c</sub></i> is a high carrier frequency and <i>ω<sub>2</sub>=ω<sub>m</sub></i> is a much lower message or modulation frequency, the same product has two equivalent descriptions:</p><ul><li>in time, the carrier amplitude varies at <i>ω<sub>m</sub></i>;</li><li>in frequency, lower and upper sidebands appear at <i>ω<sub>c</sub>-ω<sub>m</sub></i> and <i>ω<sub>c</sub>+ω<sub>m</sub></i>.</li></ul><p>The time-domain amplitude-modulation view and the frequency-domain sideband view are not competing mechanisms. They are two representations of the same product-to-sum identity. Beating of the two nearby sidebands produces the same slow envelope description.</p>",
+    "heading": "Modulation and the sideband description",
+    "major": true
+   },
+   {
+    "body": "<p>Nonlinearity can be unwanted or deliberately useful:</p><ul><li><b>Hearing and audio equipment.</b> At high levels, the ear can generate sensations of harmonics and combination tones even when the incident sound contains purer components. Amplifiers and loudspeakers also have finite nonlinearities; their added harmonics and intermodulation products are distortion, which high-fidelity design tries to suppress. A careful experiment must distinguish products generated in the source, playback chain, microphone, and ear.</li><li><b>AM radio.</b> A transmitter uses a nonlinear modulator or multiplier to combine a low-frequency message with a high-frequency carrier, creating carrier-adjacent sidebands. A receiver uses envelope detection or nonlinear mixing so an appropriate difference component reproduces the message band.</li><li><b>Nonlinear optics.</b> Ordinary light-matter response is nearly linear at modest fields. Intense coherent light can drive higher-order polarization in a nonlinear medium, generating a second harmonic at <i>2ω</i>. In vacuum this component has half the input wavelength and therefore lies toward the blue or ultraviolet relative to the input.</li></ul><p>Quadratic self-products scale as <i>A<sup>2</sup></i> or <i>B<sup>2</sup></i>, and two-tone cross products scale as <i>AB</i>. These level dependences explain why nonlinear effects strengthen rapidly for large signals and provide an experimental way to separate them from linear filtering.</p>",
+    "heading": "Practical consequences and applications",
+    "major": true
+   }
+  ]
+ },
+ {
+  "id": "deeper",
+  "title": "Further derivations and applications",
+  "page": 24,
+  "groups": [
+   {
+    "heading": "Deep reasoning extensions",
+    "kind": "part",
+    "body": ""
+   },
+   {
+    "body": "<p>Product-to-sum identities make orthogonality transparent:</p><span class=\"fl-display\">\\cos  n\\omega_0  t\\cos  m\\omega_0  t=\\frac12\\cos [(n-m)\\omega_0  t]+\\frac12\\cos [(n+m)\\omega_0  t]</span><p>When <i>n≠ m</i>, both right-side cosines complete an integer number of cycles during <i>T</i>, so each integral is zero. When <i>n=m</i>, the difference-frequency cosine becomes <i>cos0=1</i>, while the sum-frequency term still averages to zero. The integral is then <i>T/2</i>.</p><p>Similarly,</p><span class=\"fl-display\">\\sin  n\\omega_0  t\\sin  m\\omega_0  t=\\frac12\\cos [(n-m)\\omega_0  t]-\\frac12\\cos [(n+m)\\omega_0  t]</span><p>and sine-cosine products become sums of sines that average to zero. Orthogonality is therefore another consequence of frequency addition and difference-the same algebra that produced beats and sidebands.</p><p>The coefficients are projections because multiplying <i>f</i> by one basis function and integrating eliminates every perpendicular component. The factor <i>2/T</i> divides by the basis function's squared norm <i>T/2</i>. The constant has squared norm <i>T</i>, so its projection uses <i>1/T</i>.</p>",
+    "heading": "Extension 1 - Deriving orthogonality rather than memorizing it",
+    "major": true
+   },
+   {
+    "body": "<p><b>Problem.</b> Evaluate</p><span class=\"fl-display\">\\int_0^T\\cos (3\\omega_0  t)\\cos (5\\omega_0  t)\\,dt</span><p><b>Solution.</b> Product-to-sum gives cosines at <i>2ω<sub>0</sub></i> and <i>8ω<sub>0</sub></i>, each with factor one half. Both complete an integer number of cycles over <i>T</i>, so the integral is zero.</p>",
+    "heading": "Worked Example 21 - An orthogonality integral",
+    "kind": "example"
+   },
+   {
+    "body": "<p>Would this same <i>3</i>-and-<i>5</i> cosine-product integral vanish over any interval of length <i>T/2</i>?</p>",
+    "heading": "Concept Check 6",
+    "kind": "check",
+    "answer": "<p><b>Resolution.</b> Yes. Product-to-sum produces cosines at <i>2ω<sub>0</sub></i> and <i>8ω<sub>0</sub></i>; during <i>T/2</i> they complete one and four full cycles, respectively, so both integrals vanish regardless of the interval's starting phase. This special result should not be overgeneralized: arbitrary pairs need not remain orthogonal on an arbitrarily shifted half-period, whereas a full period guarantees orthogonality for every distinct integer-harmonic pair.</p>"
+   },
+   {
+    "body": "<p>Suppose</p><span class=\"fl-display\">f(t)=A_n\\cos (n\\omega_0  t-\\phi _n)</span><p>Shift the waveform by <i>t<sub>0</sub></i>:</p><span class=\"fl-display\">g(t)=f(t-t_0)=A_n\\cos [n\\omega_0  t-(\\phi _n+n\\omega_0  t_0)]</span><p>The amplitude stays <i>A<sub>n</sub></i>, but phase advances by <i>nω<sub>0</sub>t<sub>0</sub></i>. In coefficient form,</p><span class=\"fl-display\">\\begin{pmatrix}a'_n\\\\mathbf'_n\\end{pmatrix}=\\begin{pmatrix}\\cos \\theta _n&amp;-\\sin \\theta _n\\\\\\sin \\theta _n&amp;\\cos \\theta _n\\end{pmatrix}\\begin{pmatrix}a_n\\\\mathbf_n\\end{pmatrix}</span><p>with a sign choice tied to shift convention and <i>θ<sub>n</sub>=nω<sub>0</sub>t<sub>0</sub></i>. This is a rotation, so</p><span class=\"fl-display\">(a'_n)^2+(b'_n)^2=a_n^2+b_n^2</span><p>Parseval is therefore invariant under choosing a different time origin.</p>",
+    "heading": "Extension 2 - Time origin rotates coefficients",
+    "major": true
+   },
+   {
+    "body": "<p><b>Problem.</b> Shift <i>f(t)=cosω<sub>0</sub>t</i> to <i>g(t)=f(t-T/4)</i>.</p><p><b>Solution.</b> Because <i>ω<sub>0</sub>T/4=π/2</i>,</p><span class=\"fl-display\">g(t)=\\cos (\\omega_0  t-\\pi/2)=\\sin \\omega_0  t</span><p>The coefficient pair rotates from <i>(a<sub>1</sub>,b<sub>1</sub>)=(1,0)</i> to <i>(0,1)</i>, while amplitude remains one.</p>",
+    "heading": "Worked Example 22 - Quarter-period shift",
+    "kind": "example"
+   },
+   {
+    "body": "<p>Fourier coefficient decay reflects waveform smoothness. A waveform with a jump, such as a square wave or sawtooth, typically has amplitudes decreasing as <i>1/n</i>. A continuous triangle wave with corners but no jump has amplitudes decreasing as <i>1/n<sup>2</sup></i>. A function with more continuous derivatives usually has still faster decay.</p><p>This can be understood by integration by parts. Differentiation multiplies a harmonic coefficient by <i>nω<sub>0</sub></i>. If a derivative remains well behaved, the original coefficient must fall fast enough to compensate. A jump behaves like a concentrated derivative and produces slow decay.</p><p>An odd sawtooth can have a series of the form</p><span class=\"fl-display\">f(t)\\propto\\sum_{n=1}^\\infty\\frac{(-1)^{n+1}}n\\sin (n\\omega_0  t)</span><p>containing all harmonics. A symmetric triangle wave contains only odd harmonics with amplitudes proportional to <i>1/n<sup>2</sup></i>, often with alternating signs. The square wave also contains odd harmonics but falls only as <i>1/n</i>. Thus harmonic presence alone does not determine shape; coefficient decay and phase matter.</p>",
+    "heading": "Extension 3 - Sawtooth, triangle, and smoothness",
+    "major": true
+   },
+   {
+    "body": "<p><b>Problem.</b> Spectrum A falls approximately as <i>1/n</i>; spectrum B falls as <i>1/n<sup>2</sup></i>. Which likely represents the smoother periodic waveform?</p><p><b>Solution.</b> Spectrum B. Faster high-frequency decay means less sharp temporal structure. Spectrum A is consistent with a waveform containing a jump, while B is consistent with a continuous waveform with corners.</p>",
+    "heading": "Worked Example 23 - Spectral smoothness diagnosis",
+    "kind": "example"
+   },
+   {
+    "body": "<p>Consider a pulse train of amplitude <i>A</i> that is on for fraction <i>D</i> of each period and zero otherwise. Center the pulse about zero for even symmetry. Then sine coefficients vanish. The mean is</p><span class=\"fl-display\">a_0=AD</span><p>Cosine coefficients have a sinc-like envelope:</p><span class=\"fl-display\">a_n=\\frac{2A}{n\\pi}\\sin (n\\pi D)</span><p>The zeros depend on duty cycle. For <i>D=1/2</i>, even harmonics vanish because <i>sin(nπ/2)=0</i> for even <i>n</i>. As pulses become narrower, the spectrum spreads across more harmonics. This is the time-frequency reciprocal principle in periodic form.</p>",
+    "heading": "Extension 4 - Duty-cycle pulse train",
+    "major": true
+   },
+   {
+    "body": "<p><b>Problem.</b> For <i>D=1/3</i>, which positive harmonics are zeros in the centered-pulse cosine spectrum?</p><p><b>Solution.</b> Zeros satisfy <i>sin(nπ/3)=0</i>, so <i>n</i> is a multiple of three. Harmonics <i>3,6,9,..</i> vanish, while the mean remains <i>A/3</i>.</p>",
+    "heading": "Worked Example 24 - Pulse-train coefficients",
+    "kind": "example"
+   },
+   {
+    "body": "<p>In the two-sided complex representation,</p><span class=\"fl-display\">f(t)=\\sum_{n=-\\infty}^\\infty c_ne^{in\\omega_0  t}</span><p>For real <i>f</i>, taking the complex conjugate gives</p><span class=\"fl-display\">f(t)=\\sum_n c_n^*e^{-in\\omega_0  t}</span><p>Relabeling the index shows <i>c<sub>-n</sub>=c<sub>n</sub><sup>*</sup></i>. Therefore negative-frequency coefficients do not add independent information for a real signal; they ensure the sum is real.</p><p>Parseval becomes</p><span class=\"fl-display\">\\frac1T\\int_0^T|f(t)|^2\\,dt=\\sum_{n=-\\infty}^\\infty|c_n|^2</span><p>For real <i>f</i>, the positive and negative members of each pair contribute equally. With <i>c<sub>n</sub>=(a<sub>n</sub>-ib<sub>n</sub>)/2</i>, their combined contribution is</p><span class=\"fl-display\">2|c_n|^2=\\frac12(a_n^2+b_n^2)</span><p>matching the real-series theorem.</p>",
+    "heading": "Extension 5 - Complex coefficients and conjugate symmetry",
+    "major": true
+   },
+   {
+    "body": "<p><b>Problem.</b> Let <i>f=4cosω<sub>0</sub>t</i>. Find nonzero complex coefficients and mean square.</p><p><b>Solution.</b> <i>c<sub>1</sub>=c<sub>-1</sub>=2</i>. Complex Parseval gives</p><span class=\"fl-display\">\\langle f^2\\rangle=|2|^2+|2|^2=8</span><p>The direct sinusoid RMS rule gives <i>4<sup>2</sup>/2=8</i>, confirming normalization.</p>",
+    "heading": "Worked Example 25 - Complex Parseval check",
+    "kind": "example"
+   },
+   {
+    "body": "<p>The <i>N</i>-harmonic partial sum is</p><span class=\"fl-display\">S_N(t)=a_0+\\sum_{n=1}^N[a_n\\cos  n\\omega_0  t+b_n\\sin  n\\omega_0  t]</span><p>At smooth points, increasing <i>N</i> generally improves local accuracy. Near a jump, the finite sum must transition continuously and therefore rings. The largest overshoot approaches about nine percent of the jump height in the classic limit. The ringing region becomes narrower roughly as the shortest included period, so integrated squared error still decreases.</p><p>Filtering or windowing coefficients can reduce ringing at the cost of blurring transitions. This is not a free improvement: suppressing high harmonics removes the very components required for sharp edges. Signal processing continually balances resolution and ringing.</p>",
+    "heading": "Extension 6 - Partial sums and Gibbs behavior",
+    "major": true
+   },
+   {
+    "body": "<p><b>Problem.</b> A periodic function jumps from <i>2</i> to <i>8</i>. What limiting Fourier value occurs exactly at the jump?</p><p><b>Solution.</b></p><span class=\"fl-display\">\\frac{2+8}2=5</span><p>Changing the function's declared value at that isolated point does not alter any coefficient.</p>",
+    "heading": "Worked Example 26 - Jump midpoint",
+    "kind": "example"
+   },
+   {
+    "body": "<p>Let <i>S<sub>N</sub></i> be a truncated series and <i>R<sub>N</sub>=f-S<sub>N</sub></i> the omitted remainder. Orthogonality gives</p><span class=\"fl-display\">\\langle R_N^2\\rangle=\\frac12\\sum_{n&gt;N}(a_n^2+b_n^2)</span><p>for zero omitted constant. This is the mean-square truncation error. The Fourier partial sum is the best mean-square approximation among all combinations of the retained harmonics because projection leaves an orthogonal residual.</p><p>For the unit square wave, the fraction captured by the first <i>M</i> nonzero odd harmonics is</p><span class=\"fl-display\">F_M=\\frac8{\\pi^2}\\sum_{j=0}^{M-1}\\frac1{(2j+1)^2}</span><p>The remainder is <i>1-F<sub>M</sub></i>. Although pointwise error near a jump rings, mean-square energy steadily approaches the exact value.</p>",
+    "heading": "Extension 7 - Parseval as an error measure",
+    "major": true
+   },
+   {
+    "body": "<p><b>Problem.</b> Estimate the mean-square fraction captured by harmonics <i>1,3,5</i>.</p><p><b>Solution.</b></p><span class=\"fl-display\">F_3=\\frac8{\\pi^2}\\left(1+\\frac19+\\frac1{25}\\right)=0.933</span><p>About <i>93.3%</i> of mean square is captured, even though the corners remain visibly imperfect.</p>",
+    "heading": "Worked Example 27 - Three-term square-wave energy",
+    "kind": "example"
+   },
+   {
+    "body": "<p>If <i>f</i> is voltage across resistance <i>R</i>, average power is</p><span class=\"fl-display\">P=\\frac{\\langle f^2\\rangle}R</span><p>If <i>f</i> is acoustic pressure, intensity includes division by acoustic impedance under plane-wave conditions. If <i>f</i> is string displacement, total mechanical energy involves time and space derivatives, not displacement square alone. Parseval applies to whichever squared norm is physically appropriate, but the proportionality to energy must be justified.</p>",
+    "heading": "Extension 8 - RMS, power, and physical units",
+    "major": true
+   },
+   {
+    "body": "<p><b>Problem.</b> <i>v(t)=12+10cosω<sub>0</sub>t+4cos3ω<sub>0</sub>t</i> is across <i>R=8.0 Ω</i>. Find average power.</p><p><b>Solution.</b></p><span class=\"fl-display\">\\langle v^2\\rangle=12^2+\\frac12(10^2+4^2)=202\\ \\mathrm V^2</span><p>Thus</p><span class=\"fl-display\">P=\\frac{202}{8.0}=25.25\\ \\mathrm W</span><p>The DC component contributes <i>144/8=18 W</i> by itself.</p>",
+    "heading": "Worked Example 28 - Harmonic voltage power",
+    "kind": "example"
+   },
+   {
+    "body": "<p>Musical interval deviations are often measured in cents:</p><span class=\"fl-display\">C=1200\\log_2\\left(\\frac{r_2}{r_1}\\right)</span><p>An octave is <i>1200</i> cents and one equal-tempered semitone is <i>100</i> cents. The just fifth <i>3/2</i> compared with the equal-tempered fifth <i>2<sup>7/12</sup></i> differs by</p><span class=\"fl-display\">1200\\log_2\\left(\\frac{3/2}{2^{7/12}}\\right)\\approx 1.955\\ \\text{cents}</span><p>Small though measurable, this discrepancy accumulates across tuning cycles and motivates compromises among keys.</p>",
+    "heading": "Extension 9 - Tuning differences in cents",
+    "major": true
+   },
+   {
+    "body": "<p><b>Problem.</b> Use the cents formula for ratio <i>2</i>.</p><p><b>Solution.</b></p><span class=\"fl-display\">C=1200\\log_2 2=1200</span><p>The logarithmic measure adds intervals: multiplying frequency ratios adds their cent values.</p>",
+    "heading": "Worked Example 29 - Octave check",
+    "kind": "example"
+   },
+   {
+    "body": "<p>Coincident harmonics provide a mechanism for spectral fusion, while nearby unresolved components produce beating or roughness. However, a pure-tone experiment reduces upper harmonics and can change judgments; spectral envelope affects which coincidences matter; auditory filters have finite bandwidth; level and duration influence perception. Musical training and cultural context shape categorization and preference.</p><p>Physics can calculate pressure waveforms, cochlear excitation approximations, beat rates, and tuning ratios. It should not turn \"many listeners in one context report consonance\" into \"nature declares this interval beautiful.\" The official discussion models scientific humility: a successful quantitative correlation is valuable even when it does not generalize into a complete aesthetic theory.</p>",
+    "heading": "Extension 10 - Consonance without overclaiming",
+    "major": true
+   },
+   {
+    "body": "<p>Modern instruments estimate coefficients from sampled data. If <i>N</i> equally spaced samples cover exactly one period, discrete Fourier analysis projects onto discrete harmonics. The sampling rate must exceed twice the highest frequency one wishes to distinguish in the ideal band-limited case. Otherwise higher harmonics can alias into lower apparent frequencies.</p><p>Capturing a noninteger number of periods creates spectral leakage because the sampled record's endpoints do not join smoothly. Window functions reduce distant leakage but broaden peaks and change amplitude calibration. These effects are analysis artifacts, not new physical harmonics.</p>",
+    "heading": "Extension 11 - Sampling a periodic waveform",
+    "major": true
+   },
+   {
+    "body": "<p><b>Problem.</b> A waveform contains harmonics through <i>9 kHz</i>. What ideal minimum sampling rate avoids ordinary Nyquist aliasing?</p><p><b>Solution.</b> It must exceed</p><span class=\"fl-display\">2(9\\ \\mathrm{kHz})=18\\ \\mathrm{kHz}</span><p>Practical systems use a higher rate and an analog anti-alias filter because an ideal abrupt band limit is impossible.</p>",
+    "heading": "Worked Example 30 - Sampling requirement",
+    "kind": "example"
+   },
+   {
+    "body": "<p>Record one sustained note from two instruments at safe volume. Select a stable segment, subtract any mean, and estimate the period. Use a window containing many cycles. Compute a spectrum and identify the fundamental and harmonic peaks. Normalize harmonic magnitudes by the fundamental to compare timbre independently of recording level.</p><p>Controls include fixed microphone position, identical gain, similar note level, and checking clipping. Repeat recordings to assess variability. Change analysis-window length and window function to identify leakage. Reconstruct the waveform using the first few measured harmonics, then compare both shape and sound.</p><p>A second experiment synthesizes a square wave by adding odd harmonics. Increase the number gradually at safe listening level. The waveform becomes squarer, while ringing appears near transitions. Compare measured RMS with the coefficient prediction. Never feed an ideal discontinuous high-amplitude signal into equipment without respecting bandwidth and hearing safety.</p>",
+    "heading": "Extension 12 - Audio analysis laboratory",
+    "major": true
+   },
+   {
+    "body": "<p>With two input tones,</p><span class=\"fl-display\">x=A\\cos \\omega _1t+B\\cos \\omega _2t</span><p>a quadratic nonlinearity contains</p><span class=\"fl-display\">2AB\\cos \\omega _1t\\cos \\omega _2t=AB\\cos [(\\omega _1-\\omega _2)t]+AB\\cos [(\\omega _1+\\omega _2)t]</span><p>It generates sum and difference frequencies as well as second harmonics and DC. A cubic nonlinearity generates components such as <i>2ω<sub>1</sub>-ω<sub>2</sub></i> and <i>2ω<sub>2</sub>-ω<sub>1</sub></i>. These intermodulation products can fall inside a signal band and are important distortion measures.</p>",
+    "heading": "Extension 13 - Nonlinearity and intermodulation",
+    "major": true
+   },
+   {
+    "body": "<p><b>Problem.</b> Inputs are <i>1.00</i> and <i>1.20 kHz</i>. Which cross frequencies appear from a quadratic term?</p><p><b>Solution.</b> The cross product generates</p><span class=\"fl-display\">1.20-1.00=0.20\\ \\mathrm{kHz}</span><p>and</p><span class=\"fl-display\">1.20+1.00=2.20\\ \\mathrm{kHz}</span><p>Separate square terms also create DC, <i>2.00 kHz</i>, and <i>2.40 kHz</i>.</p>",
+    "heading": "Worked Example 31 - Two-tone nonlinearity",
+    "kind": "example"
+   },
+   {
+    "body": "<p>When given a coefficient problem, first state the convention. Then identify period and origin. Draw the function over one full period and mark every discontinuity. Check mean and symmetries before integrating. Split piecewise intervals and preserve units. After obtaining coefficients, reconstruct at a simple point.</p><p>Next apply a spectral check. Even symmetry should leave only cosines; odd symmetry only sines; half-wave antisymmetry only odd harmonics. A real signal's complex coefficients must be conjugate symmetric. High-frequency decay should be compatible with smoothness.</p><p>Finally apply an energy check. Calculate <i>mean(f<sup>2</sup>)</i> directly if possible and compare with Parseval. A finite truncation cannot exceed total mean square. Phase shifts must preserve <i>a<sub>n</sub><sup>2</sup>+b<sub>n</sub><sup>2</sup></i>. If these checks fail, locate the normalization, integration, or symmetry error before trusting the result.</p>",
+    "heading": "Extension 14 - Comprehensive Fourier audit",
+    "major": true
+   },
+   {
+    "body": "<p>These workshops connect the chapter's ideas into longer chains of reasoning. Each begins with a physical question, identifies the mathematical model, and ends with checks that can expose a plausible but incorrect answer.</p>",
+    "heading": "Mastery workshops"
+   },
+   {
+    "body": "<p>Suppose two instruments sustain the same concert note. Their pressure signals have the same period <i>T</i>, so they share the fundamental frequency <i>f<sub>0</sub>=1/T</i>. That fact alone does not make the signals identical. One instrument may have large coefficients at <i>2f<sub>0</sub></i> and <i>3f<sub>0</sub></i>, while the other may emphasize <i>4f<sub>0</sub></i> and <i>5f<sub>0</sub></i>. Their harmonic amplitude spectra differ, giving different tone quality.</p><p>Now multiply the entire first waveform by a constant <i>K</i>. Every Fourier coefficient is multiplied by <i>K</i>, but the frequencies and relative coefficient ratios are unchanged. The acoustic mean square is multiplied by <i>K<sup>2</sup></i>. Thus a uniform scale change primarily changes level, while a change in the normalized harmonic pattern changes timbre. A time shift changes harmonic phases by different amounts but does not change the amplitude spectrum or mean square.</p><p>This clean separation is a model, not a complete theory of hearing. At very high levels, the ear and playback system can become nonlinear, creating extra harmonics. A note also evolves during its attack and decay, so a short fixed-period series may describe only a sustained segment. Nevertheless, distinguishing period, overall scale, and spectral shape prevents three common confusions.</p>",
+    "heading": "Workshop 1 - Separating pitch, loudness, and quality",
+    "major": true
+   },
+   {
+    "body": "<p>Signal A is</p><span class=\"fl-display\">p_A=2\\cos \\omega_0  t+0.8\\cos 2\\omega_0  t</span><p>and signal B is</p><span class=\"fl-display\">p_B=6\\cos \\omega_0  t+2.4\\cos 2\\omega_0  t</span><p>Both have the same fundamental and the same harmonic ratio <i>0.8/2=2.4/6=0.4</i>. Signal B is three times A, so its mean square is nine times as large. Within the steady linear model, pitch and normalized timbre are unchanged; level changes.</p>",
+    "heading": "Worked Example 32 - What changed?",
+    "kind": "example"
+   },
+   {
+    "body": "<p>A periodic waveform need not contain a nonzero coefficient at its lowest repetition frequency. For example, suppose spectral components occur at <i>600</i>, <i>800</i>, and <i>1000 Hz</i>. These frequencies are <i>3</i>, <i>4</i>, and <i>5</i> times <i>200 Hz</i>. Their sum repeats every <i>1/200 s</i>, even though there is no <i>200 Hz</i> sinusoid in the sum. Listeners often associate such a pattern with a pitch near the common spacing or implied fundamental. This is called the missing-fundamental effect in modern acoustics.</p><p>The mathematics asks for the greatest common frequency spacing, with care about exactness and phase. If all component frequencies are integer multiples of <i>f<sub>0</sub></i>, the waveform is periodic with period <i>1/f<sub>0</sub></i>, although it might also repeat sooner if the selected harmonic indices share a common divisor. For indices <i>6,8,10</i>, their greatest common divisor is two, so the actual shortest period corresponds to <i>2f<sub>0</sub></i>, not <i>f<sub>0</sub></i>.</p><p>This reasoning distinguishes a declared series parameter from the waveform's true fundamental. Writing only even harmonics of <i>f<sub>0</sub></i> creates a waveform whose shortest period is <i>T/2</i>. A correct solution checks whether the harmonic index set has a common factor.</p>",
+    "heading": "Workshop 2 - Repetition can imply a pitch absent from the spectrum",
+    "major": true
+   },
+   {
+    "body": "<p>A signal contains exactly <i>750</i>, <i>1000</i>, and <i>1250 Hz</i>. The common divisor is <i>250 Hz</i>, with indices <i>3,4,5</i>. Because those indices have greatest common divisor one, the shortest common period is</p><span class=\"fl-display\">T=\\frac1{250\\ \\mathrm{Hz}}=4.00\\ \\mathrm{ms}</span><p>The result concerns waveform repetition. Perceived pitch may depend on listening conditions, but it is not correct to declare <i>750 Hz</i> the only possible pitch merely because it is the lowest present line.</p>",
+    "heading": "Worked Example 33 - Recovering the repetition rate",
+    "kind": "example"
+   },
+   {
+    "body": "<p>Let an even periodic waveform of period <i>T</i> equal <i>A</i> for <i>|t|&lt;DT/2</i> and zero for the rest of a centered period. Its mean follows from area divided by period:</p><span class=\"fl-display\">a_0=\\frac{A(DT)}T=AD</span><p>Even symmetry makes every <i>b<sub>n</sub></i> vanish. For <i>n≥1</i>,</p><span class=\"fl-display\">a_n=\\frac2T\\int_{-T/2}^{T/2}f(t)\\cos (n\\omega_0  t)\\,dt=\\frac2T\\int_{-DT/2}^{DT/2}A\\cos (n\\omega_0  t)\\,dt=\\frac{2A}{n\\pi}\\sin (n\\pi D)</span><p>Several checks are immediate. The coefficient has the units of <i>A</i>. It approaches <i>2AD</i> for fixed <i>n</i> and very small <i>D</i>, since <i>sin(nπ D)≈ nπ D</i>. Zeros occur when <i>nD</i> is an integer. The coefficient envelope scales as <i>1/n</i>, consistent with two jump discontinuities per period.</p><p>At the pulse center, a convergent reconstruction should approach <i>A</i>. Well away from a boundary, it should approach zero. At either edge, it approaches <i>A/2</i>, the midpoint of the jump. These pointwise facts and the direct mean are stronger checks than repeating the integral algebra.</p>",
+    "heading": "Workshop 3 - Deriving coefficients for a rectangular pulse",
+    "major": true
+   },
+   {
+    "body": "<p>For <i>D=1/4</i>,</p><span class=\"fl-display\">a_0=\\frac A4,\\quad  a_n=\\frac{2A}{n\\pi}\\sin \\left(\\frac{n\\pi}4\\right)</span><p>Every fourth harmonic vanishes. The first coefficient is <i>√(2)A/π</i>, while the second is <i>A/π</i>. The result includes cosine phases through the signs of later coefficients; replacing every coefficient by its magnitude would change the waveform.</p>",
+    "heading": "Worked Example 34 - Quarter-duty pulse",
+    "kind": "example"
+   },
+   {
+    "body": "<p>Symmetry predictions should be justified from the coefficient integrals. If <i>f(-t)=f(t)</i>, then <i>f(t)sin(nω<sub>0</sub>t)</i> is odd. Its integral over <i>[-T/2,T/2]</i> is zero, so <i>b<sub>n</sub>=0</i>. If <i>f(-t)=-f(t)</i>, then the product with cosine is odd, so <i>a<sub>n</sub>=0</i> and the mean also vanishes.</p><p>Half-wave antisymmetry gives another selection rule. If <i>f(t+T/2)=-f(t)</i>, compare one half-period integral with the other. The harmonic basis acquires a factor</p><span class=\"fl-display\">\\cos [n\\omega_0 (t+T/2)]=(-1)^n\\cos (n\\omega_0  t)</span><p>and similarly for sine. The waveform contributes a minus sign. For even <i>n</i>, the two half-period contributions cancel; therefore all even harmonics vanish. Odd harmonics can remain.</p><p>These rules are one-way predictions. Even symmetry forces zero sine coefficients, but a particular zero cosine coefficient does not prove a new global symmetry. Accidental cancellation is possible. Likewise, an observed spectrum with tiny rather than exactly zero even harmonics may indicate measurement noise, imperfect symmetry, or a slightly misplaced time origin.</p>",
+    "heading": "Workshop 4 - Symmetry as a proof tool",
+    "major": true
+   },
+   {
+    "body": "<p>Suppose a waveform is odd and, independently, also satisfies half-wave antisymmetry. Oddness removes the constant and all cosines; half-wave antisymmetry removes all even indices. Its series can therefore contain only <i>b<sub>1</sub>,b<sub>3</sub>,b<sub>5</sub>,..</i> This is the structure of the standard odd square wave, but the numerical values still require projection.</p><p>Oddness alone does not imply half-wave antisymmetry. For example, <i>sin(2ω<sub>0</sub>t)</i> is odd, yet <i>f(t+T/2)=f(t)</i>, not <i>-f(t)</i>. Always test the two conditions separately.</p>",
+    "heading": "Worked Example 35 - Combining independent symmetries",
+    "kind": "example"
+   },
+   {
+    "body": "<p>The unit odd square wave equals <i>+1</i> for one half-period and <i>-1</i> for the other. Its Fourier series contains only odd sine terms:</p><span class=\"fl-display\">f(t)=\\frac4\\pi\\Big(\\sin \\omega_0  t+\\frac13\\sin 3\\omega_0  t+\\frac15\\sin 5\\omega_0  t+\\cdots\\Big)</span><p>At <i>t=T/4</i>, the sine factors alternate between <i>+1</i> and <i>-1</i>. The equality there yields the numerical identity</p><span class=\"fl-display\">1=\\frac4\\pi\\Big(1-\\frac13+\\frac15-\\frac17+\\cdots\\Big)</span><p>At a jump such as <i>t=0</i>, every sine term is zero, and the series converges to zero. That does not conflict with the waveform taking a chosen value <i>+1</i> or <i>-1</i> at that single point. Fourier coefficients are integrals, so changing finitely many point values changes none of them. The standard convergence theorem selects the average of the one-sided limits.</p><p>A finite partial sum is continuous, so it cannot jump instantly. It oscillates near the boundary. Adding more harmonics narrows the transition region but does not eliminate the limiting fractional overshoot. Both observations can coexist with decreasing mean-square error because the troublesome region occupies less time.</p>",
+    "heading": "Workshop 5 - Square-wave convergence without contradiction",
+    "major": true
+   },
+   {
+    "body": "<p>If a square wave is redefined to equal <i>7</i> at one jump point, do its Fourier coefficients change?</p>",
+    "heading": "Concept Check 7",
+    "kind": "check",
+    "answer": "<p><b>Resolution.</b> No. A single point has zero width in the defining integrals. The series still converges to the midpoint of the neighboring limits at that point, not necessarily to <i>7</i>.</p>"
+   },
+   {
+    "body": "<p>For the convention used here,</p><span class=\"fl-display\">\\langle f^2\\rangle=a_0^2+\\frac12\\sum_{n=1}^\\infty(a_n^2+b_n^2)</span><p>Every term on the right is nonnegative. Therefore a partial spectral sum can never exceed the total direct mean square if the coefficients and normalization are correct. This simple inequality catches missing factors of two. A DC component contributes its full square because a constant's mean square is itself; each nonzero sinusoid contributes half its amplitude squared because <i>mean(cos<sup>2</sup>)=mean(sin<sup>2</sup>)=1/2</i>.</p><p>Parseval also shows that harmonic phases do not alter total mean square. Replace <i>(a<sub>n</sub>,b<sub>n</sub>)</i> by a rotated pair with the same length, and its contribution is unchanged. But phase can move peaks in time and change crest factor, the ratio of peak magnitude to RMS. Equal energy therefore does not imply identical waveform, equal peak value, or equal timbre.</p>",
+    "heading": "Workshop 6 - Parseval as bookkeeping and diagnosis",
+    "major": true
+   },
+   {
+    "body": "<p>A zero-mean signal has measured mean square <i>25</i>. Its only nonzero real-series coefficients are <i>a<sub>1</sub>=4</i>, <i>b<sub>1</sub>=2</i>, and <i>a<sub>3</sub>=C</i>. Parseval gives</p><span class=\"fl-display\">25=\\frac12(4^2+2^2+C^2)</span><p>Thus <i>50=20+C<sup>2</sup></i>, so <i>|C|=√(30)</i>. Energy alone cannot determine the sign of <i>C</i>, because Parseval depends on <i>C<sup>2</sup></i>. A time-domain value or phase measurement is needed.</p>",
+    "heading": "Worked Example 36 - Finding a missing coefficient",
+    "kind": "example"
+   },
+   {
+    "body": "<p>If two fundamentals are in the ratio <i>p:q</i>, with integers reduced to lowest terms, the <i>p</i>-th harmonic of the lower-indexed description and the <i>q</i>-th counterpart meet at a common multiple. For a frequency ratio <i>3/2</i>, the second harmonic of the upper note equals the third harmonic of the lower note. Repeated coincidences occur at higher common multiples.</p><p>Simple ratios tend to bring coincidences among low harmonics, which are often strong in musical tones. Nearby but noncoincident components can beat. Yet the physical spectrum matters: two nearly pure sinusoids have few upper harmonics to coincide, and a strongly filtered instrument may suppress the relevant partials. The explanation is thus conditional, not a universal ranking of intervals.</p><p>Equal temperament chooses a constant semitone ratio <i>2<sup>1/12</sup></i>, allowing transposition among keys while slightly altering most just ratios. Seven semitones give <i>2<sup>7/12</sup></i>, close to <i>3/2</i>. The ratio error can be reported multiplicatively, as a percentage, or logarithmically in cents. Cents are especially useful because interval ratios then add.</p>",
+    "heading": "Workshop 7 - Coincident harmonics and tuning choices",
+    "major": true
+   },
+   {
+    "body": "<p>The equal-tempered major third is <i>2<sup>4/12</sup>=2<sup>1/3</sup>≈1.25992</i>, while the just ratio is <i>5/4=1.25</i>. Their separation is</p><span class=\"fl-display\">1200\\log_2\\left(\\frac{2^{1/3}}{5/4}\\right)\\approx 13.69\\ \\text{cents}</span><p>The calculation quantifies a tuning difference. It does not by itself determine which version a listener should prefer.</p>",
+    "heading": "Worked Example 37 - Major-third comparison",
+    "kind": "example"
+   },
+   {
+    "body": "<p>A measured tone is finite in duration and rarely contains an exact integer number of periods. Directly treating its endpoints as adjacent in a periodic record creates an artificial jump, spreading energy into neighboring frequency bins. This is spectral leakage. Selecting a record with nearly integral cycles or applying a window reduces the artifact, but a window changes amplitude scaling and widens spectral peaks.</p><p>The frequency spacing of an analysis record of duration <i>T<sub>rec</sub></i> is approximately <i>1/T<sub>rec</sub></i>. A longer record separates close stable tones more clearly. A higher sampling rate increases the highest representable frequency but does not, by itself, improve the close-frequency spacing of a fixed-duration record. These are different design choices.</p><p>Before interpreting a spectrum, check that the microphone and converter did not clip. Clipping is nonlinear and generates harmonics that were not present in the incoming acoustic field. Also compare a background recording, repeat the measurement, and preserve physical calibration if absolute sound level matters. Fourier analysis can be exact for the numbers supplied yet still answer the wrong physical question if the measurement chain is ignored.</p>",
+    "heading": "Workshop 8 - From measured samples to a trustworthy spectrum",
+    "major": true
+   },
+   {
+    "body": "<p>Two components differ by <i>2 Hz</i>. A <i>0.10 s</i> record has nominal bin spacing <i>10 Hz</i>, so increasing only the sampling rate does not make the record long enough to separate them cleanly. A record lasting at least roughly <i>0.50 s</i> gives <i>2 Hz</i> spacing, and a longer observation is usually preferable when stability permits.</p>",
+    "heading": "Worked Example 38 - Resolution versus sampling rate",
+    "kind": "example"
+   },
+   {
+    "body": "<p>If an existing periodic waveform is nonsinusoidal, Fourier analysis decomposes it into harmonics. No physical device must be creating those components at the moment of analysis; the harmonic description and time waveform are two representations of the same signal. By contrast, when a pure sinusoid passes through a nonlinear element, the output waveform changes and new spectral frequencies can be physically generated.</p><p>For a memoryless weak nonlinearity</p><span class=\"fl-display\">y=\\alpha  x+\\beta  x^2+\\gamma  x^3</span><p>a single cosine input produces DC and a second harmonic through <i>x<sup>2</sup></i>, while <i>x<sup>3</sup></i> modifies the fundamental and produces a third harmonic. With two input tones, cross products create sum and difference frequencies. A linear system may change each harmonic's amplitude and phase, but it cannot mix frequencies into new sums and differences.</p><p>This distinction supports an experimental test. Reduce the input amplitude. Components caused by a quadratic term scale approximately as input amplitude squared, while the desired linear output scales once with amplitude. Their relative level therefore falls as the input is reduced. Harmonics already present in the source may behave differently.</p>",
+    "heading": "Workshop 9 - Distinguishing decomposition from generation",
+    "major": true
+   },
+   {
+    "body": "<p>An input sinusoid's amplitude is halved. In the weak model, the fundamental produced by <i>α x</i> halves, but the second harmonic produced by <i>β x<sup>2</sup></i> becomes one quarter as large. Relative to the fundamental, the second harmonic becomes one half as large. This amplitude-scaling evidence helps identify nonlinear generation.</p>",
+    "heading": "Worked Example 39 - Scaling test for distortion",
+    "kind": "example"
+   },
+   {
+    "body": "<p>Consider an unfamiliar periodic waveform. First determine the shortest period rather than accepting a visually convenient longer interval. State <i>ω<sub>0</sub>=2π/T</i> and the constant-term convention. Choose an origin that exposes symmetry. Compute the mean from signed area before any harmonic integral; it provides an independent check on <i>a<sub>0</sub></i>.</p><p>Second, write the relevant coefficient integrals and split them only where the formula for <i>f</i> changes. Apply symmetry to eliminate entire coefficient families. Keep phase signs: a negative cosine coefficient is not merely a positive magnitude. Estimate high-index decay from waveform smoothness and verify that the answer has the expected units.</p><p>Third, reconstruct at several diagnostic times. Use a continuity point, a symmetry point, and a jump if one exists. Remember the midpoint convergence rule. Then compare direct mean square with the Parseval sum. For a finite set of measured coefficients, compute the captured fraction and treat the rest as unresolved energy rather than assuming it is zero.</p><p>Finally, interpret the physics. Identify which feature represents pitch, which represents overall strength, and which describes quality. If notes are combined, search for common harmonics and nearby beat frequencies without claiming that either calculation completely determines musical judgment. If unexpected frequencies appear, ask whether they were already present, introduced by windowing or aliasing, or generated by nonlinearity.</p>",
+    "heading": "Workshop 10 - A complete solution protocol",
+    "major": true
+   },
+   {
+    "body": "<p>Suppose</p><span class=\"fl-display\">f(t)=1+3\\cos \\omega_0  t-4\\sin \\omega_0  t+2\\cos 2\\omega_0  t</span><p>The mean is <i>1</i>. Fundamental amplitude is <i>√(3<sup>2</sup>+(-4)<sup>2</sup>)=5</i>; its phase in the convention <i>Acos(nω<sub>0</sub>t-φ)</i> satisfies <i>φ=atan2(-4,3)</i>. The second-harmonic amplitude is <i>2</i>. Parseval predicts</p><span class=\"fl-display\">\\langle f^2\\rangle=1^2+\\frac12(3^2+(-4)^2+2^2)=15.5</span><p>A time shift could rotate each sine-cosine pair and change the waveform's location, but it would preserve the amplitudes <i>5</i> and <i>2</i> and the mean square <i>15.5</i>. Any numerical reconstruction that violates one of those invariants contains an error.</p>",
+    "heading": "Worked Example 40 - End-to-end audit",
+    "kind": "example"
+   }
+  ]
+ },
+ {
+  "id": "review",
+  "title": "Review and reference",
+  "page": 39,
+  "groups": [
+   {
+    "body": "<p><b>Misconception 1: Every non-sinusoidal sound is noise.</b> A repeating non-sinusoidal waveform is a tone with harmonics.</p><p><b>Misconception 2: Pitch equals the strongest spectral line in every perception.</b> Fundamental repetition strongly guides pitch, but missing-fundamental and contextual effects add nuance.</p><p><b>Misconception 3: Fourier series creates energy.</b> It is a change of representation; Parseval shows the same mean-square strength redistributed among components.</p><p><b>Misconception 4:</b> <i>a<sub>0</sub></i> <b>always means half the average.</b> In this chapter's convention, <i>a<sub>0</sub></i> is the average. Other conventions must be translated.</p><p><b>Misconception 5: Harmonic phase never matters.</b> It does not enter Parseval's total, but it affects exact waveform and many measurements.</p><p><b>Misconception 6: A time shift changes harmonic amplitudes.</b> It rotates sine and cosine coefficients while preserving <i>A<sub>n</sub></i>.</p><p><b>Misconception 7: All periodic functions have only cosine terms.</b> That is true only for an even choice of time origin.</p><p><b>Misconception 8: A square wave contains all integer harmonics equally.</b> The ideal odd square wave contains odd harmonics with amplitudes decreasing as <i>1/n</i>.</p><p><b>Misconception 9: Adding more Fourier terms removes Gibbs overshoot height completely.</b> It narrows the ringing region, while limiting relative overshoot remains.</p><p><b>Misconception 10: The value assigned at one jump changes the coefficients.</b> A single point does not change an integral.</p><p><b>Misconception 11: Simple ratios prove why music is beautiful.</b> They describe harmonic coincidences and beating, not a complete aesthetic theory.</p><p><b>Misconception 12: Equal temperament uses exact</b> <i>3:2</i> <b>fifths.</b> Its fifth is <i>2<sup>7/12</sup></i>, close but not equal.</p><p><b>Misconception 13: A linear system driven by one sine creates harmonics.</b> New harmonics require nonlinearity or time variation.</p><p><b>Misconception 14: Parseval says each coefficient itself is energy.</b> Energy-like contributions are proportional to squared amplitudes with convention- and system-dependent factors.</p><p><b>Misconception 15: Every odd periodic function has half-wave antisymmetry.</b> Oddness and half-wave antisymmetry are independent; for example, <i>sin(2ω<sub>0</sub>t)</i> is odd but repeats rather than changes sign after <i>T/2</i>.</p><p><b>Misconception 16: Modulation and sidebands are unrelated descriptions.</b> A carrier multiplied by a modulation tone is both a time-varying-amplitude waveform and a pair of sum/difference sidebands.</p>",
+    "heading": "Misconceptions and repairs"
+   },
+   {
+    "body": "<ul><li>Ideal musical tones are periodic; noise is comparatively irregular.</li><li>Loudness, pitch, and timbre relate respectively to strength, repetition rate, and waveform/spectrum, with perceptual qualifications.</li><li>A plucked ideal string repeats after <i>2L/c</i>.</li><li>Any physical periodic waveform can be represented by a constant plus integer harmonics.</li><li>Cosine and sine pairs encode arbitrary amplitude and phase.</li><li>Symmetry predicts many zero coefficients before integration.</li><li>Harmonic amplitudes strongly influence instrumental timbre.</li><li>Coincident low-order harmonics help explain consonance of simple ratios but not all aesthetics.</li><li>Equal temperament uses a semitone ratio <i>2<sup>1/12</sup></i>.</li><li>Orthogonality isolates each Fourier coefficient.</li><li>Piecewise functions require splitting integrals at their breakpoints.</li><li>Complex coefficients provide a compact equivalent representation.</li><li>At a jump, the Fourier series converges to the midpoint of one-sided limits.</li><li>An odd unit square wave has only odd sine harmonics with amplitudes <i>4/(nπ)</i>.</li><li>Parseval equates time-domain mean square to the sum of harmonic squared contributions.</li><li>Applying Parseval to a quadratic periodic waveform yields <i>Σ<sub>n=1</sub><sup>∞</sup>n<sup>−4</sup>=π<sup>4</sup>/90</i>.</li><li>Harmonic phase affects waveform but not total mean square.</li><li>A quadratic nonlinearity produces rectification and a second harmonic from a pure sinusoid.</li><li>Two-tone nonlinear mixing is equivalently described as amplitude modulation or sum/difference sidebands.</li><li>Nonlinear frequency conversion appears in hearing and audio equipment, AM radio, and intense-light optics.</li></ul>",
+    "heading": "Chapter summary"
+   },
+   {
+    "body": "<p>Fundamental:</p><span class=\"fl-display\">f_0=\\frac1T,\\quad \\omega_0 =\\frac{2\\pi}T</span><p>Real Fourier series:</p><span class=\"fl-display\">f=a_0+\\sum_{n=1}^\\infty[a_n\\cos (n\\omega_0  t)+b_n\\sin (n\\omega_0  t)]</span><p>Coefficients:</p><span class=\"fl-display\">a_0=\\frac1T\\int_0^Tf(t)\\,dt</span><span class=\"fl-display\">a_n=\\frac2T\\int_0^Tf(t)\\cos (n\\omega_0  t)\\,dt,\\quad  b_n=\\frac2T\\int_0^Tf(t)\\sin (n\\omega_0  t)\\,dt</span><p>Amplitude and phase:</p><span class=\"fl-display\">A_n=\\sqrt{a_n^2+b_n^2},\\quad \\phi _n=\\operatorname{atan2}(b_n,a_n)</span><p>Two-sided complex coefficients:</p><span class=\"fl-display\">c_n=\\frac1T\\int_0^Tf(t)e^{-in\\omega_0  t}\\,dt</span><p>Odd unit square wave:</p><span class=\"fl-display\">f=\\frac4\\pi\\sum_{n=1,3,5,\\ldots}^\\infty\\frac{\\sin (n\\omega_0  t)}n</span><p>Parseval:</p><span class=\"fl-display\">\\frac1T\\int_0^Tf^2\\,dt=a_0^2+\\frac12\\sum_{n=1}^\\infty(a_n^2+b_n^2)</span><p>Fourth-power sum:</p><span class=\"fl-display\">\\sum_{n=1}^\\infty\\frac1{n^4}=\\frac{\\pi^4}{90}</span><p>Quadratic mixing:</p><span class=\"fl-display\">\\cos ^2\\theta =\\frac12(1+\\cos 2\\theta )</span><span class=\"fl-display\">2\\cos \\omega _1t\\cos \\omega _2t=\\cos [(\\omega _1+\\omega _2)t]+\\cos [(\\omega _1-\\omega _2)t]</span><p>Equal-tempered semitone:</p><span class=\"fl-display\">r=2^{1/12}</span>",
+    "heading": "Formula sheet"
+   },
+   {
+    "body": "<p><b>Amplitude spectrum:</b> Harmonic magnitudes <i>A<sub>n</sub></i> as a function of frequency.</p><p><b>Consonance:</b> Perceptual quality often associated with simple ratios and coincident harmonics, but dependent on context and hearing.</p><p><b>DC component:</b> Zero-frequency mean value <i>a<sub>0</sub></i>.</p><p><b>Equal temperament:</b> Tuning dividing an octave into twelve equal logarithmic frequency steps.</p><p><b>Fourier coefficient:</b> Projection measuring one harmonic's cosine, sine, or complex contribution.</p><p><b>Fourier series:</b> Representation of a periodic function as integer-frequency harmonics.</p><p><b>Formant:</b> Resonant frequency region of the vocal tract important to vowel quality.</p><p><b>Fundamental:</b> Reciprocal of the waveform's basic period.</p><p><b>Gibbs phenomenon:</b> Persistent overshoot pattern of truncated Fourier sums near jumps.</p><p><b>Harmonic:</b> Sinusoidal component at an integer multiple of the fundamental.</p><p><b>Just intonation:</b> Tuning based on selected small-integer frequency ratios.</p><p><b>Noise:</b> Irregular or stochastic sound without one short exact repeating period.</p><p><b>Orthogonality:</b> Zero period integral of distinct harmonic products.</p><p><b>Parseval's identity:</b> Equality between total mean square and summed coefficient contributions.</p><p><b>Phase spectrum:</b> Harmonic phases as a function of frequency.</p><p><b>Power spectrum:</b> Squared-magnitude distribution with normalization appropriate to the signal.</p><p><b>Rectification:</b> Production of a DC or nonzero-average output from an alternating input by a nonlinear response.</p><p><b>RMS:</b> Square root of mean square.</p><p><b>Sideband:</b> Spectral component displaced from a carrier by a modulation frequency.</p><p><b>Amplitude modulation:</b> Variation of a carrier's amplitude by a message signal; equivalently represented by carrier-adjacent sidebands.</p><p><b>Second-harmonic generation:</b> Nonlinear frequency conversion that produces a component at twice an input optical frequency.</p><p><b>Sympathetic resonance:</b> Excitation of an undriven resonator by a matching component from another source.</p><p><b>Timbre:</b> Perceptual quality distinguishing sounds of similar pitch and loudness.</p>",
+    "heading": "Glossary"
+   }
+  ]
+ }
+]);

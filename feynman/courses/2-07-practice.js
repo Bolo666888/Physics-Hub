@@ -1,0 +1,674 @@
+Feynman.add('2-07', 'practice', {
+ "questions": [
+  {
+   "id": "MCQ-01",
+   "page": 6,
+   "prompt": "<p>Inside a charge-free region, which equation must the electrostatic potential satisfy?</p>",
+   "choices": [
+    "∇ <i><sup>2</sup>φ=-φ/ε<sub>0</sub></i>",
+    "<i>∂φ/∂ t=0</i> only",
+    "∇ <i>φ=0</i>",
+    "∇ <i><sup>2</sup>φ=0</i>"
+   ]
+  },
+  {
+   "id": "MCQ-02",
+   "page": 6,
+   "prompt": "<p>Why is Laplace's equation alone insufficient to determine the field around conductors?</p>",
+   "choices": [
+    "A magnetic field must first be calculated.",
+    "The electric field is always zero outside a conductor.",
+    "Laplace's equation applies only to spherical conductors.",
+    "Boundary data are needed to select one harmonic solution."
+   ]
+  },
+  {
+   "id": "MCQ-03",
+   "page": 6,
+   "prompt": "<p>At an interior node of a uniform square relaxation mesh, the four neighbors are <i>8</i>, <i>4</i>, <i>0</i>, and <i>0</i> volts. What is the harmonic update?</p>",
+   "choices": [
+    "<i>2 V</i>",
+    "<i>4 V</i>",
+    "<i>12 V</i>",
+    "<i>3 V</i>"
+   ]
+  },
+  {
+   "id": "MCQ-04",
+   "page": 6,
+   "prompt": "<p>Which observation best validates a numerical electrostatic boundary solution?</p>",
+   "choices": [
+    "The largest field occurs at the center of every domain.",
+    "The residual shrinks under mesh refinement while boundary values remain satisfied.",
+    "The contour colors look smooth.",
+    "All computed potentials are positive."
+   ]
+  },
+  {
+   "id": "MCQ-05",
+   "page": 7,
+   "prompt": "<p>For <i>F(ζ)=U+iV</i> analytic, which pair is a Cauchy-Riemann relation?</p>",
+   "choices": [
+    "<i>U<sub>x</sub>=V<sub>y</sub></i> and <i>U<sub>y</sub>=-V<sub>x</sub></i>",
+    "<i>U<sub>x</sub>=-U<sub>y</sub></i> and <i>V<sub>x</sub>=-V<sub>y</sub></i>",
+    "<i>U=V</i> everywhere",
+    "<i>U<sub>x</sub>=V<sub>x</sub></i> and <i>U<sub>y</sub>=V<sub>y</sub></i>"
+   ]
+  },
+  {
+   "id": "MCQ-06",
+   "page": 7,
+   "prompt": "<p>For <i>F(ζ)=ζ<sup>2</sup></i>, what is its real part?</p>",
+   "choices": [
+    "<i>x-y</i>",
+    "<i>x<sup>2</sup>-y<sup>2</sup></i>",
+    "<i>2xy</i>",
+    "<i>x<sup>2</sup>+y<sup>2</sup></i>"
+   ]
+  },
+  {
+   "id": "MCQ-07",
+   "page": 7,
+   "prompt": "<p>If <i>U</i> and <i>V</i> are harmonic partners of an analytic function, their level curves normally meet at what angle?</p>",
+   "choices": [
+    "Zero degrees.",
+    "Forty-five degrees.",
+    "A right angle.",
+    "An angle determined only by units."
+   ]
+  },
+  {
+   "id": "MCQ-08",
+   "page": 7,
+   "prompt": "<p>For <i>φ=K(x<sup>2</sup>-y<sup>2</sup>)</i>, which field is correct?</p>",
+   "choices": [
+    "<b><i>E</i></b> <i>=-2Kx</i> <b><i>x</i></b> <i>̂+2Ky</i> <b><i>y</i></b> <i>̂</i>",
+    "<b><i>E</i></b> <i>=2Kx</i> <b><i>x</i></b> <i>̂-2Ky</i> <b><i>y</i></b> <i>̂</i>",
+    "<b><i>E</i></b> <i>=K(x<sup>2</sup>-y<sup>2</sup>)</i> <b><i>x</i></b> <i>̂</i>",
+    "<b><i>E</i></b> <i>=-2Kx</i> <b><i>x</i></b> <i>̂-2Ky</i> <b><i>y</i></b> <i>̂</i>"
+   ]
+  },
+  {
+   "id": "MCQ-09",
+   "page": 7,
+   "prompt": "<p>A static quadrupole potential in a charge-free plane can provide which local behavior for a fixed charge sign?</p>",
+   "choices": [
+    "Stable focusing along both transverse axes.",
+    "Focusing along one transverse axis and defocusing along the other.",
+    "A spatially uniform force only.",
+    "No force anywhere because the potential is harmonic."
+   ]
+  },
+  {
+   "id": "MCQ-10",
+   "page": 8,
+   "prompt": "<p>For a local complex potential proportional to <i>ζ<sup>1/2</sup></i>, how does ideal field magnitude scale with radius?</p>",
+   "choices": [
+    "<i>r<sup>−1/2</sup></i>",
+    "<i>r<sup>1/2</sup></i>",
+    "<i>r</i>",
+    "It is independent of radius."
+   ]
+  },
+  {
+   "id": "MCQ-11",
+   "page": 8,
+   "prompt": "<p>What is the principal limitation of complex-potential methods discussed here?</p>",
+   "choices": [
+    "They work only when the field is zero.",
+    "They violate superposition.",
+    "They cannot represent any conductor boundary.",
+    "They directly exploit analyticity only for effectively two-dimensional problems."
+   ]
+  },
+  {
+   "id": "MCQ-12",
+   "page": 8,
+   "prompt": "<p>A one-dimensional electron displacement <i>s(x)</i> is constant. What bulk density change occurs to first order?</p>",
+   "choices": [
+    "The density becomes zero.",
+    "No bulk density change.",
+    "The density change is proportional to <i>s</i> itself.",
+    "The electron density doubles."
+   ]
+  },
+  {
+   "id": "MCQ-13",
+   "page": 8,
+   "prompt": "<p>If <i>∂ s/∂ x&gt;0</i>, what happens to the electron number density in the linear model?</p>",
+   "choices": [
+    "It increases above <i>n<sub>0</sub></i>.",
+    "It becomes negative.",
+    "It remains exactly <i>n<sub>0</sub></i> for every gradient.",
+    "It decreases below <i>n<sub>0</sub></i>."
+   ]
+  },
+  {
+   "id": "MCQ-14",
+   "page": 8,
+   "prompt": "<p>Which expression is the ideal electron plasma angular frequency?</p>",
+   "choices": [
+    "<i>ω<sub>p</sub>=√(ε<sub>0</sub>m<sub>e</sub>/(n<sub>0</sub>e<sup>2</sup>))</i>",
+    "<i>ω<sub>p</sub>=√(n<sub>0</sub>e/(ε<sub>0</sub>))</i>",
+    "<i>ω<sub>p</sub>=n<sub>0</sub>e/(ε<sub>0</sub>m<sub>e</sub>)</i>",
+    "<i>ω<sub>p</sub>=√(n<sub>0</sub>e<sup>2</sup>/(ε<sub>0</sub>m<sub>e</sub>))</i>"
+   ]
+  },
+  {
+   "id": "MCQ-15",
+   "page": 9,
+   "prompt": "<p>Electron density is multiplied by <i>16</i> while other parameters remain fixed. How does <i>ω<sub>p</sub></i> change?</p>",
+   "choices": [
+    "It becomes four times as large.",
+    "It becomes one-fourth as large.",
+    "It does not change.",
+    "It becomes sixteen times as large."
+   ]
+  },
+  {
+   "id": "MCQ-16",
+   "page": 9,
+   "prompt": "<p>Which approximation is essential in deriving <i>n≈ n<sub>0</sub>(1-∂ s/∂ x)</i>?</p>",
+   "choices": [
+    "<i>|∂ s/∂ x|&lt;&lt;1</i>",
+    "<i>n<sub>0</sub>=0</i>",
+    "<i>∂ s/∂ x=1</i> exactly",
+    "<i>s=0</i> everywhere"
+   ]
+  },
+  {
+   "id": "MCQ-17",
+   "page": 9,
+   "prompt": "<p>In the cold-plasma oscillator model, why are positive ions treated as fixed?</p>",
+   "choices": [
+    "Their much larger mass makes their response slow on the electron timescale.",
+    "Electrons have greater mass.",
+    "Positive ions have no electric charge.",
+    "Gauss's law forbids ion motion."
+   ]
+  },
+  {
+   "id": "MCQ-18",
+   "page": 9,
+   "prompt": "<p>Which statement best describes a plasmon in the chapter's context?</p>",
+   "choices": [
+    "It is a single stationary proton.",
+    "It is the Debye screening length.",
+    "It is a quantum of a collective electron-density oscillation.",
+    "It is a static equipotential curve."
+   ]
+  },
+  {
+   "id": "MCQ-19",
+   "page": 9,
+   "prompt": "<p>For positive electrostatic potential, which ion density is enhanced in a symmetric monovalent electrolyte?</p>",
+   "choices": [
+    "Both densities by the same factor.",
+    "The positive-ion density.",
+    "The negative-ion density.",
+    "Neither density can change at equilibrium."
+   ]
+  },
+  {
+   "id": "MCQ-20",
+   "page": 10,
+   "prompt": "<p>What dimensionless quantity must be small for linear Debye screening?</p>",
+   "choices": [
+    "<i>λ<sub>D</sub>/T</i>",
+    "<i>|eφ|/(k<sub>B</sub>T)</i>",
+    "<i>m<sub>e</sub>/(k<sub>B</sub>T)</i>",
+    "<i>n<sub>0</sub>e</i>"
+   ]
+  },
+  {
+   "id": "MCQ-21",
+   "page": 10,
+   "prompt": "<p>In the linear symmetric-electrolyte model, how does Debye length depend on ion density?</p>",
+   "choices": [
+    "<i>λ<sub>D</sub> ∝ n<sub>0</sub><sup>1/2</sup></i>",
+    "<i>λ<sub>D</sub> ∝ n<sub>0</sub><sup>−1/2</sup></i>",
+    "<i>λ<sub>D</sub> ∝ n<sub>0</sub></i>",
+    "It is independent of density."
+   ]
+  },
+  {
+   "id": "MCQ-22",
+   "page": 10,
+   "prompt": "<p>At fixed density, raising electrolyte temperature does what to the ideal Debye length?</p>",
+   "choices": [
+    "It becomes imaginary.",
+    "It decreases as <i>1/T</i>.",
+    "It increases as <i>√(T)</i>.",
+    "It remains fixed."
+   ]
+  },
+  {
+   "id": "MCQ-23",
+   "page": 10,
+   "prompt": "<p>For <i>φ=φ<sub>0</sub>e<sup>−x/λ</sup><sub>D</sub></i>, what fraction remains at <i>x=λ<sub>D</sub></i>?</p>",
+   "choices": [
+    "Exactly zero.",
+    "<i>e<sup>−1</sup></i>",
+    "<i>1/2</i>",
+    "<i>e</i>"
+   ]
+  },
+  {
+   "id": "MCQ-24",
+   "page": 10,
+   "prompt": "<p>Which relation connects planar surface charge and linearized surface potential?</p>",
+   "choices": [
+    "<i>φ<sub>0</sub>=σε<sub>0</sub>λ<sub>D</sub></i>",
+    "<i>φ<sub>0</sub>=σλ<sub>D</sub>/ε<sub>0</sub></i>",
+    "<i>φ<sub>0</sub>=ε<sub>0</sub>σ/λ<sub>D</sub></i>",
+    "<i>φ<sub>0</sub>=σ/(ε<sub>0</sub>λ<sub>D</sub>)</i>"
+   ]
+  },
+  {
+   "id": "MCQ-25",
+   "page": 11,
+   "prompt": "<p>Why can added salt promote colloid aggregation in the screening model?</p>",
+   "choices": [
+    "It shortens the range of electrostatic repulsion, allowing closer encounters.",
+    "It makes the solvent temperature zero.",
+    "It always removes every surface charge chemically.",
+    "It makes the Coulomb force infinite at all distances."
+   ]
+  },
+  {
+   "id": "MCQ-26",
+   "page": 11,
+   "prompt": "<p>Which solution of <i>d<sup>2</sup>φ/dx<sup>2</sup>=φ/λ<sub>D</sub><sup>2</sup></i> is retained for <i>x&gt;0</i> when the disturbance must vanish at infinity?</p>",
+   "choices": [
+    "<i>Acos(x/λ<sub>D</sub>)</i>",
+    "<i>Ae<sup>x/λ</sup><sub>D</sub></i>",
+    "<i>Ax<sup>2</sup></i>",
+    "<i>Ae<sup>−x/λ</sup><sub>D</sub></i>"
+   ]
+  },
+  {
+   "id": "MCQ-27",
+   "page": 11,
+   "prompt": "<p>A grid has spacing <i>a</i>. What is the first harmonic's vertical e-folding length?</p>",
+   "choices": [
+    "1/a",
+    "<i>2π a</i>",
+    "<i>a/(2π)</i>",
+    "<i>aπ/2</i>"
+   ]
+  },
+  {
+   "id": "MCQ-28",
+   "page": 11,
+   "prompt": "<p>Which grid component survives as a uniform far field?</p>",
+   "choices": [
+    "Every nonzero harmonic with equal amplitude.",
+    "No component can survive.",
+    "The zero spatial harmonic.",
+    "Only the highest harmonic."
+   ]
+  },
+  {
+   "id": "MCQ-29",
+   "page": 11,
+   "prompt": "<p>How does the <i>n=3</i> grid harmonic decay compared with <i>n=1</i>?</p>",
+   "choices": [
+    "Its exponent is three times as steep.",
+    "It grows with height.",
+    "It decays three times more slowly.",
+    "It has exactly the same decay."
+   ]
+  },
+  {
+   "id": "MCQ-30",
+   "page": 12,
+   "prompt": "<p>One first-harmonic grid amplitude is measured at two heights separated by <i>Δ z</i>. Which expression gives their magnitude ratio?</p>",
+   "choices": [
+    "<i>e<sup>2πΔ z/a</sup></i>",
+    "<i>e<sup>−2πΔ z/a</sup></i>",
+    "<i>2πΔ z/a</i>",
+    "<i>a/(2πΔ z)</i>"
+   ]
+  },
+  {
+   "id": "MCQ-31",
+   "page": 12,
+   "prompt": "<p>Which quantity is a temporal frequency rather than an inverse spatial scale?</p>",
+   "choices": [
+    "<i>1/λ<sub>D</sub></i>",
+    "<i>ω<sub>p</sub></i>",
+    "<i>2π/a</i>",
+    "<i>2π n/a</i>"
+   ]
+  },
+  {
+   "id": "MCQ-32",
+   "page": 12,
+   "prompt": "<p>Which equation has oscillatory solutions in its independent variable?</p>",
+   "choices": [
+    "∇ <i><sup>2</sup>φ=0</i> with <i>φ</i> constant",
+    "<i>d<sup>2</sup>s/dt<sup>2</sup>=-ω<sub>p</sub><sup>2</sup>s</i>",
+    "<i>d<sup>2</sup>φ/dx<sup>2</sup>=φ/λ<sub>D</sub><sup>2</sup></i>",
+    "<i>d<sup>2</sup>F<sub>n</sub>/dz<sup>2</sup>=(2π n/a)<sup>2</sup>F<sub>n</sub></i>"
+   ]
+  },
+  {
+   "id": "MCQ-33",
+   "page": 12,
+   "prompt": "<p>A plasma has <i>ω<sub>p</sub>=6.28×10<sup>8</sup> s<sup>−1</sup></i>. What is its ordinary frequency?</p>",
+   "choices": [
+    "<i>1.00×10<sup>8</sup> Hz</i>",
+    "<i>1.59×10<sup>−9</sup> Hz</i>",
+    "<i>3.94×10<sup>9</sup> Hz</i>",
+    "<i>6.28×10<sup>8</sup> Hz</i>"
+   ]
+  },
+  {
+   "id": "MCQ-34",
+   "page": 12,
+   "prompt": "<p>A Debye length is <i>5.0 nm</i>. At what distance does the linear potential fall to <i>e<sup>−3</sup></i> of its surface value?</p>",
+   "choices": [
+    "<i>15 nm</i>",
+    "<i>1.67 nm</i>",
+    "<i>25 nm</i>",
+    "<i>5.0 nm</i>"
+   ]
+  },
+  {
+   "id": "MCQ-35",
+   "page": 13,
+   "prompt": "<p>At fixed concentration the temperature becomes four times larger. What happens to <i>λ<sub>D</sub></i> in the ideal formula?</p>",
+   "choices": [
+    "It becomes one-fourth as large.",
+    "It halves.",
+    "It quadruples.",
+    "It doubles."
+   ]
+  },
+  {
+   "id": "MCQ-36",
+   "page": 13,
+   "prompt": "<p>A grid's spacing is halved while height and harmonic index are fixed. How does the periodic attenuation exponent change?</p>",
+   "choices": [
+    "It becomes zero.",
+    "It is unchanged.",
+    "It doubles in magnitude.",
+    "It halves."
+   ]
+  },
+  {
+   "id": "MCQ-37",
+   "page": 13,
+   "prompt": "<p>Which test distinguishes a harmonic potential from a merely smooth potential in two dimensions?</p>",
+   "choices": [
+    "<i>∂<sup>2</sup>φ/∂ x<sup>2</sup>+∂<sup>2</sup>φ/∂ y<sup>2</sup>=0</i>",
+    "<i>∂φ/∂ x=∂φ/∂ y=0</i>",
+    "<i>φ&gt;0</i> everywhere",
+    "<i>∂<sup>2</sup>φ/∂ x<sup>2</sup>=∂<sup>2</sup>φ/∂ y<sup>2</sup></i>"
+   ]
+  },
+  {
+   "id": "MCQ-38",
+   "page": 13,
+   "prompt": "<p>Why do equipotentials and electrostatic field lines meet orthogonally?</p>",
+   "choices": [
+    "Gauss's law requires every line to be circular.",
+    "The field is proportional to the negative gradient of potential.",
+    "Their potentials are both zero.",
+    "They carry equal charge."
+   ]
+  },
+  {
+   "id": "MCQ-39",
+   "page": 14,
+   "prompt": "<p>A candidate analytic function has a pole inside the claimed charge-free domain. What should be concluded?</p>",
+   "choices": [
+    "The electric field is automatically zero at the pole.",
+    "The pole can be ignored because all complex functions are harmonic.",
+    "The pole must be treated as a singular source or excluded point.",
+    "The entire potential must be constant."
+   ]
+  },
+  {
+   "id": "MCQ-40",
+   "page": 14,
+   "prompt": "<p>Why does a physical plate edge not produce a literally infinite measured field?</p>",
+   "choices": [
+    "Complex numbers cannot describe measurable quantities.",
+    "Laplace's equation prohibits large fields.",
+    "Finite curvature and material processes cut off the ideal mathematical singularity.",
+    "All conductors have zero exterior field."
+   ]
+  },
+  {
+   "id": "MCQ-41",
+   "page": 14,
+   "prompt": "<p>Which boundary condition is appropriate far from a localized screened planar disturbance?</p>",
+   "choices": [
+    "<i>dφ/dx→∞</i>",
+    "<i>φ→∞</i>",
+    "<i>φ=φ<sub>0</sub></i> for all <i>x</i>",
+    "<i>φ→0</i> as <i>x→∞</i>"
+   ]
+  },
+  {
+   "id": "MCQ-42",
+   "page": 14,
+   "prompt": "<p>In the symmetric electrolyte, why do constant terms cancel when Boltzmann factors are linearized?</p>",
+   "choices": [
+    "Equal bulk positive and negative densities are electrically neutral.",
+    "Poisson's equation removes constants automatically.",
+    "Both ions have zero charge.",
+    "Temperature is set to zero."
+   ]
+  },
+  {
+   "id": "MCQ-43",
+   "page": 14,
+   "prompt": "<p>What sign appears in the linear screening equation <i>d<sup>2</sup>φ/dx<sup>2</sup>= ?</i></p>",
+   "choices": [
+    "Zero for every electrolyte.",
+    "<i>+λ<sub>D</sub><sup>2</sup>φ</i>",
+    "<i>-φ/λ<sub>D</sub><sup>2</sup></i>",
+    "<i>+φ/λ<sub>D</sub><sup>2</sup></i>"
+   ]
+  },
+  {
+   "id": "MCQ-44",
+   "page": 15,
+   "prompt": "<p>A first grid harmonic drops to about <i>0.00187</i> after what height?</p>",
+   "choices": [
+    "Ten grid spacings are always required.",
+    "One e-folding length equal to <i>a</i>.",
+    "One grid spacing.",
+    "One half spacing gives exactly zero."
+   ]
+  },
+  {
+   "id": "MCQ-45",
+   "page": 15,
+   "prompt": "<p>What does the maximum principle imply for a harmonic potential with fixed boundary values?</p>",
+   "choices": [
+    "The field must have the same direction everywhere.",
+    "The potential must be zero everywhere.",
+    "An interior value cannot exceed every boundary maximum or fall below every boundary minimum.",
+    "Every interior point equals the boundary average."
+   ]
+  },
+  {
+   "id": "MCQ-46",
+   "page": 15,
+   "prompt": "<p>An electrolytic tank can model a two-dimensional electrostatic potential because</p>",
+   "choices": [
+    "water molecules are electrons.",
+    "gravity is identical to electric charge.",
+    "the relevant scalar fields obey the same Laplace equation with analogous boundaries.",
+    "all three-dimensional effects become exact."
+   ]
+  },
+  {
+   "id": "MCQ-47",
+   "page": 15,
+   "prompt": "<p>For <i>F(ζ)=lnζ</i>, which radial dependence appears in the real part?</p>",
+   "choices": [
+    "<i>r<sup>2</sup></i>",
+    "<i>ln r</i>",
+    "<i>1/r<sup>2</sup></i>",
+    "A constant independent of radius."
+   ]
+  },
+  {
+   "id": "MCQ-48",
+   "page": 15,
+   "prompt": "<p>A branch cut in a fractional-power complex potential is best understood as</p>",
+   "choices": [
+    "a region where all charges vanish automatically.",
+    "a requirement that the conductor be spherical.",
+    "proof that electric potential is physically random.",
+    "a choice needed to make the phase single valued on the selected domain."
+   ]
+  },
+  {
+   "id": "MCQ-49",
+   "page": 16,
+   "prompt": "<p>The plasma oscillator equation predicts amplitude-independent frequency only because</p>",
+   "choices": [
+    "temperature is always infinite.",
+    "electron charge is zero.",
+    "all displacements are infinitely large.",
+    "the restoring force has been linearized as proportional to displacement."
+   ]
+  },
+  {
+   "id": "MCQ-50",
+   "page": 16,
+   "prompt": "<p>Which change lowers the electron plasma frequency?</p>",
+   "choices": [
+    "Increasing the effective carrier mass while holding density fixed.",
+    "Replacing <i>m<sub>e</sub></i> by a smaller mass.",
+    "Increasing electron density.",
+    "Increasing the charge magnitude."
+   ]
+  },
+  {
+   "id": "FRQ-01",
+   "page": 16,
+   "title": "Boundary-value logic",
+   "prompt": "<p><b>(a) (3 points)</b> A charge-free region lies between conductors whose potentials are specified. Write the governing equation and identify the boundary data.</p><p><b>(b) (3 points)</b> Explain why a solution that satisfies both is unique under ordinary conditions.</p><p><b>(c) (3 points)</b> State how the electric field and induced surface charge would be recovered from the potential.</p><p><b>(d) (3 points)</b> Give two independent checks for a numerical solution.</p>"
+  },
+  {
+   "id": "FRQ-02",
+   "page": 16,
+   "title": "Finite-difference relaxation",
+   "prompt": "<p><b>(a) (3 points)</b> Derive the four-neighbor averaging rule from a centered finite-difference approximation to the two-dimensional Laplacian.</p><p><b>(b) (3 points)</b> Update a node whose neighbors are <i>12</i>, <i>8</i>, <i>4</i>, and <i>0</i> volts.</p><p><b>(c) (3 points)</b> Explain why repeated updates with fixed boundaries approach a harmonic solution.</p><p><b>(d) (3 points)</b> Design a convergence and mesh-refinement test.</p>"
+  },
+  {
+   "id": "FRQ-03",
+   "page": 17,
+   "title": "Cauchy-Riemann to Laplace",
+   "prompt": "<p><b>(a) (3 points)</b> Write <i>F(ζ)=U+iV</i> and state the Cauchy-Riemann relations.</p><p><b>(b) (3 points)</b> Differentiate them to prove <i>U</i> satisfies the two-dimensional Laplace equation.</p><p><b>(c) (3 points)</b> Repeat the argument for <i>V</i>.</p><p><b>(d) (3 points)</b> Show that the level curves of <i>U</i> and <i>V</i> are orthogonal where gradients are nonzero.</p>"
+  },
+  {
+   "id": "FRQ-04",
+   "page": 17,
+   "title": "Quadratic complex potential",
+   "prompt": "<p><b>(a) (3 points)</b> Expand <i>F(ζ)=Kζ<sup>2</sup></i> into real and imaginary parts.</p><p><b>(b) (3 points)</b> Take the real part as potential and calculate <b><i>E</i></b>.</p><p><b>(c) (3 points)</b> Describe both equipotential and field-line curve families.</p><p><b>(d) (3 points)</b> Explain the focusing and defocusing behavior of a quadrupole electrode set.</p>"
+  },
+  {
+   "id": "FRQ-05",
+   "page": 17,
+   "title": "Fractional power and a conductor edge",
+   "prompt": "<p><b>(a) (3 points)</b> Write <i>F=Cζ<sup>p</sup></i> in polar form and identify its real and imaginary parts.</p><p><b>(b) (3 points)</b> Derive the radial scaling of field magnitude.</p><p><b>(c) (3 points)</b> For <i>p=1/2</i>, state the scaling and explain the mathematical singularity.</p><p><b>(d) (3 points)</b> Name two physical effects that limit the divergence near a real edge.</p>"
+  },
+  {
+   "id": "FRQ-06",
+   "page": 17,
+   "title": "Logarithmic and reciprocal complex fields",
+   "prompt": "<p><b>(a) (3 points)</b> Write <i>lnζ</i> in polar form and interpret its two real curve families.</p><p><b>(b) (3 points)</b> Explain why it is associated with a line-source-like potential.</p><p><b>(c) (3 points)</b> Describe qualitatively what <i>1/ζ</i> represents in two dimensions.</p><p><b>(d) (3 points)</b> State the singularities and branch issues that must be included in the domain.</p>"
+  },
+  {
+   "id": "FRQ-07",
+   "page": 17,
+   "title": "Density from a displacement map",
+   "prompt": "<p><b>(a) (3 points)</b> Map an initial electron slice from width <i>dx</i> to its displaced width and conserve particle number.</p><p><b>(b) (3 points)</b> Linearize to obtain the perturbed number density.</p><p><b>(c) (3 points)</b> Subtract the fixed positive background to obtain charge density.</p><p><b>(d) (3 points)</b> Explain why a rigid translation creates no bulk charge and list two assumptions.</p>"
+  },
+  {
+   "id": "FRQ-08",
+   "page": 18,
+   "title": "Plasma-frequency derivation and scaling",
+   "prompt": "<p><b>(a) (3 points)</b> Use Gauss's law to relate the one-dimensional disturbance field to displacement.</p><p><b>(b) (3 points)</b> Apply Newton's second law and derive the oscillator equation.</p><p><b>(c) (3 points)</b> Calculate how frequency and period change if density becomes nine times larger.</p><p><b>(d) (3 points)</b> List three physical effects absent from the elementary model.</p>"
+  },
+  {
+   "id": "FRQ-09",
+   "page": 18,
+   "title": "Plasma cutoff and radio reasoning",
+   "prompt": "<p><b>(a) (3 points)</b> Define the local electron plasma frequency and its density dependence.</p><p><b>(b) (3 points)</b> Explain qualitatively why a wave below an ideal plasma cutoff can be reflected rather than propagate deeply.</p><p><b>(c) (3 points)</b> A stratified ionosphere has increasing density with height. Describe a turning-point interpretation.</p><p><b>(d) (3 points)</b> State limitations of a single sharp cutoff prediction.</p>"
+  },
+  {
+   "id": "FRQ-10",
+   "page": 18,
+   "title": "Collective excitation in a metal",
+   "prompt": "<p><b>(a) (3 points)</b> Explain why conduction electrons in a metal can be viewed as a dense plasma for this model.</p><p><b>(b) (3 points)</b> Relate the classical natural frequency to a quantum excitation energy.</p><p><b>(c) (3 points)</b> Predict how the loss energy changes if effective carrier density is quadrupled.</p><p><b>(d) (3 points)</b> Distinguish a plasmon energy-loss signal from a single isolated atomic transition.</p>"
+  },
+  {
+   "id": "FRQ-11",
+   "page": 18,
+   "title": "Poisson-Boltzmann construction",
+   "prompt": "<p><b>(a) (3 points)</b> Write equilibrium densities for positive and negative monovalent ions in potential <i>φ</i>.</p><p><b>(b) (3 points)</b> Form the net charge density and combine it with Poisson's equation.</p><p><b>(c) (3 points)</b> Linearize for small electrostatic energy compared with thermal energy.</p><p><b>(d) (3 points)</b> Interpret the sign of the induced charge for positive potential.</p>"
+  },
+  {
+   "id": "FRQ-12",
+   "page": 18,
+   "title": "Debye-length calculation and audit",
+   "prompt": "<p><b>(a) (3 points)</b> Derive the Debye length from the coefficient in the linear screening equation.</p><p><b>(b) (3 points)</b> Show how it scales with temperature and density.</p><p><b>(c) (3 points)</b> At fixed temperature, find the length ratio when density increases by <i>100</i>.</p><p><b>(d) (3 points)</b> Give two reasons the ideal numerical prediction may fail in a concentrated real electrolyte.</p>"
+  },
+  {
+   "id": "FRQ-13",
+   "page": 19,
+   "title": "Charged planar surface in an electrolyte",
+   "prompt": "<p><b>(a) (3 points)</b> Select the bounded solution of the linear screening equation in the half-space.</p><p><b>(b) (3 points)</b> Use the field-potential relation and surface boundary condition to find <i>φ<sub>0</sub></i> in terms of <i>σ</i>.</p><p><b>(c) (3 points)</b> Calculate the potential ratio at <i>x=2λ<sub>D</sub></i>.</p><p><b>(d) (3 points)</b> Check the small-potential approximation at room temperature in terms of <i>eφ<sub>0</sub>/(k<sub>B</sub>T)</i>.</p>"
+  },
+  {
+   "id": "FRQ-14",
+   "page": 19,
+   "title": "Colloid stability experiment",
+   "prompt": "<p><b>(a) (3 points)</b> Explain the electrostatic reason like-charged colloids can remain separated.</p><p><b>(b) (3 points)</b> Predict the effect of increasing monovalent salt concentration by a factor of <i>36</i> at fixed temperature.</p><p><b>(c) (3 points)</b> Design measurements that test whether aggregation correlates with screening length.</p><p><b>(d) (3 points)</b> Identify confounding physics beyond the Debye model.</p>"
+  },
+  {
+   "id": "FRQ-15",
+   "page": 19,
+   "title": "Grid-field separation of variables",
+   "prompt": "<p><b>(a) (3 points)</b> Write a separated trial potential for harmonic <i>n</i> above wires of spacing <i>a</i>.</p><p><b>(b) (3 points)</b> Substitute it into Laplace's equation and obtain the equation for the height factor.</p><p><b>(c) (3 points)</b> Choose the bounded branch and give the characteristic decay length.</p><p><b>(d) (3 points)</b> Explain the role of the zero harmonic.</p>"
+  },
+  {
+   "id": "FRQ-16",
+   "page": 19,
+   "title": "Numerical attenuation above a grid",
+   "prompt": "<p><b>(a) (3 points)</b> A grid spacing is <i>6.0 mm</i>. Find the first harmonic's e-folding height.</p><p><b>(b) (3 points)</b> Find the fraction of that harmonic remaining at <i>z=6.0 mm</i>.</p><p><b>(c) (3 points)</b> Find the corresponding fraction for <i>n=2</i>.</p><p><b>(d) (3 points)</b> Explain why the distant field looks uniform even if the near-grid field is strongly corrugated.</p>"
+  },
+  {
+   "id": "FRQ-17",
+   "page": 19,
+   "title": "Inferring a grid from measurements",
+   "prompt": "<p><b>(a) (3 points)</b> A first-harmonic amplitude falls from <i>20.0 V</i> to <i>5.00 V</i> over <i>Δ z=1.00 mm</i>. Write the ratio equation.</p><p><b>(b) (3 points)</b> Solve for the grid spacing <i>a</i>.</p><p><b>(c) (3 points)</b> Predict the amplitude after one additional <i>1.00 mm</i> step if the same mode dominates.</p><p><b>(d) (3 points)</b> Explain why the inference becomes unstable when measured far from the grid.</p>"
+  },
+  {
+   "id": "FRQ-18",
+   "page": 20,
+   "title": "Three characteristic equations",
+   "prompt": "<p><b>(a) (3 points)</b> Write the ideal equations governing plasma displacement in time, Debye potential in space, and one grid harmonic in height.</p><p><b>(b) (3 points)</b> Classify each solution as oscillatory or exponential and justify from the sign.</p><p><b>(c) (3 points)</b> Identify the physical parameters that set each characteristic scale.</p><p><b>(d) (3 points)</b> State the linearization or idealization behind each model.</p>"
+  },
+  {
+   "id": "FRQ-19",
+   "page": 20,
+   "title": "Model-failure diagnosis",
+   "prompt": "<p><b>(a) (3 points)</b> A measured plasma resonance is broad and shifted. Give two model additions that could explain it.</p><p><b>(b) (3 points)</b> A high-potential electrolyte profile is not a single exponential. Diagnose the failed approximation.</p><p><b>(c) (3 points)</b> A finite wire grid disagrees with a two-dimensional Fourier prediction near its ends. Diagnose the geometry.</p><p><b>(d) (3 points)</b> Give a general procedure for deciding whether to repair an equation, boundary condition, or constitutive law.</p>"
+  },
+  {
+   "id": "FRQ-20",
+   "page": 20,
+   "title": "Integrated electrostatic analyzer",
+   "prompt": "<p><b>(a) (3 points)</b> Propose electrodes that create a local quadrupole potential and write its leading field.</p><p><b>(b) (3 points)</b> Suppose the device is behind a periodic shielding grid. Estimate how grid corrugation changes with distance.</p><p><b>(c) (3 points)</b> If operated in a dilute plasma, identify the drive-frequency condition that avoids strong ideal plasma reflection.</p><p><b>(d) (3 points)</b> Develop a validation plan separating boundary, plasma, and grid effects.</p>"
+  }
+ ]
+});

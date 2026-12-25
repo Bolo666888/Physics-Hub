@@ -1,0 +1,602 @@
+Feynman.add('3-05', 'answers', {
+ "MCQ-01": {
+  "answer": "D",
+  "page": 3,
+  "why": "<p>The reversed middle magnet and final magnet undo the transverse motion, isolating spin behavior from irrelevant position and velocity differences.</p>",
+  "other": {
+   "A": "<p>The defining spin-one result is three discrete channels.</p>",
+   "B": "<p>The ideal exit is arranged to have common position and matched motion.</p>",
+   "C": "<p>The paths are alternative components of one atom's state, not three new atoms.</p>"
+  }
+ },
+ "MCQ-02": {
+  "answer": "D",
+  "page": 3,
+  "why": "<p>A spin-one component has magnetic quantum numbers <i>m=+1,0,-1</i>.</p>",
+  "other": {
+   "A": "<p>Two outcomes describe spin one-half.</p>",
+   "B": "<p>Quantized projection is discrete rather than continuous.</p>",
+   "C": "<p>The total system's spin representation fixes the projection spacing.</p>"
+  }
+ },
+ "MCQ-03": {
+  "answer": "A",
+  "page": 3,
+  "why": "<p>Every one of three possible input base states can reach each of three possible output base states.</p>",
+  "other": {
+   "B": "<p>A new input selects a different column.</p>",
+   "C": "<p>Complex amplitudes are not ordinary direction angles.</p>",
+   "D": "<p>The two-basis transformation itself has three times three entries.</p>"
+  }
+ },
+ "MCQ-04": {
+  "answer": "B",
+  "page": 4,
+  "why": "<p>The spin-one amplitudes have magnitudes <i>1/2,1/√(2),1/2</i>, which are squared once.</p>",
+  "other": {
+   "A": "<p>Equal outcome count does not imply equal probability.</p>",
+   "C": "<p>The zero channel is the most probable at this angle.</p>",
+   "D": "<p>Purity in the <i>S</i> basis does not imply purity in the rotated basis.</p>"
+  }
+ },
+ "MCQ-05": {
+  "answer": "A",
+  "page": 4,
+  "why": "<p>The signed transformation table has a negative center entry in the <i>+S</i> column under this declared convention.</p>",
+  "other": {
+   "B": "<p>That sign matters in later coherent sums.</p>",
+   "C": "<p>The squared expression is not an amplitude.</p>",
+   "D": "<p>The center-to-center entry is a different matrix element.</p>"
+  }
+ },
+ "MCQ-06": {
+  "answer": "B",
+  "page": 5,
+  "why": "<p>A pure selected middle channel resets the downstream preparation; earlier history controls throughput, not normalized later fractions.</p>",
+  "other": {
+   "A": "<p>The lecture's history-independence result rejects a permanent first label.</p>",
+   "C": "<p>Joint counts must be conditioned on middle transmission.</p>",
+   "D": "<p>The zero label does not imply random future outcomes.</p>"
+  }
+ },
+ "MCQ-07": {
+  "answer": "D",
+  "page": 5,
+  "why": "<p>Amplitudes multiply along successive selected stages and are read from the initial ket toward the final bra.</p>",
+  "other": {
+   "A": "<p>Alternative routes add; successive stages multiply.</p>",
+   "B": "<p>Squaring belongs after forming the total amplitude.</p>",
+   "C": "<p>Reversed amplitudes require complex conjugation.</p>"
+  }
+ },
+ "MCQ-08": {
+  "answer": "C",
+  "page": 5,
+  "why": "<p>An ideal eigenstate is perfectly repeatable in the same analyzer basis and orthogonal to the other base channels.</p>",
+  "other": {
+   "A": "<p>Rotated probabilities need not be equal.</p>",
+   "B": "<p>Real beams need not have zero spatial width.</p>",
+   "D": "<p>Two coherent channels generally form a different state.</p>"
+  }
+ },
+ "MCQ-09": {
+  "answer": "A",
+  "page": 6,
+  "why": "<p>Completeness reconstructs the identity only for coherent, balanced recombination into the same final mode.</p>",
+  "other": {
+   "B": "<p>Orthogonal records remove cross terms.</p>",
+   "C": "<p>Equal intensities do not fix phases.</p>",
+   "D": "<p>Physical blocking changes the map whether observed or not.</p>"
+  }
+ },
+ "MCQ-10": {
+  "answer": "D",
+  "page": 6,
+  "why": "<p>Quantum alternatives leading to the same event add as signed complex amplitudes before the final absolute square.</p>",
+  "other": {
+   "A": "<p>The effect needs no new path force.</p>",
+   "B": "<p>Detector efficiency is not divided by path count.</p>",
+   "C": "<p>Only the sum over all final outputs is constrained.</p>"
+  }
+ },
+ "MCQ-11": {
+  "answer": "C",
+  "page": 7,
+  "why": "<p>The two nonzero outer-channel products have equal magnitudes and opposite signs, while the middle product is zero.</p>",
+  "other": {
+   "A": "<p>One path does not represent the complete sum.</p>",
+   "B": "<p>Probabilities cannot be substituted for signed products.</p>",
+   "D": "<p>Identity restores the input, so an orthogonal final state has zero amplitude.</p>"
+  }
+ },
+ "MCQ-12": {
+  "answer": "B",
+  "page": 7,
+  "why": "<p>Each complete channel contributes a product amplitude, and all channels are summed coherently.</p>",
+  "other": {
+   "A": "<p>That expression is an incoherent probability sum.</p>",
+   "C": "<p>One arbitrary state is not a complete resolution.</p>",
+   "D": "<p>The final-state bra has the opposite overlap orientation.</p>"
+  }
+ },
+ "MCQ-13": {
+  "answer": "A",
+  "page": 8,
+  "why": "<p>An ideal repeated filter perfectly distinguishes its mutually orthogonal base states.</p>",
+  "other": {
+   "B": "<p>Equal overlaps would not define an orthonormal basis.</p>",
+   "C": "<p>The overlap is an amplitude, but its stated values already fix probabilities.</p>",
+   "D": "<p>Every distinct pair is orthogonal.</p>"
+  }
+ },
+ "MCQ-14": {
+  "answer": "C",
+  "page": 8,
+  "why": "<p>A direct basis measurement projects onto <i>0S</i>, whose amplitude is <i>c<sub>0</sub></i>.</p>",
+  "other": {
+   "A": "<p>Probabilities must be real and nonnegative.</p>",
+   "B": "<p>That is one minus the requested probability.</p>",
+   "D": "<p>Resolved output channels are different events.</p>"
+  }
+ },
+ "MCQ-15": {
+  "answer": "A",
+  "page": 8,
+  "why": "<p>The relative sign is invisible in direct populations but changes interference; their inner product is <i>1/3</i>, not one or zero.</p>",
+  "other": {
+   "B": "<p>Relative phases are part of a pure state.</p>",
+   "C": "<p>Equal populations do not imply a mixture.</p>",
+   "D": "<p>The calculated overlap is not zero.</p>"
+  }
+ },
+ "MCQ-16": {
+  "answer": "D",
+  "page": 9,
+  "why": "<p>A three-state apparatus is specified by one complex transition amplitude for each input-output pair.</p>",
+  "other": {
+   "A": "<p>The matrix concerns one system's alternatives.</p>",
+   "B": "<p>A general apparatus matrix need not be diagonal or Hermitian.</p>",
+   "C": "<p>Geometry alone does not determine all transition amplitudes.</p>"
+  }
+ },
+ "MCQ-17": {
+  "answer": "B",
+  "page": 9,
+  "why": "<p>The input column is acted on by <i>A</i> first, then by <i>B</i>, so the composite is <i>BA</i>.</p>",
+  "other": {
+   "A": "<p>Matrix action is read from right to left.</p>",
+   "C": "<p>Successive transformations multiply.</p>",
+   "D": "<p>Early absolute squaring destroys phase information.</p>"
+  }
+ },
+ "MCQ-18": {
+  "answer": "C",
+  "page": 10,
+  "why": "<p>Insert the <i>S</i>-basis completeness relation into ⟨ <i>jT|ψ</i>⟩.</p>",
+  "other": {
+   "A": "<p>A coherent component transformation uses amplitudes.</p>",
+   "B": "<p>Coordinates generally change with basis.</p>",
+   "D": "<p>Transposition changes the declared overlap mapping.</p>"
+  }
+ },
+ "MCQ-19": {
+  "answer": "B",
+  "page": 10,
+  "why": "<p>The signed <i>y</i>-rotation matrix has first row <i>(a,b,q)</i>, with <i>a=q=1/2</i> and <i>b=1/√(2)</i>.</p>",
+  "other": {
+   "A": "<p>The negative sign belongs to a different row entry.</p>",
+   "C": "<p>Those entries do not match the spin-one rotation table.</p>",
+   "D": "<p>A matrix transformation uses amplitudes.</p>"
+  }
+ },
+ "MCQ-20": {
+  "answer": "C",
+  "page": 10,
+  "why": "<p>The specified <i>z</i>-rotation transformation is diagonal with opposite phases on the outer components.</p>",
+  "other": {
+   "A": "<p>A <i>z</i>-rotation is not the stated cyclic permutation.</p>",
+   "B": "<p>The outer phases are opposite, not common.</p>",
+   "D": "<p>The transformation is phase-only in this basis.</p>"
+  }
+ },
+ "MCQ-21": {
+  "answer": "A",
+  "page": 11,
+  "why": "<p>These signed complex combinations obey the ordinary Cartesian coordinate transformation under the stated spin-one rotations.</p>",
+  "other": {
+   "B": "<p>Magnetic-basis components are not already Cartesian components.</p>",
+   "C": "<p>Probabilities do not transform as a complex vector state.</p>",
+   "D": "<p>Averaging destroys the three independent coordinates.</p>"
+  }
+ },
+ "MCQ-22": {
+  "answer": "C",
+  "page": 11,
+  "why": "<p>The spin-one three-vector and three-by-three matrix generalize directly to <i>n</i> and <i>n</i> by <i>n</i>.</p>",
+  "other": {
+   "A": "<p>A state is a vector, while a general map has two indices.</p>",
+   "B": "<p>Three and nine are special to this chapter's dimension.</p>",
+   "D": "<p>A general apparatus needs more than one amplitude.</p>"
+  }
+ },
+ "MCQ-23": {
+  "answer": "B",
+  "page": 12,
+  "why": "<p>Classical ignorance about the pure input requires a weighted average of conditional probabilities.</p>",
+  "other": {
+   "A": "<p>That formula describes a phase-locked pure superposition.</p>",
+   "C": "<p>Probability uses squared magnitudes of each conditional amplitude.</p>",
+   "D": "<p>Equal weights must sum to one.</p>"
+  }
+ },
+ "MCQ-24": {
+  "answer": "D",
+  "page": 12,
+  "why": "<p>The mixture averages three probabilities: <i>(1)/(3)(1/3+1/3+1/3)=1/3</i>.</p>",
+  "other": {
+   "A": "<p>The coherent amplitudes partially cancel to give that smaller value.</p>",
+   "B": "<p>The classical weights contribute another factor one third.</p>",
+   "C": "<p>Signs do not cancel across incoherent alternatives.</p>"
+  }
+ },
+ "MCQ-25": {
+  "answer": "D",
+  "page": 12,
+  "why": "<p>One-channel postselection retains only the selected component and prepares that base state.</p>",
+  "other": {
+   "A": "<p>The selection changes a general input.</p>",
+   "B": "<p>Blocked paths are not retained in the output mixture.</p>",
+   "C": "<p>A mask changes magnitudes and is not a closed unitary.</p>"
+  }
+ },
+ "MCQ-26": {
+  "answer": "C",
+  "page": 13,
+  "why": "<p>Selection prepares the <i>+S</i> base state, whose overlap with the same state is one.</p>",
+  "other": {
+   "A": "<p>A repeated same-axis filter is deterministic after pure selection.</p>",
+   "B": "<p>Recombination does not undo a mask's state preparation.</p>",
+   "D": "<p>Field cancellation is not the abstract action of two complete filters.</p>"
+  }
+ },
+ "MCQ-27": {
+  "answer": "A",
+  "page": 13,
+  "why": "<p>The zero path is one of the three resolved spin-one outcomes and can itself be selected as a pure state.</p>",
+  "other": {
+   "B": "<p>The apparatus assigns it a definite quantum outcome.</p>",
+   "C": "<p>A mixture and a pure zero state behave differently in later analyzers.</p>",
+   "D": "<p>Collimation improves paths but does not remove the zero eigenvalue.</p>"
+  }
+ },
+ "MCQ-28": {
+  "answer": "B",
+  "page": 14,
+  "why": "<p>The three absolute squares are exhaustive channel probabilities for that prepared input.</p>",
+  "other": {
+   "A": "<p>Amplitudes can cancel and need not sum to one.</p>",
+   "C": "<p>Probability uses squared magnitude, not magnitude.</p>",
+   "D": "<p>Only a matching eigenstate gives one certain channel.</p>"
+  }
+ },
+ "MCQ-29": {
+  "answer": "C",
+  "page": 14,
+  "why": "<p>The result is <i>cos<sup>4</sup>(30<sup>°</sup>)=(√(3)/2)<sup>4</sup>=9/16</i>.</p>",
+  "other": {
+   "A": "<p>Spin one uses a fourth power for this probability.</p>",
+   "B": "<p>The center uses <i>sin<sup>2</sup>α/2</i>.</p>",
+   "D": "<p>The far outer path uses the sine half-angle.</p>"
+  }
+ },
+ "MCQ-30": {
+  "answer": "B",
+  "page": 14,
+  "why": "<p>Squaring one component removes its sign, while coherent recombination compares it with other components.</p>",
+  "other": {
+   "A": "<p>A single relative sign is not generally one common global phase.</p>",
+   "C": "<p>Born probabilities use squared magnitude.</p>",
+   "D": "<p>The representation dimension is unchanged.</p>"
+  }
+ },
+ "MCQ-31": {
+  "answer": "D",
+  "page": 15,
+  "why": "<p>Multiply each probability of reaching <i>0T</i> by the common conditional factor <i>1/4</i>.</p>",
+  "other": {
+   "A": "<p>Those are conditional rather than joint values.</p>",
+   "B": "<p>The final filter removes an additional fraction.</p>",
+   "C": "<p>Joint probabilities cannot exceed one here.</p>"
+  }
+ },
+ "MCQ-32": {
+  "answer": "D",
+  "page": 15,
+  "why": "<p>Both joint probabilities contain the same chance of reaching the selected middle state.</p>",
+  "other": {
+   "A": "<p>Middle throughput is not universally one third.</p>",
+   "B": "<p>Final overlaps can differ; their ratio remains.</p>",
+   "C": "<p>Earlier apparatus affects absolute counts, just not this conditioned ratio.</p>"
+  }
+ },
+ "MCQ-33": {
+  "answer": "B",
+  "page": 16,
+  "why": "<p>Poor spatial resolution correlates the accepted motion with more than one ideal channel.</p>",
+  "other": {
+   "A": "<p>A larger Hilbert-space state still exists.</p>",
+   "C": "<p>Overlap does not force equal coherent amplitudes.</p>",
+   "D": "<p>Imperfect resolution lowers rather than raises ideal purity.</p>"
+  }
+ },
+ "MCQ-34": {
+  "answer": "D",
+  "page": 16,
+  "why": "<p>A relative path phase changes the coherent recombined state without requiring loss.</p>",
+  "other": {
+   "A": "<p>Identity requires matched phases as well as transmission.</p>",
+   "B": "<p>A phase alone does not alter separated-path magnitudes.</p>",
+   "C": "<p>A stable phase creates a new pure superposition, not automatic decoherence.</p>"
+  }
+ },
+ "MCQ-35": {
+  "answer": "C",
+  "page": 17,
+  "why": "<p>Distinguishable complete alternatives contribute incoherently to the unsorted result.</p>",
+  "other": {
+   "A": "<p>Record overlap controls the cross terms.</p>",
+   "B": "<p>No maximum-amplitude rule exists.</p>",
+   "D": "<p>Unread physical records still affect interference.</p>"
+  }
+ },
+ "MCQ-36": {
+  "answer": "C",
+  "page": 17,
+  "why": "<p>Completeness gives ⟨ <i>+S|+S</i>⟩<i>=1</i> when the wide-open device implements identity.</p>",
+  "other": {
+   "A": "<p>Cancellation depends on the chosen final state.</p>",
+   "B": "<p>Equal path count does not imply probability averaging.</p>",
+   "D": "<p>Unitarity forbids an amplitude magnitude exceeding one here.</p>"
+  }
+ },
+ "MCQ-37": {
+  "answer": "A",
+  "page": 17,
+  "why": "<p>Completeness requires every base state; a missing channel removes a genuine alternative.</p>",
+  "other": {
+   "B": "<p>No automatic rescaling follows.</p>",
+   "C": "<p>The missing contribution need not be a common phase.</p>",
+   "D": "<p>Omission removes rather than doubles a route.</p>"
+  }
+ },
+ "MCQ-38": {
+  "answer": "C",
+  "page": 18,
+  "why": "<p>Reversing bra and ket complex-conjugates the inner product and preserves its magnitude.</p>",
+  "other": {
+   "A": "<p>Complex overlaps need not be real.</p>",
+   "B": "<p>Antisymmetry is not a universal state-overlap rule.</p>",
+   "D": "<p>An amplitude is not its squared magnitude.</p>"
+  }
+ },
+ "MCQ-39": {
+  "answer": "A",
+  "page": 18,
+  "why": "<p>Every outcome amplitude receives the same phase, which cancels in squared magnitude.</p>",
+  "other": {
+   "B": "<p>A phase in state space is not automatically a spatial rotation.</p>",
+   "C": "<p>Coherence is retained.</p>",
+   "D": "<p>Probabilities cannot become complex.</p>"
+  }
+ },
+ "MCQ-40": {
+  "answer": "A",
+  "page": 19,
+  "why": "<p>The amplitude is <i>(1+1-1)/3=1/3</i>, whose square is <i>1/9</i>.</p>",
+  "other": {
+   "B": "<p>That is the corresponding incoherent-mixture result.</p>",
+   "C": "<p>Matching magnitudes does not guarantee matching phase.</p>",
+   "D": "<p>The cancellation is only partial.</p>"
+  }
+ },
+ "MCQ-41": {
+  "answer": "B",
+  "page": 19,
+  "why": "<p>Insert a complete basis before and after the apparatus and sum every indistinguishable chain.</p>",
+  "other": {
+   "A": "<p>That gives only input normalization.</p>",
+   "C": "<p>Matrix-entry probabilities do not compose coherently.</p>",
+   "D": "<p>The terms do not represent alternative chains with matched indices.</p>"
+  }
+ },
+ "MCQ-42": {
+  "answer": "C",
+  "page": 19,
+  "why": "<p>Noncommutativity encodes order-dependent apparatus action on the same input.</p>",
+  "other": {
+   "A": "<p>Determinants are not the relevant operational claim.</p>",
+   "B": "<p>Either order can be physical.</p>",
+   "D": "<p>Both can use one common coordinate basis.</p>"
+  }
+ },
+ "MCQ-43": {
+  "answer": "A",
+  "page": 20,
+  "why": "<p>Orthonormal completeness makes the inverse equal the conjugate transpose.</p>",
+  "other": {
+   "B": "<p>Most entries need not have unit magnitude.</p>",
+   "C": "<p>A rotated basis is generally nondiagonal.</p>",
+   "D": "<p>Unitarity preserves inner products.</p>"
+  }
+ },
+ "MCQ-44": {
+  "answer": "A",
+  "page": 20,
+  "why": "<p>Wrong signs often preserve individual magnitudes but destroy orthogonality.</p>",
+  "other": {
+   "B": "<p>No fixed sum of all entries is required.</p>",
+   "C": "<p>Individual entries are generally smaller than one.</p>",
+   "D": "<p>One probability column cannot test all phase relations.</p>"
+  }
+ },
+ "MCQ-45": {
+  "answer": "B",
+  "page": 21,
+  "why": "<p>A later nondiagonal transformation converts relative phase into population differences.</p>",
+  "other": {
+   "A": "<p>Other analyzers can reveal the evolution.</p>",
+   "C": "<p>No averaging is implied.</p>",
+   "D": "<p>Interference is precisely phase-sensitive.</p>"
+  }
+ },
+ "MCQ-46": {
+  "answer": "B",
+  "page": 21,
+  "why": "<p>The statement concerns the transformation law of amplitudes, not a permanent classical orientation.</p>",
+  "other": {
+   "A": "<p>Quantum spin is not an ordinary arrow.</p>",
+   "C": "<p>Generic qutrits need not realize spatial rotations.</p>",
+   "D": "<p>Probabilities are not position coordinates.</p>"
+  }
+ },
+ "MCQ-47": {
+  "answer": "A",
+  "page": 21,
+  "why": "<p>The chapter explicitly notes that the state count may be, and often is, infinite.</p>",
+  "other": {
+   "B": "<p>Hilbert-space dimension is not limited by spatial dimension.</p>",
+   "C": "<p>No equal-amplitude condition is required.</p>",
+   "D": "<p>Infinite quantum bases are standard.</p>"
+  }
+ },
+ "MCQ-48": {
+  "answer": "D",
+  "page": 22,
+  "why": "<p>The maximally mixed state is proportional to identity and is unchanged by a unitary basis transformation.</p>",
+  "other": {
+   "A": "<p>Pure states are generally basis dependent.</p>",
+   "B": "<p>A passive basis change does not randomize.</p>",
+   "C": "<p>Unitary matrices need not have equal entries.</p>"
+  }
+ },
+ "MCQ-49": {
+  "answer": "B",
+  "page": 22,
+  "why": "<p>Coherence preserves cross terms; the two sources can have identical direct populations.</p>",
+  "other": {
+   "A": "<p>Particle count does not define coherence.</p>",
+   "C": "<p>Both have one-third populations.</p>",
+   "D": "<p>A which-state record destroys rather than supplies unconditioned interference.</p>"
+  }
+ },
+ "MCQ-50": {
+  "answer": "D",
+  "page": 23,
+  "why": "<p>Orthogonal records distinguish the complete alternatives and remove their cross terms in the unsorted state.</p>",
+  "other": {
+   "A": "<p>Identity requires erased, balanced records.</p>",
+   "B": "<p>All three branches remain, not one fixed branch.</p>",
+   "C": "<p>A record changes coherence rather than adding only a common phase.</p>"
+  }
+ },
+ "FRQ-01": {
+  "page": 23,
+  "why": "<p><b>(a)</b> The first magnet separates the three spin-dependent trajectories. The longer reversed second magnet bends them back toward the axis, and the third completes recombination. Matching final place and motion prevents motional differences from being mistaken for spin-state differences.</p><p><b>(b)</b> The values are <i>+</i>ℏ<i>,0,-</i>ℏ. In row and column order <i>+,0,-</i>, the amplitude table is the identity: every diagonal overlap is one and every off-diagonal overlap is zero, compactly ⟨ <i>jS|iS</i>⟩<i>=δ<sub>ji</sub></i>.</p><p><b>(c)</b> The probabilities are <i>P(+S)=0</i>, <i>P(0S)=1</i>, and <i>P(-S)=0</i>. The first one-channel mask postselected and prepared <i>|0S</i>⟩; the second filter tests that preparation.</p><p><b>(d)</b> All three paths must be transmitted, recombined into the same motional mode, and experience matched phase and attenuation. Unequal magnetic or electric fields, diffraction, loss, velocity spread, nonadiabatic transitions, or imperfect mode overlap can spoil the identity.</p>",
+  "review": "<ul><li><b>Part (a), 3 points:</b> 1 point for separation; 1 for reversed rebending; 1 for recombination with matched motion.</li><li><b>Part (b), 3 points:</b> 1 point for the three values; 1 for diagonal ones; 1 for all six off-diagonal zeros.</li><li><b>Part (c), 3 points:</b> 1 point for the probability triple; 1 for identifying postselection; 1 for explaining repeatability as state preparation.</li><li><b>Part (d), 3 points:</b> 1 point for all channels open; 1 for phase and mode matching; 1 for two realistic imperfections.</li></ul><h4>Acceptable alternatives</h4><p>An equivalent trajectory diagram with forces and a clearly labelled mask earns full credit. An equivalent phase convention, basis, diagram, or normalized state earns full credit when it is declared and used consistently. A verbal derivation is acceptable only if every amplitude relation and observable implication is unambiguous.</p><h4>Common errors</h4><p>Do not call the zero path a failure to interact, and do not treat a wide-open but dephased recombiner as identity. Other common errors are adding probabilities for coherent alternatives, squaring before summing amplitudes, omitting a complex conjugate, treating a global phase as measurable, and reporting a probability outside the interval from zero to one.</p>"
+ },
+ "FRQ-02": {
+  "page": 24,
+  "why": "<p><b>(a)</b> Three prepared <i>S</i> states can reach three tested <i>T</i> states, giving <i>3×3=9</i> overlaps. For each <i>i</i>, <i>Σ<sub>j</sub>|T<sub>ji</sub>|<sup>2</sup>=1</i>; a complete unitary table also has orthonormal rows and columns.</p><p><b>(b)</b> One convenient derivation builds spin one from the symmetric product of two spin-one-half factors: <i>|+S</i>⟩<i>=|++</i>⟩. With the chapter's <i>y</i>-rotation convention, each factor transforms as <i>|+</i>⟩<i>→ c|+</i>⟩<i>-s|-</i>⟩, where <i>c=cos(α/2)</i> and <i>s=sin(α/2)</i>. Expanding the product gives <i>c<sup>2</sup>|+T</i>⟩<i>-√(2)cs|0T</i>⟩<i>+s<sup>2</sup>|-T</i>⟩, because the normalized symmetric middle state is <i>|0T</i>⟩<i>=(|+-</i>⟩<i>+|-+</i>⟩<i>)/√(2)</i>. Therefore the column is <i>(c<sup>2</sup>,-√(2)cs,s<sup>2</sup>)=((1+cosα)/2,-sinα/√(2),(1-cosα)/2)</i>.</p><p><b>(c)</b> At <i>α=π/3</i>, the amplitudes are <i>3/4,-√(3/8),1/4</i>. The probabilities are <i>9/16,3/8,1/16</i>, whose sum is <i>9/16+6/16+1/16=1</i>.</p><p><b>(d)</b> One analyzer squares each amplitude magnitude, erasing its sign or phase, and probes only the column belonging to the prepared input. Other inputs and coherent recombination experiments are required to determine the rest of the transformation.</p>",
+  "review": "<ul><li><b>Part (a), 3 points:</b> 1 point for nine input-output pairs; 1 for column normalization; 1 for noting unitarity of a complete lossless table.</li><li><b>Part (b), 3 points:</b> 1 point for a valid rotation or symmetric-product expansion; 1 for the normalized middle-state coefficient and its sign; 1 for converting the half-angle coefficients to the stated column.</li><li><b>Part (c), 3 points:</b> 1 point for amplitudes; 1 for probabilities; 1 for an explicit normalization check.</li><li><b>Part (d), 3 points:</b> 1 point for squared-magnitude information loss; 1 for one-column limitation; 1 for a suitable interference or additional-input test.</li></ul><h4>Acceptable alternatives</h4><p>A correct Wigner spin-one rotation convention with consistently different rephasing is acceptable. An equivalent phase convention, basis, diagram, or normalized state earns full credit when it is declared and used consistently. A verbal derivation is acceptable only if every amplitude relation and observable implication is unambiguous.</p><h4>Common errors</h4><p>Do not square amplitudes twice or discard the center sign before a later coherent sum. Other common errors are adding probabilities for coherent alternatives, squaring before summing amplitudes, omitting a complex conjugate, treating a global phase as measurable, and reporting a probability outside the interval from zero to one.</p>"
+ },
+ "FRQ-03": {
+  "page": 25,
+  "why": "<p><b>(a)</b> The rows are <i>(1/2,1/√(2),1/2)</i>, <i>(-1/√(2),0,1/√(2))</i>, and <i>(1/2,-1/√(2),1/2)</i>.</p><p><b>(b)</b> The row norms are <i>1/4+1/2+1/4=1</i>, <i>1/2+1/2=1</i>, and one again. The first-second inner product is <i>-1/(2√(2))+1/(2√(2))=0</i>. Other distinct pairs also vanish.</p><p><b>(c)</b> The <i>+S</i> input selects the first column <i>(1/2,-1/√(2),1/2)</i>. Squaring its magnitudes gives <i>(1/4,1/2,1/4)</i>.</p><p><b>(d)</b> Flipping the center entry's sign leaves its individual probability unchanged, so part (c) can still pass. It destroys some row or column orthogonality and changes coherent recombination, composition, and phase-sensitive output counts.</p>",
+  "review": "<ul><li><b>Part (a), 3 points:</b> 1 point for each completely correct row, including signs.</li><li><b>Part (b), 3 points:</b> 1 point for row norms; 1 for the explicit dot product; 1 for interpreting orthogonality as unitarity.</li><li><b>Part (c), 3 points:</b> 1 point for selecting the proper column; 1 for squaring once; 1 for the normalized triple.</li><li><b>Part (d), 3 points:</b> 1 point for a concrete sign error; 1 for why probabilities miss it; 1 for an interference consequence.</li></ul><h4>Acceptable alternatives</h4><p>The transpose convention is acceptable only if row and column meanings are declared and every later calculation is consistent. An equivalent phase convention, basis, diagram, or normalized state earns full credit when it is declared and used consistently. A verbal derivation is acceptable only if every amplitude relation and observable implication is unambiguous.</p><h4>Common errors</h4><p>Do not replace the matrix by its entrywise probability table before testing orthogonality. Other common errors are adding probabilities for coherent alternatives, squaring before summing amplitudes, omitting a complex conjugate, treating a global phase as measurable, and reporting a probability outside the interval from zero to one.</p>"
+ },
+ "FRQ-04": {
+  "page": 26,
+  "why": "<p><b>(a)</b> Input A leaves <i>1,800</i> atoms and input B leaves <i>4,200</i> atoms in the ideal expectation.</p><p><b>(b)</b> A gives <i>450,900,450</i>. B gives <i>1,050,2,100,1,050</i>. These differ in absolute scale by the different middle throughput.</p><p><b>(c)</b> Dividing by <i>1,800</i> or <i>4,200</i> gives the same normalized triple <i>1/4,1/2,1/4</i>. The selected <i>0T</i> state, not the earlier source, fixes downstream fractions.</p><p><b>(d)</b> Two coherent middle branches do not define one postselected base state. Their products to each final event must be added with a relative phase before squaring, so earlier amplitudes and phases can remain relevant.</p>",
+  "review": "<ul><li><b>Part (a), 3 points:</b> 1 point for each count; 1 for identifying these as expected transmissions.</li><li><b>Part (b), 3 points:</b> 1 point for the A triple; 1 for the B triple; 1 for preserving channel order.</li><li><b>Part (c), 3 points:</b> 1 point for each normalized triple; 1 for the correct history-independence interpretation.</li><li><b>Part (d), 3 points:</b> 1 point for two branches; 1 for amplitude addition; 1 for retained phase or preparation dependence.</li></ul><h4>Acceptable alternatives</h4><p>Equivalent probabilities rather than counts earn full credit if the <i>10,000</i>-atom scale is recovered. An equivalent phase convention, basis, diagram, or normalized state earns full credit when it is declared and used consistently. A verbal derivation is acceptable only if every amplitude relation and observable implication is unambiguous.</p><h4>Common errors</h4><p>Do not claim that absolute throughput is history independent; only the conditioned distribution is. Other common errors are adding probabilities for coherent alternatives, squaring before summing amplitudes, omitting a complex conjugate, treating a global phase as measurable, and reporting a probability outside the interval from zero to one.</p>"
+ },
+ "FRQ-05": {
+  "page": 27,
+  "why": "<p><b>(a)</b> The three joint probabilities are <i>0.20p,0.50p,0.30p</i>. Each follows from the squared product amplitude through the single selected history.</p><p><b>(b)</b> The ratio is <i>0.50p/(0.20p)=2.5</i> for nonzero <i>p</i>. The common factor <i>|</i>⟨<i>0T|sS</i>⟩<i>|<sup>2</sup>=p</i> cancels.</p><p><b>(c)</b> For <i>p=0.10</i>, the relevant joints are <i>0.02</i> and <i>0.05</i>; for <i>p=0.70</i>, they are <i>0.14</i> and <i>0.35</i>. Both ratios are <i>2.5</i>, while total throughput changes.</p><p><b>(d)</b> The middle filter must isolate one well-resolved base state and the conditioning must refer to atoms that actually passed it. Leakage, coherent multiple paths, or unaccounted internal records violate the simple reset model.</p>",
+  "review": "<ul><li><b>Part (a), 3 points:</b> 1 point for each joint probability.</li><li><b>Part (b), 3 points:</b> 1 point for the ratio setup; 1 for cancellation; 1 for the value <i>2.5</i>.</li><li><b>Part (c), 3 points:</b> 1 point for each pair of joints; 1 for comparing their ratios and absolute scales.</li><li><b>Part (d), 3 points:</b> 1 point for pure one-channel selection; 1 for correct conditioning; 1 for a named failure mode.</li></ul><h4>Acceptable alternatives</h4><p>A direct conditional-probability derivation is acceptable in place of bra-ket notation. An equivalent phase convention, basis, diagram, or normalized state earns full credit when it is declared and used consistently. A verbal derivation is acceptable only if every amplitude relation and observable implication is unambiguous.</p><h4>Common errors</h4><p>Do not cancel <i>p</i> when <i>p=0</i>, because no conditioned ensemble then exists. Other common errors are adding probabilities for coherent alternatives, squaring before summing amplitudes, omitting a complex conjugate, treating a global phase as measurable, and reporting a probability outside the interval from zero to one.</p>"
+ },
+ "FRQ-06": {
+  "page": 27,
+  "why": "<p><b>(a)</b> The repeated <i>S</i> probabilities are <i>0.95,0.05,0</i> in <i>+,0,-</i> order.</p><p><b>(b)</b> The five-percent wrong-channel count reveals failure of perfect repeatability. Direct basis counts depend only on component magnitudes and do not determine the relative phase <i>δ</i>.</p><p><b>(c)</b> The test amplitude is <i>(√(0.95)+√(0.05)e<sup>iδ</sup>)/√(2)</i>. The probability is <i>1/2+√(0.95·0.05)cosδ</i>.</p><p><b>(d)</b> The incoherent mixture gives <i>0.95(1/2)+0.05(1/2)=1/2</i>, independent of <i>δ</i>. Phase-dependent variation around one half diagnoses coherent leakage.</p>",
+  "review": "<ul><li><b>Part (a), 3 points:</b> 1 point for each probability.</li><li><b>Part (b), 3 points:</b> 1 point for repeatability; 1 for the leakage statistic; 1 for phase invisibility in the same basis.</li><li><b>Part (c), 3 points:</b> 1 point for the amplitude; 1 for expansion; 1 for the cosine result.</li><li><b>Part (d), 3 points:</b> 1 point for averaging probabilities; 1 for the value one half; 1 for the diagnostic comparison.</li></ul><h4>Acceptable alternatives</h4><p>A different normalized superposition test is acceptable if it yields a correct phase-sensitive contrast. An equivalent phase convention, basis, diagram, or normalized state earns full credit when it is declared and used consistently. A verbal derivation is acceptable only if every amplitude relation and observable implication is unambiguous.</p><h4>Common errors</h4><p>Do not average amplitudes when modeling the incoherent mixture. Other common errors are adding probabilities for coherent alternatives, squaring before summing amplitudes, omitting a complex conjugate, treating a global phase as measurable, and reporting a probability outside the interval from zero to one.</p>"
+ },
+ "FRQ-07": {
+  "page": 28,
+  "why": "<p><b>(a)</b> The <i>+T,0T,-T</i> probabilities are <i>1/4,1/2,1/4</i>. The signed amplitudes are <i>1/2,-1/√(2),1/2</i>.</p><p><b>(b)</b> The balanced splitter and inverse implement identity, so the final distribution is <i>1,0,0</i> in <i>+S,0S,-S</i> order.</p><p><b>(c)</b> For <i>+S</i>, the incoherent sum is <i>1/4·1/4+1/2·1/2+1/4·1/4=3/8</i>. For <i>0S</i>, it is <i>1/4·1/2+1/2·0+1/4·1/2=1/4</i>. Symmetry gives <i>3/8</i> for <i>-S</i>.</p><p><b>(d)</b> The record states are part of the complete alternatives. Their zero mutual overlaps remove cross terms upon ignoring the record subsystem; a conscious observation is unnecessary.</p>",
+  "review": "<ul><li><b>Part (a), 3 points:</b> 1 point for the probability triple; 1 for the signed amplitudes; 1 for distinguishing the two.</li><li><b>Part (b), 3 points:</b> 1 point for completeness; 1 for identity; 1 for the final distribution.</li><li><b>Part (c), 3 points:</b> 1 point for the <i>+S</i> calculation; 1 for <i>0S</i>; 1 for the normalized full triple.</li><li><b>Part (d), 3 points:</b> 1 point for complete record states; 1 for orthogonality; 1 for tracing or ignoring without consciousness.</li></ul><h4>Acceptable alternatives</h4><p>A density-matrix dephasing calculation earns full credit. An equivalent phase convention, basis, diagram, or normalized state earns full credit when it is declared and used consistently. A verbal derivation is acceptable only if every amplitude relation and observable implication is unambiguous.</p><h4>Common errors</h4><p>Do not treat an unread physical record as if it had never interacted with the paths. Other common errors are adding probabilities for coherent alternatives, squaring before summing amplitudes, omitting a complex conjugate, treating a global phase as measurable, and reporting a probability outside the interval from zero to one.</p>"
+ },
+ "FRQ-08": {
+  "page": 29,
+  "why": "<p><b>(a)</b> The amplitude is <i>-1/(2√(2))</i>, so the selected-output probability is <i>1/8</i>.</p><p><b>(b)</b> The two amplitudes add to zero, so the probability is zero. The new route supplies an equal and opposite amplitude to the same complete final event.</p><p><b>(c)</b> The amplitude is <i>(-1+e<sup>iδ</sup>)/(2√(2))</i>. Its probability is <i>(1-cosδ)/4</i>. At <i>δ=π</i>, this becomes <i>1/2</i>.</p><p><b>(d)</b> Orthogonal records remove the cross term. The unsorted probability is the sum <i>1/8+1/8=1/4</i>, independent of <i>δ</i>.</p>",
+  "review": "<ul><li><b>Part (a), 3 points:</b> 1 point for amplitude; 1 for squaring; 1 for <i>1/8</i>.</li><li><b>Part (b), 3 points:</b> 1 point for the sum; 1 for zero; 1 for the interference explanation.</li><li><b>Part (c), 3 points:</b> 1 point for the phased amplitude; 1 for the cosine form; 1 for the value one half.</li><li><b>Part (d), 3 points:</b> 1 point for record orthogonality; 1 for probability addition; 1 for the value one quarter.</li></ul><h4>Acceptable alternatives</h4><p>A phasor diagram with the correct magnitudes and angle earns full algebra credit. An equivalent phase convention, basis, diagram, or normalized state earns full credit when it is declared and used consistently. A verbal derivation is acceptable only if every amplitude relation and observable implication is unambiguous.</p><h4>Common errors</h4><p>Do not add the two one-path probabilities in the coherent case. Other common errors are adding probabilities for coherent alternatives, squaring before summing amplitudes, omitting a complex conjugate, treating a global phase as measurable, and reporting a probability outside the interval from zero to one.</p>"
+ },
+ "FRQ-09": {
+  "page": 30,
+  "why": "<p><b>(a)</b> The laws are ⟨ <i>j|i</i>⟩<i>=δ<sub>ji</sub></i>, ⟨<i>χ|φ</i>⟩<i>=Σ<sub>i</sub></i>⟨<i>χ|i</i>⟩⟨ <i>i|φ</i>⟩, and ⟨<i>φ|χ</i>⟩<i>=</i>⟨<i>χ|φ</i>⟩<i><sup>*</sup></i>.</p><p><b>(b)</b> The sum becomes <i>Σ<sub>i</sub></i>⟨<i>χ|i</i>⟩<i>δ<sub>ij</sub></i>, so only <i>i=j</i> survives and the result is ⟨<i>χ|j</i>⟩, an identity.</p><p><b>(c)</b> Completeness gives <i>1=</i>⟨<i>φ|φ</i>⟩<i>=Σ<sub>i</sub></i>⟨<i>φ|i</i>⟩⟨ <i>i|φ</i>⟩. Reciprocity makes the first factor ⟨ <i>i|φ</i>⟩<i><sup>*</sup></i>, yielding the sum of squared magnitudes.</p><p><b>(d)</b> An omitted allowed channel removes an amplitude from the identity resolution, so the reconstructed norm need not be one. Any other complete orthonormal basis supplies another identity resolution and therefore the same abstract inner product.</p>",
+  "review": "<ul><li><b>Part (a), 3 points:</b> 1 point for each law.</li><li><b>Part (b), 3 points:</b> 1 point for substitution; 1 for the delta; 1 for the surviving term.</li><li><b>Part (c), 3 points:</b> 1 point for normalized inner product; 1 for reciprocity; 1 for the probability sum.</li><li><b>Part (d), 3 points:</b> 1 point for missing channel; 1 for apparent loss; 1 for basis-independent identity.</li></ul><h4>Acceptable alternatives</h4><p>Operator completeness <i>Σ<sub>i</sub>|i</i>⟩⟨ <i>i|=I</i> may replace the amplitude wording. An equivalent phase convention, basis, diagram, or normalized state earns full credit when it is declared and used consistently. A verbal derivation is acceptable only if every amplitude relation and observable implication is unambiguous.</p><h4>Common errors</h4><p>Do not replace the coherent completeness sum by a sum of probabilities. Other common errors are adding probabilities for coherent alternatives, squaring before summing amplitudes, omitting a complex conjugate, treating a global phase as measurable, and reporting a probability outside the interval from zero to one.</p>"
+ },
+ "FRQ-10": {
+  "page": 30,
+  "why": "<p><b>(a)</b> The norm squared is six, so <i>|ψ</i>⟩<i>=(1,i,2)/√(6)</i>. The probabilities are <i>1/6,1/6,4/6</i>.</p><p><b>(b)</b> The expectation is ℏ<i>(1/6)+0-</i>ℏ<i>(4/6)=-</i>ℏ<i>/2</i>. It is an ensemble mean, not a possible single-shot projection here.</p><p><b>(c)</b> A common phase factors out of every overlap and cancels under absolute squaring. Changing only one component changes relative phases and can alter interference after a basis change.</p><p><b>(d)</b> The test bra has components <i>(1,1,-1)/√(3)</i>. Its amplitude is <i>(1+i-2)/√(18)=(-1+i)/√(18)</i>, so the probability is <i>2/18=1/9</i>.</p>",
+  "review": "<ul><li><b>Part (a), 3 points:</b> 1 point for norm; 1 for normalized components; 1 for all probabilities.</li><li><b>Part (b), 3 points:</b> 1 point for eigenvalue weighting; 1 for <i>-</i>ℏ<i>/2</i>; 1 for ensemble interpretation.</li><li><b>Part (c), 3 points:</b> 1 point for common factor; 1 for probability invariance; 1 for relative-phase contrast.</li><li><b>Part (d), 3 points:</b> 1 point for conjugating the test ket; 1 for the amplitude; 1 for <i>1/9</i>.</li></ul><h4>Acceptable alternatives</h4><p>Any consistent global phase on the normalized state is acceptable. An equivalent phase convention, basis, diagram, or normalized state earns full credit when it is declared and used consistently. A verbal derivation is acceptable only if every amplitude relation and observable implication is unambiguous.</p><h4>Common errors</h4><p>Do not interpret the component column as a classical probability vector. Other common errors are adding probabilities for coherent alternatives, squaring before summing amplitudes, omitting a complex conjugate, treating a global phase as measurable, and reporting a probability outside the interval from zero to one.</p>"
+ },
+ "FRQ-11": {
+  "page": 31,
+  "why": "<p><b>(a)</b> The original amplitude is one and the probability is one.</p><p><b>(b)</b> The amplitude is <i>(2+e<sup>iδ</sup>)/3</i>. Its probability is <i>(5+4cosδ)/9</i>.</p><p><b>(c)</b> At <i>δ=π</i>, the amplitude is <i>1/3</i> and the probability is <i>1/9</i>, a ninefold reduction at this output.</p><p><b>(d)</b> With all cross terms removed, the probability is <i>3(1/9)=1/3</i>. This is neither the fully constructive value one nor the stable destructive value <i>1/9</i>.</p>",
+  "review": "<ul><li><b>Part (a), 3 points:</b> 1 point for summing amplitudes; 1 for amplitude one; 1 for probability one.</li><li><b>Part (b), 3 points:</b> 1 point for the complex amplitude; 1 for expanding its modulus; 1 for the cosine expression.</li><li><b>Part (c), 3 points:</b> 1 point for phase substitution; 1 for <i>1/9</i>; 1 for the comparison.</li><li><b>Part (d), 3 points:</b> 1 point for removing cross terms; 1 for three self terms; 1 for one third.</li></ul><h4>Acceptable alternatives</h4><p>A phasor derivation is acceptable if the same formula and limits are obtained. An equivalent phase convention, basis, diagram, or normalized state earns full credit when it is declared and used consistently. A verbal derivation is acceptable only if every amplitude relation and observable implication is unambiguous.</p><h4>Common errors</h4><p>Do not normalize this one selected-output phasor sum independently of the rest of the apparatus. Other common errors are adding probabilities for coherent alternatives, squaring before summing amplitudes, omitting a complex conjugate, treating a global phase as measurable, and reporting a probability outside the interval from zero to one.</p>"
+ },
+ "FRQ-12": {
+  "page": 32,
+  "why": "<p><b>(a)</b> The contribution is <i>a|D<sub>a</sub></i>⟩<i>+b|D<sub>b</sub></i>⟩. Its norm squared is <i>|a|<sup>2</sup>+|b|<sup>2</sup>+2Re(a<sup>*</sup>bg)=(1+g)/2</i>.</p><p><b>(b)</b> The probabilities are <i>1</i>, <i>3/4</i>, and <i>1/2</i>, respectively.</p><p><b>(c)</b> Identical records preserve full constructive interference, partial overlap retains a reduced cross term, and orthogonal records make the paths fully distinguishable in the unsorted detector result.</p><p><b>(d)</b> A record measurement in a superposition basis can group events into conditional subensembles whose path amplitudes have definite relative signs. Their fringes can reappear conditionally while summing the subsets recovers the reduced unsorted distribution.</p>",
+  "review": "<ul><li><b>Part (a), 3 points:</b> 1 point for the joint record expression; 1 for expansion; 1 for <i>(1+g)/2</i>.</li><li><b>Part (b), 3 points:</b> 1 point for each value.</li><li><b>Part (c), 3 points:</b> 1 point for identical; 1 for partial; 1 for orthogonal records.</li><li><b>Part (d), 3 points:</b> 1 point for a superposition record basis; 1 for conditional fringes; 1 for recovery of the unsorted sum.</li></ul><h4>Acceptable alternatives</h4><p>A reduced-density-matrix calculation earns full credit. An equivalent phase convention, basis, diagram, or normalized state earns full credit when it is declared and used consistently. A verbal derivation is acceptable only if every amplitude relation and observable implication is unambiguous.</p><h4>Common errors</h4><p>Do not set <i>g=1</i> merely because the detector readout is ignored. Other common errors are adding probabilities for coherent alternatives, squaring before summing amplitudes, omitting a complex conjugate, treating a global phase as measurable, and reporting a probability outside the interval from zero to one.</p>"
+ },
+ "FRQ-13": {
+  "page": 33,
+  "why": "<p><b>(a)</b> The rows are <i>(1/√(2),1/√(2),0)</i>, <i>(1/√(2),-1/√(2),0)</i>, and <i>(0,0,e<sup>iφ</sup>)</i>. Columns are the stated outputs.</p><p><b>(b)</b> Each column has norm one. The first two have inner product zero, and both are orthogonal to the third. Thus <i>A</i> is unitary for real <i>φ</i> as written.</p><p><b>(c)</b> The output is <i>(|+</i>⟩<i>+|0</i>⟩<i>)/2+e<sup>iφ</sup>|-</i>⟩<i>/√(2)</i>, with component column <i>(1/2,1/2,e<sup>iφ</sup>/√(2))</i>.</p><p><b>(d)</b> The test amplitude is <i>1/(2√(2))+e<sup>iφ</sup>/2</i>. Its probability is <i>3/8+cosφ/(2√(2))</i>.</p>",
+  "review": "<ul><li><b>Part (a), 3 points:</b> 1 point for each correct row or equivalently each correct column.</li><li><b>Part (b), 3 points:</b> 1 point for norms; 1 for orthogonality; 1 for the unitarity conclusion.</li><li><b>Part (c), 3 points:</b> 1 point for linearity; 1 for the component column; 1 for normalization.</li><li><b>Part (d), 3 points:</b> 1 point for the bra overlap; 1 for the amplitude; 1 for the cosine probability.</li></ul><h4>Acceptable alternatives</h4><p>A global rephasing of any output column is acceptable if used consistently. An equivalent phase convention, basis, diagram, or normalized state earns full credit when it is declared and used consistently. A verbal derivation is acceptable only if every amplitude relation and observable implication is unambiguous.</p><h4>Common errors</h4><p>Do not treat the three stated input mappings as matrix rows; they are columns in the declared convention. Other common errors are adding probabilities for coherent alternatives, squaring before summing amplitudes, omitting a complex conjugate, treating a global phase as measurable, and reporting a probability outside the interval from zero to one.</p>"
+ },
+ "FRQ-14": {
+  "page": 33,
+  "why": "<p><b>(a)</b> Insert <i>I=Σ<sub>j</sub>|j</i>⟩⟨ <i>j|</i> on the left of <i>A</i> and <i>I=Σ<sub>i</sub>|i</i>⟩⟨ <i>i|</i> on the right. Expanding produces the stated double sum over complete input and output base states.</p><p><b>(b)</b> Only <i>j=i</i> survives because <i>A<sub>ji</sub></i> is diagonal. The minus-channel term is also zero because both given states have no minus component.</p><p><b>(c)</b> The amplitude is <i>(1+i e<sup>iδ</sup>)/2</i>. The probability is <i>(1-sinδ)/2</i>.</p><p><b>(d)</b> At <i>δ=π/2</i>, the probability is zero; at <i>δ=-π/2</i>, it is one. The apparatus phase changes interference between the plus and zero histories without changing their separate magnitudes.</p>",
+  "review": "<ul><li><b>Part (a), 3 points:</b> 1 point for each inserted identity; 1 for the resulting indexed expression.</li><li><b>Part (b), 3 points:</b> 1 point for diagonality; 1 for <i>j=i</i>; 1 for the absent minus term.</li><li><b>Part (c), 3 points:</b> 1 point for the amplitude; 1 for modulus expansion; 1 for the sine form.</li><li><b>Part (d), 3 points:</b> 1 point for each endpoint; 1 for the interference interpretation.</li></ul><h4>Acceptable alternatives</h4><p>Direct matrix multiplication is acceptable after the completeness derivation is stated. An equivalent phase convention, basis, diagram, or normalized state earns full credit when it is declared and used consistently. A verbal derivation is acceptable only if every amplitude relation and observable implication is unambiguous.</p><h4>Common errors</h4><p>Do not use <i>|A<sub>ii</sub>|<sup>2</sup></i> before the two surviving amplitudes are added. Other common errors are adding probabilities for coherent alternatives, squaring before summing amplitudes, omitting a complex conjugate, treating a global phase as measurable, and reporting a probability outside the interval from zero to one.</p>"
+ },
+ "FRQ-15": {
+  "page": 34,
+  "why": "<p><b>(a)</b> The rows of <i>A</i> are <i>(0,1,0),(1,0,0),(0,0,1)</i>; the rows of <i>B</i> are <i>(1,0,0),(0,i,0),(0,0,-1)</i>. Physical order <i>A</i> then <i>B</i> is <i>BA</i>.</p><p><b>(b)</b> First <i>A</i> gives <i>(|0</i>⟩<i>+|-</i>⟩<i>)/√(2)</i>; then <i>B</i> gives <i>(i|0</i>⟩<i>-|-</i>⟩<i>)/√(2)</i>.</p><p><b>(c)</b> First <i>B</i> gives <i>(|+</i>⟩<i>-|-</i>⟩<i>)/√(2)</i>; then <i>A</i> gives <i>(|0</i>⟩<i>-|-</i>⟩<i>)/√(2)</i>. The relative zero-minus phases are different, so no common phase relates them.</p><p><b>(d)</b> For <i>BA</i>, the amplitude is <i>(i-1)/2</i> and probability <i>1/2</i>. For <i>AB</i>, the amplitude is <i>(1-1)/2=0</i>. The order is directly observable.</p>",
+  "review": "<ul><li><b>Part (a), 3 points:</b> 1 point for <i>A</i>; 1 for <i>B</i>; 1 for <i>BA</i>.</li><li><b>Part (b), 3 points:</b> 1 point for each device action; 1 for the normalized result.</li><li><b>Part (c), 3 points:</b> 1 point for reversed order; 1 for the output; 1 for the non-global comparison.</li><li><b>Part (d), 3 points:</b> 1 point for each amplitude; 1 for the two probabilities.</li></ul><h4>Acceptable alternatives</h4><p>Explicit matrices or ket mappings are equally acceptable. An equivalent phase convention, basis, diagram, or normalized state earns full credit when it is declared and used consistently. A verbal derivation is acceptable only if every amplitude relation and observable implication is unambiguous.</p><h4>Common errors</h4><p>Do not infer that both outputs are equivalent merely because their direct basis probabilities match. Other common errors are adding probabilities for coherent alternatives, squaring before summing amplitudes, omitting a complex conjugate, treating a global phase as measurable, and reporting a probability outside the interval from zero to one.</p>"
+ },
+ "FRQ-16": {
+  "page": 35,
+  "why": "<p><b>(a)</b> Use <i>c'<sub>j</sub>=</i>⟨ <i>jT|ψ</i>⟩ and insert <i>I=Σ<sub>i</sub>|iS</i>⟩⟨ <i>iS|</i>. This gives <i>c'<sub>j</sub>=Σ<sub>i</sub>U<sub>ji</sub>c<sub>i</sub></i>.</p><p><b>(b)</b> Multiplying the signed rows by <i>(1,0,-1)/√(2)</i> gives <i>c'<sub>+</sub>=0</i>, <i>c'<sub>0</sub>=-1</i>, and <i>c'<sub>-</sub>=0</i>. An overall minus sign has no effect on certainty.</p><p><b>(c)</b> The old norm and new norm are both one. A <i>T</i>-basis analyzer yields the zero channel with probability one.</p><p><b>(d)</b> If state components transform as <i>c'=Uc</i>, the passive operator matrix transforms as <i>A'=UAU</i><sup>†</sup>. Then <i>c'</i><sup>†</sup> <i>A'c'=c</i><sup>†</sup> <i>Ac</i>, preserving the expectation.</p>",
+  "review": "<ul><li><b>Part (a), 3 points:</b> 1 point for the component definition; 1 for completeness; 1 for matrix form.</li><li><b>Part (b), 3 points:</b> 1 point for each transformed component.</li><li><b>Part (c), 3 points:</b> 1 point for old norm; 1 for new norm; 1 for the certain outcome.</li><li><b>Part (d), 3 points:</b> 1 point for the similarity transform; 1 for consistent convention; 1 for expectation invariance.</li></ul><h4>Acceptable alternatives</h4><p>A conjugate convention earns full credit if the transformation of both state and operator is internally consistent. An equivalent phase convention, basis, diagram, or normalized state earns full credit when it is declared and used consistently. A verbal derivation is acceptable only if every amplitude relation and observable implication is unambiguous.</p><h4>Common errors</h4><p>Do not transform a passive state column while leaving the same abstract observable's matrix unchanged. Other common errors are adding probabilities for coherent alternatives, squaring before summing amplitudes, omitting a complex conjugate, treating a global phase as measurable, and reporting a probability outside the interval from zero to one.</p>"
+ },
+ "FRQ-17": {
+  "page": 36,
+  "why": "<p><b>(a)</b> The components are <i>(e<sup>iβ</sup>,1,e<sup>−iβ</sup>)/√(3)</i>, and every direct <i>S</i>-basis probability remains <i>1/3</i>.</p><p><b>(b)</b> Diagonal phases multiply: <i>e<sup>iβ</sup><sub>2</sub>e<sup>iβ</sup><sub>1</sub>=e<sup>i(β</sup><sub>1</sub><sup>+β</sup><sub>2</sub><sup>)</sup></i>, the center remains one, and the minus phase composes oppositely.</p><p><b>(c)</b> The amplitude is <i>(e<sup>iβ</sup>+1+e<sup>−iβ</sup>)/3=(1+2cosβ)/3</i>. The probability is <i>(1+2cosβ)<sup>2</sup>/9</i>.</p><p><b>(d)</b> The probabilities are <i>1,1/9,1/9</i>, respectively. Relative phases evolve and become visible after projection onto a superposition even though the original-basis populations stay fixed.</p>",
+  "review": "<ul><li><b>Part (a), 3 points:</b> 1 point for the components; 1 for the phases; 1 for the population triple.</li><li><b>Part (b), 3 points:</b> 1 point for plus phase; 1 for minus phase; 1 for the summed-angle conclusion.</li><li><b>Part (c), 3 points:</b> 1 point for the overlap; 1 for the cosine simplification; 1 for the squared result.</li><li><b>Part (d), 3 points:</b> 1 point for at least two correct values; 1 for all three; 1 for the relative-phase interpretation.</li></ul><h4>Acceptable alternatives</h4><p>Any consistently rephased <i>z</i>-rotation convention is acceptable. An equivalent phase convention, basis, diagram, or normalized state earns full credit when it is declared and used consistently. A verbal derivation is acceptable only if every amplitude relation and observable implication is unambiguous.</p><h4>Common errors</h4><p>Do not discard phases before a basis-changing final test. Other common errors are adding probabilities for coherent alternatives, squaring before summing amplitudes, omitting a complex conjugate, treating a global phase as measurable, and reporting a probability outside the interval from zero to one.</p>"
+ },
+ "FRQ-18": {
+  "page": 36,
+  "why": "<p><b>(a)</b> The results are <i>C<sub>x</sub>=-(1-i)/2</i>, <i>C<sub>y</sub>=(1-i)/2</i>, and <i>C<sub>z</sub>=0</i>.</p><p><b>(b)</b> The magnetic-basis norm is <i>1/2+1/2=1</i>. The vector-like norm is <i>|1-i|<sup>2</sup>/4+|1-i|<sup>2</sup>/4=1</i>.</p><p><b>(c)</b> Direct substitution for the stated state gives <i>C<sub>x</sub>'=-(e<sup>iβ</sup>-i e<sup>−iβ</sup>)/2</i>, <i>C<sub>y</sub>'=(e<sup>−iβ</sup>-i e<sup>iβ</sup>)/2</i>, and <i>C<sub>z</sub>'=0</i>. More generally, invert the definitions to get <i>C<sub>+</sub>=(-C<sub>x</sub>+iC<sub>y</sub>)/√(2)</i> and <i>C<sub>-</sub>=(C<sub>x</sub>+iC<sub>y</sub>)/√(2)</i>. Substituting the two phase factors then yields <i>C<sub>x</sub>'=cosβ C<sub>x</sub>+sinβ C<sub>y</sub></i>, <i>C<sub>y</sub>'=-sinβ C<sub>x</sub>+cosβ C<sub>y</sub></i>, and <i>C<sub>z</sub>'=C<sub>z</sub></i>. Thus the transverse pair obeys the ordinary planar rotation law for the declared convention.</p><p><b>(d)</b> A particular linear combination of the three quantum amplitudes transforms like Cartesian vector components. It does not mean that every atom carries a simultaneously measurable classical direction or definite values of all spin components.</p>",
+  "review": "<ul><li><b>Part (a), 3 points:</b> 1 point for each component.</li><li><b>Part (b), 3 points:</b> 1 point for the original norm; 1 for transformed magnitudes; 1 for equality.</li><li><b>Part (c), 3 points:</b> 1 point for explicitly substituting the two phases; 1 for the displayed <i>C<sub>x</sub>',C<sub>y</sub>'</i> planar-rotation formulas; 1 for fixed <i>C<sub>z</sub></i>.</li><li><b>Part (d), 3 points:</b> 1 point for amplitude transformation law; 1 for rejecting a permanent arrow; 1 for noncommuting measurements.</li></ul><h4>Acceptable alternatives</h4><p>A symbolic proof for general <i>C<sub>+</sub>,C<sub>-</sub></i> may replace the numerical substitution in part (c). An equivalent phase convention, basis, diagram, or normalized state earns full credit when it is declared and used consistently. A verbal derivation is acceptable only if every amplitude relation and observable implication is unambiguous.</p><h4>Common errors</h4><p>Do not identify <i>C<sub>x</sub>,C<sub>y</sub>,C<sub>z</sub></i> with three ordinary probabilities. Other common errors are adding probabilities for coherent alternatives, squaring before summing amplitudes, omitting a complex conjugate, treating a global phase as measurable, and reporting a probability outside the interval from zero to one.</p>"
+ },
+ "FRQ-19": {
+  "page": 37,
+  "why": "<p><b>(a)</b> A pure state uses <i>n</i> complex components subject to normalization and irrelevant global phase. A general linear apparatus uses <i>n<sup>2</sup></i> complex input-output amplitudes.</p><p><b>(b)</b> Completeness is <i>Σ<sub>i=1</sub><sup>n</sup>|i</i>⟩⟨ <i>i|=I<sub>n</sub></i>, and ⟨<i>χ|A|φ</i>⟩<i>=Σ<sub>i,j=1</sub><sup>n</sup></i>⟨<i>χ|j</i>⟩ <i>A<sub>ji</sub></i>⟨ <i>i|φ</i>⟩.</p><p><b>(c)</b> For <i>A</i> first and <i>B</i> second, <i>C<sub>ji</sub>=Σ<sub>k</sub>B<sub>jk</sub>A<sub>ki</sub></i>, hence <i>C=BA</i>. The shared intermediate index names the complete state between devices.</p><p><b>(d)</b> Infinite bases replace finite sums by convergent infinite sums or integrals and require domain care. Orthonormality, completeness, and amplitude composition persist, but the spin-one signed rotation table, three projection values, and vector-component formulas are not universal.</p>",
+  "review": "<ul><li><b>Part (a), 3 points:</b> 1 point for <i>n</i>; 1 for <i>n<sup>2</sup></i>; 1 for the state constraints.</li><li><b>Part (b), 3 points:</b> 1 point for completeness; 1 for the double sum; 1 for correct limits.</li><li><b>Part (c), 3 points:</b> 1 point for the component rule; 1 for <i>BA</i>; 1 for the intermediate-index meaning.</li><li><b>Part (d), 3 points:</b> 1 point for infinite sum or integral; 1 for mathematical care; 1 for separating universal from spin-specific structure.</li></ul><h4>Acceptable alternatives</h4><p>Dirac-delta normalization in a continuous base is an acceptable infinite-dimensional example. An equivalent phase convention, basis, diagram, or normalized state earns full credit when it is declared and used consistently. A verbal derivation is acceptable only if every amplitude relation and observable implication is unambiguous.</p><h4>Common errors</h4><p>Do not assume every three-level or <i>n</i>-level system follows spatial angular-momentum rotations. Other common errors are adding probabilities for coherent alternatives, squaring before summing amplitudes, omitting a complex conjugate, treating a global phase as measurable, and reporting a probability outside the interval from zero to one.</p>"
+ },
+ "FRQ-20": {
+  "page": 38,
+  "why": "<p><b>(a)</b> The mixture gives <i>P=(|u<sub>+</sub>|<sup>2</sup>+|u<sub>0</sub>|<sup>2</sup>+|u<sub>-</sub>|<sup>2</sup>)/3</i> because the three mutually exclusive source preparations are averaged as probabilities.</p><p><b>(b)</b> Normalization of the test state gives <i>|u<sub>+</sub>|<sup>2</sup>+|u<sub>0</sub>|<sup>2</sup>+|u<sub>-</sub>|<sup>2</sup>=1</i>, so <i>P=1/3</i>.</p><p><b>(c)</b> In the <i>T</i> basis the analogous sum is <i>(1)/(3)Σ<sub>j</sub>|</i>⟨<i>χ|jT</i>⟩<i>|<sup>2</sup>=1/3</i> by completeness. Equivalently, the mixture is <i>I/3</i>, unchanged by <i>U(I/3)U</i><sup>†</sup>.</p><p><b>(d)</b> The mixture remains <i>1/3</i>. The coherent-state amplitude is <i>(1+1-1)/3=1/3</i>, so its probability is <i>1/9</i>. Fixed relative phases create cross terms absent from the mixture.</p>",
+  "review": "<ul><li><b>Part (a), 3 points:</b> 1 point for separate conditional probabilities; 1 for equal weights; 1 for the averaged expression.</li><li><b>Part (b), 3 points:</b> 1 point for test normalization; 1 for substitution; 1 for one third.</li><li><b>Part (c), 3 points:</b> 1 point for the rotated complete sum; 1 for unitarity or identity; 1 for basis independence.</li><li><b>Part (d), 3 points:</b> 1 point for the mixture result; 1 for coherent amplitude; 1 for <i>1/9</i> and cross-term explanation.</li></ul><h4>Acceptable alternatives</h4><p>A density-matrix proof is fully acceptable. An equivalent phase convention, basis, diagram, or normalized state earns full credit when it is declared and used consistently. A verbal derivation is acceptable only if every amplitude relation and observable implication is unambiguous.</p><h4>Common errors</h4><p>Do not assign amplitudes <i>1/√(3)</i> to an unpolarized mixture unless a phase-coherent source has actually prepared that pure state. Other common errors are adding probabilities for coherent alternatives, squaring before summing amplitudes, omitting a complex conjugate, treating a global phase as measurable, and reporting a probability outside the interval from zero to one.</p>"
+ }
+});

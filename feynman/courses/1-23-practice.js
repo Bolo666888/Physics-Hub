@@ -1,0 +1,674 @@
+Feynman.add('1-23', 'practice', {
+ "questions": [
+  {
+   "id": "MCQ-01",
+   "page": 4,
+   "prompt": "<p>If <i>X=Ae<sup>−iδ</sup></i>, what real motion does it represent?</p>",
+   "choices": [
+    "The constant <i>A</i>",
+    "<i>Asin(ω t+δ)</i>",
+    "<i>Acos(ω t+δ)</i>",
+    "<i>Acos(ω t-δ)</i>"
+   ]
+  },
+  {
+   "id": "MCQ-02",
+   "page": 5,
+   "prompt": "<p>Under the stated convention, differentiating a harmonic phasor multiplies its complex amplitude by</p>",
+   "choices": [
+    "<i>e<sup>−ω t</sup></i>.",
+    "<i>-ω<sup>2</sup></i>.",
+    "<i>iω</i>.",
+    "<i>1/(iω)</i>."
+   ]
+  },
+  {
+   "id": "MCQ-03",
+   "page": 5,
+   "prompt": "<p>Two same-frequency signals have complex amplitudes <i>3</i> and <i>4i</i>. What is the resultant amplitude?</p>",
+   "choices": [
+    "<i>12</i>",
+    "<i>5</i>",
+    "<i>7</i>",
+    "<i>1</i>"
+   ]
+  },
+  {
+   "id": "MCQ-04",
+   "page": 5,
+   "prompt": "<p>Why must a phasor calculation state its time convention?</p>",
+   "choices": [
+    "Reversing the exponential sign reverses phase-sign bookkeeping.",
+    "The convention changes the measured frequency.",
+    "Only one convention permits differentiation.",
+    "It determines whether damping exists."
+   ]
+  },
+  {
+   "id": "MCQ-05",
+   "page": 5,
+   "prompt": "<p>For <i>X=χ(ω)F</i>, what does <i>|χ|</i> represent?</p>",
+   "choices": [
+    "The absolute frequency.",
+    "Response amplitude per unit drive amplitude.",
+    "Energy lost in exactly one cycle.",
+    "The transient initial condition."
+   ]
+  },
+  {
+   "id": "MCQ-06",
+   "page": 5,
+   "prompt": "<p>What does an ordinary displacement sensor measure when complex notation is used?</p>",
+   "choices": [
+    "The imaginary unit itself.",
+    "The full complex number without a readout rule.",
+    "A defined real observable derived from the representation.",
+    "A constant equal to the phasor modulus in every experiment."
+   ]
+  },
+  {
+   "id": "MCQ-07",
+   "page": 6,
+   "prompt": "<p>Relative to a displacement phasor, the velocity phasor is advanced by</p>",
+   "choices": [
+    "<i>0</i>.",
+    "<i>π</i>.",
+    "<i>2π</i>.",
+    "<i>π/2</i>."
+   ]
+  },
+  {
+   "id": "MCQ-08",
+   "page": 6,
+   "prompt": "<p>The complex amplitude <i>X=-6+8i mm</i> has what modulus?</p>",
+   "choices": [
+    "<i>10 mm</i>",
+    "<i>14 mm</i>",
+    "<i>2 mm</i>",
+    "<i>100 mm</i>"
+   ]
+  },
+  {
+   "id": "MCQ-09",
+   "page": 6,
+   "prompt": "<p>Which equation models a viscously damped mass driven sinusoidally?</p>",
+   "choices": [
+    "<i>m(d²(x)/dt²)-kx=c(d(x)/dt)</i>",
+    "<i>m(d(x)/dt)+kx=F<sub>0</sub>cosω t</i>",
+    "<i>m(d²(x)/dt²)+cx<sup>2</sup>+kx=0</i>",
+    "<i>m(d²(x)/dt²)+c(d(x)/dt)+kx=F<sub>0</sub>cosω t</i>"
+   ]
+  },
+  {
+   "id": "MCQ-10",
+   "page": 6,
+   "prompt": "<p>What are the SI units of <i>c</i> in the force <i>-c(d(x)/dt)</i>?</p>",
+   "choices": [
+    "<i>N s m<sup>−1</sup></i>",
+    "<i>N m<sup>−1</sup></i>",
+    "<i>kg m s<sup>−1</sup></i>",
+    "<i>J s<sup>−1</sup></i>"
+   ]
+  },
+  {
+   "id": "MCQ-11",
+   "page": 6,
+   "prompt": "<p>With a complex drive <i>F<sub>0</sub>e<sup>iω t</sup></i>, the steady displacement amplitude is</p>",
+   "choices": [
+    "<i>X=F<sub>0</sub>e<sup>−ct/m</sup></i>.",
+    "<i>X=F<sub>0</sub>/(k-mω<sup>2</sup>+icω)</i>.",
+    "<i>X=F<sub>0</sub>/(k+mω<sup>2</sup>+cω)</i>.",
+    "<i>X=(k-mω<sup>2</sup>+icω)/F<sub>0</sub></i>."
+   ]
+  },
+  {
+   "id": "MCQ-12",
+   "page": 7,
+   "prompt": "<p>Which expression gives the steady displacement amplitude?</p>",
+   "choices": [
+    "<i>F<sub>0</sub>cω/(k-mω<sup>2</sup>)<sup>2</sup></i>",
+    "<i>F<sub>0</sub>/|k-mω<sup>2</sup>|</i>",
+    "<i>F<sub>0</sub>/√((k-mω<sup>2</sup>)<sup>2</sup>+(cω)<sup>2</sup>)</i>",
+    "<i>F<sub>0</sub>/(k+mω<sup>2</sup>+cω)</i>"
+   ]
+  },
+  {
+   "id": "MCQ-13",
+   "page": 7,
+   "prompt": "<p>For positive damping and <i>ω&gt;ω<sub>0</sub></i>, the displacement lag lies in which interval?</p>",
+   "choices": [
+    "<i>0&lt;δ&lt;π/4</i>",
+    "<i>-π/2&lt;δ&lt;0</i>",
+    "<i>π/2&lt;δ&lt;π</i>",
+    "<i>π&lt;δ&lt;2π</i>"
+   ]
+  },
+  {
+   "id": "MCQ-14",
+   "page": 7,
+   "prompt": "<p>As <i>ω→0</i>, the steady displacement approaches</p>",
+   "choices": [
+    "<i>F<sub>0</sub>/(mω<sup>2</sup>)</i>, opposite the force.",
+    "zero with a quarter-cycle lag.",
+    "<i>F<sub>0</sub>/(cω)</i>.",
+    "<i>F<sub>0</sub>/k</i>, nearly in phase with the force."
+   ]
+  },
+  {
+   "id": "MCQ-15",
+   "page": 7,
+   "prompt": "<p>At very high frequency, the leading displacement amplitude is</p>",
+   "choices": [
+    "<i>F<sub>0</sub>/(mω<sup>2</sup>)</i>.",
+    "<i>F<sub>0</sub>/k</i>.",
+    "<i>F<sub>0</sub>/(cω)</i>.",
+    "<i>F<sub>0</sub>mω<sup>2</sup></i>."
+   ]
+  },
+  {
+   "id": "MCQ-16",
+   "page": 7,
+   "prompt": "<p>At <i>ω=ω<sub>0</sub>=√(k/m)</i>, the displacement lag is</p>",
+   "choices": [
+    "zero.",
+    "<i>π/2</i>.",
+    "<i>π</i>.",
+    "dependent only on <i>F<sub>0</sub></i>."
+   ]
+  },
+  {
+   "id": "MCQ-17",
+   "page": 8,
+   "prompt": "<p>For weak nonzero viscous damping, the displacement-amplitude peak occurs</p>",
+   "choices": [
+    "far above <i>ω<sub>0</sub></i>.",
+    "exactly at zero frequency.",
+    "exactly at <i>ω<sub>0</sub></i> for every damping value.",
+    "slightly below <i>ω<sub>0</sub></i>."
+   ]
+  },
+  {
+   "id": "MCQ-18",
+   "page": 8,
+   "prompt": "<p>In the standard viscous model, which response peaks at <i>ω<sub>0</sub></i>?</p>",
+   "choices": [
+    "Static displacement.",
+    "Average absorbed power.",
+    "Displacement amplitude for every <i>c</i>.",
+    "Transient amplitude at <i>t=0</i>."
+   ]
+  },
+  {
+   "id": "MCQ-19",
+   "page": 8,
+   "prompt": "<p>For <i>F=F<sub>0</sub>cosω t</i> and <i>x=Acos(ω t-δ)</i>, the average input power is</p>",
+   "choices": [
+    "<i>(1)/(2)F<sub>0</sub>Aωsinδ</i>.",
+    "<i>F<sub>0</sub>Acosδ</i>.",
+    "<i>(1)/(2)F<sub>0</sub>Aωcosδ</i>.",
+    "<i>F<sub>0</sub>A/ω</i>."
+   ]
+  },
+  {
+   "id": "MCQ-20",
+   "page": 8,
+   "prompt": "<p>In mechanical steady state, average input power equals</p>",
+   "choices": [
+    "the time derivative of a constant positive stored energy.",
+    "zero at every drive frequency.",
+    "maximum spring energy.",
+    "average power dissipated by damping."
+   ]
+  },
+  {
+   "id": "MCQ-21",
+   "page": 8,
+   "prompt": "<p>For weak damping, which expression estimates mechanical <i>Q</i>?</p>",
+   "choices": [
+    "<i>F<sub>0</sub>/(cA)</i>",
+    "<i>c/(mω<sub>0</sub>)</i>",
+    "<i>mω<sub>0</sub>/c</i>",
+    "<i>k/(cω<sub>0</sub><sup>2</sup>)</i>"
+   ]
+  },
+  {
+   "id": "MCQ-22",
+   "page": 9,
+   "prompt": "<p>A power resonance centered at <i>100 rad s<sup>−1</sup></i> has half-power points at <i>96</i> and <i>104 rad s<sup>−1</sup></i>. What is <i>Q</i>?</p>",
+   "choices": [
+    "<i>800</i>",
+    "<i>8</i>",
+    "<i>25</i>",
+    "<i>12.5</i>"
+   ]
+  },
+  {
+   "id": "MCQ-23",
+   "page": 9,
+   "prompt": "<p>Compared with a low-<i>Q</i> resonator at the same center frequency, a high-<i>Q</i> resonator generally has</p>",
+   "choices": [
+    "no energy loss under any condition.",
+    "a narrower response and longer settling time.",
+    "a broader response and shorter settling time.",
+    "no transient response."
+   ]
+  },
+  {
+   "id": "MCQ-24",
+   "page": 9,
+   "prompt": "<p>The phasor solution by itself omits</p>",
+   "choices": [
+    "the initial-condition-dependent transient.",
+    "the sinusoidal drive frequency.",
+    "damping from the differential equation.",
+    "the steady phase."
+   ]
+  },
+  {
+   "id": "MCQ-25",
+   "page": 9,
+   "prompt": "<p>What is the best way to reduce transient bias in a frequency sweep?</p>",
+   "choices": [
+    "Record immediately after every frequency change.",
+    "Wait several relevant decay times before fitting the steady response.",
+    "Sweep only upward and never repeat points.",
+    "Use the largest possible frequency step."
+   ]
+  },
+  {
+   "id": "MCQ-26",
+   "page": 9,
+   "prompt": "<p>In a linear system, doubling <i>F<sub>0</sub></i> while all parameters remain fixed should</p>",
+   "choices": [
+    "quadruple the response frequency.",
+    "halve the phase lag.",
+    "double the steady amplitude.",
+    "eliminate the transient."
+   ]
+  },
+  {
+   "id": "MCQ-27",
+   "page": 10,
+   "prompt": "<p>Which observation most directly signals departure from the linear response model?</p>",
+   "choices": [
+    "Normalized amplitude <i>A/F<sub>0</sub></i> changes systematically with drive level.",
+    "The phase passes through about <i>π/2</i>.",
+    "The response becomes small at very high frequency.",
+    "A transient follows a frequency change."
+   ]
+  },
+  {
+   "id": "MCQ-28",
+   "page": 10,
+   "prompt": "<p>In the mechanical-electrical analogy for a series RLC circuit, mass corresponds to</p>",
+   "choices": [
+    "resistance.",
+    "capacitance.",
+    "charge.",
+    "inductance."
+   ]
+  },
+  {
+   "id": "MCQ-29",
+   "page": 10,
+   "prompt": "<p>What is the impedance of a series RLC circuit?</p>",
+   "choices": [
+    "<i>R+ω L+1/(ω C)</i>",
+    "<i>R+i[ω L-1/(ω C)]</i>",
+    "<i>iR+ω L-1/(ω C)</i>",
+    "<i>R/[iω L+1/(iω C)]</i>"
+   ]
+  },
+  {
+   "id": "MCQ-30",
+   "page": 10,
+   "prompt": "<p>The series current is maximal when</p>",
+   "choices": [
+    "<i>ω L=1/(ω C)</i>.",
+    "<i>ω L+1/(ω C)=0</i>.",
+    "<i>R=0</i> is imposed regardless of frequency.",
+    "<i>L=C</i> numerically."
+   ]
+  },
+  {
+   "id": "MCQ-31",
+   "page": 10,
+   "prompt": "<p>Below series resonance, current</p>",
+   "choices": [
+    "is exactly zero.",
+    "lags voltage because inductance dominates.",
+    "leads voltage because capacitance dominates.",
+    "is always in phase with voltage."
+   ]
+  },
+  {
+   "id": "MCQ-32",
+   "page": 11,
+   "prompt": "<p>Above series resonance, the net reactance is</p>",
+   "choices": [
+    "zero.",
+    "negative and capacitive.",
+    "purely resistive.",
+    "positive and inductive."
+   ]
+  },
+  {
+   "id": "MCQ-33",
+   "page": 11,
+   "prompt": "<p>At series resonance, the source sees an impedance equal to</p>",
+   "choices": [
+    "<i>R</i>.",
+    "<i>iω<sub>0</sub>L</i>.",
+    "<i>1/(iω<sub>0</sub>C)</i>.",
+    "zero even when <i>R&gt;0</i>."
+   ]
+  },
+  {
+   "id": "MCQ-34",
+   "page": 11,
+   "prompt": "<p>If <i>V<sub>0</sub></i> and <i>I<sub>0</sub></i> are peak amplitudes and are in phase, average power is</p>",
+   "choices": [
+    "<i>V<sub>0</sub>I<sub>0</sub></i>.",
+    "<i>(1)/(2)V<sub>0</sub>I<sub>0</sub></i>.",
+    "<i>2V<sub>0</sub>I<sub>0</sub></i>.",
+    "<i>V<sub>0</sub>/I<sub>0</sub></i>."
+   ]
+  },
+  {
+   "id": "MCQ-35",
+   "page": 11,
+   "prompt": "<p>The exact angular-frequency bandwidth of an ideal series RLC power response is</p>",
+   "choices": [
+    "<i>L/R</i>.",
+    "<i>1/(RC)</i>.",
+    "<i>R/L</i>.",
+    "<i>ω<sub>0</sub>R/L</i>."
+   ]
+  },
+  {
+   "id": "MCQ-36",
+   "page": 11,
+   "prompt": "<p>Which formula is equivalent to the series-circuit quality factor?</p>",
+   "choices": [
+    "<i>Q=ω<sub>0</sub>L/R</i>.",
+    "<i>Q=R/(ω<sub>0</sub>L)</i>.",
+    "<i>Q=ω<sub>0</sub>RC</i>.",
+    "<i>Q=Rω<sub>0</sub>C</i>."
+   ]
+  },
+  {
+   "id": "MCQ-37",
+   "page": 12,
+   "prompt": "<p>Why can the inductor voltage exceed the source voltage near a high-<i>Q</i> series resonance?</p>",
+   "choices": [
+    "Kirchhoff's loop rule fails at resonance.",
+    "Large inductor and capacitor voltage phasors nearly cancel.",
+    "The resistance becomes negative.",
+    "Current becomes infinite for every nonzero <i>R</i>."
+   ]
+  },
+  {
+   "id": "MCQ-38",
+   "page": 12,
+   "prompt": "<p>Connecting a detector that extracts energy from a resonator will usually</p>",
+   "choices": [
+    "increase the unloaded <i>Q</i>.",
+    "leave every resonance parameter unchanged.",
+    "remove instrumental resolution effects only.",
+    "lower the loaded <i>Q</i> and broaden the physical response."
+   ]
+  },
+  {
+   "id": "MCQ-39",
+   "page": 12,
+   "prompt": "<p>Frequency matching may fail to excite a mode strongly when</p>",
+   "choices": [
+    "the mode stores two forms of energy.",
+    "the drive's spatial pattern has little overlap with the mode.",
+    "damping is exactly zero.",
+    "the detector records phase."
+   ]
+  },
+  {
+   "id": "MCQ-40",
+   "page": 12,
+   "prompt": "<p>Natural linewidth is most directly associated with</p>",
+   "choices": [
+    "an incorrect frequency-axis label.",
+    "a distribution of static resonance centers.",
+    "finite analyzer resolution bandwidth.",
+    "finite intrinsic lifetime or coherence time."
+   ]
+  },
+  {
+   "id": "MCQ-41",
+   "page": 12,
+   "prompt": "<p>Inhomogeneous broadening occurs when</p>",
+   "choices": [
+    "one isolated oscillator has a finite lifetime.",
+    "every oscillator has the same center and decay law.",
+    "members of an ensemble have a distribution of resonance frequencies.",
+    "the analyzer uses a finite observation time."
+   ]
+  },
+  {
+   "id": "MCQ-42",
+   "page": 13,
+   "prompt": "<p>Which observation most clearly reveals an instrumental contribution to linewidth?</p>",
+   "choices": [
+    "The measured width changes when analyzer resolution is changed.",
+    "The line is Lorentzian.",
+    "The sample is at nonzero temperature.",
+    "The resonance has a finite amplitude."
+   ]
+  },
+  {
+   "id": "MCQ-43",
+   "page": 13,
+   "prompt": "<p>Why is linear subtraction of natural, inhomogeneous, and instrumental widths generally unsafe?</p>",
+   "choices": [
+    "Different line shapes and convolutions combine widths in different ways.",
+    "Every contribution is dimensionless.",
+    "Natural width is always zero.",
+    "Instruments cannot broaden a signal."
+   ]
+  },
+  {
+   "id": "MCQ-44",
+   "page": 13,
+   "prompt": "<p>An ensemble line is broad, but individual members have much narrower lines at different centers. The dominant mechanism is</p>",
+   "choices": [
+    "natural broadening only.",
+    "negative damping.",
+    "inhomogeneous broadening.",
+    "exact mode degeneracy."
+   ]
+  },
+  {
+   "id": "MCQ-45",
+   "page": 13,
+   "prompt": "<p>Which measurement most directly complements a frequency-domain linewidth when estimating decay?</p>",
+   "choices": [
+    "A single uncalibrated peak height.",
+    "A photograph of the apparatus.",
+    "A larger drive amplitude.",
+    "A time-domain ringdown."
+   ]
+  },
+  {
+   "id": "MCQ-46",
+   "page": 13,
+   "prompt": "<p>Why is maximizing <i>Q</i> not always the best design choice?</p>",
+   "choices": [
+    "High <i>Q</i> narrows bandwidth and lengthens response time.",
+    "High <i>Q</i> always reduces selectivity.",
+    "<i>Q</i> has units that cannot be compared.",
+    "High <i>Q</i> eliminates stored energy."
+   ]
+  },
+  {
+   "id": "MCQ-47",
+   "page": 14,
+   "prompt": "<p>For <i>f<sub>0</sub>=2.00 kHz</i> and <i>Q=200</i>, the approximate full-width bandwidth is</p>",
+   "choices": [
+    "<i>0.0100 Hz</i>.",
+    "<i>10.0 Hz</i>.",
+    "<i>200 Hz</i>.",
+    "<i>400 kHz</i>."
+   ]
+  },
+  {
+   "id": "MCQ-48",
+   "page": 14,
+   "prompt": "<p>A linear phase residual <i>-ωτ<sub>d</sub></i> across a broad band most likely indicates</p>",
+   "choices": [
+    "a second-order displacement resonance.",
+    "amplitude saturation.",
+    "inhomogeneous broadening.",
+    "a fixed time delay in the measurement path."
+   ]
+  },
+  {
+   "id": "MCQ-49",
+   "page": 14,
+   "prompt": "<p>Which practice gives the strongest test of a resonance model?</p>",
+   "choices": [
+    "Fit calibrated amplitude and phase and inspect frequency-structured residuals.",
+    "Quote only the largest sampled amplitude.",
+    "Choose the sharpest-looking graph without uncertainties.",
+    "infer <i>Q</i> from one point."
+   ]
+  },
+  {
+   "id": "MCQ-50",
+   "page": 14,
+   "prompt": "<p>Which statement best unifies mechanical, electrical, and natural resonances?</p>",
+   "choices": [
+    "Every resonator is literally a mass and spring.",
+    "Every resonance must be harmful.",
+    "Energy storage, loss, coupling, and observation determine frequency-selective response.",
+    "Complex notation removes the need for real measurements."
+   ]
+  },
+  {
+   "id": "FRQ-01",
+   "page": 15,
+   "title": "Phasor addition",
+   "prompt": "<p>Two same-frequency displacements are <i>x<sub>1</sub>=(4.00 mm)cosω t</i> and <i>x<sub>2</sub>=(3.00 mm)cos(ω t-π/2)</i>.</p><p><b>(a) (3 points)</b> Write the two complex amplitudes using <i>e<sup>iω t</sup></i>.</p><p><b>(b) (3 points)</b> Add them in rectangular form and find the resultant amplitude.</p><p><b>(c) (3 points)</b> Find the lag <i>δ</i> in <i>x=Acos(ω t-δ)</i>.</p><p><b>(d) (3 points)</b> Check the result by a triangle bound and explain why taking the modulus is not the same as the time-dependent readout.</p>"
+  },
+  {
+   "id": "FRQ-02",
+   "page": 15,
+   "title": "Harmonic derivatives",
+   "prompt": "<p>Let <i>x(t)=Re[(0.0500e<sup>−iπ/3</sup> m)e<sup>i</sup>(8.00 s<sup>−1</sup>)t]</i>.</p><p><b>(a) (3 points)</b> Write <i>x(t)</i> explicitly as a cosine.</p><p><b>(b) (3 points)</b> Find the complex velocity amplitude, its magnitude, and phase.</p><p><b>(c) (3 points)</b> Find the complex acceleration amplitude and verify <i>a=-ω<sup>2</sup>x</i>.</p><p><b>(d) (3 points)</b> Evaluate <i>x(0)</i> and <i>v(0)</i>, including units, and interpret their signs.</p>"
+  },
+  {
+   "id": "FRQ-03",
+   "page": 15,
+   "title": "Damped steady response",
+   "prompt": "<p>A mass-spring system has <i>m=0.400 kg</i>, <i>k=144 N m<sup>−1</sup></i>, <i>c=2.40 N s m<sup>−1</sup></i>, and drive <i>F=(2.00 N)cos(15.0t)</i>.</p><p><b>(a) (3 points)</b> Derive the complex steady amplitude from the differential equation.</p><p><b>(b) (3 points)</b> Calculate the natural angular frequency and the real and imaginary parts of dynamic stiffness at the drive frequency.</p><p><b>(c) (3 points)</b> Calculate displacement amplitude and lag.</p><p><b>(d) (3 points)</b> State whether the drive is below or above <i>ω<sub>0</sub></i> and use that fact to check the phase quadrant.</p>"
+  },
+  {
+   "id": "FRQ-04",
+   "page": 15,
+   "title": "Limiting behavior",
+   "prompt": "<p>For <i>m(d²(x)/dt²)+c(d(x)/dt)+kx=F<sub>0</sub>cosω t</i>, use the exact complex response.</p><p><b>(a) (3 points)</b> Derive the low-frequency amplitude and phase limits.</p><p><b>(b) (3 points)</b> Evaluate amplitude and phase at <i>ω<sub>0</sub>=√(k/m)</i>.</p><p><b>(c) (3 points)</b> Derive the leading high-frequency amplitude and phase limits.</p><p><b>(d) (3 points)</b> Explain physically which term balances the drive in each regime and identify one limitation of the viscous linear model.</p>"
+  },
+  {
+   "id": "FRQ-05",
+   "page": 16,
+   "title": "Displacement peak",
+   "prompt": "<p>Take <i>m=1.00 kg</i>, <i>k=100 N m<sup>−1</sup></i>, and <i>c=4.00 N s m<sup>−1</sup></i>.</p><p><b>(a) (3 points)</b> Minimize the squared response denominator to derive the nonzero displacement-peak frequency.</p><p><b>(b) (3 points)</b> Calculate <i>ω<sub>0</sub></i>, <i>β</i>, and <i>ω<sub>peak</sub></i>.</p><p><b>(c) (3 points)</b> Calculate the percentage shift of the displacement peak below <i>ω<sub>0</sub></i>.</p><p><b>(d) (3 points)</b> Explain why absorbed power can still peak at <i>ω<sub>0</sub></i> and why \"the resonance frequency\" is incomplete language.</p>"
+  },
+  {
+   "id": "FRQ-06",
+   "page": 16,
+   "title": "Average power balance",
+   "prompt": "<p>A driven oscillator has <i>F<sub>0</sub>=1.50 N</i>, <i>ω=20.0 rad s<sup>−1</sup></i>, <i>A=0.0300 m</i>, lag <i>δ=π/2</i>, and <i>c=2.50 N s m<sup>−1</sup></i>.</p><p><b>(a) (3 points)</b> Derive cycle-average input power from <i>F(t)v(t)</i>.</p><p><b>(b) (3 points)</b> Calculate the average input power.</p><p><b>(c) (3 points)</b> Calculate average viscous loss and compare the two results.</p><p><b>(d) (3 points)</b> Explain what disagreement would imply and distinguish instantaneous from average power.</p>"
+  },
+  {
+   "id": "FRQ-07",
+   "page": 16,
+   "title": "Bandwidth and quality factor",
+   "prompt": "<p>A weakly damped mechanical power resonance has half-power points at <i>196</i> and <i>204 rad s<sup>−1</sup></i>. The effective mass is <i>0.500 kg</i>.</p><p><b>(a) (3 points)</b> Determine the center frequency, bandwidth, and <i>Q</i>.</p><p><b>(b) (3 points)</b> Estimate the viscous damping coefficient.</p><p><b>(c) (3 points)</b> Estimate the fraction of stored energy lost per cycle.</p><p><b>(d) (3 points)</b> State two reasons the bandwidth estimate might not equal an intrinsic material-loss value.</p>"
+  },
+  {
+   "id": "FRQ-08",
+   "page": 16,
+   "title": "Transient contamination",
+   "prompt": "<p>A resonator with <i>f<sub>0</sub>=500 Hz</i> and <i>Q=100</i> is swept in frequency. Use the amplitude-decay time estimate <i>τ<sub>A</sub>=Q/(π f<sub>0</sub>)</i>.</p><p><b>(a) (3 points)</b> Estimate the resonance bandwidth in hertz.</p><p><b>(b) (3 points)</b> Calculate <i>τ<sub>A</sub></i> and a wait of five time constants.</p><p><b>(c) (3 points)</b> Predict the bias if the apparatus waits only <i>20 ms</i> after each step.</p><p><b>(d) (3 points)</b> Propose an upward/downward sweep test and one additional control that distinguishes transient memory from nonlinearity.</p>"
+  },
+  {
+   "id": "FRQ-09",
+   "page": 17,
+   "title": "Infer stiffness and damping",
+   "prompt": "<p>At <i>ω=25.0 rad s<sup>−1</sup></i>, a system with <i>m=0.300 kg</i> driven at <i>F<sub>0</sub>=1.20 N</i> has <i>A=0.0300 m</i> and lag <i>δ=0.644 rad</i>.</p><p><b>(a) (3 points)</b> Find the magnitude of the complex dynamic stiffness.</p><p><b>(b) (3 points)</b> Resolve it into <i>k-mω<sup>2</sup></i> and <i>cω</i>.</p><p><b>(c) (3 points)</b> Determine <i>k</i> and <i>c</i>.</p><p><b>(d) (3 points)</b> Explain why amplitude without phase is insufficient and give one experimental systematic error affecting phase.</p>"
+  },
+  {
+   "id": "FRQ-10",
+   "page": 17,
+   "title": "Design a frequency-response experiment",
+   "prompt": "<p>You have a shaker, force sensor, displacement sensor, and an unknown linear resonator.</p><p><b>(a) (3 points)</b> Specify how to measure complex response versus frequency with a declared reference.</p><p><b>(b) (3 points)</b> Give coarse and refined sweep strategies, including settling and frequency spacing.</p><p><b>(c) (3 points)</b> Give calibration, repetition, and uncertainty procedures.</p><p><b>(d) (3 points)</b> Match four possible residual patterns to center error, wrong width, cable delay, and an unresolved nearby mode.</p>"
+  },
+  {
+   "id": "FRQ-11",
+   "page": 17,
+   "title": "Mechanical-electrical map",
+   "prompt": "<p>A series RLC circuit is driven by <i>V<sub>0</sub>cosω t</i>.</p><p><b>(a) (3 points)</b> Derive its charge equation from the loop rule.</p><p><b>(b) (3 points)</b> Map <i>L,R,1/C,q,V</i> to the five mechanical quantities in a damped driven oscillator.</p><p><b>(c) (3 points)</b> Identify the two stored-energy forms and the dissipative element.</p><p><b>(d) (3 points)</b> State two limits of the analogy or ideal-component model.</p>"
+  },
+  {
+   "id": "FRQ-12",
+   "page": 17,
+   "title": "Series RLC calculation",
+   "prompt": "<p>Let <i>R=30.0 Ω</i>, <i>L=80.0 mH</i>, <i>C=50.0 μF</i>, <i>V<sub>0</sub>=12.0 V</i>, and <i>ω=400 rad s<sup>−1</sup></i>.</p><p><b>(a) (3 points)</b> Calculate <i>ω<sub>0</sub></i> and classify the drive as below or above resonance.</p><p><b>(b) (3 points)</b> Calculate <i>X<sub>L</sub></i>, <i>X<sub>C</sub></i>, and complex impedance.</p><p><b>(c) (3 points)</b> Find current amplitude and its phase relative to voltage.</p><p><b>(d) (3 points)</b> Calculate average resistor power using peak amplitudes and give a sign or limit check.</p>"
+  },
+  {
+   "id": "FRQ-13",
+   "page": 18,
+   "title": "Exact half-power points",
+   "prompt": "<p>For the circuit in the preceding problem:</p><p><b>(a) (3 points)</b> Derive the half-power condition <i>|ω L-1/(ω C)|=R</i>.</p><p><b>(b) (3 points)</b> Solve for both half-power angular frequencies.</p><p><b>(c) (3 points)</b> Verify that their separation is <i>R/L</i>.</p><p><b>(d) (3 points)</b> Calculate <i>Q</i> in two equivalent ways and comment on whether a narrow-band approximation is strong.</p>"
+  },
+  {
+   "id": "FRQ-14",
+   "page": 18,
+   "title": "Reactive voltage magnification",
+   "prompt": "<p>A series circuit has <i>R=5.00 Ω</i>, <i>L=0.200 H</i>, <i>C=20.0 μF</i>, and source peak voltage <i>V<sub>0</sub>=10.0 V</i>.</p><p><b>(a) (3 points)</b> Find <i>ω<sub>0</sub></i>, <i>I<sub>0</sub></i>, and <i>Q</i>.</p><p><b>(b) (3 points)</b> Calculate peak voltages across <i>R</i>, <i>L</i>, and <i>C</i> at resonance.</p><p><b>(c) (3 points)</b> Demonstrate the phasor loop sum.</p><p><b>(d) (3 points)</b> Identify a safety or model limitation and explain the peak-versus-rms power convention.</p>"
+  },
+  {
+   "id": "FRQ-15",
+   "page": 18,
+   "title": "Loaded quality factor",
+   "prompt": "<p>A resonator has intrinsic <i>Q<sub>i</sub>=800</i> and a detector coupling channel that alone would have <i>Q<sub>c</sub>=1200</i>. Independent loss rates add.</p><p><b>(a) (3 points)</b> Derive and calculate the loaded <i>Q</i>.</p><p><b>(b) (3 points)</b> For <i>f<sub>0</sub>=10.0 kHz</i>, calculate intrinsic and loaded bandwidths.</p><p><b>(c) (3 points)</b> Explain why this broadening is physical loading rather than merely display resolution.</p><p><b>(d) (3 points)</b> Propose measurements that recover <i>Q<sub>i</sub></i> and state one uncertainty source.</p>"
+  },
+  {
+   "id": "FRQ-16",
+   "page": 18,
+   "title": "Mode coupling",
+   "prompt": "<p>A structure has modes at <i>98</i> and <i>102 Hz</i>. A symmetric drive excites the first strongly but has zero ideal overlap with the antisymmetric second mode.</p><p><b>(a) (3 points)</b> Explain the role of spatial overlap in resonant excitation.</p><p><b>(b) (3 points)</b> Predict the coarse-sweep spectrum under the symmetric drive.</p><p><b>(c) (3 points)</b> Propose a drive or detector change that reveals the second mode.</p><p><b>(d) (3 points)</b> Distinguish weak coupling from strong damping using two observations.</p>"
+  },
+  {
+   "id": "FRQ-17",
+   "page": 19,
+   "title": "Natural linewidth",
+   "prompt": "<p>An isolated mode is assumed to have a Lorentzian natural full width <i>Δ f=1/(2πτ)</i>. Its corrected width is <i>4.00 MHz</i>.</p><p><b>(a) (3 points)</b> Calculate the lifetime <i>τ</i>.</p><p><b>(b) (3 points)</b> Predict the width if the lifetime doubles under the same model.</p><p><b>(c) (3 points)</b> Explain why the words \"corrected\" and \"Lorentzian full width\" matter.</p><p><b>(d) (3 points)</b> Give two tests supporting a natural-lifetime interpretation rather than inhomogeneous or instrumental width.</p>"
+  },
+  {
+   "id": "FRQ-18",
+   "page": 19,
+   "title": "Broadening diagnosis",
+   "prompt": "<p>An ensemble spectrum has a <i>20 MHz</i> full width. Individual members have <i>3 MHz</i> lines at centers spread across about <i>18 MHz</i>. Changing analyzer resolution from <i>2</i> to <i>0.5 MHz</i> narrows each individual measured line slightly.</p><p><b>(a) (3 points)</b> Identify the dominant ensemble broadening mechanism.</p><p><b>(b) (3 points)</b> Identify evidence for an instrumental contribution.</p><p><b>(c) (3 points)</b> Explain why the <i>20 MHz</i> width cannot be inserted directly into a lifetime formula.</p><p><b>(d) (3 points)</b> Design a sequence of measurements to estimate intrinsic, inhomogeneous, and instrumental contributions.</p>"
+  },
+  {
+   "id": "FRQ-19",
+   "page": 19,
+   "title": "Resonance data and residuals",
+   "prompt": "<p>A fitted single-mode response leaves an amplitude residual that changes sign from positive below the fitted center to negative above it, while phase residual decreases nearly linearly with slope <i>-1.50 μs</i>.</p><p><b>(a) (3 points)</b> Interpret the amplitude residual as a possible center-frequency error and state how to test it.</p><p><b>(b) (3 points)</b> Infer the measurement-path delay from the phase slope.</p><p><b>(c) (3 points)</b> Explain how an unresolved second mode would differ from a pure center error.</p><p><b>(d) (3 points)</b> State a refit and validation protocol including uncertainty.</p>"
+  },
+  {
+   "id": "FRQ-20",
+   "page": 19,
+   "title": "Resonance synthesis",
+   "prompt": "<p>Compare a damped mechanical oscillator, a series RLC circuit, and an ensemble spectral line.</p><p><b>(a) (3 points)</b> State a common complex-response structure and identify the role of real and imaginary denominator components.</p><p><b>(b) (3 points)</b> Compare mechanical and electrical energy storage, loss, bandwidth, and <i>Q</i>.</p><p><b>(c) (3 points)</b> Distinguish intrinsic damping or natural linewidth from loading, inhomogeneous broadening, and instrumental broadening.</p><p><b>(d) (3 points)</b> Give a measurement checklist that prevents amplitude, phase, transient, coupling, and linewidth misinterpretations.</p>"
+  }
+ ]
+});

@@ -1,0 +1,674 @@
+Feynman.add('1-42', 'practice', {
+ "questions": [
+  {
+   "id": "MCQ-01",
+   "page": 4,
+   "prompt": "<p>In the chapter's simplified phase model, the vapor-to-liquid number-density ratio is</p>",
+   "choices": [
+    "<i>nV<sub>a</sub>=e<sup>−W/kT</sup></i>.",
+    "<i>n/V<sub>a</sub>=WkT</i>.",
+    "<i>nV<sub>a</sub>=1</i> at every temperature.",
+    "<i>nV<sub>a</sub>=e<sup>+W/kT</sup></i>."
+   ]
+  },
+  {
+   "id": "MCQ-02",
+   "page": 4,
+   "prompt": "<p>At liquid-vapor equilibrium, which statement is correct?</p>",
+   "choices": [
+    "All molecules stop crossing the interface.",
+    "Evaporation and condensation continue at equal average fluxes.",
+    "Only evaporation continues but vapor density never changes.",
+    "Only condensation continues and the liquid disappears."
+   ]
+  },
+  {
+   "id": "MCQ-03",
+   "page": 4,
+   "prompt": "<p>The most robust prediction of the lecture's rough evaporation model is</p>",
+   "choices": [
+    "the strong exponential dependence on inverse temperature.",
+    "an exact universal prefactor for every liquid.",
+    "a temperature-independent vapor density.",
+    "the detailed shape of every molecular trajectory at the surface."
+   ]
+  },
+  {
+   "id": "MCQ-04",
+   "page": 4,
+   "prompt": "<p>Why need an evaporated molecule not leave with an unusually large residual speed?</p>",
+   "choices": [
+    "Its mass becomes infinite at the interface.",
+    "It spends its excess energy climbing the attractive binding potential.",
+    "Thermal energy is destroyed during escape.",
+    "Every outgoing molecule is reflected back immediately."
+   ]
+  },
+  {
+   "id": "MCQ-05",
+   "page": 5,
+   "prompt": "<p>If a pump removes vapor as soon as it forms while surface temperature is held fixed, the net evaporation flux is best inferred from</p>",
+   "choices": [
+    "zero, because equilibrium once existed.",
+    "the liquid density alone with no speed or surface factor.",
+    "the total container volume divided by temperature.",
+    "the equilibrium return flux multiplied by the sticking probability."
+   ]
+  },
+  {
+   "id": "MCQ-06",
+   "page": 5,
+   "prompt": "<p>If <i>R</i> is the probability that an incident vapor molecule reflects, its sticking probability is</p>",
+   "choices": [
+    "<i>R+1</i>.",
+    "<i>1/R</i>.",
+    "<i>1-R</i>.",
+    "<i>R<sup>2</sup></i> for every surface."
+   ]
+  },
+  {
+   "id": "MCQ-07",
+   "page": 5,
+   "prompt": "<p>For fixed positive <i>W</i>, increasing <i>T</i> changes <i>e<sup>−W/kT</sup></i> by making it</p>",
+   "choices": [
+    "smaller.",
+    "larger.",
+    "exactly zero.",
+    "independent of temperature."
+   ]
+  },
+  {
+   "id": "MCQ-08",
+   "page": 5,
+   "prompt": "<p>Which condition most threatens the constant liquid-density approximation <i>1/V<sub>a</sub></i>?</p>",
+   "choices": [
+    "Choosing a closed vessel.",
+    "Using kelvin for temperature.",
+    "Approaching the critical point where liquid and vapor densities become comparable.",
+    "Writing number density in inverse cubic metres."
+   ]
+  },
+  {
+   "id": "MCQ-09",
+   "page": 5,
+   "prompt": "<p>Evaporative cooling occurs because</p>",
+   "choices": [
+    "condensing molecules always remove all latent heat.",
+    "the Boltzmann constant decreases during evaporation.",
+    "a vacuum pump creates negative temperature.",
+    "escaping molecules remove energy, so heat must be supplied to maintain temperature."
+   ]
+  },
+  {
+   "id": "MCQ-10",
+   "page": 6,
+   "prompt": "<p>On a plot of <i>ln n</i> against <i>1/T</i>, a constant-barrier model predicts a slope proportional to</p>",
+   "choices": [
+    "<i>+Wk</i>.",
+    "<i>-k/W</i>.",
+    "<i>-W/k</i>.",
+    "zero for all liquids."
+   ]
+  },
+  {
+   "id": "MCQ-11",
+   "page": 6,
+   "prompt": "<p>Thermionic emission is analogous to evaporation because</p>",
+   "choices": [
+    "electrons thermally cross a binding-energy barrier from a metal into vacuum.",
+    "metal atoms turn into liquid droplets.",
+    "all electrons have identical zero energy.",
+    "the collector cools below absolute zero."
+   ]
+  },
+  {
+   "id": "MCQ-12",
+   "page": 6,
+   "prompt": "<p>A work function of <i>3 eV</i> compared with <i>kT=0.2 eV</i> gives a leading emission factor</p>",
+   "choices": [
+    "<i>e<sup>+15</sup></i>.",
+    "<i>15e</i>.",
+    "<i>e<sup>−15</sup></i>.",
+    "<i>e<sup>−0.0667</sup></i>."
+   ]
+  },
+  {
+   "id": "MCQ-13",
+   "page": 6,
+   "prompt": "<p>In a modern clean-surface thermionic model, the common Richardson-Dushman prefactor varies approximately as</p>",
+   "choices": [
+    "<i>e<sup>+Φ/kT</sup></i> with no barrier suppression.",
+    "<i>T<sup>−2</sup></i>.",
+    "no temperature dependence under any condition.",
+    "<i>T<sup>2</sup></i>."
+   ]
+  },
+  {
+   "id": "MCQ-14",
+   "page": 6,
+   "prompt": "<p>If <i>W(T)=W<sub>0</sub>+α kT</i>, then the extra term changes <i>e<sup>−W/kT</sup></i> by</p>",
+   "choices": [
+    "replacing the inverse-temperature slope by <i>+W<sub>0</sub>/k</i>.",
+    "making the exponential identically one.",
+    "a factor <i>e<sup>−α/T</sup></i>.",
+    "a constant factor <i>e<sup>−α</sup></i>."
+   ]
+  },
+  {
+   "id": "MCQ-15",
+   "page": 7,
+   "prompt": "<p>Why can surface contamination strongly affect thermionic measurements?</p>",
+   "choices": [
+    "It changes the value of the elementary charge.",
+    "It can alter the effective work function and emission sites.",
+    "It makes kelvin and Celsius identical.",
+    "It removes the need for energy conservation."
+   ]
+  },
+  {
+   "id": "MCQ-16",
+   "page": 7,
+   "prompt": "<p>Once a collector voltage is high enough to capture nearly every emitted electron, increasing it further ideally leaves the current</p>",
+   "choices": [
+    "negative and unbounded.",
+    "exactly proportional to voltage forever.",
+    "limited mainly by emission from the source.",
+    "zero because electrons return to the filament."
+   ]
+  },
+  {
+   "id": "MCQ-17",
+   "page": 7,
+   "prompt": "<p>An Arrhenius-style thermionic plot commonly uses a logarithm of current after</p>",
+   "choices": [
+    "multiplying by the barrier exponent and plotting against <i>T<sup>2</sup></i> only.",
+    "dividing out the predicted temperature prefactor, plotted against <i>1/T</i>.",
+    "setting temperature to zero.",
+    "discarding all surface information and plotting against time."
+   ]
+  },
+  {
+   "id": "MCQ-18",
+   "page": 7,
+   "prompt": "<p>Which effect can make measured thermionic current smaller than the surface emission current?</p>",
+   "choices": [
+    "Boltzmann weighting inside the metal is positive.",
+    "Every electron carries two elementary charges.",
+    "The work function becomes a length.",
+    "Space charge between emitter and collector."
+   ]
+  },
+  {
+   "id": "MCQ-19",
+   "page": 7,
+   "prompt": "<p>For simple single ionization of a neutral gas with no external charge, the constraints are</p>",
+   "choices": [
+    "<i>n<sub>a</sub>=n<sub>i</sub>=n<sub>e</sub>=N</i> always.",
+    "<i>n<sub>e</sub>n<sub>i</sub>=N</i> with no nuclei conservation.",
+    "<i>n<sub>a</sub>-n<sub>i</sub>=N</i> and <i>n<sub>e</sub>=0</i>.",
+    "<i>n<sub>a</sub>+n<sub>i</sub>=N</i> and <i>n<sub>e</sub>=n<sub>i</sub></i>."
+   ]
+  },
+  {
+   "id": "MCQ-20",
+   "page": 8,
+   "prompt": "<p>The simplified Saha relation contains which concentration combination?</p>",
+   "choices": [
+    "<i>n<sub>e</sub>n<sub>i</sub>/n<sub>a</sub></i>.",
+    "<i>n<sub>a</sub>/(n<sub>e</sub>+n<sub>i</sub>)</i> with no product.",
+    "<i>n<sub>e</sub>+n<sub>i</sub>+n<sub>a</sub></i> only.",
+    "<i>n<sub>e</sub>n<sub>i</sub>n<sub>a</sub></i> fixed independent of temperature."
+   ]
+  },
+  {
+   "id": "MCQ-21",
+   "page": 8,
+   "prompt": "<p>At fixed temperature, decreasing total nuclei density in the simple Saha model tends to</p>",
+   "choices": [
+    "turn every ion into two nuclei.",
+    "force the ionized fraction to zero.",
+    "leave the fraction exactly unchanged.",
+    "increase the ionized fraction."
+   ]
+  },
+  {
+   "id": "MCQ-22",
+   "page": 8,
+   "prompt": "<p>In the weak-ionization limit <i>f&lt;&lt;1</i>, <i>f<sup>2</sup>N ≈ K(T)</i> implies</p>",
+   "choices": [
+    "<i>f ≈ √(K(T)/N)</i>.",
+    "<i>f ≈ N/K(T)</i>.",
+    "<i>f ≈ K(T)N</i>.",
+    "<i>f ≈ K(T)/N<sup>2</sup></i>."
+   ]
+  },
+  {
+   "id": "MCQ-23",
+   "page": 8,
+   "prompt": "<p>Why is the recombination rate proportional to <i>n<sub>e</sub>n<sub>i</sub></i> in a simple dilute model?</p>",
+   "choices": [
+    "An electron and an ion must both be present to form an encounter pair.",
+    "Only neutral atoms can recombine with themselves.",
+    "The rate must be independent of density by definition.",
+    "Recombination requires no particles."
+   ]
+  },
+  {
+   "id": "MCQ-24",
+   "page": 8,
+   "prompt": "<p>Dilution increases ionization fraction without</p>",
+   "choices": [
+    "changing encounter statistics.",
+    "supplying the ionization energy to any one atom.",
+    "changing the equilibrium density relation.",
+    "allowing electrons to remain separated longer."
+   ]
+  },
+  {
+   "id": "MCQ-25",
+   "page": 9,
+   "prompt": "<p>What does the full Saha equation add to the chapter's schematic <i>1/V<sub>a</sub></i> factor?</p>",
+   "choices": [
+    "A prohibition against charge neutrality.",
+    "Thermal wavelength, statistical weights, partition functions, and ionization-stage details.",
+    "A rule that temperature has no effect.",
+    "An exact surface reflection coefficient for liquids."
+   ]
+  },
+  {
+   "id": "MCQ-26",
+   "page": 9,
+   "prompt": "<p>If external radiation continuously photoionizes atoms without establishing thermal equilibrium, the ordinary thermal Saha fraction</p>",
+   "choices": [
+    "need not apply.",
+    "becomes independent of radiation intensity by definition.",
+    "forces all densities to be equal.",
+    "must remain exact because every ionization is thermal."
+   ]
+  },
+  {
+   "id": "MCQ-27",
+   "page": 9,
+   "prompt": "<p>For multiply ionized atoms, a complete calculation requires</p>",
+   "choices": [
+    "only the single equation <i>n<sub>e</sub>=n<sub>i</sub></i>.",
+    "no conservation laws.",
+    "setting every ionization energy equal.",
+    "separate population equations and charge constraints for each ionization stage."
+   ]
+  },
+  {
+   "id": "MCQ-28",
+   "page": 9,
+   "prompt": "<p>The fact that <i>n<sub>e</sub>n<sub>i</sub>/n<sub>a</sub></i> depends only on temperature at equilibrium expresses</p>",
+   "choices": [
+    "an equality of all three densities.",
+    "a balance between ionization and recombination rates under fixed thermodynamic conditions.",
+    "a claim that electrons have no kinetic energy.",
+    "a violation of nuclei conservation."
+   ]
+  },
+  {
+   "id": "MCQ-29",
+   "page": 9,
+   "prompt": "<p>For <i>A+Bleftharpoons AB</i>, a dilute mass-action equilibrium relation involves</p>",
+   "choices": [
+    "a result independent of temperature and state counting.",
+    "only <i>n<sub>A</sub>+n<sub>B</sub>+n<sub>AB</sub></i> with no products.",
+    "the activation barrier alone with no state difference.",
+    "a ratio proportional to <i>n<sub>A</sub>n<sub>B</sub>/n<sub>AB</sub></i>."
+   ]
+  },
+  {
+   "id": "MCQ-30",
+   "page": 10,
+   "prompt": "<p>Reaction energy differs from activation energy because reaction energy compares</p>",
+   "choices": [
+    "initial and final states, while activation energy measures the barrier from a starting state.",
+    "only particle masses, while activation energy measures charge.",
+    "two identical names for one mandatory constant.",
+    "temperatures, while activation energy measures volume."
+   ]
+  },
+  {
+   "id": "MCQ-31",
+   "page": 10,
+   "prompt": "<p>An ideal catalyst in a closed system changes</p>",
+   "choices": [
+    "the pathway and reaction rates but not the equilibrium endpoint energy difference.",
+    "Boltzmann's constant.",
+    "the conservation of energy.",
+    "the fundamental energy difference between the same reactants and products."
+   ]
+  },
+  {
+   "id": "MCQ-32",
+   "page": 10,
+   "prompt": "<p>A third body can be necessary in association because it can</p>",
+   "choices": [
+    "abolish energy conservation.",
+    "remove the need for collisions.",
+    "make both reactants massless.",
+    "carry away energy and momentum that one stable product cannot accommodate alone."
+   ]
+  },
+  {
+   "id": "MCQ-33",
+   "page": 10,
+   "prompt": "<p>If the same third-body density multiplies forward and reverse elementary rates, it</p>",
+   "choices": [
+    "must make the equilibrium constant zero.",
+    "cancels from the equilibrium concentration ratio.",
+    "appears squared in the endpoint energy.",
+    "prevents equilibrium at every density."
+   ]
+  },
+  {
+   "id": "MCQ-34",
+   "page": 10,
+   "prompt": "<p>For <i>k=Ae<sup>−E</sup><sub>a</sub><sup>/kT</sup></i>, a plot of <i>ln k</i> versus <i>1/T</i> has slope</p>",
+   "choices": [
+    "<i>+E<sub>a</sub>k</i>.",
+    "<i>-k/E<sub>a</sub></i>.",
+    "<i>-E<sub>a</sub>/k</i>.",
+    "<i>A/E<sub>a</sub></i> independent of the exponent."
+   ]
+  },
+  {
+   "id": "MCQ-35",
+   "page": 11,
+   "prompt": "<p>Curvature in an Arrhenius plot can indicate</p>",
+   "choices": [
+    "proof that energy is not conserved.",
+    "that all rates are temperature independent.",
+    "a changing prefactor, barrier, or dominant mechanism.",
+    "that logarithms cannot be used in physics."
+   ]
+  },
+  {
+   "id": "MCQ-36",
+   "page": 11,
+   "prompt": "<p>A catalyst that lowers the forward barrier for a reversible reaction must, consistently,</p>",
+   "choices": [
+    "also provide a corresponding lower route for the reverse reaction.",
+    "make the reverse reaction impossible.",
+    "change only Boltzmann's constant.",
+    "destroy the products at equilibrium."
+   ]
+  },
+  {
+   "id": "MCQ-37",
+   "page": 11,
+   "prompt": "<p>Which quantity chiefly determines how far a closed reaction proceeds at equilibrium?</p>",
+   "choices": [
+    "Only how long the experimenter watches, even after equilibrium.",
+    "Only the height of the fastest activation barrier.",
+    "The thermodynamic difference and state-counting factors between reactants and products.",
+    "The color of a catalyst."
+   ]
+  },
+  {
+   "id": "MCQ-38",
+   "page": 11,
+   "prompt": "<p>Which statement about a very slow reaction is valid?</p>",
+   "choices": [
+    "It must be reactant-favored at equilibrium.",
+    "It may have a strongly product-favored equilibrium but an activation barrier that makes approach imperceptibly slow.",
+    "Its equilibrium constant must equal its forward rate constant.",
+    "It cannot conserve energy."
+   ]
+  },
+  {
+   "id": "MCQ-39",
+   "page": 11,
+   "prompt": "<p>Einstein's absorption rate from lower level <i>n</i> is proportional to</p>",
+   "choices": [
+    "<i>N<sub>m</sub>A<sub>mn</sub></i> only.",
+    "<i>N<sub>n</sub>B<sub>nm</sub>I(ω)</i>.",
+    "<i>N<sub>n</sub>/I(ω)</i>.",
+    "<i>A<sub>mn</sub></i> with no lower population."
+   ]
+  },
+  {
+   "id": "MCQ-40",
+   "page": 12,
+   "prompt": "<p>Spontaneous emission differs from stimulated emission because its ideal rate per excited atom</p>",
+   "choices": [
+    "does not require incident resonant radiation.",
+    "is inversely proportional to upper population.",
+    "always raises the atom to a higher level.",
+    "has no associated photon energy."
+   ]
+  },
+  {
+   "id": "MCQ-41",
+   "page": 12,
+   "prompt": "<p>The total ideal downward rate per upper-state atom is</p>",
+   "choices": [
+    "<i>A<sub>mn</sub>-B<sub>mn</sub>I(ω)</i> for every intensity.",
+    "<i>A<sub>mn</sub>+B<sub>mn</sub>I(ω)</i>.",
+    "<i>B<sub>nm</sub>/I(ω)</i>.",
+    "<i>A<sub>mn</sub>B<sub>mn</sub></i> with no intensity."
+   ]
+  },
+  {
+   "id": "MCQ-42",
+   "page": 12,
+   "prompt": "<p>For nondegenerate levels at positive thermal equilibrium, the upper-to-lower population ratio is</p>",
+   "choices": [
+    "<i>e<sup>+</sup></i><sup>ℏ</sup><i><sup>ω/kT</sup></i>.",
+    "<i>e<sup>−</sup></i><sup>ℏ</sup><i><sup>ω/kT</sup></i>.",
+    "<i>1+</i>ℏ<i>ω/kT</i>.",
+    "greater than one at every temperature."
+   ]
+  },
+  {
+   "id": "MCQ-43",
+   "page": 12,
+   "prompt": "<p>Matching Einstein detailed balance to Planck's law in the simplified nondegenerate treatment requires</p>",
+   "choices": [
+    "<i>B<sub>nm</sub>=0</i>.",
+    "<i>B<sub>mn</sub>=-B<sub>nm</sub></i>.",
+    "<i>B<sub>nm</sub>=B<sub>mn</sub></i>.",
+    "<i>A<sub>mn</sub>=0</i> at all frequencies."
+   ]
+  },
+  {
+   "id": "MCQ-44",
+   "page": 12,
+   "prompt": "<p>In the chapter's intensity convention, <i>A<sub>mn</sub>/B<sub>mn</sub></i> scales as</p>",
+   "choices": [
+    "ℏ<i>ω<sup>3</sup>/(π<sup>2</sup>c<sup>2</sup>)</i>.",
+    "<i>kT/ω</i>.",
+    "<i>ω<sup>−3</sup></i> with no constants.",
+    "<i>e<sup>−</sup></i><sup>ℏ</sup><i><sup>ω/kT</sup></i> and therefore depends on temperature."
+   ]
+  },
+  {
+   "id": "MCQ-45",
+   "page": 13,
+   "prompt": "<p>What would be missing from the equilibrium spectrum if stimulated emission were omitted?</p>",
+   "choices": [
+    "All spontaneous decay.",
+    "The energy-level spacing itself.",
+    "The denominator structure needed to reproduce Planck's minus-one term.",
+    "The speed of light in vacuum."
+   ]
+  },
+  {
+   "id": "MCQ-46",
+   "page": 13,
+   "prompt": "<p>A population inversion is</p>",
+   "choices": [
+    "the ordinary positive-temperature Boltzmann distribution.",
+    "a state with no atoms in any level.",
+    "a nonequilibrium condition with sufficiently more effective population in the upper laser level than the lower.",
+    "a reversal of photon momentum without atomic transitions."
+   ]
+  },
+  {
+   "id": "MCQ-47",
+   "page": 13,
+   "prompt": "<p>A metastable state is useful in a laser because</p>",
+   "choices": [
+    "its long lifetime allows pumped population to accumulate.",
+    "it cannot interact with light under any condition.",
+    "it has exactly zero energy.",
+    "it makes absorption coefficients negative by definition."
+   ]
+  },
+  {
+   "id": "MCQ-48",
+   "page": 13,
+   "prompt": "<p>Net small-signal gain on an ideal equal-degeneracy transition requires</p>",
+   "choices": [
+    "spontaneous emission to be exactly zero and no upper atoms.",
+    "thermal equilibrium at any positive temperature.",
+    "the radiation intensity to have negative energy.",
+    "stimulated emission from the upper population to exceed absorption from the lower population."
+   ]
+  },
+  {
+   "id": "MCQ-49",
+   "page": 13,
+   "prompt": "<p>Detailed balance can determine which feature of transition rates?</p>",
+   "choices": [
+    "Only the color of the cavity walls.",
+    "Every atomic wavefunction without additional theory.",
+    "Relations between opposing coefficients or rate ratios, but not every absolute microscopic rate by itself.",
+    "A unique catalyst for every reaction."
+   ]
+  },
+  {
+   "id": "MCQ-50",
+   "page": 14,
+   "prompt": "<p>Why can unequal level degeneracies modify the simple relation between absorption and stimulated-emission coefficients?</p>",
+   "choices": [
+    "Degeneracy makes photon energy unrelated to the level spacing.",
+    "It removes spontaneous emission from every atom.",
+    "It forces the upper and lower populations to be identical at all temperatures.",
+    "The thermal population and number of available substates must be weighted consistently."
+   ]
+  },
+  {
+   "id": "FRQ-01",
+   "page": 14,
+   "title": "- Equilibrium vapor density",
+   "prompt": "<p>A liquid has molecular volume <i>V<sub>a</sub>=3.00×10<sup>−29</sup> m<sup>3</sup></i> and effective escape energy <i>W=0.45 eV</i> at <i>T=420 K</i>.</p><p><b>(a) (3 points)</b> Derive the simplified vapor-density expression.</p><p><b>(b) (3 points)</b> Calculate the vapor number density.</p><p><b>(c) (3 points)</b> Estimate the ideal-gas vapor pressure.</p><p><b>(d) (3 points)</b> State three reasons the result is only approximate.</p>"
+  },
+  {
+   "id": "FRQ-02",
+   "page": 14,
+   "title": "- Dynamic flux balance",
+   "prompt": "<p>A closed vessel contains a liquid and its equilibrium vapor. Let incident molecular flux be <i>nv</i> in the chapter's order-of-magnitude convention and reflection probability be <i>R</i>.</p><p><b>(a) (3 points)</b> Write the captured condensation flux.</p><p><b>(b) (3 points)</b> Use detailed balance to infer the gross evaporation flux.</p><p><b>(c) (3 points)</b> Describe what changes when an ideal pump removes vapor.</p><p><b>(d) (3 points)</b> Explain why zero net mass change does not imply zero latent-energy exchange events.</p>"
+  },
+  {
+   "id": "FRQ-03",
+   "page": 14,
+   "title": "- Temperature dependence of vapor pressure",
+   "prompt": "<p>For a fixed effective barrier <i>W=0.60 eV</i>, compare equilibrium vapor densities at <i>T<sub>1</sub>=450 K</i> and <i>T<sub>2</sub>=500 K</i>, assuming the same prefactor.</p><p><b>(a) (3 points)</b> Derive the density ratio.</p><p><b>(b) (3 points)</b> Calculate the ratio.</p><p><b>(c) (3 points)</b> Find the slope of <i>ln n</i> versus <i>1/T</i>.</p><p><b>(d) (3 points)</b> Explain what systematic curvature in such a plot would mean.</p>"
+  },
+  {
+   "id": "FRQ-04",
+   "page": 15,
+   "title": "- Evaporation experiment design",
+   "prompt": "<p>A student wants to measure the surface-limited evaporation rate of a volatile liquid into vacuum.</p><p><b>(a) (3 points)</b> Identify the quantity that must be kept fixed to use an equilibrium-density calibration.</p><p><b>(b) (3 points)</b> Explain how gas-phase transport could imitate a low surface rate.</p><p><b>(c) (3 points)</b> Propose a method to estimate the sticking coefficient.</p><p><b>(d) (3 points)</b> List four controls needed for a credible barrier estimate.</p>"
+  },
+  {
+   "id": "FRQ-05",
+   "page": 15,
+   "title": "- Thermionic exponential",
+   "prompt": "<p>A cathode has effective work function <i>Φ=2.20 eV</i>. Ignore prefactor changes while comparing <i>T<sub>1</sub>=1600 K</i> and <i>T<sub>2</sub>=1800 K</i>.</p><p><b>(a) (3 points)</b> Express the current ratio.</p><p><b>(b) (3 points)</b> Calculate the exponential contribution to the ratio.</p><p><b>(c) (3 points)</b> Include the Richardson <i>T<sup>2</sup></i> prefactor ratio.</p><p><b>(d) (3 points)</b> Explain why a collector-voltage scan is needed before identifying the result as emission limited.</p>"
+  },
+  {
+   "id": "FRQ-06",
+   "page": 15,
+   "title": "- Extracting a work function",
+   "prompt": "<p>Measurements follow <i>j=A<sub>R</sub>T<sup>2</sup>e<sup>−Φ/kT</sup></i> over a stable temperature interval.</p><p><b>(a) (3 points)</b> Define a linearized vertical and horizontal variable.</p><p><b>(b) (3 points)</b> Relate the fitted slope to <i>Φ</i>.</p><p><b>(c) (3 points)</b> Explain how <i>W(T)=W<sub>0</sub>+α kT</i> affects slope and intercept.</p><p><b>(d) (3 points)</b> Name three causes of nonlinearity besides random noise.</p>"
+  },
+  {
+   "id": "FRQ-07",
+   "page": 15,
+   "title": "- Simplified Saha derivation",
+   "prompt": "<p>A gas contains neutral atoms, singly charged ions, and electrons in thermal equilibrium.</p><p><b>(a) (3 points)</b> Write nuclei conservation and charge neutrality.</p><p><b>(b) (3 points)</b> State the simplified Saha relation.</p><p><b>(c) (3 points)</b> Rewrite it in terms of ionized fraction <i>f</i>.</p><p><b>(d) (3 points)</b> Explain why lower total density raises <i>f</i> at fixed temperature.</p>"
+  },
+  {
+   "id": "FRQ-08",
+   "page": 16,
+   "title": "- Ionization fraction calculation",
+   "prompt": "<p>At one temperature, the simplified equilibrium concentration is <i>K(T)=2.00×10<sup>16</sup> m<sup>−3</sup></i>. The total nuclei density is <i>N=5.00×10<sup>17</sup> m<sup>−3</sup></i>.</p><p><b>(a) (3 points)</b> Form the equation for <i>f</i>.</p><p><b>(b) (3 points)</b> Solve for the physical fraction.</p><p><b>(c) (3 points)</b> Recalculate when <i>N</i> falls by a factor of 100.</p><p><b>(d) (3 points)</b> Check the weak-ionization approximation in each case.</p>"
+  },
+  {
+   "id": "FRQ-09",
+   "page": 16,
+   "title": "- Ionization rate interpretation",
+   "prompt": "<p>Assume ionization rate per volume is <i>r<sub>i</sub>=β n<sub>a</sub></i> and radiative recombination rate is <i>r<sub>r</sub>=α n<sub>e</sub>n<sub>i</sub></i>.</p><p><b>(a) (3 points)</b> Derive the equilibrium density ratio.</p><p><b>(b) (3 points)</b> Relate the ratio to a Saha-type temperature function.</p><p><b>(c) (3 points)</b> Predict how the relaxation time changes qualitatively on dilution.</p><p><b>(d) (3 points)</b> Explain why equilibrium may fail in a rapidly cooling plasma.</p>"
+  },
+  {
+   "id": "FRQ-10",
+   "page": 16,
+   "title": "- Mass action from rates",
+   "prompt": "<p>An elementary reversible reaction follows <i>A+Bleftharpoons AB</i> with rates <i>r<sub>f</sub>=k<sub>f</sub>n<sub>A</sub>n<sub>B</sub></i> and <i>r<sub>r</sub>=k<sub>r</sub>n<sub>AB</sub></i>.</p><p><b>(a) (3 points)</b> Derive the equilibrium concentration ratio.</p><p><b>(b) (3 points)</b> Interpret the ratio of rate constants.</p><p><b>(c) (3 points)</b> Add a third body <i>C</i> to both directions and show what changes.</p><p><b>(d) (3 points)</b> Explain why the equilibrium law can survive an uncertain mechanism.</p>"
+  },
+  {
+   "id": "FRQ-11",
+   "page": 16,
+   "title": "- Reaction-energy diagram",
+   "prompt": "<p>A reaction has reactant energy <i>0.20 eV</i>, product energy <i>-0.30 eV</i>, and an uncatalyzed transition-state energy <i>1.10 eV</i>, all on one scale.</p><p><b>(a) (3 points)</b> Calculate the product-minus-reactant energy.</p><p><b>(b) (3 points)</b> Calculate forward and reverse activation energies.</p><p><b>(c) (3 points)</b> A catalyst creates a transition state at <i>0.60 eV</i>. Recalculate both barriers.</p><p><b>(d) (3 points)</b> Explain what changes and what does not in equilibrium.</p>"
+  },
+  {
+   "id": "FRQ-12",
+   "page": 16,
+   "title": "- Arrhenius rate ratio",
+   "prompt": "<p>A reaction has constant activation energy <i>E<sub>a</sub>=0.75 eV</i> and approximately constant prefactor between <i>600 K</i> and <i>650 K</i>.</p><p><b>(a) (3 points)</b> Derive <i>k<sub>650</sub>/k<sub>600</sub></i>.</p><p><b>(b) (3 points)</b> Calculate the ratio.</p><p><b>(c) (3 points)</b> Find the inverse-temperature plot slope.</p><p><b>(d) (3 points)</b> Explain how a second pathway could bend the plot.</p>"
+  },
+  {
+   "id": "FRQ-13",
+   "page": 17,
+   "title": "- Catalyst and third body",
+   "prompt": "<p>A gas-phase association <i>A+B→ AB</i> is extremely slow, but becomes fast near a catalytic wall. In the gas, stabilization often requires a third body <i>C</i>.</p><p><b>(a) (3 points)</b> Explain why one product may not satisfy energy and momentum conservation after a two-body collision.</p><p><b>(b) (3 points)</b> Show how <i>C</i> can enter forward and reverse rates but cancel at equilibrium.</p><p><b>(c) (3 points)</b> Explain how the wall lowers the activation barrier.</p><p><b>(d) (3 points)</b> Predict the effects of catalyst area and <i>C</i> density on approach time and equilibrium.</p>"
+  },
+  {
+   "id": "FRQ-14",
+   "page": 17,
+   "title": "- Einstein detailed-balance derivation",
+   "prompt": "<p>Two nondegenerate levels satisfy <i>E<sub>m</sub>-E<sub>n</sub>=</i>ℏ<i>ω</i>. Use the rates <i>N<sub>n</sub>B<sub>nm</sub>I</i> upward and <i>N<sub>m</sub>(A<sub>mn</sub>+B<sub>mn</sub>I)</i> downward.</p><p><b>(a) (3 points)</b> Write the thermal population ratio.</p><p><b>(b) (3 points)</b> Set detailed balance and solve for <i>I</i>.</p><p><b>(c) (3 points)</b> Match the denominator to Planck's law to relate the <i>B</i> coefficients.</p><p><b>(d) (3 points)</b> Match the numerator to obtain <i>A/B</i> in the chapter's convention.</p>"
+  },
+  {
+   "id": "FRQ-15",
+   "page": 17,
+   "title": "- Radiative rates",
+   "prompt": "<p>For an excited atom, <i>A=3.0×10<sup>7</sup> s<sup>−1</sup></i> and <i>BI=1.0×10<sup>7</sup> s<sup>−1</sup></i> under constant illumination.</p><p><b>(a) (3 points)</b> Find the total downward rate per excited atom.</p><p><b>(b) (3 points)</b> Find the mean waiting time in the ideal exponential model.</p><p><b>(c) (3 points)</b> Find the stimulated fraction of downward events.</p><p><b>(d) (3 points)</b> Explain what additional rate competes when a lower-state population is present.</p>"
+  },
+  {
+   "id": "FRQ-16",
+   "page": 17,
+   "title": "- Stimulated versus spontaneous crossover",
+   "prompt": "<p>For one transition, the chapter's coefficient relation is <i>A/B=</i>ℏ<i>ω<sup>3</sup>/(π<sup>2</sup>c<sup>2</sup>)</i>.</p><p><b>(a) (3 points)</b> Find the spectral intensity at which stimulated and spontaneous rates per excited atom are equal.</p><p><b>(b) (3 points)</b> State how that crossover scales with frequency.</p><p><b>(c) (3 points)</b> Explain why the result is independent of upper population for a per-atom comparison.</p><p><b>(d) (3 points)</b> Explain how degeneracy and line shape would refine a real comparison.</p>"
+  },
+  {
+   "id": "FRQ-17",
+   "page": 18,
+   "title": "- Population inversion ledger",
+   "prompt": "<p>An equal-degeneracy laser transition has upper population <i>N<sub>m</sub></i>, lower population <i>N<sub>n</sub></i>, common induced coefficient <i>B</i>, and spectral intensity <i>I</i>.</p><p><b>(a) (3 points)</b> Write net induced photon production rate from the two populations.</p><p><b>(b) (3 points)</b> State the inversion condition for positive gain.</p><p><b>(c) (3 points)</b> Explain why positive-temperature equilibrium fails that condition.</p><p><b>(d) (3 points)</b> Describe how pumping through a higher level and a metastable state can establish it.</p>"
+  },
+  {
+   "id": "FRQ-18",
+   "page": 18,
+   "title": "- Laser threshold reasoning",
+   "prompt": "<p>A cavity provides feedback for an inverted transition, but loses a fraction of field energy on each round trip.</p><p><b>(a) (3 points)</b> Explain the meaning of small-signal gain.</p><p><b>(b) (3 points)</b> State the qualitative threshold condition.</p><p><b>(c) (3 points)</b> Explain the role of spontaneous emission below and near threshold.</p><p><b>(d) (3 points)</b> Name four effects omitted by an ideal two-level uniform-gain model.</p>"
+  },
+  {
+   "id": "FRQ-19",
+   "page": 18,
+   "title": "- One detailed-balance framework",
+   "prompt": "<p>Compare phase exchange, ionization, chemical association, and radiative level transitions.</p><p><b>(a) (3 points)</b> Identify the paired forward and reverse processes in each.</p><p><b>(b) (3 points)</b> Give the population or concentration combination fixed at equilibrium in each.</p><p><b>(c) (3 points)</b> Explain what detailed balance can determine without microscopic dynamics.</p><p><b>(d) (3 points)</b> Explain what remains undetermined and requires kinetics or measurement.</p>"
+  },
+  {
+   "id": "FRQ-20",
+   "page": 18,
+   "title": "- Diagnosing an overused Boltzmann model",
+   "prompt": "<p>A report uses the same expression <i>C e<sup>−W/kT</sup></i> with constant <i>C</i> and <i>W</i> to fit evaporation, emission, ionization, and a catalyzed reaction across huge temperature and density ranges.</p><p><b>(a) (3 points)</b> Explain what useful feature the shared expression captures.</p><p><b>(b) (3 points)</b> Identify two different meanings <i>W</i> can have in these examples.</p><p><b>(c) (3 points)</b> Identify four reasons the constant prefactor can fail.</p><p><b>(d) (3 points)</b> Propose a responsible analysis strategy.</p>"
+  }
+ ]
+});

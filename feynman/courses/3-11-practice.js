@@ -1,0 +1,674 @@
+Feynman.add('3-11', 'practice', {
+ "questions": [
+  {
+   "id": "MCQ-01",
+   "page": 4,
+   "prompt": "<p>Which matrix is <i>σ<sub>y</sub></i>?</p>",
+   "choices": [
+    "The real off-diagonal matrix <i>(0,1;1,0)</i>, which is <i>σ<sub>x</sub></i>",
+    "<i>(0,-i;i,0)</i>",
+    "<i>(1,0;0,-1)</i>",
+    "<i>(1,0;0,1)</i>"
+   ]
+  },
+  {
+   "id": "MCQ-02",
+   "page": 4,
+   "prompt": "<p>What is <i>σ<sub>x</sub>σ<sub>y</sub></i>?</p>",
+   "choices": [
+    "<i>-iσ<sub>z</sub></i>, which is the product obtained in the reversed order <i>σ<sub>y</sub>σ<sub>x</sub></i>",
+    "<i>I</i>",
+    "<i>iσ<sub>z</sub></i>",
+    "<i>0</i>"
+   ]
+  },
+  {
+   "id": "MCQ-03",
+   "page": 4,
+   "prompt": "<p>Which set spans every two-by-two matrix?</p>",
+   "choices": [
+    "<i>I,σ<sub>z</sub></i> only, a set that spans diagonal matrices but no general off-diagonal entries",
+    "<i>σ<sub>x</sub>,σ<sub>y</sub></i> only",
+    "<i>I</i> only",
+    "<i>I,σ<sub>x</sub>,σ<sub>y</sub>,σ<sub>z</sub></i>"
+   ]
+  },
+  {
+   "id": "MCQ-04",
+   "page": 4,
+   "prompt": "<p>What does adding <i>E<sub>0</sub>I</i> do in a closed two-state system?</p>",
+   "choices": [
+    "It changes every transition probability by altering the relative energy gap between the two eigenstates.",
+    "It shifts both energies and adds only a common phase.",
+    "It changes only one basis amplitude magnitude.",
+    "It destroys Hermiticity."
+   ]
+  },
+  {
+   "id": "MCQ-05",
+   "page": 5,
+   "prompt": "<p>In <i>H=-μ</i> <b><i>σ</i></b> <i>·</i> <b><i>B</i></b>, what ensures Hermiticity?</p>",
+   "choices": [
+    "Identical off-diagonal entries even when they are complex.",
+    "An imaginary magnetic field.",
+    "Deleting the y component.",
+    "Real field components and conjugate off-diagonal entries."
+   ]
+  },
+  {
+   "id": "MCQ-06",
+   "page": 5,
+   "prompt": "<p>Which statement correctly connects a matrix and an operator?</p>",
+   "choices": [
+    "An operator has only one possible matrix, unchanged under every rotation or rephasing of the basis.",
+    "The matrix is the operator's representation in a chosen basis.",
+    "An operator has only one possible matrix.",
+    "A matrix is basis independent but the operator is not."
+   ]
+  },
+  {
+   "id": "MCQ-07",
+   "page": 5,
+   "prompt": "<p>Why is completeness used in deriving ket evolution?</p>",
+   "choices": [
+    "It lets <i>Σ<sub>i</sub>|i</i>⟩⟨ <i>i|</i> act as the identity.",
+    "It forces all stationary energies to be equal by replacing the Hamiltonian with one scalar value.",
+    "It removes complex phases.",
+    "It converts amplitudes directly into probabilities."
+   ]
+  },
+  {
+   "id": "MCQ-08",
+   "page": 5,
+   "prompt": "<p>In a product <i>σ<sub>x</sub>σ<sub>y</sub>|ψ</i>⟩, which operation occurs first?</p>",
+   "choices": [
+    "<i>σ<sub>x</sub></i>",
+    "Both are replaced by probabilities.",
+    "Order has no meaning.",
+    "<i>σ<sub>y</sub></i>"
+   ]
+  },
+  {
+   "id": "MCQ-09",
+   "page": 5,
+   "prompt": "<p>A Bloch vector is aligned with a constant Hamiltonian axis. What happens?</p>",
+   "choices": [
+    "The state ray remains fixed while its ket gains phase.",
+    "It precesses away from the Hamiltonian axis and changes its energy-eigenstate populations with time.",
+    "Its norm grows.",
+    "It becomes an equal mixture."
+   ]
+  },
+  {
+   "id": "MCQ-10",
+   "page": 6,
+   "prompt": "<p>Why is ammonia's Bloch sphere called representative space?</p>",
+   "choices": [
+    "The sphere is a literal classical phase space whose points are molecular positions and trajectories.",
+    "Its axes encode two molecular states and their superpositions, not literal molecular orientation axes.",
+    "The sphere is classical phase space.",
+    "Every point means a different position in the laboratory."
+   ]
+  },
+  {
+   "id": "MCQ-11",
+   "page": 6,
+   "prompt": "<p>What amplitude passes an x analyzer from <i>|x'</i>⟩ at angle <i>θ</i>?</p>",
+   "choices": [
+    "<i>cosθ</i>",
+    "<i>cos<sup>2</sup>θ</i>",
+    "<i>sinθ</i>",
+    "<i>e<sup>iθ</sup></i>"
+   ]
+  },
+  {
+   "id": "MCQ-12",
+   "page": 6,
+   "prompt": "<p>For a single-photon polarizer experiment, how should transmission probability <i>3/4</i> be interpreted?</p>",
+   "choices": [
+    "Each photon loses one quarter of its energy and continues.",
+    "Exactly three photons out of every four must transmit in each block.",
+    "The remaining quarter becomes a fractional photon.",
+    "Across repetitions, three quarters of whole photons transmit on average."
+   ]
+  },
+  {
+   "id": "MCQ-13",
+   "page": 6,
+   "prompt": "<p>Which state is right-circular in the stated convention?</p>",
+   "choices": [
+    "<i>(|x</i>⟩<i>+i|y</i>⟩<i>)/√(2)</i>",
+    "The in-phase diagonal linear-polarization state <i>(|x</i>⟩<i>+|y</i>⟩<i>)/√(2)</i>",
+    "<i>(|x</i>⟩<i>-i|y</i>⟩<i>)/2</i>",
+    "<i>|x</i>⟩"
+   ]
+  },
+  {
+   "id": "MCQ-14",
+   "page": 6,
+   "prompt": "<p>Are <i>|R</i>⟩ and <i>|L</i>⟩ orthogonal?</p>",
+   "choices": [
+    "No; both contain x polarization.",
+    "Only at one transverse-axis angle.",
+    "Yes; conjugating the bra makes their inner product zero.",
+    "They are the same ray."
+   ]
+  },
+  {
+   "id": "MCQ-15",
+   "page": 7,
+   "prompt": "<p>Under a transverse-axis rotation, what happens to a pure right-helicity ray?</p>",
+   "choices": [
+    "It becomes left helicity.",
+    "It gains only a global phase and represents the same ray.",
+    "It becomes unpolarized.",
+    "Its transmission probabilities cease to normalize."
+   ]
+  },
+  {
+   "id": "MCQ-16",
+   "page": 7,
+   "prompt": "<p>Which interaction approximately conserves strangeness in the chapter's classification?</p>",
+   "choices": [
+    "Every weak decay.",
+    "Only electromagnetic radiation can conserve it.",
+    "No interaction ever does.",
+    "The strong interaction."
+   ]
+  },
+  {
+   "id": "MCQ-17",
+   "page": 7,
+   "prompt": "<p>What distinguishes <i>K<sup>0</sup></i> from <i>K̄<sup>0</sup></i> experimentally in the chapter?</p>",
+   "choices": [
+    "Their allowed strong reactions with ordinary matter tag opposite strangeness.",
+    "Their electric charges have opposite signs.",
+    "They have visibly different tracks despite both being neutral.",
+    "They cannot share any decay products."
+   ]
+  },
+  {
+   "id": "MCQ-18",
+   "page": 7,
+   "prompt": "<p>Which combinations diagonalize the simplified symmetric kaon coupling?</p>",
+   "choices": [
+    "The two original flavor states separately.",
+    "The normalized sum and difference of particle and antiparticle states.",
+    "Two unnormalized identical sums.",
+    "Any pair of nonorthogonal states."
+   ]
+  },
+  {
+   "id": "MCQ-19",
+   "page": 7,
+   "prompt": "<p>If <i>2A=</i>ℏ<i>(α-iβ)</i>, with <i>α</i> and <i>β</i> measured in inverse time, how does the affected amplitude vary?</p>",
+   "choices": [
+    "<i>e<sup>+β t</sup></i>",
+    "<i>e<sup>−iβ t</sup>e<sup>−α t</sup></i>",
+    "<i>e<sup>−2β t</sup></i> as an amplitude",
+    "<i>e<sup>−iα t</sup>e<sup>−β t</sup></i>"
+   ]
+  },
+  {
+   "id": "MCQ-20",
+   "page": 8,
+   "prompt": "<p>Why need reverse effective amplitudes not be complex conjugates in the reduced kaon model?</p>",
+   "choices": [
+    "Complex conjugation is never used in quantum mechanics.",
+    "Decay lets probability leave the retained subspace, so its effective Hamiltonian need not be Hermitian.",
+    "The kaons have electric charge.",
+    "The basis states are not normalized."
+   ]
+  },
+  {
+   "id": "MCQ-21",
+   "page": 8,
+   "prompt": "<p>What is <i>P<sub>K̄</sub><sub>0</sub>(0)</i> for an initially pure <i>K<sup>0</sup></i>?</p>",
+   "choices": [
+    "<i>0</i>",
+    "<i>1</i>",
+    "<i>1/2</i>",
+    "<i>1/4</i>"
+   ]
+  },
+  {
+   "id": "MCQ-22",
+   "page": 8,
+   "prompt": "<p>What equation determines stationary energies in an N-state model?</p>",
+   "choices": [
+    "<i>Σ<sub>i</sub>|C<sub>i</sub>|<sup>2</sup>=E</i>",
+    "<i>H+EI=0</i> entry by entry",
+    "<i>dE/dt=1</i>",
+    "<i>Det(H-EI)=0</i>"
+   ]
+  },
+  {
+   "id": "MCQ-23",
+   "page": 8,
+   "prompt": "<p>Why are Hermitian-Hamiltonian eigenvalues real?</p>",
+   "choices": [
+    "Every matrix entry is positive.",
+    "All eigenvectors are real.",
+    "⟨ <i>n|H|n</i>⟩ equals both <i>E<sub>n</sub></i> and <i>E<sub>n</sub><sup>*</sup></i> for a normalized eigenstate.",
+    "The determinant has no complex coefficients."
+   ]
+  },
+  {
+   "id": "MCQ-24",
+   "page": 8,
+   "prompt": "<p>What complication accompanies a degenerate eigenvalue?</p>",
+   "choices": [
+    "The Hamiltonian stops being linear.",
+    "No eigenvectors exist.",
+    "Solver-produced eigenvectors in its eigenspace need not be orthogonal.",
+    "The energy must become complex."
+   ]
+  },
+  {
+   "id": "MCQ-25",
+   "page": 9,
+   "prompt": "<p>Which statement best compares photon polarization and spin one half?</p>",
+   "choices": [
+    "Both use two-state algebra, but the photon is spin one with two transverse helicities.",
+    "They are the same particle.",
+    "A photon has a missing probability because it lacks a third state.",
+    "Spin one half uses full angles while polarization uses half angles."
+   ]
+  },
+  {
+   "id": "MCQ-26",
+   "page": 9,
+   "prompt": "<p>What is <i>σ<sub>y</sub>|-</i>⟩?</p>",
+   "choices": [
+    "<i>i|+</i>⟩",
+    "<i>-i|+</i>⟩",
+    "<i>|-</i>⟩",
+    "<i>-|-</i>⟩"
+   ]
+  },
+  {
+   "id": "MCQ-27",
+   "page": 9,
+   "prompt": "<p>Using <i>[A,B]=AB-BA</i>, what is <i>[σ<sub>x</sub>,σ<sub>y</sub>]</i>?</p>",
+   "choices": [
+    "<i>iσ<sub>z</sub></i>",
+    "<i>-2iσ<sub>z</sub></i>",
+    "<i>0</i>",
+    "<i>2iσ<sub>z</sub></i>"
+   ]
+  },
+  {
+   "id": "MCQ-28",
+   "page": 9,
+   "prompt": "<p>For a Hermitian matrix, what is special about its Pauli coefficients?</p>",
+   "choices": [
+    "They can all be chosen real.",
+    "They must all be imaginary.",
+    "Only the identity coefficient is real.",
+    "They are undefined when off-diagonal entries are nonzero."
+   ]
+  },
+  {
+   "id": "MCQ-29",
+   "page": 9,
+   "prompt": "<p>A state evolves under <i>H</i> and under <i>H+E<sub>0</sub>I</i>. Which observable comparison is unchanged?</p>",
+   "choices": [
+    "Only the trace of the state.",
+    "Every projective measurement probability at the same elapsed time.",
+    "Only measurements in the energy basis.",
+    "No comparison is unchanged."
+   ]
+  },
+  {
+   "id": "MCQ-30",
+   "page": 10,
+   "prompt": "<p>For this spin Hamiltonian, if <i>B<sub>x</sub>=0</i> and <i>B<sub>y</sub>≠0</i>, how are <i>H<sub>12</sub></i> and <i>H<sub>21</sub></i> related?</p>",
+   "choices": [
+    "They are complex conjugates with opposite imaginary signs.",
+    "They are both zero.",
+    "They are equal real numbers.",
+    "They differ in magnitude."
+   ]
+  },
+  {
+   "id": "MCQ-31",
+   "page": 10,
+   "prompt": "<p>For matrix elements <i>M<sub>ij</sub>=</i>⟨ <i>i|M̂|j</i>⟩, what does column <i>j</i> represent?</p>",
+   "choices": [
+    "The components of the operator acting on the jth basis ket.",
+    "The probabilities of every measurement.",
+    "The jth eigenvalue repeated.",
+    "The complex conjugate of the state."
+   ]
+  },
+  {
+   "id": "MCQ-32",
+   "page": 10,
+   "prompt": "<p>Projecting <i>i</i>ℏ<i>|(d(ψ)/dt)</i>⟩<i>=H|ψ</i>⟩ with ⟨ <i>k|</i> gives what?</p>",
+   "choices": [
+    "<i>i</i>ℏ <i>C<sub>k</sub>=H<sub>kk</sub></i> only",
+    "<i>(d(C)/dt)<sub>k</sub>=|C<sub>k</sub>|<sup>2</sup></i>",
+    "<i>H|k</i>⟩<i>=0</i>",
+    "<i>i</i>ℏ<i>(d(C)/dt)<sub>k</sub>=Σ<sub>j</sub>H<sub>kj</sub>C<sub>j</sub></i>"
+   ]
+  },
+  {
+   "id": "MCQ-33",
+   "page": 10,
+   "prompt": "<p>How does <i>σ<sub>y</sub>σ<sub>x</sub></i> compare with <i>σ<sub>x</sub>σ<sub>y</sub></i>?</p>",
+   "choices": [
+    "Nothing ever changes.",
+    "The result changes sign for distinct Pauli components.",
+    "Only the norm changes.",
+    "The state becomes unphysical."
+   ]
+  },
+  {
+   "id": "MCQ-34",
+   "page": 10,
+   "prompt": "<p>A Bloch vector begins perpendicular to the axis. What is its motion?</p>",
+   "choices": [
+    "It moves radially outward.",
+    "It remains fixed for every Hamiltonian.",
+    "It rotates around that axis at the eigenvalue-gap frequency.",
+    "It jumps randomly between poles."
+   ]
+  },
+  {
+   "id": "MCQ-35",
+   "page": 11,
+   "prompt": "<p>Which term in <i>H=Aσ<sub>z</sub>+μEσ<sub>x</sub></i> mixes the chosen inversion-energy basis?</p>",
+   "choices": [
+    "<i>Aσ<sub>z</sub></i>",
+    "A common identity shift.",
+    "<i>μEσ<sub>x</sub></i>",
+    "The normalization constant."
+   ]
+  },
+  {
+   "id": "MCQ-36",
+   "page": 11,
+   "prompt": "<p>A photon in <i>|x'</i>⟩<i>=cosθ|x</i>⟩<i>+sinθ|y</i>⟩ reaches an x polarizer. What is its transmission probability?</p>",
+   "choices": [
+    "<i>cosθ</i>",
+    "<i>cos<sup>2</sup>θ</i>",
+    "<i>sin<sup>2</sup>(θ/2)</i>",
+    "<i>1/2</i> for every angle"
+   ]
+  },
+  {
+   "id": "MCQ-37",
+   "page": 11,
+   "prompt": "<p>How does the same three-quarter polarizer probability appear for a bright classical beam?</p>",
+   "choices": [
+    "Every photon splits into fractions.",
+    "Classical intensity becomes independent of angle.",
+    "The photon energy changes continuously.",
+    "The ensemble transmitted energy approaches the same three-quarter fraction."
+   ]
+  },
+  {
+   "id": "MCQ-38",
+   "page": 11,
+   "prompt": "<p>What linear-basis probability does <i>|R</i>⟩ give for x?</p>",
+   "choices": [
+    "<i>1/2</i>",
+    "<i>1</i>",
+    "<i>0</i>",
+    "<i>1/4</i>"
+   ]
+  },
+  {
+   "id": "MCQ-39",
+   "page": 11,
+   "prompt": "<p>Can <i>|R</i>⟩<i>,|L</i>⟩ serve as a complete basis for fixed momentum?</p>",
+   "choices": [
+    "No, because circular polarization is classical only.",
+    "Only if a longitudinal state is added.",
+    "Only for two photons.",
+    "Yes, because they are normalized, orthogonal, and span the two transverse states."
+   ]
+  },
+  {
+   "id": "MCQ-40",
+   "page": 12,
+   "prompt": "<p>Under a transverse-axis rotation by <i>θ</i>, why can a coherent linear superposition of right and left helicity change its labeled axis?</p>",
+   "choices": [
+    "Global phases become probabilities.",
+    "The photon acquires a longitudinal mode.",
+    "Right and left components gain opposite phases, changing their relative phase.",
+    "The norm changes."
+   ]
+  },
+  {
+   "id": "MCQ-41",
+   "page": 12,
+   "prompt": "<p>Why can <i>K<sup>0</sup></i> decay to two pions only through a weak process in the chapter's simplified neutral-kaon description?</p>",
+   "choices": [
+    "The final pions have zero strangeness, so the decay changes strangeness.",
+    "The decay violates electric charge.",
+    "Pions are baryons.",
+    "The kaon has no energy."
+   ]
+  },
+  {
+   "id": "MCQ-42",
+   "page": 12,
+   "prompt": "<p>A neutral kaon is produced with a <i>Λ<sup>0</sup></i> from an initially nonstrange strong reaction. Which state is tagged?</p>",
+   "choices": [
+    "<i>K̄<sup>0</sup></i> with <i>-1</i>",
+    "An equal incoherent mixture.",
+    "<i>K<sup>0</sup></i> with strangeness <i>+1</i>",
+    "No neutral kaon can be produced."
+   ]
+  },
+  {
+   "id": "MCQ-43",
+   "page": 12,
+   "prompt": "<p>An initial <i>K<sup>0</sup></i> is what combination of <i>K<sub>1</sub>,K<sub>2</sub></i>?</p>",
+   "choices": [
+    "Only <i>K<sub>1</sub></i>.",
+    "Only <i>K<sub>2</sub></i>.",
+    "An equal coherent sum.",
+    "An incoherent fifty-fifty mixture."
+   ]
+  },
+  {
+   "id": "MCQ-44",
+   "page": 12,
+   "prompt": "<p>For an eigencomponent with amplitude factor <i>e<sup>−iα t</sup>e<sup>−β t</sup></i>, what is its survival probability?</p>",
+   "choices": [
+    "<i>e<sup>−β t</sup></i>",
+    "<i>e<sup>−2β t</sup></i>",
+    "<i>e<sup>+2β t</sup></i>",
+    "<i>cos<sup>2</sup>α t</i>"
+   ]
+  },
+  {
+   "id": "MCQ-45",
+   "page": 13,
+   "prompt": "<p>Where is full probability conservation restored?</p>",
+   "choices": [
+    "By renormalizing the surviving kaons at every instant and ignoring decays.",
+    "By making beta negative.",
+    "By deleting the imaginary part without changing data.",
+    "In an enlarged state space that includes all decay products."
+   ]
+  },
+  {
+   "id": "MCQ-46",
+   "page": 13,
+   "prompt": "<p>In the kaon factor <i>e<sup>−β t</sup>e<sup>−iα t</sup></i>, what remains when <i>β=0</i> but <i>α≠0</i>?</p>",
+   "choices": [
+    "Irreversible exponential growth.",
+    "No relative phase at all.",
+    "Coherent oscillation controlled by alpha.",
+    "Immediate permanent conversion."
+   ]
+  },
+  {
+   "id": "MCQ-47",
+   "page": 13,
+   "prompt": "<p>After finding an energy root, what must be found next?</p>",
+   "choices": [
+    "A probability equal to the energy.",
+    "A new arbitrary Hamiltonian.",
+    "A nonzero normalized eigenvector solving <i>(H-EI)a=0</i>.",
+    "Only the trace."
+   ]
+  },
+  {
+   "id": "MCQ-48",
+   "page": 13,
+   "prompt": "<p>What follows for eigenstates with unequal energies?</p>",
+   "choices": [
+    "They must be identical.",
+    "Their inner product is zero.",
+    "Their energies average to zero.",
+    "They cannot be normalized."
+   ]
+  },
+  {
+   "id": "MCQ-49",
+   "page": 13,
+   "prompt": "<p>How can a useful orthonormal basis be chosen inside a degenerate Hamiltonian eigenspace?</p>",
+   "choices": [
+    "Change the Hamiltonian entries arbitrarily.",
+    "Discard all but one state.",
+    "Orthogonalize and normalize independent eigenvectors, or diagonalize a commuting observable there.",
+    "Make their norms infinite."
+   ]
+  },
+  {
+   "id": "MCQ-50",
+   "page": 14,
+   "prompt": "<p>Which angle appears in linear-polarizer amplitudes?</p>",
+   "choices": [
+    "The full angle between polarization axes.",
+    "Always half the angle.",
+    "Twice the angle in the amplitude.",
+    "No geometric angle."
+   ]
+  },
+  {
+   "id": "FRQ-01",
+   "page": 14,
+   "title": "Pauli-basis reconstruction",
+   "prompt": "<p>In the ordered basis <i>|1</i>⟩<i>,|2</i>⟩, a measured Hamiltonian is <i>H=((3,1-2i),(1+2i,-1)) eV</i>. Write <i>H=h<sub>0</sub>I+h<sub>x</sub>σ<sub>x</sub>+h<sub>y</sub>σ<sub>y</sub>+h<sub>z</sub>σ<sub>z</sub></i>. A second convention rephases only the second basis ket as <i>|2'</i>⟩<i>=e<sup>iπ/3</sup>|2</i>⟩.</p><p><b>(a) (3 points)</b> Determine the four real Pauli coefficients, including units.</p><p><b>(b) (3 points)</b> Reconstruct every entry of <i>H</i> from those coefficients.</p><p><b>(c) (3 points)</b> Use the Pauli square identity to find both energy eigenvalues.</p><p><b>(d) (3 points)</b> Find the rephased off-diagonal entries and name four spectral or probabilistic invariants.</p>"
+  },
+  {
+   "id": "FRQ-02",
+   "page": 14,
+   "title": "Pauli products and pulse order",
+   "prompt": "<p>Let <i>X=σ<sub>x</sub></i>, <i>Y=σ<sub>y</sub></i>, and <i>Z=σ<sub>z</sub></i> in the ordered basis <i>|+z</i>⟩<i>,|-z</i>⟩. Sequence A applies <i>X</i> and then <i>Y</i>, so its product is <i>YX</i>. Sequence B applies <i>Y</i> and then <i>X</i>, so its product is <i>XY</i>. In a reference interferometer, one arm returns <i>i|+z</i>⟩; the other applies one sequence to <i>|+z</i>⟩, and the bright-port amplitude is half the sum of the two arm kets.</p><p><b>(a) (3 points)</b> Apply sequence A to each z-basis ket.</p><p><b>(b) (3 points)</b> Apply sequence B to each z-basis ket and compare the two operators.</p><p><b>(c) (3 points)</b> Calculate <i>[X,Y]</i> and <i>{X,Y}</i>.</p><p><b>(d) (3 points)</b> Calculate the bright-port probability for sequence A and for sequence B in the stated interferometer.</p>"
+  },
+  {
+   "id": "FRQ-03",
+   "page": 14,
+   "title": "Magnetic Hamiltonian audit",
+   "prompt": "<p>A spin-one-half magnetic moment has <i>H=-μ</i> <b><i>σ</i></b> <i>·</i> <b><i>B</i></b>, where <i>μ&gt;0</i> and <b><i>B</i></b> <i>=B(sinθcosφ,sinθsinφ,cosθ)</i> with <i>B&gt;0</i>. Use the ordered z basis and define <i>|</i> <b><i>n</i></b> <i>,+</i>⟩ by <i>(</i> <b><i>n</i></b> <i>·</i> <b><i>σ</i></b> <i>)|</i> <b><i>n</i></b> <i>,+</i>⟩<i>=|</i> <b><i>n</i></b> <i>,+</i>⟩.</p><p><b>(a) (3 points)</b> Write the complete z-basis matrix for <i>H</i> and verify Hermiticity.</p><p><b>(b) (3 points)</b> Find the two energies without expanding a quadratic determinant.</p><p><b>(c) (3 points)</b> Give normalized eigenkets for both energies in the stated phase convention.</p><p><b>(d) (3 points)</b> Reverse <b><i>B</i></b> while keeping laboratory z labels fixed; state what changes and what does not.</p>"
+  },
+  {
+   "id": "FRQ-04",
+   "page": 15,
+   "title": "From components to a moving basis",
+   "prompt": "<p>In a fixed orthonormal basis <i>|i</i>⟩, define <i>C<sub>i</sub>=</i>⟨ <i>i|ψ</i>⟩ and <i>H<sub>ij</sub>=</i>⟨ <i>i|H|j</i>⟩. Later use moving basis kets <i>|i(t)</i>⟩<i>=W(t)|i(0)</i>⟩, where <i>W(t)</i> is unitary and the moving components form the column <i>C(t)=W</i><sup>†</sup><i>(t)|ψ(t)</i>⟩. For a numerical check take <i>H=0</i> and <i>W(t)=e<sup>−iω tσ</sup><sub>z</sub><sup>/2</sup></i>.</p><p><b>(a) (3 points)</b> Derive the abstract ket equation from the fixed-basis component equations.</p><p><b>(b) (3 points)</b> Project the ket equation back onto ⟨ <i>k|</i> and recover the kth component equation.</p><p><b>(c) (3 points)</b> Derive the exact effective Hamiltonian governing the moving components.</p><p><b>(d) (3 points)</b> Evaluate that effective Hamiltonian for the supplied W and explain the apparent evolution when the physical ket is constant.</p>"
+  },
+  {
+   "id": "FRQ-05",
+   "page": 15,
+   "title": "Operator action and Bloch expectations",
+   "prompt": "<p>In the ordered basis <i>|+z</i>⟩<i>,|-z</i>⟩, let <i>|ψ</i>⟩<i>=(√(3)/2)|+z</i>⟩<i>+(i/2)|-z</i>⟩. Use the Pauli matrices printed in the chapter.</p><p><b>(a) (3 points)</b> Calculate <i>σ<sub>x</sub>|ψ</i>⟩, <i>σ<sub>y</sub>|ψ</i>⟩, and <i>σ<sub>z</sub>|ψ</i>⟩.</p><p><b>(b) (3 points)</b> Calculate <i>σ<sub>x</sub>σ<sub>y</sub>|ψ</i>⟩ and <i>σ<sub>y</sub>σ<sub>x</sub>|ψ</i>⟩.</p><p><b>(c) (3 points)</b> Find ⟨<i>σ<sub>x</sub></i>⟩, ⟨<i>σ<sub>y</sub></i>⟩, and ⟨<i>σ<sub>z</sub></i>⟩.</p><p><b>(d) (3 points)</b> Verify normalization and the pure-state Bloch-length condition, then identify the Bloch polar and azimuthal angles.</p>"
+  },
+  {
+   "id": "FRQ-06",
+   "page": 15,
+   "title": "Short-time unitarity and loss",
+   "prompt": "<p>A closed two-state system has <i>H=((Δ,g),(g,-Δ))</i>, where <i>Δ</i> and <i>g</i> are real energies, and <i>U<sub>δ t</sub>=I-iHδ t/</i>ℏ. For an open reduced model replace H by <i>H<sub>eff</sub>=H-i</i>ℏ<i>Γ|2</i>⟩⟨<i>2|/2</i>, with <i>Γ&gt;0</i>.</p><p><b>(a) (3 points)</b> Starting in <i>|1</i>⟩, find the leading transition amplitude and probability for outcome <i>|2</i>⟩.</p><p><b>(b) (3 points)</b> Compute <i>U<sub>δ t</sub></i><sup>†</sup> <i>U<sub>δ t</sub></i> and state what is guaranteed through first order.</p><p><b>(c) (3 points)</b> Find the exact closed-system propagator for constant H.</p><p><b>(d) (3 points)</b> For the open model, derive the instantaneous rate of change of retained norm for a state with amplitude <i>C<sub>2</sub></i>.</p>"
+  },
+  {
+   "id": "FRQ-07",
+   "page": 15,
+   "title": "Fully specified pulse sequence",
+   "prompt": "<p>Use <i>R<sub>n</sub>(ϑ)=cos(ϑ/2)I-isin(ϑ/2)σ<sub>n</sub></i> in the ordered z basis. A spin starts in <i>|+z</i>⟩, receives <i>R<sub>y</sub>(π/2)</i>, then <i>R<sub>z</sub>(π)</i>, and is measured by ideal x and z analyzers. A second run reverses the two pulses.</p><p><b>(a) (3 points)</b> Write both pulse matrices and the correctly ordered product for the first run.</p><p><b>(b) (3 points)</b> Find the final ket for the first run, keeping any global phase until the end.</p><p><b>(c) (3 points)</b> Calculate all x- and z-analyzer probabilities for the first run.</p><p><b>(d) (3 points)</b> Find the reversed-order final ket and its x-analyzer probabilities; explain the difference.</p>"
+  },
+  {
+   "id": "FRQ-08",
+   "page": 16,
+   "title": "Ammonia as a controlled pseudospin",
+   "prompt": "<p>In the inversion-doublet basis, an ammonia molecule is modeled by <i>H<sub>s</sub>=E<sub>0</sub>I+Aσ<sub>z</sub>+μE<sub>s</sub>σ<sub>x</sub></i>, where A, <i>μE<sub>s</sub></i>, and E0 are real energies. Define <i>Ω<sub>s</sub>=√(A<sup>2</sup>+μ<sup>2</sup>E<sub>s</sub><sup>2</sup>)</i> and <i>tanθ<sub>s</sub>=μE<sub>s</sub>/A</i>. A weak drive adds <i>V(t)=μδEcos(ω t)σ<sub>x</sub></i>.</p><p><b>(a) (3 points)</b> Identify the representative axes and explain the role of E0.</p><p><b>(b) (3 points)</b> Find the static energies and normalized eigenkets in terms of <i>θ<sub>s</sub></i>.</p><p><b>(c) (3 points)</b> State the resonance frequency and the transverse drive matrix-element scale in the static eigenbasis.</p><p><b>(d) (3 points)</b> Evaluate the zero-static-field and large-static-field limits, then name two physical breakdown mechanisms.</p>"
+  },
+  {
+   "id": "FRQ-09",
+   "page": 16,
+   "title": "Sequential linear polarizers",
+   "prompt": "<p>A photon is prepared in <i>|x</i>⟩ and then encounters ideal linear polarizers whose axes are at <i>30<sup>°</sup></i>, <i>60<sup>°</sup></i>, and <i>90<sup>°</sup></i> from x, in that order. Successful transmission through an ideal sheet prepares the sheet-axis state. In a comparison experiment, crossed x and y polarizers are used either alone or with one <i>45<sup>°</sup></i> sheet between them.</p><p><b>(a) (3 points)</b> Write the normalized state after successful passage through each of the three sheets.</p><p><b>(b) (3 points)</b> Find the three conditional transmission amplitudes and probabilities in the first experiment.</p><p><b>(c) (3 points)</b> Calculate the total probability that the original photon exits the final sheet.</p><p><b>(d) (3 points)</b> Calculate transmission for the crossed comparison with and without the intermediate sheet.</p>"
+  },
+  {
+   "id": "FRQ-10",
+   "page": 16,
+   "title": "Circular-linear conversion with a controlled phase",
+   "prompt": "<p>Use <i>|R</i>⟩<i>=(|x</i>⟩<i>+i|y</i>⟩<i>)/√(2)</i> and <i>|L</i>⟩<i>=(|x</i>⟩<i>-i|y</i>⟩<i>)/√(2)</i>. A photon is prepared in <i>|ψ<sub>δ</sub></i>⟩<i>=(|R</i>⟩<i>+e<sup>iδ</sup>|L</i>⟩<i>)/√(2)</i>, where <i>0≤δ≤π</i>. Ideal x and y analyzers are available.</p><p><b>(a) (3 points)</b> Invert the circular definitions to express x and y in the helicity basis.</p><p><b>(b) (3 points)</b> Find the x- and y-analyzer amplitudes for <i>|ψ<sub>δ</sub></i>⟩.</p><p><b>(c) (3 points)</b> Find and normalize both analyzer probabilities; interpret <i>δ=0,π/2,π</i>.</p><p><b>(d) (3 points)</b> Multiply the entire ket by <i>e<sup>iγ</sup></i> and contrast gamma with delta operationally.</p>"
+  },
+  {
+   "id": "FRQ-11",
+   "page": 16,
+   "title": "Helicity under a transverse-frame rotation",
+   "prompt": "<p>Two observers view the same fixed-momentum photon. Their transverse bases obey <i>|x'</i>⟩<i>=cosθ|x</i>⟩<i>+sinθ|y</i>⟩ and <i>|y'</i>⟩<i>=-sinθ|x</i>⟩<i>+cosθ|y</i>⟩. Each defines <i>|R</i>⟩<i>=(|x</i>⟩<i>+i|y</i>⟩<i>)/√(2)</i>, <i>|L</i>⟩<i>=(|x</i>⟩<i>-i|y</i>⟩<i>)/√(2)</i>, and similarly with primes.</p><p><b>(a) (3 points)</b> Verify that the primed linear basis is orthonormal.</p><p><b>(b) (3 points)</b> Derive <i>|R'</i>⟩ and <i>|L'</i>⟩ in terms of the unprimed helicity kets.</p><p><b>(c) (3 points)</b> For a photon prepared in <i>|R</i>⟩, calculate the primed R and L probabilities.</p><p><b>(d) (3 points)</b> Express the unprimed <i>|x</i>⟩ in the primed linear basis and explain why both observers predict the same physical analyzer counts.</p>"
+  },
+  {
+   "id": "FRQ-12",
+   "page": 17,
+   "title": "Photon polarization versus a spinor",
+   "prompt": "<p>Experiment P prepares an x-polarized photon and analyzes along <i>|x<sub>θ</sub></i>⟩<i>=cosθ|x</i>⟩<i>+sinθ|y</i>⟩. Experiment S prepares <i>|+z</i>⟩ for a spin-one-half particle and analyzes the positive state along a direction at polar angle theta and azimuth zero, <i>|+n<sub>θ</sub></i>⟩<i>=cos(θ/2)|+z</i>⟩<i>+sin(θ/2)|-z</i>⟩.</p><p><b>(a) (3 points)</b> Derive the positive-outcome probability in experiment P.</p><p><b>(b) (3 points)</b> Derive the positive-outcome probability in experiment S.</p><p><b>(c) (3 points)</b> Compare the outcomes at <i>θ=π</i> and describe what a <i>2π</i> rotation does to each ket.</p><p><b>(d) (3 points)</b> Explain why the photon has no third longitudinal polarization here and give one direct experimental discrimination.</p>"
+  },
+  {
+   "id": "FRQ-13",
+   "page": 17,
+   "title": "Strangeness bookkeeping",
+   "prompt": "<p>Use the assignments <i>π<sup>−</sup>:(Q,B,S)=(-1,0,0)</i>, <i>π<sup>+</sup>:(+1,0,0)</i>, <i>p:(+1,1,0)</i>, <i>n:(0,1,0)</i>, <i>Λ<sup>0</sup>:(0,1,-1)</i>, <i>K<sup>0</sup>:(0,0,+1)</i>, and <i>K̄<sup>0</sup>:(0,0,-1)</i>. Test I: <i>π<sup>−</sup>+p→Λ<sup>0</sup>+K<sup>0</sup></i>; II: <i>π<sup>−</sup>+p→Λ<sup>0</sup>+K̄<sup>0</sup></i>; III: <i>π<sup>−</sup>+p→ n+K<sup>0</sup></i>; IV: <i>K<sup>0</sup>→π<sup>+</sup>+π<sup>−</sup></i>. Assume strong reactions conserve Q, B, and S, while weak decay may change S.</p><p><b>(a) (3 points)</b> Tabulate total Q, B, and S on both sides of reactions I through III.</p><p><b>(b) (3 points)</b> Classify which of I through III can be strong under the stated rules.</p><p><b>(c) (3 points)</b> Explain how observing the Lambda in reaction I tags the neutral-kaon flavor.</p><p><b>(d) (3 points)</b> Audit reaction IV and identify the interaction type and the quantum number that changes.</p>"
+  },
+  {
+   "id": "FRQ-14",
+   "page": 17,
+   "title": "Neutral-kaon diagonalization with dimensions",
+   "prompt": "<p>In the ordered flavor basis <i>|K<sup>0</sup></i>⟩<i>,|K̄<sup>0</sup></i>⟩, use <i>H<sub>eff</sub>=E<sub>0</sub>I+A((1,1),(1,1))</i>, where E0 is a real energy and <i>2A=</i>ℏ<i>(α-iβ)</i> with <i>α</i> and <i>β&gt;0</i> in inverse seconds. Work within the chapter's reduced historical model.</p><p><b>(a) (3 points)</b> Find and normalize both eigenvectors and give their complex energy eigenvalues.</p><p><b>(b) (3 points)</b> Write the exact time factor for each eigencomponent.</p><p><b>(c) (3 points)</b> Find the survival law and mean lifetime of the decaying eigencomponent.</p><p><b>(d) (3 points)</b> Explain the missing norm and state one limitation of the two-state effective description.</p>"
+  },
+  {
+   "id": "FRQ-15",
+   "page": 17,
+   "title": "Kaon conversion probability",
+   "prompt": "<p>Use the kaon model <i>|K<sub>1</sub></i>⟩<i>=(|K<sup>0</sup></i>⟩<i>+|K̄<sup>0</sup></i>⟩<i>)/√(2)</i>, <i>|K<sub>2</sub></i>⟩<i>=(|K<sup>0</sup></i>⟩<i>-|K̄<sup>0</sup></i>⟩<i>)/√(2)</i>, with K1 factor <i>f(t)=e<sup>−β t</sup>e<sup>−iα t</sup></i> and K2 factor one after a common phase is removed. At t=0 a strong reaction prepares exactly <i>|K<sup>0</sup></i>⟩.</p><p><b>(a) (3 points)</b> Resolve the initial flavor ket into K1 and K2.</p><p><b>(b) (3 points)</b> Derive both time-dependent flavor amplitudes.</p><p><b>(c) (3 points)</b> Calculate the two unconditional retained flavor probabilities.</p><p><b>(d) (3 points)</b> Check t=0, beta=0, long-time, and short-time limits and interpret each.</p>"
+  },
+  {
+   "id": "FRQ-16",
+   "page": 18,
+   "title": "Decay and conditional flavor probability",
+   "prompt": "<p>Continue the kaon model with <i>f=e<sup>−β t</sup>e<sup>−iα t</sup></i>, <i>C<sub>K</sub>=(f+1)/2</i>, and <i>C<sub>K̄</sub>=(f-1)/2</i>. A detector has flavor-tag efficiencies <i>η<sub>K</sub></i> and <i>η<sub>K̄</sub></i>, both between zero and one, and records only kaons that survive to time t.</p><p><b>(a) (3 points)</b> Derive the total retained probability and the probability already lost to omitted decay channels.</p><p><b>(b) (3 points)</b> Relate beta to the lifetime of the decaying eigencomponent and explain why total retained probability does not share one pure exponential.</p><p><b>(c) (3 points)</b> Derive the conditional antiparticle fraction among all surviving kaons for ideal equal efficiencies.</p><p><b>(d) (3 points)</b> Derive the measured antiparticle fraction for unequal efficiencies and identify the unbiased limit.</p>"
+  },
+  {
+   "id": "FRQ-17",
+   "page": 18,
+   "title": "A solvable three-state chain",
+   "prompt": "<p>In the ordered basis <i>|1</i>⟩<i>,|2</i>⟩<i>,|3</i>⟩, let <i>H=</i>ℏ<i>Ω((0,1,0),(1,0,1),(0,1,0))</i> with <i>Ω&gt;0</i>. At t=0 the system is localized in <i>|1</i>⟩.</p><p><b>(a) (3 points)</b> Find all three energies and normalized eigenvectors.</p><p><b>(b) (3 points)</b> Expand <i>|1</i>⟩ in that eigenbasis and evolve it.</p><p><b>(c) (3 points)</b> Derive the exact transition probability <i>P<sub>3</sub>(t)</i> and find the first time of complete transfer.</p><p><b>(d) (3 points)</b> Identify the dark eigenstate and predict evolution if that state is prepared initially.</p>"
+  },
+  {
+   "id": "FRQ-18",
+   "page": 18,
+   "title": "Hermitian spectral theorem",
+   "prompt": "<p>Let H be a finite-dimensional Hermitian Hamiltonian. Suppose <i>H|n</i>⟩<i>=E<sub>n</sub>|n</i>⟩ and <i>H|m</i>⟩<i>=E<sub>m</sub>|m</i>⟩, with both kets normalized but with no assumption that their components are real.</p><p><b>(a) (3 points)</b> Take the adjoint of the nth eigenvalue equation carefully.</p><p><b>(b) (3 points)</b> Prove that <i>E<sub>n</sub></i> is real.</p><p><b>(c) (3 points)</b> Prove that eigenstates with <i>E<sub>m</sub>≠ E<sub>n</sub></i> are orthogonal.</p><p><b>(d) (3 points)</b> State precisely why the argument does not force two same-energy eigenvectors to be orthogonal and how an orthonormal basis is nevertheless obtained.</p>"
+  },
+  {
+   "id": "FRQ-19",
+   "page": 18,
+   "title": "Concrete degenerate subspace",
+   "prompt": "<p>Let <i>H=((E,0,0),(0,E,0),(0,0,F))</i> with real <i>E≠ F</i>. A numerical routine returns normalized E-eigenvectors <i>|u</i>⟩<i>=(1,0,0)<sup>T</sup></i> and <i>|v</i>⟩<i>=(1,1,0)<sup>T</sup>/√(2)</i>. Also define <i>Q=((1,0,0),(0,-1,0),(0,0,0))</i>.</p><p><b>(a) (3 points)</b> Verify that u and v are E-eigenvectors and calculate their overlap.</p><p><b>(b) (3 points)</b> Apply Gram-Schmidt to obtain an orthonormal E-eigenbasis.</p><p><b>(c) (3 points)</b> Construct the projector onto the E eigenspace and verify its action on an arbitrary vector.</p><p><b>(d) (3 points)</b> Show that Q commutes with H and explain how Q selects a preferred basis within the degenerate space.</p>"
+  },
+  {
+   "id": "FRQ-20",
+   "page": 19,
+   "title": "General state evolution and time averaging",
+   "prompt": "<p>A three-state Hamiltonian has orthonormal eigenkets <i>|1</i>⟩<i>,|2</i>⟩<i>,|3</i>⟩ with energies <i>0,Δ,2Δ</i>, where <i>Δ&gt;0</i>. Prepare <i>|ψ(0)</i>⟩<i>=(|1</i>⟩<i>+|2</i>⟩<i>+|3</i>⟩<i>)/√(3)</i> and measure the detector ray <i>|d</i>⟩<i>=(|1</i>⟩<i>-|3</i>⟩<i>)/√(2)</i>. In the final part, elapsed time is Gaussian with mean <i>t<sub>0</sub></i> and standard deviation s.</p><p><b>(a) (3 points)</b> Give the three expansion coefficients and write the evolved ket.</p><p><b>(b) (3 points)</b> Derive the detector amplitude ⟨ <i>d|ψ(t)</i>⟩.</p><p><b>(c) (3 points)</b> Find the exact detector probability and its maximum value and first maximum time.</p><p><b>(d) (3 points)</b> Average the probability over the stated Gaussian time uncertainty and give the broad-uncertainty limit.</p>"
+  }
+ ]
+});

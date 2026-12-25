@@ -1,0 +1,674 @@
+Feynman.add('1-21', 'practice', {
+ "questions": [
+  {
+   "id": "MCQ-01",
+   "page": 4,
+   "prompt": "<p>Which statement correctly describes a differential equation?</p>",
+   "choices": [
+    "It can contain only numbers and unknown constants.",
+    "It relates an unknown function to one or more of its derivatives.",
+    "It is linear whenever its graph is a straight line.",
+    "It never requires initial data."
+   ]
+  },
+  {
+   "id": "MCQ-02",
+   "page": 4,
+   "prompt": "<p>Which equation is linear and homogeneous in <i>x(t)</i>?</p>",
+   "choices": [
+    "<i>x''+x<sup>2</sup>=0</i>",
+    "<i>x''+x=3cos t</i>",
+    "<i>xx''+x=0</i>",
+    "<i>x''+4x=0</i>"
+   ]
+  },
+  {
+   "id": "MCQ-03",
+   "page": 5,
+   "prompt": "<p>If <i>x<sub>1</sub></i> and <i>x<sub>2</sub></i> solve <i>x''+9x=0</i>, which function must also solve it?</p>",
+   "choices": [
+    "<i>5x<sub>1</sub>-2x<sub>2</sub></i>",
+    "<i>x<sub>1</sub>x<sub>2</sub></i>",
+    "<i>x<sub>1</sub><sup>2</sup>+x<sub>2</sub> <sup>2</sup></i>",
+    "<i>x<sub>1</sub>+3</i>"
+   ]
+  },
+  {
+   "id": "MCQ-04",
+   "page": 5,
+   "prompt": "<p>If <i>x<sub>p</sub></i> solves <i>L[x]=F(t)</i> and <i>x<sub>h</sub></i> solves <i>L[x]=0</i> for a linear operator <i>L</i>, what does <i>x<sub>p</sub>+x<sub>h</sub></i> solve?</p>",
+   "choices": [
+    "<i>L[x]=0</i>",
+    "<i>L[x]=2F(t)</i>",
+    "<i>L[x]=F(t)</i>",
+    "No definite equation follows."
+   ]
+  },
+  {
+   "id": "MCQ-05",
+   "page": 5,
+   "prompt": "<p>Why does a second-order oscillator equation normally require two initial data?</p>",
+   "choices": [
+    "Every derivative introduces a new physical force.",
+    "Time must be specified twice.",
+    "Its general solution contains two independent constants.",
+    "Two data make every nonlinear model exact."
+   ]
+  },
+  {
+   "id": "MCQ-06",
+   "page": 5,
+   "prompt": "<p>Which proposed function solves <i>x''+16x=0</i>?</p>",
+   "choices": [
+    "<i>x=3cos4t</i>",
+    "<i>x=3cos16t</i>",
+    "<i>x=3e<sup>4t</sup></i>",
+    "<i>x=3t<sup>2</sup></i>"
+   ]
+  },
+  {
+   "id": "MCQ-07",
+   "page": 5,
+   "prompt": "<p>Which feature makes <i>x''+ω<sub>0</sub><sup>2</sup>x+α x<sup>3</sup>=0</i> nonlinear?</p>",
+   "choices": [
+    "It contains a second derivative.",
+    "It contains a constant coefficient.",
+    "Its right side is zero.",
+    "It contains the third power of the unknown function."
+   ]
+  },
+  {
+   "id": "MCQ-08",
+   "page": 5,
+   "prompt": "<p>For <i>x''+9x=20cos2t</i>, which is a valid particular-solution trial away from resonance?</p>",
+   "choices": [
+    "<i>Ct<sup>2</sup></i>",
+    "<i>Ccos2t</i>",
+    "<i>Ccos3t</i>",
+    "A constant <i>C</i>"
+   ]
+  },
+  {
+   "id": "MCQ-09",
+   "page": 6,
+   "prompt": "<p>Two distinct solutions of the same nonhomogeneous linear equation are subtracted. What equation does their difference satisfy?</p>",
+   "choices": [
+    "The original equation with twice the forcing",
+    "A nonlinear equation",
+    "An equation with constant forcing",
+    "The corresponding homogeneous equation"
+   ]
+  },
+  {
+   "id": "MCQ-10",
+   "page": 6,
+   "prompt": "<p>For <i>x''+25x=0</i>, what is the natural angular frequency?</p>",
+   "choices": [
+    "<i>25 rad s<sup>−1</sup></i>",
+    "<i>5 rad s<sup>−1</sup></i>",
+    "<i>2π/25 rad s<sup>−1</sup></i>",
+    "<i>1/5 rad s<sup>−1</sup></i>"
+   ]
+  },
+  {
+   "id": "MCQ-11",
+   "page": 6,
+   "prompt": "<p>A mass-spring system has <i>m=2.00 kg</i> and <i>k=18.0 N m<sup>−1</sup></i>. What is <i>ω<sub>0</sub></i>?</p>",
+   "choices": [
+    "<i>9.00 rad s<sup>−1</sup></i>",
+    "<i>6.00 rad s<sup>−1</sup></i>",
+    "<i>3.00 rad s<sup>−1</sup></i>",
+    "<i>0.333 rad s<sup>−1</sup></i>"
+   ]
+  },
+  {
+   "id": "MCQ-12",
+   "page": 6,
+   "prompt": "<p>In the model <i>F<sub>s</sub>=-kx</i>, what does the minus sign mean?</p>",
+   "choices": [
+    "The spring force points opposite the displacement from equilibrium.",
+    "The force magnitude is negative.",
+    "The stiffness must be negative.",
+    "The spring removes mechanical energy every cycle."
+   ]
+  },
+  {
+   "id": "MCQ-13",
+   "page": 6,
+   "prompt": "<p>If the mass of an ideal mass-spring oscillator is quadrupled while <i>k</i> is unchanged, what happens to its period?</p>",
+   "choices": [
+    "It doubles.",
+    "It halves.",
+    "It becomes four times larger.",
+    "It is unchanged."
+   ]
+  },
+  {
+   "id": "MCQ-14",
+   "page": 7,
+   "prompt": "<p>If the stiffness of an ideal oscillator is increased by a factor of nine with mass fixed, what happens to its natural frequency?</p>",
+   "choices": [
+    "It is divided by nine.",
+    "It is divided by three.",
+    "It is multiplied by three.",
+    "It is multiplied by nine."
+   ]
+  },
+  {
+   "id": "MCQ-15",
+   "page": 7,
+   "prompt": "<p>At the positive turning point of an ideal oscillator, which statement is correct?</p>",
+   "choices": [
+    "Velocity and acceleration are both zero.",
+    "Velocity is zero and acceleration points toward equilibrium.",
+    "Speed and kinetic energy are maximal.",
+    "Force points away from equilibrium."
+   ]
+  },
+  {
+   "id": "MCQ-16",
+   "page": 7,
+   "prompt": "<p>At equilibrium during ideal harmonic motion, which quantity has maximum magnitude?</p>",
+   "choices": [
+    "Spring potential energy",
+    "Displacement",
+    "Restoring acceleration",
+    "Speed"
+   ]
+  },
+  {
+   "id": "MCQ-17",
+   "page": 7,
+   "prompt": "<p>An oscillator has amplitude <i>C</i>. At <i>x=C/2</i>, what fraction of its total energy is spring potential energy?</p>",
+   "choices": [
+    "<i>1/2</i>",
+    "<i>1/4</i>",
+    "<i>3/4</i>",
+    "<i>1/8</i>"
+   ]
+  },
+  {
+   "id": "MCQ-18",
+   "page": 7,
+   "prompt": "<p>For fixed <i>m</i> and <i>k</i>, how does the total energy of an ideal oscillator scale with amplitude <i>C</i>?</p>",
+   "choices": [
+    "It is proportional to <i>C</i>.",
+    "It is independent of <i>C</i>.",
+    "It is proportional to <i>1/C</i>.",
+    "It is proportional to <i>C<sup>2</sup></i>."
+   ]
+  },
+  {
+   "id": "MCQ-19",
+   "page": 8,
+   "prompt": "<p>Why is harmonic motion common near a stable equilibrium?</p>",
+   "choices": [
+    "Every potential is exactly quadratic.",
+    "Friction always vanishes near equilibrium.",
+    "The leading nonconstant term of a smooth potential near a nondegenerate minimum is quadratic.",
+    "All restoring forces are fundamental forces."
+   ]
+  },
+  {
+   "id": "MCQ-20",
+   "page": 8,
+   "prompt": "<p>Which observation most directly tests whether a pendulum is in its small-angle harmonic regime?</p>",
+   "choices": [
+    "Confirm that its bob has mass.",
+    "Measure whether its period remains constant as amplitude is varied modestly.",
+    "Verify that gravity points downward.",
+    "Measure only one crossing time at one amplitude."
+   ]
+  },
+  {
+   "id": "MCQ-21",
+   "page": 8,
+   "prompt": "<p>For <i>x=Ccosω<sub>0</sub>t</i>, which expression gives velocity?</p>",
+   "choices": [
+    "<i>v=Csinω<sub>0</sub>t</i>",
+    "<i>v=ω<sub>0</sub>Ccosω<sub>0</sub>t</i>",
+    "<i>v=-ω<sub>0</sub>Csinω<sub>0</sub>t</i>",
+    "<i>v=-ω<sub>0</sub><sup>2</sup>Ccosω<sub>0</sub>t</i>"
+   ]
+  },
+  {
+   "id": "MCQ-22",
+   "page": 8,
+   "prompt": "<p>For simple harmonic motion, acceleration is</p>",
+   "choices": [
+    "always parallel to velocity.",
+    "constant in time.",
+    "proportional to speed.",
+    "equal to <i>-ω<sub>0</sub><sup>2</sup>x</i>."
+   ]
+  },
+  {
+   "id": "MCQ-23",
+   "page": 8,
+   "prompt": "<p>Uniform circular motion projects onto a diameter as</p>",
+   "choices": [
+    "constant-speed straight motion.",
+    "simple harmonic motion.",
+    "constant acceleration without reversal.",
+    "exponential decay."
+   ]
+  },
+  {
+   "id": "MCQ-24",
+   "page": 9,
+   "prompt": "<p>A quarter-cycle phase shift equals</p>",
+   "choices": [
+    "<i>π/2</i> radians.",
+    "<i>π/4</i> radians.",
+    "<i>π</i> radians.",
+    "<i>2π</i> radians."
+   ]
+  },
+  {
+   "id": "MCQ-25",
+   "page": 9,
+   "prompt": "<p>Two same-frequency sinusoids have amplitudes <i>3</i> and <i>4</i> and differ in phase by <i>π/2</i>. What is the resultant amplitude?</p>",
+   "choices": [
+    "<i>1</i>",
+    "<i>3.5</i>",
+    "<i>7</i>",
+    "<i>5</i>"
+   ]
+  },
+  {
+   "id": "MCQ-26",
+   "page": 9,
+   "prompt": "<p>What curve does an ideal free oscillator trace in an <i>x</i>-versus-<i>v</i> phase plane?</p>",
+   "choices": [
+    "A parabola",
+    "A straight line",
+    "An ellipse",
+    "An outward spiral"
+   ]
+  },
+  {
+   "id": "MCQ-27",
+   "page": 9,
+   "prompt": "<p>At <i>x=C</i> and <i>v=0</i>, in which direction does the phase-plane trajectory initially move?</p>",
+   "choices": [
+    "Toward positive <i>v</i>",
+    "Toward negative <i>v</i>",
+    "Toward larger <i>x</i>",
+    "It remains fixed."
+   ]
+  },
+  {
+   "id": "MCQ-28",
+   "page": 9,
+   "prompt": "<p>What is a phasor in this context?</p>",
+   "choices": [
+    "A compact representation of sinusoidal amplitude and phase",
+    "A new force that physically rotates inside every oscillator",
+    "A measure of dissipated energy only",
+    "A replacement for specifying frequency"
+   ]
+  },
+  {
+   "id": "MCQ-29",
+   "page": 10,
+   "prompt": "<p>For <i>x=Acosω<sub>0</sub>t+Bsinω<sub>0</sub>t</i>, what is <i>x(0)</i>?</p>",
+   "choices": [
+    "<i>A</i>",
+    "<i>B</i>",
+    "<i>A+B</i>",
+    "<i>Bω<sub>0</sub></i>"
+   ]
+  },
+  {
+   "id": "MCQ-30",
+   "page": 10,
+   "prompt": "<p>For the same motion, what is <i>v(0)</i>?</p>",
+   "choices": [
+    "<i>-Aω<sub>0</sub></i>",
+    "<i>Bω<sub>0</sub></i>",
+    "<i>A/ω<sub>0</sub></i>",
+    "<i>A+B</i>"
+   ]
+  },
+  {
+   "id": "MCQ-31",
+   "page": 10,
+   "prompt": "<p>Which formula gives amplitude from initial conditions <i>x<sub>0</sub>,v<sub>0</sub></i>?</p>",
+   "choices": [
+    "<i>C=x<sub>0</sub>+v<sub>0</sub></i>",
+    "<i>C=√(x<sub>0</sub><sup>2</sup>+v<sub>0</sub> <sup>2</sup>)</i>",
+    "<i>C=√(x<sub>0</sub><sup>2</sup>+(v<sub>0</sub>/ω<sub>0</sub>)<sup>2</sup>)</i>",
+    "<i>C=x<sub>0</sub>v<sub>0</sub>/ω<sub>0</sub></i>"
+   ]
+  },
+  {
+   "id": "MCQ-32",
+   "page": 10,
+   "prompt": "<p>Why can a one-argument inverse tangent give a wrong oscillator phase?</p>",
+   "choices": [
+    "Phase has units of length.",
+    "It ignores frequency.",
+    "Tangent is never defined for oscillations.",
+    "It may not distinguish quadrants with the same ratio."
+   ]
+  },
+  {
+   "id": "MCQ-33",
+   "page": 10,
+   "prompt": "<p>When solving a driven initial-value problem, to what motion must the initial conditions be applied?</p>",
+   "choices": [
+    "Only the particular solution",
+    "Only the homogeneous solution",
+    "The total homogeneous-plus-particular solution",
+    "The external force rather than displacement"
+   ]
+  },
+  {
+   "id": "MCQ-34",
+   "page": 11,
+   "prompt": "<p>If two solutions of the same well-posed oscillator equation have identical initial position and velocity, what follows?</p>",
+   "choices": [
+    "They are identical for all later times within the model.",
+    "They differ by an arbitrary sinusoid.",
+    "They agree only after one full period.",
+    "One must have twice the energy."
+   ]
+  },
+  {
+   "id": "MCQ-35",
+   "page": 11,
+   "prompt": "<p>Which effect generally causes long-time phase uncertainty to grow even when initial displacement is accurately measured?</p>",
+   "choices": [
+    "Exact superposition",
+    "Conservation of ideal energy",
+    "Use of radians",
+    "Uncertainty in the natural frequency"
+   ]
+  },
+  {
+   "id": "MCQ-36",
+   "page": 11,
+   "prompt": "<p>For <i>mx''+kx=F<sub>0</sub>cosω t</i>, what is the off-resonance particular amplitude coefficient?</p>",
+   "choices": [
+    "<i>F<sub>0</sub>/(mω<sup>2</sup>+k)</i>",
+    "<i>F<sub>0</sub>/(k-mω<sup>2</sup>)</i>",
+    "<i>F<sub>0</sub>/(mω)</i>",
+    "<i>k/F<sub>0</sub></i>"
+   ]
+  },
+  {
+   "id": "MCQ-37",
+   "page": 11,
+   "prompt": "<p>In the low-frequency limit, the driven response approaches</p>",
+   "choices": [
+    "the static displacement <i>F<sub>0</sub>/k</i>.",
+    "zero at every instant.",
+    "<i>F<sub>0</sub>/(mω<sup>2</sup>)</i> with opposite phase.",
+    "an amplitude independent of force."
+   ]
+  },
+  {
+   "id": "MCQ-38",
+   "page": 11,
+   "prompt": "<p>Above the natural frequency in the ideal undamped formula, a negative response coefficient indicates</p>",
+   "choices": [
+    "negative distance.",
+    "negative mass.",
+    "energy nonconservation.",
+    "a phase reversal of <i>π</i> relative to the force."
+   ]
+  },
+  {
+   "id": "MCQ-39",
+   "page": 12,
+   "prompt": "<p>What produces beats in an undamped driven initial-value solution?</p>",
+   "choices": [
+    "A single constant displacement",
+    "Two nearby frequencies superposed",
+    "An exactly static force",
+    "A negative stiffness only"
+   ]
+  },
+  {
+   "id": "MCQ-40",
+   "page": 12,
+   "prompt": "<p>Two angular frequencies differ by <i>0.50 rad s<sup>−1</sup></i>. What is the beat period?</p>",
+   "choices": [
+    "<i>0.50 s</i>",
+    "<i>2.00 s</i>",
+    "<i>4π s</i>",
+    "<i>2π(0.50) s</i>"
+   ]
+  },
+  {
+   "id": "MCQ-41",
+   "page": 12,
+   "prompt": "<p>At exact resonance in an ideal undamped oscillator, the particular-solution envelope grows approximately</p>",
+   "choices": [
+    "exponentially without a drive.",
+    "as the square of time.",
+    "toward a smaller static value.",
+    "linearly with time."
+   ]
+  },
+  {
+   "id": "MCQ-42",
+   "page": 12,
+   "prompt": "<p>Why does ideal resonant growth not violate energy conservation?</p>",
+   "choices": [
+    "The oscillator creates energy internally.",
+    "The external driver performs positive net work over successive cycles.",
+    "Spring potential energy is defined as negative.",
+    "Energy conservation applies only off resonance."
+   ]
+  },
+  {
+   "id": "MCQ-43",
+   "page": 12,
+   "prompt": "<p>Which neglected effect most directly rounds an ideal resonance singularity into a finite steady peak?</p>",
+   "choices": [
+    "Damping",
+    "The use of angular frequency",
+    "Choosing equilibrium as the origin",
+    "Writing a second-order equation"
+   ]
+  },
+  {
+   "id": "MCQ-44",
+   "page": 13,
+   "prompt": "<p>Cycle-average input power is positive when sinusoidal force has a component</p>",
+   "choices": [
+    "opposite displacement at all times.",
+    "perpendicular to velocity in a phasor diagram.",
+    "in phase with velocity.",
+    "at zero frequency only."
+   ]
+  },
+  {
+   "id": "MCQ-45",
+   "page": 13,
+   "prompt": "<p>At fixed drive frequency in a linear regime, doubling <i>F<sub>0</sub></i> should</p>",
+   "choices": [
+    "leave response amplitude unchanged.",
+    "double response amplitude.",
+    "quadruple response amplitude.",
+    "halve response amplitude."
+   ]
+  },
+  {
+   "id": "MCQ-46",
+   "page": 13,
+   "prompt": "<p>Which experimental result is strongest evidence of amplitude nonlinearity?</p>",
+   "choices": [
+    "Response amplitude is proportional to force over the tested range.",
+    "Repeated readings scatter randomly within uncertainty.",
+    "Natural frequency is reported in radians per second.",
+    "Period or resonance frequency changes systematically with oscillation amplitude."
+   ]
+  },
+  {
+   "id": "MCQ-47",
+   "page": 13,
+   "prompt": "<p>Why must a frequency sweep allow adequate time at each setting in a damped experiment?</p>",
+   "choices": [
+    "Angular frequency cannot be measured immediately.",
+    "The mass changes at each setting.",
+    "A transient may otherwise contaminate the intended long-time response.",
+    "Superposition requires integer frequencies."
+   ]
+  },
+  {
+   "id": "MCQ-48",
+   "page": 13,
+   "prompt": "<p>For a multi-coordinate linear system, what is a normal mode?</p>",
+   "choices": [
+    "A special motion pattern that oscillates with one natural frequency",
+    "Any motion with constant velocity",
+    "A nonlinear correction at large amplitude",
+    "A unit conversion between hertz and radians per second"
+   ]
+  },
+  {
+   "id": "MCQ-49",
+   "page": 14,
+   "prompt": "<p>Why is sinusoidal response a useful building block for a general periodic drive?</p>",
+   "choices": [
+    "Every periodic function is a single cosine.",
+    "Linear response to Fourier components can be calculated separately and added.",
+    "Nonlinear systems always obey superposition.",
+    "Periodic drives contain no phase information."
+   ]
+  },
+  {
+   "id": "MCQ-50",
+   "page": 14,
+   "prompt": "<p>Which statement best summarizes the ideal harmonic-oscillator model?</p>",
+   "choices": [
+    "It is exact for every displacement of every stable system.",
+    "It predicts motion without initial conditions.",
+    "It replaces physical force modeling with curve fitting.",
+    "It is a broadly useful linear approximation whose domain must be tested."
+   ]
+  },
+  {
+   "id": "FRQ-01",
+   "page": 15,
+   "title": "Classify and test an equation",
+   "prompt": "<p>Consider <i>x''+4x=6cos3t</i>.</p><p><b>(a) (3 points)</b> State its order, whether it is linear, and whether it is homogeneous.</p><p><b>(b) (3 points)</b> Verify that <i>x<sub>h</sub>=Acos2t+Bsin2t</i> solves the corresponding homogeneous equation.</p><p><b>(c) (3 points)</b> Find a cosine particular solution.</p><p><b>(d) (3 points)</b> Explain why adding the homogeneous solution is necessary even after a particular solution is known.</p>"
+  },
+  {
+   "id": "FRQ-02",
+   "page": 15,
+   "title": "Superposition and its boundary",
+   "prompt": "<p>Let <i>L[x]=x''+ω<sub>0</sub><sup>2</sup>x</i>.</p><p><b>(a) (3 points)</b> Prove from the operator definition that <i>L[ax<sub>1</sub>+bx<sub>2</sub>]=aL[x<sub>1</sub>]+bL[x<sub>2</sub>]</i>.</p><p><b>(b) (3 points)</b> If <i>L[x<sub>1</sub>]=F</i> and <i>L[x<sub>2</sub>]=F</i>, determine the equations satisfied by <i>x<sub>1</sub>-x<sub>2</sub></i> and <i>x<sub>1</sub>+x<sub>2</sub></i>.</p><p><b>(c) (3 points)</b> Show explicitly why a cubic term <i>α x<sup>3</sup></i> destroys the same superposition rule.</p><p><b>(d) (3 points)</b> Give one physical oscillator for which linearity is approximate and propose an experimental test of its range.</p>"
+  },
+  {
+   "id": "FRQ-03",
+   "page": 15,
+   "title": "Build a spring model",
+   "prompt": "<p>A <i>0.800 kg</i> cart is connected to a spring with <i>k=50.0 N m<sup>−1</sup></i> on a level, low-friction track.</p><p><b>(a) (3 points)</b> Define the coordinate and derive the free differential equation.</p><p><b>(b) (3 points)</b> Calculate <i>ω<sub>0</sub></i>, <i>f<sub>0</sub></i>, and <i>T<sub>0</sub></i>.</p><p><b>(c) (3 points)</b> Predict how <i>T<sub>0</sub></i> changes if the mass is doubled without recalculating from scratch.</p><p><b>(d) (3 points)</b> Identify two physical effects omitted by the ideal model and how each could appear in data.</p>"
+  },
+  {
+   "id": "FRQ-04",
+   "page": 15,
+   "title": "Initial conditions",
+   "prompt": "<p>An oscillator has <i>ω<sub>0</sub>=5.00 rad s<sup>−1</sup></i>, <i>x(0)=0.0600 m</i>, and <i>v(0)=-0.200 m s<sup>−1</sup></i>.</p><p><b>(a) (3 points)</b> Write <i>x(t)</i> in sine-cosine form.</p><p><b>(b) (3 points)</b> Find its amplitude.</p><p><b>(c) (3 points)</b> Express it as <i>Ccos(ω<sub>0</sub>t-φ)</i>, choosing the correct phase quadrant.</p><p><b>(d) (3 points)</b> Check both initial conditions by substitution and interpret the initial direction.</p>"
+  },
+  {
+   "id": "FRQ-05",
+   "page": 16,
+   "title": "Oscillator energy",
+   "prompt": "<p>A <i>0.400 kg</i> mass oscillates with <i>k=90.0 N m<sup>−1</sup></i> and amplitude <i>0.120 m</i>.</p><p><b>(a) (3 points)</b> Derive conservation of <i>(1)/(2)mv<sup>2</sup>+(1)/(2)kx<sup>2</sup></i> from the equation of motion.</p><p><b>(b) (3 points)</b> Calculate the total energy and maximum speed.</p><p><b>(c) (3 points)</b> Find the speed magnitude at <i>x=0.0800 m</i>.</p><p><b>(d) (3 points)</b> State the two possible velocity values there and explain why energy alone cannot choose between them.</p>"
+  },
+  {
+   "id": "FRQ-06",
+   "page": 16,
+   "title": "Circular projection",
+   "prompt": "<p>A point moves uniformly on a circle of radius <i>0.150 m</i> at angular speed <i>8.00 rad s<sup>−1</sup></i>, beginning at angle <i>π/6</i>.</p><p><b>(a) (3 points)</b> Write its horizontal projection <i>x(t)</i>.</p><p><b>(b) (3 points)</b> Derive projected velocity and acceleration.</p><p><b>(c) (3 points)</b> Evaluate <i>(x,v,a)</i> at <i>t=0</i>.</p><p><b>(d) (3 points)</b> Explain what the circle represents and what it does not require physically.</p>"
+  },
+  {
+   "id": "FRQ-07",
+   "page": 16,
+   "title": "Phase-plane reasoning",
+   "prompt": "<p>For <i>x=Ccosω<sub>0</sub>t</i>, use axes <i>x</i> and <i>v</i>.</p><p><b>(a) (3 points)</b> Eliminate time to derive the phase-plane ellipse.</p><p><b>(b) (3 points)</b> Mark the states at phases <i>0,π/2,π,3π/2</i>.</p><p><b>(c) (3 points)</b> Determine the traversal direction from the equation of motion.</p><p><b>(d) (3 points)</b> Explain how nested ellipses encode energy and how weak damping would change the curve.</p>"
+  },
+  {
+   "id": "FRQ-08",
+   "page": 16,
+   "title": "Add two harmonics",
+   "prompt": "<p>Two motions are <i>x<sub>1</sub>=(5.00 cm)cosω t</i> and <i>x<sub>2</sub>=(2.00 cm)cos(ω t-2π/3)</i>.</p><p><b>(a) (3 points)</b> Resolve both into cosine and sine coefficients.</p><p><b>(b) (3 points)</b> Find the resultant amplitude.</p><p><b>(c) (3 points)</b> Find the resultant phase in <i>Ccos(ω t-φ)</i>.</p><p><b>(d) (3 points)</b> Check that the amplitude lies within the triangle bounds and interpret destructive interference.</p>"
+  },
+  {
+   "id": "FRQ-09",
+   "page": 16,
+   "title": "Pendulum linearization",
+   "prompt": "<p>A pendulum of length <i>1.20 m</i> obeys <i>θ''+(g/L)sinθ=0</i>.</p><p><b>(a) (3 points)</b> Derive the small-angle harmonic equation and state the approximation.</p><p><b>(b) (3 points)</b> Calculate its small-angle period for <i>g=9.81 m s<sup>−2</sup></i>.</p><p><b>(c) (3 points)</b> Explain qualitatively why the exact period grows at larger amplitude.</p><p><b>(d) (3 points)</b> Design a period-versus-amplitude experiment with two controls and an uncertainty treatment.</p>"
+  },
+  {
+   "id": "FRQ-10",
+   "page": 17,
+   "title": "Potential minimum",
+   "prompt": "<p>Near <i>x=0</i>, a system has <i>U(x)=U<sub>0</sub>+(12.0 J m<sup>−2</sup>)x<sup>2</sup>+(40.0 J m<sup>−4</sup>)x<sup>4</sup></i> and mass <i>0.300 kg</i>.</p><p><b>(a) (3 points)</b> Find the force through cubic order.</p><p><b>(b) (3 points)</b> Identify the effective linear stiffness and natural frequency.</p><p><b>(c) (3 points)</b> At what positive displacement is the cubic-force magnitude <i>10%</i> of the linear-force magnitude?</p><p><b>(d) (3 points)</b> Explain how data could distinguish measurement noise from this nonlinear correction.</p>"
+  },
+  {
+   "id": "FRQ-11",
+   "page": 17,
+   "title": "Off-resonance forcing",
+   "prompt": "<p>A <i>1.50 kg</i> oscillator has <i>k=96.0 N m<sup>−1</sup></i> and is driven by <i>F=(3.00 N)cos(6.00t)</i>.</p><p><b>(a) (3 points)</b> Calculate its natural angular frequency.</p><p><b>(b) (3 points)</b> Derive and calculate the undamped particular-response coefficient.</p><p><b>(c) (3 points)</b> State the response phase relative to force.</p><p><b>(d) (3 points)</b> Compare with the static displacement and give a limiting-case check.</p>"
+  },
+  {
+   "id": "FRQ-12",
+   "page": 17,
+   "title": "Driven initial-value motion",
+   "prompt": "<p>For the system in FRQ-11, suppose <i>x(0)=0</i> and <i>v(0)=0</i> when the cosine drive is applied.</p><p><b>(a) (3 points)</b> Write the full homogeneous-plus-particular form.</p><p><b>(b) (3 points)</b> determine both homogeneous constants.</p><p><b>(c) (3 points)</b> Write the final motion and verify its initial values.</p><p><b>(d) (3 points)</b> Explain why two frequencies appear despite a single-frequency drive.</p>"
+  },
+  {
+   "id": "FRQ-13",
+   "page": 17,
+   "title": "Low and high frequency",
+   "prompt": "<p>Use <i>m=0.250 kg</i>, <i>k=25.0 N m<sup>−1</sup></i>, and <i>F<sub>0</sub>=0.500 N</i>.</p><p><b>(a) (3 points)</b> Calculate <i>ω<sub>0</sub></i> and the static displacement scale.</p><p><b>(b) (3 points)</b> Find the response coefficient at <i>ω=2.00 rad s<sup>−1</sup></i>.</p><p><b>(c) (3 points)</b> Find it at <i>ω=30.0 rad s<sup>−1</sup></i> and state the phase.</p><p><b>(d) (3 points)</b> Derive the leading high-frequency approximation and compare it numerically with part (c).</p>"
+  },
+  {
+   "id": "FRQ-14",
+   "page": 18,
+   "title": "Beats",
+   "prompt": "<p>An initial-value response is <i>x(t)=(0.0400 m)[cos(9.80t)-cos(10.20t)]</i>.</p><p><b>(a) (3 points)</b> Rewrite it as a fast factor times a slow envelope factor.</p><p><b>(b) (3 points)</b> Find the carrier angular frequency and beat period.</p><p><b>(c) (3 points)</b> Find the first two positive envelope-zero times.</p><p><b>(d) (3 points)</b> Explain why the beat frequency is not a third independent oscillator frequency.</p>"
+  },
+  {
+   "id": "FRQ-15",
+   "page": 18,
+   "title": "Exact resonance",
+   "prompt": "<p>A <i>0.600 kg</i> oscillator with <i>ω<sub>0</sub>=7.50 rad s<sup>−1</sup></i> is driven at resonance by force amplitude <i>0.180 N</i>.</p><p><b>(a) (3 points)</b> Explain why a trial <i>Ccosω<sub>0</sub>t</i> fails.</p><p><b>(b) (3 points)</b> State the resonant particular solution and verify its coefficient by substitution.</p><p><b>(c) (3 points)</b> Calculate the ideal envelope after <i>20.0 s</i>.</p><p><b>(d) (3 points)</b> Give three mechanisms that prevent literal unbounded growth and identify when the linear model should be stopped.</p>"
+  },
+  {
+   "id": "FRQ-16",
+   "page": 18,
+   "title": "Power and phase",
+   "prompt": "<p>A force <i>F=F<sub>0</sub>cosω t</i> acts on motions with velocity <i>v=Vcos(ω t-δ)</i>.</p><p><b>(a) (3 points)</b> Derive the cycle-average power in terms of <i>δ</i>.</p><p><b>(b) (3 points)</b> Evaluate it for <i>δ=0,π/2,π</i>.</p><p><b>(c) (3 points)</b> Interpret positive, zero, and negative results as energy transfer.</p><p><b>(d) (3 points)</b> Explain why displacement amplitude alone cannot determine average power.</p>"
+  },
+  {
+   "id": "FRQ-17",
+   "page": 18,
+   "title": "Frequency-response experiment",
+   "prompt": "<p>You are given a cart, spring, force actuator, position sensor, and adjustable sinusoidal signal.</p><p><b>(a) (3 points)</b> Specify measurements needed to obtain amplitude and phase versus frequency.</p><p><b>(b) (3 points)</b> Give a settling and sweep protocol that limits transient bias.</p><p><b>(c) (3 points)</b> Describe calibration, repeats, and at least two uncertainty sources.</p><p><b>(d) (3 points)</b> State residual patterns that would suggest damping, nonlinearity, drift, or sensor saturation.</p>"
+  },
+  {
+   "id": "FRQ-18",
+   "page": 18,
+   "title": "Model comparison from data",
+   "prompt": "<p>At fixed frequency, force amplitudes <i>0.20,0.40,0.60,0.80 N</i> give displacement amplitudes <i>3.0,6.1,8.8,10.2 mm</i>, each with <i>0.2 mm</i> standard uncertainty.</p><p><b>(a) (3 points)</b> Estimate a low-force linear compliance from the first two points.</p><p><b>(b) (3 points)</b> Predict the last two amplitudes from that compliance and calculate residuals.</p><p><b>(c) (3 points)</b> Judge whether the deviations are plausibly explained by the stated reading uncertainty alone.</p><p><b>(d) (3 points)</b> Propose two follow-up tests that distinguish saturation, nonlinear stiffness, and slow drift.</p>"
+  },
+  {
+   "id": "FRQ-19",
+   "page": 19,
+   "title": "Two coupled coordinates",
+   "prompt": "<p>Two equal masses <i>m</i> are attached between fixed walls by three identical springs <i>k</i>, giving</p><span class=\"fl-display\">mx_1''=-2kx_1+kx_2,\\qquad mx_2''=kx_1-2kx_2</span><p><b>(a) (3 points)</b> Test the in-phase pattern <i>x<sub>1</sub>=x<sub>2</sub>=q(t)</i> and find its frequency.</p><p><b>(b) (3 points)</b> Test the out-of-phase pattern <i>x<sub>1</sub>=-x<sub>2</sub>=q(t)</i> and find its frequency.</p><p><b>(c) (3 points)</b> Explain why these patterns decouple the equations.</p><p><b>(d) (3 points)</b> Predict which mode a spatially uniform force on both masses excites more strongly and justify by symmetry.</p>"
+  },
+  {
+   "id": "FRQ-20",
+   "page": 19,
+   "title": "Synthesis and limits",
+   "prompt": "<p>A lightly damped laboratory oscillator is released from measured <i>x<sub>0</sub>,v<sub>0</sub></i>, then driven near its natural frequency. Its response grows, levels off, and its peak frequency shifts slightly when drive amplitude is doubled.</p><p><b>(a) (3 points)</b> Separate the roles of the homogeneous response, particular response, and initial conditions.</p><p><b>(b) (3 points)</b> Explain growth and leveling through energy input and loss.</p><p><b>(c) (3 points)</b> Interpret the amplitude-dependent frequency shift and name a suitable model extension.</p><p><b>(d) (3 points)</b> Give a complete evidence plan-including phase, residuals, parameter uncertainty, and an independent check-to decide whether the extended model is adequate.</p>"
+  }
+ ]
+});

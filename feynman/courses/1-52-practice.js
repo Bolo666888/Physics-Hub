@@ -1,0 +1,674 @@
+Feynman.add('1-52', 'practice', {
+ "questions": [
+  {
+   "id": "MCQ-01",
+   "page": 4,
+   "prompt": "<p>Which statement is the most precise definition of a physical symmetry?</p>",
+   "choices": [
+    "A specified transformation commutes with the law's prediction rule for the stated domain",
+    "Every visible object looks identical before and after the operation",
+    "No measured component may change under the operation",
+    "The operation must be a rotation"
+   ]
+  },
+  {
+   "id": "MCQ-02",
+   "page": 4,
+   "prompt": "<p>An active rotation differs from a passive rotation because an active rotation</p>",
+   "choices": [
+    "changes only the coordinate labels",
+    "must change all scalar observables",
+    "changes the represented physical system relative to a fixed coordinate grid",
+    "is possible only in quantum mechanics"
+   ]
+  },
+  {
+   "id": "MCQ-03",
+   "page": 4,
+   "prompt": "<p>For a free particle, <b><i>r</i></b> <i>'(t)=</i> <b><i>r</i></b> <i>(t)+</i> <b><i>a</i></b> with constant <b><i>a</i></b> is also a solution because</p>",
+   "choices": [
+    "the particle's mass becomes zero",
+    "all translated positions are numerically equal",
+    "the displacement supplies a constant force",
+    "the second derivative of the constant displacement is zero"
+   ]
+  },
+  {
+   "id": "MCQ-04",
+   "page": 4,
+   "prompt": "<p>A radioactive sample contains fewer undecayed nuclei tomorrow. Why is this not a failure of time-translation invariance?</p>",
+   "choices": [
+    "Radioactive decay does not involve time",
+    "The state evolved; the same prepared state would obey the same decay law at either date",
+    "Time translation requires the number of nuclei to remain constant",
+    "The law changes exactly as the sample changes"
+   ]
+  },
+  {
+   "id": "MCQ-05",
+   "page": 5,
+   "prompt": "<p>A potential <i>V(</i> <b><i>r</i></b> <i>)</i> for a spinless isolated pair is rotationally invariant if it depends on</p>",
+   "choices": [
+    "the <i>x</i>-component alone",
+    "the separation magnitude <i>|</i> <b><i>r</i></b> <i>|</i> only",
+    "the sign of the <i>z</i>-component",
+    "the coordinate labels used by one observer"
+   ]
+  },
+  {
+   "id": "MCQ-06",
+   "page": 5,
+   "prompt": "<p>Which experiment correctly tests symmetry under uniform velocity in a straight line?</p>",
+   "choices": [
+    "Move only the detector while holding the source and environment fixed",
+    "Spin the apparatus at constant angular velocity",
+    "Move the entire apparatus and all relevant surroundings together at constant velocity, then compare internal outcomes",
+    "Accelerate the apparatus while demanding that no inertial effects appear"
+   ]
+  },
+  {
+   "id": "MCQ-07",
+   "page": 5,
+   "prompt": "<p>What is the physical content of interchanging two genuinely identical particles?</p>",
+   "choices": [
+    "The relabeling cannot reveal a new intrinsic difference, and all observable predictions remain consistent with the particles' quantum statistics",
+    "The particles must occupy the same point at all times",
+    "All interactions between the particles vanish",
+    "The two particles are literally one object counted twice"
+   ]
+  },
+  {
+   "id": "MCQ-08",
+   "page": 5,
+   "prompt": "<p>Which statement describes an approximate symmetry?</p>",
+   "choices": [
+    "It is an exact law that no experiment can test",
+    "It means the state is visually almost symmetric",
+    "It has no predictive value",
+    "It becomes exact when specified small symmetry-breaking terms are neglected"
+   ]
+  },
+  {
+   "id": "MCQ-09",
+   "page": 5,
+   "prompt": "<p>A geometrically similar animal is enlarged by factor <i>λ</i>. Its weight-to-supporting-area ratio scales as</p>",
+   "choices": [
+    "<i>λ</i>",
+    "<i>λ<sup>0</sup></i>",
+    "<i>λ<sup>2</sup></i>",
+    "<i>λ<sup>3</sup></i>"
+   ]
+  },
+  {
+   "id": "MCQ-10",
+   "page": 6,
+   "prompt": "<p>A uniformly rotating reference frame is distinguishable from an inertial frame because it exhibits</p>",
+   "choices": [
+    "no measurable effects of any kind",
+    "only a constant spatial translation",
+    "centrifugal and Coriolis effects",
+    "a universal change in particle mass"
+   ]
+  },
+  {
+   "id": "MCQ-11",
+   "page": 6,
+   "prompt": "<p>Under ideal time reversal, which transformation is correct for a particle trajectory?</p>",
+   "choices": [
+    "<b><i>r</i></b> <i>'(t)=-</i> <b><i>r</i></b> <i>(t)</i> with unchanged velocity",
+    "<b><i>r</i></b> <i>'(t)=</i> <b><i>r</i></b> <i>(-t)</i> and <b><i>v</i></b> <i>'(t)=-</i> <b><i>v</i></b> <i>(-t)</i>",
+    "<b><i>r</i></b> <i>'(t)=</i> <b><i>r</i></b> <i>(t)</i> and <b><i>v</i></b> <i>'(t)=</i> <b><i>v</i></b> <i>(t)</i>",
+    "<b><i>r</i></b> <i>'(t)=</i> <b><i>r</i></b> <i>(-t)</i> and <b><i>v</i></b> <i>'(t)=</i> <b><i>v</i></b> <i>(-t)</i>"
+   ]
+  },
+  {
+   "id": "MCQ-12",
+   "page": 6,
+   "prompt": "<p>A friction law <b><i>F</i></b> <i>=-b</i> <b><i>v</i></b> appears time-irreversible mainly because</p>",
+   "choices": [
+    "velocity is time-even",
+    "energy is never conserved microscopically",
+    "all fundamental interactions violate time reversal maximally",
+    "it omits the environmental degrees of freedom receiving energy and correlations"
+   ]
+  },
+  {
+   "id": "MCQ-13",
+   "page": 6,
+   "prompt": "<p>Continuous spatial-translation symmetry is associated with conservation of</p>",
+   "choices": [
+    "electric charge",
+    "linear momentum",
+    "energy",
+    "parity"
+   ]
+  },
+  {
+   "id": "MCQ-14",
+   "page": 6,
+   "prompt": "<p>A Lagrangian with no explicit dependence on time yields conservation of</p>",
+   "choices": [
+    "the Noether energy",
+    "every generalized coordinate",
+    "only electric charge",
+    "the number of particles in every effective model"
+   ]
+  },
+  {
+   "id": "MCQ-15",
+   "page": 7,
+   "prompt": "<p>If a system is invariant only under rotations about the <i>z</i>-axis, the guaranteed conserved quantity is</p>",
+   "choices": [
+    "all three components of <b><i>L</i></b>",
+    "the <i>x</i>-coordinate",
+    "<i>L<sub>z</sub></i>",
+    "parity"
+   ]
+  },
+  {
+   "id": "MCQ-16",
+   "page": 7,
+   "prompt": "<p>A continuous global transformation <i>ψ maps to e<sup>iα</sup>ψ</i> is associated with</p>",
+   "choices": [
+    "automatic parity conservation",
+    "a universal change of all probabilities",
+    "loss of energy conservation",
+    "a conserved internal charge"
+   ]
+  },
+  {
+   "id": "MCQ-17",
+   "page": 7,
+   "prompt": "<p>Why does the standard one-parameter Noether argument not directly assign an ordinary current to parity?</p>",
+   "choices": [
+    "Parity is never a physical operation",
+    "Parity changes no quantity",
+    "Parity is discrete and is not connected infinitesimally to the identity",
+    "Noether's theorem applies only to gravity"
+   ]
+  },
+  {
+   "id": "MCQ-18",
+   "page": 7,
+   "prompt": "<p>A subsystem's momentum changes while it exchanges radiation with its surroundings. Which statement is correct?</p>",
+   "choices": [
+    "Translation symmetry is necessarily false",
+    "Total momentum can remain conserved when radiation momentum is included",
+    "Radiation cannot carry momentum",
+    "Every material component must keep its own momentum"
+   ]
+  },
+  {
+   "id": "MCQ-19",
+   "page": 7,
+   "prompt": "<p>An asymmetric concentration profile obeys a parity-invariant diffusion equation. Its reflected profile</p>",
+   "choices": [
+    "is a different solution generated from reflected initial data",
+    "must equal the original profile point by point",
+    "cannot satisfy the same law",
+    "proves the diffusion constant changes sign"
+   ]
+  },
+  {
+   "id": "MCQ-20",
+   "page": 8,
+   "prompt": "<p>A laboratory contains only one molecular enantiomer and rotates polarized light. This observation alone shows</p>",
+   "choices": [
+    "electromagnetism always violates parity",
+    "the molecule is identical to its mirror by rotation",
+    "absolute handedness follows without any convention",
+    "a chiral state or sample, not necessarily parity violation of electromagnetism"
+   ]
+  },
+  {
+   "id": "MCQ-21",
+   "page": 8,
+   "prompt": "<p>Under full inversion, an ordinary polar vector such as position transforms as</p>",
+   "choices": [
+    "<b><i>r</i></b> <i>maps to</i> <b><i>r</i></b>",
+    "<b><i>r</i></b> <i>maps to i</i> <b><i>r</i></b>",
+    "<b><i>r</i></b> <i>maps to |</i> <b><i>r</i></b> <i>|</i>",
+    "<b><i>r</i></b> <i>maps to -</i> <b><i>r</i></b>"
+   ]
+  },
+  {
+   "id": "MCQ-22",
+   "page": 8,
+   "prompt": "<p>Under full inversion, angular momentum <b><i>L</i></b> <i>=</i> <b><i>r</i></b> <i>×</i> <b><i>p</i></b> transforms as</p>",
+   "choices": [
+    "<b><i>L</i></b> <i>maps to</i> <b><i>L</i></b>",
+    "<b><i>L</i></b> <i>maps to -</i> <b><i>L</i></b>",
+    "<b><i>L</i></b> <i>maps to 0</i>",
+    "<b><i>L</i></b> <i>maps to</i> <b><i>r</i></b> <i>+</i> <b><i>p</i></b>"
+   ]
+  },
+  {
+   "id": "MCQ-23",
+   "page": 8,
+   "prompt": "<p>The cross product of two polar vectors is</p>",
+   "choices": [
+    "always a parity-odd scalar",
+    "an axial vector",
+    "another polar vector",
+    "undefined under reflection"
+   ]
+  },
+  {
+   "id": "MCQ-24",
+   "page": 8,
+   "prompt": "<p>In <b><i>F</i></b> <i>=q</i> <b><i>v</i></b> <i>×</i> <b><i>B</i></b>, parity covariance requires the magnetic field to be</p>",
+   "choices": [
+    "a parity-odd scalar",
+    "polar with no additional sign",
+    "axial",
+    "unchanged under every possible transformation"
+   ]
+  },
+  {
+   "id": "MCQ-25",
+   "page": 9,
+   "prompt": "<p>The quantity <b><i>S</i></b> <i>·</i> <b><i>p</i></b>, with axial spin and polar momentum, is</p>",
+   "choices": [
+    "a parity-odd pseudoscalar",
+    "a parity-even scalar",
+    "a polar vector",
+    "an axial vector"
+   ]
+  },
+  {
+   "id": "MCQ-26",
+   "page": 9,
+   "prompt": "<p>A parity-invariant law for a polar force cannot contain <i>β</i> <b><i>L</i></b> with parity-even scalar <i>β</i> because</p>",
+   "choices": [
+    "angular momentum has no units",
+    "all force laws must be linear in velocity",
+    "polar vectors vanish under reflection",
+    "<b><i>L</i></b> is axial and cannot be added to a polar vector without extra parity-odd structure"
+   ]
+  },
+  {
+   "id": "MCQ-27",
+   "page": 9,
+   "prompt": "<p>Why can parity-even verbal instructions not tell a distant observer which side humans call right?</p>",
+   "choices": [
+    "Angles cannot be defined at a distance",
+    "Numbers have no agreed ordering",
+    "The observer can mirror every construction and still satisfy the same laws and instructions",
+    "All physical laws are scale invariant"
+   ]
+  },
+  {
+   "id": "MCQ-28",
+   "page": 9,
+   "prompt": "<p>A coil-and-magnet recipe fails to define absolute handedness by itself because</p>",
+   "choices": [
+    "magnets have no measurable forces",
+    "magnetic field is axial and the electromagnetic orientation conventions can all be mirrored consistently",
+    "current is a scalar with no direction",
+    "north poles never occur"
+   ]
+  },
+  {
+   "id": "MCQ-29",
+   "page": 9,
+   "prompt": "<p>Which resource can communicate handedness without relying on parity violation in the receiver's laws?</p>",
+   "choices": [
+    "a dimensionless number alone",
+    "a physically transmitted chiral sample with an agreed label",
+    "a featureless sphere",
+    "an unlabeled temperature reading"
+   ]
+  },
+  {
+   "id": "MCQ-30",
+   "page": 10,
+   "prompt": "<p>The theta-tau puzzle challenged parity conservation because</p>",
+   "choices": [
+    "energy conservation failed in both decays",
+    "the particles had opposite electric charges",
+    "pions could not be detected",
+    "apparently identical parent particles decayed into final states assigned opposite parity"
+   ]
+  },
+  {
+   "id": "MCQ-31",
+   "page": 10,
+   "prompt": "<p>The methodological importance of the Lee-Yang proposal was to</p>",
+   "choices": [
+    "test parity directly in weak interactions where evidence had been inadequate",
+    "abandon experimental tests in favor of geometry",
+    "assume every symmetry fails equally",
+    "replace parity with energy conservation"
+   ]
+  },
+  {
+   "id": "MCQ-32",
+   "page": 10,
+   "prompt": "<p>In the polarized cobalt beta-decay experiment, a term proportional to <b><i>J</i></b> <i>·</i> <b><i>p</i></b><i><sub>e</sub></i> signals parity violation because</p>",
+   "choices": [
+    "both vectors are polar",
+    "the dot product changes under every proper rotation",
+    "the axial-polar dot product reverses sign under parity",
+    "electron momentum is unchanged by parity"
+   ]
+  },
+  {
+   "id": "MCQ-33",
+   "page": 10,
+   "prompt": "<p>For <i>W(θ)=W<sub>0</sub>(1+Acosθ)</i>, parity invariance in the absence of another pseudoscalar requires</p>",
+   "choices": [
+    "<i>A=1</i> always",
+    "<i>A=-1</i> always",
+    "<i>A=0</i>",
+    "<i>A=W<sub>0</sub></i>"
+   ]
+  },
+  {
+   "id": "MCQ-34",
+   "page": 10,
+   "prompt": "<p>If <i>A=-0.50</i> in <i>W(θ)=W<sub>0</sub>(1+Acosθ)</i>, the ratio <i>W(0)/W(π)</i> is</p>",
+   "choices": [
+    "<i>1/3</i>",
+    "<i>3</i>",
+    "<i>1</i>",
+    "<i>-1/3</i>"
+   ]
+  },
+  {
+   "id": "MCQ-35",
+   "page": 11,
+   "prompt": "<p>Under parity, helicity <i>h=</i> <b><i>S</i></b> <i>·</i> <b><i>p</i></b> <i>/|</i> <b><i>p</i></b> <i>|</i></p>",
+   "choices": [
+    "is always zero",
+    "is unchanged because both factors reverse",
+    "becomes a polar vector",
+    "changes sign"
+   ]
+  },
+  {
+   "id": "MCQ-36",
+   "page": 11,
+   "prompt": "<p>For a massive particle, helicity can be frame dependent because</p>",
+   "choices": [
+    "massive particles have no spin",
+    "an observer can overtake the particle and reverse its momentum direction relative to spin",
+    "all observers measure identical three-momentum",
+    "parity is a continuous boost"
+   ]
+  },
+  {
+   "id": "MCQ-37",
+   "page": 11,
+   "prompt": "<p>Which statement best distinguishes chirality from helicity?</p>",
+   "choices": [
+    "Chirality is a quantum-field representation property, while helicity is spin projected along momentum",
+    "They are exact synonyms for every particle",
+    "Chirality is ordinary electric charge",
+    "Helicity is a spatial coordinate"
+   ]
+  },
+  {
+   "id": "MCQ-38",
+   "page": 11,
+   "prompt": "<p>The discovery of weak parity violation implies which careful conclusion?</p>",
+   "choices": [
+    "all mirror-related experiments have different outcomes",
+    "rotational invariance must also fail",
+    "Parity is not an exact symmetry of weak interactions, although it remains excellent for ordinary strong and electromagnetic processes",
+    "energy can never be conserved in beta decay"
+   ]
+  },
+  {
+   "id": "MCQ-39",
+   "page": 11,
+   "prompt": "<p>An antiparticle is best defined by</p>",
+   "choices": [
+    "negative mass",
+    "motion backward in ordinary laboratory time",
+    "opposite electric charge and nothing else",
+    "the full particle-antiparticle correspondence, including equal mass and reversed additive internal quantum numbers"
+   ]
+  },
+  {
+   "id": "MCQ-40",
+   "page": 12,
+   "prompt": "<p>A neutron and antineutron are distinct despite both being electrically neutral because they have</p>",
+   "choices": [
+    "different signs of inertial mass",
+    "opposite baryon number and corresponding reversed internal content",
+    "different numbers of spatial dimensions",
+    "no possible annihilation channel"
+   ]
+  },
+  {
+   "id": "MCQ-41",
+   "page": 12,
+   "prompt": "<p>Which modern statement updates the lecture's historical discussion of antiatoms?</p>",
+   "choices": [
+    "Antiatoms remain forbidden by electromagnetism",
+    "Antiatoms must have negative energy and fall upward",
+    "Antihydrogen has now been produced and experimentally studied",
+    "Only electrically neutral particles have antiparticles"
+   ]
+  },
+  {
+   "id": "MCQ-42",
+   "page": 12,
+   "prompt": "<p>Charge conjugation <i>C</i> differs from parity <i>P</i> because <i>C</i></p>",
+   "choices": [
+    "is exactly the same spatial reflection",
+    "is a continuous time translation",
+    "always leaves electric charge unchanged",
+    "replaces particles with antiparticles rather than reversing spatial orientation"
+   ]
+  },
+  {
+   "id": "MCQ-43",
+   "page": 12,
+   "prompt": "<p>After parity violation was found, the historical combined symmetry proposal related</p>",
+   "choices": [
+    "a matter process to the spatial mirror of the corresponding antimatter process",
+    "energy to negative energy",
+    "a process only to itself without any transformation",
+    "rotations to scale changes"
+   ]
+  },
+  {
+   "id": "MCQ-44",
+   "page": 12,
+   "prompt": "<p>Which statement about CP is supported by modern experiments?</p>",
+   "choices": [
+    "CP is exact in every process",
+    "CP is violated in particular weak-interaction systems",
+    "CP violation proves energy nonconservation",
+    "CP violation means particles and antiparticles have different spatial dimensions"
+   ]
+  },
+  {
+   "id": "MCQ-45",
+   "page": 13,
+   "prompt": "<p>Under broad assumptions of local Lorentz-invariant quantum field theory, CPT symmetry implies</p>",
+   "choices": [
+    "equal particle-antiparticle masses and lifetimes",
+    "parity must be separately conserved",
+    "CP must be separately exact",
+    "antiparticles must have negative mass"
+   ]
+  },
+  {
+   "id": "MCQ-46",
+   "page": 13,
+   "prompt": "<p>Proton-neutron interchange is classified as an approximate symmetry mainly because</p>",
+   "choices": [
+    "protons and neutrons have exactly identical electric charge",
+    "the strong interaction does not act on either particle",
+    "approximate means no observable consequences",
+    "strong interactions treat them similarly while electromagnetic effects and quark-mass differences distinguish them"
+   ]
+  },
+  {
+   "id": "MCQ-47",
+   "page": 13,
+   "prompt": "<p>Which example is explicit symmetry breaking?</p>",
+   "choices": [
+    "choosing one of two equal minima of a symmetric double well",
+    "rotating every part of an isolated central-force system",
+    "adding a term <i>-</i> <b><i>h</i></b> <i>·</i> <b><i>M</i></b> that selects a direction in the law",
+    "expressing the same scalar in new coordinates"
+   ]
+  },
+  {
+   "id": "MCQ-48",
+   "page": 13,
+   "prompt": "<p>For <i>V(φ)=λ(φ<sup>2</sup>-v<sup>2</sup>)<sup>2</sup></i> with <i>v≠0</i>, spontaneous breaking occurs because</p>",
+   "choices": [
+    "the law is invariant under <i>φ maps to -φ</i> but either minimum <i>φ=± v</i> is not",
+    "the potential has only one minimum at zero",
+    "the equation contains a linear tilt",
+    "the transformation changes the value of the potential"
+   ]
+  },
+  {
+   "id": "MCQ-49",
+   "page": 13,
+   "prompt": "<p>Three levels near <i>20.0 MeV</i> span <i>0.050 MeV</i>. Their fractional symmetry-breaking spread is</p>",
+   "choices": [
+    "<i>0.40</i>",
+    "<i>2.5×10<sup>−3</sup></i>",
+    "<i>2.5</i>",
+    "<i>400</i>"
+   ]
+  },
+  {
+   "id": "MCQ-50",
+   "page": 14,
+   "prompt": "<p>Which is the best final audit of a claimed symmetry failure?</p>",
+   "choices": [
+    "Judge only whether the picture looks balanced",
+    "Assume every discrepancy is experimental error",
+    "Check one coordinate component without transforming the apparatus",
+    "Specify the operation and transformed object, separate the law from state and boundaries, and name the interaction domain"
+   ]
+  },
+  {
+   "id": "FRQ-01",
+   "page": 14,
+   "title": "A complete symmetry audit",
+   "prompt": "<p><b>(a) (3 points)</b> Explain the difference between an active spatial translation of a physical system and a passive translation of the coordinate origin.</p><p><b>(b) (3 points)</b> A free particle obeys <i>m(d²(</i> <b><i>r</i></b> <i>)/dt²)=</i> <b><i>0</i></b>. Show that <b><i>r</i></b> <i>'(t)=</i> <b><i>r</i></b> <i>(t)+</i> <b><i>a</i></b>, with constant <b><i>a</i></b>, is also a solution.</p><p><b>(c) (3 points)</b> Replace the constant displacement by <b><i>a</i></b> <i>(t)=</i> <b><i>b</i></b> <i>t<sup>2</sup></i>. Determine the transformed acceleration and decide whether this operation is a symmetry of the free-particle equation.</p><p><b>(d) (3 points)</b> Apply the operation-object-criterion-domain protocol to explain why moving only an apparatus into a different external environment is not a clean test of spatial homogeneity.</p>"
+  },
+  {
+   "id": "FRQ-02",
+   "page": 14,
+   "title": "Composition of reflections",
+   "prompt": "<p>In the <i>x</i>-<i>y</i> plane, reflection across the <i>x</i>-axis is represented by</p><span class=\"fl-display\">M_0=\\begin{pmatrix}1&amp;0\\\\0&amp;-1\\end{pmatrix}</span><p>Reflection across a line making angle <i>θ</i> with the <i>x</i>-axis is represented by <i>M<sub>θ</sub>=R(θ)M<sub>0</sub>R(-θ)</i>.</p><p><b>(a) (3 points)</b> Write the two-dimensional rotation matrix <i>R(θ)</i> and show that <i>det M<sub>θ</sub>=-1</i>.</p><p><b>(b) (3 points)</b> Show that applying <i>M<sub>0</sub></i> first and <i>M<sub>θ</sub></i> second gives a proper rotation through <i>2θ</i>.</p><p><b>(c) (3 points)</b> For <i>θ=30<sup>°</sup></i>, apply the combined operation to <b><i>v</i></b> <i>=(1,0)</i> and give the resulting vector.</p><p><b>(d) (3 points)</b> Explain what this calculation illustrates about composition, inverses, orientation, and the group structure of symmetry operations.</p>"
+  },
+  {
+   "id": "FRQ-03",
+   "page": 15,
+   "title": "Law, environment, and scale",
+   "prompt": "<p><b>(a) (3 points)</b> A torsion oscillator has <i>T=2π√(I/κ)</i>. Its torsion constant changes to <i>0.94κ</i> after it is moved to a warmer room. Calculate <i>T'/T</i>.</p><p><b>(b) (3 points)</b> Explain why the changed period does not by itself demonstrate a failure of spatial-translation invariance.</p><p><b>(c) (3 points)</b> A geometrically similar support column is enlarged in every length by a factor of <i>4</i>, with material and gravitational field unchanged. Find the factors by which its weight, load-bearing area, and compressive stress change.</p><p><b>(d) (3 points)</b> Contrast a true symmetry transformation with the scale change in part (c), and identify the physical assumptions behind the square-cube conclusion.</p>"
+  },
+  {
+   "id": "FRQ-04",
+   "page": 15,
+   "title": "Rotations, boosts, and invariant content",
+   "prompt": "<p><b>(a) (3 points)</b> Show that a proper rotation preserves the dot product <b><i>a</i></b> <i>·</i> <b><i>b</i></b>. Use this result to explain why a scalar potential <i>V(</i> <b><i>r</i></b> <i>)</i> for two spinless particles can depend on <i>r=|</i> <b><i>r</i></b> <i>|</i> without selecting a direction.</p><p><b>(b) (3 points)</b> Two events have <i>Δ t=5.00 μs</i> and <i>Δ x=900 m</i>, with no <i>y</i>- or <i>z</i>-separation. Using <i>c=3.00×10<sup>8</sup> m s<sup>−1</sup></i>, calculate <i>c<sup>2</sup>Δ t<sup>2</sup>-Δ x<sup>2</sup></i>.</p><p><b>(c) (3 points)</b> Transform the separation to a frame moving at <i>u=0.600c</i> along <i>+x</i>. Calculate <i>Δ t'</i> and <i>Δ x'</i>, then verify the invariant interval.</p><p><b>(d) (3 points)</b> Explain why invariance of a physical law does not require energy, momentum, electric-field components, or magnetic-field components to have identical numerical values in all inertial frames.</p>"
+  },
+  {
+   "id": "FRQ-05",
+   "page": 15,
+   "title": "Time reversal and omitted environments",
+   "prompt": "<p><b>(a) (3 points)</b> State how <b><i>r</i></b>, <b><i>v</i></b>, and <b><i>a</i></b> transform under ideal time reversal, and verify that <i>m(d²(</i> <b><i>r</i></b> <i>)/dt²)=-</i> ∇ <i>V(</i> <b><i>r</i></b> <i>)</i> is time-reversal invariant.</p><p><b>(b) (3 points)</b> Test the phenomenological equation <i>m(d(</i> <b><i>v</i></b> <i>)/dt)=-b</i> <b><i>v</i></b> under time reversal when the environment is omitted.</p><p><b>(c) (3 points)</b> For the Lorentz force <i>q(</i> <b><i>E</i></b> <i>+</i> <b><i>v</i></b> <i>×</i> <b><i>B</i></b> <i>)</i>, use the standard time-reversal rules <b><i>E</i></b> <i>maps to</i> <b><i>E</i></b> and <b><i>B</i></b> <i>maps to -</i> <b><i>B</i></b> to show that the transformed equation is consistent.</p><p><b>(d) (3 points)</b> Design a thought experiment that distinguishes failure to reverse the complete microstate from genuine time-reversal violation in a fundamental interaction.</p>"
+  },
+  {
+   "id": "FRQ-06",
+   "page": 15,
+   "title": "Translation symmetry and total momentum",
+   "prompt": "<p>Two particles on a line have</p><span class=\"fl-display\">\\mathcal L=\\tfrac12 m_1\\dot x_1^2+\\tfrac12 m_2\\dot x_2^2-\\tfrac12 k(x_1-x_2-d)^2</span><p><b>(a) (3 points)</b> Show directly that a common translation <i>x<sub>1</sub> maps to x<sub>1</sub>+ε</i>, <i>x<sub>2</sub> maps to x<sub>2</sub>+ε</i> leaves <i>L</i> unchanged.</p><p><b>(b) (3 points)</b> Use an infinitesimal transformation or a cyclic center coordinate to derive the conserved quantity.</p><p><b>(c) (3 points)</b> For <i>m<sub>1</sub>=2.00 kg</i>, <i>m<sub>2</sub>=3.00 kg</i>, <i>(d(x)/dt)<sub>1</sub>=4.00 m s<sup>−1</sup></i>, and <i>(d(x)/dt)<sub>2</sub>=-1.00 m s<sup>−1</sup></i>, calculate total momentum and center-of-mass velocity.</p><p><b>(d) (3 points)</b> Explain why internal forces may change each particle's momentum while leaving the Noether quantity unchanged, and state when that conclusion would fail for the two-particle subsystem.</p>"
+  },
+  {
+   "id": "FRQ-07",
+   "page": 16,
+   "title": "Time translation and energy",
+   "prompt": "<p><b>(a) (3 points)</b> Starting from a time-independent Lagrangian, state the Noether energy <i>E=Σ<sub>i</sub>(d(q)/dt)<sub>i</sub>(∂L/∂(d(q)/dt)<sub>i</sub>)-L</i> and explain why it is conserved.</p><p><b>(b) (3 points)</b> Apply the expression to <i>L=½m(d(x)/dt)<sup>2</sup>-½kx<sup>2</sup></i>.</p><p><b>(c) (3 points)</b> For <i>m=2.00 kg</i>, <i>k=8.00 N m<sup>−1</sup></i>, <i>x=0.300 m</i>, and <i>(d(x)/dt)=1.20 m s<sup>−1</sup></i>, calculate the energy.</p><p><b>(d) (3 points)</b> Now let <i>L=½m(d(x)/dt)<sup>2</sup>-½kx<sup>2</sup>+F(t)x</i>. Derive <i>dE/dt=-∂L/∂ t</i> for the canonical energy and explain how energy conservation is restored by enlarging the system to include the drive.</p>"
+  },
+  {
+   "id": "FRQ-08",
+   "page": 16,
+   "title": "Rotation, angular momentum, and local conservation",
+   "prompt": "<p><b>(a) (3 points)</b> A particle moves in an axisymmetric potential <i>V(ρ,z)</i>. Explain why <i>φ</i> is cyclic and derive <i>L<sub>z</sub>=mρ<sup>2</sup>(d(φ)/dt)</i>.</p><p><b>(b) (3 points)</b> For <i>m=0.200 kg</i>, <i>ρ=0.400 m</i>, and <i>(d(φ)/dt)=5.00 rad s<sup>−1</sup></i>, calculate <i>L<sub>z</sub></i>. If <i>ρ</i> later becomes <i>0.200 m</i> with no external <i>z</i>-torque, find the new angular speed.</p><p><b>(c) (3 points)</b> State the local continuity equation and integrate it over a fixed volume to obtain the boundary-flux form of conservation.</p><p><b>(d) (3 points)</b> If the outward flux of a conserved charge through a closed surface is <i>0.300 C s<sup>−1</sup></i>, find the rate of change of charge inside. Explain why subsystem change does not contradict conservation of the closed total.</p>"
+  },
+  {
+   "id": "FRQ-09",
+   "page": 16,
+   "title": "Mirror symmetry of a law versus a state",
+   "prompt": "<p><b>(a) (3 points)</b> Define full parity inversion and explain why, for a rotationally invariant law, a single-plane reflection is an equivalent test of handedness up to a proper rotation.</p><p><b>(b) (3 points)</b> For the diffusion equation <i>∂ n/∂ t=D</i> ∇ <i><sup>2</sup>n</i>, define <i>n'(</i> <b><i>r</i></b> <i>,t)=n(-</i> <b><i>r</i></b> <i>,t)</i> and show that <i>n'</i> obeys the same equation.</p><p><b>(c) (3 points)</b> Suppose the original initial concentration is entirely in the right half of a symmetric box. Describe the transformed initial condition and explain why the original state need not be parity-even.</p><p><b>(d) (3 points)</b> Propose an experimental check that separates a parity-asymmetric detector or boundary from parity violation in the dynamical law.</p>"
+  },
+  {
+   "id": "FRQ-10",
+   "page": 17,
+   "title": "Chirality and optical activity",
+   "prompt": "<p><b>(a) (3 points)</b> Define a chiral object and distinguish molecular chirality from parity violation of a fundamental law.</p><p><b>(b) (3 points)</b> Pure enantiomers rotate polarization by <i>+12.0<sup>°</sup></i> and <i>-12.0<sup>°</sup></i>, respectively, under identical conditions. Assuming linear concentration dependence, predict the rotation of a mixture containing equal concentrations of the two.</p><p><b>(c) (3 points)</b> Explain why the sign of optical rotation, without a transported chiral sample or an independently fixed viewing convention, cannot define absolute right and left for a distant observer.</p><p><b>(d) (3 points)</b> Design a parity-consistent control in which the complete optical apparatus and molecular sample are mirrored, and state the expected result if electromagnetism conserves parity.</p>"
+  },
+  {
+   "id": "FRQ-11",
+   "page": 17,
+   "title": "Polar and axial parity algebra",
+   "prompt": "<p>Let <b><i>r</i></b> <i>,</i> <b><i>p</i></b> <i>,</i> <b><i>E</i></b> be polar vectors and <b><i>L</i></b> <i>,</i> <b><i>S</i></b> <i>,</i> <b><i>B</i></b> be axial vectors.</p><p><b>(a) (3 points)</b> State the transformation laws for polar and axial vectors under a general orthogonal matrix <i>R</i>, and specialize them to full inversion.</p><p><b>(b) (3 points)</b> Classify the parity of <b><i>r</i></b> <i>·</i> <b><i>p</i></b>, <b><i>S</i></b> <i>·</i> <b><i>p</i></b>, <b><i>L</i></b> <i>·</i> <b><i>B</i></b>, and <b><i>r</i></b> <i>·(</i> <b><i>p</i></b> <i>×</i> <b><i>E</i></b> <i>)</i>.</p><p><b>(c) (3 points)</b> Determine the transformation type of <b><i>p</i></b> <i>×</i> <b><i>E</i></b>, <b><i>E</i></b> <i>×</i> <b><i>B</i></b>, and <b><i>L</i></b> <i>×</i> <b><i>S</i></b>.</p><p><b>(d) (3 points)</b> A polar force is proposed as <b><i>F</i></b> <i>=α</i> <b><i>r</i></b> <i>+β</i> <b><i>S</i></b>, where <i>α</i> and <i>β</i> are ordinary parity-even scalars. Decide whether the law is parity invariant and state how the transformation character of <i>β</i> could change the conclusion.</p>"
+  },
+  {
+   "id": "FRQ-12",
+   "page": 17,
+   "title": "Mirroring the Lorentz-force experiment",
+   "prompt": "<p><b>(a) (3 points)</b> Under full parity inversion, transform <i>q</i>, <b><i>v</i></b>, <b><i>E</i></b>, <b><i>B</i></b>, and <b><i>F</i></b> in the Lorentz-force law.</p><p><b>(b) (3 points)</b> In arbitrary consistent units, take <i>q=1</i>, <b><i>E</i></b> <i>=(0,4,0)</i>, <b><i>v</i></b> <i>=(3,0,0)</i>, and <b><i>B</i></b> <i>=(0,0,2)</i>. Calculate <b><i>F</i></b>.</p><p><b>(c) (3 points)</b> Transform the complete arrangement under parity and calculate <b><i>F</i></b> <i>'</i>. Verify that it is the parity transform of the original force.</p><p><b>(d) (3 points)</b> Explain why reflecting only the particle trajectory while holding the original coil current and magnetic field fixed is not a valid parity test. Give two controls for an experiment searching for a parity-odd force term.</p>"
+  },
+  {
+   "id": "FRQ-13",
+   "page": 17,
+   "title": "Which hand is right?",
+   "prompt": "<p><b>(a) (3 points)</b> Explain why any finite verbal construction based only on parity-even geometry, mechanics, and electromagnetism has two mirror-related implementations.</p><p><b>(b) (3 points)</b> Analyze why a magnetic-coil recipe that already invokes a right-hand rule cannot independently define right-handedness.</p><p><b>(c) (3 points)</b> Compare three possible standards sent to a distant observer: a spoken recipe, a physically transported right-handed glove, and a circularly polarized light signal with specified propagation direction.</p><p><b>(d) (3 points)</b> Describe how a reproducible weak beta-decay correlation can provide an absolute handedness convention without transporting a macroscopic chiral object.</p>"
+  },
+  {
+   "id": "FRQ-14",
+   "page": 18,
+   "title": "The theta-tau puzzle and experimental logic",
+   "prompt": "<p>Assume the relevant two-pion and three-pion final states have zero orbital angular momentum, and each pion has intrinsic parity <i>-1</i>.</p><p><b>(a) (3 points)</b> Calculate the parity of the two-pion and three-pion final states.</p><p><b>(b) (3 points)</b> Explain why equal parent mass and lifetime, together with opposite final-state parity, created a contradiction if parity conservation was assumed.</p><p><b>(c) (3 points)</b> State the Lee-Yang methodological lesson about the experimental domain in which a symmetry had actually been tested.</p><p><b>(d) (3 points)</b> Give the modern identification of the theta and tau modes and explain what the episode teaches about elevating an untested regularity into a universal law.</p>"
+  },
+  {
+   "id": "FRQ-15",
+   "page": 18,
+   "title": "The Wu experiment as a quantitative parity test",
+   "prompt": "<p>A polarized beta decay has angular distribution</p><span class=\"fl-display\">W(\\theta)=W_0(1+A\\cos\\theta)</span><p>where <i>θ</i> is measured between axial nuclear spin <b><i>J</i></b> and electron momentum <b><i>p</i></b><i><sub>e</sub></i>. Let <i>A=-0.360</i>.</p><p><b>(a) (3 points)</b> Show that <b><i>J</i></b> <i>·</i> <b><i>p</i></b><i><sub>e</sub></i> is rotationally invariant but parity-odd, and state what parity conservation would require for <i>A</i>.</p><p><b>(b) (3 points)</b> Calculate <i>W(0)/W(π)</i> and interpret the preferred emission direction.</p><p><b>(c) (3 points)</b> Calculate the forward-backward asymmetry <i>[W(0)-W(π)]/[W(0)+W(π)]</i>.</p><p><b>(d) (3 points)</b> Design two reversal controls that distinguish a genuine spin-momentum correlation from detector asymmetry or an ordinary magnetic-field effect.</p>"
+  },
+  {
+   "id": "FRQ-16",
+   "page": 18,
+   "title": "Helicity, chirality, and observer motion",
+   "prompt": "<p><b>(a) (3 points)</b> Define helicity and determine how it transforms under parity.</p><p><b>(b) (3 points)</b> A massive particle moves at <i>0.800c</i> along <i>+x</i>, with spin projected along its momentum. An observer moves at <i>0.900c</i> along <i>+x</i>. Use relativistic velocity addition to find the particle velocity in the observer's frame and infer the helicity change.</p><p><b>(c) (3 points)</b> Explain why the argument in part (b) cannot be repeated for an ideal massless particle.</p><p><b>(d) (3 points)</b> Distinguish helicity from chirality and state the qualified relation between them in the ultrarelativistic limit and in weak charged-current interactions.</p>"
+  },
+  {
+   "id": "FRQ-17",
+   "page": 19,
+   "title": "Antimatter and combined symmetries",
+   "prompt": "<p><b>(a) (3 points)</b> Explain why opposite electric charge is not a complete definition of an antiparticle, using the neutron-antineutron pair as an example.</p><p><b>(b) (3 points)</b> A proton and antiproton annihilate from rest. Using <i>m<sub>p</sub>c<sup>2</sup>=938 MeV</i>, calculate the total available energy in <i>GeV</i> and joules. Use <i>1 eV=1.602×10<sup>−19</sup> J</i>.</p><p><b>(c) (3 points)</b> Distinguish the propositions <i>C</i>, <i>P</i>, <i>CP</i>, and <i>CPT</i>. State the modern experimental status of parity and CP and the assumption-dependent status of CPT.</p><p><b>(d) (3 points)</b> Correct two historical misconceptions: that antiatoms have never been produced and that observed CP violation by itself completely explains the cosmic matter-antimatter imbalance.</p>"
+  },
+  {
+   "id": "FRQ-18",
+   "page": 19,
+   "title": "Quantifying approximate isospin symmetry",
+   "prompt": "<p>A symmetric strong-interaction model predicts a three-state multiplet at <i>E<sub>0</sub>=8.000 MeV</i>. Measured energies are <i>7.992</i>, <i>8.004</i>, and <i>8.010 MeV</i>.</p><p><b>(a) (3 points)</b> Calculate the total energy spread and its fraction of <i>E<sub>0</sub></i>.</p><p><b>(b) (3 points)</b> Calculate each shift relative to <i>E<sub>0</sub></i>, identify the largest fractional shift, and state whether the data support a useful approximate symmetry.</p><p><b>(c) (3 points)</b> Write <i>H=H<sub>0</sub>+ε H<sub>1</sub></i> and explain how a small breaking term can split a multiplet while leaving the symmetric classification useful.</p><p><b>(d) (3 points)</b> Identify two physical sources that break proton-neutron interchange and propose a comparison that helps separate electromagnetic from strong-interaction effects.</p>"
+  },
+  {
+   "id": "FRQ-19",
+   "page": 19,
+   "title": "Explicit and spontaneous breaking in a double well",
+   "prompt": "<p>Consider</p><span class=\"fl-display\">V(\\phi)=\\lambda(\\phi^2-v^2)^2-h\\phi,\\quad\\lambda&gt;0,\\quad v&gt;0</span><p><b>(a) (3 points)</b> Set <i>h=0</i>, find all stationary points, and classify them using the second derivative.</p><p><b>(b) (3 points)</b> For <i>h=0</i>, identify the symmetry of the law, the symmetry of either selected minimum, and the barrier height if <i>λ v<sup>4</sup>=0.800 J</i>.</p><p><b>(c) (3 points)</b> Restore a small <i>h</i>. To first order in <i>h</i>, compare the potential energies at <i>φ=+v</i> and <i>φ=-v</i>. Find their difference when <i>hv=0.0300 J</i>.</p><p><b>(d) (3 points)</b> Classify the roles of <i>h</i>, selection of one minimum at <i>h=0</i>, a residual external field, and an exactly degenerate pair of minima as explicit breaking, spontaneous breaking, or symmetry evidence.</p>"
+  },
+  {
+   "id": "FRQ-20",
+   "page": 20,
+   "title": "Integrated symmetry and selection-rule audit",
+   "prompt": "<p><b>(a) (3 points)</b> Initial and final states of a parity-conserving system have <i>π<sub>i</sub>=π<sub>f</sub>=+1</i>. For a parity-odd transition operator <i>O</i>, use the transformed matrix element to determine whether <i>mean(f|O|i)</i> can be nonzero.</p><p><b>(b) (3 points)</b> A small parity-violating interaction produces an otherwise forbidden amplitude equal to <i>0.020</i> times a reference allowed amplitude. Estimate the corresponding rate ratio when phase-space factors are equal.</p><p><b>(c) (3 points)</b> An experiment reports a nonzero average of the pseudoscalar <b><i>S</i></b> <i>·</i> <b><i>p</i></b>. Construct an audit that checks the transformed object, external fields, detector acceptance, state preparation, interaction domain, and reversal controls before declaring fundamental parity violation.</p><p><b>(d) (3 points)</b> Synthesize the chapter by explaining how continuous symmetry, discrete symmetry, approximate symmetry, explicit breaking, and spontaneous breaking provide different kinds of physical information.</p>"
+  }
+ ]
+});

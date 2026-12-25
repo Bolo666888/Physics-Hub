@@ -1,0 +1,602 @@
+Feynman.add('1-14', 'answers', {
+ "MCQ-01": {
+  "answer": "D",
+  "page": 3,
+  "why": "<p>The line integral sums <b><i>F</i></b><i>· d</i><b><i>r</i></b> along the actual path. The dot product selects the component of force tangent to each infinitesimal displacement, and the integral accommodates a curved path or position-dependent force.</p>",
+  "other": {
+   "A": "<p>A cross product measures a vector perpendicular to force and displacement. Work is scalar, so a cross-product integral is not its definition.</p>",
+   "B": "<p>For a conservative force, <i>W=-Δ U</i>, not <i>+Δ U</i>. Nonconservative forces may not have a position-only potential at all.</p>",
+   "C": "<p><i>FL</i> is valid only for a constant force parallel to a straight displacement. It omits both changing force and the angular projection, so it is not the general definition.</p>"
+  }
+ },
+ "MCQ-02": {
+  "answer": "A",
+  "page": 3,
+  "why": "<p>The constant-force formula gives</p><span data-pending=\"1-14A-03-23\"></span><p>The positive sign agrees with the force having a forward component.</p>",
+  "other": {
+   "B": "<p>Work would be zero if force and displacement were perpendicular. Here the angle is <i>60°</i>, whose cosine is <i>1/2</i>, not zero.</p>",
+   "C": "<p><i>75.0 J</i> results from applying an extra factor of <i>1/2</i>. There is no kinetic-energy factor in constant-force work.</p>",
+   "D": "<p><i>300 J=FΔ r</i> ignores the angle and treats the entire force as parallel to the displacement.</p>"
+  }
+ },
+ "MCQ-03": {
+  "answer": "D",
+  "page": 4,
+  "why": "<p>Instantaneous power is <i>P=</i><b><i>F</i></b><i>·</i><b><i>v</i></b>. North and east are perpendicular, so their dot product is zero. The force may turn the velocity without changing kinetic energy at that instant.</p>",
+  "other": {
+   "A": "<p>Positive power requires a force component in the velocity direction. The stated geometry has none.</p>",
+   "B": "<p>Negative power requires a component opposite velocity. North is neither east nor west, so the force is not opposing the motion.</p>",
+   "C": "<p>Mass is unnecessary. Power follows directly from force and velocity. Mass would matter for the resulting acceleration, not for deciding that this dot product vanishes.</p>"
+  }
+ },
+ "MCQ-04": {
+  "answer": "B",
+  "page": 4,
+  "why": "<p>Along any smooth version of this stated path,</p><span data-pending=\"1-14A-04-21\"></span><p>Equivalently, use <i>y=x/2</i>, so <i>dy=dx/2</i>, and integrate <i>2x+3/2</i> from <i>0</i> to <i>2</i>.</p>",
+  "other": {
+   "A": "<p><i>3 J</i> is only <i>∫ 3 dy=3(1-0)</i>, omitting the <i>x</i>-part.</p>",
+   "C": "<p><i>10 J</i> incorrectly multiplies or otherwise combines the two component contributions rather than adding their line integrals.</p>",
+   "D": "<p><i>4 J</i> is only the <i>x</i>-part, <i>∫<sub>0</sub><sup>2</sup> 2x dx</i>, and omits the vertical-force contribution.</p>"
+  }
+ },
+ "MCQ-05": {
+  "answer": "A",
+  "page": 4,
+  "why": "<p>Work is additive over forces:</p><span data-pending=\"1-14A-04-22\"></span><p>The cart's kinetic energy therefore increases by <i>120 J</i>.</p>",
+  "other": {
+   "B": "<p><i>-120 J</i> reverses the sign after correctly finding the magnitude. The forward pull's positive work is larger than friction's negative work.</p>",
+   "C": "<p><i>-280 J</i> assigns both contributions a negative sign. That is inconsistent with the pull being specified to do positive work.</p>",
+   "D": "<p><i>280 J</i> adds the magnitude of friction work instead of its signed value. Friction opposes the cart's displacement.</p>"
+  }
+ },
+ "MCQ-06": {
+  "answer": "A",
+  "page": 5,
+  "why": "<p>From work-energy,</p><span data-pending=\"1-14A-05-23\"></span><p>so <i>v<sub>f</sub><sup>2</sup>=36.0 m<sup>2</sup> s<sup>−2</sup></i> and <i>v<sub>f</sub>=6.00 m s<sup>−1</sup></i>. The positive work produces a physically sensible speed increase from rest.</p>",
+  "other": {
+   "B": "<p><i>3.00 m s<sup>−1</sup></i> follows from dividing <i>36</i> by <i>2m</i> without taking the correct kinetic-energy relationship.</p>",
+   "C": "<p><i>4.24 m s<sup>−1</sup></i> would result from treating <i>36=(1)/(2)(4)v<sup>2</sup></i>, effectively doubling the stated mass.</p>",
+   "D": "<p><i>18.0 m s<sup>−1</sup></i> is <i>W/m</i>, which has units of speed squared, not speed.</p>"
+  }
+ },
+ "MCQ-07": {
+  "answer": "C",
+  "page": 5,
+  "why": "<p>Since <i>dW=</i><b><i>F</i></b><i>· d</i><b><i>r</i></b>, division by <i>dt</i> gives <i>P=dW/dt=</i><b><i>F</i></b><i>·</i><b><i>v</i></b>. The result has units <i>N m s<sup>−1</sup>=W</i>.</p>",
+  "other": {
+   "A": "<p><i>F/v</i> has the wrong dimensions and ignores the angle between force and velocity.</p>",
+   "B": "<p>Power is energy change divided by time, not multiplied by time. For finite averages, <i>P<sub>avg</sub>=Δ W/Δ t</i>.</p>",
+   "D": "<p><b><i>F</i></b><i>·</i><b><i>a</i></b> does not have power units; it has <i>N m s<sup>−2</sup></i>. It is not the time rate of work.</p>"
+  }
+ },
+ "MCQ-08": {
+  "answer": "D",
+  "page": 5,
+  "why": "<p>The suitcase's mechanical account has zero work and zero kinetic-energy change. The person nevertheless maintains muscle tension through biochemical and microscopic processes, converting chemical energy and releasing heat. The two claims concern different systems and energy stores.</p>",
+  "other": {
+   "A": "<p>Zero external mechanical work on the suitcase does not require zero internal physiological energy conversion. Conflating those accounts creates the apparent paradox.</p>",
+   "B": "<p>Upward force alone does not imply positive work. The suitcase displacement is zero, so the force's mechanical work on it is zero.</p>",
+   "C": "<p>Gravity also acts through zero displacement and therefore does zero work during the stationary hold.</p>"
+  }
+ },
+ "MCQ-09": {
+  "answer": "C",
+  "page": 5,
+  "why": "<p>Work is the accumulated dot product <i>∫</i><b><i>F</i></b><i>· d</i><b><i>r</i></b>. A negative total requires negative force-displacement contributions to outweigh any positive ones; the force need not oppose the motion at every point.</p>",
+  "other": {
+   "A": "<p>Conservative forces can do negative work. For example, gravity does negative work on a rising object while increasing gravitational potential energy.</p>",
+   "B": "<p>Negative work is coordinate independent. A particle could move in any direction while the force has an opposing component.</p>",
+   "D": "<p>One force can do negative work while another does larger positive work. Only negative net work necessarily reduces kinetic energy.</p>"
+  }
+ },
+ "MCQ-10": {
+  "answer": "A",
+  "page": 6,
+  "why": "<p>Since <i>d</i><b><i>r</i></b><i>=(d</i><b><i>r</i></b><i>/dt)dt</i>, substitution into the line integral gives</p><span data-pending=\"1-14A-06-21\"></span><p>When <i>t</i> is physical time, the integrand is instantaneous power.</p>",
+  "other": {
+   "B": "<p>A cross product produces a vector and selects a perpendicular relation; work requires a scalar dot product.</p>",
+   "C": "<p><i>∫</i><b><i>F</i></b> <i>dt</i> is impulse, a vector with momentum units, not work.</p>",
+   "D": "<p><i>Fv<sup>2</sup>dt</i> has incorrect dimensions and does not implement the force-displacement projection.</p>"
+  }
+ },
+ "MCQ-11": {
+  "answer": "D",
+  "page": 6,
+  "why": "<p>On a fixed frictionless track, the allowed infinitesimal displacement is tangent to the track while the contact force is normal. Therefore <b><i>N</i></b><i>· d</i><b><i>r</i></b><i>=0</i>, even when <i>N</i> is large.</p>",
+  "other": {
+   "A": "<p>The normal force is generally not zero. It supplies whatever perpendicular acceleration is needed to follow the track, subject to the contact condition.</p>",
+   "B": "<p>Normal force need not cancel gravity. On a curved track their vector sum often provides centripetal acceleration.</p>",
+   "C": "<p>\"Contact force\" is not a guarantee of conservativeness. Frictional contact is path dependent, and a moving constraint can transfer energy.</p>"
+  }
+ },
+ "MCQ-12": {
+  "answer": "A",
+  "page": 6,
+  "why": "<p>Gravity has a component along the motion and does work <i>mgh</i> during a downward height change. The normal force redirects the velocity without changing its magnitude through work.</p>",
+  "other": {
+   "B": "<p>The normal force is perpendicular to each displacement and does no work under the stated ideal assumptions. It affects path curvature, not kinetic energy.</p>",
+   "C": "<p>Gravity can do work, but the normal force cannot contribute equal work because its contribution is zero.</p>",
+   "D": "<p>Curvature does not prevent work. A line integral projects gravity along every small path segment, yielding a result dependent only on the vertical endpoints.</p>"
+  }
+ },
+ "MCQ-13": {
+  "answer": "A",
+  "page": 7,
+  "why": "<p>With a fixed string length, the bob's instantaneous displacement is tangent to its circular arc and tension points along the radial string. The dot product is zero, so tension does no work.</p>",
+  "other": {
+   "B": "<p>Tension and gravity do not generally cancel. Their radial and tangential roles vary with position and speed.</p>",
+   "C": "<p>The bob accelerates even at constant speed because its direction changes, and its speed usually changes as gravity does work. Zero tension work does not imply zero total acceleration.</p>",
+   "D": "<p>Tension is normally nonzero; it helps provide the radial acceleration of the bob.</p>"
+  }
+ },
+ "MCQ-14": {
+  "answer": "B",
+  "page": 7,
+  "why": "<p>A moving wall's contact point is displaced in the laboratory. Its normal force can have a component along the ball's displacement during collision, so the wall can supply or remove kinetic energy. The drive maintaining wall motion completes the energy account.</p>",
+  "other": {
+   "A": "<p>Fixed-pivot, fixed-length pendulum tension is perpendicular to the bob's displacement and therefore does no work.</p>",
+   "C": "<p>On a stationary smooth wire, the normal constraint is perpendicular to the bead's laboratory displacement and does zero work.</p>",
+   "D": "<p>A planet's central force is a physical interaction, not the moving geometrical constraint at issue.</p>"
+  }
+ },
+ "MCQ-15": {
+  "answer": "D",
+  "page": 7,
+  "why": "<p>A force perpendicular to velocity can rotate the momentum vector while doing zero work. Uniform circular motion is the standard illustration.</p>",
+  "other": {
+   "A": "<p>Perpendicularity at every instant makes this force's power <b><i>F</i></b><i>·</i><b><i>v</i></b> zero throughout. It therefore contributes no kinetic-energy change; if it is the only force doing work, <i>K</i> remains constant.</p>",
+   "B": "<p>For fixed mass, <i>K=(1)/(2)mv<sup>2</sup></i>. Since this force has zero instantaneous power throughout, it can redirect velocity but cannot change the numerical value of <i>v<sup>2</sup></i>.</p>",
+   "C": "<p>A physical force does not alter the theorem. The theorem continues to relate total work to kinetic-energy change.</p>"
+  }
+ },
+ "MCQ-16": {
+  "answer": "B",
+  "page": 7,
+  "why": "<p>Energy determines speed, but the track can push and cannot pull. Newton's radial equation must be checked to ensure the required normal force has an allowed sign throughout the loop. Otherwise the assumed constrained path fails.</p>",
+  "other": {
+   "A": "<p>The normal force does zero work on a bead following a fixed smooth track. Positive normal work is neither needed nor available in that idealization.</p>",
+   "C": "<p>Gravity's conservativeness is already established and does not decide whether the bead loses contact.</p>",
+   "D": "<p>Changing the zero of potential shifts all potential values equally and has no effect on the predicted speed or contact.</p>"
+  }
+ },
+ "MCQ-17": {
+  "answer": "C",
+  "page": 8,
+  "why": "<p>Kinetic friction lies opposite the tangential sliding direction, so <b><i>f</i></b><i><sub>k</sub>· d</i><b><i>r</i></b><i>&lt;0</i>. Its accumulated work usually depends on path length, unlike the ideal normal force's zero work.</p>",
+  "other": {
+   "A": "<p>Kinetic energy remains well-defined as <i>(1)/(2)mv<sup>2</sup></i>. Friction changes it through work; it does not invalidate the quantity.</p>",
+   "B": "<p>Gravity remains conservative whether the track is smooth or rough.</p>",
+   "D": "<p>On a curved or inclined track, normal force generally differs from weight and can vary with speed.</p>"
+  }
+ },
+ "MCQ-18": {
+  "answer": "B",
+  "page": 8,
+  "why": "<p>Since <b><i>F</i></b><i><sub>net</sub>=</i><b><i>F</i></b><i><sub>g+</sub></i><b><i>F</i></b><i><sub>s+</sub></i><b><i>F</i></b><i><sub>c</sub></i>,</p><span data-pending=\"1-14A-08-22\"></span><p>For an ideal fixed constraint, one can then set <i>W<sub>c</sub>=0</i>.</p>",
+  "other": {
+   "A": "<p>A constraint determines allowed geometry but does not replace all physical force work.</p>",
+   "C": "<p>Work contributions add because integration and the dot product are linear. Multiplying works has units of energy cubed and no role here.</p>",
+   "D": "<p>The spring's sign depends on displacement relative to equilibrium; it is not always subtracted. The constraint contribution also must at least be identified.</p>"
+  }
+ },
+ "MCQ-19": {
+  "answer": "C",
+  "page": 8,
+  "why": "<p>The platform's upward normal force and the ball's upward laboratory displacement have a positive dot product. The moving platform can therefore transfer energy to the ball.</p>",
+  "other": {
+   "A": "<p>Gravity's direction does not set the sign of work by a different force. The normal force here points with the displacement.</p>",
+   "B": "<p>Work is well-defined in the chosen laboratory frame. It is the line integral of the normal force along the ball's displacement.</p>",
+   "D": "<p>The zero-work rule applies to a fixed ideal constraint with force perpendicular to allowed laboratory displacement. It is not a universal property of normal forces.</p>"
+  }
+ },
+ "MCQ-20": {
+  "answer": "D",
+  "page": 8,
+  "why": "<p>A fixed geometry keeps the contact point from supplying motion, and frictionless contact leaves only a normal force perpendicular to the tangent displacement. Together these assumptions justify zero constraint work.</p>",
+  "other": {
+   "A": "<p>Circular geometry is unnecessary, and a constant normal-force magnitude does not guarantee perpendicularity to displacement if the constraint moves.</p>",
+   "B": "<p>Roughness introduces tangential friction, so the contact force can do work even if speed happens to be constant because another force compensates.</p>",
+   "C": "<p>A horizontal orientation and absent gravity do not by themselves exclude a moving surface or friction.</p>"
+  }
+ },
+ "MCQ-21": {
+  "answer": "A",
+  "page": 9,
+  "why": "<p>Path independence is the defining global feature: all allowed paths from the same initial point to the same final point give equal work. This permits a single-valued endpoint function <i>U</i>.</p>",
+  "other": {
+   "B": "<p>A conservative force can vary strongly with position, as <i>GMm/r<sup>2</sup></i> does.</p>",
+   "C": "<p>Springs point toward equilibrium and point gravity toward a source, but conservative forces need not point toward the coordinate origin. The origin is a descriptive choice.</p>",
+   "D": "<p>Conservative work can be positive, negative, or zero depending on endpoints and direction. Gravity, for example, does negative work on ascent.</p>"
+  }
+ },
+ "MCQ-22": {
+  "answer": "C",
+  "page": 9,
+  "why": "<p>For a conservative force,</p><span data-pending=\"1-14A-09-21\"></span><p>because the path returns to its initial configuration. The condition is equivalent to path independence in the ordinary domain considered.</p>",
+  "other": {
+   "A": "<p>Conservative closed-loop work cannot be positive; reversing the loop would change its sign and contradict path independence.</p>",
+   "B": "<p>Dependence on path length is characteristic of forces such as constant kinetic friction, not conservative work.</p>",
+   "D": "<p>Work has the same units as potential energy but is not equal to a single endpoint's potential value. For a closed path, initial and final <i>U</i> are equal.</p>"
+  }
+ },
+ "MCQ-23": {
+  "answer": "C",
+  "page": 9,
+  "why": "<p>The sign relation is</p><span data-pending=\"1-14A-10-23\"></span><p>Thus <i>+12 J=-(U<sub>B</sub>−U<sub>A</sub>)</i>, giving <i>U<sub>B</sub>−U<sub>A</sub>=-12 J</i>.</p>",
+  "other": {
+   "A": "<p>Zero would apply only if the force did zero work or the endpoints had equal potential.</p>",
+   "B": "<p>Adding a constant changes both <i>U<sub>A</sub></i> and <i>U<sub>B</sub></i> equally, so their difference remains fixed at <i>-12 J</i>.</p>",
+   "D": "<p><i>+12 J</i> misses the minus sign. Positive conservative work corresponds to declining potential energy.</p>"
+  }
+ },
+ "MCQ-24": {
+  "answer": "B",
+  "page": 10,
+  "why": "<p>The additive constant is gauge freedom. Potential values shift on paper, but force, energy differences, work, turning points relative to total energy, and dynamics do not change.</p>",
+  "other": {
+   "A": "<p>Work by the conservative force depends on <i>U<sub>A</sub>−U<sub>B</sub></i>. Adding the same <i>C</i> to both cancels from this difference.</p>",
+   "C": "<p>Conservativeness is a property of the force and domain. A bookkeeping shift of potential zero cannot change it.</p>",
+   "D": "<p>Force depends on spatial derivatives, <b><i>F</i></b><i>=-</i><b><i>∇</i></b> <i>U</i>. The gradient of a constant is zero, so the force is unchanged.</p>"
+  }
+ },
+ "MCQ-25": {
+  "answer": "D",
+  "page": 10,
+  "why": "<p>Work-energy gives <i>Δ K=W<sub>cons</sub>=-Δ U</i>. Rearranging yields <i>Δ(K+U)=0</i>, so total mechanical energy is constant under the stated condition.</p>",
+  "other": {
+   "A": "<p>Kinetic and potential energies generally trade. A falling object gains <i>K</i> while losing <i>U</i>.</p>",
+   "B": "<p>A conservative force can change speed, so momentum magnitude need not be constant. In a spring oscillation it changes continuously.</p>",
+   "C": "<p>The conserved combination has a plus sign because <i>W<sub>cons</sub>=-Δ U</i>, so <i>Δ K+Δ U=0</i>.</p>"
+  }
+ },
+ "MCQ-26": {
+  "answer": "A",
+  "page": 10,
+  "why": "<p>With upward height positive,</p><span data-pending=\"1-14A-10-24\"></span><p>Gravity would do <i>+58.8 J</i> of work, consistent with <i>W<sub>g</sub>=-Δ U<sub>g</sub></i>.</p>",
+  "other": {
+   "B": "<p><i>6.00 J</i> incorrectly multiplies mass by distance without <i>g</i> and gives the wrong sign.</p>",
+   "C": "<p><i>-6.00 J</i> has the downward sign but still omits gravitational acceleration.</p>",
+   "D": "<p><i>+58.8 J</i> is the magnitude with the sign appropriate to rising, not falling.</p>"
+  }
+ },
+ "MCQ-27": {
+  "answer": "C",
+  "page": 10,
+  "why": "<p>Spring energy changes from</p><span data-pending=\"1-14A-11-18\"></span><p>to</p><span data-pending=\"1-14A-11-19\"></span><p>Thus <i>W<sub>s</sub>=U<sub>i-Uf</sub>=+8.00 J</i>. Relaxation releases stored potential energy.</p>",
+  "other": {
+   "A": "<p><i>-4.00 J</i> contains both that factor error and the wrong work sign.</p>",
+   "B": "<p><i>-8.00 J</i> is <i>Δ U<sub>s</sub></i>, not work by the spring.</p>",
+   "D": "<p><i>4.00 J</i> incorrectly applies a factor of <i>1/2</i> to the already computed energy difference.</p>"
+  }
+ },
+ "MCQ-28": {
+  "answer": "B",
+  "page": 11,
+  "why": "<p>Integrating attractive inverse-square force with <i>U(∞)=0</i> gives</p><span data-pending=\"1-14A-11-20\"></span><p>The negative value indicates that positive energy must be supplied to separate a bound pair to infinity.</p>",
+  "other": {
+   "A": "<p><i>+GMm/r</i> would give a repulsive radial force after applying <i>-dU/dr</i>, contrary to gravity.</p>",
+   "C": "<p><i>-GMm/r<sup>2</sup></i> again has force rather than energy dimensions and differentiates to the wrong radial dependence.</p>",
+   "D": "<p><i>GMm/r<sup>2</sup></i> has force units and a positive sign; it resembles a force magnitude, not potential energy.</p>"
+  }
+ },
+ "MCQ-29": {
+  "answer": "C",
+  "page": 11,
+  "why": "<p>Because <i>q<sub>1q2</sub>&gt;0</i>,</p><span data-pending=\"1-14A-12-18\"></span><p>As <i>r</i> increases, <i>U</i> decreases toward the chosen value <i>0</i> at infinity. The repulsive electric force does positive work during separation.</p>",
+  "other": {
+   "A": "<p>A negative potential energy occurs for unlike charges under this zero convention, not two positive charges.</p>",
+   "B": "<p>Conservation of charge does not make potential energy constant; changing separation changes the interaction configuration.</p>",
+   "D": "<p>At finite separation, like-charge energy <i>kq<sub>1q2</sub>/r</i> is positive. Increasing <i>r</i> makes that positive value smaller, not larger.</p>"
+  }
+ },
+ "MCQ-30": {
+  "answer": "C",
+  "page": 12,
+  "why": "<p>At the threshold of escape, choose <i>U(∞)=0</i> and <i>v(∞)=0</i>:</p><span data-pending=\"1-14A-12-19\"></span><p>Mass cancels, leaving</p><span data-pending=\"1-14A-12-20\"></span><p>Atmospheric drag and planetary rotation were explicitly excluded.</p>",
+  "other": {
+   "A": "<p><i>√(GM/(2R))</i> is too small by a factor of <i>2</i> compared with the required result; it misplaces the kinetic-energy factor.</p>",
+   "B": "<p><i>2GM/R</i> also has speed-squared units and lacks the square root.</p>",
+   "D": "<p><i>GM/R</i> has units of speed squared, not speed.</p>"
+  }
+ },
+ "MCQ-31": {
+  "answer": "D",
+  "page": 12,
+  "why": "<p>Circular motion requires <i>v<sub>orbit</sub><sup>2</sup>=GM/R</i>, while escape requires <i>v<sub>esc</sub><sup>2</sup>=2GM/R</i>. Taking the positive square roots gives <i>v<sub>esc</sub>=√(2) v<sub>orbit</sub></i>.</p>",
+  "other": {
+   "A": "<p>The energies differ by a factor of two in <i>v<sup>2</sup></i>, so the speeds differ by <i>√(2)</i>, not <i>2</i>.</p>",
+   "B": "<p>This reverses the relationship. An escape trajectory needs more speed than a circular orbit at the same radius.</p>",
+   "C": "<p>Equal speeds would give the circular orbit negative total energy, so it would remain bound rather than reach infinity.</p>"
+  }
+ },
+ "MCQ-32": {
+  "answer": "B",
+  "page": 12,
+  "why": "<p>Equilibrium requires <i>F=-dU/dx=0</i>, hence zero slope. Stability requires that a small displacement raise <i>U</i>, which occurs at a local minimum. A positive second derivative is a common smoothness test.</p>",
+  "other": {
+   "A": "<p>A negative value also depends on the chosen zero. A particle can experience nonzero force anywhere the potential has nonzero slope.</p>",
+   "C": "<p>The largest slope corresponds to a large force magnitude, the opposite of equilibrium.</p>",
+   "D": "<p><i>U=0</i> depends on an arbitrary gauge choice and cannot identify equilibrium.</p>"
+  }
+ },
+ "MCQ-33": {
+  "answer": "D",
+  "page": 13,
+  "why": "<p>At infinity <i>U=0</i> and <i>K≥0</i>, so reaching infinity requires total energy <i>E≥0</i>. If <i>E&lt;0</i>, the particle cannot reach infinity without an external energy input and is bound within the model.</p>",
+  "other": {
+   "A": "<p>A potential well usually has nonzero slopes and forces away from its minimum. Only at stationary points does force vanish.</p>",
+   "B": "<p>Negative energy relative to infinity is meaningful and common in attractive systems; it does not invalidate the reference.</p>",
+   "C": "<p>Kinetic energy remains nonnegative. The total can be negative because the potential is negative enough.</p>"
+  }
+ },
+ "MCQ-34": {
+  "answer": "B",
+  "page": 13,
+  "why": "<p>The rule <i>F<sub>x</sub>=-dU/dx</i> converts the positive slope to a negative force. The force points downhill in the potential, toward negative <i>x</i> at that point.</p>",
+  "other": {
+   "A": "<p>Force is zero only where the slope is zero.</p>",
+   "C": "<p>A positive slope means <i>dU/dx&gt;0</i>, but force has the opposite sign.</p>",
+   "D": "<p>In a one-dimensional graph, the force lies along the <i>x</i>-axis, not perpendicular to it.</p>"
+  }
+ },
+ "MCQ-35": {
+  "answer": "C",
+  "page": 13,
+  "why": "<p>Each unordered pair has either <i>i&lt;j</i> or <i>j&lt;i</i>, but not both. Restricting to <i>i&lt;j</i> therefore includes every pair once and avoids doubling the interaction energy.</p>",
+  "other": {
+   "A": "<p>The gravitational pair terms remain negative with zero at infinite separation.</p>",
+   "B": "<p>The indices label particles, not physical adjacency. Every distinct pair contributes regardless of how the particles were ordered in a list.</p>",
+   "D": "<p>Attractive terms are precisely what the negative Newtonian pair contributions represent; none are omitted.</p>"
+  }
+ },
+ "MCQ-36": {
+  "answer": "B",
+  "page": 13,
+  "why": "<p>Pair potentials such as Lennard-Jones models are valuable approximations, but molecular orientation, polarization, electronic rearrangement, and collective many-body effects may prevent exact decomposition into independent distance-only pairs.</p>",
+  "other": {
+   "A": "<p>The inverse-square form is neither universal at molecular scale nor a statement about every intermolecular interaction. Effective exponents and functional forms vary.</p>",
+   "C": "<p>Very small separation usually produces strong repulsion, so a stable minimum occurs at a finite nonzero separation.</p>",
+   "D": "<p>Molecular configurations do possess potential-energy structure; bonding and vibrational behavior provide direct evidence.</p>"
+  }
+ },
+ "MCQ-37": {
+  "answer": "A",
+  "page": 14,
+  "why": "<p>For constant kinetic-friction magnitude, <i>W<sub>f</sub>=-f<sub>kL</sub></i>. Two paths of different length between the same endpoints yield different work, directly violating endpoint-only work and preventing a single position-only potential.</p>",
+  "other": {
+   "B": "<p>Conservative forces can also stop objects; a spring can bring a moving mass to a turning point.</p>",
+   "C": "<p>Some contact forces, such as an ideal fixed normal, do zero work. Contact origin alone is not the test.</p>",
+   "D": "<p>Units do not establish conservativeness; every force, conservative or not, is measured in newtons.</p>"
+  }
+ },
+ "MCQ-38": {
+  "answer": "A",
+  "page": 14,
+  "why": "<p>Friction converts organized macroscopic motion into microscopic motion and deformation of the block and table. Thus approximately <i>50 J</i> appears as increased internal energy, with any sound ultimately included if the system captures it.</p>",
+  "other": {
+   "B": "<p>For an insulated block-plus-table system, energy does not cross the boundary in the idealized stopping interval, so total energy does not fall.</p>",
+   "C": "<p>A horizontal slide gives no stated change in height and therefore no gravitational-energy increase.</p>",
+   "D": "<p>An ideal normal force has no associated <i>50 J</i> storage here; it is perpendicular to displacement.</p>"
+  }
+ },
+ "MCQ-39": {
+  "answer": "D",
+  "page": 14,
+  "why": "<p>If the system is the block only, the surface lies outside and friction transfers energy across the boundary by work. If the system includes block and surface, their contact interaction is internal and the decrease in macroscopic kinetic energy appears as internal energy. Observations are unchanged.</p>",
+  "other": {
+   "A": "<p>Moving an origin does not change the physical nature of friction or create a potential for it.</p>",
+   "B": "<p>Accounting labels depend on boundary choice, but total-energy conservation does not depend on preference.</p>",
+   "C": "<p>Kinetic friction has a defined direction opposite relative sliding; directional ambiguity is not why its classification changes.</p>"
+  }
+ },
+ "MCQ-40": {
+  "answer": "A",
+  "page": 14,
+  "why": "<p>Dotting the force with velocity gives</p><span data-pending=\"1-14A-15-18\"></span><p>It is nonpositive and represents the rate at which drag removes macroscopic kinetic energy from the object.</p>",
+  "other": {
+   "B": "<p><i>+bv<sup>2</sup></i> has the correct magnitude but would mean drag adds energy while opposing motion, contradicting the dot product.</p>",
+   "C": "<p><i>bv</i> has force units, not power units, and the sign would be wrong for drag.</p>",
+   "D": "<p><i>-bv</i> is the signed force component along the velocity direction, not the scalar power.</p>"
+  }
+ },
+ "MCQ-41": {
+  "answer": "D",
+  "page": 15,
+  "why": "<p>Starting from</p><span data-pending=\"1-14A-15-19\"></span><p>move <i>-Δ U</i> to the left:</p><span data-pending=\"1-14A-15-20\"></span><p>The sign of <i>W<sub>nc</sub></i> is the signed work on the chosen mechanical subsystem.</p>",
+  "other": {
+   "A": "<p>The minus sign is not added a second time. A negative friction work directly produces a negative change in <i>K+U</i>.</p>",
+   "B": "<p>Kinetic energy can change under either conservative or nonconservative work; the statement supplies no reason for it to remain zero.</p>",
+   "C": "<p>The conservative potential combines with kinetic energy using a plus sign. Using <i>K-U</i> double-reverses the potential contribution.</p>"
+  }
+ },
+ "MCQ-42": {
+  "answer": "B",
+  "page": 15,
+  "why": "<p>Net work is</p><span data-pending=\"1-14A-15-21\"></span><p>Starting from rest, <i>K<sub>f</sub>=W<sub>net</sub>=13.6 J</i>. The result lies between zero and the frictionless value, as expected.</p>",
+  "other": {
+   "A": "<p><i>19.6 J=mgh</i> is the gravity work for the drop but ignores friction.</p>",
+   "C": "<p><i>25.6 J</i> adds the magnitude of the negative friction work rather than its signed contribution.</p>",
+   "D": "<p><i>6.00 J</i> is the magnitude of friction work, not the final kinetic energy.</p>"
+  }
+ },
+ "MCQ-43": {
+  "answer": "C",
+  "page": 16,
+  "why": "<p>The total differential satisfies <i>dU=-</i><b><i>F</i></b><i>· d</i><b><i>r</i></b>, so component comparison gives <b><i>F</i></b><i>=-</i><b><i>∇</i></b> <i>U</i>. Units are <i>J m<sup>−1</sup>=N</i>.</p>",
+  "other": {
+   "A": "<p>Curl is defined for a vector field, not for the scalar <i>U</i> in this way. The appropriate scalar-to-vector operation is gradient.</p>",
+   "B": "<p>A scalar cannot equal a vector force merely by adding a minus sign, and <i>U</i> lacks force units.</p>",
+   "D": "<p>Multiplying potential energy by position has units <i>J m</i>, not force, and introduces arbitrary-origin dependence.</p>"
+  }
+ },
+ "MCQ-44": {
+  "answer": "B",
+  "page": 16,
+  "why": "<p>Source potentials add as signed scalars, avoiding component geometry at the summation stage. Differentiating the total afterward through <i>-</i><b><i>∇</i></b> yields the vector field, including cancellation and direction.</p>",
+  "other": {
+   "A": "<p>Linear superposition applies to both potentials and their corresponding fields. Scalar addition is often simpler, not uniquely valid.</p>",
+   "C": "<p>Gravitational and electric potentials have definite units, such as <i>J kg<sup>−1</sup></i> and volts.</p>",
+   "D": "<p>Potentials may be positive, negative, or zero depending on sources and gauge. Positivity is not the source of convenience.</p>"
+  }
+ },
+ "MCQ-45": {
+  "answer": "D",
+  "page": 16,
+  "why": "<p>Every interior point has the constant potential</p><span data-pending=\"1-14A-16-23\"></span><p>It matches the exterior result at the surface and has zero interior gradient, consistent with zero field.</p>",
+  "other": {
+   "A": "<p><i>-GM/r</i> applies outside the shell. Extending it inward would diverge at the center and incorrectly predict a nonzero field.</p>",
+   "B": "<p>Gravity's potential is negative with the conventional zero at infinity; the positive sign would imply the wrong work needed for separation.</p>",
+   "C": "<p>The field is zero inside an ideal shell, but the potential need not be. Zero slope does not require zero value.</p>"
+  }
+ },
+ "MCQ-46": {
+  "answer": "A",
+  "page": 16,
+  "why": "<p>Because displacement A to B is along <b><i>E</i></b>,</p><span data-pending=\"1-14A-17-20\"></span><p>Electric potential decreases in the field direction.</p>",
+  "other": {
+   "B": "<p><i>2500 V</i> divides field by distance instead of multiplying and also has the wrong sign.</p>",
+   "C": "<p><i>-2500 V</i> retains that magnitude error even though it recognizes that potential falls along the field.</p>",
+   "D": "<p><i>+100 V</i> has the correct magnitude <i>Ed</i> but the wrong sign.</p>"
+  }
+ },
+ "MCQ-47": {
+  "answer": "C",
+  "page": 17,
+  "why": "<p>Moving along <b><i>E</i></b> gives <i>Δφ&lt;0</i>. Since <i>q&lt;0</i>,</p><span data-pending=\"1-14A-17-21\"></span><p>The electric force on a negative charge points opposite the field, so motion along the field is against the force and electric potential energy rises.</p>",
+  "other": {
+   "A": "<p>Electric fields generally do work. It is the magnetic force on a point charge that is always perpendicular to velocity.</p>",
+   "B": "<p>Neither the final potential nor the charge is specified to make <i>U</i> zero.</p>",
+   "D": "<p>Every positive test charge moves downhill in <i>φ</i> under electric force, but a negative charge reverses the force and <i>U=qφ</i> relation.</p>"
+  }
+ },
+ "MCQ-48": {
+  "answer": "B",
+  "page": 17,
+  "why": "<p><b><i>∇</i></b><i>φ</i> is normal to constant-<i>φ</i> surfaces and points toward increasing potential. Since <b><i>E</i></b><i>=-</i><b><i>∇</i></b><i>φ</i>, the field is perpendicular and points toward decreasing potential.</p>",
+  "other": {
+   "A": "<p>There is no decreasing-potential direction tangent to one ideal equipotential surface. The potential is constant along it.</p>",
+   "C": "<p>The orientation is precisely what the gradient relation determines, except at points where the gradient vanishes and no unique field direction exists.</p>",
+   "D": "<p>A tangent displacement remains on the same potential and has zero directional derivative; it is not the field direction when the gradient is nonzero.</p>"
+  }
+ },
+ "MCQ-49": {
+  "answer": "A",
+  "page": 17,
+  "why": "<p>A cross product <b><i>v</i></b><i>×</i><b><i>B</i></b> is perpendicular to <b><i>v</i></b>. Hence</p><span data-pending=\"1-14A-18-16\"></span><p>The force can bend the trajectory while keeping speed and kinetic energy constant.</p>",
+  "other": {
+   "B": "<p>Magnetic field is a vector. In general electromagnetic descriptions it is associated with a vector potential, but that is not the zero-work reason.</p>",
+   "C": "<p>A charged particle has ordinary kinetic energy <i>(1)/(2)mv<sup>2</sup></i>; magnetic deflection leaves it unchanged.</p>",
+   "D": "<p>Magnetic force is nonzero whenever <i>q</i>, the perpendicular velocity component, and <i>B</i> are nonzero.</p>"
+  }
+ },
+ "MCQ-50": {
+  "answer": "C",
+  "page": 18,
+  "why": "<p>A time-varying magnetic field can induce an electric field with nonzero circulation. Such a field is not globally expressible as <i>-</i><b><i>∇</i></b><i>φ</i> using a single electrostatic scalar alone; a fuller electromagnetic potential description is required.</p>",
+  "other": {
+   "A": "<p>Newtonian gravitational potential obeys scalar superposition, so source contributions can be added.</p>",
+   "B": "<p>Electric potential is a property of the source configuration and point, independent of the sign of a later test charge. The charge sign enters <i>U=qφ</i>.</p>",
+   "D": "<p>Scalar potentials routinely describe three-dimensional conservative fields; the gradient supplies three vector components.</p>"
+  }
+ },
+ "FRQ-01": {
+  "page": 21,
+  "why": "<p><b>(a)</b> For a constant force, endpoint displacement is sufficient:</p><span data-pending=\"1-14A-21-11\"></span><p><b>(b)</b> Add signed work contributions:</p><span data-pending=\"1-14A-21-12\"></span><p>The work-energy theorem gives</p><span data-pending=\"1-14A-21-13\"></span><p>The crate's kinetic energy increases even though the second force individually removes energy.</p><p><b>(c)</b> The magnitudes are</p><span data-pending=\"1-14A-21-14\"></span><p>Thus</p><span data-pending=\"1-14A-21-15\"></span><p>The acute angle confirms positive work.</p><p><b>(d)</b> A constant force can be taken outside the line integral, so <i>W=</i><b><i>F</i></b><i>·(</i><b><i>r</i></b><i><sub>f-</sub></i><b><i>r</i></b><i><sub>i</sub>)</i>; path length and mass do not enter. Endpoint displacement alone is insufficient when force varies along the path or when a nonconservative force's work depends on route.</p>",
+  "review": "<div class=\"fl-table\" tabindex=\"0\"><table><tr><th><b>Part</b></th><th><b>Points</b></th><th><b>Criteria</b></th></tr><tr><th>(a)</th><td>3</td><td>Dot-product setup (1); component products with signs (1); <i>33.0 J</i> (1)</td></tr><tr><th>(b)</th><td>3</td><td>Adds signed work (1); <i>15.0 J</i> (1); identifies <i>Δ K</i> and sign (1)</td></tr><tr><th>(c)</th><td>3</td><td>Both magnitudes (1); cosine relation (1); <i>59.5°</i> and sign check (1)</td></tr><tr><th>(d)</th><td>3</td><td>Constant-force endpoint argument (1); mass explanation (1); valid insufficiency condition (1)</td></tr></table></div><p><b>Acceptable alternatives:</b> Direct use of <i>FΔ rcosθ</i> earns full credit if the angle is derived consistently. <b>Common errors:</b> Adding <i>-5</i> as <i>+5</i>; using total path length in place of displacement; treating the <i>-18 J</i> as a positive magnitude.</p>"
+ },
+ "FRQ-02": {
+  "page": 22,
+  "why": "<p><b>(a)</b> With <i>x=t</i> and <i>y=t<sup>2</sup></i>,</p><span data-pending=\"1-14A-22-14\"></span><p>and</p><span data-pending=\"1-14A-22-15\"></span><p><b>(b)</b> The integrand is</p><span data-pending=\"1-14A-22-16\"></span><p>Therefore</p><span data-pending=\"1-14A-23-07\"></span><p><b>(c)</b> The cross-partial test gives</p><span data-pending=\"1-14A-23-08\"></span><p>They agree on the simply connected plane, so the field is conservative. Since <b><i>F</i></b><i>=-</i><b><i>∇</i></b> <i>U</i>,</p><span data-pending=\"1-14A-23-09\"></span><p>integrates to <i>U=-x<sup>2</sup>y+f(y)</i>. Matching</p><span data-pending=\"1-14A-23-10\"></span><p>gives <i>f'(y)=-3y<sup>2</sup></i>, hence</p><span data-pending=\"1-14A-23-11\"></span><p><b>(d)</b> The endpoints are <i>(0,0)</i> and <i>(1,1)</i>. Thus <i>U<sub>A</sub>=C</i> and <i>U<sub>B</sub>=C-2</i>, so</p><span data-pending=\"1-14A-23-12\"></span><p>Path independence follows from the single-valued potential on the plane.</p>",
+  "review": "<div class=\"fl-table\" tabindex=\"0\"><table><tr><th><b>Part</b></th><th><b>Points</b></th><th><b>Criteria</b></th></tr><tr><th>(a)</th><td>3</td><td>Path derivative (1); substitutes coordinates (1); both force components (1)</td></tr><tr><th>(b)</th><td>3</td><td>Dot product (1); correct integral (1); <i>2.00 J</i> (1)</td></tr><tr><th>(c)</th><td>3</td><td>Cross-partial test (1); integrates one component (1); complete <i>U</i> (1)</td></tr><tr><th>(d)</th><td>3</td><td>Endpoint values (1); sign <i>UA-UB</i> (1); path-independence explanation (1)</td></tr></table></div><p><b>Acceptable alternatives:</b> Integrating <i>dU=-</i><b><i>F</i></b><i>· d</i><b><i>r</i></b> in the opposite component order is equivalent. <b>Common errors:</b> Omitting the <i>2t</i> in <i>dy/dt</i>; using <i>W=Δ U</i>; declaring conservation from one computed path without a derivative or potential test.</p>"
+ },
+ "FRQ-03": {
+  "page": 24,
+  "why": "<p><b>(a)</b> Net work is the area under the force-position graph:</p><span data-pending=\"1-14A-24-13\"></span><p><b>(b)</b> Initially,</p><span data-pending=\"1-14A-24-14\"></span><p>Thus <i>K<sub>f</sub>=K<sub>i+W</sub>=16.0 J</i>, and</p><span data-pending=\"1-14A-24-15\"></span><p><b>(c)</b> The average of this linear force over <i>0≤ x≤3</i> is</p><span data-pending=\"1-14A-24-16\"></span><p>Then <i>F<sub>avg</sub>Δ x=(5.00)(3.00)=15.0 J</i>, matching the integral.</p><p><b>(d)</b> The force reverses where <i>8.00-2.00x=0</i>, or <i>x=4.00 m</i>. It remains positive over the stated interval, so positive work and a speed increase are reasonable. Extrapolation beyond <i>x=4</i> would need the model to remain physically valid.</p>",
+  "review": "<div class=\"fl-table\" tabindex=\"0\"><table><tr><th><b>Part</b></th><th><b>Points</b></th><th><b>Criteria</b></th></tr><tr><th>(a)</th><td>3</td><td>Work integral (1); antiderivative (1); <i>15.0 J</i> (1)</td></tr><tr><th>(b)</th><td>3</td><td><i>Ki</i> and <i>Kf</i> (1); speed relation (1); <i>4.00 m s-1</i></td></tr><tr><th>(1)</th></tr><tr><th>(c)</th><td>3</td><td>Endpoint forces (1); <i>5.00 N</i> (1); work check (1)</td></tr><tr><th>(d)</th><td>3</td><td>Solves <i>x=4.00 m</i> (1); sign over interval (1); model/scale discussion (1)</td></tr></table></div><p><b>Acceptable alternatives:</b> A trapezoid-area calculation for part (a) is fully valid because the force graph is linear. <b>Common errors:</b> Integrating with respect to time; setting final kinetic energy equal to work while forgetting <i>K<sub>i</sub></i>; taking <i>v=K/m</i>.</p>"
+ },
+ "FRQ-04": {
+  "page": 25,
+  "why": "<p><b>(a)</b> A vector trapezoidal estimate is</p><span data-pending=\"1-14A-25-17\"></span><p>It projects the averaged force onto each measured displacement. A left-endpoint sum can also be used but is generally less accurate for smooth data.</p><p><b>(b)</b> Zero the unloaded force sensor in both axes, then apply traceable loads in several directions and magnitudes to determine scale and cross-axis response. Record a common timing pulse visible to both the video and force logger, or use hardware synchronization. Verify position scale with a ruler in the imaging plane and correct lens distortion if necessary.</p><p><b>(c)</b> Move the handle slowly around a closed path and compute <i>∮</i><b><i>F</i></b><i>· d</i><b><i>r</i></b>. Repeat in both directions and at several speeds. A conservative, position-only model predicts zero loop work within combined uncertainty and no systematic speed dependence.</p><p><b>(d)</b> Important sources include force offset drift, timing misalignment, finite sample spacing, video position noise, out-of-plane motion, and rate-dependent friction. Refine spatial and temporal sampling to test numerical convergence. Repeat and reverse paths to distinguish random scatter from signed bias or hysteresis.</p>",
+  "review": "<div class=\"fl-table\" tabindex=\"0\"><table><tr><th><b>Part</b></th><th><b>Points</b></th><th><b>Criteria</b></th></tr><tr><th>(a)</th><td>3</td><td>Sum over displacement increments (1); vector dot product (1); averaging or valid quadrature (1)</td></tr><tr><th>(b)</th><td>3</td><td>Zero/scale calibration (1); directional or position calibration (1); synchronization method (1)</td></tr><tr><th>(c)</th><td>3</td><td>Closed path (1); computes loop integral (1); uncertainty/reversal interpretation (1)</td></tr><tr><th>(d)</th><td>3</td><td>Two credible sources (1); refinement test (1); repetition or reversal diagnostic (1)</td></tr></table></div><p><b>Acceptable alternatives:</b> Numerical spline integration is acceptable if it preserves vector projection and is checked against sampling density. <b>Common errors:</b> Summing force magnitudes times segment lengths; calling one nonzero loop result decisive without uncertainty; calibrating force but not position or time.</p>"
+ },
+ "FRQ-05": {
+  "page": 26,
+  "why": "<p><b>(a)</b> During the hold, <i>Δ</i><b><i>r</i></b><i>=</i><b><i>0</i></b>. Therefore</p><span data-pending=\"1-14A-26-14\"></span><p><b>(b)</b> Constant speed implies the upward applied force equals the <i>180 N</i> weight. Thus</p><span data-pending=\"1-14A-26-15\"></span><span data-pending=\"1-14A-26-16\"></span><p>Gravity does <i>-144 J</i>, so net work and <i>Δ K</i> are zero.</p><p><b>(c)</b> Muscle maintains force through microscopic biochemical cycles even with no external load displacement. Chemical energy decreases, internal thermal energy and heat output increase, and physiological fatigue can occur. This does not change the mechanical definition of work on the suitcase.</p><p><b>(d)</b> For \"load only,\" the person and gravity are external; during lifting they transfer <i>+144 J</i> and <i>-144 J</i>, respectively, while the load's gravitational interaction can alternatively be represented by <i>U<sub>g</sub></i>. For \"person plus load,\" chemical energy conversion is internal, while energy can leave as heat to the surroundings. The boundary changes labels, not conservation.</p>",
+  "review": "<div class=\"fl-table\" tabindex=\"0\"><table><tr><th><b>Part</b></th><th><b>Points</b></th><th><b>Criteria</b></th></tr><tr><th>(a)</th><td>3</td><td>Zero displacement argument (1); zero work (1); zero mechanical power (1)</td></tr><tr><th>(b)</th><td>3</td><td>Applied force at constant speed (1); <i>144 J</i> (1); <i>72.0 W</i> (1)</td></tr><tr><th>(c)</th><td>3</td><td>Chemical-energy decrease (1); microscopic/thermal process (1); reconciles accounts (1)</td></tr><tr><th>(d)</th><td>3</td><td>Load-only boundary (1); expanded boundary (1); transfer versus conversion distinction (1)</td></tr></table></div><p><b>Acceptable alternatives:</b> Treating Earth plus load as the system and using <i>Δ U<sub>g</sub>=+144 J</i> is equivalent if gravity is not also counted as external work. <b>Common errors:</b> Claiming holding work equals force times time; assigning positive net work during a constant-speed lift; counting both <i>W<sub>g</sub></i> and <i>Δ U<sub>g</sub></i> in the same balance.</p>"
+ },
+ "FRQ-06": {
+  "page": 27,
+  "why": "<p><b>(a)</b> The displacement of a block following a fixed smooth track is tangent to the track. The normal force is perpendicular to that tangent, so</p><span data-pending=\"1-14A-27-15\"></span><p>It nevertheless supplies radial acceleration and helps bend the velocity.</p><p><b>(b)</b> Choose gravitational potential zero at the loop bottom. The top is at height <i>2R</i>. Conservation gives</p><span data-pending=\"1-14A-27-16\"></span><p>so</p><span data-pending=\"1-14A-27-17\"></span><p>This expression requires <i>h≥2R</i> merely to reach the top.</p><p><b>(c)</b> At the top, inward is downward:</p><span data-pending=\"1-14A-28-10\"></span><p>Contact requires <i>N≥0</i>. At the threshold <i>N=0</i>, so</p><span data-pending=\"1-14A-28-11\"></span><p><b>(d)</b> Combine the threshold with energy:</p><span data-pending=\"1-14A-28-12\"></span><span data-pending=\"1-14A-28-13\"></span><p>Energy supplied the speed for an assumed track-following path, while radial dynamics determined whether the track could supply the necessary force without pulling the block.</p>",
+  "review": "<div class=\"fl-table\" tabindex=\"0\"><table><tr><th><b>Part</b></th><th><b>Points</b></th><th><b>Criteria</b></th></tr><tr><th>(a)</th><td>3</td><td>Tangent displacement (1); normal force (1); zero dot product with directional role (1)</td></tr><tr><th>(b)</th><td>3</td><td>Correct height <i>2R</i> (1); energy equation (1); speed expression (1)</td></tr><tr><th>(c)</th><td>3</td><td>Radial equation (1); <i>N≥0</i> threshold (1); <i>vmin=√(gR)</i> (1)</td></tr><tr><th>(d)</th><td>3</td><td>Combines equations (1); <i>5R/2=3.00 m</i> (1); explains energy limitation (1)</td></tr></table></div><p><b>Acceptable alternatives:</b> A force diagram with outward-positive signs earns full credit if the resulting contact condition is equivalent. <b>Common errors:</b> Setting <i>v<sub>t</sub>=0</i> at minimum release; using top height <i>R</i>; assuming energy conservation proves contact without checking <i>N</i>.</p>"
+ },
+ "FRQ-07": {
+  "page": 29,
+  "why": "<p><b>(a)</b> For fixed string length, <i>d</i><b><i>r</i></b> is tangent to the circular arc and tension <b><i>T</i></b> is radial. Hence</p><span data-pending=\"1-14A-29-10\"></span><p>Tension can change the velocity direction while doing no work.</p><p><b>(b)</b> Relative to the bottom, height is <i>y=L(1-cosθ)</i>. Conservation from rest at <i>θ<sub>0</sub></i> gives</p><span data-pending=\"1-14A-29-11\"></span><p>Therefore</p><span data-pending=\"1-14A-29-12\"></span><p><b>(c)</b> Taking inward radial direction toward the pivot,</p><span data-pending=\"1-14A-29-13\"></span><p>Thus</p><span data-pending=\"1-14A-29-14\"></span><p>The latter form uses the speed from part (b).</p><p><b>(d)</b> If the pivot moves or the string is reeled, the bob's laboratory displacement can have a component along tension, so tension transfers energy and <i>K+U<sub>g</sub></i> need not remain constant. A motor or moving support is the external energy source. Real strings also stretch and air drag dissipates mechanical energy, limiting the ideal model.</p>",
+  "review": "<div class=\"fl-table\" tabindex=\"0\"><table><tr><th><b>Part</b></th><th><b>Points</b></th><th><b>Criteria</b></th></tr><tr><th>(a)</th><td>3</td><td>Identifies radial tension (1); tangent displacement (1); zero work plus role (1)</td></tr><tr><th>(b)</th><td>3</td><td>Height expression (1); conservation equation (1); speed formula (1)</td></tr><tr><th>(c)</th><td>3</td><td>Correct radial equation (1); solves for <i>T</i> (1); substituted expression (1)</td></tr><tr><th>(d)</th><td>3</td><td>Moving/reeling work mechanism (1); energy source or balance (1); real limitation (1)</td></tr></table></div><p><b>Acceptable alternatives:</b> Choosing a different gravitational zero is valid if height differences and signs remain consistent. <b>Common errors:</b> Setting tension equal to <i>mgcosθ</i> while omitting centripetal acceleration; using sine instead of cosine for height; saying tension is always incapable of work.</p>"
+ },
+ "FRQ-08": {
+  "page": 30,
+  "why": "<p><b>(a)</b> The wall velocity is <i>-V</i>. Galilean transformation to the wall frame gives</p><span data-pending=\"1-14A-30-13\"></span><p><b>(b)</b> Perfect elastic reflection from a stationary massive wall reverses the wall-frame velocity:</p><span data-pending=\"1-14A-30-14\"></span><p>Returning to the laboratory,</p><span data-pending=\"1-14A-30-15\"></span><p><b>(c)</b> The kinetic-energy change is</p><span data-pending=\"1-14A-30-16\"></span><span data-pending=\"1-14A-31-14\"></span><p>The ball rebounds with greater speed magnitude because the wall approached it.</p><p><b>(d)</b> During compression and rebound, the wall's normal force acts through the ball's laboratory displacement and has positive net work. A real wall loses a tiny kinetic-energy amount, or a drive maintaining constant wall speed supplies the energy. Treating the wall as \"very massive\" neglects its speed change, not energy accounting.</p>",
+  "review": "<div class=\"fl-table\" tabindex=\"0\"><table><tr><th><b>Part</b></th><th><b>Points</b></th><th><b>Criteria</b></th></tr><tr><th>(a)</th><td>3</td><td>States transformation (1); signs wall velocity (1); obtains <i>u+V</i> (1)</td></tr><tr><th>(b)</th><td>3</td><td>Reverses in wall frame (1); inverse transform (1); <i>-u-2V</i> (1)</td></tr><tr><th>(c)</th><td>3</td><td>Energy-difference setup (1); algebra (1); positive result and meaning (1)</td></tr><tr><th>(d)</th><td>3</td><td>Force-displacement work (1); source identified (1); approximation interpreted (1)</td></tr></table></div><p><b>Acceptable alternatives:</b> A momentum-and-energy collision limit with wall mass <i>M→∞</i> gives the same result. <b>Common</b> <b>errors:</b> Reversing velocity directly in the laboratory; using <i>u-V</i> for approach speed; claiming the normal force must do zero work.</p>"
+ },
+ "FRQ-09": {
+  "page": 31,
+  "why": "<p><b>(a)</b> On the horizontal leg <i>y=0</i>,</p><span data-pending=\"1-14A-31-15\"></span><p>On the vertical leg <i>x=2</i>,</p><span data-pending=\"1-14A-31-16\"></span><p>Thus <i>W<sub>1</sub>=6.00 J</i>.</p><p><b>(b)</b> Reversing the leg order does not change the separate component integrals:</p><span data-pending=\"1-14A-32-15\"></span><p>so <i>W<sub>2</sub>=6.00 J</i>.</p><p><b>(c)</b> From <b><i>F</i></b><i>=-</i><b><i>∇</i></b> <i>U</i>,</p><span data-pending=\"1-14A-32-16\"></span><p>Then <i>U<sub>A</sub>=C</i>, <i>U<sub>B</sub>=C-4-2=C-6</i>, and</p><span data-pending=\"1-14A-32-17\"></span><p><b>(d)</b> Travel from A to B along path 1 and return from B to A along path 2. The reverse work is <i>-W<sub>2</sub></i>, so loop work is <i>W<sub>1-W2</sub>=0</i>. If every such loop has zero work, any two endpoint paths have equal work; conversely, unequal path works create a nonzero loop.</p>",
+  "review": "<div class=\"fl-table\" tabindex=\"0\"><table><tr><th><b>Part</b></th><th><b>Points</b></th><th><b>Criteria</b></th></tr><tr><th>(a)</th><td>3</td><td>Horizontal integral (1); vertical integral (1); total <i>6.00 J</i> (1)</td></tr><tr><th>(b)</th><td>3</td><td>Correct first leg (1); second leg (1); matching total (1)</td></tr><tr><th>(c)</th><td>3</td><td>Finds <i>U</i> (1); endpoints (1); correct work sign (1)</td></tr><tr><th>(d)</th><td>3</td><td>Forms path plus reverse (1); zero result (1); equivalence explanation (1)</td></tr></table></div><p><b>Acceptable alternatives:</b> Direct use of the cross-partial test followed by endpoint potential difference is acceptable for checking either path, though each requested path integral should still be shown. <b>Common errors:</b> Forgetting to reverse the sign on the return path; using <i>W=Δ U</i>; double-counting the corner point.</p>"
+ },
+ "FRQ-10": {
+  "page": 32,
+  "why": "<p><b>(a)</b> On the circle,</p><span data-pending=\"1-14A-33-07\"></span><p>and</p><span data-pending=\"1-14A-33-08\"></span><p><b>(b)</b> Their dot product is</p><span data-pending=\"1-14A-33-09\"></span><p>Therefore</p><span data-pending=\"1-14A-33-10\"></span><p><b>(c)</b> The necessary cross-partial equality fails:</p><span data-pending=\"1-14A-33-11\"></span><p>Equivalently, the out-of-plane curl is <i>2α</i>, not zero. A single-valued position-only <i>U</i> cannot generate this field on the disk.</p><p><b>(d)</b> Position returns to its initial value, but the field does positive net work. If it is the only force doing work,</p><span data-pending=\"1-14A-33-12\"></span><p>A physical agency maintaining such a force field supplies the energy. Same position guarantees the same position-based potential, not the same kinetic energy under nonconservative work.</p>",
+  "review": "<div class=\"fl-table\" tabindex=\"0\"><table><tr><th><b>Part</b></th><th><b>Points</b></th><th><b>Criteria</b></th></tr><tr><th>(a)</th><td>3</td><td>Substitutes circle into force (1); differentiates path (1); vector signs (1)</td></tr><tr><th>(b)</th><td>3</td><td>Dot product (1); integrates <i>0</i> to <i>2π</i> (1); result (1)</td></tr><tr><th>(c)</th><td>3</td><td>Both cross partials (1); compares them (1); potential conclusion (1)</td></tr><tr><th>(d)</th><td>3</td><td>Work-energy link (1); kinetic change (1); energy-source/endpoint explanation (1)</td></tr></table></div><p><b>Acceptable alternatives:</b> Green's theorem gives the loop work directly as <i>2α</i> times the disk area. <b>Common errors:</b> Treating every closed-path work as zero; using a cross product in part (b); concluding that returning to one position resets velocity.</p>"
+ },
+ "FRQ-11": {
+  "page": 34,
+  "why": "<p><b>(a)</b> Equilibrium requires</p><span data-pending=\"1-14A-34-13\"></span><p>Thus</p><span data-pending=\"1-14A-34-14\"></span><p><b>(b)</b> Curvature is</p><span data-pending=\"1-14A-34-15\"></span><p>At <i>x=0</i>, it is <i>-2b&lt;0</i>, so the origin is an unstable local maximum. At either nonzero equilibrium it is</p><span data-pending=\"1-14A-34-16\"></span><p>so both are stable minima.</p><p><b>(c)</b> <i>U(0)=0</i>. At either minimum,</p><span data-pending=\"1-14A-35-15\"></span><p>The barrier above either minimum is</p><span data-pending=\"1-14A-35-16\"></span><p><b>(d)</b> A correct sketch is a symmetric double well rising to <i>+∞</i> for large magnitude of <i>x</i>. For <i>U<sub>min</sub>&lt;E&lt;0</i>, two disjoint allowed intervals surround the minima. At <i>E=0</i>, the origin is the barrier threshold or separatrix. For <i>E&gt;0</i>, the allowed interval connects across the origin, though outer turning points remain because the quartic term rises. No motion is classically possible for <i>E&lt;U<sub>min</sub></i>.</p>",
+  "review": "<div class=\"fl-table\" tabindex=\"0\"><table><tr><th><b>Part</b></th><th><b>Points</b></th><th><b>Criteria</b></th></tr><tr><th>(a)</th><td>3</td><td>Differentiates (1); factors (1); all three equilibria (1)</td></tr><tr><th>(b)</th><td>3</td><td>Second derivative (1); origin classification (1); minima classification (1)</td></tr><tr><th>(c)</th><td>3</td><td>Evaluates <i>Umin</i> (1); <i>U(0)</i> (1); barrier height (1)</td></tr><tr><th>(d)</th><td>3</td><td>Double-well shape (1); below/at barrier regions (1); above-barrier and forbidden-energy discussion (1)</td></tr></table></div><p><b>Acceptable alternatives:</b> A force-direction stability argument earns full credit if it correctly classifies all equilibria. <b>Common errors:</b> Classifying points by the sign of <i>U</i>; omitting one symmetric minimum; calling <i>E&lt;U<sub>min</sub></i> a bound orbit rather than a forbidden classical energy.</p>"
+ },
+ "FRQ-12": {
+  "page": 35,
+  "why": "<p>Assume, as stated by the sequence, that the <i>0.600 m</i> rough patch lies on the <i>30.0°</i> incline.</p><p><b>(a)</b> The vertical drop is</p><span data-pending=\"1-14A-36-08\"></span><p>Therefore gravitational potential decreases by</p><span data-pending=\"1-14A-36-09\"></span><p><b>(b)</b> On the patch,</p><span data-pending=\"1-14A-36-10\"></span><p>The internal-energy increase is</p><span data-pending=\"1-14A-36-11\"></span><p><b>(c)</b> At maximum compression, the block is again instantaneously at rest. Energy available to the spring is</p><span data-pending=\"1-14A-36-12\"></span><p>Hence</p><span data-pending=\"1-14A-36-13\"></span><p><b>(d)</b> For the block-only mechanical account,</p><span data-pending=\"1-14A-36-14\"></span><p>For block plus track, friction is internal:</p><span data-pending=\"1-14A-36-15\"></span><p>Both predict the same compression. The second explicitly shows the mechanical-energy destination.</p>",
+  "review": "<div class=\"fl-table\" tabindex=\"0\"><table><tr><th><b>Part</b></th><th><b>Points</b></th><th><b>Criteria</b></th></tr><tr><th>(a)</th><td>3</td><td>Converts slope distance to height (1); <i>mgh</i> setup (1); <i>14.7 J</i> (1)</td></tr><tr><th>(b)</th><td>3</td><td>Normal and friction (1); energy expression (1); <i>1.53 J</i> (1)</td></tr><tr><th>(c)</th><td>3</td><td>Energy balance (1); solves compression (1); <i>0.296 m</i> with check (1)</td></tr><tr><th>(d)</th><td>3</td><td>Block-only equation (1); expanded-system equation (1); boundary interpretation (1)</td></tr></table></div><p><b>Acceptable alternatives:</b> If a student explicitly assumes the rough patch is horizontal, a consistent recalculation can earn method credit, but the intended placement is on the incline. <b>Common errors:</b> Treating <i>2.00 m</i> as vertical height; using <i>mg</i> instead of <i>mgcos30°</i> in friction; adding dissipated energy to spring energy.</p>"
+ },
+ "FRQ-13": {
+  "page": 37,
+  "why": "<p><b>(a)</b> At the escape threshold, choose <i>U(∞)=0</i> and require <i>v(∞)=0</i>. Conservation gives</p><span data-pending=\"1-14A-37-14\"></span><p>so</p><span data-pending=\"1-14A-37-15\"></span><p>The launched mass cancels.</p><p><b>(b)</b> First,</p><span data-pending=\"1-14A-37-16\"></span><p>Therefore</p><span data-pending=\"1-14A-38-14\"></span><p><b>(c)</b> Circular dynamics gives</p><span data-pending=\"1-14A-38-15\"></span><p>Thus <i>v<sub>esc</sub>=√(2) v<sub>c</sub></i>.</p><p><b>(d)</b> With zero at infinity, <i>E&lt;0</i> corresponds to a bound Newtonian orbit, <i>E=0</i> to marginal escape, and <i>E&gt;0</i> to unbound motion with residual speed at infinity. The model neglects atmosphere and planetary rotation by instruction; it also assumes spherical symmetry, fixed planet mass, Newtonian gravity, and no other bodies. Any two valid limitations earn credit.</p>",
+  "review": "<div class=\"fl-table\" tabindex=\"0\"><table><tr><th><b>Part</b></th><th><b>Points</b></th><th><b>Criteria</b></th></tr><tr><th>(a)</th><td>3</td><td>Threshold conditions (1); energy equation (1); derived formula/mass cancellation (1)</td></tr><tr><th>(b)</th><td>3</td><td>Substitution (1); intermediate <i>GM/R</i> (1); <i>4.22 km s-1</i> (1)</td></tr><tr><th>(c)</th><td>3</td><td>Radial dynamics (1); <i>2.98 km s-1</i> (1); <i>√(2)</i> comparison (1)</td></tr><tr><th>(d)</th><td>3</td><td>Three energy regimes (2); two limitations (1)</td></tr></table></div><p><b>Acceptable alternatives:</b> Using surface <i>g=GM/R<sup>2</sup></i> and <i>v<sub>esc</sub>=√(2gR)</i> is equivalent. <b>Common errors:</b> Using constant <i>mgh</i> to infinity; omitting the square root; interpreting negative potential as negative kinetic energy.</p>"
+ },
+ "FRQ-14": {
+  "page": 38,
+  "why": "<p><b>(a)</b> Differentiate:</p><span data-pending=\"1-14A-38-16\"></span><p>At equilibrium,</p><span data-pending=\"1-14A-39-12\"></span><p>so <i>r<sup>6</sup>=2σ<sup>6</sup></i> and</p><span data-pending=\"1-14A-39-13\"></span><p><b>(b)</b> At <i>r<sub>0</sub></i>, <i>(σ/r<sub>0</sub>)<sup>6</sup>=1/2</i> and its square is <i>1/4</i>. Thus</p><span data-pending=\"1-14A-39-14\"></span><p>With <i>U(∞)=0</i>, the well depth is <i>ε</i>, the minimum energy needed to separate a resting ideal pair to infinity.</p><p><b>(c)</b> Since <i>F<sub>r</sub>=-dU/dr</i>, at <i>r&lt;r<sub>0</sub></i> the force points toward increasing <i>r</i>, giving short-range repulsion. At <i>r&gt;r<sub>0</sub></i>, it points toward decreasing <i>r</i>, giving attraction. The force restores small displacements toward <i>r<sub>0</sub></i>, and the curvature there is positive, so the equilibrium is stable.</p><p><b>(d)</b> A distance-only pair model can omit molecular orientation, polarization, changing electronic states, chemical reactions, and collective many-body interactions. It also idealizes nuclei classically and may fail at extreme pressure or temperature. Two well-explained limitations suffice.</p>",
+  "review": "<div class=\"fl-table\" tabindex=\"0\"><table><tr><th><b>Part</b></th><th><b>Points</b></th><th><b>Criteria</b></th></tr><tr><th>(a)</th><td>3</td><td>Differentiates (1); equilibrium algebra (1); <i>21/6σ</i> (1)</td></tr><tr><th>(b)</th><td>3</td><td>Substitutes ratios (1); obtains <i>-ε</i> (1); interprets well depth (1)</td></tr><tr><th>(c)</th><td>3</td><td>Repulsive side (1); attractive side (1); stable classification (1)</td></tr><tr><th>(d)</th><td>3</td><td>First physical limitation (1); second limitation (1); connects to model scope (1)</td></tr></table></div><p><b>Acceptable alternatives:</b> A qualitative slope analysis of a correctly drawn Lennard-Jones curve earns full credit for part (c). <b>Common errors:</b> Setting <i>r<sub>0</sub>=σ</i>; identifying <i>U=0</i> as equilibrium; reversing force direction by forgetting <i>F=-dU/dr</i>.</p>"
+ },
+ "FRQ-15": {
+  "page": 40,
+  "why": "<p><b>(a)</b> There are three distinct pairs, each separated by <i>a</i>. Hence</p><span data-pending=\"1-14A-40-10\"></span><p><b>(b)</b> Quasistatic assembly begins at <i>U=0</i> and ends at the value above with negligible kinetic-energy change. External work is</p><span data-pending=\"1-14A-40-11\"></span><p>The negative sign means an external agent must remove <i>3Gm<sup>2</sup>/a</i> of energy while gravity does equal positive work. If \"work required\" is used to mean energy that must be removed, its magnitude is <i>3Gm<sup>2</sup>/a</i>.</p><p><b>(c)</b> At side <i>2a</i>,</p><span data-pending=\"1-14A-40-12\"></span><p>Therefore</p><span data-pending=\"1-14A-40-13\"></span><p>and</p><span data-pending=\"1-14A-40-14\"></span><p>Expansion requires positive external work in the quasistatic limit.</p><p><b>(d)</b> For each mass, <i>mPhi<sub>others</sub></i> includes its interaction with two partners. Summing over all three masses counts pair <i>ij</i> once from <i>i</i>'s entry and again from <i>j</i>'s. Thus</p><span data-pending=\"1-14A-41-14\"></span><p>or, equivalently, <i>Σ<sub>i&lt;j</sub></i> counts each pair once.</p>",
+  "review": "<div class=\"fl-table\" tabindex=\"0\"><table><tr><th><b>Part</b></th><th><b>Points</b></th><th><b>Criteria</b></th></tr><tr><th>(a)</th><td>3</td><td>Identifies three pairs (1); one-pair energy (1); total with sign (1)</td></tr><tr><th>(b)</th><td>3</td><td>Initial/final energy (1); signed external work (1); energy-removal interpretation (1)</td></tr><tr><th>(c)</th><td>3</td><td>Final energy (1); <i>Δ U</i> (1); gravitational work/sign (1)</td></tr><tr><th>(d)</th><td>3</td><td>Explains two appearances per pair (1); factor <i>1/2</i> or <i>i&lt;j</i> (1); general principle (1)</td></tr></table></div><p><b>Acceptable alternatives:</b> Defining \"assembly energy released\" as <i>+3Gm<sup>2</sup>/a</i> is acceptable when the direction of transfer is stated. <b>Common errors:</b> Counting only two pairs; reporting positive external assembly work; using <i>1/(2a)<sup>2</sup></i> for potential energy.</p>"
+ },
+ "FRQ-16": {
+  "page": 41,
+  "why": "<p><b>(a)</b> Gravity's work depends on vertical drop:</p><span data-pending=\"1-14A-41-15\"></span><p>Friction does</p><span data-pending=\"1-14A-41-16\"></span><p>The fixed incline's normal force is perpendicular to displacement, so <i>W<sub>N</sub>=0</i>.</p><p><b>(b)</b> Net work is</p><span data-pending=\"1-14A-41-17\"></span><p>Starting from rest,</p><span data-pending=\"1-14A-42-12\"></span><span data-pending=\"1-14A-42-13\"></span><p>The result is below the frictionless value <i>√(2gh)=7.67 m s<sup>−1</sup></i>, a useful check.</p><p><b>(c)</b> For the sled-plus-incline system, the contact interaction is internal. With no energy leaving,</p><span data-pending=\"1-14A-42-14\"></span><p>The gravitational potential falls by <i>117.6 J</i>; <i>47.6 J</i> becomes sled kinetic energy and <i>70.0 J</i> becomes internal energy.</p><p><b>(d)</b> The reduced mechanical energy <i>K+U<sub>g</sub></i> changes by <i>-70.0 J</i>, so it is not conserved. The total energy of the enlarged isolated system is conserved because internal energy rises. If heat later leaves to the room, the system's energy decreases by that outgoing transfer while a still larger system including the room remains energy balanced.</p>",
+  "review": "<div class=\"fl-table\" tabindex=\"0\"><table><tr><th><b>Part</b></th><th><b>Points</b></th><th><b>Criteria</b></th></tr><tr><th>(a)</th><td>3</td><td>Gravity work (1); friction work (1); zero normal work (1)</td></tr><tr><th>(b)</th><td>3</td><td>Net work (1); work-energy setup (1); <i>4.88 m s-1</i> and check (1)</td></tr><tr><th>(c)</th><td>3</td><td><i>+70.0 J</i> internal gain (1); complete partition (1); system named (1)</td></tr><tr><th>(d)</th><td>3</td><td>Mechanical-loss statement (1); total-energy statement (1); heat/boundary consequence (1)</td></tr></table></div><p><b>Acceptable alternatives:</b> Treating the sled alone and writing <i>W<sub>f</sub>=-70.0 J</i> is valid if part (c) is then translated to the expanded system. <b>Common errors:</b> Using incline length instead of vertical drop for <i>W<sub>g</sub></i>; assigning <i>+70 J</i> friction work to the sled; calling the energy destroyed.</p>"
+ },
+ "FRQ-17": {
+  "page": 43,
+  "why": "<p><b>(a)</b> Newton's law is</p><span data-pending=\"1-14A-43-09\"></span><p>Separation gives</p><span data-pending=\"1-14A-43-10\"></span><p>so</p><span data-pending=\"1-14A-43-11\"></span><p><b>(b)</b> Drag power is</p><span data-pending=\"1-14A-43-12\"></span><p>It is negative for every nonzero speed.</p><p><b>(c)</b> The work through time <i>T</i> is</p><span data-pending=\"1-14A-43-13\"></span><span data-pending=\"1-14A-43-14\"></span><p>Meanwhile</p><span data-pending=\"1-14A-44-14\"></span><p>which is identical to <i>W<sub>d</sub></i>.</p><p><b>(d)</b> As <i>T→∞</i>, all initial macroscopic kinetic energy is transferred:</p><span data-pending=\"1-14A-44-15\"></span><p>for a mass-plus-fluid system with no energy escape. Linear drag is generally a low-speed approximation; at other Reynolds-number regimes drag may scale approximately as <i>v<sup>2</sup></i>, and fluid memory or boundaries may matter.</p>",
+  "review": "<div class=\"fl-table\" tabindex=\"0\"><table><tr><th><b>Part</b></th><th><b>Points</b></th><th><b>Criteria</b></th></tr><tr><th>(a)</th><td>3</td><td>Differential equation (1); exponential solution (1); <i>τ=m/b</i> (1)</td></tr><tr><th>(b)</th><td>3</td><td>Dot-product relation (1); <i>-bv2</i> (1); substituted time dependence/sign (1)</td></tr><tr><th>(c)</th><td>3</td><td>Work integral (1); evaluated expression (1); explicit <i>Δ K</i> check (1)</td></tr><tr><th>(d)</th><td>3</td><td>Infinite-time energy (1); internal destination/system (1); valid limitation (1)</td></tr></table></div><p><b>Acceptable alternatives:</b> Solving through momentum <i>p(t)</i> is equivalent for constant mass. <b>Common errors:</b> Using <i>e<sup>−2bt/m</sup></i> for velocity rather than power; losing the negative sign in work; claiming the energy disappears at infinite time.</p>"
+ },
+ "FRQ-18": {
+  "page": 44,
+  "why": "<p><b>(a)</b> The derivatives are</p><span data-pending=\"1-14A-44-16\"></span><p>Therefore</p><span data-pending=\"1-14A-45-08\"></span><p><b>(b)</b> At <i>(1.00,2.00) m</i>,</p><span data-pending=\"1-14A-45-09\"></span><span data-pending=\"1-14A-45-10\"></span><p>Thus <b><i>F</i></b><i>=(-2.00</i><b><i>i</i></b><i>̂-22.0</i><b><i>j</i></b><i>̂) N</i>.</p><p><b>(c)</b> At the point,</p><span data-pending=\"1-14A-45-11\"></span><p>A local equipotential tangent can be chosen proportional to <i>22</i><b><i>i</i></b><i>̂-2</i><b><i>j</i></b><i>̂</i>. Its dot product with <b><i>F</i></b> is</p><span data-pending=\"1-14A-45-12\"></span><p>Thus force is normal to the equipotential and points toward lower <i>U</i>.</p><p><b>(d)</b> At the origin the gradient vanishes. The curvature components are</p><span data-pending=\"1-14A-45-13\"></span><p>in the corresponding energy-per-length-squared units. The leading diagonal curvature is positive, and the Hessian determinant is</p><span data-pending=\"1-14A-45-14\"></span><p>The curvature is therefore positive in every direction, so the origin is a stable minimum. On a measured grid, estimate each partial derivative with centered differences, negate them, refine spacing, and compare convergence against noise.</p>",
+  "review": "<div class=\"fl-table\" tabindex=\"0\"><table><tr><th><b>Part</b></th><th><b>Points</b></th><th><b>Criteria</b></th></tr><tr><th>(a)</th><td>3</td><td>Both partial derivatives (1); minus-gradient rule (1); both force components (1)</td></tr><tr><th>(b)</th><td>3</td><td><i>Fx</i> (1); <i>Fy</i> (1); vector with units (1)</td></tr><tr><th>(c)</th><td>3</td><td>Gradient/equipotential tangent (1); zero dot product (1); directional interpretation (1)</td></tr><tr><th>(d)</th><td>3</td><td>Equilibrium (1); positive-definite/stable test (1); viable grid derivative method (1)</td></tr></table></div><p><b>Acceptable alternatives:</b> Positive eigenvalues of the Hessian or completing the square can replace the determinant test. <b>Common errors:</b> Omitting the minus sign; treating the equipotential itself as a force line; classifying stability from <i>U(0)=0</i>.</p>"
+ },
+ "FRQ-19": {
+  "page": 46,
+  "why": "<p><b>(a)</b> The shell potential is</p><span data-pending=\"1-14A-46-14\"></span><p>Outside,</p><span data-pending=\"1-14A-46-15\"></span><p>Inside, the potential is constant, so <b><i>g</i></b><i><sub>s</sub>=</i><b><i>0</i></b>.</p><p><b>(b)</b> Field measures slope, not absolute potential value. A constant <i>-GM/a</i> has zero gradient everywhere inside while retaining a nonzero value relative to the chosen zero at infinity. Moving between interior points requires no shell work; moving to infinity changes potential.</p><p><b>(c)</b> Scalar potentials superpose. At the center,</p><span data-pending=\"1-14A-46-16\"></span><p>The shell field is zero there, while the point mass contributes</p><span data-pending=\"1-14A-47-14\"></span><p>where <b><i>n</i></b><i>̂</i> points from the shell center toward the point mass.</p><p><b>(d)</b> If the shell remains an ideal fixed, uniform mass distribution, its own field remains zero everywhere inside; the point mass simply adds a nonzero external field. If the shell is made of mobile material and the external mass redistributes it, uniformity and spherical symmetry fail, so the shell's modified own field need not vanish. Superposition is valid for specified sources, but it does not guarantee sources remain unchanged.</p>",
+  "review": "<div class=\"fl-table\" tabindex=\"0\"><table><tr><th><b>Part</b></th><th><b>Points</b></th><th><b>Criteria</b></th></tr><tr><th>(a)</th><td>3</td><td>Both potential pieces (1); outside field (1); zero inside field (1)</td></tr><tr><th>(b)</th><td>3</td><td>Value-versus-gradient distinction (1); constant potential (1); work interpretation (1)</td></tr><tr><th>(c)</th><td>3</td><td>Adds scalar potentials (1); point-field magnitude (1); direction and shell contribution (1)</td></tr><tr><th>(d)</th><td>3</td><td>Fixed-uniform result (1); redistribution caveat (1); superposition interpretation (1)</td></tr></table></div><p><b>Acceptable alternatives:</b> Using <i>Ψ</i> rather than <i>Φ</i> is entirely equivalent. <b>Common errors:</b> Setting interior potential to zero because field is zero; vector-adding scalar potentials; assuming shell symmetry persists after unspecified material redistribution.</p>"
+ },
+ "FRQ-20": {
+  "page": 47,
+  "why": "<p><b>(a)</b> Motion is along the electric field, so</p><span data-pending=\"1-14A-47-15\"></span><p>For a proton,</p><span data-pending=\"1-14A-48-07\"></span><p><b>(b)</b> Starting from rest and neglecting other work,</p><span data-pending=\"1-14A-48-08\"></span><p>Thus</p><span data-pending=\"1-14A-48-09\"></span><p>This is much less than the speed of light, so the nonrelativistic formula is consistent.</p><p><b>(c)</b> With velocity perpendicular to <b><i>B</i></b>,</p><span data-pending=\"1-14A-48-10\"></span><p>Also,</p><span data-pending=\"1-14A-48-11\"></span><p>because the cross product is perpendicular to velocity. The field changes direction, not speed.</p><p><b>(d)</b> A time-varying magnetic field can induce a circulating electric field, and that electric component can do work. A power supply driving coils can provide the energy. Measure both trajectory curvature and speed: pure static magnetic deflection changes direction and radius without changing speed, whereas electric acceleration changes time of flight or kinetic energy. Field probes and synchronized voltage measurements can further separate the effects.</p>",
+  "review": "<div class=\"fl-table\" tabindex=\"0\"><table><tr><th><b>Part</b></th><th><b>Points</b></th><th><b>Criteria</b></th></tr><tr><th>(a)</th><td>3</td><td>Signed voltage (1); <i>qΔφ</i> setup (1); <i>-4.806×10-17 J</i> (1)</td></tr><tr><th>(b)</th><td>3</td><td>Energy conversion (1); speed calculation (1); <i>2.40×105 m s-1</i> and check (1)</td></tr><tr><th>(c)</th><td>3</td><td>Radial equation (1); radius formula (1); zero-power proof (1)</td></tr><tr><th>(d)</th><td>3</td><td>Induced electric field/source (1); discriminating measurement (1); correct interpretation (1)</td></tr></table></div><p><b>Acceptable alternatives:</b> Measuring kinetic energy calorimetrically or by a downstream retarding potential is a valid alternative to time-of-flight. <b>Common errors:</b> Taking <i>Δφ=+Ed</i> along the field; forgetting proton charge in <i>Δ U</i>; claiming a magnetic field is unable to alter momentum because it does no work.</p>"
+ }
+});

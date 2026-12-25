@@ -1,0 +1,352 @@
+Feynman.add('1-38', 'answers', {
+ "MCQ-01": {
+  "answer": "D",
+  "page": 3,
+  "why": "<p>Probability density is the absolute square of amplitude, so <i>|2ψ|<sup>2</sup>=4|ψ|<sup>2</sup></i>. The decisive diagnostic is this: square the magnitude, not the complex amplitude's phase.</p>"
+ },
+ "MCQ-02": {
+  "answer": "D",
+  "page": 3,
+  "why": "<p>A pure phase <i>e<sup>i</sup></i> <b><i><sup>k</sup></i></b> <i><sup>·</sup></i> <b><i><sup>r</sup></i></b> has constant magnitude while <b><i>p</i></b> <i>=</i>ℏ <b><i>k</i></b> is sharp. The decisive diagnostic is this: distinguish phase variation from magnitude variation.</p>"
+ },
+ "MCQ-03": {
+  "answer": "B",
+  "page": 4,
+  "why": "<p>Wave vector is measured in radians per length, and multiplication by reduced Planck's constant gives momentum. The decisive diagnostic is this: keep frequency--energy and wave-vector--momentum pairs separate.</p>"
+ },
+ "MCQ-04": {
+  "answer": "D",
+  "page": 5,
+  "why": "<p>A single sinusoid extends indefinitely; destructive interference outside a finite region requires superposing neighboring <i>k</i> values. The decisive diagnostic is this: localization is a property of wave superposition.</p>"
+ },
+ "MCQ-05": {
+  "answer": "C",
+  "page": 5,
+  "why": "<p>The amplitudes add first to zero, and only then is the magnitude squared. The decisive diagnostic is this: probabilities cannot be added when coherent alternatives remain indistinguishable.</p>"
+ },
+ "MCQ-06": {
+  "answer": "B",
+  "page": 6,
+  "why": "<p>The characteristic angular width scales like <i>λ/B</i>. The decisive diagnostic is this: narrow position preparation broadens transverse wave number.</p>"
+ },
+ "MCQ-07": {
+  "answer": "D",
+  "page": 6,
+  "why": "<p>The product has a lower bound; equality holds only for special minimum-uncertainty states. The decisive diagnostic is this: do not turn a lower bound into universal equality.</p>"
+ },
+ "MCQ-08": {
+  "answer": "A",
+  "page": 7,
+  "why": "<p>Fourier width scales inversely with spatial length. The decisive diagnostic is this: use inverse scaling between extent and spectral width.</p>"
+ },
+ "MCQ-09": {
+  "answer": "A",
+  "page": 8,
+  "why": "<p>Slit diffraction demonstrates a preparation tradeoff even before one invents an uncontrolled classical kick model. The decisive diagnostic is this: separate operational coupling from intrinsic quantum spread.</p>"
+ },
+ "MCQ-10": {
+  "answer": "D",
+  "page": 8,
+  "why": "<p>The product bound requires greater momentum spread as position spread shrinks. The decisive diagnostic is this: apply the inequality qualitatively before calculating.</p>"
+ },
+ "MCQ-11": {
+  "answer": "B",
+  "page": 9,
+  "why": "<p>The path geometry uses the glancing angle to the reflecting plane; some instruments report the scattering angle <i>2θ</i>. The decisive diagnostic is this: state the diffraction angle convention.</p>"
+ },
+ "MCQ-12": {
+  "answer": "C",
+  "page": 9,
+  "why": "<p>No real angle has sine greater than one. The decisive diagnostic is this: test geometric feasibility before inverse trigonometry.</p>"
+ },
+ "MCQ-13": {
+  "answer": "D",
+  "page": 10,
+  "why": "<p>Translational periodicity selects allowed reciprocal-lattice conditions. The decisive diagnostic is this: separate lattice geometry from unit-cell structure factors.</p>"
+ },
+ "MCQ-14": {
+  "answer": "B",
+  "page": 11,
+  "why": "<p>The unit-cell structure factor can reinforce or cancel scattering at an allowed lattice vector. The decisive diagnostic is this: intensity contains basis information.</p>"
+ },
+ "MCQ-15": {
+  "answer": "D",
+  "page": 11,
+  "why": "<p>Systematic absences arise from destructive interference among basis atoms. The decisive diagnostic is this: absence may encode structure rather than instrument failure.</p>"
+ },
+ "MCQ-16": {
+  "answer": "B",
+  "page": 12,
+  "why": "<p>X rays, electrons, and neutrons all display diffraction when coherent wavelengths match lattice scales. The decisive diagnostic is this: matter-wave diffraction does not require electric charge.</p>"
+ },
+ "MCQ-17": {
+  "answer": "D",
+  "page": 12,
+  "why": "<p>For <i>λ&gt;2d</i>, even first order would require sine greater than one. The decisive diagnostic is this: use the maximum possible path difference.</p>"
+ },
+ "MCQ-18": {
+  "answer": "A",
+  "page": 13,
+  "why": "<p>The lattice specifies repetition; the basis or unit-cell content specifies what repeats. The decisive diagnostic is this: do not conflate lattice and basis.</p>"
+ },
+ "MCQ-19": {
+  "answer": "C",
+  "page": 13,
+  "why": "<p>Momentum scale ℏ<i>/a</i> produces kinetic energy ℏ<i><sup>2</sup>/(2ma<sup>2</sup>)</i>. The decisive diagnostic is this: square the localization momentum scale.</p>"
+ },
+ "MCQ-20": {
+  "answer": "C",
+  "page": 14,
+  "why": "<p>Opposite charges have negative potential energy whose magnitude grows as separation decreases. The decisive diagnostic is this: retain the sign and radial power of Coulomb attraction.</p>"
+ },
+ "MCQ-21": {
+  "answer": "A",
+  "page": 15,
+  "why": "<p>The positive <i>1/a<sup>2</sup></i> term dominates the negative <i>1/a</i> term at very small <i>a</i>. The decisive diagnostic is this: compare asymptotic powers rather than forces alone.</p>"
+ },
+ "MCQ-22": {
+  "answer": "C",
+  "page": 15,
+  "why": "<p>Negative total energy is below the continuum threshold; kinetic energy itself remains nonnegative. The decisive diagnostic is this: interpret the reference level before interpreting a sign.</p>"
+ },
+ "MCQ-23": {
+  "answer": "A",
+  "page": 16,
+  "why": "<p>Fermionic state filling supplies a major resistance to compressing many electrons into the same quantum states. The decisive diagnostic is this: hydrogen uncertainty scaling is not the whole story of solids.</p>"
+ },
+ "MCQ-24": {
+  "answer": "C",
+  "page": 16,
+  "why": "<p>Atomic dimensions are on the scale of tenths of a nanometre. The decisive diagnostic is this: check powers of ten against known atomic scales.</p>"
+ },
+ "MCQ-25": {
+  "answer": "B",
+  "page": 17,
+  "why": "<p>It captures competing scaling correctly but is not a full variational calculation with a specified normalized trial state. The decisive diagnostic is this: distinguish insight into scale from an exact derivation.</p>"
+ },
+ "MCQ-26": {
+  "answer": "A",
+  "page": 18,
+  "why": "<p>Spatial confinement and boundary conditions select normal modes and hence energy eigenvalues. The decisive diagnostic is this: discrete energy does not imply a classical orbit.</p>"
+ },
+ "MCQ-27": {
+  "answer": "C",
+  "page": 18,
+  "why": "<p>Energy conservation requires a positive photon energy equal to the level difference. The decisive diagnostic is this: subtract final energy from initial energy.</p>"
+ },
+ "MCQ-28": {
+  "answer": "A",
+  "page": 19,
+  "why": "<p>Conservation compares the initial and final total states; adding one constant to all atomic levels changes no transition. The decisive diagnostic is this: physical transition frequencies are invariant under energy-zero shifts.</p>"
+ },
+ "MCQ-29": {
+  "answer": "D",
+  "page": 20,
+  "why": "<p>Energy differences telescope when transitions share intermediate levels. The decisive diagnostic is this: distinguish frequency consistency from transition strength.</p>"
+ },
+ "MCQ-30": {
+  "answer": "B",
+  "page": 20,
+  "why": "<p>Line existence and intensity require a nonzero coupling amplitude in addition to a possible energy difference. The decisive diagnostic is this: energy matching is necessary but not always sufficient.</p>"
+ },
+ "MCQ-31": {
+  "answer": "B",
+  "page": 21,
+  "why": "<p>A free particle is not spatially confined in the same way and can carry continuously variable kinetic energy. The decisive diagnostic is this: separate bound discrete spectrum from continuum.</p>"
+ },
+ "MCQ-32": {
+  "answer": "C",
+  "page": 21,
+  "why": "<p>The photon gains positive energy while the atomic system loses the same amount. The decisive diagnostic is this: apply energy conservation to the whole transition.</p>"
+ },
+ "MCQ-33": {
+  "answer": "C",
+  "page": 22,
+  "why": "<p>Quantum energy follows frequency through <i>E=</i>ℏ<i>ω</i>, so selected amplitude modes imply selected energies. The decisive diagnostic is this: use analogy without claiming identity of classical and quantum waves.</p>"
+ },
+ "MCQ-34": {
+  "answer": "A",
+  "page": 23,
+  "why": "<p>Indirectly inferred theoretical constructs are standard when they support coherent quantitative predictions. The decisive diagnostic is this: observability of consequences matters more than direct meter labels.</p>"
+ },
+ "MCQ-35": {
+  "answer": "B",
+  "page": 23,
+  "why": "<p>Quantum mechanics predicts probability distributions and correlations even when one outcome is not certain. The decisive diagnostic is this: statistical prediction is not absence of prediction.</p>"
+ },
+ "MCQ-36": {
+  "answer": "A",
+  "page": 24,
+  "why": "<p>Concepts should remain tied to defined physical preparations, observables, and scales. The decisive diagnostic is this: avoid exporting technical principles as free metaphors.</p>"
+ },
+ "MCQ-37": {
+  "answer": "B",
+  "page": 24,
+  "why": "<p>Coarse resolution and decoherence suppress accessible interference while narrow packets can follow classical equations approximately. The decisive diagnostic is this: the classical limit is approximate and scale dependent.</p><p>This identifies a uniquely best response under the assumptions in the stem and also supplies a reusable check for related calculations.</p>"
+ },
+ "MCQ-38": {
+  "answer": "A",
+  "page": 25,
+  "why": "<p>An eigenstate is defined by a definite energy eigenvalue, although other observables may remain distributed. The decisive diagnostic is this: uncertainty is pair-specific, not universal vagueness.</p>"
+ },
+ "MCQ-39": {
+  "answer": "A",
+  "page": 26,
+  "why": "<p>Integrating <i>|ψ|<sup>2</sup></i> over all positions must give one for a normalized state. The decisive diagnostic is this: keep probability normalization separate from energy normalization.</p>"
+ },
+ "MCQ-40": {
+  "answer": "C",
+  "page": 26,
+  "why": "<p>A common unit-magnitude factor cancels from all squared magnitudes and relative phase comparisons. The decisive diagnostic is this: relative phase matters; global phase does not.</p>"
+ },
+ "MCQ-41": {
+  "answer": "C",
+  "page": 27,
+  "why": "<p>Cross terms depend on phase when amplitudes are summed. The decisive diagnostic is this: interference resides in amplitude addition.</p>"
+ },
+ "MCQ-42": {
+  "answer": "A",
+  "page": 27,
+  "why": "<p>Single outcomes are localized, but their distribution follows coherent amplitudes. The decisive diagnostic is this: do not force one classical picture onto both propagation and detection.</p>"
+ },
+ "MCQ-43": {
+  "answer": "B",
+  "page": 28,
+  "why": "<p>The same bandwidth principle applies to time and angular frequency as to position and wave number. The decisive diagnostic is this: space--momentum and time--frequency share Fourier structure.</p>"
+ },
+ "MCQ-44": {
+  "answer": "A",
+  "page": 29,
+  "why": "<p>A finite duration broadens frequency and hence energy through <i>E=</i>ℏ<i>ω</i>, but conceptual details differ from canonical <i>x,p</i>. The decisive diagnostic is this: avoid overgeneralizing uncertainty formulas.</p>"
+ },
+ "MCQ-45": {
+  "answer": "D",
+  "page": 29,
+  "why": "<p>The de Broglie relation <i>p=h/λ</i> is inverse. The decisive diagnostic is this: check de Broglie scaling before adding kinetic-energy relations.</p>"
+ },
+ "MCQ-46": {
+  "answer": "D",
+  "page": 30,
+  "why": "<p>Coherent interference at Bragg angles requires phase and wavelength. The decisive diagnostic is this: particle counting does not preclude wave amplitudes.</p>"
+ },
+ "MCQ-47": {
+  "answer": "C",
+  "page": 31,
+  "why": "<p>The terms scale as <i>1/a<sup>2</sup></i> and <i>1/a</i>, respectively. The decisive diagnostic is this: compare powers under rescaling.</p>"
+ },
+ "MCQ-48": {
+  "answer": "B",
+  "page": 31,
+  "why": "<p>The outer gap equals the sum of adjacent downward gaps. The decisive diagnostic is this: use consistent level ordering in Ritz arithmetic.</p>"
+ },
+ "MCQ-49": {
+  "answer": "B",
+  "page": 32,
+  "why": "<p>Quantum formalism unifies effects that neither classical picture can represent completely. The decisive diagnostic is this: models are judged by domain and predictive consistency.</p>"
+ },
+ "MCQ-50": {
+  "answer": "D",
+  "page": 32,
+  "why": "<p>Statistical regularity is the observable content of a quantum probability prediction. The decisive diagnostic is this: probabilistic laws are falsifiable through ensembles.</p>"
+ },
+ "FRQ-01": {
+  "page": 33,
+  "why": "<p><b>(a)</b> Add amplitudes first: <i>A=a(1+e<sup>iφ</sup>)</i>. Thus <i>|A|<sup>2</sup>=|a|<sup>2</sup>(2+2cosφ)=4|a|<sup>2</sup>cos<sup>2</sup>(φ/2)</i>.</p><p><b>(b)</b> At zero phase the probability weight is <i>4|a|<sup>2</sup></i>; at phase <i>π</i> it is zero. These are ideal constructive and destructive limits.</p><p><b>(c)</b> If route information is physically recorded, the alternatives no longer interfere ideally. The probability becomes the sum of route probabilities, <i>2|a|<sup>2</sup></i>, when coherence is completely lost.</p><p><b>(d)</b> Vary a path length to scan phase and monitor visibility. Unequal amplitudes, partial coherence, background counts, and detector response prevent perfect maxima or zeros.</p>",
+  "review": "<ul><li><b>(a), 3 points:</b> one point for identifying the appropriate physical principle or balance; one for a correct symbolic setup; one for the justified conclusion corresponding to \"Derive the probability apart from an overall normalization.\"</li><li><b>(b), 3 points:</b> one point for the correct relation or substitution; one for transparent intermediate reasoning; one for the result and interpretation corresponding to \"Evaluate it for <i>φ=0</i> and <i>φ=π</i>.\"</li><li><b>(c), 3 points:</b> one point for the relevant comparison, calculation, or limit; one for consistent execution; one for the physical meaning corresponding to \"Explain what changes if the routes become distinguishable.\"</li><li><b>(d), 3 points:</b> one point for a valid limitation, design feature, or synthesis claim; one for explaining why it matters; one for a concrete check corresponding to \"Identify one experimental control and one limitation of the two-route model.\"</li></ul><h4>Acceptable alternatives</h4><p>An algebraically equivalent derivation, a graph-based argument that preserves the same assumptions, or a correctly normalized probability treatment is acceptable. Opposite axis signs receive full credit when declared and used consistently. A numerical simulation or carefully described experiment may replace an analytic step when it clearly demonstrates the requested relation and includes a convergence, calibration, or limiting check.</p><h4>Common errors</h4><p>Common errors include substituting before defining symbols, mixing a component distribution with a magnitude distribution, reversing an energy or volume ratio, dropping a geometric or state-count factor, reporting a dimensional exponent, and treating an ensemble mean as the value of every member. Another frequent error is naming an ideal-model limitation without explaining its effect. A correction should point to the first invalid step, not merely replace the final number.</p>"
+ },
+ "FRQ-02": {
+  "page": 34,
+  "why": "<p><b>(a)</b> Use <i>Δ p≥</i>ℏ<i>/(2Δ x)</i>, giving <i>1.05×10<sup>−25</sup> kg m s<sup>−1</sup></i>.</p><p><b>(b)</b> With <i>m<sub>e</sub>=9.11×10<sup>−31</sup> kg</i>, <i>Δ v≥1.16×10<sup>5</sup> m s<sup>−1</sup></i>, safely nonrelativistic as a scale.</p><p><b>(c)</b> Halving <i>Δ x</i> doubles the lower bounds on both momentum and nonrelativistic speed spread.</p><p><b>(d)</b> Only special Gaussian minimum-uncertainty packets saturate the inequality. A time-of-flight distribution or far-field diffraction pattern can infer momentum statistically.</p>",
+  "review": "<ul><li><b>(a), 3 points:</b> one point for identifying the appropriate physical principle or balance; one for a correct symbolic setup; one for the justified conclusion corresponding to \"Find the minimum standard deviation of momentum.\"</li><li><b>(b), 3 points:</b> one point for the correct relation or substitution; one for transparent intermediate reasoning; one for the result and interpretation corresponding to \"Convert that bound into a speed spread using the electron mass.\"</li><li><b>(c), 3 points:</b> one point for the relevant comparison, calculation, or limit; one for consistent execution; one for the physical meaning corresponding to \"Predict both results if the width is halved.\"</li><li><b>(d), 3 points:</b> one point for a valid limitation, design feature, or synthesis claim; one for explaining why it matters; one for a concrete check corresponding to \"Explain why equality need not hold and propose a momentum-measurement method.\"</li></ul><h4>Acceptable alternatives</h4><p>An algebraically equivalent derivation, a graph-based argument that preserves the same assumptions, or a correctly normalized probability treatment is acceptable. Opposite axis signs receive full credit when declared and used consistently. A numerical simulation or carefully described experiment may replace an analytic step when it clearly demonstrates the requested relation and includes a convergence, calibration, or limiting check.</p><h4>Common errors</h4><p>Common errors include substituting before defining symbols, mixing a component distribution with a magnitude distribution, reversing an energy or volume ratio, dropping a geometric or state-count factor, reporting a dimensional exponent, and treating an ensemble mean as the value of every member. Another frequent error is naming an ideal-model limitation without explaining its effect. A correction should point to the first invalid step, not merely replace the final number.</p>"
+ },
+ "FRQ-03": {
+  "page": 35,
+  "why": "<p><b>(a)</b> For a single slit, <i>θ ≈ λ/B=4.0×10<sup>−3</sup> rad</i>.</p><p><b>(b)</b> The distance from center to one first minimum is <i>Lθ=8.0 mm</i>, so the full central width is about <i>16 mm</i>.</p><p><b>(c)</b> For small angles, <i>Δ p<sub>y</sub>~ pθ=(h/λ)(λ/B)=h/B</i>, giving a product with width <i>B</i> of order <i>h</i>.</p><p><b>(d)</b> Aperture width is not the same as position standard deviation, and first-minimum angle is not momentum standard deviation. The aperture shape also is not Gaussian.</p>",
+  "review": "<ul><li><b>(a), 3 points:</b> one point for identifying the appropriate physical principle or balance; one for a correct symbolic setup; one for the justified conclusion corresponding to \"Estimate the first-minimum angle.\"</li><li><b>(b), 3 points:</b> one point for the correct relation or substitution; one for transparent intermediate reasoning; one for the result and interpretation corresponding to \"Estimate the central diffraction width on the screen.\"</li><li><b>(c), 3 points:</b> one point for the relevant comparison, calculation, or limit; one for consistent execution; one for the physical meaning corresponding to \"Relate the angular spread to transverse momentum uncertainty.\"</li><li><b>(d), 3 points:</b> one point for a valid limitation, design feature, or synthesis claim; one for explaining why it matters; one for a concrete check corresponding to \"Discuss two reasons the uncertainty product is only an order estimate here.\"</li></ul><h4>Acceptable alternatives</h4><p>An algebraically equivalent derivation, a graph-based argument that preserves the same assumptions, or a correctly normalized probability treatment is acceptable. Opposite axis signs receive full credit when declared and used consistently. A numerical simulation or carefully described experiment may replace an analytic step when it clearly demonstrates the requested relation and includes a convergence, calibration, or limiting check.</p><h4>Common errors</h4><p>Common errors include substituting before defining symbols, mixing a component distribution with a magnitude distribution, reversing an energy or volume ratio, dropping a geometric or state-count factor, reporting a dimensional exponent, and treating an ensemble mean as the value of every member. Another frequent error is naming an ideal-model limitation without explaining its effect. A correction should point to the first invalid step, not merely replace the final number.</p>"
+ },
+ "FRQ-04": {
+  "page": 36,
+  "why": "<p><b>(a)</b> The estimate is <i>Δ k=2π/(5.0×10<sup>−6</sup>)=1.26×10<sup>6</sup> m<sup>−1</sup></i>.</p><p><b>(b)</b> Since <i>k=2π/λ</i>, <i>Δ k/k ≈ Δλ/λ=λ/L=2.0×10<sup>−5</sup></i>. For a grating with <i>L=Nmλ</i>, this is the same scaling as <i>Δλ/λ ≈ 1/(Nm)</i>; here the effective product is <i>Nm=L/λ=5.0×10<sup>4</sup></i>.</p><p><b>(c)</b> Using <i>Δ p=</i>ℏ<i>Δ k</i> gives <i>1.33×10<sup>−28</sup> kg m s<sup>−1</sup></i>.</p><p><b>(d)</b> Rectangular, Gaussian, and other envelopes define widths differently, changing order-one constants. Fourier reciprocity always retains inverse dependence on packet length.</p>",
+  "review": "<ul><li><b>(a), 3 points:</b> one point for identifying the appropriate physical principle or balance; one for a correct symbolic setup; one for the justified conclusion corresponding to \"Estimate <i>Δ k</i> using <i>2π/L</i>.\"</li><li><b>(b), 3 points:</b> one point for the correct relation or substitution; one for transparent intermediate reasoning; one for the result and interpretation corresponding to \"Estimate relative wavelength resolution, and relate it to <i>1/(Nm)</i> for a grating whose sampled path span is <i>L=Nmλ</i>.\"</li><li><b>(c), 3 points:</b> one point for the relevant comparison, calculation, or limit; one for consistent execution; one for the physical meaning corresponding to \"Translate the spread into momentum uncertainty.\"</li><li><b>(d), 3 points:</b> one point for a valid limitation, design feature, or synthesis claim; one for explaining why it matters; one for a concrete check corresponding to \"Explain how changing the envelope affects numerical constants but not scaling.\"</li></ul><h4>Acceptable alternatives</h4><p>An algebraically equivalent derivation, a graph-based argument that preserves the same assumptions, or a correctly normalized probability treatment is acceptable. Opposite axis signs receive full credit when declared and used consistently. A numerical simulation or carefully described experiment may replace an analytic step when it clearly demonstrates the requested relation and includes a convergence, calibration, or limiting check.</p><h4>Common errors</h4><p>Common errors include substituting before defining symbols, mixing a component distribution with a magnitude distribution, reversing an energy or volume ratio, dropping a geometric or state-count factor, reporting a dimensional exponent, and treating an ensemble mean as the value of every member. Another frequent error is naming an ideal-model limitation without explaining its effect. A correction should point to the first invalid step, not merely replace the final number.</p>"
+ },
+ "FRQ-05": {
+  "page": 37,
+  "why": "<p><b>(a)</b> Bragg's law gives <i>λ=2dsinθ=0.152 nm</i>.</p><p><b>(b)</b> Using <i>E=hc/λ</i>, <i>E=1240/0.152=8.16×10<sup>3</sup> eV</i>.</p><p><b>(c)</b> Second order needs <i>sinθ<sub>2</sub>=2λ/(2d)=0.845</i>, so <i>θ<sub>2</sub>=57.7<sup>°</sup></i>; it is allowed.</p><p><b>(d)</b> Finite crystal size, mosaic spread, strain, wavelength bandwidth, beam divergence, and detector angular resolution can broaden a peak.</p>",
+  "review": "<ul><li><b>(a), 3 points:</b> one point for identifying the appropriate physical principle or balance; one for a correct symbolic setup; one for the justified conclusion corresponding to \"Find the wavelength.\"</li><li><b>(b), 3 points:</b> one point for the correct relation or substitution; one for transparent intermediate reasoning; one for the result and interpretation corresponding to \"Find the photon energy in electron-volts.\"</li><li><b>(c), 3 points:</b> one point for the relevant comparison, calculation, or limit; one for consistent execution; one for the physical meaning corresponding to \"Decide whether second order exists at the same wavelength and find its angle if it does.\"</li><li><b>(d), 3 points:</b> one point for a valid limitation, design feature, or synthesis claim; one for explaining why it matters; one for a concrete check corresponding to \"State two instrumental effects that broaden the reflection.\"</li></ul><h4>Acceptable alternatives</h4><p>An algebraically equivalent derivation, a graph-based argument that preserves the same assumptions, or a correctly normalized probability treatment is acceptable. Opposite axis signs receive full credit when declared and used consistently. A numerical simulation or carefully described experiment may replace an analytic step when it clearly demonstrates the requested relation and includes a convergence, calibration, or limiting check.</p><h4>Common errors</h4><p>Common errors include substituting before defining symbols, mixing a component distribution with a magnitude distribution, reversing an energy or volume ratio, dropping a geometric or state-count factor, reporting a dimensional exponent, and treating an ensemble mean as the value of every member. Another frequent error is naming an ideal-model limitation without explaining its effect. A correction should point to the first invalid step, not merely replace the final number.</p>"
+ },
+ "FRQ-06": {
+  "page": 38,
+  "why": "<p><b>(a)</b> The cell amplitude is <i>F<sub>n</sub>=f[1+e<sup>inπ</sup>]=f[1+(-1)<sup>n</sup>]</i>.</p><p><b>(b)</b> Odd <i>n</i> gives zero; even <i>n</i> gives amplitude <i>2f</i> and four times one-scatterer intensity.</p><p><b>(c)</b> The lattice selects candidate reciprocal vectors, but amplitudes from the basis must be summed with phase. That sum controls observed intensity.</p><p><b>(d)</b> With amplitudes <i>f<sub>1</sub></i> and <i>f<sub>2</sub></i>, an odd order becomes <i>f<sub>1</sub>-f<sub>2</sub></i>, generally nonzero. Composition can turn a systematic absence into a weak line.</p>",
+  "review": "<ul><li><b>(a), 3 points:</b> one point for identifying the appropriate physical principle or balance; one for a correct symbolic setup; one for the justified conclusion corresponding to \"Write the two-scatterer amplitude factor.\"</li><li><b>(b), 3 points:</b> one point for the correct relation or substitution; one for transparent intermediate reasoning; one for the result and interpretation corresponding to \"Determine which integer orders vanish.\"</li><li><b>(c), 3 points:</b> one point for the relevant comparison, calculation, or limit; one for consistent execution; one for the physical meaning corresponding to \"Explain why lattice geometry alone is insufficient for intensity prediction.\"</li><li><b>(d), 3 points:</b> one point for a valid limitation, design feature, or synthesis claim; one for explaining why it matters; one for a concrete check corresponding to \"Describe how unequal scatterers modify the extinction.\"</li></ul><h4>Acceptable alternatives</h4><p>An algebraically equivalent derivation, a graph-based argument that preserves the same assumptions, or a correctly normalized probability treatment is acceptable. Opposite axis signs receive full credit when declared and used consistently. A numerical simulation or carefully described experiment may replace an analytic step when it clearly demonstrates the requested relation and includes a convergence, calibration, or limiting check.</p><h4>Common errors</h4><p>Common errors include substituting before defining symbols, mixing a component distribution with a magnitude distribution, reversing an energy or volume ratio, dropping a geometric or state-count factor, reporting a dimensional exponent, and treating an ensemble mean as the value of every member. Another frequent error is naming an ideal-model limitation without explaining its effect. A correction should point to the first invalid step, not merely replace the final number.</p>"
+ },
+ "FRQ-07": {
+  "page": 39,
+  "why": "<p><b>(a)</b> First order requires <i>λ≤2d</i>, so the cutoff is <i>0.40 nm</i>.</p><p><b>(b)</b> At the cutoff, <i>v=h/(m<sub>n</sub>λ)=9.89×10<sup>2</sup> m s<sup>−1</sup></i>.</p><p><b>(c)</b> Longer wavelengths cannot meet a side-reflection condition for those planes and are less likely to be scattered out of the forward beam.</p><p><b>(d)</b> Real crystals have many plane families, incoherent nuclear scattering, absorption, defects, finite thickness, and a distribution of orientations.</p>",
+  "review": "<ul><li><b>(a), 3 points:</b> one point for identifying the appropriate physical principle or balance; one for a correct symbolic setup; one for the justified conclusion corresponding to \"Find the wavelength above which first-order Bragg reflection is impossible.\"</li><li><b>(b), 3 points:</b> one point for the correct relation or substitution; one for transparent intermediate reasoning; one for the result and interpretation corresponding to \"Convert that wavelength to neutron speed.\"</li><li><b>(c), 3 points:</b> one point for the relevant comparison, calculation, or limit; one for consistent execution; one for the physical meaning corresponding to \"Explain qualitatively why long-wavelength neutrons are preferentially transmitted.\"</li><li><b>(d), 3 points:</b> one point for a valid limitation, design feature, or synthesis claim; one for explaining why it matters; one for a concrete check corresponding to \"Give two limitations of a one-plane filtering model.\"</li></ul><h4>Acceptable alternatives</h4><p>An algebraically equivalent derivation, a graph-based argument that preserves the same assumptions, or a correctly normalized probability treatment is acceptable. Opposite axis signs receive full credit when declared and used consistently. A numerical simulation or carefully described experiment may replace an analytic step when it clearly demonstrates the requested relation and includes a convergence, calibration, or limiting check.</p><h4>Common errors</h4><p>Common errors include substituting before defining symbols, mixing a component distribution with a magnitude distribution, reversing an energy or volume ratio, dropping a geometric or state-count factor, reporting a dimensional exponent, and treating an ensemble mean as the value of every member. Another frequent error is naming an ideal-model limitation without explaining its effect. A correction should point to the first invalid step, not merely replace the final number.</p>"
+ },
+ "FRQ-08": {
+  "page": 40,
+  "why": "<p><b>(a)</b> Setting <i>dE/da=-</i>ℏ<i><sup>2</sup>/(ma<sup>3</sup>)+e<sup>2</sup>/(4πε<sub>0</sub>a<sup>2</sup>)=0</i> gives <i>a<sub>0</sub>=4πε<sub>0</sub></i>ℏ<i><sup>2</sup>/(me<sup>2</sup>)</i>.</p><p><b>(b)</b> The energy diverges positively as <i>a→0</i> and approaches zero from below as <i>a→∞</i>; also the second derivative is positive at <i>a<sub>0</sub></i>.</p><p><b>(c)</b> The stationary condition makes the attraction magnitude twice the kinetic term, so <i>E<sub>0</sub>=-e<sup>2</sup>/(8πε<sub>0</sub>a<sub>0</sub>)=-13.6 eV</i>.</p><p><b>(d)</b> No normalized trial wave function or exact Schrödinger equation was used, so coefficients and uncertainty width conventions are assumed. It correctly reveals competing scales.</p>",
+  "review": "<ul><li><b>(a), 3 points:</b> one point for identifying the appropriate physical principle or balance; one for a correct symbolic setup; one for the justified conclusion corresponding to \"Differentiate and derive the minimizing radius.\"</li><li><b>(b), 3 points:</b> one point for the correct relation or substitution; one for transparent intermediate reasoning; one for the result and interpretation corresponding to \"Show the stationary point is a minimum.\"</li><li><b>(c), 3 points:</b> one point for the relevant comparison, calculation, or limit; one for consistent execution; one for the physical meaning corresponding to \"Evaluate the energy algebraically at that radius.\"</li><li><b>(d), 3 points:</b> one point for a valid limitation, design feature, or synthesis claim; one for explaining why it matters; one for a concrete check corresponding to \"State why the argument is insightful but not a complete quantum solution.\"</li></ul><h4>Acceptable alternatives</h4><p>An algebraically equivalent derivation, a graph-based argument that preserves the same assumptions, or a correctly normalized probability treatment is acceptable. Opposite axis signs receive full credit when declared and used consistently. A numerical simulation or carefully described experiment may replace an analytic step when it clearly demonstrates the requested relation and includes a convergence, calibration, or limiting check.</p><h4>Common errors</h4><p>Common errors include substituting before defining symbols, mixing a component distribution with a magnitude distribution, reversing an energy or volume ratio, dropping a geometric or state-count factor, reporting a dimensional exponent, and treating an ensemble mean as the value of every member. Another frequent error is naming an ideal-model limitation without explaining its effect. A correction should point to the first invalid step, not merely replace the final number.</p>"
+ },
+ "FRQ-09": {
+  "page": 41,
+  "why": "<p><b>(a)</b> The kinetic scale rises by <i>1/0.80<sup>2</sup>=1.5625</i>.</p><p><b>(b)</b> The magnitude of Coulomb attraction rises only by <i>1/0.80=1.25</i>, so the localization penalty grows faster under strong compression.</p><p><b>(c)</b> At sufficiently small spacing the positive inverse-square term dominates the negative inverse-linear term, producing resistance and a finite-energy minimum.</p><p><b>(d)</b> Pauli exclusion forces fermions into different states. Real solidity also requires band structure, ion repulsion, bonding, and collective electrostatics beyond a one-radius estimate.</p>",
+  "review": "<ul><li><b>(a), 3 points:</b> one point for identifying the appropriate physical principle or balance; one for a correct symbolic setup; one for the justified conclusion corresponding to \"Find the energy factor when spacing changes from <i>a</i> to <i>0.80a</i>.\"</li><li><b>(b), 3 points:</b> one point for the correct relation or substitution; one for transparent intermediate reasoning; one for the result and interpretation corresponding to \"Compare with a Coulomb term proportional to <i>-1/a</i>.\"</li><li><b>(c), 3 points:</b> one point for the relevant comparison, calculation, or limit; one for consistent execution; one for the physical meaning corresponding to \"Explain why the total need not decrease without bound.\"</li><li><b>(d), 3 points:</b> one point for a valid limitation, design feature, or synthesis claim; one for explaining why it matters; one for a concrete check corresponding to \"Identify the additional many-electron principle and one model limitation.\"</li></ul><h4>Acceptable alternatives</h4><p>An algebraically equivalent derivation, a graph-based argument that preserves the same assumptions, or a correctly normalized probability treatment is acceptable. Opposite axis signs receive full credit when declared and used consistently. A numerical simulation or carefully described experiment may replace an analytic step when it clearly demonstrates the requested relation and includes a convergence, calibration, or limiting check.</p><h4>Common errors</h4><p>Common errors include substituting before defining symbols, mixing a component distribution with a magnitude distribution, reversing an energy or volume ratio, dropping a geometric or state-count factor, reporting a dimensional exponent, and treating an ensemble mean as the value of every member. Another frequent error is naming an ideal-model limitation without explaining its effect. A correction should point to the first invalid step, not merely replace the final number.</p>"
+ },
+ "FRQ-10": {
+  "page": 42,
+  "why": "<p><b>(a)</b> The gaps are <i>E<sub>2</sub>-E<sub>1</sub>=4.0 eV</i>, <i>E<sub>1</sub>-E<sub>0</sub>=4.0 eV</i>, and <i>E<sub>2</sub>-E<sub>0</sub>=8.0 eV</i>.</p><p><b>(b)</b> The wavelengths are <i>310 nm</i> for each 4-eV transition and <i>155 nm</i> for the 8-eV transition.</p><p><b>(c)</b> Frequency is proportional to energy, so <i>f<sub>20</sub>=f<sub>21</sub>+f<sub>10</sub></i>; here the outer frequency is twice either adjacent one.</p><p><b>(d)</b> Transition amplitudes, selection rules, state populations, lifetimes, and detector response determine intensity. Energy arithmetic supplies only possible frequencies. Here the two distinct <i>4.0 eV</i> transitions have the same ideal wavelength and may be unresolved, so their measured contributions can overlap rather than appear as two separate lines.</p>",
+  "review": "<ul><li><b>(a), 3 points:</b> one point for identifying the appropriate physical principle or balance; one for a correct symbolic setup; one for the justified conclusion corresponding to \"List the three downward photon energies.\"</li><li><b>(b), 3 points:</b> one point for the correct relation or substitution; one for transparent intermediate reasoning; one for the result and interpretation corresponding to \"Find their wavelengths using <i>hc=1240 eV nm</i>.\"</li><li><b>(c), 3 points:</b> one point for the relevant comparison, calculation, or limit; one for consistent execution; one for the physical meaning corresponding to \"Verify a Ritz combination relation.\"</li><li><b>(d), 3 points:</b> one point for a valid limitation, design feature, or synthesis claim; one for explaining why it matters; one for a concrete check corresponding to \"Explain why energy arithmetic does not determine line intensities, and note how the two equal <i>4.0 eV</i> gaps affect the observed spectrum.\"</li></ul><h4>Acceptable alternatives</h4><p>An algebraically equivalent derivation, a graph-based argument that preserves the same assumptions, or a correctly normalized probability treatment is acceptable. Opposite axis signs receive full credit when declared and used consistently. A numerical simulation or carefully described experiment may replace an analytic step when it clearly demonstrates the requested relation and includes a convergence, calibration, or limiting check.</p><h4>Common errors</h4><p>Common errors include substituting before defining symbols, mixing a component distribution with a magnitude distribution, reversing an energy or volume ratio, dropping a geometric or state-count factor, reporting a dimensional exponent, and treating an ensemble mean as the value of every member. Another frequent error is naming an ideal-model limitation without explaining its effect. A correction should point to the first invalid step, not merely replace the final number.</p>"
+ },
+ "FRQ-11": {
+  "page": 43,
+  "why": "<p><b>(a)</b> No. The ground state lies <i>13.6 eV</i> below the continuum threshold, so <i>12.0 eV</i> is insufficient for one-photon ionization. An isolated atom also need not absorb this off-resonant photon into a bound state; illumination does not by itself guarantee absorption.</p><p><b>(b)</b> The shortage is <i>1.6 eV</i>. A separate process could supply it, but one isolated 12-eV photon cannot.</p><p><b>(c)</b> Excess energy is approximately <i>15.0-13.6=1.4 eV</i>, shared mostly as electron kinetic energy when proton recoil is neglected.</p><p><b>(d)</b> A nonzero transition matrix element, polarization, angular-momentum rules, linewidth, flux, and competing channels also affect whether absorption occurs.</p>",
+  "review": "<ul><li><b>(a), 3 points:</b> one point for identifying the appropriate physical principle or balance; one for a correct symbolic setup; one for the justified conclusion corresponding to \"Can one photon ionize the atom? Explain.\"</li><li><b>(b), 3 points:</b> one point for the correct relation or substitution; one for transparent intermediate reasoning; one for the result and interpretation corresponding to \"What minimum extra energy would be required?\"</li><li><b>(c), 3 points:</b> one point for the relevant comparison, calculation, or limit; one for consistent execution; one for the physical meaning corresponding to \"If a <i>15.0 eV</i> photon ionizes it, estimate electron kinetic energy ignoring recoil.\"</li><li><b>(d), 3 points:</b> one point for a valid limitation, design feature, or synthesis claim; one for explaining why it matters; one for a concrete check corresponding to \"Discuss why a real absorption probability is not determined by energy conservation alone.\"</li></ul><h4>Acceptable alternatives</h4><p>An algebraically equivalent derivation, a graph-based argument that preserves the same assumptions, or a correctly normalized probability treatment is acceptable. Opposite axis signs receive full credit when declared and used consistently. A numerical simulation or carefully described experiment may replace an analytic step when it clearly demonstrates the requested relation and includes a convergence, calibration, or limiting check.</p><h4>Common errors</h4><p>Common errors include substituting before defining symbols, mixing a component distribution with a magnitude distribution, reversing an energy or volume ratio, dropping a geometric or state-count factor, reporting a dimensional exponent, and treating an ensemble mean as the value of every member. Another frequent error is naming an ideal-model limitation without explaining its effect. A correction should point to the first invalid step, not merely replace the final number.</p>"
+ },
+ "FRQ-12": {
+  "page": 44,
+  "why": "<p><b>(a)</b> The order-of-magnitude angular width is <i>1.0×10<sup>8</sup> s<sup>−1</sup></i>. Different linewidth conventions may include factors of two.</p><p><b>(b)</b> The energy scale is <i>1.055×10<sup>−26</sup> J=6.58×10<sup>−8</sup> eV</i>.</p><p><b>(c)</b> Halving lifetime doubles the Fourier width and energy linewidth.</p><p><b>(d)</b> Natural width follows finite coherent lifetime; instrumental width comes from spectrometer response. Doppler, collision, and field inhomogeneity provide additional physical broadening.</p>",
+  "review": "<ul><li><b>(a), 3 points:</b> one point for identifying the appropriate physical principle or balance; one for a correct symbolic setup; one for the justified conclusion corresponding to \"Estimate its angular-frequency width as <i>1/τ</i>.\"</li><li><b>(b), 3 points:</b> one point for the correct relation or substitution; one for transparent intermediate reasoning; one for the result and interpretation corresponding to \"Estimate energy width ℏ<i>/τ</i> in joules and electron-volts.\"</li><li><b>(c), 3 points:</b> one point for the relevant comparison, calculation, or limit; one for consistent execution; one for the physical meaning corresponding to \"Predict the effect of halving lifetime.\"</li><li><b>(d), 3 points:</b> one point for a valid limitation, design feature, or synthesis claim; one for explaining why it matters; one for a concrete check corresponding to \"Distinguish natural broadening from instrumental broadening.\"</li></ul><h4>Acceptable alternatives</h4><p>An algebraically equivalent derivation, a graph-based argument that preserves the same assumptions, or a correctly normalized probability treatment is acceptable. Opposite axis signs receive full credit when declared and used consistently. A numerical simulation or carefully described experiment may replace an analytic step when it clearly demonstrates the requested relation and includes a convergence, calibration, or limiting check.</p><h4>Common errors</h4><p>Common errors include substituting before defining symbols, mixing a component distribution with a magnitude distribution, reversing an energy or volume ratio, dropping a geometric or state-count factor, reporting a dimensional exponent, and treating an ensemble mean as the value of every member. Another frequent error is naming an ideal-model limitation without explaining its effect. A correction should point to the first invalid step, not merely replace the final number.</p>"
+ },
+ "FRQ-13": {
+  "page": 45,
+  "why": "<p><b>(a)</b> Every amplitude gains the same unit-magnitude factor, so <i>|e<sup>iβ</sup>ψ|<sup>2</sup>=|ψ|<sup>2</sup></i>. Global phase cancels, independent of the normalization factor <i>N</i>.</p><p><b>(b)</b> The density contains the cross term <i>2|N|<sup>2</sup>Re[e<sup>iα</sup>φ<sub>2</sub>φ<sub>1</sub><sup>*</sup>]</i>. It changes with relative phase. If the components are not orthogonal, <i>N</i> can also depend on <i>α</i>, which is why it was left explicit.</p><p><b>(c)</b> Where the supports do not overlap, the cross term is locally zero and a position measurement cannot reveal relative phase there.</p><p><b>(d)</b> Recombine the components in an interferometer or apply a mixing operation so they overlap, then scan counts as a controllable phase is varied.</p>",
+  "review": "<ul><li><b>(a), 3 points:</b> one point for identifying the appropriate physical principle or balance; one for a correct symbolic setup; one for the justified conclusion corresponding to \"Show why multiplying all of <i>ψ</i> by <i>e<sup>iβ</sup></i> changes no probability.\"</li><li><b>(b), 3 points:</b> one point for the correct relation or substitution; one for transparent intermediate reasoning; one for the result and interpretation corresponding to \"Identify the interference term that depends on <i>α</i>.\"</li><li><b>(c), 3 points:</b> one point for the relevant comparison, calculation, or limit; one for consistent execution; one for the physical meaning corresponding to \"State what happens if the components have disjoint support.\"</li><li><b>(d), 3 points:</b> one point for a valid limitation, design feature, or synthesis claim; one for explaining why it matters; one for a concrete check corresponding to \"Propose a measurement that can reveal relative phase.\"</li></ul><h4>Acceptable alternatives</h4><p>An algebraically equivalent derivation, a graph-based argument that preserves the same assumptions, or a correctly normalized probability treatment is acceptable. Opposite axis signs receive full credit when declared and used consistently. A numerical simulation or carefully described experiment may replace an analytic step when it clearly demonstrates the requested relation and includes a convergence, calibration, or limiting check.</p><h4>Common errors</h4><p>Common errors include substituting before defining symbols, mixing a component distribution with a magnitude distribution, reversing an energy or volume ratio, dropping a geometric or state-count factor, reporting a dimensional exponent, and treating an ensemble mean as the value of every member. Another frequent error is naming an ideal-model limitation without explaining its effect. A correction should point to the first invalid step, not merely replace the final number.</p>"
+ },
+ "FRQ-14": {
+  "page": 46,
+  "why": "<p><b>(a)</b> The bound is ℏ<i>/(2Δ x)=5.27×10<sup>−29</sup> kg m s<sup>−1</sup></i>.</p><p><b>(b)</b> Dividing by <i>2.0×10<sup>−3</sup> kg</i> gives <i>2.64×10<sup>−26</sup> m s<sup>−1</sup></i>.</p><p><b>(c)</b> The quantum lower scale is twenty orders of magnitude smaller than the stated resolution and is experimentally irrelevant in that context.</p><p><b>(d)</b> Finite but unresolvable packet widths, large action scales, and environmental decoherence allow robust trajectories as approximations. The quantum framework remains underlying.</p>",
+  "review": "<ul><li><b>(a), 3 points:</b> one point for identifying the appropriate physical principle or balance; one for a correct symbolic setup; one for the justified conclusion corresponding to \"Compute the minimum momentum spread.\"</li><li><b>(b), 3 points:</b> one point for the correct relation or substitution; one for transparent intermediate reasoning; one for the result and interpretation corresponding to \"Compute the corresponding speed spread.\"</li><li><b>(c), 3 points:</b> one point for the relevant comparison, calculation, or limit; one for consistent execution; one for the physical meaning corresponding to \"Compare with a typical laboratory speed resolution of <i>10<sup>−6</sup> m s<sup>−1</sup></i>.\"</li><li><b>(d), 3 points:</b> one point for a valid limitation, design feature, or synthesis claim; one for explaining why it matters; one for a concrete check corresponding to \"Explain why classical mechanics works without claiming exact zero uncertainty.\"</li></ul><h4>Acceptable alternatives</h4><p>An algebraically equivalent derivation, a graph-based argument that preserves the same assumptions, or a correctly normalized probability treatment is acceptable. Opposite axis signs receive full credit when declared and used consistently. A numerical simulation or carefully described experiment may replace an analytic step when it clearly demonstrates the requested relation and includes a convergence, calibration, or limiting check.</p><h4>Common errors</h4><p>Common errors include substituting before defining symbols, mixing a component distribution with a magnitude distribution, reversing an energy or volume ratio, dropping a geometric or state-count factor, reporting a dimensional exponent, and treating an ensemble mean as the value of every member. Another frequent error is naming an ideal-model limitation without explaining its effect. A correction should point to the first invalid step, not merely replace the final number.</p>"
+ },
+ "FRQ-15": {
+  "page": 47,
+  "why": "<p><b>(a)</b> One common definition is <i>V=(I<sub>max</sub>-I<sub>min</sub>)/(I<sub>max</sub>+I<sub>min</sub>)</i>, bounded from zero to one.</p><p><b>(b)</b> Perfect route distinguishability removes the coherent cross term in the unconditioned pattern, so ideal visibility falls to zero.</p><p><b>(c)</b> If probe outcomes are measured in a basis that does not distinguish paths and data are sorted conditionally, relative-phase correlations can reappear without changing earlier recorded events.</p><p><b>(d)</b> Block one arm to measure backgrounds and individual envelopes. A common error is claiming that human knowledge rather than physical entanglement controls the pattern.</p>",
+  "review": "<ul><li><b>(a), 3 points:</b> one point for identifying the appropriate physical principle or balance; one for a correct symbolic setup; one for the justified conclusion corresponding to \"Define an observable measure of interference visibility.\"</li><li><b>(b), 3 points:</b> one point for the correct relation or substitution; one for transparent intermediate reasoning; one for the result and interpretation corresponding to \"Predict visibility as perfectly distinguishable route records develop.\"</li><li><b>(c), 3 points:</b> one point for the relevant comparison, calculation, or limit; one for consistent execution; one for the physical meaning corresponding to \"Explain why erasing an accessible route record can restore conditional interference.\"</li><li><b>(d), 3 points:</b> one point for a valid limitation, design feature, or synthesis claim; one for explaining why it matters; one for a concrete check corresponding to \"Identify one control and one common interpretive error.\"</li></ul><h4>Acceptable alternatives</h4><p>An algebraically equivalent derivation, a graph-based argument that preserves the same assumptions, or a correctly normalized probability treatment is acceptable. Opposite axis signs receive full credit when declared and used consistently. A numerical simulation or carefully described experiment may replace an analytic step when it clearly demonstrates the requested relation and includes a convergence, calibration, or limiting check.</p><h4>Common errors</h4><p>Common errors include substituting before defining symbols, mixing a component distribution with a magnitude distribution, reversing an energy or volume ratio, dropping a geometric or state-count factor, reporting a dimensional exponent, and treating an ensemble mean as the value of every member. Another frequent error is naming an ideal-model limitation without explaining its effect. A correction should point to the first invalid step, not merely replace the final number.</p>"
+ },
+ "FRQ-16": {
+  "page": 48,
+  "why": "<p><b>(a)</b> A unit-magnitude phase factor leaves the instantaneous <i>|ψ(x)|<sup>2</sup></i> unchanged.</p><p><b>(b)</b> A spatial phase gradient changes local wave number and momentum content; subsequent evolution or recombination can convert that phase into a changed position distribution.</p><p><b>(c)</b> Measure momentum or allow the state to propagate and compare later interference fringes with the unmodified preparation.</p><p><b>(d)</b> If every possible observable distribution remains identical, the descriptions are physically equivalent; if any controlled experiment differs, the phase operation has empirical content.</p>",
+  "review": "<ul><li><b>(a), 3 points:</b> one point for identifying the appropriate physical principle or balance; one for a correct symbolic setup; one for the justified conclusion corresponding to \"Explain why position probabilities at that instant may be unchanged.\"</li><li><b>(b), 3 points:</b> one point for the correct relation or substitution; one for transparent intermediate reasoning; one for the result and interpretation corresponding to \"Explain how later momentum or interference data can change.\"</li><li><b>(c), 3 points:</b> one point for the relevant comparison, calculation, or limit; one for consistent execution; one for the physical meaning corresponding to \"State a falsifiable test of the claim.\"</li><li><b>(d), 3 points:</b> one point for a valid limitation, design feature, or synthesis claim; one for explaining why it matters; one for a concrete check corresponding to \"Give a criterion for whether the modification is physically distinct.\"</li></ul><h4>Acceptable alternatives</h4><p>An algebraically equivalent derivation, a graph-based argument that preserves the same assumptions, or a correctly normalized probability treatment is acceptable. Opposite axis signs receive full credit when declared and used consistently. A numerical simulation or carefully described experiment may replace an analytic step when it clearly demonstrates the requested relation and includes a convergence, calibration, or limiting check.</p><h4>Common errors</h4><p>Common errors include substituting before defining symbols, mixing a component distribution with a magnitude distribution, reversing an energy or volume ratio, dropping a geometric or state-count factor, reporting a dimensional exponent, and treating an ensemble mean as the value of every member. Another frequent error is naming an ideal-model limitation without explaining its effect. A correction should point to the first invalid step, not merely replace the final number.</p>"
+ },
+ "FRQ-17": {
+  "page": 49,
+  "why": "<p><b>(a)</b> Width might mean full aperture, first-zero distance, full width at half maximum, or standard deviation. Fourier transforms attach different constants to each definition and shape.</p><p><b>(b)</b> For standard deviations of canonical position and momentum, <i>σ<sub>x</sub>σ<sub>p</sub>≥</i>ℏ<i>/2</i>.</p><p><b>(c)</b> A sharp-edged rectangular aperture produces a sinc-like momentum amplitude with slowly decaying tails; some moments can be sensitive or divergent under idealization.</p><p><b>(d)</b> State the envelope, define each width mathematically, report the corresponding transform convention, and distinguish an order estimate from a rigorous bound.</p>",
+  "review": "<ul><li><b>(a), 3 points:</b> one point for identifying the appropriate physical principle or balance; one for a correct symbolic setup; one for the justified conclusion corresponding to \"Explain why their numerical uncertainty products differ.\"</li><li><b>(b), 3 points:</b> one point for the correct relation or substitution; one for transparent intermediate reasoning; one for the result and interpretation corresponding to \"State the rigorous inequality using standard deviations.\"</li><li><b>(c), 3 points:</b> one point for the relevant comparison, calculation, or limit; one for consistent execution; one for the physical meaning corresponding to \"Explain why the slit may have troublesome momentum variance.\"</li><li><b>(d), 3 points:</b> one point for a valid limitation, design feature, or synthesis claim; one for explaining why it matters; one for a concrete check corresponding to \"Design a reporting convention that avoids false precision.\"</li></ul><h4>Acceptable alternatives</h4><p>An algebraically equivalent derivation, a graph-based argument that preserves the same assumptions, or a correctly normalized probability treatment is acceptable. Opposite axis signs receive full credit when declared and used consistently. A numerical simulation or carefully described experiment may replace an analytic step when it clearly demonstrates the requested relation and includes a convergence, calibration, or limiting check.</p><h4>Common errors</h4><p>Common errors include substituting before defining symbols, mixing a component distribution with a magnitude distribution, reversing an energy or volume ratio, dropping a geometric or state-count factor, reporting a dimensional exponent, and treating an ensemble mean as the value of every member. Another frequent error is naming an ideal-model limitation without explaining its effect. A correction should point to the first invalid step, not merely replace the final number.</p>"
+ },
+ "FRQ-18": {
+  "page": 50,
+  "why": "<p><b>(a)</b> For fixed mass, <i>λ=h/(mv)</i>, so faster particles have shorter wavelengths.</p><p><b>(b)</b> Bragg's law gives smaller <i>sinθ=nλ/(2d)</i>; allowed spots shift toward smaller glancing angles.</p><p><b>(c)</b> Each detection is localized, while the probability amplitude across repeated identical particles interferes to determine the spot distribution.</p><p><b>(d)</b> Control electromagnetic deflection for charged particles, detector geometry, multiple scattering, sample orientation, beam energy spread, and background scattering.</p>",
+  "review": "<ul><li><b>(a), 3 points:</b> one point for identifying the appropriate physical principle or balance; one for a correct symbolic setup; one for the justified conclusion corresponding to \"Relate particle speed to de Broglie wavelength in the nonrelativistic regime.\"</li><li><b>(b), 3 points:</b> one point for the correct relation or substitution; one for transparent intermediate reasoning; one for the result and interpretation corresponding to \"Predict the angular trend when speed increases at fixed lattice spacing and order.\"</li><li><b>(c), 3 points:</b> one point for the relevant comparison, calculation, or limit; one for consistent execution; one for the physical meaning corresponding to \"Explain why localized detector hits do not refute diffraction.\"</li><li><b>(d), 3 points:</b> one point for a valid limitation, design feature, or synthesis claim; one for explaining why it matters; one for a concrete check corresponding to \"List two alternative causes to control experimentally.\"</li></ul><h4>Acceptable alternatives</h4><p>An algebraically equivalent derivation, a graph-based argument that preserves the same assumptions, or a correctly normalized probability treatment is acceptable. Opposite axis signs receive full credit when declared and used consistently. A numerical simulation or carefully described experiment may replace an analytic step when it clearly demonstrates the requested relation and includes a convergence, calibration, or limiting check.</p><h4>Common errors</h4><p>Common errors include substituting before defining symbols, mixing a component distribution with a magnitude distribution, reversing an energy or volume ratio, dropping a geometric or state-count factor, reporting a dimensional exponent, and treating an ensemble mean as the value of every member. Another frequent error is naming an ideal-model limitation without explaining its effect. A correction should point to the first invalid step, not merely replace the final number.</p>"
+ },
+ "FRQ-19": {
+  "page": 51,
+  "why": "<p><b>(a)</b> Choose <i>E<sub>0</sub>=0</i>, <i>E<sub>1</sub>=</i>ℏ<i>(1.0)</i>, and <i>E<sub>2</sub>=</i>ℏ<i>(2.5)</i>; then the <i>1.5</i> angular-frequency line is the difference between levels two and one through <i>Δ E=</i>ℏ<i>ω</i>.</p><p><b>(b)</b> Adding a level <i>E<sub>3</sub>=</i>ℏ<i>(4.0)</i> makes its gap to <i>E<sub>2</sub></i> equal <i>1.5</i>, or other assignments are possible. The four values can fit more than one graph.</p><p><b>(c)</b> Spectral lines provide pairwise differences, not absolute energies or unique labels; missing and coincident transitions create ambiguity.</p><p><b>(d)</b> Measure line correlations in controlled excitation, polarization selection rules, Zeeman splitting, absorption from a known initial state, or additional combination frequencies.</p>",
+  "review": "<ul><li><b>(a), 3 points:</b> one point for identifying the appropriate physical principle or balance; one for a correct symbolic setup; one for the justified conclusion corresponding to \"Construct one possible set of levels consistent with three of the lines.\"</li><li><b>(b), 3 points:</b> one point for the correct relation or substitution; one for transparent intermediate reasoning; one for the result and interpretation corresponding to \"Use the Ritz principle to place the fourth line if possible.\"</li><li><b>(c), 3 points:</b> one point for the relevant comparison, calculation, or limit; one for consistent execution; one for the physical meaning corresponding to \"Explain nonuniqueness of the reconstruction.\"</li><li><b>(d), 3 points:</b> one point for a valid limitation, design feature, or synthesis claim; one for explaining why it matters; one for a concrete check corresponding to \"Propose one further observation that would constrain the scheme.\"</li></ul><h4>Acceptable alternatives</h4><p>An algebraically equivalent derivation, a graph-based argument that preserves the same assumptions, or a correctly normalized probability treatment is acceptable. Opposite axis signs receive full credit when declared and used consistently. A numerical simulation or carefully described experiment may replace an analytic step when it clearly demonstrates the requested relation and includes a convergence, calibration, or limiting check.</p><h4>Common errors</h4><p>Common errors include substituting before defining symbols, mixing a component distribution with a magnitude distribution, reversing an energy or volume ratio, dropping a geometric or state-count factor, reporting a dimensional exponent, and treating an ensemble mean as the value of every member. Another frequent error is naming an ideal-model limitation without explaining its effect. A correction should point to the first invalid step, not merely replace the final number.</p>"
+ },
+ "FRQ-20": {
+  "page": 52,
+  "why": "<p><b>(a)</b> Localized source and detector events, conserved charge, and approximate packet centers justify particle language in suitable contexts.</p><p><b>(b)</b> A pre-existing classical path with ordinary probabilities cannot reproduce coherent addition, diffraction, or complementary preparations without adding the quantum amplitude structure.</p><p><b>(c)</b> Apparatus becomes physically correlated or entangled with alternatives; recorded distinctions change which amplitudes interfere. This is a dynamical interaction, not a mental act.</p><p><b>(d)</b> Use trajectories when wave-packet spreads and interference features are far below resolution, actions are large relative to ℏ, and environmental decoherence is rapid compared with the experiment. Even then, deterministic classical dynamics can become practically unpredictable when tiny initial-condition errors are rapidly amplified; that epistemic limitation is distinct from a quantum state specifying only probabilities for individual outcomes.</p>",
+  "review": "<ul><li><b>(a), 3 points:</b> one point for identifying the appropriate physical principle or balance; one for a correct symbolic setup; one for the justified conclusion corresponding to \"Identify what is useful in the particle language.\"</li><li><b>(b), 3 points:</b> one point for the correct relation or substitution; one for transparent intermediate reasoning; one for the result and interpretation corresponding to \"Identify what the claim misses about amplitudes and interference.\"</li><li><b>(c), 3 points:</b> one point for the relevant comparison, calculation, or limit; one for consistent execution; one for the physical meaning corresponding to \"Explain the role of measurement coupling without appealing to consciousness.\"</li><li><b>(d), 3 points:</b> one point for a valid scale-based trajectory criterion; one for distinguishing classical error amplification from quantum indeterminacy; one for a concrete physical interpretation corresponding to \"Give a scale-based criterion for when a trajectory model is adequate, and contrast quantum indeterminacy with classical sensitivity to initial conditions.\"</li></ul><h4>Acceptable alternatives</h4><p>An algebraically equivalent derivation, a graph-based argument that preserves the same assumptions, or a correctly normalized probability treatment is acceptable. Opposite axis signs receive full credit when declared and used consistently. A numerical simulation or carefully described experiment may replace an analytic step when it clearly demonstrates the requested relation and includes a convergence, calibration, or limiting check.</p><h4>Common errors</h4><p>Common errors include substituting before defining symbols, mixing a component distribution with a magnitude distribution, reversing an energy or volume ratio, dropping a geometric or state-count factor, reporting a dimensional exponent, and treating an ensemble mean as the value of every member. Another frequent error is naming an ideal-model limitation without explaining its effect. A correction should point to the first invalid step, not merely replace the final number.</p>"
+ }
+});

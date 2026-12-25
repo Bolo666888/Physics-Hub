@@ -1,0 +1,602 @@
+Feynman.add('3-19', 'answers', {
+ "MCQ-01": {
+  "answer": "A",
+  "page": 3,
+  "why": "<p>The chapter isolates the dominant Coulomb binding problem by fixing the much heavier proton and retaining the electron's nonrelativistic kinetic energy. Deeper check: Estimate whether the correction is larger for ordinary hydrogen or a hydrogen isotope with a heavier nucleus.</p>",
+  "other": {
+   "B": "<p>Quantum stationary states are amplitudes, not prescribed classical trajectories; classical accelerated charge radiation is not the model.</p>",
+   "C": "<p>Spin, fine structure, recoil, and radiative effects are explicit omissions, so this description cannot include them exactly.</p>",
+   "D": "<p>The potential is <i>-κ/r</i>, which approaches zero rather than growing as a uniform confining force.</p>"
+  }
+ },
+ "MCQ-02": {
+  "answer": "B",
+  "page": 3,
+  "why": "<p>A negative total energy lies below the separated-particle threshold, so finite energy must be supplied to reach the continuum. Deeper check: Explain how the ionization threshold should be relabeled after the shift.</p>",
+  "other": {
+   "A": "<p>Probability density is <i>|ψ|<sup>2</sup></i> and cannot inherit the sign of the potential.</p>",
+   "C": "<p>The kinetic expectation is nonnegative; binding results because the attractive potential contribution is more negative.</p>",
+   "D": "<p>The sign of the stationary phase exponent does not turn measured transition-frequency magnitudes negative.</p>"
+  }
+ },
+ "MCQ-03": {
+  "answer": "B",
+  "page": 3,
+  "why": "<p>For spherical symmetry, <i>r<sup>−1</sup>d<sup>2</sup>(rψ)/dr<sup>2</sup></i> appears in the Laplacian; defining <i>f=rψ</i> exposes a one-dimensional-looking equation. Deeper check: Write the reduced radial equation for a three-dimensional isotropic harmonic potential.</p>",
+  "other": {
+   "A": "<p>The substitution simplifies the kinetic term but the attractive <i>-κ/r</i> potential remains essential.</p>",
+   "C": "<p>The radial norm becomes proportional to <i>∫|f|<sup>2</sup>dr</i>, not to an unweighted integral of <i>|ψ|<sup>2</sup></i>.</p>",
+   "D": "<p>Regular s-state amplitudes such as <i>1s</i> may be finite and nonzero at the origin; only <i>f(0)=0</i>.</p>"
+  }
+ },
+ "MCQ-04": {
+  "answer": "D",
+  "page": 4,
+  "why": "<p>The large-order recurrence reconstructs a growing exponential; termination removes that component and preserves decay at infinity. Deeper check: Connect <i>α=1/n</i> to both the spatial decay length and the energy <i>E<sub>n</sub></i>.</p>",
+  "other": {
+   "A": "<p>Many infinite series converge near the origin; the actual failure here is their large-radius asymptotic growth.</p>",
+   "B": "<p>Excited bound states legitimately contain higher powers and radial nodes before the finite polynomial ends.</p>",
+   "C": "<p>The Coulomb potential is continuous for every positive radius and its singular origin is handled by regularity, not polynomial degree.</p>"
+  }
+ },
+ "MCQ-05": {
+  "answer": "D",
+  "page": 4,
+  "why": "<p>Series termination gives <i>α=1/n</i> and <i>ε=-α<sup>2</sup></i>, hence <i>E<sub>n</sub>=-E<sub>R</sub>/n<sup>2</sup></i>. Deeper check: Use a large-<i>n</i> expansion to find the leading <i>n</i>-dependence of the spacing.</p>",
+  "other": {
+   "A": "<p>Bound energies are negative and approach zero in magnitude, contrary to positive quadratic growth.</p>",
+   "B": "<p>The pure Coulomb energy depends on <i>n</i>, while <i>l</i> labels degenerate angular multiplets.</p>",
+   "C": "<p>Projection counting sets degeneracy, not the inverse-square energy law.</p>"
+  }
+ },
+ "MCQ-06": {
+  "answer": "A",
+  "page": 4,
+  "why": "<p>Although <i>|ψ|<sup>2</sup> ∝ e<sup>−2r/a</sup><sub>0</sub></i> is maximal at zero, shell probability includes <i>4π r<sup>2</sup></i> and peaks at <i>r=a<sub>0</sub></i>. Deeper check: Explain how a detector binned by equal volumes would display the same state differently.</p>",
+  "other": {
+   "B": "<p>The shell volume tends to zero at the nucleus, so radial probability cannot share the density maximum there.</p>",
+   "C": "<p>Normalization fixes an overall factor; it does not attach <i>r<sup>2</sup></i> to the pointwise density.</p>",
+   "D": "<p>The <i>1s</i> density is finite at the nucleus, while the shell probability vanishes there.</p>"
+  }
+ },
+ "MCQ-07": {
+  "answer": "B",
+  "page": 5,
+  "why": "<p>The radial-node count is <i>n-l-1=4-1-1=2</i>; angular nodes are counted separately. Deeper check: Compare the total nodal count for <i>4s</i>, <i>4p</i>, <i>4d</i>, and <i>4f</i>.</p>",
+  "other": {
+   "A": "<p>A p-orbital has one angular node, but its radial-node count varies with <i>n</i>.</p>",
+   "C": "<p>The ground member in a fixed <i>l</i> family can have zero radial nodes, so the count is not simply <i>n-1</i> for all <i>l</i>.</p>",
+   "D": "<p>Magnetic projections are alternative states and do not create additional radial zeros in one orbital.</p>"
+  }
+ },
+ "MCQ-08": {
+  "answer": "A",
+  "page": 5,
+  "why": "<p>A fixed integer <i>l</i> has <i>2l+1</i> projections in unit steps from <i>-l</i> through <i>+l</i>. Deeper check: List the seven <i>m</i>-values and then state the full electron capacity.</p>",
+  "other": {
+   "B": "<p>Negative projection is allowed and refers to orientation along the measurement axis, not negative magnitude.</p>",
+   "C": "<p>Seven projections belong to <i>l=3</i>, the f-subshell, rather than <i>l=2</i>.</p>",
+   "D": "<p>Intermediate projections are genuine eigenvalues; the vector is not forced to align completely with the axis.</p>"
+  }
+ },
+ "MCQ-09": {
+  "answer": "D",
+  "page": 5,
+  "why": "<p>Orbital pictures encode the sign or complex phase of <i>ψ</i>; probability is <i>|ψ|<sup>2</sup></i>, so both lobes have nonnegative density. Deeper check: Sketch constructive and destructive combinations of two facing lobes.</p>",
+  "other": {
+   "A": "<p>An electron carries one charge sign; orbital phase coloring is not a spatial separation of charge.</p>",
+   "B": "<p>Born probabilities cannot be negative, so a signed lobe must not be read as signed probability.</p>",
+   "C": "<p>A stationary orbital is not a classical path with a velocity arrow assigned to each lobe.</p>"
+  }
+ },
+ "MCQ-10": {
+  "answer": "B",
+  "page": 6,
+  "why": "<p>Spherical harmonics have definite parity <i>(-1)<sup>l</sup></i>; even <i>l</i> states are even and odd <i>l</i> states are odd. Deeper check: Use parity to compare the value of an electric-dipole matrix element between two d-states.</p>",
+  "other": {
+   "A": "<p>The Hamiltonian's symmetry permits parity eigenstates but does not require every eigenvalue to be <i>+1</i>.</p>",
+   "C": "<p>Vector reversal changes odd angular functions but leaves even ones unchanged.</p>",
+   "D": "<p>Parity is rotationally invariant and cannot depend on the axis-dependent projection label <i>m</i>.</p>"
+  }
+ },
+ "MCQ-11": {
+  "answer": "D",
+  "page": 6,
+  "why": "<p>The probability is proportional to <i>cos<sup>2</sup>θ</i>, which vanishes at <i>θ=π/2</i> and peaks along the axis. Deeper check: Express <i>p<sub>x</sub></i> as a coherent combination of the <i>m=±1</i> basis.</p>",
+  "other": {
+   "A": "<p>At the poles <i>|cosθ|=1</i>, so the angular density is maximal rather than canceled.</p>",
+   "B": "<p>Radial and angular factors multiply; a directional node does not erase all radii.</p>",
+   "C": "<p>Squaring removes sign but preserves every point where the amplitude itself is zero.</p>"
+  }
+ },
+ "MCQ-12": {
+  "answer": "A",
+  "page": 6,
+  "why": "<p>At a point on the axis, <b><i>r</i></b> is parallel to that axis, so the orbital component about it has eigenvalue zero; rotation amplitudes connect this fact to arbitrary directions. Deeper check: Verify that the squared rotation amplitudes sum to one.</p>",
+  "other": {
+   "B": "<p>The full <i>L<sup>2</sup></i> may be nonzero even though one projection relevant at that location is zero.</p>",
+   "C": "<p>Probabilities are never negative; the vanishing follows the angular amplitude structure.</p>",
+   "D": "<p>Position geometry does not convert an orbital measurement into an intrinsic-spin measurement.</p>"
+  }
+ },
+ "MCQ-13": {
+  "answer": "D",
+  "page": 6,
+  "why": "<p>The angular Laplacian eigenvalue is <i>-l(l+1)</i>, producing the radial centrifugal term <i>l(l+1)</i>ℏ<i><sup>2</sup>/(2m<sub>e</sub>r<sup>2</sup>)</i>. Deeper check: Compare the short-range sensitivity of an s-state and a d-state.</p>",
+  "other": {
+   "A": "<p>Quantum <i>L<sup>2</sup></i> has eigenvalue <i>l(l+1)</i>ℏ<i><sup>2</sup></i>, not the classical guess <i>l<sup>2</sup></i>ℏ<i><sup>2</sup></i>.</p>",
+   "B": "<p>The degeneracy count <i>2l+1</i> is distinct from the angular kinetic eigenvalue.</p>",
+   "C": "<p>Central-potential radial functions depend on <i>n,l</i>, not on the axis projection <i>m</i>.</p>"
+  }
+ },
+ "MCQ-14": {
+  "answer": "B",
+  "page": 7,
+  "why": "<p>Regularity sets the first radial power while termination sets the highest; together they require <i>0≤ l≤ n-1</i>. Deeper check: Identify the lowest allowed n for f and g orbitals.</p>",
+  "other": {
+   "A": "<p>Hydrogen permits s-states with <i>l=0</i>, including the ground state.</p>",
+   "C": "<p>The principal number includes radial structure and is not identical to <i>l</i>.</p>",
+   "D": "<p>Although energy is <i>n</i>-only, the series still forbids <i>l≥ n</i>.</p>"
+  }
+ },
+ "MCQ-15": {
+  "answer": "D",
+  "page": 7,
+  "why": "<p>Summing <i>2l+1</i> from <i>l=0</i> to <i>n-1</i> gives <i>n<sup>2</sup></i> spatial states; spin doubles the total only afterward. Deeper check: State which interactions can remove parts of this degeneracy.</p>",
+  "other": {
+   "A": "<p>The factor of two is a spin degeneracy and should not be called spatial.</p>",
+   "B": "<p>A shell contains several <i>l</i>-multiplets, so it is not one <i>2n+1</i> representation.</p>",
+   "C": "<p>Each allowed <i>(l,m)</i> labels a state; unordered-pair counting is irrelevant.</p>"
+  }
+ },
+ "MCQ-16": {
+  "answer": "C",
+  "page": 7,
+  "why": "<p>The inverse-square angular term admits powers <i>r<sup>l</sup></i> and <i>r<sup>−l-1</sup></i>; regularity and normalizability select <i>r<sup>l</sup></i>. Deeper check: Relate the conclusion to hyperfine or finite-nuclear-size sensitivity without calculating those corrections.</p>",
+  "other": {
+   "A": "<p>The negative-power branch diverges too strongly at the origin and is rejected.</p>",
+   "B": "<p>Only an s-state with <i>l=0</i> may approach a nonzero constant.</p>",
+   "D": "<p>The amplitude equation determines <i>r<sup>l</sup></i>; volume and squaring enter later when forming probability.</p>"
+  }
+ },
+ "MCQ-17": {
+  "answer": "C",
+  "page": 8,
+  "why": "<p>The complex <i>m=±1</i> harmonics combine with controlled relative phase to make angular dependence proportional to <i>x/r</i>. Deeper check: Compare the state with an incoherent mixture that gives the same <i>L<sub>z</sub></i> probabilities.</p>",
+  "other": {
+   "A": "<p>An <i>L<sub>z</sub></i> projection describes rotation about z, not a classical arrow along x.</p>",
+   "B": "<p>Changing to x orientation requires a unitary rotation or coherent basis change, not a label swap.</p>",
+   "D": "<p>An incoherent mixture lacks the cross term required for the oriented nodal-plane pattern.</p>"
+  }
+ },
+ "MCQ-18": {
+  "answer": "A",
+  "page": 8,
+  "why": "<p>Nonzero inner <i>2s</i> amplitude samples a larger effective nuclear charge inside the <i>1s</i> screening cloud, increasing binding relative to <i>2p</i>. Deeper check: Use the argument to anticipate qualitative s-p ordering at the start of a new period.</p>",
+  "other": {
+   "B": "<p>Adding electron-electron screening destroys rather than enforces the ideal Coulomb l-degeneracy.</p>",
+   "C": "<p>Probability is never negative; <i>2p</i> simply vanishes more strongly in the inner region.</p>",
+   "D": "<p>Both subshells permit the same two spin projections per spatial orbital; spin count is not the cause.</p>"
+  }
+ },
+ "MCQ-19": {
+  "answer": "C",
+  "page": 8,
+  "why": "<p>For <i>l=1</i>, there are <i>2l+1=3</i> spatial orbitals, and each accepts two opposite spin states, giving six. Deeper check: Derive the general capacity <i>2(2l+1)</i> from independent labels.</p>",
+  "other": {
+   "A": "<p>Pauli excludes identical spin orbitals, not opposite-spin occupation of one spatial orbital.</p>",
+   "B": "<p>Eight is a common outer-shell total for s plus p, not the capacity of p alone.</p>",
+   "D": "<p>Ten is the d-subshell capacity and uses <i>l=2</i>, not p.</p>"
+  }
+ },
+ "MCQ-20": {
+  "answer": "D",
+  "page": 9,
+  "why": "<p>Fermion antisymmetry applies to the complete spatial-spin state; a symmetric shared spatial factor pairs with an antisymmetric spin singlet. Deeper check: Explain why lithium begins a new shell even though its nucleus has greater charge than helium.</p>",
+  "other": {
+   "A": "<p>Exclusion is universal for identical electrons and is not switched off in helium.</p>",
+   "B": "<p>The <i>1s</i> orbital has no two permanent signed halves; amplitude phase does not partition particles.</p>",
+   "C": "<p>Quantum occupancy is not a hidden time-sharing mechanism between classical particles.</p>"
+  }
+ },
+ "MCQ-21": {
+  "answer": "C",
+  "page": 9,
+  "why": "<p>In an approximately degenerate p-subshell, parallel-spin antisymmetry and reduced spatial overlap favor singly occupying different orientations before pairing. Deeper check: Predict the analogous comparison between phosphorus and sulfur.</p>",
+  "other": {
+   "A": "<p>Opposite spins may share an orbital; pairing is delayed energetically, not absolutely forbidden.</p>",
+   "B": "<p>In a spherical central field the three m-projections share the same one-particle energy.</p>",
+   "D": "<p>Orbitals are amplitudes rather than nonintersecting classical paths.</p>"
+  }
+ },
+ "MCQ-22": {
+  "answer": "A",
+  "page": 9,
+  "why": "<p>Removing an electron disrupts a compact completed set, while adding one requires a substantially higher state; both processes are energetically costly. Deeper check: Compare the energetic costs of adding an electron to neon and to sodium.</p>",
+  "other": {
+   "B": "<p>Neutrality reduces long-range monopole fields but does not eliminate polarization or all interactions.</p>",
+   "C": "<p>Bound-state amplitudes have tails and no classical hard edge.</p>",
+   "D": "<p>Be and Mg have filled outer s-subshells yet are reactive, so complete low-energy shell structure matters.</p>"
+  }
+ },
+ "MCQ-23": {
+  "answer": "D",
+  "page": 10,
+  "why": "<p>Screening and penetration make 4s and 3d close, with 4s favored at the beginning; their ordering is not the hydrogen n-only rule. Deeper check: Apply the same total-energy logic to copper's approximate <i>3d<sup>10</sup>4s<sup>1</sup></i> configuration.</p>",
+  "other": {
+   "A": "<p>Hydrogen would place lower n below higher n, and many-electron ordering depends on l and occupancy as well.</p>",
+   "B": "<p>The 3d orbital is allowed from <i>n=3</i> and begins filling before 4p.</p>",
+   "C": "<p>Neither subshell has zero or infinite repulsion; small total-energy differences decide.</p>"
+  }
+ },
+ "MCQ-24": {
+  "answer": "A",
+  "page": 10,
+  "why": "<p>The central field replaces pairwise coordinate dependence by an average potential, losing correlated motion and nonspherical fluctuations. Deeper check: Name one computational improvement that retains explicit pair dependence.</p>",
+  "other": {
+   "B": "<p>Spherical symmetry is precisely what preserves useful <i>l,m</i> labels.</p>",
+   "C": "<p>Electrons remain identical fermions, so antisymmetry and exclusion are still essential.</p>",
+   "D": "<p>The approximation is qualitative and does not exactly reproduce all removal energies.</p>"
+  }
+ },
+ "MCQ-25": {
+  "answer": "D",
+  "page": 10,
+  "why": "<p>A wavefunction predicts position probabilities after taking its absolute square; orbital isosurfaces are selected visual summaries, not paths or walls. Deeper check: Contrast a single stationary state with a coherent superposition of two different energies.</p>",
+  "other": {
+   "A": "<p>Stationary quantum states need not assign any definite classical trajectory.</p>",
+   "B": "<p>Wavefunctions have tails beyond common plotting contours, so an isosurface is not a boundary.</p>",
+   "C": "<p>Amplitude phase can be signed or complex while electron charge and Born density retain fixed sign.</p>"
+  }
+ },
+ "MCQ-26": {
+  "answer": "C",
+  "page": 11,
+  "why": "<p>Separating center-of-mass and relative coordinates leaves a one-body Coulomb equation whose inertial parameter is <i>μ=m<sub>e</sub>M/(m<sub>e</sub>+M)</i>. Deeper check: Estimate whether the correction is larger for ordinary hydrogen or a hydrogen isotope with a heavier nucleus.</p>",
+  "other": {
+   "A": "<p>Planck's constant is universal and is not doubled by changing from a fixed-center to a two-body description.</p>",
+   "B": "<p>Recoil changes the length and energy scales slightly; it does not convert proton-electron attraction into repulsion.</p>",
+   "D": "<p>The relative coordinate uses the reduced mass, whereas the summed mass governs only the separated center-of-mass motion.</p>"
+  }
+ },
+ "MCQ-27": {
+  "answer": "A",
+  "page": 11,
+  "why": "<p>Adding a constant to the Hamiltonian shifts all eigenvalues equally and supplies only a common time phase, so energy differences and forces remain fixed. Deeper check: Explain how the ionization threshold should be relabeled after the shift.</p>",
+  "other": {
+   "B": "<p>Eigenvalue numbers do shift by the chosen constant even though observable differences do not.</p>",
+   "C": "<p>Normalizability depends on the spatial solution and separation threshold, not on the arbitrary label assigned to zero.</p>",
+   "D": "<p>A constant energy offset has zero spatial gradient and therefore adds no force at all.</p>"
+  }
+ },
+ "MCQ-28": {
+  "answer": "C",
+  "page": 11,
+  "why": "<p>The identity for the spherical Laplacian is geometric and independent of the particular central potential; only the potential term and resulting spectrum change. Deeper check: Write the reduced radial equation for a three-dimensional isotropic harmonic potential.</p>",
+  "other": {
+   "A": "<p>The inverse-square hydrogen spectrum is special to a Coulomb potential and does not follow from geometry alone.</p>",
+   "B": "<p>Only an s-state has no angular term; nonzero <i>l</i> retains angular kinetic energy.</p>",
+   "D": "<p>Spherical volume geometry is unchanged by replacing one radial potential with another.</p>"
+  }
+ },
+ "MCQ-29": {
+  "answer": "B",
+  "page": 12,
+  "why": "<p>The next coefficient vanishes when the recurrence numerator is zero: <i>α n-1=0</i>. Later coefficients then remain zero. Deeper check: Connect <i>α=1/n</i> to both the spatial decay length and the energy <i>E<sub>n</sub></i>.</p>",
+  "other": {
+   "A": "<p>Termination is multiplicative through the numerator; an additive cancellation <i>α+n=0</i> is not present.</p>",
+   "C": "<p>The permitted value is the reciprocal <i>1/n</i>, not the integer <i>n</i>.</p>",
+   "D": "<p>The denominator at a regular termination point is finite; forcing it to zero would create a singular recurrence.</p>"
+  }
+ },
+ "MCQ-30": {
+  "answer": "D",
+  "page": 12,
+  "why": "<p>The inverse-square sequence accumulates at the continuum threshold: <i>1/n<sup>2</sup>-1/(n+1)<sup>2</sup></i> tends to zero. Deeper check: Use a large-<i>n</i> expansion to find the leading <i>n</i>-dependence of the spacing.</p>",
+  "other": {
+   "A": "<p>Node count changes by one, but the spectral spacing is not a fixed quantum <i>E<sub>R</sub></i>.</p>",
+   "B": "<p>Larger orbitals are more weakly bound, so their adjacent energy differences shrink rather than grow.</p>",
+   "C": "<p>Amplitude sign changes do not make the ordered energy sequence alternate.</p>"
+  }
+ },
+ "MCQ-31": {
+  "answer": "A",
+  "page": 12,
+  "why": "<p>Probability equals density times volume; a thin spherical shell has volume <i>4π r<sup>2</sup>dr</i>. Deeper check: Explain how a detector binned by equal volumes would display the same state differently.</p>",
+  "other": {
+   "B": "<p>The inverse-square force does not multiply the Born density when probabilities are counted.</p>",
+   "C": "<p>Regular s-state amplitudes need not be proportional to radius; the reduced function <i>f=rψ</i> is.</p>",
+   "D": "<p>The angular integral supplies <i>4π</i>, while the Jacobian supplies the separate <i>r<sup>2</sup></i> factor.</p>"
+  }
+ },
+ "MCQ-32": {
+  "answer": "B",
+  "page": 13,
+  "why": "<p>For <i>n=4</i> and <i>l=2</i>, the formula gives <i>4-2-1=1</i>. The two angular nodes are not radial shells. Deeper check: Compare the total nodal count for <i>4s</i>, <i>4p</i>, <i>4d</i>, and <i>4f</i>.</p>",
+  "other": {
+   "A": "<p>The two d-type angular nodes are directional surfaces, not extra spherical radial nodes.</p>",
+   "C": "<p>Principal number distributes node structure between radial and angular parts rather than equaling radial zeros.</p>",
+   "D": "<p>The <i>n=3</i> spatial degeneracy neither applies to <i>n=4</i> nor determines node count.</p>"
+  }
+ },
+ "MCQ-33": {
+  "answer": "C",
+  "page": 13,
+  "why": "<p>For <i>l=3</i>, the projections <i>m=-3,...,3</i> give <i>2l+1=7</i> independent spatial states. Deeper check: List the seven <i>m</i>-values and then state the full electron capacity.</p>",
+  "other": {
+   "A": "<p>The alphabetical position of the label does not equal the projection count.</p>",
+   "B": "<p>The seven values already include positive, zero, and negative projections exactly once.</p>",
+   "D": "<p>Fourteen is the electron capacity after multiplying the seven spatial orbitals by two spin states.</p>"
+  }
+ },
+ "MCQ-34": {
+  "answer": "B",
+  "page": 13,
+  "why": "<p>Relative phase controls constructive or destructive overlap when alternatives lead coherently to the same state or spatial region. Deeper check: Sketch constructive and destructive combinations of two facing lobes.</p>",
+  "other": {
+   "A": "<p>Which-source information destroys the relevant coherence rather than revealing the original phase interference.</p>",
+   "C": "<p>Adding densities discards the cross term where lobe signs can matter.</p>",
+   "D": "<p>A global sign multiplies every amplitude equally and leaves all physical probabilities unchanged.</p>"
+  }
+ },
+ "MCQ-35": {
+  "answer": "D",
+  "page": 14,
+  "why": "<p>A d-state has <i>l=2</i>, so <i>(-1)<sup>2</sup>=+1</i> for every projection and every linear combination within the subshell. Deeper check: Use parity to compare the value of an electric-dipole matrix element between two d-states.</p>",
+  "other": {
+   "A": "<p>Spectroscopic ordering does not alternate parity by energy label; the value follows <i>l</i>.</p>",
+   "B": "<p>All five <i>m</i>-states share the same <i>l</i> and therefore the same inversion eigenvalue.</p>",
+   "C": "<p>Superposing states with the same even parity preserves definite even parity.</p>"
+  }
+ },
+ "MCQ-36": {
+  "answer": "B",
+  "page": 14,
+  "why": "<p>A real <i>p<sub>x</sub></i> amplitude is proportional to <i>x/r</i>, so it vanishes wherever <i>x=0</i>, namely the <i>yz</i>-plane. Deeper check: Express <i>p<sub>x</sub></i> as a coherent combination of the <i>m=±1</i> basis.</p>",
+  "other": {
+   "A": "<p>The <i>xy</i>-plane is the node of <i>p<sub>z</sub></i>; the physical state can be coherently rotated.</p>",
+   "C": "<p>The nodal plane is perpendicular, not parallel, to the orbital axis.</p>",
+   "D": "<p>Unitary rotation carries nodal geometry into new nodal geometry without filling the zero.</p>"
+  }
+ },
+ "MCQ-37": {
+  "answer": "C",
+  "page": 14,
+  "why": "<p>A unitary rotation acts inside the three-dimensional <i>l=1</i> subspace; its matrix elements are the transition amplitudes for new projections. Deeper check: Verify that the squared rotation amplitudes sum to one.</p>",
+  "other": {
+   "A": "<p>Direction cosines can appear in amplitudes, but probabilities require coherent amplitude transformation and squaring.</p>",
+   "B": "<p>Rotating axes changes the angular basis, not the radial Coulomb interaction.</p>",
+   "D": "<p>Projection statistics generally change with axis even though the physical state itself has not been altered.</p>"
+  }
+ },
+ "MCQ-38": {
+  "answer": "B",
+  "page": 15,
+  "why": "<p>The inverse-square angular kinetic contribution dominates near zero and selects regular behavior <i>R<sub>nl</sub>~ r<sup>l</sup></i>. Deeper check: Compare the short-range sensitivity of an s-state and a d-state.</p>",
+  "other": {
+   "A": "<p>The term is kinematic radial bookkeeping, not a new Coulomb source.</p>",
+   "C": "<p>Its <i>1/r<sup>2</sup></i> dependence is strongly nonconstant.</p>",
+   "D": "<p>It is angular kinetic energy and pushes high-<i>l</i> probability outward rather than concentrating it centrally.</p>"
+  }
+ },
+ "MCQ-39": {
+  "answer": "A",
+  "page": 15,
+  "why": "<p>A d-orbital has <i>l=2</i>, and the condition <i>l≤ n-1</i> first permits it at <i>n=3</i>. Deeper check: Identify the lowest allowed n for f and g orbitals.</p>",
+  "other": {
+   "B": "<p>The <i>n=1</i> manifold contains only <i>l=0</i>.</p>",
+   "C": "<p>At <i>n=2</i>, the maximum allowed value is <i>l=1</i>.</p>",
+   "D": "<p>Projection count does not determine principal quantum number.</p>"
+  }
+ },
+ "MCQ-40": {
+  "answer": "A",
+  "page": 15,
+  "why": "<p>The shell has <i>n<sup>2</sup>=16</i> spatial states, and two independent electron-spin projections give <i>32</i>. Deeper check: State which interactions can remove parts of this degeneracy.</p>",
+  "other": {
+   "B": "<p>Sixteen excludes spin by definition in the spatial sum.</p>",
+   "C": "<p>Counting only l-labels ignores their <i>2l+1</i> magnetic multiplicities.</p>",
+   "D": "<p>The <i>n<sup>2</sup></i> result already counts all signed m-values exactly once, so no extra doubling precedes spin.</p>"
+  }
+ },
+ "MCQ-41": {
+  "answer": "B",
+  "page": 15,
+  "why": "<p>Only regular s-orbitals can have nonzero amplitude at <i>r=0</i>; all <i>l&gt;0</i> functions vanish there as <i>r<sup>l</sup></i>. Deeper check: Relate the conclusion to hyperfine or finite-nuclear-size sensitivity without calculating those corrections.</p>",
+  "other": {
+   "A": "<p>Large-l orbitals are suppressed, not enhanced, at the nucleus.</p>",
+   "C": "<p>Equal energies do not imply equal position-space densities or equal contact matrix elements.</p>",
+   "D": "<p>Magnetic projection does not overcome the <i>r<sup>l</sup></i> radial zero for <i>l&gt;0</i>.</p>"
+  }
+ },
+ "MCQ-42": {
+  "answer": "C",
+  "page": 16,
+  "why": "<p>The <i>p<sub>x</sub></i> state contains equal-magnitude <i>m=+1</i> and <i>m=-1</i> amplitudes and no <i>m=0</i> component. Deeper check: Compare the state with an incoherent mixture that gives the same <i>L<sub>z</sub></i> probabilities.</p>",
+  "other": {
+   "A": "<p>Zero is not present in the <i>p<sub>x</sub></i> expansion even though the expectation of <i>L<sub>z</sub></i> is zero.</p>",
+   "B": "<p>Lobe phase does not pick one circulation sign; both projection amplitudes are present.</p>",
+   "D": "<p>The three outcomes are not equally represented because the <i>m=0</i> amplitude vanishes.</p>"
+  }
+ },
+ "MCQ-43": {
+  "answer": "B",
+  "page": 16,
+  "why": "<p>Penetration exposes an electron to less-screened nuclear charge and generally lowers its one-particle energy. Deeper check: Use the argument to anticipate qualitative s-p ordering at the start of a new period.</p>",
+  "other": {
+   "A": "<p>State count does not directly add attraction to each orbital.</p>",
+   "C": "<p>Nodes are zeros or phase changes of amplitude, not charged surfaces.</p>",
+   "D": "<p>Higher l increases centrifugal suppression near the center and usually reduces penetration.</p>"
+  }
+ },
+ "MCQ-44": {
+  "answer": "A",
+  "page": 16,
+  "why": "<p>For <i>l=3</i>, seven spatial projections times two spin projections give <i>2(2l+1)=14</i>. Deeper check: Derive the general capacity <i>2(2l+1)</i> from independent labels.</p>",
+  "other": {
+   "B": "<p>Seven is only the number of spatial orbitals; opposite-spin partners remain allowed.</p>",
+   "C": "<p>Eighteen is not an f capacity and improperly combines unrelated subshells.</p>",
+   "D": "<p>Thirty-two counts all <i>4s,4p,4d,4f</i> states, not the isolated f-subshell.</p>"
+  }
+ },
+ "MCQ-45": {
+  "answer": "C",
+  "page": 17,
+  "why": "<p>The one <i>1s</i> spatial state times two spin projections gives exactly two one-electron spin orbitals; a third identical electron must use another state. Deeper check: Explain why lithium begins a new shell even though its nucleus has greater charge than helium.</p>",
+  "other": {
+   "A": "<p>Wavefunctions are state descriptions, not consumable spatial material.</p>",
+   "B": "<p>Normalization remains positive and does not enforce shell capacity.</p>",
+   "D": "<p>Nuclear attraction persists; exclusion, not disappearance of the Coulomb field, blocks the state.</p>"
+  }
+ },
+ "MCQ-46": {
+  "answer": "C",
+  "page": 17,
+  "why": "<p>Nitrogen can singly occupy all three 2p orbitals, while oxygen's fourth 2p electron must pair, increasing its removal tendency. Deeper check: Predict the analogous comparison between phosphorus and sulfur.</p>",
+  "other": {
+   "A": "<p>Oxygen remains in the second shell and has configuration ending <i>2p<sup>4</sup></i>, not <i>3s<sup>1</sup></i>.</p>",
+   "B": "<p>Nitrogen is half-filled <i>2p<sup>3</sup></i>, not closed <i>2p<sup>6</sup></i>, and oxygen ionizes from 2p.</p>",
+   "D": "<p>Oxygen has the larger nuclear charge; the anomaly arises from repulsion and pairing, not a smaller nucleus.</p>"
+  }
+ },
+ "MCQ-47": {
+  "answer": "D",
+  "page": 17,
+  "why": "<p>A filled s-subshell is not a full n-shell; higher p states remain chemically relevant and the outer electrons are less tightly bound. Deeper check: Compare the energetic costs of adding an electron to neon and to sodium.</p>",
+  "other": {
+   "A": "<p>The paired <i>2s</i> spins are opposite, as exclusion requires.</p>",
+   "B": "<p>Nuclear isotope composition is unrelated to the missing p-shell closure in this argument.</p>",
+   "C": "<p>Noble gases have even closed-shell electron counts, not an odd single-occupancy rule.</p>"
+  }
+ },
+ "MCQ-48": {
+  "answer": "A",
+  "page": 18,
+  "why": "<p>Moving one electron can produce a favorable half-filled d pattern when 4s and 3d total energies are close; configurations require energy comparison. Deeper check: Apply the same total-energy logic to copper's approximate <i>3d<sup>10</sup>4s<sup>1</sup></i> configuration.</p>",
+  "other": {
+   "B": "<p>The five d orbitals receive one electron each, so Pauli exclusion is respected.</p>",
+   "C": "<p>Screened multi-electron atoms do not have hydrogen's exact degeneracy, and the alternatives are not equally weighted.</p>",
+   "D": "<p>The 4s orbital remains part of the state space and is singly occupied rather than disappearing.</p>"
+  }
+ },
+ "MCQ-49": {
+  "answer": "B",
+  "page": 18,
+  "why": "<p>Correlation is revealed when joint behavior or spectral corrections cannot be reproduced by adjusting a single-particle spherical potential. Deeper check: Name one computational improvement that retains explicit pair dependence.</p>",
+  "other": {
+   "A": "<p>The three p projections are a prediction of central rotational symmetry, not evidence against it.</p>",
+   "C": "<p>Normalization is required by quantum mechanics and says nothing specific about correlation.</p>",
+   "D": "<p>The stated s-orbital behavior is already contained in the central-field model.</p>"
+  }
+ },
+ "MCQ-50": {
+  "answer": "C",
+  "page": 18,
+  "why": "<p>For an energy eigenstate, multiplication by <i>e<sup>−iEt/</sup></i><sup>ℏ</sup> changes phase but leaves <i>|Ψ(</i> <b><i>r</i></b> <i>,t)|<sup>2</sup></i> unchanged. Deeper check: Contrast a single stationary state with a coherent superposition of two different energies.</p>",
+  "other": {
+   "A": "<p>Quantum phase evolution continues even when energy is sharp.</p>",
+   "B": "<p>No compensating radial-angular oscillation is required; the entire spatial function receives one phase.</p>",
+   "D": "<p>The constancy follows exactly from the state form, not from an ensemble average over hidden periods.</p>"
+  }
+ },
+ "FRQ-01": {
+  "page": 19,
+  "why": "<p><b>(a)</b> The model fixes the proton, treats the electron nonrelativistically, neglects spin and magnetic interactions, and treats the nucleus as pointlike. It also omits radiative effects. Since zero means separated particles at rest, <i>E&lt;0</i> identifies a bound state requiring positive ionization energy.</p><p><b>(b)</b> Set <i>Ψ(</i> <b><i>r</i></b> <i>,t)=ψ(</i> <b><i>r</i></b> <i>)e<sup>−iEt/</sup></i><sup>ℏ</sup>. The time derivative gives <i>EΨ</i>, so cancellation of the nonzero time factor yields <i>[-</i>ℏ<i><sup>2</sup></i> ∇ <i><sup>2</sup>/(2m<sub>e</sub>)-κ/r]ψ=Eψ</i>. The spatial probability density is therefore constant in time.</p><p><b>(c)</b> Center-of-mass separation replaces <i>m<sub>e</sub></i> by <i>μ=m<sub>e</sub>M/(m<sub>e</sub>+M)</i>. Thus <i>a<sub>0</sub>=</i>ℏ<i><sup>2</sup>/(μκ)</i> becomes slightly smaller and <i>E<sub>R</sub>=μκ<sup>2</sup>/(2</i>ℏ<i><sup>2</sup>)</i> slightly larger than the fixed-nucleus values. The correction shrinks as <i>M</i> grows.</p><p><b>(d)</b> Fine-structure splitting is absent because the Hamiltonian omits relativity and spin-orbit coupling. Hyperfine splitting additionally needs nuclear spin and magnetic moments; the Lamb shift needs quantum electrodynamic radiative effects. Observing such splittings tests physics outside the stated approximation.</p>",
+  "review": "<ul><li><b>Part (a), 3 points:</b> For Hamiltonian audit and recoil: 1 point for the controlling physical assumption; 1 point for definitions tied to the scenario; 1 point for the stated part-(a) conclusion.</li><li><b>Part (b), 3 points:</b> For Hamiltonian audit and recoil: 1 point for a valid starting equation; 1 point for the intermediate algebra or state counting; 1 point for the requested part-(b) result.</li><li><b>Part (c), 3 points:</b> For Hamiltonian audit and recoil: 1 point for the numerical, nodal, symmetry, or energy evaluation; 1 point for an independent check; 1 point for the physical interpretation.</li><li><b>Part (d), 3 points:</b> For Hamiltonian audit and recoil: 1 point for changing the specified condition; 1 point for the justified consequence; 1 point for naming the approximation or measurement that tests it.</li></ul><h4>Acceptable alternatives</h4><p>Using Gaussian-style notation with <i>e<sup>2</sup></i> in place of <i>κ</i> is acceptable if no extra <i>4πε<sub>0</sub></i> is inserted. A center-of-mass derivation may state the same reduced-mass result. An equivalent convention, basis, diagram, or normalized representation earns full credit when it is declared and used consistently.</p><h4>Common errors</h4><p>Common failures include calling negative total energy negative kinetic energy, treating a stationary state as a circular orbit, or adding recoil while still using <i>m<sub>e</sub></i> in the derived scales.</p>"
+ },
+ "FRQ-02": {
+  "page": 20,
+  "why": "<p><b>(a)</b> For a spherical function, ∇ <i><sup>2</sup>ψ=r<sup>−1</sup>d<sup>2</sup>(rψ)/dr<sup>2</sup>=f''/r</i>. Multiplying the Schrödinger equation by <i>r</i> gives <i>-</i>ℏ<i><sup>2</sup>f''/(2m<sub>e</sub>)-κ f/r=Ef</i>. Regularity requires <i>f(0)=0</i>; a bound state also has <i>f→0</i> at infinity.</p><p><b>(b)</b> With <i>a<sub>0</sub>=</i>ℏ<i><sup>2</sup>/(m<sub>e</sub>κ)</i>, <i>E<sub>R</sub>=m<sub>e</sub>κ<sup>2</sup>/(2</i>ℏ<i><sup>2</sup>)</i>, <i>ρ=r/a<sub>0</sub></i>, and <i>ε=E/E<sub>R</sub></i>, substitution gives <i>d<sup>2</sup>f/dρ<sup>2</sup>=-(ε+2/ρ)f</i>. All dimensional constants have been absorbed into the two natural scales.</p><p><b>(c)</b> A regular s-wave may have <i>ψ(r)=ψ(0)+O(r)</i>. Multiplication by <i>r</i> then gives <i>f(r)=rψ(0)+O(r<sup>2</sup>)</i>, which vanishes linearly. Confusing <i>f</i> with <i>ψ</i> would incorrectly erase the finite <i>1s</i> density at the nucleus.</p><p><b>(d)</b> The geometric identity for the radial Laplacian, the definition <i>f=rψ</i>, the regular origin condition, and the radial norm all survive. The term <i>-κ/r</i>, the Bohr and Rydberg scales, and the inverse-square spectrum do not; they must be replaced using the actual <i>V(r)</i>.</p>",
+  "review": "<ul><li><b>Part (a), 3 points:</b> For Spherical reduction and boundary data: 1 point for the controlling physical assumption; 1 point for definitions tied to the scenario; 1 point for the stated part-(a) conclusion.</li><li><b>Part (b), 3 points:</b> For Spherical reduction and boundary data: 1 point for a valid starting equation; 1 point for the intermediate algebra or state counting; 1 point for the requested part-(b) result.</li><li><b>Part (c), 3 points:</b> For Spherical reduction and boundary data: 1 point for the numerical, nodal, symmetry, or energy evaluation; 1 point for an independent check; 1 point for the physical interpretation.</li><li><b>Part (d), 3 points:</b> For Spherical reduction and boundary data: 1 point for changing the specified condition; 1 point for the justified consequence; 1 point for naming the approximation or measurement that tests it.</li></ul><h4>Acceptable alternatives</h4><p>A derivation performed directly with <i>ψ</i> and its first-derivative radial equation earns full credit when it gives the same regularity and normalization conditions. An equivalent convention, basis, diagram, or normalized representation earns full credit when it is declared and used consistently.</p><h4>Common errors</h4><p>Typical errors are omitting the factor of <i>r</i> when multiplying the equation, imposing <i>ψ(0)=0</i> on all s-states, or assuming every central potential has hydrogen energies.</p>"
+ },
+ "FRQ-03": {
+  "page": 21,
+  "why": "<p><b>(a)</b> Localization over <i>a</i> gives momentum scale ℏ<i>/a</i> and kinetic scale ℏ<i><sup>2</sup>/(2m<sub>e</sub>a<sup>2</sup>)</i>. Coulomb attraction contributes approximately <i>-κ/a</i>. Their different powers guarantee an optimal finite scale rather than collapse within the nonrelativistic model.</p><p><b>(b)</b> Minimizing <i>E(a)=</i>ℏ<i><sup>2</sup>/(2m<sub>e</sub>a<sup>2</sup>)-κ/a</i> gives <i>-</i>ℏ<i><sup>2</sup>/(m<sub>e</sub>a<sup>3</sup>)+κ/a<sup>2</sup>=0</i>, hence <i>a=a<sub>0</sub>=</i>ℏ<i><sup>2</sup>/(m<sub>e</sub>κ)</i>. Substitution yields <i>E=-m<sub>e</sub>κ<sup>2</sup>/(2</i>ℏ<i><sup>2</sup>)=-E<sub>R</sub></i>.</p><p><b>(c)</b> The expression ℏ<i><sup>2</sup>/(m<sub>e</sub>κ)</i> has length units, and <i>m<sub>e</sub>κ<sup>2</sup>/</i>ℏ<i><sup>2</sup></i> has energy units. At the optimum, the kinetic estimate is <i>κ/(2a<sub>0</sub>)</i> while the potential is <i>-κ/a<sub>0</sub></i>, leaving total energy <i>-κ/(2a<sub>0</sub>)</i>.</p><p><b>(d)</b> Replacing <i>κ</i> by <i>2κ</i> makes the radius <i>a<sub>0</sub>/2</i> and makes <i>E<sub>R</sub></i> four times larger. Stronger attraction both compresses the state and increases binding quadratically, within the assumptions that relativity and finite-size effects remain negligible.</p>",
+  "review": "<ul><li><b>Part (a), 3 points:</b> For Atomic scales from balance: 1 point for the controlling physical assumption; 1 point for definitions tied to the scenario; 1 point for the stated part-(a) conclusion.</li><li><b>Part (b), 3 points:</b> For Atomic scales from balance: 1 point for a valid starting equation; 1 point for the intermediate algebra or state counting; 1 point for the requested part-(b) result.</li><li><b>Part (c), 3 points:</b> For Atomic scales from balance: 1 point for the numerical, nodal, symmetry, or energy evaluation; 1 point for an independent check; 1 point for the physical interpretation.</li><li><b>Part (d), 3 points:</b> For Atomic scales from balance: 1 point for changing the specified condition; 1 point for the justified consequence; 1 point for naming the approximation or measurement that tests it.</li></ul><h4>Acceptable alternatives</h4><p>An uncertainty-principle argument with a dimensionless coefficient near unity is acceptable for part (a); exact recovery requires the stated variational form and its derivative. An equivalent convention, basis, diagram, or normalized representation earns full credit when it is declared and used consistently.</p><h4>Common errors</h4><p>Frequent mistakes include balancing instead of minimizing and losing the factor two, mixing the chapter's <i>e<sup>2</sup></i> notation with SI <i>κ</i>, or claiming both scales vary linearly with charge product.</p>"
+ },
+ "FRQ-04": {
+  "page": 21,
+  "why": "<p><b>(a)</b> For <i>E&lt;0</i>, the far-region equation has decaying and growing exponentials; <i>e<sup>−αρ</sup></i> isolates the desired decay with <i>α&gt;0</i>. The reduced radial function must vanish at the origin, so its regular series begins with <i>ρ<sup>1</sup></i>, not a constant.</p><p><b>(b)</b> At <i>k=1</i>, <i>a<sub>2</sub>=2(α-1)a<sub>1</sub>/(1·2)</i>. For <i>α=1/2</i>, <i>a<sub>2</sub>=-1/2</i>. At <i>k=2</i>, the numerator <i>2(α k-1)</i> vanishes, so the series ends and <i>f=e<sup>−ρ/2</sup>(ρ-ρ<sup>2</sup>/2)</i>.</p><p><b>(c)</b> At large order the recurrence approaches coefficients of a growing exponential. The infinite polynomial factor behaves roughly as <i>e<sup>2αρ</sup></i>, which multiplied by <i>e<sup>−αρ</sup></i> grows as <i>e<sup>+αρ</sup></i>. Its norm diverges, so formal local convergence is insufficient.</p><p><b>(d)</b> Ending at degree <i>n</i> requires <i>α n=1</i>, hence <i>α=1/n</i>. Since <i>ε=-α<sup>2</sup></i>, <i>E<sub>n</sub>=-E<sub>R</sub>/n<sup>2</sup></i>. As <i>n</i> increases, the levels accumulate from below at <i>E=0</i>, the ionization threshold adjoining continuum states.</p>",
+  "review": "<ul><li><b>Part (a), 3 points:</b> For Series recurrence and energy quantization: 1 point for the controlling physical assumption; 1 point for definitions tied to the scenario; 1 point for the stated part-(a) conclusion.</li><li><b>Part (b), 3 points:</b> For Series recurrence and energy quantization: 1 point for a valid starting equation; 1 point for the intermediate algebra or state counting; 1 point for the requested part-(b) result.</li><li><b>Part (c), 3 points:</b> For Series recurrence and energy quantization: 1 point for the numerical, nodal, symmetry, or energy evaluation; 1 point for an independent check; 1 point for the physical interpretation.</li><li><b>Part (d), 3 points:</b> For Series recurrence and energy quantization: 1 point for changing the specified condition; 1 point for the justified consequence; 1 point for naming the approximation or measurement that tests it.</li></ul><h4>Acceptable alternatives</h4><p>Starting the polynomial for <i>ψ</i> rather than <i>f</i> is acceptable if the shifted powers and recurrence are handled consistently. An equivalent convention, basis, diagram, or normalized representation earns full credit when it is declared and used consistently.</p><h4>Common errors</h4><p>Common errors are assuming the exponential alone guarantees normalization, setting the recurrence denominator to zero, or forgetting that <i>α</i> is positive for the selected decaying branch.</p>"
+ },
+ "FRQ-05": {
+  "page": 22,
+  "why": "<p><b>(a)</b> Using <i>ρ=r/a<sub>0</sub></i>, the shapes are <i>e<sup>−ρ</sup></i>, <i>(1-ρ/2)e<sup>−ρ/2</sup></i>, and <i>(1-2ρ/3+2ρ<sup>2</sup>/27)e<sup>−ρ/3</sup></i>. Their radial-node counts are respectively zero, one, and two; normalization constants do not change the zeros.</p><p><b>(b)</b> The <i>1s</i> point density is proportional to <i>e<sup>−2r/a</sup><sub>0</sub></i> and is largest at <i>r=0</i>. Equal shell widths sample <i>P<sub>r</sub> ∝ r<sup>2</sup>e<sup>−2r/a</sup><sub>0</sub></i>. Differentiation gives a nonzero maximum at <i>r=a<sub>0</sub></i>, while the shell probability vanishes at the origin.</p><p><b>(c)</b> Crossing the <i>2s</i> node reverses the amplitude phase. The Born density remains nonnegative and merely reaches zero on the nodal sphere. The two regions are not oppositely charged, and the node does not describe a forbidden classical wall.</p><p><b>(d)</b> A shell histogram for <i>1s</i> has one radial peak and no internal zero except at the endpoints. The <i>2s</i> histogram has an exact zero at <i>r=2a<sub>0</sub></i> separating an inner and an outer probability maximum. Repeated position measurements reveal that nodal structure.</p>",
+  "review": "<ul><li><b>Part (a), 3 points:</b> For First three s-states and radial probability: 1 point for the controlling physical assumption; 1 point for definitions tied to the scenario; 1 point for the stated part-(a) conclusion.</li><li><b>Part (b), 3 points:</b> For First three s-states and radial probability: 1 point for a valid starting equation; 1 point for the intermediate algebra or state counting; 1 point for the requested part-(b) result.</li><li><b>Part (c), 3 points:</b> For First three s-states and radial probability: 1 point for the numerical, nodal, symmetry, or energy evaluation; 1 point for an independent check; 1 point for the physical interpretation.</li><li><b>Part (d), 3 points:</b> For First three s-states and radial probability: 1 point for changing the specified condition; 1 point for the justified consequence; 1 point for naming the approximation or measurement that tests it.</li></ul><h4>Acceptable alternatives</h4><p>Equivalent normalized Laguerre-polynomial forms are acceptable, provided the radius convention and node positions are made explicit. An equivalent convention, basis, diagram, or normalized representation earns full credit when it is declared and used consistently.</p><h4>Common errors</h4><p>Errors include plotting <i>|ψ|<sup>2</sup></i> as if it were probability per unit radius, counting a sign reversal as negative probability, or inferring node number from the exponential alone.</p>"
+ },
+ "FRQ-06": {
+  "page": 23,
+  "why": "<p><b>(a)</b> At a point along any chosen direction, orbital angular momentum about that direction has zero projection. Rotating the laboratory axis onto the detected direction makes the overlap ⟨ <i>l,0|R|l,m</i>⟩ the angular amplitude. The full set is represented by spherical harmonics.</p><p><b>(b)</b> For <i>l=1,m=0</i>, <i>Y<sub>10</sub>=√(3/(4π))cosθ</i> in a standard convention. Hence the directional density is <i>3cos<sup>2</sup>θ/(4π)</i>, integrates to one over solid angle, vanishes at the equator, and peaks along both z directions.</p><p><b>(c)</b> A rotation to x produces a real <i>p<sub>x</sub></i> amplitude proportional to <i>sinθcosφ=x/r</i>. The nodal plane becomes <i>x=0</i>, the yz-plane, and the two phase-opposed lobes point along positive and negative x.</p><p><b>(d)</b> The pure <i>p<sub>x</sub></i> state has a fixed relative phase between <i>m=±1</i> and therefore a directional cross term producing x-oriented lobes. An incoherent equal mixture gives the same <i>L<sub>z</sub></i> probabilities but an azimuthally symmetric position distribution with that cross term absent.</p>",
+  "review": "<ul><li><b>Part (a), 3 points:</b> For Rotations determine angular amplitudes: 1 point for the controlling physical assumption; 1 point for definitions tied to the scenario; 1 point for the stated part-(a) conclusion.</li><li><b>Part (b), 3 points:</b> For Rotations determine angular amplitudes: 1 point for a valid starting equation; 1 point for the intermediate algebra or state counting; 1 point for the requested part-(b) result.</li><li><b>Part (c), 3 points:</b> For Rotations determine angular amplitudes: 1 point for the numerical, nodal, symmetry, or energy evaluation; 1 point for an independent check; 1 point for the physical interpretation.</li><li><b>Part (d), 3 points:</b> For Rotations determine angular amplitudes: 1 point for changing the specified condition; 1 point for the justified consequence; 1 point for naming the approximation or measurement that tests it.</li></ul><h4>Acceptable alternatives</h4><p>Any consistent spherical-harmonic phase convention is acceptable; observable densities and nodes must agree after the corresponding coefficient changes. An equivalent convention, basis, diagram, or normalized representation earns full credit when it is declared and used consistently.</p><h4>Common errors</h4><p>Common errors are treating a rotation as relabeling probabilities, identifying <i>p<sub>x</sub></i> with a single <i>L<sub>z</sub></i> eigenstate, or claiming the lobe sign is measurable without interference.</p>"
+ },
+ "FRQ-07": {
+  "page": 24,
+  "why": "<p><b>(a)</b> Spherical harmonics obey <i>Y<sub>lm</sub>(-</i> <b><i>r</i></b> <i>̂)=(-1)<sup>l</sup>Y<sub>lm</sub>(</i> <b><i>r</i></b> <i>̂)</i>. Thus s with <i>l=0</i> is even, p with <i>l=1</i> is odd, and d with <i>l=2</i> is even. The radial factor depends only on positive <i>r</i>.</p><p><b>(b)</b> A real p amplitude is proportional to one Cartesian coordinate divided by <i>r</i>, so inversion reverses its sign. Its plane through the nucleus where that coordinate vanishes is an angular node. Opposite lobes carry opposite phase but equal-sign probability density.</p><p><b>(c)</b> The dipole operator is odd. The total integrand is even for opposite-parity state pairs, so s-p and p-d are not forbidden by parity. For s-d, even times odd times even is odd, and the integral over symmetric space vanishes.</p><p><b>(d)</b> Parity depends only on <i>l</i>, which labels the entire rotation multiplet. All m states in that multiplet acquire the same factor, so any coherent real linear combination also has that factor. Rotating axes cannot change inversion symmetry.</p>",
+  "review": "<ul><li><b>Part (a), 3 points:</b> For Parity and angular nodes: 1 point for the controlling physical assumption; 1 point for definitions tied to the scenario; 1 point for the stated part-(a) conclusion.</li><li><b>Part (b), 3 points:</b> For Parity and angular nodes: 1 point for a valid starting equation; 1 point for the intermediate algebra or state counting; 1 point for the requested part-(b) result.</li><li><b>Part (c), 3 points:</b> For Parity and angular nodes: 1 point for the numerical, nodal, symmetry, or energy evaluation; 1 point for an independent check; 1 point for the physical interpretation.</li><li><b>Part (d), 3 points:</b> For Parity and angular nodes: 1 point for changing the specified condition; 1 point for the justified consequence; 1 point for naming the approximation or measurement that tests it.</li></ul><h4>Acceptable alternatives</h4><p>A direct variable-change proof in the spatial integral is acceptable instead of invoking named selection rules. An equivalent convention, basis, diagram, or normalized representation earns full credit when it is declared and used consistently.</p><h4>Common errors</h4><p>Errors include assigning parity from m, claiming a sign change gives negative probability, or treating parity permission as proof that every geometrically allowed matrix element is nonzero.</p>"
+ },
+ "FRQ-08": {
+  "page": 25,
+  "why": "<p><b>(a)</b> After division by <i>F<sub>l</sub>Y<sub>lm</sub></i>, one side depends only on radius and the other only on angles. Equality for every independent <i>r,θ,φ</i> is possible only if both equal one constant. Rotational eigenfunctions label that constant by the integer <i>l</i>.</p><p><b>(b)</b> The angular Laplacian satisfies ∇ <i><sub>Ω</sub><sup>2</sup>Y<sub>lm</sub>=-l(l+1)Y<sub>lm</sub></i>. The radial equation is <i>r<sup>−1</sup>d<sup>2</sup>(rF<sub>l</sub>)/dr<sup>2</sup>=-(2m<sub>e</sub>/</i>ℏ<i><sup>2</sup>)[E+κ/r-l(l+1)</i>ℏ<i><sup>2</sup>/(2m<sub>e</sub>r<sup>2</sup>)]F<sub>l</sub></i>.</p><p><b>(c)</b> Keeping the most singular angular term and trying <i>F<sub>l</sub>~ r<sup>s</sup></i> gives <i>s(s+1)=l(l+1)</i>. The branches are <i>s=l</i> and <i>s=-l-1</i>. Regularity and square integrability select <i>F<sub>l</sub>~ r<sup>l</sup></i>.</p><p><b>(d)</b> The positive inverse-square term is angular kinetic energy written as an effective radial barrier, not an extra electric repulsion. An s-amplitude may remain finite at zero, whereas a d-amplitude vanishes as <i>r<sup>2</sup></i>, greatly reducing contact probability.</p>",
+  "review": "<ul><li><b>Part (a), 3 points:</b> For Separation constant and centrifugal term: 1 point for the controlling physical assumption; 1 point for definitions tied to the scenario; 1 point for the stated part-(a) conclusion.</li><li><b>Part (b), 3 points:</b> For Separation constant and centrifugal term: 1 point for a valid starting equation; 1 point for the intermediate algebra or state counting; 1 point for the requested part-(b) result.</li><li><b>Part (c), 3 points:</b> For Separation constant and centrifugal term: 1 point for the numerical, nodal, symmetry, or energy evaluation; 1 point for an independent check; 1 point for the physical interpretation.</li><li><b>Part (d), 3 points:</b> For Separation constant and centrifugal term: 1 point for changing the specified condition; 1 point for the justified consequence; 1 point for naming the approximation or measurement that tests it.</li></ul><h4>Acceptable alternatives</h4><p>A derivation from the <i>L<sup>2</sup></i> operator eigenvalue rather than direct angular differentiation is fully acceptable. An equivalent convention, basis, diagram, or normalized representation earns full credit when it is declared and used consistently.</p><h4>Common errors</h4><p>Common mistakes are replacing <i>l(l+1)</i> by <i>l<sup>2</sup></i>, choosing the singular radial branch, or interpreting the pseudopotential as a new charged particle.</p>"
+ },
+ "FRQ-09": {
+  "page": 26,
+  "why": "<p><b>(a)</b> The regular branch behaves as <i>F<sub>l</sub>~ r<sup>l</sup></i>, so the reduced function <i>rF<sub>l</sub></i> begins as <i>r<sup>l+1</sup></i>. Accordingly coefficients below <i>a<sub>l+1</sub></i> vanish and <i>a<sub>l+1</sub></i> supplies the arbitrary normalization seed; the singular recurrence branch is rejected.</p><p><b>(b)</b> A generic series rebuilds a growing exponential. Termination at <i>k=n</i> requires <i>α n=1</i>. With <i>ε=-α<sup>2</sup></i>, the allowed energy is <i>E<sub>n</sub>=-E<sub>R</sub>/n<sup>2</sup></i>, and the last power cannot precede the first.</p><p><b>(c)</b> Since <i>l+1≤ n</i>, <i>l=0,...,n-1</i>, while <i>m=-l,...,l</i>. For <i>n=3</i>, the allowed multiplets are <i>3s</i> with one m value, <i>3p</i> with three, and <i>3d</i> with five.</p><p><b>(d)</b> Integer l, the <i>2l+1</i> projections, separation in a spherical potential, and near-origin <i>r<sup>l</sup></i> behavior are broadly central-potential results. The exact <i>E<sub>n</sub>=-E<sub>R</sub>/n<sup>2</sup></i> law and degeneracy among all l for fixed n are special to <i>V=-κ/r</i>.</p>",
+  "review": "<ul><li><b>Part (a), 3 points:</b> For General recurrence and quantum-number restrictions: 1 point for the controlling physical assumption; 1 point for definitions tied to the scenario; 1 point for the stated part-(a) conclusion.</li><li><b>Part (b), 3 points:</b> For General recurrence and quantum-number restrictions: 1 point for a valid starting equation; 1 point for the intermediate algebra or state counting; 1 point for the requested part-(b) result.</li><li><b>Part (c), 3 points:</b> For General recurrence and quantum-number restrictions: 1 point for the numerical, nodal, symmetry, or energy evaluation; 1 point for an independent check; 1 point for the physical interpretation.</li><li><b>Part (d), 3 points:</b> For General recurrence and quantum-number restrictions: 1 point for changing the specified condition; 1 point for the justified consequence; 1 point for naming the approximation or measurement that tests it.</li></ul><h4>Acceptable alternatives</h4><p>Equivalent indexing that begins the polynomial at zero is acceptable if the correspondence between the polynomial power and <i>rF<sub>l</sub></i> is stated. An equivalent convention, basis, diagram, or normalized representation earns full credit when it is declared and used consistently.</p><h4>Common errors</h4><p>Errors include reading a zero denominator as a termination condition, allowing <i>l=n</i>, or exporting the Coulomb energy degeneracy to every central field.</p>"
+ },
+ "FRQ-10": {
+  "page": 26,
+  "why": "<p><b>(a)</b> The allowed l-values are zero through three. Their multiplicities are <i>1,3,5,7</i>, whose sum is <i>16=n<sup>2</sup></i>. This count includes every signed m-value once and excludes intrinsic spin.</p><p><b>(b)</b> Two spin projections double the one-electron state count to 32. In a hypothetical independent-particle shell, Pauli exclusion would let at most one electron occupy each spin orbital, so the same number is also the capacity; it is not the spatial degeneracy.</p><p><b>(c)</b> For example, <i>p<sub>x</sub>=-(|l=1,m=+1</i>⟩<i>-|l=1,m=-1</i>⟩<i>)/√(2)</i> in one convention. Both components have the same ideal Coulomb energy, so their common time phase factors out and the oriented superposition remains stationary.</p><p><b>(d)</b> A magnetic field can distinguish m and spin projection; spin-orbit coupling distinguishes coupled total angular momentum; a nonspherical electric field can mix and split m or l states. Relativistic and radiative corrections also remove parts of the accidental n-only Coulomb degeneracy.</p>",
+  "review": "<ul><li><b>Part (a), 3 points:</b> For Degeneracy and state counting: 1 point for the controlling physical assumption; 1 point for definitions tied to the scenario; 1 point for the stated part-(a) conclusion.</li><li><b>Part (b), 3 points:</b> For Degeneracy and state counting: 1 point for a valid starting equation; 1 point for the intermediate algebra or state counting; 1 point for the requested part-(b) result.</li><li><b>Part (c), 3 points:</b> For Degeneracy and state counting: 1 point for the numerical, nodal, symmetry, or energy evaluation; 1 point for an independent check; 1 point for the physical interpretation.</li><li><b>Part (d), 3 points:</b> For Degeneracy and state counting: 1 point for changing the specified condition; 1 point for the justified consequence; 1 point for naming the approximation or measurement that tests it.</li></ul><h4>Acceptable alternatives</h4><p>State counting via the identity <i>Σ<sub>l=0</sub><sup>n-1</sup>(2l+1)=n<sup>2</sup></i> or by explicitly listing every multiplet is acceptable. An equivalent convention, basis, diagram, or normalized representation earns full credit when it is declared and used consistently.</p><h4>Common errors</h4><p>Typical errors are doubling signed m-values twice, counting spin inside <i>n<sup>2</sup></i>, or asserting that a superposition of nondegenerate energies would have a stationary density.</p>"
+ },
+ "FRQ-11": {
+  "page": 27,
+  "why": "<p><b>(a)</b> The radial-node formula gives two for <i>3s</i>, one for <i>3p</i>, and zero for <i>3d</i>. Their regular small-radius powers are respectively <i>r<sup>0</sup>,r<sup>1</sup>,r<sup>2</sup></i>. All three have the same ideal Coulomb energy despite their distinct spatial structure.</p><p><b>(b)</b> A radial node is a spherical zero; an angular node is a direction-defined surface through the center. A signed amplitude drawing flips color across a node, while a probability plot loses sign but retains the zero. Typical isosurfaces omit exact normalization and long tails.</p><p><b>(c)</b> The real <i>2p<sub>x</sub></i> orbital is a coherent superposition of <i>m=+1</i> and <i>m=-1</i>, so an <i>L<sub>z</sub></i> measurement can yield either projection. Both components share <i>l=1</i>, so <i>L<sup>2</sup></i> remains sharp with eigenvalue <i>2</i>ℏ<i><sup>2</sup></i>.</p><p><b>(d)</b> Short-range sensitivity decreases <i>3s&gt;3p&gt;3d</i>. The s-amplitude can be finite at the center, p vanishes linearly, and d quadratically. Equal unperturbed energies do not imply equal matrix elements of a localized perturbation.</p>",
+  "review": "<ul><li><b>Part (a), 3 points:</b> For Orbital gallery and node audit: 1 point for the controlling physical assumption; 1 point for definitions tied to the scenario; 1 point for the stated part-(a) conclusion.</li><li><b>Part (b), 3 points:</b> For Orbital gallery and node audit: 1 point for a valid starting equation; 1 point for the intermediate algebra or state counting; 1 point for the requested part-(b) result.</li><li><b>Part (c), 3 points:</b> For Orbital gallery and node audit: 1 point for the numerical, nodal, symmetry, or energy evaluation; 1 point for an independent check; 1 point for the physical interpretation.</li><li><b>Part (d), 3 points:</b> For Orbital gallery and node audit: 1 point for changing the specified condition; 1 point for the justified consequence; 1 point for naming the approximation or measurement that tests it.</li></ul><h4>Acceptable alternatives</h4><p>Any equivalent real-orbital phase convention is acceptable, and angular-node descriptions may use either Cartesian planes or spherical-harmonic language. An equivalent convention, basis, diagram, or normalized representation earns full credit when it is declared and used consistently.</p><h4>Common errors</h4><p>Common errors are counting angular nodes as radial nodes, treating orbital contour surfaces as walls, or claiming equal energy forces identical probability density.</p>"
+ },
+ "FRQ-12": {
+  "page": 28,
+  "why": "<p><b>(a)</b> The Hamiltonian is <i>Σ<sub>i=1</sub><sup>2</sup>[-</i>ℏ<i><sup>2</sup></i> ∇ <i><sub>i</sub><sup>2</sup>/(2m<sub>e</sub>)-2κ/r<sub>i</sub>]+κ/r<sub>12</sub></i>. The last term depends on both electron coordinates through <i>r<sub>12</sub>=|</i> <b><i>r</i></b><i><sub>1</sub>-</i> <b><i>r</i></b><i><sub>2</sub>|</i>, coupling their motions.</p><p><b>(b)</b> A simple product makes each coordinate respond only to its own one-particle factor, but <i>1/r<sub>12</sub></i> cannot be written as a sum of a function of <b><i>r</i></b><i><sub>1</sub></i> and a function of <b><i>r</i></b><i><sub>2</sub></i>. Exact motion therefore correlates the conditional distribution of one electron with the other's position.</p><p><b>(c)</b> Both electrons may use the symmetric <i>1s(</i> <b><i>r</i></b><i><sub>1</sub>)1s(</i> <b><i>r</i></b><i><sub>2</sub>)</i> spatial factor if their spin state is the antisymmetric singlet. The complete fermion state changes sign under particle exchange, and the two occupied spin orbitals differ by spin projection.</p><p><b>(d)</b> A central-field model replaces the other electron by an average spherical charge distribution, yielding effective one-electron orbitals. It can capture screening but misses instantaneous avoidance and detailed pair correlation; the exact energy and joint detection distribution therefore differ.</p>",
+  "review": "<ul><li><b>Part (a), 3 points:</b> For Helium and the failure of exact separation: 1 point for the controlling physical assumption; 1 point for definitions tied to the scenario; 1 point for the stated part-(a) conclusion.</li><li><b>Part (b), 3 points:</b> For Helium and the failure of exact separation: 1 point for a valid starting equation; 1 point for the intermediate algebra or state counting; 1 point for the requested part-(b) result.</li><li><b>Part (c), 3 points:</b> For Helium and the failure of exact separation: 1 point for the numerical, nodal, symmetry, or energy evaluation; 1 point for an independent check; 1 point for the physical interpretation.</li><li><b>Part (d), 3 points:</b> For Helium and the failure of exact separation: 1 point for changing the specified condition; 1 point for the justified consequence; 1 point for naming the approximation or measurement that tests it.</li></ul><h4>Acceptable alternatives</h4><p>Atomic units or the chapter's <i>e<sup>2</sup></i> notation are acceptable when the sign and every pair interaction are clear. An equivalent convention, basis, diagram, or normalized representation earns full credit when it is declared and used consistently.</p><h4>Common errors</h4><p>Errors include omitting the repulsive term, saying opposite spins make electrons distinguishable, or claiming a mean field exactly reproduces their joint probability.</p>"
+ },
+ "FRQ-13": {
+  "page": 29,
+  "why": "<p><b>(a)</b> For fixed l there are <i>2l+1</i> magnetic spatial states, and each has two spin projections. Exclusion allows one electron per complete spin orbital, so capacities are 2 for s, 6 for p, and 10 for d.</p><p><b>(b)</b> The single <i>1s</i> spatial orbital can pair opposite spins. Once both spin orbitals are filled, a third electron cannot occupy an identical complete state and must move to a higher orbital. Increased nuclear attraction does not override fermion antisymmetry.</p><p><b>(c)</b> A <i>2s</i> amplitude can penetrate the <i>1s</i> cloud and remain nonzero near the center, whereas <i>2p~ r</i> is suppressed. The penetrating electron samples less-screened nuclear charge, so screening lifts hydrogen's equal-n degeneracy and lowers <i>2s</i> relative to <i>2p</i>.</p><p><b>(d)</b> Removing the weakly bound <i>2s</i> electron leaves the compact <i>1s<sup>2</sup></i> ion. Those electrons experience less screening from the removed outer electron and remain tightly bound. Exact ionization energies require correlation, relaxation, and a self-consistent potential rather than fixed orbital labels alone.</p>",
+  "review": "<ul><li><b>Part (a), 3 points:</b> For Subshell capacity and lithium penetration: 1 point for the controlling physical assumption; 1 point for definitions tied to the scenario; 1 point for the stated part-(a) conclusion.</li><li><b>Part (b), 3 points:</b> For Subshell capacity and lithium penetration: 1 point for a valid starting equation; 1 point for the intermediate algebra or state counting; 1 point for the requested part-(b) result.</li><li><b>Part (c), 3 points:</b> For Subshell capacity and lithium penetration: 1 point for the numerical, nodal, symmetry, or energy evaluation; 1 point for an independent check; 1 point for the physical interpretation.</li><li><b>Part (d), 3 points:</b> For Subshell capacity and lithium penetration: 1 point for changing the specified condition; 1 point for the justified consequence; 1 point for naming the approximation or measurement that tests it.</li></ul><h4>Acceptable alternatives</h4><p>A Pauli argument formulated with antisymmetrized determinants instead of spin-orbital boxes is acceptable and more complete. An equivalent convention, basis, diagram, or normalized representation earns full credit when it is declared and used consistently.</p><h4>Common errors</h4><p>Typical errors are giving an s-subshell more than two states, treating penetration as tunneling through a hard core, or retaining hydrogenic 2s-2p degeneracy after screening.</p>"
+ },
+ "FRQ-14": {
+  "page": 30,
+  "why": "<p><b>(a)</b> After the <i>1s<sup>2</sup></i> core, Li and Be fill <i>2s<sup>1</sup>,2s<sup>2</sup></i>. B through Ne then add <i>2p<sup>1</sup></i> through <i>2p<sup>6</sup></i>. The 2s capacity is two and the three 2p spatial orbitals with two spins each hold six.</p><p><b>(b)</b> Within a nearly degenerate p-subshell, distributing electrons among different orientations reduces their spatial overlap and repulsion. The associated antisymmetric spin-space structure favors singly occupied orbitals before opposite-spin pairing, while still obeying one electron per spin orbital.</p><p><b>(c)</b> Greater nuclear charge generally increases binding and ionization cost across the period. Nitrogen has three singly occupied p orbitals; oxygen's fourth p electron must pair, and its additional repulsion makes removal easier than a smooth monotonic estimate predicts.</p><p><b>(d)</b> The exact state is antisymmetric and correlated, not a product of permanently labeled electrons. Moreover the effective orbital energies depend on occupancy and self-consistent screening, while nonspherical interactions and correlation mix configurations.</p>",
+  "review": "<ul><li><b>Part (a), 3 points:</b> For Second-period construction: 1 point for the controlling physical assumption; 1 point for definitions tied to the scenario; 1 point for the stated part-(a) conclusion.</li><li><b>Part (b), 3 points:</b> For Second-period construction: 1 point for a valid starting equation; 1 point for the intermediate algebra or state counting; 1 point for the requested part-(b) result.</li><li><b>Part (c), 3 points:</b> For Second-period construction: 1 point for the numerical, nodal, symmetry, or energy evaluation; 1 point for an independent check; 1 point for the physical interpretation.</li><li><b>Part (d), 3 points:</b> For Second-period construction: 1 point for changing the specified condition; 1 point for the justified consequence; 1 point for naming the approximation or measurement that tests it.</li></ul><h4>Acceptable alternatives</h4><p>Equivalent spectroscopic configurations such as <i>[He]2s<sup>2</sup>2p<sup>k</sup></i> are acceptable when each electron count is correct. An equivalent convention, basis, diagram, or normalized representation earns full credit when it is declared and used consistently.</p><h4>Common errors</h4><p>Errors include pairing p-electrons before all three orientations are used, interpreting boxes as classical locations, or claiming ionization energy must increase without exceptions.</p>"
+ },
+ "FRQ-15": {
+  "page": 31,
+  "why": "<p><b>(a)</b> Sodium and magnesium fill <i>3s<sup>1</sup>,3s<sup>2</sup></i>; aluminum through argon fill <i>3p<sup>1</sup></i> through <i>3p<sup>6</sup></i>, outside a neon core. This repeats the earlier <i>2s</i>-then-<i>2p</i> occupancy sequence with larger radial scale.</p><p><b>(b)</b> Chemical bonding and removal primarily involve outer electrons. The same numbers of s and p valence electrons provide analogous capacities, unpaired spins, and opportunities to gain, lose, or share electrons, while the closed core mainly screens the nucleus.</p><p><b>(c)</b> Argon completes both <i>3s</i> and <i>3p</i>, so adding an electron begins a substantially different higher state and removal breaks a closed shell. Magnesium has <i>3s<sup>2</sup></i> but accessible empty <i>3p</i> states and more weakly bound outer electrons, so it remains reactive.</p><p><b>(d)</b> The overall trend is increasing removal energy as effective nuclear attraction rises. Pairing at sulfur relative to half-filled phosphorus can lower the next removal cost, echoing oxygen versus nitrogen. Detailed values require more than the average-field model.</p>",
+  "review": "<ul><li><b>Part (a), 3 points:</b> For Third-period recurrence and noble-gas closure: 1 point for the controlling physical assumption; 1 point for definitions tied to the scenario; 1 point for the stated part-(a) conclusion.</li><li><b>Part (b), 3 points:</b> For Third-period recurrence and noble-gas closure: 1 point for a valid starting equation; 1 point for the intermediate algebra or state counting; 1 point for the requested part-(b) result.</li><li><b>Part (c), 3 points:</b> For Third-period recurrence and noble-gas closure: 1 point for the numerical, nodal, symmetry, or energy evaluation; 1 point for an independent check; 1 point for the physical interpretation.</li><li><b>Part (d), 3 points:</b> For Third-period recurrence and noble-gas closure: 1 point for changing the specified condition; 1 point for the justified consequence; 1 point for naming the approximation or measurement that tests it.</li></ul><h4>Acceptable alternatives</h4><p>Answers may describe chemical recurrence qualitatively without invoking an octet slogan, provided the actual s and p capacities are explicit. An equivalent convention, basis, diagram, or normalized representation earns full credit when it is declared and used consistently.</p><h4>Common errors</h4><p>Common errors are treating equal valence counts as identical energies, calling magnesium a noble gas, or overlooking the p-pairing anomaly.</p>"
+ },
+ "FRQ-16": {
+  "page": 32,
+  "why": "<p><b>(a)</b> Nitrogen ends in <i>2p<sup>3</sup></i> with one electron in each of three spatial p orbitals; oxygen is <i>2p<sup>4</sup></i> and contains the first opposite-spin pair. Phosphorus <i>3p<sup>3</sup></i> and sulfur <i>3p<sup>4</sup></i> repeat the same pattern.</p><p><b>(b)</b> Singly occupied p orientations reduce overlap. The fourth electron must share a spatial orbital, adding repulsion and making one paired electron comparatively easier to remove. The lowered removal cost can outweigh the smooth binding increase from the added proton.</p><p><b>(c)</b> Nuclear charge actually rises by one in each comparison. Ionization energy reflects the total-energy difference between neutral atom and ion, so electron-electron interaction and reorganization can create a local decrease despite stronger bare attraction.</p><p><b>(d)</b> If a field makes one p orientation much lower than the others, electrons may pair in that lower orbital before occupying a higher split orbital. The balance between splitting, repulsion, and spin symmetry must then be recomputed; the spherical degeneracy argument no longer applies.</p>",
+  "review": "<ul><li><b>Part (a), 3 points:</b> For Pairing anomalies in p shells: 1 point for the controlling physical assumption; 1 point for definitions tied to the scenario; 1 point for the stated part-(a) conclusion.</li><li><b>Part (b), 3 points:</b> For Pairing anomalies in p shells: 1 point for a valid starting equation; 1 point for the intermediate algebra or state counting; 1 point for the requested part-(b) result.</li><li><b>Part (c), 3 points:</b> For Pairing anomalies in p shells: 1 point for the numerical, nodal, symmetry, or energy evaluation; 1 point for an independent check; 1 point for the physical interpretation.</li><li><b>Part (d), 3 points:</b> For Pairing anomalies in p shells: 1 point for changing the specified condition; 1 point for the justified consequence; 1 point for naming the approximation or measurement that tests it.</li></ul><h4>Acceptable alternatives</h4><p>Orbital box diagrams or a verbal occupancy statement are equally acceptable if spin pairing and the three spatial orientations are unambiguous. An equivalent convention, basis, diagram, or normalized representation earns full credit when it is declared and used consistently.</p><h4>Common errors</h4><p>Errors include claiming the paired spins are identical, attributing the anomaly to lower nuclear charge, or applying the spherical filling pattern unchanged after a strong symmetry-breaking field.</p>"
+ },
+ "FRQ-17": {
+  "page": 33,
+  "why": "<p><b>(a)</b> In the self-consistent neutral-atom potential at the beginning of the period, penetrating <i>4s</i> has a slightly lower addition energy than <i>3d</i>. Thus K and Ca are qualitatively <i>[Ar]4s<sup>1</sup></i> and <i>[Ar]4s<sup>2</sup></i>, despite <i>4s</i> having larger n.</p><p><b>(b)</b> For <i>l=2</i>, <i>m=-2,-1,0,1,2</i> provides five spatial orbitals. Each supports two opposite spin projections, so gradual 3d occupation accommodates ten electrons and produces the central transition series.</p><p><b>(c)</b> Orbital energies are not immutable one-electron numbers: screening, penetration, exchange, and direct repulsion change with occupancy. Because the initial gap is small, adding d-electrons or ionizing the atom can reverse which subshell is effectively more tightly bound.</p><p><b>(d)</b> Several neighboring oxidation states can have comparable formation energies, producing variable valence and multiple spectral or chemical states. Photoelectron or atomic spectra can also reveal different removal energies and configuration mixing associated with 4s-3d competition.</p>",
+  "review": "<ul><li><b>Part (a), 3 points:</b> For Transition-series onset: 1 point for the controlling physical assumption; 1 point for definitions tied to the scenario; 1 point for the stated part-(a) conclusion.</li><li><b>Part (b), 3 points:</b> For Transition-series onset: 1 point for a valid starting equation; 1 point for the intermediate algebra or state counting; 1 point for the requested part-(b) result.</li><li><b>Part (c), 3 points:</b> For Transition-series onset: 1 point for the numerical, nodal, symmetry, or energy evaluation; 1 point for an independent check; 1 point for the physical interpretation.</li><li><b>Part (d), 3 points:</b> For Transition-series onset: 1 point for changing the specified condition; 1 point for the justified consequence; 1 point for naming the approximation or measurement that tests it.</li></ul><h4>Acceptable alternatives</h4><p>An explanation based on self-consistent total energies rather than named penetration is acceptable when it explicitly rejects a rigid universal Aufbau order. An equivalent convention, basis, diagram, or normalized representation earns full credit when it is declared and used consistently.</p><h4>Common errors</h4><p>Common errors are saying every n=3 orbital must precede n=4, counting only five total d-electrons, or assuming isolated-atom order remains fixed in every ion and compound.</p>"
+ },
+ "FRQ-18": {
+  "page": 33,
+  "why": "<p><b>(a)</b> An argon core contributes 18 electrons. Chromium adds six, giving <i>3d<sup>5</sup>4s<sup>1</sup></i> rather than the simple <i>3d<sup>4</sup>4s<sup>2</sup></i>; copper adds eleven, giving <i>3d<sup>10</sup>4s<sup>1</sup></i> rather than <i>3d<sup>9</sup>4s<sup>2</sup></i>. Both totals match atomic numbers 24 and 29.</p><p><b>(b)</b> The 4s and 3d addition energies are close and depend on repulsion and exchange. Redistributing one electron can reduce total interaction energy and produce especially symmetric half-filled or filled d occupancy. No violation of exclusion or arbitrary exception is required.</p><p><b>(c)</b> A configuration reports dominant occupation in an approximate orbital basis. The exact antisymmetric correlated state can mix configurations and does not assign permanently distinguishable electrons to classical locations or paths. Superscripts are expectation-like bookkeeping, not particle name tags.</p><p><b>(d)</b> Removing an electron or changing the surrounding fields alters screening and relative orbital energies. The spatially extended 4s contribution may be removed first, while ligands can split d orientations and stabilize different counts. Total energy must be reassessed for each charge state and environment.</p>",
+  "review": "<ul><li><b>Part (a), 3 points:</b> For Chromium, copper, and flexible configurations: 1 point for the controlling physical assumption; 1 point for definitions tied to the scenario; 1 point for the stated part-(a) conclusion.</li><li><b>Part (b), 3 points:</b> For Chromium, copper, and flexible configurations: 1 point for a valid starting equation; 1 point for the intermediate algebra or state counting; 1 point for the requested part-(b) result.</li><li><b>Part (c), 3 points:</b> For Chromium, copper, and flexible configurations: 1 point for the numerical, nodal, symmetry, or energy evaluation; 1 point for an independent check; 1 point for the physical interpretation.</li><li><b>Part (d), 3 points:</b> For Chromium, copper, and flexible configurations: 1 point for changing the specified condition; 1 point for the justified consequence; 1 point for naming the approximation or measurement that tests it.</li></ul><h4>Acceptable alternatives</h4><p>Answers need not claim uniquely special stability of half-filled shells; a careful near-degenerate total-energy account is preferred and earns full credit. An equivalent convention, basis, diagram, or normalized representation earns full credit when it is declared and used consistently.</p><h4>Common errors</h4><p>Errors include miscounting the argon core, treating textbook configurations as exact single determinants, or assuming electrons must always be removed in reverse written filling order.</p>"
+ },
+ "FRQ-19": {
+  "page": 34,
+  "why": "<p><b>(a)</b> Helium fills <i>1s<sup>2</sup></i>. Neon and argon fill outer <i>ns<sup>2</sup>np<sup>6</sup></i> sets, and krypton similarly completes <i>4p<sup>6</sup></i> after inner d occupation. Be and Mg end at <i>ns<sup>2</sup></i> but have unfilled np states in the same principal shell.</p><p><b>(b)</b> A completed low-energy shell makes electron removal costly because a tightly bound state must be vacated. Addition is also unfavorable because the newcomer must enter a distinctly higher orbital. This two-sided energetic gap suppresses ordinary valence rearrangement.</p><p><b>(c)</b> Be's <i>2s<sup>2</sup></i> pair and Mg's <i>3s<sup>2</sup></i> pair satisfy exclusion, but nearby empty p orbitals and relatively removable s electrons permit bonding and ion formation. Subshell pairing alone is weaker than completion of the relevant low-energy shell.</p><p><b>(d)</b> Closed-shell atoms can be polarized, producing dispersion attraction, and can scatter light. At sufficient energy they can be excited or ionized. Neutrality and chemical inertness do not imply absence of electromagnetic response or perfectly sharp atomic boundaries.</p>",
+  "review": "<ul><li><b>Part (a), 3 points:</b> For Filled shells and chemical inactivity: 1 point for the controlling physical assumption; 1 point for definitions tied to the scenario; 1 point for the stated part-(a) conclusion.</li><li><b>Part (b), 3 points:</b> For Filled shells and chemical inactivity: 1 point for a valid starting equation; 1 point for the intermediate algebra or state counting; 1 point for the requested part-(b) result.</li><li><b>Part (c), 3 points:</b> For Filled shells and chemical inactivity: 1 point for the numerical, nodal, symmetry, or energy evaluation; 1 point for an independent check; 1 point for the physical interpretation.</li><li><b>Part (d), 3 points:</b> For Filled shells and chemical inactivity: 1 point for changing the specified condition; 1 point for the justified consequence; 1 point for naming the approximation or measurement that tests it.</li></ul><h4>Acceptable alternatives</h4><p>A discussion in terms of large HOMO-LUMO or removal-addition gaps is acceptable if linked back to the shell-capacity model. An equivalent convention, basis, diagram, or normalized representation earns full credit when it is declared and used consistently.</p><h4>Common errors</h4><p>Common errors are claiming closed shells eliminate all fields, treating orbital drawings as impermeable spheres, or classifying every <i>ns<sup>2</sup></i> atom as a noble gas.</p>"
+ },
+ "FRQ-20": {
+  "page": 35,
+  "why": "<p><b>(a)</b> Spherical mean fields retain angular labels <i>l,m</i>, multiplicity <i>2l+1</i>, parity, nodal language, and approximate orbital shapes. Electron spin supplies two projections, so hydrogenic orbitals remain an effective basis and organizational vocabulary even when their radial functions change.</p><p><b>(b)</b> The pure Coulomb result <i>E=E<sub>n</sub></i> independent of l fails because inner electrons screen the nucleus nonuniformly. Orbitals with greater penetration sample larger effective charge, so same-n s, p, and d energies separate; their values also shift self-consistently with occupancy.</p><p><b>(c)</b> Exclusion gives capacity <i>2(2l+1)</i>. Repulsion favors separate p occupation before pairing, explaining local ionization anomalies. The close 4s-3d balance creates a ten-electron transition region, chromium and copper rearrangements, and variable valence that no immutable n-order captures.</p><p><b>(d)</b> The claim succeeds in organizing shell capacities and recurring valence patterns, but it is not exact: electron correlation, nonspherical interactions, occupancy-dependent energies, relativistic effects, and configuration mixing are omitted. A self-consistent antisymmetrized calculation with correlation corrections improves both energies and joint behavior.</p>",
+  "review": "<ul><li><b>Part (a), 3 points:</b> For Model audit from hydrogen to krypton: 1 point for the controlling physical assumption; 1 point for definitions tied to the scenario; 1 point for the stated part-(a) conclusion.</li><li><b>Part (b), 3 points:</b> For Model audit from hydrogen to krypton: 1 point for a valid starting equation; 1 point for the intermediate algebra or state counting; 1 point for the requested part-(b) result.</li><li><b>Part (c), 3 points:</b> For Model audit from hydrogen to krypton: 1 point for the numerical, nodal, symmetry, or energy evaluation; 1 point for an independent check; 1 point for the physical interpretation.</li><li><b>Part (d), 3 points:</b> For Model audit from hydrogen to krypton: 1 point for changing the specified condition; 1 point for the justified consequence; 1 point for naming the approximation or measurement that tests it.</li></ul><h4>Acceptable alternatives</h4><p>Hartree-Fock, configuration interaction, or another explicitly named improved method is acceptable when its additional physical content is accurately described. An equivalent convention, basis, diagram, or normalized representation earns full credit when it is declared and used consistently.</p><h4>Common errors</h4><p>Errors include discarding hydrogen orbitals entirely, retaining exact n-only degeneracy under screening, or presenting the Aufbau sequence as a universal theorem independent of charge state.</p>"
+ }
+});

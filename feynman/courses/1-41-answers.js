@@ -1,0 +1,352 @@
+Feynman.add('1-41', 'answers', {
+ "MCQ-01": {
+  "answer": "D",
+  "page": 3,
+  "why": "<p>Unbiased kicks cancel in the first moment, but squared displacements remain positive and accumulate. A steady drift instead creates a growing first moment.</p>"
+ },
+ "MCQ-02": {
+  "answer": "B",
+  "page": 3,
+  "why": "<p>The quadratic kinetic term for one independent coordinate receives one half of thermal energy. Temperature belongs in the numerator of the velocity variance.</p>"
+ },
+ "MCQ-03": {
+  "answer": "A",
+  "page": 4,
+  "why": "<p>Since the squared speed is inversely proportional to mass, the root-mean-square speed scales as the inverse square root of mass.</p>"
+ },
+ "MCQ-04": {
+  "answer": "C",
+  "page": 4,
+  "why": "<p>Equating the mean quadratic potential energy to one half of thermal energy gives the variance. The result must have units of angle squared.</p>"
+ },
+ "MCQ-05": {
+  "answer": "D",
+  "page": 5,
+  "why": "<p>Angular variance scales as the inverse square of angular frequency, so its square root scales as the inverse first power.</p>"
+ },
+ "MCQ-06": {
+  "answer": "B",
+  "page": 6,
+  "why": "<p>Solving for the mean-square current and then taking a square root gives the current scale. The units reduce to amperes.</p>"
+ },
+ "MCQ-07": {
+  "answer": "C",
+  "page": 6,
+  "why": "<p>The microscopic coupling responsible for dissipation also drives random motion at equilibrium. Their quantitative link is a fluctuation-dissipation relation.</p>"
+ },
+ "MCQ-08": {
+  "answer": "A",
+  "page": 7,
+  "why": "<p>Variance is the integral of spectral density over bandwidth. Root-mean-square voltage would grow only by the square root of two.</p>"
+ },
+ "MCQ-09": {
+  "answer": "D",
+  "page": 7,
+  "why": "<p>Spectral densities acquire factors of two, two pi, and impedance when variables and definitions change. Consistent conventions describe the same physics.</p>"
+ },
+ "MCQ-10": {
+  "answer": "B",
+  "page": 8,
+  "why": "<p>A centered distribution may be narrow or broad. The first moment does not determine the second moment or the full distribution.</p>"
+ },
+ "MCQ-11": {
+  "answer": "A",
+  "page": 9,
+  "why": "<p>A charged oscillator radiates and also absorbs or scatters cavity radiation. Equilibrium requires balancing both directions of exchange.</p>"
+ },
+ "MCQ-12": {
+  "answer": "C",
+  "page": 9,
+  "why": "<p>Quality factor is inversely related to fractional loss per radian. The ratio of angular frequency to dimensionless quality factor has units of inverse time.</p>"
+ },
+ "MCQ-13": {
+  "answer": "A",
+  "page": 10,
+  "why": "<p>A rate in inverse seconds multiplied by energy gives energy per second. The sign of the oscillator's energy change is negative, while emitted power is positive.</p>"
+ },
+ "MCQ-14": {
+  "answer": "D",
+  "page": 10,
+  "why": "<p>A high-Q Lorentzian samples only a small interval around its center. Smooth factors can be evaluated locally over that interval.</p>"
+ },
+ "MCQ-15": {
+  "answer": "C",
+  "page": 11,
+  "why": "<p>The standard integral is pi divided by the positive half-width. With half-width gamma over two, the area is two pi over gamma.</p>"
+ },
+ "MCQ-16": {
+  "answer": "B",
+  "page": 11,
+  "why": "<p>The mathematical extension adds only a negligible tail when the positive resonance is narrow and far from the boundary.</p>"
+ },
+ "MCQ-17": {
+  "answer": "A",
+  "page": 12,
+  "why": "<p>Classical electromagnetic mode density grows as angular frequency squared, and equipartition supplies energy proportional to temperature per mode.</p>"
+ },
+ "MCQ-18": {
+  "answer": "D",
+  "page": 13,
+  "why": "<p>Integrating a spectrum that rises as frequency squared to arbitrarily high frequency gives an unbounded result.</p>"
+ },
+ "MCQ-19": {
+  "answer": "B",
+  "page": 13,
+  "why": "<p>Universality of equilibrium requires different thermometers or oscillators at the same temperature to infer the same radiation field.</p>"
+ },
+ "MCQ-20": {
+  "answer": "C",
+  "page": 14,
+  "why": "<p>Mode density alone is not a catastrophe if occupation falls fast enough. Classical equipartition prevents that fall.</p>"
+ },
+ "MCQ-21": {
+  "answer": "A",
+  "page": 14,
+  "why": "<p>The energy spacing is fixed by frequency and Planck's constant, while temperature controls populations rather than the allowed spacing.</p>"
+ },
+ "MCQ-22": {
+  "answer": "C",
+  "page": 15,
+  "why": "<p>Boltzmann weights decrease by the exponential of the positive energy increment divided by thermal energy.</p>"
+ },
+ "MCQ-23": {
+  "answer": "D",
+  "page": 16,
+  "why": "<p>All nonnegative occupation numbers occur and each contributes one power of x. Since zero is less than x and x is less than one, the geometric sum converges.</p>"
+ },
+ "MCQ-24": {
+  "answer": "B",
+  "page": 16,
+  "why": "<p>The normalized geometric distribution gives a Bose-like mean occupation of one over the exponential minus one, multiplied by the level spacing.</p>"
+ },
+ "MCQ-25": {
+  "answer": "A",
+  "page": 17,
+  "why": "<p>Using the small-y expansion of the exponential makes the level spacing cancel, recovering classical equipartition.</p>"
+ },
+ "MCQ-26": {
+  "answer": "D",
+  "page": 17,
+  "why": "<p>The large exponential in the denominator suppresses thermal occupation. Polynomial factors cannot overcome this decay.</p>"
+ },
+ "MCQ-27": {
+  "answer": "C",
+  "page": 18,
+  "why": "<p>The frequency-squared mode density multiplied by the energy quantum produces the cubic numerator, while occupation supplies the exponential denominator.</p>"
+ },
+ "MCQ-28": {
+  "answer": "B",
+  "page": 19,
+  "why": "<p>Planck's law retains high-frequency modes but makes their equilibrium occupation exponentially rare.</p>"
+ },
+ "MCQ-29": {
+  "answer": "A",
+  "page": 19,
+  "why": "<p>Quantum versus classical behavior is controlled by the dimensionless ratio of level spacing to thermal energy.</p>"
+ },
+ "MCQ-30": {
+  "answer": "C",
+  "page": 20,
+  "why": "<p>The derivation tracks energy exchanged as excitations above the ground state. Modern questions about vacuum fluctuations require a different measurement discussion.</p>"
+ },
+ "MCQ-31": {
+  "answer": "D",
+  "page": 20,
+  "why": "<p>No direction is preferred, so vector contributions cancel across trials even though individual endpoints are displaced.</p>"
+ },
+ "MCQ-32": {
+  "answer": "B",
+  "page": 21,
+  "why": "<p>The squared self-terms add and independent directional cross terms vanish on averaging.</p>"
+ },
+ "MCQ-33": {
+  "answer": "A",
+  "page": 21,
+  "why": "<p>Root-mean-square distance is the step length times the square root of the number of steps.</p>"
+ },
+ "MCQ-34": {
+  "answer": "C",
+  "page": 22,
+  "why": "<p>Individual cross terms need not vanish, but their ensemble average does under independence and isotropy.</p>"
+ },
+ "MCQ-35": {
+  "answer": "D",
+  "page": 23,
+  "why": "<p>Every segment contributes positively to path length, whereas vector displacement includes cancellation.</p>"
+ },
+ "MCQ-36": {
+  "answer": "B",
+  "page": 23,
+  "why": "<p>The number of steps grows linearly with time, and mean-square displacement grows linearly with step count.</p>"
+ },
+ "MCQ-37": {
+  "answer": "A",
+  "page": 24,
+  "why": "<p>At terminal speed acceleration vanishes and the applied force balances velocity-proportional drag.</p>"
+ },
+ "MCQ-38": {
+  "answer": "D",
+  "page": 24,
+  "why": "<p>Mobility is the reciprocal of the drag coefficient in the linear terminal regime, with units of speed per force.</p>"
+ },
+ "MCQ-39": {
+  "answer": "C",
+  "page": 25,
+  "why": "<p>Mobility times thermal energy has units of area per time and fixes the equilibrium diffusion strength.</p>"
+ },
+ "MCQ-40": {
+  "answer": "B",
+  "page": 25,
+  "why": "<p>Each Cartesian coordinate contributes two times diffusion coefficient times elapsed time. The factor six belongs to three-dimensional squared distance.</p>"
+ },
+ "MCQ-41": {
+  "answer": "A",
+  "page": 26,
+  "why": "<p>Three independent coordinates each contribute two times diffusion coefficient times time.</p>"
+ },
+ "MCQ-42": {
+  "answer": "C",
+  "page": 26,
+  "why": "<p>Mean-square displacement is linear in time, so its square root scales as the square root of time.</p>"
+ },
+ "MCQ-43": {
+  "answer": "D",
+  "page": 27,
+  "why": "<p>Before collisions and drag erase velocity memory, displacement is approximately velocity times time, so its square is quadratic.</p>"
+ },
+ "MCQ-44": {
+  "answer": "B",
+  "page": 28,
+  "why": "<p>The relation between displacement growth and drag is proportional to thermal energy, allowing k to be isolated.</p>"
+ },
+ "MCQ-45": {
+  "answer": "A",
+  "page": 28,
+  "why": "<p>Two observed coordinates each contribute two times diffusion coefficient times time.</p>"
+ },
+ "MCQ-46": {
+  "answer": "D",
+  "page": 29,
+  "why": "<p>An immobilized object reveals apparent displacement created by the measurement process rather than physical diffusion.</p>"
+ },
+ "MCQ-47": {
+  "answer": "C",
+  "page": 29,
+  "why": "<p>Boundaries limit accessible separation at long lag even when local short-time diffusion remains ordinary.</p>"
+ },
+ "MCQ-48": {
+  "answer": "B",
+  "page": 30,
+  "why": "<p>A finite-temperature bath both randomizes and damps a coupled coordinate; otherwise detailed balance would fail.</p>"
+ },
+ "MCQ-49": {
+  "answer": "A",
+  "page": 31,
+  "why": "<p>Mean-square displacement has units of area and equals a diffusion coefficient times time.</p>"
+ },
+ "MCQ-50": {
+  "answer": "C",
+  "page": 31,
+  "why": "<p>Each example avoids tracking all microscopic kicks by combining thermal equilibrium with how the system stores or loses energy.</p>"
+ },
+ "FRQ-01": {
+  "page": 32,
+  "why": "<p><b>(a)</b> For one quadratic coordinate, <i>mean(½mv<sub>x</sub><sup>2</sup>)=½kT</i>. Multiplying by two and dividing by mass gives <i>mean(v<sub>x</sub><sup>2</sup>)=kT/m</i>. The result is an ensemble or long-time average in thermal equilibrium; it is not a statement that every instant has the same speed.</p><p><b>(b)</b> Using the exact Boltzmann constant, <i>v<sub>x,rms</sub>=√((1.380649×10<sup>−23</sup>)(295)/(3.00×10<sup>−15</sup>))=1.17×10<sup>−3</sup> m s<sup>−1</sup></i>. The units follow because joules per kilogram are square metres per square second.</p><p><b>(c)</b> Three independent velocity components give <i>mean(K)=3kT/2=6.11×10<sup>−21</sup> J</i>. This mean energy is independent of particle mass in the classical equilibrium regime, although the speed scale is not.</p><p><b>(d)</b> The velocity decorrelates on a time far shorter than the exposure. Positive and negative increments cancel during integration, and blur averages a jagged microscopic path into a shorter apparent displacement. The camera measures displacement over its sampling window, not the instantaneous thermal velocity.</p>",
+  "review": "<ul><li><b>Part (a), 3 points:</b> States one quadratic degree of freedom and isolates the correct variance.</li><li><b>Part (b), 3 points:</b> Substitutes consistently, reports units, and rounds only at the end.</li><li><b>Part (c), 3 points:</b> Uses three degrees of freedom and distinguishes energy from speed.</li><li><b>Part (d), 3 points:</b> Explains temporal averaging and rapid direction reversal rather than claiming the energy vanishes.</li></ul><p><b>Acceptable alternatives.</b> A derivation using three-dimensional equipartition followed by division among coordinates is equivalent. A symbolic result with the exact constant left unevaluated is acceptable before the numerical substitution. Equivalent algebra, a clearly labeled graph, or a correct limiting-case argument is acceptable when it reaches the same physical conclusion and preserves the stated convention.</p><p><b>Common errors.</b> Using mean velocity in the kinetic energy, assigning three halves of thermal energy to one coordinate, or reporting a persistent directed speed. A bare numerical answer earns little credit if the ensemble, sign convention, or approximation is not identified.</p><p><b>Further understanding.</b> This problem synthesizes Section 41-1. The important transferable habit is to separate microscopic events from ensemble averages and to separate equilibrium constraints from the kinetics that determine how quickly equilibrium is approached.</p>"
+ },
+ "FRQ-02": {
+  "page": 33,
+  "why": "<p><b>(a)</b> The harmonic potential is <i>U=½Iω<sub>0</sub><sup>2</sup>θ<sup>2</sup></i>. Equipartition assigns <i>mean(U)=½kT</i>, hence <i>mean(θ<sup>2</sup>)=kT/(Iω<sub>0</sub><sup>2</sup>)</i>, where <i>ω<sub>0</sub>=2π f<sub>0</sub></i>.</p><p><b>(b)</b> Here <i>ω<sub>0</sub>=50.27 s<sup>−1</sup></i>. Thus <i>θ<sub>rms</sub>=√((1.380649×10<sup>−23</sup>)(300)/[(4.00×10<sup>−12</sup>)(50.27)<sup>2</sup>])=6.40×10<sup>−7</sup> rad</i>.</p><p><b>(c)</b> Amplitude scales as <i>√(T)</i>. The temperature ratio is <i>75/300=1/4</i>, so the new root-mean-square angle is one half of the old value, <i>3.20×10<sup>−7</sup> rad</i>.</p><p><b>(d)</b> Greater stiffness reduces thermal angle but also reduces angular response to a small applied torque. It can shift the resonant frequency and bandwidth, so lowering thermal displacement is not automatically equivalent to improving signal-to-noise for every measurement.</p>",
+  "review": "<ul><li><b>Part (a), 3 points:</b> Derives variance from the correct quadratic energy.</li><li><b>Part (b), 3 points:</b> Converts frequency, computes amplitude, and includes radians.</li><li><b>Part (c), 3 points:</b> Uses the square-root temperature scaling.</li><li><b>Part (d), 3 points:</b> Identifies a genuine measurement tradeoff rather than only restating the formula.</li></ul><p><b>Acceptable alternatives.</b> Using the torsional stiffness <i>κ<sub>θ</sub>=Iω<sub>0</sub><sup>2</sup></i> directly is equivalent. A clearly justified discussion of bandwidth or readout gain earns full credit for the tradeoff. Equivalent algebra, a clearly labeled graph, or a correct limiting-case argument is acceptable when it reaches the same physical conclusion and preserves the stated convention.</p><p><b>Common errors.</b> Using ordinary frequency in place of angular frequency without <i>2π</i>, confusing variance with amplitude, or saying stiffness removes thermal energy. A bare numerical answer earns little credit if the ensemble, sign convention, or approximation is not identified.</p><p><b>Further understanding.</b> This problem synthesizes Section 41-1. The important transferable habit is to separate microscopic events from ensemble averages and to separate equilibrium constraints from the kinetics that determine how quickly equilibrium is approached.</p>"
+ },
+ "FRQ-03": {
+  "page": 33,
+  "why": "<p><b>(a)</b> The inductive energy is <i>U<sub>L</sub>=½LI<sup>2</sup></i>. Equipartition gives <i>½Lmean(I<sup>2</sup>)=½kT</i>, so <i>I<sub>rms</sub>=√(kT/L)</i>.</p><p><b>(b)</b> Substitution gives <i>I<sub>rms</sub>=√((1.380649×10<sup>−23</sup>)(290)/0.0200)=4.47×10<sup>−10</sup> A</i>.</p><p><b>(c)</b> The angular frequency is <i>6.283×10<sup>4</sup> s<sup>−1</sup></i>. Therefore <i>V<sub>L,rms</sub>=ω<sub>0</sub>LI<sub>rms</sub>=5.62×10<sup>−7</sup> V</i>. The capacitor has the matching energy exchange in the ideal mode.</p><p><b>(d)</b> A real meter sees a transfer function, finite bandwidth, resistance, loading, and possibly many modes. Spectral density must be integrated over the actual passband. The equipartition value refers to the energy of the specified resonant degree of freedom.</p>",
+  "review": "<ul><li><b>Part (a), 3 points:</b> Uses inductive equipartition and solves for root-mean-square current.</li><li><b>Part (b), 3 points:</b> Evaluates the current with correct SI units.</li><li><b>Part (c), 3 points:</b> Uses the resonance relation and reports voltage.</li><li><b>Part (d), 3 points:</b> Names bandwidth and transfer/loading effects and distinguishes a mode from a wideband measurement.</li></ul><p><b>Acceptable alternatives.</b> Calculating voltage first from <i>mean(V<sub>L</sub><sup>2</sup>)=Lω<sub>0</sub><sup>2</sup>kT</i> is equivalent. Reasonable significant figures are acceptable. Equivalent algebra, a clearly labeled graph, or a correct limiting-case argument is acceptable when it reaches the same physical conclusion and preserves the stated convention.</p><p><b>Common errors.</b> Dropping the square root, omitting the angular-frequency conversion, or treating a single-mode variance as a universal open-circuit voltage. A bare numerical answer earns little credit if the ensemble, sign convention, or approximation is not identified.</p><p><b>Further understanding.</b> This problem synthesizes Section 41-1. The important transferable habit is to separate microscopic events from ensemble averages and to separate equilibrium constraints from the kinetics that determine how quickly equilibrium is approached.</p>"
+ },
+ "FRQ-04": {
+  "page": 34,
+  "why": "<p><b>(a)</b> For a constant one-sided ordinary-frequency density, <i>mean(V<sup>2</sup>)=∫ S<sub>V</sub>(f) df=S<sub>V</sub>Δ f</i>. This assumes an ideal rectangular passband and the stated convention.</p><p><b>(b)</b> The bandwidth ratio is four, so the variance ratio is four. White means constant density, not zero density.</p><p><b>(c)</b> Root-mean-square voltage is the square root of variance, so its ratio is two.</p><p><b>(d)</b> Check ordinary frequency versus angular frequency, one-sided versus two-sided density, and whether the quantity is voltage density, current density, delivered power, or available power. Peak versus root-mean-square amplitude and impedance conventions can also matter.</p>",
+  "review": "<ul><li><b>Part (a), 3 points:</b> Writes the spectral integral and rectangular-band reduction.</li><li><b>Part (b), 3 points:</b> Uses the correct linear bandwidth scaling of variance.</li><li><b>Part (c), 3 points:</b> Takes the square root for amplitude.</li><li><b>Part (d), 3 points:</b> Names three relevant conventions and explains why they change prefactors.</li></ul><p><b>Acceptable alternatives.</b> A transfer-function integral for nonrectangular filters is acceptable if it reduces to the stated bandwidth result. Equivalent lists of three genuine spectral conventions receive full credit. Equivalent algebra, a clearly</p><p>labeled graph, or a correct limiting-case argument is acceptable when it reaches the same physical conclusion and preserves the stated convention.</p><p><b>Common errors.</b> Claiming the amplitude ratio equals the bandwidth ratio, forgetting to integrate density, or comparing prefactors without specifying the electrical quantity. A bare numerical answer earns little credit if the ensemble, sign convention, or approximation is not identified.</p><p><b>Further understanding.</b> This problem synthesizes Section 41-1. The important transferable habit is to separate microscopic events from ensemble averages and to separate equilibrium constraints from the kinetics that determine how quickly equilibrium is approached.</p>"
+ },
+ "FRQ-05": {
+  "page": 35,
+  "why": "<p><b>(a)</b> The energy loss law has magnitude <i>P<sub>emit</sub>=γ W</i>. With <i>mean(W)=kT</i>, the mean emitted power is <i>γ kT</i> for one full harmonic coordinate under the chapter's convention.</p><p><b>(b)</b> If absorption were smaller, matter would cool; if larger, it would warm. A stationary common temperature requires equal ensemble rates of energy leaving and entering the oscillator, even though individual emissions and absorptions fluctuate.</p><p><b>(c)</b> For high quality factor, the cross section is a narrow Lorentzian centered at <i>ω<sub>0</sub></i>. If the cavity spectrum changes little over its linewidth, the integral equals the local spectral value times the known Lorentzian area.</p><p><b>(d)</b> Equilibrium cannot depend on which weak test oscillator is used as a thermometer. Charge and mass modify both emission and absorption coupling; detailed balance removes those probe-specific factors, leaving temperature and electromagnetic mode structure.</p>",
+  "review": "<ul><li><b>Part (a), 3 points:</b> Combines damping rate with mean energy.</li><li><b>Part (b), 3 points:</b> States the detailed-balance energy argument.</li><li><b>Part (c), 3 points:</b> Explains resonance localization and the smooth-factor approximation.</li><li><b>Part (d), 3 points:</b> Connects cancellation to universality and coupling in both directions.</li></ul><p><b>Acceptable alternatives.</b> A three-direction oscillator treatment is acceptable if the factor of three is used consistently in both emitted energy and polarization-averaged absorption. Equivalent algebra, a clearly labeled graph, or a correct limiting-case argument is acceptable when it reaches the same physical conclusion and preserves the stated convention.</p><p><b>Common errors.</b> Equating instantaneous rather than mean rates, omitting the smooth-spectrum condition, or claiming all oscillators literally have identical microscopic parameters. A bare numerical answer earns little credit if the ensemble, sign convention, or approximation is not identified.</p><p><b>Further understanding.</b> This problem synthesizes Section 41-2. The important transferable habit is to separate microscopic events from ensemble averages and to separate equilibrium constraints from the kinetics that determine how quickly equilibrium is approached.</p>"
+ },
+ "FRQ-06": {
+  "page": 36,
+  "why": "<p><b>(a)</b> Because the line is narrow, take <i>I(ω) ≈ I(ω<sub>0</sub>)</i> and extend the lower limit, giving <i>∫ I g dω ≈ CI(ω<sub>0</sub>)∫<sub>-∞</sub><sup>∞</sup>dω/[(ω-ω<sub>0</sub>)<sup>2</sup>+(γ/2)<sup>2</sup>]</i>.</p><p><b>(b)</b> Using <i>∫ dx/(x<sup>2</sup>+a<sup>2</sup>)=π/a</i> with <i>a=γ/2</i>, the area is <i>2π/γ</i>. Thus the approximate integral is <i>2π CI(ω<sub>0</sub>)/γ</i>.</p><p><b>(c)</b> The resonance must lie many linewidths above zero, and the spectrum and numerator must vary negligibly over a frequency interval of order <i>γ</i> around the center. Isolated resonance and weak damping are also implicit.</p><p><b>(d)</b> With the specified numerator held fixed, the Lorentzian area is inversely proportional to gamma, so the integral halves. In a physical cross section the numerator can itself contain damping-dependent factors; then that dependence must also be included.</p>",
+  "review": "<ul><li><b>Part (a), 3 points:</b> Sets up the localized-spectrum approximation.</li><li><b>Part (b), 3 points:</b> Evaluates the area and complete approximate integral.</li><li><b>Part (c), 3 points:</b> States two scale-separation conditions.</li><li><b>Part (d), 3 points:</b> Uses the inverse linewidth scaling while qualifying the fixed-numerator assumption.</li></ul><p><b>Acceptable alternatives.</b> Keeping the exact zero lower limit and showing its correction is negligible is acceptable. A graph-based area argument with the correct scaling is also acceptable. Equivalent algebra, a clearly labeled graph, or a correct limiting-case argument is acceptable when it reaches the same physical conclusion and preserves the stated convention.</p><p><b>Common errors.</b> Using pi times linewidth instead of pi divided by half-width, or forgetting that a physical numerator might vary when damping changes. A bare numerical answer earns little credit if the ensemble, sign convention, or approximation is not identified.</p><p><b>Further understanding.</b> This problem synthesizes Section 41-2. The important transferable habit is to separate microscopic events from ensemble averages and to separate equilibrium constraints from the kinetics that determine how quickly equilibrium is approached.</p>"
+ },
+ "FRQ-07": {
+  "page": 36,
+  "why": "<p><b>(a)</b> The integral is <i>∫<sub>0</sub><sup>Ω</sup> I<sub>RJ</sub>dω=kTΩ<sup>3</sup>/(3π<sup>2</sup>c<sup>2</sup>)</i>. It grows without a finite limit as <i>Ω</i> increases.</p><p><b>(b)</b> Doubling the cutoff multiplies the integrated quantity by <i>2<sup>3</sup>=8</i>. This rapid growth is the ultraviolet catastrophe.</p><p><b>(c)</b> The number of electromagnetic modes in a three-dimensional shell grows as frequency squared, while classical equipartition assigns thermal energy independent of frequency to each mode. Integrating the mode count produces the cubic dependence.</p><p><b>(d)</b> Probe charge and mass affect how rapidly the oscillator exchanges energy with the field, but equilibrium balances emission and absorption and cancels the coupling. The divergence belongs to the classical mode-energy assignment, not the thermometer.</p>",
+  "review": "<ul><li><b>Part (a), 3 points:</b> Performs the definite integral with its prefactor.</li><li><b>Part (b), 3 points:</b> Applies cubic scaling.</li><li><b>Part (c), 3 points:</b> Connects mode density and equipartition.</li><li><b>Part (d), 3 points:</b> Explains universality and coupling cancellation.</li></ul><p><b>Acceptable alternatives.</b> A derivation in ordinary frequency is acceptable if the transformed prefactor and cutoff variable are consistent. Mode-counting language may replace the direct integral in part (c). Equivalent algebra, a clearly labeled graph, or a correct limiting-case argument is acceptable when it reaches the same physical conclusion and preserves the stated convention.</p><p><b>Common errors.</b> Integrating omega squared as omega squared, overlooking the cutoff power, or suggesting a weakly coupled probe changes the equilibrium field. A bare numerical answer earns little credit if the ensemble, sign convention, or approximation is not identified.</p><p><b>Further understanding.</b> This problem synthesizes Section 41-2. The important transferable habit is to separate microscopic events from ensemble averages and to separate equilibrium constraints from the kinetics that determine how quickly equilibrium is approached.</p>"
+ },
+ "FRQ-08": {
+  "page": 37,
+  "why": "<p><b>(a)</b> Let <i>x=e<sup>−ε/kT</sup></i>. Since <i>Σ<sub>n=0</sub><sup>∞</sup> x<sup>n</sup>=1/(1-x)</i>, normalization gives <i>p<sub>n</sub>=(1-x)x<sup>n</sup></i>. The condition <i>0&lt;x&lt;1</i> follows from positive temperature and spacing.</p><p><b>(b)</b> Differentiate the geometric sum: <i>Σ nx<sup>n-1</sup>=1/(1-x)<sup>2</sup></i>. Multiplication by <i>x</i> gives <i>Σ nx<sup>n</sup>=x/(1-x)<sup>2</sup></i>, so <i>mean(n)=x/(1-x)</i>.</p><p><b>(c)</b> Multiplying by spacing, <i>mean(E)=ε x/(1-x)=ε/(e<sup>ε/kT</sup>-1)</i>. The ground-state offset is excluded because this is thermal excitation energy.</p><p><b>(d)</b> For <i>y=ε/kT&lt;&lt;1</i>, <i>e<sup>y</sup>-1 ≈ y</i>, hence <i>mean(E) ≈ ε/y=kT</i>. This is precisely the classical oscillator result.</p>",
+  "review": "<ul><li><b>Part (a), 3 points:</b> Normalizes the geometric distribution.</li><li><b>Part (b), 3 points:</b> Obtains the weighted geometric sum or equivalent derivative.</li><li><b>Part (c), 3 points:</b> Derives the exact mean energy.</li><li><b>Part (d), 3 points:</b> Uses a valid small-argument expansion and interprets the limit.</li></ul><p><b>Acceptable alternatives.</b> Using the partition-function identity <i>mean(E)=-∂ln Z/∂(1/kT)</i> is acceptable if the steps and energy convention are clear. Equivalent algebra, a clearly labeled graph, or a correct limiting-case argument is acceptable when it reaches the same physical conclusion and preserves the stated convention.</p><p><b>Common errors.</b> Forgetting normalization, differentiating the series incorrectly, reversing the Boltzmann sign, or adding a zero-point term without explaining the convention. A bare numerical answer earns little credit if the ensemble, sign convention, or approximation is not identified.</p><p><b>Further understanding.</b> This problem synthesizes Section 41-3. The important transferable habit is to separate microscopic events from ensemble averages and to separate equilibrium constraints from the kinetics that determine how quickly equilibrium is approached.</p>"
+ },
+ "FRQ-09": {
+  "page": 38,
+  "why": "<p><b>(a)</b> For <i>y=</i>ℏ<i>ω/kT&lt;&lt;1</i>, the denominator is approximately <i>y</i>. Cancellation gives <i>I(ω) ≈ ω<sup>2</sup>kT/(π<sup>2</sup>c<sup>2</sup>)</i>, the Rayleigh-Jeans law.</p><p><b>(b)</b> For <i>y&gt;&gt;1</i>, subtracting one is negligible, so <i>I(ω) ≈</i> ℏ<i>ω<sup>3</sup>e<sup>−</sup></i><sup>ℏ</sup><i><sup>ω/kT</sup>/(π<sup>2</sup>c<sup>2</sup>)</i>.</p><p><b>(c)</b> An exponential decay dominates every fixed polynomial power. Consequently the tail integral is finite, unlike the classical frequency-squared tail.</p><p><b>(d)</b> Spectral energy in a bin is preserved: <i>I<sub>λ</sub> dλ=I<sub>ω</sub>|dω|</i>. The Jacobian depends on wavelength, reshaping the density and shifting its maximum. A density's peak is not coordinate invariant.</p>",
+  "review": "<ul><li><b>Part (a), 3 points:</b> Obtains Rayleigh-Jeans with correct dependence.</li><li><b>Part (b), 3 points:</b> Obtains the exponential tail.</li><li><b>Part (c), 3 points:</b> Explains convergence mathematically.</li><li><b>Part (d), 3 points:</b> Uses the spectral-density Jacobian concept.</li></ul><p><b>Acceptable alternatives.</b> Series expansion or l'Hopital's rule may establish the low-frequency limit. A qualitative exponential-versus-polynomial comparison is acceptable for convergence if stated clearly. Equivalent algebra, a clearly labeled graph, or a correct limiting-case argument is acceptable when it reaches the same physical conclusion and preserves the stated convention.</p><p><b>Common errors.</b> Dropping one in the wrong limit, claiming a hard maximum frequency, or transforming only the horizontal coordinate and not the density Jacobian. A bare numerical answer earns little credit if the ensemble, sign convention, or approximation is not identified.</p><p><b>Further understanding.</b> This problem synthesizes Section 41-3. The important transferable habit is to separate microscopic events from ensemble averages and to separate equilibrium constraints from the kinetics that determine how quickly equilibrium is approached.</p>"
+ },
+ "FRQ-10": {
+  "page": 38,
+  "why": "<p><b>(a)</b> The ratio is <i>mean(E)/(kT)=y/(e<sup>y</sup>-1)=0.5/(e<sup>0.5</sup>-1)=0.7707</i>.</p><p><b>(b)</b> Classical equipartition predicts one in these units, so it is high by <i>1-0.7707=0.2293</i>, or <i>22.9%</i>, relative to the classical value. Relative to the exact value the excess would be <i>29.8%</i>; the denominator convention must be stated.</p><p><b>(c)</b> The adjacent population ratio is <i>e<sup>−y</sup>=e<sup>−0.5</sup>=0.6065</i>.</p><p><b>(d)</b> The controlling ratio <i>y</i> is unchanged, so the dimensionless mean-energy ratio and population ratio stay unchanged. The absolute energy scale <i>kT</i> and spacing both double.</p>",
+  "review": "<ul><li><b>Part (a), 3 points:</b> Evaluates the exact dimensionless energy.</li><li><b>Part (b), 3 points:</b> Calculates and labels a consistent percentage error.</li><li><b>Part (c), 3 points:</b> Uses the Boltzmann ratio.</li><li><b>Part (d), 3 points:</b> Recognizes scale invariance of the dimensionless ratio and distinguishes absolute energy.</li></ul><p><b>Acceptable alternatives.</b> Either clearly labeled percentage-error denominator is acceptable. Direct use of the geometric distribution is equivalent for the population ratio. Equivalent algebra, a clearly labeled graph, or a correct limiting-case argument is acceptable when it reaches the same physical conclusion and preserves the stated convention.</p><p><b>Common errors.</b> Reporting the energy ratio as the population ratio, leaving percentage-error convention unstated, or changing <i>y</i> when numerator and denominator scale together. A bare numerical answer earns little credit if the ensemble, sign convention, or approximation is not identified.</p><p><b>Further understanding.</b> This problem synthesizes Section 41-3. The important transferable habit is to separate microscopic events from ensemble averages and to separate equilibrium constraints from the kinetics that determine how quickly equilibrium is approached.</p>"
+ },
+ "FRQ-11": {
+  "page": 39,
+  "why": "<p><b>(a)</b> The endpoint relative to the start is <b><i>R</i></b><i><sub>N</sub>=Σ<sub>j=1</sub><sup>N</sup></i> <b><i>L</i></b><i><sub>j</sub></i>. Isotropy also gives <i>mean(</i><b><i>R</i></b><i><sub>N</sub>)=</i> <b><i>0</i></b>.</p><p><b>(b)</b> Squaring gives <i>R<sub>N</sub><sup>2</sup>=Σ<sub>j</sub>L<sub>j</sub><sup>2</sup>+2Σ<sub>i&lt;j</sub></i> <b><i>L</i></b><i><sub>i</sub>·</i> <b><i>L</i></b><i><sub>j</sub></i>. The first sum is <i>NL<sup>2</sup></i>.</p><p><b>(c)</b> For <i>i≠ j</i>, condition on the earlier history. Independence and isotropy make the conditional mean of the later vector zero, so every cross-term average vanishes. Therefore <i>mean(R<sub>N</sub><sup>2</sup>)=NL<sup>2</sup></i>.</p><p><b>(d)</b> The root-mean-square displacement is <i>L√(N)</i>. The path length is exactly <i>NL</i>. Their ratio grows as <i>√(N)</i>, demonstrating cancellation in displacement.</p>",
+  "review": "<ul><li><b>Part (a), 3 points:</b> Defines the vector sum and mean direction.</li><li><b>Part (b), 3 points:</b> Expands the square completely.</li><li><b>Part (c), 3 points:</b> Uses independence and isotropy to average cross terms.</li><li><b>Part (d), 3 points:</b> Reports and distinguishes both requested distances.</li></ul><p><b>Acceptable alternatives.</b> A recursive proof using <b><i>R</i></b><i><sub>N</sub>=</i> <b><i>R</i></b><i><sub>N-1</sub>+</i> <b><i>L</i></b><i><sub>N</sub></i> is equivalent. Variable step lengths are acceptable if <i>L<sup>2</sup></i></p><p>is replaced by the mean squared step length. Equivalent algebra, a clearly labeled graph, or a correct limiting-case argument is acceptable when it reaches the same physical conclusion and preserves the stated convention.</p><p><b>Common errors.</b> Claiming each cross term is individually zero, treating all steps as parallel, or confusing path length with displacement. A bare numerical answer earns little credit if the ensemble, sign convention, or approximation is not identified.</p><p><b>Further understanding.</b> This problem synthesizes Section 41-4. The important transferable habit is to separate microscopic events from ensemble averages and to separate equilibrium constraints from the kinetics that determine how quickly equilibrium is approached.</p>"
+ },
+ "FRQ-12": {
+  "page": 40,
+  "why": "<p><b>(a)</b> Rotational symmetry gives <i>mean(</i><b><i>R</i></b><i>)=</i> <b><i>0</i></b>. A finite sample will have a small residual whose uncertainty decreases with sample size.</p><p><b>(b)</b> The mean-square distance is <i>NL<sup>2</sup>=400(0.50 mm)<sup>2</sup>=100 mm<sup>2</sup></i>.</p><p><b>(c)</b> Taking the square root gives <i>R<sub>rms</sub>=10.0 mm</i>.</p><p><b>(d)</b> The mean magnitude is <i>mean(R)</i>, while root-mean-square is <i>√(mean(R<sup>2</sup>))</i>. A nonlinear square root cannot generally be moved through an average. They differ by a distribution-dependent numerical factor.</p>",
+  "review": "<ul><li><b>Part (a), 3 points:</b> Uses isotropy for the vector mean.</li><li><b>Part (b), 3 points:</b> Computes the squared endpoint with units.</li><li><b>Part (c), 3 points:</b> Takes the correct root and reports distance.</li><li><b>Part (d), 3 points:</b> Explains the distinction between two statistical operations.</li></ul><p><b>Acceptable alternatives.</b> A component-variance derivation is acceptable. A correct Rayleigh-distribution calculation of the mean magnitude can be included but is not required. Equivalent algebra, a clearly labeled graph, or a correct limiting-case argument is acceptable when it reaches the same physical conclusion and preserves the stated convention.</p><p><b>Common errors.</b> Saying a zero vector mean gives zero typical distance, failing to square the step length, or assuming mean and root-mean-square are algebraically interchangeable. A bare numerical answer earns little credit if the ensemble, sign convention, or approximation is not identified.</p><p><b>Further understanding.</b> This problem synthesizes Section 41-4. The important transferable habit is to separate microscopic events from ensemble averages and to separate equilibrium constraints from the kinetics that determine how quickly equilibrium is approached.</p>"
+ },
+ "FRQ-13": {
+  "page": 40,
+  "why": "<p><b>(a)</b> At terminal speed, <i>F=ζ v</i>. Therefore <i>ζ=F/v=(3.00×10<sup>−14</sup>)/(2.00×10<sup>−6</sup>)=1.50×10<sup>−8</sup> kg s<sup>−1</sup></i>.</p><p><b>(b)</b> Mobility is <i>b=v/F=1/ζ=6.67×10<sup>7</sup> m s<sup>−1</sup> N<sup>−1</sup></i>.</p><p><b>(c)</b> The Einstein relation gives <i>D=bkT=(6.67×10<sup>7</sup>)(1.380649×10<sup>−23</sup>)(298)=2.74×10<sup>−13</sup> m<sup>2</sup> s<sup>−1</sup></i>.</p><p><b>(d)</b> Repeat at several small positive and negative forces and check a straight force-speed relation through the origin. Verify steady speed is reached, fluid temperature is stable, boundaries are distant, and the bead is not causing convection.</p>",
+  "review": "<ul><li><b>Part (a), 3 points:</b> Uses terminal force balance and computes drag.</li><li><b>Part (b), 3 points:</b> Takes the reciprocal with suitable units.</li><li><b>Part (c), 3 points:</b> Applies Einstein's relation and evaluates it.</li><li><b>Part (d), 3 points:</b> Names two tests tied to linearity, steady state, or environmental assumptions.</li></ul><p><b>Acceptable alternatives.</b> Reciprocal units for drag and mobility may be expressed in equivalent base units. A slope fit rather than a single ratio is preferred and earns full credit. Equivalent algebra, a clearly labeled graph, or a correct limiting-case argument is acceptable when it reaches the same physical conclusion and preserves the stated convention.</p><p><b>Common errors.</b> Using acceleration instead of terminal balance, interchanging drag and mobility, or using Celsius rather than kelvin in thermal energy. A bare numerical answer earns little credit if the ensemble, sign convention, or approximation is not identified.</p><p><b>Further understanding.</b> This problem synthesizes Section 41-4. The important transferable habit is to separate microscopic events from ensemble averages and to separate equilibrium constraints from the kinetics that determine how quickly equilibrium is approached.</p>"
+ },
+ "FRQ-14": {
+  "page": 41,
+  "why": "<p><b>(a)</b> In one dimension, <i>J<sub>diff</sub>=-D dn/dx</i>. Force <i>F=-dU/dx</i> produces drift speed <i>bF</i>, so <i>J<sub>drift</sub>=nbF</i>.</p><p><b>(b)</b> Equilibrium has no net current: <i>-D dn/dx+nbF=0</i>, or <i>D dn/dx=nbF</i>. This balances opposing fluxes rather than setting each microscopic motion to zero.</p><p><b>(c)</b> With <i>n=n<sub>0</sub>e<sup>−U/kT</sup></i>, differentiation gives <i>dn/dx=-(n/kT)dU/dx=nF/(kT)</i>.</p><p><b>(d)</b> Substitute into the zero-current condition: <i>D[nF/(kT)]=nbF</i>. For nonzero test force and density, cancellation gives <i>D=bkT</i>. Continuity extends the result to the zero-force limit.</p>",
+  "review": "<ul><li><b>Part (a), 3 points:</b> Writes both currents with correct directions.</li><li><b>Part (b), 3 points:</b> Uses zero net current, not zero microscopic current.</li><li><b>Part (c), 3 points:</b> Differentiates the Boltzmann factor correctly.</li><li><b>Part (d), 3 points:</b> Combines and isolates the Einstein relation with units or interpretation.</li></ul><p><b>Acceptable alternatives.</b> A derivation from the Langevin equation or Fokker-Planck equation is acceptable if it clearly invokes thermal equilibrium and the same mobility definition. Equivalent algebra, a clearly labeled graph, or a correct limiting-case argument is acceptable when it reaches the same physical conclusion and preserves the stated convention.</p><p><b>Common errors.</b> Using the wrong sign for force, equating density rather than flux, or cancelling factors before establishing the equilibrium condition. A bare numerical answer earns little credit if the ensemble, sign convention, or approximation is not identified.</p><p><b>Further understanding.</b> This problem synthesizes Section 41-4. The important transferable habit is to separate microscopic events from ensemble averages and to separate equilibrium constraints from the kinetics that determine how quickly equilibrium is approached.</p>"
+ },
+ "FRQ-15": {
+  "page": 41,
+  "why": "<p><b>(a)</b> The diffusion coefficient is <i>D=kT/ζ=(1.380649×10<sup>−23</sup>)(310)/(8.00×10<sup>−9</sup>)=5.35×10<sup>−13</sup> m<sup>2</sup> s<sup>−1</sup></i>.</p><p><b>(b)</b> One dimension gives <i>x<sub>rms</sub>=√(2Dt)=√(2(5.35×10<sup>−13</sup>)(5.00))=2.31 μ m</i>.</p><p><b>(c)</b> Three dimensions give <i>R<sub>rms</sub>=√(6Dt)=4.01 μ m</i>, which is <i>√(3)</i> times the one-coordinate result.</p><p><b>(d)</b> Doubling drag halves <i>D</i>. Each root-mean-square distance scales as <i>√(D)</i>, so both fall by <i>1/√(2)</i>, not by one half.</p>",
+  "review": "<ul><li><b>Part (a), 3 points:</b> Applies the drag form of Einstein's relation.</li><li><b>Part (b), 3 points:</b> Uses the one-dimensional coefficient and evaluates distance.</li><li><b>Part (c), 3 points:</b> Uses the three-dimensional coefficient and interprets the ratio.</li><li><b>Part (d), 3 points:</b> Combines inverse drag scaling with a square root.</li></ul><p><b>Acceptable alternatives.</b> Leaving answers as square-root expressions is acceptable if values and units are consistent. A component-by-component three-dimensional calculation is equivalent. Equivalent algebra, a clearly labeled graph, or a correct limiting-case argument is acceptable when it reaches the same physical conclusion and preserves the stated convention.</p><p><b>Common errors.</b> Using <i>6Dt</i> as a distance rather than distance squared, omitting the square root, or scaling root-mean-square distance linearly with drag. A bare numerical answer earns little credit if the ensemble, sign convention, or approximation is not identified.</p><p><b>Further understanding.</b> This problem synthesizes Section 41-4. The important transferable habit is to separate microscopic events from ensemble averages and to separate equilibrium constraints from the kinetics that determine how quickly equilibrium is approached.</p>"
+ },
+ "FRQ-16": {
+  "page": 42,
+  "why": "<p><b>(a)</b> For two independent observed coordinates, <i>mean(Δ r<sup>2</sup>)=4DΔ t</i>, so the ideal slope is <i>4D</i>.</p><p><b>(b)</b> Independent localization errors at the two endpoints add variance and can create a positive intercept. An immobilized bead under identical imaging conditions estimates this contribution. Motion blur can modify the short-lag shape as well.</p><p><b>(c)</b> A constant drift velocity contributes approximately <i>v<sub>d</sub><sup>2</sup>Δ t<sup>2</sup></i>, producing upward curvature and an apparent superdiffusive long-time trend. Subtracting collective frame motion or fitting drift explicitly is necessary.</p><p><b>(d)</b> Use many tracks or many time origins, estimate uncertainties accounting for overlapping increments, calibrate pixel size and timing, measure immobilized controls, remove common drift, and fit only lags between the blur-dominated and confinement-dominated regimes.</p>",
+  "review": "<ul><li><b>Part (a), 3 points:</b> Identifies the planar factor four.</li><li><b>Part (b), 3 points:</b> Connects intercept to two-position localization variance or justified alternative.</li><li><b>Part (c), 3 points:</b> Derives or explains the quadratic drift contribution.</li><li><b>Part (d), 3 points:</b> Provides a coherent fit range and at least two controls.</li></ul><p><b>Acceptable alternatives.</b> A covariance-based localization correction or maximum-likelihood diffusion estimate is acceptable when its assumptions are stated. Tracking one coordinate with slope <i>2D</i> is also acceptable if declared. Equivalent algebra, a clearly labeled graph, or a correct limiting-case argument is acceptable when it reaches the same physical conclusion and preserves the stated convention.</p><p><b>Common errors.</b> Using the three-dimensional factor six for planar data, calling every intercept physical diffusion, or fitting all lags without checking drift and boundaries. A bare numerical answer earns little credit if the ensemble, sign convention, or approximation is not identified.</p><p><b>Further understanding.</b> This problem synthesizes Section 41-4. The important transferable habit is to separate microscopic events from ensemble averages and to separate equilibrium constraints from the kinetics that determine how quickly equilibrium is approached.</p>"
+ },
+ "FRQ-17": {
+  "page": 43,
+  "why": "<p><b>(a)</b> The relaxation time is <i>t<sub>m</sub>=m/ζ=5.00×10<sup>−8</sup> s</i>. It is the scale over which velocity memory is lost in the simple linear-drag model.</p><p><b>(b)</b> For <i>t&lt;&lt; t<sub>m</sub></i>, <i>x ≈ v<sub>x</sub>t</i> and equipartition gives <i>mean(x<sup>2</sup>) ≈ (kT/m)t<sup>2</sup></i>.</p><p><b>(c)</b> For <i>t&gt;&gt; t<sub>m</sub></i>, <i>mean(x<sup>2</sup>)=2Dt=2(kT/ζ)t</i>. The two asymptotic expressions have the same order near <i>t<sub>m</sub></i>, though the exact crossover is smooth.</p><p><b>(d)</b> Using the ballistic estimate at <i>t<sub>m</sub></i>, the scale is <i>√(kT/m) t<sub>m</sub>≈1.02×10<sup>−10</sup> m</i>, about one tenth of a nanometre. The diffusive estimate at the same nominal time is larger by <i>√(2)</i>, so both asymptotic laws identify the same order of magnitude. Both the roughly <i>50 ns</i> time and subnanometre distance are below ordinary video resolution.</p>",
+  "review": "<ul><li><b>Part (a), 3 points:</b> Computes the relaxation time with units.</li><li><b>Part (b), 3 points:</b> Uses velocity memory and equipartition for the ballistic law.</li><li><b>Part (c), 3 points:</b> Uses Einstein diffusion for the long-time law.</li><li><b>Part (d), 3 points:</b> Estimates a spatial scale and connects it to instrumental resolution.</li></ul><p><b>Acceptable alternatives.</b> An exact Ornstein-Uhlenbeck mean-square formula is acceptable and may give the crossover coefficient more accurately. Order-of-magnitude agreement earns full credit in part (d). Equivalent algebra, a clearly labeled graph, or a correct limiting-case argument is acceptable when it reaches the same physical conclusion and preserves the stated convention.</p><p><b>Common errors.</b> Using drag time as <i>ζ/m</i>, applying the diffusive law at zero time without qualification, or confusing variance and root-mean-square displacement. A bare numerical answer earns little credit if the ensemble, sign convention, or approximation is not identified.</p><p><b>Further understanding.</b> This problem synthesizes Section 41-4. The important transferable habit is to separate microscopic events from ensemble averages and to separate equilibrium constraints from the kinetics that determine how quickly equilibrium is approached.</p>"
+ },
+ "FRQ-18": {
+  "page": 43,
+  "why": "<p><b>(a)</b> The three-dimensional law is <i>s=dmean(R<sup>2</sup>)/dt=6kT/ζ</i>. Therefore <i>k=sζ/(6T)</i>.</p><p><b>(b)</b> Substitution gives <i>k=(2.40×10<sup>−12</sup>)(1.00×10<sup>−8</sup>)/[6(300)]=1.33×10<sup>−23</sup> J K<sup>−1</sup></i>.</p><p><b>(c)</b> Then <i>N<sub>A</sub>=R/k=8.314462618/(1.33×10<sup>−23</sup>)=6.24×10<sup>23</sup> mol<sup>−1</sup></i>. The difference from the modern value reflects the illustrative measurement.</p><p><b>(d)</b> The estimate is within a few percent, encouraging but not exact. Plausible biases include drag altered by a nearby wall, temperature error, two-dimensional projection mistaken for three dimensions, localization blur, sample drift, nonspherical beads, or statistically correlated increments.</p>",
+  "review": "<ul><li><b>Part (a), 3 points:</b> Rearranges the correct three-dimensional slope.</li><li><b>Part (b), 3 points:</b> Computes <i>k</i> with units.</li><li><b>Part (c), 3 points:</b> Uses the molar relation and evaluates <i>N<sub>A</sub></i>.</li><li><b>Part (d), 3 points:</b> Compares responsibly and names two credible systematic effects.</li></ul><p><b>Acceptable alternatives.</b> A fit through <i>D=s/6</i> followed by <i>k=Dζ/T</i> is equivalent. Correct propagation of reasonable measurement uncertainties can supplement the assessment. Equivalent algebra, a clearly labeled graph, or a correct limiting-case argument is acceptable when it reaches the same physical conclusion and preserves the stated convention.</p><p><b>Common errors.</b> Using the planar factor four, reversing <i>R=N<sub>A</sub>k</i>, omitting kelvin temperature, or reporting agreement without discussing uncertainty. A bare numerical answer earns little credit if the ensemble, sign convention, or approximation is not identified.</p><p><b>Further understanding.</b> This problem synthesizes Section 41-4. The important transferable habit is to separate microscopic events from ensemble averages and to separate equilibrium constraints from the kinetics that determine how quickly equilibrium is approached.</p>"
+ },
+ "FRQ-19": {
+  "page": 44,
+  "why": "<p><b>(a)</b> The mirror uses angular velocity and angle; the resonator uses current and charge; the radiating oscillator uses mechanical kinetic and restoring energy; the bead uses translational velocity while its long-time coordinate wanders. Each contains a response coordinate whose energy is quadratic near equilibrium.</p><p><b>(b)</b> Fiber or gas friction damps the mirror, resistance damps the circuit, radiation reaction damps the charged oscillator, and viscous drag damps the bead. These channels couple the selected coordinate to many environmental degrees of freedom.</p><p><b>(c)</b> A bath at temperature <i>T</i> cannot only remove energy. Detailed balance requires random drive that maintains the appropriate equilibrium distribution. Equipartition fixes classical variance; measured damping or mobility then calibrates spectral noise or diffusion strength.</p><p><b>(d)</b> At high frequency or low temperature, quantum level spacing invalidates classical equipartition. At very short Brownian times inertia creates ballistic motion; in rarefied, confined, active, or nonlinear environments the simple local drag and white-noise approximations can also fail.</p>",
+  "review": "<ul><li><b>Part (a), 3 points:</b> Maps all four systems to relevant quadratic coordinates.</li><li><b>Part (b), 3 points:</b> Names a physical loss channel for each.</li><li><b>Part (c), 3 points:</b> Explains detailed balance and calibration of fluctuations.</li><li><b>Part (d), 3 points:</b> States two genuine regime limitations with their consequences.</li></ul><p><b>Acceptable alternatives.</b> Other correct pairs of quadratic coordinate and environmental loss are acceptable. A modern fluctuation-dissipation theorem statement is welcome if it is explained rather than merely named. Equivalent algebra, a clearly labeled graph, or a correct limiting-case argument is acceptable when it reaches the same physical conclusion and preserves the stated convention.</p><p><b>Common errors.</b> Saying dissipation destroys equilibrium fluctuations, assigning <i>kT</i> to every coordinate regardless of quantum scale, or failing to identify a concrete response channel. A bare numerical answer earns little credit if the ensemble, sign convention, or approximation is not identified.</p><p><b>Further understanding.</b> This problem synthesizes Chapter integration. The important transferable habit is to separate microscopic events from ensemble averages and to separate equilibrium constraints from the kinetics that determine how quickly equilibrium is approached.</p>"
+ },
+ "FRQ-20": {
+  "page": 45,
+  "why": "<p><b>(a)</b> A diffusion coefficient is not endpoint distance divided by time; it relates mean-square displacement to time and has units of area per time. One short trajectory with five frames is also an inadequate ensemble and cannot establish a linear mean-square law.</p><p><b>(b)</b> Uniform flow adds a mean displacement <i>v<sub>d</sub>t</i> and a squared contribution <i>v<sub>d</sub><sup>2</sup>t<sup>2</sup></i>. It can be mistaken for enhanced or anomalous diffusion unless collective drift is measured and removed.</p><p><b>(c)</b> Estimate <i>mean(|</i> <b><i>r</i></b> <i>(t+Δ t)-</i> <b><i>r</i></b> <i>(t)|<sup>2</sup>)</i> over many independent particles or appropriately spaced time origins. Fit the linear regime to <i>2dDΔ t</i>, including localization and drift terms when justified, and report uncertainty.</p><p><b>(d)</b> Use longer and repeated tracks, an immobilized-particle localization control, independent temperature measurement, pixel and time calibration, drift markers or common-mode subtraction, several lag times, boundary checks, a steady-force drag calibration, and tests for linear response and bead uniformity.</p>",
+  "review": "<ul><li><b>Part (a), 3 points:</b> Names two distinct observable or sampling errors.</li><li><b>Part (b), 3 points:</b> Explains the drift contribution and its time dependence.</li><li><b>Part (c), 3 points:</b> Defines a valid mean-square or equivalent statistical estimator.</li><li><b>Part (d), 3 points:</b> Provides four relevant checks tied to identified assumptions.</li></ul><p><b>Acceptable alternatives.</b> A likelihood or Bayesian trajectory model is acceptable if it estimates diffusion, drift, and measurement noise explicitly. Four well-justified controls from the solution list or comparable alternatives earn full credit. Equivalent algebra, a clearly labeled graph, or a correct limiting-case argument is acceptable when it reaches the same physical conclusion and preserves the stated convention.</p><p><b>Common errors and transfer check.</b> Do not use speed units for diffusion, treat one endpoint as an ensemble, ignore drift curvature, or overfit correlated lags. For transfer, vary drift or localization noise and state how the estimator and controls must change.</p>"
+ }
+});

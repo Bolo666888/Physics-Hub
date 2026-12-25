@@ -1,0 +1,458 @@
+Feynman.add('1-15', 'lessons', [
+ {
+  "id": "1",
+  "title": "The principle of relativity",
+  "page": 4,
+  "groups": [
+   {
+    "body": "<p>An inertial frame is one in which an isolated body moves with constant velocity. If frame <i>S'</i> moves at constant velocity relative to inertial frame <i>S</i>, then <i>S'</i> is also inertial. The special-relativity principle says that the same fundamental laws hold in every inertial frame. No experiment performed entirely inside a sealed, uniformly moving laboratory can reveal a privileged state of absolute rest.</p><p>This does not mean observers must agree on every measured number. They can disagree about position, time separation, simultaneity, energy, and momentum. They agree about the form of the laws and about invariant quantities. Coordinate differences are organized by transformations, not left to opinion.</p><p>Maxwell's equations created the historical tension. Their electromagnetic waves propagate in vacuum with speed</p><span class=\"fl-display\">c=\\frac1{\\sqrt{\\mu_0\\epsilon_0}}</span><p>Under a Galilean transformation <i>x'=x-vt</i>, <i>t'=t</i>, ordinary velocity subtraction would make a light ray's speed <i>c-v</i> in <i>S'</i>. Experiments and electromagnetic theory instead support the same vacuum value <i>c</i> for every inertial observer. Einstein's special theory accepts both inertial-law equivalence and invariant <i>c</i>, then changes the transformation of space and time.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/1-15T-04-19.webp\" alt=\"laboratory S · at rest · laboratory S&#x27; · uniform motion · constant relative velocity · Internal experiments obey the same laws in every inertial frame\"></button><figcaption>Two inertial laboratories compare identical experiments; neither reveals absolute uniform motion.</figcaption></figure>",
+    "heading": "Inertial frames and lawful equivalence"
+   },
+   {
+    "body": "<p>Accelerating frames can detect acceleration with an accelerometer, so not every frame is interchangeable in the simple special-relativistic sense. A laboratory can also determine its velocity relative to a material reference such as Earth, the cosmic microwave background, or a passing gas. Such relative velocities do not define an absolute mechanical rest frame in which different fundamental laws hold.</p><p>The relativity principle is local to the modeled conditions. Gravity, acceleration, rotation, and curved spacetime require additional treatment. Special relativity remains essential because every sufficiently small freely falling laboratory is locally described by it.</p>",
+    "heading": "What the principle does not say"
+   },
+   {
+    "body": "<p>A spacecraft moves away from Earth at <i>0.60c</i>. Earth sends a light pulse in the same direction.</p><p>Galilean addition would predict</p><span class=\"fl-display\">u'_{\\mathrm{Galilean}}=c-0.60c=0.40c</span><p>Special relativity instead requires <i>u'=c</i>. This is not an arbitrary exception for light; it follows from the Lorentz transformation. The Galilean answer becomes acceptable only when all relevant speeds are much smaller than <i>c</i>. Here <i>0.60c</i> is not small, so the discrepancy is decisive.</p><p><b>Reasonableness check.</b> A fundamental invariant speed must transform to itself. Any proposed relativistic velocity law should return <i>c</i> when its input is <i>c</i>.</p>",
+    "heading": "Worked Example 1 - Galilean prediction versus invariant light speed",
+    "kind": "example"
+   },
+   {
+    "body": "<p>Two sealed laboratories coast uniformly past one another. Can either laboratory establish that it is \"really moving\" by dropping a ball?</p>",
+    "heading": "Concept check 1",
+    "kind": "check",
+    "answer": "<p>No. Each sees ordinary inertial motion in its own frame. They can measure relative motion between laboratories, but neither obtains a privileged absolute velocity.</p><p><b>Misconception - Relativity says motion is unreal.</b> Relative motion is measurable and physically consequential. What is rejected is a preferred inertial frame with different fundamental laws.</p>"
+   }
+  ]
+ },
+ {
+  "id": "2",
+  "title": "The Lorentz transformation",
+  "page": 5,
+  "groups": [
+   {
+    "body": "<p>An event is something localized in space and time, such as a detector click. Give the event coordinates <i>(t,x,y,z)</i> in frame <i>S</i> and <i>(t',x',y',z')</i> in frame <i>S'</i>. Suppose <i>S'</i> moves at speed <i>v</i> along <i>+x</i>, the axes are parallel, and the origins coincide at <i>t=t'=0</i>.</p><p>Homogeneity of space and time motivates a linear transformation. Requiring light rays <i>x=± ct</i> also to satisfy <i>x'=± ct'</i>, together with symmetry between inertial frames, yields</p><span class=\"fl-display\">x'=\\gamma(x-vt)</span><span class=\"fl-display\">t'=\\gamma\\left(t-\\frac{vx}{c^2}\\right)</span><span class=\"fl-display\">y'=y,\\quad z'=z</span><p>The inverse transformation is found by replacing <i>v</i> with <i>-v</i>:</p><span class=\"fl-display\">x=\\gamma(x'+vt'),\\quad t=\\gamma\\left(t'+\\frac{vx'}{c^2}\\right)</span><p>Time and position mix. The term <i>vx/c<sup>2</sup></i> has units of time, an immediate dimensional check. When <i>v&lt;&lt; c</i>, <i>γ≈1</i> and the correction to time is small, recovering Galilean behavior.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/1-15T-06-19.webp\" alt=\"x · ct · x&#x27; · ct&#x27; · Lorentz transformations mix space and time while preserving light rays\"></button><figcaption>Parallel frames in standard configuration show one event, relative speed v, and mixed space-time coordinates.</figcaption></figure>",
+    "heading": "Events and standard configuration"
+   },
+   {
+    "body": "<p>For coordinate differences between two events,</p><span class=\"fl-display\">\\Delta x'=\\gamma(\\Delta x-v\\Delta t)</span><span class=\"fl-display\">\\Delta t'=\\gamma\\left(\\Delta t-\\frac{v\\Delta x}{c^2}\\right)</span><p>Direct substitution shows</p><span class=\"fl-display\">c^2(\\Delta t')^2-(\\Delta x')^2=c^2\\Delta t^2-\\Delta x^2</span><p>for one spatial dimension. Including all three spatial directions gives</p><span class=\"fl-display\">\\Delta s^2=c^2\\Delta t^2-\\Delta x^2-\\Delta y^2-\\Delta z^2</span><p>This interval replaces separate Euclidean invariance of distance and time. Lorentz transformations preserve <i>Δ s<sup>2</sup></i>.</p>",
+    "heading": "Invariance of the spacetime interval"
+   },
+   {
+    "body": "<p>In <i>S</i>, a flash occurs at <i>x=900 m</i> and <i>t=4.00 μs</i>. Frame <i>S'</i> moves at <i>v=0.60c</i>. Here <i>γ=1.25</i>.</p><span class=\"fl-display\">x'=1.25[900-(0.60c)(4.00\\times10^{-6})]</span><p>Since <i>c(4.00 μs)=1200 m</i>,</p><span class=\"fl-display\">x'\\approx1.25(900-720)=225\\ \\mathrm m</span><p>For time,</p><span class=\"fl-display\">t'=1.25\\left[4.00\\ \\mu\\mathrm s-\\frac{(0.60c)(900\\ \\mathrm m)}{c^2}\\right]</span><p>The second term is <i>0.60(900/c)=1.80 μs</i>, so</p><span class=\"fl-display\">t'\\approx1.25(2.20\\ \\mu\\mathrm s)=2.75\\ \\mu\\mathrm s</span><p><b>Check.</b> The interval in <i>S</i> is <i>c<sup>2</sup>t<sup>2</sup>-x<sup>2</sup>=(1200<sup>2</sup>-900<sup>2</sup>) m<sup>2</sup>=630 000 m<sup>2</sup></i>. In <i>S'</i>, <i>ct'=825 m</i>, so <i>825<sup>2</sup>-225<sup>2</sup>=630 000 m<sup>2</sup></i>.</p>",
+    "heading": "Worked Example 2 - Transforming one event",
+    "kind": "example"
+   },
+   {
+    "body": "<p>Two events in <i>S</i> have <i>Δ x=600 m</i> and <i>Δ t=3.00 μs</i>. Set <i>Δ x'=0</i>:</p><span class=\"fl-display\">0=\\gamma(\\Delta x-v\\Delta t)\\quad\\Rightarrow\\quad v=\\frac{\\Delta x}{\\Delta t}=\\frac{600}{3.00\\times10^{-6}}=2.00\\times10^8\\ \\mathrm{m\\,s^{-1}}\\approx0.667c</span><p>Because <i>v&lt;c</i>, such an inertial frame exists. The interval is timelike:</p><span class=\"fl-display\">c^2\\Delta t^2-\\Delta x^2\\approx(900^2-600^2)\\ \\mathrm m^2&gt;0</span><p><b>Interpretation.</b> A timelike pair can be observed from a frame in which the events happen at one place, but no inertial frame makes them simultaneous.</p>",
+    "heading": "Worked Example 3 - Finding the frame where two events share a position",
+    "kind": "example"
+   },
+   {
+    "body": "<p>Why does the inverse transformation use <i>-v</i>?</p>",
+    "heading": "Concept check 2",
+    "kind": "check",
+    "answer": "<p>If <i>S'</i> moves at <i>+v</i> relative to <i>S</i>, then <i>S</i> moves at <i>-v</i> relative to <i>S'</i>. Symmetry between inertial frames requires the same transformation form with the reversed relative velocity.</p>"
+   }
+  ]
+ },
+ {
+  "id": "3",
+  "title": "The Michelson-Morley experiment",
+  "page": 8,
+  "groups": [
+   {
+    "body": "<p>Nineteenth-century physicists often pictured light as a wave in a mechanical luminiferous ether. If Earth moved through that medium, light travel time along an interferometer arm parallel to the supposed ether wind would differ from travel time along a perpendicular arm.</p><p>For arm length <i>L</i>, a simple pre-relativistic calculation gives the parallel round-trip time</p><span class=\"fl-display\">t_\\parallel=\\frac L{c-v}+\\frac L{c+v}=\\frac{2Lc}{c^2-v^2}</span><p>while the transverse path, using a diagonal light route in the presumed ether frame, gives</p><span class=\"fl-display\">t_\\perp=\\frac{2L}{\\sqrt{c^2-v^2}}</span><p>For <i>β&lt;&lt;1</i>, the difference is approximately</p><span class=\"fl-display\">\\Delta t\\approx\\frac{Lv^2}{c^3}</span><p>Rotating the apparatus should interchange the arms and shift the interference fringes. Michelson and Morley did not observe the expected ether-wind shift.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/1-15T-09-15.webp\" alt=\"source · arm 1 · arm 2 · Rotation produced no ether-wind fringe shift\"></button><figcaption>A two-arm interferometer rotates while predicted ether-wind travel-time differences fail to appear.</figcaption></figure>",
+    "heading": "The ether-wind expectation"
+   },
+   {
+    "body": "<p>The experiment strongly undermined the simple stationary-ether model and helped motivate Lorentz-invariant physics. It did not, by itself and without theoretical context, derive every equation of special relativity. Lorentz and FitzGerald proposed length contraction as an ether-compatible explanation; Einstein reorganized the subject around inertial-frame equivalence and invariant light speed.</p><p>Modern resonator and clock experiments test Lorentz symmetry far beyond the original sensitivity. The historical lesson is not that one apparatus single-handedly \"proved Einstein,\" but that precise null results constrain the structure of viable theories.</p>",
+    "heading": "What the null result means"
+   },
+   {
+    "body": "<p>Suppose <i>L=11.0 m</i>, effective optical path is doubled by a round trip, <i>v=3.00×10<sup>4</sup> m s<sup>−1</sup></i>, and wavelength is <i>500 nm</i>. A rough rotation-induced path-difference scale is</p><span class=\"fl-display\">\\Delta\\ell\\sim\\frac{2Lv^2}{c^2}</span><p>Then</p><span class=\"fl-display\">\\Delta\\ell\\sim\\frac{2(11.0)(3.00\\times10^4)^2}{(3.00\\times10^8)^2}=2.20\\times10^{-7}\\ \\mathrm m</span><p>The corresponding fringe scale is</p><span class=\"fl-display\">N\\sim\\frac{\\Delta\\ell}\\lambda=\\frac{2.20\\times10^{-7}}{5.00\\times10^{-7}}=0.44</span><p>The precise historical prediction depends on effective path length and rotation convention, but the order of magnitude is experimentally accessible. The absence of the expected periodic shift was therefore meaningful.</p><p><b>Reasonableness check.</b> The effect is second order in <i>v/c</i>, so it is small but not zero in the classical ether model.</p>",
+    "heading": "Worked Example 4 - Estimated classical fringe shift",
+    "kind": "example"
+   },
+   {
+    "body": "<p>Why is a null result informative?</p>",
+    "heading": "Concept check 3",
+    "kind": "check",
+    "answer": "<p>Because a quantitative theory predicted a signal above the apparatus sensitivity with a definite dependence on orientation. Failure to observe that signature excludes or restricts the theory.</p><p><b>Misconception - Michelson-Morley measured the one-way speed of light without clocks.</b> The interferometer compares round-trip phases. One-way speed measurements also require a clock-synchronization convention.</p>"
+   }
+  ]
+ },
+ {
+  "id": "4",
+  "title": "Transformation of time",
+  "page": 10,
+  "groups": [
+   {
+    "body": "<p>Proper time <i>Δτ</i> is the time between two timelike-separated events measured by a clock present at both events. In the clock's rest frame, <i>Δ x'=0</i>. The interval gives</p><span class=\"fl-display\">c^2\\Delta\\tau^2=c^2\\Delta t^2-\\Delta x^2</span><p>If the clock moves at speed <i>v</i> in <i>S</i>, then <i>Δ x=vΔ t</i>, so</p><span class=\"fl-display\">\\Delta\\tau=\\Delta t\\sqrt{1-\\frac{v^2}{c^2}}=\\frac{\\Delta t}\\gamma</span><p>Thus</p><span class=\"fl-display\">\\Delta t=\\gamma\\Delta\\tau</span><p>The coordinate time between the same events in a frame where the clock moves is greater than the proper time recorded by the clock.</p><p>A light clock makes the geometry visible. In its rest frame, light travels vertically between mirrors. In a frame where the clock moves sideways, the light follows a longer diagonal route. Since every inertial observer measures the same <i>c</i>, the moving clock's tick interval is longer.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/1-15T-11-14.webp\" alt=\"proper time longer light path · A moving light clock takes longer between ticks\"></button><figcaption>A light clock is vertical at rest but traces a longer diagonal light path when the clock moves.</figcaption></figure>",
+    "heading": "Proper time and a light clock"
+   },
+   {
+    "body": "<p>Each inertial observer may say the other's uniformly moving clocks run slow. These statements compare different pairs of distant synchronized clocks and different simultaneity slices. There is no contradiction until one specifies common departure and reunion events. If two travelers reunite after one changes inertial frames, their elapsed proper times can differ; Chapter 16 analyzes that twin scenario.</p>",
+    "heading": "Reciprocal observations without contradiction"
+   },
+   {
+    "body": "<p>A muon's mean proper lifetime is approximately <i>2.20 μs</i>. Suppose muons move at <i>0.995c</i>, for which</p><span class=\"fl-display\">\\gamma=\\frac1{\\sqrt{1-0.995^2}}\\approx10.0</span><p>In the laboratory, the mean lifetime is</p><span class=\"fl-display\">\\Delta t=\\gamma\\Delta\\tau\\approx22.0\\ \\mu\\mathrm s</span><p>The mean travel distance is</p><span class=\"fl-display\">d=v\\Delta t\\approx(0.995c)(22.0\\times10^{-6}\\ \\mathrm s)\\approx6.56\\ \\mathrm{km}</span><p>Without time dilation, the corresponding distance would be only about <i>657 m</i>. The actual survival is statistical, not an abrupt decay at one lifetime, but the extended distribution agrees with relativistic proper time.</p>",
+    "heading": "Worked Example 5 - Muon survival",
+    "kind": "example"
+   },
+   {
+    "body": "<p>A spacecraft coasts at <i>0.80c</i> for <i>5.00</i> years of Earth-frame coordinate time. Here <i>γ=1.667</i>. The spacecraft clock advances</p><span class=\"fl-display\">\\Delta\\tau\\approx\\frac{5.00}{1.667}\\approx3.00\\ \\mathrm{yr}</span><p>If the question instead specified <i>5.00</i> years on the spacecraft, Earth would assign <i>8.33</i> years to that same inertial segment. Identifying which time is proper prevents inversion.</p><p><b>Check.</b> Proper time is the smaller positive time for a timelike interval. Since the spacecraft clock connects the two endpoint events, its reading <i>3.00</i> years must not exceed Earth's <i>5.00</i> years for this segment.</p>",
+    "heading": "Worked Example 6 - Designing a clock comparison",
+    "kind": "example"
+   },
+   {
+    "body": "<p>Is time dilation caused by a mechanical defect in moving clocks?</p>",
+    "heading": "Concept check 4",
+    "kind": "check",
+    "answer": "<p>No. Atomic, optical, biological, and light clocks all accumulate the same proper time along the same path. Time dilation is a spacetime relation, not an apparatus malfunction.</p>"
+   }
+  ]
+ },
+ {
+  "id": "5",
+  "title": "Lorentz contraction",
+  "page": 12,
+  "groups": [
+   {
+    "body": "<p>The proper length <i>L<sub>0</sub></i> of an object is the distance between its endpoints measured in the object's rest frame. To measure the length in a frame where the object moves, record both endpoint positions simultaneously in that frame. The result is</p><span class=\"fl-display\">L=\\frac{L_0}\\gamma</span><p>Only the dimension parallel to relative motion contracts. Transverse lengths are unchanged in the standard Lorentz transformation.</p><p>The simultaneity condition is essential. Measuring the front now and the rear later does not generally produce a length. Different frames use different sets of simultaneous endpoint events, which is why they can obtain different lengths without disagreeing about any single event.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/1-15T-13-16.webp\" alt=\"proper length L0 · moving length L · Only the dimension parallel to relative motion contracts\"></button><figcaption>A moving rod is measured by simultaneous endpoint marks in one frame and by its proper length at rest.</figcaption></figure>",
+    "heading": "Proper length and simultaneous endpoints"
+   },
+   {
+    "body": "<p>A spacecraft has proper length <i>L<sub>0</sub>=120 m</i>. It passes Earth at <i>0.80c</i>, so <i>γ=1.667</i>. Earth measures</p><span class=\"fl-display\">L\\approx\\frac{120}{1.667}\\approx72.0\\ \\mathrm m</span><p>Passengers measure <i>120 m</i>, because the spacecraft is at rest for them. Neither observer sees material atoms compressed in the spacecraft rest frame.</p><p>If Earth times how long the whole spacecraft takes to pass one marker, the interval from nose arrival to tail arrival is</p><span class=\"fl-display\">\\Delta t=\\frac Lv=\\frac{72.0}{0.80c}\\approx3.00\\times10^{-7}\\ \\mathrm s</span><p><b>Reasonableness check.</b> A moving length must be smaller than the proper length, and the result approaches <i>L<sub>0</sub></i> as <i>v→0</i>.</p>",
+    "heading": "Worked Example 7 - A moving spacecraft",
+    "kind": "example"
+   },
+   {
+    "body": "<p>Uniform motion poses no stress by itself. Accelerating an extended object while preserving a fixed proper length is subtler because different parts must follow coordinated acceleration histories. Special relativity forbids perfectly rigid bodies whose disturbances propagate instantaneously. Length contraction is a relation between measurements, not a universal recipe for material deformation during acceleration.</p>",
+    "heading": "Born rigidity and acceleration"
+   },
+   {
+    "body": "<p>An observer sees a rod moving perpendicular to its long axis. Is its long dimension Lorentz-contracted?</p>",
+    "heading": "Concept check 5",
+    "kind": "check",
+    "answer": "<p>No. Contraction applies only to the component parallel to the relative velocity.</p><p><b>Misconception - A photograph directly displays Lorentz-contracted length.</b> A photograph collects light emitted at different times from different points. Optical appearance includes light-travel-time effects and is not identical to a simultaneous coordinate measurement.</p>"
+   }
+  ]
+ },
+ {
+  "id": "6",
+  "title": "Simultaneity",
+  "page": 14,
+  "groups": [
+   {
+    "body": "<p>To say two distant events are simultaneous in one frame, that frame needs synchronized clocks. Einstein synchronization uses light: place clocks <i>A</i> and <i>B</i> at rest in one inertial frame, send a light signal from <i>A</i> at <i>t<sub>1</sub></i>, reflect it at <i>B</i>, and receive it back at <i>A</i> at <i>t<sub>2</sub></i>. Set the reflection time to</p><span class=\"fl-display\">t_B=\\frac{t_1+t_2}2</span><p>This convention is compatible with isotropic two-way light speed and the Lorentz transformation.</p><p>For two events,</p><span class=\"fl-display\">\\Delta t'=\\gamma\\left(\\Delta t-\\frac{v\\Delta x}{c^2}\\right)</span><p>If they are simultaneous in <i>S</i>, then <i>Δ t=0</i>, but</p><span class=\"fl-display\">\\Delta t'=-\\gamma\\frac{v\\Delta x}{c^2}</span><p>which is generally nonzero. Distant simultaneity is frame-dependent.</p>",
+    "heading": "Distant clocks and operational definitions"
+   },
+   {
+    "body": "<p>Two lightning strikes occur simultaneously in a track frame, separated by <i>Δ x=600 m</i>. A train moves at <i>0.60c</i>, with <i>γ=1.25</i>. In the train frame,</p><span class=\"fl-display\">\\Delta t'=-1.25\\frac{(0.60c)(600\\ \\mathrm m)}{c^2}\\approx-1.50\\ \\mu\\mathrm s</span><p>If event 2 is in the <i>+x</i> direction, it occurs <i>1.50 μs</i> earlier in the train frame. The sign follows the chosen event ordering and axis; the nonzero magnitude is the physical lesson.</p>",
+    "heading": "Worked Example 8 - Simultaneous lightning strikes",
+    "kind": "example"
+   },
+   {
+    "body": "<p>For spacelike separation, <i>c<sup>2</sup>Δ t<sup>2</sup>-Δ r<sup>2</sup>&lt;0</i>, some inertial frames can reverse event order, and one frame makes the events simultaneous. No signal traveling at or below <i>c</i> can connect them.</p><p>For timelike separation, the order is the same in every inertial frame, and a massive particle or slower-than-light signal can travel from the earlier event to the later one. For lightlike separation, all inertial frames agree that a light signal connects the events.</p><p>Relativity of simultaneity therefore does not make cause precede effect. Causally connectible events have invariant order.</p>",
+    "heading": "Event-order reversal and causality"
+   },
+   {
+    "body": "<p>Let <i>Δ x=900 m</i> and <i>Δ t=2.00 μs</i>. The speed of a frame that would make <i>Δ t'=0</i> is</p><span class=\"fl-display\">v=\\frac{c^2\\Delta t}{\\Delta x}\\approx\\frac{(3.00\\times10^8)^2(2.00\\times10^{-6})}{900}=2.00\\times10^8\\ \\mathrm{m\\,s^{-1}}\\approx0.667c</span><p>This is allowed because the separation is spacelike:</p><span class=\"fl-display\">c\\Delta t\\approx600\\ \\mathrm m&lt;900\\ \\mathrm m</span><p>No subluminal influence can travel <i>900 m</i> in <i>2.00 μs</i>, so reversed temporal order cannot create a causal paradox.</p>",
+    "heading": "Worked Example 9 - Can two events be simultaneous?",
+    "kind": "example"
+   },
+   {
+    "body": "<p>If two events happen at the same place in <i>S</i>, can another inertial frame make them simultaneous?</p>",
+    "heading": "Concept check 6",
+    "kind": "check",
+    "answer": "<p>For distinct timelike events, no. Setting <i>Δ x=0</i> gives <i>Δ t'=γΔ t</i>, which cannot vanish unless <i>Δ t=0</i>.</p>"
+   }
+  ]
+ },
+ {
+  "id": "7",
+  "title": "Four-vectors",
+  "page": 15,
+  "groups": [
+   {
+    "body": "<p>Define the spacetime position four-vector</p><span class=\"fl-display\">x^\\mu=(ct,x,y,z)</span><p>Its Minkowski squared norm is</p><span class=\"fl-display\">x^\\mu x_\\mu=c^2t^2-x^2-y^2-z^2</span><p>Lorentz transformations mix the components while preserving this norm, just as rotations mix Euclidean vector components while preserving ordinary length. The analogy is powerful but not exact: Minkowski geometry has a different sign structure.</p><p>For an interval,</p><span class=\"fl-display\">\\Delta x^\\mu=(c\\Delta t,\\Delta x,\\Delta y,\\Delta z)</span><p>The sign of <i>Δ x<sup>μ</sup>Δ x<sub>μ</sub></i> classifies causal geometry.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/1-15T-16-19.webp\" alt=\"space x · time ct · event X · four-vector · Space-time components change by frame; the interval does not\"></button><figcaption>A spacetime displacement has temporal and spatial components while its Minkowski norm remains invariant.</figcaption></figure>",
+    "heading": "Coordinates as one geometric object"
+   },
+   {
+    "body": "<p>For a massive particle, divide displacement by proper time:</p><span class=\"fl-display\">U^\\mu=\\frac{dx^\\mu}{d\\tau}=\\gamma(c,\\mathbf v)</span><p>Its invariant norm is</p><span class=\"fl-display\">U^\\mu U_\\mu=c^2</span><p>Multiplying by invariant mass gives four-momentum:</p><span class=\"fl-display\">p^\\mu=mU^\\mu=\\left(\\frac Ec,\\mathbf p\\right)=(\\gamma mc,\\gamma m\\mathbf v)</span><p>Its norm is</p><span class=\"fl-display\">p^\\mu p_\\mu=\\frac{E^2}{c^2}-p^2=m^2c^2</span><p>Equivalently,</p><span class=\"fl-display\">E^2=p^2c^2+m^2c^4</span><p>Four-vectors make conservation laws frame-consistent. If total four-momentum is conserved in one inertial frame, Lorentz transformation guarantees conservation in every inertial frame.</p>",
+    "heading": "Four-velocity and four-momentum"
+   },
+   {
+    "body": "<p>Two detector events have</p><span class=\"fl-display\">c\\Delta t=500\\ \\mathrm m,\\quad \\Delta x=300\\ \\mathrm m,\\quad \\Delta y=400\\ \\mathrm m</span><p>Then</p><span class=\"fl-display\">\\Delta s^2=(500^2-300^2-400^2)\\ \\mathrm m^2=0</span><p>The events are lightlike because the spatial separation is <i>500 m</i>. A light pulse can connect them. Every inertial observer obtains zero interval, even though the separate time and spatial components change.</p>",
+    "heading": "Worked Example 10 - Classifying an interval",
+    "kind": "example"
+   },
+   {
+    "body": "<p>Can a massive particle have a lightlike four-velocity?</p>",
+    "heading": "Concept check 7",
+    "kind": "check",
+    "answer": "<p>No. Its four-velocity is defined using proper time and has norm <i>c<sup>2</sup></i>. Light follows a null path with <i>dτ=0</i>, so this massive-particle definition does not apply to photons.</p>"
+   }
+  ]
+ },
+ {
+  "id": "8",
+  "title": "Relativistic dynamics",
+  "page": 17,
+  "groups": [
+   {
+    "body": "<p>Classical momentum <b><i>p</i></b><i>=m</i><b><i>v</i></b> does not transform consistently with Lorentz symmetry at high speed. Relativistic momentum is</p><span class=\"fl-display\">\\mathbf p=\\gamma m\\mathbf v</span><p>At low speed,</p><span class=\"fl-display\">\\gamma=1+\\frac12\\beta^2+\\frac38\\beta^4+\\cdots</span><p>so <b><i>p</i></b><i>≈ m</i><b><i>v</i></b>. The classical result is recovered rather than discarded.</p><p>The force definition</p><span class=\"fl-display\">\\mathbf F=\\frac{d\\mathbf p}{dt}</span><p>remains useful, but <b><i>F</i></b> is not generally parallel to acceleration. For acceleration parallel to velocity,</p><span class=\"fl-display\">F_\\parallel=\\gamma^3ma_\\parallel</span><p>while for perpendicular acceleration,</p><span class=\"fl-display\">F_\\perp=\\gamma ma_\\perp</span><p>This anisotropy is one reason modern treatments avoid interpreting <i>γ m</i> as a universal velocity-dependent mass.</p>",
+    "heading": "Momentum and the low-speed limit"
+   },
+   {
+    "body": "<p>The power delivered is</p><span class=\"fl-display\">\\frac{dE}{dt}=\\mathbf F\\cdot \\mathbf v</span><p>Integration gives</p><span class=\"fl-display\">E=\\gamma mc^2,\\quad K=E-mc^2=(\\gamma-1)mc^2</span><p>For <i>v&lt;&lt; c</i>,</p><span class=\"fl-display\">K\\approx\\frac12mv^2+\\frac38m\\frac{v^4}{c^2}+\\cdots</span><p>Energy grows without bound as <i>v→ c</i>. A finite force can keep increasing momentum and energy, but it cannot accelerate a massive particle through <i>c</i>.</p>",
+    "heading": "Work and energy"
+   },
+   {
+    "body": "<p>A particle of invariant mass <i>m</i> moves at <i>0.80c</i>, so <i>γ=1.667</i>.</p><span class=\"fl-display\">p=\\gamma mv=\\frac53m(0.80c)\\approx1.333\\,mc</span><span class=\"fl-display\">E=\\gamma mc^2\\approx1.667\\,mc^2</span><span class=\"fl-display\">K=(\\gamma-1)mc^2\\approx0.667\\,mc^2</span><p>Check the invariant:</p><span class=\"fl-display\">\\frac{E^2}{c^2}-p^2\\approx(1.667^2-1.333^2)m^2c^2\\approx1.00\\,m^2c^2</span><p>Rounding explains the last-digit deviation.</p>",
+    "heading": "Worked Example 11 - Momentum and kinetic energy at 0.80c",
+    "kind": "example"
+   },
+   {
+    "body": "<p>An electron accelerated from rest through <i>1.00 MV</i> gains <i>K=1.00 MeV</i>. Its rest energy is <i>m<sub>e</sub>c<sup>2</sup>=0.511 MeV</i>, so</p><span class=\"fl-display\">\\gamma=1+\\frac K{m_ec^2}=1+\\frac{1.00}{0.511}\\approx2.957</span><p>Then</p><span class=\"fl-display\">\\beta=\\sqrt{1-\\frac1{\\gamma^2}}\\approx0.941</span><p>Thus <i>v≈0.941c</i>, not the superluminal value a naive classical equation <i>K=(1)/(2)mv<sup>2</sup></i> would produce.</p><p><b>Reasonableness check.</b> A kinetic energy comparable to or larger than rest energy is relativistic, so the result should be a substantial fraction of <i>c</i>, but still below <i>c</i>.</p>",
+    "heading": "Worked Example 12 - Electron accelerated through a potential",
+    "kind": "example"
+   },
+   {
+    "body": "<p>Does a constant force produce constant coordinate acceleration at relativistic speed?</p>",
+    "heading": "Concept check 8",
+    "kind": "check",
+    "answer": "<p>No. Momentum continues to change, but the relationship between momentum and velocity is nonlinear, so coordinate acceleration decreases as <i>γ</i> grows.</p>"
+   }
+  ]
+ },
+ {
+  "id": "9",
+  "title": "Equivalence of mass and energy",
+  "page": 20,
+  "groups": [
+   {
+    "body": "<p>Even a particle at rest has energy</p><span class=\"fl-display\">E_0=mc^2</span><p>This does not mean ordinary matter spontaneously releases all rest energy. Energy release depends on a transition to a lower-energy final state while conserving total four-momentum and other relevant quantities.</p><p>The invariant mass of a system includes internal energy measured in the system's center-of-momentum frame. Heating a sealed box increases its mass by</p><span class=\"fl-display\">\\Delta m=\\frac{\\Delta E_{\\mathrm{internal}}}{c^2}</span><p>Binding a system can reduce its mass because the bound state has lower total energy than the separated constituents. Nuclear mass defect, chemical binding, excitation energy, and thermal energy all obey the same principle.</p>",
+    "heading": "Rest energy and system mass"
+   },
+   {
+    "body": "<p>Older texts sometimes define \"relativistic mass\" <i>m<sub>rel</sub>=γ m</i>, allowing <i>E=m<sub>rel</sub>c<sup>2</sup></i> and <b><i>p</i></b><i>=m<sub>rel</sub></i><b><i>v</i></b>. The language is algebraically possible but can obscure the invariant geometric role of mass and the direction-dependent force-acceleration relation. Modern particle physics normally keeps <i>m</i> invariant and lets energy and momentum change with frame.</p>",
+    "heading": "Relativistic mass language"
+   },
+   {
+    "body": "<p>A battery stores <i>3.60×10<sup>6</sup> J</i>, one kilowatt-hour. Its mass increase is</p><span class=\"fl-display\">\\Delta m=\\frac{3.60\\times10^6}{(2.9979\\times10^8)^2}\\approx4.01\\times10^{-11}\\ \\mathrm{kg}</span><p>This is about <i>40</i> nanograms. The small value explains why ordinary chemical mass changes are hard to weigh, but it is not zero.</p>",
+    "heading": "Worked Example 13 - Mass equivalent of electrical energy",
+    "kind": "example"
+   },
+   {
+    "body": "<p>An electron and positron annihilate from rest with negligible initial kinetic energy. The initial total momentum is zero and energy is</p><span class=\"fl-display\">E_{\\mathrm{initial}}=2m_ec^2=1.022\\ \\mathrm{MeV}</span><p>At least two photons are needed in empty space to conserve momentum. If exactly two are produced, they move in opposite directions with equal energy:</p><span class=\"fl-display\">E_\\gamma=0.511\\ \\mathrm{MeV}</span><p>each. One photon alone cannot have zero momentum while carrying the total positive energy.</p>",
+    "heading": "Worked Example 14 - Electron-positron annihilation at rest",
+    "kind": "example"
+   },
+   {
+    "body": "<p>Suppose a nucleus has mass <i>0.200 u</i> less than the sum of its separated nucleons. Using <i>1 u c<sup>2</sup>=931.5 MeV</i>,</p><span class=\"fl-display\">B=(0.200)(931.5)=186.3\\ \\mathrm{MeV}</span><p>The bound nucleus is lighter because energy was released during formation. To separate it completely, at least <i>186.3 MeV</i> must be supplied, apart from recoil details.</p><p><b>Reasonableness check.</b> A positive binding energy corresponds to a negative change in system mass relative to separated constituents.</p><p><b>Misconception - Mass alone and energy alone are separately conserved in every reaction.</b> The conserved relativistic quantity is total four-momentum. Invariant mass of a composite system can change when internal energy or radiation changes, while total energy and momentum remain conserved.</p>",
+    "heading": "Worked Example 15 - Binding energy from a mass deficit",
+    "kind": "example"
+   }
+  ]
+ },
+ {
+  "id": "deeper",
+  "title": "Further derivations and applications",
+  "page": 22,
+  "groups": [
+   {
+    "heading": "Deeper development and transfer",
+    "kind": "part",
+    "body": ""
+   },
+   {
+    "body": "<p>It is useful to see which assumptions do the work. Homogeneity means that shifting every event by the same amount cannot change the transformation rule, so the mapping between inertial coordinates is linear. Isotropy means that empty space has no preferred transverse direction. Standard configuration and the motion of the <i>S'</i> origin require <i>x'=0</i> when <i>x=vt</i>, so one may begin with</p><span class=\"fl-display\">x'=A(v)(x-vt)</span><p>The inverse must have the same form with <i>v→-v</i>:</p><span class=\"fl-display\">x=A(v)(x'+vt')</span><p>Now require a light pulse emitted at the common origin to satisfy <i>x=ct</i> and <i>x'=ct'</i>. A pulse sent in the negative direction must likewise satisfy <i>x=-ct</i> and <i>x'=-ct'</i>. Solving these conditions fixes both the time mixing and</p><span class=\"fl-display\">A(v)=\\gamma</span><p>The result is not obtained by declaring clocks slow or rods short in advance. Time dilation, contraction, and simultaneity follow from one coordinate transformation. This logical order matters: using those effects to \"derive\" the transformation and then using the transformation to prove the same effects would be circular unless independent assumptions were stated.</p><p>The transformation has a group property. Applying a boost from <i>S</i> to <i>S'</i>, then another collinear boost from <i>S'</i> to <i>S''</i>, produces another Lorentz boost rather than a different kind of rule. The combined speed is not <i>v+w</i>, but</p><span class=\"fl-display\">u=\\frac{v+w}{1+vw/c^2}</span><p>This structure guarantees that combining two subluminal inertial motions remains subluminal and that <i>c</i> is a fixed point.</p>",
+    "heading": "Why the Lorentz transformation has its particular form"
+   },
+   {
+    "body": "<p>Frame <i>S'</i> moves at <i>0.60c</i> relative to <i>S</i>, and <i>S''</i> moves at <i>0.60c</i> relative to <i>S'</i>, in the same direction. The speed of <i>S''</i> relative to <i>S</i> is</p><span class=\"fl-display\">u=\\frac{0.60c+0.60c}{1+0.60^2}=\\frac{1.20}{1.36}c\\approx0.882c</span><p>Galilean addition would give <i>1.20c</i>, which violates the invariant-speed structure. The relativistic result is below <i>c</i>, larger than either individual speed, and symmetric in the two inputs.</p><p>The combined Lorentz factor can also be checked:</p><span class=\"fl-display\">\\gamma_u=\\gamma_v\\gamma_w(1+\\beta_v\\beta_w)=(1.25)^2(1.36)=2.125</span><p>Using <i>u=0.882c</i> directly gives <i>γ<sub>u</sub>≈2.13</i>, agreeing within rounding.</p>",
+    "heading": "Worked Example 16 - Two successive boosts",
+    "kind": "example"
+   },
+   {
+    "body": "<p>A coordinate system is more than labels drawn on paper. An inertial observer can imagine a lattice of clocks at rest in the frame, synchronized by a stated procedure. Each event receives the reading of the local clock and the position of that clock. Alternatively, one observer can assign radar coordinates by sending a pulse at time <i>t<sub>1</sub></i>, receiving the echo at <i>t<sub>2</sub></i>, and defining the event time and distance by</p><span class=\"fl-display\">t_{\\mathrm{radar}}=\\frac{t_1+t_2}2,\\quad r_{\\mathrm{radar}}=\\frac{c(t_2-t_1)}2</span><p>These definitions expose a common mistake: a coordinate time at a distant event is not automatically the reading of the observer's wristwatch at reception. Signal travel time must be removed. Relativity does not confuse observation delay with the transformation of events; it explicitly models both.</p><p>The one-way speed of light between distant clocks depends on how those clocks are synchronized. Einstein synchronization makes it isotropic and equal to <i>c</i>. The round-trip speed can be measured with one clock and is convention-independent in the relevant sense. The conventional element in synchronization does not make the theory empty: once a convention is fixed, measurable predictions for closed experiments, particle collisions, clock reunions, and interferometer phases are unambiguous.</p>",
+    "heading": "Coordinates, measurements, and radar distance"
+   },
+   {
+    "body": "<p>Interferometers compare phase, not merely arrival times read from a stopwatch. A beam splitter sends coherent light down perpendicular arms. After reflection, the beams recombine. A change in relative optical phase moves bright and dark fringes. Rotating the apparatus was valuable because an ether-wind signal should change with orientation, while many fixed construction offsets would not.</p><p>Real experiments require controls. Temperature changes alter arm lengths and refractive index. Vibration changes mirror positions. Air flow changes optical path. Source drift changes wavelength. A persuasive null result therefore needs calibration, reversal, uncertainty analysis, and a predicted signal signature. Michelson and Morley's result became influential because the expected simple-ether signal was not merely small; it was tied to an orientation pattern that could be sought repeatedly.</p><p>The Lorentz transformation makes the null result natural. One may describe the apparatus in its own inertial frame, where both arms are stationary and light has speed <i>c</i> in every direction. Both round-trip times are <i>2L/c</i> for equal proper arm lengths. No special dynamical contraction hypothesis has to be attached to an independently privileged ether frame.</p>",
+    "heading": "Michelson-Morley as experimental reasoning"
+   },
+   {
+    "body": "<p>Before Einstein's kinematic interpretation, FitzGerald and Lorentz proposed that motion through the ether physically shortened the arm parallel to the motion. If its rest length is <i>L<sub>0</sub></i>, assign the ether-frame parallel length</p><span class=\"fl-display\">L_\\parallel=L_0\\sqrt{1-\\beta^2}=\\frac{L_0}\\gamma</span><p>The classical parallel time becomes</p><span class=\"fl-display\">t_\\parallel=\\frac{2L_\\parallel/c}{1-\\beta^2}=\\frac{2L_0/c}{\\sqrt{1-\\beta^2}}</span><p>The transverse time for an uncontracted transverse arm is</p><span class=\"fl-display\">t_\\perp=\\frac{2L_0/c}{\\sqrt{1-\\beta^2}}</span><p>The times match and the expected fringe shift disappears. Algebraically, the hypothesis supplies exactly the needed factor. Historically it was a serious dynamical response to the null result, not a careless guess.</p><p>Special relativity changes the interpretation. There is no privileged ether frame in which contraction is a one-sided material reaction. Every inertial frame uses the same Lorentz geometry, and moving length is defined by simultaneous endpoint events in that frame. Contraction becomes one consequence of the same transformation that yields time dilation, simultaneity, electromagnetic covariance, and relativistic dynamics.</p><p>This historical progression illustrates underdetermination: one null experiment can sometimes be accommodated by more than one theoretical story. Symmetry, explanatory unity, new predictions, and consistency across clocks, particles, fields, and reactions help distinguish the theories. Einstein's formulation did more than append a contraction factor; it reorganized the meanings of space and time measurements.</p>",
+    "heading": "The Lorentz-FitzGerald contraction account"
+   },
+   {
+    "body": "<p>For motion along <i>x</i>,</p><span class=\"fl-display\">d\\tau=dt\\sqrt{1-\\frac{v(t)^2}{c^2}}</span><p>If speed changes, one cannot multiply a single <i>γ</i> by the total duration unless the speed is constant. The elapsed time on a clock following an arbitrary timelike path is</p><span class=\"fl-display\">\\tau=\\int\\sqrt{1-\\frac{v(t)^2}{c^2}}\\,dt</span><p>This makes proper time analogous to a path length, but Minkowski geometry reverses an important Euclidean intuition. Between two fixed timelike-separated events in flat spacetime, the inertial straight worldline has the greatest proper time. A path involving speed changes accumulates less. This fact underlies the twin effect without requiring any mysterious biological change.</p>",
+    "heading": "Proper time as path length in spacetime"
+   },
+   {
+    "body": "<p>A probe travels for <i>3.00</i> hours in an Earth frame at <i>0.60c</i>, then for <i>4.00</i> hours at <i>0.80c</i>. Ignore the brief acceleration between segments.</p><p>For <i>0.60c</i>, <i>γ=1.25</i>, so</p><span class=\"fl-display\">\\Delta\\tau_1=\\frac{3.00}{1.25}=2.40\\ \\mathrm h</span><p>For <i>0.80c</i>, <i>γ=1.667</i>, so</p><span class=\"fl-display\">\\Delta\\tau_2\\approx\\frac{4.00}{1.667}\\approx2.40\\ \\mathrm h</span><p>The probe accumulates</p><span class=\"fl-display\">\\tau=4.80\\ \\mathrm h</span><p>while Earth accumulates <i>7.00 h</i>. Averaging the speeds first would be wrong because <i>1/γ</i> is nonlinear. The integral or piecewise sum is the correct method.</p>",
+    "heading": "Worked Example 17 - Piecewise proper time",
+    "kind": "example"
+   },
+   {
+    "body": "<p>Suppose a pole has proper length greater than a barn's proper length. In the barn frame, a sufficiently fast pole is contracted, so both ends can momentarily lie inside. In the pole frame, the barn is contracted, so it cannot enclose the pole at one pole-frame time. The resolution is relativity of simultaneity. \"Close both doors simultaneously\" describes different event pairs in the two frames.</p><p>No physical contradiction occurs if doors close briefly and reopen in the barn frame: in the pole frame, the front door closes and reopens before the rear door closes. If one changes the scenario by locking both doors and stopping the pole, stresses and signals propagate through the material; the simple inertial length-contraction formula alone no longer describes the acceleration and deformation.</p><p>This example teaches a general method. When two frames appear to give mutually exclusive statements about an extended object, list the relevant endpoint events. Transform those events. Usually, the disagreement concerns simultaneity rather than whether one specific event occurred.</p>",
+    "heading": "Length contraction and the pole-barn lesson"
+   },
+   {
+    "body": "<p>A pole has proper length <i>L<sub>0</sub>=20.0 m</i>, and a barn has proper length <i>12.0 m</i>. What minimum speed makes the pole's barn-frame length no more than <i>12.0 m</i>?</p><span class=\"fl-display\">\\frac{L_0}\\gamma\\le12.0\\quad\\Rightarrow\\quad\\gamma\\ge\\frac{20.0}{12.0}\\approx1.667</span><p>Thus</p><span class=\"fl-display\">\\beta=\\sqrt{1-\\frac1{\\gamma^2}}\\approx\\sqrt{1-\\frac1{1.667^2}}\\approx0.800</span><p>At <i>0.800c</i>, the barn frame measures the pole as <i>12.0 m</i>. This does not mean the pole frame measures itself contracted. It means the barn-frame simultaneous endpoint events are not simultaneous in the pole frame.</p>",
+    "heading": "Worked Example 18 - A pole that fits momentarily",
+    "kind": "example"
+   },
+   {
+    "body": "<p>For two events separated along <i>x</i>, the speed required to make them simultaneous is</p><span class=\"fl-display\">v_{\\mathrm{sim}}=\\frac{c^2\\Delta t}{\\Delta x}</span><p>This is physically allowed only if <i>|v<sub>sim</sub>|&lt;c</i>, equivalent to <i>|cΔ t|&lt;|Δ x|</i>, the spacelike condition.</p><p>The speed required to make them occur at the same position is</p><span class=\"fl-display\">v_{\\text{same place}}=\\frac{\\Delta x}{\\Delta t}</span><p>This is allowed only if <i>|Δ x/Δ t|&lt;c</i>, the timelike condition. A lightlike pair would require exactly <i>c</i> for either construction, which no material inertial frame can attain.</p><p>These results provide a fast diagnostic:</p><ul><li>timelike: a same-place frame exists, but no simultaneous frame;</li><li>spacelike: a simultaneous frame exists, but no same-place subluminal frame;</li><li>lightlike: neither material rest frame exists, and every observer agrees on zero interval.</li></ul>",
+    "heading": "Causal classification in algebraic form"
+   },
+   {
+    "body": "<p>The temporal and longitudinal components of any four-vector transform like <i>ct</i> and <i>x</i>. For</p><span class=\"fl-display\">A^\\mu=(A^0,A^1,A^2,A^3)</span><p>a boost along <i>x</i> gives</p><span class=\"fl-display\">{A'}^0=\\gamma(A^0-\\beta A^1),\\quad {A'}^1=\\gamma(A^1-\\beta A^0)</span><span class=\"fl-display\">{A'}^2=A^2,\\quad {A'}^3=A^3</span><p>The signs correspond to the <i>(+,-,-,-)</i> convention and the chosen transformation direction. The invariant is</p><span class=\"fl-display\">A^\\mu A_\\mu=(A^0)^2-(A^1)^2-(A^2)^2-(A^3)^2</span>",
+    "heading": "Four-vector component transformations"
+   },
+   {
+    "body": "<p>An ordinary Euclidean rotation mixes <i>x</i> and <i>y</i> while preserving <i>x<sup>2</sup>+y<sup>2</sup></i>:</p><span class=\"fl-display\">x'=x\\cos\\theta+y\\sin\\theta,\\quad y'=-x\\sin\\theta+y\\cos\\theta</span><p>A Lorentz boost mixes <i>ct</i> and <i>x</i> while preserving <i>c<sup>2</sup>t<sup>2</sup>-x<sup>2</sup></i>. Introduce rapidity <i>φ</i>:</p><span class=\"fl-display\">\\tanh\\phi=\\beta,\\quad \\cosh\\phi=\\gamma,\\quad \\sinh\\phi=\\gamma\\beta</span><p>Then the boost is</p><span class=\"fl-display\">ct'=ct\\cosh\\phi-x\\sinh\\phi</span><span class=\"fl-display\">x'=x\\cosh\\phi-ct\\sinh\\phi</span><p>This is a hyperbolic rotation. The analogy explains the four-vector viewpoint: an object remains geometrically the same while observer axes change its components. The sign difference in the invariant requires hyperbolic functions rather than ordinary sine and cosine.</p><p>Successive collinear rapidities add:</p><span class=\"fl-display\">\\phi_{\\mathrm{total}}=\\phi_1+\\phi_2</span><p>Taking the hyperbolic tangent gives</p><span class=\"fl-display\">\\beta_{\\mathrm{total}}=\\frac{\\beta_1+\\beta_2}{1+\\beta_1\\beta_2}</span><p>the relativistic velocity-addition law. Nonlinear ordinary velocity addition is therefore linear addition in a more natural boost parameter.</p><p>The rotation analogy has a boundary. A finite Lorentz boost cannot rotate a timelike axis through the light cone into a spacelike direction. Timelike, lightlike, and spacelike classes remain distinct.</p>",
+    "heading": "Lorentz boosts as spacetime rotations"
+   },
+   {
+    "body": "<p>For <i>β=0.60</i>,</p><span class=\"fl-display\">\\phi=\\operatorname{artanh}(0.60)=\\frac12\\ln\\left(\\frac{1+0.60}{1-0.60}\\right)=\\frac12\\ln4\\approx0.693</span><p>Two identical boosts have total rapidity <i>1.386</i>, hence</p><span class=\"fl-display\">\\beta_{\\mathrm{total}}\\approx\\tanh(1.386)\\approx0.882</span><p>This matches direct velocity addition. No finite sum of finite rapidities gives a material speed greater than <i>c</i>.</p><p>For four-momentum, <i>A<sup>0</sup>=E/c</i> and <i>A<sup>1</sup>=p<sub>x</sub></i>, so</p><span class=\"fl-display\">E'=\\gamma(E-vp_x)</span><span class=\"fl-display\">p'_x=\\gamma\\left(p_x-\\frac{vE}{c^2}\\right)</span><p>These equations show explicitly that energy and momentum are frame-dependent components of one object.</p>",
+    "heading": "Worked Example 19A - Rapidity for two boosts",
+    "kind": "example"
+   },
+   {
+    "body": "<p>A photon moves along <i>+x</i> in <i>S</i> with energy <i>E</i>, so <i>p<sub>x</sub>=E/c</i>. An observer moves along <i>+x</i> at <i>0.60c</i>. Then</p><span class=\"fl-display\">E'=\\gamma(E-vp_x)=1.25E(1-0.60)=0.500E</span><p>The observer moving with the photon direction measures a redshift by a factor <i>1/2</i>. Momentum remains <i>p<sub>x</sub>'=E'/c</i>, so the photon stays massless:</p><span class=\"fl-display\">(E')^2-(p')^2c^2=0</span><p>An observer moving toward the photon would use <i>v&lt;0</i> and measure a blueshift.</p>",
+    "heading": "Worked Example 19 - Transforming photon energy",
+    "kind": "example"
+   },
+   {
+    "body": "<p>Starting from <b><i>p</i></b><i>=γ m</i><b><i>v</i></b>, differentiate carefully. For one-dimensional motion,</p><span class=\"fl-display\">\\frac{dp}{dt}=m\\frac{d(\\gamma v)}{dt}=\\gamma^3ma</span><p>Thus a constant coordinate force does not produce constant coordinate acceleration:</p><span class=\"fl-display\">a=\\frac F{\\gamma^3m}</span><p>As speed approaches <i>c</i>, <i>γ</i> grows and coordinate acceleration approaches zero, although momentum and energy continue to increase.</p><p>For a force perpendicular to velocity, the speed may remain constant while direction changes. The momentum magnitude is <i>γ mv</i>, and the transverse relation becomes <i>F<sub>⊥</sub>=γ ma<sub>⊥</sub></i>. Accelerator magnets exploit this by bending high-energy particle beams; the required magnetic rigidity depends on momentum, not merely classical <i>mv</i>.</p>",
+    "heading": "Relativistic force and acceleration"
+   },
+   {
+    "body": "<p>A particle has momentum <i>p=3.00 mc</i>. Its total energy is</p><span class=\"fl-display\">E=\\sqrt{p^2c^2+m^2c^4}=mc^2\\sqrt{3.00^2+1}=\\sqrt{10}\\,mc^2\\approx3.162\\,mc^2</span><p>Its kinetic energy is</p><span class=\"fl-display\">K=E-mc^2\\approx2.162\\,mc^2</span><p>Its speed follows from <i>pc/E=v/c<sup>2</sup></i> rearranged as</p><span class=\"fl-display\">\\beta=\\frac{pc}E\\approx\\frac{3.00}{3.162}\\approx0.949</span><p>The answer is below <i>c</i> and has <i>γ=E/(mc<sup>2</sup>)=3.162</i>, consistent with <i>γβ=3.00</i>.</p>",
+    "heading": "Worked Example 20 - Energy from measured momentum",
+    "kind": "example"
+   },
+   {
+    "body": "<p>The invariant mass of several particles is not generally the sum of their individual invariant masses. Add their four-momenta:</p><span class=\"fl-display\">P^\\mu_{\\mathrm{tot}}=\\left(\\frac{E_{\\mathrm{tot}}}c,\\mathbf P_{\\mathrm{tot}}\\right)</span><p>Then define system mass <i>M</i> by</p><span class=\"fl-display\">M^2c^4=E_{\\mathrm{tot}}^2-P_{\\mathrm{tot}}^2c^2</span><p>Two photons individually have zero invariant mass, yet a two-photon system can have positive invariant mass if the photon momenta do not point in the same direction. In their center-of-momentum frame, total momentum is zero and all total energy contributes to <i>Mc<sup>2</sup></i>.</p>",
+    "heading": "Composite systems and invariant mass"
+   },
+   {
+    "body": "<p>Two photons each have energy <i>2.00 MeV</i> and travel in opposite directions. Total momentum is zero, while total energy is <i>4.00 MeV</i>. Therefore</p><span class=\"fl-display\">Mc^2=E_{\\mathrm{tot}}=4.00\\ \\mathrm{MeV}</span><p>so</p><span class=\"fl-display\">M=4.00\\ \\mathrm{MeV}/c^2</span><p>If the same photons traveled in exactly the same direction, then <i>P<sub>tot</sub>c=E<sub>tot</sub></i> and the system invariant mass would be zero. System mass depends on the energy-momentum geometry, not just a list of particle rest masses.</p>",
+    "heading": "Worked Example 21 - Invariant mass of two photons",
+    "kind": "example"
+   },
+   {
+    "body": "<p>For any isolated reaction,</p><span class=\"fl-display\">\\sum p^\\mu_{\\mathrm{initial}}=\\sum p^\\mu_{\\mathrm{final}}</span><p>This single equation includes energy and all three momentum components. A reaction permitted by energy alone may still be impossible because momentum cannot be conserved. Threshold energies in fixed-target collisions are often much larger than the rest-energy increase because some final kinetic energy is required to carry momentum. Colliding beams are efficient because equal and opposite momenta can make the laboratory the center-of-momentum frame.</p><p>Mass-energy equivalence is therefore not a conversion slogan detached from dynamics. It is part of four-momentum conservation. Nuclear fission, fusion, particle creation, annihilation, heating, and chemical binding all obey the same framework, despite their very different energy scales.</p>",
+    "heading": "Energy bookkeeping in reactions"
+   },
+   {
+    "heading": "A unified problem-solving method",
+    "kind": "part",
+    "body": ""
+   },
+   {
+    "body": "<p>Time dilation, length contraction, and simultaneity are statements about selected pairs of events. Write what physically happens at each event before choosing a formula.</p>",
+    "heading": "Step 1: Name the events"
+   },
+   {
+    "body": "<p>Proper time belongs to one clock present at both events. Proper length belongs to the object's rest frame. Invariant mass belongs to the particle or complete system. Mark these with <i>τ</i>, <i>L<sub>0</sub></i>, and <i>m</i>.</p>",
+    "heading": "Step 2: Identify proper quantities"
+   },
+   {
+    "body": "<p>If <i>S'</i> moves at <i>+v</i> relative to <i>S</i>, use</p><span class=\"fl-display\">x'=\\gamma(x-vt),\\quad t'=\\gamma\\left(t-\\frac{vx}{c^2}\\right)</span><p>Use <i>v→-v</i> for the inverse. Do not change signs by intuition after substitution.</p>",
+    "heading": "Step 3: Choose the transformation direction"
+   },
+   {
+    "body": "<p>Compute</p><span class=\"fl-display\">\\Delta s^2=c^2\\Delta t^2-|\\Delta \\mathbf r|^2</span><p>The sign tells you which special frame may exist and whether event order can change.</p>",
+    "heading": "Step 4: Check the interval"
+   },
+   {
+    "body": "<p>For a particle,</p><span class=\"fl-display\">E^2-p^2c^2=m^2c^4</span><p>For a system, add total energy and total momentum first, then find the system invariant mass.</p>",
+    "heading": "Step 5: Use invariant mass-energy relations"
+   },
+   {
+    "body": "<p>Set <i>v=0</i>, expand for <i>v&lt;&lt; c</i>, check that speeds stay below <i>c</i>, and verify that <i>vx/c<sup>2</sup></i> has time units. A result that fails a simple limit is not repaired by more decimal places.</p>",
+    "heading": "Step 6: Test limits and units"
+   },
+   {
+    "body": "<p>Special relativity is supported by a network of experiments rather than one celebrated observation. Particle accelerators use relativistic momentum to determine magnetic bending and collision energy. Unstable particles survive distances predicted by proper time. Atomic and optical clocks flown or transported along different paths accumulate the predicted differences after gravitational effects are modeled. Nuclear and particle reactions conserve four-momentum and exhibit mass-energy accounting. Electromagnetic resonators, spectroscopy, and high-energy observations test whether Lorentz symmetry depends on direction, speed, particle type, or time.</p><p>These tests probe different logical parts of the theory. Michelson-Morley-type experiments test directional dependence of light propagation and resonator frequencies. Ives-Stilwell-type spectroscopy tests the relativistic Doppler relation and time-dilation factor. Accelerator measurements test energy-momentum transformations. Clock transport tests integrated proper time. Reaction thresholds test system invariant mass and conservation. Agreement across distinct methods is stronger than repeating one apparatus many times because unrelated systematic effects are unlikely to imitate every signature.</p><p>Experimental claims require a model of the instrument and environment. A clock comparison on Earth must account for gravitational potential, motion, temperature sensitivity, signal-path delay, and calibration drift. A resonator test must model thermal expansion and orientation-dependent stress. A particle-lifetime measurement must distinguish decay probability from detector acceptance. Relativity predicts the spacetime relation; an experiment still needs careful inference from raw signals.</p>",
+    "heading": "Evidence, applicability, and experimental discipline",
+    "major": true
+   },
+   {
+    "body": "<p>For <i>β=0.0100</i>,</p><span class=\"fl-display\">\\gamma=\\frac1{\\sqrt{1-10^{-4}}}\\approx1.000050</span><p>The leading fractional time-dilation correction is about</p><span class=\"fl-display\">\\gamma-1\\approx5.00\\times10^{-5}</span><p>Over one second this corresponds to <i>50 μs</i>, which is small for an ordinary stopwatch but enormous for a modern clock. Calling a motion \"nonrelativistic\" therefore depends on required accuracy, not speed alone.</p><p>For <i>β=10<sup>−6</sup></i>, the leading correction is <i>5×10<sup>−13</sup></i>. That may be negligible in classroom mechanics but measurable in precision timing. A disciplined approximation states both the small parameter and the accuracy goal.</p>",
+    "heading": "Worked Example 22 - When is the classical approximation accurate?",
+    "kind": "example"
+   },
+   {
+    "body": "<p>Light frequency is not invariant even though light speed is. Suppose a source and observer separate along the line of sight at relative speed <i>v</i>. The longitudinal Doppler factor is</p><span class=\"fl-display\">\\frac{f_{\\mathrm{rec}}}{f_{\\mathrm{emit}}}=\\sqrt{\\frac{1-\\beta}{1+\\beta}}</span><p>For approach, reverse the sign of <i>β</i>, producing a blueshift. This expression combines source pulse timing, relativity of simultaneity, and propagation. It is not merely the classical sound-wave formula with <i>c</i> substituted, because there is no medium rest frame and time dilation contributes.</p><p>The same result follows from photon four-momentum. A photon moving along <i>+x</i> has <i>E=hf</i> and <i>p<sub>x</sub>=E/c</i>. Transforming energy into a frame moving along <i>+x</i> gives</p><span class=\"fl-display\">E'=\\gamma E(1-\\beta)</span><p>Using</p><span class=\"fl-display\">\\gamma(1-\\beta)=\\sqrt{\\frac{1-\\beta}{1+\\beta}}</span><p>one obtains the Doppler factor. This agreement connects wave frequency, clock transformations, and four-vector dynamics.</p>",
+    "heading": "Relativistic Doppler shift as a bridge between clocks and four-vectors"
+   },
+   {
+    "body": "<p>A source recedes at <i>0.60c</i>. The received-to-emitted frequency ratio is</p><span class=\"fl-display\">\\sqrt{\\frac{1-0.60}{1+0.60}}=\\sqrt{\\frac{0.40}{1.60}}=0.500</span><p>A <i>600 THz</i> emitted line is received at <i>300 THz</i>. Its wavelength doubles because <i>c=fλ</i> remains invariant. The result agrees with the earlier photon-energy transformation: energy and frequency halve, momentum magnitude halves, but propagation speed remains <i>c</i>.</p><p>For transverse observation in the frame where the photon direction is perpendicular at reception, a time-dilation-related transverse Doppler effect remains. Care is needed because \"transverse\" can refer to different frame angles under aberration. Stating the frame and geometry is essential.</p><p>The Doppler relation is experimentally useful because frequency ratios can be measured much more precisely than a direct attempt to watch a clock \"run.\" Spectroscopy of fast ions separates approaching and receding shifts, allowing first-order motion effects to be combined so the remaining factor tests time dilation. Astrophysical spectra likewise encode relative motion, although gravitational redshift, source dynamics, and cosmological expansion may also contribute. A measured redshift therefore requires a model of its origin; the same numerical wavelength change can arise from different physical circumstances.</p><p>This example reinforces a general theme. Lorentz transformations act on complete events and four-vectors, while instruments often report derived quantities such as frequency, phase, or arrival time. Good experimental reasoning builds the bridge from raw observable to transformed physical quantity and keeps competing effects explicit.</p><p>Independent clocks, interferometers, and particle measurements test complementary consequences, making the overall evidential structure substantially stronger than any single demonstration.</p>",
+    "heading": "Worked Example 22A - A spectral redshift",
+    "kind": "example"
+   },
+   {
+    "body": "<p>Special relativity describes inertial motion in flat spacetime and can handle acceleration by comparing instantaneous inertial frames or integrating proper time, provided gravity and spacetime curvature are negligible. It does not say acceleration is forbidden. It says one global inertial coordinate system cannot remain comoving with an accelerating observer.</p><p>When gravitational potential differences matter, general relativity determines clock rates and trajectories. When quantum processes matter, relativistic quantum theory supplies probabilities and particle creation while preserving Lorentz symmetry. When both quantum fields and strong spacetime curvature matter, current theory is incomplete. These extensions do not remove special relativity; they contain its local causal structure.</p><p>The invariant speed also limits information transfer, not every mathematical phase velocity or projected spot. A laser spot swept across a distant screen can move faster than <i>c</i> because no single material object or controllable local signal follows the entire spot path. Wave phase velocities may exceed <i>c</i> without carrying new information at that speed. The relevant causal speed concerns the front of a signal and the propagation of influence.</p>",
+    "heading": "Domain boundaries"
+   },
+   {
+    "body": "<p>Advanced physics often sets <i>c=1</i>, writing <i>E<sup>2</sup>=p<sup>2</sup>+m<sup>2</sup></i> and measuring mass, momentum, and energy in related units. This is convenient but can conceal dimensions for beginners. To restore SI-style dimensions, track whether a momentum requires a factor <i>c</i> and whether a mass requires <i>c<sup>2</sup></i>. In this chapter the explicit relation</p><span class=\"fl-display\">E^2=p^2c^2+m^2c^4</span><p>serves as the safe dimensional anchor.</p><p>For particle data, masses are commonly quoted in <i>MeV/c<sup>2</sup></i> or <i>GeV/c<sup>2</sup></i>, momenta in <i>MeV/c</i>, and energies in <i>MeV</i>. These units are not interchangeable unless the corresponding powers of <i>c</i> are understood.</p>",
+    "heading": "A note on units with c=1"
+   },
+   {
+    "body": "<p>Relativity books do not all use the same metric signature. This chapter uses</p><span class=\"fl-display\">\\Delta s^2=c^2\\Delta t^2-|\\Delta \\mathbf r|^2</span><p>Another source may use the negative of this expression. Both conventions describe the same physics if used consistently; the labels \"timelike\" and \"spacelike\" remain tied to causal behavior even though the numerical sign reverses. When comparing formulas, identify the signature before diagnosing an apparent contradiction.</p><p>Boost signs also depend on which frame moves in which direction. Rather than memorizing isolated minus signs, state: \"<i>S'</i> moves at <i>+v</i> along <i>x</i> relative to <i>S</i>.\" Then the <i>S'</i> origin satisfies <i>x=vt</i> and must transform to <i>x'=0</i>. This one check fixes the sign in <i>x'=γ(x-vt)</i>. The time sign follows from preserving the light cone. Clear convention statements are part of a correct solution, not decorative prose.</p><p>Numerical reporting deserves similar care. A calculated <i>γ=1.0000005</i> may be physically significant in a precision clock experiment but irrelevant to a rough trajectory estimate. Give enough digits to support the evidence, distinguish exact definitions from measured constants, and never let calculator precision replace an uncertainty model.</p>",
+    "heading": "Sign conventions and communication"
+   }
+  ]
+ },
+ {
+  "id": "review",
+  "title": "Review and reference",
+  "page": 33,
+  "groups": [
+   {
+    "body": "<ul><li>1 <b>\"Everything is relative.\"</b> False. The interval, proper time, invariant mass, causal classification, and physical law structure are invariant.</li><li>2 <b>\"Moving clocks malfunction.\"</b> False. All ideal clocks accumulate proper time.</li><li>3 <b>\"Length contraction is what a camera sees.\"</b> False. A simultaneous coordinate measurement and an optical image use different event sets.</li><li>4 <b>\"Simultaneity is subjective psychology.\"</b> False. It is operationally defined by synchronized clocks and transforms quantitatively.</li><li>5 <b>\"Either observer must really be younger during uniform motion.\"</b> Inertial reciprocity is symmetric until a complete path with reunions and frame changes is specified.</li><li>6 <b>\"Mass increases, so just replace</b> <i>m</i> <b>by</b> <i>γ m</i> <b>everywhere.\"</b> This can hide invariant mass and fails to simplify general force directions.</li><li>7 <b>\"Nothing with zero rest mass has energy or momentum.\"</b> Photons have <i>E=pc</i> despite <i>m=0</i>.</li><li>8 <b>\"Mass-energy equivalence permits energy without conservation laws.\"</b> Reactions must conserve total four-momentum and relevant quantum numbers.</li><li>9 <b>\"The Michelson-Morley null result alone is every proof of relativity.\"</b> It is one historically important constraint within a much larger evidence network.</li><li>10 <b>\"Faster-than-light coordinates are only another viewpoint.\"</b> Lorentz transformations preserve the light cone; massive particles do not cross it in special relativity.</li></ul>",
+    "heading": "Consolidated misconception clinic",
+    "major": true
+   },
+   {
+    "body": "<ul><li>The same fundamental laws hold in every inertial frame.</li><li>Vacuum light speed <i>c</i> is invariant, requiring Lorentz rather than Galilean transformations.</li><li>Space and time coordinates mix, while the spacetime interval remains invariant.</li><li>Michelson-Morley found no predicted stationary-ether wind fringe shift.</li><li>Proper time is measured by one clock along its path; moving-frame coordinate time is <i>γΔτ</i>.</li><li>Proper length is measured in an object's rest frame; a moving parallel length is <i>L<sub>0</sub>/γ</i>.</li><li>Distant simultaneity depends on inertial frame, but causal order for timelike and lightlike events does not.</li><li>Four-vectors transform as unified spacetime objects and have invariant Minkowski norms.</li><li>Relativistic momentum is <i>γ m</i><b><i>v</i></b>; total energy is <i>γ mc<sup>2</sup></i>.</li><li>The relation <i>E<sup>2</sup>=p<sup>2</sup>c<sup>2</sup>+m<sup>2</sup>c<sup>4</sup></i> connects energy, momentum, and invariant mass.</li><li>Rest energy <i>mc<sup>2</sup></i> contributes to the mass of particles and systems.</li><li>Binding, heating, excitation, and reaction energy all change system mass by <i>Δ E/c<sup>2</sup></i>.</li></ul>",
+    "heading": "Chapter summary",
+    "major": true
+   },
+   {
+    "heading": "Formula sheet",
+    "kind": "part",
+    "body": ""
+   },
+   {
+    "body": "<span class=\"fl-display\">\\beta=\\frac vc,\\quad \\gamma=\\frac1{\\sqrt{1-\\beta^2}}</span><span class=\"fl-display\">x'=\\gamma(x-vt),\\quad t'=\\gamma\\left(t-\\frac{vx}{c^2}\\right)</span><span class=\"fl-display\">x=\\gamma(x'+vt'),\\quad t=\\gamma\\left(t'+\\frac{vx'}{c^2}\\right)</span>",
+    "heading": "Lorentz factors and transformations"
+   },
+   {
+    "body": "<span class=\"fl-display\">\\Delta s^2=c^2\\Delta t^2-\\Delta x^2-\\Delta y^2-\\Delta z^2</span><span class=\"fl-display\">\\Delta t=\\gamma\\Delta\\tau,\\quad L=\\frac{L_0}\\gamma</span>",
+    "heading": "Interval, proper time, and length"
+   },
+   {
+    "body": "<span class=\"fl-display\">U^\\mu=\\gamma(c,\\mathbf v),\\quad p^\\mu=\\left(\\frac Ec,\\mathbf p\\right)</span><span class=\"fl-display\">\\mathbf p=\\gamma m\\mathbf v,\\quad E=\\gamma mc^2,\\quad K=(\\gamma-1)mc^2</span><span class=\"fl-display\">E^2=p^2c^2+m^2c^4,\\quad E_0=mc^2</span>",
+    "heading": "Four-vectors and dynamics"
+   },
+   {
+    "body": "<span class=\"fl-display\">\\gamma\\approx1+\\frac12\\beta^2+\\frac38\\beta^4\\quad(\\beta\\ll1)</span><span class=\"fl-display\">K\\approx\\frac12mv^2+\\frac38m\\frac{v^4}{c^2}</span>",
+    "heading": "Useful approximations"
+   },
+   {
+    "body": "<p><b>Causal order</b> - The before-after relation for events that can be connected by signals at or below <i>c</i>; invariant for timelike and lightlike separation.</p><p><b>Event</b> - A physical occurrence assigned one time and three spatial coordinates in a frame.</p><p><b>Four-momentum</b> - <i>p<sup>μ</sup>=(E/c,</i><b><i>p</i></b><i>)</i>, the conserved energy-momentum four-vector.</p><p><b>Four-vector</b> - A four-component object transforming by Lorentz transformations and possessing a Minkowski inner product.</p><p><b>Four-velocity</b> - <i>U<sup>μ</sup>=dx<sup>μ</sup>/dτ=γ(c,</i><b><i>v</i></b><i>)</i> for a massive particle.</p><p><b>Inertial frame</b> - A coordinate frame in which isolated bodies maintain constant velocity.</p><p><b>Invariant mass</b> - Frame-independent mass <i>m</i>, equal to the total center-of-momentum energy divided by <i>c<sup>2</sup></i>.</p><p><b>Lightlike interval</b> - Separation with <i>Δ s<sup>2</sup>=0</i>, connectible by light.</p><p><b>Lorentz contraction</b> - Reduction <i>L=L<sub>0</sub>/γ</i> of a moving object's parallel coordinate length.</p><p><b>Lorentz factor</b> - <i>γ=(1-β<sup>2</sup>)<sup>−1/2</sup></i>.</p><p><b>Lorentz transformation</b> - Coordinate transformation connecting inertial frames while preserving light speed and spacetime interval.</p><p><b>Proper length</b> - Length measured in the rest frame of an object.</p><p><b>Proper time</b> - Time recorded by a clock passing through both events.</p><p><b>Relativity of simultaneity</b> - Frame dependence of whether spatially separated events occur at the same coordinate time.</p><p><b>Rest energy</b> - <i>E<sub>0</sub>=mc<sup>2</sup></i>, energy of a system in its center-of-momentum frame.</p><p><b>Spacelike interval</b> - Separation with <i>Δ s<sup>2</sup>&lt;0</i>; no causal signal at or below <i>c</i> connects the events.</p><p><b>Timelike interval</b> - Separation with <i>Δ s<sup>2</sup>&gt;0</i>; a slower-than-light worldline can connect the events.</p>",
+    "heading": "Glossary",
+    "major": true
+   }
+  ]
+ }
+]);

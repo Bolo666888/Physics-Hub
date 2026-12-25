@@ -1,0 +1,476 @@
+Feynman.add('1-49', 'lessons', [
+ {
+  "id": "1",
+  "title": "The reflection of waves",
+  "page": 6,
+  "groups": [
+   {
+    "body": "<p>Suppose a string occupies <i>x≥0</i> and is clamped at <i>x=0</i>. A disturbance moving left toward the clamp can be written <i>F(x+ct)</i>. The most general motion near the boundary also includes a right-moving contribution. Enforcing</p><span class=\"fl-display\">y(0,t)=0</span><p>at every time requires the reflected contribution to cancel the incident displacement at the endpoint. One convenient image construction is</p><span class=\"fl-display\">y(x,t)=F(x+ct)-F(-x+ct)</span><p>where the first term is the stated left-moving incident pulse and the second is its right-moving inverted image. At <i>x=0</i>, the two terms are equal and opposite. The physical message is independent of notation: a displacement pulse reflects from a perfectly fixed end with inverted sign.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/1-49T-07-14.webp\" alt=\"A boundary condition determines the phase of a reflected wave\"></button><figcaption>A pulse approaching a fixed endpoint is paired with an inverted image so the boundary displacement remains zero at all times.</figcaption></figure><p>The image lives mathematically beyond the wall, where no physical string is required. It is a device for constructing the solution on the real domain. Boundary-value methods repeatedly use such fictitious extensions because symmetry enforces constraints efficiently.</p>",
+    "heading": "A boundary demands a reflected wave",
+    "major": true
+   },
+   {
+    "body": "<p><b>Problem.</b> An incident left-moving pulse on <i>x≥0</i> is <i>Aexp[-(x+ct-x<sub>0</sub>)<sup>2</sup>/σ<sup>2</sup>]</i>. Write a total displacement that satisfies a clamp at <i>x=0</i>.</p><p><b>Solution.</b> The reflected image must be opposite at the endpoint:</p><span class=\"fl-display\">y=Ae^{-(x+ct-x_0)^2/\\sigma ^2}-Ae^{-(-x+ct-x_0)^2/\\sigma ^2}</span><p>At <i>x=0</i>, both exponentials have the same argument and cancel. After reflection, the physical pulse on positive <i>x</i> has opposite displacement.</p><p><b>Check.</b> Boundary verification is stronger than judging a sketch by eye.</p>",
+    "heading": "Worked Example 1 - Reflecting a Gaussian pulse",
+    "kind": "example"
+   },
+   {
+    "body": "<p>Inversion means a phase change of <i>π</i> for a sinusoid. It does not mean energy becomes negative. Energy density is quadratic in displacement rate and slope, so the reflected wave carries positive energy away from the boundary. An ideal rigid support does no net work because its point of attachment does not move.</p><p>For a monochromatic incident wave, combine opposite traveling waves:</p><span class=\"fl-display\">y=Ae^{i(\\omega  t-kx)}-Ae^{i(\\omega  t+kx)}=-2iAe^{i\\omega  t}\\sin  kx</span><p>Taking the real part with a suitable overall phase gives a standing wave</p><span class=\"fl-display\">y(x,t)=2A\\sin (kx)\\sin (\\omega  t)</span><p>or an equivalent sine-cosine form. Every point oscillates at the same angular frequency, but its amplitude depends on position. Points with <i>sin kx=0</i> never move. These are nodes.</p>",
+    "heading": "Reflection phase and energy",
+    "major": true
+   },
+   {
+    "body": "<p><b>Problem.</b> A standing pattern next to a clamp has wavelength <i>0.80 m</i>. Find the first three nonnegative nodes.</p><p><b>Solution.</b> Since <i>k=2π/λ</i>, nodes satisfy <i>kx=nπ</i>, so</p><span class=\"fl-display\">x_n=\\frac{n\\lambda }2</span><p>The first three are <i>0</i>, <i>0.40 m</i>, and <i>0.80 m</i>.</p><p><b>Interpretation.</b> Adjacent nodes are separated by half a wavelength.</p>",
+    "heading": "Worked Example 2 - Node locations near one fixed end",
+    "kind": "example"
+   },
+   {
+    "body": "<p>Does a standing wave carry crests steadily from one endpoint to the other?</p>",
+    "heading": "Concept Check 1",
+    "kind": "check",
+    "answer": "<p><b>Resolution.</b> No. The spatial pattern is fixed. Points oscillate with different amplitudes and sometimes opposite signs, while nodes remain stationary. The standing pattern is a superposition of traveling waves carrying energy in opposite directions.</p>"
+   },
+   {
+    "body": "<p>A fixed endpoint requires zero displacement and produces an inverted reflected displacement. An ideal free endpoint requires zero transverse slope because no external transverse force acts there. It reflects without displacement inversion, producing an antinode at the end. Real supports lie between these ideals and may transmit or absorb some energy.</p>",
+    "heading": "Fixed versus free reflection",
+    "major": true
+   },
+   {
+    "body": "<p><b>Problem.</b> Which function satisfies a fixed boundary at <i>x=0</i>: <i>Ccos kxcosω t</i> or <i>Csin kxcosω t</i>?</p><p><b>Solution.</b> At <i>x=0</i>, cosine equals one while sine equals zero. Therefore the sine spatial factor satisfies the clamp. The cosine spatial factor instead has zero slope at the boundary and fits a free-end idealization.</p><p><b>Check.</b> Evaluate the boundary condition before using any frequency formula.</p>",
+    "heading": "Worked Example 3 - Testing a candidate boundary solution",
+    "kind": "example"
+   }
+  ]
+ },
+ {
+  "id": "2",
+  "title": "Confined waves, with natural frequencies",
+  "page": 9,
+  "groups": [
+   {
+    "body": "<p>Let a uniform string of length <i>L</i> be fixed at <i>x=0</i> and <i>x=L</i>. A standing-wave mode can be written</p><span class=\"fl-display\">y_n(x,t)=A_n\\sin (k_nx)\\cos (\\omega _nt+\\phi _n)</span><p>The sine automatically vanishes at the left end. The right end requires</p><span class=\"fl-display\">\\sin (k_nL)=0</span><p>so</p><span class=\"fl-display\">k_nL=n\\pi,\\quad  n=1,2,3,\\ldots</span><p>The integer <i>n=0</i> gives zero displacement everywhere and is not a vibrating string mode. Therefore</p><span class=\"fl-display\">k_n=\\frac{n\\pi}L,\\quad \\lambda _n=\\frac{2L}n</span><p>and for nondispersive string waves,</p><span class=\"fl-display\">\\omega _n=ck_n=\\frac{n\\pi c}L,\\quad  f_n=\\frac{nc}{2L}</span><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/1-49T-10-19.webp\" alt=\"A confined string admits only wavelengths that fit its boundaries · n=1 · n=2 · n=3\"></button><figcaption>The first several fixed-string modes fit an integer number of half-wavelengths between the two endpoints.</figcaption></figure><p>The lowest mode <i>n=1</i> is the fundamental. Higher modes are harmonics because their frequencies are integer multiples of <i>f<sub>1</sub></i>. This exact harmonic relationship depends on uniform tension, uniform mass density, fixed ends, small displacement, and negligible stiffness or dispersion. It is not a universal property of every resonator.</p>",
+    "heading": "Two clamps quantize the wave number",
+    "major": true
+   },
+   {
+    "body": "<p><b>Problem.</b> A <i>0.750 m</i> string supports waves at <i>120 m s<sup>−1</sup></i>. Find its first four natural frequencies.</p><p><b>Solution.</b></p><span class=\"fl-display\">f_1=\\frac{120}{2(0.750)}=80.0\\ \\mathrm{Hz}</span><p>Thus <i>f<sub>2</sub>=160 Hz</i>, <i>f<sub>3</sub>=240 Hz</i>, and <i>f<sub>4</sub>=320 Hz</i>.</p><p><b>Check.</b> Doubling length at fixed speed would halve every frequency.</p>",
+    "heading": "Worked Example 4 - String spectrum",
+    "kind": "example"
+   },
+   {
+    "body": "<p><b>Problem.</b> A string with <i>μ=4.00×10<sup>−3</sup> kg m<sup>−1</sup></i> and <i>L=1.20 m</i> has fundamental <i>50.0 Hz</i>. Find wave speed and tension.</p><p><b>Solution.</b> From <i>f<sub>1</sub>=c/(2L)</i>,</p><span class=\"fl-display\">c=2Lf_1=120\\ \\mathrm{m\\,s^{-1}}</span><p>Then</p><span class=\"fl-display\">T=\\mu  c^2=(4.00\\times10^{-3})(120)^2=57.6\\ \\mathrm N</span><p><b>Check.</b> Tension has units <i>(kg m<sup>−1</sup>)(m<sup>2</sup> s<sup>−2</sup>)=N</i>.</p>",
+    "heading": "Worked Example 5 - Tension from a measured mode",
+    "kind": "example"
+   },
+   {
+    "body": "<p>For mode <i>n</i>, nodes occur at</p><span class=\"fl-display\">x_j=\\frac{jL}n,\\quad  j=0,1,\\ldots,n</span><p>There are <i>n-1</i> interior nodes and <i>n</i> loops or antinodal regions. Adjacent loops oscillate in opposite phase because the sine spatial factor changes sign across a node. \"Same frequency everywhere\" does not mean \"same displacement everywhere.\"</p>",
+    "heading": "Nodes, loops, and mode shape",
+    "major": true
+   },
+   {
+    "body": "<p><b>Problem.</b> A fixed string shows three interior nodes. Identify <i>n</i>, the wavelength, and the frequency in terms of <i>L</i> and <i>c</i>.</p><p><b>Solution.</b> Since interior nodes number <i>n-1</i>, <i>n=4</i>. Therefore</p><span class=\"fl-display\">\\lambda _4=\\frac{2L}4=\\frac L2,\\quad  f_4=\\frac{4c}{2L}=\\frac{2c}L</span><p>There are four loops.</p>",
+    "heading": "Worked Example 6 - Identifying a mode",
+    "kind": "example"
+   },
+   {
+    "body": "<p>Can a string fixed at both ends oscillate sinusoidally at a frequency halfway between <i>f<sub>2</sub></i> and <i>f<sub>3</sub></i> as one single mode?</p>",
+    "heading": "Concept Check 2",
+    "kind": "check",
+    "answer": "<p><b>Resolution.</b> Not under the ideal model. That frequency fails the right-end boundary condition. The string can have a complicated forced response, but after free transients the natural single-frequency patterns are restricted to the allowed spectrum.</p>"
+   },
+   {
+    "body": "<p>Linearity means that sums of mode solutions are also solutions:</p><span class=\"fl-display\">y(x,t)=\\sum_{n=1}^\\infty[a_n\\cos (\\omega _nt)+b_n\\sin (\\omega _nt)]\\sin \\left(\\frac{n\\pi x}L\\right)</span><p>The coefficients are determined by initial shape <i>y(x,0)</i> and velocity <i>∂ y/∂ t(x,0)</i>. A pluck excites many modes; a carefully prepared sine-shaped displacement with zero velocity excites one. Different modes evolve independently in the ideal linear system.</p><p>Two standing modes with selected phases can momentarily resemble a traveling pulse. This does not contradict the modal viewpoint. Traveling and standing descriptions are different bases for the same linear solution. On a finite string, reflections ensure the natural-frequency basis is particularly convenient.</p>",
+    "heading": "General motion as a modal sum",
+    "major": true
+   },
+   {
+    "body": "<p><b>Problem.</b> At <i>t=0</i>, a string has <i>y(x,0)=asin(π x/L)+bsin(3π x/L)</i> and zero velocity. Write its subsequent motion.</p><p><b>Solution.</b></p><span class=\"fl-display\">y(x,t)=a\\sin \\left(\\frac{\\pi x}L\\right)\\cos (\\omega _1t)+b\\sin \\left(\\frac{3\\pi x}L\\right)\\cos (\\omega _3t)</span><p>where <i>ω<sub>3</sub>=3ω<sub>1</sub></i>. Zero initial velocity selects cosine time factors.</p><p><b>Check.</b> At <i>t=0</i>, both cosines equal one and reproduce the specified shape.</p>",
+    "heading": "Worked Example 7 - A two-mode initial shape",
+    "kind": "example"
+   },
+   {
+    "body": "<p>For an ideal linear string, orthogonality makes cross terms vanish when total energy is integrated over the length. Each mode behaves like an independent harmonic oscillator with its own amplitude and phase. Total energy is the sum of modal energies. Damping, nonuniformity, and nonlinear tension can couple or alter modes, but the ideal decomposition remains the starting point.</p>",
+    "heading": "Energy in independent modes",
+    "major": true
+   },
+   {
+    "body": "<p>If a plucked string shape is not a sine curve, does it violate the wave equation?</p>",
+    "heading": "Concept Check 3",
+    "kind": "check",
+    "answer": "<p><b>Resolution.</b> No. A nonsinusoidal shape is represented by a sum of allowed sine modes. Each mode has simple time dependence; their sum can have a complicated instantaneous shape.</p>"
+   }
+  ]
+ },
+ {
+  "id": "3",
+  "title": "Modes in two dimensions",
+  "page": 12,
+  "groups": [
+   {
+    "body": "<p>Consider a rectangular membrane occupying <i>0&lt;x&lt;a</i>, <i>0&lt;y&lt;b</i>, fixed around its edge. A separated mode shape that vanishes on all boundaries is</p><span class=\"fl-display\">\\Phi_{nm}(x,y)=\\sin \\left(\\frac{n\\pi x}a\\right)\\sin \\left(\\frac{m\\pi y}b\\right)</span><p>with positive integers <i>n,m</i>. The full displacement can be</p><span class=\"fl-display\">u_{nm}(x,y,t)=A_{nm}\\Phi_{nm}(x,y)\\cos (\\omega _{nm}t+\\phi _{nm})</span><p>The component wave numbers are</p><span class=\"fl-display\">k_x=\\frac{n\\pi}a,\\quad  k_y=\\frac{m\\pi}b</span><p>For a membrane wave speed <i>c</i>,</p><span class=\"fl-display\">k^2=k_x^2+k_y^2</span><p>so</p><span class=\"fl-display\">\\omega _{nm}=\\pi c\\sqrt{\\left(\\frac na\\right)^2+\\left(\\frac mb\\right)^2}</span><p>or</p><span class=\"fl-display\">f_{nm}=\\frac c2\\sqrt{\\left(\\frac na\\right)^2+\\left(\\frac mb\\right)^2}</span><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/1-49T-13-18.webp\" alt=\"Two-dimensional boundaries support nodal lines and distinct mode shapes · (1,1) (2,1) (2,2)\"></button><figcaption>Rectangular membrane modes form nodal grids whose frequencies depend on two integer indices and both side lengths.</figcaption></figure><p>This result can be reached by separated variables or by combining four plane waves reflected from the boundaries. The four-wave construction is the two-dimensional analogue of building a standing wave from two counterpropagating waves.</p>",
+    "heading": "Rectangular membrane boundaries",
+    "major": true
+   },
+   {
+    "body": "<p><b>Problem.</b> A membrane has <i>a=0.60 m</i>, <i>b=0.40 m</i>, and <i>c=100 m s<sup>−1</sup></i>. Find <i>f<sub>11</sub></i>.</p><p><b>Solution.</b></p><span class=\"fl-display\">f_{11}=50\\sqrt{\\left(\\frac1{0.60}\\right)^2+\\left(\\frac1{0.40}\\right)^2}\\ \\mathrm{Hz}=150.2\\ \\mathrm{Hz}</span><p><b>Check.</b> The frequency exceeds both one-dimensional half-wave frequencies because curvature exists in both directions.</p>",
+    "heading": "Worked Example 8 - Fundamental rectangular mode",
+    "kind": "example"
+   },
+   {
+    "body": "<p>The factor <i>sin(nπ x/a)</i> produces <i>n-1</i> interior vertical nodal lines. The <i>y</i> factor produces <i>m-1</i> interior horizontal lines. Their intersections divide the membrane into <i>nm</i> regions of alternating phase.</p>",
+    "heading": "Nodal lines and spatial indices",
+    "major": true
+   },
+   {
+    "body": "<p><b>Problem.</b> A rectangular mode has two interior vertical nodal lines and three interior horizontal nodal lines. Identify <i>(n,m)</i> and the number of vibrating regions.</p><p><b>Solution.</b> Two vertical lines imply <i>n-1=2</i>, so <i>n=3</i>. Three horizontal lines imply <i>m=4</i>. The grid forms <i>nm=12</i> regions.</p><p><b>Check.</b> Edge boundaries are nodes but are not counted as interior nodal lines.</p>",
+    "heading": "Worked Example 9 - Reading a nodal pattern",
+    "kind": "example"
+   },
+   {
+    "body": "<p>Two different pairs <i>(n,m)</i> can have the same frequency. This is degeneracy. For a square <i>a=b</i>, frequency depends on <i>n<sup>2</sup>+m<sup>2</sup></i>, so <i>(1,2)</i> and <i>(2,1)</i> are degenerate. Any linear combination of the two is also a mode at that same frequency, producing rotated or mixed nodal patterns.</p><p>For a non-square rectangle, swapping indices generally changes frequency. More importantly, the sequence of <i>√((n/a)<sup>2</sup>+(m/b)<sup>2</sup>)</i> values is not a list of integer multiples of one fundamental. Natural frequencies exist, but harmonic spacing is special rather than universal.</p>",
+    "heading": "Degeneracy and nonharmonic spectra",
+    "major": true
+   },
+   {
+    "body": "<p><b>Problem.</b> For a square membrane of side <i>a</i>, compare <i>f<sub>12</sub></i>, <i>f<sub>21</sub></i>, and <i>f<sub>22</sub></i>.</p><p><b>Solution.</b></p><span class=\"fl-display\">f_{12}=f_{21}=\\frac c{2a}\\sqrt5,\\quad  f_{22}=\\frac c{2a}\\sqrt8</span><p>The first two are degenerate. In this special case, the third equals <i>2f<sub>11</sub></i>, because <i>f<sub>11</sub>=c√(2)/(2a)</i>. That isolated integer ratio does not make the overall membrane spectrum harmonic.</p>",
+    "heading": "Worked Example 10 - Degenerate square modes",
+    "kind": "example"
+   },
+   {
+    "body": "<p>Does every two-dimensional resonator have frequencies at integer multiples of its lowest frequency?</p>",
+    "heading": "Concept Check 4",
+    "kind": "check",
+    "answer": "<p><b>Resolution.</b> No. Boundary constraints use multiple indices, and their squared contributions add before a square root. Some accidental integer ratios occur, but a universal harmonic ladder does not.</p>"
+   },
+   {
+    "body": "<p>The official lecture also derives rectangular conditions through reflected plane waves. If a wave vector makes angle <i>θ</i>, the boundary spacings require integer half-wavelength fits in each direction. In component form,</p><span class=\"fl-display\">k_xa=n\\pi,\\quad  k_yb=m\\pi</span><p>For <i>a=2b</i>,</p><span class=\"fl-display\">\\omega _{nm}^2=\\left(\\frac{\\pi c}b\\right)^2\\frac{n^2+4m^2}4</span><p>with index naming depending on axis convention. The important feature is the quadratic combination, not which letter labels which direction.</p>",
+    "heading": "Reflection geometry and the chapter's a=2b example",
+    "major": true
+   },
+   {
+    "body": "<p><b>Problem.</b> Let <i>a=2b</i>. Find <i>f<sub>21</sub>/f<sub>11</sub></i> using <i>f<sub>nm</sub> ∝ √(n<sup>2</sup>/a<sup>2</sup>+m<sup>2</sup>/b<sup>2</sup>)</i>.</p><p><b>Solution.</b></p><span class=\"fl-display\">\\frac{f_{21}}{f_{11}}=\\sqrt{\\frac{(2/(2b))^2+(1/b)^2}{(1/(2b))^2+(1/b)^2}}=\\sqrt{\\frac2{1.25}}=1.265</span><p>The ratio is not an integer, illustrating nonharmonic spacing.</p>",
+    "heading": "Worked Example 11 - Frequency ratio on a 2:1 membrane",
+    "kind": "example"
+   },
+   {
+    "body": "<p>The mouth and vocal tract form a complicated resonant cavity. Vocal cords supply a source containing many frequencies; cavity modes emphasize some components more than others. Changing tongue and lip geometry changes resonances and therefore vowel quality even when vocal-cord pitch remains similar.</p><p>Sound speed depends on gas properties. Replacing air with a lower-density gas such as helium raises cavity resonant frequencies while vocal-cord mechanical frequency may change less. The resulting spectral filtering alters perceived voice quality. This is a mode effect, not simply \"the person speaks faster.\"</p>",
+    "heading": "Cavities, vowels, and sound speed",
+    "major": true
+   },
+   {
+    "body": "<p><b>Problem.</b> If sound speed in a cavity rises by a factor <i>2.8</i> while geometry remains fixed, how do ideal acoustic mode frequencies change?</p><p><b>Solution.</b> Allowed wave numbers are fixed by geometry, while <i>ω=ck</i>. Every ideal mode frequency rises by the same factor <i>2.8</i>.</p><p><b>Safety note.</b> This scaling example is theoretical. Inhaling gases can cause oxygen deprivation and should not be performed as a casual experiment.</p>",
+    "heading": "Worked Example 12 - Scaling cavity modes",
+    "kind": "example"
+   }
+  ]
+ },
+ {
+  "id": "4",
+  "title": "Coupled pendulums",
+  "page": 16,
+  "groups": [
+   {
+    "body": "<p>Let two equal pendulums have uncoupled angular frequency <i>ω<sub>0</sub></i>, mass <i>m</i>, small displacements <i>x,y</i>, and coupling spring constant <i>k</i> in the linearized coordinate. Their equations are</p><span class=\"fl-display\">m\\ddot x=-m\\omega_0 ^2x-k(x-y)</span><span class=\"fl-display\">m\\ddot y=-m\\omega_0 ^2y-k(y-x)</span><p>Seek a single-frequency motion</p><span class=\"fl-display\">x=Ae^{i\\omega  t},\\quad  y=Be^{i\\omega  t}</span><p>Substitution gives a homogeneous algebraic system:</p><span class=\"fl-display\">\\left(\\omega ^2-\\omega_0 ^2-\\frac km\\right)A=-\\frac km B</span><span class=\"fl-display\">\\left(\\omega ^2-\\omega_0 ^2-\\frac km\\right)B=-\\frac km A</span><p>Nonzero amplitudes exist only at special frequencies where the equations are consistent. This is an eigenvalue problem: allowed <i>ω<sup>2</sup></i> are eigenvalues and amplitude ratios are eigenvectors.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/1-49T-17-14.webp\" alt=\"Coupled oscillators have in-phase and out-of-phase normal motions · in phase out of phase\"></button><figcaption>Equal coupled pendulums have symmetric motion with an unstretched spring and antisymmetric motion with extra restoring force.</figcaption></figure>",
+    "heading": "Equations of motion",
+    "major": true
+   },
+   {
+    "body": "<p>For <i>A=B</i>, the spring extension vanishes. The frequency is</p><span class=\"fl-display\">\\omega _1^2=\\omega_0 ^2</span><p>For <i>A=-B</i>, relative extension doubles and</p><span class=\"fl-display\">\\omega _2^2=\\omega_0 ^2+\\frac{2k}m</span><p>The first mode is symmetric and lower in frequency. The second is antisymmetric and higher because the spring adds restoring force.</p>",
+    "heading": "Symmetry solves the eigenproblem",
+    "major": true
+   },
+   {
+    "body": "<p><b>Problem.</b> Two pendulums have <i>ω<sub>0</sub>=3.00 rad s<sup>−1</sup></i> and <i>k/m=0.500 s<sup>−2</sup></i>. Find both mode frequencies.</p><p><b>Solution.</b></p><span class=\"fl-display\">\\omega _1=3.00\\ \\mathrm{rad\\,s^{-1}}</span><span class=\"fl-display\">\\omega _2=\\sqrt{9.00+1.00}=3.162\\ \\mathrm{rad\\,s^{-1}}</span><p>The small splitting creates slow beating when one physical pendulum is initially displaced.</p>",
+    "heading": "Worked Example 13 - Coupled frequencies",
+    "kind": "example"
+   },
+   {
+    "body": "<p><b>Problem.</b> Measured modal angular frequencies are <i>4.00</i> and <i>4.50 rad s<sup>−1</sup></i>. Find <i>k/m</i>.</p><p><b>Solution.</b></p><span class=\"fl-display\">\\omega _2^2-\\omega _1^2=\\frac{2k}m</span><p>so</p><span class=\"fl-display\">\\frac km=\\frac{4.50^2-4.00^2}2=2.125\\ \\mathrm s^{-2}</span>",
+    "heading": "Worked Example 14 - Recovering coupling",
+    "kind": "example"
+   },
+   {
+    "body": "<p>Define</p><span class=\"fl-display\">q_s=\\frac{x+y}{\\sqrt2},\\quad  q_a=\\frac{x-y}{\\sqrt2}</span><p>Adding and subtracting the original equations yields</p><span class=\"fl-display\">\\ddot q_s+\\omega_0 ^2q_s=0</span><span class=\"fl-display\">\\ddot q_a+\\left(\\omega_0 ^2+\\frac{2k}m\\right)q_a=0</span><p>The coupled coordinates <i>x,y</i> have become two independent oscillators. This transformation is the practical power of normal modes.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/1-49T-19-23.webp\" alt=\"Normal coordinates separate two coupled displacements · x1 · mass 1 · x2 · mass 2 · q plus · x1 + x2 · q minus · x1 - x2\"></button><figcaption>A coordinate rotation from physical displacements to symmetric and antisymmetric combinations diagonalizes the coupled equations.</figcaption></figure>",
+    "heading": "Normal coordinates",
+    "major": true
+   },
+   {
+    "body": "<p><b>Problem.</b> Initially <i>x(0)=X</i>, <i>y(0)=0</i>, and both velocities vanish. Write <i>x(t)</i> and <i>y(t)</i>.</p><p><b>Solution.</b> The initial normal coordinates are equal: <i>q<sub>s</sub>(0)=q<sub>a</sub>(0)=X/√(2)</i>. Therefore</p><span class=\"fl-display\">x(t)=\\frac X2[\\cos (\\omega _1t)+\\cos (\\omega _2t)]</span><span class=\"fl-display\">y(t)=\\frac X2[\\cos (\\omega _1t)-\\cos (\\omega _2t)]</span><p>The signs can be rearranged by labeling, but the observable amplitudes beat at the frequency splitting. First nearly complete transfer occurs after a relative modal phase of <i>π</i>.</p>",
+    "heading": "Worked Example 15 - Initial displacement of one pendulum",
+    "kind": "example"
+   },
+   {
+    "body": "<p>If coupling <i>k</i> tends to zero, what happens to modes?</p>",
+    "heading": "Concept Check 5",
+    "kind": "check",
+    "answer": "<p><b>Resolution.</b> The two frequencies become degenerate at <i>ω<sub>0</sub></i>. Any independent combination of the two pendulum motions is then allowed because there is no coupling to select symmetric and antisymmetric patterns uniquely.</p>"
+   }
+  ]
+ },
+ {
+  "id": "5",
+  "title": "Linear systems",
+  "page": 19,
+  "groups": [
+   {
+    "body": "<p>For a linear system whose coefficients do not change with time, special solutions have a fixed spatial or coordinate pattern multiplied by exponential time dependence. For stable conservative vibration, the exponentials are imaginary and the motion is sinusoidal. A general motion can be expressed as a superposition of these special modes.</p><p>In finite-dimensional notation,</p><span class=\"fl-display\">\\mathbf M\\ddot{\\mathbf x}+\\mathbf K\\mathbf x=0</span><p>where <b><i>M</i></b> is the mass matrix and <b><i>K</i></b> the stiffness matrix. Try</p><span class=\"fl-display\">\\mathbf x=\\mathbf a e^{i\\omega  t}</span><p>Then</p><span class=\"fl-display\">(\\mathbf K-\\omega ^2\\mathbf M)\\mathbf a=0</span><p>Nonzero <b><i>a</i></b> requires</p><span class=\"fl-display\">\\det(\\mathbf K-\\omega ^2\\mathbf M)=0</span><p>The roots give natural frequencies; the corresponding vectors give mode shapes.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/1-49T-20-17.webp\" alt=\"A linear system evolves as a sum of independent modal responses · = + +\"></button><figcaption>A general linear vibration is decomposed into independent modal coordinates, each evolving as a simple oscillator.</figcaption></figure>",
+    "heading": "The general normal-mode principle",
+    "major": true
+   },
+   {
+    "body": "<p>A system with <i>N</i> independent coordinates generally has <i>N</i> modes, counting degeneracy, under standard conservative assumptions. A continuous string has infinitely many degrees of freedom and an infinite sequence of modes. A rectangular membrane has a two-index infinity, but its modes are still countable.</p><p>Constraints reduce degrees of freedom. Symmetry can create degeneracy. Zero-frequency modes may represent free translation or rotation rather than vibration. Instability can produce real exponential growth instead of sinusoidal motion. The broad principle is exponential modal structure, not a guarantee that every exponent is purely imaginary.</p>",
+    "heading": "Degrees of freedom and mode count",
+    "major": true
+   },
+   {
+    "body": "<p><b>Problem.</b> Let <b><i>M</i></b> <i>=m</i> <b><i>I</i></b> and</p><span class=\"fl-display\">\\mathbf K=\\begin{pmatrix} k_0+k_c&amp;-k_c\\\\-k_c&amp;k_0+k_c\\end{pmatrix}</span><p>Find eigenvectors and squared frequencies.</p><p><b>Solution.</b> Acting on <i>(1,1)</i> gives <i>k<sub>0</sub>(1,1)</i>, so <i>ω<sub>s</sub><sup>2</sup>=k<sub>0</sub>/m</i>. Acting on <i>(1,-1)</i> gives <i>(k<sub>0</sub>+2k<sub>c</sub>)(1,-1)</i>, so</p><span class=\"fl-display\">\\omega _a^2=\\frac{k_0+2k_c}m</span><p>These are the symmetric and antisymmetric coupled modes.</p>",
+    "heading": "Worked Example 16 - Two-degree matrix system",
+    "kind": "example"
+   },
+   {
+    "body": "<p>For symmetric conservative systems, distinct modes are orthogonal under an appropriate mass-weighted inner product:</p><span class=\"fl-display\">\\mathbf a_r^{\\mathrm T}\\mathbf M\\mathbf a_s=0\\quad \\text{when }\\omega _r\\ne\\omega _s</span><p>Orthogonality lets initial conditions be projected onto modes and makes modal energy additive. Degenerate modes require choosing an orthogonal basis within their shared subspace; physics does not select one unique orientation until asymmetry or forcing breaks the degeneracy.</p>",
+    "heading": "Orthogonality and independent evolution",
+    "major": true
+   },
+   {
+    "body": "<p><b>Problem.</b> An initial coordinate vector is <i>(3,1)</i>. Express it as a sum of symmetric <i>(1,1)</i> and antisymmetric <i>(1,-1)</i> vectors.</p><p><b>Solution.</b> Let</p><span class=\"fl-display\">(3,1)=a(1,1)+b(1,-1)</span><p>Then <i>a+b=3</i> and <i>a-b=1</i>, giving <i>a=2</i>, <i>b=1</i>. Both modes are excited, with twice the initial symmetric coordinate amplitude.</p>",
+    "heading": "Worked Example 17 - Modal projection concept",
+    "kind": "example"
+   },
+   {
+    "body": "<p>Superposition requires linearity. Large-amplitude strings can change tension; pendulum restoring force is not exactly proportional to angle; contacts can open; materials can yield. These nonlinearities mix modes and create new frequencies. Time-varying coefficients can parametrically couple modes. Damping may preserve approximate modes when proportional, or produce complex nonorthogonal modes more generally. External forcing does not erase modes but determines which are strongly driven through frequency and spatial overlap.</p><p>The modal method remains useful because many systems are nearly linear for small disturbances. Engineers compute structural modes, acousticians calculate room modes, chemists describe molecular vibrations, and electrical engineers diagonalize coupled resonators.</p>",
+    "heading": "Limits of the principle",
+    "major": true
+   },
+   {
+    "body": "<p><b>Problem.</b> A forcing pattern is exactly antisymmetric on two identical coupled masses. Which ideal mode does it excite directly?</p><p><b>Solution.</b> Its projection onto the symmetric vector is zero, while its projection onto <i>(1,-1)</i> is nonzero. It directly drives the antisymmetric mode. If forcing frequency also matches that mode, the response is resonantly enhanced.</p>",
+    "heading": "Worked Example 18 - Resonant mode selection",
+    "kind": "example"
+   },
+   {
+    "body": "<p>Can a linear system move non-sinusoidally even though all its modes are sinusoidal?</p>",
+    "heading": "Concept Check 6",
+    "kind": "check",
+    "answer": "<p><b>Resolution.</b> Yes. A sum of several sinusoids with different frequencies is generally not one sinusoid. The mode coordinates remain simple while physical coordinates can look complicated.</p>"
+   },
+   {
+    "body": "<p>Quantum probability amplitudes satisfy linear evolution equations. A quantum system need not have definite energy, just as a vibrating object need not have a single frequency. Its state can be expanded in states of definite energy. Each energy eigenstate accumulates a phase at its characteristic angular frequency through <i>E=</i>ℏ<i>ω</i>.</p><p>The analogy is structural:</p><ul><li>classical natural frequency corresponds to quantum energy divided by ℏ;</li><li>classical mode shape corresponds to a quantum energy eigenfunction;</li><li>classical modal amplitude and phase correspond to complex expansion coefficients;</li><li>superposition reconstructs the general state.</li></ul><p>Measurement adds specifically quantum rules, so the analogy should not be pushed into classical hidden trajectories. The lecture's point is that the mathematics of linear modes is one of the most far-reaching patterns in physics.</p>",
+    "heading": "Quantum connection",
+    "major": true
+   },
+   {
+    "body": "<p><b>Problem.</b> A quantum amplitude contains energies <i>E<sub>1</sub></i> and <i>E<sub>2</sub></i>. What angular frequency governs their relative phase?</p><p><b>Solution.</b></p><span class=\"fl-display\">\\Delta\\omega =\\frac{E_2-E_1}{\\hbar }</span><p>Interference observables can vary at this difference frequency, just as two classical modes generate beats.</p>",
+    "heading": "Worked Example 19 - Two-energy-state beating",
+    "kind": "example"
+   }
+  ]
+ },
+ {
+  "id": "deeper",
+  "title": "Further derivations and applications",
+  "page": 23,
+  "groups": [
+   {
+    "heading": "Integrated problem-solving clinic",
+    "kind": "part",
+    "body": ""
+   },
+   {
+    "body": "<p>Before solving for frequency, test the shape at every boundary. A sine factor suits zero displacement at the origin; a cosine suits zero slope there. In two dimensions, each factor must satisfy its own pair of edges. A candidate that fails one boundary is not repaired by choosing a clever frequency.</p>",
+    "heading": "Boundary-first reasoning",
+    "major": true
+   },
+   {
+    "body": "<p>Count half-wavelengths. A fixed string mode fits <i>n</i> half-wavelengths in <i>L</i>. A rectangular membrane fits independent integer counts along <i>a</i> and <i>b</i>. This geometric picture catches index swaps and missing factors of two.</p>",
+    "heading": "Geometry-first reasoning",
+    "major": true
+   },
+   {
+    "body": "<p>For identical coupled systems, try symmetric and antisymmetric patterns. Symmetry often supplies eigenvectors without a determinant. Then use force reasoning to decide which frequency is higher. An eigenvector specifies ratios, not overall size; equations of free motion cannot determine amplitude without initial conditions.</p>",
+    "heading": "Symmetry-first reasoning",
+    "major": true
+   },
+   {
+    "body": "<p>Stretch a low-tension string safely, drive it with a small mechanical shaker, and scan frequency while observing antinodes with a stroboscope or camera. Record resonance frequencies and compare them with integer multiples. Change tension and test the square-root scaling. For a two-dimensional analogue, sprinkle lightweight indicator particles on a safely driven plate at low amplitude to reveal nodal lines, while using hearing protection and keeping hands away from moving equipment. Real plates differ from ideal membranes because bending stiffness changes dispersion; that discrepancy is an opportunity to test model assumptions.</p>",
+    "heading": "Laboratory proposal",
+    "major": true
+   },
+   {
+    "heading": "Deep reasoning extensions",
+    "kind": "part",
+    "body": ""
+   },
+   {
+    "body": "<p>Assume one mode can be written as a product <i>y(x,t)=X(x)τ(t)</i>. Substitute into the wave equation:</p><span class=\"fl-display\">X\\ddot\\tau=c^2X''\\tau</span><p>Divide by <i>c<sup>2</sup>Xτ</i>:</p><span class=\"fl-display\">\\frac{X''}X=\\frac{\\ddot\\tau}{c^2\\tau }</span><p>The left side depends only on <i>x</i>, while the right depends only on <i>t</i>. For equality at every point and time, both must equal a constant. Stable oscillation requires a negative constant, conventionally <i>-k<sup>2</sup></i>:</p><span class=\"fl-display\">X''+k^2X=0,\\quad \\ddot\\tau+\\omega ^2\\tau =0,\\quad \\omega =ck</span><p>The spatial solution is <i>X=Csin kx+Dcos kx</i>. The left clamp sets <i>D=0</i>. The right clamp sets <i>sin kL=0</i>, yielding <i>k=nπ/L</i>. Boundary quantization is therefore not an extra postulate. It follows from asking a separated wave-equation solution to obey both endpoints.</p><p>The choice of negative separation constant also has physical content. A positive constant would produce exponential spatial functions and exponential temporal growth or decay rather than stable free vibration under the ideal conservative model. A zero constant produces a linear spatial function and uniform-velocity time function; with both endpoints fixed, only the trivial zero solution survives.</p>",
+    "heading": "Extension 1 - Separation of variables on a fixed string",
+    "major": true
+   },
+   {
+    "body": "<p><b>Problem.</b> A string-like field has <i>X(0)=0</i> and <i>X'(L)=0</i>. Find allowed <i>k</i>.</p><p><b>Solution.</b> The first condition gives <i>X=Csin kx</i>. Then</p><span class=\"fl-display\">X'(L)=Ck\\cos  kL=0</span><p>For nontrivial amplitude, <i>cos kL=0</i>, so</p><span class=\"fl-display\">kL=(n+\\frac12)\\pi,\\quad  n=0,1,2,\\ldots</span><p>The fundamental is a quarter-wave pattern rather than the half-wave fundamental of two fixed ends.</p><p><b>Transfer lesson.</b> Change the boundary, and the spectrum changes even though the interior wave equation is identical.</p>",
+    "heading": "Worked Example 20 - Mixed boundary conditions",
+    "kind": "example"
+   },
+   {
+    "body": "<p>The ideal fixed endpoint has displacement reflection coefficient <i>-1</i>; the ideal free endpoint has <i>+1</i>. A junction between two strings generally has partial reflection and transmission. Their characteristic impedances are proportional to <i>√(Tμ)</i> under common tension. Matching displacement and transverse force at the junction produces coefficients determined by impedance contrast.</p><p>The two ideal endpoints are limiting cases. An infinitely heavy or rigid termination cannot move and approaches the fixed condition. A termination exerting negligible transverse force approaches the free condition. A matched termination absorbs or transmits energy with little reflection. This perspective clarifies that reflection phase is controlled by a boundary's response, not by a universal rule that every reflected pulse inverts.</p><p>Energy conservation requires reflected plus transmitted power to equal incident power in a lossless junction. Amplitude coefficients alone cannot be squared and added without accounting for impedance, because equal displacement amplitude in two media need not mean equal power.</p>",
+    "heading": "Extension 2 - Reflection coefficients and impedance",
+    "major": true
+   },
+   {
+    "body": "<p>If the reflected displacement amplitude is negative, is the reflected energy flux negative in magnitude?</p>",
+    "heading": "Concept Check 7",
+    "kind": "check",
+    "answer": "<p><b>Resolution.</b> No. The negative sign encodes phase inversion. Energy flux direction reverses because the wave travels back, while energy density remains nonnegative and depends quadratically on field quantities.</p>"
+   },
+   {
+    "body": "<p>The fixed-string spatial modes obey</p><span class=\"fl-display\">\\int_0^L\\sin \\left(\\frac{n\\pi x}L\\right)\\sin \\left(\\frac{m\\pi x}L\\right)\\,dx=\\begin{cases}0&amp;n\\ne m\\\\ L/2&amp;n=m\\ge1\\end{cases}</span><p>Orthogonality lets one extract coefficients. If initial displacement is <i>f(x)</i> and velocity is zero,</p><span class=\"fl-display\">f(x)=\\sum_{n=1}^\\infty a_n\\sin \\left(\\frac{n\\pi x}L\\right)</span><p>then multiply by mode <i>m</i>, integrate, and use the orthogonality sieve:</p><span class=\"fl-display\">a_m=\\frac2L\\int_0^L f(x)\\sin \\left(\\frac{m\\pi x}L\\right)\\,dx</span><p>Initial velocity has its own sine-series coefficients and supplies the sine-in-time terms. Thus normal-mode analysis and Fourier series are the same structural operation on a finite domain.</p>",
+    "heading": "Extension 3 - Orthogonality on the string",
+    "major": true
+   },
+   {
+    "body": "<p><b>Problem.</b> Let <i>f(x)=Fsin(π x/L)+Gsin(2π x/L)</i>. Calculate <i>a<sub>2</sub></i> by projection.</p><p><b>Solution.</b></p><span class=\"fl-display\">a_2=\\frac2L\\int_0^L[F\\sin (\\frac{\\pi x}L)+G\\sin (\\frac{2\\pi x}L)]\\sin (\\frac{2\\pi x}L)\\,dx</span><p>The cross term vanishes and the square integral is <i>L/2</i>, giving <i>a<sub>2</sub>=G</i>. Projection recovers the coefficient without solving simultaneous pointwise equations.</p>",
+    "heading": "Worked Example 21 - One projected coefficient",
+    "kind": "example"
+   },
+   {
+    "body": "<p>Plucking a string at position <i>x=pL</i>, with <i>0&lt;p&lt;1</i>, creates an approximately triangular initial shape. Let the peak displacement be <i>h</i>:</p><span class=\"fl-display\">f(x)=\\begin{cases}\\frac{hx}{pL}&amp;0\\le x\\le pL\\\\[4pt]\\frac{h(L-x)}{(1-p)L}&amp;pL\\le x\\le L\\end{cases}</span><p>Projecting onto sine modes gives coefficients proportional to</p><span class=\"fl-display\">a_n\\propto\\frac{\\sin (n\\pi p)}{n^2p(1-p)}</span><p>The exact prefactor depends on the chosen normalization, but three lessons are robust. High harmonics fall approximately as <i>1/n<sup>2</sup></i> because the displacement is continuous but has a corner. Pluck position controls zeros through <i>sin(nπ p)</i>. Plucking at the center suppresses even modes because <i>sin(nπ/2)=0</i> for even <i>n</i>.</p><p>The bridge and instrument body couple different modes to air with different efficiencies, so the radiated sound spectrum is not identical to the string-displacement spectrum. Nevertheless, the modal coefficients explain why pluck location changes timbre.</p>",
+    "heading": "Extension 4 - A triangular pluck",
+    "major": true
+   },
+   {
+    "body": "<p><b>Problem.</b> Which of the first six ideal string modes vanish in a center-pluck expansion?</p><p><b>Solution.</b> Set <i>p=1/2</i>. Coefficients contain <i>sin(nπ/2)</i>. This vanishes for <i>n=2,4,6</i>, so the even modes are absent in the ideal symmetric displacement. Modes <i>1,3,5</i> remain.</p><p><b>Check.</b> The center-pluck shape is symmetric about <i>L/2</i>, whereas even sine modes are antisymmetric under reflection about that point.</p>",
+    "heading": "Worked Example 22 - Center pluck selection",
+    "kind": "example"
+   },
+   {
+    "body": "<p>For a membrane, write <i>u=X(x)Y(y)τ(t)</i>. Separation leads to</p><span class=\"fl-display\">\\frac{X''}X+\\frac{Y''}Y=\\frac{\\ddot\\tau}{c^2\\tau }</span><p>Each spatial direction contributes its own negative constant:</p><span class=\"fl-display\">X''+k_x^2X=0,\\quad  Y''+k_y^2Y=0</span><p>while</p><span class=\"fl-display\">\\ddot\\tau+c^2(k_x^2+k_y^2)\\tau =0</span><p>Fixed boundaries produce <i>k<sub>x</sub>=nπ/a</i> and <i>k<sub>y</sub>=mπ/b</i>. The squared frequency adds because the Laplacian adds curvatures. This is why integer indices combine through a square root rather than simple addition.</p><p>For a square, the symmetry operation exchanging <i>x</i> and <i>y</i> maps <i>(n,m)</i> to <i>(m,n)</i> without changing the domain. Equal frequency follows from symmetry. For a rectangle with unequal sides, that exchange no longer preserves the domain, so degeneracy is generally lifted.</p><p>Within a degenerate pair, any combination</p><span class=\"fl-display\">A\\Phi_{nm}+B\\Phi_{mn}</span><p>is also a single-frequency mode. A small imperfection can select particular orientations and split the frequencies slightly. Observing that splitting is a sensitive way to diagnose broken symmetry.</p>",
+    "heading": "Extension 5 - Two-dimensional separation and degeneracy",
+    "major": true
+   },
+   {
+    "body": "<p><b>Problem.</b> A square membrane is stretched slightly so its side lengths become <i>a</i> and <i>1.01a</i>. Qualitatively compare the former <i>(1,2)</i> and <i>(2,1)</i> modes.</p><p><b>Solution.</b> Their squared-frequency factors become</p><span class=\"fl-display\">\\frac{1^2}{a^2}+\\frac{2^2}{(1.01a)^2}\\quad \\text{and}\\quad \\frac{2^2}{a^2}+\\frac{1^2}{(1.01a)^2}</span><p>They are no longer equal. The mode with more half-wavelengths along the shorter side has the higher frequency because it requires greater spatial curvature there.</p>",
+    "heading": "Worked Example 23 - Degeneracy lifting",
+    "kind": "example"
+   },
+   {
+    "body": "<p>The lecture's reflected-wave construction can be visualized as rays bouncing between boundaries. Conditions such as <i>2acosθ=nλ</i> and <i>2bsinθ=mλ</i> ensure phase closure after reflections. The separated-variable method gives the same component wave numbers directly.</p><p>The ray picture emphasizes paths and phase matching. The mode picture emphasizes stationary patterns and eigenvalues. Neither is more \"real\"; they are complementary descriptions. At wavelengths much smaller than the cavity dimensions, many nearby modes exist and ray intuition becomes useful. Near the fundamental, full wave shapes and boundary conditions are essential.</p>",
+    "heading": "Extension 6 - Ray picture versus mode picture",
+    "major": true
+   },
+   {
+    "body": "<p>For initial displacement <i>x(0)=X</i>, <i>y(0)=0</i>, zero velocities,</p><span class=\"fl-display\">x(t)=\\frac X2[\\cos \\omega _1t+\\cos \\omega _2t]</span><span class=\"fl-display\">y(t)=\\frac X2[\\cos \\omega _1t-\\cos \\omega _2t]</span><p>Use sum-to-product identities:</p><span class=\"fl-display\">x=X\\cos \\left(\\frac{\\Delta\\omega  t}2\\right)\\cos (\\bar\\omega t)</span><span class=\"fl-display\">y=X\\sin \\left(\\frac{\\Delta\\omega  t}2\\right)\\sin (\\bar\\omega t)</span><p>up to an overall sign for <i>y</i>. The slow factors show amplitude exchange. The first transfer occurs when <i>|Δω|t/2=π/2</i>:</p><span class=\"fl-display\">t_{\\mathrm{transfer}}=\\frac\\pi{|\\Delta\\omega |}</span><p>The full excitation pattern returns after <i>2π/|Δω|</i>.</p>",
+    "heading": "Extension 7 - Coupled-pendulum beating in detail",
+    "major": true
+   },
+   {
+    "body": "<p><b>Problem.</b> Modal angular frequencies are <i>5.00</i> and <i>5.20 rad s<sup>−1</sup></i>. Find first-transfer and recurrence times.</p><p><b>Solution.</b></p><span class=\"fl-display\">t_{\\mathrm{transfer}}=\\frac\\pi{0.20}=15.7\\ \\mathrm s,\\quad  t_{\\mathrm{recur}}=\\frac{2\\pi}{0.20}=31.4\\ \\mathrm s</span><p>The rapid pendulum period is about <i>1.23 s</i>, much shorter than the exchange time.</p><p>If the pendulums have unequal lengths, symmetry no longer gives exactly <i>A=B</i> or <i>A=-B</i>. The eigenvectors lean toward one oscillator or the other. Weak coupling may then fail to transfer all energy, especially when the uncoupled frequencies are far detuned. This is the finite-system analogue of amplitude imbalance reducing complete beat cancellation.</p>",
+    "heading": "Worked Example 24 - Transfer and recurrence",
+    "kind": "example"
+   },
+   {
+    "body": "<p>Suppose two real modes satisfy</p><span class=\"fl-display\">\\mathbf K\\mathbf a_r=\\omega _r^2\\mathbf M\\mathbf a_r,\\quad \\mathbf K\\mathbf a_s=\\omega _s^2\\mathbf M\\mathbf a_s</span><p>Transpose the first relation against <b><i>a</i></b><i><sub>s</sub></i> and the second against <b><i>a</i></b><i><sub>r</sub></i>. If <b><i>K</i></b> and <b><i>M</i></b> are symmetric, the stiffness products are equal. Subtraction gives</p><span class=\"fl-display\">(\\omega _r^2-\\omega _s^2)\\mathbf a_s^{\\mathrm T}\\mathbf M\\mathbf a_r=0</span><p>For distinct frequencies,</p><span class=\"fl-display\">\\mathbf a_s^{\\mathrm T}\\mathbf M\\mathbf a_r=0</span><p>This mass orthogonality is not arbitrary geometry. It follows from symmetry of conservative inertia and stiffness. One may normalize modes so each has unit modal mass, simplifying kinetic energy and projection.</p>",
+    "heading": "Extension 8 - Proving mass orthogonality",
+    "major": true
+   },
+   {
+    "body": "<p><b>Problem.</b> Can two modes fail the ordinary dot-product test yet be orthogonal?</p><p><b>Solution.</b> Yes. In unequal-mass coordinates the relevant product is <b><i>a</i></b><i><sub>r</sub><sup>T</sup></i> <b><i>M</i></b> <b><i>a</i></b><i><sub>s</sub></i>, not necessarily <b><i>a</i></b><i><sub>r</sub>·</i> <b><i>a</i></b><i><sub>s</sub></i>. Scaling coordinates by square roots of masses converts mass orthogonality into ordinary Euclidean orthogonality.</p>",
+    "heading": "Worked Example 25 - Mass-weighted versus ordinary orthogonality",
+    "kind": "example"
+   },
+   {
+    "body": "<p>With light proportional damping, each mode approximately obeys</p><span class=\"fl-display\">\\ddot q_n+2\\gamma _n\\dot q_n+\\omega _n^2q_n=F_n(t)</span><p>where <i>F<sub>n</sub></i> is the projection of the physical forcing onto the mode shape. A drive excites a mode strongly only if it overlaps spatially and lies near its resonance frequency. A force applied at a node of a particular mode has little direct coupling to it.</p><p>Frequency-response measurements reveal peaks near natural frequencies. Their widths reflect damping, and their spatial response maps mode shapes. Closely spaced modes may overlap and require fitting more than one resonance. Strong driving can enter nonlinear behavior, shifting frequencies or generating harmonics; then a linear modal fit ceases to be exact.</p>",
+    "heading": "Extension 9 - Damping, forcing, and experimental spectra",
+    "major": true
+   },
+   {
+    "body": "<p>Why might a loudspeaker placed at a room-mode pressure node fail to excite or detect that mode efficiently?</p>",
+    "heading": "Concept Check 8",
+    "kind": "check",
+    "answer": "<p><b>Resolution.</b> The source or detector has little spatial overlap with the mode at that location. Frequency matching alone is not enough; coupling depends on mode shape.</p>"
+   },
+   {
+    "body": "<p>A time-independent quantum Hamiltonian has eigenstates satisfying</p><span class=\"fl-display\">\\hat H\\phi _n=E_n\\phi _n</span><p>The corresponding time dependence is</p><span class=\"fl-display\">\\psi_n(t)=\\phi _ne^{-iE_nt/\\hbar }</span><p>A general state is</p><span class=\"fl-display\">\\psi=\\sum_n c_n\\phi _ne^{-iE_nt/\\hbar }</span><p>This parallels</p><span class=\"fl-display\">y=\\sum_n A_n X_n(x)\\cos (\\omega _nt+\\phi _n)</span><p>for a classical vibrating system. Energy differences set relative-phase rates. A state containing one energy eigenmode has only an overall phase evolution and stationary probabilities for time-independent observables. Superpositions can produce time-dependent interference at difference frequencies.</p><p>The expansion coefficients are not ordinary mechanical displacements. Their absolute squares, under appropriate normalization, govern measurement probabilities. The analogy concerns linear eigenmodes and phase evolution, not classical waves hidden inside atoms.</p>",
+    "heading": "Extension 10 - Quantum mode language",
+    "major": true
+   },
+   {
+    "body": "<p>Explain why a fixed-end pulse inverts without losing energy. Derive the standing-wave sine factor and locate its nodes. Add a second clamp and show exactly where the integer enters. Given a mode sketch, count interior nodes, infer <i>n</i>, and calculate wavelength.</p><p>Next, derive rectangular membrane modes by separation. Explain why two index squares add and when index exchange creates degeneracy. Use a cavity example to distinguish source pitch from resonant filtering. Then write coupled-pendulum equations, find both mode shapes by symmetry, and confirm their frequencies algebraically.</p><p>Finally, state the matrix eigenproblem for a general linear system. Explain why nonzero solutions require a determinant condition, why distinct conservative modes are mass-orthogonal, and how initial conditions choose modal amplitudes. Name one nonlinear or dissipative effect that limits the ideal theorem. Complete the sequence by translating frequency modes into quantum energy modes through <i>E=</i>ℏ<i>ω</i>.</p><p>If any step depends only on memorization, return to one of three foundations: boundary conditions select shapes, symmetry identifies coordinate ratios, and linearity permits reconstruction by superposition.</p>",
+    "heading": "Extension 11 - An oral mastery sequence",
+    "major": true
+   },
+   {
+    "body": "<p>A string can be approximated by many masses connected by springs. For <i>N</i> moving masses, there are <i>N</i> normal modes. Neighboring masses satisfy coupled difference equations. A trial pattern <i>x<sub>j</sub>=Ae<sup>i(kja-ω t)</sup></i> produces a dispersion relation. As spacing <i>a</i> becomes small compared with wavelength, the difference equation approaches the continuous wave equation and the low-frequency spectrum approaches <i>ω=ck</i>.</p><p>At wavelengths comparable to the spacing, the discrete spectrum bends and group velocity depends on wave number. The ideal continuum string's exact harmonic frequencies rely on its linear dispersion. This explains why microscopic structure can spoil harmonic spacing at high mode number even if low modes follow the simple formula well.</p>",
+    "heading": "Extension 12 - Discrete chains and the continuum limit",
+    "major": true
+   },
+   {
+    "body": "<p><b>Problem.</b> Five masses move horizontally between fixed walls and are linked by springs. How many independent normal modes exist, and what extra information is needed to find their frequencies?</p><p><b>Solution.</b> There are five independent displacement coordinates and therefore five normal modes. Frequencies require the mass matrix, spring connections, and boundary constraints. \"Five modes\" does not imply integer-spaced frequencies.</p>",
+    "heading": "Worked Example 26 - Mode count in a chain",
+    "kind": "example"
+   },
+   {
+    "body": "<p>An ideal membrane has restoring force from in-plane tension and dispersion <i>ω=ck</i>. A thin plate also resists bending. In a simplified plate model, <i>ω</i> scales roughly as <i>k<sup>2</sup></i>, so high spatial-frequency modes rise faster than membrane predictions. A metal plate's nodal patterns can resemble membrane patterns while its frequency ratios differ substantially.</p><p>The distinction is a model audit. If an experiment uses a drumhead, tension-dominated formulas may work. If it uses a stiff sheet, plate theory is more appropriate. Boundary conditions also differ: \"clamped\" can constrain both displacement and slope for a plate, whereas an ideal membrane has only transverse displacement as its field variable.</p>",
+    "heading": "Extension 13 - Membranes versus plates",
+    "major": true
+   },
+   {
+    "body": "<p>If measured overtones are not integer multiples, must the experiment be wrong?</p>",
+    "heading": "Concept Check 9",
+    "kind": "check",
+    "answer": "<p><b>Resolution.</b> No. The object may be a membrane, plate, nonuniform string, or dispersive medium. Integer spacing is a prediction of a specific uniform nondispersive string model, not a definition of a valid resonance.</p>"
+   },
+   {
+    "body": "<p>An eigenvector can be multiplied by any nonzero constant and remain an eigenvector. Therefore a mode shape does not determine absolute amplitude. Common conventions set the largest component to one, set ordinary norm to one, or choose mass normalization:</p><span class=\"fl-display\">\\mathbf a_n^{\\mathrm T}\\mathbf M\\mathbf a_n=1</span><p>Mass normalization makes a modal coordinate's kinetic energy take the simple form <i>(d(q)/dt)<sub>n</sub><sup>2</sup>/2</i>. Other conventions are equally physical if coefficients are adjusted consistently. Comparing mode shapes from two sources requires checking normalization and arbitrary global sign. The vectors <i>(1,-1)</i> and <i>(-1,1)</i> describe the same antisymmetric pattern.</p>",
+    "heading": "Extension 14 - Mode-shape normalization",
+    "major": true
+   },
+   {
+    "body": "<p><b>Problem.</b> Two masses are <i>m</i> and <i>2m</i>, and a raw mode vector is <i>(1,1)</i>. Find the factor <i>C</i> for mass normalization.</p><p><b>Solution.</b> Require</p><span class=\"fl-display\">C^2(1,1)\\begin{pmatrix}m&amp;0\\\\0&amp;2m\\end{pmatrix}\\begin{pmatrix}1\\\\1\\end{pmatrix}=3mC^2=1</span><p>Thus <i>C=1/√(3m)</i>, with either overall sign acceptable.</p>",
+    "heading": "Worked Example 27 - Normalizing a mode",
+    "kind": "example"
+   },
+   {
+    "body": "<p>Suppose a string experiment reports resonances at <i>100</i>, <i>199</i>, <i>302</i>, <i>401</i>, and <i>507 Hz</i>. A first model predicts <i>100n Hz</i>. Residuals are <i>0,-1,+2,+1,+7 Hz</i>. The increasing high-mode residual may signal stiffness, frequency-dependent boundary behavior, or measurement bias. One should not declare agreement merely because the values are \"close.\"</p><p>A useful audit fits <i>f<sub>n</sub>/n</i> versus <i>n</i>. Constancy supports the ideal model. Systematic trend signals dispersion or changing effective length. Random scatter may reflect measurement uncertainty. Repeating at several tensions tests <i>f<sub>n</sub> ∝ √(T)</i>. Measuring mass and length tests <i>c=√(T/μ)</i> independently.</p>",
+    "heading": "Extension 15 - A measured-spectrum audit",
+    "major": true
+   },
+   {
+    "body": "<p><b>Problem.</b> String tension is increased from <i>40 N</i> to <i>90 N</i> with length and density fixed. Predict the fundamental-frequency ratio.</p><p><b>Solution.</b></p><span class=\"fl-display\">\\frac{f'_1}{f_1}=\\sqrt{\\frac{90}{40}}=1.50</span><p>Every ideal mode frequency scales by the same factor, while normalized mode shapes remain unchanged.</p>",
+    "heading": "Worked Example 28 - Tension scaling test",
+    "kind": "example"
+   },
+   {
+    "body": "<p>If the question gives a pulse and one boundary, use reflection and verify the boundary at every time. If it gives a finite string and asks for free oscillations, fit half-wavelengths or separate variables. If it gives a membrane, use one integer per confined direction and add squared wave-number components. If it gives a few coupled coordinates, write a matrix or exploit symmetry. If it gives arbitrary initial motion, project onto the mode basis.</p><p>Next ask whether the system is uniform, linear, time independent, and conservative. Uniformity determines simple analytic shapes. Linearity permits superposition. Time independence permits fixed exponential rates. Conservation usually makes frequencies real and modes orthogonal. When an assumption fails, keep the mode framework as an approximation but state what changes.</p><p>The final check is physical. More tension should raise string frequencies. More length should lower them. Extra restoring force should raise a coupled-mode frequency. A nodal line must truly give zero field in the proposed shape. Removing coupling must recover independent objects. A square limit should restore index-exchange degeneracy. These limits are often faster and more reliable than repeating long algebra.</p>",
+    "heading": "Extension 16 - Decision tree for mode problems",
+    "major": true
+   },
+   {
+    "body": "<p>Consider a string of length <i>L</i> fixed at both ends and coupled weakly at its midpoint to a second identical string. Begin by predicting the uncoupled spectrum <i>f<sub>n</sub>=nc/(2L)</i>. For any one string mode, coupling the pair creates two collective patterns: corresponding points move together or oppositely. The in-phase pattern strains the connector less and has the lower frequency; the out-of-phase pattern strains it more and has the higher frequency. Thus every uncoupled line can split into a pair, just as two coupled pendulums create two modes.</p><p>Now ask which string modes couple strongly through a midpoint connector. Even-<i>n</i> fixed-string modes have a node at <i>x=L/2</i>, so their midpoint displacement vanishes. An ideal displacement coupling there has little effect on them. Odd modes have an antinode at the midpoint and split more strongly. This one example combines boundary conditions, nodal geometry, spatial overlap, symmetry, and eigenfrequency splitting.</p><p>If only one string is plucked, each split pair is excited as a superposition. Energy can then move between strings at a slow rate determined by the pair's frequency difference. The exchange is the same modal beating seen in coupled pendulums, now repeated across an infinite spectrum. Damping makes each pair decay; nonuniformity detunes corresponding modes; strong coupling invalidates a simple small-splitting approximation.</p><p>To analyze data, record spectra with the connector removed and attached. Match each measured peak to a mode using nodal patterns, not frequency alone. Check whether midpoint-node modes shift less. Estimate coupling from squared-frequency splittings. Then pluck one string and compare the observed exchange time with half the inverse splitting in hertz. Agreement across both frequency- and time-domain measurements is a powerful model test.</p><p>This cumulative exercise illustrates why normal modes are far-reaching. A complicated motion is not solved by tracking every local pull separately. One finds the special patterns that respect equations and boundaries, lets each accumulate its own phase, and reconstructs what the physical coordinates do.</p><p>For a final written self-test, derive one result from each official section without consulting the formula sheet. Construct the inverted reflected pulse at a fixed boundary. Derive <i>k<sub>n</sub>=nπ/L</i> from two clamps. Substitute a rectangular sine-product into the two-dimensional wave equation. Diagonalize the equal coupled-pendulum equations using sums and differences. State the generalized matrix eigenproblem and explain how modal coefficients reconstruct arbitrary motion.</p><p>Then audit the assumptions behind each derivation. The reflected-pulse result assumes an ideal immovable boundary. The string ladder assumes uniform wave speed and linear dispersion. The membrane formula assumes tension-dominated dynamics and a rectangle. The pendulum result assumes identical small-angle oscillators and linear coupling. The general theorem assumes linear equations with time-independent coefficients. Changing any assumption does not make modes useless; it changes their shapes, frequencies, orthogonality, or degree of approximation.</p><p>Finally, explain every result in physical language. Boundary conditions select which wavelengths fit. Symmetry identifies which coordinates move together. Restoring force relative to inertia sets frequency. Orthogonality separates independent contributions. Relative phase between modes creates complex observable motion. If these five sentences feel connected rather than memorized, the chapter's main knowledge has become a reusable method.</p><p>As a numerical check, recompute one string frequency from wavelength and from <i>c/λ</i>, one membrane frequency from both component wave numbers, and one pendulum splitting from both the determinant and symmetry arguments. Agreement among independent routes is the strongest routine defense against index swaps, missing factors of two, and sign errors.</p>",
+    "heading": "Extension 17 - Cumulative mastery exercise",
+    "major": true
+   }
+  ]
+ },
+ {
+  "id": "review",
+  "title": "Review and reference",
+  "page": 35,
+  "groups": [
+   {
+    "body": "<p><b>Misconception 1: Reflection at a fixed end destroys the pulse.</b> It reverses displacement and propagation direction while conserving energy in the ideal support.</p><p><b>Misconception 2: A node is a point where waves stop existing.</b> Incident and reflected waves remain present; their displacements cancel there at every time.</p><p><b>Misconception 3: Any frequency fits a confined string if amplitude is small.</b> Small amplitude justifies linearity; boundary conditions still select discrete wave numbers.</p><p><b>Misconception 4: Mode number equals the number of interior nodes.</b> For a fixed string, mode <i>n</i> has <i>n-1</i> interior nodes and <i>n</i> loops.</p><p><b>Misconception 5: A complicated shape cannot solve a linear wave equation.</b> It can be a sum of many simple mode shapes.</p><p><b>Misconception 6: All resonator frequencies are harmonics.</b> The uniform fixed string is special. Membranes, chains, plates, and cavities generally have noninteger ratios.</p><p><b>Misconception 7: Swapping two membrane indices always gives the same frequency.</b> That is true for a square, not for a general rectangle.</p><p><b>Misconception 8: Degenerate modes are physically identical.</b> They have equal frequency but distinct shapes; combinations within the degenerate subspace are possible.</p><p><b>Misconception 9: Coupling always raises every natural frequency.</b> The symmetric pendulum mode does not stretch the coupling spring and retains the uncoupled frequency.</p><p><b>Misconception 10: A normal mode fixes the absolute amplitude.</b> It fixes relative amplitudes and phase pattern. Initial conditions set overall scale.</p><p><b>Misconception 11: Apparent energy transfer means the modes interact with time.</b> Ideal normal modes evolve independently; transfer appears when physical coordinates combine them.</p><p><b>Misconception 12: Two degrees of freedom can have infinitely many independent modes.</b> Under ordinary second-order linear mechanics, two independent coordinates give two modes.</p><p><b>Misconception 13: Linearity means every motion is one sinusoid.</b> It means sums of solutions are solutions; general motion can contain many frequencies.</p><p><b>Misconception 14: Quantum energy states are an unrelated trick.</b> They are the mode decomposition of a linear quantum evolution equation, with energy replacing ℏ times frequency.</p>",
+    "heading": "Misconceptions and repairs"
+   },
+   {
+    "body": "<ul><li>A fixed boundary forces an incident string wave to reflect with inverted displacement.</li><li>Incident and reflected sinusoids form a standing wave with fixed nodes.</li><li>Two fixed ends require <i>k<sub>n</sub>L=nπ</i>.</li><li>A uniform nondispersive string has <i>f<sub>n</sub>=nc/(2L)</i>.</li><li>Mode <i>n</i> has <i>n-1</i> interior nodes and <i>n</i> loops.</li><li>Arbitrary ideal string motion is a superposition of natural modes.</li><li>A rectangular membrane mode has a product of sine factors in <i>x</i> and <i>y</i>.</li><li>Membrane frequency depends on the square root of two squared index contributions.</li><li>Two-dimensional spectra are generally not harmonic.</li><li>Symmetry can produce degenerate modes, particularly in square domains.</li><li>Cavity modes filter source harmonics and shape vocal quality.</li><li>Two identical coupled pendulums have symmetric and antisymmetric modes.</li><li>The symmetric mode leaves the spring unstretched; the antisymmetric mode has higher frequency.</li><li>Normal coordinates decouple the coupled equations.</li><li>A general linear time-independent system reduces to independent modal exponentials or oscillators.</li><li>Mode number usually matches degrees of freedom for finite conservative systems.</li><li>Orthogonality supports projection of initial conditions and additive modal energy.</li><li>Nonlinearity, time dependence, and complicated damping limit simple superposition.</li><li>Quantum states of definite energy are normal modes of linear quantum evolution.</li></ul>",
+    "heading": "Chapter summary"
+   },
+   {
+    "body": "<p>String wave speed:</p><span class=\"fl-display\">c=\\sqrt{\\frac T{\\mu }}</span><p>General one-dimensional solution:</p><span class=\"fl-display\">y=F(x-ct)+G(x+ct)</span><p>Fixed-string modes:</p><span class=\"fl-display\">k_n=\\frac{n\\pi}L,\\quad \\lambda _n=\\frac{2L}n</span><span class=\"fl-display\">\\omega _n=\\frac{n\\pi c}L,\\quad  f_n=\\frac{nc}{2L}</span><p>Rectangular membrane:</p><span class=\"fl-display\">\\Phi_{nm}=\\sin \\left(\\frac{n\\pi x}a\\right)\\sin \\left(\\frac{m\\pi y}b\\right)</span><span class=\"fl-display\">\\omega _{nm}=\\pi c\\sqrt{\\left(\\frac na\\right)^2+\\left(\\frac mb\\right)^2}</span><p>Coupled equal pendulums:</p><span class=\"fl-display\">\\omega _s^2=\\omega_0 ^2,\\quad \\omega _a^2=\\omega_0 ^2+\\frac{2k}m</span><p>Normal coordinates:</p><span class=\"fl-display\">q_s=\\frac{x+y}{\\sqrt2},\\quad  q_a=\\frac{x-y}{\\sqrt2}</span><p>General matrix eigenproblem:</p><span class=\"fl-display\">(\\mathbf K-\\omega ^2\\mathbf M)\\mathbf a=0,\\quad \\det(\\mathbf K-\\omega ^2\\mathbf M)=0</span><p>Quantum phase-energy connection:</p><span class=\"fl-display\">E=\\hbar \\omega</span>",
+    "heading": "Formula sheet"
+   },
+   {
+    "body": "<p><b>Antinode:</b> Location of maximum amplitude in a standing-wave mode.</p><p><b>Boundary condition:</b> Constraint imposed on a field at the edge of its domain.</p><p><b>Degeneracy:</b> Occurrence of distinct independent mode shapes with the same natural frequency.</p><p><b>Degrees of freedom:</b> Minimum number of independent coordinates needed to specify a system's configuration.</p><p><b>Eigenvalue:</b> Special scalar, here commonly <i>ω<sup>2</sup></i>, for which a nonzero mode shape solves a homogeneous linear equation.</p><p><b>Eigenvector:</b> Fixed coordinate-amplitude ratio defining a finite-dimensional mode shape.</p><p><b>Fixed boundary:</b> Ideal boundary with zero displacement.</p><p><b>Free boundary:</b> Ideal boundary with zero transverse force or slope for a string.</p><p><b>Fundamental:</b> Lowest nonzero natural frequency.</p><p><b>Harmonic:</b> Frequency that is an integer multiple of a fundamental.</p><p><b>Linear system:</b> System whose equations respect addition and scalar multiplication of solutions.</p><p><b>Mode:</b> Pattern whose entire time dependence has one exponential or sinusoidal frequency.</p><p><b>Natural frequency:</b> Frequency of a free mode determined by system properties and boundaries.</p><p><b>Nodal line:</b> Curve on a two-dimensional mode that remains at zero displacement.</p><p><b>Node:</b> Location that remains at zero displacement in a standing mode.</p><p><b>Normal coordinate:</b> Combination of physical coordinates that evolves independently as one mode.</p><p><b>Orthogonality:</b> Vanishing inner product between distinct mode shapes under the appropriate weighting.</p><p><b>Reflection:</b> Return of a wave from a boundary, with phase behavior determined by the boundary condition.</p><p><b>Standing wave:</b> Superposition with a fixed spatial amplitude pattern and common sinusoidal time dependence.</p><p><b>Superposition:</b> Linear principle that sums of solutions are solutions.</p>",
+    "heading": "Glossary"
+   }
+  ]
+ }
+]);

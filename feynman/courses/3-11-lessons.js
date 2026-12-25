@@ -1,0 +1,402 @@
+Feynman.add('3-11', 'lessons', [
+ {
+  "id": "1",
+  "title": "The Pauli spin matrices",
+  "page": 4,
+  "groups": [
+   {
+    "body": "<p>How do four simple matrices encode every linear rule for a two-state system and the magnetic Hamiltonian of spin one half?</p>"
+   },
+   {
+    "body": "<p>Use the fixed basis <i>|+z</i>⟩<i>,|-z</i>⟩. The identity and three Hermitian Pauli matrices span all two-by-two matrices; real coefficients give a Hermitian observable. For a magnetic-moment projection magnitude <i>μ&gt;0</i>, the field coupling is represented by a matrix, not by a literal classical rotating vector.</p><span class=\"fl-display\">\\sigma _x=\\begin{pmatrix}0&amp;1\\\\1&amp;0\\end{pmatrix},\\quad\\sigma _y=\\begin{pmatrix}0&amp;-i\\\\i&amp;0\\end{pmatrix},\\quad\\sigma _z=\\begin{pmatrix}1&amp;0\\\\0&amp;-1\\end{pmatrix},\\quad H=E_0I-\\mu \\boldsymbol\\sigma \\cdot \\mathbf B</span>",
+    "heading": "Building the model"
+   },
+   {
+    "body": "<p>Expanding the dot product gives <i>H<sub>11</sub>=E<sub>0</sub>-μ B<sub>z</sub></i>, <i>H<sub>22</sub>=E<sub>0</sub>+μ B<sub>z</sub></i>, <i>H<sub>12</sub>=-μ(B<sub>x</sub>-iB<sub>y</sub>)</i>, and <i>H<sub>21</sub>=H<sub>12</sub><sup>*</sup></i>. Direct multiplication yields <i>σ<sub>i</sub><sup>2</sup>=I</i> and <i>σ<sub>i</sub>σ<sub>j</sub>=iε<sub>ijk</sub>σ<sub>k</sub></i> for different cyclic indices. Thus <i>σ<sub>i</sub>σ<sub>j</sub>=δ<sub>ij</sub>I+iε<sub>ijk</sub>σ<sub>k</sub></i>. For <i>M=(a,b;c,d)</i>, the Pauli coefficients are <i>(a+d)/2</i>, <i>(b+c)/2</i>, <i>(c-b)/(2i)</i>, and <i>(a-d)/2</i>. Hermiticity makes the four coefficients real. The vector notation records how the three operator components transform; it does not turn an operator into an ordinary arrow. A useful reconstruction begins with <i>M=((a,b),(c,d))</i>. Matching entries to <i>m<sub>0</sub>I+m<sub>x</sub>σ<sub>x</sub>+m<sub>y</sub>σ<sub>y</sub>+m<sub>z</sub>σ<sub>z</sub></i> gives <i>m<sub>0</sub>=(a+d)/2</i>, <i>m<sub>x</sub>=(b+c)/2</i>, <i>m<sub>y</sub>=(c-b)/(2i)</i>, and <i>m<sub>z</sub>=(a-d)/2</i>. These formulas do more than shorten notation: they separate the part that shifts both energies from the vector part that determines eigenstates and splitting. For <i>M=m<sub>0</sub>I+</i> <b><i>m</i></b> <i>·</i> <b><i>σ</i></b>, the Pauli product rule gives <i>(</i> <b><i>m</i></b> <i>·</i> <b><i>σ</i></b> <i>)<sup>2</sup>=(</i> <b><i>m</i></b> <i>·</i> <b><i>m</i></b> <i>)I</i> when the coefficients commute. If M is Hermitian, the coefficients are real, so the eigenvalues are <i>m<sub>0</sub>±|</i> <b><i>m</i></b> <i>|</i>. The associated projectors are <i>P<sub>±</sub>=[I±</i> <b><i>m</i></b> <i>-hat·</i> <b><i>σ</i></b> <i>]/2</i>; direct multiplication verifies <i>P<sub>±</sub><sup>2</sup>=P<sub>±</sub></i>, <i>P<sub>+</sub>P<sub>-</sub>=0</i>, and <i>P<sub>+</sub>+P<sub>-</sub>=I</i>. This same decomposition clarifies state geometry. A two-state density matrix has <i>ρ=[I+</i> <b><i>r</i></b> <i>·</i> <b><i>σ</i></b> <i>]/2</i>, where <i>r<sub>i</sub>=Tr(ρσ<sub>i</sub>)</i>. Positivity requires <i>|</i> <b><i>r</i></b> <i>|≤1</i>; equality describes a pure state and a shorter vector describes a mixture. For a projective measurement along unit vector n, the positive-outcome probability is <i>[1+</i> <b><i>r</i></b> <i>·</i> <b><i>n</i></b> <i>]/2</i>. Thus the Pauli coefficients of a Hamiltonian specify a rotation axis, while those of a density matrix specify preparation statistics. Confusing these two vectors can produce a geometrically attractive but physically meaningless picture. Experimentally, the three components of r can be reconstructed by repeating the same preparation and measuring the positive-minus-negative count imbalance along x, y, and z. This state-tomography procedure never assigns three simultaneous classical spin components to one trial; each component comes from a separate ensemble with its own analyzer setting. Statistical uncertainty shrinks with repeated counts, while systematic analyzer misalignment rotates or shortens the inferred vector. An inferred length slightly above one is therefore evidence of estimation error, not a physical state outside the Bloch ball. Conversely, uncontrolled preparation variation shortens the vector even when every individual member was prepared in a pure state. The operator algebra, Born probabilities, and laboratory calibration thus meet in one concrete consistency test.</p>",
+    "heading": "Derivation"
+   },
+   {
+    "body": "<p>Pauli algebra turns a coupled pair of differential equations into geometry plus matrix arithmetic. The identity controls only a common energy, while the three-component coefficient controls splitting and mixing. The classical magnetic-energy formula is a mnemonic correspondence whose quantum Hamiltonian must still be established experimentally.</p>",
+    "heading": "What we can measure"
+   },
+   {
+    "body": "<p>Verify Hermiticity, <i>σ<sub>i</sub><sup>2</sup>=I</i>, <i>σ<sub>x</sub>σ<sub>y</sub>=-σ<sub>y</sub>σ<sub>x</sub>=iσ<sub>z</sub></i>, and <i>(</i> <b><i>n</i></b> <i>·</i> <b><i>σ</i></b> <i>)<sup>2</sup>=I</i> for a unit vector. A field along <i>z</i> must make the matrix diagonal, and setting <b><i>B</i></b> <i>=0</i> must leave only a common phase from <i>E<sub>0</sub>I</i>.</p>",
+    "heading": "Independent checks"
+   },
+   {
+    "body": "<p>The two-state truncation must be justified for the physical system. Pauli matrices describe the retained subspace; they do not include orbital levels, decay channels, or environmental degrees of freedom that have been omitted.</p>",
+    "heading": "Domain of validity"
+   },
+   {
+    "body": "<p>The matrices are not three numerical components of a tiny classical spin. They are noncommuting operators whose matrix entries depend on the chosen basis.</p>",
+    "heading": "Common mistake",
+    "kind": "alert"
+   },
+   {
+    "body": "<p>Magnetic resonance, qubit Hamiltonians, polarization calculus, coupled molecular levels, and any Hermitian two-state model use the Pauli basis.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/3-11T-05-21.webp\" alt=\"Pauli Bloch Axes · x · y · z · state · the three Pauli operators read the three components of one two-state geometry\"></button><figcaption>Pauli matrices provide three noncommuting operator axes plus the identity component.</figcaption></figure>",
+    "heading": "Applications"
+   }
+  ]
+ },
+ {
+  "id": "2",
+  "title": "The spin matrices as operators",
+  "page": 5,
+  "groups": [
+   {
+    "body": "<p>How does the component equation become a basis-independent operator law, and how are operator actions recovered from matrix elements?</p>"
+   },
+   {
+    "body": "<p>For fixed base kets <i>|i</i>⟩, write <i>C<sub>i</sub>(t)=</i>⟨ <i>i|ψ(t)</i>⟩, <i>H<sub>ij</sub>=</i>⟨ <i>i|Ĥ|j</i>⟩, and use completeness <i>Σ<sub>i</sub>|i</i>⟩⟨ <i>i|=I</i>. The short-time propagator is <i>U=I-iĤΔ t/</i>ℏ to first order.</p><span class=\"fl-display\">i\\hbar \\frac{dC_i}{dt}=\\sum_jH_{ij}C_j\\iff i\\hbar \\frac d{dt}|\\psi \\rangle =\\hat H|\\psi \\rangle</span>",
+    "heading": "Building the model"
+   },
+   {
+    "body": "<p>Insert <i>|ψ</i>⟩<i>=Σ<sub>j</sub>|j</i>⟩ <i>C<sub>j</sub></i> and differentiate while the selected basis is fixed. Multiplying the component equation by <i>|i</i>⟩, summing, and inserting completeness gives the ket equation. Conversely, projecting the ket equation with ⟨ <i>i|</i> recovers every component equation. Matrix columns are operator images of basis kets: <i>σ<sub>z</sub>|+</i>⟩<i>=|+</i>⟩, <i>σ<sub>z</sub>|-</i>⟩<i>=-|-</i>⟩, <i>σ<sub>x</sub>|+</i>⟩<i>=|-</i>⟩, and <i>σ<sub>y</sub>|+</i>⟩<i>=i|-</i>⟩. In a product, the rightmost operator acts first; scalars commute through linear operators. The matrix of an operator changes under a basis transformation even though the operator does not. If the new basis columns form a unitary matrix V relative to the old basis, then state components obey <i>C'=V</i><sup>†</sup> <i>C</i> and the operator matrix obeys <i>H'=V</i><sup>†</sup> <i>HV</i>. Substitution shows that <i>H'C'=V</i><sup>†</sup> <i>HC</i>, so predictions are unchanged. This is why a single Pauli matrix can become diagonal in one basis and off diagonal in another without representing a different physical transformation. Operator columns also provide a reliable action table: the jth column is the component vector of <i>H|j</i>⟩. For time evolution, the infinitesimal relation <i>|ψ(t+δ t)</i>⟩<i>=[I-iHδ t/</i>ℏ<i>]|ψ(t)</i>⟩ says that an off-diagonal element <i>H<sub>ij</sub></i> creates transition amplitude <i>-iH<sub>ij</sub>δ t/</i>ℏ. The associated probability begins at order <i>δ t<sup>2</sup></i>, a distinction that is lost if amplitude and probability are spoken of interchangeably. Hermiticity makes the first-order change in total norm cancel: one contribution comes from the ket and its conjugate from the bra. Exact constant-H evolution is <i>e<sup>−iHt/</sup></i><sup>ℏ</sup>, which is unitary because its adjoint is the inverse. For a time-dependent basis, however, differentiating only the scalar components misses the connection <i>-i</i>ℏ <i>V</i><sup>†</sup><i>(d(V)/dt)</i>. That term explains apparent dynamics in rotating coordinates and must be separated from energy supplied by the physical Hamiltonian.</p>",
+    "heading": "Derivation"
+   },
+   {
+    "body": "<p>An abstract operator is one physical transformation; different matrices are its representations in different bases. Operator notation exposes basis independence, while component notation remains essential when numbers must be calculated.</p>",
+    "heading": "What we can measure"
+   },
+   {
+    "body": "<p>Project the ket equation back onto both basis bras. Apply <i>σ<sub>x</sub>σ<sub>y</sub></i> to <i>|+</i>⟩ in right-to-left order and recover <i>i|+</i>⟩. Confirm that the first-order propagator preserves norm through order <i>Δ t</i> when <i>H=H</i><sup>†</sup>.</p>",
+    "heading": "Independent checks"
+   },
+   {
+    "body": "<p>If the basis itself varies with time, differentiating its kets contributes additional connection terms. The chapter's direct derivation assumes a fixed base set.</p>",
+    "heading": "Domain of validity"
+   },
+   {
+    "body": "<p>The shorthand <i>i</i>ℏ <i>d/dt=Ĥ</i> is a dynamical statement about how both sides act on allowed states, not a context-free identification of two unrelated operations.</p>",
+    "heading": "Common mistake",
+    "kind": "alert"
+   },
+   {
+    "body": "<p>Operator methods support basis transformations, spectral decomposition, time evolution, expectation values, and later position-space quantum mechanics.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/3-11T-07-16.webp\" alt=\"Operator Evolution · input state · two amplitudes · operator U · matrix action · output state · new amplitudes · basis changes the entries, not the physical operation · matrix multiplication makes a linear physical operation computationally explicit\"></button><figcaption>Completeness connects component evolution, matrix elements, and the abstract Hamiltonian operator.</figcaption></figure>",
+    "heading": "Applications"
+   }
+  ]
+ },
+ {
+  "id": "3",
+  "title": "The solution of the two-state equations",
+  "page": 7,
+  "groups": [
+   {
+    "body": "<p>How can the spin-precession picture solve general two-state motion, including systems whose two axes are only representative coordinates?</p>"
+   },
+   {
+    "body": "<p>Write the most general time-independent Hermitian generator as <i>H=h<sub>0</sub>I+</i> <b><i>h</i></b> <i>·</i> <b><i>σ</i></b>, where <i>h<sub>0</sub></i> and the three components of <b><i>h</i></b> have energy units. Piecewise constant generators give successive rotations of the Bloch vector. A state pointing along polar angles <i>(θ,φ)</i> is resolved in the fixed <i>z</i> basis; the same construction applies to any physical two-level system once its basis meanings are declared.</p><span class=\"fl-display\">U(t)=e^{-ih_0t/\\hbar }\\Biggl[\\cos \\left(\\frac{|\\mathbf h|t}\\hbar \\right)I-i\\sin \\left(\\frac{|\\mathbf h|t}\\hbar \\right)\\hat{\\mathbf h}\\cdot \\boldsymbol\\sigma \\Biggr],\\quad|\\psi (\\theta ,\\phi )\\rangle =\\cos \\frac\\theta 2e^{-i\\phi /2}|+\\rangle +\\sin \\frac\\theta 2e^{i\\phi /2}|-\\rangle</span>",
+    "heading": "Building the model"
+   },
+   {
+    "body": "<p>Because <i>(</i> <b><i>h</i></b> <i>-hat·</i> <b><i>σ</i></b> <i>)<sup>2</sup>=I</i>, even powers in the exponential sum to the cosine and odd powers sum to minus <i>i</i> times the sine, giving the displayed propagator. Its eigenvalues are <i>e<sup>−i(h</sup><sub>0</sub><sup>±|</sup></i> <b><i><sup>h</sup></i></b> <i><sup>|)t/</sup></i><sup>ℏ</sup>; their phase difference is <i>2|</i> <b><i>h</i></b> <i>|t/</i>ℏ, so the Bloch vector rotates through that angle about <b><i>h</i></b> <i>-hat</i>. For several constant intervals, chronological order gives <i>U<sub>n</sub>.. U<sub>2</sub>U<sub>1</sub></i>, and nonparallel factors generally do not commute. The scalar factor from <i>h<sub>0</sub>I</i> is global. For ammonia, <i>H<sub>NH</sub><sub>3</sub></i></p><p><i>=Aσ<sub>z</sub>+μEσ<sub>x</sub></i>: the inversion doublet defines a representative <i>z</i> axis and electric mixing defines a representative <i>x</i> axis. The algebra is exact within the chosen doublet, but those axes are not literal molecular directions. The propagator also gives transition probabilities without solving coupled differential equations component by component. Let <i>H=h<sub>0</sub>I+</i> <b><i>h</i></b> <i>·</i> <b><i>σ</i></b> and prepare a pure state with Bloch vector r. Evolution rotates r about <b><i>h</i></b> <i>-hat</i> by angle <i>2|</i> <b><i>h</i></b> <i>|t/</i>ℏ. The factor of two appears because the two energy eigenphases differ by <i>2|</i> <b><i>h</i></b> <i>|t/</i>ℏ, even though each spinor exponential contains the half-angle <i>|</i> <b><i>h</i></b> <i>|t/</i>ℏ. For example, if <i>H=hσ<sub>x</sub></i> and the system starts at the positive z pole, the amplitude for the negative z state is <i>-isin(ht/</i>ℏ<i>)</i>, so its probability is <i>sin<sup>2</sup>(ht/</i>ℏ<i>)</i>. It reaches unity when the Bloch rotation is pi. If a detuning term <i>Δσ<sub>z</sub></i> is added, the effective axis tilts and the maximum transfer becomes <i>h<sup>2</sup>/(h<sup>2</sup>+Δ<sup>2</sup>)</i>; detuning prevents the rotation circle from reaching the opposite pole. Piecewise control follows by multiplying exact interval propagators, with the earliest interval at the right. A pulse about z before a pulse about y is generally distinguishable from the reverse order because their axes do not commute. In ammonia the same calculation is performed in representative coordinates: the inversion doublet supplies the basis, while electric coupling supplies an off-diagonal term. The predicted population transfer is real and observable, but the Bloch trajectory is not a literal tumbling path of the molecule.</p>",
+    "heading": "Derivation"
+   },
+   {
+    "body": "<p>The Bloch sphere is a universal map of normalized pure two-state rays. It predicts population transfer and phase evolution across physically different systems while leaving the meanings of preparation and measurement system specific.</p>",
+    "heading": "What we can measure"
+   },
+   {
+    "body": "<p>At the north and south poles recover the base rays. A field parallel to the prepared Bloch vector must leave populations fixed. Consecutive rotations about different axes generally fail to commute. Removing a common energy must not alter any analyzer probability.</p>",
+    "heading": "Independent checks"
+   },
+   {
+    "body": "<p>Rapid driving, leakage to additional levels, decay, and decoherence require an enlarged or open-system model. A Bloch direction alone cannot describe a general mixed state without also specifying its length.</p>",
+    "heading": "Domain of validity"
+   },
+   {
+    "body": "<p>Mathematical precession in representative space does not imply spatial rotation of ammonia or any other generic two-state object.</p>",
+    "heading": "Common mistake",
+    "kind": "alert"
+   },
+   {
+    "body": "<p>Pulse sequences, coherent control, avoided crossings, molecular spectroscopy, and qubit gates are organized by successive two-state rotations.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/3-11T-09-10.webp\" alt=\"Two State Precession · effective field · two energy eigenphases turn a state vector around the Hamiltonian axis\"></button><figcaption>Successive effective-field axes generate ordered rotations in representative two-state space.</figcaption></figure>",
+    "heading": "Applications"
+   }
+  ]
+ },
+ {
+  "id": "4",
+  "title": "The polarization states of the photon",
+  "page": 9,
+  "groups": [
+   {
+    "body": "<p>How do linear and circular photon bases reproduce polarization filtering while preserving the indivisibility of a single photon?</p>"
+   },
+   {
+    "body": "<p>Fix a photon momentum and use orthogonal transverse states <i>|x</i>⟩<i>,|y</i>⟩. A polarizer prepares a linear superposition; a calcite analyzer resolves an orthogonal basis. Circular polarization is another orthonormal basis distinguished by relative phase.</p><span class=\"fl-display\">|x'\\rangle =\\cos \\theta  |x\\rangle +\\sin \\theta  |y\\rangle ,\\quad|R\\rangle =\\frac{|x\\rangle +i|y\\rangle }{\\sqrt2},\\quad|L\\rangle =\\frac{|x\\rangle -i|y\\rangle }{\\sqrt2}</span>",
+    "heading": "Building the model"
+   },
+   {
+    "body": "<p>Projecting <i>|x'</i>⟩ onto <i>|x</i>⟩ gives amplitude <i>cosθ</i> and transmission probability <i>cos<sup>2</sup>θ</i>. Classical intensity follows the same factor for a large ensemble, whereas one photon is wholly transmitted or absorbed. Adding and subtracting the circular definitions gives <i>|x</i>⟩<i>=(|R</i>⟩<i>+|L</i>⟩<i>)/√(2)</i> and <i>|y</i>⟩<i>=-i(|R</i>⟩<i>-|L</i>⟩<i>)/√(2)</i>. Rotating the transverse axes by <i>θ</i> gives <i>|R'</i>⟩<i>=e<sup>−iθ</sup>|R</i>⟩ and <i>|L'</i>⟩<i>=e<sup>iθ</sup>|L</i>⟩. Each factor alone is global, but their opposite phases change a coherent linear combination. Linear-polarization filtering is a sequence of state preparations as well as a sequence of losses. If a photon in <i>|θ<sub>0</sub></i>⟩ successfully passes sheets at <i>θ<sub>1</sub>,...,θ<sub>N</sub></i>, the surviving-branch amplitude is found by multiplying <i>cos(θ<sub>1</sub>-θ<sub>0</sub>)</i>, <i>cos(θ<sub>2</sub>-θ<sub>1</sub>)</i>, and the analogous cosine factor for every later consecutive pair; the total transmission probability is the squared magnitude of that product. It is incorrect to project the last analyzer directly onto the original state after intermediate sheets, because every successful intermediate measurement prepares a new ray. Circular polarization reveals the complementary role of phase. In the stated convention, x linear polarization is an equal in-phase helicity sum, while y linear polarization is an equal sum with a relative minus sign after the required factor of i is included. A relative helicity phase rotates the linear axis; a common phase does nothing to isolated projective probabilities. Under a passive rotation of transverse coordinates, R and L acquire opposite phases. A pure helicity ket therefore represents the same ray to both observers, but a coherent R-L superposition changes its coordinate components so that both observers still agree on the same physical analyzer direction. The two-dimensional polarization space does not make the photon a spin-one-half particle. The full-angle Malus amplitude, two physical transverse helicities, and absence of a longitudinal fixed-momentum mode reflect the massless spin-one field. A spinor instead uses half angles and changes sign under a two-pi rotation, a distinction that can be exposed by a coherent reference arm.</p>",
+    "heading": "Derivation"
+   },
+   {
+    "body": "<p>Polarization shows how the same two-state formalism describes a spin-one massless particle with two physical helicities. Quantum probabilities explain individual events, while their averages recover classical optical intensity.</p>",
+    "heading": "What we can measure"
+   },
+   {
+    "body": "<p>Confirm ⟨ <i>R|L</i>⟩<i>=0</i>, normalize every basis state, and recover Malus's law at <i>0</i>, <i>45</i>, and <i>90</i> degrees. Rotate both preparation and analyzer together and verify that observable probabilities remain unchanged.</p>",
+    "heading": "Independent checks"
+   },
+   {
+    "body": "<p>The two-dimensional description assumes fixed momentum and neglects frequency, spatial mode, and multiphoton structure. A photon is spin one, not spin one half, and lacks a physical longitudinal polarization state.</p>",
+    "heading": "Domain of validity"
+   },
+   {
+    "body": "<p>A probability of three quarters does not mean three quarters of one photon passes. It predicts the fraction of whole-photon transmission events over repetitions.</p>",
+    "heading": "Common mistake",
+    "kind": "alert"
+   },
+   {
+    "body": "<p>Polarimetry, wave plates, quantum communication, helicity measurements, and single-photon interference use changes between polarization bases.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/3-11T-11-11.webp\" alt=\"Photon Polarization · filter · linear basis · linear and circular polarizations are coherent bases of the same two-state photon\"></button><figcaption>Linear and circular photon bases are linked by amplitudes and relative phases.</figcaption></figure>",
+    "heading": "Applications"
+   }
+  ]
+ },
+ {
+  "id": "5",
+  "title": "The neutral K-meson",
+  "page": 11,
+  "groups": [
+   {
+    "body": "<p>How can weak decay couple particle and antiparticle states, producing oscillation and unequal lifetimes in a reduced two-state description?</p>"
+   },
+   {
+    "body": "<p>Strong production conserves strangeness and distinguishes <i>|K<sup>0</sup></i>⟩ with <i>S=+1</i> from <i>|K̄<sup>0</sup></i>⟩ with <i>S=-1</i>. Weak processes connect both to common pion channels. The chapter uses a simplified two-state effective Hamiltonian in which omitted decay products make a coefficient complex.</p><span class=\"fl-display\">|K_1\\rangle =\\frac{|K^0\\rangle +|\\overline K^0\\rangle }{\\sqrt2},\\quad |K_2\\rangle =\\frac{|K^0\\rangle -|\\overline K^0\\rangle }{\\sqrt2},\\quad 2A=\\hbar (\\alpha -i\\beta ),\\quad P_{\\overline K^0}(t)=\\frac{1+e^{-2\\beta  t}-2e^{-\\beta  t}\\cos \\alpha  t}4</span>",
+    "heading": "Building the model"
+   },
+   {
+    "body": "<p>After a common energy is removed, take the symmetric effective matrix to be <i>H<sub>eff</sub>=A((1,1),(1,1))</i>. Its sum state has energy <i>2A=</i>ℏ<i>(α-iβ)</i>, while its difference state has energy zero; therefore <i>α</i> and <i>β</i> are rates with inverse-time units. The components evolve as <i>C<sub>1</sub>(t)=C<sub>1</sub>(0)e<sup>−iα t</sup>e<sup>−β t</sup></i> and <i>C<sub>2</sub>(t)=C<sub>2</sub>(0)</i>. An initial <i>K<sup>0</sup></i> is the equal coherent sum of <i>K<sub>1</sub></i> and <i>K<sub>2</sub></i>. Transforming back gives <i>C<sub>K̄</sub><sub>0</sub>=(e<sup>−β t</sup>e<sup>−iα t</sup>-1)/2</i>; its absolute square yields the displayed probability. The decaying eigencomponent has survival probability <i>e<sup>−2β t</sup></i> and mean lifetime <i>1/(2β)</i>. Smaller omitted decay and symmetry-violating effects make this a teaching model, not a precision account. The neutral-kaon calculation contains two separate layers that must not be conflated. First, a strong production reaction tags flavor through conservation bookkeeping. Charge and baryon number are insufficient because both neutral flavors have the same values; the strangeness of an associated Lambda or other strange particle identifies which flavor was produced. Second, weak dynamics mixes the tagged flavor states and connects them to decay channels. In the simplified effective matrix, the sum and difference kets diagonalize the equal coupling. Writing <i>2A=</i>ℏ<i>(α-iβ)</i> keeps dimensions explicit: A is an energy, while alpha and beta are rates. For an initial K zero, the flavor amplitudes are <i>[f(t)+1]/2</i> and <i>[f(t)-1]/2</i>, with <i>f=e<sup>−β t</sup>e<sup>−iα t</sup></i>. Squaring produces interference terms proportional to <i>e<sup>−β t</sup>cos(α t)</i>. Adding the two retained flavor probabilities cancels those terms and gives <i>[1+e<sup>−2β t</sup>]/2</i>. The missing fraction is carried by decay products outside the two-state basis. If an experiment reports flavor only among survivors, each flavor probability must be divided by that retained total; this conditional normalization answers a different question from unconditional production probability. Detector acceptance can add another layer because decay position and flavor-tag efficiency may vary with time. The historical model is valuable precisely because it separates phase oscillation, amplitude loss, and measurement conditioning, while its omitted long-lived decay and symmetry-violating effects mark a clear boundary.</p>",
+    "heading": "Derivation"
+   },
+   {
+    "body": "<p>Interference between components with different complex energies changes whether the neutral particle interacts as particle or antiparticle. Apparent probability loss is flow into decay products outside the reduced basis, not failure of quantum probability in the complete system.</p>",
+    "heading": "What we can measure"
+   },
+   {
+    "body": "<p>At <i>t=0</i>, <i>P<sub>K̄</sub><sub>0</sub>=0</i>. For <i>β=0</i>, recover oscillatory conversion. Sum the retained-state probability and identify the missing decay probability. Check charge, baryon number, and strangeness separately when classifying production reactions.</p>",
+    "heading": "Independent checks"
+   },
+   {
+    "body": "<p>The chapter deliberately omits additional final states and smaller mixing terms. Present the model as a historical, instructive effective system rather than a complete precision description of modern neutral-kaon phenomenology.</p>",
+    "heading": "Domain of validity"
+   },
+   {
+    "body": "<p>Equality of forward and reverse effective amplitudes does not make them real when the reduced system can lose probability through decay.</p>",
+    "heading": "Common mistake",
+    "kind": "alert"
+   },
+   {
+    "body": "<p>Flavor oscillations, unstable-state effective Hamiltonians, lifetime eigenstates, and interference tests all extend this two-state logic.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/3-11T-13-15.webp\" alt=\"Kaon Mixing · K zero · strangeness + · anti-K zero · strangeness - · short decay long decay · mixing plus unequal decay widths · an effective non-Hermitian two-state model tracks oscillation and survival\"></button><figcaption>Flavor states split into short- and long-lived coherent combinations in the simplified model.</figcaption></figure>",
+    "heading": "Applications"
+   }
+  ]
+ },
+ {
+  "id": "6",
+  "title": "Generalization to N-state systems",
+  "page": 13,
+  "groups": [
+   {
+    "body": "<p>How do stationary states, eigenvalues, orthogonality, and degeneracy generalize from two amplitudes to an arbitrary finite basis?</p>"
+   },
+   {
+    "body": "<p>Choose <i>N</i> orthonormal base states and an <i>N</i>-by-<i>N</i> time-independent Hamiltonian. For a closed particle-conserving system, <i>H<sub>ij</sub>=H<sub>ji</sub><sup>*</sup></i>. Seek all components with a common phase frequency.</p><span class=\"fl-display\">\\sum_j(H_{ij}-E\\delta _{ij})a_j=0,\\quad\\det(H-EI)=0,\\quad\\hat H|n\\rangle =E_n|n\\rangle</span>",
+    "heading": "Building the model"
+   },
+   {
+    "body": "<p>Substitution of <i>C<sub>i</sub>=a<sub>i</sub> e<sup>−iEt/</sup></i><sup>ℏ</sup> converts the differential equations into a homogeneous linear system. Nonzero vectors exist only at roots of the characteristic polynomial. For a Hermitian Hamiltonian, taking the adjoint of <i>H|n</i>⟩<i>=E<sub>n</sub>|n</i>⟩ and comparing ⟨ <i>n|H|n</i>⟩ proves <i>E<sub>n</sub>=E<sub>n</sub><sup>*</sup></i>. For two eigenstates, <i>(E<sub>n</sub>-E<sub>m</sub>)</i>⟨ <i>m|n</i>⟩<i>=0</i>, so distinct energies imply orthogonality. Within a degenerate eigenspace, arbitrary solver outputs need not be orthogonal, but Gram-Schmidt combinations remain eigenstates and can be normalized to form a basis. Once the Hamiltonian has been diagonalized, propagation becomes a bookkeeping problem with physical content. For an orthonormal energy basis, <i>|ψ(0)</i>⟩<i>=Σ<sub>n</sub>c<sub>n</sub>|n</i>⟩ evolves to <i>Σ<sub>n</sub>c<sub>n</sub>e<sup>−iE</sup><sub>n</sub><sup>t/</sup></i><sup>ℏ</sup><i>|n</i>⟩. The magnitudes <i>|c<sub>n</sub>|<sup>2</sup></i> are stationary energy probabilities, but a detector in another basis sees coherent sums of the phased components. Beat frequencies are energy differences divided by ℏ; an overall shift of all energies cancels from every such difference. Hermiticity guarantees real eigenvalues and orthogonality only for different eigenvalues. Degeneracy leaves an entire eigenspace in which every linear combination has the same energy, so a numerical eigensolver may return normalized yet overlapping vectors. Gram-Schmidt produces an orthonormal basis without leaving that eigenspace, and diagonalizing a second commuting observable can give the basis additional physical labels. The spectral projectors <i>P<sub>n</sub></i> reconstruct the Hamiltonian as <i>H=Σ<sub>n</sub>E<sub>n</sub>P<sub>n</sub></i>, with one projector covering a whole degenerate eigenspace when appropriate. They also give the propagator <i>U(t)=Σ<sub>n</sub>e<sup>−iE</sup><sub>n</sub><sup>t/</sup></i><sup>ℏ</sup><i>P<sub>n</sub></i>. These forms supply independent checks: the projectors must be Hermitian, mutually orthogonal, and complete; U must be unitary; and setting t to zero must return the identity. In larger models, dark states arise when coupling amplitudes cancel. Such a state is not disconnected by assumption; it is an eigenvector whose components destructively cancel every route into the coupled intermediate state.</p>",
+    "heading": "Derivation"
+   },
+   {
+    "body": "<p>Spectral decomposition identifies the natural stationary modes of any finite quantum model. A general initial state is expanded in energy eigenvectors, and each coefficient then acquires its own phase.</p>",
+    "heading": "What we can measure"
+   },
+   {
+    "body": "<p>The number of eigenvectors, counted with degeneracy after resolving the eigenspaces, must span the modeled space. Reconstruct the Hamiltonian from its spectral projectors and verify Hermiticity. In a diagonal basis, each eigenstate must keep fixed measurement probabilities.</p>",
+    "heading": "Independent checks"
+   },
+   {
+    "body": "<p>A non-Hermitian reduced Hamiltonian can have complex eigenvalues and nonorthogonal modes. Infinite-dimensional and continuous-spectrum problems require additional functional analysis beyond a finite determinant.</p>",
+    "heading": "Domain of validity"
+   },
+   {
+    "body": "<p>Degenerate eigenvectors are not uniquely determined, and two arbitrary vectors returned for one repeated eigenvalue are not automatically orthogonal.</p>",
+    "heading": "Common mistake",
+    "kind": "alert"
+   },
+   {
+    "body": "<p>Atomic spectra, coupled networks, molecular orbitals, numerical diagonalization, degenerate perturbation theory, and state propagation use the N-state eigenproblem.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/3-11T-15-28.webp\" alt=\"N State Spectrum · state 1 · state 2 · state 3 · state 4 · state 5 · diagonalizing an N by N Hamiltonian finds stationary mixtures and their energies\"></button><figcaption>An N-state Hamiltonian is resolved into real-energy orthogonal modes when it is Hermitian.</figcaption></figure>",
+    "heading": "Applications"
+   }
+  ]
+ },
+ {
+  "id": "examples",
+  "title": "Worked examples and concept checks",
+  "page": 15,
+  "groups": [
+   {
+    "body": "<p><b>Problem.</b> Expand <i>M=(2,1-i;1+i,4)</i> in the Pauli basis.</p><p><b>Representation.</b> Match diagonal and off-diagonal entries.</p><p><b>Solution.</b> The coefficients are <i>3I+σ<sub>x</sub>+σ<sub>y</sub>-σ<sub>z</sub></i>.</p><p><b>Physical interpretation.</b> Four basis matrices encode the complete Hermitian operator.</p><p><b>Verification.</b> Reconstruct every matrix entry.</p><p><b>Extension.</b> Find its eigenvalues.</p><p><b>Why this solution is trustworthy.</b> The independent check is: Reconstruct every matrix entry. For the extension-Find its eigenvalues.-identify the first equation or modeling assumption that changes before recomputing the result.</p>",
+    "heading": "Worked Example 1 - Pauli expansion",
+    "kind": "example"
+   },
+   {
+    "body": "<p><b>Problem.</b> Evaluate <i>σ<sub>y</sub>σ<sub>x</sub>|+</i>⟩.</p><p><b>Representation.</b> Apply the rightmost operator first.</p><p><b>Solution.</b> <i>σ<sub>x</sub>|+</i>⟩<i>=|-</i>⟩, then <i>σ<sub>y</sub>|-</i>⟩<i>=-i|+</i>⟩.</p><p><b>Physical interpretation.</b> Reversing order reverses the phase sign.</p><p><b>Verification.</b> Compare with <i>σ<sub>x</sub>σ<sub>y</sub>=iσ<sub>z</sub></i>.</p><p><b>Extension.</b> Evaluate the commutator.</p><p><b>Why this solution is trustworthy.</b> The independent check is: Compare with <i>σ<sub>x</sub>σ<sub>y</sub>=iσ<sub>z</sub></i>. For the extension-Evaluate the commutator.-identify the first equation or modeling assumption that changes before recomputing the result.</p>",
+    "heading": "Worked Example 2 - Ordered sigma product",
+    "kind": "example"
+   },
+   {
+    "body": "<p><b>Problem.</b> Replace <i>H</i> by <i>H+E<sub>0</sub>I</i>.</p><p><b>Representation.</b> Factor the time-evolution exponential.</p><p><b>Solution.</b> Every ket gains <i>e<sup>−iE</sup><sub>0</sub><sup>t/</sup></i><sup>ℏ</sup>, leaving all probabilities unchanged.</p><p><b>Physical interpretation.</b> Only relative energies affect closed-system interference.</p><p><b>Verification.</b> Project onto an arbitrary analyzer.</p><p><b>Extension.</b> Explain why absolute energy can matter gravitationally outside this model.</p><p><b>Why this solution is trustworthy.</b> The independent check is: Project onto an arbitrary analyzer. For the extension-Explain why absolute energy can matter gravitationally outside this model.-identify the first equation or modeling assumption that changes before recomputing the result.</p>",
+    "heading": "Worked Example 3 - Common energy shift",
+    "kind": "example"
+   },
+   {
+    "body": "<p><b>Problem.</b> In the basis <i>|+z</i>⟩<i>,|-z</i>⟩, start in <i>|+z</i>⟩ and use <i>R<sub>n</sub>(ϑ)=cos(ϑ/2)I-isin(ϑ/2)σ<sub>n</sub></i>. Apply <i>R<sub>y</sub>(π/2)</i>, then <i>R<sub>z</sub>(π)</i>, and predict an <i>x</i>-analyzer result.</p><p><b>Representation.</b> Form <i>R<sub>z</sub>(π)R<sub>y</sub>(π/2)|+z</i>⟩; the later pulse is leftmost.</p><p><b>Solution.</b> The first pulse gives <i>(|+z</i>⟩<i>+|-z</i>⟩<i>)/√(2)=|+x</i>⟩. The second gives <i>-i(|+z</i>⟩<i>-|-z</i>⟩<i>)/√(2)=-i|-x</i>⟩. Thus <i>P(+x)=0</i> and <i>P(-x)=1</i>.</p><p><b>Physical interpretation.</b> The final minus-x ray is a measurable consequence of the ordered nonparallel pulses; the prefactor minus i is global.</p><p><b>Verification.</b> Reversing the order gives <i>R<sub>y</sub>(π/2)R<sub>z</sub>(π)|+z</i>⟩<i>=-i|+x</i>⟩, so the <i>+x</i> probability becomes one.</p><p><b>Extension.</b> Replace the second pulse by <i>R<sub>z</sub>(χ)</i> and derive <i>P(+x)=(1+cosχ)/2</i>.</p><p><b>Why this solution is trustworthy.</b> The independent check is: Reversing the order gives <i>R<sub>y</sub>(π/2)R<sub>z</sub>(π)|+z</i>⟩<i>=-i|+x</i>⟩, so the <i>+x</i> probability becomes one. For the extension-Replace the second pulse by <i>R<sub>z</sub>(χ)</i> and derive <i>P(+x)=(1+cosχ)/2</i>.-identify the first equation or modeling assumption that changes before recomputing the result.</p>",
+    "heading": "Worked Example 4 - Two pulse rotations",
+    "kind": "example"
+   },
+   {
+    "body": "<p><b>Problem.</b> A photon polarized at <i>30</i> degrees reaches an <i>x</i> analyzer.</p><p><b>Representation.</b> Project and square.</p><p><b>Solution.</b> The transmission probability is <i>cos<sup>2</sup> 30 degrees=3/4</i>.</p><p><b>Physical interpretation.</b> Each trial transmits or absorbs a whole photon.</p><p><b>Verification.</b> The complementary probability is one quarter.</p><p><b>Extension.</b> Insert a <i>60</i>-degree polarizer before the analyzer.</p><p><b>Why this solution is trustworthy.</b> The independent check is: The complementary probability is one quarter. For the extension-Insert a <i>60</i>-degree polarizer before the analyzer.-identify the first equation or modeling assumption that changes before recomputing the result.</p>",
+    "heading": "Worked Example 5 - Linear polarizer",
+    "kind": "example"
+   },
+   {
+    "body": "<p><b>Problem.</b> Find the probability that <i>|R</i>⟩ passes an <i>x</i> polarizer.</p><p><b>Representation.</b> Use the circular-basis definition.</p><p><b>Solution.</b> The <i>x</i> amplitude is <i>1/√(2)</i>, so the probability is <i>1/2</i>.</p><p><b>Physical interpretation.</b> Circular light has equal linear-basis probabilities.</p><p><b>Verification.</b> The <i>y</i> probability is also one half.</p><p><b>Extension.</b> Analyze with a quarter-wave plate.</p><p><b>Why this solution is trustworthy.</b> The independent check is: The <i>y</i> probability is also one half. For the extension-Analyze with a quarter-wave plate.-identify the first equation or modeling assumption that changes before recomputing the result.</p>",
+    "heading": "Worked Example 6 - Circular to linear",
+    "kind": "example"
+   },
+   {
+    "body": "<p><b>Problem.</b> Rotate transverse axes by <i>θ</i>.</p><p><b>Representation.</b> Transform <i>x,y</i> inside the circular definition.</p><p><b>Solution.</b> <i>|R'</i>⟩<i>=e<sup>−iθ</sup>|R</i>⟩ and <i>|L'</i>⟩<i>=e<sup>iθ</sup>|L</i>⟩.</p><p><b>Physical interpretation.</b> Opposite helicities acquire opposite phase conventions.</p><p><b>Verification.</b> A pure helicity probability is unchanged.</p><p><b>Extension.</b> Transform an <i>x</i>-polarized state.</p><p><b>Why this solution is trustworthy.</b> The independent check is: A pure helicity probability is unchanged. For the extension-Transform an <i>x</i>-polarized state.-identify the first equation or modeling assumption that changes before recomputing the result.</p>",
+    "heading": "Worked Example 7 - Rotated helicity phase",
+    "kind": "example"
+   },
+   {
+    "body": "<p><b>Problem.</b> Classify <i>π<sup>−</sup>+p→Λ<sup>0</sup>+K<sup>0</sup></i>.</p><p><b>Representation.</b> Add strangeness before and after.</p><p><b>Solution.</b> The initial value is zero and the final values <i>-1+1</i> sum to zero, so strong production can conserve strangeness.</p><p><b>Physical interpretation.</b> The associated neutral kaon is tagged by the companion particle.</p><p><b>Verification.</b> Also verify electric charge and baryon number.</p><p><b>Extension.</b> Replace <i>K<sup>0</sup></i> by <i>K̄<sup>0</sup></i>.</p><p><b>Why this solution is trustworthy.</b> The independent check is: Also verify electric charge and baryon number. For the extension-Replace <i>K<sup>0</sup></i> by <i>K̄<sup>0</sup></i>.-identify the first equation or modeling assumption that changes before recomputing the result.</p>",
+    "heading": "Worked Example 8 - Strangeness audit",
+    "kind": "example"
+   },
+   {
+    "body": "<p><b>Problem.</b> Evaluate <i>P<sub>K̄</sub><sub>0</sub>(0)</i>.</p><p><b>Representation.</b> Substitute into the conversion formula.</p><p><b>Solution.</b> It is zero because the two eigencomponents initially cancel in the antiparticle channel.</p><p><b>Physical interpretation.</b> The initial strong-production tag is definite.</p><p><b>Verification.</b> All exponential factors become one.</p><p><b>Extension.</b> Expand for short time.</p><p><b>Why this solution is trustworthy.</b> The independent check is: All exponential factors become one. For the extension-Expand for short time.-identify the first equation or modeling assumption that changes before recomputing the result.</p>",
+    "heading": "Worked Example 9 - Kaon conversion at zero time",
+    "kind": "example"
+   },
+   {
+    "body": "<p><b>Problem.</b> A retained amplitude decays as <i>e<sup>−β t</sup></i>.</p><p><b>Representation.</b> Square the amplitude and match an exponential lifetime law.</p><p><b>Solution.</b> Survival is <i>e<sup>−2β t</sup></i> and the mean lifetime is <i>1/(2β)</i>.</p><p><b>Physical interpretation.</b> Amplitude and probability decay constants differ by two.</p><p><b>Verification.</b> The survival begins at one.</p><p><b>Extension.</b> Add an oscillatory real energy.</p><p><b>Why this solution is trustworthy.</b> The independent check is: The survival begins at one. For the extension-Add an oscillatory real energy.-identify the first equation or modeling assumption that changes before recomputing the result.</p>",
+    "heading": "Worked Example 10 - Kaon lifetime",
+    "kind": "example"
+   },
+   {
+    "body": "<p><b>Problem.</b> A diagonal Hamiltonian has entries <i>0,A,2A</i>.</p><p><b>Representation.</b> Read the characteristic roots and evolve a superposition.</p><p><b>Solution.</b> The eigenvalues are <i>0,A,2A</i>; component phases are <i>1,e<sup>−iAt/</sup></i><sup>ℏ</sup><i>,e<sup>−i2At/</sup></i><sup>ℏ</sup>.</p><p><b>Physical interpretation.</b> Stationary components interfere through relative phases.</p><p><b>Verification.</b> Norm is constant.</p><p><b>Extension.</b> Add a coupling between the first two states.</p><p><b>Why this solution is trustworthy.</b> The independent check is: Norm is constant. For the extension-Add a coupling between the first two states.-identify the first equation or modeling assumption that changes before recomputing the result.</p>",
+    "heading": "Worked Example 11 - Three-state eigenvalue",
+    "kind": "example"
+   },
+   {
+    "body": "<p><b>Problem.</b> Two linearly independent eigenvectors share energy <i>E</i> but overlap.</p><p><b>Representation.</b> Apply Gram-Schmidt inside their eigenspace.</p><p><b>Solution.</b> Subtract the projection of the second vector onto the normalized first, then normalize; both combinations retain eigenvalue <i>E</i>.</p><p><b>Physical interpretation.</b> Degeneracy permits basis freedom.</p><p><b>Verification.</b> The new overlap is zero.</p><p><b>Extension.</b> Choose a second commuting observable.</p><p><b>Why this solution is trustworthy.</b> The independent check is: The new overlap is zero. For the extension-Choose a second commuting observable.-identify the first equation or modeling assumption that changes before recomputing the result.</p>",
+    "heading": "Worked Example 12 - Degenerate orthogonalization",
+    "kind": "example"
+   },
+   {
+    "body": "<p><b>Question.</b> Why can every Hermitian two-state Hamiltonian use four real Pauli-basis coefficients?</p>",
+    "heading": "Concept Check 1",
+    "kind": "check",
+    "answer": "<p><b>Answer.</b> Hermitian two-by-two matrices form a four-real-dimensional vector space spanned by the identity and three Pauli matrices.</p>"
+   },
+   {
+    "body": "<p><b>Question.</b> Why does operator order matter?</p>",
+    "heading": "Concept Check 2",
+    "kind": "check",
+    "answer": "<p><b>Answer.</b> Different Pauli components do not commute, so reversing them changes the resulting phase or rotation.</p>"
+   },
+   {
+    "body": "<p><b>Question.</b> What is removed when a common energy is set to zero?</p>",
+    "heading": "Concept Check 3",
+    "kind": "check",
+    "answer": "<p><b>Answer.</b> Only a global time-dependent phase is removed; gaps and probabilities remain.</p>"
+   },
+   {
+    "body": "<p><b>Question.</b> What makes a Bloch sphere representative rather than literal?</p>",
+    "heading": "Concept Check 4",
+    "kind": "check",
+    "answer": "<p><b>Answer.</b> Its axes label basis superpositions and relative phase, which need not coincide with physical directions.</p>"
+   },
+   {
+    "body": "<p><b>Question.</b> Why do classical intensity and photon statistics share Malus's factor?</p>",
+    "heading": "Concept Check 5",
+    "kind": "check",
+    "answer": "<p><b>Answer.</b> The single-photon transmission probability becomes the transmitted fraction in a large ensemble.</p>"
+   },
+   {
+    "body": "<p><b>Question.</b> Why does a circular basis retain information about linear axes?</p>",
+    "heading": "Concept Check 6",
+    "kind": "check",
+    "answer": "<p><b>Answer.</b> Opposite helicities acquire opposite phases, so their relative phase changes under a transverse-axis rotation.</p>"
+   },
+   {
+    "body": "<p><b>Question.</b> Why can a reduced kaon Hamiltonian be non-Hermitian?</p>",
+    "heading": "Concept Check 7",
+    "kind": "check",
+    "answer": "<p><b>Answer.</b> Probability can leave the retained particle-antiparticle subspace through decay channels.</p>"
+   },
+   {
+    "body": "<p><b>Question.</b> What follows from Hermiticity for stationary states?</p>",
+    "heading": "Concept Check 8",
+    "kind": "check",
+    "answer": "<p><b>Answer.</b> Eigenvalues are real, and eigenvectors with distinct eigenvalues are orthogonal.</p>"
+   }
+  ]
+ },
+ {
+  "id": "review",
+  "title": "Review and reference",
+  "page": 25,
+  "groups": [
+   {
+    "body": "<p>Do not confuse matrices with basis-independent operators, common phase with relative phase, a representative Bloch axis with physical space, photon polarization with spin one half, ensemble intensity with fractional photons, strong strangeness conservation with weak decay, retained kaon probability with total probability, or degeneracy with automatic orthogonality. Every calculation should state the basis order, identify coherent alternatives, and distinguish a closed Hermitian system from an effective lossy sector.</p>",
+    "heading": "Common mistake",
+    "kind": "alert"
+   },
+   {
+    "body": "<p>The identity and three Pauli matrices form a complete arithmetic for two states. Operator notation rewrites the component Schrödinger equations without changing their content. Constant effective fields generate rotations; the same geometry applies to molecular doublets when its axes are interpreted representatively. Fixed-momentum photon polarization is two-dimensional: linear projections produce Malus's law, circular states form another basis, and opposite helicity phases retain transverse-axis information. The chapter's neutral-kaon model combines strangeness tagging, weak mixing, oscillation, and decay through complex effective energies. Finally, the stationary ansatz turns an N-state problem into <i>Ha=Ea</i>; Hermiticity supplies real eigenvalues and orthogonality for distinct energies, while degenerate subspaces retain basis freedom.</p>",
+    "heading": "Chapter summary",
+    "major": true
+   },
+   {
+    "heading": "Formula sheet",
+    "kind": "part",
+    "body": ""
+   },
+   {
+    "body": "<span class=\"fl-display\">\\sigma _x=\\begin{pmatrix}0&amp;1\\\\1&amp;0\\end{pmatrix},\\quad\\sigma _y=\\begin{pmatrix}0&amp;-i\\\\i&amp;0\\end{pmatrix},\\quad\\sigma _z=\\begin{pmatrix}1&amp;0\\\\0&amp;-1\\end{pmatrix},\\quad H=E_0I-\\mu \\boldsymbol\\sigma \\cdot \\mathbf B</span>",
+    "heading": "11-1 The Pauli spin matrices"
+   },
+   {
+    "body": "<span class=\"fl-display\">i\\hbar \\frac{dC_i}{dt}=\\sum_jH_{ij}C_j\\iff i\\hbar \\frac d{dt}|\\psi \\rangle =\\hat H|\\psi \\rangle</span>",
+    "heading": "11-2 The spin matrices as operators"
+   },
+   {
+    "body": "<span class=\"fl-display\">U(t)=e^{-ih_0t/\\hbar }\\Biggl[\\cos \\left(\\frac{|\\mathbf h|t}\\hbar \\right)I-i\\sin \\left(\\frac{|\\mathbf h|t}\\hbar \\right)\\hat{\\mathbf h}\\cdot \\boldsymbol\\sigma \\Biggr],\\quad|\\psi (\\theta ,\\phi )\\rangle =\\cos \\frac\\theta 2e^{-i\\phi /2}|+\\rangle +\\sin \\frac\\theta 2e^{i\\phi /2}|-\\rangle</span>",
+    "heading": "11-3 The solution of the two-state equations"
+   },
+   {
+    "body": "<span class=\"fl-display\">|x'\\rangle =\\cos \\theta  |x\\rangle +\\sin \\theta  |y\\rangle ,\\quad|R\\rangle =\\frac{|x\\rangle +i|y\\rangle }{\\sqrt2},\\quad|L\\rangle =\\frac{|x\\rangle -i|y\\rangle }{\\sqrt2}</span>",
+    "heading": "11-4 The polarization states of the photon"
+   },
+   {
+    "body": "<span class=\"fl-display\">|K_1\\rangle =\\frac{|K^0\\rangle +|\\overline K^0\\rangle }{\\sqrt2},\\quad |K_2\\rangle =\\frac{|K^0\\rangle -|\\overline K^0\\rangle }{\\sqrt2},\\quad 2A=\\hbar (\\alpha -i\\beta ),\\quad P_{\\overline K^0}(t)=\\frac{1+e^{-2\\beta  t}-2e^{-\\beta  t}\\cos \\alpha  t}4</span>",
+    "heading": "11-5 The neutral K-meson"
+   },
+   {
+    "body": "<span class=\"fl-display\">\\sum_j(H_{ij}-E\\delta _{ij})a_j=0,\\quad\\det(H-EI)=0,\\quad\\hat H|n\\rangle =E_n|n\\rangle</span>",
+    "heading": "11-6 Generalization to N-state systems"
+   },
+   {
+    "body": "<ul><li><b>Pauli matrix.</b> One of three Hermitian noncommuting generators for a two-state space.</li><li><b>Identity component.</b> A matrix term that shifts every energy equally.</li><li><b>Operator.</b> A basis-independent linear action on state vectors.</li><li><b>Matrix element.</b> A basis projection of an operator action.</li><li><b>Completeness.</b> The identity resolution formed by a full orthonormal basis.</li><li><b>Bloch vector.</b> Three real expectations representing a two-state density matrix.</li><li><b>Representative space.</b> Abstract geometry whose axes label state superpositions rather than physical directions.</li><li><b>Linear polarization.</b> Photon state with a definite transverse polarization axis.</li><li><b>Helicity.</b> Angular-momentum projection along a particle's momentum.</li><li><b>Malus's law.</b> Cosine-squared transmission probability or intensity ratio between linear axes.</li><li><b>Strangeness.</b> Quantum number approximately conserved by strong production in the chapter's discussion.</li><li><b>Flavor state.</b> Particle-versus-antiparticle basis state used to tag neutral kaons.</li><li><b>Effective Hamiltonian.</b> Reduced generator that can be non-Hermitian when channels are omitted.</li><li><b>Eigenvalue.</b> Scalar produced when an operator acts on its eigenstate.</li><li><b>Degeneracy.</b> Occurrence of more than one independent state with the same eigenvalue.</li><li><b>Eigenspace.</b> All vectors sharing one eigenvalue, including their linear combinations.</li><li><b>Orthogonalization.</b> Construction of an orthogonal basis from independent overlapping vectors.</li><li><b>Stationary state.</b> State whose time dependence is only a common energy phase.</li><li><b>Global phase.</b> Common unit complex factor with no isolated projective consequence.</li><li><b>Relative phase.</b> Phase difference that can change interference probabilities.</li></ul>",
+    "heading": "Glossary",
+    "major": true
+   }
+  ]
+ }
+]);

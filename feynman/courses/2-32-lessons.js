@@ -1,0 +1,439 @@
+Feynman.add('2-32', 'lessons', [
+ {
+  "id": "1",
+  "title": "Polarization of matter",
+  "page": 3,
+  "groups": [
+   {
+    "body": "<p>How does a driven microscopic charge produce a frequency-dependent and lossy macroscopic polarization in dense matter?</p>"
+   },
+   {
+    "body": "<p>Represent one bound electronic mode by a damped harmonic oscillator driven by its local electric field. Physical fields are real parts of phasors proportional to <i>e<sup>−iω t</sup></i>. Define atomic polarizability by <b><i>p</i></b> <i>=ε<sub>0</sub>α(ω)</i> <b><i>E</i></b><i><sub>loc</sub></i>, so <i>α</i> has volume units in SI. For number density <i>N</i>, <b><i>P</i></b> <i>=N</i> <b><i>p</i></b>. Several quantum transitions can be represented phenomenologically by oscillator strengths <i>f<sub>s</sub></i>, resonance frequencies <i>ω<sub>0s</sub></i>, and damping rates <i>γ<sub>s</sub></i>.</p><span class=\"fl-display\">\\alpha (\\omega )=\\frac{q^2}{\\epsilon_0 m}\\sum_s\\frac{f_s}{\\omega _{0s}^2-\\omega ^2-i\\gamma _s\\omega },\\quad\\mathbf P=\\epsilon_0  N\\alpha (\\omega )\\mathbf E_\\mathrm{loc}</span>",
+    "heading": "Building the model"
+   },
+   {
+    "body": "<p>Insert <i>x=x<sub>0</sub>e<sup>−iω t</sup></i> into <i>m((d²(x)/dt²)+γ(d(x)/dt)+ω<sub>0</sub><sup>2</sup>x)=qE<sub>loc</sub></i>. The derivatives supply <i>-ω<sup>2</sup></i> and <i>-iγω</i>. Multiplying the displacement by charge gives a dipole proportional to <i>q<sup>2</sup></i>, so the response does not depend on whether the mobile charge is named <i>q</i> or <i>-e</i>. Far below resonance the displacement is nearly in phase with the field. Near resonance it grows and lags; above resonance the inertial term reverses the real response. A sum over transitions replaces the literal classical-orbit picture while retaining its useful response form.</p>",
+    "heading": "Derivation"
+   },
+   {
+    "body": "<p>The complex coefficient records amplitude and phase, not a complex physical displacement. Its real part controls dispersive storage; its imaginary part controls average energy absorption, with sign tied to the declared time convention. The oscillator is a response model, not a classically stable atom.</p>",
+    "heading": "Physical interpretation"
+   },
+   {
+    "body": "<p>At very high frequency, <i>α</i> approaches a negative quantity proportional to <i>1/ω<sup>2</sup></i>. With zero damping away from resonance, the response is real. The combination <i>Nα</i> is dimensionless. A passive medium must absorb nonnegative average power.</p>",
+    "heading": "Independent checks"
+   },
+   {
+    "body": "<p>Strong-field saturation, nonlinear optics, correlated excitations, spatial dispersion, and detailed quantum line shapes require refinement. An anisotropic crystal needs a polarizability tensor rather than one scalar.</p>",
+    "heading": "Domain of validity"
+   },
+   {
+    "body": "<p>A complex polarizability is compact phase notation; it does not imply that charge, position, or the measured electric field is literally complex.</p>",
+    "heading": "Common mistake",
+    "kind": "alert"
+   },
+   {
+    "body": "<p>Frequency-dependent polarizability explains dispersion, absorption bands, color, dielectric spectroscopy, and the microscopic origin of refractive index.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/2-32T-05-15.webp\" alt=\"Polarization Local Field · local polarization and inclusion geometry determine the effective response\"></button><figcaption>Damped microscopic dipoles respond to a local field that differs from the macroscopic average.</figcaption></figure>",
+    "heading": "Applications"
+   }
+  ]
+ },
+ {
+  "id": "2",
+  "title": "Maxwell's equations in a dielectric",
+  "page": 5,
+  "groups": [
+   {
+    "body": "<p>How do polarization charge and current enter Maxwell's equations while remaining distinct from independently supplied free sources?</p>"
+   },
+   {
+    "body": "<p>Coarse-grain over many molecules but on a scale small compared with the wavelength. Polarization produces bound charge <i>ρ<sub>b</sub>=-</i> ∇ <i>·</i> <b><i>P</i></b> and current <b><i>J</i></b><i><sub>b</sub>=∂</i> <b><i>P</i></b> <i>/∂ t</i>. Define <b><i>D</i></b> <i>=ε<sub>0</sub></i> <b><i>E</i></b> <i>+</i> <b><i>P</i></b>. For the chapter's nonmagnetic optical media, <b><i>H</i></b> <i>=</i> <b><i>B</i></b> <i>/μ<sub>0</sub></i>.</p><span class=\"fl-display\">\\rho _b=-\\nabla \\cdot \\mathbf P,\\quad\\mathbf J_b=\\frac{\\partial \\mathbf P}{\\partial t},\\quad\\nabla \\cdot \\mathbf D=\\rho _f,\\quad\\nabla \\times\\mathbf H=\\mathbf J_f+\\frac{\\partial \\mathbf D}{\\partial t}</span>",
+    "heading": "Building the model"
+   },
+   {
+    "body": "<p>A nonuniform dipole density leaves uncanceled charge where polarization lines begin or end. Time-changing dipole separation transports charge and therefore makes current. Substituting <i>ρ<sub>f</sub>+ρ<sub>b</sub></i> into Gauss's law and grouping terms gives the displacement divergence law. Substituting <b><i>J</i></b><i><sub>f</sub>+∂<sub>t</sub></i> <b><i>P</i></b> into Ampere-Maxwell law groups the vacuum displacement current and polarization current as <i>∂<sub>t</sub></i> <b><i>D</i></b>. Faraday's law and ∇ <i>·</i> <b><i>B</i></b> <i>=0</i> retain their ordinary forms. The bound-source definitions satisfy continuity because space and time derivatives commute.</p>",
+    "heading": "Derivation"
+   },
+   {
+    "body": "<p>The field <b><i>D</i></b> is an accounting device for separating free and bound sources; it is not the microscopic electric field acting on one charge. One may instead keep <b><i>E</i></b>, <b><i>B</i></b>, and every charge and current explicitly. In dispersive matter, <b><i>D</i></b> <i>(t)</i> generally depends on the past history of <b><i>E</i></b> <i>(t)</i>.</p>",
+    "heading": "Physical interpretation"
+   },
+   {
+    "body": "<p>Direct calculation gives <i>∂<sub>t</sub>ρ<sub>b</sub>+</i> ∇ <i>·</i> <b><i>J</i></b><i><sub>b</sub>=0</i>. In vacuum <b><i>P</i></b> <i>=0</i>. Integrating the divergence law across an interface gives the jump of normal <i>D</i> from free surface charge; bound surface charge remains encoded in <i>P</i>.</p>",
+    "heading": "Independent checks"
+   },
+   {
+    "body": "<p>Magnetized media require <b><i>M</i></b> and <b><i>H</i></b> more carefully. Atomic-scale variation invalidates continuum averaging, and spatially nonlocal response is not a pointwise relation between <b><i>D</i></b> and <b><i>E</i></b>.</p>",
+    "heading": "Domain of validity"
+   },
+   {
+    "body": "<p>Writing ∇ <i>·</i> <b><i>D</i></b> <i>=ρ<sub>f</sub></i> does not make bound charge vanish; it moves that charge into the definition of <b><i>D</i></b>.</p>",
+    "heading": "Common mistake",
+    "kind": "alert"
+   },
+   {
+    "body": "<p>This bookkeeping underlies dielectric wave equations, interface conditions, polarization currents, capacitors, and macroscopic field simulations.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/2-32T-07-14.webp\" alt=\"Dielectric Maxwell · medium 1 medium 2 tangential E and H and normal D and B obey interface jump laws\"></button><figcaption>Polarization divergence and time variation become bound charge and current.</figcaption></figure>",
+    "heading": "Applications"
+   }
+  ]
+ },
+ {
+  "id": "3",
+  "title": "Waves in a dielectric",
+  "page": 7,
+  "groups": [
+   {
+    "body": "<p>How do Maxwell's equations and a self-consistent local field determine the refractive index of a dense isotropic dielectric?</p>"
+   },
+   {
+    "body": "<p>Consider a homogeneous, isotropic, source-free, nonmagnetic material and a transverse wave with wavelength much larger than atomic spacing. Write phasors as <i>e<sup>i(kz-ω t)</sup></i> and define <i>k=ñω/c</i>. The macroscopic law is <b><i>P</i></b> <i>=ε<sub>0</sub>χ</i> <b><i>E</i></b>, but a fixed molecule is driven by the Lorentz-cavity estimate <b><i>E</i></b><i><sub>loc</sub>=</i> <b><i>E</i></b> <i>+</i> <b><i>P</i></b> <i>/(3ε<sub>0</sub>)</i>, most directly valid for isotropic or cubic surroundings.</p><span class=\"fl-display\">k^2=\\frac{\\omega ^2}{c^2}(1+\\chi ),\\quad\\widetilde n^2=\\varepsilon_r=1+\\chi ,\\quad\\frac{\\widetilde n^2-1}{\\widetilde n^2+2}=\\frac{N\\alpha }3</span>",
+    "heading": "Building the model"
+   },
+   {
+    "body": "<p>Take the curl of Faraday's law and substitute Ampere-Maxwell law. For a transverse homogeneous wave, the polarization-divergence term vanishes and the wave equation gives <i>ñ<sup>2</sup>=1+χ</i>. Self-consistency gives <i>P=ε<sub>0</sub>Nα(E+P/(3ε<sub>0</sub>))</i>, so <i>χ=Nα/(1-Nα/3)</i>. Substitution and rearrangement yield the Clausius-Mossotti or Lorentz-Lorenz form. When <i>Nα</i> is small, <i>ñ<sup>2</sup></i> is approximately <i>1+Nα</i>, hence <i>n</i> is approximately <i>1+Nα/2</i>, recovering the dilute gas.</p>",
+    "heading": "Derivation"
+   },
+   {
+    "body": "<p>The index arises because driven dipoles reradiate; interference of their field with the original changes phase and amplitude. The differential-equation method packages that mechanism into a constitutive response. The local correction matters because a molecule in dense matter does not feel only the spatially averaged field.</p>",
+    "heading": "Physical interpretation"
+   },
+   {
+    "body": "<p>Let <i>Nα</i> tend to zero and recover vacuum. Expand for small density and recover the rarefied-gas formula. The index is dimensionless. The relation <i>ñ<sup>2</sup>=ε<sub>r</sub></i> requires relative permeability near one, and passivity chooses the decaying square-root branch.</p>",
+    "heading": "Independent checks"
+   },
+   {
+    "body": "<p>The spherical-cavity correction is approximate for ordered low-symmetry crystals and strong correlations. Near resonance, loss and spatial dispersion complicate a scalar local index. Atomic-scale wavelength invalidates the continuum description.</p>",
+    "heading": "Domain of validity"
+   },
+   {
+    "body": "<p>Using <i>P=ε<sub>0</sub>Nα E</i> in dense fixed-dipole matter silently reuses the dilute-gas approximation and misses the local field.</p>",
+    "heading": "Common mistake",
+    "kind": "alert"
+   },
+   {
+    "body": "<p>The relation connects microscopic polarizability and number density with dielectric constant, optical index, dispersion, and absorption.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/2-32T-08-14.webp\" alt=\"Dielectric Wave · electric and magnetic fields propagate with speed and impedance set by matter\"></button><figcaption>Self-consistent polarization changes the dielectric wave number and refractive index.</figcaption></figure>",
+    "heading": "Applications"
+   }
+  ]
+ },
+ {
+  "id": "4",
+  "title": "The complex index of refraction",
+  "page": 9,
+  "groups": [
+   {
+    "body": "<p>What does a complex index mean physically, and how are phase advance, field decay, intensity absorption, and permittivity related?</p>"
+   },
+   {
+    "body": "<p>Continue with <i>e<sup>i(kz-ω t)</sup></i> and write <i>ñ=n+iκ</i>, where <i>κ≥0</i> for a passive half-space entered in the positive <i>z</i>-direction. The physical field is the real part of the phasor. For negligible magnetic response, <i>ε<sub>r</sub>=ñ<sup>2</sup></i>.</p><span class=\"fl-display\">E(z)\\sim e^{-\\kappa\\omega  z/c}e^{in\\omega  z/c},\\quad I(z)=I_0e^{-\\beta  z},\\quad\\beta =\\frac{2\\kappa\\omega }c,\\quad\\varepsilon_r=(n+i\\kappa)^2</span>",
+    "heading": "Building the model"
+   },
+   {
+    "body": "<p>Insert the complex index into <i>e<sup>ikz</sup></i>. The imaginary wave-number part produces amplitude decay <i>e<sup>−κω z/c</sup></i>; the real part produces phase advance and a phase velocity <i>c/n</i> when that language is meaningful. Intensity is quadratic in field amplitude, so its exponent doubles. Squaring the index gives <i>ε'<sub>r</sub>=n<sup>2</sup>-κ<sup>2</sup></i> and <i>ε''<sub>r</sub>=2nκ</i>. Algebra gives two square roots; the boundary condition and passivity select the one that does not grow without limit inside the medium.</p>",
+    "heading": "Derivation"
+   },
+   {
+    "body": "<p>The extinction coefficient is the spatial signature of the same causal dissipative response that gives an out-of-phase polarization. Dispersion and absorption across frequency are linked by causality, even though the full integral relations are beyond this chapter.</p>",
+    "heading": "Physical interpretation"
+   },
+   {
+    "body": "<p>Field amplitude falls by <i>e<sup>−1</sup></i> over <i>c/(κω)</i>, while intensity falls by <i>e<sup>−1</sup></i> over <i>c/(2κω)</i>. For <i>κ=0</i>, the ideal medium is transparent. The lecture's opposite time-phase convention uses the opposite imaginary-index sign but predicts the same decay.</p>",
+    "heading": "Independent checks"
+   },
+   {
+    "body": "<p>Near strong resonances, group, signal, and energy velocities must not be identified naively with <i>c/n</i>. Gain media reverse the passivity condition and require separate stability and boundary analysis.</p>",
+    "heading": "Domain of validity"
+   },
+   {
+    "body": "<p>The field and intensity attenuation lengths differ by a factor of two because intensity contains the square of amplitude.</p>",
+    "heading": "Common mistake",
+    "kind": "alert"
+   },
+   {
+    "body": "<p>Complex-index measurements determine optical constants, absorption spectra, penetration depths, and ellipsometric material response.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/2-32T-10-17.webp\" alt=\"Complex Index · phase + attenuation · a complex index advances phase while its imaginary part attenuates amplitude\"></button><figcaption>Real index advances phase while extinction attenuates field and intensity.</figcaption></figure>",
+    "heading": "Applications"
+   }
+  ]
+ },
+ {
+  "id": "5",
+  "title": "The index of a mixture",
+  "page": 10,
+  "groups": [
+   {
+    "body": "<p>Why is a mixture's refractive index generally not the arithmetic average of its component indexes?</p>"
+   },
+   {
+    "body": "<p>Assume molecular components retain identifiable polarizabilities, do not react, and mix homogeneously on scales small compared with a wavelength. In the same isotropic local-field approximation, microscopic polarizability densities add as <i>Σ<sub>s</sub>N<sub>s</sub>α<sub>s</sub></i>. The Lorentz-Lorenz function of index, not index itself, is additive.</p><span class=\"fl-display\">\\frac{\\widetilde n^2-1}{\\widetilde n^2+2}=\\frac13\\sum_s N_s\\alpha _s,\\quad3\\frac{\\widetilde n^2-1}{\\widetilde n^2+2}=\\sum_s N_s\\alpha _s</span>",
+    "heading": "Building the model"
+   },
+   {
+    "body": "<p>Each species contributes <i>P<sub>s</sub>=ε<sub>0</sub>N<sub>s</sub>α<sub>s</sub>E<sub>loc</sub></i>. Summing gives total polarization and the same self-consistency equation with <i>Nα</i> replaced by <i>Σ<sub>s</sub>N<sub>s</sub>α<sub>s</sub></i>. Measured mass fractions must be converted into number densities using solution density and molar mass before applying the formula. If a component polarizability stays nearly constant, a transformed-index plot versus number density is nearly linear.</p>",
+    "heading": "Derivation"
+   },
+   {
+    "body": "<p>Additivity belongs to microscopic dipole response per volume. The conversion to macroscopic phase velocity is nonlinear because the polarized surroundings modify the local drive.</p>",
+    "heading": "Physical interpretation"
+   },
+   {
+    "body": "<p>Pure-component limits must be recovered. The right side is dimensionless. Direct index averaging may emerge only as a small-contrast approximation, not as the exact rule.</p>",
+    "heading": "Independent checks"
+   },
+   {
+    "body": "<p>Chemical association, ionization, volume contraction, local structure, anisotropic inclusions, multiple scattering, or high contrast can invalidate the simple molecular law.</p>",
+    "heading": "Domain of validity"
+   },
+   {
+    "body": "<p>Equal volume fractions do not generally imply <i>n=(n<sub>1</sub>+n<sub>2</sub>)/2</i>; one must add the appropriate polarizability densities first.</p>",
+    "heading": "Common mistake",
+    "kind": "alert"
+   },
+   {
+    "body": "<p>Mixture refractometry measures concentration, composition, molecular polarizability, and purity.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/2-32T-12-15.webp\" alt=\"Mixture Index · local polarization and inclusion geometry determine the effective response\"></button><figcaption>Mixture polarizability densities add before nonlinear conversion to index.</figcaption></figure>",
+    "heading": "Applications"
+   }
+  ]
+ },
+ {
+  "id": "6",
+  "title": "Waves in metals",
+  "page": 12,
+  "groups": [
+   {
+    "body": "<p>How does the response of mobile conduction electrons turn conductivity into a complex optical index?</p>"
+   },
+   {
+    "body": "<p>Use the Drude model with collision time <i>τ</i>, damping rate <i>γ=1/τ</i>, and no binding restoring force. Mobile carriers sample the macroscopic field on average, so the fixed-dipole Lorentz-cavity correction is not copied onto them. Bound-electron contributions may be added as a background but are omitted first. The time convention remains <i>e<sup>−iω t</sup></i>.</p><span class=\"fl-display\">\\sigma (\\omega )=\\frac{Ne^2\\tau }{m(1-i\\omega \\tau )},\\quad\\varepsilon_r(\\omega )=1+\\frac{i\\sigma (\\omega )}{\\epsilon_0 \\omega }=1-\\frac{\\omega _p^2}{\\omega (\\omega +i\\gamma )},\\quad\\omega _p^2=\\frac{Ne^2}{m\\epsilon_0 }</span>",
+    "heading": "Building the model"
+   },
+   {
+    "body": "<p>Solve <i>m((d(v)/dt)+v/τ)=-eE</i> for a sinusoidal field and multiply velocity by charge density to obtain complex conductivity. In Ampere-Maxwell law, conduction current can be grouped with displacement current, giving <i>ε<sub>r</sub>=1+iσ/(ε<sub>0</sub>ω)</i>. Substitution yields the Drude permittivity. At zero frequency, <i>σ<sub>0</sub>=Ne<sup>2</sup>τ/m</i>. At finite frequency, collisions dissipate energy and carrier inertia makes current lag. The metal's index is the passive square root of complex permittivity.</p>",
+    "heading": "Derivation"
+   },
+   {
+    "body": "<p>A metal is not a dielectric with a huge static index. Mobile charges screen slow fields and create a complex propagation constant. Conductivity, optical loss, reflection, and plasma behavior are frequency regimes of one carrier response.</p>",
+    "heading": "Physical interpretation"
+   },
+   {
+    "body": "<p>The dc conductivity has siemens-per-meter units. For <i>ωτ&lt;&lt;1</i>, conductivity is nearly real. For <i>ωτ&gt;&gt;1</i>, carrier inertia dominates its phase. Passive damping gives nonnegative average <b><i>J</i></b> <i>·</i> <b><i>E</i></b>.</p>",
+    "heading": "Independent checks"
+   },
+   {
+    "body": "<p>Real metals have bands, interband transitions, multiple carriers, frequency-dependent scattering, surfaces, and nonlocal effects. Drude theory captures a broad free-carrier trend, not every spectral feature.</p>",
+    "heading": "Domain of validity"
+   },
+   {
+    "body": "<p>The Lorentz local-field correction for fixed bound dipoles should not be attached unchanged to freely moving conduction electrons.</p>",
+    "heading": "Common mistake",
+    "kind": "alert"
+   },
+   {
+    "body": "<p>Drude response connects dc transport with metallic reflectivity, terahertz loss, screening, and plasma optics.</p>",
+    "heading": "Applications"
+   }
+  ]
+ },
+ {
+  "id": "7",
+  "title": "Low-frequency and high-frequency approximations; the skin depth and the plasma frequency",
+  "page": 13,
+  "groups": [
+   {
+    "body": "<p>What simple propagation regimes emerge from Drude response, and what scales determine penetration or transparency?</p>"
+   },
+   {
+    "body": "<p>For a good conductor at low frequency, require <i>ωτ&lt;&lt;1</i> and <i>σ&gt;&gt;ε<sub>0</sub>ω</i>, with permeability near <i>μ<sub>0</sub></i>. Choose the root that decays into positive <i>z</i>. For a collisionless high-frequency approximation, require <i>ωτ&gt;&gt;1</i> and neglect damping to obtain <i>ε<sub>r</sub></i> approximately <i>1-ω<sub>p</sub><sup>2</sup>/ω<sup>2</sup></i>.</p><span class=\"fl-display\">\\delta =\\sqrt{\\frac2{\\mu_0  \\sigma \\omega }},\\quad k\\simeq\\frac{1+i}\\delta ,\\quad\\varepsilon_r\\simeq1-\\frac{\\omega _p^2}{\\omega ^2},\\quad\\omega _p=\\sqrt{\\frac{Ne^2}{m\\epsilon_0 }}</span>",
+    "heading": "Building the model"
+   },
+   {
+    "body": "<p>In the good-conductor limit the wave equation gives <i>k<sup>2</sup> ≈ iμ<sub>0</sub>σω</i>. The passive square root is <i>k=(1+i)/δ</i>, so amplitude decays as <i>e<sup>−z/δ</sup></i> while phase advances on the same scale. Thus skin depth decreases as the inverse square root of conductivity and angular frequency. In the collisionless limit, permittivity is real: below <i>ω<sub>p</sub></i> it is negative and a transverse bulk wave is evanescent; well above <i>ω<sub>p</sub></i> it is positive and approaches unity. Damping smooths the ideal threshold.</p>",
+    "heading": "Derivation"
+   },
+   {
+    "body": "<p>Skin effect is diffusion-like penetration from induction competing with ohmic current. Plasma frequency is the collective electron-inertia and electric-restoring scale. The two formulas describe distinct collisional and collisionless limits.</p>",
+    "heading": "Physical interpretation"
+   },
+   {
+    "body": "<p>Skin depth has length units and falls by <i>1/√(2)</i> when frequency doubles. Intensity decays as <i>e<sup>−2z/δ</sup></i>. For <i>ω&gt;&gt;ω<sub>p</sub></i>, <i>ε<sub>r</sub></i> tends to one. Near <i>ω<sub>p</sub></i>, even weak damping matters.</p>",
+    "heading": "Independent checks"
+   },
+   {
+    "body": "<p>Magnetic permeability, anomalous skin effect, nonlocal transport, finite thickness, roughness, and interband polarization change quantitative results. Real transparency need not begin exactly at the bare Drude threshold.</p>",
+    "heading": "Domain of validity"
+   },
+   {
+    "body": "<p>The low-frequency skin formula and high-frequency collisionless plasma formula cannot be used simultaneously without checking their different inequalities.</p>",
+    "heading": "Common mistake",
+    "kind": "alert"
+   },
+   {
+    "body": "<p>These limits guide shielding, waveguides, cavity plating, induction heating, plasma diagnosis, ultraviolet transparency, and plasmonic design.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/2-32T-15-23.webp\" alt=\"Metal Skin Plasma · phase + attenuation · a complex index advances phase while its imaginary part attenuates amplitude\"></button><figcaption>Collisional skin behavior and collisionless plasma behavior occupy distinct regimes.</figcaption></figure>",
+    "heading": "Applications"
+   }
+  ]
+ },
+ {
+  "id": "examples",
+  "title": "Worked examples and concept checks",
+  "page": 15,
+  "groups": [
+   {
+    "body": "<p><b>Problem.</b> Find <i>α(ω)</i> for one bound mode.</p><p><b>Plan.</b> Replace time derivatives using <i>e<sup>−iω t</sup></i>.</p><p><b>Solution.</b> The result is <i>α=q<sup>2</sup>/[ε<sub>0</sub>m(ω<sub>0</sub><sup>2</sup>-ω<sup>2</sup>-iγω)]</i>.</p><p><b>Interpretation.</b> The denominator combines restoring force, inertia, and loss.</p><p><b>Verification.</b> For <i>ω&gt;&gt;ω<sub>0</sub></i>, response scales as <i>-1/ω<sup>2</sup></i>.</p><p><b>Extension.</b> Reverse the phasor convention and every imaginary sign consistently.</p>",
+    "heading": "Worked Example 1 - Single damped resonance",
+    "kind": "example"
+   },
+   {
+    "body": "<p><b>Problem.</b> Find <i>χ=P/(ε<sub>0</sub>E)</i> from the Lorentz cavity.</p><p><b>Plan.</b> Insert <i>E<sub>loc</sub>=E+P/(3ε<sub>0</sub>)</i>.</p><p><b>Solution.</b> Collecting <i>P</i> gives <i>χ=Nα/(1-Nα/3)</i>.</p><p><b>Interpretation.</b> Neighboring fixed dipoles modify the microscopic drive.</p><p><b>Verification.</b> The dilute limit is <i>Nα</i>.</p><p><b>Extension.</b> Explain why a small denominator warns of model breakdown.</p>",
+    "heading": "Worked Example 2 - Local-field self-consistency",
+    "kind": "example"
+   },
+   {
+    "body": "<p><b>Problem.</b> Expand the dense index relation for <i>Nα&lt;&lt;1</i>.</p><p><b>Plan.</b> Expand susceptibility, then the square root.</p><p><b>Solution.</b> <i>ñ<sup>2</sup> ≈ 1+Nα</i>, so <i>n ≈ 1+Nα/2</i>.</p><p><b>Interpretation.</b> The dense theory contains the gas result.</p><p><b>Verification.</b> Omitted terms are second order.</p><p><b>Extension.</b> Estimate the density where the quadratic correction reaches one percent.</p>",
+    "heading": "Worked Example 3 - Rarefied-gas limit",
+    "kind": "example"
+   },
+   {
+    "body": "<p><b>Problem.</b> Verify charge conservation for polarization sources.</p><p><b>Plan.</b> Differentiate <i>ρ<sub>b</sub></i> and take the divergence of <b><i>J</i></b><i><sub>b</sub></i>.</p><p><b>Solution.</b> <i>∂<sub>t</sub>ρ<sub>b</sub>+</i> ∇ <i>·</i> <b><i>J</i></b><i><sub>b</sub>=-∂<sub>t</sub></i> ∇ <i>· P+</i> ∇ <i>·∂<sub>t</sub>P=0</i>.</p><p><b>Interpretation.</b> The bound sources are one consistent description.</p><p><b>Verification.</b> Smooth derivatives must commute.</p><p><b>Extension.</b> Integrate through an interface to find bound surface charge.</p>",
+    "heading": "Worked Example 4 - Bound-source continuity",
+    "kind": "example"
+   },
+   {
+    "body": "<p><b>Problem.</b> Find both e-folding lengths for extinction coefficient <i>κ</i>.</p><p><b>Plan.</b> Use the spatial phasor and then square amplitude.</p><p><b>Solution.</b> <i>L<sub>E</sub>=c/(κω)</i> and <i>L<sub>I</sub>=c/(2κω)</i>.</p><p><b>Interpretation.</b> Power attenuation has twice the exponent.</p><p><b>Verification.</b> Both diverge for <i>κ=0</i>.</p><p><b>Extension.</b> Write <i>β</i> using free-space wavelength.</p>",
+    "heading": "Worked Example 5 - Amplitude and intensity lengths",
+    "kind": "example"
+   },
+   {
+    "body": "<p><b>Problem.</b> Square <i>ñ=n+iκ</i>.</p><p><b>Plan.</b> Use ordinary complex algebra.</p><p><b>Solution.</b> <i>ε'<sub>r</sub>=n<sup>2</sup>-κ<sup>2</sup></i> and <i>ε''<sub>r</sub>=2nκ</i>.</p><p><b>Interpretation.</b> Phase and loss together determine permittivity.</p><p><b>Verification.</b> For zero extinction, <i>ε<sub>r</sub>=n<sup>2</sup></i>.</p><p><b>Extension.</b> Explain how passivity chooses the inverse square-root branch.</p>",
+    "heading": "Worked Example 6 - Permittivity from optical constants",
+    "kind": "example"
+   },
+   {
+    "body": "<p><b>Problem.</b> Components have <i>N<sub>1</sub>,α<sub>1</sub></i> and <i>N<sub>2</sub>,α<sub>2</sub></i>.</p><p><b>Plan.</b> Add polarizability densities before converting to index.</p><p><b>Solution.</b> <i>(ñ<sup>2</sup>-1)/(ñ<sup>2</sup>+2)=(N<sub>1</sub>α<sub>1</sub>+N<sub>2</sub>α<sub>2</sub>)/3</i>.</p><p><b>Interpretation.</b> Microscopic response, not index, is additive.</p><p><b>Verification.</b> Each pure limit is recovered.</p><p><b>Extension.</b> Describe how chemical association changes inferred polarizability.</p>",
+    "heading": "Worked Example 7 - Two-component mixture",
+    "kind": "example"
+   },
+   {
+    "body": "<p><b>Problem.</b> Find conductivity from density <i>N</i> and collision time <i>τ</i>.</p><p><b>Plan.</b> Use steady drift in a relaxation-time model.</p><p><b>Solution.</b> <i>σ<sub>0</sub>=Ne<sup>2</sup>τ/m</i>.</p><p><b>Interpretation.</b> Longer free-flight time gives more current.</p><p><b>Verification.</b> The result is positive for either carrier sign.</p><p><b>Extension.</b> Double the collision rate and predict conductivity.</p>",
+    "heading": "Worked Example 8 - Drude dc conductivity",
+    "kind": "example"
+   },
+   {
+    "body": "<p><b>Problem.</b> Frequency rises by a factor of nine.</p><p><b>Plan.</b> Use <i>δ ∝ ω<sup>−1/2</sup></i>.</p><p><b>Solution.</b> The new skin depth is one third of the old value.</p><p><b>Interpretation.</b> Faster fields stay nearer the surface.</p><p><b>Verification.</b> The trend agrees with inductive screening.</p><p><b>Extension.</b> Find the conductivity change that halves depth.</p>",
+    "heading": "Worked Example 9 - Skin-depth scaling",
+    "kind": "example"
+   },
+   {
+    "body": "<p><b>Problem.</b> Check dimensions of <i>2/(μ<sub>0</sub>σω)</i>.</p><p><b>Plan.</b> Recognize <i>1/(μ<sub>0</sub>σ)</i> as a magnetic diffusion coefficient.</p><p><b>Solution.</b> Division by angular frequency gives square meters, so the square root is a length.</p><p><b>Interpretation.</b> Dimensions expose missing frequency or permeability.</p><p><b>Verification.</b> Greater permeability reduces depth.</p><p><b>Extension.</b> Replace <i>μ<sub>0</sub></i> with a material permeability.</p>",
+    "heading": "Worked Example 10 - Skin-depth units",
+    "kind": "example"
+   },
+   {
+    "body": "<p><b>Problem.</b> Test propagation at <i>ω=ω<sub>p</sub>/2</i> without damping.</p><p><b>Plan.</b> Evaluate <i>1-ω<sub>p</sub><sup>2</sup>/ω<sup>2</sup></i>.</p><p><b>Solution.</b> <i>ε<sub>r</sub>=-3</i>, so the ideal transverse bulk wave is evanescent.</p><p><b>Interpretation.</b> Free carriers screen fields below their collective scale.</p><p><b>Verification.</b> At <i>2ω<sub>p</sub></i>, <i>ε<sub>r</sub>=3/4</i>.</p><p><b>Extension.</b> Add damping and explain threshold smoothing.</p>",
+    "heading": "Worked Example 11 - Plasma threshold",
+    "kind": "example"
+   },
+   {
+    "body": "<p><b>Problem.</b> A complex permittivity has two index roots.</p><p><b>Plan.</b> Inspect <i>e<sup>iñω z/c</sup></i>.</p><p><b>Solution.</b> Choose <i>Im ñ≥0</i> for a passive half-space entered in positive <i>z</i>.</p><p><b>Interpretation.</b> Boundary conditions select the physical branch.</p><p><b>Verification.</b> The other root grows into the half-space.</p><p><b>Extension.</b> Translate the rule to the lecture's sign convention.</p>",
+    "heading": "Worked Example 12 - Passive square root",
+    "kind": "example"
+   },
+   {
+    "body": "<p><b>Question.</b> Why is oscillator polarizability complex?</p>",
+    "heading": "Concept Check 1",
+    "kind": "check",
+    "answer": "<p><b>Answer.</b> Damping shifts response phase; the complex number records both stored and absorbed response.</p>"
+   },
+   {
+    "body": "<p><b>Question.</b> Which field drives a fixed molecule in dense isotropic matter?</p>",
+    "heading": "Concept Check 2",
+    "kind": "check",
+    "answer": "<p><b>Answer.</b> The Lorentz-cavity estimate is <i>E<sub>loc</sub>=E+P/(3ε<sub>0</sub>)</i>, not simply the macroscopic average.</p>"
+   },
+   {
+    "body": "<p><b>Question.</b> Where is bound charge in ∇ <i>· D=ρ<sub>f</sub></i>?</p>",
+    "heading": "Concept Check 3",
+    "kind": "check",
+    "answer": "<p><b>Answer.</b> It is included through <i>D=ε<sub>0</sub>E+P</i>, equivalent to <i>ρ<sub>b</sub>=-</i> ∇ <i>· P</i>.</p>"
+   },
+   {
+    "body": "<p><b>Question.</b> Does complex index imply a complex measured field?</p>",
+    "heading": "Concept Check 4",
+    "kind": "check",
+    "answer": "<p><b>Answer.</b> No. Physical fields are real; phasors encode amplitude, phase, and attenuation.</p>"
+   },
+   {
+    "body": "<p><b>Question.</b> Why not average component indexes in a mixture?</p>",
+    "heading": "Concept Check 5",
+    "kind": "check",
+    "answer": "<p><b>Answer.</b> Polarizability density adds, while index is a nonlinear function of that sum.</p>"
+   },
+   {
+    "body": "<p><b>Question.</b> What distinguishes skin effect from the plasma limit?</p>",
+    "heading": "Concept Check 6",
+    "kind": "check",
+    "answer": "<p><b>Answer.</b> Skin effect assumes collisional good conduction; the sharp plasma threshold assumes nearly collisionless response.</p>"
+   },
+   {
+    "body": "<p><b>Question.</b> Why can a metal become transparent far above its plasma frequency?</p>",
+    "heading": "Concept Check 7",
+    "kind": "check",
+    "answer": "<p><b>Answer.</b> Carrier inertia prevents free electrons from screening very rapid fields, so their response approaches zero.</p>"
+   }
+  ]
+ },
+ {
+  "id": "review",
+  "title": "Review and reference",
+  "page": 27,
+  "groups": [
+   {
+    "body": "<p>Complex response is phasor notation for real amplitude and phase, not complex physical charge. In dense fixed-dipole matter, a molecule responds to a local field rather than only the macroscopic average. Bound charge is included, not erased, when <i>D</i> is introduced. The relation <i>ñ<sup>2</sup>=ε<sub>r</sub></i> assumes negligible magnetic response. Passivity and boundary conditions fix the complex square-root branch, while the imaginary sign depends on time convention. Intensity decays with twice the amplitude exponent. Molecular polarizability density, not index, is additive in the mixture model. Low-frequency skin and high-frequency plasma approximations obey different inequalities. Drude theory is a controlled free-carrier model, not the full optical theory of every metal.</p>",
+    "heading": "Common mistake",
+    "kind": "alert"
+   },
+   {
+    "body": "<p>A damped microscopic mode produces complex frequency-dependent polarizability. Polarization creates bound charge <i>-</i> ∇ <i>· P</i> and current <i>∂<sub>t</sub>P</i>, or can be grouped into <i>D=ε<sub>0</sub>E+P</i>. Maxwell's equations yield <i>ñ<sup>2</sup>=1+χ</i> for a nonmagnetic isotropic wave. The Lorentz local field makes <i>χ=Nα/(1-Nα/3)</i> and produces Clausius-Mossotti. Complex index separates phase advance from exponential attenuation, with intensity carrying twice the amplitude exponent. In a mixture, polarizability densities add before nonlinear conversion to index. Drude carriers give complex conductivity and permittivity; the collisional limit produces <i>δ=√(2/(μ<sub>0</sub>σω))</i>, while the collisionless limit produces <i>ε<sub>r</sub>=1-ω<sub>p</sub><sup>2</sup>/ω<sup>2</sup></i> and a plasma threshold.</p>",
+    "heading": "Chapter summary",
+    "major": true
+   },
+   {
+    "heading": "Formula sheet",
+    "kind": "part",
+    "body": ""
+   },
+   {
+    "body": "<span class=\"fl-display\">\\alpha (\\omega )=\\frac{q^2}{\\epsilon_0 m}\\sum_s\\frac{f_s}{\\omega _{0s}^2-\\omega ^2-i\\gamma _s\\omega },\\quad\\mathbf P=\\epsilon_0  N\\alpha (\\omega )\\mathbf E_\\mathrm{loc}</span>",
+    "heading": "32-1 Polarization of matter"
+   },
+   {
+    "body": "<span class=\"fl-display\">\\rho _b=-\\nabla \\cdot \\mathbf P,\\quad\\mathbf J_b=\\frac{\\partial \\mathbf P}{\\partial t},\\quad\\nabla \\cdot \\mathbf D=\\rho _f,\\quad\\nabla \\times\\mathbf H=\\mathbf J_f+\\frac{\\partial \\mathbf D}{\\partial t}</span>",
+    "heading": "32-2 Maxwell's equations in a dielectric"
+   },
+   {
+    "body": "<span class=\"fl-display\">k^2=\\frac{\\omega ^2}{c^2}(1+\\chi ),\\quad\\widetilde n^2=\\varepsilon_r=1+\\chi ,\\quad\\frac{\\widetilde n^2-1}{\\widetilde n^2+2}=\\frac{N\\alpha }3</span>",
+    "heading": "32-3 Waves in a dielectric"
+   },
+   {
+    "body": "<span class=\"fl-display\">E(z)\\sim e^{-\\kappa\\omega  z/c}e^{in\\omega  z/c},\\quad I(z)=I_0e^{-\\beta  z},\\quad\\beta =\\frac{2\\kappa\\omega }c,\\quad\\varepsilon_r=(n+i\\kappa)^2</span>",
+    "heading": "32-4 The complex index of refraction"
+   },
+   {
+    "body": "<span class=\"fl-display\">\\frac{\\widetilde n^2-1}{\\widetilde n^2+2}=\\frac13\\sum_s N_s\\alpha _s,\\quad3\\frac{\\widetilde n^2-1}{\\widetilde n^2+2}=\\sum_s N_s\\alpha _s</span>",
+    "heading": "32-5 The index of a mixture"
+   },
+   {
+    "body": "<span class=\"fl-display\">\\sigma (\\omega )=\\frac{Ne^2\\tau }{m(1-i\\omega \\tau )},\\quad\\varepsilon_r(\\omega )=1+\\frac{i\\sigma (\\omega )}{\\epsilon_0 \\omega }=1-\\frac{\\omega _p^2}{\\omega (\\omega +i\\gamma )},\\quad\\omega _p^2=\\frac{Ne^2}{m\\epsilon_0 }</span>",
+    "heading": "32-6 Waves in metals"
+   },
+   {
+    "body": "<span class=\"fl-display\">\\delta =\\sqrt{\\frac2{\\mu_0  \\sigma \\omega }},\\quad k\\simeq\\frac{1+i}\\delta ,\\quad\\varepsilon_r\\simeq1-\\frac{\\omega _p^2}{\\omega ^2},\\quad\\omega _p=\\sqrt{\\frac{Ne^2}{m\\epsilon_0 }}</span>",
+    "heading": "32-7 Low-frequency and high-frequency approximations; the skin depth and the plasma frequency"
+   },
+   {
+    "body": "<ul><li><b>Atomic polarizability.</b> Frequency-dependent coefficient defined here by <i>p=ε<sub>0</sub>α E<sub>loc</sub></i>.</li><li><b>Oscillator strength.</b> Weight of a microscopic transition in a multi-resonance response.</li><li><b>Polarization.</b> Electric dipole moment per unit volume.</li><li><b>Bound charge.</b> Charge represented by <i>-</i> ∇ <i>· P</i>.</li><li><b>Polarization current.</b> Bound current density <i>∂ P/∂ t</i>.</li><li><b>Displacement field.</b> Macroscopic field <i>D=ε<sub>0</sub>E+P</i> used to track free charge.</li><li><b>Local field.</b> Microscopic field at a molecule, approximated by the Lorentz cavity in isotropic matter.</li><li><b>Clausius-Mossotti relation.</b> Self-consistent link between polarizability density and permittivity or index.</li><li><b>Complex index.</b> Index <i>n+iκ</i> encoding phase and attenuation in the declared convention.</li><li><b>Extinction coefficient.</b> Nonnegative <i>κ</i> controlling passive field decay.</li><li><b>Absorption coefficient.</b> Intensity decay rate <i>2κω/c</i>.</li><li><b>Lorentz-Lorenz function.</b> Nonlinear index combination <i>(n<sup>2</sup>-1)/(n<sup>2</sup>+2)</i>.</li><li><b>Drude model.</b> Relaxation-time model for mobile conduction carriers.</li><li><b>Complex conductivity.</b> Frequency-dependent current-to-field phasor ratio.</li><li><b>Skin depth.</b> Distance over which good-conductor field amplitude falls by <i>e<sup>−1</sup></i>.</li><li><b>Plasma frequency.</b> Collective carrier scale <i>√(Ne<sup>2</sup>/(mε<sub>0</sub>))</i>.</li><li><b>Passive branch.</b> Square-root choice producing decay into an absorbing half-space.</li></ul>",
+    "heading": "Glossary",
+    "major": true
+   }
+  ]
+ }
+]);

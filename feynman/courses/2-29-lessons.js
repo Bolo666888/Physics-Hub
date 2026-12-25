@@ -1,0 +1,466 @@
+Feynman.add('2-29', 'lessons', [
+ {
+  "id": "1",
+  "title": "Motion in a uniform electric or magnetic field",
+  "page": 3,
+  "groups": [
+   {
+    "body": "<p>How do uniform electric and magnetic fields differ in the way they change a charged particle's energy, momentum magnitude, and direction?</p>"
+   },
+   {
+    "body": "<p>Treat one test particle in prescribed uniform fields and neglect radiation, collisions, and the fields made by the particle. Use <i>d</i> <b><i>p</i></b> <i>/dt=q(</i> <b><i>E</i></b> <i>+</i> <b><i>v</i></b> <i>×</i> <b><i>B</i></b> <i>)</i>. A uniform electric field changes the momentum component along the field; a uniform magnetic field supplies force perpendicular to velocity.</p><span class=\"fl-display\">\\frac{d\\mathbf p}{dt}=q(\\mathbf E+\\mathbf v\\times\\mathbf B),\\quad R=\\frac{p_\\perp}{|q|B},\\quad\\omega _c=\\frac{|q|B}{\\gamma  m}</span>",
+    "heading": "Building the model"
+   },
+   {
+    "body": "<p>For <b><i>E</i></b> <i>=0</i>, dot the force equation with velocity: magnetic power is zero, so speed and <i>γ</i> remain constant. The perpendicular momentum rotates. Equating magnetic force magnitude <i>|q|v<sub>⊥</sub> B</i> with the rate <i>v<sub>⊥</sub> p<sub>⊥</sub> /R</i> gives <i>R=p<sub>⊥</sub> /(|q|B)</i>. A parallel velocity component is unchanged, producing a helix. In a uniform electric field, <i>dp<sub>∥</sub> /dt=qE</i>; at high energy, momentum remains linear in time while velocity approaches <i>c</i>.</p>",
+    "heading": "Derivation"
+   },
+   {
+    "body": "<p>Magnetic curvature is a momentum measurement because radius depends on <i>p</i>, not merely on speed. Charge sign determines the sense of rotation; charge magnitude and momentum determine radius. Electric fields do work, while static magnetic fields redirect momentum without changing kinetic energy.</p>",
+    "heading": "Physical interpretation"
+   },
+   {
+    "body": "<p>The radius has length units. Reversing <i>q</i> reverses curvature but not radius magnitude. Let <i>B→0</i> and the radius tends to infinity. A helical pitch is <i>v<sub>∥</sub></i> times the cyclotron period.</p>",
+    "heading": "Independent checks"
+   },
+   {
+    "body": "<p>Synchrotron radiation, collisions, spatial gradients, and collective fields are neglected. Nonrelativistic <i>ω<sub>c</sub>=|q|B/m</i> must be replaced by the <i>γ</i>-dependent expression at high energy.</p>",
+    "heading": "Domain of validity"
+   },
+   {
+    "body": "<p>A magnetic field does not generally accelerate a particle in the sense of changing speed, but it does change the velocity vector and therefore supplies centripetal acceleration.</p>",
+    "heading": "Common mistake",
+    "kind": "alert"
+   },
+   {
+    "body": "<p>Uniform-field trajectories underlie mass spectrometers, cyclotrons, tracking detectors, velocity selectors, and the interpretation of charged-particle images.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/2-29T-05-13.webp\" alt=\"Uniform Field Trajectories · uniform electric and magnetic fields generate canonical trajectories\"></button><figcaption>Uniform electric and magnetic fields generate acceleration, circles, and helices with distinct energy behavior.</figcaption></figure>",
+    "heading": "Applications"
+   }
+  ]
+ },
+ {
+  "id": "2",
+  "title": "Momentum analysis",
+  "page": 5,
+  "groups": [
+   {
+    "body": "<p>How can a uniform magnetic field sort particles by momentum while also reducing sensitivity to their initial direction?</p>"
+   },
+   {
+    "body": "<p>Particles enter a finite uniform-field region perpendicular to the field. A <i>180<sup>°</sup></i> spectrometer uses semicircular orbits. The detector position is related to diameter, and small angular spreads can refocus near the opposite boundary because circles of equal radius share a geometrical crossing property.</p><span class=\"fl-display\">p=|q|BR,\\quad x=2R,\\quad p=\\frac{|q|Bx}2,\\quad\\frac{\\Delta p}p\\approx\\frac{\\Delta x}x</span>",
+    "heading": "Building the model"
+   },
+   {
+    "body": "<p>The curvature relation turns momentum into radius. For normal entry followed by a half orbit, displacement along the boundary is the diameter <i>x=2R</i>. Differentiating <i>p=|q|Bx/2</i> gives the first-order resolution relation when field and charge are known. Rays with the same <i>p</i> but nearby entrance angles trace equal-radius circles whose endpoints cluster near the same image point: direction focusing and momentum dispersion are different properties.</p>",
+    "heading": "Derivation"
+   },
+   {
+    "body": "<p>A spectrometer maps an invisible dynamical quantity to a measurable coordinate. Finite detector width, field nonuniformity, multiple scattering, energy loss, and entrance geometry determine the actual momentum resolution.</p>",
+    "heading": "Physical interpretation"
+   },
+   {
+    "body": "<p>Doubling <i>B</i> at fixed momentum halves radius. Opposite charges curve to opposite sides. A zero-width detector and perfectly known field would not remove scattering or source-size limitations.</p>",
+    "heading": "Independent checks"
+   },
+   {
+    "body": "<p>The simple expression assumes a sharply bounded uniform field, perpendicular motion, negligible material, and a planar orbit. Real instruments require field maps and trajectory fitting.</p>",
+    "heading": "Domain of validity"
+   },
+   {
+    "body": "<p>Focusing particles of equal momentum from different angles does not mean particles of different momenta arrive together; momentum dispersion remains the analyzer's purpose.</p>",
+    "heading": "Common mistake",
+    "kind": "alert"
+   },
+   {
+    "body": "<p>The same geometry is used in magnetic spectrometers and provides the conceptual basis for reconstructing momentum from curvature in modern particle detectors.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/2-29T-06-17.webp\" alt=\"Momentum Analysis · p · momentum space separates speed changes from direction changes\"></button><figcaption>A half-circle spectrometer maps momentum to detector position while refocusing angle spread.</figcaption></figure>",
+    "heading": "Applications"
+   }
+  ]
+ },
+ {
+  "id": "3",
+  "title": "An electrostatic lens",
+  "page": 7,
+  "groups": [
+   {
+    "body": "<p>How can an axially symmetric electric field focus charged particles even though the main field accelerates them along the axis?</p>"
+   },
+   {
+    "body": "<p>Near an axis with cylindrical symmetry and no local charge, ∇ <i>·</i> <b><i>E</i></b> <i>=0</i>. If axial field <i>E<sub>z</sub></i> changes with <i>z</i>, a small radial component must appear. In the paraxial approximation, <i>E<sub>r</sub>≈-(r/2) dE<sub>z</sub>/dz</i>. A particle crosses entrance and exit fringe fields while its axial speed changes.</p><span class=\"fl-display\">E_r\\simeq-\\frac r2\\frac{dE_z}{dz},\\quad\\Delta p_r=q\\int E_r\\,dt</span>",
+    "heading": "Building the model"
+   },
+   {
+    "body": "<p>Expand the radial field near the axis as <i>E<sub>r</sub>=Cr</i>. Cylindrical divergence gives <i>2C+∂ E<sub>z</sub>/∂ z=0</i>, producing the radial relation. At the entrance and exit, radial impulses have opposite signs in space, but their time weights differ because the particle speed differs. The impulses therefore need not cancel. With suitable electrode potentials their net effect bends paraxial trajectories toward the axis.</p>",
+    "heading": "Derivation"
+   },
+   {
+    "body": "<p>Focusing comes from fringe geometry and changing transit speed, not from a uniform axial field. Electrostatic lenses conserve total energy only when source and detector potentials are the same; within the lens, kinetic and potential energy exchange.</p>",
+    "heading": "Physical interpretation"
+   },
+   {
+    "body": "<p>The radial field vanishes on axis and changes sign across it. If <i>E<sub>z</sub></i> is spatially constant, the paraxial radial field vanishes. Reversing both particle charge and all electrode potentials preserves the force pattern.</p>",
+    "heading": "Independent checks"
+   },
+   {
+    "body": "<p>The linear relation holds near the axis in a charge-free, axially symmetric region. Large angles produce aberrations; space charge and time-varying fields require additional terms.</p>",
+    "heading": "Domain of validity"
+   },
+   {
+    "body": "<p>Entrance and exit radial fields are not guaranteed to cancel because the particle traverses them at different speeds and with different axial momentum.</p>",
+    "heading": "Common mistake",
+    "kind": "alert"
+   },
+   {
+    "body": "<p>Electrostatic einzel lenses and electron-optical columns use this mechanism to collimate or image charged beams.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/2-29T-08-16.webp\" alt=\"Electrostatic Lens · equipotential curvature focuses charged-particle rays\"></button><figcaption>Axial electric-field gradients require radial fringe fields that supply lens impulses.</figcaption></figure>",
+    "heading": "Applications"
+   }
+  ]
+ },
+ {
+  "id": "4",
+  "title": "A magnetic lens",
+  "page": 8,
+  "groups": [
+   {
+    "body": "<p>How does an axially symmetric magnetic fringe field generate both rotation and radial focusing?</p>"
+   },
+   {
+    "body": "<p>A localized axial field <i>B<sub>z</sub>(z)</i> has a small radial fringe component <i>B<sub>r</sub> ≈ -(r/2)dB<sub>z</sub>/dz</i> near the axis. An entering particle first acquires azimuthal velocity from <i>q</i> <b><i>v</i></b> <i>×</i> <b><i>B</i></b>; that azimuthal motion then crosses the strong axial field and receives a radial force.</p><span class=\"fl-display\">B_r\\simeq-\\frac r2\\frac{dB_z}{dz},\\quad F_r=qv_\\phi  B_z,\\quad\\frac1f\\propto\\frac{q^2}{p_z^2}\\int B_z^2\\,dz</span>",
+    "heading": "Building the model"
+   },
+   {
+    "body": "<p>Use ∇ <i>·</i> <b><i>B</i></b> <i>=0</i> to obtain the radial fringe field. The axial velocity crossed with <i>B<sub>r</sub></i> creates an azimuthal impulse whose sign depends on charge. Inside the strong axial field, the resulting azimuthal velocity crossed with <i>B<sub>z</sub></i> produces an inward radial force. Because both stages contain <i>q</i>, the leading focusing strength depends on <i>q<sup>2</sup></i>, while the beam image also rotates.</p>",
+    "heading": "Derivation"
+   },
+   {
+    "body": "<p>A magnetic lens is not simply a bent trajectory. Its fringe field creates the transverse motion that the axial field converts into focusing. Larger longitudinal momentum weakens the angular deflection.</p>",
+    "heading": "Physical interpretation"
+   },
+   {
+    "body": "<p>The on-axis ray remains on axis. Reversing magnet polarity reverses rotation but leaves leading focusing direction unchanged. Turning off the fringe gradient eliminates the lens action.</p>",
+    "heading": "Independent checks"
+   },
+   {
+    "body": "<p>The displayed focal scaling is paraxial and schematic; exact coefficients depend on field profile and relativistic momentum. Strong lenses exhibit spherical and chromatic aberration.</p>",
+    "heading": "Domain of validity"
+   },
+   {
+    "body": "<p>A purely uniform axial field makes off-axis helical motion but does not by itself provide the entrance-to-exit imaging action of a localized magnetic lens.</p>",
+    "heading": "Common mistake",
+    "kind": "alert"
+   },
+   {
+    "body": "<p>Magnetic lenses dominate electron microscopes and many beam-transport systems because strong axial fields can focus high-energy electrons without electrodes in the beam path.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/2-29T-10-15.webp\" alt=\"Magnetic Lens Microscope · a solenoidal field rotates and focuses the beam\"></button><figcaption>A solenoidal fringe generates rotation and a second Lorentz force focuses the beam.</figcaption></figure>",
+    "heading": "Applications"
+   }
+  ]
+ },
+ {
+  "id": "5",
+  "title": "The electron microscope",
+  "page": 10,
+  "groups": [
+   {
+    "body": "<p>Why does the short de Broglie wavelength of energetic electrons promise extraordinary resolution, and why do real lens aberrations limit that promise?</p>"
+   },
+   {
+    "body": "<p>Treat electron imaging by wave optics with de Broglie wavelength <i>λ=h/p</i>. A finite lens semi-angle <i>θ</i> produces diffraction scale <i>δ~λ/sinθ</i>. Real rotationally symmetric electrostatic or magnetic lenses also have spherical and chromatic aberrations.</p><span class=\"fl-display\">\\lambda =\\frac hp,\\quad\\delta _\\mathrm{diff}\\sim\\frac\\lambda {\\sin \\theta },\\quad\\delta _\\mathrm{sph}\\sim C_s\\theta ^3</span>",
+    "heading": "Building the model"
+   },
+   {
+    "body": "<p>Increasing electron momentum shortens wavelength. Increasing aperture angle improves diffraction resolution, but rays far from the axis receive different focal power and increase spherical-aberration blur. Balancing terms gives an optimum angle rather than simply opening the aperture indefinitely. Energy spread adds chromatic blur because focal length depends on momentum.</p>",
+    "heading": "Derivation"
+   },
+   {
+    "body": "<p>Resolution is determined by a competition among wavelength, aperture, coherence, lens aberrations, specimen scattering, vibration, and detector performance. A tiny wavelength is necessary but not sufficient for atomic imaging.</p>",
+    "heading": "Physical interpretation"
+   },
+   {
+    "body": "<p>The diffraction term decreases with angle while the spherical term grows strongly. Better energy stability reduces chromatic blur. A lens correction system can change the historical limitation without changing the underlying wave principle.</p>",
+    "heading": "Independent checks"
+   },
+   {
+    "body": "<p>Simple formulas are scaling relations. Modern aberration-corrected microscopes surpass historical performance and require quantum scattering and detailed electron optics.</p>",
+    "heading": "Domain of validity"
+   },
+   {
+    "body": "<p>Electron microscopes do not resolve atoms merely because electron wavelength is small; usable information must pass through an aberration-controlled optical system with adequate signal.</p>",
+    "heading": "Common mistake",
+    "kind": "alert"
+   },
+   {
+    "body": "<p>The tradeoffs guide aperture selection, accelerating voltage, aberration correction, specimen preparation, and interpretation of electron images.</p>",
+    "heading": "Applications"
+   }
+  ]
+ },
+ {
+  "id": "6",
+  "title": "Accelerator guide fields",
+  "page": 11,
+  "groups": [
+   {
+    "body": "<p>How can a slightly nonuniform bending field keep particles near a desired circular orbit in both radial and vertical directions?</p>"
+   },
+   {
+    "body": "<p>Let the vertical guide field vary slowly with design radius. Following the lecture's sign convention, define <i>n=(r/B)dB/dr</i>. Radial curvature responds to field strength, while Maxwell's curl-free condition in the vacuum aperture links radial gradient to transverse field components that act vertically.</p><span class=\"fl-display\">n=\\frac rB\\frac{dB}{dr},\\quad\\text{weak focusing stability}\\quad-1&lt;n&lt;0</span>",
+    "heading": "Building the model"
+   },
+   {
+    "body": "<p>A displaced orbit sees a changed field and changed required curvature. Linearizing shows radial restoration for <i>n&gt;-1</i>. In the aperture, <i>∂ B<sub>x</sub>/∂ z=∂ B<sub>z</sub>/∂ x</i> makes a decreasing field with radius produce a horizontal component above and below the median plane; the Lorentz force then restores vertical displacement when <i>n&lt;0</i>. Both requirements give the interval. Many modern texts define field index with the opposite sign; the definition must accompany every inequality.</p>",
+    "heading": "Derivation"
+   },
+   {
+    "body": "<p>Weak focusing uses one gentle gradient to stabilize two transverse directions. It illustrates a general constraint: field geometry that focuses one coordinate can defocus another, so Maxwell equations must be included in beam design.</p>",
+    "heading": "Physical interpretation"
+   },
+   {
+    "body": "<p>A uniform field has <i>n=0</i>: it has marginal vertical confinement in this ideal analysis. Switching sign conventions without switching the inequalities gives a false result.</p>",
+    "heading": "Independent checks"
+   },
+   {
+    "body": "<p>Linear stability applies to small oscillations around a design orbit. Edge focusing, nonlinear multipoles, acceleration, resonance, and alignment errors require a full lattice model.</p>",
+    "heading": "Domain of validity"
+   },
+   {
+    "body": "<p>The field index is not meaningful without its sign convention. The lecture uses <i>+(r/B)dB/dr</i>, whereas accelerator texts often use its negative.</p>",
+    "heading": "Common mistake",
+    "kind": "alert"
+   },
+   {
+    "body": "<p>Guide-field gradients determine betatron oscillations, aperture requirements, and stability margins in circular accelerators.</p>",
+    "heading": "Applications"
+   }
+  ]
+ },
+ {
+  "id": "7",
+  "title": "Alternating-gradient focusing",
+  "page": 13,
+  "groups": [
+   {
+    "body": "<p>How can alternating a focusing quadrupole with a defocusing quadrupole yield net focusing in both transverse planes?</p>"
+   },
+   {
+    "body": "<p>Near the axis, a quadrupole field is linear in displacement. It focuses one transverse coordinate while defocusing the orthogonal one. A sequence separated by drifts is described by linear transfer matrices; stability requires bounded repeated motion.</p><span class=\"fl-display\">M_\\mathrm{cell}=M_D M_\\mathrm{drift}M_F M_\\mathrm{drift},\\quad|\\operatorname{Tr} M_\\mathrm{cell}|&lt;2</span>",
+    "heading": "Building the model"
+   },
+   {
+    "body": "<p>A particle entering the focusing element with displacement receives an inward kick and reaches the defocusing element closer to the axis, so the outward kick is weaker. In the orthogonal plane the first element defocuses, increasing displacement before the second element focuses, so the later inward kick is stronger. Thin-lens matrices make this asymmetry quantitative. Repeating cells is stable when eigenvalues lie on the unit circle, equivalent to the trace condition for a unit-determinant two-by-two matrix.</p>",
+    "heading": "Derivation"
+   },
+   {
+    "body": "<p>Strong focusing is a dynamical sequence, not the sum of two static focal powers. Order, spacing, momentum, and gradient determine phase advance and stability. The alternating system can confine an ensemble without feedback on individual particles.</p>",
+    "heading": "Physical interpretation"
+   },
+   {
+    "body": "<p>Interchanging quadrupole polarity swaps horizontal and vertical roles. Excessive gradient or spacing can violate the trace condition and make amplitudes grow. Magnetic quadrupoles do no net work.</p>",
+    "heading": "Independent checks"
+   },
+   {
+    "body": "<p>The thin-lens and linear approximations neglect fringe fields, sextupoles, chromaticity, coupling, and collective effects. Real lattices use periodic optics calculations and correction magnets.</p>",
+    "heading": "Domain of validity"
+   },
+   {
+    "body": "<p>One cannot conclude that equal focusing and defocusing cancel; the particle reaches the two elements with different positions and angles.</p>",
+    "heading": "Common mistake",
+    "kind": "alert"
+   },
+   {
+    "body": "<p>Alternating-gradient lattices make modern synchrotrons and transport lines compact by providing strong confinement in both transverse planes.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/2-29T-14-16.webp\" alt=\"Accelerator Focusing · alternating lenses can focus in both transverse planes\"></button><figcaption>Weak and alternating-gradient lattices stabilize transverse accelerator motion.</figcaption></figure>",
+    "heading": "Applications"
+   }
+  ]
+ },
+ {
+  "id": "8",
+  "title": "Motion in crossed electric and magnetic fields",
+  "page": 14,
+  "groups": [
+   {
+    "body": "<p>What universal drift and superposed cyclotron motion occur when uniform electric and magnetic fields are perpendicular?</p>"
+   },
+   {
+    "body": "<p>Take <b><i>E</i></b> <i>perpendicular to</i> <b><i>B</i></b>, uniform and time independent. Decompose velocity into a constant drift plus a velocity relative to that drift. Choose the drift so the electric and magnetic forces cancel for the constant part.</p><span class=\"fl-display\">\\mathbf v_d=\\frac{\\mathbf E\\times\\mathbf B}{B^2},\\quad\\mathbf v=\\mathbf v_d+\\mathbf u,\\quad m\\frac{d\\mathbf u}{dt}=q\\mathbf u\\times\\mathbf B</span>",
+    "heading": "Building the model"
+   },
+   {
+    "body": "<p>Insert the decomposition into the Lorentz equation. Setting <b><i>E</i></b> <i>+</i> <b><i>v</i></b><i><sub>d</sub>×</i> <b><i>B</i></b> <i>=0</i> gives the cross-field drift. The remaining equation is ordinary cyclotron motion about a guiding center translating at <b><i>v</i></b><i><sub>d</sub></i>. Depending on initial velocity, the laboratory path is cycloidal, trochoidal, or a drifting circle.</p>",
+    "heading": "Derivation"
+   },
+   {
+    "body": "<p>The drift is independent of particle mass and charge sign; opposite charges gyrate in opposite senses around guiding centers that move together. A velocity selector uses the same cancellation condition for particles with a chosen speed and direction.</p>",
+    "heading": "Physical interpretation"
+   },
+   {
+    "body": "<p>The drift is perpendicular to both fields and has speed <i>E/B</i>. Substituting it into the force verifies cancellation. If <i>E→0</i>, only circular or helical motion remains.</p>",
+    "heading": "Independent checks"
+   },
+   {
+    "body": "<p>The result assumes uniform perpendicular fields and neglects relativistic corrections. Field gradients, collisions, and time dependence introduce polarization and gradient drifts.</p>",
+    "heading": "Domain of validity"
+   },
+   {
+    "body": "<p>Electric force does not continuously increase energy in the ideal drift frame; the particle's relative cyclotron energy is constant while the guiding center translates.</p>",
+    "heading": "Common mistake",
+    "kind": "alert"
+   },
+   {
+    "body": "<p>Crossed fields appear in velocity selectors, plasma drifts, Hall physics, mass filters, and magnetized-particle transport.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/2-29T-16-22.webp\" alt=\"Crossed Fields Drift · crossed fields produce a drift perpendicular to both fields\"></button><figcaption>Cyclotron motion about a guiding center combines with charge-independent crossed-field drift.</figcaption></figure>",
+    "heading": "Applications"
+   }
+  ]
+ },
+ {
+  "id": "examples",
+  "title": "Worked examples and concept checks",
+  "page": 16,
+  "groups": [
+   {
+    "body": "<p><b>Problem.</b> A singly charged particle with momentum <i>p</i> enters perpendicular to uniform <i>B</i>. Find orbit radius.</p><p><b>Plan.</b> Use curvature without assuming nonrelativistic momentum.</p><p><b>Solution.</b> <i>R=p/(|q|B)</i>.</p><p><b>Interpretation.</b> The relation remains valid relativistically because <i>p=γ mv</i>.</p><p><b>Verification.</b> Increasing field tightens curvature.</p><p><b>Extension.</b> Determine curvature sense from the sign of charge.</p>",
+    "heading": "Worked Example 1 - Radius from momentum",
+    "kind": "example"
+   },
+   {
+    "body": "<p><b>Problem.</b> A particle has <i>v<sub>∥</sub></i> and <i>p<sub>⊥</sub></i> in uniform <i>B</i>.</p><p><b>Plan.</b> Combine cyclotron period with unchanged parallel motion.</p><p><b>Solution.</b> <i>R=p<sub>⊥</sub> /(|q|B)</i> and pitch <i>h=v<sub>∥</sub> (2πγ m/|q|B)</i>.</p><p><b>Interpretation.</b> Parallel and perpendicular motions separate.</p><p><b>Verification.</b> Pitch vanishes when <i>v<sub>∥</sub> =0</i>.</p><p><b>Extension.</b> Compare positive and negative charges.</p>",
+    "heading": "Worked Example 2 - Helix pitch",
+    "kind": "example"
+   },
+   {
+    "body": "<p><b>Problem.</b> A detector lies distance <i>x</i> from the entrance along the field boundary.</p><p><b>Plan.</b> Identify <i>x</i> as orbit diameter.</p><p><b>Solution.</b> <i>p=|q|Bx/2</i>.</p><p><b>Interpretation.</b> Position becomes a calibrated momentum coordinate.</p><p><b>Verification.</b> Opposite signs appear on opposite sides.</p><p><b>Extension.</b> Propagate detector-width uncertainty.</p>",
+    "heading": "Worked Example 3 - Semicircle spectrometer",
+    "kind": "example"
+   },
+   {
+    "body": "<p><b>Problem.</b> Near the axis, axial field varies as <i>E<sub>z</sub>(z)</i>. Find leading radial field.</p><p><b>Plan.</b> Apply cylindrical divergence in charge-free space.</p><p><b>Solution.</b> <i>E<sub>r</sub>=-(r/2)dE<sub>z</sub>/dz</i>.</p><p><b>Interpretation.</b> Axial variation necessarily produces transverse fringe field.</p><p><b>Verification.</b> The field vanishes at <i>r=0</i>.</p><p><b>Extension.</b> Predict the sign at an increasing axial field.</p>",
+    "heading": "Worked Example 4 - Paraxial electrostatic fringe",
+    "kind": "example"
+   },
+   {
+    "body": "<p><b>Problem.</b> A localized solenoid lens has its current reversed.</p><p><b>Plan.</b> Track both stages of the Lorentz force.</p><p><b>Solution.</b> Azimuthal rotation reverses, but the second force also reverses, leaving leading radial focusing inward.</p><p><b>Interpretation.</b> Focusing strength is even in field polarity.</p><p><b>Verification.</b> It scales with <i>B<sub>z</sub><sup>2</sup></i>.</p><p><b>Extension.</b> Explain what observable still changes sign.</p>",
+    "heading": "Worked Example 5 - Magnetic-lens polarity reversal",
+    "kind": "example"
+   },
+   {
+    "body": "<p><b>Problem.</b> Use <i>δ=A/θ+C<sub>s</sub>θ<sup>3</sup></i> as a schematic resolution model.</p><p><b>Plan.</b> Differentiate with respect to angle.</p><p><b>Solution.</b> The optimum satisfies <i>A/θ<sup>2</sup>=3C<sub>s</sub>θ<sup>2</sup></i>, so <i>θ<sub>opt</sub>=(A/3C<sub>s</sub>)<sup>1/4</sup></i>.</p><p><b>Interpretation.</b> Maximum aperture is not automatically best.</p><p><b>Verification.</b> Both limiting angles give large blur.</p><p><b>Extension.</b> Add a chromatic term.</p>",
+    "heading": "Worked Example 6 - Diffraction-aberration tradeoff",
+    "kind": "example"
+   },
+   {
+    "body": "<p><b>Problem.</b> The lecture defines <i>n=(r/B)dB/dr</i>. State the stable interval.</p><p><b>Plan.</b> Combine radial and vertical conditions.</p><p><b>Solution.</b> Radial stability requires <i>n&gt;-1</i>; vertical stability requires <i>n&lt;0</i>; hence <i>-1&lt;n&lt;0</i>.</p><p><b>Interpretation.</b> The sign is opposite to a common modern convention.</p><p><b>Verification.</b> Write the definition beside the inequality.</p><p><b>Extension.</b> Convert to <i>n<sub>conv</sub>=-(r/B)dB/dr</i>.</p>",
+    "heading": "Worked Example 7 - Weak-focusing sign convention",
+    "kind": "example"
+   },
+   {
+    "body": "<p><b>Problem.</b> Explain qualitatively why a focusing-defocusing pair need not cancel.</p><p><b>Plan.</b> Compare displacement at the two lenses.</p><p><b>Solution.</b> The first kick changes the displacement at which the second kick acts, so their magnitudes differ and the cell can be stable.</p><p><b>Interpretation.</b> Sequence and drift are essential.</p><p><b>Verification.</b> Zero spacing would change the conclusion.</p><p><b>Extension.</b> Use a transfer-matrix trace to test a chosen spacing.</p>",
+    "heading": "Worked Example 8 - Thin-lens FODO cell",
+    "kind": "example"
+   },
+   {
+    "body": "<p><b>Problem.</b> Uniform perpendicular fields have magnitudes <i>E</i> and <i>B</i>. Find guiding-center drift.</p><p><b>Plan.</b> Set constant-force part to zero.</p><p><b>Solution.</b> <b><i>v</i></b><i><sub>d</sub>=</i> <b><i>E</i></b> <i>×</i> <b><i>B</i></b> <i>/B<sup>2</sup></i>, with speed <i>E/B</i>.</p><p><b>Interpretation.</b> The drift is charge and mass independent.</p><p><b>Verification.</b> Substitute into <b><i>E</i></b> <i>+</i> <b><i>v</i></b><i><sub>d</sub>×</i> <b><i>B</i></b> <i>=0</i>.</p><p><b>Extension.</b> Describe opposite-charge trajectories.</p>",
+    "heading": "Worked Example 9 - Crossed-field drift",
+    "kind": "example"
+   },
+   {
+    "body": "<p><b>Problem.</b> A straight beam crosses perpendicular electric and magnetic fields without deflection.</p><p><b>Plan.</b> Balance electric and magnetic forces vectorially.</p><p><b>Solution.</b> The selected velocity satisfies <b><i>E</i></b> <i>+</i> <b><i>v</i></b> <i>×</i> <b><i>B</i></b> <i>=0</i>; for orthogonal geometry <i>v=E/B</i>.</p><p><b>Interpretation.</b> Particles with other speeds deflect.</p><p><b>Verification.</b> Charge magnitude cancels.</p><p><b>Extension.</b> Reverse both fields and predict the selected beam.</p>",
+    "heading": "Worked Example 10 - Velocity selector",
+    "kind": "example"
+   },
+   {
+    "body": "<p><b>Question.</b> Can a static magnetic field change a particle's kinetic energy?</p>",
+    "heading": "Concept Check 1",
+    "kind": "check",
+    "answer": "<p><b>Answer.</b> No. Its force is perpendicular to velocity, so magnetic power <i>q</i> <b><i>v</i></b> <i>·(</i> <b><i>v</i></b> <i>×</i> <b><i>B</i></b> <i>)</i> is zero.</p>"
+   },
+   {
+    "body": "<p><b>Question.</b> Why is curvature a momentum analyzer?</p>",
+    "heading": "Concept Check 2",
+    "kind": "check",
+    "answer": "<p><b>Answer.</b> The radius is <i>p<sub>⊥</sub> /(|q|B)</i>, valid even when <i>p≠ mv</i>.</p>"
+   },
+   {
+    "body": "<p><b>Question.</b> Why can two opposite electrostatic fringe impulses fail to cancel?</p>",
+    "heading": "Concept Check 3",
+    "kind": "check",
+    "answer": "<p><b>Answer.</b> The particle crosses them with different speeds and axial momenta.</p>"
+   },
+   {
+    "body": "<p><b>Question.</b> What changes when a solenoid lens polarity reverses?</p>",
+    "heading": "Concept Check 4",
+    "kind": "check",
+    "answer": "<p><b>Answer.</b> Image rotation reverses, while leading focusing remains inward.</p>"
+   },
+   {
+    "body": "<p><b>Question.</b> Why does equal focusing and defocusing not necessarily cancel?</p>",
+    "heading": "Concept Check 5",
+    "kind": "check",
+    "answer": "<p><b>Answer.</b> The intervening drift changes the displacement at which the second force acts.</p>"
+   },
+   {
+    "body": "<p><b>Question.</b> Do positive and negative particles share the same <b><i>E</i></b> <i>×</i> <b><i>B</i></b> drift?</p>",
+    "heading": "Concept Check 6",
+    "kind": "check",
+    "answer": "<p><b>Answer.</b> Yes. Their gyro senses differ, but the guiding-center drift is independent of charge sign.</p>"
+   }
+  ]
+ },
+ {
+  "id": "review",
+  "title": "Review and reference",
+  "page": 28,
+  "groups": [
+   {
+    "body": "<p>Magnetic force changes velocity direction without doing work, so saying it causes acceleration is compatible with constant speed. Orbit radius depends on momentum, not always <i>mv</i>. Electrostatic and magnetic lenses focus through fringe-field geometry; a uniform axial field alone is not the complete lens. Short electron wavelength does not guarantee resolution when aperture, aberration, coherence, and signal intervene. Field-index inequalities are meaningless without their sign convention. Alternating focusing and defocusing do not cancel as scalars because the intervening motion changes where each kick acts. Crossed-field drift must be separated from charge-dependent gyration.</p>",
+    "heading": "Common mistake",
+    "kind": "alert"
+   },
+   {
+    "body": "<p>The Lorentz force gives <i>R=p<sub>⊥</sub> /(|q|B)</i>, allowing magnetic curvature to measure momentum even relativistically. Semicircle geometry maps momentum to position and can refocus entrance angles. Near an axis, Maxwell equations require radial fringe fields when axial electric or magnetic fields vary; these fringes create lens impulses, with a solenoid lens producing both rotation and focusing. Electron resolution balances de Broglie wavelength against finite aperture and aberrations. Accelerator guide gradients provide weak focusing only in a sign-convention-dependent stability interval, while quadrupole sequences achieve strong alternating-gradient focusing when their transfer matrix is stable. In perpendicular uniform fields, all charged particles share <b><i>E</i></b> <i>×</i> <b><i>B</i></b> <i>/B<sup>2</sup></i> guiding-center drift while gyrating in charge-dependent senses.</p>",
+    "heading": "Chapter summary",
+    "major": true
+   },
+   {
+    "heading": "Formula sheet",
+    "kind": "part",
+    "body": ""
+   },
+   {
+    "body": "<span class=\"fl-display\">\\frac{d\\mathbf p}{dt}=q(\\mathbf E+\\mathbf v\\times\\mathbf B),\\quad R=\\frac{p_\\perp}{|q|B},\\quad\\omega _c=\\frac{|q|B}{\\gamma  m}</span>",
+    "heading": "29-1 Motion in a uniform electric or magnetic field"
+   },
+   {
+    "body": "<span class=\"fl-display\">p=|q|BR,\\quad x=2R,\\quad p=\\frac{|q|Bx}2,\\quad\\frac{\\Delta p}p\\approx\\frac{\\Delta x}x</span>",
+    "heading": "29-2 Momentum analysis"
+   },
+   {
+    "body": "<span class=\"fl-display\">E_r\\simeq-\\frac r2\\frac{dE_z}{dz},\\quad\\Delta p_r=q\\int E_r\\,dt</span>",
+    "heading": "29-3 An electrostatic lens"
+   },
+   {
+    "body": "<span class=\"fl-display\">B_r\\simeq-\\frac r2\\frac{dB_z}{dz},\\quad F_r=qv_\\phi  B_z,\\quad\\frac1f\\propto\\frac{q^2}{p_z^2}\\int B_z^2\\,dz</span>",
+    "heading": "29-4 A magnetic lens"
+   },
+   {
+    "body": "<span class=\"fl-display\">\\lambda =\\frac hp,\\quad\\delta _\\mathrm{diff}\\sim\\frac\\lambda {\\sin \\theta },\\quad\\delta _\\mathrm{sph}\\sim C_s\\theta ^3</span>",
+    "heading": "29-5 The electron microscope"
+   },
+   {
+    "body": "<span class=\"fl-display\">n=\\frac rB\\frac{dB}{dr},\\quad\\text{weak focusing stability}\\quad-1&lt;n&lt;0</span>",
+    "heading": "29-6 Accelerator guide fields"
+   },
+   {
+    "body": "<span class=\"fl-display\">M_\\mathrm{cell}=M_D M_\\mathrm{drift}M_F M_\\mathrm{drift},\\quad|\\operatorname{Tr} M_\\mathrm{cell}|&lt;2</span>",
+    "heading": "29-7 Alternating-gradient focusing"
+   },
+   {
+    "body": "<span class=\"fl-display\">\\mathbf v_d=\\frac{\\mathbf E\\times\\mathbf B}{B^2},\\quad\\mathbf v=\\mathbf v_d+\\mathbf u,\\quad m\\frac{d\\mathbf u}{dt}=q\\mathbf u\\times\\mathbf B</span>",
+    "heading": "29-8 Motion in crossed electric and magnetic fields"
+   },
+   {
+    "body": "<ul><li><b>Cyclotron radius.</b> Radius <i>p<sub>⊥</sub> /(|q|B)</i> of magnetic curvature.</li><li><b>Gyrofrequency.</b> Angular rotation rate <i>|q|B/(γ m)</i> in uniform magnetic field.</li><li><b>Helix pitch.</b> Axial distance advanced during one gyroperiod.</li><li><b>Momentum spectrometer.</b> Instrument mapping magnetic curvature to particle momentum.</li><li><b>Direction focusing.</b> Convergence of equal-momentum rays despite a small entrance-angle spread.</li><li><b>Paraxial approximation.</b> Linearized small-displacement and small-angle beam optics.</li><li><b>Fringe field.</b> Transverse field associated with spatial turn-on or turn-off of an axial field.</li><li><b>Electrostatic lens.</b> Particle lens using electric potential and fringe-field impulses.</li><li><b>Magnetic lens.</b> Particle lens using solenoidal fringe, rotation, and axial field.</li><li><b>Spherical aberration.</b> Focal variation with ray angle or distance from the axis.</li><li><b>Chromatic aberration.</b> Focal variation with particle momentum or energy.</li><li><b>Field index.</b> Normalized radial magnetic gradient with an explicitly declared sign convention.</li><li><b>Quadrupole.</b> Linear-gradient element focusing one transverse plane and defocusing the other.</li><li><b>Transfer matrix.</b> Linear map of transverse position and angle through an optical element.</li><li><b>Guiding center.</b> Center about which a magnetized particle gyrates while undergoing slower drifts.</li><li><b>Velocity selector.</b> Crossed-field device transmitting particles satisfying electric-magnetic force cancellation.</li></ul>",
+    "heading": "Glossary",
+    "major": true
+   }
+  ]
+ }
+]);

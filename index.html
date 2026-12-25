@@ -4,11 +4,18 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#05080e">
-  <meta name="description" content="Explore physics with AP® course guides, interactive examples of core concepts, and links to The Feynman Lectures on Physics at Caltech.">
+  <meta name="description" content="Explore physics with AP® course guides, interactive examples of core concepts, and detailed lessons and practice for all three volumes of The Feynman Lectures on Physics.">
   <title>Physics Hub</title>
   <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
   <link rel="preload" as="image" href="assets/earth.webp">
   <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="feynman/katex/katex.min.css">
+  <link rel="stylesheet" href="feynman/study.css">
+  <script src="feynman/katex/katex.min.js" defer></script>
+  <script src="feynman/catalog.js" defer></script>
+  <script src="feynman/illustrations.js" defer></script>
+  <script src="feynman/models.js" defer></script>
+  <script src="feynman/study.js" defer></script>
   <script src="app.js" defer></script>
 </head>
 <body>
@@ -76,9 +83,9 @@
           <a href="#feynman" class="card-link">
             <div class="cover"><img src="assets/atom.webp" width="1056" height="480" alt=""></div>
             <div class="card-body">
-              <h2>Feynman Lecture of Physics</h2>
-              <p>Read Richard Feynman’s classic Caltech lectures in three volumes.</p>
-              <span class="cta">View lectures <svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></span>
+              <h2>The Feynman Lectures on Physics</h2>
+              <p>Study all three volumes with guided derivations and worked problems.</p>
+              <span class="cta">Explore the lectures <svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></span>
             </div>
           </a>
         </article>
@@ -118,23 +125,15 @@
     </section>
 
     <section id="feynman" class="page inner feynman">
-      <a class="back" href="#home"><svg class="icon" aria-hidden="true"><use href="#arrow"/></svg>Home</a>
-      <h1>The Feynman Lectures on Physics</h1>
-      <p class="lead">Richard P. Feynman, Robert B. Leighton, and Matthew Sands. Choose a volume to open its table of contents in Caltech’s online edition.</p>
-      <div class="list">
-        <a href="https://www.feynmanlectures.caltech.edu/I_toc.html" class="resource" data-key="volume-1">
-          <strong>Volume I · Mechanics, radiation, and heat</strong>
-          <span>Begin with atoms and follow the ideas of motion and energy through light and sound.</span>
-        </a>
-        <a href="https://www.feynmanlectures.caltech.edu/II_toc.html" class="resource" data-key="volume-2">
-          <strong>Volume II · Electromagnetism and matter</strong>
-          <span>See how charges create fields and how those fields affect the materials around us.</span>
-        </a>
-        <a href="https://www.feynmanlectures.caltech.edu/III_toc.html" class="resource" data-key="volume-3">
-          <strong>Volume III · Quantum mechanics</strong>
-          <span>Explore interference, probability amplitudes, spin, and the structure of atoms.</span>
-        </a>
-      </div>
+      <noscript>
+        <h1>The Feynman Lectures on Physics</h1>
+        <p class="lead">Enable JavaScript to study here, or read the original lectures at Caltech.</p>
+        <div class="list">
+          <a class="cta" href="https://www.feynmanlectures.caltech.edu/I_toc.html">Volume I · Mechanics, radiation and heat</a>
+          <a class="cta" href="https://www.feynmanlectures.caltech.edu/II_toc.html">Volume II · Electromagnetism and matter</a>
+          <a class="cta" href="https://www.feynmanlectures.caltech.edu/III_toc.html">Volume III · Quantum mechanics</a>
+        </div>
+      </noscript>
     </section>
 
     <section id="bookmarks" class="page inner js-only">
@@ -145,7 +144,7 @@
       <div class="empty">
         <svg class="icon" aria-hidden="true"><use href="#bookmark"/></svg>
         <h2>No bookmarks yet</h2>
-        <p>Use the bookmark icon to save a section, course, example, or volume here.</p>
+        <p>Use the bookmark icon to save a section, course, lesson, or question here.</p>
         <a href="#home" class="cta">Explore physics <svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></a>
       </div>
     </section>
@@ -169,7 +168,19 @@
       <p>AP® is a trademark registered by the College Board, which is not affiliated with, and does not endorse, this site.</p>
       <p><a href="https://www.wiley.com/en-us/shop/general-physics/fundamentals-of-physics-12th-edition-p-9781119801122">Fundamentals of Physics</a> is a copyrighted textbook by David Halliday, Robert Resnick, and Jearl Walker, published by John Wiley &amp; Sons.</p>
       <p><a href="https://www.feynmanlectures.caltech.edu/">The Feynman Lectures on Physics</a> by Richard P. Feynman, Robert B. Leighton, and Matthew Sands is available through the California Institute of Technology.</p>
+      <p>The lessons adapt independent study guides and practice workbooks. This site has no affiliation with Caltech. Equations use <a href="feynman/katex/LICENSE">KaTeX</a>.</p>
     </div>
+  </dialog>
+
+  <dialog id="fl-image" aria-labelledby="fl-image-title" class="feynman">
+    <div class="dialog-head">
+      <h2 id="fl-image-title">Diagram</h2>
+      <button type="button" aria-label="Zoom out" data-scale="-1">−</button>
+      <button type="button" aria-label="Zoom in" data-scale="1">+</button>
+      <button type="button" aria-label="Close" data-close><svg class="icon" aria-hidden="true"><use href="#cross"/></svg></button>
+    </div>
+    <div class="fl-pan" tabindex="0" aria-label="Scrollable diagram"><img alt=""></div>
+    <p></p>
   </dialog>
 
   <dialog id="finder" aria-label="Search Physics Hub">

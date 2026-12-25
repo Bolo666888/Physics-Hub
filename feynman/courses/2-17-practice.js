@@ -1,0 +1,674 @@
+Feynman.add('2-17', 'practice', {
+ "questions": [
+  {
+   "id": "MCQ-01",
+   "page": 6,
+   "prompt": "<p>What is emf fundamentally defined as?</p>",
+   "choices": [
+    "Magnetic flux itself.",
+    "Closed-loop accumulated tangential force per charge.",
+    "Mechanical force on the whole wire.",
+    "Resistance divided by current."
+   ]
+  },
+  {
+   "id": "MCQ-02",
+   "page": 6,
+   "prompt": "<p>For a thin moving material circuit, which integrand gives total force per charge along the wire?</p>",
+   "choices": [
+    "<b><i>v</i></b> <i>·</i> <b><i>B</i></b>",
+    "<b><i>B</i></b> <i>+</i> <b><i>v</i></b> <i>×</i> <b><i>E</i></b>",
+    "<b><i>E</i></b> <i>-</i> ∇ <b><i>B</i></b>",
+    "<b><i>E</i></b> <i>+</i> <b><i>v</i></b><i><sub>wire</sub>×</i> <b><i>B</i></b>"
+   ]
+  },
+  {
+   "id": "MCQ-03",
+   "page": 6,
+   "prompt": "<p>A bar of width <i>w</i> moves at speed <i>v</i> through perpendicular uniform <i>B</i>. What emf magnitude results?</p>",
+   "choices": [
+    "<i>Bwv</i>",
+    "<i>Bw<sup>2</sup>v</i>",
+    "<i>Bw/v</i>",
+    "<i>Bv/w</i>"
+   ]
+  },
+  {
+   "id": "MCQ-04",
+   "page": 6,
+   "prompt": "<p>Why do flux-rate and magnetic-force calculations agree for a sliding bar?</p>",
+   "choices": [
+    "Magnetic force performs all work on charges.",
+    "The same persistent material loop deforms through a fixed field.",
+    "The electric field must be electrostatic.",
+    "Flux and emf have the same units."
+   ]
+  },
+  {
+   "id": "MCQ-05",
+   "page": 7,
+   "prompt": "<p>Which differential equation describes electric field produced by changing magnetic field?</p>",
+   "choices": [
+    "∇ <i>·</i> <b><i>E</i></b> <i>=-∂</i> <b><i>B</i></b> <i>/∂ t</i>",
+    "∇ <i>×</i> <b><i>B</i></b> <i>=-∂</i> <b><i>E</i></b> <i>/∂ t</i>",
+    "∇ <i>×</i> <b><i>E</i></b> <i>=-∂</i> <b><i>B</i></b> <i>/∂ t</i>",
+    "<b><i>E</i></b> <i>=</i> <b><i>0</i></b>"
+   ]
+  },
+  {
+   "id": "MCQ-06",
+   "page": 7,
+   "prompt": "<p>Does an induced electric field require a conducting wire?</p>",
+   "choices": [
+    "No; it exists in space when magnetic field changes.",
+    "Yes, because emf is resistance times current.",
+    "Only if net electric charge is zero.",
+    "Yes, because fields live only inside metals."
+   ]
+  },
+  {
+   "id": "MCQ-07",
+   "page": 7,
+   "prompt": "<p>How does induced electric field differ from an electrostatic field?</p>",
+   "choices": [
+    "Its closed-loop line integral can be nonzero.",
+    "It is always radial.",
+    "It cannot exert force.",
+    "It has no units."
+   ]
+  },
+  {
+   "id": "MCQ-08",
+   "page": 7,
+   "prompt": "<p>What does the flux rule conceal?</p>",
+   "choices": [
+    "Two different definitions of charge.",
+    "Separate motional magnetic and changing-field electric mechanisms.",
+    "A violation of Lorentz force.",
+    "A necessary magnetic monopole."
+   ]
+  },
+  {
+   "id": "MCQ-09",
+   "page": 7,
+   "prompt": "<p>When is the simple total flux derivative safest to apply?</p>",
+   "choices": [
+    "Only when resistance is infinite.",
+    "Only when magnetic field is zero.",
+    "To any contour drawn after the experiment.",
+    "To a thin closed circuit made from the same material elements as it evolves."
+   ]
+  },
+  {
+   "id": "MCQ-10",
+   "page": 8,
+   "prompt": "<p>Why can the Faraday disc show emf with constant flux through a fixed spatial circuit outline?</p>",
+   "choices": [
+    "Faraday's law is experimentally false.",
+    "Resistance becomes negative.",
+    "The disc creates magnetic monopoles.",
+    "Moving charges in the rotating disc feel <b><i>v</i></b> <i>×</i> <b><i>B</i></b>, while the path changes material."
+   ]
+  },
+  {
+   "id": "MCQ-11",
+   "page": 8,
+   "prompt": "<p>What is the ideal center-to-rim emf of a disc of radius <i>a</i> rotating at <i>ω</i> in uniform axial <i>B</i>?</p>",
+   "choices": [
+    "<i>2Bω a<sup>2</sup></i>",
+    "<i>Bω a</i>",
+    "<i>B a<sup>2</sup>/ω</i>",
+    "<i>½Bω a<sup>2</sup></i>"
+   ]
+  },
+  {
+   "id": "MCQ-12",
+   "page": 8,
+   "prompt": "<p>In the rocking-plate example, why can a large change in a chosen enclosed flux produce little emf?</p>",
+   "choices": [
+    "The drawn circuit changes which material carries current, and material velocities are small.",
+    "The galvanometer must have zero resistance.",
+    "Changing flux never produces emf.",
+    "The magnetic field has no direction."
+   ]
+  },
+  {
+   "id": "MCQ-13",
+   "page": 8,
+   "prompt": "<p>What should replace the flux mnemonic when current paths switch through contacts?</p>",
+   "choices": [
+    "Direct integration of <b><i>E</i></b> <i>+</i> <b><i>v</i></b> <i>×</i> <b><i>B</i></b> along the actual path.",
+    "Ohm's law alone.",
+    "Conservation of charge without force.",
+    "An arbitrary area chosen for convenience."
+   ]
+  },
+  {
+   "id": "MCQ-14",
+   "page": 8,
+   "prompt": "<p>In axial symmetry, what is induced tangential field at radius <i>r</i> in terms of average enclosed field?</p>",
+   "choices": [
+    "<i>E<sub>θ</sub>=-(r/2) dB<sub>av</sub>/dt</i>",
+    "<i>E<sub>θ</sub>=-2r dB<sub>av</sub>/dt</i>",
+    "<i>E<sub>θ</sub>=0</i>",
+    "<i>E<sub>θ</sub>=-B<sub>av</sub>/r</i>"
+   ]
+  },
+  {
+   "id": "MCQ-15",
+   "page": 9,
+   "prompt": "<p>Which field changes a betatron particle's energy?</p>",
+   "choices": [
+    "Gravity alone.",
+    "The transverse magnetic field alone.",
+    "The induced tangential electric field.",
+    "A static scalar potential around the closed orbit."
+   ]
+  },
+  {
+   "id": "MCQ-16",
+   "page": 9,
+   "prompt": "<p>How does betatron momentum change scale with average-field change?</p>",
+   "choices": [
+    "<i>Δ p=-qrΔ B<sub>av</sub>/2</i>",
+    "<i>Δ p=qΔ B<sub>av</sub>/r</i>",
+    "<i>Δ p=0</i>",
+    "<i>Δ p=qB<sub>orbit</sub><sup>2</sup></i>"
+   ]
+  },
+  {
+   "id": "MCQ-17",
+   "page": 9,
+   "prompt": "<p>What local relation holds for a relativistic charged particle in a circular orbit perpendicular to <i>B</i>?</p>",
+   "choices": [
+    "<i>p=mv</i> must always be used nonrelativistically.",
+    "<i>p=qBr<sup>2</sup></i>",
+    "<i>p=|q|B<sub>orbit</sub>/r</i>",
+    "<i>p=|q|rB<sub>orbit</sub></i>"
+   ]
+  },
+  {
+   "id": "MCQ-18",
+   "page": 9,
+   "prompt": "<p>What is the betatron two-to-one condition?</p>",
+   "choices": [
+    "Orbit field is twice average field change.",
+    "Average and orbit fields are always identical.",
+    "Both fields must be zero.",
+    "Average enclosed field change is twice the orbit-field change."
+   ]
+  },
+  {
+   "id": "MCQ-19",
+   "page": 9,
+   "prompt": "<p>Why does synchrotron radiation limit very-high-energy electron betatrons?</p>",
+   "choices": [
+    "Electrons cease carrying charge.",
+    "Accelerated transverse motion radiates increasing power.",
+    "Faraday's law changes sign at high energy.",
+    "Magnetic field begins doing longitudinal work."
+   ]
+  },
+  {
+   "id": "MCQ-20",
+   "page": 10,
+   "prompt": "<p>What quantity is omitted in the naive charged-disc paradox?</p>",
+   "choices": [
+    "Electromagnetic field angular momentum.",
+    "Electric charge conservation.",
+    "The definition of mass.",
+    "A second time coordinate."
+   ]
+  },
+  {
+   "id": "MCQ-21",
+   "page": 10,
+   "prompt": "<p>What is electromagnetic momentum density in vacuum?</p>",
+   "choices": [
+    "<i>ε<sub>0</sub></i> <b><i>E</i></b> <i>·</i> <b><i>B</i></b>",
+    "<i>ε<sub>0</sub></i> <b><i>E</i></b> <i>×</i> <b><i>B</i></b>",
+    "∇ <i>·</i> <b><i>B</i></b>",
+    "<b><i>E</i></b> <i>+</i> <b><i>B</i></b>"
+   ]
+  },
+  {
+   "id": "MCQ-22",
+   "page": 10,
+   "prompt": "<p>When solenoid flux in the charged-disc setup decays, why may the disc rotate without violating conservation?</p>",
+   "choices": [
+    "The disc creates angular momentum from resistance.",
+    "Angular momentum conservation has an exception for magnets.",
+    "The induced electric field has no torque.",
+    "Field angular momentum decreases and transfers to matter and sources."
+   ]
+  },
+  {
+   "id": "MCQ-23",
+   "page": 10,
+   "prompt": "<p>What changes if the solenoid current decays extremely rapidly?</p>",
+   "choices": [
+    "The induced electric field must vanish.",
+    "Conservation stops applying.",
+    "Radiation and exported angular momentum may become more important.",
+    "The initial field angular momentum never existed."
+   ]
+  },
+  {
+   "id": "MCQ-24",
+   "page": 10,
+   "prompt": "<p>For a rotating-coil generator, when is emf magnitude maximum?</p>",
+   "choices": [
+    "When flux is at a maximum.",
+    "Whenever current is zero, regardless of angle.",
+    "Only when the coil stops.",
+    "When magnetic flux crosses zero most rapidly."
+   ]
+  },
+  {
+   "id": "MCQ-25",
+   "page": 11,
+   "prompt": "<p>What is the peak emf of an <i>N</i>-turn coil of area <i>S</i> rotating at <i>ω</i> in <i>B</i>?</p>",
+   "choices": [
+    "<i>NISB</i>",
+    "<i>NBS/ω</i>",
+    "<i>NBSω</i>",
+    "<i>NBω/S</i>"
+   ]
+  },
+  {
+   "id": "MCQ-26",
+   "page": 11,
+   "prompt": "<p>For a compact rotating coil, why can its terminal voltage be discussed even far from the active magnetic region?</p>",
+   "choices": [
+    "The magnetic field must extend uniformly to the voltmeter.",
+    "The voltmeter measures magnetic flux directly.",
+    "Charge redistribution in the leads establishes the terminal electric potential difference.",
+    "Voltage can be measured only inside the rotating wire."
+   ]
+  },
+  {
+   "id": "MCQ-27",
+   "page": 11,
+   "prompt": "<p>What average mechanical power must an ideal loaded generator receive?</p>",
+   "choices": [
+    "Always zero because magnetic force does no work on a point charge.",
+    "The same average power <i>E I</i> that it delivers electrically.",
+    "<i>E/I</i>",
+    "Only <i>I<sup>2</sup>R</i> inside the coil, even for an external load."
+   ]
+  },
+  {
+   "id": "MCQ-28",
+   "page": 11,
+   "prompt": "<p>Why does a generator become harder to turn when a load draws more current?</p>",
+   "choices": [
+    "The rotor mass instantly increases.",
+    "The load supplies mechanical torque in the same direction.",
+    "The current in the field experiences a reaction torque opposing the drive.",
+    "The magnetic field ceases to act on the coil."
+   ]
+  },
+  {
+   "id": "MCQ-29",
+   "page": 11,
+   "prompt": "<p>At each instant in an ideal rotating generator, which power relation holds with consistent signs?</p>",
+   "choices": [
+    "<i>P<sub>mech</sub>=τω=E I=P<sub>elec</sub></i>",
+    "<i>P<sub>elec</sub>=0</i> whenever torque is nonzero.",
+    "<i>P<sub>mech</sub>=BS</i> regardless of speed and current.",
+    "<i>P<sub>mech</sub>=E/I</i>"
+   ]
+  },
+  {
+   "id": "MCQ-30",
+   "page": 12,
+   "prompt": "<p>For a conducting bar sliding on rails through a resistor in uniform field, how does low-speed magnetic drag scale?</p>",
+   "choices": [
+    "It points along the motion for a passive resistor.",
+    "It is proportional to the inverse of speed.",
+    "It is independent of resistance and speed.",
+    "It is proportional to speed and opposite the motion."
+   ]
+  },
+  {
+   "id": "MCQ-31",
+   "page": 12,
+   "prompt": "<p>What is the drag-force magnitude on a bar of length <i>w</i>, speed <i>v</i>, circuit resistance <i>R</i>, and perpendicular field <i>B</i>?</p>",
+   "choices": [
+    "<i>BR/(wv)</i>",
+    "<i>B<sup>2</sup>w<sup>2</sup>v/R</i>",
+    "<i>Bwv/R</i>",
+    "<i>B<sup>2</sup>w v<sup>2</sup>R</i>"
+   ]
+  },
+  {
+   "id": "MCQ-32",
+   "page": 12,
+   "prompt": "<p>What does an induction-type watt-hour meter accumulate?</p>",
+   "choices": [
+    "Instantaneous voltage only.",
+    "Resistance divided by elapsed time.",
+    "Electrical energy, the time integral of power.",
+    "Magnetic flux with no time weighting."
+   ]
+  },
+  {
+   "id": "MCQ-33",
+   "page": 12,
+   "prompt": "<p>For two long coaxial solenoids of common area <i>A</i>, overlap length <i>ℓ</i>, and turn densities <i>n<sub>1</sub>,n<sub>2</sub></i>, what is their approximate mutual inductance?</p>",
+   "choices": [
+    "<i>M=μ<sub>0</sub> A/(n<sub>1</sub>n<sub>2</sub>ℓ)</i>",
+    "<i>M=μ<sub>0</sub> n<sub>1</sub>n<sub>2</sub>Aℓ</i>",
+    "<i>M=n<sub>1</sub>+n<sub>2</sub></i>",
+    "<i>M=μ<sub>0</sub> n<sub>1</sub>A/ n<sub>2</sub></i>"
+   ]
+  },
+  {
+   "id": "MCQ-34",
+   "page": 12,
+   "prompt": "<p>What is the SI unit of self or mutual inductance?</p>",
+   "choices": [
+    "The tesla.",
+    "The weber per second.",
+    "The coulomb.",
+    "The henry."
+   ]
+  },
+  {
+   "id": "MCQ-35",
+   "page": 13,
+   "prompt": "<p>What reciprocity relation holds for two fixed linear circuits?</p>",
+   "choices": [
+    "<i>M<sub>12</sub>M<sub>21</sub>=0</i>",
+    "<i>M<sub>12</sub>=M<sub>21</sub></i>",
+    "<i>M<sub>12</sub>=L<sub>1</sub>+L<sub>2</sub></i>",
+    "<i>M<sub>12</sub>=-M<sub>21</sub></i> for every orientation."
+   ]
+  },
+  {
+   "id": "MCQ-36",
+   "page": 13,
+   "prompt": "<p>Why is mutual-inductance reciprocity also required by an energy description?</p>",
+   "choices": [
+    "Because the fields vanish outside wires.",
+    "Because every coil has the same resistance.",
+    "A single magnetic-energy function must have equal mixed derivatives.",
+    "Because inductance is defined as current divided by voltage."
+   ]
+  },
+  {
+   "id": "MCQ-37",
+   "page": 13,
+   "prompt": "<p>How is self-inductance defined for a linear fixed circuit?</p>",
+   "choices": [
+    "By <i>L=RI</i>.",
+    "By <i>L=dI/dt</i> alone.",
+    "By flux linkage <i>λ=LI</i>.",
+    "By <i>L=I<sup>2</sup>R</i>."
+   ]
+  },
+  {
+   "id": "MCQ-38",
+   "page": 13,
+   "prompt": "<p>Which induced-emf pair describes two coupled linear coils with fixed geometry?</p>",
+   "choices": [
+    "Both emfs vanish whenever either current changes.",
+    "<i>E<sub>1</sub>=-R<sub>1</sub>I<sub>2</sub></i> and <i>E<sub>2</sub>=-R<sub>2</sub>I<sub>1</sub></i>",
+    "<i>E<sub>1</sub>=-L<sub>1</sub>(d(I)/dt)<sub>1</sub>-M(d(I)/dt)<sub>2</sub></i> and <i>E<sub>2</sub>=-M(d(I)/dt)<sub>1</sub>-L<sub>2</sub>(d(I)/dt)<sub>2</sub></i>",
+    "<i>E<sub>1</sub>=L<sub>1</sub>I<sub>1</sub>+MI<sub>2</sub></i> and similarly for coil 2."
+   ]
+  },
+  {
+   "id": "MCQ-39",
+   "page": 14,
+   "prompt": "<p>In the mechanical analogy for an ideal inductor, current corresponds most closely to what?</p>",
+   "choices": [
+    "Friction coefficient.",
+    "Velocity.",
+    "Potential energy height.",
+    "Position."
+   ]
+  },
+  {
+   "id": "MCQ-40",
+   "page": 14,
+   "prompt": "<p>In that same analogy, what corresponds to mechanical mass?</p>",
+   "choices": [
+    "Resistance.",
+    "Current.",
+    "Inductance.",
+    "Charge alone."
+   ]
+  },
+  {
+   "id": "MCQ-41",
+   "page": 14,
+   "prompt": "<p>Why should one not call <i>LI</i> literal mechanical momentum?</p>",
+   "choices": [
+    "The analogy matches mathematical structure, not the physical dimensions or ontology.",
+    "Because inductance has no units.",
+    "Because analogies are forbidden in physics.",
+    "Because <i>LI</i> is always zero."
+   ]
+  },
+  {
+   "id": "MCQ-42",
+   "page": 14,
+   "prompt": "<p>What energy is stored by a linear inductor carrying current <i>I</i>?</p>",
+   "choices": [
+    "<i>U=L/I</i>",
+    "<i>U=LI</i>",
+    "<i>U=I<sup>2</sup>/L</i>",
+    "<i>U=½LI<sup>2</sup></i>"
+   ]
+  },
+  {
+   "id": "MCQ-43",
+   "page": 14,
+   "prompt": "<p>Where is ideal inductive energy physically located?</p>",
+   "choices": [
+    "Only in electron rest mass inside the wire.",
+    "Nowhere, because magnetic forces do no work on point charges.",
+    "Only in the battery chemistry after disconnecting it.",
+    "In the electromagnetic field throughout the surrounding space."
+   ]
+  },
+  {
+   "id": "MCQ-44",
+   "page": 15,
+   "prompt": "<p>What is the magnetic energy of two fixed coupled linear circuits?</p>",
+   "choices": [
+    "<i>U=½(L<sub>1</sub>+L<sub>2</sub>)</i> independent of current.",
+    "<i>U=MI<sub>1</sub>/I<sub>2</sub></i>",
+    "<i>U=½L<sub>1</sub>I<sub>1</sub><sup>2</sup>+½L<sub>2</sub>I<sub>2</sub><sup>2</sup>+MI<sub>1</sub>I<sub>2</sub></i>",
+    "<i>U=L<sub>1</sub>I<sub>1</sub>+L<sub>2</sub>I<sub>2</sub></i>"
+   ]
+  },
+  {
+   "id": "MCQ-45",
+   "page": 15,
+   "prompt": "<p>Why can the mutual term <i>MI<sub>1</sub>I<sub>2</sub></i> be negative without making the apparatus unphysical?</p>",
+   "choices": [
+    "Opposing field patterns can reduce the total field energy while self terms keep the quadratic nonnegative.",
+    "Self-inductances must then also be negative.",
+    "A negative cross term means reciprocity fails.",
+    "Energy conservation permits unlimited negative total energy."
+   ]
+  },
+  {
+   "id": "MCQ-46",
+   "page": 15,
+   "prompt": "<p>For two coils whose mutual inductance varies with coordinate <i>x</i>, what ideal fixed-current force follows under a consistent convention?</p>",
+   "choices": [
+    "<i>F<sub>x</sub>=I<sub>1</sub>I<sub>2</sub> dM/dx</i>",
+    "<i>F<sub>x</sub>=0</i> whenever <i>M</i> changes.",
+    "<i>F<sub>x</sub>=I<sub>1</sub>+I<sub>2</sub></i>",
+    "<i>F<sub>x</sub>=M/(I<sub>1</sub>I<sub>2</sub>)</i>"
+   ]
+  },
+  {
+   "id": "MCQ-47",
+   "page": 15,
+   "prompt": "<p>Why is differentiating stored field energy with respect to position at fixed current potentially misleading?</p>",
+   "choices": [
+    "Because force and energy have the same units.",
+    "Ideal current sources exchange work as the inductance changes.",
+    "Because energy has no position dependence.",
+    "Because currents can never be controlled."
+   ]
+  },
+  {
+   "id": "MCQ-48",
+   "page": 15,
+   "prompt": "<p>What bound must passive two-coil inductances satisfy?</p>",
+   "choices": [
+    "<i>M=L<sub>1</sub>+L<sub>2</sub></i> for all coils.",
+    "<i>M<sup>2</sup>≤ L<sub>1</sub>L<sub>2</sub></i>",
+    "<i>M<sup>2</sup>&gt;L<sub>1</sub>L<sub>2</sub></i> is mandatory.",
+    "<i>M=0</i> is the only possible value."
+   ]
+  },
+  {
+   "id": "MCQ-49",
+   "page": 16,
+   "prompt": "<p>With coupling coefficient <i>k=M/√(L<sub>1</sub>L<sub>2</sub>)</i>, what is the largest allowed magnitude in a passive linear system?</p>",
+   "choices": [
+    "<i>|k|=1</i>",
+    "<i>|k|</i> has no upper bound.",
+    "<i>|k|=√(L<sub>1</sub>L<sub>2</sub>)</i>",
+    "<i>|k|=2</i>"
+   ]
+  },
+  {
+   "id": "MCQ-50",
+   "page": 16,
+   "prompt": "<p>Which analysis is most reliable for an unfamiliar induction apparatus?</p>",
+   "choices": [
+    "Assume magnetic force is the source of all delivered energy.",
+    "Draw any convenient loop and differentiate its flux without checking motion.",
+    "Ignore fields after writing a circuit equation.",
+    "Identify actual material paths, integrate local electric and motional forces, and audit field plus mechanical energy and momentum."
+   ]
+  },
+  {
+   "id": "FRQ-01",
+   "page": 16,
+   "title": "Sliding bar: local force, flux, and power",
+   "prompt": "<p><b>(a) (3 points)</b> A conducting bar of length <i>w</i> slides right at speed <i>v</i> on stationary rails in uniform <b><i>B</i></b> into the page. Choose a loop orientation and derive the motional emf from the Lorentz force per charge.</p><p><b>(b) (3 points)</b> Derive the same emf from the rate of change of oriented magnetic flux and reconcile the sign with part (a).</p><p><b>(c) (3 points)</b> With total resistance <i>R</i>, find current magnitude and magnetic force on the bar. State the force direction.</p><p><b>(d) (3 points)</b> Show that the external mechanical power required at constant speed equals Joule heating, and explain why this does not mean magnetic force does work on an isolated point charge.</p>"
+  },
+  {
+   "id": "FRQ-02",
+   "page": 17,
+   "title": "A stationary loop in a changing magnetic field",
+   "prompt": "<p><b>(a) (3 points)</b> A circular imaginary loop of radius <i>a</i> surrounds a cylindrically symmetric field <i>B(t)</i> normal to its plane. Derive the tangential electric field for points with <i>r&lt;a</i> when the field is uniform over the enclosed disk.</p><p><b>(b) (3 points)</b> Derive the electric field for <i>r&gt;a</i> when the changing field is confined to radius <i>a</i>.</p><p><b>(c) (3 points)</b> Explain why the calculation remains meaningful with no wire present and why a single-valued electrostatic potential cannot represent this field globally.</p><p><b>(d) (3 points)</b> A resistive wire loop is placed at radius <i>r&gt;a</i>. Find its emf and current, then state the energy source for the Joule heat.</p>"
+  },
+  {
+   "id": "FRQ-03",
+   "page": 17,
+   "title": "When the flux rule is a theorem and when it is a mnemonic",
+   "prompt": "<p><b>(a) (3 points)</b> State the local expression for emf around a thin moving material circuit and interpret both terms.</p><p><b>(b) (3 points)</b> For a persistent material loop, explain how the local expression combines into <i>E=-dΦ<sub>B</sub>/dt</i>. You need not prove the full transport theorem, but identify its two contributions.</p><p><b>(c) (3 points)</b> Give a precise reason an arbitrarily redrawn spatial contour through sliding contacts need not obey that material-loop form.</p><p><b>(d) (3 points)</b> Construct a decision procedure for analyzing an unfamiliar induction apparatus and include a conservation check.</p>"
+  },
+  {
+   "id": "FRQ-04",
+   "page": 17,
+   "title": "Faraday disc or homopolar generator",
+   "prompt": "<p><b>(a) (3 points)</b> A conducting disc of radius <i>a</i> rotates with angular speed <i>ω</i> in uniform axial field <i>B</i>. Derive the center-to-rim emf by integrating magnetic force per charge.</p><p><b>(b) (3 points)</b> Determine which terminal is at higher potential for specified directions: <b><i>ω</i></b> and <b><i>B</i></b> both point upward.</p><p><b>(c) (3 points)</b> Explain why differentiating flux through one fixed spatial circuit outline can incorrectly predict zero, without rejecting Maxwell-Faraday law.</p><p><b>(d) (3 points)</b> With load resistance <i>R</i>, calculate current, electromagnetic braking torque magnitude, and verify power balance.</p>"
+  },
+  {
+   "id": "FRQ-05",
+   "page": 17,
+   "title": "Rocking contacts and an apparent flux exception",
+   "prompt": "<p><b>(a) (3 points)</b> Two conducting plates touch along moving contact points while rocking slightly in a steady uniform magnetic field. Explain how a drawn circuit area may change greatly even when material speeds are arbitrarily small.</p><p><b>(b) (3 points)</b> Use local force reasoning to predict the limiting emf as the rocking speed tends to zero.</p><p><b>(c) (3 points)</b> Identify exactly which hypothesis behind the moving-loop flux rule fails.</p><p><b>(d) (3 points)</b> Design an experiment that distinguishes an apparent area-rate prediction from the local Lorentz-force prediction.</p>"
+  },
+  {
+   "id": "FRQ-06",
+   "page": 18,
+   "title": "Betatron field and the two-to-one condition",
+   "prompt": "<p><b>(a) (3 points)</b> For an electron on a circular orbit of radius <i>r</i>, derive the induced azimuthal electric field in terms of the average magnetic field within the orbit.</p><p><b>(b) (3 points)</b> Integrate the tangential equation of motion to relate momentum change to average-field change.</p><p><b>(c) (3 points)</b> Use magnetic bending to relate momentum to the local magnetic field at the orbit.</p><p><b>(d) (3 points)</b> Combine the results to derive the condition that maintains a fixed orbit radius, and explain physically why average and local fields play different roles.</p>"
+  },
+  {
+   "id": "FRQ-07",
+   "page": 18,
+   "title": "Numerical betatron ramp and energy audit",
+   "prompt": "<p><b>(a) (3 points)</b> A betatron orbit has radius <i>0.40 m</i>. The average enclosed field rises at <i>24 T s<sup>−1</sup></i>. Find the induced tangential electric-field magnitude at the orbit.</p><p><b>(b) (3 points)</b> Find the emf around one orbit and the energy gained in electron-volts by an electron per revolution, neglecting radiation.</p><p><b>(c) (3 points)</b> Find the required rate of change of local orbit field for fixed radius.</p><p><b>(d) (3 points)</b> State two effects that eventually limit or complicate the ideal calculation and explain how each enters the energy or orbit balance.</p>"
+  },
+  {
+   "id": "FRQ-08",
+   "page": 18,
+   "title": "The charged-disc angular-momentum paradox",
+   "prompt": "<p><b>(a) (3 points)</b> Describe the apparent paradox when a charged disc surrounds a current-carrying solenoid whose current later decays.</p><p><b>(b) (3 points)</b> Write the electromagnetic momentum density and the corresponding expression for field angular momentum.</p><p><b>(c) (3 points)</b> Explain how the induced electric field transfers angular momentum as the magnetic flux decays.</p><p><b>(d) (3 points)</b> Discuss what a complete conservation audit must add when the decay is rapid or the support structure is allowed to move.</p>"
+  },
+  {
+   "id": "FRQ-09",
+   "page": 18,
+   "title": "Alternating-current generator waveform",
+   "prompt": "<p><b>(a) (3 points)</b> An <i>N</i>-turn coil of area <i>S</i> rotates with angular speed <i>ω</i> in uniform field <i>B</i>. Choose the zero of time and derive flux linkage and emf.</p><p><b>(b) (3 points)</b> Locate flux maxima, flux zeros, emf maxima, and emf zeros over one cycle and explain their quarter-cycle phase relation.</p><p><b>(c) (3 points)</b> Find the rms emf and evaluate it for <i>N=200</i>, <i>S=3.0×10<sup>−3</sup> m<sup>2</sup></i>, <i>B=0.50 T</i>, and <i>f=60 Hz</i>.</p><p><b>(d) (3 points)</b> Explain what changes when a resistive load is connected, including reaction torque and average power.</p>"
+  },
+  {
+   "id": "FRQ-10",
+   "page": 19,
+   "title": "Loaded generator: torque, voltage, and loss",
+   "prompt": "<p><b>(a) (3 points)</b> An ideal generator has emf <i>E(t)=E<sub>0</sub>sinω t</i> and drives resistance <i>R</i>. Derive instantaneous current and electrical power.</p><p><b>(b) (3 points)</b> Find average electrical power over a cycle and the average torque required at constant <i>ω</i>.</p><p><b>(c) (3 points)</b> Now include series winding resistance <i>r</i>. Find load power and copper loss in terms of rms emf.</p><p><b>(d) (3 points)</b> Explain, with an energy-flow account, why terminal voltage and required drive torque change when the load is connected.</p>"
+  },
+  {
+   "id": "FRQ-11",
+   "page": 19,
+   "title": "Sliding-bar dynamics and electromagnetic damping",
+   "prompt": "<p><b>(a) (3 points)</b> A bar of mass <i>m</i>, length <i>w</i>, and circuit resistance <i>R</i> slides in uniform perpendicular field <i>B</i>. Derive the drag coefficient <i>γ</i> in <i>F<sub>B</sub>=-γ v</i>.</p><p><b>(b) (3 points)</b> Released with speed <i>v<sub>0</sub></i> and no applied force, solve for <i>v(t)</i>.</p><p><b>(c) (3 points)</b> Find the total distance traveled in the ideal rail model and show that initial kinetic energy becomes Joule heat.</p><p><b>(d) (3 points)</b> A constant force <i>F<sub>0</sub></i> is applied instead. Find terminal speed and describe the transient.</p>"
+  },
+  {
+   "id": "FRQ-12",
+   "page": 19,
+   "title": "Induction watt-hour meter as an energy integrator",
+   "prompt": "<p><b>(a) (3 points)</b> Explain how separate voltage- and current-related magnetic fluxes can produce average torque proportional to load power in an induction meter.</p><p><b>(b) (3 points)</b> Explain why eddy-current braking torque approximately proportional to disc speed makes rotation rate proportional to power.</p><p><b>(c) (3 points)</b> Show why total revolutions then measure energy rather than instantaneous power.</p><p><b>(d) (3 points)</b> Identify three nonidealities and describe a calibration test for at least one.</p>"
+  },
+  {
+   "id": "FRQ-13",
+   "page": 19,
+   "title": "Mutual inductance of coaxial solenoids",
+   "prompt": "<p><b>(a) (3 points)</b> Two long coaxial solenoids overlap for length <i>ℓ</i>, share cross-sectional area <i>A</i>, and have turn densities <i>n<sub>1</sub>,n<sub>2</sub></i>. Derive flux linkage of coil 2 due to current <i>I<sub>1</sub></i>.</p><p><b>(b) (3 points)</b> Obtain mutual inductance and induced emf in coil 2.</p><p><b>(c) (3 points)</b> Repeat with source and receiver exchanged and explain reciprocity.</p><p><b>(d) (3 points)</b> Discuss how incomplete overlap, leakage field, a linear magnetic core, and a nonlinear core modify the ideal expression.</p>"
+  },
+  {
+   "id": "FRQ-14",
+   "page": 19,
+   "title": "General reciprocity and geometric coupling",
+   "prompt": "<p><b>(a) (3 points)</b> State a general current-element expression for mutual inductance of two thin closed circuits and identify its geometric character.</p><p><b>(b) (3 points)</b> Show why exchanging circuit labels leaves the expression unchanged.</p><p><b>(c) (3 points)</b> Give an independent energy-based reason the mutual coefficients must agree in a linear reciprocal system.</p><p><b>(d) (3 points)</b> List assumptions under which the simple reciprocity statement may need refinement.</p>"
+  },
+  {
+   "id": "FRQ-15",
+   "page": 20,
+   "title": "Self-inductance, a current ramp, and stored energy",
+   "prompt": "<p><b>(a) (3 points)</b> Define self-inductance and derive the self-induced emf for a fixed linear circuit.</p><p><b>(b) (3 points)</b> A constant terminal voltage <i>V</i> is applied to an ideal inductor <i>L</i> from zero current for time <i>T</i>. Find current and flux linkage at <i>T</i>.</p><p><b>(c) (3 points)</b> Calculate the work delivered by the source and show that it becomes <i>½LI<sup>2</sup></i>, addressing the apparent factor-of-two issue.</p><p><b>(d) (3 points)</b> Now add series resistance <i>R</i>. State the current rise, time constant, and long-time energy-flow behavior.</p>"
+  },
+  {
+   "id": "FRQ-16",
+   "page": 20,
+   "title": "Coupled-coil pulse and dot convention",
+   "prompt": "<p><b>(a) (3 points)</b> For two fixed linear coils, write the two flux-linkage equations using <i>L<sub>1</sub>,L<sub>2</sub>,M</i>.</p><p><b>(b) (3 points)</b> Differentiate them to obtain both induced emfs and explain the role of the orientation or dot convention.</p><p><b>(c) (3 points)</b> If <i>I<sub>1</sub></i> rises linearly at rate <i>α</i> while <i>I<sub>2</sub>=0</i>, find both ideal induced emfs.</p><p><b>(d) (3 points)</b> When coil 2 is connected to a resistance, explain qualitatively how its current reacts back on coil 1 and identify the energy source and destination.</p>"
+  },
+  {
+   "id": "FRQ-17",
+   "page": 20,
+   "title": "Mechanical analogy for an inductive circuit",
+   "prompt": "<p><b>(a) (3 points)</b> Map ideal-inductor variables to a mass driven by force and justify the mapping from their equations.</p><p><b>(b) (3 points)</b> Add electrical resistance and mechanical viscous drag, then compare the time constants of their driven responses.</p><p><b>(c) (3 points)</b> Compare magnetic energy with kinetic energy and identify the generalized momentum-like electrical quantity.</p><p><b>(d) (3 points)</b> State two limits of the analogy and explain why <i>LI</i> is not literal mechanical momentum.</p>"
+  },
+  {
+   "id": "FRQ-18",
+   "page": 20,
+   "title": "Coupled magnetic energy and the passivity bound",
+   "prompt": "<p><b>(a) (3 points)</b> Derive the fixed-geometry energy of two linear coupled coils by building currents from zero along a convenient path.</p><p><b>(b) (3 points)</b> Show that a negative mutual term can be consistent with positive total energy.</p><p><b>(c) (3 points)</b> Derive <i>M<sup>2</sup>≤ L<sub>1</sub>L<sub>2</sub></i> by requiring nonnegative energy for every current pair.</p><p><b>(d) (3 points)</b> Interpret the coupling coefficient <i>k=M/√(L<sub>1</sub>L<sub>2</sub>)</i> and diagnose proposed values <i>L<sub>1</sub>=4 H</i>, <i>L<sub>2</sub>=9 H</i>, <i>M=7 H</i>.</p>"
+  },
+  {
+   "id": "FRQ-19",
+   "page": 21,
+   "title": "Force between coupled coils and co-energy",
+   "prompt": "<p><b>(a) (3 points)</b> Two coils have mutual inductance <i>M(x)</i> depending on separation coordinate <i>x</i>. State the magnetic energy and identify the current-dependent position term.</p><p><b>(b) (3 points)</b> With ideal sources holding <i>I<sub>1</sub>,I<sub>2</sub></i> fixed, derive the force using magnetic co-energy.</p><p><b>(c) (3 points)</b> Explain why naively differentiating field energy at fixed current can produce a sign or factor error if source work is ignored.</p><p><b>(d) (3 points)</b> For positive currents and <i>dM/dx&lt;0</i> as separation increases, determine force direction and describe an experiment that verifies the prediction.</p>"
+  },
+  {
+   "id": "FRQ-20",
+   "page": 21,
+   "title": "Synthesis: audit an unfamiliar induction machine",
+   "prompt": "<p><b>(a) (3 points)</b> A rotating conductor, a changing electromagnet, sliding contacts, and two coupled windings appear in one device. List the boundaries, variables, and local laws you would establish before calculating.</p><p><b>(b) (3 points)</b> Explain how you would decide whether a flux derivative is valid for each candidate circuit.</p><p><b>(c) (3 points)</b> Construct an energy, momentum, and angular-momentum audit that includes sources and fields.</p><p><b>(d) (3 points)</b> Propose a staged experimental validation plan with at least four measurements and diagnostic limiting cases.</p>"
+  }
+ ]
+});

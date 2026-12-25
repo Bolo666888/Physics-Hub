@@ -1,0 +1,602 @@
+Feynman.add('3-10', 'answers', {
+ "MCQ-01": {
+  "answer": "D",
+  "page": 3,
+  "why": "<p>Equal amplitudes exploit the negative off-diagonal coupling.</p>",
+  "other": {
+   "A": "<p>The antisymmetric combination is <i>α+J</i>.</p>",
+   "B": "<p>Localized orbitals are not eigenstates when coupling is present.</p>",
+   "C": "<p>The coupling produces a <i>2J</i> split.</p>"
+  }
+ },
+ "MCQ-02": {
+  "answer": "A",
+  "page": 3,
+  "why": "<p>Binding requires energetic stability against separation and a restoring minimum.</p>",
+  "other": {
+   "B": "<p>Coupling alone omits competing terms.</p>",
+   "C": "<p>Density is suggestive but not a sufficient energy test.</p>",
+   "D": "<p>Repulsion opposes small separation.</p>"
+  }
+ },
+ "MCQ-03": {
+  "answer": "D",
+  "page": 3,
+  "why": "<p>Separated centers no longer support appreciable tunneling overlap.</p>",
+  "other": {
+   "A": "<p>This reverses the overlap trend.</p>",
+   "B": "<p>Rest energy is unrelated to the splitting.</p>",
+   "C": "<p>The coupling is separation dependent.</p>"
+  }
+ },
+ "MCQ-04": {
+  "answer": "A",
+  "page": 4,
+  "why": "<p>The reduced Compton wavelength supplies the spatial decay scale.</p>",
+  "other": {
+   "B": "<p>This has inverse-length units.</p>",
+   "C": "<p>This has incorrect mass dependence and dimensions.</p>",
+   "D": "<p>This is not a length.</p>"
+  }
+ },
+ "MCQ-05": {
+  "answer": "B",
+  "page": 4,
+  "why": "<p>Massive propagation produces exponential spatial suppression with geometric dilution.</p>",
+  "other": {
+   "A": "<p>The interaction would diverge at large distance.</p>",
+   "C": "<p>This is long-range growth, not finite range.</p>",
+   "D": "<p>An undamped oscillation misses the mass-induced range.</p>"
+  }
+ },
+ "MCQ-06": {
+  "answer": "A",
+  "page": 4,
+  "why": "<p>Modern theory includes QCD-constrained effective interactions and richer operators.</p>",
+  "other": {
+   "B": "<p>QCD and short-range physics cannot be omitted universally.</p>",
+   "C": "<p>Nuclear forces have spin, isospin, and tensor structure.</p>",
+   "D": "<p>Exchange is a quantum-field amplitude process.</p>"
+  }
+ },
+ "MCQ-07": {
+  "answer": "D",
+  "page": 5,
+  "why": "<p>The antisymmetric spin factor must multiply a symmetric spatial factor to make the total state antisymmetric.</p>",
+  "other": {
+   "A": "<p>Two antisymmetric factors would make the total state symmetric.</p>",
+   "B": "<p>Identical fermions require definite total antisymmetry.</p>",
+   "C": "<p>Pauli exclusion does not annihilate every singlet.</p>"
+  }
+ },
+ "MCQ-08": {
+  "answer": "A",
+  "page": 5,
+  "why": "<p>Fermions require total antisymmetry, not separate antisymmetry of every factor.</p>",
+  "other": {
+   "B": "<p>Opposite spins can form an antisymmetric singlet with symmetric space.</p>",
+   "C": "<p>The singlet is allowed.</p>",
+   "D": "<p>Exchange symmetry enables rather than eliminates chemical structure.</p>"
+  }
+ },
+ "MCQ-09": {
+  "answer": "C",
+  "page": 6,
+  "why": "<p>The cross terms of symmetrized or antisymmetrized amplitudes change spatial energy.</p>",
+  "other": {
+   "A": "<p>Particle labels are not observable sources of force.</p>",
+   "B": "<p>No classical crossing is required.</p>",
+   "D": "<p>Coulomb repulsion remains part of the Hamiltonian.</p>"
+  }
+ },
+ "MCQ-10": {
+  "answer": "B",
+  "page": 6,
+  "why": "<p>Resonance is superposition, not temporal alternation of drawings.</p>",
+  "other": {
+   "A": "<p>The eigenstate can be stationary.</p>",
+   "C": "<p>Six orbitals and many configurations exist.</p>",
+   "D": "<p>Equivalent bond lengths reveal delocalization.</p>"
+  }
+ },
+ "MCQ-11": {
+  "answer": "A",
+  "page": 6,
+  "why": "<p>Cross inner products contribute to the norm of their sum and difference.</p>",
+  "other": {
+   "B": "<p>Energy units are unrelated to state overlap.</p>",
+   "C": "<p>If <i>S=1</i>, the difference can vanish.</p>",
+   "D": "<p>No optical field is needed to define overlap.</p>"
+  }
+ },
+ "MCQ-12": {
+  "answer": "C",
+  "page": 7,
+  "why": "<p>Oscillator strength depends on the squared off-diagonal dipole.</p>",
+  "other": {
+   "A": "<p>Transitions can occur between zero-permanent-dipole states.</p>",
+   "B": "<p>Classical drawing motion is not the mechanism.</p>",
+   "D": "<p>Only differences and matrix elements matter.</p>"
+  }
+ },
+ "MCQ-13": {
+  "answer": "D",
+  "page": 7,
+  "why": "<p>Delocalization over a longer scale tends to pack levels more closely.</p>",
+  "other": {
+   "A": "<p>This is the opposite common trend.</p>",
+   "B": "<p>Transition strength is not forced to vanish.</p>",
+   "C": "<p>Absorption versus emission depends on population and excitation.</p>"
+  }
+ },
+ "MCQ-14": {
+  "answer": "B",
+  "page": 8,
+  "why": "<p><i>Δ E=hc/λ</i> makes energy inverse to wavelength.</p>",
+  "other": {
+   "A": "<p>Higher energy means shorter wavelength.</p>",
+   "C": "<p>Electronic color is quantum spectroscopy.</p>",
+   "D": "<p>Absorption gaps are positive for upward transitions.</p>"
+  }
+ },
+ "MCQ-15": {
+  "answer": "D",
+  "page": 8,
+  "why": "<p>Energy matching and oscillator strength are separate requirements.</p>",
+  "other": {
+   "A": "<p>Visible molecular absorption is common.</p>",
+   "B": "<p>Absolute energy origin is irrelevant.</p>",
+   "C": "<p>No structural feature guarantees unit absorption.</p>"
+  }
+ },
+ "MCQ-16": {
+  "answer": "B",
+  "page": 8,
+  "why": "<p>Expanding the three Pauli matrices gives diagonal longitudinal and complex transverse terms.</p>",
+  "other": {
+   "A": "<p>Transverse fields must couple <i>z</i> states.</p>",
+   "C": "<p>This permutes physical components incorrectly.</p>",
+   "D": "<p>Hermiticity requires conjugate off-diagonal entries.</p>"
+  }
+ },
+ "MCQ-17": {
+  "answer": "C",
+  "page": 9,
+  "why": "<p>The Pauli dot product has eigenvalues <i>±|</i> <b><i>B</i></b> <i>|</i>.</p>",
+  "other": {
+   "A": "<p>Only a field aligned with <i>z</i> has <i>B=B<sub>z</sub></i>.</p>",
+   "B": "<p>This has the wrong field dependence and units.</p>",
+   "D": "<p>Fields in the <i>xz</i> plane still split levels.</p>"
+  }
+ },
+ "MCQ-18": {
+  "answer": "C",
+  "page": 9,
+  "why": "<p>Spin one half uses polar half angles and the azimuth as a relative phase.</p>",
+  "other": {
+   "A": "<p>Full angles give incorrect directional probabilities.</p>",
+   "B": "<p>This is not normalized except at special angles.</p>",
+   "D": "<p>Polar and azimuthal roles are interchanged.</p>"
+  }
+ },
+ "MCQ-19": {
+  "answer": "B",
+  "page": 9,
+  "why": "<p>Subtracting <i>-μ B</i> from <i>+μ B</i> gives <i>2μ B</i>.</p>",
+  "other": {
+   "A": "<p>This is one projection magnitude, not the gap.</p>",
+   "C": "<p>Energy is linear in field here.</p>",
+   "D": "<p>This has wrong dimensions.</p>"
+  }
+ },
+ "MCQ-20": {
+  "answer": "C",
+  "page": 10,
+  "why": "<p>The signed electron gyromagnetic ratio is negative.</p>",
+  "other": {
+   "A": "<p>Electron spin does carry a moment.</p>",
+   "B": "<p>The physical electron charge is negative.</p>",
+   "D": "<p>A positive projection magnitude is not the signed gyromagnetic ratio.</p>"
+  }
+ },
+ "MCQ-21": {
+  "answer": "C",
+  "page": 10,
+  "why": "<p>Opposite energy phases rotate transverse components while preserving eigenbasis populations.</p>",
+  "other": {
+   "A": "<p>Stern-Gerlach separation requires position-dependent energy.</p>",
+   "B": "<p>Unitary evolution preserves norm.</p>",
+   "D": "<p>A diagonal Hamiltonian preserves its basis populations.</p>"
+  }
+ },
+ "MCQ-22": {
+  "answer": "B",
+  "page": 11,
+  "why": "<p>Identity plus three real Pauli coefficients span all Hermitian two-by-two matrices.</p>",
+  "other": {
+   "A": "<p>This omits coupling and detuning.</p>",
+   "C": "<p>Hermiticity makes eigenvalues real and coefficients can be chosen real.</p>",
+   "D": "<p>A scalar cannot reproduce matrix dynamics.</p>"
+  }
+ },
+ "MCQ-23": {
+  "answer": "D",
+  "page": 11,
+  "why": "<p>The two eigenvalues differ by <i>2|</i> <b><i>h</i></b> <i>|</i>, and their relative phase sets rotation.</p>",
+  "other": {
+   "A": "<p>This misses the eigenvalue gap factor.</p>",
+   "B": "<p>The identity energy produces only global phase.</p>",
+   "C": "<p>This has wrong dimensions.</p>"
+  }
+ },
+ "MCQ-24": {
+  "answer": "A",
+  "page": 11,
+  "why": "<p>Classical surface-speed and structure analogies do not reproduce intrinsic spin.</p>",
+  "other": {
+   "B": "<p>This is the quantum model.</p>",
+   "C": "<p>Discrete outcomes are experimentally grounded.</p>",
+   "D": "<p>Relative phase is the correct mechanism.</p>"
+  }
+ },
+ "MCQ-25": {
+  "answer": "D",
+  "page": 12,
+  "why": "<p>Mathematical equivalence does not erase physical interpretation or omitted degrees of freedom.</p>",
+  "other": {
+   "A": "<p>The microscopic mechanisms differ.</p>",
+   "B": "<p>Every truncation has a domain.</p>",
+   "C": "<p>Operator matrix elements also matter.</p>"
+  }
+ },
+ "MCQ-26": {
+  "answer": "D",
+  "page": 12,
+  "why": "<p>A basis rephasing changes matrix signs but not eigenvalues.</p>",
+  "other": {
+   "A": "<p>A basis rephasing cannot change eigenvalue ordering.</p>",
+   "B": "<p>The physical coupling remains.</p>",
+   "C": "<p>Both energy branches are invariant.</p>"
+  }
+ },
+ "MCQ-27": {
+  "answer": "B",
+  "page": 12,
+  "why": "<p>The dissociation comparison is decisive.</p>",
+  "other": {
+   "A": "<p>A minimum above threshold is not globally bound.</p>",
+   "C": "<p>Dissociation comparison is essential.</p>",
+   "D": "<p>Nuclear repulsion is part of the complete curve.</p>"
+  }
+ },
+ "MCQ-28": {
+  "answer": "C",
+  "page": 13,
+  "why": "<p>Coupling grows from its exponentially small large-distance value.</p>",
+  "other": {
+   "A": "<p>Closer centers increase overlap from the separated limit.</p>",
+   "B": "<p>Coupling becomes nonzero continuously.</p>",
+   "D": "<p>Overlap controls the splitting.</p>"
+  }
+ },
+ "MCQ-29": {
+  "answer": "B",
+  "page": 13,
+  "why": "<p>Range is inversely proportional to mass.</p>",
+  "other": {
+   "A": "<p>Range is inverse to mass.</p>",
+   "C": "<p>Mediator mass sets the range.</p>",
+   "D": "<p>The dependence is linear inverse, not inverse square.</p>"
+  }
+ },
+ "MCQ-30": {
+  "answer": "A",
+  "page": 14,
+  "why": "<p>Then <i>λ→∞</i>.</p>",
+  "other": {
+   "B": "<p>Massless exchange removes exponential screening.</p>",
+   "C": "<p>The long-range amplitude need not vanish.</p>",
+   "D": "<p>The geometric form remains inverse-distance-like.</p>"
+  }
+ },
+ "MCQ-31": {
+  "answer": "A",
+  "page": 14,
+  "why": "<p>The scalar tail alone is outside its domain.</p>",
+  "other": {
+   "B": "<p>Short-range physics needs modern regulated operators.</p>",
+   "C": "<p>Virtual exchange is not a classical orbit.</p>",
+   "D": "<p>Channel and regulator structure cannot be omitted.</p>"
+  }
+ },
+ "MCQ-32": {
+  "answer": "C",
+  "page": 14,
+  "why": "<p>The symmetric spin factor needs an antisymmetric spatial factor.</p>",
+  "other": {
+   "A": "<p>Triplet spin is symmetric, so space must be antisymmetric.</p>",
+   "B": "<p>Triplets are allowed with the proper spatial factor.</p>",
+   "D": "<p>An antisymmetric wavefunction need not vanish everywhere.</p>"
+  }
+ },
+ "MCQ-33": {
+  "answer": "B",
+  "page": 15,
+  "why": "<p>The spatial factor is symmetric, so spin must be antisymmetric.</p>",
+  "other": {
+   "A": "<p>Same-orbital space is symmetric, requiring singlet spin.</p>",
+   "C": "<p>Only the antisymmetric spin combination works.</p>",
+   "D": "<p>Opposite-spin singlet occupancy is allowed.</p>"
+  }
+ },
+ "MCQ-34": {
+  "answer": "C",
+  "page": 15,
+  "why": "<p>Indistinguishable-assignment cross terms become negligible at large separation.</p>",
+  "other": {
+   "A": "<p>Exchange overlap vanishes at large separation.</p>",
+   "B": "<p>Separated atoms lose exchange splitting.</p>",
+   "D": "<p>No undamped oscillatory separation law applies.</p>"
+  }
+ },
+ "MCQ-35": {
+  "answer": "C",
+  "page": 15,
+  "why": "<p>Symmetry-adapted superposition gives equivalent bonds.</p>",
+  "other": {
+   "A": "<p>Equal bonds indicate delocalized symmetry.</p>",
+   "B": "<p>Stationary resonance is not classical switching.</p>",
+   "D": "<p>Coupling is responsible for delocalization.</p>"
+  }
+ },
+ "MCQ-36": {
+  "answer": "A",
+  "page": 16,
+  "why": "<p>The familiar orthogonal two-state result is recovered.</p>",
+  "other": {
+   "B": "<p>The normalized equal sum uses inverse square root of two.</p>",
+   "C": "<p>Setting <i>S=1</i> makes the configurations identical.</p>",
+   "D": "<p>State vectors still require unit norm.</p>"
+  }
+ },
+ "MCQ-37": {
+  "answer": "D",
+  "page": 16,
+  "why": "<p>A zero matrix element is a selection rule of the model.</p>",
+  "other": {
+   "A": "<p>Zero transition dipole makes that toy line dark.</p>",
+   "B": "<p>Other benzene states can absorb.</p>",
+   "C": "<p>Intensity requires an off-diagonal matrix element.</p>"
+  }
+ },
+ "MCQ-38": {
+  "answer": "B",
+  "page": 17,
+  "why": "<p>Twisting reduces overlap across a link and can divide the chromophore into shorter effectively conjugated segments, which commonly increases the frontier-orbital or optical gap. This is a conjugated-chain trend, not a universal rule that reducing coupling enlarges every two-state splitting.</p>",
+  "other": {
+   "A": "<p>Broken conjugation commonly shortens the effective chromophore and increases its optical gap; this is not a universal rule for every two-state coupling.</p>",
+   "C": "<p>Geometry changes coupling and spectrum.</p>",
+   "D": "<p>Selection rules need not all become forbidden.</p>"
+  }
+ },
+ "MCQ-39": {
+  "answer": "D",
+  "page": 17,
+  "why": "<p>Longer wavelength is conventionally called red-shifted.</p>",
+  "other": {
+   "A": "<p>Longer wavelength is a red shift.</p>",
+   "B": "<p>The stated change concerns wavelength.</p>",
+   "C": "<p>Upward absorption energy stays positive.</p>"
+  }
+ },
+ "MCQ-40": {
+  "answer": "D",
+  "page": 17,
+  "why": "<p>Symmetry breaking can make the matrix element nonzero.</p>",
+  "other": {
+   "A": "<p>Symmetry breaking can activate the line.</p>",
+   "B": "<p>A gap does not force unit intensity.</p>",
+   "C": "<p>Stationary states remain.</p>"
+  }
+ },
+ "MCQ-41": {
+  "answer": "B",
+  "page": 18,
+  "why": "<p>The Hamiltonian is diagonal in that case.</p>",
+  "other": {
+   "A": "<p>A longitudinal field is diagonal.</p>",
+   "C": "<p>Unitary evolution preserves populations and norm.</p>",
+   "D": "<p>A field-axis eigenstate remains an eigenstate.</p>"
+  }
+ },
+ "MCQ-42": {
+  "answer": "A",
+  "page": 18,
+  "why": "<p>The energy eigenstates swap their alignment relative to the fixed laboratory labels while the gap magnitude remains <i>2μ B</i>. The spectrum depends on magnitude but ordering follows direction.</p>",
+  "other": {
+   "B": "<p>Only state labels exchange under reversal.</p>",
+   "C": "<p>The magnitude stays <i>2μ B</i>.</p>",
+   "D": "<p>Alignment relative to the reversed field changes.</p>"
+  }
+ },
+ "MCQ-43": {
+  "answer": "A",
+  "page": 19,
+  "why": "<p>Both half-angle magnitudes are equal and the relative phase is one.</p>",
+  "other": {
+   "B": "<p>This relative phase points along <i>+y</i>.</p>",
+   "C": "<p>That is the north pole.</p>",
+   "D": "<p>This is the <i>-x</i> state.</p>"
+  }
+ },
+ "MCQ-44": {
+  "answer": "B",
+  "page": 19,
+  "why": "<p>Relative phase rate is energy gap divided by ℏ.</p>",
+  "other": {
+   "A": "<p>This misses the energy-gap factor.</p>",
+   "C": "<p>This has time units.</p>",
+   "D": "<p>Magnetic energy is linear in field.</p>"
+  }
+ },
+ "MCQ-45": {
+  "answer": "C",
+  "page": 19,
+  "why": "<p>The torque or phase evolution changes sign with the field.</p>",
+  "other": {
+   "A": "<p>The signed phase rate reverses.</p>",
+   "B": "<p>Nonzero reversed field still produces precession.</p>",
+   "D": "<p>Precession sense is precisely the phase effect.</p>"
+  }
+ },
+ "MCQ-46": {
+  "answer": "D",
+  "page": 20,
+  "why": "<p>The energy now varies with position.</p>",
+  "other": {
+   "A": "<p>A gradient couples internal energy to motion.</p>",
+   "B": "<p>Magnetic moments feel field gradients.</p>",
+   "C": "<p>The full evolution remains normalized.</p>"
+  }
+ },
+ "MCQ-47": {
+  "answer": "A",
+  "page": 20,
+  "why": "<p>The identity part shifts both energies equally.</p>",
+  "other": {
+   "B": "<p>Identity shifts both levels equally.</p>",
+   "C": "<p>It cannot change the effective axis.</p>",
+   "D": "<p>A common phase cancels from closed probabilities.</p>"
+  }
+ },
+ "MCQ-48": {
+  "answer": "B",
+  "page": 20,
+  "why": "<p>An eigenstate lies on the rotation axis.</p>",
+  "other": {
+   "A": "<p>An eigenstate lies on the rotation axis.</p>",
+   "C": "<p>No instantaneous antipodal jump occurs.</p>",
+   "D": "<p>Unitary evolution preserves norm.</p>"
+  }
+ },
+ "MCQ-49": {
+  "answer": "A",
+  "page": 21,
+  "why": "<p>The analogy summarizes equations but not ontology.</p>",
+  "other": {
+   "B": "<p>The vector is only an expectation-value analogy.</p>",
+   "C": "<p>Noncommuting components are not jointly definite.</p>",
+   "D": "<p>Spinor half-angle topology remains essential.</p>"
+  }
+ },
+ "MCQ-50": {
+  "answer": "C",
+  "page": 21,
+  "why": "<p>Two-state structure fixes kinematics but not ontology.</p>",
+  "other": {
+   "A": "<p>Kinematics does not supply microscopic interpretation.</p>",
+   "B": "<p>A two-state truncation has a domain.</p>",
+   "D": "<p>Transition operators are additional data.</p>"
+  }
+ },
+ "FRQ-01": {
+  "page": 22,
+  "why": "<p><b>(a)</b> The eigenstates are <i>(|L</i>⟩<i>±|R</i>⟩<i>)/√(2)</i>. Applying exchange of the two proton labels makes the plus state even and the minus state odd.</p><p><b>(b)</b> The symmetric branch is <i>α-J</i>; the antisymmetric branch is <i>α+J</i>. Direct multiplication gives <i>(α,-J;-J,α)(1,±1)<sup>T</sup>=(α-/+ J)(1,±1)<sup>T</sup></i>, written componentwise rather than as an assumed rule.</p><p><b>(c)</b> Add <i>e<sup>2</sup>/(4πε<sub>0</sub>R)</i>; binding requires a minimum below the hydrogen-plus-proton dissociation limit. The equilibrium additionally satisfies <i>dE/dR=0</i>, <i>d<sup>2</sup>E/dR<sup>2</sup>&gt;0</i>, and the energy lies below the <i>R→∞</i> limit.</p><p><b>(d)</b> The overlap and <i>J</i> vanish, so the branches become degenerate separated-center states. This limit also checks that the coupling and splitting vanish rather than leaving a fictitious long-range bond.</p>",
+  "review": "<ul><li><b>Part (a), 3 points:</b> 1 point for the correct Hydrogen molecular-ion diagonalization setup; 1 point for the definitions requested in part (a); 1 point for the explicit conclusion: The eigenstates are <i>(|L</i>⟩<i>±|R</i>⟩<i>)/√(2)</i>. Applying exchange of the two proton labels makes the plus state even and the minus state odd.</li><li><b>Part (b), 3 points:</b> 1 point for a valid starting relation; 1 point for the intermediate algebra specific to Hydrogen molecular-ion diagonalization; 1 point for the derived result: The symmetric branch is <i>α-J</i>; the antisymmetric branch is <i>α+J</i>. Direct multiplication gives <i>(α,-J;-J,α)(1,±1)<sup>T</sup>=(α-/+ J)(1,±1)<sup>T</sup></i>, written componentwise rather than as an assumed rule.</li><li><b>Part (c), 3 points:</b> 1 point for the part (c) calculation; 1 point for a units, symmetry, normalization, or threshold check; 1 point for the interpretation: Add <i>e<sup>2</sup>/(4πε<sub>0</sub>R)</i>; binding requires a minimum below the hydrogen-plus-proton dissociation limit. The equilibrium additionally satisfies <i>dE/dR=0</i>, <i>d<sup>2</sup>E/dR<sup>2</sup>&gt;0</i>, and the energy lies below the <i>R→∞</i> limit.</li><li><b>Part (d), 3 points:</b> 1 point for implementing the changed condition; 1 point for its justified consequence; 1 point for the limitation or diagnostic: The overlap and <i>J</i> vanish, so the branches become degenerate separated-center states. This limit also checks that the coupling and splitting vanish rather than leaving a fictitious long-range bond.</li></ul><h4>Acceptable alternatives</h4><p>A generalized eigenvalue solution with nonzero orbital overlap is acceptable. An equivalent phase convention, basis, diagram, or normalized state earns full credit when it is declared and used consistently. A verbal derivation is acceptable only if every amplitude relation and observable implication is unambiguous.</p><h4>Common errors</h4><p>Do not omit proton repulsion or infer binding from splitting alone. Other common errors are adding probabilities for coherent alternatives, squaring before summing amplitudes, omitting a complex conjugate, treating a global phase as measurable, and reporting a probability outside the interval from zero to one.</p>"
+ },
+ "FRQ-02": {
+  "page": 23,
+  "why": "<p><b>(a)</b> Include nuclear repulsion, electron kinetic and attraction changes, orbital relaxation, and relevant additional orbitals. Separate electronic eigenvalue, proton repulsion, and the selected dissociation reference before comparing numbers.</p><p><b>(b)</b> <i>F<sub>R</sub>=-dE<sub>total</sub>/dR</i>; equilibrium has zero slope and positive curvature. Differentiate the same complete curve; differentiating only <i>-J(R)</i> would omit a dominant opposing force.</p><p><b>(c)</b> A globally stable bond must lie below the separated fragments, not merely form a local dip. A local minimum above threshold can decay by dissociation and is not the stable ground-state bond requested.</p><p><b>(d)</b> The two-hydrogenic-orbital basis becomes unreliable as united-atom-like states matter. At small <i>R</i>, united-atom orbitals and polarization make the two localized hydrogen functions nonconvergent.</p>",
+  "review": "<ul><li><b>Part (a), 3 points:</b> 1 point for the correct Complete molecular potential setup; 1 point for the definitions requested in part (a); 1 point for the explicit conclusion: Include nuclear repulsion, electron kinetic and attraction changes, orbital relaxation, and relevant additional orbitals. Separate electronic eigenvalue, proton repulsion, and the selected dissociation reference before comparing numbers.</li><li><b>Part (b), 3 points:</b> 1 point for a valid starting relation; 1 point for the intermediate algebra specific to Complete molecular potential; 1 point for the derived result: <i>F<sub>R</sub>=-dE<sub>total</sub>/dR</i>; equilibrium has zero slope and positive curvature. Differentiate the same complete curve; differentiating only <i>-J(R)</i> would omit a dominant opposing force.</li><li><b>Part (c), 3 points:</b> 1 point for the part (c) calculation; 1 point for a units, symmetry, normalization, or threshold check; 1 point for the interpretation: A globally stable bond must lie below the separated fragments, not merely form a local dip. A local minimum above threshold can decay by dissociation and is not the stable ground-state bond requested.</li><li><b>Part (d), 3 points:</b> 1 point for implementing the changed condition; 1 point for its justified consequence; 1 point for the limitation or diagnostic: The two-hydrogenic-orbital basis becomes unreliable as united-atom-like states matter. At small <i>R</i>, united-atom orbitals and polarization make the two localized hydrogen functions nonconvergent.</li></ul><h4>Acceptable alternatives</h4><p>A variational potential curve or force-balance calculation is acceptable. An equivalent phase convention, basis, diagram, or normalized state earns full credit when it is declared and used consistently. A verbal derivation is acceptable only if every amplitude relation and observable implication is unambiguous.</p><h4>Common errors</h4><p>Do not compare energies with inconsistent dissociation zeros. Other common errors are adding probabilities for coherent alternatives, squaring before summing amplitudes, omitting a complex conjugate, treating a global phase as measurable, and reporting a probability outside the interval from zero to one.</p>"
+ },
+ "FRQ-03": {
+  "page": 24,
+  "why": "<p><b>(a)</b> The diagonal entries are <i>α±δ</i>, with conjugate coupling chosen <i>-J</i>. After subtracting <i>α I</i>, the effective vector is <i>(-J,0,δ)</i>.</p><p><b>(b)</b> The eigenvalues are <i>α±√(J<sup>2</sup>+δ<sup>2</sup>)</i>. Squaring the traceless part gives <i>(J<sup>2</sup>+δ<sup>2</sup>)I</i>, which yields the stated roots without guessing eigenvectors.</p><p><b>(c)</b> At zero bias eigenstates are equal superpositions; when diagonal mismatch <i>2|δ|</i> greatly exceeds coupling <i>2J</i>, the electron is concentrated on the lower-energy center and sharing is weak. The coefficient ratio <i>C<sub>R</sub>/C<sub>L</sub>=(δ-λ)/J</i>, followed by normalization, shows the localization crossover.</p><p><b>(d)</b> The energy gap is unchanged under bias reversal, but which center dominates each branch swaps. Bias reversal sends that ratio to the opposite center while leaving the square-root gap even in <i>δ</i>.</p>",
+  "review": "<ul><li><b>Part (a), 3 points:</b> 1 point for the correct Two-state asymmetry in a molecular ion setup; 1 point for the definitions requested in part (a); 1 point for the explicit conclusion: The diagonal entries are <i>α±δ</i>, with conjugate coupling chosen <i>-J</i>. After subtracting <i>α I</i>, the effective vector is <i>(-J,0,δ)</i>.</li><li><b>Part (b), 3 points:</b> 1 point for a valid starting relation; 1 point for the intermediate algebra specific to Two-state asymmetry in a molecular ion; 1 point for the derived result: The eigenvalues are <i>α±√(J<sup>2</sup>+δ<sup>2</sup>)</i>. Squaring the traceless part gives <i>(J<sup>2</sup>+δ<sup>2</sup>)I</i>, which yields the stated roots without guessing eigenvectors.</li><li><b>Part (c), 3 points:</b> 1 point for the part (c) calculation; 1 point for a units, symmetry, normalization, or threshold check; 1 point for the interpretation: At zero bias eigenstates are equal superpositions; when diagonal mismatch <i>2|δ|</i> greatly exceeds coupling <i>2J</i>, the electron is concentrated on the lower-energy center and sharing is weak. The coefficient ratio <i>C<sub>R</sub>/C<sub>L</sub>=(δ-λ)/J</i>, followed by normalization, shows the localization crossover.</li><li><b>Part (d), 3 points:</b> 1 point for implementing the changed condition; 1 point for its justified consequence; 1 point for the limitation or diagnostic: The energy gap is unchanged under bias reversal, but which center dominates each branch swaps. Bias reversal sends that ratio to the opposite center while leaving the square-root gap even in <i>δ</i>.</li></ul><h4>Acceptable alternatives</h4><p>A mixing-angle or Pauli-vector derivation is acceptable. An equivalent phase convention, basis, diagram, or normalized state earns full credit when it is declared and used consistently. A verbal derivation is acceptable only if every amplitude relation and observable implication is unambiguous.</p><h4>Common errors</h4><p>Do not use equal mixing at large detuning. Other common errors are adding probabilities for coherent alternatives, squaring before summing amplitudes, omitting a complex conjugate, treating a global phase as measurable, and reporting a probability outside the interval from zero to one.</p>"
+ },
+ "FRQ-04": {
+  "page": 25,
+  "why": "<p><b>(a)</b> <i>λ=</i>ℏ<i>/(mc)</i> and <i>V~-g<sup>2</sup>e<sup>−R/λ</sup>/R</i> in a schematic attractive channel. The expression is a schematic channel potential and <i>g<sup>2</sup></i> includes convention-dependent constants.</p><p><b>(b)</b> <i>mc<sup>2</sup>=</i>ℏ <i>c/λ≈197/1.4 MeV≈140 MeV</i>; beyond geometric <i>1/R</i>, increasing separation by <i>λ</i> adds a factor <i>e<sup>−1</sup></i>. The exact ratio is <i>V(R+λ)/V(R)=e<sup>−1</sup>R/(R+λ)</i>, so geometry adds further suppression.</p><p><b>(c)</b> Massless exchange removes exponential screening; virtual photons furnish the familiar long-range Coulomb <i>1/R</i> contrast. The heavy limit sends <i>λ</i> to zero; the massless limit removes the exponential but does not fix spin or sign.</p><p><b>(d)</b> Modern nuclear forces use QCD-constrained effective theory with pion, contact, tensor, spin, isospin, regulator, and many-body terms. This boundary statement is part of the result, not an optional historical footnote.</p>",
+  "review": "<ul><li><b>Part (a), 3 points:</b> 1 point for the correct Yukawa range estimate setup; 1 point for the definitions requested in part (a); 1 point for the explicit conclusion: <i>λ=</i>ℏ<i>/(mc)</i> and <i>V~-g<sup>2</sup>e<sup>−R/λ</sup>/R</i> in a schematic attractive channel. The expression is a schematic channel potential and <i>g<sup>2</sup></i> includes convention-dependent constants.</li><li><b>Part (b), 3 points:</b> 1 point for a valid starting relation; 1 point for the intermediate algebra specific to Yukawa range estimate; 1 point for the derived result: <i>mc<sup>2</sup>=</i>ℏ <i>c/λ≈197/1.4 MeV≈140 MeV</i>; beyond geometric <i>1/R</i>, increasing separation by <i>λ</i> adds a factor <i>e<sup>−1</sup></i>. The exact ratio is <i>V(R+λ)/V(R)=e<sup>−1</sup>R/(R+λ)</i>, so geometry adds further suppression.</li><li><b>Part (c), 3 points:</b> 1 point for the part (c) calculation; 1 point for a units, symmetry, normalization, or threshold check; 1 point for the interpretation: Massless exchange removes exponential screening; virtual photons furnish the familiar long-range Coulomb <i>1/R</i> contrast. The heavy limit sends <i>λ</i> to zero; the massless limit removes the exponential but does not fix spin or sign.</li><li><b>Part (d), 3 points:</b> 1 point for implementing the changed condition; 1 point for its justified consequence; 1 point for the limitation or diagnostic: Modern nuclear forces use QCD-constrained effective theory with pion, contact, tensor, spin, isospin, regulator, and many-body terms. This boundary statement is part of the result, not an optional historical footnote.</li></ul><h4>Acceptable alternatives</h4><p>Natural-unit notation with ℏ<i>=c=1</i> is acceptable after unit restoration. An equivalent phase convention, basis, diagram, or normalized state earns full credit when it is declared and used consistently. A verbal derivation is acceptable only if every amplitude relation and observable implication is unambiguous.</p><h4>Common errors</h4><p>Do not invert the mass-range relation or extrapolate the tail to all distances. Other common errors are adding probabilities for coherent alternatives, squaring before summing amplitudes, omitting a complex conjugate, treating a global phase as measurable, and reporting a probability outside the interval from zero to one.</p>"
+ },
+ "FRQ-05": {
+  "page": 26,
+  "why": "<p><b>(a)</b> Virtual exchange is a quantum-field contribution to amplitudes, not an observed classical courier trajectory. A virtual internal line is not an observable on-shell pion following a spacetime track.</p><p><b>(b)</b> Interactions arise through field propagators and allowed vertices, summed coherently with other processes. The calculation sums field-theory amplitudes and permits interference with other exchanges and contact terms.</p><p><b>(c)</b> A mediator mass explains an approximately finite range and historically suggested a meson scale. The exponential range successfully connected nuclear distance scales with a meson mass scale.</p><p><b>(d)</b> One scalar exchange misses short-distance QCD, channel dependence, tensor forces, multi-pion and many-body effects. At shorter range the omitted QCD, regulator, tensor, isospin, multi-pion, and many-body operators are essential.</p>",
+  "review": "<ul><li><b>Part (a), 3 points:</b> 1 point for the correct Historical exchange-model audit setup; 1 point for the definitions requested in part (a); 1 point for the explicit conclusion: Virtual exchange is a quantum-field contribution to amplitudes, not an observed classical courier trajectory. A virtual internal line is not an observable on-shell pion following a spacetime track.</li><li><b>Part (b), 3 points:</b> 1 point for a valid starting relation; 1 point for the intermediate algebra specific to Historical exchange-model audit; 1 point for the derived result: Interactions arise through field propagators and allowed vertices, summed coherently with other processes. The calculation sums field-theory amplitudes and permits interference with other exchanges and contact terms.</li><li><b>Part (c), 3 points:</b> 1 point for the part (c) calculation; 1 point for a units, symmetry, normalization, or threshold check; 1 point for the interpretation: A mediator mass explains an approximately finite range and historically suggested a meson scale. The exponential range successfully connected nuclear distance scales with a meson mass scale.</li><li><b>Part (d), 3 points:</b> 1 point for implementing the changed condition; 1 point for its justified consequence; 1 point for the limitation or diagnostic: One scalar exchange misses short-distance QCD, channel dependence, tensor forces, multi-pion and many-body effects. At shorter range the omitted QCD, regulator, tensor, isospin, multi-pion, and many-body operators are essential.</li></ul><h4>Acceptable alternatives</h4><p>A propagator-based or effective-field-theory explanation is acceptable. An equivalent phase convention, basis, diagram, or normalized state earns full credit when it is declared and used consistently. A verbal derivation is acceptable only if every amplitude relation and observable implication is unambiguous.</p><h4>Common errors</h4><p>Do not treat a virtual mediator as a classical observed courier. Other common errors are adding probabilities for coherent alternatives, squaring before summing amplitudes, omitting a complex conjugate, treating a global phase as measurable, and reporting a probability outside the interval from zero to one.</p>"
+ },
+ "FRQ-06": {
+  "page": 27,
+  "why": "<p><b>(a)</b> The assignments are <i>φ<sub>A</sub>(1)φ<sub>B</sub>(2)</i> and <i>φ<sub>B</sub>(1)φ<sub>A</sub>(2)</i>. Normalize the plus and minus spatial combinations with their overlap if the localized orbitals are not orthogonal.</p><p><b>(b)</b> Their sum is spatially symmetric; their difference is spatially antisymmetric. Exchange sends the plus combination to itself and the minus combination to its negative.</p><p><b>(c)</b> Symmetric space pairs with antisymmetric singlet spin; antisymmetric space pairs with symmetric triplet spin. Multiplying by singlet or triplet spin then gives the required total minus sign under electron exchange.</p><p><b>(d)</b> Opposite-spin electrons can form the singlet and occupy symmetric bonding space, whose full energy curve has the observed minimum near <i>0.74</i> Å; parallel spins form a triplet, forcing antisymmetric spatial structure with a node and an antibonding or repulsive trend. The energetic trend is state-specific and includes all Coulomb terms; the symmetry argument alone does not supply a numerical bond energy.</p>",
+  "review": "<ul><li><b>Part (a), 3 points:</b> 1 point for the correct Hydrogen spin-space symmetry setup; 1 point for the definitions requested in part (a); 1 point for the explicit conclusion: The assignments are <i>φ<sub>A</sub>(1)φ<sub>B</sub>(2)</i> and <i>φ<sub>B</sub>(1)φ<sub>A</sub>(2)</i>. Normalize the plus and minus spatial combinations with their overlap if the localized orbitals are not orthogonal.</li><li><b>Part (b), 3 points:</b> 1 point for a valid starting relation; 1 point for the intermediate algebra specific to Hydrogen spin-space symmetry; 1 point for the derived result: Their sum is spatially symmetric; their difference is spatially antisymmetric. Exchange sends the plus combination to itself and the minus combination to its negative.</li><li><b>Part (c), 3 points:</b> 1 point for the part (c) calculation; 1 point for a units, symmetry, normalization, or threshold check; 1 point for the interpretation: Symmetric space pairs with antisymmetric singlet spin; antisymmetric space pairs with symmetric triplet spin. Multiplying by singlet or triplet spin then gives the required total minus sign under electron exchange.</li><li><b>Part (d), 3 points:</b> 1 point for implementing the changed condition; 1 point for its justified consequence; 1 point for the limitation or diagnostic: Opposite-spin electrons can form the singlet and occupy symmetric bonding space, whose full energy curve has the observed minimum near <i>0.74</i> Å; parallel spins form a triplet, forcing antisymmetric spatial structure with a node and an antibonding or repulsive trend. The energetic trend is state-specific and includes all Coulomb terms; the symmetry argument alone does not supply a numerical bond energy.</li></ul><h4>Acceptable alternatives</h4><p>First- or second-quantized antisymmetrized notation is acceptable. An equivalent phase convention, basis, diagram, or normalized state earns full credit when it is declared and used consistently. A verbal derivation is acceptable only if every amplitude relation and observable implication is unambiguous.</p><h4>Common errors</h4><p>Do not make both spin and space factors symmetric for fermions. Other common errors are adding probabilities for coherent alternatives, squaring before summing amplitudes, omitting a complex conjugate, treating a global phase as measurable, and reporting a probability outside the interval from zero to one.</p>"
+ },
+ "FRQ-07": {
+  "page": 28,
+  "why": "<p><b>(a)</b> The complete spin-space state must change sign under exchange. The same-orbital spatial product is symmetric because exchanging dummy particle coordinates changes nothing.</p><p><b>(b)</b> A symmetric same-orbital spatial product is allowed with the antisymmetric spin singlet. The normalized spin singlet is <i>(|+z,-z</i>⟩<i>-|-z,+z</i>⟩<i>)/√(2)</i>.</p><p><b>(c)</b> Exchange leaves space unchanged and flips the singlet, so the product is antisymmetric. Space contributes plus and spin contributes minus, so their product is an allowed fermionic state.</p><p><b>(d)</b> Helium's ground configuration and a conventional covalent electron pair use opposite-spin occupancy. A third electron would need one of the already occupied one-particle spin orbitals and cannot form another independent antisymmetric state.</p>",
+  "review": "<ul><li><b>Part (a), 3 points:</b> 1 point for the correct Pauli-principle correction setup; 1 point for the definitions requested in part (a); 1 point for the explicit conclusion: The complete spin-space state must change sign under exchange. The same-orbital spatial product is symmetric because exchanging dummy particle coordinates changes nothing.</li><li><b>Part (b), 3 points:</b> 1 point for a valid starting relation; 1 point for the intermediate algebra specific to Pauli-principle correction; 1 point for the derived result: A symmetric same-orbital spatial product is allowed with the antisymmetric spin singlet. The normalized spin singlet is <i>(|+z,-z</i>⟩<i>-|-z,+z</i>⟩<i>)/√(2)</i>.</li><li><b>Part (c), 3 points:</b> 1 point for the part (c) calculation; 1 point for a units, symmetry, normalization, or threshold check; 1 point for the interpretation: Exchange leaves space unchanged and flips the singlet, so the product is antisymmetric. Space contributes plus and spin contributes minus, so their product is an allowed fermionic state.</li><li><b>Part (d), 3 points:</b> 1 point for implementing the changed condition; 1 point for its justified consequence; 1 point for the limitation or diagnostic: Helium's ground configuration and a conventional covalent electron pair use opposite-spin occupancy. A third electron would need one of the already occupied one-particle spin orbitals and cannot form another independent antisymmetric state.</li></ul><h4>Acceptable alternatives</h4><p>A Slater-determinant demonstration is acceptable. An equivalent phase convention, basis, diagram, or normalized state earns full credit when it is declared and used consistently. A verbal derivation is acceptable only if every amplitude relation and observable implication is unambiguous.</p><h4>Common errors</h4><p>Do not claim opposite-spin electrons cannot share a spatial orbital. Other common errors are adding probabilities for coherent alternatives, squaring before summing amplitudes, omitting a complex conjugate, treating a global phase as measurable, and reporting a probability outside the interval from zero to one.</p>"
+ },
+ "FRQ-08": {
+  "page": 29,
+  "why": "<p><b>(a)</b> The alternatives exchange which electron is associated with which proton. The electron numbers label coordinates in a wavefunction, not observable identities attached to trajectories.</p><p><b>(b)</b> Symmetric addition enhances some shared-region amplitude; antisymmetric subtraction introduces a node. Squaring the plus or minus spatial amplitude produces cross terms with opposite signs.</p><p><b>(c)</b> Different spatial functions have different kinetic, attraction, and repulsion expectation values despite identical spin-independent operators. Those cross terms alter kinetic and Coulomb expectation integrals, creating an energy splitting with no new force law.</p><p><b>(d)</b> Overlap cross terms vanish at large separation, so exchange splitting goes to zero. As overlap tends to zero, every cross integral and the resulting splitting tend to zero.</p>",
+  "review": "<ul><li><b>Part (a), 3 points:</b> 1 point for the correct Exchange is not a classical force setup; 1 point for the definitions requested in part (a); 1 point for the explicit conclusion: The alternatives exchange which electron is associated with which proton. The electron numbers label coordinates in a wavefunction, not observable identities attached to trajectories.</li><li><b>Part (b), 3 points:</b> 1 point for a valid starting relation; 1 point for the intermediate algebra specific to Exchange is not a classical force; 1 point for the derived result: Symmetric addition enhances some shared-region amplitude; antisymmetric subtraction introduces a node. Squaring the plus or minus spatial amplitude produces cross terms with opposite signs.</li><li><b>Part (c), 3 points:</b> 1 point for the part (c) calculation; 1 point for a units, symmetry, normalization, or threshold check; 1 point for the interpretation: Different spatial functions have different kinetic, attraction, and repulsion expectation values despite identical spin-independent operators. Those cross terms alter kinetic and Coulomb expectation integrals, creating an energy splitting with no new force law.</li><li><b>Part (d), 3 points:</b> 1 point for implementing the changed condition; 1 point for its justified consequence; 1 point for the limitation or diagnostic: Overlap cross terms vanish at large separation, so exchange splitting goes to zero. As overlap tends to zero, every cross integral and the resulting splitting tend to zero.</li></ul><h4>Acceptable alternatives</h4><p>A Heitler-London integral or qualitative cross-term derivation is acceptable. An equivalent phase convention, basis, diagram, or normalized state earns full credit when it is declared and used consistently. A verbal derivation is acceptable only if every amplitude relation and observable implication is unambiguous.</p><h4>Common errors</h4><p>Do not attach physical identity labels to indistinguishable electrons. Other common errors are adding probabilities for coherent alternatives, squaring before summing amplitudes, omitting a complex conjugate, treating a global phase as measurable, and reporting a probability outside the interval from zero to one.</p>"
+ },
+ "FRQ-09": {
+  "page": 30,
+  "why": "<p><b>(a)</b> <i>|+</i>⟩<i>=(|K<sub>1</sub></i>⟩<i>+|K<sub>2</sub></i>⟩<i>)/√(2(1+S))</i> and <i>|-</i>⟩<i>=(|K<sub>1</sub></i>⟩<i>-|K<sub>2</sub></i>⟩<i>)/√(2(1-S))</i>. The overlap <i>S=</i>⟨ <i>K<sub>1</sub>|K<sub>2</sub></i>⟩ contributes twice to each unnormalized norm.</p><p><b>(b)</b> Off-diagonal Hamiltonian coupling produces symmetry-adapted energies rather than classical alternation. Solving the generalized two-configuration eigenproblem produces resonance lowering, but its numerical value depends on both Hamiltonian and overlap matrices.</p><p><b>(c)</b> A stationary delocalized state respects ring symmetry, giving equivalent bonds. Ring symmetry makes the stationary ground-state density and bond orders equivalent around the six sites.</p><p><b>(d)</b> Six pi orbitals, many electron configurations, correlation, and vibronic structure require a larger space. Six pi orbitals and six electrons create many configurations, so two drawings cannot reproduce the full spectrum.</p>",
+  "review": "<ul><li><b>Part (a), 3 points:</b> 1 point for the correct Benzene resonance states setup; 1 point for the definitions requested in part (a); 1 point for the explicit conclusion: <i>|+</i>⟩<i>=(|K<sub>1</sub></i>⟩<i>+|K<sub>2</sub></i>⟩<i>)/√(2(1+S))</i> and <i>|-</i>⟩<i>=(|K<sub>1</sub></i>⟩<i>-|K<sub>2</sub></i>⟩<i>)/√(2(1-S))</i>. The overlap <i>S=</i>⟨ <i>K<sub>1</sub>|K<sub>2</sub></i>⟩ contributes twice to each unnormalized norm.</li><li><b>Part (b), 3 points:</b> 1 point for a valid starting relation; 1 point for the intermediate algebra specific to Benzene resonance states; 1 point for the derived result: Off-diagonal Hamiltonian coupling produces symmetry-adapted energies rather than classical alternation. Solving the generalized two-configuration eigenproblem produces resonance lowering, but its numerical value depends on both Hamiltonian and overlap matrices.</li><li><b>Part (c), 3 points:</b> 1 point for the part (c) calculation; 1 point for a units, symmetry, normalization, or threshold check; 1 point for the interpretation: A stationary delocalized state respects ring symmetry, giving equivalent bonds. Ring symmetry makes the stationary ground-state density and bond orders equivalent around the six sites.</li><li><b>Part (d), 3 points:</b> 1 point for implementing the changed condition; 1 point for its justified consequence; 1 point for the limitation or diagnostic: Six pi orbitals, many electron configurations, correlation, and vibronic structure require a larger space. Six pi orbitals and six electrons create many configurations, so two drawings cannot reproduce the full spectrum.</li></ul><h4>Acceptable alternatives</h4><p>A six-site tight-binding treatment may replace the two-configuration illustration. An equivalent phase convention, basis, diagram, or normalized state earns full credit when it is declared and used consistently. A verbal derivation is acceptable only if every amplitude relation and observable implication is unambiguous.</p><h4>Common errors</h4><p>Do not treat nonorthogonal Kekulé drawings as exhaustive orthogonal states. Other common errors are adding probabilities for coherent alternatives, squaring before summing amplitudes, omitting a complex conjugate, treating a global phase as measurable, and reporting a probability outside the interval from zero to one.</p>"
+ },
+ "FRQ-10": {
+  "page": 31,
+  "why": "<p><b>(a)</b> The gap fixes a possible photon frequency, while intensity requires ⟨ <i>e|</i> <b><i>d</i></b> <i>̂|g</i>⟩<i>≠0</i>. First compute the gap, then independently compute the vector matrix element of the dipole operator.</p><p><b>(b)</b> A zero dipole makes that ideal transition dark. If symmetry makes the integrand odd, its spatial integral is zero even at the correct photon energy.</p><p><b>(c)</b> Real benzene has other electronic states and allowed channels, so matching one rough <i>3 eV</i> gap is insufficient. Observed ultraviolet absorption can therefore belong to other symmetry-allowed states rather than the toy antisymmetric partner.</p><p><b>(d)</b> Substitution breaks the equality of the two configurations, produces unequal superposition weights, lowers symmetry, and can mix in dipole-allowed character. Vibrations can lower symmetry and mix representations, giving a dark line borrowed intensity.</p>",
+  "review": "<ul><li><b>Part (a), 3 points:</b> 1 point for the correct Benzene optical-selection caveat setup; 1 point for the definitions requested in part (a); 1 point for the explicit conclusion: The gap fixes a possible photon frequency, while intensity requires ⟨ <i>e|</i> <b><i>d</i></b> <i>̂|g</i>⟩<i>≠0</i>. First compute the gap, then independently compute the vector matrix element of the dipole operator.</li><li><b>Part (b), 3 points:</b> 1 point for a valid starting relation; 1 point for the intermediate algebra specific to Benzene optical-selection caveat; 1 point for the derived result: A zero dipole makes that ideal transition dark. If symmetry makes the integrand odd, its spatial integral is zero even at the correct photon energy.</li><li><b>Part (c), 3 points:</b> 1 point for the part (c) calculation; 1 point for a units, symmetry, normalization, or threshold check; 1 point for the interpretation: Real benzene has other electronic states and allowed channels, so matching one rough <i>3 eV</i> gap is insufficient. Observed ultraviolet absorption can therefore belong to other symmetry-allowed states rather than the toy antisymmetric partner.</li><li><b>Part (d), 3 points:</b> 1 point for implementing the changed condition; 1 point for its justified consequence; 1 point for the limitation or diagnostic: Substitution breaks the equality of the two configurations, produces unequal superposition weights, lowers symmetry, and can mix in dipole-allowed character. Vibrations can lower symmetry and mix representations, giving a dark line borrowed intensity.</li></ul><h4>Acceptable alternatives</h4><p>Group-theory or parity selection-rule reasoning is acceptable. An equivalent phase convention, basis, diagram, or normalized state earns full credit when it is declared and used consistently. A verbal derivation is acceptable only if every amplitude relation and observable implication is unambiguous.</p><h4>Common errors</h4><p>Do not infer optical intensity from a gap alone. Other common errors are adding probabilities for coherent alternatives, squaring before summing amplitudes, omitting a complex conjugate, treating a global phase as measurable, and reporting a probability outside the interval from zero to one.</p>"
+ },
+ "FRQ-11": {
+  "page": 32,
+  "why": "<p><b>(a)</b> Use a finite tight-binding or particle-in-a-box analogy with coherent orbital overlap. The approximation assumes coherent neighboring-orbital coupling and a geometry that sustains overlap.</p><p><b>(b)</b> Longer effective delocalization generally reduces characteristic level spacing. In a box analogy, level spacings scale roughly as inverse length squared; tight binding gives a model-specific finite-chain spacing.</p><p><b>(c)</b> Since <i>λ=hc/Δ E</i>, a smaller gap produces a longer-wavelength red shift. Using <i>dλ/λ=-d(Δ E)/Δ E</i> makes the red-shift sign explicit.</p><p><b>(d)</b> Geometry, substituents, electron correlation, vibronic coupling, solvent, aggregation, and selection rules can change energy or intensity. The listed corrections can change the Hamiltonian, transition dipole, linewidth, or all three.</p>",
+  "review": "<ul><li><b>Part (a), 3 points:</b> 1 point for the correct Conjugated-chain scaling setup; 1 point for the definitions requested in part (a); 1 point for the explicit conclusion: Use a finite tight-binding or particle-in-a-box analogy with coherent orbital overlap. The approximation assumes coherent neighboring-orbital coupling and a geometry that sustains overlap.</li><li><b>Part (b), 3 points:</b> 1 point for a valid starting relation; 1 point for the intermediate algebra specific to Conjugated-chain scaling; 1 point for the derived result: Longer effective delocalization generally reduces characteristic level spacing. In a box analogy, level spacings scale roughly as inverse length squared; tight binding gives a model-specific finite-chain spacing.</li><li><b>Part (c), 3 points:</b> 1 point for the part (c) calculation; 1 point for a units, symmetry, normalization, or threshold check; 1 point for the interpretation: Since <i>λ=hc/Δ E</i>, a smaller gap produces a longer-wavelength red shift. Using <i>dλ/λ=-d(Δ E)/Δ E</i> makes the red-shift sign explicit.</li><li><b>Part (d), 3 points:</b> 1 point for implementing the changed condition; 1 point for its justified consequence; 1 point for the limitation or diagnostic: Geometry, substituents, electron correlation, vibronic coupling, solvent, aggregation, and selection rules can change energy or intensity. The listed corrections can change the Hamiltonian, transition dipole, linewidth, or all three.</li></ul><h4>Acceptable alternatives</h4><p>Particle-in-a-box or tight-binding scaling is acceptable in its declared regime. An equivalent phase convention, basis, diagram, or normalized state earns full credit when it is declared and used consistently. A verbal derivation is acceptable only if every amplitude relation and observable implication is unambiguous.</p><h4>Common errors</h4><p>Do not claim a universal exact inverse-square color law. Other common errors are adding probabilities for coherent alternatives, squaring before summing amplitudes, omitting a complex conjugate, treating a global phase as measurable, and reporting a probability outside the interval from zero to one.</p>"
+ },
+ "FRQ-12": {
+  "page": 33,
+  "why": "<p><b>(a)</b> A populated initial state needs both energy matching and a nonzero transition matrix element. A resonance energy without oscillator strength can be nearly invisible.</p><p><b>(b)</b> Oscillator strength scales with <i>Δ E|</i>⟨ <i>e|</i> <b><i>d</i></b> <i>̂|g</i>⟩<i>|<sup>2</sup></i>, apart from constants. The proportionality also contains universal constants and polarization averaging, but the squared matrix element is decisive.</p><p><b>(c)</b> Moving the effective charge center changes diagonal configuration energies and mixing amplitudes, which can shift the band while preserving or enhancing a large transition dipole. Subtracting a band from white light means perceived color need not equal the absorbed wavelength.</p><p><b>(d)</b> The eye sees wavelengths transmitted or reflected after selective absorption, often a complementary hue; a visible but dipole-forbidden transition can remain weak. Symmetry breaking mixes states; it may activate a line and shift it, so intensity and color changes need not track identically.</p>",
+  "review": "<ul><li><b>Part (a), 3 points:</b> 1 point for the correct Dye color and intensity setup; 1 point for the definitions requested in part (a); 1 point for the explicit conclusion: A populated initial state needs both energy matching and a nonzero transition matrix element. A resonance energy without oscillator strength can be nearly invisible.</li><li><b>Part (b), 3 points:</b> 1 point for a valid starting relation; 1 point for the intermediate algebra specific to Dye color and intensity; 1 point for the derived result: Oscillator strength scales with <i>Δ E|</i>⟨ <i>e|</i> <b><i>d</i></b> <i>̂|g</i>⟩<i>|<sup>2</sup></i>, apart from constants. The proportionality also contains universal constants and polarization averaging, but the squared matrix element is decisive.</li><li><b>Part (c), 3 points:</b> 1 point for the part (c) calculation; 1 point for a units, symmetry, normalization, or threshold check; 1 point for the interpretation: Moving the effective charge center changes diagonal configuration energies and mixing amplitudes, which can shift the band while preserving or enhancing a large transition dipole. Subtracting a band from white light means perceived color need not equal the absorbed wavelength.</li><li><b>Part (d), 3 points:</b> 1 point for implementing the changed condition; 1 point for its justified consequence; 1 point for the limitation or diagnostic: The eye sees wavelengths transmitted or reflected after selective absorption, often a complementary hue; a visible but dipole-forbidden transition can remain weak. Symmetry breaking mixes states; it may activate a line and shift it, so intensity and color changes need not track identically.</li></ul><h4>Acceptable alternatives</h4><p>Oscillator-strength or transition-rate language is acceptable. An equivalent phase convention, basis, diagram, or normalized state earns full credit when it is declared and used consistently. A verbal derivation is acceptable only if every amplitude relation and observable implication is unambiguous.</p><h4>Common errors</h4><p>Do not confuse absorbed and perceived color. Other common errors are adding probabilities for coherent alternatives, squaring before summing amplitudes, omitting a complex conjugate, treating a global phase as measurable, and reporting a probability outside the interval from zero to one.</p>"
+ },
+ "FRQ-13": {
+  "page": 34,
+  "why": "<p><b>(a)</b> Use <i>H=-μ</i> <b><i>B</i></b> <i>·</i> <b><i>σ</i></b> in <i>|+z</i>⟩<i>,|-z</i>⟩. Use the explicit Pauli matrices and keep <i>μ&gt;0</i> as a moment-projection magnitude.</p><p><b>(b)</b> <i>H<sub>11</sub>=-μ B<sub>z</sub></i>, <i>H<sub>22</sub>=+μ B<sub>z</sub></i>, <i>H<sub>12</sub>=-μ(B<sub>x</sub>-iB<sub>y</sub>)</i>, and <i>H<sub>21</sub>=H<sub>12</sub><sup>*</sup></i>. The <i>B<sub>y</sub></i> entries follow from <i>σ<sub>y</sub></i> and must be conjugates, which is an immediate sign check.</p><p><b>(c)</b> The matrix is Hermitian and has energies <i>-/+μ B</i>. Squaring <b><i>B</i></b> <i>·</i> <b><i>σ</i></b> gives <i>B<sup>2</sup>I</i>, so the roots are <i>-/+μ B</i>.</p><p><b>(d)</b> The gap magnitude is unchanged, while the aligned and antialigned eigenstates swap relative to fixed labels. Field reversal changes the operator sign and exchanges the eigenvectors while preserving the unordered spectrum.</p>",
+  "review": "<ul><li><b>Part (a), 3 points:</b> 1 point for the correct Spin Hamiltonian construction setup; 1 point for the definitions requested in part (a); 1 point for the explicit conclusion: Use <i>H=-μ</i> <b><i>B</i></b> <i>·</i> <b><i>σ</i></b> in <i>|+z</i>⟩<i>,|-z</i>⟩. Use the explicit Pauli matrices and keep <i>μ&gt;0</i> as a moment-projection magnitude.</li><li><b>Part (b), 3 points:</b> 1 point for a valid starting relation; 1 point for the intermediate algebra specific to Spin Hamiltonian construction; 1 point for the derived result: <i>H<sub>11</sub>=-μ B<sub>z</sub></i>, <i>H<sub>22</sub>=+μ B<sub>z</sub></i>, <i>H<sub>12</sub>=-μ(B<sub>x</sub>-iB<sub>y</sub>)</i>, and <i>H<sub>21</sub>=H<sub>12</sub><sup>*</sup></i>. The <i>B<sub>y</sub></i> entries follow from <i>σ<sub>y</sub></i> and must be conjugates, which is an immediate sign check.</li><li><b>Part (c), 3 points:</b> 1 point for the part (c) calculation; 1 point for a units, symmetry, normalization, or threshold check; 1 point for the interpretation: The matrix is Hermitian and has energies <i>-/+μ B</i>. Squaring <b><i>B</i></b> <i>·</i> <b><i>σ</i></b> gives <i>B<sup>2</sup>I</i>, so the roots are <i>-/+μ B</i>.</li><li><b>Part (d), 3 points:</b> 1 point for implementing the changed condition; 1 point for its justified consequence; 1 point for the limitation or diagnostic: The gap magnitude is unchanged, while the aligned and antialigned eigenstates swap relative to fixed labels. Field reversal changes the operator sign and exchanges the eigenvectors while preserving the unordered spectrum.</li></ul><h4>Acceptable alternatives</h4><p>Pauli-vector or explicit component algebra is acceptable. An equivalent phase convention, basis, diagram, or normalized state earns full credit when it is declared and used consistently. A verbal derivation is acceptable only if every amplitude relation and observable implication is unambiguous.</p><h4>Common errors</h4><p>Do not make the two off-diagonal entries identical when <i>B<sub>y</sub>≠0</i>. Other common errors are adding probabilities for coherent alternatives, squaring before summing amplitudes, omitting a complex conjugate, treating a global phase as measurable, and reporting a probability outside the interval from zero to one.</p>"
+ },
+ "FRQ-14": {
+  "page": 35,
+  "why": "<p><b>(a)</b> <i>|+</i> <b><i>n</i></b> ⟩<i>=cos(θ/2)|+z</i>⟩<i>+e<sup>iφ</sup>sin(θ/2)|-z</i>⟩. Substitution into <i>(</i> <b><i>n</i></b> <i>̂·</i> <b><i>σ</i></b> <i>)|+</i> <b><i>n</i></b> ⟩<i>=|+</i> <b><i>n</i></b> ⟩ verifies both component equations.</p><p><b>(b)</b> One consistent partner is <i>|-</i> <b><i>n</i></b> ⟩<i>=-e<sup>−iφ</sup>sin(θ/2)|+z</i>⟩<i>+cos(θ/2)|-z</i>⟩. The proposed partner is obtained by conjugating and swapping components with a relative minus sign.</p><p><b>(c)</b> Norms are one, overlap is zero, and the poles reduce to <i>z</i>-basis rays. At <i>θ=0,π</i> one component vanishes; its remaining azimuthal factor is only global.</p><p><b>(d)</b> In the gauge used in part (a), <i>|+</i> <b><i>n</i></b> <i>(θ,φ+2π)</i>⟩<i>=|+</i> <b><i>n</i></b> <i>(θ,φ)</i>⟩ exactly, so the direction and displayed ket return. This coordinate change must be distinguished from an active physical rotation: <i>U<sub>z</sub>(2π)=e<sup>−iπσ</sup><sub>z</sub>=-I</i>, which multiplies the spinor by <i>-1</i> while returning the same ray. The minus sign is only observable relative to an unrotated coherent reference. The symmetric half-angle gauge is antiperiodic under <i>φ→φ+2π</i>, whereas the gauge in part (a) absorbs that sign. Gauge choice cannot alter the ray or the result of an interferometric comparison.</p>",
+  "review": "<ul><li><b>Part (a), 3 points:</b> 1 point for the correct Field-direction eigenspinors setup; 1 point for the definitions requested in part (a); 1 point for the explicit conclusion: <i>|+</i> <b><i>n</i></b> ⟩<i>=cos(θ/2)|+z</i>⟩<i>+e<sup>iφ</sup>sin(θ/2)|-z</i>⟩. Substitution into <i>(</i> <b><i>n</i></b> <i>̂·</i> <b><i>σ</i></b> <i>)|+</i> <b><i>n</i></b> ⟩<i>=|+</i> <b><i>n</i></b> ⟩ verifies both component equations.</li><li><b>Part (b), 3 points:</b> 1 point for a valid starting relation; 1 point for the intermediate algebra specific to Field-direction eigenspinors; 1 point for the derived result: One consistent partner is <i>|-</i> <b><i>n</i></b> ⟩<i>=-e<sup>−iφ</sup>sin(θ/2)|+z</i>⟩<i>+cos(θ/2)|-z</i>⟩. The proposed partner is obtained by conjugating and swapping components with a relative minus sign.</li><li><b>Part (c), 3 points:</b> 1 point for the part (c) calculation; 1 point for a units, symmetry, normalization, or threshold check; 1 point for the interpretation: Norms are one, overlap is zero, and the poles reduce to <i>z</i>-basis rays. At <i>θ=0,π</i> one component vanishes; its remaining azimuthal factor is only global.</li><li><b>Part (d), 3 points:</b> 1 point for implementing the changed condition; 1 point for its justified consequence; 1 point for the limitation or diagnostic: In the gauge used in part (a), <i>|+</i> <b><i>n</i></b> <i>(θ,φ+2π)</i>⟩<i>=|+</i> <b><i>n</i></b> <i>(θ,φ)</i>⟩ exactly, so the direction and displayed ket return. This coordinate change must be distinguished from an active physical rotation: <i>U<sub>z</sub>(2π)=e<sup>−iπσ</sup><sub>z</sub>=-I</i>, which multiplies the spinor by <i>-1</i> while returning the same ray. The minus sign is only observable relative to an unrotated coherent reference. The symmetric half-angle gauge is antiperiodic under <i>φ→φ+2π</i>, whereas</li></ul><p>the gauge in part (a) absorbs that sign. Gauge choice cannot alter the ray or the result of an interferometric comparison.</p><h4>Acceptable alternatives</h4><p>Rotation-operator or direct eigenvector derivation is acceptable. An equivalent phase convention, basis, diagram, or normalized state earns full credit when it is declared and used consistently. A verbal derivation is acceptable only if every amplitude relation and observable implication is unambiguous.</p><h4>Common errors</h4><p>Do not use full polar angles or leave the partner unnormalized. Other common errors are adding probabilities for coherent alternatives, squaring before summing amplitudes, omitting a complex conjugate, treating a global phase as measurable, and reporting a probability outside the interval from zero to one.</p>"
+ },
+ "FRQ-15": {
+  "page": 36,
+  "why": "<p><b>(a)</b> <i>|+x</i>⟩<i>=(|+z</i>⟩<i>+|-z</i>⟩<i>)/√(2)</i>. The decomposition is coherent; replacing it by an equal mixture would erase every transverse signal.</p><p><b>(b)</b> The amplitudes become <i>e<sup>+iμ B</sup><sub>0</sub><sup>t/</sup></i><sup>ℏ</sup><i>/√(2)</i> and <i>e<sup>−iμ B</sup><sub>0</sub><sup>t/</sup></i><sup>ℏ</sup><i>/√(2)</i>. The ratio <i>C<sub>-</sub>/C<sub>+</sub>=e<sup>−2iμ B</sup><sub>0</sub><sup>t/</sup></i><sup>ℏ</sup> fixes the signed azimuth under the stated spinor convention.</p><p><b>(c)</b> The relative phase rate is <i>2μ B<sub>0</sub>/</i>ℏ; <i>P<sub>+x</sub>=cos<sup>2</sup>(μ B<sub>0</sub>t/</i>ℏ<i>)</i>, with a phase-shifted <i>y</i> signal. Projection onto <i>± x</i> gives cosine-and sine-squared probabilities whose sum is one.</p><p><b>(d)</b> Transverse off-diagonal coupling is resonant near <i>ω=2μ B<sub>0</sub>/</i>ℏ. It drives coherent population transfer; with inversion and feedback or a resonator, stimulated magnetic transitions supply the spin-maser mechanism. Dephasing multiplies the interference term by a coherence factor and leaves the <i>z</i> populations unchanged.</p>",
+  "review": "<ul><li><b>Part (a), 3 points:</b> 1 point for the correct Longitudinal spin phase setup; 1 point for the definitions requested in part (a); 1 point for the explicit conclusion: <i>|+x</i>⟩<i>=(|+z</i>⟩<i>+|-z</i>⟩<i>)/√(2)</i>. The decomposition is coherent; replacing it by an equal mixture would erase every transverse signal.</li><li><b>Part (b), 3 points:</b> 1 point for a valid starting relation; 1 point for the intermediate algebra specific to Longitudinal spin phase; 1 point for the derived result: The amplitudes become <i>e<sup>+iμ B</sup><sub>0</sub><sup>t/</sup></i><sup>ℏ</sup><i>/√(2)</i> and <i>e<sup>−iμ B</sup><sub>0</sub><sup>t/</sup></i><sup>ℏ</sup><i>/√(2)</i>. The ratio <i>C<sub>-</sub>/C<sub>+</sub>=e<sup>−2iμ B</sup><sub>0</sub><sup>t/</sup></i><sup>ℏ</sup> fixes the signed azimuth under the stated spinor convention.</li><li><b>Part (c), 3 points:</b> 1 point for the part (c) calculation; 1 point for a units, symmetry, normalization, or threshold check; 1 point for the interpretation: The relative phase rate is <i>2μ B<sub>0</sub>/</i>ℏ; <i>P<sub>+x</sub>=cos<sup>2</sup>(μ B<sub>0</sub>t/</i>ℏ<i>)</i>, with a phase-shifted <i>y</i> signal. Projection onto <i>± x</i> gives cosine- and sine-squared probabilities whose sum is one.</li><li><b>Part (d), 3 points:</b> 1 point for implementing the changed condition; 1 point for its justified consequence; 1 point for the limitation or diagnostic: Transverse off-diagonal coupling is resonant near <i>ω=2μ B<sub>0</sub>/</i>ℏ. It drives coherent population transfer; with inversion and feedback or a resonator, stimulated magnetic transitions supply the</li></ul><p>spin-maser mechanism. Dephasing multiplies the interference term by a coherence factor and leaves the <i>z</i> populations unchanged.</p><h4>Acceptable alternatives</h4><p>State-vector, density-matrix, or Bloch-vector propagation is acceptable. An equivalent phase convention, basis, diagram, or normalized state earns full credit when it is declared and used consistently. A verbal derivation is acceptable only if every amplitude relation and observable implication is unambiguous.</p><h4>Common errors</h4><p>Do not miss the factor of two in relative phase. Other common errors are adding probabilities for coherent alternatives, squaring before summing amplitudes, omitting a complex conjugate, treating a global phase as measurable, and reporting a probability outside the interval from zero to one.</p>"
+ },
+ "FRQ-16": {
+  "page": 37,
+  "why": "<p><b>(a)</b> The preceding <i>μ&gt;0</i> labels moment projection magnitude; the electron's moment vector points opposite its spin. With <i>e&gt;0</i>, approximately <i>γ<sub>e</sub>=-ge/(2m<sub>e</sub>)</i>, so spin and magnetic moment point oppositely.</p><p><b>(b)</b> For <i>B&gt;0</i>, <i>E<sub>m</sub>=-γ<sub>e</sub>m</i>ℏ <i>B</i>. Since <i>γ<sub>e</sub>&lt;0</i>, <i>E<sub>+1/2</sub>=+|γ<sub>e</sub>|</i>ℏ <i>B/2</i> and <i>E<sub>-1/2</sub>=-|γ<sub>e</sub>|</i>ℏ <i>B/2</i>. The lower state therefore has spin antiparallel to <i>+z</i>, but its magnetic moment is parallel to the field. Substituting both <i>m=+1/2</i> and <i>m=-1/2</i> is the essential sign check; merely quoting <i>E<sub>m</sub>=-γ<sub>e</sub>m</i>ℏ <i>B</i> does not establish the ordering.</p><p><b>(c)</b> The magnitude is <i>|γ<sub>e</sub>|B</i>; the sign of <i>γ<sub>e</sub></i> fixes rotation sense. The Heisenberg equation gives <i>d</i>⟨ <b><i>S</i></b> ⟩<i>/dt=γ<sub>e</sub></i>⟨ <b><i>S</i></b> ⟩<i>×</i> <b><i>B</i></b>.</p><p><b>(d)</b> The precession sense and relation between spin alignment and energy ordering reverse. A positive gyromagnetic ratio reverses the precession sense and the relation between spin alignment and low energy.</p>",
+  "review": "<ul><li><b>Part (a), 3 points:</b> 1 point for the correct Electron sign convention setup; 1 point for the definitions requested in part (a); 1 point for the explicit conclusion: The preceding <i>μ&gt;0</i> labels moment projection magnitude; the electron's moment vector points opposite its spin. With <i>e&gt;0</i>, approximately <i>γ<sub>e</sub>=-ge/(2m<sub>e</sub>)</i>, so spin and magnetic moment point oppositely.</li><li><b>Part (b), 3 points:</b> 1 point for a valid starting relation; 1 point for the intermediate algebra specific to Electron sign convention; 1 point for the derived result: For <i>B&gt;0</i>, <i>E<sub>m</sub>=-γ<sub>e</sub>m</i>ℏ <i>B</i>. Since <i>γ<sub>e</sub>&lt;0</i>, <i>E<sub>+1/2</sub>=+|γ<sub>e</sub>|</i>ℏ <i>B/2</i> and <i>E<sub>-1/2</sub>=-|γ<sub>e</sub>|</i>ℏ <i>B/2</i>. The lower state therefore has spin antiparallel to <i>+z</i>, but its magnetic moment is parallel to the field. Substituting both <i>m=+1/2</i> and <i>m=-1/2</i> is the essential sign check; merely quoting <i>E<sub>m</sub>=-γ<sub>e</sub>m</i>ℏ <i>B</i> does not establish the ordering.</li><li><b>Part (c), 3 points:</b> 1 point for the part (c) calculation; 1 point for a units, symmetry, normalization, or threshold check; 1 point for the interpretation: The magnitude is <i>|γ<sub>e</sub>|B</i>; the sign of <i>γ<sub>e</sub></i> fixes rotation sense. The Heisenberg equation gives <i>d</i>⟨ <b><i>S</i></b> ⟩<i>/dt=γ<sub>e</sub></i>⟨ <b><i>S</i></b> ⟩<i>×</i> <b><i>B</i></b>.</li><li><b>Part (d), 3 points:</b> 1 point for implementing the changed condition; 1 point for its justified consequence; 1 point for the limitation or diagnostic: The precession sense and relation between spin alignment and energy ordering reverse. A positive gyromagnetic ratio reverses the precession sense and the relation between spin alignment and low energy.</li></ul><h4>Acceptable alternatives</h4><p>A signed <i>γ<sub>e</sub></i> or explicit charge-and-<i>g</i> notation is acceptable. An equivalent phase convention, basis, diagram, or normalized state earns full credit when it is declared and used consistently. A verbal derivation is acceptable only if every amplitude relation and observable implication is unambiguous.</p><h4>Common errors</h4><p>Do not identify positive projection magnitude with the signed electron gyromagnetic ratio. Other common errors are adding probabilities for coherent alternatives, squaring before summing amplitudes, omitting a complex conjugate, treating a global phase as measurable, and reporting a probability outside the interval from zero to one.</p>"
+ },
+ "FRQ-17": {
+  "page": 38,
+  "why": "<p><b>(a)</b> <i>h<sub>0</sub></i> gives common phase; <b><i>h</i></b> determines splitting, eigenvectors, and coherent mixing. The identity component commutes with every state and supplies only <i>e<sup>−ih</sup><sub>0</sub><sup>t/</sup></i><sup>ℏ</sup>.</p><p><b>(b)</b> The energies are <i>h<sub>0</sub>±|</i> <b><i>h</i></b> <i>|</i>, with gap <i>2|</i> <b><i>h</i></b> <i>|</i>. Using <i>(</i> <b><i>h</i></b> <i>·</i> <b><i>σ</i></b> <i>)<sup>2</sup>=|</i> <b><i>h</i></b> <i>|<sup>2</sup>I</i> gives the two roots and exponential.</p><p><b>(c)</b> The Bloch vector rotates about <b><i>h</i></b> at angular-rate magnitude <i>2|</i> <b><i>h</i></b> <i>|/</i>ℏ, with sign set by convention. Pauli commutators yield <i>(d(</i> <b><i>r</i></b> <i>)/dt)=(2/</i>ℏ<i>)</i> <b><i>h</i></b> <i>×</i> <b><i>r</i></b>.</p><p><b>(d)</b> A parallel state is stationary as a ray; a perpendicular state traces a great-circle-type rotation around the axis. Parallel cross product is zero; perpendicular input maximizes the changing expectation components.</p>",
+  "review": "<ul><li><b>Part (a), 3 points:</b> 1 point for the correct General Bloch-vector dynamics setup; 1 point for the definitions requested in part (a); 1 point for the explicit conclusion: <i>h<sub>0</sub></i> gives common phase; <b><i>h</i></b> determines splitting, eigenvectors, and coherent mixing. The identity component commutes with every state and supplies only <i>e<sup>−ih</sup><sub>0</sub><sup>t/</sup></i><sup>ℏ</sup>.</li><li><b>Part (b), 3 points:</b> 1 point for a valid starting relation; 1 point for the intermediate algebra specific to General Bloch-vector dynamics; 1 point for the derived result: The energies are <i>h<sub>0</sub>±|</i> <b><i>h</i></b> <i>|</i>, with gap <i>2|</i> <b><i>h</i></b> <i>|</i>. Using <i>(</i> <b><i>h</i></b> <i>·</i> <b><i>σ</i></b> <i>)<sup>2</sup>=|</i> <b><i>h</i></b> <i>|<sup>2</sup>I</i> gives the two roots and exponential.</li><li><b>Part (c), 3 points:</b> 1 point for the part (c) calculation; 1 point for a units, symmetry, normalization, or threshold check; 1 point for the interpretation: The Bloch vector rotates about <b><i>h</i></b> at angular-rate magnitude <i>2|</i> <b><i>h</i></b> <i>|/</i>ℏ, with sign set by convention. Pauli commutators yield <i>(d(</i> <b><i>r</i></b> <i>)/dt)=(2/</i>ℏ<i>)</i> <b><i>h</i></b> <i>×</i> <b><i>r</i></b>.</li><li><b>Part (d), 3 points:</b> 1 point for implementing the changed condition; 1 point for its justified consequence; 1 point for the limitation or diagnostic: A parallel state is stationary as a ray; a perpendicular state traces a great-circle-type rotation around the axis. Parallel cross product is zero; perpendicular input maximizes the changing expectation components.</li></ul><h4>Acceptable alternatives</h4><p>Commutator or unitary-conjugation derivation is acceptable. An equivalent phase convention, basis, diagram, or normalized state earns full credit when it is declared and used consistently. A verbal derivation is acceptable only if every amplitude relation and observable implication is unambiguous.</p><h4>Common errors</h4><p>Do not let the identity term set Bloch precession. Other common errors are adding probabilities for coherent alternatives, squaring before summing amplitudes, omitting a complex conjugate, treating a global phase as measurable, and reporting a probability outside the interval from zero to one.</p>"
+ },
+ "FRQ-18": {
+  "page": 39,
+  "why": "<p><b>(a)</b> Both use <i>H=-</i> <b><i>μ</i></b> <i>·</i> <b><i>B</i></b> <i>(</i> <b><i>r</i></b> <i>)</i>, but only the second has appreciable position dependence. Keep the center-of-mass coordinate in the Hamiltonian before deciding whether a force exists.</p><p><b>(b)</b> A uniform field produces relative phase or precession without Stern-Gerlach separation. In a uniform field, the field-axis Hamiltonian is diagonal and only relative phase changes.</p><p><b>(c)</b> For adiabatic field-axis states, let <i>+</i> denote moment aligned with <b><i>B</i></b> and <i>-</i> denote antialigned. The energies are <i>E<sub>+</sub>=-μ B</i> and <i>E<sub>-</sub>=+μ B</i>. Thus <b><i>F</i></b><i><sub>+</sub>=-</i> ∇ <i>E<sub>+</sub>=+μ</i> ∇ <i>B</i>, while <b><i>F</i></b><i><sub>-</sub>=-</i> ∇ <i>E<sub>-</sub>=-μ</i> ∇ <i>B</i>; spin becomes correlated with path. The signed result assumes adiabatic following of the local field axis; rapid direction changes can mix the branches instead of producing two independently followed force laws.</p><p><b>(d)</b> Interference requires path overlap and erasure of distinguishing environmental or apparatus records. Recombination needs spatial overlap and indistinguishable records; otherwise one obtains an incoherent spin mixture.</p>",
+  "review": "<ul><li><b>Part (a), 3 points:</b> 1 point for the correct Uniform field versus gradient setup; 1 point for the definitions requested in part (a); 1 point for the explicit conclusion: Both use <i>H=-</i> <b><i>μ</i></b> <i>·</i> <b><i>B</i></b> <i>(</i> <b><i>r</i></b> <i>)</i>, but only the second has appreciable position dependence. Keep the center-of-mass coordinate in the Hamiltonian before deciding whether a force exists.</li><li><b>Part (b), 3 points:</b> 1 point for a valid starting relation; 1 point for the intermediate algebra specific to Uniform field versus gradient; 1 point for the derived result: A uniform field produces relative phase or precession without Stern-Gerlach separation. In a uniform field, the field-axis Hamiltonian is diagonal and only relative phase changes.</li><li><b>Part (c), 3 points:</b> 1 point for the part (c) calculation; 1 point for a units, symmetry, normalization, or threshold check; 1 point for the interpretation: For adiabatic field-axis states, let <i>+</i> denote moment aligned with <b><i>B</i></b> and <i>-</i> denote antialigned. The energies are <i>E<sub>+</sub>=-μ B</i> and <i>E<sub>-</sub>=+μ B</i>. Thus <b><i>F</i></b><i><sub>+</sub>=-</i> ∇ <i>E<sub>+</sub>=+μ</i> ∇ <i>B</i>, while <b><i>F</i></b><i><sub>-</sub>=-</i> ∇ <i>E<sub>-</sub>=-μ</i> ∇ <i>B</i>; spin becomes correlated with path. The signed result assumes adiabatic following of the local field axis; rapid direction changes can mix the branches instead of producing two independently followed force laws.</li><li><b>Part (d), 3 points:</b> 1 point for implementing the changed condition; 1 point for its justified consequence; 1 point for the limitation or diagnostic: Interference requires path overlap and erasure of distinguishing environmental or apparatus records. Recombination needs spatial overlap and indistinguishable records; otherwise one obtains an incoherent spin mixture.</li></ul><h4>Acceptable alternatives</h4><p>Energy-gradient or wave-packet phase-gradient derivation is acceptable. An equivalent phase convention, basis, diagram, or normalized state earns full credit when it is declared and used consistently. A verbal derivation is acceptable only if every amplitude relation and observable implication is unambiguous.</p><h4>Common errors</h4><p>Do not claim a uniform field spatially separates the beam. Other common errors are adding probabilities for coherent alternatives, squaring before summing amplitudes, omitting a complex conjugate, treating a global phase as measurable, and reporting a probability outside the interval from zero to one.</p>"
+ },
+ "FRQ-19": {
+  "page": 40,
+  "why": "<p><b>(a)</b> It cannot consistently produce intrinsic half-integer angular momentum, two-valued projections, correct moment, and relativistically acceptable surface motion. The required surface speed and continuous projection picture conflict with relativistic and Stern-Gerlach facts.</p><p><b>(b)</b> Use a two-component spinor, Pauli operators, quantized measurement outcomes, and the signed magnetic Hamiltonian. Pauli operators act on an internal two-dimensional space and have eigenvalues fixed by ℏ<i>/2</i>.</p><p><b>(c)</b> Expectation values obey a torque-like precession equation, so vector geometry predicts ensemble means without supplying a microscopic rotating sphere. The expectation vector obeys a classical-looking torque equation without becoming a material rotation axis.</p><p><b>(d)</b> A <i>2π</i> versus <i>4π</i> coherent rotation or half-angle analyzer dependence reveals spinor structure. A coherent <i>2π</i> versus <i>4π</i> experiment distinguishes spinor topology from an ordinary vector.</p>",
+  "review": "<ul><li><b>Part (a), 3 points:</b> 1 point for the correct Classical-spin analogy audit setup; 1 point for the definitions requested in part (a); 1 point for the explicit conclusion: It cannot consistently produce intrinsic half-integer angular momentum, two-valued projections, correct moment, and relativistically acceptable surface motion. The required surface speed and continuous projection picture conflict with relativistic and Stern-Gerlach facts.</li><li><b>Part (b), 3 points:</b> 1 point for a valid starting relation; 1 point for the intermediate algebra specific to Classical-spin analogy audit; 1 point for the derived result: Use a two-component spinor, Pauli operators, quantized measurement outcomes, and the signed magnetic Hamiltonian. Pauli operators act on an internal two-dimensional space and have eigenvalues fixed by ℏ<i>/2</i>.</li><li><b>Part (c), 3 points:</b> 1 point for the part (c) calculation; 1 point for a units, symmetry, normalization, or threshold check; 1 point for the interpretation: Expectation values obey a torque-like precession equation, so vector geometry predicts ensemble means without supplying a microscopic rotating sphere. The expectation vector obeys a classical-looking torque equation without becoming a material rotation axis.</li><li><b>Part (d), 3 points:</b> 1 point for implementing the changed condition; 1 point for its justified consequence; 1 point for the limitation or diagnostic: A <i>2π</i> versus <i>4π</i> coherent rotation or half-angle analyzer dependence reveals spinor structure. A coherent <i>2π</i> versus <i>4π</i> experiment distinguishes spinor topology from an ordinary vector.</li></ul><h4>Acceptable alternatives</h4><p>An evidence-based conceptual argument with spinor predictions is acceptable. An equivalent phase convention, basis, diagram, or normalized state earns full credit when it is declared and used consistently. A verbal derivation is acceptable only if every amplitude relation and observable implication is unambiguous.</p><h4>Common errors</h4><p>Do not present expectation-vector geometry as a literal rotating sphere. Other common errors are adding probabilities for coherent alternatives, squaring before summing amplitudes, omitting a complex conjugate, treating a global phase as measurable, and reporting a probability outside the interval from zero to one.</p>"
+ },
+ "FRQ-20": {
+  "page": 41,
+  "why": "<p><b>(a)</b> For the molecular ion in <i>(|L</i>⟩<i>,|R</i>⟩<i>)</i>, <i>h<sub>0</sub>=(α<sub>L</sub>+α<sub>R</sub>)/2</i> and <b><i>h</i></b> <i>=(-J,0,(α<sub>L</sub>-α<sub>R</sub>)/2)</i>. For ammonia in <i>(|1</i>⟩<i>,|2</i>⟩<i>)</i>, <i>h<sub>0</sub>=E<sub>0</sub></i> and <b><i>h</i></b> <i>=(-A,0,μE)</i>. For spin in <i>(|+z</i>⟩<i>,|-z</i>⟩<i>)</i>, <i>h<sub>0</sub>=0</i> and <b><i>h</i></b> <i>=-μ(B<sub>x</sub>,B<sub>y</sub>,B<sub>z</sub>)</i>. Matching <i>h<sub>0</sub></i> and <b><i>h</i></b> fixes two-state kinematics, but the measured operators remain charge or bond density, molecular dipole, and spin projection, respectively.</p><p><b>(b)</b> Every model has energies <i>h<sub>0</sub>±|</i> <b><i>h</i></b> <i>|</i>. The universal roots follow by squaring the traceless Pauli part.</p><p><b>(c)</b> Measure charge density or bond energy, molecular dipole or Stark force, and spin projection or precession, respectively. Different observables explain why identical population algebra can correspond to bond density, dipole orientation, or spin count.</p><p><b>(d)</b> Extra orbitals spoil the ion truncation, other molecular levels spoil ammonia, and orbital or environmental coupling modifies spin. Testing for leakage or omitted levels is a separate empirical step in every implementation.</p>",
+  "review": "<ul><li><b>Part (a), 3 points:</b> 1 point for the correct Cross-system two-state comparison setup; 1 point for the definitions requested in part (a); 1 point for the explicit conclusion: For the molecular ion in <i>(|L</i>⟩<i>,|R</i>⟩<i>)</i>, <i>h<sub>0</sub>=(α<sub>L</sub>+α<sub>R</sub>)/2</i> and <b><i>h</i></b> <i>=(-J,0,(α<sub>L</sub>-α<sub>R</sub>)/2)</i>. For ammonia in <i>(|1</i>⟩<i>,|2</i>⟩<i>)</i>, <i>h<sub>0</sub>=E<sub>0</sub></i> and <b><i>h</i></b> <i>=(-A,0,μE)</i>. For spin in <i>(|+z</i>⟩<i>,|-z</i>⟩<i>)</i>, <i>h<sub>0</sub>=0</i> and <b><i>h</i></b> <i>=-μ(B<sub>x</sub>,B<sub>y</sub>,B<sub>z</sub>)</i>. Matching <i>h<sub>0</sub></i> and <b><i>h</i></b> fixes two-state kinematics, but the measured operators remain charge or bond density, molecular dipole, and spin projection, respectively.</li><li><b>Part (b), 3 points:</b> 1 point for a valid starting relation; 1 point for the intermediate algebra specific to Cross-system two-state comparison; 1 point for the derived result: Every model has energies <i>h<sub>0</sub>±|</i> <b><i>h</i></b> <i>|</i>. The universal roots follow by squaring the traceless Pauli part.</li><li><b>Part (c), 3 points:</b> 1 point for the part (c) calculation; 1 point for a units, symmetry, normalization, or threshold check; 1 point for the interpretation: Measure charge density or bond energy, molecular dipole or Stark force, and spin projection or precession, respectively. Different observables explain why identical population algebra can correspond to bond density, dipole orientation, or spin count.</li><li><b>Part (d), 3 points:</b> 1 point for implementing the changed condition; 1 point for its justified consequence; 1 point for the limitation or diagnostic: Extra orbitals spoil the ion truncation, other molecular levels spoil ammonia, and orbital or environmental coupling modifies spin. Testing for leakage or omitted levels is a separate empirical step in every implementation.</li></ul><h4>Acceptable alternatives</h4><p>A table or three separate Pauli mappings is acceptable. An equivalent phase convention, basis, diagram, or normalized state earns full credit when it is declared and used consistently. A verbal derivation is acceptable only if every amplitude relation and observable implication is unambiguous.</p><h4>Common errors</h4><p>Do not infer identical microscopic mechanisms from identical spectra. Other common errors are adding probabilities for coherent alternatives, squaring before summing amplitudes, omitting a complex conjugate, treating a global phase as measurable, and reporting a probability outside the interval from zero to one.</p>"
+ }
+});

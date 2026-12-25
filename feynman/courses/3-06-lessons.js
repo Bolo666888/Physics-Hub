@@ -1,0 +1,412 @@
+Feynman.add('3-06', 'lessons', [
+ {
+  "id": "1",
+  "title": "Transforming amplitudes",
+  "page": 3,
+  "groups": [
+   {
+    "body": "<p>How can the same spin state be described in two complete analyzer bases without changing any physical prediction?</p>"
+   },
+   {
+    "body": "<p>Let <i>{|i<sub>S</sub></i>⟩<i>}</i> and <i>{|j<sub>T</sub></i>⟩<i>}</i> be orthonormal complete bases for the same two-dimensional state space. Write <i>C<sub>i</sub>=</i>⟨ <i>i<sub>S</sub>|ψ</i>⟩ and <i>C'<sub>j</sub>=</i>⟨ <i>j<sub>T</sub>|ψ</i>⟩. The reverse amplitude is the complex conjugate: ⟨<i>χ|ψ</i>⟩<i><sup>*</sup>=</i>⟨<i>ψ|χ</i>⟩. Completeness and orthogonality, not a hidden classical direction, justify the change of basis.</p><span class=\"fl-display\">\\sum_i|i_S\\rangle \\langle  i_S|=I,\\quad C'_j=\\sum_i\\langle  j_T|i_S\\rangle  C_i,\\quad R^\\dagger  R=I</span>",
+    "heading": "Building the model"
+   },
+   {
+    "body": "<p>Insert the identity between the new bra and the state. The coefficients <i>R<sub>ji</sub>=</i>⟨ <i>j<sub>T</sub>|i<sub>S</sub></i>⟩ form the transformation matrix. Orthonormality of both bases gives <i>Σ<sub>j</sub>R<sub>ji</sub><sup>*</sup>R<sub>jk</sub>=δ<sub>ik</sub></i>, so the transformation is unitary and preserves <i>Σ<sub>i</sub>|C<sub>i</sub>|<sup>2</sup></i>. A second basis change composes by matrix multiplication in temporal order. Rephasing any basis vector changes a row or column phase but leaves every closed amplitude and probability invariant. Choosing the common phase so that the transformation belongs to <i>SU(2)</i> is a convention that makes composition clean; it adds no observable.</p><p><b>Reasoning audit for Transforming amplitudes.</b> Rebuild the argument around its controlling question: How can the same spin state be described in two complete analyzer bases without changing any physical prediction? Name the prepared state or model space, identify the mathematical quantity that is propagated, and locate the first step at which an observable probability is formed. If alternatives contribute to one detector event, state whether a physical record distinguishes them before choosing amplitude or probability addition. Finally identify the approximation in the displayed derivation whose removal would change the prediction.</p>",
+    "heading": "Derivation"
+   },
+   {
+    "body": "<p>A state is the basis-independent object; its component column is a coordinate description. The entries of a rotation matrix are themselves transition amplitudes between preparation and analyzer states. Unitarity is the operational statement that a complete analyzer still finds the particle somewhere with total probability one. Relative phases between components remain essential because later analyzers recombine them.</p><p><b>Operational reading.</b> In Transforming amplitudes, the preparation licenses a particular state, basis, or Hamiltonian; the evolution rule turns it into amplitudes for specified final events; and repeated detector counts test their absolute squares. Keep those three layers distinct. The practical destination of this section is Change-of-basis amplitudes connect sequential Stern-Gerlach analyzers, polarization qubits, quantum gates, tomography, and any two-level measurement. That application is meaningful only when the state description and the actual measurement basis are both stated.</p>",
+    "heading": "What we can measure"
+   },
+   {
+    "body": "<p>For identical bases <i>R=I</i>. Applying the inverse <i>R</i><sup>†</sup> restores the original components. The norm and every inner product are unchanged. Multiplying the entire state by <i>e<sup>iδ</sup></i> changes no probability, while multiplying only one component generally changes interference in another basis.</p><p><b>Targeted audit.</b> For Transforming amplitudes, carry out the checks above before trusting the interpretation. In addition, verify that every complex phase enters only through a convention-invariant combination, every reported probability is normalized, and every dimensional quantity has the stated units. Then take one simple limit suggested by the model and confirm that the equation approaches the expected special case. This guards directly against the section's characteristic error: A basis change does not physically rotate the particle or erase information. It relabels the same state with new amplitudes; an active physical rotation uses the inverse-sign unitary and must be distinguished explicitly.</p>",
+    "heading": "Independent checks"
+   },
+   {
+    "body": "<p>The two-component description assumes an isolated spin-one-half degree of freedom and a complete pair of outcomes. Spatial wave packets, apparatus entanglement, loss, and additional internal levels require a larger state space. A nonunitary effective map can describe postselection, but it is not a closed basis rotation.</p>",
+    "heading": "Domain of validity"
+   },
+   {
+    "body": "<p>A basis change does not physically rotate the particle or erase information. It relabels the same state with new amplitudes; an active physical rotation uses the inverse-sign unitary and must be distinguished explicitly.</p>",
+    "heading": "Common mistake",
+    "kind": "alert"
+   },
+   {
+    "body": "<p>Change-of-basis amplitudes connect sequential Stern-Gerlach analyzers, polarization qubits, quantum gates, tomography, and any two-level measurement.</p><p><b>Transfer task.</b> Starting from Transforming amplitudes, change one apparatus setting or one model parameter in this application: Change-of-basis amplitudes connect sequential Stern-Gerlach analyzers, polarization qubits, quantum gates, tomography, and any two-level measurement. Predict first which amplitude or matrix element changes, then which probability changes, and finally which recorded frequency would reveal it. This sequence turns the section into a reusable method rather than an isolated formula.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/3-06T-05-21.webp\" alt=\"Spinor Amplitude Transform · old amplitudes · a+, a- · unitary matrix · half-angle entries · new amplitudes · b+, b- · a unitary spinor transformation preserves total probability\"></button><figcaption>Overlap amplitudes transform one normalized spinor between two complete orthonormal bases.</figcaption></figure>",
+    "heading": "Applications"
+   }
+  ]
+ },
+ {
+  "id": "2",
+  "title": "Transforming to a rotated coordinate system",
+  "page": 5,
+  "groups": [
+   {
+    "body": "<p>Why can rotational symmetry determine spin-one-half transformation amplitudes from the relative orientation of two analyzers?</p>"
+   },
+   {
+    "body": "<p>An apparatus <i>S</i> prepares the <i>+S</i> or <i>-S</i> state and an apparatus <i>T</i> analyzes in a rotated frame. Isotropy says probabilities depend only on the rotation taking <i>S</i> to <i>T</i>, not on the laboratory's absolute orientation. Both channels of an intermediate analyzer remain open, so no measurement record distinguishes them and their amplitudes must be summed.</p><span class=\"fl-display\">R_{ki}^{US}=\\sum_j R_{kj}^{UT}R_{ji}^{TS},\\quad R_\\mathrm{std}=\\frac R{\\sqrt{\\det R}},\\quad\\det R_\\mathrm{std}=1</span>",
+    "heading": "Building the model"
+   },
+   {
+    "body": "<p>Resolve the amplitude from an <i>S</i> state to a <i>U</i> outcome through the complete <i>T</i> basis. Because neither <i>T</i> path is blocked nor recorded, the alternatives are coherent, so the matrix product follows. Probability preservation makes a raw overlap matrix <i>R</i> unitary, whose determinant is a unit-modulus phase <i>e<sup>iχ</sup></i>. Choose the square-root branch continuously from the identity and define <i>R<sub>std</sub>=R/e<sup>iχ/2</sup>=R/√(det R)</i>. The standardized matrix has determinant one. Under composition, the continuous determinant half-phases multiply with the raw matrices, so standardized representatives obey the same ordered group law; the remaining possible common sign is precisely the double cover that later gives <i>2π maps to -I</i>.</p><p><b>Reasoning audit for Transforming to a rotated coordinate system.</b> Rebuild the argument around its controlling question: Why can rotational symmetry determine spin-one-half transformation amplitudes from the relative orientation of two analyzers? Name the prepared state or model space, identify the mathematical quantity that is propagated, and locate the first step at which an observable probability is formed. If alternatives contribute to one detector event, state whether a physical record distinguishes them before choosing amplitude or probability addition. Finally identify the approximation in the displayed derivation whose removal would change the prediction.</p>",
+    "heading": "Derivation"
+   },
+   {
+    "body": "<p>The rotation matrix is not an ordinary rotation of a three-component arrow. It acts on two complex amplitudes and represents the same physical spatial rotation up to a sign. The map from <i>SU(2)</i> spinors to <i>SO(3)</i> directions is two-to-one: <i>U</i> and <i>-U</i> rotate the Bloch vector identically.</p><p><b>Operational reading.</b> In Transforming to a rotated coordinate system, the preparation licenses a particular state, basis, or Hamiltonian; the evolution rule turns it into amplitudes for specified final events; and repeated detector counts test their absolute squares. Keep those three layers distinct. The practical destination of this section is Composition laws let a complicated analyzer orientation be built from rotations about convenient axes and underlie single-qubit gate synthesis. That application is meaningful only when the state description and the actual measurement basis are both stated.</p>",
+    "heading": "What we can measure"
+   },
+   {
+    "body": "<p>Composition order matters for rotations about different axes. A rotation followed by its inverse gives identity. Directly verify <i>det(R/√(det R))=1</i> for a two-by-two matrix. Follow the square-root branch continuously; an arbitrary branch jump can introduce the meaningful spinor sign. If the intermediate analyzer blocks or records a channel, the completeness sum no longer describes the experimental operation.</p><p><b>Targeted audit.</b> For Transforming to a rotated coordinate system, carry out the checks above before trusting the interpretation. In addition, verify that every complex phase enters only through a convention-invariant combination, every reported probability is normalized, and every dimensional quantity has the stated units. Then take one simple limit suggested by the model and confirm that the equation approaches the expected special case. This guards directly against the section's characteristic error: Passing through a wide-open analyzer is modeled as identity only when the paths are coherently recombined. Merely leaving both exits physically separate can entangle spin with path and change later interference.</p>",
+    "heading": "Independent checks"
+   },
+   {
+    "body": "<p>Rotational isotropy and an ideal two-outcome spin degree of freedom are assumed. Magnetic fields during flight can add dynamical phases. Real Stern-Gerlach devices couple spin to position and may not implement a perfectly reversible open-channel transformation.</p>",
+    "heading": "Domain of validity"
+   },
+   {
+    "body": "<p>Passing through a wide-open analyzer is modeled as identity only when the paths are coherently recombined. Merely leaving both exits physically separate can entangle spin with path and change later interference.</p>",
+    "heading": "Common mistake",
+    "kind": "alert"
+   },
+   {
+    "body": "<p>Composition laws let a complicated analyzer orientation be built from rotations about convenient axes and underlie single-qubit gate synthesis.</p><p><b>Transfer task.</b> Starting from Transforming to a rotated coordinate system, change one apparatus setting or one model parameter in this application: Composition laws let a complicated analyzer orientation be built from rotations about convenient axes and underlie single-qubit gate synthesis. Predict first which amplitude or matrix element changes, then which probability changes, and finally which recorded frequency would reveal it. This sequence turns the section into a reusable method rather than an isolated formula.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/3-06T-07-17.webp\" alt=\"Rotated Axes · laboratory rotated · coordinate rotation mixes up and down amplitudes through half angles\"></button><figcaption>Sequential rotated analyzers compose through an open intermediate basis in a fixed matrix order.</figcaption></figure>",
+    "heading": "Applications"
+   }
+  ]
+ },
+ {
+  "id": "3",
+  "title": "Rotations about the z-axis",
+  "page": 7,
+  "groups": [
+   {
+    "body": "<p>Why does a passive rotation of the reference axes about <i>z</i> change spin-up and spin-down phases by opposite half angles?</p>"
+   },
+   {
+    "body": "<p>Use the passive convention of the chapter: the physical state is fixed while the analyzer frame is rotated through a right-handed angle <i>φ</i>. The <i>z</i>-outcome probabilities cannot change, so only phases can change. Continuous composition makes each phase linear in <i>φ</i>, and the smallest nontrivial spin-one-half representation uses opposite coefficients <i>±1/2</i>.</p><span class=\"fl-display\">C'_+=e^{i\\phi /2}C_+,\\quad C'_-=e^{-i\\phi /2}C_-,\\quad R_z(2\\pi)=-I,\\quad R_z(4\\pi)=I</span>",
+    "heading": "Building the model"
+   },
+   {
+    "body": "<p>Let the diagonal factors be <i>e<sup>imφ</sup></i> and <i>e<sup>−imφ</sup></i>. Two successive rotations require phases to add. Rotational consistency with transverse analyzers selects <i>m=1/2</i>. Therefore a <i>2π</i> axis rotation multiplies both components by <i>-1</i>, and a <i>4π</i> rotation restores the exact spinor. The common minus sign leaves any isolated spin probability unchanged, yet it becomes a relative phase if only one arm of a coherent interferometer undergoes the rotation.</p><p><b>Reasoning audit for Rotations about the z-axis.</b> Rebuild the argument around its controlling question: Why does a passive rotation of the reference axes about <i>z</i> change spin-up and spin-down phases by opposite half angles? Name the prepared state or model space, identify the mathematical quantity that is propagated, and locate the first step at which an observable probability is formed. If alternatives contribute to one detector event, state whether a physical record distinguishes them before choosing amplitude or probability addition. Finally identify the approximation in the displayed derivation whose removal would change the prediction.</p>",
+    "heading": "Derivation"
+   },
+   {
+    "body": "<p>The Bloch vector and all spin-direction probabilities return after <i>2π</i>, while the spinor itself returns only after <i>4π</i>. This is the central distinction between rays and vectors: a pure state is physically unchanged by a global phase, but controlled phase differences between histories are observable.</p><p><b>Operational reading.</b> In Rotations about the z-axis, the preparation licenses a particular state, basis, or Hamiltonian; the evolution rule turns it into amplitudes for specified final events; and repeated detector counts test their absolute squares. Keep those three layers distinct. The practical destination of this section is Half-angle phase shifts appear in neutron interferometry, spin echo, qubit phase gates, geometric phases, and the topology of rotations. That application is meaningful only when the state description and the actual measurement basis are both stated.</p>",
+    "heading": "What we can measure"
+   },
+   {
+    "body": "<p>At <i>φ=0</i> the identity is recovered. At <i>φ=π</i>, a transverse <i>+x</i> state becomes the ray associated with <i>-x</i>. Norms are preserved. The active-state rotation is <i>U<sub>z</sub>(φ)=e<sup>−iφσ</sup><sub>z</sub><sup>/2</sup></i>, the inverse of this passive transformation.</p><p><b>Targeted audit.</b> For Rotations about the z-axis, carry out the checks above before trusting the interpretation. In addition, verify that every complex phase enters only through a convention-invariant combination, every reported probability is normalized, and every dimensional quantity has the stated units. Then take one simple limit suggested by the model and confirm that the equation approaches the expected special case. This guards directly against the section's characteristic error: Saying that a spin-one-half particle must be physically turned through <i>4π</i> before any observable returns is wrong. Directional observables return after <i>2π</i>; only a phase-sensitive comparison detects the intervening sign.</p>",
+    "heading": "Independent checks"
+   },
+   {
+    "body": "<p>The sign of the exponent depends on whether the state or coordinate frame is rotated. The <i>4π</i> statement concerns coherent spinor evolution; an ordinary measurement of a single isolated orientation cannot distinguish the global sign after <i>2π</i>.</p>",
+    "heading": "Domain of validity"
+   },
+   {
+    "body": "<p>Saying that a spin-one-half particle must be physically turned through <i>4π</i> before any observable returns is wrong. Directional observables return after <i>2π</i>; only a phase-sensitive comparison detects the intervening sign.</p>",
+    "heading": "Common mistake",
+    "kind": "alert"
+   },
+   {
+    "body": "<p>Half-angle phase shifts appear in neutron interferometry, spin echo, qubit phase gates, geometric phases, and the topology of rotations.</p><p><b>Transfer task.</b> Starting from Rotations about the z-axis, change one apparatus setting or one model parameter in this application: Half-angle phase shifts appear in neutron interferometry, spin echo, qubit phase gates, geometric phases, and the topology of rotations. Predict first which amplitude or matrix element changes, then which probability changes, and finally which recorded frequency would reveal it. This sequence turns the section into a reusable method rather than an isolated formula.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/3-06T-09-15.webp\" alt=\"Z Rotation Phase · up phase · down phase · a z rotation gives opposite phases to the two z-basis amplitudes\"></button><figcaption>A z-axis frame rotation gives opposite half-angle phases and the two-pi spinor sign.</figcaption></figure>",
+    "heading": "Applications"
+   }
+  ]
+ },
+ {
+  "id": "4",
+  "title": "Rotations of 180 and 90 about y",
+  "page": 9,
+  "groups": [
+   {
+    "body": "<p>How do spatial symmetry, phase convention, and composition determine finite rotations that mix the <i>z</i>-basis amplitudes?</p>"
+   },
+   {
+    "body": "<p>Keep the passive rotated-axis convention and choose the standard <i>y</i>-axis phase. A <i>180<sup>°</sup></i> rotation exchanges the meanings of up and down, while two successive <i>180<sup>°</sup></i> rotations must produce the spinor factor <i>-I</i>. A <i>90<sup>°</sup></i> transformation is a unitary square root of the <i>180<sup>°</sup></i> result.</p><span class=\"fl-display\">C'_+=\\cos \\frac\\theta 2 C_++\\sin \\frac\\theta 2 C_-,\\quad C'_-=-\\sin \\frac\\theta 2 C_++\\cos \\frac\\theta 2 C_-</span>",
+    "heading": "Building the model"
+   },
+   {
+    "body": "<p>For <i>θ=π</i>, the standard convention gives <i>C'<sub>+</sub>=C<sub>-</sub></i> and <i>C'<sub>-</sub>=-C<sub>+</sub></i>. Squaring this transformation produces <i>(-C<sub>+</sub>,-C<sub>-</sub>)</i>, exactly the <i>2π</i> spinor sign. For <i>θ=π/2</i>, unitarity and the square condition yield coefficients <i>1/√(2)</i> with the same sign pattern. Continuity extends the result to arbitrary <i>θ</i>. The relative minus sign cannot be removed without also changing basis phases elsewhere.</p><p><b>Reasoning audit for Rotations of 180 and 90 about y.</b> Rebuild the argument around its controlling question: How do spatial symmetry, phase convention, and composition determine finite rotations that mix the <i>z</i>-basis amplitudes? Name the prepared state or model space, identify the mathematical quantity that is propagated, and locate the first step at which an observable probability is formed. If alternatives contribute to one detector event, state whether a physical record distinguishes them before choosing amplitude or probability addition. Finally identify the approximation in the displayed derivation whose removal would change the prediction.</p>",
+    "heading": "Derivation"
+   },
+   {
+    "body": "<p>A <i>+z</i> preparation has equal probabilities for <i>+x</i> and <i>-x</i>, but the signed amplitudes matter when recombined. The half-angle structure is not an empirical probability shortcut; it is the unique continuous unitary representation consistent with rotation composition and spin one-half.</p><p><b>Operational reading.</b> In Rotations of 180 and 90 about y, the preparation licenses a particular state, basis, or Hamiltonian; the evolution rule turns it into amplitudes for specified final events; and repeated detector counts test their absolute squares. Keep those three layers distinct. The practical destination of this section is These rotations implement real-valued qubit gates, convert <i>z</i>-basis preparations into transverse superpositions, and calibrate Stern-Gerlach analyzers. That application is meaningful only when the state description and the actual measurement basis are both stated.</p>",
+    "heading": "What we can measure"
+   },
+   {
+    "body": "<p>At <i>θ=0</i> the identity appears; at <i>π</i> the channels swap with one minus sign; at <i>2π</i> both amplitudes change sign. The columns are orthonormal and the transformation's inverse is obtained by replacing <i>θ</i> with <i>-θ</i>.</p><p><b>Targeted audit.</b> For Rotations of 180 and 90 about y, carry out the checks above before trusting the interpretation. In addition, verify that every complex phase enters only through a convention-invariant combination, every reported probability is normalized, and every dimensional quantity has the stated units. Then take one simple limit suggested by the model and confirm that the equation approaches the expected special case. This guards directly against the section's characteristic error: The minus sign is not a negative probability and cannot be discarded merely because each single-channel probability uses an absolute square.</p>",
+    "heading": "Independent checks"
+   },
+   {
+    "body": "<p>Different phase conventions can move the minus sign among matrix entries, but all complete experimental probabilities agree. One must not combine formulas taken from inconsistent conventions.</p>",
+    "heading": "Domain of validity"
+   },
+   {
+    "body": "<p>The minus sign is not a negative probability and cannot be discarded merely because each single-channel probability uses an absolute square.</p>",
+    "heading": "Common mistake",
+    "kind": "alert"
+   },
+   {
+    "body": "<p>These rotations implement real-valued qubit gates, convert <i>z</i>-basis preparations into transverse superpositions, and calibrate Stern-Gerlach analyzers.</p><p><b>Transfer task.</b> Starting from Rotations of 180 and 90 about y, change one apparatus setting or one model parameter in this application: These rotations implement real-valued qubit gates, convert <i>z</i>-basis preparations into transverse superpositions, and calibrate Stern-Gerlach analyzers. Predict first which amplitude or matrix element changes, then which probability changes, and finally which recorded frequency would reveal it. This sequence turns the section into a reusable method rather than an isolated formula.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/3-06T-11-16.webp\" alt=\"Y Rotation Half Angles · 0 deg 180 deg 360 deg · physical directions repeat after 360 degrees, while a spinor changes sign\"></button><figcaption>Half-angle sine and cosine amplitudes generate the standard y-axis channel mixing.</figcaption></figure>",
+    "heading": "Applications"
+   }
+  ]
+ },
+ {
+  "id": "5",
+  "title": "Rotations about x",
+  "page": 11,
+  "groups": [
+   {
+    "body": "<p>How can rotations about <i>x</i> be synthesized from known <i>y</i>- and <i>z</i>-axis transformations, and why do their mixing amplitudes carry <i>i</i>?</p>"
+   },
+   {
+    "body": "<p>Conjugate a <i>z</i>-axis rotation by <i>±90<sup>°</sup></i> rotations about <i>y</i>, which carries the <i>z</i>-axis onto <i>x</i>. Because the chapter uses passive coordinate rotations, preserve the stated order and signs. The complex phases distinguish <i>x</i>- from <i>y</i>-axis mixing.</p><span class=\"fl-display\">C'_+=\\cos \\frac\\alpha 2 C_++i\\sin \\frac\\alpha 2 C_-,\\quad C'_-=i\\sin \\frac\\alpha 2 C_++\\cos \\frac\\alpha 2 C_-</span>",
+    "heading": "Building the model"
+   },
+   {
+    "body": "<p>Apply <i>R<sub>y</sub>(π/2)</i>, then <i>R<sub>z</sub>(α)</i> in the intermediate frame, then <i>R<sub>y</sub>(-π/2)</i>. Multiplying in the order of action and collecting exponentials gives the displayed cosine and <i>i</i>-sine terms. In Pauli language the passive matrix is <i>R<sub>x</sub>(α)=cos(α/2)I+isin(α/2)σ<sub>x</sub></i>. Its active inverse has the minus sign before <i>i</i>.</p><p><b>Reasoning audit for Rotations about x.</b> Rebuild the argument around its controlling question: How can rotations about <i>x</i> be synthesized from known <i>y</i>- and <i>z</i>-axis transformations, and why do their mixing amplitudes carry <i>i</i>? Name the prepared state or model space, identify the mathematical quantity that is propagated, and locate the first step at which an observable probability is formed. If alternatives contribute to one detector event, state whether a physical record distinguishes them before choosing amplitude or probability addition. Finally identify the approximation in the displayed derivation whose removal would change the prediction.</p>",
+    "heading": "Derivation"
+   },
+   {
+    "body": "<p>The imaginary relative phase encodes an azimuthal quarter-turn on the Bloch sphere. Equal magnitudes alone cannot distinguish <i>+x</i>, <i>-x</i>, <i>+y</i>, and <i>-y</i>; the relative phase completes the physical state description.</p><p><b>Operational reading.</b> In Rotations about x, the preparation licenses a particular state, basis, or Hamiltonian; the evolution rule turns it into amplitudes for specified final events; and repeated detector counts test their absolute squares. Keep those three layers distinct. The practical destination of this section is Axis conjugation is a standard technique for qubit control, composite pulses, and converting an available physical rotation into a desired logical gate. That application is meaningful only when the state description and the actual measurement basis are both stated.</p>",
+    "heading": "What we can measure"
+   },
+   {
+    "body": "<p>At <i>α=π</i>, the amplitudes exchange with common factor <i>i</i>, which is equivalent to the expected ray transformation. <i>R<sub>x</sub></i><sup>†</sup> <i>R<sub>x</sub>=I</i>. Reversing the angle complex-conjugates the off-diagonal terms. Four quarter-turns yield <i>-I</i>, not <i>I</i>.</p><p><b>Targeted audit.</b> For Rotations about x, carry out the checks above before trusting the interpretation. In addition, verify that every complex phase enters only through a convention-invariant combination, every reported probability is normalized, and every dimensional quantity has the stated units. Then take one simple limit suggested by the model and confirm that the equation approaches the expected special case. This guards directly against the section's characteristic error: A complex amplitude is not an unphysical mathematical decoration. The phase <i>i</i> changes what a later analyzer observes even though it does not change the immediate <i>z</i>-basis probabilities.</p>",
+    "heading": "Independent checks"
+   },
+   {
+    "body": "<p>Axis labels and signs are convention dependent. The formula assumes right-handed axes and the same passive convention used for <i>R<sub>z</sub></i> and <i>R<sub>y</sub></i>. Dynamical rotations caused by a magnetic Hamiltonian require matching time and gyromagnetic signs.</p>",
+    "heading": "Domain of validity"
+   },
+   {
+    "body": "<p>A complex amplitude is not an unphysical mathematical decoration. The phase <i>i</i> changes what a later analyzer observes even though it does not change the immediate <i>z</i>-basis probabilities.</p>",
+    "heading": "Common mistake",
+    "kind": "alert"
+   },
+   {
+    "body": "<p>Axis conjugation is a standard technique for qubit control, composite pulses, and converting an available physical rotation into a desired logical gate.</p><p><b>Transfer task.</b> Starting from Rotations about x, change one apparatus setting or one model parameter in this application: Axis conjugation is a standard technique for qubit control, composite pulses, and converting an available physical rotation into a desired logical gate. Predict first which amplitude or matrix element changes, then which probability changes, and finally which recorded frequency would reveal it. This sequence turns the section into a reusable method rather than an isolated formula.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/3-06T-12-14.webp\" alt=\"X Rotation · rotation about x mixes z-basis amplitudes with a relative imaginary phase\"></button><figcaption>Conjugating a z rotation by y quarter-turns creates an x rotation with imaginary mixing phase.</figcaption></figure>",
+    "heading": "Applications"
+   }
+  ]
+ },
+ {
+  "id": "6",
+  "title": "Arbitrary rotations",
+  "page": 13,
+  "groups": [
+   {
+    "body": "<p>How does one represent any spatial rotation on a spin-one-half state and connect the spinor to an observable direction?</p>"
+   },
+   {
+    "body": "<p>Any orientation can be assembled from Euler rotations, or any active rotation can be specified by angle <i>θ</i> and unit axis <b><i>n</i></b> <i>̂</i>. Pauli matrices provide a compact generator. The passive matrix is the inverse of the active unitary. A normalized pure spinor corresponds to a Bloch vector <b><i>s</i></b> <i>=</i>⟨ <b><i>σ</i></b> ⟩ of unit length.</p><span class=\"fl-display\">R(\\alpha ,\\beta ,\\gamma )=R_z(\\gamma )R_x(\\alpha )R_z(\\beta ),\\quad U_{\\hat{\\mathbf n}}(\\theta )=\\cos \\frac\\theta 2 I-i\\sin \\frac\\theta 2\\hat{\\mathbf n}\\cdot \\boldsymbol\\sigma</span>",
+    "heading": "Building the model"
+   },
+   {
+    "body": "<p>Use the official passive Euler construction: rotate the axes first by <i>β</i> about the original <i>z</i>, next by <i>α</i> about the intermediate <i>x</i>, and finally by <i>γ</i> about the final <i>z</i>. Because the rightmost matrix acts first, <i>R=R<sub>z</sub>(γ)R<sub>x</sub>(α)R<sub>z</sub>(β)</i>. Writing <i>c=cos(α/2)</i> and <i>s=sin(α/2)</i>, its amplitude table is <i>R<sub>++</sub>=c e<sup>i(β+γ)/2</sup></i>, <i>R<sub>+-</sub>=i s e<sup>−i(β-γ)/2</sup></i>, <i>R<sub>-+</sub>=i s e<sup>i(β-γ)/2</sup></i>, and <i>R<sub>--</sub>=c e<sup>−i(β+γ)/2</sup></i>. Direct conjugate-transpose comparison gives <i>R<sup>−1</sup>=R<sub>z</sub>(-β)R<sub>x</sub>(-α)R<sub>z</sub>(-γ)</i>. The table is unitary and has determinant one. As a modern compact extension, any active rotation is <i>e<sup>−iθ</sup></i> <b><i><sup>n</sup></i></b> <i><sup>̂·</sup></i> <b><i><sup>σ</sup></i></b> <i><sup>/2</sup></i>; because the squared Pauli-axis operator is identity, it separates into cosine and sine terms and rotates Bloch expectations through the ordinary angle.</p><p><b>Reasoning audit for Arbitrary rotations.</b> Rebuild the argument around its controlling question: How does one represent any spatial rotation on a spin-one-half state and connect the spinor to an observable direction? Name the prepared state or model space, identify the mathematical quantity that is propagated, and locate the first step at which an observable probability is formed. If alternatives contribute to one detector event, state whether a physical record distinguishes them before choosing amplitude or probability addition. Finally identify the approximation in the displayed derivation whose removal would change the prediction.</p>",
+    "heading": "Derivation"
+   },
+   {
+    "body": "<p>The Bloch sphere is a geometry of pure-state rays, not the physical surface of a spinning object. Antipodal points are orthogonal states. The two spinors <i>C</i> and <i>-C</i> map to the same Bloch point, which is why <i>SU(2)</i> double-covers ordinary rotations.</p><p><b>Operational reading.</b> In Arbitrary rotations, the preparation licenses a particular state, basis, or Hamiltonian; the evolution rule turns it into amplitudes for specified final events; and repeated detector counts test their absolute squares. Keep those three layers distinct. The practical destination of this section is Arbitrary spin rotations unify Stern-Gerlach prediction, magnetic resonance, qubit gates, state tomography, and geometric control. That application is meaningful only when the state description and the actual measurement basis are both stated.</p>",
+    "heading": "What we can measure"
+   },
+   {
+    "body": "<p>Set all Euler angles to zero and recover identity. Set <i>β=γ=0</i> and recover the earlier <i>R<sub>x</sub>(α)</i> table. The two columns are orthonormal and the determinant is one. Multiplying by <i>R<sub>z</sub>(-β)R<sub>x</sub>(-α)R<sub>z</sub>(-γ)</i> gives identity. Opposite analyzer probabilities sum to one. The axis-angle unitary reduces to <i>-I</i> at <i>2π</i> and <i>I</i> at <i>4π</i>; noncommuting order can be checked with perpendicular quarter-turns.</p><p><b>Targeted audit.</b> For Arbitrary rotations, carry out the checks above before trusting the interpretation. In addition, verify that every complex phase enters only through a convention-invariant combination, every reported probability is normalized, and every dimensional quantity has the stated units. Then take one simple limit suggested by the model and confirm that the equation approaches the expected special case. This guards directly against the section's characteristic error: A point on the Bloch sphere does not assert that all three spin components have simultaneous definite values. It summarizes probabilities for alternative measurement axes.</p>",
+    "heading": "Independent checks"
+   },
+   {
+    "body": "<p>The Bloch sphere represents pure states of one two-level system. Mixed states lie inside the sphere, and entangled subsystems generally have reduced Bloch vectors shorter than one. Overall phase is omitted, so the sphere cannot alone track interferometric phase against an external reference.</p>",
+    "heading": "Domain of validity"
+   },
+   {
+    "body": "<p>A point on the Bloch sphere does not assert that all three spin components have simultaneous definite values. It summarizes probabilities for alternative measurement axes.</p>",
+    "heading": "Common mistake",
+    "kind": "alert"
+   },
+   {
+    "body": "<p>Arbitrary spin rotations unify Stern-Gerlach prediction, magnetic resonance, qubit gates, state tomography, and geometric control.</p><p><b>Transfer task.</b> Starting from Arbitrary rotations, change one apparatus setting or one model parameter in this application: Arbitrary spin rotations unify Stern-Gerlach prediction, magnetic resonance, qubit gates, state tomography, and geometric control. Predict first which amplitude or matrix element changes, then which probability changes, and finally which recorded frequency would reveal it. This sequence turns the section into a reusable method rather than an isolated formula.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/3-06T-14-16.webp\" alt=\"Bloch Sphere Rotation · state · every pure spin-one-half state is a point on the Bloch sphere\"></button><figcaption>An SU(2) spinor rotation maps two-to-one onto an ordinary Bloch-sphere rotation.</figcaption></figure>",
+    "heading": "Applications"
+   }
+  ]
+ },
+ {
+  "id": "examples",
+  "title": "Worked examples and concept checks",
+  "page": 14,
+  "groups": [
+   {
+    "body": "<p><b>Problem.</b> A state has components <i>C<sub>+</sub>=3/5</i> and <i>C<sub>-</sub>=4/5</i> in one real basis. Find its components after a passive <i>90<sup>°</sup></i> rotation about <i>y</i>.</p><p><b>Representation.</b> Apply the standard <i>R<sub>y</sub>(π/2)</i> amplitude rule before squaring.</p><p><b>Solution.</b> <i>C'<sub>+</sub>=(C<sub>+</sub>+C<sub>-</sub>)/√(2)=7/(5√(2))</i> and <i>C'<sub>-</sub>=(-C<sub>+</sub>+C<sub>-</sub>)/√(2)=1/(5√(2))</i>.</p><p><b>Physical interpretation.</b> The new analyzer probabilities are <i>49/50</i> and <i>1/50</i>, not the old probabilities relabeled.</p><p><b>Verification.</b> The two probabilities sum to one.</p><p><b>Extension.</b> Apply the inverse rotation and recover <i>3/5,4/5</i>.</p><p><b>Solution audit for Basis change by overlaps.</b> Use this representation: Apply the standard <i>R<sub>y</sub>(π/2)</i> amplitude rule before squaring. Verify it independently: The two probabilities sum to one. Add coherent alternatives before squaring, but name the record before adding distinguishable probabilities. Preserve units and normalization. For the extension-Apply the inverse rotation and recover <i>3/5,4/5</i>.-identify the first equation changed.</p>",
+    "heading": "Worked Example 1 - Basis change by overlaps",
+    "kind": "example"
+   },
+   {
+    "body": "<p><b>Problem.</b> Compare <i>(1,i)/√(2)</i> with <i>e<sup>iδ</sup>(1,i)/√(2)</i> and with <i>(1,-i)/√(2)</i>.</p><p><b>Representation.</b> Separate a common factor from a component-dependent phase.</p><p><b>Solution.</b> The first two spinors represent the same ray; the third has the opposite relative phase and a different transverse spin direction.</p><p><b>Physical interpretation.</b> Only phase differences that survive comparison can affect probabilities.</p><p><b>Verification.</b> All three have unit norm, so normalization alone cannot decide equivalence.</p><p><b>Extension.</b> Find an analyzer basis that distinguishes the third state.</p><p><b>Solution audit for Global versus relative phase.</b> Use this representation: Separate a common factor from a component-dependent phase. Verify it independently: All three have unit norm, so normalization alone cannot decide equivalence. Add coherent alternatives before squaring, but name the record before adding distinguishable probabilities. Preserve units and normalization. For the extension-Find an analyzer basis that distinguishes the third state.-identify the first equation changed.</p>",
+    "heading": "Worked Example 2 - Global versus relative phase",
+    "kind": "example"
+   },
+   {
+    "body": "<p><b>Problem.</b> Show that an <i>S</i>-to-<i>U</i> amplitude equals a sum through the two <i>T</i> states.</p><p><b>Representation.</b> Insert the completeness relation for <i>T</i>.</p><p><b>Solution.</b> ⟨ <i>k<sub>U</sub>|i<sub>S</sub></i>⟩<i>=Σ<sub>j=±</sub></i>⟨ <i>k<sub>U</sub>|j<sub>T</sub></i>⟩⟨ <i>j<sub>T</sub>|i<sub>S</sub></i>⟩.</p><p><b>Physical interpretation.</b> The intermediate alternatives are coherent when no path record is retained.</p><p><b>Verification.</b> For <i>T=S</i>, orthogonality collapses the sum to the direct amplitude.</p><p><b>Extension.</b> Block the <i>-T</i> channel and describe the nonunitary postselected operation.</p><p><b>Solution audit for Composition through an open basis.</b> Use this representation: Insert the completeness relation for <i>T</i>. Verify it independently: For <i>T=S</i>, orthogonality collapses the sum to the direct amplitude. Add coherent alternatives before squaring, but name the record before adding distinguishable probabilities. Preserve units and normalization. For the extension-Block the <i>-T</i> channel and describe the nonunitary postselected operation.-identify the first equation changed.</p>",
+    "heading": "Worked Example 3 - Composition through an open basis",
+    "kind": "example"
+   },
+   {
+    "body": "<p><b>Problem.</b> Apply a passive <i>2π</i> rotation about <i>z</i> to an arbitrary spinor.</p><p><b>Representation.</b> Evaluate the half-angle phase factors.</p><p><b>Solution.</b> Both components acquire <i>-1</i>, so <i>C'=-C</i>.</p><p><b>Physical interpretation.</b> The ray and all isolated probabilities are unchanged although the spinor has changed sign.</p><p><b>Verification.</b> A second <i>2π</i> rotation gives <i>C''=C</i>.</p><p><b>Extension.</b> Rotate only one arm of an interferometer and predict a fringe shift.</p><p><b>Solution audit for Two-pi sign.</b> Use this representation: Evaluate the half-angle phase factors. Verify it independently: A second <i>2π</i> rotation gives <i>C''=C</i>. Add coherent alternatives before squaring, but name the record before adding distinguishable probabilities. Preserve units and normalization. For the extension-Rotate only one arm of an interferometer and predict a fringe shift.-identify the first equation changed.</p>",
+    "heading": "Worked Example 4 - Two-pi sign",
+    "kind": "example"
+   },
+   {
+    "body": "<p><b>Problem.</b> A particle is prepared in <i>+z</i>. What is the probability of <i>+x</i>?</p><p><b>Representation.</b> Use a <i>90<sup>°</sup> y</i>-basis rotation.</p><p><b>Solution.</b> The amplitude is <i>1/√(2)</i>, so <i>P(+x)=1/2</i>.</p><p><b>Physical interpretation.</b> A definite <i>z</i> component does not assign a hidden definite <i>x</i> component.</p><p><b>Verification.</b> The <i>-x</i> probability is also one half.</p><p><b>Extension.</b> Compute the relative amplitudes for <i>+y</i> and <i>-y</i>.</p><p><b>Solution audit for Transverse probability.</b> Use this representation: Use a <i>90<sup>°</sup> y</i>-basis rotation. Verify it independently: The <i>-x</i> probability is also one half. Add coherent alternatives before squaring, but name the record before adding distinguishable probabilities. Preserve units and normalization. For the extension-Compute the relative amplitudes for <i>+y</i> and <i>-y</i>.-identify the first equation changed.</p>",
+    "heading": "Worked Example 5 - Transverse probability",
+    "kind": "example"
+   },
+   {
+    "body": "<p><b>Problem.</b> Verify that <i>R<sub>y</sub>(-θ)</i> undoes <i>R<sub>y</sub>(θ)</i>.</p><p><b>Representation.</b> Substitute the first pair of transformed amplitudes into the second.</p><p><b>Solution.</b> Cross terms cancel and <i>cos<sup>2</sup>(θ/2)+sin<sup>2</sup>(θ/2)=1</i>, leaving <i>C<sub>+</sub>,C<sub>-</sub></i>.</p><p><b>Physical interpretation.</b> Unitary rotation is reversible.</p><p><b>Verification.</b> The same result follows from <i>R<sub>y</sub>(-θ)=R<sub>y</sub></i><sup>†</sup><i>(θ)</i>.</p><p><b>Extension.</b> Explain why a blocked Stern-Gerlach channel cannot be undone this way.</p><p><b>Solution audit for Y-axis inverse.</b> Use this representation: Substitute the first pair of transformed amplitudes into the second. Verify it independently: The same result follows from <i>R<sub>y</sub>(-θ)=R<sub>y</sub></i><sup>†</sup><i>(θ)</i>. Add coherent alternatives before squaring, but name the record before adding distinguishable probabilities. Preserve units and normalization. For the extension-Explain why a blocked Stern-Gerlach channel cannot be undone this way.-identify the first equation changed.</p>",
+    "heading": "Worked Example 6 - Y-axis inverse",
+    "kind": "example"
+   },
+   {
+    "body": "<p><b>Problem.</b> Apply a passive <i>90<sup>°</sup></i> rotation about <i>x</i> to <i>+z</i>.</p><p><b>Representation.</b> Use the cosine and <i>i</i>-sine mixing rule.</p><p><b>Solution.</b> The result is <i>(1,i)/√(2)</i>, corresponding to a definite transverse direction under the stated convention.</p><p><b>Physical interpretation.</b> The relative phase <i>i</i> distinguishes a <i>y</i>-direction from an <i>x</i>-direction.</p><p><b>Verification.</b> Both <i>z</i>-outcome probabilities are one half.</p><p><b>Extension.</b> Reverse the angle and complex-conjugate the relative phase.</p><p><b>Solution audit for X-axis quarter turn.</b> Use this representation: Use the cosine and <i>i</i>-sine mixing rule. Verify it independently: Both <i>z</i>-outcome probabilities are one half. Add coherent alternatives before squaring, but name the record before adding distinguishable probabilities. Preserve units and normalization. For the extension-Reverse the angle and complex-conjugate the relative phase.-identify the first equation changed.</p>",
+    "heading": "Worked Example 7 - X-axis quarter turn",
+    "kind": "example"
+   },
+   {
+    "body": "<p><b>Problem.</b> An active rotation through <i>π</i> occurs about unit axis <b><i>n</i></b> <i>̂</i>. Find the unitary.</p><p><b>Representation.</b> Insert the half angle into the Pauli exponential.</p><p><b>Solution.</b> <i>U</i> <b><i><sub>n</sub></i></b><i><sub>̂</sub>(π)=-i</i> <b><i>n</i></b> <i>̂·</i> <b><i>σ</i></b>.</p><p><b>Physical interpretation.</b> A half-turn swaps directions through the generator associated with the axis.</p><p><b>Verification.</b> <i>U</i><sup>†</sup> <i>U=I</i> and <i>U<sup>2</sup>=-I</i>.</p><p><b>Extension.</b> Apply it to a state initially parallel to <b><i>n</i></b> <i>̂</i>.</p><p><b>Solution audit for Axis-angle active rotation.</b> Use this representation: Insert the half angle into the Pauli exponential. Verify it independently: <i>U</i><sup>†</sup> <i>U=I</i> and <i>U<sup>2</sup>=-I</i>. Add coherent alternatives before squaring, but name the record before adding distinguishable probabilities. Preserve units and normalization. For the extension-Apply it to a state initially parallel to <b><i>n</i></b> .-identify the first equation changed.</p>",
+    "heading": "Worked Example 8 - Axis-angle active rotation",
+    "kind": "example"
+   },
+   {
+    "body": "<p><b>Problem.</b> A pure state has Bloch vector <b><i>s</i></b> making angle <i>η</i> with analyzer axis <b><i>a</i></b> <i>̂</i>.</p><p><b>Representation.</b> Use the projector probability.</p><p><b>Solution.</b> <i>P(+</i> <b><i>a</i></b> <i>̂)=[1+cosη]/2=cos<sup>2</sup>(η/2)</i>.</p><p><b>Physical interpretation.</b> Spatial angle appears as a half angle at the amplitude level.</p><p><b>Verification.</b> The antiparallel case gives zero and the perpendicular case one half.</p><p><b>Extension.</b> Infer <b><i>s</i></b> <i>·</i> <b><i>a</i></b> <i>̂</i> from measured frequencies.</p><p><b>Solution audit for Bloch analyzer rule.</b> Use this representation: Use the projector probability. Verify it independently: The antiparallel case gives zero and the perpendicular case one half. Add coherent alternatives before squaring, but name the record before adding distinguishable probabilities. Preserve units and normalization. For the extension-Infer <b><i>s</i></b> <i>·</i> <b><i>a</i></b> <i>̂</i> from measured frequencies.-identify the first equation changed.</p>",
+    "heading": "Worked Example 9 - Bloch analyzer rule",
+    "kind": "example"
+   },
+   {
+    "body": "<p><b>Problem.</b> Compare active <i>90<sup>°</sup></i> rotations about <i>x</i> then <i>y</i> with the reversed order.</p><p><b>Representation.</b> Multiply the two Pauli unitaries in the physical order.</p><p><b>Solution.</b> The products differ by the sign of the <i>σ<sub>z</sub></i> cross term because <i>σ<sub>x</sub>σ<sub>y</sub>=iσ<sub>z</sub></i> while <i>σ<sub>y</sub>σ<sub>x</sub>=-iσ<sub>z</sub></i>.</p><p><b>Physical interpretation.</b> Finite rotations about different axes do not commute.</p><p><b>Verification.</b> Both products remain unitary.</p><p><b>Extension.</b> Identify a preparation and analyzer that distinguish the two sequences.</p><p><b>Solution audit for Noncommuting rotations.</b> Use this representation: Multiply the two Pauli unitaries in the physical order. Verify it independently: Both products remain unitary. Add coherent alternatives before squaring, but name the record before adding distinguishable probabilities. Preserve units and normalization. For the extension-Identify a preparation and analyzer that distinguish the two sequences.-identify the first equation changed.</p>",
+    "heading": "Worked Example 10 - Noncommuting rotations",
+    "kind": "example"
+   },
+   {
+    "body": "<p><b>Problem.</b> Write a <i>+</i> <b><i>n</i></b> <i>̂</i> spinor for polar angles <i>θ,φ</i>.</p><p><b>Representation.</b> Use the symmetric phase convention.</p><p><b>Solution.</b> <i>C<sub>+</sub>=cos(θ/2)e<sup>−iφ/2</sup></i> and <i>C<sub>-</sub>=sin(θ/2)e<sup>iφ/2</sup></i>.</p><p><b>Physical interpretation.</b> Population encodes polar angle; relative phase encodes azimuth.</p><p><b>Verification.</b> The norm is one and the probability of <i>+z</i> is <i>cos<sup>2</sup>(θ/2)</i>.</p><p><b>Extension.</b> Construct the orthogonal <i>-</i> <b><i>n</i></b> <i>̂</i> state.</p><p><b>Solution audit for Spinor for a direction.</b> Use this representation: Use the symmetric phase convention. Verify it independently: The norm is one and the probability of <i>+z</i> is <i>cos<sup>2</sup>(θ/2)</i>. Add coherent alternatives before squaring, but name the record before adding distinguishable probabilities. Preserve units and normalization. For the extension-Construct the orthogonal <i>-</i> <b><i>n</i></b> <i>̂</i> state.-identify the first equation changed.</p>",
+    "heading": "Worked Example 11 - Spinor for a direction",
+    "kind": "example"
+   },
+   {
+    "body": "<p><b>Problem.</b> Replace <i>|+</i>⟩ by <i>e<sup>iα</sup>|+</i>⟩ and <i>|-</i>⟩ by <i>e<sup>iβ</sup>|-</i>⟩.</p><p><b>Representation.</b> Keep the physical ket fixed and transform its coordinates oppositely.</p><p><b>Solution.</b> The components become <i>e<sup>−iα</sup>C<sub>+</sub></i> and <i>e<sup>−iβ</sup>C<sub>-</sub></i>; operator matrices acquire compensating row and column phases.</p><p><b>Physical interpretation.</b> Basis-phase convention changes representations but not closed amplitudes.</p><p><b>Verification.</b> An overlap computed before and after rephasing is identical.</p><p><b>Extension.</b> Show how a minus sign can move between entries of <i>R<sub>y</sub>(π)</i>.</p><p><b>Solution audit for Rephased basis.</b> Use this representation: Keep the physical ket fixed and transform its coordinates oppositely. Verify it independently: An overlap computed before and after rephasing is identical. Add coherent alternatives before squaring, but name the record before adding distinguishable probabilities. Preserve units and normalization. For the extension-Show how a minus sign can move between entries of <i>R<sub>y</sub>(π)</i>.-identify the first equation changed.</p>",
+    "heading": "Worked Example 12 - Rephased basis",
+    "kind": "example"
+   },
+   {
+    "body": "<p><b>Problem.</b> A raw overlap matrix is <i>R=e<sup>iπ/6</sup>R<sub>y</sub>(π/2)</i>. Convert it to the standard determinant-one representative and verify the result.</p><p><b>Representation.</b> Use multiplicativity of the two-by-two determinant and choose the square-root branch continuous from identity.</p><p><b>Solution.</b> Since <i>det R<sub>y</sub>(π/2)=1</i>, the common factor contributes <i>det R=e<sup>iπ/3</sup></i>. Its continuous square root is <i>e<sup>iπ/6</sup></i>, so <i>R<sub>std</sub>=R/√(det R)=R<sub>y</sub>(π/2)</i>. Its columns are orthonormal and its determinant is one.</p><p><b>Physical interpretation.</b> The removed factor is a common amplitude phase; standardization chooses an <i>SU(2)</i> representative that composes cleanly.</p><p><b>Verification.</b> Applying either raw or standardized matrix changes every output component by the same phase, so all analyzer probabilities agree.</p><p><b>Extension.</b> Compose two raw matrices with phases <i>χ<sub>1</sub>/2</i> and <i>χ<sub>2</sub>/2</i>, then standardize the product continuously.</p><p><b>Solution audit for Standardizing a unitary rotation phase.</b> Use this representation: Use multiplicativity of the two-by-two determinant and choose the square-root branch continuous from identity. Verify it independently: Applying either raw or standardized matrix changes every output component by the same phase, so all analyzer probabilities agree. Add coherent alternatives before squaring, but name the record before adding distinguishable probabilities. Preserve units and normalization. For the extension-Compose two raw matrices with phases <i>χ<sub>1</sub>/2</i> and <i>χ<sub>2</sub>/2</i>, then standardize the product continuously.-identify the first equation changed.</p>",
+    "heading": "Worked Example 13 - Standardizing a unitary rotation phase",
+    "kind": "example"
+   },
+   {
+    "body": "<p><b>Problem.</b> Build the official passive rotation obtained by a first <i>z</i>-turn <i>β</i>, an intermediate-<i>x</i> turn <i>α</i>, and a final-<i>z</i> turn <i>γ</i>.</p><p><b>Representation.</b> Multiply <i>R<sub>z</sub>(γ)R<sub>x</sub>(α)R<sub>z</sub>(β)</i>, keeping the rightmost-first action order.</p><p><b>Solution.</b> With <i>c=cos(α/2)</i> and <i>s=sin(α/2)</i>, the rows are <i>(c e<sup>i(β+γ)/2</sup>, i s e<sup>−i(β-γ)/2</sup>)</i> and <i>(i s e<sup>i(β-γ)/2</sup>, c e<sup>−i(β+γ)/2</sup>)</i>.</p><p><b>Physical interpretation.</b> The four entries are the complete old-to-new analyzer amplitude table for the official passive Euler convention.</p><p><b>Verification.</b> Each column has norm one, their inner product is zero, and setting <i>β=γ=0</i> recovers <i>R<sub>x</sub>(α)</i>. The inverse is <i>R<sub>z</sub>(-β)R<sub>x</sub>(-α)R<sub>z</sub>(-γ)</i>.</p><p><b>Extension.</b> Convert the same spatial rotation to one active axis-angle unitary by taking the inverse and extracting its Pauli coefficients.</p><p><b>Solution audit for Passive Euler amplitude table.</b> Use this representation: Multiply <i>R<sub>z</sub>(γ)R<sub>x</sub>(α)R<sub>z</sub>(β)</i>, keeping the rightmost-first action order. Verify it independently: Each column has norm one, their inner product is zero, and setting <i>β=γ=0</i> recovers <i>R<sub>x</sub>(α)</i>. The inverse is <i>R<sub>z</sub>(-β)R<sub>x</sub>(-α)R<sub>z</sub>(-γ)</i>. Add coherent alternatives before squaring, but name the record before adding distinguishable probabilities. Preserve units and normalization. For the extension-Convert the same spatial rotation to one active axis-angle unitary by taking the inverse and extracting its Pauli coefficients.-identify the first equation changed.</p>",
+    "heading": "Worked Example 14 - Passive Euler amplitude table",
+    "kind": "example"
+   },
+   {
+    "body": "<p><b>Question.</b> Why is a transformation matrix unitary?</p>",
+    "heading": "Concept Check 1",
+    "kind": "check",
+    "answer": "<p><b>Answer.</b> Both bases are complete and orthonormal, so the total probability and every inner product must be preserved.</p>"
+   },
+   {
+    "body": "<p><b>Question.</b> Does a global phase ever affect a single closed-system measurement probability?</p>",
+    "heading": "Concept Check 2",
+    "kind": "check",
+    "answer": "<p><b>Answer.</b> No. It cancels from every absolute square and expectation value, although a phase applied to only one coherent branch becomes relative and observable.</p>"
+   },
+   {
+    "body": "<p><b>Question.</b> Why is the <i>2π</i> sign not a contradiction?</p>",
+    "heading": "Concept Check 3",
+    "kind": "check",
+    "answer": "<p><b>Answer.</b> The physical pure state is a ray, so <i>C</i> and <i>-C</i> give the same isolated probabilities; the sign can still be compared interferometrically with another branch.</p>"
+   },
+   {
+    "body": "<p><b>Question.</b> What is the difference between active and passive rotations?</p>",
+    "heading": "Concept Check 4",
+    "kind": "check",
+    "answer": "<p><b>Answer.</b> An active unitary rotates the physical state; a passive transformation rotates the basis used to describe a fixed state and is the inverse unitary.</p>"
+   },
+   {
+    "body": "<p><b>Question.</b> Why do spinor formulas contain half angles?</p>",
+    "heading": "Concept Check 5",
+    "kind": "check",
+    "answer": "<p><b>Answer.</b> Spin one-half realizes the two-dimensional <i>SU(2)</i> representation that double-covers ordinary spatial rotations.</p>"
+   },
+   {
+    "body": "<p><b>Question.</b> Can equal component magnitudes determine a spin state?</p>",
+    "heading": "Concept Check 6",
+    "kind": "check",
+    "answer": "<p><b>Answer.</b> No. The relative phase determines the azimuthal direction and changes probabilities in other bases.</p>"
+   },
+   {
+    "body": "<p><b>Question.</b> When may amplitudes through an intermediate basis be summed?</p>",
+    "heading": "Concept Check 7",
+    "kind": "check",
+    "answer": "<p><b>Answer.</b> When the intermediate alternatives remain coherent and no physical record distinguishes them.</p>"
+   },
+   {
+    "body": "<p><b>Question.</b> What does the Bloch sphere omit?</p>",
+    "heading": "Concept Check 8",
+    "kind": "check",
+    "answer": "<p><b>Answer.</b> It omits global phase and, for a subsystem, may also hide entanglement with external degrees of freedom.</p>"
+   }
+  ]
+ },
+ {
+  "id": "review",
+  "title": "Review and reference",
+  "page": 28,
+  "groups": [
+   {
+    "body": "<p>A spinor is not an ordinary classical three-vector. A basis transformation does not itself rotate the physical state, and active and passive angle signs must not be mixed. Unitarity follows from completeness and orthonormality, not from an assumption that amplitudes are probabilities. Global phase is unobservable, but a phase applied to one coherent branch or one component becomes relative and can change later counts. The half angle is a group-representation fact, not an apparatus error or a literal claim that the particle rotates at half speed. After <i>2π</i>, all isolated directional observables return even though the continuously followed spinor is multiplied by <i>-1</i>; exact spinor return occurs at <i>4π</i>. A wide-open Stern-Gerlach splitter acts as identity only when its paths are coherently recombined and no record remains. Points on the Bloch sphere summarize alternative measurement probabilities and do not assign simultaneous definite values to noncommuting components.</p>",
+    "heading": "Common mistake",
+    "kind": "alert"
+   },
+   {
+    "body": "<p>Any state may be resolved through a complete orthonormal basis, so amplitudes in a rotated analyzer are linear combinations with coefficients ⟨ <i>j<sub>T</sub>|i<sub>S</sub></i>⟩. These matrices are unitary and compose in physical order. With the chapter's passive convention, a <i>z</i> rotation gives phases <i>e<sup>± iφ/2</sup></i>; a <i>y</i> rotation mixes amplitudes with real half-angle sine and cosine; and an <i>x</i> rotation carries imaginary mixing phases. Pauli matrices combine these cases into <i>U</i> <b><i><sub>n</sub></i></b><i><sub>̂</sub>(θ)=cos(θ/2)I-isin(θ/2)</i> <b><i>n</i></b> <i>̂·</i> <b><i>σ</i></b> for active rotations. The <i>SU(2)</i> matrix is <i>-I</i> after <i>2π</i> and <i>I</i> after <i>4π</i>, while the Bloch vector returns after <i>2π</i>. Analyzer probabilities follow <i>[1+</i> <b><i>s</i></b> <i>·</i> <b><i>a</i></b> <i>̂]/2</i>. Phase conventions may move signs among components, but complete experimental predictions remain invariant when conventions are used consistently.</p>",
+    "heading": "Chapter summary",
+    "major": true
+   },
+   {
+    "heading": "Formula sheet",
+    "kind": "part",
+    "body": ""
+   },
+   {
+    "body": "<span class=\"fl-display\">\\sum_i|i_S\\rangle \\langle  i_S|=I,\\quad C'_j=\\sum_i\\langle  j_T|i_S\\rangle  C_i,\\quad R^\\dagger  R=I</span>",
+    "heading": "6-1 Transforming amplitudes"
+   },
+   {
+    "body": "<span class=\"fl-display\">R_{ki}^{US}=\\sum_j R_{kj}^{UT}R_{ji}^{TS},\\quad R_\\mathrm{std}=\\frac R{\\sqrt{\\det R}},\\quad\\det R_\\mathrm{std}=1</span>",
+    "heading": "6-2 Transforming to a rotated coordinate system"
+   },
+   {
+    "body": "<span class=\"fl-display\">C'_+=e^{i\\phi /2}C_+,\\quad C'_-=e^{-i\\phi /2}C_-,\\quad R_z(2\\pi)=-I,\\quad R_z(4\\pi)=I</span>",
+    "heading": "6-3 Rotations about the z-axis"
+   },
+   {
+    "body": "<span class=\"fl-display\">C'_+=\\cos \\frac\\theta 2 C_++\\sin \\frac\\theta 2 C_-,\\quad C'_-=-\\sin \\frac\\theta 2 C_++\\cos \\frac\\theta 2 C_-</span>",
+    "heading": "6-4 Rotations of 180 and 90 about y"
+   },
+   {
+    "body": "<span class=\"fl-display\">C'_+=\\cos \\frac\\alpha 2 C_++i\\sin \\frac\\alpha 2 C_-,\\quad C'_-=i\\sin \\frac\\alpha 2 C_++\\cos \\frac\\alpha 2 C_-</span>",
+    "heading": "6-5 Rotations about x"
+   },
+   {
+    "body": "<span class=\"fl-display\">R(\\alpha ,\\beta ,\\gamma )=R_z(\\gamma )R_x(\\alpha )R_z(\\beta ),\\quad U_{\\hat{\\mathbf n}}(\\theta )=\\cos \\frac\\theta 2 I-i\\sin \\frac\\theta 2\\hat{\\mathbf n}\\cdot \\boldsymbol\\sigma</span>",
+    "heading": "6-6 Arbitrary rotations"
+   },
+   {
+    "body": "<ul><li><b>State vector.</b> Basis-independent quantum state represented by a component column in a chosen basis.</li><li><b>Completeness.</b> Identity resolution obtained by summing projectors over every basis state.</li><li><b>Orthogonality.</b> Zero inner product between distinct perfectly distinguishable basis states.</li><li><b>Unitary transformation.</b> Linear map preserving norms and inner products.</li><li><b>Global phase.</b> Common complex phase multiplying a full state without changing its ray.</li><li><b>Relative phase.</b> Phase difference between components or histories that can affect interference.</li><li><b>Passive rotation.</b> Change of coordinate basis describing a fixed physical state.</li><li><b>Active rotation.</b> Physical unitary rotation of the state in a fixed basis.</li><li><b>Spinor.</b> Two-component complex object carrying the spin-one-half representation of rotations.</li><li><b>Half angle.</b> Appearance of one-half the spatial rotation angle in a spinor unitary.</li><li><b>Pauli matrices.</b> Three Hermitian two-state generators associated with spin components.</li><li><b>SU(2).</b> Group of two-dimensional special unitary matrices describing spinor rotations.</li><li><b>SO(3).</b> Group of proper rotations of ordinary three-dimensional vectors.</li><li><b>Double cover.</b> Two-to-one mapping in which <i>U</i> and <i>-U</i> produce one ordinary spatial rotation.</li><li><b>Bloch vector.</b> Three expectation values of Pauli matrices that locate a pure qubit ray on a sphere.</li><li><b>Analyzer axis.</b> Direction defining the two outcomes of an ideal spin-component measurement.</li></ul>",
+    "heading": "Glossary",
+    "major": true
+   }
+  ]
+ }
+]);

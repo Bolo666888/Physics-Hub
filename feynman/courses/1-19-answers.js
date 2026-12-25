@@ -1,0 +1,602 @@
+Feynman.add('1-19', 'answers', {
+ "MCQ-01": {
+  "answer": "B",
+  "page": 3,
+  "why": "<p>Center of mass is the mass-weighted position sum normalized by total mass.</p><p><b>Reasoning checkpoint:</b> A weighted average has weighted quantity upstairs and total weight downstairs.</p>",
+  "other": {
+   "A": "<p>An ordinary coordinate average works only when all masses are equal.</p>",
+   "C": "<p>Dividing mass by vector position is dimensionally and geometrically meaningless.</p>",
+   "D": "<p>Multiplying by total mass fails to normalize the first moment.</p>"
+  }
+ },
+ "MCQ-02": {
+  "answer": "D",
+  "page": 3,
+  "why": "<p>A ring is the standard example of a center of mass located in empty space.</p><p><b>Reasoning checkpoint:</b> Separate \"where mass is\" from the point representing its first moment.</p>",
+  "other": {
+   "A": "<p>A calculated mass center need not coincide with material.</p>",
+   "B": "<p>Opposite rim elements balance, placing the center at the geometric center rather than on the rim.</p>",
+   "C": "<p>The definition exists independently of a gravitational field.</p>"
+  }
+ },
+ "MCQ-03": {
+  "answer": "A",
+  "page": 3,
+  "why": "<p>Grouping preserves a subsystem's mass and first moment by locating that mass at its own center.</p><p><b>Reasoning checkpoint:</b> Grouping is exact for total mass and first moment, not every mechanical property.</p>",
+  "other": {
+   "B": "<p>Boundary points do not generally reproduce the first moment.</p>",
+   "C": "<p>Inertia is a second moment and is not what the grouping theorem substitutes.</p>",
+   "D": "<p>Geometric center equals mass center only for suitable uniform symmetry.</p>"
+  }
+ },
+ "MCQ-04": {
+  "answer": "C",
+  "page": 4,
+  "why": "<p>Greater right-side density breaks mass symmetry, so <i>X</i> can shift right.</p><p><b>Reasoning checkpoint:</b> Test symmetry on the full mass distribution.</p>",
+  "other": {
+   "A": "<p>The reflection must leave density as well as outline unchanged.</p>",
+   "B": "<p>Mirror symmetry about <i>y</i> says nothing universal about the vertical coordinate.</p>",
+   "D": "<p>Positive weighted coordinates remain within the coordinate range, though the point may lie outside material in concave shapes.</p>"
+  }
+ },
+ "MCQ-05": {
+  "answer": "C",
+  "page": 4,
+  "why": "<p>Uniform <b><i>g</i></b> makes each force <i>m<sub>i</sub></i><b><i>g</i></b>, so their resultant passes through the mass center.</p><p><b>Reasoning checkpoint:</b> Coincidence follows from force being proportional to mass with one common vector field.</p>",
+  "other": {
+   "A": "<p>Shape alone does not make gravitational acceleration uniform.</p>",
+   "B": "<p>Motion or rest is irrelevant to the geometrical coincidence.</p>",
+   "D": "<p>Constant density is neither necessary nor sufficient when the field varies appreciably.</p>"
+  }
+ },
+ "MCQ-06": {
+  "answer": "A",
+  "page": 4,
+  "why": "<p><i>X=[m(0)+3m(4a)]/(4m)=3a</i>.</p><p><b>Reasoning checkpoint:</b> The center lies between the masses and nearer the heavier one.</p>",
+  "other": {
+   "B": "<p><i>a</i> would place the center closer to the lighter mass.</p>",
+   "C": "<p><i>2a</i> is the unweighted midpoint and ignores the <i>3:1</i> mass ratio.</p>",
+   "D": "<p>The center approaches but does not equal <i>4a</i> while the left mass remains nonzero.</p>"
+  }
+ },
+ "MCQ-07": {
+  "answer": "D",
+  "page": 4,
+  "why": "<p>Negative-mass bookkeeping shows the center moves away from removed material.</p><p><b>Reasoning checkpoint:</b> A hole contributes a negative first moment at its would-be center.</p>",
+  "other": {
+   "A": "<p>Removing right-side mass reduces the right first moment rather than attracting the center.</p>",
+   "B": "<p>A hole changes both total mass and its mass moment.</p>",
+   "C": "<p>If the hole remains vertically symmetric, no vertical shift occurs.</p>"
+  }
+ },
+ "MCQ-08": {
+  "answer": "B",
+  "page": 5,
+  "why": "<p>A support resultant can balance gravity while the projected center lies within the support region.</p><p><b>Reasoning checkpoint:</b> Stability depends on the center's vertical projection relative to the support polygon.</p>",
+  "other": {
+   "A": "<p>An external vertical line produces an overturning gravitational torque.</p>",
+   "C": "<p>Material symmetry is not required for balance.</p>",
+   "D": "<p>A vertical gravitational line cannot be horizontal.</p>"
+  }
+ },
+ "MCQ-09": {
+  "answer": "A",
+  "page": 5,
+  "why": "<p>The point replacement exactly reproduces <i>M<sub>j</sub></i> and <i>M<sub>j</sub></i><b><i>R</i></b><i><sub>j</sub></i>.</p><p><b>Reasoning checkpoint:</b> Know which moment the theorem preserves.</p>",
+  "other": {
+   "B": "<p>A point replacement destroys intrinsic inertia about most axes.</p>",
+   "C": "<p>Surface area is unrelated to the mass first moment.</p>",
+   "D": "<p>Internal energy and motion are not preserved by this geometric abstraction.</p>"
+  }
+ },
+ "MCQ-10": {
+  "answer": "D",
+  "page": 5,
+  "why": "<p>Centrifugal and Coriolis terms vary with position or velocity, so one simple resultant at the center may not capture them.</p><p><b>Reasoning checkpoint:</b> Distinguish the kinematic definition from the inertial-frame dynamical equation.</p>",
+  "other": {
+   "A": "<p>Mass remains defined in noninertial coordinates.</p>",
+   "B": "<p>The weighted position definition remains usable.</p>",
+   "C": "<p>Gravity does not generally vanish under coordinate rotation.</p>"
+  }
+ },
+ "MCQ-11": {
+  "answer": "C",
+  "page": 5,
+  "why": "<p>With <i>dm=λ(x)dx</i>, the numerator is first moment and denominator is mass.</p><p><b>Reasoning checkpoint:</b> Replace <i>dm</i> first; the correct ratio then follows automatically.</p>",
+  "other": {
+   "A": "<p>This assumes uniform density and omits mass weighting.</p>",
+   "B": "<p>It inverts first moment and mass, producing inverse-length dimensions.</p>",
+   "D": "<p><i>L/2</i> follows only from reflection-symmetric density.</p>"
+  }
+ },
+ "MCQ-12": {
+  "answer": "B",
+  "page": 6,
+  "why": "<p>Subtracting its would-be mass and first moment is exact linear bookkeeping.</p><p><b>Reasoning checkpoint:</b> Holes subtract from every mass moment about the chosen reference.</p>",
+  "other": {
+   "A": "<p>A missing region changes mass and moment even when its center is known.</p>",
+   "C": "<p>Moving the origin changes coordinates but not the physical missing material.</p>",
+   "D": "<p>The perpendicular-axis theorem concerns second moments, not centroids.</p>"
+  }
+ },
+ "MCQ-13": {
+  "answer": "D",
+  "page": 6,
+  "why": "<p>Direct integration gives <i>ȳ=H/3</i> from the base.</p><p><b>Reasoning checkpoint:</b> State the reference side whenever quoting the <i>1:2</i> median division.</p>",
+  "other": {
+   "A": "<p><i>2H/3</i> is the distance from the opposite vertex, not from the base.</p>",
+   "B": "<p>The centroid is not halfway up because horizontal strip width decreases with height.</p>",
+   "C": "<p><i>H/4</i> is too close to the base for a uniform triangle.</p>"
+  }
+ },
+ "MCQ-14": {
+  "answer": "A",
+  "page": 6,
+  "why": "<p>Each differential area travels circumference <i>2π r</i>, and its first moment reduces to centroid distance <i>d</i>.</p><p><b>Reasoning checkpoint:</b> Volume equals generating area times distance traveled by its centroid.</p>",
+  "other": {
+   "B": "<p>This has wrong dimensions: <i>d<sup>2</sup>A</i> is length to the fourth power.</p>",
+   "C": "<p>Curve length belongs to the surface theorem.</p>",
+   "D": "<p>Dividing area by distance gives area-like rather than volume dimensions.</p>"
+  }
+ },
+ "MCQ-15": {
+  "answer": "C",
+  "page": 6,
+  "why": "<p><i>S=(2π d)s</i> multiplies curve length by centroid path length.</p><p><b>Reasoning checkpoint:</b> Curve generates surface; area generates volume.</p>",
+  "other": {
+   "A": "<p>Area is used for volume, not the surface generated by a curve.</p>",
+   "B": "<p>Enclosed volume is not an input to the surface theorem.</p>",
+   "D": "<p>Inertia is a second mass moment and not part of Pappus's first-moment result.</p>"
+  }
+ },
+ "MCQ-16": {
+  "answer": "A",
+  "page": 6,
+  "why": "<p>A uniform semicircular area has <i>ȳ=4R/(3π)</i> from the diameter.</p><p><b>Reasoning checkpoint:</b> Distinguish a filled lamina from its boundary arc.</p>",
+  "other": {
+   "B": "<p><i>2R/π</i> is the centroid distance for a semicircular wire.</p>",
+   "C": "<p>The area is more concentrated near the diameter than this midpoint guess implies.</p>",
+   "D": "<p><i>R/π</i> is not the first-moment result.</p>"
+  }
+ },
+ "MCQ-17": {
+  "answer": "B",
+  "page": 7,
+  "why": "<p>The lamina includes material near the diameter; the wire places all material at radius <i>R</i>.</p><p><b>Reasoning checkpoint:</b> Compare radial distribution, not total mass.</p>",
+  "other": {
+   "A": "<p>Total mass cancels from a uniform centroid location.</p>",
+   "C": "<p>Pappus applies to both through its surface and volume versions.</p>",
+   "D": "<p>Both centroids remain inside the semicircle's bounding disk.</p>"
+  }
+ },
+ "MCQ-18": {
+  "answer": "C",
+  "page": 7,
+  "why": "<p>At equilibrium the center lies below each suspension point; two plumb lines locate their intersection.</p><p><b>Reasoning checkpoint:</b> Each suspension supplies one geometric line constraint.</p>",
+  "other": {
+   "A": "<p>Perimeter alone cannot determine a nonuniform mass center.</p>",
+   "B": "<p>A single spin does not define a center without calibrated dynamics.</p>",
+   "D": "<p>Optical darkness is not a mass measurement without a density calibration.</p>"
+  }
+ },
+ "MCQ-19": {
+  "answer": "D",
+  "page": 7,
+  "why": "<p>When the axis cuts the area, swept elements can occupy the same final volume, defeating simple summation.</p><p><b>Reasoning checkpoint:</b> Pappus's ordinary form requires a nonintersecting coplanar axis.</p>",
+  "other": {
+   "A": "<p>A centroid still exists for the generating region.</p>",
+   "B": "<p>Area remains positive.</p>",
+   "C": "<p>Radii generally differ across the region.</p>"
+  }
+ },
+ "MCQ-20": {
+  "answer": "A",
+  "page": 7,
+  "why": "<p>A uniform vertical strip from <i>0</i> to <i>f(x)</i> has its centroid at the midpoint <i>f(x)/2</i>.</p><p><b>Reasoning checkpoint:</b> Find the centroid of each differential element before taking its global first moment.</p>",
+  "other": {
+   "B": "<p><i>f(x)</i> is the strip's top edge.</p>",
+   "C": "<p>Zero is its bottom edge.</p>",
+   "D": "<p>This lies outside the strip.</p>"
+  }
+ },
+ "MCQ-21": {
+  "answer": "B",
+  "page": 8,
+  "why": "<p>The centroid is two-thirds of each median from the vertex, leaving one-third toward the opposite side.</p><p><b>Reasoning checkpoint:</b> \"Two from the vertex, one to the side\" removes the common ambiguity.</p>",
+  "other": {
+   "A": "<p>A <i>1:1</i> split would place the centroid at the median midpoint.</p>",
+   "C": "<p>A <i>3:1</i> split is too near the side.</p>",
+   "D": "<p>This reverses the reference direction.</p>"
+  }
+ },
+ "MCQ-22": {
+  "answer": "A",
+  "page": 8,
+  "why": "<p><i>V=(2π d)A</i> can be solved for <i>d</i> using sphere volume and semicircle area.</p><p><b>Reasoning checkpoint:</b> Match the generated object and dimensional measure: area to volume.</p>",
+  "other": {
+   "B": "<p>Moment of inertia is unrelated to Pappus's first moment.</p>",
+   "C": "<p>Surface area and arc length would locate the semicircular wire centroid, not the filled area centroid.</p>",
+   "D": "<p>Pappus is geometric and does not require gravity.</p>"
+  }
+ },
+ "MCQ-23": {
+  "answer": "C",
+  "page": 8,
+  "why": "<p>Moment of inertia is the mass-weighted squared perpendicular distance to a named axis.</p><p><b>Reasoning checkpoint:</b> The squared distance explains the unit <i>kg m<sup>2</sup></i>.</p>",
+  "other": {
+   "A": "<p>First power of distance resembles a first moment, not rotational inertia.</p>",
+   "B": "<p>This is just <i>M<sup>2</sup></i> and contains no axis geometry.</p>",
+   "D": "<p>Volume integration requires density to become a mass moment.</p>"
+  }
+ },
+ "MCQ-24": {
+  "answer": "D",
+  "page": 8,
+  "why": "<p><i>m(2r)<sup>2</sup>=4mr<sup>2</sup></i>.</p><p><b>Reasoning checkpoint:</b> Predict quadratic scaling before inserting numbers.</p>",
+  "other": {
+   "A": "<p>Distance increase cannot reduce <i>mr<sup>2</sup></i>.</p>",
+   "B": "<p>Linear scaling forgets the square.</p>",
+   "C": "<p>Axis distance is essential.</p>"
+  }
+ },
+ "MCQ-25": {
+  "answer": "C",
+  "page": 9,
+  "why": "<p>Every ring element lies at radius <i>R</i>, so <i>I=R<sup>2</sup>∫ dm=MR<sup>2</sup></i>.</p><p><b>Reasoning checkpoint:</b> Constant radius can be taken outside the inertia integral.</p>",
+  "other": {
+   "A": "<p><i>MR<sup>2</sup>/2</i> is the uniform disk value.</p>",
+   "B": "<p><i>2MR<sup>2</sup>/5</i> is the solid-sphere diameter value.</p>",
+   "D": "<p>This is a rod formula with irrelevant length <i>L</i>.</p>"
+  }
+ },
+ "MCQ-26": {
+  "answer": "B",
+  "page": 9,
+  "why": "<p>Integrating concentric rings of a uniform disk gives <i>MR<sup>2</sup>/2</i>.</p><p><b>Reasoning checkpoint:</b> Always attach a table coefficient to both shape and axis.</p>",
+  "other": {
+   "A": "<p><i>MR<sup>2</sup></i> places all mass at the rim as in a thin ring.</p>",
+   "C": "<p><i>MR<sup>2</sup>/4</i> is the disk value about an in-plane diameter.</p>",
+   "D": "<p>This is the thin spherical-shell coefficient.</p>"
+  }
+ },
+ "MCQ-27": {
+  "answer": "A",
+  "page": 9,
+  "why": "<p>Integrating <i>x<sup>2</sup>(M/L)dx</i> from <i>-L/2</i> to <i>L/2</i> gives <i>ML<sup>2</sup>/12</i>.</p><p><b>Reasoning checkpoint:</b> Center and end axes differ by a parallel shift <i>L/2</i>.</p>",
+  "other": {
+   "B": "<p><i>ML<sup>2</sup>/3</i> is the perpendicular end-axis value.</p>",
+   "C": "<p>This would place all mass at distance <i>L</i>.</p>",
+   "D": "<p>A rod has no radius <i>R</i> in the stated geometry.</p>"
+  }
+ },
+ "MCQ-28": {
+  "answer": "D",
+  "page": 9,
+  "why": "<p>Expansion about the center cancels first-moment cross terms, leaving <i>I<sub>CM</sub>+Md<sup>2</sup></i>.</p><p><b>Reasoning checkpoint:</b> The positive added term proves the center axis is minimal among parallels.</p>",
+  "other": {
+   "A": "<p>Displacing a parallel axis cannot reduce inertia below the center-axis value.</p>",
+   "B": "<p>This is the perpendicular-axis theorem.</p>",
+   "C": "<p><i>Md</i> has wrong dimensions.</p>"
+  }
+ },
+ "MCQ-29": {
+  "answer": "C",
+  "page": 9,
+  "why": "<p>One axis must pass through the center of mass and the desired axis must be parallel at separation <i>d</i>.</p><p><b>Reasoning checkpoint:</b> Check direction before checking distance.</p>",
+  "other": {
+   "A": "<p>Perpendicular axes require a different theorem.</p>",
+   "B": "<p>Arbitrary boundary axes lack the needed center reference.</p>",
+   "D": "<p>The theorem applies to three-dimensional bodies too.</p>"
+  }
+ },
+ "MCQ-30": {
+  "answer": "B",
+  "page": 10,
+  "why": "<p><i>I=I<sub>CM</sub>+Md<sup>2</sup></i> is minimized at <i>d=0</i>.</p><p><b>Reasoning checkpoint:</b> This is a direct inequality consequence of the parallel-axis theorem.</p>",
+  "other": {
+   "A": "<p>A tangent parallel axis adds a positive <i>Md<sup>2</sup></i>.</p>",
+   "C": "<p>Greater displacement increases the added term.</p>",
+   "D": "<p>Axis location matters.</p>"
+  }
+ },
+ "MCQ-31": {
+  "answer": "A",
+  "page": 10,
+  "why": "<p>For a lamina, <i>I<sub>z</sub>=∫(x<sup>2</sup>+y<sup>2</sup>)dm=I<sub>x</sub>+I<sub>y</sub></i>.</p><p><b>Reasoning checkpoint:</b> The normal-axis squared radius is the sum of the two in-plane squared distances.</p>",
+  "other": {
+   "B": "<p>This would imply a negative contribution when rearranged.</p>",
+   "C": "<p>Squared distances add rather than subtract.</p>",
+   "D": "<p>The product has wrong dimensions.</p>"
+  }
+ },
+ "MCQ-32": {
+  "answer": "D",
+  "page": 10,
+  "why": "<p>Away from the plane, <i>I<sub>x</sub></i> and <i>I<sub>y</sub></i> each include <i>z<sup>2</sup></i>, so their sum double-counts it.</p><p><b>Reasoning checkpoint:</b> The proof uses <i>z=0</i> for every mass element.</p>",
+  "other": {
+   "A": "<p>Total mass does not determine theorem applicability.</p>",
+   "B": "<p>Three-dimensional bodies still have centers of mass.</p>",
+   "C": "<p>Parallel axes exist but are irrelevant here.</p>"
+  }
+ },
+ "MCQ-33": {
+  "answer": "C",
+  "page": 10,
+  "why": "<p>Symmetry gives equal diameter inertias; each is half of <i>I<sub>z</sub></i>, or <i>MR<sup>2</sup>/4</i>.</p><p><b>Reasoning checkpoint:</b> Combine perpendicular-axis theorem with rotational symmetry.</p>",
+  "other": {
+   "A": "<p>This is the thin-ring normal-axis value.</p>",
+   "B": "<p>This repeats the normal disk inertia.</p>",
+   "D": "<p>This halves one time too many.</p>"
+  }
+ },
+ "MCQ-34": {
+  "answer": "A",
+  "page": 11,
+  "why": "<p>Radius of gyration is defined so <i>I=Mk<sup>2</sup></i>.</p><p><b>Reasoning checkpoint:</b> <i>k=√(I/M)</i> is an effective distance from the axis.</p>",
+  "other": {
+   "B": "<p>This has incorrect dimensions.</p>",
+   "C": "<p><i>IM</i> is not a length.</p>",
+   "D": "<p>Dividing length by mass cannot produce inertia.</p>"
+  }
+ },
+ "MCQ-35": {
+  "answer": "C",
+  "page": 11,
+  "why": "<p>Negative-mass bookkeeping subtracts its positive would-be <i>r<sub>⊥</sub><sup>2</sup>dm</i> integral about that axis.</p><p><b>Reasoning checkpoint:</b> Add or subtract components only after expressing all inertias about one axis.</p>",
+  "other": {
+   "A": "<p>Removed material must reduce total inertia.</p>",
+   "B": "<p>The hole's center inertia must be shifted to the requested common axis.</p>",
+   "D": "<p>Removing mass changes both zeroth and second moments.</p>"
+  }
+ },
+ "MCQ-36": {
+  "answer": "D",
+  "page": 11,
+  "why": "<p><i>2MR<sup>2</sup>/3&gt;2MR<sup>2</sup>/5</i>; shell mass lies farther outward on average.</p><p><b>Reasoning checkpoint:</b> At fixed mass, outward redistribution raises the second moment.</p>",
+  "other": {
+   "A": "<p>Equal outer radius does not imply equal radial distribution.</p>",
+   "B": "<p>Filling the center adds mass at relatively small perpendicular distances.</p>",
+   "C": "<p>Inertia is geometric and independent of angular speed.</p>"
+  }
+ },
+ "MCQ-37": {
+  "answer": "B",
+  "page": 11,
+  "why": "<p>A torque-versus-<i>α</i> multi-trial plot, after friction correction, has slope <i>I</i>.</p><p><b>Reasoning checkpoint:</b> Vary input torque and measure response; do not infer inertia from one static datum.</p>",
+  "other": {
+   "A": "<p>One angular position provides no torque-response relation and cannot determine inertia.</p>",
+   "C": "<p>Mass versus time contains no rotational response information.</p>",
+   "D": "<p>One balance point locates a first moment, not a second moment.</p>"
+  }
+ },
+ "MCQ-38": {
+  "answer": "A",
+  "page": 12,
+  "why": "<p>The oscillator equation <i>I(d²(θ)/dt²)=-κθ</i> gives <i>T=2π√(I/κ)</i>.</p><p><b>Reasoning checkpoint:</b> Squaring gives <i>T<sup>2</sup>=4π<sup>2</sup>I/κ</i>.</p>",
+  "other": {
+   "B": "<p>This reciprocal predicts that increasing inertia shortens the period, opposite the dynamics.</p>",
+   "C": "<p>The product has wrong dimensions for time.</p>",
+   "D": "<p>The linear ratio also has wrong dimensions.</p>"
+  }
+ },
+ "MCQ-39": {
+  "answer": "D",
+  "page": 12,
+  "why": "<p>Summing <i>(1)/(2)m(ω r)<sup>2</sup></i> gives <i>(1)/(2)Iω<sup>2</sup></i>.</p><p><b>Reasoning checkpoint:</b> Rotational energy is the particle energy sum.</p>",
+  "other": {
+   "A": "<p><i>Iω</i> is angular momentum.</p>",
+   "B": "<p>This omits the one-half inherited from particle kinetic energy.</p>",
+   "C": "<p>This has angular-momentum dimensions, not energy.</p>"
+  }
+ },
+ "MCQ-40": {
+  "answer": "C",
+  "page": 12,
+  "why": "<p>Center translation plus rotation about the center gives the complete planar rigid-body energy.</p><p><b>Reasoning checkpoint:</b> The center-of-mass choice cancels cross terms.</p>",
+  "other": {
+   "A": "<p>This omits both one-half factors.</p>",
+   "B": "<p>Translation is missing and <i>Iω</i> is not energy.</p>",
+   "D": "<p>This product has neither the correct decomposition nor universal energy dimensions.</p>"
+  }
+ },
+ "MCQ-41": {
+  "answer": "B",
+  "page": 12,
+  "why": "<p>Pure rolling on a stationary surface requires <i>V<sub>CM</sub>=ω R</i>.</p><p><b>Reasoning checkpoint:</b> Translation cancels rotational contact velocity at the bottom point.</p>",
+  "other": {
+   "A": "<p><i>ω/R</i> has wrong dimensions for speed.</p>",
+   "C": "<p>The center translates while the body rolls.</p>",
+   "D": "<p>Rolling generally has nonzero angular velocity.</p>"
+  }
+ },
+ "MCQ-42": {
+  "answer": "A",
+  "page": 12,
+  "why": "<p>Ground-frame translational velocity <i>+V</i> and rotational velocity <i>-ω R=-V</i> cancel at contact.</p><p><b>Reasoning checkpoint:</b> Add translation and rotation as vectors for each point.</p>",
+  "other": {
+   "B": "<p>This is the center velocity.</p>",
+   "C": "<p><i>2V</i> is the top point's speed.</p>",
+   "D": "<p>This has incorrect speed dimensions.</p>"
+  }
+ },
+ "MCQ-43": {
+  "answer": "C",
+  "page": 13,
+  "why": "<p>A disk has <i>β=1/2</i>, so <i>V=√(2gh/(1+β))</i> is larger.</p><p><b>Reasoning checkpoint:</b> Smaller <i>I/(MR<sup>2</sup>)</i> means faster center motion after the same drop.</p>",
+  "other": {
+   "A": "<p>A hoop's larger <i>β=1</i> diverts more energy into rotation at a given <i>V</i>.</p>",
+   "B": "<p>Equal total energy does not require equal translational share.</p>",
+   "D": "<p>Their inertias make a definite comparison possible.</p>"
+  }
+ },
+ "MCQ-44": {
+  "answer": "D",
+  "page": 13,
+  "why": "<p>Substituting <i>ω=L/I</i> into <i>Iω<sup>2</sup>/2</i> gives <i>L<sup>2</sup>/(2I)</i>.</p><p><b>Reasoning checkpoint:</b> At fixed <i>L</i>, energy varies inversely with inertia.</p>",
+  "other": {
+   "A": "<p><i>LI/2</i> has wrong dimensions.</p>",
+   "B": "<p>This is approximately the reciprocal of the needed relation.</p>",
+   "C": "<p>This misses the one-half and does not eliminate <i>ω</i>.</p>"
+  }
+ },
+ "MCQ-45": {
+  "answer": "A",
+  "page": 13,
+  "why": "<p>Constant <i>L=Iω</i> makes <i>ω</i> rise; <i>K=L<sup>2</sup>/(2I)</i> rises through internal work.</p><p><b>Reasoning checkpoint:</b> Conservation constrains angular momentum, not angular speed or mechanical energy.</p>",
+  "other": {
+   "B": "<p>This violates both product conservation and the energy relation.</p>",
+   "C": "<p>Negligible torque preserves the initial nonzero <i>L</i>.</p>",
+   "D": "<p>Mass redistribution can change <i>I</i> without changing total mass.</p>"
+  }
+ },
+ "MCQ-46": {
+  "answer": "B",
+  "page": 13,
+  "why": "<p>Work is <i>∫τ dθ</i>.</p><p><b>Reasoning checkpoint:</b> Integrate generalized force over generalized displacement for work.</p>",
+  "other": {
+   "A": "<p>Angular impulse is <i>∫τ dt</i>.</p>",
+   "C": "<p>Angular acceleration follows from net torque divided by fixed inertia.</p>",
+   "D": "<p>Inertia describes distribution, not an accumulated torque integral.</p>"
+  }
+ },
+ "MCQ-47": {
+  "answer": "C",
+  "page": 14,
+  "why": "<p>Differentiating <i>dW=τ dθ</i> gives <i>P=τω</i>.</p><p><b>Reasoning checkpoint:</b> Power is generalized force times generalized velocity.</p>",
+  "other": {
+   "A": "<p>Dividing torque by angular speed is not power.</p>",
+   "B": "<p><i>τθ</i> is work for constant torque.</p>",
+   "D": "<p><i>Iα</i> is net torque for fixed inertia.</p>"
+  }
+ },
+ "MCQ-48": {
+  "answer": "D",
+  "page": 14,
+  "why": "<p>With zero contact-point displacement on a fixed surface, ideal static friction can provide torque without work.</p><p><b>Reasoning checkpoint:</b> Force and work are distinct; work also requires displacement of the application point.</p>",
+  "other": {
+   "A": "<p>Static friction need not dissipate energy.</p>",
+   "B": "<p>A contact friction force can have a lever arm about the center and exert torque.</p>",
+   "C": "<p>Only the contact point is instantaneously at rest.</p>"
+  }
+ },
+ "MCQ-49": {
+  "answer": "A",
+  "page": 14,
+  "why": "<p><i>T=2π√(I<sub>P</sub>/(Mgd))</i> includes pivot inertia and center distance <i>d</i>.</p><p><b>Reasoning checkpoint:</b> Gravitational first moment supplies torque; second moment supplies resistance.</p>",
+  "other": {
+   "B": "<p>Equal masses with different distributions can have different periods.</p>",
+   "C": "<p>Perimeter does not determine either required mass moment.</p>",
+   "D": "<p>Gravity exerts torque, so angular momentum is not the relevant conserved quantity.</p>"
+  }
+ },
+ "MCQ-50": {
+  "answer": "B",
+  "page": 14,
+  "why": "<p>In the inertial frame <i>L<sub>z</sub>=mΩ r<sup>2</sup></i>. Differentiation gives <i>τ<sub>z</sub>=2mΩ r v<sub>r</sub></i>, so <i>F<sub>t</sub>=τ<sub>z</sub>/r=2mΩ v<sub>r</sub></i>. For outward motion the guide force points with the rotation to increase the mass's inertial angular momentum.</p><p><b>Reasoning checkpoint:</b> Distinguish the real guide force from the rotating-frame Coriolis pseudo-force, which has the same magnitude and the opposite direction on the mass.</p>",
+  "other": {
+   "A": "<p><i>mΩ<sup>2</sup>r</i> is the scale of the centrifugal term for a mass stationary relative to the carousel; it is radial and does not supply the angular-momentum increase caused by radial motion.</p>",
+   "C": "<p><i>mv<sub>r</sub><sup>2</sup>/r</i> is not the relevant cross term, and the requested force is tangential rather than radial.</p>",
+   "D": "<p>The mass already has tangential speed <i>Ω r</i> in the inertial frame. As <i>r</i> grows, its angular momentum grows, which requires torque.</p>"
+  }
+ },
+ "FRQ-01": {
+  "page": 20,
+  "why": "<p><b>(a)</b> <i>M=2+4+6=12 kg</i>. First moments give</p><span data-pending=\"1-19A-20-16\"></span><p><b>(b)</b> The first two masses have <i>M<sub>A</sub>=6.0 kg</i> and</p><span data-pending=\"1-19A-20-17\"></span><p><b>(c)</b> Grouping <i>A</i> with the third mass,</p><span data-pending=\"1-19A-20-18\"></span><p>reproducing part (a).</p><p><b>(d)</b> A new origin at <b><i>a</i></b><i>=(1,1)</i> gives <b><i>R</i></b><i>'=</i><b><i>R</i></b><i>-</i><b><i>a</i></b><i>=(0,1) m</i>. Physical location is unchanged; only coordinates shift.</p>",
+  "review": "<div class=\"fl-table\" tabindex=\"0\"><table><tr><th><b>Part</b></th><th><b>Three-point allocation</b></th></tr><tr><th>(a)</th><td>total mass; weighted <i>X</i>; weighted <i>Y</i>, units</td></tr><tr><th>(b)</th><td>subsystem mass; first moment; center vector</td></tr><tr><th>(c)</th><td>grouping equation; substitution; reproduced center</td></tr><tr><th>(d)</th><td>shift rule; coordinates; physical interpretation</td></tr></table></div><p><b>Acceptable alternatives:</b> Direct component tables are equivalent. <b>Common errors:</b> Unweighted averaging; dividing by particle count; shifting the physical point rather than coordinates.</p>"
+ },
+ "FRQ-02": {
+  "page": 21,
+  "why": "<p><b>(a)</b> The uniform rod center is <i>1.50 m</i>. The combined center is</p><span data-pending=\"1-19A-21-16\"></span><p><b>(b)</b> In uniform gravity, the support must be at <i>x=2.00 m</i> so the total weight has zero lever arm. Force balance alone would not locate it.</p><p><b>(c)</b> With the point at <i>2.00 m</i>,</p><span data-pending=\"1-19A-21-17\"></span><p><b>(d)</b> Replacing the rod by <i>6.0 kg</i> at <i>1.50 m</i> preserves its mass and first moment, so it is exact for the combined center and uniform-gravity torque. It does not preserve rod shape, stress, or intrinsic moment of inertia about arbitrary axes.</p>",
+  "review": "<div class=\"fl-table\" tabindex=\"0\"><table><tr><th><b>Part</b></th><th><b>Three-point allocation</b></th></tr><tr><th>(a)</th><td>rod midpoint; grouping expression; <i>2.00 m</i></td></tr><tr><th>(b)</th><td>torque/balance principle; support location; uniform-gravity condition</td></tr><tr><th>(c)</th><td>changed first moment; division; <i>1.667 m</i></td></tr><tr><th>(d)</th><td>preserved mass; preserved first moment; one nonpreserved property</td></tr></table></div><p><b>Acceptable alternatives:</b> Direct integration of the rod earns full credit. <b>Common errors:</b> Treating the rod center as the combined center; assuming point replacement preserves inertia.</p>"
+ },
+ "FRQ-03": {
+  "page": 21,
+  "why": "<p><b>(a)</b></p><span data-pending=\"1-19A-21-18\"></span><p><b>(b)</b></p><span data-pending=\"1-19A-22-16\"></span><p><b>(c)</b></p><span data-pending=\"1-19A-22-17\"></span><p>This exceeds <i>L/2</i>, as required by density increasing to the right.</p><p><b>(d)</b></p><span data-pending=\"1-19A-22-18\"></span><p>Since <i>M=2λ<sub>0</sub>L</i>, <i>I<sub>0</sub>=5ML<sup>2</sup>/12</i>.</p>",
+  "review": "<div class=\"fl-table\" tabindex=\"0\"><table><tr><th><b>Part</b></th><th><b>Three-point allocation</b></th></tr><tr><th>(a)</th><td>correct <i>dm</i>; integral; mass</td></tr><tr><th>(b)</th><td>first-moment integral; antiderivative; result</td></tr><tr><th>(c)</th><td>ratio; <i>7L/12</i>; density-direction check</td></tr><tr><th>(d)</th><td>squared distance; integral; equivalent final form</td></tr></table></div><p><b>Acceptable alternatives:</b> Nondimensional variable <i>u=x/L</i> is efficient. <b>Common errors:</b> Canceling density before integration when it varies; using <i>x</i> rather than <i>x<sup>2</sup></i> for inertia.</p>"
+ },
+ "FRQ-04": {
+  "page": 22,
+  "why": "<p><b>(a)</b> Both rectangle and centered-height hole are symmetric across the <i>x</i>-axis, so <i>Y=0</i>.</p><p><b>(b)</b> Rectangle area is <i>32a<sup>2</sup></i>, centered at <i>x=0</i>; hole area is <i>π a<sup>2</sup></i>, centered at <i>2a</i>. Negative area gives</p><span data-pending=\"1-19A-23-16\"></span><p><b>(c)</b> The negative sign means left, away from the removed right-side material. As hole area tends to zero, numerator tends to zero and <i>X→0</i>.</p><p><b>(d)</b> The post-cut mass distribution no longer has left-right reflection symmetry, even though the outer rectangle does. The interior void is part of the mass geometry.</p>",
+  "review": "<div class=\"fl-table\" tabindex=\"0\"><table><tr><th><b>Part</b></th><th><b>Three-point allocation</b></th></tr><tr><th>(a)</th><td>identifies mass symmetry; coordinate; explanation</td></tr><tr><th>(b)</th><td>areas/sign; weighted expression; result</td></tr><tr><th>(c)</th><td>direction; physical reason; limiting check</td></tr><tr><th>(d)</th><td>distinguishes outline and mass distribution; broken symmetry; consequence</td></tr></table></div><p><b>Acceptable alternatives:</b> Explicit subtraction of mass with common density is equivalent. <b>Common errors:</b> Moving the center toward the hole; keeping the original total area denominator.</p>"
+ },
+ "FRQ-05": {
+  "page": 23,
+  "why": "<p><b>(a)</b> At height <i>y</i>, strip width is <i>B(1-y/H)</i>. With <i>A=BH/2</i>,</p><span data-pending=\"1-19A-23-17\"></span><p><b>(b)</b> It is <i>2H/3</i> from the opposite vertex, so each median is divided <i>2:1</i> from the vertex.</p><p><b>(c)</b> Revolving a semicircle about its diameter generates a sphere:</p><span data-pending=\"1-19A-23-18\"></span><p>Thus <i>ȳ=4R/(3π)</i>.</p><p><b>(d)</b> A wire places all mass on the outer arc, so its distribution differs. Pappus's surface theorem gives</p><span data-pending=\"1-19A-24-14\"></span><p>so <i>ȳ=2R/π</i>, farther from the diameter.</p>",
+  "review": "<div class=\"fl-table\" tabindex=\"0\"><table><tr><th><b>Part</b></th><th><b>Three-point allocation</b></th></tr><tr><th>(a)</th><td>strip width; first-moment integral; <i>H/3</i></td></tr><tr><th>(b)</th><td>reference vertex; <i>2H/3</i>; ratio</td></tr><tr><th>(c)</th><td>correct generated volume/area; Pappus equation; result</td></tr><tr><th>(d)</th><td>distribution explanation; surface theorem; <i>2R/π</i></td></tr></table></div><p><b>Acceptable alternatives:</b> Direct double integration for the semicircle is valid. <b>Common errors:</b> Mixing wire and lamina; using Pappus surface data for a volume centroid.</p>"
+ },
+ "FRQ-06": {
+  "page": 24,
+  "why": "<p><b>(a)</b> The generating circle and its enclosed area lie in a plane with the axis, and <i>R&gt;a</i> keeps the axis external and nonintersecting. Their curve and area centroids are at the circle center, distance <i>R</i>.</p><p><b>(b)</b></p><span data-pending=\"1-19A-24-15\"></span><p><b>(c)</b> The generating curve length is <i>2π a</i>:</p><span data-pending=\"1-19A-24-16\"></span><p><b>(d)</b> For <i>R&lt;a</i>, the axis cuts the enclosed area and swept volume elements overlap in the spindle geometry. The ordinary nonintersecting-axis theorem cannot be applied as a simple unsigned product without accounting for overlap.</p>",
+  "review": "<div class=\"fl-table\" tabindex=\"0\"><table><tr><th><b>Part</b></th><th><b>Three-point allocation</b></th></tr><tr><th>(a)</th><td>coplanarity; external-axis condition; centroid distance</td></tr><tr><th>(b)</th><td>volume theorem; substitution; formula</td></tr><tr><th>(c)</th><td>curve length; surface theorem; formula</td></tr><tr><th>(d)</th><td>intersecting axis; overlap; invalid naive use</td></tr></table></div><p><b>Acceptable alternatives:</b> Direct washer and surface integrals are equivalent. <b>Common errors:</b> Swapping area and curve length; omitting the <i>R&gt;a</i> condition.</p>"
+ },
+ "FRQ-07": {
+  "page": 25,
+  "why": "<p><b>(a)</b> Suspend the lamina from a small hole, allow it to settle, and draw the plumb-line vertical through the suspension. Repeat from a separated point. The line intersection estimates the center; a third suspension checks it.</p><p><b>(b)</b> At equilibrium, gravitational torque about the suspension point is zero. The weight resultant acts through the center of mass, so its line of action must pass vertically below the pivot.</p><p><b>(c)</b> Random sources include line-reading scatter and air-current motion. Systematic sources include friction preventing full settling and nonuniform thickness or an offset suspension hole. Repeat trials estimate random spread; reversal or alternate supports probe systematics.</p><p><b>(d)</b> Rest the lamina on two calibrated supports with known separation. Force balance gives total weight; torque balance uses support reactions to infer the center's horizontal projection. Disagreement beyond combined uncertainty suggests calibration bias, deformation, or a false thin-uniform-body assumption.</p>",
+  "review": "<div class=\"fl-table\" tabindex=\"0\"><table><tr><th><b>Part</b></th><th><b>Three-point allocation</b></th></tr><tr><th>(a)</th><td>first suspension; second line/intersection; third-line check</td></tr><tr><th>(b)</th><td>zero pivot torque; gravity line; center conclusion</td></tr><tr><th>(c)</th><td>two random; two systematic; distinction</td></tr><tr><th>(d)</th><td>reaction method; torque inference; disagreement diagnosis</td></tr></table></div><p><b>Acceptable alternatives:</b> Knife-edge balancing from multiple orientations is acceptable. <b>Common errors:</b> Claiming one suspension gives a unique point; labeling all disagreement \"human error.\"</p>"
+ },
+ "FRQ-08": {
+  "page": 26,
+  "why": "<p>Every mass has <i>x<sup>2</sup>+y<sup>2</sup>=0.30<sup>2</sup>+0.40<sup>2</sup>=0.25 m<sup>2</sup></i>.</p><p><b>(a)</b></p><span data-pending=\"1-19A-26-17\"></span><p><b>(b)</b></p><span data-pending=\"1-19A-26-18\"></span><span data-pending=\"1-19A-26-19\"></span><p><b>(c)</b> <i>I<sub>x</sub>+I<sub>y</sub>=0.320+0.180=0.500=I<sub>z</sub></i>, as required for the planar set and concurrent axes.</p><p><b>(d)</b> Doubling both coordinates doubles every perpendicular distance, so every inertia becomes four times larger: <i>I<sub>z</sub>=2.00</i>, <i>I<sub>x</sub>=1.28</i>, <i>I<sub>y</sub>=0.720 kg m<sup>2</sup></i>.</p>",
+  "review": "<div class=\"fl-table\" tabindex=\"0\"><table><tr><th><b>Part</b></th><th><b>Three-point allocation</b></th></tr><tr><th>(a)</th><td>squared radius; four-mass sum; value</td></tr><tr><th>(b)</th><td>correct perpendicular coordinates; both sums; values</td></tr><tr><th>(c)</th><td>theorem condition; sum; equality</td></tr><tr><th>(d)</th><td>distance scaling; factor four; updated values</td></tr></table></div><p><b>Acceptable alternatives:</b> A table of each mass contribution is valid. <b>Common errors:</b> Using full radius for <i>I<sub>x</sub></i>; scaling inertia only by two.</p>"
+ },
+ "FRQ-09": {
+  "page": 26,
+  "why": "<p><b>(a)</b> With <i>x∈[-L/2,L/2]</i> and <i>λ=M/L</i>,</p><span data-pending=\"1-19A-27-14\"></span><p><b>(b)</b> The end is <i>d=L/2=1.00 m</i> from the center:</p><span data-pending=\"1-19A-27-15\"></span><p><b>(c)</b> The beyond-end axis is <i>d=1.30 m</i> from the center:</p><span data-pending=\"1-19A-27-16\"></span><p><b>(d)</b> <i>I<sub>CM</sub>&lt;I<sub>end</sub>&lt;I<sub>beyond</sub></i>. For all parallel axes, <i>I=I<sub>CM</sub>+Md<sup>2</sup></i>, so the center axis is minimal and inertia increases with displacement magnitude.</p>",
+  "review": "<div class=\"fl-table\" tabindex=\"0\"><table><tr><th><b>Part</b></th><th><b>Three-point allocation</b></th></tr><tr><th>(a)</th><td>density/integral; coefficient; numerical value</td></tr><tr><th>(b)</th><td>correct <i>d</i>; theorem; value</td></tr><tr><th>(c)</th><td><i>d=1.30 m</i>; theorem; value</td></tr><tr><th>(d)</th><td>ranking; positive added term; interpretation</td></tr></table></div><p><b>Acceptable alternatives:</b> Direct integrations with shifted coordinates are equivalent. <b>Common errors:</b> Using <i>d=0.30 m</i> in part (c); subtracting <i>Md<sup>2</sup></i>.</p>"
+ },
+ "FRQ-10": {
+  "page": 27,
+  "why": "<p><b>(a)</b></p><span data-pending=\"1-19A-27-17\"></span><p><b>(b)</b> Symmetry gives equal diameter inertias, so</p><span data-pending=\"1-19A-28-14\"></span><p><b>(c)</b> Shift the diameter parallel by <i>R</i>:</p><span data-pending=\"1-19A-28-15\"></span><p><b>(d)</b> Shift the normal central axis parallel by <i>R</i>:</p><span data-pending=\"1-19A-28-16\"></span><p>It differs because the central reference axes have different directions and inertias.</p>",
+  "review": "<div class=\"fl-table\" tabindex=\"0\"><table><tr><th><b>Part</b></th><th><b>Three-point allocation</b></th></tr><tr><th>(a)</th><td>disk formula; substitution; value</td></tr><tr><th>(b)</th><td>perpendicular-axis theorem; symmetry; value</td></tr><tr><th>(c)</th><td>correct center diameter; shift; value</td></tr><tr><th>(d)</th><td>correct normal center axis; shift; axis-direction explanation</td></tr></table></div><p><b>Acceptable alternatives:</b> Direct integrals are valid. <b>Common errors:</b> Applying parallel-axis theorem between nonparallel axes; assigning both tangent axes one value.</p>"
+ },
+ "FRQ-11": {
+  "page": 28,
+  "why": "<p><b>(a)</b> With uniform area density <i>σ=M/[π(b<sup>2</sup>-a<sup>2</sup>)]</i>, a ring has <i>dm=2πσ r dr</i>:</p><span data-pending=\"1-19A-28-17\"></span><p><b>(b)</b></p><span data-pending=\"1-19A-28-18\"></span><p><b>(c)</b></p><span data-pending=\"1-19A-29-16\"></span><p>It lies between the inner and outer radii.</p><p><b>(d)</b> As <i>a→0</i>, <i>I→ Mb<sup>2</sup>/2</i>, the solid-disk value. As <i>a→ b=R</i>, <i>I→ MR<sup>2</sup></i>, the thin-ring value.</p>",
+  "review": "<div class=\"fl-table\" tabindex=\"0\"><table><tr><th><b>Part</b></th><th><b>Three-point allocation</b></th></tr><tr><th>(a)</th><td>density and <i>dm</i>; integral; derived formula</td></tr><tr><th>(b)</th><td>substitution; sum/square; numerical value</td></tr><tr><th>(c)</th><td>definition; calculation; bounded interpretation</td></tr><tr><th>(d)</th><td>disk limit; ring limit; physical meaning</td></tr></table></div><p><b>Acceptable alternatives:</b> Subtracting two solid disks with density bookkeeping is equivalent. <b>Common errors:</b> Averaging radii before squaring; obtaining <i>k</i> outside the material's radial range.</p>"
+ },
+ "FRQ-12": {
+  "page": 29,
+  "why": "<p><b>(a)</b> Area ratio is <i>a<sup>2</sup>/(2a)<sup>2</sup>=1/4</i>, so</p><span data-pending=\"1-19A-29-17\"></span><p><b>(b)</b> The hole disk's central inertia is <i>(1)/(2)(M<sub>0</sub>/4)a<sup>2</sup></i>. Its center is distance <i>a</i> from the original axis:</p><span data-pending=\"1-19A-29-18\"></span><p><b>(c)</b> The full disk inertia is</p><span data-pending=\"1-19A-29-19\"></span><p>Subtracting gives</p><span data-pending=\"1-19A-30-13\"></span><p><b>(d)</b> Inertia is requested about the original axis. Integrals add linearly about any one common axis, so full material minus would-be hole material is exact. The remaining body's center matters only if later shifting to a center-of-mass axis.</p>",
+  "review": "<div class=\"fl-table\" tabindex=\"0\"><table><tr><th><b>Part</b></th><th><b>Three-point allocation</b></th></tr><tr><th>(a)</th><td>area ratio; removed mass; remaining mass</td></tr><tr><th>(b)</th><td>hole center inertia; parallel shift; result</td></tr><tr><th>(c)</th><td>full disk inertia; subtraction; result</td></tr><tr><th>(d)</th><td>common-axis principle; linearity; shifted-center qualification</td></tr></table></div><p><b>Acceptable alternatives:</b> Direct negative-density integration is valid. <b>Common errors:</b> Subtracting only <i>M<sub>h</sub> a<sup>2</sup>/2</i>; using the remaining center axis unintentionally.</p>"
+ },
+ "FRQ-13": {
+  "page": 30,
+  "why": "<p><b>(a)</b> A shell of radius <i>r</i> and thickness <i>dr</i> has</p><span data-pending=\"1-19A-30-14\"></span><p><b>(b)</b></p><span data-pending=\"1-19A-30-15\"></span><p>Using <i>M=4πρ R<sup>3</sup>/3</i>,</p><span data-pending=\"1-19A-30-16\"></span><p><b>(c)</b> A thin shell has <i>I=2MR<sup>2</sup>/3</i>, larger than <i>2MR<sup>2</sup>/5</i> because its mass is farther from the axis on average.</p><p><b>(d)</b> At fixed density, doubling length multiplies mass by <i>2<sup>3</sup>=8</i>, while squared distance adds <i>2<sup>2</sup>=4</i>. Thus <i>I</i> grows by <i>32</i>.</p>",
+  "review": "<div class=\"fl-table\" tabindex=\"0\"><table><tr><th><b>Part</b></th><th><b>Three-point allocation</b></th></tr><tr><th>(a)</th><td>shell volume/mass; shell coefficient; contribution</td></tr><tr><th>(b)</th><td>integral; density result; conversion to <i>M</i></td></tr><tr><th>(c)</th><td>shell formula; ranking; distribution explanation</td></tr><tr><th>(d)</th><td>mass scaling; distance scaling; factor <i>32</i></td></tr></table></div><p><b>Acceptable alternatives:</b> Disk-slice integration earns full credit if completed correctly. <b>Common errors:</b> Treating every spherical shell element as distance <i>r</i> from the chosen diameter without the <i>2/3</i> shell factor.</p>"
+ },
+ "FRQ-14": {
+  "page": 31,
+  "why": "<p><b>(a)</b> Restoring torque <i>-κθ</i> gives</p><span data-pending=\"1-19A-31-15\"></span><p>so angular frequency is <i>√(κ/I)</i> and</p><span data-pending=\"1-19A-31-16\"></span><p><b>(b)</b></p><span data-pending=\"1-19A-31-17\"></span><p><b>(c)</b> Period-squared ratio is</p><span data-pending=\"1-19A-31-18\"></span><p>Thus <i>1.25I<sub>0</sub>=0.01875</i>, giving</p><span data-pending=\"1-19A-32-15\"></span><p><b>(d)</b> Assume small angles, linear unchanged <i>κ</i>, rigid placement, negligible damping, and known radius to mass centers. Repeat at several radii; <i>T<sup>2</sup></i> should vary linearly with added <i>2mr<sup>2</sup></i>.</p>",
+  "review": "<div class=\"fl-table\" tabindex=\"0\"><table><tr><th><b>Part</b></th><th><b>Three-point allocation</b></th></tr><tr><th>(a)</th><td>torque law; oscillator equation; period</td></tr><tr><th>(b)</th><td>two masses; squared radius; value</td></tr><tr><th>(c)</th><td>ratio; algebra; <i>I0</i></td></tr><tr><th>(d)</th><td>two assumptions; multi-radius plot; expected linearity</td></tr></table></div><p><b>Acceptable alternatives:</b> Solving simultaneously for <i>κ</i> and <i>I<sub>0</sub></i> is equivalent. <b>Common errors:</b> Using <i>2mr</i>; reversing the period ratio; ignoring fixture inertia.</p>"
+ },
+ "FRQ-15": {
+  "page": 32,
+  "why": "<p><b>(a)</b></p><span data-pending=\"1-19A-32-16\"></span><p>so net work is <i>180 J</i>.</p><p><b>(b)</b></p><span data-pending=\"1-19A-32-17\"></span><p><b>(c)</b></p><span data-pending=\"1-19A-32-18\"></span><p>This is instantaneous final power.</p><p><b>(d)</b> Motor energy input <i>240 J</i> equals rotational kinetic-energy gain <i>180 J</i> plus <i>60 J</i> converted by friction. Equivalently, <i>W<sub>m</sub>+W<sub>f</sub>=Δ K=180 J</i>.</p>",
+  "review": "<div class=\"fl-table\" tabindex=\"0\"><table><tr><th><b>Part</b></th><th><b>Three-point allocation</b></th></tr><tr><th>(a)</th><td>motor work; signed friction work; net</td></tr><tr><th>(b)</th><td>work-energy relation; solve; value/units</td></tr><tr><th>(c)</th><td>power relation; substitution; instantaneous interpretation</td></tr><tr><th>(d)</th><td>input; kinetic gain/loss; equality</td></tr></table></div><p><b>Acceptable alternatives:</b> Constant angular-acceleration kinematics is valid with net torque. <b>Common errors:</b> Making friction work positive; using net torque for motor power.</p>"
+ },
+ "FRQ-16": {
+  "page": 33,
+  "why": "<p><b>(a)</b> With <i>I=β MR<sup>2</sup></i>, <i>ω=V/R</i>, and no losses,</p><span data-pending=\"1-19A-33-16\"></span><p>so</p><span data-pending=\"1-19A-33-17\"></span><p><b>(b)</b> Hoop <i>β=1</i>: <i>V<sup>2</sup>/(gh)=1</i>. Disk <i>β=1/2</i>: <i>4/3</i>. Solid sphere <i>β=2/5</i>: <i>10/7</i>.</p><p><b>(c)</b> For identical incline geometry, acceleration has the same <i>1/(1+β)</i> ordering. Sphere arrives first, then disk, then hoop.</p><p><b>(d)</b> Each has total kinetic energy <i>Mgh</i>. Translational fractions are <i>1/(1+β)</i>: hoop <i>1/2</i>, disk <i>2/3</i>, sphere <i>5/7</i>. Remaining fractions are rotational.</p>",
+  "review": "<div class=\"fl-table\" tabindex=\"0\"><table><tr><th><b>Part</b></th><th><b>Three-point allocation</b></th></tr><tr><th>(a)</th><td>energy ledger; rolling constraint; derived speed</td></tr><tr><th>(b)</th><td>three <i>β</i> values; substitutions; ratios</td></tr><tr><th>(c)</th><td>ranking; acceleration link; explanation</td></tr><tr><th>(d)</th><td>equal total energies; translational fractions; rotational complement</td></tr></table></div><p><b>Acceptable alternatives:</b> A force-torque acceleration derivation is equivalent. <b>Common errors:</b> Claiming equal energy gives equal center speed; omitting rotational energy.</p>"
+ },
+ "FRQ-17": {
+  "page": 34,
+  "why": "<p><b>(a)</b> Along the slope, gravity <i>Mgsinθ</i> points downhill and static friction <i>f</i> uphill; normal is perpendicular. Thus</p><span data-pending=\"1-19A-34-15\"></span><p><b>(b)</b> For a solid cylinder <i>I=MR<sup>2</sup>/2</i>, so <i>f=Ma/2</i>. Substitution gives</p><span data-pending=\"1-19A-34-16\"></span><p><b>(c)</b></p><span data-pending=\"1-19A-34-17\"></span><p>directed uphill to provide the torque that increases rolling rotation.</p><p><b>(d)</b> Since <i>N=Mgcosθ</i>,</p><span data-pending=\"1-19A-34-18\"></span><p>The ideal contact point is instantaneously at rest relative to the fixed incline, so its displacement is zero and static friction does no work.</p>",
+  "review": "<div class=\"fl-table\" tabindex=\"0\"><table><tr><th><b>Part</b></th><th><b>Three-point allocation</b></th></tr><tr><th>(a)</th><td>complete forces; translation equation; torque/constraint</td></tr><tr><th>(b)</th><td>inertia substitution; algebra; acceleration</td></tr><tr><th>(c)</th><td>magnitude; direction; torque explanation</td></tr><tr><th>(d)</th><td>normal/friction bound; coefficient; no-work explanation</td></tr></table></div><p><b>Acceptable alternatives:</b> Energy plus kinematics finds acceleration, but friction still requires dynamics. <b>Common</b> <b>errors:</b> Taking friction downhill automatically; setting friction to zero because it does no work.</p>"
+ },
+ "FRQ-18": {
+  "page": 35,
+  "why": "<p><b>(a)</b></p><span data-pending=\"1-19A-35-13\"></span><span data-pending=\"1-19A-35-14\"></span><p><b>(b)</b> Final inertia is</p><span data-pending=\"1-19A-35-15\"></span><p>Conserving <i>L</i>,</p><span data-pending=\"1-19A-35-16\"></span><p><b>(c)</b></p><span data-pending=\"1-19A-35-17\"></span><p>Internal work is <i>K<sub>f</sub>-K<sub>i</sub>=19.44 J</i>. Internal radial forces exert no net external torque on the complete two-mass system, so total <i>L</i> stays fixed. Pulling inward nevertheless requires positive internal work, converting stored energy into rotational kinetic energy; conservation of angular momentum does not imply conservation of mechanical rotational energy.</p><p><b>(d)</b> For the separate constant-speed carousel,</p><span data-pending=\"1-19A-36-14\"></span><p>Since <i>τ<sub>z</sub>=rF<sub>t</sub></i> and <i>v<sub>r</sub>=(d(r)/dt)</i>,</p><span data-pending=\"1-19A-36-15\"></span><p>For outward motion, the mass needs increasing inertial angular momentum, so the real force exerted by the radial guide points tangentially in the direction of rotation. In the co-rotating description, the corresponding Coriolis pseudo-force on the mass points oppositely:</p><span data-pending=\"1-19A-36-16\"></span>",
+  "review": "<div class=\"fl-table\" tabindex=\"0\"><table><tr><th><b>Part</b></th><th><b>Three-point allocation</b></th></tr><tr><th>(a)</th><td>inertia; angular momentum; energy</td></tr><tr><th>(b)</th><td>final inertia; conservation; angular speed</td></tr><tr><th>(c)</th><td>final energy and difference; identifies internal work; separates energy from angular-momentum conservation</td></tr><tr><th>(d)</th><td>differentiates <i>mΩ r2</i>; obtains <i>2mΩ vr</i>; states that the real guide force points with the rotation for outward motion (pseudo-force wording earns this point only if it explicitly identifies the opposite real-guide direction)</td></tr></table></div><p><b>Acceptable alternatives:</b> Use <i>K=L<sup>2</sup>/(2I)</i> directly in parts (b)-(c). A correct vector Coriolis derivation is equivalent in part (d). <b>Common errors:</b> Using separation instead of each radius; conserving energy instead of angular momentum; omitting the derivative's factor of two; or confusing the real guide force with the oppositely directed rotating-frame pseudo-force.</p>"
+ },
+ "FRQ-19": {
+  "page": 36,
+  "why": "<p><b>(a)</b> For a uniform rod pivoted at an end,</p><span data-pending=\"1-19A-37-12\"></span><p><b>(b)</b> Gravitational torque is</p><span data-pending=\"1-19A-37-13\"></span><p>For small <i>θ</i>, <i>sinθ≈θ</i>:</p><span data-pending=\"1-19A-37-14\"></span><p><b>(c)</b></p><span data-pending=\"1-19A-37-15\"></span><p><b>(d)</b> A point mass at <i>L/2</i> has <i>I=M(L/2)<sup>2</sup></i>, predicting</p><span data-pending=\"1-19A-37-16\"></span><p>It is shorter because the actual rod distributes some mass beyond <i>L/2</i>, increasing pivot inertia while retaining the same center distance.</p>",
+  "review": "<div class=\"fl-table\" tabindex=\"0\"><table><tr><th><b>Part</b></th><th><b>Three-point allocation</b></th></tr><tr><th>(a)</th><td>center distance; pivot inertia; axis</td></tr><tr><th>(b)</th><td>torque; small-angle approximation; oscillator equation</td></tr><tr><th>(c)</th><td>period formula; substitution; value</td></tr><tr><th>(d)</th><td>point model; comparison; distribution diagnosis</td></tr></table></div><p><b>Acceptable alternatives:</b> Energy expansion near equilibrium yields the same frequency. <b>Common errors:</b> Treating all rod mass at its center for inertia; omitting small-angle qualification.</p>"
+ },
+ "FRQ-20": {
+  "page": 38,
+  "why": "<p><b>(a)</b> Apply several signed torques, measure <i>α</i>, and regress <i>τ<sub>app</sub></i> on <i>α</i>. Slope is <i>I</i>; the one-direction intercept estimates approximately constant friction torque <i>τ<sub>f</sub></i>. Reverse-direction trials test its sign.</p><p><b>(b)</b> Experimental causes include torque/lever-arm calibration bias and speed-dependent bearing drag. Modeling causes include omitted fasteners or shaft mass and incorrect density or geometry. Rotor flexibility can be both a model and measurement issue.</p><p><b>(c)</b> Supply known work, for example by lowering a calibrated mass through height <i>h</i>, and measure final <i>ω</i>. Account for falling-mass translation and friction:</p><span data-pending=\"1-19A-38-16\"></span><p>Fit <i>I</i> across several drops or use a coast-down loss correction.</p><p><b>(d)</b> Compare the <i>6%</i> difference with combined experimental and CAD uncertainty. Inspect residuals: curvature with speed suggests drag or changing inertia; sign-dependent offsets suggest friction; a constant scale error suggests torque or geometry calibration. Agreement within uncertainty supports compatibility, not proof; structured disagreement should be explained before blaming CAD.</p>",
+  "review": "<div class=\"fl-table\" tabindex=\"0\"><table><tr><th><b>Part</b></th><th><b>Three-point allocation</b></th></tr><tr><th>(a)</th><td>multi-trial fit; slope; intercept/reversal</td></tr><tr><th>(b)</th><td>two experimental causes; two model causes; relevance</td></tr><tr><th>(c)</th><td>independent energy input; complete ledger; multi-trial/loss treatment</td></tr><tr><th>(d)</th><td>combined uncertainty; residual patterns; qualified conclusion</td></tr></table></div><p><b>Acceptable alternatives:</b> A calibrated torsion-pendulum check is equally strong. <b>Common errors:</b> Comparing percentages without uncertainties; calling every discrepancy random; omitting losses from the energy method.</p>"
+ }
+});

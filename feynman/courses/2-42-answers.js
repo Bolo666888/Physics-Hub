@@ -1,0 +1,352 @@
+Feynman.add('2-42', 'answers', {
+ "MCQ-01": {
+  "answer": "A",
+  "page": 3,
+  "why": "<p>Metric relations, angles, and transport can reveal curvature internally.</p>"
+ },
+ "MCQ-02": {
+  "answer": "A",
+  "page": 3,
+  "why": "<p>The unrolling is a local distance-preserving map to a plane.</p>"
+ },
+ "MCQ-03": {
+  "answer": "B",
+  "page": 4,
+  "why": "<p><i>C=2π Rsin(r/R)</i> and <i>sin x&lt;x</i> for positive <i>x</i>.</p>"
+ },
+ "MCQ-04": {
+  "answer": "B",
+  "page": 4,
+  "why": "<p>Spherical triangle excess is proportional to area for constant curvature.</p>"
+ },
+ "MCQ-05": {
+  "answer": "C",
+  "page": 5,
+  "why": "<p>A transported vector's failure to return is proportional to curvature and area.</p>"
+ },
+ "MCQ-06": {
+  "answer": "D",
+  "page": 5,
+  "why": "<p>Riemann curvature is defined entirely by internal metric relations.</p>"
+ },
+ "MCQ-07": {
+  "answer": "C",
+  "page": 6,
+  "why": "<p>The Riemann tensor couples tangent and separation vectors.</p>"
+ },
+ "MCQ-08": {
+  "answer": "C",
+  "page": 6,
+  "why": "<p>Vacuum exterior fields and gravitational waves can be Ricci-flat but curved.</p>"
+ },
+ "MCQ-09": {
+  "answer": "D",
+  "page": 7,
+  "why": "<p>The invariant timelike interval defines the traveling clock's reading.</p>"
+ },
+ "MCQ-10": {
+  "answer": "A",
+  "page": 7,
+  "why": "<p>Lorentz transformations preserve this signed quadratic form.</p>"
+ },
+ "MCQ-11": {
+  "answer": "B",
+  "page": 8,
+  "why": "<p>Light's local speed makes temporal and spatial interval contributions cancel.</p>"
+ },
+ "MCQ-12": {
+  "answer": "C",
+  "page": 8,
+  "why": "<p>Curvature requires invariant derivative combinations, not appearance of components.</p>"
+ },
+ "MCQ-13": {
+  "answer": "B",
+  "page": 9,
+  "why": "<p>The common local gravitational acceleration can be transformed away.</p>"
+ },
+ "MCQ-14": {
+  "answer": "B",
+  "page": 9,
+  "why": "<p>A geodesic needs no support force.</p>"
+ },
+ "MCQ-15": {
+  "answer": "D",
+  "page": 10,
+  "why": "<p>The rate difference is approximately <i>ΔΦ/c<sup>2</sup></i>.</p>"
+ },
+ "MCQ-16": {
+  "answer": "C",
+  "page": 10,
+  "why": "<p>The lower emitter's clock runs slower relative to the upper one.</p>"
+ },
+ "MCQ-17": {
+  "answer": "D",
+  "page": 11,
+  "why": "<p>Normal coordinates remove first-derivative inertial effects at a point.</p>"
+ },
+ "MCQ-18": {
+  "answer": "D",
+  "page": 11,
+  "why": "<p>Their inhomogeneous coordinate transformation allows them to vanish at a chosen event.</p>"
+ },
+ "MCQ-19": {
+  "answer": "B",
+  "page": 12,
+  "why": "<p>Extremizing timelike proper time yields geodesic motion.</p>"
+ },
+ "MCQ-20": {
+  "answer": "C",
+  "page": 12,
+  "why": "<p>Conjugate points and global alternatives limit the slogan.</p>"
+ },
+ "MCQ-21": {
+  "answer": "B",
+  "page": 13,
+  "why": "<p>Maxwell rays follow the metric's null cones and geodesics.</p>"
+ },
+ "MCQ-22": {
+  "answer": "D",
+  "page": 13,
+  "why": "<p>The time-time metric component reproduces Newtonian gravitational acceleration.</p>"
+ },
+ "MCQ-23": {
+  "answer": "D",
+  "page": 14,
+  "why": "<p>Energy, momentum, pressure, and stress all gravitate.</p>"
+ },
+ "MCQ-24": {
+  "answer": "C",
+  "page": 14,
+  "why": "<p>∇ <i><sub>μ</sub> G<sup>μν</sup>=0</i> matches ∇ <i><sub>μ</sub> T<sup>μν</sup>=0</i>.</p>"
+ },
+ "MCQ-25": {
+  "answer": "D",
+  "page": 15,
+  "why": "<p>The time-time field equation reduces to Poisson gravity.</p>"
+ },
+ "MCQ-26": {
+  "answer": "A",
+  "page": 15,
+  "why": "<p>Metric relations, angles, and transport can reveal curvature internally. In the changed situation, Yes, by internal geometric experiments.</p>"
+ },
+ "MCQ-27": {
+  "answer": "D",
+  "page": 16,
+  "why": "<p>The unrolling is a local distance-preserving map to a plane. In the changed situation, Yes.</p>"
+ },
+ "MCQ-28": {
+  "answer": "B",
+  "page": 16,
+  "why": "<p><i>C=2π Rsin(r/R)</i> and <i>sin x&lt;x</i> for positive <i>x</i>. In the changed situation, The ratio <i>C/(2π r)</i> tends to one.</p>"
+ },
+ "MCQ-29": {
+  "answer": "A",
+  "page": 17,
+  "why": "<p>Spherical triangle excess is proportional to area for constant curvature. In the changed situation, The excess approaches zero.</p>"
+ },
+ "MCQ-30": {
+  "answer": "B",
+  "page": 17,
+  "why": "<p>A transported vector's failure to return is proportional to curvature and area. In the changed situation, Its sign reverses.</p>"
+ },
+ "MCQ-31": {
+  "answer": "A",
+  "page": 18,
+  "why": "<p>Riemann curvature is defined entirely by internal metric relations. In the changed situation, Geodesic deviation or small-loop transport.</p>"
+ },
+ "MCQ-32": {
+  "answer": "A",
+  "page": 19,
+  "why": "<p>The Riemann tensor couples tangent and separation vectors. In the changed situation, Tidal relative acceleration.</p>"
+ },
+ "MCQ-33": {
+  "answer": "B",
+  "page": 19,
+  "why": "<p>Vacuum exterior fields and gravitational waves can be Ricci-flat but curved. In the changed situation, The vacuum outside a gravitating star.</p>"
+ },
+ "MCQ-34": {
+  "answer": "C",
+  "page": 20,
+  "why": "<p>The invariant timelike interval defines the traveling clock's reading. In the changed situation, Yes, if their worldlines differ.</p>"
+ },
+ "MCQ-35": {
+  "answer": "D",
+  "page": 20,
+  "why": "<p>Lorentz transformations preserve this signed quadratic form. In the changed situation, <i>dt</i>.</p>"
+ },
+ "MCQ-36": {
+  "answer": "B",
+  "page": 21,
+  "why": "<p>Light's local speed makes temporal and spatial interval contributions cancel. In the changed situation, Zero.</p>"
+ },
+ "MCQ-37": {
+  "answer": "A",
+  "page": 22,
+  "why": "<p>Curvature requires invariant derivative combinations, not appearance of components. In the changed situation, The Riemann tensor.</p>"
+ },
+ "MCQ-38": {
+  "answer": "C",
+  "page": 22,
+  "why": "<p>The common local gravitational acceleration can be transformed away. In the changed situation, Tidal variation encoded by curvature.</p>"
+ },
+ "MCQ-39": {
+  "answer": "C",
+  "page": 23,
+  "why": "<p>A geodesic needs no support force. In the changed situation, A nonzero upward support acceleration.</p>"
+ },
+ "MCQ-40": {
+  "answer": "A",
+  "page": 23,
+  "why": "<p>The rate difference is approximately <i>ΔΦ/c<sup>2</sup></i>. In the changed situation, Approximately <i>gH/c<sup>2</sup></i>, faster.</p>"
+ },
+ "MCQ-41": {
+  "answer": "A",
+  "page": 24,
+  "why": "<p>The lower emitter's clock runs slower relative to the upper one. In the changed situation, A blueshift.</p>"
+ },
+ "MCQ-42": {
+  "answer": "B",
+  "page": 25,
+  "why": "<p>Normal coordinates remove first-derivative inertial effects at a point. In the changed situation, Curvature.</p>"
+ },
+ "MCQ-43": {
+  "answer": "C",
+  "page": 25,
+  "why": "<p>Their inhomogeneous coordinate transformation allows them to vanish at a chosen event. In the changed situation, Yes, in curvilinear or accelerated coordinates.</p>"
+ },
+ "MCQ-44": {
+  "answer": "A",
+  "page": 26,
+  "why": "<p>Extremizing timelike proper time yields geodesic motion. In the changed situation, Zero.</p>"
+ },
+ "MCQ-45": {
+  "answer": "C",
+  "page": 26,
+  "why": "<p>Conjugate points and global alternatives limit the slogan. In the changed situation, A free timelike path makes proper time stationary and is locally maximal on suitable short segments.</p>"
+ },
+ "MCQ-46": {
+  "answer": "A",
+  "page": 27,
+  "why": "<p>Maxwell rays follow the metric's null cones and geodesics. In the changed situation, An affine parameter.</p>"
+ },
+ "MCQ-47": {
+  "answer": "D",
+  "page": 28,
+  "why": "<p>The time-time metric component reproduces Newtonian gravitational acceleration. In the changed situation, No.</p>"
+ },
+ "MCQ-48": {
+  "answer": "B",
+  "page": 28,
+  "why": "<p>Energy, momentum, pressure, and stress all gravitate. In the changed situation, Yes, it carries stress-energy.</p>"
+ },
+ "MCQ-49": {
+  "answer": "A",
+  "page": 29,
+  "why": "<p>∇ <i><sub>μ</sub> G<sup>μν</sup>=0</i> matches ∇ <i><sub>μ</sub> T<sup>μν</sup>=0</i>. In the changed situation, The geometric field equation is compatible with local energy-momentum conservation.</p>"
+ },
+ "MCQ-50": {
+  "answer": "D",
+  "page": 29,
+  "why": "<p>The time-time field equation reduces to Poisson gravity. In the changed situation, The inverse-square gravitational field.</p>"
+ },
+ "FRQ-01": {
+  "page": 30,
+  "why": "<p><b>(a)</b> Use intrinsic great-circle distance and latitude circumference.</p><p><b>(b)</b> Set <i>θ=r/R</i> and derive <i>C=2π Rsin(r/R)</i>.</p><p><b>(c)</b> The deficit from <i>2π r</i> is positive-curvature evidence and begins at order <i>r<sup>3</sup>/R<sup>2</sup></i>.</p><p><b>(d)</b> Take <i>R→∞</i> and recover Euclidean geometry.</p>",
+  "review": "<ul><li><b>Part (a), 3 points:</b> 1 point for naming the controlling principle; 1 point for stating the relevant system, geometry, and assumptions; 1 point for a logically connected conclusion.</li><li><b>Part (b), 3 points:</b> 1 point for a valid starting equation; 1 point for correct algebra, vector direction, or geometric counting; 1 point for the stated derived relation with consistent notation.</li><li><b>Part (c), 3 points:</b> 1 point for correct substitution or comparison; 1 point for units, sign, or scale; 1 point for interpreting what an observation would mean.</li><li><b>Part (d), 3 points:</b> 1 point for identifying the changed assumption; 1 point for predicting the resulting trend; 1 point for a justified limit, diagnostic, or experimental consequence.</li></ul><h4>Acceptable alternatives</h4><p>Equivalent metric signatures, curvature-sign conventions, tetrad language, or a variational geodesic derivation is acceptable when every convention is declared and observable predictions agree. A coordinate system or notation different from the model solution earns full credit when it is declared and used consistently. A graphical or conservation-based derivation is acceptable when it reaches the same physical relation and makes the assumptions explicit.</p><h4>Common errors</h4><p>Common errors include using an external embedding as the definition of intrinsic curvature, treating the equivalence principle as global, confusing coordinate time with proper time, calling every geodesic globally longest, assigning proper time to light, or replacing the stress-energy source by mass density in all regimes. Other recurring errors include quoting a result without its domain, treating a vector magnitude as a signed component, dropping a geometric factor, and reporting a number without units or physical interpretation.</p>"
+ },
+ "FRQ-02": {
+  "page": 31,
+  "why": "<p><b>(a)</b> Use internal angles and enclosed area, not an external drawing.</p><p><b>(b)</b> Apply <i>α+β+γ-π=KA</i>.</p><p><b>(c)</b> The excess grows with area and vanishes in the small flat limit.</p><p><b>(d)</b> For negative curvature, predict an angle deficit.</p>",
+  "review": "<ul><li><b>Part (a), 3 points:</b> 1 point for naming the controlling principle; 1 point for stating the relevant system, geometry, and assumptions; 1 point for a logically connected conclusion.</li><li><b>Part (b), 3 points:</b> 1 point for a valid starting equation; 1 point for correct algebra, vector direction, or geometric counting; 1 point for the stated derived relation with consistent notation.</li><li><b>Part (c), 3 points:</b> 1 point for correct substitution or comparison; 1 point for units, sign, or scale; 1 point for interpreting what an observation would mean.</li><li><b>Part (d), 3 points:</b> 1 point for identifying the changed assumption; 1 point for predicting the resulting trend; 1 point for a justified limit, diagnostic, or experimental consequence.</li></ul><h4>Acceptable alternatives</h4><p>Equivalent metric signatures, curvature-sign conventions, tetrad language, or a variational geodesic derivation is acceptable when every convention is declared and observable predictions agree. A coordinate system or notation different from the model solution earns full credit when it is declared and used consistently. A graphical or conservation-based derivation is acceptable when it reaches the same physical relation and makes the assumptions explicit.</p><h4>Common errors</h4><p>Common errors include using an external embedding as the definition of intrinsic curvature, treating the equivalence principle as global, confusing coordinate time with proper time, calling every geodesic globally longest, assigning proper time to light, or replacing the stress-energy source by mass density in all regimes. Other recurring errors include quoting a result without its domain, treating a vector magnitude as a signed component, dropping a geometric factor, and reporting a number without units or physical interpretation.</p>"
+ },
+ "FRQ-03": {
+  "page": 32,
+  "why": "<p><b>(a)</b> Ask whether local distances can be mapped to a plane without stretching.</p><p><b>(b)</b> Unroll the cylinder and ideal developable sheet isometrically; show that a sphere cannot preserve all metric relations when flattened.</p><p><b>(c)</b> Extrinsic bending can be nonzero with zero intrinsic Gaussian curvature.</p><p><b>(d)</b> Discuss how global topology of a full cylinder differs from a plane despite local flatness.</p>",
+  "review": "<ul><li><b>Part (a), 3 points:</b> 1 point for naming the controlling principle; 1 point for stating the relevant system, geometry, and assumptions; 1 point for a logically connected conclusion.</li><li><b>Part (b), 3 points:</b> 1 point for a valid starting equation; 1 point for correct algebra, vector direction, or geometric counting; 1 point for the stated derived relation with consistent notation.</li><li><b>Part (c), 3 points:</b> 1 point for correct substitution or comparison; 1 point for units, sign, or scale; 1 point for interpreting what an observation would mean.</li><li><b>Part (d), 3 points:</b> 1 point for identifying the changed assumption; 1 point for predicting the resulting trend; 1 point for a justified limit, diagnostic, or experimental consequence.</li></ul><h4>Acceptable alternatives</h4><p>Equivalent metric signatures, curvature-sign conventions, tetrad language, or a variational geodesic derivation is acceptable when every convention is declared and observable predictions agree. A coordinate system or notation different from the model solution earns full credit when it is declared and used consistently. A graphical or conservation-based derivation is acceptable when it reaches the same physical relation and makes the assumptions explicit.</p><h4>Common errors</h4><p>Common errors include using an external embedding as the definition of intrinsic curvature, treating the equivalence principle as global, confusing coordinate time with proper time, calling every geodesic globally longest, assigning proper time to light, or replacing the stress-energy source by mass density in all regimes. Other recurring errors include quoting a result without its domain, treating a vector magnitude as a signed component, dropping a geometric factor, and reporting a number without units or physical interpretation.</p>"
+ },
+ "FRQ-04": {
+  "page": 33,
+  "why": "<p><b>(a)</b> The inhabitants define distance with their local calibrated rulers.</p><p><b>(b)</b> Represent measurements by a conformal metric <i>ds<sup>2</sup>=Ω<sup>2</sup>(x,y)(dx<sup>2</sup>+dy<sup>2</sup>)</i>.</p><p><b>(c)</b> Spatial variation of <i>Ω</i> can create nonzero intrinsic curvature and bend geodesics in the drawing.</p><p><b>(d)</b> Set <i>Ω</i> constant and recover a flat rescaled plane.</p>",
+  "review": "<ul><li><b>Part (a), 3 points:</b> 1 point for naming the controlling principle; 1 point for stating the relevant system, geometry, and assumptions; 1 point for a logically connected conclusion.</li><li><b>Part (b), 3 points:</b> 1 point for a valid starting equation; 1 point for correct algebra, vector direction, or geometric counting; 1 point for the stated derived relation with consistent notation.</li><li><b>Part (c), 3 points:</b> 1 point for correct substitution or comparison; 1 point for units, sign, or scale; 1 point for interpreting what an observation would mean.</li><li><b>Part (d), 3 points:</b> 1 point for identifying the changed assumption; 1 point for predicting the resulting trend; 1 point for a justified limit, diagnostic, or experimental consequence.</li></ul><h4>Acceptable alternatives</h4><p>Equivalent metric signatures, curvature-sign conventions, tetrad language, or a variational geodesic derivation is acceptable when every convention is declared and observable predictions agree. A coordinate system or notation different from the model solution earns full credit when it is declared and used consistently. A graphical or conservation-based derivation is acceptable when it reaches the same physical relation and makes the assumptions explicit.</p><h4>Common errors</h4><p>Common errors include using an external embedding as the definition of intrinsic curvature, treating the equivalence principle as global, confusing coordinate time with proper time, calling every geodesic globally longest, assigning proper time to light, or replacing the stress-energy source by mass density in all regimes. Other recurring errors include quoting a result without its domain, treating a vector magnitude as a signed component, dropping a geometric factor, and reporting a number without units or physical interpretation.</p>"
+ },
+ "FRQ-05": {
+  "page": 34,
+  "why": "<p><b>(a)</b> Keep it parallel according to the metric connection.</p><p><b>(b)</b> Commuting infinitesimal transports gives <i>Δ V<sup>μ</sup></i> proportional to <i>R<sup>μ</sup> <sub>ναβ</sub>V<sup>ν</sup>Σ<sup>αβ</sup></i>.</p><p><b>(c)</b> The rotation or mismatch per area measures a curvature component.</p><p><b>(d)</b> Reverse loop orientation and predict the sign.</p>",
+  "review": "<ul><li><b>Part (a), 3 points:</b> 1 point for naming the controlling principle; 1 point for stating the relevant system, geometry, and assumptions; 1 point for a logically connected conclusion.</li><li><b>Part (b), 3 points:</b> 1 point for a valid starting equation; 1 point for correct algebra, vector direction, or geometric counting; 1 point for the stated derived relation with consistent notation.</li><li><b>Part (c), 3 points:</b> 1 point for correct substitution or comparison; 1 point for units, sign, or scale; 1 point for interpreting what an observation would mean.</li><li><b>Part (d), 3 points:</b> 1 point for identifying the changed assumption; 1 point for predicting the resulting trend; 1 point for a justified limit, diagnostic, or experimental consequence.</li></ul><h4>Acceptable alternatives</h4><p>Equivalent metric signatures, curvature-sign conventions, tetrad language, or a variational geodesic derivation is acceptable when every convention is declared and observable predictions agree. A coordinate system or notation different from the model solution earns full credit when it is declared and used consistently. A graphical or conservation-based derivation is acceptable when it reaches the same physical relation and makes the assumptions explicit.</p><h4>Common errors</h4><p>Common errors include using an external embedding as the definition of intrinsic curvature, treating the equivalence principle as global, confusing coordinate time with proper time, calling every geodesic globally longest, assigning proper time to light, or replacing the stress-energy source by mass density in all regimes. Other recurring errors include quoting a result without its domain, treating a vector magnitude as a signed component, dropping a geometric factor, and reporting a number without units or physical interpretation.</p>"
+ },
+ "FRQ-06": {
+  "page": 34,
+  "why": "<p><b>(a)</b> Relative acceleration, not common coordinate acceleration, probes curvature.</p><p><b>(b)</b> Use <i>D<sup>2</sup>ξ<sup>μ</sup>/Dτ<sup>2</sup>=-R<sup>μ</sup> <sub>ανβ</sub>u<sup>α</sup>ξ<sup>ν</sup> u<sup>β</sup></i>.</p><p><b>(c)</b> Stretching in one direction and squeezing in another are tidal curvature signatures.</p><p><b>(d)</b> Shrink separation and explain why an ideal point lab is locally inertial.</p>",
+  "review": "<ul><li><b>Part (a), 3 points:</b> 1 point for naming the controlling principle; 1 point for stating the relevant system, geometry, and assumptions; 1 point for a logically connected conclusion.</li><li><b>Part (b), 3 points:</b> 1 point for a valid starting equation; 1 point for correct algebra, vector direction, or geometric counting; 1 point for the stated derived relation with consistent notation.</li><li><b>Part (c), 3 points:</b> 1 point for correct substitution or comparison; 1 point for units, sign, or scale; 1 point for interpreting what an observation would mean.</li><li><b>Part (d), 3 points:</b> 1 point for identifying the changed assumption; 1 point for predicting the resulting trend; 1 point for a justified limit, diagnostic, or experimental consequence.</li></ul><h4>Acceptable alternatives</h4><p>Equivalent metric signatures, curvature-sign conventions, tetrad language, or a variational geodesic derivation is acceptable when every convention is declared and observable predictions agree. A coordinate system or notation different from the model solution earns full credit when it is declared and used consistently. A graphical or conservation-based derivation is acceptable when it reaches the same physical relation and makes the assumptions explicit.</p><h4>Common errors</h4><p>Common errors include using an external embedding as the definition of intrinsic curvature, treating the equivalence principle as global, confusing coordinate time with proper time, calling every geodesic globally longest, assigning proper time to light, or replacing the stress-energy source by mass density in all regimes. Other recurring errors include quoting a result without its domain, treating a vector magnitude as a signed component, dropping a geometric factor, and reporting a number without units or physical interpretation.</p>"
+ },
+ "FRQ-07": {
+  "page": 35,
+  "why": "<p><b>(a)</b> Separate local stress-energy, Ricci curvature, and full Riemann curvature.</p><p><b>(b)</b> In vacuum without <i>Λ</i>, set <i>R<sub>μν</sub>=0</i> while retaining nonzero Weyl components.</p><p><b>(c)</b> Tidal forces and orbital geometry demonstrate curved vacuum spacetime.</p><p><b>(d)</b> Move far from the source and describe the asymptotically flat limit.</p>",
+  "review": "<ul><li><b>Part (a), 3 points:</b> 1 point for naming the controlling principle; 1 point for stating the relevant system, geometry, and assumptions; 1 point for a logically connected conclusion.</li><li><b>Part (b), 3 points:</b> 1 point for a valid starting equation; 1 point for correct algebra, vector direction, or geometric counting; 1 point for the stated derived relation with consistent notation.</li><li><b>Part (c), 3 points:</b> 1 point for correct substitution or comparison; 1 point for units, sign, or scale; 1 point for interpreting what an observation would mean.</li><li><b>Part (d), 3 points:</b> 1 point for identifying the changed assumption; 1 point for predicting the resulting trend; 1 point for a justified limit, diagnostic, or experimental consequence.</li></ul><h4>Acceptable alternatives</h4><p>Equivalent metric signatures, curvature-sign conventions, tetrad language, or a variational geodesic derivation is acceptable when every convention is declared and observable predictions agree. A coordinate system or notation different from the model solution earns full credit when it is declared and used consistently. A graphical or conservation-based derivation is acceptable when it reaches the same physical relation and makes the assumptions explicit.</p><h4>Common errors</h4><p>Common errors include using an external embedding as the definition of intrinsic curvature, treating the equivalence principle as global, confusing coordinate time with proper time, calling every geodesic globally longest, assigning proper time to light, or replacing the stress-energy source by mass density in all regimes. Other recurring errors include quoting a result without its domain, treating a vector magnitude as a signed component, dropping a geometric factor, and reporting a number without units or physical interpretation.</p>"
+ },
+ "FRQ-08": {
+  "page": 36,
+  "why": "<p><b>(a)</b> Use the timelike interval with signature <i>(+,-,-,-)</i>.</p><p><b>(b)</b> Substitute <i>d</i> <b><i>x</i></b> <i>=</i> <b><i>v</i></b> <i>dt</i> into <i>c<sup>2</sup>dτ<sup>2</sup>=c<sup>2</sup>dt<sup>2</sup>-d</i> <b><i>x</i></b> <i><sup>2</sup></i>.</p><p><b>(c)</b> Integrate to <i>τ=T√(1-v<sup>2</sup>/c<sup>2</sup>)</i>.</p><p><b>(d)</b> Use the opposite metric signature and show that the physical proper time is unchanged.</p>",
+  "review": "<ul><li><b>Part (a), 3 points:</b> 1 point for naming the controlling principle; 1 point for stating the relevant system, geometry, and assumptions; 1 point for a logically connected conclusion.</li><li><b>Part (b), 3 points:</b> 1 point for a valid starting equation; 1 point for correct algebra, vector direction, or geometric counting; 1 point for the stated derived relation with consistent notation.</li><li><b>Part (c), 3 points:</b> 1 point for correct substitution or comparison; 1 point for units, sign, or scale; 1 point for interpreting what an observation would mean.</li><li><b>Part (d), 3 points:</b> 1 point for identifying the changed assumption; 1 point for predicting the resulting trend; 1 point for a justified limit, diagnostic, or experimental consequence.</li></ul><h4>Acceptable alternatives</h4><p>Equivalent metric signatures, curvature-sign conventions, tetrad language, or a variational geodesic derivation is acceptable when every convention is declared and observable predictions agree. A coordinate system or notation different from the model solution earns full credit when it is declared and used consistently. A graphical or conservation-based derivation is acceptable when it reaches the same physical relation and makes the assumptions explicit.</p><h4>Common errors</h4><p>Common errors include using an external embedding as the definition of intrinsic curvature, treating the equivalence principle as global, confusing coordinate time with proper time, calling every geodesic globally longest, assigning proper time to light, or replacing the stress-energy source by mass density in all regimes. Other recurring errors include quoting a result without its domain, treating a vector magnitude as a signed component, dropping a geometric factor, and reporting a number without units or physical interpretation.</p>"
+ },
+ "FRQ-09": {
+  "page": 37,
+  "why": "<p><b>(a)</b> Proper time is the invariant integral along each path; acceleration selects different paths but is not itself the direct formula.</p><p><b>(b)</b> Compute <i>τ=∫ dt√(1-v<sup>2</sup>/c<sup>2</sup>)</i> segment by segment in flat spacetime.</p><p><b>(c)</b> The clocks can disagree at reunion without any coordinate ambiguity.</p><p><b>(d)</b> Add a weak gravitational potential and include both motion and potential contributions.</p>",
+  "review": "<ul><li><b>Part (a), 3 points:</b> 1 point for naming the controlling principle; 1 point for stating the relevant system, geometry, and assumptions; 1 point for a logically connected conclusion.</li><li><b>Part (b), 3 points:</b> 1 point for a valid starting equation; 1 point for correct algebra, vector direction, or geometric counting; 1 point for the stated derived relation with consistent notation.</li><li><b>Part (c), 3 points:</b> 1 point for correct substitution or comparison; 1 point for units, sign, or scale; 1 point for interpreting what an observation would mean.</li><li><b>Part (d), 3 points:</b> 1 point for identifying the changed assumption; 1 point for predicting the resulting trend; 1 point for a justified limit, diagnostic, or experimental consequence.</li></ul><h4>Acceptable alternatives</h4><p>Equivalent metric signatures, curvature-sign conventions, tetrad language, or a variational geodesic derivation is acceptable when every convention is declared and observable predictions agree. A coordinate system or notation different from the model solution earns full credit when it is declared and used consistently. A graphical or conservation-based derivation is acceptable when it reaches the same physical relation and makes the assumptions explicit.</p><h4>Common errors</h4><p>Common errors include using an external embedding as the definition of intrinsic curvature, treating the equivalence principle as global, confusing coordinate time with proper time, calling every geodesic globally longest, assigning proper time to light, or replacing the stress-energy source by mass density in all regimes. Other recurring errors include quoting a result without its domain, treating a vector magnitude as a signed component, dropping a geometric factor, and reporting a number without units or physical interpretation.</p>"
+ },
+ "FRQ-10": {
+  "page": 38,
+  "why": "<p><b>(a)</b> Light follows a null curve with no rest frame.</p><p><b>(b)</b> Set <i>ds<sup>2</sup>=0</i> and derive local coordinate relation in an inertial frame.</p><p><b>(c)</b> Proper time along the ray is zero, but emitter and receiver clocks record finite travel times.</p><p><b>(d)</b> Explain why an affine parameter, not proper time, parametrizes the null geodesic.</p>",
+  "review": "<ul><li><b>Part (a), 3 points:</b> 1 point for naming the controlling principle; 1 point for stating the relevant system, geometry, and assumptions; 1 point for a logically connected conclusion.</li><li><b>Part (b), 3 points:</b> 1 point for a valid starting equation; 1 point for correct algebra, vector direction, or geometric counting; 1 point for the stated derived relation with consistent notation.</li><li><b>Part (c), 3 points:</b> 1 point for correct substitution or comparison; 1 point for units, sign, or scale; 1 point for interpreting what an observation would mean.</li><li><b>Part (d), 3 points:</b> 1 point for identifying the changed assumption; 1 point for predicting the resulting trend; 1 point for a justified limit, diagnostic, or experimental consequence.</li></ul><h4>Acceptable alternatives</h4><p>Equivalent metric signatures, curvature-sign conventions, tetrad language, or a variational geodesic derivation is acceptable when every convention is declared and observable predictions agree. A coordinate system or notation different from the model solution earns full credit when it is declared and used consistently. A graphical or conservation-based derivation is acceptable when it reaches the same physical relation and makes the assumptions explicit.</p><h4>Common errors</h4><p>Common errors include using an external embedding as the definition of intrinsic curvature, treating the equivalence principle as global, confusing coordinate time with proper time, calling every geodesic globally longest, assigning proper time to light, or replacing the stress-energy source by mass density in all regimes. Other recurring errors include quoting a result without its domain, treating a vector magnitude as a signed component, dropping a geometric factor, and reporting a number without units or physical interpretation.</p>"
+ },
+ "FRQ-11": {
+  "page": 39,
+  "why": "<p><b>(a)</b> Restrict comparison to a sufficiently small region and short time.</p><p><b>(b)</b> Show that released objects accelerate relative to the floor in both descriptions and that a freely falling frame removes the common term.</p><p><b>(c)</b> Local nongravitational experiments agree, while field gradients reveal tides.</p><p><b>(d)</b> Increase the laboratory size and identify a measurement that distinguishes the cases.</p>",
+  "review": "<ul><li><b>Part (a), 3 points:</b> 1 point for naming the controlling principle; 1 point for stating the relevant system, geometry, and assumptions; 1 point for a logically connected conclusion.</li><li><b>Part (b), 3 points:</b> 1 point for a valid starting equation; 1 point for correct algebra, vector direction, or geometric counting; 1 point for the stated derived relation with consistent notation.</li><li><b>Part (c), 3 points:</b> 1 point for correct substitution or comparison; 1 point for units, sign, or scale; 1 point for interpreting what an observation would mean.</li><li><b>Part (d), 3 points:</b> 1 point for identifying the changed assumption; 1 point for predicting the resulting trend; 1 point for a justified limit, diagnostic, or experimental consequence.</li></ul><h4>Acceptable alternatives</h4><p>Equivalent metric signatures, curvature-sign conventions, tetrad language, or a variational geodesic derivation is acceptable when every convention is declared and observable predictions agree. A coordinate system or notation different from the model solution earns full credit when it is declared and used consistently. A graphical or conservation-based derivation is acceptable when it reaches the same physical relation and makes the assumptions explicit.</p><h4>Common errors</h4><p>Common errors include using an external embedding as the definition of intrinsic curvature, treating the equivalence principle as global, confusing coordinate time with proper time, calling every geodesic globally longest, assigning proper time to light, or replacing the stress-energy source by mass density in all regimes. Other recurring errors include quoting a result without its domain, treating a vector magnitude as a signed component, dropping a geometric factor, and reporting a number without units or physical interpretation.</p>"
+ },
+ "FRQ-12": {
+  "page": 40,
+  "why": "<p><b>(a)</b> Proper acceleration measures departure from geodesic motion.</p><p><b>(b)</b> The ground supplies an upward normal force, while the ideal falling device follows a geodesic.</p><p><b>(c)</b> The supported device reads approximately <i>g</i>; the falling one reads zero locally.</p><p><b>(d)</b> Put the device in circular orbit and separate proper acceleration from coordinate curvature of the path.</p>",
+  "review": "<ul><li><b>Part (a), 3 points:</b> 1 point for naming the controlling principle; 1 point for stating the relevant system, geometry, and assumptions; 1 point for a logically connected conclusion.</li><li><b>Part (b), 3 points:</b> 1 point for a valid starting equation; 1 point for correct algebra, vector direction, or geometric counting; 1 point for the stated derived relation with consistent notation.</li><li><b>Part (c), 3 points:</b> 1 point for correct substitution or comparison; 1 point for units, sign, or scale; 1 point for interpreting what an observation would mean.</li><li><b>Part (d), 3 points:</b> 1 point for identifying the changed assumption; 1 point for predicting the resulting trend; 1 point for a justified limit, diagnostic, or experimental consequence.</li></ul><h4>Acceptable alternatives</h4><p>Equivalent metric signatures, curvature-sign conventions, tetrad language, or a variational geodesic derivation is acceptable when every convention is declared and observable predictions agree. A coordinate system or notation different from the model solution earns full credit when it is declared and used consistently. A graphical or conservation-based derivation is acceptable when it reaches the same physical relation and makes the assumptions explicit.</p><h4>Common errors</h4><p>Common errors include using an external embedding as the definition of intrinsic curvature, treating the equivalence principle as global, confusing coordinate time with proper time, calling every geodesic globally longest, assigning proper time to light, or replacing the stress-energy source by mass density in all regimes. Other recurring errors include quoting a result without its domain, treating a vector magnitude as a signed component, dropping a geometric factor, and reporting a number without units or physical interpretation.</p>"
+ },
+ "FRQ-13": {
+  "page": 40,
+  "why": "<p><b>(a)</b> During signal travel, the receiver changes velocity relative to the emission event.</p><p><b>(b)</b> Use travel time <i>H/c</i> and first-order Doppler shift <i>v/c≈ gH/c<sup>2</sup></i>.</p><p><b>(c)</b> The fractional clock-rate comparison is <i>gH/c<sup>2</sup></i>, transferred locally to gravity by equivalence.</p><p><b>(d)</b> Reverse signal direction and check the redshift sign.</p>",
+  "review": "<ul><li><b>Part (a), 3 points:</b> 1 point for naming the controlling principle; 1 point for stating the relevant system, geometry, and assumptions; 1 point for a logically connected conclusion.</li><li><b>Part (b), 3 points:</b> 1 point for a valid starting equation; 1 point for correct algebra, vector direction, or geometric counting; 1 point for the stated derived relation with consistent notation.</li><li><b>Part (c), 3 points:</b> 1 point for correct substitution or comparison; 1 point for units, sign, or scale; 1 point for interpreting what an observation would mean.</li><li><b>Part (d), 3 points:</b> 1 point for identifying the changed assumption; 1 point for predicting the resulting trend; 1 point for a justified limit, diagnostic, or experimental consequence.</li></ul><h4>Acceptable alternatives</h4><p>Equivalent metric signatures, curvature-sign conventions, tetrad language, or a variational geodesic derivation is acceptable when every convention is declared and observable predictions agree. A coordinate system or notation different from the model solution earns full credit when it is declared and used consistently. A graphical or conservation-based derivation is acceptable when it reaches the same physical relation and makes the assumptions explicit.</p><h4>Common errors</h4><p>Common errors include using an external embedding as the definition of intrinsic curvature, treating the equivalence principle as global, confusing coordinate time with proper time, calling every geodesic globally longest, assigning proper time to light, or replacing the stress-energy source by mass density in all regimes. Other recurring errors include quoting a result without its domain, treating a vector magnitude as a signed component, dropping a geometric factor, and reporting a number without units or physical interpretation.</p>"
+ },
+ "FRQ-14": {
+  "page": 41,
+  "why": "<p><b>(a)</b> Mass-energy equivalence makes lifting the two internal states require different work.</p><p><b>(b)</b> Use <i>Δ m=(E<sub>1</sub>-E<sub>0</sub>)/c<sup>2</sup></i> and gravitational work <i>Δ m gH</i>.</p><p><b>(c)</b> Energy conservation requires the exchanged photon frequency to shift consistently with <i>gH/c<sup>2</sup></i>.</p><p><b>(d)</b> Replace uniform <i>gH</i> by a general weak potential difference <i>ΔΦ</i>.</p>",
+  "review": "<ul><li><b>Part (a), 3 points:</b> 1 point for naming the controlling principle; 1 point for stating the relevant system, geometry, and assumptions; 1 point for a logically connected conclusion.</li><li><b>Part (b), 3 points:</b> 1 point for a valid starting equation; 1 point for correct algebra, vector direction, or geometric counting; 1 point for the stated derived relation with consistent notation.</li><li><b>Part (c), 3 points:</b> 1 point for correct substitution or comparison; 1 point for units, sign, or scale; 1 point for interpreting what an observation would mean.</li><li><b>Part (d), 3 points:</b> 1 point for identifying the changed assumption; 1 point for predicting the resulting trend; 1 point for a justified limit, diagnostic, or experimental consequence.</li></ul><h4>Acceptable alternatives</h4><p>Equivalent metric signatures, curvature-sign conventions, tetrad language, or a variational geodesic derivation is acceptable when every convention is declared and observable predictions agree. A coordinate system or notation different from the model solution earns full credit when it is declared and used consistently. A graphical or conservation-based derivation is acceptable when it reaches the same physical relation and makes the assumptions explicit.</p><h4>Common errors</h4><p>Common errors include using an external embedding as the definition of intrinsic curvature, treating the equivalence principle as global, confusing coordinate time with proper time, calling every geodesic globally longest, assigning proper time to light, or replacing the stress-energy source by mass density in all regimes. Other recurring errors include quoting a result without its domain, treating a vector magnitude as a signed component, dropping a geometric factor, and reporting a number without units or physical interpretation.</p>"
+ },
+ "FRQ-15": {
+  "page": 42,
+  "why": "<p><b>(a)</b> Use the weak static fractional rate difference.</p><p><b>(b)</b> Calculate <i>Δ f/f=gH/c<sup>2</sup></i> and multiply by elapsed time for accumulated offset.</p><p><b>(c)</b> The higher clock gains proper time relative to the lower held clock.</p><p><b>(d)</b> Include uncertainty in <i>H</i> and state the implied fractional-frequency uncertainty.</p>",
+  "review": "<ul><li><b>Part (a), 3 points:</b> 1 point for naming the controlling principle; 1 point for stating the relevant system, geometry, and assumptions; 1 point for a logically connected conclusion.</li><li><b>Part (b), 3 points:</b> 1 point for a valid starting equation; 1 point for correct algebra, vector direction, or geometric counting; 1 point for the stated derived relation with consistent notation.</li><li><b>Part (c), 3 points:</b> 1 point for correct substitution or comparison; 1 point for units, sign, or scale; 1 point for interpreting what an observation would mean.</li><li><b>Part (d), 3 points:</b> 1 point for identifying the changed assumption; 1 point for predicting the resulting trend; 1 point for a justified limit, diagnostic, or experimental consequence.</li></ul><h4>Acceptable alternatives</h4><p>Equivalent metric signatures, curvature-sign conventions, tetrad language, or a variational geodesic derivation is acceptable when every convention is declared and observable predictions agree. A coordinate system or notation different from the model solution earns full credit when it is declared and used consistently. A graphical or conservation-based derivation is acceptable when it reaches the same physical relation and makes the assumptions explicit.</p><h4>Common errors</h4><p>Common errors include using an external embedding as the definition of intrinsic curvature, treating the equivalence principle as global, confusing coordinate time with proper time, calling every geodesic globally longest, assigning proper time to light, or replacing the stress-energy source by mass density in all regimes. Other recurring errors include quoting a result without its domain, treating a vector magnitude as a signed component, dropping a geometric factor, and reporting a number without units or physical interpretation.</p>"
+ },
+ "FRQ-16": {
+  "page": 43,
+  "why": "<p><b>(a)</b> A coordinate transformation can make the metric Minkowski and first derivatives zero at that event.</p><p><b>(b)</b> Construct the conceptual normal-coordinate expansion and identify curvature in quadratic terms.</p><p><b>(c)</b> Connection can vanish at the event while Riemann curvature remains measurable across a finite region.</p><p><b>(d)</b> Contrast with an accelerated coordinate system in exactly flat spacetime.</p>",
+  "review": "<ul><li><b>Part (a), 3 points:</b> 1 point for naming the controlling principle; 1 point for stating the relevant system, geometry, and assumptions; 1 point for a logically connected conclusion.</li><li><b>Part (b), 3 points:</b> 1 point for a valid starting equation; 1 point for correct algebra, vector direction, or geometric counting; 1 point for the stated derived relation with consistent notation.</li><li><b>Part (c), 3 points:</b> 1 point for correct substitution or comparison; 1 point for units, sign, or scale; 1 point for interpreting what an observation would mean.</li><li><b>Part (d), 3 points:</b> 1 point for identifying the changed assumption; 1 point for predicting the resulting trend; 1 point for a justified limit, diagnostic, or experimental consequence.</li></ul><h4>Acceptable alternatives</h4><p>Equivalent metric signatures, curvature-sign conventions, tetrad language, or a variational geodesic derivation is acceptable when every convention is declared and observable predictions agree. A coordinate system or notation different from the model solution earns full credit when it is declared and used consistently. A graphical or conservation-based derivation is acceptable when it reaches the same physical relation and makes the assumptions explicit.</p><h4>Common errors</h4><p>Common errors include using an external embedding as the definition of intrinsic curvature, treating the equivalence principle as global, confusing coordinate time with proper time, calling every geodesic globally longest, assigning proper time to light, or replacing the stress-energy source by mass density in all regimes. Other recurring errors include quoting a result without its domain, treating a vector magnitude as a signed component, dropping a geometric factor, and reporting a number without units or physical interpretation.</p>"
+ },
+ "FRQ-17": {
+  "page": 44,
+  "why": "<p><b>(a)</b> Extremize proper time between fixed nearby endpoint events.</p><p><b>(b)</b> Vary <i>∫ dτ</i>, integrate by parts, and obtain <i>d<sup>2</sup>x<sup>μ</sup>/dτ<sup>2</sup>+Γ<sup>μ</sup><sub>αβ</sub>u<sup>α</sup> u<sup>β</sup>=0</i>.</p><p><b>(c)</b> The path has zero proper acceleration and is locally straight.</p><p><b>(d)</b> Add an electromagnetic force and explain why the worldline is no longer geodesic.</p>",
+  "review": "<ul><li><b>Part (a), 3 points:</b> 1 point for naming the controlling principle; 1 point for stating the relevant system, geometry, and assumptions; 1 point for a logically connected conclusion.</li><li><b>Part (b), 3 points:</b> 1 point for a valid starting equation; 1 point for correct algebra, vector direction, or geometric counting; 1 point for the stated derived relation with consistent notation.</li><li><b>Part (c), 3 points:</b> 1 point for correct substitution or comparison; 1 point for units, sign, or scale; 1 point for interpreting what an observation would mean.</li><li><b>Part (d), 3 points:</b> 1 point for identifying the changed assumption; 1 point for predicting the resulting trend; 1 point for a justified limit, diagnostic, or experimental consequence.</li></ul><h4>Acceptable alternatives</h4><p>Equivalent metric signatures, curvature-sign conventions, tetrad language, or a variational geodesic derivation is acceptable when every convention is declared and observable predictions agree. A coordinate system or notation different from the model solution earns full credit when it is declared and used consistently. A graphical or conservation-based derivation is acceptable when it reaches the same physical relation and makes the assumptions explicit.</p><h4>Common errors</h4><p>Common errors include using an external embedding as the definition of intrinsic curvature, treating the equivalence principle as global, confusing coordinate time with proper time, calling every geodesic globally longest, assigning proper time to light, or replacing the stress-energy source by mass density in all regimes. Other recurring errors include quoting a result without its domain, treating a vector magnitude as a signed component, dropping a geometric factor, and reporting a number without units or physical interpretation.</p>"
+ },
+ "FRQ-18": {
+  "page": 45,
+  "why": "<p><b>(a)</b> Keep leading terms for slow motion and weak potential.</p><p><b>(b)</b> Evaluate the spatial time-time connection and insert it into the geodesic equation.</p><p><b>(c)</b> The result is <i>d<sup>2</sup></i> <b><i>x</i></b> <i>/dt<sup>2</sup>=-</i> ∇ <i>Φ</i>, independent of test mass.</p><p><b>(d)</b> Retain higher-speed terms and identify why special-relativistic corrections appear.</p>",
+  "review": "<ul><li><b>Part (a), 3 points:</b> 1 point for naming the controlling principle; 1 point for stating the relevant system, geometry, and assumptions; 1 point for a logically connected conclusion.</li><li><b>Part (b), 3 points:</b> 1 point for a valid starting equation; 1 point for correct algebra, vector direction, or geometric counting; 1 point for the stated derived relation with consistent notation.</li><li><b>Part (c), 3 points:</b> 1 point for correct substitution or comparison; 1 point for units, sign, or scale; 1 point for interpreting what an observation would mean.</li><li><b>Part (d), 3 points:</b> 1 point for identifying the changed assumption; 1 point for predicting the resulting trend; 1 point for a justified limit, diagnostic, or experimental consequence.</li></ul><h4>Acceptable alternatives</h4><p>Equivalent metric signatures, curvature-sign conventions, tetrad language, or a variational geodesic derivation is acceptable when every convention is declared and observable predictions agree. A coordinate system or notation different from the model solution earns full credit when it is declared and used consistently. A graphical or conservation-based derivation is acceptable when it reaches the same physical relation and makes the assumptions explicit.</p><h4>Common errors</h4><p>Common errors include using an external embedding as the definition of intrinsic curvature, treating the equivalence principle as global, confusing coordinate time with proper time, calling every geodesic globally longest, assigning proper time to light, or replacing the stress-energy source by mass density in all regimes. Other recurring errors include quoting a result without its domain, treating a vector magnitude as a signed component, dropping a geometric factor, and reporting a number without units or physical interpretation.</p>"
+ },
+ "FRQ-19": {
+  "page": 46,
+  "why": "<p><b>(a)</b> General covariance and conservation require tensor geometry and full stress-energy.</p><p><b>(b)</b> Use <i>G<sub>μν</sub>+Λ g<sub>μν</sub>=8π GT<sub>μν</sub>/c<sup>4</sup></i> and the Bianchi identity.</p><p><b>(c)</b> Pressure, momentum flux, and radiation also source geometry; the scalar proposal is incomplete.</p><p><b>(d)</b> Take the weak nonrelativistic limit and recover Poisson's equation.</p>",
+  "review": "<ul><li><b>Part (a), 3 points:</b> 1 point for naming the controlling principle; 1 point for stating the relevant system, geometry, and assumptions; 1 point for a logically connected conclusion.</li><li><b>Part (b), 3 points:</b> 1 point for a valid starting equation; 1 point for correct algebra, vector direction, or geometric counting; 1 point for the stated derived relation with consistent notation.</li><li><b>Part (c), 3 points:</b> 1 point for correct substitution or comparison; 1 point for units, sign, or scale; 1 point for interpreting what an observation would mean.</li><li><b>Part (d), 3 points:</b> 1 point for identifying the changed assumption; 1 point for predicting the resulting trend; 1 point for a justified limit, diagnostic, or experimental consequence.</li></ul><h4>Acceptable alternatives</h4><p>Equivalent metric signatures, curvature-sign conventions, tetrad language, or a variational geodesic derivation is acceptable when every convention is declared and observable predictions agree. A coordinate system or notation different from the model solution earns full credit when it is declared and used consistently. A graphical or conservation-based derivation is acceptable when it reaches the same physical relation and makes the assumptions explicit.</p><h4>Common errors</h4><p>Common errors include using an external embedding as the definition of intrinsic curvature, treating the equivalence principle as global, confusing coordinate time with proper time, calling every geodesic globally longest, assigning proper time to light, or replacing the stress-energy source by mass density in all regimes. Other recurring errors include quoting a result without its domain, treating a vector magnitude as a signed component, dropping a geometric factor, and reporting a number without units or physical interpretation.</p>"
+ },
+ "FRQ-20": {
+  "page": 46,
+  "why": "<p><b>(a)</b> Distinguish the field equation for the metric from geodesic motion of a test body.</p><p><b>(b)</b> Solve Einstein's equation with matter dynamics and boundary data, then compute connection and geodesics in the resulting metric.</p><p><b>(c)</b> Geometry and stress-energy are coupled; test motion is not an additional inverse-square force law.</p><p><b>(d)</b> Discuss when self-gravity or radiation reaction prevents a body from being treated as a test particle.</p>",
+  "review": "<ul><li><b>Part (a), 3 points:</b> 1 point for naming the controlling principle; 1 point for stating the relevant system, geometry, and assumptions; 1 point for a logically connected conclusion.</li><li><b>Part (b), 3 points:</b> 1 point for a valid starting equation; 1 point for correct algebra, vector direction, or geometric counting; 1 point for the stated derived relation with consistent notation.</li><li><b>Part (c), 3 points:</b> 1 point for correct substitution or comparison; 1 point for units, sign, or scale; 1 point for interpreting what an observation would mean.</li><li><b>Part (d), 3 points:</b> 1 point for identifying the changed assumption; 1 point for predicting the resulting trend; 1 point for a justified limit, diagnostic, or experimental consequence.</li></ul><h4>Acceptable alternatives</h4><p>Equivalent metric signatures, curvature-sign conventions, tetrad language, or a variational geodesic derivation is acceptable when every convention is declared and observable predictions agree. A coordinate system or notation different from the model solution earns full credit when it is declared and used consistently. A graphical or conservation-based derivation is acceptable when it reaches the same physical relation and makes the assumptions explicit.</p><h4>Common errors</h4><p>Common errors include using an external embedding as the definition of intrinsic curvature, treating the equivalence principle as global, confusing coordinate time with proper time, calling every geodesic globally longest, assigning proper time to light, or replacing the stress-energy source by mass density in all regimes. Other recurring errors include quoting a result without its domain, treating a vector magnitude as a signed component, dropping a geometric factor, and reporting a number without units or physical interpretation.</p>"
+ }
+});

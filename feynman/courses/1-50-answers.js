@@ -1,0 +1,602 @@
+Feynman.add('1-50', 'answers', {
+ "MCQ-01": {
+  "answer": "D",
+  "page": 4,
+  "why": "<p>Periodicity gives a fundamental and integer harmonics; real tones may vary slowly but retain organized spectral structure.</p><p><b>Transfer check.</b> Sketch one repeat of a tone and one nonrepeating trace; identify the feature that fixes a fundamental.</p>",
+  "other": {
+   "A": "<p>Periodic nonsinusoidal tones contain many harmonics.</p>",
+   "B": "<p>Amplitude concerns level, not tonal organization.</p>",
+   "C": "<p>A tone necessarily has spectral components.</p>"
+  }
+ },
+ "MCQ-02": {
+  "answer": "C",
+  "page": 4,
+  "why": "<p>The fundamental is <i>f<sub>0</sub>=1/T=1/(2.50×10<sup>−3</sup> s)=400 Hz</i>.</p><p><b>Transfer check.</b> Convert milliseconds to seconds first, then multiply the proposed frequency by the period and verify the product is one.</p>",
+  "other": {
+   "A": "<p>This treats milliseconds as seconds and does not invert.</p>",
+   "B": "<p>This is not the reciprocal of the stated period.</p>",
+   "D": "<p>This misses the factor associated with milliseconds.</p>"
+  }
+ },
+ "MCQ-03": {
+  "answer": "B",
+  "page": 4,
+  "why": "<p>Normalized harmonic composition is a principal physical correlate of steady tone quality.</p><p><b>Transfer check.</b> Hold fundamental and RMS fixed while changing one normalized harmonic; predict which audible attribute changes.</p>",
+  "other": {
+   "A": "<p>The same fundamental means the same basic period.</p>",
+   "C": "<p>The RMS levels were specified as equal.</p>",
+   "D": "<p>Wave speed in the same medium is not set by instrument spectrum.</p>"
+  }
+ },
+ "MCQ-04": {
+  "answer": "A",
+  "page": 4,
+  "why": "<p>A round trip covers <i>2L</i>, or equivalently one half-wavelength fits in the string.</p><p><b>Transfer check.</b> Check both dimensions and the fixed-end condition <i>λ<sub>1</sub>=2L</i>.</p>",
+  "other": {
+   "B": "<p>This misses the factor of two from the fixed-end half wavelength.</p>",
+   "C": "<p>This is four times the correct fundamental.</p>",
+   "D": "<p>This has units of time, not frequency.</p>"
+  }
+ },
+ "MCQ-05": {
+  "answer": "A",
+  "page": 5,
+  "why": "<p>Since <i>f<sub>1</sub>=c/(2L)</i>, frequency is inversely proportional to length.</p><p><b>Transfer check.</b> Compare the old and new formulas as a ratio before inserting numbers.</p>",
+  "other": {
+   "B": "<p>This reverses the length dependence.</p>",
+   "C": "<p>No squared length appears.</p>",
+   "D": "<p>The endpoints select the wavelength.</p>"
+  }
+ },
+ "MCQ-06": {
+  "answer": "D",
+  "page": 5,
+  "why": "<p>Doubling frequency raises a tone by one octave in the ideal ratio description.</p><p><b>Transfer check.</b> State explicitly whether a ratio is higher-to-lower or lower-to-higher.</p>",
+  "other": {
+   "A": "<p>This is the just perfect fifth.</p>",
+   "B": "<p>This is the just perfect fourth.</p>",
+   "C": "<p>This is a just major third.</p>"
+  }
+ },
+ "MCQ-07": {
+  "answer": "C",
+  "page": 5,
+  "why": "<p>Multiply by <i>3/2</i>: <i>440(3/2)=660 Hz</i>.</p><p><b>Transfer check.</b> Apply the interval ratio multiplicatively and verify the result lies between a fourth and an octave.</p>",
+  "other": {
+   "A": "<p>This uses the <i>5/4</i> major-third ratio.</p>",
+   "B": "<p>This approximately uses <i>4/3</i>, a fourth.</p>",
+   "D": "<p>This is an octave.</p>"
+  }
+ },
+ "MCQ-08": {
+  "answer": "B",
+  "page": 5,
+  "why": "<p>Fourier's result represents suitable periodic waveforms by sinusoids at integer multiples of the fundamental.</p><p><b>Transfer check.</b> Give a nonsinusoidal periodic counterexample, such as a square wave, and identify its harmonic organization.</p>",
+  "other": {
+   "A": "<p>Nonsinusoidal shape does not prevent exact repetition.</p>",
+   "C": "<p>A deterministic repeating waveform is not random.</p>",
+   "D": "<p>Waveform shape does not imply point-dependent speed.</p>"
+  }
+ },
+ "MCQ-09": {
+  "answer": "C",
+  "page": 6,
+  "why": "<p>Mean square is quadratic: <i>mean((3f)<sup>2</sup>)=9mean(f<sup>2</sup>)</i>.</p><p><b>Transfer check.</b> Distinguish amplitude, RMS, and mean square by writing how each scales under <i>f maps to Kf</i>.</p>",
+  "other": {
+   "A": "<p>This is the amplitude scaling, not mean-square scaling.</p>",
+   "B": "<p>No square root applies to mean square.</p>",
+   "D": "<p>This would be cubic scaling.</p>"
+  }
+ },
+ "MCQ-10": {
+  "answer": "D",
+  "page": 6,
+  "why": "<p>The three lines are the third, fourth, and fifth harmonics of <i>200 Hz</i>, and their indices have greatest common divisor one.</p><p><b>Transfer check.</b> Compute the greatest common divisor of the spectral lines and verify that the resulting harmonic indices share no common factor.</p>",
+  "other": {
+   "A": "<p>The higher components are not integer multiples of 600.</p>",
+   "B": "<p>This is a common divisor, but it is not the greatest one and therefore does not give the shortest common period.</p>",
+   "C": "<p>This is a common multiple of the listed frequencies, not their fundamental spacing.</p>"
+  }
+ },
+ "MCQ-11": {
+  "answer": "A",
+  "page": 6,
+  "why": "<p>Integrating over a period eliminates every nonzero harmonic and leaves <i>a<sub>0</sub></i>.</p><p><b>Transfer check.</b> Integrate the series over a full period and check which terms survive.</p>",
+  "other": {
+   "B": "<p>That belongs to a different constant-term convention.</p>",
+   "C": "<p>A waveform may have a nonzero offset.</p>",
+   "D": "<p>The fundamental uses <i>a<sub>1</sub>,b<sub>1</sub></i>.</p>"
+  }
+ },
+ "MCQ-12": {
+  "answer": "B",
+  "page": 7,
+  "why": "<p>One cycle is <i>2π</i> radians and takes time <i>T</i>.</p><p><b>Transfer check.</b> Check angular-frequency units and verify that <i>ω<sub>0</sub>T=2π</i>.</p>",
+  "other": {
+   "A": "<p>This has units of time.</p>",
+   "C": "<p>This has incorrect units and lacks <i>2π</i>.</p>",
+   "D": "<p>This has time rather than inverse-time units.</p>"
+  }
+ },
+ "MCQ-13": {
+  "answer": "A",
+  "page": 7,
+  "why": "<p>Fourier-series harmonics occur at positive integer multiples of the fundamental.</p><p><b>Transfer check.</b> Multiply the proposed harmonic frequency by its period and confirm that harmonic <i>n</i> completes <i>n</i> cycles in <i>T</i>.</p>",
+  "other": {
+   "B": "<p>This is a subharmonic, not the fifth harmonic.</p>",
+   "C": "<p>Harmonic indexing is multiplicative, not an additive hertz offset.</p>",
+   "D": "<p>The index is not squared.</p>"
+  }
+ },
+ "MCQ-14": {
+  "answer": "C",
+  "page": 7,
+  "why": "<p>The cosine and sine coefficients are perpendicular components of one amplitude-phase vector.</p><p><b>Transfer check.</b> Square the proposed amplitude and compare it with <i>a<sub>n</sub><sup>2</sup>+b<sub>n</sub><sup>2</sup></i>.</p>",
+  "other": {
+   "A": "<p>A simple sum is not invariant under changing time origin.</p>",
+   "B": "<p>This is amplitude squared, not amplitude.</p>",
+   "D": "<p>Subtraction does not give the vector length.</p>"
+  }
+ },
+ "MCQ-15": {
+  "answer": "D",
+  "page": 7,
+  "why": "<p>A time shift changes harmonic phases by <i>nω<sub>0</sub>t<sub>0</sub></i> while preserving <i>a<sub>n</sub><sup>2</sup>+b<sub>n</sub><sup>2</sup></i>.</p><p><b>Transfer check.</b> Write the coefficient rotation or complex phase factor and confirm its magnitude is one.</p>",
+  "other": {
+   "A": "<p>Translation in time does not change spectral frequencies.</p>",
+   "B": "<p>One origin rarely makes all harmonic phases cosine-only.</p>",
+   "C": "<p>Time averaging over a full period is translation invariant.</p>"
+  }
+ },
+ "MCQ-16": {
+  "answer": "B",
+  "page": 8,
+  "why": "<p>An even function times an odd sine is odd and integrates to zero over a symmetric period.</p><p><b>Transfer check.</b> Check parity of <i>f(t)sin(nω<sub>0</sub>t)</i> on a symmetric period.</p>",
+  "other": {
+   "A": "<p>Cosines have even parity and can project onto an even waveform.</p>",
+   "C": "<p>Even time symmetry and even harmonic index are different ideas.</p>",
+   "D": "<p>An even function can have nonzero average.</p>"
+  }
+ },
+ "MCQ-17": {
+  "answer": "D",
+  "page": 8,
+  "why": "<p>An odd function has zero symmetric average, and its product with an even cosine remains odd.</p><p><b>Transfer check.</b> Check the mean and cosine projections separately; oddness alone says nothing about which sine indices vanish.</p>",
+  "other": {
+   "A": "<p>Odd functions are naturally represented by sines.</p>",
+   "B": "<p>The constant projection is zero for an odd waveform.</p>",
+   "C": "<p>Parity does not determine coefficient magnitudes.</p>"
+  }
+ },
+ "MCQ-18": {
+  "answer": "A",
+  "page": 8,
+  "why": "<p>Opposite half-periods cancel the DC and every even-index projection.</p><p><b>Transfer check.</b> Pair the two half-period integrals and keep parity in time distinct from parity of the harmonic index.</p>",
+  "other": {
+   "B": "<p>Odd indices are compatible with the sign reversal.</p>",
+   "C": "<p>The symmetry selects indices, not one universal phase.</p>",
+   "D": "<p>Square and triangle waves satisfy the symmetry but contain many harmonics.</p>"
+  }
+ },
+ "MCQ-19": {
+  "answer": "C",
+  "page": 8,
+  "why": "<p>Phase determines how harmonic peaks and zero crossings align even when amplitudes match.</p><p><b>Transfer check.</b> Construct two same-magnitude spectra with different phases and compare one diagnostic time-domain value.</p>",
+  "other": {
+   "A": "<p>Amplitude spectrum alone does not determine the waveform.</p>",
+   "B": "<p>Parseval depends on magnitudes, not phases.</p>",
+   "D": "<p>Phase changes do not move spectral lines.</p>"
+  }
+ },
+ "MCQ-20": {
+  "answer": "B",
+  "page": 9,
+  "why": "<p><i>cos[ω<sub>0</sub>(t-T/4)]=cos(ω<sub>0</sub>t-π/2)=sinω<sub>0</sub>t</i>.</p><p><b>Transfer check.</b> Substitute <i>t-T/4</i> before using a trigonometric identity; do not shift every harmonic by the same phase angle.</p>",
+  "other": {
+   "A": "<p>That is a half-period delay.</p>",
+   "C": "<p>That corresponds to the opposite quarter shift.</p>",
+   "D": "<p>A time shift does not double frequency.</p>"
+  }
+ },
+ "MCQ-21": {
+  "answer": "B",
+  "page": 9,
+  "why": "<p>The spectral pattern and temporal shape help distinguish sources at similar pitch and level.</p><p><b>Transfer check.</b> Compare spectra only after normalizing level and holding the fundamental fixed.</p>",
+  "other": {
+   "A": "<p>Temperature affects propagation but does not uniquely specify source quality.</p>",
+   "C": "<p>Fundamental primarily organizes pitch.</p>",
+   "D": "<p>One sample cannot describe tone quality.</p>"
+  }
+ },
+ "MCQ-22": {
+  "answer": "C",
+  "page": 9,
+  "why": "<p>The vocal tract acts as a frequency-selective filter whose resonances help distinguish vowels.</p><p><b>Transfer check.</b> Separate the harmonic source from the resonant filter when interpreting a vowel spectrum.</p>",
+  "other": {
+   "A": "<p>Pitch source and tract resonance are distinct.</p>",
+   "B": "<p>A formant is organized resonant emphasis.</p>",
+   "D": "<p>Room sound speed is not the formant definition.</p>"
+  }
+ },
+ "MCQ-23": {
+  "answer": "A",
+  "page": 9,
+  "why": "<p>If upper frequency is <i>3f/2</i>, twice it equals <i>3f</i>, the lower note's third harmonic.</p><p><b>Transfer check.</b> Write the upper frequency as <i>3f/2</i>, then equate integer multiples rather than comparing harmonic numbers verbally.</p>",
+  "other": {
+   "B": "<p>The second harmonics remain in ratio <i>3:2</i>.</p>",
+   "C": "<p>Those frequencies are not equal.</p>",
+   "D": "<p>A rational ratio produces repeated common multiples.</p>"
+  }
+ },
+ "MCQ-24": {
+  "answer": "D",
+  "page": 10,
+  "why": "<p>The envelope repetition rate is the magnitude of the frequency difference.</p><p><b>Transfer check.</b> Use the frequency difference for beat rate and the frequency average only for the rapid carrier.</p>",
+  "other": {
+   "A": "<p>This is the sum frequency, not the beat rate.</p>",
+   "B": "<p>This is the carrier average.</p>",
+   "C": "<p>This doubles the ordinary envelope-peak rate.</p>"
+  }
+ },
+ "MCQ-25": {
+  "answer": "C",
+  "page": 10,
+  "why": "<p>Scale the integer ratio by <i>50 Hz</i>.</p><p><b>Transfer check.</b> Divide every entry in the triad by the first and check that the reduced ratio is <i>4:5:6</i>.</p>",
+  "other": {
+   "A": "<p>These values do not follow 4:5:6.</p>",
+   "B": "<p>This gives ratios 2:3:4.</p>",
+   "D": "<p>The integers are ratios, not hertz increments.</p>"
+  }
+ },
+ "MCQ-26": {
+  "answer": "B",
+  "page": 10,
+  "why": "<p>Twelve equal multiplicative steps must produce the octave ratio two.</p><p><b>Transfer check.</b> Raise one semitone ratio to the twelfth power and demand an octave.</p>",
+  "other": {
+   "A": "<p>Equal pitch steps are logarithmic, not equal additive fractions.</p>",
+   "C": "<p>This does not yield an octave after twelve steps.</p>",
+   "D": "<p>This is a just fifth, not a semitone.</p>"
+  }
+ },
+ "MCQ-27": {
+  "answer": "D",
+  "page": 10,
+  "why": "<p>Each step multiplies by <i>2<sup>1/12</sup></i>, so seven steps raise that ratio to the seventh power.</p><p><b>Transfer check.</b> Multiply seven equal steps; do not add seven copies of a frequency ratio.</p>",
+  "other": {
+   "A": "<p>Frequency ratios do not add linearly this way.</p>",
+   "B": "<p>Successive intervals multiply rather than add.</p>",
+   "C": "<p>The value is close to but not exactly the just fifth.</p>"
+  }
+ },
+ "MCQ-28": {
+  "answer": "A",
+  "page": 11,
+  "why": "<p>Frequency matching allows efficient driven response when coupling is present.</p><p><b>Transfer check.</b> A resonance claim must name both a nearby natural frequency and a nonzero coupling path.</p>",
+  "other": {
+   "B": "<p>Mass equality alone does not ensure resonance.</p>",
+   "C": "<p>Large damping suppresses resonance.</p>",
+   "D": "<p>Resonance selects rather than necessarily removes components.</p>"
+  }
+ },
+ "MCQ-29": {
+  "answer": "A",
+  "page": 11,
+  "why": "<p>Spectral coincidence and roughness matter, while hearing, spectrum, context, and culture also matter.</p><p><b>Transfer check.</b> List one acoustical mechanism and one perceptual or cultural qualification before drawing a consonance conclusion.</p>",
+  "other": {
+   "B": "<p>Physics does not establish a universal aesthetic command.</p>",
+   "C": "<p>The mechanism does involve spectral relationships.</p>",
+   "D": "<p>Perception and context vary.</p>"
+  }
+ },
+ "MCQ-30": {
+  "answer": "B",
+  "page": 11,
+  "why": "<p>Pitch organization and resonant spectral envelope are separable features.</p><p><b>Transfer check.</b> Hold the fundamental fixed and move the resonant envelope; this separates pitch organization from timbre.</p>",
+  "other": {
+   "A": "<p>Different envelopes alter quality.</p>",
+   "C": "<p>Linear sound speed is set mainly by the medium.</p>",
+   "D": "<p>Formant envelopes operate on spectral components.</p>"
+  }
+ },
+ "MCQ-31": {
+  "answer": "C",
+  "page": 12,
+  "why": "<p>Projection divides by the cosine norm <i>T/2</i>.</p><p><b>Transfer check.</b> Project a single cosine test function and divide by its norm <i>T/2</i>.</p>",
+  "other": {
+   "A": "<p>This is too small by a factor of two for nonzero real harmonics.</p>",
+   "B": "<p>This gives the mean times <i>T</i>, not a harmonic coefficient.</p>",
+   "D": "<p>This computes a scaled mean square and omits the basis function.</p>"
+  }
+ },
+ "MCQ-32": {
+  "answer": "D",
+  "page": 12,
+  "why": "<p>Product-to-sum gives nonzero integer-frequency cosines whose full-period averages vanish.</p><p><b>Transfer check.</b> Apply product-to-sum and count the complete cycles of both resulting terms.</p>",
+  "other": {
+   "A": "<p>That is the norm of the constant basis.</p>",
+   "B": "<p>This applies when the two cosine indices are equal.</p>",
+   "C": "<p>Orthogonality does not grow with index product.</p>"
+  }
+ },
+ "MCQ-33": {
+  "answer": "D",
+  "page": 12,
+  "why": "<p>Cosine squared has average one half over an integer number of cycles.</p><p><b>Transfer check.</b> Use <i>cos<sup>2</sup>θ=(1+cos2θ)/2</i> and integrate the constant and oscillatory parts separately.</p>",
+  "other": {
+   "A": "<p>A squared real function is nonnegative and not identically zero.</p>",
+   "B": "<p>This is twice the correct harmonic norm.</p>",
+   "C": "<p>This is four times the correct value.</p>"
+  }
+ },
+ "MCQ-34": {
+  "answer": "C",
+  "page": 12,
+  "why": "<p>Conjugate-symmetric coefficient pairs make the two-sided exponential sum real.</p><p><b>Transfer check.</b> Reconstruct one positive/negative coefficient pair and verify that its sum is real.</p>",
+  "other": {
+   "A": "<p>Negative frequencies supply the conjugate partners.</p>",
+   "B": "<p>That special relation is not the general reality condition.</p>",
+   "D": "<p>Real signals can have nonzero harmonic phases.</p>"
+  }
+ },
+ "MCQ-35": {
+  "answer": "B",
+  "page": 13,
+  "why": "<p>For this stated exponential-sign convention and <i>n&gt;0</i>, <i>c<sub>n</sub>=(a<sub>n</sub>-ib<sub>n</sub>)/2=(6+8i)/2</i>.</p><p><b>Transfer check.</b> State the exponential sign convention, compute <i>c<sub>n</sub></i>, and reconstruct the sine sign as a check.</p>",
+  "other": {
+   "A": "<p>This omits the factor one half and uses the real coefficients directly.</p>",
+   "C": "<p>This would follow from the opposite exponential-sign convention, not the convention stated in the stem.</p>",
+   "D": "<p>This is the real harmonic amplitude, not the complex coefficient.</p>"
+  }
+ },
+ "MCQ-36": {
+  "answer": "A",
+  "page": 13,
+  "why": "<p>The limiting value is the average of the one-sided limits, <i>(2+8)/2</i>.</p><p><b>Transfer check.</b> Average the two one-sided limits; an isolated assigned point value is irrelevant.</p>",
+  "other": {
+   "B": "<p>The series does not generally choose only the left limit.</p>",
+   "C": "<p>The series does not generally choose only the right limit.</p>",
+   "D": "<p>The theorem uses the average, not the sum.</p>"
+  }
+ },
+ "MCQ-37": {
+  "answer": "C",
+  "page": 13,
+  "why": "<p>A single point has zero measure in every coefficient integral.</p><p><b>Transfer check.</b> Ask whether changing one point changes any integral over a period.</p>",
+  "other": {
+   "A": "<p>An isolated point contributes no finite area.</p>",
+   "B": "<p>The mean is also an integral and is unchanged.</p>",
+   "D": "<p>Point redefinition does not remove periodic structure elsewhere.</p>"
+  }
+ },
+ "MCQ-38": {
+  "answer": "D",
+  "page": 13,
+  "why": "<p>Odd symmetry removes cosines, and half-wave antisymmetry removes even indices.</p><p><b>Transfer check.</b> Use oddness and half-wave antisymmetry as two independent tests, then verify the <i>1/n</i> coefficient decay.</p>",
+  "other": {
+   "A": "<p>This conflicts with both parity and half-wave symmetry.</p>",
+   "B": "<p>Coefficients decay as <i>1/n</i> and even ones vanish.</p>",
+   "C": "<p>The waveform has zero mean and substantial oscillation.</p>"
+  }
+ },
+ "MCQ-39": {
+  "answer": "B",
+  "page": 14,
+  "why": "<p>Partial sums converge in mean square and away from the jump, while the peak overshoot fraction persists.</p><p><b>Transfer check.</b> Track overshoot height and ringing width separately as the cutoff increases.</p>",
+  "other": {
+   "A": "<p>The overshoot approaches a finite fraction of jump height.</p>",
+   "C": "<p>No finite continuous sum reproduces an exact jump.</p>",
+   "D": "<p>Truncation does not change the fundamental period.</p>"
+  }
+ },
+ "MCQ-40": {
+  "answer": "A",
+  "page": 14,
+  "why": "<p>The cosine coefficient is proportional to <i>sin(nπ D)</i>.</p><p><b>Transfer check.</b> Set the sine factor in the pulse coefficient to zero and solve the resulting integer condition.</p>",
+  "other": {
+   "B": "<p>Positive index and duty cycle do not satisfy this and it does not follow from the sine.</p>",
+   "C": "<p>Zeros recur at all integer values of <i>nD</i>.</p>",
+   "D": "<p>Irrationality is not the sine-zero condition.</p>"
+  }
+ },
+ "MCQ-41": {
+  "answer": "D",
+  "page": 14,
+  "why": "<p>The constant contributes its full square and each sine-cosine harmonic pair contributes half its squared amplitude.</p><p><b>Transfer check.</b> Test Parseval on a constant plus one cosine to confirm which term receives the factor one half.</p>",
+  "other": {
+   "A": "<p>Energy bookkeeping is quadratic, not a signed coefficient sum.</p>",
+   "B": "<p>Both the DC and nonzero-harmonic normalizations are reversed.</p>",
+   "C": "<p>A nonzero waveform has positive mean square.</p>"
+  }
+ },
+ "MCQ-42": {
+  "answer": "B",
+  "page": 14,
+  "why": "<p>The harmonic amplitude is <i>√(6<sup>2</sup>+8<sup>2</sup>)=10</i>, and a sinusoid's RMS is amplitude divided by <i>√(2)</i>.</p><p><b>Transfer check.</b> First combine the sine and cosine into a single amplitude, then divide by <i>√(2)</i> for RMS.</p>",
+  "other": {
+   "A": "<p>This adds coefficients rather than combining quadratically.</p>",
+   "C": "<p>This is peak harmonic amplitude, not RMS.</p>",
+   "D": "<p>This has no basis in the coefficient squares.</p>"
+  }
+ },
+ "MCQ-43": {
+  "answer": "C",
+  "page": 15,
+  "why": "<p>Parseval contains <i>A<sub>n</sub><sup>2</sup>=a<sub>n</sub><sup>2</sup>+b<sub>n</sub><sup>2</sup></i> but no phase angles.</p><p><b>Transfer check.</b> Rotate one harmonic phase explicitly and verify that its squared coefficient length is unchanged.</p>",
+  "other": {
+   "A": "<p>Phase rotation does not add energy.</p>",
+   "B": "<p>Nonzero harmonic magnitudes retain positive mean square.</p>",
+   "D": "<p>A periodic phase-shifted sum still has a defined mean square.</p>"
+  }
+ },
+ "MCQ-44": {
+  "answer": "A",
+  "page": 15,
+  "why": "<p>Set mean square one equal to one half the sum of squared amplitudes <i>4/(nπ)</i>.</p><p><b>Transfer check.</b> Insert the square-wave coefficients into Parseval and check that the resulting series is dimensionless.</p>",
+  "other": {
+   "B": "<p>The harmonic series over odd reciprocals diverges and is not the energy sum.</p>",
+   "C": "<p>This reverses and changes the convergent quantity.</p>",
+   "D": "<p>Higher odd reciprocal squares add a positive amount beyond one.</p>"
+  }
+ },
+ "MCQ-45": {
+  "answer": "C",
+  "page": 15,
+  "why": "<p>The coefficients scale as <i>1/n<sup>2</sup></i>; their squared Parseval contributions therefore produce the reciprocal-fourth-power identity <i>π<sup>4</sup>/90</i>.</p><p><b>Transfer check.</b> For <i>g(t)=(t-T/2)<sup>2</sup></i>, verify <i>a<sub>n</sub> ∝ 1/n<sup>2</sup></i>, compare <i>mean(g<sup>2</sup>)=T<sup>4</sup>/80</i> with Parseval, and check the fourth-power sum.</p>",
+  "other": {
+   "A": "<p>This is the separate identity obtained from the odd square wave.</p>",
+   "B": "<p><i>π<sup>2</sup>/6</i> is the reciprocal-square sum, not the reciprocal-fourth-power sum.</p>",
+   "D": "<p>This mismatches the power in the summand with the value of the series.</p>"
+  }
+ },
+ "MCQ-46": {
+  "answer": "B",
+  "page": 15,
+  "why": "<p>Instantaneous power is <i>v<sup>2</sup>/R</i>, and time averaging gives the stated result.</p><p><b>Transfer check.</b> Check the power formula dimensionally: voltage squared divided by resistance has units of watts.</p>",
+  "other": {
+   "A": "<p>Mean voltage is not enough for AC power.</p>",
+   "C": "<p>This is the current-form relation applied to voltage.</p>",
+   "D": "<p>This has incorrect dimensions.</p>"
+  }
+ },
+ "MCQ-47": {
+  "answer": "D",
+  "page": 16,
+  "why": "<p>The square contains a DC term: <i>cos<sup>2</sup>ω t=[1+cos(2ω t)]/2</i>; producing a nonzero average from an alternating input is rectification.</p><p><b>Transfer check.</b> Expand the square and label the zero-frequency term before naming the process rectification.</p>",
+  "other": {
+   "A": "<p>Dispersion is frequency-dependent propagation, not production of a mean value.</p>",
+   "B": "<p>Resonance concerns enhanced response near a natural frequency.</p>",
+   "C": "<p>Diffraction is wave spreading and does not name this nonlinear DC shift.</p>"
+  }
+ },
+ "MCQ-48": {
+  "answer": "C",
+  "page": 16,
+  "why": "<p>Product-to-sum turns the amplitude-modulated carrier product into lower and upper sidebands at the difference and sum frequencies.</p><p><b>Transfer check.</b> Use product-to-sum and locate the two sidebands symmetrically about the carrier.</p>",
+  "other": {
+   "A": "<p>The product of two nonzero-frequency cosines has no DC term unless their frequencies coincide.</p>",
+   "B": "<p>That frequency comes from squaring the carrier, not multiplying it by the modulation tone.</p>",
+   "D": "<p>The modulation frequency controls the envelope but the product spectrum lies around the carrier.</p>"
+  }
+ },
+ "MCQ-49": {
+  "answer": "A",
+  "page": 16,
+  "why": "<p>Nonlinear multiplication produces sum and difference components; modulation places information around the carrier and detection or mixing can return it to the audio band.</p><p><b>Transfer check.</b> Draw transmitter and receiver frequency blocks and identify where a sum or difference component carries the message.</p>",
+  "other": {
+   "B": "<p>A time-invariant linear resistor cannot mix frequencies or translate the carrier to baseband.</p>",
+   "C": "<p>The wanted audio is obtained precisely from an appropriate difference or envelope component.</p>",
+   "D": "<p>Electrical nonlinear circuits routinely generate and detect modulated signals.</p>"
+  }
+ },
+ "MCQ-50": {
+  "answer": "B",
+  "page": 17,
+  "why": "<p>Audio nonlinearities can add harmonics and combination tones, while optical second-harmonic generation converts part of a strong field to twice its frequency.</p><p><b>Transfer check.</b> Compare input and output spectra at several levels: new lines with nonlinear amplitude scaling diagnose harmonic conversion.</p>",
+  "other": {
+   "A": "<p>A perfectly linear device does not create new spectral lines, and nonlinear optics can raise frequency through harmonic generation.</p>",
+   "C": "<p>Nonlinearity generally creates organized combination frequencies rather than erasing the spectrum.</p>",
+   "D": "<p>Strict proportionality is the linear case; these effects arise from higher powers of the input.</p>"
+  }
+ },
+ "FRQ-01": {
+  "page": 20,
+  "why": "<p><b>(a)</b> The fundamental is <i>f<sub>0</sub>=1/T=1/(4.00×10<sup>−3</sup> s)=250 Hz</i>. The listed components occur at <i>250</i>, <i>500</i>, and <i>1000 Hz</i>, corresponding to indices <i>1,2,4</i>. Angular frequencies would be <i>2π</i> times these values.</p><p><b>(b)</b> A Fourier series need not contain every integer harmonic. Because index one is present, the combination still has shortest period <i>T</i>. The absent third coefficient simply says projection onto <i>3f<sub>0</sub></i> is zero; it does not make the waveform random or nonperiodic.</p><p><b>(c)</b> Multiplication by three leaves every frequency unchanged and preserves ratios <i>A<sub>n</sub>/A<sub>1</sub></i>, so normalized steady timbre is unchanged in the linear model. RMS is multiplied by three, while mean square and any proportional intensity are multiplied by nine.</p><p><b>(d)</b> A real note contains a transient attack and decay, slow modulation, noise, and possible pitch drift, so one exact Fourier series is most accurate for a selected sustained interval. A time-frequency or short-window analysis is needed for evolution. The idealization remains useful because it separates stable harmonic organization from the transient details.</p>",
+  "review": "<ul><li><b>(a), 3:</b> Converts <i>4.00 ms</i> to seconds and obtains <i>f<sub>0</sub>=250 Hz</i> (1); identifies indices <i>1,2,4</i> (1); lists <i>250,500,1000 Hz</i> with units (1).</li><li><b>(b), 3:</b> States that zero coefficients are allowed (1); notes that index one fixes the shortest period <i>T</i> (1); distinguishes a missing harmonic from loss of periodicity or randomness (1).</li><li><b>(c), 3:</b> States that frequencies and normalized amplitude ratios are unchanged (1); states RMS is multiplied by three (1); states mean square or proportional intensity is multiplied by nine (1).</li><li><b>(d), 3:</b> Names attack/decay or another transient feature (1); names noise, modulation, or drift (1); explains why a sustained-window Fourier model remains useful or why time-frequency analysis is needed (1).</li></ul><p><b>Acceptable alternatives.</b> Ordinary or angular frequencies earn full credit if the conversion is explicit. A careful statement that hearing can change with level despite unchanged normalized source spectrum is welcome.</p><p><b>Common errors.</b> Common errors are reading milliseconds as seconds, adding rather than multiplying harmonic indices, claiming one missing harmonic makes noise, or scaling energy linearly with amplitude.</p>"
+ },
+ "FRQ-02": {
+  "page": 21,
+  "why": "<p><b>(a)</b> A disturbance needs <i>L/c</i> to reach the other end and another <i>L/c</i> to return with the full pattern restored. Thus <i>T<sub>1</sub>=2L/c=1.300/260=5.00×10<sup>−3</sup> s</i>. This matches fitting one half-wavelength into the string.</p><p><b>(b)</b> The fundamental is <i>f<sub>1</sub>=1/T<sub>1</sub>=200 Hz</i> and <i>λ<sub>1</sub>=2L=1.30 m</i>. The fifth harmonic is <i>f<sub>5</sub>=5f<sub>1</sub>=1000 Hz</i> and <i>λ<sub>5</sub>=2L/5=0.260 m</i>. In each case <i>fλ=c</i>.</p><p><b>(c)</b> With <i>c</i> fixed and <i>L</i> halved, <i>f<sub>n</sub>=nc/(2L)</i> doubles for every <i>n</i>. The new fundamental and fifth harmonic are <i>400</i> and <i>2000 Hz</i>. Wavelengths selected by the boundaries halve.</p><p><b>(d)</b> The result assumes small displacement, uniform tension and density, ideal fixed ends, negligible damping, and nondispersive wave speed. Real bending stiffness makes phase speed depend on frequency and commonly sharpens upper partials, so their frequencies can lie above exact integer multiples even though confined modes still exist.</p>",
+  "review": "<ul><li><b>(a), 3:</b> Identifies round-trip distance <i>2L</i> (1); writes <i>T<sub>1</sub>=2L/c</i> (1); obtains <i>5.00 ms</i> (1).</li><li><b>(b), 3:</b> Obtains <i>f<sub>1</sub>=200 Hz</i> and <i>f<sub>5</sub>=1000 Hz</i> (1); obtains <i>λ<sub>1</sub>=1.30 m</i> (1); obtains <i>λ<sub>5</sub>=0.260 m</i> and checks <i>fλ=c</i> (1).</li><li><b>(c), 3:</b> Uses <i>f<sub>n</sub>=nc/(2L)</i> or an equivalent inverse-length argument (1); states every modal frequency doubles (1); gives new values <i>400</i> and <i>2000 Hz</i> or states wavelengths halve (1).</li><li><b>(d), 3:</b> States at least two ideal assumptions such as small displacement, uniform tension/density, fixed ends, or weak damping (1); identifies stiffness as dispersive (1); explains that upper partials can be sharper than exact integer multiples (1).</li></ul><p><b>Acceptable alternatives.</b> A half-wavelength standing-wave derivation is equivalent to the round-trip derivation. Any three relevant assumptions earn full credit.</p><p><b>Common errors.</b> Common errors are missing the round-trip factor two, confusing wavelength with length, dividing the fifth frequency by five, or claiming length changes wave speed under the stated condition.</p>"
+ },
+ "FRQ-03": {
+  "page": 21,
+  "why": "<p><b>(a)</b> The octave is <i>264(2)=528 Hz</i>. The perfect fifth is <i>264(3/2)=396 Hz</i>. The major third is <i>264(5/4)=330 Hz</i>. The ratios, not fixed frequency differences, define the intervals.</p><p><b>(b)</b> The third harmonic of <i>264 Hz</i> is <i>792 Hz</i>, equal to the second harmonic of <i>396 Hz</i>. More coincidences occur at integer multiples of <i>792 Hz</i>.</p><p><b>(c)</b> The fifth harmonic of <i>264 Hz</i> is <i>1320 Hz</i>, equal to the fourth harmonic of <i>330 Hz</i>. Because the coincidence occurs at higher orders than for the fifth, its perceptual importance depends strongly on whether those partials are present and audible.</p><p><b>(d)</b> Coincident partials can promote spectral fusion, while nearby unresolved partials can beat or feel rough. This is a testable physical mechanism, not a universal aesthetic proof. Spectral envelope, level, auditory filtering, musical context, experience, and culture all influence reported consonance.</p>",
+  "review": "<ul><li><b>(a), 3:</b> Obtains octave <i>528 Hz</i> (1); fifth <i>396 Hz</i> (1); major third <i>330 Hz</i> with multiplicative-ratio reasoning (1).</li><li><b>(b), 3:</b> Computes the lower note's third harmonic <i>792 Hz</i> (1); computes the upper note's second harmonic <i>792 Hz</i> (1); identifies their equality as the low-order coincidence (1).</li><li><b>(c), 3:</b> Computes the lower note's fifth harmonic <i>1320 Hz</i> (1); computes the upper note's fourth harmonic <i>1320 Hz</i> (1); identifies that this coincidence occurs at higher order than the fifth's (1).</li><li><b>(d), 3:</b> Connects exact coincidences or near coincidences to fusion, beating, or roughness (1); notes dependence on actual partial amplitudes or auditory filtering (1); rejects a universal aesthetic conclusion and names context, experience, or culture (1).</li></ul><p><b>Acceptable alternatives.</b> Any correct higher common multiple may replace the listed coincidence if harmonic orders are identified. Reduced-ratio reasoning earns full credit.</p><p><b>Common errors.</b> Common errors are adding ratio numbers in hertz, swapping upper and lower harmonic orders, assuming every source contains equally strong harmonics, or presenting a physical correlation as a mandatory musical judgment.</p>"
+ },
+ "FRQ-04": {
+  "page": 22,
+  "why": "<p><b>(a)</b> The mean is <i>a<sub>0</sub>=1</i>. Nonzero coefficients are <i>a<sub>1</sub>=3</i>, <i>b<sub>1</sub>=-4</i>, and <i>a<sub>2</sub>=2</i>; all other displayed families are zero. The minus sign on <i>b<sub>1</sub></i> is phase information, not negative energy.</p><p><b>(b)</b> The amplitude is <i>A<sub>1</sub>=√(3<sup>2</sup>+(-4)<sup>2</sup>)=5</i>. With the stated convention, <i>a<sub>1</sub>=A<sub>1</sub>cosφ<sub>1</sub></i> and <i>b<sub>1</sub>=A<sub>1</sub>sinφ<sub>1</sub></i>, so <i>φ<sub>1</sub>=atan2(-4,3)≈-0.9273 rad</i>. Equivalent angles differing by <i>2π</i> are the same phase.</p><p><b>(c)</b> Parseval gives <i>mean(f<sup>2</sup>)=1<sup>2</sup>+½(3<sup>2</sup>+(-4)<sup>2</sup>+2<sup>2</sup>)=1+½(29)=15.5</i>. Therefore <i>f<sub>rms</sub>=√(15.5)≈3.94</i> in the units of <i>f</i>.</p><p><b>(d)</b> A time shift rotates each pair <i>(a<sub>n</sub>,b<sub>n</sub>)</i> by an index-dependent phase and changes the detailed waveform location. It preserves the mean, every amplitude <i>A<sub>n</sub></i>, all harmonic frequencies, and total mean square. It can alter peak timing and coefficient signs without altering spectral energy.</p>",
+  "review": "<ul><li><b>(a), 3:</b> States <i>a<sub>0</sub>=1</i> (1); states <i>a<sub>1</sub>=3,b<sub>1</sub>=-4,a<sub>2</sub>=2</i> (1); correctly treats the remaining displayed coefficients as zero (1).</li><li><b>(b), 3:</b> Computes <i>A<sub>1</sub>=5</i> (1); uses a quadrant-aware phase relation (1); gives <i>φ<sub>1</sub>=atan2(-4,3)≈-0.9273 rad</i> or an equivalent angle under a stated convention (1).</li><li><b>(c), 3:</b> Writes the correctly normalized Parseval sum (1); obtains <i>mean(f<sup>2</sup>)=15.5</i> (1); obtains <i>f<sub>rms</sub>=√(15.5)≈3.94</i> (1).</li><li><b>(d), 3:</b> States that harmonic phases or coefficient signs can change (1); states that each <i>A<sub>n</sub></i> and every frequency is preserved (1); states that the mean and total mean square are preserved (1).</li></ul><p><b>Acceptable alternatives.</b> An amplitude-phase form using <i>Acos(ω t+δ)</i> earns full credit if its phase sign is consistent. Direct time integration is an acceptable check on Parseval.</p><p><b>Common errors.</b> Common errors are halving the mean term, adding <i>3</i> and <i>-4</i> for amplitude, omitting the one-half harmonic factor in Parseval, or claiming a time shift changes frequency.</p>"
+ },
+ "FRQ-05": {
+  "page": 23,
+  "why": "<p><b>(a)</b> Oddness gives <i>a<sub>0</sub>=0</i> and <i>a<sub>n</sub>=0</i> for every positive <i>n</i>, because the mean and the product of the odd waveform with each even cosine integrate to zero on a symmetric period. Sine coefficients may remain.</p><p><b>(b)</b> Splitting a coefficient integral into two half-periods shows that even-index contributions cancel under <i>f(t+T/2)=-f(t)</i>. Thus <i>b<sub>2</sub>,b<sub>4</sub>,..</i> vanish. Odd sine indices are compatible with both symmetries.</p><p><b>(c)</b> The general form is <i>f(t)=Σ<sub>j=0</sub><sup>∞</sup>b<sub>2j+1</sub>sin[(2j+1)ω<sub>0</sub>t]</i>, subject to the usual convergence interpretation at discontinuities. No constant, cosine, or even-index term survives.</p><p><b>(d)</b> Symmetry proves that certain projections are exactly zero, but it does not fix projections that are allowed. Their magnitudes and signs depend on the waveform's detailed values. Different odd half-wave-antisymmetric shapes, such as square-like and triangle-like waves, have different coefficient decay.</p>",
+  "review": "<ul><li><b>(a), 3:</b> Uses odd parity on a symmetric period (1); concludes <i>a<sub>0</sub>=0</i> (1); concludes every <i>a<sub>n</sub>=0</i> while allowing sine coefficients (1).</li><li><b>(b), 3:</b> Pairs the two half-period contributions or uses the shift factor <i>(-1)<sup>n</sup></i> (1); concludes even indices vanish (1); correctly allows odd sine indices (1).</li><li><b>(c), 3:</b> Writes a sine-only series (1); restricts it to indices <i>2j+1</i> (1); excludes the constant, all cosines, and all even-index terms (1).</li><li><b>(d), 3:</b> States that symmetry only forces certain projections to zero (1); states that allowed magnitudes/signs depend on waveform details (1); gives or explains two shapes with the same selection rules but different coefficients (1).</li></ul><p><b>Acceptable alternatives.</b> A proof using substitutions in the integrals or paired half-period areas is acceptable. Complex-exponential selection rules may replace the real-series derivation.</p><p><b>Common errors.</b> Common errors are confusing even time parity with even index, retaining a mean for an odd function, declaring all allowed coefficients equal, or claiming the waveform must be square.</p>"
+ },
+ "FRQ-06": {
+  "page": 23,
+  "why": "<p><b>(a)</b> For the fundamental, <i>ω<sub>0</sub>T/4=π/2</i>, so <i>4cos(ω<sub>0</sub>t-π/2)=4sinω<sub>0</sub>t</i>. For the second harmonic, <i>2ω<sub>0</sub>T/4=π</i>, so <i>3sin(2ω<sub>0</sub>t-π)=-3sin2ω<sub>0</sub>t</i>. Hence <i>g=4sinω<sub>0</sub>t-3sin2ω<sub>0</sub>t</i>.</p><p><b>(b)</b> The nonzero coefficients are <i>b<sub>1</sub>'=4</i> and <i>b<sub>2</sub>'=-3</i>. The original nonzero coefficients were <i>a<sub>1</sub>=4</i> and <i>b<sub>2</sub>=3</i>. There is no mean in either signal.</p><p><b>(c)</b> The harmonic amplitudes remain <i>A<sub>1</sub>=4</i> and <i>A<sub>2</sub>=3</i>. Parseval gives the same mean square for both: <i>½(4<sup>2</sup>+3<sup>2</sup>)=12.5</i>. Thus RMS is <i>√(12.5)</i>, even though the waveform is displaced in time.</p><p><b>(d)</b> For a delay, <i>g(t)=f(t-t<sub>0</sub>)</i>, harmonic <i>n</i> acquires phase delay <i>nω<sub>0</sub>t<sub>0</sub></i>. In complex notation <i>c<sub>n</sub>' = c<sub>n</sub>e<sup>−inω</sup><sub>0</sub><sup>t</sup><sub>0</sub></i>, whose multiplier has unit magnitude. The corresponding real coefficient pair rotates without changing length.</p>",
+  "review": "<ul><li><b>(a), 3:</b> Uses <i>ω<sub>0</sub>T/4=π/2</i> for the fundamental (1); uses <i>2ω<sub>0</sub>T/4=π</i> for the second harmonic (1); obtains <i>g=4sinω<sub>0</sub>t-3sin2ω<sub>0</sub>t</i> (1).</li><li><b>(b), 3:</b> States <i>b<sub>1</sub>'=4</i> (1); states <i>b<sub>2</sub>'=-3</i> (1); states all other displayed coefficients, including the mean, are zero (1).</li><li><b>(c), 3:</b> Identifies unchanged amplitudes <i>4</i> and <i>3</i> (1); computes <i>mean(f<sup>2</sup>)=mean(g<sup>2</sup>)=12.5</i> (1); explains invariance as a time translation or coefficient rotation (1).</li><li><b>(d), 3:</b> States the delay phase <i>nω<sub>0</sub>t<sub>0</sub></i> (1); gives <i>c<sub>n</sub>'=c<sub>n</sub>e<sup>−inω</sup><sub>0</sub><sup>t</sup><sub>0</sub></i> or a consistent real rotation (1); notes that the unit-magnitude factor preserves coefficient length (1).</li></ul><p><b>Acceptable alternatives.</b> Any algebraically equivalent sine-cosine representation earns credit. A rotation matrix is acceptable if its sign convention matches <i>g(t)=f(t-t<sub>0</sub>)</i>.</p><p><b>Common errors.</b> Common errors are applying the fundamental's quarter-cycle shift to every index, changing harmonic amplitudes, changing mean square, or reversing delay and advance without stating a convention.</p>"
+ },
+ "FRQ-07": {
+  "page": 24,
+  "why": "<p><b>(a)</b> Both instruments have lines at <i>220,440,660,</i> and <i>880 Hz</i> for indices one through four. The frequencies coincide because the fundamentals agree; only their normalized amplitudes differ as specified.</p><p><b>(b)</b> Common repetition at <i>220 Hz</i> organizes the same nominal pitch. Instrument A emphasizes the second harmonic more, while B emphasizes the third relative to the fundamental, so their waveform shapes and spectral envelopes differ. Those differences contribute to distinct timbre.</p><p><b>(c)</b> Equal RMS means equal total mean-square strength in the measured signal after calibration. It does not imply equal peak value, equal individual harmonic energies, equal phase spectrum, equal loudness perception at all frequencies, or identical attack and decay.</p><p><b>(d)</b> Use the same microphone, position, gain, room, note duration, and comparable calibrated level. Record unclipped sustained segments, analyze equal-length windows containing many cycles, and repeat trials. Normalize spectra by the fundamental for timbre comparison while separately retaining calibrated RMS and documenting window leakage.</p>",
+  "review": "<ul><li><b>(a), 3:</b> Lists <i>220,440,660,880 Hz</i> for instrument A (1); lists the same four frequencies for B (1); identifies harmonic indices one through four (1).</li><li><b>(b), 3:</b> Connects the common fundamental to common nominal pitch (1); compares at least one differing normalized harmonic (1); connects the differing spectral envelopes to timbre (1).</li><li><b>(c), 3:</b> States equal calibrated RMS means equal total mean square (1); states it does not imply equal individual harmonic energies or waveform peaks (1); states it does not imply equal phase, transients, or perceived loudness (1).</li><li><b>(d), 3:</b> Controls microphone/position/gain/room (1); uses comparable unclipped sustained windows and repeats trials (1); normalizes spectra while preserving a separate calibrated level comparison and checks leakage (1).</li></ul><p><b>Acceptable alternatives.</b> A synthesis experiment using matched playback level is acceptable. Additional controls such as performer, articulation, or background-noise measurement earn credit.</p><p><b>Common errors.</b> Common errors are assigning different harmonic frequencies to the two sources, equating RMS with identical waveform, ignoring phases and transients, or comparing recordings made with different gain.</p>"
+ },
+ "FRQ-08": {
+  "page": 25,
+  "why": "<p><b>(a)</b> The third harmonic of the lower note is <i>3(300)=900 Hz</i>. The second harmonic of the just upper note is <i>2(450)=900 Hz</i>, so they coincide exactly.</p><p><b>(b)</b> For the detuned upper note, its second harmonic is <i>904 Hz</i>, while the lower third remains <i>900 Hz</i>. Their difference is <i>4 Hz</i>, producing a <i>4 Hz</i> amplitude fluctuation when both partials are resolved together in the relevant channel.</p><p><b>(c)</b> If either the lower note's third harmonic or upper note's second harmonic is weak or filtered out, the <i>900/904 Hz</i> interaction may be negligible. Instrument spectra, radiation, room response, and hearing sensitivity weight different partial pairs unequally.</p><p><b>(d)</b> Valid qualifications include finite auditory-filter bandwidth, dependence on level and duration, possible use of nearly pure tones, spectral-envelope differences, masking, musical context, training, and cultural experience. Ratio calculations predict physical alignments but do not dictate a universal preference.</p>",
+  "review": "<ul><li><b>(a), 3:</b> Computes <i>3(300)=900 Hz</i> (1); computes <i>2(450)=900 Hz</i> (1); identifies the exact coincidence (1).</li><li><b>(b), 3:</b> Computes the detuned upper second harmonic <i>904 Hz</i> (1); compares it with <i>900 Hz</i> (1); obtains a <i>4 Hz</i> beat rate (1).</li><li><b>(c), 3:</b> Identifies the lower third and upper second as the interacting partials (1); explains that weak or filtered partials reduce the effect (1); names a relevant spectral, room, masking, or hearing factor (1).</li><li><b>(d), 3:</b> Gives one valid auditory or measurement qualification (1); gives a second distinct qualification (1); states that ratio calculations predict physical alignment rather than universal preference (1).</li></ul><p><b>Acceptable alternatives.</b> A time-domain product-to-sum explanation of the four-hertz envelope earns full credit. Careful auditory-filter language may replace the simplified resolved-together wording.</p><p><b>Common errors.</b> Common errors are comparing fundamentals only, using <i>452-450=2 Hz</i> instead of the interacting partials, assuming all harmonics have equal level, or overclaiming an aesthetic law.</p>"
+ },
+ "FRQ-09": {
+  "page": 25,
+  "why": "<p><b>(a)</b> The equal-tempered value is <i>440 2<sup>7/12</sup>≈659.255 Hz</i>. The just value is <i>440(3/2)=660.000 Hz</i>.</p><p><b>(b)</b> The just value exceeds the equal-tempered value by approximately <i>660.000-659.255=0.745 Hz</i>. A difference in hertz depends on register, so it is not the best register-independent interval measure.</p><p><b>(c)</b> The interval difference is <i>1200log<sub>2</sub>[(3/2)/2<sup>7/12</sup>]≈1.955</i> cents, with the just fifth wider. Reversing the ratio gives the same magnitude with negative sign.</p><p><b>(d)</b> Equal temperament makes every semitone the same multiplicative ratio and closes exactly after twelve steps at an octave. This enables consistent transposition and modulation among keys, at the cost of slightly tempering most just intervals. It is a design compromise, not a mathematical error.</p>",
+  "review": "<ul><li><b>(a), 3:</b> Writes <i>440 2<sup>7/12</sup></i> and obtains <i>659.255 Hz</i> (1); writes <i>440(3/2)</i> and obtains <i>660.000 Hz</i> (1); labels equal-tempered and just values correctly (1).</li><li><b>(b), 3:</b> Subtracts the two values consistently (1); obtains <i>0.745 Hz</i> within rounding tolerance (1); states that the just fifth is higher or gives an explicitly signed result (1).</li><li><b>(c), 3:</b> Uses <i>1200log<sub>2</sub>(r<sub>2</sub>/r<sub>1</sub>)</i> (1); obtains <i>1.955</i> cents within rounding tolerance (1); states that the just fifth is wider or explains the sign convention (1).</li><li><b>(d), 3:</b> States that equal temperament uses equal multiplicative semitone steps (1); explains exact octave closure after twelve steps or key-independent transposition (1); identifies tempered intervals as the tradeoff (1).</li></ul><p><b>Acceptable alternatives.</b> Values within normal rounding tolerance earn full credit. Either signed cents convention is acceptable when the direction is stated.</p><p><b>Common errors.</b> Common errors are using base-ten logarithm without conversion, adding <i>2<sup>1/12</sup></i> seven times, reporting a hertz difference as constant in every register, or claiming the two ratios are exactly equal.</p>"
+ },
+ "FRQ-10": {
+  "page": 26,
+  "why": "<p><b>(a)</b> The <i>500 Hz</i> component matches B's second natural frequency, so even weak acoustic or structural coupling can drive a relatively large response. The response builds over time and occurs in the corresponding mode shape, limited by damping.</p><p><b>(b)</b> At <i>530 Hz</i>, B is detuned by <i>30 Hz</i> from its listed resonance. Its steady amplitude should be smaller for a narrow lightly damped resonance, although the exact reduction requires the response curve and any other nearby modes.</p><p><b>(c)</b> Coupling transfers energy from A's field to B; with zero coupling no sympathetic motion occurs. Damping limits peak amplitude, broadens the resonance, shortens ring-down, and controls buildup time. Very low damping gives a sharper, longer-lived response.</p><p><b>(d)</b> Measure B with A present and absent, mute B to estimate microphone pickup, physically isolate supports to compare acoustic and structural paths, vary drive frequency through the resonance, and observe B's ring-down after A stops. A spatial measurement of B's mode shape provides additional evidence.</p>",
+  "review": "<ul><li><b>(a), 3:</b> Matches the <i>500 Hz</i> drive to B's second natural frequency (1); predicts a relatively large driven response (1); mentions modal shape, buildup, or damping-limited amplitude (1).</li><li><b>(b), 3:</b> Identifies a <i>30 Hz</i> detuning from the listed resonance (1); predicts a smaller response for a narrow resonance (1); qualifies the prediction using linewidth, damping, or other modes (1).</li><li><b>(c), 3:</b> Explains that nonzero coupling transfers energy (1); explains that damping limits amplitude or controls buildup/ring-down (1); connects lower damping with a sharper, longer-lived response (1).</li><li><b>(d), 3:</b> Includes an A-present/A-absent or B-muted control (1); distinguishes acoustic from structural coupling (1); includes a frequency sweep, ring-down, or spatial mode-shape measurement (1).</li></ul><p><b>Acceptable alternatives.</b> A driven-oscillator response formula may be used. Any coherent set of at least three controls and a frequency sweep earns full credit.</p><p><b>Common errors.</b> Common errors are predicting resonance from equal mass alone, ignoring the need for coupling, claiming zero damping gives no response, or mistaking sound from A in the microphone for motion of B.</p>"
+ },
+ "FRQ-11": {
+  "page": 27,
+  "why": "<p><b>(a)</b> Use <i>cos nω<sub>0</sub>tcos mω<sub>0</sub>t=½cos[(n-m)ω<sub>0</sub>t]+½cos[(n+m)ω<sub>0</sub>t]</i>. For <i>n≠ m</i>, both cosines complete integer cycles and integrate to zero. For <i>n=m</i>, the difference term is one and the sum term averages to zero, giving <i>T/2</i>.</p><p><b>(b)</b> For positive indices, <i>∫<sub>0</sub><sup>T</sup>sin nω<sub>0</sub>tsin mω<sub>0</sub>t dt=(T/2)δ<sub>nm</sub></i>. Every full-period sine-cosine integral is zero. These results follow from analogous product-to-sum identities and exact cancellation.</p><p><b>(c)</b> Multiply <i>f=a<sub>0</sub>+Σ(a<sub>n</sub>cos nω<sub>0</sub>t+b<sub>n</sub>sin nω<sub>0</sub>t)</i> by <i>cos mω<sub>0</sub>t</i> and integrate. Orthogonality removes the constant, all sines, and all unequal cosines, leaving <i>∫ fcos mω<sub>0</sub>t dt=a<sub>m</sub>T/2</i>. Thus <i>a<sub>m</sub>=(2/T)∫ fcos mω<sub>0</sub>t dt</i>.</p><p><b>(d)</b> The constant basis function has norm squared <i>∫<sub>0</sub><sup>T</sup>1<sup>2</sup>dt=T</i>, twice a nonzero sine or cosine norm. Its projection is therefore <i>a<sub>0</sub>=(1/T)∫<sub>0</sub><sup>T</sup>fdt</i>. This is why mixing constant-term conventions creates factors of two.</p>",
+  "review": "<ul><li><b>(a), 3:</b> Uses the correct cosine product-to-sum identity (1); shows unequal-index terms integrate to zero (1); treats <i>m=n</i> and obtains <i>T/2</i> (1).</li><li><b>(b), 3:</b> States the sine-sine result <i>Tδ<sub>mn</sub>/2</i> for positive indices (1); states every full-period sine-cosine integral is zero (1); supplies a product-to-sum or cancellation justification (1).</li><li><b>(c), 3:</b> Multiplies the series by <i>cos mω<sub>0</sub>t</i> and integrates (1); eliminates all orthogonal terms (1); obtains <i>a<sub>m</sub>=(2/T)∫<sub>0</sub><sup>T</sup></i></li></ul><p><i>fcos(mω<sub>0</sub>t) dt</i> (1).</p><ul><li><b>(d), 3:</b> Computes the constant norm <i>T</i> (1); compares it with nonzero-harmonic norm <i>T/2</i> (1); obtains <i>a<sub>0</sub>=(1/T)∫<sub>0</sub><sup>T</sup> f dt</i> and explains the factor-of-two difference (1).</li></ul><p><b>Acceptable alternatives.</b> A complex-exponential proof earns full credit if it is translated back to the real coefficient normalizations.</p><p><b>Common errors.</b> Common errors are applying the <i>T/2</i> norm to the constant, forgetting the equal-index case, integrating over an arbitrary nonperiodic window, or assuming sine-cosine products are always positive.</p>"
+ },
+ "FRQ-12": {
+  "page": 27,
+  "why": "<p><b>(a)</b> The pulse width is <i>T/3</i>, so duty cycle is <i>D=1/3</i>. Its mean is area divided by period, <i>a<sub>0</sub>=A/3</i>. Because the waveform is even about zero, every sine coefficient <i>b<sub>n</sub></i> vanishes.</p><p><b>(b)</b> The projection is <i>a<sub>n</sub>=(2/T)∫<sub>-T/6</sub><sup>T/6</sup>Acos(nω<sub>0</sub>t) dt</i>. Evaluating symmetrically with <i>ω<sub>0</sub>=2π/T</i> gives <i>a<sub>n</sub>=(2A/(nπ))sin(nπ/3)</i>.</p><p><b>(c)</b> Zeros satisfy <i>sin(nπ/3)=0</i>, so <i>n</i> is a multiple of three. The first three positive zero indices are <i>3,6,9</i>. Other coefficients alternate in sign according to the sine factor.</p><p><b>(d)</b> At either edge the one-sided values are <i>0</i> and <i>A</i>, so the series approaches <i>A/2</i>. The waveform has jump discontinuities, consistent with a <i>1/n</i> envelope rather than faster decay. Redefining the exact edge value changes no coefficient.</p>",
+  "review": "<ul><li><b>(a), 3:</b> Finds pulse width <i>T/3</i> and duty cycle <i>1/3</i> (1); obtains mean <i>A/3</i> (1); uses even symmetry to set every <i>b<sub>n</sub>=0</i> (1).</li><li><b>(b), 3:</b> Writes the projection over <i>[-T/6,T/6]</i> (1); evaluates it using <i>ω<sub>0</sub>=2π/T</i> (1); obtains <i>a<sub>n</sub>=(2A/(nπ))sin(nπ/3)</i> (1).</li><li><b>(c), 3:</b> Sets <i>sin(nπ/3)=0</i> (1); concludes <i>n</i> is a multiple of three (1); lists <i>3,6,9</i> (1).</li><li><b>(d), 3:</b> Uses one-sided limits <i>0,A</i> to obtain <i>A/2</i> at each edge (1); connects jumps with a <i>1/n</i> envelope (1); notes that changing isolated edge values changes no coefficient (1).</li></ul><p><b>Acceptable alternatives.</b> An uncentered interval is acceptable if its nonzero sine coefficients and phases are calculated consistently. The centered choice should exploit even symmetry.</p><p><b>Common errors.</b> Common errors are using duty cycle <i>1/6</i>, doubling the mean, missing the projection factor two, listing every even harmonic as zero, or claiming the series equals an arbitrarily assigned edge value.</p>"
+ },
+ "FRQ-13": {
+  "page": 28,
+  "why": "<p><b>(a)</b> The relations are <i>c<sub>0</sub>=a<sub>0</sub>=2</i> and <i>c<sub>n</sub>=(a<sub>n</sub>-ib<sub>n</sub>)/2</i> for <i>n&gt;0</i>. Thus <i>c<sub>1</sub>=2+3i</i>, <i>c<sub>-1</sub>=2-3i</i>, <i>c<sub>2</sub>=-4i</i>, and <i>c<sub>-2</sub>=4i</i>.</p><p><b>(b)</b> Indeed <i>c<sub>-1</sub>=c<sub>1</sub><sup>*</sup></i> and <i>c<sub>-2</sub>=c<sub>2</sub><sup>*</sup></i>, while the real constant satisfies <i>c<sub>0</sub>=c<sub>0</sub><sup>*</sup></i>. This conjugate pairing guarantees a real time-domain sum.</p><p><b>(c)</b> Complex Parseval gives <i>mean(f<sup>2</sup>)=Σ|c<sub>n</sub>|<sup>2</sup>=|2|<sup>2</sup>+2|2+3i|<sup>2</sup>+2|-4i|<sup>2</sup>=4+2(13)+2(16)=62</i>. The real form gives <i>2<sup>2</sup>+½(4<sup>2</sup>+(-6)<sup>2</sup>+8<sup>2</sup>)=62</i> as a check.</p><p><b>(d)</b> Negative-frequency exponentials are mathematical rotation partners. For a real signal they are not independent additional oscillators or negative energies; each is fixed by the positive-frequency coefficient so that their sum becomes a real sine-cosine component.</p>",
+  "review": "<ul><li><b>(a), 3:</b> States <i>c<sub>0</sub>=2</i> and <i>c<sub>n</sub>=(a<sub>n</sub>-ib<sub>n</sub>)/2</i> for the stated convention (1); obtains <i>c<sub>±1</sub>=2±3i</i> with correct pairing (1); obtains <i>c<sub>2</sub>=-4i,c<sub>-2</sub>=4i</i> (1).</li><li><b>(b), 3:</b> Checks <i>c<sub>-1</sub>=c<sub>1</sub><sup>*</sup></i> (1); checks <i>c<sub>-2</sub>=c<sub>2</sub><sup>*</sup></i> and the real <i>c<sub>0</sub></i> (1); connects conjugate pairing to a real reconstruction (1).</li><li><b>(c), 3:</b> Includes both positive and negative indices in complex Parseval (1); evaluates <i>4+2(13)+2(16)</i> (1); obtains mean square <i>62</i> and/or checks it with the real form (1).</li><li><b>(d), 3:</b> Describes negative frequencies as exponential rotation partners (1); states they are fixed by positive-frequency coefficients for a real signal (1); rejects negative energy or independent extra oscillators (1).</li></ul><p><b>Acceptable alternatives.</b> A convention using <i>e<sup>−inω</sup><sub>0</sub><sup>t</sup></i> is acceptable if coefficient signs are consistently conjugated and reconstruction or Parseval is correct.</p><p><b>Common errors.</b> Common errors are halving <i>c<sub>0</sub></i>, forgetting conjugate symmetry, counting only positive indices in complex Parseval, or interpreting negative frequency as negative physical energy.</p>"
+ },
+ "FRQ-14": {
+  "page": 29,
+  "why": "<p><b>(a)</b> The waveform is odd, so <i>a<sub>0</sub>=0</i> and every <i>a<sub>n</sub>=0</i>. It also has half-wave antisymmetry, so every even harmonic vanishes. Only odd sine coefficients can survive.</p><p><b>(b)</b> Using oddness, <i>b<sub>n</sub>=(4/T)∫<sub>0</sub><sup>T/2</sup>sin(nω<sub>0</sub>t) dt=(2/(nπ))[1-cos(nπ)]</i>. This is <i>4/(nπ)</i> for odd <i>n</i> and zero for even <i>n</i>.</p><p><b>(c)</b> The first three nonzero terms are <i>f<sub>3</sub>(t)=(4/π)[sinω<sub>0</sub>t+(1/3)sin3ω<sub>0</sub>t+(1/5)sin5ω<sub>0</sub>t]</i>. More terms sharpen the transitions and create narrower ringing near them.</p><p><b>(d)</b> At a continuity point such as <i>t=T/4</i>, the infinite series approaches <i>+1</i>. At a jump such as <i>t=0</i>, it approaches <i>[(-1)+1]/2=0</i>. This midpoint is unaffected by how the function is defined at that isolated point.</p>",
+  "review": "<ul><li><b>(a), 3:</b> Uses oddness to eliminate <i>a<sub>0</sub></i> and every <i>a<sub>n</sub></i> (1); identifies half-wave antisymmetry independently (1); concludes only odd sine indices can survive (1).</li><li><b>(b), 3:</b> Writes the reduced sine projection (1); evaluates <i>b<sub>n</sub>=(2/(nπ))[1-cos(nπ)]</i> or an equivalent expression (1); states <i>4/(nπ)</i> for odd <i>n</i> and zero for even <i>n</i> (1).</li><li><b>(c), 3:</b> Includes the overall factor <i>4/π</i> (1); includes <i>sinω<sub>0</sub>t+(1/3)sin3ω<sub>0</sub>t</i> (1); includes <i>+(1/5)sin5ω<sub>0</sub>t</i> and labels it a partial sum (1).</li><li><b>(d), 3:</b> Chooses a continuity point and obtains the appropriate side value (1); chooses a jump and obtains the midpoint zero (1); notes independence from the assigned isolated point value (1).</li></ul><p><b>Acceptable alternatives.</b> Integration over <i>0&lt;t&lt;T</i> or complex coefficients is acceptable. A correct global phase-shifted square-wave series earns credit if its definition is shifted consistently.</p><p><b>Common errors.</b> Common errors are retaining a mean, assigning even harmonics, omitting the <i>1/n</i> factor, confusing a finite partial sum with exact equality, or selecting one side value at the jump.</p>"
+ },
+ "FRQ-15": {
+  "page": 29,
+  "why": "<p><b>(a)</b> The limiting Fourier value is the midpoint <i>[(-2)+4]/2=1</i>, provided the usual piecewise-smooth conditions hold. A separately assigned point value does not alter this result.</p><p><b>(b)</b> The partial sum remains continuous and oscillates near the discontinuity. As harmonic count grows, the ringing region narrows and oscillations crowd closer to the jump, while the largest overshoot approaches a finite fraction of the jump height rather than disappearing.</p><p><b>(c)</b> Mean-square error integrates squared error over time. Although the local peak error stays finite, the region containing the largest ringing shrinks, so its total contribution can decrease. Away from the discontinuity the partial sums improve pointwise under the usual conditions.</p><p><b>(d)</b> A sharp truncation preserves all retained coefficients but creates strong sinc-like ringing. Tapering high coefficients can reduce visible sidelobes and overshoot, at the cost of broadening or blurring the transition and changing amplitude response. There is no free recovery of an exact discontinuity with finite bandwidth.</p>",
+  "review": "<ul><li><b>(a), 3:</b> Uses the one-sided values <i>-2,4</i> (1); averages them (1); obtains limiting value <i>1</i> and notes the usual convergence conditions (1).</li><li><b>(b), 3:</b> States that the ringing region narrows (1); states that oscillations crowd nearer the jump (1); states that the limiting fractional overshoot does not vanish (1).</li><li><b>(c), 3:</b> Defines mean-square error as an integrated quantity (1); notes that the high-error region shrinks (1); explains how the integral can decrease despite finite local peak error (1).</li><li><b>(d), 3:</b> Identifies sharp truncation as a source of ringing (1); explains that tapering suppresses sidelobes or overshoot (1); states the cost in transition width, resolution, or amplitude response (1).</li></ul><p><b>Acceptable alternatives.</b> A quantitative mention of roughly nine percent limiting overshoot is welcome but not required. A kernel or convolution explanation earns full credit.</p><p><b>Common errors.</b> Common errors are claiming divergence everywhere, claiming overshoot vanishes after finitely many terms, choosing either side value at the jump, or presenting windowing as improvement without a resolution tradeoff.</p>"
+ },
+ "FRQ-16": {
+  "page": 30,
+  "why": "<p><b>(a)</b> On integrating over a full period, the constant times any nonzero harmonic averages to zero. Products of unequal harmonics vanish by orthogonality, and sine-cosine products vanish. Only the constant square and equal-index sine-square and cosine-square terms remain.</p><p><b>(b)</b> The constant contributes <i>a<sub>0</sub><sup>2</sup></i>. Each nonzero squared basis averages to one half, so <i>mean(f<sup>2</sup>)=a<sub>0</sub><sup>2</sup>+½Σ<sub>n=1</sub><sup>∞</sup>(a<sub>n</sub><sup>2</sup>+b<sub>n</sub><sup>2</sup>)</i>. This normalization follows the convention in which <i>a<sub>0</sub></i> itself is the mean.</p><p><b>(c)</b> Write <i>a<sub>n</sub>=A<sub>n</sub>cosφ<sub>n</sub></i> and <i>b<sub>n</sub>=A<sub>n</sub>sinφ<sub>n</sub></i>. Then <i>a<sub>n</sub><sup>2</sup>+b<sub>n</sub><sup>2</sup>=A<sub>n</sub><sup>2</sup></i>, independent of <i>φ<sub>n</sub></i>. Phase changes waveform shape and peak alignment, but not the orthogonal mean-square contribution.</p><p><b>(d)</b> For <i>S<sub>N</sub></i> retaining harmonics through <i>N</i>, the residual <i>R<sub>N</sub>=f-S<sub>N</sub></i> is orthogonal to the retained subspace. Its mean square is <i>mean(R<sub>N</sub><sup>2</sup>)=½Σ<sub>n&gt;N</sub>(a<sub>n</sub><sup>2</sup>+b<sub>n</sub><sup>2</sup>)</i>, assuming no omitted constant. Thus the Fourier partial sum is the best mean-square approximation within that harmonic subspace.</p>",
+  "review": "<ul><li><b>(a), 3:</b> Eliminates constant-harmonic and unequal-harmonic cross terms (1); eliminates sine-cosine cross terms (1); identifies the surviving constant and equal-index squares (1).</li><li><b>(b), 3:</b> Uses full constant contribution <i>a<sub>0</sub><sup>2</sup></i> (1); uses one-half for every nonzero sine/cosine square (1); obtains the complete Parseval identity in the stated convention (1).</li><li><b>(c), 3:</b> Writes <i>a<sub>n</sub>=A<sub>n</sub>cosφ<sub>n</sub>,b<sub>n</sub>=A<sub>n</sub>sinφ<sub>n</sub></i> or an equivalent rotation (1); obtains <i>a<sub>n</sub><sup>2</sup>+b<sub>n</sub><sup>2</sup>=A<sub>n</sub><sup>2</sup></i> (1); distinguishes phase-independent mean square from phase-dependent waveform shape (1).</li><li><b>(d), 3:</b> Defines <i>R<sub>N</sub>=f-S<sub>N</sub></i> (1); gives the omitted-tail mean square with correct one-half factor (1); interprets the orthogonal projection as the best retained-harmonic mean-square approximation (1).</li></ul><p><b>Acceptable alternatives.</b> A complex-coefficient derivation is acceptable if converted to <i>Σ|c<sub>n</sub>|<sup>2</sup></i> and then to the real convention.</p><p><b>Common errors.</b> Common errors are retaining cross terms after full-period averaging, halving the DC square, omitting the half on nonzero harmonics, or claiming phase never affects any property of a waveform.</p>"
+ },
+ "FRQ-17": {
+  "page": 31,
+  "why": "<p><b>(a)</b> Except at isolated jumps, <i>f<sup>2</sup>=1</i>, so <i>mean(f<sup>2</sup>)=1</i> and <i>f<sub>rms</sub>=1</i>. Isolated point definitions do not affect either integral.</p><p><b>(b)</b> Parseval gives <i>1=½Σ<sub>n odd</sub>[4/(nπ)]<sup>2</sup>=(8/π<sup>2</sup>)Σ<sub>n odd</sub>1/n<sup>2</sup></i>. Therefore <i>Σ<sub>n odd</sub>1/n<sup>2</sup>=π<sup>2</sup>/8</i>.</p><p><b>(c)</b> The fundamental fraction is <i>F<sub>1</sub>=8/π<sup>2</sup>≈0.8106</i>. For indices <i>1,3,5</i>, <i>F<sub>3</sub>=(8/π<sup>2</sup>)(1+1/9+1/25)≈0.9331</i>. The omitted mean-square fractions are approximately <i>0.1894</i> and <i>0.0669</i>.</p><p><b>(d)</b> Most mean square resides in the first few components, but a sharp edge depends on the collective action of many slowly decaying high harmonics. Mean-square error weights time extent; conspicuous ringing can remain in a narrow region while integrated error is already small.</p>",
+  "review": "<ul><li><b>(a), 3:</b> Uses <i>f<sup>2</sup>=1</i> except at isolated jumps (1); obtains mean square <i>1</i> (1); obtains RMS <i>1</i> (1).</li><li><b>(b), 3:</b> Substitutes <i>b<sub>n</sub>=4/(nπ)</i> into Parseval with the one-half factor (1); isolates the odd reciprocal-square sum (1); obtains <i>π<sup>2</sup>/8</i> (1).</li><li><b>(c), 3:</b> Obtains fundamental fraction <i>8/π<sup>2</sup>≈0.8106</i> (1); writes the <i>1,3,5</i> fraction correctly (1); obtains approximately <i>0.9331</i> or corresponding percentages (1).</li><li><b>(d), 3:</b> Notes that sharp edges require many slowly decaying harmonics (1); distinguishes integrated mean-square error from pointwise error (1); connects persistent local ringing with a narrow region (1).</li></ul><p><b>Acceptable alternatives.</b> Equivalent percentage values or a symbolic fraction earn full credit. The word energy may be read as normalized mean-square energy in this problem.</p><p><b>Common errors.</b> Common errors are using peak amplitude as mean square, omitting the one-half sinusoid factor, summing all integers rather than odd ones, or equating small integrated error with uniform pointwise accuracy.</p>"
+ },
+ "FRQ-18": {
+  "page": 31,
+  "why": "<p><b>(a)</b> Orthogonality removes cross terms and phase does not change a harmonic's squared amplitude. Thus <i>mean(v<sup>2</sup>)=12<sup>2</sup>+½(10<sup>2</sup>+4<sup>2</sup>)=144+58=202 V<sup>2</sup></i>.</p><p><b>(b)</b> The RMS voltage is <i>√(202)=14.21 V</i>. Average resistor power is <i>mean(v<sup>2</sup>)/R=202/8.0=25.25 W</i>.</p><p><b>(c)</b> DC power is <i>12<sup>2</sup>/8=18.00 W</i>. Fundamental power is <i>(10<sup>2</sup>/2)/8=6.25 W</i>. Third-harmonic power is <i>(4<sup>2</sup>/2)/8=1.00 W</i>. They sum to <i>25.25 W</i>.</p><p><b>(d)</b> The instantaneous waveform, peak voltage, timing of extrema, and crest factor can depend on <i>δ</i>. Total RMS and average power in a linear resistor do not. A frequency-dependent or nonlinear load would require analyzing its current response rather than applying one resistance blindly.</p>",
+  "review": "<ul><li><b>(a), 3:</b> Uses orthogonality and the full DC square (1); applies one-half to both harmonics (1); obtains <i>mean(v<sup>2</sup>)=202 V<sup>2</sup></i> independent of <i>δ</i> (1).</li><li><b>(b), 3:</b> Obtains <i>v<sub>rms</sub>=√(202)=14.21 V</i> (1); uses <i>P=mean(v<sup>2</sup>)/R</i> (1); obtains <i>25.25 W</i> (1).</li><li><b>(c), 3:</b> Obtains DC power <i>18.00 W</i> (1); fundamental power <i>6.25 W</i> (1); third-harmonic power <i>1.00 W</i> and checks the sum (1).</li><li><b>(d), 3:</b> Names a phase-dependent quantity such as peak, crest factor, or timing (1); states RMS and average linear-resistor power are phase-independent (1); qualifies the result for nonlinear or frequency-dependent loads (1).</li></ul><p><b>Acceptable alternatives.</b> Direct time averaging earns full credit. Any phase convention is acceptable because the invariant is correctly identified.</p><p><b>Common errors.</b> Common errors are halving the DC power, omitting the harmonic one-half factors, multiplying by resistance instead of dividing for voltage, or claiming equal RMS means equal peak.</p>"
+ },
+ "FRQ-19": {
+  "page": 32,
+  "why": "<p><b>(a)</b> Using <i>cos<sup>2</sup>θ=(1+cos2θ)/2</i> and <i>cos<sup>3</sup>θ=(3cosθ+cos3θ)/4</i>, the output is <i>β A<sup>2</sup>/2+[α A+3γ A<sup>3</sup>/4]cosω t+(β A<sup>2</sup>/2)cos2ω t+(γ A<sup>3</sup>/4)cos3ω t</i>. The nonzero average <i>β A<sup>2</sup>/2</i> produced from an alternating input is rectification.</p><p><b>(b)</b> The leading linear fundamental scales as <i>A</i>; quadratic DC and second harmonic scale as <i>A<sup>2</sup></i>; cubic corrections to the fundamental and the third harmonic scale as <i>A<sup>3</sup></i>. Measuring log-log slopes across calibrated levels can therefore help identify nonlinear order.</p><p><b>(c)</b> For <i>x=Acosω<sub>c</sub>t+Bcosω<sub>m</sub>t</i>, the cross part of <i>x<sup>2</sup></i> is <i>2ABcosω<sub>c</sub>tcosω<sub>m</sub>t=ABcos[(ω<sub>c</sub>-ω<sub>m</sub>)t]+ABcos[(ω<sub>c</sub>+ω<sub>m</sub>)t]</i>. These are lower and upper sidebands about the carrier. Equivalently, the product is a carrier at <i>ω<sub>c</sub></i> whose amplitude varies at <i>ω<sub>m</sub></i>.</p><p><b>(d)</b> The nonlinear ear or an overloaded amplifier or loudspeaker can create harmonics and combination tones absent from the incident signal. An AM transmitter deliberately mixes message and carrier to make sidebands, while a receiver uses envelope detection or difference-frequency mixing to recover the message. In a nonlinear optical medium, a sufficiently intense field can generate light at <i>2ω</i>, with half the vacuum wavelength of the input.</p>",
+  "review": "<ul><li><b>(a), 3:</b> Uses the square and cube identities (1); gives the correct DC, fundamental, second-, and third-harmonic coefficients (1); names the generated DC process rectification (1).</li><li><b>(b), 3:</b> States linear fundamental scaling as <i>A</i> (1); quadratic DC/second-harmonic scaling as <i>A<sup>2</sup></i> (1); cubic correction/third-harmonic scaling as <i>A<sup>3</sup></i> and connects this to a level test (1).</li><li><b>(c), 3:</b> Derives sidebands <i>ω<sub>c</sub>-ω<sub>m</sub></i> and <i>ω<sub>c</sub>+ω<sub>m</sub></i> with their <i>AB</i> scaling (1); identifies them as lower and upper sidebands (1); explains the equivalent carrier-with-varying-amplitude view (1).</li><li><b>(d), 3:</b> Explains a nonlinear hearing or audio-equipment distortion product (1); explains AM sideband generation and receiver recovery by envelope/difference (1); explains optical second-harmonic generation at <i>2ω</i> (1).</li></ul><p><b>Acceptable alternatives.</b> A phasor or complex-exponential expansion is acceptable. A mixer or envelope-detector description earns full credit for radio if it identifies the carrier, message, and recovered difference or envelope. Frequency doubling in a nonlinear crystal is equivalent optical language.</p><p><b>Common errors.</b> Common errors are attributing new frequencies to a linear system, omitting or failing to name rectification, confusing modulation frequency with sideband frequency, or claiming audio, radio, and optical conversion remain strictly proportional to input.</p>"
+ },
+ "FRQ-20": {
+  "page": 33,
+  "why": "<p><b>(a)</b> The fundamental is <i>f<sub>0</sub>=1/(2.00×10<sup>−3</sup>)=500 Hz</i>, and the second harmonic is <i>1000 Hz</i>. The first amplitude is <i>A<sub>1</sub>=√(3<sup>2</sup>+4<sup>2</sup>)=5.0 V</i> with <i>φ<sub>1</sub>=atan2(4,3)≈0.9273 rad</i> in <i>Acos(nω<sub>0</sub>t-φ)</i>. The second amplitude is <i>2.0 V</i> with phase <i>π</i> or <i>-π</i>.</p><p><b>(b)</b> The captured mean square is <i>1.0<sup>2</sup>+½(3.0<sup>2</sup>+4.0<sup>2</sup>+(-2.0)<sup>2</sup>)=1+½(29)=15.5 V<sup>2</sup></i>. Direct RMS gives <i>16.0 V<sup>2</sup></i>. The partial spectral result is smaller, as a valid truncation must be.</p><p><b>(c)</b> Unresolved mean square is <i>16.0-15.5=0.50 V<sup>2</sup></i>, or <i>3.125%</i> of the total. It may lie in higher harmonics, broadband noise, unreported lines, drift, or calibration and window uncertainty. Energy alone cannot assign its phases or exact frequencies.</p><p><b>(d)</b> Confirm shortest period and units; subtract or retain the mean consistently; inspect parity and window endpoints; compute more coefficients with a calibrated window; reconstruct the measured partial sum; compare samples, RMS, and residual spectrum; test conjugate symmetry in complex form; repeat at different record lengths and levels to detect leakage, aliasing, clipping, and nonlinear generation. Report uncertainty rather than setting the residual automatically to zero.</p>",
+  "review": "<ul><li><b>(a), 3:</b> Obtains <i>f<sub>0</sub>=500 Hz</i> and <i>f<sub>2</sub>=1000 Hz</i> (1); obtains amplitudes <i>A<sub>1</sub>=5.0 V,A<sub>2</sub>=2.0 V</i> (1); gives phases <i>0.9273 rad</i> and <i>π</i> under a consistent convention (1).</li><li><b>(b), 3:</b> Writes the correctly normalized measured-coefficient Parseval sum (1); obtains <i>15.5 V<sup>2</sup></i> (1); compares it correctly with direct mean square <i>16.0 V<sup>2</sup></i> (1).</li><li><b>(c), 3:</b> Subtracts to obtain <i>0.50 V<sup>2</sup></i> (1); obtains <i>3.125%</i> of total or an equivalent fraction (1); names at least two plausible unresolved physical or measurement sources (1).</li><li><b>(d), 3:</b> Checks period, units, mean, symmetry, and windowing (1); reconstructs and compares waveform/RMS/residual spectrum (1); includes repeat-record or level tests for leakage, aliasing, clipping, nonlinearity, and uncertainty (1).</li></ul><p><b>Acceptable alternatives.</b> A phase convention with plus signs earns full credit when angles are adjusted. A statistically justified uncertainty interval for the residual is an acceptable refinement.</p><p><b>Common errors.</b> Common errors are using <i>2 ms</i> as <i>2 s</i>, adding coefficient magnitudes for amplitude, letting a partial Parseval sum exceed the direct total, or assuming all unexplained energy is one new harmonic.</p>"
+ }
+});

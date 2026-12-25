@@ -1,0 +1,602 @@
+Feynman.add('1-16', 'answers', {
+ "MCQ-01": {
+  "answer": "C",
+  "page": 3,
+  "why": "<p>Relativity separates invariant laws and scalar relations from frame-dependent coordinate components. Different component values can describe the same physical situation.</p><p><b>Diagnostic note.</b> \"Relative\" does not mean arbitrary. Lorentz transformations, conservation laws, and invariant norms tightly constrain how valid descriptions differ.</p>",
+  "other": {
+   "A": "<p>Energy is the time component of four-momentum and changes under a boost; agreement is required only after transforming it correctly.</p>",
+   "B": "<p>No inertial laboratory receives privileged status. Measurements in any specified frame are meaningful.</p>",
+   "D": "<p>Coordinates, energies, and momenta remain indispensable; their transformation rules connect observers.</p>"
+  }
+ },
+ "MCQ-02": {
+  "answer": "A",
+  "page": 3,
+  "why": "<p>Seeing the flash is a local reception event; emission occurred earlier on the source's worldline and is connected to reception by light.</p><p><b>Diagnostic note.</b> Keep emission, reception, and any assigned simultaneous event distinct. Many apparent paradoxes start by collapsing these three events into one.</p>",
+  "other": {
+   "B": "<p>\"Today\" at a distant place depends on a simultaneity convention and is not fixed by reception.</p>",
+   "C": "<p>Light travel delay is present in inertial as well as accelerated frames.</p>",
+   "D": "<p>A telescope receives past-directed information. Inferring a current source state requires a model and a frame.</p>"
+  }
+ },
+ "MCQ-03": {
+  "answer": "B",
+  "page": 4,
+  "why": "<p>Earth measures <i>10.0</i> years per leg. With <i>γ=1.667</i>, the traveler accumulates <i>10.0/1.667=6.00</i> years per leg, hence <i>12.0</i> years.</p><p><b>Diagnostic note.</b> Proper time is computed along a worldline. Add the two segment values only after identifying their common endpoint events.</p>",
+  "other": {
+   "A": "<p>Six years is the traveler's proper time for only one <i>8.00 ly</i> leg.</p>",
+   "C": "<p>Sixteen years resembles using contracted distance but forgetting the traveler's coordinate speed or both legs.</p>",
+   "D": "<p>Twenty years is the Earth-frame elapsed time, not the traveler's proper time.</p>"
+  }
+ },
+ "MCQ-04": {
+  "answer": "A",
+  "page": 4,
+  "why": "<p>The traveler occupies different outbound and inbound inertial frames. Earth can remain in one inertial frame throughout the idealized comparison.</p><p><b>Diagnostic note.</b> Acceleration marks the frame change, but the elapsed-age difference is the invariant difference between proper-time integrals along two worldlines.</p>",
+  "other": {
+   "B": "<p>Earth clocks remain physical and continuously record proper time.</p>",
+   "C": "<p>Every local inertial observer measures light at <i>c</i>, in either direction.</p>",
+   "D": "<p>During each coasting leg, either twin can say the other's clock runs slowly; the complete paths are not symmetric.</p>"
+  }
+ },
+ "MCQ-05": {
+  "answer": "A",
+  "page": 4,
+  "why": "<p>The simultaneity change is <i>Δ t<sub>jump</sub>=2vL/c<sup>2</sup>=2(0.80)(8.00) yr=12.8 yr</i>.</p><p><b>Diagnostic note.</b> Distant simultaneity changes when the traveler changes comoving frames; no Earth clock physically jumps.</p>",
+  "other": {
+   "B": "<p>This is half the jump and omits the change from <i>+v</i> to <i>-v</i>.</p>",
+   "C": "<p><i>3.60</i> years is the Earth time assigned by the outbound frame at turnaround, not the jump.</p>",
+   "D": "<p><i>16.4</i> years is the inbound assignment after the jump, not the difference.</p>"
+  }
+ },
+ "MCQ-06": {
+  "answer": "A",
+  "page": 4,
+  "why": "<p>For recession, <i>k<sub>-</sub>=√((1-β)/(1+β))=√(0.2/1.8)=1/3</i>.</p><p><b>Diagnostic note.</b> Relativistic Doppler shift combines time dilation with changing source-receiver separation. It is an observed pulse-rate relation, not merely a distant clock comparison.</p>",
+  "other": {
+   "B": "<p><i>3/5=1/γ</i> at this speed, a time-dilation factor without the propagation contribution.</p>",
+   "C": "<p><i>5/3=γ</i>, not the received frequency ratio.</p>",
+   "D": "<p>Three is the approach blueshift factor, the reciprocal of the recession factor.</p>"
+  }
+ },
+ "MCQ-07": {
+  "answer": "D",
+  "page": 5,
+  "why": "<p>The segments contribute <i>5.00√(1-0.60<sup>2</sup>)=4.00</i> hours and <i>4.00√(1-0.80<sup>2</sup>)=2.40</i> hours, totaling <i>6.40</i> hours.</p><p><b>Diagnostic note.</b> The proper-time integrand is nonlinear in speed. An ordinary average speed generally cannot replace a piecewise calculation.</p>",
+  "other": {
+   "A": "<p>Nine hours is laboratory coordinate time and ignores time dilation.</p>",
+   "B": "<p>This value applies a single inappropriate averaged factor rather than integrating segment by segment.</p>",
+   "C": "<p>Five hours is neither segment's proper-time sum nor the laboratory total.</p>"
+  }
+ },
+ "MCQ-08": {
+  "answer": "A",
+  "page": 5,
+  "why": "<p>Mirror-image speed histories have identical <i>dτ=dt√(1-v<sup>2</sup>/c<sup>2</sup>)</i> at corresponding laboratory times, so their integrals agree.</p><p><b>Diagnostic note.</b> Acceleration by itself is not a magical aging penalty. The entire spacetime path determines proper time, and symmetric paths yield equal ages.</p>",
+  "other": {
+   "B": "<p>Left and right directions do not create an age preference in isotropic flat spacetime.</p>",
+   "C": "<p>The routes were specified as mirror images, so turnaround distances match.</p>",
+   "D": "<p>Reunion is a shared event at which the clocks can be directly compared.</p>"
+  }
+ },
+ "MCQ-09": {
+  "answer": "B",
+  "page": 5,
+  "why": "<p><i>u'<sub>x</sub>=(0.80-0.60)c/(1-0.80×0.60)=0.20c/0.52=0.385c</i>.</p><p><b>Diagnostic note.</b> The denominator prevents ordinary speed addition from exceeding <i>c</i> and becomes nearly one in the low-speed limit.</p>",
+  "other": {
+   "A": "<p><i>0.20c</i> is the Galilean subtraction <i>u-v</i>.</p>",
+   "C": "<p>This results from an incorrect denominator or rounding before division.</p>",
+   "D": "<p><i>0.946c</i> comes from adding rather than subtracting velocities.</p>"
+  }
+ },
+ "MCQ-10": {
+  "answer": "B",
+  "page": 5,
+  "why": "<p>Substitution gives <i>(c-v)/(1-v/c)=c</i>, so <i>c</i> is a fixed point of the transformation.</p><p><b>Diagnostic note.</b> Checking <i>u=c</i> is an efficient algebraic and conceptual test of any proposed velocity-addition formula.</p>",
+  "other": {
+   "A": "<p>This is the Galilean rule and would select a preferred inertial frame.</p>",
+   "C": "<p>Time dilation alone is not the full velocity transformation.</p>",
+   "D": "<p><i>γ c&gt;c</i> for nonzero <i>v</i>, contradicting the invariant light speed.</p>"
+  }
+ },
+ "MCQ-11": {
+  "answer": "A",
+  "page": 6,
+  "why": "<p>The transverse component contains both the Lorentz factor and the same relativity-of-simultaneity denominator that appears longitudinally.</p><p><b>Diagnostic note.</b> Even an unchanged transverse coordinate has a changed velocity because the time differential transforms.</p>",
+  "other": {
+   "B": "<p>A boost along <i>x</i> is not represented by subtracting <i>v</i> from a <i>y</i>-component.</p>",
+   "C": "<p>The correct factors divide <i>u<sub>y</sub></i>; multiplying would generally violate the speed limit.</p>",
+   "D": "<p>The denominator depends on the longitudinal component <i>u<sub>x</sub></i>, because transformed time mixes <i>t</i> and <i>x</i>.</p>"
+  }
+ },
+ "MCQ-12": {
+  "answer": "D",
+  "page": 6,
+  "why": "<p>The inverse formulas give <i>u<sub>x</sub>=0.80c</i> and <i>u<sub>y</sub>=0.60c/γ<sub>0.8</sub>=0.36c</i>; the total is <i>0.877c&lt;c</i>.</p><p><b>Diagnostic note.</b> A transverse launch is not combined by a Euclidean component addition with unchanged <i>u'<sub>y</sub></i>.</p>",
+  "other": {
+   "A": "<p>It ignores the spacecraft's longitudinal motion.</p>",
+   "B": "<p>Components <i>0.80c</i> and <i>0.60c</i> would give total speed <i>c</i>, although the launched probe is massive.</p>",
+   "C": "<p>It incorrectly multiplies the longitudinal component by the transverse launch speed.</p>"
+  }
+ },
+ "MCQ-13": {
+  "answer": "B",
+  "page": 6,
+  "why": "<p>The formulas give <i>u'<sub>x</sub>=-v</i>, <i>u'<sub>y</sub>=c/γ<sub>v</sub></i>, and <i>√(v<sup>2</sup>+c<sup>2</sup>/γ<sub>v</sub><sup>2</sup>)=c</i>.</p><p><b>Diagnostic note.</b> Direction is frame-dependent while the vacuum speed magnitude remains <i>c</i>; this is relativistic aberration.</p>",
+  "other": {
+   "A": "<p>A transverse ray in one frame is aberrated in another.</p>",
+   "C": "<p>It both uses the wrong longitudinal sign and predicts a superluminal total.</p>",
+   "D": "<p>The Lorentz factor belongs in the transverse, not the longitudinal, component for this case.</p>"
+  }
+ },
+ "MCQ-14": {
+  "answer": "C",
+  "page": 6,
+  "why": "<p>The hyperbolic-angle identity converts the nonlinear collinear velocity rule into <i>η<sub>total</sub>=η<sub>1</sub>+η<sub>2</sub></i>.</p><p><b>Diagnostic note.</b> Rapidity is to Lorentz boosts what an ordinary angle is to rotations, with hyperbolic rather than circular functions.</p>",
+  "other": {
+   "A": "<p>Kinetic energy is <i>(γ-1)mc<sup>2</sup></i>, not rapidity.</p>",
+   "B": "<p>Rapidity changes with the chosen relative frame; it is a boost parameter, not a particle invariant.</p>",
+   "D": "<p>Signed rapidity encodes a collinear direction; general non-collinear boosts require more structure.</p>"
+  }
+ },
+ "MCQ-15": {
+  "answer": "B",
+  "page": 7,
+  "why": "<p>As <i>u</i> approaches <i>c</i>, <i>γ</i> grows without bound, so proper velocity may exceed <i>c</i> without carrying signals faster than light.</p><p><b>Diagnostic note.</b> Always ask which time parameter appears in a rate. A value greater than <i>c</i> is not automatically a forbidden coordinate speed.</p>",
+  "other": {
+   "A": "<p>The bound applies to coordinate velocity <i>u=dx/dt</i>, not to <i>w=dx/dτ</i>.</p>",
+   "C": "<p>Different inertial observers assign different coordinate and proper velocities.</p>",
+   "D": "<p><i>w=γ u</i>, not <i>c/γ</i>.</p>"
+  }
+ },
+ "MCQ-16": {
+  "answer": "A",
+  "page": 7,
+  "why": "<p>This definition makes <i>(E/c,</i><b><i>p</i></b><i>)</i> a four-vector and preserves momentum conservation under Lorentz transformations.</p><p><b>Diagnostic note.</b> The factor <i>γ</i> arises from differentiating position with respect to proper time: <b><i>p</i></b><i>=m d</i><b><i>x</i></b><i>/dτ</i>.</p>",
+  "other": {
+   "B": "<p>Dividing by <i>γ</i> would make momentum smaller than Newtonian momentum at high speed.</p>",
+   "C": "<p>This has energy units and no velocity direction.</p>",
+   "D": "<p><i>m</i><b><i>u</i></b> is only the leading low-speed approximation.</p>"
+  }
+ },
+ "MCQ-17": {
+  "answer": "A",
+  "page": 7,
+  "why": "<p>Since <i>γ≈1+(1)/(2)u<sup>2</sup>/c<sup>2</sup></i>, the leading momentum is <i>m</i><b><i>u</i></b>.</p><p><b>Diagnostic note.</b> Dimensional analysis rejects two distractors immediately. A relativistic expression should approach established Newtonian mechanics where <i>u/c</i> is small.</p>",
+  "other": {
+   "B": "<p><i>mc<sup>2</sup></i> is an energy, not momentum.</p>",
+   "C": "<p><i>(1)/(2)mu<sup>2</sup></i> is Newtonian kinetic energy.</p>",
+   "D": "<p>This uses <i>γ<sup>2</sup></i> rather than <i>γ</i> and is not the low-speed limit.</p>"
+  }
+ },
+ "MCQ-18": {
+  "answer": "C",
+  "page": 7,
+  "why": "<p>Transformed transverse velocities and particle densities must still balance total momentum. The required factor is incorporated by <b><i>p</i></b><i>=γ m</i><b><i>u</i></b>.</p><p><b>Diagnostic note.</b> The historical argument is valuable motivation, but modern four-vector structure supplies the cleaner general derivation.</p>",
+  "other": {
+   "A": "<p>All observers agree on the collision event even though they assign different coordinates.</p>",
+   "B": "<p>A transverse spatial separation is unchanged by a longitudinal boost.</p>",
+   "D": "<p>Invariant masses do not change under a boost.</p>"
+  }
+ },
+ "MCQ-19": {
+  "answer": "B",
+  "page": 8,
+  "why": "<p>By definition <i>m<sub>rel</sub>c<sup>2</sup>=γ mc<sup>2</sup>=E</i>.</p><p><b>Diagnostic note.</b> Modern usage keeps mass invariant and calls <i>γ mc<sup>2</sup></i> energy. This removes ambiguity without changing predictions.</p>",
+  "other": {
+   "A": "<p>Kinetic energy is <i>(γ-1)mc<sup>2</sup></i>, excluding rest energy.</p>",
+   "C": "<p>Invariant rest energy is <i>mc<sup>2</sup></i>, independent of velocity.</p>",
+   "D": "<p>For a massive particle <i>pc=β E&lt;E</i>; equality holds only when invariant mass is zero.</p>"
+  }
+ },
+ "MCQ-20": {
+  "answer": "C",
+  "page": 8,
+  "why": "<p>In the center-of-momentum frame, total momentum is zero and total energy is <i>2γ<sub>u</sub>mc<sup>2</sup></i>, so <i>M=E<sub>tot</sub>/c<sup>2</sup>=2γ<sub>u</sub>m</i>.</p><p><b>Diagnostic note.</b> System invariant mass includes all energy measured in the system's center-of-momentum frame, not merely the sum of constituent masses.</p>",
+  "other": {
+   "A": "<p>Internal motion raises rather than lowers the closed system's invariant mass.</p>",
+   "B": "<p><i>2m</i> omits the initial kinetic energy retained as internal energy.</p>",
+   "D": "<p>This accounts for only one incoming particle.</p>"
+  }
+ },
+ "MCQ-21": {
+  "answer": "C",
+  "page": 8,
+  "why": "<p>Differentiating <i>γ m</i><b><i>v</i></b> gives <i>F<sub>∥</sub>=γ<sup>3</sup>ma<sub>∥</sub></i> and <i>F<sub>⊥</sub>=γ ma<sub>⊥</sub></i>, so direction changes need not track acceleration as in Newtonian mechanics.</p><p><b>Diagnostic note.</b> The safest relativistic statement is <b><i>F</i></b><i>=d</i><b><i>p</i></b><i>/dt</i>; avoid assuming the Newtonian shortcut <b><i>F</i></b><i>=m</i><b><i>a</i></b>.</p>",
+  "other": {
+   "A": "<p>Momentum is a vector and retains a definite direction.</p>",
+   "B": "<p>Invariant mass remains a scalar; no mass tensor is required.</p>",
+   "D": "<p>The issue follows from single-particle dynamics, not a failure of action-reaction wording.</p>"
+  }
+ },
+ "MCQ-22": {
+  "answer": "B",
+  "page": 8,
+  "why": "<p>Integration of <i>dE=</i><b><i>v</i></b><i>· d</i><b><i>p</i></b>, using <i>dγ=γ<sup>3</sup></i><b><i>v</i></b><i>· d</i><b><i>v</i></b><i>/c<sup>2</sup></i>, yields <i>E=γ mc<sup>2</sup></i>.</p><p><b>Diagnostic note.</b> The integration constant is physical: setting the energy at rest to <i>mc<sup>2</sup></i> produces total, not merely kinetic, energy.</p>",
+  "other": {
+   "A": "<p>This is only the leading low-speed kinetic energy and omits rest energy.</p>",
+   "C": "<p>It has energy units but neither the correct derivative nor the rest limit.</p>",
+   "D": "<p><i>E=pc</i> applies to zero-invariant-mass particles, not a general massive particle.</p>"
+  }
+ },
+ "MCQ-23": {
+  "answer": "A",
+  "page": 9,
+  "why": "<p>Kinetic energy is total energy minus rest energy: <i>K=γ mc<sup>2</sup>-mc<sup>2</sup>=(γ-1)mc<sup>2</sup></i>.</p><p><b>Diagnostic note.</b> At low speed, expanding <i>γ</i> makes <i>K</i> approach <i>(1)/(2)mv<sup>2</sup></i>, providing a decisive reasonableness check.</p>",
+  "other": {
+   "B": "<p>This is total energy and remains <i>mc<sup>2</sup></i> even at rest.</p>",
+   "C": "<p><i>pc</i> equals energy only for a massless particle.</p>",
+   "D": "<p>This decreases with speed and does not vanish at rest.</p>"
+  }
+ },
+ "MCQ-24": {
+  "answer": "B",
+  "page": 9,
+  "why": "<p><i>γ=1+(1)/(2)β<sup>2</sup>+(3)/(8)β<sup>4</sup>+·s</i>, so <i>K=(1)/(2)mv<sup>2</sup>+(3)/(8)mv<sup>4</sup>/c<sup>2</sup>+·s</i>.</p><p><b>Diagnostic note.</b> Symmetry under <b><i>v</i></b><i>→-</i><b><i>v</i></b> requires energy to contain even powers of speed.</p>",
+  "other": {
+   "A": "<p>The coefficient is not <i>1/2</i>; it comes from the second nonconstant term in the binomial expansion.</p>",
+   "C": "<p>This odd power would not be invariant under reversing the velocity direction.</p>",
+   "D": "<p>The correction is positive because relativistic kinetic energy exceeds the Newtonian estimate.</p>"
+  }
+ },
+ "MCQ-25": {
+  "answer": "D",
+  "page": 9,
+  "why": "<p>The four-momentum norm is <i>p<sup>μ</sup> p<sub>μ</sub>=(E/c)<sup>2</sup>-p<sup>2</sup>=m<sup>2</sup>c<sup>2</sup></i>, equivalent to the stated relation.</p><p><b>Diagnostic note.</b> Special cases follow immediately: at rest <i>E=mc<sup>2</sup></i>, and for <i>m=0</i>, <i>E=pc</i>.</p>",
+  "other": {
+   "A": "<p>The mass term has the wrong sign for the <i>(+,-,-,-)</i> convention.</p>",
+   "B": "<p>Energy is not generally the arithmetic sum <i>pc+mc<sup>2</sup></i>.</p>",
+   "C": "<p>The powers of <i>c</i> give inconsistent dimensions.</p>"
+  }
+ },
+ "MCQ-26": {
+  "answer": "C",
+  "page": 9,
+  "why": "<p>Since <b><i>p</i></b><i>=(E/c<sup>2</sup>)</i><b><i>v</i></b>, <i>β=pc/E=4.00/5.00=0.80</i>.</p><p><b>Diagnostic note.</b> The invariant mass would be <i>mc<sup>2</sup>=√(E<sup>2</sup>-p<sup>2</sup>c<sup>2</sup>)=3.00 GeV</i>, consistent with <i>γ=E/(mc<sup>2</sup>)=5/3</i>.</p>",
+  "other": {
+   "A": "<p>This is smaller than the ratio <i>pc/E</i> and may result from using <i>mc<sup>2</sup>/E</i> instead.</p>",
+   "B": "<p>It resembles a difference or squared-ratio error.</p>",
+   "D": "<p>Inverting the ratio predicts a superluminal speed for a massive particle.</p>"
+  }
+ },
+ "MCQ-27": {
+  "answer": "A",
+  "page": 10,
+  "why": "<p>Setting <i>m=0</i> in <i>E<sup>2</sup>=p<sup>2</sup>c<sup>2</sup>+m<sup>2</sup>c<sup>4</sup></i> and taking positive energy gives <i>E=pc</i>.</p><p><b>Diagnostic note.</b> Zero invariant mass does not mean zero energy or momentum. It means the four-momentum norm is null.</p>",
+  "other": {
+   "B": "<p>A photon has zero invariant mass, so nonzero <i>m</i> is inconsistent.</p>",
+   "C": "<p>A photon with nonzero energy has momentum <i>p=E/c</i>.</p>",
+   "D": "<p>This has incorrect dimensions; momentum divided by speed is a mass-like quantity.</p>"
+  }
+ },
+ "MCQ-28": {
+  "answer": "C",
+  "page": 10,
+  "why": "<p>Four-momentum transforms like any four-vector: <i>E'=γ<sub>v</sub>(E-vp<sub>x</sub>)</i>.</p><p><b>Diagnostic note.</b> For a photon moving along <i>+x</i>, this expression gives the longitudinal Doppler factor; for one moving along <i>-x</i>, the sign reverses.</p>",
+  "other": {
+   "A": "<p>It includes the relativity-of-simultaneity mixing but omits the Lorentz factor.</p>",
+   "B": "<p>The plus sign belongs to the inverse transformation or an oppositely directed boost.</p>",
+   "D": "<p>Energy transformation depends on momentum direction, not solely on time dilation.</p>"
+  }
+ },
+ "MCQ-29": {
+  "answer": "C",
+  "page": 10,
+  "why": "<p>Setting <i>P'<sub>x</sub>=γ<sub>V</sub>(P<sub>x</sub>-VE/c<sup>2</sup>)=0</i> gives <i>V=c<sup>2</sup>P<sub>x</sub>/E</i>.</p><p><b>Diagnostic note.</b> A center-of-momentum rest frame exists for a timelike total four-momentum. A single photon has no such inertial rest frame.</p>",
+  "other": {
+   "A": "<p>This is essentially the reciprocal and can exceed <i>c</i>.</p>",
+   "B": "<p>It lacks the <i>c<sup>2</sup></i> needed both dimensionally and physically.</p>",
+   "D": "<p>This expression is dimensionless rather than a speed.</p>"
+  }
+ },
+ "MCQ-30": {
+  "answer": "D",
+  "page": 10,
+  "why": "<p>This is the invariant norm of total four-momentum after all energies and momentum vectors are added.</p><p><b>Diagnostic note.</b> Never calculate each constituent's invariant mass and then add as a substitute for forming the total four-vector.</p>",
+  "other": {
+   "A": "<p>Internal kinetic, binding, and field energies make system mass differ from the simple constituent-mass sum.</p>",
+   "B": "<p>Adding individual relativistic masses is frame-dependent and ignores vector momentum cancellation.</p>",
+   "C": "<p>The powers of <i>c</i> are dimensionally inconsistent for the stated quantities.</p>"
+  }
+ },
+ "MCQ-31": {
+  "answer": "B",
+  "page": 11,
+  "why": "<p>Equal opposite beam momenta make <b><i>P</i></b><i><sub>tot</sub>=0</i>, so <i>Mc<sup>2</sup>=E<sub>tot</sub></i>; little energy is tied up in bulk recoil.</p><p><b>Diagnostic note.</b> Fixed-target collisions must carry large forward momentum after impact, consuming energy that cannot become new rest mass in the center-of-momentum frame.</p>",
+  "other": {
+   "A": "<p>Momentum is not rest energy, and a laboratory label does not create usable energy.</p>",
+   "C": "<p>The system mass includes beam kinetic energy and greatly exceeds the constituent-mass sum.</p>",
+   "D": "<p>Total energy is conserved; its allocation among rest, kinetic, and internal forms changes.</p>"
+  }
+ },
+ "MCQ-32": {
+  "answer": "D",
+  "page": 11,
+  "why": "<p>With target four-momentum <i>(mc,</i><b><i>0</i></b><i>)</i>, <i>(P<sub>b</sub>+P<sub>t</sub>)<sup>2</sup>=2m<sup>2</sup>+2mE<sub>b</sub>/c<sup>2</sup></i>.</p><p><b>Diagnostic note.</b> If one defines <i>s</i> in energy-squared units instead, multiply the displayed mass-squared formula by <i>c<sup>4</sup></i>. State the convention explicitly.</p>",
+  "other": {
+   "A": "<p>It ignores the target four-momentum and is not the squared total invariant mass.</p>",
+   "B": "<p>Squaring total laboratory energy omits subtraction of the beam momentum.</p>",
+   "C": "<p>It drops the two constituent rest-mass-squared terms.</p>"
+  }
+ },
+ "MCQ-33": {
+  "answer": "A",
+  "page": 11,
+  "why": "<p>Threshold satisfies <i>2m<sub>p</sub><sup>2</sup>+2m<sub>p</sub>E<sub>b</sub>/c<sup>2</sup>=(2m<sub>p</sub>+m<sub>π</sub>)<sup>2</sup></i>, giving <i>K<sub>b</sub>=2m<sub>π</sub> c<sup>2</sup>+m<sub>π</sub><sup>2</sup>c<sup>2</sup>/(2m<sub>p</sub>)≈280 MeV</i>.</p><p><b>Diagnostic note.</b> At threshold all final products are mutually at rest in their center-of-momentum frame, but that frame moves in the laboratory.</p>",
+  "other": {
+   "B": "<p>The pion rest energy alone ignores the momentum that final products must collectively carry.</p>",
+   "C": "<p>This underestimates even one pion rest energy.</p>",
+   "D": "<p>About <i>1.22 GeV</i> is the threshold proton's total energy, not kinetic energy.</p>"
+  }
+ },
+ "MCQ-34": {
+  "answer": "D",
+  "page": 11,
+  "why": "<p>Four-momentum conservation is impossible: the initial photon has zero norm, whereas the pair's total four-momentum is timelike with positive invariant mass.</p><p><b>Diagnostic note.</b> A nearby nucleus or another photon can supply recoil, allowing the total initial invariant mass to meet the pair-production requirement.</p>",
+  "other": {
+   "A": "<p>A photon has energy <i>E=hν</i>.</p>",
+   "B": "<p>An electron-positron pair has zero net charge, matching the photon.</p>",
+   "C": "<p>Electron invariant mass is frame-independent.</p>"
+  }
+ },
+ "MCQ-35": {
+  "answer": "B",
+  "page": 12,
+  "why": "<p>This Lorentz-invariant combination is the norm of the summed daughter four-momenta and therefore reconstructs the parent invariant mass.</p><p><b>Diagnostic note.</b> Experimental resonance searches build distributions of this invariant; a concentration near one value can reveal a short-lived parent.</p>",
+  "other": {
+   "A": "<p>Total energy divided by <i>c<sup>2</sup></i> equals the parent mass only in the reconstructed system's rest frame.</p>",
+   "C": "<p>Momentum alone is frame-dependent and omits energy.</p>",
+   "D": "<p>Daughter masses alone omit their kinetic energy and relative directions.</p>"
+  }
+ },
+ "MCQ-36": {
+  "answer": "C",
+  "page": 12,
+  "why": "<p>The four-vector equality <i>P<sup>μ</sup><sub>in</sub>=P<sup>μ</sup><sub>out</sub></i> holds in every frame, while each component Lorentz-transforms.</p><p><b>Diagnostic note.</b> Ask two separate questions: \"Does it change during the process?\" and \"Does a different observer assign the same number?\"</p>",
+  "other": {
+   "A": "<p>Energy is conserved for an isolated process but takes different values in different inertial frames.</p>",
+   "B": "<p>Invariance concerns comparison under transformations, whereas conservation concerns change between states.</p>",
+   "D": "<p>Energy is generally frame-dependent and conserved for a closed system.</p>"
+  }
+ },
+ "MCQ-37": {
+  "answer": "C",
+  "page": 12,
+  "why": "<p>The cross product is perpendicular to velocity, hence instantaneous power <b><i>F</i></b><i>·</i><b><i>v</i></b> is zero; direction changes but speed and energy do not.</p><p><b>Diagnostic note.</b> A force can change momentum without changing energy. Energy tracks the component of force along velocity.</p>",
+  "other": {
+   "A": "<p>Relativistic particles possess kinetic energy, often very large.</p>",
+   "B": "<p>A Lorentz transformation generally mixes electric and magnetic fields rather than making the magnetic field vanish.</p>",
+   "D": "<p>The momentum direction changes continuously in a magnetic field.</p>"
+  }
+ },
+ "MCQ-38": {
+  "answer": "C",
+  "page": 13,
+  "why": "<p>In the box rest frame, added internal energy raises total rest-frame energy, so <i>Δ M=Δ E<sub>internal</sub>/c<sup>2</sup></i>.</p><p><b>Diagnostic note.</b> Thermal energy, chemical energy, stress energy, and field energy all gravitate and contribute to a closed system's mass budget.</p>",
+  "other": {
+   "A": "<p>Momentum cancellation does not cancel positive constituent energies.</p>",
+   "B": "<p>Particle count alone does not determine system invariant mass.</p>",
+   "D": "<p>The box's invariant mass remains a scalar, though its energy in a moving frame changes.</p>"
+  }
+ },
+ "MCQ-39": {
+  "answer": "D",
+  "page": 13,
+  "why": "<p>The total four-momentum includes every energy and momentum contribution; its norm need not equal the scalar sum of individual norms.</p><p><b>Diagnostic note.</b> Addition occurs at the four-vector level first and the invariant norm is taken afterward.</p>",
+  "other": {
+   "A": "<p>In special cases, such as noninteracting constituents all at rest together with negligible binding, masses can add.</p>",
+   "B": "<p>Constituents retain their invariant properties, although unstable or interacting states may require careful definitions.</p>",
+   "C": "<p>Binding energy can lower system mass, while internal kinetic energy can raise it.</p>"
+  }
+ },
+ "MCQ-40": {
+  "answer": "A",
+  "page": 13,
+  "why": "<p>The parent's initial momentum is zero, so momentum conservation requires <b><i>p</i></b><i><sub>1</sub>+</i><b><i>p</i></b><i><sub>2</sub>=0</i>.</p><p><b>Diagnostic note.</b> Two-body decay kinematics is tightly constrained: one momentum magnitude fixes both energies and directions are back-to-back.</p>",
+  "other": {
+   "B": "<p>Equal momentum magnitudes give unequal energies if the daughter masses differ.</p>",
+   "C": "<p>Unless <i>M=m<sub>1</sub>+m<sub>2</sub></i> exactly, released rest energy becomes daughter kinetic energy.</p>",
+   "D": "<p>Most allowed decays have positive kinetic energy in the parent rest frame.</p>"
+  }
+ },
+ "MCQ-41": {
+  "answer": "B",
+  "page": 13,
+  "why": "<p><i>M<sup>2</sup>c<sup>4</sup>=(p<sub>1</sub>+p<sub>2</sub>)<sup>2</sup>c<sup>2</sup>=2E<sub>1</sub>E<sub>2</sub>(1-cosθ)</i>.</p><p><b>Diagnostic note.</b> Parallel photons have zero system mass; head-on photons maximize invariant mass for fixed energies.</p>",
+  "other": {
+   "A": "<p>It misses the factor of two from expanding the squared sum of two null four-momenta.</p>",
+   "C": "<p>This holds only for equal and opposite photon momenta, and even then requires the energy relation.</p>",
+   "D": "<p>Two individually massless particles can form a system with positive invariant mass when their momenta are not parallel.</p>"
+  }
+ },
+ "MCQ-42": {
+  "answer": "A",
+  "page": 14,
+  "why": "<p>Testing four-momentum conservation requires all four components on both sides; missing energy or momentum may infer unseen particles when initial conditions are known.</p><p><b>Diagnostic note.</b> Detector acceptance and resolution matter: an apparently missing component may indicate an invisible particle or simply an unmeasured ordinary product.</p>",
+  "other": {
+   "B": "<p>Rest masses do not specify kinetic energy or momentum direction.</p>",
+   "C": "<p>One extreme particle cannot represent the complete final state.</p>",
+   "D": "<p>Event position and time locate the interaction but do not determine four-momentum balance.</p>"
+  }
+ },
+ "MCQ-43": {
+  "answer": "D",
+  "page": 14,
+  "why": "<p>With <i>c=1</i>, energy, momentum, and mass are expressed in compatible energy units; restoring <i>c</i> gives, for example, <i>GeV/c</i> and <i>GeV/c<sup>2</sup></i>.</p><p><b>Diagnostic note.</b> Suppressed constants simplify algebra but do not abolish dimensions; restore <i>c</i> before mixing with SI quantities.</p>",
+  "other": {
+   "A": "<p>Joules and seconds represent energy and time, not a conventional energy-momentum pairing.</p>",
+   "B": "<p>These units do not exploit the <i>c=1</i> convention.</p>",
+   "C": "<p>A newton is force, not momentum.</p>"
+  }
+ },
+ "MCQ-44": {
+  "answer": "D",
+  "page": 14,
+  "why": "<p>This convention keeps <i>m<sup>2</sup>c<sup>4</sup>=E<sup>2</sup>-p<sup>2</sup>c<sup>2</sup></i> invariant and explicitly labels changing components.</p><p><b>Diagnostic note.</b> Historical formulas remain correct when translated consistently, but invariant-mass language makes conservation and composite systems clearer.</p>",
+  "other": {
+   "A": "<p>Total energy changes between frames and in interactions; modern terminology does not make intrinsic mass rise with speed.</p>",
+   "B": "<p>\"Relativistic mass\" is an older name for <i>E/c<sup>2</sup></i>, not a second intrinsic property.</p>",
+   "C": "<p>Using \"mass\" for both invariant <i>m</i> and <i>E/c<sup>2</sup></i> creates ambiguity.</p>"
+  }
+ },
+ "MCQ-45": {
+  "answer": "D",
+  "page": 14,
+  "why": "<p>For collinear force and velocity, <i>dp/dt=m d(γ v)/dt=γ<sup>3</sup>ma<sub>∥</sub></i>.</p><p><b>Diagnostic note.</b> For the same applied parallel force, coordinate acceleration decreases strongly as speed approaches <i>c</i>; the particle never crosses the light-speed boundary.</p>",
+  "other": {
+   "A": "<p>This is the Newtonian relation and omits velocity dependence.</p>",
+   "B": "<p>The factor <i>γ</i> applies to transverse acceleration for the parallel-force special decomposition.</p>",
+   "C": "<p>Differentiating <i>γ</i> produces one additional factor beyond <i>γ<sup>2</sup></i>.</p>"
+  }
+ },
+ "MCQ-46": {
+  "answer": "B",
+  "page": 15,
+  "why": "<p>Acceleration does not by itself require curved spacetime; gravity and curvature call for general relativity when their effects matter.</p><p><b>Diagnostic note.</b> An accelerating coordinate description may resemble a gravitational field locally, but distinguish coordinate effects from actual spacetime curvature.</p>",
+  "other": {
+   "A": "<p>Special relativity handles arbitrary worldlines in flat spacetime by integrating proper time and applying local dynamics.</p>",
+   "C": "<p>A rocket turning in otherwise flat spacetime does not create global curvature merely by accelerating.</p>",
+   "D": "<p>Kinematic time dilation exists without gravity.</p>"
+  }
+ },
+ "MCQ-47": {
+  "answer": "B",
+  "page": 15,
+  "why": "<p>The <i>Q</i>-value compares the rest-energy content of initial and final products; its sign indicates whether kinetic energy may be released or must be supplied.</p><p><b>Diagnostic note.</b> Threshold calculations still require momentum conservation; supplying a positive rest-energy deficit is necessary but may not be sufficient in a fixed-target frame.</p>",
+  "other": {
+   "A": "<p>Laboratory time coordinates do not determine reaction energetics.</p>",
+   "C": "<p>Although kinetic-energy allocations are frame-dependent, the rest-mass balance is not chosen by observer velocity.</p>",
+   "D": "<p>Momentum is vectorial, and its sum alone does not specify available energy.</p>"
+  }
+ },
+ "MCQ-48": {
+  "answer": "D",
+  "page": 15,
+  "why": "<p>If no radiation escapes, lost bulk kinetic energy becomes internal energy, increasing the composite's invariant mass above the constituent-mass sum.</p><p><b>Diagnostic note.</b> \"Kinetic energy is not conserved\" does not mean energy disappears; total energy remains in the complete closed system.</p>",
+  "other": {
+   "A": "<p>In a strictly elastic collision with unchanged internal states, the relevant rest masses remain unchanged.</p>",
+   "B": "<p>A boost changes energy components but not a free particle's invariant mass.</p>",
+   "C": "<p>Re-describing one event cannot change physical internal energy.</p>"
+  }
+ },
+ "MCQ-49": {
+  "answer": "D",
+  "page": 16,
+  "why": "<p>Forces transfer energy-momentum between charges and fields, so a particle-only balance can appear incomplete.</p><p><b>Diagnostic note.</b> Before declaring a conservation failure, draw a system boundary and include radiation, fields, supports, and any unobserved products crossing it.</p>",
+  "other": {
+   "A": "<p>Electromagnetic fields have measurable energy density and momentum flux.</p>",
+   "B": "<p>A particle's invariant mass does not automatically include arbitrarily extended external field energy.</p>",
+   "C": "<p>Total momentum is conserved when matter and fields are treated as a closed system.</p>"
+  }
+ },
+ "MCQ-50": {
+  "answer": "C",
+  "page": 16,
+  "why": "<p>This workflow uses covariant conservation, calculates frame-independent checks, and catches dimensional or limiting errors.</p><p><b>Diagnostic note.</b> A final audit should verify the same invariant <i>P<sup>μ</sup> P<sub>μ</sub></i> before and after, while remembering that subsystem masses can change if energy crosses the chosen boundary.</p>",
+  "other": {
+   "A": "<p>Ordinary speed addition, velocity-dependent mass language, and omitted recoil obscure invariants and can violate the speed limit or momentum conservation.</p>",
+   "B": "<p>Kinetic energy is not conserved in inelastic reactions, although total energy is.</p>",
+   "D": "<p>Invariant mass is not transformed; energy and momentum components are.</p>"
+  }
+ },
+ "FRQ-01": {
+  "page": 20,
+  "why": "<p><b>(a)</b> Physical laws must have the same Lorentz-covariant form in every inertial frame, and invariant predictions such as a particle's mass or an interval must agree. Coordinate components may differ: two observers can assign different <i>E</i>, <b><i>p</i></b>, <i>t</i>, and <b><i>x</i></b> while describing one particle or event.</p><p><b>(b)</b> Emission is the source event that launches the light. Reception is the later local event at the telescope. A source event declared simultaneous with reception is selected using a frame's synchronized clocks; it is normally neither the emission nor an observable arriving at that moment. The emission and reception are null-separated, whereas distant simultaneity is conventional within the inertial-coordinate procedure.</p><p><b>(c)</b> Examples are invariant mass <i>m</i> as a scalar, four-momentum <i>p<sup>μ</sup>=(E/c,</i><b><i>p</i></b><i>)</i> as a four-vector, and energy <i>E</i> as a frame-dependent component.</p><p><b>(d)</b> Relativity does not license contradictory arbitrary stories. It says inertial descriptions related by Lorentz transformations are physically equivalent, must agree on invariant relations and events, and must predict the same outcomes of local comparisons. A statement without a specified frame or measurement procedure may simply be incomplete.</p>",
+  "review": "<ul><li><b>(a), 3 points:</b> invariant law form (1); one invariant example (1); acknowledges transforming components (1).</li><li><b>(b), 3 points:</b> distinguishes emission and reception (1); identifies distant simultaneous event (1); mentions light delay or null connection (1).</li><li><b>(c), 3 points:</b> valid scalar (1); valid four-vector (1); valid component (1).</li><li><b>(d), 3 points:</b> rejects arbitrariness (1); names Lorentz relation (1); requires shared predictions or operational specification (1).</li></ul><p><b>Acceptable alternatives.</b> Proper time may replace mass; four-velocity may replace four-momentum.</p><p><b>Common errors.</b> Calling energy invariant, treating seeing as simultaneity, or saying every coordinate assignment is correct without a transformation.</p>"
+ },
+ "FRQ-02": {
+  "page": 20,
+  "why": "<p><b>(a)</b> In the Earth frame each leg takes</p><span data-pending=\"1-16A-21-13\"></span><p>Thus Earth records <i>20.0 yr</i>.</p><p><b>(b)</b> At <i>β=0.80</i>,</p><span data-pending=\"1-16A-21-14\"></span><p>The traveler's proper time per leg is <i>10.0/γ=6.00 yr</i>, so the total is <i>12.0 yr</i>.</p><p><b>(c)</b> In either instantaneous coasting rest frame the Earth-star distance is length-contracted:</p><span data-pending=\"1-16A-21-15\"></span><p>At <i>0.80c</i>, the coordinate duration in that coasting frame is <i>4.80/0.80=6.00 yr</i>, matching the proper time for that leg. The outbound and inbound frames are different frames.</p><p><b>(d)</b> \"Each sees the other slow\" applies only while both remain in a common pair of inertial frames and compare appropriate distant clocks. The traveler changes frames at turnaround, changing distant simultaneity. More fundamentally, departure and reunion are common events, but the worldlines between them differ; integrating <i>dτ=dt√(1-v<sup>2</sup>/c<sup>2</sup>)</i> gives different invariant lengths. Earth need not accelerate in this idealization.</p>",
+  "review": "<ul><li><b>(a), 3 points:</b> <i>10.0</i> years per leg (2); <i>20.0</i> years total (1).</li><li><b>(b), 3 points:</b> <i>γ=5/3</i> (1); <i>6.00</i> years per leg (1); <i>12.0</i> years total (1).</li><li><b>(c), 3 points:</b> <i>4.80 ly</i> (1); time calculation (1); distinguishes coasting frames (1).</li><li><b>(d), 3 points:</b> frame change or asymmetry (1); worldline/proper-time comparison (1); correct interpretation of reciprocal dilation (1).</li></ul><p><b>Acceptable alternatives.</b> A spacetime-diagram area or Doppler pulse-count argument may establish part (d).</p><p><b>Common errors.</b> Contracting Earth-frame distance and then dividing by Earth-frame speed as though all quantities belonged to one frame; adding acceleration as a separate clock penalty.</p>"
+ },
+ "FRQ-03": {
+  "page": 22,
+  "why": "<p><b>(a)</b> For recession,</p><span data-pending=\"1-16A-22-16\"></span><p>and for approach <i>k<sub>+</sub>=1/k<sub>-</sub>=3</i>.</p><p><b>(b)</b> For an Earth emission at <i>t<sub>e</sub></i> and outbound reception at traveler event <i>x=vt<sub>r</sub></i>,</p><span data-pending=\"1-16A-22-17\"></span><p>Thus <i>t<sub>e</sub>=t<sub>r</sub>(1-β)</i>. At turnaround <i>t<sub>r</sub>=10.0 yr</i>, <i>t<sub>e</sub>=2.00 yr</i>.</p><p><b>(c)</b> The first <i>2.00</i> years of Earth emissions are received over the traveler's <i>6.00</i>-year outbound proper interval, consistent with rate <i>1/3</i>. The remaining <i>18.0</i> years of emissions arrive over the <i>6.00</i>-year inbound interval, consistent with rate <i>3</i>. Therefore <i>2+18=20</i> years of emission labels, or the complete pulse sequence subject to endpoint convention, are received by reunion.</p><p><b>(d)</b> At the turnaround distance <i>L=8.00 ly</i>,</p><span data-pending=\"1-16A-22-18\"></span><p>The outbound simultaneity slice assigns Earth time <i>10-0.8(8)=3.6</i> years; the inbound slice assigns <i>16.4</i> years. These are coordinate assignments by different inertial frames. Earth's local clock evolves continuously.</p>",
+  "review": "<ul><li><b>(a), 3 points:</b> correct recession formula/value (2); approach factor (1).</li><li><b>(b), 3 points:</b> light-cone relation (1); solves for emission time (1); <i>2.00</i> years (1).</li><li><b>(c), 3 points:</b> outbound interval (1); inbound interval (1); total pulse accounting (1).</li><li><b>(d), 3 points:</b> <i>12.8</i> years (1); assignments or slice explanation (1); no physical clock jump (1).</li></ul><p><b>Acceptable alternatives.</b> A correctly labeled spacetime diagram may replace the algebra in part (b).</p><p><b>Common errors.</b> Applying the blueshift during the entire inbound Earth-time leg, counting reception intervals by intuition, or interpreting simultaneity change as an observable discontinuity.</p>"
+ },
+ "FRQ-04": {
+  "page": 23,
+  "why": "<p><b>(a)</b> The first segment contributes</p><span data-pending=\"1-16A-23-16\"></span><p>and the second contributes</p><span data-pending=\"1-16A-23-17\"></span><p>Their subtotal is <i>4.80 h</i>.</p><p><b>(b)</b> If the acceleration interval begins at laboratory time <i>t<sub>0</sub></i>,</p><span data-pending=\"1-16A-23-18\"></span><p>The total is <i>4.80 h+τ<sub>acc</sub></i>.</p><p><b>(c)</b> The square-root rate is nonlinear: in general,</p><span data-pending=\"1-16A-23-19\"></span><p>Direction changes also make vector average velocity especially misleading.</p><p><b>(d)</b> Divide the measured record into short bins. For each bin compute <i>Δτ<sub>i</sub>=Δ t<sub>i</sub>√(1-v<sub>i</sub><sup>2</sup>/c<sup>2</sup>)</i> and sum. Propagate speed and timing uncertainties, or resample the data to obtain a confidence interval. Use finer bins until discretization changes are below the experimental uncertainty. Gravity would require an additional model if significant.</p>",
+  "review": "<ul><li><b>(a), 3 points:</b> <i>2.40</i> hours first (1); <i>2.40</i> hours second (1); subtotal (1).</li><li><b>(b), 3 points:</b> correct integrand (1); bounds/duration (1); complete total (1).</li><li><b>(c), 3 points:</b> states nonlinearity (1); displays or explains unequal averages (1); notes direction or piecewise need (1).</li><li><b>(d), 3 points:</b> binning/summation (1); uncertainty treatment (1); convergence or gravity limitation (1).</li></ul><p><b>Acceptable alternatives.</b> Numerical quadrature directly on <i>γ<sup>−1</sup>(t)</i> is equivalent.</p><p><b>Common errors.</b> Integrating <i>γ dt</i>, using signed average velocity, or forgetting that all <i>v(t)</i> values must belong to one stated frame.</p>"
+ },
+ "FRQ-05": {
+  "page": 24,
+  "why": "<p><b>(a)</b> The inverse Lorentz differentials are</p><span data-pending=\"1-16A-24-11\"></span><p>Taking the ratio and setting <i>u'<sub>x</sub>=dx'/dt'</i> gives</p><span data-pending=\"1-16A-24-12\"></span><p><b>(b)</b></p><span data-pending=\"1-16A-24-13\"></span><p><b>(c)</b> The forward transform gives</p><span data-pending=\"1-16A-24-14\"></span><p>Small rounding explains the last digit.</p><p><b>(d)</b> Galilean addition would yield <i>1.30c</i>, which is inadmissible for a massive probe. The positive denominator reduces the result. More generally, if both inputs are below <i>c</i>, then</p><span data-pending=\"1-16A-24-15\"></span><p>Thus the combined speed remains subluminal and approaches ordinary addition at low speed.</p>",
+  "review": "<ul><li><b>(a), 3 points:</b> correct inverse differentials (1); ratio step (1); formula (1).</li><li><b>(b), 3 points:</b> substitution (1); denominator <i>1.42</i> (1); <i>0.915c</i> (1).</li><li><b>(c), 3 points:</b> correct forward formula (1); substitution (1); recovers <i>0.700c</i> (1).</li><li><b>(d), 3 points:</b> Galilean comparison (1); denominator role (1); algebraic speed-limit or limiting argument (1).</li></ul><p><b>Acceptable alternatives.</b> Adding rapidities gives the same result.</p><p><b>Common errors.</b> Using a minus sign for the inverse, omitting <i>c<sup>2</sup></i>, or comparing velocities stated in incompatible frames.</p>"
+ },
+ "FRQ-06": {
+  "page": 25,
+  "why": "<p><b>(a)</b> For inverse transformation with <i>u'<sub>x</sub>=0</i>,</p><span data-pending=\"1-16A-25-14\"></span><span data-pending=\"1-16A-25-15\"></span><p><b>(b)</b></p><span data-pending=\"1-16A-25-16\"></span><p>and the direction is</p><span data-pending=\"1-16A-25-17\"></span><p>above <i>+x</i>.</p><p><b>(c)</b> For <i>u'<sub>y</sub>=c</i>, Earth obtains <i>u<sub>x</sub>=0.80c</i> and <i>u<sub>y</sub>=c/γ=0.60c</i>. Hence</p><span data-pending=\"1-16A-25-18\"></span><p>The ray is aberrated but not sped up.</p><p><b>(d)</b> Although <i>y'=y</i>, time does not remain unchanged: <i>dt=γ(dt'+v dx'/c<sup>2</sup>)</i>. Thus a transverse distance divided by transformed time changes. Leaving <i>0.60c</i> untouched would give components whose squared sum equals <i>c<sup>2</sup></i> for a massive probe and would generally violate Lorentz covariance.</p>",
+  "review": "<ul><li><b>(a), 3 points:</b> longitudinal component (1); transverse formula (1); <i>0.36c</i> (1).</li><li><b>(b), 3 points:</b> magnitude method (1); <i>0.877c</i> (1); <i>24.2°</i> (1).</li><li><b>(c), 3 points:</b> components (1); norm calculation (1); verifies <i>c</i> (1).</li><li><b>(d), 3 points:</b> time transformation (1); identifies inconsistency (1); relates to covariance/speed limit (1).</li></ul><p><b>Acceptable alternatives.</b> Four-velocity transformation for the massive probe is valid.</p><p><b>Common errors.</b> Adding perpendicular speeds without transforming time, using <i>u<sub>y</sub>=γ u'<sub>y</sub></i>, or stating that light direction must also be invariant.</p>"
+ },
+ "FRQ-07": {
+  "page": 26,
+  "why": "<p><b>(a)</b> From</p><span data-pending=\"1-16A-26-15\"></span><p>divide both by <i>dt</i> and take the ratio:</p><span data-pending=\"1-16A-26-16\"></span><p><b>(b)</b> Since <i>dy'=dy</i>,</p><span data-pending=\"1-16A-26-17\"></span><p><b>(c)</b> Combining longitudinal and transverse expressions gives</p><span data-pending=\"1-16A-26-18\"></span><p>For <i>u&lt;c</i> and <i>v&lt;c</i>, the numerator is positive and the denominator is a positive square, so <i>u'&lt;c</i>.</p><p><b>(d)</b> Define <i>β=tanhη</i>. The collinear addition formula becomes</p><span data-pending=\"1-16A-27-15\"></span><p>Therefore <i>η<sub>total</sub>=η<sub>1</sub>+η<sub>2</sub></i>, with signs encoding direction.</p>",
+  "review": "<ul><li><b>(a), 3 points:</b> differential equations (1); divides by common time (1); correct longitudinal result (1).</li><li><b>(b), 3 points:</b> uses <i>dy'=dy</i> (1); transformed time (1); correct formula (1).</li><li><b>(c), 3 points:</b> correct identity or equivalent four-velocity proof (2); subluminal conclusion (1).</li><li><b>(d), 3 points:</b> defines rapidity (1); invokes tangent identity (1); additive conclusion (1).</li></ul><p><b>Acceptable alternatives.</b> Mapping a timelike four-velocity under a Lorentz transformation proves part (c).</p><p><b>Common errors.</b> Cancelling <i>γ</i> from the transverse formula, assuming total speed transforms like one dimension, or confusing rapidity with <i>γβ</i>.</p>"
+ },
+ "FRQ-08": {
+  "page": 27,
+  "why": "<p><b>(a)</b> The collision is one event and total momentum must balance for every inertial observer. A longitudinal boost changes the time denominator used in transverse velocities differently for particles with different <i>u<sub>x</sub></i>. If one assigns momentum merely as <i>m</i><b><i>u</i></b> with fixed Newtonian <i>m</i>, the transformed transverse momentum changes do not generally cancel as the symmetric center-of-momentum description requires.</p><p><b>(b)</b> Consider equal small transverse deflections before and after a symmetric collision. In the boosted frame, the transverse coordinate impulse is judged over a time interval altered by the factor <i>γ(1-u<sub>x</sub>v/c<sup>2</sup>)</i>. Requiring equal and opposite total transverse momentum before and after introduces a multiplicative factor that depends on the full particle speed. Extending the comparison consistently gives momentum proportional to <i>γ<sub>u</sub></i><b><i>u</i></b>, not merely <b><i>u</i></b>.</p><p><b>(c)</b> Historically one could write</p><span data-pending=\"1-16A-27-16\"></span><p>Modern notation writes</p><span data-pending=\"1-16A-27-17\"></span><p>where <i>m</i> is invariant mass and the frame dependence is explicit in <i>γ<sub>u</sub></i> and <b><i>u</i></b>.</p><p><b>(d)</b> Four-momentum <i>p<sup>μ</sup>=mU<sup>μ</sup>=(E/c,</i><b><i>p</i></b><i>)</i> transforms linearly and has invariant norm <i>m<sup>2</sup>c<sup>2</sup></i>. It treats energy and momentum together, handles composite systems, and avoids using \"mass\" for both <i>m</i> and <i>E/c<sup>2</sup></i>. The historical collision reasoning correctly recognized the momentum factor required for covariance; modern language reorganizes, rather than rejects, its empirical content.</p>",
+  "review": "<ul><li><b>(a), 3 points:</b> conservation in all frames (1); transformed transverse rate (1); Newtonian failure (1).</li><li><b>(b), 3 points:</b> small-deflection setup (1); time/velocity factor (1); motivates <i>γ</i> dependence (1).</li><li><b>(c), 3 points:</b> historical definition (1); historical momentum (1); modern formula (1).</li><li><b>(d), 3 points:</b> four-vector advantage (1); invariant mass distinction (1); fair historical interpretation (1).</li></ul><p><b>Acceptable alternatives.</b> A fully algebraic symmetric collision with explicit velocities earns full credit.</p><p><b>Common errors.</b> Claiming invariant mass changes under a boost, treating the historical terminology as numerically false, or failing to include transformed simultaneity/density considerations.</p>"
+ },
+ "FRQ-09": {
+  "page": 28,
+  "why": "<p><b>(a)</b> At <i>0.60c</i>, <i>γ=1.25</i>. Each particle has</p><span data-pending=\"1-16A-28-17\"></span><p>Their momenta are equal and opposite, <i>±0.75 kg c</i>, so <b><i>P</i></b><i><sub>tot</sub>=0</i>. Total energy is <i>2.50 kg c<sup>2</sup></i>.</p><p><b>(b)</b> The composite is at rest in this frame. With no energy escape,</p><span data-pending=\"1-16A-28-18\"></span><p>so <i>M=2.50 kg</i>. The additional <i>0.50 kg</i> equivalent is retained internal energy.</p><p><b>(c)</b> At <i>0.80c</i>, <i>γ<sub>V</sub>=5/3</i>. Therefore</p><span data-pending=\"1-16A-28-19\"></span><p>The check</p><span data-pending=\"1-16A-29-15\"></span><p>recovers <i>M</i>.</p><p><b>(d)</b> Historical language calls <i>4.167 kg</i> the composite's relativistic mass in the boosted frame. Modern language calls <i>E<sub>f</sub>/c<sup>2</sup></i> a mass-equivalent energy while retaining invariant mass <i>2.50 kg</i>. A boost changes energy and momentum components, not their norm.</p>",
+  "review": "<ul><li><b>(a), 3 points:</b> <i>γ=1.25</i> (1); individual/total energy (1); momentum cancellation (1).</li><li><b>(b), 3 points:</b> energy conservation (1); <i>2.50 kg</i> (1); internal-energy interpretation (1).</li><li><b>(c), 3 points:</b> boosted energy (1); boosted momentum (1); invariant check (1).</li><li><b>(d), 3 points:</b> historical value (1); modern translation (1); explains invariant norm (1).</li></ul><p><b>Acceptable alternatives.</b> SI joules and kilogram-meters per second are acceptable if conversions are correct.</p><p><b>Common errors.</b> Setting <i>M=2.00 kg</i>, adding momentum magnitudes instead of vectors, or calling <i>4.167 kg</i> a changed intrinsic mass.</p>"
+ },
+ "FRQ-10": {
+  "page": 29,
+  "why": "<p><b>(a)</b> For collinear motion,</p><span data-pending=\"1-16A-29-16\"></span><p>Using <i>dγ/dt=γ<sup>3</sup>va<sub>x</sub>/c<sup>2</sup></i>,</p><span data-pending=\"1-16A-29-17\"></span><p>because <i>γ+γ<sup>3</sup>β<sup>2</sup>=γ<sup>3</sup></i>.</p><p><b>(b)</b> For an acceleration perpendicular to the instantaneous velocity,</p><span data-pending=\"1-16A-29-18\"></span><p>Here <i>dγ/dt=0</i> instantaneously because <b><i>v</i></b><i>·</i><b><i>a</i></b><i>=0</i>.</p><p><b>(c)</b> For fixed finite <i>F<sub>x</sub></i>, <i>a<sub>x</sub>=F<sub>x</sub>/(γ<sup>3</sup>m)</i>. As <i>v→ c</i>, <i>γ→∞</i>, so coordinate acceleration approaches zero. Continued work raises energy and momentum without producing <i>v≥ c</i>.</p><p><b>(d)</b> In a magnetic field, <b><i>F</i></b><i>=q</i><b><i>v</i></b><i>×</i><b><i>B</i></b>, perpendicular to <b><i>v</i></b>. Thus</p><span data-pending=\"1-16A-30-16\"></span><p>The momentum vector turns while its magnitude and the particle's energy remain fixed.</p>",
+  "review": "<ul><li><b>(a), 3 points:</b> differentiates momentum (1); derivative of <i>γ</i> (1); obtains <i>γ<sup>3</sup>ma</i> (1).</li><li><b>(b), 3 points:</b> states <i>γ ma<sub>⊥</sub></i> (2); explains <i>dγ=0</i> instantaneously (1).</li><li><b>(c), 3 points:</b> solves for acceleration (1); limiting behavior (1); interprets energy/momentum growth (1).</li><li><b>(d), 3 points:</b> magnetic force (1); power dot product (1); direction-versus-magnitude interpretation (1).</li></ul><p><b>Acceptable alternatives.</b> A proper-acceleration argument may replace part (c) if linked correctly to coordinate acceleration.</p><p><b>Common errors.</b> Using one scalar \"relativistic mass\" to assert <i>F=m<sub>rel</sub>a</i> in all directions, or saying zero work means zero momentum change.</p>"
+ },
+ "FRQ-11": {
+  "page": 30,
+  "why": "<p><b>(a)</b> In one dimension for clarity,</p><span data-pending=\"1-16A-30-17\"></span><p>Then</p><span data-pending=\"1-16A-30-18\"></span><p>Since</p><span data-pending=\"1-16A-31-11\"></span><p>we obtain <i>dE=mc<sup>2</sup> dγ</i>. The vector derivation replaces <i>v dv</i> by <b><i>v</i></b><i>· d</i><b><i>v</i></b>.</p><p><b>(b)</b> Integration gives <i>E=mc<sup>2</sup>γ+C</i>. Taking total energy at rest to be <i>mc<sup>2</sup></i> sets <i>C=0</i>, because <i>γ=1</i> at rest. Thus</p><span data-pending=\"1-16A-31-12\"></span><p>Equivalently one can integrate kinetic work from rest to set <i>K(0)=0</i> directly.</p><p><b>(c)</b> The binomial expansion</p><span data-pending=\"1-16A-31-13\"></span><p>gives</p><span data-pending=\"1-16A-31-14\"></span><p><b>(d)</b> For <i>v=0.0100c</i>, <i>γ-1≈5.000375×10<sup>−5</sup></i>. Using <i>mc<sup>2</sup>=8.99×10<sup>16</sup> J</i>,</p><span data-pending=\"1-16A-31-15\"></span><p>Newtonian energy is</p><span data-pending=\"1-16A-31-16\"></span><p>The leading difference is about <i>3.37×10<sup>8</sup> J</i>, only <i>7.5×10<sup>−5</sup></i> fractionally. The absolute value is large because <i>1 kg</i> is macroscopic and <i>0.01c</i> is still <i>3.00×10<sup>6</sup> m s<sup>−1</sup></i>.</p>",
+  "review": "<ul><li><b>(a), 3 points:</b> differentiates momentum (1); derivative of gamma (1); obtains <i>mc<sup>2</sup>dγ</i> (1).</li><li><b>(b), 3 points:</b> integrates (1); fixes rest constant (1); gives total and kinetic energy (1).</li><li><b>(c), 3 points:</b> gamma expansion (1); Newtonian term (1); <i>3/8</i> correction (1).</li><li><b>(d), 3 points:</b> relativistic value (1); Newtonian comparison (1); scale/fraction interpretation (1).</li></ul><p><b>Acceptable alternatives.</b> Using more exact <i>c</i> changes only rounding.</p><p><b>Common errors.</b> Treating <i>mc<sup>2</sup></i> as kinetic energy, dropping the integration constant without a stated convention, or reporting the small fractional correction as a small absolute energy.</p>"
+ },
+ "FRQ-12": {
+  "page": 32,
+  "why": "<p><b>(a)</b> Apply the invariant relation:</p><span data-pending=\"1-16A-32-13\"></span><p>Thus <i>m=6.00 GeV/c<sup>2</sup></i>.</p><p><b>(b)</b></p><span data-pending=\"1-16A-32-14\"></span><span data-pending=\"1-16A-32-15\"></span><p>and</p><span data-pending=\"1-16A-32-16\"></span><p><b>(c)</b> From <i>p=γ mv</i> and <i>E=γ mc<sup>2</sup></i>,</p><span data-pending=\"1-16A-32-17\"></span><p>Numerically <i>pc/E=8.00/10.0=0.800</i>.</p><p><b>(d)</b> As <i>m→0</i>, the invariant equation becomes <i>E=pc</i>, and the corresponding vacuum speed is <i>c</i>. For nonzero <i>m</i>,</p><span data-pending=\"1-16A-33-15\"></span><p>so <i>E&gt;pc</i> and <i>β=pc/E&lt;1</i>. A massive particle can approach but never exactly reach the equality with finite energy.</p>",
+  "review": "<ul><li><b>(a), 3 points:</b> invariant equation (1); <i>6.00 GeV</i> rest energy (1); mass units (1).</li><li><b>(b), 3 points:</b> gamma (1); beta (1); kinetic energy (1).</li><li><b>(c), 3 points:</b> substitutes definitions (1); cancels correctly (1); numerical verification (1).</li><li><b>(d), 3 points:</b> massless relation (1); positive massive norm (1); speed conclusion (1).</li></ul><p><b>Acceptable alternatives.</b> Natural units <i>c=1</i> are acceptable if restored in the final units.</p><p><b>Common errors.</b> Subtracting <i>E-pc</i> to find rest energy, using <i>p/E</i> without its unit convention, or assigning a rest frame to a photon.</p>"
+ },
+ "FRQ-13": {
+  "page": 33,
+  "why": "<p><b>(a)</b> For a boost along <i>x</i>, apply the Lorentz matrix to</p><span data-pending=\"1-16A-33-16\"></span><p>The mixed components are</p><span data-pending=\"1-16A-33-17\"></span><p>Transverse momenta are unchanged.</p><p><b>(b)</b> With <i>β<sub>v</sub>=0.60</i> and <i>γ<sub>v</sub>=1.25</i>,</p><span data-pending=\"1-16A-33-18\"></span><span data-pending=\"1-16A-33-19\"></span><p>Thus <i>p'<sub>x</sub>=1.25 GeV/c</i>.</p><p><b>(c)</b> In <i>S</i>,</p><span data-pending=\"1-16A-34-16\"></span><p>In <i>S'</i>,</p><span data-pending=\"1-16A-34-17\"></span><p><b>(d)</b> A rest-frame boost sets <i>p'<sub>x</sub>=0</i>, so <i>V=c<sup>2</sup>p<sub>x</sub>/E=0.80c</i>. The independent speed relation gives <i>β=pc/E=4/5=0.80</i>. The <i>0.60c</i> frame in part (b) merely chases the particle and reduces its energy and momentum; it is not yet comoving.</p>",
+  "review": "<ul><li><b>(a), 3 points:</b> four-vector statement (1); energy transform (1); momentum transform (1).</li><li><b>(b), 3 points:</b> gamma/substitution (1); <i>E'=3.25</i> (1); <i>p'<sub>x</sub>=1.25</i> (1).</li><li><b>(c), 3 points:</b> original norm (1); transformed norm (1); agreement (1).</li><li><b>(d), 3 points:</b> sets transformed momentum zero (1); <i>0.80c</i> (1); reconciles with <i>pc/E</i> (1).</li></ul><p><b>Acceptable alternatives.</b> Transforming the particle velocity first and recomputing <i>E',p'</i> earns full credit if the four-vector derivation is still supplied for part (a).</p><p><b>Common errors.</b> Using the same units for <i>p</i> and <i>E</i> without <i>c</i> awareness, changing invariant mass, or using plus signs for a <i>+x</i> forward boost.</p>"
+ },
+ "FRQ-14": {
+  "page": 34,
+  "why": "<p><b>(a)</b> Let the beam and target four-momenta be <i>p<sub>b</sub><sup>μ</sup></i> and <i>p<sub>t</sub><sup>μ</sup>=(m<sub>p</sub>c,</i><b><i>0</i></b><i>)</i>. In energy-squared convention,</p><span data-pending=\"1-16A-34-18\"></span><p>Equivalently <i>s=2m<sub>p</sub><sup>2</sup>+2m<sub>p</sub>E<sub>b</sub>/c<sup>2</sup></i> in mass-squared units.</p><p><b>(b)</b> With <i>E<sub>b</sub>=7000 GeV</i> and <i>m<sub>p</sub>c<sup>2</sup>=0.9383 GeV</i>,</p><span data-pending=\"1-16A-34-19\"></span><p><b>(c)</b> Equal head-on momenta cancel. Therefore</p><span data-pending=\"1-16A-35-14\"></span><p><b>(d)</b> The collider provides about <i>14,000/114.6≈122</i> times more center-of-momentum energy. In the fixed-target experiment, the initial system has a large forward momentum. Momentum conservation forces the final state to retain bulk forward motion, so much laboratory energy is unavailable for new rest mass or internal excitation.</p>",
+  "review": "<ul><li><b>(a), 3 points:</b> total four-momentum norm (1); expands target term (1); correct formula/convention (1).</li><li><b>(b), 3 points:</b> substitution (1); square-root operation (1); <i>114.6 GeV</i> (1).</li><li><b>(c), 3 points:</b> momentum cancellation (1); sums energies (1); <i>14.0 TeV</i> (1).</li><li><b>(d), 3 points:</b> ratio about <i>122</i> (1); recoil/bulk momentum (1); usable-energy explanation (1).</li></ul><p><b>Acceptable alternatives.</b> Neglecting proton rest-mass-squared terms gives <i>114.6 GeV</i> to shown precision.</p><p><b>Common errors.</b> Calling <i>7 TeV</i> the fixed-target center-of-momentum energy, subtracting beam and target energies, or forgetting that the collider has two beams.</p>"
+ },
+ "FRQ-15": {
+  "page": 35,
+  "why": "<p><b>(a)</b> At threshold, the two final protons and pion have zero relative momentum in their common center-of-momentum frame. They move together in the laboratory, so the minimum final system invariant mass is</p><span data-pending=\"1-16A-35-15\"></span><p><b>(b)</b> Fixed-target invariance gives</p><span data-pending=\"1-16A-35-16\"></span><p>Solving,</p><span data-pending=\"1-16A-35-17\"></span><p><b>(c)</b> Subtracting the beam proton rest energy,</p><span data-pending=\"1-16A-36-16\"></span><p>The threshold total beam energy is about <i>1218.0 MeV</i>.</p><p><b>(d)</b> A lone <i>135 MeV</i> supply ignores conservation of laboratory momentum. The final products must carry the incoming forward momentum, consuming kinetic energy even at threshold. Beam energy spread, target motion, energy-loss calibration, or uncertainty in identifying the pion could shift an observed onset; any one, described quantitatively, is a valid limitation.</p>",
+  "review": "<ul><li><b>(a), 3 points:</b> common CM rest condition (1); final mass sum (1); notes laboratory motion (1).</li><li><b>(b), 3 points:</b> initial invariant (1); threshold equality (1); solves for total energy (1).</li><li><b>(c), 3 points:</b> subtracts rest energy (1); formula (1); <i>279.7 MeV</i> (1).</li><li><b>(d), 3 points:</b> momentum/recoil reason (2); plausible experimental uncertainty (1).</li></ul><p><b>Acceptable alternatives.</b> A calculation in units <i>c=1</i> is acceptable.</p><p><b>Common errors.</b> Equating threshold kinetic energy to one pion rest energy, setting all final particles at rest in the laboratory, or confusing total and kinetic beam energy.</p>"
+ },
+ "FRQ-16": {
+  "page": 36,
+  "why": "<p><b>(a)</b> A single initial photon has four-momentum <i>k<sup>μ</sup></i> with</p><span data-pending=\"1-16A-36-17\"></span><p>If it produced two massive particles, their summed four-momentum <i>P<sup>μ</sup>=p<sub>-</sub><sup>μ</sup>+p<sub>+</sub><sup>μ</sup></i> would have a center-of-momentum frame and</p><span data-pending=\"1-16A-36-18\"></span><p>Four-momentum conservation would require the same vector to have both zero and positive norm, impossible.</p><p><b>(b)</b> In a nuclear field, the process is <i>γ+N→ e<sup>−</sup>+e<sup>+</sup>+N</i>. The nucleus takes recoil momentum, so the full initial four-momentum can be timelike and conserved. The nucleus is not merely a spectator in the bookkeeping.</p><p><b>(c)</b> For an extremely heavy nucleus, recoil energy is tiny and the threshold approaches</p><span data-pending=\"1-16A-37-16\"></span><p>For finite nuclear mass, some energy must supply nuclear recoil, so the exact threshold is slightly larger.</p><p><b>(d)</b> Two photons have a combined four-momentum with</p><span data-pending=\"1-16A-37-17\"></span><p>For sufficiently nonparallel photons this is positive and can reach at least <i>(2m<sub>e</sub>c<sup>2</sup>)<sup>2</sup></i>. Head-on collision maximizes available invariant mass for fixed photon energies.</p>",
+  "review": "<ul><li><b>(a), 3 points:</b> photon null norm (1); pair timelike norm (1); contradiction with conservation (1).</li><li><b>(b), 3 points:</b> includes nucleus (1); recoil momentum (1); complete four-momentum conservation (1).</li><li><b>(c), 3 points:</b> <i>1.022 MeV</i> limit (1); finite-mass recoil (1); correct inequality/interpretation (1).</li><li><b>(d), 3 points:</b> two-photon possibility (1); invariant formula (1); angle/threshold interpretation (1).</li></ul><p><b>Acceptable alternatives.</b> A center-of-momentum-frame nonexistence proof may replace the norm proof in part (a).</p><p><b>Common errors.</b> Claiming charge forbids the reaction, assigning a rest frame to one photon, or omitting the recoiling nucleus from the final state.</p>"
+ },
+ "FRQ-17": {
+  "page": 37,
+  "why": "<p><b>(a)</b> The parent is initially at rest, so</p><span data-pending=\"1-16A-37-18\"></span><p>Therefore <b><i>p</i></b><i><sub>2</sub>=-</i><b><i>p</i></b><i><sub>1</sub></i>, and both daughters have the same momentum magnitude <i>p</i>, although their energies need not be equal.</p><p><b>(b)</b> Squaring four-momentum conservation gives</p><span data-pending=\"1-16A-37-19\"></span><p>In <i>c=1</i> units,</p><span data-pending=\"1-16A-38-13\"></span><p><b>(c)</b></p><span data-pending=\"1-16A-38-14\"></span><span data-pending=\"1-16A-38-15\"></span><p>Their sum is <i>5.000 GeV=Mc<sup>2</sup></i>.</p><p><b>(d)</b> The necessary rest-energy condition is <i>M≥ m<sub>1</sub>+m<sub>2</sub></i>; equality leaves zero phase space. Repeated detector measurements reconstruct a distribution rather than one exact value. Finite momentum and energy resolution broaden the parent peak, while calibration bias can shift it.</p>",
+  "review": "<ul><li><b>(a), 3 points:</b> initial zero momentum (1); vector conservation (1); equal magnitude/opposite direction (1).</li><li><b>(b), 3 points:</b> valid formula or derivation (1); substitution (1); <i>1.375 GeV/c</i> (1).</li><li><b>(c), 3 points:</b> first energy (1); second energy (1); verifies sum (1).</li><li><b>(d), 3 points:</b> mass-sum condition (1); resolution broadening (1); calibration or repeated-event interpretation (1).</li></ul><p><b>Acceptable alternatives.</b> Solving simultaneous <i>E<sub>1</sub>+E<sub>2</sub>=M</i> and equal-<i>p</i> equations numerically is valid.</p><p><b>Common errors.</b> Giving daughters equal energies despite unequal masses, adding momentum magnitudes, or using <i>M&gt;m<sub>1</sub>-m<sub>2</sub></i> as the only decay condition.</p>"
+ },
+ "FRQ-18": {
+  "page": 38,
+  "why": "<p><b>(a)</b> Add components, not magnitudes:</p><span data-pending=\"1-16A-38-16\"></span><span data-pending=\"1-16A-38-17\"></span><p>Thus <i>P<sub>tot</sub><sup>2</sup>=8.00 (GeV/c)<sup>2</sup></i>.</p><p><b>(b)</b></p><span data-pending=\"1-16A-39-16\"></span><p>So <i>M=6.40 GeV/c<sup>2</sup></i>.</p><p><b>(c)</b> The center-of-momentum boost vector is</p><span data-pending=\"1-16A-39-17\"></span><p>Its magnitude is <i>√(8) c/7=0.404c</i>, directed <i>45°</i> from <i>+x</i> toward <i>+y</i>.</p><p><b>(d)</b> Missing products make the two-particle invariant describe only a subsystem, not necessarily the parent. A common energy-scale bias shifts the reconstructed mass. Many events are needed: a resonance appears as a statistically significant structure above backgrounds whose width includes intrinsic lifetime and detector resolution. Control channels and uncertainty propagation are essential.</p>",
+  "review": "<ul><li><b>(a), 3 points:</b> total energy (1); vector sum (1); momentum magnitude squared (1).</li><li><b>(b), 3 points:</b> invariant formula (1); arithmetic (1); <i>6.40 GeV/c<sup>2</sup></i> (1).</li><li><b>(c), 3 points:</b> vector formula (1); components (1); magnitude/direction (1).</li><li><b>(d), 3 points:</b> missing-product limitation (1); calibration/resolution (1); repeated-event/background interpretation (1).</li></ul><p><b>Acceptable alternatives.</b> Components may be rotated before finding the center-of-momentum boost.</p><p><b>Common errors.</b> Adding daughter momentum magnitudes, using <i>7.00 GeV/c<sup>2</sup></i> as invariant mass, or assuming one event establishes a resonance.</p>"
+ },
+ "FRQ-19": {
+  "page": 39,
+  "why": "<p><b>(a)</b> With <i>c=2.998×10<sup>8</sup> m s<sup>−1</sup></i>,</p><span data-pending=\"1-16A-39-18\"></span><p>The new invariant mass is <i>100.0000000000556 kg</i>, although the stated initial precision would not resolve the displayed extra digits.</p><p><b>(b)</b> Random momenta may sum vectorially to zero in the box rest frame, but each constituent energy is positive. Total rest-frame energy includes thermal kinetic energy, excitations, stresses, and fields. Since <i>Mc<sup>2</sup>=E<sub>rest</sub></i>, their energy raises <i>M</i>.</p><p><b>(c)</b> Heating adds positive internal energy and raises system mass. Formation of a bound state that releases energy lowers the remaining bound system's mass relative to separated constituents; the released radiation carries the missing energy-momentum. If radiation is retained inside the box, the full closed-box mass does not drop.</p><p><b>(d)</b> One may choose \"box plus heater, power source, connecting electromagnetic fields, and emitted/absorbed radiation\" as the closed system. Its total four-momentum is conserved. If the box alone is chosen, its four-momentum increases because energy-momentum crosses the boundary; the source loses the corresponding amount, including recoil too small to ignore conceptually.</p>",
+  "review": "<ul><li><b>(a), 3 points:</b> uses <i>Δ E/c<sup>2</sup></i> (1); <i>5.56×10<sup>−11</sup> kg</i> (1); precision interpretation (1).</li><li><b>(b), 3 points:</b> vector momentum cancellation (1); positive energy sum (1); links to invariant mass (1).</li><li><b>(c), 3 points:</b> heating effect (1); binding effect (1); tracks released energy (1).</li><li><b>(d), 3 points:</b> explicit closed boundary (1); includes fields/radiation (1); conservation versus transfer explanation (1).</li></ul><p><b>Acceptable alternatives.</b> A system consisting of the entire isolated laboratory is sufficient if its contents are listed.</p><p><b>Common errors.</b> Saying heat has no mass because net momentum is zero, omitting outgoing radiation from binding-energy accounting, or reporting the tiny increment with unjustified experimental precision.</p>"
+ },
+ "FRQ-20": {
+  "page": 40,
+  "why": "<p><b>(a)</b> First, velocities do not add arithmetically at relativistic speed; transform them or, preferably, use four-momenta. Second, <i>γ m</i> is historical relativistic mass or <i>E/c<sup>2</sup></i>, not an invariant substance that should be conserved as a scalar. Third, outgoing recoil cannot be ignored because momentum conservation controls the available center-of-momentum energy. A fourth flaw is assuming kinetic energy is conserved in an inelastic process.</p><p><b>(b)</b> Define a closed system and choose a frame. For every incoming object write</p><span data-pending=\"1-16A-40-16\"></span><p>Add vectors to form <i>P<sub>in</sub><sup>μ</sup></i>. Impose</p><span data-pending=\"1-16A-41-17\"></span><p>including radiation, fields, and recoil bodies. Use <i>P<sup>2</sup>=M<sup>2</sup>c<sup>2</sup></i> to move to the center-of-momentum frame or establish thresholds, then transform components only if a laboratory prediction is required.</p><p><b>(c)</b> Four useful checks are: dimensional consistency; energy and all three momentum-component balances; equality of invariant norms before and after for the complete isolated system; and correct low-speed, rest, or massless limits. Additional checks include <i>|v|&lt;c</i> for massive products, nonnegative energies, threshold mass sums, inverse-transformation recovery, and sensitivity to rounding.</p><p><b>(d)</b> Whenever a historical source writes <i>m<sub>rel</sub>=γ m</i>, replace <i>m<sub>rel</sub>c<sup>2</sup></i> by <i>E</i> and <i>m<sub>rel</sub></i><b><i>v</i></b> by <b><i>p</i></b>. Keep <i>m</i> for invariant mass. For example, \"relativistic mass is conserved\" in a fixed frame becomes \"total energy is conserved\"; its numerical equality is unchanged, but the transformation and composite-system meanings are clearer.</p>",
+  "review": "<ul><li><b>(a), 3 points:</b> identifies any three distinct flaws with corrections (1 each).</li><li><b>(b), 3 points:</b> defines system/frame (1); adds four-momenta and conserves them (1); uses invariant norm/CM frame (1).</li><li><b>(c), 3 points:</b> four valid independent checks (award <i>0.75</i> each, maximum 3).</li><li><b>(d), 3 points:</b> maps <i>γ m c<sup>2</sup></i> to energy (1); maps <i>γ m</i><b><i>v</i></b> to momentum (1); preserves invariant <i>m</i> and empirical content (1).</li></ul><p><b>Acceptable alternatives.</b> A tensor-based treatment of matter plus fields is welcome but not required.</p><p><b>Common errors.</b> Conserving invariant mass across an inelastic reaction, checking only energy while omitting vector momentum, or dismissing historical formulas rather than translating their definitions.</p>"
+ }
+});

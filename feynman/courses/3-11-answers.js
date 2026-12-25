@@ -1,0 +1,602 @@
+Feynman.add('3-11', 'answers', {
+ "MCQ-01": {
+  "answer": "B",
+  "page": 3,
+  "why": "<p>Its imaginary conjugate off-diagonal entries define the y component and make it Hermitian. Its square is the identity and its two off-diagonal entries are conjugates, providing independent algebra and Hermiticity checks. Deeper check: Verify the remaining five sigma actions.</p>",
+  "other": {
+   "A": "<p>Those real off-diagonal entries are sigma x and contain no quarter-cycle phases.</p>",
+   "C": "<p>This diagonal matrix is sigma z, so it cannot exchange the two basis kets.</p>",
+   "D": "<p>The identity leaves both basis kets unchanged rather than producing the y action.</p>"
+  }
+ },
+ "MCQ-02": {
+  "answer": "C",
+  "page": 3,
+  "why": "<p>Direct multiplication or the cyclic Pauli rule fixes the sign. The cyclic order x-y-z gives the positive sign, whereas exchanging x and y gives the negative sign by anticommutation. Deeper check: Relate this to noncommuting rotations.</p>",
+  "other": {
+   "A": "<p>This is sigma y sigma x, the reversed product, so its imaginary sign is opposite.</p>",
+   "B": "<p>Distinct Pauli matrices do not multiply to the identity; each squares to the identity only with itself.</p>",
+   "D": "<p>Both factors are invertible, so their product cannot be the zero matrix.</p>"
+  }
+ },
+ "MCQ-03": {
+  "answer": "D",
+  "page": 3,
+  "why": "<p>Four linearly independent matrices match the four complex entries of a general matrix. The coefficient of each basis matrix can also be extracted by half the trace of that matrix multiplied by the target matrix. Deeper check: Compute the coefficients of a supplied matrix.</p>",
+  "other": {
+   "A": "<p>Identity and sigma z span only diagonal matrices, leaving both off-diagonal entries inaccessible.</p>",
+   "B": "<p>Sigma x and sigma y span off-diagonal structure but cannot supply independent diagonal entries.</p>",
+   "C": "<p>The identity spans only scalar matrices with equal diagonal entries.</p>"
+  }
+ },
+ "MCQ-04": {
+  "answer": "B",
+  "page": 3,
+  "why": "<p>The identity has the same eigenvalue on every state. Since the identity commutes with H, the exponential factors into a common scalar phase times the original propagator without changing gaps. Deeper check: Give a situation where an external reference makes an energy difference meaningful.</p>",
+  "other": {
+   "A": "<p>Adding the same scalar to both levels leaves their gap, and therefore transition probabilities, unchanged.</p>",
+   "C": "<p>The identity multiplies the entire state uniformly; it cannot change only one component's magnitude.</p>",
+   "D": "<p>A real multiple of the identity is Hermitian, so adding it preserves Hermiticity.</p>"
+  }
+ },
+ "MCQ-05": {
+  "answer": "D",
+  "page": 4,
+  "why": "<p>The Pauli matrices are Hermitian and physical field components are real. The explicit pair is <i>-μ(B<sub>x</sub>-iB<sub>y</sub>)</i> and <i>-μ(B<sub>x</sub>+iB<sub>y</sub>)</i>, so real field components guarantee conjugacy. Deeper check: Diagonalize for a field along y.</p>",
+  "other": {
+   "A": "<p>Complex off-diagonal entries must be conjugates; simply making them identical generally violates Hermiticity.</p>",
+   "B": "<p>A physical magnetic field is real; imaginary components would not give the stated Hermitian Hamiltonian.</p>",
+   "C": "<p>Removing the y term is unnecessary and would discard a valid physical field component.</p>"
+  }
+ },
+ "MCQ-06": {
+  "answer": "B",
+  "page": 4,
+  "why": "<p>Changing basis changes entries without changing the physical linear map. Under a unitary basis change V, the matrix becomes <i>V</i><sup>†</sup> <i>MV</i> while the abstract linear action remains the same. Deeper check: Transform one Pauli operator to the x basis.</p>",
+  "other": {
+   "A": "<p>A matrix represents the operator in a basis; the objects are linked by their action and matrix elements.</p>",
+   "C": "<p>Changing basis normally changes the matrix while leaving the abstract operator fixed.</p>",
+   "D": "<p>This reverses the roles: matrix entries are basis dependent, whereas the operator is basis independent.</p>"
+  }
+ },
+ "MCQ-07": {
+  "answer": "A",
+  "page": 4,
+  "why": "<p>Completeness reconstructs a vector from all of its basis components. The identity resolution inserts every basis component once, allowing the summed component equations to reconstruct one vector equation. Deeper check: Repeat in a non-energy basis.</p>",
+  "other": {
+   "B": "<p>Completeness reconstructs vectors; it does not collapse distinct Hamiltonian eigenvalues into one.</p>",
+   "C": "<p>The identity resolution preserves all phases rather than removing them.</p>",
+   "D": "<p>Completeness combines amplitudes into a ket and does not itself apply the Born rule.</p>"
+  }
+ },
+ "MCQ-08": {
+  "answer": "D",
+  "page": 5,
+  "why": "<p>Operator composition acts from the right. Right-to-left action follows ordinary function composition and is essential because the two named matrices have different ordered products. Deeper check: Connect the order to pulse sequencing.</p>",
+  "other": {
+   "A": "<p>The leftmost symbol acts last, so sigma x is not the first operation on the ket.</p>",
+   "B": "<p>Linear operators act on amplitudes; probabilities are formed only after the resulting ket is projected.</p>",
+   "C": "<p>Composition order is mathematically defined and matters because these two Pauli matrices do not commute.</p>"
+  }
+ },
+ "MCQ-09": {
+  "answer": "A",
+  "page": 5,
+  "why": "<p>An aligned state is an energy eigenstate. An aligned ray contains only one Hamiltonian eigencomponent, so evolution supplies a common phase rather than a changing relative phase. Deeper check: Calculate a transverse analyzer probability.</p>",
+  "other": {
+   "B": "<p>An aligned Bloch vector is an eigenstate and cannot precess away from its own Hamiltonian axis.</p>",
+   "C": "<p>Hermitian time evolution preserves the state's norm exactly.</p>",
+   "D": "<p>Unitary phase evolution does not turn a pure aligned eigenstate into a statistical mixture.</p>"
+  }
+ },
+ "MCQ-10": {
+  "answer": "B",
+  "page": 5,
+  "why": "<p>The two-state algebra is physical, but its geometric labels are abstract. The representative coordinates faithfully encode amplitudes and phase even though their axes are not physical molecular position coordinates. Deeper check: Map the Hamiltonian vector.</p>",
+  "other": {
+   "A": "<p>Ammonia has quantum inversion states; the warning concerns how their abstract axes are interpreted.</p>",
+   "C": "<p>The Bloch sphere represents quantum rays, not classical trajectories in molecular phase space.</p>",
+   "D": "<p>Points label superpositions and phases, not laboratory positions of the molecule.</p>"
+  }
+ },
+ "MCQ-11": {
+  "answer": "A",
+  "page": 6,
+  "why": "<p>Projection gives amplitude before the absolute square. The Born rule is applied only after the projection, keeping the distinction between a signed amplitude and its nonnegative probability. Deeper check: Evaluate at thirty degrees.</p>",
+  "other": {
+   "B": "<p>Cosine squared is the probability after squaring, not the requested projection amplitude.</p>",
+   "C": "<p>Sine is the amplitude for the orthogonal y analyzer, not the x analyzer.</p>",
+   "D": "<p>A unit-modulus phase would predict unit transmission at every angle and ignores the geometric projection.</p>"
+  }
+ },
+ "MCQ-12": {
+  "answer": "D",
+  "page": 6,
+  "why": "<p>Quantum theory predicts whole detection events statistically. Independent repetitions follow a binomial distribution whose mean fraction approaches three quarters while finite samples fluctuate around it. Deeper check: Estimate binomial fluctuations.</p>",
+  "other": {
+   "A": "<p>An ideal polarizer transmits or absorbs a whole photon; it does not shave off photon energy.</p>",
+   "B": "<p>Three quarters is a long-run frequency, not an exact quota enforced in every group of four trials.</p>",
+   "C": "<p>There is no residual fractional photon in an ideal single-photon detection event.</p>"
+  }
+ },
+ "MCQ-13": {
+  "answer": "A",
+  "page": 6,
+  "why": "<p>Equal magnitudes with a positive quarter-cycle relative phase define the chosen helicity. The two coefficients have equal magnitude, total norm one, and relative phase plus pi over two in the declared handedness convention. Deeper check: Check the y probability.</p>",
+  "other": {
+   "B": "<p>This equal in-phase superposition is linear polarization at forty-five degrees, not circular polarization.</p>",
+   "C": "<p>The minus-i phase selects the opposite helicity and the denominator two also leaves the ket unnormalized.</p>",
+   "D": "<p>A pure x ket lacks the required equal y component and quarter-cycle relative phase.</p>"
+  }
+ },
+ "MCQ-14": {
+  "answer": "C",
+  "page": 7,
+  "why": "<p>Relative phase makes the cross terms cancel. Direct evaluation gives <i>(1-1)/2=0</i>, with the bra conjugation providing the cancellation between their y contributions. Deeper check: Write the inverse basis relations.</p>",
+  "other": {
+   "A": "<p>Sharing an x component does not prevent orthogonality because the y terms cancel with their phases.</p>",
+   "B": "<p>Their inner product is basis invariant and does not vanish only at a special axis angle.</p>",
+   "D": "<p>Opposite relative phases make them distinct orthogonal rays, not the same ray.</p>"
+  }
+ },
+ "MCQ-15": {
+  "answer": "B",
+  "page": 7,
+  "why": "<p>The coordinate rotation multiplies the ket by a unit-magnitude phase. Multiplication by a unit complex number changes coordinate phase but preserves the rank-one projector that represents the physical ray. Deeper check: Rotate by ninety degrees.</p>",
+  "other": {
+   "A": "<p>An axis redefinition multiplies a pure helicity ket by phase and does not interchange helicities.</p>",
+   "C": "<p>A unit phase preserves purity; it cannot create an unpolarized mixture.</p>",
+   "D": "<p>The phase has unit magnitude, so every normalized probability remains normalized.</p>"
+  }
+ },
+ "MCQ-16": {
+  "answer": "D",
+  "page": 7,
+  "why": "<p>Strong production reactions are sorted using strangeness conservation. Associated strong-production data balance the assigned strangeness on both sides, whereas weak kaon decays demonstrate that the rule is approximate. Deeper check: Audit a supplied reaction.</p>",
+  "other": {
+   "A": "<p>Weak interactions can change strangeness, so it is not a general weak-decay conservation law.</p>",
+   "B": "<p>Strong production also conserves strangeness approximately; conservation is not exclusive to electromagnetic processes.</p>",
+   "C": "<p>Observed associated production shows that the strong interaction does conserve the assigned strangeness sum.</p>"
+  }
+ },
+ "MCQ-17": {
+  "answer": "A",
+  "page": 8,
+  "why": "<p>Both are neutral, but reaction products can reveal the strangeness state. Because both states are neutral, a flavor-specific strong reaction and its accompanying strange particle provide the operational tag. Deeper check: Track later conversion.</p>",
+  "other": {
+   "B": "<p>Both flavor states are electrically neutral, so electric-charge sign cannot distinguish them.</p>",
+   "C": "<p>Neutral kaons leave no oppositely charged tracks; their matter reactions identify flavor.</p>",
+   "D": "<p>The two flavor states can connect to common weak-decay products, which is what permits mixing.</p>"
+  }
+ },
+ "MCQ-18": {
+  "answer": "B",
+  "page": 8,
+  "why": "<p>Symmetric equal diagonal and off-diagonal structure is diagonal in parity-like sum and difference combinations. Acting with the all-ones matrix gives eigenvalue two on the sum and zero on the difference, immediately diagonalizing the coupling. Deeper check: Explain why coherence matters.</p>",
+  "other": {
+   "A": "<p>The off-diagonal coupling mixes the two flavor kets, so neither flavor ket alone is an eigenstate.</p>",
+   "C": "<p>Two identical unnormalized sums provide only one direction and cannot form an eigenbasis.</p>",
+   "D": "<p>Distinct eigenmodes of this symmetric matrix are the orthogonal sum and difference, not an arbitrary overlapping pair.</p>"
+  }
+ },
+ "MCQ-19": {
+  "answer": "D",
+  "page": 8,
+  "why": "<p>The real part of the energy generates phase and the negative imaginary part generates amplitude decay after division by ℏ. Dividing the complex energy by ℏ gives the dimensionless exponent <i>-iα t-β t</i>, separating oscillation from attenuation. Deeper check: Relate beta to mean lifetime.</p>",
+  "other": {
+   "A": "<p>The negative imaginary energy produces decay, so a positive exponential has the wrong sign.</p>",
+   "B": "<p>This swaps the roles of alpha and beta: alpha controls phase and beta controls attenuation.</p>",
+   "C": "<p>This is the probability decay factor; using it as an amplitude doubles the decay rate incorrectly.</p>"
+  }
+ },
+ "MCQ-20": {
+  "answer": "B",
+  "page": 9,
+  "why": "<p>The usual Hermitian relation applies to a closed retained space, not automatically to a lossy reduction. A projected subsystem can have a non-Hermitian generator because eliminating decay channels turns their probability flux into an imaginary energy part. Deeper check: Compare conditional and unconditional probabilities.</p>",
+  "other": {
+   "A": "<p>Complex conjugacy remains essential for closed Hermitian systems; only the reduced lossy generator relaxes it.</p>",
+   "C": "<p>Both neutral-kaon flavor kets have zero electric charge, so charge cannot explain non-Hermiticity.</p>",
+   "D": "<p>The flavor basis is normalized; probability loss arises from omitted decay channels.</p>"
+  }
+ },
+ "MCQ-21": {
+  "answer": "A",
+  "page": 9,
+  "why": "<p>At preparation, the antiparticle amplitudes from the two eigencomponents cancel. At zero time both eigencomponents have equal phase and their anti-kaon contributions have opposite signs, giving exact cancellation. Deeper check: Find the first nonzero short-time term.</p>",
+  "other": {
+   "B": "<p>A freshly tagged K zero has destructive antiparticle amplitude, so unit conversion at zero time is impossible.</p>",
+   "C": "<p>One-half would describe an incoherent flavor mixture, not the prepared pure K zero state.</p>",
+   "D": "<p>The one-quarter value ignores exact cancellation between the two lifetime components at preparation.</p>"
+  }
+ },
+ "MCQ-22": {
+  "answer": "D",
+  "page": 9,
+  "why": "<p>A nonzero homogeneous eigenvector exists only when the coefficient matrix is singular. A nonzero stationary vector exists precisely when H minus EI is singular, so its ordinary matrix determinant must vanish. Deeper check: Handle a repeated root.</p>",
+  "other": {
+   "A": "<p>State normalization is dimensionless and cannot equal an energy eigenvalue equation.</p>",
+   "B": "<p>The stationary equation is a vector null-space condition with H minus EI, not H plus EI entry by entry.</p>",
+   "C": "<p>Stationary energy is constant; assigning its time derivative the number one is dimensionally meaningless.</p>"
+  }
+ },
+ "MCQ-23": {
+  "answer": "C",
+  "page": 10,
+  "why": "<p>The adjoint relation and Hermiticity equate the eigenvalue to its conjugate. Hermiticity lets the same expectation value equal the eigenvalue and its complex conjugate, forcing equality without requiring real components. Deeper check: Prove the result explicitly.</p>",
+  "other": {
+   "A": "<p>Hermitian matrices may have negative entries; positivity of every entry is neither required nor sufficient.</p>",
+   "B": "<p>Hermitian eigenvectors can have complex components even though their eigenvalues are real.</p>",
+   "D": "<p>A polynomial with real coefficients can still have complex roots; Hermiticity provides the stronger argument.</p>"
+  }
+ },
+ "MCQ-24": {
+  "answer": "C",
+  "page": 10,
+  "why": "<p>Any linear combination inside the degenerate eigenspace remains an eigenvector. Degeneracy supplies basis freedom throughout one eigenspace, so normalization alone does not choose mutually perpendicular solver outputs. Deeper check: Apply Gram-Schmidt.</p>",
+  "other": {
+   "A": "<p>The Hamiltonian remains linear; degeneracy only enlarges the freedom to choose a basis in one eigenspace.</p>",
+   "B": "<p>A degenerate eigenvalue has at least two independent eigenvectors by the stated premise.</p>",
+   "D": "<p>Hermiticity keeps the shared eigenvalue real; degeneracy does not make it complex.</p>"
+  }
+ },
+ "MCQ-25": {
+  "answer": "A",
+  "page": 10,
+  "why": "<p>Dimensionality of the retained basis does not determine the particle's spin representation by itself. The same two-state algebra can represent different rotation groups and physical constraints; dimension alone does not determine spin quantum number. Deeper check: Contrast with a spinor analyzer.</p>",
+  "other": {
+   "B": "<p>Sharing a two-dimensional state space does not make photons and material spinors the same particle.</p>",
+   "C": "<p>There is no missing probability: fixed-momentum photons have exactly two physical transverse helicities.</p>",
+   "D": "<p>This reverses the laws: polarization uses full angles, while a spinor uses half angles in amplitudes.</p>"
+  }
+ },
+ "MCQ-26": {
+  "answer": "B",
+  "page": 11,
+  "why": "<p>Use the second column of the matrix; the result is the upper basis ket multiplied by minus i. Reading the second column gives the ket directly; its unit magnitude also confirms that the Pauli action preserves norm. Deeper check: Verify the remaining five sigma actions.</p>",
+  "other": {
+   "A": "<p>The upper-ket destination is right, but the phase sign is opposite to the second matrix column.</p>",
+   "C": "<p>Sigma y flips the basis label, so the output cannot remain the lower ket.</p>",
+   "D": "<p>This keeps the lower ket and merely changes its sign; sigma y instead maps it upward.</p>"
+  }
+ },
+ "MCQ-27": {
+  "answer": "D",
+  "page": 11,
+  "why": "<p>Subtract the reversed product; anticommutation doubles the cyclic result. Because the reversed product is minus the forward product, subtraction adds two identical cyclic terms rather than canceling them. Deeper check: Relate this to noncommuting rotations.</p>",
+  "other": {
+   "A": "<p>This is one cyclic product, not the difference of the two oppositely signed products.</p>",
+   "B": "<p>The factor two is right, but the sign corresponds to reversing the commutator order.</p>",
+   "C": "<p>A zero commutator would claim sigma x and sigma y commute, contrary to their products.</p>"
+  }
+ },
+ "MCQ-28": {
+  "answer": "A",
+  "page": 11,
+  "why": "<p>Hermiticity equates conjugate entries and leaves four real degrees of freedom. A Hermitian matrix is a real vector-space combination of Hermitian Pauli-basis elements; complex coefficients would generally spoil Hermiticity. Deeper check: Compute the coefficients of a supplied matrix.</p>",
+  "other": {
+   "B": "<p>Hermitian matrices have real coefficients in this Hermitian basis, not imaginary ones.</p>",
+   "C": "<p>The three Pauli coefficients are also real; Hermiticity does not privilege only the identity term.</p>",
+   "D": "<p>Off-diagonal entries determine the sigma x and sigma y coefficients rather than making them undefined.</p>"
+  }
+ },
+ "MCQ-29": {
+  "answer": "B",
+  "page": 11,
+  "why": "<p>The two state vectors differ only by a global phase. Every projection amplitude receives the same unit phase, which disappears from its modulus squared in any analyzer basis. Deeper check: Give a situation where an external reference makes an energy difference meaningful.</p>",
+  "other": {
+   "A": "<p>The trace is unchanged, but so are all projective probabilities; this answer is too restrictive.</p>",
+   "C": "<p>Global phase cancels in every measurement basis, not only in the energy basis.</p>",
+   "D": "<p>The two evolutions differ only by a common phase, so observable comparisons do remain unchanged.</p>"
+  }
+ },
+ "MCQ-30": {
+  "answer": "A",
+  "page": 12,
+  "why": "<p>Expanding sigma y gives conjugate imaginary couplings. With only By nonzero, the pair is purely imaginary and opposite in sign while retaining equal magnitude. Deeper check: Diagonalize for a field along y.</p>",
+  "other": {
+   "B": "<p>A nonzero y field produces nonzero imaginary off-diagonal couplings.</p>",
+   "C": "<p>The pair is imaginary with opposite signs, not equal real numbers.</p>",
+   "D": "<p>Complex-conjugate entries have equal magnitudes, so a magnitude difference would violate Hermiticity.</p>"
+  }
+ },
+ "MCQ-31": {
+  "answer": "A",
+  "page": 12,
+  "why": "<p>By definition, column entries are the projections of the operator image. The entry <i>M<sub>ij</sub>=</i>⟨ <i>i|M|j</i>⟩ is precisely component i of the transformed basis ket <i>M|j</i>⟩. Deeper check: Transform one Pauli operator to the x basis.</p>",
+  "other": {
+   "B": "<p>Column entries are amplitudes of an operator image, not probabilities of all possible measurements.</p>",
+   "C": "<p>A general column contains components of one transformed basis ket, not a repeated eigenvalue.</p>",
+   "D": "<p>Complex conjugating a state is unrelated to the definition of an operator's matrix column.</p>"
+  }
+ },
+ "MCQ-32": {
+  "answer": "D",
+  "page": 12,
+  "why": "<p>The projection retains the full row of Hamiltonian couplings. Expanding the ket after projection leaves every j term in row k, including all off-diagonal transition couplings. Deeper check: Repeat in a non-energy basis.</p>",
+  "other": {
+   "A": "<p>Keeping only Hkk discards every off-diagonal coupling into component k.</p>",
+   "B": "<p>This nonlinear probability expression has neither the component Schrödinger form nor the correct units.</p>",
+   "C": "<p>Projection yields an evolution equation for Ck; it does not assert that H annihilates the basis ket.</p>"
+  }
+ },
+ "MCQ-33": {
+  "answer": "B",
+  "page": 13,
+  "why": "<p>Distinct Pauli components anticommute while preserving norm. Their anticommutation changes the operator sign but each ordered product remains unitary, so norms stay fixed. Deeper check: Connect the order to pulse sequencing.</p>",
+  "other": {
+   "A": "<p>Anticommutation makes the reversed product the negative of the original product.</p>",
+   "C": "<p>Both orders are unitary, so reversal changes phase structure rather than norm.</p>",
+   "D": "<p>The reversed sequence remains a valid unitary operation and therefore produces a physical state.</p>"
+  }
+ },
+ "MCQ-34": {
+  "answer": "C",
+  "page": 13,
+  "why": "<p>Relative phase between the two energy components changes transverse expectations. A perpendicular ray contains equal axis-eigenstate weights; their growing phase difference produces circular Bloch motion at the energy-gap frequency. Deeper check: Calculate a transverse analyzer probability.</p>",
+  "other": {
+   "A": "<p>Unitary Bloch motion preserves the vector length; it is angular, not radial.</p>",
+   "B": "<p>A perpendicular state contains both energy eigencomponents, whose changing relative phase moves the Bloch direction.</p>",
+   "D": "<p>A constant Hamiltonian produces deterministic continuous precession, not random pole-to-pole jumps.</p>"
+  }
+ },
+ "MCQ-35": {
+  "answer": "C",
+  "page": 13,
+  "why": "<p>Off-diagonal sigma x changes the two basis labels. Sigma x has off-diagonal entries in the chosen sigma-z basis, so it transfers amplitude between the two inversion-energy labels. Deeper check: Map the Hamiltonian vector.</p>",
+  "other": {
+   "A": "<p>The A sigma z term is diagonal in the chosen inversion-energy basis and therefore does not mix it.</p>",
+   "B": "<p>An identity shift changes only common phase and has no off-diagonal mixing matrix element.</p>",
+   "D": "<p>Normalization is a constraint on states, not a term in the ammonia Hamiltonian.</p>"
+  }
+ },
+ "MCQ-36": {
+  "answer": "B",
+  "page": 14,
+  "why": "<p>The probability is the modulus squared of the projection amplitude. Squaring the x overlap produces Malus's law and automatically gives zero and one at orthogonal and aligned axis limits. Deeper check: Evaluate at thirty degrees.</p>",
+  "other": {
+   "A": "<p>Cosine is the amplitude; a probability requires its absolute square.</p>",
+   "C": "<p>The half-angle law belongs to spin-one-half analyzers, not linear photon polarization.</p>",
+   "D": "<p>A constant one-half result applies to a circular state in a linear basis, not to arbitrary linear axes.</p>"
+  }
+ },
+ "MCQ-37": {
+  "answer": "D",
+  "page": 14,
+  "why": "<p>Large-number event frequencies reproduce the intensity ratio. For many equal-energy photons, expected transmitted energy is photon energy times expected transmitted count, yielding the same intensity fraction. Deeper check: Estimate binomial fluctuations.</p>",
+  "other": {
+   "A": "<p>The beam's energy fraction arises from many whole-photon outcomes, not from splitting each photon.</p>",
+   "B": "<p>Malus's law retains its angle dependence in both the classical intensity and photon statistics.</p>",
+   "C": "<p>The polarizer changes the number transmitted, not the energy carried by each monochromatic photon.</p>"
+  }
+ },
+ "MCQ-38": {
+  "answer": "A",
+  "page": 14,
+  "why": "<p>Its x amplitude has magnitude one over square root of two. Projection onto x selects coefficient one over square root of two; its squared magnitude is therefore exactly one half. Deeper check: Check the y probability.</p>",
+  "other": {
+   "B": "<p>Unit x probability would describe x-linear polarization, whereas right circular has equal x and y weights.</p>",
+   "C": "<p>The right-circular ket has a nonzero x coefficient of magnitude one over square root of two.</p>",
+   "D": "<p>One quarter comes from squaring one-half; the actual x amplitude magnitude is one over square root of two.</p>"
+  }
+ },
+ "MCQ-39": {
+  "answer": "D",
+  "page": 15,
+  "why": "<p>A two-dimensional polarization space needs two orthonormal states. Two normalized orthogonal states in a two-dimensional transverse space are automatically complete and reconstruct both x and y kets. Deeper check: Write the inverse basis relations.</p>",
+  "other": {
+   "A": "<p>Circular polarization is a valid single-photon basis, not merely a classical description.</p>",
+   "B": "<p>Fixed-momentum photons have only two physical transverse states, so no longitudinal ket is required.</p>",
+   "C": "<p>One photon already has the two-dimensional polarization space spanned by these helicity kets.</p>"
+  }
+ },
+ "MCQ-40": {
+  "answer": "C",
+  "page": 15,
+  "why": "<p>Relative, not common, phase fixes the linear axis. The opposite helicity phases change their difference by twice the frame angle, exactly encoding the rotated linear-polarization label. Deeper check: Rotate by ninety degrees.</p>",
+  "other": {
+   "A": "<p>Each helicity's phase is global alone, but their difference changes interference rather than becoming a probability.</p>",
+   "B": "<p>Rotating transverse coordinates cannot create a forbidden longitudinal photon mode.</p>",
+   "D": "<p>Opposite unit phases preserve the total norm of the coherent superposition.</p>"
+  }
+ },
+ "MCQ-41": {
+  "answer": "A",
+  "page": 15,
+  "why": "<p>A strangeness-changing decay is excluded from the fast strong channel. The initial kaon carries plus-one strangeness while both pions carry zero, so the final state differs by one unit. Deeper check: Audit a supplied reaction.</p>",
+  "other": {
+   "B": "<p>Neutral-kaon decay to a positive and negative pion conserves total electric charge.</p>",
+   "C": "<p>Pions have baryon number zero, so baryon classification does not explain the forbidden strong decay.</p>",
+   "D": "<p>The kaon has ample rest energy; the relevant selection rule is the strangeness change.</p>"
+  }
+ },
+ "MCQ-42": {
+  "answer": "C",
+  "page": 16,
+  "why": "<p>The lambda contributes minus one, so the kaon must contribute plus one. The lambda's minus-one strangeness requires a plus-one kaon partner to retain the initial zero total in a strong reaction. Deeper check: Track later conversion.</p>",
+  "other": {
+   "A": "<p>Lambda and anti-kaon would have total strangeness minus two, not the initial value zero.</p>",
+   "B": "<p>Associated strong production prepares a definite correlated flavor tag, not an incoherent neutral-kaon mixture.</p>",
+   "D": "<p>Neutral-kaon associated production is allowed when the companion particle balances strangeness.</p>"
+  }
+ },
+ "MCQ-43": {
+  "answer": "C",
+  "page": 16,
+  "why": "<p>Inverting the basis equations gives amplitudes one over square root of two with a definite relative phase. Inverting the two definitions yields coefficients one over square root of two with a fixed common preparation phase, so interference is retained. Deeper check: Explain why coherence matters.</p>",
+  "other": {
+   "A": "<p>Inverting the basis relation shows K zero contains both K1 and K2 with equal amplitudes.</p>",
+   "B": "<p>K zero is not the difference eigenstate alone; it needs the sum eigenstate as well.</p>",
+   "D": "<p>Replacing the coherent superposition by a mixture removes the relative phase that later produces flavor oscillation.</p>"
+  }
+ },
+ "MCQ-44": {
+  "answer": "B",
+  "page": 16,
+  "why": "<p>Absolute squaring removes the phase and doubles the real decay exponent. The phase has unit magnitude and disappears, while the attenuation magnitude squared produces the exponent minus two beta t. Deeper check: Relate beta to mean lifetime.</p>",
+  "other": {
+   "A": "<p>Survival is the squared amplitude, so the exponent must be minus two beta t.</p>",
+   "C": "<p>Positive two beta t would make a decaying component grow without bound.</p>",
+   "D": "<p>The alpha phase cancels on squaring one eigencomponent, while beta determines its survival.</p>"
+  }
+ },
+ "MCQ-45": {
+  "answer": "D",
+  "page": 16,
+  "why": "<p>The complete system evolves unitarily even when a subsystem loses norm. Including decay products restores a closed Hilbert space in which the total ket evolves unitarily and total probability stays one. Deeper check: Compare conditional and unconditional probabilities.</p>",
+  "other": {
+   "A": "<p>Renormalizing survivors gives a conditional distribution and hides, rather than restores, decay probability.</p>",
+   "B": "<p>Negative beta would amplify the retained state and contradict the observed loss.</p>",
+   "C": "<p>Removing the imaginary part erases decay from the model instead of accounting for its products.</p>"
+  }
+ },
+ "MCQ-46": {
+  "answer": "C",
+  "page": 17,
+  "why": "<p>With no decay, the real eigenvalue difference continues to generate phase interference. With beta zero, the two magnitudes remain fixed while alpha changes their relative phase, producing reversible flavor oscillation. Deeper check: Find the first nonzero short-time term.</p>",
+  "other": {
+   "A": "<p>Setting beta to zero removes attenuation rather than producing exponential growth.</p>",
+   "B": "<p>Alpha still supplies a relative phase, so the flavor probabilities continue to vary in time.</p>",
+   "D": "<p>Unitary two-state conversion oscillates and reverses; it is not immediate or permanent.</p>"
+  }
+ },
+ "MCQ-47": {
+  "answer": "C",
+  "page": 17,
+  "why": "<p>The root alone does not specify the state's components. The energy root fixes only a null space; normalization and component ratios are supplied by solving the corresponding homogeneous equations. Deeper check: Handle a repeated root.</p>",
+  "other": {
+   "A": "<p>A probability is dimensionless and cannot replace the eigenvector associated with an energy root.</p>",
+   "B": "<p>The given Hamiltonian is retained; one solves its null space rather than inventing a new generator.</p>",
+   "D": "<p>The trace constrains the sum of eigenvalues but does not determine the state components.</p>"
+  }
+ },
+ "MCQ-48": {
+  "answer": "B",
+  "page": 17,
+  "why": "<p>Subtracting the two matrix-element equations yields the energy difference times overlap equals zero. Evaluating one cross matrix element from the left and right gives the energy difference times overlap, which must vanish. Deeper check: Prove the result explicitly.</p>",
+  "other": {
+   "A": "<p>Distinct-energy eigenstates of a Hermitian operator are orthogonal and therefore cannot be identical.</p>",
+   "C": "<p>Orthogonality follows without any requirement that the two energy values average to zero.</p>",
+   "D": "<p>Each eigenstate can and should be normalized; unequal energies impose an overlap condition, not a norm failure.</p>"
+  }
+ },
+ "MCQ-49": {
+  "answer": "C",
+  "page": 18,
+  "why": "<p>Basis freedom permits an orthonormal choice without changing the shared energy. Gram-Schmidt remains inside the shared eigenspace, while a commuting observable can add labels by diagonalizing its restriction there. Deeper check: Apply Gram-Schmidt.</p>",
+  "other": {
+   "A": "<p>Changing Hamiltonian entries changes the physical problem rather than choosing a basis within its eigenspace.</p>",
+   "B": "<p>Discarding an independent vector loses completeness in the degenerate subspace.</p>",
+   "D": "<p>Infinite norms are not acceptable states and do nothing to make vectors orthogonal.</p>"
+  }
+ },
+ "MCQ-50": {
+  "answer": "A",
+  "page": 18,
+  "why": "<p>Vector polarization projections give cosine of the full transverse angle. A transverse vector projected onto another transverse axis gives cosine of their full geometric separation before the Born-rule square. Deeper check: Contrast with a spinor analyzer.</p>",
+  "other": {
+   "B": "<p>Half angles occur in spin-one-half rotation amplitudes, not in Malus's linear-polarizer amplitude.</p>",
+   "C": "<p>Doubling the geometric angle would give the wrong periodicity for vector polarization.</p>",
+   "D": "<p>The projection of two transverse axes necessarily depends on their geometric angle.</p>"
+  }
+ },
+ "FRQ-01": {
+  "page": 19,
+  "why": "<p><b>(a)</b> Matching <i>((h<sub>0</sub>+h<sub>z</sub>,h<sub>x</sub>-ih<sub>y</sub>),(h<sub>x</sub>+ih<sub>y</sub>,h<sub>0</sub>-h<sub>z</sub>))</i> to the supplied matrix gives <i>h<sub>0</sub>=1 eV</i>, <i>h<sub>x</sub>=1 eV</i>, <i>h<sub>y</sub>=2 eV</i>, and <i>h<sub>z</sub>=2 eV</i>. All are real, as required because both the Pauli basis matrices and <i>H</i> are Hermitian.</p><p><b>(b)</b> The diagonal entries are <i>h<sub>0</sub>+h<sub>z</sub>=3 eV</i> and <i>h<sub>0</sub>-h<sub>z</sub>=-1 eV</i>. The upper off-diagonal entry is <i>h<sub>x</sub>-ih<sub>y</sub>=(1-2i) eV</i>, while the lower entry is its conjugate <i>(1+2i) eV</i>. Thus the reconstruction exactly returns the measured matrix.</p><p><b>(c)</b> With <b><i>h</i></b> <i>=(1,2,2) eV</i>, the identity <i>(</i> <b><i>h</i></b> <i>·</i> <b><i>σ</i></b> <i>)<sup>2</sup>=|</i> <b><i>h</i></b> <i>|<sup>2</sup>I</i> gives <i>|</i> <b><i>h</i></b> <i>|=3 eV</i>. Therefore <i>E<sub>±</sub>=h<sub>0</sub>±|</i> <b><i>h</i></b> <i>|</i>, so the two energies are <i>4 eV</i> and <i>-2 eV</i>. Their sum also equals the trace, <i>2 eV</i>.</p><p><b>(d)</b> The transformed representation is <i>H'=U</i><sup>†</sup> <i>HU</i> with <i>U=((1,0),(0,e<sup>iπ/3</sup>))</i>. Hence <i>H'<sub>12</sub>=e<sup>iπ/3</sup>(1-2i) eV</i> and <i>H'<sub>21</sub>=(H'<sub>12</sub>)<sup>*</sup></i>; the diagonal entries stay fixed. The trace, determinant, eigenvalues, and all consistently transformed transition probabilities are invariant. Only the coordinate components <i>h<sub>x</sub>,h<sub>y</sub></i> rotate under the rephasing.</p>",
+  "review": "<ul><li><b>Part (a), 3 points:</b> 1 point for identifying the state space; 1 point for the requested setup; 1 point for the explicit result in Pauli-basis reconstruction.</li><li><b>Part (b), 3 points:</b> 1 point for a valid starting equation; 1 point for correct complex or matrix algebra; 1 point for the derived result in Pauli-basis reconstruction.</li><li><b>Part (c), 3 points:</b> 1 point for the calculation; 1 point for a normalization, dimensions, or probability check; 1 point for the physical interpretation in Pauli-basis reconstruction.</li><li><b>Part (d), 3 points:</b> 1 point for implementing the changed condition; 1 point for a justified consequence; 1 point for a limitation or experimental diagnostic in Pauli-basis reconstruction.</li></ul><h4>Acceptable alternatives</h4><p>Solving the ordinary characteristic polynomial earns full credit if the same two energies and unit checks are shown. An equivalent convention, basis, diagram, or normalized representation earns full credit when it is declared and used consistently.</p><h4>Common errors</h4><p>Typical errors are using the upper off-diagonal imaginary part with the wrong sign, omitting electron-volts from the coefficients, or treating a basis rephasing as a changed experiment.</p>"
+ },
+ "FRQ-02": {
+  "page": 20,
+  "why": "<p><b>(a)</b> For <i>|+z</i>⟩, <i>X</i> first gives <i>|-z</i>⟩ and then <i>Y|-z</i>⟩<i>=-i|+z</i>⟩. For <i>|-z</i>⟩, <i>X</i> gives <i>|+z</i>⟩ and <i>Y|+z</i>⟩<i>=i|-z</i>⟩. Thus sequence A is <i>YX=-iZ</i>, including its action on both columns.</p><p><b>(b)</b> Sequence B gives <i>XY|+z</i>⟩<i>=i|+z</i>⟩ and <i>XY|-z</i>⟩<i>=-i|-z</i>⟩, so <i>XY=iZ=-YX</i>. The isolated output rays for a z eigenstate differ only by a global sign, but that sign becomes relative phase when a coherent reference arm is retained.</p><p><b>(c)</b> Using <i>XY=iZ</i> and <i>YX=-iZ</i>, the commutator is <i>[X,Y]=XY-YX=2iZ</i>. Their anticommutator is <i>{X,Y}=XY+YX=0</i>. The nonzero commutator captures order sensitivity, whereas the zero anticommutator states that distinct Pauli components anticommute.</p><p><b>(d)</b> With sequence A, the signal arm is <i>-i|+z</i>⟩, so the bright amplitude is <i>(i-i)|+z</i>⟩<i>/2=0</i> and its probability is zero. With sequence B, the signal arm is <i>i|+z</i>⟩, so the amplitude is <i>i|+z</i>⟩ and the probability is one. The reference converts an otherwise global sign into an observable path-relative phase.</p>",
+  "review": "<ul><li><b>Part (a), 3 points:</b> 1 point for identifying the state space; 1 point for the requested setup; 1 point for the explicit result in Pauli products and pulse order.</li><li><b>Part (b), 3 points:</b> 1 point for a valid starting equation; 1 point for correct complex or matrix algebra; 1 point for the derived result in Pauli products and pulse order.</li><li><b>Part (c), 3 points:</b> 1 point for the calculation; 1 point for a normalization, dimensions, or probability check; 1 point for the physical interpretation in Pauli products and pulse order.</li><li><b>Part (d), 3 points:</b> 1 point for implementing the changed condition; 1 point for a justified consequence; 1 point for a limitation or experimental diagnostic in Pauli products and pulse order.</li></ul><h4>Acceptable alternatives</h4><p>A direct two-by-two matrix multiplication is equivalent to the basis-ket calculation. An equivalent convention, basis, diagram, or normalized representation earns full credit when it is declared and used consistently.</p><h4>Common errors</h4><p>Common errors are reading products left to right, confusing a global sign in one isolated arm with a relative interferometric phase, or forgetting the factor of two in the commutator.</p>"
+ },
+ "FRQ-03": {
+  "page": 20,
+  "why": "<p><b>(a)</b> Expansion gives <i>H=-μ B((cosθ,e<sup>−iφ</sup>sinθ),(e<sup>iφ</sup>sinθ,-cosθ))</i>. The off-diagonal entries are complex conjugates and both diagonal entries are real, so <i>H=H</i><sup>†</sup>. Every entry has energy units because <i>μ B</i> is an energy.</p><p><b>(b)</b> Since <i>(</i> <b><i>n</i></b> <i>·</i> <b><i>σ</i></b> <i>)<sup>2</sup>=I</i>, that operator has eigenvalues <i>s=±1</i>. The Hamiltonian energies are therefore <i>E<sub>s</sub>=-μ Bs</i>: <i>|</i> <b><i>n</i></b> <i>,+</i>⟩ has energy <i>-μ B</i>, and the orthogonal <i>|</i> <b><i>n</i></b> <i>,-</i>⟩ has energy <i>+μ B</i>. The gap is <i>2μ B</i>.</p><p><b>(c)</b> One normalized convention is <i>|</i> <b><i>n</i></b> <i>,+</i>⟩<i>=cos(θ/2)|+z</i>⟩<i>+e<sup>iφ</sup>sin(θ/2)|-z</i>⟩ and <i>|</i> <b><i>n</i></b> <i>,-</i>⟩<i>=-e<sup>−iφ</sup>sin(θ/2)|+z</i>⟩<i>+cos(θ/2)|-z</i>⟩. Direct inner products give unit norms and zero overlap, and acting with <i>H</i> supplies the stated energies.</p><p><b>(d)</b> Field reversal sends <b><i>n</i></b> to <i>-</i> <b><i>n</i></b> and changes <i>H</i> to <i>-H</i>. The unordered spectrum remains <i>{-μ B,+μ B}</i> and the gap magnitude is unchanged, but the laboratory ray that was aligned with the old field becomes antialigned with the new field. Thus the energy labels attached to fixed rays interchange.</p>",
+  "review": "<ul><li><b>Part (a), 3 points:</b> 1 point for identifying the state space; 1 point for the requested setup; 1 point for the explicit result in Magnetic Hamiltonian audit.</li><li><b>Part (b), 3 points:</b> 1 point for a valid starting equation; 1 point for correct complex or matrix algebra; 1 point for the derived result in Magnetic Hamiltonian audit.</li><li><b>Part (c), 3 points:</b> 1 point for the calculation; 1 point for a normalization, dimensions, or probability check; 1 point for the physical interpretation in Magnetic Hamiltonian audit.</li><li><b>Part (d), 3 points:</b> 1 point for implementing the changed condition; 1 point for a justified consequence; 1 point for a limitation or experimental diagnostic in Magnetic Hamiltonian audit.</li></ul><h4>Acceptable alternatives</h4><p>An equivalent eigenket phase convention is correct when both components and labels are used consistently. An equivalent convention, basis, diagram, or normalized representation earns full credit when it is declared and used consistently.</p><h4>Common errors</h4><p>Typical mistakes are giving identical complex off-diagonal entries, assigning the lower energy to the wrong field alignment, or using full angles instead of spinor half-angles.</p>"
+ },
+ "FRQ-04": {
+  "page": 21,
+  "why": "<p><b>(a)</b> Starting with <i>i</i>ℏ<i>(d(C)/dt)<sub>i</sub>=Σ<sub>j</sub>H<sub>ij</sub>C<sub>j</sub></i>, multiply by <i>|i</i>⟩ and sum over i. The left side becomes <i>i</i>ℏ<i>|(d(ψ)/dt)</i>⟩ because the basis is fixed. Inserting <i>Σ<sub>i</sub>|i</i>⟩⟨ <i>i|=I</i> on the right gives <i>i</i>ℏ<i>|(d(ψ)/dt)</i>⟩<i>=H|ψ</i>⟩.</p><p><b>(b)</b> Left multiplication by ⟨ <i>k|</i> gives <i>i</i>ℏ⟨ <i>k|(d(ψ)/dt)</i>⟩<i>=</i>⟨ <i>k|H|ψ</i>⟩. Expanding <i>|ψ</i>⟩<i>=Σ<sub>j</sub>|j</i>⟩ <i>C<sub>j</sub></i> yields <i>i</i>ℏ<i>(d(C)/dt)<sub>k</sub>=Σ<sub>j</sub>H<sub>kj</sub>C<sub>j</sub></i>. No coupling may be discarded unless the corresponding matrix element is actually zero.</p><p><b>(c)</b> Differentiate <i>C=W</i><sup>†</sup><i>|ψ</i>⟩, substitute the physical Schrödinger equation, and use <i>|ψ</i>⟩<i>=WC</i>. The result is <i>i</i>ℏ<i>(d(C)/dt)=H<sub>moving</sub>C</i>, where <i>H<sub>moving</sub>=W</i><sup>†</sup> <i>HW-i</i>ℏ <i>W</i><sup>†</sup><i>(d(W)/dt)</i>. The second term is the connection generated solely by motion of the coordinate basis.</p><p><b>(d)</b> For <i>H=0</i> and the supplied rotation, <i>W</i><sup>†</sup><i>(d(W)/dt)=-iωσ<sub>z</sub>/2</i>, so <i>H<sub>moving</sub>=-</i>ℏ<i>ωσ<sub>z</sub>/2</i>. A physically constant ket has moving components <i>C(t)=e<sup>iω tσ</sup><sub>z</sub><sup>/2</sup>C(0)</i>. Their phases change because the axes rotate, not because the zero physical Hamiltonian drives the system.</p>",
+  "review": "<ul><li><b>Part (a), 3 points:</b> 1 point for identifying the state space; 1 point for the requested setup; 1 point for the explicit result in From components to a moving basis.</li><li><b>Part (b), 3 points:</b> 1 point for a valid starting equation; 1 point for correct complex or matrix algebra; 1 point for the derived result in From components to a moving basis.</li><li><b>Part (c), 3 points:</b> 1 point for the calculation; 1 point for a normalization, dimensions, or probability check; 1 point for the physical interpretation in From components to a moving basis.</li><li><b>Part (d), 3 points:</b> 1 point for implementing the changed condition; 1 point for a justified consequence; 1 point for a limitation or experimental diagnostic in From components to a moving basis.</li></ul><h4>Acceptable alternatives</h4><p>A derivation using coordinate matrices rather than kets is acceptable if the connection sign is checked with the supplied example. An equivalent convention, basis, diagram, or normalized representation earns full credit when it is declared and used consistently.</p><h4>Common errors</h4><p>Frequent errors are differentiating only the coefficients when the basis moves, reversing W and W dagger, or interpreting coordinate phase as physical energy exchange.</p>"
+ },
+ "FRQ-05": {
+  "page": 22,
+  "why": "<p><b>(a)</b> Writing <i>a=√(3)/2</i> and <i>b=i/2</i>, the matrix columns give <i>σ<sub>x</sub>|ψ</i>⟩<i>=(i/2)|+z</i>⟩<i>+(√(3)/2)|-z</i>⟩, <i>σ<sub>y</sub>|ψ</i>⟩<i>=(1/2)|+z</i>⟩<i>+(i√(3)/2)|-z</i>⟩, and <i>σ<sub>z</sub>|ψ</i>⟩<i>=(√(3)/2)|+z</i>⟩<i>-(i/2)|-z</i>⟩.</p><p><b>(b)</b> The product identities give <i>σ<sub>x</sub>σ<sub>y</sub>=iσ<sub>z</sub></i> and <i>σ<sub>y</sub>σ<sub>x</sub>=-iσ<sub>z</sub></i>. Therefore the two requested outputs are respectively <i>i[(√(3)/2)|+z</i>⟩<i>-(i/2)|-z</i>⟩<i>]</i> and its negative. Their norms remain one, but their relative signs exhibit the noncommuting order.</p><p><b>(c)</b> For amplitudes a and b, the expectations are <i>2Re(a<sup>*</sup>b)</i>, <i>2Im(a<sup>*</sup>b)</i>, and <i>|a|<sup>2</sup>-|b|<sup>2</sup></i>. Here <i>a<sup>*</sup>b=i√(3)/4</i>, so ⟨<i>σ<sub>x</sub></i>⟩<i>=0</i>, ⟨<i>σ<sub>y</sub></i>⟩<i>=√(3)/2</i>, and ⟨<i>σ<sub>z</sub></i>⟩<i>=1/2</i>. Every result is real, as a Hermitian observable requires.</p><p><b>(d)</b> The norm is <i>3/4+1/4=1</i>. The Bloch vector satisfies <i>0<sup>2</sup>+(√(3)/2)<sup>2</sup>+(1/2)<sup>2</sup>=1</i>, confirming a pure normalized state. Since <i>cosθ=1/2</i>, <i>θ=π/3</i>; because x is zero and y is positive, <i>φ=π/2</i>. Substitution in the chapter spinor reproduces the given relative phase.</p>",
+  "review": "<ul><li><b>Part (a), 3 points:</b> 1 point for identifying the state space; 1 point for the requested setup; 1 point for the explicit result in Operator action and Bloch expectations.</li><li><b>Part (b), 3 points:</b> 1 point for a valid starting equation; 1 point for correct complex or matrix algebra; 1 point for the derived result in Operator action and Bloch expectations.</li><li><b>Part (c), 3 points:</b> 1 point for the calculation; 1 point for a normalization, dimensions, or probability check; 1 point for the physical interpretation in Operator action and Bloch expectations.</li><li><b>Part (d), 3 points:</b> 1 point for implementing the changed condition; 1 point for a justified consequence; 1 point for a limitation or experimental diagnostic in Operator action and Bloch expectations.</li></ul><h4>Acceptable alternatives</h4><p>Computing expectations through explicit matrix multiplication is fully equivalent to the amplitude formulas. An equivalent convention, basis, diagram, or normalized representation earns full credit when it is declared and used consistently.</p><h4>Common errors</h4><p>Common mistakes include omitting the complex conjugate on a, using the wrong sign for sigma y, or confusing unit ket norm with each Pauli expectation having unit magnitude.</p>"
+ },
+ "FRQ-06": {
+  "page": 23,
+  "why": "<p><b>(a)</b> The off-diagonal element is ⟨<i>2|U<sub>δ t</sub>|1</i>⟩<i>=-igδ t/</i>ℏ. Thus the leading transition probability is <i>g<sup>2</sup>δ t<sup>2</sup>/</i>ℏ<i><sup>2</sup></i>. There is no first-order probability even though the transition amplitude is first order; squaring is essential and also keeps the result dimensionless.</p><p><b>(b)</b> Because H is Hermitian, <i>U<sub>δ t</sub></i><sup>†</sup> <i>U<sub>δ t</sub>=(I+iHδ t/</i>ℏ<i>)(I-iHδ t/</i>ℏ<i>)=I+H<sup>2</sup>δ t<sup>2</sup>/</i>ℏ<i><sup>2</sup></i>. Hence norm is preserved through first order, while the truncated propagator has a second-order error. Here <i>H<sup>2</sup>=(Δ<sup>2</sup>+g<sup>2</sup>)I</i>.</p><p><b>(c)</b> Let <i>Ω=√(Δ<sup>2</sup>+g<sup>2</sup>)</i>, which has energy units. Since <i>H<sup>2</sup>=Ω<sup>2</sup>I</i>, the exponential is <i>U(t)=cos(Ω t/</i>ℏ<i>)I-isin(Ω t/</i>ℏ<i>)H/Ω</i>. Multiplying by its adjoint gives I exactly, unlike the first-order truncation.</p><p><b>(d)</b> For <i>N=</i>⟨<i>ψ|ψ</i>⟩, the effective Schrödinger equation gives <i>dN/dt=(i/</i>ℏ<i>)</i>⟨ <i>H<sub>eff</sub></i><sup>†</sup><i>-H<sub>eff</sub></i>⟩<i>=-Γ|C<sub>2</sub>|<sup>2</sup></i>. Retained norm therefore decreases only in proportion to the population occupying the lossy second state; the missing probability belongs to omitted channels.</p>",
+  "review": "<ul><li><b>Part (a), 3 points:</b> 1 point for identifying the state space; 1 point for the requested setup; 1 point for the explicit result in Short-time unitarity and loss.</li><li><b>Part (b), 3 points:</b> 1 point for a valid starting equation; 1 point for correct complex or matrix algebra; 1 point for the derived result in Short-time unitarity and loss.</li><li><b>Part (c), 3 points:</b> 1 point for the calculation; 1 point for a normalization, dimensions, or probability check; 1 point for the physical interpretation in Short-time unitarity and loss.</li><li><b>Part (d), 3 points:</b> 1 point for implementing the changed condition; 1 point for a justified consequence; 1 point for a limitation or experimental diagnostic in Short-time unitarity and loss.</li></ul><h4>Acceptable alternatives</h4><p>Any algebraically equivalent exponential using the unit vector proportional to (g,0,Delta) is acceptable. An equivalent convention, basis, diagram, or normalized representation earns full credit when it is declared and used consistently.</p><h4>Common errors</h4><p>Typical errors are treating a first-order amplitude as a first-order probability, demanding exact unitarity from a truncated Taylor polynomial, or renormalizing away the open-system loss.</p>"
+ },
+ "FRQ-07": {
+  "page": 24,
+  "why": "<p><b>(a)</b> The matrices are <i>R<sub>y</sub>(π/2)=(I-iσ<sub>y</sub>)/√(2)</i> and <i>R<sub>z</sub>(π)=-iσ<sub>z</sub></i>. Chronological order places the later operation on the left, so the first-run propagator is <i>R<sub>z</sub>(π)R<sub>y</sub>(π/2)</i>. Each factor is unitary and uses half the Bloch rotation angle.</p><p><b>(b)</b> The y pulse gives <i>R<sub>y</sub>(π/2)|+z</i>⟩<i>=(|+z</i>⟩<i>+|-z</i>⟩<i>)/√(2)=|+x</i>⟩. The z pulse then gives <i>-i(|+z</i>⟩<i>-|-z</i>⟩<i>)/√(2)=-i|-x</i>⟩. The factor minus i is global, while the minus-x ray fixes the analyzer statistics.</p><p><b>(c)</b> Projection onto the x basis gives <i>P(+x)=0</i> and <i>P(-x)=1</i>. Projection onto either z ket has amplitude magnitude <i>1/√(2)</i>, so <i>P(+z)=P(-z)=1/2</i>. Both analyzer distributions normalize independently, and the second distribution reflects the transverse final Bloch direction.</p><p><b>(d)</b> In reversed order, <i>R<sub>z</sub>(π)|+z</i>⟩<i>=-i|+z</i>⟩, followed by the y pulse, so the final ket is <i>-i|+x</i>⟩. Consequently <i>P(+x)=1</i> and <i>P(-x)=0</i>, exactly opposite to the first run. Nonparallel rotations do not commute, even though each pulse separately preserves norm.</p>",
+  "review": "<ul><li><b>Part (a), 3 points:</b> 1 point for identifying the state space; 1 point for the requested setup; 1 point for the explicit result in Fully specified pulse sequence.</li><li><b>Part (b), 3 points:</b> 1 point for a valid starting equation; 1 point for correct complex or matrix algebra; 1 point for the derived result in Fully specified pulse sequence.</li><li><b>Part (c), 3 points:</b> 1 point for the calculation; 1 point for a normalization, dimensions, or probability check; 1 point for the physical interpretation in Fully specified pulse sequence.</li><li><b>Part (d), 3 points:</b> 1 point for implementing the changed condition; 1 point for a justified consequence; 1 point for a limitation or experimental diagnostic in Fully specified pulse sequence.</li></ul><h4>Acceptable alternatives</h4><p>A Bloch-sphere rotation solution is acceptable if it reproduces the same rays and explicitly respects chronological order. An equivalent convention, basis, diagram, or normalized representation earns full credit when it is declared and used consistently.</p><h4>Common errors</h4><p>Common errors are using full angles in the spinor exponential, putting the first pulse on the left, or treating the final global factor minus i as an analyzer-dependent phase.</p>"
+ },
+ "FRQ-08": {
+  "page": 25,
+  "why": "<p><b>(a)</b> The selected inversion-energy pair defines the representative z axis, while electric-field mixing defines the representative x axis. These are coordinates in a two-state space, not literal laboratory directions of the molecule. The term <i>E<sub>0</sub>I</i> shifts both energies equally and gives only a global phase in isolated doublet probabilities.</p><p><b>(b)</b> The traceless part has magnitude <i>Ω<sub>s</sub></i>, so <i>E<sub>±</sub>=E<sub>0</sub>±Ω<sub>s</sub></i>. With the positive eigenaxis <i>(sinθ<sub>s</sub>,0,cosθ<sub>s</sub>)</i>, one may use <i>|+<sub>s</sub></i>⟩<i>=cos(θ<sub>s</sub>/2)|+z</i>⟩<i>+sin(θ<sub>s</sub>/2)|-z</i>⟩ and <i>|-<sub>s</sub></i>⟩<i>=-sin(θ<sub>s</sub>/2)|+z</i>⟩<i>+cos(θ<sub>s</sub>/2)|-z</i>⟩.</p><p><b>(c)</b> The level gap is <i>2Ω<sub>s</sub></i>, so resonance occurs near <i>ω=2Ω<sub>s</sub>/</i>ℏ. In the static eigenbasis, <i>σ<sub>x</sub>=sinθ<sub>s</sub>σ<sub>z'</sub>+cosθ<sub>s</sub>σ<sub>x'</sub></i>; therefore the component that drives transitions has energy scale <i>μδEcosθ<sub>s</sub></i>, while the longitudinal component mainly modulates phase.</p><p><b>(d)</b> At <i>E<sub>s</sub>=0</i>, <i>θ<sub>s</sub>=0</i>, the eigenstates are the inversion-energy basis and the drive is fully transverse. For <i>|μE<sub>s</sub>|&gt;&gt;|A|</i>, the eigenaxis approaches representative x and the same x-directed drive becomes mostly longitudinal. Strong driving can couple other rotational or vibrational levels, while collisions or environmental fields can dephase the doublet; either effect invalidates ideal coherent two-level motion.</p>",
+  "review": "<ul><li><b>Part (a), 3 points:</b> 1 point for identifying the state space; 1 point for the requested setup; 1 point for the explicit result in Ammonia as a controlled pseudospin.</li><li><b>Part (b), 3 points:</b> 1 point for a valid starting equation; 1 point for correct complex or matrix algebra; 1 point for the derived result in Ammonia as a controlled pseudospin.</li><li><b>Part (c), 3 points:</b> 1 point for the calculation; 1 point for a normalization, dimensions, or probability check; 1 point for the physical interpretation in Ammonia as a controlled pseudospin.</li><li><b>Part (d), 3 points:</b> 1 point for implementing the changed condition; 1 point for a justified consequence; 1 point for a limitation or experimental diagnostic in Ammonia as a controlled pseudospin.</li></ul><h4>Acceptable alternatives</h4><p>Changing the overall signs of both eigenkets is acceptable; the energy labels and mixing angle must remain consistent. An equivalent convention, basis, diagram, or normalized representation earns full credit when it is declared and used consistently.</p><h4>Common errors</h4><p>Typical errors are calling representative axes molecular orientation, using the static energy scale itself instead of twice that scale for the gap, or forgetting that a drive parallel to the static eigenaxis does not efficiently cause transitions.</p>"
+ },
+ "FRQ-09": {
+  "page": 25,
+  "why": "<p><b>(a)</b> After the first successful event the state is <i>|30<sup>°</sup></i>⟩; after the second it is <i>|60<sup>°</sup></i>⟩; after the third it is <i>|90<sup>°</sup></i>⟩<i>=|y</i>⟩, up to irrelevant global phases. Each sheet is both a measurement and a new preparation, so later projections use the immediately preceding transmitted state.</p><p><b>(b)</b> Each consecutive axis difference is <i>30<sup>°</sup></i>, including the initial x-to-thirty-degree step. Thus every conditional amplitude is <i>cos30<sup>°</sup>=√(3)/2</i>, and every conditional probability is <i>3/4</i>. These are conditional on the photon having survived all earlier sheets.</p><p><b>(c)</b> The total probability is the product of the conditional probabilities: <i>P=(3/4)<sup>3</sup>=27/64</i>. Equivalently, the coherent amplitude along the one surviving transmitted branch is <i>(√(3)/2)<sup>3</sup></i>, whose square is <i>27/64</i>. The result lies between zero and one and decreases with each filter.</p><p><b>(d)</b> With only crossed x and y sheets, <i>|</i>⟨ <i>y|x</i>⟩<i>|<sup>2</sup>=0</i>. With a forty-five-degree sheet, the two conditional probabilities are each <i>cos<sup>2</sup>45<sup>°</sup>=1/2</i>, so total transmission is <i>1/4</i>. The intermediate measurement changes the state; it does not reveal a hidden classical polarization already possessed by the photon.</p>",
+  "review": "<ul><li><b>Part (a), 3 points:</b> 1 point for identifying the state space; 1 point for the requested setup; 1 point for the explicit result in Sequential linear polarizers.</li><li><b>Part (b), 3 points:</b> 1 point for a valid starting equation; 1 point for correct complex or matrix algebra; 1 point for the derived result in Sequential linear polarizers.</li><li><b>Part (c), 3 points:</b> 1 point for the calculation; 1 point for a normalization, dimensions, or probability check; 1 point for the physical interpretation in Sequential linear polarizers.</li><li><b>Part (d), 3 points:</b> 1 point for implementing the changed condition; 1 point for a justified consequence; 1 point for a limitation or experimental diagnostic in Sequential linear polarizers.</li></ul><h4>Acceptable alternatives</h4><p>Multiplying conditional probabilities or multiplying the surviving-branch amplitudes before squaring are both valid here. An equivalent convention, basis, diagram, or normalized representation earns full credit when it is declared and used consistently.</p><h4>Common errors</h4><p>Common errors are projecting the final y sheet directly onto the original x state after intermediate preparations, adding conditional probabilities, or interpreting 27/64 as a fractional photon.</p>"
+ },
+ "FRQ-10": {
+  "page": 26,
+  "why": "<p><b>(a)</b> Adding and subtracting the definitions gives <i>|x</i>⟩<i>=(|R</i>⟩<i>+|L</i>⟩<i>)/√(2)</i> and <i>|y</i>⟩<i>=-i(|R</i>⟩<i>-|L</i>⟩<i>)/√(2)</i>. These inverse relations are normalized and preserve ⟨ <i>R|L</i>⟩<i>=0</i>; the relative imaginary sign is essential.</p><p><b>(b)</b> Substitution in the linear basis gives ⟨ <i>x|ψ<sub>δ</sub></i>⟩<i>=(1+e<sup>iδ</sup>)/2</i> and ⟨ <i>y|ψ<sub>δ</sub></i>⟩<i>=i(1-e<sup>iδ</sup>)/2</i>. Both are coherent sums of the two helicity paths. Squaring the helicity probabilities separately before the linear analyzer would lose the phase dependence.</p><p><b>(c)</b> The probabilities are <i>P<sub>x</sub>=cos<sup>2</sup>(δ/2)</i> and <i>P<sub>y</sub>=sin<sup>2</sup>(δ/2)</i>, which sum to one. At delta zero the ray is x-linear; at delta pi over two it is linear at forty-five degrees up to a global phase; at delta pi it is y-linear up to phase. Equal helicity magnitudes therefore encode a rotating linear axis through their relative phase.</p><p><b>(d)</b> Multiplying both helicity coefficients by <i>e<sup>iγ</sup></i> multiplies every analyzer amplitude by the same phase and leaves probabilities unchanged; gamma is global. Changing delta alters the phase of L relative to R and changes x-y counts, so delta is observable. Only a coherent comparison makes a phase difference measurable.</p>",
+  "review": "<ul><li><b>Part (a), 3 points:</b> 1 point for identifying the state space; 1 point for the requested setup; 1 point for the explicit result in Circular-linear conversion with a controlled phase.</li><li><b>Part (b), 3 points:</b> 1 point for a valid starting equation; 1 point for correct complex or matrix algebra; 1 point for the derived result in Circular-linear conversion with a controlled phase.</li><li><b>Part (c), 3 points:</b> 1 point for the calculation; 1 point for a normalization, dimensions, or probability check; 1 point for the physical interpretation in Circular-linear conversion with a controlled phase.</li><li><b>Part (d), 3 points:</b> 1 point for implementing the changed condition; 1 point for a justified consequence; 1 point for a limitation or experimental diagnostic in Circular-linear conversion with a controlled phase.</li></ul><h4>Acceptable alternatives</h4><p>Jones-vector algebra is acceptable if its handedness convention matches the two definitions in the scenario. An equivalent convention, basis, diagram, or normalized representation earns full credit when it is declared and used consistently.</p><h4>Common errors</h4><p>Typical errors are failing to conjugate analyzer bras, interchanging the R and L signs, or adding helicity probabilities before computing a linear-polarizer amplitude.</p>"
+ },
+ "FRQ-11": {
+  "page": 27,
+  "why": "<p><b>(a)</b> The norms are <i>cos<sup>2</sup>θ+sin<sup>2</sup>θ=1</i>, and the cross inner product is <i>-cosθsinθ+sinθcosθ=0</i>. Thus the real rotation preserves the two-dimensional transverse inner product and introduces no longitudinal component.</p><p><b>(b)</b> Substituting the primed linear kets gives <i>|x'</i>⟩<i>+i|y'</i>⟩<i>=e<sup>−iθ</sup>(|x</i>⟩<i>+i|y</i>⟩<i>)</i>, so <i>|R'</i>⟩<i>=e<sup>−iθ</sup>|R</i>⟩. Similarly <i>|L'</i>⟩<i>=e<sup>iθ</sup>|L</i>⟩. Opposite helicities carry opposite coordinate phases under the same transverse rotation.</p><p><b>(c)</b> Because ⟨ <i>R'|R</i>⟩<i>=e<sup>iθ</sup></i>, the primed right-helicity probability is one. Orthogonality gives ⟨ <i>L'|R</i>⟩<i>=0</i>, so the primed left-helicity probability is zero. The phase of a pure-helicity ray is global and cannot change this analyzer result.</p><p><b>(d)</b> Inverting the real rotation gives <i>|x</i>⟩<i>=cosθ|x'</i>⟩<i>-sinθ|y'</i>⟩. Therefore primed linear analyzers predict probabilities <i>cos<sup>2</sup>θ</i> and <i>sin<sup>2</sup>θ</i>, exactly the geometric angle law. The label components change, but when apparatus axes and state coordinates are transformed consistently, the recorded physical counts agree.</p>",
+  "review": "<ul><li><b>Part (a), 3 points:</b> 1 point for identifying the state space; 1 point for the requested setup; 1 point for the explicit result in Helicity under a transverse-frame rotation.</li><li><b>Part (b), 3 points:</b> 1 point for a valid starting equation; 1 point for correct complex or matrix algebra; 1 point for the derived result in Helicity under a transverse-frame rotation.</li><li><b>Part (c), 3 points:</b> 1 point for the calculation; 1 point for a normalization, dimensions, or probability check; 1 point for the physical interpretation in Helicity under a transverse-frame rotation.</li><li><b>Part (d), 3 points:</b> 1 point for implementing the changed condition; 1 point for a justified consequence; 1 point for a limitation or experimental diagnostic in Helicity under a transverse-frame rotation.</li></ul><h4>Acceptable alternatives</h4><p>An active-rotation convention with opposite phase signs is acceptable only if the basis equations are changed consistently. An equivalent convention, basis, diagram, or normalized representation earns full credit when it is declared and used consistently.</p><h4>Common errors</h4><p>Common errors are mixing active and passive rotations, calling the pure-helicity phase directly observable, or rotating x without rotating y and the analyzers.</p>"
+ },
+ "FRQ-12": {
+  "page": 28,
+  "why": "<p><b>(a)</b> The photon projection amplitude is ⟨ <i>x<sub>θ</sub>|x</i>⟩<i>=cosθ</i>, so <i>P<sub>P</sub>(+)=cos<sup>2</sup>θ</i>. The full geometric angle appears because linear polarization transforms as a transverse vector. At <i>θ=π/2</i>, an orthogonal linear analyzer has zero transmission.</p><p><b>(b)</b> The spinor projection amplitude is ⟨<i>+n<sub>θ</sub>|+z</i>⟩<i>=cos(θ/2)</i>, so <i>P<sub>S</sub>(+)=cos<sup>2</sup>(θ/2)</i>. The half-angle belongs to the spin-one-half representation. At <i>θ=π/2</i>, the positive and negative spin outcomes are equally likely rather than one channel being dark.</p><p><b>(c)</b> At <i>θ=π</i>, the photon analyzer axis is minus x, which is the same polarization ray, so its probability is one; the spin analyzer points along minus z, so its positive-outcome probability is zero. At <i>2π</i>, the photon ket returns to itself, whereas the spinor gains a minus sign. That sign is global in one path but can be exposed relative to an unrotated interferometer arm.</p><p><b>(d)</b> For fixed momentum, Maxwell transversality and gauge redundancy leave two physical photon helicities; adding a longitudinal ket would overcount the physical polarization space. Measuring the angle laws at <i>θ=π/2</i> directly distinguishes the systems: photon transmission is zero, while the spin positive fraction is one half. A coherent two-pi rotation interferometer supplies another distinction.</p>",
+  "review": "<ul><li><b>Part (a), 3 points:</b> 1 point for identifying the state space; 1 point for the requested setup; 1 point for the explicit result in Photon polarization versus a spinor.</li><li><b>Part (b), 3 points:</b> 1 point for a valid starting equation; 1 point for correct complex or matrix algebra; 1 point for the derived result in Photon polarization versus a spinor.</li><li><b>Part (c), 3 points:</b> 1 point for the calculation; 1 point for a normalization, dimensions, or probability check; 1 point for the physical interpretation in Photon polarization versus a spinor.</li><li><b>Part (d), 3 points:</b> 1 point for implementing the changed condition; 1 point for a justified consequence; 1 point for a limitation or experimental diagnostic in Photon polarization versus a spinor.</li></ul><h4>Acceptable alternatives</h4><p>Equivalent group-representation language is welcome if it still produces both explicit analyzer probabilities. An equivalent convention, basis, diagram, or normalized representation earns full credit when it is declared and used consistently.</p><h4>Common errors</h4><p>Typical errors are inferring spin from Hilbert-space dimension alone, swapping the full- and half-angle laws, or treating minus x as a distinct linear-polarization ray from x.</p>"
+ },
+ "FRQ-13": {
+  "page": 29,
+  "why": "<p><b>(a)</b> The initial <i>π<sup>−</sup>p</i> totals are <i>(Q,B,S)=(0,1,0)</i>. Reaction I ends with <i>(0,1,-1)+(0,0,+1)=(0,1,0)</i>. Reaction II ends with <i>(0,1,-2)</i>. Reaction III ends with <i>(0,1,+1)</i>. Thus charge and baryon number balance in all three, but strangeness balances only in I.</p><p><b>(b)</b> Reaction I passes all three conservation tests and is allowed as associated strong production, subject also to sufficient energy and momentum. Reaction II fails by two units of strangeness, and reaction III fails by one unit, so neither can occur as the proposed isolated strong reaction. Electric neutrality alone cannot distinguish these cases.</p><p><b>(c)</b> The initial state has zero strangeness and the observed <i>Λ<sup>0</sup></i> carries minus one. Strong conservation therefore requires its associated neutral partner to carry plus one, which is <i>K<sup>0</sup></i> in the declared convention. The companion particle provides the flavor tag even though the kaon itself is electrically neutral.</p><p><b>(d)</b> Reaction IV has initial <i>(Q,B,S)=(0,0,+1)</i> and final <i>(0,0,0)</i>. Charge and baryon number remain balanced, but strangeness changes by minus one, so the decay is weak in this simplified classification. The change of S, rather than an electric-charge mismatch or lack of energy, excludes a strong decay.</p>",
+  "review": "<ul><li><b>Part (a), 3 points:</b> 1 point for identifying the state space; 1 point for the requested setup; 1 point for the explicit result in Strangeness bookkeeping.</li><li><b>Part (b), 3 points:</b> 1 point for a valid starting equation; 1 point for correct complex or matrix algebra; 1 point for the derived result in Strangeness bookkeeping.</li><li><b>Part (c), 3 points:</b> 1 point for the calculation; 1 point for a normalization, dimensions, or probability check; 1 point for the physical interpretation in Strangeness bookkeeping.</li><li><b>Part (d), 3 points:</b> 1 point for implementing the changed condition; 1 point for a justified consequence; 1 point for a limitation or experimental diagnostic in Strangeness bookkeeping.</li></ul><h4>Acceptable alternatives</h4><p>A clearly labeled conservation table is equivalent to the prose totals. An equivalent convention, basis, diagram, or normalized representation earns full credit when it is declared and used consistently.</p><h4>Common errors</h4><p>Frequent errors are assigning baryon number to pions, identifying neutral flavor by electric charge, or checking only total charge and overlooking strangeness.</p>"
+ },
+ "FRQ-14": {
+  "page": 30,
+  "why": "<p><b>(a)</b> The normalized sum <i>|K<sub>1</sub></i>⟩<i>=(|K<sup>0</sup></i>⟩<i>+|K̄<sup>0</sup></i>⟩<i>)/√(2)</i> is an eigenvector of the all-ones matrix with eigenvalue two, so its energy is <i>E<sub>0</sub>+2A=E<sub>0</sub>+</i>ℏ<i>(α-iβ)</i>. The normalized difference <i>|K<sub>2</sub></i>⟩<i>=(|K<sup>0</sup></i>⟩<i>-|K̄<sup>0</sup></i>⟩<i>)/√(2)</i> has energy <i>E<sub>0</sub></i>. They are orthogonal.</p><p><b>(b)</b> The K1 factor is <i>e<sup>−i(E</sup><sub>0</sub><sup>+2A)t/</sup></i><sup>ℏ</sup><i>=e<sup>−iE</sup><sub>0</sub><sup>t/</sup></i><sup>ℏ</sup><i>e<sup>−iα t</sup>e<sup>−β t</sup></i>. The K2 factor is only <i>e<sup>−iE</sup><sub>0</sub><sup>t/</sup></i><sup>ℏ</sup>. This confirms dimensionally that alpha t and beta t are dimensionless and explains why the factor ℏ must appear in <i>2A=</i>ℏ<i>(α-iβ)</i>.</p><p><b>(c)</b> The K1 amplitude magnitude is <i>e<sup>−β t</sup></i>, so its survival probability is <i>e<sup>−2β t</sup></i>. Matching <i>e<sup>−t/τ</sup><sub>1</sub></i> gives <i>τ<sub>1</sub>=1/(2β)</i>. The K2 eigencomponent is stationary apart from common phase in this simplified approximation, though a real kaon long-lived component is not perfectly stable.</p><p><b>(d)</b> The non-Hermitian reduced generator lets norm flow out of the two flavor kets into pion and other decay-product states that were omitted. Probability remains conserved in an enlarged state space containing those channels. The model also neglects smaller decay of K2 and modern symmetry-violating mixing details, so it is a conceptual two-state model rather than precision phenomenology.</p>",
+  "review": "<ul><li><b>Part (a), 3 points:</b> 1 point for identifying the state space; 1 point for the requested setup; 1 point for the explicit result in Neutral-kaon diagonalization with dimensions.</li><li><b>Part (b), 3 points:</b> 1 point for a valid starting equation; 1 point for correct complex or matrix algebra; 1 point for the derived result in Neutral-kaon diagonalization with dimensions.</li><li><b>Part (c), 3 points:</b> 1 point for the calculation; 1 point for a normalization, dimensions, or probability check; 1 point for the physical interpretation in Neutral-kaon diagonalization with dimensions.</li><li><b>Part (d), 3 points:</b> 1 point for implementing the changed condition; 1 point for a justified consequence; 1 point for a limitation or experimental diagnostic in Neutral-kaon diagonalization with dimensions.</li></ul><h4>Acceptable alternatives</h4><p>Dropping the common E0 phase is acceptable after it is identified explicitly. An equivalent convention, basis, diagram, or normalized representation earns full credit when it is declared and used consistently.</p><h4>Common errors</h4><p>Common errors are equating an energy A directly to a rate, forgetting ℏ in the exponential, or treating loss from the reduced basis as destruction of total probability.</p>"
+ },
+ "FRQ-15": {
+  "page": 31,
+  "why": "<p><b>(a)</b> Inverting the two eigenstate definitions gives <i>|K<sup>0</sup></i>⟩<i>=(|K<sub>1</sub></i>⟩<i>+|K<sub>2</sub></i>⟩<i>)/√(2)</i>. The coefficients are coherent amplitudes, not a fifty-fifty classical mixture, so their relative phase must be retained throughout the evolution and only removed by a specified measurement or environment.</p><p><b>(b)</b> After evolution, <i>|ψ(t)</i>⟩<i>=[f(t)|K<sub>1</sub></i>⟩<i>+|K<sub>2</sub></i>⟩<i>]/√(2)</i>. Transforming back gives <i>C<sub>K</sub>=(f+1)/2</i> and <i>C<sub>K̄</sub>=(f-1)/2</i>. The minus sign is responsible for exact antiparticle cancellation at t=0 and later conversion when the K1 phase changes.</p><p><b>(c)</b> Absolute squaring yields <i>P<sub>K</sub>=[1+e<sup>−2β t</sup>+2e<sup>−β t</sup>cos(α t)]/4</i> and <i>P<sub>K̄</sub>=[1+e<sup>−2β t</sup>-2e<sup>−β t</sup>cos(α t)]/4</i>. Their sum is <i>(1+e<sup>−2β t</sup>)/2</i>, which need not equal one because decay products lie outside the retained basis.</p><p><b>(d)</b> At t=0, <i>P<sub>K</sub>=1</i> and <i>P<sub>K̄</sub>=0</i>. When beta is zero, the probabilities become <i>cos<sup>2</sup>(α t/2)</i> and <i>sin<sup>2</sup>(α t/2)</i>, a unitary oscillation. As t becomes large, each tends to one quarter and half the original probability has left the model. At short time, <i>P<sub>K̄</sub>=(α<sup>2</sup>+β<sup>2</sup>)t<sup>2</sup>/4+O(t<sup>3</sup>)</i>, so conversion begins quadratically.</p>",
+  "review": "<ul><li><b>Part (a), 3 points:</b> 1 point for identifying the state space; 1 point for the requested setup; 1 point for the explicit result in Kaon conversion probability.</li><li><b>Part (b), 3 points:</b> 1 point for a valid starting equation; 1 point for correct complex or matrix algebra; 1 point for the derived result in Kaon conversion probability.</li><li><b>Part (c), 3 points:</b> 1 point for the calculation; 1 point for a normalization, dimensions, or probability check; 1 point for the physical interpretation in Kaon conversion probability.</li><li><b>Part (d), 3 points:</b> 1 point for implementing the changed condition; 1 point for a justified consequence; 1 point for a limitation or experimental diagnostic in Kaon conversion probability.</li></ul><h4>Acceptable alternatives</h4><p>Trigonometric forms of the beta-zero limit are equivalent to the exponential derivation. An equivalent convention, basis, diagram, or normalized representation earns full credit when it is declared and used consistently.</p><h4>Common errors</h4><p>Typical errors are treating the eigenstate decomposition as incoherent, missing the minus sign in the antiparticle amplitude, or renormalizing survivors before an unconditional probability is requested.</p>"
+ },
+ "FRQ-16": {
+  "page": 31,
+  "why": "<p><b>(a)</b> Adding the two flavor probabilities cancels their interference terms: <i>S(t)=|C<sub>K</sub>|<sup>2</sup>+|C<sub>K̄</sub>|<sup>2</sup>=(1+|f|<sup>2</sup>)/2=(1+e<sup>−2β t</sup>)/2</i>. Within this reduced model the lost probability is <i>L(t)=1-S(t)=(1-e<sup>−2β t</sup>)/2</i>. At zero time S is one; at long time it approaches one half because K2 was idealized as stable.</p><p><b>(b)</b> The K1 survival is <i>e<sup>−2β t</sup>=e<sup>−t/τ</sup><sub>1</sub></i>, so <i>τ<sub>1</sub>=1/(2β)</i>. The total retained ensemble is an equal coherent preparation of one decaying and one stationary eigencomponent, so its norm is a constant half plus a decaying half rather than one exponential. A more complete model would also decay the long-lived component.</p><p><b>(c)</b> Conditioning on survival requires division by S, not an informal renormalization performed earlier. Thus <i>P(K̄<sup>0</sup>|survive)=[1+e<sup>−2β t</sup>-2e<sup>−β t</sup>cos(α t)]/[2(1+e<sup>−2β t</sup>)]</i>. The complementary conditional K-zero fraction makes the two add to one.</p><p><b>(d)</b> Expected detected tags are proportional to <i>η<sub>K̄</sub>P<sub>K̄</sub></i> and <i>η<sub>K</sub>P<sub>K</sub></i>. Therefore the measured antiparticle fraction is <i>F<sub>K̄</sub>=η<sub>K̄</sub>P<sub>K̄</sub>/(η<sub>K</sub>P<sub>K</sub>+η<sub>K̄</sub>P<sub>K̄</sub>)</i>. It equals the ideal conditional fraction only when <i>η<sub>K</sub>=η<sub>K̄</sub></i>, or after a validated efficiency correction.</p>",
+  "review": "<ul><li><b>Part (a), 3 points:</b> 1 point for identifying the state space; 1 point for the requested setup; 1 point for the explicit result in Decay and conditional flavor probability.</li><li><b>Part (b), 3 points:</b> 1 point for a valid starting equation; 1 point for correct complex or matrix algebra; 1 point for the derived result in Decay and conditional flavor probability.</li><li><b>Part (c), 3 points:</b> 1 point for the calculation; 1 point for a normalization, dimensions, or probability check; 1 point for the physical interpretation in Decay and conditional flavor probability.</li><li><b>Part (d), 3 points:</b> 1 point for implementing the changed condition; 1 point for a justified consequence; 1 point for a limitation or experimental diagnostic in Decay and conditional flavor probability.</li></ul><h4>Acceptable alternatives</h4><p>A density-matrix derivation is acceptable if it keeps unconditional, conditional, and detected probabilities distinct. An equivalent convention, basis, diagram, or normalized representation earns full credit when it is declared and used consistently.</p><h4>Common errors</h4><p>Common mistakes are equating amplitude lifetime with probability lifetime, forcing retained probability to one at every time, or interpreting unequal detector efficiency as physical flavor asymmetry.</p>"
+ },
+ "FRQ-17": {
+  "page": 32,
+  "why": "<p><b>(a)</b> The energies are <i>E<sub>0</sub>=0</i> and <i>E<sub>±</sub>=±√(2)</i>ℏ<i>Ω</i>. Corresponding normalized vectors are <i>|D</i>⟩<i>=(|1</i>⟩<i>-|3</i>⟩<i>)/√(2)</i> and <i>|B<sub>±</sub></i>⟩<i>=(|1</i>⟩<i>±√(2)|2</i>⟩<i>+|3</i>⟩<i>)/2</i>. Direct multiplication verifies each eigenvalue, and the three mutual inner products vanish.</p><p><b>(b)</b> The initial ket decomposes as <i>|1</i>⟩<i>=|D</i>⟩<i>/√(2)+|B<sub>+</sub></i>⟩<i>/2+|B<sub>-</sub></i>⟩<i>/2</i>. Therefore <i>|ψ(t)</i>⟩<i>=|D</i>⟩<i>/√(2)+e<sup>−i√(2)Ω t</sup>|B<sub>+</sub></i>⟩<i>/2+e<sup>i√(2)Ω t</sup>|B<sub>-</sub></i>⟩<i>/2</i>. The coefficient magnitudes stay fixed and the phases contain dimensionless frequency-time products.</p><p><b>(c)</b> Projecting onto state three gives <i>C<sub>3</sub>(t)=[cos(√(2)Ω t)-1]/2</i>. Hence <i>P<sub>3</sub>(t)=[1-cos(√(2)Ω t)]<sup>2</sup>/4=sin<sup>4</sup>(Ω t/√(2))</i>. The first complete transfer occurs at <i>t=π/(√(2)Ω)</i>, where the cosine is minus one and the probability is one.</p><p><b>(d)</b> The state D is dark because its amplitudes on states one and three drive state two with equal and opposite contributions. Since its energy is zero, an initially prepared <i>|D</i>⟩ remains exactly that ket in this convention: state two stays empty, and no population oscillates. Breaking either coupling equality generally destroys perfect darkness.</p>",
+  "review": "<ul><li><b>Part (a), 3 points:</b> 1 point for identifying the state space; 1 point for the requested setup; 1 point for the explicit result in A solvable three-state chain.</li><li><b>Part (b), 3 points:</b> 1 point for a valid starting equation; 1 point for correct complex or matrix algebra; 1 point for the derived result in A solvable three-state chain.</li><li><b>Part (c), 3 points:</b> 1 point for the calculation; 1 point for a normalization, dimensions, or probability check; 1 point for the physical interpretation in A solvable three-state chain.</li><li><b>Part (d), 3 points:</b> 1 point for implementing the changed condition; 1 point for a justified consequence; 1 point for a limitation or experimental diagnostic in A solvable three-state chain.</li></ul><h4>Acceptable alternatives</h4><p>Eigenvectors differing by global signs are equivalent, and a direct matrix exponential is acceptable. An equivalent convention, basis, diagram, or normalized representation earns full credit when it is declared and used consistently.</p><h4>Common errors</h4><p>Typical errors are omitting ℏ from the energy scale, failing to normalize the bright states, or squaring eigenstate contributions before recombining the detector amplitude.</p>"
+ },
+ "FRQ-18": {
+  "page": 33,
+  "why": "<p><b>(a)</b> Taking the adjoint conjugates the scalar and reverses the order, giving ⟨ <i>n|H</i><sup>†</sup><i>=E<sub>n</sub><sup>*</sup></i>⟨ <i>n|</i>. Hermiticity replaces <i>H</i><sup>†</sup> by H, so the left eigenbra equation is ⟨ <i>n|H=E<sub>n</sub><sup>*</sup></i>⟨ <i>n|</i>. No assumption about real matrix entries or real eigenvector components was used.</p><p><b>(b)</b> Right multiplication by <i>|n</i>⟩ gives ⟨ <i>n|H|n</i>⟩<i>=E<sub>n</sub><sup>*</sup></i>. The original right eigenvalue equation, left-multiplied by ⟨ <i>n|</i>, gives the same expectation as <i>E<sub>n</sub></i>, since the ket is normalized. Therefore <i>E<sub>n</sub>=E<sub>n</sub><sup>*</sup></i>, so every Hermitian eigenvalue is real.</p><p><b>(c)</b> Evaluate ⟨ <i>m|H|n</i>⟩ using the right equation to get <i>E<sub>n</sub></i>⟨ <i>m|n</i>⟩. Using the adjoint equation for m and the already proved reality of <i>E<sub>m</sub></i> gives <i>E<sub>m</sub></i>⟨ <i>m|n</i>⟩. Thus <i>(E<sub>n</sub>-E<sub>m</sub>)</i>⟨ <i>m|n</i>⟩<i>=0</i>. When the energies differ, the overlap must be zero.</p><p><b>(d)</b> For <i>E<sub>n</sub>=E<sub>m</sub></i>, the energy difference vanishes, leaving the equation <i>0=0</i> and imposing no overlap condition. However, every linear combination of vectors in that degenerate eigenspace remains an eigenvector with the shared energy. Gram-Schmidt can therefore produce an orthonormal basis without leaving the eigenspace; a commuting Hermitian observable may select a preferred one.</p>",
+  "review": "<ul><li><b>Part (a), 3 points:</b> 1 point for identifying the state space; 1 point for the requested setup; 1 point for the explicit result in Hermitian spectral theorem.</li><li><b>Part (b), 3 points:</b> 1 point for a valid starting equation; 1 point for correct complex or matrix algebra; 1 point for the derived result in Hermitian spectral theorem.</li><li><b>Part (c), 3 points:</b> 1 point for the calculation; 1 point for a normalization, dimensions, or probability check; 1 point for the physical interpretation in Hermitian spectral theorem.</li><li><b>Part (d), 3 points:</b> 1 point for implementing the changed condition; 1 point for a justified consequence; 1 point for a limitation or experimental diagnostic in Hermitian spectral theorem.</li></ul><h4>Acceptable alternatives</h4><p>A component proof is acceptable if it explicitly uses conjugation and does not assume real eigenvectors. An equivalent convention, basis, diagram, or normalized representation earns full credit when it is declared and used consistently.</p><h4>Common errors</h4><p>Common errors are dropping the complex conjugate on the adjoint eigenvalue, assuming positive matrix entries, or dividing by the energy difference in the degenerate case.</p>"
+ },
+ "FRQ-19": {
+  "page": 34,
+  "why": "<p><b>(a)</b> Multiplying H by either vector multiplies its first two components by E and leaves the zero third component unchanged, so <i>H|u</i>⟩<i>=E|u</i>⟩ and <i>H|v</i>⟩<i>=E|v</i>⟩. Their overlap is ⟨ <i>u|v</i>⟩<i>=1/√(2)</i>, showing that normalized solver outputs for one degenerate energy need not be orthogonal.</p><p><b>(b)</b> Keep <i>|e<sub>1</sub></i>⟩<i>=|u</i>⟩. Subtract its projection from v: <i>|v</i>⟩<i>-|u</i>⟩<i>/√(2)=(0,1,0)<sup>T</sup>/√(2)</i>. Normalization gives <i>|e<sub>2</sub></i>⟩<i>=(0,1,0)<sup>T</sup></i>. Both remain E-eigenvectors because the eigenspace is closed under linear combinations, and their inner product is zero.</p><p><b>(c)</b> The eigenspace projector is <i>P<sub>E</sub>=|e<sub>1</sub></i>⟩⟨ <i>e<sub>1</sub>|+|e<sub>2</sub></i>⟩⟨ <i>e<sub>2</sub>|=((1,0,0),(0,1,0),(0,0,0))</i>. Acting on <i>(a,b,c)<sup>T</sup></i> yields <i>(a,b,0)<sup>T</sup></i>, retaining exactly the first two components. It is Hermitian and satisfies <i>P<sub>E</sub><sup>2</sup>=P<sub>E</sub></i>.</p><p><b>(d)</b> Both H and Q are diagonal, so <i>[H,Q]=0</i>. Within the E eigenspace, Q has distinct eigenvalues plus one on e1 and minus one on e2. Simultaneous diagonalization therefore resolves the basis freedom and supplies an additional label, while leaving the shared Hamiltonian energy E unchanged.</p>",
+  "review": "<ul><li><b>Part (a), 3 points:</b> 1 point for identifying the state space; 1 point for the requested setup; 1 point for the explicit result in Concrete degenerate subspace.</li><li><b>Part (b), 3 points:</b> 1 point for a valid starting equation; 1 point for correct complex or matrix algebra; 1 point for the derived result in Concrete degenerate subspace.</li><li><b>Part (c), 3 points:</b> 1 point for the calculation; 1 point for a normalization, dimensions, or probability check; 1 point for the physical interpretation in Concrete degenerate subspace.</li><li><b>Part (d), 3 points:</b> 1 point for implementing the changed condition; 1 point for a justified consequence; 1 point for a limitation or experimental diagnostic in Concrete degenerate subspace.</li></ul><h4>Acceptable alternatives</h4><p>Any equivalent orthonormal pair spanning the first two coordinate directions earns full credit. An equivalent convention, basis, diagram, or normalized representation earns full credit when it is declared and used consistently.</p><h4>Common errors</h4><p>Typical errors are assuming normalized vectors are automatically orthogonal, discarding v without replacing its independent direction, or changing H during the orthogonalization.</p>"
+ },
+ "FRQ-20": {
+  "page": 35,
+  "why": "<p><b>(a)</b> Orthonormal projection gives <i>c<sub>1</sub>=c<sub>2</sub>=c<sub>3</sub>=1/√(3)</i>. Stationary evolution therefore gives <i>|ψ(t)</i>⟩<i>=[|1</i>⟩<i>+e<sup>−iΔ t/</sup></i><sup>ℏ</sup><i>|2</i>⟩<i>+e<sup>−i2Δ</sup><sup>t/</sup></i><sup>ℏ</sup><i>|3</i>⟩<i>]/√(3)</i>. Each coefficient magnitude is constant, and the normalized state keeps total probability one.</p><p><b>(b)</b> The detector has zero overlap with state two, so only states one and three interfere: ⟨ <i>d|ψ(t)</i>⟩<i>=[1-e<sup>−i2Δ t/</sup></i><sup>ℏ</sup><i>]/√(6)</i>. This amplitude must be assembled before squaring; treating the two stationary contributions as distinguishable would incorrectly remove its time dependence.</p><p><b>(c)</b> Using <i>|1-e<sup>−i2x</sup>|<sup>2</sup>=4sin<sup>2</sup>x</i> with <i>x=Δ t/</i>ℏ gives <i>P<sub>d</sub>(t)=(2/3)sin<sup>2</sup>(Δ t/</i>ℏ<i>)</i>. Its maximum is <i>2/3</i>, first reached when <i>Δ t/</i>ℏ<i>=π/2</i>, so <i>t=π</i>ℏ<i>/(2Δ)</i>. The maximum is below one because state two never overlaps the detector ray.</p><p><b>(d)</b> Write <i>P<sub>d</sub>=(1/3)[1-cos(2Δ t/</i>ℏ<i>)]</i>. Gaussian averaging multiplies the cosine by <i>e<sup>−2(Δ s/</sup></i><sup>ℏ</sup><i><sup>)</sup><sub>2</sub></i></p><p>, giving <i>P̄<sub>d</sub>=(1/3)[1-e<sup>−2(Δ</sup><sub>s/</sub></i><sub>ℏ</sub><i><sub>)</sub><sub>2</sub></i> <i>cos(2Δ t<sub>0</sub>/</i>ℏ<i>)]</i>. For <i>Δ s/</i>ℏ<i>&gt;&gt;1</i>, the interference term vanishes and the average tends to one third, while the stationary populations themselves remain unchanged.</p>",
+  "review": "<ul><li><b>Part (a), 3 points:</b> 1 point for identifying the state space; 1 point for the requested setup; 1 point for the explicit result in General state evolution and time averaging.</li><li><b>Part (b), 3 points:</b> 1 point for a valid starting equation; 1 point for correct complex or matrix algebra; 1 point for the derived result in General state evolution and time averaging.</li><li><b>Part (c), 3 points:</b> 1 point for the calculation; 1 point for a normalization, dimensions, or probability check; 1 point for the physical interpretation in General state evolution and time averaging.</li><li><b>Part (d), 3 points:</b> 1 point for implementing the changed condition; 1 point for a justified consequence; 1 point for a limitation or experimental diagnostic in General state evolution and time averaging.</li></ul><h4>Acceptable alternatives</h4><p>A density-matrix dephasing calculation is equivalent if it reproduces the Gaussian visibility factor. An equivalent convention, basis, diagram, or normalized representation earns full credit when it is declared and used consistently.</p><h4>Common errors</h4><p>Common errors are omitting the detector bra's minus sign, adding probabilities before coherent projection, or claiming time averaging transfers population between energy eigenstates.</p>"
+ }
+});

@@ -1,0 +1,602 @@
+Feynman.add('1-15', 'answers', {
+ "MCQ-01": {
+  "answer": "A",
+  "page": 3,
+  "why": "<p>The relativity principle asserts identical fundamental law form in all inertial frames; it does not demand identical coordinates.</p><p><b>Diagnostic note.</b> Relativity preserves lawful structure and invariants while transforming coordinates. The word \"relative\" does not erase objective comparisons.</p>",
+  "other": {
+   "B": "<p>Lorentz-related observers generally assign different space and time coordinates to the same event.</p>",
+   "C": "<p>Proper acceleration is locally detectable, so arbitrary accelerating frames are not globally equivalent to inertial ones in special relativity.</p>",
+   "D": "<p>Relative velocity is measurable by radar, Doppler shift, or repeated position measurements.</p>"
+  }
+ },
+ "MCQ-02": {
+  "answer": "A",
+  "page": 3,
+  "why": "<p>A persistent accelerometer reading detects proper acceleration and therefore departure from an inertial frame.</p><p><b>Diagnostic note.</b> Uniform relative motion is not locally self-revealing, but acceleration is. Do not extend inertial-frame equivalence beyond its domain.</p>",
+  "other": {
+   "B": "<p>A nearby released ball remaining at rest is compatible with an inertial laboratory and supplies no absolute-velocity test.</p>",
+   "C": "<p>Every inertial laboratory measures vacuum light speed <i>c</i>; this does not select one as moving.</p>",
+   "D": "<p>Identical local atomic physics is expected from the relativity principle.</p>"
+  }
+ },
+ "MCQ-03": {
+  "answer": "B",
+  "page": 4,
+  "why": "<p>Substituting <i>u=c</i> gives <i>u'=c-v</i>, contradicting the experimentally supported invariant value <i>c</i>.</p><p><b>Diagnostic note.</b> A viable transformation must map <i>u=c</i> to <i>u'=c</i>. This fixed-point test quickly distinguishes relativistic velocity addition.</p>",
+  "other": {
+   "A": "<p>Galilean kinematics does not force massive bodies to move at light speed.</p>",
+   "C": "<p>The Galilean position transformation explicitly contains time through <i>x'=x-vt</i>.</p>",
+   "D": "<p>Light synchronization is a relativistic coordinate procedure, not the source of the Galilean contradiction.</p>"
+  }
+ },
+ "MCQ-04": {
+  "answer": "A",
+  "page": 4,
+  "why": "<p><i>γ=1/√(1-0.60<sup>2</sup>)=1/√(0.64)=1.25</i>.</p><p><b>Diagnostic note.</b> Because <i>γ≥1</i> for a massive inertial frame, any answer below one can be rejected before detailed arithmetic.</p>",
+  "other": {
+   "B": "<p><i>1.60</i> is <i>1+β</i>, not the Lorentz factor.</p>",
+   "C": "<p><i>0.80</i> is <i>√(1-β<sup>2</sup>)=1/γ</i>.</p>",
+   "D": "<p><i>γ=2</i> corresponds to <i>β=√(3)/2≈0.866</i>.</p>"
+  }
+ },
+ "MCQ-05": {
+  "answer": "D",
+  "page": 4,
+  "why": "<p><i>x'=1.25[600-(0.60c)(3.00 μs)]=1.25(60)=75.0 m</i>.</p><p><b>Diagnostic note.</b> Convert <i>cΔ t=900 m</i> first. Keeping every term in length units makes the subtraction transparent.</p>",
+  "other": {
+   "A": "<p>This adds the frame displacement instead of subtracting it and then applies <i>γ</i>.</p>",
+   "B": "<p>This resembles multiplying <i>x</i> by <i>γ</i> while omitting the time term.</p>",
+   "C": "<p>It mishandles either the factor <i>0.60</i> or the Lorentz factor.</p>"
+  }
+ },
+ "MCQ-06": {
+  "answer": "D",
+  "page": 4,
+  "why": "<p>Frame reciprocity gives <i>x=γ(x'+vt')</i> when the inverse uses <i>-v</i>.</p><p><b>Diagnostic note.</b> Verify the inverse by substituting the forward equations or by checking that <i>S</i> moves at <i>-v</i> in <i>S'</i>.</p>",
+  "other": {
+   "A": "<p>It repeats the forward minus sign rather than reversing the relative velocity.</p>",
+   "B": "<p>Lorentz inversion is not obtained by simply dividing one coordinate by <i>γ</i>.</p>",
+   "C": "<p>It mixes unprimed <i>t</i> with primed <i>x'</i>, so it is not a coordinate transformation between complete descriptions.</p>"
+  }
+ },
+ "MCQ-07": {
+  "answer": "C",
+  "page": 5,
+  "why": "<p>Lorentz transformations preserve the Minkowski interval with the stated <i>(+,-,-,-)</i> signature.</p><p><b>Diagnostic note.</b> Invariants are not quantities on which all observers merely agree by convention; they are preserved algebraically by the transformation.</p>",
+  "other": {
+   "A": "<p>Coordinate time separation changes under boosts unless special conditions apply.</p>",
+   "B": "<p>Longitudinal spatial separation mixes with time and is not invariant.</p>",
+   "D": "<p>A simple sum of temporal and spatial terms is not the invariant quadratic form.</p>"
+  }
+ },
+ "MCQ-08": {
+  "answer": "C",
+  "page": 5,
+  "why": "<p>Setting <i>Δ x'=0</i> gives <i>v=Δ x/Δ t=1.50×10<sup>8</sup> m s<sup>−1</sup>=0.50c</i>.</p><p><b>Diagnostic note.</b> The pair is timelike because <i>cΔ t=600 m&gt;300 m</i>, so a same-position frame must exist below <i>c</i>.</p>",
+  "other": {
+   "A": "<p><i>0.25c</i> would remove only half the stated separation during the interval.</p>",
+   "B": "<p><i>0.40c</i> is not <i>Δ x/Δ t</i>.</p>",
+   "D": "<p><i>1.50c</i> results from confusing the numerical coefficient with SI conversion and is not an inertial-frame speed.</p>"
+  }
+ },
+ "MCQ-09": {
+  "answer": "D",
+  "page": 5,
+  "why": "<p>Unequal classical round-trip times in differently oriented arms predicted a rotation-dependent fringe shift.</p><p><b>Diagnostic note.</b> The crucial experimental signature was modulation with orientation, which separates a proposed signal from many fixed offsets.</p>",
+  "other": {
+   "A": "<p>Mirror charging is an instrumental contamination, not an ether-wind prediction.</p>",
+   "B": "<p>The historical experiment sought an optical phase effect, not an isolated synchronization statement.</p>",
+   "C": "<p>A mechanical ether model did not require light to gain rest mass.</p>"
+  }
+ },
+ "MCQ-10": {
+  "answer": "C",
+  "page": 5,
+  "why": "<p>It sharply constrained the simplest stationary-ether wind picture and became part of the evidence for Lorentz symmetry.</p><p><b>Diagnostic note.</b> Scientific inference should match the scope of the prediction tested. Strong evidence need not be described as a logically isolated proof.</p>",
+  "other": {
+   "A": "<p>A null fringe shift does not by itself derive Lorentz transformations, dynamics, or mass-energy equivalence.</p>",
+   "B": "<p>The result targets models with specific observable consequences, not every possible use of the word \"medium.\"</p>",
+   "D": "<p>The expected nonzero absolute-motion signal was not observed.</p>"
+  }
+ },
+ "MCQ-11": {
+  "answer": "A",
+  "page": 6,
+  "why": "<p>Expanding the classical parallel and transverse travel times gives a leading difference of order <i>Lv<sup>2</sup>/c<sup>3</sup></i>.</p><p><b>Diagnostic note.</b> Symmetric out-and-back paths often cancel first-order velocity effects, leaving an effect proportional to <i>β<sup>2</sup></i>.</p>",
+  "other": {
+   "B": "<p>The first-order term cancels in the round-trip comparison.</p>",
+   "C": "<p>This grows as the presumed wind becomes smaller and has the wrong limiting behavior.</p>",
+   "D": "<p><i>L/c</i> is the ordinary one-way light-travel scale, not the small orientation difference.</p>"
+  }
+ },
+ "MCQ-12": {
+  "answer": "B",
+  "page": 6,
+  "why": "<p>Proper time is recorded by one clock whose worldline passes through both timelike-separated events.</p><p><b>Diagnostic note.</b> \"One clock, two events\" is the fastest reliable test for identifying <i>Δτ</i>.</p>",
+  "other": {
+   "A": "<p>Two distant clocks measure coordinate time and require a synchronization convention; that is not the definition of proper time.</p>",
+   "C": "<p>Spatial separation size does not define proper time.</p>",
+   "D": "<p>A photon has zero proper time along a null path and cannot serve as a massive comoving clock.</p>"
+  }
+ },
+ "MCQ-13": {
+  "answer": "D",
+  "page": 6,
+  "why": "<p><i>Δ t=(2.00)(3.00 s)=6.00 s</i>.</p><p><b>Diagnostic note.</b> Proper time is the clock reading on the moving worldline and is the smaller positive interval between the specified inertial endpoints.</p>",
+  "other": {
+   "A": "<p>Dividing <i>3.00 s</i> by <i>γ</i> would make proper time larger than the moving-frame coordinate time in reverse.</p>",
+   "B": "<p>Equality holds only when relative speed is zero.</p>",
+   "C": "<p><i>4.00 s</i> does not follow from <i>Δ t=γΔτ</i>.</p>"
+  }
+ },
+ "MCQ-14": {
+  "answer": "B",
+  "page": 6,
+  "why": "<p>Each observer compares the other moving clock with a different sequence of synchronized distant clocks, using a different simultaneity convention.</p><p><b>Diagnostic note.</b> A paradox arises only if distinct event comparisons are silently treated as the same comparison. Always list departure, sampling, and reunion events.</p>",
+  "other": {
+   "A": "<p>Reciprocal time dilation is a predicted symmetry, not an experimental mistake.</p>",
+   "C": "<p>Proper time is directly measured by a clock and is invariant for its specified path.</p>",
+   "D": "<p>Both observers measure vacuum light speed <i>c</i>.</p>"
+  }
+ },
+ "MCQ-15": {
+  "answer": "C",
+  "page": 7,
+  "why": "<p><i>L=L<sub>0</sub>/γ=10.0/1.25=8.00 m</i>.</p><p><b>Diagnostic note.</b> Proper length is the maximum length among inertial parallel measurements of the object because <i>γ≥1</i>.</p>",
+  "other": {
+   "A": "<p>Multiplying by <i>γ</i> gives time dilation, not the moving parallel length.</p>",
+   "B": "<p><i>10.0 m</i> is the proper length in the rod frame.</p>",
+   "D": "<p><i>6.00 m</i> corresponds to an unrelated contraction factor.</p>"
+  }
+ },
+ "MCQ-16": {
+  "answer": "B",
+  "page": 7,
+  "why": "<p>Proper length is the simultaneous endpoint separation in the object's own rest frame.</p><p><b>Diagnostic note.</b> \"Rest frame of the object\" defines <i>L<sub>0</sub></i>; \"one clock at both events\" defines <i>Δτ</i>. Keep these definitions separate.</p>",
+  "other": {
+   "A": "<p>A photograph samples emissions at different times and includes optical appearance effects.</p>",
+   "C": "<p>Any valid length measurement requires simultaneous endpoint positions in the measuring frame.</p>",
+   "D": "<p>Since <i>L=L<sub>0</sub>/γ</i>, the proper length is <i>γ L</i>, not <i>L/γ</i>.</p>"
+  }
+ },
+ "MCQ-17": {
+  "answer": "A",
+  "page": 7,
+  "why": "<p>Lorentz contraction affects only the component parallel to relative velocity.</p><p><b>Diagnostic note.</b> Optical rotation can alter appearance, but the coordinate transformation itself leaves transverse lengths unchanged.</p>",
+  "other": {
+   "B": "<p>Transverse coordinates are unchanged in a standard boost.</p>",
+   "C": "<p>The perpendicular dimension is the one that remains unchanged.</p>",
+   "D": "<p>The parallel dimension contracts for nonzero relativistic speed.</p>"
+  }
+ },
+ "MCQ-18": {
+  "answer": "B",
+  "page": 7,
+  "why": "<p>With <i>Δ t=0</i>, <i>Δ t'=-γ vΔ x/c<sup>2</sup>&lt;0</i>.</p><p><b>Diagnostic note.</b> Do not memorize \"front happens first\" without axes. Use the transformation; the minus sign carries the convention.</p>",
+  "other": {
+   "A": "<p>The transformation fixes the opposite sign for the stated axis and event ordering.</p>",
+   "C": "<p>Spatially separated simultaneous events in one frame are generally not simultaneous in another.</p>",
+   "D": "<p>The sign is fully determined once frame direction and event labeling are stated.</p>"
+  }
+ },
+ "MCQ-19": {
+  "answer": "D",
+  "page": 8,
+  "why": "<p>Spacelike events cannot exchange a subluminal signal, and different frames may reverse their coordinate order.</p><p><b>Diagnostic note.</b> Order reversal is compatible with causality precisely because the events cannot be cause and effect under special-relativistic signal limits.</p>",
+  "other": {
+   "A": "<p>Timelike-separated events preserve order in every inertial frame.</p>",
+   "B": "<p>Lightlike order is also invariant because the light cone is preserved.</p>",
+   "C": "<p>Neither causally connectible class permits reversal.</p>"
+  }
+ },
+ "MCQ-20": {
+  "answer": "A",
+  "page": 8,
+  "why": "<p>Lorentz transformations preserve the future light cone, so a possible cause remains earlier than its possible effect.</p><p><b>Diagnostic note.</b> The invariant causal structure, not universal simultaneity, protects cause-and-effect order.</p>",
+  "other": {
+   "B": "<p>Only spacelike-separated events can be simultaneous in some material inertial frame.</p>",
+   "C": "<p>Coordinate time is operationally meaningful once a frame and synchronization are specified.</p>",
+   "D": "<p>Relativity rejects controllable instantaneous propagation.</p>"
+  }
+ },
+ "MCQ-21": {
+  "answer": "D",
+  "page": 8,
+  "why": "<p>Equal temporal and spatial scales give <i>Δ s<sup>2</sup>=500<sup>2</sup>-500<sup>2</sup>=0</i>.</p><p><b>Diagnostic note.</b> A zero interval identifies a possible light connection; no massive rest frame can move with that path.</p>",
+  "other": {
+   "A": "<p>Timelike separation requires <i>c|Δ t|</i> greater than spatial separation.</p>",
+   "B": "<p>Spacelike separation requires the spatial magnitude to be greater.</p>",
+   "C": "<p>The sign of the interval is Lorentz-invariant.</p>"
+  }
+ },
+ "MCQ-22": {
+  "answer": "D",
+  "page": 8,
+  "why": "<p><i>x<sup>μ</sup>=(ct,x,y,z)</i> and the Minkowski metric supplies the invariant norm.</p><p><b>Diagnostic note.</b> All four components must have common dimensions, and the metric sign distinguishes spacetime geometry from ordinary four-dimensional Euclidean space.</p>",
+  "other": {
+   "A": "<p><i>t/c</i> has the wrong dimensions to join spatial components.</p>",
+   "B": "<p>Squared coordinates are not components of a linear four-vector.</p>",
+   "C": "<p>Component ordering can vary by convention, but the norm is not Euclidean.</p>"
+  }
+ },
+ "MCQ-23": {
+  "answer": "B",
+  "page": 9,
+  "why": "<p><i>U<sup>μ</sup>=dx<sup>μ</sup>/dτ=γ(c,</i><b><i>v</i></b><i>)</i>.</p><p><b>Diagnostic note.</b> Four-velocity is defined only for timelike paths because a massive particle has nonzero proper time.</p>",
+  "other": {
+   "A": "<p>Differentiation with respect to coordinate time would miss the factor <i>dt/dτ=γ</i>.</p>",
+   "C": "<p>Only multiplying the temporal component breaks four-vector transformation.</p>",
+   "D": "<p>The factors are reversed and do not give invariant norm <i>c<sup>2</sup></i>.</p>"
+  }
+ },
+ "MCQ-24": {
+  "answer": "B",
+  "page": 9,
+  "why": "<p>The four-momentum norm gives <i>E<sup>2</sup>-p<sup>2</sup>c<sup>2</sup>=m<sup>2</sup>c<sup>4</sup></i>.</p><p><b>Diagnostic note.</b> Set <i>p=0</i> to recover <i>E=mc<sup>2</sup></i>, or set <i>m=0</i> to recover <i>E=pc</i>.</p>",
+  "other": {
+   "A": "<p>The plus sign is Euclidean and does not match the chosen Minkowski signature.</p>",
+   "C": "<p>This linear expression is neither the invariant norm nor dimensionally a general rest-energy relation.</p>",
+   "D": "<p><i>E=pc</i> applies to a massless particle, not every particle.</p>"
+  }
+ },
+ "MCQ-25": {
+  "answer": "C",
+  "page": 9,
+  "why": "<p>Lorentz-compatible momentum is <b><i>p</i></b><i>=γ m</i><b><i>v</i></b>.</p><p><b>Diagnostic note.</b> Units distinguish energy from momentum: energy divided by <i>c</i> has momentum units and forms the temporal four-momentum component.</p>",
+  "other": {
+   "A": "<p>Dividing by <i>γ</i> moves momentum farther from high-speed collision evidence.</p>",
+   "B": "<p><i>m</i><b><i>v</i></b> is only the low-speed approximation.</p>",
+   "D": "<p><i>γ mc<sup>2</sup></i> is total energy, a scalar component of four-momentum, not the spatial momentum vector.</p>"
+  }
+ },
+ "MCQ-26": {
+  "answer": "B",
+  "page": 9,
+  "why": "<p>When <i>β&lt;&lt;1</i>, <i>γ=1+(1)/(2)β<sup>2</sup>+·s</i> approaches one, so <i>γ m</i><b><i>v</i></b><i>≈ m</i><b><i>v</i></b>.</p><p><b>Diagnostic note.</b> A successful deeper theory reproduces an older theory in its tested domain rather than making unrelated low-speed predictions.</p>",
+  "other": {
+   "A": "<p>The measured value of <i>c</i> does not change between classical and relativistic approximations.</p>",
+   "C": "<p>Invariant mass does not decrease merely because speed is small.</p>",
+   "D": "<p>No cancellation with time dilation is needed; the limiting factor follows directly from <i>γ</i>.</p>"
+  }
+ },
+ "MCQ-27": {
+  "answer": "A",
+  "page": 10,
+  "why": "<p>Total particle energy is <i>E=γ mc<sup>2</sup></i>, including rest and kinetic contributions.</p><p><b>Diagnostic note.</b> At rest, a correct total-energy expression must reduce to <i>mc<sup>2</sup></i>; this simple limit rejects three common confusions.</p>",
+  "other": {
+   "B": "<p><i>(γ-1)mc<sup>2</sup></i> is kinetic energy <i>K</i>, not total energy.</p>",
+   "C": "<p>A massive particle at rest has <i>p=0</i> but positive energy <i>mc<sup>2</sup></i>.</p>",
+   "D": "<p>Classical kinetic energy is only the leading low-speed term and is not total energy.</p>"
+  }
+ },
+ "MCQ-28": {
+  "answer": "C",
+  "page": 10,
+  "why": "<p><i>K=(γ-1)mc<sup>2</sup>=mc<sup>2</sup></i> gives <i>γ-1=1</i>, so <i>γ=2</i>.</p><p><b>Diagnostic note.</b> Expressing energy in units of <i>mc<sup>2</sup></i> often turns relativistic algebra into a one-line dimensionless calculation.</p>",
+  "other": {
+   "A": "<p>A Lorentz factor cannot be below one for a massive particle.</p>",
+   "B": "<p><i>γ=1</i> means zero kinetic energy.</p>",
+   "D": "<p><i>γ=3</i> would give <i>K=2mc<sup>2</sup></i>.</p>"
+  }
+ },
+ "MCQ-29": {
+  "answer": "C",
+  "page": 10,
+  "why": "<p>For one-dimensional motion, <i>d(γ mv)/dt=γ<sup>3</sup>ma</i>.</p><p><b>Diagnostic note.</b> Force and acceleration are not connected by one velocity-dependent scalar mass in every direction, motivating invariant-mass language.</p>",
+  "other": {
+   "A": "<p>This would make inertia decrease with speed and does not follow from differentiating momentum.</p>",
+   "B": "<p>A single factor <i>γ</i> applies to transverse acceleration, not parallel acceleration.</p>",
+   "D": "<p>The extra <i>c</i> gives incorrect dimensions for force.</p>"
+  }
+ },
+ "MCQ-30": {
+  "answer": "D",
+  "page": 10,
+  "why": "<p><i>γ</i>, momentum, and total energy diverge as <i>v→ c</i>, so crossing <i>c</i> would require unbounded energy.</p><p><b>Diagnostic note.</b> A constant force can continue doing work indefinitely while producing ever smaller increments of coordinate speed.</p>",
+  "other": {
+   "A": "<p>Momentum grows rather than vanishes as <i>v</i> approaches <i>c</i>.</p>",
+   "B": "<p>Rest energy remains a property of the particle.</p>",
+   "C": "<p>A massive particle does not automatically change identity into a photon at high speed.</p>"
+  }
+ },
+ "MCQ-31": {
+  "answer": "C",
+  "page": 11,
+  "why": "<p>Setting <i>p=0</i> in the invariant relation gives <i>E<sub>0</sub>=mc<sup>2</sup></i>.</p><p><b>Diagnostic note.</b> Rest energy is present even when kinetic energy and momentum vanish; it is not \"stored motion\" in a particular external frame.</p>",
+  "other": {
+   "A": "<p><i>mv</i> is classical momentum and vanishes at rest.</p>",
+   "B": "<p><i>mvc</i> depends on speed and has energy units but is not rest energy.</p>",
+   "D": "<p><i>m/c<sup>2</sup></i> has the wrong dimensions.</p>"
+  }
+ },
+ "MCQ-32": {
+  "answer": "D",
+  "page": 11,
+  "why": "<p>Mass-energy equivalence gives <i>Δ m=Δ E/c<sup>2</sup></i>.</p><p><b>Diagnostic note.</b> The change is tiny for chemical energy because <i>c<sup>2</sup></i> is large, but tiny is not the same as exactly zero.</p>",
+  "other": {
+   "A": "<p>Internal energy contributes to the invariant mass of the complete sealed system.</p>",
+   "B": "<p>Dividing by one power of <i>c</i> leaves momentum units.</p>",
+   "C": "<p>Multiplication by <i>c<sup>2</sup></i> has the wrong dimensions and enormous wrong scaling.</p>"
+  }
+ },
+ "MCQ-33": {
+  "answer": "C",
+  "page": 11,
+  "why": "<p>The initial pair at rest has zero total momentum; one positive-energy photon cannot.</p><p><b>Diagnostic note.</b> Reaction feasibility requires simultaneous conservation of energy and all momentum components, not an energy balance alone.</p>",
+  "other": {
+   "A": "<p>Electron and positron charges sum to zero, and a neutral photon final state conserves charge.</p>",
+   "B": "<p>A photon could carry the total energy, but then it necessarily carries nonzero momentum.</p>",
+   "D": "<p>Photons have zero invariant mass individually.</p>"
+  }
+ },
+ "MCQ-34": {
+  "answer": "C",
+  "page": 11,
+  "why": "<p>With <b><i>P</i></b><i><sub>tot</sub>=0</i>, the positive total energy gives system invariant mass <i>M=E<sub>tot</sub>/c<sup>2</sup></i>.</p><p><b>Diagnostic note.</b> Composite-system mass depends on total four-momentum, not simply on adding constituent invariant masses.</p>",
+  "other": {
+   "A": "<p>Each photon has positive energy, so the total energy is positive.</p>",
+   "B": "<p>Opposite equal momenta cancel rather than add.</p>",
+   "D": "<p>One photon's invariant mass is zero, while the two-photon system mass is positive in this geometry.</p>"
+  }
+ },
+ "MCQ-35": {
+  "answer": "B",
+  "page": 12,
+  "why": "<p>Energy released during binding lowers center-of-momentum energy and therefore lowers system invariant mass.</p><p><b>Diagnostic note.</b> A positive binding energy is the energy required to restore separated constituents; it corresponds to a mass deficit <i>B/c<sup>2</sup></i>.</p>",
+  "other": {
+   "A": "<p>Nuclear binding does not require nucleons to lose their conserved electric charges.</p>",
+   "C": "<p>Total four-momentum remains conserved.</p>",
+   "D": "<p>The invariant speed <i>c</i> does not change inside matter.</p>"
+  }
+ },
+ "MCQ-36": {
+  "answer": "A",
+  "page": 12,
+  "why": "<p>Modern convention treats <i>m</i> as invariant and represents frame dependence through <i>E</i> and <b><i>p</i></b>.</p><p><b>Diagnostic note.</b> Historical terminology may be translated algebraically, but solutions should state which mass convention is being used.</p>",
+  "other": {
+   "B": "<p><i>γ m</i> changes with frame and therefore is not an invariant rest mass.</p>",
+   "C": "<p>Mass remains the invariant norm of four-momentum for a massive particle or system.</p>",
+   "D": "<p>\"Relativistic mass\" can obscure direction-dependent dynamics and is not required.</p>"
+  }
+ },
+ "MCQ-37": {
+  "answer": "A",
+  "page": 12,
+  "why": "<p><i>u=(0.60c+0.60c)/(1+0.36)=0.882c</i>.</p><p><b>Diagnostic note.</b> The denominator becomes important when both speeds are substantial fractions of <i>c</i>, ensuring a subluminal result.</p>",
+  "other": {
+   "B": "<p><i>1.20c</i> is the Galilean sum and violates the invariant speed limit.</p>",
+   "C": "<p>Multiplying the speeds gives an unrelated <i>0.36c<sup>2</sup></i>, not a velocity.</p>",
+   "D": "<p>The two boosts in the same direction produce a speed larger than either individual value.</p>"
+  }
+ },
+ "MCQ-38": {
+  "answer": "D",
+  "page": 12,
+  "why": "<p><i>u'=(u-v)/(1-uv/c<sup>2</sup>)</i> gives <i>u'=c</i> when <i>u=c</i>.</p><p><b>Diagnostic note.</b> Substitution of the invariant speed is a decisive check that does not require memorizing a derivation.</p>",
+  "other": {
+   "A": "<p>Galilean subtraction sends a light speed <i>u=c</i> to <i>c-v</i>.</p>",
+   "B": "<p>Multiplying by the denominator factor is not the Lorentz group law.</p>",
+   "C": "<p>This expression lacks the correct dependence on the object speed in its denominator.</p>"
+  }
+ },
+ "MCQ-39": {
+  "answer": "D",
+  "page": 13,
+  "why": "<p>Motion away in the photon direction produces a relativistic Doppler redshift while leaving speed equal to <i>c</i>.</p><p><b>Diagnostic note.</b> Invariant propagation speed does not imply invariant frequency, wavelength, energy, or momentum.</p>",
+  "other": {
+   "A": "<p>Every inertial observer measures photon speed <i>c</i>, not a reduced speed.</p>",
+   "B": "<p>Lorentz transformations do not produce superluminal photon propagation.</p>",
+   "C": "<p>A photon always has momentum magnitude <i>E/c</i> when its energy is positive.</p>"
+  }
+ },
+ "MCQ-40": {
+  "answer": "B",
+  "page": 13,
+  "why": "<p><i>γ-1≈(1)/(2)β<sup>2</sup>=(1)/(2)(10<sup>−2</sup>)<sup>2</sup>=5×10<sup>−5</sup></i>.</p><p><b>Diagnostic note.</b> \"Nonrelativistic\" is accuracy-dependent: <i>5×10<sup>−5</sup></i> is small mechanically but readily measurable with precision clocks.</p>",
+  "other": {
+   "A": "<p><i>10<sup>−2</sup></i> is the speed ratio, much larger than the leading time-dilation correction.</p>",
+   "C": "<p><i>10<sup>−4</sup></i> omits the factor one half.</p>",
+   "D": "<p><i>5×10<sup>−3</sup></i> incorrectly uses a first-order correction.</p>"
+  }
+ },
+ "MCQ-41": {
+  "answer": "B",
+  "page": 13,
+  "why": "<p>Switching from <i>(+,-,-,-)</i> to <i>(-,+,+,+)</i> multiplies the interval norm by <i>-1</i>.</p><p><b>Diagnostic note.</b> Before comparing signs across sources, identify both metric signature and component ordering.</p>",
+  "other": {
+   "A": "<p>Metric-sign conventions do not change observable causal relations when all formulas are consistent.</p>",
+   "C": "<p>Four-momentum works in either standard signature.</p>",
+   "D": "<p><i>c</i> is the same invariant speed independent of notation.</p>"
+  }
+ },
+ "MCQ-42": {
+  "answer": "D",
+  "page": 13,
+  "why": "<p>Substituting <i>x=t=0</i> into both Lorentz equations gives <i>x'=t'=0</i>.</p><p><b>Diagnostic note.</b> The common-origin event anchors standard configuration and is a useful sign and offset check.</p>",
+  "other": {
+   "A": "<p>At the shared origin event both coordinates vanish; it is not an extended worldline statement.</p>",
+   "B": "<p><i>γ</i> is dimensionless and cannot be a time coordinate.</p>",
+   "C": "<p>Event transformation does not depend on which photon might be discussed.</p>"
+  }
+ },
+ "MCQ-43": {
+  "answer": "A",
+  "page": 14,
+  "why": "<p><i>(m s<sup>−1</sup>)(m)/(m<sup>2</sup> s<sup>−2</sup>)=s</i>.</p><p><b>Diagnostic note.</b> Dimensional analysis catches missing factors of <i>c</i>, one of the most common errors in Lorentz transformations.</p>",
+  "other": {
+   "B": "<p>Dividing by <i>c<sup>2</sup></i> removes two powers of speed.</p>",
+   "C": "<p>The term is not dimensionless because it must be subtracted from <i>t</i>.</p>",
+   "D": "<p>It does not have length units.</p>"
+  }
+ },
+ "MCQ-44": {
+  "answer": "A",
+  "page": 14,
+  "why": "<p>Einstein synchronization assigns the reflection event the midpoint time <i>(t<sub>1</sub>+t<sub>2</sub>)/2</i>.</p><p><b>Diagnostic note.</b> The procedure assumes equal outward and return one-way speeds in that frame, consistent with isotropic <i>c</i>.</p>",
+  "other": {
+   "B": "<p><i>t<sub>2</sub>-t<sub>1</sub></i> is the total round-trip duration.</p>",
+   "C": "<p>This asymmetric combination has no midpoint interpretation.</p>",
+   "D": "<p>Multiplying times produces squared-time units.</p>"
+  }
+ },
+ "MCQ-45": {
+  "answer": "C",
+  "page": 14,
+  "why": "<p>A camera receives photons emitted at different source times, whereas coordinate length uses simultaneous endpoints in one frame.</p><p><b>Diagnostic note.</b> Distinguish an optical image, corrected radar reconstruction, and simultaneous coordinate measurement before invoking contraction.</p>",
+  "other": {
+   "A": "<p>Cameras routinely detect moving objects.</p>",
+   "B": "<p>Transverse Lorentz contraction is absent; optical appearance is a different issue.</p>",
+   "D": "<p>A photograph does not automatically reconstruct the object's rest-frame endpoint separation.</p>"
+  }
+ },
+ "MCQ-46": {
+  "answer": "A",
+  "page": 14,
+  "why": "<p>The two frames disagree about the timing order of spatially separated door events, not about whether each event occurs.</p><p><b>Diagnostic note.</b> Apparent extended-object paradoxes are usually solved by transforming the complete set of endpoint events.</p>",
+  "other": {
+   "B": "<p>A momentary-fit version requires no destruction; stopping introduces additional stress physics.</p>",
+   "C": "<p>The barn retains its proper length in its own frame.</p>",
+   "D": "<p>Doors are ordinary physical systems whose event sequence can be transformed.</p>"
+  }
+ },
+ "MCQ-47": {
+  "answer": "B",
+  "page": 15,
+  "why": "<p>It split coherent light and compared recombined round-trip phases along perpendicular arms.</p><p><b>Diagnostic note.</b> The distinction matters because round-trip light measurements avoid a separate distant-clock synchronization step.</p>",
+  "other": {
+   "A": "<p>The apparatus did not require separated clocks for each one-way arm transit.</p>",
+   "C": "<p>No photon rest-mass measurement was involved.</p>",
+   "D": "<p>Gravitational redshift is unrelated to the ether-wind design.</p>"
+  }
+ },
+ "MCQ-48": {
+  "answer": "A",
+  "page": 15,
+  "why": "<p>Each item is frame-independent once the event pair, path, or system is specified.</p><p><b>Diagnostic note.</b> Relativity is rich in invariants; the challenge is attaching each invariant to the correct geometric or physical object.</p>",
+  "other": {
+   "B": "<p>Coordinate time, moving length, and energy generally change under boosts.</p>",
+   "C": "<p>Momentum components, distant simultaneity, and wavelength are frame-dependent.</p>",
+   "D": "<p>Material speeds, kinetic energy, and position are not universal invariants.</p>"
+  }
+ },
+ "MCQ-49": {
+  "answer": "C",
+  "page": 15,
+  "why": "<p>Different gravitational potentials alter clock rates, an effect outside flat-spacetime special relativity.</p><p><b>Diagnostic note.</b> Real satellite timing combines special-relativistic motion with general-relativistic gravitational effects.</p>",
+  "other": {
+   "A": "<p>Satellites move far below <i>c</i>.</p>",
+   "B": "<p>Atomic clocks are excellent proper-time instruments.</p>",
+   "D": "<p>Lorentz transformations apply to all inertial events and particles, not only photons.</p>"
+  }
+ },
+ "MCQ-50": {
+  "answer": "B",
+  "page": 15,
+  "why": "<p>Conservation of total four-momentum simultaneously enforces total energy and three momentum components.</p><p><b>Diagnostic note.</b> Four-momentum conservation is the organizing rule for decay, collision, creation, annihilation, and binding calculations.</p>",
+  "other": {
+   "A": "<p>Speeds do not add linearly and their sum is not a conserved reaction quantity.</p>",
+   "C": "<p>The invariant mass assigned to a selected composite can change when its internal energy or membership changes.</p>",
+   "D": "<p>Kinetic energy may convert to rest energy or radiation; total energy, not kinetic energy alone, is conserved.</p>"
+  }
+ },
+ "FRQ-01": {
+  "page": 20,
+  "why": "<p><b>(a)</b> Inertial relativity means a closed experiment performed in any inertial frame obeys the same fundamental law form; no such experiment selects absolute rest. Invariant light speed means every inertial observer measuring vacuum light locally obtains <i>c</i>, independent of source or observer inertial velocity.</p><p><b>(b)</b> Galilean coordinates give <i>u'=dx'/dt'=u-v</i>. A light ray with <i>u=c</i> would therefore have <i>u'=c-v</i>, contradicting invariant <i>c</i> for <i>v≠0</i>.</p><p><b>(c)</b> For <i>S'</i> moving at <i>+v</i>,</p><span data-pending=\"1-15A-20-16\"></span><p>The inverse is</p><span data-pending=\"1-15A-20-17\"></span><p><b>(d)</b> If <i>β&lt;&lt;1</i>, then <i>γ≈1</i> and <i>vx/c<sup>2</sup></i> is small on ordinary scales, giving <i>x'≈ x-vt</i>, <i>t'≈ t</i>. The approximation fails when the required fractional accuracy approaches order <i>β<sup>2</sup></i>, or when large distances make the simultaneity term important.</p>",
+  "review": "<ul><li><b>(a), 3 points:</b> law-form equivalence (1); no absolute inertial rest test (1); invariant local vacuum <i>c</i> (1).</li><li><b>(b), 3 points:</b> writes Galilean velocity rule (1); substitutes light (1); identifies contradiction (1).</li><li><b>(c), 3 points:</b> correct forward space/time equations (2); correct inverse signs (1).</li><li><b>(d), 3 points:</b> <i>γ→1</i> (1); obtains Galilean limit (1); states accuracy/domain limitation (1).</li></ul><p><b>Acceptable alternatives.</b> A light-cone invariance argument may replace the velocity derivative in part (b).</p><p><b>Common errors.</b> Saying coordinates themselves are invariant; omitting <i>c<sup>2</sup></i>; using the forward signs as the inverse.</p>"
+ },
+ "FRQ-02": {
+  "page": 21,
+  "why": "<p><b>(a)</b> <i>β=0.60</i> and</p><span data-pending=\"1-15A-21-13\"></span><p><b>(b)</b> Since <i>c(4.00 μs)=1200 m</i>,</p><span data-pending=\"1-15A-21-14\"></span><p>Also <i>vx/c<sup>2</sup>=0.60(900/c)=1.80 μs</i>, so</p><span data-pending=\"1-15A-21-15\"></span><p><b>(c)</b> In <i>S</i>,</p><span data-pending=\"1-15A-21-16\"></span><p>In <i>S'</i>, <i>ct'=825 m</i>, so</p><span data-pending=\"1-15A-21-17\"></span><p><b>(d)</b> The positive interval is timelike. A frame where both events occur at one place has</p><span data-pending=\"1-15A-21-18\"></span><p>No inertial frame makes distinct timelike events simultaneous.</p>",
+  "review": "<ul><li><b>(a), 3 points:</b> <i>β</i> (1); correct formula (1); <i>γ=1.25</i> (1).</li><li><b>(b), 3 points:</b> correct <i>x'</i> (1); correct <i>t'</i> setup (1); <i>2.75 μs</i> (1).</li><li><b>(c), 3 points:</b> interval in each frame (1 each); explicit equality and units (1).</li><li><b>(d), 3 points:</b> timelike classification (1); same-position frame formula (1); <i>0.75c</i> and implication (1).</li></ul><p><b>Acceptable alternatives.</b> Work entirely with <i>ct</i> in metres.</p><p><b>Common errors.</b> Treating microseconds as seconds; using <i>t'=γ t</i> despite spatial separation; calling positive interval spacelike under the stated signature.</p>"
+ },
+ "FRQ-03": {
+  "page": 22,
+  "why": "<p><b>(a)</b> Here <i>cΔ t=900 m</i>, so</p><span data-pending=\"1-15A-22-18\"></span><p>The pair is spacelike.</p><p><b>(b)</b> Set <i>Δ t'=0</i>:</p><span data-pending=\"1-15A-22-19\"></span><p><b>(c)</b> A same-position frame would require</p><span data-pending=\"1-15A-22-20\"></span><p>which is not an allowed material inertial frame.</p><p><b>(d)</b> A subluminal signal would need at least <i>4.00×10<sup>8</sup> m s<sup>−1</sup></i>, so neither event can cause the other. Frames may reverse their coordinate order without reversing any causal chain. All frames agree the separation lies outside the light cone.</p>",
+  "review": "<ul><li><b>(a), 3 points:</b> computes <i>cΔ t</i> (1); interval/value (1); spacelike (1).</li><li><b>(b), 3 points:</b> simultaneity condition (1); calculation (1); <i>0.75c</i> (1).</li><li><b>(c), 3 points:</b> same-position condition (1); <i>1.33c</i> (1); rejects physical frame (1).</li><li><b>(d), 3 points:</b> no subluminal connection (1); order may reverse (1); causal explanation (1).</li></ul><p><b>Acceptable alternatives.</b> A light-cone spacetime diagram can justify parts (c) and (d).</p><p><b>Common errors.</b> Interchanging the two special-frame speeds; saying negative interval means negative elapsed time; treating a coordinate-order reversal as faster-than-light communication.</p>"
+ },
+ "FRQ-04": {
+  "page": 23,
+  "why": "<p><b>(a)</b> In the simple ether frame, the outbound and return longitudinal speeds relative to the apparatus are <i>c-v</i> and <i>c+v</i>:</p><span data-pending=\"1-15A-23-14\"></span><p><b>(b)</b> For the transverse arm, light must have sideways component <i>v</i> to meet the moving mirror. Its transverse component is <i>√(c<sup>2</sup>-v<sup>2</sup>)</i>, giving</p><span data-pending=\"1-15A-23-15\"></span><p><b>(c)</b> Expanding,</p><span data-pending=\"1-15A-23-16\"></span><p>so</p><span data-pending=\"1-15A-23-17\"></span><p>Rotation interchanges arms, reversing the phase difference and producing a periodic fringe shift.</p><p><b>(d)</b> The absent predicted modulation constrained a stationary mechanical ether-wind model. Controls include temperature stabilization, vibration isolation, vacuum operation, wavelength monitoring, reversal, and rotation repeatability. The result did not alone derive all Lorentz dynamics; it joined electromagnetic theory and later tests in motivating relativity.</p>",
+  "review": "<ul><li><b>(a), 3 points:</b> outbound/return times (1); adds correctly (1); simplified expression (1).</li><li><b>(b), 3 points:</b> diagonal-component reasoning (1); one-leg time (1); round-trip formula (1).</li><li><b>(c), 3 points:</b> expansions (1); difference scale (1); rotation signature (1).</li><li><b>(d), 3 points:</b> scoped inference (1); two controls (1); avoids overclaim (1).</li></ul><p><b>Acceptable alternatives.</b> A diagram plus equivalent small-<i>β</i> expansion earns full credit.</p><p><b>Common errors.</b> Using <i>c-v</i> in both directions; predicting a first-order round-trip effect; saying a null result measures a nonzero ether velocity.</p>"
+ },
+ "FRQ-05": {
+  "page": 24,
+  "why": "<p><b>(a)</b></p><span data-pending=\"1-15A-24-15\"></span><p><b>(b)</b> Laboratory mean lifetime:</p><span data-pending=\"1-15A-24-16\"></span><p>Mean distance:</p><span data-pending=\"1-15A-24-17\"></span><p><b>(c)</b> In the muon frame the atmosphere's <i>6.00 km</i> proper thickness is contracted:</p><span data-pending=\"1-15A-24-18\"></span><p><b>(d)</b> The laboratory says the moving muon clock accumulates less proper time; the muon says the moving atmosphere is shorter. Both predict the same meeting events and survival probability. Radioactive decay is exponential: a mean lifetime gives probability <i>e<sup>−t/τ</sup></i>, not a fixed death time for each particle.</p>",
+  "review": "<ul><li><b>(a), 3 points:</b> correct formula (1); substitution (1); <i>γ≈10.0</i> (1).</li><li><b>(b), 3 points:</b> dilated lifetime (1); distance setup (1); <i>6.56 km</i> (1).</li><li><b>(c), 3 points:</b> identifies atmosphere proper length (1); contraction formula (1); <i>0.599 km</i> (1).</li><li><b>(d), 3 points:</b> two-frame reconciliation (2); statistical interpretation (1).</li></ul><p><b>Acceptable alternatives.</b> Calculate identical exponential survival fractions in both frames.</p><p><b>Common errors.</b> Multiplying atmosphere length by <i>γ</i>; using proper lifetime as laboratory time; treating every muon as decaying at exactly <i>2.20 μs</i>.</p>"
+ },
+ "FRQ-06": {
+  "page": 25,
+  "why": "<p><b>(a)</b> For <i>0.60c</i>, <i>γ<sub>1</sub>=1.25</i>:</p><span data-pending=\"1-15A-25-14\"></span><p>For <i>0.80c</i>, <i>γ<sub>2</sub>=1.667</i>:</p><span data-pending=\"1-15A-25-15\"></span><p><b>(b)</b> Earth time is <i>7.00 h</i>. Probe proper time is</p><span data-pending=\"1-15A-25-16\"></span><p><b>(c)</b> Proper time contains <i>√(1-v<sup>2</sup>/c<sup>2</sup>)</i>, a nonlinear function. In general,</p><span data-pending=\"1-15A-25-17\"></span><p>An ordinary arithmetic average speed also ignores how long each segment lasts.</p><p><b>(d)</b></p><span data-pending=\"1-15A-25-18\"></span><p>If Earth gravity matters, gravitational potential changes clock rates and requires general relativity; the Earth frame may also not be globally inertial.</p>",
+  "review": "<ul><li><b>(a), 3 points:</b> two <i>γ</i> values (1); first proper time (1); second proper time (1).</li><li><b>(b), 3 points:</b> Earth total (1); probe sum (1); <i>4.80 h</i> (1).</li><li><b>(c), 3 points:</b> identifies nonlinearity (1); valid expression (1); weighted-duration reasoning (1).</li><li><b>(d), 3 points:</b> correct integral (2); gravitational limitation (1).</li></ul><p><b>Acceptable alternatives.</b> A piecewise worldline diagram may accompany the sum.</p><p><b>Common errors.</b> Averaging <i>0.60c</i> and <i>0.80c</i> without weighting; multiplying coordinate times by <i>γ</i>; including acceleration time after being told to neglect it.</p>"
+ },
+ "FRQ-07": {
+  "page": 26,
+  "why": "<p><b>(a)</b> At <i>0.80c</i>, <i>γ=1.667</i>:</p><span data-pending=\"1-15A-26-18\"></span><p><b>(b)</b></p><span data-pending=\"1-15A-26-19\"></span><p><b>(c)</b> Earth can use synchronized clocks or simultaneous detector triggers at many fixed positions to mark nose and tail locations at one Earth-frame time. A photograph receives photons emitted at different source times, so its image includes light-travel delay, aberration, and perspective unless reconstructed.</p><p><b>(d)</b> The formula compares two inertial simultaneous slices. During acceleration, different parts of an extended craft need coordinated acceleration histories; stress signals cannot propagate instantly. Perfect rigidity is incompatible with relativity. Material deformation must be solved with dynamics, not inferred from one instantaneous <i>γ</i>.</p>",
+  "review": "<ul><li><b>(a), 3 points:</b> <i>γ</i> (1); formula (1); <i>90.0 m</i> (1).</li><li><b>(b), 3 points:</b> uses contracted length (1); speed conversion (1); time value (1).</li><li><b>(c), 3 points:</b> simultaneous endpoint method (2); photography distinction (1).</li><li><b>(d), 3 points:</b> inertial-formula domain (1); finite stress propagation (1); acceleration/material caveat (1).</li></ul><p><b>Acceptable alternatives.</b> One marker plus accurately timed passage events is acceptable if the reconstruction is explained.</p><p><b>Common errors.</b> Using <i>150 m</i> in part (b); contracting transverse dimensions; treating a raw image width as coordinate length.</p>"
+ },
+ "FRQ-08": {
+  "page": 26,
+  "why": "<p><b>(a)</b> Track simultaneity gives <i>Δ t=0</i>, <i>Δ x=600 m</i>. With <i>γ=1.25</i>,</p><span data-pending=\"1-15A-27-17\"></span><p>The <i>+x</i> flash is earlier in the train frame for the stated labeling.</p><p><b>(b)</b></p><span data-pending=\"1-15A-27-18\"></span><p>This is an event separation, not a contracted track segment measured at simultaneous train time.</p><p><b>(c)</b> A lattice of train-frame clocks, synchronized in the train frame, assigns local readings to each flash. The result concerns those clock readings after coordinate transformation, not unequal light arrival times at one passenger. Signal delays can be corrected separately.</p><p><b>(d)</b> Timelike-separated flashes retain their temporal order in every inertial frame. A same-position frame may exist, but no subluminal frame makes distinct timelike events simultaneous.</p>",
+  "review": "<ul><li><b>(a), 3 points:</b> transformation (1); magnitude (1); sign interpretation (1).</li><li><b>(b), 3 points:</b> correct formula (1); <i>750 m</i> (1); distinguishes event separation (1).</li><li><b>(c), 3 points:</b> synchronized local clocks (1); not reception delay (1); coherent operational explanation (1).</li><li><b>(d), 3 points:</b> invariant order (1); same-position possibility (1); no simultaneous frame (1).</li></ul><p><b>Acceptable alternatives.</b> A correct Lorentz-axis spacetime diagram can establish signs.</p><p><b>Common errors.</b> Calling <i>750 m</i> a length contraction; setting <i>Δ t'=0</i>; explaining the result only by which light reaches one observer first.</p>"
+ },
+ "FRQ-09": {
+  "page": 27,
+  "why": "<p><b>(a)</b> <i>γ=1.667</i>, so the barn frame measures</p><span data-pending=\"1-15A-27-19\"></span><p>The pole fits momentarily.</p><p><b>(b)</b> The pole frame measures the moving barn as</p><span data-pending=\"1-15A-28-15\"></span><p>shorter than the <i>20.0 m</i> pole.</p><p><b>(c)</b> In the barn frame both doors can close simultaneously for an instant. Those spatially separated door-closing events are not simultaneous in the pole frame; the front door can close and reopen before the rear door closes. Both frames agree on every door event and pole-door encounter.</p><p><b>(d)</b> If both doors remain closed and stop the pole, forces and compression waves propagate through the pole. Different parts accelerate at different times, so the setup is no longer one rigid inertial rod. Relativistic material dynamics and finite signal speed determine the outcome.</p>",
+  "review": "<ul><li><b>(a), 3 points:</b> <i>γ</i> (1); contraction (1); <i>12.0 m</i> (1).</li><li><b>(b), 3 points:</b> contracts barn (1); <i>7.20 m</i> (1); comparison (1).</li><li><b>(c), 3 points:</b> barn simultaneity (1); pole non-simultaneity/order (1); event agreement (1).</li><li><b>(d), 3 points:</b> stopping breaks inertial setup (1); stress propagation (1); need dynamics (1).</li></ul><p><b>Acceptable alternatives.</b> Transform explicit door events quantitatively.</p><p><b>Common errors.</b> Claiming one frame is wrong; contracting the pole in its own frame; assuming perfectly rigid instantaneous stopping.</p>"
+ },
+ "FRQ-10": {
+  "page": 28,
+  "why": "<p><b>(a)</b></p><span data-pending=\"1-15A-28-16\"></span><p>Its norm is</p><span data-pending=\"1-15A-28-17\"></span><p><b>(b)</b> The separation is lightlike. The spatial magnitude is</p><span data-pending=\"1-15A-28-18\"></span><p>so a light signal can connect the events.</p><p><b>(c)</b> A boost linearly mixes the temporal component with the component parallel to the boost; transverse components behave according to boost direction. The transformed components differ, but Lorentz matrices preserve the Minkowski inner product, leaving zero here.</p><p><b>(d)</b> A Euclidean norm would add all four squares and be positive. Minkowski geometry subtracts spatial squares for the chosen signature. A source using the opposite signature obtains the negative norm, but zero intervals and causal predictions are unchanged.</p>",
+  "review": "<ul><li><b>(a), 3 points:</b> four-vector (1); norm setup (1); zero result (1).</li><li><b>(b), 3 points:</b> spatial magnitude (1); lightlike (1); light connection (1).</li><li><b>(c), 3 points:</b> component mixing (1); changed components (1); invariant inner product (1).</li><li><b>(d), 3 points:</b> Euclidean contrast (1); signature statement (1); physical equivalence (1).</li></ul><p><b>Acceptable alternatives.</b> Component order <i>(x,y,z,ct)</i> is acceptable if metric convention is stated consistently.</p><p><b>Common errors.</b> Adding spatial squares; calling zero interval \"zero distance in every frame\"; defining a photon rest frame.</p>"
+ },
+ "FRQ-11": {
+  "page": 29,
+  "why": "<p><b>(a)</b> A photon moving in <i>+x</i> has <i>p<sub>x</sub>=E/c</i>:</p><span data-pending=\"1-15A-29-15\"></span><p><b>(b)</b> With <i>γ=1.25</i>,</p><span data-pending=\"1-15A-29-16\"></span><span data-pending=\"1-15A-29-17\"></span><p><b>(c)</b></p><span data-pending=\"1-15A-29-18\"></span><p>so invariant mass remains zero. Also <i>p<sub>x</sub>'c=E'</i>, the massless relation corresponding to speed <i>c</i>.</p><p><b>(d)</b> The observer chases the photon and measures a redshift by factor <i>0.500</i>. If the frame moves in <i>-x</i>, replace <i>v</i> with <i>-v</i>:</p><span data-pending=\"1-15A-30-16\"></span><p>a blueshift.</p>",
+  "review": "<ul><li><b>(a), 3 points:</b> energy component (1); momentum component (1); direction/zeros (1).</li><li><b>(b), 3 points:</b> energy transformation (1); <i>2.00 eV</i> (1); momentum result (1).</li><li><b>(c), 3 points:</b> invariant evaluation (1); zero mass (1); <i>E'=p'c</i>/speed conclusion (1).</li><li><b>(d), 3 points:</b> redshift interpretation (1); reverses sign (1); blueshift factor (1).</li></ul><p><b>Acceptable alternatives.</b> Use the longitudinal Doppler factor <i>√((1-β)/(1+β))=0.500</i>.</p><p><b>Common errors.</b> Transforming energy but not momentum; claiming photon speed becomes <i>0.40c</i>; treating <i>eV/c</i> as energy.</p>"
+ },
+ "FRQ-12": {
+  "page": 30,
+  "why": "<p><b>(a)</b></p><span data-pending=\"1-15A-30-17\"></span><p><b>(b)</b></p><span data-pending=\"1-15A-30-18\"></span><p><b>(c)</b> Since <i>E=γ mc<sup>2</sup></i>, <i>γ=3.162</i>. Also</p><span data-pending=\"1-15A-30-19\"></span><p><b>(d)</b> Classical momentum would suggest <i>v=p/m=3c</i>, an impossible result. Classical kinetic energy <i>p<sup>2</sup>/(2m)=4.5mc<sup>2</sup></i> also disagrees. For <i>p&lt;&lt; mc</i>, expand the square root:</p><span data-pending=\"1-15A-31-15\"></span><p>recovering classical kinetic energy.</p>",
+  "review": "<ul><li><b>(a), 3 points:</b> invariant relation (1); substitution (1); <i>3.162mc<sup>2</sup></i> (1).</li><li><b>(b), 3 points:</b> subtracts rest energy (1); correct value (1); labels kinetic (1).</li><li><b>(c), 3 points:</b> <i>γ</i> (1); speed relation (1); <i>0.9487c</i> (1).</li><li><b>(d), 3 points:</b> identifies impossible classical speed (1); low-momentum expansion (1); classical recovery (1).</li></ul><p><b>Acceptable alternatives.</b> Use <i>p=γ mv</i> with the calculated <i>γ</i>.</p><p><b>Common errors.</b> Setting <i>E=pc</i> for a massive particle; treating <i>3mc</i> as a speed; forgetting to subtract rest energy.</p>"
+ },
+ "FRQ-13": {
+  "page": 31,
+  "why": "<p><b>(a)</b> Total energy is <i>E=K+m<sub>e</sub>c<sup>2</sup>=1.511 MeV</i>, so</p><span data-pending=\"1-15A-31-16\"></span><p><b>(b)</b></p><span data-pending=\"1-15A-31-17\"></span><p><b>(c)</b></p><span data-pending=\"1-15A-31-18\"></span><p>so <i>p=1.422 MeV/c</i>.</p><p><b>(d)</b> Classical <i>v=√(2K/m)</i> would give</p><span data-pending=\"1-15A-32-15\"></span><p>which is impossible. Magnetic curvature with known field, time of flight, or momentum-sensitive tracking can test the relativistic <i>p,v</i> relation.</p>",
+  "review": "<ul><li><b>(a), 3 points:</b> total energy (1); ratio (1); <i>γ=2.957</i> (1).</li><li><b>(b), 3 points:</b> correct inversion (2); <i>0.941c</i> (1).</li><li><b>(c), 3 points:</b> invariant relation (1); arithmetic (1); units/result (1).</li><li><b>(d), 3 points:</b> classical setup (1); shows failure (1); valid measurement (1).</li></ul><p><b>Acceptable alternatives.</b> Compute <i>p=γ m<sub>e</sub>v</i> after part (b).</p><p><b>Common errors.</b> Treating <i>1.00 MeV</i> as total energy; using <i>E=pc</i>; reporting momentum in <i>MeV</i> without dividing by <i>c</i>.</p>"
+ },
+ "FRQ-14": {
+  "page": 32,
+  "why": "<p><b>(a)</b> In one dimension,</p><span data-pending=\"1-15A-32-16\"></span><p>Using <i>dγ/dt=γ<sup>3</sup>va/c<sup>2</sup></i>,</p><span data-pending=\"1-15A-32-17\"></span><p>Thus <i>F=γ<sup>3</sup>ma</i>.</p><p><b>(b)</b> At <i>0.80c</i>, <i>γ=1.667</i>, so <i>γ<sup>3</sup>=4.63</i>:</p><span data-pending=\"1-15A-32-18\"></span><p><b>(c)</b> A force changes momentum and delivers power <i>Fv</i>. As <i>γ</i> grows, large momentum and energy increments correspond to smaller speed increments. Reaching <i>c</i> would require <i>γ→∞</i> and unbounded energy.</p><p><b>(d)</b> For transverse acceleration, <i>F<sub>⊥</sub>=γ ma<sub>⊥</sub></i>, while parallel acceleration uses <i>γ<sup>3</sup></i>. No single velocity-dependent scalar mass makes both look Newtonian. Invariant <i>m</i> plus four-momentum preserves geometric clarity.</p>",
+  "review": "<ul><li><b>(a), 3 points:</b> differentiates momentum (1); correct <i>dγ/dt</i> or identity (1); result (1).</li><li><b>(b), 3 points:</b> <i>γ</i> (1); cube (1); <i>0.216F/m</i> (1).</li><li><b>(c), 3 points:</b> momentum/energy increase (1); shrinking speed increments (1); infinite-energy limit (1).</li><li><b>(d), 3 points:</b> transverse relation (1); contrast (1); invariant-mass rationale (1).</li></ul><p><b>Acceptable alternatives.</b> Derive with rapidity or four-force if relations are defined.</p><p><b>Common errors.</b> Using <i>F=γ ma</i> for parallel motion; saying force vanishes at high speed; calling <i>γ m</i> invariant.</p>"
+ },
+ "FRQ-15": {
+  "page": 33,
+  "why": "<p><b>(a)</b></p><span data-pending=\"1-15A-33-21\"></span><p>The increase is <i>0.100 g</i>.</p><p><b>(b)</b> System invariant mass is defined in the center-of-momentum frame of the complete sealed flywheel assembly. Individual rotating pieces have momentum, but their vector total vanishes in that frame. The increased total energy therefore increases <i>M=E<sub>CM</sub>/c<sup>2</sup></i>.</p><p><b>(c)</b> Heating a sealed box also raises internal energy and mass. Binding a nucleus lowers its total energy relative to separated constituents and therefore lowers mass. The sign follows whether center-of-momentum internal energy is added or released.</p><p><b>(d)</b> Practical difficulties include weighing a rapidly spinning device without vibration; isolating thermal expansion and air buoyancy; preventing energy loss; calibrating at <i>10<sup>−4</sup> kg</i> against a huge baseline mass; and accounting for mechanical stress or bearing forces.</p>",
+  "review": "<ul><li><b>(a), 3 points:</b> mass-energy formula (1); calculation (1); <i>10<sup>−4</sup> kg</i>/conversion (1).</li><li><b>(b), 3 points:</b> center-of-momentum frame (1); internal momenta cancel globally (1); invariant-mass explanation (1).</li><li><b>(c), 3 points:</b> heating analogy (1); binding contrast (1); correct sign principle (1).</li><li><b>(d), 3 points:</b> two realistic difficulties (1 each); measurement-context explanation (1).</li></ul><p><b>Acceptable alternatives.</b> A different complete system boundary is valid if energy flux across it is treated explicitly.</p><p><b>Common errors.</b> Dividing by <i>c</i>; claiming internal kinetic energy cannot affect mass; ignoring energy loss while comparing states.</p>"
+ },
+ "FRQ-16": {
+  "page": 34,
+  "why": "<p><b>(a)</b> Each particle has rest energy <i>0.511 MeV</i>. Thus</p><span data-pending=\"1-15A-34-19\"></span><p>Charge also sums to zero.</p><p><b>(b)</b> One photon with positive energy has momentum magnitude <i>p=E/c&gt;0</i>, so it cannot match the initial zero total momentum. Energy alone would balance, but four-momentum would not.</p><p><b>(c)</b> Two photons must have equal and opposite momenta. Therefore they move in opposite directions and, for the symmetric rest initial state, each has</p><span data-pending=\"1-15A-34-20\"></span><p>Their energies sum to <i>1.022 MeV</i> and momenta cancel.</p><p><b>(d)</b> A Lorentz boost of the center-of-momentum two-photon state produces unequal laboratory photon energies: the forward photon is blueshifted and the backward photon redshifted. Their total laboratory four-momentum equals the boosted initial pair four-momentum, while the system invariant mass remains <i>1.022 MeV/c<sup>2</sup></i>.</p>",
+  "review": "<ul><li><b>(a), 3 points:</b> total energy (1); zero momentum (1); relevant units/state (1).</li><li><b>(b), 3 points:</b> photon <i>p=E/c</i> (1); conflict with zero momentum (1); four-momentum conclusion (1).</li><li><b>(c), 3 points:</b> opposite directions (1); equal energies (1); value/conservation check (1).</li><li><b>(d), 3 points:</b> unequal Doppler-shifted lab energies (1); total conservation (1); invariant system mass (1).</li></ul><p><b>Acceptable alternatives.</b> More than two photons are allowed if their vector momenta sum to zero.</p><p><b>Common errors.</b> Producing one photon; giving each photon <i>1.022 MeV</i>; claiming the system invariant mass becomes zero.</p>"
+ },
+ "FRQ-17": {
+  "page": 34,
+  "why": "<p><b>(a)</b></p><span data-pending=\"1-15A-35-16\"></span><p><b>(b)</b> The bound state has lower total center-of-momentum energy, so its mass is lower. During formation, approximately <i>139.7 MeV</i> must leave as radiation or kinetic energy, with momentum balanced by recoil and products.</p><p><b>(c)</b></p><span data-pending=\"1-15A-35-17\"></span><p>A positive <i>Q</i> means the reaction can release energy, subject to other conservation laws.</p><p><b>(d)</b> Product energy division is constrained by vector momentum, product masses, and frame. In a two-body center-of-momentum final state, momenta are equal and opposite but kinetic energies depend on masses. In a laboratory fixed-target frame, center-of-momentum motion also carries energy.</p>",
+  "review": "<ul><li><b>(a), 3 points:</b> mass defect relation (1); substitution (1); <i>139.7 MeV</i> (1).</li><li><b>(b), 3 points:</b> lower bound-state energy (1); released energy (1); recoil/momentum accounting (1).</li><li><b>(c), 3 points:</b> <i>Q</i> definition (1); <i>9.315 MeV</i> (1); sign interpretation (1).</li><li><b>(d), 3 points:</b> momentum constrains division (1); mass/frame dependence (1); valid example (1).</li></ul><p><b>Acceptable alternatives.</b> Report <i>140 MeV</i> and <i>9.32 MeV</i> with justified rounding.</p><p><b>Common errors.</b> Using the inverse conversion; assigning all <i>Q</i> to one product without recoil; saying mass is not conserved so no conservation applies.</p>"
+ },
+ "FRQ-18": {
+  "page": 35,
+  "why": "<p>Let each photon energy be <i>E=2.00 MeV</i>, with momentum magnitude <i>E/c</i>.</p><p><b>(a)</b> Opposite directions give <b><i>P</i></b><i><sub>tot</sub>=0</i> and <i>E<sub>tot</sub>=4.00 MeV</i>. Thus</p><span data-pending=\"1-15A-35-18\"></span><p><b>(b)</b> In the same direction, <i>P<sub>tot</sub>=2E/c</i>, so</p><span data-pending=\"1-15A-35-19\"></span><p>The collinear two-photon system is massless.</p><p><b>(c)</b> For angle <i>θ</i>,</p><span data-pending=\"1-15A-36-17\"></span><p>Therefore</p><span data-pending=\"1-15A-36-18\"></span><p>so</p><span data-pending=\"1-15A-36-19\"></span><p><b>(d)</b> Each photon has zero invariant mass, but composite mass depends on total energy and vector total momentum. Opposing momentum cancels, leaving a center-of-momentum frame with positive energy; parallel momentum does not.</p>",
+  "review": "<ul><li><b>(a), 3 points:</b> total energy/momentum (1); invariant relation (1); mass value (1).</li><li><b>(b), 3 points:</b> total momentum (1); norm calculation (1); zero mass (1).</li><li><b>(c), 3 points:</b> vector-sum magnitude (1); invariant algebra (1); general result (1).</li><li><b>(d), 3 points:</b> constituent masses insufficient (1); vector momentum role (1); center-of-momentum interpretation (1).</li></ul><p><b>Acceptable alternatives.</b> Derive with four-vector dot products <i>2p<sub>1</sub>· p<sub>2</sub></i>.</p><p><b>Common errors.</b> Adding photon invariant masses to get zero in every geometry; adding momentum magnitudes for opposite directions; omitting the square root.</p>"
+ },
+ "FRQ-19": {
+  "page": 36,
+  "why": "<p><b>(a)</b> A violation could appear as a resonant-frequency difference depending on apparatus orientation or sidereal time, implying direction-dependent effective light propagation or material response beyond modeled effects.</p><p><b>(b)</b> Rotate the orthogonal resonators continuously or step between orientations, exchange readout channels, and fit harmonics tied to turntable and Earth rotation. Special relativity predicts no residual orientation-correlated frequency shift after known mechanical/environmental effects.</p><p><b>(c)</b> Examples: temperature changes frequency, controlled by thermal stabilization and thermometry; rotation stress deforms cavities, tested by reversal and different rotation speeds; vibration/tilt shifts length, monitored by accelerometers and isolation; laser drift is suppressed with common-source comparison; magnetic or pressure effects are shielded and recorded.</p><p><b>(d)</b> Report a fitted amplitude with uncertainty and translate it into a confidence bound on a specified Lorentz-violating coefficient. Do not claim infinite-precision equality. Like Michelson-Morley, the experiment seeks orientation modulation, but modern resonators offer longer integration, different materials, and much greater sensitivity.</p>",
+  "review": "<ul><li><b>(a), 3 points:</b> directional observable (1); frequency comparison (1); relation to Lorentz violation (1).</li><li><b>(b), 3 points:</b> modulation/reversal protocol (1); harmonic correlation (1); null prediction (1).</li><li><b>(c), 3 points:</b> three systematic-control pairs (1 each).</li><li><b>(d), 3 points:</b> finite bound language (1); uncertainty/model coefficient (1); historical connection (1).</li></ul><p><b>Acceptable alternatives.</b> Atomic spectroscopy or clock anisotropy designs earn credit if equally specific.</p><p><b>Common errors.</b> Saying a null is exact proof; rotating without modeling centrifugal stress; measuring only a fixed offset.</p>"
+ },
+ "FRQ-20": {
+  "page": 37,
+  "why": "<p><b>(a)</b> Moving clocks do not malfunction; each measures invariant proper time along its worldline. Coordinate comparisons require specified events and synchronized clocks. Relativity of simultaneity persists after correcting light-travel delay: Lorentz-related clock lattices assign different times to spacelike-separated events.</p><p><b>(b)</b> Modern convention keeps invariant mass <i>m</i> fixed. Energy and momentum are frame-dependent components of</p><span data-pending=\"1-15A-37-20\"></span><p>with invariant <i>E<sup>2</sup>-p<sup>2</sup>c<sup>2</sup>=m<sup>2</sup>c<sup>4</sup></i>. The phrase \"relativistic mass\" can encode <i>γ m</i> but obscures this structure.</p><p><b>(c)</b> In electron-positron annihilation at rest, <i>1.022 MeV</i> of rest energy becomes photon energy, but two opposing photons are needed so total momentum remains zero. Mass-energy equivalence strengthens, rather than replaces, four-momentum conservation.</p><p><b>(d)</b> Galilean mechanics is adequate when <i>β<sup>2</sup></i> corrections are below required accuracy and gravity is unimportant. Special relativity is required for high speeds, precision flat-spacetime timing, light, and particle reactions. General relativity is required when gravitational potential, curvature, or global noninertial geometry matters. Quantum theory may also be required for reaction probabilities.</p>",
+  "review": "<ul><li><b>(a), 3 points:</b> proper-time correction (1); event/synchronization definition (1); not visual delay alone (1).</li><li><b>(b), 3 points:</b> invariant mass (1); four-momentum components (1); invariant relation/terminology (1).</li><li><b>(c), 3 points:</b> valid reaction energy (1); momentum conservation (1); coherent conclusion (1).</li><li><b>(d), 3 points:</b> Galilean domain (1); special-relativistic domain (1); general-relativistic domain/accuracy qualification (1).</li></ul><p><b>Acceptable alternatives.</b> Nuclear binding or two-photon system mass can replace annihilation if four-momentum is explicit.</p><p><b>Common errors.</b> Treating optical delay as all simultaneity; mixing mass conventions; claiming special relativity includes gravitational clock shifts.</p>"
+ }
+});

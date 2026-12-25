@@ -1,0 +1,478 @@
+Feynman.add('3-18', 'lessons', [
+ {
+  "id": "1",
+  "title": "Electric dipole radiation",
+  "page": 3,
+  "groups": [
+   {
+    "body": "<p>What photon helicity amplitudes and angular pattern follow when an initial <i>j=1,m=+1</i> state radiates to <i>j=0</i>?</p>"
+   },
+   {
+    "body": "<p>Choose the initial quantization axis and a photon emitted at polar angle <i>θ</i>. Angular momentum along the photon direction is represented by right or left helicity; the final material state has no angular momentum.</p><span class=\"fl-display\">A_R=a\\frac{1+\\cos \\theta }2,\\quad A_L=-a\\frac{1-\\cos \\theta }2,\\quad I(\\theta )\\propto1+\\cos ^2\\theta</span>",
+    "heading": "Building the model"
+   },
+   {
+    "body": "<p>Rotate the initial spin-one state into the photon-axis basis. Only components compatible with photon helicity <i>+1</i> or <i>-1</i> contribute when the daughter has <i>j=0</i>. The spin-one rotation coefficients give the two displayed amplitudes. If polarization is unobserved, the helicity final states are orthogonal, so <i>I=|A<sub>R</sub>|<sup>2</sup>+|A<sub>L</sub>|<sup>2</sup>=|a|<sup>2</sup>(1+cos<sup>2</sup>θ)/2</i>. Electric-dipole radiation changes the material parity because the electric dipole operator is parity odd; magnetic-dipole radiation instead connects equal parities.</p>",
+    "heading": "Derivation"
+   },
+   {
+    "body": "<p>The forward direction selects one helicity, the backward direction selects the other, and the equatorial direction gives equal magnitudes. The angular distribution is even under <i>θ maps to π-θ</i>.</p>",
+    "heading": "What we can measure"
+   },
+   {
+    "body": "<p>Check <i>I(0)=I(π)</i>, <i>I(π/2)</i> is half the axial value, and the two probabilities add without a cross term. Reverse initial <i>m</i> and verify helicities exchange.</p>",
+    "heading": "Independent checks"
+   },
+   {
+    "body": "<p>The ideal transition has sharp <i>j,m</i>, no multipole mixing, and a fixed quantization axis. Atomic structure and detector acceptance set the scale and may add higher multipoles.</p>",
+    "heading": "Domain of validity"
+   },
+   {
+    "body": "<p>The two polarization amplitudes do not interfere in a polarization-insensitive detector because they end in orthogonal photon states.</p>",
+    "heading": "Common mistake",
+    "kind": "alert"
+   },
+   {
+    "body": "<p>Use polarization-resolved angular counts to identify multipole content and test electric-versus-magnetic parity selection.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/3-18T-05-16.webp\" alt=\"Dipole Parity States · odd-parity excited state · even-parity ground state · electric-dipole emission changes atomic parity while the photon carries angular momentum\"></button><figcaption>Helicity-resolved electric-dipole emission versus angle and the associated material parity change.</figcaption></figure>",
+    "heading": "Applications"
+   }
+  ]
+ },
+ {
+  "id": "2",
+  "title": "Light scattering",
+  "page": 5,
+  "groups": [
+   {
+    "body": "<p>How do absorption and re-emission amplitudes combine to predict polarization-dependent dipole scattering?</p>"
+   },
+   {
+    "body": "<p>Let the incident photon travel along <i>+z</i> with <b><i>ε</i></b><i><sub>in</sub>=x̂</i>. Observe the scattered photon in the <i>xz</i> plane along <b><i>k</i></b> <i>̂'=(sinθ,0,cosθ)</i>. Its transverse analyzer basis is <b><i>ε</i></b><i><sub>∥</sub> =(cosθ,0,-sinθ)</i> in the scattering plane and <b><i>ε</i></b><i><sub>⊥</sub> =ŷ</i> perpendicular to it. Treat the scatterer as a <i>j=0</i> ground state excited virtually to <i>j=1</i>, then returned to <i>j=0</i>, retaining coherent intermediate magnetic components.</p><span class=\"fl-display\">A_{x\\to\\parallel}=ac\\boldsymbol\\varepsilon_\\parallel^*\\cdot \\hat{\\mathbf x}=ac\\cos \\theta ,\\quad A_{x\\to\\perp}=ac\\boldsymbol\\varepsilon_\\perp^*\\cdot \\hat{\\mathbf x}=0,\\quad I_{x\\to\\parallel}\\propto\\cos ^2\\theta</span>",
+    "heading": "Building the model"
+   },
+   {
+    "body": "<p>In a circular basis, absorption and emission coefficients multiply and the compatible intermediate amplitudes add. Transforming to the declared transverse linear basis gives the equivalent dot-product rule <i>A ∝</i> <b><i>ε</i></b><i><sub>out</sub><sup>*</sup>·</i> <b><i>ε</i></b><i><sub>in</sub></i>. Thus the in-plane analyzer has amplitude <i>accosθ</i>, whereas the perpendicular analyzer receives two equal, opposite intermediate contributions and has zero amplitude. Squaring the surviving amplitude gives <i>cos<sup>2</sup>θ</i>. The zero is an amplitude cancellation, not a missing-energy paradox; other directions and polarizations carry the radiation.</p>",
+    "heading": "Derivation"
+   },
+   {
+    "body": "<p>Quantum angular-momentum amplitudes reproduce the classical transverse-dipole radiation pattern while retaining single-photon detections and polarization correlations.</p>",
+    "heading": "What we can measure"
+   },
+   {
+    "body": "<p>At <i>θ=0</i>, the parallel amplitude is maximal; at <i>π/2</i>, it vanishes. Sum over a complete outgoing polarization basis and compare with the unpolarized pattern. Keep intermediate alternatives coherent.</p>",
+    "heading": "Independent checks"
+   },
+   {
+    "body": "<p>The model neglects resonance denominators, frequency shifts, recoil, multiple scattering, and detailed atomic levels. Near resonance, the reduced factor <i>c</i> is complex and frequency dependent.</p>",
+    "heading": "Domain of validity"
+   },
+   {
+    "body": "<p>One must add intermediate amplitudes before squaring but add probabilities only after outgoing polarization records are distinguished.</p>",
+    "heading": "Common mistake",
+    "kind": "alert"
+   },
+   {
+    "body": "<p>Use polarization nulls and angular dependence to calibrate scatterers, analyze atmospheric polarization, or identify anisotropic corrections.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/3-18T-06-20.webp\" alt=\"Light Scattering Polarization · a · parallel · crossed · scattering amplitudes depend on the overlap of incident and analyzed polarization states\"></button><figcaption>Incident and scattered polarization bases showing the parallel cos theta amplitude and crossed-channel null.</figcaption></figure>",
+    "heading": "Applications"
+   }
+  ]
+ },
+ {
+  "id": "3",
+  "title": "The annihilation of positronium",
+  "page": 6,
+  "groups": [
+   {
+    "body": "<p>Why does singlet positronium decay to two photons with entangled polarizations while triplet positronium requires at least three photons?</p>"
+   },
+   {
+    "body": "<p>Work in the positronium rest frame with photon 1 along <i>+z</i> and photon 2 along <i>-z</i>. Helicity labels are defined along their respective momenta. For laboratory linear-analyzer angles <i>α,β</i>, declare <i>|α</i>⟩<i><sub>1</sub>=(e<sup>−iα</sup>|R</i>⟩<i><sub>1</sub>+e<sup>iα</sup>|L</i>⟩<i><sub>1</sub>)/√(2)</i> and <i>|β</i>⟩<i><sub>2</sub>=(e<sup>iβ</sup>|R</i>⟩<i><sub>2</sub>+e<sup>−iβ</sup>|L</i>⟩<i><sub>2</sub>)/√(2)</i>; the opposite phases account for the counterpropagating local axes.</p><span class=\"fl-display\">|\\Psi_{2\\gamma }\\rangle =\\frac{|RR\\rangle -|LL\\rangle }{\\sqrt2},\\quad P_\\mathrm{same}(\\alpha ,\\beta )=\\sin ^2(\\alpha -\\beta ),\\quad P_\\mathrm{crossed}(\\alpha ,\\beta )=\\cos ^2(\\alpha -\\beta )</span>",
+    "heading": "Building the model"
+   },
+   {
+    "body": "<p>For total spin zero, rotational invariance and the annihilation amplitudes produce the normalized coherent difference of equal-helicity labels relative to each photon momentum. With <i>|α<sub>⊥</sub></i> ⟩<i><sub>1</sub>=(e<sup>−iα</sup>|R</i>⟩<i><sub>1</sub>-e<sup>iα</sup>|L</i>⟩<i><sub>1</sub>)/√(2)</i> and the analogous oppositely phased photon-2 state, each same-label joint outcome has probability <i>sin<sup>2</sup>(α-β)/2</i>, and each crossed-label outcome has probability <i>cos<sup>2</sup>(α-β)/2</i>. Thus equal analyzer axes give perfectly orthogonal output labels. Tracing either photon gives <i>I/2</i>, so every local analyzer transmits with probability one-half independent of the remote setting. For an initial triplet, a <i>180<sup>°</sup></i> rotation and interchange of the identical photons impose incompatible signs on a two-photon amplitude; Bose symmetry forces it to vanish. Three photons avoid that restriction.</p>",
+    "heading": "Derivation"
+   },
+   {
+    "body": "<p>The pair is entangled: it has definite joint correlations but neither photon alone possesses a pure polarization state. A classical mixture of <i>RR</i> and <i>LL</i> lacks the phase-dependent linear correlations.</p>",
+    "heading": "What we can measure"
+   },
+   {
+    "body": "<p>Normalize the state, trace out one photon to get an unpolarized marginal, and rotate both analyzers to verify basis-independent joint structure. Keep each helicity relative to its own momentum.</p>",
+    "heading": "Independent checks"
+   },
+   {
+    "body": "<p>Real decays include angular acceptance, detector inefficiency, higher-order corrections, and finite positronium motion. The selection argument assumes the relevant discrete symmetries and identical-photon exchange.</p>",
+    "heading": "Domain of validity"
+   },
+   {
+    "body": "<p>Entanglement is not ignorance about which pre-existing polarization pair was emitted; the relative minus sign changes measurable joint outcomes.</p>",
+    "heading": "Common mistake",
+    "kind": "alert"
+   },
+   {
+    "body": "<p>Predict coincidence curves for chosen analyzers and use them to distinguish a coherent pair from a statistical mixture.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/3-18T-07-17.webp\" alt=\"Positronium Correlations · Ps · the two photons form one entangled polarization state with correlated analyzer outcomes\"></button><figcaption>Back-to-back positronium photons with circular and linear analyzer coincidence correlations.</figcaption></figure>",
+    "heading": "Applications"
+   }
+  ]
+ },
+ {
+  "id": "4",
+  "title": "Rotation matrix for any spin",
+  "page": 8,
+  "groups": [
+   {
+    "body": "<p>How can a finite rotation amplitude be computed for arbitrary <i>j,m,m'</i>?</p>"
+   },
+   {
+    "body": "<p>Represent rotations by Wigner small-<i>d</i> coefficients in the convention <i>d<sup>j</sup><sub>m'm</sub>(θ)=</i>⟨ <i>j,m'|R<sub>y</sub>(θ)|j,m</i>⟩, with <i>R<sub>y</sub>|+</i>⟩<i>=c|+</i>⟩<i>-s|-</i>⟩, <i>R<sub>y</sub>|-</i>⟩<i>=s|+</i>⟩<i>+c|-</i>⟩, <i>c=cos(θ/2)</i>, and <i>s=sin(θ/2)</i>. The allowed total <i>j</i> stays fixed while the magnetic label mixes.</p><span class=\"fl-display\">d^j_{m',m}(\\theta )=N_m N_{m'}\\sum_t\\frac{(-1)^t c^{2j+m-m'-2t}s^{m'-m+2t}}{D_t},\\quad N_q=\\sqrt{(j+q)!(j-q)!},\\quad D_t=(j+m-t)!\\,t!\\allowbreak\\,(m'-m+t)!\\,(j-m'-t)!</span>",
+    "heading": "Building the model"
+   },
+   {
+    "body": "<p>The sum runs over integers <i>max(0,m-m')≤ t≤min(j+m,j-m')</i>, exactly the values for which all four denominator factorial arguments are nonnegative. The displayed sign <i>(-1)<sup>t</sup></i> follows from the declared spinor convention; changing basis phases can move signs but cannot change probabilities. Substituting <i>j=1/2,m=1/2,m'=-1/2</i> gives <i>-s</i>, which audits the sign against the defining spinor rotation. For integer <i>j</i> and <i>m=m'=0</i>, the sum reduces to <i>d<sup>j</sup><sub>00</sub>(θ)=P<sub>j</sub>(cosθ)</i>. A <i>z</i> rotation remains diagonal: <i>R<sub>z</sub>(φ)|j,m</i>⟩<i>=e<sup>imφ</sup>|j,m</i>⟩.</p>",
+    "heading": "Derivation"
+   },
+   {
+    "body": "<p>The formula is a representation of rotations, not an additional force law. It packages the same group composition and unitarity seen in low-spin tables.</p>",
+    "heading": "What we can measure"
+   },
+   {
+    "body": "<p>Test <i>d<sup>j</sup>(0)</i> as the identity, column normalization, composition, and the known spin-half and spin-one cases. Factorial bounds prevent nonexistent magnetic states.</p>",
+    "heading": "Independent checks"
+   },
+   {
+    "body": "<p>Basis phases can alter signs, and very large <i>j</i> needs stable numerical evaluation. Half-integer factorial expressions are interpreted through integer-valued combinations because <i>j± m</i> are integers.</p>",
+    "heading": "Domain of validity"
+   },
+   {
+    "body": "<p>Do not sum over illegal <i>t</i> values or mistake a component amplitude for its squared probability.</p>",
+    "heading": "Common mistake",
+    "kind": "alert"
+   },
+   {
+    "body": "<p>Compute analyzer probabilities, semiclassical angular patterns, and coupling coefficients across atomic and nuclear systems.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/3-18T-09-17.webp\" alt=\"General Spin Rotation · m=j · m=0 · m=-j · Wigner rotation amplitudes give every projection-to-projection transition for spin j\"></button><figcaption>Magnetic substates mixed by an arbitrary-spin rotation, highlighting the zero-to-zero Legendre-polynomial path.</figcaption></figure>",
+    "heading": "Applications"
+   }
+  ]
+ },
+ {
+  "id": "5",
+  "title": "Measuring a nuclear spin",
+  "page": 9,
+  "groups": [
+   {
+    "body": "<p>How can a gamma-ray angular distribution reveal an aligned nucleus's spin?</p>"
+   },
+   {
+    "body": "<p>Prepare an excited nucleus with integer <i>j≥1</i> in <i>m=0</i> relative to an alignment axis and observe a pure order-<i>j</i> gamma transition to a <i>j<sub>f</sub>=0</i> daughter. A real photon has only helicities <i>λ=+1,-1</i>, so the directional amplitudes are proportional to <i>d<sup>j</sup><sub>λ,0</sub>(θ)</i>; there is no longitudinal <i>λ=0</i> photon channel.</p><span class=\"fl-display\">I_\\gamma (\\theta )\\propto|d^j_{1,0}(\\theta )|^2+|d^j_{-1,0}(\\theta )|^2=\\frac{2(1-x^2)}{j(j+1)}[P'_j(x)]^2,\\quad x=\\cos \\theta</span>",
+    "heading": "Building the model"
+   },
+   {
+    "body": "<p>Rotate the initial <i>|j,0</i>⟩ state into the photon-axis basis and retain only the two transverse helicities. The associated-Legendre identity gives <i>|d<sup>j</sup><sub>±1,0</sub>|<sup>2</sup>=(1-x<sup>2</sup>)[P'<sub>j</sub>(x)]<sup>2</sup>/[j(j+1)]</i>; summing the two orthogonal helicity records produces the displayed rate. For <i>j=1</i>, it is proportional to <i>sin<sup>2</sup>θ</i>. For <i>j=2</i>, since <i>P'<sub>2</sub>(x)=3x</i>, it is proportional to <i>sin<sup>2</sup>θcos<sup>2</sup>θ</i>. Zeros and lobes therefore supply spin-sensitive signatures, but they are not the zeros and lobes of <i>[P<sub>j</sub>]<sup>2</sup></i>.</p>",
+    "heading": "Derivation"
+   },
+   {
+    "body": "<p>Transversality forces axial zeros for an aligned <i>m=0</i> source, while additional zeros come from the derivative of the Legendre polynomial. Phase information between multipoles requires polarization-sensitive interference.</p>",
+    "heading": "What we can measure"
+   },
+   {
+    "body": "<p>Verify nonnegativity, the axial zeros at <i>θ=0,π</i>, the <i>sin<sup>2</sup>θ</i> dipole limit for <i>j=1</i>, and the <i>0,π/2,π</i> nodes for <i>j=2</i>. Normalize with the solid-angle measure only after fixing the overall reduced matrix element.</p>",
+    "heading": "Independent checks"
+   },
+   {
+    "body": "<p>Incomplete alignment, mixed <i>m</i> populations, multipole mixing, cascades, and detector geometry modify the ideal squared-polynomial curve.</p>",
+    "heading": "Domain of validity"
+   },
+   {
+    "body": "<p>The zero-to-zero coefficient <i>d<sup>j</sup><sub>00</sub>=P<sub>j</sub></i> would describe a scalar <i>m'=0</i> channel; substituting it for a gamma ray invents a forbidden longitudinal photon polarization.</p>",
+    "heading": "Common mistake",
+    "kind": "alert"
+   },
+   {
+    "body": "<p>Fit corrected angular counts to helicity-summed <i>|d<sup>j</sup><sub>1,0</sub>|<sup>2</sup>+|d<sup>j</sup><sub>-1,0</sub>|<sup>2</sup></i> forms, then test robustness to alignment and multipole mixing.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/3-18T-10-20.webp\" alt=\"Nuclear Spin Legendre · cos angle · count rate · spin 1 spin 2 · squared Legendre patterns distinguish candidate nuclear spins from angular counts\"></button><figcaption>Helicity-summed gamma angular patterns, with transverse-photon nodes for several candidate nuclear spins.</figcaption></figure>",
+    "heading": "Applications"
+   }
+  ]
+ },
+ {
+  "id": "6",
+  "title": "Composition of angular momentum",
+  "page": 10,
+  "groups": [
+   {
+    "body": "<p>Which total angular momenta can arise from two subsystems, and how are coupled states built from product states?</p>"
+   },
+   {
+    "body": "<p>Start with product labels <i>m<sub>a</sub>,m<sub>b</sub></i>, whose sum fixes total <i>M</i>. Ladder operators and normalization generate irreducible total-<i>J</i> multiplets. Clebsch-Gordan coefficients implement the unitary basis change.</p><span class=\"fl-display\">J=j_a+j_b,j_a+j_b-1,\\ldots,|j_a-j_b|,\\quad M=m_a+m_b</span>",
+    "heading": "Building the model"
+   },
+   {
+    "body": "<p>The stretched product with <i>M=j<sub>a</sub>+j<sub>b</sub></i> uniquely belongs to <i>J=j<sub>a</sub>+j<sub>b</sub></i>. Lower it to generate that multiplet, then choose normalized states orthogonal to it at the next <i>M</i> to seed the next <i>J</i>, continuing until dimensions are exhausted. The number of distinct <i>J</i> multiplets is <i>2min(j<sub>a</sub>,j<sub>b</sub>)+1</i>. For one-half plus one-half, the triplet is symmetric and the singlet is antisymmetric. For one-half plus one, the <i>J=3/2</i> and <i>J=1/2</i> states have coefficients involving <i>√(2/3)</i> and <i>√(1/3)</i>, with signs set by convention.</p>",
+    "heading": "Derivation"
+   },
+   {
+    "body": "<p>Total angular momentum is not obtained by adding magnitudes like ordinary scalars; magnetic projections add directly, while allowed total magnitudes form a discrete triangle range.</p>",
+    "heading": "What we can measure"
+   },
+   {
+    "body": "<p>Count dimensions: <i>(2j<sub>a</sub>+1)(2j<sub>b</sub>+1)=Σ<sub>J</sub>(2J+1)</i>. Verify normalization, orthogonality, ladder coefficients, and consistent phase choice.</p>",
+    "heading": "Independent checks"
+   },
+   {
+    "body": "<p>If subsystems are identical, exchange symmetry imposes additional restrictions. Coupling order and coefficient signs are conventional, though measurable probabilities are invariant.</p>",
+    "heading": "Domain of validity"
+   },
+   {
+    "body": "<p>A Clebsch-Gordan coefficient is an amplitude, not a probability, and one overall sign choice propagates through a whole multiplet.</p>",
+    "heading": "Common mistake",
+    "kind": "alert"
+   },
+   {
+    "body": "<p>Build hyperfine, atomic, and nuclear coupled states and predict selection rules or analyzer probabilities.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/3-18T-11-25.webp\" alt=\"Clebsch Gordan Ladder · + · 0 · - · +2 · +1 · 0 · -1 · -2 · Clebsch-Gordan coupling · ladder operations and normalization construct the allowed total-angular-momentum combinations\"></button><figcaption>Product-state lattice, fixed-M diagonals, and ladder construction of total-J multiplets.</figcaption></figure>",
+    "heading": "Applications"
+   }
+  ]
+ },
+ {
+  "id": "7",
+  "title": "Added Note 1: Derivation of the rotation matrix",
+  "page": 12,
+  "groups": [
+   {
+    "body": "<p>How does a symmetric collection of <i>2j</i> spin-one-half factors derive the maximal-<i>j</i> rotation coefficients?</p>"
+   },
+   {
+    "body": "<p>Use the spin-<i>j</i> representation as the completely symmetric subspace of <i>2j</i> abstract spinors. This is a representation construction and does not assert that every physical spin-<i>j</i> object is composite.</p><span class=\"fl-display\">r=j+m,\\quad s=j-m,\\quad N_{r,s}=\\frac{(2j)!}{r!\\,s!}</span>",
+    "heading": "Building the model"
+   },
+   {
+    "body": "<p>There are <i>N<sub>r,s</sub>=(2j)!/(r!s!)</i> distinct placements. Rotate each plus spinor as <i>c|+</i>⟩<i>-s<sub>θ</sub>|-</i>⟩ and each minus spinor as <i>s<sub>θ</sub>|+</i>⟩<i>+c|-</i>⟩, where <i>c=cos(θ/2)</i> and <i>s<sub>θ</sub>=sin(θ/2)</i> with convention signs. Expand the product, collect terms with <i>r'=j+m'</i> plus factors, count which original plus and minus factors flipped, and divide by the initial and final symmetric-state normalizations. The allowed flip count produces exactly the finite factorial sum and half-angle powers of <i>d<sup>j</sup><sub>m'm</sub></i>.</p>",
+    "heading": "Derivation"
+   },
+   {
+    "body": "<p>The derivation explains factorials as combinatorics, half angles as spinor rotations, and the finite sum as all indistinguishable ways to reach the same final magnetic count.</p>",
+    "heading": "What we can measure"
+   },
+   {
+    "body": "<p>Recover spin-half and spin-one tables, verify the number of symmetric basis states is <i>2j+1</i>, and check every rotation column is normalized.</p>",
+    "heading": "Independent checks"
+   },
+   {
+    "body": "<p>The constituent spinors are mathematical carriers of the representation. Interpreting them as literal internal particles without independent evidence is unwarranted.</p>",
+    "heading": "Domain of validity"
+   },
+   {
+    "body": "<p>The construction proves a representation identity, not the physical compositeness of nuclei, atoms, or elementary particles.</p>",
+    "heading": "Common mistake",
+    "kind": "alert"
+   },
+   {
+    "body": "<p>Use the combinatorial method to derive selected high-spin coefficients and implement stable numerical rotations.</p>",
+    "heading": "Applications"
+   }
+  ]
+ },
+ {
+  "id": "8",
+  "title": "Added Note 2: Conservation of parity in photon emission",
+  "page": 13,
+  "groups": [
+   {
+    "body": "<p>How can photon emission conserve parity when a directional circular-helicity state is not itself a parity eigenstate?</p>"
+   },
+   {
+    "body": "<p>Parity reverses photon momentum while angular momentum, as an axial quantity, is unchanged. Therefore a helicity label relative to momentum changes when direction reverses. Complete states must include both direction and polarization.</p><span class=\"fl-display\">P|R,\\uparrow \\rangle =\\eta _\\gamma |L,\\downarrow \\rangle ,\\quad |\\gamma _\\pm\\rangle =\\frac{|R,\\uparrow \\rangle \\pm|L,\\downarrow \\rangle }{\\sqrt2}</span>",
+    "heading": "Building the model"
+   },
+   {
+    "body": "<p>Acting with inversion maps the upward right-helicity state to a downward left-helicity state up to the intrinsic photon-field convention <i>η<sub>γ</sub></i>. The symmetric and antisymmetric combinations are parity eigenstates with opposite eigenvalues. Analogous combinations pair <i>L,↑</i> with <i>R,↓</i>. A parity-conserving emission amplitude relates the coefficients of these complete alternatives and yields electric- or magnetic-multipole selection rules. Assigning parity to <i>|R,↑</i>⟩ alone is impossible because parity sends it to a different state.</p>",
+    "heading": "Derivation"
+   },
+   {
+    "body": "<p>Parity is a property of a complete transformation orbit, not of an incompletely specified helicity with one fixed direction. This resolves the apparent conflict between directional photons and parity-conserving electromagnetic emission.</p>",
+    "heading": "What we can measure"
+   },
+   {
+    "body": "<p>Apply parity twice, verify the paired combinations return with eigenvalues, and check that direction and helicity are both transformed. Connect the material parity change to electric versus magnetic multipoles.</p>",
+    "heading": "Independent checks"
+   },
+   {
+    "body": "<p>Weak interactions can violate parity, and detector geometry may select one direction. The note concerns electromagnetic emission under the stated symmetry, not every photon-producing process.</p>",
+    "heading": "Domain of validity"
+   },
+   {
+    "body": "<p>A single circular photon traveling in one chosen direction has no definite parity by itself; completing the state with its inverted partner is essential.</p>",
+    "heading": "Common mistake",
+    "kind": "alert"
+   },
+   {
+    "body": "<p>Build parity-adapted photon bases for transition selection rules and distinguish genuine violation from incomplete state labelling.</p>",
+    "heading": "Applications"
+   }
+  ]
+ },
+ {
+  "id": "examples",
+  "title": "Worked examples and concept checks",
+  "page": 14,
+  "groups": [
+   {
+    "body": "<p><b>Problem.</b> Evaluate the two E1 helicity amplitudes at <i>θ=0</i> and <i>π</i>.</p><p><b>Representation.</b> Insert the endpoint cosines.</p><p><b>Solution.</b> At zero, <i>A<sub>R</sub>=a,A<sub>L</sub>=0</i>; at <i>π</i>, <i>A<sub>R</sub>=0,A<sub>L</sub>=-a</i>.</p><p><b>Physical interpretation.</b> The emission direction selects opposite helicity at opposite poles.</p><p><b>Verification.</b> Both poles have equal total intensity.</p><p><b>Extension.</b> Reverse initial <i>m</i>.</p><p><b>Why this solution is trustworthy.</b> The independent check is: Both poles have equal total intensity. For the extension-Reverse initial <i>m</i>.-identify the first equation or modeling assumption that changes before recomputing the result.</p>",
+    "heading": "Worked Example 1 - Dipole helicity endpoints",
+    "kind": "example"
+   },
+   {
+    "body": "<p><b>Problem.</b> Sum the E1 helicity probabilities.</p><p><b>Representation.</b> Square separately and add.</p><p><b>Solution.</b> <i>|a|<sup>2</sup>[(1+cosθ)<sup>2</sup>+(1-cosθ)<sup>2</sup>]/4=|a|<sup>2</sup>(1+cos<sup>2</sup>θ)/2</i>.</p><p><b>Physical interpretation.</b> Orthogonal polarization records remove the cross term.</p><p><b>Verification.</b> The equator is half the polar intensity.</p><p><b>Extension.</b> Insert a circular analyzer.</p><p><b>Why this solution is trustworthy.</b> The independent check is: The equator is half the polar intensity. For the extension-Insert a circular analyzer.-identify the first equation or modeling assumption that changes before recomputing the result.</p>",
+    "heading": "Worked Example 2 - Unpolarized dipole intensity",
+    "kind": "example"
+   },
+   {
+    "body": "<p><b>Problem.</b> An <i>x</i>-polarized photon travels along <i>+z</i>, scatters into the <i>xz</i> plane, and is analyzed along <i>ŷ</i>. Why does this perpendicular-channel amplitude vanish?</p><p><b>Representation.</b> Transform and add the circular intermediate amplitudes, or take the outgoing-incoming polarization dot product.</p><p><b>Solution.</b> Equal-magnitude routes cancel coherently; equivalently, <i>ŷ·x̂=0</i>, so <i>A<sub>x→ ⊥</sub> =0</i>.</p><p><b>Physical interpretation.</b> The null is interference, not absence of intermediate excitation.</p><p><b>Verification.</b> A small analyzer rotation toward the in-plane transverse direction makes the amplitude grow linearly.</p><p><b>Extension.</b> Break symmetry with an anisotropic scatterer.</p><p><b>Why this solution is trustworthy.</b> The independent check is: A small analyzer rotation toward the in-plane transverse direction makes the amplitude grow linearly. For the extension-Break symmetry with an anisotropic scatterer.-identify the first equation or modeling assumption that changes before recomputing the result.</p>",
+    "heading": "Worked Example 3 - Scattering null",
+    "kind": "example"
+   },
+   {
+    "body": "<p><b>Problem.</b> Normalize <i>|RR</i>⟩<i>-|LL</i>⟩.</p><p><b>Representation.</b> Use orthogonality of the two product states.</p><p><b>Solution.</b> The norm is two, so the coefficient is <i>1/√(2)</i>.</p><p><b>Physical interpretation.</b> Each circular coincidence has probability one-half.</p><p><b>Verification.</b> The reduced one-photon state is unpolarized.</p><p><b>Extension.</b> Change the relative phase and predict linear correlations.</p><p><b>Why this solution is trustworthy.</b> The independent check is: The reduced one-photon state is unpolarized. For the extension-Change the relative phase and predict linear correlations.-identify the first equation or modeling assumption that changes before recomputing the result.</p>",
+    "heading": "Worked Example 4 - Positronium normalization",
+    "kind": "example"
+   },
+   {
+    "body": "<p><b>Problem.</b> Distinguish the positronium state from a 50-50 <i>RR/LL</i> mixture.</p><p><b>Representation.</b> Compare off-diagonal coherence in a linear basis.</p><p><b>Solution.</b> The pure state has a relative minus amplitude and phase-sensitive linear coincidences; the mixture has no cross term.</p><p><b>Physical interpretation.</b> Identical circular statistics do not imply identical states.</p><p><b>Verification.</b> Both reduced single-photon states are the same, so joint data are required.</p><p><b>Extension.</b> Choose analyzer angles that maximize contrast.</p><p><b>Why this solution is trustworthy.</b> The independent check is: Both reduced single-photon states are the same, so joint data are required. For the extension-Choose analyzer angles that maximize contrast.-identify the first equation or modeling assumption that changes before recomputing the result.</p>",
+    "heading": "Worked Example 5 - Entanglement versus mixture",
+    "kind": "example"
+   },
+   {
+    "body": "<p><b>Problem.</b> Write the ideal gamma intensity for an aligned <i>j=2,m=0</i> nucleus decaying to <i>j<sub>f</sub>=0</i>.</p><p><b>Representation.</b> Sum the two transverse-helicity probabilities and use <i>P'<sub>2</sub>(x)=3x</i>.</p><p><b>Solution.</b> <i>I<sub>γ</sub>(θ) ∝ (1-cos<sup>2</sup>θ)[P'<sub>2</sub>(cosθ)]<sup>2</sup> ∝ sin<sup>2</sup>θcos<sup>2</sup>θ</i>.</p><p><b>Physical interpretation.</b> Photon transversality creates polar nodes, and the derivative supplies the equatorial node.</p><p><b>Verification.</b> The pattern is nonnegative, symmetric front-to-back, and zero at <i>0,π/2,π</i>.</p><p><b>Extension.</b> Include incomplete alignment or multipole mixing.</p><p><b>Why this solution is trustworthy.</b> The independent check is: The pattern is nonnegative, symmetric front-to-back, and zero at <i>0,π/2,π</i>. For the extension-Include incomplete alignment or multipole mixing.-identify the first equation or modeling assumption that changes before recomputing the result.</p>",
+    "heading": "Worked Example 6 - Spin-two gamma pattern",
+    "kind": "example"
+   },
+   {
+    "body": "<p><b>Problem.</b> Combine <i>j<sub>a</sub>=2</i> and <i>j<sub>b</sub>=1/2</i>.</p><p><b>Representation.</b> List total <i>J</i> from sum to difference.</p><p><b>Solution.</b> The allowed totals are <i>J=5/2</i> and <i>J=3/2</i>.</p><p><b>Physical interpretation.</b> There are <i>2min(2,1/2)+1=2</i> multiplets.</p><p><b>Verification.</b> Dimensions <i>6+4=10=(5)(2)</i> agree.</p><p><b>Extension.</b> List their <i>M</i> values.</p><p><b>Why this solution is trustworthy.</b> The independent check is: Dimensions <i>6+4=10=(5)(2)</i> agree. For the extension-List their <i>M</i> values.-identify the first equation or modeling assumption that changes before recomputing the result.</p>",
+    "heading": "Worked Example 7 - Angular-momentum triangle",
+    "kind": "example"
+   },
+   {
+    "body": "<p><b>Problem.</b> Construct triplet and singlet <i>M=0</i> states.</p><p><b>Representation.</b> Use symmetric and antisymmetric combinations.</p><p><b>Solution.</b> <i>|1,0</i>⟩<i>=(|+-</i>⟩<i>+|-+</i>⟩<i>)/√(2)</i> and <i>|0,0</i>⟩<i>=(|+-</i>⟩<i>-|-+</i>⟩<i>)/√(2)</i>.</p><p><b>Physical interpretation.</b> The basis change separates exchange symmetry and total spin.</p><p><b>Verification.</b> The states are normalized and orthogonal.</p><p><b>Extension.</b> Apply one ladder operator.</p><p><b>Why this solution is trustworthy.</b> The independent check is: The states are normalized and orthogonal. For the extension-Apply one ladder operator.-identify the first equation or modeling assumption that changes before recomputing the result.</p>",
+    "heading": "Worked Example 8 - Two spin halves",
+    "kind": "example"
+   },
+   {
+    "body": "<p><b>Problem.</b> For <i>j=3/2,m=1/2</i>, find <i>r,s</i> and the number of placements.</p><p><b>Representation.</b> Use <i>r=j+m,s=j-m</i>.</p><p><b>Solution.</b> <i>r=2,s=1</i>, with <i>3!/(2!1!)=3</i> distinct symmetric terms.</p><p><b>Physical interpretation.</b> Combinatorics supplies rotation normalization factors.</p><p><b>Verification.</b> The symmetric subspace has four <i>m</i> values.</p><p><b>Extension.</b> Write the normalized state.</p><p><b>Why this solution is trustworthy.</b> The independent check is: The symmetric subspace has four <i>m</i> values. For the extension-Write the normalized state.-identify the first equation or modeling assumption that changes before recomputing the result.</p>",
+    "heading": "Worked Example 9 - Symmetric-spin count",
+    "kind": "example"
+   },
+   {
+    "body": "<p><b>Problem.</b> Form parity-adapted combinations from <i>|R,↑</i>⟩ and <i>|L,↓</i>⟩.</p><p><b>Representation.</b> Add and subtract the paired states.</p><p><b>Solution.</b> The normalized plus and minus combinations map to themselves up to opposite parity eigenvalues and the common photon convention factor.</p><p><b>Physical interpretation.</b> A directional helicity alone is not a parity eigenstate.</p><p><b>Verification.</b> Apply inversion twice and recover the state.</p><p><b>Extension.</b> Relate the sign to E1 and M1 material parity rules.</p><p><b>Why this solution is trustworthy.</b> The independent check is: Apply inversion twice and recover the state. For the extension-Relate the sign to E1 and M1 material parity rules.-identify the first equation or modeling assumption that changes before recomputing the result.</p>",
+    "heading": "Worked Example 10 - Photon parity pair",
+    "kind": "example"
+   },
+   {
+    "body": "<p><b>Question.</b> Why add E1 helicity probabilities?</p>",
+    "heading": "Concept Check 1",
+    "kind": "check",
+    "answer": "<p><b>Answer.</b> The outgoing helicities are orthogonal final photon records.</p>"
+   },
+   {
+    "body": "<p><b>Question.</b> What produces the crossed-polarizer scattering null?</p>",
+    "heading": "Concept Check 2",
+    "kind": "check",
+    "answer": "<p><b>Answer.</b> Coherent cancellation of intermediate angular-momentum amplitudes.</p>"
+   },
+   {
+    "body": "<p><b>Question.</b> Why is the positronium pair entangled?</p>",
+    "heading": "Concept Check 3",
+    "kind": "check",
+    "answer": "<p><b>Answer.</b> Its coherent joint superposition cannot be factored and has phase-dependent correlations.</p>"
+   },
+   {
+    "body": "<p><b>Question.</b> Why is a triplet two-photon annihilation forbidden?</p>",
+    "heading": "Concept Check 4",
+    "kind": "check",
+    "answer": "<p><b>Answer.</b> Rotation behavior and identical-boson exchange impose incompatible signs, forcing the amplitude to zero.</p>"
+   },
+   {
+    "body": "<p><b>Question.</b> Why is the gamma pattern not <i>[P<sub>j</sub>]<sup>2</sup></i>?</p>",
+    "heading": "Concept Check 5",
+    "kind": "check",
+    "answer": "<p><b>Answer.</b> A real photon has helicity <i>±1</i>, so one sums <i>|d<sup>j</sup><sub>1,0</sub>|<sup>2</sup>+|d<sup>j</sup><sub>-1,0</sub>|<sup>2</sup></i>; <i>d<sup>j</sup><sub>00</sub>=P<sub>j</sub></i> is a nonexistent longitudinal channel here.</p>"
+   },
+   {
+    "body": "<p><b>Question.</b> What adds directly when angular momenta are composed?</p>",
+    "heading": "Concept Check 6",
+    "kind": "check",
+    "answer": "<p><b>Answer.</b> Magnetic projections add to <i>M</i>; total magnitudes occupy the triangle range.</p>"
+   },
+   {
+    "body": "<p><b>Question.</b> What do the fictitious spin halves in Added Note 1 mean?</p>",
+    "heading": "Concept Check 7",
+    "kind": "check",
+    "answer": "<p><b>Answer.</b> They construct the spin-<i>j</i> representation and do not assert physical compositeness.</p>"
+   },
+   {
+    "body": "<p><b>Question.</b> Why lacks one directional helicity definite parity?</p>",
+    "heading": "Concept Check 8",
+    "kind": "check",
+    "answer": "<p><b>Answer.</b> Parity reverses momentum and maps it to the opposite direction-helicity state.</p>"
+   }
+  ]
+ },
+ {
+  "id": "review",
+  "title": "Review and reference",
+  "page": 25,
+  "groups": [
+   {
+    "body": "<p>Do not add probabilities before combining coherent intermediate scattering routes, and do not add amplitudes across orthogonal detected photon polarizations. The positronium state is not a hidden classical choice between <i>RR</i> and <i>LL</i>; its relative phase controls linear correlations. Helicity is defined relative to each photon's own momentum. A rotation coefficient is an amplitude, but a real gamma ray requires the transverse <i>m'=±1</i> coefficients rather than <i>d<sup>j</sup><sub>00</sub></i>. Angular-momentum projections add directly, but magnitudes follow the triangle range and Clebsch-Gordan coefficients must be normalized. The symmetric spinor construction does not prove compositeness. Finally, one directional photon state has no definite parity; the inverted direction-helicity partner is part of the complete parity eigenstate.</p>",
+    "heading": "Common mistake",
+    "kind": "alert"
+   },
+   {
+    "body": "<p>Electric-dipole emission from <i>j=1,m=1</i> to <i>j=0</i> has helicity amplitudes proportional to <i>(1±cosθ)/2</i> and unobserved-polarization intensity <i>1+cos<sup>2</sup>θ</i>. Combining absorption and emission gives the polarization-dependent <i>cos<sup>2</sup>θ</i> light-scattering law. Singlet positronium decays into the entangled state <i>(|RR</i>⟩<i>-|LL</i>⟩<i>)/√(2)</i>; exchange and rotation forbid a triplet two-photon final state. Arbitrary-spin rotations use Wigner coefficients, with <i>d<sup>j</sup><sub>00</sub>=P<sub>j</sub>(cosθ)</i>. For an aligned <i>m=0</i> nucleus emitting a real gamma ray to spin zero, summing helicities gives <i>I<sub>γ</sub> ∝ 2(1-x<sup>2</sup>)[P'<sub>j</sub>(x)]<sup>2</sup>/[j(j+1)]</i>, not <i>[P<sub>j</sub>(x)]<sup>2</sup></i>. Coupling <i>j<sub>a</sub>,j<sub>b</sub></i> produces every <i>J</i> from the sum down to the absolute difference and normalized Clebsch-Gordan amplitudes. Symmetric spinors derive the general rotation formula, while complete counterpropagating photon combinations restore definite parity for electromagnetic selection rules.</p>",
+    "heading": "Chapter summary",
+    "major": true
+   },
+   {
+    "heading": "Formula sheet",
+    "kind": "part",
+    "body": ""
+   },
+   {
+    "body": "<span class=\"fl-display\">A_R=a\\frac{1+\\cos \\theta }2,\\quad A_L=-a\\frac{1-\\cos \\theta }2,\\quad I(\\theta )\\propto1+\\cos ^2\\theta</span>",
+    "heading": "18-1 Electric dipole radiation"
+   },
+   {
+    "body": "<span class=\"fl-display\">A_{x\\to\\parallel}=ac\\boldsymbol\\varepsilon_\\parallel^*\\cdot \\hat{\\mathbf x}=ac\\cos \\theta ,\\quad A_{x\\to\\perp}=ac\\boldsymbol\\varepsilon_\\perp^*\\cdot \\hat{\\mathbf x}=0,\\quad I_{x\\to\\parallel}\\propto\\cos ^2\\theta</span>",
+    "heading": "18-2 Light scattering"
+   },
+   {
+    "body": "<span class=\"fl-display\">|\\Psi_{2\\gamma }\\rangle =\\frac{|RR\\rangle -|LL\\rangle }{\\sqrt2},\\quad P_\\mathrm{same}(\\alpha ,\\beta )=\\sin ^2(\\alpha -\\beta ),\\quad P_\\mathrm{crossed}(\\alpha ,\\beta )=\\cos ^2(\\alpha -\\beta )</span>",
+    "heading": "18-3 The annihilation of positronium"
+   },
+   {
+    "body": "<span class=\"fl-display\">d^j_{m',m}(\\theta )=N_m N_{m'}\\sum_t\\frac{(-1)^t c^{2j+m-m'-2t}s^{m'-m+2t}}{D_t},\\quad N_q=\\sqrt{(j+q)!(j-q)!},\\quad D_t=(j+m-t)!\\,t!\\allowbreak\\,(m'-m+t)!\\,(j-m'-t)!</span>",
+    "heading": "18-4 Rotation matrix for any spin"
+   },
+   {
+    "body": "<span class=\"fl-display\">I_\\gamma (\\theta )\\propto|d^j_{1,0}(\\theta )|^2+|d^j_{-1,0}(\\theta )|^2=\\frac{2(1-x^2)}{j(j+1)}[P'_j(x)]^2,\\quad x=\\cos \\theta</span>",
+    "heading": "18-5 Measuring a nuclear spin"
+   },
+   {
+    "body": "<span class=\"fl-display\">J=j_a+j_b,j_a+j_b-1,\\ldots,|j_a-j_b|,\\quad M=m_a+m_b</span>",
+    "heading": "18-6 Composition of angular momentum"
+   },
+   {
+    "body": "<span class=\"fl-display\">r=j+m,\\quad s=j-m,\\quad N_{r,s}=\\frac{(2j)!}{r!\\,s!}</span>",
+    "heading": "18-7 Added Note 1: Derivation of the rotation matrix"
+   },
+   {
+    "body": "<span class=\"fl-display\">P|R,\\uparrow \\rangle =\\eta _\\gamma |L,\\downarrow \\rangle ,\\quad |\\gamma _\\pm\\rangle =\\frac{|R,\\uparrow \\rangle \\pm|L,\\downarrow \\rangle }{\\sqrt2}</span>",
+    "heading": "18-8 Added Note 2: Conservation of parity in photon emission"
+   },
+   {
+    "body": "<ul><li><b>electric-dipole transition.</b> A parity-changing radiation transition governed by a polar-vector operator.</li><li><b>magnetic-dipole transition.</b> A same-parity radiation transition governed by an axial magnetic operator.</li><li><b>reduced amplitude.</b> A direction-independent dynamical factor separated from rotation geometry.</li><li><b>positronium.</b> A bound electron-positron system with singlet and triplet spin configurations.</li><li><b>Wigner coefficient.</b> A component amplitude for rotating <i>|j,m</i>⟩ into <i>|j,m'</i>⟩.</li><li><b>Legendre polynomial.</b> The <i>m=m'=0</i> integer-spin rotation function.</li><li><b>Clebsch-Gordan coefficient.</b> A basis-change amplitude between product and total-angular-momentum states.</li><li><b>stretched state.</b> The unique maximum-<i>M</i> product state of a coupled multiplet.</li><li><b>multiplet.</b> The <i>2J+1</i> magnetic states sharing one total <i>J</i>.</li><li><b>parity-adapted photon state.</b> A superposition of direction-helicity partners that is an inversion eigenstate.</li></ul>",
+    "heading": "Glossary",
+    "major": true
+   }
+  ]
+ }
+]);

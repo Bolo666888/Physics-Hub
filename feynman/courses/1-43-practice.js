@@ -1,0 +1,674 @@
+Feynman.add('1-43', 'practice', {
+ "questions": [
+  {
+   "id": "MCQ-01",
+   "page": 4,
+   "prompt": "<p>If the conditional collision probability in short time <i>dt</i> is <i>dt/τ</i>, the no-collision survival probability is</p>",
+   "choices": [
+    "<i>1+t/τ</i> for all time.",
+    "<i>e<sup>+t/τ</sup></i>.",
+    "<i>τ/t</i>.",
+    "<i>e<sup>−t/τ</sup></i>."
+   ]
+  },
+  {
+   "id": "MCQ-02",
+   "page": 4,
+   "prompt": "<p>What does mean collision time <i>τ</i> imply about individual intervals?</p>",
+   "choices": [
+    "Every interval is exactly <i>τ</i>.",
+    "Their average is <i>τ</i>, but individual intervals vary broadly.",
+    "No interval can exceed <i>τ</i>.",
+    "Half of all intervals must equal zero."
+   ]
+  },
+  {
+   "id": "MCQ-03",
+   "page": 4,
+   "prompt": "<p>For exponential free times with mean <i>τ</i>, the survival probability at <i>t=τ</i> is</p>",
+   "choices": [
+    "<i>e<sup>−1</sup></i>, about <i>0.368</i>.",
+    "exactly one half.",
+    "exactly zero.",
+    "<i>e</i>, about <i>2.718</i>."
+   ]
+  },
+  {
+   "id": "MCQ-04",
+   "page": 4,
+   "prompt": "<p>The median exponential free-flight time is</p>",
+   "choices": [
+    "<i>2τ</i>.",
+    "<i>τln2</i>.",
+    "<i>τ/e</i>.",
+    "<i>τln10</i>."
+   ]
+  },
+  {
+   "id": "MCQ-05",
+   "page": 5,
+   "prompt": "<p>The memoryless property means</p>",
+   "choices": [
+    "every collision occurs at a predictable clock time.",
+    "conditional survival for an additional time is independent of how long the molecule has already survived.",
+    "the mean waiting time becomes zero after observation begins.",
+    "a long-surviving molecule must collide immediately."
+   ]
+  },
+  {
+   "id": "MCQ-06",
+   "page": 5,
+   "prompt": "<p>The probability density corresponding to <i>P(T&gt;t)=e<sup>−t/τ</sup></i> is</p>",
+   "choices": [
+    "<i>p(t)=τ e<sup>+t/τ</sup></i>.",
+    "<i>p(t)=1/τ</i> over all positive time.",
+    "<i>p(t)=e<sup>−t/τ</sup></i> with units of time.",
+    "<i>p(t)=τ<sup>−1</sup>e<sup>−t/τ</sup></i> for <i>t≥0</i>."
+   ]
+  },
+  {
+   "id": "MCQ-07",
+   "page": 5,
+   "prompt": "<p>For a stationary constant collision rate, the expected number of collisions in duration <i>T</i> is</p>",
+   "choices": [
+    "<i>τ/T</i>.",
+    "<i>Tτ</i>.",
+    "<i>T/τ</i>.",
+    "<i>e<sup>−T/τ</sup></i> only."
+   ]
+  },
+  {
+   "id": "MCQ-08",
+   "page": 5,
+   "prompt": "<p>A mixture of molecules with very different speeds may show nonexponential ensemble survival because</p>",
+   "choices": [
+    "different subpopulations have different collision hazards.",
+    "exponential laws forbid any collisions.",
+    "all cross sections must be zero.",
+    "mean time cannot be defined for mixtures."
+   ]
+  },
+  {
+   "id": "MCQ-09",
+   "page": 5,
+   "prompt": "<p>The mean time from an arbitrary observation instant to the next collision equals <i>τ</i> in the ideal model because</p>",
+   "choices": [
+    "all free intervals have equal length.",
+    "the observer changes molecular speed.",
+    "the exponential waiting process is memoryless.",
+    "the next collision always occurs halfway through a flight."
+   ]
+  },
+  {
+   "id": "MCQ-10",
+   "page": 6,
+   "prompt": "<p>The simple connection between mean free path and collision time is</p>",
+   "choices": [
+    "<i>l=τ/v</i>.",
+    "<i>l=vτ</i>.",
+    "<i>l=v/τ</i>.",
+    "<i>l=v<sup>2</sup>τ<sup>2</sup></i> as a length."
+   ]
+  },
+  {
+   "id": "MCQ-11",
+   "page": 6,
+   "prompt": "<p>In the stationary-target model, mean free path is</p>",
+   "choices": [
+    "<i>l=σ<sub>c</sub>/n<sub>0</sub></i>.",
+    "<i>l=n<sub>0</sub>σ<sub>c</sub></i>.",
+    "<i>l=1/(n<sub>0</sub>σ<sub>c</sub>)</i>.",
+    "<i>l=n<sub>0</sub>/σ<sub>c</sub></i>."
+   ]
+  },
+  {
+   "id": "MCQ-12",
+   "page": 6,
+   "prompt": "<p>Why is cross section measured in square metres?</p>",
+   "choices": [
+    "It is a molecular volume.",
+    "It is the time between collisions.",
+    "It is an effective area that converts a swept distance and target density into collision probability.",
+    "It is always the literal surface area of a sphere."
+   ]
+  },
+  {
+   "id": "MCQ-13",
+   "page": 6,
+   "prompt": "<p>For hard spheres of radii <i>r<sub>1</sub></i> and <i>r<sub>2</sub></i>, the geometric collision cross section is</p>",
+   "choices": [
+    "<i>π(r<sub>1</sub>+r<sub>2</sub>)<sup>2</sup></i>.",
+    "<i>4π(r<sub>1</sub><sup>2</sup>+r<sub>2</sub> <sup>2</sup>)</i>.",
+    "<i>π(r<sub>1</sub>-r<sub>2</sub>)<sup>2</sup></i> always.",
+    "<i>(r<sub>1</sub>+r<sub>2</sub>)<sup>3</sup></i>."
+   ]
+  },
+  {
+   "id": "MCQ-14",
+   "page": 6,
+   "prompt": "<p>If target density triples with cross section fixed, mean free path becomes</p>",
+   "choices": [
+    "three times as large.",
+    "nine times as large.",
+    "unchanged.",
+    "one third as large."
+   ]
+  },
+  {
+   "id": "MCQ-15",
+   "page": 7,
+   "prompt": "<p>The distance survival law in the simple constant spatial hazard model is</p>",
+   "choices": [
+    "<i>P(x)=e<sup>−x/l</sup></i>.",
+    "<i>P(x)=x/l</i> for all distances.",
+    "<i>P(x)=e<sup>+x/l</sup></i>.",
+    "<i>P(x)=l/x</i>."
+   ]
+  },
+  {
+   "id": "MCQ-16",
+   "page": 7,
+   "prompt": "<p>Why can the exact identical-gas mean free path include a factor near <i>1/√(2)</i>?</p>",
+   "choices": [
+    "Molecular radii become imaginary.",
+    "Both test and target molecules move, changing the average relative speed.",
+    "The gas density is always doubled by observation.",
+    "Every collision is perfectly inelastic."
+   ]
+  },
+  {
+   "id": "MCQ-17",
+   "page": 7,
+   "prompt": "<p>A measured cross section that changes with molecular speed is</p>",
+   "choices": [
+    "equivalent to a negative mean free path.",
+    "impossible because every cross section is a rigid disk.",
+    "proof that density has no units.",
+    "compatible with an effective interaction area determined by dynamics."
+   ]
+  },
+  {
+   "id": "MCQ-18",
+   "page": 7,
+   "prompt": "<p>Under complete momentum randomization at each collision, a weak constant force produces drift speed</p>",
+   "choices": [
+    "<i>v<sub>d</sub>=Fτ/m</i>.",
+    "<i>v<sub>d</sub>=mFτ</i>.",
+    "<i>v<sub>d</sub>=τ/(mF)</i>.",
+    "<i>v<sub>d</sub>=F/(mτ)</i>."
+   ]
+  },
+  {
+   "id": "MCQ-19",
+   "page": 7,
+   "prompt": "<p>Why is the naive result <i>Fτ/(2m)</i> wrong for the drift?</p>",
+   "choices": [
+    "Newton's second law is invalid between collisions.",
+    "It treats all free flights as equal to their mean and samples their midpoints incorrectly.",
+    "Thermal velocities are exactly zero.",
+    "The force reverses after half a flight."
+   ]
+  },
+  {
+   "id": "MCQ-20",
+   "page": 8,
+   "prompt": "<p>Mobility per force in this chapter is</p>",
+   "choices": [
+    "<i>μ=F/v<sub>d</sub></i>.",
+    "<i>μ=m/τ<sub>p</sub></i>.",
+    "<i>μ=v<sub>d</sub>/F=τ<sub>p</sub>/m</i>.",
+    "<i>μ=qE/v<sub>d</sub></i>."
+   ]
+  },
+  {
+   "id": "MCQ-21",
+   "page": 8,
+   "prompt": "<p>For a heavy tracer retaining momentum through many collisions, the <i>τ</i> used in drift should be</p>",
+   "choices": [
+    "the time to the very first molecular contact only.",
+    "the longer momentum-relaxation time.",
+    "zero because the particle is heavy.",
+    "the container age."
+   ]
+  },
+  {
+   "id": "MCQ-22",
+   "page": 8,
+   "prompt": "<p>Drift velocity is usually much smaller than thermal speed because</p>",
+   "choices": [
+    "ions have no thermal motion.",
+    "the force cancels every collision exactly.",
+    "drift and thermal speed are identical by definition.",
+    "it is a small imbalance superposed on large random velocities."
+   ]
+  },
+  {
+   "id": "MCQ-23",
+   "page": 8,
+   "prompt": "<p>If force reverses in the linear regime, drift velocity</p>",
+   "choices": [
+    "reverses with the same magnitude.",
+    "squares and doubles.",
+    "becomes unrelated to force.",
+    "keeps its direction forever."
+   ]
+  },
+  {
+   "id": "MCQ-24",
+   "page": 8,
+   "prompt": "<p>At sufficiently strong force, mobility may cease to be constant because</p>",
+   "choices": [
+    "mass loses all dimensions.",
+    "electric charge must vanish.",
+    "the carrier distribution and collision rate can change.",
+    "linear response becomes more exact at every field."
+   ]
+  },
+  {
+   "id": "MCQ-25",
+   "page": 9,
+   "prompt": "<p>Conventional electric mobility <i>μ<sub>E</sub>=v<sub>d</sub>/E</i> is related in magnitude to force mobility by</p>",
+   "choices": [
+    "<i>μ<sub>E</sub>=μ</i> regardless of units.",
+    "<i>μ<sub>E</sub>=μ/|q|</i>.",
+    "<i>μ<sub>E</sub>=q<sup>2</sup>μ</i>.",
+    "<i>μ<sub>E</sub>=|q|μ</i>."
+   ]
+  },
+  {
+   "id": "MCQ-26",
+   "page": 9,
+   "prompt": "<p>The relaxation-time drift model assumes collisions</p>",
+   "choices": [
+    "never occur.",
+    "produce a common directed speed without force.",
+    "randomize directed momentum on an effective time scale while preserving an equilibrium thermal background.",
+    "remove all random motion permanently."
+   ]
+  },
+  {
+   "id": "MCQ-27",
+   "page": 9,
+   "prompt": "<p>For one ionic species with force mobility <i>μ</i>, conductivity is</p>",
+   "choices": [
+    "<i>σ=nq<sup>2</sup>μ</i>.",
+    "<i>σ=μ/(nq<sup>2</sup>)</i>.",
+    "<i>σ=nqμ</i> under the same mobility definition.",
+    "<i>σ=nq<sup>2</sup>/μ</i>."
+   ]
+  },
+  {
+   "id": "MCQ-28",
+   "page": 9,
+   "prompt": "<p>Why do negative ions contribute positive conductivity?</p>",
+   "choices": [
+    "Their charge and drift direction both reverse, so charge flux remains along the conventional-current direction.",
+    "Their charges become positive in a field.",
+    "They do not move.",
+    "Conductivity is defined to ignore all negative carriers."
+   ]
+  },
+  {
+   "id": "MCQ-29",
+   "page": 9,
+   "prompt": "<p>For plate spacing <i>b</i> and voltage <i>V</i>, the uniform field magnitude is</p>",
+   "choices": [
+    "<i>V/b<sup>2</sup></i>.",
+    "<i>Vb</i>.",
+    "<i>b/V</i>.",
+    "<i>V/b</i>."
+   ]
+  },
+  {
+   "id": "MCQ-30",
+   "page": 10,
+   "prompt": "<p>The current in the chapter's one-species plate model is</p>",
+   "choices": [
+    "<i>I=nq<sup>2</sup>μ(A/b)V</i>.",
+    "<i>I=nb/(q<sup>2</sup>μ A V)</i>.",
+    "<i>I=nqμ(b/A)V</i>.",
+    "<i>I=qV</i> independent of carriers and geometry."
+   ]
+  },
+  {
+   "id": "MCQ-31",
+   "page": 10,
+   "prompt": "<p>If plate area doubles with all material properties and separation fixed, conductance</p>",
+   "choices": [
+    "halves.",
+    "doubles.",
+    "stays fixed.",
+    "quadruples."
+   ]
+  },
+  {
+   "id": "MCQ-32",
+   "page": 10,
+   "prompt": "<p>For several independent ionic species, total conductivity is</p>",
+   "choices": [
+    "the product of all species conductivities.",
+    "the sum of their individual <i>n<sub>s</sub>q<sub>s</sub><sup>2</sup>μ<sub>s</sub></i> contributions.",
+    "zero whenever both signs are present.",
+    "determined only by the heaviest species."
+   ]
+  },
+  {
+   "id": "MCQ-33",
+   "page": 10,
+   "prompt": "<p>Ohmic conductivity can fail at large field if</p>",
+   "choices": [
+    "the charge is nonzero.",
+    "the units of current remain amperes.",
+    "the plate area is measurable.",
+    "carrier density, mobility, or field uniformity changes with the applied voltage."
+   ]
+  },
+  {
+   "id": "MCQ-34",
+   "page": 10,
+   "prompt": "<p>Diffusion differs from convection because diffusion is</p>",
+   "choices": [
+    "the transport of all particles by a common wind only.",
+    "possible only when the bulk speed is infinite.",
+    "a process with no random molecular motion.",
+    "molecular transport relative to the local bulk flow driven by concentration nonuniformity."
+   ]
+  },
+  {
+   "id": "MCQ-35",
+   "page": 11,
+   "prompt": "<p>Fick's first law in one dimension is</p>",
+   "choices": [
+    "<i>J<sub>x</sub>=-D dn/dx</i>.",
+    "<i>J<sub>x</sub>=-n/D</i>.",
+    "<i>J<sub>x</sub>=D d<sup>2</sup>n/dx<sup>2</sup></i>.",
+    "<i>J<sub>x</sub>=+D dn/dx</i> for passive diffusion."
+   ]
+  },
+  {
+   "id": "MCQ-36",
+   "page": 11,
+   "prompt": "<p>If <i>dn/dx&gt;0</i>, passive diffusive flux points</p>",
+   "choices": [
+    "toward positive <i>x</i>.",
+    "toward negative <i>x</i>.",
+    "in no direction because the gradient is nonzero.",
+    "perpendicular to the <i>x</i>-axis."
+   ]
+  },
+  {
+   "id": "MCQ-37",
+   "page": 11,
+   "prompt": "<p>The simple isotropic gas estimate for diffusion coefficient is</p>",
+   "choices": [
+    "<i>D=3lv<sup>2</sup></i>.",
+    "<i>D=3l/v</i>.",
+    "<i>D=l/(3v)</i>.",
+    "<i>D=lv/3</i>."
+   ]
+  },
+  {
+   "id": "MCQ-38",
+   "page": 11,
+   "prompt": "<p>The factor one third in the gas diffusion estimate chiefly reflects</p>",
+   "choices": [
+    "three particles collide at once in every event.",
+    "space has one direction.",
+    "mean free path is three times container length.",
+    "<i>mean(v<sub>x</sub><sup>2</sup>)=mean(v<sup>2</sup>)/3</i> for isotropic velocities."
+   ]
+  },
+  {
+   "id": "MCQ-39",
+   "page": 11,
+   "prompt": "<p>With force mobility <i>μ</i>, the Einstein relation is</p>",
+   "choices": [
+    "<i>D=μ/(kT)</i>.",
+    "<i>D=kT/μ</i>.",
+    "<i>D=μ kT</i>.",
+    "<i>D=mμ</i>."
+   ]
+  },
+  {
+   "id": "MCQ-40",
+   "page": 12,
+   "prompt": "<p>At equilibrium in an external potential, a nonuniform concentration can persist because</p>",
+   "choices": [
+    "all molecules stop moving.",
+    "force-driven drift balances diffusive flux.",
+    "diffusion coefficient becomes zero.",
+    "the Boltzmann factor is uniform for every potential."
+   ]
+  },
+  {
+   "id": "MCQ-41",
+   "page": 12,
+   "prompt": "<p>Combining Fick's law with particle conservation for constant <i>D</i> gives</p>",
+   "choices": [
+    "<i>∂ n/∂ t=D ∂<sup>2</sup>n/∂ x<sup>2</sup></i>.",
+    "<i>∂ n/∂ t=-Dn</i>.",
+    "<i>∂ n/∂ t=D ∂ n/∂ x</i>.",
+    "<i>∂<sup>2</sup>n/∂ t<sup>2</sup>=D</i>."
+   ]
+  },
+  {
+   "id": "MCQ-42",
+   "page": 12,
+   "prompt": "<p>A diffusion time over distance <i>L</i> scales as</p>",
+   "choices": [
+    "<i>L/D<sup>2</sup></i>.",
+    "<i>D/L<sup>2</sup></i>.",
+    "<i>L<sup>2</sup>/D</i>.",
+    "<i>LD</i>."
+   ]
+  },
+  {
+   "id": "MCQ-43",
+   "page": 12,
+   "prompt": "<p>In the kinetic model, gas thermal conductivity is approximately</p>",
+   "choices": [
+    "<i>κ=(γ-1)/(knlv)</i>.",
+    "<i>κ=kn/(lv)</i>.",
+    "<i>κ=kT</i> with no transport factors.",
+    "<i>κ=knlv/(γ-1)</i>."
+   ]
+  },
+  {
+   "id": "MCQ-44",
+   "page": 12,
+   "prompt": "<p>Why is dilute-gas thermal conductivity roughly density independent in the bulk regime?</p>",
+   "choices": [
+    "More carriers are offset by a proportionally shorter mean free path.",
+    "Molecular speed is proportional to density.",
+    "Heat carries no energy.",
+    "Cross section becomes exactly zero."
+   ]
+  },
+  {
+   "id": "MCQ-45",
+   "page": 13,
+   "prompt": "<p>The density-independent bulk conductivity result fails as vacuum is approached because</p>",
+   "choices": [
+    "container dimensions become infinite automatically.",
+    "Boltzmann's constant changes to zero.",
+    "mean free path becomes comparable to the apparatus and local-collision assumptions fail.",
+    "molecules gain infinite charge."
+   ]
+  },
+  {
+   "id": "MCQ-46",
+   "page": 13,
+   "prompt": "<p>The Knudsen number is</p>",
+   "choices": [
+    "<i>Kn=L/l<sup>2</sup></i>.",
+    "<i>Kn=l/L</i>.",
+    "<i>Kn=kT/l</i>.",
+    "<i>Kn=nσ<sub>c</sub></i>."
+   ]
+  },
+  {
+   "id": "MCQ-47",
+   "page": 13,
+   "prompt": "<p>A bulk continuum transport description is most justified when</p>",
+   "choices": [
+    "<i>Kn&gt;&gt;1</i>.",
+    "<i>Kn&lt;0</i>.",
+    "<i>Kn&lt;&lt;1</i>.",
+    "mean free path is infinite."
+   ]
+  },
+  {
+   "id": "MCQ-48",
+   "page": 13,
+   "prompt": "<p>If cross section is nearly constant, the simple temperature scaling of gas thermal conductivity is approximately</p>",
+   "choices": [
+    "<i>κ ∝ 1/T<sup>2</sup></i>.",
+    "<i>κ ∝ √(T)</i>.",
+    "exactly temperature independent.",
+    "<i>κ ∝ e<sup>−T</sup></i> with a dimensional exponent."
+   ]
+  },
+  {
+   "id": "MCQ-49",
+   "page": 13,
+   "prompt": "<p>Fourier's heat-flux law uses a negative sign because</p>",
+   "choices": [
+    "temperature is measured below absolute zero.",
+    "thermal conductivity must be negative.",
+    "thermal energy flows from higher temperature toward lower temperature in passive conduction.",
+    "area and time always have opposite signs."
+   ]
+  },
+  {
+   "id": "MCQ-50",
+   "page": 14,
+   "prompt": "<p>When both bulk velocity and concentration gradient are present, the total number flux is</p>",
+   "choices": [
+    "<b><i>J</i></b> <i>=D</i> <b><i>u</i></b> <i>+n</i> ∇ <i>n</i>.",
+    "<b><i>J</i></b> <i>=0</i> by definition.",
+    "<b><i>J</i></b> <i>=n</i> <b><i>u</i></b> <i>-D</i> ∇ <i>n</i>.",
+    "<b><i>J</i></b> <i>=n/D</i> independent of direction."
+   ]
+  },
+  {
+   "id": "FRQ-01",
+   "page": 14,
+   "title": "- Exponential collision survival",
+   "prompt": "<p>A molecule has constant collision hazard <i>1/τ</i>.</p><p><b>(a) (3 points)</b> Derive the differential equation for the surviving ensemble.</p><p><b>(b) (3 points)</b> Solve for the survival probability.</p><p><b>(c) (3 points)</b> Obtain the waiting-time probability density and verify normalization.</p><p><b>(d) (3 points)</b> Calculate the mean waiting time.</p>"
+  },
+  {
+   "id": "FRQ-02",
+   "page": 14,
+   "title": "- Mean, median, and memory",
+   "prompt": "<p>An ideal collision process has <i>τ=4.00 ns</i>.</p><p><b>(a) (3 points)</b> Find the probability of surviving <i>6.00 ns</i>.</p><p><b>(b) (3 points)</b> Find the median free time.</p><p><b>(c) (3 points)</b> Find the probability of surviving another <i>2.00 ns</i> given survival to <i>6.00 ns</i>.</p><p><b>(d) (3 points)</b> Explain why the median is below the mean.</p>"
+  },
+  {
+   "id": "FRQ-03",
+   "page": 14,
+   "title": "- Collision counts",
+   "prompt": "<p>A stationary molecule has mean collision time <i>2.50×10<sup>−10</sup> s</i> and is observed for <i>1.00 μ s</i>.</p><p><b>(a) (3 points)</b> Find the expected number of collisions.</p><p><b>(b) (3 points)</b> For a Poisson model, estimate the standard deviation of the count.</p><p><b>(c) (3 points)</b> Find the relative count fluctuation.</p><p><b>(d) (3 points)</b> Explain why an individual count does not determine that every free interval equals <i>τ</i>.</p>"
+  },
+  {
+   "id": "FRQ-04",
+   "page": 15,
+   "title": "- Mean free path from cross section",
+   "prompt": "<p>A test molecule moves through target density <i>n<sub>0</sub>=3.00×10<sup>25</sup> m<sup>−3</sup></i> with cross section <i>σ<sub>c</sub>=2.00×10<sup>−19</sup> m<sup>2</sup></i> and speed <i>v=600 m s<sup>−1</sup></i>.</p><p><b>(a) (3 points)</b> Derive the small-distance collision probability.</p><p><b>(b) (3 points)</b> Calculate the mean free path.</p><p><b>(c) (3 points)</b> Calculate the mean collision time.</p><p><b>(d) (3 points)</b> Find the probability of a flight longer than three mean free paths.</p>"
+  },
+  {
+   "id": "FRQ-05",
+   "page": 15,
+   "title": "- Inferring an effective diameter",
+   "prompt": "<p>At a known target density <i>n<sub>0</sub>=1.00×10<sup>25</sup> m<sup>−3</sup></i>, a beam measurement gives mean free path <i>l=4.00×10<sup>−7</sup> m</i>. Model equal hard spheres of radius <i>r</i>.</p><p><b>(a) (3 points)</b> Infer the collision cross section.</p><p><b>(b) (3 points)</b> Relate cross section to radius for two equal spheres.</p><p><b>(c) (3 points)</b> Calculate <i>r</i>.</p><p><b>(d) (3 points)</b> Explain two reasons the inferred radius may not be a literal molecular radius.</p>"
+  },
+  {
+   "id": "FRQ-06",
+   "page": 15,
+   "title": "- Drift from collision ages",
+   "prompt": "<p>A special molecule of mass <i>m</i> is accelerated by constant force <i>F</i>, and collisions completely randomize its force-induced momentum with exponential mean time <i>τ</i>.</p><p><b>(a) (3 points)</b> Express force-induced velocity at an observation instant in terms of flight age.</p><p><b>(b) (3 points)</b> Average to obtain drift speed.</p><p><b>(c) (3 points)</b> Explain precisely why the half-factor argument fails.</p><p><b>(d) (3 points)</b> Generalize to incomplete momentum randomization.</p>"
+  },
+  {
+   "id": "FRQ-07",
+   "page": 15,
+   "title": "- Numerical drift and mobility",
+   "prompt": "<p>A singly charged ion has mass <i>6.00×10<sup>−26</sup> kg</i>, momentum-relaxation time <i>1.50×10<sup>−10</sup> s</i>, and is placed in electric field <i>E=2.00×10<sup>3</sup> V m<sup>−1</sup></i>.</p><p><b>(a) (3 points)</b> Calculate force mobility.</p><p><b>(b) (3 points)</b> Calculate electric-field mobility magnitude.</p><p><b>(c) (3 points)</b> Calculate drift-speed magnitude.</p><p><b>(d) (3 points)</b> Compare with a <i>500 m s<sup>−1</sup></i> thermal speed and interpret.</p>"
+  },
+  {
+   "id": "FRQ-08",
+   "page": 16,
+   "title": "- Ionic conductance",
+   "prompt": "<p>A gas contains one ion species with <i>n<sub>i</sub>=5.00×10<sup>15</sup> m<sup>−3</sup></i>, <i>|q|=e</i>, force mobility <i>μ=1.00×10<sup>15</sup> m s<sup>−1</sup> N<sup>−1</sup></i>, between plates of area <i>A=2.00×10<sup>−3</sup> m<sup>2</sup></i> separated by <i>b=0.0100 m</i>.</p><p><b>(a) (3 points)</b> Derive the material conductivity.</p><p><b>(b) (3 points)</b> Calculate conductivity and conductance.</p><p><b>(c) (3 points)</b> Find current at <i>V=50.0 V</i>.</p><p><b>(d) (3 points)</b> State three omitted effects that could spoil Ohm's law.</p>"
+  },
+  {
+   "id": "FRQ-09",
+   "page": 16,
+   "title": "- Two ionic species",
+   "prompt": "<p>A gas has positive and negative singly charged ions with densities <i>n<sub>+</sub></i>, <i>n<sub>-</sub></i> and positive force-mobility magnitudes <i>μ<sub>+</sub></i>, <i>μ<sub>-</sub></i>.</p><p><b>(a) (3 points)</b> Write each signed drift velocity in an electric field <i>E</i>.</p><p><b>(b) (3 points)</b> Compute each conventional current density.</p><p><b>(c) (3 points)</b> Add them to obtain total conductivity.</p><p><b>(d) (3 points)</b> Explain physically why opposite drift directions do not cancel the currents.</p>"
+  },
+  {
+   "id": "FRQ-10",
+   "page": 16,
+   "title": "- Mobility notation audit",
+   "prompt": "<p>One source defines <i>b=v<sub>d</sub>/F</i>; another defines <i>u=v<sub>d</sub>/E</i> for singly charged ions.</p><p><b>(a) (3 points)</b> Relate <i>u</i> and <i>b</i>.</p><p><b>(b) (3 points)</b> Write conductivity using <i>b</i>.</p><p><b>(c) (3 points)</b> Write conductivity using <i>u</i>.</p><p><b>(d) (3 points)</b> Use units to diagnose an accidental extra charge factor.</p>"
+  },
+  {
+   "id": "FRQ-11",
+   "page": 16,
+   "title": "- Crossing-plane diffusion",
+   "prompt": "<p>Special-molecule density <i>n(x)</i> varies slowly along <i>x</i>, with no bulk flow.</p><p><b>(a) (3 points)</b> Explain which densities are sampled by molecules crossing a plane from each side.</p><p><b>(b) (3 points)</b> Use a first-order expansion to obtain their difference.</p><p><b>(c) (3 points)</b> State the resulting Fick law and kinetic estimate for <i>D</i>.</p><p><b>(d) (3 points)</b> Explain the origin and sign of the factor one third.</p>"
+  },
+  {
+   "id": "FRQ-12",
+   "page": 16,
+   "title": "- Diffusive flux calculation",
+   "prompt": "<p>A gas has <i>l=2.00×10<sup>−7</sup> m</i>, representative speed <i>v=450 m s<sup>−1</sup></i>, and concentration gradient <i>dn/dx=+3.00×10<sup>20</sup> m<sup>−4</sup></i>.</p><p><b>(a) (3 points)</b> Calculate <i>D</i>.</p><p><b>(b) (3 points)</b> Calculate the signed number flux.</p><p><b>(c) (3 points)</b> Find the number crossing a <i>5.00 cm<sup>2</sup></i> plane in <i>2.00 s</i>, net of the opposite direction.</p><p><b>(d) (3 points)</b> Interpret the direction and distinguish this from the much larger gross crossing traffic.</p>"
+  },
+  {
+   "id": "FRQ-13",
+   "page": 17,
+   "title": "- Einstein relation by two routes",
+   "prompt": "<p>A dilute isotropic gas has representative speed <i>v</i>, flight time <i>τ</i>, particle mass <i>m</i>, and force mobility <i>μ</i>.</p><p><b>(a) (3 points)</b> Derive <i>D=μ kT</i> from kinetic estimates.</p><p><b>(b) (3 points)</b> Write drift and diffusion currents in an external force.</p><p><b>(c) (3 points)</b> Differentiate the Boltzmann equilibrium density.</p><p><b>(d) (3 points)</b> Use zero total current to derive the same relation without hard-sphere assumptions.</p>"
+  },
+  {
+   "id": "FRQ-14",
+   "page": 17,
+   "title": "- Equilibrium in gravity",
+   "prompt": "<p>Dilute special particles of buoyant effective mass <i>m<sub>b</sub></i> are in a vertical fluid with coordinate <i>z</i> upward and force <i>F<sub>z</sub>=-m<sub>b</sub>g</i>.</p><p><b>(a) (3 points)</b> Write their equilibrium density profile.</p><p><b>(b) (3 points)</b> Differentiate it.</p><p><b>(c) (3 points)</b> Use drift-diffusion balance to recover the Einstein relation.</p><p><b>(d) (3 points)</b> Define the gravitational scale height and interpret its temperature dependence.</p>"
+  },
+  {
+   "id": "FRQ-15",
+   "page": 17,
+   "title": "- Diffusion equation and time scale",
+   "prompt": "<p>One-dimensional diffusion has constant <i>D</i>, no sources, and no convection.</p><p><b>(a) (3 points)</b> Derive the diffusion equation from Fick's law and continuity.</p><p><b>(b) (3 points)</b> Estimate the time to smooth a feature of width <i>L</i>.</p><p><b>(c) (3 points)</b> Evaluate the scale for <i>L=2.00 cm</i> and <i>D=1.00×10<sup>−5</sup> m<sup>2</sup> s<sup>−1</sup></i>.</p><p><b>(d) (3 points)</b> State two ways boundaries can change an exact solution.</p>"
+  },
+  {
+   "id": "FRQ-16",
+   "page": 17,
+   "title": "- Separating convection and diffusion",
+   "prompt": "<p>A colored tracer spreads in a gas while a weak bulk flow carries the entire cloud rightward.</p><p><b>(a) (3 points)</b> Write the total flux.</p><p><b>(b) (3 points)</b> Describe the motion of the cloud center and width for constant flow and diffusion.</p><p><b>(c) (3 points)</b> Explain how drift can mimic anomalous diffusion in an uncorrected mean-square displacement.</p><p><b>(d) (3 points)</b> Design a measurement that separates the two.</p>"
+  },
+  {
+   "id": "FRQ-17",
+   "page": 18,
+   "title": "- Thermal conductivity derivation",
+   "prompt": "<p>An ideal gas has number density <i>n</i>, representative speed <i>v</i>, mean free path <i>l</i>, and mean molecular energy <i>kT/(γ-1)</i>.</p><p><b>(a) (3 points)</b> Explain the crossing-plane energy imbalance caused by a temperature gradient.</p><p><b>(b) (3 points)</b> Obtain the kinetic scaling for <i>κ</i>.</p><p><b>(c) (3 points)</b> Use the cross-section relation to eliminate density.</p><p><b>(d) (3 points)</b> Check dimensions and interpret the sign of Fourier's law.</p>"
+  },
+  {
+   "id": "FRQ-18",
+   "page": 18,
+   "title": "- Bulk versus rarefied heat transport",
+   "prompt": "<p>A gas at fixed temperature has <i>l=1.0 μ m</i> in a cell of size <i>L=1.0 cm</i>. Its density is then reduced by factors of <i>10<sup>2</sup></i> and <i>10<sup>5</sup></i>, with cross section unchanged.</p><p><b>(a) (3 points)</b> Calculate the initial Knudsen number.</p><p><b>(b) (3 points)</b> Calculate <i>l</i> and Knudsen number after the first reduction.</p><p><b>(c) (3 points)</b> Calculate them after the second reduction.</p><p><b>(d) (3 points)</b> Explain the expected qualitative conductivity behavior across the three cases.</p>"
+  },
+  {
+   "id": "FRQ-19",
+   "page": 18,
+   "title": "- Transport synthesis",
+   "prompt": "<p>A dilute gas contains a trace charged species in a weak electric field, a small concentration gradient, and a small temperature gradient.</p><p><b>(a) (3 points)</b> Write the trace-particle drift and diffusive number-flux contributions.</p><p><b>(b) (3 points)</b> Write the charge current contribution.</p><p><b>(c) (3 points)</b> Write the heat-flux law for the background gas.</p><p><b>(d) (3 points)</b> List five assumptions required to superpose these simple linear laws.</p>"
+  },
+  {
+   "id": "FRQ-20",
+   "page": 18,
+   "title": "- Audit of a transport claim",
+   "prompt": "<p>A report states: 'Lowering gas density by any amount never changes heat conductivity, every molecule collides exactly once per mean free path, and an ion's drift speed is half <i>Fτ/m</i>.'</p><p><b>(a) (3 points)</b> Correct the claim about individual collision distances.</p><p><b>(b) (3 points)</b> Correct the drift statement.</p><p><b>(c) (3 points)</b> Correct the conductivity extrapolation.</p><p><b>(d) (3 points)</b> Design three measurements that test the corrected model.</p>"
+  }
+ ]
+});

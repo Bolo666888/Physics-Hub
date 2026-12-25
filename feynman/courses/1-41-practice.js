@@ -1,0 +1,674 @@
+Feynman.add('1-41', 'practice', {
+ "questions": [
+  {
+   "id": "MCQ-01",
+   "page": 4,
+   "prompt": "<p>Which observation most directly distinguishes unbiased Brownian fluctuation from a steady drift?</p>",
+   "choices": [
+    "The mean displacement grows linearly and the variance stays zero.",
+    "Every particle follows the same jagged path.",
+    "The instantaneous speed continually decreases to zero.",
+    "The mean displacement is near zero while the mean-square displacement grows."
+   ]
+  },
+  {
+   "id": "MCQ-02",
+   "page": 4,
+   "prompt": "<p>Classical equipartition for one translational coordinate gives</p>",
+   "choices": [
+    "<i>½mmean(v<sub>x</sub>)<sup>2</sup>=0</i> is the complete energy law.",
+    "<i>½mmean(v<sub>x</sub><sup>2</sup>)=½kT</i>.",
+    "<i>mmean(v<sub>x</sub><sup>2</sup>)=3kT</i> for each coordinate.",
+    "<i>mean(v<sub>x</sub><sup>2</sup>)=k/mT</i>."
+   ]
+  },
+  {
+   "id": "MCQ-03",
+   "page": 4,
+   "prompt": "<p>At the same classical temperature, particle B has nine times the mass of particle A. How do their one-coordinate root-mean-square speeds compare?</p>",
+   "choices": [
+    "B's speed is one third of A's.",
+    "B's speed is one ninth of A's.",
+    "B's speed is nine times A's.",
+    "Their speeds must be equal because their energies are equal."
+   ]
+  },
+  {
+   "id": "MCQ-04",
+   "page": 4,
+   "prompt": "<p>A torsional mirror has potential energy <i>U=½Iω<sub>0</sub><sup>2</sup>θ<sup>2</sup></i>. Its classical equilibrium angular variance is</p>",
+   "choices": [
+    "<i>Iω<sub>0</sub><sup>2</sup>/(kT)</i>.",
+    "<i>kT/(Iω<sub>0</sub>)</i>.",
+    "<i>kT/(Iω<sub>0</sub><sup>2</sup>)</i>.",
+    "<i>2kT/I</i>."
+   ]
+  },
+  {
+   "id": "MCQ-05",
+   "page": 5,
+   "prompt": "<p>If a torsional oscillator's natural frequency doubles with all else fixed, its root-mean-square angular fluctuation becomes</p>",
+   "choices": [
+    "one quarter as large.",
+    "twice as large.",
+    "unchanged because equipartition fixes amplitude.",
+    "one half as large."
+   ]
+  },
+  {
+   "id": "MCQ-06",
+   "page": 5,
+   "prompt": "<p>For an idealized classical resonant mode, <i>½Lmean(I<sup>2</sup>)=½kT</i>. Therefore</p>",
+   "choices": [
+    "<i>I<sub>rms</sub>=kT/L</i>.",
+    "<i>I<sub>rms</sub>=√(kT/L)</i>.",
+    "<i>I<sub>rms</sub>=√(L/kT)</i>.",
+    "<i>I<sub>rms</sub>=ω<sub>0</sub>LkT</i>."
+   ]
+  },
+  {
+   "id": "MCQ-07",
+   "page": 5,
+   "prompt": "<p>Why must a finite-temperature resistor that damps a resonator also produce fluctuations?</p>",
+   "choices": [
+    "Because resistance stores all resonator energy permanently.",
+    "Because a noiseless resistor would have infinite current.",
+    "Otherwise the resistor could remove energy without returning thermal agitation, contradicting equilibrium.",
+    "Because equipartition applies only to ideal conductors."
+   ]
+  },
+  {
+   "id": "MCQ-08",
+   "page": 5,
+   "prompt": "<p>For white voltage-noise spectral density passed by an ideal filter, doubling the bandwidth changes the measured variance by</p>",
+   "choices": [
+    "a factor of two.",
+    "a factor of four.",
+    "a factor of one half.",
+    "no factor because white noise has no frequency dependence."
+   ]
+  },
+  {
+   "id": "MCQ-09",
+   "page": 5,
+   "prompt": "<p>Before comparing two published Johnson-noise formulas, which convention must be checked?</p>",
+   "choices": [
+    "Only the resistor's color.",
+    "Only whether the circuit diagram is drawn left to right.",
+    "No convention is needed because every spectral prefactor is identical.",
+    "Whether frequency is ordinary or angular, the spectrum is one- or two-sided, and what electrical quantity is reported."
+   ]
+  },
+  {
+   "id": "MCQ-10",
+   "page": 6,
+   "prompt": "<p>A thermal coordinate has <i>mean(x)=0</i>. Which statement must also be true?</p>",
+   "choices": [
+    "<i>mean(x<sup>2</sup>)=0</i>.",
+    "No conclusion about its variance follows from the mean alone.",
+    "The coordinate never moves.",
+    "Its probability distribution is uniform over all real numbers."
+   ]
+  },
+  {
+   "id": "MCQ-11",
+   "page": 6,
+   "prompt": "<p>Why is radiation included when defining equilibrium for charged matter in a closed cavity?</p>",
+   "choices": [
+    "Accelerating charges exchange energy with the electromagnetic field, so matter alone is not closed.",
+    "Radiation has no energy but provides a clock.",
+    "A mirror destroys every emitted wave.",
+    "Only neutral matter can reach thermal equilibrium."
+   ]
+  },
+  {
+   "id": "MCQ-12",
+   "page": 6,
+   "prompt": "<p>For a weakly damped oscillator with angular frequency <i>ω<sub>0</sub></i> and quality factor <i>Q</i>, the energy damping rate is</p>",
+   "choices": [
+    "<i>γ=Q/ω<sub>0</sub></i>.",
+    "<i>γ=ω<sub>0</sub>Q</i>.",
+    "<i>γ=ω<sub>0</sub>/Q</i>.",
+    "<i>γ=1/(ω<sub>0</sub>Q)</i>."
+   ]
+  },
+  {
+   "id": "MCQ-13",
+   "page": 6,
+   "prompt": "<p>If oscillator energy is <i>W</i> and its energy decays at rate <i>γ</i>, the emitted power magnitude is</p>",
+   "choices": [
+    "<i>γ W</i>.",
+    "<i>W/γ</i>.",
+    "<i>γ/W</i>.",
+    "<i>ω<sub>0</sub>W/γ</i>."
+   ]
+  },
+  {
+   "id": "MCQ-14",
+   "page": 6,
+   "prompt": "<p>What justifies replacing a smooth cavity spectrum by its value at an oscillator's resonance inside the scattering integral?</p>",
+   "choices": [
+    "The spectrum is exactly constant at all frequencies.",
+    "The damping rate is larger than the resonance frequency.",
+    "The scattering cross section vanishes at resonance.",
+    "The resonance is much narrower than the frequency scale over which the spectrum changes."
+   ]
+  },
+  {
+   "id": "MCQ-15",
+   "page": 7,
+   "prompt": "<p>For a resonance centered at <i>ω<sub>0</sub></i>, the integral of <i>1/[(ω-ω<sub>0</sub>)<sup>2</sup>+(γ/2)<sup>2</sup>]</i> over the full line is</p>",
+   "choices": [
+    "<i>πγ/2</i>.",
+    "<i>1/(2πγ)</i>.",
+    "<i>2π/γ</i>.",
+    "<i>2γ/π</i>."
+   ]
+  },
+  {
+   "id": "MCQ-16",
+   "page": 7,
+   "prompt": "<p>Extending a resonant integral's lower limit from zero to negative infinity is reasonable when</p>",
+   "choices": [
+    "the oscillator frequency is exactly zero.",
+    "the resonance is centered far above zero compared with its linewidth.",
+    "the linewidth is infinite.",
+    "negative physical frequencies carry all the energy."
+   ]
+  },
+  {
+   "id": "MCQ-17",
+   "page": 7,
+   "prompt": "<p>In the chapter's angular-frequency convention, the Rayleigh-Jeans spectrum varies with frequency as</p>",
+   "choices": [
+    "<i>ω<sup>2</sup>kT</i> times a constant involving <i>c<sup>−2</sup></i>.",
+    "<i>e<sup>−</sup></i><sup>ℏ</sup><i><sup>ω/kT</sup></i> only.",
+    "<i>ω<sup>−2</sup>kT</i>.",
+    "<i>ω<sup>3</sup></i> with no temperature dependence."
+   ]
+  },
+  {
+   "id": "MCQ-18",
+   "page": 7,
+   "prompt": "<p>The ultraviolet catastrophe is the prediction that</p>",
+   "choices": [
+    "low-frequency radiation is completely absent.",
+    "a cavity can contain only one mode.",
+    "every oscillator has zero energy at nonzero temperature.",
+    "the total classical cavity energy diverges when all frequencies are included."
+   ]
+  },
+  {
+   "id": "MCQ-19",
+   "page": 7,
+   "prompt": "<p>Why do the test oscillator's charge and mass disappear from the equilibrium cavity spectrum?</p>",
+   "choices": [
+    "Every oscillator has the same charge and mass.",
+    "They affect coupling in both directions, while equilibrium radiation depends only on temperature and mode structure.",
+    "Charge and mass are dimensionless.",
+    "The oscillator never exchanges energy with radiation."
+   ]
+  },
+  {
+   "id": "MCQ-20",
+   "page": 8,
+   "prompt": "<p>Which pairing produces the classical high-frequency failure?</p>",
+   "choices": [
+    "A decreasing number of modes and zero energy per mode.",
+    "A finite number of modes and quantized occupation.",
+    "An increasing number of modes and energy <i>kT</i> assigned to every mode.",
+    "One mechanical oscillator and no electromagnetic field."
+   ]
+  },
+  {
+   "id": "MCQ-21",
+   "page": 8,
+   "prompt": "<p>For the thermal excitation energy used in the lecture, quantized oscillator levels are</p>",
+   "choices": [
+    "<i>E<sub>n</sub>=n</i>ℏ<i>ω</i> for nonnegative integer <i>n</i>.",
+    "<i>E<sub>n</sub>=nkT</i> with temperature-dependent spacing.",
+    "<i>E<sub>n</sub>=</i>ℏ<i>ω/n</i>.",
+    "continuous with every real energy equally probable."
+   ]
+  },
+  {
+   "id": "MCQ-22",
+   "page": 8,
+   "prompt": "<p>The ratio of neighboring oscillator populations in thermal equilibrium is</p>",
+   "choices": [
+    "<i>e<sup>+</sup></i><sup>ℏ</sup><i><sup>ω/kT</sup></i>.",
+    "ℏ<i>ω/kT</i>.",
+    "<i>p<sub>n+1</sub>/p<sub>n</sub>=e<sup>−</sup></i><sup>ℏ</sup><i><sup>ω/kT</sup></i>.",
+    "<i>n/(n+1)</i> independent of temperature."
+   ]
+  },
+  {
+   "id": "MCQ-23",
+   "page": 8,
+   "prompt": "<p>If <i>x=e<sup>−</sup></i><sup>ℏ</sup><i><sup>ω/kT</sup></i>, the oscillator partition sum without degeneracy is</p>",
+   "choices": [
+    "<i>1-x+x<sup>2</sup>-...=1/(1+x)</i>.",
+    "<i>x/(1+x)</i>.",
+    "<i>1/(1-x<sup>2</sup>)</i> with only even levels.",
+    "<i>1+x+x<sup>2</sup>+...=1/(1-x)</i>."
+   ]
+  },
+  {
+   "id": "MCQ-24",
+   "page": 8,
+   "prompt": "<p>The mean thermal excitation energy of a quantized harmonic oscillator is</p>",
+   "choices": [
+    "<i>kT+</i>ℏ<i>ω</i> at every frequency.",
+    "ℏ<i>ω/(e</i><sup>ℏ</sup><i><sup>ω/kT</sup>-1)</i>.",
+    "ℏ<i>ω e<sup>+</sup></i><sup>ℏ</sup><i><sup>ω/kT</sup></i>.",
+    "<i>kT/(1-e<sup>+</sup></i><sup>ℏ</sup><i><sup>ω/kT</sup>)</i>."
+   ]
+  },
+  {
+   "id": "MCQ-25",
+   "page": 9,
+   "prompt": "<p>When <i>y=</i>ℏ<i>ω/kT&lt;&lt;1</i>, the oscillator mean excitation energy approaches</p>",
+   "choices": [
+    "<i>kT</i>.",
+    "zero exactly.",
+    "ℏ<i>ω e<sup>y</sup></i>.",
+    "<i>kT/y<sup>2</sup></i>."
+   ]
+  },
+  {
+   "id": "MCQ-26",
+   "page": 9,
+   "prompt": "<p>When ℏ<i>ω&gt;&gt; kT</i>, the mean excitation energy behaves approximately as</p>",
+   "choices": [
+    "<i>kT</i> exactly.",
+    "ℏ<i>ω e<sup>+</sup></i><sup>ℏ</sup><i><sup>ω/kT</sup></i>.",
+    "<i>kT<sup>2</sup>/(</i>ℏ<i>ω)</i>.",
+    "ℏ<i>ω e<sup>−</sup></i><sup>ℏ</sup><i><sup>ω/kT</sup></i>."
+   ]
+  },
+  {
+   "id": "MCQ-27",
+   "page": 9,
+   "prompt": "<p>In the chapter's convention, Planck's spectrum contains which frequency dependence before the denominator?</p>",
+   "choices": [
+    "A numerator proportional to <i>kT/ω<sup>2</sup></i>.",
+    "No frequency dependence at all.",
+    "A numerator proportional to ℏ<i>ω<sup>3</sup></i>.",
+    "A numerator proportional to <i>e<sup>−ω</sup></i> without constants."
+   ]
+  },
+  {
+   "id": "MCQ-28",
+   "page": 9,
+   "prompt": "<p>Why is the total Planck energy finite at high frequency?</p>",
+   "choices": [
+    "The speed of light becomes zero.",
+    "The exponential denominator eventually dominates the cubic numerator.",
+    "The numerator is identically zero above the visible range.",
+    "Cavities contain no high-frequency modes."
+   ]
+  },
+  {
+   "id": "MCQ-29",
+   "page": 9,
+   "prompt": "<p>If both <i>T</i> and <i>ω</i> are doubled, the ratio ℏ<i>ω/kT</i></p>",
+   "choices": [
+    "is unchanged.",
+    "doubles.",
+    "is halved.",
+    "becomes zero."
+   ]
+  },
+  {
+   "id": "MCQ-30",
+   "page": 10,
+   "prompt": "<p>Why may the lecture omit the oscillator's zero-point energy in the thermal blackbody argument?</p>",
+   "choices": [
+    "Zero-point energy is negative.",
+    "Every oscillator has zero frequency.",
+    "A temperature-independent ground-state offset does not change thermal occupation differences or exchangeable excitation energy.",
+    "The ground state has infinite thermal population."
+   ]
+  },
+  {
+   "id": "MCQ-31",
+   "page": 10,
+   "prompt": "<p>For an unbiased isotropic random walk, the ensemble mean displacement vector after <i>N</i> steps is</p>",
+   "choices": [
+    "<i>NL</i> in the direction of the first step.",
+    "<i>L√(N)</i> along a fixed axis.",
+    "infinite because direction is random.",
+    "zero."
+   ]
+  },
+  {
+   "id": "MCQ-32",
+   "page": 10,
+   "prompt": "<p>For <i>N</i> independent isotropic steps of fixed length <i>L</i>,</p>",
+   "choices": [
+    "<i>mean(R<sub>N</sub><sup>2</sup>)=N<sup>2</sup>L<sup>2</sup></i>.",
+    "<i>mean(R<sub>N</sub><sup>2</sup>)=NL<sup>2</sup></i>.",
+    "<i>mean(R<sub>N</sub><sup>2</sup>)=L<sup>2</sup>/N</i>.",
+    "<i>mean(R<sub>N</sub><sup>2</sup>)=0</i>."
+   ]
+  },
+  {
+   "id": "MCQ-33",
+   "page": 10,
+   "prompt": "<p>The root-mean-square distance after 100 equal independent steps is how many step lengths?</p>",
+   "choices": [
+    "10.",
+    "100.",
+    "50.",
+    "1."
+   ]
+  },
+  {
+   "id": "MCQ-34",
+   "page": 10,
+   "prompt": "<p>Why does <i>mean(</i><b><i>L</i></b><i><sub>i</sub>·</i> <b><i>L</i></b><i><sub>j</sub>)=0</i> for distinct ideal random-walk steps?</p>",
+   "choices": [
+    "Every dot product is individually zero.",
+    "All steps have zero length.",
+    "The later step has no preferred direction relative to the earlier step.",
+    "The steps are always exactly antiparallel."
+   ]
+  },
+  {
+   "id": "MCQ-35",
+   "page": 11,
+   "prompt": "<p>After <i>N</i> fixed-length steps, which quantity equals <i>NL</i> exactly in the ideal model?</p>",
+   "choices": [
+    "The displacement magnitude for every walk.",
+    "The root-mean-square displacement.",
+    "The mean displacement vector.",
+    "The total path length."
+   ]
+  },
+  {
+   "id": "MCQ-36",
+   "page": 11,
+   "prompt": "<p>If independent coarse-grained steps occur at a constant mean rate, mean-square displacement is proportional to</p>",
+   "choices": [
+    "the square of elapsed time at all times.",
+    "elapsed time.",
+    "the inverse of elapsed time.",
+    "a constant independent of time."
+   ]
+  },
+  {
+   "id": "MCQ-37",
+   "page": 11,
+   "prompt": "<p>The long-time one-dimensional equation <i>m(d²(x)/dt²)+ζ(d(x)/dt)=F</i> gives terminal drift speed</p>",
+   "choices": [
+    "<i>F/ζ</i>.",
+    "<i>ζ/F</i>.",
+    "<i>mF/ζ</i>.",
+    "<i>Fζ</i>."
+   ]
+  },
+  {
+   "id": "MCQ-38",
+   "page": 11,
+   "prompt": "<p>Mechanical mobility defined as drift speed per force is</p>",
+   "choices": [
+    "<i>b=ζ</i>.",
+    "<i>b=mζ</i>.",
+    "<i>b=kTζ</i>.",
+    "<i>b=1/ζ</i>."
+   ]
+  },
+  {
+   "id": "MCQ-39",
+   "page": 11,
+   "prompt": "<p>The Einstein relation for a Brownian particle with mechanical mobility <i>b</i> is</p>",
+   "choices": [
+    "<i>D=b/(kT)</i>.",
+    "<i>D=kT/b</i>.",
+    "<i>D=bkT</i>.",
+    "<i>D=bm</i>."
+   ]
+  },
+  {
+   "id": "MCQ-40",
+   "page": 12,
+   "prompt": "<p>For ordinary one-dimensional diffusion from a fixed origin,</p>",
+   "choices": [
+    "<i>mean(x<sup>2</sup>)=Dt<sup>2</sup></i>.",
+    "<i>mean(x<sup>2</sup>)=2Dt</i>.",
+    "<i>mean(x<sup>2</sup>)=6Dt</i>.",
+    "<i>mean(x<sup>2</sup>)=D/t</i>."
+   ]
+  },
+  {
+   "id": "MCQ-41",
+   "page": 12,
+   "prompt": "<p>For isotropic three-dimensional diffusion, the mean-square distance is</p>",
+   "choices": [
+    "<i>6Dt</i>.",
+    "<i>2Dt</i>.",
+    "<i>3Dt<sup>2</sup></i>.",
+    "<i>D/(6t)</i>."
+   ]
+  },
+  {
+   "id": "MCQ-42",
+   "page": 12,
+   "prompt": "<p>If elapsed time is quadrupled in the diffusive regime, root-mean-square displacement changes by</p>",
+   "choices": [
+    "a factor of four.",
+    "a factor of sixteen.",
+    "a factor of two.",
+    "no factor."
+   ]
+  },
+  {
+   "id": "MCQ-43",
+   "page": 12,
+   "prompt": "<p>At times much shorter than the momentum-relaxation time, Brownian mean-square displacement is approximately</p>",
+   "choices": [
+    "proportional to <i>t</i> with no correction.",
+    "independent of <i>t</i>.",
+    "proportional to <i>1/t</i>.",
+    "proportional to <i>t<sup>2</sup></i> because velocity persists."
+   ]
+  },
+  {
+   "id": "MCQ-44",
+   "page": 12,
+   "prompt": "<p>A Brownian experiment can estimate Boltzmann's constant by combining</p>",
+   "choices": [
+    "one uncalibrated image and the bead's color.",
+    "a mean-square displacement slope, temperature, and an independently measured drag coefficient.",
+    "only the mean displacement of one short track.",
+    "a cavity spectrum with no temperature measurement."
+   ]
+  },
+  {
+   "id": "MCQ-45",
+   "page": 13,
+   "prompt": "<p>In a two-dimensional microscope image of free isotropic diffusion, the ideal mean-square planar displacement is</p>",
+   "choices": [
+    "<i>4Dt</i>.",
+    "<i>2Dt</i>.",
+    "<i>6Dt</i>.",
+    "<i>D/t</i>."
+   ]
+  },
+  {
+   "id": "MCQ-46",
+   "page": 13,
+   "prompt": "<p>What control best estimates localization noise in a particle-tracking experiment?</p>",
+   "choices": [
+    "Increase sample drift deliberately.",
+    "Discard all short time lags without measurement.",
+    "Assume every pixel center is exact.",
+    "Track an immobilized particle under the same imaging conditions."
+   ]
+  },
+  {
+   "id": "MCQ-47",
+   "page": 13,
+   "prompt": "<p>How does confinement affect a long-time mean-square displacement curve?</p>",
+   "choices": [
+    "It guarantees quadratic growth forever.",
+    "It makes the diffusion coefficient dimensionless.",
+    "It can make the curve level off when the particle explores the available region.",
+    "It removes all short-time motion."
+   ]
+  },
+  {
+   "id": "MCQ-48",
+   "page": 13,
+   "prompt": "<p>Which statement best captures fluctuation-dissipation reasoning in this chapter?</p>",
+   "choices": [
+    "Fluctuations occur only when damping is exactly zero.",
+    "The response that drains a perturbation and the equilibrium fluctuations are constrained by the same coupling to the environment.",
+    "Dissipation determines the mean but never the variance.",
+    "Noise and drag may be chosen independently at equilibrium."
+   ]
+  },
+  {
+   "id": "MCQ-49",
+   "page": 13,
+   "prompt": "<p>The SI dimensions of a diffusion coefficient are</p>",
+   "choices": [
+    "<i>m<sup>2</sup> s<sup>−1</sup></i>.",
+    "<i>m s<sup>−2</sup></i>.",
+    "<i>kg m s<sup>−1</sup></i>.",
+    "<i>J K<sup>−1</sup></i>."
+   ]
+  },
+  {
+   "id": "MCQ-50",
+   "page": 14,
+   "prompt": "<p>What common strategy links the mirror, resistor, cavity oscillator, and Brownian particle?</p>",
+   "choices": [
+    "Assume every microscopic trajectory is periodic.",
+    "Ignore dissipation in every system.",
+    "Use equilibrium and a measured or derived response to determine otherwise hidden fluctuations.",
+    "Replace ensemble averages by one instantaneous value."
+   ]
+  },
+  {
+   "id": "FRQ-01",
+   "page": 14,
+   "title": "- Equipartition for a suspended particle",
+   "prompt": "<p>A particle of effective mass <i>m=3.00×10<sup>−15</sup> kg</i> is in equilibrium at <i>T=295 K</i>.</p><p><b>(a) (3 points)</b> Derive the one-coordinate velocity variance from equipartition.</p><p><b>(b) (3 points)</b> Calculate the one-coordinate root-mean-square speed.</p><p><b>(c) (3 points)</b> Find the mean three-dimensional translational kinetic energy.</p><p><b>(d) (3 points)</b> Explain why a camera with a millisecond exposure may record a much smaller apparent speed.</p>"
+  },
+  {
+   "id": "FRQ-02",
+   "page": 14,
+   "title": "- Thermal angular noise",
+   "prompt": "<p>A torsional mirror has <i>I=4.00×10<sup>−12</sup> kg m<sup>2</sup></i>, natural frequency <i>f<sub>0</sub>=8.00 Hz</i>, and temperature <i>T=300 K</i>.</p><p><b>(a) (3 points)</b> Write its small-angle potential energy and derive its angular variance.</p><p><b>(b) (3 points)</b> Calculate the root-mean-square angle.</p><p><b>(c) (3 points)</b> Predict the new root-mean-square angle if temperature becomes <i>75 K</i>.</p><p><b>(d) (3 points)</b> Discuss one sensitivity tradeoff involved in increasing torsional stiffness.</p>"
+  },
+  {
+   "id": "FRQ-03",
+   "page": 14,
+   "title": "- A noisy resonant mode",
+   "prompt": "<p>An idealized <i>LC</i> mode has <i>L=20.0 mH</i>, <i>f<sub>0</sub>=10.0 kHz</i>, and <i>T=290 K</i>.</p><p><b>(a) (3 points)</b> Derive its classical root-mean-square current.</p><p><b>(b) (3 points)</b> Calculate that current.</p><p><b>(c) (3 points)</b> Estimate the root-mean-square inductor voltage at resonance using <i>V<sub>L</sub>=ω<sub>0</sub>LI</i>.</p><p><b>(d) (3 points)</b> Explain why these mode variances do not equal the wideband noise of any arbitrary voltmeter connection.</p>"
+  },
+  {
+   "id": "FRQ-04",
+   "page": 15,
+   "title": "- Noise conventions and bandwidth",
+   "prompt": "<p>A resistor's voltage noise is white across the narrow band of two ideal filters. Filter A passes <i>1.0 kHz</i>; filter B passes <i>4.0 kHz</i>. Both have unit gain.</p><p><b>(a) (3 points)</b> Write the variance in terms of a one-sided spectral density <i>S<sub>V</sub></i> and bandwidth.</p><p><b>(b) (3 points)</b> Find the ratio of variances measured with B and A.</p><p><b>(c) (3 points)</b> Find the ratio of root-mean-square voltages.</p><p><b>(d) (3 points)</b> List three convention checks needed before comparing this result with an angular-frequency available-power spectrum.</p>"
+  },
+  {
+   "id": "FRQ-05",
+   "page": 15,
+   "title": "- Radiation balance in a cavity",
+   "prompt": "<p>A lightly damped charged oscillator of angular frequency <i>ω<sub>0</sub></i> has classical mean energy <i>kT</i> and energy damping rate <i>γ</i> in a reflecting cavity.</p><p><b>(a) (3 points)</b> Find its average emitted power.</p><p><b>(b) (3 points)</b> Explain why an equilibrium cavity field must return the same average power.</p><p><b>(c) (3 points)</b> Describe how a narrow scattering cross section probes the field spectrum.</p><p><b>(d) (3 points)</b> Explain why oscillator charge and mass must cancel from the final equilibrium spectrum.</p>"
+  },
+  {
+   "id": "FRQ-06",
+   "page": 15,
+   "title": "- Narrow Lorentzian sampling",
+   "prompt": "<p>Consider <i>g(ω)=C/[(ω-ω<sub>0</sub>)<sup>2</sup>+(γ/2)<sup>2</sup>]</i> multiplied by a smooth spectrum <i>I(ω)</i>, with <i>ω<sub>0</sub>/γ=10<sup>5</sup></i>.</p><p><b>(a) (3 points)</b> Approximate the integral from zero to infinity.</p><p><b>(b) (3 points)</b> Evaluate the Lorentzian area used in the approximation.</p><p><b>(c) (3 points)</b> State two quantitative conditions behind extending the lower limit.</p><p><b>(d) (3 points)</b> Predict how the integral changes if <i>γ</i> doubles while <i>C</i> and <i>I(ω<sub>0</sub>)</i> stay fixed.</p>"
+  },
+  {
+   "id": "FRQ-07",
+   "page": 15,
+   "title": "- Classical ultraviolet divergence",
+   "prompt": "<p>Use <i>I<sub>RJ</sub>(ω)=ω<sup>2</sup>kT/(π<sup>2</sup>c<sup>2</sup>)</i> up to an artificial cutoff <i>Ω</i>.</p><p><b>(a) (3 points)</b> Integrate the spectrum from zero to <i>Ω</i>.</p><p><b>(b) (3 points)</b> Determine how the result changes if the cutoff doubles.</p><p><b>(c) (3 points)</b> Explain the microscopic origin of the cubic cutoff dependence.</p><p><b>(d) (3 points)</b> State why changing the charged probe cannot remove the divergence.</p>"
+  },
+  {
+   "id": "FRQ-08",
+   "page": 16,
+   "title": "- Quantum oscillator mean energy",
+   "prompt": "<p>An oscillator has excitation levels <i>E<sub>n</sub>=nε</i>, where <i>ε=</i>ℏ<i>ω</i>, and Boltzmann weights.</p><p><b>(a) (3 points)</b> Normalize the level probabilities using a geometric sum.</p><p><b>(b) (3 points)</b> Evaluate the weighted sum needed for the mean level number.</p><p><b>(c) (3 points)</b> Derive the mean excitation energy.</p><p><b>(d) (3 points)</b> Recover the classical limit when <i>ε/kT</i> is small.</p>"
+  },
+  {
+   "id": "FRQ-09",
+   "page": 16,
+   "title": "- Planck spectrum limits",
+   "prompt": "<p>Use <i>I(ω)=</i>ℏ<i>ω<sup>3</sup>/[π<sup>2</sup>c<sup>2</sup>(e</i><sup>ℏ</sup><i><sup>ω/kT</sup>-1)]</i>.</p><p><b>(a) (3 points)</b> Derive its low-frequency approximation.</p><p><b>(b) (3 points)</b> Derive its high-frequency approximation.</p><p><b>(c) (3 points)</b> Explain why its total high-frequency contribution converges.</p><p><b>(d) (3 points)</b> Explain why the peak plotted per wavelength is not obtained by simply converting the frequency peak coordinate.</p>"
+  },
+  {
+   "id": "FRQ-10",
+   "page": 16,
+   "title": "- Thermal quantum crossover",
+   "prompt": "<p>A mode has ℏ<i>ω/kT=0.50</i>.</p><p><b>(a) (3 points)</b> Calculate its mean excitation energy in units of <i>kT</i>.</p><p><b>(b) (3 points)</b> Calculate the classical percentage overestimate.</p><p><b>(c) (3 points)</b> Find the adjacent-level population ratio.</p><p><b>(d) (3 points)</b> Predict the effect on all three results if both frequency and temperature double.</p>"
+  },
+  {
+   "id": "FRQ-11",
+   "page": 16,
+   "title": "- Random-walk derivation",
+   "prompt": "<p>A walker takes independent isotropic vectors <b><i>L</i></b><i><sub>j</sub></i> of fixed length <i>L</i>.</p><p><b>(a) (3 points)</b> Write the endpoint vector after <i>N</i> steps.</p><p><b>(b) (3 points)</b> Expand its squared magnitude.</p><p><b>(c) (3 points)</b> Justify the average of the cross terms.</p><p><b>(d) (3 points)</b> Find both root-mean-square displacement and path length.</p>"
+  },
+  {
+   "id": "FRQ-12",
+   "page": 16,
+   "title": "- Statistics of repeated walks",
+   "prompt": "<p>Each of 10,000 walkers takes <i>N=400</i> independent two-dimensional steps of length <i>L=0.50 mm</i>.</p><p><b>(a) (3 points)</b> Calculate the ensemble mean displacement vector expected by symmetry.</p><p><b>(b) (3 points)</b> Calculate the mean-square endpoint distance.</p><p><b>(c) (3 points)</b> Calculate the root-mean-square endpoint distance.</p><p><b>(d) (3 points)</b> Explain why the mean endpoint distance is not generally identical to the root-mean-square distance.</p>"
+  },
+  {
+   "id": "FRQ-13",
+   "page": 17,
+   "title": "- Steady drag calibration",
+   "prompt": "<p>A bead reaches <i>v<sub>drift</sub>=2.00 μ m s<sup>−1</sup></i> under a constant force <i>F=3.00×10<sup>−14</sup> N</i>.</p><p><b>(a) (3 points)</b> Find the drag coefficient.</p><p><b>(b) (3 points)</b> Find the mechanical mobility.</p><p><b>(c) (3 points)</b> At <i>T=298 K</i>, predict the diffusion coefficient.</p><p><b>(d) (3 points)</b> State two experimental checks that the linear-response model is appropriate.</p>"
+  },
+  {
+   "id": "FRQ-14",
+   "page": 17,
+   "title": "- Deriving Einstein's relation",
+   "prompt": "<p>Special particles have number density <i>n(x)</i>, mobility <i>b</i> measured as speed per force, diffusion coefficient <i>D</i>, and potential energy <i>U(x)</i>.</p><p><b>(a) (3 points)</b> Write diffusive and force-driven number currents.</p><p><b>(b) (3 points)</b> Set the total current to zero at equilibrium.</p><p><b>(c) (3 points)</b> Differentiate the Boltzmann density.</p><p><b>(d) (3 points)</b> Combine the results to derive the relation between <i>D</i> and <i>b</i>.</p>"
+  },
+  {
+   "id": "FRQ-15",
+   "page": 17,
+   "title": "- Brownian displacement prediction",
+   "prompt": "<p>A particle has drag <i>ζ=8.00×10<sup>−9</sup> kg s<sup>−1</sup></i> in a fluid at <i>T=310 K</i>.</p><p><b>(a) (3 points)</b> Calculate <i>D</i>.</p><p><b>(b) (3 points)</b> Calculate the one-dimensional root-mean-square displacement after <i>5.00 s</i>.</p><p><b>(c) (3 points)</b> Calculate the three-dimensional root-mean-square distance after the same time.</p><p><b>(d) (3 points)</b> Predict how both distances change if the drag doubles while temperature stays fixed.</p>"
+  },
+  {
+   "id": "FRQ-16",
+   "page": 17,
+   "title": "- Two-dimensional tracking analysis",
+   "prompt": "<p>A microscope tracks freely diffusing beads in a horizontal plane. The measured planar mean-square displacement is approximately a straight line with a positive intercept.</p><p><b>(a) (3 points)</b> Write the ideal two-dimensional slope in terms of <i>D</i>.</p><p><b>(b) (3 points)</b> Explain a likely origin of the positive intercept.</p><p><b>(c) (3 points)</b> Describe how whole-sample drift changes the curve at long lag.</p><p><b>(d) (3 points)</b> Propose a fitting and control strategy.</p>"
+  },
+  {
+   "id": "FRQ-17",
+   "page": 18,
+   "title": "- Ballistic-to-diffusive crossover",
+   "prompt": "<p>A bead has <i>m=1.00×10<sup>−15</sup> kg</i> and <i>ζ=2.00×10<sup>−8</sup> kg s<sup>−1</sup></i> at <i>300 K</i>.</p><p><b>(a) (3 points)</b> Calculate its momentum-relaxation time.</p><p><b>(b) (3 points)</b> Write the short-time one-dimensional mean-square displacement.</p><p><b>(c) (3 points)</b> Write the long-time one-dimensional mean-square displacement.</p><p><b>(d) (3 points)</b> Estimate the order of the crossover displacement and explain why ordinary video may miss it.</p>"
+  },
+  {
+   "id": "FRQ-18",
+   "page": 18,
+   "title": "- Estimating k and Avogadro's number",
+   "prompt": "<p>At <i>T=300 K</i>, a measured three-dimensional mean-square slope is <i>s=2.40×10<sup>−12</sup> m<sup>2</sup> s<sup>−1</sup></i> and drag is <i>ζ=1.00×10<sup>−8</sup> kg s<sup>−1</sup></i>. Use <i>R=8.314462618 J mol<sup>−1</sup> K<sup>−1</sup></i>.</p><p><b>(a) (3 points)</b> Derive an expression for <i>k</i> from the measured slope.</p><p><b>(b) (3 points)</b> Calculate <i>k</i>.</p><p><b>(c) (3 points)</b> Calculate the corresponding Avogadro constant from <i>R=N<sub>A</sub>k</i>.</p><p><b>(d) (3 points)</b> Assess the result and name two likely systematic errors.</p>"
+  },
+  {
+   "id": "FRQ-19",
+   "page": 18,
+   "title": "- Fluctuation and dissipation synthesis",
+   "prompt": "<p>Consider a torsional mirror, an electrical resonator, a radiating oscillator, and a Brownian bead, all at the same temperature.</p><p><b>(a) (3 points)</b> Identify the stored quadratic coordinate for each system.</p><p><b>(b) (3 points)</b> Identify a dissipative or energy-loss channel for each.</p><p><b>(c) (3 points)</b> Explain how equilibrium constrains the corresponding fluctuation.</p><p><b>(d) (3 points)</b> Give one reason the classical conclusion fails or needs modification in each of two regimes.</p>"
+  },
+  {
+   "id": "FRQ-20",
+   "page": 18,
+   "title": "- Critiquing a Brownian experiment",
+   "prompt": "<p>A student records one bead for <i>0.20 s</i>, uses five video frames, computes endpoint distance divided by time, and calls it the diffusion coefficient. The sample slowly flows.</p><p><b>(a) (3 points)</b> Identify two conceptual errors in the reported observable.</p><p><b>(b) (3 points)</b> Explain how sample flow contaminates the result.</p><p><b>(c) (3 points)</b> Specify a statistically meaningful estimator for diffusion.</p><p><b>(d) (3 points)</b> Design an improved protocol with at least four controls or checks.</p>"
+  }
+ ]
+});

@@ -1,0 +1,488 @@
+Feynman.add('2-34', 'lessons', [
+ {
+  "id": "1",
+  "title": "Diamagnetism and paramagnetism",
+  "page": 3,
+  "groups": [
+   {
+    "body": "<p>Why are ordinary nonferromagnetic materials weakly attracted toward or repelled from high-field regions?</p>"
+   },
+   {
+    "body": "<p>Describe a weak isotropic magnetic material by <b><i>M</i></b> <i>=χ<sub>m</sub></i> <b><i>H</i></b>, with <i>|χ<sub>m</sub>|&lt;&lt;1</i>. Paramagnets have positive susceptibility and tend toward stronger field; diamagnets have negative susceptibility and tend toward weaker field. For a small sample in an externally imposed slowly varying field and negligible back-reaction, the force is governed by the gradient of magnetic energy. Ferromagnetism is intentionally postponed because its spontaneous order is much stronger and qualitatively different.</p><span class=\"fl-display\">\\mathbf M=\\chi _m\\mathbf H,\\quad U\\simeq-\\frac{\\chi _m V}{2\\mu_0 }B^2,\\quad\\mathbf F\\simeq\\frac{\\chi _m V}{2\\mu_0 }\\nabla  B^2</span>",
+    "heading": "Building the model"
+   },
+   {
+    "body": "<p>A permanent moment has energy <i>-</i> <b><i>μ</i></b> <i>·</i> <b><i>B</i></b>, while an induced linear moment acquires the factor one half because it grows from zero as the field is raised. Summing induced response over volume gives the weak-susceptibility energy estimate. Its gradient points a positive-<i>χ<sub>m</sub></i> sample toward increasing <i>B<sup>2</sup></i> and a negative-<i>χ<sub>m</sub></i> sample away. Paramagnetism originates from partially alignable permanent quantum moments; diamagnetism is an induced moment opposing the applied field. A material can contain both contributions, and the measured sign is their sum.</p>",
+    "heading": "Derivation"
+   },
+   {
+    "body": "<p>The sign of a small force in a nonuniform field classifies the net response, not a unique microscopic mechanism. Diamagnetism occurs in all electronic systems but can be masked by a larger paramagnetic term. Susceptibility depends on temperature, field, crystal direction, and frequency, so the scalar linear law is an idealization.</p>",
+    "heading": "Physical interpretation"
+   },
+   {
+    "body": "<p>A uniform field gives torque or energy shifts but no net translational force on an ideal small homogeneous sample. The force changes sign with <i>χ<sub>m</sub></i> but not when <i>B</i> reverses because it depends on <i>B<sup>2</sup></i>. The formula has force units after taking the gradient.</p>",
+    "heading": "Independent checks"
+   },
+   {
+    "body": "<p>The energy and force expression assumes weak response, a small sample, an imposed external field, and negligible demagnetizing complications. Ferromagnets, superconductors, saturation, anisotropy, and hysteresis need separate treatment.</p>",
+    "heading": "Domain of validity"
+   },
+   {
+    "body": "<p>Diamagnetic does not mean nonmagnetic; it means the induced contribution opposes the applied field and gives negative weak susceptibility.</p>",
+    "heading": "Common mistake",
+    "kind": "alert"
+   },
+   {
+    "body": "<p>Susceptibility distinguishes materials, enables magnetic levitation and separation, and connects microscopic atomic moments to bulk forces.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/2-34T-05-15.webp\" alt=\"Dia Para Contrast · induced and permanent moments respond differently to an applied magnetic field\"></button><figcaption>Positive and negative weak susceptibilities lead to attraction toward and repulsion from high-field regions.</figcaption></figure>",
+    "heading": "Applications"
+   }
+  ]
+ },
+ {
+  "id": "2",
+  "title": "Magnetic moments and angular momentum",
+  "page": 5,
+  "groups": [
+   {
+    "body": "<p>Why does orbital motion have a fixed magnetic-moment-to-angular-momentum ratio, and why does electron spin require a quantum <i>g</i>-factor?</p>"
+   },
+   {
+    "body": "<p>For a nonrelativistic particle of charge <i>q</i> and mass <i>m</i> moving in a circular orbit, current times area gives the orbital magnetic moment. The same motion carries mechanical angular momentum. For an electron, write <i>q=-e</i> with <i>e&gt;0</i>. Quantum spin is intrinsic and must not be modeled as a tiny classical surface rotating faster than light. Atomic moments are summarized by a dimensionless Landé factor <i>g</i>.</p><span class=\"fl-display\">\\boldsymbol\\mu_L=\\frac q{2m}\\mathbf L,\\quad\\boldsymbol\\mu=-g\\frac{\\mu _B}\\hbar \\mathbf J,\\quad\\mu _B=\\frac{e\\hbar }{2m_e}</span>",
+    "heading": "Building the model"
+   },
+   {
+    "body": "<p>For a circular orbit of radius <i>r</i> and speed <i>v</i>, current is <i>qv/(2π r)</i>, area is <i>π r<sup>2</sup></i>, and <i>μ=qvr/2</i>. Since <i>L=mvr</i>, their ratio is <i>q/(2m)</i>, independent of orbit size and speed. For electron orbital motion, moment and angular momentum point oppositely. Quantum electron spin has <i>g<sub>s</sub></i> close to two, whereas pure orbital motion has <i>g<sub>L</sub>=1</i>. Coupled spin and orbital angular momenta produce a state-dependent atomic <i>g</i>, and nuclei use the much smaller nuclear-magneton mass scale.</p>",
+    "heading": "Derivation"
+   },
+   {
+    "body": "<p>The gyromagnetic ratio links dynamics and magnetic coupling. The orbital result survives quantum mechanics in operator form, but intrinsic spin and its <i>g</i>-factor have no valid classical spinning-ball explanation. The sign tells whether magnetic moment is parallel or antiparallel to angular momentum.</p>",
+    "heading": "Physical interpretation"
+   },
+   {
+    "body": "<p>Dimensions of <i>μ<sub>B</sub></i> are joules per tesla. A positive orbiting charge has parallel <b><i>μ</i></b> and <b><i>L</i></b>; an electron has antiparallel vectors. Replacing electron mass by proton mass makes the natural nuclear moment much smaller.</p>",
+    "heading": "Independent checks"
+   },
+   {
+    "body": "<p>The simple relation omits relativistic corrections, anomalous magnetic moment, many-body coupling, and detailed atomic structure. A single <i>g</i> applies to a specified quantum level, not necessarily an arbitrary superposition or solid-state quasiparticle.</p>",
+    "heading": "Domain of validity"
+   },
+   {
+    "body": "<p>Electron spin is angular momentum, but it is not evidence that the electron is a classical extended sphere literally rotating about an axis.</p>",
+    "heading": "Common mistake",
+    "kind": "alert"
+   },
+   {
+    "body": "<p>Gyromagnetic ratios set atomic, electron-spin, and nuclear resonance frequencies and magnetic energy scales.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/2-34T-07-14.webp\" alt=\"Moment Angular Momentum · B · torque makes the moment precess; resonance occurs when drive matches Larmor rate\"></button><figcaption>Charge sign fixes whether orbital magnetic moment is parallel or antiparallel to angular momentum.</figcaption></figure>",
+    "heading": "Applications"
+   }
+  ]
+ },
+ {
+  "id": "3",
+  "title": "The precession of atomic magnets",
+  "page": 7,
+  "groups": [
+   {
+    "body": "<p>Why does a magnetic moment tied to angular momentum precess around a uniform field rather than simply fall into alignment?</p>"
+   },
+   {
+    "body": "<p>Let <b><i>μ</i></b> <i>=γ</i> <b><i>J</i></b> with signed gyromagnetic ratio <i>γ</i>. A uniform magnetic field exerts torque <b><i>τ</i></b> <i>=</i> <b><i>μ</i></b> <i>×</i> <b><i>B</i></b>, so <i>d</i> <b><i>J</i></b> <i>/dt=</i> <b><i>τ</i></b>. Define the signed precession vector by <i>d</i> <b><i>J</i></b> <i>/dt=</i> <b><i>Ω</i></b> <i>×</i> <b><i>J</i></b>. Ignore damping and environmental relaxation.</p><span class=\"fl-display\">\\frac{d\\mathbf J}{dt}=\\boldsymbol\\mu\\times\\mathbf B=\\gamma \\mathbf J\\times\\mathbf B,\\quad\\boldsymbol\\Omega=-\\gamma \\mathbf B,\\quad\\omega _p=|\\gamma |B</span>",
+    "heading": "Building the model"
+   },
+   {
+    "body": "<p>The torque is perpendicular to <b><i>J</i></b>, so it changes direction but not magnitude. During a short interval, the tip of <b><i>J</i></b> advances around a cone. Matching <i>d</i> <b><i>J</i></b> <i>/dt</i> to <b><i>Ω</i></b> <i>×</i> <b><i>J</i></b> gives the signed vector above. If <b><i>μ</i></b> <i>=-gμ<sub>B</sub></i> <b><i>J</i></b> <i>/</i>ℏ, then the magnitude is <i>gμ<sub>B</sub>B/</i>ℏ. Quantum mechanically, stationary magnetic substates accumulate different phases; expectation values or coherent superpositions can display the same precession frequency, but one should not assume a simultaneously definite classical direction.</p>",
+    "heading": "Derivation"
+   },
+   {
+    "body": "<p>Torque alone does not imply alignment when angular momentum is conserved and there is no dissipation. Alignment and thermal magnetization require energy exchange and relaxation. The sign of precession depends on charge and the chosen vector convention; the measurable magnitude is the absolute gyromagnetic ratio times field.</p>",
+    "heading": "Physical interpretation"
+   },
+   {
+    "body": "<p>Because torque is perpendicular, <i>d(J<sup>2</sup>)/dt=0</i>. Frequency is proportional to field and vanishes with it. Reversing the field reverses the precession direction but not its magnitude. Adding damping can shrink the cone and allow alignment.</p>",
+    "heading": "Independent checks"
+   },
+   {
+    "body": "<p>Strong fields can decouple angular momenta or make <i>g</i> field dependent. Collisions, spin-lattice relaxation, field gradients, and quantum transitions add dynamics beyond ideal uniform precession.</p>",
+    "heading": "Domain of validity"
+   },
+   {
+    "body": "<p>A freely precessing atomic magnet does not automatically align with the field; alignment requires a channel that removes energy while angular momentum is exchanged.</p>",
+    "heading": "Common mistake",
+    "kind": "alert"
+   },
+   {
+    "body": "<p>Precession is the basis of magnetic resonance, magnetometry, spin manipulation, and spectroscopic determination of <i>g</i>-factors.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/2-34T-08-17.webp\" alt=\"Larmor Precession · B · torque makes the moment precess; resonance occurs when drive matches Larmor rate\"></button><figcaption>A perpendicular magnetic torque carries angular momentum around a cone without automatic alignment.</figcaption></figure>",
+    "heading": "Applications"
+   }
+  ]
+ },
+ {
+  "id": "4",
+  "title": "Diamagnetism",
+  "page": 9,
+  "groups": [
+   {
+    "body": "<p>How does slowly turning on a magnetic field induce an electronic moment that opposes the applied field?</p>"
+   },
+   {
+    "body": "<p>Use a weak slowly varying uniform field along <i>z</i> and an electron bound in an approximately central atomic state. Faraday induction creates an azimuthal electric field. Let <i>r<sub>⊥</sub></i> be distance from the field axis. Treat the orbital response to first order and then interpret the mean-square radius quantum mechanically.</p><span class=\"fl-display\">E_\\phi =-\\frac{r_\\perp}2\\frac{dB}{dt},\\quad\\Delta\\mu _z=-\\frac{e^2r_\\perp^2}{4m_e}B,\\quad\\langle\\Delta\\mu _z\\rangle=-\\frac{e^2\\langle r^2\\rangle}{6m_e}B</span>",
+    "heading": "Building the model"
+   },
+   {
+    "body": "<p>Faraday's law around a circle gives <i>2π r<sub>⊥</sub> E<sub>φ</sub>=-π r<sub>⊥</sub> <sup>2</sup>dB/dt</i>. The electron force is <i>-eE<sub>φ</sub></i>, and its torque changes orbital angular momentum by <i>Δ L<sub>z</sub>=e r<sub>⊥</sub> <sup>2</sup>B/2</i>. Multiplying by the electron orbital gyromagnetic ratio <i>-e/(2m<sub>e</sub>)</i> gives an induced moment opposite <i>B</i>. For a spherically symmetric probability distribution, <i>mean(r<sub>⊥</sub> <sup>2</sup>)=2mean(r<sup>2</sup>)/3</i>, yielding the final expression. Sum over electrons and atoms to obtain bulk magnetization.</p>",
+    "heading": "Derivation"
+   },
+   {
+    "body": "<p>Lenz's law fixes the opposing sign. The derivation is a useful semiclassical bridge, but the atomic mean-square radius and equilibrium state require quantum mechanics. The same first-order result can emerge from quantum perturbation theory even though the imagined classical orbit is not literally valid.</p>",
+    "heading": "Physical interpretation"
+   },
+   {
+    "body": "<p>The induced moment is proportional to <i>B</i>, reverses with <i>B</i>, and always opposes it. Its size grows with the electronic cloud's mean-square radius. A closed-shell atom with no permanent moment can still be diamagnetic.</p>",
+    "heading": "Independent checks"
+   },
+   {
+    "body": "<p>The calculation assumes weak field, isotropic averaging, and bound electrons. Landau diamagnetism of mobile electrons, superconducting response, anisotropic orbitals, and strong-field changes require other theories.</p>",
+    "heading": "Domain of validity"
+   },
+   {
+    "body": "<p>The semiclassical induction picture gives the correct sign and often the correct weak-field form, but it does not overturn the theorem that classical equilibrium statistical mechanics alone yields no material magnetism.</p>",
+    "heading": "Common mistake",
+    "kind": "alert"
+   },
+   {
+    "body": "<p>Atomic diamagnetism explains negative susceptibility in closed-shell materials and provides a scale for induced magnetic response.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/2-34T-10-16.webp\" alt=\"Diamagnetic Orbit · induced and permanent moments respond differently to an applied magnetic field\"></button><figcaption>A changing field induces azimuthal electric motion whose magnetic moment opposes the applied field.</figcaption></figure>",
+    "heading": "Applications"
+   }
+  ]
+ },
+ {
+  "id": "5",
+  "title": "Larmor's theorem",
+  "page": 10,
+  "groups": [
+   {
+    "body": "<p>How can weak-field charged-particle motion in a central force be related to zero-field motion viewed from a slowly rotating frame?</p>"
+   },
+   {
+    "body": "<p>Consider nonrelativistic particles with the same charge-to-mass ratio in central forces and a weak uniform magnetic field. In a frame rotating with angular velocity <b><i>ω</i></b>, retain Coriolis terms to first order and neglect centrifugal terms of order <i>ω<sup>2</sup></i>.</p><span class=\"fl-display\">\\mathbf F_\\mathrm{mag}+\\mathbf F_\\mathrm{Cor}=q\\mathbf v\\times\\mathbf B+2m\\mathbf v\\times\\boldsymbol\\omega,\\quad\\boldsymbol\\omega_L=-\\frac q{2m}\\mathbf B</span>",
+    "heading": "Building the model"
+   },
+   {
+    "body": "<p>The magnetic force is <i>q</i> <b><i>v</i></b> <i>×</i> <b><i>B</i></b>. In the rotating description, the first-order Coriolis contribution can be written <i>2m</i> <b><i>v</i></b> <i>×</i> <b><i>ω</i></b>. Choosing <i>2m</i> <b><i>ω</i></b> <i>=-q</i> <b><i>B</i></b> cancels the two velocity-dependent forces. To first order, the remaining motion obeys the zero-field central-force equations in the rotating frame. Thus the field-added motion is a slow common rotation at the Larmor angular velocity. For an electron <i>q=-e</i>, its signed rotation is opposite that for a positive charge.</p>",
+    "heading": "Derivation"
+   },
+   {
+    "body": "<p>The theorem explains why many classical orbital responses share one frequency when all particles have the same <i>q/m</i>. It is a mapping between equations of motion, not a proof that real quantum atoms contain classical trajectories. Intrinsic spin and general atomic <i>g</i>-factors make observed precession differ from the orbital <i>g=1</i> Larmor value.</p>",
+    "heading": "Physical interpretation"
+   },
+   {
+    "body": "<p>The angular velocity is linear in <i>B</i> and has inverse-time units. It vanishes with the field. Substitution cancels the two cross-product forces exactly to first order. The neglected centrifugal correction scales as <i>B<sup>2</sup></i>.</p>",
+    "heading": "Independent checks"
+   },
+   {
+    "body": "<p>The theorem assumes weak uniform field, central interactions, nonrelativistic dynamics, and common charge-to-mass ratio. Spin, differing species, strong fields, and noncentral forces break the simple common rotation.</p>",
+    "heading": "Domain of validity"
+   },
+   {
+    "body": "<p>Larmor's theorem is a valid classical dynamical statement within its assumptions, but it is not a complete classical explanation of atomic magnetism.</p>",
+    "heading": "Common mistake",
+    "kind": "alert"
+   },
+   {
+    "body": "<p>It links orbital diamagnetism, precession, rotating-frame methods, and weak-field spectroscopic intuition.</p>",
+    "heading": "Applications"
+   }
+  ]
+ },
+ {
+  "id": "6",
+  "title": "Classical physics gives neither diamagnetism nor paramagnetism",
+  "page": 12,
+  "groups": [
+   {
+    "body": "<p>Why does complete classical thermal equilibrium predict zero magnetization despite persuasive partial orbit arguments?</p>"
+   },
+   {
+    "body": "<p>Use classical canonical statistical mechanics for charges confined in a fixed container at temperature <i>T</i>. With vector potential <b><i>A</i></b>, the Hamiltonian is <i>H=Σ<sub>a</sub>[</i> <b><i>p</i></b><i><sub>a</sub>-q<sub>a</sub></i> <b><i>A</i></b> <i>(</i> <b><i>r</i></b><i><sub>a</sub>)]<sup>2</sup>/(2m<sub>a</sub>)+V</i>. Assume a complete phase-space integral, thermal equilibrium, and no constraint that preserves a separately rotating whole body.</p><span class=\"fl-display\">Z(B)=\\int d\\mathbf r\\,d\\mathbf p\\,e^{-H/(k_BT)},\\quad\\mathbf p'_a=\\mathbf p_a-q_a\\mathbf A,\\quad Z(B)=Z(0),\\quad\\mathbf M=\\frac{k_BT}V\\frac{\\partial \\ln Z}{\\partial \\mathbf B}=\\mathbf 0</span>",
+    "heading": "Building the model"
+   },
+   {
+    "body": "<p>At each position, shift the canonical momentum integration variable by <i>q</i> <b><i>A</i></b>. The Jacobian is one and the integration range remains all momentum space, so the partition function loses its magnetic-field dependence. Therefore equilibrium free energy and magnetization are field independent: the Bohr-van Leeuwen theorem. In an orbit-only argument, one may count induced bulk currents but omit compensating changes at boundaries or fail to let the system re-equilibrate. Magnetic force does no work, so the complete classical equilibrium distribution cannot favor one circulation direction.</p>",
+    "heading": "Derivation"
+   },
+   {
+    "body": "<p>The theorem exposes the specifically quantum origin of equilibrium material magnetism. It does not say classical charged particles never curve, radiate, precess, or carry transient currents. It says a fully equilibrated classical material under the theorem's assumptions has no net magnetization.</p>",
+    "heading": "Physical interpretation"
+   },
+   {
+    "body": "<p>The momentum shift must include canonical rather than mechanical momentum. The result assumes integration over complete momentum space. Removing equilibrium, boundaries, or the fixed-container assumption can permit classical dynamical magnetic effects without contradicting the theorem.</p>",
+    "heading": "Independent checks"
+   },
+   {
+    "body": "<p>Quantum state discreteness, Fermi statistics, spin, superconductivity, nonequilibrium plasmas, and constrained rotating systems lie outside the theorem. Care is needed with topology and boundary conditions.</p>",
+    "heading": "Domain of validity"
+   },
+   {
+    "body": "<p>The theorem does not make earlier classical calculations algebraically wrong; it shows that partial dynamical pictures omit equilibrium cancellations and cannot be promoted to a full material theory.</p>",
+    "heading": "Common mistake",
+    "kind": "alert"
+   },
+   {
+    "body": "<p>Bohr-van Leeuwen provides a clean dividing line between classical charged-particle dynamics and quantum equilibrium magnetism.</p>",
+    "heading": "Applications"
+   }
+  ]
+ },
+ {
+  "id": "7",
+  "title": "Angular momentum in quantum mechanics",
+  "page": 13,
+  "groups": [
+   {
+    "body": "<p>What replaces a continuously oriented classical angular-momentum vector for a quantum system with total angular-momentum quantum number <i>j</i>?</p>"
+   },
+   {
+    "body": "<p>A quantum level has total angular momentum labeled by integer or half-integer <i>j</i>. Relative to any chosen measurement axis, the component quantum number is <i>m<sub>j</sub>=-j,-j+1,...,j</i>. The state count is finite. Components do not possess simultaneous definite classical values because their operators do not commute.</p><span class=\"fl-display\">J_z=m_j\\hbar ,\\quad m_j=-j,-j+1,\\ldots,j,\\quad N_\\mathrm{states}=2j+1,\\quad\\mathbf J^2=j(j+1)\\hbar ^2</span>",
+    "heading": "Building the model"
+   },
+   {
+    "body": "<p>The allowed component values are evenly spaced by ℏ from <i>+j</i>ℏ to <i>-j</i>ℏ, so twice <i>j</i> must be an integer and there are <i>2j+1</i> possibilities. Rotational symmetry makes all unprepared substates equivalent. Averaging <i>J<sub>z</sub><sup>2</sup></i> uniformly over the multiplet gives <i>j(j+1)</i>ℏ<i><sup>2</sup>/3</i>; isotropy then gives <b><i>J</i></b> <i><sup>2</sup>=3mean(J<sub>z</sub><sup>2</sup>)=j(j+1)</i>ℏ<i><sup>2</sup></i>. The maximum component <i>j</i>ℏ is smaller than the magnitude <i>√(j(j+1))</i>ℏ.</p>",
+    "heading": "Derivation"
+   },
+   {
+    "body": "<p>Quantum angular momentum is not a classical arrow secretly pointing in an unknown direction. A component measurement along any axis returns one allowed eigenvalue, while the full magnitude is fixed by <i>j</i>. In the large-<i>j</i> limit, the spacing becomes small relative to the total scale and classical geometry emerges approximately.</p>",
+    "heading": "Physical interpretation"
+   },
+   {
+    "body": "<p>For <i>j=1/2</i>, there are two states and <i>J<sup>2</sup>=3</i>ℏ<i><sup>2</sup>/4</i>. For <i>j=1</i>, there are three component values. The count <i>2j+1</i> is always an integer. No component can equal the full magnitude for finite <i>j</i>.</p>",
+    "heading": "Independent checks"
+   },
+   {
+    "body": "<p>The chapter states consequences rather than deriving them from commutators and Hilbert space. Coupled angular momenta, orbital wave functions, and measurement theory require fuller quantum mechanics.</p>",
+    "heading": "Domain of validity"
+   },
+   {
+    "body": "<p>The phrase spin <i>j</i> can denote total angular momentum quantum number; it does not always mean intrinsic electron spin alone.</p>",
+    "heading": "Common mistake",
+    "kind": "alert"
+   },
+   {
+    "body": "<p>Quantum state counting governs atomic spectra, magnetic resonance, selection rules, paramagnetism, and angular-momentum coupling.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/2-34T-14-16.webp\" alt=\"Quantum Angular Momentum · a magnetic field splits allowed energy levels according to moment projection\"></button><figcaption>One j multiplet contains discrete component values while retaining the fixed magnitude square j(j+1) hbar squared.</figcaption></figure>",
+    "heading": "Applications"
+   }
+  ]
+ },
+ {
+  "id": "8",
+  "title": "The magnetic energy of atoms",
+  "page": 15,
+  "groups": [
+   {
+    "body": "<p>How does a magnetic field split a <i>2j+1</i>-fold angular-momentum multiplet into discrete magnetic energies?</p>"
+   },
+   {
+    "body": "<p>For a weak field along <i>z</i>, take <b><i>μ</i></b> <i>=-gμ<sub>B</sub></i> <b><i>J</i></b> <i>/</i>ℏ for an electron-based atomic moment and neglect coupling changes between angular momenta. Magnetic energy is <i>U=-</i> <b><i>μ</i></b> <i>·</i> <b><i>B</i></b>. This is the linear Zeeman regime.</p><span class=\"fl-display\">U_{m_j}=g\\mu _B m_j B,\\quad m_j=-j,-j+1,\\ldots,j,\\quad\\Delta U=g\\mu _B B,\\quad\\mu _B=\\frac{e\\hbar }{2m_e}</span>",
+    "heading": "Building the model"
+   },
+   {
+    "body": "<p>Choose the quantization axis along the field. Because <i>J<sub>z</sub>=m<sub>j</sub></i>ℏ, the moment component is <i>μ<sub>z</sub>=-gμ<sub>B</sub>m<sub>j</sub></i>. Substitution into <i>-μ<sub>z</sub>B</i> gives the stated energies. Adjacent <i>m<sub>j</sub></i> levels differ by <i>gμ<sub>B</sub>B</i>, creating <i>2j+1</i> equally spaced levels in the simple linear model. For positive <i>g</i> and <i>B</i>, negative <i>m<sub>j</sub></i> has lower energy because the electron magnetic moment then aligns more closely with the field.</p>",
+    "heading": "Derivation"
+   },
+   {
+    "body": "<p>A field converts orientation degeneracy into resolvable energy differences. The moment can be defined operationally from the derivative of energy with respect to field. Thermal population differences among these levels lead toward paramagnetism, developed more fully in the next chapter.</p>",
+    "heading": "Physical interpretation"
+   },
+   {
+    "body": "<p>At zero field all <i>m<sub>j</sub></i> levels are degenerate. Reversing <i>B</i> reverses the ordering but not the number of states. The splitting is linear only while the weak-field coupling scheme and constant <i>g</i> remain valid.</p>",
+    "heading": "Independent checks"
+   },
+   {
+    "body": "<p>Strong-field Paschen-Back behavior, hyperfine coupling, crystal fields, zero-field splitting, diamagnetic quadratic terms, and anomalous <i>g</i>-values modify the simple equally spaced pattern.</p>",
+    "heading": "Domain of validity"
+   },
+   {
+    "body": "<p>The lowest-energy electron state is determined by magnetic moment alignment, not by assuming angular momentum itself must align with the field; electron moment and angular momentum are antiparallel.</p>",
+    "heading": "Common mistake",
+    "kind": "alert"
+   },
+   {
+    "body": "<p>Zeeman splitting underlies spectroscopy, Stern-Gerlach analysis, magnetometry, optical pumping, and magnetic resonance.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/2-34T-16-19.webp\" alt=\"Zeeman Energy · a magnetic field splits allowed energy levels according to moment projection\"></button><figcaption>A weak field converts a degenerate angular-momentum multiplet into equally spaced magnetic sublevels.</figcaption></figure>",
+    "heading": "Applications"
+   }
+  ]
+ },
+ {
+  "id": "examples",
+  "title": "Worked examples and concept checks",
+  "page": 16,
+  "groups": [
+   {
+    "body": "<p><b>Problem.</b> A small isotropic sample has <i>χ<sub>m</sub>&lt;0</i> in a field gradient.</p><p><b>Plan.</b> Use the gradient of the induced magnetic energy.</p><p><b>Solution.</b> <b><i>F</i></b> <i>≈ χ<sub>m</sub>V</i> ∇ <i>B<sup>2</sup>/(2μ<sub>0</sub>)</i>, so it moves toward smaller <i>B<sup>2</sup></i>.</p><p><b>Interpretation.</b> Negative susceptibility identifies diamagnetic repulsion.</p><p><b>Verification.</b> Reversing <i>B</i> leaves the force direction unchanged.</p><p><b>Extension.</b> Repeat for positive susceptibility.</p>",
+    "heading": "Worked Example 1 - Force-sign test",
+    "kind": "example"
+   },
+   {
+    "body": "<p><b>Problem.</b> A charge <i>q</i> circles with radius <i>r</i> and speed <i>v</i>.</p><p><b>Plan.</b> Compare current times area with mechanical angular momentum.</p><p><b>Solution.</b> <i>μ=qvr/2</i> and <i>L=mvr</i>, so <b><i>μ</i></b> <i>=q</i> <b><i>L</i></b> <i>/(2m)</i>.</p><p><b>Interpretation.</b> The ratio is independent of orbit size and speed.</p><p><b>Verification.</b> For an electron the vectors are opposite.</p><p><b>Extension.</b> Replace the electron mass by proton mass.</p>",
+    "heading": "Worked Example 2 - Orbital gyromagnetic ratio",
+    "kind": "example"
+   },
+   {
+    "body": "<p><b>Problem.</b> Construct the natural electron orbital moment from ℏ.</p><p><b>Plan.</b> Insert one quantum of angular momentum into the orbital ratio.</p><p><b>Solution.</b> <i>μ<sub>B</sub>=e</i>ℏ<i>/(2m<sub>e</sub>)</i>.</p><p><b>Interpretation.</b> It is the characteristic atomic magnetic-moment scale.</p><p><b>Verification.</b> Its units are energy per tesla.</p><p><b>Extension.</b> Construct the nuclear magneton.</p>",
+    "heading": "Worked Example 3 - Bohr magneton scale",
+    "kind": "example"
+   },
+   {
+    "body": "<p><b>Problem.</b> A level has <i>g=2</i> in uniform <i>B</i>.</p><p><b>Plan.</b> Use <i>|γ|=gμ<sub>B</sub>/</i>ℏ.</p><p><b>Solution.</b> <i>ω<sub>p</sub>=2μ<sub>B</sub>B/</i>ℏ.</p><p><b>Interpretation.</b> Precession frequency is linear in field.</p><p><b>Verification.</b> It vanishes as <i>B</i> tends to zero.</p><p><b>Extension.</b> Reverse the field and track direction.</p>",
+    "heading": "Worked Example 4 - Precession magnitude",
+    "kind": "example"
+   },
+   {
+    "body": "<p><b>Problem.</b> Show ideal magnetic precession keeps <i>J</i> fixed.</p><p><b>Plan.</b> Differentiate <i>J<sup>2</sup></i>.</p><p><b>Solution.</b> <i>d(J<sup>2</sup>)/dt=2</i> <b><i>J</i></b> <i>·(</i> <b><i>μ</i></b> <i>×</i> <b><i>B</i></b> <i>)=0</i> whenever <b><i>μ</i></b> <i>=γ</i> <b><i>J</i></b>, including both parallel and antiparallel moment-angular-momentum relations.</p><p><b>Interpretation.</b> The torque turns the vector without changing its length.</p><p><b>Verification.</b> The scalar triple product vanishes.</p><p><b>Extension.</b> Add a damping torque.</p>",
+    "heading": "Worked Example 5 - Torque preserves magnitude",
+    "kind": "example"
+   },
+   {
+    "body": "<p><b>Problem.</b> An electron cloud has isotropic <i>mean(r<sup>2</sup>)</i>.</p><p><b>Plan.</b> Use Faraday induction and spherical averaging.</p><p><b>Solution.</b> <i>mean(Δμ<sub>z</sub>)=-e<sup>2</sup>mean(r<sup>2</sup>) B/(6m<sub>e</sub>)</i>.</p><p><b>Interpretation.</b> The induced moment opposes the applied field.</p><p><b>Verification.</b> Larger clouds have a larger response magnitude.</p><p><b>Extension.</b> Sum over all electrons in an atom.</p>",
+    "heading": "Worked Example 6 - Induced diamagnetic moment",
+    "kind": "example"
+   },
+   {
+    "body": "<p><b>Problem.</b> Choose a rotating frame that cancels magnetic velocity force.</p><p><b>Plan.</b> Set <i>q</i> <b><i>v</i></b> <i>×</i> <b><i>B</i></b> <i>+2m</i> <b><i>v</i></b> <i>×</i> <b><i>ω</i></b> <i>=0</i>.</p><p><b>Solution.</b> <b><i>ω</i></b><i><sub>L</sub>=-q</i> <b><i>B</i></b> <i>/(2m)</i>.</p><p><b>Interpretation.</b> Weak-field motion is zero-field motion plus a slow rotation.</p><p><b>Verification.</b> The neglected centrifugal term is second order in field.</p><p><b>Extension.</b> Explain failure for particles with different <i>q/m</i>.</p>",
+    "heading": "Worked Example 7 - Larmor cancellation",
+    "kind": "example"
+   },
+   {
+    "body": "<p><b>Problem.</b> Show the classical partition function loses vector-potential dependence.</p><p><b>Plan.</b> Shift canonical momentum at each position.</p><p><b>Solution.</b> With <b><i>p</i></b> <i>'=</i> <b><i>p</i></b> <i>-q</i> <b><i>A</i></b>, the kinetic term is <i>p'<sup>2</sup>/(2m)</i> and the unit Jacobian leaves <i>Z(B)=Z(0)</i>.</p><p><b>Interpretation.</b> Complete classical thermal equilibrium has no magnetization.</p><p><b>Verification.</b> The momentum integration must cover all space.</p><p><b>Extension.</b> Identify why quantum discreteness blocks this argument.</p>",
+    "heading": "Worked Example 8 - Classical partition shift",
+    "kind": "example"
+   },
+   {
+    "body": "<p><b>Problem.</b> List the allowed component values for <i>j=1/2</i>.</p><p><b>Plan.</b> Use <i>m<sub>j</sub>=-j,...,j</i>.</p><p><b>Solution.</b> <i>m<sub>j</sub>=±1/2</i>, so <i>J<sub>z</sub>=±</i>ℏ<i>/2</i> and there are two states.</p><p><b>Interpretation.</b> Component values are discrete along any chosen axis.</p><p><b>Verification.</b> <i>2j+1=2</i>.</p><p><b>Extension.</b> Compare <i>J<sub>z</sub><sup>max</sup></i> with <i>|</i> <b><i>J</i></b> <i>|</i>.</p>",
+    "heading": "Worked Example 9 - Spin-one-half state count",
+    "kind": "example"
+   },
+   {
+    "body": "<p><b>Problem.</b> Find <i>|</i> <b><i>J</i></b> <i>|</i> for <i>j=3/2</i>.</p><p><b>Plan.</b> Use <i>J<sup>2</sup>=j(j+1)</i>ℏ<i><sup>2</sup></i>.</p><p><b>Solution.</b> <i>|</i> <b><i>J</i></b> <i>|=√(15)</i>ℏ<i>/2</i>, whereas the largest component is <i>3</i>ℏ<i>/2</i>.</p><p><b>Interpretation.</b> No finite-j component reaches the full magnitude.</p><p><b>Verification.</b> The magnitude exceeds the maximum component.</p><p><b>Extension.</b> Take the large-j ratio.</p>",
+    "heading": "Worked Example 10 - Angular-momentum magnitude",
+    "kind": "example"
+   },
+   {
+    "body": "<p><b>Problem.</b> A level has <i>j=1</i>, positive <i>g</i>, and field <i>B</i>.</p><p><b>Plan.</b> List <i>m<sub>j</sub>=-1,0,1</i> and use the linear energy formula.</p><p><b>Solution.</b> The energies are <i>-gμ<sub>B</sub>B</i>, <i>0</i>, and <i>+gμ<sub>B</sub>B</i>.</p><p><b>Interpretation.</b> The original level splits into three equally spaced sublevels.</p><p><b>Verification.</b> The spacing is <i>gμ<sub>B</sub>B</i>.</p><p><b>Extension.</b> Reverse <i>B</i> and identify the reordered states.</p>",
+    "heading": "Worked Example 11 - Zeeman multiplet",
+    "kind": "example"
+   },
+   {
+    "body": "<p><b>Problem.</b> Compare a Zeeman spacing with thermal energy.</p><p><b>Plan.</b> Form the dimensionless ratio.</p><p><b>Solution.</b> The competition is measured by <i>gμ<sub>B</sub>B/(k<sub>B</sub>T)</i>.</p><p><b>Interpretation.</b> Strong fields or low temperatures produce larger population imbalance.</p><p><b>Verification.</b> The ratio is dimensionless.</p><p><b>Extension.</b> Predict the weak-field high-temperature trend of paramagnetism.</p>",
+    "heading": "Worked Example 12 - Thermal scale",
+    "kind": "example"
+   },
+   {
+    "body": "<p><b>Question.</b> Can one atom be both dia- and paramagnetic in different contributions?</p>",
+    "heading": "Concept Check 1",
+    "kind": "check",
+    "answer": "<p><b>Answer.</b> Yes. Induced diamagnetism is widespread, while permanent moments add paramagnetism; the measured susceptibility is their sum.</p>"
+   },
+   {
+    "body": "<p><b>Question.</b> For an electron orbit, are moment and angular momentum parallel?</p>",
+    "heading": "Concept Check 2",
+    "kind": "check",
+    "answer": "<p><b>Answer.</b> No. The negative charge makes <b><i>μ</i></b><i><sub>L</sub>=-e</i> <b><i>L</i></b> <i>/(2m<sub>e</sub>)</i>.</p>"
+   },
+   {
+    "body": "<p><b>Question.</b> Why does an isolated atomic moment precess instead of align?</p>",
+    "heading": "Concept Check 3",
+    "kind": "check",
+    "answer": "<p><b>Answer.</b> The torque is perpendicular to angular momentum and changes direction without removing energy.</p>"
+   },
+   {
+    "body": "<p><b>Question.</b> Is the induced-orbit diamagnetic derivation a complete classical equilibrium theory?</p>",
+    "heading": "Concept Check 4",
+    "kind": "check",
+    "answer": "<p><b>Answer.</b> No. It is a useful semiclassical response picture; full classical equilibrium cancels magnetization.</p>"
+   },
+   {
+    "body": "<p><b>Question.</b> What does Larmor's theorem actually claim?</p>",
+    "heading": "Concept Check 5",
+    "kind": "check",
+    "answer": "<p><b>Answer.</b> Within weak-field central-force classical mechanics, magnetic motion maps to zero-field motion in a rotating frame.</p>"
+   },
+   {
+    "body": "<p><b>Question.</b> Why does Bohr-van Leeuwen fail for real atoms?</p>",
+    "heading": "Concept Check 6",
+    "kind": "check",
+    "answer": "<p><b>Answer.</b> Quantum states, spin, and discrete spectra invalidate the classical continuous phase-space argument.</p>"
+   },
+   {
+    "body": "<p><b>Question.</b> How many substates belong to one <i>j</i> multiplet?</p>",
+    "heading": "Concept Check 7",
+    "kind": "check",
+    "answer": "<p><b>Answer.</b> There are <i>2j+1</i> values <i>m<sub>j</sub>=-j,-j+1,...,j</i>.</p>"
+   },
+   {
+    "body": "<p><b>Question.</b> What determines the lowest Zeeman energy for electron moments?</p>",
+    "heading": "Concept Check 8",
+    "kind": "check",
+    "answer": "<p><b>Answer.</b> The magnetic moment aligns with <i>B</i>; because electron moment is opposite <b><i>J</i></b>, this can correspond to negative <i>m<sub>j</sub></i> for positive <i>gB</i>.</p>"
+   }
+  ]
+ },
+ {
+  "id": "review",
+  "title": "Review and reference",
+  "page": 29,
+  "groups": [
+   {
+    "body": "<p>Diamagnetism is a real negative response, not absence of magnetism, and a material can contain both dia- and paramagnetic contributions. A uniform field can exert torque but does not translate an ideal small sample without a gradient. Electron orbital moment is opposite its angular momentum because of negative charge. Intrinsic spin and its <i>g</i>-factor are not evidence for a literal rotating charged sphere. Ideal torque produces precession, not alignment, unless relaxation removes energy. The Faraday-orbit derivation is a useful response calculation but not a complete classical equilibrium theory. Larmor's theorem is first-order, orbital, and conditional. Bohr-van Leeuwen forbids classical canonical equilibrium magnetization but not transient charged-particle motion. Quantum component values are discrete, total magnitude is <i>√(j(j+1))</i>ℏ, and electron magnetic moment direction must not be confused with angular-momentum direction when ordering Zeeman levels.</p>",
+    "heading": "Common mistake",
+    "kind": "alert"
+   },
+   {
+    "body": "<p>Weak paramagnets have positive susceptibility and move toward stronger field; weak diamagnets have negative susceptibility and move toward weaker field. Orbital motion satisfies <b><i>μ</i></b><i><sub>L</sub>=q</i> <b><i>L</i></b> <i>/(2m)</i>, giving the Bohr magneton for an electron angular-momentum quantum. A moment tied to angular momentum precesses under <b><i>μ</i></b> <i>×</i> <b><i>B</i></b>, with signed vector <b><i>Ω</i></b> <i>=-γ</i> <b><i>B</i></b>; alignment needs relaxation. Faraday induction predicts an electronic moment opposing the applied field, and Larmor's theorem maps weak-field orbital dynamics to zero-field motion in a rotating frame. Yet a canonical-momentum shift proves that complete classical equilibrium has zero magnetization, so actual equilibrium material magnetism requires quantum physics. A quantum <i>j</i> level has <i>2j+1</i> component states and fixed <b><i>J</i></b> <i><sup>2</sup>=j(j+1)</i>ℏ<i><sup>2</sup></i>. In a weak field, an electron-based level has energies <i>U<sub>m</sub><sub>j</sub></i></p><p><i>=gμ<sub>B</sub>m<sub>j</sub>B</i>, producing equally spaced Zeeman substates within the stated coupling regime.</p>",
+    "heading": "Chapter summary",
+    "major": true
+   },
+   {
+    "heading": "Formula sheet",
+    "kind": "part",
+    "body": ""
+   },
+   {
+    "body": "<span class=\"fl-display\">\\mathbf M=\\chi _m\\mathbf H,\\quad U\\simeq-\\frac{\\chi _m V}{2\\mu_0 }B^2,\\quad\\mathbf F\\simeq\\frac{\\chi _m V}{2\\mu_0 }\\nabla  B^2</span>",
+    "heading": "34-1 Diamagnetism and paramagnetism"
+   },
+   {
+    "body": "<span class=\"fl-display\">\\boldsymbol\\mu_L=\\frac q{2m}\\mathbf L,\\quad\\boldsymbol\\mu=-g\\frac{\\mu _B}\\hbar \\mathbf J,\\quad\\mu _B=\\frac{e\\hbar }{2m_e}</span>",
+    "heading": "34-2 Magnetic moments and angular momentum"
+   },
+   {
+    "body": "<span class=\"fl-display\">\\frac{d\\mathbf J}{dt}=\\boldsymbol\\mu\\times\\mathbf B=\\gamma \\mathbf J\\times\\mathbf B,\\quad\\boldsymbol\\Omega=-\\gamma \\mathbf B,\\quad\\omega _p=|\\gamma |B</span>",
+    "heading": "34-3 The precession of atomic magnets"
+   },
+   {
+    "body": "<span class=\"fl-display\">E_\\phi =-\\frac{r_\\perp}2\\frac{dB}{dt},\\quad\\Delta\\mu _z=-\\frac{e^2r_\\perp^2}{4m_e}B,\\quad\\langle\\Delta\\mu _z\\rangle=-\\frac{e^2\\langle r^2\\rangle}{6m_e}B</span>",
+    "heading": "34-4 Diamagnetism"
+   },
+   {
+    "body": "<span class=\"fl-display\">\\mathbf F_\\mathrm{mag}+\\mathbf F_\\mathrm{Cor}=q\\mathbf v\\times\\mathbf B+2m\\mathbf v\\times\\boldsymbol\\omega,\\quad\\boldsymbol\\omega_L=-\\frac q{2m}\\mathbf B</span>",
+    "heading": "34-5 Larmor's theorem"
+   },
+   {
+    "body": "<span class=\"fl-display\">Z(B)=\\int d\\mathbf r\\,d\\mathbf p\\,e^{-H/(k_BT)},\\quad\\mathbf p'_a=\\mathbf p_a-q_a\\mathbf A,\\quad Z(B)=Z(0),\\quad\\mathbf M=\\frac{k_BT}V\\frac{\\partial \\ln Z}{\\partial \\mathbf B}=\\mathbf 0</span>",
+    "heading": "34-6 Classical physics gives neither diamagnetism nor paramagnetism"
+   },
+   {
+    "body": "<span class=\"fl-display\">J_z=m_j\\hbar ,\\quad m_j=-j,-j+1,\\ldots,j,\\quad N_\\mathrm{states}=2j+1,\\quad\\mathbf J^2=j(j+1)\\hbar ^2</span>",
+    "heading": "34-7 Angular momentum in quantum mechanics"
+   },
+   {
+    "body": "<span class=\"fl-display\">U_{m_j}=g\\mu _B m_j B,\\quad m_j=-j,-j+1,\\ldots,j,\\quad\\Delta U=g\\mu _B B,\\quad\\mu _B=\\frac{e\\hbar }{2m_e}</span>",
+    "heading": "34-8 The magnetic energy of atoms"
+   },
+   {
+    "body": "<ul><li><b>Diamagnetism.</b> Induced magnetic response opposing the applied field, giving negative weak susceptibility.</li><li><b>Paramagnetism.</b> Net response from field-biased permanent moments, giving positive weak susceptibility.</li><li><b>Magnetic susceptibility.</b> Proportionality between magnetization and magnetic field intensity in the linear regime.</li><li><b>Gyromagnetic ratio.</b> Signed proportionality between magnetic moment and angular momentum.</li><li><b>Bohr magneton.</b> Characteristic electron moment scale <i>e</i>ℏ<i>/(2m<sub>e</sub>)</i>.</li><li><b>Nuclear magneton.</b> Characteristic proton-mass moment scale <i>e</i>ℏ<i>/(2m<sub>p</sub>)</i>.</li><li><b>g-factor.</b> Dimensionless level-specific factor relating magnetic moment to angular momentum.</li><li><b>Magnetic torque.</b> Vector <b><i>μ</i></b> <i>×</i> <b><i>B</i></b> that changes angular momentum.</li><li><b>Larmor precession.</b> Rotation of a moment-angular-momentum system about a magnetic field.</li><li><b>Relaxation.</b> Exchange with an environment that permits energy loss and population or orientation change.</li><li><b>Larmor's theorem.</b> First-order mapping of weak-field central-force orbital motion to a rotating zero-field frame.</li><li><b>Bohr-van Leeuwen theorem.</b> Classical canonical-equilibrium result that material magnetization vanishes.</li><li><b>Canonical momentum.</b> Phase-space momentum variable that includes vector-potential coupling in the Hamiltonian.</li><li><b>Angular-momentum multiplet.</b> The <i>2j+1</i> states sharing one total-angular-momentum quantum number.</li><li><b>Magnetic quantum number.</b> The value <i>m<sub>j</sub></i> specifying a chosen-axis component <i>J<sub>z</sub>=m<sub>j</sub></i>ℏ.</li><li><b>Zeeman effect.</b> Magnetic-field splitting of quantum energy levels.</li><li><b>Linear Zeeman regime.</b> Weak-field range in which sublevel energy is proportional to <i>m<sub>j</sub>B</i>.</li><li><b>Degeneracy.</b> Equality of energy among distinct quantum states before a perturbation splits them.</li></ul>",
+    "heading": "Glossary",
+    "major": true
+   }
+  ]
+ }
+]);

@@ -1,0 +1,602 @@
+Feynman.add('1-27', 'answers', {
+ "MCQ-01": {
+  "answer": "C",
+  "page": 5,
+  "why": "<p>Geometrical optics is the short-wavelength or high-frequency approximation in which light propagation is represented by rays. It predicts paths and first-order images while wave optics supplies interference and finite-aperture spreading.</p>",
+  "other": {
+   "A": "<p>Spherical lenses obey exact refraction at each point, but the simple Gaussian focus is paraxial. Marginal rays generally exhibit aberration, and all finite pupils diffract.</p>",
+   "B": "<p>Ray language does not automatically imply a particle theory, and ordinary geometrical ray tracing omits diffraction rather than including it.</p>",
+   "D": "<p>The approximation applies to reflection, refraction, graded media, and compound instruments, provided the relevant scales and observables justify it.</p>"
+  }
+ },
+ "MCQ-02": {
+  "answer": "A",
+  "page": 5,
+  "why": "<p>Rationalization gives <i>Δ=h<sup>2</sup>/(√(d<sup>2</sup>+h<sup>2</sup>)+d)</i>. When <i>h&lt;&lt; d</i>, the denominator is approximately <i>2d</i>.</p><p>The dimensional and limiting checks identify A even before detailed algebra.</p>",
+  "other": {
+   "B": "<p><i>h/d</i> is dimensionless, while <i>Δ</i> must have dimensions of length. It also has the wrong leading dependence on height.</p>",
+   "C": "<p>This is four times the correct leading term. The factor <i>1/2</i> comes from the expansion of the square root.</p>",
+   "D": "<p><i>d<sup>2</sup>/(2h)</i> has length dimensions but grows as the offset shrinks, contrary to the exact geometry. The excess must tend to zero when <i>h→0</i>.</p>"
+  }
+ },
+ "MCQ-03": {
+  "answer": "D",
+  "page": 5,
+  "why": "<p><i>OPL=(1.50)(0.20)+(1.00)(0.40)=0.30+0.40=0.70 m</i>.</p><p>Optical path length is refractive-index-weighted distance. Dividing it by <i>c</i> gives travel time in a stationary, nondispersive description at the specified wavelength.</p>",
+  "other": {
+   "A": "<p>This value omits part of the index weighting and is smaller than the <i>0.60 m</i> geometric length even though all indices are at least one.</p>",
+   "B": "<p><i>0.60 m</i> is the geometric path, not the optical path. It would be correct only if both segments had index one.</p>",
+   "C": "<p>This can result from weighting only half the glass contribution.</p>"
+  }
+ },
+ "MCQ-04": {
+  "answer": "B",
+  "page": 6,
+  "why": "<p>Perfect finite-conjugate point imaging requires an equal or stationary optical-path surface, generally a Cartesian oval. A sphere matches the needed sag to leading paraxial order but differs at larger ray heights.</p><p>Thus the limitation comes from using a manufacturable spherical approximation, not from an absence of refraction.</p>",
+  "other": {
+   "A": "<p>Spheres refract normally according to Snell's law; their ease of fabrication is why they are common.</p>",
+   "C": "<p>A sphere has a well-defined center and radius everywhere, including its vertex.</p>",
+   "D": "<p>Refraction occurs for both paraxial and marginal rays. The issue is that their intersection points differ when higher-order terms matter.</p>"
+  }
+ },
+ "MCQ-05": {
+  "answer": "B",
+  "page": 6,
+  "why": "<p>A paraxial ray lies close enough to the optical axis and at a small enough angle that <i>sinθ</i>, <i>tanθ</i>, and <i>θ</i> can be identified to first order.</p>",
+  "other": {
+   "A": "<p>Zero wavelength is neither physical nor the definition. Geometrical optics uses wavelength small relative to system scales.</p>",
+   "C": "<p>A chief or construction ray may cross a center, but most paraxial rays do not pass through every lens center.</p>",
+   "D": "<p>Paraxial optics works in any homogeneous optical medium; the index is included in refraction and reduced-angle formulas.</p><p>\"Paraxial\" is a model tolerance, not one universal numerical angle. The acceptable range depends on required accuracy.</p>"
+  }
+ },
+ "MCQ-06": {
+  "answer": "A",
+  "page": 6,
+  "why": "<p>With light initially left to right, the radius is positive when the center is right of the vertex and negative when it is left.</p><p>Keeping each sign tied to a drawn location prevents one property from being confused with another.</p>",
+  "other": {
+   "B": "<p>Image reality determines the sign of <i>s'</i>, not automatically the sign of <i>R</i>. A positive-radius surface can form either real or virtual images depending on object distance and indices.</p>",
+   "C": "<p>Index decrease affects the power factor <i>n<sub>2</sub>-n<sub>1</sub></i>; it does not redefine the geometric center.</p>",
+   "D": "<p>An object on the right would affect the sign of <i>s</i>, while radius retains its separate geometrical definition.</p>"
+  }
+ },
+ "MCQ-07": {
+  "answer": "C",
+  "page": 6,
+  "why": "<p>The surface equation gives <i>1/200+1.5/s'=0.5/100</i>. Both known sides equal <i>0.005 mm<sup>−1</sup></i>, so <i>1.5/s'=0</i> and <i>s'→∞</i>. The object is at the front focal point.</p><p>The parallel-output limiting interpretation confirms C.</p>",
+  "other": {
+   "A": "<p>A negative finite image would require the object to lie inside the front focal distance, which it does not in the special boundary case here.</p>",
+   "B": "<p>Substitution does not yield a remaining outgoing vergence corresponding to <i>150 mm</i>.</p>",
+   "D": "<p><i>600 mm</i> would require <i>1.5/s'=0.0025 mm<sup>−1</sup></i>, which would overfill the right side.</p>"
+  }
+ },
+ "MCQ-08": {
+  "answer": "D",
+  "page": 7,
+  "why": "<p>From <i>f=n<sub>1</sub>R/(n<sub>2</sub>-n<sub>1</sub>)</i> and <i>f'=n<sub>2</sub>R/(n<sub>2</sub>-n<sub>1</sub>)</i>, division gives <i>f/n<sub>1</sub>=f'/n<sub>2</sub></i>.</p><p>This relation is a paraxial cardinal property and agrees with reciprocity. It is important to associate each focal distance with the refractive index of its corresponding object- or image-space medium.</p>",
+  "other": {
+   "A": "<p>Multiplying each index by the opposite focal length reverses the established ratio.</p>",
+   "B": "<p>Equal focal distances hold when the first and last refractive indices are equal, not for an arbitrary single interface.</p>",
+   "C": "<p>Their sum is not generally the radius and even carries sign complications.</p>"
+  }
+ },
+ "MCQ-09": {
+  "answer": "A",
+  "page": 7,
+  "why": "<p>A negative image distance places the image on the incident side. Actual outgoing rays diverge, while their backward extensions meet at the virtual image.</p><p>A screen at the negative coordinate cannot intercept a focused outgoing bundle, although an eye or later optical element can respond to the diverging bundle as if it came from that point.</p>",
+  "other": {
+   "B": "<p>A powered surface can form a virtual image; zero power is neither necessary nor implied.</p>",
+   "C": "<p>Actual convergence on the outgoing side is the definition of a positive-distance real image under this convention.</p>",
+   "D": "<p>A negative result can be physically correct. The sign should trigger a ray interpretation, not automatic correction.</p>"
+  }
+ },
+ "MCQ-10": {
+  "answer": "C",
+  "page": 7,
+  "why": "<p>For water-to-air plane refraction, the virtual-image magnitude is <i>1.20/1.33=0.902 m</i>, so the apparent depth is about <i>0.90 m</i>.</p><p>The signed result is <i>s'=-(1.00/1.33)(1.20)=-0.902 m</i>; the negative sign places the virtual image below the surface.</p>",
+  "other": {
+   "A": "<p>This is one third the real depth and does not follow the index ratio.</p>",
+   "B": "<p>It corresponds to a much larger effective refractive index than water.</p>",
+   "D": "<p>Multiplying by <i>1.33</i> describes the reverse viewing arrangement, such as observing an air-side object from the denser medium.</p>"
+  }
+ },
+ "MCQ-11": {
+  "answer": "B",
+  "page": 8,
+  "why": "<p>Treating the outgoing index formally as the negative of the incident index reverses propagation direction algebraically and yields the signed spherical-mirror relation.</p><p>The device is useful only when the radius, object, and image signs stay consistent. A separate mirror convention can then convert the result to positive real distances.</p>",
+  "other": {
+   "A": "<p>Dispersion requires wavelength-dependent index; the substitution is unrelated to color dependence.</p>",
+   "C": "<p>The substitution is a mnemonic. An ordinary reflecting coating does not thereby become a homogeneous negative-index medium.</p>",
+   "D": "<p>The resulting mirror equation remains paraxial for a spherical mirror, so marginal-ray spherical aberration remains.</p>"
+  }
+ },
+ "MCQ-12": {
+  "answer": "D",
+  "page": 8,
+  "why": "<p><i>1/f=(0.50)[1/0.20-1/(-0.20)]=(0.50)(10)=5.0 m<sup>−1</sup></i>, so <i>f=0.20 m</i>.</p><p>The limiting check <i>n→1</i> would send the focal length to infinity. The positive answer agrees with a converging biconvex lens in lower-index air.</p>",
+  "other": {
+   "A": "<p>The two curvatures of this biconvex lens add positive power; a negative focal length has the wrong sign.</p>",
+   "B": "<p>This doubles the correct power, commonly from forgetting the factor <i>n-1=0.50</i>.</p>",
+   "C": "<p>This uses only one of the two equal-magnitude surfaces.</p>"
+  }
+ },
+ "MCQ-13": {
+  "answer": "C",
+  "page": 8,
+  "why": "<p>When <i>n<sub>m</sub>→ n<sub>ℓ</sub></i>, the relative-index factor tends to zero, interfaces become optically invisible, and focal length tends to infinity.</p><p>If the surrounding index exceeds the lens index, the relative-index factor becomes negative, so the sign of the lens's power can reverse.</p>",
+  "other": {
+   "A": "<p>Power depends on relative index <i>n<sub>ℓ</sub>/n<sub>m</sub>-1</i>, which shrinks rather than grows as the values approach.</p>",
+   "B": "<p>Immersion changes refraction even though surface shapes remain fixed.</p>",
+   "D": "<p>Wavefront error is not fixed at one wave by index matching; ideally the lens simply loses refractive power.</p>"
+  }
+ },
+ "MCQ-14": {
+  "answer": "A",
+  "page": 9,
+  "why": "<p>Power is reciprocal focal length in metres: <i>P=1/(-0.250)=-4.00 m<sup>−1</sup>=-4.00 D</i>.</p><p>Negative power identifies a diverging element under the stated convention. Power is not magnification; image scale still depends on object distance.</p>",
+  "other": {
+   "B": "<p>This repeats focal length as though diopters were metres rather than inverse metres.</p>",
+   "C": "<p>It has both the wrong dimension conversion and wrong sign.</p>",
+   "D": "<p>Its magnitude is the reciprocal correctly, but the positive sign would describe a converging lens.</p>"
+  }
+ },
+ "MCQ-15": {
+  "answer": "B",
+  "page": 9,
+  "why": "<p><i>1/s'=1/100-1/300=2/300=1/150 mm<sup>−1</sup></i>, so <i>s'=150 mm</i>.</p><p>Because the object lies beyond <i>2f=200 mm</i>, the real image should lie between <i>f</i> and <i>2f</i>. The computed <i>150 mm</i> passes that qualitative check.</p>",
+  "other": {
+   "A": "<p>This lies inside the focal distance and cannot be the real image for an object beyond the focus.</p>",
+   "C": "<p>This can result from subtracting distances rather than reciprocal vergences.</p>",
+   "D": "<p>It does not satisfy <i>1/300+1/400=1/100</i>.</p>"
+  }
+ },
+ "MCQ-16": {
+  "answer": "D",
+  "page": 9,
+  "why": "<p>Substitution gives <i>1/s'=1/f-1/(2f)=1/(2f)</i>, so <i>s'=2f</i>. Magnification <i>m=-s'/s=-1</i>, indicating equal size and inversion.</p><p>This symmetric conjugate pair is useful experimentally because equal-size object and image simplify the identification of the <i>2f</i> positions.</p>",
+  "other": {
+   "A": "<p>A real image of an object at <i>2f</i> does not form inside the focal distance.</p>",
+   "B": "<p>Parallel output occurs for an object at <i>f</i>, not <i>2f</i>.</p>",
+   "C": "<p>The focal plane receives parallel input from infinity.</p>"
+  }
+ },
+ "MCQ-17": {
+  "answer": "A",
+  "page": 9,
+  "why": "<p>Signed lateral magnification is <i>m=-s'/s=-240/120=-2.00</i>. The image is inverted and twice as tall.</p><p>The sign carries orientation information. A mere statement \"magnification two\" is incomplete unless the convention or orientation is given.</p>",
+  "other": {
+   "B": "<p>This reverses the distance ratio.</p>",
+   "C": "<p>It reverses the ratio and loses inversion.</p>",
+   "D": "<p>It has the correct magnitude but wrong sign; a positive value would describe an upright image.</p>"
+  }
+ },
+ "MCQ-18": {
+  "answer": "C",
+  "page": 10,
+  "why": "<p>Newton's relation gives <i>x'=f<sup>2</sup>/x=(50<sup>2</sup>)/25=100 mm</i>.</p><p>The corresponding Gaussian distances are <i>s=x+f=75 mm</i> and <i>s'=x'+f=150 mm</i>, which satisfy the thin-lens equation.</p>",
+  "other": {
+   "A": "<p>Equal offsets occur only when both equal <i>f</i>, corresponding to the <i>2f</i>-to-<i>2f</i> case.</p>",
+   "B": "<p>This product would be <i>1250 mm<sup>2</sup></i>, only half <i>f<sup>2</sup></i>.</p>",
+   "D": "<p>It may come from adding <i>f</i> before applying the product relation.</p>"
+  }
+ },
+ "MCQ-19": {
+  "answer": "C",
+  "page": 10,
+  "why": "<p>A ray aimed through the front focal point emerges parallel to the optical axis in the ideal thin-lens construction.</p><p>Together with the parallel-to-rear-focus rule and approximate undeviated central ray, this rule locates the paraxial image. These are construction shortcuts, not claims that only three physical rays exist.</p>",
+  "other": {
+   "A": "<p>A parallel incident ray through a positive lens exits through the rear focus, not parallel.</p>",
+   "B": "<p>The wording reverses incident and outgoing geometry.</p>",
+   "D": "<p>The lens refracts rather than reflects the construction ray.</p>"
+  }
+ },
+ "MCQ-20": {
+  "answer": "B",
+  "page": 10,
+  "why": "<p>With <i>f&lt;0</i> and <i>s&gt;0</i>, the lens equation gives <i>s'&lt;0</i>. Magnification <i>m=-s'/s</i> is positive and smaller than one, so the image is virtual, upright, and reduced.</p><p>The limiting image for a very distant object lies at the front focal point, <i>s'→ f&lt;0</i>.</p>",
+  "other": {
+   "A": "<p>A single negative lens receiving a real object does not make a real enlarged image.</p>",
+   "C": "<p>The reduced size is plausible, but a positive-distance real image is not.</p>",
+   "D": "<p>The image is upright, and its magnitude is normally below unity.</p>"
+  }
+ },
+ "MCQ-21": {
+  "answer": "D",
+  "page": 11,
+  "why": "<p>If <i>s<sub>1</sub>'&gt;d</i>, the convergence point lies to the right of lens 2. Rays arrive there converging, and <i>s<sub>2</sub>=d-s<sub>1</sub>'&lt;0</i>, the definition of a virtual object.</p><p>Drawing the intermediate point before applying the second lens prevents the common mistake of forcing every stage's object distance to be positive.</p>",
+  "other": {
+   "A": "<p>Reality relative to lens 1 does not determine object sign relative to lens 2; location and ray direction do.</p>",
+   "B": "<p><i>s<sub>2</sub></i> is zero only if the first image lies exactly at lens 2.</p>",
+   "C": "<p>The coordinate origins differ by the lens separation.</p>"
+  }
+ },
+ "MCQ-22": {
+  "answer": "A",
+  "page": 11,
+  "why": "<p>A point <i>40 mm</i> left of lens 2 is on its incident side. Rays diverge from or have passed through that point, so <i>s<sub>2</sub>=+40 mm</i>.</p><p>The phrase \"intermediate image\" refers to lens 1. Its classification must be reconsidered geometrically for lens 2.</p>",
+  "other": {
+   "B": "<p>Negative object distance would place the convergence point to the right of lens 2.</p>",
+   "C": "<p>The question specifies an object for lens 2, not its output image.</p>",
+   "D": "<p>Any paraxial ray bundle has an object vergence, real or virtual, that can be propagated.</p>"
+  }
+ },
+ "MCQ-23": {
+  "answer": "B",
+  "page": 11,
+  "why": "<p><i>P<sub>1</sub>=5.0 D</i>, <i>P<sub>2</sub>=10.0 D</i>, and <i>P<sub>eq</sub>=P<sub>1</sub>+P<sub>2</sub>-dP<sub>1</sub>P<sub>2</sub>=15.0-(0.05)(50)=12.5 D</i>.</p><p>The corresponding effective focal length is <i>0.080 m</i>. Locating its focal point from a physical surface also requires a principal plane.</p>",
+  "other": {
+   "A": "<p>This undercounts the separated-lens power.</p>",
+   "C": "<p><i>15.0 D</i> is the contact value and omits separation.</p>",
+   "D": "<p>The separation term is subtracted for two positive powers, not added.</p>"
+  }
+ },
+ "MCQ-24": {
+  "answer": "C",
+  "page": 11,
+  "why": "<p>Contact powers add: <i>P=6.0-2.0=4.0 D</i>, so <i>F=1/4.0=0.250 m</i>.</p><p>The result lies between the positive lens's <i>0.167 m</i> focal length and infinity because the negative lens weakens it.</p>",
+  "other": {
+   "A": "<p>The positive component dominates, so the combination is not diverging.</p>",
+   "B": "<p>This is the reciprocal of the <i>+6.0 D</i> element alone.</p>",
+   "D": "<p>This corresponds to <i>2.0 D</i>, as if the powers had been subtracted in the wrong order or magnitude.</p>"
+  }
+ },
+ "MCQ-25": {
+  "answer": "D",
+  "page": 12,
+  "why": "<p>Object and image distances for the equivalent Gaussian system are measured from the front and rear principal planes. The planes account for distributed refraction within a thick system.</p><p>Effective focal length alone gives scale, not the position of the equivalent reference planes, so it cannot by itself locate a focal screen from an arbitrary housing surface.</p>",
+  "other": {
+   "A": "<p>Principal planes summarize first-order mapping but do not remove the physical diffraction of a finite pupil.</p>",
+   "B": "<p>Systems can contain multiple media and glasses.</p>",
+   "C": "<p>The aperture stop has a separate location and role; it is not generally a principal plane.</p>"
+  }
+ },
+ "MCQ-26": {
+  "answer": "B",
+  "page": 12,
+  "why": "<p>First-order matrices are linear in height and angle. Spherical aberration, coma, and other higher-order finite-aperture effects require exact or higher-order tracing.</p><p>Matrix optics efficiently yields effective focal length and principal planes, but its elegance should not be mistaken for finite-field perfection.</p>",
+  "other": {
+   "A": "<p>Translation is one of the simplest ray matrices.</p>",
+   "C": "<p>Matrices represent lenses, spaces, refracting surfaces, mirrors, and compound centered systems.</p>",
+   "D": "<p>Proper matrices are consistent with paraxial reciprocity and optical invariants.</p>"
+  }
+ },
+ "MCQ-27": {
+  "answer": "A",
+  "page": 12,
+  "why": "<p>Spherical aberration makes paraxial and marginal rays from the same on-axis object intersect the axis at different longitudinal positions.</p><p>An aperture stop can reduce spherical aberration by rejecting large-height rays, though diffraction grows as the stop becomes very small.</p>",
+  "other": {
+   "B": "<p>Color-dependent focus is chromatic aberration, not spherical aberration.</p>",
+   "C": "<p>Detector sampling is a separate image-recording limitation.</p>",
+   "D": "<p>Coincident or separated principal planes are first-order system properties, not this aberration.</p>"
+  }
+ },
+ "MCQ-28": {
+  "answer": "D",
+  "page": 13,
+  "why": "<p>Excluding marginal and off-axis rays often reduces geometrical aberration. A smaller pupil, however, spreads the wave-optical point response more strongly.</p><p>The best aperture is task-dependent and may occur where combined aberration and diffraction blur is minimal, subject also to light level and depth-of-field requirements.</p>",
+  "other": {
+   "A": "<p>It reverses the usual trends.</p>",
+   "B": "<p>Aperture directly controls admitted ray height and diffraction width.</p>",
+   "C": "<p>Stopping down does not remove the wavelength dependence of refractive index.</p>"
+  }
+ },
+ "MCQ-29": {
+  "answer": "C",
+  "page": 13,
+  "why": "<p>Lens power scales roughly with <i>n(λ)-1</i>. The larger blue index gives larger positive power and shorter focal length.</p><p>This statement is typical rather than universal for every material and spectral region; a responsible calculation uses measured dispersion data.</p>",
+  "other": {
+   "A": "<p>Under ordinary normal dispersion, blue usually has the larger, not smaller, refractive index.</p>",
+   "B": "<p>Equal color focus would require special correction or negligible dispersion.</p>",
+   "D": "<p>Blue light normally transmits, although absorption and coating response may differ.</p>"
+  }
+ },
+ "MCQ-30": {
+  "answer": "A",
+  "page": 13,
+  "why": "<p>Positive and negative elements made from glasses with different dispersion can cancel net power variation at selected wavelengths while retaining desired total power.</p><p>An achromat does not make focal length independent of wavelength everywhere; secondary spectrum and higher-order chromatic errors remain.</p>",
+  "other": {
+   "B": "<p>Zero radius would imply unphysical infinite curvature.</p>",
+   "C": "<p>Vanishing numerical aperture would prevent useful imaging rather than selectively correct color.</p>",
+   "D": "<p>Resampling cannot change the wavelength-dependent physical focus before detection.</p>"
+  }
+ },
+ "MCQ-31": {
+  "answer": "B",
+  "page": 13,
+  "why": "<p>Coma is an off-axis aberration in which different pupil zones form displaced, differently scaled patches, producing an asymmetric tail.</p><p>Coma can be reduced through lens shape, stop placement, symmetry, and multi-element correction, always over a specified field.</p>",
+  "other": {
+   "A": "<p>Field curvature places best focus on a curved surface but does not specifically create a comet-shaped point.</p>",
+   "C": "<p>Spherical aberration is rotationally symmetric for an on-axis object and usually produces a symmetric blur.</p>",
+   "D": "<p>Longitudinal color separates wavelength foci and produces color defocus, not the characteristic monochromatic comet form.</p>"
+  }
+ },
+ "MCQ-32": {
+  "answer": "C",
+  "page": 14,
+  "why": "<p>Distortion changes the mapping of image height with field. Straight lines can bow into barrel or pincushion shapes even if local point images are sharp.</p><p>This distinction matters because refocusing cannot repair distortion, whereas calibration and geometric remapping sometimes can.</p>",
+  "other": {
+   "A": "<p>Astigmatism separates sagittal and tangential focus and produces directional blur.</p>",
+   "B": "<p>Spherical aberration changes focus with aperture height.</p>",
+   "D": "<p>Diffraction broadens point responses and limits fine detail but does not by itself create the usual field-dependent barrel mapping.</p>"
+  }
+ },
+ "MCQ-33": {
+  "answer": "A",
+  "page": 14,
+  "why": "<p><i>Δφ=2π W/λ=2π(1/4)=π/2</i>.</p><p>The conversion is independent of absolute wavelength once the error is expressed as a fraction of that wavelength. Whether a quarter-wave error is acceptable depends on how it is measured and the system criterion.</p>",
+  "other": {
+   "B": "<p>It omits the factor of two connecting cycles to radians.</p>",
+   "C": "<p><i>π</i> corresponds to a half-wave optical-path difference.</p>",
+   "D": "<p><i>2π</i> corresponds to one full wavelength.</p>"
+  }
+ },
+ "MCQ-34": {
+  "answer": "D",
+  "page": 14,
+  "why": "<p><i>W/λ=120/600=0.20</i> cycle, equivalent to <i>0.40π</i> radians.</p><p>The calculation uses optical path, not necessarily physical surface height. In reflection, for example, a surface displacement can produce twice that optical-path change.</p>",
+  "other": {
+   "A": "<p><i>120/600</i> is not <i>0.02</i>.</p>",
+   "B": "<p>This would correspond to <i>60 nm</i>.</p>",
+   "C": "<p>A half cycle would require <i>300 nm</i>.</p>"
+  }
+ },
+ "MCQ-35": {
+  "answer": "B",
+  "page": 15,
+  "why": "<p>Even if geometrical optical paths are perfectly equal, a finite pupil produces a diffraction pattern rather than a delta-function point.</p><p>The boundary is conceptual: once path differences are fractions of a wavelength, phase and interference-not increasingly precise independent rays-control image structure.</p>",
+  "other": {
+   "A": "<p>Snell's law remains relevant at microscopic scales within its material and wave assumptions; one metre has no special status.</p>",
+   "C": "<p>Ordinary refractive index does not become zero merely because correction is fine.</p>",
+   "D": "<p>Principal planes remain a valid first-order description.</p>"
+  }
+ },
+ "MCQ-36": {
+  "answer": "D",
+  "page": 15,
+  "why": "<p><i>NA=nsinθ=(1.50)(0.80)=1.20</i>.</p><p>Numerical aperture may exceed one in an immersion medium; <i>sinθ≤1</i>, but its product with <i>n&gt;1</i> need not be below one.</p>",
+  "other": {
+   "A": "<p>This divides <i>sinθ</i> by <i>n</i>.</p>",
+   "B": "<p>It is smaller than <i>sinθ</i> despite the medium index exceeding one.</p>",
+   "C": "<p>This omits the refractive index.</p>"
+  }
+ },
+ "MCQ-37": {
+  "answer": "C",
+  "page": 15,
+  "why": "<p><i>d=500/[2(1.00)]=250 nm</i>.</p><p>The result is an Abbe-scale value for the assumptions embedded in the formula. Illumination, coherence, contrast, detector, and chosen criterion may alter the practical resolution.</p>",
+  "other": {
+   "A": "<p>This multiplies wavelength by two.</p>",
+   "B": "<p>It omits the factor <i>2</i> in the stated criterion.</p>",
+   "D": "<p>It divides by four instead of two.</p>"
+  }
+ },
+ "MCQ-38": {
+  "answer": "A",
+  "page": 16,
+  "why": "<p>A clear circular aperture has its first Airy minimum at approximately <i>1.22λ/D</i>, which Rayleigh uses as a two-source angular criterion.</p><p>The coefficient <i>1.22</i> is pupil-specific. A slit, annulus, apodized pupil, or different decision criterion produces another response.</p>",
+  "other": {
+   "B": "<p>It is the reciprocal and is not a small angle.</p>",
+   "C": "<p>It resembles a microscope length scale and omits aperture diameter.</p>",
+   "D": "<p>It has inverse angular scaling and grows with diameter.</p>"
+  }
+ },
+ "MCQ-39": {
+  "answer": "D",
+  "page": 16,
+  "why": "<p>Replacing <i>D</i> by <i>2D</i> changes <i>1.22λ/D</i> to half its original value.</p><p>A smaller angular number represents finer ideal resolution. Atmospheric seeing may prevent a ground telescope from realizing the full diffraction improvement without adaptive methods.</p>",
+  "other": {
+   "A": "<p>Resolution angle varies inversely, not directly, with diameter.</p>",
+   "B": "<p>Quadratic scaling applies to area and light collection, not the Rayleigh angle.</p>",
+   "C": "<p>Diameter is explicitly in the denominator.</p>"
+  }
+ },
+ "MCQ-40": {
+  "answer": "B",
+  "page": 16,
+  "why": "<p>It enlarges the already blurred or sampled image without transmitting additional independent object detail.</p><p>Distinguishing size from information is central: a display can make pixels larger, but only optics and measurements that capture additional spatial frequencies can improve acquired resolution.</p>",
+  "other": {
+   "A": "<p>Empty magnification can still produce a bright visible image.</p>",
+   "C": "<p>Infinite focal length is zero optical power, a different idea.</p>",
+   "D": "<p>Real and virtual images can both be magnified meaningfully or emptily.</p>"
+  }
+ },
+ "MCQ-41": {
+  "answer": "C",
+  "page": 16,
+  "why": "<p>Detector sampling must be fine enough to represent the optical image, but it does not supersede diffraction, aberration, contrast, or noise.</p><p>System design matches optical scale to pixel pitch and signal-to-noise. Oversampling may help localization or processing, yet it is not the same as increasing optical passband.</p>",
+  "other": {
+   "A": "<p>Extra detector samples cannot reconstruct an optical spatial frequency that the pupil transfer function removed.</p>",
+   "B": "<p>Numerical aperture is an optical angular and index property, not a pixel dimension.</p>",
+   "D": "<p>One sample per period aliases a band-limited sinusoid and cannot generally preserve phase or contrast.</p>"
+  }
+ },
+ "MCQ-42": {
+  "answer": "D",
+  "page": 17,
+  "why": "<p>Coherent fields superpose as complex amplitudes before intensity is calculated, while mutually incoherent point-source intensities add after separate propagation.</p><p>These different addition rules lead to different optical transfer functions and image artifacts. A resolution coefficient derived for one illumination condition should not be transferred blindly to the other.</p>",
+  "other": {
+   "A": "<p>Coherent light has a well-defined wavelength and phase relation.</p>",
+   "B": "<p>Incoherent light also diffracts; its mutual phase relationships differ.</p>",
+   "C": "<p>Reciprocity is not restricted to incoherent illumination.</p>"
+  }
+ },
+ "MCQ-43": {
+  "answer": "A",
+  "page": 17,
+  "why": "<p>Rearranging <i>1/s+1/s'=1/f</i> gives <i>1/s'=-1/s+1/f</i>, a straight line with slope <i>-1</i> and intercept <i>1/f</i>.</p><p>Deviations from linearity or systematic slope/intercept errors can reveal thick-lens reference problems, aberration, or measurement bias.</p>",
+  "other": {
+   "B": "<p>It has the wrong slope and would imply no focusing power.</p>",
+   "C": "<p>The axes have reciprocal-length units, so slope is dimensionless and cannot equal <i>f</i>.</p>",
+   "D": "<p>The reciprocal variables linearize the thin-lens relation.</p>"
+  }
+ },
+ "MCQ-44": {
+  "answer": "C",
+  "page": 17,
+  "why": "<p>A nearly constant pattern across trials points toward a common systematic effect such as measuring from the holder rather than a principal plane or a scale zero error.</p><p>Repeating measurements in both directions, changing the reference origin, or fitting an offset parameter can distinguish these possibilities.</p>",
+  "other": {
+   "A": "<p>Tunneling is irrelevant to the centimetre-scale bench geometry.</p>",
+   "B": "<p>An imaging residual is not evidence against energy conservation.</p>",
+   "D": "<p>Random focus noise should fluctuate rather than maintain a stable signed offset.</p>"
+  }
+ },
+ "MCQ-45": {
+  "answer": "B",
+  "page": 18,
+  "why": "<p>Mechanical backlash and a human tendency to choose focus differently depending on approach can create directional bias. Approaching from both sides reveals it.</p><p>Repeated bidirectional scans also provide a focus-width estimate rather than a falsely exact single coordinate.</p>",
+  "other": {
+   "A": "<p>Translating a screen does not change material index.</p>",
+   "C": "<p>Wavelength is set by the source and filters.</p>",
+   "D": "<p>A screen scan cannot turn a fundamentally diverging bundle into a real image.</p>"
+  }
+ },
+ "MCQ-46": {
+  "answer": "A",
+  "page": 18,
+  "why": "<p>Higher-order terms decrease with aperture height, so the exact finite-ray result should approach the first-order paraxial prediction as rays approach the axis.</p><p>This limiting test is a powerful software audit because two independently formulated models must agree in their shared domain.</p>",
+  "other": {
+   "B": "<p>Divergence in that limit suggests a sign, intersection, or refraction error.</p>",
+   "C": "<p>Radius signs describe geometry and should not change during an aperture convergence test.</p>",
+   "D": "<p>At a single wavelength, shrinking aperture does not create color dependence.</p>"
+  }
+ },
+ "MCQ-47": {
+  "answer": "D",
+  "page": 18,
+  "why": "<p><i>n<sub>ℓ</sub>/n<sub>m</sub>-1=1.50/1.60-1&lt;0</i>, reversing the sign of the curvature-based power relative to air.</p><p>A lens shape called \"biconvex\" geometrically is therefore not guaranteed to be converging in every surrounding medium.</p>",
+  "other": {
+   "A": "<p>Power depends on relative index and cannot remain unchanged.</p>",
+   "B": "<p>Finite index contrast and curvature do not produce infinite power here.</p>",
+   "C": "<p>Power vanishes when indices match even with finite radii.</p>"
+  }
+ },
+ "MCQ-48": {
+  "answer": "B",
+  "page": 18,
+  "why": "<p>The lens equation gives <i>1/s'=1/f-1/f=0</i>, so <i>s'→∞</i> and outgoing rays are parallel.</p><p>This reciprocal rule underlies collimators: placing a small source at the focal plane produces a paraxial parallel beam.</p>",
+  "other": {
+   "A": "<p>An object at <i>2f</i>, not <i>f</i>, images at <i>2f</i>.</p>",
+   "C": "<p>A finite powered lens does not focus the bundle at its own plane in this arrangement.</p>",
+   "D": "<p>The output is collimated rather than diverging.</p>"
+  }
+ },
+ "MCQ-49": {
+  "answer": "C",
+  "page": 19,
+  "why": "<p><i>m<sub>total</sub>=(-3.0)(-0.50)=+1.50</i>, so the final image is upright relative to the original and enlarged by <i>1.5</i>.</p><p>The intermediate image may be inverted, but the second negative magnification inverts it again.</p>",
+  "other": {
+   "A": "<p>Sequential magnifications multiply; they do not add.</p>",
+   "B": "<p>It has the correct magnitude but misses that two inversions restore upright orientation.</p>",
+   "D": "<p>It divides magnitudes rather than multiplying them.</p>"
+  }
+ },
+ "MCQ-50": {
+  "answer": "A",
+  "page": 19,
+  "why": "<p>Resolution depends on wavelength, pupil or numerical aperture, illumination, criterion, contrast, detector, and noise. A defensible number states the relevant assumptions.</p>",
+  "other": {
+   "B": "<p>Even the wavelength changes in a medium, and coefficients differ among criteria and pupils.</p>",
+   "C": "<p>Added magnification cannot restore rejected spatial information.</p>",
+   "D": "<p>Focal length sets image scale but does not alone determine pupil diffraction or numerical aperture.</p><p>\"Limit\" is therefore shorthand for a model-specific threshold, not one context-free length attached to every optical instrument.</p>"
+  }
+ },
+ "FRQ-01": {
+  "page": 22,
+  "why": "<p><b>(a)</b> Let <i>s=√(d<sup>2</sup>+h<sup>2</sup>)</i>. Rationalizing,</p><span data-pending=\"1-27A-23-13\"></span><p><b>(b)</b> With <i>d=1.20 m</i> and <i>h=0.0600 m</i>,</p><span data-pending=\"1-27A-23-14\"></span><p>so <i>Δ<sub>exact</sub>=1.49906×10<sup>−3</sup> m</i>. The approximation gives</p><span data-pending=\"1-27A-23-15\"></span><p><b>(c)</b> Relative error is</p><span data-pending=\"1-27A-23-16\"></span><p><b>(d)</b> Expansion shows the approximation's leading relative error is approximately <i>(h/d)<sup>2</sup>/4</i>. The second-order path excess lets paraxial optical paths be compared using simple curvature and distance terms.</p>",
+  "review": "<ul><li><b>3 points:</b> Correct rationalization and exact expression.</li><li><b>3 points:</b> Both numerical path excesses with units.</li><li><b>3 points:</b> Correct relative error and percent.</li><li><b>3 points:</b> Correct scaling plus optical relevance.</li></ul><h4>Acceptable alternatives</h4><p>Using a binomial expansion from the start is acceptable. Error may be reported as an absolute difference <i>9.36×10<sup>−7</sup> m</i>.</p><h4>Common errors</h4><p>Using <i>h/(2d)</i> fails dimensions. Rounding <i>s</i> to <i>1.20 m</i> before subtraction destroys the small difference; rationalization avoids cancellation.</p>"
+ },
+ "FRQ-02": {
+  "page": 24,
+  "why": "<p><b>(a)</b></p><span data-pending=\"1-27A-24-15\"></span><span data-pending=\"1-27A-24-16\"></span><p><b>(b)</b> Route B has <i>0.0100 m</i> greater optical path, so</p><span data-pending=\"1-27A-24-17\"></span><p><b>(c)</b> The physical ray makes the first variation of optical travel time vanish under nearby allowed path changes. \"Stationary\" is safer than \"globally shortest\": a physical path need not be the absolute shortest geometric distance, and index weights distance.</p><p><b>(d)</b> A ray-only model is inadequate when aperture or structure is comparable with wavelength, when diffraction or interference determines the observable, when polarization coupling matters, or when near fields are important.</p>",
+  "review": "<ul><li><b>3 points:</b> Both optical path lengths.</li><li><b>3 points:</b> Signed time comparison and correct conversion.</li><li><b>3 points:</b> Accurate stationary-path explanation.</li><li><b>3 points:</b> Two valid ray-model limitations.</li></ul><h4>Acceptable alternatives</h4><p>The time difference may be stated as route A arriving <i>33.4 ps</i> earlier. Fermat's principle may be phrased in phase rather than time.</p><h4>Common errors</h4><p>Adding geometric lengths without index weighting gives <i>0.450 m</i> for route A. Calling the path universally shortest misses stationary maxima or saddle behavior.</p>"
+ },
+ "FRQ-03": {
+  "page": 25,
+  "why": "<p><b>(a)</b> With incident light left to right, <i>s&gt;0</i> for an object left, <i>s'&gt;0</i> for an image right, and <i>R&gt;0</i> for a center right. Use</p><span data-pending=\"1-27A-25-15\"></span><p><b>(b)</b></p><span data-pending=\"1-27A-25-16\"></span><p>Thus <i>1.50/s'=0.0020833 mm<sup>−1</sup></i>, so</p><span data-pending=\"1-27A-25-17\"></span><p>It is a real image inside the glass.</p><p><b>(c)</b></p><span data-pending=\"1-27A-25-18\"></span><p><b>(d)</b> The derivation keeps only second-order sag and small-angle terms. Marginal rays sample higher-order spherical geometry and can cross the axis at different positions.</p>",
+  "review": "<ul><li><b>3 points:</b> Complete convention and correct equation.</li><li><b>3 points:</b> <i>s'=720 mm</i> with real classification.</li><li><b>3 points:</b> Both focal distances.</li><li><b>3 points:</b> Paraxial limitation explained.</li></ul><h4>Acceptable alternatives</h4><p>A Snell-law small-angle derivation earns full credit. Distances expressed in metres are equivalent.</p><h4>Common errors</h4><p>Omitting the factor <i>n<sub>2</sub></i> from <i>n<sub>2</sub>/s'</i> gives a wrong focus. Assuming <i>f=f'</i> ignores unequal surrounding indices.</p>"
+ },
+ "FRQ-04": {
+  "page": 26,
+  "why": "<p><b>(a)</b> The front focal distance is</p><span data-pending=\"1-27A-26-18\"></span><p>Since <i>s=30.0 mm&lt;f</i>, the positive surface cannot overcome the incident divergence; a virtual image is expected.</p><p><b>(b)</b></p><span data-pending=\"1-27A-26-19\"></span><p>Hence</p><span data-pending=\"1-27A-26-20\"></span><p><b>(c)</b> Actual rays refract toward the normal but remain divergent. Extending them backward through the surface makes them meet <i>56.5 mm</i> left of the vertex.</p><p><b>(d)</b> Replacing <i>1/s'-</i> algebra with magnitudes can turn <i>-56.5</i> into <i>+56.5</i>. The check <i>s&lt;f</i> predicts virtual output, and <i>s→ f<sup>−</sup></i> should give <i>s'→-∞</i>.</p>",
+  "review": "<ul><li><b>3 points:</b> Focal comparison and correct prediction.</li><li><b>3 points:</b> Signed numerical image distance.</li><li><b>3 points:</b> Actual/backward-ray description.</li><li><b>3 points:</b> Plausible sign error and limiting check.</li></ul><h4>Acceptable alternatives</h4><p>A labeled ray sketch can replace prose in part (c).</p><h4>Common errors</h4><p>Declaring any convex surface real-imaging ignores object vergence. A negative image coordinate is not a negative physical length.</p>"
+ },
+ "FRQ-05": {
+  "page": 27,
+  "why": "<p><b>(a)</b> Let <i>R→∞</i>:</p><span data-pending=\"1-27A-27-17\"></span><p><b>(b)</b> From liquid to air,</p><span data-pending=\"1-27A-27-18\"></span><p>The apparent depth magnitude is <i>1.71 m</i>.</p><p><b>(c)</b> With observer medium <i>n<sub>2</sub>=1.60</i>,</p><span data-pending=\"1-27A-27-19\"></span><p>The coin appears deeper because rays enter the higher-index observation medium.</p><p><b>(d)</b> The derivation uses paraxial small angles. At large field angle, Snell's sine relation is nonlinear, apparent depth varies with viewing angle, and the plane surface can distort extended geometry.</p>",
+  "review": "<ul><li><b>3 points:</b> Correct plane-limit derivation.</li><li><b>3 points:</b> Air-view signed result and magnitude.</li><li><b>3 points:</b> Glass-view signed result and interpretation.</li><li><b>3 points:</b> Wide-angle limitation.</li></ul><h4>Acceptable alternatives</h4><p>Using direct small-angle Snell geometry is acceptable.</p><h4>Common errors</h4><p>Multiplying by <i>1.40</i> for the air observer reverses the index ratio. Reporting only <i>1.71 m</i> without virtual-image sign loses location information.</p>"
+ },
+ "FRQ-06": {
+  "page": 28,
+  "why": "<p><b>(a)</b> The curvature factor is</p><span data-pending=\"1-27A-28-18\"></span><p>In air,</p><span data-pending=\"1-27A-28-19\"></span><p>so <i>f=0.1333 m</i>.</p><p><b>(b)</b> <i>P=+7.50 D</i>.</p><p><b>(c)</b> In water,</p><span data-pending=\"1-27A-28-20\"></span><p>so <i>f<sub>w</sub>=0.456 m</i>.</p><p><b>(d)</b> As <i>n<sub>m</sub>→ n<sub>ℓ</sub></i>, relative-index contrast and power approach zero, so <i>|f|→∞</i>. If <i>n<sub>m</sub>&gt;n<sub>ℓ</sub></i>, the relative-index factor is negative and this shape becomes diverging.</p>",
+  "review": "<ul><li><b>3 points:</b> Air focal length with signed curvatures.</li><li><b>3 points:</b> Correct <i>+7.50 D</i>.</li><li><b>3 points:</b> Water focal length.</li><li><b>3 points:</b> Both limiting behaviors.</li></ul><h4>Acceptable alternatives</h4><p>Rounded water values <i>2.19 D</i> and <i>0.456 m</i> are sufficient.</p><h4>Common errors</h4><p>Using <i>n<sub>ℓ</sub>-n<sub>m</sub></i> rather than <i>n<sub>ℓ</sub>/n<sub>m</sub>-1</i> gives incorrect dimensions and magnitude. Treating <i>R<sub>2</sub></i> as positive weakens the biconvex lens falsely.</p>"
+ },
+ "FRQ-07": {
+  "page": 29,
+  "why": "<p><b>(a)</b></p><span data-pending=\"1-27A-29-18\"></span><p>so <i>s'=225 mm</i>.</p><p><b>(b)</b></p><span data-pending=\"1-27A-29-19\"></span><p><b>(c)</b> Positive <i>s'</i> makes the image real. Negative <i>m</i> makes it inverted, and <i>|m|=1.50</i> makes it enlarged.</p><p><b>(d)</b> <i>x=s-f=60.0 mm</i> and <i>x'=s'-f=135 mm</i>. Their product is</p><span data-pending=\"1-27A-29-20\"></span>",
+  "review": "<ul><li><b>3 points:</b> Correct image distance.</li><li><b>3 points:</b> Magnification and signed height.</li><li><b>3 points:</b> All three classifications.</li><li><b>3 points:</b> Newtonian verification.</li></ul><h4>Acceptable alternatives</h4><p>A ray construction with scale can verify parts (a)-(c), but numerical values are still required.</p><h4>Common errors</h4><p>Dropping the minus sign makes the real image upright. Setting <i>x=s</i> rather than <i>s-f</i> breaks Newton's relation.</p>"
+ },
+ "FRQ-08": {
+  "page": 30,
+  "why": "<p><b>(a)</b></p><span data-pending=\"1-27A-30-19\"></span><p>so <i>s'=-180 mm</i>.</p><p><b>(b)</b></p><span data-pending=\"1-27A-30-20\"></span><p><b>(c)</b> Outgoing rays diverge. The location <i>180 mm</i> left of the lens is where their backward extensions meet, not where actual transmitted energy converges. A screen there cannot intercept a focused transmitted image.</p><p><b>(d)</b> As <i>s→ f<sup>−</sup></i>, <i>1/s'→0<sup>−</sup></i>, so <i>s'→-∞</i>. The upright magnification <i>m=-s'/s→+∞</i> in the ideal paraxial model. Finite aperture and aberration limit a real instrument.</p>",
+  "review": "<ul><li><b>3 points:</b> Signed virtual distance.</li><li><b>3 points:</b> <i>m=+4.00</i>.</li><li><b>3 points:</b> Screen explanation using actual rays.</li><li><b>3 points:</b> Both focal-limit trends plus model awareness.</li></ul><h4>Acceptable alternatives</h4><p>\"Image at negative infinity\" is acceptable language for the approach from inside.</p><h4>Common errors</h4><p>Interpreting <i>-180 mm</i> as an inverted image confuses distance sign with height sign. Infinite paraxial magnification does not imply infinite resolved detail.</p>"
+ },
+ "FRQ-09": {
+  "page": 30,
+  "why": "<p><b>(a)</b></p><span data-pending=\"1-27A-31-18\"></span><p>thus <i>s'=-90.0 mm</i>.</p><p><b>(b)</b></p><span data-pending=\"1-27A-31-19\"></span><p><b>(c)</b> A ray parallel to the axis exits diverging as though from the front focus. A central thin-lens ray continues approximately straight. Their backward extensions meet at the virtual image.</p><p><b>(d)</b> As <i>s→∞</i>, <i>s'→ f=-120 mm</i>. A finite object moves the virtual image toward the lens, so <i>-90.0 mm</i> is consistent.</p>",
+  "review": "<ul><li><b>3 points:</b> Correct <i>s'</i>.</li><li><b>3 points:</b> Correct <i>m</i> and <i>y'</i>.</li><li><b>3 points:</b> Two valid construction rays.</li><li><b>3 points:</b> Distant-object limit and check.</li></ul><h4>Acceptable alternatives</h4><p>A front-focal ray emerging parallel may replace the central ray.</p><h4>Common errors</h4><p>Using <i>f=+120 mm</i> changes the lens type. A positive <i>m</i> means upright, not real.</p>"
+ },
+ "FRQ-10": {
+  "page": 31,
+  "why": "<p><b>(a)</b> For lens 1,</p><span data-pending=\"1-27A-31-20\"></span><p>so <i>s<sub>1</sub>'=300 mm</i>.</p><p><b>(b)</b> Lens 2 is <i>400 mm</i> right of lens 1. The intermediate image is <i>100 mm</i> left of lens 2:</p><span data-pending=\"1-27A-32-17\"></span><p><b>(c)</b></p><span data-pending=\"1-27A-32-18\"></span><p>so <i>s<sub>2</sub>'=300 mm</i>, a real final image.</p><p><b>(d)</b></p><span data-pending=\"1-27A-32-19\"></span><p>Two inversions make the final image upright relative to the original and six times taller.</p>",
+  "review": "<ul><li><b>3 points:</b> First image.</li><li><b>3 points:</b> Correct second-lens object geometry.</li><li><b>3 points:</b> Final image position and reality.</li><li><b>3 points:</b> Total magnification and orientation.</li></ul><h4>Acceptable alternatives</h4><p>Global coordinates may place the final image <i>700 mm</i> right of lens 1.</p><h4>Common errors</h4><p>Using <i>s<sub>2</sub>=400+300</i> ignores the origins. Adding magnifications instead of multiplying them gives a false result.</p>"
+ },
+ "FRQ-11": {
+  "page": 32,
+  "why": "<p><b>(a)</b></p><span data-pending=\"1-27A-32-20\"></span><p>so <i>s<sub>1</sub>'=240 mm</i>.</p><p><b>(b)</b></p><span data-pending=\"1-27A-33-15\"></span><p>The first-lens convergence point lies <i>90.0 mm</i> right of lens 2, so rays arrive converging and lens 2 has a virtual object.</p><p><b>(c)</b></p><span data-pending=\"1-27A-33-16\"></span><p>so <i>s<sub>2</sub>'=+360 mm</i>, a real final image.</p><p><b>(d)</b></p><span data-pending=\"1-27A-33-17\"></span><span data-pending=\"1-27A-33-18\"></span><p>The first stage inverts; the second has positive magnification relative to its virtual object, so the final remains inverted relative to the original.</p>",
+  "review": "<ul><li><b>3 points:</b> <i>s<sub>1</sub>'=240 mm</i>.</li><li><b>3 points:</b> <i>s<sub>2</sub>=-90.0 mm</i> with meaning.</li><li><b>3 points:</b> <i>s<sub>2</sub>'=360 mm</i> and real.</li><li><b>3 points:</b> <i>m<sub>total</sub>=-8.00</i> and orientation.</li></ul><h4>Acceptable alternatives</h4><p>A global final coordinate of <i>510 mm</i> right of lens 1 is equivalent.</p><h4>Common errors</h4><p>Forcing <i>s<sub>2</sub>=+90 mm</i> treats converging incident rays as divergent. Applying magnitude-only magnification loses orientation.</p>"
+ },
+ "FRQ-12": {
+  "page": 34,
+  "why": "<p><b>(a)</b> <i>P<sub>1</sub>=4.00 D</i>, <i>P<sub>2</sub>=10.0 D</i>. Thus</p><span data-pending=\"1-27A-34-18\"></span><span data-pending=\"1-27A-34-19\"></span><p><b>(b)</b> In contact, <i>P=14.0 D</i> and <i>F=0.0714 m</i>. Separation reduces the power of these two positive lenses.</p><p><b>(c)</b> Effective focal length is measured from the rear principal plane for parallel input. The rear principal plane is generally displaced from lens 2, so <i>F</i> alone does not give a distance from that physical surface.</p><p><b>(d)</b> Send a collimated beam through the system and locate its rear focus. Independently determine equivalent focal length, for example by angular ray data or conjugate measurements. The rear principal plane is one focal length upstream of the measured rear focal point. Repeat and report uncertainty.</p>",
+  "review": "<ul><li><b>3 points:</b> Correct separated power and <i>F</i>.</li><li><b>3 points:</b> Correct contact comparison.</li><li><b>3 points:</b> Principal-plane explanation.</li><li><b>3 points:</b> Viable experiment with measurement logic.</li></ul><h4>Acceptable alternatives</h4><p>A nodal-slide or ray-transfer-matrix method is acceptable for locating the principal plane.</p><h4>Common errors</h4><p>Using millimetres in the diopter separation term without conversion creates a huge false power. Assuming the rear principal plane equals lens 2 is the conceptual trap.</p>"
+ },
+ "FRQ-13": {
+  "page": 34,
+  "why": "<p><b>(a)</b> The curvature factor is</p><span data-pending=\"1-27A-34-20\"></span><p>For blue,</p><span data-pending=\"1-27A-35-17\"></span><p>For red,</p><span data-pending=\"1-27A-35-18\"></span><p><b>(b)</b></p><span data-pending=\"1-27A-35-19\"></span><p><b>(c)</b> At the blue focus, blue forms its smallest spot while red has not yet reached its farther focus. An ideal white point therefore shows a blue-centered sharp contribution with a broader red defocus halo, modified by other wavelengths.</p><p><b>(d)</b> An achromatic doublet combines powers and dispersions of two glasses so two selected wavelengths share a focus while net power remains desired. Secondary spectrum, higher-order color, field effects, and manufacturing errors remain.</p>",
+  "review": "<ul><li><b>3 points:</b> Both focal lengths.</li><li><b>3 points:</b> <i>3.36 mm</i> shift with direction.</li><li><b>3 points:</b> Correct screen-color interpretation.</li><li><b>3 points:</b> Achromat mechanism and limitation.</li></ul><h4>Acceptable alternatives</h4><p>Values <i>114.3 mm</i> and <i>117.6 mm</i> are acceptable.</p><h4>Common errors</h4><p>Assuming larger blue index means longer focal length reverses power. Subtracting powers and calling the result a length is dimensionally wrong.</p>"
+ },
+ "FRQ-14": {
+  "page": 35,
+  "why": "<p><b>(a)</b> Define longitudinal spherical aberration as <i>z<sub>m</sub>-z<sub>p</sub></i>, marginal focus minus paraxial focus:</p><span data-pending=\"1-27A-35-20\"></span><p>Marginal rays focus <i>4.0 mm</i> closer to the lens.</p><p><b>(b)</b> An annular pupil admitting mainly marginal rays should show best axial concentration near <i>96.0 mm</i>. A small central pupil should concentrate near <i>100.0 mm</i>.</p><p><b>(c)</b> Stopping down removes high-height rays with larger focus error, narrowing geometrical blur and increasing depth of focus.</p><p><b>(d)</b> A sufficiently small aperture produces a wider diffraction pattern and fewer photons. Measure point-spread width versus iris diameter or f-number; a U-shaped or minimum-bearing curve demonstrates the optimum between aberration and diffraction.</p>",
+  "review": "<ul><li><b>3 points:</b> Defined signed LSA and <i>-4.0 mm</i>.</li><li><b>3 points:</b> Correct annular and central predictions.</li><li><b>3 points:</b> Geometrical benefit of stopping down.</li><li><b>3 points:</b> Diffraction cost and valid experimental plot.</li></ul><h4>Acceptable alternatives</h4><p>If LSA is explicitly defined as <i>z<sub>p</sub>-z<sub>m</sub></i>, <i>+4.0 mm</i> earns full credit.</p><h4>Common errors</h4><p>Calling the <i>4 mm</i> separation chromatic ignores the monochromatic aperture dependence. Claiming zero aperture gives a perfect point omits diffraction.</p>"
+ },
+ "FRQ-15": {
+  "page": 36,
+  "why": "<p><b>(a)</b> Divide by <i>500 nm</i>: the errors are <i>0</i>, <i>0.080</i>, <i>0.160</i>, and <i>0.240</i> cycle.</p><p><b>(b)</b> The largest phase error is</p><span data-pending=\"1-27A-36-22\"></span><p><b>(c)</b> Ray intercepts test where geometrical directions cross. Equal optical paths test phase agreement across the pupil. Rays could cross near one location while carrying substantial phase error, and diffraction depends on the complex pupil phase.</p><p><b>(d)</b> \"Below one wave\" is only an order-of-magnitude statement. Diffraction-limited performance depends on the spatial distribution and metric of wavefront error, pupil, wavelength, and criterion; one-wave peak-to-valley error can seriously degrade the point-spread function.</p>",
+  "review": "<ul><li><b>3 points:</b> All four cycle values.</li><li><b>3 points:</b> <i>1.51 rad</i>.</li><li><b>3 points:</b> Clear intercept-versus-phase distinction.</li><li><b>3 points:</b> Sound critique naming relevant metrics.</li></ul><h4>Acceptable alternatives</h4><p>The largest phase may be reported as <i>86.4°</i>.</p><h4>Common errors</h4><p>Using <i>W/λ</i> directly as radians omits <i>2π</i>. A peak-to-valley number should not be confused with RMS error.</p>"
+ },
+ "FRQ-16": {
+  "page": 37,
+  "why": "<p><b>(a)</b></p><span data-pending=\"1-27A-37-14\"></span><p><b>(b)</b> For the dry objective,</p><span data-pending=\"1-27A-37-15\"></span><p>For oil,</p><span data-pending=\"1-27A-37-16\"></span><p><b>(c)</b> The improvement in resolving spatial separation is</p><span data-pending=\"1-27A-37-17\"></span><p><b>(d)</b> The estimates assume the stated Abbe criterion, effective filling of the pupil, suitable immersion and coverslip, negligible aberration, specified wavelength and illumination coherence, adequate contrast, detector sampling, and sufficient signal-to-noise. Any three with explanation suffice.</p>",
+  "review": "<ul><li><b>3 points:</b> Oil NA <i>1.395</i>.</li><li><b>3 points:</b> Both resolution values.</li><li><b>3 points:</b> Improvement factor <i>1.86</i>.</li><li><b>3 points:</b> Three valid assumptions or practical limitations.</li></ul><h4>Acceptable alternatives</h4><p>Rounding to <i>NA=1.39</i>, <i>187 nm</i>, and <i>1.85</i> is acceptable.</p><h4>Common errors</h4><p>Assuming NA cannot exceed one ignores immersion. Using wavelength in oil and also multiplying by <i>n</i> in NA double-counts the medium.</p>"
+ },
+ "FRQ-17": {
+  "page": 38,
+  "why": "<p><b>(a)</b></p><span data-pending=\"1-27A-38-19\"></span><p><b>(b)</b></p><span data-pending=\"1-27A-38-20\"></span><p><b>(c)</b> At <i>L=10.0 km=1.00×10<sup>4</sup> m</i>,</p><span data-pending=\"1-27A-38-21\"></span><p><b>(d)</b> Atmospheric turbulence produces a time-varying wavefront and often a seeing disk wider than the diffraction limit. A central obstruction redistributes energy from the Airy core into rings and changes contrast and criterion behavior even if the nominal outer diameter is unchanged.</p>",
+  "review": "<ul><li><b>3 points:</b> Radian angle.</li><li><b>3 points:</b> Arcsecond conversion.</li><li><b>3 points:</b> Linear separation.</li><li><b>3 points:</b> Both real-performance effects.</li></ul><h4>Acceptable alternatives</h4><p>Using <i>206000 arcsec/rad</i> gives an acceptable <i>1.09</i> arcsecond result.</p><h4>Common errors</h4><p>Using radius instead of diameter doubles the angle. Multiplying rather than dividing by <i>D</i> reverses aperture scaling.</p>"
+ },
+ "FRQ-18": {
+  "page": 39,
+  "why": "<p><b>(a)</b> Image-space feature size is</p><span data-pending=\"1-27A-39-19\"></span><p><b>(b)</b></p><span data-pending=\"1-27A-39-20\"></span><p><b>(c)</b> Digital display enlargement does not change the acquired object-space optical resolution or the number of detector pixels that originally sampled the feature. It merely displays those samples over more screen pixels.</p><p><b>(d)</b> Eight detector pixels already sample the quoted resolution distance generously, so more optical magnification may give no new information and may reduce field or light per area. A decision needs optical MTF or point-spread data, wavelength/NA, detector MTF and noise, desired field, localization task, and whether the <i>2.0 μm</i> value uses a relevant criterion.</p>",
+  "review": "<ul><li><b>3 points:</b> <i>40 μm</i>.</li><li><b>3 points:</b> Eight pixels.</li><li><b>3 points:</b> Correct digital-enlargement interpretation.</li><li><b>3 points:</b> Defensible recommendation with needed data.</li></ul><h4>Acceptable alternatives</h4><p>More magnification may be recommended if another task, such as centroid localization or display visibility, is explicitly justified with signal data.</p><h4>Common errors</h4><p>Dividing object size by magnification reverses image scaling. Counting screen pixels as new detector measurements confuses display with acquisition.</p>"
+ },
+ "FRQ-19": {
+  "page": 40,
+  "why": "<p><b>(a)</b></p><span data-pending=\"1-27A-40-18\"></span><p><b>(b)</b> The label predicts <i>1/f=0.0083333 mm<sup>−1</sup></i>. Residuals <i>q<sub>i</sub>-1/f</i> are <i>-1.73</i>, <i>-2.49</i>, and <i>-3.88</i> times <i>10<sup>−5</sup> mm<sup>−1</sup></i>. All are slightly negative, with magnitude increasing across the set. With <i>1 mm</i> coordinate uncertainty, each discrepancy is only about one standard uncertainty or less, so the trend is suggestive rather than decisive.</p><p><b>(c)</b> Systematic causes include measuring from the holder rather than a principal plane, scale zero error, or a true focal length different from the label. Random causes include subjective screen-focus selection, vibration, or reading scatter.</p><p><b>(d)</b> Repeat each conjugate many times while approaching focus from both directions, and refit with a common reference-plane offset. A stable fitted offset across trials supports principal-plane bias; zero-mean scatter that shrinks with averaging supports focus noise.</p>",
+  "review": "<ul><li><b>3 points:</b> Three reciprocal sums.</li><li><b>3 points:</b> Residual comparison and cautious pattern interpretation.</li><li><b>3 points:</b> Two systematic and one random cause.</li><li><b>3 points:</b> Follow-up that distinguishes hypotheses.</li></ul><h4>Acceptable alternatives</h4><p>A <i>1/s'</i> versus <i>1/s</i> regression with free slope, intercept, and coordinate offset is acceptable.</p><h4>Common errors</h4><p>Comparing raw millimetre distances instead of vergences misses the linear model. Treating a one-sigma residual as proof of failure overstates evidence.</p>"
+ },
+ "FRQ-20": {
+  "page": 40,
+  "why": "<p><b>(a)</b></p><span data-pending=\"1-27A-41-15\"></span><p><b>(b)</b> The scalar estimate addresses an on-axis spatial scale under a stated criterion. Across a <i>1.0 mm</i> field, coma, astigmatism, field curvature, distortion, chromatic error, illumination, detector sampling, contrast, and tolerances can prevent realization.</p><p><b>(c)</b> First use Gaussian optics to establish focal length, conjugates, magnification, pupil, and telecentric or field requirements. Next trace exact rays across pupil, field, and wavelength to optimize aberrations and tolerances. Finally propagate the complex pupil or compute PSF/MTF, combine it with detector sampling and noise, and test the selected two-point or contrast criterion.</p><p><b>(d)</b> One defensible specification is: resolve two equal incoherent points <i>0.40 μm</i> apart at <i>500±10 nm</i> over a <i>1.0 mm</i> object field, at stated focus and NA, using a named Rayleigh/contrast criterion, with detector pitch and SNR stated, after worst-case manufacturing and alignment tolerance, with measurement uncertainty reported.</p>",
+  "review": "<ul><li><b>3 points:</b> <i>NA<sub>min</sub>=0.625</i>.</li><li><b>3 points:</b> Field-performance limitations.</li><li><b>3 points:</b> Ordered paraxial, ray, and wave test plan.</li><li><b>3 points:</b> Complete measurable specification.</li></ul><h4>Acceptable alternatives</h4><p>A different resolution criterion is acceptable if its coefficient and assumptions are stated and used consistently.</p><h4>Common errors</h4><p>Choosing NA alone ignores field and detector. Saying \"diffraction limited\" without wavelength, field, pupil, criterion, and tolerance is not a testable requirement.</p>"
+ }
+});

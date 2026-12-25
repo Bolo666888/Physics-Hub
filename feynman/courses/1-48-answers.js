@@ -1,0 +1,602 @@
+Feynman.add('1-48', 'answers', {
+ "MCQ-01": {
+  "answer": "C",
+  "page": 3,
+  "why": "<p>Relative phase gains four complete cycles per second, so intensity maxima recur four times per second.</p><p><b>Independent check.</b> Subtract in hertz and verify that four relative-phase cycles accumulate each second.</p>",
+  "other": {
+   "A": "<p>This confuses the signed envelope's half-difference angular frequency with positive beat recurrence.</p>",
+   "B": "<p>This is the mean tone frequency, not the beat frequency.</p>",
+   "D": "<p>This adds the frequencies and has no role in the slow envelope.</p>"
+  }
+ },
+ "MCQ-02": {
+  "answer": "A",
+  "page": 3,
+  "why": "<p>The sum-to-product identity separates the mean-frequency carrier factor from the difference-frequency envelope factor.</p><p><b>Independent check.</b> Expand the cosine sum and label the rapid mean-frequency factor before interpreting the envelope.</p>",
+  "other": {
+   "B": "<p>This controls intensity recurrence, not the rapid factor.</p>",
+   "C": "<p>This is the angular frequency of the signed envelope cosine.</p>",
+   "D": "<p>The identity includes one half of the sum, not the full sum.</p>"
+  }
+ },
+ "MCQ-03": {
+  "answer": "D",
+  "page": 3,
+  "why": "<p>With equal frequencies the relative phase does not drift, so interference is fixed rather than beating.</p><p><b>Independent check.</b> Set the frequency difference to zero; the relative phase must then remain fixed.</p>",
+  "other": {
+   "A": "<p>Beats require a changing relative phase from unequal frequencies.</p>",
+   "B": "<p>Coherent amplitudes add first and generally produce a cross term.</p>",
+   "C": "<p>Complete cancellation occurs only for equal amplitudes in opposition.</p>"
+  }
+ },
+ "MCQ-04": {
+  "answer": "B",
+  "page": 4,
+  "why": "<p>Initial phase moves the maxima and minima in time without changing the rate at which relative phase accumulates.</p><p><b>Independent check.</b> Add an initial phase constant to the beat formula and observe that only the time origin shifts.</p>",
+  "other": {
+   "A": "<p>Beat rate depends on frequency difference, not starting phase.</p>",
+   "C": "<p>The relative phase still drifts and passes repeatedly through alignment.</p>",
+   "D": "<p>Starting phase cannot change either component frequency.</p>"
+  }
+ },
+ "MCQ-05": {
+  "answer": "B",
+  "page": 4,
+  "why": "<p>The linear wave variable adds algebraically; an energy-like detector then responds to its square or average.</p><p><b>Independent check.</b> Name the physical field variable before applying any square-law or loudness response.</p>",
+  "other": {
+   "A": "<p>Energies contain cross terms and are not the primitive linear variable.</p>",
+   "C": "<p>Decibels are a logarithmic reporting scale, not a wave field.</p>",
+   "D": "<p>A beat period is inferred from the sum, not superposed.</p>"
+  }
+ },
+ "MCQ-06": {
+  "answer": "C",
+  "page": 4,
+  "why": "<p>At opposition, the smaller phasor subtracts from the larger, leaving <i>|5A-2A|=3A</i>.</p><p><b>Independent check.</b> Draw opposing phasors of lengths five and two; three units necessarily remain.</p>",
+  "other": {
+   "A": "<p>Complete cancellation requires equal amplitudes.</p>",
+   "B": "<p>That is the aligned maximum.</p>",
+   "D": "<p>This neither has amplitude units nor represents the minimum.</p>"
+  }
+ },
+ "MCQ-07": {
+  "answer": "A",
+  "page": 4,
+  "why": "<p>Alignment produces amplitude <i>A<sub>1</sub>+A<sub>2</sub></i>, and intensity is proportional to its square.</p><p><b>Independent check.</b> Align the phasors first, then square their summed length to obtain an intensity.</p>",
+  "other": {
+   "B": "<p>This omits the constructive cross term.</p>",
+   "C": "<p>This is a minimum amplitude, not maximum intensity.</p>",
+   "D": "<p>This is an amplitude and must be squared for intensity.</p>"
+  }
+ },
+ "MCQ-08": {
+  "answer": "D",
+  "page": 5,
+  "why": "<p>Only balanced phasors can reach zero at opposition and the full aligned maximum at reinforcement.</p><p><b>Independent check.</b> Insert equal amplitudes into the visibility formula and confirm that it becomes one.</p>",
+  "other": {
+   "A": "<p>With one source absent there is no modulation and visibility is zero.</p>",
+   "B": "<p>Frequency difference controls rate, not ideal contrast.</p>",
+   "C": "<p>Rapid phase randomness washes out the cross term.</p>"
+  }
+ },
+ "MCQ-09": {
+  "answer": "A",
+  "page": 5,
+  "why": "<p>The cosine cross term averages to zero over complete relative-phase cycles.</p><p><b>Independent check.</b> Average the cosine cross term over a full relative-phase cycle and show that it vanishes.</p>",
+  "other": {
+   "B": "<p>Positive self-intensity terms remain.</p>",
+   "C": "<p>That is the instantaneous aligned maximum.</p>",
+   "D": "<p>That is not the time average of coherent beating.</p>"
+  }
+ },
+ "MCQ-10": {
+  "answer": "C",
+  "page": 5,
+  "why": "<p>The beat gives an absolute difference and cannot determine which side of the reference the unknown lies on.</p><p><b>Independent check.</b> List both signed frequency candidates before using any information about a tuning adjustment.</p>",
+  "other": {
+   "A": "<p>A controlled tuning change is needed to choose the upper candidate.</p>",
+   "B": "<p>A controlled tuning change is needed to choose the lower candidate.</p>",
+   "D": "<p>Halving the reference is unrelated to a three-hertz difference.</p>"
+  }
+ },
+ "MCQ-11": {
+  "answer": "B",
+  "page": 5,
+  "why": "<p>Their different rotation rates make the relative angle advance, alternately lengthening and shortening the vector sum.</p><p><b>Independent check.</b> View one phasor from the rotating frame of the other and track their relative angle.</p>",
+  "other": {
+   "A": "<p>Each source continues oscillating through minima.</p>",
+   "C": "<p>The individual amplitudes can remain constant.</p>",
+   "D": "<p>Coordinate choice does not create the physical relative phase.</p>"
+  }
+ },
+ "MCQ-12": {
+  "answer": "D",
+  "page": 6,
+  "why": "<p>Coherence time, overlap, polarization, amplitude balance, and detector bandwidth also determine whether a cross term is observable.</p><p><b>Independent check.</b> Check coherence time and detector bandwidth before predicting an observable optical beat.</p>",
+  "other": {
+   "A": "<p>Nearby unequal frequencies do define a difference.</p>",
+   "B": "<p>Each frequency supplies a phase rate.</p>",
+   "C": "<p>The arithmetic mean is defined regardless of detection.</p>"
+  }
+ },
+ "MCQ-13": {
+  "answer": "B",
+  "page": 6,
+  "why": "<p>The message cosine ranges from positive one to negative one, setting the two bracket extremes.</p><p><b>Independent check.</b> Evaluate the modulation bracket at cosine values plus one and minus one.</p>",
+  "other": {
+   "A": "<p>The carrier baseline one was omitted.</p>",
+   "C": "<p>Envelope amplitude depends linearly on <i>m</i>, not on its square.</p>",
+   "D": "<p>Frequencies do not set amplitude extrema this way.</p>"
+  }
+ },
+ "MCQ-14": {
+  "answer": "A",
+  "page": 6,
+  "why": "<p>The index is <i>(10-2)/(10+2)=8/12=2/3</i>.</p><p><b>Independent check.</b> Use the sum and difference of envelope extrema to recover carrier amplitude and depth.</p>",
+  "other": {
+   "B": "<p>This uses minimum divided by maximum, not modulation depth.</p>",
+   "C": "<p>This is half the peak-to-peak difference in volts, not a dimensionless index.</p>",
+   "D": "<p>This is the carrier amplitude in volts, not the index.</p>"
+  }
+ },
+ "MCQ-15": {
+  "answer": "C",
+  "page": 6,
+  "why": "<p>Then the multiplier <i>1+mcosω<sub>m</sub>t</i> crosses zero and reverses sign, distorting simple envelope recovery.</p><p><b>Independent check.</b> Find when the envelope multiplier can become negative; that condition defines overmodulation.</p>",
+  "other": {
+   "A": "<p>That is an unmodulated carrier.</p>",
+   "B": "<p>The envelope remains positive in this range.</p>",
+   "D": "<p>Overmodulation is an amplitude-depth condition, not this frequency ratio.</p>"
+  }
+ },
+ "MCQ-16": {
+  "answer": "D",
+  "page": 7,
+  "why": "<p>Product-to-sum places components one message frequency below and above the carrier.</p><p><b>Independent check.</b> Place spectral lines symmetrically around the carrier at exactly the message-frequency offset.</p>",
+  "other": {
+   "A": "<p>These are simple fractions and multiples, not modulation offsets.</p>",
+   "B": "<p>The baseband tone is translated around the carrier.</p>",
+   "C": "<p>That omits both information-bearing sidebands.</p>"
+  }
+ },
+ "MCQ-17": {
+  "answer": "C",
+  "page": 7,
+  "why": "<p>The product-to-sum identity contributes a factor of one half to each translated cosine.</p><p><b>Independent check.</b> Apply product-to-sum carefully; each translated cosine receives the factor one half.</p>",
+  "other": {
+   "A": "<p>This omits the product-to-sum factor.</p>",
+   "B": "<p>That resembles a combined power ratio, not amplitude ratio.</p>",
+   "D": "<p>The identity does not double each sideband.</p>"
+  }
+ },
+ "MCQ-18": {
+  "answer": "B",
+  "page": 7,
+  "why": "<p>Power scales with squared amplitude, and <i>0.25<sup>2</sup>=0.0625</i>.</p><p><b>Independent check.</b> Square the sideband-to-carrier amplitude ratio because both waves see the same load.</p>",
+  "other": {
+   "A": "<p>This treats power as linear in amplitude.</p>",
+   "C": "<p>This does not follow from either amplitude or power scaling.</p>",
+   "D": "<p>This incorrectly doubles one sideband's power ratio.</p>"
+  }
+ },
+ "MCQ-19": {
+  "answer": "A",
+  "page": 8,
+  "why": "<p>The spectrum extends eight kilohertz to both sides of the carrier, for a total span of sixteen.</p><p><b>Independent check.</b> Mark both edges of the band and subtract the lower edge from the upper edge.</p>",
+  "other": {
+   "B": "<p>This counts only one side of the carrier.</p>",
+   "C": "<p>No halving occurs in occupied baseband offset.</p>",
+   "D": "<p>Bandwidth is a span, not the center frequency.</p>"
+  }
+ },
+ "MCQ-20": {
+  "answer": "D",
+  "page": 8,
+  "why": "<p>The carrier is constant in the ideal model; message variation resides in its sidebands and their phase relationships.</p><p><b>Independent check.</b> Imagine zeroing both sidebands while retaining the carrier; no time-varying envelope remains.</p>",
+  "other": {
+   "A": "<p>Rejecting sidebands removes rather than amplifies the modulation.</p>",
+   "B": "<p>Frequency translation requires mixing, not carrier-only filtering.</p>",
+   "C": "<p>A linear filter cannot generate missing components.</p>"
+  }
+ },
+ "MCQ-21": {
+  "answer": "D",
+  "page": 8,
+  "why": "<p>Conjugate relationships allow one sideband to support reconstruction with an appropriate receiver reference.</p><p><b>Independent check.</b> Use conjugate symmetry of a real message to explain why the retained sideband is sufficient.</p>",
+  "other": {
+   "A": "<p>The carrier need not become zero and this is not the bandwidth reason.</p>",
+   "B": "<p>Real messages may be positive or negative deviations.</p>",
+   "C": "<p>Reconstruction uses the retained sideband and reference, not noise.</p>"
+  }
+ },
+ "MCQ-22": {
+  "answer": "A",
+  "page": 8,
+  "why": "<p>In the frequency domain, multiplication shifts copies of the message spectrum around positive and negative carrier frequencies.</p><p><b>Independent check.</b> Write the carrier cosine as two exponentials and observe the two shifted message spectra.</p>",
+  "other": {
+   "B": "<p>No general time reversal follows from multiplication by a cosine.</p>",
+   "C": "<p>A derivative weights frequency; it does not simply translate a band.</p>",
+   "D": "<p>Mixers exchange energy with their drive while obeying conservation.</p>"
+  }
+ },
+ "MCQ-23": {
+  "answer": "B",
+  "page": 9,
+  "why": "<p>Such a filter acts independently on each input frequency through its transfer function.</p><p><b>Independent check.</b> A linear time-invariant response multiplies each spectral component and cannot translate it.</p>",
+  "other": {
+   "A": "<p>New frequencies require nonlinearity or time variation.</p>",
+   "C": "<p>Removing components changes a general waveform and loses information.</p>",
+   "D": "<p>This is not a meaningful filter operation.</p>"
+  }
+ },
+ "MCQ-24": {
+  "answer": "C",
+  "page": 9,
+  "why": "<p>Setting <i>kx-ω t</i> constant and differentiating gives <i>dx/dt=ω/k</i>.</p><p><b>Independent check.</b> Hold the phase constant and solve directly for the trajectory of a crest.</p>",
+  "other": {
+   "A": "<p>This has units of inverse speed.</p>",
+   "B": "<p>This is inverse group velocity in one dimension.</p>",
+   "D": "<p>This has incorrect dimensions for speed.</p>"
+  }
+ },
+ "MCQ-25": {
+  "answer": "A",
+  "page": 9,
+  "why": "<p>A constant envelope phase satisfies <i>Δ k x-Δω t=constant</i>.</p><p><b>Independent check.</b> Hold the envelope's difference phase constant, preserving the order of numerator and denominator.</p>",
+  "other": {
+   "B": "<p>This is the reciprocal and has inverse-speed units.</p>",
+   "C": "<p>This estimates carrier phase speed.</p>",
+   "D": "<p>The product has the wrong units.</p>"
+  }
+ },
+ "MCQ-26": {
+  "answer": "D",
+  "page": 9,
+  "why": "<p>It is the close-component limit of the envelope's difference quotient.</p><p><b>Independent check.</b> Take the close-component limit of the finite difference to recover the derivative.</p>",
+  "other": {
+   "A": "<p>This is the reciprocal slope.</p>",
+   "B": "<p>That is phase velocity.</p>",
+   "C": "<p>Curvature governs leading packet distortion, not center speed.</p>"
+  }
+ },
+ "MCQ-27": {
+  "answer": "C",
+  "page": 10,
+  "why": "<p>Both the ratio and the derivative of the linear relation equal the same constant speed.</p><p><b>Independent check.</b> For a straight line through the origin, calculate both its secant and tangent slopes.</p>",
+  "other": {
+   "A": "<p>Nonzero frequencies are allowed.</p>",
+   "B": "<p>The derivative is finite and equals <i>c</i>.</p>",
+   "D": "<p>The relation supports a continuum of wave numbers.</p>"
+  }
+ },
+ "MCQ-28": {
+  "answer": "B",
+  "page": 10,
+  "why": "<p>The ratio <i>ω/k</i> gives <i>ak</i>, while differentiation gives <i>2ak</i>.</p><p><b>Independent check.</b> Compare the ratio and derivative explicitly; their factor-of-two difference is diagnostic.</p>",
+  "other": {
+   "A": "<p>This reverses the ratio and derivative.</p>",
+   "C": "<p>The dimensions and <i>k</i>-dependence are wrong.</p>",
+   "D": "<p>That is angular frequency, not speed.</p>"
+  }
+ },
+ "MCQ-29": {
+  "answer": "B",
+  "page": 10,
+  "why": "<p>Differentiating the square-root relation gives half the ratio <i>ω/k</i>.</p><p><b>Independent check.</b> Differentiate the square root and compare the result with the phase-speed expression.</p>",
+  "other": {
+   "A": "<p>The factor is inverted.</p>",
+   "C": "<p>That would require linear dispersion.</p>",
+   "D": "<p>The dispersion curve has a positive slope.</p>"
+  }
+ },
+ "MCQ-30": {
+  "answer": "D",
+  "page": 10,
+  "why": "<p>Components must interfere constructively in one region and destructively elsewhere, which one infinite sinusoid cannot do.</p><p><b>Independent check.</b> Try reconstructing a localized maximum from one infinite sinusoid; cancellation outside it is impossible.</p>",
+  "other": {
+   "A": "<p>They can have any amplitude but extend indefinitely in the idealization.</p>",
+   "B": "<p>Frequency is well defined for monochromatic waves.</p>",
+   "C": "<p>Group velocity describes packet motion; it does not forbid packets.</p>"
+  }
+ },
+ "MCQ-31": {
+  "answer": "A",
+  "page": 11,
+  "why": "<p>Curvature makes different wave-number components translate at different envelope rates.</p><p><b>Independent check.</b> Examine the curvature: different tangent slopes across the occupied band predict spreading.</p>",
+  "other": {
+   "B": "<p>A common phase cannot alter shape.</p>",
+   "C": "<p>The mean sets carrier behavior, not differential spreading.</p>",
+   "D": "<p>Unit convention does not create physical distortion.</p>"
+  }
+ },
+ "MCQ-32": {
+  "answer": "C",
+  "page": 11,
+  "why": "<p>The slope of that secant is <i>ω/k</i>.</p><p><b>Independent check.</b> Use a ruler from the graph origin to the operating point to visualize the ratio.</p>",
+  "other": {
+   "A": "<p>That slope is group velocity.</p>",
+   "B": "<p>A vertical line has undefined slope and no velocity meaning here.</p>",
+   "D": "<p>Its slope is zero regardless of the wave.</p>"
+  }
+ },
+ "MCQ-33": {
+  "answer": "C",
+  "page": 11,
+  "why": "<p>The tangent slope is the derivative <i>dω/dk</i>.</p><p><b>Independent check.</b> Use a local tangent rather than an origin secant to visualize the derivative.</p>",
+  "other": {
+   "A": "<p>That gives phase velocity.</p>",
+   "B": "<p>No such construction is the group velocity.</p>",
+   "D": "<p>An integral of the curve does not give the local packet speed.</p>"
+  }
+ },
+ "MCQ-34": {
+  "answer": "A",
+  "page": 11,
+  "why": "<p>Differentiate <i>k</i> with respect to <i>ω</i> and invert the result.</p><p><b>Independent check.</b> Differentiate the product of index and frequency before taking the reciprocal.</p>",
+  "other": {
+   "B": "<p>That is phase velocity and ignores material dispersion.</p>",
+   "C": "<p>This has the wrong dependence even for constant index.</p>",
+   "D": "<p>This term alone has incorrect dimensions for the full speed.</p>"
+  }
+ },
+ "MCQ-35": {
+  "answer": "D",
+  "page": 12,
+  "why": "<p>Causal information is tied to a modulated or front-like feature, not an infinitely extended constant-phase pattern.</p><p><b>Independent check.</b> Ask what identifiable new feature moves; an infinite phase crest is not such a feature.</p>",
+  "other": {
+   "A": "<p>Relativity also constrains causal electromagnetic signals.</p>",
+   "B": "<p>Phase is measurable; its speed has a different interpretation.</p>",
+   "C": "<p>Vacuum light speed is an invariant causal constant, not a statistical average.</p>"
+  }
+ },
+ "MCQ-36": {
+  "answer": "B",
+  "page": 12,
+  "why": "<p>Then the dispersion slope is nearly constant across the occupied spectrum and the envelope retains meaning.</p><p><b>Independent check.</b> Check that the packet spectrum is narrow enough for one tangent slope to represent it.</p>",
+  "other": {
+   "A": "<p>Those conditions maximize reshaping and invalidate the simple interpretation.</p>",
+   "C": "<p>An exact monochromatic wave has no localized message envelope.</p>",
+   "D": "<p>Velocity measurement requires temporal comparison.</p>"
+  }
+ },
+ "MCQ-37": {
+  "answer": "A",
+  "page": 12,
+  "why": "<p>The difference quotient is <i>(30-20)/(7-5)=5</i>.</p><p><b>Independent check.</b> Subtract the two measured angular frequencies and divide by the wave-number separation.</p>",
+  "other": {
+   "B": "<p>This uses only the first point's phase-speed ratio.</p>",
+   "C": "<p>This is the second component's phase speed.</p>",
+   "D": "<p>This multiplies or mishandles the differences.</p>"
+  }
+ },
+ "MCQ-38": {
+  "answer": "C",
+  "page": 12,
+  "why": "<p>A locally linear relation gives all nearby components the same group velocity to that order.</p><p><b>Independent check.</b> Zero curvature leaves a nonzero constant slope possible, so translation need not stop.</p>",
+  "other": {
+   "A": "<p>The first derivative can be nonzero even when curvature is zero.</p>",
+   "B": "<p>Phase remains well defined.</p>",
+   "D": "<p>A band can lie on a linear segment.</p>"
+  }
+ },
+ "MCQ-39": {
+  "answer": "D",
+  "page": 13,
+  "why": "<p>Switching on and off is modulation, so frequencies around the center are required to build the finite duration.</p><p><b>Independent check.</b> Finite duration is amplitude modulation and therefore cannot retain a delta-function spectrum.</p>",
+  "other": {
+   "A": "<p>A finite burst carries finite energy.</p>",
+   "B": "<p>It can have a well-defined center despite finite width.</p>",
+   "C": "<p>Duration does not determine propagation direction.</p>"
+  }
+ },
+ "MCQ-40": {
+  "answer": "B",
+  "page": 13,
+  "why": "<p>Ten labeled maxima define nine intervals between the first and last.</p><p><b>Independent check.</b> Count gaps between labeled maxima rather than counting the endpoints themselves.</p>",
+  "other": {
+   "A": "<p>This common endpoint error counts maxima rather than gaps.</p>",
+   "C": "<p>No extra intervals are created.</p>",
+   "D": "<p>There is no factor-of-two reduction here.</p>"
+  }
+ },
+ "MCQ-41": {
+  "answer": "C",
+  "page": 13,
+  "why": "<p>Fixed-frequency fields can form nodes and antinodes in space without temporal beats.</p><p><b>Independent check.</b> Hold time and scan position to separate standing spatial structure from temporal beating.</p>",
+  "other": {
+   "A": "<p>Equal source frequencies give no relative phase drift at a fixed point.</p>",
+   "B": "<p>Spatial interference is an application of superposition.</p>",
+   "D": "<p>The detector samples the field; it need not generate the variation.</p>"
+  }
+ },
+ "MCQ-42": {
+  "answer": "D",
+  "page": 14,
+  "why": "<p>Each baseband tone produces symmetric offsets above and below the carrier.</p><p><b>Independent check.</b> Translate each of the two baseband tones both above and below the carrier.</p>",
+  "other": {
+   "A": "<p>The message tones are translated in the modulated radio spectrum.</p>",
+   "B": "<p>These offsets do not match the message frequencies.</p>",
+   "C": "<p>This omits every modulation product.</p>"
+  }
+ },
+ "MCQ-43": {
+  "answer": "A",
+  "page": 14,
+  "why": "<p>These quantum relations identify temporal phase rate with energy and spatial phase rate with momentum.</p><p><b>Independent check.</b> Substitute the quantum phase relations into the energy-momentum equation and check dimensions.</p>",
+  "other": {
+   "B": "<p>This swaps quantities with incompatible dimensions.</p>",
+   "C": "<p>These are not the quantum phase relations.</p>",
+   "D": "<p>These are velocity-like combinations, not energy and momentum.</p>"
+  }
+ },
+ "MCQ-44": {
+  "answer": "B",
+  "page": 14,
+  "why": "<p>Its absolute square is constant, while <i>p=</i>ℏ <i>k</i> fixes momentum.</p><p><b>Independent check.</b> Take the absolute square of the plane wave; all phase dependence cancels.</p>",
+  "other": {
+   "A": "<p>Phase crests are not probability maxima because the magnitude is uniform.</p>",
+   "C": "<p>A nonzero wave number gives momentum, and the state is delocalized.</p>",
+   "D": "<p>Probability density is the absolute square, not the amplitude itself.</p>"
+  }
+ },
+ "MCQ-45": {
+  "answer": "A",
+  "page": 14,
+  "why": "<p>Differentiating the quantum dispersion relation gives <i>dω/dk=c<sup>2</sup>k/ω=c<sup>2</sup>p/E</i>, equal to particle velocity.</p><p><b>Independent check.</b> Differentiate <i>ω</i> with respect to <i>k</i>, then replace ℏ <i>k</i> and ℏ<i>ω</i> by <i>p</i> and <i>E</i>.</p>",
+  "other": {
+   "B": "<p>This is the phase velocity for the associated plane wave.</p>",
+   "C": "<p>This omits the total-energy denominator and is not generally bounded by <i>c</i>.</p>",
+   "D": "<p>Massive particles have subluminal group velocity depending on momentum.</p>"
+  }
+ },
+ "MCQ-46": {
+  "answer": "D",
+  "page": 15,
+  "why": "<p>Since <i>v<sub>p</sub>=E/p</i> and <i>v<sub>g</sub>=c<sup>2</sup>p/E</i>, their product is <i>c<sup>2</sup></i>.</p><p><b>Independent check.</b> Multiply E over p by c squared p over E and cancel the common factors.</p>",
+  "other": {
+   "A": "<p>Massive-particle dispersion is nonlinear, so the two generally differ.</p>",
+   "B": "<p>No such sum rule follows.</p>",
+   "C": "<p>The group velocity equals the subluminal particle speed.</p>"
+  }
+ },
+ "MCQ-47": {
+  "answer": "C",
+  "page": 15,
+  "why": "<p>Substitution into the three-dimensional wave equation equates temporal curvature with the sum of spatial curvatures.</p><p><b>Independent check.</b> Substitute the plane wave into all three spatial second derivatives and add their squares.</p>",
+  "other": {
+   "A": "<p>This introduces cross terms and wrong dimensions.</p>",
+   "B": "<p>The Laplacian produces a sum of squares, not a product.</p>",
+   "D": "<p>Propagation can lie in a coordinate plane with nonzero frequency.</p>"
+  }
+ },
+ "MCQ-48": {
+  "answer": "A",
+  "page": 15,
+  "why": "<p>The Laplacian is <i>∂<sub>x</sub><sup>2</sup>+∂<sub>y</sub><sup>2</sup>+∂<sub>z</sub><sup>2</sup></i> acting on the wave field.</p><p><b>Independent check.</b> Expand the Laplacian explicitly so no first derivative or coordinate multiplication is mistaken for it.</p>",
+  "other": {
+   "B": "<p>Temporal curvature appears separately on the other side.</p>",
+   "C": "<p>The operator applies to classical and quantum wave fields, not only probabilities.</p>",
+   "D": "<p>It is a differential operator, not position multiplication.</p>"
+  }
+ },
+ "MCQ-49": {
+  "answer": "B",
+  "page": 15,
+  "why": "<p>Equal motion leaves the coupling spring nearly unchanged, so only the single-pendulum restoring force sets the lower frequency.</p><p><b>Independent check.</b> Inspect spring extension in each symmetry pattern; extra restoring force identifies the higher mode.</p>",
+  "other": {
+   "A": "<p>That is the higher-frequency antisymmetric mode.</p>",
+   "C": "<p>A single normal mode has both coordinates in a fixed amplitude ratio.</p>",
+   "D": "<p>Ideal normal modes retain constant energy and amplitude.</p>"
+  }
+ },
+ "MCQ-50": {
+  "answer": "D",
+  "page": 16,
+  "why": "<p>The modal relative phase needs <i>π</i>, so transfer time is <i>1/[2(0.2 Hz)]=2.5 s</i>.</p><p><b>Independent check.</b> Use half the reciprocal frequency splitting because complete transfer needs a phase difference of pi.</p>",
+  "other": {
+   "A": "<p>This is the full beat-return period rather than first transfer.</p>",
+   "B": "<p>This uses the carrier period instead of the small splitting.</p>",
+   "C": "<p>This follows the rapid oscillation scale and halves it without cause.</p>"
+  }
+ },
+ "FRQ-01": {
+  "page": 18,
+  "why": "<p><b>(a)</b> Using the sum-to-product identity gives <i>y=2Acos[(ω<sub>1</sub>-ω<sub>2</sub>)t/2]cos[(ω<sub>1</sub>+ω<sub>2</sub>)t/2]</i>. The derivation can come from angle-addition identities or by pairing complex exponentials and taking the real part.</p><p><b>(b)</b> The rapid factor has <i>ω̄=(ω<sub>1</sub>+ω<sub>2</sub>)/2</i>. The signed envelope has angular frequency <i>|Δω|/2</i>, but its negative half-cycle represents a carrier phase reversal rather than negative physical strength.</p><p><b>(c)</b> The positive amplitude magnitude and intensity have maxima twice during a signed-envelope cycle. Therefore <i>f<sub>b</sub>=|Δω|/(2π)=|f<sub>1</sub>-f<sub>2</sub>|</i>, with period <i>1/f<sub>b</sub></i>. This resolves the apparent half-difference conflict.</p><p><b>(d)</b> When <i>ω<sub>1</sub>=ω<sub>2</sub></i>, the envelope becomes constant <i>2A</i> for the chosen in-phase start. Relative phase no longer drifts, so temporal beats disappear; a different fixed initial phase would give another constant resultant amplitude.</p>",
+  "review": "<ul><li><b>(a), 3:</b> 1 point for applying the cosine sum identity with the two phases, 1 point for obtaining <i>2Acos[(ω<sub>1</sub>-ω<sub>2</sub>)t/2]cos[(ω<sub>1</sub>+ω<sub>2</sub>)t/2]</i>, and 1 point for a consistent sign or phase convention.</li><li><b>(b), 3:</b> 1 point for <i>ω̄=(ω<sub>1</sub>+ω<sub>2</sub>)/2</i>, 1 point for signed-envelope rate <i>|Δω|/2</i>, and 1 point for identifying which factor is rapid and what an envelope sign reversal means.</li><li><b>(c), 3:</b> 1 point for converting angular-frequency difference with <i>2π</i>, 1 point for <i>f<sub>b</sub>=|f<sub>1</sub>-f<sub>2</sub>|</i>, and 1 point for explaining that magnitude or intensity has two maxima per signed-envelope cycle.</li><li><b>(d), 3:</b> 1 point for setting <i>ω<sub>1</sub>=ω<sub>2</sub></i>, 1 point for obtaining a constant resultant amplitude such as <i>2A</i> for the stated in-phase start, and 1 point for concluding that temporal beats disappear while a fixed phase offset can change the constant amplitude.</li></ul><p><b>Acceptable alternatives.</b> A complex-phasor derivation earns full credit if the real physical signal and the recurrence of positive strength are stated. A fixed initial phase may be included and should shift the pattern without changing its period.</p><p><b>Common errors.</b> Common errors are calling the mean the beat frequency, reporting <i>|Δω|/2</i> in hertz, omitting the absolute value, or saying a negative signed envelope means negative intensity.</p>"
+ },
+ "FRQ-02": {
+  "page": 19,
+  "why": "<p><b>(a)</b> The absolute difference is <i>6.0 Hz</i>, so candidates are <i>506.0 Hz</i> and <i>518.0 Hz</i>. Beat counting by itself cannot determine the sign of detuning.</p><p><b>(b)</b> Increasing tension raises a string's natural frequency. Because the beat rate falls to zero before rising, the string approached the reference from below. Its initial frequency was therefore <i>506.0 Hz</i>.</p><p><b>(c)</b> Using intervals rather than maxima gives <i>f<sub>b</sub>=24/4.10 s=5.85 Hz</i>. The difference from <i>6.0 Hz</i> is about <i>2.5%</i>, plausible if the stated rate was rounded or the source drifted.</p><p><b>(d)</b> Keep the microphone at one fixed point while recording the time envelope, and record each source separately. Then hold frequencies equal and move the microphone to map spatial nodes. Disabling automatic gain and monitoring generator frequencies are additional valid controls.</p>",
+  "review": "<ul><li><b>(a), 3:</b> 1 point for writing <i>|f<sub>s</sub>-512.0|=6.0 Hz</i>, 1 point for the candidates <i>506.0</i> and <i>518.0 Hz</i>, and 1 point for stating why beat data alone does not choose the sign.</li><li><b>(b), 3:</b> 1 point for noting that increased tension raises string frequency, 1 point for using the initially falling beat rate to infer approach from below, and 1 point for selecting <i>506.0 Hz</i>.</li><li><b>(c), 3:</b> 1 point for treating 24 as intervals, 1 point for <i>24/4.10=5.85 Hz</i>, and 1 point for the approximately <i>2.5%</i> consistency or a defensible uncertainty comment.</li><li><b>(d), 3:</b> 1 point for holding microphone position fixed while recording temporal amplitude, 1 point for a spatial scan or equal-frequency control that maps room nodes, and 1 point for controlling source frequencies, gain, or separate-source responses so the two effects can be distinguished.</li></ul><p><b>Acceptable alternatives.</b> An answer that interprets '24 beats' as 24 maxima must explicitly discuss whether the elapsed interval spans 23 or 24 periods. Any controlled adjustment with a known frequency direction can select the sign.</p><p><b>Common errors.</b> Common errors are choosing one candidate without the tension evidence, assuming louder means higher frequency, counting endpoints as intervals, or moving the detector while claiming to measure only temporal beating.</p>"
+ },
+ "FRQ-03": {
+  "page": 19,
+  "why": "<p><b>(a)</b> Multiplying <i>z=A<sub>1</sub>e<sup>iΦ</sup><sub>1</sub>+A<sub>2</sub>e<sup>iΦ</sup><sub>2</sub></i> by its conjugate gives <i>I=C[A<sub>1</sub><sup>2</sup>+A<sub>2</sub><sup>2</sup>+2A<sub>1</sub>A<sub>2</sub>cosΔΦ]=CA<sup>2</sup>[25+24cosΔΦ]</i>.</p><p><b>(b)</b> Alignment gives <i>I<sub>max</sub>=C(7A)<sup>2</sup>=49CA<sup>2</sup></i>. Opposition gives <i>I<sub>min</sub>=C(A)<sup>2</sup>=CA<sup>2</sup></i>. Their ratio is <i>49</i>, and incomplete cancellation follows from the unequal amplitudes.</p><p><b>(c)</b> Visibility is <i>(49-1)/(49+1)=48/50=0.960</i>. Equivalently, <i>2A<sub>1</sub>A<sub>2</sub>/(A<sub>1</sub><sup>2</sup>+A<sub>2</sub><sup>2</sup>)=24/25</i>.</p><p><b>(d)</b> Rapid phase randomization makes the cosine cross term average toward zero. The detector then reports approximately <i>C(A<sub>1</sub><sup>2</sup>+A<sub>2</sub> <sup>2</sup>)=25CA<sup>2</sup></i>, even though each individual source remains present.</p>",
+  "review": "<ul><li><b>(a), 3:</b> 1 point for forming <i>|z|<sup>2</sup></i> with a cross term, 1 point for <i>I=C[A<sub>1</sub><sup>2</sup>+A<sub>2</sub><sup>2</sup>+2A<sub>1</sub>A<sub>2</sub>cosΔΦ]</i>, and 1 point for the specialized result <i>CA<sup>2</sup>(25+24cosΔΦ)</i>.</li><li><b>(b), 3:</b> 1 point for aligned amplitude <i>7A</i> and <i>I<sub>max</sub>=49CA<sup>2</sup></i>, 1 point for opposed amplitude <i>A</i> and <i>I<sub>min</sub>=CA<sup>2</sup></i>, and 1 point for ratio 49 with incomplete-cancellation interpretation.</li><li><b>(c), 3:</b> 1 point for the visibility definition, 1 point for <i>(49-1)/(49+1)=0.960</i>, and 1 point for an equivalent check using <i>2A<sub>1</sub>A<sub>2</sub>/(A<sub>1</sub> <sup>2</sup>+A<sub>2</sub><sup>2</sup>)=24/25</i>.</li><li><b>(d), 3:</b> 1 point for recognizing that rapid phase randomization averages the cosine cross term to zero, 1 point for the mean <i>25CA<sup>2</sup></i>, and 1 point for explaining that the two self-intensity terms remain.</li></ul><p><b>Acceptable alternatives.</b> Equivalent use of square roots of extrema or a phasor triangle is acceptable. Visibility may be written as a fraction or decimal.</p><p><b>Common errors.</b> Common errors are adding intensities before amplitudes, using <i>A<sub>1</sub>-A<sub>2</sub></i> without squaring, obtaining visibility above one, or claiming phase averaging removes the self-intensity terms.</p>"
+ },
+ "FRQ-04": {
+  "page": 20,
+  "why": "<p><b>(a)</b> The carrier period is <i>33.3 μ s</i> and beat period is <i>66.7 ms</i>. A useful scale separation is <i>33.3 μ s&lt;&lt;τ&lt;&lt;66.7 ms</i>.</p><p><b>(b)</b> For example, <i>τ=1.0 ms</i> covers thirty carrier cycles and only <i>0.015</i> beat period. It strongly reduces carrier ripple while following the envelope with modest smoothing.</p><p><b>(c)</b> A one-second window covers fifteen complete beats. The cross term averages nearly to zero, so the result approaches the sum of separate mean intensities and no beat time structure remains.</p><p><b>(d)</b> The sources need phase coherence over at least a beat period, spatial overlap at the receiver, compatible polarization or mode, comparable amplitudes for contrast, and sufficient detector/electronics bandwidth. Any three with explanation earn credit.</p>",
+  "review": "<ul><li><b>(a), 3:</b> 1 point for carrier period <i>33.3 μ s</i>, 1 point for beat period <i>66.7 ms</i>, and 1 point for the scale choice <i>33.3 μ s&lt;&lt;τ&lt;&lt;66.7 ms</i>.</li><li><b>(b), 3:</b> 1 point for a defensible value such as <i>τ=1.0 ms</i>, 1 point for 30 carrier cycles, and 1 point for only <i>0.015</i> beat period plus the correct smoothing interpretation.</li><li><b>(c), 3:</b> 1 point for recognizing 15 beat periods in one second, 1 point for averaging the cross term to approximately zero, and 1 point for predicting the sum of separate mean intensities with no resolved beat trace.</li><li><b>(d), 3:</b> 1 point each for three explained requirements chosen from coherence time, spatial overlap, compatible polarization or mode, comparable amplitudes, and adequate detector bandwidth.</li></ul><p><b>Acceptable alternatives.</b> Other averaging choices within the two time scales are acceptable when their consequences are quantified. A filter-bandwidth argument may replace direct time-window language.</p><p><b>Common errors.</b> Common errors are reversing the inequalities, setting the window equal to the carrier period, asserting that averaging destroys physical energy, or assuming frequency proximity guarantees coherence and overlap.</p>"
+ },
+ "FRQ-05": {
+  "page": 21,
+  "why": "<p><b>(a)</b> Adding extrema gives <i>2A<sub>c</sub>=16.0 V</i>, so <i>A<sub>c</sub>=8.0 V</i>. The index is <i>(12.0-4.0)/(12.0+4.0)=0.500</i>.</p><p><b>(b)</b> One valid signal is <i>s(t)=8.0[1+0.500cos(2π 2000t)]cos(2π 400000t) V</i>. Other consistent initial phases describe time-shifted records.</p><p><b>(c)</b> There is an <i>8.0 V</i> carrier amplitude at <i>400 kHz</i>, plus sidebands of amplitude <i>mA<sub>c</sub>/2=2.0 V</i> at <i>398</i> and <i>402 kHz</i>.</p><p><b>(d)</b> Because <i>m=0.500&lt;1</i>, the ideal envelope remains positive and does not cross zero. A suitably designed envelope detector should recover the message without overmodulation distortion, though real bandwidth and nonlinearity can add errors.</p>",
+  "review": "<ul><li><b>(a), 3:</b> 1 point for <i>A<sub>c</sub>=(12.0+4.0)/2=8.0 V</i>, 1 point for <i>m=(12.0-4.0)/(12.0+4.0)=0.500</i>, and 1 point for reconstructing both stated extrema from these values.</li><li><b>(b), 3:</b> 1 point for the carrier factor <i>cos(2π 400000t)</i>, 1 point for the envelope <i>8.0[1+0.500cos(2π 2000t)]</i>, and 1 point for units and phases consistent with maxima at <i>t=0</i>.</li><li><b>(c), 3:</b> 1 point for the <i>400 kHz</i> carrier with amplitude <i>8.0 V</i>, 1 point for sidebands at <i>398</i> and <i>402 kHz</i>, and 1 point for amplitude <i>mA<sub>c</sub>/2=2.0 V</i> for each sideband.</li><li><b>(d), 3:</b> 1 point for testing <i>m&lt;1</i>, 1 point for noting the envelope stays positive and does not cross zero, and 1 point for predicting no ideal overmodulation distortion while acknowledging real detector bandwidth or nonlinearity.</li></ul><p><b>Acceptable alternatives.</b> A sine rather than cosine convention earns full credit if the stated phases reproduce the same extrema and frequencies. Peak versus RMS amplitudes must be used consistently.</p><p><b>Common errors.</b> Common errors are taking <i>m=A<sub>min</sub>/A<sub>max</sub></i>, assigning sideband amplitude <i>mA<sub>c</sub></i>, placing sidebands at half the offset, or calling every nonzero modulation overmodulation.</p>"
+ },
+ "FRQ-06": {
+  "page": 21,
+  "why": "<p><b>(a)</b> Each sideband amplitude is <i>mA<sub>c</sub>/2</i>. In a fixed load power scales with amplitude squared, so <i>P<sub>SB</sub>=(m<sup>2</sup>/4)P<sub>c</sub></i>.</p><p><b>(b)</b> Numerically each sideband is <i>(0.36/4)(20.0)=1.80 kW</i>. Total power is <i>20.0+3.60=23.6 kW</i>.</p><p><b>(c)</b> The combined sideband fraction is <i>3.60/23.6=0.1525</i>, or about <i>15.3%</i>. This is distinct from the ratio to carrier power, which is <i>m<sup>2</sup>/2=0.18</i>.</p><p><b>(d)</b> At <i>m=1</i>, sidebands total <i>0.5P<sub>c</sub></i> and total power is <i>1.5P<sub>c</sub></i>, so one third is in sidebands. Suppressing a carrier can devote more transmitted power to information-bearing components when coherent reception is available.</p>",
+  "review": "<ul><li><b>(a), 3:</b> 1 point for sideband amplitude <i>mA<sub>c</sub>/2</i>, 1 point for squaring the amplitude ratio in a common load, and 1 point for <i>P<sub>SB</sub>=m<sup>2</sup>P<sub>c</sub>/4</i> for each sideband.</li><li><b>(b), 3:</b> 1 point for <i>m<sup>2</sup>/4=0.09</i>, 1 point for <i>1.80 kW</i> in each sideband, and 1 point for total power <i>20.0+2(1.80)=23.6 kW</i>.</li><li><b>(c), 3:</b> 1 point for adding both sidebands to <i>3.60 kW</i>, 1 point for dividing by total rather than carrier power, and 1 point for <i>3.60/23.6=0.1525</i>, or <i>15.3%</i>.</li><li><b>(d), 3:</b> 1 point for total sideband power <i>0.5P<sub>c</sub></i> at <i>m=1</i>, 1 point for the fraction <i>0.5/1.5=1/3</i>, and 1 point for explaining that suppressing a non-information-bearing carrier can redirect transmitted power when coherent reception is available.</li></ul><p><b>Acceptable alternatives.</b> Any normalization that begins from a stated sinusoid power formula is acceptable. Small rounding differences earn full credit.</p><p><b>Common errors.</b> Common errors are using amplitude ratios directly as power ratios, counting only one sideband, dividing by carrier power when total-power fraction is requested, or claiming the carrier violates energy conservation.</p>"
+ },
+ "FRQ-07": {
+  "page": 22,
+  "why": "<p><b>(a)</b> The upper and lower translated copies extend from <i>1.000 MHz-6.0 kHz=0.994 MHz</i> through <i>1.006 MHz</i>, with a carrier at the center. The low message cutoff creates details inside that span but not its outer edges.</p><p><b>(b)</b> The ideal double-sideband span is <i>12.0 kHz</i>. Real allocations may add guard space for filters and unwanted emissions.</p><p><b>(c)</b> The carriers are only <i>9 kHz</i> apart, less than the <i>12 kHz</i> combined edge-to-edge requirement for adjacent equal bands. Their ideal sidebands overlap by about <i>3 kHz</i>.</p><p><b>(d)</b> A single sideband occupies roughly the message bandwidth, about <i>6 kHz</i> in this simplified estimate, so nine-kilohertz separation could avoid ideal overlap. The receiver needs a local carrier/reference and appropriate demodulation to restore baseband.</p>",
+  "review": "<ul><li><b>(a), 3:</b> 1 point for translating the <i>6.0 kHz</i> upper message edge below the carrier, 1 point for the upper translated edge, and 1 point for the outer occupied span <i>0.994</i> to <i>1.006 MHz</i> while recognizing the <i>0.30 kHz</i> inner cutoff.</li><li><b>(b), 3:</b> 1 point for using both sides of the carrier, 1 point for <i>2(6.0)=12.0 kHz</i> outer bandwidth, and 1 point for distinguishing this allocation span from the separate <i>5.7 kHz</i> occupied widths when the lower cutoff is honored.</li><li><b>(c), 3:</b> 1 point for comparing the <i>9 kHz</i> carrier separation with the two <i>6 kHz</i> half-bandwidths, 1 point for concluding that the double-sideband spectra overlap, and 1 point for the approximately <i>3 kHz</i> overlap.</li><li><b>(d), 3:</b> 1 point for reducing one station to roughly one message-band width, 1 point for concluding that ideal nine-kilohertz spacing can then avoid overlap with an appropriate sideband choice, and 1 point for requiring a receiver reference or coherent demodulator.</li></ul><p><b>Acceptable alternatives.</b> A careful answer may quote occupied width as <i>5.7 kHz</i> per side when honoring the nonzero lower message cutoff, provided outer-edge and allocation reasoning is explicit.</p><p><b>Common errors.</b> Common errors are placing baseband components near zero instead of around the carrier, calling the center frequency a bandwidth, forgetting the lower sideband, or claiming single-sideband works without a compatible receiver.</p>"
+ },
+ "FRQ-08": {
+  "page": 23,
+  "why": "<p><b>(a)</b> Product-to-sum gives <i>s=(M/2)cos[(ω<sub>c</sub>+ω<sub>m</sub>)t]+(M/2)cos[(ω<sub>c</sub>-ω<sub>m</sub>)t]</i>. There is no separate carrier line.</p><p><b>(b)</b> The mixer output is <i>2Mcosω<sub>m</sub>tcos<sup>2</sup>ω<sub>c</sub>t=Mcosω<sub>m</sub>t[1+cos(2ω<sub>c</sub>t)]</i>, using <i>2cos<sup>2</sup>θ=1+cos2θ</i>.</p><p><b>(c)</b> The low-pass filter rejects the term near <i>2ω<sub>c</sub></i> and retains <i>Mcosω<sub>m</sub>t</i>, exactly the baseband message under ideal phase alignment.</p><p><b>(d)</b> A frequency error makes the reference phase drift, causing a changing amplitude/phase or frequency offset in the recovered signal. It can produce audible pitch shift for single-sideband reception and shows why synchronization matters.</p>",
+  "review": "<ul><li><b>(a), 3:</b> 1 point for applying product-to-sum, 1 point for lines at <i>ω<sub>c</sub>±ω<sub>m</sub></i>, and 1 point for amplitude <i>M/2</i> per sideband with no separate carrier line.</li><li><b>(b), 3:</b> 1 point for multiplying by the stated <i>2cosω<sub>c</sub>t</i>, 1 point for using <i>2cos<sup>2</sup>ω<sub>c</sub>t=1+cos2ω<sub>c</sub>t</i>, and 1 point for <i>Mcosω<sub>m</sub>t[1+cos2ω<sub>c</sub>t]</i>.</li><li><b>(c), 3:</b> 1 point for identifying the term near <i>2ω<sub>c</sub></i>, 1 point for rejecting it with the low-pass filter, and 1 point for retaining exactly <i>Mcosω<sub>m</sub>t</i> under ideal phase alignment.</li><li><b>(d), 3:</b> 1 point for recognizing a steadily drifting reference phase from frequency error, 1 point for predicting recovered amplitude, phase, or pitch error, and 1 point for explaining why coherent synchronization is required.</li></ul><p><b>Acceptable alternatives.</b> Complex-exponential mixing is fully acceptable. A constant phase error may be discussed separately; it scales or rotates the recovered quadrature rather than causing continuing drift.</p><p><b>Common errors.</b> Common errors are adding rather than multiplying in the receiver, filtering out the baseband instead of the doubled carrier, inventing a transmitted carrier line, or saying oscillator error has no effect.</p>"
+ },
+ "FRQ-09": {
+  "page": 23,
+  "why": "<p><b>(a)</b> The sum is <i>2cos[(Δ k x-Δω t)/2]cos(k̄x-ω̄ t)</i>, where bars denote means and deltas denote consistently ordered differences.</p><p><b>(b)</b> A point of constant envelope phase satisfies <i>Δ k x-Δω t=constant</i>. Differentiation gives <i>v<sub>env</sub>=dx/dt=Δω/Δ k</i>.</p><p><b>(c)</b> The rapid phase satisfies <i>k̄x-ω̄ t=constant</i>, so its speed is approximately <i>ω̄/k̄</i>, close to <i>ω/k</i> at the center.</p><p><b>(d)</b> The two components must be close enough that the difference quotient approaches a derivative and a single local dispersion slope represents the packet. The medium should be sufficiently linear and the packet sufficiently narrow and weakly distorted.</p>",
+  "review": "<ul><li><b>(a), 3:</b> 1 point for defining consistent means and differences, 1 point for the envelope <i>cos[(Δ kx-Δω t)/2]</i>, and 1 point for the carrier <i>cos(k̄x-ω̄ t)</i> with the overall factor two.</li><li><b>(b), 3:</b> 1 point for holding envelope phase constant, 1 point for differentiating <i>Δ kx-Δω t=constant</i>, and 1 point for <i>v<sub>env</sub>=Δω/Δ k</i> with correct direction and units.</li><li><b>(c), 3:</b> 1 point for holding the rapid phase constant, 1 point for <i>v<sub>p</sub>≈ω̄/k̄</i>, and 1 point for distinguishing this ratio from the envelope difference quotient.</li><li><b>(d), 3:</b> 1 point for requiring nearby components or narrow bandwidth, 1 point for taking the limit to <i>dω/dk</i>, and 1 point for stating linear-medium and weak-distortion assumptions that allow a single local slope to represent the packet.</li></ul><p><b>Acceptable alternatives.</b> Opposite sign conventions for traveling phase are acceptable if every velocity direction follows consistently. A graph-based derivation earns full credit.</p><p><b>Common errors.</b> Common errors are inverting the difference quotient, pairing inconsistent delta signs, identifying mean ratio as group speed, or applying a derivative interpretation to widely separated components without qualification.</p>"
+ },
+ "FRQ-10": {
+  "page": 24,
+  "why": "<p><b>(a)</b> The phase speed is <i>v<sub>p</sub>=ω/k=c+α k<sub>0</sub></i>. The group speed is <i>v<sub>g</sub>=dω/dk=c+2α k<sub>0</sub></i>.</p><p><b>(b)</b> Their difference is <i>v<sub>g</sub>-v<sub>p</sub>=α k<sub>0</sub></i>, positive when <i>α&gt;0</i> and <i>k<sub>0</sub>&gt;0</i>. The narrow envelope then advances faster than the carrier crests in this model.</p><p><b>(c)</b> The curvature is <i>d<sup>2</sup>ω/dk<sup>2</sup>=2α</i>. A packet with finite wave-number width contains different group velocities and therefore spreads or chirps; greater <i>|α|</i> increases the effect.</p><p><b>(d)</b> As <i>α→0</i>, both speeds reduce to <i>c</i> and curvature vanishes. Because <i>α k</i> is a speed, <i>α</i> has units <i>m<sup>2</sup> s<sup>−1</sup></i>.</p>",
+  "review": "<ul><li><b>(a), 3:</b> 1 point for <i>v<sub>p</sub>=ω/k</i>, 1 point for <i>v<sub>p</sub>(k<sub>0</sub>)=c+α k<sub>0</sub></i>, and 1 point for differentiating to <i>v<sub>g</sub>(k<sub>0</sub>)=c+2α k<sub>0</sub></i>.</li><li><b>(b), 3:</b> 1 point for subtracting the two speeds, 1 point for <i>v<sub>g</sub>-v<sub>p</sub>=α k<sub>0</sub></i>, and 1 point for interpreting its positive sign as the envelope advancing faster than crests when <i>α,k<sub>0</sub>&gt;0</i>.</li><li><b>(c), 3:</b> 1 point for <i>ω''=2α</i>, 1 point for connecting nonzero curvature to a spread of group velocities, and 1 point for predicting spreading or chirp whose scale grows with <i>|α|</i> and spectral width.</li><li><b>(d), 3:</b> 1 point for recovering <i>v<sub>p</sub>=v<sub>g</sub>=c</i> as <i>α→0</i>, 1 point for zero curvature in that limit, and 1 point for deriving <i>[α]=m<sup>2</sup> s<sup>−1</sup></i> from <i>α k<sup>2</sup></i>.</li></ul><p><b>Acceptable alternatives.</b> A Taylor-expansion description of packet evolution is acceptable. Directional signs may differ for negative central wave number if interpreted consistently.</p><p><b>Common errors.</b> Common errors are differentiating <i>k<sup>2</sup></i> without the factor two, assigning curvature as group speed, claiming nonzero curvature leaves the packet unchanged, or giving speed units to <i>α</i>.</p>"
+ },
+ "FRQ-11": {
+  "page": 24,
+  "why": "<p><b>(a)</b> Factoring gives <i>k=(ω/c)(1-a/ω<sup>2</sup>)</i>, so <i>v<sub>p</sub>=ω/k=c/(1-a/ω<sup>2</sup>)</i>, which exceeds <i>c</i> for the stated positive small ratio.</p><p><b>(b)</b> Differentiation yields <i>dk/dω=(1/c)(1+a/ω<sup>2</sup>)</i>. Therefore <i>v<sub>g</sub>=dω/dk=c/(1+a/ω<sup>2</sup>)</i>, below <i>c</i>.</p><p><b>(c)</b> Numerically <i>v<sub>p</sub>/c=1/0.98=1.0204</i>, while <i>v<sub>g</sub>/c=1/1.02=0.9804</i>. The deviations are similar in magnitude but opposite around one to first order.</p><p><b>(d)</b> The phase crest is not a localized message; the slow modulation travels subluminally in this approximation. The model neglects full resonant dispersion, absorption, finite bandwidth, and microscopic detail, so it should not be extrapolated broadly.</p>",
+  "review": "<ul><li><b>(a), 3:</b> 1 point for factoring <i>k=(ω/c)(1-a/ω<sup>2</sup>)</i>, 1 point for <i>v<sub>p</sub>=ω/k=c/(1-a/ω<sup>2</sup>)</i>, and 1 point for recognizing that the stated positive ratio makes this phase speed exceed <i>c</i>.</li><li><b>(b), 3:</b> 1 point for differentiating the inverse-frequency term with the correct sign, 1 point for <i>dk/dω=(1/c)(1+a/ω<sup>2</sup>)</i>, and 1 point for inverting to <i>v<sub>g</sub>=c/(1+a/ω<sup>2</sup>)</i>.</li><li><b>(c), 3:</b> 1 point for <i>v<sub>p</sub>/c=1/0.98=1.0204</i>, 1 point for <i>v<sub>g</sub>/c=1/1.02=0.9804</i>, and 1 point for the correct above/below-<i>c</i> comparison or first-order check.</li><li><b>(d), 3:</b> 1 point for distinguishing an extended phase crest from a localized signal, 1 point for identifying the subluminal group result in this approximation, and 1 point for a valid limitation such as absorption, resonances, finite bandwidth, or breakdown of the simplified model.</li></ul><p><b>Acceptable alternatives.</b> A first-order approximation <i>v<sub>p</sub>/c≈1+0.020</i>, <i>v<sub>g</sub>/c≈1-0.020</i> earns credit when identified as approximate.</p><p><b>Common errors.</b> Common errors are failing to differentiate the inverse-frequency term's sign, using <i>dk/dω</i> as a speed without inversion, or declaring any superluminal phase velocity a causal violation.</p>"
+ },
+ "FRQ-12": {
+  "page": 25,
+  "why": "<p><b>(a)</b> Using <i>Δ x~1/Δ k</i> gives an order-of-magnitude width of <i>2.0 m</i>. Numerical factors depend on the exact width convention and Fourier normalization.</p><p><b>(b)</b> Halving <i>Δ k</i> to <i>0.25 m<sup>−1</sup></i> approximately doubles the packet width to <i>4.0 m</i>. Narrower spectrum means broader spatial envelope.</p><p><b>(c)</b> Here <i>ω''=2α</i>, so the group-speed spread is of order <i>2|α|Δ k=|α|</i> in speed units for the original width. After time <i>t</i>, this contributes a width change of order <i>|α|t</i>.</p><p><b>(d)</b> An exact wave number produces one sinusoid of unlimited extent and constant amplitude magnitude. Localization requires many wave numbers to cancel outside a chosen region, so zero spectral width and finite spatial width are incompatible.</p>",
+  "review": "<ul><li><b>(a), 3:</b> 1 point for the reciprocal-width relation <i>Δ x~1/Δ k</i>, 1 point for <i>1/0.50=2.0 m</i>, and 1 point for identifying this as convention-dependent order-of-magnitude width rather than an exact universal equality.</li><li><b>(b), 3:</b> 1 point for the new <i>Δ k=0.25 m<sup>−1</sup></i>, 1 point for the doubled width <i>4.0 m</i>, and 1 point for the inverse localization interpretation.</li><li><b>(c), 3:</b> 1 point for <i>ω''=2α</i>, 1 point for <i>Δ v<sub>g</sub>~2|α|(0.50)=|α|</i>, and 1 point for the corresponding order-of-magnitude width growth <i>|α|t</i> with correct units.</li><li><b>(d), 3:</b> 1 point for linking exact monochromaticity to <i>Δ k=0</i>, 1 point for recognizing an unlimited plane wave or constant-magnitude spatial state, and 1 point for explaining that finite localization requires interference among multiple wave numbers.</li></ul><p><b>Acceptable alternatives.</b> Any clearly defined Gaussian standard-deviation convention, including a factor of one half, is acceptable when used consistently. Qualitative reciprocal reasoning earns most credit in part (a).</p><p><b>Common errors.</b> Common errors are asserting widths are directly proportional, treating the estimate as an exact equality without convention, confusing central wave number with spread, or claiming a single crest localizes a plane wave.</p>"
+ },
+ "FRQ-13": {
+  "page": 26,
+  "why": "<p><b>(a)</b> From <i>pc/E=√(1-(mc<sup>2</sup>/E)<sup>2</sup>)=√(1-9/25)=4/5</i>. Therefore <i>v/c=pc/E=0.800</i>, consistent with <i>γ=5/3</i>.</p><p><b>(b)</b> Quantum substitution gives <i>ω<sup>2</sup>=c<sup>2</sup>k<sup>2</sup>+m<sup>2</sup>c<sup>4</sup>/</i>ℏ<i><sup>2</sup></i>. Differentiating yields <i>2ω dω/dk=2c<sup>2</sup>k</i>, hence <i>v<sub>g</sub>=c<sup>2</sup>k/ω=c<sup>2</sup>p/E=0.800c</i>.</p><p><b>(c)</b> The phase velocity is <i>v<sub>p</sub>=ω/k=E/p=c/(pc/E)=1.25c</i>. Multiplying by <i>0.800c</i> gives <i>c<sup>2</sup></i>.</p><p><b>(d)</b> A single plane wave has constant <i>|ψ|<sup>2</sup></i>, so no position has greater probability. Localizing requires a superposition of momenta whose amplitudes reinforce in a finite region.</p>",
+  "review": "<ul><li><b>(a), 3:</b> 1 point for using <i>pc/E=√(1-(mc<sup>2</sup>/E)<sup>2</sup>)</i>, 1 point for obtaining <i>4/5</i>, and 1 point for identifying <i>v/c=0.800</i> or <i>γ=5/3</i>.</li><li><b>(b), 3:</b> 1 point for the quantum dispersion <i>ω<sup>2</sup>=c<sup>2</sup>k<sup>2</sup>+m<sup>2</sup>c<sup>4</sup>/</i>ℏ<i><sup>2</sup></i>, 1 point for differentiating it, and 1 point for <i>v<sub>g</sub>=c<sup>2</sup>k/ω=c<sup>2</sup>p/E=0.800c</i>.</li><li><b>(c), 3:</b> 1 point for <i>v<sub>p</sub>=ω/k=E/p</i>, 1 point for <i>v<sub>p</sub>/c=1.25</i>, and 1 point for explicitly verifying <i>(1.25c)(0.800c)=c<sup>2</sup></i>.</li><li><b>(d), 3:</b> 1 point for calculating or stating constant <i>|ψ|<sup>2</sup></i> for one plane wave, 1 point for rejecting phase crests as probability maxima, and 1 point for requiring a momentum superposition to localize probability.</li></ul><p><b>Acceptable alternatives.</b> Equivalent work through <i>γ</i> and relativistic momentum is acceptable. The positive-frequency branch is assumed; sign conventions for plane-wave phase do not change speed magnitudes.</p><p><b>Common errors.</b> Common errors are using kinetic instead of total energy, identifying phase speed with particle speed, taking <i>|ψ|</i> rather than <i>|ψ|<sup>2</sup></i> as probability density, or treating a phase crest as a particle trajectory.</p>"
+ },
+ "FRQ-14": {
+  "page": 26,
+  "why": "<p><b>(a)</b> Write <i>E=mc<sup>2</sup>√(1+p<sup>2</sup>/(m<sup>2</sup>c<sup>2</sup>))</i>. Using <i>√(1+ε)≈1+ε/2</i> gives <i>E≈ mc<sup>2</sup>+p<sup>2</sup>/(2m)</i>.</p><p><b>(b)</b> The rest term supplies a common angular frequency <i>mc<sup>2</sup>/</i>ℏ. After factoring out that phase, the dynamical dispersion is <i>ω<sub>kin</sub>=</i>ℏ <i>k<sup>2</sup>/(2m)</i>.</p><p><b>(c)</b> Differentiation gives <i>v<sub>g</sub>=</i>ℏ <i>k/m=p/m</i>, the nonrelativistic particle speed. Curvature is <i>d<sup>2</sup>ω/dk<sup>2</sup>=</i>ℏ<i>/m</i>, nonzero and positive.</p><p><b>(d)</b> Different momenta therefore have different group velocities, so a free localized packet spreads. Making position initially narrower requires a broader wave-number and momentum distribution, increasing the range of velocities and typically speeding spreading.</p>",
+  "review": "<ul><li><b>(a), 3:</b> 1 point for writing <i>E=mc<sup>2</sup>√(1+p<sup>2</sup>/(m<sup>2</sup>c<sup>2</sup>))</i>, 1 point for a valid binomial expansion, and 1 point for <i>E≈ mc<sup>2</sup>+p<sup>2</sup>/(2m)</i>.</li><li><b>(b), 3:</b> 1 point for identifying the removable common rest-energy phase, 1 point for substituting <i>p=</i>ℏ <i>k</i>, and 1 point for <i>ω<sub>kin</sub>=</i>ℏ <i>k<sup>2</sup>/(2m)</i>.</li><li><b>(c), 3:</b> 1 point for <i>v<sub>g</sub>=dω/dk=</i>ℏ <i>k/m=p/m</i>, 1 point for <i>ω''=</i>ℏ<i>/m</i>, and 1 point for noting the nonzero positive curvature.</li><li><b>(d), 3:</b> 1 point for connecting curvature to differing component velocities, 1 point for predicting free-packet spreading, and 1 point for explaining that narrower position requires broader <i>k</i> or momentum and therefore a wider velocity range.</li></ul><p><b>Acceptable alternatives.</b> A derivation using the binomial series or direct expansion of the energy-momentum relation is acceptable. Global rest-energy phase may be retained if its lack of effect on probability is explained.</p><p><b>Common errors.</b> Common errors are dropping rest energy before expanding without explanation, finding group velocity ℏ<i>/m</i> instead of ℏ <i>k/m</i>, claiming nonzero curvature leaves shape fixed, or treating width tradeoff as detector malfunction.</p>"
+ },
+ "FRQ-15": {
+  "page": 27,
+  "why": "<p><b>(a)</b> The equation is ∇ <i><sup>2</sup>u=(1/c<sup>2</sup>)∂<sup>2</sup>u/∂ t<sup>2</sup></i>, with ∇ <i><sup>2</sup>=∂<sub>x</sub><sup>2</sup>+∂<sub>y</sub><sup>2</sup>+∂<sub>z</sub><sup>2</sup></i>.</p><p><b>(b)</b> The Laplacian gives <i>-|</i> <b><i>k</i></b> <i>|<sup>2</sup>u</i>, and the time derivative gives <i>-ω<sup>2</sup>u</i>. Cancelling <i>-u</i> yields <i>ω<sup>2</sup>=c<sup>2</sup>|</i> <b><i>k</i></b> <i>|<sup>2</sup></i>.</p><p><b>(c)</b> The magnitude is <i>√(4+4+1)=3 m<sup>−1</sup></i>. Thus <i>λ=2π/3=2.094 m</i>, <i>ω=900 rad s<sup>−1</sup></i>, and <i>f=143.2 Hz</i>.</p><p><b>(d)</b> Constant-phase wavefronts are planes perpendicular to <b><i>k</i></b>. With phase <b><i>k</i></b> <i>·</i> <b><i>r</i></b> <i>-ω t</i>, they move in the <i>(2,-2,1)</i> direction at speed <i>c</i>.</p>",
+  "review": "<ul><li><b>(a), 3:</b> 1 point for ∇ <i><sup>2</sup>u=c<sup>−2</sup>u<sub>tt</sub></i>, 1 point for expanding the Laplacian into three second spatial derivatives, and 1 point for using the stated uniform scalar wave speed consistently.</li><li><b>(b), 3:</b> 1 point for ∇ <i><sup>2</sup>u=-|</i> <b><i>k</i></b> <i>|<sup>2</sup>u</i>, 1 point for <i>u<sub>tt</sub>=-ω<sup>2</sup>u</i>, and 1 point for <i>ω<sup>2</sup>=c<sup>2</sup>|</i> <b><i>k</i></b> <i>|<sup>2</sup></i>.</li><li><b>(c), 3:</b> 1 point for <i>|</i> <b><i>k</i></b> <i>|=√(2<sup>2</sup>+(-2)<sup>2</sup>+1<sup>2</sup>)=3.00 m<sup>−1</sup></i>, 1 point for <i>λ=2π/3=2.094 m</i>, and 1 point for <i>ω=900 rad s<sup>−1</sup></i> and <i>f=143.2 Hz</i>.</li><li><b>(d), 3:</b> 1 point for constant-phase planes perpendicular to <b><i>k</i></b>, 1 point for propagation along <i>(2,-2,1)</i> under the stated phase convention, and 1 point for speed <i>300 m s<sup>−1</sup></i> or the corresponding unit-vector description.</li></ul><p><b>Acceptable alternatives.</b> The opposite global phase convention is acceptable if the stated propagation direction follows from it. Rounded numerical values with correct units earn full credit.</p><p><b>Common errors.</b> Common errors are summing wave-vector components before squaring, omitting the square root, treating <i>k</i> as cycles per metre rather than radians per metre, or saying wavefronts are parallel to <b><i>k</i></b>.</p>"
+ },
+ "FRQ-16": {
+  "page": 28,
+  "why": "<p><b>(a)</b> Substitution of <i>e<sup>i(</sup></i> <b><i><sup>k</sup></i></b> <i><sup>·</sup></i> <b><i><sup>r</sup></i></b> <i><sup>−ω t)</sup></i> gives <i>-k<sup>2</sup>+ω<sup>2</sup>/c<sup>2</sup>=m<sup>2</sup>c<sup>2</sup>/</i>ℏ<i><sup>2</sup></i>, or <i>ω<sup>2</sup>=c<sup>2</sup>k<sup>2</sup>+m<sup>2</sup>c<sup>4</sup>/</i>ℏ<i><sup>2</sup></i>.</p><p><b>(b)</b> When <i>m=0</i>, the constant term vanishes and <i>ω=c|</i> <b><i>k</i></b> <i>|</i> on the positive branch, the ordinary nondispersive relation.</p><p><b>(c)</b> The phase velocity is <i>v<sub>p</sub>=ω/k</i>. Differentiation gives <i>v<sub>g</sub>=c<sup>2</sup>k/ω</i>, and their product is <i>c<sup>2</sup></i> for nonzero <i>k</i>.</p><p><b>(d)</b> Because every term is linear in <i>φ</i>, any constant linear combination of solutions is another solution, allowing packets. Modern interpretation treats this as a scalar-field equation and requires care about probability density, negative-frequency solutions, spin, and interactions.</p>",
+  "review": "<ul><li><b>(a), 3:</b> 1 point for substituting the plane wave into both differential terms, 1 point for <i>-k<sup>2</sup>+ω<sup>2</sup>/c<sup>2</sup>=m<sup>2</sup>c<sup>2</sup>/</i>ℏ<i><sup>2</sup></i>, and 1 point for the rearranged dispersion <i>ω<sup>2</sup>=c<sup>2</sup>k<sup>2</sup>+m<sup>2</sup>c<sup>4</sup>/</i>ℏ<i><sup>2</sup></i>.</li><li><b>(b), 3:</b> 1 point for setting <i>m=0</i>, 1 point for selecting the positive branch <i>ω=c|</i> <b><i>k</i></b> <i>|</i>, and 1 point for identifying the ordinary nondispersive wave limit.</li><li><b>(c), 3:</b> 1 point for <i>v<sub>p</sub>=ω/k</i>, 1 point for differentiating the positive branch to <i>v<sub>g</sub>=c<sup>2</sup>k/ω</i>, and 1 point for checking <i>v<sub>p</sub>v<sub>g</sub>=c<sup>2</sup></i> for nonzero <i>k</i>.</li><li><b>(d), 3:</b> 1 point for noting that the equation is linear in <i>φ</i>, 1 point for stating that constant linear combinations remain solutions and allow packets, and 1 point for a valid qualification involving scalar-field interpretation, negative-frequency branches, spin, probability, or interactions.</li></ul><p><b>Acceptable alternatives.</b> Sign-rearranged forms of the equation and dispersion relation earn full credit when internally consistent. Only one accurate modern qualification is required.</p><p><b>Common errors.</b> Common errors are losing the mass term's dimensions, taking a square root without choosing a branch, calling the equation nonlinear because it contains second derivatives, or claiming it fully describes every particle.</p>"
+ },
+ "FRQ-17": {
+  "page": 28,
+  "why": "<p><b>(a)</b> With <i>x=y</i>, coupling terms vanish and <i>(d²(x)/dt²)=-ω<sub>0</sub><sup>2</sup>x</i>. Thus the symmetric in-phase frequency is <i>ω<sub>-</sub>=ω<sub>0</sub></i>.</p><p><b>(b)</b> With <i>y=-x</i>, <i>x-y=2x</i>, so <i>(d²(x)/dt²)=-(ω<sub>0</sub><sup>2</sup>+2κ)x</i>. The antisymmetric frequency is <i>ω<sub>+</sub>=√(ω<sub>0</sub><sup>2</sup>+2κ)</i>.</p><p><b>(c)</b> Opposite motion stretches and compresses the connecting spring, adding restoring force to gravity. Greater stiffness per inertia raises the natural frequency. In-phase motion leaves the spring approximately unstretched.</p><p><b>(d)</b> Define <i>q<sub>+</sub>=(x+y)/√(2)</i> and <i>q<sub>-</sub>=(x-y)/√(2)</i>, with labels chosen carefully. Their equations separate into harmonic oscillators at <i>ω<sub>0</sub></i> and <i>√(ω<sub>0</sub><sup>2</sup>+2κ)</i>.</p>",
+  "review": "<ul><li><b>(a), 3:</b> 1 point for substituting <i>x=y</i>, 1 point for showing both coupling terms vanish, and 1 point for <i>ω<sub>-</sub>=ω<sub>0</sub></i> with the in-phase mode identified.</li><li><b>(b), 3:</b> 1 point for substituting <i>y=-x</i>, 1 point for obtaining the doubled relative displacement, and 1 point for <i>ω<sub>+</sub>=√(ω<sub>0</sub><sup>2</sup>+2κ)</i> with the antisymmetric mode identified.</li><li><b>(c), 3:</b> 1 point for noting that in-phase motion leaves the spring unstretched, 1 point for explaining that opposite motion adds spring restoring force, and 1 point for connecting greater effective stiffness to the higher antisymmetric frequency.</li><li><b>(d), 3:</b> 1 point for a sum coordinate such as <i>(x+y)/√(2)</i>, 1 point for a difference coordinate such as <i>(x-y)/√(2)</i>, and 1 point for stating that they obey independent equations at the two modal frequencies.</li></ul><p><b>Acceptable alternatives.</b> Unnormalized coordinates <i>x+y</i> and <i>x-y</i> are acceptable. Swapped plus/minus labels earn credit when mode shapes and frequencies remain clear.</p><p><b>Common errors.</b> Common errors are assuming coupling raises both frequencies equally, setting one coordinate to zero as a normal mode, missing the factor two in relative spring extension, or confusing coordinate labels with physical signs.</p>"
+ },
+ "FRQ-18": {
+  "page": 29,
+  "why": "<p><b>(a)</b> One choice is <i>x<sub>1</sub>=Acos2π f<sub>-</sub>t+Acos2π f<sub>+</sub>t</i> and <i>x<sub>2</sub>=Acos2π f<sub>-</sub>t-Acos2π f<sub>+</sub>t</i>, with initial signs or time origin adjusted to place excitation in the desired oscillator.</p><p><b>(b)</b> Complete transfer occurs after half a relative-phase cycle: <i>t=1/[2(0.08 Hz)]=6.25 s</i>. At that time the modal relative phase is <i>π</i>.</p><p><b>(c)</b> The original modal alignment returns after <i>1/0.08 Hz=12.5 s</i>. This is the full beat recurrence of the physical excitation pattern.</p><p><b>(d)</b> The ideal modes keep constant total energy; destructive superposition hides motion in one coordinate while constructive superposition builds it in the other. Weak damping makes the overall envelope decay and prevents perfectly complete repeated returns.</p>",
+  "review": "<ul><li><b>(a), 3:</b> 1 point for superposing the <i>2.00</i> and <i>2.08 Hz</i> modes with equal amplitudes, 1 point for opposite modal signs in the second coordinate, and 1 point for verifying that the chosen phases initially excite only oscillator 1.</li><li><b>(b), 3:</b> 1 point for the splitting <i>Δ f=0.08 Hz</i>, 1 point for requiring relative phase <i>π</i>, and 1 point for <i>t=1/(2Δ f)=6.25 s</i>.</li><li><b>(c), 3:</b> 1 point for requiring a full <i>2π</i> relative-phase return, 1 point for <i>t=1/Δ f</i>, and 1 point for <i>12.5 s</i> with correct distinction from first transfer.</li><li><b>(d), 3:</b> 1 point for conservation of total ideal modal energy, 1 point for explaining coordinate cancellation and reinforcement as reversible transfer, and 1 point for predicting a decaying overall envelope and imperfect recurrences with weak damping.</li></ul><p><b>Acceptable alternatives.</b> Sine/cosine phase choices and interchange of oscillator labels are acceptable. Energy-transfer reasoning without explicit coordinate formulas can earn partial credit if timing is correct.</p><p><b>Common errors.</b> Common errors are using the average-frequency period, confusing first transfer with full recurrence, calling coherent transfer irreversible heat loss, or claiming damping changes only the beat rate while leaving total amplitude fixed.</p>"
+ },
+ "FRQ-19": {
+  "page": 30,
+  "why": "<p><b>(a)</b> Use two low-volume oscillators or phone generators, speakers, a fixed microphone, and recording software. Vary frequency difference and amplitude ratio independently; measure envelope timing, waveform voltage, and separate-source spectra while controlling position and gain.</p><p><b>(b)</b> Fit or smooth a squared/analytic-envelope proxy after calibrating the microphone response. Compare measured recurrence with <i>|f<sub>1</sub>-f<sub>2</sub>|</i>, and compare extrema with <i>(A<sub>1</sub>± A<sub>2</sub>)<sup>2</sup></i>. Repeat trials, time many intervals, and propagate frequency and timing uncertainty.</p><p><b>(c)</b> Generate <i>[1+mcos2π f<sub>m</sub>t]cos2π f<sub>c</sub>t</i> with an integer-cycle record. A Fourier transform should show <i>f<sub>c</sub></i> and <i>f<sub>c</sub>± f<sub>m</sub></i> with sideband-to-carrier amplitude <i>m/2</i>. Vary record length or window to distinguish leakage from physical lines.</p><p><b>(d)</b> Construct a Gaussian spectrum and evolve every component under a specified <i>ω(k)</i>. Track centroid and envelope peak, compare with <i>dω/dk</i>, refine sampling and bandwidth, and verify the linear-dispersion limit. Interpret the result as group motion only if distortion is small and estimates converge.</p>",
+  "review": "<ul><li><b>(a), 3:</b> 1 point for two safe low-volume sources plus a fixed calibrated receiver, 1 point for independently varying frequency difference and amplitude ratio, and 1 point for recording envelope timing, waveform amplitude, and separate-source spectra while controlling position and gain.</li><li><b>(b), 3:</b> 1 point for testing recurrence against <i>|f<sub>1</sub>-f<sub>2</sub>|</i>, 1 point for testing extrema against <i>(A<sub>1</sub>± A<sub>2</sub>)<sup>2</sup></i>, and 1 point for repeated multi-interval timing with calibration or uncertainty treatment.</li><li><b>(c), 3:</b> 1 point for constructing <i>[1+mcos2π f<sub>m</sub>t]cos2π f<sub>c</sub>t</i>, 1 point for predicting lines at <i>f<sub>c</sub></i> and <i>f<sub>c</sub>± f<sub>m</sub></i> with sideband ratio <i>m/2</i>, and 1 point for a Fourier-analysis control that distinguishes leakage or windowing from physical sidebands.</li><li><b>(d), 3:</b> 1 point for evolving a narrow Gaussian spectrum under a stated <i>ω(k)</i>, 1 point for comparing a converged envelope or centroid speed with <i>dω/dk</i>, and 1 point for bandwidth, sampling, uncertainty, and weak-distortion checks needed before calling the result group velocity.</li></ul><p><b>Acceptable alternatives.</b> Equivalent hardware wave-tank, transmission-line, or optical simulations are acceptable with safety, calibration, and comparable controls. Analysis may use time-domain fitting or spectral methods.</p><p><b>Common errors.</b> Common errors are changing frequency and amplitude together without controls, treating microphone voltage as calibrated intensity without qualification, mistaking spectral leakage for sidebands, or measuring a reshaped peak and calling it causal velocity automatically.</p>"
+ },
+ "FRQ-20": {
+  "page": 30,
+  "why": "<p><b>(a)</b> The signed envelope cosine contains half the angular-frequency difference, but its magnitude and intensity maxima recur twice per signed cycle. The observed beat rate is the full ordinary-frequency difference <i>|f<sub>1</sub>-f<sub>2</sub>|</i>.</p><p><b>(b)</b> Single-tone AM expands into a carrier and two sidebands. The changing message resides in sideband amplitudes and phases relative to the carrier; passing only the exact carrier removes the voice variation.</p><p><b>(c)</b> Group velocity is the local dispersion slope and usually tracks a narrow, weakly distorted envelope. Strong absorption or reshaping can move a peak anomalously; phase, group, energy, and causal front velocities must then be separated.</p><p><b>(d)</b> One displaced oscillator is a superposition of in-phase and out-of-phase normal modes. Their frequency splitting produces energy exchange. The unifying principle is linear superposition of components with different phase rates, followed by careful interpretation of the measured or physical coordinates.</p>",
+  "review": "<ul><li><b>(a), 3:</b> 1 point for identifying the signed envelope's half angular-difference rate, 1 point for explaining the twice-per-cycle magnitude or intensity recurrence, and 1 point for the repaired result <i>f<sub>b</sub>=|f<sub>1</sub>-f<sub>2</sub>|</i>.</li><li><b>(b), 3:</b> 1 point for expanding AM into carrier plus two sidebands, 1 point for locating changing message information in sideband amplitudes and phases relative to the reference, and 1 point for concluding that a carrier-only filter loses the voice variation.</li><li><b>(c), 3:</b> 1 point for defining group velocity as <i>dω/dk</i>, 1 point for restricting its envelope or signal interpretation to narrow weakly distorted packets, and 1 point for distinguishing phase, group, reshaped-peak, energy, and causal-front velocities when loss or dispersion is strong.</li><li><b>(d), 3:</b> 1 point for decomposing one displaced pendulum into symmetric and antisymmetric modes, 1 point for connecting their splitting to physical-coordinate beating or energy transfer, and 1 point for stating the unifying principle of linear superposition with independently advancing modal phases.</li></ul><p><b>Acceptable alternatives.</b> A well-labeled diagram or phasor construction may replace part of the prose. Modern causal language beyond the chapter earns credit when it does not obscure the narrow-band result.</p><p><b>Common errors.</b> Common errors are merely marking claims false without repairing them, using angular-frequency difference as though it were hertz, saying sidebands are optional distortion, or defining any visibly simple initial condition as a normal mode.</p>"
+ }
+});

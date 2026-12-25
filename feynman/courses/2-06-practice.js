@@ -1,0 +1,674 @@
+Feynman.add('2-06', 'practice', {
+ "questions": [
+  {
+   "id": "MCQ-01",
+   "page": 4,
+   "prompt": "<p>Which equation governs electrostatic potential where charge density is <i>ρ</i>?</p>",
+   "choices": [
+    "∇ <i><sup>2</sup>φ=+ρ/ε<sub>0</sub></i>",
+    "∇ <i>φ=ρ/ε<sub>0</sub></i>",
+    "∇ <i><sup>2</sup>φ=-ρ/ε<sub>0</sub></i>",
+    "∇ <i>×φ=</i> <b><i>0</i></b>"
+   ]
+  },
+  {
+   "id": "MCQ-02",
+   "page": 4,
+   "prompt": "<p>A student analyzing poisson equation claims: '∇ <i><sup>2</sup>φ=+ρ/ε<sub>0</sub></i>' Which assessment is most precise?</p>",
+   "choices": [
+    "The claim is fully correct; any difference is only a notation choice.",
+    "The claim fails because taking divergence of the negative potential gradient gives the Laplacian with a minus sign",
+    "Changing the units would make the claim physically correct without changing its logic.",
+    "The claim becomes true for every static field, regardless of geometry or boundary data."
+   ]
+  },
+  {
+   "id": "MCQ-03",
+   "page": 4,
+   "prompt": "<p>What equation holds in a charge-free electrostatic region?</p>",
+   "choices": [
+    "<i>φ=0</i> everywhere",
+    "∇ <i>φ=</i> <b><i>0</i></b> everywhere",
+    "∇ <i><sup>2</sup>φ=0</i>",
+    "∇ <i><sup>2</sup>φ=1</i>"
+   ]
+  },
+  {
+   "id": "MCQ-04",
+   "page": 4,
+   "prompt": "<p>A student analyzing laplace equation claims: '<i>φ=0</i> everywhere' Which assessment is most precise?</p>",
+   "choices": [
+    "The claim fails because zero volume charge makes the potential harmonic but need not make it constant or zero",
+    "The claim is fully correct; any difference is only a notation choice.",
+    "Changing the units would make the claim physically correct without changing its logic.",
+    "The claim becomes true for every static field, regardless of geometry or boundary data."
+   ]
+  },
+  {
+   "id": "MCQ-05",
+   "page": 4,
+   "prompt": "<p>What follows when potential is specified on the complete boundary of a Poisson problem?</p>",
+   "choices": [
+    "A uniform field may always be added.",
+    "At most one solution satisfies the equation and all boundary values.",
+    "Only total charge can be determined.",
+    "Behavior at infinity may be ignored."
+   ]
+  },
+  {
+   "id": "MCQ-06",
+   "page": 5,
+   "prompt": "<p>A student analyzing dirichlet uniqueness claims: 'A uniform field may always be added.' Which assessment is most precise?</p>",
+   "choices": [
+    "The claim is fully correct; any difference is only a notation choice.",
+    "Changing the units would make the claim physically correct without changing its logic.",
+    "The claim fails because the difference of two candidates is harmonic and zero on the boundary, forcing it to vanish",
+    "The claim becomes true for every static field, regardless of geometry or boundary data."
+   ]
+  },
+  {
+   "id": "MCQ-07",
+   "page": 5,
+   "prompt": "<p>Why does a pure normal-derivative boundary problem leave one potential constant free?</p>",
+   "choices": [
+    "Adding a constant changes neither the derivatives nor the field.",
+    "Every normal derivative is zero.",
+    "Charge density may be changed afterward.",
+    "A constant changes all potential differences."
+   ]
+  },
+  {
+   "id": "MCQ-08",
+   "page": 5,
+   "prompt": "<p>A student analyzing neumann constant claims: 'Every normal derivative is zero.' Which assessment is most precise?</p>",
+   "choices": [
+    "The claim is fully correct; any difference is only a notation choice.",
+    "Changing the units would make the claim physically correct without changing its logic.",
+    "The claim becomes true for every static field, regardless of geometry or boundary data.",
+    "The claim fails because the gradient annihilates a constant and therefore preserves every prescribed normal derivative"
+   ]
+  },
+  {
+   "id": "MCQ-09",
+   "page": 5,
+   "prompt": "<p>Which direction defines the electric dipole moment of two opposite charges?</p>",
+   "choices": [
+    "From positive to negative.",
+    "From source midpoint to every observer.",
+    "From the negative charge to the positive charge.",
+    "Perpendicular to the separation."
+   ]
+  },
+  {
+   "id": "MCQ-10",
+   "page": 5,
+   "prompt": "<p>A student analyzing dipole direction claims: 'From positive to negative.' Which assessment is most precise?</p>",
+   "choices": [
+    "The claim is fully correct; any difference is only a notation choice.",
+    "Changing the units would make the claim physically correct without changing its logic.",
+    "The claim becomes true for every static field, regardless of geometry or boundary data.",
+    "The claim fails because the convention is <b><i>p</i></b> <i>=q</i> <b><i>d</i></b> with <b><i>d</i></b> directed from negative to positive"
+   ]
+  },
+  {
+   "id": "MCQ-11",
+   "page": 6,
+   "prompt": "<p>How does the far potential of a nonzero dipole scale with radius?</p>",
+   "choices": [
+    "<i>1/r<sup>2</sup></i>",
+    "<i>1/r</i>",
+    "<i>1/r<sup>3</sup></i>",
+    "It is constant."
+   ]
+  },
+  {
+   "id": "MCQ-12",
+   "page": 6,
+   "prompt": "<p>A student analyzing dipole potential scaling claims: '<i>1/r</i>' Which assessment is most precise?</p>",
+   "choices": [
+    "The claim is fully correct; any difference is only a notation choice.",
+    "The claim fails because monopole cancellation leaves the first derivative of <i>1/r</i>, adding one inverse power",
+    "Changing the units would make the claim physically correct without changing its logic.",
+    "The claim becomes true for every static field, regardless of geometry or boundary data."
+   ]
+  },
+  {
+   "id": "MCQ-13",
+   "page": 6,
+   "prompt": "<p>How does the far electric field of a dipole scale?</p>",
+   "choices": [
+    "<i>1/r<sup>2</sup></i>",
+    "<i>1/r</i>",
+    "<i>r<sup>2</sup></i>",
+    "<i>1/r<sup>3</sup></i>"
+   ]
+  },
+  {
+   "id": "MCQ-14",
+   "page": 6,
+   "prompt": "<p>A student analyzing dipole field scaling claims: '<i>1/r<sup>2</sup></i>' Which assessment is most precise?</p>",
+   "choices": [
+    "The claim is fully correct; any difference is only a notation choice.",
+    "Changing the units would make the claim physically correct without changing its logic.",
+    "The claim fails because one more spatial gradient of the dipole potential adds an inverse power",
+    "The claim becomes true for every static field, regardless of geometry or boundary data."
+   ]
+  },
+  {
+   "id": "MCQ-15",
+   "page": 6,
+   "prompt": "<p>What is the dipole field direction on its equatorial plane?</p>",
+   "choices": [
+    "Parallel to <b><i>p</i></b>.",
+    "Opposite to <b><i>p</i></b>.",
+    "Radially outward everywhere.",
+    "Zero at every radius."
+   ]
+  },
+  {
+   "id": "MCQ-16",
+   "page": 7,
+   "prompt": "<p>A student analyzing dipole equator claims: 'Parallel to <b><i>p</i></b>.' Which assessment is most precise?</p>",
+   "choices": [
+    "The claim is fully correct; any difference is only a notation choice.",
+    "The claim fails because the projection term vanishes there and the remaining vector is <i>-</i> <b><i>p</i></b>",
+    "Changing the units would make the claim physically correct without changing its logic.",
+    "The claim becomes true for every static field, regardless of geometry or boundary data."
+   ]
+  },
+  {
+   "id": "MCQ-17",
+   "page": 7,
+   "prompt": "<p>At equal radius, how does axial dipole field magnitude compare with equatorial magnitude?</p>",
+   "choices": [
+    "It is half as large.",
+    "They are equal.",
+    "It is twice as large.",
+    "The axial field is zero."
+   ]
+  },
+  {
+   "id": "MCQ-18",
+   "page": 7,
+   "prompt": "<p>A student analyzing dipole axis claims: 'It is half as large.' Which assessment is most precise?</p>",
+   "choices": [
+    "The claim fails because the vector expression gives numerical coefficients two on the axis and one on the equator",
+    "The claim is fully correct; any difference is only a notation choice.",
+    "Changing the units would make the claim physically correct without changing its logic.",
+    "The claim becomes true for every static field, regardless of geometry or boundary data."
+   ]
+  },
+  {
+   "id": "MCQ-19",
+   "page": 7,
+   "prompt": "<p>What does <b><i>p</i></b> <i>·</i> <b><i>r</i></b> <i>-hat</i> represent?</p>",
+   "choices": [
+    "A vector perpendicular to both inputs.",
+    "The cube of the radial unit vector.",
+    "A derivative with respect to charge.",
+    "The scalar projection of <b><i>p</i></b> along the observation direction."
+   ]
+  },
+  {
+   "id": "MCQ-20",
+   "page": 7,
+   "prompt": "<p>A student analyzing vector projection claims: 'A vector perpendicular to both inputs.' Which assessment is most precise?</p>",
+   "choices": [
+    "The claim is fully correct; any difference is only a notation choice.",
+    "The claim fails because a dot product is a scalar measuring directional alignment",
+    "Changing the units would make the claim physically correct without changing its logic.",
+    "The claim becomes true for every static field, regardless of geometry or boundary data."
+   ]
+  },
+  {
+   "id": "MCQ-21",
+   "page": 8,
+   "prompt": "<p>Which operation produces a point-dipole potential from the monopole Green function <i>G</i>?</p>",
+   "choices": [
+    "<b><i>p</i></b> <i>×</i> ∇ <i>G</i>",
+    "<i>G/|</i> <b><i>p</i></b> <i>|</i>",
+    "<i>-</i> <b><i>p</i></b> <i>·</i> ∇ <i>G</i>",
+    "∇ <i>·</i> <b><i>p</i></b> for constant <b><i>p</i></b>"
+   ]
+  },
+  {
+   "id": "MCQ-22",
+   "page": 8,
+   "prompt": "<p>A student analyzing gradient dipole claims: '<b><i>p</i></b> <i>×</i> ∇ <i>G</i>' Which assessment is most precise?</p>",
+   "choices": [
+    "The claim is fully correct; any difference is only a notation choice.",
+    "The claim fails because the separated opposite-charge finite difference becomes a negative directional observation derivative",
+    "Changing the units would make the claim physically correct without changing its logic.",
+    "The claim becomes true for every static field, regardless of geometry or boundary data."
+   ]
+  },
+  {
+   "id": "MCQ-23",
+   "page": 8,
+   "prompt": "<p>For a localized source with nonzero total charge, what dominates the far potential?</p>",
+   "choices": [
+    "The dipole term regardless of <i>Q</i>.",
+    "The monopole term proportional to <i>Q/r</i>.",
+    "The quadrupole term always.",
+    "No far field can exist."
+   ]
+  },
+  {
+   "id": "MCQ-24",
+   "page": 8,
+   "prompt": "<p>A student analyzing multipole dominance claims: 'The dipole term regardless of <i>Q</i>.' Which assessment is most precise?</p>",
+   "choices": [
+    "The claim is fully correct; any difference is only a notation choice.",
+    "Changing the units would make the claim physically correct without changing its logic.",
+    "The claim fails because the slowest-decaying nonzero moment dominates and nonzero charge supplies the inverse-first-power term",
+    "The claim becomes true for every static field, regardless of geometry or boundary data."
+   ]
+  },
+  {
+   "id": "MCQ-25",
+   "page": 8,
+   "prompt": "<p>How does shifting the origin affect the dipole moment of a neutral distribution?</p>",
+   "choices": [
+    "It adds the shift vector even when <i>Q=0</i>.",
+    "It makes every dipole moment zero.",
+    "It leaves the dipole moment unchanged.",
+    "It reverses the dipole."
+   ]
+  },
+  {
+   "id": "MCQ-26",
+   "page": 9,
+   "prompt": "<p>A student analyzing neutral origin shift claims: 'It adds the shift vector even when <i>Q=0</i>.' Which assessment is most precise?</p>",
+   "choices": [
+    "The claim is fully correct; any difference is only a notation choice.",
+    "Changing the units would make the claim physically correct without changing its logic.",
+    "The claim becomes true for every static field, regardless of geometry or boundary data.",
+    "The claim fails because the change is proportional to total charge, which is zero for a neutral distribution"
+   ]
+  },
+  {
+   "id": "MCQ-27",
+   "page": 9,
+   "prompt": "<p>How is conductor surface charge density recovered from exterior potential?</p>",
+   "choices": [
+    "<i>σ=ε<sub>0</sub>φ</i>",
+    "<i>σ=-</i> ∇ <i><sup>2</sup>φ</i> on every boundary",
+    "It must be uniform.",
+    "<i>σ=-ε<sub>0</sub> ∂φ/∂ n</i>"
+   ]
+  },
+  {
+   "id": "MCQ-28",
+   "page": 9,
+   "prompt": "<p>A student analyzing surface density from potential claims: '<i>σ=ε<sub>0</sub>φ</i>' Which assessment is most precise?</p>",
+   "choices": [
+    "The claim is fully correct; any difference is only a notation choice.",
+    "Changing the units would make the claim physically correct without changing its logic.",
+    "The claim becomes true for every static field, regardless of geometry or boundary data.",
+    "The claim fails because the normal exterior field is the negative normal potential derivative and equals <i>σ/ε<sub>0</sub></i>"
+   ]
+  },
+  {
+   "id": "MCQ-29",
+   "page": 9,
+   "prompt": "<p>What is the physical status of an image charge?</p>",
+   "choices": [
+    "It is a fictitious source outside the physical region representing a boundary-induced field.",
+    "It is a hidden particle inside the metal.",
+    "It is a real charge placed on the conductor surface.",
+    "It replaces the need for boundary conditions."
+   ]
+  },
+  {
+   "id": "MCQ-30",
+   "page": 9,
+   "prompt": "<p>A student analyzing image meaning claims: 'It is a hidden particle inside the metal.' Which assessment is most precise?</p>",
+   "choices": [
+    "The claim is fully correct; any difference is only a notation choice.",
+    "Changing the units would make the claim physically correct without changing its logic.",
+    "The claim fails because uniqueness validates the image potential only in the region that excludes the fictitious singularity",
+    "The claim becomes true for every static field, regardless of geometry or boundary data."
+   ]
+  },
+  {
+   "id": "MCQ-31",
+   "page": 10,
+   "prompt": "<p>Which check is insufficient to validate an image construction?</p>",
+   "choices": [
+    "Matching the boundary over its complete surface.",
+    "Keeping every image outside the solution region.",
+    "Matching real-source singularities.",
+    "Matching the conductor potential at just one boundary point."
+   ]
+  },
+  {
+   "id": "MCQ-32",
+   "page": 10,
+   "prompt": "<p>A student analyzing image validation claims: 'Matching the boundary over its complete surface.' Which assessment is most precise?</p>",
+   "choices": [
+    "The claim is fully correct; any difference is only a notation choice.",
+    "Changing the units would make the claim physically correct without changing its logic.",
+    "The claim becomes true for every static field, regardless of geometry or boundary data.",
+    "The claim fails because a boundary value is a function over a surface, not a single calibration point"
+   ]
+  },
+  {
+   "id": "MCQ-33",
+   "page": 10,
+   "prompt": "<p>What image represents <i>q</i> at height <i>a</i> above a grounded plane?</p>",
+   "choices": [
+    "An image <i>-q</i> at height <i>-a</i>",
+    "An image <i>+q</i> at height <i>-a</i>",
+    "An image <i>-q/2</i> on the plane",
+    "No image because grounding removes every field."
+   ]
+  },
+  {
+   "id": "MCQ-34",
+   "page": 10,
+   "prompt": "<p>A student analyzing plane image claims: 'An image <i>+q</i> at height <i>-a</i>' Which assessment is most precise?</p>",
+   "choices": [
+    "The claim fails because opposite equal mirror potentials cancel at every point on the plane",
+    "The claim is fully correct; any difference is only a notation choice.",
+    "Changing the units would make the claim physically correct without changing its logic.",
+    "The claim becomes true for every static field, regardless of geometry or boundary data."
+   ]
+  },
+  {
+   "id": "MCQ-35",
+   "page": 10,
+   "prompt": "<p>What separation enters the Coulomb force between a charge and its plane image?</p>",
+   "choices": [
+    "<i>a</i>",
+    "<i>2a</i>",
+    "<i>a/2</i>",
+    "Zero."
+   ]
+  },
+  {
+   "id": "MCQ-36",
+   "page": 11,
+   "prompt": "<p>A student analyzing plane force distance claims: '<i>a</i>' Which assessment is most precise?</p>",
+   "choices": [
+    "The claim is fully correct; any difference is only a notation choice.",
+    "Changing the units would make the claim physically correct without changing its logic.",
+    "The claim becomes true for every static field, regardless of geometry or boundary data.",
+    "The claim fails because the mirrored source lies the same distance below as the real source lies above"
+   ]
+  },
+  {
+   "id": "MCQ-37",
+   "page": 11,
+   "prompt": "<p>What net charge is induced on the infinite grounded plane by an external <i>q</i>?</p>",
+   "choices": [
+    "<i>-q</i>",
+    "<i>+q</i>",
+    "Zero.",
+    "<i>-q/2</i>"
+   ]
+  },
+  {
+   "id": "MCQ-38",
+   "page": 11,
+   "prompt": "<p>A student analyzing plane induced charge claims: '<i>+q</i>' Which assessment is most precise?</p>",
+   "choices": [
+    "The claim fails because integrating the normal-field-derived density gives the negative of the external source",
+    "The claim is fully correct; any difference is only a notation choice.",
+    "Changing the units would make the claim physically correct without changing its logic.",
+    "The claim becomes true for every static field, regardless of geometry or boundary data."
+   ]
+  },
+  {
+   "id": "MCQ-39",
+   "page": 11,
+   "prompt": "<p>For grounded sphere radius <i>R</i> and external distance <i>a&gt;R</i>, where is its image?</p>",
+   "choices": [
+    "At <i>a<sup>2</sup>/R</i> outside",
+    "At <i>b=R<sup>2</sup>/a</i> inside on the source axis",
+    "At the center for every <i>a</i>.",
+    "On the surface."
+   ]
+  },
+  {
+   "id": "MCQ-40",
+   "page": 11,
+   "prompt": "<p>A student analyzing sphere image location claims: 'At <i>a<sup>2</sup>/R</i> outside' Which assessment is most precise?</p>",
+   "choices": [
+    "The claim is fully correct; any difference is only a notation choice.",
+    "Changing the units would make the claim physically correct without changing its logic.",
+    "The claim fails because the inversion point creates a constant real-to-image distance ratio on the sphere",
+    "The claim becomes true for every static field, regardless of geometry or boundary data."
+   ]
+  },
+  {
+   "id": "MCQ-41",
+   "page": 12,
+   "prompt": "<p>What is the grounded-sphere image charge?</p>",
+   "choices": [
+    "<i>q'=+qR/a</i>",
+    "<i>q'=-qR/a</i>",
+    "<i>q'=-qa/R</i>",
+    "<i>q'=-q</i> for every <i>a</i>"
+   ]
+  },
+  {
+   "id": "MCQ-42",
+   "page": 12,
+   "prompt": "<p>A student analyzing sphere image charge claims: '<i>q'=+qR/a</i>' Which assessment is most precise?</p>",
+   "choices": [
+    "The claim is fully correct; any difference is only a notation choice.",
+    "The claim fails because the negative scaled magnitude cancels the real-source potential over the complete sphere",
+    "Changing the units would make the claim physically correct without changing its logic.",
+    "The claim becomes true for every static field, regardless of geometry or boundary data."
+   ]
+  },
+  {
+   "id": "MCQ-43",
+   "page": 12,
+   "prompt": "<p>How is the grounded-sphere image system modified for an isolated neutral sphere?</p>",
+   "choices": [
+    "Remove every image.",
+    "Move the real charge to the center.",
+    "Keep the system unchanged because grounding and neutrality are identical.",
+    "Add a central image that cancels the image system's net charge."
+   ]
+  },
+  {
+   "id": "MCQ-44",
+   "page": 12,
+   "prompt": "<p>A student analyzing neutral sphere constraint claims: 'Remove every image.' Which assessment is most precise?</p>",
+   "choices": [
+    "The claim fails because neutrality constrains induced total charge while a central image changes only the constant surface potential",
+    "The claim is fully correct; any difference is only a notation choice.",
+    "Changing the units would make the claim physically correct without changing its logic.",
+    "The claim becomes true for every static field, regardless of geometry or boundary data."
+   ]
+  },
+  {
+   "id": "MCQ-45",
+   "page": 12,
+   "prompt": "<p>What is the ideal vacuum capacitance of plates with area <i>A</i> and gap <i>d</i>?</p>",
+   "choices": [
+    "<i>C=ε<sub>0</sub>A/d</i>",
+    "<i>C=ε<sub>0</sub>d/A</i>",
+    "<i>C=Qd</i>",
+    "<i>C=V/A</i>"
+   ]
+  },
+  {
+   "id": "MCQ-46",
+   "page": 13,
+   "prompt": "<p>A student analyzing parallel-plate capacitance claims: '<i>C=ε<sub>0</sub>d/A</i>' Which assessment is most precise?</p>",
+   "choices": [
+    "The claim is fully correct; any difference is only a notation choice.",
+    "Changing the units would make the claim physically correct without changing its logic.",
+    "The claim becomes true for every static field, regardless of geometry or boundary data.",
+    "The claim fails because sheet-field voltage is proportional to <i>Qd/A</i>, so <i>Q/V=ε<sub>0</sub>A/d</i>"
+   ]
+  },
+  {
+   "id": "MCQ-47",
+   "page": 13,
+   "prompt": "<p>Which is the stored energy of a linear capacitor?</p>",
+   "choices": [
+    "<i>U=½CV<sup>2</sup></i>",
+    "<i>U=CV<sup>2</sup></i>",
+    "<i>U=C/V<sup>2</sup></i>",
+    "<i>U=Q/V</i>"
+   ]
+  },
+  {
+   "id": "MCQ-48",
+   "page": 13,
+   "prompt": "<p>A student analyzing capacitor energy claims: '<i>U=CV<sup>2</sup></i>' Which assessment is most precise?</p>",
+   "choices": [
+    "The claim is fully correct; any difference is only a notation choice.",
+    "The claim fails because assembly voltage rises from zero to the final value, giving the factor one-half",
+    "Changing the units would make the claim physically correct without changing its logic.",
+    "The claim becomes true for every static field, regardless of geometry or boundary data."
+   ]
+  },
+  {
+   "id": "MCQ-49",
+   "page": 13,
+   "prompt": "<p>Why can a sharp electrode initiate breakdown below an average-gap estimate?</p>",
+   "choices": [
+    "Curvature enhances its local surface field.",
+    "The equilibrium conductor interior has a large field.",
+    "Sharpness eliminates ionization physics.",
+    "Average voltage becomes undefined."
+   ]
+  },
+  {
+   "id": "MCQ-50",
+   "page": 13,
+   "prompt": "<p>A student analyzing breakdown geometry claims: 'The equilibrium conductor interior has a large field.' Which assessment is most precise?</p>",
+   "choices": [
+    "The claim is fully correct; any difference is only a notation choice.",
+    "Changing the units would make the claim physically correct without changing its logic.",
+    "The claim fails because breakdown begins at a local field maximum, where curvature concentrates surface charge",
+    "The claim becomes true for every static field, regardless of geometry or boundary data."
+   ]
+  },
+  {
+   "id": "FRQ-01",
+   "page": 14,
+   "title": "Laplace boundary problem: analytic model",
+   "prompt": "<p>A charge-free region is bounded by electrodes held at specified potentials.</p><p><b>(a)</b> <b>[3 points]</b> Define the system, observation region, sign conventions, and the electrostatic law that controls the problem.</p><p><b>(b)</b> <b>[3 points]</b> Starting from Laplace's equation and Dirichlet uniqueness, derive or justify the relation ∇ <i><sup>2</sup>φ=0</i> with <i>φ|<sub>S</sub><sub>i</sub></i></p><p><i>=V<sub>i</sub></i>. Do not quote the final result without connecting steps.</p><p><b>(c)</b> <b>[3 points]</b> Use the relation to determine the requested field, potential, flux, force, or scaling behavior, and interpret its direction or sign.</p><p><b>(d)</b> <b>[3 points]</b> Test the result with a limiting case and assess the assumptions the electrodes are ideal equipotentials and the region has no volume charge. Explain how the conclusion would change if one assumption failed.</p>"
+  },
+  {
+   "id": "FRQ-02",
+   "page": 14,
+   "title": "Laplace boundary problem: experimental audit",
+   "prompt": "<p>A charge-free region is bounded by electrodes held at specified potentials. A second team proposes to test the conclusion with field probes and potential measurements.</p><p><b>(a)</b> <b>[3 points]</b> Describe a diagram and measurement protocol that separates source geometry, observation coordinate, and probe response.</p><p><b>(b)</b> <b>[3 points]</b> Predict a graph that would test ∇ <i><sup>2</sup>φ=0</i> with <i>φ|<sub>S</sub><sub>i</sub></i></p><p><i>=V<sub>i</sub></i>; label axes, sign, and the limiting behavior.</p><p><b>(c)</b> <b>[3 points]</b> A student obtains a result inconsistent with one boundary-matching harmonic potential determines the entire field uniquely. Identify two conceptual or systematic errors that could produce the discrepancy and show how each would affect the data.</p><p><b>(d)</b> <b>[3 points]</b> Propose a modified geometry or boundary condition that tests add the same constant to every electrode and show the field is unchanged, and explain what outcome would support the electrostatic model.</p>"
+  },
+  {
+   "id": "FRQ-03",
+   "page": 14,
+   "title": "Dipole far field: analytic model",
+   "prompt": "<p>Two opposite point charges have separation small compared with observation distance.</p><p><b>(a)</b> <b>[3 points]</b> Define the system, observation region, sign conventions, and the electrostatic law that controls the problem.</p><p><b>(b)</b> <b>[3 points]</b> Starting from superposed point potentials and a first-order expansion, derive or justify the relation <i>φ≈(</i> <b><i>p</i></b> <i>·</i> <b><i>r</i></b> <i>-hat)/(4πε<sub>0</sub>r<sup>2</sup>)</i>. Do not quote the final result without connecting steps.</p><p><b>(c)</b> <b>[3 points]</b> Use the relation to determine the requested field, potential, flux, force, or scaling behavior, and interpret its direction or sign.</p><p><b>(d)</b> <b>[3 points]</b> Test the result with a limiting case and assess the assumptions the observation distance is much greater than the separation. Explain how the conclusion would change if one assumption failed.</p>"
+  },
+  {
+   "id": "FRQ-04",
+   "page": 15,
+   "title": "Dipole far field: experimental audit",
+   "prompt": "<p>Two opposite point charges have separation small compared with observation distance. A second team proposes to test the conclusion with field probes and potential measurements.</p><p><b>(a)</b> <b>[3 points]</b> Describe a diagram and measurement protocol that separates source geometry, observation coordinate, and probe response.</p><p><b>(b)</b> <b>[3 points]</b> Predict a graph that would test <i>φ≈(</i> <b><i>p</i></b> <i>·</i> <b><i>r</i></b> <i>-hat)/(4πε<sub>0</sub>r<sup>2</sup>)</i>; label axes, sign, and the limiting behavior.</p><p><b>(c)</b> <b>[3 points]</b> A student obtains a result inconsistent with the field scales as <i>r<sup>−3</sup></i> with distinct axial and equatorial values. Identify two conceptual or systematic errors that could produce the discrepancy and show how each would affect the data.</p><p><b>(d)</b> <b>[3 points]</b> Propose a modified geometry or boundary condition that tests retain the next expansion order and state how relative error scales, and explain what outcome would support the electrostatic model.</p>"
+  },
+  {
+   "id": "FRQ-05",
+   "page": 15,
+   "title": "Dipole torque: analytic model",
+   "prompt": "<p>A permanent dipole lies in a nearly uniform external field at angle <i>θ</i>.</p><p><b>(a)</b> <b>[3 points]</b> Define the system, observation region, sign conventions, and the electrostatic law that controls the problem.</p><p><b>(b)</b> <b>[3 points]</b> Starting from dipole energy and torque, derive or justify the relation <i>U=-pEcosθ</i>, <b><i>τ</i></b> <i>=</i> <b><i>p</i></b> <i>×</i> <b><i>E</i></b>. Do not quote the final result without connecting steps.</p><p><b>(c)</b> <b>[3 points]</b> Use the relation to determine the requested field, potential, flux, force, or scaling behavior, and interpret its direction or sign.</p><p><b>(d)</b> <b>[3 points]</b> Test the result with a limiting case and assess the assumptions the dipole is small on the field-variation scale. Explain how the conclusion would change if one assumption failed.</p>"
+  },
+  {
+   "id": "FRQ-06",
+   "page": 15,
+   "title": "Dipole torque: experimental audit",
+   "prompt": "<p>A permanent dipole lies in a nearly uniform external field at angle <i>θ</i>. A second team proposes to test the conclusion with field probes and potential measurements.</p><p><b>(a)</b> <b>[3 points]</b> Describe a diagram and measurement protocol that separates source geometry, observation coordinate, and probe response.</p><p><b>(b)</b> <b>[3 points]</b> Predict a graph that would test <i>U=-pEcosθ</i>, <b><i>τ</i></b> <i>=</i> <b><i>p</i></b> <i>×</i> <b><i>E</i></b>; label axes, sign, and the limiting behavior.</p><p><b>(c)</b> <b>[3 points]</b> A student obtains a result inconsistent with stable equilibrium aligns <b><i>p</i></b> with <b><i>E</i></b>. Identify two conceptual or systematic errors that could produce the discrepancy and show how each would affect the data.</p><p><b>(d)</b> <b>[3 points]</b> Propose a modified geometry or boundary condition that tests introduce a gradient and distinguish net force from torque, and explain what outcome would support the electrostatic model.</p>"
+  },
+  {
+   "id": "FRQ-07",
+   "page": 15,
+   "title": "Multipole hierarchy: analytic model",
+   "prompt": "<p>A localized charge distribution is viewed far beyond its size.</p><p><b>(a)</b> <b>[3 points]</b> Define the system, observation region, sign conventions, and the electrostatic law that controls the problem.</p><p><b>(b)</b> <b>[3 points]</b> Starting from the Coulomb Green-function expansion, derive or justify the relation <i>φ=k[Q/r+(</i> <b><i>p</i></b> <i>·</i> <b><i>r</i></b> <i>-hat)/r<sup>2</sup>+O(r<sup>−3</sup>)]</i>. Do not quote the final result without connecting steps.</p><p><b>(c)</b> <b>[3 points]</b> Use the relation to determine the requested field, potential, flux, force, or scaling behavior, and interpret its direction or sign.</p><p><b>(d)</b> <b>[3 points]</b> Test the result with a limiting case and assess the assumptions the source is localized and <i>r'/r&lt;&lt;1</i>. Explain how the conclusion would change if one assumption failed.</p>"
+  },
+  {
+   "id": "FRQ-08",
+   "page": 16,
+   "title": "Multipole hierarchy: experimental audit",
+   "prompt": "<p>A localized charge distribution is viewed far beyond its size. A second team proposes to test the conclusion with field probes and potential measurements.</p><p><b>(a)</b> <b>[3 points]</b> Describe a diagram and measurement protocol that separates source geometry, observation coordinate, and probe response.</p><p><b>(b)</b> <b>[3 points]</b> Predict a graph that would test <i>φ=k[Q/r+(</i> <b><i>p</i></b> <i>·</i> <b><i>r</i></b> <i>-hat)/r<sup>2</sup>+O(r<sup>−3</sup>)]</i>; label axes, sign, and the limiting behavior.</p><p><b>(c)</b> <b>[3 points]</b> A student obtains a result inconsistent with the first nonzero moment controls the leading pattern. Identify two conceptual or systematic errors that could produce the discrepancy and show how each would affect the data.</p><p><b>(d)</b> <b>[3 points]</b> Propose a modified geometry or boundary condition that tests shift the origin and compare charged with neutral cases, and explain what outcome would support the electrostatic model.</p>"
+  },
+  {
+   "id": "FRQ-09",
+   "page": 16,
+   "title": "Conductor normal derivative: analytic model",
+   "prompt": "<p>A harmonic potential around a charged conductor is known numerically.</p><p><b>(a)</b> <b>[3 points]</b> Define the system, observation region, sign conventions, and the electrostatic law that controls the problem.</p><p><b>(b)</b> <b>[3 points]</b> Starting from equipotential boundary and field jump, derive or justify the relation <i>σ=-ε<sub>0</sub>∂φ/∂ n</i>. Do not quote the final result without connecting steps.</p><p><b>(c)</b> <b>[3 points]</b> Use the relation to determine the requested field, potential, flux, force, or scaling behavior, and interpret its direction or sign.</p><p><b>(d)</b> <b>[3 points]</b> Test the result with a limiting case and assess the assumptions the boundary is smooth and the exterior is vacuum. Explain how the conclusion would change if one assumption failed.</p>"
+  },
+  {
+   "id": "FRQ-10",
+   "page": 16,
+   "title": "Conductor normal derivative: experimental audit",
+   "prompt": "<p>A harmonic potential around a charged conductor is known numerically. A second team proposes to test the conclusion with field probes and potential measurements.</p><p><b>(a)</b> <b>[3 points]</b> Describe a diagram and measurement protocol that separates source geometry, observation coordinate, and probe response.</p><p><b>(b)</b> <b>[3 points]</b> Predict a graph that would test <i>σ=-ε<sub>0</sub>∂φ/∂ n</i>; label axes, sign, and the limiting behavior.</p><p><b>(c)</b> <b>[3 points]</b> A student obtains a result inconsistent with surface charge is greatest where outward potential falls most steeply. Identify two conceptual or systematic errors that could produce the discrepancy and show how each would affect the data.</p><p><b>(d)</b> <b>[3 points]</b> Propose a modified geometry or boundary condition that tests refine the mesh near high curvature and audit total charge, and explain what outcome would support the electrostatic model.</p>"
+  },
+  {
+   "id": "FRQ-11",
+   "page": 16,
+   "title": "Generic image proof: analytic model",
+   "prompt": "<p>Fictitious charges are proposed for a real charge near a conductor.</p><p><b>(a)</b> <b>[3 points]</b> Define the system, observation region, sign conventions, and the electrostatic law that controls the problem.</p><p><b>(b)</b> <b>[3 points]</b> Starting from Poisson's equation, boundary values, and uniqueness, derive or justify the relation candidate and physical potentials share sources, boundaries, and infinity behavior. Do not quote the final result without connecting steps.</p><p><b>(c)</b> <b>[3 points]</b> Use the relation to determine the requested field, potential, flux, force, or scaling behavior, and interpret its direction or sign.</p><p><b>(d)</b> <b>[3 points]</b> Test the result with a limiting case and assess the assumptions every image singularity lies outside that region. Explain how the conclusion would change if one assumption failed.</p>"
+  },
+  {
+   "id": "FRQ-12",
+   "page": 17,
+   "title": "Generic image proof: experimental audit",
+   "prompt": "<p>Fictitious charges are proposed for a real charge near a conductor. A second team proposes to test the conclusion with field probes and potential measurements.</p><p><b>(a)</b> <b>[3 points]</b> Describe a diagram and measurement protocol that separates source geometry, observation coordinate, and probe response.</p><p><b>(b)</b> <b>[3 points]</b> Predict a graph that would test candidate and physical potentials share sources, boundaries, and infinity behavior; label axes, sign, and the limiting behavior.</p><p><b>(c)</b> <b>[3 points]</b> A student obtains a result inconsistent with the candidate is exact in the physical region. Identify two conceptual or systematic errors that could produce the discrepancy and show how each would affect the data.</p><p><b>(d)</b> <b>[3 points]</b> Propose a modified geometry or boundary condition that tests evaluate beyond the excluded boundary and explain why no physical claim is made there, and explain what outcome would support the electrostatic model.</p>"
+  },
+  {
+   "id": "FRQ-13",
+   "page": 17,
+   "title": "Grounded plane: analytic model",
+   "prompt": "<p>A charge <i>q</i> is fixed at height <i>a</i> over a grounded infinite plane.</p><p><b>(a)</b> <b>[3 points]</b> Define the system, observation region, sign conventions, and the electrostatic law that controls the problem.</p><p><b>(b)</b> <b>[3 points]</b> Starting from the opposite mirror image and uniqueness, derive or justify the relation <i>F<sub>z</sub>=-q<sup>2</sup>/(16πε<sub>0</sub>a<sup>2</sup>)</i>. Do not quote the final result without connecting steps.</p><p><b>(c)</b> <b>[3 points]</b> Use the relation to determine the requested field, potential, flux, force, or scaling behavior, and interpret its direction or sign.</p><p><b>(d)</b> <b>[3 points]</b> Test the result with a limiting case and assess the assumptions the plane is infinite, conducting, and held at zero potential. Explain how the conclusion would change if one assumption failed.</p>"
+  },
+  {
+   "id": "FRQ-14",
+   "page": 17,
+   "title": "Grounded plane: experimental audit",
+   "prompt": "<p>A charge <i>q</i> is fixed at height <i>a</i> over a grounded infinite plane. A second team proposes to test the conclusion with field probes and potential measurements.</p><p><b>(a)</b> <b>[3 points]</b> Describe a diagram and measurement protocol that separates source geometry, observation coordinate, and probe response.</p><p><b>(b)</b> <b>[3 points]</b> Predict a graph that would test <i>F<sub>z</sub>=-q<sup>2</sup>/(16πε<sub>0</sub>a<sup>2</sup>)</i>; label axes, sign, and the limiting behavior.</p><p><b>(c)</b> <b>[3 points]</b> A student obtains a result inconsistent with the charge is attracted and induced plane charge totals <i>-q</i>. Identify two conceptual or systematic errors that could produce the discrepancy and show how each would affect the data.</p><p><b>(d)</b> <b>[3 points]</b> Propose a modified geometry or boundary condition that tests replace grounding with a finite isolated conductor and identify changed constraints, and explain what outcome would support the electrostatic model.</p>"
+  },
+  {
+   "id": "FRQ-15",
+   "page": 18,
+   "title": "Grounded sphere: analytic model",
+   "prompt": "<p>A point charge is outside a grounded conducting sphere of radius <i>R</i>.</p><p><b>(a)</b> <b>[3 points]</b> Define the system, observation region, sign conventions, and the electrostatic law that controls the problem.</p><p><b>(b)</b> <b>[3 points]</b> Starting from Kelvin inversion image geometry, derive or justify the relation <i>q'=-qR/a</i>, <i>b=R<sup>2</sup>/a</i>. Do not quote the final result without connecting steps.</p><p><b>(c)</b> <b>[3 points]</b> Use the relation to determine the requested field, potential, flux, force, or scaling behavior, and interpret its direction or sign.</p><p><b>(d)</b> <b>[3 points]</b> Test the result with a limiting case and assess the assumptions the sphere is grounded and <i>a&gt;R</i>. Explain how the conclusion would change if one assumption failed.</p>"
+  },
+  {
+   "id": "FRQ-16",
+   "page": 18,
+   "title": "Grounded sphere: experimental audit",
+   "prompt": "<p>A point charge is outside a grounded conducting sphere of radius <i>R</i>. A second team proposes to test the conclusion with field probes and potential measurements.</p><p><b>(a)</b> <b>[3 points]</b> Describe a diagram and measurement protocol that separates source geometry, observation coordinate, and probe response.</p><p><b>(b)</b> <b>[3 points]</b> Predict a graph that would test <i>q'=-qR/a</i>, <i>b=R<sup>2</sup>/a</i>; label axes, sign, and the limiting behavior.</p><p><b>(c)</b> <b>[3 points]</b> A student obtains a result inconsistent with the exterior potential vanishes on the sphere and the source is attracted. Identify two conceptual or systematic errors that could produce the discrepancy and show how each would affect the data.</p><p><b>(d)</b> <b>[3 points]</b> Propose a modified geometry or boundary condition that tests add a central image to enforce isolated neutrality, and explain what outcome would support the electrostatic model.</p>"
+  },
+  {
+   "id": "FRQ-17",
+   "page": 18,
+   "title": "Parallel-plate capacitor: analytic model",
+   "prompt": "<p>Large vacuum plates of area <i>A</i> and separation <i>d</i> carry <i>± Q</i>.</p><p><b>(a)</b> <b>[3 points]</b> Define the system, observation region, sign conventions, and the electrostatic law that controls the problem.</p><p><b>(b)</b> <b>[3 points]</b> Starting from sheet superposition and capacitance definition, derive or justify the relation <i>C=ε<sub>0</sub>A/d</i>, <i>U=Q<sup>2</sup>/(2C)</i>. Do not quote the final result without connecting steps.</p><p><b>(c)</b> <b>[3 points]</b> Use the relation to determine the requested field, potential, flux, force, or scaling behavior, and interpret its direction or sign.</p><p><b>(d)</b> <b>[3 points]</b> Test the result with a limiting case and assess the assumptions plate dimensions greatly exceed the gap. Explain how the conclusion would change if one assumption failed.</p>"
+  },
+  {
+   "id": "FRQ-18",
+   "page": 18,
+   "title": "Parallel-plate capacitor: experimental audit",
+   "prompt": "<p>Large vacuum plates of area <i>A</i> and separation <i>d</i> carry <i>± Q</i>. A second team proposes to test the conclusion with field probes and potential measurements.</p><p><b>(a)</b> <b>[3 points]</b> Describe a diagram and measurement protocol that separates source geometry, observation coordinate, and probe response.</p><p><b>(b)</b> <b>[3 points]</b> Predict a graph that would test <i>C=ε<sub>0</sub>A/d</i>, <i>U=Q<sup>2</sup>/(2C)</i>; label axes, sign, and the limiting behavior.</p><p><b>(c)</b> <b>[3 points]</b> A student obtains a result inconsistent with the interior field is nearly uniform and exterior field nearly cancels. Identify two conceptual or systematic errors that could produce the discrepancy and show how each would affect the data.</p><p><b>(d)</b> <b>[3 points]</b> Propose a modified geometry or boundary condition that tests hold voltage rather than charge fixed while changing <i>d</i> and include source energy, and explain what outcome would support the electrostatic model.</p>"
+  },
+  {
+   "id": "FRQ-19",
+   "page": 19,
+   "title": "Breakdown onset: analytic model",
+   "prompt": "<p>A high-voltage gas gap includes an electrode with small curvature radius.</p><p><b>(a)</b> <b>[3 points]</b> Define the system, observation region, sign conventions, and the electrostatic law that controls the problem.</p><p><b>(b)</b> <b>[3 points]</b> Starting from local field enhancement and carrier energy gain, derive or justify the relation <i>Δ K~ eEℓ</i>. Do not quote the final result without connecting steps.</p><p><b>(c)</b> <b>[3 points]</b> Use the relation to determine the requested field, potential, flux, force, or scaling behavior, and interpret its direction or sign.</p><p><b>(d)</b> <b>[3 points]</b> Test the result with a limiting case and assess the assumptions pressure, gas, gap, surface, and waveform are specified. Explain how the conclusion would change if one assumption failed.</p>"
+  },
+  {
+   "id": "FRQ-20",
+   "page": 19,
+   "title": "Breakdown onset: experimental audit",
+   "prompt": "<p>A high-voltage gas gap includes an electrode with small curvature radius. A second team proposes to test the conclusion with field probes and potential measurements.</p><p><b>(a)</b> <b>[3 points]</b> Describe a diagram and measurement protocol that separates source geometry, observation coordinate, and probe response.</p><p><b>(b)</b> <b>[3 points]</b> Predict a graph that would test <i>Δ K~ eEℓ</i>; label axes, sign, and the limiting behavior.</p><p><b>(c)</b> <b>[3 points]</b> A student obtains a result inconsistent with breakdown begins near the largest local field when carrier multiplication is self-sustaining. Identify two conceptual or systematic errors that could produce the discrepancy and show how each would affect the data.</p><p><b>(d)</b> <b>[3 points]</b> Propose a modified geometry or boundary condition that tests round the electrode and predict the change in inception voltage, and explain what outcome would support the electrostatic model.</p>"
+  }
+ ]
+});

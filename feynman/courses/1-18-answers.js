@@ -1,0 +1,602 @@
+Feynman.add('1-18', 'answers', {
+ "MCQ-01": {
+  "answer": "C",
+  "page": 3,
+  "why": "<p>The center of mass is the mass-weighted position divided by total mass, <i>Σ m<sub>i</sub></i><b><i>r</i></b><i><sub>i</sub>/M</i>.</p><p><b>Reasoning checkpoint:</b> Translate \"average\" into numerator and normalization: weighted quantity upstairs, total weight downstairs.</p>",
+  "other": {
+   "A": "<p>An unweighted average is valid only when all masses are equal. Different masses must contribute in proportion to their mass.</p>",
+   "B": "<p>Multiplying by <i>M</i> gives incorrect dimensions and weights the sum twice instead of normalizing it.</p>",
+   "D": "<p>A vector-position sum cannot sensibly appear in a denominator, and the expression has neither the right dimensions nor weighting.</p>"
+  }
+ },
+ "MCQ-02": {
+  "answer": "D",
+  "page": 3,
+  "why": "<p>A weighted average can lie in empty space, as it does for a hoop, hollow sphere, or some curved frames.</p><p><b>Reasoning checkpoint:</b> Separate the location of material from the location representing its first mass moment.</p>",
+  "other": {
+   "A": "<p>Center of mass is a calculated point, not a requirement that a particular atom occupy the location.</p>",
+   "B": "<p>The rim contains the material, but symmetry makes all opposite mass contributions balance at the empty geometric center.</p>",
+   "C": "<p>The center of mass is defined in static and moving configurations; rotation is not required.</p>"
+  }
+ },
+ "MCQ-03": {
+  "answer": "A",
+  "page": 4,
+  "why": "<p>Summing Newton's laws cancels internal forces and gives external force equal to total mass times center-of-mass acceleration.</p><p><b>Reasoning checkpoint:</b> Treat the center of mass as the point whose particle-like mass is the system's total mass.</p>",
+  "other": {
+   "B": "<p>Internal forces cancel from the total force equation for the closed Newtonian system rather than driving its center of mass.</p>",
+   "C": "<p>This reverses the role of mass and is dimensionally wrong: force divided by mass is acceleration.</p>",
+   "D": "<p>Extended bodies accelerate whenever a nonzero net external force acts; extension alone does not prevent translation.</p>"
+  }
+ },
+ "MCQ-04": {
+  "answer": "B",
+  "page": 4,
+  "why": "<p>Newtonian action-reaction pairs are equal and opposite, so each internal pair contributes zero to the total force sum.</p><p><b>Reasoning checkpoint:</b> Cancellation is an ensemble statement about paired contributions, not a statement that local dynamics disappear.</p>",
+  "other": {
+   "A": "<p>Internal forces can do work on parts and convert internal energy; work is not the reason their vector sum vanishes.</p>",
+   "C": "<p>Internal forces can be enormous in a stressed or colliding body; their cancellation does not mean individual forces vanish.</p>",
+   "D": "<p>Particles can accelerate substantially because of internal forces while the system center of mass follows the external-force law.</p>"
+  }
+ },
+ "MCQ-05": {
+  "answer": "D",
+  "page": 4,
+  "why": "<p><i>X=[(2m)(0)+m(6)]/(3m)=2 m</i>, closer to the heavier mass at the origin.</p><p><b>Reasoning checkpoint:</b> A weighted average must lie between endpoints and shift toward the larger weight.</p>",
+  "other": {
+   "A": "<p>Four meters would place the average closer to the lighter mass, contrary to mass weighting.</p>",
+   "B": "<p>Three meters is the unweighted midpoint and ignores that the mass at zero is twice as heavy.</p>",
+   "C": "<p>Six meters is the lighter particle's position; the center of mass cannot coincide there unless the other mass vanishes.</p>"
+  }
+ },
+ "MCQ-06": {
+  "answer": "A",
+  "page": 4,
+  "why": "<p>With zero external horizontal force, total momentum and center-of-mass velocity stay constant; craft recoil balances the astronaut's motion.</p><p><b>Reasoning checkpoint:</b> Apply the theorem to astronaut plus spacecraft, not to either subsystem alone.</p>",
+  "other": {
+   "B": "<p>Directional intention is internal to the system and cannot supply external impulse to the combined center of mass.</p>",
+   "C": "<p>The craft must respond because the astronaut pushes it; momentum is transferred rather than disappearing.</p>",
+   "D": "<p>Equal speeds would not generally balance momentum because the masses differ, and the directions must oppose.</p>"
+  }
+ },
+ "MCQ-07": {
+  "answer": "C",
+  "page": 5,
+  "why": "<p>Uniform gravity gives <i>M</i><b><i>a</i></b><i><sub>CM</sub>=M</i><b><i>g</i></b>, so the center of mass follows ordinary projectile motion.</p><p><b>Reasoning checkpoint:</b> External force determines the representative trajectory; internal rotation determines motion relative to it.</p>",
+  "other": {
+   "A": "<p>Marked points combine the parabolic center-of-mass motion with rotation, so their trajectories generally wiggle around the parabola.</p>",
+   "B": "<p>Rotation does not screen gravity; every mass element still experiences gravitational force.</p>",
+   "D": "<p>A circle would require inward acceleration toward the launch point, which gravity does not provide.</p>"
+  }
+ },
+ "MCQ-08": {
+  "answer": "B",
+  "page": 5,
+  "why": "<p>Writing each velocity as center-of-mass velocity plus relative velocity makes the cross term vanish by the CM definition.</p><p><b>Reasoning checkpoint:</b> The separation is translational kinetic energy plus all kinetic energy measured in the CM frame.</p>",
+  "other": {
+   "A": "<p>Potential energy is not part of the kinetic-energy decomposition, and torque is not an energy term.</p>",
+   "C": "<p>Angular momentum and impulse have different dimensions and cannot be added as kinetic-energy pieces.</p>",
+   "D": "<p>A rotating body may also translate, and a nonrigid system can contain vibration and other relative motion.</p>"
+  }
+ },
+ "MCQ-09": {
+  "answer": "D",
+  "page": 5,
+  "why": "<p>Exhaust carries mass and momentum out, so a fixed-particle derivation cannot be applied unchanged to the remaining rocket.</p><p><b>Reasoning checkpoint:</b> When material crosses a boundary, identify the open system and account for transported momentum.</p>",
+  "other": {
+   "A": "<p>A rocket and its remaining material still have a definable center of mass at every instant.</p>",
+   "B": "<p>Gravity may act, but the conceptual difficulty here is changing system membership, not disappearance of gravity.</p>",
+   "C": "<p>Newtonian momentum accounting applies to gas; it requires including momentum flux through a boundary.</p>"
+  }
+ },
+ "MCQ-10": {
+  "answer": "A",
+  "page": 5,
+  "why": "<p>Rigidity and fixed-axis rotation give one orientation angle, so every point shares the same <i>ω=dθ/dt</i>.</p><p><b>Reasoning checkpoint:</b> Shared angular quantities do not imply shared linear quantities.</p>",
+  "other": {
+   "B": "<p>Tangential speed is <i>r|ω|</i>, so it grows with radius.</p>",
+   "C": "<p>Inward acceleration <i>rω<sup>2</sup></i> varies with radius.</p>",
+   "D": "<p>Arc length <i>rΔθ</i> varies with radius even for a common angular displacement.</p>"
+  }
+ },
+ "MCQ-11": {
+  "answer": "B",
+  "page": 6,
+  "why": "<p><i>v=rω=(0.40)(5.0)=2.0 m s<sup>−1</sup></i>.</p><p><b>Reasoning checkpoint:</b> Radians are dimensionless, so radius times angular rate has speed units.</p>",
+  "other": {
+   "A": "<p>Dividing <i>5.0</i> by <i>0.40</i> gives <i>12.5</i>, but the arc relation requires multiplication.</p>",
+   "C": "<p>This divides radius by angular speed and has no kinematic basis.</p>",
+   "D": "<p>Adding radius and angular speed is dimensionally invalid.</p>"
+  }
+ },
+ "MCQ-12": {
+  "answer": "C",
+  "page": 6,
+  "why": "<p>The inward component <i>rω<sup>2</sup></i> bends the velocity even when its magnitude is constant.</p><p><b>Reasoning checkpoint:</b> Constant speed removes tangential acceleration, not normal acceleration.</p>",
+  "other": {
+   "A": "<p>Tangential acceleration is <i>rα</i> and vanishes when angular speed is constant.</p>",
+   "B": "<p>Velocity direction still changes, so acceleration cannot vanish for circular motion away from the axis.</p>",
+   "D": "<p><i>rω</i> has speed units and an outward \"kinematic acceleration\" is not the inertial-frame result.</p>"
+  }
+ },
+ "MCQ-13": {
+  "answer": "B",
+  "page": 6,
+  "why": "<p>An infinitesimal positive rotation gives <i>dx=-y,dθ</i>, <i>dy=x,dθ</i>, yielding the stated velocity.</p><p><b>Reasoning checkpoint:</b> Check tangency with <b><i>r</i></b><i>·</i><b><i>v</i></b><i>=0</i> and check the direction at <i>(r,0)</i>.</p>",
+  "other": {
+   "A": "<p>These components point radially outward, not tangent to a circle.</p>",
+   "C": "<p>This is the velocity for the opposite, clockwise sign convention.</p>",
+   "D": "<p>These components point opposite the radius and describe contraction rather than rigid rotation.</p>"
+  }
+ },
+ "MCQ-14": {
+  "answer": "C",
+  "page": 6,
+  "why": "<p>Substitution into <i>dW=F<sub>x</sub>dx+F<sub>y</sub>dy</i> gives <i>τ=xF<sub>y</sub>-yF<sub>x</sub></i>.</p><p><b>Reasoning checkpoint:</b> Torque selects perpendicular force and carries a signed sense of rotation.</p>",
+  "other": {
+   "A": "<p><i>xF<sub>x</sub>+yF<sub>y</sub></i> is a dot-product form connected to radial work, not planar torque.</p>",
+   "B": "<p>Torque magnitude uses <i>rFsinφ</i>, not the radial cosine component.</p>",
+   "D": "<p>The sign between cross terms must be negative; addition fails the orientation rule.</p>"
+  }
+ },
+ "MCQ-15": {
+  "answer": "A",
+  "page": 6,
+  "why": "<p>A radial force's line of action passes through the axis, so its perpendicular lever arm is zero.</p><p><b>Reasoning checkpoint:</b> Extend the force's line of action and inspect its shortest distance to the axis.</p>",
+  "other": {
+   "B": "<p><i>rF</i> is attained only when force is perpendicular to radius.</p>",
+   "C": "<p>Torque does not scale as force divided by distance.</p>",
+   "D": "<p>Radial alignment produces the minimum magnitude, not the maximum.</p>"
+  }
+ },
+ "MCQ-16": {
+  "answer": "D",
+  "page": 7,
+  "why": "<p>The lever arm is precisely the perpendicular distance from axis to line of action, giving <i>|τ|=Fℓ</i>.</p><p><b>Reasoning checkpoint:</b> Lever arm is geometric and axis-dependent.</p>",
+  "other": {
+   "A": "<p>The full radius is not generally perpendicular to the force line; only its perpendicular projection matters.</p>",
+   "B": "<p>A force component is not a distance and cannot be a lever arm.</p>",
+   "C": "<p>Arc length concerns motion, not geometry of a force's line of action.</p>"
+  }
+ },
+ "MCQ-17": {
+  "answer": "B",
+  "page": 7,
+  "why": "<p>Perpendicular application gives <i>τ=rF=(0.50)(20)=10 N,m</i>.</p><p><b>Reasoning checkpoint:</b> Perpendicular force makes the sine factor one.</p>",
+  "other": {
+   "A": "<p>Forty results from dividing force by radius, which is not the torque formula.</p>",
+   "C": "<p>Adding force and distance is dimensionally meaningless.</p>",
+   "D": "<p>Torque would vanish only if the force were radial or applied at the axis.</p>"
+  }
+ },
+ "MCQ-18": {
+  "answer": "A",
+  "page": 7,
+  "why": "<p>Zero net force prevents translational acceleration and zero net torque prevents angular-momentum change.</p><p><b>Reasoning checkpoint:</b> Extended bodies have independent translational and rotational balances.</p>",
+  "other": {
+   "B": "<p>A force couple has zero net force but can start rotation.</p>",
+   "C": "<p>Equal opposing torques can coexist with a nonzero net force and translational acceleration.</p>",
+   "D": "<p>Static equilibrium requires zero velocity, not merely constant nonzero angular velocity.</p>"
+  }
+ },
+ "MCQ-19": {
+  "answer": "D",
+  "page": 7,
+  "why": "<p>The pair contributes zero total force and a torque equal to one force times separation of the lines.</p><p><b>Reasoning checkpoint:</b> A couple is the clean counterexample to \"zero force means no rotation.\"</p>",
+  "other": {
+   "A": "<p>Equal opposite forces cancel net force rather than producing one.</p>",
+   "B": "<p>Separated lines of action prevent their torques from canceling; a couple is designed to twist.</p>",
+   "C": "<p>Net force remains zero even though torque is nonzero.</p>"
+  }
+ },
+ "MCQ-20": {
+  "answer": "A",
+  "page": 8,
+  "why": "<p>Shifting origin changes total torque by a term proportional to net force; when net force is zero, that term vanishes.</p><p><b>Reasoning checkpoint:</b> Establish force balance before using a convenient torque origin in equilibrium.</p>",
+  "other": {
+   "B": "<p>Origin independence does not imply the common torque value is zero.</p>",
+   "C": "<p>No universal doubling follows from an origin shift.</p>",
+   "D": "<p>Torque remains well defined about every specified origin.</p>"
+  }
+ },
+ "MCQ-21": {
+  "answer": "C",
+  "page": 8,
+  "why": "<p>From <i>τ=Iα</i>, constant-axis angular acceleration is <i>α=τ/I</i>.</p><p><b>Reasoning checkpoint:</b> Moment of inertia resists angular acceleration analogously to mass resisting linear acceleration.</p>",
+  "other": {
+   "A": "<p>This reciprocal would predict smaller acceleration for larger torque incorrectly.</p>",
+   "B": "<p>Multiplying by inertia has wrong dimensions and wrong physical scaling.</p>",
+   "D": "<p><i>τ/ω</i> is power divided by angular-speed squared, not acceleration.</p>"
+  }
+ },
+ "MCQ-22": {
+  "answer": "B",
+  "page": 8,
+  "why": "<p>Since <i>dW=τ dθ</i>, differentiation gives <i>P=dW/dt=τω</i>.</p><p><b>Reasoning checkpoint:</b> Power is the rate of work, so multiply generalized force by generalized velocity.</p>",
+  "other": {
+   "A": "<p>Dividing torque by angular speed does not give power dimensions.</p>",
+   "C": "<p><i>Iα<sup>2</sup></i> does not represent instantaneous mechanical power.</p>",
+   "D": "<p><i>τθ</i> is work for constant torque, not work per time.</p>"
+  }
+ },
+ "MCQ-23": {
+  "answer": "A",
+  "page": 8,
+  "why": "<p>Torque is a signed rotational influence; work is its integral over angular displacement and energy is scalar.</p><p><b>Reasoning checkpoint:</b> Equal dimensions do not make physical quantities identical; mathematical transformation properties and definitions matter.</p>",
+  "other": {
+   "B": "<p>Torque has dimensions of force times length.</p>",
+   "C": "<p>Energy is a scalar, not a vector.</p>",
+   "D": "<p>Newton-meter is the correct SI expression for torque, though joule notation is reserved for energy.</p>"
+  }
+ },
+ "MCQ-24": {
+  "answer": "D",
+  "page": 9,
+  "why": "<p><i>α=τ/I=6.0/2.0=3.0 rad,s<sup>−2</sup></i>.</p><p><b>Reasoning checkpoint:</b> Check that <i>N,m/(kg,m<sup>2</sup>)=s<sup>−2</sup></i>.</p>",
+  "other": {
+   "A": "<p>Multiplying <i>Iτ</i> produces <i>12</i> but not the required acceleration.</p>",
+   "B": "<p>This is approximately <i>I/τ</i>, the reciprocal of the correct relation.</p>",
+   "C": "<p>Adding the numerical values is unjustified.</p>"
+  }
+ },
+ "MCQ-25": {
+  "answer": "C",
+  "page": 9,
+  "why": "<p>The signed planar moment of momentum is <i>L=xp<sub>y</sub>-yp<sub>x</sub></i>.</p><p><b>Reasoning checkpoint:</b> Torque and angular momentum share geometry but use force and momentum respectively.</p>",
+  "other": {
+   "A": "<p>This dot-product-like expression measures radial alignment rather than going-around motion.</p>",
+   "B": "<p><i>mv<sup>2</sup>/2</i> is kinetic energy.</p>",
+   "D": "<p>Replacing momentum with force gives torque, the time derivative of angular momentum.</p>"
+  }
+ },
+ "MCQ-26": {
+  "answer": "B",
+  "page": 9,
+  "why": "<p>Only motion perpendicular to radius sweeps area and contributes <i>L=rp<sub>⊥</sub></i>.</p><p><b>Reasoning checkpoint:</b> Angular momentum measures circulation around the origin, not motion toward or away from it.</p>",
+  "other": {
+   "A": "<p>Radial momentum's line passes through the origin and has zero momentum lever arm.</p>",
+   "C": "<p>\"Vertical\" depends on coordinates and is not generally the tangential direction.</p>",
+   "D": "<p>A component parallel to position is radial and contributes zero.</p>"
+  }
+ },
+ "MCQ-27": {
+  "answer": "A",
+  "page": 9,
+  "why": "<p>Radial momentum is parallel to position, so <i>xp<sub>y</sub>-yp<sub>x</sub></i> and the lever arm both vanish.</p><p><b>Reasoning checkpoint:</b> Nonzero speed and momentum do not guarantee nonzero angular momentum about a selected origin.</p>",
+  "other": {
+   "B": "<p><i>mrv</i> applies when velocity is entirely tangential.</p>",
+   "C": "<p>Momentum divided by radius is not angular momentum.</p>",
+   "D": "<p>There is no negative sign because the angular momentum is zero.</p>"
+  }
+ },
+ "MCQ-28": {
+  "answer": "C",
+  "page": 9,
+  "why": "<p>Newtonian differentiation gives <i>τ=dL/dt</i> about the same origin.</p><p><b>Reasoning checkpoint:</b> Rate law first; conservation follows only when its driving external torque is zero.</p>",
+  "other": {
+   "A": "<p><i>L/t</i> is at best an average scale and omits the change from an initial value.</p>",
+   "B": "<p><i>τω</i> is power, not angular momentum.</p>",
+   "D": "<p>This inverse derivative has no rotational dynamics meaning.</p>"
+  }
+ },
+ "MCQ-29": {
+  "answer": "D",
+  "page": 10,
+  "why": "<p>With <b><i>p</i></b><i>=m</i><b><i>v</i></b>, <i>v<sub>x</sub>p<sub>y</sub>-v<sub>y</sub>p<sub>x</sub>=m(v<sub>x</sub>v<sub>y</sub>-v<sub>y</sub>v<sub>x</sub>)=0</i>.</p><p><b>Reasoning checkpoint:</b> The cancellation is algebraic and uses momentum parallel to velocity for constant scalar mass.</p>",
+  "other": {
+   "A": "<p>Position can be nonzero throughout the derivation.</p>",
+   "B": "<p>No general force-velocity perpendicularity is assumed.</p>",
+   "C": "<p>Momentum may change because torque arises from force.</p>"
+  }
+ },
+ "MCQ-30": {
+  "answer": "C",
+  "page": 10,
+  "why": "<p>Angular momentum uses relative position and momentum, so changing origin generally changes its value.</p><p><b>Reasoning checkpoint:</b> Always complete the phrase \"angular momentum about ...\".</p>",
+  "other": {
+   "A": "<p>Speed alone omits distance and direction relative to the origin.</p>",
+   "B": "<p>Mass alone contains no information about the particle's motion or lever arm.</p>",
+   "D": "<p>The required origin is an essential geometric choice.</p>"
+  }
+ },
+ "MCQ-31": {
+  "answer": "C",
+  "page": 10,
+  "why": "<p>Parallel position and force make the tangential component and lever arm zero.</p><p><b>Reasoning checkpoint:</b> Zero torque does not mean zero force or zero acceleration.</p>",
+  "other": {
+   "A": "<p>Central forces can be large; zero torque results from alignment, not zero force.</p>",
+   "B": "<p>Perpendicular force would maximize torque magnitude at fixed <i>r</i> and <i>F</i>.</p>",
+   "D": "<p>A moving particle in orbit can have zero central torque.</p>"
+  }
+ },
+ "MCQ-32": {
+  "answer": "A",
+  "page": 10,
+  "why": "<p>Constant <i>L=mrv<sub>⊥</sub></i> gives constant area rate <i>dA/dt=L/(2m)</i>.</p><p><b>Reasoning checkpoint:</b> Kepler's second law is the geometric form of zero central torque.</p>",
+  "other": {
+   "B": "<p>Energy conservation alone does not directly specify equal swept areas.</p>",
+   "C": "<p>Orbital speed changes in an ellipse.</p>",
+   "D": "<p>Orbital radius also changes in an ellipse.</p>"
+  }
+ },
+ "MCQ-33": {
+  "answer": "B",
+  "page": 11,
+  "why": "<p><i>dA=rv<sub>⊥</sub> dt/2</i> and <i>L=mrv<sub>⊥</sub></i>, hence <i>dA/dt=L/(2m)</i>.</p><p><b>Reasoning checkpoint:</b> A swept sliver is approximately a triangle with area one-half base times height.</p>",
+  "other": {
+   "A": "<p>This omits the triangle-area factor <i>1/2</i>.</p>",
+   "C": "<p>This has an extra factor of four relative to the derivation.</p>",
+   "D": "<p>The reciprocal has incorrect physical scaling and dimensions.</p>"
+  }
+ },
+ "MCQ-34": {
+  "answer": "C",
+  "page": 11,
+  "why": "<p>From <i>dL/dt=0</i>, angular momentum is constant throughout the interval.</p><p><b>Reasoning checkpoint:</b> A conservation law states constancy, not necessarily zero.</p>",
+  "other": {
+   "A": "<p>Zero torque fixes the time derivative, not the value; <i>L</i> may be nonzero.</p>",
+   "B": "<p>Decrease would require a negative external torque in the chosen sign convention.</p>",
+   "D": "<p>Angular momentum and energy have different units and are not equal.</p>"
+  }
+ },
+ "MCQ-35": {
+  "answer": "D",
+  "page": 11,
+  "why": "<p>Integrating <i>dL/dt=τ<sub>ext</sub></i> gives <i>Δ L=∫τ<sub>ext</sub>dt</i>.</p><p><b>Reasoning checkpoint:</b> Area under a torque-time graph is a signed angular-momentum change.</p>",
+  "other": {
+   "A": "<p>Integrating angular momentum over time does not produce angular impulse.</p>",
+   "B": "<p>Integrating angular velocity gives angular displacement.</p>",
+   "C": "<p>This is not the time integral of the rotational driving quantity.</p>"
+  }
+ },
+ "MCQ-36": {
+  "answer": "A",
+  "page": 11,
+  "why": "<p>A central action-reaction pair lies on one common line, so its two moments about any origin cancel.</p><p><b>Reasoning checkpoint:</b> Equal-opposite force alone ensures force cancellation; collinearity additionally ensures torque cancellation.</p>",
+  "other": {
+   "B": "<p>Individual particles can carry substantial angular momentum.</p>",
+   "C": "<p>Internal central forces are parallel to separation, not perpendicular.</p>",
+   "D": "<p>Cancellation holds about any fixed origin, not only the center of mass.</p>"
+  }
+ },
+ "MCQ-37": {
+  "answer": "C",
+  "page": 12,
+  "why": "<p>Conservation <i>I<sub>1</sub>ω<sub>1</sub>=I<sub>2</sub>ω<sub>2</sub></i> requires angular speed to rise when inertia falls.</p><p><b>Reasoning checkpoint:</b> At fixed <i>L</i>, <i>ω</i> varies inversely with <i>I</i>.</p>",
+  "other": {
+   "A": "<p>Decreasing <i>ω</i> would decrease <i>Iω</i> twice rather than preserve it.</p>",
+   "B": "<p>Fixed angular speed with smaller <i>I</i> would reduce angular momentum.</p>",
+   "D": "<p>Zero speed would make final angular momentum zero despite a nonzero initial value.</p>"
+  }
+ },
+ "MCQ-38": {
+  "answer": "B",
+  "page": 12,
+  "why": "<p>Substitute <i>ω=L/I</i> into <i>K=Iω<sup>2</sup>/2</i> to obtain <i>K=L<sup>2</sup>/(2I)</i>.</p><p><b>Reasoning checkpoint:</b> This relation explains why pulling mass inward requires positive internal work.</p>",
+  "other": {
+   "A": "<p>This product has incorrect dependence and does not follow from rotational energy.</p>",
+   "C": "<p>This is essentially the reciprocal of energy and has wrong dimensions.</p>",
+   "D": "<p>At fixed <i>L</i>, changing inertia changes the energy inversely.</p>"
+  }
+ },
+ "MCQ-39": {
+  "answer": "D",
+  "page": 12,
+  "why": "<p>Muscles do work against the outward dynamical tendency, converting biochemical energy into rotational kinetic energy.</p><p><b>Reasoning checkpoint:</b> Test each conservation law independently and include internal energy in the system ledger.</p>",
+  "other": {
+   "A": "<p>External torque is negligible, so total angular momentum is redistributed rather than created.</p>",
+   "B": "<p>The effect also occurs in microgravity; gravity need not supply the energy.</p>",
+   "C": "<p>Total energy remains conserved when internal chemical-energy decrease is included.</p>"
+  }
+ },
+ "MCQ-40": {
+  "answer": "A",
+  "page": 12,
+  "why": "<p>About the bearing axis, negligible external angular impulse makes total angular momentum conserved during impact.</p><p><b>Reasoning checkpoint:</b> Inelastic describes energy conversion, not failure of momentum conservation.</p>",
+  "other": {
+   "B": "<p>Sticking is inelastic and normally converts some mechanical energy to heat, sound, and deformation.</p>",
+   "C": "<p>The objects change angular speeds as they reach a common final rotation.</p>",
+   "D": "<p>The captured object's radius changes the system moment of inertia.</p>"
+  }
+ },
+ "MCQ-41": {
+  "answer": "B",
+  "page": 12,
+  "why": "<p><i>L=Iω=(0.50)(8.0)=4.0 kg,m<sup>2</sup>,s<sup>−1</sup></i>.</p><p><b>Reasoning checkpoint:</b> Angular momentum is linear in angular speed for a fixed-axis rigid body.</p>",
+  "other": {
+   "A": "<p>Sixteen is the rotational kinetic energy in joules, not angular momentum.</p>",
+   "C": "<p>Adding inertia and angular speed has no physical meaning.</p>",
+   "D": "<p>This divides inertia by angular speed, the wrong dependence.</p>"
+  }
+ },
+ "MCQ-42": {
+  "answer": "C",
+  "page": 13,
+  "why": "<p><i>K=Iω<sup>2</sup>/2=(0.50)(64)/2=16 J</i>.</p><p><b>Reasoning checkpoint:</b> Energy is quadratic in angular speed while angular momentum is linear.</p>",
+  "other": {
+   "A": "<p>Two joules would result from <i>Iω/2</i>, which is not energy.</p>",
+   "B": "<p>Thirty-two omits the factor <i>1/2</i>.</p>",
+   "D": "<p>Four is the angular-momentum numerical value, not energy.</p>"
+  }
+ },
+ "MCQ-43": {
+  "answer": "A",
+  "page": 13,
+  "why": "<p><i>Δ L=τΔ t=(-2.0)(3.0)=-6.0 kg,m<sup>2</sup>,s<sup>−1</sup></i>.</p><p><b>Reasoning checkpoint:</b> Preserve the sign when interpreting area under the torque-time graph.</p>",
+  "other": {
+   "B": "<p>This has the right magnitude but ignores the negative braking sign.</p>",
+   "C": "<p>Dividing torque by time does not give angular impulse.</p>",
+   "D": "<p>A nonzero torque acting for finite time changes angular momentum.</p>"
+  }
+ },
+ "MCQ-44": {
+  "answer": "C",
+  "page": 13,
+  "why": "<p>The pivot force acts through the pivot, so its moment about that point vanishes despite its magnitude.</p><p><b>Reasoning checkpoint:</b> Choose an origin that removes unknown external torques, not one that hides real ones.</p>",
+  "other": {
+   "A": "<p>Other forces such as gravity may remain nonzero.</p>",
+   "B": "<p>Origin choice cannot make an inelastic impact conserve mechanical energy.</p>",
+   "D": "<p>Moment of inertia still depends on mass distribution about the selected axis.</p>"
+  }
+ },
+ "MCQ-45": {
+  "answer": "B",
+  "page": 13,
+  "why": "<p>The force can determine translational reaction while contributing no torque about its own point of application.</p><p><b>Reasoning checkpoint:</b> \"Zero torque about one point\" is not equivalent to \"physically irrelevant force.\"</p>",
+  "other": {
+   "A": "<p>Torque is force times lever arm; at the pivot the lever arm is zero.</p>",
+   "C": "<p>It remains necessary in force balance and stress analysis.</p>",
+   "D": "<p>Static equilibrium also requires the other force and torque sums to vanish.</p>"
+  }
+ },
+ "MCQ-46": {
+  "answer": "D",
+  "page": 14,
+  "why": "<p>From <i>I<sub>1</sub>ω<sub>1</sub>=I<sub>2</sub>ω<sub>2</sub></i>, setting <i>I<sub>2</sub>=2I<sub>1</sub></i> gives <i>ω<sub>2</sub>=ω<sub>1</sub>/2</i>.</p><p><b>Reasoning checkpoint:</b> Inverse proportionality applies only while external angular impulse is negligible.</p>",
+  "other": {
+   "A": "<p>Doubling speed as inertia doubles would quadruple <i>Iω</i>.</p>",
+   "B": "<p>A fourfold increase would violate conservation even more strongly.</p>",
+   "C": "<p>Unchanged speed would double angular momentum.</p>"
+  }
+ },
+ "MCQ-47": {
+  "answer": "A",
+  "page": 14,
+  "why": "<p>Rigid fixed-axis rotation requires <i>v/r=|ω|</i> for every point; disagreement reveals slip, deformation, or axis motion.</p><p><b>Reasoning checkpoint:</b> Test common angular behavior, not common linear behavior.</p>",
+  "other": {
+   "B": "<p>Greater outer speed is the expected <i>v=rω</i> behavior.</p>",
+   "C": "<p>Common angular velocity is the defining rigid-rotation prediction.</p>",
+   "D": "<p>Inward acceleration is required for circular paths and does not imply deformation.</p>"
+  }
+ },
+ "MCQ-48": {
+  "answer": "B",
+  "page": 14,
+  "why": "<p>For the wheel-only system, bearing friction crosses the boundary and provides an external angular impulse.</p><p><b>Reasoning checkpoint:</b> Conservation depends on the selected system and external interactions during the interval.</p>",
+  "other": {
+   "A": "<p>Friction changes momentum without changing the wheel's mass appreciably.</p>",
+   "C": "<p>Wheels are standard systems for angular-momentum analysis.</p>",
+   "D": "<p>Friction does not make mass distribution or moment of inertia vanish.</p>"
+  }
+ },
+ "MCQ-49": {
+  "answer": "C",
+  "page": 14,
+  "why": "<p>A torque sweep and measured <i>α</i> test linearity; slope estimates <i>1/I</i> or its reciprocal depending on plotted axes.</p><p><b>Reasoning checkpoint:</b> Strong tests vary an input, predict a relationship, and examine residuals and systematic offsets.</p>",
+  "other": {
+   "A": "<p>One position provides neither angular acceleration nor a torque-response relationship.</p>",
+   "B": "<p>Unmeasured friction can create a biased slope or intercept and should be diagnosed.</p>",
+   "D": "<p>Dimensional agreement is necessary but cannot validate the dynamical law experimentally.</p>"
+  }
+ },
+ "MCQ-50": {
+  "answer": "A",
+  "page": 15,
+  "why": "<p>Center-of-mass and angular-momentum theorems reorganize summed Newtonian particle mechanics into tractable extended-body laws.</p><p><b>Reasoning checkpoint:</b> The chapter's power lies in choosing collective variables that ignore irrelevant internal detail without denying it.</p>",
+  "other": {
+   "B": "<p>The rotational laws were derived from Newton's second and third laws rather than introduced as unrelated principles.</p>",
+   "C": "<p>Internal forces redistribute motion but cannot change total momentum of a closed fixed-particle system.</p>",
+   "D": "<p>Conserved angular momentum permits changing <i>I</i>, <i>ω</i>, and mechanical energy.</p>"
+  }
+ },
+ "FRQ-01": {
+  "page": 19,
+  "why": "<p><b>(a)</b> The total mass is</p><span data-pending=\"1-18A-19-11\"></span><p>The mass-weighted coordinates are</p><span data-pending=\"1-18A-19-12\"></span><p>Thus <b><i>R</i></b><i><sub>CM</sub>=(1.20,1.50) m</i>. The result lies inside the triangle of particle positions and is pulled most strongly toward the <i>5.0 kg</i> mass.</p><p><b>(b)</b> Total momentum is</p><span data-pending=\"1-18A-19-13\"></span><p>Therefore</p><span data-pending=\"1-18A-19-14\"></span><p><b>(c)</b> Only the net external force determines center-of-mass acceleration:</p><span data-pending=\"1-18A-20-14\"></span><p><b>(d)</b> Internal forces can change individual particle velocities, separations, rotation, vibration, and internal kinetic energy. They cannot change the system's total momentum or center-of-mass acceleration when the chosen particle set is closed and Newtonian internal forces cancel in pairs. Internal rearrangement can change the numerical center-of-mass coordinates relative to a body-fixed marker, but not the inertial motion dictated by the external force.</p>",
+  "review": "<div class=\"fl-table\" tabindex=\"0\"><table><tr><th><b>Part</b></th><th><b>Three-point allocation</b></th></tr><tr><th>(a)</th><td>1 point total mass; 1 point correct weighted sums; 1 point both coordinates with units</td></tr><tr><th>(b)</th><td>1 point mass-weighted momentum sum; 1 point division by total mass; 1 point correct vector and units</td></tr><tr><th>(c)</th><td>1 point invokes <b><i>F</i></b><i>ext=M</i><b><i>a</i></b><i>CM</i>; 1 point component calculation; 1 point vector units/signs</td></tr><tr><th>(d)</th><td>1 point distinguishes internal from external effects; 1 point states conserved total momentum condition; 1 point names a valid internal change</td></tr></table></div><p><b>Acceptable alternatives:</b> Component tables or direct weighted-velocity averaging are equivalent. <b>Common errors:</b> Averaging positions or velocities without mass weights; dividing force by one particle's mass; claiming that internal forces vanish individually.</p>"
+ },
+ "FRQ-02": {
+  "page": 20,
+  "why": "<p>Resolve the launch velocity:</p><span data-pending=\"1-18A-20-15\"></span><p><b>(a)</b> Taking launch position as the origin,</p><span data-pending=\"1-18A-20-16\"></span><p>These describe the wrench's center of mass even while the wrench rotates.</p><p><b>(b)</b> At the top, <i>V<sub>y</sub>=6.88-9.80t=0</i>, so</p><span data-pending=\"1-18A-21-14\"></span><p><b>(c)</b> Return to launch height occurs at</p><span data-pending=\"1-18A-21-15\"></span><p>The range is</p><span data-pending=\"1-18A-21-16\"></span><p><b>(d)</b> A marked end has position <b><i>r</i></b><i><sub>end</sub>=</i><b><i>R</i></b><i><sub>CM</sub>+</i><b><i>ρ</i></b><i><sub>end</sub></i>. The first term follows the parabola, while the rotating relative vector makes the marked point loop or oscillate around it. Nonuniform aerodynamic drag is one coupling effect: drag depends on orientation and acts at a center of pressure that may not coincide with the center of mass, so it can alter both translation and rotation.</p>",
+  "review": "<div class=\"fl-table\" tabindex=\"0\"><table><tr><th><b>Part</b></th><th><b>Three-point allocation</b></th></tr><tr><th>(a)</th><td>1 point resolves velocity; 1 point horizontal function; 1 point vertical function with gravity sign</td></tr><tr><th>(b)</th><td>1 point top condition; 1 point time; 1 point height with units</td></tr><tr><th>(c)</th><td>1 point flight time; 1 point range method; 1 point numerical result and units</td></tr><tr><th>(d)</th><td>1 point CM-plus-relative-position idea; 1 point explains different trajectory; 1 point valid coupling effect</td></tr></table></div><p><b>Acceptable alternatives:</b> The standard range formula earns full credit if its assumptions are stated. <b>Common errors:</b> Applying centripetal acceleration to the center of mass; using <i>12 m s<sup>−1</sup></i> as the horizontal speed; assuming every material point is parabolic.</p>"
+ },
+ "FRQ-03": {
+  "page": 21,
+  "why": "<p><b>(a)</b> Choose person plus cart as the system. The track exerts vertical normal forces but no horizontal force, so horizontal total momentum is constant and the horizontal center of mass remains fixed because it starts at rest.</p><p><b>(b)</b> Let the cart move <i>x<sub>c</sub></i> and let the person's displacement relative to the cart be <i>3.00 m</i>. The person's ground displacement is <i>x<sub>p</sub>=x<sub>c</sub>+3.00</i>. Fixed center of mass gives</p><span data-pending=\"1-18A-22-15\"></span><p>so</p><span data-pending=\"1-18A-22-16\"></span><p>The cart recoils left.</p><p><b>(c)</b> The person moves</p><span data-pending=\"1-18A-22-17\"></span><p>to the right relative to the ground. The relative displacement is not the same as the ground displacement.</p><p><b>(d)</b> With a constant external horizontal friction force <i>f</i> acting for duration <i>T</i>, the center of mass accelerates: <i>a<sub>CM</sub>=f/(300 kg)</i>. If it starts from rest, its displacement is <i>fT<sup>2</sup>/(600 kg)</i>. The internal relative-position constraint still fixes <i>x<sub>p</sub>-x<sub>c</sub>=3.00 m</i>, but both displacements gain the common center-of-mass translation. A numerical answer requires the force direction, magnitude, and walking time.</p>",
+  "review": "<div class=\"fl-table\" tabindex=\"0\"><table><tr><th><b>Part</b></th><th><b>Three-point allocation</b></th></tr><tr><th>(a)</th><td>1 point system; 1 point external-force inventory; 1 point fixed-CM conclusion</td></tr><tr><th>(b)</th><td>1 point relative displacement relation; 1 point weighted equation; 1 point <i>-0.600 m</i> with direction</td></tr><tr><th>(c)</th><td>1 point combines displacements; 1 point <i>2.40 m</i>; 1 point direction/frame</td></tr><tr><th>(d)</th><td>1 point states CM accelerates; 1 point gives force/mass relation; 1 point explains missing time data or common translation</td></tr></table></div><p><b>Acceptable alternatives:</b> Momentum integration over the walking interval is valid. <b>Common errors:</b> Treating <i>3.00 m</i> as the person's ground displacement; conserving the cart's momentum separately; assigning equal and opposite displacements instead of mass-weighted ones.</p>"
+ },
+ "FRQ-04": {
+  "page": 22,
+  "why": "<p><b>(a)</b> Total momentum is</p><span data-pending=\"1-18A-23-12\"></span><p>and total mass is <i>2.0 kg</i>. Hence</p><span data-pending=\"1-18A-23-13\"></span><p><b>(b)</b> The laboratory kinetic energy is</p><span data-pending=\"1-18A-23-14\"></span><p><b>(c)</b> Center-of-mass translational energy is</p><span data-pending=\"1-18A-23-15\"></span><p>Therefore the energy relative to the center of mass is <i>K<sub>rel</sub>=17.0-9.0=8.0 J</i>. Directly, the relative velocities are <i>(2,2)</i> and <i>(-2,-2) m s<sup>−1</sup></i>, each contributing <i>4.0 J</i>.</p><p><b>(d)</b> Writing <b><i>v</i></b><i><sub>i</sub>=</i><b><i>V</i></b><i><sub>CM</sub>+</i><b><i>u</i></b><i><sub>i</sub></i> gives <i>Σ m<sub>i</sub></i><b><i>u</i></b><i><sub>i</sub>=0</i>, so cross terms vanish in the energy sum. The <b><i>u</i></b><i><sub>i</sub></i> motions can represent rigid rotation, vibration, impact motion, or random thermal motion. They can exchange energy internally, yet their mass-weighted momentum sum remains zero and therefore does not alter total momentum <i>M</i><b><i>V</i></b><i><sub>CM</sub></i>.</p>",
+  "review": "<div class=\"fl-table\" tabindex=\"0\"><table><tr><th><b>Part</b></th><th><b>Three-point allocation</b></th></tr><tr><th>(a)</th><td>1 point vector momentum sum; 1 point total mass; 1 point CM velocity</td></tr><tr><th>(b)</th><td>1 point both speed squares; 1 point sum; 1 point <i>17.0 J</i></td></tr><tr><th>(c)</th><td>1 point CM-energy formula; 1 point <i>9.0 J</i>; 1 point <i>8.0 J</i> or direct check</td></tr><tr><th>(d)</th><td>1 point velocity decomposition; 1 point zero weighted relative momentum; 1 point valid internal-motion interpretation</td></tr></table></div><p><b>Acceptable alternatives:</b> A Galilean transformation to the center-of-mass frame is equivalent. <b>Common errors:</b> Adding velocity magnitudes rather than vectors; forgetting the one-half in kinetic energy; calling all relative energy rotational without a rigid-body constraint.</p>"
+ },
+ "FRQ-05": {
+  "page": 24,
+  "why": "<p><b>(a)</b> Set <i>ω=ω<sub>0</sub>+α t=0</i>:</p><span data-pending=\"1-18A-24-10\"></span><p><b>(b)</b> The angular displacement is</p><span data-pending=\"1-18A-24-11\"></span><p>In turns this is <i>10.0/(2π)=1.59</i> revolutions.</p><p><b>(c)</b> Initially,</p><span data-pending=\"1-18A-24-12\"></span><p>and the signed tangential acceleration is</p><span data-pending=\"1-18A-24-13\"></span><p>The negative sign means opposite the positive tangential direction.</p><p><b>(d)</b> The initial inward acceleration magnitude is</p><span data-pending=\"1-18A-24-14\"></span><p>It points radially inward and changes the velocity's direction. Tangential acceleration changes angular speed. Because radial and tangential directions are perpendicular, <i>a<sub>r</sub></i> is not algebraically added to <i>a<sub>t</sub></i> in the one-dimensional angular stopping equation; the vector acceleration magnitude would be <i>√(a<sub>r</sub><sup>2</sup>+a<sub>t</sub><sup>2</sup>)</i>.</p>",
+  "review": "<div class=\"fl-table\" tabindex=\"0\"><table><tr><th><b>Part</b></th><th><b>Three-point allocation</b></th></tr><tr><th>(a)</th><td>1 point angular-velocity equation; 1 point substitution; 1 point time and units</td></tr><tr><th>(b)</th><td>1 point kinematic relation; 1 point <i>10.0 rad</i>; 1 point <i>1.59</i> turns</td></tr><tr><th>(c)</th><td>1 point speed; 1 point tangential acceleration; 1 point signs/units</td></tr><tr><th>(d)</th><td>1 point inward-acceleration formula; 1 point <i>4.80 m s-2</i>; 1 point perpendicular-component explanation</td></tr></table></div><p><b>Acceptable alternatives:</b> <i>ω<sup>2</sup>=ω<sub>0</sub><sup>2</sup>+2αΔθ</i> is an efficient route to part (b). <b>Common errors:</b> Treating revolutions as radians; using <i>rω</i> for acceleration; adding inward acceleration as a signed scalar to tangential acceleration.</p>"
+ },
+ "FRQ-06": {
+  "page": 25,
+  "why": "<p>For positive planar rotation,</p><span data-pending=\"1-18A-25-13\"></span><p><b>(a)</b> Thus</p><span data-pending=\"1-18A-25-14\"></span><p><b>(b)</b> The tangential and inward pieces are</p><span data-pending=\"1-18A-25-15\"></span><span data-pending=\"1-18A-25-16\"></span><p><b>(c)</b> Total acceleration is <i>(-7.50,-5.00) m s<sup>−2</sup></i>, with magnitude</p><span data-pending=\"1-18A-25-17\"></span><p><b>(d)</b> Tangency follows from</p><span data-pending=\"1-18A-26-15\"></span><p>Every rigidly attached point shares <i>θ,ω,α</i>, but its linear velocity and acceleration depend on radius and direction. In particular, equal angular velocity does not mean equal linear speed.</p>",
+  "review": "<div class=\"fl-table\" tabindex=\"0\"><table><tr><th><b>Part</b></th><th><b>Three-point allocation</b></th></tr><tr><th>(a)</th><td>1 point component rule; 1 point substitution; 1 point vector with units</td></tr><tr><th>(b)</th><td>1 point tangential vector; 1 point inward vector; 1 point correct directions/units</td></tr><tr><th>(c)</th><td>1 point vector addition; 1 point magnitude method; 1 point <i>9.01 m s-2</i></td></tr><tr><th>(d)</th><td>1 point dot-product test; 1 point zero result; 1 point distinguishes shared angular from radius-dependent linear quantities</td></tr></table></div><p><b>Acceptable alternatives:</b> Unit-vector or polar-coordinate solutions earn full credit. <b>Common errors:</b> Reversing the inward vector; using <i>rω</i> as an acceleration; omitting the tangential term because the point moves on a circle.</p>"
+ },
+ "FRQ-07": {
+  "page": 26,
+  "why": "<p><b>(a)</b> The force components are</p><span data-pending=\"1-18A-26-16\"></span><p><b>(b)</b> About the origin,</p><span data-pending=\"1-18A-26-17\"></span><p>The torque is clockwise.</p><p><b>(c)</b> The radius magnitude is <i>r=0.500 m</i>, and the radius makes <i>tan<sup>−1</sup>(0.30/0.40)=36.87°</i> above <i>+x</i>. The directed angle from radius to force is <i>φ=30.0°-36.87°=-6.87°</i>. Hence</p><span data-pending=\"1-18A-27-14\"></span><p><b>(d)</b> The perpendicular lever arm magnitude is</p><span data-pending=\"1-18A-27-15\"></span><p>Then <i>Fℓ=2.99 N m</i>, with clockwise sign from the force's tendency. Components, sine form, and lever arm are three geometric descriptions of the same moment.</p>",
+  "review": "<div class=\"fl-table\" tabindex=\"0\"><table><tr><th><b>Part</b></th><th><b>Three-point allocation</b></th></tr><tr><th>(a)</th><td>1 point trigonometric decomposition; 1 point <i>Fx</i>; 1 point <i>Fy</i> with units</td></tr><tr><th>(b)</th><td>1 point correct determinant form; 1 point arithmetic; 1 point sign interpretation</td></tr><tr><th>(c)</th><td>1 point radius and relative angle; 1 point sine formula; 1 point signed result</td></tr><tr><th>(d)</th><td>1 point lever-arm definition; 1 point numerical value; 1 point equivalence explanation</td></tr></table></div><p><b>Acceptable alternatives:</b> Finding the distance from the origin to the line of action analytically is equivalent. <b>Common</b> <b>errors:</b> Using the force's <i>30°</i> angle as <i>φ</i>; using <i>rFcosφ</i>; discarding the negative sign after correctly finding clockwise rotation.</p>"
+ },
+ "FRQ-08": {
+  "page": 27,
+  "why": "<p><b>(a)</b> The complete force diagram has upward reactions <i>R<sub>L</sub></i> and <i>R<sub>R</sub></i> at the supports, the beam's <i>300 N</i> weight downward at its midpoint <i>3.0 m</i> from the left, and the machine's <i>900 N</i> weight downward <i>1.5 m</i> from the left.</p><p><b>(b)</b> Taking counterclockwise torque as positive about the left support,</p><span data-pending=\"1-18A-27-16\"></span><p>so</p><span data-pending=\"1-18A-28-14\"></span><p><b>(c)</b> Vertical force balance gives</p><span data-pending=\"1-18A-28-15\"></span><p>About the right end,</p><span data-pending=\"1-18A-28-16\"></span><p>so the independent torque check succeeds.</p><p><b>(d)</b> Force balance prevents translational acceleration but does not prevent angular acceleration; torque balance is independently necessary. If the beam were nonuniform, its weight would act through its actual center of mass rather than automatically at the geometric midpoint. The total beam weight alone would not locate that line of action.</p>",
+  "review": "<div class=\"fl-table\" tabindex=\"0\"><table><tr><th><b>Part</b></th><th><b>Three-point allocation</b></th></tr><tr><th>(a)</th><td>1 point both reactions; 1 point beam weight/location; 1 point machine weight/location</td></tr><tr><th>(b)</th><td>1 point torque equation; 1 point lever arms/signs; 1 point <i>375 N</i></td></tr><tr><th>(c)</th><td>1 point force balance; 1 point <i>825 N</i>; 1 point successful second-axis check</td></tr><tr><th>(d)</th><td>1 point independent translation/rotation conditions; 1 point actual CM location; 1 point consequence for torque</td></tr></table></div><p><b>Acceptable alternatives:</b> Taking torques about the right support first is equally efficient. <b>Common errors:</b> Applying beam weight at an endpoint; including an unknown support torque about its own point; using force balance alone to split the reactions equally.</p>"
+ },
+ "FRQ-09": {
+  "page": 28,
+  "why": "<p><b>(a)</b> Net torque is <i>9.0-1.5=7.5 N m</i>, so</p><span data-pending=\"1-18A-28-17\"></span><p><b>(b)</b> Starting from rest for <i>4.0 s</i>,</p><span data-pending=\"1-18A-29-15\"></span><p><b>(c)</b> Work is signed torque times angular displacement:</p><span data-pending=\"1-18A-29-16\"></span><p><b>(d)</b> Final rotational kinetic energy is</p><span data-pending=\"1-18A-29-17\"></span><p>The energy ledger gives <i>360-60=300 J=Δ K</i>. Instantaneous motor power at <i>4.0 s</i> is</p><span data-pending=\"1-18A-29-18\"></span><p>This power is not the same as average power over the spin-up.</p>",
+  "review": "<div class=\"fl-table\" tabindex=\"0\"><table><tr><th><b>Part</b></th><th><b>Three-point allocation</b></th></tr><tr><th>(a)</th><td>1 point net torque; 1 point <i>τ=Iα</i>; 1 point result and units</td></tr><tr><th>(b)</th><td>1 point angular speed; 1 point displacement; 1 point values/units</td></tr><tr><th>(c)</th><td>1 point motor work; 1 point friction work; 1 point signs</td></tr><tr><th>(d)</th><td>1 point kinetic energy; 1 point energy check; 1 point instantaneous power</td></tr></table></div><p><b>Acceptable alternatives:</b> Integrating power over time gives the same two work values. <b>Common errors:</b> Using motor torque rather than net torque for acceleration; making friction work positive; equating <i>180 W</i> with <i>180 J</i>.</p>"
+ },
+ "FRQ-10": {
+  "page": 29,
+  "why": "<p><b>(a)</b> Momentum is</p><span data-pending=\"1-18A-30-13\"></span><p>About the coordinate origin,</p><span data-pending=\"1-18A-30-14\"></span><p>Positive means counterclockwise angular momentum.</p><p><b>(b)</b> Since <i>r=√(3<sup>2</sup>+(-2)<sup>2</sup>)=√(13) m</i>,</p><span data-pending=\"1-18A-30-15\"></span><p>The remaining signed projection is radial; it contributes no angular momentum about this origin.</p><p><b>(c)</b> Relative to the new origin <i>(1.0,0)</i>, the position is <b><i>r</i></b><i>'=(2.0,-2.0) m</i>. Thus</p><span data-pending=\"1-18A-30-16\"></span><p><b>(d)</b> Both answers are correct because angular momentum is always about a named origin. Under a shift <b><i>a</i></b>, total angular momentum changes by <i>-</i><b><i>a</i></b><i>×</i><b><i>P</i></b>. It is independent of origin translations when total linear momentum <b><i>P</i></b><i>=0</i>, as in a center-of-mass frame for a closed system, or for a particular shift parallel to <b><i>P</i></b>.</p>",
+  "review": "<div class=\"fl-table\" tabindex=\"0\"><table><tr><th><b>Part</b></th><th><b>Three-point allocation</b></th></tr><tr><th>(a)</th><td>1 point momentum; 1 point <i>xpy-ypx</i>; 1 point signed value/units</td></tr><tr><th>(b)</th><td>1 point radius; 1 point <i>p<sub>⊥</sub>=L/r</i>; 1 point value and interpretation</td></tr><tr><th>(c)</th><td>1 point new relative position; 1 point recomputed moment; 1 point value/units</td></tr><tr><th>(d)</th><td>1 point origin dependence; 1 point shift relation or equivalent argument; 1 point zero-total-momentum condition</td></tr></table></div><p><b>Acceptable alternatives:</b> Directly using <b><i>L</i></b><i>'=</i><b><i>L</i></b><i>-</i><b><i>a</i></b><i>×</i><b><i>p</i></b> earns full credit. <b>Common errors:</b> Reusing absolute coordinates after shifting the origin; using <i>rp</i> without selecting the perpendicular component; treating angular momentum as origin-independent because momentum is.</p>"
+ },
+ "FRQ-11": {
+  "page": 31,
+  "why": "<p><b>(a)</b> Gravity points along the line from the satellite to Earth's center. Therefore <b><i>r</i></b> and <b><i>F</i></b><i><sub>g</sub></i> are antiparallel and</p><span data-pending=\"1-18A-31-09\"></span><p>Angular momentum about Earth's center is constant.</p><p><b>(b)</b> At the first turning point the velocity is tangential, so</p><span data-pending=\"1-18A-31-10\"></span><p><b>(c)</b> At the second turning point, <i>mr<sub>1</sub>v<sub>1</sub>=mr<sub>2</sub>v<sub>2</sub></i>. Hence</p><span data-pending=\"1-18A-31-11\"></span><p><b>(d)</b> In time <i>dt</i>, the radius sweeps a thin triangle of area</p><span data-pending=\"1-18A-31-12\"></span><p>Since <i>L=mrv<sub>⊥</sub></i>,</p><span data-pending=\"1-18A-31-13\"></span><p>For this orbit the area rate is <i>2.80×10<sup>10</sup> m<sup>2</sup> s<sup>−1</sup></i>. Its constancy is Kepler's equal-area law and does not imply constant speed.</p>",
+  "review": "<div class=\"fl-table\" tabindex=\"0\"><table><tr><th><b>Part</b></th><th><b>Three-point allocation</b></th></tr><tr><th>(a)</th><td>1 point identifies central direction; 1 point zero lever arm/cross product; 1 point conservation conclusion</td></tr><tr><th>(b)</th><td>1 point tangential <i>mrv</i>; 1 point unit conversion; 1 point value/units</td></tr><tr><th>(c)</th><td>1 point conservation equation; 1 point solve; 1 point <i>4.67 km s-1</i></td></tr><tr><th>(d)</th><td>1 point swept-triangle area; 1 point substitution of <i>L</i>; 1 point interpretation or numerical area rate</td></tr></table></div><p><b>Acceptable alternatives:</b> A vector cross-product derivation is equivalent. <b>Common errors:</b> Conserving linear momentum for the satellite alone; assuming gravitational force is zero; concluding equal areas require equal distances traveled.</p>"
+ },
+ "FRQ-12": {
+  "page": 32,
+  "why": "<p><b>(a)</b> Angular impulse is signed area under the graph. The first triangle contributes <i>(1)/(2)(2)(6)=6 N m s</i>, the rectangle contributes <i>(3)(6)=18 N m s</i>, and the final triangle contributes <i>(1)/(2)(1)(6)=3 N m s</i>. Therefore</p><span data-pending=\"1-18A-32-14\"></span><p><b>(b)</b> Since <i>J_θ=Δ L</i>,</p><span data-pending=\"1-18A-32-15\"></span><p>The torque reverses the initially negative angular momentum.</p><p><b>(c)</b> For <i>I=2.0 kg m<sup>2</sup></i>,</p><span data-pending=\"1-18A-32-16\"></span><p><b>(d)</b> Angular impulse determines only the change in angular momentum and therefore endpoint angular velocities when <i>I</i> is known. Displacement requires <i>Δθ=∫ω dt</i>. The full time-resolved torque graph actually supplies enough information, with the initial velocity, to integrate <i>α(t)=τ(t)/I</i> once for <i>ω(t)</i> and again for <i>θ(t)</i>; the single total area <i>27</i> alone does not.</p>",
+  "review": "<div class=\"fl-table\" tabindex=\"0\"><table><tr><th><b>Part</b></th><th><b>Three-point allocation</b></th></tr><tr><th>(a)</th><td>1 point triangle areas; 1 point rectangle area; 1 point total with units</td></tr><tr><th>(b)</th><td>1 point impulse-momentum relation; 1 point signed addition; 1 point final value</td></tr><tr><th>(c)</th><td>1 point <i>L=Iω</i>; 1 point initial speed; 1 point final speed</td></tr><tr><th>(d)</th><td>1 point distinguishes impulse from displacement; 1 point identifies <i>∫ω dt</i>; 1 point explains what additional time-resolved integration provides</td></tr></table></div><p><b>Acceptable alternatives:</b> Piecewise equations for <i>τ(t)</i> earn full credit. <b>Common errors:</b> Adding graph heights instead of areas; discarding the negative initial <i>L</i>; claiming angular impulse itself equals angular displacement.</p>"
+ },
+ "FRQ-13": {
+  "page": 33,
+  "why": "<p><b>(a)</b> Initial angular momentum is</p><span data-pending=\"1-18A-33-14\"></span><p><b>(b)</b> With negligible external angular impulse,</p><span data-pending=\"1-18A-33-15\"></span><p><b>(c)</b> The energies are</p><span data-pending=\"1-18A-33-16\"></span><span data-pending=\"1-18A-33-17\"></span><p>Mechanical rotational energy rises by <i>8.64 J</i>.</p><p><b>(d)</b> Pulling mass inward requires the skater to do positive internal work against the effective outward tendency of the moving limbs. Biochemical energy is converted into rotational kinetic energy. Angular momentum conservation constrains <i>Iω</i>, while energy depends on <i>Iω<sup>2</sup>/2=L<sup>2</sup>/(2I)</i>; decreasing <i>I</i> at fixed <i>L</i> therefore increases <i>K</i>. No conservation law is contradicted.</p>",
+  "review": "<div class=\"fl-table\" tabindex=\"0\"><table><tr><th><b>Part</b></th><th><b>Three-point allocation</b></th></tr><tr><th>(a)</th><td>1 point formula; 1 point substitution; 1 point value/units</td></tr><tr><th>(b)</th><td>1 point states negligible external torque; 1 point conservation equation; 1 point angular speed</td></tr><tr><th>(c)</th><td>1 point initial energy; 1 point final energy; 1 point difference</td></tr><tr><th>(d)</th><td>1 point identifies internal work/energy source; 1 point distinguishes laws; 1 point uses <i>K=L2/(2I)</i> or equivalent</td></tr></table></div><p><b>Acceptable alternatives:</b> An energy-work calculation for the limb motion is valid if consistent. <b>Common errors:</b> Conserving angular speed; assuming angular momentum conservation forces kinetic-energy conservation; assigning the energy gain to an external torque.</p>"
+ },
+ "FRQ-14": {
+  "page": 34,
+  "why": "<p><b>(a)</b> The disk contributes</p><span data-pending=\"1-18A-34-15\"></span><p>The tangential clay contributes</p><span data-pending=\"1-18A-34-16\"></span><p>Thus <i>L<sub>i</sub>=2.60 kg m<sup>2</sup> s<sup>−1</sup></i>.</p><p><b>(b)</b> The final inertia is</p><span data-pending=\"1-18A-34-17\"></span><p>Conservation about the bearing axis gives</p><span data-pending=\"1-18A-34-18\"></span><p><b>(c)</b> Initially,</p><span data-pending=\"1-18A-35-15\"></span><p>Finally <i>K<sub>f</sub>=(1)/(2)(0.650)(4.00)<sup>2</sup>=5.20 J</i>. The <i>3.90 J</i> loss becomes deformation, heat, and sound.</p><p><b>(d)</b> The system is disk plus clay. During the short impact, the external bearing force has zero lever arm about the chosen axis and bearing angular impulse is assumed negligible, so angular momentum is conserved. Sticking forces are internal but dissipative, so they can convert mechanical energy. The same force classification does not imply the same conservation conclusion for momentum and energy.</p>",
+  "review": "<div class=\"fl-table\" tabindex=\"0\"><table><tr><th><b>Part</b></th><th><b>Three-point allocation</b></th></tr><tr><th>(a)</th><td>1 point disk <i>L</i>; 1 point clay <i>mrv</i>; 1 point signed total</td></tr><tr><th>(b)</th><td>1 point final inertia; 1 point conservation equation; 1 point <i>4.00 rad s-1</i></td></tr><tr><th>(c)</th><td>1 point initial energy; 1 point final energy; 1 point loss/interpretation</td></tr><tr><th>(d)</th><td>1 point system and axis; 1 point bearing-torque argument; 1 point dissipative internal-force explanation</td></tr></table></div><p><b>Acceptable alternatives:</b> Treating the clay as a point particle before and after impact is the intended model. <b>Common</b> <b>errors:</b> Using clay linear momentum as if conserved; omitting its pre-impact angular momentum; conserving kinetic energy through the sticking collision.</p>"
+ },
+ "FRQ-15": {
+  "page": 35,
+  "why": "<p><b>(a)</b> About the vertical bearing axis, take turntable plus person as the system. Negligible bearing angular impulse gives</p><span data-pending=\"1-18A-35-16\"></span><p>The person's initial angular momentum is zero because the person is initially at rest relative to the ground.</p><p><b>(b)</b> Initial angular momentum is <i>L<sub>i</sub>=(4.0)(2.0)=8.0 kg m<sup>2</sup> s<sup>−1</sup></i>. Final inertia is</p><span data-pending=\"1-18A-35-17\"></span><p>so</p><span data-pending=\"1-18A-36-15\"></span><p><b>(c)</b> Initially <i>K<sub>i</sub>=(1)/(2)(4.0)(2.0)<sup>2</sup>=8.00 J</i>. Finally</p><span data-pending=\"1-18A-36-16\"></span><p>About <i>7.11 J</i> becomes internal energy.</p><p><b>(d)</b> Static friction between person and platform transfers angular momentum internally until they co-rotate and can dissipate macroscopic kinetic energy through body deformation and control. Horizontal linear momentum of the subsystem need not be conserved because the fixed bearing can exert an external horizontal impulse, even while its torque about the bearing axis is zero. Conservation claims depend on both system and chosen moment axis.</p>",
+  "review": "<div class=\"fl-table\" tabindex=\"0\"><table><tr><th><b>Part</b></th><th><b>Three-point allocation</b></th></tr><tr><th>(a)</th><td>1 point system/axis; 1 point assumption; 1 point correct conservation equation</td></tr><tr><th>(b)</th><td>1 point final inertia; 1 point angular-momentum value; 1 point final angular speed</td></tr><tr><th>(c)</th><td>1 point initial energy; 1 point final energy; 1 point loss</td></tr><tr><th>(d)</th><td>1 point friction role; 1 point bearing external impulse; 1 point explains zero bearing torque about chosen axis</td></tr></table></div><p><b>Acceptable alternatives:</b> A signed-angular-impulse treatment during the landing is equivalent. <b>Common errors:</b> Giving the person initial <i>mrv</i> despite being at rest; omitting <i>mr<sup>2</sup></i>; assuming a force with zero torque must also have zero impulse.</p>"
+ },
+ "FRQ-16": {
+  "page": 36,
+  "why": "<p><b>(a)</b> The pellet approaches perpendicular to the <i>1.00 m</i> radius, so its angular momentum just before impact is</p><span data-pending=\"1-18A-36-17\"></span><p><b>(b)</b> After embedding, both point masses are at the rod end:</p><span data-pending=\"1-18A-37-06\"></span><p>Neglecting pivot angular impulse during impact,</p><span data-pending=\"1-18A-37-07\"></span><p><b>(c)</b> Immediately after impact,</p><span data-pending=\"1-18A-37-08\"></span><p>During the subsequent rise this becomes gravitational potential energy. Here the embedded final mass is <i>M<sub>f</sub>=0.820 kg</i> at radius <i>r=1.00 m</i>:</p><span data-pending=\"1-18A-37-09\"></span><p>Thus <i>1-cosθ<sub>max</sub>=1.214</i>, so <i>cosθ<sub>max</sub>=-0.214</i> and</p><span data-pending=\"1-18A-37-10\"></span><p>measured from the vertically downward position.</p><p><b>(d)</b> During the short inelastic collision, the pivot force may be large but has zero moment about the pivot, making angular momentum the robust ledger; mechanical energy is lost. After the collision, the embedded system swings under conservative gravity while the ideal pivot does no work, so mechanical energy is conserved over that later interval. The two laws apply to different time intervals.</p>",
+  "review": "<div class=\"fl-table\" tabindex=\"0\"><table><tr><th><b>Part</b></th><th><b>Three-point allocation</b></th></tr><tr><th>(a)</th><td>1 point <i>mrv<sub>⊥</sub></i>; 1 point substitution; 1 point value/units</td></tr><tr><th>(b)</th><td>1 point combined inertia; 1 point angular-momentum conservation; 1 point angular speed</td></tr><tr><th>(c)</th><td>1 point post-impact energy; 1 point potential-energy relation; 1 point angle with reference direction</td></tr><tr><th>(d)</th><td>1 point separates intervals; 1 point impact-law reasoning; 1 point swing-energy reasoning</td></tr></table></div><p><b>Acceptable alternatives:</b> Using total endpoint mass <i>0.820 kg</i> directly in the rise equation is equivalent. <b>Common errors:</b> Conserving energy through impact; using linear momentum despite pivot impulse; reporting <i>78°</i> without specifying it is measured from the upward vertical.</p>"
+ },
+ "FRQ-17": {
+  "page": 38,
+  "why": "<p><b>(a)</b> About the coordinate origin,</p><span data-pending=\"1-18A-38-15\"></span><p><b>(b)</b> Relative to <i>A=(1.0,1.0)</i>, the application point is <i>(1.0,0)</i>, so</p><span data-pending=\"1-18A-38-16\"></span><p>The single force has different torque about a different origin.</p><p><b>(c)</b> Add <i>-</i><b><i>F</i></b><i>=(-4,-6) N</i> at the coordinate origin. Net force is zero. About <i>O</i>, the added force has zero torque, so total torque is <i>8.0 N m</i>. About <i>A</i>, its relative position is <i>(-1,-1)</i>, giving</p><span data-pending=\"1-18A-38-17\"></span><p>Thus total torque about <i>A</i> is <i>6.0+2.0=8.0 N m</i>.</p><p><b>(d)</b> Shifting an origin changes torque by a term proportional to net force. When net force is zero, that change vanishes. Two equal, opposite, non-collinear forces form a couple: zero resultant force but a nonzero torque independent of origin. A couple can create angular acceleration without center-of-mass acceleration.</p>",
+  "review": "<div class=\"fl-table\" tabindex=\"0\"><table><tr><th><b>Part</b></th><th><b>Three-point allocation</b></th></tr><tr><th>(a)</th><td>1 point component formula; 1 point arithmetic; 1 point sign/units</td></tr><tr><th>(b)</th><td>1 point relative position; 1 point recomputation; 1 point result</td></tr><tr><th>(c)</th><td>1 point zero net force; 1 point total torque about <i>O</i>; 1 point total torque about <i>A</i></td></tr><tr><th>(d)</th><td>1 point origin-shift condition; 1 point defines couple; 1 point translational/rotational consequence</td></tr></table></div><p><b>Acceptable alternatives:</b> The vector identity <b><i>τ</i></b><i>'=</i><b><i>τ</i></b><i>-</i><b><i>a</i></b><i>×</i><b><i>F</i></b><i><sub>net</sub></i> is sufficient. <b>Common errors:</b> Assuming every torque is origin-independent; treating opposite forces as having opposite torques automatically; moving force vectors without preserving their lines of action.</p>"
+ },
+ "FRQ-18": {
+  "page": 39,
+  "why": "<p><b>(a)</b> Apply a known tangential string tension <i>T</i> at measured pulley radius <i>r</i>, giving signed torque <i>τ<sub>app</sub>=rT</i>. Measure unwrapped angular position with an encoder or calibrated video, fit <i>θ(t)</i>, and infer <i>α</i> from the fit. Record torque in <i>N m</i>, acceleration in <i>rad s<sup>−2</sup></i>, and define counterclockwise as positive.</p><p><b>(b)</b> Run several positive and negative applied torques. If Coulomb-like friction opposes motion with approximately constant magnitude, fit</p><span data-pending=\"1-18A-39-14\"></span><p>For trials in one direction, a plot of <i>τ<sub>app</sub></i> versus <i>α</i> has slope <i>I</i> and intercept <i>τ<sub>f</sub></i>. Reversing rotation checks the intercept's sign. A single trial cannot reliably separate inertia and friction.</p><p><b>(c)</b> Random uncertainties include frame-to-frame marker localization and tension fluctuations. Systematic uncertainties include a biased pulley-radius calibration and encoder clock-scale error; axle tilt or an unmodeled hanging-mass acceleration can also bias results. Repeat trials estimate scatter, whereas changing calibration or method probes systematics.</p><p><b>(d)</b> An angular-impulse check compares <i>∫(τ<sub>app</sub>-τ<sub>f</sub>) dt</i> with <i>I(ω<sub>f</sub>-ω<sub>i</sub>)</i>. An energy check compares <i>∫τ<sub>app</sub> dθ</i> with <i>Δ(Iω<sup>2</sup>/2)</i> plus estimated frictional loss. Residuals curving with <i>α</i> suggest nonlinear drag or deformation; residuals depending on sign suggest asymmetric friction; drift with temperature suggests changing bearings.</p>",
+  "review": "<div class=\"fl-table\" tabindex=\"0\"><table><tr><th><b>Part</b></th><th><b>Three-point allocation</b></th></tr><tr><th>(a)</th><td>1 point calibrated torque; 1 point angular-data method; 1 point signs/units</td></tr><tr><th>(b)</th><td>1 point multi-trial graph; 1 point slope/intercept meanings; 1 point reversal or friction treatment</td></tr><tr><th>(c)</th><td>1 point two random sources; 1 point two systematic sources; 1 point distinguishes their diagnosis</td></tr><tr><th>(d)</th><td>1 point independent ledger; 1 point correct comparison; 1 point patterned-residual interpretation</td></tr></table></div><p><b>Acceptable alternatives:</b> A torsion pendulum or falling-mass rotor design can earn full credit if torque and loss corrections are explicit. <b>Common errors:</b> Using applied force as torque without a lever arm; differentiating noisy raw position twice without fitting; calling every discrepancy random error.</p>"
+ },
+ "FRQ-19": {
+  "page": 40,
+  "why": "<p><b>(a)</b> Speed alone is insufficient. One needs moment of inertia and the relation between measured speed and angular speed, plus a specified axis and system. The conservation test is</p><span data-pending=\"1-18A-40-14\"></span><p>with uncertainties on both sides. A <i>2%</i> speed change may be significant or insignificant depending on measurement precision and changing <i>I</i>.</p><p><b>(b)</b> Since <i>L=Iω</i>, simultaneous changes can conceal one another. For example, a <i>10%</i> decrease in <i>I</i> and a <i>2%</i> decrease in <i>ω</i> produce about a <i>11.8%</i> decrease in <i>L</i>, much larger than the speed change. Conversely, a <i>2%</i> rise in <i>ω</i> with about a <i>2%</i> fall in <i>I</i> can leave <i>L</i> nearly constant. Measuring only one factor cannot establish conservation.</p><p><b>(c)</b> Measure all external forces, their lines of action and time dependence, especially bearing friction, air drag, motor/brake torque, and contact impulses. Calibrate lever arms, record <i>θ(t)</i>, estimate <i>ω</i>, and integrate the signed external torque. A spin-down control trial can bound bearing torque. Measure mass distribution before and after to estimate <i>I</i>.</p><p><b>(d)</b> Report <i>Δ L± u<sub>Δ L</sub></i> and <i>J<sub>ext</sub>± u<sub>J</sub></i>, and compare their difference with combined uncertainty. Agreement within uncertainty supports the model but does not prove exact conservation. A consistent residual across repeated trials indicates model error, such as omitted torque or changing inertia, even if individual error bars overlap zero.</p>",
+  "review": "<div class=\"fl-table\" tabindex=\"0\"><table><tr><th><b>Part</b></th><th><b>Three-point allocation</b></th></tr><tr><th>(a)</th><td>1 point identifies <i>I</i> and <i>ω</i>; 1 point system/axis; 1 point external-impulse criterion</td></tr><tr><th>(b)</th><td>1 point product relation; 1 point valid hiding example; 1 point valid compensating example</td></tr><tr><th>(c)</th><td>1 point external-torque inventory; 1 point time integration/control; 1 point inertia measurement</td></tr><tr><th>(d)</th><td>1 point uncertainty comparison; 1 point qualified conclusion; 1 point patterned model-error diagnosis</td></tr></table></div><p><b>Acceptable alternatives:</b> A careful upper bound instead of a best estimate is valid. <b>Common errors:</b> Declaring conservation from a small percentage alone; ignoring inertia; treating \"within uncertainty\" as proof that external torque is exactly zero.</p>"
+ },
+ "FRQ-20": {
+  "page": 41,
+  "why": "<p><b>(a)</b> Total mass is <i>4.0 kg</i>. The center-of-mass momentum and translational energy are</p><span data-pending=\"1-18A-41-14\"></span><p><b>(b)</b> Initially each mass is <i>0.50 m</i> from the center:</p><span data-pending=\"1-18A-41-15\"></span><p>Thus <i>L<sub>i</sub>=I<sub>i</sub>ω<sub>i</sub>=4.00 kg m<sup>2</sup> s<sup>−1</sup></i> and <i>K<sub>rot,i</sub>=(1)/(2)(1.00)(4.0)<sup>2</sup>=8.00 J</i>.</p><p><b>(c)</b> Finally each radius is <i>0.25 m</i>, so</p><span data-pending=\"1-18A-41-16\"></span><p>With no external torque, <i>ω<sub>f</sub>=L/I<sub>f</sub>=16.0 rad s<sup>−1</sup></i>, and</p><span data-pending=\"1-18A-41-17\"></span><p><b>(d)</b> Zero external force keeps <i>P<sub>CM</sub></i>, <i>V<sub>CM</sub></i>, and translational kinetic energy fixed. Zero external torque about the center of mass keeps rotational <i>L</i> fixed. Rotational kinetic energy rises by <i>24.0 J</i>, supplied by positive internal work in shortening the connector. Internal work can alter relative motion without altering center-of-mass momentum.</p>",
+  "review": "<div class=\"fl-table\" tabindex=\"0\"><table><tr><th><b>Part</b></th><th><b>Three-point allocation</b></th></tr><tr><th>(a)</th><td>1 point total mass; 1 point momentum; 1 point translational energy</td></tr><tr><th>(b)</th><td>1 point initial radius/inertia; 1 point angular momentum; 1 point rotational energy</td></tr><tr><th>(c)</th><td>1 point final inertia; 1 point angular speed; 1 point final rotational energy</td></tr><tr><th>(d)</th><td>1 point translational invariants; 1 point rotational angular momentum; 1 point internal-work source</td></tr></table></div><p><b>Acceptable alternatives:</b> Computing each mass's tangential speed and summing particle energies is equivalent. <b>Common</b> <b>errors:</b> Using full separation as each radius; allowing internal work to accelerate the center of mass; assuming unchanged angular momentum means unchanged rotational energy.</p>"
+ }
+});

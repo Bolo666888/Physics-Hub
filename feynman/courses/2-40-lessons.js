@@ -1,0 +1,358 @@
+Feynman.add('2-40', 'lessons', [
+ {
+  "id": "1",
+  "title": "Hydrostatics",
+  "page": 3,
+  "groups": [
+   {
+    "body": "<p>How can a fluid at rest support normal pressure forces, and when can pressure balance a conservative body force everywhere?</p>"
+   },
+   {
+    "body": "<p>A static ordinary fluid has no sustained shear stress. On every small plane the stress is normal and, by torque and force balance, its magnitude is independent of plane orientation at a point; call it pressure <i>p</i>. A pressure gradient exerts force density <i>-</i> ∇ <i>p</i>. Let the body force per unit mass be <i>-</i> ∇ <i>φ</i>, where <i>φ=gz</i> near Earth's surface with <i>z</i> upward.</p><span class=\"fl-display\">-\\nabla  p-\\rho \\nabla \\phi =\\mathbf 0,\\quad p+\\rho \\phi =C</span>",
+    "heading": "Building the model"
+   },
+   {
+    "body": "<p>Compare pressure forces on opposite faces of a differential box. Their leading terms cancel and their differences give <i>-∂<sub>i</sub> p</i> times volume. Add body-force density <i>-ρ∂<sub>i</sub>φ</i> and set acceleration to zero. For constant density, the sum is one gradient, so <i>p+ρφ</i> is spatially constant in a connected static fluid. With gravity this gives <i>dp/dz=-ρ g</i>. For a compressible barotropic fluid with <i>ρ=ρ(p)</i>, integrate <i>dp/ρ+dφ=0</i> instead.</p>",
+    "heading": "Derivation"
+   },
+   {
+    "body": "<p>Pressure is a scalar field but its gradient is a vector force density. Equal pressure in all directions does not mean equal pressure at all positions. Static equilibrium imposes an integrability condition: an arbitrary density pattern cannot usually balance a conservative body force with one scalar pressure. Misaligned density and pressure surfaces can drive convection. Interfaces and free surfaces add their own pressure conditions.</p>",
+    "heading": "Physical interpretation"
+   },
+   {
+    "body": "<p>Pressure increases downward in positive density under gravity. The units of <i>p/ρ</i> and <i>φ</i> are energy per mass. At the same height in a connected constant-density static fluid, pressure is equal. Setting <i>g=0</i> makes pressure uniform unless other body forces or boundaries intervene.</p>",
+    "heading": "Independent checks"
+   },
+   {
+    "body": "<p>The relation neglects flow, viscous normal stresses, capillarity, rapidly varying acceleration, and nonconservative body forces. Surface tension creates pressure jumps across curved interfaces. In a rotating frame, centrifugal potential can be included only after stating the frame.</p>",
+    "heading": "Domain of validity"
+   },
+   {
+    "body": "<p>A fluid at rest can support pressure but not a persistent shear stress. Pressure is not caused only by weight; boundary loads also determine its reference value. The formula <i>p=p<sub>0</sub>+ρ gh</i> assumes nearly constant density and a chosen vertical sign.</p>",
+    "heading": "Common mistake",
+    "kind": "alert"
+   },
+   {
+    "body": "<p>Manometers, dams, buoyancy, atmospheres, hydraulic systems, and rotating free surfaces all begin with local pressure balance and carefully declared boundary values.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/2-40T-05-14.webp\" alt=\"Hydrostatic Pressure · pressure is isotropic at rest and increases with depth to balance weight\"></button><figcaption>Opposing pressure faces and a conservative body force produce the hydrostatic gradient.</figcaption></figure>",
+    "heading": "Applications"
+   }
+  ]
+ },
+ {
+  "id": "2",
+  "title": "The equations of motion",
+  "page": 5,
+  "groups": [
+   {
+    "body": "<p>How does one follow a moving fluid parcel while describing fields at fixed positions, and which local equations govern ideal incompressible flow?</p>"
+   },
+   {
+    "body": "<p>Use an Eulerian velocity field <b><i>v</i></b> <i>(</i> <b><i>x</i></b> <i>,t)</i>, density <i>ρ(</i> <b><i>x</i></b> <i>,t)</i>, and pressure <i>p(</i> <b><i>x</i></b> <i>,t)</i>. A parcel moves through spatial gradients, so its acceleration is the material derivative. Mass conservation supplies continuity. In dry-water theory viscosity is neglected, and a conservative body force is written through <i>φ</i>.</p><span class=\"fl-display\">\\frac{\\partial \\rho }{\\partial t}+\\nabla \\cdot (\\rho \\mathbf v)=0,\\quad\\frac{D\\mathbf v}{Dt}=\\frac{\\partial \\mathbf v}{\\partial t}+(\\mathbf v\\cdot \\nabla )\\mathbf v=-\\frac{\\nabla  p}\\rho -\\nabla \\phi</span>",
+    "heading": "Building the model"
+   },
+   {
+    "body": "<p>Balance mass in a fixed control volume to obtain continuity; localization gives the differential equation. Constant density turns it into ∇ <i>·</i> <b><i>v</i></b> <i>=0</i>. Follow a marked parcel for <i>dt</i>: it changes position by <b><i>v</i></b> <i>dt</i>, so the chain rule adds the convective term to the local time derivative. Newton's law per unit volume is <i>ρ D</i> <b><i>v</i></b> <i>/Dt=-</i> ∇ <i>p-ρ</i> ∇ <i>φ</i>. Using <i>(</i> <b><i>v</i></b> <i>·</i> ∇ <i>)</i> <b><i>v</i></b> <i>=</i> ∇ <i>(v<sup>2</sup>/2)+</i> <b><i>ω</i></b> <i>×</i> <b><i>v</i></b>, with <b><i>ω</i></b> <i>=</i> ∇ <i>×</i> <b><i>v</i></b>, exposes energy and rotation structure.</p>",
+    "heading": "Derivation"
+   },
+   {
+    "body": "<p>A steady field can accelerate parcels because velocity may vary along their paths. Incompressible means a parcel's density does not change and the velocity divergence is zero; it does not require uniform speed. Pressure is not a separate equation of state in the incompressible model; it adjusts as a constraint enforcing divergence-free motion and boundary conditions.</p>",
+    "heading": "Physical interpretation"
+   },
+   {
+    "body": "<p>Uniform constant velocity has zero material acceleration. A steady nozzle flow has nonzero convective acceleration. Taking divergence of a constant-density field tests incompressibility. Taking curl of Euler's equation removes pressure and conservative body-force gradients, yielding vorticity evolution. Every term in Euler's equation has acceleration units.</p>",
+    "heading": "Independent checks"
+   },
+   {
+    "body": "<p>Euler flow omits viscosity, no-slip layers, heat transfer, shocks, and dissipative turbulence. Constant density is accurate when pressure changes weakly affect density, often at speeds well below sound speed. A free boundary, solid impermeability, inlet data, and initial vorticity remain necessary.</p>",
+    "heading": "Domain of validity"
+   },
+   {
+    "body": "<p>The parcel acceleration is not generally <i>∂</i> <b><i>v</i></b> <i>/∂ t</i>. Nor does zero divergence imply zero vorticity. The two operators measure local expansion and local rotation, respectively, and a flow may possess either independently.</p>",
+    "heading": "Common mistake",
+    "kind": "alert"
+   },
+   {
+    "body": "<p>Euler and continuity equations provide the starting model for nozzles, waves, potential flow, atmospheric approximations, vortex dynamics, and the outer flow beyond thin viscous layers.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/2-40T-06-14.webp\" alt=\"Euler Flow · continuity accelerates a constricted stream while Bernoulli tracks energy\"></button><figcaption>A parcel samples local time change and spatial velocity gradients through the material derivative.</figcaption></figure>",
+    "heading": "Applications"
+   }
+  ]
+ },
+ {
+  "id": "3",
+  "title": "Steady flow-Bernoulli's theorem",
+  "page": 7,
+  "groups": [
+   {
+    "body": "<p>Under exactly what conditions can pressure, kinetic energy, and potential energy be exchanged along a streamline?</p>"
+   },
+   {
+    "body": "<p>Assume steady, inviscid flow with a conservative body force. For the displayed simple form also assume constant density. A streamline is tangent to the instantaneous velocity field; only in steady flow does it coincide with the repeated path traced by parcels. Dot Euler's equation with <b><i>v</i></b>.</p><span class=\"fl-display\">B=\\frac p\\rho +\\frac{v^2}2+\\phi ,\\quad\\mathbf v\\cdot \\nabla  B=0,\\quad\\boldsymbol\\omega=\\mathbf 0\\Rightarrow\\nabla  B=\\mathbf 0</span>",
+    "heading": "Building the model"
+   },
+   {
+    "body": "<p>In steady flow the local time derivative vanishes. Dotting <b><i>ω</i></b> <i>×</i> <b><i>v</i></b> <i>+</i> ∇ <i>(v<sup>2</sup>/2)=-</i> ∇ <i>(p/ρ)-</i> ∇ <i>φ</i> with <b><i>v</i></b> eliminates the cross product. The directional derivative of <i>B</i> along <b><i>v</i></b> is therefore zero. Pressure work can give the same result for a stream tube: equal mass crosses two sections, and inlet pressure work minus outlet pressure work changes kinetic plus potential energy. For barotropic variable density, replace <i>p/ρ</i> by <i>∫ dp/ρ</i>.</p>",
+    "heading": "Derivation"
+   },
+   {
+    "body": "<p>The Bernoulli constant can differ between streamlines when vorticity is present. In a connected steady irrotational region the gradient of <i>B</i> vanishes, so one constant applies throughout. Faster flow often correlates with lower pressure at equal height along the applicable streamline, but the theorem does not say that speed causes low pressure in every experiment. Both result from momentum and boundary conditions.</p>",
+    "heading": "Physical interpretation"
+   },
+   {
+    "body": "<p>At zero speed Bernoulli reduces to hydrostatics. Tank efflux between a broad free surface and a small opening gives <i>v≈√(2gh)</i> when both points share atmospheric pressure. In a horizontal constriction, continuity raises speed and Bernoulli lowers static pressure. Every term has units of energy per mass.</p>",
+    "heading": "Independent checks"
+   },
+   {
+    "body": "<p>Viscous losses, pumps, turbines, unsteady flow, heat addition, compressibility, and separated regions require modified energy equations. Applying one constant across unrelated streamlines in rotational flow is unjustified. A real sharp-edged jet contracts, so theoretical exit speed does not by itself determine discharge from the geometric hole area.</p>",
+    "heading": "Domain of validity"
+   },
+   {
+    "body": "<p>Bernoulli is not a universal formula to compare any two points. Steady is not static, and streamlines in unsteady flow are not parcel histories. A pressure recovery predicted by ideal theory can be incomplete in a real pipe because mechanical energy is dissipated.</p>",
+    "heading": "Common mistake",
+    "kind": "alert"
+   },
+   {
+    "body": "<p>Venturi meters, pitot tubes, tank discharge, siphons, aerodynamic outer flow, and pressure-speed diagnostics use Bernoulli only after its streamline and loss assumptions are audited.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/2-40T-08-13.webp\" alt=\"Bernoulli Streamline · continuity accelerates a constricted stream while Bernoulli tracks energy\"></button><figcaption>Pressure, kinetic, and potential energy per mass exchange along a steady streamline.</figcaption></figure><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/2-40T-08-14.webp\" alt=\"Flow Energy Map · continuity accelerates a constricted stream while Bernoulli tracks energy\"></button><figcaption>A stream-tube energy map separates pressure work, kinetic energy, potential energy, and real losses.</figcaption></figure>",
+    "heading": "Applications"
+   }
+  ]
+ },
+ {
+  "id": "4",
+  "title": "Circulation",
+  "page": 9,
+  "groups": [
+   {
+    "body": "<p>How can a flow be locally irrotational yet possess nonzero circulation, and how does circulation alter pressure and lift around an obstacle?</p>"
+   },
+   {
+    "body": "<p>Define circulation around an oriented closed contour by <i>Γ=∮ <sub>C</sub></i> <b><i>v</i></b> <i>· d</i> <b><i>ℓ</i></b>. Stokes' theorem connects it to vorticity flux through a spanning surface when that surface lies entirely in the fluid domain. A velocity potential exists locally where vorticity vanishes, but it can be multivalued around a hole or excluded vortex core.</p><span class=\"fl-display\">\\Gamma=\\oint_C\\mathbf v\\cdot  d\\boldsymbol\\ell=\\int_S\\boldsymbol\\omega\\cdot  d\\mathbf A,\\quad v_\\theta =\\frac\\Gamma{2\\pi r}</span>",
+    "heading": "Building the model"
+   },
+   {
+    "body": "<p>For circular irrotational flow outside an excluded axis, constant circulation gives <i>2π rv<sub>θ</sub>=Γ</i>, hence the inverse-radius speed. The curl is zero at every accessible point <i>r&gt;0</i>, yet a loop enclosing the excluded core cannot be shrunk to a point without leaving the domain. Superpose this circulation with uniform potential flow around a cylinder. One side gains speed and the other loses it; Bernoulli produces a pressure imbalance and an ideal lift per span whose magnitude is <i>ρ U|Γ|</i>, with sign set by orientation.</p>",
+    "heading": "Derivation"
+   },
+   {
+    "body": "<p>Local differential information and global topology are distinct. Zero curl guarantees zero circulation only for loops contractible through a simply connected curl-free region. Potential-flow superposition works because the incompressibility and irrotationality equations are linear, even though the full Euler equation is nonlinear. Without circulation, ideal symmetric body flow predicts zero net drag, the d'Alembert paradox.</p>",
+    "heading": "Physical interpretation"
+   },
+   {
+    "body": "<p>Reversing loop orientation reverses <i>Γ</i>. The inverse-radius field gives the same circulation for every concentric loop. A loop not enclosing the excluded core gives zero circulation. Dimensions of circulation are area per time. Reversing circulation reverses the side of lower pressure and hence ideal lift direction.</p><p>Estimate an order of magnitude whenever a numerical scale is available. Agreement among these independent checks is stronger evidence than repeating the same algebra.</p>",
+    "heading": "Independent checks"
+   },
+   {
+    "body": "<p>Real bodies acquire circulation through viscous boundary layers, starting flow, separation, and sharp-edge conditions. Potential flow alone does not select the physically realized circulation. It also misses form drag and skin friction. The point-vortex core requires a finite or excluded short-distance model.</p>",
+    "heading": "Domain of validity"
+   },
+   {
+    "body": "<p>Irrotational does not always mean zero circulation, and zero circulation does not mean every parcel is motionless. A nonzero line integral around a hole is compatible with zero local curl outside the hole because Stokes' spanning surface cannot avoid the excluded region.</p>",
+    "heading": "Common mistake",
+    "kind": "alert"
+   },
+   {
+    "body": "<p>Vortices, drains, lifting airfoils, rotating cylinders, superfluid circulation, and electromagnetic analogies all depend on separating local curl from global circulation.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/2-40T-10-16.webp\" alt=\"Circulation Loop · circulation measures loop-integrated velocity; vorticity forms oriented lines\"></button><figcaption>Contractible and core-enclosing loops distinguish zero local curl from global circulation.</figcaption></figure>",
+    "heading": "Applications"
+   }
+  ]
+ },
+ {
+  "id": "5",
+  "title": "Vortex lines",
+  "page": 10,
+  "groups": [
+   {
+    "body": "<p>How are vorticity lines transported and stretched in an ideal fluid, and which assumptions make circulation around a material loop constant?</p>"
+   },
+   {
+    "body": "<p>Vortex lines are tangent to <b><i>ω</i></b> <i>=</i> ∇ <i>×</i> <b><i>v</i></b>. For an inviscid barotropic fluid with conservative body force, Kelvin's theorem conserves circulation around a closed contour made of the same fluid particles. In an incompressible constant-density fluid, taking the curl of Euler gives the frozen-vorticity equation.</p><span class=\"fl-display\">\\frac{\\partial \\boldsymbol\\omega}{\\partial t}=\\nabla \\times(\\mathbf v\\times\\boldsymbol\\omega),\\quad\\frac{D\\boldsymbol\\omega}{Dt}=(\\boldsymbol\\omega\\cdot \\nabla )\\mathbf v,\\quad\\frac{D\\Gamma}{Dt}=0</span>",
+    "heading": "Building the model"
+   },
+   {
+    "body": "<p>Take curl of Euler: pressure and conservative-potential gradients vanish. Expand the curl of <b><i>v</i></b> <i>×</i> <b><i>ω</i></b>; incompressibility, ∇ <i>·</i> <b><i>v</i></b> <i>=0</i>, and ∇ <i>·</i> <b><i>ω</i></b> <i>=0</i> leave material advection plus the vortex-stretching term. For a material loop, differentiate the circulation while both velocity and line elements move; Euler's acceleration reduces the change to integrals of exact gradients, which vanish around the loop. Vorticity flux through a material tube is therefore frozen under the stated assumptions.</p>",
+    "heading": "Derivation"
+   },
+   {
+    "body": "<p>Vortex lines cannot begin or end inside the fluid because divergence of a curl is zero; they close, reach a boundary, or extend away. Stretching a vortex tube narrows its cross-section under incompressibility and can increase vorticity magnitude, analogous to angular-momentum conservation. Two-dimensional flow lacks ordinary vortex stretching because vorticity is perpendicular to the plane and fields do not vary along it.</p>",
+    "heading": "Physical interpretation"
+   },
+   {
+    "body": "<p>Initially zero vorticity remains zero in the ideal barotropic conservative model. Solid-body rotation has uniform vorticity twice the angular velocity. A stretched material vortex tube conserves vorticity flux. If viscosity, a nonbarotropic pressure-density arrangement, or a nonconservative force is added, new source terms can change circulation.</p>",
+    "heading": "Independent checks"
+   },
+   {
+    "body": "<p>Real viscosity diffuses vorticity and creates it at no-slip boundaries. Baroclinic torque arises when pressure and density gradients are not parallel. Shocks, free surfaces, magnetic forces, and unresolved turbulence can also modify the theorem. Frozen-in language follows material lines only while a smooth solution exists.</p>",
+    "heading": "Domain of validity"
+   },
+   {
+    "body": "<p>Kelvin's theorem is conditional, not a declaration that circulation can never be created. Everyday vortices begin because real fluids have boundaries, viscosity, density gradients, or external torques that violate the ideal assumptions.</p>",
+    "heading": "Common mistake",
+    "kind": "alert"
+   },
+   {
+    "body": "<p>Wake vortices, tornado intensification, vortex rings, propeller tips, geophysical rotation, and ideal-fluid numerical methods use vortex-line transport as their organizing picture.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/2-40T-12-21.webp\" alt=\"Vortex Lines · circulation measures loop-integrated velocity; vorticity forms oriented lines\"></button><figcaption>Material vortex tubes advect, tilt, stretch, and conserve flux in ideal flow.</figcaption></figure>",
+    "heading": "Applications"
+   }
+  ]
+ },
+ {
+  "id": "examples",
+  "title": "Worked examples and concept checks",
+  "page": 12,
+  "groups": [
+   {
+    "body": "<p><b>Problem.</b> Water of density <i>1000 kg m<sup>−3</sup></i> is static. Find gauge pressure <i>5 m</i> below a free surface.</p><p><b>Plan.</b> Integrate the vertical hydrostatic equation.</p><p><b>Solution.</b> <i>Δ p=ρ gh≈1000(9.81)(5)=4.91×10<sup>4</sup> Pa</i>.</p><p><b>Interpretation.</b> Pressure rises because lower fluid supports the weight above.</p><p><b>Verification.</b> The result is positive downward and has pressure units.</p><p><b>Extension.</b> Repeat for a liquid of half the density.</p>",
+    "heading": "Worked Example 1 - Pressure with depth",
+    "kind": "example"
+   },
+   {
+    "body": "<p><b>Problem.</b> A container accelerates horizontally with its liquid at rest relative to it. Predict the free-surface tilt.</p><p><b>Plan.</b> Use an effective body-force potential in the noninertial frame.</p><p><b>Solution.</b> The surface is perpendicular to the effective gravity <b><i>g</i></b><i><sub>eff</sub>=</i> <b><i>g</i></b> <i>-</i> <b><i>a</i></b><i><sub>frame</sub></i>, so its slope magnitude is <i>a<sub>frame</sub>/g</i>.</p><p><b>Interpretation.</b> Hydrostatics applies in the accelerating frame after the inertial force is included.</p><p><b>Verification.</b> Zero horizontal acceleration restores a level surface.</p><p><b>Extension.</b> Include slow steady rotation about a vertical axis.</p>",
+    "heading": "Worked Example 2 - Accelerating container",
+    "kind": "example"
+   },
+   {
+    "body": "<p><b>Problem.</b> A steady one-dimensional field is <i>v<sub>x</sub>=ax</i>. Find parcel acceleration.</p><p><b>Plan.</b> Keep the convective term despite steadiness.</p><p><b>Solution.</b> <i>Dv<sub>x</sub>/Dt=v<sub>x</sub>∂<sub>x</sub>v<sub>x</sub>=(ax)a=a<sup>2</sup>x</i>.</p><p><b>Interpretation.</b> A steady velocity picture can accelerate moving parcels.</p><p><b>Verification.</b> The local time derivative is zero but the answer need not be.</p><p><b>Extension.</b> Solve the parcel trajectory from <i>dx/dt=ax</i>.</p>",
+    "heading": "Worked Example 3 - Material acceleration",
+    "kind": "example"
+   },
+   {
+    "body": "<p><b>Problem.</b> An incompressible stream tube narrows from area <i>A<sub>1</sub></i> to <i>A<sub>2</sub>=A<sub>1</sub>/3</i>.</p><p><b>Plan.</b> Equate volume flow rates.</p><p><b>Solution.</b> <i>A<sub>1</sub>v<sub>1</sub>=A<sub>2</sub>v<sub>2</sub></i>, so <i>v<sub>2</sub>=3v<sub>1</sub></i>.</p><p><b>Interpretation.</b> The same volume per time crosses each section in steady flow.</p><p><b>Verification.</b> Narrower area gives higher speed.</p><p><b>Extension.</b> Write the mass-flow relation for variable density.</p>",
+    "heading": "Worked Example 4 - Continuity in a nozzle",
+    "kind": "example"
+   },
+   {
+    "body": "<p><b>Problem.</b> A broad tank has a small opening a vertical distance <i>h</i> below its free surface.</p><p><b>Plan.</b> Apply Bernoulli along a streamline and use equal atmospheric pressures.</p><p><b>Solution.</b> Neglecting free-surface speed and losses gives <i>v<sub>out</sub>=√(2gh)</i>.</p><p><b>Interpretation.</b> Potential energy per mass becomes jet kinetic energy.</p><p><b>Verification.</b> The result matches free-fall speed over height <i>h</i>.</p><p><b>Extension.</b> Explain why actual discharge also needs a contraction and loss coefficient.</p>",
+    "heading": "Worked Example 5 - Tank efflux",
+    "kind": "example"
+   },
+   {
+    "body": "<p><b>Problem.</b> A horizontal inviscid pipe changes from speed <i>v<sub>1</sub></i> to <i>v<sub>2</sub></i>.</p><p><b>Plan.</b> Apply same-streamline Bernoulli at equal height.</p><p><b>Solution.</b> <i>p<sub>1</sub>-p<sub>2</sub>=ρ(v<sub>2</sub><sup>2</sup>-v<sub>1</sub><sup>2</sup>)/2</i>.</p><p><b>Interpretation.</b> The pressure gradient supplies convective acceleration.</p><p><b>Verification.</b> If <i>v<sub>2</sub>&gt;v<sub>1</sub></i>, then <i>p<sub>2</sub>&lt;p<sub>1</sub></i>.</p><p><b>Extension.</b> Add a measured head-loss term for a real pipe.</p>",
+    "heading": "Worked Example 6 - Venturi pressure drop",
+    "kind": "example"
+   },
+   {
+    "body": "<p><b>Problem.</b> A probe brings a streamline to rest at a stagnation point. Relate static and stagnation pressure.</p><p><b>Plan.</b> Use Bernoulli between the undisturbed point and stagnation point.</p><p><b>Solution.</b> <i>p<sub>0</sub>-p=ρ v<sup>2</sup>/2</i>, so <i>v=√(2(p<sub>0</sub>-p)/ρ)</i>.</p><p><b>Interpretation.</b> Stagnation pressure converts kinetic head into pressure head.</p><p><b>Verification.</b> At zero flow the two pressures agree.</p><p><b>Extension.</b> State why compressibility matters at high Mach number.</p>",
+    "heading": "Worked Example 7 - Pitot measurement",
+    "kind": "example"
+   },
+   {
+    "body": "<p><b>Problem.</b> A velocity field is <i>v<sub>θ</sub>=Γ/(2π r)</i>. Evaluate a concentric loop integral.</p><p><b>Plan.</b> Use constant tangential speed on the circle.</p><p><b>Solution.</b> <i>∮</i> <b><i>v</i></b> <i>· d</i> <b><i>ℓ</i></b> <i>=2π r v<sub>θ</sub>=Γ</i>.</p><p><b>Interpretation.</b> Every loop encircling the excluded core has the same circulation.</p><p><b>Verification.</b> The radius cancels and orientation controls sign.</p><p><b>Extension.</b> Evaluate a small loop not enclosing the core.</p>",
+    "heading": "Worked Example 8 - Circular circulation",
+    "kind": "example"
+   },
+   {
+    "body": "<p><b>Problem.</b> Show that <i>v<sub>θ</sub>=Γ/(2π r)</i> has zero vorticity for <i>r&gt;0</i>.</p><p><b>Plan.</b> Use the cylindrical curl formula away from the axis.</p><p><b>Solution.</b> <i>ω<sub>z</sub>=(1/r)d(rv<sub>θ</sub>)/dr=(1/r)d[Γ/(2π)]/dr=0</i>.</p><p><b>Interpretation.</b> Topology stores global circulation outside a singular or excluded core.</p><p><b>Verification.</b> Stokes' theorem cannot use a spanning surface entirely in the punctured domain.</p><p><b>Extension.</b> Regularize the core with solid-body rotation.</p>",
+    "heading": "Worked Example 9 - Curl-free but circulating",
+    "kind": "example"
+   },
+   {
+    "body": "<p><b>Problem.</b> Uniform flow is superposed with circulation around a cylinder. How is lift direction inferred?</p><p><b>Plan.</b> Compare upper and lower surface speeds, then pressure by Bernoulli.</p><p><b>Solution.</b> The side where circulation reinforces the stream is faster and lower in pressure; net ideal force points toward that side. Magnitude per span is <i>ρ U|Γ|</i>, while sign depends on circulation convention.</p><p><b>Interpretation.</b> Lift is a pressure imbalance, not a direct pull by faster fluid.</p><p><b>Verification.</b> Reversing circulation reverses lift.</p><p><b>Extension.</b> Explain why potential flow alone does not select circulation.</p>",
+    "heading": "Worked Example 10 - Cylinder lift sign",
+    "kind": "example"
+   },
+   {
+    "body": "<p><b>Problem.</b> A fluid rotates as <b><i>v</i></b> <i>=</i> <b><i>Ω</i></b> <i>×</i> <b><i>r</i></b>. Find vorticity.</p><p><b>Plan.</b> Take the curl.</p><p><b>Solution.</b> <b><i>ω</i></b> <i>=2</i> <b><i>Ω</i></b>.</p><p><b>Interpretation.</b> A small material marker spins at angular velocity <b><i>ω</i></b> <i>/2</i>.</p><p><b>Verification.</b> Vorticity is uniform and aligned with the rotation axis.</p><p><b>Extension.</b> Contrast with the inverse-radius free vortex.</p>",
+    "heading": "Worked Example 11 - Solid-body vorticity",
+    "kind": "example"
+   },
+   {
+    "body": "<p><b>Problem.</b> An incompressible material vortex tube doubles in length while its volume stays fixed.</p><p><b>Plan.</b> Use volume conservation and frozen vorticity flux.</p><p><b>Solution.</b> Its cross-sectional area halves; conserved flux then makes the average vorticity magnitude double.</p><p><b>Interpretation.</b> Stretching amplifies rotation without creating vortex-line endpoints.</p><p><b>Verification.</b> Area times length remains constant.</p><p><b>Extension.</b> Explain why the analogous mechanism is absent in strictly two-dimensional flow.</p>",
+    "heading": "Worked Example 12 - Vortex stretching",
+    "kind": "example"
+   },
+   {
+    "body": "<p><b>Problem.</b> Two points lie on different streamlines of a steady rotational inviscid flow.</p><p><b>Plan.</b> Identify whether one Bernoulli constant is justified.</p><p><b>Solution.</b> Bernoulli is constant along each streamline, but the constants may differ. A single cross-stream comparison requires irrotationality or additional information.</p><p><b>Interpretation.</b> The equation's scope is part of its content.</p><p><b>Verification.</b> Compute vorticity or trace streamline connectivity before comparing.</p><p><b>Extension.</b> Add a pump and write the required energy correction.</p>",
+    "heading": "Worked Example 13 - Bernoulli applicability audit",
+    "kind": "example"
+   },
+   {
+    "body": "<p><b>Question.</b> Why is static pressure the same in every direction at one point?</p>",
+    "heading": "Concept Check 1",
+    "kind": "check",
+    "answer": "<p><b>Answer.</b> A static ordinary fluid cannot sustain shear; force balance on a vanishing wedge then requires equal normal stress on differently oriented planes.</p>"
+   },
+   {
+    "body": "<p><b>Question.</b> Can steady flow accelerate a parcel?</p>",
+    "heading": "Concept Check 2",
+    "kind": "check",
+    "answer": "<p><b>Answer.</b> Yes. The field can be time independent while its spatial variation produces convective acceleration.</p>"
+   },
+   {
+    "body": "<p><b>Question.</b> When does one Bernoulli constant apply throughout a region?</p>",
+    "heading": "Concept Check 3",
+    "kind": "check",
+    "answer": "<p><b>Answer.</b> For steady irrotational flow with the stated inviscid, density, and conservative-force assumptions.</p>"
+   },
+   {
+    "body": "<p><b>Question.</b> How can zero curl coexist with nonzero circulation?</p>",
+    "heading": "Concept Check 4",
+    "kind": "check",
+    "answer": "<p><b>Answer.</b> The loop can enclose a hole or excluded core, so it cannot be shrunk through a simply connected curl-free domain.</p>"
+   },
+   {
+    "body": "<p><b>Question.</b> What does Kelvin's theorem follow?</p>",
+    "heading": "Concept Check 5",
+    "kind": "check",
+    "answer": "<p><b>Answer.</b> The circulation around a material loop, not an arbitrary fixed loop.</p>"
+   },
+   {
+    "body": "<p><b>Question.</b> Why can vortex stretching increase vorticity?</p>",
+    "heading": "Concept Check 6",
+    "kind": "check",
+    "answer": "<p><b>Answer.</b> Frozen vorticity flux and incompressibility shrink a tube's area when its length grows.</p>"
+   },
+   {
+    "body": "<p><b>Question.</b> What breaks the dry-water model near a real wall?</p>",
+    "heading": "Concept Check 7",
+    "kind": "check",
+    "answer": "<p><b>Answer.</b> Viscosity and no-slip create a thin vorticity-bearing boundary layer.</p>"
+   }
+  ]
+ },
+ {
+  "id": "review",
+  "title": "Review and reference",
+  "page": 22,
+  "groups": [
+   {
+    "body": "<p>Static pressure is isotropic at a point but can vary strongly with position. Incompressible flow need not have uniform speed or zero vorticity. Steady fields can accelerate parcels through convection. Bernoulli's constant is generally streamline-specific and cannot be pasted across a rotational flow. Faster flow and lower pressure are joint consequences of momentum and boundary conditions, not a universal one-way causal slogan. Zero local curl does not force zero circulation around a hole. Kelvin's theorem follows a material loop only under inviscid barotropic conservative conditions. Potential flow predicts useful outer fields yet cannot select real circulation or reproduce viscous drag and separation by itself.</p>",
+    "heading": "Common mistake",
+    "kind": "alert"
+   },
+   {
+    "body": "<p>Hydrostatics balances <i>-</i> ∇ <i>p</i> against body-force density. In motion, mass conservation and Newton's law yield continuity and Euler's equation, where the material derivative includes convective acceleration. For steady inviscid flow under conservative forces, <i>p/ρ+v<sup>2</sup>/2+φ</i> is constant along a streamline and throughout a connected irrotational region. Circulation is a global loop quantity; a punctured curl-free domain can carry nonzero circulation. Superposed potential and circulation flow around a cylinder produces ideal lift, while zero-circulation symmetry produces the zero-drag paradox. Taking curl of Euler gives ideal vorticity transport. Under Kelvin's assumptions, material circulation and vortex flux are conserved, while stretching can amplify vorticity. Real boundaries and viscosity supply the crucial physics postponed to the next chapter.</p>",
+    "heading": "Chapter summary",
+    "major": true
+   },
+   {
+    "heading": "Formula sheet",
+    "kind": "part",
+    "body": ""
+   },
+   {
+    "body": "<span class=\"fl-display\">-\\nabla  p-\\rho \\nabla \\phi =\\mathbf 0,\\quad p+\\rho \\phi =C</span>",
+    "heading": "40-1 Hydrostatics"
+   },
+   {
+    "body": "<span class=\"fl-display\">\\frac{\\partial \\rho }{\\partial t}+\\nabla \\cdot (\\rho \\mathbf v)=0,\\quad\\frac{D\\mathbf v}{Dt}=\\frac{\\partial \\mathbf v}{\\partial t}+(\\mathbf v\\cdot \\nabla )\\mathbf v=-\\frac{\\nabla  p}\\rho -\\nabla \\phi</span>",
+    "heading": "40-2 The equations of motion"
+   },
+   {
+    "body": "<span class=\"fl-display\">B=\\frac p\\rho +\\frac{v^2}2+\\phi ,\\quad\\mathbf v\\cdot \\nabla  B=0,\\quad\\boldsymbol\\omega=\\mathbf 0\\Rightarrow\\nabla  B=\\mathbf 0</span>",
+    "heading": "40-3 Steady flow-Bernoulli's theorem"
+   },
+   {
+    "body": "<span class=\"fl-display\">\\Gamma=\\oint_C\\mathbf v\\cdot  d\\boldsymbol\\ell=\\int_S\\boldsymbol\\omega\\cdot  d\\mathbf A,\\quad v_\\theta =\\frac\\Gamma{2\\pi r}</span>",
+    "heading": "40-4 Circulation"
+   },
+   {
+    "body": "<span class=\"fl-display\">\\frac{\\partial \\boldsymbol\\omega}{\\partial t}=\\nabla \\times(\\mathbf v\\times\\boldsymbol\\omega),\\quad\\frac{D\\boldsymbol\\omega}{Dt}=(\\boldsymbol\\omega\\cdot \\nabla )\\mathbf v,\\quad\\frac{D\\Gamma}{Dt}=0</span>",
+    "heading": "40-5 Vortex lines"
+   },
+   {
+    "body": "<ul><li><b>Pressure.</b> Isotropic normal compressive stress in a static ordinary fluid.</li><li><b>Hydrostatics.</b> Force balance in a fluid at rest.</li><li><b>Barotropic fluid.</b> Fluid whose density is a function of pressure alone for the process considered.</li><li><b>Eulerian field.</b> Quantity specified at fixed spatial positions and times.</li><li><b>Material derivative.</b> Rate of change following a moving parcel.</li><li><b>Continuity equation.</b> Local conservation of mass.</li><li><b>Incompressible flow.</b> Flow with constant parcel density, giving zero velocity divergence.</li><li><b>Euler equation.</b> Momentum equation for an inviscid fluid.</li><li><b>Streamline.</b> Curve tangent to instantaneous velocity.</li><li><b>Bernoulli constant.</b> Steady streamline invariant of pressure, kinetic, and potential energy per mass.</li><li><b>Vorticity.</b> Curl of velocity and local circulation density.</li><li><b>Circulation.</b> Oriented velocity line integral around a closed loop.</li><li><b>Velocity potential.</b> Scalar whose gradient gives a locally irrotational velocity.</li><li><b>Multiply connected.</b> Domain containing holes that prevent some loops from contracting.</li><li><b>Vortex line.</b> Curve tangent to the vorticity field.</li><li><b>Kelvin theorem.</b> Conditional conservation of circulation around a material loop.</li><li><b>Vortex stretching.</b> Amplification or reorientation of vorticity by velocity gradients.</li><li><b>D'Alembert paradox.</b> Zero ideal drag predicted for steady inviscid potential flow around a body.</li></ul>",
+    "heading": "Glossary",
+    "major": true
+   }
+  ]
+ }
+]);

@@ -1,0 +1,674 @@
+Feynman.add('1-50', 'practice', {
+ "questions": [
+  {
+   "id": "MCQ-01",
+   "page": 4,
+   "prompt": "<p>An ideal musical tone differs most directly from noise because the tone</p>",
+   "choices": [
+    "must be a single sine wave",
+    "must have the largest possible amplitude",
+    "contains no frequencies",
+    "has a repeating waveform or stable spectral organization"
+   ]
+  },
+  {
+   "id": "MCQ-02",
+   "page": 4,
+   "prompt": "<p>A waveform repeats every <i>2.50 ms</i>. Its fundamental frequency is</p>",
+   "choices": [
+    "<i>2.50 Hz</i>",
+    "<i>250 Hz</i>",
+    "<i>400 Hz</i>",
+    "<i>2500 Hz</i>"
+   ]
+  },
+  {
+   "id": "MCQ-03",
+   "page": 4,
+   "prompt": "<p>Two steady instrument notes have the same fundamental and overall RMS level but different relative harmonic amplitudes. They differ primarily in</p>",
+   "choices": [
+    "period",
+    "timbre or quality",
+    "average level",
+    "propagation speed in air"
+   ]
+  },
+  {
+   "id": "MCQ-04",
+   "page": 4,
+   "prompt": "<p>A plucked string of length <i>L</i> with fixed endpoints has fundamental frequency</p>",
+   "choices": [
+    "<i>c/(2L)</i>",
+    "<i>c/L</i>",
+    "<i>2c/L</i>",
+    "<i>L/(2c)</i>"
+   ]
+  },
+  {
+   "id": "MCQ-05",
+   "page": 5,
+   "prompt": "<p>Halving an ideal string's vibrating length while keeping wave speed fixed makes its fundamental</p>",
+   "choices": [
+    "twice as large",
+    "half as large",
+    "four times as large",
+    "unchanged"
+   ]
+  },
+  {
+   "id": "MCQ-06",
+   "page": 5,
+   "prompt": "<p>An octave corresponds ideally to the frequency ratio</p>",
+   "choices": [
+    "<i>3:2</i>",
+    "<i>4:3</i>",
+    "<i>5:4</i>",
+    "<i>2:1</i>"
+   ]
+  },
+  {
+   "id": "MCQ-07",
+   "page": 5,
+   "prompt": "<p>A just perfect fifth above <i>440 Hz</i> is</p>",
+   "choices": [
+    "<i>550 Hz</i>",
+    "<i>586.7 Hz</i>",
+    "<i>660 Hz</i>",
+    "<i>880 Hz</i>"
+   ]
+  },
+  {
+   "id": "MCQ-08",
+   "page": 5,
+   "prompt": "<p>A periodic waveform that is not sinusoidal</p>",
+   "choices": [
+    "has no well-defined period",
+    "can be represented by a fundamental and harmonics",
+    "is necessarily random noise",
+    "must propagate at different speeds for each point"
+   ]
+  },
+  {
+   "id": "MCQ-09",
+   "page": 5,
+   "prompt": "<p>If a sustained waveform is multiplied by <i>3</i>, its mean square is multiplied by</p>",
+   "choices": [
+    "<i>3</i>",
+    "<i>√(3)</i>",
+    "<i>9</i>",
+    "<i>27</i>"
+   ]
+  },
+  {
+   "id": "MCQ-10",
+   "page": 6,
+   "prompt": "<p>What is the greatest common fundamental frequency whose integer harmonics include <i>600,800,1000 Hz</i>?</p>",
+   "choices": [
+    "<i>600 Hz</i>",
+    "<i>100 Hz</i>",
+    "<i>2400 Hz</i>",
+    "<i>200 Hz</i>"
+   ]
+  },
+  {
+   "id": "MCQ-11",
+   "page": 6,
+   "prompt": "<p>In <i>f(t)=a<sub>0</sub>+Σ<sub>n≥1</sub>[a<sub>n</sub>cos(nω<sub>0</sub>t)+b<sub>n</sub>sin(nω<sub>0</sub>t)]</i>, <i>a<sub>0</sub></i> is</p>",
+   "choices": [
+    "the time average of <i>f</i> in this convention",
+    "twice the time average",
+    "always zero",
+    "the fundamental amplitude"
+   ]
+  },
+  {
+   "id": "MCQ-12",
+   "page": 6,
+   "prompt": "<p>The angular fundamental is related to period by</p>",
+   "choices": [
+    "<i>ω<sub>0</sub>=T/(2π)</i>",
+    "<i>ω<sub>0</sub>=2π/T</i>",
+    "<i>ω<sub>0</sub>=1/T<sup>2</sup></i>",
+    "<i>ω<sub>0</sub>=2π T</i>"
+   ]
+  },
+  {
+   "id": "MCQ-13",
+   "page": 6,
+   "prompt": "<p>The harmonic <i>n=5</i> has frequency</p>",
+   "choices": [
+    "<i>5f<sub>0</sub></i>",
+    "<i>f<sub>0</sub>/5</i>",
+    "<i>f<sub>0</sub>+5 Hz</i>",
+    "<i>25f<sub>0</sub></i>"
+   ]
+  },
+  {
+   "id": "MCQ-14",
+   "page": 6,
+   "prompt": "<p>For <i>a<sub>n</sub>cos nω<sub>0</sub>t+b<sub>n</sub>sin nω<sub>0</sub>t=A<sub>n</sub>cos(nω<sub>0</sub>t-φ<sub>n</sub>)</i>, the amplitude is</p>",
+   "choices": [
+    "<i>a<sub>n</sub>+b<sub>n</sub></i>",
+    "<i>a<sub>n</sub><sup>2</sup>+b<sub>n</sub> <sup>2</sup></i>",
+    "<i>A<sub>n</sub>=√(a<sub>n</sub><sup>2</sup>+b<sub>n</sub> <sup>2</sup>)</i>",
+    "<i>|a<sub>n</sub>-b<sub>n</sub>|</i>"
+   ]
+  },
+  {
+   "id": "MCQ-15",
+   "page": 7,
+   "prompt": "<p>Changing the time origin of a periodic waveform generally</p>",
+   "choices": [
+    "changes every harmonic frequency",
+    "sets every sine coefficient to zero",
+    "changes the total mean square",
+    "rotates each sine-cosine coefficient pair without changing its length"
+   ]
+  },
+  {
+   "id": "MCQ-16",
+   "page": 7,
+   "prompt": "<p>If <i>f(t)</i> is even about the chosen origin, then</p>",
+   "choices": [
+    "all cosine coefficients vanish",
+    "all sine coefficients vanish",
+    "only even harmonic indices survive",
+    "the mean must vanish"
+   ]
+  },
+  {
+   "id": "MCQ-17",
+   "page": 7,
+   "prompt": "<p>If <i>f(t)</i> is odd about the chosen origin, then</p>",
+   "choices": [
+    "all sine coefficients vanish",
+    "only the constant survives",
+    "all harmonic amplitudes are equal",
+    "the mean and all cosine coefficients vanish"
+   ]
+  },
+  {
+   "id": "MCQ-18",
+   "page": 7,
+   "prompt": "<p>Half-wave antisymmetry <i>f(t+T/2)=-f(t)</i> forces</p>",
+   "choices": [
+    "all even harmonics and the mean to vanish",
+    "all odd harmonics to vanish",
+    "all phases to equal zero",
+    "the waveform to be sinusoidal"
+   ]
+  },
+  {
+   "id": "MCQ-19",
+   "page": 7,
+   "prompt": "<p>Two periodic waveforms can have identical harmonic magnitudes but different phases. They then</p>",
+   "choices": [
+    "must be identical",
+    "must have different total mean squares",
+    "can have different time-domain shapes",
+    "must have different fundamentals"
+   ]
+  },
+  {
+   "id": "MCQ-20",
+   "page": 8,
+   "prompt": "<p>A quarter-period delay of <i>cosω<sub>0</sub>t</i> gives</p>",
+   "choices": [
+    "<i>-cosω<sub>0</sub>t</i>",
+    "<i>sinω<sub>0</sub>t</i>",
+    "<i>-sinω<sub>0</sub>t</i>",
+    "<i>cos2ω<sub>0</sub>t</i>"
+   ]
+  },
+  {
+   "id": "MCQ-21",
+   "page": 8,
+   "prompt": "<p>The physical correlate called timbre is most closely associated, for steady tones, with</p>",
+   "choices": [
+    "air temperature only",
+    "the relative harmonic amplitudes and phases",
+    "the fundamental frequency only",
+    "the sign of pressure at one instant"
+   ]
+  },
+  {
+   "id": "MCQ-22",
+   "page": 8,
+   "prompt": "<p>A vocal-tract formant is best described as</p>",
+   "choices": [
+    "the vocal-cord fundamental only",
+    "a random gap in the spectrum",
+    "a resonant frequency region that selectively enhances source harmonics",
+    "the speed of sound in the room"
+   ]
+  },
+  {
+   "id": "MCQ-23",
+   "page": 8,
+   "prompt": "<p>For fundamentals in the ratio <i>3:2</i>, a first low-order harmonic coincidence is</p>",
+   "choices": [
+    "the third harmonic of the lower with the second of the upper",
+    "the second harmonic of both",
+    "the fundamental of the lower with the third of the upper",
+    "no coincidence at any order"
+   ]
+  },
+  {
+   "id": "MCQ-24",
+   "page": 8,
+   "prompt": "<p>Two nearly equal sinusoidal components at <i>440</i> and <i>443 Hz</i> produce beats at</p>",
+   "choices": [
+    "<i>883 Hz</i>",
+    "<i>441.5 Hz</i>",
+    "<i>6 Hz</i>",
+    "<i>3 Hz</i>"
+   ]
+  },
+  {
+   "id": "MCQ-25",
+   "page": 9,
+   "prompt": "<p>A just major triad with ratios <i>4:5:6</i> above <i>200 Hz</i> contains</p>",
+   "choices": [
+    "<i>200,240,280 Hz</i>",
+    "<i>200,300,400 Hz</i>",
+    "<i>200,250,300 Hz</i>",
+    "<i>200,205,206 Hz</i>"
+   ]
+  },
+  {
+   "id": "MCQ-26",
+   "page": 9,
+   "prompt": "<p>In twelve-tone equal temperament, one semitone multiplies frequency by</p>",
+   "choices": [
+    "<i>2/12</i>",
+    "<i>2<sup>1/12</sup></i>",
+    "<i>12<sup>2</sup></i>",
+    "<i>3/2</i>"
+   ]
+  },
+  {
+   "id": "MCQ-27",
+   "page": 9,
+   "prompt": "<p>Seven equal-tempered semitones have ratio</p>",
+   "choices": [
+    "<i>7/12</i>",
+    "<i>7·2<sup>1/12</sup></i>",
+    "<i>3/2</i> exactly",
+    "<i>2<sup>7/12</sup></i>"
+   ]
+  },
+  {
+   "id": "MCQ-28",
+   "page": 9,
+   "prompt": "<p>Sympathetic resonance occurs when</p>",
+   "choices": [
+    "a source component lies near a natural frequency of another resonator",
+    "two objects have equal masses regardless of frequency",
+    "all damping becomes infinite",
+    "a wave loses every harmonic"
+   ]
+  },
+  {
+   "id": "MCQ-29",
+   "page": 9,
+   "prompt": "<p>The statement that simple ratios contribute to consonance should be interpreted as</p>",
+   "choices": [
+    "a useful physical mechanism, not a complete universal law of musical preference",
+    "a proof that one tuning is objectively mandatory",
+    "evidence that harmonic spectra never matter",
+    "a claim that every listener reports the same judgment"
+   ]
+  },
+  {
+   "id": "MCQ-30",
+   "page": 10,
+   "prompt": "<p>Two notes with identical fundamentals but different formant envelopes can</p>",
+   "choices": [
+    "never be distinguished",
+    "have the same pitch while sounding like different vowels or instruments",
+    "have different speeds in the same air solely for that reason",
+    "contain no harmonics"
+   ]
+  },
+  {
+   "id": "MCQ-31",
+   "page": 10,
+   "prompt": "<p>The coefficient formula for <i>a<sub>n</sub></i> in this chapter's convention is</p>",
+   "choices": [
+    "<i>(1)/(T)∫<sub>0</sub><sup>T</sup> f(t)cos(nω<sub>0</sub>t) dt</i>",
+    "<i>∫<sub>0</sub><sup>T</sup> f(t) dt</i>",
+    "<i>(2)/(T)∫<sub>0</sub><sup>T</sup> f(t)cos(nω<sub>0</sub>t) dt</i>",
+    "<i>(2)/(T)∫<sub>0</sub><sup>T</sup> f<sup>2</sup>(t) dt</i>"
+   ]
+  },
+  {
+   "id": "MCQ-32",
+   "page": 10,
+   "prompt": "<p>For distinct positive integers <i>m≠ n</i>, the full-period integral of <i>cos mω<sub>0</sub>tcos nω<sub>0</sub>t</i> is</p>",
+   "choices": [
+    "<i>T</i>",
+    "<i>T/2</i>",
+    "<i>mnT</i>",
+    "zero"
+   ]
+  },
+  {
+   "id": "MCQ-33",
+   "page": 10,
+   "prompt": "<p>For a positive integer <i>n</i>, <i>∫<sub>0</sub><sup>T</sup>cos<sup>2</sup>(nω<sub>0</sub>t) dt</i> equals</p>",
+   "choices": [
+    "zero",
+    "<i>T</i>",
+    "<i>2T</i>",
+    "<i>T/2</i>"
+   ]
+  },
+  {
+   "id": "MCQ-34",
+   "page": 10,
+   "prompt": "<p>For a real waveform with complex Fourier coefficients <i>c<sub>n</sub></i>, reality requires</p>",
+   "choices": [
+    "<i>c<sub>-n</sub>=0</i> for all <i>n</i>",
+    "<i>c<sub>-n</sub>=-c<sub>n</sub></i> always",
+    "<i>c<sub>-n</sub>=c<sub>n</sub><sup>*</sup></i>",
+    "<i>c<sub>n</sub></i> must all be positive real numbers"
+   ]
+  },
+  {
+   "id": "MCQ-35",
+   "page": 11,
+   "prompt": "<p>In the two-sided convention <i>f(t)=Σ<sub>k=-∞</sub><sup>∞</sup>c<sub>k</sub>e<sup>ikω</sup><sub>0</sub><sup>t</sup></i>, if <i>a<sub>n</sub>=6</i> and <i>b<sub>n</sub>=-8</i>, the positive-index coefficient is</p>",
+   "choices": [
+    "<i>6-8i</i>",
+    "<i>c<sub>n</sub>=3+4i</i>",
+    "<i>3-4i</i>",
+    "<i>10</i>"
+   ]
+  },
+  {
+   "id": "MCQ-36",
+   "page": 11,
+   "prompt": "<p>At a jump from <i>2</i> to <i>8</i>, the Fourier series converges at the jump to</p>",
+   "choices": [
+    "<i>5</i>",
+    "<i>2</i>",
+    "<i>8</i>",
+    "<i>10</i>"
+   ]
+  },
+  {
+   "id": "MCQ-37",
+   "page": 11,
+   "prompt": "<p>Changing a periodic function's value at one isolated time</p>",
+   "choices": [
+    "changes every coefficient equally",
+    "changes only the mean",
+    "does not change any Fourier coefficient",
+    "makes the period infinite"
+   ]
+  },
+  {
+   "id": "MCQ-38",
+   "page": 11,
+   "prompt": "<p>The odd unit square wave contains</p>",
+   "choices": [
+    "only even cosine harmonics",
+    "every harmonic with equal amplitude",
+    "only a constant term",
+    "only odd sine harmonics with amplitudes <i>4/(nπ)</i>"
+   ]
+  },
+  {
+   "id": "MCQ-39",
+   "page": 11,
+   "prompt": "<p>The Gibbs phenomenon near a jump means that increasing harmonic count</p>",
+   "choices": [
+    "makes the overshoot grow without bound",
+    "narrows the ringing region but leaves a limiting fractional overshoot",
+    "eliminates all ringing after a fixed number of terms",
+    "changes the series period"
+   ]
+  },
+  {
+   "id": "MCQ-40",
+   "page": 12,
+   "prompt": "<p>A centered rectangular pulse train with duty cycle <i>D</i> has coefficient zeros when</p>",
+   "choices": [
+    "<i>nD</i> is an integer",
+    "<i>n+D=0</i>",
+    "<i>n=D</i> only",
+    "<i>n/D</i> is irrational"
+   ]
+  },
+  {
+   "id": "MCQ-41",
+   "page": 12,
+   "prompt": "<p>Parseval's identity in this convention is</p>",
+   "choices": [
+    "<i>mean(f<sup>2</sup>)=a<sub>0</sub>+Σ(a<sub>n</sub>+b<sub>n</sub>)</i>",
+    "<i>mean(f<sup>2</sup>)=½a<sub>0</sub><sup>2</sup>+Σ(a<sub>n</sub><sup>2</sup>+b<sub>n</sub><sup>2</sup>)</i>",
+    "<i>mean(f<sup>2</sup>)=0</i> for every periodic <i>f</i>",
+    "<i>mean(f<sup>2</sup>)=a<sub>0</sub><sup>2</sup>+½Σ<sub>n≥1</sub>(a<sub>n</sub><sup>2</sup>+b<sub>n</sub><sup>2</sup>)</i>"
+   ]
+  },
+  {
+   "id": "MCQ-42",
+   "page": 12,
+   "prompt": "<p>The RMS value of <i>f(t)=6cosω<sub>0</sub>t+8sinω<sub>0</sub>t</i> is</p>",
+   "choices": [
+    "<i>14</i>",
+    "<i>10/√(2)</i>",
+    "<i>10</i>",
+    "<i>√(14)</i>"
+   ]
+  },
+  {
+   "id": "MCQ-43",
+   "page": 12,
+   "prompt": "<p>If only harmonic phases change while every <i>A<sub>n</sub></i> and <i>a<sub>0</sub></i> stays fixed, total mean square</p>",
+   "choices": [
+    "must double",
+    "must become zero",
+    "stays fixed",
+    "becomes undefined"
+   ]
+  },
+  {
+   "id": "MCQ-44",
+   "page": 12,
+   "prompt": "<p>Applying Parseval to the unit square wave gives</p>",
+   "choices": [
+    "<i>Σ<sub>n odd</sub>1/n<sup>2</sup>=π<sup>2</sup>/8</i>",
+    "<i>Σ<sub>n odd</sub>1/n=0</i>",
+    "<i>Σ<sub>n odd</sub>n<sup>2</sup>=8/π<sup>2</sup></i>",
+    "<i>Σ<sub>n odd</sub>1/n<sup>2</sup>=1</i>"
+   ]
+  },
+  {
+   "id": "MCQ-45",
+   "page": 13,
+   "prompt": "<p>Applying Parseval to the periodic waveform <i>g(t)=(t-T/2)<sup>2</sup></i> yields</p>",
+   "choices": [
+    "<i>Σ<sub>n odd</sub>(1)/(n<sup>2</sup>)=(π<sup>2</sup>)/(8)</i>",
+    "<i>Σ<sub>n=1</sub><sup>∞</sup>(1)/(n<sup>4</sup>)=(π<sup>2</sup>)/(6)</i>",
+    "<i>Σ<sub>n=1</sub><sup>∞</sup>(1)/(n<sup>4</sup>)=(π<sup>4</sup>)/(90)</i>",
+    "<i>Σ<sub>n=1</sub><sup>∞</sup>(1)/(n<sup>2</sup>)=(π<sup>4</sup>)/(90)</i>"
+   ]
+  },
+  {
+   "id": "MCQ-46",
+   "page": 13,
+   "prompt": "<p>For voltage <i>v(t)</i> across a resistor <i>R</i>, average power is</p>",
+   "choices": [
+    "<i>mean(v)/R</i>",
+    "<i>mean(v<sup>2</sup>)/R</i>",
+    "<i>Rmean(v<sup>2</sup>)</i>",
+    "<i>√(mean(v<sup>2</sup>))/R<sup>2</sup></i>"
+   ]
+  },
+  {
+   "id": "MCQ-47",
+   "page": 13,
+   "prompt": "<p>For <i>y=K[x+ε x<sup>2</sup>]</i> driven by <i>x=cosω t</i>, the generated constant shift is called</p>",
+   "choices": [
+    "dispersion",
+    "resonance",
+    "diffraction",
+    "rectification"
+   ]
+  },
+  {
+   "id": "MCQ-48",
+   "page": 13,
+   "prompt": "<p>Multiplying a carrier <i>cosω<sub>c</sub>t</i> by a modulation tone <i>cosω<sub>m</sub>t</i> is equivalently described by spectral lines at</p>",
+   "choices": [
+    "DC only",
+    "only <i>2ω<sub>c</sub></i>",
+    "<i>ω<sub>c</sub>-ω<sub>m</sub></i> and <i>ω<sub>c</sub>+ω<sub>m</sub></i>",
+    "<i>ω<sub>m</sub></i> only"
+   ]
+  },
+  {
+   "id": "MCQ-49",
+   "page": 13,
+   "prompt": "<p>Which statement correctly describes nonlinear frequency conversion in communication equipment?</p>",
+   "choices": [
+    "An AM transmitter uses nonlinear mixing to make carrier sidebands, and a receiver can recover audio through a difference-frequency process.",
+    "A linear resistor alone always translates radio frequency directly to audio.",
+    "An AM receiver must eliminate every difference frequency.",
+    "Only mechanical strings can produce modulation."
+   ]
+  },
+  {
+   "id": "MCQ-50",
+   "page": 14,
+   "prompt": "<p>Which pair gives two real consequences of nonlinearity discussed in this chapter?</p>",
+   "choices": [
+    "A perfectly linear loudspeaker generates new harmonics, while glass can only lower light frequency.",
+    "Loud audio chains or the ear can create distortion products, and an intense optical field in a nonlinear medium can generate light at <i>2ω</i>.",
+    "Nonlinearity removes all audio harmonics and makes optical frequency undefined.",
+    "Both effects require the output to remain proportional to input amplitude."
+   ]
+  },
+  {
+   "id": "FRQ-01",
+   "page": 14,
+   "title": "Period, pitch, and level",
+   "prompt": "<p>A pressure waveform repeats exactly every <i>T=4.00 ms</i>. Its first three nonzero harmonic amplitudes are <i>A<sub>1</sub>=2.0</i>, <i>A<sub>2</sub>=0.80</i>, and <i>A<sub>4</sub>=0.40</i> in pressure units.</p><p><b>(a) (3 points)</b> Find the fundamental and the frequencies of the listed harmonics.</p><p><b>(b) (3 points)</b> Explain why the missing third harmonic does not destroy periodicity.</p><p><b>(c) (3 points)</b> If the whole waveform is multiplied by three, state what happens to frequency, normalized timbre, RMS, and mean square.</p><p><b>(d) (3 points)</b> Distinguish the ideal periodic model from real note attack, decay, and noise.</p>"
+  },
+  {
+   "id": "FRQ-02",
+   "page": 14,
+   "title": "Plucked-string round trip",
+   "prompt": "<p>An ideal string of vibrating length <i>L=0.650 m</i> carries transverse waves at <i>c=260 m s<sup>−1</sup></i>. Both endpoints are fixed.</p><p><b>(a) (3 points)</b> Use a round-trip argument to find the fundamental period.</p><p><b>(b) (3 points)</b> Find the fundamental and fifth-harmonic frequencies and wavelengths.</p><p><b>(c) (3 points)</b> Predict all frequency changes if the vibrating length is halved.</p><p><b>(d) (3 points)</b> State assumptions and explain how stiffness could alter the ideal harmonic pattern.</p>"
+  },
+  {
+   "id": "FRQ-03",
+   "page": 14,
+   "title": "Simple frequency ratios",
+   "prompt": "<p>Take <i>264 Hz</i> as a lower note. Use ideal just ratios <i>2:1</i>, <i>3:2</i>, and <i>5:4</i>.</p><p><b>(a) (3 points)</b> Calculate the octave, perfect fifth, and major third above the lower note.</p><p><b>(b) (3 points)</b> Identify one low-order harmonic coincidence for the fifth.</p><p><b>(c) (3 points)</b> Identify one low-order harmonic coincidence for the major third.</p><p><b>(d) (3 points)</b> Explain what these coincidences do and do not establish about consonance.</p>"
+  },
+  {
+   "id": "FRQ-04",
+   "page": 15,
+   "title": "Reading a Fourier series",
+   "prompt": "<p>Let <i>f(t)=1+3cosω<sub>0</sub>t-4sinω<sub>0</sub>t+2cos2ω<sub>0</sub>t</i>.</p><p><b>(a) (3 points)</b> State the mean and all nonzero real coefficients.</p><p><b>(b) (3 points)</b> Convert the fundamental pair to amplitude-phase form <i>A<sub>1</sub>cos(ω<sub>0</sub>t-φ<sub>1</sub>)</i>.</p><p><b>(c) (3 points)</b> Find the mean square and RMS using Parseval.</p><p><b>(d) (3 points)</b> Describe what a time shift can change and what it must preserve.</p>"
+  },
+  {
+   "id": "FRQ-05",
+   "page": 15,
+   "title": "Symmetry forecast",
+   "prompt": "<p>A periodic waveform has period <i>T</i>, is odd about <i>t=0</i>, and satisfies <i>f(t+T/2)=-f(t)</i>. It is piecewise smooth.</p><p><b>(a) (3 points)</b> Use parity to determine which coefficient families vanish.</p><p><b>(b) (3 points)</b> Use half-wave antisymmetry to determine which indices vanish.</p><p><b>(c) (3 points)</b> Write the most general surviving real Fourier series.</p><p><b>(d) (3 points)</b> Explain why these selection rules do not determine the numerical coefficient values.</p>"
+  },
+  {
+   "id": "FRQ-06",
+   "page": 15,
+   "title": "Time shift and coefficient rotation",
+   "prompt": "<p>Start with <i>f(t)=4cosω<sub>0</sub>t+3sin2ω<sub>0</sub>t</i>. Define <i>g(t)=f(t-T/4)</i>.</p><p><b>(a) (3 points)</b> Find <i>g(t)</i> explicitly.</p><p><b>(b) (3 points)</b> List the nonzero real coefficients of <i>g</i>.</p><p><b>(c) (3 points)</b> Compare harmonic amplitudes and mean squares of <i>f</i> and <i>g</i>.</p><p><b>(d) (3 points)</b> Generalize the phase change for harmonic <i>n</i> under delay <i>t<sub>0</sub></i>.</p>"
+  },
+  {
+   "id": "FRQ-07",
+   "page": 15,
+   "title": "Comparing timbre spectra",
+   "prompt": "<p>Instrument A has normalized amplitudes <i>A<sub>1</sub>:A<sub>2</sub>:A<sub>3</sub>:A<sub>4</sub>=1:0.60:0.30:0.10</i>. Instrument B has <i>1:0.10:0.55:0.05</i>. They play the same <i>220 Hz</i> note at equal RMS level.</p><p><b>(a) (3 points)</b> List the four spectral frequencies for each instrument.</p><p><b>(b) (3 points)</b> Explain why their pitches may agree while their steady timbres differ.</p><p><b>(c) (3 points)</b> State what equal RMS does and does not imply.</p><p><b>(d) (3 points)</b> Design a controlled recording comparison.</p>"
+  },
+  {
+   "id": "FRQ-08",
+   "page": 15,
+   "title": "Harmonic coincidence and detuning",
+   "prompt": "<p>A lower note is <i>300 Hz</i>. Compare an upper just fifth at <i>450 Hz</i> with a slightly detuned upper note at <i>452 Hz</i>.</p><p><b>(a) (3 points)</b> Find the first low-order coincidence for the just fifth.</p><p><b>(b) (3 points)</b> Find the nearby pair and beat rate for the detuned case.</p><p><b>(c) (3 points)</b> Explain how harmonic amplitudes affect whether the beating matters.</p><p><b>(d) (3 points)</b> Give two qualifications to a simple-ratio theory of consonance.</p>"
+  },
+  {
+   "id": "FRQ-09",
+   "page": 16,
+   "title": "Equal temperament and cents",
+   "prompt": "<p>Use <i>f<sub>A</sub>=440 Hz</i>. Compare the equal-tempered fifth <i>2<sup>7/12</sup></i> with the just fifth <i>3/2</i>.</p><p><b>(a) (3 points)</b> Calculate both upper frequencies.</p><p><b>(b) (3 points)</b> Calculate their frequency difference.</p><p><b>(c) (3 points)</b> Calculate their interval difference in cents.</p><p><b>(d) (3 points)</b> Explain why equal temperament accepts the discrepancy.</p>"
+  },
+  {
+   "id": "FRQ-10",
+   "page": 16,
+   "title": "Sympathetic resonance experiment",
+   "prompt": "<p>Two lightly damped strings are near each other. String A is driven; string B is not directly touched. B has natural frequencies <i>250,500,750,.. Hz</i>.</p><p><b>(a) (3 points)</b> Predict B's response when A supplies a strong <i>500 Hz</i> component.</p><p><b>(b) (3 points)</b> Predict what happens if A supplies only <i>530 Hz</i>.</p><p><b>(c) (3 points)</b> Explain the roles of coupling and damping.</p><p><b>(d) (3 points)</b> Design controls that distinguish sympathetic response from direct mechanical contact or microphone leakage.</p>"
+  },
+  {
+   "id": "FRQ-11",
+   "page": 16,
+   "title": "Deriving orthogonality",
+   "prompt": "<p>Let <i>ω<sub>0</sub>=2π/T</i>. Consider the real harmonic basis on one full period.</p><p><b>(a) (3 points)</b> Derive the cosine-cosine orthogonality integral using product-to-sum.</p><p><b>(b) (3 points)</b> State the corresponding sine-sine and sine-cosine results.</p><p><b>(c) (3 points)</b> Use the result to derive the formula for <i>a<sub>m</sub></i>.</p><p><b>(d) (3 points)</b> Explain why the constant coefficient has a different normalization.</p>"
+  },
+  {
+   "id": "FRQ-12",
+   "page": 16,
+   "title": "Centered pulse train",
+   "prompt": "<p>A periodic even waveform of period <i>T</i> equals <i>A</i> for <i>|t|&lt;T/6</i> and zero for the remainder of <i>-T/2&lt;t&lt;T/2</i>.</p><p><b>(a) (3 points)</b> Find its duty cycle, mean, and all sine coefficients.</p><p><b>(b) (3 points)</b> Derive the cosine coefficients.</p><p><b>(c) (3 points)</b> Identify the first three positive harmonic indices whose cosine coefficients vanish.</p><p><b>(d) (3 points)</b> State the limiting Fourier value at each pulse edge and connect coefficient decay to smoothness.</p>"
+  },
+  {
+   "id": "FRQ-13",
+   "page": 17,
+   "title": "Complex Fourier representation",
+   "prompt": "<p>A real signal has <i>a<sub>0</sub>=2</i>, <i>a<sub>1</sub>=4</i>, <i>b<sub>1</sub>=-6</i>, <i>a<sub>2</sub>=0</i>, and <i>b<sub>2</sub>=8</i>, with all higher coefficients zero.</p><p><b>(a) (3 points)</b> Find <i>c<sub>0</sub>,c<sub>±1</sub>,c<sub>±2</sub></i> for <i>f=Σ c<sub>n</sub>e<sup>inω</sup><sub>0</sub><sup>t</sup></i>.</p><p><b>(b) (3 points)</b> Verify conjugate symmetry.</p><p><b>(c) (3 points)</b> Use complex Parseval to find mean square.</p><p><b>(d) (3 points)</b> Explain the meaning of negative frequency here.</p>"
+  },
+  {
+   "id": "FRQ-14",
+   "page": 17,
+   "title": "Odd square-wave coefficients",
+   "prompt": "<p>Define <i>f(t)=1</i> for <i>0&lt;t&lt;T/2</i>, <i>f(t)=-1</i> for <i>-T/2&lt;t&lt;0</i>, and extend periodically.</p><p><b>(a) (3 points)</b> Use symmetry to eliminate coefficient families.</p><p><b>(b) (3 points)</b> Derive <i>b<sub>n</sub></i> and state which indices survive.</p><p><b>(c) (3 points)</b> Write the first three nonzero terms.</p><p><b>(d) (3 points)</b> Evaluate the limiting series at a continuity point and at a jump.</p>"
+  },
+  {
+   "id": "FRQ-15",
+   "page": 17,
+   "title": "Gibbs phenomenon and convergence",
+   "prompt": "<p>A Fourier partial sum approximates a periodic signal that jumps from <i>-2</i> to <i>4</i>.</p><p><b>(a) (3 points)</b> State the limiting value exactly at the jump.</p><p><b>(b) (3 points)</b> Describe how ringing changes as more harmonics are included.</p><p><b>(c) (3 points)</b> Explain why persistent overshoot does not contradict mean-square convergence.</p><p><b>(d) (3 points)</b> Compare a sharp coefficient cutoff with smoothing or windowing.</p>"
+  },
+  {
+   "id": "FRQ-16",
+   "page": 17,
+   "title": "Deriving Parseval",
+   "prompt": "<p>Let <i>f(t)=a<sub>0</sub>+Σ<sub>n≥1</sub>[a<sub>n</sub>cos nω<sub>0</sub>t+b<sub>n</sub>sin nω<sub>0</sub>t]</i>, with convergence sufficient to justify the operations.</p><p><b>(a) (3 points)</b> Square the series conceptually and explain why cross terms vanish on averaging.</p><p><b>(b) (3 points)</b> Derive Parseval's identity in this convention.</p><p><b>(c) (3 points)</b> Explain why harmonic phase does not enter total mean square.</p><p><b>(d) (3 points)</b> Interpret the omitted tail as truncation error.</p>"
+  },
+  {
+   "id": "FRQ-17",
+   "page": 17,
+   "title": "Square-wave energy",
+   "prompt": "<p>Use the unit odd square wave with <i>b<sub>n</sub>=4/(nπ)</i> for positive odd <i>n</i> and zero otherwise.</p><p><b>(a) (3 points)</b> Find its direct mean square and RMS.</p><p><b>(b) (3 points)</b> Use Parseval to derive an odd reciprocal-square identity.</p><p><b>(c) (3 points)</b> Find the fraction of energy in the fundamental and in the first three nonzero harmonics.</p><p><b>(d) (3 points)</b> Explain why good energy capture does not eliminate visible edge error.</p>"
+  },
+  {
+   "id": "FRQ-18",
+   "page": 18,
+   "title": "RMS power and phases",
+   "prompt": "<p>A voltage across an <i>8.0 Ω</i> resistor is <i>v(t)=12+10cosω<sub>0</sub>t+4cos(3ω<sub>0</sub>t+δ)</i> volts.</p><p><b>(a) (3 points)</b> Find <i>mean(v<sup>2</sup>)</i> for any <i>δ</i>.</p><p><b>(b) (3 points)</b> Find RMS voltage and average power.</p><p><b>(c) (3 points)</b> Find the separate DC, fundamental, and third-harmonic power contributions.</p><p><b>(d) (3 points)</b> Explain which electrical quantities can still depend on <i>δ</i>.</p>"
+  },
+  {
+   "id": "FRQ-19",
+   "page": 18,
+   "title": "Nonlinear harmonic generation",
+   "prompt": "<p>A weak memoryless device follows <i>y=α x+β x<sup>2</sup>+γ x<sup>3</sup></i>. First let <i>x=Acosω t</i>.</p><p><b>(a) (3 points)</b> Expand the output into DC, fundamental, second-, and third-harmonic contributions, and name the DC-producing process.</p><p><b>(b) (3 points)</b> State how each generated component scales with <i>A</i>.</p><p><b>(c) (3 points)</b> For two tones <i>ω<sub>c</sub>,ω<sub>m</sub></i>, identify the quadratic cross frequencies and explain their equivalent amplitude-modulation interpretation.</p><p><b>(d) (3 points)</b> Give one nonlinear consequence or application in each setting: hearing/audio equipment, AM radio transmission and reception, and optics.</p>"
+  },
+  {
+   "id": "FRQ-20",
+   "page": 18,
+   "title": "Integrated Fourier investigation",
+   "prompt": "<p>A periodic laboratory signal has period <i>2.00 ms</i>, mean <i>1.0 V</i>, and measured real coefficients <i>a<sub>1</sub>=3.0 V</i>, <i>b<sub>1</sub>=4.0 V</i>, <i>a<sub>2</sub>=-2.0 V</i>, and <i>b<sub>2</sub>=0</i>. Other spectral content may be unresolved. Direct measurement gives <i>v<sub>rms</sub>=4.00 V</i>.</p><p><b>(a) (3 points)</b> Find the fundamental, harmonic frequencies, amplitudes, and phases.</p><p><b>(b) (3 points)</b> Use measured coefficients to calculate captured mean square and compare with the direct value.</p><p><b>(c) (3 points)</b> Infer unresolved mean square and give possible physical or measurement sources.</p><p><b>(d) (3 points)</b> Lay out a complete audit and reconstruction plan.</p>"
+  }
+ ]
+});

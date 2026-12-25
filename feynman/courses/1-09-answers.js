@@ -1,0 +1,602 @@
+Feynman.add('1-09', 'answers', {
+ "MCQ-01": {
+  "answer": "B",
+  "page": 3,
+  "why": "<p>Newton's second law in its primary form is <b><i>F</i></b><i><sub>net</sub>=d</i><b><i>p</i></b><i>/dt</i>. A constant net force therefore gives a constant momentum derivative.</p><p>The question tests the difference between momentum change and scalar speed or energy change.</p>",
+  "other": {
+   "A": "<p>Constant force does not make position change at a constant rate. Position changes at the velocity, and the velocity itself changes under the force, so position is generally quadratic in time.</p>",
+   "C": "<p>A force perpendicular to velocity can change momentum direction while leaving speed momentarily unchanged. Constant force also need not produce a constant rate of speed change in a general vector motion.</p>",
+   "D": "<p>The kinetic-energy rate is power, <b><i>F</i></b><i>·</i><b><i>v</i></b>, which changes as velocity changes and can be zero for a perpendicular force.</p>"
+  }
+ },
+ "MCQ-02": {
+  "answer": "D",
+  "page": 3,
+  "why": "<p>Mass is the inertial parameter measured in kilograms. Weight is <b><i>W</i></b><i>=m</i><b><i>g</i></b>, so it changes when the local gravitational field changes.</p><p>An object of mass <i>6.0 kg</i> remains a <i>6.0 kg</i> object on Mars. Its weight is smaller because Martian <i>g</i> is smaller. A scale calibrated to display kilograms can conceal this distinction, but the physical quantities remain different.</p>",
+  "other": {
+   "A": "<p>The instrument's inertia is unchanged, but gravitational force differs between planets.</p>",
+   "B": "<p>Transport does not reduce the object's mass in this classical model; the changed quantity is weight.</p>",
+   "C": "<p>Mass and weight are not two names for one quantity. They have different dimensions and units.</p>"
+  }
+ },
+ "MCQ-03": {
+  "answer": "A",
+  "page": 4,
+  "why": "<p>Uniform circular motion requires inward acceleration <i>a<sub>r</sub>=v<sup>2</sup>/R</i>, so <i>F<sub>net</sub>=ma<sub>r</sub>=mv<sup>2</sup>/R</i>.</p><p>The force points toward the circle's center while instantaneous velocity is tangent to the path. Their perpendicularity explains how direction can change without a change in speed.</p>",
+  "other": {
+   "B": "<p><i>mv/R<sup>2</sup></i> has dimensions <i>kg s<sup>−1</sup></i>, not force, and has the wrong dependence on speed.</p>",
+   "C": "<p><i>mR/v<sup>2</sup></i> does not have force dimensions and reverses the physical dependence: faster motion requires more, not less, inward force.</p>",
+   "D": "<p>Constant speed is not constant velocity. Direction changes, so acceleration and net force are nonzero.</p>"
+  }
+ },
+ "MCQ-04": {
+  "answer": "C",
+  "page": 4,
+  "why": "<p>Differentiating <i>m</i><b><i>v</i></b> gives <i>m d</i><b><i>v</i></b><i>/dt+</i><b><i>v</i></b> <i>dm/dt=m</i><b><i>a</i></b><i>+</i><b><i>v</i></b> <i>dm/dt</i>.</p><p>The formal derivative is useful, but it is not by itself a complete rocket equation because ejected or accreted matter carries momentum across the chosen boundary. The safest general statement is <b><i>F</i></b><i><sub>net</sub>=d</i><b><i>p</i></b><i>/dt</i> for a correctly defined system.</p>",
+  "other": {
+   "A": "<p><i>m</i><b><i>v</i></b> is momentum itself, not its time derivative.</p>",
+   "B": "<p>The product rule does not multiply <i>dm/dt</i> by acceleration. It multiplies it by velocity.</p>",
+   "D": "<p>The reduction to <i>m</i><b><i>a</i></b> requires <i>dm/dt=0</i> for a particle model. An open variable-mass system also needs momentum-flux accounting.</p>"
+  }
+ },
+ "MCQ-05": {
+  "answer": "B",
+  "page": 4,
+  "why": "<p>Add by components: <i>F<sub>x</sub>=4-1-3=0</i> and <i>F<sub>y</sub>=0+3-1=2</i>, giving <i>(0,2) N</i>.</p><p>Net force is the signed component sum of all external forces. A zero <i>x</i>-component means no <i>x</i>-acceleration for constant mass, while the positive <i>y</i>-component produces positive <i>y</i>-acceleration.</p>",
+  "other": {
+   "A": "<p>The <i>x</i>-components cancel, but the <i>y</i>-components do not.</p>",
+   "C": "<p>This swaps the surviving component. Vector addition must preserve axis labels.</p>",
+   "D": "<p>This resembles adding selected magnitudes and ignores signs, so it is not a vector sum.</p>"
+  }
+ },
+ "MCQ-06": {
+  "answer": "A",
+  "page": 4,
+  "why": "<p>From <i>F=ma</i>, <i>1 N=1 kg m s<sup>−2</sup></i>.</p><p>Dimensional analysis is not merely a memorization check. It would catch, for example, a proposed centripetal force <i>mv/R<sup>2</sup></i>, because that expression cannot reduce to <i>kg m s<sup>−2</sup></i>.</p>",
+  "other": {
+   "B": "<p><i>kg m s<sup>−1</sup></i> is the unit of momentum.</p>",
+   "C": "<p><i>kg m<sup>2</sup> s<sup>−2</sup></i> is the unit of energy, the joule.</p>",
+   "D": "<p><i>m s<sup>−2</sup></i> is acceleration; it lacks the mass factor needed for force.</p>"
+  }
+ },
+ "MCQ-07": {
+  "answer": "D",
+  "page": 5,
+  "why": "<p>Exhaust leaves with momentum relative to the rocket. A rocket-only system exchanges momentum through its boundary, so the changing mass and momentum flux must be treated consistently.</p><p>Writing only <i>m(t)</i><b><i>a</i></b><i>=</i><b><i>F</i></b><i><sub>external</sub></i> omits the propulsive effect. Conversely, blindly expanding <i>d(m</i><b><i>v</i></b><i>)/dt</i> without specifying exhaust velocity and system boundary is not a complete model.</p>",
+  "other": {
+   "A": "<p>Energy bookkeeping may be complex, but energy conservation is not the reason the momentum equation needs a flux term.</p>",
+   "B": "<p>Rocket velocity is a vector like any other velocity.</p>",
+   "C": "<p>Newtonian mechanics is widely used away from surfaces, including in spacecraft dynamics.</p>"
+  }
+ },
+ "MCQ-08": {
+  "answer": "C",
+  "page": 5,
+  "why": "<p>A changing direction means <i>Δ</i><b><i>p</i></b><i>≠0</i>, so <i>d</i><b><i>p</i></b><i>/dt≠0</i> even if <i>|</i><b><i>p</i></b><i>|</i> stays fixed.</p><p>Uniform circular motion is the standard example. The derivative points inward and is perpendicular to momentum. This is why a centripetal force can continuously turn an object without doing instantaneous work on it.</p>",
+  "other": {
+   "A": "<p>Zero net force would make the entire momentum vector constant, not just its magnitude.</p>",
+   "B": "<p>Constant mass is fully compatible with a turning momentum vector.</p>",
+   "D": "<p>With constant mass, constant momentum magnitude means constant speed, not increasing speed.</p>"
+  }
+ },
+ "MCQ-09": {
+  "answer": "A",
+  "page": 5,
+  "why": "<p>Speed is the magnitude: <i>√((-3)<sup>2</sup>+4<sup>2</sup>+0<sup>2</sup>)=5 m s<sup>−1</sup></i>.</p><p>The <i>3</i>-<i>4</i>-<i>5</i> right triangle provides a quick check. Velocity is <i>(-3,4,0) m s<sup>−1</sup></i>; speed is the scalar <i>5 m s<sup>−1</sup></i>.</p>",
+  "other": {
+   "B": "<p>Subtracting component magnitudes, <i>4-3</i>, is not the Euclidean norm.</p>",
+   "C": "<p>Speed cannot be negative. The negative <i>x</i>-component indicates direction, not negative magnitude.</p>",
+   "D": "<p>Adding absolute component values gives <i>7</i>, but that is not the vector magnitude.</p>"
+  }
+ },
+ "MCQ-10": {
+  "answer": "B",
+  "page": 5,
+  "why": "<p>Net displacement is zero, making average velocity zero, while distance divided by elapsed time is positive.</p><p>Average velocity depends on displacement <i>Δ</i><b><i>r</i></b>; average speed depends on path length <i>Δ s</i>. The two agree in magnitude only for motion that does not reverse or curve away from the direct displacement path.</p>",
+  "other": {
+   "A": "<p>Distance traveled is one circumference, so average speed is positive.</p>",
+   "C": "<p>This reverses the definitions of average speed and average velocity.</p>",
+   "D": "<p>Circumference over time is average speed, not average velocity for a closed lap.</p>"
+  }
+ },
+ "MCQ-11": {
+  "answer": "C",
+  "page": 6,
+  "why": "<p><i>v<sub>x</sub>=dx/dt=4t</i>, and <i>a<sub>x</sub>=dv<sub>x</sub>/dt=4 m s<sup>−2</sup></i>.</p><p>Vector differentiation can be performed component by component in a fixed Cartesian basis. Other components of <b><i>r</i></b><i>(t)</i> do not affect <i>a<sub>x</sub></i>, though a force law may later couple the equations through position.</p>",
+  "other": {
+   "A": "<p><i>2</i> is the coefficient in <i>x(t)</i>, not the second derivative.</p>",
+   "B": "<p><i>2t</i> is not even the first derivative of <i>2t<sup>2</sup></i>; that derivative is <i>4t</i>.</p>",
+   "D": "<p><i>4t</i> is <i>v<sub>x</sub></i>, not <i>a<sub>x</sub></i>.</p>"
+  }
+ },
+ "MCQ-12": {
+  "answer": "D",
+  "page": 6,
+  "why": "<p>At a spring turning point the cart is instantaneously at rest, but displacement and restoring force are maximal, so acceleration is nonzero.</p><p>Velocity describes the current rate of position change; acceleration describes the current rate of velocity change. Neither quantity has to vanish when the other does.</p>",
+  "other": {
+   "A": "<p>Uniform straight-line motion has constant velocity and zero acceleration.</p>",
+   "B": "<p>Rest with zero net force remains rest in an inertial frame, so acceleration is zero.</p>",
+   "C": "<p>Coasting with no net force gives constant, generally nonzero velocity and zero acceleration.</p>"
+  }
+ },
+ "MCQ-13": {
+  "answer": "B",
+  "page": 6,
+  "why": "<p><i>F<sub>x</sub>=Fcosθ=(20)cos60°=10.0 N</i>.</p><p>Always state where the angle is measured from. With <i>θ</i> measured from <i>+x</i>, cosine gives the adjacent <i>x</i>-component and sine the <i>y</i>-component.</p>",
+  "other": {
+   "A": "<p><i>17.3 N</i> is <i>20sin60°</i>, the <i>y</i>-component for this angle convention.</p>",
+   "C": "<p>The full magnitude equals a component only when the vector lies along that axis.</p>",
+   "D": "<p>The force is above the positive <i>x</i>-axis, so its <i>x</i>-component is positive.</p>"
+  }
+ },
+ "MCQ-14": {
+  "answer": "C",
+  "page": 6,
+  "why": "<p>Velocity points <i>+x</i> and acceleration points <i>-x</i>; their dot product is negative, so speed is decreasing.</p><p>The sign of <b><i>v</i></b><i>·</i><b><i>a</i></b> is diagnostic: positive means speed increases, negative means it decreases, and zero means no instantaneous first-order change in speed.</p>",
+  "other": {
+   "A": "<p>Turning without instantaneous speed change requires acceleration perpendicular to velocity, not antiparallel.</p>",
+   "B": "<p>Acceleration opposite <i>+x</i> reduces a positive <i>x</i>-velocity.</p>",
+   "D": "<p>Nonzero acceleration implies nonzero net force for a positive constant mass.</p>"
+  }
+ },
+ "MCQ-15": {
+  "answer": "A",
+  "page": 7,
+  "why": "<p>With gravity as the only force, <i>a<sub>x</sub>=0</i> and <i>a<sub>y</sub>=-g</i>. Hence <i>v<sub>x</sub></i> is constant while <i>v<sub>y</sub></i> changes linearly.</p><p>Component independence comes from the force components in this model. Air drag would couple the components because drag depends on the full velocity vector.</p>",
+  "other": {
+   "B": "<p>Vertical speed changes except at isolated instants; total speed generally changes too.</p>",
+   "C": "<p>At the apex <i>v<sub>y</sub>=0</i>, but vertical acceleration remains <i>-g</i>.</p>",
+   "D": "<p>Gravity is vertical, so it changes the vertical component, not the horizontal one.</p>"
+  }
+ },
+ "MCQ-16": {
+  "answer": "D",
+  "page": 7,
+  "why": "<p>A rotation preserves vector length, so the magnitude is coordinate-independent.</p><p>The physical vector is not its component list. Different observers using rotated Cartesian axes can report different components while agreeing on magnitude and geometric direction in space.</p>",
+  "other": {
+   "A": "<p>A rotation generally changes the projection on the <i>x</i>-axis.</p>",
+   "B": "<p>The <i>y</i>-component likewise depends on axis orientation.</p>",
+   "C": "<p>Component signs can change when axes rotate or reverse.</p>"
+  }
+ },
+ "MCQ-17": {
+  "answer": "C",
+  "page": 7,
+  "why": "<p>From <i>a<sub>x</sub>=-(k/m)x=-8.0x</i>, <i>k=m(8.0)=(0.50)(8.0)=4.0 N m<sup>−1</sup></i>.</p><p>The units confirm the result: <i>(kg)(s<sup>−2</sup>)=kg s<sup>−2</sup>=N m<sup>−1</sup></i>.</p>",
+  "other": {
+   "A": "<p>The coefficient <i>8.0 s<sup>−2</sup></i> is <i>k/m</i>, not <i>k</i> itself.</p>",
+   "B": "<p>This divides by the mass rather than multiplying.</p>",
+   "D": "<p>This is the reciprocal of <i>16</i> and has no basis in the equation.</p>"
+  }
+ },
+ "MCQ-18": {
+  "answer": "B",
+  "page": 7,
+  "why": "<p>Kinetic friction exerted by the table on a right-sliding block points left.</p><p>Other valid forces would include the table's normal force upward and Earth's gravitational force downward. A free-body diagram depends on a clearly chosen system boundary.</p>",
+  "other": {
+   "A": "<p>Velocity is not a force, and there is no generic \"force of motion.\"</p>",
+   "C": "<p>Acceleration is the response to net force, not an additional force.</p>",
+   "D": "<p>The diagram should show forces acting on the block. The block's force on the table acts on a different object.</p>"
+  }
+ },
+ "MCQ-19": {
+  "answer": "D",
+  "page": 8,
+  "why": "<p>Hooke's law gives <i>F<sub>s</sub>=-kx=0</i> exactly at the equilibrium position.</p><p>Zero force means zero instantaneous acceleration, not zero velocity. The cart continues through equilibrium because of its existing momentum, then the restoring force reverses direction on the other side.</p>",
+  "other": {
+   "A": "<p>An undamped oscillator generally crosses equilibrium with its greatest speed.</p>",
+   "B": "<p>Kinetic energy can be maximal at equilibrium.</p>",
+   "C": "<p>Momentum is <i>mv</i>, so it can be nonzero when the cart crosses <i>x=0</i>.</p>"
+  }
+ },
+ "MCQ-20": {
+  "answer": "A",
+  "page": 8,
+  "why": "<p>From <i>g(h)=GM/(R+h)<sup>2</sup></i>, the fractional variation is small when <i>h≪ R</i>.</p><p>Constant <i>g</i> is a local approximation to inverse-square gravity. The vector can also change direction over travel comparable to the planet's radius, even if its magnitude were treated approximately.</p>",
+  "other": {
+   "B": "<p>Gravitational magnitude decreases with distance, so a single constant <b><i>g</i></b> cannot apply everywhere.</p>",
+   "C": "<p>The local field is independent of the test mass in this ideal model.</p>",
+   "D": "<p>The approximation concerns spatial range, not whether the object is moving.</p>"
+  }
+ },
+ "MCQ-21": {
+  "answer": "A",
+  "page": 8,
+  "why": "<p>With <i>x&gt;0</i>, <i>F<sub>x</sub>=-kx&lt;0</i>. Since <i>v<sub>x</sub>&lt;0</i> as well, force and velocity are parallel, so speed increases.</p>",
+  "other": {
+   "B": "<p>The restoring force must point toward <i>x=0</i>, which is negative from positive displacement.</p>",
+   "C": "<p>Force and velocity have the same negative direction, so the cart speeds up rather than slows.</p>",
+   "D": "<p>It assigns both the wrong force direction and the wrong speed trend.</p><p>\"Negative acceleration\" does not inherently mean slowing. Compare acceleration with velocity. Same signs in one dimension increase speed; opposite signs decrease it.</p>"
+  }
+ },
+ "MCQ-22": {
+  "answer": "C",
+  "page": 8,
+  "why": "<p>A second-order equation normally requires <i>x(t<sub>0</sub>)</i> and <i>v(t<sub>0</sub>)</i> to select one trajectory.</p><p>Equivalently, rewrite the second-order equation as two first-order equations for the state <i>(x,v)</i>. Both state components must be initialized.</p>",
+  "other": {
+   "A": "<p>Acceleration may follow from the force law but does not specify where the object starts or which way it moves.</p>",
+   "B": "<p>At one position, solutions can have different velocities.</p>",
+   "D": "<p>Force and mass specify an acceleration rule, not an initial state.</p>"
+  }
+ },
+ "MCQ-23": {
+  "answer": "B",
+  "page": 9,
+  "why": "<p>It says the current acceleration <i>dv/dt</i> is <i>-ω<sup>2</sup></i> times the current displacement.</p><p>The equation is a local evolution rule. Repeated analytical or numerical integration turns that rule plus initial data into a global trajectory.</p>",
+  "other": {
+   "A": "<p>The equation specifies a derivative, not an explicit time function <i>x(t)</i>.</p>",
+   "C": "<p>It confuses velocity with its derivative. The left side is <i>dv/dt</i>, not <i>v</i>.</p>",
+   "D": "<p>Many motions satisfy the same equation; initial position and velocity select one.</p>"
+  }
+ },
+ "MCQ-24": {
+  "answer": "D",
+  "page": 9,
+  "why": "<p><i>v<sub>1</sub>=v<sub>0</sub>+a<sub>0</sub>Δ t=0+(-1.00)(0.10)=-0.10</i>.</p><p>The position update is <i>x<sub>1</sub>=x<sub>0+v0</sub>Δ t=1.00</i> under forward Euler, illustrating its use of beginning-of-step values.</p>",
+  "other": {
+   "A": "<p>It has the wrong sign; the initial acceleration is <i>-x<sub>0</sub>=-1.00</i>.</p>",
+   "B": "<p>Velocity begins at zero but changes during the first step because acceleration is nonzero.</p>",
+   "C": "<p>This uses acceleration as velocity without multiplying by <i>Δ t</i>.</p>"
+  }
+ },
+ "MCQ-25": {
+  "answer": "D",
+  "page": 9,
+  "why": "<p>Over fixed duration <i>T</i>, the number of steps is <i>N=T/Δ t</i>. Roughly <i>N</i> contributions of size <i>(Δ t)<sup>2</sup></i> yield an overall scale <i>O(Δ t)</i>.</p><p>This is an order argument rather than a claim that all errors add with identical sign. A formal convergence analysis gives the same first-order global result under suitable smoothness and stability conditions.</p>",
+  "other": {
+   "A": "<p>Roundoff is a separate effect and does not define Euler's order.</p>",
+   "B": "<p>Units do not remove an error power.</p>",
+   "C": "<p>The force law can remain exact while discretization error accumulates.</p>"
+  }
+ },
+ "MCQ-26": {
+  "answer": "A",
+  "page": 9,
+  "why": "<p>The first stored velocity lies halfway through the first interval, so <i>v<sub>1/2</sub>=v<sub>0+</sub>(1)/(2)a<sub>0</sub>Δ t</i>.</p><p>After initialization, <i>v<sub>n+1/2</sub>=v<sub>n-1/2</sub>+a<sub>n</sub>Δ t</i> and <i>x<sub>n+1</sub>=x<sub>n+vn+1/2</sub>Δ t</i>. Preserving the time labels prevents mixing staggered quantities.</p>",
+  "other": {
+   "B": "<p>This advances to a full-step velocity <i>v<sub>1</sub></i>, not the needed half-step value.</p>",
+   "C": "<p>An acceleration times <i>(Δ t)<sup>2</sup></i> has units of position, so it cannot be added to velocity.</p>",
+   "D": "<p><i>a<sub>0</sub>/v<sub>0</sub></i> can be undefined and has units of inverse time, not velocity.</p>"
+  }
+ },
+ "MCQ-27": {
+  "answer": "C",
+  "page": 10,
+  "why": "<p>If <i>E≈ C(Δ t)<sup>2</sup></i>, then <i>E(Δ t/2)≈ C(Δ t)<sup>2</sup>/4</i>.</p><p>The factor-of-four test works only once the steps are small enough that the leading second-order term dominates. Failure can indicate steps that are too coarse, nonsmooth dynamics, roundoff, or an implementation error.</p>",
+  "other": {
+   "A": "<p>A factor of two is characteristic of a first-order leading error.</p>",
+   "B": "<p>A factor of eight would correspond to third-order scaling.</p>",
+   "D": "<p>A factor of sixteen corresponds to fourth-order scaling.</p>"
+  }
+ },
+ "MCQ-28": {
+  "answer": "B",
+  "page": 10,
+  "why": "<p>Forward Euler is known to create secular energy growth for an oscillator; the drift belongs to the discretization.</p><p>Step refinement slows forward-Euler drift but does not change its qualitative long-time tendency. A time-centered or symplectic-like method is usually preferable for long conservative simulations.</p>",
+  "other": {
+   "A": "<p>The ideal undamped spring model contains no physical energy source.</p>",
+   "C": "<p>Mechanical energy is conserved in the ideal mass-spring model.</p>",
+   "D": "<p>The problem states an ideal oscillator; numerical drift does not imply changing mass.</p>"
+  }
+ },
+ "MCQ-29": {
+  "answer": "A",
+  "page": 10,
+  "why": "<p>Insensitivity to a smaller step is evidence that discretization error is under control for the implemented equations and chosen output.</p><p>The justified conclusion is deliberately limited. Verification asks whether the equations are solved correctly; validation asks whether those equations adequately represent the physical system.</p>",
+  "other": {
+   "B": "<p>Missing drag or relativity would remain missing at every time step.</p>",
+   "C": "<p>Step refinement says nothing about measurement uncertainty in the initial state.</p>",
+   "D": "<p>Agreement between numerical resolutions is not agreement with experiment.</p>"
+  }
+ },
+ "MCQ-30": {
+  "answer": "D",
+  "page": 10,
+  "why": "<p>Since <i>|</i><b><i>a</i></b><i>|=μ/r<sup>2</sup></i>, both magnitude and direction can change rapidly at small <i>r</i>, so a formerly adequate step may skip essential curvature.</p><p>Adaptive methods shorten steps where estimated error is large. A point-mass collision also exposes the model's singularity; finite size or collision physics may then matter.</p>",
+  "other": {
+   "A": "<p>Newtonian gravity remains attractive in the model.</p>",
+   "B": "<p>Velocity components remain well defined.</p>",
+   "C": "<p>A planet's mass need not change during a close encounter.</p>"
+  }
+ },
+ "MCQ-31": {
+  "answer": "A",
+  "page": 11,
+  "why": "<p>Here <i>r=5</i>, so <i>a<sub>x</sub>=-μ x/r<sup>3</sup>=-(10)(3)/125=-30/125=-6/25</i>.</p><p>The companion component is <i>a<sub>y</sub>=-(10)(4)/125=-8/25</i>. Their magnitude is <i>√(36+64)/25=10/25=0.4=μ/r<sup>2</sup></i>, confirming the inverse-square law.</p>",
+  "other": {
+   "B": "<p><i>-3/5</i> is <i>-x/r</i>, merely a direction cosine without the gravitational magnitude.</p>",
+   "C": "<p>This is too large by a factor of five and results from an incorrect denominator.</p>",
+   "D": "<p>Gravity points toward the origin; with <i>x&gt;0</i>, <i>a<sub>x</sub></i> must be negative.</p>"
+  }
+ },
+ "MCQ-32": {
+  "answer": "C",
+  "page": 11,
+  "why": "<p><b><i>r</i></b><i>̂=</i><b><i>r</i></b><i>/r</i>, so <i>-(μ/r<sup>2</sup>)</i><b><i>r</i></b><i>̂=-μ</i><b><i>r</i></b><i>/r<sup>3</sup></i>.</p><p>Checking the magnitude resolves the apparent paradox:</p><span data-pending=\"1-09A-11-25\"></span>",
+  "other": {
+   "A": "<p>The acceleration magnitude remains inverse square.</p>",
+   "B": "<p>The component form comes from vector geometry, not differentiating the denominator.</p>",
+   "D": "<p>Test mass cancels from acceleration and has no relation to the extra <i>r</i>.</p>"
+  }
+ },
+ "MCQ-33": {
+  "answer": "D",
+  "page": 11,
+  "why": "<p><b><i>τ</i></b><i>=</i><b><i>r</i></b><i>×</i><b><i>F</i></b><i>=0</i>, so <b><i>L</i></b> has constant direction; <b><i>r</i></b> and <b><i>v</i></b> remain in the plane perpendicular to it.</p><p>The special initial condition <i>z=v<sub>z</sub>=0</i> provides an equivalent component argument: <i>a<sub>z</sub>=0</i>, so the motion remains in the <i>xy</i>-plane.</p>",
+  "other": {
+   "A": "<p>Speed changes around an eccentric orbit.</p>",
+   "B": "<p>Inverse-square force magnitude varies with radius.</p>",
+   "C": "<p>Central-force trajectories include ellipses, parabolas, hyperbolas, and radial paths.</p>"
+  }
+ },
+ "MCQ-34": {
+  "answer": "A",
+  "page": 12,
+  "why": "<p>Equating <i>v<sub>c</sub><sup>2</sup>/r=μ/r<sup>2</sup></i> gives <i>v<sub>c</sub>=√(μ/r)</i>.</p><p>Dimensional confirmation: <i>[μ/r]=m<sup>2</sup> s<sup>−2</sup></i>, whose square root is <i>m s<sup>−1</sup></i>.</p>",
+  "other": {
+   "B": "<p><i>μ/r<sup>2</sup></i> is gravitational acceleration, not speed.</p>",
+   "C": "<p>It has incorrect dimensions and predicts speed increasing with orbit radius.</p>",
+   "D": "<p>This is the circular period <i>T</i>, not speed.</p>"
+  }
+ },
+ "MCQ-35": {
+  "answer": "D",
+  "page": 12,
+  "why": "<p><i>T∝ r<sup>3/2</sup></i>, so <i>T<sub>2</sub>/T<sub>1</sub>=4<sup>3/2</sup>=(√(4))<sup>3</sup>=8</i>.</p><p>Equivalently, <i>T<sup>2</sup>∝ r<sup>3</sup></i>: increasing radius by four increases <i>T<sup>2</sup></i> by <i>64</i>, so <i>T</i> increases by eight.</p>",
+  "other": {
+   "A": "<p>A factor of two would follow from <i>T∝√(r)</i>, not Kepler scaling.</p>",
+   "B": "<p>Period is not directly proportional to radius.</p>",
+   "C": "<p>This uses <i>T∝ r<sup>2</sup></i>.</p>"
+  }
+ },
+ "MCQ-36": {
+  "answer": "B",
+  "page": 12,
+  "why": "<p>For a bound Kepler ellipse, <i>ε=-μ/(2a)&lt;0</i>.</p><p>Specific energy is <i>ε=v<sup>2</sup>/2-μ/r</i>. Negative potential contribution dominating kinetic energy means the body lacks the energy to reach infinite separation with nonnegative residual speed.</p>",
+  "other": {
+   "A": "<p>Positive specific energy corresponds to an unbound hyperbolic orbit.</p>",
+   "C": "<p>Zero is the parabolic escape boundary, not a bound orbit.</p>",
+   "D": "<p>Energy sign, together with the ideal inverse-square model, determines whether the orbit is bound; nonzero speed alone is insufficient.</p>"
+  }
+ },
+ "MCQ-37": {
+  "answer": "A",
+  "page": 12,
+  "why": "<p>A central force has zero torque about the center, so <b><i>L</i></b><i>=</i><b><i>r</i></b><i>× m</i><b><i>v</i></b> is conserved.</p><p>Angular momentum conservation implies planar motion and constant areal velocity. It does not imply constant speed or circular geometry.</p>",
+  "other": {
+   "B": "<p>The velocity vector changes continuously under gravity.</p>",
+   "C": "<p>Acceleration changes magnitude and direction as position changes.</p>",
+   "D": "<p>Radius varies in a noncircular orbit.</p>"
+  }
+ },
+ "MCQ-38": {
+  "answer": "D",
+  "page": 13,
+  "why": "<p>Zero central torque gives constant angular momentum <i>h</i>, and <i>dA/dt=h/2</i>, so equal time intervals sweep equal areas.</p><p>The equal-area law is therefore a geometric expression of angular momentum conservation, not an additional empirical force rule once central gravity is assumed.</p>",
+  "other": {
+   "A": "<p>Negative energy identifies a bound orbit but does not directly establish equal areas.</p>",
+   "B": "<p>Planetary speed generally increases near periapsis and decreases near apoapsis.</p>",
+   "C": "<p>Gravitational acceleration magnitude changes as <i>1/r<sup>2</sup></i>.</p>"
+  }
+ },
+ "MCQ-39": {
+  "answer": "C",
+  "page": 13,
+  "why": "<p>Length and time units have been chosen so <i>GM T<sub>0</sub><sup>2</sup>/L<sub>0</sub><sup>3</sup>=1</i>; the physical scales are encoded rather than destroyed.</p><p>Dimensionless equations simplify arithmetic and expose controlling ratios, but results must be converted with the declared scales before comparison with physical measurements.</p>",
+  "other": {
+   "A": "<p>The dimensionless equation still contains a second time derivative and therefore acceleration.</p>",
+   "B": "<p>The inward vector direction remains explicit as <i>-</i><b><i>r</i></b><i>/r<sup>3</sup></i>.</p>",
+   "D": "<p>Initial position and velocity are still required.</p>"
+  }
+ },
+ "MCQ-40": {
+  "answer": "D",
+  "page": 13,
+  "why": "<p>At <i>r=0.500</i>, <i>r<sup>3</sup>=0.125</i>, so <i>a<sub>x</sub>=-x/r<sup>3</sup>=-0.500/0.125=-4.00</i>.</p><p>Since <i>y=0</i>, <i>a<sub>y</sub>=0</i>. The acceleration magnitude also equals <i>μ/r<sup>2</sup>=1/0.25=4</i>, confirming the component calculation.</p>",
+  "other": {
+   "A": "<p>This equals <i>-1/r</i>, not <i>-x/r<sup>3</sup></i>.</p>",
+   "B": "<p>The magnitude <i>4</i> is right, but gravity points toward negative <i>x</i>.</p>",
+   "C": "<p>This treats acceleration as simply <i>-x</i>, which is the oscillator law.</p>"
+  }
+ },
+ "MCQ-41": {
+  "answer": "B",
+  "page": 13,
+  "why": "<p>Both gravitational force on <i>i</i> and inertial response contain <i>m<sub>i</sub></i>, so it cancels from <b><i>a</i></b><i><sub>i</sub></i>.</p><p>Although <i>m<sub>i</sub></i> is absent from its own acceleration formula, it still affects every other body's acceleration as one of their source masses.</p>",
+  "other": {
+   "A": "<p>Each source mass <i>m<sub>j</sub></i> determines its gravitational contribution and remains in the sum.</p>",
+   "C": "<p>Cancellation is algebraic and does not single out the largest body.</p>",
+   "D": "<p>The accelerated body's own mass does cancel under ideal Newtonian gravity.</p>"
+  }
+ },
+ "MCQ-42": {
+  "answer": "D",
+  "page": 14,
+  "why": "<p>Using a newly advanced position for one body while others remain at old positions makes the result depend on update order and evaluates no consistent system state.</p><p>A synchronized algorithm first computes all accelerations from the same state, stores them, and only then advances the bodies according to the selected integration scheme.</p>",
+  "other": {
+   "A": "<p>Different bodies generally have different vector accelerations.</p>",
+   "B": "<p>Distance dependence is essential to gravity.</p>",
+   "C": "<p>Velocities are still required to update positions and define the state.</p>"
+  }
+ },
+ "MCQ-43": {
+  "answer": "A",
+  "page": 14,
+  "why": "<p>The planet pulls on the star as the star pulls on the planet. Both move around their common center of mass.</p><p>When <i>m≪ M</i>, the star's displacement and acceleration are small compared with the planet's, making the fixed-center model useful but still approximate.</p>",
+  "other": {
+   "B": "<p>Stellar mass is central to the gravitational force.</p>",
+   "C": "<p>This contradicts mutual gravitational interaction and momentum conservation.</p>",
+   "D": "<p>Fixing the star changes its response, not the gravitational field used for the planet.</p>"
+  }
+ },
+ "MCQ-44": {
+  "answer": "C",
+  "page": 14,
+  "why": "<p>Precision ephemerides fit extensive observations and use relativistic, multi-body, finite-body, and reference-system refinements absent from the simple model.</p><p>The modern method retains the chapter's conceptual architecture-state plus dynamics plus integration-but strengthens the model, data estimation, standards, and error control.</p>",
+  "other": {
+   "A": "<p>Both the classroom model and a modern ephemeris track position and velocity.</p>",
+   "B": "<p>Both can advance equations numerically in time.</p>",
+   "D": "<p>Cartesian component equations are already present in the chapter.</p>"
+  }
+ },
+ "MCQ-45": {
+  "answer": "B",
+  "page": 14,
+  "why": "<p>Step halving probes sensitivity to temporal discretization and therefore numerical error.</p><p>Verification and validation must be kept separate. A converged answer can solve an incomplete equation accurately, while an excellent physical model can still be integrated poorly.</p>",
+  "other": {
+   "A": "<p>Adding drag changes the physical model.</p>",
+   "C": "<p>Improving a mass measurement reduces parameter uncertainty, not integration error.</p>",
+   "D": "<p>Relativity adds physical terms missing from a Newtonian model.</p>"
+  }
+ },
+ "MCQ-46": {
+  "answer": "D",
+  "page": 15,
+  "why": "<p>It has units <i>m s<sup>−2</sup></i>, correct sign geometry, and combines with other components to give magnitude <i>μ/r<sup>2</sup></i>.</p><p>Both dimension and recombined magnitude should be checked; either one catches common denominator errors.</p>",
+  "other": {
+   "A": "<p><i>-μ x/r</i> has dimensions <i>m<sup>3</sup> s<sup>−2</sup></i>, not acceleration.</p>",
+   "B": "<p><i>-μ/r<sup>2</sup></i> has acceleration units and gives a magnitude, but without a component direction factor it cannot represent signed <i>a<sub>x</sub></i>.</p>",
+   "C": "<p><i>-μ x/r<sup>2</sup></i> has units <i>m<sup>2</sup> s<sup>−2</sup></i> and produces an inverse-first-power vector magnitude.</p>"
+  }
+ },
+ "MCQ-47": {
+  "answer": "A",
+  "page": 15,
+  "why": "<p>With no vertical acceleration, the upward normal force and downward weight balance: <i>N-mg=0</i>.</p><p>The horizontal equation is separate: <i>-kx=ma<sub>x</sub></i>. Component equations preserve both vector direction and physical interaction identity.</p>",
+  "other": {
+   "B": "<p>It adds oppositely directed forces and equates them to horizontal acceleration.</p>",
+   "C": "<p>The horizontal spring force does not replace the table's normal force.</p>",
+   "D": "<p>It mixes a horizontal spring force into the vertical balance.</p>"
+  }
+ },
+ "MCQ-48": {
+  "answer": "C",
+  "page": 15,
+  "why": "<p>Equal impulses give equal <i>Δ p</i>. From <i>v=p/m</i>, half the mass gives twice the final speed when both start at rest.</p><p>This illustrates why momentum form is often clearer: equal force histories guarantee equal momentum changes before mass is used to translate momentum into velocity.</p>",
+  "other": {
+   "A": "<p>Momentum change is impulse <i>∫</i><b><i>F</i></b> <i>dt</i>, independent of cart mass for the same force history.</p>",
+   "B": "<p>The lighter cart also receives the same impulse.</p>",
+   "D": "<p>Equal speed would require the heavier cart to have greater momentum, contrary to equal impulse from rest.</p>"
+  }
+ },
+ "MCQ-49": {
+  "answer": "A",
+  "page": 15,
+  "why": "<p>Speed above circular makes the orbit extend outward; speed below escape keeps specific energy negative, producing a bound ellipse.</p><p>The initial point is typically periapsis when the velocity is tangential and greater than circular. The orbit remains bound but is not circular.</p>",
+  "other": {
+   "B": "<p>A circular orbit requires exactly <i>v<sub>c</sub>=√(μ/r)</i> with tangential direction.</p>",
+   "C": "<p>A parabolic path requires exactly escape speed and zero specific energy.</p>",
+   "D": "<p>A hyperbola requires speed above escape and positive specific energy.</p>"
+  }
+ },
+ "MCQ-50": {
+  "answer": "B",
+  "page": 16,
+  "why": "<p>Significant change under refinement shows that the coarse result is not yet supported as a converged position prediction.</p><p>Run at least one still smaller step and examine the convergence ratio. Multiple independent diagnostics are stronger than any single check.</p>",
+  "other": {
+   "A": "<p>Good behavior of one invariant is encouraging but cannot override strong step dependence in the requested trajectory.</p>",
+   "C": "<p>An invariant check addresses numerical structure, not completeness of the physical force model.</p>",
+   "D": "<p>Refinement does not automatically make the new result wrong; it supplies evidence that must be followed with additional resolutions.</p>"
+  }
+ },
+ "FRQ-01": {
+  "page": 20,
+  "why": "<p><b>(a)</b> Newton's second law is</p><span data-pending=\"1-09A-20-10\"></span><p>Initially,</p><span data-pending=\"1-09A-20-11\"></span><p><b>(b)</b> The impulse equals momentum change:</p><span data-pending=\"1-09A-20-12\"></span><p>Thus</p><span data-pending=\"1-09A-20-13\"></span><span data-pending=\"1-09A-20-14\"></span><p>Therefore <i>Δ</i><b><i>p</i></b><i>=(4.00,6.00) kg m s<sup>−1</sup></i>.</p><p><b>(c)</b> <b><i>p</i></b><i><sub>f</sub>=(10.00,4.00) kg m s<sup>−1</sup></i>, so</p><span data-pending=\"1-09A-21-14\"></span><p><b>(d)</b> Force fixes the vector derivative of momentum. Speed depends on the magnitude of momentum, and kinetic-energy rate is</p><span data-pending=\"1-09A-21-15\"></span><p>Even the constant <i>y</i>-force contributes changing power because <i>v<sub>y</sub></i> changes. The time-dependent <i>x</i>-force also changes both magnitude and direction of <b><i>p</i></b>. Hence neither scalar rate must be constant.</p>",
+  "review": "<ul><li><b>(a), 3 points:</b> States momentum-form law (1); computes both initial components (1); includes vector units (1).</li><li><b>(b), 3 points:</b> Sets up vector impulse integral (1); obtains <i>4.00</i> and <i>6.00</i> (1); states the momentum-change vector with units (1).</li><li><b>(c), 3 points:</b> Adds momentum correctly (1); divides by mass for the velocity vector (1); obtains speed <i>5.39 m s<sup>−1</sup></i></li></ul><p>(1).</p><ul><li><b>(d), 3 points:</b> Distinguishes vector momentum from speed (1); uses or explains <b><i>F</i></b><i>·</i><b><i>v</i></b> for energy rate (1); gives a coherent nonconstant-rate conclusion (1).</li></ul><p><b>Acceptable alternatives.</b> Directly integrate <b><i>a</i></b><i>=</i><b><i>F</i></b><i>/m</i> to get final velocity. <b>Common errors.</b> Using final force times total time for the <i>x</i>-impulse; adding component magnitudes; reporting <i>(5,2)</i> as a speed rather than velocity.</p>"
+ },
+ "FRQ-02": {
+  "page": 21,
+  "why": "<p><b>(a)</b></p><span data-pending=\"1-09A-21-16\"></span><span data-pending=\"1-09A-21-17\"></span><p>Both forces point locally downward.</p><p><b>(b)</b> The horizontal spring force gives</p><span data-pending=\"1-09A-22-13\"></span><p>at both locations. The inertial mass is unchanged; only vertical weight changes. The normal force balances the location-dependent weight without altering ideal horizontal dynamics.</p><p><b>(c)</b> One option is to apply a calibrated horizontal force and measure acceleration from position-versus-time data, then infer</p><span data-pending=\"1-09A-22-14\"></span><p>Measure force with a calibrated sensor, time with a clock, and position with an optical encoder; use multiple force values and fit <i>F</i> versus <i>a</i>. Another valid method uses a calibrated spring of known <i>k</i>, measures oscillation period <i>T</i>, and calculates <i>m=k(T/2π)<sup>2</sup></i>.</p><p><b>(d)</b> Track friction would reduce the net force below the sensor's applied-force reading, biasing <i>F/a</i> high if ignored. Sensor calibration or timing error creates systematic scale error. Spring nonlinearity, air drag, track tilt, and finite position resolution are additional limitations. Reversing track direction and repeating trials can reveal some biases.</p>",
+  "review": "<ul><li><b>(a), 3 points:</b> Earth weight (1); Moon weight (1); correct units/direction and mass-weight distinction (1).</li><li><b>(b), 3 points:</b> Correct <i>1.50 m s<sup>−2</sup></i> calculation (1); same result at both sites (1); physical explanation (1).</li><li><b>(c), 3 points:</b> Viable dynamic method (1); names measured variables (1); gives valid inference equation or fit (1).</li><li><b>(d), 3 points:</b> First limitation with effect (1); second limitation with effect (1); mitigation or uncertainty discussion (1).</li></ul><p><b>Acceptable alternatives.</b> Compare periods against a reference mass or use centripetal force at measured speed and radius. <b>Common errors.</b> Giving weight in kilograms; using lunar weight as inertial mass; claiming horizontal acceleration scales with <i>g</i> despite a specified horizontal net force.</p>"
+ },
+ "FRQ-03": {
+  "page": 22,
+  "why": "<p><b>(a)</b> Differentiate componentwise:</p><span data-pending=\"1-09A-22-15\"></span><span data-pending=\"1-09A-22-16\"></span><p><b>(b)</b> At <i>t=1.00 s</i>,</p><span data-pending=\"1-09A-23-15\"></span><span data-pending=\"1-09A-23-16\"></span><p><b>(c)</b></p><span data-pending=\"1-09A-23-17\"></span><p>Since <i>d(v<sup>2</sup>/2)/dt=</i><b><i>v</i></b><i>·</i><b><i>a</i></b>, speed is increasing at that instant.</p><p><b>(d)</b> <i>v<sub>x</sub>=2</i> is a horizontal line. <i>v<sub>y</sub>=6t</i> is a straight line from <i>0</i> to <i>12 m s<sup>−1</sup></i> with slope <i>6 m s<sup>−2</sup></i>. <i>v<sub>z</sub>=-3t<sup>2</sup></i> is a downward-opening-in-value parabola beginning at zero and reaching <i>-12 m s<sup>−1</sup></i>; its slope <i>-6t</i> becomes increasingly negative.</p>",
+  "review": "<ul><li><b>(a), 3 points:</b> Correct velocity (1); correct acceleration (1); units/clear component notation (1).</li><li><b>(b), 3 points:</b> Correct velocity vector (1); correct magnitude setup (1); <i>7.00 m s<sup>−1</sup></i> (1).</li><li><b>(c), 3 points:</b> Correct dot product (1); correct sign (1); valid speed-change interpretation (1).</li><li><b>(d), 3 points:</b> Correct <i>v<sub>x</sub></i> graph (1); correct <i>v<sub>y</sub></i> graph (1); correct signed curved <i>v<sub>z</sub></i> graph and slopes/endpoints (1).</li></ul><p><b>Acceptable alternatives.</b> Differentiate <i>v=√(4+36t<sup>2</sup>+9t<sup>4</sup>)</i> directly at <i>t=1</i>. <b>Common errors.</b> Reporting a negative speed; treating <i>(2,6,-3)</i> as acceleration; assuming any perpendicular-looking components imply <b><i>v</i></b><i>·</i><b><i>a</i></b><i>=0</i>.</p>"
+ },
+ "FRQ-04": {
+  "page": 23,
+  "why": "<p><b>(a)</b> After release, the only force is weight <i>m</i><b><i>g</i></b> downward. With <i>+y</i> upward,</p><span data-pending=\"1-09A-23-18\"></span><p>Thus <i>a<sub>x</sub>=0</i> and <i>a<sub>y</sub>=-g</i>.</p><p><b>(b)</b> Initial components are</p><span data-pending=\"1-09A-24-11\"></span><span data-pending=\"1-09A-24-12\"></span><p>At the apex <i>v<sub>y</sub>=0</i>, so</p><span data-pending=\"1-09A-24-13\"></span><span data-pending=\"1-09A-24-14\"></span><p><b>(c)</b></p><span data-pending=\"1-09A-24-15\"></span><p>Therefore <b><i>v</i></b><i>=(13.79</i> <b><i>i</i></b><i>̂-3.13</i> <b><i>j</i></b><i>̂) m s<sup>−1</sup></i>.</p><p><b>(d)</b> With quadratic drag,</p><span data-pending=\"1-09A-24-16\"></span><p>Then <i>F<sub>Dx</sub>=-c|</i><b><i>v</i></b><i>|v<sub>x</sub></i> and <i>F<sub>Dy</sub>=-c|</i><b><i>v</i></b><i>|v<sub>y</sub></i>; both depend on the total speed <i>√(v<sub>x</sub><sup>2</sup>+v<sub>y</sub><sup>2</sup>)</i>. Horizontal velocity is no longer constant, ascent/descent symmetry fails, and the two component equations are coupled.</p>",
+  "review": "<ul><li><b>(a), 3 points:</b> Correct free-body content (1); correct <i>x</i> equation (1); correct <i>y</i> equation/sign (1).</li><li><b>(b), 3 points:</b> Resolves initial velocity (1); time <i>1.18 s</i> (1); horizontal distance <i>16.3 m</i> (1).</li><li><b>(c), 3 points:</b> Correct constant <i>v<sub>x</sub></i> (1); correct <i>v<sub>y</sub></i> (1); vector with units/sign (1).</li><li><b>(d), 3 points:</b> Identifies drag direction/dependence (1); explains component coupling (1); names a failed ideal conclusion (1).</li></ul><p><b>Acceptable alternatives.</b> Use <i>y(t)</i> to find the apex after completing the square. Linear drag earns conceptual credit if clearly identified as an alternative model. <b>Common errors.</b> Setting acceleration to zero at the apex; adding a \"launch force\" after release; using <i>18 m s<sup>−1</sup></i> as horizontal speed.</p>"
+ },
+ "FRQ-05": {
+  "page": 25,
+  "why": "<p><b>(a)</b></p><span data-pending=\"1-09A-25-15\"></span><p>directed toward the center.</p><p><b>(b)</b></p><span data-pending=\"1-09A-25-16\"></span><p>inward. On a level road, static friction exerted by the road on the tires can supply this horizontal net force.</p><p><b>(c)</b></p><span data-pending=\"1-09A-25-17\"></span><p>Angular speed is <i>ω=v/R=0.250 s<sup>−1</sup></i>, so</p><span data-pending=\"1-09A-25-18\"></span><p>or <i>1.43°</i>. Consistently, <i>pΔθ=(900)(20.0)(0.0250)=450 kg m s<sup>−1</sup></i>.</p><p><b>(d)</b> Velocity is tangent; acceleration and net force are radially inward and perpendicular to velocity. Instantaneous power is</p><span data-pending=\"1-09A-25-19\"></span><p>Thus the ideal net force turns momentum without changing kinetic energy or speed.</p>",
+  "review": "<ul><li><b>(a), 3 points:</b> Formula (1); <i>5.00 m s<sup>−2</sup></i> (1); inward direction (1).</li><li><b>(b), 3 points:</b> Correct force (1); direction (1); plausible static-friction source (1).</li><li><b>(c), 3 points:</b> Momentum change (1); angle <i>0.0250 rad</i> (1); consistent method/units (1).</li><li><b>(d), 3 points:</b> Correct vector geometry (1); dot-product or work argument (1); correct constant-energy interpretation (1).</li></ul><p><b>Acceptable alternatives.</b> Obtain angle from arc length <i>vΔ t=RΔθ</i>. <b>Common errors.</b> Declaring force zero because speed is constant; calling friction necessarily kinetic; pointing force tangent to the circle.</p>"
+ },
+ "FRQ-06": {
+  "page": 26,
+  "why": "<p><b>(a)</b> The data lie close to a straight line with negative slope through a small positive intercept. Using endpoints,</p><span data-pending=\"1-09A-26-13\"></span><p>For <i>F<sub>x</sub>≈-kx+F<sub>0</sub></i>, <i>k≈12.1 N m<sup>−1</sup></i>.</p><p><b>(b)</b></p><span data-pending=\"1-09A-26-14\"></span><p>after measuring <i>x</i> from the true equilibrium. Then</p><span data-pending=\"1-09A-26-15\"></span><span data-pending=\"1-09A-26-16\"></span><p><b>(c)</b> Extend displacements gradually in both directions, measure repeated force values, plot residuals from the fitted line, and stop before permanent deformation. Curvature, hysteresis, or a slope that changes with range would reject the linear model outside its domain.</p><p><b>(d)</b> <i>F(0)=0.03 N</i> may indicate sensor zero offset, a slight error in locating equilibrium, or noise. Repeat zero readings to estimate scatter, reverse sensor orientation or recalibrate to test offset, and fit intercept plus slope across many points. Nonlinearity produces systematic curved residuals, not a uniform intercept.</p>",
+  "review": "<ul><li><b>(a), 3 points:</b> Correct graph description (1); valid slope calculation (1); <i>k≈12.1 N m<sup>−1</sup></i> (1).</li><li><b>(b), 3 points:</b> Equation (1); <i>ω≈4.02 s<sup>−1</sup></i> (1); <i>T≈1.56 s</i> (1).</li><li><b>(c), 3 points:</b> Extends range safely (1); repeats both signs/data collection (1); states a valid linearity criterion (1).</li><li><b>(d), 3 points:</b> Interprets nonzero intercept (1); one discrimination method (1); second method or residual reasoning (1).</li></ul><p><b>Acceptable alternatives.</b> Least-squares slope and intercept; an oscillation-amplitude test for period dependence. <b>Common errors.</b> Taking <i>k</i> as the signed slope rather than its positive magnitude; using <i>k/m</i> as <i>k</i>; forcing the fit through zero without discussing offset.</p>"
+ },
+ "FRQ-07": {
+  "page": 27,
+  "why": "<p><b>(a)</b> Define <i>v=dx/dt</i>:</p><span data-pending=\"1-09A-27-11\"></span><p>Because <i>a/x</i> has units <i>s<sup>−2</sup></i>, the coefficient is <i>4 s<sup>−2</sup></i>. Thus <i>ω=2 s<sup>−1</sup></i>.</p><p><b>(b)</b> Position alone does not set the state. Two compatible states are</p><span data-pending=\"1-09A-27-12\"></span><p>and</p><span data-pending=\"1-09A-27-13\"></span><p>They have the same initial acceleration <i>-0.80 m s<sup>−2</sup></i> but different trajectories.</p><p><b>(c)</b> For the stated rest release,</p><span data-pending=\"1-09A-27-14\"></span><span data-pending=\"1-09A-27-15\"></span><span data-pending=\"1-09A-28-12\"></span><p><b>(d)</b> Initially <i>a<sub>0</sub>=-4(0.20)=-0.80 m s<sup>−2</sup></i>. Taylor expansion gives</p><span data-pending=\"1-09A-28-13\"></span><span data-pending=\"1-09A-28-14\"></span><p>The restoring force first builds negative velocity; position changes only quadratically because the initial velocity is zero.</p>",
+  "review": "<ul><li><b>(a), 3 points:</b> Both first-order equations (2); coefficient units or <i>ω</i> interpretation (1).</li><li><b>(b), 3 points:</b> Explains need for velocity (1); gives two distinct states (1); notes different futures or same initial acceleration (1).</li><li><b>(c), 3 points:</b> Correct <i>x(t)</i> (1); <i>v(t)</i> (1); period (1).</li><li><b>(d), 3 points:</b> Initial acceleration (1); correct velocity expansion (1); correct position expansion and interpretation (1).</li></ul><p><b>Acceptable alternatives.</b> Two nonzero initial velocities of opposite signs; phase-space explanation. <b>Common errors.</b> Treating <i>4</i> as <i>ω</i> rather than <i>ω<sup>2</sup></i>; omitting initial velocity; writing a linear position change despite release from rest.</p>"
+ },
+ "FRQ-08": {
+  "page": 28,
+  "why": "<p><b>(a)</b> At <i>n=0</i>, <i>a<sub>0</sub>=-x<sub>0</sub>=-1.000</i>:</p><span data-pending=\"1-09A-28-15\"></span><p>Then <i>a<sub>1</sub>=-x<sub>1</sub>=-1.000</i>:</p><span data-pending=\"1-09A-28-16\"></span><span data-pending=\"1-09A-29-10\"></span><p><b>(b)</b> At <i>t=0.400</i>,</p><span data-pending=\"1-09A-29-11\"></span><span data-pending=\"1-09A-29-12\"></span><p>Signed numerical-minus-exact errors are</p><span data-pending=\"1-09A-29-13\"></span><span data-pending=\"1-09A-29-14\"></span><p><b>(c)</b></p><span data-pending=\"1-09A-29-15\"></span><span data-pending=\"1-09A-29-16\"></span><p>The method creates steadily increasing numerical energy.</p><p><b>(d)</b> Forward Euler is globally first order, so fixed-time error should scale approximately as <i>Δ t</i> when the step is sufficiently small. Repeat with <i>Δ t=0.100</i> and <i>0.050</i>; physical energy cannot depend on numerical resolution, whereas discretization drift should diminish and show an order trend.</p>",
+  "review": "<ul><li><b>(a), 3 points:</b> First state (1); correct second acceleration (1); second state (1).</li><li><b>(b), 3 points:</b> Exact reference values (1); signed <i>x</i>-error (1); signed <i>v</i>-error (1).</li><li><b>(c), 3 points:</b> <i>E<sub>0</sub></i> (1); <i>E<sub>1</sub>,E<sub>2</sub></i> (1); correct drift interpretation (1).</li><li><b>(d), 3 points:</b> First-order global scaling (1); valid step-refinement plan (1); distinguishes numerical drift from physics (1).</li></ul><p><b>Acceptable alternatives.</b> Use absolute errors if signs are explicitly defined differently. <b>Common errors.</b> Updating <i>v</i> before <i>x</i> and calling it forward Euler; using <i>a<sub>0</sub></i> for every future step; comparing <i>x<sub>2</sub></i> with the exact value at <i>t=0.2</i>.</p>"
+ },
+ "FRQ-09": {
+  "page": 30,
+  "why": "<p><b>(a)</b> <i>a<sub>0</sub>=-1.000</i>, so</p><span data-pending=\"1-09A-30-09\"></span><span data-pending=\"1-09A-30-10\"></span><p><b>(b)</b> Now <i>a<sub>1</sub>=-x<sub>1</sub>=-0.980</i>:</p><span data-pending=\"1-09A-30-11\"></span><span data-pending=\"1-09A-30-12\"></span><p><b>(c)</b></p><span data-pending=\"1-09A-30-13\"></span><p>so</p><span data-pending=\"1-09A-30-14\"></span><p>The preceding forward-Euler calculation's error was <i>+3.89×10<sup>−2</sup></i>, about <i>149</i> times larger in magnitude.</p><p><b>(d)</b> The observed ratio is</p><span data-pending=\"1-09A-30-15\"></span><p>close to the factor <i>4</i> expected for second order. The leading prediction is</p><span data-pending=\"1-09A-31-18\"></span><p>The small departure from exactly four can arise from higher-order terms or rounding.</p>",
+  "review": "<ul><li><b>(a), 3 points:</b> Initialization formula (1); <i>v<sub>1/2</sub>=-0.100</i> (1); <i>x<sub>1</sub>=0.980</i> (1).</li><li><b>(b), 3 points:</b> <i>a<sub>1</sub></i> (1); <i>v<sub>3/2</sub>=-0.296</i> (1); <i>x<sub>2</sub>=0.9208</i> (1).</li><li><b>(c), 3 points:</b> Exact comparison (1); signed error (1); meaningful comparison with Euler (1).</li><li><b>(d), 3 points:</b> Ratio calculation (1); second-order assessment (1); predicted <i>7.75×10<sup>−4</sup></i> (1).</li></ul><p><b>Acceptable alternatives.</b> \"About <i>8×10<sup>−4</sup></i>\" with a correct order argument. <b>Common errors.</b> Advancing a half-step velocity by only half a step after initialization; comparing <i>v<sub>3/2</sub></i> with <i>v(0.4)</i>; claiming the smaller error proves exactness.</p>"
+ },
+ "FRQ-10": {
+  "page": 31,
+  "why": "<p><b>(a)</b> Program A stores <i>x<sub>n</sub></i> and <i>v<sub>n</sub></i> at the same full time and uses both beginning-of-step values:</p><span data-pending=\"1-09A-31-19\"></span><p>Program B stores <i>x<sub>n</sub></i> at full times and <i>v<sub>n+1/2</sub></i> at half times, interleaving drift and acceleration updates.</p><p><b>(b)</b> Forward Euler generally increases the phase-space radius and creates secular energy growth for an undamped oscillator. The staggered method usually produces small bounded energy oscillations around a nearby value for a stable step. Neither is exactly error-free.</p><p><b>(c)</b> Use identical initial conditions, force evaluation, duration, floating-point precision, and a sequence of equal step sizes. Record maximum and final relative energy error, phase error per period, amplitude drift, trajectory error against the exact solution, computational cost, and convergence ratios. Comparing only runtime or one final coordinate would be incomplete.</p><p><b>(d)</b> Numerical conservation verifies behavior for the equation implemented. A real spring may have drag, nonlinear stiffness, hysteresis, finite spring mass, imperfect tracking, or time-varying parameters. A structure-preserving solver can accurately integrate the wrong physical law.</p>",
+  "review": "<ul><li><b>(a), 3 points:</b> Correct full-time Euler storage (1); correct staggered storage (1); clear update distinction (1).</li><li><b>(b), 3 points:</b> Euler drift prediction (1); staggered bounded behavior (1); avoids claiming exact conservation (1).</li><li><b>(c), 3 points:</b> Fair controls (1); at least three useful diagnostics (1); step sequence/cost or exact-reference comparison (1).</li><li><b>(d), 3 points:</b> Separates verification from validation (1); names two real effects (1); explains why conservation is insufficient (1).</li></ul><p><b>Acceptable alternatives.</b> Velocity-Verlet as an equivalent time-centered comparison. <b>Common errors.</b> Calling both methods the same because they use <i>aΔ t</i>; treating a small <i>Δ t</i> as validation; evaluating methods with different force laws.</p>"
+ },
+ "FRQ-11": {
+  "page": 32,
+  "why": "<p><b>(a)</b> With <i>r=|</i><b><i>r</i></b><i>|</i> and outward <b><i>r</i></b><i>̂=</i><b><i>r</i></b><i>/r</i>, attraction gives</p><span data-pending=\"1-09A-32-11\"></span><p>After dividing by <i>m</i>,</p><span data-pending=\"1-09A-32-12\"></span><p><b>(b)</b> <i>[μ]=m<sup>3</sup> s<sup>−2</sup></i>, so</p><span data-pending=\"1-09A-32-13\"></span><p>Also,</p><span data-pending=\"1-09A-32-14\"></span><p><b>(c)</b> Here</p><span data-pending=\"1-09A-32-15\"></span><p>Since <i>μ/r<sup>3</sup>=1.48148×10<sup>−8</sup> s<sup>−2</sup></i>,</p><span data-pending=\"1-09A-33-13\"></span><p>The magnitude is <i>0.444 m s<sup>−2</sup></i>.</p><p><b>(d)</b> The proposed <i>-μ x/r<sup>2</sup></i> has units <i>m<sup>2</sup> s<sup>−2</sup></i>, not acceleration. Recombined as a vector, its magnitude would be <i>μ/r</i>, an inverse-first-power field. It omits the <i>1/r</i> from the radial unit vector.</p>",
+  "review": "<ul><li><b>(a), 3 points:</b> Correct inward vector force (1); converts <b><i>r</i></b><i>̂</i> (1); all component accelerations (1).</li><li><b>(b), 3 points:</b> <i>μ</i> dimensions (1); component dimensions (1); magnitude proof (1).</li><li><b>(c), 3 points:</b> Radius (1); three signed components (1); units/magnitude check (1).</li><li><b>(d), 3 points:</b> Dimensional fault (1); wrong magnitude law (1); geometric source of missing factor (1).</li></ul><p><b>Acceptable alternatives.</b> Scientific notation rounded to three significant figures. <b>Common errors.</b> Using <i>r=5×10<sup>7</sup> m</i>; making <i>a<sub>y</sub></i> negative despite <i>y&lt;0</i>; retaining test mass in acceleration.</p>"
+ },
+ "FRQ-12": {
+  "page": 33,
+  "why": "<p><b>(a)</b></p><span data-pending=\"1-09A-33-14\"></span><span data-pending=\"1-09A-33-15\"></span><p>Initialize:</p><span data-pending=\"1-09A-33-16\"></span><span data-pending=\"1-09A-33-17\"></span><p><b>(b)</b></p><span data-pending=\"1-09A-34-09\"></span><span data-pending=\"1-09A-34-10\"></span><span data-pending=\"1-09A-34-11\"></span><p><b>(c)</b></p><span data-pending=\"1-09A-34-12\"></span><span data-pending=\"1-09A-34-13\"></span><p>Therefore</p><span data-pending=\"1-09A-34-14\"></span><p><b>(d)</b> The points move initially upward and increasingly left. At the first point acceleration is leftward; once <i>y&gt;0</i>, acceleration points down and left toward the origin, turning the velocity. Repeating with <i>Δ t=0.050</i> and comparing the positions, energy, and angular momentum is a convergence test.</p>",
+  "review": "<ul><li><b>(a), 3 points:</b> Radius/reciprocal cube (1); acceleration (1); both initialized half-step velocities (1).</li><li><b>(b), 3 points:</b> First position (1); <i>r<sub>1</sub></i> (1); both accelerations (1).</li><li><b>(c), 3 points:</b> Both new half-step velocities (1); <i>x<sub>2</sub></i> (1); <i>y<sub>2</sub></i> (1).</li><li><b>(d), 3 points:</b> Correct path sketch/description (1); inward-force turning explanation (1); valid convergence check (1).</li></ul><p><b>Acceptable alternatives.</b> Rounding matching the lecture table: <i>(0.423,0.313)</i>. <b>Common errors.</b> Using <i>1/r<sup>2</sup></i> directly in each component; updating positions with full-step initial velocity; pointing <i>a<sub>y</sub></i> upward at <i>y&gt;0</i>.</p>"
+ },
+ "FRQ-13": {
+  "page": 35,
+  "why": "<p><b>(a)</b></p><span data-pending=\"1-09A-35-13\"></span><span data-pending=\"1-09A-35-14\"></span><p><b>(b)</b> Escape has zero specific energy:</p><span data-pending=\"1-09A-35-15\"></span><p><b>(c)</b> A <i>5.00 km s<sup>−1</sup></i> tangential launch is below circular but below escape, so it is a bound noncircular ellipse, with the launch point tending to be apoapsis if the ideal path avoids the body. <i>6.50 km s<sup>−1</sup></i> is just above circular and below escape: also a bound noncircular ellipse, with launch near periapsis. <i>9.50 km s<sup>−1</sup>&gt;v<sub>e</sub></i> is hyperbolic. None of the three is exactly circular or parabolic.</p><p><b>(d)</b> Monitor</p><span data-pending=\"1-09A-35-16\"></span><p>For a conservative calculation its sign and value should remain nearly constant. A numerical drift from negative to positive energy can falsely turn an ellipse into escape. Step refinement and a better integrator should reduce that transition if it is numerical.</p>",
+  "review": "<ul><li><b>(a), 3 points:</b> Circular speed (1); period formula/calculation (1); units/conversion (1).</li><li><b>(b), 3 points:</b> Energy derivation (1); <i>√(2)</i> relation (1); <i>8.94 km s<sup>−1</sup></i> (1).</li><li><b>(c), 3 points:</b> Correct classification of all three, one point each.</li><li><b>(d), 3 points:</b> Defines energy diagnostic (1); explains sign transition (1); proposes refinement/method check (1).</li></ul><p><b>Acceptable alternatives.</b> Classify by direct computation of <i>ε</i>. <b>Common errors.</b> Treating <i>5.00 km s<sup>−1</sup></i> as a circular orbit at a smaller speed; forgetting tangential direction; using escape speed <i>2v<sub>c</sub></i>.</p>"
+ },
+ "FRQ-14": {
+  "page": 36,
+  "why": "<p><b>(a)</b></p><span data-pending=\"1-09A-36-10\"></span><p>because the vectors are parallel or antiparallel. Hence</p><span data-pending=\"1-09A-36-11\"></span><p>so <b><i>L</i></b> is constant.</p><p><b>(b)</b> In a short time, the swept triangular area is</p><span data-pending=\"1-09A-36-12\"></span><p>Writing <i>h=|</i><b><i>r</i></b><i>×</i><b><i>v</i></b><i>|=L/m</i>,</p><span data-pending=\"1-09A-36-13\"></span><p>which is constant.</p><p><b>(c)</b> At periapsis and apoapsis, angular momentum per mass gives</p><span data-pending=\"1-09A-36-14\"></span><p>Since <i>r<sub>a</sub>=4r<sub>p</sub></i>,</p><span data-pending=\"1-09A-37-12\"></span><p><b>(d)</b> For equal time intervals, compute polygonal triangle areas</p><span data-pending=\"1-09A-37-13\"></span><p>Plot <i>Δ A<sub>n</sub>/Δ t</i> versus time. It should be nearly constant. Finite chords rather than the smooth arc introduce truncation error; step halving should reduce the scatter systematically.</p>",
+  "review": "<ul><li><b>(a), 3 points:</b> Torque expression (1); zero from central geometry (1); angular-momentum conclusion (1).</li><li><b>(b), 3 points:</b> Area geometry (1); derives <i>h/2</i> (1); constancy statement (1).</li><li><b>(c), 3 points:</b> Conservation relation (1); substitution <i>r<sub>a</sub>=4r<sub>p</sub></i> (1); ratio <i>1/4</i> (1).</li><li><b>(d), 3 points:</b> Valid discrete-area calculation (1); appropriate graph/test (1); finite-step/refinement discussion (1).</li></ul><p><b>Acceptable alternatives.</b> Cross products of successive radius vectors or numerical <i>L<sub>z</sub>=xv<sub>y-yvx</sub></i>. <b>Common errors.</b> Assuming equal areas means equal arc lengths; using energy rather than angular momentum for the ratio; claiming force magnitude is constant.</p>"
+ },
+ "FRQ-15": {
+  "page": 37,
+  "why": "<p><b>(a)</b> Let <i>r<sub>M+rm</sub>=r</i> and place the barycenter between the bodies. From <i>Mr<sub>M</sub>=mr<sub>m</sub></i>,</p><span data-pending=\"1-09A-37-14\"></span><span data-pending=\"1-09A-37-15\"></span><p><b>(b)</b></p><span data-pending=\"1-09A-37-16\"></span><p>so</p><span data-pending=\"1-09A-38-15\"></span><p>The star moves only one percent as strongly in acceleration and around a much smaller barycentric radius, so fixing it may give a useful planet trajectory. It is not exact because the planet exerts force and total momentum must remain conserved.</p><p><b>(c)</b></p><span data-pending=\"1-09A-38-16\"></span><p>The accelerated body's mass <i>m<sub>i</sub></i> cancels, but every source mass <i>m<sub>j</sub></i> remains and affects body <i>i</i>.</p><p><b>(d)</b> At one full time <i>t<sub>n</sub></i>, compute all separations and all <b><i>a</i></b><i><sub>i,n</sub></i> from the stored <b><i>r</i></b><i><sub>i,n</sub></i>. Use them to update all half-step velocities, then use those velocities to update all positions. Do not overwrite a position until all accelerations are stored. Sequential overwriting mixes <i>t<sub>n</sub></i> and <i>t<sub>n+1</sub></i>, breaks permutation symmetry, and makes results depend on body ordering.</p>",
+  "review": "<ul><li><b>(a), 3 points:</b> Barycenter relation (1); star distance (1); planet distance (1).</li><li><b>(b), 3 points:</b> Both acceleration expressions (1); ratio <i>0.010</i> (1); approximation explanation (1).</li><li><b>(c), 3 points:</b> Correct vector sum and exclusion <i>j=i</i> (1); correct separation power/sign (1); explains mass cancellation/source masses (1).</li><li><b>(d), 3 points:</b> Common-time acceleration stage (1); proper staggered update stage (1); explains mixed-time/order error (1).</li></ul><p><b>Acceptable alternatives.</b> Opposite separation-vector convention with algebraically equivalent sign. <b>Common errors.</b> Placing the star farther from the barycenter; canceling all masses; using each body's newly updated position immediately.</p>"
+ },
+ "FRQ-16": {
+  "page": 38,
+  "why": "<p><b>(a)</b> Use</p><span data-pending=\"1-09A-38-17\"></span><p>At <i>t=0.1 s</i>,</p><span data-pending=\"1-09A-39-10\"></span><p>Similarly,</p><span data-pending=\"1-09A-39-11\"></span><span data-pending=\"1-09A-39-12\"></span><p><b>(b)</b> Multiplying by <i>1.20 kg</i> gives forces</p><span data-pending=\"1-09A-39-13\"></span><p>The force is negative at positive <i>x</i>, consistent with a restoring law. Individual <i>-F/x</i> estimates are approximately <i>12.25,13.51,16.72 N m<sup>−1</sup></i>. A least-squares line through the origin for these three noisy derivative estimates gives about</p><span data-pending=\"1-09A-39-14\"></span><p>The spread means the data support plausibility, not a precise proof of linearity.</p><p><b>(c)</b> With independent position bounds <i>δ x=0.0010 m</i>, a conservative numerator bound is</p><span data-pending=\"1-09A-39-15\"></span><p>Therefore <i>δ a≤sssim0.0040/0.0100=0.40 m s<sup>−2</sup></i> and <i>δ F≤sssim0.48 N</i>. Differentiation twice amplifies noise by <i>1/(Δ t)<sup>2</sup></i>.</p><p><b>(d)</b> Fit the complete measured trajectory directly to the solution of <i>x''=-(k/m)x</i>, or collect many faster, repeated, independently calibrated observations and use a smoothed regression with uncertainty propagation. Track friction, a tilted track, air drag, or sensor offset could confound the inferred spring law.</p>",
+  "review": "<ul><li><b>(a), 3 points:</b> Centered formula (1); first two accelerations (1); third acceleration and units (1).</li><li><b>(b), 3 points:</b> Forces (1); restoring-law assessment (1); reasonable <i>k</i> estimate with spread noted (1).</li><li><b>(c), 3 points:</b> Correct coefficient-weighted position bound (1); acceleration/force bound (1); noise-amplification explanation (1).</li><li><b>(d), 3 points:</b> Robust alternative method (1); uncertainty/repetition idea (1); identifies confounding force (1).</li></ul><p><b>Acceptable alternatives.</b> Report <i>k</i> in the approximate range <i>13</i>-<i>14 N m<sup>−1</sup></i> from a justified fit; statistical root-sum-square uncertainty instead of the conservative bound. <b>Common errors.</b> Omitting the factor <i>2</i> on <i>x<sub>n</sub></i>'s uncertainty; using first differences as acceleration; declaring nonlinearity certain despite large derivative uncertainty.</p>"
+ },
+ "FRQ-17": {
+  "page": 40,
+  "why": "<p><b>(a)</b> At surface <i>g<sub>0</sub>=GM/R<sup>2</sup></i>. At height <i>h</i>,</p><span data-pending=\"1-09A-40-12\"></span><p>Dividing,</p><span data-pending=\"1-09A-40-13\"></span><p><b>(b)</b> At <i>h=10.0 km</i>,</p><span data-pending=\"1-09A-40-14\"></span><p>a decrease of <i>0.313%</i>, with <i>g≈9.779 m s<sup>−2</sup></i>. At <i>h=400 km</i>,</p><span data-pending=\"1-09A-40-15\"></span><p>a decrease of <i>11.47%</i>, with <i>g≈8.685 m s<sup>−2</sup></i>.</p><p><b>(c)</b> Constant <i>g<sub>0</sub></i> uses an acceleration larger than the actual value at altitude. For a high fall with otherwise matching assumptions, it predicts speed accumulating too rapidly and therefore a fall time that is too short. The discrepancy shrinks as the body approaches the surface.</p><p><b>(d)</b> Use a calibrated gravimeter or track a freely falling test mass at multiple altitudes, with synchronized clocks and precise altitude determination; fit the measurements to <i>GM/(R+h)<sup>2</sup></i> and to a constant model. Limitations include atmospheric drag, platform acceleration, Earth rotation, local mass anomalies, altitude uncertainty, and sensor drift. These are physical or measurement issues, not cured by a smaller numerical integration step.</p>",
+  "review": "<ul><li><b>(a), 3 points:</b> Both field expressions (1); ratio algebra (1); correct squared ratio (1).</li><li><b>(b), 3 points:</b> <i>10 km</i> decrease (1); <i>400 km</i> decrease (1); reasonable values/units (1).</li><li><b>(c), 3 points:</b> Identifies constant <i>g<sub>0</sub></i> as too large aloft (1); predicts too-short time (1); physical explanation (1).</li><li><b>(d), 3 points:</b> Viable measurement (1); comparison/fitting plan (1); two meaningful limitations including a nonnumerical one (1).</li></ul><p><b>Acceptable alternatives.</b> Orbital-period measurements or pendulum comparisons with corrections. <b>Common errors.</b> Using <i>R/h</i> instead of <i>R/(R+h)</i>; claiming <i>g</i> rises with altitude; treating percentage change as numerical-method error.</p>"
+ },
+ "FRQ-18": {
+  "page": 41,
+  "why": "<p><b>(a)</b> In point-mass gravity, <i>a=μ/r<sup>2</sup></i>. Near closest approach, both acceleration magnitude and its direction change on a much shorter timescale than far away. A <i>600 s</i> drift can cross a region of strong curvature while sampling the force too sparsely, producing large truncation error or even a false collision/escape.</p><p><b>(b)</b> One option is to require</p><span data-pending=\"1-09A-41-16\"></span><p>for a small dimensionless <i>η</i>, since <i>√(r<sup>3</sup>/μ)</i> is a local orbital timescale. Better, use an embedded pair or step doubling: compare one full step with two half steps, reject the step if normalized position/velocity error exceeds tolerance, and choose a smaller next step. Impose minimum and maximum changes to avoid abrupt oscillations in step size.</p><p><b>(c)</b> Report: (1) closest-approach distance and its change under tolerance tightening; (2) relative energy and angular-momentum error before and after encounter; (3) rejected-step count/minimum step or estimated local error; and optionally outgoing asymptote/deflection-angle convergence. Closest distance tests the high-force region, invariants expose numerical corruption, and solver statistics show whether the algorithm actually resolved the encounter.</p><p><b>(d)</b> Point masses ignore collision and finite radii, and may omit nonspherical gravity, tides, atmosphere, fragmentation, or relativity. If separation approaches a body's radius, the physical model-not only the discretization-is inadequate. Smaller <i>Δ t</i> converges more accurately to the singular or incomplete point-mass equation; it does not add missing physics.</p>",
+  "review": "<ul><li><b>(a), 3 points:</b> Invokes inverse-square growth (1); notes direction/timescale change (1); connects to fixed-step error (1).</li><li><b>(b), 3 points:</b> Valid adaptive criterion (1); accept/reject or safety logic (1); connects criterion to local accuracy/dynamics (1).</li><li><b>(c), 3 points:</b> Three diagnostics (1); explains first two (1); explains third/convergence use (1).</li><li><b>(d), 3 points:</b> Two physical limitations (2); clearly explains why step reduction cannot fix them (1).</li></ul><p><b>Acceptable alternatives.</b> Curvature-based step control, acceleration fractional-change bounds, or a documented high-order adaptive integrator. <b>Common errors.</b> Assuming conservation alone guarantees an accurate encounter; using a smaller step only after passing periapsis; silently softening gravity and calling it the same model.</p>"
+ },
+ "FRQ-19": {
+  "page": 42,
+  "why": "<p><b>(a)</b> Shared features include a state of positions and velocities at an epoch, differential equations that map forces to accelerations, and numerical integration to propagate the state. Both require parameters, reference coordinates, and checks against known behavior.</p><p><b>(b)</b> Precision work includes: (1) mutual <i>N</i>-body perturbations rather than a fixed Sun; (2) relativistic equations/corrections and finite-body effects where required; (3) standardized reference frames and relativistic time scales; (4) estimation of initial states and parameters by fitting ground- and space-based observations; and often asteroid perturbations, lunar rotation/interior terms, radiation effects, and detailed data calibration.</p><p><b>(c)</b> Numerical error: a coarse step shifts computed periapsis. Parameter/state uncertainty: imperfectly measured initial velocity produces a family of future positions. Model error: omitting Jupiter's perturbation or relativity produces systematic residuals even after the integrator converges. These sources demand different remedies-refinement, better observations/estimation, and richer physics respectively.</p><p><b>(d)</b> Split observations into estimation and validation sets. Fit state and parameters on the first set, propagate with documented force model and numerical tolerances, predict the withheld observations, and inspect normalized residuals versus time, geometry, and instrument. Repeat with tighter tolerances and plausible alternative models. A small residual supports adequacy within the tested domain but does not prove uniqueness because different parameter/model combinations can fit finite noisy data.</p>",
+  "review": "<ul><li><b>(a), 3 points:</b> Three genuine shared features, one point each.</li><li><b>(b), 3 points:</b> At least four refinements spanning dynamics, standards, and observations (2); explains their purpose (1).</li><li><b>(c), 3 points:</b> Correct example of each error class, one point each.</li><li><b>(d), 3 points:</b> Estimation/withheld-validation design (1); residual and numerical checks (1); avoids uniqueness overclaim (1).</li></ul><p><b>Acceptable alternatives.</b> Cross-validation over time spans, spacecraft ranging, or Bayesian uncertainty propagation. <b>Common errors.</b> Saying modern ephemerides replace dynamics with tables; conflating parameter uncertainty with time-step error; claiming fit residuals alone prove the law.</p>"
+ },
+ "FRQ-20": {
+  "page": 43,
+  "why": "<p><b>(a)</b> In the plane, <i>r=√(x<sup>2</sup>+y<sup>2</sup>)</i>, so</p><span data-pending=\"1-09A-43-10\"></span><p>Because <i>a=K/r<sup>n</sup></i>,</p><span data-pending=\"1-09A-43-11\"></span><p>The force is radial, so</p><span data-pending=\"1-09A-43-12\"></span><p>for every exponent <i>n</i>; angular momentum conservation alone cannot identify <i>n</i>.</p><p><b>(b)</b> For trial <i>(n,K)</i>, integrate the component equations from the measured initial state to every observation time. Interpolate only with documented accuracy, compute position residuals weighted by measurement covariance, and minimize a statistic such as</p><span data-pending=\"1-09A-43-13\"></span><p>Jointly fit uncertain initial-state components if necessary rather than pretending they are exact.</p><p><b>(c)</b> Repeat fits with smaller time steps/tighter tolerances and demonstrate parameter convergence. Monitor angular momentum as an invariant and energy for each time-independent trial law. Plot normalized residuals for systematic time/radius patterns. Propagate measurement and initial-state uncertainty through covariance sampling or Monte Carlo trials; report confidence regions and correlation between <i>n</i> and <i>K</i>. Test the fitting code on synthetic data with known parameters.</p><p><b>(d)</b> A local, finite-radius data set can make several laws nearly indistinguishable; unmodeled bodies, drag, or calibration bias can shift the fitted exponent. An <i>n≈2</i> result supports an inverse-square effective field over the tested conditions but does not establish universality. Further tests include measurements over a much wider radius range, changing test-body mass/composition, independently modeling perturbing bodies, using a second central source, or predicting withheld future data.</p>",
+  "review": "<ul><li><b>(a), 3 points:</b> Both components (1); correct dimensions of <i>K</i> (1); zero-torque proof for any <i>n</i> (1).</li><li><b>(b), 3 points:</b> Trial integration from initial state (1); uncertainty-weighted residual objective (1); parameter/initial-state estimation strategy (1).</li><li><b>(c), 3 points:</b> Numerical convergence check (1); invariant/residual checks (1); uncertainty propagation or synthetic recovery (1).</li><li><b>(d), 3 points:</b> Explains nonuniqueness/limited domain (1); first discriminating test (1); second independent test (1).</li></ul><p><b>Acceptable alternatives.</b> Bayesian posterior inference, acceleration-level fitting if derivative uncertainty is correctly modeled, or direct orbit-shape fitting with justified assumptions. <b>Common errors.</b> Writing denominator <i>r<sup>n</sup></i> in each component and thereby changing the stated magnitude; using angular momentum to distinguish exponents even though every central law conserves it; treating a best fit as proof without uncertainty or model comparison.</p>"
+ }
+});

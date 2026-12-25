@@ -1,0 +1,602 @@
+Feynman.add('1-51', 'answers', {
+ "MCQ-01": {
+  "answer": "B",
+  "page": 3,
+  "why": "<p><i>M=v<sub>s</sub>/c<sub>w</sub>=425/340=1.25</i>, so the source is supersonic relative to this wave speed.</p><p>Mach number must be dimensionless. Its value above one also predicts that a real Mach-cone angle can exist.</p>",
+  "other": {
+   "A": "<p><i>0.800</i> is <i>c<sub>w</sub>/v<sub>s</sub></i>, the reciprocal of the requested Mach number.</p>",
+   "C": "<p><i>1.77</i> does not follow from either relevant speed ratio.</p>",
+   "D": "<p>Subtracting the two speeds gives <i>85.0 m/s</i>, not a dimensionless ratio.</p>"
+  }
+ },
+ "MCQ-02": {
+  "answer": "D",
+  "page": 3,
+  "why": "<p><i>θ=sin<sup>−1</sup>(1/1.25)=sin<sup>−1</sup>(0.800)=53.1<sup>°</sup></i>.</p><p>The answer is the half-angle from the flight direction. The full opening would be <i>106.2<sup>°</sup></i>, which was not requested.</p>",
+  "other": {
+   "A": "<p><i>21.8<sup>°</sup></i> would correspond to a much larger Mach number.</p>",
+   "B": "<p>This is close to a complementary-angle error, not <i>sin<sup>−1</sup>(1/M)</i>.</p>",
+   "C": "<p><i>51.3<sup>°</sup></i> results from imprecise or reversed trigonometry.</p>"
+  }
+ },
+ "MCQ-03": {
+  "answer": "A",
+  "page": 3,
+  "why": "<p>A subsonic source remains inside its earlier wavefronts. Fronts crowd ahead, but they have no common tangent from the current source position.</p><p>An impossible inverse sine is a physical regime check, not a request to invent a geometric angle.</p>",
+  "other": {
+   "B": "<p><i>sinθ=c<sub>w</sub>/v<sub>s</sub>=1/0.90&gt;1</i>, so no real Mach angle exists.</p>",
+   "C": "<p>A subsonic source still emits disturbances and can show a Doppler pattern.</p>",
+   "D": "<p>A sine greater than one signals failure of the cone regime, not an angle above <i>90<sup>°</sup></i>.</p>"
+  }
+ },
+ "MCQ-04": {
+  "answer": "C",
+  "page": 3,
+  "why": "<p>The cone is tangent to the family of wavelets emitted along the source's past path.</p><p>Thinking historically explains why observers along a corridor hear a sonic boom: the moving envelope sweeps over them after emission from many earlier positions.</p>",
+  "other": {
+   "A": "<p>Material parcels oscillate or flow locally; one parcel does not trace the entire cone.</p>",
+   "B": "<p>One emission creates one expanding wavefront, not the persistent envelope.</p>",
+   "D": "<p>The construction concerns a wave speed in a medium and does not define the vacuum causal boundary.</p>"
+  }
+ },
+ "MCQ-05": {
+  "answer": "B",
+  "page": 4,
+  "why": "<p>Increasing <i>M</i> reduces <i>1/M</i>, so the inverse sine and the cone half-angle decrease.</p><p>The limits are diagnostic: <i>θ→90<sup>°</sup></i> as <i>M→1<sup>+</sup></i>, and <i>θ→0</i> as <i>M→∞</i>.</p>",
+  "other": {
+   "A": "<p>The standard half-angle stays between <i>0<sup>°</sup></i> and <i>90<sup>°</sup></i>.</p>",
+   "C": "<p>A fixed sound speed does not fix the ratio when source speed changes.</p>",
+   "D": "<p>The formula is defined for every <i>M&gt;1</i>; higher Mach numbers make narrower cones.</p>"
+  }
+ },
+ "MCQ-06": {
+  "answer": "A",
+  "page": 4,
+  "why": "<p>A dielectric has phase speed about <i>c/n&lt;c</i>. A particle may exceed that material phase speed while respecting <i>v<sub>s</sub>&lt;c</i>.</p><p>The threshold is <i>β n&gt;1</i>. Cherenkov emission is therefore a medium effect and not evidence for superluminal vacuum motion.</p>",
+  "other": {
+   "B": "<p>Relativity governs all physical processes, including electromagnetic fields in matter.</p>",
+   "C": "<p>A massive particle never needs to cross the vacuum speed <i>c</i>.</p>",
+   "D": "<p>Matter reduces the relevant phase speed; it does not increase the invariant vacuum speed.</p>"
+  }
+ },
+ "MCQ-07": {
+  "answer": "D",
+  "page": 4,
+  "why": "<p><i>v<sub>th</sub>=c/n=c/1.40=0.714c</i>.</p><p>The threshold is below <i>c</i> because the phase speed in the material is below <i>c</i>. Dispersion means the precise threshold can vary with wavelength.</p>",
+  "other": {
+   "A": "<p><i>0.400c</i> comes from subtracting rather than taking the reciprocal of <i>n</i>.</p>",
+   "B": "<p><i>0.600c</i> is <i>n-0.80</i> numerology, not a threshold relation.</p>",
+   "C": "<p><i>1.40c</i> is impossible for a massive particle and reverses the index.</p>"
+  }
+ },
+ "MCQ-08": {
+  "answer": "C",
+  "page": 4,
+  "why": "<p>A surface of constant phase <i>kx-ω t</i> moves at <i>v<sub>p</sub>=ω/k</i>.</p><p>Always label the requested velocity before substituting. In a dispersive medium, phase and group speeds generally differ.</p>",
+  "other": {
+   "A": "<p>Group velocity is <i>dω/dk</i>, a slope of the dispersion curve.</p>",
+   "B": "<p>Material velocity describes local motion of the medium and is not fixed by <i>ω/k</i>.</p>",
+   "D": "<p>A nonlinear shock-front speed follows jump conditions and can differ from small-wave phase speed.</p>"
+  }
+ },
+ "MCQ-09": {
+  "answer": "A",
+  "page": 4,
+  "why": "<p>Dispersion is encoded by a nonlinear dependence <i>ω(k)</i>; nonlinearity means response or propagation depends on disturbance amplitude.</p><p>Deep-water waves illustrate dispersion, while shock steepening illustrates nonlinearity. A system may exhibit either or both.</p>",
+  "other": {
+   "B": "<p>Both effects occur in many gases, liquids, solids, plasmas, and optical systems.</p>",
+   "C": "<p>Attenuation is loss of amplitude with propagation and is conceptually distinct.</p>",
+   "D": "<p>Dispersion changes relative phase accumulation and can reshape a packet even without attenuation.</p>"
+  }
+ },
+ "MCQ-10": {
+  "answer": "D",
+  "page": 5,
+  "why": "<p>Compression heats the gas; since <i>c ∝ √(T)</i>, later compressed portions can propagate faster.</p><p>The result is a steepening compression. Microscopic dissipation eventually prevents a mathematically infinite slope.</p>",
+  "other": {
+   "A": "<p>Energy loss may broaden or weaken a wave but does not explain why its rear overtakes its front.</p>",
+   "B": "<p>Acoustic steepening occurs without gravity being the longitudinal restoring mechanism.</p>",
+   "C": "<p>Neither region is near absolute zero, and cooling would reduce rather than explain the speed.</p>"
+  }
+ },
+ "MCQ-11": {
+  "answer": "B",
+  "page": 5,
+  "why": "<p><i>c<sub>2</sub>/c<sub>1</sub>=√(363/300)=√(1.210)=1.100</i>.</p><p>A twenty-one percent temperature increase causes a ten percent sound-speed increase under the stated ideal-gas assumptions.</p>",
+  "other": {
+   "A": "<p><i>1.210</i> is the temperature ratio, but speed scales with its square root.</p>",
+   "C": "<p><i>1.464</i> is the square of the temperature ratio and has no role here.</p>",
+   "D": "<p><i>0.909</i> is the reciprocal speed factor and would describe reversing the comparison.</p>"
+  }
+ },
+ "MCQ-12": {
+  "answer": "C",
+  "page": 5,
+  "why": "<p>Viscosity, thermal conduction, and molecular collisions become important when gradients approach a few mean free paths.</p><p>The continuum, nondissipative model predicts excessive steepening precisely where its assumptions fail. Microscopic transport supplies the finite thickness.</p>",
+  "other": {
+   "A": "<p>Gravity is not what regularizes an acoustic shock at molecular scale.</p>",
+   "B": "<p>The source may continue moving while the front propagates.</p>",
+   "D": "<p>Mass conservation allows a thin transition; it does not demand an infinitely broad one.</p>"
+  }
+ },
+ "MCQ-13": {
+  "answer": "C",
+  "page": 5,
+  "why": "<p>Mass, momentum, and total energy balance, while dissipative transport produces <i>s<sub>2</sub>&gt;s<sub>1</sub></i>.</p><p>This distinguishes total energy from mechanically useful energy and distinguishes adiabatic from isentropic.</p>",
+  "other": {
+   "A": "<p>Adiabatic isolation from distant surroundings does not prevent entropy generation inside an irreversible layer.</p>",
+   "B": "<p>Compression generally raises temperature behind the shock.</p>",
+   "D": "<p>Organized mechanical energy may degrade, but the complete total-energy ledger remains conserved.</p>"
+  }
+ },
+ "MCQ-14": {
+  "answer": "A",
+  "page": 6,
+  "why": "<p>Ambient acoustic speed describes infinitesimal signals in the state ahead. A finite shock speed depends on the nonlinear jump and overpressure.</p><p>As the blast spreads and weakens, its speed approaches the ordinary sound speed, consistent with the linear limit.</p>",
+  "other": {
+   "B": "<p>Momentum conservation is essential to blast-wave dynamics.</p>",
+   "C": "<p>Gas velocities remain nonrelativistic in the intended example.</p>",
+   "D": "<p>Small-signal sound speed is not an absolute ceiling for a strong front.</p>"
+  }
+ },
+ "MCQ-15": {
+  "answer": "D",
+  "page": 6,
+  "why": "<p>The flux <i>vh<sub>2</sub></i> supplies the growing region <i>u(h<sub>2</sub>-h<sub>1</sub>)</i>, per unit width and time.</p><p>Both sides have dimensions of area per time. The relation also predicts <i>v&lt;u</i> when <i>h<sub>2</sub>&gt;h<sub>1</sub></i>.</p>",
+  "other": {
+   "A": "<p>It interchanges front and material speeds in the continuity ledger.</p>",
+   "B": "<p>It omits the extra volume created by the height increase behind the moving front.</p>",
+   "C": "<p>The sum of depths is not the swept-volume difference.</p>"
+  }
+ },
+ "MCQ-16": {
+  "answer": "B",
+  "page": 6,
+  "why": "<p>Integrating <i>p=ρ gy</i> over depth gives <i>F(h)=ρ gh<sup>2</sup>/2</i>, so the difference has the stated form.</p><p>The factor one half reflects the linear increase of pressure with depth.</p>",
+  "other": {
+   "A": "<p>It has dimensions of force per length, not force per unit channel width after depth integration.</p>",
+   "C": "<p>Squaring only the depth difference ignores the two independent hydrostatic forces.</p>",
+   "D": "<p>The product <i>h<sub>1</sub>h<sub>2</sub></i> does not arise from subtracting the triangular pressure profiles.</p>"
+  }
+ },
+ "MCQ-17": {
+  "answer": "A",
+  "page": 6,
+  "why": "<p><i>u<sup>2</sup>=gh<sub>2</sub>(h<sub>1</sub>+h<sub>2</sub>)/(2h<sub>1</sub>)=9.81(2)(3)/2=29.43</i>, so <i>u=5.42 m/s</i>.</p><p>The finite upward step moves faster than the small shallow-water signal in the water ahead.</p>",
+  "other": {
+   "B": "<p><i>3.13 m/s</i> is <i>√(gh<sub>1</sub>)</i>, the weak-wave upstream limit.</p>",
+   "C": "<p><i>4.43 m/s</i> equals <i>√(2g)</i> and omits the full depth factor.</p>",
+   "D": "<p><i>9.81</i> is numerically <i>g</i>, with acceleration rather than speed units.</p>"
+  }
+ },
+ "MCQ-18": {
+  "answer": "C",
+  "page": 7,
+  "why": "<p><i>v=u(1-h<sub>1</sub>/h<sub>2</sub>)=5.42(1-1/2)=2.71 m/s</i>.</p><p>The material speed is smaller than the pattern speed. That separation is analogous to distinguishing parcel motion from wavefront motion.</p>",
+  "other": {
+   "A": "<p>This is the front speed, not the water speed behind it.</p>",
+   "B": "<p>It introduces an extra factor of two.</p>",
+   "D": "<p>It doubles the front speed and violates the mass ledger.</p>"
+  }
+ },
+ "MCQ-19": {
+  "answer": "B",
+  "page": 7,
+  "why": "<p>Substituting <i>h<sub>2</sub>→ h<sub>1</sub>=h</i> gives <i>u<sup>2</sup>→ gh</i>, hence <i>u→√(gh)</i>.</p><p>The limit connects the nonlinear jump formula to the long-wavelength shallow-water wave equation.</p>",
+  "other": {
+   "A": "<p><i>gh</i> has units of speed squared.</p>",
+   "C": "<p><i>g/h</i> has units of inverse seconds squared.</p>",
+   "D": "<p><i>√(g/h)</i> has units of inverse seconds, not speed.</p>"
+  }
+ },
+ "MCQ-20": {
+  "answer": "D",
+  "page": 7,
+  "why": "<p>Churning creates small-scale kinetic energy, which viscosity ultimately degrades into internal energy.</p><p>Entropy increases while organized mechanical energy becomes less available. \"Dissipated\" means transformed, not annihilated.</p>",
+  "other": {
+   "A": "<p>Total energy remains conserved even though a simplified bulk mechanical ledger decreases.</p>",
+   "B": "<p>Some potential-energy redistribution occurs, but it does not account for breaking and irreversible loss.</p>",
+   "C": "<p>No infinite-speed signal carries the discrepancy away.</p>"
+  }
+ },
+ "MCQ-21": {
+  "answer": "D",
+  "page": 7,
+  "why": "<p>The reversed discontinuity would require mechanical energy to organize spontaneously, equivalent to negative dissipation.</p><p>The admissible solution is a spreading rarefaction rather than a stable sharp downward jump. Direction matters because the process is irreversible.</p>",
+  "other": {
+   "A": "<p>Shallower long-wave regions support lower, not greater, <i>√(gh)</i> speed.</p>",
+   "B": "<p>Water can certainly flow toward a lower depth under suitable conditions.</p>",
+   "C": "<p>Gravity remains the restoring force on both sides.</p>"
+  }
+ },
+ "MCQ-22": {
+  "answer": "B",
+  "page": 8,
+  "why": "<p>A shear modulus provides restoring stress for transverse displacement; at rest a fluid has <i>G=0</i>.</p><p>The ideal formula <i>v<sub>S</sub>=√(G/ρ)</i> makes the criterion explicit.</p>",
+  "other": {
+   "A": "<p>Fluids have a bulk modulus and therefore can carry longitudinal sound.</p>",
+   "C": "<p>Both fluids and solids have finite density.</p>",
+   "D": "<p>A free surface supports special interface waves but is not required for an S body wave in a solid.</p>"
+  }
+ },
+ "MCQ-23": {
+  "answer": "C",
+  "page": 8,
+  "why": "<p>A transverse body wave is restored by shear rigidity, giving <i>v<sub>S</sub>=√(G/ρ)</i>.</p><p>Unit checking is decisive: modulus divided by density has units <i>m<sup>2</sup>/s<sup>2</sup></i>.</p>",
+  "other": {
+   "A": "<p><i>√(K/ρ)</i> represents only a bulk-compression scale and omits shear geometry.</p>",
+   "B": "<p>This is the P-wave speed in an isotropic solid.</p>",
+   "D": "<p>Inverting the ratio gives time per length rather than speed.</p>"
+  }
+ },
+ "MCQ-24": {
+  "answer": "A",
+  "page": 8,
+  "why": "<p><i>K+4G/3=36+24=60 GPa</i>, so <i>v<sub>P</sub>=√(60×10<sup>9</sup>/6000)=3.16 km/s</i>.</p><p>The P speed exceeds the S speed because longitudinal deformation draws on both bulk and shear stiffness.</p>",
+  "other": {
+   "B": "<p><i>1.73 km/s</i> is the S-wave speed from <i>G</i> alone.</p>",
+   "C": "<p>This results from mishandling the gigapascal conversion.</p>",
+   "D": "<p>It would require a modulus-to-density ratio ten times larger.</p>"
+  }
+ },
+ "MCQ-25": {
+  "answer": "B",
+  "page": 8,
+  "why": "<p><i>v<sub>S</sub>=√(18×10<sup>9</sup>/6000)=√(3.00×10<sup>6</sup>)=1.73 km/s</i>.</p><p>The pair <i>v<sub>P</sub>&gt;v<sub>S</sub>&gt;0</i> is internally consistent for the stated isotropic solid.</p>",
+  "other": {
+   "A": "<p><i>3.16 km/s</i> is the P-wave result from the preceding item.</p>",
+   "C": "<p>This corresponds to adding moduli incorrectly.</p>",
+   "D": "<p>The material has nonzero <i>G</i>, so it supports a shear wave.</p>"
+  }
+ },
+ "MCQ-26": {
+  "answer": "D",
+  "page": 9,
+  "why": "<p>Oblique incidence commonly produces reflected and transmitted P and S waves, subject to angle and material properties.</p><p>Mode conversion explains how an S-like arrival may occur after a path segment through a layer that itself transmits only P body waves.</p>",
+  "other": {
+   "A": "<p>An interface can reflect and transmit energy; absorption is not the only outcome.</p>",
+   "B": "<p>A reflected S component may occur, but it is not generally the sole component.</p>",
+   "C": "<p>Boundary conditions on displacement and stress allow polarization conversion.</p>"
+  }
+ },
+ "MCQ-27": {
+  "answer": "A",
+  "page": 9,
+  "why": "<p>At <i>k=π/a</i>, the phase changes by <i>π</i> between neighboring sites, so adjacent atoms move oppositely.</p><p>The shortest distinct pattern is of order <i>2a</i>, not a continuum oscillation with limitless wave number.</p>",
+  "other": {
+   "B": "<p>The <i>k=0</i> translation has zero frequency because no spring changes length.</p>",
+   "C": "<p>Discrete sampling supplies no distinct mode with wavelength arbitrarily below the spacing.</p>",
+   "D": "<p>The zone-edge frequency is maximal while group velocity approaches zero.</p>"
+  }
+ },
+ "MCQ-28": {
+  "answer": "C",
+  "page": 9,
+  "why": "<p><i>ω<sub>max</sub>=2√(κ/m)=2√(2.50×10<sup>26</sup>)=3.16×10<sup>13</sup> rad/s</i>.</p><p>The radian is dimensionless; <i>√(N m<sup>−1</sup>/kg)=s<sup>−1</sup></i>.</p>",
+  "other": {
+   "A": "<p><i>5.00×10<sup>13</sup></i> results from replacing <i>√(2.50)</i> by <i>2.50</i> before applying the factor of two.</p>",
+   "B": "<p>This is the raw ratio's mantissa used as though it were a frequency.</p>",
+   "D": "<p>It doubles an already excessive intermediate value.</p>"
+  }
+ },
+ "MCQ-29": {
+  "answer": "C",
+  "page": 9,
+  "why": "<p>The small-angle approximation reduces the sine dispersion to <i>ω≈ a√(κ/m) k</i>, a straight line.</p><p>Continuum sound is the long-wavelength limit of the discrete coupled-oscillator system.</p>",
+  "other": {
+   "A": "<p>Atomic inertia remains finite at every wave number.</p>",
+   "B": "<p>The spring constant is a fixed model parameter.</p>",
+   "D": "<p>The long-wave group speed is nearly constant and nonzero; it vanishes only near the zone edge in this model.</p>"
+  }
+ },
+ "MCQ-30": {
+  "answer": "B",
+  "page": 9,
+  "why": "<p><i>v<sub>g</sub>=a√(κ/m)cos(ka/2)</i>, and <i>cos(π/2)=0</i>.</p><p>The atoms can oscillate rapidly in the alternating pattern while a narrow modulation transports essentially no envelope at the exact edge.</p>",
+  "other": {
+   "A": "<p>The dispersion curve flattens rather than becoming vertical.</p>",
+   "C": "<p>Elastic propagation in matter is not set by vacuum light speed.</p>",
+   "D": "<p>The derivative does not become twice the ratio <i>ω/k</i> at the band edge.</p>"
+  }
+ },
+ "MCQ-31": {
+  "answer": "D",
+  "page": 10,
+  "why": "<p>In stable isotropic material, <i>v<sub>P</sub>=√((K+4G/3)/ρ)</i> exceeds <i>v<sub>S</sub>=√(G/ρ)</i>.</p><p>The time difference grows with path length and can therefore help locate an earthquake.</p>",
+  "other": {
+   "A": "<p>Arrival order is controlled mainly by speed and path, not guaranteed amplitude.</p>",
+   "B": "<p>S waves propagate in solids, including Earth's mantle, but not through an ordinary fluid body.</p>",
+   "C": "<p>P and S disturbances are generated during the same source process.</p>"
+  }
+ },
+ "MCQ-32": {
+  "answer": "A",
+  "page": 10,
+  "why": "<p><i>D=60/(1/5.0-1/8.0)=60/0.075=800 km</i>.</p><p>Checking gives <i>t<sub>P</sub>=100 s</i> and <i>t<sub>S</sub>=160 s</i>, exactly a <i>60 s</i> difference.</p>",
+  "other": {
+   "B": "<p>Multiplying the time by the reciprocal-speed difference reverses the algebra.</p>",
+   "C": "<p>This is <i>v<sub>P</sub>Δ t</i>, ignoring the S arrival.</p>",
+   "D": "<p>It comes from adding rather than subtracting the reciprocal speeds.</p>"
+  }
+ },
+ "MCQ-33": {
+  "answer": "B",
+  "page": 10,
+  "why": "<p>The outer core's negligible static shear modulus blocks direct S body waves; other evidence shows the inner core is solid.</p>",
+  "other": {
+   "A": "<p>P waves propagate through both core layers, and the solid inner core has elastic modes.</p>",
+   "C": "<p>P-wave refraction through the outer core is central evidence for its properties.</p>",
+   "D": "<p>Core structure is inferred remotely from seismology and related geophysical data.</p><p>\"The core is liquid\" is too coarse: modern Earth models distinguish liquid outer and solid inner regions.</p>"
+  }
+ },
+ "MCQ-34": {
+  "answer": "A",
+  "page": 10,
+  "why": "<p>A P wave can travel through the fluid outer core and generate an S component when it meets a solid boundary obliquely.</p><p>Mode labels describe each path segment. A final S segment does not require the entire route to have been S.</p>",
+  "other": {
+   "B": "<p>A seismometer records ground motion; it does not manufacture a seismic path from light.</p>",
+   "C": "<p>An ordinary fluid has no propagating S body wave.</p>",
+   "D": "<p>Arrival timing is one of the main constraints on path and velocity structure.</p>"
+  }
+ },
+ "MCQ-35": {
+  "answer": "C",
+  "page": 11,
+  "why": "<p>Spectral peaks show frequencies at which the planet responds strongly-its normal modes.</p><p>Peak positions constrain elastic structure; widths and amplitudes contain damping and excitation information.</p>",
+  "other": {
+   "A": "<p>A complicated time trace can contain many coherent sinusoidal components.</p>",
+   "B": "<p>Mode frequencies belong to Earth as an oscillator, not to one geographic source location.</p>",
+   "D": "<p>Fourier decomposition uses linear superposition rather than disproving it.</p>"
+  }
+ },
+ "MCQ-36": {
+  "answer": "D",
+  "page": 11,
+  "why": "<p>Rotation, ellipticity, or internal heterogeneity can shift formerly equivalent mode orientations by slightly different amounts.</p><p>Resolving the split requires an observation long enough that frequency resolution is smaller than the separation.</p>",
+  "other": {
+   "A": "<p>Frequency is not a conserved substance; splitting reflects changed dynamics.</p>",
+   "B": "<p>Vanishing moduli would remove elastic restoring forces rather than create nearby resonances.</p>",
+   "C": "<p>Perfect spherical symmetry and no rotation preserve, rather than lift, many degeneracies.</p>"
+  }
+ },
+ "MCQ-37": {
+  "answer": "D",
+  "page": 11,
+  "why": "<p>Linear deep-water theory gives nearly circular surface orbits with amplitude decaying roughly as <i>e<sup>kz</sup></i>.</p><p>Finite amplitude adds a small Stokes drift, so the circles are an excellent first approximation rather than an exact universal statement.</p>",
+  "other": {
+   "A": "<p>The crest pattern advances, but one parcel mostly oscillates around a local position.</p>",
+   "B": "<p>Incompressibility requires horizontal flow as the surface rises and falls.</p>",
+   "C": "<p>The horizontal and vertical components are phase shifted, producing an orbit.</p>"
+  }
+ },
+ "MCQ-38": {
+  "answer": "C",
+  "page": 11,
+  "why": "<p><i>ω<sup>2</sup>=gktanh(kh)</i> joins deep and shallow gravity-wave regimes.</p><p>For <i>kh&gt;&gt;1</i>, the hyperbolic tangent tends to one; for <i>kh&lt;&lt;1</i>, it tends to <i>kh</i>.</p>",
+  "other": {
+   "A": "<p>It lacks a square and is dimensionally inconsistent because <i>gk</i> has units of inverse seconds squared.</p>",
+   "B": "<p><i>gh/k</i> has the wrong dimensions and wrong depth dependence.</p>",
+   "D": "<p><i>g/k</i> has units of speed squared, not angular frequency squared.</p>"
+  }
+ },
+ "MCQ-39": {
+  "answer": "A",
+  "page": 12,
+  "why": "<p><i>kh=(2π/λ)h=2π(40/80)=π</i>.</p><p>Because <i>tanhπ</i> is close to one, the deep-water approximation is already quite accurate here.</p>",
+  "other": {
+   "B": "<p>This is only the depth-to-wavelength ratio <i>h/λ</i>, before multiplying by <i>2π</i>.</p>",
+   "C": "<p>It would correspond to depth equal to one full wavelength.</p>",
+   "D": "<p>It reports the depth numerically without making a dimensionless comparison.</p>"
+  }
+ },
+ "MCQ-40": {
+  "answer": "B",
+  "page": 12,
+  "why": "<p><i>v<sub>p</sub>=√(gλ/(2π))=√(9.81(40)/(2π))=7.90 m/s</i>.</p><p>A dimensional check and the square root both matter. The corresponding group speed is about <i>3.95 m/s</i>.</p>",
+  "other": {
+   "A": "<p>It results from dividing by <i>2π</i> after rather than before the square root.</p>",
+   "C": "<p>It is close to <i>√(gλ)</i>, missing the factor <i>2π</i>.</p>",
+   "D": "<p>It is the value inside the square root, with speed-squared dimensions.</p>"
+  }
+ },
+ "MCQ-41": {
+  "answer": "A",
+  "page": 12,
+  "why": "<p>With <i>ω=√(gk)</i>, differentiation gives <i>v<sub>g</sub>=dω/dk=½√(g/k)=v<sub>p</sub>/2</i>.</p><p>The envelope and energy travel more slowly than individual phase crests.</p>",
+  "other": {
+   "B": "<p>Equality occurs in a nondispersive linear <i>ω(k)</i>, not deep-water gravity waves.</p>",
+   "C": "<p>It reverses the factor and the observed crest-through-packet motion.</p>",
+   "D": "<p>Both speeds scale as <i>√(λ)</i> in this regime.</p>"
+  }
+ },
+ "MCQ-42": {
+  "answer": "D",
+  "page": 12,
+  "why": "<p><i>v<sub>g</sub>=v<sub>p</sub>/2=5.00 m/s</i>, so <i>t=5000/5.00=1000 s</i>.</p><p>The question asks when the packet arrives. Tracking a single crest would answer a different kinematic question.</p>",
+  "other": {
+   "A": "<p>It uses twice the phase speed.</p>",
+   "B": "<p>It uses <i>v<sub>p</sub>=10.0 m/s</i> instead of the envelope speed.</p>",
+   "C": "<p>It uses neither relevant speed consistently.</p>"
+  }
+ },
+ "MCQ-43": {
+  "answer": "B",
+  "page": 12,
+  "why": "<p>Nearby frequency components interfere to form an envelope, while the faster phase pattern advances through it.</p><p>Following the envelope reveals continuous energy transport even as recognizable crests grow and fade.</p>",
+  "other": {
+   "A": "<p>Mass and energy remain conserved; no water is created or destroyed.</p>",
+   "C": "<p>For deep gravity waves <i>v<sub>g</sub>=v<sub>p</sub>/2</i>, not zero.</p>",
+   "D": "<p>Parcels orbit locally and crests are patterns, not permanent material labels.</p>"
+  }
+ },
+ "MCQ-44": {
+  "answer": "C",
+  "page": 13,
+  "why": "<p>For <i>kh&lt;&lt;1</i>, <i>tanh(kh)≈ kh</i>, giving <i>ω<sup>2</sup>≈ ghk<sup>2</sup></i> and <i>v<sub>p</sub>≈√(gh)</i>.</p><p>The shallow result is nearly nondispersive because wavelength cancels from the speed.</p>",
+  "other": {
+   "A": "<p><i>√(g/k)</i> is the deep-water phase speed.</p>",
+   "B": "<p><i>g/k</i> is speed squared and belongs to neither requested limit as written.</p>",
+   "D": "<p><i>gh</i> is speed squared.</p>"
+  }
+ },
+ "MCQ-45": {
+  "answer": "C",
+  "page": 13,
+  "why": "<p><i>v≈√(gh)=√(9.81(4.00))=6.26 m/s</i>.</p><p>The result applies only if the wavelength is long enough that <i>kh&lt;&lt;1</i>.</p>",
+  "other": {
+   "A": "<p>It takes <i>√(h)</i> but omits <i>g</i>.</p>",
+   "B": "<p>It repeats the depth as a speed.</p>",
+   "D": "<p><i>39.2</i> is <i>gh</i>, the value before taking the square root.</p>"
+  }
+ },
+ "MCQ-46": {
+  "answer": "B",
+  "page": 13,
+  "why": "<p>From <i>g</i> and <i>λ</i>, the only speed scale is proportional to <i>√(gλ)</i>; dynamics fixes the coefficient.</p><p>Dimensional reasoning narrows possibilities and checks units, but it cannot replace the boundary-value calculation.</p>",
+  "other": {
+   "A": "<p>Dimensional analysis cannot determine pure numerical constants such as <i>2π</i>.</p>",
+   "C": "<p>Density cancels for ideal gravity waves because it scales both inertia and restoring pressure.</p>",
+   "D": "<p>The dimensional scale explicitly contains wavelength.</p>"
+  }
+ },
+ "MCQ-47": {
+  "answer": "D",
+  "page": 13,
+  "why": "<p>Deep gravity-capillary waves satisfy <i>ω<sup>2</sup>=gk+σ k<sup>3</sup>/ρ</i>.</p><p>The <i>k<sup>3</sup></i> term eventually dominates at high wave number, so surface tension controls very short waves.</p>",
+  "other": {
+   "A": "<p><i>ρ g/k</i> is not the capillary contribution to angular frequency squared.</p>",
+   "B": "<p><i>σ k/ρ</i> has speed-squared dimensions rather than inverse-time-squared dimensions.</p>",
+   "C": "<p>It gives the opposite wave-number dependence and would make capillarity weaker at short wavelengths.</p>"
+  }
+ },
+ "MCQ-48": {
+  "answer": "A",
+  "page": 14,
+  "why": "<p>Different water wavelengths have different phase and group velocities; a steady source excites components satisfying directional phase matching.</p><p>One acoustic Mach angle assumes a single nondispersive speed. That assumption fails for the full gravity-wave wake.</p>",
+  "other": {
+   "B": "<p>A hull exerts pressure and shear forces on water and thereby generates disturbances.</p>",
+   "C": "<p>Gravity and surface tension provide restoring forces.</p>",
+   "D": "<p>Group velocity is generally finite and directs wave energy away from the track.</p>"
+  }
+ },
+ "MCQ-49": {
+  "answer": "B",
+  "page": 14,
+  "why": "<p>In deep water <i>v<sub>g</sub> ∝ √(λ)</i>, so long components overtake short ones during a shared journey.</p><p>An observer often sees slow, long-period swell first and progressively shorter-period motion later.</p>",
+  "other": {
+   "A": "<p>Simultaneous arrival would indicate negligible dispersion over the band.</p>",
+   "C": "<p>Parcel attachment to crests is false and would not diagnose wavelength-dependent speed.</p>",
+   "D": "<p>Units of amplitude say nothing about dispersion.</p>"
+  }
+ },
+ "MCQ-50": {
+  "answer": "C",
+  "page": 14,
+  "why": "<p>Regime selection, explicit velocity naming, governing physics, and independent checks form a transferable method.</p><p>The best calculation is not only numerically accurate; it states why its model applies and what limiting case would expose a mistake.</p>",
+  "other": {
+   "A": "<p>A memorized formula may refer to the wrong velocity or asymptotic regime.</p>",
+   "B": "<p>Shocks are nonlinear and water or lattice waves can be dispersive.</p>",
+   "D": "<p>Moving-source geometry depends critically on properties of the medium.</p>"
+  }
+ },
+ "FRQ-01": {
+  "page": 18,
+  "why": "<p><b>(a)</b> At equal intervals, draw circles centered on the aircraft's earlier positions. A circle emitted <i>τ</i> ago has radius <i>c<sub>w</sub>τ</i>, while its center is <i>v<sub>s</sub>τ</i> behind the current aircraft. Since <i>v<sub>s</sub>&gt;c<sub>w</sub></i>, the aircraft lies outside every older circle. Their common tangent is the two-dimensional section of a trailing cone. It is an envelope of many emissions, not one ray or one material path.</p><p><b>(b)</b></p><span data-pending=\"1-51A-18-13\"></span><p>The half-angle satisfies</p><span data-pending=\"1-51A-18-14\"></span><p><b>(c)</b> In the vertical section, the trailing cone makes angle <i>θ</i> with the backward horizontal axis. With horizontal separation <i>x=4.00 km</i> and altitude <i>H</i>,</p><span data-pending=\"1-51A-18-15\"></span><p><b>(d)</b> Assumptions include constant aircraft velocity, homogeneous still air with one nondispersive sound speed, pointlike or far-field source geometry, and a weak straight front. Increasing <i>v<sub>s</sub></i> reduces <i>c<sub>w</sub>/v<sub>s</sub></i>, so <i>θ</i> narrows.</p>",
+  "review": "<ul><li><b>(a), 3:</b> successive centers and radii (1), common tangent/envelope (1), trailing cone interpretation (1).</li><li><b>(b), 3:</b> <i>M=1.818</i> (1), Mach relation (1), <i>33.4<sup>°</sup></i> (1).</li><li><b>(c), 3:</b> correct triangle (1), tangent relation (1), <i>2.63 km</i> (1).</li><li><b>(d), 3:</b> two valid assumptions (2), correct narrowing trend with reason (1).</li></ul><p><b>Acceptable alternatives:</b> A clearly labeled geometric sketch may replace the verbal construction. Using <i>33.37<sup>°</sup></i> and <i>2.63 km</i> is equivalent.</p><p><b>Common errors:</b> Using the full opening angle in the altitude triangle, taking <i>cos<sup>−1</sup>(330/600)</i>, treating the cone as a current emission, or claiming faster flight broadens the cone.</p>"
+ },
+ "FRQ-02": {
+  "page": 19,
+  "why": "<p><b>(a)</b> The threshold is</p><span data-pending=\"1-51A-19-18\"></span><p>The particle has <i>0.850c&gt;0.625c</i>, or <i>β n=(0.850)(1.60)=1.36&gt;1</i>, so it emits Cherenkov radiation in the stated band.</p><p><b>(b)</b></p><span data-pending=\"1-51A-19-19\"></span><p><b>(c)</b> The particle exceeds the electromagnetic phase speed <i>c/n</i> in the material, not the invariant vacuum speed <i>c</i>. It remains subluminal. The cone is a coherent response of polarized matter and does not allow a massive particle or causal vacuum signal to outrun <i>c</i>.</p><p><b>(d)</b> If <i>n</i> decreases at longer wavelength, <i>c/n</i> and the threshold speed increase. At fixed <i>β</i>, <i>1/(β n)</i> increases, so <i>θ<sub>C</sub></i> decreases where emission remains allowed. Direction and timing of photons can measure particle velocity or reconstruct a track.</p>",
+  "review": "<ul><li><b>(a), 3:</b> threshold relation (1), <i>0.625c</i> (1), emission decision with inequality (1).</li><li><b>(b), 3:</b> substitutes <i>β n=1.36</i> (1), inverse cosine (1), <i>42.7<sup>°</sup></i> (1).</li><li><b>(c), 3:</b> distinguishes material phase speed from <i>c</i> (2), states subluminal causality (1).</li><li><b>(d), 3:</b> correct threshold trend (1), angle trend (1), valid detector use (1).</li></ul><p><b>Acceptable alternatives:</b> A complementary wavefront-cone angle is acceptable only if defined and converted to the requested radiation angle.</p><p><b>Common errors:</b> Using <i>sinθ=1/(β n)</i> without changing convention, asserting the particle exceeds <i>c</i>, or reversing the index trend.</p>"
+ },
+ "FRQ-03": {
+  "page": 20,
+  "why": "<p><b>(a)</b> For the same gas, <i>c ∝ √(T)</i>:</p><span data-pending=\"1-51A-20-17\"></span><p><b>(b)</b> A finite compression raises pressure and temperature. The compressed rear of a pulse can support local signals at roughly <i>408 m/s</i>, faster than the <i>340 m/s</i> weak front in undisturbed gas. Later characteristics overtake earlier ones, shortening the leading transition and steepening the waveform.</p><p><b>(c)</b> Once the gradient spans only several mean free paths, a smooth continuum and lossless wave equation are inadequate. Molecular collisions, viscosity, and thermal conduction transfer momentum and energy across the layer and maintain a finite thickness.</p><p><b>(d)</b> Mass, momentum, and complete total energy remain conserved across a steady shock. Organized kinetic or wave energy partly becomes internal energy, and the downstream gas is hotter. Entropy increases because the layer is irreversible. Calling the overall process adiabatic means negligible heat exchange with a remote exterior; it does not mean entropy is constant.</p>",
+  "review": "<ul><li><b>(a), 3:</b> square-root scaling (1), ratio <i>1.20</i> (1), <i>408 m/s</i> (1).</li><li><b>(b), 3:</b> compression raises temperature/speed (1), rear catches front (1), links to steepening (1).</li><li><b>(c), 3:</b> identifies microscopic scale (1), names transport physics (1), finite-front conclusion (1).</li><li><b>(d), 3:</b> total-energy conservation (1), entropy increase (1), adiabatic-isentropic distinction (1).</li></ul><p><b>Acceptable alternatives:</b> A characteristic-line sketch earns the same reasoning credit. The speeds are illustrative local small-signal values, not a complete shock solution.</p><p><b>Common errors:</b> Scaling speed linearly with temperature to obtain <i>490 m/s</i>, claiming energy disappears, or treating \"no external heat\" as proof of reversibility.</p>"
+ },
+ "FRQ-04": {
+  "page": 20,
+  "why": "<p><b>(a)</b> During <i>Δ t</i>, a vertical material plane behind the bore carries volume <i>vh<sub>2</sub>Δ t</i> per unit width. The front creates an added deep-water region of volume <i>u(h<sub>2</sub>-h<sub>1</sub>)Δ t</i>. Constant density gives</p><span data-pending=\"1-51A-20-18\"></span><p><b>(b)</b> With depth coordinate <i>y</i>, <i>p=ρ gy</i>. Thus</p><span data-pending=\"1-51A-21-14\"></span><p>and the net forward force is</p><span data-pending=\"1-51A-21-15\"></span><p><b>(c)</b> In the lecture's laboratory control region, the newly accelerated mass gives momentum-rate relation</p><span data-pending=\"1-51A-21-16\"></span><p>From continuity, <i>v=u(h<sub>2</sub>-h<sub>1</sub>)/h<sub>2</sub></i> and <i>u-v=uh<sub>1</sub>/h<sub>2</sub></i>. Substitute, cancel <i>ρ(h<sub>2</sub>-h<sub>1</sub>)</i>, and obtain</p><span data-pending=\"1-51A-21-17\"></span><p><b>(d)</b> Let <i>h<sub>2</sub>→ h<sub>1</sub>=h</i>. Then <i>u<sup>2</sup>→ gh</i>, so <i>u→√(gh)</i>, the long-wave shallow-water speed. Since <i>gh</i> has units <i>m<sup>2</sup>/s<sup>2</sup></i>, the units close.</p>",
+  "review": "<ul><li><b>(a), 3:</b> identifies both swept volumes (2), equates them (1).</li><li><b>(b), 3:</b> hydrostatic profile (1), integration/factor one half (1), net difference (1).</li><li><b>(c), 3:</b> momentum equation (1), continuity substitution (1), final <i>u<sup>2</sup></i> (1).</li><li><b>(d), 3:</b> limit (1), square root result (1), interpretation and units (1).</li></ul><p><b>Acceptable alternatives:</b> A front-frame derivation using equal mass flux and momentum flux earns full credit if transformed consistently.</p><p><b>Common errors:</b> Using bottom pressure over the full face without one half, interchanging <i>u</i> and <i>v</i>, canceling <i>h<sub>2</sub>-h<sub>1</sub></i> before writing a valid finite-jump equation, or reporting <i>gh</i> as a speed.</p>"
+ },
+ "FRQ-05": {
+  "page": 21,
+  "why": "<p><b>(a)</b></p><span data-pending=\"1-51A-22-14\"></span><p><b>(b)</b></p><span data-pending=\"1-51A-22-15\"></span><p><b>(c)</b> The weak upstream shallow-water speed is</p><span data-pending=\"1-51A-22-16\"></span><p>The finite compression front is faster because greater water depth supports greater shallow-water propagation speed and later disturbances pile onto the front.</p><p><b>(d)</b> Breaking and turbulence transfer organized mean-flow energy into smaller eddies and finally internal energy through viscosity; total energy remains conserved and entropy increases. Reversing the video would require heat and random motion to organize spontaneously into a sharp downward jump. A real decrease spreads as a rarefaction, so it is not the ordinary time reverse.</p>",
+  "review": "<ul><li><b>(a), 3:</b> correct bore formula (1), substitution (1), <i>3.84 m/s</i> (1).</li><li><b>(b), 3:</b> continuity relation (1), calculation (1), <i>1.28 m/s</i> (1).</li><li><b>(c), 3:</b> <i>2.80 m/s</i> (1), comparison (1), nonlinear-depth explanation (1).</li><li><b>(d), 3:</b> energy destination (1), entropy/irreversibility (1), rarefaction conclusion (1).</li></ul><p><b>Acceptable alternatives:</b> Values within rounding of <i>3.836</i> and <i>1.279 m/s</i> are equivalent.</p><p><b>Common errors:</b> Treating <i>u</i> as the material speed, using <i>h<sub>2</sub>-h<sub>1</sub></i> in <i>√(gh)</i>, or saying mechanical dissipation destroys total energy.</p>"
+ },
+ "FRQ-06": {
+  "page": 22,
+  "why": "<p><b>(a)</b> In the stationary shock frame, steady mass flux per unit area is</p><span data-pending=\"1-51A-22-17\"></span><p><b>(b)</b> The momentum flux is</p><span data-pending=\"1-51A-23-16\"></span><p>Pressure is normal stress acting across a control face; <i>ρ w<sup>2</sup></i> is momentum carried advectively by mass crossing it.</p><p><b>(c)</b> With no external heat or shaft work far from the thin layer,</p><span data-pending=\"1-51A-23-17\"></span><p>Enthalpy contains internal energy plus pressure-flow work. Compression heats the gas, so a kinetic-only ledger would falsely lose energy and could not determine the downstream temperature.</p><p><b>(d)</b> A physical compressive shock obeys <i>s<sub>2</sub>&gt;s<sub>1</sub></i>. Relative to gas ahead, the front outruns its small acoustic signals, so no ordinary warning escapes upstream. Signals in the compressed region behind can catch the front and help sustain it. These characteristic directions are consistent with an admissible compression rather than a spreading expansion.</p>",
+  "review": "<ul><li><b>(a), 3:</b> equal mass flux with both sides and correct variables.</li><li><b>(b), 3:</b> full equation (2), term interpretation (1).</li><li><b>(c), 3:</b> energy equation (1), enthalpy meaning (1), necessity of internal energy (1).</li><li><b>(d), 3:</b> entropy inequality (1), front outruns upstream signals (1), downstream signals catch it (1).</li></ul><p><b>Acceptable alternatives:</b> Specific total energy written as <i>e+p/ρ+w<sup>2</sup>/2</i> is identical because <i>H=e+p/ρ</i>.</p><p><b>Common errors:</b> Applying laboratory speeds inside front-frame fluxes, imposing <i>s<sub>2</sub>=s<sub>1</sub></i>, omitting pressure work, or saying a shock violates energy conservation.</p>"
+ },
+ "FRQ-07": {
+  "page": 23,
+  "why": "<p><b>(a)</b> The longitudinal modulus combination is <i>K+4G/3=75.0+40.0=115 GPa</i>:</p><span data-pending=\"1-51A-23-18\"></span><p><b>(b)</b></p><span data-pending=\"1-51A-24-15\"></span><p><b>(c)</b> A P wave displaces material parallel to propagation and alternately compresses and dilates it. An S wave displaces material perpendicular to propagation; in an isotropic three-dimensional solid it has two independent transverse polarizations.</p><p><b>(d)</b> On melting, <i>G→0</i>. The S speed goes to zero, so no ordinary transverse body wave propagates. The P speed becomes <i>v<sub>P</sub>→√(K/ρ)</i>, which remains finite if bulk modulus and density do.</p>",
+  "review": "<ul><li><b>(a), 3:</b> modulus combination (1), substitution (1), <i>6.78 km/s</i> (1).</li><li><b>(b), 3:</b> <i>3.46 km/s</i> (1), ratio <i>1.96</i> (1), units/order check (1).</li><li><b>(c), 3:</b> P displacement (1), S displacement (1), transverse polarization statement (1).</li><li><b>(d), 3:</b> <i>v<sub>S</sub>→0</i> (1), finite <i>v<sub>P</sub></i> expression (1), physical explanation (1).</li></ul><p><b>Acceptable alternatives:</b> Values in metres per second are fully equivalent.</p><p><b>Common errors:</b> Using <i>K</i> alone for the solid P wave, reversing displacement directions, or claiming zero shear modulus also eliminates longitudinal pressure waves.</p>"
+ },
+ "FRQ-08": {
+  "page": 24,
+  "why": "<p><b>(a)</b> Nearest-neighbor spring forces give</p><span data-pending=\"1-51A-24-16\"></span><p><b>(b)</b> Substitution gives <i>u<sub>n±1</sub>=u<sub>n</sub>e<sup>± ika</sup></i> and <i>(d²(u)/dt²)<sub>n</sub>=-ω<sup>2</sup>u<sub>n</sub></i>. Hence</p><span data-pending=\"1-51A-24-17\"></span><p>Using <i>1-cos ka=2sin<sup>2</sup>(ka/2)</i>,</p><span data-pending=\"1-51A-24-18\"></span><p><b>(c)</b> For <i>ka&lt;&lt;1</i>, <i>sin(ka/2)≈ ka/2</i>, so <i>ω≈ a√(κ/m)|k|</i>. Thus <i>v<sub>p</sub>≈ a√(κ/m)</i>: neighboring atoms move almost together and the discrete chain appears continuous.</p><p><b>(d)</b> At <i>k=π/a</i>, adjacent atoms differ in phase by <i>π</i>. The frequency is <i>ω<sub>max</sub>=2√(κ/m)</i>. The group velocity <i>dω/dk=a√(κ/m)cos(ka/2)</i> is zero at that edge.</p>",
+  "review": "<ul><li><b>(a), 3:</b> both neighbor forces (2), combined equation (1).</li><li><b>(b), 3:</b> mode substitution (1), cosine form (1), sine-squared dispersion (1).</li><li><b>(c), 3:</b> small-angle step (1), speed (1), continuum interpretation (1).</li><li><b>(d), 3:</b> alternating pattern (1), maximum frequency (1), zero group speed (1).</li></ul><p><b>Acceptable alternatives:</b> Either sign of <i>k</i> is valid; writing <i>ω=2√(κ/m)|sin(ka/2)|</i> is equivalent.</p><p><b>Common errors:</b> Losing the factor four, treating <i>k=0</i> as maximum frequency, or claiming arbitrarily short distinct lattice wavelengths.</p>"
+ },
+ "FRQ-09": {
+  "page": 25,
+  "why": "<p>The characteristic rate is</p><span data-pending=\"1-51A-25-16\"></span><p><b>(a)</b> With <i>ka=π/3</i>, <i>sin(ka/2)=sin(π/6)=1/2</i>:</p><span data-pending=\"1-51A-25-17\"></span><p><b>(b)</b> <i>k=(π/3)/a=3.49×10<sup>9</sup> m<sup>−1</sup></i>, so</p><span data-pending=\"1-51A-25-18\"></span><p><b>(c)</b></p><span data-pending=\"1-51A-25-19\"></span><p><b>(d)</b> The long-wave speed is <i>a√(κ/m)=6.00×10<sup>3</sup> m/s</i>. Thus <i>v<sub>g</sub>&lt;v<sub>p</sub>&lt;v<sub>long</sub></i>. Curvature of the lattice dispersion lowers both finite-<i>k</i> speeds, and the derivative and ratio need not agree.</p>",
+  "review": "<ul><li><b>(a), 3:</b> characteristic rate (1), sine factor (1), <i>ω=2.00×10<sup>13</sup></i> (1).</li><li><b>(b), 3:</b> wave number (1), division (1), <i>5.73 km/s</i> (1).</li><li><b>(c), 3:</b> cosine formula (1), substitution (1), <i>5.20 km/s</i> (1).</li><li><b>(d), 3:</b> <i>6.00 km/s</i> (1), correct ordering (1), dispersion explanation (1).</li></ul><p><b>Acceptable alternatives:</b> Rounding <i>k</i> to <i>3.491×10<sup>9</sup> m<sup>−1</sup></i> changes only the last digit.</p><p><b>Common errors:</b> Using <i>ka</i> itself as <i>k</i>, omitting <i>a</i> from a velocity, or confusing hertz and radians per second.</p>"
+ },
+ "FRQ-10": {
+  "page": 26,
+  "why": "<p><b>(a)</b> The delay is <i>80 s</i>. Thus</p><span data-pending=\"1-51A-26-20\"></span><p><b>(b)</b> From the stated origin time,</p><span data-pending=\"1-51A-26-21\"></span><p>These are close to the delay estimate but not identical.</p><p><b>(c)</b> Representative speeds are not constant along real curved paths. The hypocenter has depth, P and S rays bend differently, and picked arrival times and origin time have uncertainty. Heterogeneous temperature and composition also perturb velocity.</p><p><b>(d)</b> Several stations provide intersecting distance constraints and different path sampling. A location algorithm adjusts hypocenter coordinates, origin time, and sometimes velocity corrections to minimize travel-time residuals in a depth-dependent spherical Earth model. Redundancy yields uncertainty estimates and identifies inconsistent picks.</p>",
+  "review": "<ul><li><b>(a), 3:</b> delay (1), reciprocal-speed equation (1), <i>823 km</i> (1).</li><li><b>(b), 3:</b> <i>816 km</i> (1), <i>819 km</i> (1), comparison (1).</li><li><b>(c), 3:</b> any three specific real-Earth or measurement limitations.</li><li><b>(d), 3:</b> multiple stations (1), fitted origin/location (1), realistic velocity model or residuals (1).</li></ul><p><b>Acceptable alternatives:</b> <i>822.9 km</i> is the unrounded delay result.</p><p><b>Common errors:</b> Adding reciprocal speeds, using absolute S time as the delay, claiming one distance fixes a unique three-dimensional location, or treating small disagreement as energy loss.</p>"
+ },
+ "FRQ-11": {
+  "page": 27,
+  "why": "<p><b>(a)</b> P waves test resistance to compression and can propagate through solids or fluids with finite bulk modulus. S waves test shear rigidity and require nonzero shear modulus. Direct S arrivals through the mantle demonstrate solid behavior; the absence of direct S paths through a central layer is evidence for fluid behavior there.</p><p><b>(b)</b> A broad angular region lacks direct S arrivals, while P travel times and amplitudes show strong refraction and a P shadow associated with a major speed change. Ray models that introduce a fluid outer-core boundary reproduce both patterns. The data constrain boundary depth and the lower P speed in the outer core.</p><p><b>(c)</b> At an oblique solid-fluid interface, stress and displacement boundary conditions can convert P to S or S to P on the solid side. A P phase may cross the liquid outer core and convert to S after entering solid material, so an S-polarized final segment is not direct S transmission through the fluid.</p><p><b>(d)</b> Phases reflected from or transmitted through the inner-core boundary, differential travel times, attenuation, and Earth's normal modes independently support a solid inner core. Many stations sample different angles and depths, distinguish source effects from structure, and overdetermine a radial model.</p>",
+  "review": "<ul><li><b>(a), 3:</b> P-bulk relation (1), S-shear relation (1), fluid implication (1).</li><li><b>(b), 3:</b> S shadow (1), P refraction/shadow (1), boundary inference (1).</li><li><b>(c), 3:</b> mode conversion mechanism (1), P fluid segment (1), final S interpretation (1).</li><li><b>(d), 3:</b> two valid inner-core observations (2), network advantage (1).</li></ul><p><b>Acceptable alternatives:</b> A labeled ray sketch with mantle, liquid outer core, and solid inner core may supply most of the explanation.</p><p><b>Common errors:</b> Saying all of Earth's core is liquid, asserting P waves cannot enter fluid, or treating any final S motion as proof of uninterrupted S propagation.</p>"
+ },
+ "FRQ-12": {
+  "page": 27,
+  "why": "<p><b>(a)</b></p><span data-pending=\"1-51A-27-17\"></span><span data-pending=\"1-51A-27-18\"></span><p>The separation is</p><span data-pending=\"1-51A-28-17\"></span><p><b>(b)</b></p><span data-pending=\"1-51A-28-18\"></span><p>This is an order-of-magnitude resolution condition; windowing, noise, and damping can require longer data.</p><p><b>(c)</b> Multiplying the record by <i>cosω t</i> and <i>sinω t</i> and integrating forms projections. A matching component maintains phase and accumulates; mismatched components alternate sign and largely cancel. Squaring and adding the two quadratures gives phase-independent spectral power.</p><p><b>(d)</b> Rotation, ellipticity, and lateral heterogeneity can split a degenerate mode. Damping or finite record length broadens peaks; noise and window choice also affect their apparent shape.</p>",
+  "review": "<ul><li><b>(a), 3:</b> two frequencies (2), separation with conversion (1).</li><li><b>(b), 3:</b> reciprocal idea (1), <i>1.09×10<sup>5</sup> s</i> (1), about <i>30.3 h</i> and qualification (1).</li><li><b>(c), 3:</b> sine/cosine projection (1), coherent addition (1), cancellation/quadratures (1).</li><li><b>(d), 3:</b> two splitting mechanisms (2), one broadening mechanism (1).</li></ul><p><b>Acceptable alternatives:</b> Values <i>0.3047</i>, <i>0.3139</i>, and <i>0.0092 mHz</i> are sufficient.</p><p><b>Common errors:</b> Subtracting periods instead of frequencies, treating millihertz as hertz, or saying every Fourier peak is a separate earthquake.</p>"
+ },
+ "FRQ-13": {
+  "page": 28,
+  "why": "<p><b>(a)</b> Near the surface, horizontal and vertical velocity components have comparable amplitude and are one quarter cycle out of phase. A parcel therefore traces an approximate circle: forward beneath a crest, downward after it passes, backward beneath a trough, and upward toward the next crest. The exact orientation depends on sign convention.</p><p><b>(b)</b> The velocity potential solving the deep-water boundary-value problem has depth factor <i>e<sup>kz</sup></i> for <i>z&lt;0</i>. It decays rather than diverges as depth becomes large. Larger <i>k</i>, hence shorter wavelength, produces more rapid depth decay; long swell moves water to greater depth.</p><p><b>(c)</b> Parcel velocity is the local derivative of its orbital displacement. Phase velocity <i>v<sub>p</sub>=ω/k</i> moves the crest pattern and can greatly exceed parcel speed. Linear orbits close, giving zero mean transport. Finite-amplitude effects produce a smaller forward Stokes drift, which is neither phase speed nor the oscillatory instantaneous velocity.</p><p><b>(d)</b> If a surface region rose by purely vertical parcel motion, incompressible water would accumulate there without horizontal supply and neighboring troughs could not lose water. Horizontal divergence and convergence are required to satisfy volume conservation.</p>",
+  "review": "<ul><li><b>(a), 3:</b> both components (1), phase relation (1), orbit description (1).</li><li><b>(b), 3:</b> depth factor (1), correct decay (1), wavelength comparison (1).</li><li><b>(c), 3:</b> distinguishes all three requested motions.</li><li><b>(d), 3:</b> incompressibility (1), need for horizontal flow (1), crest-trough volume explanation (1).</li></ul><p><b>Acceptable alternatives:</b> An accurately oriented parcel-orbit sketch earns full credit for part (a).</p><p><b>Common errors:</b> Attaching one parcel to a crest, calling surface waves pure transverse S waves, or equating Stokes drift with the full phase speed.</p>"
+ },
+ "FRQ-14": {
+  "page": 29,
+  "why": "<p><b>(a)</b> From <i>ω<sup>2</sup>=gk</i>, take the positive-frequency branch <i>ω=√(gk)</i>:</p><span data-pending=\"1-51A-29-13\"></span><p>Since <i>k=2π/λ</i>,</p><span data-pending=\"1-51A-29-14\"></span><p><b>(b)</b></p><span data-pending=\"1-51A-29-15\"></span><p><b>(c)</b> For <i>λ=64.0 m</i>,</p><span data-pending=\"1-51A-29-16\"></span><span data-pending=\"1-51A-30-13\"></span><p><b>(d)</b> A crest moves at <i>v<sub>p</sub></i>, twice the envelope speed. It grows from interference near the rear, advances through the packet, and fades at the front. The packet's energy remains associated with the slower envelope; no permanent material crest is born or destroyed.</p>",
+  "review": "<ul><li><b>(a), 3:</b> square root (1), ratio (1), wavelength form (1).</li><li><b>(b), 3:</b> derivative (2), factor one half (1).</li><li><b>(c), 3:</b> <i>v<sub>p</sub></i> (1), <i>v<sub>g</sub></i> (1), period (1).</li><li><b>(d), 3:</b> crest motion (1), envelope motion (1), interference/energy interpretation (1).</li></ul><p><b>Acceptable alternatives:</b> <i>9.996</i>, <i>4.998 m/s</i>, and <i>6.403 s</i> are the less-rounded values.</p><p><b>Common errors:</b> Differentiating <i>v<sub>p</sub></i> rather than <i>ω</i>, using <i>v<sub>p</sub></i> for packet transport, or omitting <i>2π</i>.</p>"
+ },
+ "FRQ-15": {
+  "page": 30,
+  "why": "<p><b>(a)</b> Deep-water phase speeds are</p><span data-pending=\"1-51A-30-14\"></span><span data-pending=\"1-51A-30-15\"></span><p><b>(b)</b> Their group speeds are one half:</p><span data-pending=\"1-51A-30-16\"></span><p><b>(c)</b></p><span data-pending=\"1-51A-30-17\"></span><span data-pending=\"1-51A-31-16\"></span><p>The shorter component arrives about <i>40.0 min</i> after the longer one.</p><p><b>(d)</b> The long component has period <i>T=λ/v<sub>p</sub>≈9.60 s</i>; the short one has about <i>4.80 s</i>. The buoy therefore sees slower, longer-period swell first, then quicker oscillations. Phase velocity follows crests inside each packet and would predict arrivals twice too early.</p>",
+  "review": "<ul><li><b>(a), 3:</b> both phase speeds with method and units.</li><li><b>(b), 3:</b> factor one half (1), both group speeds (2).</li><li><b>(c), 3:</b> both times (2), difference/order (1).</li><li><b>(d), 3:</b> period sequence (1), group-arrival reason (1), phase-speed error (1).</li></ul><p><b>Acceptable alternatives:</b> Rounding between <i>14.99</i>-<i>15.0</i> and <i>7.49</i>-<i>7.50 m/s</i> is equivalent.</p><p><b>Common errors:</b> Reversing arrival order, using crest speed for envelope time, or assuming longer wavelength means higher frequency.</p>"
+ },
+ "FRQ-16": {
+  "page": 31,
+  "why": "<p><b>(a)</b></p><span data-pending=\"1-51A-31-17\"></span><p>This is below one, so shallow-water reasoning is useful, though not exact.</p><p><b>(b)</b> With <i>tanh(0.314)=0.304</i>,</p><span data-pending=\"1-51A-31-18\"></span><p>Therefore</p><span data-pending=\"1-51A-31-19\"></span><p><b>(c)</b> The shallow estimate is</p><span data-pending=\"1-51A-32-14\"></span><p>only about <i>1.6%</i> high. The deep estimate is</p><span data-pending=\"1-51A-32-15\"></span><p>which ignores the nearby bottom and is poor.</p><p><b>(d)</b> Reducing depth lowers shallow-wave speed roughly as <i>√(h)</i> and makes <i>kh</i> even smaller. At a rigid impermeable bottom, the vertical fluid velocity must vanish.</p>",
+  "review": "<ul><li><b>(a), 3:</b> <i>k</i> (1), <i>kh=0.314</i> (1), regime assessment (1).</li><li><b>(b), 3:</b> hyperbolic tangent (1), <i>ω</i> (1), <i>7.55 m/s</i> (1).</li><li><b>(c), 3:</b> shallow value (1), deep value (1), comparison (1).</li><li><b>(d), 3:</b> speed trend (1), stronger shallow limit (1), bottom boundary condition (1).</li></ul><p><b>Acceptable alternatives:</b> Directly calculating <i>v<sub>p</sub>=√((g/k)tanh(kh))</i> is equivalent.</p><p><b>Common errors:</b> Calling <i>h=6 m</i> \"deep\" without comparing wavelength, using degrees inside <i>tanh</i>, or imposing zero horizontal rather than zero normal velocity at the bottom.</p>"
+ },
+ "FRQ-17": {
+  "page": 32,
+  "why": "<p><b>(a)</b> Equate the two contributions:</p><span data-pending=\"1-51A-32-16\"></span><p>For nonzero <i>k<sub>c</sub></i>,</p><span data-pending=\"1-51A-32-17\"></span><p><b>(b)</b></p><span data-pending=\"1-51A-33-17\"></span><p><b>(c)</b> The capillary-to-gravity term ratio is</p><span data-pending=\"1-51A-33-18\"></span><p>At ten times the wavelength, <i>k=k<sub>c</sub>/10</i>, the ratio is <i>0.01</i>: gravity dominates. At one tenth the wavelength, <i>k=10k<sub>c</sub></i>, the ratio is <i>100</i>: capillarity dominates.</p><p><b>(d)</b> Hydrostatic restoring pressure and fluid inertia both scale with <i>ρ</i>, so density cancels for pure gravity waves. Surface force per length is set by <i>σ</i>, while the accelerated mass still scales with <i>ρ</i>, leaving <i>σ/ρ</i>.</p>",
+  "review": "<ul><li><b>(a), 3:</b> equality (1), algebra (1), <i>369 m<sup>−1</sup></i> (1).</li><li><b>(b), 3:</b> <i>2π/k</i> (1), <i>0.0170 m</i> (1), centimetre conversion (1).</li><li><b>(c), 3:</b> ratio form (1), long-wave dominance (1), short-wave dominance (1).</li><li><b>(d), 3:</b> gravity cancellation (1), capillary force scale (1), inertia/density explanation (1).</li></ul><p><b>Acceptable alternatives:</b> <i>1.702 cm</i> is the unrounded wavelength.</p><p><b>Common errors:</b> Solving <i>k<sub>c</sub>=ρ g/σ</i> without a square root, forgetting <i>2π</i>, or reversing which term dominates at high <i>k</i>.</p>"
+ },
+ "FRQ-18": {
+  "page": 33,
+  "why": "<p><b>(a)</b> In the boat frame a visible crest pattern must be stationary. For a wave vector at an angle to boat velocity <b><i>U</i></b>, the phase condition can be written <i>ω-</i> <b><i>k</i></b> <i>·</i> <b><i>U</i></b> <i>=0</i>. Equivalently, the component of phase propagation along the track matches source motion.</p><p><b>(b)</b> Phase matching identifies wave vectors the steady pressure source can reinforce. The group velocity <i>dω/d</i> <b><i>k</i></b>, transformed relative to the boat, shows where a packet's energy travels and therefore where wake amplitude accumulates.</p><p><b>(c)</b> Since <i>v<sub>p</sub> ∝ √(λ)</i>, no one water-wave speed serves every component. Different wavelengths can satisfy the stationary-phase condition with different vector orientations. Their superposition produces transverse-looking crests behind the boat and diverging crests to the sides.</p><p><b>(d)</b> Nondispersive sound assigns one <i>c<sub>w</sub></i>, and a source with <i>U&gt;c<sub>w</sub></i> gives one envelope satisfying <i>sinθ=c<sub>w</sub>/U</i>. The water problem needs a full <i>ω(k)</i>. Real omissions include finite depth, surface tension, viscosity, breaking, currents, hull size, and nonlinearity.</p>",
+  "review": "<ul><li><b>(a), 3:</b> stationary boat-frame phase (1), velocity/wave-vector condition (1), interpretation (1).</li><li><b>(b), 3:</b> group velocity (1), energy direction (1), distinction from phase selection (1).</li><li><b>(c), 3:</b> wavelength dependence (1), different angles (1), multi-family pattern (1).</li><li><b>(d), 3:</b> nondispersive comparison (1), need for dispersion relation (1), two real omissions (1).</li></ul><p><b>Acceptable alternatives:</b> A geometrical phase-matching diagram earns full credit without vector notation.</p><p><b>Common errors:</b> Substituting one arbitrary water speed into the Mach formula, equating phase and group velocities, or saying a boat makes no waves below a universal threshold.</p>"
+ },
+ "FRQ-19": {
+  "page": 34,
+  "why": "<p><b>(a)</b></p><span data-pending=\"1-51A-34-20\"></span><p>This is a long-wave, weak-disturbance estimate.</p><p><b>(b)</b> The measured packet speed <i>160 m/s</i> differs from phase speed <i>200 m/s</i>, demonstrating dispersion over the pulse band. Increasing steepness specifically at high amplitude demonstrates nonlinearity; amplitude changes the evolution.</p><p><b>(c)</b> The detector responding to packet arrival should use group speed:</p><span data-pending=\"1-51A-34-21\"></span><p><b>(d)</b> A broadband pulse contains components with different <i>v<sub>p</sub></i>, <i>v<sub>g</sub></i>, and phase-matching angles; high amplitude can also change front speed and curve or steepen the envelope. Measure <i>ω(k)</i> across the band and repeat at several amplitudes. Direct front-speed, waveform, attenuation, or local state measurements would also help.</p>",
+  "review": "<ul><li><b>(a), 3:</b> <i>M=1.25</i> (1), relation (1), <i>53.1<sup>°</sup></i> (1).</li><li><b>(b), 3:</b> phase-group difference as dispersion (2), amplitude steepening as nonlinearity (1).</li><li><b>(c), 3:</b> group choice (1), calculation (1), <i>5.00 s</i> (1).</li><li><b>(d), 3:</b> bandwidth reason (1), amplitude reason (1), two useful measurements (1).</li></ul><p><b>Acceptable alternatives:</b> Arrival of an ideal mathematical leading edge can require a front-velocity discussion; full credit follows if that distinction is clearly stated.</p><p><b>Common errors:</b> Using <i>200 m/s</i> for packet time, calling phase-group difference attenuation, or treating the weak long-wave angle as exact for the nonlinear broadband pulse.</p>"
+ },
+ "FRQ-20": {
+  "page": 35,
+  "why": "<p><b>(a)</b> A wave pattern can move while material oscillates locally. In a deep-water gravity wave, a crest advances at <i>v<sub>p</sub></i>, while a surface parcel follows an approximately circular orbit with much smaller speed. A crest is not a tagged parcel.</p><p><b>(b)</b> A shock conserves mass, momentum, and complete total energy across a control volume. It does not conserve entropy: viscosity and thermal conduction make the compression irreversible, increase entropy, and convert organized motion into internal energy.</p><p><b>(c)</b> A solid supports P waves with <i>v<sub>P</sub>=√((K+4G/3)/ρ)</i> and S waves with <i>v<sub>S</sub>=√(G/ρ)</i>, including two transverse polarizations in an isotropic solid. A fluid has <i>G=0</i>, so it supports bulk longitudinal sound but not an ordinary S body wave.</p><p><b>(d)</b> In deep water, <i>v<sub>p</sub>=√(gλ/(2π))</i>, so longer gravity waves are faster. In shallow long-wave conditions, <i>v<sub>p</sub>≈√(gh)</i>, nearly independent of wavelength. First identify source/front/phase/group/material velocity; then compare <i>M</i>, amplitude ratio, <i>ka</i>, or <i>kh</i>; select the governing relation; finally check units, limits, and causality.</p>",
+  "review": "<ul><li><b>(a), 3:</b> pattern-material distinction (1), specific example (1), correct motion description (1).</li><li><b>(b), 3:</b> conservation ledger (1), entropy increase (1), internal-energy destination (1).</li><li><b>(c), 3:</b> P formula/meaning (1), S formula/polarization (1), fluid limit (1).</li><li><b>(d), 3:</b> deep trend (1), shallow trend (1), usable regime checklist (1).</li></ul><p><b>Acceptable alternatives:</b> A Mach envelope, lattice packet, or seismic ray can replace the water-wave example in part (a) if the two velocities are explicitly distinguished.</p><p><b>Common errors:</b> Replacing one universal claim with another, saying shocks destroy energy, treating a surface wave as an S body wave, or applying the deep-water formula without evaluating <i>kh</i>.</p>"
+ }
+});

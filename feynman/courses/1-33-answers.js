@@ -1,0 +1,602 @@
+Feynman.add('1-33', 'answers', {
+ "MCQ-01": {
+  "answer": "B",
+  "page": 3,
+  "why": "<p>Maxwell's equations require <b><i>E</i></b> <i>perpendicular to</i> <b><i>k</i></b>, <b><i>B</i></b> <i>perpendicular to</i> <b><i>k</i></b>, and <b><i>E</i></b> <i>perpendicular to</i> <b><i>B</i></b> for this plane wave.</p><p><b>Diagnostic note.</b> \"Transverse\" constrains the field to a plane but does not select one line in that plane.</p>",
+  "other": {
+   "A": "<p>Longitudinal electric and magnetic fields are not the plane-wave solution in the stated isotropic source-free region.</p>",
+   "C": "<p>In the stated setting the electric field, like the magnetic field, is transverse rather than parallel to propagation.</p>",
+   "D": "<p>The plane perpendicular to <i>z</i> contains two independent directions; their amplitudes and phase define polarization.</p>"
+  }
+ },
+ "MCQ-02": {
+  "answer": "C",
+  "page": 4,
+  "why": "<p>Equal positive real components are in phase, so their resultant is a fixed line with <i>tanψ=1</i>, hence <i>ψ=45°</i>.</p><p><b>Diagnostic note.</b> Equal amplitude does not imply circular polarization unless the relative phase is also <i>±π/2</i>.</p>",
+  "other": {
+   "A": "<p>A definite Jones vector represents a fully polarized coherent state, not an unpolarized statistical mixture.</p>",
+   "B": "<p>Circular polarization requires equal magnitudes and a quarter-cycle relative phase, absent here.</p>",
+   "D": "<p>Stable unequal phase is needed for a nondegenerate ellipse; here the ellipse collapses to a line.</p>"
+  }
+ },
+ "MCQ-03": {
+  "answer": "A",
+  "page": 4,
+  "why": "<p>Equal component magnitudes and a relative phase of <i>π/2</i> make the field endpoint trace a circle.</p><p><b>Diagnostic note.</b> The bare right/left name is withheld because viewing conventions differ; the circular classification is convention independent.</p>",
+  "other": {
+   "B": "<p>Equal magnitudes yield a line only when relative phase is <i>0</i> or <i>π</i>.</p>",
+   "C": "<p>An imaginary entry encodes phase; it does not signal randomness or loss of polarization.</p>",
+   "D": "<p>The <i>y</i> component has the same magnitude as the <i>x</i> component and is certainly nonzero.</p>"
+  }
+ },
+ "MCQ-04": {
+  "answer": "C",
+  "page": 4,
+  "why": "<p>A common factor shifts the carrier phase or time origin while leaving amplitudes and relative phase unchanged.</p><p><b>Diagnostic note.</b> Ratios of Jones entries are unchanged under a nonzero common complex multiplier.</p>",
+  "other": {
+   "A": "<p>Rotation of the ellipse requires changing component relationships, not multiplying both by one common phase.</p>",
+   "B": "<p>Linear-to-elliptical conversion requires a relative phase change between entries.</p>",
+   "D": "<p>Unpolarization is statistical loss of fixed correlations, not the addition of a deterministic global phase.</p>"
+  }
+ },
+ "MCQ-05": {
+  "answer": "B",
+  "page": 4,
+  "why": "<p>With relative phase <i>π</i>, one component is always a fixed negative multiple of the other, so the endpoint follows a line.</p><p><b>Diagnostic note.</b> Linear states occur for both in-phase and antiphase component pairs.</p>",
+  "other": {
+   "A": "<p>Circular polarization requires a quarter-cycle phase and equal magnitudes, not an antiphase relation.</p>",
+   "C": "<p>A stable relative phase specifies a fully polarized state rather than an unpolarized ensemble.</p>",
+   "D": "<p>Unequal amplitudes change the line's direction; they do not open it into an ellipse when phase is <i>0</i> or <i>π</i>.</p>"
+  }
+ },
+ "MCQ-06": {
+  "answer": "A",
+  "page": 5,
+  "why": "<p>Circular light and ideal unpolarized light both give angle-independent transmission through a linear analyzer, though for different reasons.</p><p><b>Diagnostic note.</b> A quarter-wave plate plus analyzer, or a full Stokes measurement, separates circular from unpolarized input.</p>",
+  "other": {
+   "B": "<p>The observation is consistent with unpolarized light but does not uniquely establish it.</p>",
+   "C": "<p>Circular light is also consistent, but the observation alone does not require circularity.</p>",
+   "D": "<p>Fixed linear polarization would give a cosine-squared modulation and a dark crossed orientation.</p>"
+  }
+ },
+ "MCQ-07": {
+  "answer": "B",
+  "page": 5,
+  "why": "<p>Fully polarized states lie on the Poincaré sphere, whose radius in <i>(S<sub>1</sub>,S<sub>2</sub>,S<sub>3</sub>)</i> equals <i>S<sub>0</sub></i>.</p><p><b>Diagnostic note.</b> Partial polarization gives a smaller radius, so the corresponding Stokes point lies inside the sphere.</p>",
+  "other": {
+   "A": "<p><i>S<sub>0</sub></i> is total intensity and is positive for a nonzero beam.</p>",
+   "C": "<p>Equality of all three components describes only special points, not every polarization.</p>",
+   "D": "<p><i>S<sub>3</sub></i> is nonzero for states with circular content under the chosen sign convention.</p>"
+  }
+ },
+ "MCQ-08": {
+  "answer": "B",
+  "page": 5,
+  "why": "<p>Relative phase controls the timing between transverse components and can turn a line into an ellipse or circle without ideal loss.</p><p><b>Diagnostic note.</b> Retarders exploit exactly this distinction: they change relative phase while conserving ideal total intensity.</p>",
+  "other": {
+   "A": "<p>A common phase is globally unobservable in polarization and cannot reshape the ellipse.</p>",
+   "C": "<p>Renaming an axis changes language, not the physical field state.</p>",
+   "D": "<p>A common time-origin shift changes both component phases together and is equivalent to global phase.</p>"
+  }
+ },
+ "MCQ-09": {
+  "answer": "B",
+  "page": 6,
+  "why": "<p>Stokes parameters or a coherence matrix describe averaged component correlations, including partial and zero polarization.</p><p><b>Diagnostic note.</b> \"Unpolarized\" describes measured correlations, not the absence of an instantaneous electric direction.</p>",
+  "other": {
+   "A": "<p>One fixed Jones vector assumes stable coherence and cannot encode arbitrary fast statistical fluctuations.</p>",
+   "C": "<p>Statistical variation of transverse components does not create a longitudinal wave.</p>",
+   "D": "<p>Random fluctuations can average to many degrees of polarization and are not forced into one circular pure state.</p>"
+  }
+ },
+ "MCQ-10": {
+  "answer": "D",
+  "page": 6,
+  "why": "<p>A complex number compactly stores an amplitude and phase for one harmonic spatial component.</p><p><b>Diagnostic note.</b> Taking the real physical field at the end removes the apparent extra complex dimension.</p>",
+  "other": {
+   "A": "<p>Physical spatial directions are the separate Jones entries, such as <i>x</i> and <i>y</i>, not real and imaginary parts.</p>",
+   "B": "<p>A Jones vector normally represents electric-field components; magnetic field is determined separately from propagation.</p>",
+   "C": "<p>Crystal eigenmodes may form a basis, but real/imaginary parts themselves do not label the two rays.</p>"
+  }
+ },
+ "MCQ-11": {
+  "answer": "C",
+  "page": 6,
+  "why": "<p>A <i>y</i>-driven dipole is perpendicular to the <i>+x</i> observation direction and radiates strongly with observed <i>y</i> polarization.</p><p><b>Diagnostic note.</b> The surviving observed polarization is perpendicular to the scattering plane <i>xz</i>.</p>",
+  "other": {
+   "A": "<p>A dipole driven along <i>x</i> is viewed along its oscillation axis and has zero ideal far radiation there.</p>",
+   "B": "<p>The incident plane wave traveling along <i>z</i> has no longitudinal <i>z</i> electric component in this model.</p>",
+   "D": "<p>At exactly <i>90°</i>, the dipole pattern suppresses the <i>x</i>-driven contribution but not the <i>y</i>-driven one.</p>"
+  }
+ },
+ "MCQ-12": {
+  "answer": "B",
+  "page": 6,
+  "why": "<p>The radiative field is proportional to the acceleration component transverse to the line of sight, which vanishes on axis.</p><p><b>Diagnostic note.</b> The angular intensity factor is <i>1-(</i><b><i>n</i></b><i>̂·</i><b><i>a</i></b><i>̂)<sup>2</sup>=sin<sup>2</sup>α</i>.</p>",
+  "other": {
+   "A": "<p>Acceleration is a property of the source motion and does not stop because an observer moves to its axis.</p>",
+   "C": "<p>The dipole zero applies to linear oscillation generally and is not restricted to circularly polarized excitation.</p>",
+   "D": "<p>The source frequency and wavelength do not diverge as the observation direction changes.</p>"
+  }
+ },
+ "MCQ-13": {
+  "answer": "D",
+  "page": 7,
+  "why": "<p><i>P=(3/4)/(1+1/4)=(3/4)/(5/4)=3/5=0.60</i>.</p><p><b>Diagnostic note.</b> The value lies between the forward limit zero and the right-angle limit one.</p>",
+  "other": {
+   "A": "<p>This uses <i>cos<sup>2</sup> 60°</i> alone rather than the polarization ratio.</p>",
+   "B": "<p>It may result from placing <i>1+cos 60°</i> in the denominator, omitting the square.</p>",
+   "C": "<p>One half is not the value of the stated angular expression at <i>60°</i>.</p>"
+  }
+ },
+ "MCQ-14": {
+  "answer": "A",
+  "page": 7,
+  "why": "<p>Multiple paths, nonsmall particles, ground reflection, and finite source or detector geometry mix the ideal single-scattering state.</p><p><b>Diagnostic note.</b> Departures from the ideal model are physical information about the atmosphere, not evidence against dipole radiation.</p>",
+  "other": {
+   "B": "<p>Air does not make ordinary optical waves longitudinal; the transverse-field condition remains central.</p>",
+   "C": "<p>A dipole radiates zero, not maximum, along its acceleration axis.</p>",
+   "D": "<p>Ideal right-angle Rayleigh scattering is a standard mechanism for producing strong linear polarization.</p>"
+  }
+ },
+ "MCQ-15": {
+  "answer": "B",
+  "page": 7,
+  "why": "<p>The component perpendicular to the scattering plane survives because its driven dipole is transverse to the observer.</p><p><b>Diagnostic note.</b> Draw the incident and scattered rays; their plane determines the s-like surviving direction.</p>",
+  "other": {
+   "A": "<p>Any radiative electric field must be transverse to the scattered propagation direction.</p>",
+   "C": "<p>The incident propagation direction may lie within the scattering plane and is not generally the observed field direction.</p>",
+   "D": "<p>Ideal single scattering creates a preferred linear state even when the incident ensemble is unpolarized.</p>"
+  }
+ },
+ "MCQ-16": {
+  "answer": "D",
+  "page": 7,
+  "why": "<p>Phase is wave number times optical-path difference: <i>Δφ=(2π/λ<sub>0</sub>)Δ nL</i>.</p><p><b>Diagnostic note.</b> Doubling either <i>L</i> or <i>Δ n</i> must double the relative phase.</p>",
+  "other": {
+   "A": "<p>This has the phase factor inverted and is not dimensionless in the correct way.</p>",
+   "B": "<p>Retardance grows with thickness and birefringence, rather than decreasing with their product.</p>",
+   "C": "<p>This decreases with thickness and cannot describe accumulated phase.</p>"
+  }
+ },
+ "MCQ-17": {
+  "answer": "D",
+  "page": 8,
+  "why": "<p><i>L=λ<sub>0</sub>/(4|Δ n|)=600 nm/0.0400=15.0 μ m</i>.</p><p><b>Diagnostic note.</b> The optical-path difference is <i>0.0100(15.0 μ m)=150 nm=λ<sub>0</sub>/4</i>.</p>",
+  "other": {
+   "A": "<p>This is too small by a factor of ten and would give only <i>π/20</i> retardance.</p>",
+   "B": "<p>This thickness gives <i>0.1</i> wave of path difference, not one quarter wave.</p>",
+   "C": "<p>This gives a full-wave optical-path difference and retardance <i>2π</i>.</p>"
+  }
+ },
+ "MCQ-18": {
+  "answer": "C",
+  "page": 8,
+  "why": "<p>The input is <i>30°</i> from the fast axis, so reflection about that axis gives <i>20°-30°=-10°</i>.</p><p><b>Diagnostic note.</b> Equivalently, <i>ψ<sub>out</sub>=2α-ψ<sub>in</sub>=40°-50°=-10°</i>.</p>",
+  "other": {
+   "A": "<p>This reflects the input around the laboratory zero rather than around the plate axis.</p>",
+   "B": "<p>A half-wave plate generally changes a line not aligned with an eigenaxis.</p>",
+   "D": "<p>Doubling the input laboratory angle is not the half-wave transformation rule.</p>"
+  }
+ },
+ "MCQ-19": {
+  "answer": "B",
+  "page": 8,
+  "why": "<p>Only one eigencomponent is present, so no relative phase between two components can change the line.</p><p><b>Diagnostic note.</b> Wave-plate action depends on input angle; the plate name alone does not determine output polarization.</p>",
+  "other": {
+   "A": "<p>Circular output requires equal nonzero projections onto both axes plus a quarter-wave relative delay.</p>",
+   "C": "<p>A deterministic lossless eigenmode remains fully polarized.</p>",
+   "D": "<p>An ideal retarder is not an ideal absorbing polarizer and need not halve intensity.</p>"
+  }
+ },
+ "MCQ-20": {
+  "answer": "D",
+  "page": 8,
+  "why": "<p>Coherent projection gives <i>I/I<sub>1</sub>=sin<sup>2</sup>(2θ)sin<sup>2</sup>(δ/2)</i>.</p><p><b>Diagnostic note.</b> Either <i>θ=0</i> or <i>δ=0</i> must restore darkness, and the correct expression does both.</p>",
+  "other": {
+   "A": "<p>This expression does not vanish at zero retardance for general <i>θ</i>, contradicting crossed-analyzer cancellation.</p>",
+   "B": "<p>It lacks the doubled-axis-angle geometry and uses full rather than half retardance inside the sine.</p>",
+   "C": "<p>Axis alignment would incorrectly predict maximum angular factor instead of zero.</p>"
+  }
+ },
+ "MCQ-21": {
+  "answer": "C",
+  "page": 9,
+  "why": "<p>With <i>θ=45°</i> and <i>δ=π</i>, both sine-squared factors equal one.</p><p><b>Diagnostic note.</b> The half-wave plate rotates the input line by <i>90°</i>, aligning it with the crossed analyzer.</p>",
+  "other": {
+   "A": "<p>Darkness occurs for aligned retarder axes or a full-wave-equivalent delay, not this configuration.</p>",
+   "B": "<p>A quarter-wave plate at <i>45°</i> would give one half, but the item specifies half-wave.</p>",
+   "D": "<p>One quarter is the result of two <i>45°</i> analyzer projections without the stated retarder transformation.</p>"
+  }
+ },
+ "MCQ-22": {
+  "answer": "D",
+  "page": 9,
+  "why": "<p>Since <i>δ=2πΔ n(λ)L/λ</i>, different colors receive different analyzer transmission.</p><p><b>Diagnostic note.</b> The observed color is an interference-selection effect in polarization space, not newly emitted light.</p>",
+  "other": {
+   "A": "<p>Ordinary cellophane in this experiment is not acting as a line-emission source.</p>",
+   "B": "<p>Malus's projection law remains applicable; wavelength dependence enters through the intervening retardance.</p>",
+   "C": "<p>A passive sheet does not make broadband white light monochromatic.</p>"
+  }
+ },
+ "MCQ-23": {
+  "answer": "D",
+  "page": 9,
+  "why": "<p>Stress-induced <i>Δ n</i> integrated through thickness produces retardance and therefore fringe order.</p><p><b>Diagnostic note.</b> Converting color or order to stress requires thickness, wavelength, and a stress-optic coefficient.</p>",
+  "other": {
+   "A": "<p>Pure hydrostatic stress does not generally set the in-plane principal-stress difference measured by this model.</p>",
+   "B": "<p>Temperature can affect birefringence, but the calibrated photoelastic pattern is designed to report stress-induced path difference.</p>",
+   "C": "<p>The simplest fringe law depends on a difference, not the average of three stresses.</p>"
+  }
+ },
+ "MCQ-24": {
+  "answer": "B",
+  "page": 9,
+  "why": "<p>In the quoted convention <i>Δ n=Kλ<sub>0</sub>E<sup>2</sup></i>, making the effect insensitive to reversing field sign.</p><p><b>Diagnostic note.</b> Always inspect the definition of <i>K</i>, because authors may package wavelength and numerical factors differently.</p>",
+  "other": {
+   "A": "<p>The common Kerr response grows rather than falls with field magnitude.</p>",
+   "C": "<p>A linear electro-optic response is the Pockels effect and requires appropriate crystal symmetry.</p>",
+   "D": "<p>Field independence would provide no electrically controlled modulation.</p>"
+  }
+ },
+ "MCQ-25": {
+  "answer": "A",
+  "page": 10,
+  "why": "<p>The transmitted electric vector is the projection onto the pass axis, giving the cosine amplitude factor.</p><p><b>Diagnostic note.</b> Project first, then square; keeping that order prevents the most common Malus-law error.</p>",
+  "other": {
+   "B": "<p>Cosine squared applies after converting field amplitude to intensity.</p>",
+   "C": "<p>This would transmit zero for aligned input and maximum for crossed input, reversing the analyzer.</p>",
+   "D": "<p>One-half is an ensemble intensity average for unpolarized input, not a universal field amplitude.</p>"
+  }
+ },
+ "MCQ-26": {
+  "answer": "B",
+  "page": 10,
+  "why": "<p>Since intensity is proportional to <i>|E|<sup>2</sup></i>, the amplitude projection <i>E<sub>0</sub>cosθ</i> produces <i>I<sub>0</sub>cos<sup>2</sup>θ</i>.</p><p><b>Diagnostic note.</b> The aligned and crossed limits are <i>I<sub>0</sub></i> and zero, which only the cosine-squared option satisfies.</p>",
+  "other": {
+   "A": "<p>This uses the field projection factor directly as if intensity were proportional to field rather than field squared.</p>",
+   "C": "<p>Sine would describe projection onto the axis perpendicular to the stated pass axis.</p>",
+   "D": "<p>The fixed half factor applies to unpolarized input entering its first ideal polarizer, not arbitrary linear input.</p>"
+  }
+ },
+ "MCQ-27": {
+  "answer": "A",
+  "page": 10,
+  "why": "<p>Statistical averaging gives <i>mean(cos<sup>2</sup>θ)=1/2</i>, and the transmitted component is aligned with the pass axis.</p><p><b>Diagnostic note.</b> The output of the first polarizer becomes the definite input state for any later analyzer.</p>",
+  "other": {
+   "B": "<p>The sheet removes the orthogonal statistical component and therefore changes both intensity and polarization.</p>",
+   "C": "<p>Intensities from an unpolarized ensemble do not cancel as signed amplitudes in this measurement.</p>",
+   "D": "<p>One ideal linear polarizer prepares linear, not circular, output and transmits one half rather than one quarter.</p>"
+  }
+ },
+ "MCQ-28": {
+  "answer": "A",
+  "page": 10,
+  "why": "<p>Sequentially, <i>I/I<sub>0</sub>=cos<sup>2</sup> 30°cos<sup>2</sup> 60°=(3/4)(1/4)=3/16</i>.</p><p><b>Diagnostic note.</b> Each angle is measured relative to the state prepared by the immediately preceding polarizer.</p>",
+  "other": {
+   "B": "<p>This commonly comes from inserting an unwarranted unpolarized factor <i>1/2</i>.</p>",
+   "C": "<p>This keeps only the <i>60°</i> projection and omits loss at the <i>30°</i> sheet.</p>",
+   "D": "<p>This multiplies the first factor by one half rather than by the second angle's one quarter.</p>"
+  }
+ },
+ "MCQ-29": {
+  "answer": "D",
+  "page": 11,
+  "why": "<p>The two nontrivial projections each contribute <i>1/2</i>, so <i>I/I<sub>0</sub>=(1/2)(1/2)=1/4</i>.</p><p><b>Diagnostic note.</b> Increased transmission compared with the crossed pair does not imply energy creation; three quarters is still removed.</p>",
+  "other": {
+   "A": "<p>The intermediate <i>45°</i> sheet prevents the final sheet from seeing a state exactly crossed to it.</p>",
+   "B": "<p>One eighth would include an extra first-polarizer half factor appropriate to initially unpolarized input.</p>",
+   "C": "<p>This includes only one of the two <i>45°</i> intensity projections.</p>"
+  }
+ },
+ "MCQ-30": {
+  "answer": "D",
+  "page": 11,
+  "why": "<p>Orthogonal input intensities are <i>Icos<sup>2</sup>θ</i> and <i>Isin<sup>2</sup>θ</i>, each weighted by its intensity transmission.</p><p><b>Diagnostic note.</b> The aligned and crossed limits directly reveal <i>T<sub>∥</sub></i> and <i>T<sub>⊥</sub></i>.</p>",
+  "other": {
+   "A": "<p>It forces both eigen-transmissions into one angular term and fails to give <i>T<sub>⊥</sub></i> at crossed input.</p>",
+   "B": "<p>A product independent of input angle cannot describe axis-selective transmission.</p>",
+   "C": "<p>It linearly combines intensity coefficients with unsquared field projections.</p>"
+  }
+ },
+ "MCQ-31": {
+  "answer": "A",
+  "page": 11,
+  "why": "<p>When adjacent axes differ by a small angle, each cosine-squared factor is near one, so accumulated ideal loss can be small.</p><p><b>Diagnostic note.</b> Real insertion loss eventually matters, so indefinitely many physical sheets do not produce perfect transmission.</p>",
+  "other": {
+   "B": "<p>Passive polarizers do not amplify optical fields; they absorb, reflect, or reject components.</p>",
+   "C": "<p>The explanation uses projections, not uncontrolled retardance between sheets.</p>",
+   "D": "<p>Each ideal sheet prepares a linear state along its pass axis rather than an unpolarized state.</p>"
+  }
+ },
+ "MCQ-32": {
+  "answer": "A",
+  "page": 11,
+  "why": "<p>Equal coherent opposite circular components recombine into a transverse field whose endpoint follows a fixed line.</p><p><b>Diagnostic note.</b> Coherence and definite relative phase are what allow the rotating components to cancel into a line at every instant.</p>",
+  "other": {
+   "B": "<p>One circular component alone gives a rotating field of nonzero helicity, not a line.</p>",
+   "C": "<p>Propagating light's polarization basis is transverse in the isotropic setting.</p>",
+   "D": "<p>Incoherent circular components describe an unpolarized or partially polarized mixture, not a definite linear state.</p>"
+  }
+ },
+ "MCQ-33": {
+  "answer": "B",
+  "page": 12,
+  "why": "<p>Recombining equal opposite circular fields shows that the line's orientation is half their accumulated phase difference.</p><p><b>Diagnostic note.</b> A <i>360°</i> relative phase rotates the unoriented linear axis by <i>180°</i>, returning the same physical axis.</p>",
+  "other": {
+   "A": "<p>This reverses the factor-of-two relationship between circular relative phase and linear azimuth.</p>",
+   "C": "<p>Circular birefringence can rotate polarization throughout a bulk medium and is not restricted to an interface geometry.</p>",
+   "D": "<p>A nonzero circular index difference is precisely the mechanism of natural optical rotation.</p>"
+  }
+ },
+ "MCQ-34": {
+  "answer": "D",
+  "page": 12,
+  "why": "<p><i>θ=[α]lc=(40°)(1.50)(0.250)=15.0°</i>.</p><p><b>Diagnostic note.</b> Both doubling path length and doubling concentration would double rotation within the dilute linear model.</p>",
+  "other": {
+   "A": "<p>This omits the stated concentration factor or combines units inconsistently.</p>",
+   "B": "<p>This does not equal the product of the three calibrated factors.</p>",
+   "C": "<p>This resembles multiplying specific rotation by concentration only and then rounding incorrectly.</p>"
+  }
+ },
+ "MCQ-35": {
+  "answer": "C",
+  "page": 12,
+  "why": "<p>Equal and opposite specific rotations cancel ideally in a racemic mixture under matched conditions.</p><p><b>Diagnostic note.</b> Zero net rotation does not prove that no chiral molecules are present.</p>",
+  "other": {
+   "A": "<p>Opposite enantiomers rotate in opposite rather than identical directions under one convention.</p>",
+   "B": "<p>No universal quarter-turn follows from equal concentrations; magnitude also depends on path, wavelength, and species.</p>",
+   "D": "<p>Faraday rotation requires magnetic bias and is not created merely by mixing molecular mirror images.</p>"
+  }
+ },
+ "MCQ-36": {
+  "answer": "A",
+  "page": 13,
+  "why": "<p>Differential absorption makes the opposite circular component amplitudes unequal, so a formerly linear resultant generally becomes elliptical.</p><p><b>Diagnostic note.</b> Circular birefringence causes phase difference; circular dichroism causes amplitude difference, and real samples may show both.</p>",
+  "other": {
+   "B": "<p>This describes lossless linear birefringence, which is a phase-index difference between linear eigenaxes.</p>",
+   "C": "<p>\"Dichroism\" means unequal absorption, not necessarily complete absorption of both states.</p>",
+   "D": "<p>Linear light contains both circular components and generally still propagates, though its state and intensity may change.</p>"
+  }
+ },
+ "MCQ-37": {
+  "answer": "C",
+  "page": 13,
+  "why": "<p>Natural activity unwinds on reversed propagation under a consistent reciprocal arrangement, whereas Faraday rotation adds on a round trip.</p><p><b>Diagnostic note.</b> Reversal tests require careful tracking of laboratory axes, mirror action, propagation, and fixed bias direction.</p>",
+  "other": {
+   "A": "<p>A Faraday rotator with fixed magnetic bias is the standard nonreciprocal counterexample.</p>",
+   "B": "<p>Natural optical activity can arise from molecular chirality without an applied magnetic field.</p>",
+   "D": "<p>It reverses the two mechanisms and would eliminate the basis of Faraday optical isolation.</p>"
+  }
+ },
+ "MCQ-38": {
+  "answer": "D",
+  "page": 13,
+  "why": "<p>The German-derived s label denotes the electric field perpendicular to the plane containing ray and normal.</p><p><b>Diagnostic note.</b> Draw the plane of incidence first; s and p cannot be assigned from the surface alone.</p>",
+  "other": {
+   "A": "<p>A normal electric component belongs to p geometry in general, not to the definition of s.</p>",
+   "B": "<p>Electric field parallel to wavevector would be longitudinal and is excluded for the incident plane wave here.</p>",
+   "C": "<p>Electric field in the plane of incidence defines p polarization.</p>"
+  }
+ },
+ "MCQ-39": {
+  "answer": "C",
+  "page": 13,
+  "why": "<p><i>R=[(1.50-1)/(1.50+1)]<sup>2</sup>=(0.50/2.50)<sup>2</sup>=0.040</i>.</p><p><b>Diagnostic note.</b> Four percent is for one clean interface; a glass slab has multiple interfaces and internal reflections.</p>",
+  "other": {
+   "A": "<p><i>0.20</i> is the magnitude of the amplitude ratio, not its squared power reflectance.</p>",
+   "B": "<p>This would correspond to an amplitude magnitude <i>0.40</i>, too large for the stated index contrast.</p>",
+   "D": "<p>One quarter would require a much larger amplitude mismatch.</p>"
+  }
+ },
+ "MCQ-40": {
+  "answer": "A",
+  "page": 14,
+  "why": "<p>Combining Snell's law with the perpendicular-ray condition gives <i>tan i<sub>B</sub>=n<sub>2</sub>/n<sub>1</sub></i>.</p><p><b>Diagnostic note.</b> For air to glass with <i>n<sub>2</sub>=1.50</i>, the correct result is about <i>56.3°</i>.</p>",
+  "other": {
+   "B": "<p>This can exceed one for air-to-glass and therefore cannot be a universal sine relation.</p>",
+   "C": "<p>The cosine ratio is not obtained from the Brewster geometry and Snell's law.</p>",
+   "D": "<p><i>45°</i> occurs only for equal indices, where the interface has no useful reflection contrast.</p>"
+  }
+ },
+ "MCQ-41": {
+  "answer": "B",
+  "page": 14,
+  "why": "<p>At Brewster incidence <i>i<sub>B</sub>+r<sub>B</sub>=90°</i>, so the reflected and transmitted propagation directions are perpendicular.</p><p><b>Diagnostic note.</b> The right-angle geometry supplies the dipole-radiation intuition for the missing p-reflected field.</p>",
+  "other": {
+   "A": "<p>Parallel reflected and refracted rays would not occupy the required opposite interface directions.</p>",
+   "C": "<p>Equality of reflected incidence angles is the reflection law and does not describe the refracted ray.</p>",
+   "D": "<p>Brewster incidence is oblique except for a physically degenerate limit.</p>"
+  }
+ },
+ "MCQ-42": {
+  "answer": "A",
+  "page": 14,
+  "why": "<p>The p reflection coefficient vanishes ideally while the s coefficient remains nonzero, leaving s-polarized reflected light.</p><p><b>Diagnostic note.</b> Brewster's angle eliminates only ideal p reflection, not all reflection from the interface.</p>",
+  "other": {
+   "B": "<p>p is the component specifically suppressed at Brewster incidence.</p>",
+   "C": "<p>Removing one linear component from an incoherent unpolarized mixture leaves a linear, not circular, state.</p>",
+   "D": "<p>Total reflected intensity is nonzero because s-polarized incident power still reflects.</p>"
+  }
+ },
+ "MCQ-43": {
+  "answer": "D",
+  "page": 14,
+  "why": "<p>Fresnel evaluation gives, for <i>n=1.50</i>, approximately <i>R<sub>s</sub>=0.092</i> and <i>R<sub>p</sub>=0.0085</i>.</p><p><b>Diagnostic note.</b> s and p become equal at normal incidence, separate obliquely, and both approach one near grazing incidence.</p>",
+  "other": {
+   "A": "<p>Neither coefficient is generally zero at <i>45°</i>, and p reaches zero only at Brewster angle.</p>",
+   "B": "<p>For air to a higher-index dielectric below Brewster angle, p reflection is typically suppressed relative to s.</p>",
+   "C": "<p>Transparency does not make oblique boundary matching identical for s and p.</p>"
+  }
+ },
+ "MCQ-44": {
+  "answer": "A",
+  "page": 15,
+  "why": "<p>A negative real field ratio means the reflected sinusoid reverses sign, equivalent to a <i>π</i> phase shift.</p><p><b>Diagnostic note.</b> Interference can detect the phase sign even though a power meter records only a nonnegative reflectance.</p>",
+  "other": {
+   "B": "<p>Field phase does not reverse the incident beam's energy-flow direction beyond the ordinary reflected direction.</p>",
+   "C": "<p>Physical power reflectance is <i>|r|<sup>2</sup></i> and cannot be negative.</p>",
+   "D": "<p>Zero reflection requires <i>r=0</i>, not merely <i>r&lt;0</i>.</p>"
+  }
+ },
+ "MCQ-45": {
+  "answer": "C",
+  "page": 15,
+  "why": "<p>Different indices and angles change wave impedance and the surface-normal component of energy flow.</p><p><b>Diagnostic note.</b> Under the stated assumptions <i>T=(n<sub>2</sub>cos r)/(n<sub>1</sub>cos i)|t|<sup>2</sup></i>, allowing <i>R+T=1</i>.</p>",
+  "other": {
+   "A": "<p>A transmitted electromagnetic wave has linked electric and magnetic fields.</p>",
+   "B": "<p>Amplitude coefficients are squared routinely, but the result needs the correct flux normalization.</p>",
+   "D": "<p>Snell's law fixes transmitted direction; it does not normally suppress all transmitted power.</p>"
+  }
+ },
+ "MCQ-46": {
+  "answer": "A",
+  "page": 15,
+  "why": "<p>Total internal reflection gives unit magnitude for both coefficients but generally different phases, creating relative retardance.</p><p><b>Diagnostic note.</b> A coherent linear combination becomes elliptical when its orthogonal components retain amplitudes but gain a nonzero relative phase.</p>",
+  "other": {
+   "B": "<p>No component must become longitudinal and vanish; both s and p fields reflect.</p>",
+   "C": "<p>Unit reflectance returns the incident power rather than amplifying it.</p>",
+   "D": "<p>The ideal interface is lossless; phase conversion is retarder-like, not absorptive polarization selection.</p>"
+  }
+ },
+ "MCQ-47": {
+  "answer": "C",
+  "page": 15,
+  "why": "<p>The effective extraordinary index equals the ordinary index along the optic axis, removing directional and image splitting.</p><p><b>Diagnostic note.</b> The optic axis is defined by absence of double refraction for propagation along it.</p>",
+  "other": {
+   "A": "<p>Along the optic axis the two modes become degenerate rather than maximally separated.</p>",
+   "B": "<p>Both independent transverse polarizations remain possible at the degeneracy.</p>",
+   "D": "<p>The ordinary wave does not stop; it simply shares the same phase index as the other mode.</p>"
+  }
+ },
+ "MCQ-48": {
+  "answer": "C",
+  "page": 16,
+  "why": "<p>The ellipsoidal wave-normal surface has a normal not generally radial, so group velocity and Poynting flow walk off.</p><p><b>Diagnostic note.</b> \"Extraordinary\" means tensor dispersion, not an exemption from Maxwell boundary conditions.</p>",
+  "other": {
+   "A": "<p>An anisotropic tensor response changes the relation among <b><i>E</i></b>, <b><i>D</i></b>, wavevector, and energy flow.</p>",
+   "B": "<p>Collinearity of wave-normal and energy flow is the ordinary spherical-surface case, not general extraordinary behavior.</p>",
+   "D": "<p>Tangential wavevector matching follows interface phase continuity for both eigenmodes.</p>"
+  }
+ },
+ "MCQ-49": {
+  "answer": "B",
+  "page": 16,
+  "why": "<p>Equal opposite circular components with fixed phase have rotating parts that recombine into one oscillating line.</p><p><b>Diagnostic note.</b> Changing the relative circular phase rotates the linear axis; changing relative circular amplitude produces ellipticity.</p>",
+  "other": {
+   "A": "<p>Unequal incoherent helicities would generally give partial circular polarization rather than a definite linear field.</p>",
+   "C": "<p>Both components share the same optical frequency; helicity is not a frequency multiplier.</p>",
+   "D": "<p>Linear polarization remains a transverse vector structure and has a precise circular-basis decomposition.</p>"
+  }
+ },
+ "MCQ-50": {
+  "answer": "C",
+  "page": 16,
+  "why": "<p>Each photon contributes spin magnitude <i>ℏ</i>, while <i>N=U/(ℏ ω)</i>, so <i>Nℏ =U/ω</i>.</p><p><b>Diagnostic note.</b> Reversing helicity reverses the sign; the magnitude stated here assumes fully circular polarization and complete absorption.</p>",
+  "other": {
+   "A": "<p><i>Uω</i> has units of power-like energy per time rather than angular momentum.</p>",
+   "B": "<p>This expression has the wrong dependence on pulse energy and does not give total transferred spin.</p>",
+   "D": "<p><i>U/c</i> has momentum units and describes the scale of linear momentum, not angular momentum.</p>"
+  }
+ },
+ "FRQ-01": {
+  "page": 20,
+  "why": "<p><b>Model response</b></p><p>(a) Here <i>A<sub>x</sub>=3E<sub>0</sub></i>, <i>A<sub>y</sub>=E<sub>0</sub></i>, and <i>δ=π/3</i>. Since <i>δ</i> is neither <i>0</i> nor <i>π</i>, the components are not in a fixed real ratio, so the state is not linear. Since the amplitudes are unequal and the phase is not a quarter cycle, it is not circular. It is elliptical.</p><p>(b) Substitution into the general ellipse gives</p><span data-pending=\"1-33A-20-12\"></span><p>Therefore</p><span data-pending=\"1-33A-20-13\"></span><p>(c)</p><span data-pending=\"1-33A-20-14\"></span><p>Using the quadrant consistent with the positive numerator and denominator, <i>2ψ=20.56°</i>, so <i>ψ=10.28°</i>.</p><p>(d) One must state propagation direction, time-factor convention, and whether the observer looks toward or along propagation. Those determine the sign assigned to the apparent field rotation; a bare right/left label is incomplete.</p>",
+  "review": "<p><b>Rubric (12 points).</b> (a) 1 amplitudes/phase, 1 rejects linear, 1 rejects circular/classifies ellipse. (b) 1 general relation, 1 substitution, 1 simplified equation. (c) 1 doubled-angle formula, 1 ratio, 1 angle/quadrant. (d) 1 propagation, 1 time convention, 1 viewing direction. Total: 12.</p><p><b>Acceptable alternatives.</b> A parametric plot or matrix diagonalization may determine the same ellipse and orientation.</p><p><b>Common errors.</b> Calling unequal amplitudes automatically elliptical without checking phase; treating <i>3:1</i> as the ellipse-axis ratio before rotation; forgetting the factor of two in <i>ψ</i>.</p>"
+ },
+ "FRQ-02": {
+  "page": 21,
+  "why": "<p><b>Model response</b></p><p>(a)</p><span data-pending=\"1-33A-21-15\"></span><p>The beam is 50 percent polarized.</p><p>(b) For the linear azimuth,</p><span data-pending=\"1-33A-21-16\"></span><p>(c) A Jones vector has fixed complex component correlations and therefore represents <i>P=1</i>. This beam has <i>P=0.5</i>, requiring an ensemble or coherence description that includes both polarized and unpolarized contributions.</p><p>(d) For the two stated hypotheses, place a calibrated quarter-wave plate before a linear analyzer and measure the two complementary analyzer outputs that correspond to opposite circular projections. Equivalently, measure one circular-projection channel together with independently calibrated total intensity. Pure circular light puts all ideal power into one of the complementary channels and none into the other, with the choice set by helicity; unpolarized light divides equally between them. A full Stokes measurement is useful confirmation but is not the minimum test requested.</p>",
+  "review": "<p><b>Rubric (12 points).</b> (a) 1 formula, 1 substitution, 1 result. (b) 1 half-angle relation, 1 two-argument angle, 1 value. (c) 1 Jones purity, 1 comparison with <i>P</i>, 1 statistical alternative. (d) 1 quarter-wave conversion, 1 complementary circular projections or calibrated-total equivalent, 1 decision criterion. Total: 12.</p><p><b>Acceptable alternatives.</b> A calibrated division-of-amplitude polarimeter measuring all Stokes channels simultaneously is valid.</p><p><b>Common errors.</b> Reporting <i>P=5</i>; omitting the half-angle; claiming constant linear-analyzer power alone distinguishes circular from unpolarized light.</p>"
+ },
+ "FRQ-03": {
+  "page": 22,
+  "why": "<p><b>Model response</b></p><p>(a) Resolve incident electric fluctuations perpendicular and parallel to the scattering plane. Dipole radiation has intensity proportional to <i>1-(</i><b><i>n</i></b><i>̂·</i><b><i>a</i></b><i>̂)<sup>2</sup></i>. The perpendicular driven dipole stays perpendicular to an observer within the plane, giving <i>I<sub>⊥</sub> ∝ 1</i>. The in-plane dipole's transverse acceleration projection gives <i>I<sub>∥</sub> ∝ cos<sup>2</sup>Θ</i>.</p><p>(b) The degree of linear polarization is the normalized difference:</p><span data-pending=\"1-33A-22-16\"></span><p>(c) At <i>30°</i>, <i>P<sub>L</sub>=(1/4)/(1+3/4)=1/7=0.143</i>. At <i>90°</i>, <i>P<sub>L</sub>=1</i>. At <i>180°</i>, <i>P<sub>L</sub>=0</i>.</p><p>(d) Multiple scattering mixes planes and states; aerosols may not be in the Rayleigh size regime. Ground reflection, clouds, finite solar disk, detector field of view, and background light are additional valid qualifications.</p>",
+  "review": "<p><b>Rubric (12 points).</b> (a) 1 dipole pattern, 1 perpendicular component, 1 parallel factor. (b) 1 normalized difference, 1 substitution, 1 simplified formula. (c) 1 point for each angle. (d) 1 point each for two mechanisms and 1 explanation of model departure. Total: 12.</p><p><b>Acceptable alternatives.</b> A vector cross-product derivation of each scattered component earns full credit.</p><p><b>Common errors.</b> Interchanging parallel and perpendicular labels; using <i>cos<sup>2</sup>Θ</i> as the degree itself; saying real light becomes longitudinal.</p>"
+ },
+ "FRQ-04": {
+  "page": 22,
+  "why": "<p><b>Model response</b></p><p>(a) Ideal single scattering predicts weak polarization near forward/backward directions and a maximum near <i>90°</i> from the Sun. The electric polarization is perpendicular to the Sun-sky-point-observer scattering plane.</p><p>(b) Mount a camera or photodiode behind a rotatable calibrated linear analyzer. Record sky direction relative to the Sun, analyzer angle, intensity, time, and perhaps wavelength band. Angular distance is the independent variable; modulation amplitude and mean intensity are dependent observables.</p><p>(c) At each sky direction fit</p><span data-pending=\"1-33A-22-17\"></span><p>Then <i>P<sub>L</sub>=|B|/A</i> after dark/background correction, and <i>α<sub>0</sub></i> gives azimuth. Alternatively calculate <i>S<sub>1</sub>,S<sub>2</sub></i> from four analyzer orientations.</p><p>(d) Control exposure, spectral band, field of view, and detector orientation. Record clouds, haze, ground glare, and time-dependent solar position. Propagate analyzer-angle and intensity calibration uncertainty. Never look at or point magnifying optics directly at the Sun; mask an exclusion region around it.</p>",
+  "review": "<p><b>Rubric (12 points).</b> (a) 1 angular trend, 1 maximum, 1 direction. (b) 1 apparatus, 1 independent variable, 1 observables. (c) 1 model, 1 extracted degree, 1 azimuth/Stokes alternative. (d) 1 controls, 1 uncertainties, 1 solar safety. Total: 12.</p><p><b>Acceptable alternatives.</b> A smartphone raw-image polarimeter is acceptable if exposure locking and calibration are specified.</p><p><b>Common errors.</b> Measuring only one analyzer angle; ignoring changing brightness while rotating; directing an unfiltered telescope at the Sun.</p>"
+ },
+ "FRQ-05": {
+  "page": 23,
+  "why": "<p><b>Model response</b></p><p>(a) For a quarter wave,</p><span data-pending=\"1-33A-23-16\"></span><p>(b)</p><span data-pending=\"1-33A-23-17\"></span><p>(c) At <i>45°</i>, input has equal amplitudes on fast and slow axes. A quarter-wave delay gives a relative phase of <i>π/2</i>, so the ideal output is circular. Its handedness depends on which axis is slow plus propagation/viewing convention.</p><p>(d) <i>δ=2πΔ n(λ)L/λ</i>. Both the explicit <i>1/λ</i> factor and dispersion of <i>Δ n</i> vary with wavelength; temperature and oblique incidence can also change effective retardance.</p>",
+  "review": "<p><b>Rubric (12 points).</b> (a) 1 relation, 1 substitution, 1 value/unit. (b) same. (c) 1 equal components, 1 phase, 1 circular/convention. (d) 1 formula, 1 explicit wavelength effect, 1 dispersion or other qualification. Total: 12.</p><p><b>Acceptable alternatives.</b> Odd higher-order thicknesses are valid if the response is reduced modulo <i>2π</i>, but the question requests thinnest.</p><p><b>Common errors.</b> Swapping quarter- and half-wave factors; reporting nanometres instead of micrometres; claiming every input becomes circular.</p>"
+ },
+ "FRQ-06": {
+  "page": 23,
+  "why": "<p><b>Model response</b></p><p>(a) Resolving a unit input along retarder axes and projecting onto the crossed analyzer gives complex amplitude</p><span data-pending=\"1-33A-23-18\"></span><p>up to an irrelevant overall sign or phase.</p><p>(b)</p><span data-pending=\"1-33A-24-13\"></span><p>(c) With <i>θ=30°</i> and <i>δ=2π/3</i>, both sine-squared factors are <i>3/4</i>. Thus</p><span data-pending=\"1-33A-24-14\"></span><p>(d) Aligning a retarder axis with the first polarizer, <i>θ=0°</i> or <i>90°</i>, launches one eigenmode and keeps the final state crossed. A retardance <i>δ=2π m</i> also restores the original linear state; both make the formula zero.</p>",
+  "review": "<p><b>Rubric (12 points).</b> (a) 1 resolution, 1 phase factor, 1 projected amplitude. (b) 1 modulus, 1 identity, 1 final formula. (c) 1 factors, 1 product, 1 value/unit. (d) 1 alignment, 1 retardance, 1 physical reason. Total: 12.</p><p><b>Acceptable alternatives.</b> Full Jones-matrix multiplication in laboratory axes is equivalent.</p><p><b>Common errors.</b> Adding intensities of coherent eigencomponents; using <i>sin<sup>2</sup>δ</i>; applying an extra unpolarized half factor.</p>"
+ },
+ "FRQ-07": {
+  "page": 24,
+  "why": "<p><b>Model response</b></p><p>(a) In the planar stress-optic model,</p><span data-pending=\"1-33A-24-15\"></span><p>(b)</p><span data-pending=\"1-33A-24-16\"></span><p>(c) With stress, coefficient, and wavelength fixed, <i>N<sub>f</sub> ∝ t</i>. Doubling thickness gives <i>N<sub>f</sub>=4.00</i>.</p><p>(d) White-light hue combines several wavelength-dependent transmissions and is periodic in retardance. Different orders, thicknesses, dispersion, illumination spectra, and camera responses can yield similar colors; calibration or monochromatic fringe counting is needed.</p>",
+  "review": "<p><b>Rubric (12 points).</b> (a) 1 retardance/order, 1 stress law, 1 combined equation. (b) 1 rearrangement, 1 substitution, 1 value/unit. (c) 1 proportionality, 1 doubled value, 1 conditions. (d) 1 wavelength/order ambiguity, 1 additional instrumental/material effect, 1 calibration need. Total: 12.</p><p><b>Acceptable alternatives.</b> A signless magnitude is sufficient because the fringe order alone does not label principal-stress sign.</p><p><b>Common errors.</b> Using millimetres without conversion; solving for average stress; treating a color as a unique absolute stress label.</p>"
+ },
+ "FRQ-08": {
+  "page": 25,
+  "why": "<p><b>Model response</b></p><p>(a)</p><span data-pending=\"1-33A-25-15\"></span><p>(b) Set <i>δ=π</i>:</p><span data-pending=\"1-33A-25-16\"></span><p>(c) At <i>45°</i> between crossed polarizers, a half-wave cell rotates the prepared line into the analyzer axis. Ideal output equals the intensity just after the first polarizer.</p><p>(d) The Kerr response is even in field and proportional to <i>E<sup>2</sup></i>; the Pockels response is linear in <i>E</i> in suitable non-centrosymmetric crystals. Electrode nonuniformity, high required field, dielectric breakdown, heating, response time, and wavelength dispersion are valid limitations.</p>",
+  "review": "<p><b>Rubric (12 points).</b> (a) 1 retardance, 1 substitution, 1 cancellation. (b) 1 half-wave condition, 1 rearrangement, 1 value/unit. (c) 1 axis factor, 1 half-wave factor, 1 full normalized transmission. (d) 1 Kerr scaling, 1 Pockels contrast, 1 limitation. Total: 12.</p><p><b>Acceptable alternatives.</b> A different published Kerr-constant convention is acceptable if units and resulting retardance are derived consistently.</p><p><b>Common errors.</b> Retaining a spurious wavelength after substitution; taking <i>E=1/(2KL)</i>; claiming field reversal changes Kerr retardance sign.</p>"
+ },
+ "FRQ-09": {
+  "page": 25,
+  "why": "<p><b>Model response</b></p><p>(a) The first ideal sheet receives unpolarized light:</p><span data-pending=\"1-33A-25-17\"></span><p>(b) Each subsequent angular gap is <i>30°</i>, so</p><span data-pending=\"1-33A-26-17\"></span><p>(c) The final state is linearly polarized along the last pass axis, <i>100°</i>, which is equivalent as an unoriented axis to <i>-80°</i>.</p><p>(d) Removing the <i>40°</i> and <i>70°</i> sheets leaves axes at <i>10°</i> and <i>100°</i>, a <i>90°</i> gap. The final ideal intensity is zero. Intermediate projections prepare nonzero components for the next sheet; they do not create energy.</p>",
+  "review": "<p><b>Rubric (12 points).</b> (a) 1 unpolarized rule, 1 calculation, 1 state. (b) 1 gaps, 1 product, 1 value/unit. (c) 1 final axis, 1 linear state, 1 equivalence. (d) 1 crossed gap, 1 zero, 1 projection explanation. Total: 12.</p><p><b>Acceptable alternatives.</b> Repeated Jones projectors may replace the scalar Malus calculation after the first sheet.</p><p><b>Common errors.</b> Applying <i>1/2</i> at every polarizer; measuring all angles from the first sheet; claiming added sheets amplify light.</p>"
+ },
+ "FRQ-10": {
+  "page": 26,
+  "why": "<p><b>Model response</b></p><p>(a) The first projection gives <i>I<sub>1</sub>=I<sub>0</sub>cos<sup>2</sup>θ</i>. The final gap is <i>90°-θ</i>, so</p><span data-pending=\"1-33A-26-18\"></span><p>(b) The maximum occurs when <i>sin<sup>2</sup>(2θ)=1</i>, hence <i>θ=45°</i> modulo <i>90°</i>, and <i>I<sub>max</sub>/I<sub>0</sub>=1/4</i>.</p><p>(c) Without the intermediate sheet, the final projection of the <i>0°</i> state onto <i>90°</i> is zero. The middle sheet discards part of the field while preparing a <i>45°</i> state with a final-axis component. Output remains below input.</p><p>(d) Dividing the total rotation into many small equal steps makes each cosine-squared loss close to one and can raise ideal transmission. Real sheets add insertion loss, imperfect extinction, reflections, and alignment errors, so indefinitely many do not approach lossless operation.</p>",
+  "review": "<p><b>Rubric (12 points).</b> (a) 1 first projection, 1 second, 1 identity. (b) 1 maximizing condition, 1 angle, 1 value. (c) 1 crossed baseline, 1 state preparation, 1 conservation. (d) 1 small steps, 1 limiting trend, 1 real limitation. Total: 12.</p><p><b>Acceptable alternatives.</b> Differentiation of the product or symmetry about <i>45°</i> both establish the maximum.</p><p><b>Common errors.</b> Maximizing <i>cos<sup>2</sup>θ</i> alone; adding intensities instead of multiplying sequential factors; claiming <i>1/4</i> exceeds incident power.</p>"
+ },
+ "FRQ-11": {
+  "page": 26,
+  "why": "<p><b>Model response</b></p><p>(a)</p><span data-pending=\"1-33A-26-19\"></span><p>The positive sign follows the convention attached to the tabulated specific rotation.</p><p>(b) If <i>I<sub>s</sub></i> is intensity after the transparent sample, the unchanged analyzer transmits</p><span data-pending=\"1-33A-27-18\"></span><p>(c) The original line is equal coherent opposite circular components. Different circular phase indices accumulate relative phase <i>2θ=46.5°</i>; their equal-amplitude recombination remains linear but rotates by half that difference.</p><p>(d) Prepare fixed linear input and determine the analyzer minimum for several concentrations at fixed length, then several lengths at fixed concentration. Subtract a solvent blank; keep wavelength and temperature fixed; fit <i>θ</i> versus <i>lc</i>. Slopes consistent across the two series support <i>θ=[α]lc</i>.</p>",
+  "review": "<p><b>Rubric (12 points).</b> (a) 1 law, 1 substitution, 1 angle/sign. (b) 1 Malus relation, 1 angle, 1 fraction. (c) 1 circular decomposition, 1 relative phase, 1 half-angle rotation. (d) 1 concentration series, 1 length series, 1 controls/fit. Total: 12.</p><p><b>Acceptable alternatives.</b> Maximum rather than minimum analyzer tracking is acceptable if the <i>90°</i> offset is handled.</p><p><b>Common errors.</b> Using metres instead of decimetres in a tabulated convention; applying sine squared at the original axis; equating rotation with relative circular phase rather than half of it.</p>"
+ },
+ "FRQ-12": {
+  "page": 27,
+  "why": "<p><b>Model response</b></p><p>(a) A transparent natural rotator has different phase indices for opposite circular eigenmodes. A circularly dichroic sample has different absorption for them and may also have phase dispersion. A Faraday rotator has magnetically biased circular eigenmodes with a nonreciprocal phase difference.</p><p>(b) Pure natural activity with equal circular absorption keeps an initially linear state linear and rotates it. Pure circular dichroism makes the two circular amplitudes unequal, producing elliptical output. An ideal lossless Faraday rotator also preserves linearity while rotating.</p><p>(c) Natural optical activity is reciprocal and unwinds in an appropriate reverse path. Circular dichroism in an unbiased chiral medium is also reciprocal, though absorption remains. With magnetic bias fixed, Faraday rotation is nonreciprocal and its round-trip rotation adds.</p><p>(d) Record a full Stokes vector before and after the sample. Rotation with negligible <i>S<sub>3</sub></i> suggests pure rotatory action; induced <i>S<sub>3</sub></i> and helicity-dependent transmission indicate circular dichroism. Repeat in reverse propagation: cancellation favors natural activity, while added rotation identifies Faraday behavior.</p>",
+  "review": "<p><b>Rubric (12 points).</b> (a) 1 for each mechanism. (b) 1 for each output classification. (c) 1 natural, 1 dichroic reciprocity/absorption, 1 Faraday. (d) 1 Stokes plan, 1 dichroism criterion, 1 reversal criterion. Total: 12.</p><p><b>Acceptable alternatives.</b> Direct opposite-circular transmission and phase interferometry may replace Stokes reconstruction.</p><p><b>Common errors.</b> Calling circular birefringence circular dichroism; asserting every rotator makes elliptical light; ignoring magnetic-bias direction on reversal.</p>"
+ },
+ "FRQ-13": {
+  "page": 27,
+  "why": "<p><b>Model response</b></p><p>(a)</p><span data-pending=\"1-33A-28-14\"></span><p>Thus one ideal interface reflects <i>5.33%</i> at normal incidence.</p><p>(b)</p><span data-pending=\"1-33A-28-15\"></span><p>(c) At Brewster incidence,</p><span data-pending=\"1-33A-28-16\"></span><p>Snell's law checks this: <i>sin58.0°≈1.60sin32.0°</i>. Their sum is <i>90.0°</i>.</p><p>(d) p reflectance vanishes ideally, but s reflectance remains. Equal incident s and p statistical powers therefore leave a nonzero reflected beam that is purely s polarized. Brewster incidence does not eliminate total reflection.</p>",
+  "review": "<p><b>Rubric (12 points).</b> (a) 1 formula, 1 arithmetic, 1 percent. (b) 1 relation, 1 substitution, 1 angle. (c) 1 complement, 1 value, 1 Snell check. (d) 1 p zero, 1 s survival, 1 polarization/power conclusion. Total: 12.</p><p><b>Acceptable alternatives.</b> Directly solving Snell plus the Fresnel p numerator for zero is valid.</p><p><b>Common errors.</b> Reporting amplitude <i>0.231</i> as power; using <i>sin<sup>−1</sup>(1.60)</i>; claiming reflected intensity is zero.</p>"
+ },
+ "FRQ-14": {
+  "page": 28,
+  "why": "<p><b>Model response</b></p><p>(a)</p><span data-pending=\"1-33A-28-17\"></span><p>(b) Using the angle form,</p><span data-pending=\"1-33A-28-18\"></span><p>(c)</p><span data-pending=\"1-33A-29-15\"></span><p>The incidence angle is close to the <i>56.3°</i> Brewster angle, so <i>R<sub>p</sub>&lt;&lt; R<sub>s</sub></i>.</p><p>(d)</p><span data-pending=\"1-33A-29-16\"></span><p>Thus <i>8.92%</i> of unpolarized intensity reflects. Absorption or complex index, surface roughness, coatings, contamination, finite beam divergence, and detector aperture can modify these values.</p>",
+  "review": "<p><b>Rubric (12 points).</b> (a) 1 Snell relation, 1 sine value, 1 angle. (b) 1 formula, 1 angle substitution, 1 result. (c) same plus comparison as the third point. (d) 1 average, 1 value, 1 two qualifications. Total: 12.</p><p><b>Acceptable alternatives.</b> Index-and-cosine amplitude coefficients squared give the same powers.</p><p><b>Common errors.</b> Using degrees as radians in a calculator; averaging amplitudes rather than powers; overlooking that <i>tan95.26°</i> is negative before squaring.</p>"
+ },
+ "FRQ-15": {
+  "page": 29,
+  "why": "<p><b>Model response</b></p><p>(a) Remove one common reflection phase and normalize:</p><span data-pending=\"1-33A-29-17\"></span><p>Any reversed sign convention for one p basis vector is acceptable if applied throughout.</p><p>(b) For <i>Δ=0</i>, equal in-phase components give linear polarization at <i>45°</i> in the s/p basis. For <i>Δ=π/2</i>, they give circular polarization. For <i>Δ=π</i>, they give linear polarization at <i>-45°</i>.</p><p>(c) Unit reflectance preserves each component's magnitude and total power, but polarization depends on relative phase as well as magnitude. Differential reflection phase acts as a lossless retarder.</p><p>(d) Measure analyzer transmission at horizontal, vertical, and diagonal axes, then insert a known quarter-wave plate and repeat to obtain the circular Stokes component. Reconstruct <i>S<sub>2</sub> ∝ cosΔ</i> and convention-dependent <i>S<sub>3</sub> ∝ sinΔ</i>, then determine <i>Δ</i> with a two-argument arctangent.</p>",
+  "review": "<p><b>Rubric (12 points).</b> (a) 1 equal amplitudes, 1 relative phase, 1 normalization/convention. (b) 1 each classification. (c) 1 unit magnitudes, 1 phase importance, 1 retarder conclusion. (d) 1 linear analyses, 1 quarter-wave analysis, 1 phase reconstruction. Total: 12.</p><p><b>Acceptable alternatives.</b> Ellipsometry that directly fits the complex p/s ratio is fully acceptable.</p><p><b>Common errors.</b> Calling unit reflectance zero phase; treating <i>Δ=π</i> as unpolarized; trying to recover the sign of <i>sinΔ</i> from linear analyzers alone.</p>"
+ },
+ "FRQ-16": {
+  "page": 30,
+  "why": "<p><b>Model response</b></p><p>(a)</p><span data-pending=\"1-33A-30-16\"></span><p>so</p><span data-pending=\"1-33A-30-17\"></span><p>(b) Along the optic axis, <i>ϑ=0</i>, the formula gives <i>n<sub>eff</sub>=n<sub>o</sub>=1.66</i>. Perpendicular to it, <i>ϑ=90°</i>, it gives <i>n<sub>eff</sub>=n<sub>e</sub>=1.49</i>.</p><p>(c) Along the optic axis the extraordinary and ordinary phase indices are equal, so the two transverse modes have no phase-velocity or refraction-direction splitting. That degeneracy defines the optic-axis direction.</p><p>(d) Wavevector is normal to the phase fronts and satisfies tangential boundary matching. Energy flow follows the group-velocity or Poynting direction, normal to the ellipsoidal constant-frequency surface; it need not be parallel to the extraordinary wavevector, producing walk-off.</p>",
+  "review": "<p><b>Rubric (12 points).</b> (a) 1 formula, 1 substitution, 1 value. (b) 1 each limit plus 1 interpretation. (c) 1 index equality, 1 no splitting, 1 definition. (d) 1 wavevector role, 1 energy direction, 1 walk-off. Total: 12.</p><p><b>Acceptable alternatives.</b> An index-ellipsoid graphical construction is acceptable if it yields the stated values and directions.</p><p><b>Common errors.</b> Arithmetic averaging <i>n<sub>o</sub>,n<sub>e</sub></i>; swapping the two angular limits; claiming energy flow violates phase matching.</p>"
+ },
+ "FRQ-17": {
+  "page": 30,
+  "why": "<p><b>Model response</b></p><p>(a) Incident light decomposes into orthogonal crystal eigenpolarizations. The ordinary mode sees its ordinary index and a spherical wave-normal surface; the extraordinary mode sees direction-dependent tensor response. Their different refraction or walk-off directions produce two spatial images.</p><p>(b) A rotating analyzer modulates each beam by Malus's law relative to its eigenpolarization. Ideally the beams' maxima occur <i>90°</i> apart, and an analyzer angle that extinguishes one transmits the other most strongly.</p><p>(c) Input aligned with one eigenpolarization launches only that mode ideally, so one image disappears. Rotating input by <i>90°</i> selects the other. Intermediate angles change relative image powers by squared projections.</p><p>(d) Send a collimated beam through a known thickness, image the exit plane, and measure separation between centroids; divide transverse displacement by thickness or fit geometry to obtain walk-off angle. Control crystal orientation and incidence. Beam divergence, face nonparallelism, refraction outside the crystal, centroid calibration, and axis misalignment are valid systematics.</p>",
+  "review": "<p><b>Rubric (12 points).</b> (a) 1 decomposition, 1 mode distinction, 1 separation. (b) 1 Malus modulation, 1 orthogonality, 1 extinction prediction. (c) 1 one-mode launch, 1 rotated selection, 1 intermediate projection. (d) 1 measurement, 1 conversion, 1 two errors/controls. Total: 12.</p><p><b>Acceptable alternatives.</b> A point-object imaging geometry is acceptable if ordinary refraction is separated from extraordinary walk-off.</p><p><b>Common errors.</b> Saying one photon is divided physically into halves; identifying the optic axis with either output ray; measuring image spacing without thickness or geometric calibration.</p>"
+ },
+ "FRQ-18": {
+  "page": 31,
+  "why": "<p><b>Model response</b></p><p>(a) With <i>c=3.00×10<sup>8</sup> m s<sup>−1</sup></i>,</p><span data-pending=\"1-33A-31-13\"></span><p>(b) Photon energy is</p><span data-pending=\"1-33A-31-14\"></span><p>so</p><span data-pending=\"1-33A-31-15\"></span><p>(c) Classically,</p><span data-pending=\"1-33A-31-16\"></span><p>Quantum mechanically, <i>L=Nℏ =(2.51×10<sup>15</sup>)(1.055×10<sup>−34</sup>)=2.65×10<sup>−19</sup> J s</i>.</p><p>(d) Reversing helicity reverses the angular-momentum and torque direction without changing energy. Linear polarization is an equal coherent superposition of opposite helicities, so its mean spin projection along propagation is zero.</p>",
+  "review": "<p><b>Rubric (12 points).</b> (a) 1 frequency relation, 1 value, 1 angular frequency. (b) 1 photon energy, 1 quotient, 1 count. (c) 1 classical route, 1 quantum route, 1 agreement/unit. (d) 1 sign reversal, 1 unchanged energy, 1 linear limit. Total: 12.</p><p><b>Acceptable alternatives.</b> Using exact SI constants gives slightly different final digits and earns full credit.</p><p><b>Common errors.</b> Using frequency rather than angular frequency in <i>U/ω</i>; reporting <i>U/c</i>; assigning <i>ℏ</i> spin to a linearly polarized photon as a definite helicity.</p>"
+ },
+ "FRQ-19": {
+  "page": 32,
+  "why": "<p><b>Model response</b></p><p>(a) Let the plate axes be</p><span data-pending=\"1-33A-32-14\"></span><p>Then horizontal input is <b><i>x</i></b><i>̂=(</i><b><i>e</i></b><i>̂<sub>f</sub>-</i><b><i>e</i></b><i>̂<sub>s</sub>)/√(2)</i>, giving equal eigenaxis amplitudes.</p><p>(b) If the slow component gains phase <i>+π/2</i>,</p><span data-pending=\"1-33A-32-15\"></span><p>The laboratory components have equal magnitudes and relative phase <i>-π/2</i>, so the output is circular under the stated convention.</p><p>(c) Horizontal projection has squared magnitude</p><span data-pending=\"1-33A-32-16\"></span><p>Thus the analyzer transmits one half of the intensity incident on the lossless plate.</p><p>(d) Ideal unpolarized input remains unpolarized after a deterministic lossless retarder because its averaged Stokes vector has no preferred direction; the analyzer still transmits half. A Jones vector cannot represent this ensemble, so a coherence or Mueller/Stokes treatment is required.</p>",
+  "review": "<p><b>Rubric (12 points).</b> (a) 1 axes, 1 decomposition, 1 equal amplitudes. (b) 1 relative phase, 1 transformed vector, 1 classification. (c) 1 projection, 1 modulus square, 1 fraction. (d) 1 unpolarized behavior, 1 half transmission, 1 formalism limit. Total: 12.</p><p><b>Acceptable alternatives.</b> A rotated quarter-wave Jones matrix in the horizontal/vertical basis is equivalent; opposite circular sign follows from choosing the other slow axis.</p><p><b>Common errors.</b> Treating the wave plate as an absorber; forgetting to square the horizontal amplitude; claiming a retarder polarizes an unpolarized ensemble.</p>"
+ },
+ "FRQ-20": {
+  "page": 33,
+  "why": "<p><b>Model response</b></p><p>(a) Send at least horizontal, vertical, <i>45°</i> linear, and both circular input states. For each, measure a full output Stokes vector using linear analyzers and a calibrated quarter-wave plate. Record total transmission while rotating the unknown about the beam.</p><p>(b) A linear polarizer shows a high-transmission pass axis, low orthogonal transmission, and nearly fixed linear output. A linear retarder preserves ideal intensity but changes states depending periodically on its axis and input. A reciprocal rotator shifts every linear azimuth by approximately the same angle without selecting one device axis. A depolarizer reduces degree of polarization and cannot be represented by one Jones matrix.</p><p>(c) Wavelength scans reveal chromatic retardance and optical-rotation dispersion. Reverse propagation makes reciprocal rotation unwind; a fixed-axis retarder follows reciprocal transpose behavior, while a polarizer retains its axis-selective loss. These tests also guard against misidentifying one special input-output coincidence.</p><p>(d) Calibrate source Stokes states, analyzer Mueller response, detector linearity, background, and wavelength. Fit candidate Mueller matrices with uncertainty and compare residuals or information criteria. Repeat orientations and reverse tests. Report \"inconclusive\" if more than one candidate fits within uncertainty, if degree-of-polarization changes are below calibration error, or if the element combines mechanisms.</p>",
+  "review": "<p><b>Rubric (12 points).</b> (a) 1 diverse inputs, 1 full analyzer, 1 transmission/rotation scan. (b) credit 3 for four distinctive predictions with mechanisms. (c) 1 wavelength, 1 reverse propagation, 1 identification benefit. (d) 1 calibration/controls, 1 uncertainty/model comparison, 1 inconclusive criterion. Total: 12.</p><p><b>Acceptable alternatives.</b> A calibrated ellipsometer or complete Mueller polarimeter may replace the proposed sequential apparatus.</p><p><b>Common errors.</b> Testing only horizontal input; calling any rotated line optical activity; forcing one label when data show combined diattenuation, retardance, and depolarization.</p>"
+ }
+});

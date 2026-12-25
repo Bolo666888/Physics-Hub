@@ -1,0 +1,412 @@
+Feynman.add('3-02', 'lessons', [
+ {
+  "id": "1",
+  "title": "Probability wave amplitudes",
+  "page": 3,
+  "groups": [
+   {
+    "body": "<p>How are the wave and particle viewpoints joined by a complex amplitude whose phase propagates but whose absolute square predicts localized detection statistics?</p>"
+   },
+   {
+    "body": "<p>For a free particle with definite momentum, use a plane-wave amplitude <i>ψ(</i> <b><i>r</i></b> <i>,t)=A e<sup>i(ω t-</sup></i> <b><i><sup>k</sup></i></b> <i><sup>·</sup></i> <b><i><sup>r</sup></i></b> <i><sup>)</sup></i>. This sign convention pairs <i>E=</i>ℏ<i>ω</i> with momentum <b><i>p</i></b> <i>=</i>ℏ <b><i>k</i></b>; the opposite exponential convention is equivalent if used consistently. A plane wave is not position-normalizable and represents an ideal sharp-momentum limit. Physical localized preparations are wave packets formed by superposing wave vectors.</p>",
+    "heading": "Preparation, assumptions, and notation"
+   },
+   {
+    "body": "<span class=\"fl-display\">\\psi (\\mathbf r,t)=Ae^{i(\\omega  t-\\mathbf k\\cdot \\mathbf r)},\\quad E=\\hbar \\omega ,\\quad\\mathbf p=\\hbar \\mathbf k,\\quad P(\\mathbf r,t)=|\\psi |^2</span>",
+    "heading": "Central relation"
+   },
+   {
+    "body": "<p>Translation in time changes the phase by <i>ωΔ t</i>, while translation in space changes it by <i>-</i> <b><i>k</i></b> <i>·Δ</i> <b><i>r</i></b>. The constants connecting these phase rates to energy and momentum must have units of action; experiment identifies the constant as ℏ. A single plane wave has constant <i>|ψ|<sup>2</sup></i>, so it carries no localized position prediction. Superpose nearby wave vectors with coefficients <i>a(</i> <b><i>k</i></b> <i>)</i>: constructive phase near one region builds a packet, while cancellation suppresses distant regions. Each component evolves with its own <i>ω(</i> <b><i>k</i></b> <i>)</i>, so dispersion can change packet shape.</p>",
+    "heading": "Derivation"
+   },
+   {
+    "body": "<p>The \"wave\" is a probability amplitude rather than a continuous division of one particle's mass or charge. Its phase is indispensable when alternatives later recombine, although direct probability at one point uses the absolute square. The particle viewpoint appears in the localized detector event and in the quantum relations tying frequency and wave vector to energy and momentum.</p>",
+    "heading": "What we can measure"
+   },
+   {
+    "body": "<p>Dimensions give <i>[</i>ℏ<i>ω]=energy</i> and <i>[</i>ℏ <i>k]=momentum</i>. A global shift of the entire phase changes no probability. Reversing <b><i>k</i></b> reverses momentum. A packet made narrower in <b><i>r</i></b> must draw from a broader <b><i>k</i></b> distribution.</p>",
+    "heading": "Independent checks"
+   },
+   {
+    "body": "<p>A nonrelativistic free electron obeys <i>E=p<sup>2</sup>/(2m)</i>; photons and relativistic particles have different dispersion relations. Plane waves are idealizations, and the scalar amplitude omits spin and internal structure.</p>",
+    "heading": "Where the approximation holds"
+   },
+   {
+    "body": "<p>Calling <i>|ψ|<sup>2</sup></i> a material wave density is misleading: it predicts event frequencies, while phase-absent from an ordinary density-is needed for interference.</p>",
+    "heading": "Common mistake",
+    "kind": "alert"
+   },
+   {
+    "body": "<p>Probability-wave amplitudes support electron optics, neutron interferometry, wave-packet dynamics, scattering, and the state-vector language used throughout quantum mechanics.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/3-02T-05-14.webp\" alt=\"Amplitude Probability Map · Re · Im · amplitude · magnitude squared · probability P · phase affects combination; the squared magnitude predicts event frequency\"></button><figcaption>Complex phase carries energy-momentum information, while its absolute square maps to detector probability.</figcaption></figure>",
+    "heading": "Application"
+   }
+  ]
+ },
+ {
+  "id": "2",
+  "title": "Measurement of position and momentum",
+  "page": 7,
+  "groups": [
+   {
+    "body": "<p>Why do increasingly precise position preparations require increasingly broad momentum distributions, and how does the apparatus define which distribution is observed?</p>"
+   },
+   {
+    "body": "<p>Represent a one-dimensional packet as a Fourier superposition <i>ψ(x)=∫ a(k)e<sup>−ikx</sup> dk/√(2π)</i> in the chapter's phase convention. Position detection samples <i>|ψ(x)|<sup>2</sup></i>; momentum analysis samples <i>|a(k)|<sup>2</sup></i> with <i>p=</i>ℏ <i>k</i>. An aperture, microscope, grating, or time-of-flight device implements a physical measurement with finite resolution.</p>",
+    "heading": "Preparation, assumptions, and notation"
+   },
+   {
+    "body": "<span class=\"fl-display\">\\psi (x)=\\frac1{\\sqrt{2\\pi}}\\int a(k)e^{-ikx}\\,dk,\\quad\\Delta x\\Delta k\\ge\\frac12,\\quad\\Delta x\\Delta p\\ge\\frac\\hbar 2</span>",
+    "heading": "Central relation"
+   },
+   {
+    "body": "<p>Fourier inversion makes position and wave-number descriptions equivalent representations of one state. A broad, nearly single-valued <i>a(k)</i> creates an extended sinusoidal position amplitude; a narrow position packet requires many <i>k</i> components. For a Gaussian <i>ψ ∝ e<sup>−x</sup><sub>2</sub><sup>/(4σ</sup><sub>x</sub><sub>2</sub><sup>)</sup>e<sup>−ik</sup><sub>0</sub><sup>x</sup></i>, the momentum distribution is Gaussian with <i>σ<sub>k</sub>=1/(2σ<sub>x</sub>)</i>, attaining the bound. A position measurement that localizes the transmitted state therefore prepares broader momentum statistics. The measurement outcome distribution also includes the detector response, so intrinsic width and instrumental blur must be separated.</p>",
+    "heading": "Derivation"
+   },
+   {
+    "body": "<p>Position and momentum are not two simultaneous photographs of a classical point. They are probability distributions for different experimental arrangements. The transformation between them preserves all state information, including phase, but direct measurement of one distribution does not reveal the phase of its amplitude.</p>",
+    "heading": "What we can measure"
+   },
+   {
+    "body": "<p>Fourier normalization makes the integrated probabilities agree. Translating the packet shifts mean position without changing momentum probability; multiplying by <i>e<sup>−ik</sup><sub>0</sub><sup>x</sup></i> shifts mean momentum without changing position probability. A Gaussian supplies equality; other shapes have a larger product.</p>",
+    "heading": "Independent checks"
+   },
+   {
+    "body": "<p>Exact position eigenstates and momentum eigenstates are non-normalizable limits. Real apparatus has finite aperture, acceptance, efficiency, and back-action. Relativistic localization and particle creation require field theory at sufficiently small scales.</p>",
+    "heading": "Where the approximation holds"
+   },
+   {
+    "body": "<p>The uncertainty tradeoff is not created solely by a clumsy first measurement; it is already present in the Fourier structure of a prepared state, although actual devices add further error and disturbance.</p>",
+    "heading": "Common mistake",
+    "kind": "alert"
+   },
+   {
+    "body": "<p>Fourier-limited imaging, electron microscopes, momentum spectroscopy, atom cooling, and coherent pulse design all use the position-momentum representation change.</p>",
+    "heading": "Application"
+   },
+   {
+    "body": "<p>Finite trains make the resolution estimates concrete. A nearly monochromatic wave observed over a spatial length <i>L</i> contains about one independent wave-number interval <i>Δ k≈2π/L</i>. A signal observed for time <i>T</i> has frequency resolution <i>Δω≈2π/T</i>. For a diffraction grating with <i>N</i> illuminated grooves used in spectral order <i>m</i>, the resolving power is approximately <i>λ/Δλ=Nm</i>, or <i>Δλ/λ≈1/(Nm)</i>. These are width estimates for finite interference sums: more coherent cycles create a narrower peak in the conjugate variable.</p><span class=\"fl-display\">\\Delta k\\approx\\frac{2\\pi}L,\\quad\\Delta\\omega \\approx\\frac{2\\pi}T,\\quad\\frac{\\Delta\\lambda }\\lambda \\approx\\frac1{Nm}</span><p>One must also distinguish prediction from reconstruction after the fact. A prepared plane wave permits a sharp momentum prediction before detection but supplies no localized position. A localized click followed by a distant click can be used to infer an average momentum along the interval, yet that retrospective inference is not the same as having prepared simultaneous sharp values at the earlier time. Changing the aperture, flight path, grating, or detector changes the state and the probability question. Uncertainty concerns the distributions generated by specified preparations and measurement arrangements, not a prohibition against computing a classical-looking quotient from two completed records.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/3-02T-08-13.webp\" alt=\"Position Momentum Measurement · position narrowed momentum broadened · the preparation apparatus, not hidden ignorance, sets the tradeoff\"></button><figcaption>Fourier-related position and momentum distributions broaden reciprocally under localization.</figcaption></figure>",
+    "heading": "Working through the argument"
+   }
+  ]
+ },
+ {
+  "id": "3",
+  "title": "Crystal diffraction",
+  "page": 10,
+  "groups": [
+   {
+    "body": "<p>How does a periodic crystal convert the de Broglie wavelength of a particle into sharply selected scattering directions?</p>"
+   },
+   {
+    "body": "<p>Treat atoms on parallel lattice planes separated by distance <i>d</i> as coherent scattering centers. An incident particle has wave vector <b><i>k</i></b><i><sub>i</sub></i> and an elastically scattered particle has <i>|</i> <b><i>k</i></b><i><sub>f</sub>|=|</i> <b><i>k</i></b><i><sub>i</sub>|=2π/λ</i>. Contributions from many equivalent planes reinforce only when their phase increments are integer multiples of <i>2π</i>.</p>",
+    "heading": "Preparation, assumptions, and notation"
+   },
+   {
+    "body": "<span class=\"fl-display\">2d\\sin \\theta =n\\lambda ,\\quad\\mathbf q=\\mathbf k_f-\\mathbf k_i=\\mathbf G,\\quad\\Delta\\mathbf p=\\hbar \\mathbf G</span>",
+    "heading": "Central relation"
+   },
+   {
+    "body": "<p>In the Bragg construction, the ray reflected from the next plane travels an extra distance <i>2dsinθ</i>. Constructive interference requires that path difference to equal <i>nλ</i>. In the reciprocal-lattice description, summing phases <i>e<sup>−i</sup></i> <b><i><sup>q</sup></i></b> <i><sup>·</sup></i> <b><i><sup>R</sup></i></b> over lattice sites produces a large amplitude when momentum transfer <b><i>q</i></b> equals a reciprocal vector <b><i>G</i></b>. The two descriptions are geometrically equivalent for the chosen planes. Finite crystal size broadens the peaks; the basis of atoms inside a unit cell multiplies them by a structure factor.</p>",
+    "heading": "Derivation"
+   },
+   {
+    "body": "<p>Each detector event is one scattered particle, yet peak directions come from coherent addition over many indistinguishable scattering sites. The crystal is both specimen and interferometer. The peak angle measures wavelength or lattice spacing, while intensity contains information about the unit-cell arrangement.</p>",
+    "heading": "What we can measure"
+   },
+   {
+    "body": "<p>Setting <i>n=1</i> gives the longest wavelength allowed for a chosen <i>d</i> and geometry. If <i>λ&gt;2d</i>, no first-order Bragg solution exists. Reversing the reciprocal vector corresponds to the symmetry-related momentum transfer. Peak width shrinks as the number of coherently illuminated planes grows.</p>",
+    "heading": "Independent checks"
+   },
+   {
+    "body": "<p>Bragg's scalar condition assumes elastic scattering and an ideal family of planes. Thermal motion, defects, absorption, multiple scattering, finite domains, and inelastic processes alter intensity or broaden peaks.</p>",
+    "heading": "Where the approximation holds"
+   },
+   {
+    "body": "<p>A diffraction peak does not mean a particle bounced from one known lattice plane; alternatives from many indistinguishable sites contribute to the amplitude.</p>",
+    "heading": "Common mistake",
+    "kind": "alert"
+   },
+   {
+    "body": "<p>Electron, neutron, and x-ray diffraction determine structures, strains, domain sizes, surface order, and matter-wave wavelengths.</p>",
+    "heading": "Application"
+   },
+   {
+    "body": "<p>A crystal can select wavelengths as well as reveal them. In the historical slow-neutron arrangement, a polycrystalline graphite block acts as a long-pass wavelength filter. For shorter wavelengths, the many crystallite orientations ensure that some planes satisfy a Bragg condition, so those neutrons are coherently side-scattered and removed from the forward beam. If the wavelength exceeds twice the largest relevant plane spacing, <i>λ&gt;2d<sub>max</sub></i>, even first-order Bragg diffraction would require <i>sinθ&gt;1</i>; those longer-wavelength neutrons cannot be removed by this Bragg mechanism and preferentially remain in transmission. Cooling or moderating the source first supplies slow neutrons whose de Broglie wavelengths are comparable with interplanar spacings.</p><p>The filter is not a row of mechanical slots that measures which atom scattered each neutron. Its selectivity comes from a coherent amplitude sum over lattice sites and the geometric Bragg cutoff. A detector still records one neutron at a time. Rotating a single crystal selects a direction; using many graphite crystallites supplies many possible plane orientations, efficiently scatters Bragg-eligible shorter wavelengths out of the forward beam, and transmits the long-wavelength tail.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/3-02T-11-14.webp\" alt=\"Crystal Bragg Diffraction · reflections from successive planes reinforce when their path difference is integral\"></button><figcaption>Path differences across lattice planes select Bragg angles and reciprocal-lattice momentum transfers.</figcaption></figure>",
+    "heading": "Working through the argument"
+   }
+  ]
+ },
+ {
+  "id": "4",
+  "title": "The size of an atom",
+  "page": 13,
+  "groups": [
+   {
+    "body": "<p>Why does an electron not collapse indefinitely toward a Coulomb-attracting nucleus, and what scale follows from balancing confinement with attraction?</p>"
+   },
+   {
+    "body": "<p>Use a nonrelativistic one-electron estimate. Localizing the electron to radius <i>a</i> requires momentum of order ℏ<i>/a</i>, giving kinetic energy of order ℏ<i><sup>2</sup>/(2ma<sup>2</sup>)</i>. Coulomb attraction contributes approximately <i>-e<sup>2</sup>/(4πε<sub>0</sub>a)</i>. The estimate ignores numerical shape factors but correctly identifies the Bohr scale.</p>",
+    "heading": "Preparation, assumptions, and notation"
+   },
+   {
+    "body": "<span class=\"fl-display\">E(a)\\sim\\frac{\\hbar ^2}{2ma^2}-\\frac{e^2}{4\\pi\\epsilon_0a},\\quad a_0=\\frac{4\\pi\\epsilon_0\\hbar ^2}{me^2}</span>",
+    "heading": "Central relation"
+   },
+   {
+    "body": "<p>Differentiate the estimate: <i>dE/da~-</i>ℏ<i><sup>2</sup>/(ma<sup>3</sup>)+e<sup>2</sup>/(4πε<sub>0</sub>a<sup>2</sup>)</i>. The stationary scale is <i>a~ a<sub>0</sub></i>. At very small <i>a</i>, kinetic confinement grows as <i>1/a<sup>2</sup></i>, faster than Coulomb attraction grows as <i>1/a</i>, preventing collapse within the model. At very large <i>a</i>, attraction is weak and the energy approaches the ionization threshold. An exact hydrogen solution supplies the precise ground-state distribution and energy.</p>",
+    "heading": "Derivation"
+   },
+   {
+    "body": "<p>Atomic size is a dynamical quantum balance, not a hard shell or a miniature planetary orbit. The uncertainty argument explains the scale because squeezing a state raises its momentum content. Stability does not require radiation from a classically accelerating orbit because a stationary quantum state is not such an orbit.</p>",
+    "heading": "What we can measure"
+   },
+   {
+    "body": "<p>The expression has energy dimensions. The stationary scale decreases with electron mass and increases with ℏ<i><sup>2</sup></i>. Substitution yields approximately <i>5.29×10<sup>−11</sup> m</i>. At the optimum, the virial relation makes potential energy about minus twice kinetic energy for a Coulomb potential.</p>",
+    "heading": "Independent checks"
+   },
+   {
+    "body": "<p>Finite nuclear mass replaces <i>m</i> by reduced mass. Multi-electron atoms require antisymmetry, screening, and electron-electron repulsion. Relativistic and quantum-electrodynamic corrections matter for high nuclear charge or precision spectroscopy.</p>",
+    "heading": "Where the approximation holds"
+   },
+   {
+    "body": "<p>The electron is not held up by a literal uncertainty force. The kinetic-energy cost follows from the momentum distribution required by localization.</p>",
+    "heading": "Common mistake",
+    "kind": "alert"
+   },
+   {
+    "body": "<p>Scaling arguments estimate atoms, excitons, quantum dots, gravitational bound states, and the onset of relativistic behavior without solving a full differential equation.</p>",
+    "heading": "Application"
+   },
+   {
+    "body": "<p>Substituting the Bohr scale into the hydrogen estimate yields the characteristic binding energy. With the exact ground-state numerical factors, <i>E<sub>0</sub>=-13.6 eV</i>, and the corresponding positive ionization energy is one Rydberg, <i>13.6 eV</i>. At the Coulomb minimum the virial relation gives <i>2</i>⟨ <i>T</i>⟩<i>=-</i>⟨ <i>V</i>⟩, so the total energy is negative and equals <i>-</i>⟨ <i>T</i>⟩. This connects the size estimate, the ground energy, and the measured spectral scale.</p><p>The same localization cost explains resistance to compression. Forcing electronic wavefunctions into a smaller region broadens their momentum distributions and rapidly raises kinetic energy. In many-electron matter, the Pauli principle adds another constraint: identical electrons cannot all occupy the same complete low-energy state. Filling distinct states produces degeneracy pressure and much of the effective stiffness and solidity of ordinary matter. \"Uncertainty pressure\" is useful shorthand only when it is traced back to kinetic energy and antisymmetric state counting, not treated as a new classical force.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/3-02T-15-13.webp\" alt=\"Atomic Confinement Scale · radius · energy · confinement · attraction · balancing localization energy against attraction selects the atomic scale\"></button><figcaption>Confinement energy rising as inverse radius squared balances Coulomb attraction rising as inverse radius.</figcaption></figure>",
+    "heading": "Working through the argument"
+   }
+  ]
+ },
+ {
+  "id": "5",
+  "title": "Energy levels",
+  "page": 16,
+  "groups": [
+   {
+    "body": "<p>How do stationary states, temporal phase, and boundary conditions produce discrete atomic energies and spectral transition frequencies?</p>"
+   },
+   {
+    "body": "<p>An energy eigenstate evolves by a phase <i>e<sup>−iEt/</sup></i><sup>ℏ</sup> in the more common Schrödinger sign convention; with the chapter's plane-wave convention the sign is reversed consistently. Its probability density is time independent. Spatial boundary and normalizability conditions select discrete energies for bound systems. Superpositions of energy states contain observable relative phases.</p>",
+    "heading": "Preparation, assumptions, and notation"
+   },
+   {
+    "body": "<span class=\"fl-display\">H|n\\rangle =E_n|n\\rangle ,\\quad|n,t\\rangle =e^{-iE_nt/\\hbar }|n\\rangle ,\\quad\\omega _{fi}^\\mathrm{signed}=\\frac{E_f-E_i}\\hbar</span>",
+    "heading": "Central relation"
+   },
+   {
+    "body": "<p>Apply the Hamiltonian to candidate spatial states and enforce boundary conditions. Only certain eigenvalues admit acceptable bound-state solutions. For one energy state, time evolution contributes one global phase and leaves every stationary probability unchanged. For a superposition, each component accumulates a different phase, so observables that couple them can oscillate at the magnitude <i>|E<sub>m</sub>-E<sub>n</sub>|/</i>ℏ. Define the signed Bohr frequency by <i>ω<sub>fi</sub><sup>signed</sup>=(E<sub>f</sub>-E<sub>i</sub>)/</i>ℏ. A real photon frequency is positive: absorption has <i>ω<sub>γ</sub>=(E<sub>f</sub>-E<sub>i</sub>)/</i>ℏ when <i>E<sub>f</sub>&gt;E<sub>i</sub></i>, while downward emission has <i>ω<sub>γ</sub>=(E<sub>i</sub>-E<sub>f</sub>)/</i>ℏ.</p>",
+    "heading": "Derivation"
+   },
+   {
+    "body": "<p>An energy level is an allowed eigenvalue of the full bound-system Hamiltonian, not a circular track. Spectral lines measure energy differences rather than absolute energy zero. A stationary state's unchanging density is consistent with nonzero kinetic energy and internal phase evolution.</p>",
+    "heading": "What we can measure"
+   },
+   {
+    "body": "<p>Adding a constant to every energy changes only one global time phase and leaves transition frequencies unchanged. Downward transitions emit positive photon energy; upward transitions require absorption. Bound levels approach a continuum threshold as ionization is approached.</p>",
+    "heading": "Independent checks"
+   },
+   {
+    "body": "<p>Real levels have finite lifetimes, widths, fine and hyperfine structure, external-field shifts, and selection rules. A closed time-independent Hamiltonian idealizes coupling to the radiation field and environment.</p>",
+    "heading": "Where the approximation holds"
+   },
+   {
+    "body": "<p>\"Stationary\" does not mean the state vector has no time dependence; its phase evolves, while all probabilities for time-independent observables in that eigenstate remain fixed.</p>",
+    "heading": "Common mistake",
+    "kind": "alert"
+   },
+   {
+    "body": "<p>Energy levels explain line spectra, lasers, clocks, resonance, chemical bonding, quantum dots, and controlled transitions in quantum technologies.</p>",
+    "heading": "Application"
+   },
+   {
+    "body": "<p>Spectral frequencies obey the Ritz combination principle because they are energy differences. Define a signed Bohr angular frequency by <i>ω<sub>fi</sub>=(E<sub>f</sub>-E<sub>i</sub>)/</i>ℏ. Then <i>ω<sub>30</sub>=ω<sub>31</sub>+ω<sub>10</sub></i> follows by cancellation of the intermediate energy <i>E<sub>1</sub></i>. For radiation, report the positive photon frequency: absorption from <i>i</i> to <i>f</i> uses <i>ω<sub>γ</sub>=(E<sub>f</sub>-E<sub>i</sub>)/</i>ℏ<i>&gt;0</i>, while emission in the downward transition uses <i>ω<sub>γ</sub>=(E<sub>i</sub>-E<sub>f</sub>)/</i>ℏ<i>&gt;0</i>. This convention removes the apparent sign conflict between time-evolution phase and emitted photon energy.</p><span class=\"fl-display\">\\omega _{30}^\\mathrm{signed}=\\frac{E_3-E_0}\\hbar =\\omega _{31}^\\mathrm{signed}+\\omega _{10}^\\mathrm{signed}</span><p>The combination rule is experimentally powerful because line frequencies can reveal a consistent level scheme even though an arbitrary constant added to all energies is unobservable. It is also a check: three assigned lines that fail the energy-difference sum cannot all belong to the proposed transitions, within their measured linewidths and shifts.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/3-02T-18-15.webp\" alt=\"Energy Levels · n=1 · n=2 · n=3 · n=4 · boundary conditions permit discrete stationary energies and transition frequencies\"></button><figcaption>Normalizable boundary conditions select discrete energies whose differences determine transition frequencies.</figcaption></figure>",
+    "heading": "Working through the argument"
+   }
+  ]
+ },
+ {
+  "id": "6",
+  "title": "Philosophical implications",
+  "page": 20,
+  "groups": [
+   {
+    "body": "<p>What conceptual commitments follow from the experimental amplitude rules, and which additional interpretive claims go beyond what the equations directly test?</p>"
+   },
+   {
+    "body": "<p>Use an operational core: a preparation defines a quantum state, unitary dynamics propagates amplitudes, a measurement arrangement defines possible outcomes, and the Born rule predicts their probabilities. Complementary arrangements can reveal interference or path information, but not both without a tradeoff. Interpretations may describe the state and outcomes differently while agreeing on these laboratory probabilities.</p>",
+    "heading": "Preparation, assumptions, and notation"
+   },
+   {
+    "body": "<span class=\"fl-display\">P(a\\mid\\mathcal P,\\mathcal M)=|\\langle  a|\\psi _{\\mathcal P}\\rangle |^2,\\quad\\sum_a P(a\\mid\\mathcal P,\\mathcal M)=1</span>",
+    "heading": "Central relation"
+   },
+   {
+    "body": "<p>The two-slit experiment shows that assigning ordinary exclusive probabilities to unmeasured paths fails when interference is observed. Path detection changes the physical arrangement by creating distinguishable records. The uncertainty and complementarity lessons concern which statistical distributions can be jointly prepared or revealed. None of these data requires treating consciousness as a dynamical variable. At the same time, the operational rules alone do not dictate one metaphysical account of the state, collapse, branching, or hidden variables. Interpretive proposals must reproduce the same experiments and can be distinguished only if they produce different testable predictions.</p>",
+    "heading": "Derivation"
+   },
+   {
+    "body": "<p>Quantum theory is objective in the sense that a fully specified preparation and apparatus give reproducible statistical predictions. Context dependence does not mean personal whim: apparatus settings are physical conditions. Probabilities need not be mere ignorance about classical variables because coherent alternatives violate ordinary probability additivity.</p>",
+    "heading": "What we can measure"
+   },
+   {
+    "body": "<p>All predicted outcome probabilities must normalize and agree across equivalent representations. No-signalling checks prevent local choice of measurement from controlling a distant marginal distribution. Classical behavior should be recovered under suitable coarse graining or decoherence.</p>",
+    "heading": "Independent checks"
+   },
+   {
+    "body": "<p>Philosophical language can outrun the chapter's mathematics. The simplified account does not prove a unique interpretation, and nonrelativistic examples do not address every issue in quantum field theory, gravity, or cosmology.</p>",
+    "heading": "Where the approximation holds"
+   },
+   {
+    "body": "<p>\"The observer creates reality\" is not an experimental result of the two-slit setup. A measuring device is a physical system whose coupling and record distinguishability can be modeled.</p>",
+    "heading": "Common mistake",
+    "kind": "alert"
+   },
+   {
+    "body": "<p>Careful separation of formal prediction, operational statement, and interpretation improves reasoning about quantum information, measurement, causality, and scientific explanation.</p>",
+    "heading": "Application"
+   },
+   {
+    "body": "<p>The methodological point is subtler than the slogan that only directly observable things may be discussed. Science routinely introduces fields, atoms, wavefunctions, and other constructs that are not observed in the same manner as a pointer reading. They earn their place by organizing experience and generating precise new predictions. An unmeasurable classical trajectory is not forbidden by decree; it is unhelpful if it has no independent predictive role, and a classical exclusive-path version is wrong if it predicts the additive distribution contradicted by interference.</p><p>Quantum indeterminacy should also be separated from practical unpredictability. A classical system can be deterministic yet impossible to forecast in detail because initial data are finite and chaotic dynamics amplify small errors. Quantum mechanics adds a different statement: even an ideal state specification generally assigns probabilities to the possible outcomes of a chosen measurement. Both theories can make statistical predictions, but the sources of their probability are not automatically the same. Careful reasoning therefore states what the formalism predicts, what is experimentally controllable, and what additional interpretation is being proposed.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/3-02T-21-17.webp\" alt=\"Complementarity Map · amplitude · wave aspect particle event · apparatus + question · complementary descriptions answer different experimental questions\"></button><figcaption>Preparation, evolution, measurement basis, and outcome statistics are separated from interpretive additions.</figcaption></figure>",
+    "heading": "Working through the argument"
+   }
+  ]
+ },
+ {
+  "id": "examples",
+  "title": "Worked examples and concept checks",
+  "page": 23,
+  "groups": [
+   {
+    "body": "<p><b>Problem.</b> A free amplitude is <i>Ae<sup>i(ω t-kx)</sup></i>. Find phase changes under <i>t→ t+Δ t</i> and <i>x→ x+Δ x</i>.</p><p><b>Representation choice.</b> Read the exponent and separate temporal and spatial translations.</p><p><b>Worked solution.</b> The phase changes by <i>ωΔ t</i> for time translation and by <i>-kΔ x</i> for spatial translation. Through <i>E=</i>ℏ<i>ω</i> and <i>p=</i>ℏ <i>k</i>, these are <i>EΔ t/</i>ℏ and <i>-pΔ x/</i>ℏ.</p><p><b>Interpretation.</b> Energy and momentum are generators of time and space phase translation.</p><p><b>Independent verification.</b> Both ratios are dimensionless, and a common constant phase changes no probability.</p><p><b>Extension.</b> For a potential or varying momentum, phase is accumulated through an action integral rather than one constant <i>k</i>.</p><p><b>Blank-page replay.</b> For Example 1, hide the solution and write the event being predicted before choosing an equation. Reconstruct the plan-Read the exponent and separate temporal and spatial translations.-and obtain the result with units or normalization visible. Next explain why the interpretation, Energy and momentum are generators of time and space phase translation., follows from the calculation rather than from a slogan. Finish by attempting the extension and naming precisely which assumption of the original problem it changes. This replay turns the example into a transferable method instead of a formula-recognition exercise.</p>",
+    "heading": "Worked Example 1 - Plane-wave phase translation",
+    "kind": "example"
+   },
+   {
+    "body": "<p><b>Problem.</b> Find the nonrelativistic wavelength of an electron with momentum <i>2.0×10<sup>−24</sup> kg m s<sup>−1</sup></i>.</p><p><b>Representation choice.</b> Use <i>λ=h/p</i>.</p><p><b>Worked solution.</b> <i>λ=6.626×10<sup>−34</sup>/(2.0×10<sup>−24</sup>)≈3.31×10<sup>−10</sup> m</i>, or <i>0.331 nm</i>.</p><p><b>Interpretation.</b> This is comparable with atomic spacings, so crystal diffraction is plausible.</p><p><b>Independent verification.</b> Units reduce to length; increasing momentum shortens wavelength.</p><p><b>Extension.</b> At relativistic energies compute momentum relativistically before using the same de Broglie relation.</p><p><b>Blank-page replay.</b> For Example 2, hide the solution and write the event being predicted before choosing an equation. Reconstruct the plan-Use <i>λ=h/p</i>.-and obtain the result with units or normalization visible. Next explain why the interpretation, This is comparable with atomic spacings, so crystal diffraction is plausible., follows from the calculation rather than from a slogan. Finish by attempting the extension and naming precisely which assumption of the original problem it changes. This replay turns the example into a transferable method instead of a formula-recognition exercise.</p>",
+    "heading": "Worked Example 2 - de Broglie wavelength",
+    "kind": "example"
+   },
+   {
+    "body": "<p><b>Problem.</b> A Gaussian packet has <i>Δ x=0.20 nm</i> and saturates uncertainty. Find <i>Δ p</i>.</p><p><b>Representation choice.</b> Use <i>Δ p=</i>ℏ<i>/(2Δ x)</i>.</p><p><b>Worked solution.</b> <i>Δ p≈1.055×10<sup>−34</sup>/(4.0×10<sup>−10</sup>)=2.64×10<sup>−25</sup> kg m s<sup>−1</sup></i>.</p><p><b>Interpretation.</b> A narrower spatial packet requires wider momentum statistics even before a detector adds blur.</p><p><b>Independent verification.</b> The product returns ℏ<i>/2</i>.</p><p><b>Extension.</b> A non-Gaussian packet with the same <i>Δ x</i> has <i>Δ p</i> at least this large.</p><p><b>Blank-page replay.</b> For Example 3, hide the solution and write the event being predicted before choosing an equation. Reconstruct the plan-Use <i>Δ p=</i>ℏ<i>/(2Δ x)</i>.-and obtain the result with units or normalization visible. Next explain why the interpretation, A narrower spatial packet requires wider momentum statistics even before a detector adds blur., follows from the calculation rather than from a slogan. Finish by attempting the extension and naming precisely which assumption of the original problem it changes. This replay turns the example into a transferable method instead of a formula-recognition exercise.</p>",
+    "heading": "Worked Example 3 - Gaussian width product",
+    "kind": "example"
+   },
+   {
+    "body": "<p><b>Problem.</b> A Gaussian position distribution of width <i>3 μ m</i> is measured by a Gaussian detector response of width <i>4 μ m</i>. Find measured width.</p><p><b>Representation choice.</b> Independent Gaussian convolution adds variances.</p><p><b>Worked solution.</b> <i>σ<sub>meas</sub>=√(3<sup>2</sup>+4<sup>2</sup>) μ m=5 μ m</i>.</p><p><b>Interpretation.</b> The detector does not reveal the intrinsic width directly; calibration permits deconvolution.</p><p><b>Independent verification.</b> The measured width exceeds each component and reduces correctly if either width vanishes.</p><p><b>Extension.</b> Non-Gaussian responses require the full convolution rather than quadrature.</p><p><b>Blank-page replay.</b> For Example 4, hide the solution and write the event being predicted before choosing an equation. Reconstruct the plan-Independent Gaussian convolution adds variances.-and obtain the result with units or normalization visible. Next explain why the interpretation, The detector does not reveal the intrinsic width directly; calibration permits deconvolution., follows from the calculation rather than from a slogan. Finish by attempting the extension and naming precisely which assumption of the original problem it changes. This replay turns the example into a transferable method instead of a formula-recognition exercise.</p>",
+    "heading": "Worked Example 4 - Separate intrinsic and detector widths",
+    "kind": "example"
+   },
+   {
+    "body": "<p><b>Problem.</b> Particles of wavelength <i>0.10 nm</i> scatter from planes spaced <i>0.20 nm</i>. Find first-order Bragg angle.</p><p><b>Representation choice.</b> Set <i>n=1</i> in <i>2dsinθ=nλ</i>.</p><p><b>Worked solution.</b> <i>sinθ=0.10/(0.40)=0.25</i>, so <i>θ≈14.5<sup>°</sup></i>.</p><p><b>Interpretation.</b> The detector scattering angle in some geometries is <i>2θ</i>; declaring the convention prevents a factor-of-two error.</p><p><b>Independent verification.</b> The sine is below one and higher orders exist only while <i>nλ≤2d</i>.</p><p><b>Extension.</b> Thermal disorder changes peak intensity more directly than the ideal peak angle.</p><p><b>Blank-page replay.</b> For Example 5, hide the solution and write the event being predicted before choosing an equation. Reconstruct the plan-Set <i>n=1</i> in <i>2dsinθ=nλ</i>.-and obtain the result with units or normalization visible. Next explain why the interpretation, The detector scattering angle in some geometries is <i>2θ</i>; declaring the convention prevents a factor-of-two error., follows from the calculation rather than from a slogan. Finish by attempting the extension and naming precisely which assumption of the original problem it changes. This replay turns the example into a transferable method instead of a formula-recognition exercise.</p>",
+    "heading": "Worked Example 5 - First-order Bragg angle",
+    "kind": "example"
+   },
+   {
+    "body": "<p><b>Problem.</b> A plane spacing is <i>0.15 nm</i> and wavelength is <i>0.40 nm</i>. Can first-order Bragg reflection occur?</p><p><b>Representation choice.</b> Check whether <i>λ/(2d)≤1</i>.</p><p><b>Worked solution.</b> The required sine would be <i>0.40/(0.30)=1.33</i>, impossible. No first-order solution exists for that plane family.</p><p><b>Interpretation.</b> Failure of this geometry does not mean no scattering; other plane spacings or inelastic channels may contribute.</p><p><b>Independent verification.</b> The bound <i>λ≤2d</i> is violated.</p><p><b>Extension.</b> Shortening wavelength below <i>0.30 nm</i> permits a first-order angle.</p><p><b>Blank-page replay.</b> For Example 6, hide the solution and write the event being predicted before choosing an equation. Reconstruct the plan-Check whether <i>λ/(2d)≤1</i>.-and obtain the result with units or normalization visible. Next explain why the interpretation, Failure of this geometry does not mean no scattering; other plane spacings or inelastic channels may contribute., follows from the calculation rather than from a slogan. Finish by attempting the extension and naming precisely which assumption of the original problem it changes. This replay turns the example into a transferable method instead of a formula-recognition exercise.</p>",
+    "heading": "Worked Example 6 - No Bragg solution",
+    "kind": "example"
+   },
+   {
+    "body": "<p><b>Problem.</b> Use constants to evaluate <i>a<sub>0</sub>=4πε<sub>0</sub></i>ℏ<i><sup>2</sup>/(me<sup>2</sup>)</i>.</p><p><b>Representation choice.</b> Substitute SI values and track units.</p><p><b>Worked solution.</b> The result is <i>a<sub>0</sub>≈5.29×10<sup>−11</sup> m</i>.</p><p><b>Interpretation.</b> The scale follows from quantum confinement balanced against Coulomb attraction, not from a hard atomic surface.</p><p><b>Independent verification.</b> The combination has length units and decreases with particle mass.</p><p><b>Extension.</b> Replacing electron mass by reduced mass gives the isotope correction.</p><p><b>Blank-page replay.</b> For Example 7, hide the solution and write the event being predicted before choosing an equation. Reconstruct the plan-Substitute SI values and track units.-and obtain the result with units or normalization visible. Next explain why the interpretation, The scale follows from quantum confinement balanced against Coulomb attraction, not from a hard atomic surface., follows from the calculation rather than from a slogan. Finish by attempting the extension and naming precisely which assumption of the original problem it changes. This replay turns the example into a transferable method instead of a formula-recognition exercise.</p>",
+    "heading": "Worked Example 7 - Estimate atomic radius",
+    "kind": "example"
+   },
+   {
+    "body": "<p><b>Problem.</b> For <i>E(a)=C/a<sup>2</sup>-D/a</i> with positive <i>C,D</i>, find the stable scale and energy sign.</p><p><b>Representation choice.</b> Differentiate and test curvature.</p><p><b>Worked solution.</b> <i>dE/da=-2C/a<sup>3</sup>+D/a<sup>2</sup>=0</i> gives <i>a=2C/D</i>. At that point <i>E=-D<sup>2</sup>/(4C)&lt;0</i>, and the second derivative is positive.</p><p><b>Interpretation.</b> The <i>1/a<sup>2</sup></i> cost dominates collapse while the attraction binds at the optimum.</p><p><b>Independent verification.</b> Energy approaches positive infinity as <i>a→0</i> and zero from below as <i>a→∞</i>.</p><p><b>Extension.</b> Changing the attractive power law can change whether a stable minimum exists.</p><p><b>Blank-page replay.</b> For Example 8, hide the solution and write the event being predicted before choosing an equation. Reconstruct the plan-Differentiate and test curvature.-and obtain the result with units or normalization visible. Next explain why the interpretation, The <i>1/a<sup>2</sup></i> cost dominates collapse while the attraction binds at the optimum., follows from the calculation rather than from a slogan. Finish by attempting the extension and naming precisely which assumption of the original problem it changes. This replay turns the example into a transferable method instead of a formula-recognition exercise.</p>",
+    "heading": "Worked Example 8 - Minimize a confinement energy",
+    "kind": "example"
+   },
+   {
+    "body": "<p><b>Problem.</b> An atom drops from <i>-3.4 eV</i> to <i>-13.6 eV</i>. Find photon energy and wavelength.</p><p><b>Representation choice.</b> Use positive emitted energy <i>E<sub>i</sub>-E<sub>f</sub></i> and <i>λ=hc/E<sub>γ</sub></i>.</p><p><b>Worked solution.</b> The photon energy is <i>10.2 eV</i>. With <i>hc≈1240 eV nm</i>, <i>λ≈121.6 nm</i>.</p><p><b>Interpretation.</b> Only the difference matters; shifting both level energies by a constant changes nothing.</p><p><b>Independent verification.</b> The downward transition gives positive photon energy.</p><p><b>Extension.</b> Finite lifetime broadens the spectral line around this central wavelength.</p><p><b>Blank-page replay.</b> For Example 9, hide the solution and write the event being predicted before choosing an equation. Reconstruct the plan-Use positive emitted energy <i>E<sub>i</sub>-E<sub>f</sub></i> and <i>λ=hc/E<sub>γ</sub></i>.-and obtain the result with units or normalization visible. Next explain why the interpretation, Only the difference matters; shifting both level energies by a constant changes nothing., follows from the calculation rather than from a slogan. Finish by attempting the extension and naming precisely which assumption of the original problem it changes. This replay turns the example into a transferable method instead of a formula-recognition exercise.</p>",
+    "heading": "Worked Example 9 - Spectral transition",
+    "kind": "example"
+   },
+   {
+    "body": "<p><b>Problem.</b> A state superposes energy eigenstates separated by <i>Δ E=2.0 eV</i>. Find relative-phase angular frequency.</p><p><b>Representation choice.</b> Use <i>ω=Δ E/</i>ℏ.</p><p><b>Worked solution.</b> Converting to joules gives <i>Δ E=3.204×10<sup>−19</sup> J</i>, so <i>ω≈3.04×10<sup>15</sup> s<sup>−1</sup></i>.</p><p><b>Interpretation.</b> Observables coupling the states can oscillate at this beat frequency, although either energy eigenstate alone has stationary probability.</p><p><b>Independent verification.</b> The units are inverse seconds and the frequency depends on energy difference only.</p><p><b>Extension.</b> Decoherence damps the observed beat without changing the ideal energy separation.</p><p><b>Blank-page replay.</b> For Example 10, hide the solution and write the event being predicted before choosing an equation. Reconstruct the plan-Use <i>ω=Δ E/</i>ℏ.-and obtain the result with units or normalization visible. Next explain why the interpretation, Observables coupling the states can oscillate at this beat frequency, although either energy eigenstate alone has stationary probability., follows from the calculation rather than from a slogan. Finish by attempting the extension and naming precisely which assumption of the original problem it changes. This replay turns the example into a transferable method instead of a formula-recognition exercise.</p>",
+    "heading": "Worked Example 10 - Two-energy beat frequency",
+    "kind": "example"
+   },
+   {
+    "body": "<p><b>Question.</b> Why is a plane wave not a localized particle state?</p>",
+    "heading": "Concept Check 1",
+    "kind": "check",
+    "answer": "<p><b>Answer.</b> Its magnitude is spatially constant and it is not normalizable over infinite space; localization needs a wave-vector superposition.</p>"
+   },
+   {
+    "body": "<p><b>Question.</b> What information does <i>|ψ|<sup>2</sup></i> omit?</p>",
+    "heading": "Concept Check 2",
+    "kind": "check",
+    "answer": "<p><b>Answer.</b> It omits phase, which can affect later interference even when current position probability is unchanged.</p>"
+   },
+   {
+    "body": "<p><b>Question.</b> How are position and momentum amplitudes related?</p>",
+    "heading": "Concept Check 3",
+    "kind": "check",
+    "answer": "<p><b>Answer.</b> They are Fourier representations of one state, with momentum <i>p=</i>ℏ <i>k</i>.</p>"
+   },
+   {
+    "body": "<p><b>Question.</b> What creates a Bragg peak?</p>",
+    "heading": "Concept Check 4",
+    "kind": "check",
+    "answer": "<p><b>Answer.</b> Coherent phase alignment among scattering amplitudes from many periodic sites.</p>"
+   },
+   {
+    "body": "<p><b>Question.</b> Why does confinement resist atomic collapse?</p>",
+    "heading": "Concept Check 5",
+    "kind": "check",
+    "answer": "<p><b>Answer.</b> Localization requires broad momentum and kinetic energy growing approximately as <i>1/a<sup>2</sup></i>, faster than Coulomb attraction grows as <i>1/a</i>.</p>"
+   },
+   {
+    "body": "<p><b>Question.</b> Why are bound energies discrete?</p>",
+    "heading": "Concept Check 6",
+    "kind": "check",
+    "answer": "<p><b>Answer.</b> Only selected eigenvalues satisfy the spatial boundary and normalizability conditions.</p>"
+   },
+   {
+    "body": "<p><b>Question.</b> Does a stationary state stop evolving?</p>",
+    "heading": "Concept Check 7",
+    "kind": "check",
+    "answer": "<p><b>Answer.</b> Its state vector accumulates an energy-dependent phase, while probabilities for time-independent observables remain stationary.</p>"
+   },
+   {
+    "body": "<p><b>Question.</b> What is operationally objective about quantum probability?</p>",
+    "heading": "Concept Check 8",
+    "kind": "check",
+    "answer": "<p><b>Answer.</b> A specified preparation and apparatus yield reproducible statistical predictions independent of an observer's personal awareness.</p>"
+   }
+  ]
+ },
+ {
+  "id": "review",
+  "title": "Review and reference",
+  "page": 29,
+  "groups": [
+   {
+    "body": "<p>A plane wave is not a little classical ripple carrying fractionated charge, and <i>|ψ|<sup>2</sup></i> is not the whole state because it omits phase. Position and momentum distributions are Fourier-related state descriptions, not noisy readouts of two hidden sharp values. A Bragg peak is a coherent lattice sum rather than proof of reflection from one known plane. Atomic stability is not an uncertainty force holding an orbit up; localization raises kinetic energy. An energy level is an eigenvalue, not a circular track, and a stationary state still accumulates phase. Finally, apparatus context is physical and objective; it does not make predictions depend on a person's awareness.</p>",
+    "heading": "Misconception repair across the chapter",
+    "kind": "alert"
+   },
+   {
+    "body": "<p>Temporal and spatial phase rates encode energy and momentum through Planck's constant. Localized particles require wave packets, and the Fourier relation between packet position and momentum produces uncertainty. Periodic crystals coherently select reciprocal-lattice momentum transfer, yielding Bragg peaks made of localized scattering events. Confinement kinetic energy prevents Coulomb collapse and sets the atomic length scale. Bound-state boundary conditions generate discrete energies, while their differences set transition and beat frequencies. These results are operationally precise even though different interpretations may attach different stories to the quantum state.</p>",
+    "heading": "Chapter summary",
+    "major": true
+   },
+   {
+    "body": "<ul><li><b>2-1 Probability wave amplitudes:</b> <i>ψ(</i> <b><i>r</i></b> <i>,t)=A e<sup>i(ω t-</sup></i> <b><i><sup>k</sup></i></b> <i><sup>·</sup></i> <b><i><sup>r</sup></i></b> <i><sup>)</sup>, E=</i>ℏ<i>ω,</i> <b><i>p</i></b> <i>=</i>ℏ <b><i>k</i></b> <i>, P(</i> <b><i>r</i></b> <i>,t)=|ψ|<sup>2</sup></i></li><li><b>2-2 Measurement of position and momentum:</b> <i>ψ(x)=(1)/(√(2π))∫ a(k)e<sup>−ikx</sup> dk, Δ x Δ k≥½, Δ x Δ p≥(</i>ℏ<i>)/(2)</i></li><li><b>2-3 Crystal diffraction:</b> <i>2dsinθ=nλ,</i> <b><i>q</i></b> <i>=</i> <b><i>k</i></b><i><sub>f</sub>-</i> <b><i>k</i></b><i><sub>i</sub>=</i> <b><i>G</i></b> <i>, Δ</i> <b><i>p</i></b> <i>=</i>ℏ <b><i>G</i></b></li><li><b>2-4 The size of an atom:</b> <i>E(a)~(</i>ℏ<i><sup>2</sup>)/(2ma<sup>2</sup>)-(e<sup>2</sup>)/(4πε<sub>0</sub>a), a<sub>0</sub>=(4πε<sub>0</sub></i>ℏ<i><sup>2</sup>)/(me<sup>2</sup>)</i></li><li><b>2-5 Energy levels:</b> <i>H|n</i>⟩<i>=E<sub>n</sub>|n</i>⟩<i>, |n,t</i>⟩<i>=e<sup>−iE</sup><sub>n</sub><sup>t/</sup></i><sup>ℏ</sup><i>|n</i>⟩<i>, ω<sub>fi</sub><sup>signed</sup>=(E<sub>f</sub>-E<sub>i</sub>)/(</i>ℏ<i>)</i></li><li><b>2-6 Philosophical implications:</b> <i>P(a|P,M)=|</i>⟨ <i>a|ψ<sub>P</sub></i>⟩<i>|<sup>2</sup>, Σ<sub>a</sub> P(a|P,M)=1</i></li></ul>",
+    "heading": "Formula sheet",
+    "major": true
+   },
+   {
+    "body": "<ul><li><b>Plane wave.</b> An ideal definite-wave-vector amplitude with uniform position probability over infinite space.</li><li><b>Wave packet.</b> A superposition of wave vectors producing a localized probability amplitude.</li><li><b>Wave vector.</b> The spatial phase-gradient vector <b><i>k</i></b>, related to momentum by <b><i>p</i></b> <i>=</i>ℏ <b><i>k</i></b>.</li><li><b>Angular frequency.</b> Temporal phase rate <i>ω</i>, related to energy by <i>E=</i>ℏ<i>ω</i>.</li><li><b>Fourier transform.</b> The unitary change between position and wave-number amplitude representations.</li><li><b>Group velocity.</b> The packet-envelope velocity <i>dω/dk</i>.</li><li><b>Bragg condition.</b> The constructive-interference relation <i>2dsinθ=nλ</i>.</li><li><b>Reciprocal lattice.</b> The set of wave vectors compatible with crystal translational periodicity.</li><li><b>Structure factor.</b> The coherent amplitude sum from the basis inside one unit cell.</li><li><b>Bohr radius.</b> The natural hydrogenic length <i>4πε<sub>0</sub></i>ℏ<i><sup>2</sup>/(me<sup>2</sup>)</i>.</li><li><b>Energy eigenstate.</b> A state satisfying <i>H|n</i>⟩<i>=E<sub>n</sub>|n</i>⟩.</li><li><b>Stationary state.</b> An energy eigenstate whose time dependence is a global phase for time-independent measurements.</li><li><b>Bound state.</b> A normalizable localized energy eigenstate, usually below a continuum threshold.</li><li><b>Complementarity.</b> The operational tradeoff between experimental arrangements revealing incompatible aspects such as path and phase.</li><li><b>Instrument response.</b> The conditional distribution mapping a true system event into a recorded outcome.</li></ul>",
+    "heading": "Glossary",
+    "major": true
+   }
+  ]
+ }
+]);

@@ -1,0 +1,413 @@
+Feynman.add('3-08', 'lessons', [
+ {
+  "id": "1",
+  "title": "Amplitudes and vectors",
+  "page": 3,
+  "groups": [
+   {
+    "body": "<p>How can every transition amplitude be represented geometrically while preserving the essential order and complex conjugation of quantum amplitudes?</p>"
+   },
+   {
+    "body": "<p>Represent a pure preparation by a ket in a complex inner-product space. A measurement alternative is represented by a ket or, when used as an outcome amplitude, its dual bra. Addition and scalar multiplication describe coherent superposition. The inner product is linear in the ket and conjugate-linear in the bra; this convention fixes the order of all later component formulas.</p><span class=\"fl-display\">A(\\phi \\leftarrow\\psi )=\\langle \\phi |\\psi \\rangle ,\\quad\\langle \\psi |\\phi \\rangle =\\langle \\phi |\\psi \\rangle ^*,\\quad\\langle \\psi |\\psi \\rangle =1</span>",
+    "heading": "Building the model"
+   },
+   {
+    "body": "<p>Choose any orthonormal set and view the amplitudes as components of one abstract vector. Reversing source and destination reverses bra and ket, so the amplitude is conjugated rather than generally unchanged. Sesquilinearity follows from the demand that the squared length be real and nonnegative: multiplying a ket by <i>z</i> multiplies its norm expression by <i>z<sup>*</sup>z</i>. Orthogonal states have zero inner product and are perfectly distinguishable within the stated measurement. The Born probability for a normalized outcome is the squared modulus of the corresponding projection.</p><p><b>Reasoning audit for Amplitudes and vectors.</b> Rebuild the argument around its controlling question: How can every transition amplitude be represented geometrically while preserving the essential order and complex conjugation of quantum amplitudes? Name the prepared state or model space, identify the mathematical quantity that is propagated, and locate the first step at which an observable probability is formed. If alternatives contribute to one detector event, state whether a physical record distinguishes them before choosing amplitude or probability addition. Finally identify the approximation in the displayed derivation whose removal would change the prediction.</p>",
+    "heading": "Derivation"
+   },
+   {
+    "body": "<p>The state vector is not an arrow in ordinary three-dimensional space. It is an abstract carrier of all amplitudes relative to a chosen complete set of alternatives. Its ray, rather than one phase-labelled vector, represents the physical pure state: multiplying by one global phase leaves every transition probability unchanged. Relative phases remain physical because they alter projections after components are recombined.</p><p><b>Operational reading.</b> In Amplitudes and vectors, the preparation licenses a particular state, basis, or Hamiltonian; the evolution rule turns it into amplitudes for specified final events; and repeated detector counts test their absolute squares. Keep those three layers distinct. The practical destination of this section is Complex state vectors organize polarization, spin, molecular levels, interferometers, quantum information, and every basis-dependent amplitude table. That application is meaningful only when the state description and the actual measurement basis are both stated.</p>",
+    "heading": "What we can measure"
+   },
+   {
+    "body": "<p>A normalized state has unit self-overlap. The reversed overlap is the complex conjugate. Cauchy-Schwarz keeps every normalized transition probability at most one. Orthogonal vectors give zero probability. If both states receive the same unit phase, the probability is unchanged.</p><p><b>Targeted audit.</b> For Amplitudes and vectors, carry out the checks above before trusting the interpretation. In addition, verify that every complex phase enters only through a convention-invariant combination, every reported probability is normalized, and every dimensional quantity has the stated units. Then take one simple limit suggested by the model and confirm that the equation approaches the expected special case. This guards directly against the section's characteristic error: The expression ⟨<i>φ|ψ</i>⟩ is not an ordinary real dot product. Exchanging its arguments complex-conjugates the result, and the order records preparation versus tested outcome.</p>",
+    "heading": "Independent checks"
+   },
+   {
+    "body": "<p>A ket describes a pure state of the chosen system. Statistical mixtures require a density operator, and an open subsystem may not have its own ket after entanglement. The chosen Hilbert space can be an effective truncation rather than the complete description of nature.</p>",
+    "heading": "Domain of validity"
+   },
+   {
+    "body": "<p>The expression ⟨<i>φ|ψ</i>⟩ is not an ordinary real dot product. Exchanging its arguments complex-conjugates the result, and the order records preparation versus tested outcome.</p>",
+    "heading": "Common mistake",
+    "kind": "alert"
+   },
+   {
+    "body": "<p>Complex state vectors organize polarization, spin, molecular levels, interferometers, quantum information, and every basis-dependent amplitude table.</p><p><b>Transfer task.</b> Starting from Amplitudes and vectors, change one apparatus setting or one model parameter in this application: Complex state vectors organize polarization, spin, molecular levels, interferometers, quantum information, and every basis-dependent amplitude table. Predict first which amplitude or matrix element changes, then which probability changes, and finally which recorded frequency would reveal it. This sequence turns the section into a reusable method rather than an isolated formula.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/3-08T-05-20.webp\" alt=\"State Vectors · basis 1 · basis 2 · state vector · components · complex amplitudes · a ket is an abstract vector; basis amplitudes are its coordinates\"></button><figcaption>Complex state vectors, rays, bras, and ordered projection amplitudes.</figcaption></figure>",
+    "heading": "Applications"
+   }
+  ]
+ },
+ {
+  "id": "2",
+  "title": "Resolving state vectors",
+  "page": 5,
+  "groups": [
+   {
+    "body": "<p>How does a complete orthonormal basis turn an abstract state into components, and why do different bases describe the same physical ray?</p>"
+   },
+   {
+    "body": "<p>Let <i>|i</i>⟩ be orthonormal and complete in the relevant Hilbert space. Insert the identity between states or operators. Components <i>C<sub>i</sub>=</i>⟨ <i>i|ψ</i>⟩ depend on the basis, whereas norms, transition amplitudes, spectra, and correctly transformed predictions do not. More generally, a physical device or operator <i>A</i> is specified by matrix elements <i>A<sub>ij</sub>=</i>⟨ <i>i|A|j</i>⟩. Acting on an input <i>|φ</i>⟩ produces <i>|ψ</i>⟩<i>=A|φ</i>⟩. If a second device <i>B</i> follows <i>A</i>, the total operator is <i>BA</i>, because <i>A</i> acts first on the ket. In a continuous basis, sums become integrals and Kronecker deltas become Dirac deltas.</p><span class=\"fl-display\">I=\\sum_i|i\\rangle \\langle  i|,\\quad A=\\sum_{ij}|i\\rangle  A_{ij}\\langle  j|,\\quad|\\psi \\rangle =A|\\phi \\rangle ,\\quad\\langle \\chi |A|\\phi \\rangle =\\sum_{ij}\\langle \\chi |i\\rangle  A_{ij}\\langle  j|\\phi \\rangle ,\\quad|\\psi _\\mathrm{out}\\rangle =BA|\\phi \\rangle</span>",
+    "heading": "Building the model"
+   },
+   {
+    "body": "<p>Act with completeness on <i>|ψ</i>⟩, identify <i>C<sub>i</sub></i>, and expand the bra as ⟨<i>φ|=Σ<sub>i</sub>D<sub>i</sub><sup>*</sup></i>⟨ <i>i|</i>. Orthonormality collapses the double sum to <i>Σ<sub>i</sub>D<sub>i</sub><sup>*</sup>C<sub>i</sub></i>. For an arbitrary operator, insert one identity on each side of <i>A</i>: this gives <i>A=Σ<sub>ij</sub>|i</i>⟩ <i>A<sub>ij</sub></i>⟨ <i>j|</i> and the measurable transition amplitude ⟨<i>χ|A|φ</i>⟩<i>=Σ<sub>ij</sub></i>⟨<i>χ|i</i>⟩ <i>A<sub>ij</sub></i>⟨ <i>j|φ</i>⟩. Component multiplication reads <i>ψ<sub>i</sub>=Σ<sub>j</sub>A<sub>ij</sub>φ<sub>j</sub></i>. For two devices, first compute <i>ψ<sub>i</sub>=Σ<sub>j</sub>A<sub>ij</sub>φ<sub>j</sub></i>, then <i>η<sub>k</sub>=Σ<sub>i</sub>B<sub>ki</sub>ψ<sub>i</sub>=Σ<sub>ij</sub>B<sub>ki</sub>A<sub>ij</sub>φ<sub>j</sub></i>; hence the ordered matrix is <i>BA</i>, not <i>AB</i>. A unitary basis change <i>S</i> preserves the identity and inner products because <i>S</i><sup>†</sup> <i>S=I</i>. The same abstract ket therefore has different coordinate columns related by a unitary transformation; operators change by the corresponding similarity transformation.</p><p><b>Reasoning audit for Resolving state vectors.</b> Rebuild the argument around its controlling question: How does a complete orthonormal basis turn an abstract state into components, and why do different bases describe the same physical ray? Name the prepared state or model space, identify the mathematical quantity that is propagated, and locate the first step at which an observable probability is formed. If alternatives contribute to one detector event, state whether a physical record distinguishes them before choosing amplitude or probability addition. Finally identify the approximation in the displayed derivation whose removal would change the prediction.</p>",
+    "heading": "Derivation"
+   },
+   {
+    "body": "<p>Resolving a vector is a bookkeeping choice linked to an experimental question. A spin state convenient in a <i>z</i>-measurement basis may be inconvenient in an <i>x</i>-basis, but no new physical state has been created by rewriting it. The same matrix algebra also represents laboratory action: <i>A</i> maps an input state to an output state, while its element <i>A<sub>ij</sub></i> is an amplitude from input basis alternative <i>j</i> to output alternative <i>i</i>. Completeness is the statement that no alternative inside the model has been omitted; incompleteness can make probabilities fail to sum to one.</p><p><b>Operational reading.</b> In Resolving state vectors, the preparation licenses a particular state, basis, or Hamiltonian; the evolution rule turns it into amplitudes for specified final events; and repeated detector counts test their absolute squares. Keep those three layers distinct. The practical destination of this section is Basis resolution underlies matrix mechanics, spectral decomposition, numerical diagonalization, quantum tomography, and changes between position, momentum, spin, and molecular-orbital descriptions. That application is meaningful only when the state description and the actual measurement basis are both stated.</p>",
+    "heading": "What we can measure"
+   },
+   {
+    "body": "<p>Taking the norm gives <i>Σ<sub>i</sub>|C<sub>i</sub>|<sup>2</sup>=1</i>. Inserting the identity twice changes nothing. Under a unitary basis change the component norm is invariant. If one basis vector equals the state, its component has unit magnitude and all orthogonal components vanish.</p><p><b>Targeted audit.</b> For Resolving state vectors, carry out the checks above before trusting the interpretation. In addition, verify that every complex phase enters only through a convention-invariant combination, every reported probability is normalized, and every dimensional quantity has the stated units. Then take one simple limit suggested by the model and confirm that the equation approaches the expected special case. This guards directly against the section's characteristic error: Components are not intrinsic properties attached to a ket. They are amplitudes relative to specified basis alternatives and change when the basis changes.</p>",
+    "heading": "Independent checks"
+   },
+   {
+    "body": "<p>Finite sums apply only to finite models. Position and momentum bases involve generalized states and integrals. A truncated basis can be accurate at low energy yet miss leakage, continuum channels, or internal excitations.</p>",
+    "heading": "Domain of validity"
+   },
+   {
+    "body": "<p>Components are not intrinsic properties attached to a ket. They are amplitudes relative to specified basis alternatives and change when the basis changes.</p>",
+    "heading": "Common mistake",
+    "kind": "alert"
+   },
+   {
+    "body": "<p>Basis resolution underlies matrix mechanics, spectral decomposition, numerical diagonalization, quantum tomography, and changes between position, momentum, spin, and molecular-orbital descriptions.</p><p><b>Transfer task.</b> Starting from Resolving state vectors, change one apparatus setting or one model parameter in this application: Basis resolution underlies matrix mechanics, spectral decomposition, numerical diagonalization, quantum tomography, and changes between position, momentum, spin, and molecular-orbital descriptions. Predict first which amplitude or matrix element changes, then which probability changes, and finally which recorded frequency would reveal it. This sequence turns the section into a reusable method rather than an isolated formula.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/3-08T-07-18.webp\" alt=\"Basis Resolution · state · Resolution · sum of projections · completeness reconstructs a state from its projections on an orthonormal basis\"></button><figcaption>A complete basis resolves one abstract ket into coordinate amplitudes and reconstructs it.</figcaption></figure>",
+    "heading": "Applications"
+   }
+  ]
+ },
+ {
+  "id": "3",
+  "title": "What are the base states of the world?",
+  "page": 7,
+  "groups": [
+   {
+    "body": "<p>What determines a useful basis for a real physical problem, and does quantum mechanics prescribe one permanently privileged list of elementary alternatives?</p>"
+   },
+   {
+    "body": "<p>The abstract theory permits any complete orthonormal basis. Physics supplies a Hilbert space and Hamiltonian appropriate to the degrees of freedom and energy scale. For one electron, a useful free-particle basis can label each ket by momentum and one <i>z</i>-spin outcome, <i>|</i> <b><i>p</i></b> <i>,s<sub>z</sub></i>⟩. For many particles, a complete product description requires the joint list of all momenta and spin labels before identical-particle symmetry is enforced. One may instead use positions, field configurations, energy eigenstates, localized orbitals, or detector outcomes. Composite systems use tensor products, and identical particles require the appropriate symmetry sector.</p><span class=\"fl-display\">\\mathcal H_{AB}=\\mathcal H_A\\otimes\\mathcal H_B,\\quad|\\psi \\rangle =\\sum_{ij}C_{ij}|i\\rangle _A|j\\rangle _B,\\quad\\sum_{ij}|C_{ij}|^2=1</span>",
+    "heading": "Building the model"
+   },
+   {
+    "body": "<p>Begin with operationally distinguishable alternatives and ask whether they span every preparation relevant to the experiment. Tensor products enumerate joint alternatives for distinguishable subsystems. Thus one electron may need <b><i>p</i></b> and <i>s<sub>z</sub></i>, whereas <i>N</i> particles need amplitudes over all joint <i>(</i> <b><i>p</i></b><i><sub>1</sub>,s<sub>1</sub>;...;</i> <b><i>p</i></b><i><sub>N</sub>,s<sub>N</sub>)</i> alternatives. Coefficients that cannot factor as <i>a<sub>i</sub> b<sub>j</sub></i> describe entanglement. At different resolutions, the useful description can change. Treating a hydrogen atom as one structureless object can be adequate when available energies remain below roughly <i>10 eV</i>, near the first electronic excitation scale, and the atom stays in its ground internal state. The same one-object basis misses excitation, ionization, and internal transition amplitudes once that scale is approached. A rigid molecule similarly requires rotational, vibrational, electronic, nuclear, and field states at higher energy. Quantum field theory ultimately treats variable particle number and field modes, so a fixed few-particle basis is an approximation.</p><p><b>Reasoning audit for What are the base states of the world?.</b> Rebuild the argument around its controlling question: What determines a useful basis for a real physical problem, and does quantum mechanics prescribe one permanently privileged list of elementary alternatives? Name the prepared state or model space, identify the mathematical quantity that is propagated, and locate the first step at which an observable probability is formed. If alternatives contribute to one detector event, state whether a physical record distinguishes them before choosing amplitude or probability addition. Finally identify the approximation in the displayed derivation whose removal would change the prediction.</p>",
+    "heading": "Derivation"
+   },
+   {
+    "body": "<p>There is no universal basis printed on nature independent of the question. An energy basis makes stationary evolution simple; a position-like basis makes localization and detector geometry simple. A basis is not an assertion that all its labels possess definite values before measurement. It is a coordinate frame for amplitudes and, when tied to apparatus, a set of distinguishable outcomes.</p><p><b>Operational reading.</b> In What are the base states of the world?, the preparation licenses a particular state, basis, or Hamiltonian; the evolution rule turns it into amplitudes for specified final events; and repeated detector counts test their absolute squares. Keep those three layers distinct. The practical destination of this section is Model-space choice controls atomic structure, molecular chemistry, condensed-matter approximations, quantum-field calculations, and scalable quantum simulation. That application is meaningful only when the state description and the actual measurement basis are both stated.</p>",
+    "heading": "What we can measure"
+   },
+   {
+    "body": "<p>Count dimensions under tensor products. Verify normalization over every retained joint alternative. For an electron basis, check that both momentum and spin labels are summed or integrated. For a ground-state hydrogen truncation, compare every perturbation, collision energy, and drive frequency with the roughly <i>10 eV</i> internal-excitation scale. Test whether a proposed state factors; if it does not, subsystem amplitudes cannot replace the joint state. Increase the basis and confirm low-energy predictions converge.</p><p><b>Targeted audit.</b> For What are the base states of the world?, carry out the checks above before trusting the interpretation. In addition, verify that every complex phase enters only through a convention-invariant combination, every reported probability is normalized, and every dimensional quantity has the stated units. Then take one simple limit suggested by the model and confirm that the equation approaches the expected special case. This guards directly against the section's characteristic error: Choosing a basis does not force the system to be secretly in one basis vector. A superposition is a legitimate state, and another basis can represent that same state with a different list of amplitudes.</p>",
+    "heading": "Independent checks"
+   },
+   {
+    "body": "<p>Effective degrees of freedom fail when omitted excitations become accessible. Relativistic interactions may change particle number. Gauge constraints and identical-particle symmetrization mean that naive tensor-product labels can overcount physical states. A further scientific uncertainty remains: a particle treated as fundamental at present resolution might possess internal structure revealed at a higher energy scale. Quantum mechanics tells us how to build amplitudes after the state space is chosen; experiment decides whether that choice remains adequate.</p>",
+    "heading": "Domain of validity"
+   },
+   {
+    "body": "<p>Choosing a basis does not force the system to be secretly in one basis vector. A superposition is a legitimate state, and another basis can represent that same state with a different list of amplitudes.</p>",
+    "heading": "Common mistake",
+    "kind": "alert"
+   },
+   {
+    "body": "<p>Model-space choice controls atomic structure, molecular chemistry, condensed-matter approximations, quantum-field calculations, and scalable quantum simulation.</p><p><b>Transfer task.</b> Starting from What are the base states of the world?, change one apparatus setting or one model parameter in this application: Model-space choice controls atomic structure, molecular chemistry, condensed-matter approximations, quantum-field calculations, and scalable quantum simulation. Predict first which amplitude or matrix element changes, then which probability changes, and finally which recorded frequency would reveal it. This sequence turns the section into a reusable method rather than an isolated formula.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/3-08T-09-17.webp\" alt=\"Base States World · world state · particles fields apparatus · configuration occupation outcome · a useful basis is a complete list of mutually exclusive alternatives\"></button><figcaption>Useful bases change with degrees of freedom, energy scale, and experimental question.</figcaption></figure>",
+    "heading": "Applications"
+   }
+  ]
+ },
+ {
+  "id": "4",
+  "title": "How states change with time",
+  "page": 9,
+  "groups": [
+   {
+    "body": "<p>What structural rule connects amplitudes at different times, and how do composition and probability conservation constrain that rule?</p>"
+   },
+   {
+    "body": "<p>For an isolated system let <i>U(t<sub>2</sub>,t<sub>1</sub>)</i> map the state at <i>t<sub>1</sub></i> to the state at <i>t<sub>2</sub></i>. Successive evolution composes in chronological order. Reversibility and norm conservation make <i>U</i> unitary. A time-independent Hamiltonian generates a one-parameter unitary group; a time-dependent Hamiltonian requires time ordering but retains composition.</p><span class=\"fl-display\">|\\psi (t_2)\\rangle =U(t_2,t_1)|\\psi (t_1)\\rangle ,\\quad U(t_3,t_1)=U(t_3,t_2)U(t_2,t_1),\\quad U^\\dagger  U=I</span>",
+    "heading": "Building the model"
+   },
+   {
+    "body": "<p>Resolve both endpoint states in bases and regard <i>U<sub>ij</sub>=</i>⟨ <i>i|U|j</i>⟩ as transition amplitudes. Inserting completeness at an intermediate time sums products of amplitudes over indistinguishable intermediate alternatives and yields the composition law. Conservation of every inner product gives unitarity. For a time-independent generator, repeated short steps exponentiate to <i>U(t)=e<sup>−iHt/</sup></i><sup>ℏ</sup>. The inverse is <i>U(t<sub>1</sub>,t<sub>2</sub>)=U(t<sub>2</sub>,t<sub>1</sub>)</i><sup>†</sup>.</p><p><b>Reasoning audit for How states change with time.</b> Rebuild the argument around its controlling question: What structural rule connects amplitudes at different times, and how do composition and probability conservation constrain that rule? Name the prepared state or model space, identify the mathematical quantity that is propagated, and locate the first step at which an observable probability is formed. If alternatives contribute to one detector event, state whether a physical record distinguishes them before choosing amplitude or probability addition. Finally identify the approximation in the displayed derivation whose removal would change the prediction.</p>",
+    "heading": "Derivation"
+   },
+   {
+    "body": "<p>Time evolution rotates state vectors in complex Hilbert space while preserving lengths and angles. Probabilities can move among basis alternatives even though the total remains one. The propagator depends on the physical Hamiltonian, not on which coordinate basis is used to display its matrix.</p><p><b>Operational reading.</b> In How states change with time, the preparation licenses a particular state, basis, or Hamiltonian; the evolution rule turns it into amplitudes for specified final events; and repeated detector counts test their absolute squares. Keep those three layers distinct. The practical destination of this section is Propagators describe gates, scattering, spectroscopy, control pulses, molecular dynamics, and the reconstruction of histories through intermediate completeness relations. That application is meaningful only when the state description and the actual measurement basis are both stated.</p>",
+    "heading": "What we can measure"
+   },
+   {
+    "body": "<p>Set the two times equal to obtain <i>I</i>. Compose three times in either grouping and obtain the same map. Apply <i>U</i><sup>†</sup> <i>U</i> to verify normalization. For <i>H=0</i>, evolution is the identity; for one energy eigenstate, it reduces to one phase.</p><p><b>Targeted audit.</b> For How states change with time, carry out the checks above before trusting the interpretation. In addition, verify that every complex phase enters only through a convention-invariant combination, every reported probability is normalized, and every dimensional quantity has the stated units. Then take one simple limit suggested by the model and confirm that the equation approaches the expected special case. This guards directly against the section's characteristic error: Unitarity does not freeze each basis probability. It preserves the total inner product while allowing coherent transfer among components.</p>",
+    "heading": "Independent checks"
+   },
+   {
+    "body": "<p>Unitary evolution applies to a closed system. A subsystem coupled to an unobserved environment may evolve nonunitarily when described alone, though the enlarged system remains unitary. Ideal instantaneous projections are a separate measurement update, not ordinary isolated propagation.</p>",
+    "heading": "Domain of validity"
+   },
+   {
+    "body": "<p>Unitarity does not freeze each basis probability. It preserves the total inner product while allowing coherent transfer among components.</p>",
+    "heading": "Common mistake",
+    "kind": "alert"
+   },
+   {
+    "body": "<p>Propagators describe gates, scattering, spectroscopy, control pulses, molecular dynamics, and the reconstruction of histories through intermediate completeness relations.</p><p><b>Transfer task.</b> Starting from How states change with time, change one apparatus setting or one model parameter in this application: Propagators describe gates, scattering, spectroscopy, control pulses, molecular dynamics, and the reconstruction of histories through intermediate completeness relations. Predict first which amplitude or matrix element changes, then which probability changes, and finally which recorded frequency would reveal it. This sequence turns the section into a reusable method rather than an isolated formula.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/3-08T-11-16.webp\" alt=\"Time Evolution · state Hamiltonian derivative new state · the Hamiltonian converts present amplitudes into their rates of change\"></button><figcaption>Unitary propagators compose through intermediate times and preserve inner products.</figcaption></figure>",
+    "heading": "Applications"
+   }
+  ]
+ },
+ {
+  "id": "5",
+  "title": "The Hamiltonian matrix",
+  "page": 11,
+  "groups": [
+   {
+    "body": "<p>How does the infinitesimal generator of time evolution become a matrix, and why must it be Hermitian for a closed system?</p>"
+   },
+   {
+    "body": "<p>Over a short interval <i>Δ t</i>, smooth evolution differs only slightly from the identity. Define <i>H</i> by the first-order change. Its matrix elements in basis <i>|i</i>⟩ couple amplitudes. Diagonal elements set local phase rates; off-diagonal elements transfer amplitude. Closed-system norm conservation requires Hermiticity.</p><span class=\"fl-display\">U_{ij}(t+\\Delta t,t)=\\delta _{ij}-\\frac i\\hbar  H_{ij}\\Delta t+O(\\Delta t^2),\\quad i\\hbar \\frac{dC_i}{dt}=\\sum_j H_{ij}C_j,\\quad H_{ij}^*=H_{ji}</span>",
+    "heading": "Building the model"
+   },
+   {
+    "body": "<p>Insert the short-time expansion into <i>C<sub>i</sub>(t+Δ t)=Σ<sub>j</sub>U<sub>ij</sub>C<sub>j</sub>(t)</i>, subtract <i>C<sub>i</sub>(t)</i>, divide by <i>Δ t</i>, and take the limit. Now evaluate <i>(d)/(dt)Σ<sub>i</sub>|C<sub>i</sub>|<sup>2</sup></i>. Cancellation for every possible state demands <i>H=H</i><sup>†</sup>. Conversely a Hermitian <i>H</i> generates unitary evolution. In a new basis <i>H'=S</i><sup>†</sup> <i>H S</i>; its entries change, but its real eigenvalues and physical transition predictions do not.</p><p><b>Reasoning audit for The Hamiltonian matrix.</b> Rebuild the argument around its controlling question: How does the infinitesimal generator of time evolution become a matrix, and why must it be Hermitian for a closed system? Name the prepared state or model space, identify the mathematical quantity that is propagated, and locate the first step at which an observable probability is formed. If alternatives contribute to one detector event, state whether a physical record distinguishes them before choosing amplitude or probability addition. Finally identify the approximation in the displayed derivation whose removal would change the prediction.</p>",
+    "heading": "Derivation"
+   },
+   {
+    "body": "<p>The Hamiltonian is both the energy observable and the time-translation generator. Matrix elements are not probabilities: an off-diagonal energy couples states, and its phase affects dynamics. Diagonalizing <i>H</i> finds stationary states; keeping a localized basis may better reveal transfer mechanisms.</p><p><b>Operational reading.</b> In The Hamiltonian matrix, the preparation licenses a particular state, basis, or Hamiltonian; the evolution rule turns it into amplitudes for specified final events; and repeated detector counts test their absolute squares. Keep those three layers distinct. The practical destination of this section is Hamiltonian matrices are the engine of coupled-level dynamics, tight-binding models, quantum chemistry, lattice physics, numerical propagation, and quantum-computing gates. That application is meaningful only when the state description and the actual measurement basis are both stated.</p>",
+    "heading": "What we can measure"
+   },
+   {
+    "body": "<p>Every <i>H<sub>ij</sub></i> has energy units. Hermiticity makes diagonal entries real and opposite off-diagonal entries complex conjugates. The derivative of total norm vanishes. Adding <i>E<sub>c</sub>I</i> contributes only a global phase. Eigenvalues of a Hermitian matrix are real.</p><p><b>Targeted audit.</b> For The Hamiltonian matrix, carry out the checks above before trusting the interpretation. In addition, verify that every complex phase enters only through a convention-invariant combination, every reported probability is normalized, and every dimensional quantity has the stated units. Then take one simple limit suggested by the model and confirm that the equation approaches the expected special case. This guards directly against the section's characteristic error: Hermitian does not mean every matrix entry is real or symmetric. In a complex basis the correct relation is <i>H<sub>ij</sub>=H<sub>ji</sub><sup>*</sup></i>.</p>",
+    "heading": "Independent checks"
+   },
+   {
+    "body": "<p>An effective non-Hermitian Hamiltonian can summarize decay after external channels are eliminated, but then norm loss has a physical interpretation and the full closed Hamiltonian remains Hermitian. Rapid time dependence may invalidate a constant-<i>H</i> exponential.</p>",
+    "heading": "Domain of validity"
+   },
+   {
+    "body": "<p>Hermitian does not mean every matrix entry is real or symmetric. In a complex basis the correct relation is <i>H<sub>ij</sub>=H<sub>ji</sub><sup>*</sup></i>.</p>",
+    "heading": "Common mistake",
+    "kind": "alert"
+   },
+   {
+    "body": "<p>Hamiltonian matrices are the engine of coupled-level dynamics, tight-binding models, quantum chemistry, lattice physics, numerical propagation, and quantum-computing gates.</p><p><b>Transfer task.</b> Starting from The Hamiltonian matrix, change one apparatus setting or one model parameter in this application: Hamiltonian matrices are the engine of coupled-level dynamics, tight-binding models, quantum chemistry, lattice physics, numerical propagation, and quantum-computing gates. Predict first which amplitude or matrix element changes, then which probability changes, and finally which recorded frequency would reveal it. This sequence turns the section into a reusable method rather than an isolated formula.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/3-08T-13-18.webp\" alt=\"Hamiltonian Matrix · Hamiltonian H · diagonal energies · Eigenstates · fixed phase modes · off-diagonal elements couple basis states; eigenvectors define stationary states\"></button><figcaption>A Hermitian Hamiltonian matrix generates infinitesimal amplitude flow.</figcaption></figure>",
+    "heading": "Applications"
+   }
+  ]
+ },
+ {
+  "id": "6",
+  "title": "The ammonia molecule",
+  "page": 13,
+  "groups": [
+   {
+    "body": "<p>How does a two-state Hamiltonian turn localized molecular configurations into stationary energy states and coherent inversion oscillations?</p>"
+   },
+   {
+    "body": "<p>Freeze translation, rotation, ordinary vibration, and electronic excitation of an ammonia molecule. Retain only two localized configurations: nitrogen on one side or the other side of the hydrogen plane. Reflection symmetry gives equal diagonal energies <i>E<sub>0</sub></i>. Choose phases so the real off-diagonal coupling is (-A) with <i>A&gt;0</i>.</p><span class=\"fl-display\">H_{11}=H_{22}=E_0,\\quad H_{12}=H_{21}=-A,\\quad |s\\rangle =\\frac{|1\\rangle +|2\\rangle }{\\sqrt2},\\quad E_s=E_0-A,\\quad|a\\rangle =\\frac{|1\\rangle -|2\\rangle }{\\sqrt2},\\quad E_a=E_0+A</span>",
+    "heading": "Building the model"
+   },
+   {
+    "body": "<p>Apply the matrix to equal and opposite component columns. The symmetric combination is lowered by <i>A</i>; the antisymmetric combination is raised by <i>A</i>. Resolve a localized initial state as <i>|1</i>⟩<i>=(|s</i>⟩<i>+|a</i>⟩<i>)/√(2)</i>, evolve the two energy phases, and recombine. One obtains <i>C<sub>1</sub>=e<sup>−iE</sup><sub>0</sub><sup>t/</sup></i><sup>ℏ</sup><i>cos(At/</i>ℏ<i>)</i> and <i>C<sub>2</sub>=i e<sup>−iE</sup><sub>0</sub><sup>t/</sup></i><sup>ℏ</sup><i>sin(At/</i>ℏ<i>)</i> for this coupling convention. The opposite state probability is therefore <i>sin<sup>2</sup>(At/</i>ℏ<i>)</i>, and the energy splitting is <i>2A</i>.</p><p><b>Reasoning audit for The ammonia molecule.</b> Rebuild the argument around its controlling question: How does a two-state Hamiltonian turn localized molecular configurations into stationary energy states and coherent inversion oscillations? Name the prepared state or model space, identify the mathematical quantity that is propagated, and locate the first step at which an observable probability is formed. If alternatives contribute to one detector event, state whether a physical record distinguishes them before choosing amplitude or probability addition. Finally identify the approximation in the displayed derivation whose removal would change the prediction.</p>",
+    "heading": "Derivation"
+   },
+   {
+    "body": "<p>A localized configuration is not stationary because the Hamiltonian transfers amplitude through the inversion barrier. Stationary states respect reflection symmetry and are delocalized across the two configurations. The common <i>E<sub>0</sub></i> controls only a global phase in this subspace, while <i>A</i> controls all observable inversion dynamics.</p><p><b>Operational reading.</b> In The ammonia molecule, the preparation licenses a particular state, basis, or Hamiltonian; the evolution rule turns it into amplitudes for specified final events; and repeated detector counts test their absolute squares. Keep those three layers distinct. The practical destination of this section is The inversion doublet supplies the conceptual foundation for the ammonia maser, molecular beam separation, driven two-level resonance, and many tunneling doublets. That application is meaningful only when the state description and the actual measurement basis are both stated.</p>",
+    "heading": "What we can measure"
+   },
+   {
+    "body": "<p>The eigenstates are orthonormal. Their energies average to <i>E<sub>0</sub></i> and split by <i>2A</i>. At <i>t=0</i>, <i>C<sub>1</sub>=1,C<sub>2</sub>=0</i>; probabilities always sum to one. Setting <i>A=0</i> freezes localized populations. Rephasing <i>|2</i>⟩ changes the sign of the displayed coupling but not observables.</p><p><b>Targeted audit.</b> For The ammonia molecule, carry out the checks above before trusting the interpretation. In addition, verify that every complex phase enters only through a convention-invariant combination, every reported probability is normalized, and every dimensional quantity has the stated units. Then take one simple limit suggested by the model and confirm that the equation approaches the expected special case. This guards directly against the section's characteristic error: The molecule is not a classical object following a definite periodic path over the barrier. The calculation predicts time-dependent probabilities from coherent energy phases; environmental localization can change that ideal behavior.</p>",
+    "heading": "Independent checks"
+   },
+   {
+    "body": "<p>Real ammonia also translates, rotates, vibrates, collides, couples to fields, and occupies many electronic and nuclear-spin states. The two-state model isolates the inversion doublet and is reliable only when other levels are energetically and dynamically irrelevant.</p>",
+    "heading": "Domain of validity"
+   },
+   {
+    "body": "<p>The molecule is not a classical object following a definite periodic path over the barrier. The calculation predicts time-dependent probabilities from coherent energy phases; environmental localization can change that ideal behavior.</p>",
+    "heading": "Common mistake",
+    "kind": "alert"
+   },
+   {
+    "body": "<p>The inversion doublet supplies the conceptual foundation for the ammonia maser, molecular beam separation, driven two-level resonance, and many tunneling doublets.</p><p><b>Transfer task.</b> Starting from The ammonia molecule, change one apparatus setting or one model parameter in this application: The inversion doublet supplies the conceptual foundation for the ammonia maser, molecular beam separation, driven two-level resonance, and many tunneling doublets. Predict first which amplitude or matrix element changes, then which probability changes, and finally which recorded frequency would reveal it. This sequence turns the section into a reusable method rather than an isolated formula.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/3-08T-15-23.webp\" alt=\"Ammonia Two State · umbrella coordinate · energy · symmetric / antisymmetric pair · tunneling between two molecular configurations creates a two-state Hamiltonian\"></button><figcaption>Localized ammonia configurations combine into split stationary states and oscillate coherently.</figcaption></figure>",
+    "heading": "Applications"
+   }
+  ]
+ },
+ {
+  "id": "examples",
+  "title": "Worked examples and concept checks",
+  "page": 15,
+  "groups": [
+   {
+    "body": "<p><b>Problem.</b> If ⟨ <i>a|b</i>⟩<i>=(1+i)/2</i>, find ⟨ <i>b|a</i>⟩.</p><p><b>Representation.</b> Use conjugate symmetry.</p><p><b>Solution.</b> ⟨ <i>b|a</i>⟩<i>=(1-i)/2</i>.</p><p><b>Physical interpretation.</b> Reversing amplitude order conjugates it.</p><p><b>Verification.</b> Both have the same modulus.</p><p><b>Extension.</b> Compare the two transition probabilities.</p><p><b>Solution audit for Reverse amplitude.</b> Use this representation: Use conjugate symmetry. Verify it independently: Both have the same modulus. Add coherent alternatives before squaring, but name the record before adding distinguishable probabilities. Preserve units and normalization. For the extension-Compare the two transition probabilities.-identify the first equation changed.</p>",
+    "heading": "Worked Example 1 - Reverse amplitude",
+    "kind": "example"
+   },
+   {
+    "body": "<p><b>Problem.</b> Normalize the column <i>(1,i)<sup>T</sup></i>.</p><p><b>Representation.</b> Compute its Hermitian norm.</p><p><b>Solution.</b> <i>|ψ</i>⟩<i>=(1,i)<sup>T</sup>/√(2)</i>.</p><p><b>Physical interpretation.</b> The bra contains ((1,-i)).</p><p><b>Verification.</b> <i>(1+1)/2=1</i>.</p><p><b>Extension.</b> Multiply by a global phase.</p><p><b>Solution audit for Normalize a two-component ket.</b> Use this representation: Compute its Hermitian norm. Verify it independently: <i>(1+1)/2=1</i>. Add coherent alternatives before squaring, but name the record before adding distinguishable probabilities. Preserve units and normalization. For the extension-Multiply by a global phase.-identify the first equation changed.</p>",
+    "heading": "Worked Example 2 - Normalize a two-component ket",
+    "kind": "example"
+   },
+   {
+    "body": "<p><b>Problem.</b> Expand <i>|ψ</i>⟩ in an orthonormal basis.</p><p><b>Representation.</b> Insert the identity.</p><p><b>Solution.</b> <i>|ψ</i>⟩<i>=Σ<sub>i</sub>|i</i>⟩⟨ <i>i|ψ</i>⟩.</p><p><b>Physical interpretation.</b> Components are projection amplitudes.</p><p><b>Verification.</b> Project back onto one basis bra.</p><p><b>Extension.</b> Replace the sum by a position integral.</p><p><b>Solution audit for Resolve with completeness.</b> Use this representation: Insert the identity. Verify it independently: Project back onto one basis bra. Add coherent alternatives before squaring, but name the record before adding distinguishable probabilities. Preserve units and normalization. For the extension-Replace the sum by a position integral.-identify the first equation changed.</p>",
+    "heading": "Worked Example 3 - Resolve with completeness",
+    "kind": "example"
+   },
+   {
+    "body": "<p><b>Problem.</b> For <i>C=(1,i)/√(2)</i> and <i>D=(1,1)/√(2)</i>, find ⟨ <i>D|C</i>⟩.</p><p><b>Representation.</b> Conjugate components of the first vector.</p><p><b>Solution.</b> ⟨ <i>D|C</i>⟩<i>=(1+i)/2</i>.</p><p><b>Physical interpretation.</b> The order determines which column is conjugated.</p><p><b>Verification.</b> Its probability is (1/2).</p><p><b>Extension.</b> Reverse the order.</p><p><b>Solution audit for Complex inner product.</b> Use this representation: Conjugate components of the first vector. Verify it independently: Its probability is (1/2). Add coherent alternatives before squaring, but name the record before adding distinguishable probabilities. Preserve units and normalization. For the extension-Reverse the order.-identify the first equation changed.</p>",
+    "heading": "Worked Example 4 - Complex inner product",
+    "kind": "example"
+   },
+   {
+    "body": "<p><b>Problem.</b> A unitary matrix <i>S</i> changes coordinates. Show the norm is unchanged.</p><p><b>Representation.</b> Insert <i>S</i><sup>†</sup> <i>S=I</i>.</p><p><b>Solution.</b> <i>(SC)</i><sup>†</sup><i>(SC)=C</i><sup>†</sup> <i>C</i>.</p><p><b>Physical interpretation.</b> Coordinates change but the ray does not.</p><p><b>Verification.</b> No assumption about real entries was used.</p><p><b>Extension.</b> Transform an operator consistently.</p><p><b>Solution audit for Basis rotation.</b> Use this representation: Insert <i>S</i><sup>†</sup> <i>S=I</i>. Verify it independently: No assumption about real entries was used. Add coherent alternatives before squaring, but name the record before adding distinguishable probabilities. Preserve units and normalization. For the extension-Transform an operator consistently.-identify the first equation changed.</p>",
+    "heading": "Worked Example 5 - Basis rotation",
+    "kind": "example"
+   },
+   {
+    "body": "<p><b>Problem.</b> A device <i>A</i> is followed by <i>B</i>. Express <i>A</i> from its matrix elements and derive the amplitude for input <i>|φ</i>⟩ to reach output <i>|χ</i>⟩.</p><p><b>Representation.</b> Insert completeness on both sides of <i>A</i>, then propagate the intermediate column through <i>B</i>.</p><p><b>Solution.</b> <i>A=Σ<sub>ij</sub>|i</i>⟩ <i>A<sub>ij</sub></i>⟨ <i>j|</i>, ⟨<i>χ|A|φ</i>⟩<i>=Σ<sub>ij</sub></i>⟨<i>χ|i</i>⟩ <i>A<sub>ij</sub></i>⟨ <i>j|φ</i>⟩, and the serial output is <i>|ψ<sub>out</sub></i>⟩<i>=BA|φ</i>⟩.</p><p><b>Physical interpretation.</b> Matrix multiplication is the amplitude sum over complete intermediate alternatives, and the rightmost device acts first.</p><p><b>Verification.</b> Setting <i>B=I</i> restores <i>A|φ</i>⟩; component dimensions and indices match.</p><p><b>Extension.</b> Store an intermediate outcome and compare coherent with conditional statistics.</p><p><b>Solution audit for Operator reconstruction and serial devices.</b> Use this representation: Insert completeness on both sides of <i>A</i>, then propagate the intermediate column through <i>B</i>. Verify it independently: Setting <i>B=I</i> restores <i>A|φ</i>⟩; component dimensions and indices match. Add coherent alternatives before squaring, but name the record before adding distinguishable probabilities. Preserve units and normalization. For the extension-Store an intermediate outcome and compare coherent with conditional statistics.-identify the first equation changed.</p>",
+    "heading": "Worked Example 6 - Operator reconstruction and serial devices",
+    "kind": "example"
+   },
+   {
+    "body": "<p><b>Problem.</b> A two-state subsystem and a three-state subsystem are combined.</p><p><b>Representation.</b> Multiply dimensions.</p><p><b>Solution.</b> The joint Hilbert space has dimension six.</p><p><b>Physical interpretation.</b> Joint alternatives require ordered pairs of labels.</p><p><b>Verification.</b> List all <i>2×3</i> pairs.</p><p><b>Extension.</b> Identify a nonfactorable joint ket.</p><p><b>Solution audit for Tensor-product counting.</b> Use this representation: Multiply dimensions. Verify it independently: List all <i>2×3</i> pairs. Add coherent alternatives before squaring, but name the record before adding distinguishable probabilities. Preserve units and normalization. For the extension-Identify a nonfactorable joint ket.-identify the first equation changed.</p>",
+    "heading": "Worked Example 7 - Tensor-product counting",
+    "kind": "example"
+   },
+   {
+    "body": "<p><b>Problem.</b> Evolution passes through an unmeasured complete intermediate basis.</p><p><b>Representation.</b> Insert completeness at the middle time.</p><p><b>Solution.</b> <i>U<sub>ij</sub>(t<sub>3</sub>,t<sub>1</sub>)=Σ<sub>k</sub>U<sub>ik</sub>(t<sub>3</sub>,t<sub>2</sub>)U<sub>kj</sub>(t<sub>2</sub>,t<sub>1</sub>)</i>.</p><p><b>Physical interpretation.</b> Intermediate amplitudes add coherently.</p><p><b>Verification.</b> For <i>t<sub>3</sub>=t<sub>2</sub></i>, the identity collapses the sum.</p><p><b>Extension.</b> Make the intermediate outcome recorded.</p><p><b>Solution audit for Propagator composition.</b> Use this representation: Insert completeness at the middle time. Verify it independently: For <i>t<sub>3</sub>=t<sub>2</sub></i>, the identity collapses the sum. Add coherent alternatives before squaring, but name the record before adding distinguishable probabilities. Preserve units and normalization. For the extension-Make the intermediate outcome recorded.-identify the first equation changed.</p>",
+    "heading": "Worked Example 8 - Propagator composition",
+    "kind": "example"
+   },
+   {
+    "body": "<p><b>Problem.</b> Extract the component equation from a short-time propagator.</p><p><b>Representation.</b> Subtract and divide by the interval.</p><p><b>Solution.</b> <i>i</i>ℏ<i>(d(C)/dt)<sub>i</sub>=Σ<sub>j</sub>H<sub>ij</sub>C<sub>j</sub></i>.</p><p><b>Physical interpretation.</b> Hamiltonian entries are amplitude-transfer rates times energy units.</p><p><b>Verification.</b> Both sides have energy times amplitude.</p><p><b>Extension.</b> Let <i>H</i> depend on time.</p><p><b>Solution audit for Short-time generator.</b> Use this representation: Subtract and divide by the interval. Verify it independently: Both sides have energy times amplitude. Add coherent alternatives before squaring, but name the record before adding distinguishable probabilities. Preserve units and normalization. For the extension-Let <i>H</i> depend on time.-identify the first equation changed.</p>",
+    "heading": "Worked Example 9 - Short-time generator",
+    "kind": "example"
+   },
+   {
+    "body": "<p><b>Problem.</b> A matrix has <i>H<sub>12</sub>=2+i</i>. What must <i>H<sub>21</sub></i> be?</p><p><b>Representation.</b> Use <i>H<sub>21</sub>=H<sub>12</sub><sup>*</sup></i>.</p><p><b>Solution.</b> <i>H<sub>21</sub>=2-i</i>.</p><p><b>Physical interpretation.</b> Hermitian is conjugate-symmetric.</p><p><b>Verification.</b> Diagonal entries must be real.</p><p><b>Extension.</b> Show norm loss for an unmatched pair.</p><p><b>Solution audit for Hermiticity audit.</b> Use this representation: Use <i>H<sub>21</sub>=H<sub>12</sub><sup>*</sup></i>. Verify it independently: Diagonal entries must be real. Add coherent alternatives before squaring, but name the record before adding distinguishable probabilities. Preserve units and normalization. For the extension-Show norm loss for an unmatched pair.-identify the first equation changed.</p>",
+    "heading": "Worked Example 10 - Hermiticity audit",
+    "kind": "example"
+   },
+   {
+    "body": "<p><b>Problem.</b> Replace <i>H</i> by <i>H+E<sub>c</sub>I</i>.</p><p><b>Representation.</b> Factor the commuting identity exponential.</p><p><b>Solution.</b> <i>U' =e<sup>−iE</sup><sub>c</sub><sup>t/</sup></i><sup>ℏ</sup><i>U</i>.</p><p><b>Physical interpretation.</b> Only a global phase changes.</p><p><b>Verification.</b> Energy gaps are invariant.</p><p><b>Extension.</b> Offset only one basis state.</p><p><b>Solution audit for Energy offset.</b> Use this representation: Factor the commuting identity exponential. Verify it independently: Energy gaps are invariant. Add coherent alternatives before squaring, but name the record before adding distinguishable probabilities. Preserve units and normalization. For the extension-Offset only one basis state.-identify the first equation changed.</p>",
+    "heading": "Worked Example 11 - Energy offset",
+    "kind": "example"
+   },
+   {
+    "body": "<p><b>Problem.</b> Diagonalize the two-state matrix with <i>H<sub>11</sub>=H<sub>22</sub>=E<sub>0</sub></i> and <i>H<sub>12</sub>=H<sub>21</sub>=-A</i>.</p><p><b>Representation.</b> Test equal and opposite components.</p><p><b>Solution.</b> The symmetric state has <i>E<sub>0</sub>-A</i>; the antisymmetric state has <i>E<sub>0</sub>+A</i>.</p><p><b>Physical interpretation.</b> Coupling splits the localized degeneracy.</p><p><b>Verification.</b> The trace and splitting agree.</p><p><b>Extension.</b> Add unequal diagonal energies.</p><p><b>Solution audit for Ammonia eigenstates.</b> Use this representation: Test equal and opposite components. Verify it independently: The trace and splitting agree. Add coherent alternatives before squaring, but name the record before adding distinguishable probabilities. Preserve units and normalization. For the extension-Add unequal diagonal energies.-identify the first equation changed.</p>",
+    "heading": "Worked Example 12 - Ammonia eigenstates",
+    "kind": "example"
+   },
+   {
+    "body": "<p><b>Problem.</b> Ammonia begins localized in state 1. Find the probability of state 2.</p><p><b>Representation.</b> Resolve into the two stationary states and recombine.</p><p><b>Solution.</b> <i>P<sub>2</sub>(t)=sin<sup>2</sup>(At/</i>ℏ<i>)</i>.</p><p><b>Physical interpretation.</b> The relative energy phase moves population between localized alternatives.</p><p><b>Verification.</b> <i>P<sub>1</sub>+P<sub>2</sub>=1</i>.</p><p><b>Extension.</b> Find the first complete transfer time.</p><p><b>Solution audit for Inversion probability.</b> Use this representation: Resolve into the two stationary states and recombine. Verify it independently: <i>P<sub>1</sub>+P<sub>2</sub>=1</i>. Add coherent alternatives before squaring, but name the record before adding distinguishable probabilities. Preserve units and normalization. For the extension-Find the first complete transfer time.-identify the first equation changed.</p>",
+    "heading": "Worked Example 13 - Inversion probability",
+    "kind": "example"
+   },
+   {
+    "body": "<p><b>Question.</b> Why is a bra coefficient conjugated?</p>",
+    "heading": "Concept Check 1",
+    "kind": "check",
+    "answer": "<p><b>Answer.</b> The inner product must produce a real nonnegative norm and be conjugate-linear in its first argument.</p>"
+   },
+   {
+    "body": "<p><b>Question.</b> What physical object is unchanged by global phase?</p>",
+    "heading": "Concept Check 2",
+    "kind": "check",
+    "answer": "<p><b>Answer.</b> The ray and every probability or expectation value are unchanged.</p>"
+   },
+   {
+    "body": "<p><b>Question.</b> What does completeness guarantee?</p>",
+    "heading": "Concept Check 3",
+    "kind": "check",
+    "answer": "<p><b>Answer.</b> Every state in the chosen model can be reconstructed from its basis projections.</p>"
+   },
+   {
+    "body": "<p><b>Question.</b> How do two apparatus operators compose when <i>A</i> acts before <i>B</i>?</p>",
+    "heading": "Concept Check 4",
+    "kind": "check",
+    "answer": "<p><b>Answer.</b> The total map is <i>BA</i>; inserting completeness shows that its matrix elements sum the products <i>B<sub>ki</sub>A<sub>ij</sub></i> over intermediate alternatives.</p>"
+   },
+   {
+    "body": "<p><b>Question.</b> Can a basis component be called an intrinsic probability?</p>",
+    "heading": "Concept Check 5",
+    "kind": "check",
+    "answer": "<p><b>Answer.</b> No; its modulus squared is a probability only for the measurement tied to that basis.</p>"
+   },
+   {
+    "body": "<p><b>Question.</b> What makes isolated evolution unitary?</p>",
+    "heading": "Concept Check 6",
+    "kind": "check",
+    "answer": "<p><b>Answer.</b> Linearity together with preservation of all inner products and total probability.</p>"
+   },
+   {
+    "body": "<p><b>Question.</b> Why is a closed Hamiltonian Hermitian?</p>",
+    "heading": "Concept Check 7",
+    "kind": "check",
+    "answer": "<p><b>Answer.</b> Hermiticity is precisely what makes the infinitesimal evolution preserve norm for every state.</p>"
+   },
+   {
+    "body": "<p><b>Question.</b> Which ammonia states are stationary?</p>",
+    "heading": "Concept Check 8",
+    "kind": "check",
+    "answer": "<p><b>Answer.</b> The symmetric and antisymmetric superpositions, not the two localized configurations.</p>"
+   },
+   {
+    "body": "<p><b>Question.</b> What sets the ammonia inversion frequency?</p>",
+    "heading": "Concept Check 9",
+    "kind": "check",
+    "answer": "<p><b>Answer.</b> The energy gap <i>2A</i>, so the relative phase rate is <i>2A/</i>ℏ.</p>"
+   }
+  ]
+ },
+ {
+  "id": "review",
+  "title": "Review and reference",
+  "page": 28,
+  "groups": [
+   {
+    "body": "<p>A complex Hilbert-space inner product is not an ordinary real dot product: reversing its arguments conjugates it, and bra components carry stars. A ket is not its coordinate column, and components are not basis-independent properties. Completeness belongs to a specified model space, which may omit physically important degrees of freedom. Unitary time evolution preserves total norm but need not preserve every basis population. Hermitian matrices may contain complex off-diagonal entries; the correct condition is conjugate symmetry. A Hamiltonian element is an energy-valued amplitude coupling, not a probability. In ammonia, the localized configurations are a convenient basis but not stationary states; symmetric and antisymmetric superpositions carry energies <i>E<sub>0</sub>-/+ A</i>, and their relative phase produces the inversion probability.</p>",
+    "heading": "Common mistake",
+    "kind": "alert"
+   },
+   {
+    "body": "<p>Quantum states are rays in a complex inner-product space, with transition amplitude ⟨<i>φ|ψ</i>⟩ and ordered conjugation. A complete orthonormal basis supplies <i>I=Σ<sub>i</sub>|i</i>⟩⟨ <i>i|</i>, state components, and the inner product <i>Σ<sub>i</sub>D<sub>i</sub><sup>*</sup>C<sub>i</sub></i>; unitary basis changes preserve physical predictions. Physical scale determines an effective model space, while composite alternatives require tensor products. Closed evolution is unitary and composes in time. Its short-time form defines a Hermitian Hamiltonian and yields <i>i</i>ℏ<i>(d(C)/dt)<sub>i</sub>=Σ<sub>j</sub>H<sub>ij</sub>C<sub>j</sub></i>. For ammonia, equal localized energies and coupling (-A) give symmetric and antisymmetric energies <i>E<sub>0</sub>-A</i> and <i>E<sub>0</sub>+A</i>; a localized preparation oscillates with probabilities <i>cos<sup>2</sup>(At/</i>ℏ<i>)</i> and <i>sin<sup>2</sup>(At/</i>ℏ<i>)</i>.</p>",
+    "heading": "Chapter summary",
+    "major": true
+   },
+   {
+    "heading": "Formula sheet",
+    "kind": "part",
+    "body": ""
+   },
+   {
+    "body": "<span class=\"fl-display\">A(\\phi \\leftarrow\\psi )=\\langle \\phi |\\psi \\rangle ,\\quad\\langle \\psi |\\phi \\rangle =\\langle \\phi |\\psi \\rangle ^*,\\quad\\langle \\psi |\\psi \\rangle =1</span>",
+    "heading": "8-1 Amplitudes and vectors"
+   },
+   {
+    "body": "<span class=\"fl-display\">I=\\sum_i|i\\rangle \\langle  i|,\\quad A=\\sum_{ij}|i\\rangle  A_{ij}\\langle  j|,\\quad|\\psi \\rangle =A|\\phi \\rangle ,\\quad\\langle \\chi |A|\\phi \\rangle =\\sum_{ij}\\langle \\chi |i\\rangle  A_{ij}\\langle  j|\\phi \\rangle ,\\quad|\\psi _\\mathrm{out}\\rangle =BA|\\phi \\rangle</span>",
+    "heading": "8-2 Resolving state vectors"
+   },
+   {
+    "body": "<span class=\"fl-display\">\\mathcal H_{AB}=\\mathcal H_A\\otimes\\mathcal H_B,\\quad|\\psi \\rangle =\\sum_{ij}C_{ij}|i\\rangle _A|j\\rangle _B,\\quad\\sum_{ij}|C_{ij}|^2=1</span>",
+    "heading": "8-3 What are the base states of the world?"
+   },
+   {
+    "body": "<span class=\"fl-display\">|\\psi (t_2)\\rangle =U(t_2,t_1)|\\psi (t_1)\\rangle ,\\quad U(t_3,t_1)=U(t_3,t_2)U(t_2,t_1),\\quad U^\\dagger  U=I</span>",
+    "heading": "8-4 How states change with time"
+   },
+   {
+    "body": "<span class=\"fl-display\">U_{ij}(t+\\Delta t,t)=\\delta _{ij}-\\frac i\\hbar  H_{ij}\\Delta t+O(\\Delta t^2),\\quad i\\hbar \\frac{dC_i}{dt}=\\sum_j H_{ij}C_j,\\quad H_{ij}^*=H_{ji}</span>",
+    "heading": "8-5 The Hamiltonian matrix"
+   },
+   {
+    "body": "<span class=\"fl-display\">H_{11}=H_{22}=E_0,\\quad H_{12}=H_{21}=-A,\\quad |s\\rangle =\\frac{|1\\rangle +|2\\rangle }{\\sqrt2},\\quad E_s=E_0-A,\\quad|a\\rangle =\\frac{|1\\rangle -|2\\rangle }{\\sqrt2},\\quad E_a=E_0+A</span>",
+    "heading": "8-6 The ammonia molecule"
+   },
+   {
+    "body": "<ul><li><b>Ket.</b> State vector used for a preparation.</li><li><b>Bra.</b> Conjugate-linear dual vector used to form amplitudes.</li><li><b>Inner product.</b> Ordered complex overlap between two state vectors.</li><li><b>Ray.</b> Equivalence class of nonzero kets differing by overall phase and normalization convention.</li><li><b>Orthonormal basis.</b> Mutually orthogonal unit kets spanning the model space.</li><li><b>Completeness.</b> Identity resolution ensuring no in-model alternative is omitted.</li><li><b>Component.</b> Basis-dependent projection amplitude.</li><li><b>Unitary transformation.</b> Linear map preserving inner products.</li><li><b>Tensor product.</b> Space of joint alternatives for composite systems.</li><li><b>Entanglement.</b> Nonfactorability of a joint pure state.</li><li><b>Propagator.</b> Operator mapping states between times.</li><li><b>Hamiltonian.</b> Energy observable and generator of time translation.</li><li><b>Hermitian.</b> Equal to the conjugate transpose.</li><li><b>Diagonal element.</b> Basis-state energy contribution in a Hamiltonian matrix.</li><li><b>Off-diagonal coupling.</b> Energy-valued term transferring amplitude between basis components.</li><li><b>Inversion doublet.</b> Pair of ammonia stationary states split by tunneling.</li><li><b>Localized configuration.</b> Approximate ammonia basis state with nitrogen on one side of the hydrogen plane.</li><li><b>Effective model.</b> Restricted description valid over stated energy and coupling scales.</li></ul>",
+    "heading": "Glossary",
+    "major": true
+   }
+  ]
+ }
+]);

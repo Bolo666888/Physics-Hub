@@ -1,0 +1,674 @@
+Feynman.add('3-12', 'practice', {
+ "questions": [
+  {
+   "id": "MCQ-01",
+   "page": 4,
+   "prompt": "<p>How many amplitudes specify a general pure two-spin state before normalization and phase conventions?</p>",
+   "choices": [
+    "Two real coefficients for the entire four-dimensional complex tensor-product state.",
+    "Three probabilities only.",
+    "Four complex amplitudes.",
+    "Eight independent probabilities."
+   ]
+  },
+  {
+   "id": "MCQ-02",
+   "page": 4,
+   "prompt": "<p>In the declared basis, what does the first sign label?</p>",
+   "choices": [
+    "The proton z projection in a proton-first ordering that is not used in this chapter.",
+    "Total spin only.",
+    "Orbital angular momentum.",
+    "The electron z projection."
+   ]
+  },
+  {
+   "id": "MCQ-03",
+   "page": 4,
+   "prompt": "<p>What operator represents electron x spin on the product space?</p>",
+   "choices": [
+    "<i>σ<sub>x</sub></i> ⊗ <i>I</i>",
+    "<i>I</i> ⊗ <i>σ<sub>x</sub></i>",
+    "<i>σ<sub>x</sub>+I</i>",
+    "<i>σ<sub>x</sub>σ<sub>z</sub></i> on one factor"
+   ]
+  },
+  {
+   "id": "MCQ-04",
+   "page": 4,
+   "prompt": "<p>Do electron and proton spin operators commute with each other?</p>",
+   "choices": [
+    "No, because every pair of Pauli-labelled operators is assumed to anticommute even on separate tensor factors.",
+    "Only at zero field.",
+    "Only in the singlet.",
+    "Yes, when they act on different tensor factors."
+   ]
+  },
+  {
+   "id": "MCQ-05",
+   "page": 5,
+   "prompt": "<p>Which zero-field interaction is rotationally invariant?</p>",
+   "choices": [
+    "The one-axis term <i>Aσ<sub>ez</sub></i>, which selects z before any magnetic field is applied.",
+    "<i>Aσ<sub>ex</sub></i> alone",
+    "A basis-dependent probability table.",
+    "<i>A</i> <b><i>σ</i></b><i><sub>e</sub>·</i> <b><i>σ</i></b><i><sub>p</sub></i>"
+   ]
+  },
+  {
+   "id": "MCQ-06",
+   "page": 5,
+   "prompt": "<p>For the hydrogen Hamiltonian with positive coupling A, what is the zero-field energy of each triplet state?</p>",
+   "choices": [
+    "<i>A</i>",
+    "<i>-3A</i>, the antisymmetric singlet eigenvalue rather than a triplet energy.",
+    "<i>2A</i>",
+    "<i>0</i>"
+   ]
+  },
+  {
+   "id": "MCQ-07",
+   "page": 5,
+   "prompt": "<p>What is the zero-field hyperfine gap?</p>",
+   "choices": [
+    "<i>A</i>, which is one level's absolute energy rather than the triplet-singlet difference.",
+    "<i>4A</i>",
+    "<i>2A</i>",
+    "<i>6A</i>"
+   ]
+  },
+  {
+   "id": "MCQ-08",
+   "page": 5,
+   "prompt": "<p>Which middle combination belongs to the triplet?</p>",
+   "choices": [
+    "<i>(|+-</i>⟩<i>+|-+</i>⟩<i>)/√(2)</i>",
+    "<i>(|+-</i>⟩<i>-|-+</i>⟩<i>)/√(2)</i>",
+    "<i>|+-</i>⟩ alone",
+    "<i>(|++</i>⟩<i>-|--</i>⟩<i>)/2</i>"
+   ]
+  },
+  {
+   "id": "MCQ-09",
+   "page": 5,
+   "prompt": "<p>Why are the hydrogen triplet states degenerate at zero magnetic field?</p>",
+   "choices": [
+    "Rotational symmetry makes different total-spin projections equivalent.",
+    "They have identical product labels.",
+    "A probability postulate forces it.",
+    "The proton has no spin."
+   ]
+  },
+  {
+   "id": "MCQ-10",
+   "page": 6,
+   "prompt": "<p>What experimental relation connects the 21-centimeter line to the gap?</p>",
+   "choices": [
+    "<i>Δ E=hλ/c</i>",
+    "<i>Δ E=c/(hλ)</i>",
+    "<i>Δ E=4λ</i>",
+    "<i>Δ E=hc/λ</i>"
+   ]
+  },
+  {
+   "id": "MCQ-11",
+   "page": 6,
+   "prompt": "<p>Which states remain unmixed by the hyperfine interaction plus a z field?</p>",
+   "choices": [
+    "Only the two antiparallel products.",
+    "No state at all.",
+    "Every arbitrary superposition.",
+    "The two parallel product states."
+   ]
+  },
+  {
+   "id": "MCQ-12",
+   "page": 6,
+   "prompt": "<p>Why must the electron and proton Zeeman terms have carefully tracked signs?</p>",
+   "choices": [
+    "Hermiticity demands equal positive signs.",
+    "Their magnetic moments have different charge and magnitude conventions.",
+    "Both particles are electrically neutral.",
+    "Signs never affect eigenvectors."
+   ]
+  },
+  {
+   "id": "MCQ-13",
+   "page": 6,
+   "prompt": "<p>What causes the mixed zero-projection levels to avoid crossing?</p>",
+   "choices": [
+    "The choice of graph paper.",
+    "Normalization of energies.",
+    "The nonzero off-diagonal hyperfine coupling.",
+    "A vanishing interaction."
+   ]
+  },
+  {
+   "id": "MCQ-14",
+   "page": 6,
+   "prompt": "<p>What is the leading weak-field behavior of the mixed pair?</p>",
+   "choices": [
+    "Opposite quadratic shifts about their zero-field values.",
+    "Identical linear shifts.",
+    "No shift to every order.",
+    "Exponential decay."
+   ]
+  },
+  {
+   "id": "MCQ-15",
+   "page": 7,
+   "prompt": "<p>What happens to the mixed eigenstates at very strong field?</p>",
+   "choices": [
+    "They become the same normalized ket.",
+    "They leave the four-state space.",
+    "They approach the two antiparallel product states.",
+    "They remain exactly equal mixtures."
+   ]
+  },
+  {
+   "id": "MCQ-16",
+   "page": 7,
+   "prompt": "<p>What must be done after finding a component ratio?</p>",
+   "choices": [
+    "Square the ratio and call it total probability.",
+    "Normalize the eigenvector and fix only a convenient global phase.",
+    "Set both components to one.",
+    "Discard the smaller component unconditionally."
+   ]
+  },
+  {
+   "id": "MCQ-17",
+   "page": 7,
+   "prompt": "<p>How should levels be labeled through an avoided crossing?</p>",
+   "choices": [
+    "By swapping labels randomly at the closest approach.",
+    "Only by color.",
+    "By deleting the coupling.",
+    "By continuous eigenstate character or an explicit adiabatic convention."
+   ]
+  },
+  {
+   "id": "MCQ-18",
+   "page": 7,
+   "prompt": "<p>For <i>C<sub>2</sub>|+-</i>⟩<i>+C<sub>3</sub>|-+</i>⟩, what is electron z expectation?</p>",
+   "choices": [
+    "<i>C<sub>2</sub>+C<sub>3</sub></i>",
+    "<i>|C<sub>2</sub>|<sup>2</sup>-|C<sub>3</sub>|<sup>2</sup></i>",
+    "<i>|C<sub>2</sub>+C<sub>3</sub>|<sup>2</sup></i>",
+    "<i>1</i> for every normalized pair"
+   ]
+  },
+  {
+   "id": "MCQ-19",
+   "page": 7,
+   "prompt": "<p>What representation does the three-dimensional symmetric subspace carry under common rotations?</p>",
+   "choices": [
+    "The spin-one representation.",
+    "A second copy of spin one half.",
+    "A scalar-only representation.",
+    "No unitary representation."
+   ]
+  },
+  {
+   "id": "MCQ-20",
+   "page": 8,
+   "prompt": "<p>Why do half-angle coefficients appear in the constituent spinors?</p>",
+   "choices": [
+    "The apparatus rotates only halfway.",
+    "Probabilities require dividing every angle by two.",
+    "Spin-one-half rotations use half the physical rotation angle.",
+    "Hydrogen has half a proton."
+   ]
+  },
+  {
+   "id": "MCQ-21",
+   "page": 8,
+   "prompt": "<p>What factor multiplies the singlet under a common two-by-two spin rotation?</p>",
+   "choices": [
+    "<i>a+d</i>",
+    "<i>ab+cd</i>",
+    "<i>ad-bc</i>",
+    "<i>a<sup>2</sup>+d<sup>2</sup></i>"
+   ]
+  },
+  {
+   "id": "MCQ-22",
+   "page": 8,
+   "prompt": "<p>What happens if the two spins undergo different local rotations?</p>",
+   "choices": [
+    "Singlet and triplet sectors can mix.",
+    "The singlet must remain unchanged.",
+    "The four-dimensional space collapses.",
+    "All rotations commute."
+   ]
+  },
+  {
+   "id": "MCQ-23",
+   "page": 8,
+   "prompt": "<p>Does a level diagram alone determine spectral intensity?</p>",
+   "choices": [
+    "Yes, every gap gives an equally bright line.",
+    "No; transition matrix elements and populations are also needed.",
+    "No transition can ever occur.",
+    "Intensity equals the energy label."
+   ]
+  },
+  {
+   "id": "MCQ-24",
+   "page": 8,
+   "prompt": "<p>What is invariant under a consistent change of product-basis order?</p>",
+   "choices": [
+    "The literal row number of every component.",
+    "The printed matrix without permutation.",
+    "Energies and physical probabilities.",
+    "The meaning of electron and proton labels."
+   ]
+  },
+  {
+   "id": "MCQ-25",
+   "page": 9,
+   "prompt": "<p>Which check catches a lost factor of two in the hyperfine flip coupling?</p>",
+   "choices": [
+    "Ignoring both transverse terms.",
+    "Applying the x and y terms explicitly to an antiparallel product state.",
+    "Looking only at matrix trace.",
+    "Assuming the desired gap."
+   ]
+  },
+  {
+   "id": "MCQ-26",
+   "page": 9,
+   "prompt": "<p>If one spin is fixed in a known state, how many independent amplitudes remain for the other?</p>",
+   "choices": [
+    "Four unrelated probabilities.",
+    "Two complex amplitudes before normalization and global phase.",
+    "One amplitude with no phase.",
+    "Six complex amplitudes."
+   ]
+  },
+  {
+   "id": "MCQ-27",
+   "page": 9,
+   "prompt": "<p>If the basis convention is reversed, what must happen to the matrix?</p>",
+   "choices": [
+    "Rows and columns must be permuted consistently.",
+    "Only eigenvalues change sign.",
+    "Nothing at all changes in its printed entries.",
+    "The matrix becomes non-Hermitian."
+   ]
+  },
+  {
+   "id": "MCQ-28",
+   "page": 9,
+   "prompt": "<p>What operator represents proton x spin?</p>",
+   "choices": [
+    "<i>σ<sub>x</sub></i> ⊗ <i>I</i>",
+    "<i>I</i> ⊗ <i>I</i>",
+    "<i>I</i> ⊗ <i>σ<sub>x</sub></i>",
+    "<i>σ<sub>z</sub></i> ⊗ <i>σ<sub>z</sub></i>"
+   ]
+  },
+  {
+   "id": "MCQ-29",
+   "page": 9,
+   "prompt": "<p>Do electron x and electron y operators commute?</p>",
+   "choices": [
+    "Yes, because both concern the electron.",
+    "No; their Pauli commutator is nonzero.",
+    "Only in a strong field.",
+    "They are identical operators."
+   ]
+  },
+  {
+   "id": "MCQ-30",
+   "page": 10,
+   "prompt": "<p>What happens if only a z product is retained?</p>",
+   "choices": [
+    "Rotational symmetry is broken by selecting z.",
+    "The model becomes more rotationally invariant.",
+    "All four energies remain necessarily degenerate.",
+    "The tensor-product space disappears."
+   ]
+  },
+  {
+   "id": "MCQ-31",
+   "page": 10,
+   "prompt": "<p>For the same hydrogen Hamiltonian, what is the singlet energy?</p>",
+   "choices": [
+    "<i>A</i>",
+    "<i>-3A</i>",
+    "<i>-A</i>",
+    "<i>3A</i>"
+   ]
+  },
+  {
+   "id": "MCQ-32",
+   "page": 10,
+   "prompt": "<p>If A doubles, what happens to the transition frequency?</p>",
+   "choices": [
+    "It halves.",
+    "It doubles.",
+    "It remains unchanged.",
+    "It becomes imaginary."
+   ]
+  },
+  {
+   "id": "MCQ-33",
+   "page": 10,
+   "prompt": "<p>Which middle combination is the singlet?</p>",
+   "choices": [
+    "<i>(|+-</i>⟩<i>+|-+</i>⟩<i>)/√(2)</i>",
+    "<i>|++</i>⟩",
+    "An incoherent mixture.",
+    "<i>(|+-</i>⟩<i>-|-+</i>⟩<i>)/√(2)</i>"
+   ]
+  },
+  {
+   "id": "MCQ-34",
+   "page": 10,
+   "prompt": "<p>What removes the zero-field hydrogen triplet degeneracy?</p>",
+   "choices": [
+    "An external magnetic field selects an axis.",
+    "Normalization alone.",
+    "Relabeling the basis.",
+    "Multiplying every state by one phase."
+   ]
+  },
+  {
+   "id": "MCQ-35",
+   "page": 11,
+   "prompt": "<p>What happens to photon energy if wavelength decreases?</p>",
+   "choices": [
+    "It decreases.",
+    "It remains fixed.",
+    "It becomes a probability.",
+    "It increases."
+   ]
+  },
+  {
+   "id": "MCQ-36",
+   "page": 11,
+   "prompt": "<p>Why do the antiparallel states mix?</p>",
+   "choices": [
+    "The field destroys normalization.",
+    "The x-y hyperfine terms flip both spins while preserving total z projection.",
+    "Their total z projection differs.",
+    "The identity operator swaps them."
+   ]
+  },
+  {
+   "id": "MCQ-37",
+   "page": 11,
+   "prompt": "<p>If B reverses, what happens to each Zeeman contribution?</p>",
+   "choices": [
+    "It squares itself and stays positive.",
+    "Only A changes.",
+    "The tensor-product order reverses.",
+    "It reverses sign."
+   ]
+  },
+  {
+   "id": "MCQ-38",
+   "page": 11,
+   "prompt": "<p>If the coupling A were set to zero, what would happen?</p>",
+   "choices": [
+    "The avoided gap would grow.",
+    "All fields would vanish.",
+    "The product-state levels could cross when their diagonal energies coincide.",
+    "The Hilbert space would become one-dimensional."
+   ]
+  },
+  {
+   "id": "MCQ-39",
+   "page": 11,
+   "prompt": "<p>Why is there no first-order shift for the zero-field singlet and triplet-zero states?</p>",
+   "choices": [
+    "Their diagonal magnetic expectation vanishes.",
+    "Their energies are undefined.",
+    "They have no spin constituents.",
+    "The field is automatically zero."
+   ]
+  },
+  {
+   "id": "MCQ-40",
+   "page": 12,
+   "prompt": "<p>How large is the minority amplitude parametrically?</p>",
+   "choices": [
+    "Of order <i>μ'B/A</i> and growing",
+    "Exactly one for all fields.",
+    "An unrelated wavelength.",
+    "Of order <i>A/(μ'B)</i>."
+   ]
+  },
+  {
+   "id": "MCQ-41",
+   "page": 12,
+   "prompt": "<p>If the ratio is minus one at zero field, which state results?</p>",
+   "choices": [
+    "The symmetric triplet-zero state.",
+    "The normalized antisymmetric singlet.",
+    "A parallel product state.",
+    "An unphysical zero vector."
+   ]
+  },
+  {
+   "id": "MCQ-42",
+   "page": 12,
+   "prompt": "<p>What can a rapid sweep cause?</p>",
+   "choices": [
+    "Transitions between instantaneous eigenbranches.",
+    "Guaranteed adiabatic following.",
+    "Loss of all probability by definition.",
+    "A change in tensor-product dimension."
+   ]
+  },
+  {
+   "id": "MCQ-43",
+   "page": 12,
+   "prompt": "<p>For the hydrogen zero-projection subspace, what is the total electron-plus-proton z expectation?</p>",
+   "choices": [
+    "<i>1</i>",
+    "<i>|C<sub>2</sub>|<sup>2</sup></i>",
+    "<i>0</i>",
+    "It is undefined."
+   ]
+  },
+  {
+   "id": "MCQ-44",
+   "page": 12,
+   "prompt": "<p>What representation does the one-dimensional singlet carry?</p>",
+   "choices": [
+    "Spin two.",
+    "An unnormalized vector representation.",
+    "The rotational scalar representation.",
+    "A field-dependent dimension."
+   ]
+  },
+  {
+   "id": "MCQ-45",
+   "page": 13,
+   "prompt": "<p>Why do full-angle functions emerge in the triplet matrix?</p>",
+   "choices": [
+    "Products of two half-angle coefficients combine into full-angle relations.",
+    "The matrix ignores the constituent rotations.",
+    "An arbitrary unit conversion doubles angles.",
+    "Only probabilities are rotated."
+   ]
+  },
+  {
+   "id": "MCQ-46",
+   "page": 13,
+   "prompt": "<p>For a proper unitary spin rotation, what is the singlet multiplier <i>ad-bc</i>?</p>",
+   "choices": [
+    "<i>0</i>",
+    "<i>-3</i>",
+    "<i>1</i>",
+    "A probability larger than one."
+   ]
+  },
+  {
+   "id": "MCQ-47",
+   "page": 13,
+   "prompt": "<p>When is the spin-one triplet matrix alone sufficient?</p>",
+   "choices": [
+    "For arbitrary unrelated local controls.",
+    "Only when A is imaginary.",
+    "When normalization is ignored.",
+    "When the same spatial rotation acts on both spins and the state stays in the triplet sector."
+   ]
+  },
+  {
+   "id": "MCQ-48",
+   "page": 13,
+   "prompt": "<p>What additional ingredient selects driven transitions?</p>",
+   "choices": [
+    "Only the printed order of levels.",
+    "A global phase.",
+    "The interaction operator and its matrix elements between states.",
+    "The trace of the identity."
+   ]
+  },
+  {
+   "id": "MCQ-49",
+   "page": 13,
+   "prompt": "<p>What objects must transform when the two-spin product-basis ordering is changed?</p>",
+   "choices": [
+    "Only the printed option order.",
+    "Physical constants change numerical value.",
+    "Nothing transforms.",
+    "State coordinates, operators, and analyzer vectors."
+   ]
+  },
+  {
+   "id": "MCQ-50",
+   "page": 14,
+   "prompt": "<p>Which spectral check reveals an omitted factor of two in the hydrogen hyperfine flip coupling?</p>",
+   "choices": [
+    "Every energy would merely gain one global phase.",
+    "The derived singlet-triplet gap would fail to equal 4A.",
+    "The basis dimension would change.",
+    "No check could reveal it."
+   ]
+  },
+  {
+   "id": "FRQ-01",
+   "page": 14,
+   "title": "Tensor-product basis audit",
+   "prompt": "<p>Two spin-one-half particles are prepared with a declared electron-first ordering.</p><p><b>(a) (3 points)</b> Write the ordered basis <i>|++</i>⟩<i>,|+-</i>⟩<i>,|-+</i>⟩<i>,|--</i>⟩, and write the product-space forms of electron and proton Pauli operators.</p><p><b>(b) (3 points)</b> Using tensor-factor identities, evaluate <i>[σ<sub>e i</sub>,σ<sub>p j</sub>]</i> and <i>[σ<sub>ex</sub>,σ<sub>ey</sub>]</i>.</p><p><b>(c) (3 points)</b> For <i>|ψ</i>⟩<i>=Σ<sub>j</sub>c<sub>j</sub>|j</i>⟩ with arbitrary unnormalized coefficients, give the normalization factor and the probability of the joint outcome <i>++</i>.</p><p><b>(d) (3 points)</b> Let Q permute the basis ordering. State how <i>|ψ</i>⟩, H, and a measurement projector transform, and prove that a scalar outcome probability is unchanged.</p>"
+  },
+  {
+   "id": "FRQ-02",
+   "page": 14,
+   "title": "Hyperfine matrix construction",
+   "prompt": "<p>Use the scalar spin-spin Hamiltonian in the hydrogen ground orbital.</p><p><b>(a) (3 points)</b> In the electron-first product basis, construct the full matrix of <i>H=A(σ<sub>ex</sub>σ<sub>px</sub>+σ<sub>ey</sub>σ<sub>py</sub>+σ<sub>ez</sub>σ<sub>pz</sub>)</i>.</p><p><b>(b) (3 points)</b> Act with the z, x, and y products on <i>|+-</i>⟩ to explain the diagonal entry <i>-A</i> and the off-diagonal entry <i>2A</i>.</p><p><b>(c) (3 points)</b> Verify Hermiticity, zero trace, and conservation of total z projection directly from the matrix.</p><p><b>(d) (3 points)</b> If A changes from positive to negative, determine which multiplet is lower and state what happens to the eigenvectors.</p>"
+  },
+  {
+   "id": "FRQ-03",
+   "page": 14,
+   "title": "Exchange-operator method",
+   "prompt": "<p>The spin exchange operation P is available as an alternative to multiplying Pauli matrices.</p><p><b>(a) (3 points)</b> Classify the eigenvalues of the exchange operator P on the symmetric triplet and antisymmetric singlet states.</p><p><b>(b) (3 points)</b> Use <b><i>σ</i></b><i><sub>e</sub>·</i> <b><i>σ</i></b><i><sub>p</sub>=2P-I</i> to derive the two hyperfine energies.</p><p><b>(c) (3 points)</b> Construct the symmetric and antisymmetric exchange projectors and use their traces to verify that they span dimensions three and one.</p><p><b>(d) (3 points)</b> Add unequal electron and proton z-field terms. Explain whether P still diagonalizes the full Hamiltonian and identify which states can mix.</p>"
+  },
+  {
+   "id": "FRQ-04",
+   "page": 15,
+   "title": "Triplet-singlet eigenvectors",
+   "prompt": "<p>A student starts from the coupled antiparallel two-by-two block.</p><p><b>(a) (3 points)</b> Normalize the symmetric and antisymmetric combinations of <i>|+-</i>⟩ and <i>|-+</i>⟩, naming them <i>|T<sub>0</sub></i>⟩ and <i>|S</i>⟩.</p><p><b>(b) (3 points)</b> Apply the block <i>(-A,2A;2A,-A)</i> to both vectors and obtain their eigenvalues.</p><p><b>(c) (3 points)</b> Calculate ⟨ <i>T<sub>0</sub>|S</i>⟩, ⟨<i>σ<sub>ez</sub></i>⟩, and ⟨<i>σ<sub>pz</sub></i>⟩ for both states.</p><p><b>(d) (3 points)</b> Prepare <i>|+-</i>⟩ at <i>t=0</i>. Express its later state in the <i>|T<sub>0</sub></i>⟩<i>,|S</i>⟩ basis and show how the two dynamical phases produce oscillation.</p>"
+  },
+  {
+   "id": "FRQ-05",
+   "page": 15,
+   "title": "Twenty-one-centimeter conversion",
+   "prompt": "<p>A radio observation resolves the neutral-hydrogen hyperfine line.</p><p><b>(a) (3 points)</b> Starting with <i>λ=0.21 m</i>, write the conversion chain from wavelength to frequency, energy gap, and coupling A.</p><p><b>(b) (3 points)</b> Using <i>c=3.00×10<sup>8</sup> m/s</i>, <i>h=4.136×10<sup>−15</sup> eV s</i>, and <i>k=8.617×10<sup>−5</sup> eV/K</i>, estimate <i>ν</i>, <i>Δ E</i>, and <i>Δ E/k</i>.</p><p><b>(c) (3 points)</b> Use orders of magnitude and units to test whether the frequency, energy, and equivalent temperature are mutually consistent.</p><p><b>(d) (3 points)</b> If <i>A</i> changes to <i>A(1+ε)</i> with <i>|ε|&lt;&lt;1</i>, derive the first-order fractional change of the line wavelength.</p>"
+  },
+  {
+   "id": "FRQ-06",
+   "page": 15,
+   "title": "Zero-field rotational symmetry",
+   "prompt": "<p>No external spatial direction is present in the spin Hamiltonian.</p><p><b>(a) (3 points)</b> Identify the total-spin quantum numbers j and m for all three symmetric states and for the antisymmetric state.</p><p><b>(b) (3 points)</b> Use commutation with every common spatial rotation to explain why the three j=1 projections have the same zero-field energy.</p><p><b>(c) (3 points)</b> Apply a common spinor rotation U to both constituents and show why the singlet is multiplied only by <i>ad-bc=1</i>.</p><p><b>(d) (3 points)</b> Add a weak magnetic field along z. State which symmetry remains, which degeneracy is lifted, and why the zero-projection triplet and singlet can mix.</p>"
+  },
+  {
+   "id": "FRQ-07",
+   "page": 16,
+   "title": "Full Zeeman Hamiltonian",
+   "prompt": "<p>Hydrogen is placed in a uniform magnetic field along z.</p><p><b>(a) (3 points)</b> With <i>μ,μ<sub>p</sub>&gt;0</i>, write the complete Hamiltonian in a z-directed field, including the signs of both Zeeman terms.</p><p><b>(b) (3 points)</b> Decompose the Hamiltonian into blocks and write the explicit <i>|+-</i>⟩<i>,|-+</i>⟩ block using <i>μ'=μ+μ<sub>p</sub></i>.</p><p><b>(c) (3 points)</b> Evaluate the complete spectrum at B=0 and show how it transforms as an unordered set under B reversal.</p><p><b>(d) (3 points)</b> Set <i>μ<sub>p</sub>=0</i>. Identify which combinations <i>μ+μ<sub>p</sub></i> and <i>μ-μ<sub>p</sub></i> change, and describe the resulting spectrum.</p>"
+  },
+  {
+   "id": "FRQ-08",
+   "page": 16,
+   "title": "Parallel-state slopes",
+   "prompt": "<p>The two parallel product states are tracked as B varies.</p><p><b>(a) (3 points)</b> Explain from total z projection why the hyperfine flip terms cannot mix either parallel product state with another basis ket.</p><p><b>(b) (3 points)</b> Derive the exact energies <i>E<sub>++</sub></i> and <i>E<sub>--</sub></i>, retaining the proton magnetic moment.</p><p><b>(c) (3 points)</b> Differentiate both energies with respect to B and interpret the two slopes as effective magnetic moments.</p><p><b>(d) (3 points)</b> Keep the laboratory ket labels fixed and reverse B. Relate each branch energy to the other branch without silently relabeling the states.</p>"
+  },
+  {
+   "id": "FRQ-09",
+   "page": 16,
+   "title": "Mixed-level avoided crossing",
+   "prompt": "<p>The zero-projection block has diagonal detuning proportional to B and off-diagonal coupling 2A.</p><p><b>(a) (3 points)</b> For the antiparallel block <i>(-A+μ'B,2A;2A,-A-μ'B)</i>, subtract its mean and write the remaining traceless matrix.</p><p><b>(b) (3 points)</b> Square the traceless matrix to derive both exact eigenvalues.</p><p><b>(c) (3 points)</b> Find the level separation as a function of B and prove that its minimum is 4|A| at B=0.</p><p><b>(d) (3 points)</b> Take the limit A approaching zero and explain how an avoided crossing becomes a true crossing of product-state energies.</p>"
+  },
+  {
+   "id": "FRQ-10",
+   "page": 16,
+   "title": "Weak-field expansion",
+   "prompt": "<p>The field is much smaller than the hyperfine scale.</p><p><b>(a) (3 points)</b> Define the dimensionless weak-field parameter <i>x=μ'B/(2A)</i> and state the condition under which a power series is justified.</p><p><b>(b) (3 points)</b> For positive A, expand both mixed eigenvalues through order <i>B<sup>2</sup></i>.</p><p><b>(c) (3 points)</b> Use first-order perturbation theory to explain independently why neither mixed branch has a linear slope at B=0.</p><p><b>(d) (3 points)</b> Estimate the order of the first omitted fractional term and state when the exact square root must replace the expansion.</p>"
+  },
+  {
+   "id": "FRQ-11",
+   "page": 17,
+   "title": "Strong-field asymptotics",
+   "prompt": "<p>The Zeeman detuning is much larger than the hyperfine coupling.</p><p><b>(a) (3 points)</b> For <i>|μ'B|&gt;&gt;|A|</i>, explain why the antiparallel product basis is the useful zeroth-order basis.</p><p><b>(b) (3 points)</b> For large positive B, expand <i>E<sub>±</sub></i> through the leading correction proportional to <i>A<sup>2</sup>/(μ'B)</i>.</p><p><b>(c) (3 points)</b> Estimate the minority amplitude and probability in each normalized eigenstate and show their field scaling.</p><p><b>(d) (3 points)</b> Reverse B and determine which antiparallel product state becomes the dominant component of each continuously followed branch.</p>"
+  },
+  {
+   "id": "FRQ-12",
+   "page": 17,
+   "title": "Eigenvector ratio method",
+   "prompt": "<p>An exact mixed eigenvalue E has been obtained.</p><p><b>(a) (3 points)</b> For an exact mixed eigenvalue E, derive two algebraically equivalent formulas for <i>C<sub>2</sub>/C<sub>3</sub></i> from the two block rows.</p><p><b>(b) (3 points)</b> Choose a convenient global phase and express normalized coefficients <i>C<sub>2</sub>,C<sub>3</sub></i> in terms of the ratio.</p><p><b>(c) (3 points)</b> Substitute the normalized ratio into the unused block row and show that the remaining condition is the characteristic equation.</p><p><b>(d) (3 points)</b> Evaluate the ratio at B=0 and in both large-field directions, identifying the limiting singlet, triplet-zero, and product states.</p>"
+  },
+  {
+   "id": "FRQ-13",
+   "page": 17,
+   "title": "Field-dependent entanglement",
+   "prompt": "<p>A mixed eigenstate contains both antiparallel product kets.</p><p><b>(a) (3 points)</b> For <i>|ψ</i>⟩<i>=C<sub>2</sub>|+-</i>⟩<i>+C<sub>3</sub>|-+</i>⟩, trace out the proton and write the electron's reduced density matrix.</p><p><b>(b) (3 points)</b> Evaluate the reduced state for equal-magnitude coefficients and explain why this indicates maximal two-spin entanglement.</p><p><b>(c) (3 points)</b> Calculate ⟨<i>σ<sub>ez</sub></i>⟩ and relate it to the imbalance between the two component probabilities.</p><p><b>(d) (3 points)</b> As field magnitude grows, describe the entanglement trend and explain why exact disentanglement occurs only asymptotically when A remains nonzero.</p>"
+  },
+  {
+   "id": "FRQ-14",
+   "page": 17,
+   "title": "Adiabatic versus sudden sweep",
+   "prompt": "<p>The magnetic field is swept through the avoided-crossing region.</p><p><b>(a) (3 points)</b> Sketch the two instantaneous mixed branches and label their minimum separation and their exchanged strong-field product character.</p><p><b>(b) (3 points)</b> State a quantitative scaling condition for adiabatic following in terms of the minimum gap and the sweep rate of the diabatic separation.</p><p><b>(c) (3 points)</b> Compare the final product-state populations expected from an ideal very slow sweep and an ideal sudden sweep.</p><p><b>(d) (3 points)</b> Name at least three experimental effects omitted by the closed four-state Hamiltonian and state why an open-system treatment is then needed.</p>"
+  },
+  {
+   "id": "FRQ-15",
+   "page": 18,
+   "title": "Hyperfine transition selection",
+   "prompt": "<p>A weak oscillating magnetic field probes the static level diagram.</p><p><b>(a) (3 points)</b> Write the spin operator through which a weak x-polarized magnetic drive couples, retaining distinct electron and proton moments.</p><p><b>(b) (3 points)</b> State the bra-operator-ket calculation that determines whether a transition is allowed and how strongly it is driven.</p><p><b>(c) (3 points)</b> Separate the resonance-frequency condition from the factors controlling observed spectral-line area.</p><p><b>(d) (3 points)</b> Replace linear polarization by one circular polarization. Identify which raising or lowering component is selected and predict how branch strengths change.</p>"
+  },
+  {
+   "id": "FRQ-16",
+   "page": 18,
+   "title": "Spin-one matrix derivation",
+   "prompt": "<p>Both spins undergo the same active column-spinor rotation <i>U=(a,b;c,d)</i>, and triplet amplitudes are ordered as <i>(m=+1,0,-1)<sup>T</sup></i>.</p><p><b>(a) (3 points)</b> Using the active column convention <i>U|+</i>⟩<i>=a|+</i>⟩<i>+c|-</i>⟩, <i>U|-</i>⟩<i>=b|+</i>⟩<i>+d|-</i>⟩, transform each ordered triplet basis ket.</p><p><b>(b) (3 points)</b> Collect the transformed amplitudes to derive every entry of <i>D<sup>(1)</sup>=(a<sup>2</sup>,√(2)ab,b<sup>2</sup>;√(2)ac,ad+bc,√(2)bd;c<sup>2</sup>,√(2)cd,d<sup>2</sup>)</i>.</p><p><b>(c) (3 points)</b> Prove that the resulting three-by-three matrix is unitary when U is unitary.</p><p><b>(d) (3 points)</b> For two successive rotations <i>U<sub>1</sub></i> then <i>U<sub>2</sub></i>, show that the spin-one matrices compose as <i>D<sup>(1)</sup>(U<sub>2</sub>)D<sup>(1)</sup>(U<sub>1</sub>)</i>.</p>"
+  },
+  {
+   "id": "FRQ-17",
+   "page": 18,
+   "title": "Y-axis triplet rotation",
+   "prompt": "<p>A common active rotation through angle alpha is made about y using the column convention fixed in the preceding problem.</p><p><b>(a) (3 points)</b> Insert <i>a=d=cos(α/2)</i>, <i>b=-sin(α/2)</i>, and <i>c=sin(α/2)</i> into the active-column spin-one matrix.</p><p><b>(b) (3 points)</b> Write all nine entries in terms of <i>sinα</i>, <i>cosα</i>, and the squared half-angle functions, retaining their signs.</p><p><b>(c) (3 points)</b> Check the matrices at alpha=0, alpha=pi/2, and alpha=pi, and interpret the m=+1 and m=-1 exchange at a half turn.</p><p><b>(d) (3 points)</b> For an initial m=0 triplet, compute the probabilities of m=+1,0,-1 after the rotation and verify that they sum to one.</p>"
+  },
+  {
+   "id": "FRQ-18",
+   "page": 18,
+   "title": "Singlet rotation proof",
+   "prompt": "<p>The antisymmetric state is subjected to one common spin rotation.</p><p><b>(a) (3 points)</b> Apply the same general spinor rotation U to both factors of <i>(|+-</i>⟩<i>-|-+</i>⟩<i>)/√(2)</i> and expand all product terms.</p><p><b>(b) (3 points)</b> Show explicitly that the ++ and -- coefficients cancel and that the remaining antisymmetric coefficient is ad-bc.</p><p><b>(c) (3 points)</b> Use unitarity and unit determinant for a proper spin rotation to prove that the singlet ray is unchanged.</p><p><b>(d) (3 points)</b> Replace the common rotation by two different local rotations. Explain algebraically why triplet components can then appear.</p>"
+  },
+  {
+   "id": "FRQ-19",
+   "page": 19,
+   "title": "Representation decomposition",
+   "prompt": "<p>The four-dimensional product representation is to be decomposed under rotations.</p><p><b>(a) (3 points)</b> Construct <i>P<sub>T</sub>=(I+P)/2</i> and <i>P<sub>S</sub>=(I-P)/2</i>, and verify Hermiticity, idempotence, orthogonality, and completeness.</p><p><b>(b) (3 points)</b> Use the traces of the two projectors to obtain the dimensions of the triplet and singlet sectors.</p><p><b>(c) (3 points)</b> Express the zero-field Hamiltonian as <i>H=AP<sub>T</sub>-3AP<sub>S</sub></i> and recover all four energies.</p><p><b>(d) (3 points)</b> Give one explicit unequal local perturbation that mixes singlet and triplet-zero while preserving total z projection, and explain why total spin then ceases to label energy.</p>"
+  },
+  {
+   "id": "FRQ-20",
+   "page": 19,
+   "title": "Complete spectrum audit",
+   "prompt": "<p>An experimental plot contains four hyperfine-Zeeman branches.</p><p><b>(a) (3 points)</b> Classify the four hyperfine-Zeeman branches as two parallel straight branches and two mixed square-root branches, stating their limiting state characters.</p><p><b>(b) (3 points)</b> Write all four exact energies in terms of A, <i>μ</i>, <i>μ<sub>p</sub></i>, and B.</p><p><b>(c) (3 points)</b> Audit the spectrum by checking its trace, its B=0 degeneracies, its field-reversal symmetry, and the nonzero mixed minimum gap.</p><p><b>(d) (3 points)</b> List the additional quantities needed to predict observed line intensities and widths, beyond the four energy functions alone.</p>"
+  }
+ ]
+});

@@ -1,0 +1,674 @@
+Feynman.add('2-16', 'practice', {
+ "questions": [
+  {
+   "id": "MCQ-01",
+   "page": 6,
+   "prompt": "<p>What produces torque on a rectangular current loop in a uniform magnetic field?</p>",
+   "choices": [
+    "A net electric charge on the loop.",
+    "Equal forces through the same line of action.",
+    "A constant magnetic flux with no current.",
+    "Opposite forces on separated sides form a couple."
+   ]
+  },
+  {
+   "id": "MCQ-02",
+   "page": 6,
+   "prompt": "<p>Which expression gives torque magnitude on an <i>N</i>-turn coil of area <i>A</i>?</p>",
+   "choices": [
+    "<i>NIABcosθ</i>",
+    "<i>NIB/A</i>",
+    "<i>NIABsinθ</i>",
+    "<i>I/B</i>"
+   ]
+  },
+  {
+   "id": "MCQ-03",
+   "page": 6,
+   "prompt": "<p>Why does a dc motor use a commutator or electronic switching?</p>",
+   "choices": [
+    "To reverse coil current at suitable rotor angles and preserve torque direction.",
+    "To store all energy in a capacitor.",
+    "To make every winding resistance infinite.",
+    "To eliminate the magnetic field."
+   ]
+  },
+  {
+   "id": "MCQ-04",
+   "page": 6,
+   "prompt": "<p>In a linear moving-coil galvanometer, pointer angle is proportional to what?</p>",
+   "choices": [
+    "Coil current.",
+    "Current squared in every design.",
+    "The reciprocal of the turn count.",
+    "Only coil resistance."
+   ]
+  },
+  {
+   "id": "MCQ-05",
+   "page": 7,
+   "prompt": "<p>A rod of length <i>ℓ</i> moves perpendicular to itself and <b><i>B</i></b>. What ideal motional emf magnitude results?</p>",
+   "choices": [
+    "<i>Bℓ/v</i>",
+    "<i>Bℓ v<sup>2</sup></i>",
+    "<i>Bℓ v</i>",
+    "<i>Bv/ℓ</i>"
+   ]
+  },
+  {
+   "id": "MCQ-06",
+   "page": 7,
+   "prompt": "<p>Who supplies energy when a moving rod drives current through a resistor?</p>",
+   "choices": [
+    "No source is needed because emf is free energy.",
+    "The external agent maintaining the rod's motion.",
+    "The static magnetic field by being consumed.",
+    "The resistor itself."
+   ]
+  },
+  {
+   "id": "MCQ-07",
+   "page": 7,
+   "prompt": "<p>Which definition best describes electromotive force?</p>",
+   "choices": [
+    "A mechanical force measured in newtons.",
+    "Magnetic flux measured in webers.",
+    "Closed-loop integral of tangential force per unit charge.",
+    "Current multiplied by time."
+   ]
+  },
+  {
+   "id": "MCQ-08",
+   "page": 7,
+   "prompt": "<p>Faraday's law gives induced loop emf as what?</p>",
+   "choices": [
+    "<i>dB/dx</i> only",
+    "<i>IΦ<sub>B</sub></i>",
+    "<i>-dΦ<sub>B</sub>/dt</i>",
+    "<i>-Φ<sub>B</sub></i>"
+   ]
+  },
+  {
+   "id": "MCQ-09",
+   "page": 7,
+   "prompt": "<p>What does Lenz's rule actually say?</p>",
+   "choices": [
+    "The induced current always follows the source current.",
+    "The induced response opposes the change in linked flux.",
+    "The induced field always opposes the original field.",
+    "The induced emf has no direction."
+   ]
+  },
+  {
+   "id": "MCQ-10",
+   "page": 8,
+   "prompt": "<p>Can a stationary loop have nonzero induced emf?</p>",
+   "choices": [
+    "Yes, if the magnetic field through it changes.",
+    "Only if the loop has net charge.",
+    "No, motion is always required.",
+    "Only if magnetic flux is constant."
+   ]
+  },
+  {
+   "id": "MCQ-11",
+   "page": 8,
+   "prompt": "<p>A coil rotates uniformly in a steady uniform field. Its ideal emf waveform is usually what?</p>",
+   "choices": [
+    "A nonzero constant.",
+    "Always zero.",
+    "Sinusoidal.",
+    "A linearly growing voltage forever."
+   ]
+  },
+  {
+   "id": "MCQ-12",
+   "page": 8,
+   "prompt": "<p>What do slip rings do in a simple rotating generator?</p>",
+   "choices": [
+    "Maintain continuous connection to the two coil ends and preserve alternating polarity.",
+    "Reverse connections every half-turn.",
+    "Increase magnetic field without current.",
+    "Stop the rotor at flux maximum."
+   ]
+  },
+  {
+   "id": "MCQ-13",
+   "page": 8,
+   "prompt": "<p>Why can the same permanent-magnet machine act as motor or generator?</p>",
+   "choices": [
+    "Current produces torque, while imposed rotation produces emf.",
+    "Magnetic flux disappears in generator mode.",
+    "Its losses become negative when reversed.",
+    "A generator needs no reaction torque."
+   ]
+  },
+  {
+   "id": "MCQ-14",
+   "page": 8,
+   "prompt": "<p>What is mutual inductance <i>M</i> in a linear fixed geometry?</p>",
+   "choices": [
+    "Energy lost per cycle only.",
+    "Secondary current at steady dc regardless of load.",
+    "Primary resistance divided by turns.",
+    "Secondary flux linkage per primary current."
+   ]
+  },
+  {
+   "id": "MCQ-15",
+   "page": 9,
+   "prompt": "<p>Which relation gives secondary emf from a changing primary current?</p>",
+   "choices": [
+    "<i>E<sub>2</sub>=MI<sub>1</sub></i>",
+    "<i>E<sub>2</sub>=-M/I<sub>1</sub></i>",
+    "<i>E<sub>2</sub>=R<sub>1</sub>I<sub>1</sub></i>",
+    "<i>E<sub>2</sub>=-M dI<sub>1</sub>/dt</i>"
+   ]
+  },
+  {
+   "id": "MCQ-16",
+   "page": 9,
+   "prompt": "<p>For an ideal transformer, voltage ratio equals what?</p>",
+   "choices": [
+    "The resistance ratio only.",
+    "The inverse turns ratio in every convention.",
+    "The secondary-to-primary turns ratio.",
+    "The square of the turns ratio."
+   ]
+  },
+  {
+   "id": "MCQ-17",
+   "page": 9,
+   "prompt": "<p>For an ideal transformer that steps voltage up by ten, what happens to load-related current?</p>",
+   "choices": [
+    "It becomes exactly zero.",
+    "It steps down by ten.",
+    "It steps up by ten.",
+    "It remains unchanged."
+   ]
+  },
+  {
+   "id": "MCQ-18",
+   "page": 9,
+   "prompt": "<p>Why does a transformer not provide steady secondary voltage from steady dc after switch-on?</p>",
+   "choices": [
+    "The turns ratio becomes zero.",
+    "Lenz's rule forbids all secondary voltage.",
+    "The core flux stops changing once current is steady.",
+    "Copper cannot carry dc."
+   ]
+  },
+  {
+   "id": "MCQ-19",
+   "page": 9,
+   "prompt": "<p>What does self-inductance oppose?</p>",
+   "choices": [
+    "Resistance only.",
+    "Change in current.",
+    "Magnetic flux regardless of time.",
+    "Every steady current."
+   ]
+  },
+  {
+   "id": "MCQ-20",
+   "page": 10,
+   "prompt": "<p>Which ideal inductor voltage relation is correct under passive sign convention?</p>",
+   "choices": [
+    "<i>v<sub>L</sub>=I/L</i>",
+    "<i>v<sub>L</sub>=LI</i>",
+    "<i>v<sub>L</sub>=L/I</i>",
+    "<i>v<sub>L</sub>=L dI/dt</i>"
+   ]
+  },
+  {
+   "id": "MCQ-21",
+   "page": 10,
+   "prompt": "<p>What is the series RL time constant?</p>",
+   "choices": [
+    "<i>LR</i>",
+    "<i>R/L</i>",
+    "<i>L/R</i>",
+    "<i>1/(LR)</i>"
+   ]
+  },
+  {
+   "id": "MCQ-22",
+   "page": 10,
+   "prompt": "<p>After one time constant, an RL current rising from zero reaches what fraction of its final value?</p>",
+   "choices": [
+    "<i>1-e<sup>−1</sup></i>",
+    "<i>e<sup>−1</sup></i>",
+    "<i>1</i>",
+    "<i>1/2</i> exactly"
+   ]
+  },
+  {
+   "id": "MCQ-23",
+   "page": 10,
+   "prompt": "<p>What energy is stored in a linear inductor carrying current <i>I</i>?</p>",
+   "choices": [
+    "<i>RI<sup>2</sup></i>",
+    "<i>½LI<sup>2</sup></i>",
+    "<i>L/I<sup>2</sup></i>",
+    "<i>LI</i>"
+   ]
+  },
+  {
+   "id": "MCQ-24",
+   "page": 10,
+   "prompt": "<p>Why can opening an electromagnet circuit create an arc?</p>",
+   "choices": [
+    "The inductance generates high voltage to keep current from changing abruptly.",
+    "The battery voltage necessarily becomes zero everywhere.",
+    "The magnetic field requires no energy path.",
+    "Resistance instantly creates infinite current."
+   ]
+  },
+  {
+   "id": "MCQ-25",
+   "page": 11,
+   "prompt": "<p>What is the purpose of a flyback path across a dc coil?</p>",
+   "choices": [
+    "To increase the switching arc.",
+    "To force current to vanish instantaneously.",
+    "To make inductance negative.",
+    "To give inductive current a controlled route after switching."
+   ]
+  },
+  {
+   "id": "MCQ-26",
+   "page": 11,
+   "prompt": "<p>Why does a closed aluminum ring jump away from an ac electromagnet?</p>",
+   "choices": [
+    "A static electric charge accumulates equally everywhere.",
+    "Aluminum becomes permanently magnetized like iron.",
+    "Gravity reverses when the switch closes.",
+    "Induced ring current interacts with the nonuniform changing field to give average repulsion."
+   ]
+  },
+  {
+   "id": "MCQ-27",
+   "page": 11,
+   "prompt": "<p>What happens if a radial slot interrupts the jumping ring?</p>",
+   "choices": [
+    "The lift is greatly reduced.",
+    "The flux change becomes impossible.",
+    "Lift necessarily doubles.",
+    "The ring becomes a perfect conductor."
+   ]
+  },
+  {
+   "id": "MCQ-28",
+   "page": 11,
+   "prompt": "<p>What are eddy currents?</p>",
+   "choices": [
+    "Circulating currents induced within bulk conductors.",
+    "Currents that exist only in wound coils.",
+    "Static charges fixed on an insulator.",
+    "Magnetic monopole streams."
+   ]
+  },
+  {
+   "id": "MCQ-29",
+   "page": 11,
+   "prompt": "<p>Why are transformer cores often laminated?</p>",
+   "choices": [
+    "To increase copper winding resistance.",
+    "To interrupt large eddy-current loops and reduce heating.",
+    "To make every magnetic field vanish.",
+    "To eliminate Faraday induction in the secondary."
+   ]
+  },
+  {
+   "id": "MCQ-30",
+   "page": 12,
+   "prompt": "<p>At low speed, eddy-current braking force often approximately follows what relation?</p>",
+   "choices": [
+    "<i>F=+γ v</i>",
+    "<i>F=γ/v</i>",
+    "<i>F</i> is constant at zero speed.",
+    "<i>F=-γ v</i>"
+   ]
+  },
+  {
+   "id": "MCQ-31",
+   "page": 12,
+   "prompt": "<p>Where does kinetic energy go in an eddy-current brake?</p>",
+   "choices": [
+    "It is stored permanently as speed.",
+    "Mostly into Joule heating in the conductor.",
+    "It disappears without transfer.",
+    "It becomes net electric charge."
+   ]
+  },
+  {
+   "id": "MCQ-32",
+   "page": 12,
+   "prompt": "<p>Why does a slotted copper pendulum experience less magnetic damping than a solid one?</p>",
+   "choices": [
+    "Slots strengthen every current loop.",
+    "The magnetic field can no longer exist in air.",
+    "Slots break large loops, reduce linked flux, and increase effective path resistance.",
+    "Slots make the plate heavier."
+   ]
+  },
+  {
+   "id": "MCQ-33",
+   "page": 12,
+   "prompt": "<p>In the ideal perfect-conductor limit, what happens to an induced current after the driving emf ceases?</p>",
+   "choices": [
+    "It always becomes infinite.",
+    "It must vanish instantly.",
+    "It reverses randomly.",
+    "It persists."
+   ]
+  },
+  {
+   "id": "MCQ-34",
+   "page": 12,
+   "prompt": "<p>Why can a magnet be repelled by a perfect conducting sheet in the elementary model?</p>",
+   "choices": [
+    "The sheet has permanent like magnetic poles before the magnet arrives.",
+    "The sheet removes gravity.",
+    "Induced currents oppose the attempted change of flux into the sheet.",
+    "The magnet consumes the sheet's resistance."
+   ]
+  },
+  {
+   "id": "MCQ-35",
+   "page": 13,
+   "prompt": "<p>What happens in a good but resistive conductor after a nearby magnet stops moving?</p>",
+   "choices": [
+    "Currents remain forever exactly.",
+    "Eddy currents decay and magnetic flux penetrates toward equilibrium.",
+    "Drag remains nonzero forever at zero motion with no changing field.",
+    "The conductor becomes an insulator."
+   ]
+  },
+  {
+   "id": "MCQ-36",
+   "page": 13,
+   "prompt": "<p>Balanced three-phase currents are separated in phase by what angle?</p>",
+   "choices": [
+    "<i>90<sup>°</sup></i>",
+    "<i>360<sup>°</sup></i>",
+    "<i>180<sup>°</sup></i>",
+    "<i>120<sup>°</sup></i>"
+   ]
+  },
+  {
+   "id": "MCQ-37",
+   "page": 13,
+   "prompt": "<p>How can rotation direction of a three-phase motor field be reversed?</p>",
+   "choices": [
+    "Increase all three voltages equally.",
+    "Swap any two phase connections.",
+    "Add the same phase angle to every phase.",
+    "Open every phase permanently."
+   ]
+  },
+  {
+   "id": "MCQ-38",
+   "page": 13,
+   "prompt": "<p>What is synchronous speed?</p>",
+   "choices": [
+    "A voltage measured in revolutions.",
+    "The mechanical rotation speed of the stator magnetic field.",
+    "Always the rotor speed of an induction motor.",
+    "The speed of electrons in copper."
+   ]
+  },
+  {
+   "id": "MCQ-39",
+   "page": 13,
+   "prompt": "<p>Why does an induction-motor rotor need slip under load?</p>",
+   "choices": [
+    "Slip eliminates all rotor current.",
+    "Slip makes the stator field stationary.",
+    "Relative motion is required to induce rotor current and torque.",
+    "Slip supplies energy without the stator."
+   ]
+  },
+  {
+   "id": "MCQ-40",
+   "page": 14,
+   "prompt": "<p>Which formula defines motoring slip?</p>",
+   "choices": [
+    "<i>ω<sub>s</sub>+ω<sub>r</sub></i>",
+    "<i>ω<sub>r</sub>/ω<sub>s</sub></i>",
+    "<i>ω<sub>s</sub>/(ω<sub>s</sub>-ω<sub>r</sub>)</i>",
+    "<i>(ω<sub>s</sub>-ω<sub>r</sub>)/ω<sub>s</sub></i>"
+   ]
+  },
+  {
+   "id": "MCQ-41",
+   "page": 14,
+   "prompt": "<p>What produces starting direction in a shaded-pole motor?</p>",
+   "choices": [
+    "Gravity selects electrical phase.",
+    "Perfectly simultaneous flux everywhere.",
+    "A permanent dc battery inside the rotor.",
+    "A phase-delayed flux in the shaded region creates a sweeping field pattern."
+   ]
+  },
+  {
+   "id": "MCQ-42",
+   "page": 14,
+   "prompt": "<p>Why is shaded-pole operation typically inefficient?</p>",
+   "choices": [
+    "The shading loop and rotor dissipate induced-current heat and coupling is modest.",
+    "It uses no magnetic field.",
+    "It has no material resistance anywhere.",
+    "It transforms voltage with zero current."
+   ]
+  },
+  {
+   "id": "MCQ-43",
+   "page": 14,
+   "prompt": "<p>Which expression defines machine efficiency?</p>",
+   "choices": [
+    "Output energy plus input power.",
+    "Useful output power divided by input power.",
+    "Input power divided by loss only.",
+    "Resistance divided by voltage."
+   ]
+  },
+  {
+   "id": "MCQ-44",
+   "page": 14,
+   "prompt": "<p>Why can a one-percent loss be serious in a power station?</p>",
+   "choices": [
+    "One percent of a huge power flow can be enormous heat.",
+    "Percentages stop being dimensionless at high power.",
+    "High-power devices have zero temperature rise.",
+    "Energy conservation fails above a threshold."
+   ]
+  },
+  {
+   "id": "MCQ-45",
+   "page": 15,
+   "prompt": "<p>For fixed transmitted power and line resistance, line loss varies with voltage as what?</p>",
+   "choices": [
+    "<i>V<sup>2</sup></i>",
+    "It is independent of voltage.",
+    "<i>1/V</i>",
+    "<i>1/V<sup>2</sup></i>"
+   ]
+  },
+  {
+   "id": "MCQ-46",
+   "page": 15,
+   "prompt": "<p>Why are transformers central to ac power transmission?</p>",
+   "choices": [
+    "They create energy from turns.",
+    "They convert ac frequency to any value automatically.",
+    "They make every line resistance zero.",
+    "They efficiently change voltage so current and line loss can be controlled."
+   ]
+  },
+  {
+   "id": "MCQ-47",
+   "page": 15,
+   "prompt": "<p>What ideal hydraulic power is available from water density <i>ρ</i>, flow rate <i>Q</i>, head <i>H</i>, and gravity <i>g</i>?</p>",
+   "choices": [
+    "<i>ρ gH/Q</i>",
+    "<i>ρ gQH</i>",
+    "<i>gQ/H</i>",
+    "<i>ρ Q/(gH)</i>"
+   ]
+  },
+  {
+   "id": "MCQ-48",
+   "page": 15,
+   "prompt": "<p>Which item is primarily an engineering design choice rather than a new electromagnetic law?</p>",
+   "choices": [
+    "Choosing laminations, cooling, insulation, and air-gap dimensions.",
+    "Lorentz magnetic force on moving charge.",
+    "Faraday's relation between emf and changing flux.",
+    "Conservation of energy."
+   ]
+  },
+  {
+   "id": "MCQ-49",
+   "page": 15,
+   "prompt": "<p>What is the best way to audit an induction-device claim?</p>",
+   "choices": [
+    "Accept any formula containing a minus sign.",
+    "Check orientation, flux change, circuit response, and complete energy balance.",
+    "Ignore losses because they are engineering details.",
+    "Use only the magnetic field magnitude at one instant."
+   ]
+  },
+  {
+   "id": "MCQ-50",
+   "page": 16,
+   "prompt": "<p>Which statement about electrical technology is most accurate?</p>",
+   "choices": [
+    "Engineering adds new fundamental forces to every motor.",
+    "Efficiency matters only for small devices.",
+    "A small set of laws supports many devices, but practical performance requires extensive design.",
+    "Once Faraday's law is known, every optimal machine dimension follows uniquely."
+   ]
+  },
+  {
+   "id": "FRQ-01",
+   "page": 16,
+   "title": "Current-loop motor",
+   "prompt": "<p><b>(a) (3 points)</b> A rectangular <i>N</i>-turn coil of area <i>A</i> carries current <i>I</i> in uniform field <b><i>B</i></b>. Explain why net force may vanish while torque does not.</p><p><b>(b) (3 points)</b> Derive torque magnitude in terms of angle <i>θ</i> between coil normal and field.</p><p><b>(c) (3 points)</b> Explain why a commutator is needed for sustained dc rotation.</p><p><b>(d) (3 points)</b> Construct an energy balance for a loaded motor and explain back emf.</p>"
+  },
+  {
+   "id": "FRQ-02",
+   "page": 16,
+   "title": "Moving-coil galvanometer design",
+   "prompt": "<p><b>(a) (3 points)</b> Derive the equilibrium deflection-current relation for magnetic torque constant <i>K<sub>m</sub></i> and restoring torsion constant <i>k<sub>s</sub></i>.</p><p><b>(b) (3 points)</b> Explain how turns, area, field, and spring stiffness affect sensitivity.</p><p><b>(c) (3 points)</b> Describe how damping changes transient response without changing ideal static calibration.</p><p><b>(d) (3 points)</b> Explain how the same movement can be adapted as an ammeter and voltmeter.</p>"
+  },
+  {
+   "id": "FRQ-03",
+   "page": 16,
+   "title": "Motional generator on rails",
+   "prompt": "<p><b>(a) (3 points)</b> A rod of length <i>ℓ</i> slides at speed <i>v</i> on conducting rails in uniform perpendicular field <i>B</i>. Derive motional emf.</p><p><b>(b) (3 points)</b> With total circuit resistance <i>R</i>, find current and magnetic force magnitude on the rod.</p><p><b>(c) (3 points)</b> Show that mechanical input power equals resistor heating in the ideal steady-speed model.</p><p><b>(d) (3 points)</b> Determine how polarity and force change if motion reverses.</p>"
+  },
+  {
+   "id": "FRQ-04",
+   "page": 17,
+   "title": "Rotating-coil generator",
+   "prompt": "<p><b>(a) (3 points)</b> Write flux linkage for an <i>N</i>-turn coil of area <i>A</i> rotating at angular speed <i>ω</i> in uniform <i>B</i>.</p><p><b>(b) (3 points)</b> Differentiate to find emf and state its phase relative to flux.</p><p><b>(c) (3 points)</b> Compare slip-ring and split-ring terminal outputs.</p><p><b>(d) (3 points)</b> Explain load reaction torque and conservation of energy.</p>"
+  },
+  {
+   "id": "FRQ-05",
+   "page": 17,
+   "title": "Motor-generator reciprocity",
+   "prompt": "<p><b>(a) (3 points)</b> Describe the experiment of connecting two similar permanent-magnet machines shaft-to-wires.</p><p><b>(b) (3 points)</b> Write ideal electrical and mechanical power relations for each machine.</p><p><b>(c) (3 points)</b> Predict what changes when the driven motor is mechanically loaded.</p><p><b>(d) (3 points)</b> Explain why the experiment cannot deliver perpetual motion.</p>"
+  },
+  {
+   "id": "FRQ-06",
+   "page": 17,
+   "title": "Mutual induction",
+   "prompt": "<p><b>(a) (3 points)</b> Define mutual inductance using primary current <i>I<sub>1</sub></i> and secondary flux linkage <i>λ<sub>2</sub></i>.</p><p><b>(b) (3 points)</b> Derive secondary emf for a time-varying <i>I<sub>1</sub></i>.</p><p><b>(c) (3 points)</b> Calculate emf magnitude for <i>M=0.12 H</i> and a current decrease of <i>3.0 A</i> in <i>15 ms</i>.</p><p><b>(d) (3 points)</b> Explain how secondary loading affects the primary source even though wires are not connected.</p>"
+  },
+  {
+   "id": "FRQ-07",
+   "page": 17,
+   "title": "Ideal transformer under load",
+   "prompt": "<p><b>(a) (3 points)</b> Derive the voltage ratio for two windings <i>N<sub>1</sub>,N<sub>2</sub></i> sharing the same core flux.</p><p><b>(b) (3 points)</b> Use ideal power conservation to derive the current ratio.</p><p><b>(c) (3 points)</b> A <i>2400 V</i> primary with <i>N<sub>1</sub>/N<sub>2</sub>=20</i> supplies a <i>12 Ω</i> secondary load. Find ideal secondary voltage and both currents.</p><p><b>(d) (3 points)</b> List four real effects that make the ideal model imperfect.</p>"
+  },
+  {
+   "id": "FRQ-08",
+   "page": 17,
+   "title": "Self-inductance and RL rise",
+   "prompt": "<p><b>(a) (3 points)</b> Starting from linkage <i>λ=LI</i>, derive induced emf and explain the word back.</p><p><b>(b) (3 points)</b> Write and solve the differential equation for a dc source <i>V</i>, series <i>R</i>, and <i>L</i> switched on at <i>t=0</i>.</p><p><b>(c) (3 points)</b> State current, inductor voltage, and initial slope at zero and long time.</p><p><b>(d) (3 points)</b> Explain the energy distribution during the rise.</p>"
+  },
+  {
+   "id": "FRQ-09",
+   "page": 18,
+   "title": "Inductive switch protection",
+   "prompt": "<p><b>(a) (3 points)</b> An inductance <i>L</i> carries current <i>I<sub>0</sub></i>. Explain why forcing it to zero in time <i>Δ t</i> creates high voltage.</p><p><b>(b) (3 points)</b> Write expressions for the approximate voltage during opening and the stored energy just before opening.</p><p><b>(c) (3 points)</b> Compare a low-voltage diode path with a higher-voltage resistor or clamp path.</p><p><b>(d) (3 points)</b> Design two safety checks for the protection component.</p>"
+  },
+  {
+   "id": "FRQ-10",
+   "page": 18,
+   "title": "Jumping-ring experiment",
+   "prompt": "<p><b>(a) (3 points)</b> Use Faraday's and Lenz's laws to explain induced ring current after an ac electromagnet is energized.</p><p><b>(b) (3 points)</b> Explain why a spatial field gradient is needed for net vertical force.</p><p><b>(c) (3 points)</b> Predict effects of a radial cut, greater ring resistance, and ring heating.</p><p><b>(d) (3 points)</b> Propose measurements that test an energy-consistent model.</p>"
+  },
+  {
+   "id": "FRQ-11",
+   "page": 18,
+   "title": "Eddy-current brake",
+   "prompt": "<p><b>(a) (3 points)</b> Explain how motion of a conducting plate through a localized magnetic field creates closed currents.</p><p><b>(b) (3 points)</b> In a low-speed model <i>F=-γ v</i>, derive mechanical power loss and the speed decay for mass <i>m</i>.</p><p><b>(c) (3 points)</b> Explain why slots reduce braking.</p><p><b>(d) (3 points)</b> Design an experiment to test the low-speed proportionality and identify its first likely failure.</p>"
+  },
+  {
+   "id": "FRQ-12",
+   "page": 18,
+   "title": "Perfect conductor and real superconductor",
+   "prompt": "<p><b>(a) (3 points)</b> Explain flux preservation for a closed ideal zero-resistance path from Faraday's law and self-inductance.</p><p><b>(b) (3 points)</b> Describe magnetic repulsion and possible levitation near a changing magnet.</p><p><b>(c) (3 points)</b> Contrast zero-resistance persistence with simple decay in a good normal conductor.</p><p><b>(d) (3 points)</b> State two reasons a real superconductor requires more physics than the ideal perfect-conductor model.</p>"
+  },
+  {
+   "id": "FRQ-13",
+   "page": 18,
+   "title": "Three-phase rotating field",
+   "prompt": "<p><b>(a) (3 points)</b> Write three balanced currents separated by <i>120<sup>°</sup></i>.</p><p><b>(b) (3 points)</b> Explain qualitatively why spatial windings with the same angular separation produce a constant-magnitude rotating field.</p><p><b>(c) (3 points)</b> Show how phase swapping reverses direction and relate frequency and pole pairs to synchronous speed.</p><p><b>(d) (3 points)</b> Explain two advantages over a single stationary alternating field.</p>"
+  },
+  {
+   "id": "FRQ-14",
+   "page": 19,
+   "title": "Induction-motor slip",
+   "prompt": "<p><b>(a) (3 points)</b> Define synchronous speed, rotor speed, and slip.</p><p><b>(b) (3 points)</b> Explain why torque vanishes at exact synchronism in the simplest induction rotor.</p><p><b>(c) (3 points)</b> For <i>1800 rpm</i> synchronous speed and <i>1710 rpm</i> rotor speed, find slip and rotor electrical frequency for a <i>60 Hz</i> supply.</p><p><b>(d) (3 points)</b> Describe qualitatively how added shaft load changes speed, induced current, and torque.</p>"
+  },
+  {
+   "id": "FRQ-15",
+   "page": 19,
+   "title": "Shaded-pole induction motor",
+   "prompt": "<p><b>(a) (3 points)</b> Explain why a symmetric single-phase alternating field has no preferred starting direction.</p><p><b>(b) (3 points)</b> Describe how a conducting shading loop delays flux in part of a pole.</p><p><b>(c) (3 points)</b> Connect the spatial phase delay to rotor torque direction.</p><p><b>(d) (3 points)</b> Evaluate the efficiency and application tradeoff.</p>"
+  },
+  {
+   "id": "FRQ-16",
+   "page": 19,
+   "title": "Transmission-voltage design",
+   "prompt": "<p><b>(a) (3 points)</b> A line of total resistance <i>R</i> transmits real power <i>P</i> at voltage <i>V</i>. Derive the resistive loss.</p><p><b>(b) (3 points)</b> Find how loss changes when voltage is increased by factor <i>k</i> at fixed power and resistance.</p><p><b>(c) (3 points)</b> Numerically compare loss for <i>P=10 MW</i>, <i>R=2.0 Ω</i>, and voltages <i>20 kV</i> and <i>200 kV</i>.</p><p><b>(d) (3 points)</b> State four constraints that prevent voltage from being increased without limit.</p>"
+  },
+  {
+   "id": "FRQ-17",
+   "page": 19,
+   "title": "Hydroelectric energy chain",
+   "prompt": "<p><b>(a) (3 points)</b> Derive ideal water power <i>ρ gQH</i>.</p><p><b>(b) (3 points)</b> Apply turbine, generator, and transformer efficiencies to obtain grid-side power.</p><p><b>(c) (3 points)</b> For <i>ρ=1000 kg m<sup>−3</sup></i>, <i>Q=80 m<sup>3</sup> s<sup>−1</sup></i>, <i>H=120 m</i>, and efficiencies <i>0.92,0.97,0.99</i>, calculate output.</p><p><b>(d) (3 points)</b> Map four engineering losses or constraints across the chain.</p>"
+  },
+  {
+   "id": "FRQ-18",
+   "page": 19,
+   "title": "Efficiency and thermal management",
+   "prompt": "<p><b>(a) (3 points)</b> A transformer handles <i>100 MW</i> at <i>99.2%</i> efficiency. Find useful output and loss.</p><p><b>(b) (3 points)</b> Explain why fractional loss must be translated to absolute heat.</p><p><b>(c) (3 points)</b> Build a loss inventory with at least four terms and propose one measurement for each.</p><p><b>(d) (3 points)</b> Discuss how improving one loss may worsen another constraint.</p>"
+  },
+  {
+   "id": "FRQ-19",
+   "page": 20,
+   "title": "Induction technology comparison",
+   "prompt": "<p><b>(a) (3 points)</b> Compare motor, generator, transformer, and eddy-current brake by input, coupling mechanism, and output.</p><p><b>(b) (3 points)</b> For each device identify the Lenz-law opposition or reaction.</p><p><b>(c) (3 points)</b> For each name one dominant loss and one control strategy.</p><p><b>(d) (3 points)</b> Explain why the same physical laws do not determine one universally optimal design.</p>"
+  },
+  {
+   "id": "FRQ-20",
+   "page": 20,
+   "title": "Capstone induction audit",
+   "prompt": "<p><b>(a) (3 points)</b> Write a six-step procedure for determining induced-current direction in an unfamiliar device.</p><p><b>(b) (3 points)</b> Write a six-step energy audit for the same device.</p><p><b>(c) (3 points)</b> Apply both procedures to a copper plate falling between magnet poles.</p><p><b>(d) (3 points)</b> State what additional data would be needed for a quantitative prediction.</p>"
+  }
+ ]
+});

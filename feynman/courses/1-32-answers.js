@@ -1,0 +1,602 @@
+Feynman.add('1-32', 'answers', {
+ "MCQ-01": {
+  "answer": "D",
+  "page": 5,
+  "why": "<p>It relates stated feed current to real power carried away in electromagnetic fields: <i>P<sub>rad</sub>=I<sub>rms</sub><sup>2</sup>R<sub>rad</sub></i>.</p>",
+  "other": {
+   "A": "<p>Metal heating is represented by ohmic loss resistance. Radiation resistance remains possible even when conductor heating is negligible.</p>",
+   "B": "<p>Reactive energy is stored and returned during a cycle, producing reactance rather than a net real-power resistance.</p>",
+   "C": "<p>Radiation resistance is an equivalent terminal quantity, not necessarily a discrete physical component inside the antenna.</p>"
+  }
+ },
+ "MCQ-02": {
+  "answer": "A",
+  "page": 5,
+  "why": "<p>Peak <i>2.00 A</i> means <i>I<sub>rms</sub>=2/√(2)</i>. Thus <i>P=(2.00<sup>2</sup>/2)(50.0)=100 W</i>.</p>",
+  "other": {
+   "B": "<p>This inserts peak current into an rms power formula and therefore doubles the correct average power.</p>",
+   "C": "<p>Fifty watts would require rms current <i>1.00 A</i>, whereas the stated peak corresponds to <i>1.414 A</i> rms.</p>",
+   "D": "<p>Twenty-five watts loses an additional factor of four and is inconsistent with both peak-to-rms conversion and resistance.</p>"
+  }
+ },
+ "MCQ-03": {
+  "answer": "D",
+  "page": 5,
+  "why": "<p><i>η=30/(30+10)=0.75</i>. Three quarters of accepted real power is represented by radiation resistance.</p>",
+  "other": {
+   "A": "<p>Twenty-five percent is the loss fraction <i>10/(30+10)</i>, not the fraction delivered to radiation.</p>",
+   "B": "<p>One third is <i>R<sub>loss</sub>/R<sub>rad</sub></i>, which is not the efficiency definition in this series model.</p>",
+   "C": "<p>Sixty-seven percent would result from dividing <i>R<sub>rad</sub></i> by <i>R<sub>rad</sub>+15</i>, not the stated total.</p>"
+  }
+ },
+ "MCQ-04": {
+  "answer": "B",
+  "page": 5,
+  "why": "<p>Ideal inductive or capacitive reactance alternately stores and returns energy, yielding zero average power over a complete sinusoidal cycle.</p>",
+  "other": {
+   "A": "<p>Radiation resistance consumes average feed power by transferring it into outward fields, so it is not purely energy-storing.</p>",
+   "C": "<p>Ohmic resistance transfers electrical energy into heat and therefore has positive average dissipation.</p>",
+   "D": "<p>Dielectric loss is a real energy-conversion channel, not an ideal reversible storage component.</p>"
+  }
+ },
+ "MCQ-05": {
+  "answer": "A",
+  "page": 6,
+  "why": "<p>A vacuum plane wave has <i>mean(S)=cε<sub>0</sub>E<sub>rms</sub><sup>2</sup>=E<sub>rms</sub><sup>2</sup>/Z<sub>0</sub></i>.</p>",
+  "other": {
+   "B": "<p>Dividing by <i>c</i> produces the wrong dimensions and scale for power per area.</p>",
+   "C": "<p>Irradiance is quadratic rather than linear in field. The extra coefficient does not repair that error.</p>",
+   "D": "<p>Vacuum permittivity belongs in the numerator as <i>cε<sub>0</sub></i>, not inverted.</p>"
+  }
+ },
+ "MCQ-06": {
+  "answer": "C",
+  "page": 6,
+  "why": "<p>Circumference <i>2π rsinθ</i> times polar width <i>r dθ</i> gives <i>2π r<sup>2</sup>sinθ dθ</i>.</p>",
+  "other": {
+   "A": "<p>This expression has only one power of radius and omits the band's width <i>r dθ</i>.</p>",
+   "B": "<p><i>4π r<sup>2</sup></i> is the whole sphere area; multiplying by <i>dθ</i> does not create equal-area polar bands.</p>",
+   "D": "<p>The band vanishes at the poles through <i>sinθ</i>, not <i>cosθ</i>, and azimuth contributes <i>2π</i>.</p>"
+  }
+ },
+ "MCQ-07": {
+  "answer": "B",
+  "page": 6,
+  "why": "<p>Flux contributes <i>sin<sup>2</sup>θ</i>, while spherical area contributes <i>sinθ</i>, producing <i>sin<sup>3</sup>θ</i>.</p>",
+  "other": {
+   "A": "<p>This includes only the spherical area factor and omits the radiation pattern's <i>sin<sup>2</sup>θ</i>.</p>",
+   "C": "<p>Dipole radiation is maximal rather than minimal at <i>θ=90°</i>, so <i>cos<sup>2</sup>θ</i> has the wrong pattern.</p>",
+   "D": "<p>A fourth sine factor would require one more angular amplitude or area term that is not present.</p>"
+  }
+ },
+ "MCQ-08": {
+  "answer": "C",
+  "page": 6,
+  "why": "<p><i>P ∝ a<sup>2</sup></i>, so <i>aarrow2a</i> gives <i>Parrow4P</i>.</p>",
+  "other": {
+   "A": "<p>Field amplitude doubles with acceleration, but power is quadratic in that field and therefore changes more strongly.</p>",
+   "B": "<p>A factor of eight would be cubic in acceleration, whereas the Larmor formula contains <i>a<sup>2</sup></i>.</p>",
+   "D": "<p>Sixteen would arise if acceleration itself changed by a factor of four.</p>"
+  }
+ },
+ "MCQ-09": {
+  "answer": "B",
+  "page": 7,
+  "why": "<p>Harmonic average power is proportional to <i>ω<sup>4</sup>x<sub>0</sub><sup>2</sup></i>; doubling frequency gives <i>2<sup>4</sup>=16</i>.</p>",
+  "other": {
+   "A": "<p>Four is the field-amplitude factor because acceleration amplitude scales as <i>ω<sup>2</sup></i>, not the power factor.</p>",
+   "C": "<p>This assumes linear frequency dependence and ignores both differentiation and field squaring.</p>",
+   "D": "<p>Eight is a cubic dependence and does not match the fourth-power law at fixed displacement amplitude.</p>"
+  }
+ },
+ "MCQ-10": {
+  "answer": "D",
+  "page": 7,
+  "why": "<p>The historical shorthand is <i>e<sub>hist</sub><sup>2</sup>=q<sub>e</sub><sup>2</sup>/(4πε<sub>0</sub>)</i>; it must not be confused with coulomb charge squared alone.</p>",
+  "other": {
+   "A": "<p>Multiplication by <i>ε<sub>0</sub></i> has the wrong historical conversion and dimensions.</p>",
+   "B": "<p>The abbreviation contains charge squared, not charge, and therefore cannot be this expression.</p>",
+   "C": "<p>This reverses the placement of <i>4πε<sub>0</sub></i> and gives a different numerical quantity.</p>"
+  }
+ },
+ "MCQ-11": {
+  "answer": "D",
+  "page": 7,
+  "why": "<p><i>Q=ω W/P<sub>loss</sub></i> compares stored energy with energy lost per radian.</p>",
+  "other": {
+   "A": "<p>This is <i>1/Q</i>, the fractional energy loss per radian, rather than <i>Q</i>.</p>",
+   "B": "<p>The expression has incorrect dimensions and would make larger loss increase quality factor.</p>",
+   "C": "<p>Dividing energy by <i>ω P</i> yields time squared rather than a dimensionless quality factor.</p>"
+  }
+ },
+ "MCQ-12": {
+  "answer": "A",
+  "page": 7,
+  "why": "<p>From <i>dW/dt=-(ω/Q)W</i>, separation and integration give <i>W<sub>0</sub>e<sup>−ω t/Q</sup></i>.</p>",
+  "other": {
+   "B": "<p><i>Qt/ω</i> does not form the correct dimensionless exponent and predicts faster loss for larger <i>Q</i>.</p>",
+   "C": "<p>A linear approximation is valid only for very short time and eventually predicts negative energy.</p>",
+   "D": "<p>This gives a rate proportional to <i>Q</i>, reversing the physical meaning of high quality factor.</p>"
+  }
+ },
+ "MCQ-13": {
+  "answer": "D",
+  "page": 7,
+  "why": "<p>If <i>W ∝ e<sup>−t/τ</sup><sub>W</sub></i>, then amplitude is proportional to <i>e<sup>−t/(2τ</sup><sub>W</sub><sup>)</sup></i>, so its <i>1/e</i> time is <i>2τ<sub>W</sub></i>.</p>",
+  "other": {
+   "A": "<p>This would make amplitude decay four times faster in exponent than energy, contrary to <i>W ∝ A<sup>2</sup></i>.</p>",
+   "B": "<p>Equal time constants would imply energy and amplitude share the same exponential, which violates their square relationship.</p>",
+   "C": "<p>The factor follows from exponent doubling and is exactly two, not <i>√(2)</i>.</p>"
+  }
+ },
+ "MCQ-14": {
+  "answer": "A",
+  "page": 8,
+  "why": "<p>Loss powers add for common stored energy, so fractional loss rates and therefore inverse quality factors add.</p>",
+  "other": {
+   "B": "<p>Adding <i>Q</i> values would make another loss mechanism increase lifetime, the opposite physical effect.</p>",
+   "C": "<p>A product is dimensionless but has no basis in the sum of decay rates.</p>",
+   "D": "<p>An arithmetic mean cannot represent two simultaneous independent loss powers.</p>"
+  }
+ },
+ "MCQ-15": {
+  "answer": "A",
+  "page": 8,
+  "why": "<p><i>r<sub>e</sub>=q<sub>e</sub><sup>2</sup>/(4πε<sub>0</sub>m<sub>e</sub>c<sup>2</sup>)</i> is a useful classical scale. It is not evidence for a rigid electron boundary.</p>",
+  "other": {
+   "B": "<p>Classical extended-electron models motivated the name, but modern electron physics does not identify a hard sphere of that radius.</p>",
+   "C": "<p>The Bohr radius involves <i>ℏ</i> and is about <i>5.29×10<sup>−11</sup> m</i>, much larger.</p>",
+   "D": "<p>The Compton wavelength also involves <i>ℏ</i> and is a distinct quantum length scale.</p>"
+  }
+ },
+ "MCQ-16": {
+  "answer": "C",
+  "page": 8,
+  "why": "<p>With <i>r<sub>e</sub></i> fixed, <i>Q ∝ λ</i>, so doubling wavelength doubles <i>Q</i>.</p>",
+  "other": {
+   "A": "<p>This reverses the direct proportionality between <i>Q</i> and wavelength in the stated radiation-limited model.</p>",
+   "B": "<p>Wavelength appears linearly in the numerator, so it cannot leave <i>Q</i> unchanged.</p>",
+   "D": "<p>Quadrupling would require a <i>λ<sup>2</sup></i> dependence, which the formula does not contain.</p>"
+  }
+ },
+ "MCQ-17": {
+  "answer": "B",
+  "page": 8,
+  "why": "<p>Energy lifetime is <i>Q/ω</i>; multiplying by frequency <i>ω/(2π)</i> gives <i>Q/(2π)</i> cycles.</p>",
+  "other": {
+   "A": "<p>This multiplies rather than divides by the radians per cycle and overcounts cycles by <i>4π<sup>2</sup></i>.</p>",
+   "C": "<p><i>Q</i> measures radians of evolution to the energy decay scale, not cycles directly.</p>",
+   "D": "<p>High <i>Q</i> produces many cycles, whereas <i>1/Q</i> becomes smaller.</p>"
+  }
+ },
+ "MCQ-18": {
+  "answer": "C",
+  "page": 9,
+  "why": "<p>Fractional linewidth is approximately <i>1/Q</i>, so <i>Δν≈ν/Q</i> for weak damping.</p>",
+  "other": {
+   "A": "<p>Multiplying by <i>Q</i> makes a higher-quality resonance broader, contrary to its longer coherence.</p>",
+   "B": "<p><i>Q/ν</i> has units of time, not frequency.</p>",
+   "D": "<p>This has time units and is not a spectral width.</p>"
+  }
+ },
+ "MCQ-19": {
+  "answer": "C",
+  "page": 9,
+  "why": "<p>Thermal velocities Doppler-shift emitters, and collisions interrupt phase and perturb levels; both can broaden beyond the natural line.</p>",
+  "other": {
+   "A": "<p>Vacuum propagation alone does not supply the velocity distribution or collision rate that broadens a gas ensemble.</p>",
+   "B": "<p>Removing collisions reduces one broadening channel rather than creating an extra one.</p>",
+   "D": "<p>Increasing <i>Q</i> narrows a line and lengthens decay, so it cannot explain added width.</p>"
+  }
+ },
+ "MCQ-20": {
+  "answer": "D",
+  "page": 9,
+  "why": "<p>Larger damping increases energy-loss rate, shortens coherence or lifetime, and broadens the resonance.</p>",
+  "other": {
+   "A": "<p>Narrow and long-lived behavior corresponds to weaker, not stronger, damping.</p>",
+   "B": "<p>Damping is a principal parameter controlling resonance width.</p>",
+   "C": "<p>Shorter lifetime implies broader Fourier spectrum, not a narrower line.</p>"
+  }
+ },
+ "MCQ-21": {
+  "answer": "C",
+  "page": 9,
+  "why": "<p>The pair of cross products combine into <i>2A<sub>1</sub>A<sub>2</sub>cos(φ<sub>1</sub>-φ<sub>2</sub>)</i>, which may enhance or reduce intensity.</p>",
+  "other": {
+   "A": "<p>A linear amplitude difference describes only one opposite-phase special case, not the general intensity correction.</p>",
+   "B": "<p>Difference of self terms is not the interference term produced by squaring a phasor sum.</p>",
+   "D": "<p>This lacks phase dependence and has the wrong coefficient.</p>"
+  }
+ },
+ "MCQ-22": {
+  "answer": "D",
+  "page": 10,
+  "why": "<p>Positive and negative cosine values balance over a full uniformly sampled phase cycle.</p>",
+  "other": {
+   "A": "<p>A mean cosine of one requires stable zero phase, not uniform sampling.</p>",
+   "B": "<p>Negative one requires stable opposition rather than all phases.</p>",
+   "C": "<p>Averaging cannot double a normalized cosine bounded between negative and positive one.</p>"
+  }
+ },
+ "MCQ-23": {
+  "answer": "B",
+  "page": 10,
+  "why": "<p>Integrating over many fringe phases combines regions with opposite cross-term signs, reducing or eliminating observed modulation.</p>",
+  "other": {
+   "A": "<p>Detector aperture does not alter the vacuum wavelength of the arriving field.</p>",
+   "C": "<p>Sources continue radiating; only the detector's spatial resolution changes.</p>",
+   "D": "<p>A large aperture does not necessarily rotate polarization, though polarization averaging can be a separate visibility loss.</p>"
+  }
+ },
+ "MCQ-24": {
+  "answer": "D",
+  "page": 10,
+  "why": "<p><i>T<sub>b</sub>=1/Δν=1/500=0.00200 s=2.00 ms</i>.</p>",
+  "other": {
+   "A": "<p>Half a second corresponds to a <i>2 Hz</i> difference.</p>",
+   "B": "<p>Five hundred seconds is the reciprocal relation reversed by many orders of magnitude.</p>",
+   "C": "<p>Five milliseconds corresponds to <i>200 Hz</i>.</p>"
+  }
+ },
+ "MCQ-25": {
+  "answer": "C",
+  "page": 10,
+  "why": "<p>A slow average removes the oscillating beat cross term, leaving <i>I<sub>1</sub>+I<sub>2</sub></i>, or twice one-source intensity for equal sources.</p>",
+  "other": {
+   "A": "<p>The self-intensity terms remain positive even when the cross term averages away.</p>",
+   "B": "<p>Four times one-source intensity requires stable in-phase fields, not averaging over many relative phases.</p>",
+   "D": "<p>Average physical intensity is nonnegative; negative cross terms can reduce but not make the total squared field negative.</p>"
+  }
+ },
+ "MCQ-26": {
+  "answer": "C",
+  "page": 11,
+  "why": "<p>Random pairwise cross terms average to zero, leaving <i>N</i> equal self-intensity contributions.</p>",
+  "other": {
+   "A": "<p><i>N<sup>2</sup></i> is the aligned coherent directional scaling, not the random-phase ensemble average.</p>",
+   "B": "<p><i>√(N)</i> characterizes typical random resultant amplitude, not intensity.</p>",
+   "D": "<p>Adding more independent emitters increases rather than decreases average intensity.</p>"
+  }
+ },
+ "MCQ-27": {
+  "answer": "A",
+  "page": 11,
+  "why": "<p>Aligned fields make amplitude <i>NA</i>; squaring it gives directional intensity <i>N<sup>2</sup>A<sup>2</sup></i>.</p>",
+  "other": {
+   "B": "<p>Linear <i>N</i> scaling applies when pairwise cross terms average away.</p>",
+   "C": "<p><i>√(N)</i> is a random-walk amplitude scale, not coherent intensity.</p>",
+   "D": "<p>There is no general one-half factor in the ratio to one-source intensity.</p>"
+  }
+ },
+ "MCQ-28": {
+  "answer": "B",
+  "page": 11,
+  "why": "<p>A two-dimensional random phasor walk has mean squared magnitude <i>NA<sup>2</sup></i>, giving typical magnitude of order <i>√(N) A</i>.</p>",
+  "other": {
+   "A": "<p><i>NA</i> requires all phases aligned, not random.</p>",
+   "C": "<p>The result does not shrink inversely with source number.</p>",
+   "D": "<p>The ensemble mean vector may vanish, but individual realizations generally have nonzero resultant.</p>"
+  }
+ },
+ "MCQ-29": {
+  "answer": "B",
+  "page": 11,
+  "why": "<p>A field remains correlated over the distance it propagates during the coherence time, giving the scale <i>cτ<sub>c</sub></i>.</p>",
+  "other": {
+   "A": "<p>Dividing time by speed has units incompatible with length.</p>",
+   "C": "<p>This expression has incorrect dimensions.</p>",
+   "D": "<p>The square root of speed times time does not produce a length.</p>"
+  }
+ },
+ "MCQ-30": {
+  "answer": "C",
+  "page": 11,
+  "why": "<p>Independence here means mutual correlations do not survive the specified detector averaging, so cross terms contribute negligibly.</p>",
+  "other": {
+   "A": "<p>Maxwell's linear equations still require fields from all sources to superpose.</p>",
+   "B": "<p>Sources can share polarization and still be independent in temporal phase.</p>",
+   "D": "<p>Absolute zero phase is neither required nor meaningful for all times; relative phase stability is what matters.</p>"
+  }
+ },
+ "MCQ-31": {
+  "answer": "D",
+  "page": 12,
+  "why": "<p>Power divided by irradiance has units <i>W/(W m<sup>−2</sup>)=m<sup>2</sup></i>.</p>",
+  "other": {
+   "A": "<p>Watts measure scattered power, the numerator of the cross-section definition.</p>",
+   "B": "<p>Inverse area can describe number density per area but not a scattering cross section.</p>",
+   "C": "<p>Watts per square metre measure incident irradiance, the denominator.</p>"
+  }
+ },
+ "MCQ-32": {
+  "answer": "B",
+  "page": 12,
+  "why": "<p>Radiation field is proportional to acceleration, and reradiated power is proportional to acceleration amplitude squared.</p>",
+  "other": {
+   "A": "<p>Reversing displacement sign changes phase but does not alone set radiated power.</p>",
+   "C": "<p>A static offset has no oscillatory acceleration and therefore does not produce this radiation.</p>",
+   "D": "<p>Integration time affects measured averaging but does not generate the scatterer's emitted field.</p>"
+  }
+ },
+ "MCQ-33": {
+  "answer": "D",
+  "page": 12,
+  "why": "<p>Without damping, the ideal linear oscillator denominator vanishes at resonance, predicting an unbounded steady response outside the model's validity.</p>",
+  "other": {
+   "A": "<p>Damping makes the resonant response finite, not identically zero.</p>",
+   "B": "<p>The denominator remains a frequency-response factor; area units come from the prefactor.</p>",
+   "C": "<p>The incident drive remains present and supplies scattered energy.</p>"
+  }
+ },
+ "MCQ-34": {
+  "answer": "B",
+  "page": 12,
+  "why": "<p>Setting <i>ω<sub>0</sub>=0</i> makes the frequency factors cancel, yielding the constant low-energy free-electron Thomson cross section.</p>",
+  "other": {
+   "A": "<p>A bound oscillator far below resonance gives Rayleigh's fourth-power dependence.</p>",
+   "C": "<p>A large droplet requires finite-size scattering, often Mie theory.</p>",
+   "D": "<p>Zero damping at exact resonance creates an unphysical divergence rather than a constant Thomson limit.</p>"
+  }
+ },
+ "MCQ-35": {
+  "answer": "A",
+  "page": 13,
+  "why": "<p>For <i>ω&lt;&lt;ω<sub>0</sub></i>, the denominator is nearly constant while acceleration supplies <i>ω<sup>2</sup></i>; power and cross section scale as <i>ω<sup>4</sup></i>.</p>",
+  "other": {
+   "B": "<p>This would predict more scattering at longer wavelength, opposite the Rayleigh trend.</p>",
+   "C": "<p>Frequency squared is the acceleration-amplitude dependence before radiated power is squared.</p>",
+   "D": "<p>Frequency independence describes the Thomson free-electron limit, not a bound below-resonance oscillator.</p>"
+  }
+ },
+ "MCQ-36": {
+  "answer": "D",
+  "page": 13,
+  "why": "<p><i>σ<sub>400</sub>/σ<sub>800</sub>=(800/400)<sup>4</sup>=2<sup>4</sup>=16</i>.</p>",
+  "other": {
+   "A": "<p>Two is the wavelength ratio, not its fourth power.</p>",
+   "B": "<p>Four squares the wavelength ratio only once.</p>",
+   "C": "<p>Eight is a cubic dependence.</p>"
+  }
+ },
+ "MCQ-37": {
+  "answer": "C",
+  "page": 13,
+  "why": "<p>Rayleigh scattering preferentially redirects shorter visible wavelengths from sunlight into lines of sight away from the solar disk.</p>",
+  "other": {
+   "A": "<p>Small dispersion of phase speed does not generate the diffuse blue radiance.</p>",
+   "B": "<p>Atmospheric molecules reradiate energy supplied by sunlight; they are not unilluminated blue emitters in this model.</p>",
+   "D": "<p>Red light enters and traverses the atmosphere; it is simply scattered less strongly in the elementary regime.</p>"
+  }
+ },
+ "MCQ-38": {
+  "answer": "A",
+  "page": 13,
+  "why": "<p>The slanted sunset path has larger atmospheric column, selectively scattering more blue from the direct beam and enriching the transmitted red-orange portion.</p>",
+  "other": {
+   "B": "<p>Solar surface temperature does not undergo a daily cooling tied to an observer's horizon.</p>",
+   "C": "<p>The reddening occurs in the long atmospheric path, not because vacuum changes at sunset.</p>",
+   "D": "<p>Photon travel-time differences are far too small and do not explain steady spectral filtering.</p>"
+  }
+ },
+ "MCQ-39": {
+  "answer": "A",
+  "page": 14,
+  "why": "<p>Forward reradiated fields retain organized phase with the incident wave and contribute to the resultant phase velocity and refractive index.</p>",
+  "other": {
+   "B": "<p>Random positions cancel many off-axis cross terms, so all directions are not equivalent.</p>",
+   "C": "<p>Exact backscatter is not the direction that builds the transmitted refracted wave.</p>",
+   "D": "<p>A dipole does not radiate along its oscillation axis, so that direction cannot be the general coherent refractive contribution.</p>"
+  }
+ },
+ "MCQ-40": {
+  "answer": "B",
+  "page": 14,
+  "why": "<p>Off-axis phase differences vary with random positions and molecular motion, causing pairwise cosine terms to average approximately to zero.</p>",
+  "other": {
+   "A": "<p>Molecules remain charged systems; phase statistics, not loss of charge, justify intensity addition.</p>",
+   "C": "<p>Incident electric fields accelerate bound charges, which is the origin of scattering.</p>",
+   "D": "<p>A perfect crystal has organized positions and coherent diffraction, unlike the stated dilute moving gas.</p>"
+  }
+ },
+ "MCQ-41": {
+  "answer": "C",
+  "page": 14,
+  "why": "<p>Aligned scattering fields give amplitude <i>N</i> times one field and intensity <i>N<sup>2</sup></i> times one-source intensity in that direction.</p>",
+  "other": {
+   "A": "<p>Linear <i>N</i> is the random-phase intensity sum.</p>",
+   "B": "<p><i>√(N)</i> is a typical random field-amplitude scale.</p>",
+   "D": "<p>More aligned scatterers do not reduce intensity inversely.</p>"
+  }
+ },
+ "MCQ-42": {
+  "answer": "A",
+  "page": 14,
+  "why": "<p>Once particle dimensions approach wavelength, incident and scattered phases differ across it, and internal boundary-value physics invalidates point-cluster addition.</p>",
+  "other": {
+   "B": "<p>Light speed remains finite and nonzero; the approximation fails through phase structure.</p>",
+   "C": "<p>Particle growth does not remove elementary charge.</p>",
+   "D": "<p>Large particles can both scatter and absorb; scattering does not automatically convert entirely to absorption.</p>"
+  }
+ },
+ "MCQ-43": {
+  "answer": "B",
+  "page": 15,
+  "why": "<p>Cloud droplets have finite size and often multiple-scatter many visible wavelengths, producing broad white or gray radiance rather than pure Rayleigh blue.</p>",
+  "other": {
+   "A": "<p>Water molecules contain electrons and interact strongly with electromagnetic fields.</p>",
+   "C": "<p>Clouds scatter visible sunlight; their thermal infrared emission is a different phenomenon.</p>",
+   "D": "<p>Droplets contain vast numbers of molecules and are much larger, not smaller, than one molecule.</p>"
+  }
+ },
+ "MCQ-44": {
+  "answer": "D",
+  "page": 15,
+  "why": "<p>The component oscillating along the line of sight cannot radiate toward that observer, leaving a strongly linearly polarized scattered field.</p>",
+  "other": {
+   "A": "<p>The viewing geometry suppresses one driven dipole component and therefore selects a polarization.</p>",
+   "B": "<p>Ideal dipole scattering of unpolarized light at <i>90°</i> produces linear, not necessarily circular, polarization.</p>",
+   "C": "<p>A transverse driven component radiates toward the observer, so intensity is not zero.</p>"
+  }
+ },
+ "MCQ-45": {
+  "answer": "A",
+  "page": 15,
+  "why": "<p>Projected field amplitude is <i>Ecosβ</i>; intensity squares the projection, giving Malus's <i>cos<sup>2</sup>β</i> law.</p>",
+  "other": {
+   "B": "<p>A single cosine applies to field amplitude, not transmitted intensity.</p>",
+   "C": "<p>This product does not yield the correct maximum at aligned axes.</p>",
+   "D": "<p>Analyzer response is periodic in angle, not an unbounded quadratic.</p>"
+  }
+ },
+ "MCQ-46": {
+  "answer": "C",
+  "page": 15,
+  "why": "<p><i>n</i> has inverse-volume units, <i>σ</i> has area, and <i>L</i> has length, so <i>nσ L</i> is dimensionless.</p>",
+  "other": {
+   "A": "<p>This reverses the product and has incorrect dimensions.</p>",
+   "B": "<p>Dividing density by area and length does not produce a dimensionless optical depth.</p>",
+   "D": "<p>Quantities with different units cannot be added.</p>"
+  }
+ },
+ "MCQ-47": {
+  "answer": "A",
+  "page": 16,
+  "why": "<p>Of the <i>25%</i> missing from the direct beam, <i>20%</i> is measured as scattered, leaving <i>5%</i> for absorption and unmeasured channels before corrections.</p>",
+  "other": {
+   "B": "<p>This labels known scattered energy as absorbed and violates the measurement.</p>",
+   "C": "<p>The integrating detector directly reports a nonzero scattered fraction.</p>",
+   "D": "<p>The percentages can satisfy conservation when the residual is assigned and uncertainties are included.</p>"
+  }
+ },
+ "MCQ-48": {
+  "answer": "C",
+  "page": 16,
+  "why": "<p>The size parameter <i>x=2π a/λ</i> compares particle circumference scale with wavelength and is dimensionless.</p>",
+  "other": {
+   "A": "<p>A product of two lengths is dimensional and does not compare them.</p>",
+   "B": "<p>Radius divided by speed has units of time.</p>",
+   "D": "<p>This expression has units involving inverse speed and cannot classify electromagnetic size.</p>"
+  }
+ },
+ "MCQ-49": {
+  "answer": "A",
+  "page": 16,
+  "why": "<p>A free electron yields the frequency-independent Thomson regime, while a bound oscillator far below resonance yields Rayleigh's <i>ω<sup>4</sup></i> law.</p>",
+  "other": {
+   "B": "<p>This reverses the two physical limits.</p>",
+   "C": "<p>Large-droplet scattering is a finite-size boundary problem, and vacuum itself is not a Rayleigh particle.</p>",
+   "D": "<p>Resonant atomic scattering is strongly frequency dependent and requires damping and quantum structure.</p>"
+  }
+ },
+ "MCQ-50": {
+  "answer": "B",
+  "page": 16,
+  "why": "<p>Total scattering from independent dilute particles is proportional to their number, so particle count or density times illuminated volume is required.</p>",
+  "other": {
+   "A": "<p>A subjective color label cannot convert a sample's total cross section into a per-particle value.</p>",
+   "C": "<p>Antenna feed current is unrelated to an optical sample's particle number.</p>",
+   "D": "<p><i>r<sub>e</sub></i> supplies a classical scale but does not reveal how many molecules contributed or their bound-electron response.</p>"
+  }
+ },
+ "FRQ-01": {
+  "page": 22,
+  "why": "<p><b>(a)</b> With rms current,</p><span data-pending=\"1-32A-22-17\"></span><p><b>(b)</b> If <i>0.750 A</i> is peak, its rms value is <i>0.750/√(2)</i>. Using the same equivalent resistance,</p><span data-pending=\"1-32A-22-18\"></span><p><b>(c)</b> Charges driven in the conductor launch fields that carry positive average energy flux to infinity. The generator must replace that energy. At the feed, the in-phase voltage-current component therefore appears as a real resistance even when no appreciable conductor heat is generated.</p><p><b>(d)</b> Total terminal resistance can include conductor skin loss, dielectric loss, ground absorption, cable or matching-network loss, and radiation from unintended structures. A reactive mismatch changes accepted power but is not itself a real resistance; measurement error can also bias inference.</p>",
+  "review": "<ul><li><b>3 points:</b> Correct <i>80.0 Ω</i> with rms convention and units.</li><li><b>3 points:</b> Correct peak-to-rms conversion and <i>22.5 W</i>.</li><li><b>3 points:</b> Explains outward field energy and generator work as the real input component.</li><li><b>3 points:</b> States and explains two valid nonradiative or measurement contributions.</li></ul><h4>Acceptable alternatives</h4><p>Part (b) may be solved with <i>I<sub>rms</sub>=0.530 A</i>. An equivalent Poynting-flux or conservation argument is valid for part (c). Ground and structural radiation should be classified explicitly if counted as intended or unintended radiation.</p><h4>Common errors</h4><p>Using peak current directly in <i>I<sub>rms</sub><sup>2</sup>R</i> gives <i>45.0 W</i> again. Calling reactance heat loss confuses stored and dissipated energy. Radiation resistance is not a physical resistor that must become hot.</p>"
+ },
+ "FRQ-02": {
+  "page": 23,
+  "why": "<p><b>(a)</b> In the simple series model,</p><span data-pending=\"1-32A-23-16\"></span><p><b>(b)</b> Since <i>I<sub>rms</sub><sup>2</sup>=1.44 A<sup>2</sup></i>,</p><span data-pending=\"1-32A-23-17\"></span><span data-pending=\"1-32A-23-18\"></span><p>The two destinations sum to accepted power.</p><p><b>(c)</b> Matching governs how much available generator power reaches the antenna terminals. Efficiency governs what fraction of accepted real power becomes intended radiation. A perfectly matched load can be mostly heat, and a highly efficient radiator can reflect much of the incident line power if mismatched.</p><p><b>(d)</b> Far-field: measure calibrated co- and cross-polarized intensity over solid angle and integrate to obtain radiated power. Terminal: measure accepted power and rms feed current at a defined reference plane, and separately estimate material heat. Agreement should be tested within propagated uncertainties.</p>",
+  "review": "<ul><li><b>3 points:</b> Correct efficiency <i>0.800</i>.</li><li><b>3 points:</b> Correct three power values and conservation check.</li><li><b>3 points:</b> Distinguishes matching from accepted-power partition.</li><li><b>3 points:</b> Gives viable angular-field and terminal checks with calibration concepts.</li></ul><h4>Acceptable alternatives</h4><p>A reverberation chamber or comparison-gain method can replace direct angular integration. Calorimetry or validated electromagnetic loss simulation can estimate heat. Values rounded to <i>69.12</i>, <i>17.28</i>, and <i>86.40 W</i> are equivalent.</p><h4>Common errors</h4><p>Dividing loss resistance by total gives the loss fraction, not efficiency. Adding reactance to real-power resistance is wrong at steady average. Measuring forward line power without subtracting reflected power overstates accepted power.</p>"
+ },
+ "FRQ-03": {
+  "page": 24,
+  "why": "<p><b>(a)</b> A ring at polar angle <i>θ</i> has circumference <i>2π rsinθ</i> and width <i>r dθ</i>, so</p><span data-pending=\"1-32A-24-16\"></span><p><b>(b)</b> Multiplication gives</p><span data-pending=\"1-32A-24-17\"></span><p>The pattern supplies <i>sin<sup>2</sup>θ</i>, and spherical area supplies the third sine.</p><p><b>(c)</b> Since <i>∫<sub>0</sub><sup>π</sup>sin<sup>3</sup>θ dθ=4/3</i>,</p><span data-pending=\"1-32A-24-18\"></span><p><b>(d)</b> The <i>r<sup>−2</sup></i> flux cancels the <i>r<sup>2</sup></i> area. Limitations include nonrelativistic motion, point or compact source, vacuum propagation, far-zone observation, and classical rather than quantum dynamics. For arbitrary motion, the relativistic angular distribution differs.</p>",
+  "review": "<ul><li><b>3 points:</b> Correct band geometry and area.</li><li><b>3 points:</b> Correct integral setup and origin of <i>sin<sup>3</sup>θ</i>.</li><li><b>3 points:</b> Correct <i>4/3</i> integral and SI Larmor formula.</li><li><b>3 points:</b> Explains radius cancellation and names two valid model limits.</li></ul><h4>Acceptable alternatives</h4><p>Using <i>dA=r<sup>2</sup>sinθ dθ dφ</i> and integrating <i>φ</i> separately is equivalent. A substitution <i>u=cosθ</i> may show the integral. Historical notation earns credit only with its SI conversion.</p><h4>Common errors</h4><p>Using equal polar-angle strips as equal area omits <i>sinθ</i>. Leaving an <i>r</i> dependence signals failed cancellation. The formula is not valid for arbitrarily relativistic acceleration.</p>"
+ },
+ "FRQ-04": {
+  "page": 25,
+  "why": "<p><b>(a)</b> A proton has charge magnitude <i>q<sub>e</sub></i>. Therefore</p><span data-pending=\"1-32A-25-16\"></span><p>Its mass does not enter when acceleration is already specified.</p><p><b>(b)</b> Flux ratio is</p><span data-pending=\"1-32A-25-17\"></span><p><b>(c)</b> The band integral is <i>11/12</i>, while the whole integral is <i>4/3</i>. Thus the fraction is</p><span data-pending=\"1-32A-25-18\"></span><p><b>(d)</b> The field crossing a distant sphere samples retarded acceleration, but electromagnetic energy can also be stored temporarily in near fields and returned. Total energy over a complete acceleration episode or cycle is unambiguous; attributing every far-zone increment to one exact source instant can depend on boundary terms.</p>",
+  "review": "<ul><li><b>3 points:</b> Correct Larmor substitution and value near <i>5.1×10<sup>−19</sup> W</i>.</li><li><b>3 points:</b> Correct angular ratio <i>4</i>.</li><li><b>3 points:</b> Correct band fraction <i>11/16</i> with an integral basis.</li><li><b>3 points:</b> Explains retardation and near-field energy-accounting caution.</li></ul><h4>Acceptable alternatives</h4><p>Using <i>c=3.00×10<sup>8</sup> m s<sup>−1</sup></i> and rounded constants is acceptable. A symmetry argument can simplify the band integral. A modern Poynting-theorem boundary-term discussion is welcome.</p><h4>Common errors</h4><p>Inserting proton mass despite specified acceleration confuses force with radiation. Applying <i>sinθ</i> rather than <i>sin<sup>2</sup>θ</i> to flux gives ratio two. The band is not half of total merely because it is centered on broadside.</p>"
+ },
+ "FRQ-05": {
+  "page": 26,
+  "why": "<p><b>(a)</b> With <i>x=x<sub>0</sub>cosω t</i>,</p><span data-pending=\"1-32A-26-14\"></span><p>Hence</p><span data-pending=\"1-32A-26-15\"></span><p><b>(b)</b> The ratio is</p><span data-pending=\"1-32A-26-16\"></span><p><b>(c)</b> Since <i>e<sub>hist</sub><sup>2</sup>=q<sub>e</sub> <sup>2</sup>/(4πε<sub>0</sub>)</i>,</p><span data-pending=\"1-32A-26-17\"></span><p><b>(d)</b> A real antenna driven with fixed input power need not maintain constant displacement amplitude. Impedance, current distribution, matching, source size relative to wavelength, and losses change with frequency. The fourth-power comparison prescribes <i>x<sub>0</sub></i>, not generator power.</p>",
+  "review": "<ul><li><b>3 points:</b> Correct acceleration average and harmonic power.</li><li><b>3 points:</b> Correct scaling ratio <i>20.25</i>.</li><li><b>3 points:</b> Correct historical-to-SI conversion.</li><li><b>3 points:</b> Gives at least two concrete reasons fixed-power behavior differs.</li></ul><h4>Acceptable alternatives</h4><p>Students may write average power directly from peak acceleration. A complex-amplitude derivation is acceptable if the real-field one-half factor is handled. Any declared unit system used consistently can earn credit.</p><h4>Common errors</h4><p>Averaging acceleration before squaring gives zero power. The frequency change is fourth power and amplitude change is squared. Treating historical <i>e<sup>2</sup></i> as coulomb squared omits <i>4πε<sub>0</sub></i>.</p>"
+ },
+ "FRQ-06": {
+  "page": 27,
+  "why": "<p><b>(a)</b> Quality factor satisfies <i>1/Q=P/(ω<sub>0</sub>W)</i>. Substitution gives</p><span data-pending=\"1-32A-27-16\"></span><p><b>(b)</b> Define</p><span data-pending=\"1-32A-27-17\"></span><p>Then <i>1/Q=2r<sub>e</sub>ω<sub>0</sub>/(3c)=4π r<sub>e</sub>/(3λ)</i>, so <i>Q=3λ/(4π r<sub>e</sub>)</i>.</p><p><b>(c)</b> With <i>λ=500 nm</i> and <i>r<sub>e</sub>=2.818×10<sup>−15</sup> m</i>,</p><span data-pending=\"1-32A-27-18\"></span><p><b>(d)</b> The name arose from classical extended-charge models, but <i>r<sub>e</sub></i> is a combination of constants setting classical electromagnetic scales. The quantum electron is not modeled as a rigid charged sphere of that measured size.</p>",
+  "review": "<ul><li><b>3 points:</b> Correct substitution, cancellation, and <i>1/Q</i>.</li><li><b>3 points:</b> Correct <i>r<sub>e</sub></i> definition and wavelength derivation.</li><li><b>3 points:</b> Correct <i>Q≈4.24×10<sup>7</sup></i>.</li><li><b>3 points:</b> Accurate modern interpretation of the classical length scale.</li></ul><h4>Acceptable alternatives</h4><p>Using <i>2.82 fm</i> gives the same result. Algebra may begin with the damping rate. A discussion of scattering scale is a valid addition to part (d).</p><h4>Common errors</h4><p>Using only average kinetic energy halves stored energy and changes <i>Q</i>. Replacing angular frequency by ordinary frequency without <i>2π</i> corrupts the result. The radius name is historical, not geometric evidence.</p>"
+ },
+ "FRQ-07": {
+  "page": 28,
+  "why": "<p><b>(a)</b> Energy lifetime is</p><span data-pending=\"1-32A-28-17\"></span><p>Amplitude lifetime is <i>2τ<sub>W</sub>=4.00×10<sup>−8</sup> s</i>.</p><p><b>(b)</b> Cycles per energy lifetime are</p><span data-pending=\"1-32A-28-18\"></span><p><b>(c)</b> The angular width scale is</p><span data-pending=\"1-32A-28-19\"></span><p>Thus <i>Δν=Δω/(2π)=7.96×10<sup>6</sup> Hz</i>.</p><p><b>(d)</b> One must specify full width or half width, power or amplitude response, and angular or ordinary frequency. Real lines can also include Doppler, collision, field, transit-time, and instrument broadening.</p>",
+  "review": "<ul><li><b>3 points:</b> Correct two lifetimes with factor two.</li><li><b>3 points:</b> Correct <i>Q/(2π)</i> and numerical cycles.</li><li><b>3 points:</b> Correct two linewidth scales and units.</li><li><b>3 points:</b> Gives one convention issue and one real-system qualification.</li></ul><h4>Acceptable alternatives</h4><p>Equivalent significant figures are accepted. If a different oscillator convention defines <i>γ</i> as half width, full credit requires an explicit conversion. A wavelength-width estimate can supplement part (c).</p><h4>Common errors</h4><p>Calling <i>Q</i> the number of cycles loses <i>2π</i>. Giving equal energy and amplitude lifetimes loses the square relation. Radians per second and hertz are not numerically identical.</p>"
+ },
+ "FRQ-08": {
+  "page": 29,
+  "why": "<p><b>(a)</b> Inverse quality factors add:</p><span data-pending=\"1-32A-29-18\"></span><p>Thus <i>Q<sub>tot</sub>=1.71×10<sup>7</sup></i>.</p><p><b>(b)</b> Loss power is proportional to <i>1/Q</i>. The radiative fraction is</p><span data-pending=\"1-32A-29-19\"></span><p><b>(c)</b> Removing collisions eliminates the largest rate term, increasing total <i>Q</i>, lengthening lifetime, and narrowing the homogeneous line. The new inverse <i>Q</i> would be <i>2.50×10<sup>−8</sup></i>, or <i>Q=4.0×10<sup>7</sup></i>.</p><p><b>(d)</b> Collision broadening interrupts or perturbs each emitter and is homogeneous under an ideal common rate. Doppler broadening arises from a distribution of velocity-dependent center frequencies and is inhomogeneous.</p>",
+  "review": "<ul><li><b>3 points:</b> Correct inverse-rate sum and <i>1.71×10<sup>7</sup></i>.</li><li><b>3 points:</b> Correct radiative loss fraction <i>0.286</i>.</li><li><b>3 points:</b> Correct direction of change and new <i>Q</i> after removing collisions.</li><li><b>3 points:</b> Meaningful homogeneous-versus-inhomogeneous distinction.</li></ul><h4>Acceptable alternatives</h4><p>The fraction <i>2/7</i> is exact for the rounded inputs. A Voigt-profile explanation is acceptable. If other-channel terminology differs, rate arithmetic must remain clear.</p><h4>Common errors</h4><p>Adding <i>Q</i> values makes more loss appear beneficial. Radiative fraction is a fraction of rates, not <i>Q<sub>rad</sub>/Q<sub>total</sub></i>. Doppler width does not require collisions.</p>"
+ },
+ "FRQ-09": {
+  "page": 30,
+  "why": "<p><b>(a)</b> Calibrate complex voltage and current or accepted power at a defined antenna feed plane. Subtract reflected line power, state peak or rms current, tune or record reactance, and estimate conductor, dielectric, matching, cable, and ground losses. Terminal inference uses <i>R<sub>rad</sub>=P<sub>rad</sub>/I<sub>rms</sub><sup>2</sup></i>, not total resistance blindly.</p><p><b>(b)</b> In a far-field range or chamber, measure both polarization components of irradiance over a sufficiently dense angular grid. Convert samples to power per solid angle, integrate over <i>4π</i>, and correct for unavailable angles or use symmetry only when verified.</p><p><b>(c)</b> Multipath: absorbers, time gating, or range changes. Probe calibration: comparison source and traceable gain. Cable/support radiation: balun, shielding, and current probes. Near-field error: increase range or near-to-far transform. Detector nonlinearity: calibrated attenuation sweep.</p><p><b>(d)</b> Compare integrated far-field <i>P<sub>rad</sub></i> with accepted terminal power minus independently measured heat and other losses. Report residual and propagated uncertainty, including correlated calibration terms; agreement means the residual is statistically consistent with zero, not exactly zero by definition.</p>",
+  "review": "<ul><li><b>3 points:</b> Defines feed plane, accepted power, current convention, and loss separation.</li><li><b>3 points:</b> Describes calibrated vector angular integration over solid angle.</li><li><b>3 points:</b> Gives three systematics with matched controls.</li><li><b>3 points:</b> States a numerical closure test and uncertainty treatment.</li></ul><h4>Acceptable alternatives</h4><p>Reverberation-chamber, Wheeler-cap, or validated full-wave methods may supplement one route. Calorimetry is valid for loss. A normalized gain comparison can replace absolute scanning if traceability is maintained.</p><h4>Common errors</h4><p>Forward line power is not accepted power when reflection exists. One E-plane cut is not a full-sphere integration without proven symmetry. Declaring conservation does not eliminate measurement residuals.</p>"
+ },
+ "FRQ-10": {
+  "page": 30,
+  "why": "<p><b>(a)</b> The squared resultant is</p><span data-pending=\"1-32A-30-20\"></span><p><b>(b)</b> At <i>Δφ=0</i>, maximum is <i>(4+3)<sup>2</sup>=49</i>. At <i>π</i>, minimum is <i>(4-3)<sup>2</sup>=1</i>.</p><p><b>(c)</b> Equality to the self-term sum <i>25</i> requires <i>cosΔφ=0</i>, so</p><span data-pending=\"1-32A-31-17\"></span><p>Within one cycle the phases are <i>π/2</i> and <i>3π/2</i>.</p><p><b>(d)</b> A zero averaged cross term can result from stable quarter-cycle phase or from positive and negative values canceling in time, area, or ensemble. The instantaneous fields still add, and the positive self terms remain.</p>",
+  "review": "<ul><li><b>3 points:</b> Correct phasor-square expression.</li><li><b>3 points:</b> Correct extrema <i>49</i> and <i>1</i>.</li><li><b>3 points:</b> Correct phase family for zero cross term.</li><li><b>3 points:</b> Distinguishes field superposition from averaged cross-term loss.</li></ul><h4>Acceptable alternatives</h4><p>Rectangular phasor components or a cosine-law triangle are equivalent. Phase may be given modulo <i>2π</i>. \"Intensity units proportional to amplitude squared\" is sufficient.</p><h4>Common errors</h4><p>Adding separate intensities gives <i>25</i> for all phases and misses extrema. Unequal amplitudes cannot cancel to zero. A zero cross term does not eliminate self intensities.</p>"
+ },
+ "FRQ-11": {
+  "page": 31,
+  "why": "<p><b>(a)</b> Center the detector at <i>x<sub>0</sub></i>. Averaging the cosine from <i>x<sub>0</sub>-L/2</i> to <i>x<sub>0</sub>+L/2</i> gives</p><span data-pending=\"1-32A-31-18\"></span><p>Thus the visibility multiplier is <i>F(L)=|sin(π L/p)/(π L/p)|</i>.</p><p><b>(b)</b> For <i>L=p/2</i>,</p><span data-pending=\"1-32A-31-19\"></span><p>For <i>L=p</i>, <i>F=sinπ/π=0</i>.</p><p><b>(c)</b> If <i>L&lt;&lt; p</i>, the sinc tends to one and the detector approximates a point. If <i>L&gt;&gt; p</i>, many fringe signs are averaged and the envelope tends toward zero, aside from oscillatory sidelobes.</p><p><b>(d)</b> Repeat the measurement with progressively smaller apertures or image the pattern onto a spatially resolved array. If visibility returns with improved resolution while source settings remain unchanged, aperture averaging rather than source incoherence caused the loss.</p>",
+  "review": "<ul><li><b>3 points:</b> Correct integral and sinc modulation factor.</li><li><b>3 points:</b> Correct factors <i>2/π</i> and zero.</li><li><b>3 points:</b> Correct small- and large-aperture limits.</li><li><b>3 points:</b> Proposes a controlled resolution test with a clear inference.</li></ul><h4>Acceptable alternatives</h4><p>A Fourier-transform window derivation is equivalent. A detector array with numerical binning can vary effective aperture after acquisition. Signed sinc is acceptable if visibility uses its magnitude.</p><h4>Common errors</h4><p>Averaging field rather than detector intensity changes the problem. Omitting centering phase loses pattern position. One-period integration exactly removes the cosine only for uniform weighting.</p>"
+ },
+ "FRQ-12": {
+  "page": 32,
+  "why": "<p><b>(a)</b> The beat period is</p><span data-pending=\"1-32A-32-18\"></span><p><b>(b)</b> A rectangular average multiplies modulation by</p><span data-pending=\"1-32A-32-19\"></span><p>For <i>T<sub>m</sub>=2.00 ms</i>, <i>Δν T<sub>m</sub>=0.500</i>, so <i>F=2/π=0.637</i>.</p><p><b>(c)</b> Forty milliseconds spans ten beat periods. The numerator is <i>sin(10π)=0</i>, so an ideal uniform average removes the cross term and reports summed source intensities.</p><p><b>(d)</b> Finite coherence time corresponds to finite spectral width through Fourier correlation, but numerical factors depend on line shape and width definition. Detector integration applies another temporal filter. Observed visibility is set by both source correlation and detector response.</p>",
+  "review": "<ul><li><b>3 points:</b> Correct <i>4.00 ms</i> beat period.</li><li><b>3 points:</b> Correct averaging formula and <i>0.637</i>.</li><li><b>3 points:</b> Correct ten-period zero and summed-intensity interpretation.</li><li><b>3 points:</b> Relates time, spectrum, and detector without asserting a universal factor.</li></ul><h4>Acceptable alternatives</h4><p>Angular beat frequency <i>Δω=2πΔν</i> can be used consistently. Real filters may replace the rectangular sinc with their transfer function. A time trace explanation earns credit.</p><h4>Common errors</h4><p>Using <i>1/(2πΔν)</i> as the ordinary beat period loses a convention. Zero cross term does not imply zero intensity. Nonuniform exposure need not give an exact zero at ten periods.</p>"
+ },
+ "FRQ-13": {
+  "page": 33,
+  "why": "<p><b>(a)</b> Perfect alignment gives field <i>A<sub>R</sub>=100A</i> and directional intensity <i>A<sub>R</sub><sup>2</sup>=10,000A<sup>2</sup></i>.</p><p><b>(b)</b> Random pair cross terms average to zero, so</p><span data-pending=\"1-32A-33-21\"></span><p>A typical resultant amplitude is of order <i>√(100)A=10A</i>.</p><p><b>(c)</b> Vector phasors point in random directions, so their signed complex ensemble mean can cancel. Intensity squares magnitude before averaging and contains one positive <i>A<sup>2</sup></i> self term per source. Therefore mean intensity remains positive.</p><p><b>(d)</b> The <i>N<sup>2</sup></i> value applies to a direction or mode of phase alignment. Its angular width can shrink, destructive regions occur elsewhere, and total power must respect incident or feed energy and source interactions. Prescribed amplitudes may not remain unchanged when coupling is strong.</p>",
+  "review": "<ul><li><b>3 points:</b> Correct coherent amplitude and intensity.</li><li><b>3 points:</b> Correct random mean intensity and typical amplitude.</li><li><b>3 points:</b> Distinguishes mean vector from mean squared magnitude.</li><li><b>3 points:</b> States a valid directional, energy, or coupling qualification.</li></ul><h4>Acceptable alternatives</h4><p>A two-dimensional random-walk or variance derivation is valid. \"Root-mean-square amplitude <i>10A</i>\" is acceptable with ensemble meaning. An aperture narrowing argument is a strong qualification.</p><h4>Common errors</h4><p>Reporting zero random intensity confuses average field with average square. Reporting <i>100A</i> typical random amplitude assumes coherence. Directional <i>N<sup>2</sup></i> does not automatically integrate to <i>N<sup>2</sup></i> total power.</p>"
+ },
+ "FRQ-14": {
+  "page": 34,
+  "why": "<p><b>(a)</b> Let <i>x(t)=Re(x-tildee<sup>iω t</sup>)</i>. Substitution gives</p><span data-pending=\"1-32A-34-15\"></span><p>so</p><span data-pending=\"1-32A-34-16\"></span><p><b>(b)</b> Acceleration amplitude is</p><span data-pending=\"1-32A-34-17\"></span><p><b>(c)</b> Far below resonance, displacement is nearly in phase with force and weak, with acceleration carrying its differentiation phase. Near resonance, magnitude is large and damping controls phase near a quarter-cycle lag of displacement. Far above resonance, inertia dominates and displacement is approximately opposite the driving force.</p><p><b>(d)</b> Real atoms have discrete quantum levels, multiple allowed transitions, selection rules, populations, saturation, and quantum radiative damping. An undamped single oscillator also fails near resonance and ignores collisions and environmental shifts.</p>",
+  "review": "<ul><li><b>3 points:</b> Correct complex substitution and displacement.</li><li><b>3 points:</b> Correct acceleration magnitude and denominator.</li><li><b>3 points:</b> Meaningful magnitude and phase behavior in three regimes.</li><li><b>3 points:</b> Gives at least two specific classical-model limitations.</li></ul><h4>Acceptable alternatives</h4><p>Using <i>e<sup>−iω t</sup></i> changes the sign of the imaginary term but not magnitude; full credit requires consistency. A phase plot or tangent expression can support part (c).</p><h4>Common errors</h4><p>Omitting <i>ω<sup>2</sup></i> from acceleration loses Rayleigh scaling. Dropping damping at resonance creates divergence. A complex amplitude is not the physical field until its real part is taken.</p>"
+ },
+ "FRQ-15": {
+  "page": 35,
+  "why": "<p><b>(a)</b> The frequency fraction is dimensionless. The prefactor <i>r<sub>e</sub><sup>2</sup></i> has area units, so <i>σ<sub>s</sub></i> is area. Operationally, <i>P<sub>scat</sub>=I<sub>inc</sub>σ<sub>s</sub></i>; it is an effective area, not necessarily a geometric target.</p><p><b>(b)</b> For a free electron, <i>ω<sub>0</sub>=0</i>. Neglecting <i>γ</i> in the appropriate low-energy classical regime,</p><span data-pending=\"1-32A-35-18\"></span><p><b>(c)</b> If <i>ω&lt;&lt;ω<sub>0</sub></i>, denominator is approximately <i>ω<sub>0</sub><sup>4</sup></i>:</p><span data-pending=\"1-32A-35-19\"></span><p><b>(d)</b> Near resonance, damping and real transition structure control the finite response; the low-frequency approximation fails. At high photon energy, recoil and relativistic quantum effects require Klein-Nishina or more complete atomic scattering physics rather than Thomson.</p>",
+  "review": "<ul><li><b>3 points:</b> Correct unit analysis and operational definition.</li><li><b>3 points:</b> Correct Thomson derivation and domain.</li><li><b>3 points:</b> Correct Rayleigh derivation and wavelength scaling.</li><li><b>3 points:</b> Correct resonance and high-energy limitations.</li></ul><h4>Acceptable alternatives</h4><p>Numerically quoting <i>σ<sub>T</sub>≈6.65×10<sup>−29</sup> m<sup>2</sup></i> is welcome. A polarizability-based Rayleigh derivation is equivalent. Real-molecule qualifications can supplement part (d).</p><h4>Common errors</h4><p>Calling cross section a literal electron area misreads its definition. Setting <i>ω<sub>0</sub>=0</i> but retaining a Rayleigh <i>ω<sup>4</sup></i> result misses cancellation. The undamped resonant denominator cannot be trusted.</p>"
+ },
+ "FRQ-16": {
+  "page": 36,
+  "why": "<p><b>(a)</b> The ratio is</p><span data-pending=\"1-32A-36-17\"></span><p><b>(b)</b> Optical depth scales the same way:</p><span data-pending=\"1-32A-36-18\"></span><p><b>(c)</b> At <i>600 nm</i>, <i>T<sub>600</sub>=e<sup>−0.0800</sup>=0.923</i>. At <i>450 nm</i>, <i>T<sub>450</sub>=e<sup>−0.253</sup>=0.777</i>. Thus the direct shorter-wavelength component is more strongly depleted.</p><p><b>(d)</b> Perceived sky color also weights the solar spectrum, molecular composition, ozone absorption, eye sensitivity, aerosols, path geometry, and multiple scattering. The ratio compares ideal single-particle cross sections under equal incident spectral irradiance, not human color sensation.</p>",
+  "review": "<ul><li><b>3 points:</b> Correct ratio <i>4.35</i>.</li><li><b>3 points:</b> Correct blue optical depth near <i>0.253</i>.</li><li><b>3 points:</b> Correct two transmissions and interpretation.</li><li><b>3 points:</b> Gives at least three relevant perception or atmosphere qualifications.</li></ul><h4>Acceptable alternatives</h4><p>Values <i>0.2528</i>, <i>0.9231</i>, and <i>0.7767</i> are equivalent. A spectral-radiance explanation can replace eye terminology. Mentioning violet specifically is welcome if handled carefully.</p><h4>Common errors</h4><p>Inverting the wavelength ratio predicts weaker blue scattering. Replacing <i>e<sup>−τ</sup></i> with <i>1-τ</i> is only approximate; it is close here but should be labeled. Cross-section ratio is not perceived brightness ratio.</p>"
+ },
+ "FRQ-17": {
+  "page": 37,
+  "why": "<p><b>(a)</b> Scattering optical depth is</p><span data-pending=\"1-32A-37-20\"></span><p>Direct transmission from scattering alone is <i>e<sup>−τ</sup><sub>s</sub>=0.999800</i>.</p><p><b>(b)</b> A <i>0.0300%</i> loss is <i>3.00×10<sup>−4</sup></i>. In the weak-loss limit, total optical depth is approximately that fraction. Therefore</p><span data-pending=\"1-32A-37-21\"></span><p><b>(c)</b> Both processes remove photons from the direct detector cone. A transmission meter measures extinction, the sum of scattering and absorption contributions under the simple model.</p><p><b>(d)</b> Use an integrating sphere to collect scattered light over angle while separately measuring direct transmission and reflection. Correct for port loss, sphere wall response, cell blank, detector spectral sensitivity, and incomplete forward collection.</p>",
+  "review": "<ul><li><b>3 points:</b> Correct <i>2.00×10<sup>−4</sup></i> and transmission.</li><li><b>3 points:</b> Correct weak-loss absorption estimate <i>1.00×10<sup>−4</sup></i>.</li><li><b>3 points:</b> Explains why direct loss measures extinction.</li><li><b>3 points:</b> Describes an integrating measurement and at least one specific calibration.</li></ul><h4>Acceptable alternatives</h4><p>An exact logarithmic total optical depth from <i>T=0.999700</i> changes only tiny higher-order terms and is valid. Angular goniometry can replace a sphere if integrated carefully.</p><h4>Common errors</h4><p>Optical depth is dimensionless, not a percentage until converted. Assigning all direct loss to absorption ignores measured scattering. A sphere without blank and port calibration is not absolute.</p>"
+ },
+ "FRQ-18": {
+  "page": 37,
+  "why": "<p><b>(a)</b> Aligned fields give <i>I<sub>coh</sub>/I<sub>1</sub>=N<sup>2</sup>=40,000</i>. Independent random phases give <i>mean(I)/I<sub>1</sub>=N=200</i>. The ideal directional coherent enhancement over random average is a factor of <i>200</i>.</p><p><b>(b)</b> The size parameter is</p><span data-pending=\"1-32A-38-17\"></span><p><b>(c)</b> A strict Rayleigh approximation requires <i>x&lt;&lt;1</i>. A value near <i>0.5</i> is below one but not clearly much smaller; Rayleigh may give qualitative trends but finite-size corrections can be significant.</p><p><b>(d)</b> Condensation puts many molecules within correlated volumes, strongly increasing scattering. As droplets approach and exceed visible wavelengths, internal phase and boundary effects flatten simple <i>λ<sup>−4</sup></i> selectivity; broad sizes and multiple scattering make clouds bright and nearly white or gray.</p>",
+  "review": "<ul><li><b>3 points:</b> Correct <i>40,000</i>, <i>200</i>, and enhancement comparison.</li><li><b>3 points:</b> Correct size parameter <i>0.503</i>.</li><li><b>3 points:</b> Appropriate cautious regime assessment.</li><li><b>3 points:</b> Connects clustering, finite size, color, and multiple scattering.</li></ul><h4>Acceptable alternatives</h4><p>Calling <i>x=0.5</i> \"marginal Rayleigh\" is appropriate. A Mie-theory or structure-factor discussion is valid. Directional versus total-power qualification can supplement part (a).</p><h4>Common errors</h4><p>Using <i>N<sup>2</sup></i> for random phases ignores averaged cross terms. Omitting <i>2π</i> understates size parameter. Rayleigh is an asymptotic limit, not a hard boundary at <i>x=1</i>.</p>"
+ },
+ "FRQ-19": {
+  "page": 38,
+  "why": "<p><b>(a)</b> A driven dipole radiates no field along its oscillation axis. At a <i>90°</i> viewing direction, the incident polarization component that drives motion along the observer's line of sight is invisible. The perpendicular driven component radiates toward the observer, selecting a linear polarization.</p><p><b>(b)</b> An ideal analyzer transmits</p><span data-pending=\"1-32A-38-18\"></span><p>where <i>β</i> is relative to the selected polarization.</p><p><b>(c)</b> With <i>I<sub>min</sub>=0.20I<sub>max</sub></i>,</p><span data-pending=\"1-32A-39-17\"></span><p><b>(d)</b> Multiple scattering, aerosol scattering, background light, finite angular acceptance, and imperfect analyzers can reduce polarization. Test by changing viewing angle, using narrow fields of view, comparing clear and hazy conditions, or rotating a calibrated analyzer through a full cycle.</p>",
+  "review": "<ul><li><b>3 points:</b> Correct dipole-null polarization argument.</li><li><b>3 points:</b> Correct analyzer law and angle definition.</li><li><b>3 points:</b> Correct degree <i>0.667</i>.</li><li><b>3 points:</b> Gives two physical causes and one controlled test.</li></ul><h4>Acceptable alternatives</h4><p>A vector projection diagram or Stokes-parameter explanation is equivalent. The minimum-to-maximum ratio may be used directly. Instrument extinction is valid if distinguished from atmospheric physics.</p><h4>Common errors</h4><p>Unpolarized incident light does not imply unpolarized scattered light at every angle. Analyzer field follows cosine, but intensity follows cosine squared. Degree of polarization is not simply <i>1-I<sub>min</sub>/I<sub>max</sub></i>.</p>"
+ },
+ "FRQ-20": {
+  "page": 39,
+  "why": "<p><b>(a)</b> Thomson scattering is the classical low-energy free-electron limit with nearly constant cross section. Rayleigh scattering describes bound, off-resonant particles much smaller than wavelength and gives approximate <i>λ<sup>−4</sup></i> scaling. Mie theory treats finite particles, especially spheres, with size comparable to wavelength and structured angular and spectral behavior.</p><p><b>(b)</b> In the forward direction, driven molecular fields retain organized phase with the incident wave and help form the refracted transmitted field. Off axis, random positions and molecular motion vary pair phases, so cross terms often average away and molecular intensities add.</p><p><b>(c)</b> With high Sun, a sideward sightline receives preferentially short-wavelength Rayleigh-scattered light, producing blue sky. Near sunset, direct sunlight traverses a longer atmospheric column; more blue is scattered out, leaving red-orange transmission. Aerosols and multiple scattering modify both.</p><p><b>(d)</b> Measure angular spectral radiance at several wavelengths and solar elevations, plus linear polarization versus viewing angle. Compare clear, hazy, and cloudy conditions and record direct-beam transmission. Rayleigh behavior predicts strong short-wavelength and near-<i>90°</i> polarization; weak color dependence, forward peaks, and depolarization reveal larger particles or multiple scattering.</p>",
+  "review": "<ul><li><b>3 points:</b> Correctly distinguishes three regimes and domains.</li><li><b>3 points:</b> Explains forward coherence and off-axis averaging.</li><li><b>3 points:</b> Gives distinct high-Sun side-scatter and sunset transmission geometries.</li><li><b>3 points:</b> Designs wavelength-angle-polarization observations with falsifiable limitations.</li></ul><h4>Acceptable alternatives</h4><p>An optical-depth radiative-transfer framing is valid. Real aerosol absorption, ozone, ground reflection, and cloud microphysics may be added. A lidar or sun-photometer design can earn full credit if it tests the same variables.</p><h4>Common errors</h4><p>Applying Thomson to molecules or Rayleigh to large droplets ignores response and size. Blue sky and red sunset are not the same ray path viewed backward. Polarization provides an independent diagnostic and should not be omitted.</p>"
+ }
+});
