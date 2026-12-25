@@ -422,42 +422,82 @@ Feynman.add('1-38', 'answers', {
  "MCQ-43": {
   "answer": "B",
   "page": 28,
-  "why": "<p>The same bandwidth principle applies to time and angular frequency as to position and wave number. The decisive diagnostic is this: space--momentum and time--frequency share Fourier structure.</p>"
+  "why": "<p>For a pulse of duration <span class=\"fl-inline\">T</span>, two frequencies separated by <span class=\"fl-inline\">\\Delta f</span> slip by <span class=\"fl-inline\">\\Delta f T</span> cycles across the pulse. Shorten the pulse and a larger frequency separation is needed for the same phase slip. Rescaling a fixed envelope gives <span class=\"fl-inline\">\\Delta f\\propto1/T</span>.</p>",
+  "other": {
+   "A": "<p>Frequency counts cycles per unit time. The envelope duration tells how long those cycles persist.</p>",
+   "C": "<p>A short pulse can carry finite energy. Its duration restricts how sharply frequency can be specified.</p>",
+   "D": "<p>The bandwidth follows from the Fourier transform of the pulse before any detector response is included.</p>"
+  }
  },
  "MCQ-44": {
   "answer": "A",
   "page": 29,
-  "why": "<p>A finite duration broadens frequency and hence energy through <i>E=</i>ℏ<i>ω</i>, but conceptual details differ from canonical <i>x,p</i>. The decisive diagnostic is this: avoid overgeneralizing uncertainty formulas.</p>"
+  "why": "<p>Consider an excited population decaying as <span class=\"fl-inline\">e^{-t/\\tau}</span>. The corresponding amplitude decays as <span class=\"fl-inline\">e^{-t/(2\\tau)}</span>. Its Fourier intensity is proportional to</p><span class=\"fl-display\">\\frac{1}{(\\omega-\\omega_0)^2+(1/2\\tau)^2}.</span><p>The full width at half maximum is <span class=\"fl-inline\">1/\\tau</span> in angular frequency, giving <span class=\"fl-inline\">\\Delta E=\\hbar/\\tau</span> for this line and width convention.</p>",
+  "other": {
+   "B": "<p>A lifetime and a full spectral width have different definitions from the standard deviations of two canonical observables.</p>",
+   "C": "<p>The distribution of transition energies is compatible with conservation for the full system.</p>",
+   "D": "<p>Here time labels the evolution and the lifetime characterizes the decay. This argument requires no time operator.</p>"
+  }
  },
  "MCQ-45": {
   "answer": "D",
   "page": 29,
-  "why": "<p>The de Broglie relation <i>p=h/λ</i> is inverse. The decisive diagnostic is this: check de Broglie scaling before adding kinetic-energy relations.</p>"
+  "why": "<p>At the original wavelength the neutron momentum is <span class=\"fl-inline\">p=h/\\lambda</span>. After the wavelength doubles,</p><span class=\"fl-display\">p'=\\frac{h}{2\\lambda}=\\frac p2.</span><p>For comparison the nonrelativistic kinetic energy <span class=\"fl-inline\">p^2/(2m)</span> falls to a quarter.</p>",
+  "other": {
+   "A": "<p>A larger wavelength means a smaller wave number and hence a smaller momentum.</p>",
+   "B": "<p>A square enters the kinetic energy, while momentum itself scales inversely with wavelength.</p>",
+   "C": "<p>A fixed neutron mass still allows the speed and momentum to change.</p>"
+  }
  },
  "MCQ-46": {
   "answer": "D",
   "page": 30,
-  "why": "<p>Coherent interference at Bragg angles requires phase and wavelength. The decisive diagnostic is this: particle counting does not preclude wave amplitudes.</p>"
+  "why": "<p>At fixed lattice spacing, first-order peaks obey <span class=\"fl-inline\">\\sin\\theta=\\lambda/(2d)</span>. Changing neutron speed changes <span class=\"fl-inline\">\\lambda=h/(mv)</span> and shifts the peaks by a predictable amount. This angular pattern tests phase interference even if every neutron is counted separately.</p>",
+  "other": {
+   "A": "<p>Zero net charge tells us about electric coupling and gives no test of spatial phase.</p>",
+   "B": "<p>Both classical and quantum objects can have mass.</p>",
+   "C": "<p>Localized counts by themselves also occur for classical projectiles. The distribution across angles provides the additional evidence.</p>"
+  }
  },
  "MCQ-47": {
   "answer": "C",
   "page": 31,
-  "why": "<p>The terms scale as <i>1/a<sup>2</sup></i> and <i>1/a</i>, respectively. The decisive diagnostic is this: compare powers under rescaling.</p>"
+  "why": "<p>In the hydrogen estimate the kinetic cost is <span class=\"fl-inline\">A/a^2</span> and the attractive potential is <span class=\"fl-inline\">-B/a</span>. Replacing <span class=\"fl-inline\">a</span> by <span class=\"fl-inline\">a/2</span> gives</p><span class=\"fl-display\">K'=4K,\\qquad U'=2U.</span><p>The potential becomes more negative. The kinetic cost grows faster under repeated compression.</p>",
+  "other": {
+   "A": "<p>Only the inverse-first-power contribution doubles. The kinetic term depends on inverse radius squared.</p>",
+   "B": "<p>A tighter packet raises the kinetic energy, and the Coulomb potential has only one inverse power of radius.</p>",
+   "D": "<p>Both terms depend on the assumed size of the electron distribution.</p>"
+  }
  },
  "MCQ-48": {
   "answer": "B",
   "page": 31,
-  "why": "<p>The outer gap equals the sum of adjacent downward gaps. The decisive diagnostic is this: use consistent level ordering in Ritz arithmetic.</p>"
+  "why": "<p>The two gaps share level 1. Its energy cancels when the downward transition energies are added.</p><span class=\"fl-display\">h f_{30}=(E_3-E_1)+(E_1-E_0).</span><p>Thus <span class=\"fl-inline\">f_{30}=f_{31}+f_{10}=5+2=7</span> in the given units, regardless of whether a direct transition is strong enough to see.</p>",
+  "other": {
+   "A": "<p>Subtracting these adjacent gaps would count the shared intermediate energy twice with the same sign.</p>",
+   "C": "<p>Multiplying the frequencies would give squared frequency units. The gaps combine by addition.</p>",
+   "D": "<p>The common intermediate level gives exactly the relation needed to eliminate its unknown absolute energy.</p>"
+  }
  },
  "MCQ-49": {
   "answer": "B",
   "page": 32,
-  "why": "<p>Quantum formalism unifies effects that neither classical picture can represent completely. The decisive diagnostic is this: models are judged by domain and predictive consistency.</p>"
+  "why": "<p>A double slit gives a useful test. Localized detection events are easy to describe in particle language. Predicting the distribution of those events requires interference between path amplitudes. The rule <span class=\"fl-inline\">P=|a_1+a_2|^2</span> accounts for both observations in the coherent case.</p>",
+  "other": {
+   "A": "<p>An ordinary mixture of definite classical routes misses the phase-dependent minima in the count distribution.</p>",
+   "C": "<p>A classical mechanical wave alone does not explain why an ideal electron detector records individual quanta of charge.</p>",
+   "D": "<p>Adding classical route probabilities and coherent amplitudes for the same pair of alternatives would give conflicting predictions.</p>"
+  }
  },
  "MCQ-50": {
   "answer": "D",
   "page": 32,
-  "why": "<p>Statistical regularity is the observable content of a quantum probability prediction. The decisive diagnostic is this: probabilistic laws are falsifiable through ensembles.</p>"
+  "why": "<p>For independent repetitions with fixed outcome probability <span class=\"fl-inline\">p</span>, the observed fraction has standard deviation</p><span class=\"fl-display\">\\sigma_{\\hat p}=\\sqrt{\\frac{p(1-p)}{N}}.</span><p>Increasing the sample size by a factor of four halves this sampling uncertainty. Persistent deviations larger than the expected fluctuations invite a test of the preparation, apparatus and prediction.</p>",
+  "other": {
+   "A": "<p>Repetition sharpens an estimate of the distribution. Individual results can continue to vary.</p>",
+   "B": "<p>The same quantum constants enter every trial, however many trials are collected.</p>",
+   "C": "<p>Detector settings and efficiency still affect measured frequencies and must be kept under control.</p>"
+  }
  },
  "FRQ-01": {
   "page": 33,
