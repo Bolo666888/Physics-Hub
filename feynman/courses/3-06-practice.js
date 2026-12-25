@@ -249,7 +249,8 @@ Feynman.add('3-06', 'practice', {
     "<i>σ<sub>x</sub>σ<sub>y</sub>≠σ<sub>y</sub>σ<sub>x</sub></i>.",
     "Because normalization fails after the first rotation.",
     "Because one rotation becomes a probability."
-   ]
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-22",
@@ -260,7 +261,8 @@ Feynman.add('3-06', 'practice', {
     "<i>U=cosθ I-isinθ</i> <span class=\"fl-inline\">\\hat{\\mathbf{n}}</span>.",
     "<i>U=I+θ</i> exactly.",
     "<i>U=|</i> <span class=\"fl-inline\">\\hat{\\mathbf{n}}</span><i>·</i> <b><i>σ</i></b> <i>|<sup>2</sup></i>."
-   ]
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-23",
@@ -271,7 +273,8 @@ Feynman.add('3-06', 'practice', {
     "Every spatial rotation has four unrelated probabilities.",
     "Spinors live in ordinary three-space as classical arrows.",
     "A <i>2π</i> rotation is physically distinguishable in every isolated measurement."
-   ]
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-24",
@@ -281,8 +284,9 @@ Feynman.add('3-06', 'practice', {
     "Whenever both probabilities are nonzero, even if detectors record the paths.",
     "Only when one channel is blocked.",
     "Never; intermediate alternatives always require probability addition.",
-    "When the channels are recombined and no record distinguishes them."
-   ]
+    "When the paths recombine coherently into the same tested mode with no distinguishing record."
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-25",
@@ -293,7 +297,8 @@ Feynman.add('3-06', 'practice', {
     "Global phase is a visible longitude.",
     "Pure states lie on its surface, while mixed one-qubit states lie inside.",
     "An entangled subsystem must always have a surface point."
-   ]
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-26",
@@ -538,13 +543,14 @@ Feynman.add('3-06', 'practice', {
   {
    "id": "MCQ-46",
    "page": 13,
-   "prompt": "<p>When is order irrelevant for two rotations?</p>",
+   "prompt": "<p>When is the order of two rotations irrelevant to their exact spinor matrix product?</p>",
    "choices": [
     "When they share an axis or otherwise commute.",
     "For every pair of finite spatial rotations.",
     "Only when the axes are exactly perpendicular.",
     "Only when each angle equals <i>2π</i>, never for smaller commuting turns."
-   ]
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-47",
@@ -555,40 +561,44 @@ Feynman.add('3-06', 'practice', {
     "<i>I</i>.",
     "<i>-i</i> <span class=\"fl-inline\">\\hat{\\mathbf{n}}</span><i>·</i> <b><i>σ</i></b>, the half-turn result.",
     "The zero matrix, because the sine term vanishes."
-   ]
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-48",
    "page": 13,
-   "prompt": "<p>Which continuous rotation path most clearly distinguishes the endpoint in <i>SU(2)</i> from the corresponding endpoint in <i>SO(3)</i>?</p>",
+   "prompt": "<p>Starting from the identity, which continuous path returns to the same spatial orientation while ending at the other spinor representative of that orientation?</p>",
    "choices": [
-    "A <i>2π</i> spatial rotation maps to <i>-I</i> in <i>SU(2)</i>.",
-    "A <i>4π</i> rotation, because both groups then differ.",
-    "A <i>90<sup>°</sup></i> turn, because only <i>SU(2)</i> has quarter-turns.",
-    "The zero-angle identity, which is represented differently in the two groups."
-   ]
+    "A <span class=\"fl-inline\">2\\pi</span> rotation about one fixed axis.",
+    "A <span class=\"fl-inline\">4\\pi</span> rotation about one fixed axis.",
+    "A <span class=\"fl-inline\">90^\\circ</span> turn about a fixed axis.",
+    "Holding the angle at zero throughout."
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-49",
    "page": 13,
-   "prompt": "<p>What changes if a detector stores the intermediate channel?</p>",
+   "prompt": "<p>What changes when a detector stores perfectly distinguishable records of the intermediate channels and the final spin statistics are collected without sorting the records?</p>",
    "choices": [
     "The stored record acts like coherent recombination and restores the input spin.",
     "Nothing changes until a human reads the detector.",
     "The alternatives become distinguishable and the later statistics use an incoherent mixture unless the record is erased coherently.",
     "The record increases the interference cross term above its coherent value."
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-50",
    "page": 14,
-   "prompt": "<p>Where is the maximally mixed state?</p>",
+   "prompt": "<p>Where is the maximally mixed spin-half state in the Bloch sphere?</p>",
    "choices": [
     "At the north pole, representing definite <i>+z</i>.",
     "At the center.",
     "On the equator, where the <i>z</i> populations are equal.",
     "Outside the sphere, because its purity is lower than zero."
-   ]
+   ],
+   "section": "6"
   },
   {
    "id": "FRQ-01",

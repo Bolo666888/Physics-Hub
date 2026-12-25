@@ -202,7 +202,7 @@ Feynman.add('3-06', 'answers', {
  "MCQ-21": {
   "answer": "B",
   "page": 10,
-  "why": "<p>The Pauli generators have a nonzero commutator proportional to <i>σ<sub>z</sub></i>.</p>",
+  "why": "<p>The Pauli products depend on order,</p><span class=\"fl-display\">\\sigma_x\\sigma_y=i\\sigma_z,\\qquad \\sigma_y\\sigma_x=-i\\sigma_z.</span><p>When the rotation matrices are multiplied, the terms containing both sines therefore acquire opposite signs in the two orders. Special angles can make those terms vanish, but generically they survive.</p>",
   "other": {
    "A": "<p>Matrix products are order sensitive.</p>",
    "C": "<p>Each rotation remains normalized.</p>",
@@ -212,7 +212,7 @@ Feynman.add('3-06', 'answers', {
  "MCQ-22": {
   "answer": "A",
   "page": 10,
-  "why": "<p>Exponentiating the Pauli generator works because its square is identity.</p>",
+  "why": "<p>Define <span class=\"fl-inline\">N=\\hat{\\mathbf n}\\cdot\\boldsymbol\\sigma</span>. For a unit axis, <span class=\"fl-inline\">N^2=I</span>, so even powers of the generator give the identity and odd powers give <span class=\"fl-inline\">N</span>. Group the terms in the active exponential,</p><span class=\"fl-display\">U=e^{-i\\theta N/2}</span><span class=\"fl-display\">=\\cos(\\theta/2)I-i\\sin(\\theta/2)N.</span><p>Negating the angle produces the adjoint, as required for the inverse turn.</p>",
   "other": {
    "B": "<p>The full angle and vector dimensions are wrong.</p>",
    "C": "<p>A finite exponential is not exactly first order.</p>",
@@ -222,7 +222,7 @@ Feynman.add('3-06', 'answers', {
  "MCQ-23": {
   "answer": "A",
   "page": 10,
-  "why": "<p>Conjugation of Pauli observables is unchanged when <i>U</i> is replaced by <i>-U</i>.</p>",
+  "why": "<p>A physical spin direction is encoded by the Pauli expectations. Replacing a rotation by its negative gives</p><span class=\"fl-display\">(-U)^\\dagger\\sigma_j(-U)=U^\\dagger\\sigma_j U.</span><p>All three expectations therefore rotate in exactly the same way. A coherent reference can still detect a relative sign placed in one arm only.</p>",
   "other": {
    "B": "<p>The cover concerns group elements, not probability count.</p>",
    "C": "<p>Spinors are state-space objects.</p>",
@@ -232,7 +232,7 @@ Feynman.add('3-06', 'answers', {
  "MCQ-24": {
   "answer": "D",
   "page": 11,
-  "why": "<p>Indistinguishable alternatives to the same final event require amplitude addition.</p>",
+  "why": "<p>Each intermediate channel contributes a product of overlaps to the chosen final outcome. If the two contributions <span class=\"fl-inline\">a,b</span> reach the same final mode with identical records and a stable relative phase, the probability is</p><span class=\"fl-display\">|a+b|^2=|a|^2+|b|^2+2\\operatorname{Re}(a^*b).</span><p>Orthogonal records remove the last term from the unsorted counts.</p>",
   "other": {
    "A": "<p>A path record suppresses their cross term.</p>",
    "B": "<p>Blocking removes rather than coherently includes an alternative.</p>",
@@ -242,7 +242,7 @@ Feynman.add('3-06', 'answers', {
  "MCQ-25": {
   "answer": "C",
   "page": 11,
-  "why": "<p>Bloch-vector length measures purity for a two-level density matrix.</p>",
+  "why": "<p>For a two-state system write <span class=\"fl-inline\">\\rho=(I+\\mathbf s\\cdot\\boldsymbol\\sigma)/2</span>. Squaring and tracing gives</p><span class=\"fl-display\">\\operatorname{Tr}(\\rho^2)=\\frac{1+|\\mathbf s|^2}{2}.</span><p>Pure states have trace of the square equal to one and hence unit Bloch radius. A mixed state gives a smaller value and an interior vector.</p>",
   "other": {
    "A": "<p>The sphere encodes measurement probabilities, not hidden components.</p>",
    "B": "<p>Global phase is omitted.</p>",
@@ -452,7 +452,7 @@ Feynman.add('3-06', 'answers', {
  "MCQ-46": {
   "answer": "A",
   "page": 19,
-  "why": "<p>Functions of the same generator commute.</p>",
+  "why": "<p>For a common axis the two rotations are exponentials of the same generator. For either order they combine as</p><span class=\"fl-display\">U_{\\hat{\\mathbf n}}(\\alpha)U_{\\hat{\\mathbf n}}(\\beta)=U_{\\hat{\\mathbf n}}(\\alpha+\\beta).</span><p>This argument works for arbitrary angles. More generally exact matrix order independence means the two rotation operators commute.</p>",
   "other": {
    "B": "<p>Finite rotations inherit the noncommutation of their generators.</p>",
    "C": "<p>Perpendicular generators have a nonzero commutator.</p>",
@@ -462,7 +462,7 @@ Feynman.add('3-06', 'answers', {
  "MCQ-47": {
   "answer": "B",
   "page": 19,
-  "why": "<p>Cosine is one and sine is zero.</p>",
+  "why": "<p>Substitution of <span class=\"fl-inline\">\\theta=0</span> into the active axis-angle formula gives</p><span class=\"fl-display\">U(0)=\\cos0\\,I-i\\sin0\\,\\hat{\\mathbf n}\\cdot\\boldsymbol\\sigma=I.</span><p>The vanishing sine removes just the generator term. Every input spinor therefore emerges unchanged, whatever the chosen axis.</p>",
   "other": {
    "A": "<p>Minus identity occurs at <i>2π</i>, not zero angle.</p>",
    "C": "<p>This is the <i>π</i>-rotation unitary.</p>",
@@ -472,7 +472,7 @@ Feynman.add('3-06', 'answers', {
  "MCQ-48": {
   "answer": "A",
   "page": 20,
-  "why": "<p>The <i>SO(3)</i> orientation has returned to identity after <i>2π</i>, while its continuous <i>SU(2)</i> lift ends at minus identity.</p>",
+  "why": "<p>Follow a fixed rotation axis continuously from zero. The spatial orientation returns after one full turn, yet the spinor factors are then <span class=\"fl-inline\">e^{\\pm i\\pi}=-1</span>. The spinor matrix returns to <span class=\"fl-inline\">I</span> only after the second turn. These two histories differ even though the endpoint orientations agree.</p>",
   "other": {
    "B": "<p>Both groups have returned to identity after <i>4π</i>.</p>",
    "C": "<p>Both form continuous quarter turns.</p>",
@@ -482,7 +482,7 @@ Feynman.add('3-06', 'answers', {
  "MCQ-49": {
   "answer": "C",
   "page": 20,
-  "why": "<p>Entanglement with the record removes observable interference in the reduced system.</p>",
+  "why": "<p>A detector can correlate each channel with a different record <span class=\"fl-inline\">|D_j\\rangle</span>. The probability in a later output contains the cross term</p><span class=\"fl-display\">2\\operatorname{Re}(a^*b\\langle D_1|D_2\\rangle).</span><p>Perfectly distinguishable records have zero overlap. Ignoring them gives an incoherent mixture even when the combined spin and detector state is pure.</p>",
   "other": {
    "A": "<p>A distinguishable record removes the open-basis identity operation.</p>",
    "B": "<p>Physical entanglement matters whether or not anyone reads the record.</p>",
@@ -492,7 +492,7 @@ Feynman.add('3-06', 'answers', {
  "MCQ-50": {
   "answer": "B",
   "page": 21,
-  "why": "<p>All spin directions then have equal probabilities.</p>",
+  "why": "<p>The maximally mixed spin state is <span class=\"fl-inline\">\\rho=I/2</span>. In <span class=\"fl-inline\">\\rho=(I+\\mathbf s\\cdot\\boldsymbol\\sigma)/2</span> all three Pauli coefficients vanish, so the Bloch vector is at the origin. Each analyzer then gives probabilities <span class=\"fl-inline\">(1/2,1/2)</span> regardless of its orientation.</p>",
   "other": {
    "A": "<p>The north pole is pure.</p>",
    "C": "<p>Equatorial points are also pure surface states.</p>",
