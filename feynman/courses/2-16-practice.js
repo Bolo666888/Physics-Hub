@@ -681,19 +681,22 @@ Feynman.add('2-16', 'practice', {
    "id": "FRQ-12",
    "page": 18,
    "title": "Perfect conductor and real superconductor",
-   "prompt": "<p><b>(a) (3 points)</b> Explain flux preservation for a closed ideal zero-resistance path from Faraday's law and self-inductance.</p><p><b>(b) (3 points)</b> Describe magnetic repulsion and possible levitation near a changing magnet.</p><p><b>(c) (3 points)</b> Contrast zero-resistance persistence with simple decay in a good normal conductor.</p><p><b>(d) (3 points)</b> State two reasons a real superconductor requires more physics than the ideal perfect-conductor model.</p>"
+   "prompt": "<p><b>(a) (3 points)</b> Explain flux preservation for a closed ideal zero-resistance path from Faraday's law and self-inductance.</p><p><b>(b) (3 points)</b> Describe magnetic repulsion and possible levitation near a changing magnet.</p><p><b>(c) (3 points)</b> Contrast zero-resistance persistence with simple decay in a good normal conductor.</p><p><b>(d) (3 points)</b> State two reasons a real superconductor requires more physics than the ideal perfect-conductor model.</p>",
+   "section": "3"
   },
   {
    "id": "FRQ-13",
    "page": 18,
    "title": "Three-phase rotating field",
-   "prompt": "<p><b>(a) (3 points)</b> Write three balanced currents separated by <i>120<sup>°</sup></i>.</p><p><b>(b) (3 points)</b> Explain qualitatively why spatial windings with the same angular separation produce a constant-magnitude rotating field.</p><p><b>(c) (3 points)</b> Show how phase swapping reverses direction and relate frequency and pole pairs to synchronous speed.</p><p><b>(d) (3 points)</b> Explain two advantages over a single stationary alternating field.</p>"
+   "prompt": "<p><b>(a) (3 points)</b> Write three balanced currents separated by <i>120<sup>°</sup></i>.</p><p><b>(b) (3 points)</b> Explain qualitatively why spatial windings with the same angular separation produce a constant-magnitude rotating field.</p><p><b>(c) (3 points)</b> Show how phase swapping reverses direction and relate frequency and pole pairs to synchronous speed.</p><p><b>(d) (3 points)</b> Explain two advantages over a single stationary alternating field.</p>",
+   "section": "4"
   },
   {
    "id": "FRQ-14",
    "page": 19,
    "title": "Induction-motor slip",
-   "prompt": "<p><b>(a) (3 points)</b> Define synchronous speed, rotor speed, and slip.</p><p><b>(b) (3 points)</b> Explain why torque vanishes at exact synchronism in the simplest induction rotor.</p><p><b>(c) (3 points)</b> For <i>1800 rpm</i> synchronous speed and <i>1710 rpm</i> rotor speed, find slip and rotor electrical frequency for a <i>60 Hz</i> supply.</p><p><b>(d) (3 points)</b> Describe qualitatively how added shaft load changes speed, induced current, and torque.</p>"
+   "prompt": "<p><b>(a) (3 points)</b> Define synchronous speed, rotor speed, and slip.</p><p><b>(b) (3 points)</b> Explain why torque vanishes at exact synchronism in the simplest induction rotor.</p><p><b>(c) (3 points)</b> For <i>1800 rpm</i> synchronous speed and <i>1710 rpm</i> rotor speed, find slip and rotor electrical frequency for a <i>60 Hz</i> supply.</p><p><b>(d) (3 points)</b> Describe qualitatively how added shaft load changes speed, induced current, and torque.</p>",
+   "section": "4"
   },
   {
    "id": "FRQ-15",
