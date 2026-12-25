@@ -103,33 +103,33 @@ Feynman.add('2-03', 'lessons', [
   "page": 9,
   "groups": [
    {
-    "body": "<p>For a tiny rectangular box, the outflow through opposite (x)-faces differs by <i>(∂ A<sub>x</sub>/∂ x)Δ xΔ yΔ z</i>; analogous pairs give the other divergence terms. Tiling a finite volume with tiny boxes makes every shared internal face appear twice with opposite normals, so those fluxes cancel. Only the outer boundary survives. This is the divergence theorem, often called Gauss's theorem.</p><p>The central claim is <b>total outward flux through a closed boundary equals the volume integral of divergence because</b> <b>internal face contributions cancel</b>. This is more than a slogan. It specifies what must be measured, which mathematical object represents that measurement, and what may legitimately be inferred at a neighboring point. The equation to keep in view is <i>∮ <sub>∂ V</sub></i> <b><i>A</i></b> <i>· d</i> <b><i>a</i></b> <i>=∫<sub>V</sub></i> ∇ <i>·</i> <b><i>A</i></b> <i>dV.</i> Read it from left to right as an operation and from right to left as a reconstruction rule. The first reading predicts an observable from a known field; the second asks what field structure is required by an observed pattern.</p>"
+    "body": "<p>If a tiny box in a flowing liquid has more leaving one face than entering the opposite face, it may enclose a source. It may also be receiving the missing liquid through its sides. To decide, measure the net outward flux over <b>all</b> faces. Dividing by the volume and shrinking the box gives the divergence at a point.</p>"
    },
    {
-    "heading": "Physical meaning before calculation",
+    "heading": "Opposite faces of one box",
     "kind": "part",
-    "body": ""
+    "body": "<p>Take a rectangular cell of sides <span class=\"fl-inline\">\\Delta x,\\Delta y,\\Delta z</span>. Its right face points along <span class=\"fl-inline\">+x</span> and its left face along <span class=\"fl-inline\">-x</span>. To leading order, the contribution from these two faces is</p><span class=\"fl-display\">\\Delta\\Phi_x\\simeq[A_x(x+\\Delta x)-A_x(x)]\\,\\Delta y\\,\\Delta z.</span><p>Over a small enough distance the difference in brackets is approximately <span class=\"fl-inline\">(\\partial_x A_x)\\Delta x</span>. Thus this pair contributes the <span class=\"fl-inline\">x</span> derivative times the cell volume. A constant field can be large on both faces and still give a zero difference.</p>"
    },
    {
-    "body": "<p>Opposite-face field differences convert first derivatives into net flux. Dividing by box volume and shrinking yields divergence.</p>",
-    "heading": "Tiny-cube derivation"
+    "body": "<p>Repeat the subtraction in the other two directions. Divide the total by <span class=\"fl-inline\">\\Delta V=\\Delta x\\,\\Delta y\\,\\Delta z</span> and shrink all sides for a smooth field.</p><span class=\"fl-display\">\\lim_{\\Delta V\\to0}\\frac{\\Delta\\Phi}{\\Delta V}=\\partial_x A_x+\\partial_y A_y+\\partial_z A_z.</span><p>This is <span class=\"fl-inline\">\\nabla\\cdot\\mathbf A</span>. Its units are the field units divided by length. A positive value means the local outward flux exceeds the inward flux.</p>",
+    "heading": "From six faces to one local number"
    },
    {
-    "body": "<p>Adjacent cells share one physical face but assign opposite outward normals. Their contributions cancel exactly when summed, turning a volume of local balances into one outer-surface balance.</p>",
-    "heading": "Internal-boundary cancellation"
+    "body": "<p>Now place two cells side by side. Their common face has one physical field but opposite outward normals, so the two surface terms cancel exactly. The cancellation continues at every interior face as more cells are added. In the limit the cell contributions become a volume integral, while the remaining face terms lie on the boundary.</p><span class=\"fl-display\">\\oint_{\\partial V}\\mathbf A\\cdot d\\mathbf a=\\int_V\\nabla\\cdot\\mathbf A\\,dV.</span><p>This is Gauss’s divergence theorem. A cavity wall is part of <span class=\"fl-inline\">\\partial V</span>. The normal there points out of the material and into the hole. An overlooked cavity can change the result even if the divergence is zero everywhere in the material.</p>",
+    "heading": "Tiling a finite region"
    },
    {
-    "body": "<p>Identify a closed surface and its enclosed volume. Compute divergence throughout the volume or flux on the boundary, choosing the easier side. State smoothness and singularities. If exploiting symmetry, justify it separately. Keep outward normals and include all boundary components, including inner cavity surfaces with normals outward from the material volume.</p>",
-    "heading": "How to approach a problem",
+    "body": "<p>Identify the volume and every boundary component. A simple divergence and a complicated surface favor the volume integral. A complicated divergence can be easier to handle by evaluating flux on flat faces. If the field is singular, enclose the singularity in a small excluded region and include its inner boundary before taking a limit. A separate symmetry argument is needed to infer the field at an individual point from the total flux.</p>",
+    "heading": "Choosing which side to evaluate",
     "major": true
    },
    {
-    "body": "<p><b>Problem.</b> For <b><i>A</i></b> <i>=xx̂+yŷ+zẑ</i>, find outward flux through the cube <i>0≤ x,y,z≤ a</i>.</p><p><b>Plan.</b> Use the volume integral of constant divergence.</p><p><b>Solution.</b> ∇ <i>·</i> <b><i>A</i></b> <i>=3</i>, so the flux is <i>3a<sup>3</sup></i>. Directly, the three zero-coordinate faces contribute zero and the three <i>a</i>-faces contribute <i>a<sup>3</sup></i> each.</p><p><b>Interpretation.</b> The theorem converts six surface integrals into one volume integral.</p><p><b>Check.</b> Flux units are field times area; here coordinates make the value scale as (<i>a<sup>3</sup></i>).</p>",
+    "body": "<p><b>Problem.</b> For <span class=\"fl-inline\">\\mathbf A=(x,y,z)</span> find the total outward flux through the cube <span class=\"fl-inline\">0\\le x,y,z\\le a</span> by two methods.</p><p><b>Solution.</b> Each coordinate derivative of its matching field component is one, so <span class=\"fl-inline\">\\nabla\\cdot\\mathbf A=3</span>. The divergence theorem immediately gives</p><span class=\"fl-display\">\\Phi=\\int_V3\\,dV=3a^3.</span><p>On the face <span class=\"fl-inline\">x=0</span> the normal component <span class=\"fl-inline\">-x</span> vanishes. At <span class=\"fl-inline\">x=a</span> it is <span class=\"fl-inline\">a</span>, and multiplication by the area <span class=\"fl-inline\">a^2</span> gives <span class=\"fl-inline\">a^3</span>. The <span class=\"fl-inline\">y</span> and <span class=\"fl-inline\">z</span> pairs give the same contribution. Adding all six faces confirms the result. The third power of length comes from a field growing linearly with distance acting across an area.</p>",
     "heading": "Worked Example 5 - Divergence theorem on a cube",
     "kind": "example"
    },
    {
-    "body": "<p><b>Problem.</b> A smooth divergence-free field fills the material region between two nested closed surfaces. Relate outward fluxes using normals outward from the shell volume.</p><p><b>Plan.</b> Apply Gauss to the shell and track the inner normal.</p><p><b>Solution.</b> The total boundary flux is zero. The inner boundary normal for the shell points into the cavity, opposite the cavity's own outward normal. Therefore equal physical-direction fluxes through the nested surfaces are equal when each is reported with its own outward-from-enclosed-volume convention.</p><p><b>Interpretation.</b> Orientation explains apparent sign puzzles in multiply bounded volumes.</p><p><b>Check.</b> No local source means flux cannot begin or end in the shell material.</p>",
+    "body": "<p><b>Problem.</b> A smooth divergence-free field fills the shell between two nested closed surfaces. Relate their fluxes when each normal points outward from its own enclosed interior.</p><p><b>Solution.</b> Call those fluxes <span class=\"fl-inline\">\\Phi_{\\rm outer}</span> and <span class=\"fl-inline\">\\Phi_{\\rm inner}</span>. The large surface has the same normal for the shell and its own interior. At the smaller surface, leaving the shell means entering the cavity. This reverses the smaller surface’s normal.</p><span class=\"fl-display\">\\Phi_{\\rm outer}-\\Phi_{\\rm inner}=\\int_{\\rm shell}\\nabla\\cdot\\mathbf A\\,dV=0.</span><p>Thus the two fluxes are equal with the stated convention. They can both be nonzero if a source is hidden inside the cavity. Only the shell was specified to contain no sources.</p>",
     "heading": "Worked Example 6 - Shell with an inner boundary",
     "kind": "example"
    },
@@ -152,33 +152,33 @@ Feynman.add('2-03', 'lessons', [
   "page": 11,
   "groups": [
    {
-    "body": "<p>A finite control volume stores thermal energy and exchanges it through its boundary. With outward flux positive, the storage rate is minus the outward heat flow. Gauss's theorem converts boundary flux to the volume integral of heat-flow divergence. If the balance holds for every small volume, the integrands must agree locally. Substituting Fourier's law gives diffusion. This derivation links a global conservation experiment to a differential field equation.</p><p>The central claim is <b>the integral heat balance over every volume is equivalent to a local diffusion equation when</b> <b>fields are smooth</b>. This is more than a slogan. It specifies what must be measured, which mathematical object represents that measurement, and what may legitimately be inferred at a neighboring point. The equation to keep in view is <i>(d)/(dt)∫<sub>V</sub>c<sub>V</sub>T dV=-∮ <sub>∂ V</sub></i> <b><i>h</i></b> <i>· d</i> <b><i>a</i></b> <i>,</i> <b><i>h</i></b> <i>=-κ</i> ∇ <i>T.</i> Read it from left to right as an operation and from right to left as a reconstruction rule. The first reading predicts an observable from a known field; the second asks what field structure is required by an observed pattern.</p>"
+    "body": "<p>Draw a fixed region inside a solid warming unevenly. There are three contributions to track. The region stores energy, heat flows through the boundary, and sources inside may supply energy. Heat leaving the region must reduce what remains, which fixes the sign in the balance.</p>"
    },
    {
-    "heading": "Physical meaning before calculation",
+    "heading": "Accounting for stored energy",
     "kind": "part",
-    "body": ""
+    "body": "<p>Let <span class=\"fl-inline\">c_V</span> be heat capacity per unit volume, independent of time and temperature here. Relative to a fixed reference, the thermal energy density is <span class=\"fl-inline\">c_V T</span>. Let <span class=\"fl-inline\">\\mathbf h</span> be the heat flux vector in watts per square metre, and <span class=\"fl-inline\">s</span> the source power per volume. Then</p><span class=\"fl-display\">\\frac{d}{dt}\\int_V c_V T\\,dV=-\\oint_{\\partial V}\\mathbf h\\cdot d\\mathbf a+\\int_V s\\,dV.</span><p>Every term has units of watts. The balance can be applied even when a material interface makes the pointwise temperature gradient discontinuous.</p>"
    },
    {
-    "body": "<p>The time rate of thermal energy inside equals negative net outward conductive power plus any volume source. The statement remains meaningful across discontinuities where a pointwise derivative may be awkward.</p>",
-    "heading": "Integral conservation"
+    "body": "<p>For a fixed volume and smooth fields, take the time derivative inside and convert the boundary flux using Gauss’s theorem. Bringing the terms to one side gives</p><span class=\"fl-display\">\\int_V\\left(c_V\\partial_tT+\\nabla\\cdot\\mathbf h-s\\right)dV=0.</span><p>If the integrand were positive at a point, continuity would make it positive in some small neighborhood. Choosing that neighborhood as <span class=\"fl-inline\">V</span> would contradict the balance. The same reasoning excludes a negative value. Thus <span class=\"fl-inline\">c_V\\partial_tT=-\\nabla\\cdot\\mathbf h+s</span> point by point.</p>",
+    "heading": "Why a local law follows"
    },
    {
-    "body": "<p>Gauss gives <i>∮</i> <b><i>h</i></b> <i>· d</i> <b><i>a</i></b> <i>=∫</i> ∇ <i>·</i> <b><i>h</i></b> <i>dV</i>. Equality for arbitrary volumes yields <i>c<sub>V</sub>∂<sub>t</sub>T=-</i> ∇ <i>·</i> <b><i>h</i></b>, then <i>∂<sub>t</sub>T=D</i> ∇ <i><sup>2</sup>T</i>.</p>",
-    "heading": "Integral-to-local conversion"
+    "body": "<p>Fourier’s law <span class=\"fl-inline\">\\mathbf h=-\\kappa\\nabla T</span> directs heat down a temperature gradient. Substitution changes the minus sign on the outward flux to a plus sign on the spatial derivative.</p><span class=\"fl-display\">c_V\\partial_tT=\\nabla\\cdot(\\kappa\\nabla T)+s.</span><p>For uniform conductivity and no source, this reduces to <span class=\"fl-inline\">\\partial_t T=D\\nabla^2T</span> with <span class=\"fl-inline\">D=\\kappa/c_V</span>. A local temperature maximum has nonpositive Laplacian, so diffusion alone cannot increase it. The units of <span class=\"fl-inline\">D</span> are area per time.</p>",
+    "heading": "How the material law gives diffusion"
    },
    {
-    "body": "<p>Draw the control volume and outward normal. Inventory stored energy, boundary flux, and internal sources. Write the integral balance first. Apply Gauss only to a closed boundary. Move the time derivative through the integral only when the volume and regularity permit. Then substitute material laws and check maxima, units, and boundary energy conservation.</p>",
-    "heading": "How to approach a problem",
+    "body": "<p>Draw the outward normal before evaluating the heat flux. Across an ideal contact with no surface source or storage, a thin pillbox enclosing the interface gives equal normal heat flow on the two sides. A jump in conductivity can therefore require different temperature slopes. Keeping <span class=\"fl-inline\">\\kappa</span> inside the divergence preserves this distinction.</p>",
+    "heading": "Boundary and interface checks",
     "major": true
    },
    {
-    "body": "<p><b>Problem.</b> A body obeys source-free diffusion and has ∇ <i>T·n̂=0</i> on its entire boundary. Show its volume-integrated temperature is constant for constant <i>c<sub>V</sub></i>.</p><p><b>Plan.</b> Integrate local conservation and apply the boundary condition.</p><p><b>Solution.</b> <i>d∫ c<sub>V</sub>T dV/dt=-∮</i> <b><i>h</i></b> <i>· d</i> <b><i>a</i></b> <i>=κ∮</i> ∇ <i>T· d</i> <b><i>a</i></b> <i>=0</i>. Thus <i>∫ T dV</i> is constant.</p><p><b>Interpretation.</b> Diffusion redistributes heat internally but cannot change total energy without boundary flux or sources.</p><p><b>Check.</b> The mean temperature stays fixed while nonuniform modes decay.</p>",
+    "body": "<p><b>Problem.</b> A fixed body obeys source-free diffusion with constant volumetric heat capacity <span class=\"fl-inline\">c_V</span> and zero normal temperature gradient everywhere on its boundary. Show that its volume-integrated temperature stays constant.</p><p><b>Solution.</b> Integrate the local energy balance. With no source, any change in stored energy must come through the surface. Fourier’s law gives <span class=\"fl-inline\">\\mathbf h\\cdot\\hat{\\mathbf n}=-\\kappa\\,\\partial_n T</span>, which is zero by the boundary condition.</p><span class=\"fl-display\">c_V\\frac{d}{dt}\\int_V T\\,dV=-\\oint_{\\partial V}\\mathbf h\\cdot d\\mathbf a=0.</span><p>Divide by the constant <span class=\"fl-inline\">c_V</span> to obtain the claim. Dividing again by the fixed volume shows that the mean temperature stays constant. Hot regions can still cool as cooler regions warm.</p>",
     "heading": "Worked Example 7 - Insulated-body energy",
     "kind": "example"
    },
    {
-    "body": "<p><b>Problem.</b> A uniform source <i>s</i> in an insulated body initially at uniform temperature has volumetric heat capacity <i>c<sub>V</sub></i>. Find the initial uniform heating rate.</p><p><b>Plan.</b> Add source power per volume to conservation.</p><p><b>Solution.</b> With no gradients or boundary flux, <i>c<sub>V</sub>∂<sub>t</sub>T=s</i>, so <i>∂<sub>t</sub>T=s/c<sub>V</sub></i>.</p><p><b>Interpretation.</b> The source changes the mean mode that pure diffusion would conserve.</p><p><b>Check.</b> Power per volume divided by energy per volume per kelvin gives kelvins per second.</p>",
+    "body": "<p><b>Problem.</b> An insulated body of constant volumetric heat capacity <span class=\"fl-inline\">c_V</span> starts at uniform temperature. A uniform source supplies power <span class=\"fl-inline\">s</span> per volume. Find the initial heating rate.</p><p><b>Solution.</b> Initially every temperature gradient vanishes throughout the body. There is no conductive heat redistribution at that instant, so a small volume <span class=\"fl-inline\">\\Delta V</span> receives source power <span class=\"fl-inline\">s\\Delta V</span> and has heat capacity <span class=\"fl-inline\">c_V\\Delta V</span>.</p><span class=\"fl-display\">\\frac{\\partial T}{\\partial t}=\\frac{s\\Delta V}{c_V\\Delta V}=\\frac{s}{c_V}.</span><p>The units are kelvins per second. With the same uniform heating maintained and no heat escaping, the uniform profile persists and the mean temperature rises linearly. Switching the source off returns the insulated mean to a constant.</p>",
     "heading": "Worked Example 8 - A volumetric heater",
     "kind": "example"
    },
