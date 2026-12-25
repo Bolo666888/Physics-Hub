@@ -2,201 +2,201 @@ Feynman.add('2-09', 'answers', {
  "MCQ-01": {
   "answer": "D",
   "page": 4,
-  "why": "<p>Use <i>E<sub>z</sub>=-dV/dz</i>. This option keeps observation, inference, sign, and scale aligned with the stated atmospheric regime.</p>",
+  "why": "<p>A positive test charge loses potential energy when it moves along the electric field. If the potential is larger at greater height, that lower-energy direction is downward. With <span class=\"fl-inline\">z</span> upward, <span class=\"fl-inline\">dV/dz&gt;0</span> and <span class=\"fl-inline\">E_z&lt;0</span>.</p>",
   "other": {
-   "A": "<p>This option says \"No measurement or boundary condition is needed.\" It conflicts with Use <i>E<sub>z</sub>=-dV/dz</i>. It either reverses a direction, confuses local with global quantities, omits a transport or energy account, or treats a limited mechanism as universal.</p>",
-   "B": "<p>This option says \"The quantity is zero under every atmospheric condition.\" It conflicts with Use <i>E<sub>z</sub>=-dV/dz</i>. It either reverses a direction, confuses local with global quantities, omits a transport or energy account, or treats a limited mechanism as universal.</p>",
-   "C": "<p>This option says \"It implies an upward field.\" It conflicts with Use <i>E<sub>z</sub>=-dV/dz</i>. It either reverses a direction, confuses local with global quantities, omits a transport or energy account, or treats a limited mechanism as universal.</p>"
+   "A": "<p>A field direction requires a specified gradient or equivalent boundary information. Here the upward potential increase supplies it.</p>",
+   "B": "<p>A nonzero vertical potential gradient rules out a vanishing vertical field.</p>",
+   "C": "<p>An upward field would do positive work on a positive charge moving up, so its potential would decrease with height.</p>"
   }
  },
  "MCQ-02": {
   "answer": "A",
   "page": 4,
-  "why": "<p>This option keeps observation, inference, sign, and scale aligned with the stated atmospheric regime.</p>",
+  "why": "<p>In a static field a small vertical step satisfies <span class=\"fl-inline\">dV=-E_z\\,dz</span>. For example, a rise of 120 V in 1 m implies an average field component of <span class=\"fl-inline\">-120</span> V/m, directed downward.</p>",
   "other": {
-   "B": "<p>This option says \"It implies an upward field.\" It conflicts with Use <i>E<sub>z</sub>=-dV/dz</i>. It either reverses a direction, confuses local with global quantities, omits a transport or energy account, or treats a limited mechanism as universal.</p>",
-   "C": "<p>This option says \"Ignore sign, scale, and instrument disturbance.\" It conflicts with Use <i>E<sub>z</sub>=-dV/dz</i>. It either reverses a direction, confuses local with global quantities, omits a transport or energy account, or treats a limited mechanism as universal.</p>",
-   "D": "<p>This option says \"Replace every local value by the same global average.\" It conflicts with Use <i>E<sub>z</sub>=-dV/dz</i>. It either reverses a direction, confuses local with global quantities, omits a transport or energy account, or treats a limited mechanism as universal.</p>"
+   "B": "<p>An upward field would do positive work on a positive charge moving up, so its potential would decrease with height.</p>",
+   "C": "<p>Discarding the minus sign reverses the field. A measured voltage difference also needs a known probe separation.</p>",
+   "D": "<p>An average potential over Earth cannot give the local derivative with respect to height.</p>"
   }
  },
  "MCQ-03": {
   "answer": "A",
   "page": 5,
-  "why": "<p>Use the conductor normal boundary condition. This option keeps observation, inference, sign, and scale aligned with the stated atmospheric regime.</p>",
+  "why": "<p>Treat the ground as a conductor in electrostatic equilibrium with the outward normal pointing up. The interior field vanishes. The external field points toward the surface, so its outward normal component is negative and the surface charge is negative.</p>",
   "other": {
-   "B": "<p>This option says \"The quantity is zero under every atmospheric condition.\" It conflicts with Use the conductor normal boundary condition. It either reverses a direction, confuses local with global quantities, omits a transport or energy account, or treats a limited mechanism as universal.</p>",
-   "C": "<p>This option says \"It requires positive ground charge.\" It conflicts with Use the conductor normal boundary condition. It either reverses a direction, confuses local with global quantities, omits a transport or energy account, or treats a limited mechanism as universal.</p>",
-   "D": "<p>This option says \"No measurement or boundary condition is needed.\" It conflicts with Use the conductor normal boundary condition. It either reverses a direction, confuses local with global quantities, omits a transport or energy account, or treats a limited mechanism as universal.</p>"
+   "B": "<p>Zero surface charge would make the normal field continuous here, so it would vanish immediately outside too.</p>",
+   "C": "<p>Positive surface charge would give an outward field just above a locally conducting surface.</p>",
+   "D": "<p>The zero internal field and the measured external normal field are both needed to infer the sign.</p>"
   }
  },
  "MCQ-04": {
   "answer": "A",
   "page": 5,
-  "why": "<p>This option keeps observation, inference, sign, and scale aligned with the stated atmospheric regime.</p>",
+  "why": "<p>Apply Gauss's law to a flat pillbox across the surface. The side flux vanishes as its height shrinks and the inside field is zero. The remaining flux gives <span class=\"fl-inline\">\\sigma=\\epsilon_0 E_{\\rm out,n}</span>, using an outward normal and air approximated as vacuum.</p>",
   "other": {
-   "B": "<p>This option says \"It requires positive ground charge.\" It conflicts with Use the conductor normal boundary condition. It either reverses a direction, confuses local with global quantities, omits a transport or energy account, or treats a limited mechanism as universal.</p>",
-   "C": "<p>This option says \"Ignore sign, scale, and instrument disturbance.\" It conflicts with Use the conductor normal boundary condition. It either reverses a direction, confuses local with global quantities, omits a transport or energy account, or treats a limited mechanism as universal.</p>",
-   "D": "<p>This option says \"Replace every local value by the same global average.\" It conflicts with Use the conductor normal boundary condition. It either reverses a direction, confuses local with global quantities, omits a transport or energy account, or treats a limited mechanism as universal.</p>"
+   "B": "<p>Positive surface charge would give an outward field just above a locally conducting surface.</p>",
+   "C": "<p>Reversing the chosen normal without changing the sign convention would assign the wrong surface charge.</p>",
+   "D": "<p>A mountain peak and a flat plain can have different normal fields even in the same large-scale electric system.</p>"
   }
  },
  "MCQ-05": {
   "answer": "B",
   "page": 6,
-  "why": "<p>Apply conductor equilibrium. This option keeps observation, inference, sign, and scale aligned with the stated atmospheric regime.</p>",
+  "why": "<p>Mobile charge redistributes on a grounded conducting object until its interior field is nearly zero in static equilibrium. The connection to Earth fixes its potential. Its surface changes the boundary shape and bends the surrounding field lines.</p>",
   "other": {
-   "A": "<p>This option says \"The quantity is zero under every atmospheric condition.\" It conflicts with Apply conductor equilibrium. It either reverses a direction, confuses local with global quantities, omits a transport or energy account, or treats a limited mechanism as universal.</p>",
-   "C": "<p>This option says \"The undisturbed air voltage appears unchanged across the body.\" It conflicts with Apply conductor equilibrium. It either reverses a direction, confuses local with global quantities, omits a transport or energy account, or treats a limited mechanism as universal.</p>",
-   "D": "<p>This option says \"No measurement or boundary condition is needed.\" It conflicts with Apply conductor equilibrium. It either reverses a direction, confuses local with global quantities, omits a transport or energy account, or treats a limited mechanism as universal.</p>"
+   "A": "<p>A small internal field can coexist with a substantial and distorted field in the adjacent air.</p>",
+   "C": "<p>The undisturbed voltage between two heights applies to the air before the conducting object is introduced.</p>",
+   "D": "<p>Grounding is itself a boundary condition. A floating object can settle at a different potential.</p>"
   }
  },
  "MCQ-06": {
   "answer": "B",
   "page": 6,
-  "why": "<p>This option keeps observation, inference, sign, and scale aligned with the stated atmospheric regime.</p>",
+  "why": "<p>Start with a conducting model of the grounded body. If a tangential field remained at equilibrium, charges would still move. Its surface must therefore be nearly equipotential. Solving for the surrounding field with that surface present explains the distortion.</p>",
   "other": {
-   "A": "<p>This option says \"Ignore sign, scale, and instrument disturbance.\" It conflicts with Apply conductor equilibrium. It either reverses a direction, confuses local with global quantities, omits a transport or energy account, or treats a limited mechanism as universal.</p>",
-   "C": "<p>This option says \"The undisturbed air voltage appears unchanged across the body.\" It conflicts with Apply conductor equilibrium. It either reverses a direction, confuses local with global quantities, omits a transport or energy account, or treats a limited mechanism as universal.</p>",
-   "D": "<p>This option says \"Replace every local value by the same global average.\" It conflicts with Apply conductor equilibrium. It either reverses a direction, confuses local with global quantities, omits a transport or energy account, or treats a limited mechanism as universal.</p>"
+   "A": "<p>A probe that changes the conducting boundary also changes the quantity it samples.</p>",
+   "C": "<p>The undisturbed voltage between two heights applies to the air before the conducting object is introduced.</p>",
+   "D": "<p>A global mean vertical field cannot predict the concentrated field near a protruding surface.</p>"
   }
  },
  "MCQ-07": {
   "answer": "D",
   "page": 7,
-  "why": "<p>Use <i>E<sub>n</sub>=Δ Q/(ε<sub>0</sub>A)</i>. This option keeps observation, inference, sign, and scale aligned with the stated atmospheric regime.</p>",
+  "why": "<p>A field mill periodically exposes and shields a conducting sensing plate. The induced surface charge changes as the exposed area changes. Charge flowing to and from the plate gives an alternating signal even in a steady external field.</p>",
   "other": {
-   "A": "<p>This option says \"The quantity is zero under every atmospheric condition.\" It conflicts with Use <i>E<sub>n</sub>=Δ Q/(ε<sub>0</sub>A)</i>. It either reverses a direction, confuses local with global quantities, omits a transport or energy account, or treats a limited mechanism as universal.</p>",
-   "B": "<p>This option says \"Two passive probes never disturb the field.\" It conflicts with Use <i>E<sub>n</sub>=Δ Q/(ε<sub>0</sub>A)</i>. It either reverses a direction, confuses local with global quantities, omits a transport or energy account, or treats a limited mechanism as universal.</p>",
-   "C": "<p>This option says \"No measurement or boundary condition is needed.\" It conflicts with Use <i>E<sub>n</sub>=Δ Q/(ε<sub>0</sub>A)</i>. It either reverses a direction, confuses local with global quantities, omits a transport or energy account, or treats a limited mechanism as universal.</p>"
+   "A": "<p>An exposed plate in a nonzero normal field has a nonzero induced surface charge.</p>",
+   "B": "<p>Conducting probes redistribute charge and can distort the air field. Their geometry and shielding must be calibrated.</p>",
+   "C": "<p>The inferred field needs a measured charge change and a known effective area.</p>"
   }
  },
  "MCQ-08": {
   "answer": "C",
   "page": 8,
-  "why": "<p>This option keeps observation, inference, sign, and scale aligned with the stated atmospheric regime.</p>",
+  "why": "<p>For a calibrated planar sensor, a normal field induces surface charge density <span class=\"fl-inline\">\\epsilon_0 E_n</span>. Switching an area <span class=\"fl-inline\">A</span> from fully shielded to exposed changes the charge by <span class=\"fl-inline\">\\Delta Q\\simeq\\epsilon_0 E_n A</span>. Dividing by <span class=\"fl-inline\">\\epsilon_0 A</span> gives the field component.</p>",
   "other": {
-   "A": "<p>This option says \"Replace every local value by the same global average.\" It conflicts with Use <i>E<sub>n</sub>=Δ Q/(ε<sub>0</sub>A)</i>. It either reverses a direction, confuses local with global quantities, omits a transport or energy account, or treats a limited mechanism as universal.</p>",
-   "B": "<p>This option says \"Two passive probes never disturb the field.\" It conflicts with Use <i>E<sub>n</sub>=Δ Q/(ε<sub>0</sub>A)</i>. It either reverses a direction, confuses local with global quantities, omits a transport or energy account, or treats a limited mechanism as universal.</p>",
-   "D": "<p>This option says \"Ignore sign, scale, and instrument disturbance.\" It conflicts with Use <i>E<sub>n</sub>=Δ Q/(ε<sub>0</sub>A)</i>. It either reverses a direction, confuses local with global quantities, omits a transport or energy account, or treats a limited mechanism as universal.</p>"
+   "A": "<p>A field mill samples its own surroundings. The local value can differ greatly from a worldwide mean.</p>",
+   "B": "<p>Conducting probes redistribute charge and can distort the air field. Their geometry and shielding must be calibrated.</p>",
+   "D": "<p>The sign comes from the direction of charge transfer. The area and shielding determine the conversion factor.</p>"
   }
  },
  "MCQ-09": {
   "answer": "C",
   "page": 8,
-  "why": "<p>Use the area under the field-height curve. This option keeps observation, inference, sign, and scale aligned with the stated atmospheric regime.</p>",
+  "why": "<p>Potential difference is accumulated work per unit charge with a minus sign. Along a vertical column, <span class=\"fl-inline\">V(h)-V(0)=-\\int_0^h E_z(z)\\,dz</span>. The field may change rapidly with altitude even on a clear day.</p>",
   "other": {
-   "A": "<p>This option says \"No measurement or boundary condition is needed.\" It conflicts with Use the area under the field-height curve. It either reverses a direction, confuses local with global quantities, omits a transport or energy account, or treats a limited mechanism as universal.</p>",
-   "B": "<p>This option says \"The quantity is zero under every atmospheric condition.\" It conflicts with Use the area under the field-height curve. It either reverses a direction, confuses local with global quantities, omits a transport or energy account, or treats a limited mechanism as universal.</p>",
-   "D": "<p>This option says \"Multiply the ground field by every atmospheric height.\" It conflicts with Use the area under the field-height curve. It either reverses a direction, confuses local with global quantities, omits a transport or energy account, or treats a limited mechanism as universal.</p>"
+   "A": "<p>A single field measurement at the ground leaves the rest of the profile undetermined.</p>",
+   "B": "<p>The integral of a downward field over a nonzero height gives a positive potential increase in this convention.</p>",
+   "D": "<p>Using the ground field over the entire column assumes it is independent of height. Conductivity and field generally vary with altitude.</p>"
   }
  },
  "MCQ-10": {
   "answer": "A",
   "page": 9,
-  "why": "<p>This option keeps observation, inference, sign, and scale aligned with the stated atmospheric regime.</p>",
+  "why": "<p>For a measured profile, divide the column into thin layers and sum <span class=\"fl-inline\">-E_z\\Delta z</span>. The limit is the signed area under the downward-field versus height curve. Its units are <span class=\"fl-inline\">(\\mathrm{V/m})\\mathrm m=\\mathrm V</span>.</p>",
   "other": {
-   "B": "<p>This option says \"Replace every local value by the same global average.\" It conflicts with Use the area under the field-height curve. It either reverses a direction, confuses local with global quantities, omits a transport or energy account, or treats a limited mechanism as universal.</p>",
-   "C": "<p>This option says \"Ignore sign, scale, and instrument disturbance.\" It conflicts with Use the area under the field-height curve. It either reverses a direction, confuses local with global quantities, omits a transport or energy account, or treats a limited mechanism as universal.</p>",
-   "D": "<p>This option says \"Multiply the ground field by every atmospheric height.\" It conflicts with Use the area under the field-height curve. It either reverses a direction, confuses local with global quantities, omits a transport or energy account, or treats a limited mechanism as universal.</p>"
+   "B": "<p>The integral needs the vertical profile in this column. A global average over surface locations loses the height dependence.</p>",
+   "C": "<p>Using an unsigned area can miss cancellation if a layer reverses the field.</p>",
+   "D": "<p>Using the ground field over the entire column assumes it is independent of height. Conductivity and field generally vary with altitude.</p>"
   }
  },
  "MCQ-11": {
   "answer": "B",
   "page": 9,
-  "why": "<p>Charge and drift direction reverse together. This option keeps observation, inference, sign, and scale aligned with the stated atmospheric regime.</p>",
+  "why": "<p>A positive ion drifts with the electric field and a negative ion drifts against it. Conventional current is charge times directed particle flux. The negative ion's opposite charge and opposite drift multiply to give the same current direction as the positive ion.</p>",
   "other": {
-   "A": "<p>This option says \"The quantity is zero under every atmospheric condition.\" It conflicts with Charge and drift direction reverse together. It either reverses a direction, confuses local with global quantities, omits a transport or energy account, or treats a limited mechanism as universal.</p>",
-   "C": "<p>This option says \"Their currents always cancel.\" It conflicts with Charge and drift direction reverse together. It either reverses a direction, confuses local with global quantities, omits a transport or energy account, or treats a limited mechanism as universal.</p>",
-   "D": "<p>This option says \"No measurement or boundary condition is needed.\" It conflicts with Charge and drift direction reverse together. It either reverses a direction, confuses local with global quantities, omits a transport or energy account, or treats a limited mechanism as universal.</p>"
+   "A": "<p>In a weak nonzero field, mobile ions make a finite conduction current possible.</p>",
+   "C": "<p>Equal numbers of opposite charges can cancel charge density. Their drift currents add because the drift directions reverse too.</p>",
+   "D": "<p>The size of the ion current depends on the field, the available densities and the mobilities.</p>"
   }
  },
  "MCQ-12": {
   "answer": "B",
   "page": 10,
-  "why": "<p>This option keeps observation, inference, sign, and scale aligned with the stated atmospheric regime.</p>",
+  "why": "<p>Write the contributions as <span class=\"fl-inline\">n_+e\\mu_+\\mathbf E</span> and <span class=\"fl-inline\">n_-(-e)(-\\mu_-\\mathbf E)</span> for positive mobilities. They add to <span class=\"fl-inline\">e(n_+\\mu_++n_-\\mu_-)\\mathbf E</span>. Even an electrically neutral sample can conduct.</p>",
   "other": {
-   "A": "<p>This option says \"Replace every local value by the same global average.\" It conflicts with Charge and drift direction reverse together. It either reverses a direction, confuses local with global quantities, omits a transport or energy account, or treats a limited mechanism as universal.</p>",
-   "C": "<p>This option says \"Ignore sign, scale, and instrument disturbance.\" It conflicts with Charge and drift direction reverse together. It either reverses a direction, confuses local with global quantities, omits a transport or energy account, or treats a limited mechanism as universal.</p>",
-   "D": "<p>This option says \"Their currents always cancel.\" It conflicts with Charge and drift direction reverse together. It either reverses a direction, confuses local with global quantities, omits a transport or energy account, or treats a limited mechanism as universal.</p>"
+   "A": "<p>Ion density and drift speed vary locally, so a global average cannot test the direction of each species' contribution.</p>",
+   "C": "<p>Ignoring the charge sign would incorrectly turn the two conventional currents into opposite contributions.</p>",
+   "D": "<p>Equal numbers of opposite charges can cancel charge density. Their drift currents add because the drift directions reverse too.</p>"
   }
  },
  "MCQ-13": {
   "answer": "D",
   "page": 10,
-  "why": "<p>Conductivity includes density, charge, and mobility. This option keeps observation, inference, sign, and scale aligned with the stated atmospheric regime.</p>",
+  "why": "<p>In a weak field the average drift of each ion species is proportional to the field because collisions limit its acceleration. Multiplying each drift velocity by the corresponding charge density and summing gives <span class=\"fl-inline\">\\mathbf J=\\kappa\\mathbf E</span>.</p>",
   "other": {
-   "A": "<p>This option says \"The quantity is zero under every atmospheric condition.\" It conflicts with Conductivity includes density, charge, and mobility. It either reverses a direction, confuses local with global quantities, omits a transport or energy account, or treats a limited mechanism as universal.</p>",
-   "B": "<p>This option says \"Current is independent of field.\" It conflicts with Conductivity includes density, charge, and mobility. It either reverses a direction, confuses local with global quantities, omits a transport or energy account, or treats a limited mechanism as universal.</p>",
-   "C": "<p>This option says \"No measurement or boundary condition is needed.\" It conflicts with Conductivity includes density, charge, and mobility. It either reverses a direction, confuses local with global quantities, omits a transport or energy account, or treats a limited mechanism as universal.</p>"
+   "A": "<p>Ionization supplies mobile carriers, so atmospheric conductivity need not be zero.</p>",
+   "B": "<p>At fixed conductivity, doubling a weak applied field doubles the drift current.</p>",
+   "C": "<p>A current prediction requires the field and either the conductivity or the underlying carrier data.</p>"
   }
  },
  "MCQ-14": {
   "answer": "C",
   "page": 11,
-  "why": "<p>This option keeps observation, inference, sign, and scale aligned with the stated atmospheric regime.</p>",
+  "why": "<p>Define mobility as the magnitude of drift speed per unit field. Each species contributes <span class=\"fl-inline\">n_s|q_s|\\mu_s</span> to <span class=\"fl-inline\">\\kappa</span>. This separates how many carriers exist, how much charge each carries and how readily each moves.</p>",
   "other": {
-   "A": "<p>This option says \"Current is independent of field.\" It conflicts with Conductivity includes density, charge, and mobility. It either reverses a direction, confuses local with global quantities, omits a transport or energy account, or treats a limited mechanism as universal.</p>",
-   "B": "<p>This option says \"Replace every local value by the same global average.\" It conflicts with Conductivity includes density, charge, and mobility. It either reverses a direction, confuses local with global quantities, omits a transport or energy account, or treats a limited mechanism as universal.</p>",
-   "D": "<p>This option says \"Ignore sign, scale, and instrument disturbance.\" It conflicts with Conductivity includes density, charge, and mobility. It either reverses a direction, confuses local with global quantities, omits a transport or energy account, or treats a limited mechanism as universal.</p>"
+   "A": "<p>At fixed conductivity, doubling a weak applied field doubles the drift current.</p>",
+   "B": "<p>Conductivity varies with local ionization and aerosol concentration. Averaging hides those dependencies.</p>",
+   "D": "<p>The proportional law assumes weak fields. A strong field can change both the carrier population and the response.</p>"
   }
  },
  "MCQ-15": {
   "answer": "A",
   "page": 12,
-  "why": "<p>Use the predicted altitude trend as a falsifiable test. This option keeps observation, inference, sign, and scale aligned with the stated atmospheric regime.</p>",
+  "why": "<p>A source confined to the ground predicts less ionizing radiation as a detector climbs away through absorbing air. An increase high in the atmosphere contradicts that exclusive ground-source picture and indicates a substantial contribution arriving from above.</p>",
   "other": {
-   "B": "<p>This option says \"No measurement or boundary condition is needed.\" It conflicts with Use the predicted altitude trend as a falsifiable test. It either reverses a direction, confuses local with global quantities, omits a transport or energy account, or treats a limited mechanism as universal.</p>",
-   "C": "<p>This option says \"The quantity is zero under every atmospheric condition.\" It conflicts with Use the predicted altitude trend as a falsifiable test. It either reverses a direction, confuses local with global quantities, omits a transport or energy account, or treats a limited mechanism as universal.</p>",
-   "D": "<p>This option says \"It proved all radioactivity lies in clouds.\" It conflicts with Use the predicted altitude trend as a falsifiable test. It either reverses a direction, confuses local with global quantities, omits a transport or energy account, or treats a limited mechanism as universal.</p>"
+   "B": "<p>The comparison relies on measurements at different heights and a prediction about attenuation.</p>",
+   "C": "<p>A detector recording ionization aloft directly contradicts a universal zero ionization rate.</p>",
+   "D": "<p>A failure of a ground-only explanation does not locate all radioactive sources in clouds. Multiple sources can contribute.</p>"
   }
  },
  "MCQ-16": {
   "answer": "A",
   "page": 12,
-  "why": "<p>This option keeps observation, inference, sign, and scale aligned with the stated atmospheric regime.</p>",
+  "why": "<p>Make a prediction before looking at the altitude profile. The ground-only model predicts attenuation aloft. Comparing readings from comparable calibrated instruments at different heights tests that prediction, even without first identifying the additional source.</p>",
   "other": {
-   "B": "<p>This option says \"Replace every local value by the same global average.\" It conflicts with Use the predicted altitude trend as a falsifiable test. It either reverses a direction, confuses local with global quantities, omits a transport or energy account, or treats a limited mechanism as universal.</p>",
-   "C": "<p>This option says \"It proved all radioactivity lies in clouds.\" It conflicts with Use the predicted altitude trend as a falsifiable test. It either reverses a direction, confuses local with global quantities, omits a transport or energy account, or treats a limited mechanism as universal.</p>",
-   "D": "<p>This option says \"Ignore sign, scale, and instrument disturbance.\" It conflicts with Use the predicted altitude trend as a falsifiable test. It either reverses a direction, confuses local with global quantities, omits a transport or energy account, or treats a limited mechanism as universal.</p>"
+   "B": "<p>Replacing measurements at individual heights by one average would remove the trend that tests the model.</p>",
+   "C": "<p>A failure of a ground-only explanation does not locate all radioactive sources in clouds. Multiple sources can contribute.</p>",
+   "D": "<p>A changing detector response with pressure or temperature could imitate an altitude trend, so calibration matters.</p>"
   }
  },
  "MCQ-17": {
   "answer": "A",
   "page": 13,
-  "why": "<p>Mobility matters as well as number. This option keeps observation, inference, sign, and scale aligned with the stated atmospheric regime.</p>",
+  "why": "<p>When a small ion attaches to an aerosol, the charge can remain available while its drift mobility falls. The larger charged particle moves more slowly for the same weak field, reducing its current contribution.</p>",
   "other": {
-   "B": "<p>This option says \"More charged particles always means higher conductivity.\" It conflicts with Mobility matters as well as number. It either reverses a direction, confuses local with global quantities, omits a transport or energy account, or treats a limited mechanism as universal.</p>",
-   "C": "<p>This option says \"The quantity is zero under every atmospheric condition.\" It conflicts with Mobility matters as well as number. It either reverses a direction, confuses local with global quantities, omits a transport or energy account, or treats a limited mechanism as universal.</p>",
-   "D": "<p>This option says \"No measurement or boundary condition is needed.\" It conflicts with Mobility matters as well as number. It either reverses a direction, confuses local with global quantities, omits a transport or energy account, or treats a limited mechanism as universal.</p>"
+   "B": "<p>Adding slowly moving carriers while removing fast small ions can lower the total conductivity.</p>",
+   "C": "<p>Attachment can reduce mobility without bringing every charge carrier to rest.</p>",
+   "D": "<p>A conductivity estimate requires knowledge of the carrier mixture or a current measurement at a known field.</p>"
   }
  },
  "MCQ-18": {
   "answer": "A",
   "page": 13,
-  "why": "<p>This option keeps observation, inference, sign, and scale aligned with the stated atmospheric regime.</p>",
+  "why": "<p>Compare <span class=\"fl-inline\">n|q|\\mu</span> before and after attachment. If the same total charge density is carried by particles with one tenth of the original mobility, their conductivity contribution falls by a factor of ten. A count of charged particles alone misses this change.</p>",
   "other": {
-   "B": "<p>This option says \"More charged particles always means higher conductivity.\" It conflicts with Mobility matters as well as number. It either reverses a direction, confuses local with global quantities, omits a transport or energy account, or treats a limited mechanism as universal.</p>",
-   "C": "<p>This option says \"Replace every local value by the same global average.\" It conflicts with Mobility matters as well as number. It either reverses a direction, confuses local with global quantities, omits a transport or energy account, or treats a limited mechanism as universal.</p>",
-   "D": "<p>This option says \"Ignore sign, scale, and instrument disturbance.\" It conflicts with Mobility matters as well as number. It either reverses a direction, confuses local with global quantities, omits a transport or energy account, or treats a limited mechanism as universal.</p>"
+   "B": "<p>Adding slowly moving carriers while removing fast small ions can lower the total conductivity.</p>",
+   "C": "<p>Aerosol loading can change locally. A global concentration cannot give the conductivity in a polluted or unusually clean air sample.</p>",
+   "D": "<p>The size and mobility of the collected particles affect the current recorded by a probe.</p>"
   }
  },
  "MCQ-19": {
   "answer": "C",
   "page": 14,
-  "why": "<p>Same current then requires a weaker field. This option keeps observation, inference, sign, and scale aligned with the stated atmospheric regime.</p>",
+  "why": "<p>Higher ion production supplies more charge carriers, and reduced gas density often lets each carrier drift faster for a given field. Both effects can increase <span class=\"fl-inline\">\\kappa=\\sum_s n_s|q_s|\\mu_s</span> with altitude, subject to losses such as recombination.</p>",
   "other": {
-   "A": "<p>This option says \"Field must grow wherever conductivity grows.\" It conflicts with Same current then requires a weaker field. It either reverses a direction, confuses local with global quantities, omits a transport or energy account, or treats a limited mechanism as universal.</p>",
-   "B": "<p>This option says \"The quantity is zero under every atmospheric condition.\" It conflicts with Same current then requires a weaker field. It either reverses a direction, confuses local with global quantities, omits a transport or energy account, or treats a limited mechanism as universal.</p>",
-   "D": "<p>This option says \"No measurement or boundary condition is needed.\" It conflicts with Same current then requires a weaker field. It either reverses a direction, confuses local with global quantities, omits a transport or energy account, or treats a limited mechanism as universal.</p>"
+   "A": "<p>A greater conductivity raises the current at fixed field. At fixed current the field instead decreases.</p>",
+   "B": "<p>A nonzero steady current with finite conductivity requires a nonzero field.</p>",
+   "D": "<p>A height profile requires measurements or a model of ion production, losses and drift at each altitude.</p>"
   }
  },
  "MCQ-20": {
   "answer": "C",
   "page": 14,
-  "why": "<p>This option keeps observation, inference, sign, and scale aligned with the stated atmospheric regime.</p>",
+  "why": "<p>In a steady vertical current through a column of fixed area with no lateral leakage, the current density stays fixed. Rearranging <span class=\"fl-inline\">J=\\kappa E</span> gives <span class=\"fl-inline\">E=J/\\kappa</span>. A tenfold increase in conductivity would then reduce the required field tenfold.</p>",
   "other": {
-   "A": "<p>This option says \"Field must grow wherever conductivity grows.\" It conflicts with Same current then requires a weaker field. It either reverses a direction, confuses local with global quantities, omits a transport or energy account, or treats a limited mechanism as universal.</p>",
-   "B": "<p>This option says \"Replace every local value by the same global average.\" It conflicts with Same current then requires a weaker field. It either reverses a direction, confuses local with global quantities, omits a transport or energy account, or treats a limited mechanism as universal.</p>",
-   "D": "<p>This option says \"Ignore sign, scale, and instrument disturbance.\" It conflicts with Same current then requires a weaker field. It either reverses a direction, confuses local with global quantities, omits a transport or energy account, or treats a limited mechanism as universal.</p>"
+   "A": "<p>A greater conductivity raises the current at fixed field. At fixed current the field instead decreases.</p>",
+   "B": "<p>A constant mean conductivity discards precisely the change with altitude that explains the changing field.</p>",
+   "D": "<p>The conclusion depends on the controlled quantity. Holding the field fixed describes a different experiment from holding the current fixed.</p>"
   }
  },
  "MCQ-21": {

@@ -9,7 +9,8 @@ Feynman.add('2-09', 'practice', {
     "The quantity is zero under every atmospheric condition.",
     "It implies an upward field.",
     "Potential increasing upward implies a downward electric field."
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-02",
@@ -20,7 +21,8 @@ Feynman.add('2-09', 'practice', {
     "It implies an upward field.",
     "Ignore sign, scale, and instrument disturbance.",
     "Replace every local value by the same global average."
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-03",
@@ -31,7 +33,8 @@ Feynman.add('2-09', 'practice', {
     "The quantity is zero under every atmospheric condition.",
     "It requires positive ground charge.",
     "No measurement or boundary condition is needed."
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-04",
@@ -42,7 +45,8 @@ Feynman.add('2-09', 'practice', {
     "It requires positive ground charge.",
     "Ignore sign, scale, and instrument disturbance.",
     "Replace every local value by the same global average."
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-05",
@@ -53,7 +57,8 @@ Feynman.add('2-09', 'practice', {
     "A grounded person becomes nearly equipotential and distorts the air field.",
     "The undisturbed air voltage appears unchanged across the body.",
     "No measurement or boundary condition is needed."
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-06",
@@ -64,7 +69,8 @@ Feynman.add('2-09', 'practice', {
     "Apply conductor equilibrium.",
     "The undisturbed air voltage appears unchanged across the body.",
     "Replace every local value by the same global average."
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-07",
@@ -75,7 +81,8 @@ Feynman.add('2-09', 'practice', {
     "Two passive probes never disturb the field.",
     "No measurement or boundary condition is needed.",
     "Periodic shielding converts induced surface charge into a measurable signal."
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-08",
@@ -86,7 +93,8 @@ Feynman.add('2-09', 'practice', {
     "Two passive probes never disturb the field.",
     "Use <i>E<sub>n</sub>=Δ Q/(ε<sub>0</sub>A)</i>.",
     "Ignore sign, scale, and instrument disturbance."
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-09",
@@ -97,7 +105,8 @@ Feynman.add('2-09', 'practice', {
     "The quantity is zero under every atmospheric condition.",
     "Potential change is the height integral of field.",
     "Multiply the ground field by every atmospheric height."
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-10",
@@ -108,7 +117,8 @@ Feynman.add('2-09', 'practice', {
     "Replace every local value by the same global average.",
     "Ignore sign, scale, and instrument disturbance.",
     "Multiply the ground field by every atmospheric height."
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-11",
@@ -119,7 +129,8 @@ Feynman.add('2-09', 'practice', {
     "Positive and negative ion species can add to conventional current.",
     "Their currents always cancel.",
     "No measurement or boundary condition is needed."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-12",
@@ -130,7 +141,8 @@ Feynman.add('2-09', 'practice', {
     "Charge and drift direction reverse together.",
     "Ignore sign, scale, and instrument disturbance.",
     "Their currents always cancel."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-13",
@@ -141,7 +153,8 @@ Feynman.add('2-09', 'practice', {
     "Current is independent of field.",
     "No measurement or boundary condition is needed.",
     "Weak-field ion conduction obeys <b><i>J</i></b> <i>=κ</i> <b><i>E</i></b>."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-14",
@@ -152,7 +165,8 @@ Feynman.add('2-09', 'practice', {
     "Replace every local value by the same global average.",
     "Conductivity includes density, charge, and mobility.",
     "Ignore sign, scale, and instrument disturbance."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-15",
@@ -163,7 +177,8 @@ Feynman.add('2-09', 'practice', {
     "No measurement or boundary condition is needed.",
     "The quantity is zero under every atmospheric condition.",
     "It proved all radioactivity lies in clouds."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-16",
@@ -174,7 +189,8 @@ Feynman.add('2-09', 'practice', {
     "Replace every local value by the same global average.",
     "It proved all radioactivity lies in clouds.",
     "Ignore sign, scale, and instrument disturbance."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-17",
@@ -185,7 +201,8 @@ Feynman.add('2-09', 'practice', {
     "More charged particles always means higher conductivity.",
     "The quantity is zero under every atmospheric condition.",
     "No measurement or boundary condition is needed."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-18",
@@ -196,7 +213,8 @@ Feynman.add('2-09', 'practice', {
     "More charged particles always means higher conductivity.",
     "Replace every local value by the same global average.",
     "Ignore sign, scale, and instrument disturbance."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-19",
@@ -207,7 +225,8 @@ Feynman.add('2-09', 'practice', {
     "The quantity is zero under every atmospheric condition.",
     "Higher ionization and mobility generally raise conductivity aloft.",
     "No measurement or boundary condition is needed."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-20",
@@ -218,7 +237,8 @@ Feynman.add('2-09', 'practice', {
     "Replace every local value by the same global average.",
     "Same current then requires a weaker field.",
     "Ignore sign, scale, and instrument disturbance."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-21",
