@@ -688,25 +688,29 @@ Feynman.add('3-19', 'practice', {
    "id": "FRQ-13",
    "page": 17,
    "title": "Subshell capacity and lithium penetration",
-   "prompt": "<p>Use a spherical central-field model to compare the first three electrons beyond the hydrogen problem.</p><p><b>(a) (3 points)</b> Derive the capacity <i>2(2l+1)</i> and apply it to s, p, and d subshells.</p><p><b>(b) (3 points)</b> Explain the <i>1s<sup>2</sup></i> helium closure and why the next electron must enter a different spin orbital.</p><p><b>(c) (3 points)</b> Use near-origin behavior and screening to explain lithium's <i>1s<sup>2</sup>2s<sup>1</sup></i> configuration.</p><p><b>(d) (3 points)</b> Predict how ionizing lithium changes screening for the remaining electrons and state why an exact number needs a better calculation.</p>"
+   "prompt": "<p>Use a spherical central-field model to compare the first three electrons beyond the hydrogen problem.</p><p><b>(a) (3 points)</b> Derive the capacity <i>2(2l+1)</i> and apply it to s, p, and d subshells.</p><p><b>(b) (3 points)</b> Explain the <i>1s<sup>2</sup></i> helium closure and why the next electron must enter a different spin orbital.</p><p><b>(c) (3 points)</b> Use near-origin behavior and screening to explain lithium's <i>1s<sup>2</sup>2s<sup>1</sup></i> configuration.</p><p><b>(d) (3 points)</b> Predict how ionizing lithium changes screening for the remaining electrons and state why an exact number needs a better calculation.</p>",
+   "section": "6"
   },
   {
    "id": "FRQ-14",
    "page": 17,
    "title": "Second-period construction",
-   "prompt": "<p>Construct the qualitative ground configurations from lithium through neon using central-field orbitals, exclusion, and repulsion.</p><p><b>(a) (3 points)</b> Give the filling sequence and the capacity checkpoints from Li through Ne.</p><p><b>(b) (3 points)</b> Explain why different <i>2p</i> spatial orbitals are singly occupied before pairing.</p><p><b>(c) (3 points)</b> Predict the broad ionization trend across the period and identify the nitrogen-to-oxygen deviation.</p><p><b>(d) (3 points)</b> State two reasons the box-filling picture is an approximation rather than the exact many-electron wavefunction.</p>"
+   "prompt": "<p>Construct the qualitative ground configurations from lithium through neon using central-field orbitals, exclusion, and repulsion.</p><p><b>(a) (3 points)</b> Give the filling sequence and the capacity checkpoints from Li through Ne.</p><p><b>(b) (3 points)</b> Explain why different <i>2p</i> spatial orbitals are singly occupied before pairing.</p><p><b>(c) (3 points)</b> Predict the broad ionization trend across the period and identify the nitrogen-to-oxygen deviation.</p><p><b>(d) (3 points)</b> State two reasons the box-filling picture is an approximation rather than the exact many-electron wavefunction.</p>",
+   "section": "6"
   },
   {
    "id": "FRQ-15",
    "page": 17,
    "title": "Third-period recurrence and noble-gas closure",
-   "prompt": "<p>Compare the second and third periods through their outer-shell patterns and chemical implications.</p><p><b>(a) (3 points)</b> Map sodium through argon onto the lithium-through-neon outer configurations.</p><p><b>(b) (3 points)</b> Explain why recurring valence occupancy can produce recurring chemistry despite different principal numbers.</p><p><b>(c) (3 points)</b> Contrast argon with magnesium to show why a filled s-subshell is not enough for noble-gas stability.</p><p><b>(d) (3 points)</b> Predict one trend and one anomaly in third-period first ionization energies from this model.</p>"
+   "prompt": "<p>Compare the second and third periods through their outer-shell patterns and chemical implications.</p><p><b>(a) (3 points)</b> Map sodium through argon onto the lithium-through-neon outer configurations.</p><p><b>(b) (3 points)</b> Explain why recurring valence occupancy can produce recurring chemistry despite different principal numbers.</p><p><b>(c) (3 points)</b> Contrast argon with magnesium to show why a filled s-subshell is not enough for noble-gas stability.</p><p><b>(d) (3 points)</b> Predict one trend and one anomaly in third-period first ionization energies from this model.</p>",
+   "section": "6"
   },
   {
    "id": "FRQ-16",
    "page": 18,
    "title": "Pairing anomalies in p shells",
-   "prompt": "<p>Measured first-ionization trends show local decreases from nitrogen to oxygen and from phosphorus to sulfur.</p><p><b>(a) (3 points)</b> Draw or describe the relevant p-subshell occupancies before ionization.</p><p><b>(b) (3 points)</b> Use exclusion and repulsion to explain each local decrease.</p><p><b>(c) (3 points)</b> Explain why the result does not imply that oxygen or sulfur has smaller nuclear charge.</p><p><b>(d) (3 points)</b> Predict how a strong external field that substantially splits the three p-orbital energies could alter the simple occupancy argument.</p>"
+   "prompt": "<p>Measured first-ionization trends show local decreases from nitrogen to oxygen and from phosphorus to sulfur.</p><p><b>(a) (3 points)</b> Draw or describe the relevant p-subshell occupancies before ionization.</p><p><b>(b) (3 points)</b> Use exclusion and repulsion to explain each local decrease.</p><p><b>(c) (3 points)</b> Explain why the result does not imply that oxygen or sulfur has smaller nuclear charge.</p><p><b>(d) (3 points)</b> Predict how a strong external field that substantially splits the three p-orbital energies could alter the simple occupancy argument.</p>",
+   "section": "6"
   },
   {
    "id": "FRQ-17",
