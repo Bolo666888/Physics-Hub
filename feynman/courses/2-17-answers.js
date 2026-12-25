@@ -252,91 +252,91 @@ Feynman.add('2-17', 'answers', {
  "MCQ-26": {
   "answer": "C",
   "page": 19,
-  "why": "<p>The local motional action in the rotating part drives surface charges that communicate a measurable voltage to stationary terminals. This option respects the applicable path, time dependence, sign convention, dimensions, and conservation law. It answers the exact question rather than merely naming a related quantity.</p>",
+  "why": "<p>In the rotating conductor the magnetic force on moving charges separates them. Surface charges on the stationary leads establish the electric field and terminal potentials sensed by a high-impedance meter. This explanation assumes a compact quasistatic circuit and leads that link negligible additional changing flux.</p>",
   "other": {
-   "A": "<p>The meter may sit where the magnetic field is negligible. It therefore substitutes the wrong physical mechanism, drops a required derivative or geometric factor, violates dimensions or passivity, or applies a valid relation outside its assumptions.</p>",
-   "B": "<p>It responds to electrical potential difference, not flux itself. It therefore substitutes the wrong physical mechanism, drops a required derivative or geometric factor, violates dimensions or passivity, or applies a valid relation outside its assumptions.</p>",
-   "D": "<p>Stationary leads and slip contacts can carry the terminal potential. It therefore substitutes the wrong physical mechanism, drops a required derivative or geometric factor, violates dimensions or passivity, or applies a valid relation outside its assumptions.</p>"
+   "A": "<p>The meter may sit where the magnetic field is negligible.</p>",
+   "B": "<p>It responds to electrical potential difference, not flux itself.</p>",
+   "D": "<p>Stationary leads and slip contacts can carry the terminal potential.</p>"
   }
  },
  "MCQ-27": {
   "answer": "B",
   "page": 19,
-  "why": "<p>With no losses, energy transferred through electromagnetic torque equals electrical output. This option respects the applicable path, time dependence, sign convention, dimensions, and conservation law. It answers the exact question rather than merely naming a related quantity.</p>",
+  "why": "<p>In periodic steady operation there is no net change in stored energy over one cycle. For an ideal lossless generator,</p><span class=\"fl-display\">\\langle P_{\\rm shaft}\\rangle=\\frac1T\\int_0^T\\mathcal E(t)I(t)\\,dt.</span><p>Average the product. A sinusoidal voltage and current can each have zero mean while their product has positive mean.</p>",
   "other": {
-   "A": "<p>The prime mover works on the conductors while magnetic forces mediate transfer. It therefore substitutes the wrong physical mechanism, drops a required derivative or geometric factor, violates dimensions or passivity, or applies a valid relation outside its assumptions.</p>",
-   "C": "<p>This has resistance units, not power units. It therefore substitutes the wrong physical mechanism, drops a required derivative or geometric factor, violates dimensions or passivity, or applies a valid relation outside its assumptions.</p>",
-   "D": "<p>Load power is part of the electrical output. It therefore substitutes the wrong physical mechanism, drops a required derivative or geometric factor, violates dimensions or passivity, or applies a valid relation outside its assumptions.</p>"
+   "A": "<p>The prime mover works on the conductors while magnetic forces mediate transfer.</p>",
+   "C": "<p>This has resistance units, not power units.</p>",
+   "D": "<p>Load power is part of the electrical output.</p>"
   }
  },
  "MCQ-28": {
   "answer": "C",
   "page": 20,
-  "why": "<p>Lenz's rule and energy conservation require extra prime-mover torque when more electrical power leaves. This option respects the applicable path, time dependence, sign convention, dimensions, and conservation law. It answers the exact question rather than merely naming a related quantity.</p>",
+  "why": "<p>At fixed angular speed the required mean shaft torque is <span class=\"fl-inline\">\\langle P_{\\rm mech}\\rangle/\\omega</span>. When a resistive load draws more current at the same voltage it receives more real power. The increased electromagnetic reaction torque must be balanced by the drive to maintain speed.</p>",
   "other": {
-   "A": "<p>Its material inertia need not change. It therefore substitutes the wrong physical mechanism, drops a required derivative or geometric factor, violates dimensions or passivity, or applies a valid relation outside its assumptions.</p>",
-   "B": "<p>A passive load consumes rather than supplies power. It therefore substitutes the wrong physical mechanism, drops a required derivative or geometric factor, violates dimensions or passivity, or applies a valid relation outside its assumptions.</p>",
-   "D": "<p>The field-current interaction creates the reaction torque. It therefore substitutes the wrong physical mechanism, drops a required derivative or geometric factor, violates dimensions or passivity, or applies a valid relation outside its assumptions.</p>"
+   "A": "<p>Its material inertia need not change.</p>",
+   "B": "<p>A passive load consumes rather than supplies power.</p>",
+   "D": "<p>The field-current interaction creates the reaction torque.</p>"
   }
  },
  "MCQ-29": {
   "answer": "A",
   "page": 21,
-  "why": "<p>The same electromagnetic coupling produces motional emf and torque. This option respects the applicable path, time dependence, sign convention, dimensions, and conservation law. It answers the exact question rather than merely naming a related quantity.</p>",
+  "why": "<p>For instantaneous conversion choose positive input shaft torque to balance the electromagnetic reaction. In the sinusoidal coil model this gives</p><span class=\"fl-display\">\\tau_{\\rm drive}\\omega=NI BS\\omega\\sin\\theta=\\mathcal E I.</span><p>The equality describes conversion between mechanical and electrical power. Energy storage or losses would require additional terms in a terminal power balance.</p>",
   "other": {
-   "B": "<p>A loaded generator has both. It therefore substitutes the wrong physical mechanism, drops a required derivative or geometric factor, violates dimensions or passivity, or applies a valid relation outside its assumptions.</p>",
-   "C": "<p>Magnetic flux scale alone is not power. It therefore substitutes the wrong physical mechanism, drops a required derivative or geometric factor, violates dimensions or passivity, or applies a valid relation outside its assumptions.</p>",
-   "D": "<p>Voltage divided by current is resistance. It therefore substitutes the wrong physical mechanism, drops a required derivative or geometric factor, violates dimensions or passivity, or applies a valid relation outside its assumptions.</p>"
+   "B": "<p>A loaded generator has both.</p>",
+   "C": "<p>Magnetic flux scale alone is not power.</p>",
+   "D": "<p>Voltage divided by current is resistance.</p>"
   }
  },
  "MCQ-30": {
   "answer": "D",
   "page": 21,
-  "why": "<p>Motional emf is proportional to speed, so the resistive current and magnetic force are also proportional to speed. This option respects the applicable path, time dependence, sign convention, dimensions, and conservation law. It answers the exact question rather than merely naming a related quantity.</p>",
+  "why": "<p>In the resistive limit the induced emf is <span class=\"fl-inline\">Bwv</span>, so the current is proportional to the signed velocity. The reaction force satisfies <span class=\"fl-inline\">Fv=-I^2R</span>. Reversing the motion reverses the current and force, while the mechanical energy loss remains positive for nonzero speed.</p>",
   "other": {
-   "A": "<p>That would create energy rather than dissipate it. It therefore substitutes the wrong physical mechanism, drops a required derivative or geometric factor, violates dimensions or passivity, or applies a valid relation outside its assumptions.</p>",
-   "B": "<p>That would diverge at rest despite zero motional emf. It therefore substitutes the wrong physical mechanism, drops a required derivative or geometric factor, violates dimensions or passivity, or applies a valid relation outside its assumptions.</p>",
-   "C": "<p>Both determine current and force. It therefore substitutes the wrong physical mechanism, drops a required derivative or geometric factor, violates dimensions or passivity, or applies a valid relation outside its assumptions.</p>"
+   "A": "<p>That would create energy rather than dissipate it.</p>",
+   "B": "<p>That would diverge at rest despite zero motional emf.</p>",
+   "C": "<p>Both determine current and force.</p>"
   }
  },
  "MCQ-31": {
   "answer": "B",
   "page": 22,
-  "why": "<p>Use <i>E=Bwv</i>, <i>I=E/R</i>, and <i>F=BIw</i>. This option respects the applicable path, time dependence, sign convention, dimensions, and conservation law. It answers the exact question rather than merely naming a related quantity.</p>",
+  "why": "<p>The current magnitude is <span class=\"fl-inline\">I=Bwv/R</span>. In the perpendicular geometry, integrate the magnetic force along the bar to obtain</p><span class=\"fl-display\">|F|=BIw=\\frac{B^2w^2v}{R}.</span><p>One field factor sets the induced current. The second converts that current into force. The power check gives <span class=\"fl-inline\">|F|v=I^2R</span>.</p>",
   "other": {
-   "A": "<p>The speed and resistance dependences are reversed. It therefore substitutes the wrong physical mechanism, drops a required derivative or geometric factor, violates dimensions or passivity, or applies a valid relation outside its assumptions.</p>",
-   "C": "<p>This is current rather than force. It therefore substitutes the wrong physical mechanism, drops a required derivative or geometric factor, violates dimensions or passivity, or applies a valid relation outside its assumptions.</p>",
-   "D": "<p>Only one factor of speed enters the linear resistive regime. It therefore substitutes the wrong physical mechanism, drops a required derivative or geometric factor, violates dimensions or passivity, or applies a valid relation outside its assumptions.</p>"
+   "A": "<p>The speed and resistance dependences are reversed.</p>",
+   "C": "<p>This is current rather than force.</p>",
+   "D": "<p>Only one factor of speed enters the linear resistive regime.</p>"
   }
  },
  "MCQ-32": {
   "answer": "C",
   "page": 22,
-  "why": "<p>Its rotating-field torque and braking arrange shaft revolutions to track accumulated energy. This option respects the applicable path, time dependence, sign convention, dimensions, and conservation law. It answers the exact question rather than merely naming a related quantity.</p>",
+  "why": "<p>In a calibrated induction meter the cycle-averaged driving torque tracks real power. A speed-dependent braking torque balances it, so disk speed tracks power under steady conditions. The revolution count accumulates that speed and therefore measures</p><span class=\"fl-display\">W=\\int_{t_1}^{t_2}P(t)\\,dt.</span><p>A constant load of <span class=\"fl-inline\">500\\,\\mathrm W</span> for two hours registers <span class=\"fl-inline\">1\\,\\mathrm{kWh}</span>.</p>",
   "other": {
-   "A": "<p>A voltmeter measures voltage; the meter combines voltage and current over time. It therefore substitutes the wrong physical mechanism, drops a required derivative or geometric factor, violates dimensions or passivity, or applies a valid relation outside its assumptions.</p>",
-   "B": "<p>That has neither energy units nor the intended meaning. It therefore substitutes the wrong physical mechanism, drops a required derivative or geometric factor, violates dimensions or passivity, or applies a valid relation outside its assumptions.</p>",
-   "D": "<p>Flux is part of the mechanism, not the billed quantity. It therefore substitutes the wrong physical mechanism, drops a required derivative or geometric factor, violates dimensions or passivity, or applies a valid relation outside its assumptions.</p>"
+   "A": "<p>A voltmeter measures voltage; the meter combines voltage and current over time.</p>",
+   "B": "<p>That has neither energy units nor the intended meaning.</p>",
+   "D": "<p>Flux is part of the mechanism, not the billed quantity.</p>"
   }
  },
  "MCQ-33": {
   "answer": "B",
   "page": 23,
-  "why": "<p>The field from one winding is multiplied by common area and the number of linked turns of the other. This option respects the applicable path, time dependence, sign convention, dimensions, and conservation law. It answers the exact question rather than merely naming a related quantity.</p>",
+  "why": "<p>The first long solenoid gives an approximately uniform interior field <span class=\"fl-inline\">B_1=\\mu_0 n_1I_1</span>. Each of the <span class=\"fl-inline\">n_2\\ell</span> overlapping turns of the second links flux <span class=\"fl-inline\">B_1A</span>. Divide the total linkage by <span class=\"fl-inline\">I_1</span>.</p><span class=\"fl-display\">|M|=\\frac{n_2\\ell B_1A}{I_1}=\\mu_0 n_1n_2A\\ell.</span><p>Interchanging the two windings leaves the magnitude unchanged.</p>",
   "other": {
-   "A": "<p>All winding and length dependences are inverted. It therefore substitutes the wrong physical mechanism, drops a required derivative or geometric factor, violates dimensions or passivity, or applies a valid relation outside its assumptions.</p>",
-   "C": "<p>This lacks inductance units and field geometry. It therefore substitutes the wrong physical mechanism, drops a required derivative or geometric factor, violates dimensions or passivity, or applies a valid relation outside its assumptions.</p>",
-   "D": "<p>Mutual linkage grows, not shrinks, with secondary turns. It therefore substitutes the wrong physical mechanism, drops a required derivative or geometric factor, violates dimensions or passivity, or applies a valid relation outside its assumptions.</p>"
+   "A": "<p>All winding and length dependences are inverted.</p>",
+   "C": "<p>This lacks inductance units and field geometry.</p>",
+   "D": "<p>Mutual linkage grows, not shrinks, with secondary turns.</p>"
   }
  },
  "MCQ-34": {
   "answer": "D",
   "page": 23,
-  "why": "<p>One henry corresponds to one volt-second per ampere. This option respects the applicable path, time dependence, sign convention, dimensions, and conservation law. It answers the exact question rather than merely naming a related quantity.</p>",
+  "why": "<p>Inductance is flux linkage per current. Equivalently, <span class=\"fl-inline\">|\\mathcal E|=L|dI/dt|</span> shows that a change of one ampere per second through one henry induces one volt in magnitude.</p><span class=\"fl-display\">1\\,\\mathrm H=1\\,\\mathrm{Wb/A}=1\\,\\mathrm{V\\,s/A}.</span>",
   "other": {
-   "A": "<p>Tesla measures magnetic field. It therefore substitutes the wrong physical mechanism, drops a required derivative or geometric factor, violates dimensions or passivity, or applies a valid relation outside its assumptions.</p>",
-   "B": "<p>That is a volt, not an inductance. It therefore substitutes the wrong physical mechanism, drops a required derivative or geometric factor, violates dimensions or passivity, or applies a valid relation outside its assumptions.</p>",
-   "C": "<p>Coulomb measures charge. It therefore substitutes the wrong physical mechanism, drops a required derivative or geometric factor, violates dimensions or passivity, or applies a valid relation outside its assumptions.</p>"
+   "A": "<p>Tesla measures magnetic field.</p>",
+   "B": "<p>That is a volt, not an inductance.</p>",
+   "C": "<p>Coulomb measures charge.</p>"
   }
  },
  "MCQ-35": {

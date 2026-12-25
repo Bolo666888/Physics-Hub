@@ -303,46 +303,50 @@ Feynman.add('2-17', 'practice', {
   {
    "id": "MCQ-26",
    "page": 11,
-   "prompt": "<p>For a compact rotating coil, why can its terminal voltage be discussed even far from the active magnetic region?</p>",
+   "prompt": "<p>A small generator is connected by stationary leads and slip rings to a high-impedance meter outside the active field. If the measuring leads link negligible changing flux, why can the meter register a voltage?</p>",
    "choices": [
     "The magnetic field must extend uniformly to the voltmeter.",
     "The voltmeter measures magnetic flux directly.",
     "Charge redistribution in the leads establishes the terminal electric potential difference.",
     "Voltage can be measured only inside the rotating wire."
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-27",
    "page": 11,
-   "prompt": "<p>What average mechanical power must an ideal loaded generator receive?</p>",
+   "prompt": "<p>What average mechanical power must an ideal lossless generator receive while supplying a load in periodic steady operation?</p>",
    "choices": [
     "Always zero because magnetic force does no work on a point charge.",
-    "The same average power <i>E I</i> that it delivers electrically.",
-    "<i>E/I</i>",
-    "Only <i>I<sup>2</sup>R</i> inside the coil, even for an external load."
-   ]
+    "The same average power <span class=\"fl-inline\">\\langle\\mathcal E(t)I(t)\\rangle</span> that it delivers electrically.",
+    "<span class=\"fl-inline\">\\mathcal E/I</span>",
+    "Only <span class=\"fl-inline\">I^2R</span> inside the coil, even for an external load."
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-28",
    "page": 11,
-   "prompt": "<p>Why does a generator become harder to turn when a load draws more current?</p>",
+   "prompt": "<p>At fixed speed and terminal rms voltage, why does an ideal generator require more mean driving torque when a resistive load draws more current?</p>",
    "choices": [
     "The rotor mass instantly increases.",
     "The load supplies mechanical torque in the same direction.",
     "The current in the field experiences a reaction torque opposing the drive.",
     "The magnetic field ceases to act on the coil."
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-29",
    "page": 11,
-   "prompt": "<p>At each instant in an ideal rotating generator, which power relation holds with consistent signs?</p>",
+   "prompt": "<p>For a lossless rotating coil at fixed speed with negligible internal energy storage changes, take mechanical input and electrical output as positive. Which instantaneous power relation applies?</p>",
    "choices": [
-    "<i>P<sub>mech</sub>=τω=E I=P<sub>elec</sub></i>",
-    "<i>P<sub>elec</sub>=0</i> whenever torque is nonzero.",
-    "<i>P<sub>mech</sub>=BS</i> regardless of speed and current.",
-    "<i>P<sub>mech</sub>=E/I</i>"
-   ]
+    "<span class=\"fl-inline\">P_{\\rm mech}=\\tau_{\\rm drive}\\omega=\\mathcal E I=P_{\\rm elec}</span>",
+    "<span class=\"fl-inline\">P_{\\rm elec}=0</span> whenever torque is nonzero.",
+    "<span class=\"fl-inline\">P_{\\rm mech}=BS</span> regardless of speed and current.",
+    "<span class=\"fl-inline\">P_{\\rm mech}=\\mathcal E/I</span>"
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-30",
@@ -353,18 +357,20 @@ Feynman.add('2-17', 'practice', {
     "It is proportional to the inverse of speed.",
     "It is independent of resistance and speed.",
     "It is proportional to speed and opposite the motion."
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-31",
    "page": 12,
    "prompt": "<p>What is the drag-force magnitude on a bar of length <i>w</i>, speed <i>v</i>, circuit resistance <i>R</i>, and perpendicular field <i>B</i>?</p>",
    "choices": [
-    "<i>BR/(wv)</i>",
-    "<i>B<sup>2</sup>w<sup>2</sup>v/R</i>",
-    "<i>Bwv/R</i>",
-    "<i>B<sup>2</sup>w v<sup>2</sup>R</i>"
-   ]
+    "<span class=\"fl-inline\">BR/(wv)</span>",
+    "<span class=\"fl-inline\">B^2w^2v/R</span>",
+    "<span class=\"fl-inline\">Bwv/R</span>",
+    "<span class=\"fl-inline\">B^2wv^2R</span>"
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-32",
@@ -375,18 +381,20 @@ Feynman.add('2-17', 'practice', {
     "Resistance divided by elapsed time.",
     "Electrical energy, the time integral of power.",
     "Magnetic flux with no time weighting."
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-33",
    "page": 12,
-   "prompt": "<p>For two long coaxial solenoids of common area <i>A</i>, overlap length <i>ℓ</i>, and turn densities <i>n<sub>1</sub>,n<sub>2</sub></i>, what is their approximate mutual inductance?</p>",
+   "prompt": "<p>For two long coaxial air-core solenoids with common area <span class=\"fl-inline\">A</span>, overlap length <span class=\"fl-inline\">\\ell</span> and turn densities <span class=\"fl-inline\">n_1,n_2</span>, what is the approximate magnitude of their mutual inductance?</p>",
    "choices": [
-    "<i>M=μ<sub>0</sub> A/(n<sub>1</sub>n<sub>2</sub>ℓ)</i>",
-    "<i>M=μ<sub>0</sub> n<sub>1</sub>n<sub>2</sub>Aℓ</i>",
-    "<i>M=n<sub>1</sub>+n<sub>2</sub></i>",
-    "<i>M=μ<sub>0</sub> n<sub>1</sub>A/ n<sub>2</sub></i>"
-   ]
+    "<span class=\"fl-inline\">\\mu_0 A/(n_1n_2\\ell)</span>",
+    "<span class=\"fl-inline\">\\mu_0 n_1n_2A\\ell</span>",
+    "<span class=\"fl-inline\">n_1+n_2</span>",
+    "<span class=\"fl-inline\">\\mu_0 n_1A/n_2</span>"
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-34",
@@ -397,7 +405,8 @@ Feynman.add('2-17', 'practice', {
     "The weber per second.",
     "The coulomb.",
     "The henry."
-   ]
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-35",
