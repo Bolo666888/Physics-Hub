@@ -36,7 +36,7 @@ Feynman.add('3-18', 'practice', {
   {
    "id": "MCQ-04",
    "page": 4,
-   "prompt": "<p>A photon travels along <i>+z</i> with <i>x</i> polarization and scatters into <b><i>k</i></b> <i>̂'=(sinθ,0,cosθ)</i>. For the transverse in-plane analyzer <b><i>ε</i></b><i><sub>∥</sub> =(cosθ,0,-sinθ)</i>, what is the amplitude?</p>",
+   "prompt": "<p>A photon travels along <i>+z</i> with <i>x</i> polarization and scatters into <span class=\"fl-inline\">\\hat{\\mathbf{k}}</span><i>'=(sinθ,0,cosθ)</i>. For the transverse in-plane analyzer <b><i>ε</i></b><i><sub>∥</sub> =(cosθ,0,-sinθ)</i>, what is the amplitude?</p>",
    "choices": [
     "<i>acsinθ</i>.",
     "Zero at every angle.",
@@ -572,7 +572,7 @@ Feynman.add('3-18', 'practice', {
    "id": "FRQ-04",
    "page": 15,
    "title": "Dipole scattering amplitude",
-   "prompt": "<p>A photon travels along <i>+z</i> with <b><i>ε</i></b><i><sub>in</sub>=x̂</i> and scatters into <b><i>k</i></b> <i>̂'=(sinθ,0,cosθ)</i> in the <i>xz</i> plane. Analyze it in the transverse basis <b><i>ε</i></b><i><sub>∥</sub> =(cosθ,0,-sinθ)</i>, <b><i>ε</i></b><i><sub>⊥</sub> =ŷ</i>.</p><p><b>(a) (3 points)</b> Describe coherent intermediate routes.</p><p><b>(b) (3 points)</b> Obtain the in-plane amplitude.</p><p><b>(c) (3 points)</b> Find the perpendicular amplitude.</p><p><b>(d) (3 points)</b> Convert to intensity.</p>"
+   "prompt": "<p>A photon travels along <i>+z</i> with <b><i>ε</i></b><i><sub>in</sub>=x̂</i> and scatters into <span class=\"fl-inline\">\\hat{\\mathbf{k}}</span><i>'=(sinθ,0,cosθ)</i> in the <i>xz</i> plane. Analyze it in the transverse basis <b><i>ε</i></b><i><sub>∥</sub> =(cosθ,0,-sinθ)</i>, <b><i>ε</i></b><i><sub>⊥</sub> =ŷ</i>.</p><p><b>(a) (3 points)</b> Describe coherent intermediate routes.</p><p><b>(b) (3 points)</b> Obtain the in-plane amplitude.</p><p><b>(c) (3 points)</b> Find the perpendicular amplitude.</p><p><b>(d) (3 points)</b> Convert to intensity.</p>"
   },
   {
    "id": "FRQ-05",

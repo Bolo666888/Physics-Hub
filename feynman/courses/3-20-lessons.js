@@ -208,7 +208,7 @@ Feynman.add('3-20', 'lessons', [
     "body": "<p>Why is momentum represented by a derivative, and what do translation symmetry and boundary terms contribute to that conclusion?</p>"
    },
    {
-    "body": "<p>An infinitesimal translation changes a wavefunction by its spatial derivative. With the convention <i>T(a)=</i><span class=\"fl-inline\">e^{-ia\\hat p/\\hbar}</span>, its coordinate action is <i>(T(a)ψ)(x)=ψ(x-a)</i>. Expanding both sides gives <i>p̂=-i</i>ℏ <i>d/dx</i>. In three dimensions <b><i>p</i></b> <i>̂=-i</i>ℏ ∇, and total momentum is the sum over particles.</p><span class=\"fl-display\">(\\hat p_x\\psi )(x)=-i\\hbar \\frac{d\\psi }{dx},\\quad\\langle  p_x\\rangle =\\frac{\\int\\psi ^*(-i\\hbar \\partial _x)\\psi \\,dx}{\\int|\\psi |^2dx},\\quad[\\hat x,\\hat p_x]=i\\hbar</span>",
+    "body": "<p>An infinitesimal translation changes a wavefunction by its spatial derivative. With the convention <i>T(a)=</i><span class=\"fl-inline\">e^{-ia\\hat p/\\hbar}</span>, its coordinate action is <i>(T(a)ψ)(x)=ψ(x-a)</i>. Expanding both sides gives <i>p̂=-i</i>ℏ <i>d/dx</i>. In three dimensions <span class=\"fl-inline\">\\hat{\\mathbf{p}}</span><i>=-i</i>ℏ ∇, and total momentum is the sum over particles.</p><span class=\"fl-display\">(\\hat p_x\\psi )(x)=-i\\hbar \\frac{d\\psi }{dx},\\quad\\langle  p_x\\rangle =\\frac{\\int\\psi ^*(-i\\hbar \\partial _x)\\psi \\,dx}{\\int|\\psi |^2dx},\\quad[\\hat x,\\hat p_x]=i\\hbar</span>",
     "heading": "Building the model"
    },
    {
