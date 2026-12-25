@@ -382,7 +382,7 @@ Feynman.add('1-47', 'answers', {
  "MCQ-39": {
   "answer": "D",
   "page": 14,
-  "why": "<p>Reflection arranges the standing pattern so normal material motion vanishes at the wall.</p><p><b>Diagnostic reasoning and transfer.</b> Pressure nodes and displacement nodes interchange at common acoustic boundaries; always name the variable whose node is meant. Stiffness-to-density scaling unifies gases, liquids, and longitudinal solid waves. Before accepting a result, check direction, dimensions, limiting behavior, and whether the continuum and small-amplitude assumptions are actually satisfied. A numerical match without that physical audit is incomplete.</p>",
+  "why": "<p>At a rigid end the normal particle velocity must vanish. Each parcel at the wall therefore keeps its equilibrium position. The reflected displacement cancels the incident displacement there, while the two pressure disturbances add. The wall is a displacement node and a pressure antinode.</p>",
   "other": {
    "A": "<p>Pressure, rather than displacement, has an antinode there in the idealization.</p>",
    "B": "<p>The no-penetration boundary constrains normal velocity and displacement.</p>",
@@ -392,7 +392,7 @@ Feynman.add('1-47', 'answers', {
  "MCQ-40": {
   "answer": "B",
   "page": 14,
-  "why": "<p>The acoustic pressure departure is small near zero at the idealized opening.</p><p><b>Diagnostic reasoning and transfer.</b> Use boundary conditions to select the superposition; the wave equation alone does not choose allowed standing modes. Stiffness-to-density scaling unifies gases, liquids, and longitudinal solid waves. Before accepting a result, check direction, dimensions, limiting behavior, and whether the continuum and small-amplitude assumptions are actually satisfied. A numerical match without that physical audit is incomplete.</p>",
+  "why": "<p>At an ideal pressure-release end the total pressure remains atmospheric. Subtract that equilibrium value to obtain <span class=\"fl-inline\">P_e=0</span>. The reflected pressure cancels the incident pressure there, while the particle velocities add. A real tube radiates some sound and its effective node can fall a little outside the opening.</p>",
   "other": {
    "A": "<p>The opening permits pressure release rather than supporting a pressure antinode.</p>",
    "C": "<p>Linear theory excludes an infinite pressure.</p>",
@@ -402,7 +402,7 @@ Feynman.add('1-47', 'answers', {
  "MCQ-41": {
   "answer": "A",
   "page": 15,
-  "why": "<p><i>ω/k=c<sub>s</sub></i> and <i>dω/dk=c<sub>s</sub></i>, so carrier phase and envelope share the same speed.</p><p><b>Diagnostic reasoning and transfer.</b> Equal phase and group speed explains why arbitrary profiles retain shape in the ideal model. Measurement formulas require root-mean-square conventions, impedance, logarithms, and explicit reference quantities. Before accepting a result, check direction, dimensions, limiting behavior, and whether the continuum and small-amplitude assumptions are actually satisfied. A numerical match without that physical audit is incomplete.</p>",
+  "why": "<p>The ratio of frequency to wave number gives the speed of a crest. The slope of the dispersion curve gives the speed of a narrow envelope. For the right-going branch,</p><span class=\"fl-display\">v_{\\rm ph}=\\frac{\\omega}{k}=c_s,\\qquad v_g=\\frac{d\\omega}{dk}=c_s.</span><p>All components translate by the same distance <span class=\"fl-inline\">c_st</span> in time <span class=\"fl-inline\">t</span>, so a right-going pulse retains its shape.</p>",
   "other": {
    "B": "<p>A nonzero disturbance propagates.</p>",
    "C": "<p>The linear relation has finite positive slope under the chosen direction convention.</p>",
@@ -412,7 +412,7 @@ Feynman.add('1-47', 'answers', {
  "MCQ-42": {
   "answer": "C",
   "page": 15,
-  "why": "<p>Discarded nonlinear terms allow different parts of the waveform to move at different speeds and form shocks.</p><p><b>Diagnostic reasoning and transfer.</b> Identify whether failure comes from amplitude, molecular scale, dissipation, dispersion, or geometry; each calls for a different extension. Measurement formulas require root-mean-square conventions, impedance, logarithms, and explicit reference quantities. Before accepting a result, check direction, dimensions, limiting behavior, and whether the continuum and small-amplitude assumptions are actually satisfied. A numerical match without that physical audit is incomplete.</p>",
+  "why": "<p>In the linear equation every small compression travels with the same <span class=\"fl-inline\">c_s</span>. At larger amplitudes the local sound speed and the gas velocity both matter. A strong compression can catch up to a weaker one ahead of it, steepening the leading edge into a shock.</p>",
   "other": {
    "A": "<p>Mass conservation remains fundamental in both linear and nonlinear theory.</p>",
    "B": "<p>Pressure forces remain the mechanism.</p>",
@@ -422,7 +422,7 @@ Feynman.add('1-47', 'answers', {
  "MCQ-43": {
   "answer": "D",
   "page": 15,
-  "why": "<p>Molecules travel appreciable fractions of a wavelength between collisions, so smooth pressure-density closure fails.</p><p><b>Diagnostic reasoning and transfer.</b> A mathematically valid differential equation may still be physically inapplicable when its averaging scale disappears. Measurement formulas require root-mean-square conventions, impedance, logarithms, and explicit reference quantities. Before accepting a result, check direction, dimensions, limiting behavior, and whether the continuum and small-amplitude assumptions are actually satisfied. A numerical match without that physical audit is incomplete.</p>",
+  "why": "<p>To assign local pressure and density, choose an averaging length <span class=\"fl-inline\">L</span> large compared with the mean free path <span class=\"fl-inline\">\\ell</span> and small compared with a wavelength,</p><span class=\"fl-display\">\\ell\\ll L\\ll\\lambda.</span><p>When <span class=\"fl-inline\">\\lambda</span> approaches <span class=\"fl-inline\">\\ell</span> there is no room for such a choice. Molecular transport across the wave then matters to the pressure response.</p>",
   "other": {
    "A": "<p>Gravity is unrelated to the scale separation.</p>",
    "B": "<p>Kinetic effects do not make the gas incompressible.</p>",
@@ -432,17 +432,17 @@ Feynman.add('1-47', 'answers', {
  "MCQ-44": {
   "answer": "B",
   "page": 16,
-  "why": "<p>The quotient is <i>17.2/344=0.0500 s</i>.</p><p><b>Diagnostic reasoning and transfer.</b> Arrival-time calculations use distance divided by the medium's sound speed, adjusted for wind and path geometry when relevant. Measurement formulas require root-mean-square conventions, impedance, logarithms, and explicit reference quantities. Before accepting a result, check direction, dimensions, limiting behavior, and whether the continuum and small-amplitude assumptions are actually satisfied. A numerical match without that physical audit is incomplete.</p>",
+  "why": "<p>For one pass through still air, solve <span class=\"fl-inline\">d=c_st</span> for the travel time. The metres cancel, leaving seconds,</p><span class=\"fl-display\">t=\\frac{17.2\\,\\mathrm m}{344\\,\\mathrm{m/s}}=0.0500\\,\\mathrm s.</span><p>An echo from a wall that far away would return after <span class=\"fl-inline\">0.100\\,\\mathrm s</span>.</p>",
   "other": {
    "A": "<p>This is one hundred times too large.</p>",
-   "C": "<p>This adds distance and speed instead of dividing.</p>",
-   "D": "<p>This is ten times too small.</p>"
+   "C": "<p>At the stated speed a pulse would cover about <span class=\"fl-inline\">6.81\\,\\mathrm{km}</span> in <span class=\"fl-inline\">19.8\\,\\mathrm s</span>.</p>",
+   "D": "<p>In <span class=\"fl-inline\">0.00500\\,\\mathrm s</span> the pulse travels only <span class=\"fl-inline\">1.72\\,\\mathrm m</span>.</p>"
   }
  },
  "MCQ-45": {
   "answer": "C",
   "page": 16,
-  "why": "<p><i>(Z<sub>2</sub>-Z<sub>1</sub>)/(Z<sub>2</sub>+Z<sub>1</sub>)=0</i>, so impedance matching removes the reflected pressure wave.</p><p><b>Diagnostic reasoning and transfer.</b> Interface behavior depends on impedance, whereas propagation speed alone does not determine reflection. Measurement formulas require root-mean-square conventions, impedance, logarithms, and explicit reference quantities. Before accepting a result, check direction, dimensions, limiting behavior, and whether the continuum and small-amplitude assumptions are actually satisfied. A numerical match without that physical audit is incomplete.</p>",
+  "why": "<p>Write the incident, reflected and transmitted pressure amplitudes as <span class=\"fl-inline\">P_i,P_r,P_t</span>. Pressure and normal velocity must be continuous. The reflected wave travels backward, so its velocity enters with a minus sign,</p><span class=\"fl-display\">P_i+P_r=P_t,\\qquad\\frac{P_i-P_r}{Z_1}=\\frac{P_t}{Z_2}.</span><p>Eliminating <span class=\"fl-inline\">P_t</span> gives</p><span class=\"fl-display\">\\frac{P_r}{P_i}=\\frac{Z_2-Z_1}{Z_2+Z_1}.</span><p>Equal impedances make the numerator zero even if the two sound speeds differ.</p>",
   "other": {
    "A": "<p>This would be total positive-pressure reflection.</p>",
    "B": "<p>This would be total phase-reversed reflection.</p>",
@@ -452,7 +452,7 @@ Feynman.add('1-47', 'answers', {
  "MCQ-46": {
   "answer": "D",
   "page": 16,
-  "why": "<p>Spherical area grows by four, so power per area falls to one quarter.</p><p><b>Diagnostic reasoning and transfer.</b> Geometric spreading changes amplitude without requiring material dissipation or a change in local wave speed. A validity audit distinguishes continuum failure, nonlinearity, dispersion, attenuation, reflection, and geometric spreading. Before accepting a result, check direction, dimensions, limiting behavior, and whether the continuum and small-amplitude assumptions are actually satisfied. A numerical match without that physical audit is incomplete.</p>",
+  "why": "<p>At radius <span class=\"fl-inline\">r</span> the full power <span class=\"fl-inline\">W</span> crosses area <span class=\"fl-inline\">4\\pi r^2</span>. The same power crosses an area four times as large at <span class=\"fl-inline\">2r</span>, so</p><span class=\"fl-display\">\\frac{I(2r)}{I(r)}=\\frac{4\\pi r^2}{4\\pi(2r)^2}=\\frac14.</span><p>The far-field pressure amplitude falls by a factor of two because intensity is proportional to pressure squared at fixed impedance.</p>",
   "other": {
    "A": "<p>Area grows quadratically, not linearly.</p>",
    "B": "<p>One half would describe an inverse-distance quantity.</p>",
@@ -462,7 +462,7 @@ Feynman.add('1-47', 'answers', {
  "MCQ-47": {
   "answer": "A",
   "page": 17,
-  "why": "<p>Spatial or temporal differentiation of a linear wave solution preserves the same wave-equation structure.</p><p><b>Diagnostic reasoning and transfer.</b> Displacement, pressure, density, and particle velocity all satisfy compatible wave equations in the uniform linear medium. A validity audit distinguishes continuum failure, nonlinearity, dispersion, attenuation, reflection, and geometric spreading. Before accepting a result, check direction, dimensions, limiting behavior, and whether the continuum and small-amplitude assumptions are actually satisfied. A numerical match without that physical audit is incomplete.</p>",
+  "why": "<p>In the uniform linear medium the pressure disturbance is <span class=\"fl-inline\">P_e=-B_S\\chi_x</span> for displacement <span class=\"fl-inline\">\\chi</span>. Differentiate <span class=\"fl-inline\">\\chi_{tt}=c_s^2\\chi_{xx}</span> with respect to <span class=\"fl-inline\">x</span> and multiply by the constant <span class=\"fl-inline\">-B_S</span>,</p><span class=\"fl-display\">P_{e,tt}=-B_Sc_s^2\\chi_{xxx}=c_s^2P_{e,xx}.</span><p>The same propagation speed therefore applies to pressure and displacement.</p>",
   "other": {
    "B": "<p>Pressure generally varies in time.</p>",
    "C": "<p>Excess pressure is not equal to equilibrium density and the units differ.</p>",
@@ -472,17 +472,17 @@ Feynman.add('1-47', 'answers', {
  "MCQ-48": {
   "answer": "B",
   "page": 17,
-  "why": "<p><i>λ=c<sub>s</sub>/f=340/680=0.50 m</i>.</p><p><b>Diagnostic reasoning and transfer.</b> Close the result with <i>k=2π/λ</i>, <i>ω=2π f</i>, and <i>ω/k=c<sub>s</sub></i>. A validity audit distinguishes continuum failure, nonlinearity, dispersion, attenuation, reflection, and geometric spreading. Before accepting a result, check direction, dimensions, limiting behavior, and whether the continuum and small-amplitude assumptions are actually satisfied. A numerical match without that physical audit is incomplete.</p>",
+  "why": "<p>During a period <span class=\"fl-inline\">1/f</span> a crest travels one wavelength. Substitution gives</p><span class=\"fl-display\">\\lambda=\\frac{c_s}{f}=\\frac{340\\,\\mathrm{m/s}}{680\\,\\mathrm{Hz}}=0.50\\,\\mathrm m.</span><p>As a check, <span class=\"fl-inline\">k=4\\pi\\,\\mathrm{rad/m}</span> and <span class=\"fl-inline\">\\omega=1360\\pi\\,\\mathrm{rad/s}</span> give <span class=\"fl-inline\">\\omega/k=340\\,\\mathrm{m/s}</span>.</p>",
   "other": {
    "A": "<p>This inverts the numerical ratio.</p>",
    "C": "<p>This omits division by frequency.</p>",
-   "D": "<p>This has an extra factor of one thousand.</p>"
+   "D": "<p>Multiplying this wavelength by <span class=\"fl-inline\">680\\,\\mathrm{Hz}</span> gives only <span class=\"fl-inline\">1.36\\,\\mathrm{m/s}</span>, a factor of <span class=\"fl-inline\">250</span> below the stated speed.</p>"
   }
  },
  "MCQ-49": {
   "answer": "A",
   "page": 17,
-  "why": "<p>Because <i>ρ<sub>e</sub>=-ρ<sub>0</sub>χ<sub>x</sub></i>, negative strain gives positive density and pressure excess.</p><p><b>Diagnostic reasoning and transfer.</b> Reason from derivatives: displacement, strain, pressure, and particle velocity do not all reach extrema at the same phase. A validity audit distinguishes continuum failure, nonlinearity, dispersion, attenuation, reflection, and geometric spreading. Before accepting a result, check direction, dimensions, limiting behavior, and whether the continuum and small-amplitude assumptions are actually satisfied. A numerical match without that physical audit is incomplete.</p>",
+  "why": "<p>Neighboring parcels initially separated by <span class=\"fl-inline\">dx</span> have separation <span class=\"fl-inline\">(1+\\chi_x)dx</span> after displacement. A negative strain brings them closer. Conservation of mass and the linear pressure law give</p><span class=\"fl-display\">\\rho_e=-\\rho_0\\chi_x&gt;0,\\qquad P_e=c_s^2\\rho_e&gt;0.</span><p>At an extremum of the displacement profile the strain is zero, so the pressure there is momentarily at equilibrium.</p>",
   "other": {
    "B": "<p>Pressure depends on displacement gradient, so maxima of displacement need not be compression maxima.</p>",
    "C": "<p>The constitutive relation directly links them.</p>",
@@ -492,10 +492,10 @@ Feynman.add('1-47', 'answers', {
  "MCQ-50": {
   "answer": "C",
   "page": 17,
-  "why": "<p><i>20log<sub>10</sub>(10<sup>4</sup>)=80 dB</i>.</p><p><b>Diagnostic reasoning and transfer.</b> Every factor of ten in pressure amplitude adds twenty decibels; every factor of ten in intensity adds ten. A validity audit distinguishes continuum failure, nonlinearity, dispersion, attenuation, reflection, and geometric spreading. Before accepting a result, check direction, dimensions, limiting behavior, and whether the continuum and small-amplitude assumptions are actually satisfied. A numerical match without that physical audit is incomplete.</p>",
+  "why": "<p>A tenfold increase in rms pressure adds <span class=\"fl-inline\">20\\,\\mathrm{dB}</span>. Four such steps give</p><span class=\"fl-display\">L_p=20\\log_{10}(10^4)\\,\\mathrm{dB}=80\\,\\mathrm{dB}.</span><p>For traveling waves at the same impedance, the intensity ratio is <span class=\"fl-inline\">10^8</span>. Applying <span class=\"fl-inline\">10\\log_{10}</span> to that ratio gives the same level difference.</p>",
   "other": {
    "A": "<p>This uses 10 instead of 20 for an amplitude ratio.</p>",
-   "B": "<p>This multiplies rather than takes a logarithm.</p>",
+   "B": "<p>A level of <span class=\"fl-inline\">400\\,\\mathrm{dB}</span> would require a pressure ratio of <span class=\"fl-inline\">10^{400/20}=10^{20}</span>.</p>",
    "D": "<p>A ratio is not itself a level.</p>"
   }
  },

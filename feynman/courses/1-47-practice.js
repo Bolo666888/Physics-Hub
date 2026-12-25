@@ -465,7 +465,8 @@ Feynman.add('1-47', 'practice', {
     "unconstrained",
     "infinite",
     "a node because air cannot move through the wall"
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-40",
@@ -476,18 +477,20 @@ Feynman.add('1-47', 'practice', {
     "a node because the pressure matches the surrounding atmosphere",
     "infinite",
     "equal to equilibrium density"
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-41",
    "page": 12,
-   "prompt": "<p>For the chapter's nondispersive relation <i>ω=c<sub>s</sub>k</i>, phase speed and group speed are</p>",
+   "prompt": "<p>For a right-going wave with <span class=\"fl-inline\">\\omega=c_sk</span> and constant <span class=\"fl-inline\">c_s</span>, how do the phase speed and group speed compare?</p>",
    "choices": [
     "both equal to <i>c<sub>s</sub></i>",
     "both zero",
     "opposite and infinite",
     "undefined for every pulse"
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-42",
@@ -498,7 +501,8 @@ Feynman.add('1-47', 'practice', {
     "Pressure forces",
     "Amplitude-dependent speed and shock steepening",
     "The existence of time"
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-43",
@@ -509,7 +513,8 @@ Feynman.add('1-47', 'practice', {
     "the gas becomes exactly incompressible",
     "frequency becomes negative",
     "local equilibrium and continuum fields cease to be reliable"
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-44",
@@ -520,7 +525,8 @@ Feynman.add('1-47', 'practice', {
     "<i>0.0500 s</i>",
     "<i>19.8 s</i>",
     "<i>0.00500 s</i>"
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-45",
@@ -531,7 +537,8 @@ Feynman.add('1-47', 'practice', {
     "-1",
     "0",
     "2"
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-46",
@@ -542,18 +549,20 @@ Feynman.add('1-47', 'practice', {
     "one half",
     "4",
     "one quarter"
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-47",
    "page": 13,
-   "prompt": "<p>Which equation is a direct consequence of the displacement wave equation for the acoustic pressure disturbance?</p>",
+   "prompt": "<p>Which equation follows for the pressure disturbance <span class=\"fl-inline\">P_e</span> from the displacement wave equation in a uniform linear medium?</p>",
    "choices": [
-    "<i>P<sub>e,tt</sub>=c<sub>s</sub><sup>2</sup>P<sub>e,xx</sub></i>",
-    "<i>P<sub>e,t</sub>=0</i>",
-    "<i>P<sub>e</sub>=ρ<sub>0</sub></i> always",
-    "<i>P<sub>e,xx</sub>=1</i>"
-   ]
+    "<span class=\"fl-inline\">P_{e,tt}=c_s^2P_{e,xx}</span>",
+    "<span class=\"fl-inline\">P_{e,t}=0</span>",
+    "<span class=\"fl-inline\">P_e=\\rho_0</span> always",
+    "<span class=\"fl-inline\">P_{e,xx}=1</span>"
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-48",
@@ -564,7 +573,8 @@ Feynman.add('1-47', 'practice', {
     "<i>0.50 m</i>",
     "<i>340 m</i>",
     "<i>0.0020 m</i>"
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-49",
@@ -575,7 +585,8 @@ Feynman.add('1-47', 'practice', {
     "Compression occurs where displacement is necessarily maximum",
     "Pressure is unrelated to density",
     "Particle speed equals molecular root-mean-square speed"
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-50",
@@ -586,7 +597,8 @@ Feynman.add('1-47', 'practice', {
     "<i>400 dB</i>",
     "<i>80 dB</i>",
     "<i>10<sup>4</sup> dB</i>"
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "FRQ-01",
