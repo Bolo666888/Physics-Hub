@@ -418,11 +418,12 @@ Feynman.add('1-19', 'practice', {
    "page": 12,
    "prompt": "<p>In a torsion pendulum with torsion constant <i>κ</i>, the period obeys</p>",
    "choices": [
-    "<i>T=2π√(I/κ)</i>.",
-    "<i>T=2π√(κ/I)</i>.",
-    "<i>T=Iκ</i>.",
-    "<i>T=2π I/κ</i>."
-   ]
+    "<span class=\"fl-inline\">T=2\\pi\\sqrt{I/\\kappa}</span>.",
+    "<span class=\"fl-inline\">T=2\\pi\\sqrt{\\kappa/I}</span>.",
+    "<span class=\"fl-inline\">T=I\\kappa</span>.",
+    "<span class=\"fl-inline\">T=2\\pi I/\\kappa</span>."
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-39",
@@ -477,29 +478,32 @@ Feynman.add('1-19', 'practice', {
     "They tie because energy is conserved.",
     "The disk",
     "It is impossible to compare."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-44",
    "page": 13,
    "prompt": "<p>At fixed angular momentum <i>L</i>, rotational energy equals</p>",
    "choices": [
-    "<i>LI/2</i>.",
-    "<i>2I/L<sup>2</sup></i>.",
-    "<i>Iω<sup>2</sup></i>.",
-    "<i>L<sup>2</sup>/(2I)</i>."
-   ]
+    "<span class=\"fl-inline\">LI/2</span>.",
+    "<span class=\"fl-inline\">2I/L^2</span>.",
+    "<span class=\"fl-inline\">I\\omega^2</span>.",
+    "<span class=\"fl-inline\">L^2/(2I)</span>."
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-45",
    "page": 13,
-   "prompt": "<p>If <i>I</i> decreases while external torque is negligible, what happens?</p>",
+   "prompt": "<p>An isolated spinning system with <span class=\"fl-inline\">\\omega_i&gt;0</span> pulls its masses inward, reducing its inertia about the spin axis. When radial motion has ceased, how do angular speed and rotational energy compare with their initial values?</p>",
    "choices": [
     "<i>ω</i> and rotational energy increase, supplied by internal work.",
     "<i>ω</i> decreases and energy is fixed.",
     "<i>L</i> becomes zero.",
     "Mass must decrease."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-46",
@@ -543,18 +547,20 @@ Feynman.add('1-19', 'practice', {
     "total mass only.",
     "geometric perimeter only.",
     "angular momentum conservation only."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-50",
    "page": 14,
-   "prompt": "<p>On a carousel rotating with angular speed <i>Ω</i>, a mass <i>m</i> moves radially outward at speed <i>v<sub>r</sub></i> relative to the carousel. Which tangential real force must a radial guide exert to keep the mass on that rotating line?</p>",
+   "prompt": "<p>A carousel rotates at constant angular speed <span class=\"fl-inline\">\\Omega</span>. A mass <span class=\"fl-inline\">m</span> slides radially outward at speed <span class=\"fl-inline\">v_r</span> relative to the platform. What tangential force must the radial guide supply to keep it on that line?</p>",
    "choices": [
-    "<i>mΩ<sup>2</sup>r</i>, opposite the rotation",
-    "<i>2mΩ v<sub>r</sub></i>, in the direction of rotation",
-    "<i>mv<sub>r</sub><sup>2</sup>/r</i>, radially inward",
+    "<span class=\"fl-inline\">m\\Omega^2r</span>, opposite the rotation",
+    "<span class=\"fl-inline\">2m\\Omega v_r</span>, in the direction of rotation",
+    "<span class=\"fl-inline\">mv_r^2/r</span>, radially inward",
     "Zero, because a radial velocity has no angular momentum"
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "FRQ-01",

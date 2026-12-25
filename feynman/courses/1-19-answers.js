@@ -372,7 +372,7 @@ Feynman.add('1-19', 'answers', {
  "MCQ-38": {
   "answer": "A",
   "page": 12,
-  "why": "<p>The oscillator equation <span class=\"fl-inline\">I\\ddot\\theta=-\\kappa\\theta</span> gives <span class=\"fl-inline\">T=2\\pi\\sqrt{I/\\kappa}</span>.</p><p><b>Reasoning checkpoint:</b> Squaring gives <i>T<sup>2</sup>=4π<sup>2</sup>I/κ</i>.</p>",
+  "why": "<p>With negligible damping, the wire supplies a restoring torque proportional to the twist. In <span class=\"fl-inline\">I\\ddot\\theta=-\\kappa\\theta</span> the coefficient <span class=\"fl-inline\">\\kappa/I</span> is the <b>square</b> of the angular frequency.</p><span class=\"fl-display\">T=\\frac{2\\pi}{\\omega_0}=2\\pi\\sqrt{\\frac I\\kappa}.</span><p>Doubling the period with the same wire requires four times the inertia.</p>",
   "other": {
    "B": "<p>This reciprocal predicts that increasing inertia shortens the period, opposite the dynamics.</p>",
    "C": "<p>The product has wrong dimensions for time.</p>",
@@ -422,7 +422,7 @@ Feynman.add('1-19', 'answers', {
  "MCQ-43": {
   "answer": "C",
   "page": 13,
-  "why": "<p>A disk has <i>β=1/2</i>, so <i>V=√(2gh/(1+β))</i> is larger.</p><p><b>Reasoning checkpoint:</b> Smaller <i>I/(MR<sup>2</sup>)</i> means faster center motion after the same drop.</p>",
+  "why": "<p>A drop of height <span class=\"fl-inline\">h</span> supplies both translational and rotational energy. Use <span class=\"fl-inline\">\\omega=V/R</span> and write <span class=\"fl-inline\">\\beta=I/(MR^2)</span>.</p><span class=\"fl-display\">Mgh=\\tfrac12MV^2(1+\\beta).</span><p>The hoop has <span class=\"fl-inline\">\\beta=1</span>, giving <span class=\"fl-inline\">V^2=gh</span>. The disk has <span class=\"fl-inline\">\\beta=1/2</span>, giving <span class=\"fl-inline\">V^2=4gh/3</span>. The disk therefore has the greater speed.</p>",
   "other": {
    "A": "<p>A hoop's larger <i>β=1</i> diverts more energy into rotation at a given <i>V</i>.</p>",
    "B": "<p>Equal total energy does not require equal translational share.</p>",
@@ -432,7 +432,7 @@ Feynman.add('1-19', 'answers', {
  "MCQ-44": {
   "answer": "D",
   "page": 13,
-  "why": "<p>Substituting <i>ω=L/I</i> into <i>Iω<sup>2</sup>/2</i> gives <i>L<sup>2</sup>/(2I)</i>.</p><p><b>Reasoning checkpoint:</b> At fixed <i>L</i>, energy varies inversely with inertia.</p>",
+  "why": "<p>For rotation about a fixed axis use <span class=\"fl-inline\">L=I\\omega</span> to eliminate angular speed from the kinetic energy.</p><span class=\"fl-display\">K=\\frac12 I\\left(\\frac LI\\right)^2=\\frac{L^2}{2I}.</span><p>At the same angular momentum, doubling the inertia halves this energy.</p>",
   "other": {
    "A": "<p><i>LI/2</i> has wrong dimensions.</p>",
    "B": "<p>This is approximately the reciprocal of the needed relation.</p>",
@@ -442,9 +442,9 @@ Feynman.add('1-19', 'answers', {
  "MCQ-45": {
   "answer": "A",
   "page": 13,
-  "why": "<p>Constant <i>L=Iω</i> makes <i>ω</i> rise; <i>K=L<sup>2</sup>/(2I)</i> rises through internal work.</p><p><b>Reasoning checkpoint:</b> Conservation constrains angular momentum, not angular speed or mechanical energy.</p>",
+  "why": "<p>Negligible external torque keeps <span class=\"fl-inline\">L=I\\omega</span> constant. At the endpoints of the redistribution there is no relative motion. If the inertia halves, then</p><span class=\"fl-display\">\\omega_f=\\frac{L}{I_i/2}=2\\omega_i,</span><span class=\"fl-display\">K_f=\\frac{L^2}{2(I_i/2)}=2K_i.</span><p>The work of pulling the masses inward supplies the additional rotational kinetic energy.</p>",
   "other": {
-   "B": "<p>This violates both product conservation and the energy relation.</p>",
+   "B": "<p>At fixed positive angular momentum, reducing the denominator in <span class=\"fl-inline\">L/I</span> increases the angular speed. The same change raises <span class=\"fl-inline\">L^2/(2I)</span>.</p>",
    "C": "<p>Negligible torque preserves the initial nonzero <i>L</i>.</p>",
    "D": "<p>Mass redistribution can change <i>I</i> without changing total mass.</p>"
   }
@@ -482,7 +482,7 @@ Feynman.add('1-19', 'answers', {
  "MCQ-49": {
   "answer": "A",
   "page": 14,
-  "why": "<p><i>T=2π√(I<sub>P</sub>/(Mgd))</i> includes pivot inertia and center distance <i>d</i>.</p><p><b>Reasoning checkpoint:</b> Gravitational first moment supplies torque; second moment supplies resistance.</p>",
+  "why": "<p>About the pivot, the gravitational torque is <span class=\"fl-inline\">-Mgd\\sin\\theta</span>, where <span class=\"fl-inline\">d</span> is the distance to the center of mass. For small angles the equation becomes <span class=\"fl-inline\">I_P\\ddot\\theta=-Mgd\\theta</span>. Its period is</p><span class=\"fl-display\">T=2\\pi\\sqrt{\\frac{I_P}{Mgd}}.</span><p>Moving the pivot changes both the inertia about it and the lever arm for gravity.</p>",
   "other": {
    "B": "<p>Equal masses with different distributions can have different periods.</p>",
    "C": "<p>Perimeter does not determine either required mass moment.</p>",
@@ -492,7 +492,7 @@ Feynman.add('1-19', 'answers', {
  "MCQ-50": {
   "answer": "B",
   "page": 14,
-  "why": "<p>In the inertial frame <i>L<sub>z</sub>=mΩ r<sup>2</sup></i>. Differentiation gives <i>τ<sub>z</sub>=2mΩ r v<sub>r</sub></i>, so <i>F<sub>t</sub>=τ<sub>z</sub>/r=2mΩ v<sub>r</sub></i>. For outward motion the guide force points with the rotation to increase the mass's inertial angular momentum.</p><p><b>Reasoning checkpoint:</b> Distinguish the real guide force from the rotating-frame Coriolis pseudo-force, which has the same magnitude and the opposite direction on the mass.</p>",
+  "why": "<p>In the inertial frame the mass has tangential speed <span class=\"fl-inline\">\\Omega r</span>. Holding <span class=\"fl-inline\">\\Omega</span> fixed as <span class=\"fl-inline\">r</span> increases requires a torque.</p><span class=\"fl-display\">rF_t=\\frac{d}{dt}(m\\Omega r^2)=2m\\Omega r v_r.</span><p>Divide by <span class=\"fl-inline\">r</span> to get <span class=\"fl-inline\">F_t=2m\\Omega v_r</span> along the rotation. In the rotating frame the guide force balances the opposite Coriolis force.</p>",
   "other": {
    "A": "<p><i>mΩ<sup>2</sup>r</i> is the scale of the centrifugal term for a mass stationary relative to the carousel; it is radial and does not supply the angular-momentum increase caused by radial motion.</p>",
    "C": "<p><i>mv<sub>r</sub><sup>2</sup>/r</i> is not the relevant cross term, and the requested force is tangential rather than radial.</p>",
