@@ -2,101 +2,101 @@ Feynman.add('3-21', 'answers', {
  "MCQ-01": {
   "answer": "B",
   "page": 3,
-  "why": "<p>Minimal magnetic coupling attaches the dimensionless signed phase <i>q∫</i> <b><i>A</i></b> <i>· d</i> <b><i>s</i></b> <i>/</i>ℏ to a path amplitude. Deeper check: Reverse the loop orientation and track the interference phase without changing the enclosed flux magnitude.</p>",
+  "why": "<p>The magnetic part of the action is <span class=\"fl-inline\">q\\int\\mathbf A\\cdot d\\mathbf s</span>. Divide by <span class=\"fl-inline\">\\hbar</span> to get a dimensionless angle, then take its complex phase. On a closed path the angle is <span class=\"fl-inline\">q\\Phi/\\hbar</span> for the oriented flux.</p><p>Reversing the traversal reverses the integral and conjugates the phase factor. The magnitude of the enclosed flux is unchanged.</p>",
   "other": {
-   "A": "<p>Magnetic field naturally integrates through an area, and the proposed inverse charge has incorrect dimensions.</p>",
-   "C": "<p>A static vector potential modifies phase rather than exponentially absorbing probability.</p>",
-   "D": "<p>Scalar potential contributes through time evolution, not the displayed spatial vector line integral.</p>"
+   "A": "<p>Flux involves a surface integral of <span class=\"fl-inline\">\\mathbf B</span>. The path phase uses the line integral of <span class=\"fl-inline\">\\mathbf A</span> multiplied by charge.</p>",
+   "C": "<p>A negative real exponent would attenuate the amplitude. The magnetic factor has unit magnitude.</p>",
+   "D": "<p>The scalar potential enters the action through <span class=\"fl-inline\">-q\\int\\varphi\\,dt</span>, which integrates over time.</p>"
   }
  },
  "MCQ-02": {
   "answer": "C",
   "page": 3,
-  "why": "<p>Mechanical momentum is canonical momentum minus <i>q</i> <b><i>A</i></b>, and kinetic energy is its ordered square divided by <i>2m</i>. Deeper check: Set both electromagnetic potentials to zero and recover the free Schrödinger equation.</p>",
+  "why": "<p>The mechanical momentum is <span class=\"fl-inline\">\\boldsymbol\\pi=-i\\hbar\\nabla-q\\mathbf A</span>. Contract it with itself in the specified operator order and divide by <span class=\"fl-inline\">2m</span> to get the kinetic energy.</p><p>Setting both potentials to zero gives</p><span class=\"fl-display\">i\\hbar\\partial_t\\psi=-\\frac{\\hbar^2}{2m}\\nabla^2\\psi.</span><p>The square is necessary for both the scalar character and the dimensions of kinetic energy.</p>",
   "other": {
-   "A": "<p>A first power of momentum divided by mass is velocity and cannot be the Hamiltonian.</p>",
-   "B": "<p>Expanding the square includes derivative-A and A-derivative cross terms plus <i>q<sup>2</sup>A<sup>2</sup>/(2m)</i>.</p>",
-   "D": "<p>A vector magnetic field cannot simply be added to a scalar orbital Hamiltonian without a coupling such as a moment.</p>"
+   "A": "<p>This expression is a vector with velocity units, and the sign of the vector potential is reversed for a signed <span class=\"fl-inline\">q</span>.</p>",
+   "B": "<p>Expansion requires terms linear in <span class=\"fl-inline\">\\mathbf A</span> as well as the positive coefficient <span class=\"fl-inline\">q^2/(2m)</span> of <span class=\"fl-inline\">|\\mathbf A|^2</span>.</p>",
+   "D": "<p>A vector magnetic field cannot be added directly to a scalar kinetic energy.</p>"
   }
  },
  "MCQ-03": {
   "answer": "A",
   "page": 3,
-  "why": "<p>The phase gradient adds <i>q</i> ∇ <i>χ</i>, canceling the added vector potential in <i>(-i</i>ℏ ∇ <i>-q</i> <b><i>A</i></b> <i>')ψ'</i>. Deeper check: Use the invariant combination to prove current is gauge independent.</p>",
+  "why": "<p>Let <span class=\"fl-inline\">U=e^{iq\\chi/\\hbar}</span>. Differentiating <span class=\"fl-inline\">U\\psi</span> gives an additional term <span class=\"fl-inline\">q(\\nabla\\chi)U\\psi</span> in the canonical momentum. The shifted vector potential cancels it.</p><span class=\"fl-display\">(-i\\hbar\\nabla-q\\mathbf A')U\\psi=U(-i\\hbar\\nabla-q\\mathbf A)\\psi.</span><p>In the current the conjugate wavefunction contributes <span class=\"fl-inline\">U^*</span>, canceling the remaining phase. A time-dependent gauge also requires <span class=\"fl-inline\">\\varphi'=\\varphi-\\partial_t\\chi</span>.</p>",
   "other": {
-   "B": "<p>A real exponential would alter probability density under a gauge convention change.</p>",
-   "C": "<p>Scalar and vector quantities cannot be added in the proposed way.</p>",
-   "D": "<p>Leaving the wavefunction unchanged makes covariant momentum and current gauge dependent.</p>"
+   "B": "<p>A real exponential generally changes the normalized density and cannot supply the required phase gradient.</p>",
+   "C": "<p>A vector gradient cannot be added to the scalar spatial wavefunction.</p>",
+   "D": "<p>For a nonconstant gauge function this leaves the change in the mechanical momentum uncompensated.</p>"
   }
  },
  "MCQ-04": {
   "answer": "B",
   "page": 4,
-  "why": "<p>Local A changes with gauge, but line-integral phase around a loop is tied to magnetic flux and can shift coherent fringes. Deeper check: Explain why gauge redundancy is a consistency principle rather than experimental indeterminacy.</p>",
+  "why": "<p>Two paths with common endpoints pick up the same added endpoint phase <span class=\"fl-inline\">q(\\chi_f-\\chi_i)/\\hbar</span> under a single-valued gauge change. Their phase difference is unchanged.</p><span class=\"fl-display\">\\Delta\\theta_{\\rm mag}=\\frac{q}{\\hbar}\\oint\\mathbf A\\cdot d\\mathbf l</span><span class=\"fl-display\">=\\frac{q\\Phi}{\\hbar}\\pmod{2\\pi}.</span><p>Different gauge descriptions predict the same fringe displacement. A real change of enclosed flux can shift the fringes even when neither path crosses the field region.</p>",
   "other": {
-   "A": "<p>A point value of A can be changed by adding a gradient without changing fields.</p>",
-   "C": "<p>Field-free paths can retain a nontrivial relative phase when their closed loop encloses flux.</p>",
-   "D": "<p>Neutral particles have q=0 in this minimal orbital coupling, and force depends on fields rather than A alone.</p>"
+   "A": "<p>A smooth gradient can alter the vector potential at a point while leaving the fields unchanged.</p>",
+   "C": "<p>The complete loop can enclose a magnetic field in a region excluded from both paths.</p>",
+   "D": "<p>A nonzero gauge-dependent potential alone cannot determine a local force.</p>"
   }
  },
  "MCQ-05": {
   "answer": "B",
   "page": 4,
-  "why": "<p>Coordinate-dependent multiplication by A does not commute with differentiation; the product rule creates derivative-of-A and A-gradient terms. Deeper check: Expand the one-dimensional operator on a test wavefunction to display every term.</p>",
+  "why": "<p>In one dimension write <span class=\"fl-inline\">p=-i\\hbar\\,d/dx</span>. The cross terms are <span class=\"fl-inline\">-q(pA+Ap)</span>. Acting on a test state gives</p><span class=\"fl-display\">(p-qA)^2\\psi=-\\hbar^2\\psi''+iq\\hbar A'\\psi</span><span class=\"fl-display\">{}+2iq\\hbar A\\psi'+q^2A^2\\psi.</span><p>Only the term with <span class=\"fl-inline\">p</span> to the left of <span class=\"fl-inline\">A</span> differentiates the potential. Treating both orders identically would miss that derivative.</p>",
   "other": {
-   "A": "<p>A is a potential field, not a probability.</p>",
-   "C": "<p>The noncommutation is mathematical and changes the resulting differential operator.</p>",
-   "D": "<p>Ordered expansion still contains the positive <i>q<sup>2</sup>A<sup>2</sup></i> contribution.</p>"
+   "A": "<p>The vector potential is a field variable. It supplies momentum when multiplied by the charge.</p>",
+   "C": "<p>The difference of the two orders is <span class=\"fl-inline\">[p,A]\\psi=-i\\hbar A'\\psi</span>, generally nonzero.</p>",
+   "D": "<p>The product of the two multiplication terms is <span class=\"fl-inline\">q^2A^2</span> and survives the ordered expansion.</p>"
   }
  },
  "MCQ-06": {
   "answer": "C",
   "page": 4,
-  "why": "<p>The divergence is net outward flux per volume, so a density decrease balances positive outward flow. Deeper check: Apply the integral form to a detector absorbing all outward probability.</p>",
+  "why": "<p>For a region <span class=\"fl-inline\">\\Omega</span> with no internal sources or sinks, integrate the continuity equation and use the divergence theorem.</p><span class=\"fl-display\">\\frac{d}{dt}\\int_\\Omega\\rho\\,d^3r=-\\oint_{\\partial\\Omega}\\mathbf j\\cdot d\\mathbf S.</span><p>A detector absorbing every outward crossing with no inward flow records a probability per time equal to the outward flux. The accumulated detection probability equals the loss inside the region.</p>",
   "other": {
-   "A": "<p>A scalar continuity balance needs the divergence of current.</p>",
-   "B": "<p>Closed quantum evolution has no arbitrary unit source and cannot depend on A alone.</p>",
-   "D": "<p>Density gradient and current time derivative do not share the continuity equation's dimensions.</p>"
+   "A": "<p>The time derivative of density is a scalar. A vector current must first be converted into its net outflow per volume.</p>",
+   "B": "<p>A gauge-dependent dot product with the potential is not a local balance of probability.</p>",
+   "D": "<p>These vector derivatives have incompatible dimensions. The required equation is scalar.</p>"
   }
  },
  "MCQ-07": {
   "answer": "C",
   "page": 4,
-  "why": "<p>The antisymmetric derivative combination is real after division by i, and the A term makes the result gauge invariant. Deeper check: Show explicitly how gauge-dependent pieces cancel.</p>",
+  "why": "<p>Form the real part of the mechanical momentum density divided by the mass.</p><span class=\"fl-display\">\\mathbf j=\\frac1m\\mathrm{Re}\\{\\psi^*(-i\\hbar\\nabla-q\\mathbf A)\\psi\\}.</span><p>Inserting <span class=\"fl-inline\">\\psi=\\sqrt\\rho\\,e^{i\\theta}</span> gives <span class=\"fl-inline\">\\mathbf j=\\rho(\\hbar\\nabla\\theta-q\\mathbf A)/m</span>. Under a gauge change the first term gains <span class=\"fl-inline\">q\\nabla\\chi</span> and the second loses exactly that amount.</p>",
   "other": {
-   "A": "<p>The symmetric derivative measures a density gradient and the plus A sign fails the stated minimal-coupling convention.</p>",
-   "B": "<p>A alone is gauge dependent and cannot describe all current.</p>",
-   "D": "<p>Charge density is not a vector probability flux.</p>"
+   "A": "<p>The sum of the two derivative products gives the density gradient. Current requires their antisymmetric combination and the opposite sign on the potential term.</p>",
+   "B": "<p>A traveling wave with <span class=\"fl-inline\">\\mathbf A=0</span> can still transport probability through its phase gradient.</p>",
+   "D": "<p>This is scalar charge density, with no direction of flow.</p>"
   }
  },
  "MCQ-08": {
   "answer": "B",
   "page": 5,
-  "why": "<p>Continuity with <i>∂<sub>t</sub>ρ=0</i> requires only ∇ <i>·</i> <b><i>j</i></b> <i>=0</i>; uniform or circulating steady flow qualifies. Deeper check: Put the plane wave on a ring and determine the allowed k values.</p>",
+  "why": "<p>Continuity fixes <span class=\"fl-inline\">\\nabla\\cdot\\mathbf j=0</span> for stationary density. On a field-free ring of circumference <span class=\"fl-inline\">L</span>, a wave <span class=\"fl-inline\">e^{ikx}/\\sqrt L</span> satisfies periodicity when <span class=\"fl-inline\">k=2\\pi n/L</span>.</p><span class=\"fl-display\">\\rho=1/L,\\qquad j=\\hbar k/(mL).</span><p>For <span class=\"fl-inline\">n\\ne0</span> probability enters and leaves each interval at equal, nonzero rates.</p>",
   "other": {
-   "A": "<p>Current entering and leaving a small region can balance.</p>",
-   "C": "<p>A stationary density can accompany a spatial phase gradient.</p>",
-   "D": "<p>Physical probability current is real.</p>"
+   "A": "<p>It is the excess of outgoing over incoming current that decreases probability in a region.</p>",
+   "C": "<p>A running wave can have a uniform density and a varying spatial phase.</p>",
+   "D": "<p>A probability current is real. Steady circulation can be detected through transport.</p>"
   }
  },
  "MCQ-09": {
   "answer": "D",
   "page": 5,
-  "why": "<p>Each unit of probability transports signed charge q, so multiplying preserves direction conventions and supplies charge-current units. Deeper check: Compare electron current with positive Cooper-pair-hole conventions and state the signed charge used.</p>",
+  "why": "<p>For a particle of signed charge <span class=\"fl-inline\">q</span>, multiply the probability continuity equation by <span class=\"fl-inline\">q</span>. The charge density is <span class=\"fl-inline\">q\\rho</span> and the corresponding charge current is <span class=\"fl-inline\">\\mathbf J=q\\mathbf j</span>.</p><p>For an electron <span class=\"fl-inline\">q=-e</span> and for an electron pair <span class=\"fl-inline\">q=-2e</span>. In a positive-carrier description a hole carries <span class=\"fl-inline\">+e</span> and a pair of holes <span class=\"fl-inline\">+2e</span>. Use the flow direction of the specified carriers consistently.</p>",
   "other": {
-   "A": "<p>Neutral probability flow should give zero charge current rather than divergence.</p>",
-   "B": "<p>Squaring loses direction and has incorrect units.</p>",
-   "C": "<p>Mass multiplication is related to mass transport, not electric charge transport.</p>"
+   "A": "<p>Dividing by charge gives the wrong units and fails for a neutral particle, which carries zero charge current.</p>",
+   "B": "<p>Squaring the current loses its direction and its dependence on the sign of the charge.</p>",
+   "C": "<p>Multiplying by mass gives mass transport for that particle, with units different from electric current.</p>"
   }
  },
  "MCQ-10": {
   "answer": "A",
   "page": 5,
-  "why": "<p>The canonical Lagrangian momentum is <i>m</i> <b><i>v</i></b> <i>+q</i> <b><i>A</i></b>, so mass times velocity is the stated difference. Deeper check: Explain why canonical momentum remains useful as a translation generator.</p>",
+  "why": "<p>The derivative of the minimally coupled Lagrangian with respect to velocity gives <span class=\"fl-inline\">\\mathbf p_{\\rm can}=m\\mathbf v+q\\mathbf A</span>. Solving for the mechanical momentum yields</p><span class=\"fl-display\">\\mathbf p_{\\rm mech}=m\\mathbf v=\\mathbf p_{\\rm can}-q\\mathbf A.</span><p>In coordinate space the canonical operator <span class=\"fl-inline\">-i\\hbar\\nabla</span> still generates ordinary translations of the wavefunction. The mechanical combination determines velocity.</p>",
   "other": {
-   "B": "<p>Electromagnetic coupling is proportional to charge and qA has momentum units.</p>",
-   "C": "<p>Charge multiplication has wrong dimensions and omits A.</p>",
-   "D": "<p>Equality holds only when the relevant A vanishes.</p>"
+   "B": "<p>The magnetic coupling in the Lagrangian has coefficient <span class=\"fl-inline\">q</span>, and subtracting it isolates the velocity term.</p>",
+   "C": "<p>A neutral particle has perfectly ordinary mechanical momentum, which this proposed product would set to zero.</p>",
+   "D": "<p>The two expressions coincide where <span class=\"fl-inline\">q\\mathbf A=0</span> but generally differ in a chosen gauge.</p>"
   }
  },
  "MCQ-11": {

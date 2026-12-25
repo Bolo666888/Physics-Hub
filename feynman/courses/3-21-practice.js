@@ -5,33 +5,36 @@ Feynman.add('3-21', 'practice', {
    "page": 4,
    "prompt": "<p>What magnetic phase factor is acquired by a particle of signed charge q along a path segment?</p>",
    "choices": [
-    "<i>exp[(i/</i>ℏ <i>q)∫</i> <b><i>B</i></b> <i>· d</i> <b><i>s</i></b> <i>]</i>, dividing by charge and integrating a field along a line.",
-    "<i>exp[(iq/</i>ℏ<i>)∫</i> <b><i>A</i></b> <i>· d</i> <b><i>s</i></b> <i>]</i>.",
-    "<i>exp[-∫|</i> <b><i>A</i></b> <i>|<sup>2</sup>d<sup>3</sup>r]</i>, a real damping factor that destroys unitary evolution.",
-    "<i>exp[(iq/</i>ℏ<i>)∫φ d</i> <b><i>s</i></b> <i>]</i>, using scalar potential in a spatial line integral."
-   ]
+    "<span class=\"fl-inline\">\\exp[(i/(\\hbar q))\\int\\mathbf B\\cdot d\\mathbf s]</span>.",
+    "<span class=\"fl-inline\">\\exp[(iq/\\hbar)\\int\\mathbf A\\cdot d\\mathbf s]</span>.",
+    "<span class=\"fl-inline\">\\exp[-\\int|\\mathbf A|^2d^3r]</span>.",
+    "<span class=\"fl-inline\">\\exp[(iq/\\hbar)\\int\\varphi\\,ds]</span>."
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-02",
    "page": 4,
    "prompt": "<p>Which kinetic operator describes a nonrelativistic particle of signed charge q in vector potential <b><i>A</i></b>?</p>",
    "choices": [
-    "<i>( -i</i>ℏ ∇ <i>+q</i> <b><i>A</i></b> <i>)/(2m)</i>, with no square and velocity rather than energy units.",
-    "<i>-</i>ℏ<i><sup>2</sup></i> ∇ <i><sup>2</sup>/(2m)-q|</i> <b><i>A</i></b> <i>|<sup>2</sup></i>, omitting cross terms and using the wrong quadratic coefficient.",
-    "<i>( -i</i>ℏ ∇ <i>-q</i> <b><i>A</i></b> <i>)<sup>2</sup>/(2m)</i>.",
-    "<i>( -i</i>ℏ ∇ <i>)<sup>2</sup>/(2m)+q</i> <b><i>B</i></b>, adding a vector field directly to scalar energy."
-   ]
+    "<span class=\"fl-inline\">(-i\\hbar\\nabla+q\\mathbf A)/(2m)</span>.",
+    "<span class=\"fl-inline\">-\\hbar^2\\nabla^2/(2m)-q|\\mathbf A|^2</span>.",
+    "<span class=\"fl-inline\">(-i\\hbar\\nabla-q\\mathbf A)^2/(2m)</span>.",
+    "<span class=\"fl-inline\">(-i\\hbar\\nabla)^2/(2m)+q\\mathbf B</span>."
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-03",
    "page": 4,
    "prompt": "<p>Under <b><i>A</i></b> <i>'=</i> <b><i>A</i></b> <i>+</i> ∇ <i>χ</i>, how must a charge-q wavefunction transform in the stated convention?</p>",
    "choices": [
-    "<i>ψ'=</i><span class=\"fl-inline\">e^{iq\\chi/\\hbar}</span><i>ψ</i>.",
-    "<i>ψ'=</i><span class=\"fl-inline\">e^{-q\\chi/\\hbar}</span><i>ψ</i>, changing its magnitude rather than only its phase.",
-    "<i>ψ'=ψ+</i> ∇ <i>χ</i>, adding a vector-valued gradient to a scalar amplitude.",
-    "<i>ψ'=ψ</i>, while canonical phase and vector potential change independently."
-   ]
+    "<span class=\"fl-inline\">\\psi'=e^{iq\\chi/\\hbar}\\psi</span>.",
+    "<span class=\"fl-inline\">\\psi'=e^{-q\\chi/\\hbar}\\psi</span>.",
+    "<span class=\"fl-inline\">\\psi'=\\psi+\\nabla\\chi</span>.",
+    "<span class=\"fl-inline\">\\psi'=\\psi</span> for every <span class=\"fl-inline\">\\chi</span>."
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-04",
@@ -42,7 +45,8 @@ Feynman.add('3-21', 'practice', {
     "Its gauge-invariant closed-loop phase can affect interference.",
     "It has no physical role wherever magnetic field is zero, even for two paths enclosing remote flux.",
     "Any nonzero A necessarily produces a local magnetic force on a stationary neutral particle."
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-05",
@@ -53,29 +57,32 @@ Feynman.add('3-21', 'practice', {
     "The derivative acts on A as well as on the wavefunction.",
     "The two terms are ordinary commuting numbers, so order matters only for cosmetic notation.",
     "Keeping order removes the <i>q<sup>2</sup>A<sup>2</sup></i> term and makes kinetic energy linear in the field."
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-06",
    "page": 5,
    "prompt": "<p>Which local equation expresses conservation of probability?</p>",
    "choices": [
-    "<i>∂<sub>t</sub>ρ=</i> <b><i>j</i></b>, equating a scalar rate with a vector flux.",
-    "<i>∂<sub>t</sub>ρ+</i> <b><i>A</i></b> <i>·</i> <b><i>j</i></b> <i>=1</i>, inserting a gauge-dependent source.",
-    "<i>∂<sub>t</sub>ρ+</i> ∇ <i>·</i> <b><i>j</i></b> <i>=0</i>.",
-    "∇ <i>ρ+∂<sub>t</sub></i> <b><i>j</i></b> <i>=0</i>, exchanging density and current dimensions."
-   ]
+    "<span class=\"fl-inline\">\\partial_t\\rho=\\mathbf j</span>.",
+    "<span class=\"fl-inline\">\\partial_t\\rho+\\mathbf A\\cdot\\mathbf j=1</span>.",
+    "<span class=\"fl-inline\">\\partial_t\\rho+\\nabla\\cdot\\mathbf j=0</span>.",
+    "<span class=\"fl-inline\">\\nabla\\rho+\\partial_t\\mathbf j=0</span>."
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-07",
    "page": 5,
    "prompt": "<p>What is the probability current for a charge-q particle in vector potential A?</p>",
    "choices": [
-    "<b><i>j</i></b> <i>=(</i>ℏ<i>)/(2m)(ψ<sup>*</sup></i> ∇ <i>ψ+ψ</i> ∇ <i>ψ<sup>*</sup>)+(q)/(m)</i> <b><i>A</i></b> <i>|ψ|<sup>2</sup></i>.",
-    "<b><i>j</i></b> <i>=|ψ|<sup>2</sup></i> <b><i>A</i></b>, omitting phase-gradient flow and signed charge-to-mass factors.",
-    "<b><i>j</i></b> <i>=(</i>ℏ<i>)/(2mi)(ψ<sup>*</sup></i> ∇ <i>ψ-ψ</i> ∇ <i>ψ<sup>*</sup>)-(q)/(m)</i> <b><i>A</i></b> <i>|ψ|<sup>2</sup></i>.",
-    "<b><i>j</i></b> <i>=q|ψ|<sup>2</sup></i> as a scalar density with no direction or velocity."
-   ]
+    "<span class=\"fl-inline\">\\mathbf j=\\frac{\\hbar}{2m}(\\psi^*\\nabla\\psi+\\psi\\nabla\\psi^*)+\\frac qm\\mathbf A|\\psi|^2</span>.",
+    "<span class=\"fl-inline\">\\mathbf j=|\\psi|^2\\mathbf A</span>.",
+    "<span class=\"fl-inline\">\\mathbf j=\\frac{\\hbar}{2mi}(\\psi^*\\nabla\\psi-\\psi\\nabla\\psi^*)-\\frac qm\\mathbf A|\\psi|^2</span>.",
+    "<span class=\"fl-inline\">\\mathbf j=q|\\psi|^2</span>."
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-08",
@@ -86,29 +93,32 @@ Feynman.add('3-21', 'practice', {
     "Yes, if the current has zero divergence.",
     "No, because stationary density forces the wavefunction phase to be spatially constant.",
     "Yes, but only when current is imaginary so detectors cannot register it."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-09",
    "page": 5,
    "prompt": "<p>How is electric charge current related to one-species probability current?</p>",
    "choices": [
-    "<b><i>J</i></b> <i>=</i> <b><i>j</i></b> <i>/q</i>, which diverges in the neutral limit.",
-    "<b><i>J</i></b> <i>=|</i> <b><i>j</i></b> <i>|<sup>2</sup></i>, removing both direction and charge sign.",
-    "<b><i>J</i></b> <i>=m</i> <b><i>j</i></b>, which gives momentum flux rather than electric current.",
-    "<b><i>J</i></b> <i>=q</i> <b><i>j</i></b>."
-   ]
+    "<span class=\"fl-inline\">\\mathbf J=\\mathbf j/q</span>.",
+    "<span class=\"fl-inline\">\\mathbf J=|\\mathbf j|^2</span>.",
+    "<span class=\"fl-inline\">\\mathbf J=m\\mathbf j</span>.",
+    "<span class=\"fl-inline\">\\mathbf J=q\\mathbf j</span>."
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-10",
    "page": 6,
    "prompt": "<p>Which relation distinguishes canonical and mechanical momentum in a vector potential?</p>",
    "choices": [
-    "<b><i>p</i></b><i><sub>mech</sub>=</i> <b><i>p</i></b><i><sub>can</sub>-q</i> <b><i>A</i></b>.",
-    "<b><i>p</i></b><i><sub>mech</sub>=</i> <b><i>p</i></b><i><sub>can</sub>+m</i> <b><i>A</i></b>, using mass instead of charge.",
-    "<b><i>p</i></b><i><sub>mech</sub>=q</i> <b><i>p</i></b><i><sub>can</sub></i>, scaling momentum by charge without a potential.",
-    "<b><i>p</i></b><i><sub>mech</sub>=</i> <b><i>p</i></b><i><sub>can</sub></i> in every gauge and magnetic configuration."
-   ]
+    "<span class=\"fl-inline\">\\mathbf p_{\\rm mech}=\\mathbf p_{\\rm can}-q\\mathbf A</span>.",
+    "<span class=\"fl-inline\">\\mathbf p_{\\rm mech}=\\mathbf p_{\\rm can}+m\\mathbf A</span>.",
+    "<span class=\"fl-inline\">\\mathbf p_{\\rm mech}=q\\mathbf p_{\\rm can}</span>.",
+    "<span class=\"fl-inline\">\\mathbf p_{\\rm mech}=\\mathbf p_{\\rm can}</span> in every gauge."
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-11",
