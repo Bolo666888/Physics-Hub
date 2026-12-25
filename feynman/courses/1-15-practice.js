@@ -9,7 +9,8 @@ Feynman.add('1-15', 'practice', {
     "Every observer measures the same position and time for an event.",
     "Accelerating and inertial frames are globally indistinguishable.",
     "No relative motion can be measured."
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-02",
@@ -20,7 +21,8 @@ Feynman.add('1-15', 'practice', {
     "A ball released from rest remains beside the experimenter.",
     "Light in vacuum is measured to move at <i>c</i>.",
     "Identical atomic transitions have identical local frequencies."
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-03",
@@ -31,7 +33,8 @@ Feynman.add('1-15', 'practice', {
     "It predicts <i>u'=c-v</i> for a light ray moving with the frame.",
     "It makes space coordinates independent of time.",
     "It requires clocks to be synchronized by light."
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-04",
@@ -66,7 +69,8 @@ Feynman.add('1-15', 'practice', {
     "<i>x=x'/γ-vt'</i>",
     "<i>x=γ(x'+vt)</i>",
     "<i>x=γ(x'+vt')</i>"
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-07",
@@ -77,7 +81,8 @@ Feynman.add('1-15', 'practice', {
     "<i>Δ x</i>",
     "<i>c<sup>2</sup>Δ t<sup>2</sup>-Δ x<sup>2</sup>-Δ y<sup>2</sup>-Δ z<sup>2</sup></i>",
     "<i>cΔ t+Δ x</i>"
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-08",
@@ -100,7 +105,8 @@ Feynman.add('1-15', 'practice', {
     "A one-way clock desynchronization with no optical effect",
     "An increase of photon rest mass",
     "An orientation-dependent fringe shift when the apparatus rotated"
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-10",
@@ -111,7 +117,8 @@ Feynman.add('1-15', 'practice', {
     "It proved that every conceivable medium is impossible.",
     "It strongly constrained the simple stationary-ether wind model.",
     "It measured a nonzero absolute speed through ether."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-11",
@@ -146,7 +153,8 @@ Feynman.add('1-15', 'practice', {
     "<i>3.00 s</i>",
     "<i>4.00 s</i>",
     "<i>6.00 s</i>"
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-14",
@@ -157,7 +165,8 @@ Feynman.add('1-15', 'practice', {
     "The comparisons use different simultaneity slices and distant clock sets.",
     "Proper time has no measurable meaning.",
     "Light speed differs in the two frames."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-15",
@@ -180,7 +189,8 @@ Feynman.add('1-15', 'practice', {
     "in the rod's rest frame.",
     "only in a frame where its endpoints are not simultaneous.",
     "by multiplying its moving length by <i>1/γ</i>."
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-17",
@@ -215,7 +225,8 @@ Feynman.add('1-15', 'practice', {
     "Lightlike only",
     "Timelike and lightlike",
     "Spacelike"
-   ]
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-20",
@@ -226,7 +237,8 @@ Feynman.add('1-15', 'practice', {
     "Every event pair is simultaneous in some frame.",
     "Coordinate time is physically meaningless.",
     "Forces propagate instantaneously."
-   ]
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-21",
@@ -237,7 +249,8 @@ Feynman.add('1-15', 'practice', {
     "spacelike.",
     "frame-dependent in sign.",
     "lightlike."
-   ]
+   ],
+   "section": "7"
   },
   {
    "id": "MCQ-22",
@@ -248,7 +261,8 @@ Feynman.add('1-15', 'practice', {
     "<i>(ct<sup>2</sup>,x<sup>2</sup>,y<sup>2</sup>,z<sup>2</sup>)</i>",
     "<i>(x,y,z,ct)</i> with Euclidean norm",
     "<i>(ct,x,y,z)</i> with a Minkowski norm"
-   ]
+   ],
+   "section": "7"
   },
   {
    "id": "MCQ-23",
@@ -259,7 +273,8 @@ Feynman.add('1-15', 'practice', {
     "<i>γ(c,</i><b><i>v</i></b><i>)</i>.",
     "<i>(γ c,</i><b><i>v</i></b><i>)</i>.",
     "<i>(c/γ,γ</i><b><i>v</i></b><i>)</i>."
-   ]
+   ],
+   "section": "7"
   },
   {
    "id": "MCQ-24",
@@ -270,7 +285,8 @@ Feynman.add('1-15', 'practice', {
     "<i>E<sup>2</sup>-p<sup>2</sup>c<sup>2</sup>=m<sup>2</sup>c<sup>4</sup></i>",
     "<i>E-pc=mc<sup>2</sup></i>",
     "<i>E=pc</i> for every particle"
-   ]
+   ],
+   "section": "7"
   },
   {
    "id": "MCQ-25",
@@ -281,7 +297,8 @@ Feynman.add('1-15', 'practice', {
     "<i>m</i><b><i>v</i></b>.",
     "<i>γ m</i><b><i>v</i></b>.",
     "<i>γ mc<sup>2</sup></i>."
-   ]
+   ],
+   "section": "8"
   },
   {
    "id": "MCQ-26",
@@ -292,7 +309,8 @@ Feynman.add('1-15', 'practice', {
     "<i>γ→1</i> as <i>v/c→0</i>.",
     "Invariant mass approaches zero.",
     "Time dilation cancels velocity."
-   ]
+   ],
+   "section": "8"
   },
   {
    "id": "MCQ-27",
@@ -303,7 +321,8 @@ Feynman.add('1-15', 'practice', {
     "<i>E=(γ-1)mc<sup>2</sup></i>",
     "<i>E=pc</i> for a massive particle at rest",
     "<i>E=(1)/(2)mv<sup>2</sup></i> at all speeds"
-   ]
+   ],
+   "section": "8"
   },
   {
    "id": "MCQ-28",
@@ -350,7 +369,8 @@ Feynman.add('1-15', 'practice', {
     "<i>mvc</i>",
     "<i>mc<sup>2</sup></i>",
     "<i>m/c<sup>2</sup></i>"
-   ]
+   ],
+   "section": "9"
   },
   {
    "id": "MCQ-32",
@@ -361,7 +381,8 @@ Feynman.add('1-15', 'practice', {
     "<i>Δ E/c</i>.",
     "<i>Δ E c<sup>2</sup></i>.",
     "<i>Δ E/c<sup>2</sup></i>."
-   ]
+   ],
+   "section": "9"
   },
   {
    "id": "MCQ-33",
@@ -396,7 +417,8 @@ Feynman.add('1-15', 'practice', {
     "the bound state has lower total internal energy.",
     "momentum is not conserved during binding.",
     "<i>c</i> changes inside the nucleus."
-   ]
+   ],
+   "section": "9"
   },
   {
    "id": "MCQ-36",
@@ -407,7 +429,8 @@ Feynman.add('1-15', 'practice', {
     "Treat <i>γ m</i> as a new invariant rest mass.",
     "Say mass is absent from relativity.",
     "Use \"relativistic mass\" in every force equation."
-   ]
+   ],
+   "section": "9"
   },
   {
    "id": "MCQ-37",
@@ -442,7 +465,8 @@ Feynman.add('1-15', 'practice', {
     "a photon speed above <i>c</i>.",
     "zero photon momentum.",
     "the same speed <i>c</i> but a lower frequency."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-40",
@@ -465,7 +489,8 @@ Feynman.add('1-15', 'practice', {
     "Its interval is the negative of ours if used consistently.",
     "It cannot describe four-momentum.",
     "It requires a different value of <i>c</i>."
-   ]
+   ],
+   "section": "7"
   },
   {
    "id": "MCQ-42",
@@ -476,7 +501,8 @@ Feynman.add('1-15', 'practice', {
     "<i>x'=0</i>, <i>t'=γ</i>",
     "Coordinates depend on photon direction.",
     "<i>x'=0</i>, <i>t'=0</i>"
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-43",
@@ -487,7 +513,8 @@ Feynman.add('1-15', 'practice', {
     "It has dimensions of speed.",
     "It is dimensionless.",
     "It has dimensions of length."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-44",
@@ -510,7 +537,8 @@ Feynman.add('1-15', 'practice', {
     "Transverse dimensions also contract in a photograph.",
     "Light reaching the camera left different points at different times.",
     "A photograph always shows proper length."
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-46",
@@ -521,7 +549,8 @@ Feynman.add('1-15', 'practice', {
     "The pole is physically destroyed in every version.",
     "The barn expands in its own rest frame.",
     "Relativity forbids doors."
-   ]
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-47",
@@ -532,7 +561,8 @@ Feynman.add('1-15', 'practice', {
     "round-trip optical phases in perpendicular arms.",
     "photon masses before and after rotation.",
     "gravitational redshifts."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-48",
@@ -543,7 +573,8 @@ Feynman.add('1-15', 'practice', {
     "Coordinate time, coordinate length, and energy",
     "Momentum components, simultaneity, and wavelength",
     "Speed of every material object, kinetic energy, and position"
-   ]
+   ],
+   "section": "7"
   },
   {
    "id": "MCQ-49",
@@ -554,7 +585,8 @@ Feynman.add('1-15', 'practice', {
     "Atomic clocks have no proper time.",
     "Gravitational potential differences require general relativity.",
     "Lorentz transformations apply only to photons."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-50",
@@ -565,127 +597,148 @@ Feynman.add('1-15', 'practice', {
     "Total four-momentum",
     "Invariant mass of each composite grouping",
     "Kinetic energy alone"
-   ]
+   ],
+   "section": "9"
   },
   {
    "id": "FRQ-01",
    "page": 15,
    "title": "From postulates to transformation",
-   "prompt": "<p>Frame <i>S'</i> moves at <i>+v</i> relative to <i>S</i>.</p><p><b>(a) [3 points]</b> State the inertial relativity principle and invariant-light-speed postulate in operational language.</p><p><b>(b) [3 points]</b> Explain why <i>x'=x-vt, t'=t</i> cannot preserve both postulates.</p><p><b>(c) [3 points]</b> Write the Lorentz transformation and its inverse for <i>x,t</i>.</p><p><b>(d) [3 points]</b> Show explicitly that the transformation approaches the Galilean result when <i>v/c&lt;&lt;1</i>, and state one limitation of that approximation.</p>"
+   "prompt": "<p>Frame <i>S'</i> moves at <i>+v</i> relative to <i>S</i>.</p><p><b>(a) [3 points]</b> State the inertial relativity principle and invariant-light-speed postulate in operational language.</p><p><b>(b) [3 points]</b> Explain why <i>x'=x-vt, t'=t</i> cannot preserve both postulates.</p><p><b>(c) [3 points]</b> Write the Lorentz transformation and its inverse for <i>x,t</i>.</p><p><b>(d) [3 points]</b> Show explicitly that the transformation approaches the Galilean result when <i>v/c&lt;&lt;1</i>, and state one limitation of that approximation.</p>",
+   "section": "2"
   },
   {
    "id": "FRQ-02",
    "page": 15,
    "title": "Transforming events",
-   "prompt": "<p>In <i>S</i>, event <i>A</i> occurs at the common origin at <i>t=0</i>. Event <i>B</i> occurs at <i>x=900 m, t=4.00 μs</i>. Let <i>v=0.60c</i>.</p><p><b>(a) [3 points]</b> Calculate <i>β</i> and <i>γ</i>.</p><p><b>(b) [3 points]</b> Calculate <i>x'<sub>B</sub></i> and <i>t'<sub>B</sub></i>.</p><p><b>(c) [3 points]</b> Verify interval invariance numerically.</p><p><b>(d) [3 points]</b> Interpret whether the event pair is timelike, spacelike, or lightlike and identify a special frame that exists.</p>"
+   "prompt": "<p>In <i>S</i>, event <i>A</i> occurs at the common origin at <i>t=0</i>. Event <i>B</i> occurs at <i>x=900 m, t=4.00 μs</i>. Let <i>v=0.60c</i>.</p><p><b>(a) [3 points]</b> Calculate <i>β</i> and <i>γ</i>.</p><p><b>(b) [3 points]</b> Calculate <i>x'<sub>B</sub></i> and <i>t'<sub>B</sub></i>.</p><p><b>(c) [3 points]</b> Verify interval invariance numerically.</p><p><b>(d) [3 points]</b> Interpret whether the event pair is timelike, spacelike, or lightlike and identify a special frame that exists.</p>",
+   "section": "2"
   },
   {
    "id": "FRQ-03",
    "page": 15,
    "title": "Causal classes and special frames",
-   "prompt": "<p>Two events have <i>Δ x=1200 m</i> and <i>Δ t=3.00 μs</i>, with no transverse separation.</p><p><b>(a) [3 points]</b> Compute <i>Δ s<sup>2</sup></i> and classify the pair.</p><p><b>(b) [3 points]</b> Find the inertial-frame speed that makes the events simultaneous.</p><p><b>(c) [3 points]</b> Determine whether any subluminal frame can make the events occur at one position.</p><p><b>(d) [3 points]</b> Explain why some frames may reverse the order without violating causality.</p>"
+   "prompt": "<p>Two events have <i>Δ x=1200 m</i> and <i>Δ t=3.00 μs</i>, with no transverse separation.</p><p><b>(a) [3 points]</b> Compute <i>Δ s<sup>2</sup></i> and classify the pair.</p><p><b>(b) [3 points]</b> Find the inertial-frame speed that makes the events simultaneous.</p><p><b>(c) [3 points]</b> Determine whether any subluminal frame can make the events occur at one position.</p><p><b>(d) [3 points]</b> Explain why some frames may reverse the order without violating causality.</p>",
+   "section": "6"
   },
   {
    "id": "FRQ-04",
    "page": 15,
    "title": "Michelson-Morley reasoning",
-   "prompt": "<p>Consider a classical stationary-ether model for an interferometer with equal arm length <i>L</i> and presumed ether-wind speed <i>v</i>.</p><p><b>(a) [3 points]</b> Derive the parallel round-trip time.</p><p><b>(b) [3 points]</b> Derive the transverse round-trip time using the diagonal light path.</p><p><b>(c) [3 points]</b> Expand for <i>v&lt;&lt; c</i> to show the time-difference scale and describe the rotation signature.</p><p><b>(d) [3 points]</b> Explain what the historical null result constrains, name two systematic controls, and avoid claiming it alone proves every part of relativity.</p>"
+   "prompt": "<p>Consider a classical stationary-ether model for an interferometer with equal arm length <i>L</i> and presumed ether-wind speed <i>v</i>.</p><p><b>(a) [3 points]</b> Derive the parallel round-trip time.</p><p><b>(b) [3 points]</b> Derive the transverse round-trip time using the diagonal light path.</p><p><b>(c) [3 points]</b> Expand for <i>v&lt;&lt; c</i> to show the time-difference scale and describe the rotation signature.</p><p><b>(d) [3 points]</b> Explain what the historical null result constrains, name two systematic controls, and avoid claiming it alone proves every part of relativity.</p>",
+   "section": "3"
   },
   {
    "id": "FRQ-05",
    "page": 16,
    "title": "Atmospheric muons",
-   "prompt": "<p>Muons move downward at <i>0.995c</i>. Their mean proper lifetime is <i>2.20 μs</i>.</p><p><b>(a) [3 points]</b> Calculate <i>γ</i>.</p><p><b>(b) [3 points]</b> Calculate the mean lifetime and travel distance in the laboratory frame.</p><p><b>(c) [3 points]</b> Calculate the atmosphere thickness in the muon frame corresponding to a laboratory thickness of <i>6.00 km</i>.</p><p><b>(d) [3 points]</b> Reconcile the laboratory time-dilation and muon-frame length-contraction explanations, and state why \"mean lifetime\" is statistical.</p>"
+   "prompt": "<p>Muons move downward at <i>0.995c</i>. Their mean proper lifetime is <i>2.20 μs</i>.</p><p><b>(a) [3 points]</b> Calculate <i>γ</i>.</p><p><b>(b) [3 points]</b> Calculate the mean lifetime and travel distance in the laboratory frame.</p><p><b>(c) [3 points]</b> Calculate the atmosphere thickness in the muon frame corresponding to a laboratory thickness of <i>6.00 km</i>.</p><p><b>(d) [3 points]</b> Reconcile the laboratory time-dilation and muon-frame length-contraction explanations, and state why \"mean lifetime\" is statistical.</p>",
+   "section": "4"
   },
   {
    "id": "FRQ-06",
    "page": 16,
    "title": "Piecewise proper time",
-   "prompt": "<p>A probe travels in an Earth inertial frame for <i>3.00 h</i> at <i>0.60c</i> and then <i>4.00 h</i> at <i>0.80c</i>. Treat the acceleration interval as negligible.</p><p><b>(a) [3 points]</b> Calculate proper time on each segment.</p><p><b>(b) [3 points]</b> Find the total Earth time and probe proper time.</p><p><b>(c) [3 points]</b> Explain why using the average speed in one time-dilation formula is invalid.</p><p><b>(d) [3 points]</b> Write the proper-time integral for a general variable speed and identify one omitted physical effect if Earth gravity is included.</p>"
+   "prompt": "<p>A probe travels in an Earth inertial frame for <i>3.00 h</i> at <i>0.60c</i> and then <i>4.00 h</i> at <i>0.80c</i>. Treat the acceleration interval as negligible.</p><p><b>(a) [3 points]</b> Calculate proper time on each segment.</p><p><b>(b) [3 points]</b> Find the total Earth time and probe proper time.</p><p><b>(c) [3 points]</b> Explain why using the average speed in one time-dilation formula is invalid.</p><p><b>(d) [3 points]</b> Write the proper-time integral for a general variable speed and identify one omitted physical effect if Earth gravity is included.</p>",
+   "section": "4"
   },
   {
    "id": "FRQ-07",
    "page": 16,
    "title": "Length contraction and measurement",
-   "prompt": "<p>A spacecraft has proper length <i>150 m</i> and passes Earth at <i>0.80c</i>.</p><p><b>(a) [3 points]</b> Calculate its Earth-frame length.</p><p><b>(b) [3 points]</b> Calculate the Earth-frame time from nose passage to tail passage at one marker.</p><p><b>(c) [3 points]</b> Describe an operational simultaneous-endpoint measurement and contrast it with a photograph.</p><p><b>(d) [3 points]</b> Discuss why acceleration and material rigidity cannot be handled by applying <i>L=L<sub>0</sub>/γ</i> indiscriminately.</p>"
+   "prompt": "<p>A spacecraft has proper length <i>150 m</i> and passes Earth at <i>0.80c</i>.</p><p><b>(a) [3 points]</b> Calculate its Earth-frame length.</p><p><b>(b) [3 points]</b> Calculate the Earth-frame time from nose passage to tail passage at one marker.</p><p><b>(c) [3 points]</b> Describe an operational simultaneous-endpoint measurement and contrast it with a photograph.</p><p><b>(d) [3 points]</b> Discuss why acceleration and material rigidity cannot be handled by applying <i>L=L<sub>0</sub>/γ</i> indiscriminately.</p>",
+   "section": "5"
   },
   {
    "id": "FRQ-08",
    "page": 16,
    "title": "Relativity of simultaneity",
-   "prompt": "<p>Two track-frame clocks <i>600 m</i> apart flash simultaneously. A train moves in <i>+x</i> at <i>0.60c</i>.</p><p><b>(a) [3 points]</b> Calculate the train-frame time separation.</p><p><b>(b) [3 points]</b> Calculate the train-frame spatial separation of the flash events.</p><p><b>(c) [3 points]</b> Explain the sign of the time result using synchronized train clocks rather than signal arrival at one passenger.</p><p><b>(d) [3 points]</b> State what changes if the flashes are instead timelike-separated.</p>"
+   "prompt": "<p>Two track-frame clocks <i>600 m</i> apart flash simultaneously. A train moves in <i>+x</i> at <i>0.60c</i>.</p><p><b>(a) [3 points]</b> Calculate the train-frame time separation.</p><p><b>(b) [3 points]</b> Calculate the train-frame spatial separation of the flash events.</p><p><b>(c) [3 points]</b> Explain the sign of the time result using synchronized train clocks rather than signal arrival at one passenger.</p><p><b>(d) [3 points]</b> State what changes if the flashes are instead timelike-separated.</p>",
+   "section": "6"
   },
   {
    "id": "FRQ-09",
    "page": 17,
    "title": "Pole and barn",
-   "prompt": "<p>A pole has proper length <i>20.0 m</i>, a barn has proper length <i>12.0 m</i>, and the pole moves at <i>0.80c</i> through the barn.</p><p><b>(a) [3 points]</b> Calculate the pole length in the barn frame.</p><p><b>(b) [3 points]</b> Calculate the barn length in the pole frame.</p><p><b>(c) [3 points]</b> Explain how both statements can be correct using door-event simultaneity.</p><p><b>(d) [3 points]</b> Explain why stopping the pole with closed doors introduces physics beyond the simple inertial geometry.</p>"
+   "prompt": "<p>A pole has proper length <i>20.0 m</i>, a barn has proper length <i>12.0 m</i>, and the pole moves at <i>0.80c</i> through the barn.</p><p><b>(a) [3 points]</b> Calculate the pole length in the barn frame.</p><p><b>(b) [3 points]</b> Calculate the barn length in the pole frame.</p><p><b>(c) [3 points]</b> Explain how both statements can be correct using door-event simultaneity.</p><p><b>(d) [3 points]</b> Explain why stopping the pole with closed doors introduces physics beyond the simple inertial geometry.</p>",
+   "section": "6"
   },
   {
    "id": "FRQ-10",
    "page": 17,
    "title": "Four-vector geometry",
-   "prompt": "<p>Two events have <i>cΔ t=1000 m</i>, <i>Δ x=600 m</i>, and <i>Δ y=800 m</i>.</p><p><b>(a) [3 points]</b> Write the displacement four-vector and compute its norm.</p><p><b>(b) [3 points]</b> Classify the interval and interpret the possible connecting signal.</p><p><b>(c) [3 points]</b> Explain how Lorentz transformations change components while preserving the norm.</p><p><b>(d) [3 points]</b> Contrast the Minkowski norm with a Euclidean four-dimensional length and discuss signature convention.</p>"
+   "prompt": "<p>Two events have <i>cΔ t=1000 m</i>, <i>Δ x=600 m</i>, and <i>Δ y=800 m</i>.</p><p><b>(a) [3 points]</b> Write the displacement four-vector and compute its norm.</p><p><b>(b) [3 points]</b> Classify the interval and interpret the possible connecting signal.</p><p><b>(c) [3 points]</b> Explain how Lorentz transformations change components while preserving the norm.</p><p><b>(d) [3 points]</b> Contrast the Minkowski norm with a Euclidean four-dimensional length and discuss signature convention.</p>",
+   "section": "7"
   },
   {
    "id": "FRQ-11",
    "page": 17,
    "title": "Photon four-momentum transformation",
-   "prompt": "<p>A photon of energy <i>4.00 eV</i> travels in <i>+x</i>. Frame <i>S'</i> moves at <i>+0.60c</i>.</p><p><b>(a) [3 points]</b> Write the photon four-momentum in <i>S</i>.</p><p><b>(b) [3 points]</b> Transform its energy and longitudinal momentum into <i>S'</i>.</p><p><b>(c) [3 points]</b> Verify that the photon remains massless and moves at <i>c</i>.</p><p><b>(d) [3 points]</b> Interpret the result as a Doppler shift and state how it changes if <i>S'</i> moves in <i>-x</i>.</p>"
+   "prompt": "<p>A photon of energy <i>4.00 eV</i> travels in <i>+x</i>. Frame <i>S'</i> moves at <i>+0.60c</i>.</p><p><b>(a) [3 points]</b> Write the photon four-momentum in <i>S</i>.</p><p><b>(b) [3 points]</b> Transform its energy and longitudinal momentum into <i>S'</i>.</p><p><b>(c) [3 points]</b> Verify that the photon remains massless and moves at <i>c</i>.</p><p><b>(d) [3 points]</b> Interpret the result as a Doppler shift and state how it changes if <i>S'</i> moves in <i>-x</i>.</p>",
+   "section": "7"
   },
   {
    "id": "FRQ-12",
    "page": 17,
    "title": "Momentum, energy, and speed",
-   "prompt": "<p>A particle has invariant mass <i>m</i> and momentum <i>p=3.00mc</i>.</p><p><b>(a) [3 points]</b> Calculate total energy in units of <i>mc<sup>2</sup></i>.</p><p><b>(b) [3 points]</b> Calculate kinetic energy in units of <i>mc<sup>2</sup></i>.</p><p><b>(c) [3 points]</b> Calculate <i>γ</i> and <i>v/c</i>.</p><p><b>(d) [3 points]</b> Compare with the classical prediction and explain which low-speed limit must be recovered.</p>"
+   "prompt": "<p>A particle has invariant mass <i>m</i> and momentum <i>p=3.00mc</i>.</p><p><b>(a) [3 points]</b> Calculate total energy in units of <i>mc<sup>2</sup></i>.</p><p><b>(b) [3 points]</b> Calculate kinetic energy in units of <i>mc<sup>2</sup></i>.</p><p><b>(c) [3 points]</b> Calculate <i>γ</i> and <i>v/c</i>.</p><p><b>(d) [3 points]</b> Compare with the classical prediction and explain which low-speed limit must be recovered.</p>",
+   "section": "8"
   },
   {
    "id": "FRQ-13",
    "page": 18,
    "title": "Electron through a potential",
-   "prompt": "<p>An electron starts at rest and gains <i>1.00 MeV</i> of kinetic energy. Use <i>m<sub>e</sub>c<sup>2</sup>=0.511 MeV</i>.</p><p><b>(a) [3 points]</b> Calculate <i>γ</i>.</p><p><b>(b) [3 points]</b> Calculate <i>v/c</i>.</p><p><b>(c) [3 points]</b> Calculate momentum in <i>MeV/c</i>.</p><p><b>(d) [3 points]</b> Show why the classical kinetic-energy formula is inadequate and identify an experimental measurement that could test the relativistic result.</p>"
+   "prompt": "<p>An electron starts at rest and gains <i>1.00 MeV</i> of kinetic energy. Use <i>m<sub>e</sub>c<sup>2</sup>=0.511 MeV</i>.</p><p><b>(a) [3 points]</b> Calculate <i>γ</i>.</p><p><b>(b) [3 points]</b> Calculate <i>v/c</i>.</p><p><b>(c) [3 points]</b> Calculate momentum in <i>MeV/c</i>.</p><p><b>(d) [3 points]</b> Show why the classical kinetic-energy formula is inadequate and identify an experimental measurement that could test the relativistic result.</p>",
+   "section": "8"
   },
   {
    "id": "FRQ-14",
    "page": 18,
    "title": "Force and relativistic acceleration",
-   "prompt": "<p>A constant force <i>F</i> acts parallel to the velocity of a particle of invariant mass <i>m</i>.</p><p><b>(a) [3 points]</b> Starting with <i>p=γ mv</i>, derive <i>F=γ<sup>3</sup>ma</i>.</p><p><b>(b) [3 points]</b> Find the coordinate acceleration when <i>v=0.80c</i> in terms of <i>F/m</i>.</p><p><b>(c) [3 points]</b> Explain why momentum and energy can keep increasing while speed remains below <i>c</i>.</p><p><b>(d) [3 points]</b> Contrast parallel and transverse force-acceleration relations and explain why invariant mass is preferable to a scalar relativistic mass.</p>"
+   "prompt": "<p>A constant force <i>F</i> acts parallel to the velocity of a particle of invariant mass <i>m</i>.</p><p><b>(a) [3 points]</b> Starting with <i>p=γ mv</i>, derive <i>F=γ<sup>3</sup>ma</i>.</p><p><b>(b) [3 points]</b> Find the coordinate acceleration when <i>v=0.80c</i> in terms of <i>F/m</i>.</p><p><b>(c) [3 points]</b> Explain why momentum and energy can keep increasing while speed remains below <i>c</i>.</p><p><b>(d) [3 points]</b> Contrast parallel and transverse force-acceleration relations and explain why invariant mass is preferable to a scalar relativistic mass.</p>",
+   "section": "8"
   },
   {
    "id": "FRQ-15",
    "page": 18,
    "title": "Stored energy has mass",
-   "prompt": "<p>A sealed flywheel stores <i>9.00×10<sup>12</sup> J</i> more energy when spinning than when stopped.</p><p><b>(a) [3 points]</b> Calculate the system mass increase.</p><p><b>(b) [3 points]</b> Explain which frame defines that invariant mass and why momentum of internal parts does not invalidate the calculation.</p><p><b>(c) [3 points]</b> Compare the situation with heating a sealed box and binding a nucleus.</p><p><b>(d) [3 points]</b> Identify two practical reasons the mass change would be difficult to measure directly.</p>"
+   "prompt": "<p>A sealed flywheel stores <i>9.00×10<sup>12</sup> J</i> more energy when spinning than when stopped.</p><p><b>(a) [3 points]</b> Calculate the system mass increase.</p><p><b>(b) [3 points]</b> Explain which frame defines that invariant mass and why momentum of internal parts does not invalidate the calculation.</p><p><b>(c) [3 points]</b> Compare the situation with heating a sealed box and binding a nucleus.</p><p><b>(d) [3 points]</b> Identify two practical reasons the mass change would be difficult to measure directly.</p>",
+   "section": "9"
   },
   {
    "id": "FRQ-16",
    "page": 18,
    "title": "Annihilation and conservation",
-   "prompt": "<p>An electron and positron annihilate from rest in empty space. Neglect atomic binding.</p><p><b>(a) [3 points]</b> Calculate the initial total energy and momentum.</p><p><b>(b) [3 points]</b> Explain why one final photon is impossible.</p><p><b>(c) [3 points]</b> For two photons, determine their directions and energies.</p><p><b>(d) [3 points]</b> Describe how nonzero initial center-of-momentum motion would change laboratory photon energies while preserving invariants.</p>"
+   "prompt": "<p>An electron and positron annihilate from rest in empty space. Neglect atomic binding.</p><p><b>(a) [3 points]</b> Calculate the initial total energy and momentum.</p><p><b>(b) [3 points]</b> Explain why one final photon is impossible.</p><p><b>(c) [3 points]</b> For two photons, determine their directions and energies.</p><p><b>(d) [3 points]</b> Describe how nonzero initial center-of-momentum motion would change laboratory photon energies while preserving invariants.</p>",
+   "section": "9"
   },
   {
    "id": "FRQ-17",
    "page": 19,
    "title": "Binding energy and reaction Q",
-   "prompt": "<p>A bound nucleus is <i>0.150 u</i> lighter than its separated constituents. Use <i>1 u c<sup>2</sup>=931.5 MeV</i>.</p><p><b>(a) [3 points]</b> Calculate its binding energy.</p><p><b>(b) [3 points]</b> Explain the sign of the mass difference and energy released in formation.</p><p><b>(c) [3 points]</b> If a reaction's initial mass exceeds final rest masses by <i>0.0100 u</i>, calculate its <i>Q</i>-value.</p><p><b>(d) [3 points]</b> Explain why <i>Q&gt;0</i> does not determine how energy is divided among products without momentum conservation.</p>"
+   "prompt": "<p>A bound nucleus is <i>0.150 u</i> lighter than its separated constituents. Use <i>1 u c<sup>2</sup>=931.5 MeV</i>.</p><p><b>(a) [3 points]</b> Calculate its binding energy.</p><p><b>(b) [3 points]</b> Explain the sign of the mass difference and energy released in formation.</p><p><b>(c) [3 points]</b> If a reaction's initial mass exceeds final rest masses by <i>0.0100 u</i>, calculate its <i>Q</i>-value.</p><p><b>(d) [3 points]</b> Explain why <i>Q&gt;0</i> does not determine how energy is divided among products without momentum conservation.</p>",
+   "section": "9"
   },
   {
    "id": "FRQ-18",
    "page": 19,
    "title": "System mass from two photons",
-   "prompt": "<p>Two photons each have energy <i>2.00 MeV</i>.</p><p><b>(a) [3 points]</b> Find total four-momentum and system invariant mass when they move oppositely.</p><p><b>(b) [3 points]</b> Repeat for photons moving in the same direction.</p><p><b>(c) [3 points]</b> Derive the general system mass for angle <i>θ</i> between equal photon momenta.</p><p><b>(d) [3 points]</b> Explain why constituent invariant masses cannot simply be added to obtain composite mass.</p>"
+   "prompt": "<p>Two photons each have energy <i>2.00 MeV</i>.</p><p><b>(a) [3 points]</b> Find total four-momentum and system invariant mass when they move oppositely.</p><p><b>(b) [3 points]</b> Repeat for photons moving in the same direction.</p><p><b>(c) [3 points]</b> Derive the general system mass for angle <i>θ</i> between equal photon momenta.</p><p><b>(d) [3 points]</b> Explain why constituent invariant masses cannot simply be added to obtain composite mass.</p>",
+   "section": "9"
   },
   {
    "id": "FRQ-19",
    "page": 19,
    "title": "Designing a Lorentz-symmetry test",
-   "prompt": "<p>You are given two orthogonal optical resonators whose frequencies can be compared as the apparatus rotates.</p><p><b>(a) [3 points]</b> State a Lorentz-violating directional signal the apparatus could seek.</p><p><b>(b) [3 points]</b> Describe a reversal/modulation protocol and the expected relativity result.</p><p><b>(c) [3 points]</b> Identify three systematic effects and a control for each.</p><p><b>(d) [3 points]</b> Explain how to report a null result as a bound rather than \"exact proof,\" and relate the test to Michelson-Morley.</p>"
+   "prompt": "<p>You are given two orthogonal optical resonators whose frequencies can be compared as the apparatus rotates.</p><p><b>(a) [3 points]</b> State a Lorentz-violating directional signal the apparatus could seek.</p><p><b>(b) [3 points]</b> Describe a reversal/modulation protocol and the expected relativity result.</p><p><b>(c) [3 points]</b> Identify three systematic effects and a control for each.</p><p><b>(d) [3 points]</b> Explain how to report a null result as a bound rather than \"exact proof,\" and relate the test to Michelson-Morley.</p>",
+   "section": "3"
   },
   {
    "id": "FRQ-20",
    "page": 19,
    "title": "Relativity synthesis",
-   "prompt": "<p>A student claims, \"Relativity is only about strange clocks; mass really increases, simultaneity is just visual delay, and <i>E=mc<sup>2</sup></i> means momentum need not be conserved.\"</p><p><b>(a) [3 points]</b> Correct the clock and simultaneity claims using events and proper time.</p><p><b>(b) [3 points]</b> Correct the mass claim using invariant mass and four-momentum.</p><p><b>(c) [3 points]</b> Correct the mass-energy claim with a reaction example.</p><p><b>(d) [3 points]</b> Give a hierarchy for choosing Galilean mechanics, special relativity, and general relativity, including accuracy and domain limitations.</p>"
+   "prompt": "<p>A student claims, \"Relativity is only about strange clocks; mass really increases, simultaneity is just visual delay, and <i>E=mc<sup>2</sup></i> means momentum need not be conserved.\"</p><p><b>(a) [3 points]</b> Correct the clock and simultaneity claims using events and proper time.</p><p><b>(b) [3 points]</b> Correct the mass claim using invariant mass and four-momentum.</p><p><b>(c) [3 points]</b> Correct the mass-energy claim with a reaction example.</p><p><b>(d) [3 points]</b> Give a hierarchy for choosing Galilean mechanics, special relativity, and general relativity, including accuracy and domain limitations.</p>",
+   "section": "1"
   }
  ],
  "reference": "<p>Use the metric signature <span class=\"fl-inline\">(+,-,-,-)</span> and invariant mass. In the standard configuration <span class=\"fl-inline\">S'</span> travels in the positive <span class=\"fl-inline\">x</span> direction with speed <span class=\"fl-inline\">v</span> relative to <span class=\"fl-inline\">S</span>.</p><p><span class=\"fl-inline\">c=3.00\\times10^8\\,\\mathrm{m/s}</span></p><p><span class=\"fl-inline\">m_ec^2=0.511\\,\\mathrm{MeV}</span></p><p><span class=\"fl-inline\">1\\,\\mathrm u\\,c^2=931.5\\,\\mathrm{MeV}</span></p><p><span class=\"fl-inline\">1\\,\\mathrm{eV}=1.602\\times10^{-19}\\,\\mathrm J</span></p>"
