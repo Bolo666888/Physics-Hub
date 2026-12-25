@@ -660,25 +660,29 @@ Feynman.add('3-16', 'practice', {
    "id": "FRQ-09",
    "page": 16,
    "title": "Gaussian transform",
-   "prompt": "<p>A minimum Gaussian packet has position width <i>σ</i>.</p><p><b>(a) (3 points)</b> Normalize its position amplitude.</p><p><b>(b) (3 points)</b> Obtain the momentum-width relation.</p><p><b>(c) (3 points)</b> Verify the uncertainty product.</p><p><b>(d) (3 points)</b> Add a linear phase and state what changes.</p>"
+   "prompt": "<p>A minimum Gaussian packet has position width <i>σ</i>.</p><p><b>(a) (3 points)</b> Normalize its position amplitude.</p><p><b>(b) (3 points)</b> Obtain the momentum-width relation.</p><p><b>(c) (3 points)</b> Verify the uncertainty product.</p><p><b>(d) (3 points)</b> Add a linear phase and state what changes.</p>",
+   "section": "3"
   },
   {
    "id": "FRQ-10",
    "page": 16,
    "title": "Delta sequence",
-   "prompt": "<p>A family of normalized Gaussians narrows around <i>a</i>.</p><p><b>(a) (3 points)</b> State the limiting distribution.</p><p><b>(b) (3 points)</b> Evaluate its integral against a smooth function.</p><p><b>(c) (3 points)</b> Track units and total area.</p><p><b>(d) (3 points)</b> Explain why squaring the limit is unsafe.</p>"
+   "prompt": "<p>A family of normalized Gaussians narrows around <i>a</i>.</p><p><b>(a) (3 points)</b> State the limiting distribution.</p><p><b>(b) (3 points)</b> Evaluate its integral against a smooth function.</p><p><b>(c) (3 points)</b> Track units and total area.</p><p><b>(d) (3 points)</b> Explain why squaring the limit is unsafe.</p>",
+   "section": "4"
   },
   {
    "id": "FRQ-11",
    "page": 16,
    "title": "Position-basis completeness",
-   "prompt": "<p>A state is reconstructed from exact position labels.</p><p><b>(a) (3 points)</b> Write the completeness relation.</p><p><b>(b) (3 points)</b> Show it reconstructs <i>ψ(x')</i>.</p><p><b>(c) (3 points)</b> Explain delta normalization physically.</p><p><b>(d) (3 points)</b> Replace the ideal measurement by finite resolution.</p>"
+   "prompt": "<p>A state is reconstructed from exact position labels.</p><p><b>(a) (3 points)</b> Write the completeness relation.</p><p><b>(b) (3 points)</b> Show it reconstructs <i>ψ(x')</i>.</p><p><b>(c) (3 points)</b> Explain delta normalization physically.</p><p><b>(d) (3 points)</b> Replace the ideal measurement by finite resolution.</p>",
+   "section": "4"
   },
   {
    "id": "FRQ-12",
    "page": 16,
    "title": "Three-dimensional delta",
-   "prompt": "<p>Position states are labelled by Cartesian vectors.</p><p><b>(a) (3 points)</b> Write the delta inner product.</p><p><b>(b) (3 points)</b> Verify the sifting integral.</p><p><b>(c) (3 points)</b> Determine dimensions.</p><p><b>(d) (3 points)</b> Discuss a spherical-coordinate change.</p>"
+   "prompt": "<p>Position states are labelled by Cartesian vectors.</p><p><b>(a) (3 points)</b> Write the delta inner product.</p><p><b>(b) (3 points)</b> Verify the sifting integral.</p><p><b>(c) (3 points)</b> Determine dimensions.</p><p><b>(d) (3 points)</b> Discuss a spherical-coordinate change.</p>",
+   "section": "4"
   },
   {
    "id": "FRQ-13",
