@@ -332,7 +332,7 @@ Feynman.add('1-49', 'answers', {
  "MCQ-34": {
   "answer": "D",
   "page": 11,
-  "why": "<p>The coupling spring is unstretched, leaving only the uncoupled restoring force.</p>",
+  "why": "<p>The extra force on the first bob is <span class=\"fl-inline\">-k(x-y)</span>. In the symmetric mode <span class=\"fl-inline\">x=y</span>, so the force vanishes. Each bob obeys</p><span class=\"fl-display\">\\ddot x+\\omega_0^2x=0</span><p>and the in-phase frequency remains <span class=\"fl-inline\">\\omega_0</span> for any spring stiffness in this ideal linear model.</p>",
   "other": {
    "A": "<p>That is the out-of-phase frequency.</p>",
    "B": "<p>Gravity still provides restoring force.</p>",
@@ -342,7 +342,7 @@ Feynman.add('1-49', 'answers', {
  "MCQ-35": {
   "answer": "A",
   "page": 11,
-  "why": "<p>Opposite displacements create twice the relative spring extension in each equation.</p>",
+  "why": "<p>Opposite motion has <span class=\"fl-inline\">y=-x</span>. In the equation for the first bob the spring extension is <span class=\"fl-inline\">x-y=2x</span>, giving</p><span class=\"fl-display\">m\\ddot x=-m\\omega_0^2x-2kx.</span><p>After dividing by <span class=\"fl-inline\">m</span>, the coefficient of <span class=\"fl-inline\">-x</span> is <span class=\"fl-inline\">\\omega_0^2+2k/m</span>. It reduces to the single-pendulum value as <span class=\"fl-inline\">k\\to0</span>.</p>",
   "other": {
    "B": "<p>This omits the coupling restoring force.</p>",
    "C": "<p>Positive coupling stiffens rather than destabilizes this mode.</p>",
@@ -352,7 +352,7 @@ Feynman.add('1-49', 'answers', {
  "MCQ-36": {
   "answer": "C",
   "page": 11,
-  "why": "<p>Both coordinates have equal amplitude and sign.</p>",
+  "why": "<p>When the two displacements are measured in the same direction, the symmetric mode has <span class=\"fl-inline\">x(t)=y(t)</span>. Factoring out the common coordinate leaves the vector <span class=\"fl-inline\">(1,1)</span>. Its unit version is <span class=\"fl-inline\">(1,1)/\\sqrt2</span>, and either overall sign represents the same mode.</p>",
   "other": {
    "A": "<p>That is the antisymmetric mode.</p>",
    "B": "<p>One oscillator alone is not a mode when coupling is present.</p>",
@@ -362,7 +362,7 @@ Feynman.add('1-49', 'answers', {
  "MCQ-37": {
   "answer": "D",
   "page": 12,
-  "why": "<p>These symmetric and antisymmetric combinations diagonalize the equations.</p>",
+  "why": "<p>Add the two oscillator equations. The equal and opposite spring terms cancel in the equation for <span class=\"fl-inline\">x+y</span>. Subtracting the equations gives twice the coupling term in the equation for <span class=\"fl-inline\">x-y</span>. Dividing by <span class=\"fl-inline\">\\sqrt2</span> gives the orthonormal transformation</p><span class=\"fl-display\">q_s=\\frac{x+y}{\\sqrt2},\\qquad q_a=\\frac{x-y}{\\sqrt2}.</span><p>The inverse is <span class=\"fl-inline\">x=(q_s+q_a)/\\sqrt2</span> and <span class=\"fl-inline\">y=(q_s-q_a)/\\sqrt2</span>.</p>",
   "other": {
    "A": "<p>Products and ratios make the transformation nonlinear.</p>",
    "B": "<p>Velocities alone do not rotate the coordinate basis.</p>",
@@ -372,17 +372,17 @@ Feynman.add('1-49', 'answers', {
  "MCQ-38": {
   "answer": "B",
   "page": 12,
-  "why": "<p>Without coupling, either pendulum can oscillate independently at the same frequency.</p>",
+  "why": "<p>The symmetric frequency is always <span class=\"fl-inline\">\\omega_0</span>. For the antisymmetric motion take the limit</p><span class=\"fl-display\">\\lim_{k\\to0}\\sqrt{\\omega_0^2+2k/m}=\\omega_0.</span><p>Both independent oscillations then share the same frequency. With no coupling a displacement of just one bob can persist as a single-frequency motion.</p>",
   "other": {
    "A": "<p>Removing a spring cannot create infinite stiffness.</p>",
    "C": "<p>Gravity remains.</p>",
-   "D": "<p>The splitting is proportional to coupling.</p>"
+   "D": "<p>For weak coupling the splitting is approximately <span class=\"fl-inline\">k/(m\\omega_0)</span> and tends to zero with <span class=\"fl-inline\">k</span>.</p>"
   }
  },
  "MCQ-39": {
   "answer": "A",
   "page": 12,
-  "why": "<p>The physical coordinate vector decomposes into equal symmetric and antisymmetric components.</p>",
+  "why": "<p>Write the initial displacement as the sum of a symmetric vector and an antisymmetric one,</p><span class=\"fl-display\">(X,0)=\\tfrac X2(1,1)+\\tfrac X2(1,-1).</span><p>Their second components cancel at release. As time passes, the two modes acquire different phases and the second bob begins to move.</p>",
   "other": {
    "B": "<p>That would displace both pendulums equally.</p>",
    "C": "<p>That would displace them oppositely.</p>",
@@ -392,7 +392,7 @@ Feynman.add('1-49', 'answers', {
  "MCQ-40": {
   "answer": "C",
   "page": 12,
-  "why": "<p>A relative modal phase of <i>π</i> is enough to exchange constructive and destructive coordinate interference.</p>",
+  "why": "<p>For the stated initial displacement, the second coordinate's envelope is proportional to <span class=\"fl-inline\">|\\sin(\\pi\\Delta f\\,t)|</span>, where <span class=\"fl-inline\">\\Delta f</span> is the positive mode splitting in hertz. Its first maximum requires</p><span class=\"fl-display\">\\pi\\Delta f\\,t=\\frac{\\pi}{2},\\qquad t=\\frac1{2\\Delta f}.</span><p>At that time the two modes have slipped by half a cycle relative to each other. The first coordinate's envelope vanishes.</p>",
   "other": {
    "A": "<p>The exchange uses the slow splitting, not mean frequency.</p>",
    "B": "<p>That exceeds a full recurrence.</p>",
@@ -402,7 +402,7 @@ Feynman.add('1-49', 'answers', {
  "MCQ-41": {
   "answer": "B",
   "page": 13,
-  "why": "<p>Initial conditions set the scale after the eigenvector direction is known.</p>",
+  "why": "<p>A free mode satisfies <span class=\"fl-inline\">(K-\\omega^2M)\\mathbf a=0</span>. If <span class=\"fl-inline\">\\mathbf a</span> solves this homogeneous equation, so does <span class=\"fl-inline\">s\\mathbf a</span> for every scalar <span class=\"fl-inline\">s</span>. For a nondegenerate mode the equation sets the component ratios. A normalization convention or the physical initial conditions supply the scale.</p>",
   "other": {
    "A": "<p>Consistency selects special frequencies.</p>",
    "C": "<p>Mass appears in the equations.</p>",
@@ -412,7 +412,7 @@ Feynman.add('1-49', 'answers', {
  "MCQ-42": {
   "answer": "A",
   "page": 13,
-  "why": "<p>Broken exchange symmetry changes the eigenvector amplitude ratios.</p>",
+  "why": "<p>Different lengths give different small-angle frequencies <span class=\"fl-inline\">\\omega_j=\\sqrt{g/L_j}</span>. Substituting equal displacements would remove the spring forces, leaving two unequal natural frequencies for what should be one common oscillation. In general the relative amplitudes adjust to the detuning and coupling, breaking the exact equal-magnitude patterns of the identical pair.</p>",
   "other": {
    "B": "<p>Those forms rely on identical oscillators.</p>",
    "C": "<p>A linear two-degree system still has two modes.</p>",

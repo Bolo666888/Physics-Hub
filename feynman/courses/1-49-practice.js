@@ -399,90 +399,98 @@ Feynman.add('1-49', 'practice', {
   {
    "id": "MCQ-34",
    "page": 11,
-   "prompt": "<p>For identical coupled pendulums, the in-phase mode has frequency</p>",
+   "prompt": "<p>Two identical small-angle pendulums of bob mass <span class=\"fl-inline\">m</span> and uncoupled frequency <span class=\"fl-inline\">\\omega_0</span> are joined at the bobs by a horizontal spring of stiffness <span class=\"fl-inline\">k</span>. What is their in-phase angular frequency?</p>",
    "choices": [
-    "<i>√(ω<sub>0</sub><sup>2</sup>+2k/m)</i>",
+    "<span class=\"fl-inline\">\\sqrt{\\omega_0^2+2k/m}</span>",
     "zero",
-    "<i>2ω<sub>0</sub></i>",
-    "<i>ω<sub>0</sub></i>"
-   ]
+    "<span class=\"fl-inline\">2\\omega_0</span>",
+    "<span class=\"fl-inline\">\\omega_0</span>"
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-35",
    "page": 11,
-   "prompt": "<p>The out-of-phase coupled-pendulum mode has frequency squared</p>",
+   "prompt": "<p>Two identical small-angle pendulums of bob mass <span class=\"fl-inline\">m</span> and uncoupled frequency <span class=\"fl-inline\">\\omega_0</span> are linked at the bobs by a horizontal spring of stiffness <span class=\"fl-inline\">k</span>. What is the squared angular frequency of their antisymmetric mode?</p>",
    "choices": [
-    "<i>ω<sub>0</sub><sup>2</sup>+2k/m</i>",
-    "<i>ω<sub>0</sub><sup>2</sup></i>",
-    "<i>ω<sub>0</sub><sup>2</sup>-k/m</i>",
-    "<i>2ω<sub>0</sub><sup>2</sup>+k/m</i>"
-   ]
+    "<span class=\"fl-inline\">\\omega_0^2+2k/m</span>",
+    "<span class=\"fl-inline\">\\omega_0^2</span>",
+    "<span class=\"fl-inline\">\\omega_0^2-k/m</span>",
+    "<span class=\"fl-inline\">2\\omega_0^2+k/m</span>"
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-36",
    "page": 11,
-   "prompt": "<p>The in-phase mode vector is proportional to</p>",
+   "prompt": "<p>For two identical spring-coupled pendulums with displacements measured in the same direction, which vector is proportional to the in-phase mode?</p>",
    "choices": [
     "<i>(1,-1)</i>",
     "<i>(1,0)</i>",
     "<i>(1,1)</i>",
     "<i>(0,0)</i>"
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-37",
    "page": 11,
-   "prompt": "<p>Normal coordinates for equal coupled oscillators can be chosen as</p>",
+   "prompt": "<p>For identical oscillators with coordinates <span class=\"fl-inline\">x,y</span> coupled by a spring of stiffness <span class=\"fl-inline\">k</span>, which pair of normal coordinates separates the symmetric and antisymmetric modes?</p>",
    "choices": [
-    "<i>xy</i> and <i>x/y</i>",
+    "<span class=\"fl-inline\">xy</span> and <span class=\"fl-inline\">x/y</span>",
     "<span class=\"fl-inline\">\\dot x</span> and <span class=\"fl-inline\">\\dot y</span> only",
-    "<i>x+k</i> and <i>y-k</i>",
-    "<i>(x+y)/√(2)</i> and <i>(x-y)/√(2)</i>"
-   ]
+    "<span class=\"fl-inline\">x+k</span> and <span class=\"fl-inline\">y-k</span>",
+    "<span class=\"fl-inline\">(x+y)/\\sqrt2</span> and <span class=\"fl-inline\">(x-y)/\\sqrt2</span>"
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-38",
    "page": 11,
-   "prompt": "<p>If coupling <i>k→0</i>, the two coupled-pendulum frequencies</p>",
+   "prompt": "<p>As the coupling spring stiffness <span class=\"fl-inline\">k</span> tends to zero for two identical pendulums of uncoupled angular frequency <span class=\"fl-inline\">\\omega_0&gt;0</span>, the two modal frequencies</p>",
    "choices": [
     "both diverge",
     "become degenerate at <i>ω<sub>0</sub></i>",
     "both become zero",
     "remain permanently split"
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-39",
    "page": 12,
-   "prompt": "<p>Starting with only one of two identical coupled pendulums displaced excites</p>",
+   "prompt": "<p>Two identical pendulums are joined by a spring of positive stiffness. Displacing only one and releasing both from rest excites</p>",
    "choices": [
     "both normal modes",
     "only the in-phase mode",
     "only the out-of-phase mode",
     "no normal mode"
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-40",
    "page": 12,
-   "prompt": "<p>First complete energy transfer between weakly coupled identical oscillators occurs after</p>",
+   "prompt": "<p>Two identical weakly coupled oscillators start from rest with only the first displaced. In the slow-envelope approximation the first full transfer of excitation to the second occurs after</p>",
    "choices": [
     "one carrier period",
     "twice the inverse splitting",
     "half the inverse modal frequency splitting in hertz",
     "zero time for any coupling"
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-41",
    "page": 12,
-   "prompt": "<p>In the coupled algebraic equations, the overall modal amplitude is undetermined because</p>",
+   "prompt": "<p>For a nondegenerate free mode of two coupled pendulums, why do the algebraic mode equations leave the overall modal amplitude undetermined?</p>",
    "choices": [
     "frequency is arbitrary",
     "homogeneous equations determine only amplitude ratios",
     "mass is absent",
     "the zero vector is the desired solution"
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-42",
@@ -493,7 +501,8 @@ Feynman.add('1-49', 'practice', {
     "always <i>(1,1)</i> and <i>(1,-1)</i>",
     "nonexistent",
     "independent of coupling"
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-43",
