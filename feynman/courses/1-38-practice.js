@@ -670,5 +670,6 @@ Feynman.add('1-38', 'practice', {
    "title": "Quantum-classical boundary essay",
    "prompt": "<p>A student says, 'An electron is really a tiny ball, but measurement prevents us from seeing its exact path.'</p><p><b>(a) (3 points)</b> Identify what is useful in the particle language.</p><p><b>(b) (3 points)</b> Identify what the claim misses about amplitudes and interference.</p><p><b>(c) (3 points)</b> Explain the role of measurement coupling without appealing to consciousness.</p><p><b>(d) (3 points)</b> Give a scale-based criterion for when a trajectory model is adequate, and contrast quantum indeterminacy with classical sensitivity to initial conditions.</p>"
   }
- ]
+ ],
+ "reference": "<p><span class=\"fl-inline\">h=6.626\\times10^{-34}\\,\\mathrm{J\\,s}</span></p><p><span class=\"fl-inline\">\\hbar=1.055\\times10^{-34}\\,\\mathrm{J\\,s}</span></p><p><span class=\"fl-inline\">m_e=9.11\\times10^{-31}\\,\\mathrm{kg}</span></p><p><span class=\"fl-inline\">1\\,\\mathrm{eV}=1.602\\times10^{-19}\\,\\mathrm J</span></p>"
 });

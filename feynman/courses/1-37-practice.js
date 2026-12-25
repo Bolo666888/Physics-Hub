@@ -670,5 +670,6 @@ Feynman.add('1-37', 'practice', {
    "title": "Integrated experimental analysis",
    "prompt": "<p>Design a real two-path interference study using electrons, photons, neutrons, atoms, or molecules.</p><p><b>(a) (3 points)</b> Specify preparation, paths, phase control, and detector.</p><p><b>(b) (3 points)</b> Define complete events and predict coherent and path-marked distributions.</p><p><b>(c) (3 points)</b> Specify statistical analysis, visibility, normalization, and uncertainty checks.</p><p><b>(d) (3 points)</b> Identify decoherence sources, safety controls, model limits, and falsification criteria.</p>"
   }
- ]
+ ],
+ "reference": "<p><span class=\"fl-inline\">h=6.626\\times10^{-34}\\,\\mathrm{J\\,s}</span></p><p><span class=\"fl-inline\">\\hbar=1.055\\times10^{-34}\\,\\mathrm{J\\,s}</span></p><p><span class=\"fl-inline\">m_e=9.11\\times10^{-31}\\,\\mathrm{kg}</span></p><p><span class=\"fl-inline\">1\\,\\mathrm{eV}=1.602\\times10^{-19}\\,\\mathrm J</span></p>"
 });
