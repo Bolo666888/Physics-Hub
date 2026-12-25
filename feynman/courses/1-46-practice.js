@@ -695,13 +695,15 @@ Feynman.add('1-46', 'practice', {
    "id": "FRQ-14",
    "page": 17,
    "title": "Detailed balance network",
-   "prompt": "<p><b>(a) (3 points)</b> State detailed balance for two states with probabilities <i>p<sub>A</sub>,p<sub>B</sub></i> and rates <i>w<sub>AB</sub>,w<sub>BA</sub></i>.</p><p><b>(b) (3 points)</b> If <i>p<sub>A</sub>=0.25</i>, <i>p<sub>B</sub>=0.75</i>, and <i>w<sub>AB</sub>=60 s<sup>−1</sup></i>, find <i>w<sub>BA</sub></i>.</p><p><b>(c) (3 points)</b> Find each directional probability current and the net.</p><p><b>(d) (3 points)</b> Explain how a maintained resource can break detailed balance.</p>"
+   "prompt": "<p>Consider two states A and B connected by one reversible transition channel. Let <span class=\"fl-inline\">w_{AB}</span> be the conditional rate of going from A to B.</p><p><b>(a) (3 points)</b> State detailed balance in terms of probabilities and conditional rates.</p><p><b>(b) (3 points)</b> Given <span class=\"fl-inline\">p_A=0.25</span>, <span class=\"fl-inline\">p_B=0.75</span> and <span class=\"fl-inline\">w_{AB}=60\\,\\mathrm{s^{-1}}</span> at equilibrium, calculate <span class=\"fl-inline\">w_{BA}</span>.</p><p><b>(c) (3 points)</b> Calculate both directional probability currents and their difference.</p><p><b>(d) (3 points)</b> Explain why a steady circulation would need another route and how a maintained resource could drive it.</p>",
+   "section": "5"
   },
   {
    "id": "FRQ-15",
    "page": 17,
    "title": "Trajectory entropy and rate ratio",
-   "prompt": "<p><b>(a) (3 points)</b> Derive <i>r<sub>+</sub>/r<sub>-</sub>=</i><span class=\"fl-inline\">e^{\\Delta S_{\\rm res}/k}</span> for one ratchet step.</p><p><b>(b) (3 points)</b> Evaluate the ratio for <i>Δ S<sub>res</sub>=4k</i>.</p><p><b>(c) (3 points)</b> Interpret reverse events.</p><p><b>(d) (3 points)</b> State one qualification needed for a full fluctuation theorem.</p>"
+   "prompt": "<p>A forward step takes heat <span class=\"fl-inline\">Q_1</span> from <span class=\"fl-inline\">T_1</span> and gives <span class=\"fl-inline\">Q_2</span> to <span class=\"fl-inline\">T_2</span>, both heat magnitudes positive. The reverse event undoes these transfers.</p><p><b>(a) (3 points)</b> Use the ideal activated rates with equal attempt frequencies to derive the forward-to-reverse ratio in terms of reservoir entropy.</p><p><b>(b) (3 points)</b> Evaluate for <span class=\"fl-inline\">\\Delta S_{\\rm res}=4k_B</span>.</p><p><b>(c) (3 points)</b> Interpret the result for reverse events.</p><p><b>(d) (3 points)</b> Give a qualification needed to extend this local relation to a fluctuation theorem for complete trajectories.</p>",
+   "section": "2"
   },
   {
    "id": "FRQ-16",
