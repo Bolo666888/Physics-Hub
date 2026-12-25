@@ -20,7 +20,8 @@ Feynman.add('1-05', 'practice', {
     "<i>1.5 m</i>",
     "<i>3.0 m</i>",
     "<i>4.5 m</i>"
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-03",
@@ -110,7 +111,8 @@ Feynman.add('1-05', 'practice', {
     "<i>f<sub>B</sub>=f<sub>A</sub>/50</i>",
     "<i>T<sub>B</sub>=T<sub>A</sub>/50</i>",
     "<i>T<sub>B</sub>=T<sub>A</sub></i> because the oscillators were compared simultaneously."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-11",
@@ -132,7 +134,8 @@ Feynman.add('1-05', 'practice', {
     "Its proper lifetime for every possible speed.",
     "The period of the detector's atomic clock.",
     "Its mean lifetime in the laboratory frame."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-13",
@@ -143,7 +146,8 @@ Feynman.add('1-05', 'practice', {
     "<i>τ=t<sub>lab</sub>+L/c</i>",
     "<i>τ=t<sub>lab</sub></i> for all inertial frames.",
     "<i>τ=t<sub>lab</sub>/γ</i>"
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-14",
@@ -321,7 +325,8 @@ Feynman.add('1-05', 'practice', {
     "Only half of the pulse is reflected.",
     "The measured interval includes both outward and return travel.",
     "The formula averages two different values of <i>c</i>."
-   ]
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-30",
@@ -343,7 +348,8 @@ Feynman.add('1-05', 'practice', {
     "<i>d≈θ/b</i>",
     "<i>d≈ bθ<sup>2</sup></i>",
     "<i>d≈ b/θ</i>"
-   ]
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-32",
@@ -390,7 +396,8 @@ Feynman.add('1-05', 'practice', {
     "<i>d/3</i>",
     "<i>3d</i>",
     "<i>d/9</i>"
-   ]
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-36",
@@ -489,7 +496,8 @@ Feynman.add('1-05', 'practice', {
     "The crystal's distance from Earth.",
     "The exact radius of every atom as a hard sphere.",
     "The spacing <i>d</i> between the relevant lattice planes."
-   ]
+   ],
+   "section": "7"
   },
   {
    "id": "MCQ-45",
@@ -522,7 +530,8 @@ Feynman.add('1-05', 'practice', {
     "<i>4</i>",
     "<i>16</i>",
     "<i>2</i>"
-   ]
+   ],
+   "section": "7"
   },
   {
    "id": "MCQ-48",
@@ -544,7 +553,8 @@ Feynman.add('1-05', 'practice', {
     "Different inertial frames can assign different <i>Δ x</i> and <i>Δ t</i>, while the spacetime interval is invariant.",
     "Reference frames make measurement arbitrary and remove all invariant quantities.",
     "Time dilation occurs only because clocks are mechanically defective."
-   ]
+   ],
+   "section": "7"
   },
   {
    "id": "MCQ-50",

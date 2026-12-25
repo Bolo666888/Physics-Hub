@@ -12,7 +12,7 @@ Feynman.add('1-05', 'answers', {
  "MCQ-02": {
   "answer": "D",
   "page": 3,
-  "why": "<p>Write <i>D=kt<sup>2</sup></i>. From <i>0.50=k(1.0)<sup>2</sup></i>, <i>k=0.50 m s<sup>−2</sup></i>. At <i>3.0 s</i>, <i>D=0.50(3.0)<sup>2</sup>=4.5 m</i>.</p>",
+  "why": "<p>Divide two measurements of <span class=\"fl-inline\">D=kt^2</span> to cancel the unknown acceleration factor <span class=\"fl-inline\">k</span>. Tripling the time multiplies the displacement by nine.</p><span class=\"fl-display\">D_2=D_1\\left(\\frac{t_2}{t_1}\\right)^2</span><span class=\"fl-display\">=(0.50\\,\\mathrm{m})\\,3^2=4.5\\,\\mathrm{m}.</span>",
   "other": {
    "A": "<p>It corresponds to multiplying by <i>2</i>, not squaring the factor of <i>3</i>.</p>",
    "B": "<p>It assumes <i>D∝ t</i>.</p>",
@@ -92,7 +92,7 @@ Feynman.add('1-05', 'answers', {
  "MCQ-10": {
   "answer": "C",
   "page": 4,
-  "why": "<p>Fifty B cycles fit in one A period, so each B period is <i>T<sub>A</sub>/50</i>; equivalently <i>f<sub>B</sub>=50f<sub>A</sub></i>.</p>",
+  "why": "<p>The same elapsed time contains one cycle of A and fifty cycles of B. Equating the two ways of counting it gives</p><span class=\"fl-display\">T_A=50T_B,\\qquad T_B=T_A/50.</span><p>Taking reciprocals shows why the faster oscillator has <span class=\"fl-inline\">f_B=50f_A</span>.</p>",
   "other": {
    "A": "<p>It reverses fast and slow.</p>",
    "B": "<p>B has higher, not lower, frequency.</p>",
@@ -112,7 +112,7 @@ Feynman.add('1-05', 'answers', {
  "MCQ-12": {
   "answer": "D",
   "page": 5,
-  "why": "<p>Both <i>L</i> and <i>v</i> are laboratory-frame measurements, so <i>L/v</i> is the mean elapsed time assigned in that frame.</p>",
+  "why": "<p>For a set of particles with the same laboratory speed, the distance of each decay along a straight flight path is <span class=\"fl-inline\">x=vt_{\\rm lab}</span>. Average before solving for time.</p><span class=\"fl-display\">L=v\\langle t_{\\rm lab}\\rangle</span><span class=\"fl-display\">\\langle t_{\\rm lab}\\rangle=L/v.</span><p>Both inputs are measured in the lab. Finding a rest-frame lifetime would require a further time-dilation correction.</p>",
   "other": {
    "A": "<p>Distance and speed alone do not determine rest mass.</p>",
    "B": "<p>At relativistic speed, proper lifetime is shorter by <i>γ</i>.</p>",
@@ -122,7 +122,7 @@ Feynman.add('1-05', 'answers', {
  "MCQ-13": {
   "answer": "D",
   "page": 5,
-  "why": "<p>Time dilation gives <i>t<sub>lab</sub>=γτ</i> for the moving particle, so <i>τ=t<sub>lab</sub>/γ</i>.</p>",
+  "why": "<p>The production and decay events occur at one point in the particle's rest frame. Its clock measures the proper lifetime <span class=\"fl-inline\">\\tau</span>. The laboratory measures a longer interval for a moving particle.</p><span class=\"fl-display\">t_{\\rm lab}=\\gamma\\tau</span><span class=\"fl-display\">\\tau=t_{\\rm lab}\\sqrt{1-v^2/c^2}.</span><p>For <span class=\"fl-inline\">\\gamma=2</span> the proper lifetime is half the lab value.</p>",
   "other": {
    "A": "<p>It reverses the relation and would make proper time longer.</p>",
    "B": "<p>Adding <i>L/c</i> has no basis in Lorentz kinematics.</p>",
@@ -282,7 +282,7 @@ Feynman.add('1-05', 'answers', {
  "MCQ-29": {
   "answer": "C",
   "page": 7,
-  "why": "<p>The pulse travels from transmitter to target and then back. The total path <i>cΔ t</i> is approximately <i>2d</i>.</p>",
+  "why": "<p>In a time <span class=\"fl-inline\">\\Delta t</span> a pulse travels <span class=\"fl-inline\">c\\Delta t</span>. With the transmitter and receiver together and a stationary reflector, the two legs have equal length.</p><span class=\"fl-display\">c\\Delta t=d+d,\\qquad d=\\frac{c\\Delta t}{2}.</span><p>The fraction of the signal reflected affects the echo strength, leaving this path-length calculation unchanged.</p>",
   "other": {
    "A": "<p>Radar waves propagate at essentially <i>c</i> in vacuum.</p>",
    "B": "<p>Echo strength affects detectability, not the geometric factor.</p>",
@@ -302,7 +302,7 @@ Feynman.add('1-05', 'answers', {
  "MCQ-31": {
   "answer": "D",
   "page": 8,
-  "why": "<p>For a distant target, <i>tanθ≈θ</i>, so triangle geometry gives <i>d≈ b/θ</i>. A smaller shift implies a larger distance.</p>",
+  "why": "<p>Use the perpendicular baseline as the side opposite the measured angle. The sight-line distance along the adjacent side then satisfies</p><span class=\"fl-display\">\\tan\\theta=\\frac{b}{d},\\qquad d\\simeq\\frac{b}{\\theta}.</span><p>This approximation requires a small angle expressed in radians. Halving that angle doubles the inferred distance.</p>",
   "other": {
    "A": "<p>It predicts distance decreases as parallax decreases and has the wrong geometry.</p>",
    "B": "<p>Its dimensions are inverse length.</p>",
@@ -342,7 +342,7 @@ Feynman.add('1-05', 'answers', {
  "MCQ-35": {
   "answer": "C",
   "page": 8,
-  "why": "<p>Since <i>F∝1/d<sup>2</sup></i>, reducing flux by <i>9</i> increases distance by <i>√(9)=3</i>.</p>",
+  "why": "<p>With fixed luminosity, the ratio of fluxes is the inverse ratio of the squared distances. Solve for the positive distance.</p><span class=\"fl-display\">\\frac{F'}{F}=\\frac{d^2}{d'^2}=\\frac19</span><span class=\"fl-display\">d'=d\\sqrt{9}=3d.</span><p>At that distance the same light spreads over nine times the area.</p>",
   "other": {
    "A": "<p>It forgets the square root.</p>",
    "B": "<p>It reverses the direction: smaller flux means greater distance.</p>",
@@ -432,7 +432,7 @@ Feynman.add('1-05', 'answers', {
  "MCQ-44": {
   "answer": "D",
   "page": 9,
-  "why": "<p>Rearranging first-order Bragg's law gives <i>d=λ/(2sinθ)</i>, the relevant lattice-plane spacing.</p>",
+  "why": "<p>Rays scattered by neighboring lattice planes have a path difference <span class=\"fl-inline\">2d\\sin\\theta</span>, with <span class=\"fl-inline\">\\theta</span> measured from the planes. At the first maximum this equals one wavelength.</p><span class=\"fl-display\">d=\\frac{\\lambda}{2\\sin\\theta}.</span><p>This probes the repeat spacing of the planes. An atomic radius would require additional information about the structure.</p>",
   "other": {
    "A": "<p>No decay measurement appears in the equation.</p>",
    "B": "<p>The angle is an internal diffraction angle, not astronomical parallax.</p>",
@@ -462,7 +462,7 @@ Feynman.add('1-05', 'answers', {
  "MCQ-47": {
   "answer": "D",
   "page": 10,
-  "why": "<p>From <i>r=√(σ/π)</i>, multiplying <i>σ</i> by <i>4</i> multiplies <i>r</i> by <i>√(4)=2</i>.</p>",
+  "why": "<p>Define the equivalent radius by equating the measured cross section to a disk area, <span class=\"fl-inline\">\\sigma=\\pi r^2</span>. Compare the two inferred radii.</p><span class=\"fl-display\">\\frac{r'}{r}=\\sqrt{\\frac{\\sigma'}{\\sigma}}=\\sqrt4=2.</span><p>The result describes an effective interaction area even for a target with no sharply defined surface.</p>",
   "other": {
    "A": "<p>It reverses the change and omits the square root.</p>",
    "B": "<p>It treats radius as directly proportional to area.</p>",
@@ -482,7 +482,7 @@ Feynman.add('1-05', 'answers', {
  "MCQ-49": {
   "answer": "B",
   "page": 10,
-  "why": "<p>Lorentz transformations allow different frames to assign different spatial and temporal separations while preserving <i>c<sup>2</sup>Δ t<sup>2</sup>-Δ x<sup>2</sup></i> for the same pair of events.</p>",
+  "why": "<p>Label the same two events in both frames. For motion along one axis the Lorentz transformation preserves</p><span class=\"fl-display\">c^2\\Delta t'^2-\\Delta x'^2</span><span class=\"fl-display\">=c^2\\Delta t^2-\\Delta x^2.</span><p>For a light pulse the difference is zero in either frame, even when the observers assign different travel times.</p>",
   "other": {
    "A": "<p>Separate space and time components are frame-dependent.</p>",
    "C": "<p>Relativity provides invariant structure and precise transformations.</p>",
