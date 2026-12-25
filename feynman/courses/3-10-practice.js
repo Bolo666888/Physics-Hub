@@ -3,24 +3,26 @@ Feynman.add('3-10', 'practice', {
   {
    "id": "MCQ-01",
    "page": 4,
-   "prompt": "<p>For a two-center electronic coupling <i>-J</i> with <i>J&gt;0</i>, which orbital is lower?</p>",
+   "prompt": "<p>Two equivalent orthonormal center states have diagonal energy <span class=\"fl-inline\">\\alpha</span> and real coupling <span class=\"fl-inline\">-J</span> with <span class=\"fl-inline\">J&gt;0</span>. Which orbital lies lower?</p>",
    "choices": [
-    "The antisymmetric combination with energy <i>α-J</i>. despite its nodal symmetry.",
+    "The antisymmetric combination with electronic energy <span class=\"fl-inline\">\\alpha-J</span>.",
     "Either localized orbital with energy <i>α-2J</i>.",
     "Both combinations remain degenerate for nonzero <i>J</i>.",
     "The symmetric combination with electronic energy <i>α-J</i>."
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-02",
    "page": 4,
-   "prompt": "<p>What condition demonstrates a stable molecular-ion bond?</p>",
+   "prompt": "<p>At the level of the total molecular-ion potential curve, what indicates a stable equilibrium against small displacements and separation?</p>",
    "choices": [
     "A minimum of the complete energy curve below the dissociation limit.",
     "A negative off-diagonal matrix element by itself.",
     "Any finite electron density between protons.",
     "A proton-proton repulsion that grows without bound."
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-03",
@@ -31,29 +33,32 @@ Feynman.add('3-10', 'practice', {
     "It approaches the proton rest energy.",
     "It remains exactly <i>2J(0)</i>.",
     "It tends to zero as orbital overlap and coupling vanish."
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-04",
    "page": 4,
-   "prompt": "<p>What range is associated with exchange of mass <i>m</i>?</p>",
+   "prompt": "<p>In a static Yukawa potential produced by exchange of a particle of mass <span class=\"fl-inline\">m&gt;0</span>, what is the exponential decay length?</p>",
    "choices": [
     "<i>λ=</i>ℏ<i>/(mc)</i>",
     "<i>λ=mc/</i>ℏ",
     "<i>λ=</i>ℏ <i>c/m<sup>2</sup></i>",
     "<i>λ=m/</i>ℏ <i>c</i>"
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-05",
    "page": 5,
    "prompt": "<p>Which factor characterizes the historical Yukawa large-distance form?</p>",
    "choices": [
-    "<i>e<sup>+R/λ</sup>/R</i>",
-    "<i>e<sup>−R/λ</sup>/R</i>",
+    "<span class=\"fl-inline\">e^{R/\\lambda}/R</span>",
+    "<span class=\"fl-inline\">e^{-R/\\lambda}/R</span>",
     "<i>R<sup>2</sup></i> with no decay",
     "<i>cos(R/λ)</i> with constant magnitude"
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-06",
@@ -278,24 +283,26 @@ Feynman.add('3-10', 'practice', {
   {
    "id": "MCQ-26",
    "page": 9,
-   "prompt": "<p>The sign convention for <i>|R</i>⟩ is reversed. Which quantity is invariant?</p>",
+   "prompt": "<p>The right localized basis ket in a two-center molecular ion is replaced by <span class=\"fl-inline\">-|R\\rangle</span>. Which physical prediction remains invariant?</p>",
    "choices": [
     "The lower and upper energies exchange.",
     "The splitting disappears.",
     "Only one localized-center energy stays invariant.",
     "The bonding and antibonding energy spectrum."
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-27",
    "page": 9,
-   "prompt": "<p>The minimum lies above the separated-atom energy. What is the conclusion?</p>",
+   "prompt": "<p>A local minimum of the total molecular-ion energy lies above the separated-fragment energy. What can be inferred about this minimum?</p>",
    "choices": [
     "It is automatically the stable ground-state bond.",
     "It is at best a metastable feature, not a stable bound ground state against dissociation.",
     "The dissociation limit becomes irrelevant.",
     "Proton repulsion may be omitted once a local minimum appears."
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-28",
@@ -306,7 +313,8 @@ Feynman.add('3-10', 'practice', {
     "It stays exactly zero until the protons coincide.",
     "Overlap and bonding-antibonding splitting increase.",
     "It becomes independent of orbital overlap."
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-29",
@@ -317,18 +325,20 @@ Feynman.add('3-10', 'practice', {
     "It halves.",
     "It remains fixed.",
     "It decreases by a factor of four."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-30",
    "page": 10,
-   "prompt": "<p>Take the mediator mass toward zero. What qualitative form remains?</p>",
+   "prompt": "<p>At fixed coupling and separation <span class=\"fl-inline\">R&gt;0</span>, take the mediator mass to zero in a Yukawa potential. What remains?</p>",
    "choices": [
     "The exponential suppression disappears, leaving a long-range <i>1/R</i>-type behavior.",
     "The exponential becomes stronger and the force shorter ranged.",
     "The potential vanishes at every nonzero distance.",
     "The form becomes <i>R<sup>2</sup></i>."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-31",

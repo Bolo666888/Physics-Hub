@@ -2,7 +2,7 @@ Feynman.add('3-10', 'answers', {
  "MCQ-01": {
   "answer": "D",
   "page": 3,
-  "why": "<p>Equal amplitudes exploit the negative off-diagonal coupling.</p>",
+  "why": "<p>In the orthonormal localized basis, the symmetric column has equal components. Each row of the matrix then gives the same factor.</p><span class=\"fl-display\">\\begin{pmatrix}\\alpha&amp;-J\\\\-J&amp;\\alpha\\end{pmatrix}\\binom11=(\\alpha-J)\\binom11.</span><p>The antisymmetric column has eigenvalue <span class=\"fl-inline\">\\alpha+J</span>, higher by <span class=\"fl-inline\">2J</span>.</p>",
   "other": {
    "A": "<p>The antisymmetric combination is <i>α+J</i>.</p>",
    "B": "<p>Localized orbitals are not eigenstates when coupling is present.</p>",
@@ -12,7 +12,7 @@ Feynman.add('3-10', 'answers', {
  "MCQ-02": {
   "answer": "A",
   "page": 3,
-  "why": "<p>Binding requires energetic stability against separation and a restoring minimum.</p>",
+  "why": "<p>Add the nuclear repulsion to the lower electronic energy to obtain the full potential curve <span class=\"fl-inline\">U(R)</span>. At a regular stable minimum <span class=\"fl-inline\">U'(R_e)=0</span> and <span class=\"fl-inline\">U''(R_e)&gt;0</span>. For binding the minimum must lie below the separated fragments. For a quantum vibrational state also check that its energy is below threshold.</p>",
   "other": {
    "B": "<p>Coupling alone omits competing terms.</p>",
    "C": "<p>Density is suggestive but not a sufficient energy test.</p>",
@@ -22,7 +22,7 @@ Feynman.add('3-10', 'answers', {
  "MCQ-03": {
   "answer": "D",
   "page": 3,
-  "why": "<p>Separated centers no longer support appreciable tunneling overlap.</p>",
+  "why": "<p>For equivalent centers <span class=\"fl-inline\">E_{\\rm upper}-E_{\\rm lower}=2|J(R)|</span>. As separation becomes large the localized tails overlap less, the coupling vanishes and the two electronic energies approach the same isolated-center value.</p>",
   "other": {
    "A": "<p>This reverses the overlap trend.</p>",
    "B": "<p>Rest energy is unrelated to the splitting.</p>",
@@ -32,7 +32,7 @@ Feynman.add('3-10', 'answers', {
  "MCQ-04": {
   "answer": "A",
   "page": 4,
-  "why": "<p>The reduced Compton wavelength supplies the spatial decay scale.</p>",
+  "why": "<p>In the static massive-field equation the inverse length is <span class=\"fl-inline\">\\kappa=mc/\\hbar</span>. The radial solution contains <span class=\"fl-inline\">e^{-\\kappa R}</span>, which falls by a factor <span class=\"fl-inline\">e</span> over <span class=\"fl-inline\">\\lambda=1/\\kappa=\\hbar/(mc)</span>.</p>",
   "other": {
    "B": "<p>This has inverse-length units.</p>",
    "C": "<p>This has incorrect mass dependence and dimensions.</p>",
@@ -42,7 +42,7 @@ Feynman.add('3-10', 'answers', {
  "MCQ-05": {
   "answer": "B",
   "page": 4,
-  "why": "<p>Massive propagation produces exponential spatial suppression with geometric dilution.</p>",
+  "why": "<p>Outside a point source the radial equation reduces to <span class=\"fl-inline\">(RV)''=(RV)/\\lambda^2</span>. Requiring the solution to decay at infinity selects <span class=\"fl-inline\">RV\\propto e^{-R/\\lambda}</span>. Dividing by <span class=\"fl-inline\">R</span> restores the three-dimensional geometric factor.</p>",
   "other": {
    "A": "<p>The interaction would diverge at large distance.</p>",
    "C": "<p>This is long-range growth, not finite range.</p>",
@@ -252,17 +252,17 @@ Feynman.add('3-10', 'answers', {
  "MCQ-26": {
   "answer": "D",
   "page": 12,
-  "why": "<p>A basis rephasing changes matrix signs but not eigenvalues.</p>",
+  "why": "<p>Replacing <span class=\"fl-inline\">|R\\rangle</span> by <span class=\"fl-inline\">-|R\\rangle</span> reverses the displayed coupling sign and the right component of each column. The characteristic equation <span class=\"fl-inline\">(E-\\alpha)^2=|J|^2</span> and both physical energies are unchanged.</p>",
   "other": {
    "A": "<p>A basis rephasing cannot change eigenvalue ordering.</p>",
    "B": "<p>The physical coupling remains.</p>",
-   "C": "<p>Both energy branches are invariant.</p>"
+   "C": "<p>Rephasing leaves both diagonal expectations unchanged. Neither center acquires a new local energy.</p>"
   }
  },
  "MCQ-27": {
   "answer": "B",
   "page": 12,
-  "why": "<p>The dissociation comparison is decisive.</p>",
+  "why": "<p>The well depth relative to dissociation is <span class=\"fl-inline\">D_e=U(\\infty)-U(R_e)</span>. A negative value puts the local minimum above the continuum threshold. A barrier might delay escape, but separation is energetically allowed.</p>",
   "other": {
    "A": "<p>A minimum above threshold is not globally bound.</p>",
    "C": "<p>Dissociation comparison is essential.</p>",
@@ -272,7 +272,7 @@ Feynman.add('3-10', 'answers', {
  "MCQ-28": {
   "answer": "C",
   "page": 13,
-  "why": "<p>Coupling grows from its exponentially small large-distance value.</p>",
+  "why": "<p>Initially the decaying orbital tails barely meet. Bringing the nuclei closer increases the overlap and typically increases <span class=\"fl-inline\">|J(R)|</span>, opening the gap <span class=\"fl-inline\">2|J(R)|</span>. At shorter distances nuclear repulsion must also enter the binding calculation.</p>",
   "other": {
    "A": "<p>Closer centers increase overlap from the separated limit.</p>",
    "B": "<p>Coupling becomes nonzero continuously.</p>",
@@ -282,7 +282,7 @@ Feynman.add('3-10', 'answers', {
  "MCQ-29": {
   "answer": "B",
   "page": 13,
-  "why": "<p>Range is inversely proportional to mass.</p>",
+  "why": "<p>The range is the inverse of the exponential decay constant <span class=\"fl-inline\">mc/\\hbar</span>. Doubling <span class=\"fl-inline\">m</span> doubles that constant, so <span class=\"fl-inline\">\\lambda(2m)=\\lambda(m)/2</span> at fixed <span class=\"fl-inline\">\\hbar</span> and <span class=\"fl-inline\">c</span>.</p>",
   "other": {
    "A": "<p>Range is inverse to mass.</p>",
    "C": "<p>Mediator mass sets the range.</p>",
@@ -292,7 +292,7 @@ Feynman.add('3-10', 'answers', {
  "MCQ-30": {
   "answer": "A",
   "page": 14,
-  "why": "<p>Then <i>λ→∞</i>.</p>",
+  "why": "<p>At fixed nonzero separation, <span class=\"fl-inline\">R/\\lambda=mcR/\\hbar\\to0</span> as <span class=\"fl-inline\">m\\to0</span>. The exponential tends to one. For fixed coupling the potential therefore approaches an inverse-distance form.</p>",
   "other": {
    "B": "<p>Massless exchange removes exponential screening.</p>",
    "C": "<p>The long-range amplitude need not vanish.</p>",
