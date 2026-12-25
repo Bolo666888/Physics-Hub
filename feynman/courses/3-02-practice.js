@@ -197,88 +197,96 @@ Feynman.add('3-02', 'practice', {
    "page": 9,
    "prompt": "<p>A bound state has time-dependent phase but a time-independent probability density. Which interpretation of an energy level is consistent with both facts?</p>",
    "choices": [
-    "An energy level is a circular track with a definite electron position and velocity at every instant.",
-    "An energy level is a Hamiltonian eigenvalue; its eigenstate acquires a common time phase while its stationary probabilities remain fixed.",
-    "Stationary means the ket has no time-dependent phase and the Hamiltonian acts as zero, within the approximation named in the question.",
-    "Every real energy is allowed; boundary conditions affect only line intensity and never select eigenvalues, for the complete recorded event in this run."
-   ]
+    "A stationary density requires zero energy.",
+    "An energy eigenvalue fixes the rate of a common phase while fixed-basis probabilities stay constant.",
+    "The density must oscillate at the same frequency as the complex amplitude.",
+    "A stationary state cannot satisfy a time-dependent wave equation."
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-18",
    "page": 9,
-   "prompt": "<p>For a transition from <i>i</i> to <i>f</i>, which convention distinguishes signed Bohr frequency from the positive frequency of an emitted photon?</p>",
+   "prompt": "<p>Define <span class=\"fl-inline\">\\omega_{fi}</span> using final minus initial energy. Which pairing correctly describes emission of one photon from a transition with <span class=\"fl-inline\">E_i&gt;E_f</span>, neglecting recoil?</p>",
    "choices": [
-    "<i>H|n</i>⟩<i>=E<sub>n</sub>|n</i>⟩<i>, |n,t</i>⟩<i>=</i><span class=\"fl-inline\">e^{-iE_n t/\\hbar}</span><i>|n</i>⟩<i>, ω<sub>fi</sub><sup>signed</sup>=(E<sub>f</sub>-E<sub>i</sub>)/(</i>ℏ<i>)</i>",
-    "For Energy levels, square each route separately, add those probabilities, and attach an arbitrary phase only after the addition.",
-    "Treat every relative phase in Energy levels as one unobservable global phase and delete all cross terms from the prediction.",
-    "Replace the prepared Energy levels state by simultaneous sharp classical values for every quantity, regardless of the apparatus, under the stated preparation and detector settings."
-   ]
+    "<span class=\"fl-inline\">\\omega_{fi}=(E_f-E_i)/\\hbar</span>, <span class=\"fl-inline\">\\omega_\\gamma=-\\omega_{fi}</span>",
+    "<span class=\"fl-inline\">\\omega_{fi}=(E_i-E_f)/\\hbar</span>, <span class=\"fl-inline\">\\omega_\\gamma=\\omega_{fi}</span>",
+    "<span class=\"fl-inline\">\\omega_{fi}=(E_f-E_i)/\\hbar</span>, <span class=\"fl-inline\">\\omega_\\gamma=\\omega_{fi}</span>",
+    "<span class=\"fl-inline\">\\omega_{fi}=(E_i+E_f)/\\hbar</span>, <span class=\"fl-inline\">\\omega_\\gamma=\\omega_{fi}</span>"
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-19",
    "page": 9,
-   "prompt": "<p>Why do boundary conditions select discrete bound energies while a single energy eigenstate keeps stationary measurement probabilities?</p>",
+   "prompt": "<p>In a one-dimensional infinite square well, why are the stationary energies discrete while the density of a single eigenstate is independent of time?</p>",
    "choices": [
-    "In Energy levels, convert every branch to a probability before deciding whether the apparatus leaves the alternatives distinguishable.",
-    "Apply the Hamiltonian to candidate spatial states and enforce boundary conditions, within the approximation named in the question.",
-    "Delete the complex conjugate in the Energy levels absolute square so that no two phase signs can cancel.",
-    "Infer the unmeasured Energy levels result from the outcome a different, incompatible apparatus would have recorded."
-   ]
+    "The particle must remain at one fixed position for each energy.",
+    "The walls select allowed spatial modes and each energy eigenstate acquires a common phase.",
+    "The time phase is fixed to one at every instant.",
+    "Squaring any superposition removes all differences of energy."
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-20",
    "page": 9,
-   "prompt": "<p>An atom falls from <i>E<sub>i</sub>=5.0 eV</i> to <i>E<sub>f</sub>=2.0 eV</i>. With the signed convention <i>ω<sub>fi</sub>=(E<sub>f</sub>-E<sub>i</sub>)/</i>ℏ, which pair is correct?</p>",
+   "prompt": "<p>An atom falls from <span class=\"fl-inline\">5.0\\,\\mathrm{eV}</span> to <span class=\"fl-inline\">2.0\\,\\mathrm{eV}</span>. Neglect recoil and use <span class=\"fl-inline\">\\omega_{fi}=(E_f-E_i)/\\hbar</span>. Which pair gives <span class=\"fl-inline\">(\\hbar\\omega_{fi},E_\\gamma)</span> in electronvolts?</p>",
    "choices": [
-    "<i>ω<sub>fi</sub>=+3.0 eV/</i>ℏ and <i>E<sub>γ</sub>=-3.0 eV</i>.",
-    "<i>ω<sub>fi</sub>=-3.0 eV/</i>ℏ and <i>E<sub>γ</sub>=+3.0 eV=-</i>ℏ<i>ω<sub>fi</sub></i>.",
-    "<i>ω<sub>fi</sub>=-3.0 eV/</i>ℏ and <i>E<sub>γ</sub>=-3.0 eV</i>.",
-    "<i>ω<sub>fi</sub>=+3.0 eV/</i>ℏ and <i>E<sub>γ</sub>=+3.0 eV</i>."
-   ]
+    "<span class=\"fl-inline\">(+3.0,+3.0)</span>",
+    "<span class=\"fl-inline\">(-3.0,+3.0)</span>",
+    "<span class=\"fl-inline\">(-3.0,-3.0)</span>",
+    "<span class=\"fl-inline\">(-7.0,+7.0)</span>"
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-21",
    "page": 10,
    "prompt": "<p>Two apparatus choices reveal interference or path information for the same source. Which philosophical conclusion remains closest to the operational evidence?</p>",
    "choices": [
-    "The Philosophical implications detector uncovers one pre-existing classical route, so changing the measurement leaves that route and every count unchanged, for this experiment's declared coherent alternatives.",
-    "All alternatives in Philosophical implications are exclusive ordinary events, so their probabilities must be added before any relative phase is retained, within the approximation named in the question.",
-    "The Philosophical implications relation is only notation and cannot be tested through the stated application: Careful separation of formal prediction, operational statement, and interpretation improves reasoning about quantum information.",
-    "Quantum theory is objective in the sense that a fully specified preparation and apparatus give reproducible statistical predictions, under the stated preparation and detector settings."
-   ]
+    "Path information and full interference must always coexist in the same unsorted data.",
+    "Observers can choose the individual detector outcomes by reading the controls.",
+    "The source alone fixes every measured distribution independently of the apparatus.",
+    "A specified preparation and measurement give reproducible statistical predictions."
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-22",
    "page": 10,
-   "prompt": "<p>A preparation <i>P</i> and measurement <i>M</i> define outcomes <i>a</i>. Which relation expresses the objective statistical prediction without adding a classical trajectory?</p>",
+   "prompt": "<p>For a normalized pure preparation <span class=\"fl-inline\">|\\psi\\rangle</span> and an exhaustive projective measurement in an orthonormal basis <span class=\"fl-inline\">|a\\rangle</span>, which expression predicts the probability of outcome <span class=\"fl-inline\">a</span>?</p>",
    "choices": [
-    "<i>P(a|P,M)=|</i>⟨ <i>a|ψ<sub>P</sub></i>⟩<i>|<sup>2</sup>, Σ<sub>a</sub> P(a|P,M)=1</i>",
-    "For Philosophical implications, square each route separately, add those probabilities, and attach an arbitrary phase only after the addition, within the approximation named in the question.",
-    "Treat every relative phase in Philosophical implications as one unobservable global phase and delete all cross terms from the prediction.",
-    "Replace the prepared Philosophical implications state by simultaneous sharp classical values for every quantity, regardless of the apparatus, under the stated preparation and detector settings."
-   ]
+    "<span class=\"fl-inline\">|\\langle a|\\psi\\rangle|^2</span>",
+    "<span class=\"fl-inline\">\\langle a|\\psi\\rangle</span>",
+    "<span class=\"fl-inline\">\\operatorname{Re}\\langle a|\\psi\\rangle</span>",
+    "<span class=\"fl-inline\">|\\langle a|\\psi\\rangle|</span> for all states"
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-23",
    "page": 10,
-   "prompt": "<p>The both-open two-slit distribution violates ordinary exclusive-path addition. Which methodological inference about unmeasured constructs is warranted?</p>",
+   "prompt": "<p>With unchanged individual route amplitudes, the both-open distribution contradicts the sum of two exclusive route contributions. What conclusion is supported by this observation?</p>",
    "choices": [
-    "In Philosophical implications, convert every branch to a probability before deciding whether the apparatus leaves the alternatives distinguishable.",
-    "The two-slit experiment shows that assigning ordinary exclusive probabilities to unmeasured paths fails when interference is observed.",
-    "Delete the complex conjugate in the Philosophical implications absolute square so that no two phase signs can cancel.",
-    "Infer the unmeasured Philosophical implications result from the outcome a different, incompatible apparatus would have recorded."
-   ]
+    "Every description with any unobserved variable is excluded by this observation alone.",
+    "The tested exclusive-path mixture fails for the unmarked coherent experiment.",
+    "A route measurement would necessarily leave the pattern unchanged.",
+    "Ordinary probability addition fails even for different recorded detector bins."
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-24",
    "page": 11,
    "prompt": "<p>A chaotic classical pendulum and an ideal quantum measurement are both hard to predict event by event. Which check distinguishes practical classical uncertainty from quantum outcome probabilities?</p>",
    "choices": [
-    "All predicted outcome probabilities must normalize and agree across equivalent representations, for the complete recorded event in this run.",
-    "Accept a negative final probability in Philosophical implications whenever one interference contribution is negative, under the stated preparation and detector settings.",
-    "Require a common phase multiplying the full Philosophical implications state to change the detector count, for this experiment's declared coherent alternatives.",
-    "Validate the Philosophical implications expression by algebraic complexity alone, without using this physical check: All predicted outcome probabilities must normalize and agree across equivalent representations."
-   ]
+    "Test whether the complete model state gives a unique outcome or a nontrivial distribution for the specified measurement.",
+    "Test only whether a histogram sums to one.",
+    "Look for any sensitivity to the settings of the apparatus.",
+    "Check whether a sequence of outcomes looks irregular."
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-25",

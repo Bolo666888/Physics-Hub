@@ -162,42 +162,82 @@ Feynman.add('3-02', 'answers', {
  "MCQ-17": {
   "answer": "B",
   "page": 15,
-  "why": "<p>Time evolution of one eigenstate changes only a global phase, so a level need not be a classical orbit or a frozen ket. In this item, that rule applies to Energy levels because the complete event and the stated apparatus condition match the model rather than a different measurement arrangement.</p><p>Adding a constant to every energy changes only one global time phase and leaves transition frequencies unchanged. Downward transitions emit positive photon energy; upward transitions require absorption. Bound levels approach a continuum threshold as ionization is approached.</p>"
+  "why": "<p>An eigenstate of a time-independent Hamiltonian satisfies <span class=\"fl-inline\">H|n\\rangle=E_n|n\\rangle</span>. In the usual Schrödinger convention its evolution is</p><span class=\"fl-display\">|n,t\\rangle=e^{-iE_nt/\\hbar}|n\\rangle.</span><p>Every projection onto a fixed measurement basis acquires the same phase. Its absolute square is unchanged, even when <span class=\"fl-inline\">E_n</span> is nonzero.</p>",
+  "other": {
+   "A": "<p>Adding a constant to the Hamiltonian shifts the energy reference without changing the stationary probabilities.</p>",
+   "C": "<p>The time-dependent unit phase cancels against its complex conjugate in the density.</p>",
+   "D": "<p>The phase evolution is itself a solution of the time-dependent Schrödinger equation.</p>"
+  }
  },
  "MCQ-18": {
   "answer": "A",
   "page": 16,
-  "why": "<p>The relation follows from the section's declared preparation and reasoning: Apply the Hamiltonian to candidate spatial states and enforce boundary conditions. Only certain eigenvalues admit acceptable bound-state solutions. For one energy state, time evolution contributes one global phase and leaves every stationary probability unchanged. For a superposition, each component accumulates a different phase, so observables that couple them can oscillate at the magnitude <i>|E<sub>m</sub>-E<sub>n</sub>|/</i>ℏ. Define the signed Bohr frequency by <i>ω<sub>fi</sub><sup>signed</sup>=(E<sub>f</sub>-E<sub>i</sub>)/</i>ℏ. A real photon frequency is positive: absorption has <i>ω<sub>γ</sub>=(E<sub>f</sub>-E<sub>i</sub>)/</i>ℏ when <i>E<sub>f</sub>&gt;E<sub>i</sub></i>, while downward emission has <i>ω<sub>γ</sub>=(E<sub>i</sub>-E<sub>f</sub>)/</i>ℏ. In this item, that rule applies to Energy levels because the complete event and the stated apparatus condition match the model rather than a different measurement arrangement.</p><p>Adding a constant to every energy changes only one global time phase and leaves transition frequencies unchanged. Downward transitions emit positive photon energy; upward transitions require absorption. Bound levels approach a continuum threshold as ionization is approached.</p>"
+  "why": "<p>For emission, <span class=\"fl-inline\">E_i&gt;E_f</span>. With the stated ordering the signed level frequency is negative. Energy conservation, neglecting recoil, gives</p><span class=\"fl-display\">\\omega_{fi}=\\frac{E_f-E_i}{\\hbar}&lt;0,\\qquad \\omega_\\gamma=\\frac{E_i-E_f}{\\hbar}=-\\omega_{fi}.</span><p>The photon frequency is positive even though the atom’s energy change is negative.</p>",
+  "other": {
+   "B": "<p>This yields the right photon frequency but reverses the specified order of levels in the signed frequency.</p>",
+   "C": "<p>This would assign a negative energy to the emitted photon.</p>",
+   "D": "<p>A shift of the energy zero would change the sum of the levels and leave the observed transition untouched.</p>"
+  }
  },
  "MCQ-19": {
   "answer": "B",
   "page": 16,
-  "why": "<p>Apply the Hamiltonian to candidate spatial states and enforce boundary conditions. Only certain eigenvalues admit acceptable bound-state solutions. For one energy state, time evolution contributes one global phase and leaves every stationary probability unchanged. For a superposition, each component accumulates a different phase, so observables that couple them can oscillate at the magnitude <i>|E<sub>m</sub>-E<sub>n</sub>|/</i>ℏ. Define the signed Bohr frequency by <i>ω<sub>fi</sub><sup>signed</sup>=(E<sub>f</sub>-E<sub>i</sub>)/</i>ℏ. A real photon frequency is positive: absorption has <i>ω<sub>γ</sub>=(E<sub>f</sub>-E<sub>i</sub>)/</i>ℏ when <i>E<sub>f</sub>&gt;E<sub>i</sub></i>, while downward emission has <i>ω<sub>γ</sub>=(E<sub>i</sub>-E<sub>f</sub>)/</i>ℏ. In this item, that rule applies to Energy levels because the complete event and the stated apparatus condition match the model rather than a different measurement arrangement.</p><p>Adding a constant to every energy changes only one global time phase and leaves transition frequencies unchanged. Downward transitions emit positive photon energy; upward transitions require absorption. Bound levels approach a continuum threshold as ionization is approached.</p>"
+  "why": "<p>For a particle in a rigid box <span class=\"fl-inline\">0&lt;x&lt;L</span>, the first wall removes the cosine solution. The second requires <span class=\"fl-inline\">\\sin(kL)=0</span>, so <span class=\"fl-inline\">k_n=n\\pi/L</span> for positive integers <span class=\"fl-inline\">n</span>. This selects discrete energies <span class=\"fl-inline\">E_n=\\hbar^2k_n^2/(2m)</span>. The time phase multiplies the whole eigenfunction, leaving its density fixed.</p>",
+  "other": {
+   "A": "<p>A single standing-wave mode generally has probability spread over the well.</p>",
+   "C": "<p>The phase can rotate continuously while retaining unit magnitude.</p>",
+   "D": "<p>Different energies in a superposition usually generate time-dependent cross terms.</p>"
+  }
  },
  "MCQ-20": {
   "answer": "B",
   "page": 17,
-  "why": "<p>The signed Bohr frequency records the downward direction, while the emitted photon carries the positive 3.0 eV lost by the atom. In this item, that rule applies to Energy levels because the complete event and the stated apparatus condition match the model rather than a different measurement arrangement.</p><p>Adding a constant to every energy changes only one global time phase and leaves transition frequencies unchanged. Downward transitions emit positive photon energy; upward transitions require absorption. Bound levels approach a continuum threshold as ionization is approached.</p>"
+  "why": "<p>Subtract the initial energy from the final energy to obtain <span class=\"fl-inline\">2.0-5.0=-3.0\\,\\mathrm{eV}</span>. The atom loses this amount and a photon carries away its positive magnitude.</p><span class=\"fl-display\">\\omega_{fi}=\\frac{-3.0\\,\\mathrm{eV}}{\\hbar},\\qquad E_\\gamma=+3.0\\,\\mathrm{eV}.</span><p>The check <span class=\"fl-inline\">E_f+E_\\gamma=E_i</span> closes the energy balance with recoil neglected.</p>",
+  "other": {
+   "A": "<p>The signed energy change of the atom is negative because its final energy is lower.</p>",
+   "C": "<p>Both the atom and the photon would lose energy in this accounting.</p>",
+   "D": "<p>The photon carries the level difference, not the sum of the two level energies.</p>"
+  }
  },
  "MCQ-21": {
   "answer": "D",
   "page": 18,
-  "why": "<p>The two-slit experiment shows that assigning ordinary exclusive probabilities to unmeasured paths fails when interference is observed. Path detection changes the physical arrangement by creating distinguishable records. The uncertainty and complementarity lessons concern which statistical distributions can be jointly prepared or revealed. None of these data requires treating consciousness as a dynamical variable. At the same time, the operational rules alone do not dictate one metaphysical account of the state, collapse, branching, or hidden variables. Interpretive proposals must reproduce the same experiments and can be distinguished only if they produce different testable predictions. In this item, that rule applies to Philosophical implications because the complete event and the stated apparatus condition match the model rather than a different measurement arrangement.</p><p>All predicted outcome probabilities must normalize and agree across equivalent representations. No-signalling checks prevent local choice of measurement from controlling a distant marginal distribution. Classical behavior should be recovered under suitable coarse graining or decoherence.</p>"
+  "why": "<p>Fix the source and compare many trials under each detector arrangement. An unmarked apparatus can show a phase-sensitive cross term. A path marker with orthogonal records removes that term from unsorted data. Each apparatus yields reproducible statistics, and the two experiments need not have the same distribution.</p>",
+  "other": {
+   "A": "<p>Distinguishable records reduce the contribution from interference. Complete path marking can eliminate it.</p>",
+   "B": "<p>Choosing which property to measure changes the predicted statistics and need not fix the event obtained on one trial.</p>",
+   "C": "<p>Different detector arrangements can implement incompatible measurements on the same preparation.</p>"
+  }
  },
  "MCQ-22": {
   "answer": "A",
   "page": 19,
-  "why": "<p>The relation follows from the section's declared preparation and reasoning: The two-slit experiment shows that assigning ordinary exclusive probabilities to unmeasured paths fails when interference is observed. Path detection changes the physical arrangement by creating distinguishable records. The uncertainty and complementarity lessons concern which statistical distributions can be jointly prepared or revealed. None of these data requires treating consciousness as a dynamical variable. At the same time, the operational rules alone do not dictate one metaphysical account of the state, collapse, branching, or hidden variables. Interpretive proposals must reproduce the same experiments and can be distinguished only if they produce different testable predictions. In this item, that rule applies to Philosophical implications because the complete event and the stated apparatus condition match the model rather than a different measurement arrangement.</p><p>All predicted outcome probabilities must normalize and agree across equivalent representations. No-signalling checks prevent local choice of measurement from controlling a distant marginal distribution. Classical behavior should be recovered under suitable coarse graining or decoherence.</p>"
+  "why": "<p>A fixed preparation supplies <span class=\"fl-inline\">|\\psi\\rangle</span> and the projective measurement supplies an orthonormal basis <span class=\"fl-inline\">|a\\rangle</span>. Completeness ensures normalization,</p><span class=\"fl-display\">\\sum_a|\\langle a|\\psi\\rangle|^2=\\langle\\psi|\\left(\\sum_a|a\\rangle\\langle a|\\right)|\\psi\\rangle=1.</span><p>The resulting probabilities refer to that chosen detector and state. No intermediate classical route is required.</p>",
+  "other": {
+   "B": "<p>A complex amplitude cannot in general be identified with a real frequency.</p>",
+   "C": "<p>A real part can have either sign and depends on the arbitrary global phase.</p>",
+   "D": "<p>Amplitude magnitudes generally do not sum to one. Their squares do for an orthonormal exhaustive measurement.</p>"
+  }
  },
  "MCQ-23": {
   "answer": "B",
   "page": 20,
-  "why": "<p>The two-slit experiment shows that assigning ordinary exclusive probabilities to unmeasured paths fails when interference is observed. Path detection changes the physical arrangement by creating distinguishable records. The uncertainty and complementarity lessons concern which statistical distributions can be jointly prepared or revealed. None of these data requires treating consciousness as a dynamical variable. At the same time, the operational rules alone do not dictate one metaphysical account of the state, collapse, branching, or hidden variables. Interpretive proposals must reproduce the same experiments and can be distinguished only if they produce different testable predictions. In this item, that rule applies to Philosophical implications because the complete event and the stated apparatus condition match the model rather than a different measurement arrangement.</p><p>All predicted outcome probabilities must normalize and agree across equivalent representations. No-signalling checks prevent local choice of measurement from controlling a distant marginal distribution. Classical behavior should be recovered under suitable coarse graining or decoherence.</p>"
+  "why": "<p>The exclusive mixture assumes that the two unchanged route populations can be counted independently. A dark interference fringe can have <span class=\"fl-inline\">|\\phi_1+\\phi_2|^2=0</span> even when <span class=\"fl-inline\">|\\phi_1|^2+|\\phi_2|^2&gt;0</span>. This excludes that additive prediction under the stated controls. It does not choose a unique interpretation of all quantum experiments.</p>",
+  "other": {
+   "A": "<p>Many models can differ in interpretation while reproducing the same measured cross term. This comparison tests a specific mixture rule.</p>",
+   "C": "<p>Recording the route can change the physical final states and remove interference.</p>",
+   "D": "<p>Recorded outcomes in disjoint screen bins are exclusive and their probabilities still add.</p>"
+  }
  },
  "MCQ-24": {
   "answer": "A",
   "page": 20,
-  "why": "<p>The checks test the result independently of its derivation: All predicted outcome probabilities must normalize and agree across equivalent representations. No-signalling checks prevent local choice of measurement from controlling a distant marginal distribution. Classical behavior should be recovered under suitable coarse graining or decoherence. In this item, that rule applies to Philosophical implications because the complete event and the stated apparatus condition match the model rather than a different measurement arrangement.</p><p>All predicted outcome probabilities must normalize and agree across equivalent representations. No-signalling checks prevent local choice of measurement from controlling a distant marginal distribution. Classical behavior should be recovered under suitable coarse graining or decoherence.</p>"
+  "why": "<p>Compare the predictions after specifying the model’s initial state more precisely. For a smooth deterministic pendulum equation, an exact phase-space point fixes the trajectory, although nearby trajectories may separate rapidly. For the pure state <span class=\"fl-inline\">(|0\\rangle+|1\\rangle)/\\sqrt2</span>, a measurement in that basis predicts <span class=\"fl-inline\">1/2</span> for each outcome even with an ideal preparation.</p>",
+  "other": {
+   "B": "<p>Classical and quantum probabilities both normalize. That test cannot separate the mechanisms.</p>",
+   "C": "<p>Both systems can respond to changed apparatus settings.</p>",
+   "D": "<p>Irregular records can arise from deterministic sensitivity, uncontrolled noise or quantum statistics.</p>"
+  }
  },
  "MCQ-25": {
   "answer": "A",
