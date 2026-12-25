@@ -183,7 +183,7 @@ Feynman.add('2-01', 'practice', {
   {
    "id": "MCQ-16",
    "page": 9,
-   "prompt": "<p>A student looks at magnetic field arrows around a wire and says that charged particles must follow field lines, just as in an electric field drawing. What do the arrows actually tell us?</p>",
+   "prompt": "<p>A student looks at magnetic field arrows around a wire and says that charged particles must follow the field lines. What do the arrows actually tell us?</p>",
    "choices": [
     "They specify the trajectory of a positive particle at any speed.",
     "They indicate the direction of magnetic force for any charge.",

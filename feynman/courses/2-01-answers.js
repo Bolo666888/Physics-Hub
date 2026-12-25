@@ -82,42 +82,82 @@ Feynman.add('2-01', 'answers', {
  "MCQ-09": {
   "answer": "B",
   "page": 9,
-  "why": "<p>The Lorentz force is <span class=\"fl-inline\">q(\\mathbf E+\\mathbf v\\times\\mathbf B)</span>. The cross product is perpendicular to both input vectors. The electric part is independent of velocity. Changing the sign of the charge reverses both contributions.</p>"
+  "why": "<p>The Lorentz force is <span class=\"fl-inline\">q(\\mathbf E+\\mathbf v\\times\\mathbf B)</span>. The cross product is perpendicular to both input vectors. The electric part is independent of velocity. Changing the sign of the charge reverses both contributions.</p>",
+  "other": {
+   "A": "<p>A magnetic force has zero projection on <span class=\"fl-inline\">\\mathbf B</span> because its direction follows a cross product with <span class=\"fl-inline\">\\mathbf B</span>.</p>",
+   "C": "<p>A stationary charge still experiences <span class=\"fl-inline\">q\\mathbf E</span>. A speed factor would incorrectly eliminate this force at rest.</p>",
+   "D": "<p>The same <span class=\"fl-inline\">q</span> multiplies both terms. Changing its sign reverses the entire force for the same fields and velocity.</p>"
+  }
  },
  "MCQ-10": {
   "answer": "D",
   "page": 10,
-  "why": "<p>A cross product has zero projection along either input. Thus <span class=\"fl-inline\">\\mathbf v\\times\\mathbf B</span> is perpendicular to both whenever it is nonzero. An electron has charge <span class=\"fl-inline\">-e</span>, so its magnetic force points opposite that cross product. The electric force also carries the factor <span class=\"fl-inline\">-e</span>.</p>"
+  "why": "<p>A cross product has zero projection along either input. Thus <span class=\"fl-inline\">\\mathbf v\\times\\mathbf B</span> is perpendicular to both whenever it is nonzero. An electron has charge <span class=\"fl-inline\">-e</span>, so its magnetic force points opposite that cross product. The electric force also carries the factor <span class=\"fl-inline\">-e</span>.</p>",
+  "other": {
+   "A": "<p>A nonzero cross product with <span class=\"fl-inline\">\\mathbf B</span> is perpendicular to that field. Even a negative charge cannot give the magnetic force a parallel component.</p>",
+   "B": "<p>A force along the velocity would do work. Here the magnetic force has zero dot product with the velocity.</p>",
+   "C": "<p>This is the direction for <span class=\"fl-inline\">q&gt;0</span>. Multiplying by the electron charge <span class=\"fl-inline\">-e</span> reverses it.</p>"
+  }
  },
  "MCQ-11": {
   "answer": "B",
   "page": 10,
-  "why": "<p>Mechanical power is <span class=\"fl-inline\">\\mathbf F\\cdot\\mathbf v</span>. The vector <span class=\"fl-inline\">\\mathbf v\\times\\mathbf B</span> is perpendicular to <span class=\"fl-inline\">\\mathbf v</span>, so the magnetic part of the power is zero at every instant. A nonzero perpendicular force changes the direction of momentum.</p>"
+  "why": "<p>Mechanical power is <span class=\"fl-inline\">\\mathbf F\\cdot\\mathbf v</span>. The vector <span class=\"fl-inline\">\\mathbf v\\times\\mathbf B</span> is perpendicular to <span class=\"fl-inline\">\\mathbf v</span>, so the magnetic part of the power is zero at every instant. A nonzero perpendicular force changes the direction of momentum.</p>",
+  "other": {
+   "A": "<p>At every instant <span class=\"fl-inline\">\\mathbf v\\cdot(\\mathbf v\\times\\mathbf B)=0</span>. The magnetic contribution to the rate of change of kinetic energy is zero.</p>",
+   "C": "<p>Perpendicular acceleration can curve a path without doing work, as in a circular orbit.</p>",
+   "D": "<p>Changing speed at fixed direction would need a force component parallel or antiparallel to the velocity.</p>"
+  }
  },
  "MCQ-12": {
   "answer": "D",
   "page": 11,
-  "why": "<p>On a uniform circular orbit the acceleration points toward the center and the velocity is tangent. Their dot product vanishes. The force continually redirects the particle, but its work over every arc and over the full turn is zero.</p>"
+  "why": "<p>On a uniform circular orbit the acceleration points toward the center and the velocity is tangent. Their dot product vanishes. The force continually redirects the particle, but its work over every arc and over the full turn is zero.</p>",
+  "other": {
+   "A": "<p>The work vanishes on every small arc. There are no positive and negative half-turn contributions to cancel.</p>",
+   "B": "<p>The acceleration is radial and changes the direction of the velocity. The speed stays constant.</p>",
+   "C": "<p>Without the inward force, a particle would leave the circle along the tangent by inertia.</p>"
+  }
  },
  "MCQ-13": {
   "answer": "A",
   "page": 12,
-  "why": "<p>Rotate the coordinate axes at a fixed point in the room. The thermometer reading stays the same. The components of the air velocity change together, preserving the arrow they represent. Both fields can vary with position and time.</p>"
+  "why": "<p>Rotate the coordinate axes at a fixed point in the room. The thermometer reading stays the same. The components of the air velocity change together, preserving the arrow they represent. Both fields can vary with position and time.</p>",
+  "other": {
+   "B": "<p>The three coordinates label where the measurement is made. A scalar can depend on all three coordinates.</p>",
+   "C": "<p>The temperature gradient is a separate vector field. Its direction specifies the steepest increase of the scalar temperature.</p>",
+   "D": "<p>An air speed alone is one number, but specifying velocity also requires the flow direction.</p>"
+  }
  },
  "MCQ-14": {
   "answer": "C",
   "page": 12,
-  "why": "<p>Under a rotation of the axes, the three magnetic components mix as components of one field and preserve its magnitude. Three readings of an isotropic pressure at different points are three samples of a scalar. Counting numbers alone gives no transformation law.</p>"
+  "why": "<p>Under a rotation of the axes, the three magnetic components mix as components of one field and preserve its magnitude. Three readings of an isotropic pressure at different points are three samples of a scalar. Counting numbers alone gives no transformation law.</p>",
+  "other": {
+   "A": "<p>A physical vector needs a definite rule for how its components mix when the axes turn. Three readings in a list have no such guarantee.</p>",
+   "B": "<p>Isotropic pressure is scalar. Multiplying it by an oriented area supplies a direction for the force on a surface.</p>",
+   "D": "<p>Separate measurements along three independent axes can determine all components of one magnetic field at the same event.</p>"
+  }
  },
  "MCQ-15": {
   "answer": "C",
   "page": 13,
-  "why": "<p>A field line is constructed so that its tangent agrees with <span class=\"fl-inline\">\\mathbf E</span> wherever the field is nonzero. Its starting point can be chosen freely. Drawing twice as many lines for the same field demonstrates why counting lines requires a stated convention.</p>"
+  "why": "<p>A field line is constructed so that its tangent agrees with <span class=\"fl-inline\">\\mathbf E</span> wherever the field is nonzero. Its starting point can be chosen freely. Drawing twice as many lines for the same field demonstrates why counting lines requires a stated convention.</p>",
+  "other": {
+   "A": "<p>The tangent specifies acceleration from the electric force for a positive charge. Its velocity can already point elsewhere, and inertia matters as it moves.</p>",
+   "B": "<p>The number of lines drawn per unit flux is a choice of scale. No universal amount of charge is assigned to each curve.</p>",
+   "D": "<p>A regular point with <span class=\"fl-inline\">\\mathbf E\\ne0</span> has a single field direction. Two distinct tangents there would assign it two different vectors.</p>"
+  }
  },
  "MCQ-16": {
   "answer": "C",
   "page": 14,
-  "why": "<p>The arrows indicate <span class=\"fl-inline\">\\mathbf B</span> around the wire. A moving charge responds to <span class=\"fl-inline\">q\\mathbf v\\times\\mathbf B</span>, which depends on its initial velocity. For example, motion locally along a magnetic field line gives zero magnetic force at that instant. A field line alone cannot prescribe the path.</p>"
+  "why": "<p>The arrows indicate <span class=\"fl-inline\">\\mathbf B</span> around the wire. A moving charge responds to <span class=\"fl-inline\">q\\mathbf v\\times\\mathbf B</span>, which depends on its initial velocity. For example, motion locally along a magnetic field line gives zero magnetic force at that instant. A field line alone cannot prescribe the path.</p>",
+  "other": {
+   "A": "<p>Two particles at the same point can have different initial velocities and follow different paths in the same field.</p>",
+   "B": "<p>The magnetic force depends on <span class=\"fl-inline\">q\\mathbf v\\times\\mathbf B</span>. It vanishes for motion along the arrow and can point in opposite directions for opposite charges.</p>",
+   "D": "<p>The arrows describe the field in the region. A stationary particle and a moving particle encounter the same local <span class=\"fl-inline\">\\mathbf B</span>.</p>"
+  }
  },
  "MCQ-17": {
   "answer": "B",
