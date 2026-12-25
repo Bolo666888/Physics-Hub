@@ -687,26 +687,30 @@ Feynman.add('1-41', 'practice', {
   {
    "id": "FRQ-13",
    "page": 17,
-   "title": "- Steady drag calibration",
-   "prompt": "<p>A bead reaches <i>v<sub>drift</sub>=2.00 μ m s<sup>−1</sup></i> under a constant force <i>F=3.00×10<sup>−14</sup> N</i>.</p><p><b>(a) (3 points)</b> Find the drag coefficient.</p><p><b>(b) (3 points)</b> Find the mechanical mobility.</p><p><b>(c) (3 points)</b> At <i>T=298 K</i>, predict the diffusion coefficient.</p><p><b>(d) (3 points)</b> State two experimental checks that the linear-response model is appropriate.</p>"
+   "title": "Steady drag calibration",
+   "prompt": "<p>A bead reaches terminal drift speed <span class=\"fl-inline\">v_{\\rm d}=2.00\\,\\mathrm{\\mu m/s}</span> under a constant force <span class=\"fl-inline\">F=3.00\\times10^{-14}\\,\\mathrm N</span>.</p><p><b>(a) (3 points)</b> Find the drag coefficient.</p><p><b>(b) (3 points)</b> Find the mechanical mobility.</p><p><b>(c) (3 points)</b> At <i>T=298 K</i>, predict the diffusion coefficient.</p><p><b>(d) (3 points)</b> State two experimental checks that the linear-response model is appropriate.</p>",
+   "section": "4"
   },
   {
    "id": "FRQ-14",
    "page": 17,
-   "title": "- Deriving Einstein's relation",
-   "prompt": "<p>Special particles have number density <i>n(x)</i>, mobility <i>b</i> measured as speed per force, diffusion coefficient <i>D</i>, and potential energy <i>U(x)</i>.</p><p><b>(a) (3 points)</b> Write diffusive and force-driven number currents.</p><p><b>(b) (3 points)</b> Set the total current to zero at equilibrium.</p><p><b>(c) (3 points)</b> Differentiate the Boltzmann density.</p><p><b>(d) (3 points)</b> Combine the results to derive the relation between <i>D</i> and <i>b</i>.</p>"
+   "title": "Deriving Einstein's relation",
+   "prompt": "<p>Dilute particles at uniform temperature <span class=\"fl-inline\">T</span> have number density <span class=\"fl-inline\">n(x)</span>, mechanical mobility <span class=\"fl-inline\">b</span> measured as drift speed per force, diffusion coefficient <span class=\"fl-inline\">D</span> and potential energy <span class=\"fl-inline\">U(x)</span>.</p><p><b>(a) (3 points)</b> Write diffusive and force-driven number currents.</p><p><b>(b) (3 points)</b> Set the total current to zero at equilibrium.</p><p><b>(c) (3 points)</b> Differentiate the Boltzmann density.</p><p><b>(d) (3 points)</b> Combine the results to derive the relation between <i>D</i> and <i>b</i>.</p>",
+   "section": "4"
   },
   {
    "id": "FRQ-15",
    "page": 17,
-   "title": "- Brownian displacement prediction",
-   "prompt": "<p>A particle has drag <i>ζ=8.00×10<sup>−9</sup> kg s<sup>−1</sup></i> in a fluid at <i>T=310 K</i>.</p><p><b>(a) (3 points)</b> Calculate <i>D</i>.</p><p><b>(b) (3 points)</b> Calculate the one-dimensional root-mean-square displacement after <i>5.00 s</i>.</p><p><b>(c) (3 points)</b> Calculate the three-dimensional root-mean-square distance after the same time.</p><p><b>(d) (3 points)</b> Predict how both distances change if the drag doubles while temperature stays fixed.</p>"
+   "title": "Brownian displacement prediction",
+   "prompt": "<p>A particle has drag coefficient <span class=\"fl-inline\">\\zeta=8.00\\times10^{-9}\\,\\mathrm{kg/s}</span> in a fluid at <span class=\"fl-inline\">T=310\\,\\mathrm K</span>. Assume free isotropic diffusion without drift.</p><p><b>(a) (3 points)</b> Calculate <i>D</i>.</p><p><b>(b) (3 points)</b> Calculate the one-dimensional root-mean-square displacement after <i>5.00 s</i>.</p><p><b>(c) (3 points)</b> Calculate the three-dimensional root-mean-square distance after the same time.</p><p><b>(d) (3 points)</b> Predict how both distances change if the drag doubles while temperature stays fixed.</p>",
+   "section": "4"
   },
   {
    "id": "FRQ-16",
    "page": 17,
-   "title": "- Two-dimensional tracking analysis",
-   "prompt": "<p>A microscope tracks freely diffusing beads in a horizontal plane. The measured planar mean-square displacement is approximately a straight line with a positive intercept.</p><p><b>(a) (3 points)</b> Write the ideal two-dimensional slope in terms of <i>D</i>.</p><p><b>(b) (3 points)</b> Explain a likely origin of the positive intercept.</p><p><b>(c) (3 points)</b> Describe how whole-sample drift changes the curve at long lag.</p><p><b>(d) (3 points)</b> Propose a fitting and control strategy.</p>"
+   "title": "Two-dimensional tracking analysis",
+   "prompt": "<p>A microscope tracks freely diffusing beads in a horizontal plane. The measured planar mean-square displacement is approximately a straight line with a positive intercept.</p><p><b>(a) (3 points)</b> Write the ideal two-dimensional slope in terms of <i>D</i>.</p><p><b>(b) (3 points)</b> Explain a likely origin of the positive intercept.</p><p><b>(c) (3 points)</b> Describe how whole-sample drift changes the curve at long lag.</p><p><b>(d) (3 points)</b> Propose a fitting and control strategy.</p>",
+   "section": "4"
   },
   {
    "id": "FRQ-17",
