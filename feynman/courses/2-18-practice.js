@@ -322,12 +322,12 @@ Feynman.add('2-18', 'practice', {
   {
    "id": "MCQ-30",
    "page": 12,
-   "prompt": "<p>For propagation along <b><i>n</i></b> <i>̂</i>, which magnetic relation has the correct handedness?</p>",
+   "prompt": "<p>For propagation along <span class=\"fl-inline\">\\hat{\\mathbf{n}}</span>, which magnetic relation has the correct handedness?</p>",
    "choices": [
-    "<b><i>B</i></b> <i>=c</i> <b><i>n</i></b> <i>̂</i>",
-    "<b><i>B</i></b> <i>=(1/c)</i> <b><i>n</i></b> <i>̂×</i> <b><i>E</i></b>",
+    "<b><i>B</i></b> <i>=c</i> <span class=\"fl-inline\">\\hat{\\mathbf{n}}</span>",
+    "<b><i>B</i></b> <i>=(1/c)</i> <span class=\"fl-inline\">\\hat{\\mathbf{n}}</span><i>×</i> <b><i>E</i></b>",
     "<b><i>B</i></b> <i>=</i> <b><i>E</i></b> <i>/c<sup>2</sup></i> without direction",
-    "<b><i>B</i></b> <i>=(1/c)</i> <b><i>E</i></b> <i>×</i> <b><i>n</i></b> <i>̂</i>"
+    "<b><i>B</i></b> <i>=(1/c)</i> <b><i>E</i></b> <i>×</i> <span class=\"fl-inline\">\\hat{\\mathbf{n}}</span>"
    ]
   },
   {
@@ -421,12 +421,12 @@ Feynman.add('2-18', 'practice', {
   {
    "id": "MCQ-39",
    "page": 14,
-   "prompt": "<p>A wave travels along <i>+</i> <b><i>x</i></b> <i>̂</i> with <b><i>E</i></b> along <i>+</i> <b><i>y</i></b> <i>̂</i>. Which way does <b><i>B</i></b> point?</p>",
+   "prompt": "<p>A wave travels along <i>+</i> <span class=\"fl-inline\">\\hat{\\mathbf{x}}</span> with <b><i>E</i></b> along <i>+</i> <span class=\"fl-inline\">\\hat{\\mathbf{y}}</span>. Which way does <b><i>B</i></b> point?</p>",
    "choices": [
-    "<i>-</i> <b><i>z</i></b> <i>̂</i>",
-    "<i>+</i> <b><i>z</i></b> <i>̂</i>",
-    "<i>-</i> <b><i>y</i></b> <i>̂</i>",
-    "<i>+</i> <b><i>x</i></b> <i>̂</i>"
+    "<i>-</i> <span class=\"fl-inline\">\\hat{\\mathbf{z}}</span>",
+    "<i>+</i> <span class=\"fl-inline\">\\hat{\\mathbf{z}}</span>",
+    "<i>-</i> <span class=\"fl-inline\">\\hat{\\mathbf{y}}</span>",
+    "<i>+</i> <span class=\"fl-inline\">\\hat{\\mathbf{x}}</span>"
    ]
   },
   {
@@ -566,7 +566,7 @@ Feynman.add('2-18', 'practice', {
    "id": "FRQ-03",
    "page": 17,
    "title": "Spherical radial current cancellation",
-   "prompt": "<p><b>Context.</b> A spherically symmetric outward current density <i>j<sub>r</sub>(r,t)</i> <b><i>r</i></b> <i>̂</i> changes the charge <i>Q(r,t)</i> enclosed within every radius <i>r</i>.</p><p><b>(a) (3 points)</b> Use integral continuity to relate <i>j<sub>r</sub></i> and <i>dQ/dt</i>.</p><p><b>(b) (3 points)</b> Use Gauss' law to find <i>E<sub>r</sub></i> and its time derivative.</p><p><b>(c) (3 points)</b> Show that the complete magnetic curl source vanishes locally.</p><p><b>(d) (3 points)</b> Use symmetry and boundary reasoning to discuss the magnetic field and what changes if symmetry is broken.</p>"
+   "prompt": "<p><b>Context.</b> A spherically symmetric outward current density <i>j<sub>r</sub>(r,t)</i> <span class=\"fl-inline\">\\hat{\\mathbf{r}}</span> changes the charge <i>Q(r,t)</i> enclosed within every radius <i>r</i>.</p><p><b>(a) (3 points)</b> Use integral continuity to relate <i>j<sub>r</sub></i> and <i>dQ/dt</i>.</p><p><b>(b) (3 points)</b> Use Gauss' law to find <i>E<sub>r</sub></i> and its time derivative.</p><p><b>(c) (3 points)</b> Show that the complete magnetic curl source vanishes locally.</p><p><b>(d) (3 points)</b> Use symmetry and boundary reasoning to discuss the magnetic field and what changes if symmetry is broken.</p>"
   },
   {
    "id": "FRQ-04",
@@ -602,13 +602,13 @@ Feynman.add('2-18', 'practice', {
    "id": "FRQ-09",
    "page": 18,
    "title": "Switched current-sheet boundary",
-   "prompt": "<p><b>Context.</b> At <i>t=0</i>, an ideal sheet at <i>x=0</i> begins carrying surface current <i>K</i> <b><i>y</i></b> <i>̂</i>. A compensating stationary charge sheet removes static electric effects.</p><p><b>(a) (3 points)</b> Use a narrow loop to derive the magnetic jump and magnitude.</p><p><b>(b) (3 points)</b> Determine magnetic directions on both sides.</p><p><b>(c) (3 points)</b> Explain why distant fields cannot adopt their final values instantly.</p><p><b>(d) (3 points)</b> Discuss energy supply and the limits of the infinite abrupt-sheet idealization.</p>"
+   "prompt": "<p><b>Context.</b> At <i>t=0</i>, an ideal sheet at <i>x=0</i> begins carrying surface current <i>K</i> <span class=\"fl-inline\">\\hat{\\mathbf{y}}</span>. A compensating stationary charge sheet removes static electric effects.</p><p><b>(a) (3 points)</b> Use a narrow loop to derive the magnetic jump and magnitude.</p><p><b>(b) (3 points)</b> Determine magnetic directions on both sides.</p><p><b>(c) (3 points)</b> Explain why distant fields cannot adopt their final values instantly.</p><p><b>(d) (3 points)</b> Discuss energy supply and the limits of the infinite abrupt-sheet idealization.</p>"
   },
   {
    "id": "FRQ-10",
    "page": 18,
    "title": "Traveling-front compatibility",
-   "prompt": "<p><b>Context.</b> A planar disturbance moves in <i>+</i> <b><i>x</i></b> <i>̂</i> at unknown speed <i>v</i>. Uniform transverse fields <i>E</i> and <i>B</i> lie behind its sharp ideal front and vanish ahead.</p><p><b>(a) (3 points)</b> Use a Faraday loop crossing the front to derive the first amplitude-speed relation.</p><p><b>(b) (3 points)</b> Use an Ampere-Maxwell loop crossing the front to derive the second relation.</p><p><b>(c) (3 points)</b> Combine the relations to find speed and amplitude ratio.</p><p><b>(d) (3 points)</b> State field directions and explain why either curl law alone is insufficient.</p>"
+   "prompt": "<p><b>Context.</b> A planar disturbance moves in <i>+</i> <span class=\"fl-inline\">\\hat{\\mathbf{x}}</span> at unknown speed <i>v</i>. Uniform transverse fields <i>E</i> and <i>B</i> lie behind its sharp ideal front and vanish ahead.</p><p><b>(a) (3 points)</b> Use a Faraday loop crossing the front to derive the first amplitude-speed relation.</p><p><b>(b) (3 points)</b> Use an Ampere-Maxwell loop crossing the front to derive the second relation.</p><p><b>(c) (3 points)</b> Combine the relations to find speed and amplitude ratio.</p><p><b>(d) (3 points)</b> State field directions and explain why either curl law alone is insufficient.</p>"
   },
   {
    "id": "FRQ-11",
@@ -626,7 +626,7 @@ Feynman.add('2-18', 'practice', {
    "id": "FRQ-13",
    "page": 19,
    "title": "Plane-wave geometry and polarization",
-   "prompt": "<p><b>Context.</b> A monochromatic vacuum plane wave has propagation unit vector <b><i>n</i></b> <i>̂</i> and electric amplitude vector <b><i>E</i></b><i><sub>0</sub></i>.</p><p><b>(a) (3 points)</b> Use divergence laws to show both fields are transverse.</p><p><b>(b) (3 points)</b> Use a curl law to derive the magnetic amplitude and handedness.</p><p><b>(c) (3 points)</b> Explain polarization and what reverses when propagation reverses.</p><p><b>(d) (3 points)</b> Give two reasons why a near-source field need not obey the full plane-wave relations.</p>"
+   "prompt": "<p><b>Context.</b> A monochromatic vacuum plane wave has propagation unit vector <span class=\"fl-inline\">\\hat{\\mathbf{n}}</span> and electric amplitude vector <b><i>E</i></b><i><sub>0</sub></i>.</p><p><b>(a) (3 points)</b> Use divergence laws to show both fields are transverse.</p><p><b>(b) (3 points)</b> Use a curl law to derive the magnetic amplitude and handedness.</p><p><b>(c) (3 points)</b> Explain polarization and what reverses when propagation reverses.</p><p><b>(d) (3 points)</b> Give two reasons why a near-source field need not obey the full plane-wave relations.</p>"
   },
   {
    "id": "FRQ-14",

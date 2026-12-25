@@ -124,12 +124,12 @@ Feynman.add('2-20', 'practice', {
   {
    "id": "MCQ-12",
    "page": 8,
-   "prompt": "<p>For a single plane wave traveling along unit vector <b><i>n</i></b> <i>̂</i>, what is <b><i>B</i></b>?</p>",
+   "prompt": "<p>For a single plane wave traveling along unit vector <span class=\"fl-inline\">\\hat{\\mathbf{n}}</span>, what is <b><i>B</i></b>?</p>",
    "choices": [
-    "<b><i>B</i></b> <i>=</i> <b><i>n</i></b> <i>̂·</i> <b><i>E</i></b>",
-    "<b><i>B</i></b> <i>=c</i> <b><i>n</i></b> <i>̂×</i> <b><i>E</i></b>",
+    "<b><i>B</i></b> <i>=</i> <span class=\"fl-inline\">\\hat{\\mathbf{n}}</span><i>·</i> <b><i>E</i></b>",
+    "<b><i>B</i></b> <i>=c</i> <span class=\"fl-inline\">\\hat{\\mathbf{n}}</span><i>×</i> <b><i>E</i></b>",
     "<b><i>B</i></b> <i>=</i> <b><i>E</i></b>",
-    "<b><i>B</i></b> <i>=c<sup>−1</sup></i> <b><i>n</i></b> <i>̂×</i> <b><i>E</i></b>"
+    "<b><i>B</i></b> <i>=c<sup>−1</sup></i> <span class=\"fl-inline\">\\hat{\\mathbf{n}}</span><i>×</i> <b><i>E</i></b>"
    ]
   },
   {
@@ -596,7 +596,7 @@ Feynman.add('2-20', 'practice', {
    "id": "FRQ-08",
    "page": 18,
    "title": "Validating an arbitrary-direction mode",
-   "prompt": "<p><b>(a) (3 points)</b> For <b><i>E</i></b> <i>=Re[</i> <b><i>E</i></b><i><sub>0</sub></i><span class=\"fl-inline\">e^{i(\\mathbf{k}\\cdot\\mathbf{r}-\\omega t)}</span><i>]</i>, translate the divergence and curl equations into algebraic mode constraints.</p><p><b>(b) (3 points)</b> Let <b><i>k</i></b> <i>=k(</i> <b><i>x</i></b> <i>̂+</i> <b><i>y</i></b> <i>̂)/√(2)</i> and <b><i>E</i></b><i><sub>0</sub>=E<sub>0</sub>(</i> <b><i>x</i></b> <i>̂-</i> <b><i>y</i></b> <i>̂)/√(2)</i>. Check transversality.</p><p><b>(c) (3 points)</b> Find the magnetic amplitude and Poynting direction.</p><p><b>(d) (3 points)</b> Explain how to construct the second independent polarization for the same wave vector.</p>"
+   "prompt": "<p><b>(a) (3 points)</b> For <b><i>E</i></b> <i>=Re[</i> <b><i>E</i></b><i><sub>0</sub></i><span class=\"fl-inline\">e^{i(\\mathbf{k}\\cdot\\mathbf{r}-\\omega t)}</span><i>]</i>, translate the divergence and curl equations into algebraic mode constraints.</p><p><b>(b) (3 points)</b> Let <b><i>k</i></b> <i>=k(</i> <span class=\"fl-inline\">\\hat{\\mathbf{x}}</span><i>+</i> <span class=\"fl-inline\">\\hat{\\mathbf{y}}</span><i>)/√(2)</i> and <b><i>E</i></b><i><sub>0</sub>=E<sub>0</sub>(</i> <span class=\"fl-inline\">\\hat{\\mathbf{x}}</span><i>-</i> <span class=\"fl-inline\">\\hat{\\mathbf{y}}</span><i>)/√(2)</i>. Check transversality.</p><p><b>(c) (3 points)</b> Find the magnetic amplitude and Poynting direction.</p><p><b>(d) (3 points)</b> Explain how to construct the second independent polarization for the same wave vector.</p>"
   },
   {
    "id": "FRQ-09",
