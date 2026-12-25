@@ -362,71 +362,71 @@ Feynman.add('2-18', 'answers', {
  "MCQ-37": {
   "answer": "C",
   "page": 27,
-  "why": "<p>The divergence and curl equations enforce a transverse field triad.</p>",
+  "why": "<p>For a single vacuum plane wave, the divergence equations give <span class=\"fl-inline\">\\mathbf k\\cdot\\mathbf E=\\mathbf k\\cdot\\mathbf B=0</span>. Faraday's law additionally imposes <span class=\"fl-inline\">\\mathbf k\\times\\mathbf E=\\omega\\mathbf B</span>. Thus the electric field, magnetic field and propagation direction are mutually perpendicular wherever the wave fields are nonzero.</p>",
   "other": {
-   "A": "<p>The option states \"Only the magnetic field is transverse..\" It conflicts with the controlling result: The divergence and curl equations enforce a transverse field triad. It therefore changes a divergence into a curl, loses a sign or coefficient, confuses conduction with changing flux, violates transverse handedness, omits problem data, or mistakes a gauge representation for an observable.</p>",
-   "B": "<p>The option states \"Both fields point along propagation..\" It conflicts with the controlling result: The divergence and curl equations enforce a transverse field triad. It therefore changes a divergence into a curl, loses a sign or coefficient, confuses conduction with changing flux, violates transverse handedness, omits problem data, or mistakes a gauge representation for an observable.</p>",
-   "D": "<p>The option states \"Electric and magnetic fields are parallel..\" It conflicts with the controlling result: The divergence and curl equations enforce a transverse field triad. It therefore changes a divergence into a curl, loses a sign or coefficient, confuses conduction with changing flux, violates transverse handedness, omits problem data, or mistakes a gauge representation for an observable.</p>"
+   "A": "<p>A longitudinal electric wave component would give electric divergence in an empty region.</p>",
+   "B": "<p>Longitudinal oscillations of either field would violate the vacuum divergence equations for a single plane wave.</p>",
+   "D": "<p>If both fields were parallel their cross product would vanish. A traveling plane wave carries energy along its propagation direction.</p>"
   }
  },
  "MCQ-38": {
   "answer": "B",
   "page": 28,
-  "why": "<p>The field ratio equals the propagation speed.</p>",
+  "why": "<p>For a plane wave, <span class=\"fl-inline\">B=kE/\\omega</span> because the electric field is transverse. In vacuum <span class=\"fl-inline\">\\omega/k=c</span>, so</p><span class=\"fl-display\">E=cB.</span><p>For example, <span class=\"fl-inline\">B=10\\,\\mathrm{nT}</span> corresponds to <span class=\"fl-inline\">E\\simeq3.0\\,\\mathrm{V/m}</span>. Both vanish together at a zero crossing.</p>",
   "other": {
-   "A": "<p>The option states \"<i>E=B/c</i>.\" It conflicts with the controlling result: The field ratio equals the propagation speed. It therefore changes a divergence into a curl, loses a sign or coefficient, confuses conduction with changing flux, violates transverse handedness, omits problem data, or mistakes a gauge representation for an observable.</p>",
-   "C": "<p>The option states \"<i>E=c<sup>2</sup>B</i>.\" It conflicts with the controlling result: The field ratio equals the propagation speed. It therefore changes a divergence into a curl, loses a sign or coefficient, confuses conduction with changing flux, violates transverse handedness, omits problem data, or mistakes a gauge representation for an observable.</p>",
-   "D": "<p>The option states \"<i>E=B</i> in SI units.\" It conflicts with the controlling result: The field ratio equals the propagation speed. It therefore changes a divergence into a curl, loses a sign or coefficient, confuses conduction with changing flux, violates transverse handedness, omits problem data, or mistakes a gauge representation for an observable.</p>"
+   "A": "<p>This inverts the speed factor. The ratio of a volt per metre to a tesla has velocity units.</p>",
+   "C": "<p>One power of speed converts the magnetic field to the electric field. A second power supplies an extra velocity unit.</p>",
+   "D": "<p>Electric and magnetic fields have different SI units. Their numerical values in volts per metre and teslas differ by the numerical value of <span class=\"fl-inline\">c</span>.</p>"
   }
  },
  "MCQ-39": {
   "answer": "B",
   "page": 29,
-  "why": "<p>The cross product <span class=\"fl-inline\">\\hat{\\mathbf{x}}</span><i>×</i> <span class=\"fl-inline\">\\hat{\\mathbf{y}}</span> gives <i>+</i> <span class=\"fl-inline\">\\hat{\\mathbf{z}}</span>.</p>",
+  "why": "<p>Insert the wave direction and electric vector into the vacuum relation,</p><span class=\"fl-display\">\\mathbf B=\\frac{E}{c}\\,\\hat{\\mathbf x}\\times\\hat{\\mathbf y}</span><span class=\"fl-display\">=\\frac{E}{c}\\,\\hat{\\mathbf z}.</span><p>As a second check, <span class=\"fl-inline\">\\hat{\\mathbf y}\\times\\hat{\\mathbf z}=\\hat{\\mathbf x}</span> puts the energy flow along the specified positive axis.</p>",
   "other": {
-   "A": "<p>The option states \"<i>-</i> <span class=\"fl-inline\">\\hat{\\mathbf{z}}</span>.\" It conflicts with the controlling result: The cross product <span class=\"fl-inline\">\\hat{\\mathbf{x}}</span><i>×</i> <span class=\"fl-inline\">\\hat{\\mathbf{y}}</span> gives <i>+</i> <span class=\"fl-inline\">\\hat{\\mathbf{z}}</span>. It therefore changes a divergence into a curl, loses a sign or coefficient, confuses conduction with changing flux, violates transverse handedness, omits problem data, or mistakes a gauge representation for an observable.</p>",
-   "C": "<p>The option states \"<i>-</i> <span class=\"fl-inline\">\\hat{\\mathbf{y}}</span>.\" It conflicts with the controlling result: The cross product <span class=\"fl-inline\">\\hat{\\mathbf{x}}</span><i>×</i> <span class=\"fl-inline\">\\hat{\\mathbf{y}}</span> gives <i>+</i> <span class=\"fl-inline\">\\hat{\\mathbf{z}}</span>. It therefore changes a divergence into a curl, loses a sign or coefficient, confuses conduction with changing flux, violates transverse handedness, omits problem data, or mistakes a gauge representation for an observable.</p>",
-   "D": "<p>The option states \"<i>+</i> <span class=\"fl-inline\">\\hat{\\mathbf{x}}</span>.\" It conflicts with the controlling result: The cross product <span class=\"fl-inline\">\\hat{\\mathbf{x}}</span><i>×</i> <span class=\"fl-inline\">\\hat{\\mathbf{y}}</span> gives <i>+</i> <span class=\"fl-inline\">\\hat{\\mathbf{z}}</span>. It therefore changes a divergence into a curl, loses a sign or coefficient, confuses conduction with changing flux, violates transverse handedness, omits problem data, or mistakes a gauge representation for an observable.</p>"
+   "A": "<p>This sign gives <span class=\"fl-inline\">\\hat{\\mathbf y}\\times(-\\hat{\\mathbf z})=-\\hat{\\mathbf x}</span> and reverses the direction of energy flow.</p>",
+   "C": "<p>A field opposite to the electric vector would be collinear with it and make the energy flux vanish.</p>",
+   "D": "<p>A field along the positive <span class=\"fl-inline\">x</span> axis would have a longitudinal component, excluded by the plane-wave equations.</p>"
   }
  },
  "MCQ-40": {
   "answer": "A",
   "page": 29,
-  "why": "<p>Using <i>E=cB</i> and <i>c<sup>2</sup>=1/(μ<sub>0</sub>ε<sub>0</sub>)</i> makes the two terms equal.</p>",
+  "why": "<p>Substitute <span class=\"fl-inline\">B=E/c</span> in the magnetic energy density and use <span class=\"fl-inline\">1/(\\mu_0c^2)=\\epsilon_0</span>,</p><span class=\"fl-display\">u_B=\\frac{B^2}{2\\mu_0}=\\frac{\\epsilon_0 E^2}{2}=u_E.</span><p>The equality holds instant by instant for a single traveling plane wave. Its total energy density is <span class=\"fl-inline\">\\epsilon_0 E^2</span>.</p>",
   "other": {
-   "B": "<p>The option states \"They alternate so only one is nonzero at a time..\" It conflicts with the controlling result: Using <i>E=cB</i> and <i>c<sup>2</sup>=1/(μ<sub>0</sub>ε<sub>0</sub>)</i> makes the two terms equal. It therefore changes a divergence into a curl, loses a sign or coefficient, confuses conduction with changing flux, violates transverse handedness, omits problem data, or mistakes a gauge representation for an observable.</p>",
-   "C": "<p>The option states \"The electric part is always twice the magnetic part..\" It conflicts with the controlling result: Using <i>E=cB</i> and <i>c<sup>2</sup>=1/(μ<sub>0</sub>ε<sub>0</sub>)</i> makes the two terms equal. It therefore changes a divergence into a curl, loses a sign or coefficient, confuses conduction with changing flux, violates transverse handedness, omits problem data, or mistakes a gauge representation for an observable.</p>",
-   "D": "<p>The option states \"The magnetic part is zero..\" It conflicts with the controlling result: Using <i>E=cB</i> and <i>c<sup>2</sup>=1/(μ<sub>0</sub>ε<sub>0</sub>)</i> makes the two terms equal. It therefore changes a divergence into a curl, loses a sign or coefficient, confuses conduction with changing flux, violates transverse handedness, omits problem data, or mistakes a gauge representation for an observable.</p>"
+   "B": "<p>In a single traveling wave the two fields are in phase. Alternating electric and magnetic storage is possible in a standing wave.</p>",
+   "C": "<p>The total density equals twice the electric contribution because the magnetic contribution equals the electric one.</p>",
+   "D": "<p>A nonzero transverse electric wave must be accompanied by a magnetic field with amplitude <span class=\"fl-inline\">E/c</span>.</p>"
   }
  },
  "MCQ-41": {
   "answer": "C",
   "page": 30,
-  "why": "<p>The ordered field cross product gives energy flux.</p>",
+  "why": "<p>In vacuum the Poynting vector is <span class=\"fl-inline\">\\mathbf S=\\mathbf E\\times\\mathbf B/\\mu_0</span>. For a traveling plane wave substitution gives</p><span class=\"fl-display\">\\mathbf S=\\epsilon_0 cE^2\\,\\hat{\\mathbf n}.</span><p>Its direction is the propagation direction and its magnitude equals wave energy density times speed.</p>",
   "other": {
-   "A": "<p>The option states \"Always opposite to both propagation directions..\" It conflicts with the controlling result: The ordered field cross product gives energy flux. It therefore changes a divergence into a curl, loses a sign or coefficient, confuses conduction with changing flux, violates transverse handedness, omits problem data, or mistakes a gauge representation for an observable.</p>",
-   "B": "<p>The option states \"Always the direction of electric field..\" It conflicts with the controlling result: The ordered field cross product gives energy flux. It therefore changes a divergence into a curl, loses a sign or coefficient, confuses conduction with changing flux, violates transverse handedness, omits problem data, or mistakes a gauge representation for an observable.</p>",
-   "D": "<p>The option states \"The direction of local charge current only..\" It conflicts with the controlling result: The ordered field cross product gives energy flux. It therefore changes a divergence into a curl, loses a sign or coefficient, confuses conduction with changing flux, violates transverse handedness, omits problem data, or mistakes a gauge representation for an observable.</p>"
+   "A": "<p>Reversing the order of the cross product would yield this sign and describe energy going the wrong way.</p>",
+   "B": "<p>The cross product is perpendicular to the electric vector. The electric vector indicates linear polarization in a linearly polarized wave.</p>",
+   "D": "<p>Waves transport energy through regions that have no local charge current at all.</p>"
   }
  },
  "MCQ-42": {
   "answer": "C",
   "page": 30,
-  "why": "<p>The divergence of a curl vanishes.</p>",
+  "why": "<p>Choose <span class=\"fl-inline\">\\mathbf B=\\nabla\\times\\mathbf A</span>. Its divergence is automatically zero because the two orders of each mixed partial derivative cancel for smooth potentials,</p><span class=\"fl-display\">\\nabla\\cdot(\\nabla\\times\\mathbf A)=0.</span><p>This construction leaves the other field equations to determine which potential fits the sources and data.</p>",
   "other": {
-   "A": "<p>The option states \"<b><i>B</i></b> <i>=-</i> ∇ <i>φ</i>.\" It conflicts with the controlling result: The divergence of a curl vanishes. It therefore changes a divergence into a curl, loses a sign or coefficient, confuses conduction with changing flux, violates transverse handedness, omits problem data, or mistakes a gauge representation for an observable.</p>",
-   "B": "<p>The option states \"<b><i>B</i></b> <i>=</i> ∇ <i>·</i> <b><i>A</i></b>.\" It conflicts with the controlling result: The divergence of a curl vanishes. It therefore changes a divergence into a curl, loses a sign or coefficient, confuses conduction with changing flux, violates transverse handedness, omits problem data, or mistakes a gauge representation for an observable.</p>",
-   "D": "<p>The option states \"<b><i>B</i></b> <i>=∂</i> <b><i>A</i></b> <i>/∂ t</i>.\" It conflicts with the controlling result: The divergence of a curl vanishes. It therefore changes a divergence into a curl, loses a sign or coefficient, confuses conduction with changing flux, violates transverse handedness, omits problem data, or mistakes a gauge representation for an observable.</p>"
+   "A": "<p>The divergence of a negative gradient is a negative Laplacian. That Laplacian need not vanish for an arbitrary scalar.</p>",
+   "B": "<p>A vector divergence produces a scalar, so it cannot give the three components of the magnetic field.</p>",
+   "D": "<p>Differentiating a vector potential in time yields a contribution to the electric field. Its divergence may be nonzero.</p>"
   }
  },
  "MCQ-43": {
   "answer": "D",
   "page": 31,
-  "why": "<p>The vector-potential time derivative supplies induced electric field.</p>",
+  "why": "<p>Insert <span class=\"fl-inline\">\\mathbf B=\\nabla\\times\\mathbf A</span> into Faraday's law to find</p><span class=\"fl-display\">\\nabla\\times(\\mathbf E+\\partial_t\\mathbf A)=0.</span><p>Locally the bracket is a negative scalar gradient. Solving gives <span class=\"fl-inline\">\\mathbf E=-\\nabla\\phi-\\partial_t\\mathbf A</span>, including the part that can circulate.</p>",
   "other": {
-   "A": "<p>The option states \"<b><i>E</i></b> <i>=∂φ/∂ t</i>.\" It conflicts with the controlling result: The vector-potential time derivative supplies induced electric field. It therefore changes a divergence into a curl, loses a sign or coefficient, confuses conduction with changing flux, violates transverse handedness, omits problem data, or mistakes a gauge representation for an observable.</p>",
-   "B": "<p>The option states \"<b><i>E</i></b> <i>=</i> ∇ <i>×</i> <b><i>A</i></b>.\" It conflicts with the controlling result: The vector-potential time derivative supplies induced electric field. It therefore changes a divergence into a curl, loses a sign or coefficient, confuses conduction with changing flux, violates transverse handedness, omits problem data, or mistakes a gauge representation for an observable.</p>",
-   "C": "<p>The option states \"<b><i>E</i></b> <i>=-</i> ∇ <i>φ</i> in every dynamic problem.\" It conflicts with the controlling result: The vector-potential time derivative supplies induced electric field. It therefore changes a divergence into a curl, loses a sign or coefficient, confuses conduction with changing flux, violates transverse handedness, omits problem data, or mistakes a gauge representation for an observable.</p>"
+   "A": "<p>A scalar time derivative cannot specify a vector field. Even a time-independent scalar potential can give a nonzero electric field.</p>",
+   "B": "<p>Curl of the vector potential is the magnetic field. Electric induction involves its time dependence.</p>",
+   "C": "<p>A pure gradient has zero curl. It cannot reproduce Faraday circulation around changing magnetic flux.</p>"
   }
  },
  "MCQ-44": {

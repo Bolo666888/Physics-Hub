@@ -441,7 +441,8 @@ Feynman.add('2-18', 'practice', {
     "Both fields point along propagation.",
     "Both fields are transverse to propagation and perpendicular to each other.",
     "Electric and magnetic fields are parallel."
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-38",
@@ -452,7 +453,8 @@ Feynman.add('2-18', 'practice', {
     "<i>E=cB</i>",
     "<i>E=c<sup>2</sup>B</i>",
     "<i>E=B</i> in SI units"
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-39",
@@ -463,7 +465,8 @@ Feynman.add('2-18', 'practice', {
     "<i>+</i> <span class=\"fl-inline\">\\hat{\\mathbf{z}}</span>",
     "<i>-</i> <span class=\"fl-inline\">\\hat{\\mathbf{y}}</span>",
     "<i>+</i> <span class=\"fl-inline\">\\hat{\\mathbf{x}}</span>"
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-40",
@@ -474,18 +477,20 @@ Feynman.add('2-18', 'practice', {
     "They alternate so only one is nonzero at a time.",
     "The electric part is always twice the magnetic part.",
     "The magnetic part is zero."
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-41",
    "page": 14,
-   "prompt": "<p>What direction does the vacuum Poynting vector indicate?</p>",
+   "prompt": "<p>In a single traveling vacuum plane wave with nonzero fields, which way does the Poynting vector point?</p>",
    "choices": [
-    "Always opposite to both propagation directions.",
+    "Opposite the propagation direction.",
     "Always the direction of electric field.",
     "The direction of <b><i>E</i></b> <i>×</i> <b><i>B</i></b>, which is wave-energy propagation.",
     "The direction of local charge current only."
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-42",
@@ -496,7 +501,8 @@ Feynman.add('2-18', 'practice', {
     "<b><i>B</i></b> <i>=</i> ∇ <i>·</i> <b><i>A</i></b>",
     "<b><i>B</i></b> <i>=</i> ∇ <i>×</i> <b><i>A</i></b>",
     "<b><i>B</i></b> <i>=∂</i> <b><i>A</i></b> <i>/∂ t</i>"
-   ]
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-43",
@@ -507,7 +513,8 @@ Feynman.add('2-18', 'practice', {
     "<b><i>E</i></b> <i>=</i> ∇ <i>×</i> <b><i>A</i></b>",
     "<b><i>E</i></b> <i>=-</i> ∇ <i>φ</i> in every dynamic problem",
     "<b><i>E</i></b> <i>=-</i> ∇ <i>φ-∂</i> <b><i>A</i></b> <i>/∂ t</i>"
-   ]
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-44",
