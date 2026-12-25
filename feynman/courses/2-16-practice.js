@@ -9,18 +9,20 @@ Feynman.add('2-16', 'practice', {
     "Equal forces through the same line of action.",
     "A constant magnetic flux with no current.",
     "Opposite forces on separated sides form a couple."
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-02",
    "page": 6,
-   "prompt": "<p>Which expression gives torque magnitude on an <i>N</i>-turn coil of area <i>A</i>?</p>",
+   "prompt": "<p>A planar coil has <span class=\"fl-inline\">N</span> turns of area <span class=\"fl-inline\">A</span> carrying current <span class=\"fl-inline\">I</span>. Its area normal makes angle <span class=\"fl-inline\">\\theta</span> with a uniform field of magnitude <span class=\"fl-inline\">B</span>. What is the torque magnitude?</p>",
    "choices": [
-    "<i>NIABcosθ</i>",
-    "<i>NIB/A</i>",
-    "<i>NIABsinθ</i>",
-    "<i>I/B</i>"
-   ]
+    "<span class=\"fl-inline\">NIAB\\cos\\theta</span>",
+    "<span class=\"fl-inline\">NIB/A</span>",
+    "<span class=\"fl-inline\">NIAB\\sin\\theta</span>",
+    "<span class=\"fl-inline\">I/B</span>"
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-03",
@@ -31,7 +33,8 @@ Feynman.add('2-16', 'practice', {
     "To store all energy in a capacitor.",
     "To make every winding resistance infinite.",
     "To eliminate the magnetic field."
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-04",
@@ -42,29 +45,32 @@ Feynman.add('2-16', 'practice', {
     "Current squared in every design.",
     "The reciprocal of the turn count.",
     "Only coil resistance."
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-05",
    "page": 7,
-   "prompt": "<p>A rod of length <i>ℓ</i> moves perpendicular to itself and <b><i>B</i></b>. What ideal motional emf magnitude results?</p>",
+   "prompt": "<p>A straight rod of length <span class=\"fl-inline\">\\ell</span> translates at speed <span class=\"fl-inline\">v</span> in a uniform magnetic field of magnitude <span class=\"fl-inline\">B</span>. The rod, velocity and field are mutually perpendicular. What is the ideal motional emf magnitude?</p>",
    "choices": [
-    "<i>Bℓ/v</i>",
-    "<i>Bℓ v<sup>2</sup></i>",
-    "<i>Bℓ v</i>",
-    "<i>Bv/ℓ</i>"
-   ]
+    "<span class=\"fl-inline\">B\\ell/v</span>",
+    "<span class=\"fl-inline\">B\\ell v^2</span>",
+    "<span class=\"fl-inline\">B\\ell v</span>",
+    "<span class=\"fl-inline\">Bv/\\ell</span>"
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-06",
    "page": 7,
-   "prompt": "<p>Who supplies energy when a moving rod drives current through a resistor?</p>",
+   "prompt": "<p>A rod moves at constant speed through a steady magnetic field and drives current through a resistor. Who supplies the energy dissipated as heat?</p>",
    "choices": [
     "No source is needed because emf is free energy.",
     "The external agent maintaining the rod's motion.",
     "The static magnetic field by being consumed.",
     "The resistor itself."
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-07",
@@ -75,18 +81,20 @@ Feynman.add('2-16', 'practice', {
     "Magnetic flux measured in webers.",
     "Closed-loop integral of tangential force per unit charge.",
     "Current multiplied by time."
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-08",
    "page": 7,
-   "prompt": "<p>Faraday's law gives induced loop emf as what?</p>",
+   "prompt": "<p>Which expression gives the induced emf in a single-turn loop with signed magnetic flux <span class=\"fl-inline\">\\Phi_B</span>?</p>",
    "choices": [
-    "<i>dB/dx</i> only",
-    "<i>IΦ<sub>B</sub></i>",
-    "<i>-dΦ<sub>B</sub>/dt</i>",
-    "<i>-Φ<sub>B</sub></i>"
-   ]
+    "<span class=\"fl-inline\">dB/dx</span> only",
+    "<span class=\"fl-inline\">I\\Phi_B</span>",
+    "<span class=\"fl-inline\">-d\\Phi_B/dt</span>",
+    "<span class=\"fl-inline\">-\\Phi_B</span>"
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-09",

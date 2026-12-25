@@ -2,81 +2,81 @@ Feynman.add('2-16', 'answers', {
  "MCQ-01": {
   "answer": "D",
   "page": 4,
-  "why": "<p>The side forces can sum to zero while their moments about the shaft add.</p>",
+  "why": "<p>Opposite sides of a current loop carry current in opposite directions. In a uniform field the segment forces <span class=\"fl-inline\">I\\,d\\boldsymbol\\ell\\times\\mathbf B</span> cancel in pairs. When their lines of action are separated, the two lever arms give torques in the same direction, forming a couple.</p>",
   "other": {
-   "A": "<p>A neutral current loop needs no net charge to experience magnetic torque. It therefore misidentifies a variable, omits the required change, violates units or energy conservation, or describes a different device.</p>",
-   "B": "<p>Forces through one line would not form a torque couple. It therefore misidentifies a variable, omits the required change, violates units or energy conservation, or describes a different device.</p>",
-   "C": "<p>Torque requires magnetic moment, which depends on current. It therefore misidentifies a variable, omits the required change, violates units or energy conservation, or describes a different device.</p>"
+   "A": "<p>A neutral current loop needs no net charge to experience magnetic torque.</p>",
+   "B": "<p>Forces through one line would not form a torque couple.</p>",
+   "C": "<p>Torque requires magnetic moment, which depends on current.</p>"
   }
  },
  "MCQ-02": {
   "answer": "C",
   "page": 4,
-  "why": "<p>The magnetic moment magnitude is <i>NIA</i> and torque is its cross product with the field.</p>",
+  "why": "<p>Each turn contributes a magnetic moment <span class=\"fl-inline\">IA</span> along the area normal, so the coil has moment magnitude <span class=\"fl-inline\">NIA</span>. The cross product with the field gives</p><span class=\"fl-display\">|\\boldsymbol\\tau|=\\mu B\\sin\\theta=NIAB\\sin\\theta.</span><p>The torque is largest when the normal is perpendicular to the field.</p>",
   "other": {
-   "A": "<p>Cosine describes flux, not torque magnitude for angle between moment and field. It therefore misidentifies a variable, omits the required change, violates units or energy conservation, or describes a different device.</p>",
-   "B": "<p>The area belongs in the numerator and the dimensions are wrong. It therefore misidentifies a variable, omits the required change, violates units or energy conservation, or describes a different device.</p>",
-   "D": "<p>This lacks both geometry and torque units. It therefore misidentifies a variable, omits the required change, violates units or energy conservation, or describes a different device.</p>"
+   "A": "<p>Cosine describes flux, not torque magnitude for angle between moment and field.</p>",
+   "B": "<p>The area belongs in the numerator and the dimensions are wrong.</p>",
+   "D": "<p>This lacks both geometry and torque units.</p>"
   }
  },
  "MCQ-03": {
   "answer": "A",
   "page": 5,
-  "why": "<p>Without switching, torque would reverse after a half-turn and the rotor would tend to settle.</p>",
+  "why": "<p>For a fixed current direction the signed torque on a rotating coil changes sign after half a revolution. Reversing the current at the torque zeros supplies another sign change. The motor can then deliver work in the same sense on successive half-turns.</p>",
   "other": {
-   "B": "<p>Commutation is about current direction, not compulsory capacitive storage. It therefore misidentifies a variable, omits the required change, violates units or energy conservation, or describes a different device.</p>",
-   "C": "<p>That would prevent current and torque. It therefore misidentifies a variable, omits the required change, violates units or energy conservation, or describes a different device.</p>",
-   "D": "<p>A motor requires magnetic coupling. It therefore misidentifies a variable, omits the required change, violates units or energy conservation, or describes a different device.</p>"
+   "B": "<p>Commutation is about current direction, not compulsory capacitive storage.</p>",
+   "C": "<p>That would prevent current and torque.</p>",
+   "D": "<p>A motor requires magnetic coupling.</p>"
   }
  },
  "MCQ-04": {
   "answer": "A",
   "page": 5,
-  "why": "<p>Magnetic torque proportional to current balances a restoring torque proportional to angle.</p>",
+  "why": "<p>In a radial magnetic field a moving coil has torque <span class=\"fl-inline\">NIAB</span> throughout its operating range. A linear suspension with torsional constant <span class=\"fl-inline\">k</span> supplies the opposing torque <span class=\"fl-inline\">k\\theta</span>. At equilibrium,</p><span class=\"fl-display\">k\\theta=NIAB,\\qquad\\theta=\\frac{NAB}{k}I.</span><p>The prefactor is the instrument's current sensitivity.</p>",
   "other": {
-   "B": "<p>A permanent-field moving coil normally produces torque linear in current. It therefore misidentifies a variable, omits the required change, violates units or energy conservation, or describes a different device.</p>",
-   "C": "<p>More turns generally increase magnetic torque and sensitivity. It therefore misidentifies a variable, omits the required change, violates units or energy conservation, or describes a different device.</p>",
-   "D": "<p>Resistance affects circuit loading but not the direct equilibrium torque relation. It therefore misidentifies a variable, omits the required change, violates units or energy conservation, or describes a different device.</p>"
+   "B": "<p>A permanent-field moving coil normally produces torque linear in current.</p>",
+   "C": "<p>More turns generally increase magnetic torque and sensitivity.</p>",
+   "D": "<p>Resistance affects circuit loading but not the direct equilibrium torque relation.</p>"
   }
  },
  "MCQ-05": {
   "answer": "C",
   "page": 6,
-  "why": "<p>The magnetic force per charge integrated along the rod gives this product.</p>",
+  "why": "<p>The magnetic force per charge in the direction of the rod has magnitude <span class=\"fl-inline\">vB</span>. Integrate along its length in the mutually perpendicular geometry.</p><span class=\"fl-display\">|\\mathcal E|=\\left|\\int(\\mathbf v\\times\\mathbf B)\\cdot d\\boldsymbol\\ell\\right|=B\\ell v.</span><p>Reversing the motion interchanges the high- and low-potential ends.</p>",
   "other": {
-   "A": "<p>Faster motion should increase, not decrease, emf. It therefore misidentifies a variable, omits the required change, violates units or energy conservation, or describes a different device.</p>",
-   "B": "<p>The Lorentz magnetic force is linear in velocity. It therefore misidentifies a variable, omits the required change, violates units or energy conservation, or describes a different device.</p>",
-   "D": "<p>The length scaling and units are wrong. It therefore misidentifies a variable, omits the required change, violates units or energy conservation, or describes a different device.</p>"
+   "A": "<p>Faster motion should increase, not decrease, emf.</p>",
+   "B": "<p>The Lorentz magnetic force is linear in velocity.</p>",
+   "D": "<p>The length scaling and units are wrong.</p>"
   }
  },
  "MCQ-06": {
   "answer": "B",
   "page": 6,
-  "why": "<p>The magnetic reaction force opposes motion, so mechanical work becomes electrical energy and heat.</p>",
+  "why": "<p>The induced current produces a force opposing the rod's motion. Maintaining constant speed against that force requires an input power</p><span class=\"fl-display\">P_{\\rm ext}=I B\\ell v=I\\mathcal E=I^2R.</span><p>With negligible storage and other losses, all this mechanical input appears as heat in the resistor.</p>",
   "other": {
-   "A": "<p>That violates the measured reaction force and conservation of energy. It therefore misidentifies a variable, omits the required change, violates units or energy conservation, or describes a different device.</p>",
-   "C": "<p>A permanent field mediates force but is not depleted as a fuel in the ideal model. It therefore misidentifies a variable, omits the required change, violates units or energy conservation, or describes a different device.</p>",
-   "D": "<p>A resistor dissipates energy rather than supplying it. It therefore misidentifies a variable, omits the required change, violates units or energy conservation, or describes a different device.</p>"
+   "A": "<p>That violates the measured reaction force and conservation of energy.</p>",
+   "C": "<p>A permanent field mediates force but is not depleted as a fuel in the ideal model.</p>",
+   "D": "<p>A resistor dissipates energy rather than supplying it.</p>"
   }
  },
  "MCQ-07": {
   "answer": "C",
   "page": 7,
-  "why": "<p>Emf is energy per charge accumulated around a circuit, measured in volts.</p>",
+  "why": "<p>The emf sums the tangential driving force per unit charge around an oriented circuit. For a conducting loop moving with local velocity <span class=\"fl-inline\">\\mathbf u</span>, the electromagnetic contribution is</p><span class=\"fl-display\">\\mathcal E=\\oint(\\mathbf E+\\mathbf u\\times\\mathbf B)\\cdot d\\boldsymbol\\ell.</span><p>Its units are joules per coulomb, or volts.</p>",
   "other": {
-   "A": "<p>Despite its name, emf is not measured in newtons. It therefore misidentifies a variable, omits the required change, violates units or energy conservation, or describes a different device.</p>",
-   "B": "<p>Flux is the quantity whose time change relates to emf. It therefore misidentifies a variable, omits the required change, violates units or energy conservation, or describes a different device.</p>",
-   "D": "<p>That is charge, not emf. It therefore misidentifies a variable, omits the required change, violates units or energy conservation, or describes a different device.</p>"
+   "A": "<p>Despite its name, emf is not measured in newtons.</p>",
+   "B": "<p>Flux is the quantity whose time change relates to emf.</p>",
+   "D": "<p>That is charge, not emf.</p>"
   }
  },
  "MCQ-08": {
   "answer": "C",
   "page": 7,
-  "why": "<p>The flux-linkage rate sets magnitude and Lenz's law sets the oriented sign.</p>",
+  "why": "<p>Orient a single-turn loop and its area normal by the right-hand rule. The induction law is</p><span class=\"fl-display\">\\mathcal E=-\\frac{d\\Phi_B}{dt},\\qquad\\Phi_B=\\int_S\\mathbf B\\cdot d\\mathbf a.</span><p>An increasing positive flux gives negative emf around the chosen contour. For several turns use the total flux linkage.</p>",
   "other": {
-   "A": "<p>Spatial gradient alone does not give the general closed-loop emf. It therefore misidentifies a variable, omits the required change, violates units or energy conservation, or describes a different device.</p>",
-   "B": "<p>This product is not the induction law and has wrong dimensions. It therefore misidentifies a variable, omits the required change, violates units or energy conservation, or describes a different device.</p>",
-   "D": "<p>Flux itself has weber units, not volts. It therefore misidentifies a variable, omits the required change, violates units or energy conservation, or describes a different device.</p>"
+   "A": "<p>Spatial gradient alone does not give the general closed-loop emf.</p>",
+   "B": "<p>This product is not the induction law and has wrong dimensions.</p>",
+   "D": "<p>Flux itself has weber units, not volts.</p>"
   }
  },
  "MCQ-09": {
