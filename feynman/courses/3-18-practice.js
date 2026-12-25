@@ -632,25 +632,29 @@ Feynman.add('3-18', 'practice', {
    "id": "FRQ-05",
    "page": 15,
    "title": "Broken scattering null",
-   "prompt": "<p>A weak anisotropy perturbs the ideal scatterer.</p><p><b>(a) (3 points)</b> Parameterize unequal crossed-channel routes.</p><p><b>(b) (3 points)</b> Find the residual amplitude.</p><p><b>(c) (3 points)</b> Predict the near-null rate.</p><p><b>(d) (3 points)</b> Design a reversal control.</p>"
+   "prompt": "<p>A weak anisotropy perturbs the ideal scatterer.</p><p><b>(a) (3 points)</b> Parameterize unequal crossed-channel routes.</p><p><b>(b) (3 points)</b> Find the residual amplitude.</p><p><b>(c) (3 points)</b> Predict the near-null rate.</p><p><b>(d) (3 points)</b> Design a reversal control.</p>",
+   "section": "2"
   },
   {
    "id": "FRQ-06",
    "page": 15,
    "title": "Positronium entangled state",
-   "prompt": "<p>Singlet positronium annihilates at rest into two photons.</p><p><b>(a) (3 points)</b> Write and normalize the state.</p><p><b>(b) (3 points)</b> Find each local marginal.</p><p><b>(c) (3 points)</b> Predict circular coincidences.</p><p><b>(d) (3 points)</b> Contrast a classical mixture.</p>"
+   "prompt": "<p>Singlet positronium annihilates at rest into two photons.</p><p><b>(a) (3 points)</b> Write and normalize the state.</p><p><b>(b) (3 points)</b> Find each local marginal.</p><p><b>(c) (3 points)</b> Predict circular coincidences.</p><p><b>(d) (3 points)</b> Contrast a classical mixture.</p>",
+   "section": "3"
   },
   {
    "id": "FRQ-07",
    "page": 15,
    "title": "Linear positronium analyzers",
-   "prompt": "<p>Photon 1 travels along <i>+z</i>, photon 2 along <i>-z</i>, and <i>|Ψ</i>⟩<i>=(|RR</i>⟩<i>-|LL</i>⟩<i>)/√(2)</i>. Their laboratory linear analyzers are set at angles <i>α</i> and <i>β</i>.</p><p><b>(a) (3 points)</b> Define both circular-to-linear basis transformations.</p><p><b>(b) (3 points)</b> Calculate the four joint-output probabilities.</p><p><b>(c) (3 points)</b> Express the coincidence curve versus <i>δ=α-β</i>.</p><p><b>(d) (3 points)</b> Explain why single counts stay flat.</p>"
+   "prompt": "<p>Photon 1 travels along <i>+z</i>, photon 2 along <i>-z</i>, and <i>|Ψ</i>⟩<i>=(|RR</i>⟩<i>-|LL</i>⟩<i>)/√(2)</i>. Their laboratory linear analyzers are set at angles <i>α</i> and <i>β</i>.</p><p><b>(a) (3 points)</b> Define both circular-to-linear basis transformations.</p><p><b>(b) (3 points)</b> Calculate the four joint-output probabilities.</p><p><b>(c) (3 points)</b> Express the coincidence curve versus <i>δ=α-β</i>.</p><p><b>(d) (3 points)</b> Explain why single counts stay flat.</p>",
+   "section": "3"
   },
   {
    "id": "FRQ-08",
    "page": 15,
    "title": "Triplet photon number",
-   "prompt": "<p>Triplet positronium is tested for a two-photon decay.</p><p><b>(a) (3 points)</b> Apply the rotation and exchange argument.</p><p><b>(b) (3 points)</b> Explain the amplitude cancellation.</p><p><b>(c) (3 points)</b> Identify the allowed leading channel.</p><p><b>(d) (3 points)</b> State an experimental signature.</p>"
+   "prompt": "<p>Triplet positronium is tested for a two-photon decay.</p><p><b>(a) (3 points)</b> Apply the rotation and exchange argument.</p><p><b>(b) (3 points)</b> Explain the amplitude cancellation.</p><p><b>(c) (3 points)</b> Identify the allowed leading channel.</p><p><b>(d) (3 points)</b> State an experimental signature.</p>",
+   "section": "3"
   },
   {
    "id": "FRQ-09",
