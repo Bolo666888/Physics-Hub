@@ -631,26 +631,30 @@ Feynman.add('1-43', 'practice', {
   {
    "id": "FRQ-05",
    "page": 15,
-   "title": "- Inferring an effective diameter",
-   "prompt": "<p>At a known target density <i>n<sub>0</sub>=1.00×10<sup>25</sup> m<sup>−3</sup></i>, a beam measurement gives mean free path <i>l=4.00×10<sup>−7</sup> m</i>. Model equal hard spheres of radius <i>r</i>.</p><p><b>(a) (3 points)</b> Infer the collision cross section.</p><p><b>(b) (3 points)</b> Relate cross section to radius for two equal spheres.</p><p><b>(c) (3 points)</b> Calculate <i>r</i>.</p><p><b>(d) (3 points)</b> Explain two reasons the inferred radius may not be a literal molecular radius.</p>"
+   "title": "Inferring an effective diameter",
+   "prompt": "<p>A beam measurement at target density <span class=\"fl-inline\">n_0=1.00\\times10^{25}\\,\\mathrm{m^{-3}}</span> gives mean free path <span class=\"fl-inline\">\\ell=4.00\\times10^{-7}\\,\\mathrm m</span>. Use the stationary-target model with equal hard spheres of radius <span class=\"fl-inline\">r</span>.</p><p><b>(a) (3 points)</b> Infer the collision cross section.</p><p><b>(b) (3 points)</b> Relate cross section to radius for two equal spheres.</p><p><b>(c) (3 points)</b> Calculate <i>r</i>.</p><p><b>(d) (3 points)</b> Explain two reasons the inferred radius may not be a literal molecular radius.</p>",
+   "section": "2"
   },
   {
    "id": "FRQ-06",
    "page": 15,
-   "title": "- Drift from collision ages",
-   "prompt": "<p>A special molecule of mass <i>m</i> is accelerated by constant force <i>F</i>, and collisions completely randomize its force-induced momentum with exponential mean time <i>τ</i>.</p><p><b>(a) (3 points)</b> Express force-induced velocity at an observation instant in terms of flight age.</p><p><b>(b) (3 points)</b> Average to obtain drift speed.</p><p><b>(c) (3 points)</b> Explain precisely why the half-factor argument fails.</p><p><b>(d) (3 points)</b> Generalize to incomplete momentum randomization.</p>"
+   "title": "Drift from collision ages",
+   "prompt": "<p>A tracer of mass <span class=\"fl-inline\">m</span> experiences constant force <span class=\"fl-inline\">F</span>. Independent collisions reset its directed momentum at exponentially distributed intervals of mean <span class=\"fl-inline\">\\tau</span>. Observe the steady state.</p><p><b>(a) (3 points)</b> Express force-induced velocity at an observation instant in terms of flight age.</p><p><b>(b) (3 points)</b> Average to obtain drift speed.</p><p><b>(c) (3 points)</b> Explain precisely why the half-factor argument fails.</p><p><b>(d) (3 points)</b> Generalize to incomplete momentum randomization.</p>",
+   "section": "3"
   },
   {
    "id": "FRQ-07",
    "page": 15,
-   "title": "- Numerical drift and mobility",
-   "prompt": "<p>A singly charged ion has mass <i>6.00×10<sup>−26</sup> kg</i>, momentum-relaxation time <i>1.50×10<sup>−10</sup> s</i>, and is placed in electric field <i>E=2.00×10<sup>3</sup> V m<sup>−1</sup></i>.</p><p><b>(a) (3 points)</b> Calculate force mobility.</p><p><b>(b) (3 points)</b> Calculate electric-field mobility magnitude.</p><p><b>(c) (3 points)</b> Calculate drift-speed magnitude.</p><p><b>(d) (3 points)</b> Compare with a <i>500 m s<sup>−1</sup></i> thermal speed and interpret.</p>"
+   "title": "Numerical drift and mobility",
+   "prompt": "<p>A singly charged ion has <span class=\"fl-inline\">m=6.00\\times10^{-26}\\,\\mathrm{kg}</span> and <span class=\"fl-inline\">\\tau_p=1.50\\times10^{-10}\\,\\mathrm s</span>. Apply <span class=\"fl-inline\">E=2.00\\times10^3\\,\\mathrm{V\\,m^{-1}}</span> and use <span class=\"fl-inline\">e=1.602176634\\times10^{-19}\\,\\mathrm C</span>.</p><p><b>(a) (3 points)</b> Calculate force mobility.</p><p><b>(b) (3 points)</b> Calculate electric-field mobility magnitude.</p><p><b>(c) (3 points)</b> Calculate drift-speed magnitude.</p><p><b>(d) (3 points)</b> Compare with a <i>500 m s<sup>−1</sup></i> thermal speed and interpret.</p>",
+   "section": "3"
   },
   {
    "id": "FRQ-08",
    "page": 16,
-   "title": "- Ionic conductance",
-   "prompt": "<p>A gas contains one ion species with <i>n<sub>i</sub>=5.00×10<sup>15</sup> m<sup>−3</sup></i>, <i>|q|=e</i>, force mobility <i>μ=1.00×10<sup>15</sup> m s<sup>−1</sup> N<sup>−1</sup></i>, between plates of area <i>A=2.00×10<sup>−3</sup> m<sup>2</sup></i> separated by <i>b=0.0100 m</i>.</p><p><b>(a) (3 points)</b> Derive the material conductivity.</p><p><b>(b) (3 points)</b> Calculate conductivity and conductance.</p><p><b>(c) (3 points)</b> Find current at <i>V=50.0 V</i>.</p><p><b>(d) (3 points)</b> State three omitted effects that could spoil Ohm's law.</p>"
+   "title": "Ionic conductance",
+   "prompt": "<p>One mobile ion species has density <span class=\"fl-inline\">n_i=5.00\\times10^{15}\\,\\mathrm{m^{-3}}</span>, charge magnitude <span class=\"fl-inline\">e=1.602176634\\times10^{-19}\\,\\mathrm C</span> and force mobility <span class=\"fl-inline\">\\mu=1.00\\times10^{15}\\,\\mathrm{s\\,kg^{-1}}</span>. Parallel plates have area <span class=\"fl-inline\">A=2.00\\times10^{-3}\\,\\mathrm{m^2}</span> and spacing <span class=\"fl-inline\">b=0.0100\\,\\mathrm m</span>. Assume a uniform field and density.</p><p><b>(a) (3 points)</b> Derive the material conductivity.</p><p><b>(b) (3 points)</b> Calculate conductivity and conductance.</p><p><b>(c) (3 points)</b> Find current at <i>V=50.0 V</i>.</p><p><b>(d) (3 points)</b> State three omitted effects that could spoil Ohm's law.</p>",
+   "section": "4"
   },
   {
    "id": "FRQ-09",
