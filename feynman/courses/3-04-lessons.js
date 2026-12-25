@@ -47,6 +47,17 @@ Feynman.add('3-04', 'lessons', [
    {
     "body": "<p>Exchange symmetry organizes atomic structure, solids, radiation, superfluids, superconductors, ultracold gases, and quantum-statistical correlations.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/3-04T-05-21.webp\" alt=\"Exchange Symmetry · Bosons · exchange: same sign · Fermions · exchange: opposite sign 1 2 · + · 1 2 · -\"></button><figcaption>Exchange leaves a bosonic state unchanged but reverses a fermionic state's sign.</figcaption></figure>",
     "heading": "Application"
+   },
+   {
+    "body": "<p>Three orthogonal one-particle modes have energies <span class=\"fl-inline\">0,\\epsilon,2\\epsilon</span>. Place two noninteracting particles in them. How many distinct states have total energy <span class=\"fl-inline\">2\\epsilon</span> for identical bosons, identical spin-polarized fermions and distinguishable particles?</p><p>The energy can be shared as <span class=\"fl-inline\">0+2\\epsilon</span> or <span class=\"fl-inline\">\\epsilon+\\epsilon</span>. The first choice has occupation vector <span class=\"fl-inline\">(1,0,1)</span>. Exchange fixes the relation between its two label assignments, leaving one boson state or one fermion state. The second choice gives <span class=\"fl-inline\">(0,2,0)</span>, which is allowed only for bosons among the two identical species.</p><p>Thus there are two boson states and one fermion state. Distinguishable particles admit three labeled possibilities, since either can carry all the energy and there is one way for both to occupy the middle mode.</p>",
+    "heading": "Worked example - Counting states when particle names disappear",
+    "kind": "example"
+   },
+   {
+    "body": "<p>Count the states at total energy <span class=\"fl-inline\">3\\epsilon</span>. Why do the boson and spin-polarized fermion counts agree here even though their state vectors differ?</p>",
+    "heading": "Self-check",
+    "kind": "check",
+    "answer": "<p>Only <span class=\"fl-inline\">\\epsilon+2\\epsilon</span> works. The occupied modes differ, so both exchange symmetries allow one state. Their relative signs under exchange differ. Distinguishable particles would have two states, depending on which particle occupies the higher mode.</p>"
    }
   ]
  },
@@ -98,6 +109,17 @@ Feynman.add('3-04', 'lessons', [
    {
     "body": "<p>Normalized two-boson states describe photon pairs, atom pairs, bunching experiments, pair correlations, and the building blocks of many-boson occupation space.</p>",
     "heading": "Application"
+   },
+   {
+    "body": "<p>Two normalized one-particle states <span class=\"fl-inline\">|u\\rangle</span> and <span class=\"fl-inline\">|v\\rangle</span> have overlap <span class=\"fl-inline\">\\langle u|v\\rangle=1/2</span>. Construct a symmetric two-boson state proportional to <span class=\"fl-inline\">|u\\rangle|v\\rangle+|v\\rangle|u\\rangle</span>. Why does dividing by <span class=\"fl-inline\">\\sqrt2</span> fail?</p><p>Each product vector has unit norm, but their mutual inner product is <span class=\"fl-inline\">\\langle u|v\\rangle\\langle v|u\\rangle=1/4</span>. The two cross terms enter with the same positive sign.</p><span class=\"fl-display\">\\|\\,|uv\\rangle+|vu\\rangle\\,\\|^2=2+2|\\langle u|v\\rangle|^2=\\tfrac52.</span><p>The required multiplier is <span class=\"fl-inline\">\\sqrt{2/5}</span>. This result interpolates between <span class=\"fl-inline\">1/\\sqrt2</span> for orthogonal modes and <span class=\"fl-inline\">1/2</span> for identical normalized modes, where the two terms represent exactly the same product vector.</p>",
+    "heading": "Worked example - Normalizing two overlapping wave packets",
+    "kind": "example"
+   },
+   {
+    "body": "<p>Can you normalize an antisymmetric combination for the same pair? What happens to its unnormalized norm as the overlap magnitude tends to one?</p>",
+    "heading": "Self-check",
+    "kind": "check",
+    "answer": "<p>Subtraction changes the two cross terms to negative contributions, giving squared norm <span class=\"fl-inline\">2-2(1/4)=3/2</span> and multiplier <span class=\"fl-inline\">\\sqrt{2/3}</span>. At unit overlap the two modes differ only by a phase. The antisymmetric vector vanishes, so it cannot be normalized there.</p>"
    }
   ]
  },
@@ -149,6 +171,17 @@ Feynman.add('3-04', 'lessons', [
    {
     "body": "<p>Fock-space notation is the natural language of photons, phonons, cold atoms, quantum optics, and many-body field theory.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/3-04T-09-25.webp\" alt=\"Bose Occupation · Creation ladder · n=0 · n=1 · n=2 · amplitude √1 · amplitude √2 · Normalized occupation · state n = n creations on vacuum, divided by √(n!) · a† on state n gives √(n+1) times state n+1 · probability or rate factor: n+1 · ladder amplitudes carry square roots; repeated creation produces factorial normalization\"></button><figcaption>Occupation ladders carry square-root amplitudes and factorial normalization.</figcaption></figure>",
     "heading": "Application"
+   },
+   {
+    "body": "<p>Mode A contains four bosons and mode B contains two. A weak coupling moves one particle from A to B through the operator <span class=\"fl-inline\">b^\\dagger a</span>. What is the matrix element between normalized occupation states, apart from the coupling constant?</p><p>Read the product from right to left. Removing one of four gives a factor <span class=\"fl-inline\">\\sqrt4</span>. Adding one to a mode containing two gives <span class=\"fl-inline\">\\sqrt3</span>.</p><span class=\"fl-display\">b^\\dagger a|4,2\\rangle=\\sqrt{12}\\,|3,3\\rangle.</span><p>The squared factor is 12. The matrix element includes both the availability of particles in the source and the enhancement associated with the occupied destination. The total occupation remains six.</p>",
+    "heading": "Worked example - Transferring one boson between occupied modes",
+    "kind": "example"
+   },
+   {
+    "body": "<p>From the original state <span class=\"fl-inline\">|4,2\\rangle</span>, compare a transfer in the reverse direction under the same coupling strength. Does the difference contradict reversibility?</p>",
+    "heading": "Self-check",
+    "kind": "check",
+    "answer": "<p>The reverse operator <span class=\"fl-inline\">a^\\dagger b</span> gives a squared factor <span class=\"fl-inline\">2(4+1)=10</span> for reaching <span class=\"fl-inline\">|5,1\\rangle</span>. This is a different pair of endpoints. Reversing the first transition starts at <span class=\"fl-inline\">|3,3\\rangle</span> and gives <span class=\"fl-inline\">3(3+1)=12</span> for reaching <span class=\"fl-inline\">|4,2\\rangle</span>, as required.</p>"
    }
   ]
  },
@@ -200,6 +233,17 @@ Feynman.add('3-04', 'lessons', [
    {
     "body": "<p>These occupation factors govern lasers, masers, optical amplifiers, cavity quantum electrodynamics, radiative lifetimes, and photon counting.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/3-04T-11-21.webp\" alt=\"Photon Transitions · low · high · low · high · low · high · absorption spontaneous stimulated\"></button><figcaption>Creation and annihilation factors separate spontaneous, stimulated, and absorption rates.</figcaption></figure>",
     "heading": "Application"
+   },
+   {
+    "body": "<p>A cavity contains 40 excited and 60 ground-state atoms with equal transition strengths and no degeneracy. In a short interval take the populations as fixed. In units of a common rate constant, what is the mean net rate of photon production in a mode containing <span class=\"fl-inline\">n</span> photons?</p><p>Emission has the factor <span class=\"fl-inline\">n+1</span> and absorption has the factor <span class=\"fl-inline\">n</span>. Subtract the two rates after multiplying by the respective atom counts.</p><span class=\"fl-display\">R=40(n+1)-60n=40-20n.</span><p>The mode gains photons at <span class=\"fl-inline\">n=0</span> through spontaneous emission, balances at <span class=\"fl-inline\">n=2</span>, and loses photons at <span class=\"fl-inline\">n=3</span>. Finite emission into an empty mode by itself says little about whether a strong seed will be amplified. Here the coefficient of the seed intensity is negative.</p>",
+    "heading": "Worked example - When does an atomic ensemble amplify a mode?",
+    "kind": "example"
+   },
+   {
+    "body": "<p>Reverse the two atomic populations. Can this idealized mode now have a positive occupation at which absorption balances emission? What could stop the growth in a real cavity?</p>",
+    "heading": "Self-check",
+    "kind": "check",
+    "answer": "<p>The net rate becomes <span class=\"fl-inline\">60+20n</span>, positive for every allowed <span class=\"fl-inline\">n</span>. Population depletion, saturation of the driving process and photons leaking through the mirrors can all limit the growth. The fixed-population short-time model omits those effects.</p>"
    }
   ]
  },
@@ -251,6 +295,17 @@ Feynman.add('3-04', 'lessons', [
    {
     "body": "<p>Planck's law supports thermometry, astronomy, climate radiation balance, thermal imaging, and the historical foundation of energy quantization.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/3-04T-13-21.webp\" alt=\"Blackbody Spectrum · frequency · energy density · cool · warm · hot · quantized photon occupation yields the finite Planck spectrum\"></button><figcaption>Growing photon mode density competes with exponentially falling Bose occupation to form Planck's spectrum.</figcaption></figure>",
     "heading": "Application"
+   },
+   {
+    "body": "<p>A cavity in thermal equilibrium is heated from <span class=\"fl-inline\">T</span> to <span class=\"fl-inline\">2T</span>. How much does its total radiation energy per volume increase? Use the spectrum per unit angular frequency and keep the volume fixed.</p><p>Each mode contributes a thermal mean energy and the density of modes adds two powers of frequency. In the integral over positive frequencies put <span class=\"fl-inline\">x=\\hbar\\omega/(k_BT)</span>.</p><span class=\"fl-display\">\\begin{aligned}u(T)&amp;=\\int_0^\\infty\\frac{\\hbar\\omega^3\\,d\\omega}{\\pi^2c^3(e^{\\hbar\\omega/(k_BT)}-1)}\\\\&amp;=\\frac{(k_BT)^4}{\\pi^2c^3\\hbar^3}\\int_0^\\infty\\frac{x^3\\,dx}{e^x-1}.\\end{aligned}</span><p>The dimensionless integral is unchanged. Three powers of temperature come from <span class=\"fl-inline\">\\omega^3</span> and one from the width element <span class=\"fl-inline\">d\\omega</span>. Doubling temperature therefore gives sixteen times the energy density.</p>",
+    "heading": "Worked example - Why the area under the thermal spectrum scales as the fourth power",
+    "kind": "example"
+   },
+   {
+    "body": "<p>At twice the temperature, compare the spectrum height at twice the original angular frequency with its old height. Where does the remaining factor in the total energy come from?</p>",
+    "heading": "Self-check",
+    "kind": "check",
+    "answer": "<p>At corresponding frequencies the exponential argument is unchanged while the numerator grows by <span class=\"fl-inline\">2^3=8</span>. Every corresponding frequency interval is twice as wide. Multiplying the eightfold height by the doubled width gives the sixteenfold integrated area.</p>"
    }
   ]
  },
@@ -302,6 +357,17 @@ Feynman.add('3-04', 'lessons', [
    {
     "body": "<p>Helium illustrates Bose statistics, superfluid hydrodynamics, quantized vortices, macroscopic coherence, and analogies with cold-atom condensates.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/3-04T-15-17.webp\" alt=\"Liquid Helium · macroscopic Bose occupation supports coherent, nearly frictionless flow\"></button><figcaption>Thermal wavelength overlap and collective phase coherence organize superfluid helium.</figcaption></figure>",
     "heading": "Application"
+   },
+   {
+    "body": "<p>For a simple helium-4 superfluid with a coherent phase <span class=\"fl-inline\">\\varphi</span>, the flow away from vortex cores is <span class=\"fl-inline\">\\mathbf v_s=(\\hbar/m)\\nabla\\varphi</span>. What speeds are allowed for uniform flow around a thin ring of circumference 1.0 cm? Take the atomic mass as <span class=\"fl-inline\">6.64\\times10^{-27}</span> kg.</p><p>Returning to the same point must restore the complex order parameter. The phase may change by <span class=\"fl-inline\">2\\pi n</span> for integer <span class=\"fl-inline\">n</span>. Integrating the velocity along the ring gives</p><span class=\"fl-display\">v_s L=\\frac{\\hbar}{m}2\\pi n=\\frac{nh}{m}.</span><p>Adjacent speeds differ by <span class=\"fl-inline\">h/(mL)\\simeq1.0\\times10^{-5}</span> m/s. The sign of the integer specifies circulation direction. This argument uses a coherent phase throughout the ring and says nothing by itself about the stability of a very fast flow.</p>",
+    "heading": "Worked example - Counting the phase turns around a superfluid ring",
+    "kind": "example"
+   },
+   {
+    "body": "<p>Double the ring circumference but keep the same winding integer. How do the speed and circulation change? What must fail locally for the winding to change continuously in time?</p>",
+    "heading": "Self-check",
+    "kind": "check",
+    "answer": "<p>The speed halves and the circulation <span class=\"fl-inline\">v_sL</span> stays fixed. To move from one integer to another, the complex order parameter must vanish somewhere on the path during a phase slip, allowing the phase to become undefined there.</p>"
    }
   ]
  },
@@ -353,6 +419,17 @@ Feynman.add('3-04', 'lessons', [
    {
     "body": "<p>Pauli exclusion explains periodic-table structure, chemical valence, electrical conduction, white-dwarf support, neutron stars, and Fermi-gas pressure.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/3-04T-17-22.webp\" alt=\"Pauli Exclusion · Allowed · opposite spin in one orbital · Forbidden · identical fermion state\"></button><figcaption>Antisymmetry cancels repeated complete fermion states and forces higher-mode occupation.</figcaption></figure>",
     "heading": "Application"
+   },
+   {
+    "body": "<p>Five noninteracting electrons occupy a one-dimensional infinite well at zero temperature. The spatial energies are <span class=\"fl-inline\">E_n=n^2E_1</span> for <span class=\"fl-inline\">n=1,2,\\ldots</span>, with two spin states per level. Find the ground-state energy and compare it with the value if all spins are required to be parallel.</p><p>In the unrestricted case put two electrons in each of the first two orbitals and one in the third. Opposite spins make the two complete states in a shared orbital distinct.</p><span class=\"fl-display\">E_{\\rm total}=(2+2\\cdot4+9)E_1=19E_1.</span><p>With parallel spins each spatial orbital can hold just one electron. Filling the first five gives <span class=\"fl-inline\">(1+4+9+16+25)E_1=55E_1</span>. This increase in kinetic energy follows from the allowed states even when direct electric repulsion is omitted.</p>",
+    "heading": "Worked example - Filling a one-dimensional well one particle at a time",
+    "kind": "example"
+   },
+   {
+    "body": "<p>What is the cost of adding a sixth electron in each case if the well remains unchanged? Ignore any energy used to maintain the spin constraint.</p>",
+    "heading": "Self-check",
+    "kind": "check",
+    "answer": "<p>With both spin directions available, the sixth electron takes the remaining spin state at <span class=\"fl-inline\">n=3</span> for <span class=\"fl-inline\">9E_1</span>. With all spins parallel it must use <span class=\"fl-inline\">n=6</span> for <span class=\"fl-inline\">36E_1</span>. The energy to add one particle is set by the lowest available complete state.</p>"
    }
   ]
  },
