@@ -9,7 +9,8 @@ Feynman.add('1-06', 'practice', {
     "It replaces the need to identify which outcomes an experiment can produce.",
     "It assigns quantitative weights to possible observations given stated preparation and information.",
     "It is meaningful only after infinitely many trials have physically occurred."
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-02",
@@ -20,7 +21,8 @@ Feynman.add('1-06', 'practice', {
     "There are six possible sums that can be made with one die.",
     "A die must show each face exactly once in every block of six tosses.",
     "The physical die and tossing procedure are modeled as symmetric among its six faces."
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-03",
@@ -31,7 +33,8 @@ Feynman.add('1-06', 'practice', {
     "<i>3/10</i>",
     "<i>1/3</i>",
     "<i>1/2</i>"
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-04",
@@ -42,7 +45,8 @@ Feynman.add('1-06', 'practice', {
     "<i>0.27</i>",
     "<i>1.37</i>",
     "<i>0.37</i>"
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-05",
@@ -53,7 +57,8 @@ Feynman.add('1-06', 'practice', {
     "<i>16/52</i>",
     "<i>17/52</i>",
     "<i>4/52</i>"
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-06",
@@ -64,7 +69,8 @@ Feynman.add('1-06', 'practice', {
     "They are dependent because observing one makes the other impossible.",
     "<i>P(A∪ B)=P(A)P(B)</i>.",
     "They are independent because neither changes the other."
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-07",
@@ -73,9 +79,10 @@ Feynman.add('1-06', 'practice', {
    "choices": [
     "<i>1/3</i>",
     "<i>1/13</i>",
-    "<i>4/52</i>",
+    "<span class=\"fl-inline\">1/12</span>",
     "<i>1/4</i>"
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-08",
@@ -86,18 +93,20 @@ Feynman.add('1-06', 'practice', {
     "<i>(4)/(52)+(3)/(51)</i>",
     "<i>(4)/(52)(3)/(51)</i>",
     "<i>(4)/(52)(4)/(51)</i>"
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-09",
    "page": 5,
-   "prompt": "<p>Which pair of events is independent for two fair coin tosses?</p>",
+   "prompt": "<p>Two fair coin tosses give four equally likely ordered outcomes. Which pair of events is independent?</p>",
    "choices": [
     "\"First toss is heads\" and \"there is at least one head.\"",
     "\"First toss is heads\" and \"second toss is heads.\"",
     "\"First toss is heads\" and \"first toss is tails.\"",
     "\"There are two heads\" and \"there is at least one tail.\""
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-10",
@@ -108,7 +117,8 @@ Feynman.add('1-06', 'practice', {
     "Repeated observations cannot constrain a probability model.",
     "The physical outcome changes to match the observer's preference.",
     "They may condition on different information or use different justified models."
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-11",

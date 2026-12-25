@@ -2,7 +2,7 @@ Feynman.add('1-06', 'answers', {
  "MCQ-01": {
   "answer": "C",
   "page": 3,
-  "why": "<p>A probability assignment is tied to specified preparation, information, outcomes, and modeling assumptions.</p>",
+  "why": "<p>A model specifies a preparation, the possible observations and a probability for each. A fair-coin model assigns <span class=\"fl-inline\">1/2</span> to heads even before the first toss. Repeated tosses let us test that assignment.</p>",
   "other": {
    "A": "<p>Probability generally does not determine which member of the possible-outcome set will occur in one trial.</p>",
    "B": "<p>Defining the sample space is necessary before assigning probabilities.</p>",
@@ -12,7 +12,7 @@ Feynman.add('1-06', 'answers', {
  "MCQ-02": {
   "answer": "D",
   "page": 3,
-  "why": "<p>Rotational symmetry plus a fair tossing model justifies equal weight on six faces.</p>",
+  "why": "<p>The assumed symmetry of the throwing procedure makes all six faces equally likely. Call the weight of each face <span class=\"fl-inline\">p</span>. Since one face must land uppermost,</p><span class=\"fl-display\">6p=1,\\qquad P(4)=p=\\frac16.</span><p>This predicts a long-run fraction. A particular set of six throws can include repeated faces.</p>",
   "other": {
    "A": "<p>Labels alone do not create equal likelihood; physical symmetry or evidence is needed.</p>",
    "B": "<p>The question concerns faces, not sums of multiple dice.</p>",
@@ -22,7 +22,7 @@ Feynman.add('1-06', 'answers', {
  "MCQ-03": {
   "answer": "B",
   "page": 3,
-  "why": "<p>Three of ten equally selectable balls are green, so <i>P(G)=3/10</i>.</p>",
+  "why": "<p>Blind mixing makes each of the ten balls equally selectable. The three distinct green balls represent mutually exclusive ways to draw green.</p><span class=\"fl-display\">P(G)=\\frac{3}{3+7}=\\frac3{10}.</span><p>As a check, the remaining probability <span class=\"fl-inline\">7/10</span> accounts for every yellow ball.</p>",
   "other": {
    "A": "<p>The denominator must count all ten balls, not only yellow ones.</p>",
    "C": "<p>This treats the three green balls as one of three equally likely categories, which is not the draw model.</p>",
@@ -32,7 +32,7 @@ Feynman.add('1-06', 'answers', {
  "MCQ-04": {
   "answer": "A",
   "page": 3,
-  "why": "<p><i>P(A<sup>c</sup>)=1-P(A)=1-0.37=0.63</i>.</p>",
+  "why": "<p>Every trial falls in exactly one of <span class=\"fl-inline\">A</span> or its complement <span class=\"fl-inline\">A^c</span>. Their probabilities must therefore add to one.</p><span class=\"fl-display\">P(A^c)=1-P(A)=0.63.</span><p>In a hundred similar trials that corresponds to an expected 63 outcomes outside <span class=\"fl-inline\">A</span>.</p>",
   "other": {
    "B": "<p>Subtracting <i>0.10</i> has no complement-rule basis.</p>",
    "C": "<p>A probability cannot exceed <i>1</i>.</p>",
@@ -42,7 +42,7 @@ Feynman.add('1-06', 'answers', {
  "MCQ-05": {
   "answer": "B",
   "page": 4,
-  "why": "<p>Inclusion-exclusion gives <i>(13+4-1)/52=16/52</i>.</p>",
+  "why": "<p>Count the thirteen hearts and the four aces. The ace of hearts appears in both lists, so subtract one card before dividing by the deck size.</p><span class=\"fl-display\">P(A\\cup B)=\\frac{13+4-1}{52}</span><span class=\"fl-display\">=\\frac{16}{52}=\\frac4{13}.</span><p>This gives the same count as thirteen hearts plus the three aces in the other suits.</p>",
   "other": {
    "A": "<p>This counts hearts only and omits the three non-heart aces.</p>",
    "C": "<p><i>13+4=17</i> double-counts the ace of hearts.</p>",
@@ -52,7 +52,7 @@ Feynman.add('1-06', 'answers', {
  "MCQ-06": {
   "answer": "B",
   "page": 4,
-  "why": "<p>Nonzero mutually exclusive events are necessarily dependent.</p>",
+  "why": "<p>Mutually exclusive events never occur together. Because both have positive probability, observing <span class=\"fl-inline\">A</span> changes the probability of <span class=\"fl-inline\">B</span>.</p><span class=\"fl-display\">P(B\\mid A)=\\frac{P(A\\cap B)}{P(A)}</span><span class=\"fl-display\">=0\\ne P(B).</span><p>For independent events the two probabilities would have to agree.</p>",
   "other": {
    "A": "<p>Mutual exclusion gives <i>P(A∩ B)=0</i>, while the product is positive.</p>",
    "C": "<p>For mutually exclusive events, <i>P(A∪ B)=P(A)+P(B)</i>.</p>",
@@ -62,17 +62,17 @@ Feynman.add('1-06', 'answers', {
  "MCQ-07": {
   "answer": "A",
   "page": 4,
-  "why": "<p>Four of the twelve face cards are kings, so <i>4/12=1/3</i>.</p>",
+  "why": "<p>The information restricts the sample space to four jacks, four queens and four kings. All twelve are equally likely under that condition.</p><span class=\"fl-display\">P(K\\mid F)=\\frac{P(K\\cap F)}{P(F)}</span><span class=\"fl-display\">=\\frac{4/52}{12/52}=\\frac13.</span><p>Every king already qualifies as a face card, so the numerator counts all four.</p>",
   "other": {
    "B": "<p><i>1/13</i> is the chance of one rank before conditioning on face-card status.</p>",
-   "C": "<p><i>4/52</i> ignores the given information.</p>",
+   "C": "<p>One twelfth is the probability of a particular king, such as the king of hearts. Any of four suits qualifies.</p>",
    "D": "<p>There are three face-card ranks, not four.</p>"
   }
  },
  "MCQ-08": {
   "answer": "C",
   "page": 4,
-  "why": "<p>After one queen, three queens remain among fifty-one cards, giving <i>(4/52)(3/51)</i>.</p>",
+  "why": "<p>The first card must be one of four queens. Conditional on that success, three queens remain among fifty-one cards. Multiply the probabilities along that path.</p><span class=\"fl-display\">P(Q_1\\cap Q_2)=\\frac4{52}\\frac3{51}</span><span class=\"fl-display\">=\\frac1{221}.</span><p>Drawing without replacement changes both the favorable count and the total for the second draw.</p>",
   "other": {
    "A": "<p>The draws are not independent without replacement.</p>",
    "B": "<p>\"Both\" uses multiplication of a conditional probability, not addition.</p>",
@@ -82,7 +82,7 @@ Feynman.add('1-06', 'answers', {
  "MCQ-09": {
   "answer": "B",
   "page": 4,
-  "why": "<p>Under the model, the second result is unaffected by the first.</p>",
+  "why": "<p>The four equally likely sequences are HH, HT, TH and TT. Among the two starting with H, exactly one ends with H. Thus</p><span class=\"fl-display\">P(H_2\\mid H_1)=\\frac12=P(H_2).</span><p>Learning the first result leaves the second probability unchanged, which is the test for independence.</p>",
   "other": {
    "A": "<p>Given first heads, at least one head is certain, whereas its unconditional probability is <i>3/4</i>, so the conditional probability changes.</p>",
    "C": "<p>They are mutually exclusive outcomes of the same toss.</p>",
@@ -92,7 +92,7 @@ Feynman.add('1-06', 'answers', {
  "MCQ-10": {
   "answer": "D",
   "page": 4,
-  "why": "<p>Probabilities are conditional on what is known and which model is accepted.</p>",
+  "why": "<p>The event can be identical while the conditioning information differs. Suppose a shuffled card is hidden. An observer with no further information gives <span class=\"fl-inline\">P(\\text{king})=1/13</span>. An observer who knows it is a face card assigns <span class=\"fl-inline\">1/3</span>. Each probability follows from the cards still possible for that observer.</p>",
   "other": {
    "A": "<p>Each coherent probability model must still normalize.</p>",
    "B": "<p>Repeated observations are central evidence for calibrating and testing probability models.</p>",
