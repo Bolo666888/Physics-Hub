@@ -507,57 +507,62 @@ Feynman.add('2-07', 'practice', {
   {
    "id": "MCQ-43",
    "page": 14,
-   "prompt": "<p>What sign appears in the linear screening equation <i>d<sup>2</sup>φ/dx<sup>2</sup>= ?</i></p>",
+   "prompt": "<p>Which expression belongs on the right of <span class=\"fl-inline\">d^2\\phi/dx^2</span> in the linear planar screening equation?</p>",
    "choices": [
     "Zero for every electrolyte.",
-    "<i>+λ<sub>D</sub><sup>2</sup>φ</i>",
-    "<i>-φ/λ<sub>D</sub><sup>2</sup></i>",
-    "<i>+φ/λ<sub>D</sub><sup>2</sup></i>"
-   ]
+    "<span class=\"fl-inline\">+\\lambda_D^2\\phi</span>",
+    "<span class=\"fl-inline\">-\\phi/\\lambda_D^2</span>",
+    "<span class=\"fl-inline\">+\\phi/\\lambda_D^2</span>"
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-44",
    "page": 15,
-   "prompt": "<p>A first grid harmonic drops to about <i>0.00187</i> after what height?</p>",
+   "prompt": "<p>Above a grid of spacing <span class=\"fl-inline\">a</span>, at what height does the first harmonic drop to about <span class=\"fl-inline\">0.00187</span> of its surface amplitude?</p>",
    "choices": [
-    "Ten grid spacings are always required.",
-    "One e-folding length equal to <i>a</i>.",
-    "One grid spacing.",
-    "One half spacing gives exactly zero."
-   ]
+    "Ten spacings.",
+    "One e-folding length, <span class=\"fl-inline\">a/(2\\pi)</span>.",
+    "One grid spacing, <span class=\"fl-inline\">a</span>.",
+    "Half a spacing, <span class=\"fl-inline\">a/2</span>."
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-45",
    "page": 15,
-   "prompt": "<p>What does the maximum principle imply for a harmonic potential with fixed boundary values?</p>",
+   "prompt": "<p>A harmonic potential is continuous up to the fixed boundary of a bounded, connected region. What follows from the maximum principle?</p>",
    "choices": [
     "The field must have the same direction everywhere.",
     "The potential must be zero everywhere.",
-    "An interior value cannot exceed every boundary maximum or fall below every boundary minimum.",
+    "Every interior value lies between the minimum and maximum boundary values, inclusive.",
     "Every interior point equals the boundary average."
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-46",
    "page": 15,
-   "prompt": "<p>An electrolytic tank can model a two-dimensional electrostatic potential because</p>",
+   "prompt": "<p>Why can a shallow electrolytic tank of uniform conductivity model a two-dimensional electrostatic problem in a charge-free region?</p>",
    "choices": [
-    "water molecules are electrons.",
-    "gravity is identical to electric charge.",
-    "the relevant scalar fields obey the same Laplace equation with analogous boundaries.",
-    "all three-dimensional effects become exact."
-   ]
+    "The current density has the units of electric field.",
+    "The liquid contains no mobile charges.",
+    "Both potentials obey Laplace's equation with corresponding boundary data.",
+    "The tank makes every three-dimensional boundary condition exact."
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-47",
    "page": 15,
-   "prompt": "<p>For <i>F(ζ)=lnζ</i>, which radial dependence appears in the real part?</p>",
+   "prompt": "<p>For a dimensionless complex coordinate <span class=\"fl-inline\">\\zeta</span> of magnitude <span class=\"fl-inline\">r</span>, what is the real part of <span class=\"fl-inline\">F(\\zeta)=\\ln\\zeta</span>?</p>",
    "choices": [
-    "<i>r<sup>2</sup></i>",
-    "<i>ln r</i>",
-    "<i>1/r<sup>2</sup></i>",
+    "<span class=\"fl-inline\">r^2</span>",
+    "<span class=\"fl-inline\">\\ln r</span>",
+    "<span class=\"fl-inline\">1/r^2</span>",
     "A constant independent of radius."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-48",
@@ -568,18 +573,20 @@ Feynman.add('2-07', 'practice', {
     "a requirement that the conductor be spherical.",
     "proof that electric potential is physically random.",
     "a choice needed to make the phase single valued on the selected domain."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-49",
    "page": 16,
-   "prompt": "<p>The plasma oscillator equation predicts amplitude-independent frequency only because</p>",
+   "prompt": "<p>In the small-disturbance electron plasma model, what explains the independence of the predicted frequency from oscillation amplitude?</p>",
    "choices": [
-    "temperature is always infinite.",
-    "electron charge is zero.",
-    "all displacements are infinitely large.",
-    "the restoring force has been linearized as proportional to displacement."
-   ]
+    "The model requires infinite temperature.",
+    "The electron charge vanishes.",
+    "The model assumes arbitrarily large displacements.",
+    "The restoring force is linear in displacement."
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-50",
@@ -587,10 +594,11 @@ Feynman.add('2-07', 'practice', {
    "prompt": "<p>Which change lowers the electron plasma frequency?</p>",
    "choices": [
     "Increasing the effective carrier mass while holding density fixed.",
-    "Replacing <i>m<sub>e</sub></i> by a smaller mass.",
+    "Replacing the carrier mass by a smaller mass.",
     "Increasing electron density.",
     "Increasing the charge magnitude."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "FRQ-01",

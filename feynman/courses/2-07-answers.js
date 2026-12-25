@@ -422,81 +422,81 @@ Feynman.add('2-07', 'answers', {
  "MCQ-43": {
   "answer": "D",
   "page": 27,
-  "why": "<p>The induced charge has opposite sign to potential; Poisson's extra minus makes the curvature coefficient positive.</p>",
+  "why": "<p>Linear ionic response gives a charge density opposite in sign to the potential. In the planar problem Poisson's equation contributes a second minus sign.</p><span class=\"fl-display\">\\rho=-\\frac{\\epsilon}{\\lambda_D^2}\\phi,\\qquad \\phi''=-\\frac{\\rho}{\\epsilon}=\\frac{\\phi}{\\lambda_D^2}</span><p>A positive coefficient allows the physically required decaying solution.</p>",
   "other": {
-   "A": "<p>Mobile ions create a nonzero induced charge response. The option may resemble a familiar formula or trend, but it changes a sign, variable, boundary condition, scale, or physical interpretation required by this problem.</p>",
-   "B": "<p>The coefficient has the wrong dimensions. The option may resemble a familiar formula or trend, but it changes a sign, variable, boundary condition, scale, or physical interpretation required by this problem.</p>",
-   "C": "<p>That sign gives undamped sinusoidal spatial behavior rather than monotonic screening. The option may resemble a familiar formula or trend, but it changes a sign, variable, boundary condition, scale, or physical interpretation required by this problem.</p>"
+   "A": "<p>Mobile ions create a nonzero induced charge response.</p>",
+   "B": "<p>The coefficient has the wrong dimensions.</p>",
+   "C": "<p>That sign gives undamped sinusoidal spatial behavior rather than monotonic screening.</p>"
   }
  },
  "MCQ-44": {
   "answer": "C",
   "page": 28,
-  "why": "<p>At <i>z=a</i>, the factor is <i>e<sup>−2π</sup>≈0.00187</i>.</p>",
+  "why": "<p>The first harmonic falls by <span class=\"fl-inline\">e^{-2\\pi z/a}</span>. One grid spacing means <span class=\"fl-inline\">z=a</span>, so the exponent is <span class=\"fl-inline\">-2\\pi</span> and the ratio is about <span class=\"fl-inline\">0.00187</span>. The e-folding length itself is only <span class=\"fl-inline\">a/(2\\pi)</span>.</p>",
   "other": {
-   "A": "<p>Most corrugation is already gone within one spacing for the first harmonic. The option may resemble a familiar formula or trend, but it changes a sign, variable, boundary condition, scale, or physical interpretation required by this problem.</p>",
-   "B": "<p>The e-folding length is <i>a/(2π)</i>, not <i>a</i>. The option may resemble a familiar formula or trend, but it changes a sign, variable, boundary condition, scale, or physical interpretation required by this problem.</p>",
-   "D": "<p>Exponential attenuation never becomes exactly zero at finite height. The option may resemble a familiar formula or trend, but it changes a sign, variable, boundary condition, scale, or physical interpretation required by this problem.</p>"
+   "A": "<p>Most corrugation is already gone within one spacing for the first harmonic.</p>",
+   "B": "<p>At one e-folding length the fraction is <span class=\"fl-inline\">e^{-1}\\simeq0.368</span>, much larger than the stated fraction.</p>",
+   "D": "<p>At half a spacing the reduction factor is <span class=\"fl-inline\">e^{-\\pi}\\simeq0.0432</span>.</p>"
   }
  },
  "MCQ-45": {
   "answer": "C",
   "page": 28,
-  "why": "<p>A nonconstant harmonic function has no strict interior maximum or minimum in the domain.</p>",
+  "why": "<p>By the mean-value property an interior maximum can equal the average on every small surrounding circle only if all the values there equal it. In a connected region that forces constancy. The same argument applied to <span class=\"fl-inline\">-\\phi</span> bounds the minimum.</p>",
   "other": {
-   "A": "<p>The principle constrains extrema, not a uniform gradient direction. The option may resemble a familiar formula or trend, but it changes a sign, variable, boundary condition, scale, or physical interpretation required by this problem.</p>",
-   "B": "<p>Nonzero boundary values create nonzero harmonic solutions. The option may resemble a familiar formula or trend, but it changes a sign, variable, boundary condition, scale, or physical interpretation required by this problem.</p>",
-   "D": "<p>The local mean-value property does not make every point equal one global boundary average. The option may resemble a familiar formula or trend, but it changes a sign, variable, boundary condition, scale, or physical interpretation required by this problem.</p>"
+   "A": "<p>The principle constrains extrema, not a uniform gradient direction.</p>",
+   "B": "<p>Nonzero boundary values create nonzero harmonic solutions.</p>",
+   "D": "<p>The local mean-value property does not make every point equal one global boundary average.</p>"
   }
  },
  "MCQ-46": {
   "answer": "C",
   "page": 29,
-  "why": "<p>Mathematical equivalence of the boundary-value equations lets measured voltage or flow represent the desired solution after scaling.</p>",
+  "why": "<p>Steady current requires <span class=\"fl-inline\">\\nabla\\cdot\\mathbf J=0</span>. If the conductivity <span class=\"fl-inline\">\\sigma</span> is uniform, the relation <span class=\"fl-inline\">\\mathbf J=-\\sigma\\nabla V</span> gives <span class=\"fl-inline\">\\nabla^2V=0</span>. With matching electrode shapes and boundary data, the scaled potential solves the same two-dimensional electrostatic problem.</p>",
   "other": {
-   "A": "<p>An analog matches equations, not microscopic identity. The option may resemble a familiar formula or trend, but it changes a sign, variable, boundary condition, scale, or physical interpretation required by this problem.</p>",
-   "B": "<p>The forces can differ while the scalar equations share structure. The option may resemble a familiar formula or trend, but it changes a sign, variable, boundary condition, scale, or physical interpretation required by this problem.</p>",
-   "D": "<p>An analog has finite-size and electrode limitations and is best for an effectively two-dimensional domain. The option may resemble a familiar formula or trend, but it changes a sign, variable, boundary condition, scale, or physical interpretation required by this problem.</p>"
+   "A": "<p>Their units differ by a factor with the dimensions of conductivity. Equivalence follows from the equations for the potentials.</p>",
+   "B": "<p>Mobile charges carry the tank current. The steady-state requirement is zero divergence of current density.</p>",
+   "D": "<p>An analog has finite-size and electrode limitations and is best for an effectively two-dimensional domain.</p>"
   }
  },
  "MCQ-47": {
   "answer": "B",
   "page": 29,
-  "why": "<p>Writing <i>ζ=re<sup>iθ</sup></i> gives <i>lnζ=ln r+iθ</i> on a chosen branch.</p>",
+  "why": "<p>On a chosen branch write <span class=\"fl-inline\">\\zeta=r e^{i\\theta}</span> with <span class=\"fl-inline\">r&gt;0</span>. Taking its logarithm separates the radial and angular dependence.</p><span class=\"fl-display\">\\ln\\zeta=\\ln r+i\\theta</span><p>Changing branch shifts the imaginary part by a multiple of <span class=\"fl-inline\">2\\pi</span> while leaving the real part fixed.</p>",
   "other": {
-   "A": "<p>That belongs to a quadratic polynomial, not a logarithm. The option may resemble a familiar formula or trend, but it changes a sign, variable, boundary condition, scale, or physical interpretation required by this problem.</p>",
-   "C": "<p>This is a reciprocal-power behavior rather than logarithmic. The option may resemble a familiar formula or trend, but it changes a sign, variable, boundary condition, scale, or physical interpretation required by this problem.</p>",
-   "D": "<p>The real part changes with <i>r</i> and represents a line-source-like potential. The option may resemble a familiar formula or trend, but it changes a sign, variable, boundary condition, scale, or physical interpretation required by this problem.</p>"
+   "A": "<p>That belongs to a quadratic polynomial, not a logarithm.</p>",
+   "C": "<p>This is a reciprocal-power behavior rather than logarithmic.</p>",
+   "D": "<p>The real part changes with <i>r</i> and represents a line-source-like potential.</p>"
   }
  },
  "MCQ-48": {
   "answer": "D",
   "page": 30,
-  "why": "<p>Fractional powers change after a full turn around a branch point unless the domain is cut and a branch chosen.</p>",
+  "why": "<p>For <span class=\"fl-inline\">\\sqrt{\\zeta}=\\sqrt r\\,e^{i\\theta/2}</span> a full turn in <span class=\"fl-inline\">\\theta</span> introduces a factor <span class=\"fl-inline\">e^{i\\pi}=-1</span>. Choosing a branch cut permits a continuous choice of angle on the remaining domain, so the potential assigns one value at each permitted point.</p>",
   "other": {
-   "A": "<p>A branch choice does not impose a charge condition. The option may resemble a familiar formula or trend, but it changes a sign, variable, boundary condition, scale, or physical interpretation required by this problem.</p>",
-   "B": "<p>Branch structure is common in planar corner mappings and does not imply spherical geometry. The option may resemble a familiar formula or trend, but it changes a sign, variable, boundary condition, scale, or physical interpretation required by this problem.</p>",
-   "C": "<p>The ambiguity is mathematical bookkeeping tied to domain topology, not randomness. The option may resemble a familiar formula or trend, but it changes a sign, variable, boundary condition, scale, or physical interpretation required by this problem.</p>"
+   "A": "<p>A branch choice does not impose a charge condition.</p>",
+   "B": "<p>Branch structure is common in planar corner mappings and does not imply spherical geometry.</p>",
+   "C": "<p>The ambiguity is mathematical bookkeeping tied to domain topology, not randomness.</p>"
   }
  },
  "MCQ-49": {
   "answer": "D",
   "page": 31,
-  "why": "<p>A linear harmonic oscillator has a frequency determined by coefficients, not amplitude.</p>",
+  "why": "<p>In the linearized electron model, <span class=\"fl-inline\">\\ddot s+\\omega_p^2s=0</span>. Substituting <span class=\"fl-inline\">s=A\\cos(\\omega t)</span> gives <span class=\"fl-inline\">(\\omega_p^2-\\omega^2)A\\cos(\\omega t)=0</span>. Every nonzero allowed amplitude produces the same frequency. Nonlinear terms can change that conclusion.</p>",
   "other": {
-   "A": "<p>The cold model neglects thermal pressure rather than requiring infinite temperature. The option may resemble a familiar formula or trend, but it changes a sign, variable, boundary condition, scale, or physical interpretation required by this problem.</p>",
-   "B": "<p>The restoring force exists precisely because electrons are charged. The option may resemble a familiar formula or trend, but it changes a sign, variable, boundary condition, scale, or physical interpretation required by this problem.</p>",
-   "C": "<p>The derivation assumes small strain and small disturbance. The option may resemble a familiar formula or trend, but it changes a sign, variable, boundary condition, scale, or physical interpretation required by this problem.</p>"
+   "A": "<p>The cold model neglects thermal pressure rather than requiring infinite temperature.</p>",
+   "B": "<p>The restoring force exists precisely because electrons are charged.</p>",
+   "C": "<p>The derivation assumes small strain and small disturbance.</p>"
   }
  },
  "MCQ-50": {
   "answer": "A",
   "page": 31,
-  "why": "<p>The frequency varies as the inverse square root of mass.</p>",
+  "why": "<p>In <span class=\"fl-inline\">\\omega_p=\\sqrt{n_0 e^2/(\\epsilon_0 m)}</span> the mass appears in the denominator. If the effective mass quadruples with all other parameters fixed, the same restoring force gives half the angular frequency.</p>",
   "other": {
-   "B": "<p>Smaller inertia raises rather than lowers the natural rate. The option may resemble a familiar formula or trend, but it changes a sign, variable, boundary condition, scale, or physical interpretation required by this problem.</p>",
-   "C": "<p>That strengthens the restoring field and raises frequency. The option may resemble a familiar formula or trend, but it changes a sign, variable, boundary condition, scale, or physical interpretation required by this problem.</p>",
-   "D": "<p>Frequency magnitude grows with charge magnitude in the ideal expression. The option may resemble a familiar formula or trend, but it changes a sign, variable, boundary condition, scale, or physical interpretation required by this problem.</p>"
+   "B": "<p>Smaller inertia raises rather than lowers the natural rate.</p>",
+   "C": "<p>That strengthens the restoring field and raises frequency.</p>",
+   "D": "<p>Frequency magnitude grows with charge magnitude in the ideal expression.</p>"
   }
  },
  "FRQ-01": {
