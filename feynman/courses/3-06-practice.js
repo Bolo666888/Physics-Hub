@@ -653,19 +653,22 @@ Feynman.add('3-06', 'practice', {
    "id": "FRQ-08",
    "page": 16,
    "title": "Y-axis quarter turn",
-   "prompt": "<p>A <i>90<sup>°</sup> y</i>-rotation matrix is sought as a continuous unitary square root of the standard <i>180<sup>°</sup></i> result.</p><p><b>(a) (3 points)</b> Parameterize a real continuous unitary square root of the standard <i>y</i>-axis half turn.</p><p><b>(b) (3 points)</b> Solve for its four entries and select the branch connected continuously to identity.</p><p><b>(c) (3 points)</b> Apply it to <i>+z</i>, then square it and compare with the known half-turn matrix.</p><p><b>(d) (3 points)</b> Reverse the angle and verify explicitly that the new matrix is the inverse.</p>"
+   "prompt": "<p>A <i>90<sup>°</sup> y</i>-rotation matrix is sought as a continuous unitary square root of the standard <i>180<sup>°</sup></i> result.</p><p><b>(a) (3 points)</b> Parameterize a real continuous unitary square root of the standard <i>y</i>-axis half turn.</p><p><b>(b) (3 points)</b> Solve for its four entries and select the branch for the direct positive quarter turn starting from identity, with no extra full turns.</p><p><b>(c) (3 points)</b> Apply it to <i>+z</i>, then square it and compare with the known half-turn matrix.</p><p><b>(d) (3 points)</b> Reverse the angle and verify explicitly that the new matrix is the inverse.</p>",
+   "section": "4"
   },
   {
    "id": "FRQ-09",
    "page": 16,
    "title": "X-axis rotation by conjugation",
-   "prompt": "<p>Only arbitrary <i>z</i> rotations and <i>±90<sup>°</sup> y</i> rotations are assumed known.</p><p><b>(a) (3 points)</b> State the three passive rotations that carry a known <i>z</i> rotation into an <i>x</i> rotation.</p><p><b>(b) (3 points)</b> Multiply the half-angle matrices in physical order and derive the <i>i</i>-weighted off-diagonal entries.</p><p><b>(c) (3 points)</b> Apply a quarter turn to <i>+z</i> and identify the transverse state with a later analyzer.</p><p><b>(d) (3 points)</b> Reverse the sequence and prove it equals the conjugate-transpose inverse.</p>"
+   "prompt": "<p>Only arbitrary <i>z</i> rotations and <i>±90<sup>°</sup> y</i> rotations are assumed known.</p><p><b>(a) (3 points)</b> State the three passive rotations that carry a known <i>z</i> rotation into an <i>x</i> rotation.</p><p><b>(b) (3 points)</b> Multiply the half-angle matrices in physical order and derive the <i>i</i>-weighted off-diagonal entries.</p><p><b>(c) (3 points)</b> Apply a quarter turn to <i>+z</i> and identify the transverse state with a later analyzer.</p><p><b>(d) (3 points)</b> Undo the sequence by inverting the steps in reverse order and prove it equals the conjugate-transpose inverse.</p>",
+   "section": "5"
   },
   {
    "id": "FRQ-10",
    "page": 16,
    "title": "Relative phase tomography",
-   "prompt": "<p>Two sources emit <i>(1,1)/√(2)</i> and <i>(1,i)/√(2)</i>, which have identical <i>z</i>-basis count distributions.</p><p><b>(a) (3 points)</b> Write the two candidate spinors and explain why one <i>z</i>-basis histogram is insufficient.</p><p><b>(b) (3 points)</b> Compute their <i>x</i>- and <i>y</i>-analyzer amplitudes before squaring.</p><p><b>(c) (3 points)</b> Identify a minimal measurement set that distinguishes the candidates and verifies normalization.</p><p><b>(d) (3 points)</b> Multiply each candidate by an arbitrary common phase and prove the full data set is invariant.</p>"
+   "prompt": "<p>Two sources emit <i>(1,1)/√(2)</i> and <i>(1,i)/√(2)</i>, which have identical <i>z</i>-basis count distributions.</p><p><b>(a) (3 points)</b> Write the two candidate spinors and explain why one <i>z</i>-basis histogram is insufficient.</p><p><b>(b) (3 points)</b> Compute their <i>x</i>- and <i>y</i>-analyzer amplitudes before squaring.</p><p><b>(c) (3 points)</b> Identify a minimal measurement set that distinguishes the candidates and verifies normalization.</p><p><b>(d) (3 points)</b> Multiply each candidate by an arbitrary common phase and prove the full data set is invariant.</p>",
+   "section": "6"
   },
   {
    "id": "FRQ-11",
