@@ -316,22 +316,22 @@ Feynman.add('2-35', 'lessons', [
   "page": 14,
   "groups": [
    {
-    "body": "<p><b>Problem.</b> An atom has <i>j=3/2</i>. List the allowed projections and count the field-split components.</p><p><b>Plan.</b> Use unit-spaced magnetic quantum numbers from minus to plus the angular-momentum quantum number.</p><p><b>Solution.</b> The allowed values are <i>m=-3/2,-1/2,1/2,3/2</i>, so <i>J<sub>z</sub>=m</i>ℏ and there are <i>2j+1=4</i> components.</p><p><b>Interpretation.</b> A weak field resolves a four-level ladder if no other degeneracy masks it.</p><p><b>Verification.</b> Adjacent projections differ by one quantum and the signed projections sum to zero.</p><p><b>Extension.</b> For <i>j=2</i>, repeat the count and obtain five projections.</p>",
+    "body": "<p><b>Problem.</b> An atom has <span class=\"fl-inline\">j=3/2</span>. Count the magnetic sublevels of a weak-field Zeeman multiplet and list their projections.</p><p><b>Solution.</b> Allowed <span class=\"fl-inline\">m</span> values are one unit apart and include both endpoints <span class=\"fl-inline\">-j</span> and <span class=\"fl-inline\">+j</span>. Thus</p><span class=\"fl-display\">J_z=m\\hbar,\\qquad m=-\\tfrac32,-\\tfrac12,\\tfrac12,\\tfrac32.</span><p>There are <span class=\"fl-inline\">2j+1=4</span> states. A nonzero linear Zeeman coefficient gives four different shifts. The signed projections sum to zero by pairing <span class=\"fl-inline\">m</span> with <span class=\"fl-inline\">-m</span>.</p><p><b>Check.</b> For <span class=\"fl-inline\">j=2</span> the list is <span class=\"fl-inline\">-2,-1,0,1,2</span>, giving five states. The number of distinct transition frequencies also depends on selection rules and level spacings.</p>",
     "heading": "Worked Example 1 - Counting Zeeman states",
     "kind": "example"
    },
    {
-    "body": "<p><b>Problem.</b> A moment has <i>|γ|=2π(14 GHz/T)</i> in a field <i>0.30 T</i>. Find the ordinary resonance frequency.</p><p><b>Plan.</b> Use angular-frequency relation and cancel the stated factor of <i>2π</i>.</p><p><b>Solution.</b> Since <i>ω<sub>0</sub>=|γ|B</i>, <i>f<sub>0</sub>=ω<sub>0</sub>/(2π)=(14 GHz/T)(0.30 T)=4.2 GHz</i>.</p><p><b>Interpretation.</b> Frequency measurement directly determines the gyromagnetic ratio if the field is known.</p><p><b>Verification.</b> The tesla units cancel and the answer scales linearly with field.</p><p><b>Extension.</b> Doubling the field gives <i>8.4 GHz</i>.</p>",
+    "body": "<p><b>Problem.</b> A magnetic moment has <span class=\"fl-inline\">|\\gamma|=2\\pi(14\\,\\mathrm{GHz/T})</span>. Find the ordinary resonance frequency at <span class=\"fl-inline\">0.30\\,\\mathrm T</span>.</p><p><b>Solution.</b> The gyromagnetic ratio here gives angular frequency. Divide by <span class=\"fl-inline\">2\\pi</span> to convert radians per second to cycles per second.</p><span class=\"fl-display\">f_0=\\frac{|\\gamma|B}{2\\pi}=(14\\,\\mathrm{GHz/T})(0.30\\,\\mathrm T)=4.2\\,\\mathrm{GHz}.</span><p><b>Check.</b> Doubling the field gives <span class=\"fl-inline\">8.4\\,\\mathrm{GHz}</span>. Conversely, a plot of <span class=\"fl-inline\">f_0</span> against field has slope <span class=\"fl-inline\">|\\gamma|/(2\\pi)</span>, so the measured slope determines the ratio.</p>",
     "heading": "Worked Example 2 - Zeeman resonance frequency",
     "kind": "example"
    },
    {
-    "body": "<p><b>Problem.</b> A state has <i>μ<sub>z</sub>=9.3×10<sup>−24</sup> J/T</i> in a gradient <i>800 T/m</i>. Find <i>F<sub>z</sub></i>.</p><p><b>Plan.</b> Apply the energy-gradient force with the signed moment component.</p><p><b>Solution.</b> The magnitude is <i>F<sub>z</sub>=μ<sub>z</sub> ∂ B/∂ z=7.44×10<sup>−21</sup> N</i>, upward for the stated positive signs.</p><p><b>Interpretation.</b> The force is tiny, so collimation and a long drift path matter.</p><p><b>Verification.</b> Joules per tesla times tesla per meter gives joules per meter, or newtons.</p><p><b>Extension.</b> Reversing the gradient reverses the deflection.</p>",
+    "body": "<p><b>Problem.</b> A state with fixed <span class=\"fl-inline\">\\mu_z=9.3\\times10^{-24}\\,\\mathrm{J/T}</span> crosses a gradient <span class=\"fl-inline\">\\partial_z B_z=800\\,\\mathrm{T/m}</span>. Find the force.</p><p><b>Solution.</b> Use the energy <span class=\"fl-inline\">U=-\\mu_z B_z</span> along the selected branch. The two minus signs in <span class=\"fl-inline\">F_z=-\\partial_z U</span> cancel.</p><span class=\"fl-display\">F_z=\\mu_z\\partial_zB_z=(9.3\\times10^{-24})(800)\\,\\mathrm N=7.44\\times10^{-21}\\,\\mathrm N.</span><p><b>Check.</b> The force points toward <span class=\"fl-inline\">+z</span> and has units <span class=\"fl-inline\">\\mathrm{J/m}=\\mathrm N</span>. Reversing the gradient at fixed moment reverses the force. A long drift can turn the small impulse into a detectable displacement.</p>",
     "heading": "Worked Example 3 - Stern-Gerlach force",
     "kind": "example"
    },
    {
-    "body": "<p><b>Problem.</b> Atoms of mass <i>1.8×10<sup>−25</sup> kg</i> move at <i>500 m/s</i> through a <i>0.10 m</i> magnet and drift <i>0.50 m</i> under force <i>7.4×10<sup>−21</sup></i></p><p><i>N</i>. Estimate the displacement.</p><p><b>Plan.</b> Use constant acceleration inside the magnet and constant acquired vertical speed in the drift.</p><p><b>Solution.</b> With <i>a<sub>z</sub>=F/m<sub>a</sub></i>, <i>t<sub>m</sub>=L/v</i>, and <i>t<sub>d</sub>=D/v</i>, <i>z=½a<sub>z</sub>t<sub>m</sub><sup>2</sup>+a<sub>z</sub>t<sub>m</sub>t<sub>d</sub>≈9.0×10<sup>−3</sup> m</i>.</p><p><b>Interpretation.</b> Millimeter-scale separation is readily resolvable if the ideal constant-force and monoenergetic-beam assumptions are approximately realized.</p><p><b>Verification.</b> The drift contribution exceeds the within-magnet contribution here.</p><p><b>Extension.</b> A slower beam has a displacement proportional approximately to <i>1/v<sup>2</sup></i>.</p>",
+    "body": "<p><b>Problem.</b> Atoms of mass <span class=\"fl-inline\">1.8\\times10^{-25}\\,\\mathrm{kg}</span> travel at <span class=\"fl-inline\">500\\,\\mathrm{m/s}</span> through a <span class=\"fl-inline\">0.10\\,\\mathrm m</span> magnet and then drift <span class=\"fl-inline\">0.50\\,\\mathrm m</span>. A transverse force <span class=\"fl-inline\">7.4\\times10^{-21}\\,\\mathrm N</span> acts inside the magnet. Find the displacement.</p><p><b>Solution.</b> The magnet time is <span class=\"fl-inline\">t_m=L/v=0.20\\,\\mathrm{ms}</span> and the drift time is <span class=\"fl-inline\">t_d=D/v=1.0\\,\\mathrm{ms}</span>. Inside the magnet <span class=\"fl-inline\">a_z=F/m\\simeq4.11\\times10^4\\,\\mathrm{m/s^2}</span>. In the drift the transverse velocity remains <span class=\"fl-inline\">a_zt_m</span>.</p><span class=\"fl-display\">\\begin{aligned}\\Delta z&amp;=\\tfrac12 a_z t_m^2+a_zt_mt_d\\\\&amp;\\simeq0.82\\,\\mathrm{mm}+8.22\\,\\mathrm{mm}=9.04\\,\\mathrm{mm}.\\end{aligned}</span><p><b>Check.</b> The drift contributes ten times the in-magnet displacement. Since <span class=\"fl-inline\">\\Delta z=FL(D+L/2)/(mv^2)</span>, halving the speed quadruples the deflection if the same small-angle trajectory model still applies.</p>",
     "heading": "Worked Example 4 - Beam displacement estimate",
     "kind": "example"
    },
@@ -376,16 +376,16 @@ Feynman.add('2-35', 'lessons', [
     "kind": "example"
    },
    {
-    "body": "<p><b>Question.</b> Why can a weak field split a level of angular momentum <i>j</i> into <i>2j+1</i> magnetic sublevels?</p>",
+    "body": "<p><b>Question.</b> Why can a weak field split a level of angular momentum <span class=\"fl-inline\">j</span> into <span class=\"fl-inline\">2j+1</span> magnetic sublevels?</p>",
     "heading": "Concept Check 1",
     "kind": "check",
-    "answer": "<p><b>Answer.</b> The magnetic quantum number <i>m</i> runs from <i>−j</i> to <i>j</i> in steps of one. A nonzero linear Zeeman shift makes the energy different for each of those projections. Observed spectral lines depend on the energy differences and which transitions are allowed. Several transitions can share one frequency.</p>"
+    "answer": "<p><b>Answer.</b> There are <span class=\"fl-inline\">2j+1</span> distinct projections in unit steps from <span class=\"fl-inline\">-j</span> to <span class=\"fl-inline\">+j</span>. A linear Zeeman shift with nonzero slope separates them. Spectral lines measure allowed energy differences, so several transitions can still share a frequency.</p>"
    },
    {
     "body": "<p><b>Question.</b> Can a perfectly uniform magnetic field separate a neutral Stern-Gerlach beam?</p>",
     "heading": "Concept Check 2",
     "kind": "check",
-    "answer": "<p><b>Answer.</b> No. It can split energies and exert torque, but translational separation requires a field gradient.</p>"
+    "answer": "<p><b>Answer.</b> No. For a definite projection <span class=\"fl-inline\">F_z=\\mu_z\\partial_z B_z</span> vanishes in a uniform field. Different magnetic energies and precession can occur there, but spatial separation requires a gradient.</p>"
    },
    {
     "body": "<p><b>Question.</b> What creates the detector dip in the Rabi method?</p>",
