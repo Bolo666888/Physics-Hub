@@ -119,7 +119,8 @@ Feynman.add('1-34', 'practice', {
     "<i>c/(γ R)</i>",
     "<i>γ cR</i>",
     "<i>c/(γ<sup>3</sup>R)</i>"
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-12",
@@ -212,35 +213,38 @@ Feynman.add('1-34', 'practice', {
   {
    "id": "MCQ-20",
    "page": 7,
-   "prompt": "<p>Why do equal relative source and observer speeds give the same vacuum Doppler ratio?</p>",
+   "prompt": "<p>Why do direct source approach and direct observer approach at the same relative speed give the same vacuum frequency ratio?</p>",
    "choices": [
     "Vacuum provides a preferred ether frame.",
     "Only source motion affects light.",
     "Only observer motion affects clocks.",
     "Special relativity has no preferred inertial frame, and clock and phase transformations are reciprocal."
-   ]
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-21",
    "page": 8,
-   "prompt": "<p>For the stated boost convention, a wave at angle <i>θ</i> in <i>S</i> has</p>",
+   "prompt": "<p>Frame <span class=\"fl-inline\">S'</span> moves at <span class=\"fl-inline\">v=\\beta c</span> along <span class=\"fl-inline\">+x</span> relative to <span class=\"fl-inline\">S</span>. A vacuum wave of frequency <span class=\"fl-inline\">\\omega</span> in <span class=\"fl-inline\">S</span> travels at angle <span class=\"fl-inline\">\\theta</span> to <span class=\"fl-inline\">+x</span>. Its angular frequency in <span class=\"fl-inline\">S'</span> is</p>",
    "choices": [
     "<i>ω'=ω(1+βcosθ)</i>",
     "<i>ω'=ω/γ</i>",
     "<i>ω'=γω(1+βcosθ)</i>",
     "<i>ω'=γω(1-βcosθ)</i>"
-   ]
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-22",
    "page": 8,
-   "prompt": "<p>Under the stated <i>x</i>-directed boost, the longitudinal wave-number component transforms as</p>",
+   "prompt": "<p>Frame <span class=\"fl-inline\">S'</span> moves at speed <span class=\"fl-inline\">v</span> in the <span class=\"fl-inline\">+x</span> direction of <span class=\"fl-inline\">S</span>. How does the longitudinal wave number transform from <span class=\"fl-inline\">S</span> to <span class=\"fl-inline\">S'</span>?</p>",
    "choices": [
     "<i>k<sub>x</sub>'=k<sub>x</sub>/γ</i>",
     "<i>k<sub>x</sub>'=γ(k<sub>x</sub>-vω/c<sup>2</sup>)</i>",
     "<i>k<sub>x</sub>'=γ(k<sub>x</sub>+vω)</i>",
     "<i>k<sub>x</sub>'=k<sub>x</sub>-v/c</i>"
-   ]
+   ],
+   "section": "7"
   },
   {
    "id": "MCQ-23",
@@ -350,7 +354,8 @@ Feynman.add('1-34', 'practice', {
     "absorbed energy times <i>c</i>",
     "electric force divided by velocity",
     "zero for all absorbers"
-   ]
+   ],
+   "section": "9"
   },
   {
    "id": "MCQ-33",
@@ -455,13 +460,14 @@ Feynman.add('1-34', 'practice', {
   {
    "id": "MCQ-42",
    "page": 12,
-   "prompt": "<p>Events separated by <i>4.00 ns</i> in the laboratory move toward a detector at <i>0.750c</i>. Ignoring internal time dilation, their arrival separation is</p>",
+   "prompt": "<p>A source moving directly toward a stationary detector at <span class=\"fl-inline\">0.750c</span> emits two flashes <span class=\"fl-inline\">4.00\\,\\mathrm{ns}</span> apart in the detector’s laboratory frame. What is their arrival separation?</p>",
    "choices": [
     "<i>1.00 ns</i>",
     "<i>3.00 ns</i>",
     "<i>5.00 ns</i>",
     "<i>16.0 ns</i>"
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-43",
@@ -499,13 +505,14 @@ Feynman.add('1-34', 'practice', {
   {
    "id": "MCQ-46",
    "page": 13,
-   "prompt": "<p>For the stated boost, the propagation-angle relation is</p>",
+   "prompt": "<p>Frame <span class=\"fl-inline\">S'</span> moves along <span class=\"fl-inline\">+x</span> at speed <span class=\"fl-inline\">\\beta c</span> in <span class=\"fl-inline\">S</span>. What relates the propagation angles <span class=\"fl-inline\">\\theta</span> in <span class=\"fl-inline\">S</span> and <span class=\"fl-inline\">\\theta'</span> in <span class=\"fl-inline\">S'</span>, both measured from <span class=\"fl-inline\">+x</span>?</p>",
    "choices": [
     "<i>cosθ'=cosθ-β</i>",
     "<i>cosθ'=(cosθ-β)/(1-βcosθ)</i>",
     "<i>cosθ'=(cosθ+β)/(1-β)</i>",
     "<i>θ'=γθ</i>"
-   ]
+   ],
+   "section": "8"
   },
   {
    "id": "MCQ-47",

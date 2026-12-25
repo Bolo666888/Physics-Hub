@@ -102,7 +102,7 @@ Feynman.add('1-34', 'answers', {
  "MCQ-11": {
   "answer": "A",
   "page": 9,
-  "why": "<p>For perpendicular circular motion, the standard characteristic scale is</p><span class=\"fl-display\">\\omega _c=\\frac32\\frac{c\\gamma ^3}R</span><p>Angular sweep supplies one inverse <i>γ</i>, while arrival compression supplies roughly two more.</p><p>It gives the defining <i>γ<sup>3</sup>c/R</i> dependence, apart from the numerical factor.</p>",
+  "why": "<p>A beam of angular width of order <span class=\"fl-inline\">1/\\gamma</span> sweeps past the line of sight in a laboratory time of order <span class=\"fl-inline\">R/(c\\gamma)</span>. Near the tangent, the approach of the emitter compresses the arrival interval by another factor of order <span class=\"fl-inline\">1-\\beta\\simeq1/(2\\gamma^2)</span>. The inverse pulse duration therefore scales as <span class=\"fl-inline\">c\\gamma^3/R</span>. The conventional critical frequency is</p><span class=\"fl-display\">\\omega _c=\\frac32\\frac{c\\gamma ^3}R</span><p>The scaling argument alone does not determine the numerical coefficient.</p>",
   "other": {
    "B": "<p>This resembles the relativistically reduced orbit frequency, not the radiation's high spectral scale.</p>",
    "C": "<p>Multiplying by <i>R</i> gives the wrong dimensions for angular frequency.</p>",
@@ -192,7 +192,7 @@ Feynman.add('1-34', 'answers', {
  "MCQ-20": {
   "answer": "D",
   "page": 12,
-  "why": "<p>Vacuum has no preferred inertial rest frame. A Lorentz transformation relates the same wave phase and each observer's proper time. Correct treatment makes source-approach and observer-approach descriptions agree for equal relative speed.</p><p>It states the relativity principle and the required phase-clock consistency.</p>",
+  "why": "<p>With the source moving toward a stationary detector, its proper period is stretched by <span class=\"fl-inline\">\\gamma</span> in the laboratory and the arrival interval shortened by <span class=\"fl-inline\">1-\\beta</span>. A detector moving toward a stationary source measures wavefronts faster by the factor <span class=\"fl-inline\">\\gamma(1+\\beta)</span>. The two frequency ratios agree because</p><span class=\"fl-display\">\\frac{1}{\\gamma(1-\\beta)}=\\gamma(1+\\beta).</span><p>Both calculations use the source and detector clocks in their own rest frames.</p>",
   "other": {
    "A": "<p>A preferred ether frame contradicts special relativity and is not needed.</p>",
    "B": "<p>Observer motion changes the rate at which phase crosses the observer worldline.</p>",
@@ -202,7 +202,7 @@ Feynman.add('1-34', 'answers', {
  "MCQ-21": {
   "answer": "D",
   "page": 12,
-  "why": "<p>The declared boost gives</p><span class=\"fl-display\">\\omega '=\\gamma (\\omega -vk_x).</span><p>For vacuum light <i>k<sub>x</sub>=(ω/c)cosθ</i>, hence</p><span class=\"fl-display\">\\omega '=\\gamma \\omega (1-\\beta \\cos \\theta ).</span><p>It follows from phase invariance under the explicitly stated <i>S'</i> convention.</p>",
+  "why": "<p>Along the moving observer’s worldline <span class=\"fl-inline\">x=vt</span>, the phase <span class=\"fl-inline\">k_x x-\\omega t</span> advances in magnitude at <span class=\"fl-inline\">\\omega-vk_x</span> per unit time in <span class=\"fl-inline\">S</span>. The observer’s proper time advances by <span class=\"fl-inline\">dt/\\gamma</span>. Converting to frequency per unit proper time and using <span class=\"fl-inline\">k_x=(\\omega/c)\\cos\\theta</span> gives</p><span class=\"fl-display\">\\omega '=\\gamma (\\omega -vk_x).</span><span class=\"fl-display\">\\omega '=\\gamma \\omega (1-\\beta \\cos \\theta ).</span><p>For <span class=\"fl-inline\">\\theta=0</span> the observer chases the beam, while for <span class=\"fl-inline\">\\theta=\\pi</span> the observer meets it head-on.</p>",
   "other": {
    "A": "<p>It omits the Lorentz factor and uses the opposite directional sign.</p>",
    "B": "<p>Pure time dilation alone ignores spatial phase crossed by the moving observer.</p>",
@@ -212,7 +212,7 @@ Feynman.add('1-34', 'answers', {
  "MCQ-22": {
   "answer": "B",
   "page": 13,
-  "why": "<p>Frequency and longitudinal wave number mix under the Lorentz boost:</p><span class=\"fl-display\">k'_x=\\gamma \\left(k_x-\\frac{v\\omega }{c^2}\\right).</span><p>The <i>c<sup>2</sup></i> makes both terms have inverse-length units.</p><p>It is the longitudinal component of the wave four-vector transformation.</p>",
+  "why": "<p>Insert <span class=\"fl-inline\">x=\\gamma(x'+vt')</span> and <span class=\"fl-inline\">t=\\gamma(t'+vx'/c^2)</span> into the phase <span class=\"fl-inline\">k_x x-\\omega t</span>. Collect the coefficient of <span class=\"fl-inline\">x'</span> to obtain</p><span class=\"fl-display\">k'_x=\\gamma \\left(k_x-\\frac{v\\omega }{c^2}\\right).</span><p>Both terms inside the parentheses have inverse-length units. Even when <span class=\"fl-inline\">k_x=0</span> initially, a positive boost produces a negative <span class=\"fl-inline\">k'_x</span>.</p>",
   "other": {
    "A": "<p>Simple division by <i>γ</i> omits the relativity-of-simultaneity mixing with frequency.</p>",
    "C": "<p>The term <i>vω</i> lacks <i>c<sup>2</sup></i>, has wrong units, and the sign contradicts the declared boost.</p>",
@@ -312,7 +312,7 @@ Feynman.add('1-34', 'answers', {
  "MCQ-32": {
   "answer": "A",
   "page": 16,
-  "why": "<p>For a driven transverse charge, <i>B=E/c</i>, so the average longitudinal magnetic force is</p><span class=\"fl-display\">\\langle F_z\\rangle=\\frac1c\\langle qEu_x\\rangle</span><p>The bracketed term is absorbed power.</p><p>It is the classical energy-to-forward-momentum-rate relation.</p>",
+  "why": "<p>Let a vacuum wave travel along <span class=\"fl-inline\">+z</span> with electric field along <span class=\"fl-inline\">x</span>. The magnetic field along <span class=\"fl-inline\">y</span> has <span class=\"fl-inline\">B_y=E_x/c</span>. The <span class=\"fl-inline\">z</span> component of <span class=\"fl-inline\">q\\mathbf u\\times\\mathbf B</span> is <span class=\"fl-inline\">qu_xB_y</span>, so averaging gives</p><span class=\"fl-display\">\\langle F_z\\rangle=\\frac1c\\langle qEu_x\\rangle</span><p>The product <span class=\"fl-inline\">qEu_x</span> is the electrical work per second. Thus each joule taken from the incident beam supplies forward momentum <span class=\"fl-inline\">1/c</span> in SI units.</p>",
   "other": {
    "B": "<p>Multiplying power by <i>c</i> gives incompatible force dimensions and the wrong scale.</p>",
    "C": "<p>Force divided by velocity is related to power ratios, not the forward magnetic force here.</p>",
@@ -412,7 +412,7 @@ Feynman.add('1-34', 'answers', {
  "MCQ-42": {
   "answer": "A",
   "page": 20,
-  "why": "<p>Path compression alone gives</p><span class=\"fl-display\">\\Delta t=(1-\\beta )\\Delta\\tau=(1-0.750)(4.00\\,\\mathrm{ns})=1.00\\,\\mathrm{ns}.</span><p>Later events start one quarter of the original arrival interval behind.</p>",
+  "why": "<p>The second flash starts closer to the detector by <span class=\"fl-inline\">v\\Delta\\tau</span>. Its travel time is shorter by <span class=\"fl-inline\">v\\Delta\\tau/c=3.00\\,\\mathrm{ns}</span>. Subtract that saving from the laboratory emission interval.</p><span class=\"fl-display\">\\Delta t=(1-\\beta )\\Delta\\tau=(1-0.750)(4.00\\,\\mathrm{ns})=1.00\\,\\mathrm{ns}.</span><p>The given interval already uses the laboratory clock, so introducing another factor of <span class=\"fl-inline\">\\gamma</span> would change the data.</p>",
   "other": {
    "B": "<p>It uses <i>βΔτ</i>, the path reduction, rather than the remaining interval.</p>",
    "C": "<p>It would be a modest recession-like increase, not approach compression.</p>",
@@ -452,7 +452,7 @@ Feynman.add('1-34', 'answers', {
  "MCQ-46": {
   "answer": "B",
   "page": 21,
-  "why": "<p>Divide the transformed longitudinal wave-vector component by the transformed magnitude:</p><span class=\"fl-display\">\\cos \\theta '=\\frac{k'_x}{k'}=\\frac{\\cos \\theta -\\beta }{1-\\beta \\cos \\theta }.</span><p>It is the aberration formula for the declared boost convention.</p>",
+  "why": "<p>For a vacuum ray the transformed longitudinal component is <span class=\"fl-inline\">\\gamma(\\omega/c)(\\cos\\theta-\\beta)</span>. The transformed magnitude is <span class=\"fl-inline\">\\omega'/c=\\gamma(\\omega/c)(1-\\beta\\cos\\theta)</span>. Divide the two to obtain</p><span class=\"fl-display\">\\cos \\theta '=\\frac{k'_x}{k'}=\\frac{\\cos \\theta -\\beta }{1-\\beta \\cos \\theta }.</span><p>A ray initially transverse to the boost gives <span class=\"fl-inline\">\\cos\\theta'=-\\beta</span>, so it tilts toward negative <span class=\"fl-inline\">x</span> in the moving frame.</p>",
   "other": {
    "A": "<p>It omits the denominator needed by the simultaneous frequency transformation.</p>",
    "C": "<p>Its numerator and denominator do not arise from a consistent Lorentz transformation.</p>",
