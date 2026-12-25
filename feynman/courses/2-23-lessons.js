@@ -35,6 +35,17 @@ Feynman.add('2-23', 'lessons', [
    {
     "body": "<p>Component self-resonance, printed-circuit return paths, packaging, and probe placement determine whether an intended filter or amplifier works. Engineers use impedance analyzers, network analyzers, field solvers, and calibrated fixtures to discover the frequency band over which a compact model is reliable.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/2-23T-05-15.webp\" alt=\"Lumped To Distributed · repeated cells become a distributed wave medium\"></button><figcaption>A component's intended lumped parameter gives way to parasitics and distributed fields.</figcaption></figure>",
     "heading": "Applications"
+   },
+   {
+    "body": "<p>An instrument has a <span class=\"fl-inline\">1.0\\,\\mathrm{M\\Omega}</span> input resistor with <span class=\"fl-inline\">10\\,\\mathrm{pF}</span> of stray capacitance across its terminals. At what frequency does the stray branch carry as much current as the resistor?</p><p>The same voltage drives both branches. In a parallel circuit the useful comparison is between their current amplitudes <span class=\"fl-inline\">V/R</span> and <span class=\"fl-inline\">\\omega CV</span>. Equating them cancels the unknown voltage.</p><span class=\"fl-display\">f_*=\\frac{1}{2\\pi RC}=\\frac{1}{2\\pi(10^6)(10^{-11})}\\simeq15.9\\,\\mathrm{kHz}.</span><p>At that frequency the two currents have equal magnitudes and differ in phase by a quarter cycle. The total is <span class=\"fl-inline\">\\sqrt2</span> times the resistor current, so the impedance magnitude is <span class=\"fl-inline\">0.707\\,\\mathrm{M\\Omega}</span>. The instrument can already load a signal substantially even when the resistor itself is close to ideal.</p>",
+    "heading": "Worked example - When a large resistor starts to look capacitive",
+    "kind": "example"
+   },
+   {
+    "body": "<p>A cable adds another 90 pF in parallel. What is the new crossover frequency, and why might a dc resistance check miss the problem?</p>",
+    "heading": "Self-check",
+    "kind": "check",
+    "answer": "<p>Total capacitance is now 100 pF, ten times larger. The crossover drops to about 1.59 kHz. At dc, once the cable capacitance has charged, its current is zero. A resistance meter can therefore report the expected megohm while the same connection draws a large alternating current.</p>"
    }
   ]
  },
@@ -74,6 +85,17 @@ Feynman.add('2-23', 'lessons', [
    {
     "body": "<p>High-speed bypass capacitors are chosen by impedance versus frequency, not capacitance alone. Several package sizes can cover different bands. A short, broad return path reduces effective inductance, while long probing leads can create an apparent resonance that belongs mainly to the measurement fixture.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/2-23T-07-12.webp\" alt=\"High Frequency Capacitor · lead inductance and field variation spoil the lumped model\"></button><figcaption>Lead inductance and plate propagation produce capacitor self-resonance and higher modes.</figcaption></figure>",
     "heading": "Applications"
+   },
+   {
+    "body": "<p>A <span class=\"fl-inline\">1.0\\,\\mathrm{nF}</span> capacitor has <span class=\"fl-inline\">10\\,\\mathrm{nH}</span> of total series inductance including its connections. A designer wants a small impedance at <span class=\"fl-inline\">100\\,\\mathrm{MHz}</span>. Ignoring the small series resistance for the moment, which effect dominates?</p><p>Compute the two reactances at the operating frequency before combining them.</p><span class=\"fl-display\">X_L=2\\pi f L_s=6.28\\,\\Omega,\\qquad |X_C|=\\frac1{2\\pi fC}=1.59\\,\\Omega.</span><p>Their signs oppose, leaving <span class=\"fl-inline\">X=+4.69\\,\\Omega</span>. The part behaves inductively at this frequency. Doubling <span class=\"fl-inline\">C</span> would halve the magnitude of the opposing capacitive term and increase the net reactance. Reducing the lead inductance to <span class=\"fl-inline\">2.5\\,\\mathrm{nH}</span> instead gives <span class=\"fl-inline\">X_L=1.57\\,\\Omega</span>, almost canceling the capacitive term. The real series resistance now matters.</p>",
+    "heading": "Worked example - Why a shorter connection can beat a larger capacitor",
+    "kind": "example"
+   },
+   {
+    "body": "<p>If you cut the series inductance by a factor of four at fixed capacitance, how does the self-resonant frequency change? What happens to the minimum impedance in the constant-resistance model?</p>",
+    "heading": "Self-check",
+    "kind": "check",
+    "answer": "<p>Cancellation requires <span class=\"fl-inline\">\\omega L_s=1/(\\omega C)</span>, so <span class=\"fl-inline\">f_{\\rm sr}</span> varies as <span class=\"fl-inline\">1/\\sqrt{L_s}</span>. It doubles, from about 50 MHz to about 101 MHz here. At cancellation the impedance is just <span class=\"fl-inline\">R_s</span>, so that model moves the minimum without changing its value.</p>"
    }
   ]
  },
@@ -113,6 +135,17 @@ Feynman.add('2-23', 'lessons', [
    {
     "body": "<p>Cavities select microwave frequencies, accelerate charged particles, stabilize oscillators, measure material properties, and enhance interaction between fields and matter. The design task chooses geometry, mode, coupling location, and loss budget together rather than specifying frequency alone.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/2-23T-09-13.webp\" alt=\"Rectangular Cavity · conducting boundaries select discrete standing modes\"></button><figcaption>Conducting walls constrain a standing electromagnetic field in a rectangular volume.</figcaption></figure>",
     "heading": "Applications"
+   },
+   {
+    "body": "<p>In an empty rectangular metal box with side lengths <span class=\"fl-inline\">a,b,d</span>, try an electric field along <span class=\"fl-inline\">y</span> with peak amplitude <span class=\"fl-inline\">E_0</span>. Its spatial factor is</p><span class=\"fl-display\">F(x,z)=\\sin(\\pi x/a)\\sin(\\pi z/d).</span><p>Could <span class=\"fl-inline\">E_y=E_0F\\cos\\omega t</span> be a cavity mode? At the <span class=\"fl-inline\">x</span> and <span class=\"fl-inline\">z</span> walls both tangential electric components vanish. At the <span class=\"fl-inline\">y</span> walls the field is normal, which a conducting wall can support with surface charge. The divergence is zero because <span class=\"fl-inline\">E_y</span> is independent of <span class=\"fl-inline\">y</span>.</p><p>Differentiate each sine twice. The wave equation gives</p><span class=\"fl-display\">\\omega^2=c^2\\pi^2\\left(\\frac{1}{a^2}+\\frac{1}{d^2}\\right).</span><p>For <span class=\"fl-inline\">a=0.30\\,\\mathrm m</span> and <span class=\"fl-inline\">d=0.40\\,\\mathrm m</span>, the resonant frequency is <span class=\"fl-inline\">625\\,\\mathrm{MHz}</span>. Varying <span class=\"fl-inline\">b</span> alone leaves this ideal frequency unchanged because the field has no variation along <span class=\"fl-inline\">y</span>.</p>",
+    "heading": "Worked example - Closing a box around a standing field",
+    "kind": "example"
+   },
+   {
+    "body": "<p>Would a field along <span class=\"fl-inline\">y</span> proportional only to <span class=\"fl-inline\">\\sin(\\pi x/a)</span> work in the same closed box? Assume no variation along <span class=\"fl-inline\">z</span>.</p>",
+    "heading": "Self-check",
+    "kind": "check",
+    "answer": "<p>It vanishes on the <span class=\"fl-inline\">x</span> walls, but on the two end walls at fixed <span class=\"fl-inline\">z</span> the <span class=\"fl-inline\">y</span> direction is tangential. The proposed field generally has a nonzero tangential component there. A function can solve the interior wave equation at some frequency and still fail the conducting boundary condition.</p>"
    }
   ]
  },
@@ -152,6 +185,17 @@ Feynman.add('2-23', 'lessons', [
    {
     "body": "<p>Mode maps guide antenna placement, accelerator-cell design, microwave spectroscopy, imaging, and suppression of unwanted resonances. Moving a small probe through the cavity samples nodes and antinodes; changing one dimension and tracking peak motion tests the predicted modal index.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/2-23T-11-12.webp\" alt=\"Cavity Modes · conducting boundaries select discrete standing modes\"></button><figcaption>Several allowed cavity patterns illustrate nodes, indices, and possible degeneracy.</figcaption></figure>",
     "heading": "Applications"
+   },
+   {
+    "body": "<p>In a rectangular cavity let <span class=\"fl-inline\">a=b=d=0.20\\,\\mathrm m</span>. Compare a mode varying once along <span class=\"fl-inline\">x</span> and <span class=\"fl-inline\">z</span> with one varying once along <span class=\"fl-inline\">y</span> and <span class=\"fl-inline\">z</span>. Take the electric fields along <span class=\"fl-inline\">y</span> and <span class=\"fl-inline\">x</span> respectively, with no variation along their own axes.</p><p>Interchanging <span class=\"fl-inline\">x</span> and <span class=\"fl-inline\">y</span> leaves the box unchanged, so the two frequencies agree. For the first mode</p><span class=\"fl-display\">f_{101}=\\frac c2\\sqrt{a^{-2}+d^{-2}}\\simeq1.061\\,\\mathrm{GHz}.</span><p>Increase <span class=\"fl-inline\">a</span> alone to <span class=\"fl-inline\">0.25\\,\\mathrm m</span>. The first frequency becomes <span class=\"fl-inline\">(c/2)\\sqrt{16+25}\\,\\mathrm{m^{-1}}\\simeq0.960\\,\\mathrm{GHz}</span>. The second remains at <span class=\"fl-inline\">1.061\\,\\mathrm{GHz}</span> because it has no <span class=\"fl-inline\">x</span> dependence. The change of shape separates a pair that previously shared a frequency.</p>",
+    "heading": "Worked example - Splitting two resonances by moving one wall",
+    "kind": "example"
+   },
+   {
+    "body": "<p>Keeping <span class=\"fl-inline\">a=b</span>, move only the two end walls to increase <span class=\"fl-inline\">d</span>. Will these two modes separate in the ideal cavity?</p>",
+    "heading": "Self-check",
+    "kind": "check",
+    "answer": "<p>No. Each squared frequency contains exactly the same <span class=\"fl-inline\">1/d^2</span> term. Both frequencies fall together. The symmetry interchanging <span class=\"fl-inline\">x</span> and <span class=\"fl-inline\">y</span> remains intact, which protects this particular degeneracy even though the common frequency changes.</p>"
    }
   ]
  },
@@ -191,6 +235,17 @@ Feynman.add('2-23', 'lessons', [
    {
     "body": "<p>Measure resonance frequency to infer geometry or material permittivity, measure bandwidth or ringdown to infer loss, and adjust coupling to trade stored field against usable bandwidth. Cavities in clocks, filters, particle accelerators, and quantum experiments are all designed by managing these same oscillator parameters.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/2-23T-13-15.webp\" alt=\"Energy Exchange · stored energy and loss set resonance width and quality factor\"></button><figcaption>Electric and magnetic field energies exchange through one resonant cycle.</figcaption></figure><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/2-23T-13-16.webp\" alt=\"Quality Factor · stored energy and loss set resonance width and quality factor\"></button><figcaption>Resonance bandwidth and ringdown provide complementary measurements of quality factor.</figcaption></figure>",
     "heading": "Applications"
+   },
+   {
+    "body": "<p>A cavity resonates at <span class=\"fl-inline\">3.0\\,\\mathrm{GHz}</span>. Its wall losses alone give <span class=\"fl-inline\">Q_w=12{,}000</span>. A pickup would give <span class=\"fl-inline\">Q_p=6000</span> if it were the only channel removing energy. Find the measured linewidth with both channels active.</p><p>At a given stored energy <span class=\"fl-inline\">U</span>, each channel removes power <span class=\"fl-inline\">\\omega_0 U/Q_i</span>. The powers add, so the reciprocals of the quality factors add.</p><span class=\"fl-display\">\\frac{1}{Q_L}=\\frac{1}{12{,}000}+\\frac{1}{6000}=\\frac{1}{4000}.</span><p>The loaded half-power bandwidth is <span class=\"fl-inline\">f_0/Q_L=750\\,\\mathrm{kHz}</span>. Two thirds of the energy leaving the mode goes into the pickup, because its power loss rate is twice the wall loss rate. A linewidth measurement now describes the cavity and probe together.</p>",
+    "heading": "Worked example - Separating wall loss from power delivered to a probe",
+    "kind": "example"
+   },
+   {
+    "body": "<p>The drive is switched off. A detector measures field amplitude. How long does it take that amplitude to fall by a factor of <span class=\"fl-inline\">e</span> in the loaded cavity?</p>",
+    "heading": "Self-check",
+    "kind": "check",
+    "answer": "<p>Energy is proportional to squared amplitude. If energy decays as <span class=\"fl-inline\">e^{-\\omega_0t/Q_L}</span>, amplitude decays as <span class=\"fl-inline\">e^{-\\omega_0t/(2Q_L)}</span>. Its time constant is</p><span class=\"fl-display\">\\tau_A=\\frac{2Q_L}{\\omega_0}=\\frac{4000}{\\pi(3.0\\times10^9)}\\,\\mathrm s\\simeq0.424\\,\\mu\\mathrm s.</span><p>A detector proportional to stored energy would report half that time constant.</p>"
    }
   ]
  },
