@@ -292,7 +292,7 @@ Feynman.add('2-11', 'answers', {
  "MCQ-30": {
   "answer": "D",
   "page": 21,
-  "why": "<p>It follows by combining the Lorentz local field with <i>P=Nε<sub>0</sub>α E<sub>loc</sub></i>.</p>",
+  "why": "<p>Insert the spherical local field into the relation between polarization and induced moment. For parallel fields,</p><span class=\"fl-display\">P=N\\epsilon_0\\alpha\\left(E+\\frac{P}{3\\epsilon_0}\\right).</span><p>Use <span class=\"fl-inline\">P=\\epsilon_0(\\kappa-1)E</span> and divide by <span class=\"fl-inline\">\\epsilon_0 E</span>. The bracket contributes a factor <span class=\"fl-inline\">1+(\\kappa-1)/3=(\\kappa+2)/3</span>. Rearrangement gives</p><span class=\"fl-display\">\\frac{\\kappa-1}{\\kappa+2}=\\frac{N\\alpha}{3}.</span>",
   "other": {
    "A": "<p>The offsets and coefficient do not follow the self-consistent algebra.</p>",
    "B": "<p>It reverses the dilute scaling.</p>",
@@ -302,7 +302,7 @@ Feynman.add('2-11', 'answers', {
  "MCQ-31": {
   "answer": "B",
   "page": 22,
-  "why": "<p>Existing polarization increases the Lorentz field that induces further molecular polarization.</p>",
+  "why": "<p>The existing polarization adds <span class=\"fl-inline\">P/(3\\epsilon_0)</span> to the field at a molecule. That field induces additional polarization <span class=\"fl-inline\">N\\alpha P/3</span>. Moving this term to the left gives</p><span class=\"fl-display\">(1-N\\alpha/3)P=N\\epsilon_0\\alpha E.</span><p>For <span class=\"fl-inline\">0&lt;N\\alpha&lt;3</span> the feedback enhances the response above the independent-molecule value.</p>",
   "other": {
    "A": "<p>The model is electrostatic.</p>",
    "C": "<p>The denominator enhances rather than removes the response for positive polarizability.</p>",
@@ -312,7 +312,7 @@ Feynman.add('2-11', 'answers', {
  "MCQ-32": {
   "answer": "C",
   "page": 22,
-  "why": "<p>Expanding the self-consistent denominator to leading order recovers the dilute-gas law.</p>",
+  "why": "<p>Let <span class=\"fl-inline\">y=N\\alpha</span>. The first correction comes from expanding <span class=\"fl-inline\">1/(1-y/3)</span> around <span class=\"fl-inline\">y=0</span>.</p><span class=\"fl-display\">\\kappa-1=\\frac{y}{1-y/3}=y+\\frac{y^2}{3}+O(y^3).</span><p>The linear term gives the dilute limit. The field due to the other induced dipoles contributes only at the next order.</p>",
   "other": {
    "A": "<p>This diverges rather than vanishes in the vacuum limit.</p>",
    "B": "<p>The leading contribution is first order in density.</p>",
@@ -322,7 +322,7 @@ Feynman.add('2-11', 'answers', {
  "MCQ-33": {
   "answer": "B",
   "page": 23,
-  "why": "<p>The right side of the symmetric relation is <i>Nα/3</i>.</p>",
+  "why": "<p>The symmetric relation gives the requested ratio directly. The spherical local-field coefficient contributes the factor of three.</p><span class=\"fl-display\">\\frac{\\kappa-1}{\\kappa+2}=\\frac{0.30}{3}=0.10.</span><p>As a check, solving for <span class=\"fl-inline\">\\kappa</span> gives <span class=\"fl-inline\">4/3</span>, so the ratio is <span class=\"fl-inline\">(1/3)/(10/3)</span>.</p>",
   "other": {
    "A": "<p>This adds an unrelated constant.</p>",
    "C": "<p>This multiplies by three rather than divides.</p>",
@@ -332,7 +332,7 @@ Feynman.add('2-11', 'answers', {
  "MCQ-34": {
   "answer": "B",
   "page": 23,
-  "why": "<p>The mean-field derivation assumes nonpolar, isotropic molecules and a Lorentz local field.</p>",
+  "why": "<p>In a dense polar liquid a molecule's orientation can strongly bias its neighbors. Their fields need not cancel in a spherical average. A calculation using only the density and isolated molecular polarizability then misses the correlated response.</p>",
   "other": {
    "A": "<p>Their permanent dipoles arise precisely from separated bound charge.</p>",
    "C": "<p>It was designed as a dense-medium correction, though with restrictive assumptions.</p>",
@@ -342,7 +342,7 @@ Feynman.add('2-11', 'answers', {
  "MCQ-35": {
   "answer": "C",
   "page": 24,
-  "why": "<p>A pole in an approximate constitutive model is a warning, not permission for an infinite response.</p>",
+  "why": "<p>At fixed nonzero field the formula <span class=\"fl-inline\">\\chi_e=N\\alpha/(1-N\\alpha/3)</span> predicts rapid growth as <span class=\"fl-inline\">N\\alpha</span> approaches three from below. The assumption of a small linear response can fail. Nonlinear restoring forces or collective ordering can change the state before a literal divergence is reached.</p>",
   "other": {
    "A": "<p>The predicted response grows rather than disappears.</p>",
    "B": "<p>Real materials undergo transitions, saturate, or violate the assumptions first.</p>",
@@ -352,7 +352,7 @@ Feynman.add('2-11', 'answers', {
  "MCQ-36": {
   "answer": "A",
   "page": 24,
-  "why": "<p>The self-consistent parameter is the product <i>Nα</i> in the liquid.</p>",
+  "why": "<p>The gas measurement gives <span class=\"fl-inline\">\\alpha\\simeq(\\kappa_{\\rm gas}-1)/N_{\\rm gas}</span>. Assuming each molecule retains this polarizability in the liquid, set <span class=\"fl-inline\">x=N_{\\rm liq}\\alpha/3</span>. The predicted relative permittivity is then</p><span class=\"fl-display\">\\kappa_{\\rm liq}=\\frac{1+2x}{1-x}.</span><p>The liquid number density sets the size of the local-field correction.</p>",
   "other": {
    "B": "<p>Volume alone does not determine molecular number density.</p>",
    "C": "<p>The electrostatic relation needs number density, polarizability, and <i>ε<sub>0</sub></i> through the convention.</p>",

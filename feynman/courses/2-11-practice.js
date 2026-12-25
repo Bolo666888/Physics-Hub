@@ -353,11 +353,12 @@ Feynman.add('2-11', 'practice', {
    "page": 12,
    "prompt": "<p>Which equation is the symmetric Clausius-Mossotti relation in this chapter's polarizability convention?</p>",
    "choices": [
-    "<i>(κ+1)/(κ-2)=Nα</i>",
-    "<i>κ-1=3/(Nα)</i>",
-    "<i>κ=N/α</i>",
-    "<i>(κ-1)/(κ+2)=Nα/3</i>"
-   ]
+    "<span class=\"fl-inline\">(\\kappa+1)/(\\kappa-2)=N\\alpha</span>",
+    "<span class=\"fl-inline\">\\kappa-1=3/(N\\alpha)</span>",
+    "<span class=\"fl-inline\">\\kappa=N/\\alpha</span>",
+    "<span class=\"fl-inline\">(\\kappa-1)/(\\kappa+2)=N\\alpha/3</span>"
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-31",
@@ -368,18 +369,20 @@ Feynman.add('2-11', 'practice', {
     "Positive feedback of the polarization contribution to the molecular local field.",
     "Loss of all molecular polarizability in a liquid.",
     "A decrease of number density with electric field."
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-32",
    "page": 12,
-   "prompt": "<p>For <i>Nα&lt;&lt;1</i>, what does Clausius-Mossotti predict?</p>",
+   "prompt": "<p>For <span class=\"fl-inline\">N\\alpha\\ll1</span>, what is the leading prediction of the Clausius–Mossotti relation?</p>",
    "choices": [
-    "<i>κ-1≈3/(Nα)</i>",
-    "<i>κ-1≈(Nα)<sup>2</sup></i> only",
-    "<i>κ-1≈ Nα</i>",
-    "<i>κ≈0</i>"
-   ]
+    "<span class=\"fl-inline\">\\kappa-1\\simeq3/(N\\alpha)</span>",
+    "<span class=\"fl-inline\">\\kappa-1\\simeq(N\\alpha)^2</span>",
+    "<span class=\"fl-inline\">\\kappa-1\\simeq N\\alpha</span>",
+    "<span class=\"fl-inline\">\\kappa\\simeq0</span>"
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-33",
@@ -390,7 +393,8 @@ Feynman.add('2-11', 'practice', {
     "<i>0.10</i>",
     "<i>0.90</i>",
     "<i>0.30</i>"
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-34",
@@ -401,7 +405,8 @@ Feynman.add('2-11', 'practice', {
     "Permanent dipoles have strong correlations and local structure not captured by independent spherical averaging.",
     "The equation requires zero number density.",
     "The vacuum permittivity becomes negative in a liquid."
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-35",
@@ -412,7 +417,8 @@ Feynman.add('2-11', 'practice', {
     "The physical polarization must become exactly infinite.",
     "The linear local-field model signals an instability or breakdown and must be replaced by collective nonlinear physics.",
     "The sample has necessarily become a perfect conductor."
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-36",
@@ -423,7 +429,8 @@ Feynman.add('2-11', 'practice', {
     "The total container volume without amount of substance.",
     "The magnetic permeability of empty space only.",
     "Only the color of the sample."
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-37",
