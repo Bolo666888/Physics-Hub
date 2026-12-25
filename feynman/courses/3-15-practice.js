@@ -716,25 +716,29 @@ Feynman.add('3-15', 'practice', {
    "id": "FRQ-17",
    "page": 18,
    "title": "Two-level configuration mixing",
-   "prompt": "<p>Two independent-particle configurations have energies <i>E<sub>1</sub>,E<sub>2</sub></i> and residual coupling <i>V</i>.</p><p><b>(a) (3 points)</b> Write the coupled eigenvalue equations without using a matrix environment.</p><p><b>(b) (3 points)</b> Find the qualitative eigenvalue behavior.</p><p><b>(c) (3 points)</b> Discuss equal-energy configurations.</p><p><b>(d) (3 points)</b> Connect mixing to observable transitions.</p>"
+   "prompt": "<p>Two independent-particle configurations have energies <i>E<sub>1</sub>,E<sub>2</sub></i> and residual coupling <i>V</i>.</p><p><b>(a) (3 points)</b> Write two scalar equations for the configuration amplitudes in an energy eigenstate.</p><p><b>(b) (3 points)</b> Find the qualitative eigenvalue behavior.</p><p><b>(c) (3 points)</b> Discuss equal-energy configurations.</p><p><b>(d) (3 points)</b> Connect mixing to observable transitions.</p>",
+   "section": "3"
   },
   {
    "id": "FRQ-18",
    "page": 18,
    "title": "Magnon statistics and density",
-   "prompt": "<p>A magnet is excited from one to many spin deviations.</p><p><b>(a) (3 points)</b> Explain why low-density magnons appear independent.</p><p><b>(b) (3 points)</b> Identify the hard-core constraint.</p><p><b>(c) (3 points)</b> Predict what grows with density.</p><p><b>(d) (3 points)</b> Distinguish quasiparticle breakdown from loss of quantum mechanics.</p>"
+   "prompt": "<p>A magnet is excited from one to many spin deviations.</p><p><b>(a) (3 points)</b> Explain why low-density magnons appear independent.</p><p><b>(b) (3 points)</b> Identify the hard-core constraint.</p><p><b>(c) (3 points)</b> Predict what grows with density.</p><p><b>(d) (3 points)</b> Distinguish quasiparticle breakdown from loss of quantum mechanics.</p>",
+   "section": "2"
   },
   {
    "id": "FRQ-19",
    "page": 18,
    "title": "Ring versus chain experiment",
-   "prompt": "<p>Two synthetic molecules have the same number of conjugated sites and similar local bonds; one is cyclic and one is open.</p><p><b>(a) (3 points)</b> State the two boundary conditions.</p><p><b>(b) (3 points)</b> Compare allowed momenta and degeneracies.</p><p><b>(c) (3 points)</b> Predict a spectral difference.</p><p><b>(d) (3 points)</b> Explain how to avoid overclaiming from the model.</p>"
+   "prompt": "<p>Two synthetic molecules have the same number of conjugated sites and similar local bonds; one is cyclic and one is open.</p><p><b>(a) (3 points)</b> State the two boundary conditions.</p><p><b>(b) (3 points)</b> Compare allowed momenta and degeneracies.</p><p><b>(c) (3 points)</b> Predict a spectral difference.</p><p><b>(d) (3 points)</b> Explain how to avoid overclaiming from the model.</p>",
+   "section": "5"
   },
   {
    "id": "FRQ-20",
    "page": 18,
    "title": "From model to falsifiable test",
-   "prompt": "<p>A researcher proposes one transfer integral <i>A</i> for several molecular spectra.</p><p><b>(a) (3 points)</b> Identify linked predictions rather than one fitted value.</p><p><b>(b) (3 points)</b> Describe a parameter-extraction strategy.</p><p><b>(c) (3 points)</b> Explain what inconsistent fitted values mean.</p><p><b>(d) (3 points)</b> Propose a refinement with an independent test.</p>"
+   "prompt": "<p>A researcher proposes one transfer integral <i>A</i> for several molecular spectra.</p><p><b>(a) (3 points)</b> Identify linked predictions rather than one fitted value.</p><p><b>(b) (3 points)</b> Describe a parameter-extraction strategy.</p><p><b>(c) (3 points)</b> Explain what inconsistent fitted values mean.</p><p><b>(d) (3 points)</b> Propose a refinement with an independent test.</p>",
+   "section": "5"
   }
  ]
 });
