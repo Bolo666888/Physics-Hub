@@ -2,7 +2,7 @@ Feynman.add('2-11', 'answers', {
  "MCQ-01": {
   "answer": "A",
   "page": 4,
-  "why": "<p>Polarization is the coarse-grained vector density of molecular or microscopic dipole moment.</p>",
+  "why": "<p>Add molecular dipole moments as vectors before dividing by the sample volume. Choose a region containing many molecules but small enough to resolve variations across the material.</p><span class=\"fl-display\">\\mathbf P=\\frac{1}{\\Delta V}\\sum_{i\\in\\Delta V}\\mathbf p_i.</span><p>The units reduce from <span class=\"fl-inline\">\\mathrm{C\\,m}/\\mathrm{m^3}</span> to <span class=\"fl-inline\">\\mathrm{C/m^2}</span>.</p>",
   "other": {
    "B": "<p>That quantity is free-charge density, not dipole density.</p>",
    "C": "<p>That is an energy density, with different units and meaning.</p>",
@@ -12,9 +12,9 @@ Feynman.add('2-11', 'answers', {
  "MCQ-02": {
   "answer": "D",
   "page": 4,
-  "why": "<p>The dipole vector points from the negative charge toward the positive charge and has magnitude charge times separation.</p>",
+  "why": "<p>If the charges sit at <span class=\"fl-inline\">\\mathbf r_+</span> and <span class=\"fl-inline\">\\mathbf r_-</span>, the signed first moment of the pair is</p><span class=\"fl-display\">\\mathbf p=q\\mathbf r_+-q\\mathbf r_-=q\\mathbf d.</span><p>The separation vector starts on the negative charge and ends on the positive one. Doubling the separation doubles the moment.</p>",
   "other": {
-   "A": "<p>This has the wrong dependence and the wrong dimensions.</p>",
+   "A": "<p>Squaring the distance would give <span class=\"fl-inline\">\\mathrm{C\\,m^2}</span>. The first moment contains one power of length.</p>",
    "B": "<p>This reverses the conventional dipole direction.</p>",
    "C": "<p>Dipole magnitude grows with separation rather than decreasing with it.</p>"
   }
@@ -22,7 +22,7 @@ Feynman.add('2-11', 'answers', {
  "MCQ-03": {
   "answer": "A",
   "page": 5,
-  "why": "<p>Nonpolar means zero permanent moment in zero field, not zero polarizability.</p>",
+  "why": "<p>At zero field the centers of positive and negative charge can coincide. A field pulls them in opposite directions, producing a separation <span class=\"fl-inline\">\\mathbf d</span> and a moment <span class=\"fl-inline\">q\\mathbf d</span>. The total charge remains zero.</p>",
   "other": {
    "B": "<p>Polarization separates bound charge without requiring a net molecular charge.</p>",
    "C": "<p>Electronic distortion occurs at ordinary temperatures and is not contingent on zero temperature.</p>",
@@ -32,7 +32,7 @@ Feynman.add('2-11', 'answers', {
  "MCQ-04": {
   "answer": "A",
   "page": 5,
-  "why": "<p>Random directions cancel even though individual moment magnitudes are nonzero.</p>",
+  "why": "<p>Write the polarization as <span class=\"fl-inline\">\\mathbf P=N\\langle\\mathbf p\\rangle</span>, where <span class=\"fl-inline\">N</span> counts molecules per unit volume. In an isotropic gas each direction is as probable as its opposite. The vector average vanishes even though <span class=\"fl-inline\">\\langle|\\mathbf p|\\rangle=p_0</span>.</p>",
   "other": {
    "B": "<p>That is the saturation value for perfect alignment, not a random gas.</p>",
    "C": "<p>Polarization and charge density have different units and definitions.</p>",
@@ -42,7 +42,7 @@ Feynman.add('2-11', 'answers', {
  "MCQ-05": {
   "answer": "A",
   "page": 6,
-  "why": "<p>In the linear isotropic convention, <i>χ<sub>e</sub>=κ-1</i>.</p>",
+  "why": "<p>Substitute <span class=\"fl-inline\">\\mathbf P=\\epsilon_0\\chi_e\\mathbf E</span> into <span class=\"fl-inline\">\\mathbf D=\\epsilon_0\\mathbf E+\\mathbf P</span>. Comparing the coefficient of <span class=\"fl-inline\">\\mathbf E</span> with <span class=\"fl-inline\">\\epsilon_0\\kappa</span> gives</p><span class=\"fl-display\">\\kappa=1+\\chi_e,\\qquad \\chi_e=2.4-1=1.4.</span><p>Both quantities are dimensionless. The unit contribution to <span class=\"fl-inline\">\\kappa</span> is present even in vacuum.</p>",
   "other": {
    "B": "<p>Susceptibility is found by subtraction, not addition.</p>",
    "C": "<p>This confuses relative permittivity with susceptibility.</p>",
@@ -52,7 +52,7 @@ Feynman.add('2-11', 'answers', {
  "MCQ-06": {
   "answer": "C",
   "page": 7,
-  "why": "<p>Thermal opposition to orientational alignment produces the Curie dependence.</p>",
+  "why": "<p>A permanent moment can rotate toward the field. Thermal motion opposes this alignment, and the weak-field orientational contribution in a dilute gas is</p><span class=\"fl-display\">\\chi_{\\rm or}=\\frac{Np_0^2}{3\\epsilon_0 k_BT}.</span><p>Holding the number density <span class=\"fl-inline\">N</span> fixed isolates the inverse-temperature dependence. A slowly varying field gives the dipoles time to turn.</p>",
   "other": {
    "A": "<p>That would show no measurable polarization response.</p>",
    "B": "<p>That is more consistent with a restricted electronic plateau, not orientation.</p>",
@@ -62,7 +62,7 @@ Feynman.add('2-11', 'answers', {
  "MCQ-07": {
   "answer": "D",
   "page": 7,
-  "why": "<p>Shifting the origin changes the dipole by total charge times the shift, which vanishes for net charge zero.</p>",
+  "why": "<p>Move the origin by <span class=\"fl-inline\">\\mathbf a</span> while keeping the charges fixed. Every position becomes <span class=\"fl-inline\">\\mathbf r_i-\\mathbf a</span>, so</p><span class=\"fl-display\">\\mathbf p'=\\sum_i q_i(\\mathbf r_i-\\mathbf a)=\\mathbf p-Q\\mathbf a.</span><p>The change vanishes for every shift precisely when the total charge <span class=\"fl-inline\">Q</span> is zero.</p>",
   "other": {
    "A": "<p>Net charge normally produces a nonzero field.</p>",
    "B": "<p>Neutral molecules are the standard dipole example.</p>",

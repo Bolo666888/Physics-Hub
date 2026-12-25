@@ -9,18 +9,20 @@ Feynman.add('2-11', 'practice', {
     "Net free charge per unit volume.",
     "Potential energy stored per unit volume.",
     "Electric force per unit test charge."
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-02",
    "page": 6,
-   "prompt": "<p>A neutral molecule has charges <i>+q</i> and <i>-q</i> separated by <b><i>d</i></b>, directed from negative to positive. What is its dipole moment?</p>",
+   "prompt": "<p>A neutral molecule has charges <span class=\"fl-inline\">+q</span> and <span class=\"fl-inline\">-q</span> with <span class=\"fl-inline\">q&gt;0</span>. The vector <span class=\"fl-inline\">\\mathbf d</span> runs from the negative charge to the positive charge. What is the dipole moment?</p>",
    "choices": [
-    "<b><i>p</i></b> <i>=q|</i> <b><i>d</i></b> <i>|<sup>2</sup></i> <span class=\"fl-inline\">\\hat{\\mathbf{d}}</span>",
-    "<b><i>p</i></b> <i>=-q</i> <b><i>d</i></b>",
-    "<b><i>p</i></b> <i>=q/|</i> <b><i>d</i></b> <i>|</i>",
-    "<b><i>p</i></b> <i>=q</i> <b><i>d</i></b>"
-   ]
+    "<span class=\"fl-inline\">\\mathbf p=q|\\mathbf d|^2\\hat{\\mathbf d}</span>",
+    "<span class=\"fl-inline\">\\mathbf p=-q\\mathbf d</span>",
+    "<span class=\"fl-inline\">\\mathbf p=(q/|\\mathbf d|)\\hat{\\mathbf d}</span>",
+    "<span class=\"fl-inline\">\\mathbf p=q\\mathbf d</span>"
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-03",
@@ -31,29 +33,32 @@ Feynman.add('2-11', 'practice', {
     "It becomes electrically charged by the applied field.",
     "Its temperature must fall to absolute zero.",
     "It must rotate a permanent dipole into alignment."
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-04",
    "page": 6,
-   "prompt": "<p>A gas contains permanent molecular dipoles but has no applied field and no spontaneous order. What is its macroscopic polarization?</p>",
+   "prompt": "<p>A gas contains permanent molecular dipoles of magnitude <span class=\"fl-inline\">p_0</span> at number density <span class=\"fl-inline\">N</span>. With no applied field or spontaneous order, what is its equilibrium macroscopic polarization?</p>",
    "choices": [
     "Zero, because an isotropic orientation distribution has zero vector average.",
-    "<i>Np<sub>0</sub></i>, because every molecule has a dipole.",
+    "Its magnitude is <span class=\"fl-inline\">Np_0</span>, because every molecule has a dipole.",
     "It equals the free-charge density.",
     "Infinite, because dipoles interact over long range."
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-05",
    "page": 7,
-   "prompt": "<p>For a weak, isotropic dielectric with <i>κ=2.4</i>, what is <i>χ<sub>e</sub></i>?</p>",
+   "prompt": "<p>A linear isotropic dielectric has relative permittivity <span class=\"fl-inline\">\\kappa=2.4</span>. What is its electric susceptibility <span class=\"fl-inline\">\\chi_e</span>?</p>",
    "choices": [
     "<i>1.4</i>",
     "<i>3.4</i>",
     "<i>2.4</i>",
     "<i>1/2.4</i>"
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-06",
@@ -64,7 +69,8 @@ Feynman.add('2-11', 'practice', {
     "Its susceptibility is exactly independent of temperature and frequency.",
     "At fixed number density, its low-frequency susceptibility contains a part proportional to <i>1/T</i>.",
     "Its induced moment scales as the square of field in the weakest fields."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-07",
@@ -75,7 +81,8 @@ Feynman.add('2-11', 'practice', {
     "Only charged objects can have a dipole moment.",
     "Neutral systems cannot contain separated charge.",
     "For a neutral distribution its value is independent of the choice of origin."
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-08",
