@@ -716,25 +716,29 @@ Feynman.add('3-06', 'practice', {
    "id": "FRQ-17",
    "page": 18,
    "title": "Rotation-matrix phase conventions",
-   "prompt": "<p>Two textbooks give <i>R<sub>y</sub>(π)</i> matrices whose minus signs occupy different entries.</p><p><b>(a) (3 points)</b> Represent the two books' basis rephasings by diagonal unitary matrices.</p><p><b>(b) (3 points)</b> Derive how state components and the rotation matrix transform together.</p><p><b>(c) (3 points)</b> Prove that a complete transition amplitude is invariant.</p><p><b>(d) (3 points)</b> Mix conventions deliberately and identify the spurious sign contradiction that results.</p>"
+   "prompt": "<p>Two textbooks give <i>R<sub>y</sub>(π)</i> matrices whose minus signs occupy different entries.</p><p><b>(a) (3 points)</b> Represent the two books' basis rephasings by diagonal unitary matrices.</p><p><b>(b) (3 points)</b> Derive how state components and the rotation matrix transform together.</p><p><b>(c) (3 points)</b> Prove that a complete transition amplitude is invariant.</p><p><b>(d) (3 points)</b> Mix conventions deliberately and identify the spurious sign contradiction that results.</p>",
+   "section": "4"
   },
   {
    "id": "FRQ-18",
    "page": 18,
    "title": "Euler and arbitrary rotations",
-   "prompt": "<p>An analyzer orientation is specified by Feynman's passive Euler sequence, and its spinor transformation is required.</p><p><b>(a) (3 points)</b> Declare the official passive sequence: a first <i>z</i> turn through <i>β</i>, an intermediate <i>x</i> turn through <i>α</i>, and a final <i>z</i> turn through <i>γ</i>.</p><p><b>(b) (3 points)</b> Multiply the three half-angle matrices and write all four overlap amplitudes.</p><p><b>(c) (3 points)</b> Verify determinant one, unitarity, and recovery by the inverse Euler sequence.</p><p><b>(d) (3 points)</b> Follow <i>2π</i> and <i>4π</i> closed orientation paths and compare their <i>SO(3)</i> and <i>SU(2)</i> endpoints.</p>"
+   "prompt": "<p>An analyzer orientation is specified by Feynman's passive Euler sequence, and its spinor transformation is required.</p><p><b>(a) (3 points)</b> Declare the official passive sequence: a first <i>z</i> turn through <i>β</i>, an intermediate <i>x</i> turn through <i>α</i>, and a final <i>z</i> turn through <i>γ</i>.</p><p><b>(b) (3 points)</b> Multiply the three half-angle matrices and write all four overlap amplitudes.</p><p><b>(c) (3 points)</b> Verify determinant one, unitarity, and recovery by the inverse Euler sequence.</p><p><b>(d) (3 points)</b> Follow <i>2π</i> and <i>4π</i> closed orientation paths and compare their <i>SO(3)</i> and <i>SU(2)</i> endpoints.</p>",
+   "section": "6"
   },
   {
    "id": "FRQ-19",
    "page": 18,
    "title": "Pure and mixed two-state geometry",
-   "prompt": "<p>An ensemble has equal <i>z</i>-basis counts; it may be a coherent <i>+x</i> pure state or an incoherent half-up half-down mixture.</p><p><b>(a) (3 points)</b> Write a spinor and a density operator for the two equal-<i>z</i>-count preparations.</p><p><b>(b) (3 points)</b> Compute their <i>x</i>-, <i>y</i>-, and <i>z</i>-analyzer statistics.</p><p><b>(c) (3 points)</b> Use the data to distinguish coherence from an incoherent mixture.</p><p><b>(d) (3 points)</b> Introduce partial dephasing and track the density matrix and Bloch-vector length.</p>"
+   "prompt": "<p>An ensemble has equal <i>z</i>-basis counts; it may be a coherent <i>+x</i> pure state or an incoherent half-up half-down mixture.</p><p><b>(a) (3 points)</b> Write a spinor and a density operator for the two equal-<i>z</i>-count preparations.</p><p><b>(b) (3 points)</b> Compute their <i>x</i>-, <i>y</i>-, and <i>z</i>-analyzer statistics.</p><p><b>(c) (3 points)</b> Use the data to distinguish coherence from an incoherent mixture.</p><p><b>(d) (3 points)</b> Introduce partial dephasing and track the density matrix and Bloch-vector length.</p>",
+   "section": "6"
   },
   {
    "id": "FRQ-20",
    "page": 18,
    "title": "Integrated spin-control audit",
-   "prompt": "<p>A protocol prepares <i>+z</i>, applies active unitaries <i>U<sub>x</sub>(π/2)</i>, <i>U<sub>z</sub>(φ)</i>, and <i>U<sub>y</sub>(-π/2)</i> in that physical order, then measures <i>z</i>.</p><p><b>(a) (3 points)</b> Convert the entire listed protocol to active unitaries with a single sign convention.</p><p><b>(b) (3 points)</b> Starting from <i>+z</i>, multiply the gates and derive both final amplitudes explicitly as functions of <i>φ</i>.</p><p><b>(c) (3 points)</b> Obtain both <i>z</i>-outcome probabilities, verify normalization, and identify the phase-to-population signal.</p><p><b>(d) (3 points)</b> Compare an inserted global phase with an inserted relative phase and predict which one changes the signal.</p>"
+   "prompt": "<p>A protocol prepares <i>+z</i>, applies active unitaries <i>U<sub>x</sub>(π/2)</i>, <i>U<sub>z</sub>(φ)</i>, and <i>U<sub>y</sub>(-π/2)</i> in that physical order, then measures <i>z</i>.</p><p><b>(a) (3 points)</b> Convert the entire listed protocol to active unitaries with a single sign convention.</p><p><b>(b) (3 points)</b> Starting from <i>+z</i>, multiply the gates and derive both final amplitudes explicitly as functions of <i>φ</i>.</p><p><b>(c) (3 points)</b> Obtain both <i>z</i>-outcome probabilities, verify normalization, and identify the phase-to-population signal.</p><p><b>(d) (3 points)</b> Compare an inserted global phase with an inserted relative phase and predict which one changes the signal.</p>",
+   "section": "6"
   }
  ]
 });
