@@ -305,17 +305,17 @@ Feynman.add('2-28', 'lessons', [
   "page": 13,
   "groups": [
    {
-    "body": "<p><b>Problem.</b> A shell of radius <i>a</i> carries charge <i>q</i>. Calculate exterior field energy.</p><p><b>Plan.</b> Insert the Coulomb field into the field-energy integral and retain the lower limit.</p><p><b>Solution.</b> <i>U=∫<sub>a</sub><sup>∞</sup>[ε<sub>0</sub>q<sup>2</sup>/(32π<sup>2</sup>ε<sub>0</sub><sup>2</sup>r<sup>4</sup>)]4π r<sup>2</sup>dr=q<sup>2</sup>/(8πε<sub>0</sub>a)</i>.</p><p><b>Interpretation.</b> Half of charge times surface potential gives the same value.</p><p><b>Verification.</b> The result scales as <i>q<sup>2</sup></i> and <i>1/a</i>.</p><p><b>Extension.</b> Repeat for two radii and compare the energy required to compress the shell.</p>",
+    "body": "<p><b>Problem.</b> A thin spherical shell of radius <span class=\"fl-inline\">a</span> carries a uniform charge <span class=\"fl-inline\">q</span>. Calculate the exterior field energy and the work needed to compress it at fixed charge.</p><p><b>Solution.</b> Outside, <span class=\"fl-inline\">E=q/(4\\pi\\epsilon_0r^2)</span> radially. Multiply <span class=\"fl-inline\">\\epsilon_0E^2/2</span> by the volume of a spherical layer and integrate.</p><span class=\"fl-display\">U(a)=\\frac{q^2}{8\\pi\\epsilon_0}\\int_a^\\infty\\frac{dr}{r^2}=\\frac{q^2}{8\\pi\\epsilon_0a}.</span><p>This also equals <span class=\"fl-inline\">qV(a)/2</span> because the potential rises linearly as the shell is charged.</p><p><b>Extension.</b> Quasistatic compression to <span class=\"fl-inline\">b&lt;a</span> increases the field energy by <span class=\"fl-inline\">q^2(1/b-1/a)/(8\\pi\\epsilon_0)</span>. Halving the radius doubles the energy, so the required work against electric repulsion equals the initial <span class=\"fl-inline\">U(a)</span>.</p>",
     "heading": "Worked Example 1 - Energy outside a charged shell",
     "kind": "example"
    },
    {
-    "body": "<p><b>Problem.</b> Find the fraction of shell energy lying between <i>a</i> and <i>2a</i>.</p><p><b>Plan.</b> Integrate the same radial density over the restricted interval.</p><p><b>Solution.</b> The restricted integral is proportional to <i>1/a-1/(2a)=1/(2a)</i>, exactly half of the total <i>1/a</i> integral.</p><p><b>Interpretation.</b> The energy is concentrated near the short-distance cutoff.</p><p><b>Verification.</b> The remaining region from <i>2a</i> to infinity contains the other half.</p><p><b>Extension.</b> Find the radius enclosing ninety percent of the energy.</p>",
+    "body": "<p><b>Problem.</b> What fraction of a charged shell’s field energy lies between <span class=\"fl-inline\">a</span> and <span class=\"fl-inline\">2a</span>? How far out must one go to include 90%?</p><p><b>Solution.</b> The radial weight is <span class=\"fl-inline\">dr/r^2</span>. Divide the energy inside radius <span class=\"fl-inline\">R\\ge a</span> by the total to cancel the constant prefactor.</p><span class=\"fl-display\">f(R)=\\frac{\\int_a^R r^{-2}\\,dr}{\\int_a^\\infty r^{-2}\\,dr}=\\frac{1/a-1/R}{1/a}=1-\\frac aR.</span><p>At <span class=\"fl-inline\">R=2a</span> the fraction is <span class=\"fl-inline\">1/2</span>. Setting <span class=\"fl-inline\">f=0.90</span> gives <span class=\"fl-inline\">a/R=0.10</span>, hence <span class=\"fl-inline\">R=10a</span>.</p><p><b>Check.</b> The exterior tail is <span class=\"fl-inline\">a/R</span>. The entire region beyond <span class=\"fl-inline\">2a</span> therefore holds the same energy as the first layer from <span class=\"fl-inline\">a</span> to <span class=\"fl-inline\">2a</span>.</p>",
     "heading": "Worked Example 2 - Where the divergence resides",
     "kind": "example"
    },
    {
-    "body": "<p><b>Problem.</b> Express the electromagnetic momentum of a slowly moving shell in terms of its electrostatic energy.</p><p><b>Plan.</b> Use the angular factor from the momentum-density integral.</p><p><b>Solution.</b> <b><i>P</i></b><i><sub>em</sub>=(4/3)(U<sub>em</sub>/c<sup>2</sup>)</i> <b><i>v</i></b>.</p><p><b>Interpretation.</b> The coefficient behaves as inertia but exposes a nonclosed subsystem.</p><p><b>Verification.</b> It vanishes at rest and is even in charge sign.</p><p><b>Extension.</b> Explain why simply invoking <i>U/c<sup>2</sup></i> is insufficient.</p>",
+    "body": "<p><b>Problem.</b> Express the electromagnetic momentum of a slowly moving spherical shell in terms of its electrostatic energy.</p><p><b>Solution.</b> To first order in <span class=\"fl-inline\">v/c</span>, use <span class=\"fl-inline\">\\mathbf B=\\mathbf v\\times\\mathbf E/c^2</span>. The momentum density <span class=\"fl-inline\">\\epsilon_0\\mathbf E\\times\\mathbf B</span> has component <span class=\"fl-inline\">\\epsilon_0 v E^2\\sin^2\\theta/c^2</span> along the velocity. Transverse components cancel by symmetry.</p><span class=\"fl-display\">\\begin{aligned}P_\\parallel&amp;=\\frac{\\epsilon_0 v}{c^2}\\frac23\\int E^2\\,d^3r\\\\&amp;=\\frac43\\frac{U_{\\rm em}}{c^2}v.\\end{aligned}</span><p>The factor <span class=\"fl-inline\">2/3</span> is the spherical average of <span class=\"fl-inline\">\\sin^2\\theta</span>. The energy density supplies the other factor of two.</p><p><b>Check.</b> Momentum vanishes at rest and is even in <span class=\"fl-inline\">q</span>. Replacing <span class=\"fl-inline\">4/3</span> by one would silently treat the field as a closed body, leaving out the stresses needed to support the shell.</p>",
     "heading": "Worked Example 3 - Low-speed field momentum",
     "kind": "example"
    },
@@ -355,16 +355,16 @@ Feynman.add('2-28', 'lessons', [
     "kind": "example"
    },
    {
-    "body": "<p><b>Question.</b> Why does the point-charge energy diverge even though shells at large <i>r</i> have increasing area?</p>",
+    "body": "<p><b>Question.</b> Why does the point-charge energy diverge even though spherical layers at large <span class=\"fl-inline\">r</span> have increasing area?</p>",
     "heading": "Concept Check 1",
     "kind": "check",
-    "answer": "<p><b>Answer.</b> The energy density falls as <i>r<sup>−4</sup></i>, the volume factor supplies only <i>r<sup>2</sup></i>, and <i>∫<sub>0</sub> r<sup>−2</sup>dr</i> diverges at the lower limit.</p>"
+    "answer": "<p><b>Answer.</b> The field energy density varies as <span class=\"fl-inline\">r^{-4}</span>. Including the area gives a radial weight <span class=\"fl-inline\">dr/r^2</span>. Its integral from <span class=\"fl-inline\">a</span> to infinity is <span class=\"fl-inline\">1/a</span>, finite at the distant end and divergent as the inner radius tends to zero.</p>"
    },
    {
     "body": "<p><b>Question.</b> Does reversing charge reverse electromagnetic momentum for fixed velocity?</p>",
     "heading": "Concept Check 2",
     "kind": "check",
-    "answer": "<p><b>Answer.</b> No. Both electric and magnetic fields reverse, leaving their cross product and momentum density unchanged.</p>"
+    "answer": "<p><b>Answer.</b> No. At fixed velocity both <span class=\"fl-inline\">\\mathbf E</span> and <span class=\"fl-inline\">\\mathbf B</span> reverse when the charge changes sign. The two signs cancel in <span class=\"fl-inline\">\\epsilon_0\\mathbf E\\times\\mathbf B</span>, so the momentum density and its integral are unchanged.</p>"
    },
    {
     "body": "<p><b>Question.</b> Is <i>r<sub>e</sub></i> an experimentally observed hard electron radius?</p>",
