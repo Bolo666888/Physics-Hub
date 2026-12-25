@@ -153,7 +153,8 @@ Feynman.add('2-28', 'practice', {
     "Loss of electric charge quantization.",
     "A finite hard electron radius.",
     "A static Yukawa tail."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-14",
@@ -164,7 +165,8 @@ Feynman.add('2-28', 'practice', {
     "It creates a massive photon automatically.",
     "It enforces Poincaré stresses.",
     "It also deletes the finite reaction needed for radiative energy balance."
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-15",
@@ -175,7 +177,8 @@ Feynman.add('2-28', 'practice', {
     "The speed of light is set to zero.",
     "All sources are forbidden.",
     "The field equations become nonlinear."
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-16",
@@ -186,7 +189,8 @@ Feynman.add('2-28', 'practice', {
     "Their temporal boundary condition.",
     "Their spatial dimension.",
     "Their gauge-invariant energy sign alone."
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-17",
@@ -197,18 +201,20 @@ Feynman.add('2-28', 'practice', {
     "Makes the pion massless.",
     "Absorbs a divergent inertial coefficient into the measured mass parameter.",
     "Changes <i>q</i> to zero."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-18",
    "page": 7,
-   "prompt": "<p>What is the Larmor power proportional to?</p>",
+   "prompt": "<p>At fixed charge, what does the nonrelativistic Larmor power depend on?</p>",
    "choices": [
     "The square of acceleration.",
     "The square of velocity only.",
     "The inverse acceleration.",
     "The shell volume."
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-19",
@@ -219,29 +225,32 @@ Feynman.add('2-28', 'practice', {
     "Yes, if it has internal charge or current structure.",
     "Only if its mass is zero.",
     "Only in an electric field-free universe."
-   ]
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-20",
    "page": 7,
-   "prompt": "<p>What static potential follows from a massive scalar mediator?</p>",
+   "prompt": "<p>What distance dependence does the static potential of a point source have for a massive scalar mediator in three dimensions?</p>",
    "choices": [
     "A constant at all distance.",
     "A pure <i>r<sup>2</sup></i> growth.",
     "A Yukawa form <i>e<sup>−μ r</sup>/r</i>.",
     "An unscreened logarithm in three dimensions."
-   ]
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-21",
    "page": 8,
-   "prompt": "<p>How does force range depend on mediator mass?</p>",
+   "prompt": "<p>In a static one-mediator Yukawa model, how does the characteristic interaction range depend on the mediator mass?</p>",
    "choices": [
     "It is proportional to mass.",
     "It is inversely proportional to mass.",
     "It is independent of mass.",
     "It is proportional to mass squared."
-   ]
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-22",
@@ -252,7 +261,8 @@ Feynman.add('2-28', 'practice', {
     "A useful low-energy long-range part of the nucleon-nucleon interaction.",
     "Only electrostatic attraction.",
     "Gravity between nuclei."
-   ]
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-23",
@@ -263,7 +273,8 @@ Feynman.add('2-28', 'practice', {
     "<i>μ→∞</i> while <i>r→∞</i>.",
     "<i>q→0</i> only.",
     "<i>c→0</i>."
-   ]
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-24",
@@ -274,7 +285,8 @@ Feynman.add('2-28', 'practice', {
     "A subsystem's energy and momentum cannot be interpreted as a complete particle without including stabilizing dynamics.",
     "Classical point charges are fully consistent.",
     "Conservation laws may be ignored near a particle."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-25",
@@ -285,7 +297,8 @@ Feynman.add('2-28', 'practice', {
     "Counting diagrams.",
     "Dimensional analysis.",
     "Choosing a gauge."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-26",
@@ -314,7 +327,7 @@ Feynman.add('2-28', 'practice', {
   {
    "id": "MCQ-28",
    "page": 9,
-   "prompt": "<p>A uniformly moving spherical charge reverses its charge sign at unchanged speed and direction in a comparison of two otherwise identical models. What happens to the total field momentum?</p>",
+   "prompt": "<p>Two identical spherical shells carry opposite charges of equal magnitude and move with the same uniform velocity in separate experiments. How does reversing the charge sign affect total field momentum?</p>",
    "choices": [
     "Its direction is unchanged.",
     "It reverses direction.",
@@ -434,57 +447,62 @@ Feynman.add('2-28', 'practice', {
   {
    "id": "MCQ-38",
    "page": 11,
-   "prompt": "<p>What approximation often avoids exciting the runaway mode?</p>",
+   "prompt": "<p>For a force that varies slowly compared with the radiation-reaction time, which approximation avoids keeping the spurious runaway solution?</p>",
    "choices": [
-    "The altered condition has no consequence in the stated model.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
+    "Keep the fastest growing homogeneous solution.",
+    "Choose a larger positive coefficient of the highest derivative.",
     "Reduction of order for slowly varying external forces.",
-    "The chapter's governing relation cannot address this case at all."
-   ]
+    "Reverse the sign of every force without changing the derivative term."
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-39",
    "page": 11,
-   "prompt": "<p>What successful observation must any alternative retain?</p>",
+   "prompt": "<p>A proposed change to the short-distance self-force removes the divergent mass term. Which observable energy transfer must it still account for?</p>",
    "choices": [
-    "The altered condition has no consequence in the stated model.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
-    "The chapter's governing relation cannot address this case at all.",
+    "A steady radiative loss for uniform translation in vacuum.",
+    "A change in the total charge of the accelerated body.",
+    "A loss that depends only on the instantaneous position.",
     "The extra work associated with radiation from accelerated charge."
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-40",
    "page": 11,
-   "prompt": "<p>What limit must such a theory reproduce?</p>",
+   "prompt": "<p>What weak-field limit should a Born–Infeld-type modification of vacuum electrodynamics recover?</p>",
    "choices": [
-    "The altered condition has no consequence in the stated model.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
+    "A force that remains independent of charge separation.",
+    "A vanishing electromagnetic response to every small source.",
     "Ordinary linear Maxwell behavior in weak fields.",
-    "The chapter's governing relation cannot address this case at all."
-   ]
+    "Strong frequency mixing even at arbitrarily small amplitudes."
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-41",
    "page": 12,
-   "prompt": "<p>Why is an advanced component physically delicate?</p>",
+   "prompt": "<p>Why does using an advanced field as an ordinary source response require special care?</p>",
    "choices": [
-    "The altered condition has no consequence in the stated model.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
-    "The chapter's governing relation cannot address this case at all.",
+    "The advanced Green function violates the local wave equation by definition.",
+    "Every advanced field has negative electromagnetic energy density.",
+    "Advanced fields necessarily have different electric charge units.",
     "It raises causality and global-boundary questions."
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-42",
    "page": 12,
-   "prompt": "<p>What remains after absorbing the <i>1/a</i> inertia?</p>",
+   "prompt": "<p>After absorbing the divergent electromagnetic inertia into the measured mass, which dynamical issue remains?</p>",
    "choices": [
-    "The altered condition has no consequence in the stated model.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
+    "All dependence on the acceleration history disappears.",
+    "Only an electrostatic force independent of motion survives.",
     "A finite radiation-reaction problem and its boundary-condition subtleties.",
-    "The chapter's governing relation cannot address this case at all."
-   ]
+    "The observed mass must vanish for every charge."
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-43",
@@ -492,32 +510,35 @@ Feynman.add('2-28', 'practice', {
    "prompt": "<p>If acceleration amplitude doubles in periodic motion, how does average radiated power change?</p>",
    "choices": [
     "It increases by a factor of four.",
-    "The altered condition has no consequence in the stated model.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
-    "The chapter's governing relation cannot address this case at all."
-   ]
+    "It doubles.",
+    "It is unchanged because acceleration averages to zero.",
+    "It grows by a factor of eight."
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-44",
    "page": 12,
-   "prompt": "<p>What measurement probes such internal structure?</p>",
+   "prompt": "<p>What measurement can probe electromagnetic structure inside a particle of zero net electric charge?</p>",
    "choices": [
     "A form factor or magnetic moment measurement.",
-    "The altered condition has no consequence in the stated model.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
-    "The chapter's governing relation cannot address this case at all."
-   ]
+    "Only the total electric flux through a distant closed surface.",
+    "The speed of light in an unrelated empty cavity.",
+    "The object’s center-of-mass velocity in an arbitrary frame."
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-45",
    "page": 12,
-   "prompt": "<p>What happens as mediator mass tends to zero?</p>",
+   "prompt": "<p>At fixed source strength and fixed nonzero separation, what happens to the Yukawa potential as the mediator mass tends to zero?</p>",
    "choices": [
-    "The altered condition has no consequence in the stated model.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
+    "It becomes independent of distance.",
+    "It vanishes because the mediator rest energy vanishes.",
     "The potential approaches a Coulomb-like <i>1/r</i> form.",
-    "The chapter's governing relation cannot address this case at all."
-   ]
+    "It becomes a potential proportional to <span class=\"fl-inline\">r^2</span>."
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-46",
@@ -525,54 +546,59 @@ Feynman.add('2-28', 'practice', {
    "prompt": "<p>A mediator twice as heavy is proposed. What happens to range?</p>",
    "choices": [
     "It is approximately halved.",
-    "The altered condition has no consequence in the stated model.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
-    "The chapter's governing relation cannot address this case at all."
-   ]
+    "It doubles.",
+    "It falls by a factor of four.",
+    "It stays fixed because the source charges are unchanged."
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-47",
    "page": 13,
-   "prompt": "<p>Which omitted degrees of freedom matter at shorter distance?</p>",
+   "prompt": "<p>At shorter nucleon separations, what physics can a description based only on single-pion exchange miss?</p>",
    "choices": [
-    "The altered condition has no consequence in the stated model.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
+    "Only a change in Earth’s gravitational field.",
+    "Only a correction to the charge unit used for the pion.",
     "Quark-gluon and multi-hadron dynamics.",
-    "The chapter's governing relation cannot address this case at all."
-   ]
+    "Only the geometric dilution of a massless scalar field."
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-48",
    "page": 13,
    "prompt": "<p>At fixed <i>r</i>, what happens to <i>e<sup>−μ r</sup></i> as <i>μ→0</i>?</p>",
    "choices": [
-    "The altered condition has no consequence in the stated model.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
-    "The chapter's governing relation cannot address this case at all.",
+    "It tends to zero.",
+    "It grows without bound.",
+    "It tends to <span class=\"fl-inline\">1/r</span>.",
     "It tends to one."
-   ]
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-49",
    "page": 13,
-   "prompt": "<p>How should a new particle model be audited?</p>",
+   "prompt": "<p>Which accounting check is needed before assigning a total energy and momentum to a new extended-particle model?</p>",
    "choices": [
-    "The altered condition has no consequence in the stated model.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
+    "Keep only terms that are largest in the rest frame.",
+    "Discard internal stresses whenever the center of mass is stationary.",
     "Include every component that carries stress, energy, and momentum.",
-    "The chapter's governing relation cannot address this case at all."
-   ]
+    "Use the field contribution alone in every inertial frame."
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-50",
    "page": 13,
-   "prompt": "<p>A proposed momentum is <i>U</i> <b><i>v</i></b> <i>/c</i>. What should be tested first?</p>",
+   "prompt": "<p>In SI units a proposed momentum is <span class=\"fl-inline\">U\\mathbf v/c</span>, where <span class=\"fl-inline\">U</span> is energy. Which test identifies the problem immediately?</p>",
    "choices": [
-    "The altered condition has no consequence in the stated model.",
-    "Its units; the correct low-speed scaling requires <i>c<sup>2</sup></i> in the denominator.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
-    "The chapter's governing relation cannot address this case at all."
-   ]
+    "Reverse the direction of motion to see whether the vector changes sign.",
+    "Check the units of energy, velocity and momentum.",
+    "Check whether the expression vanishes at rest.",
+    "Double the energy to see whether the expression doubles."
+   ],
+   "section": "3"
   },
   {
    "id": "FRQ-01",

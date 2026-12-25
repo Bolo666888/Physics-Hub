@@ -62,67 +62,67 @@ Feynman.add('2-28', 'answers', {
  "MCQ-13": {
   "answer": "A",
   "page": 9,
-  "why": "<p>A third-order equation requires an extra boundary condition and admits unphysical modes.</p>"
+  "why": "<p>In the absence of an external force the point equation becomes <span class=\"fl-inline\">\\mathbf a=\\tau\\dot{\\mathbf a}</span> with <span class=\"fl-inline\">\\tau&gt;0</span>. This admits a growing exponential even in free motion. Removing it by a future boundary condition can make acceleration depend on a later applied force.</p>"
  },
  "MCQ-14": {
   "answer": "D",
   "page": 9,
-  "why": "<p>The divergent and finite terms arise from the same retarded interaction.</p>"
+  "why": "<p>Accelerated charges produce outward electromagnetic power. In periodic motion the near field returns to its initial state each cycle. The external agent must supply the radiated energy. Deleting every self-interaction would remove the mechanism accounting for this mechanical work.</p>"
  },
  "MCQ-15": {
   "answer": "D",
   "page": 10,
-  "why": "<p>Nonlinearity can soften short-distance fields but predicts new effects.</p>"
+  "why": "<p>Ordinary Maxwell theory in vacuum has a linear constitutive relation and admits superposition. Born–Infeld theory changes the strong-field constitutive response so that field contributions no longer superpose linearly. This can alter the near-source energy integral.</p>"
  },
  "MCQ-16": {
   "answer": "B",
   "page": 10,
-  "why": "<p>Retarded solutions propagate influence from past sources; advanced ones depend on future boundary data.</p>"
+  "why": "<p>For separation <span class=\"fl-inline\">R</span>, a retarded field samples the source at <span class=\"fl-inline\">t-R/c</span>, while an advanced field samples it at <span class=\"fl-inline\">t+R/c</span>. Both solve the local wave equation. The boundary and initial data determine which solution describes the physical situation.</p>"
  },
  "MCQ-17": {
   "answer": "C",
   "page": 11,
-  "why": "<p>Only the observed sum is assigned physical meaning.</p>"
+  "why": "<p>The small shell contributes an inertial term proportional to <span class=\"fl-inline\">1/a</span>. In the equation of motion it can be combined with the mechanical mass so that <span class=\"fl-inline\">m_{\\rm obs}=m_{\\rm bare}(a)+m_{\\rm em}(a)</span> is fixed. This bookkeeping alone does not solve the dynamics of the point limit.</p>"
  },
  "MCQ-18": {
   "answer": "A",
   "page": 11,
-  "why": "<p>Nonrelativistic radiated power is <i>q<sup>2</sup>a<sup>2</sup>/(6πε<sub>0</sub>c<sup>3</sup>)</i>.</p>"
+  "why": "<p>In SI units the nonrelativistic power is <span class=\"fl-inline\">P=q^2|\\mathbf a|^2/(6\\pi\\epsilon_0c^3)</span>. The radiation field is linear in transverse acceleration. The energy flux is quadratic in that field, giving the squared acceleration dependence.</p>"
  },
  "MCQ-19": {
   "answer": "B",
   "page": 12,
-  "why": "<p>Zero monopole charge does not eliminate higher moments or magnetic fields.</p>"
+  "why": "<p>Net charge is an integral over the charge distribution. Opposite contributions can cancel that integral while leaving electric fields inside the object. Internal currents can also support magnetic fields. Both kinds of field contribute to the energy.</p>"
  },
  "MCQ-20": {
   "answer": "C",
   "page": 12,
-  "why": "<p>The modified Helmholtz Green function decays exponentially.</p>"
+  "why": "<p>Outside a localized source let <span class=\"fl-inline\">u=r\\phi</span>. The static massive-field equation reduces to <span class=\"fl-inline\">u''=\\mu^2u</span>. The growing exponential is excluded at large radius. Dividing the remaining solution by <span class=\"fl-inline\">r</span> gives the Yukawa factor.</p>"
  },
  "MCQ-21": {
   "answer": "B",
   "page": 13,
-  "why": "<p>The Compton range is ℏ<i>/(mc)</i>.</p>"
+  "why": "<p>The exponential falls to <span class=\"fl-inline\">1/e</span> of its original factor at <span class=\"fl-inline\">\\mu r=1</span>. With <span class=\"fl-inline\">\\mu=mc/\\hbar</span>, this length is <span class=\"fl-inline\">\\ell=\\hbar/(mc)</span>. A larger mass shortens the range.</p>"
  },
  "MCQ-22": {
   "answer": "B",
   "page": 13,
-  "why": "<p>Quantum chromodynamics is fundamental, while pion exchange is effective at nuclear scales.</p>"
+  "why": "<p>Among exchanged hadrons, a light pion has a relatively long range <span class=\"fl-inline\">\\hbar/(m_\\pi c)</span>. Its exchange captures a long-distance contribution to the force between nucleons. Short-distance structure and many-body effects require additional terms.</p>"
  },
  "MCQ-23": {
   "answer": "A",
   "page": 14,
-  "why": "<p>The mass term disappears and the static solution loses exponential screening.</p>"
+  "why": "<p>The static operator is <span class=\"fl-inline\">\\nabla^2-\\mu^2</span>. Taking <span class=\"fl-inline\">\\mu\\to0</span> returns the Poisson operator. For a point source with a fixed coupling, the corresponding solution has the same <span class=\"fl-inline\">1/r</span> dependence as an electrostatic potential.</p>"
  },
  "MCQ-24": {
   "answer": "B",
   "page": 14,
-  "why": "<p>The omitted stresses are required by stability and relativity.</p>"
+  "why": "<p>A stable extended particle needs internal forces to hold its charge distribution together. Those forces contribute to the energy and momentum measured in different frames. The field calculation alone leaves out the mechanism that makes the model stable.</p>"
  },
  "MCQ-25": {
   "answer": "C",
   "page": 15,
-  "why": "<p>Energy divided by <i>c<sup>2</sup></i> has mass dimensions.</p>"
+  "why": "<p>Energy has units <span class=\"fl-inline\">\\mathrm{kg\\,m^2/s^2}</span>. Dividing by <span class=\"fl-inline\">c^2</span> removes the two powers of speed and leaves kilograms. A formula lacking that factor fails the units test before any numerical substitution.</p>"
  },
  "MCQ-26": {
   "answer": "A",
@@ -187,67 +187,67 @@ Feynman.add('2-28', 'answers', {
  "MCQ-38": {
   "answer": "C",
   "page": 23,
-  "why": "<p>A third-order equation requires an extra boundary condition and admits unphysical modes. In the changed situation, Reduction of order for slowly varying external forces.</p>"
+  "why": "<p>Use the leading equation <span class=\"fl-inline\">m\\mathbf a=\\mathbf F_{\\rm ext}</span> inside the small derivative correction. To first order, <span class=\"fl-inline\">m\\mathbf a\\simeq\\mathbf F_{\\rm ext}+\\tau\\dot{\\mathbf F}_{\\rm ext}</span>. This reduces the derivative order and keeps only terms controlled by the slow-variation approximation.</p>"
  },
  "MCQ-39": {
   "answer": "D",
   "page": 23,
-  "why": "<p>The divergent and finite terms arise from the same retarded interaction. In the changed situation, The extra work associated with radiation from accelerated charge.</p>"
+  "why": "<p>In a driven periodic experiment, measure the energy supplied by the drive and compare it with the energy radiated over a cycle. Once the mechanical and near-field energies repeat, the extra input work must account for the outgoing radiation.</p>"
  },
  "MCQ-40": {
   "answer": "C",
   "page": 24,
-  "why": "<p>Nonlinearity can soften short-distance fields but predicts new effects. In the changed situation, Ordinary linear Maxwell behavior in weak fields.</p>"
+  "why": "<p>When the fields are small compared with the nonlinear scale, expanding the field energy leaves the ordinary quadratic Maxwell term at leading order. The familiar linear field equations and superposition must then be recovered to that accuracy.</p>"
  },
  "MCQ-41": {
   "answer": "D",
   "page": 24,
-  "why": "<p>Retarded solutions propagate influence from past sources; advanced ones depend on future boundary data. In the changed situation, It raises causality and global-boundary questions.</p>"
+  "why": "<p>Treating future source values as inputs to an earlier measurement raises a causality problem. An advanced Green function can be used mathematically with final boundary conditions. A physical model must explain how its global conditions reproduce observed causal responses.</p>"
  },
  "MCQ-42": {
   "answer": "C",
   "page": 25,
-  "why": "<p>Only the observed sum is assigned physical meaning. In the changed situation, A finite radiation-reaction problem and its boundary-condition subtleties.</p>"
+  "why": "<p>The coefficient of <span class=\"fl-inline\">\\dot{\\mathbf a}</span> remains finite as the radius decreases. The equation still requires a prescription for choosing its physical solutions. Fixing inertial mass therefore leaves the radiation and stability questions to be addressed separately.</p>"
  },
  "MCQ-43": {
   "answer": "A",
   "page": 26,
-  "why": "<p>Nonrelativistic radiated power is <i>q<sup>2</sup>a<sup>2</sup>/(6πε<sub>0</sub>c<sup>3</sup>)</i>. In the changed situation, It increases by a factor of four.</p>"
+  "why": "<p>At each time replacing <span class=\"fl-inline\">\\mathbf a(t)</span> by <span class=\"fl-inline\">2\\mathbf a(t)</span> multiplies <span class=\"fl-inline\">|\\mathbf a|^2</span> by four. Averaging over the same period leaves this factor unchanged. The radiated energy per period also quadruples.</p>"
  },
  "MCQ-44": {
   "answer": "A",
   "page": 26,
-  "why": "<p>Zero monopole charge does not eliminate higher moments or magnetic fields. In the changed situation, A form factor or magnetic moment measurement.</p>"
+  "why": "<p>Scattering at different momentum transfers samples a form factor, which can reveal spatial structure even when the zero-momentum charge sum vanishes. A magnetic moment also probes the response of internal currents or spins to a magnetic field.</p>"
  },
  "MCQ-45": {
   "answer": "C",
   "page": 27,
-  "why": "<p>The modified Helmholtz Green function decays exponentially. In the changed situation, The potential approaches a Coulomb-like <i>1/r</i> form.</p>"
+  "why": "<p>The inverse range is <span class=\"fl-inline\">\\mu=mc/\\hbar</span>. At fixed <span class=\"fl-inline\">r</span>, letting <span class=\"fl-inline\">m</span> vanish sends <span class=\"fl-inline\">e^{-\\mu r}</span> to one, leaving the inverse-distance law. This limit concerns spatial dependence. The coupling determines sign and strength.</p>"
  },
  "MCQ-46": {
   "answer": "A",
   "page": 27,
-  "why": "<p>The Compton range is ℏ<i>/(mc)</i>. In the changed situation, It is approximately halved.</p>"
+  "why": "<p>At fixed <span class=\"fl-inline\">\\hbar</span> and <span class=\"fl-inline\">c</span>, the product <span class=\"fl-inline\">m\\ell=\\hbar/c</span> is constant. A mediator of twice the mass has half the range. The exponential now decays twice as quickly with distance.</p>"
  },
  "MCQ-47": {
   "answer": "C",
   "page": 28,
-  "why": "<p>Quantum chromodynamics is fundamental, while pion exchange is effective at nuclear scales. In the changed situation, Quark-gluon and multi-hadron dynamics.</p>"
+  "why": "<p>At short distances the simple long-range contribution no longer dominates. Multi-pion processes, short-range interactions and the quark and gluon structure of nucleons all matter for a fuller description. Their effects can be represented by extra terms in a low-energy model.</p>"
  },
  "MCQ-48": {
   "answer": "D",
   "page": 29,
-  "why": "<p>The mass term disappears and the static solution loses exponential screening. In the changed situation, It tends to one.</p>"
+  "why": "<p>At fixed <span class=\"fl-inline\">r</span>, the expansion <span class=\"fl-inline\">e^{-\\mu r}=1-\\mu r+\\cdots</span> makes the limit explicit. The leading term is one. A limit in which <span class=\"fl-inline\">r</span> increases along with the range needs separate analysis.</p>"
  },
  "MCQ-49": {
   "answer": "C",
   "page": 29,
-  "why": "<p>The omitted stresses are required by stability and relativity. In the changed situation, Include every component that carries stress, energy, and momentum.</p>"
+  "why": "<p>Set a boundary enclosing the complete isolated system and sum all field, matter and binding contributions. Check local conservation and the transformation of their total. An unaccounted stress or external support can exchange momentum with the chosen subsystem.</p>"
  },
  "MCQ-50": {
   "answer": "B",
   "page": 30,
-  "why": "<p>Energy divided by <i>c<sup>2</sup></i> has mass dimensions. In the changed situation, Its units; the correct low-speed scaling requires <i>c<sup>2</sup></i> in the denominator.</p>"
+  "why": "<p>Since <span class=\"fl-inline\">v/c</span> is dimensionless, <span class=\"fl-inline\">Uv/c</span> still has energy units. Momentum has units of energy divided by speed. A linear low-speed expression must scale as <span class=\"fl-inline\">U\\mathbf v/c^2</span> times a dimensionless coefficient. Units alone cannot fix that coefficient.</p>"
  },
  "FRQ-01": {
   "page": 31,
