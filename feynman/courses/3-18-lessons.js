@@ -35,6 +35,17 @@ Feynman.add('3-18', 'lessons', [
    {
     "body": "<p>Use polarization-resolved angular counts to identify multipole content and test electric-versus-magnetic parity selection.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/3-18T-05-16.webp\" alt=\"Dipole Parity States · odd-parity excited state · even-parity ground state · electric-dipole emission changes atomic parity while the photon carries angular momentum\"></button><figcaption>Helicity-resolved electric-dipole emission versus angle and the associated material parity change.</figcaption></figure>",
     "heading": "Applications"
+   },
+   {
+    "body": "<p>An excited <span class=\"fl-inline\">j=1,m=+1</span> atom decays to <span class=\"fl-inline\">j=0</span>. A small detector at <span class=\"fl-inline\">\\theta=60^\\circ</span> selects a narrow cone. Given that a photon enters it, what fraction has right helicity?</p><p>Use the two helicity amplitudes at <span class=\"fl-inline\">\\cos\\theta=1/2</span>. They are <span class=\"fl-inline\">3a/4</span> and <span class=\"fl-inline\">-a/4</span>. Squaring separately gives relative intensities <span class=\"fl-inline\">9|a|^2/16</span> and <span class=\"fl-inline\">|a|^2/16</span>. The total at this direction is their sum because the helicities are orthogonal.</p><span class=\"fl-display\">P(R\\mid60^\\circ)=\\frac{9}{9+1}=0.90.</span><p>The normalized circular polarization difference <span class=\"fl-inline\">(I_R-I_L)/(I_R+I_L)</span> is 0.80. Dividing by the intensity at the observed angle is essential for a probability conditioned on entering that detector.</p>",
+    "heading": "Worked example - How circular is the light at sixty degrees?",
+    "kind": "example"
+   },
+   {
+    "body": "<p>Move the detector to <span class=\"fl-inline\">120^\\circ</span> with the same acceptance. What changes in the total flux and in the helicity fractions?</p>",
+    "heading": "Self-check",
+    "kind": "check",
+    "answer": "<p>The cosine changes sign, so the magnitudes of the two helicity amplitudes interchange. The total intensity stays fixed because it depends on <span class=\"fl-inline\">\\cos^2\\theta</span>. The right fraction becomes 0.10 and the left fraction 0.90.</p>"
    }
   ]
  },
@@ -74,6 +85,17 @@ Feynman.add('3-18', 'lessons', [
    {
     "body": "<p>Use polarization nulls and angular dependence to calibrate scatterers, analyze atmospheric polarization, or identify anisotropic corrections.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/3-18T-06-20.webp\" alt=\"Light Scattering Polarization · a · parallel · crossed · scattering amplitudes depend on the overlap of incident and analyzed polarization states\"></button><figcaption>Incident and scattered polarization bases showing the parallel cos theta amplitude and crossed-channel null.</figcaption></figure>",
     "heading": "Applications"
+   },
+   {
+    "body": "<p>Unpolarized light travels along <span class=\"fl-inline\">z</span> and scatters from an isotropic dipole into the <span class=\"fl-inline\">xz</span> plane at <span class=\"fl-inline\">60^\\circ</span> to the incident beam. Which polarization dominates the scattered light?</p><p>Treat the incident light as an equal mixture of <span class=\"fl-inline\">x</span> and <span class=\"fl-inline\">y</span> polarization. The <span class=\"fl-inline\">x</span> component drives a dipole in the scattering plane and projects onto the outgoing parallel polarization with amplitude <span class=\"fl-inline\">\\cos\\theta</span>. The <span class=\"fl-inline\">y</span> dipole projects fully onto the perpendicular polarization. With a common intensity scale removed,</p><span class=\"fl-display\">I_\\parallel=\\tfrac12\\cos^2\\theta=\\tfrac18,\\qquad I_\\perp=\\tfrac12.</span><p>The perpendicular component carries four fifths of the scattered intensity. The degree of linear polarization is <span class=\"fl-inline\">(I_\\perp-I_\\parallel)/(I_\\perp+I_\\parallel)=3/5</span>. A random incident mixture can therefore give a polarized scattered beam.</p>",
+    "heading": "Worked example - Measuring the polarization of scattered unpolarized light",
+    "kind": "example"
+   },
+   {
+    "body": "<p>Which observation direction gives complete linear polarization in this ideal model? What is the relative total intensity there compared with forward scattering?</p>",
+    "heading": "Self-check",
+    "kind": "check",
+    "answer": "<p>At <span class=\"fl-inline\">90^\\circ</span> the parallel amplitude vanishes and only the perpendicular component survives. The total is <span class=\"fl-inline\">1/2</span> in the chosen units, half of the forward intensity. The two independent incident polarizations have different radiation patterns in the selected plane.</p>"
    }
   ]
  },
@@ -113,6 +135,17 @@ Feynman.add('3-18', 'lessons', [
    {
     "body": "<p>Predict coincidence curves for chosen analyzers and use them to distinguish a coherent pair from a statistical mixture.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/3-18T-07-17.webp\" alt=\"Positronium Correlations · Ps · the two photons form one entangled polarization state with correlated analyzer outcomes\"></button><figcaption>Back-to-back positronium photons with circular and linear analyzer coincidence correlations.</figcaption></figure>",
     "heading": "Applications"
+   },
+   {
+    "body": "<p>A singlet positronium source produces 2400 detected photon pairs in an ideal experiment. The two linear analyzers differ in orientation by <span class=\"fl-inline\">30^\\circ</span> under the convention used here. How many pairs should give each combination of the two binary output labels?</p><p>The probability of matching labels is <span class=\"fl-inline\">\\sin^2(30^\\circ)=1/4</span>, shared equally between the two matching combinations. The crossed probability is <span class=\"fl-inline\">3/4</span>, also divided equally.</p><span class=\"fl-display\">\\begin{aligned}N_{++}=N_{--}&amp;=2400/8=300,\\\\ N_{+-}=N_{-+}&amp;=2400(3/8)=900.\\end{aligned}</span><p>At either station, adding over the other detector gives 1200 positive and 1200 negative records. The angular correlation appears only when the records are paired. No local count alone reveals the distant analyzer setting.</p>",
+    "heading": "Worked example - Predicting four coincidence counts",
+    "kind": "example"
+   },
+   {
+    "body": "<p>Rotate the second analyzer to match the first. What changes in the coincidences and in the local positive rate?</p>",
+    "heading": "Self-check",
+    "kind": "check",
+    "answer": "<p>The angular difference is zero, so the matching combinations disappear. Each crossed combination now has 1200 expected pairs. Summing either local positive result over the other station still gives 1200 detections. Only the joint distribution changes.</p>"
    }
   ]
  },
@@ -152,6 +185,17 @@ Feynman.add('3-18', 'lessons', [
    {
     "body": "<p>Compute analyzer probabilities, semiclassical angular patterns, and coupling coefficients across atomic and nuclear systems.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/3-18T-09-17.webp\" alt=\"General Spin Rotation · m=j · m=0 · m=-j · Wigner rotation amplitudes give every projection-to-projection transition for spin j\"></button><figcaption>Magnetic substates mixed by an arbitrary-spin rotation, highlighting the zero-to-zero Legendre-polynomial path.</figcaption></figure>",
     "heading": "Applications"
+   },
+   {
+    "body": "<p>Prepare <span class=\"fl-inline\">j=3/2,m=1/2</span> and calculate the amplitude to find <span class=\"fl-inline\">m'=1/2</span> after a turn by <span class=\"fl-inline\">\\theta</span>. Can the original component disappear before a full reversal?</p><p>Here <span class=\"fl-inline\">j+m=2</span> and <span class=\"fl-inline\">j-m=1</span>. The factorials permit <span class=\"fl-inline\">t=0</span> and <span class=\"fl-inline\">t=1</span>. The common normalization is <span class=\"fl-inline\">2</span>, while the denominators of the two terms are 2 and 1. Writing <span class=\"fl-inline\">c=\\cos(\\theta/2)</span> and <span class=\"fl-inline\">s=\\sin(\\theta/2)</span> gives</p><span class=\"fl-display\">d^{3/2}_{1/2,1/2}=c^3-2cs^2=c(1-3s^2).</span><p>In addition to <span class=\"fl-inline\">c=0</span>, the return amplitude vanishes at <span class=\"fl-inline\">s^2=1/3</span>. This is <span class=\"fl-inline\">\\cos\\theta=1/3</span>, or about <span class=\"fl-inline\">70.5^\\circ</span>. The two allowed contributions cancel even though neither separately vanishes.</p>",
+    "heading": "Worked example - A zero of a spin-three-halves rotation amplitude",
+    "kind": "example"
+   },
+   {
+    "body": "<p>At a right angle, what is the signed return amplitude and what fraction returns? Why is the minus sign useful?</p>",
+    "heading": "Self-check",
+    "kind": "check",
+    "answer": "<p>With <span class=\"fl-inline\">c=s=1/\\sqrt2</span> the amplitude is <span class=\"fl-inline\">-1/(2\\sqrt2)</span> and the probability is <span class=\"fl-inline\">1/8</span>. The sign drops out of this one probability but is required when combining this amplitude coherently with other components in a subsequent rotation.</p>"
    }
   ]
  },
@@ -191,6 +235,17 @@ Feynman.add('3-18', 'lessons', [
    {
     "body": "<p>Fit corrected angular counts to helicity-summed <i>|d<sup>j</sup><sub>1,0</sub>|<sup>2</sup>+|d<sup>j</sup><sub>-1,0</sub>|<sup>2</sup></i> forms, then test robustness to alignment and multipole mixing.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/3-18T-10-20.webp\" alt=\"Nuclear Spin Legendre · cos angle · count rate · spin 1 spin 2 · squared Legendre patterns distinguish candidate nuclear spins from angular counts\"></button><figcaption>Helicity-summed gamma angular patterns, with transverse-photon nodes for several candidate nuclear spins.</figcaption></figure>",
     "heading": "Applications"
+   },
+   {
+    "body": "<p>An aligned sample is prepared in <span class=\"fl-inline\">|j,0\\rangle</span> and decays by emission of one photon to a spin-zero state. In addition to zeros on the axis, the detector sees dark cones at approximately <span class=\"fl-inline\">63^\\circ</span> and <span class=\"fl-inline\">117^\\circ</span> with a nonzero equatorial count. Test a candidate <span class=\"fl-inline\">j=3</span>.</p><p>The angular intensity is proportional to <span class=\"fl-inline\">(1-x^2)[P'_j(x)]^2</span> with <span class=\"fl-inline\">x=\\cos\\theta</span>. Differentiate <span class=\"fl-inline\">P_3(x)=(5x^3-3x)/2</span>.</p><span class=\"fl-display\">I_3(\\theta)\\propto(1-x^2)(5x^2-1)^2.</span><p>The internal zeros occur at <span class=\"fl-inline\">x=\\pm1/\\sqrt5</span>, corresponding to <span class=\"fl-inline\">63.4^\\circ</span> and <span class=\"fl-inline\">116.6^\\circ</span>. At the equator <span class=\"fl-inline\">x=0</span> the expression remains positive. This matches the observation under the assumed pure alignment and transition.</p>",
+    "heading": "Worked example - Identifying a third-order angular pattern from its zeros",
+    "kind": "example"
+   },
+   {
+    "body": "<p>Could a pure <span class=\"fl-inline\">j=2,m=0</span> sample under the same assumptions imitate this pattern? What experimental imperfections could partly fill a predicted zero?</p>",
+    "heading": "Self-check",
+    "kind": "check",
+    "answer": "<p>For <span class=\"fl-inline\">j=2</span> the derivative is <span class=\"fl-inline\">3x</span>, so the equatorial intensity would vanish and the two internal cones would be absent. A detector with finite angular acceptance samples nearby nonzero angles. Incomplete alignment or background can also fill a minimum.</p>"
    }
   ]
  },
@@ -230,6 +285,17 @@ Feynman.add('3-18', 'lessons', [
    {
     "body": "<p>Build hyperfine, atomic, and nuclear coupled states and predict selection rules or analyzer probabilities.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/3-18T-11-25.webp\" alt=\"Clebsch Gordan Ladder · + · 0 · - · +2 · +1 · 0 · -1 · -2 · Clebsch-Gordan coupling · ladder operations and normalization construct the allowed total-angular-momentum combinations\"></button><figcaption>Product-state lattice, fixed-M diagonals, and ladder construction of total-J multiplets.</figcaption></figure>",
     "heading": "Applications"
+   },
+   {
+    "body": "<p>Couple <span class=\"fl-inline\">j_a=1</span> and <span class=\"fl-inline\">j_b=1/2</span>. Write <span class=\"fl-inline\">|m_a,m_b\\rangle</span> for product states. Find the <span class=\"fl-inline\">J=3/2,M=1/2</span> state by lowering the unique stretched state <span class=\"fl-inline\">|1,1/2\\rangle</span> once.</p><p>The total lowering operator is <span class=\"fl-inline\">J_-=J_{a-}+J_{b-}</span>. Its coefficient on the stretched state is <span class=\"fl-inline\">\\hbar\\sqrt3</span>. Lowering the spin-one factor gives <span class=\"fl-inline\">\\hbar\\sqrt2</span>, and lowering the spin-half factor gives <span class=\"fl-inline\">\\hbar</span>. Cancel the common <span class=\"fl-inline\">\\hbar</span> and normalize.</p><span class=\"fl-display\">|3/2,1/2\\rangle_{\\rm coupled}=\\sqrt{\\tfrac23}|0,1/2\\rangle+\\sqrt{\\tfrac13}|1,-1/2\\rangle.</span><p>Each product has <span class=\"fl-inline\">M=1/2</span>, and the probabilities for the first subsystem to have projection zero or one are <span class=\"fl-inline\">2/3</span> and <span class=\"fl-inline\">1/3</span>. They add to one.</p>",
+    "heading": "Worked example - Lowering a stretched state of spin one and spin one half",
+    "kind": "example"
+   },
+   {
+    "body": "<p>Construct the orthogonal combination with the same total projection. Which total angular momentum must it have?</p>",
+    "heading": "Self-check",
+    "kind": "check",
+    "answer": "<p>One choice is <span class=\"fl-inline\">\\sqrt{1/3}|0,1/2\\rangle-\\sqrt{2/3}|1,-1/2\\rangle</span>. The coefficients give zero overlap with the lowered state and unit norm. Only <span class=\"fl-inline\">J=3/2</span> and <span class=\"fl-inline\">1/2</span> are allowed, so this remaining state has <span class=\"fl-inline\">J=1/2</span>.</p>"
    }
   ]
  },
@@ -269,6 +335,17 @@ Feynman.add('3-18', 'lessons', [
    {
     "body": "<p>Use the combinatorial method to derive selected high-spin coefficients and implement stable numerical rotations.</p>",
     "heading": "Applications"
+   },
+   {
+    "body": "<p>Represent <span class=\"fl-inline\">j=2,m=2</span> by four plus spinors. Rotate each as <span class=\"fl-inline\">|+\\rangle\\mapsto c|+\\rangle-s_\\theta|-\\rangle</span> with <span class=\"fl-inline\">c=\\cos(\\theta/2)</span> and <span class=\"fl-inline\">s_\\theta=\\sin(\\theta/2)</span>. Determine the amplitude for the symmetric <span class=\"fl-inline\">m'=0</span> state.</p><p>Exactly two of the four spinors must flip. There are <span class=\"fl-inline\">\\binom42=6</span> placements of those flips and every product term has amplitude <span class=\"fl-inline\">c^2s_\\theta^2</span>. The normalized target is a sum of six orthogonal products with coefficient <span class=\"fl-inline\">1/\\sqrt6</span> each.</p><span class=\"fl-display\">d^2_{0,2}=\\frac6{\\sqrt6}c^2s_\\theta^2=\\sqrt6\\,c^2s_\\theta^2.</span><p>At a right angle <span class=\"fl-inline\">c^2=s_\\theta^2=1/2</span>. The probability is <span class=\"fl-inline\">6/16=3/8</span>. The normalization of the final symmetric state accounts for the square root in the amplitude.</p>",
+    "heading": "Worked example - Why six indistinguishable placements give a square root",
+    "kind": "example"
+   },
+   {
+    "body": "<p>At the same right angle, what probabilities belong to the other four magnetic projections? Verify normalization by counting placements.</p>",
+    "heading": "Self-check",
+    "kind": "check",
+    "answer": "<p>Each ordered product has probability <span class=\"fl-inline\">1/16</span> and products with the same number of flips appear symmetrically. Zero or four flips each give <span class=\"fl-inline\">1/16</span>. One or three flips each give <span class=\"fl-inline\">4/16</span>. Including two flips gives <span class=\"fl-inline\">(1+4+6+4+1)/16=1</span>.</p>"
    }
   ]
  },
@@ -308,6 +385,17 @@ Feynman.add('3-18', 'lessons', [
    {
     "body": "<p>Build parity-adapted photon bases for transition selection rules and distinguish genuine violation from incomplete state labelling.</p>",
     "heading": "Applications"
+   },
+   {
+    "body": "<p>An excited atomic level has <span class=\"fl-inline\">J_i=1</span> and odd parity. It decays to a <span class=\"fl-inline\">J_f=0</span> level of even parity in a parity-conserving electromagnetic transition. Which photon multipole is allowed by angular momentum and parity?</p><p>The angular-momentum triangle forces the radiation to carry multipole order <span class=\"fl-inline\">L=1</span>. Parity conservation requires <span class=\"fl-inline\">\\pi_i=\\pi_f\\pi_\\gamma</span>, so the radiation must have odd parity. Electric multipoles have parity <span class=\"fl-inline\">(-1)^L</span> and magnetic multipoles <span class=\"fl-inline\">(-1)^{L+1}</span>. Thus</p><span class=\"fl-display\">\\pi(E1)=-1,\\qquad \\pi(M1)=+1.</span><p>The electric dipole channel satisfies both conditions. This statement concerns a photon mode of definite angular momentum and parity, obtained from a superposition of directions and helicities. A single directional helicity measurement alone does not define the parity.</p>",
+    "heading": "Worked example - Choosing between electric and magnetic dipole radiation",
+    "kind": "example"
+   },
+   {
+    "body": "<p>Keep the same angular momenta but make the initial parity even. What channel survives these two tests? Does permission guarantee an observable rate?</p>",
+    "heading": "Self-check",
+    "kind": "check",
+    "answer": "<p>The parity product now requires an even radiation mode. With <span class=\"fl-inline\">L=1</span>, the magnetic dipole channel meets that condition. Additional selection rules or a small transition matrix element may still suppress the rate.</p>"
    }
   ]
  },
@@ -409,7 +497,7 @@ Feynman.add('3-18', 'lessons', [
     "answer": "<p><b>Answer.</b> They construct the spin-<i>j</i> representation and do not assert physical compositeness.</p>"
    },
    {
-    "body": "<p><b>Question.</b> Why lacks one directional helicity definite parity?</p>",
+    "body": "<p><b>Question.</b> Why does a photon of definite direction and helicity lack definite parity?</p>",
     "heading": "Concept Check 8",
     "kind": "check",
     "answer": "<p><b>Answer.</b> Parity reverses momentum and maps it to the opposite direction-helicity state.</p>"
