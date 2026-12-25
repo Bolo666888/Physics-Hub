@@ -402,7 +402,7 @@ Feynman.add('1-44', 'answers', {
  "MCQ-41": {
   "answer": "C",
   "page": 12,
-  "why": "<p>This is the careful perfect-crystal, unique-ground-state third-law reference.</p><p>The qualification prevents the memorable shorthand from being applied beyond its assumptions.</p>",
+  "why": "<p>As a perfect crystal in equilibrium approaches zero temperature with a unique ground state, the probability concentrates in that single state. The corresponding entropy tends to <span class=\"fl-inline\">k\\ln 1=0</span>. Ground-state degeneracy or frozen disorder can change the limiting entropy.</p>",
   "other": {
    "A": "<p>Quantum effects dominate many low-temperature systems.</p>",
    "B": "<p>Heat capacities generally fall toward zero rather than remaining constant.</p>",
@@ -412,7 +412,7 @@ Feynman.add('1-44', 'answers', {
  "MCQ-42": {
   "answer": "D",
   "page": 12,
-  "why": "<p><i>-1000/500+700/300=-2.000+2.333=+0.333 J K<sup>−1</sup></i>.</p><p>The positive result is consistent with actual efficiency below the Carnot ceiling.</p>",
+  "why": "<p>The hot reservoir loses the input heat. The cold reservoir gains the rejected heat. Divide each signed energy change by its reservoir temperature,</p><span class=\"fl-display\">\\Delta S_{\\rm res}=-\\frac{1000}{500}+\\frac{700}{300}</span><span class=\"fl-display\">=+\\frac13\\,\\mathrm{J/K}.</span><p>The working substance returns to its initial state, so this positive total is the entropy generated per cycle.</p>",
   "other": {
    "A": "<p>It adds both entropy magnitudes with negative signs.</p>",
    "B": "<p>It reverses the sign of the correct net generation.</p>",
@@ -422,20 +422,20 @@ Feynman.add('1-44', 'answers', {
  "MCQ-43": {
   "answer": "B",
   "page": 13,
-  "why": "<p>Work is <i>1000-700=300 J</i>, so efficiency is <i>300/1000=30%</i>.</p><p>Calculating work before the ratio avoids confusing output and rejected heat.</p>",
+  "why": "<p>Subtract rejected heat before forming the efficiency. The working substance stores no additional energy over a full cycle,</p><span class=\"fl-display\">W=1000\\,\\mathrm J-700\\,\\mathrm J=300\\,\\mathrm J,</span><span class=\"fl-display\">\\eta=\\frac{300}{1000}=30\\%.</span><p>The temperature ratio sets a ceiling. The measured heats give the actual performance.</p>",
   "other": {
    "A": "<p><i>700/1000</i> is the rejected heat fraction.</p>",
    "C": "<p><i>40%</i> is the Carnot limit for the stated reservoirs, not actual efficiency.</p>",
-   "D": "<p>It does not follow from the energy ledger.</p>"
+   "D": "<p>A <span class=\"fl-inline\">20\\%</span> efficiency would mean only <span class=\"fl-inline\">200\\,\\mathrm J</span> of work and <span class=\"fl-inline\">800\\,\\mathrm J</span> rejected, inconsistent with the stated rejection.</p>"
   }
  },
  "MCQ-44": {
   "answer": "C",
   "page": 13,
-  "why": "<p><i>1-300/500=0.400=40%</i>.</p><p>The paired questions show that a valid real engine can lie below, but never above, the reversible ceiling.</p>",
+  "why": "<p>An ideal reversible engine rejects a fraction <span class=\"fl-inline\">T_C/T_H</span> of its input and converts the rest to work. Its efficiency ceiling is</p><span class=\"fl-display\">\\eta_C=1-\\frac{300}{500}=0.400=40\\%.</span><p>At this limit every <span class=\"fl-inline\">1000\\,\\mathrm J</span> absorbed requires <span class=\"fl-inline\">600\\,\\mathrm J</span> of rejection to the cold reservoir.</p>",
   "other": {
-   "A": "<p>It uses the cold-hot temperature difference divided by an incorrect scale.</p>",
-   "B": "<p>It copies the actual efficiency from MCQ-43.</p>",
+   "A": "<p>To obtain <span class=\"fl-inline\">20\\%</span> at <span class=\"fl-inline\">500\\,\\mathrm K</span> by the Carnot formula would require a <span class=\"fl-inline\">400\\,\\mathrm K</span> sink.</p>",
+   "B": "<p>A <span class=\"fl-inline\">30\\%</span> engine is possible between these reservoirs, but a reversible one can deliver a further <span class=\"fl-inline\">100\\,\\mathrm J</span> per <span class=\"fl-inline\">1000\\,\\mathrm J</span> absorbed.</p>",
    "D": "<p><i>300/500=60%</i> is the rejected reversible heat fraction.</p>"
   }
  },
@@ -452,7 +452,7 @@ Feynman.add('1-44', 'answers', {
  "MCQ-46": {
   "answer": "D",
   "page": 13,
-  "why": "<p>No reversible heat transfer and no generation imply <i>dS=0</i>.</p><p>Such a path is called isentropic. Under ideal-gas assumptions it also obeys <i>pV<sup>γ</sup>=constant</i>.</p>",
+  "why": "<p>In a closed system heat exchange is absent on an adiabatic path. Reversibility also rules out entropy generation, so</p><span class=\"fl-display\">dS=\\frac{\\delta Q_{\\rm rev}}{T}=0.</span><p>The process is isentropic. For an ideal gas with constant heat capacities this implies <span class=\"fl-inline\">pV^\\gamma=\\text{constant}</span>, even though the temperature generally changes.</p>",
   "other": {
    "A": "<p>Adiabatic expansion or compression commonly changes temperature.</p>",
    "B": "<p><i>pV=constant</i> describes an ideal-gas isotherm, not a general adiabat.</p>",
@@ -462,7 +462,7 @@ Feynman.add('1-44', 'answers', {
  "MCQ-47": {
   "answer": "B",
   "page": 13,
-  "why": "<p>Heat redistributed internally leaves total energy fixed while finite-temperature transfer generates entropy.</p><p>Separating subsystem signs from the composite total is essential.</p>",
+  "why": "<p>The insulated rigid box exchanges no energy with its surroundings. During equilibration, each small amount of heat <span class=\"fl-inline\">dQ&gt;0</span> goes from the hotter body to the colder one. Their combined entropy change is</p><span class=\"fl-display\">dS_{\\rm tot}=dQ\\left(\\frac1{T_C}-\\frac1{T_H}\\right)&gt;0</span><p>while the temperatures differ. Summing these positive increments gives a positive total even though the hotter body loses entropy.</p>",
   "other": {
    "A": "<p>The insulated composite conserves energy, and spontaneous equilibration raises entropy.</p>",
    "C": "<p>There is no external energy input.</p>",
@@ -492,7 +492,7 @@ Feynman.add('1-44', 'answers', {
  "MCQ-50": {
   "answer": "A",
   "page": 14,
-  "why": "<p>Conservation tests the quantity ledger; entropy and Carnot tests determine directional feasibility.</p><p>A complete audit declares the boundary, confirms cyclic state restoration, closes energy, uses absolute temperatures, and verifies nonnegative total entropy generation.</p>",
+  "why": "<p>For a cycle involving only two heat reservoirs and work, first check energy conservation, <span class=\"fl-inline\">W=Q_H-Q_C</span>. The working substance returns to its original entropy, so the second-law test is</p><span class=\"fl-display\">S_{\\rm gen}=\\frac{Q_C}{T_C}-\\frac{Q_H}{T_H}\\ge0.</span><p>Using the work balance gives the equivalent bound <span class=\"fl-inline\">W/Q_H\\le 1-T_C/T_H</span>. Confirm the system really cycles and account for every external transfer before applying these tests.</p>",
   "other": {
    "B": "<p>An impossible one-reservoir engine can satisfy that energy balance.</p>",
    "C": "<p>An efficiency below unity may still exceed the lower Carnot ceiling.</p>",

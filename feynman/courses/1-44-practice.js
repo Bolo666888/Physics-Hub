@@ -489,7 +489,8 @@ Feynman.add('1-44', 'practice', {
     "all heat capacities remain constant",
     "the entropy of a perfect crystal with a unique ground state approaches zero",
     "every disordered solid has exactly zero entropy"
-   ]
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-42",
@@ -500,7 +501,8 @@ Feynman.add('1-44', 'practice', {
     "<i>-0.333 J K<sup>−1</sup></i>",
     "<i>0</i>",
     "<i>+0.333 J K<sup>−1</sup></i>"
-   ]
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-43",
@@ -523,7 +525,8 @@ Feynman.add('1-44', 'practice', {
     "<i>30%</i>",
     "<i>40%</i>",
     "<i>60%</i>"
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-45",
@@ -534,29 +537,32 @@ Feynman.add('1-44', 'practice', {
     "Zero net internal-energy change over a cycle",
     "Heat absorbed at a hot reservoir",
     "Work represented by an area on a graph"
-   ]
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-46",
    "page": 13,
-   "prompt": "<p>For a reversible adiabatic process,</p>",
+   "prompt": "<p>For a reversible adiabatic change of a closed system, which statement must hold?</p>",
    "choices": [
     "<i>T</i> must be constant",
     "<i>pV</i> must be constant",
     "entropy must increase",
     "entropy remains constant"
-   ]
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-47",
    "page": 13,
-   "prompt": "<p>Two finite bodies initially at different temperatures are placed in thermal contact in an insulated box. At equilibrium,</p>",
+   "prompt": "<p>Two finite bodies at different temperatures are placed in thermal contact in a rigid, insulated box. No work crosses the boundary. At equilibrium,</p>",
    "choices": [
     "total energy and total entropy have both decreased",
     "total energy is conserved and total entropy has increased",
     "total energy has increased and total entropy is unchanged",
     "both bodies have individually gained entropy"
-   ]
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-48",
@@ -567,7 +573,8 @@ Feynman.add('1-44', 'practice', {
     "kelvin temperatures are unnecessary",
     "the working substance is reversible",
     "the system boundary, heat flows, or temperatures have been measured incorrectly"
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-49",
@@ -578,7 +585,8 @@ Feynman.add('1-44', 'practice', {
     "Energy increases; entropy decreases.",
     "Energy is conserved; entropy increases.",
     "Both are conserved."
-   ]
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-50",
@@ -589,7 +597,8 @@ Feynman.add('1-44', 'practice', {
     "Check only whether <i>Q<sub>H</sub>=W+Q<sub>C</sub></i>.",
     "Check only whether efficiency is below <i>100%</i>.",
     "Confirm only that the working fluid is an ideal gas."
-   ]
+   ],
+   "section": "6"
   },
   {
    "id": "FRQ-01",
