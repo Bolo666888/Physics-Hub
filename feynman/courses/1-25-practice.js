@@ -8,7 +8,7 @@ Feynman.add('1-25', 'practice', {
     "<i>L[xy]=L[x]L[y]</i>",
     "<i>L[x+c]=L[x]+c</i> for every constant <i>c</i>",
     "<i>L[ax+by]=aL[x]+bL[y]</i>",
-    "<i>L[(d(x)/dt)]=dL[x]/dt</i> in every system"
+    "<span class=\"fl-inline\">L[\\dot x]=dL[x]/dt</span> in every system"
    ]
   },
   {
@@ -16,10 +16,10 @@ Feynman.add('1-25', 'practice', {
    "page": 4,
    "prompt": "<p>Which operator is linear in <i>x</i>?</p>",
    "choices": [
-    "<i>L[x]=t(d²(x)/dt²)+3(d(x)/dt)+(cos t)x</i>",
-    "<i>L[x]=(d²(x)/dt²)+x<sup>2</sup></i>",
-    "<i>L[x]=(d²(x)/dt²)+|(d(x)/dt)|</i>",
-    "<i>L[x]=(d²(x)/dt²)+4</i>"
+    "<span class=\"fl-inline\">L[x]=t\\ddot x+3\\dot x+(\\cos t)x</span>",
+    "<span class=\"fl-inline\">L[x]=\\ddot x+x^2</span>",
+    "<span class=\"fl-inline\">L[x]=\\ddot x+|\\dot x|</span>",
+    "<span class=\"fl-inline\">L[x]=\\ddot x+4</span>"
    ]
   },
   {
@@ -58,7 +58,7 @@ Feynman.add('1-25', 'practice', {
   {
    "id": "MCQ-06",
    "page": 5,
-   "prompt": "<p>For <i>(d²(x)/dt²)+4x=0</i>, which pair is independent?</p>",
+   "prompt": "<p>For <span class=\"fl-inline\">\\ddot x+4x=0</span>, which pair is independent?</p>",
    "choices": [
     "<i>cos2t</i> and <i>sin2t</i>",
     "<i>cos2t</i> and <i>3cos2t</i>",
@@ -69,7 +69,7 @@ Feynman.add('1-25', 'practice', {
   {
    "id": "MCQ-07",
    "page": 5,
-   "prompt": "<p>A particular solution of <i>(d²(x)/dt²)+9x=8cos t</i> is</p>",
+   "prompt": "<p>A particular solution of <span class=\"fl-inline\">\\ddot x+9x=8\\cos t</span> is</p>",
    "choices": [
     "<i>8cos t</i>.",
     "<i>(8)/(9)cos t</i>.",
@@ -91,7 +91,7 @@ Feynman.add('1-25', 'practice', {
   {
    "id": "MCQ-09",
    "page": 5,
-   "prompt": "<p>Which change definitely breaks linearity of <i>m(d²(x)/dt²)+b(d(x)/dt)+kx=F(t)</i>?</p>",
+   "prompt": "<p>Which change definitely breaks linearity of <span class=\"fl-inline\">m\\ddot x+b\\dot x+kx=F(t)</span>?</p>",
    "choices": [
     "Replacing <i>kx</i> by <i>kx+α x<sup>3</sup></i>",
     "Letting <i>k</i> be a prescribed function <i>k(t)</i>",
@@ -102,7 +102,7 @@ Feynman.add('1-25', 'practice', {
   {
    "id": "MCQ-10",
    "page": 5,
-   "prompt": "<p>Which quick observation proves that <i>A[x]=(d²(x)/dt²)+5</i> is not a linear operator?</p>",
+   "prompt": "<p>Which quick observation proves that <span class=\"fl-inline\">A[x]=\\ddot x+5</span> is not a linear operator?</p>",
    "choices": [
     "It contains a second derivative.",
     "Its coefficients are constant.",
@@ -300,7 +300,7 @@ Feynman.add('1-25', 'practice', {
   {
    "id": "MCQ-28",
    "page": 9,
-   "prompt": "<p>Critical damping for <i>m(d²(x)/dt²)+b(d(x)/dt)+kx=0</i> occurs at</p>",
+   "prompt": "<p>Critical damping for <span class=\"fl-inline\">m\\ddot x+b\\dot x+kx=0</span> occurs at</p>",
    "choices": [
     "<i>b=√(mk)</i>.",
     "<i>b=mk</i>.",
@@ -401,10 +401,10 @@ Feynman.add('1-25', 'practice', {
    "page": 11,
    "prompt": "<p>For a series RLC circuit written in charge <i>q</i>, which equation matches the mechanical oscillator?</p>",
    "choices": [
-    "<i>C(d²(q)/dt²)+R(d(q)/dt)+Lq=V</i>",
-    "<i>R(d²(q)/dt²)+L(d(q)/dt)+Cq=V</i>",
-    "<i>L(d²(q)/dt²)+R(d(q)/dt)+q/C=V</i>",
-    "<i>L(d(q)/dt)+Rq+C(d²(q)/dt²)=0</i>"
+    "<span class=\"fl-inline\">C\\ddot q+R\\dot q+Lq=V</span>",
+    "<span class=\"fl-inline\">R\\ddot q+L\\dot q+Cq=V</span>",
+    "<span class=\"fl-inline\">L\\ddot q+R\\dot q+q/C=V</span>",
+    "<span class=\"fl-inline\">L\\dot q+Rq+C\\ddot q=0</span>"
    ]
   },
   {
