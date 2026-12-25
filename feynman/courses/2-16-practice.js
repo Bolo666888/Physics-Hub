@@ -723,19 +723,22 @@ Feynman.add('2-16', 'practice', {
    "id": "FRQ-18",
    "page": 19,
    "title": "Efficiency and thermal management",
-   "prompt": "<p><b>(a) (3 points)</b> A transformer handles <i>100 MW</i> at <i>99.2%</i> efficiency. Find useful output and loss.</p><p><b>(b) (3 points)</b> Explain why fractional loss must be translated to absolute heat.</p><p><b>(c) (3 points)</b> Build a loss inventory with at least four terms and propose one measurement for each.</p><p><b>(d) (3 points)</b> Discuss how improving one loss may worsen another constraint.</p>"
+   "prompt": "<p><b>(a) (3 points)</b> A transformer receives an input power of <i>100 MW</i> at <i>99.2%</i> efficiency. Find useful output and loss.</p><p><b>(b) (3 points)</b> Explain why fractional loss must be translated to absolute heat.</p><p><b>(c) (3 points)</b> Build a loss inventory with at least four terms and propose one measurement for each.</p><p><b>(d) (3 points)</b> Discuss how improving one loss may worsen another constraint.</p>",
+   "section": "4"
   },
   {
    "id": "FRQ-19",
    "page": 20,
    "title": "Induction technology comparison",
-   "prompt": "<p><b>(a) (3 points)</b> Compare motor, generator, transformer, and eddy-current brake by input, coupling mechanism, and output.</p><p><b>(b) (3 points)</b> For each device identify the Lenz-law opposition or reaction.</p><p><b>(c) (3 points)</b> For each name one dominant loss and one control strategy.</p><p><b>(d) (3 points)</b> Explain why the same physical laws do not determine one universally optimal design.</p>"
+   "prompt": "<p><b>(a) (3 points)</b> Compare motor, generator, transformer, and eddy-current brake by input, coupling mechanism, and output.</p><p><b>(b) (3 points)</b> For each device identify the Lenz-law opposition or reaction.</p><p><b>(c) (3 points)</b> For each name one dominant loss and one control strategy.</p><p><b>(d) (3 points)</b> Explain why the same physical laws do not determine one universally optimal design.</p>",
+   "section": "4"
   },
   {
    "id": "FRQ-20",
    "page": 20,
    "title": "Capstone induction audit",
-   "prompt": "<p><b>(a) (3 points)</b> Write a six-step procedure for determining induced-current direction in an unfamiliar device.</p><p><b>(b) (3 points)</b> Write a six-step energy audit for the same device.</p><p><b>(c) (3 points)</b> Apply both procedures to a copper plate falling between magnet poles.</p><p><b>(d) (3 points)</b> State what additional data would be needed for a quantitative prediction.</p>"
+   "prompt": "<p><b>(a) (3 points)</b> Write a six-step procedure for determining induced-current direction in an unfamiliar device.</p><p><b>(b) (3 points)</b> Write a six-step energy audit for the same device.</p><p><b>(c) (3 points)</b> Apply both procedures to a copper plate falling between magnet poles.</p><p><b>(d) (3 points)</b> State what additional data would be needed for a quantitative prediction.</p>",
+   "section": "4"
   }
  ]
 });
