@@ -666,25 +666,29 @@ Feynman.add('2-27', 'practice', {
    "id": "FRQ-17",
    "page": 20,
    "title": "Contextual Maxwell stress extension",
-   "prompt": "<p><b>(a) [3 points]</b> Explain why a tensor is needed.</p><p><b>(b) [3 points]</b> Write one vacuum convention.</p><p><b>(c) [3 points]</b> Interpret traction.</p><p><b>(d) [3 points]</b> Connect to local momentum balance and state the chapter-scope caveat.</p>"
+   "prompt": "<p><b>(a) [3 points]</b> Explain why a tensor is needed.</p><p><b>(b) [3 points]</b> Write one vacuum convention.</p><p><b>(c) [3 points]</b> Interpret traction.</p><p><b>(d) [3 points]</b> Connect to local momentum balance and state the chapter-scope caveat.</p>",
+   "section": "6"
   },
   {
    "id": "FRQ-18",
    "page": 20,
    "title": "Unequal particle forces",
-   "prompt": "<p><b>(a) [3 points]</b> Describe why Newtonian pairs may fail.</p><p><b>(b) [3 points]</b> Write matter force density.</p><p><b>(c) [3 points]</b> Identify field momentum.</p><p><b>(d) [3 points]</b> Give the complete momentum ledger.</p>"
+   "prompt": "<p><b>(a) [3 points]</b> Describe why Newtonian pairs may fail.</p><p><b>(b) [3 points]</b> Write matter force density.</p><p><b>(c) [3 points]</b> Identify field momentum.</p><p><b>(d) [3 points]</b> Give the complete momentum ledger.</p>",
+   "section": "6"
   },
   {
    "id": "FRQ-19",
    "page": 20,
    "title": "Static field and hidden momentum",
-   "prompt": "<p><b>(a) [3 points]</b> Identify possible static field momentum.</p><p><b>(b) [3 points]</b> Explain how it can change.</p><p><b>(c) [3 points]</b> State why matter may carry hidden momentum.</p><p><b>(d) [3 points]</b> Describe a closed-system test.</p>"
+   "prompt": "<p><b>(a) [3 points]</b> Identify possible static field momentum.</p><p><b>(b) [3 points]</b> Explain how it can change.</p><p><b>(c) [3 points]</b> State why matter may carry hidden momentum.</p><p><b>(d) [3 points]</b> Describe a closed-system test.</p>",
+   "section": "6"
   },
   {
    "id": "FRQ-20",
    "page": 21,
    "title": "Comprehensive Chapter 27 audit",
-   "prompt": "<p><b>(a) [3 points]</b> Choose a device and define subsystem.</p><p><b>(b) [3 points]</b> Compute or derive <i>u,</i> <b><i>S</i></b>.</p><p><b>(c) [3 points]</b> Include momentum density and flux.</p><p><b>(d) [3 points]</b> List validation checks and limitations.</p>"
+   "prompt": "<p><b>(a) [3 points]</b> Choose a device and define subsystem.</p><p><b>(b) [3 points]</b> Compute or derive <i>u,</i> <b><i>S</i></b>.</p><p><b>(c) [3 points]</b> Include momentum density and flux.</p><p><b>(d) [3 points]</b> List validation checks and limitations.</p>",
+   "section": "6"
   }
  ]
 });
