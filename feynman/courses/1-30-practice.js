@@ -14,13 +14,14 @@ Feynman.add('1-30', 'practice', {
   {
    "id": "MCQ-02",
    "page": 4,
-   "prompt": "<p>For <i>N</i> equal phasors of magnitude <i>A</i> and successive phase <i>φ</i>, the resultant magnitude is</p>",
+   "prompt": "<p>For <span class=\"fl-inline\">N</span> equal phasors of magnitude <span class=\"fl-inline\">A</span> and successive phase <span class=\"fl-inline\">\\phi</span>, which formula gives the resultant magnitude, with any removable singularities evaluated by continuity?</p>",
    "choices": [
-    "<i>NAsinφ</i>",
-    "<i>A|sin(Nφ/2)/sin(φ/2)|</i>",
-    "<i>A/N</i>",
-    "<i>Asin<sup>2</sup>(Nφ)</i>"
-   ]
+    "<span class=\"fl-inline\">NA\\sin\\phi</span>",
+    "<span class=\"fl-inline\">A\\left|\\frac{\\sin(N\\phi/2)}{\\sin(\\phi/2)}\\right|</span>",
+    "<span class=\"fl-inline\">A/N</span>",
+    "<span class=\"fl-inline\">A\\sin^2(N\\phi)</span>"
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-03",
@@ -86,7 +87,8 @@ Feynman.add('1-30', 'practice', {
     "<i>1.43°</i>",
     "<i>2.87°</i>",
     "<i>5.74°</i>"
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-09",
@@ -102,13 +104,14 @@ Feynman.add('1-30', 'practice', {
   {
    "id": "MCQ-10",
    "page": 5,
-   "prompt": "<p>For <i>N=2</i>, the finite-array intensity reduces to</p>",
+   "prompt": "<p>Two equal parallel fields, each giving intensity <span class=\"fl-inline\">I_0</span> alone, arrive with phase increment <span class=\"fl-inline\">\\phi</span>. Which intensity follows from the finite array formula for <span class=\"fl-inline\">N=2</span>?</p>",
    "choices": [
-    "<i>2I<sub>0</sub>sinφ</i>",
-    "<i>I<sub>0</sub>cos<sup>2</sup>φ</i>",
-    "<i>4I<sub>0</sub>cos<sup>2</sup>(φ/2)</i>",
-    "<i>4I<sub>0</sub>sin<sup>2</sup>(2φ)</i>"
-   ]
+    "<span class=\"fl-inline\">2I_0\\sin\\phi</span>",
+    "<span class=\"fl-inline\">I_0\\cos^2\\phi</span>",
+    "<span class=\"fl-inline\">4I_0\\cos^2(\\phi/2)</span>",
+    "<span class=\"fl-inline\">4I_0\\sin^2(2\\phi)</span>"
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-11",
@@ -135,13 +138,14 @@ Feynman.add('1-30', 'practice', {
   {
    "id": "MCQ-13",
    "page": 6,
-   "prompt": "<p>For <i>d=2.00 μ m</i> and <i>λ=500 nm</i>, the largest allowed normal-incidence order magnitude is</p>",
+   "prompt": "<p>For <span class=\"fl-inline\">d=2.00\\ \\mu\\mathrm m</span> and <span class=\"fl-inline\">\\lambda=500\\ \\mathrm{nm}</span> at normal incidence, what is the largest order magnitude allowed by the grating equation, including the grazing limit?</p>",
    "choices": [
     "1",
     "2",
     "3",
     "4"
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-14",
@@ -190,13 +194,14 @@ Feynman.add('1-30', 'practice', {
   {
    "id": "MCQ-18",
    "page": 7,
-   "prompt": "<p>The continuous limit of a uniform line of sources has a central intensity factor proportional to</p>",
+   "prompt": "<p>A uniform continuous line of equal-phase sources has a total propagation phase change <span class=\"fl-inline\">\\Phi</span> across it at a far detector. Which expression gives the intensity normalized to its broadside value?</p>",
    "choices": [
-    "<i>cos<sup>2</sup>Φ</i>",
-    "<i>e<sup>−Φ</sup></i>",
-    "<i>[sin(Φ/2)/(Φ/2)]<sup>2</sup></i>",
-    "<i>1+Φ<sup>2</sup></i>"
-   ]
+    "<span class=\"fl-inline\">\\cos^2\\Phi</span>",
+    "<span class=\"fl-inline\">e^{-\\Phi}</span>",
+    "<span class=\"fl-inline\">\\left[\\frac{\\sin(\\Phi/2)}{\\Phi/2}\\right]^2</span>",
+    "<span class=\"fl-inline\">1+\\Phi^2</span>"
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-19",
@@ -212,13 +217,14 @@ Feynman.add('1-30', 'practice', {
   {
    "id": "MCQ-20",
    "page": 7,
-   "prompt": "<p>For normal incidence, angular dispersion of a grating is</p>",
+   "prompt": "<p>At normal incidence and fixed diffraction order <span class=\"fl-inline\">m</span>, what is the angular dispersion of a grating of spacing <span class=\"fl-inline\">d</span> away from grazing emission?</p>",
    "choices": [
-    "<i>dθ/dλ=dcosθ/m</i>",
-    "<i>dθ/dλ=m/(dcosθ)</i>",
-    "<i>dθ/dλ=m dsinθ</i>",
-    "<i>dθ/dλ=λ/d</i>"
-   ]
+    "<span class=\"fl-inline\">\\frac{d\\theta}{d\\lambda}=\\frac{d\\cos\\theta}{m}</span>",
+    "<span class=\"fl-inline\">\\frac{d\\theta}{d\\lambda}=\\frac{m}{d\\cos\\theta}</span>",
+    "<span class=\"fl-inline\">\\frac{d\\theta}{d\\lambda}=md\\sin\\theta</span>",
+    "<span class=\"fl-inline\">\\frac{d\\theta}{d\\lambda}=\\lambda/d</span>"
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-21",

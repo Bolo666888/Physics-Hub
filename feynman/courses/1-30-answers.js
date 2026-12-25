@@ -12,7 +12,7 @@ Feynman.add('1-30', 'answers', {
  "MCQ-02": {
   "answer": "B",
   "page": 6,
-  "why": "<p>The equal phasors form a geometric series whose magnitude is the stated sine ratio.</p><p><b>Diagnostic note.</b> An overall phase factor multiplies the complex result but does not alter this magnitude.</p>",
+  "why": "<p>Sum the geometric progression of phasors with common ratio <span class=\"fl-inline\">e^{i\\phi}</span>. Away from a principal maximum,</p><span class=\"fl-display\">S=A\\frac{1-e^{iN\\phi}}{1-e^{i\\phi}}.</span><p>Using <span class=\"fl-inline\">|1-e^{ix}|=2|\\sin(x/2)|</span> in both numerator and denominator gives the sine ratio. For <span class=\"fl-inline\">\\phi=2\\pi m</span> the original phasors align, so the limiting magnitude is <span class=\"fl-inline\">NA</span> even though both sines vanish.</p>",
   "other": {
    "A": "<p>This misses the finite geometric-series denominator and fails at many phases.</p>",
    "C": "<p>In-phase amplitudes grow as <i>N</i>, not shrink as <i>1/N</i>.</p>",
@@ -72,7 +72,7 @@ Feynman.add('1-30', 'answers', {
  "MCQ-08": {
   "answer": "C",
   "page": 8,
-  "why": "<p><i>sinθ<sub>1</sub>=λ/L=0.0500</i>, so <i>θ<sub>1</sub>=2.87°</i>.</p><p><b>Diagnostic note.</b> The small-angle value <i>0.0500 rad</i> converts to <i>2.86°</i>, confirming the result.</p>",
+  "why": "<p>The first zero occurs when the phase spans a full turn across the aperture. Opposite contributions then cancel in pairs. At angle <span class=\"fl-inline\">\\theta_1</span> from broadside,</p><span class=\"fl-display\">L\\sin\\theta_1=\\lambda,\\qquad\\sin\\theta_1=\\frac{0.020}{0.40}=0.0500.</span><p>The inverse sine gives <span class=\"fl-inline\">2.87^\\circ</span>, close to the small-angle estimate <span class=\"fl-inline\">0.0500</span> radians.</p>",
   "other": {
    "A": "<p>It is too narrow by nearly a factor of six.</p>",
    "B": "<p>This corresponds roughly to half the correct wavelength-to-aperture ratio.</p>",
@@ -92,7 +92,7 @@ Feynman.add('1-30', 'answers', {
  "MCQ-10": {
   "answer": "C",
   "page": 8,
-  "why": "<p><i>sinφ=2sin(φ/2)cos(φ/2)</i> reduces the array factor to <i>2cos(φ/2)</i>.</p><p><b>Diagnostic note.</b> At <i>φ=0</i>, the correct expression gives <i>4I<sub>0</sub></i>.</p>",
+  "why": "<p>The two fields have a common magnitude and a relative phase <span class=\"fl-inline\">\\phi</span>. Factor their sum about the mean phase.</p><span class=\"fl-display\">1+e^{i\\phi}=2e^{i\\phi/2}\\cos(\\phi/2).</span><p>The exponential has unit magnitude. Squaring the rest gives <span class=\"fl-inline\">4I_0\\cos^2(\\phi/2)</span>, with a maximum of <span class=\"fl-inline\">4I_0</span> at zero and a null at <span class=\"fl-inline\">\\pi</span>.</p>",
   "other": {
    "A": "<p>It can be negative and does not represent the squared two-field sum.</p>",
    "B": "<p>It is missing the fourfold in-phase enhancement and uses the wrong half-angle.</p>",
@@ -122,7 +122,7 @@ Feynman.add('1-30', 'answers', {
  "MCQ-13": {
   "answer": "D",
   "page": 9,
-  "why": "<p><i>|m|≤ d/λ=2.00/0.500=4</i>; <i>m=4</i> lies at <i>90°</i> ideally.</p><p><b>Diagnostic note.</b> A grazing order may be inefficient or impractical, but it satisfies the geometric bound.</p>",
+  "why": "<p>The normal-incidence condition is <span class=\"fl-inline\">d\\sin\\theta=m\\lambda</span>. The sine cannot exceed one in magnitude, so the possible orders obey</p><span class=\"fl-display\">|m|\\le\\frac d\\lambda=\\frac{2.00}{0.500}=4.</span><p>The limiting fourth order is at <span class=\"fl-inline\">90^\\circ</span>. It is a geometric solution at grazing incidence, which need not give a usable spot on a screen.</p>",
   "other": {
    "A": "<p>Several higher orders are allowed because <i>d/λ=4</i>.</p>",
    "B": "<p>This excludes valid third and grazing fourth solutions.</p>",
@@ -172,7 +172,7 @@ Feynman.add('1-30', 'answers', {
  "MCQ-18": {
   "answer": "C",
   "page": 10,
-  "why": "<p>Integrating constant amplitude over linear phase gives the normalized sinc-squared intensity.</p><p><b>Diagnostic note.</b> At <i>Φ=0</i>, interpret the ratio by its limit, which is one.</p>",
+  "why": "<p>Let <span class=\"fl-inline\">u</span> run from <span class=\"fl-inline\">-1/2</span> to <span class=\"fl-inline\">1/2</span> across the line. The phase varies linearly as <span class=\"fl-inline\">\\Phi u</span>, so the normalized amplitude is</p><span class=\"fl-display\">\\int_{-1/2}^{1/2} e^{i\\Phi u}\\,du=\\frac{\\sin(\\Phi/2)}{\\Phi/2}.</span><p>Square its magnitude for the intensity. At <span class=\"fl-inline\">\\Phi=0</span> the integrand is one, which gives the continuous central value directly.</p>",
   "other": {
    "A": "<p>A cosine pattern has periodic equal maxima rather than a single central envelope with weakening lobes.</p>",
    "B": "<p>A real exponential decay is not the transform of a uniform finite line.</p>",
@@ -192,7 +192,7 @@ Feynman.add('1-30', 'answers', {
  "MCQ-20": {
   "answer": "B",
   "page": 10,
-  "why": "<p>Differentiate <i>dsinθ=mλ</i>: <i>dcosθ dθ=m dλ</i>.</p><p><b>Diagnostic note.</b> Dispersion grows with order and toward grazing angles, subject to efficiency and geometry.</p>",
+  "why": "<p>For a fixed order <span class=\"fl-inline\">m</span> and grating spacing <span class=\"fl-inline\">d</span>, differentiate <span class=\"fl-inline\">d\\sin\\theta=m\\lambda</span> with respect to wavelength. The chain rule gives <span class=\"fl-inline\">d\\cos\\theta\\,(d\\theta/d\\lambda)=m</span>, so</p><span class=\"fl-display\">\\frac{d\\theta}{d\\lambda}=\\frac{m}{d\\cos\\theta}.</span><p>The angular separation per unit wavelength grows near grazing angles. Usable resolution also depends on peak width and detection efficiency.</p>",
   "other": {
    "A": "<p>This is the reciprocal of the correct derivative.</p>",
    "C": "<p>It has the wrong dimensions and angular dependence.</p>",
