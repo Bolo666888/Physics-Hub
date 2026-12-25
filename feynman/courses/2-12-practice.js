@@ -369,18 +369,20 @@ Feynman.add('2-12', 'practice', {
     "It changes the problem into pure Laplace's equation.",
     "It removes all boundary conditions.",
     "It makes density exactly uniform."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-32",
    "page": 12,
    "prompt": "<p>For incompressible flow of constant density, mass conservation requires which condition?</p>",
    "choices": [
-    "<b><i>v</i></b> <i>=0</i>",
-    "∇ <i>×</i> <b><i>v</i></b> <i>=0</i>",
-    "∇ <i>·</i> <b><i>v</i></b> <i>=0</i>",
-    "∇ <i><sup>2</sup></i> <b><i>v</i></b> <i>=0</i> always"
-   ]
+    "<span class=\"fl-inline\">\\mathbf v=0</span>",
+    "<span class=\"fl-inline\">\\nabla\\times\\mathbf v=0</span>",
+    "<span class=\"fl-inline\">\\nabla\\cdot\\mathbf v=0</span>",
+    "<span class=\"fl-inline\">\\nabla^2\\mathbf v=0</span> always"
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-33",
@@ -391,18 +393,20 @@ Feynman.add('2-12', 'practice', {
     "Constant speed everywhere.",
     "Zero pressure gradient.",
     "∇ <i>·</i> <b><i>v</i></b> <i>=0</i> only"
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-34",
    "page": 13,
-   "prompt": "<p>The chapter's fluid analogy assumes which collection?</p>",
+   "prompt": "<p>Which assumptions define the chapter's ideal model of a uniform stream past a fixed sphere?</p>",
    "choices": [
     "Steady viscous flow with no-slip only.",
     "Steady, incompressible, nonviscous, irrotational flow.",
     "Unsteady, compressible, viscous turbulence.",
     "Any fluid flow with constant temperature."
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-35",
@@ -413,7 +417,8 @@ Feynman.add('2-12', 'practice', {
     "<i>v<sub>r</sub>(a,θ)=0</i>",
     "<i>ψ(a,θ)=0</i> for all <i>θ</i>",
     "<i>v<sub>θ</sub>(a,θ)=0</i>"
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-36",
@@ -424,18 +429,20 @@ Feynman.add('2-12', 'practice', {
     "It creates a net fluid source at the center.",
     "It makes the flow viscous.",
     "It is harmonic, decays at infinity, and has the needed <i>cosθ</i> angular dependence."
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-37",
    "page": 13,
-   "prompt": "<p>Which velocity potential describes uniform ideal flow past a sphere in the convention of this chapter?</p>",
+   "prompt": "<p>Using <span class=\"fl-inline\">\\mathbf v=-\\nabla\\psi</span>, which potential describes an ideal uniform stream of speed <span class=\"fl-inline\">v_0</span> along the polar axis past a fixed sphere of radius <span class=\"fl-inline\">a</span>?</p>",
    "choices": [
-    "<i>ψ=-v<sub>0</sub>cosθ(r+a<sup>3</sup>/(2r<sup>2</sup>))</i>",
-    "<i>ψ=v<sub>0</sub>/r</i>",
-    "<i>ψ=-v<sub>0</sub>r</i>",
-    "<i>ψ=-v<sub>0</sub>cosθ(r-a<sup>3</sup>/r<sup>2</sup>)</i>"
-   ]
+    "<span class=\"fl-inline\">\\psi=-v_0\\cos\\theta\\left(r+a^3/(2r^2)\\right)</span>",
+    "<span class=\"fl-inline\">\\psi=v_0/r</span>",
+    "<span class=\"fl-inline\">\\psi=-v_0r</span>",
+    "<span class=\"fl-inline\">\\psi=-v_0\\cos\\theta\\left(r-a^3/r^2\\right)</span>"
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-38",
@@ -446,18 +453,20 @@ Feynman.add('2-12', 'practice', {
     "<i>v<sub>0</sub>/2</i>",
     "<i>2v<sub>0</sub></i>",
     "<i>0</i>"
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-39",
    "page": 14,
-   "prompt": "<p>What does the ideal sphere solution fail to impose at the solid surface?</p>",
+   "prompt": "<p>Which condition is absent from the ideal velocity-potential solution for flow past a fixed sphere?</p>",
    "choices": [
     "Zero normal velocity.",
     "Zero velocity divergence.",
     "Uniform flow at infinity.",
     "The viscous no-slip condition."
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-40",

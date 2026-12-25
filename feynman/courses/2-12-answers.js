@@ -302,91 +302,91 @@ Feynman.add('2-12', 'answers', {
  "MCQ-31": {
   "answer": "A",
   "page": 19,
-  "why": "<p>A linear sink produces a screened equation with scale <i>√(D/Λ)</i>. It addresses the exact region and condition in the stem, and it remains compatible with units, sign, and the governing model.</p>",
+  "why": "<p>With a loss rate <span class=\"fl-inline\">\\Lambda N</span> and no exterior production, the steady equation is <span class=\"fl-inline\">D\\nabla^2N-\\Lambda N=0</span>. For spherical symmetry set <span class=\"fl-inline\">w=rN</span>. Then</p><span class=\"fl-display\">w''=\\frac{w}{L^2},\\qquad L=\\sqrt{D/\\Lambda}.</span><p>Reject the growing branch at infinity. The remaining density is <span class=\"fl-inline\">N=Ce^{-r/L}/r</span>, which falls faster than the unscreened profile.</p>",
   "other": {
-   "B": "<p>Laplace's equation is recovered only when the sink vanishes. It therefore describes another equation, boundary, approximation, or physical quantity and cannot satisfy every demand of this stem.</p>",
-   "C": "<p>The modified differential equation still requires data. It therefore describes another equation, boundary, approximation, or physical quantity and cannot satisfy every demand of this stem.</p>",
-   "D": "<p>A sink does not remove spatial gradients. It therefore describes another equation, boundary, approximation, or physical quantity and cannot satisfy every demand of this stem.</p>"
+   "B": "<p>Laplace's equation is recovered only when the sink vanishes.</p>",
+   "C": "<p>The modified differential equation still requires data.</p>",
+   "D": "<p>A sink does not remove spatial gradients.</p>"
   }
  },
  "MCQ-32": {
   "answer": "C",
   "page": 19,
-  "why": "<p>No local volume expansion or compression gives zero velocity divergence. It addresses the exact region and condition in the stem, and it remains compatible with units, sign, and the governing model.</p>",
+  "why": "<p>For a fluid with no mass sources, local conservation reads</p><span class=\"fl-display\">\\partial_t\\rho+\\nabla\\cdot(\\rho\\mathbf v)=0.</span><p>Constant positive density removes the time derivative and factors out of the divergence, leaving <span class=\"fl-inline\">\\nabla\\cdot\\mathbf v=0</span>. The fluid can still rotate.</p>",
   "other": {
-   "A": "<p>Incompressible fluid can move while preserving volume. It therefore describes another equation, boundary, approximation, or physical quantity and cannot satisfy every demand of this stem.</p>",
-   "B": "<p>That is irrotationality, a separate requirement. It therefore describes another equation, boundary, approximation, or physical quantity and cannot satisfy every demand of this stem.</p>",
-   "D": "<p>This does not follow directly from incompressibility alone. It therefore describes another equation, boundary, approximation, or physical quantity and cannot satisfy every demand of this stem.</p>"
+   "A": "<p>Incompressible fluid can move while preserving volume.</p>",
+   "B": "<p>That is irrotationality, a separate requirement.</p>",
+   "D": "<p>This does not follow directly from incompressibility alone.</p>"
   }
  },
  "MCQ-33": {
   "answer": "A",
   "page": 20,
-  "why": "<p>A curl-free vector field admits a scalar potential under the usual topological conditions. It addresses the exact region and condition in the stem, and it remains compatible with units, sign, and the governing model.</p>",
+  "why": "<p>In a simply connected region a smooth curl-free velocity has zero circulation around every closed loop by Stokes' theorem. A path integral from a fixed reference point therefore defines a single-valued potential. With the chapter's sign convention,</p><span class=\"fl-display\">\\psi(B)-\\psi(A)=-\\int_A^B\\mathbf v\\cdot d\\boldsymbol\\ell.</span><p>Taking a gradient recovers <span class=\"fl-inline\">\\mathbf v=-\\nabla\\psi</span>.</p>",
   "other": {
-   "B": "<p>Direction can vary and circulation can remain even at constant speed. It therefore describes another equation, boundary, approximation, or physical quantity and cannot satisfy every demand of this stem.</p>",
-   "C": "<p>Pressure is not the mathematical integrability condition. It therefore describes another equation, boundary, approximation, or physical quantity and cannot satisfy every demand of this stem.</p>",
-   "D": "<p>Divergence-free fields may still circulate. It therefore describes another equation, boundary, approximation, or physical quantity and cannot satisfy every demand of this stem.</p>"
+   "B": "<p>Direction can vary and circulation can remain even at constant speed.</p>",
+   "C": "<p>Pressure is not the mathematical integrability condition.</p>",
+   "D": "<p>Rigid rotation has zero divergence and nonzero circulation, so incompressibility alone is insufficient.</p>"
   }
  },
  "MCQ-34": {
   "answer": "B",
   "page": 20,
-  "why": "<p>Together these restrictions yield a harmonic velocity potential and the stated boundary model. It addresses the exact region and condition in the stem, and it remains compatible with units, sign, and the governing model.</p>",
+  "why": "<p>Irrotationality permits <span class=\"fl-inline\">\\mathbf v=-\\nabla\\psi</span> here. Incompressibility then gives <span class=\"fl-inline\">0=\\nabla\\cdot\\mathbf v=-\\nabla^2\\psi</span>. The steady inviscid model uses a stationary impermeable boundary with tangential slip permitted. These conditions describe the chapter's sphere problem.</p>",
   "other": {
-   "A": "<p>Viscosity and no-slip require different equations and surface behavior. It therefore describes another equation, boundary, approximation, or physical quantity and cannot satisfy every demand of this stem.</p>",
-   "C": "<p>Every listed feature conflicts with the ideal potential-flow construction. It therefore describes another equation, boundary, approximation, or physical quantity and cannot satisfy every demand of this stem.</p>",
-   "D": "<p>Thermal uniformity does not enforce divergence and curl conditions. It therefore describes another equation, boundary, approximation, or physical quantity and cannot satisfy every demand of this stem.</p>"
+   "A": "<p>Viscosity and no-slip require different equations and surface behavior.</p>",
+   "C": "<p>Every listed feature conflicts with the ideal potential-flow construction.</p>",
+   "D": "<p>Thermal uniformity does not enforce divergence and curl conditions.</p>"
   }
  },
  "MCQ-35": {
   "answer": "B",
   "page": 21,
-  "why": "<p>No fluid crosses the solid boundary, so normal velocity vanishes. It addresses the exact region and condition in the stem, and it remains compatible with units, sign, and the governing model.</p>",
+  "why": "<p>The sphere is stationary and the outward normal is radial. Impermeability requires <span class=\"fl-inline\">\\mathbf v\\cdot\\hat{\\mathbf r}=0</span>, or</p><span class=\"fl-display\">v_r(a,\\theta)=-\\partial_r\\psi(a,\\theta)=0.</span><p>The potential may vary along the surface, allowing tangential flow.</p>",
   "other": {
-   "A": "<p>The far field is a nonzero uniform stream. It therefore describes another equation, boundary, approximation, or physical quantity and cannot satisfy every demand of this stem.</p>",
-   "C": "<p>No penetration fixes a derivative, not necessarily the potential value. It therefore describes another equation, boundary, approximation, or physical quantity and cannot satisfy every demand of this stem.</p>",
-   "D": "<p>The ideal inviscid model permits tangential slip. It therefore describes another equation, boundary, approximation, or physical quantity and cannot satisfy every demand of this stem.</p>"
+   "A": "<p>The far field is a nonzero uniform stream.</p>",
+   "C": "<p>No penetration fixes a derivative, not necessarily the potential value.</p>",
+   "D": "<p>The ideal inviscid model permits tangential slip.</p>"
   }
  },
  "MCQ-36": {
   "answer": "D",
   "page": 21,
-  "why": "<p>These properties let one coefficient enforce no penetration without disturbing the far field. It addresses the exact region and condition in the stem, and it remains compatible with units, sign, and the governing model.</p>",
+  "why": "<p>The uniform term <span class=\"fl-inline\">-v_0r\\cos\\theta</span> contributes a normal velocity <span class=\"fl-inline\">v_0\\cos\\theta</span> at the sphere. A harmonic correction <span class=\"fl-inline\">A\\cos\\theta/r^2</span> contributes <span class=\"fl-inline\">2A\\cos\\theta/a^3</span> there. Its coefficient can cancel the original term for every angle while its velocity falls as <span class=\"fl-inline\">1/r^3</span> at large radius.</p>",
   "other": {
-   "A": "<p>It is chosen to cancel radial velocity, not impose no-slip. It therefore describes another equation, boundary, approximation, or physical quantity and cannot satisfy every demand of this stem.</p>",
-   "B": "<p>A dipole has no net source flux and the physical domain excludes the sphere interior. It therefore describes another equation, boundary, approximation, or physical quantity and cannot satisfy every demand of this stem.</p>",
-   "C": "<p>The construction remains inviscid potential flow. It therefore describes another equation, boundary, approximation, or physical quantity and cannot satisfy every demand of this stem.</p>"
+   "A": "<p>It is chosen to cancel radial velocity, not impose no-slip.</p>",
+   "B": "<p>A dipole has no net source flux and the physical domain excludes the sphere interior.</p>",
+   "C": "<p>The construction remains inviscid potential flow.</p>"
   }
  },
  "MCQ-37": {
   "answer": "A",
   "page": 22,
-  "why": "<p>It combines the far-field uniform term with the unique centered dipole coefficient enforcing zero radial derivative at <i>r=a</i>. It addresses the exact region and condition in the stem, and it remains compatible with units, sign, and the governing model.</p>",
+  "why": "<p>Start with <span class=\"fl-inline\">\\psi=(-v_0r+A/r^2)\\cos\\theta</span> and use <span class=\"fl-inline\">\\mathbf v=-\\nabla\\psi</span>. No penetration gives</p><span class=\"fl-display\">v_r(a,\\theta)=(v_0+2A/a^3)\\cos\\theta=0,</span><p>so <span class=\"fl-inline\">A=-v_0a^3/2</span>. Substituting yields</p><span class=\"fl-display\">\\psi=-v_0\\cos\\theta\\left(r+\\frac{a^3}{2r^2}\\right).</span><p>The correction decays and the prescribed uniform stream remains at infinity.</p>",
   "other": {
-   "B": "<p>This is a monopole-like source or sink and has the wrong far-field behavior. It therefore describes another equation, boundary, approximation, or physical quantity and cannot satisfy every demand of this stem.</p>",
-   "C": "<p>This lacks angular dependence and does not represent a uniform vector flow along one axis. It therefore describes another equation, boundary, approximation, or physical quantity and cannot satisfy every demand of this stem.</p>",
-   "D": "<p>The coefficient and sign do not satisfy zero normal velocity on the sphere. It therefore describes another equation, boundary, approximation, or physical quantity and cannot satisfy every demand of this stem.</p>"
+   "B": "<p>This is a monopole-like source or sink and has the wrong far-field behavior.</p>",
+   "C": "<p>This lacks angular dependence and does not represent a uniform vector flow along one axis.</p>",
+   "D": "<p>The coefficient and sign do not satisfy zero normal velocity on the sphere.</p>"
   }
  },
  "MCQ-38": {
   "answer": "A",
   "page": 22,
-  "why": "<p>At <i>r=a</i> and <i>θ=π/2</i>, the tangential factor is <i>1+1/2</i>. It addresses the exact region and condition in the stem, and it remains compatible with units, sign, and the governing model.</p>",
+  "why": "<p>Differentiating the sphere potential along increasing polar angle gives the signed component</p><span class=\"fl-display\">v_\\theta=-\\frac1r\\partial_\\theta\\psi</span><span class=\"fl-display\">=-v_0\\sin\\theta\\left(1+\\frac{a^3}{2r^3}\\right).</span><p>At <span class=\"fl-inline\">r=a</span> and <span class=\"fl-inline\">\\theta=\\pi/2</span> it equals <span class=\"fl-inline\">-3v_0/2</span>. The requested speed is its positive magnitude.</p>",
   "other": {
-   "B": "<p>This omits the uniform-flow contribution. It therefore describes another equation, boundary, approximation, or physical quantity and cannot satisfy every demand of this stem.</p>",
-   "C": "<p>The exact ideal coefficient is three halves. It therefore describes another equation, boundary, approximation, or physical quantity and cannot satisfy every demand of this stem.</p>",
-   "D": "<p>Zero speed occurs at the stagnation poles, not the equator. It therefore describes another equation, boundary, approximation, or physical quantity and cannot satisfy every demand of this stem.</p>"
+   "B": "<p>This omits the uniform-flow contribution.</p>",
+   "C": "<p>The dipole adds half the uniform tangential speed at the equator. A factor of two applies to a different geometry, the circular cylinder.</p>",
+   "D": "<p>Zero speed occurs at the stagnation poles, not the equator.</p>"
   }
  },
  "MCQ-39": {
   "answer": "D",
   "page": 23,
-  "why": "<p>Potential flow enforces only zero normal velocity and permits tangential slip. It addresses the exact region and condition in the stem, and it remains compatible with units, sign, and the governing model.</p>",
+  "why": "<p>On the surface the solution gives <span class=\"fl-inline\">v_r=0</span> and <span class=\"fl-inline\">v_\\theta=-(3v_0/2)\\sin\\theta</span>. Except at the poles the tangential velocity is nonzero. A stationary no-slip wall would require both components to vanish.</p>",
   "other": {
-   "A": "<p>That is exactly the boundary condition used to choose the solution. It therefore describes another equation, boundary, approximation, or physical quantity and cannot satisfy every demand of this stem.</p>",
-   "B": "<p>The harmonic potential yields divergence-free flow. It therefore describes another equation, boundary, approximation, or physical quantity and cannot satisfy every demand of this stem.</p>",
-   "C": "<p>The uniform term ensures this far-field behavior. It therefore describes another equation, boundary, approximation, or physical quantity and cannot satisfy every demand of this stem.</p>"
+   "A": "<p>That is exactly the boundary condition used to choose the solution.</p>",
+   "B": "<p>The harmonic potential yields divergence-free flow.</p>",
+   "C": "<p>The uniform term ensures this far-field behavior.</p>"
   }
  },
  "MCQ-40": {
