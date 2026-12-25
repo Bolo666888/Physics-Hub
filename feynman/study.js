@@ -295,13 +295,6 @@ const Feynman = (() => {
     });
   }
   function typeset(scope) {
-    for (const el of scope.querySelectorAll('[data-pending]')) {
-      const img = document.createElement('img');
-      img.src = 'tmp/pics/' + el.dataset.pending + '.png';
-      img.className = 'fl-source-math';
-      img.alt = 'Equation';
-      el.replaceWith(img);
-    }
     for (const node of scope.querySelectorAll('.fl-display, .fl-inline')) {
       if (node.firstElementChild) continue;
       const displayMode = node.classList.contains('fl-display');

@@ -187,7 +187,7 @@
 .fl-reader :is(sub,sup) { font-size: .72em; margin-left: .02em; line-height: 0; }
 .fl-inline { color: #f3f6ff; }
 .fl-inline .katex { font-size: 1.13em; }
-.fl-prose .fl-display, .fl-source-math {
+.fl-prose .fl-display {
   display: block; margin: 19px 0; max-width: 100%; border-radius: 10px;
   padding: 18px 16px; background: #859aff0b; border: 1px solid #9cb5ff16;
   overflow: auto; color: #fff4df; text-align: center; line-height: 1.45;
@@ -205,7 +205,6 @@
   row-gap: .48em;
 }
 .fl-display .katex { font-size: 1.24em; font-size: clamp(.96em, 5.15cqi, 1.24em); }
-.fl-source-math { margin-inline: auto; padding: 12px; max-height: 120px; filter: invert(1) hue-rotate(180deg); background: white; }
 .fl-prose .fl-display:last-child { margin-bottom: 0; }
 .fl-table { margin: 1.2em 0; overflow: auto; border: 1px solid var(--line); border-radius: 10px; scrollbar-width: thin; }
 .fl-table table { width: 100%; border-collapse: collapse; font-size: .91em; }

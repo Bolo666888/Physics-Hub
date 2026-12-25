@@ -8,7 +8,7 @@ const catalog = vm.runInNewContext(read('catalog') + '\nFeynmanCatalog');
 const context = vm.createContext({ Feynman: { add: (key, type, data) => ({ key, type, data }) } });
 const figures = new Set();
 let sections = 0, examples = 0, checks = 0, mcq = 0, frq = 0, extensions = 0;
-let expressions = 0, pending = 0, needsExample = 0, needsCheck = 0;
+let expressions = 0, solutionDisplays = 0, needsExample = 0, needsCheck = 0;
 
 function bundle(key, type) {
   const filename = 'courses/' + key + '-' + type;
@@ -30,10 +30,11 @@ function inspect(value, where) {
     assert(fs.statSync(url).size > 0, where);
     figures.add(url);
   }
-  pending += (value.match(/data-pending/g) || []).length;
+  assert.doesNotMatch(value, /data-pending|fl-source-math|tmp\/pics\//, where);
   const formulas = value.matchAll(/<span class="fl-(display|inline)">([^<>]+)<\/span>/g);
   let found = 0;
   for (const [, kind, text] of formulas) {
+    assert(text.trim(), where);
     const tex = text.replaceAll('&lt;', '<').replaceAll('&gt;', '>').replaceAll('&amp;', '&');
     try {
       katex.renderToString(tex, { displayMode: kind === 'display', throwOnError: true, strict: 'ignore', trust: false });
@@ -77,6 +78,7 @@ for (const [index, chapters] of [52, 42, 21].entries()) {
     }
     const practice = bundle(key, 'practice');
     const answers = bundle(key, 'answers');
+    solutionDisplays += (JSON.stringify(answers).match(/fl-display/g) || []).length;
     const questions = practice.questions;
     assert.equal(questions.length, entry.mcq + entry.frq + Number(!!entry.bonus), key);
     assert.equal(Object.keys(answers).length, questions.length, key);
@@ -110,4 +112,5 @@ for (const [index, chapters] of [52, 42, 21].entries()) {
 assert.equal(Object.keys(catalog).length, 115);
 assert.deepEqual([sections, mcq, frq, extensions, figures.size], [702, 5745, 2298, 1, 698]);
 console.log({ sections, examples, checks, mcq, frq, extensions, expressions, figures: figures.size });
-console.log({ pending, needsExample, needsCheck });
+assert(solutionDisplays >= 2706, 'Missing worked solution equations');
+console.log({ solutionDisplays, needsExample, needsCheck });
