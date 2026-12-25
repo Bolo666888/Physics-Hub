@@ -410,13 +410,14 @@ Feynman.add('2-17', 'practice', {
   {
    "id": "MCQ-38",
    "page": 13,
-   "prompt": "<p>Which induced-emf pair describes two coupled linear coils with fixed geometry?</p>",
+   "prompt": "<p>Two fixed linear coils have self-inductances <span class=\"fl-inline\">L_1,L_2</span> and signed mutual inductance <span class=\"fl-inline\">M</span> defined by <span class=\"fl-inline\">\\Lambda_1=L_1I_1+MI_2</span>. Which pair of induced emfs follows for reciprocal coils?</p>",
    "choices": [
-    "Both emfs vanish whenever either current changes.",
-    "<i>E<sub>1</sub>=-R<sub>1</sub>I<sub>2</sub></i> and <i>E<sub>2</sub>=-R<sub>2</sub>I<sub>1</sub></i>",
+    "<span class=\"fl-inline\">\\mathcal E_1=-L_1\\dot I_1</span> and <span class=\"fl-inline\">\\mathcal E_2=-L_2\\dot I_2</span> for every <span class=\"fl-inline\">M</span>",
+    "<span class=\"fl-inline\">\\mathcal E_1=-R_1 I_2</span> and <span class=\"fl-inline\">\\mathcal E_2=-R_2 I_1</span>",
     "<span class=\"fl-inline\">\\mathcal E_1=-L_1\\dot I_1-M\\dot I_2</span> and <span class=\"fl-inline\">\\mathcal E_2=-M\\dot I_1-L_2\\dot I_2</span>",
-    "<i>E<sub>1</sub>=L<sub>1</sub>I<sub>1</sub>+MI<sub>2</sub></i> and similarly for coil 2."
-   ]
+    "<span class=\"fl-inline\">\\mathcal E_1=L_1I_1+MI_2</span> and <span class=\"fl-inline\">\\mathcal E_2=MI_1+L_2I_2</span>"
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-39",

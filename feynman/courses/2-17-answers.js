@@ -372,11 +372,11 @@ Feynman.add('2-17', 'answers', {
  "MCQ-38": {
   "answer": "C",
   "page": 26,
-  "why": "<p>Each coil responds to changes of its own and the other's flux linkage. This option respects the applicable path, time dependence, sign convention, dimensions, and conservation law. It answers the exact question rather than merely naming a related quantity.</p>",
+  "why": "<p>Write the two flux linkages as <span class=\"fl-inline\">\\Lambda_1=L_1I_1+MI_2</span> and <span class=\"fl-inline\">\\Lambda_2=MI_1+L_2I_2</span>. For fixed coils the coefficients stay constant. Faraday’s law gives <span class=\"fl-inline\">\\mathcal E_i=-d\\Lambda_i/dt</span>, so each coil responds to its own current change and the other coil’s current change.</p><span class=\"fl-display\">\\mathcal E_1=-L_1\\dot I_1-M\\dot I_2,\\qquad\\mathcal E_2=-M\\dot I_1-L_2\\dot I_2.</span><p>For example, if only the first current ramps up, the second coil develops <span class=\"fl-inline\">-M\\dot I_1</span> even when its own current stays fixed.</p>",
   "other": {
-   "A": "<p>Changing linkage is precisely what induces emf. It therefore substitutes the wrong physical mechanism, drops a required derivative or geometric factor, violates dimensions or passivity, or applies a valid relation outside its assumptions.</p>",
-   "B": "<p>Resistance does not define magnetic cross-coupling. It therefore substitutes the wrong physical mechanism, drops a required derivative or geometric factor, violates dimensions or passivity, or applies a valid relation outside its assumptions.</p>",
-   "D": "<p>Those combinations are linkages, not emfs. It therefore substitutes the wrong physical mechanism, drops a required derivative or geometric factor, violates dimensions or passivity, or applies a valid relation outside its assumptions.</p>"
+   "A": "<p>The other winding changes the linkage too. These formulas work for uncoupled coils or when the omitted derivatives vanish.</p>",
+   "B": "<p>A fixed current in the other winding can produce a voltage drop across its own resistance, but it produces no changing flux in this winding.</p>",
+   "D": "<p>These sums are flux linkages in weber turns. An induced emf in volts requires the negative time derivative of that linkage.</p>"
   }
  },
  "MCQ-39": {
