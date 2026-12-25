@@ -664,7 +664,7 @@ Feynman.add('1-29', 'practice', {
    "id": "FRQ-16",
    "page": 21,
    "title": "Visibility and partial coherence",
-   "prompt": "<p>Two beams individually produce <i>I<sub>1</sub>=16.0 W m<sup>−2</sup></i> and <i>I<sub>2</sub>=9.00 W m<sup>−2</sup></i>.</p><p><b>(a)</b> <b>[3 points]</b> For full coherence, calculate ideal maximum and minimum intensity.</p><p><b>(b)</b> <b>[3 points]</b> Calculate ideal fringe visibility.</p><p><b>(c)</b> <b>[3 points]</b> If measured visibility is <i>0.576</i> after other contrast losses are controlled, estimate <i>|γ<sub>12</sub>|</i>.</p><p><b>(d)</b> <b>[3 points]</b> Explain how finite bandwidth or phase drift reduces observed visibility without changing the separate-source intensities.</p>"
+   "prompt": "<p>Two overlapping beams have matching polarization and individually produce <span class=\"fl-inline\">I_1=16.0\\ \\mathrm{W/m^2}</span> and <span class=\"fl-inline\">I_2=9.00\\ \\mathrm{W/m^2}</span> at a small detector.</p><p><b>(a)</b> <b>[3 points]</b> For full coherence, calculate ideal maximum and minimum intensity.</p><p><b>(b)</b> <b>[3 points]</b> Calculate ideal fringe visibility.</p><p><b>(c)</b> <b>[3 points]</b> If measured visibility is <i>0.576</i> after other contrast losses are controlled, estimate <i>|γ<sub>12</sub>|</i>.</p><p><b>(d)</b> <b>[3 points]</b> Explain how finite bandwidth or phase drift reduces observed visibility without changing the separate-source intensities.</p>"
   },
   {
    "id": "FRQ-17",
