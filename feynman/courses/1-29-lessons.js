@@ -263,6 +263,17 @@ Feynman.add('1-29', 'lessons', [
     "heading": "Concept Check 6",
     "kind": "check",
     "answer": "<p><b>Answer:</b> Yes in this special case: the cosine cross term is zero, so <i>I=2I<sub>1</sub></i>. The fields still add coherently; their phasors are perpendicular. A zero cross term at one phase does not imply incoherence.</p>"
+   },
+   {
+    "heading": "Worked example - A phase that visits every angle",
+    "kind": "example",
+    "body": "<p>Two fields with the same polarization each supply intensity <span class=\"fl-inline\">I_1</span> alone. Their relative phase is <span class=\"fl-inline\">\\phi+\\delta</span>, with a controllable offset <span class=\"fl-inline\">\\phi</span>. During a long exposure the fluctuation <span class=\"fl-inline\">\\delta</span> visits the whole interval <span class=\"fl-inline\">0\\le\\delta&lt;2\\pi</span>, with probability density</p><span class=\"fl-display\">p(\\delta)=\\frac{1+\\tfrac12\\cos\\delta}{2\\pi}.</span><p>Do the fringes disappear when we scan <span class=\"fl-inline\">\\phi</span>?</p><p><b>Solution.</b> The cosine term in <span class=\"fl-inline\">p</span> integrates to zero over a full turn, so the density integrates to one. Near zero phase the detector spends more time accumulating signal than near <span class=\"fl-inline\">\\pi</span>. Average the two components of the fluctuating phasor with this weight.</p><span class=\"fl-display\">\\langle\\sin\\delta\\rangle=0,</span><span class=\"fl-display\">\\langle\\cos\\delta\\rangle=\\frac1{4\\pi}\\int_0^{2\\pi}\\cos^2\\delta\\,d\\delta=\\frac14.</span><p>Expanding <span class=\"fl-inline\">\\cos(\\phi+\\delta)</span> then gives</p><span class=\"fl-display\">\\frac{\\langle I\\rangle}{I_1}=2+\\frac12\\cos\\phi.</span><p>The extrema are <span class=\"fl-inline\">2.5I_1</span> and <span class=\"fl-inline\">1.5I_1</span>. Their difference divided by their sum gives visibility <span class=\"fl-inline\">1/4</span>. Sampling all phases leaves a fringe here because their weights differ.</p>"
+   },
+   {
+    "heading": "Self-check - The same visibility at a different phase",
+    "kind": "check",
+    "body": "<p>Replace <span class=\"fl-inline\">\\cos\\delta</span> by <span class=\"fl-inline\">\\sin\\delta</span> in the probability density. What is the average intensity at <span class=\"fl-inline\">\\phi=0</span>? Does this one measurement determine the visibility?</p>",
+    "answer": "<p>Now <span class=\"fl-inline\">\\langle\\cos\\delta\\rangle=0</span> and <span class=\"fl-inline\">\\langle\\sin\\delta\\rangle=1/4</span>. The average at zero offset is <span class=\"fl-inline\">2I_1</span>, just the sum of the separate intensities. A scan gives <span class=\"fl-inline\">\\langle I\\rangle/I_1=2-\\tfrac12\\sin\\phi</span>. The peak moves to <span class=\"fl-inline\">-\\pi/2</span> modulo <span class=\"fl-inline\">2\\pi</span> while the visibility stays <span class=\"fl-inline\">1/4</span>.</p>"
    }
   ]
  },
