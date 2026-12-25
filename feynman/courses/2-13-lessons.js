@@ -111,7 +111,7 @@ Feynman.add('2-13', 'lessons', [
     "heading": "Force direction and complete circuits"
    },
    {
-    "body": "<p><b>Problem.</b> Show that the net force on any closed current loop in a spatially uniform magnetic field is zero.</p><p><b>Solution.</b> Pull constant <b><i>B</i></b> outside the integral: <b><i>F</i></b> <i>=I(∮ d</i> <b><i>ℓ</i></b> <i>)×</i> <b><i>B</i></b> <i>=0</i>, because a closed path has zero vector displacement.</p><p><b>Interpretation and check.</b> Zero net force does not rule out a torque formed by separated forces.</p>",
+    "body": "<p><b>Problem.</b> Show that the net magnetic force on a closed wire carrying steady current in a uniform external magnetic field is zero.</p><p><b>Solution.</b> The current has one value throughout the unbranched loop. Each directed length contributes <span class=\"fl-inline\">I\\,d\\boldsymbol\\ell\\times\\mathbf B</span>. The uniform field is common to every element, so by linearity</p><span class=\"fl-display\">\\mathbf F=I\\left(\\oint d\\boldsymbol\\ell\\right)\\times\\mathbf B=0.</span><p>The directed lengths sum to the displacement from start to finish, which vanishes on a closed path. Forces at different positions can still form a couple and rotate the loop. If the field varies appreciably over the loop, the step of factoring it out fails.</p>",
     "heading": "Worked Example 6 - Uniform-field closed loop",
     "kind": "example"
    },
@@ -148,7 +148,7 @@ Feynman.add('2-13', 'lessons', [
     "heading": "Symmetry as the missing ingredient"
    },
    {
-    "body": "<p><b>Problem.</b> Find <i>B</i> at <i>5.0 cm</i> from a long wire carrying <i>8.0 A</i>.</p><p><b>Solution.</b> Use <i>B=μ<sub>0</sub>I/(2π r)</i>, giving <i>3.2×10<sup>−5</sup> T</i>.</p><p><b>Interpretation and check.</b> The ideal field is tangential and scales inversely with radius.</p>",
+    "body": "<p><b>Problem.</b> Find the field in vacuum <span class=\"fl-inline\">5.0\\,\\mathrm{cm}</span> from a long straight wire carrying <span class=\"fl-inline\">8.0\\,\\mathrm A</span>.</p><p><b>Solution.</b> Take a circular path centered on the wire, well away from its ends and its return current. The field is tangent to the path and has constant magnitude there, so Ampère’s law gives</p><span class=\"fl-display\">B(2\\pi r)=\\mu_0 I,\\qquad B=\\frac{\\mu_0 I}{2\\pi r}.</span><p>With <span class=\"fl-inline\">r=0.050\\,\\mathrm m</span> and <span class=\"fl-inline\">\\mu_0/(2\\pi)\\simeq2.0\\times10^{-7}\\,\\mathrm{T\\,m/A}</span>, the answer is <span class=\"fl-inline\">3.2\\times10^{-5}\\,\\mathrm T</span>. At twice the radius the same circulation is distributed around twice the circumference and the field halves.</p>",
     "heading": "Worked Example 7 - Ampere path around a wire",
     "kind": "example"
    },
@@ -262,7 +262,7 @@ Feynman.add('2-13', 'lessons', [
     "kind": "example"
    },
    {
-    "body": "<p><b>Problem.</b> For one carrier population with <i>j<sub>x</sub>=ρ v</i>, boost with <i>u=v</i>. Show <i>j<sub>x</sub>'=0</i>.</p><p><b>Solution.</b> Substitution gives <i>j<sub>x</sub>'=γ<sub>v</sub>(j<sub>x</sub>-vρ)=0</i>.</p><p><b>Interpretation and check.</b> The same transformation returns the population to its rest frame.</p>",
+    "body": "<p><b>Problem.</b> A single carrier population has charge density <span class=\"fl-inline\">\\rho</span> and current density <span class=\"fl-inline\">j_x=\\rho v</span> in a laboratory. Boost along <span class=\"fl-inline\">x</span> at speed <span class=\"fl-inline\">u=v</span>. What current and charge density does the new observer measure?</p><p><b>Solution.</b> Use the transformation of the parallel current. In the new frame the observer moves with the carriers, so the two terms cancel.</p><span class=\"fl-display\">j'_x=\\gamma_v(j_x-v\\rho)=0.</span><p>The density changes too. Substitute the same laboratory current in the time component of the four-current.</p><span class=\"fl-display\">\\rho'=\\gamma_v(\\rho-vj_x/c^2)=\\rho/\\gamma_v.</span><p>This recovers the proper charge density. A wire may have two populations moving differently. A boost that stops the electrons also sets the lattice in motion, so the single-population conclusion cannot be applied to the entire wire.</p>",
     "heading": "Worked Example 12 - Four-current rest check",
     "kind": "example"
    },
@@ -292,12 +292,12 @@ Feynman.add('2-13', 'lessons', [
     "heading": "Why two handed rules leave observations unchanged"
    },
    {
-    "body": "<p><b>Problem.</b> Two equal long wires carry parallel currents. What is the magnetic field exactly midway between them?</p><p><b>Solution.</b> The fields there have equal magnitudes and opposite directions, so their vector sum is zero.</p><p><b>Interpretation and check.</b> The wires still attract because each wire sits at a point where the other's field is nonzero.</p>",
+    "body": "<p><b>Problem.</b> Two parallel long wires carry equal currents in the same direction. What is the field exactly midway between them? Can they still attract?</p><p><b>Solution.</b> Let both currents point along <span class=\"fl-inline\">+z</span>, with the wires at <span class=\"fl-inline\">x=\\pm a</span>. At the origin each contributes a field of magnitude <span class=\"fl-inline\">\\mu_0 I/(2\\pi a)</span>. The left wire gives <span class=\"fl-inline\">+\\hat{\\mathbf y}</span> and the right wire gives <span class=\"fl-inline\">-\\hat{\\mathbf y}</span>, so the vector sum is zero.</p><p>At the right wire the field due to the left one points along <span class=\"fl-inline\">+y</span> and comes from a distance <span class=\"fl-inline\">2a</span>. The magnetic force on the right wire per unit length is</p><span class=\"fl-display\">\\frac{\\mathbf F}{L}=-\\frac{\\mu_0 I^2}{4\\pi a}\\hat{\\mathbf x}.</span><p>That force is toward the other wire. Cancellation at the midpoint applies only to the field evaluated there.</p>",
     "heading": "Worked Example 13 - Magnetic superposition",
     "kind": "example"
    },
    {
-    "body": "<p><b>Problem.</b> Predict what changes if every cross product is redefined by the opposite handed convention.</p><p><b>Solution.</b> The assigned direction of every axial magnetic field reverses, and the force cross-product convention reverses too; observable force and acceleration remain unchanged.</p><p><b>Interpretation and check.</b> Switching only one rule is inconsistent and produces a spurious reversal.</p>",
+    "body": "<p><b>Problem.</b> Redefine every cross product using the opposite handed convention while keeping the physical currents, velocities and charges fixed. Does any observed force change?</p><p><b>Solution.</b> Call the new product <span class=\"fl-inline\">\\times'</span> so that <span class=\"fl-inline\">\\mathbf a\\times'\\mathbf b=-\\mathbf a\\times\\mathbf b</span>. The field assigned to a given source current by Biot–Savart changes sign because that formula uses one cross product. Thus <span class=\"fl-inline\">\\mathbf B'=-\\mathbf B</span>.</p><span class=\"fl-display\">q\\mathbf v\\times'\\mathbf B'=-q\\mathbf v\\times(-\\mathbf B)=q\\mathbf v\\times\\mathbf B.</span><p>Both conventions predict the same acceleration. A spurious sign change appears if the field is assigned with one rule and the force evaluated with the other.</p>",
     "heading": "Worked Example 14 - Handedness audit",
     "kind": "example"
    },
