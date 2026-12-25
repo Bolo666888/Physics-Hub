@@ -3,79 +3,86 @@ Feynman.add('2-40', 'practice', {
   {
    "id": "MCQ-01",
    "page": 4,
-   "prompt": "<p>What stress can an ordinary static fluid sustain?</p>",
+   "prompt": "<p>Which stress can an ordinary fluid at rest sustain in its interior, away from interfaces?</p>",
    "choices": [
     "A permanent shear stress.",
     "Only tangential stress.",
     "Isotropic normal pressure.",
     "No normal force."
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-02",
    "page": 4,
-   "prompt": "<p>What is pressure-force density?</p>",
+   "prompt": "<p>For a smooth pressure field <span class=\"fl-inline\">p</span>, what is the pressure force per unit volume?</p>",
    "choices": [
-    "∇ <i>× p</i>.",
-    "<i>p</i> <b><i>v</i></b>.",
-    "<i>ρ/p</i>.",
-    "<i>-</i> ∇ <i>p</i>."
-   ]
+    "<span class=\"fl-inline\">\\nabla p</span>.",
+    "<span class=\"fl-inline\">-\\nabla p/\\rho</span>.",
+    "<span class=\"fl-inline\">-p\\mathbf v</span>.",
+    "<span class=\"fl-inline\">-\\nabla p</span>."
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-03",
    "page": 4,
-   "prompt": "<p>For constant density in gravity, which quantity is static and uniform?</p>",
+   "prompt": "<p>In a connected constant-density fluid at rest in uniform gravity, what is uniform if <span class=\"fl-inline\">z</span> increases upward?</p>",
    "choices": [
-    "<i>p+ρ gz</i>.",
-    "<i>p-ρ gz</i>.",
-    "<i>pv</i>.",
-    "<i>ρ/gz</i>."
-   ]
+    "<span class=\"fl-inline\">p+\\rho gz</span>.",
+    "<span class=\"fl-inline\">p-\\rho gz</span>.",
+    "<span class=\"fl-inline\">p+\\rho gz/2</span>.",
+    "<span class=\"fl-inline\">p-2\\rho gz</span>."
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-04",
    "page": 4,
-   "prompt": "<p>When can a variable-density fluid be hydrostatic in a conservative field?</p>",
+   "prompt": "<p>A smooth variable-density fluid is at rest under a conservative body force <span class=\"fl-inline\">-\\nabla\\phi</span> per unit mass. What local compatibility condition must hold?</p>",
    "choices": [
-    "When pressure and density satisfy an integrable relation, such as a barotropic equation.",
+    "The density gradient is parallel to the potential gradient wherever both are nonzero.",
     "For every arbitrary density map.",
     "Only when pressure is zero.",
     "Only with nonconservative forcing."
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-05",
    "page": 4,
-   "prompt": "<p>What is the general continuity equation?</p>",
+   "prompt": "<p>What is the local mass conservation equation for a fluid of density <span class=\"fl-inline\">\\rho</span> and velocity <span class=\"fl-inline\">\\mathbf v</span> without mass sources?</p>",
    "choices": [
-    "<i>∂<sub>t</sub>ρ=</i> ∇ <i>×</i> <b><i>v</i></b>.",
-    "∇ <i>p=0</i>.",
-    "<i>∂<sub>t</sub>ρ+</i> ∇ <i>·(ρ</i> <b><i>v</i></b> <i>)=0</i>.",
-    "<i>D</i> <b><i>v</i></b> <i>/Dt=0</i>."
-   ]
+    "<span class=\"fl-inline\">\\partial_t\\rho+\\mathbf v\\cdot\\nabla\\rho=0</span> in every flow.",
+    "<span class=\"fl-inline\">\\partial_t\\rho-\\nabla\\cdot(\\rho\\mathbf v)=0</span>.",
+    "<span class=\"fl-inline\">\\partial_t\\rho+\\nabla\\cdot(\\rho\\mathbf v)=0</span>.",
+    "<span class=\"fl-inline\">\\partial_t\\rho+\\rho\\nabla\\cdot\\mathbf v=0</span> in every flow."
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-06",
    "page": 5,
-   "prompt": "<p>What is the material derivative of velocity?</p>",
+   "prompt": "<p>Which expression is the acceleration following a fluid particle in the field <span class=\"fl-inline\">\\mathbf v(\\mathbf x,t)</span>?</p>",
    "choices": [
-    "<i>∂<sub>t</sub></i> <b><i>v</i></b> only.",
-    "∇ <i>·</i> <b><i>v</i></b>.",
-    "<i>∂<sub>t</sub></i> <b><i>v</i></b> <i>+(</i> <b><i>v</i></b> <i>·</i> ∇ <i>)</i> <b><i>v</i></b>.",
-    "∇ <i>×</i> <b><i>v</i></b> only."
-   ]
+    "<span class=\"fl-inline\">\\partial_t\\mathbf v</span> alone.",
+    "<span class=\"fl-inline\">(\\mathbf v\\cdot\\nabla)\\mathbf v</span> alone.",
+    "<span class=\"fl-inline\">\\partial_t\\mathbf v+(\\mathbf v\\cdot\\nabla)\\mathbf v</span>.",
+    "<span class=\"fl-inline\">\\partial_t\\mathbf v-(\\mathbf v\\cdot\\nabla)\\mathbf v</span>."
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-07",
    "page": 5,
-   "prompt": "<p>Which equation governs inviscid flow with conservative body force?</p>",
+   "prompt": "<p>What is Euler's equation for an inviscid fluid under a body force with potential <span class=\"fl-inline\">\\phi</span> per unit mass?</p>",
    "choices": [
-    "<i>ρ</i> <b><i>v</i></b> <i>=-p</i>.",
-    "<i>ρ D</i> <b><i>v</i></b> <i>/Dt=-</i> ∇ <i>p-ρ</i> ∇ <i>φ</i>.",
-    "<i>D</i> <b><i>v</i></b> <i>/Dt=</i> ∇ <i>× p</i>.",
-    "∇ <i>·</i> <b><i>v</i></b> <i>=p</i>."
-   ]
+    "<span class=\"fl-inline\">\\rho D\\mathbf v/Dt=\\nabla p-\\rho\\nabla\\phi</span>.",
+    "<span class=\"fl-inline\">\\rho D\\mathbf v/Dt=-\\nabla p-\\rho\\nabla\\phi</span>.",
+    "<span class=\"fl-inline\">\\rho\\partial_t\\mathbf v=-\\nabla p-\\rho\\nabla\\phi</span> for every flow.",
+    "<span class=\"fl-inline\">\\rho D\\mathbf v/Dt=-\\nabla p+\\rho\\nabla\\phi</span>."
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-08",
@@ -84,31 +91,34 @@ Feynman.add('2-40', 'practice', {
    "choices": [
     "Yes, by definition.",
     "It means vorticity is zero.",
-    "No; it means parcel density is constant and ∇ <i>·</i> <b><i>v</i></b> <i>=0</i>.",
+    "No. Incompressibility preserves each parcel's volume, implying <span class=\"fl-inline\">\\nabla\\cdot\\mathbf v=0</span>.",
     "It means pressure is zero."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-09",
    "page": 5,
-   "prompt": "<p>What is vorticity?</p>",
+   "prompt": "<p>How is the vorticity vector defined for a smooth velocity field?</p>",
    "choices": [
-    "∇ <i>·</i> <b><i>v</i></b>.",
-    "<b><i>ω</i></b> <i>=</i> ∇ <i>×</i> <b><i>v</i></b>.",
-    "∇ <i>p</i>.",
-    "<i>∂<sub>t</sub>ρ</i>."
-   ]
+    "<span class=\"fl-inline\">\\nabla\\cdot\\mathbf v</span>.",
+    "<span class=\"fl-inline\">\\boldsymbol\\omega=\\nabla\\times\\mathbf v</span>.",
+    "<span class=\"fl-inline\">\\nabla p</span>.",
+    "<span class=\"fl-inline\">\\partial_t\\mathbf v</span>."
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-10",
    "page": 5,
-   "prompt": "<p>Which identity rewrites convective acceleration?</p>",
+   "prompt": "<p>Which expression equals convective acceleration <span class=\"fl-inline\">(\\mathbf v\\cdot\\nabla)\\mathbf v</span> for vorticity <span class=\"fl-inline\">\\boldsymbol\\omega=\\nabla\\times\\mathbf v</span> and speed <span class=\"fl-inline\">v</span>?</p>",
    "choices": [
-    "<i>(</i> <b><i>v</i></b> <i>·</i> ∇ <i>)</i> <b><i>v</i></b> <i>=</i> ∇ <i>(v<sup>2</sup>/2)+</i> <b><i>ω</i></b> <i>×</i> <b><i>v</i></b>.",
-    "<i>(</i> <b><i>v</i></b> <i>·</i> ∇ <i>)</i> <b><i>v</i></b> <i>=</i> ∇ <i>× p</i>.",
-    "It is always zero.",
-    "It equals ∇ <i>·</i> <b><i>v</i></b>."
-   ]
+    "<span class=\"fl-inline\">\\nabla(v^2/2)+\\boldsymbol\\omega\\times\\mathbf v</span>.",
+    "<span class=\"fl-inline\">\\nabla(v^2/2)+\\mathbf v\\times\\boldsymbol\\omega</span>.",
+    "<span class=\"fl-inline\">\\nabla(v^2)+\\boldsymbol\\omega\\times\\mathbf v</span>.",
+    "<span class=\"fl-inline\">\\boldsymbol\\omega\\times\\mathbf v</span> alone."
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-11",
@@ -278,112 +288,122 @@ Feynman.add('2-40', 'practice', {
   {
    "id": "MCQ-26",
    "page": 9,
-   "prompt": "<p>A small plane is rotated at one point in a static fluid. What happens to pressure magnitude?</p>",
+   "prompt": "<p>A small test plane is rotated about a fixed point inside a static fluid. What happens to the magnitude of the pressure force per unit area?</p>",
    "choices": [
-    "The altered condition has no consequence in the stated model.",
+    "It scales with the cosine of the angle to the vertical.",
     "It stays the same at that point.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
-    "The chapter's governing relation cannot address this case at all."
-   ]
+    "It vanishes on a vertical plane.",
+    "It increases as the plane turns toward the direction of increasing pressure."
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-27",
    "page": 9,
-   "prompt": "<p>Pressure increases in <i>+x</i>. Which way is pressure force?</p>",
+   "prompt": "<p>Pressure increases only in the positive <span class=\"fl-inline\">x</span> direction. Which way does the net pressure force on a small fluid element point?</p>",
    "choices": [
-    "The altered condition has no consequence in the stated model.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
-    "The chapter's governing relation cannot address this case at all.",
-    "Toward <i>-x</i>."
-   ]
+    "Toward positive <span class=\"fl-inline\">x</span>.",
+    "Perpendicular to the <span class=\"fl-inline\">x</span> axis.",
+    "There is no net pressure force.",
+    "Toward negative <span class=\"fl-inline\">x</span>."
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-28",
    "page": 9,
-   "prompt": "<p>Move upward by <i>h</i>. How does pressure change?</p>",
+   "prompt": "<p>Move upward by height <span class=\"fl-inline\">h</span> within a constant-density fluid at rest under uniform gravity. How does pressure change?</p>",
    "choices": [
-    "The altered condition has no consequence in the stated model.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
-    "It decreases by <i>ρ gh</i>.",
-    "The chapter's governing relation cannot address this case at all."
-   ]
+    "It increases by <span class=\"fl-inline\">\\rho gh</span>.",
+    "It stays fixed because the fluid is at rest.",
+    "It decreases by <span class=\"fl-inline\">\\rho gh</span>.",
+    "It decreases by <span class=\"fl-inline\">gh</span> regardless of the density."
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-29",
    "page": 9,
-   "prompt": "<p>Density surfaces and pressure surfaces are badly misaligned. What may begin?</p>",
+   "prompt": "<p>A fluid initially at rest has nonparallel pressure and density gradients under gravity alone. What motion can this initiate?</p>",
    "choices": [
-    "The altered condition has no consequence in the stated model.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
-    "The chapter's governing relation cannot address this case at all.",
-    "Convection or rearrangement."
-   ]
+    "A rigid translation with uniform acceleration everywhere.",
+    "Permanent hydrostatic balance with the same misalignment.",
+    "Purely potential acceleration with zero curl everywhere.",
+    "Local rotation and rearrangement driven by the misaligned gradients."
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-30",
    "page": 9,
-   "prompt": "<p>For constant density, what does it become?</p>",
+   "prompt": "<p>With uniform positive density constant in time, what does mass conservation require of the velocity?</p>",
    "choices": [
-    "The altered condition has no consequence in the stated model.",
-    "∇ <i>·</i> <b><i>v</i></b> <i>=0</i>.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
-    "The chapter's governing relation cannot address this case at all."
-   ]
+    "<span class=\"fl-inline\">\\nabla\\times\\mathbf v=0</span>.",
+    "<span class=\"fl-inline\">\\nabla\\cdot\\mathbf v=0</span>.",
+    "<span class=\"fl-inline\">\\partial_t\\mathbf v=0</span>.",
+    "<span class=\"fl-inline\">\\mathbf v=0</span>."
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-31",
    "page": 10,
-   "prompt": "<p>A steady nonuniform flow is given. Can material acceleration be nonzero?</p>",
+   "prompt": "<p>A nonuniform flow is steady in the laboratory. Can the material acceleration be nonzero?</p>",
    "choices": [
-    "The altered condition has no consequence in the stated model.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
+    "No. A zero local time derivative eliminates both acceleration terms.",
+    "Only if the density also changes in time at a fixed position.",
     "Yes, through the convective term.",
-    "The chapter's governing relation cannot address this case at all."
-   ]
+    "No. Steadiness requires uniform velocity throughout the fluid."
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-32",
    "page": 10,
-   "prompt": "<p>What term is absent from dry water?</p>",
+   "prompt": "<p>Which contribution to the momentum equation is omitted by the idealization Feynman calls “dry water”?</p>",
    "choices": [
     "Viscous force density.",
-    "The altered condition has no consequence in the stated model.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
-    "The chapter's governing relation cannot address this case at all."
-   ]
+    "The pressure gradient.",
+    "The convective acceleration.",
+    "The gravitational force density."
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-33",
    "page": 10,
-   "prompt": "<p>A nozzle speeds up incompressible flow. Is that possible?</p>",
+   "prompt": "<p>A steady stream of incompressible fluid speeds up in a narrowing nozzle. Is this compatible with mass conservation?</p>",
    "choices": [
     "Yes, transverse convergence balances streamwise acceleration.",
-    "The altered condition has no consequence in the stated model.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
-    "The chapter's governing relation cannot address this case at all."
-   ]
+    "No. Every parcel must keep its speed.",
+    "Only by continuously removing fluid through the walls.",
+    "Only if the density decreases in proportion to the area."
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-34",
    "page": 10,
-   "prompt": "<p>A small marker in solid-body rotation spins at what rate?</p>",
+   "prompt": "<p>A small marker rotates with a fluid in solid-body rotation. If the vorticity is <span class=\"fl-inline\">\\boldsymbol\\omega</span>, what is the marker's angular velocity?</p>",
    "choices": [
-    "The altered condition has no consequence in the stated model.",
-    "<b><i>ω</i></b> <i>/2</i>.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
-    "The chapter's governing relation cannot address this case at all."
-   ]
+    "<span class=\"fl-inline\">\\boldsymbol\\omega</span>.",
+    "<span class=\"fl-inline\">\\boldsymbol\\omega/2</span>.",
+    "<span class=\"fl-inline\">2\\boldsymbol\\omega</span>.",
+    "Zero, since all pairwise separations are constant."
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-35",
    "page": 10,
-   "prompt": "<p>If vorticity is zero, what remains?</p>",
+   "prompt": "<p>For a smooth irrotational flow, what does the convective acceleration reduce to?</p>",
    "choices": [
-    "The altered condition has no consequence in the stated model.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
-    "∇ <i>(v<sup>2</sup>/2)</i>.",
-    "The chapter's governing relation cannot address this case at all."
-   ]
+    "<span class=\"fl-inline\">-\\nabla(v^2/2)</span>.",
+    "<span class=\"fl-inline\">\\nabla(v^2)</span>.",
+    "<span class=\"fl-inline\">\\nabla(v^2/2)</span>.",
+    "Zero for all irrotational velocity fields."
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-36",

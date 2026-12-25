@@ -2,52 +2,52 @@ Feynman.add('2-40', 'answers', {
  "MCQ-01": {
   "answer": "C",
   "page": 3,
-  "why": "<p>Rest eliminates shear while normal compression remains.</p>"
+  "why": "<p>A stationary fluid cannot maintain a shear traction in its interior. If the normal stress differed along two principal axes, cutting an element on an inclined plane would produce a tangential component. The stress tensor must therefore be <span class=\"fl-inline\">-pI</span>.</p>"
  },
  "MCQ-02": {
   "answer": "D",
   "page": 3,
-  "why": "<p>Opposite-face pressure differences give the negative gradient.</p>"
+  "why": "<p>Take a box of length <span class=\"fl-inline\">dx</span> and face area <span class=\"fl-inline\">A</span>. The pressure forces on its two ends yield <span class=\"fl-inline\">A[p(x)-p(x+dx)]</span>. Divide by <span class=\"fl-inline\">A\\,dx</span> to obtain <span class=\"fl-inline\">-\\partial_xp</span>. Combining all three directions gives the negative gradient.</p>"
  },
  "MCQ-03": {
   "answer": "A",
   "page": 4,
-  "why": "<p>Vertical balance is <i>dp/dz=-ρ g</i>.</p>"
+  "why": "<p>At rest, upward pressure force balances downward weight. With <span class=\"fl-inline\">z</span> increasing upward the vertical equation is <span class=\"fl-inline\">dp/dz=-\\rho g</span>. For constant density its integral is <span class=\"fl-inline\">p+\\rho gz=\\mathrm{constant}</span> within a connected fluid.</p>"
  },
  "MCQ-04": {
   "answer": "A",
   "page": 4,
-  "why": "<p>One scalar pressure must balance the body-force field consistently.</p>"
+  "why": "<p>Hydrostatics requires <span class=\"fl-inline\">\\nabla p=-\\rho\\nabla\\phi</span>. Taking the curl makes the pressure term zero. The product rule then requires <span class=\"fl-inline\">\\nabla\\rho\\times\\nabla\\phi=0</span>. In uniform gravity this excludes sustained horizontal density differences in a freely communicating fluid at rest.</p>"
  },
  "MCQ-05": {
   "answer": "C",
   "page": 5,
-  "why": "<p>It localizes mass conservation.</p>"
+  "why": "<p>A fixed volume gains mass only through net inward flux when no mass is created. The outward flux per unit area is <span class=\"fl-inline\">\\rho\\mathbf v\\cdot\\mathbf n</span>. The divergence theorem turns that surface term into a volume integral, giving the local continuity equation.</p>"
  },
  "MCQ-06": {
   "answer": "C",
   "page": 5,
-  "why": "<p>A parcel samples both temporal and spatial field changes.</p>"
+  "why": "<p>Along a particle path <span class=\"fl-inline\">\\mathbf x(t)</span>, evaluate <span class=\"fl-inline\">\\mathbf v(\\mathbf x(t),t)</span>. The chain rule differentiates both the explicit time dependence and the changing point of evaluation. Since <span class=\"fl-inline\">\\dot{\\mathbf x}=\\mathbf v</span>, the latter gives <span class=\"fl-inline\">(\\mathbf v\\cdot\\nabla)\\mathbf v</span>.</p>"
  },
  "MCQ-07": {
   "answer": "B",
   "page": 6,
-  "why": "<p>Euler's equation is Newton's law per volume.</p>"
+  "why": "<p>Apply Newton's second law to a moving volume element. Pressure provides force density <span class=\"fl-inline\">-\\nabla p</span> and a potential per unit mass gives <span class=\"fl-inline\">-\\rho\\nabla\\phi</span>. With viscosity neglected these add to <span class=\"fl-inline\">\\rho D\\mathbf v/Dt</span>, the material acceleration times density.</p>"
  },
  "MCQ-08": {
   "answer": "C",
   "page": 6,
-  "why": "<p>Divergence constrains volume change, not local speed magnitude.</p>"
+  "why": "<p>A small material volume changes at fractional rate <span class=\"fl-inline\">\\nabla\\cdot\\mathbf v</span>. A zero rate still permits extension in one direction balanced by contraction in others. It also permits a changing velocity direction and a varying speed.</p>"
  },
  "MCQ-09": {
   "answer": "B",
   "page": 7,
-  "why": "<p>Curl measures local circulation density.</p>"
+  "why": "<p>Vorticity measures local circulation per oriented area. Stokes' theorem identifies it with the curl of velocity. The divergence instead measures the fractional rate of volume change.</p>"
  },
  "MCQ-10": {
   "answer": "A",
   "page": 7,
-  "why": "<p>The gradient and vorticity terms partition the vector acceleration.</p>"
+  "why": "<p>In components, <span class=\"fl-inline\">[\\mathbf v\\times\\boldsymbol\\omega]_i</span> equals <span class=\"fl-inline\">v_j\\partial_i v_j-v_j\\partial_j v_i</span>. Its first term is <span class=\"fl-inline\">\\partial_i(v^2/2)</span>. Moving the cross product to the other side reverses its sign, giving</p><span class=\"fl-display\">(\\mathbf v\\cdot\\nabla)\\mathbf v=\\nabla(v^2/2)+\\boldsymbol\\omega\\times\\mathbf v.</span>"
  },
  "MCQ-11": {
   "answer": "C",
@@ -127,52 +127,52 @@ Feynman.add('2-40', 'answers', {
  "MCQ-26": {
   "answer": "B",
   "page": 15,
-  "why": "<p>Rest eliminates shear while normal compression remains. In the changed situation, It stays the same at that point.</p>"
+  "why": "<p>The force per area is <span class=\"fl-inline\">-p\\mathbf n</span> for an outward unit normal <span class=\"fl-inline\">\\mathbf n</span>. Rotating the plane changes the direction of this vector, but its magnitude remains the scalar pressure at the point.</p>"
  },
  "MCQ-27": {
   "answer": "D",
   "page": 16,
-  "why": "<p>Opposite-face pressure differences give the negative gradient. In the changed situation, Toward <i>-x</i>.</p>"
+  "why": "<p>The higher pressure on the right end pushes left more strongly than the lower pressure on the left pushes right. Equivalently, <span class=\"fl-inline\">\\partial_xp&gt;0</span> makes the force density component <span class=\"fl-inline\">-\\partial_xp</span> negative.</p>"
  },
  "MCQ-28": {
   "answer": "C",
   "page": 16,
-  "why": "<p>Vertical balance is <i>dp/dz=-ρ g</i>. In the changed situation, It decreases by <i>ρ gh</i>.</p>"
+  "why": "<p>Integrate <span class=\"fl-inline\">dp=-\\rho g\\,dz</span> between the two heights. The difference is <span class=\"fl-inline\">-\\rho gh</span>. Moving down by the same distance would reverse the sign.</p>"
  },
  "MCQ-29": {
   "answer": "D",
   "page": 17,
-  "why": "<p>One scalar pressure must balance the body-force field consistently. In the changed situation, Convection or rearrangement.</p>"
+  "why": "<p>The curl of the pressure acceleration <span class=\"fl-inline\">-\\nabla p/\\rho</span> contains <span class=\"fl-inline\">\\nabla\\rho\\times\\nabla p/\\rho^2</span>. It is nonzero in this case, while gravity has zero curl. The fluid can begin to rotate and rearrange. This is baroclinic generation of vorticity.</p>"
  },
  "MCQ-30": {
   "answer": "B",
   "page": 17,
-  "why": "<p>It localizes mass conservation. In the changed situation, ∇ <i>·</i> <b><i>v</i></b> <i>=0</i>.</p>"
+  "why": "<p>The time derivative and spatial gradient of density vanish. The remaining equation is <span class=\"fl-inline\">\\rho\\nabla\\cdot\\mathbf v=0</span>. Divide by the nonzero density to get a divergence-free velocity.</p>"
  },
  "MCQ-31": {
   "answer": "C",
   "page": 18,
-  "why": "<p>A parcel samples both temporal and spatial field changes. In the changed situation, Yes, through the convective term.</p>"
+  "why": "<p>A particle can move through a sequence of locations with different velocities. For instance, in steady circular motion the direction turns continuously. The local time derivative is zero but the convective term supplies the inward acceleration.</p>"
  },
  "MCQ-32": {
   "answer": "A",
   "page": 19,
-  "why": "<p>Euler's equation is Newton's law per volume. In the changed situation, Viscous force density.</p>"
+  "why": "<p>An inviscid model omits shear forces due to viscosity. Pressure, inertial acceleration and gravity remain possible. For a real incompressible Newtonian fluid of constant viscosity the extra force per volume would be <span class=\"fl-inline\">\\eta\\nabla^2\\mathbf v</span>.</p>"
  },
  "MCQ-33": {
   "answer": "A",
   "page": 19,
-  "why": "<p>Divergence constrains volume change, not local speed magnitude. In the changed situation, Yes, transverse convergence balances streamwise acceleration.</p>"
+  "why": "<p>For a filled stream tube the flux <span class=\"fl-inline\">A\\bar v</span> is constant, with <span class=\"fl-inline\">\\bar v</span> the mean normal speed. When the area halves the mean speed doubles. Neighboring streamlines converge while parcels lengthen along the flow.</p>"
  },
  "MCQ-34": {
   "answer": "B",
   "page": 20,
-  "why": "<p>Curl measures local circulation density. In the changed situation, <b><i>ω</i></b> <i>/2</i>.</p>"
+  "why": "<p>For rotation about <span class=\"fl-inline\">z</span> with rate <span class=\"fl-inline\">\\Omega</span>, the components are <span class=\"fl-inline\">v_x=-\\Omega y</span> and <span class=\"fl-inline\">v_y=\\Omega x</span>. The curl has <span class=\"fl-inline\">z</span> component <span class=\"fl-inline\">\\Omega-(-\\Omega)=2\\Omega</span>. The marker therefore spins at half the vorticity.</p>"
  },
  "MCQ-35": {
   "answer": "C",
   "page": 20,
-  "why": "<p>The gradient and vorticity terms partition the vector acceleration. In the changed situation, ∇ <i>(v<sup>2</sup>/2)</i>.</p>"
+  "why": "<p>Zero vorticity eliminates the cross product. A spatial change in speed still gives the gradient of kinetic energy per mass, <span class=\"fl-inline\">\\nabla(v^2/2)</span>. Irrotational flow can accelerate through a constriction.</p>"
  },
  "MCQ-36": {
   "answer": "A",
