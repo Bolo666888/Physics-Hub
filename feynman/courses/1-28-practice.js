@@ -245,13 +245,14 @@ Feynman.add('1-28', 'practice', {
   {
    "id": "MCQ-23",
    "page": 8,
-   "prompt": "<p>If <i>N</i> identical emitter fields are equal in phase in one direction, their directional intensity can scale ideally as</p>",
+   "prompt": "<p>In one observation direction, <span class=\"fl-inline\">N</span> emitters contribute equal parallel fields in phase. With each field amplitude held fixed, how can the directional intensity scale?</p>",
    "choices": [
-    "<i>N<sup>2</sup></i>.",
-    "<i>N</i>.",
-    "<i>√(N)</i>.",
-    "<i>1/N</i>."
-   ]
+    "<span class=\"fl-inline\">N^2</span>.",
+    "<span class=\"fl-inline\">N</span>.",
+    "<span class=\"fl-inline\">\\sqrt{N}</span>.",
+    "<span class=\"fl-inline\">1/N</span>."
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-24",
@@ -278,13 +279,14 @@ Feynman.add('1-28', 'practice', {
   {
    "id": "MCQ-26",
    "page": 8,
-   "prompt": "<p>Under the <i>e<sup>i(ω t-kr)</sup></i> convention, a consistent relative phase is</p>",
+   "prompt": "<p>Under the <span class=\"fl-inline\">e^{i(\\omega t-kr)}</span> convention, define <span class=\"fl-inline\">\\Delta\\phi_0=\\phi_{02}-\\phi_{01}</span> and <span class=\"fl-inline\">\\Delta r=r_2-r_1</span>. What is the detector phase of field 2 relative to field 1?</p>",
    "choices": [
-    "<i>δ=Δ r-Δφ<sub>0</sub></i>.",
-    "<i>δ=Δφ<sub>0</sub>-kΔ r</i>.",
-    "<i>δ=k/Δ r</i>.",
-    "<i>δ=Δφ<sub>0</sub>+Δ r/c</i> without angular frequency."
-   ]
+    "<span class=\"fl-inline\">\\delta=\\Delta r-\\Delta\\phi_0</span>.",
+    "<span class=\"fl-inline\">\\delta=\\Delta\\phi_0-k\\Delta r</span>.",
+    "<span class=\"fl-inline\">\\delta=k/\\Delta r</span>.",
+    "<span class=\"fl-inline\">\\delta=\\Delta\\phi_0+\\Delta r/c</span>."
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-27",
@@ -300,13 +302,14 @@ Feynman.add('1-28', 'practice', {
   {
    "id": "MCQ-28",
    "page": 9,
-   "prompt": "<p>For two far-separated observation paths from sources spaced by <i>d</i>, the far-zone path difference is approximately</p>",
+   "prompt": "<p>Sources a distance <span class=\"fl-inline\">d</span> apart are observed at range <span class=\"fl-inline\">r\\gg d</span>. With <span class=\"fl-inline\">0\\le\\theta\\le90^\\circ</span> measured from broadside in the observation plane, what is the approximate magnitude of the path difference?</p>",
    "choices": [
-    "<i>dcosω t</i>.",
-    "<i>dsinθ</i>.",
-    "<i>r<sup>2</sup>/d</i>.",
-    "<i>λ/d</i>."
-   ]
+    "<span class=\"fl-inline\">d\\cos\\omega t</span>.",
+    "<span class=\"fl-inline\">d\\sin\\theta</span>.",
+    "<span class=\"fl-inline\">r^2/d</span>.",
+    "<span class=\"fl-inline\">\\lambda/d</span>."
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-29",
@@ -317,7 +320,8 @@ Feynman.add('1-28', 'practice', {
     "Exactly <i>c</i>, regardless of cable",
     "The electron drift speed",
     "The sound speed in insulation"
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-30",
@@ -344,24 +348,26 @@ Feynman.add('1-28', 'practice', {
   {
    "id": "MCQ-32",
    "page": 10,
-   "prompt": "<p>If <i>I<sub>1</sub>=9</i> and <i>I<sub>2</sub>=4</i> in consistent units, the minimum coherent intensity is</p>",
+   "prompt": "<p>Two coherent fields have the same polarization and individual intensities <span class=\"fl-inline\">I_1=9</span> and <span class=\"fl-inline\">I_2=4</span> in common units. As their phase difference varies, what is the minimum intensity?</p>",
    "choices": [
     "<i>13</i>.",
     "<i>5</i>.",
     "<i>1</i>.",
     "<i>25</i>."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-33",
    "page": 10,
-   "prompt": "<p>The fringe visibility for two coherent intensities <i>I<sub>1</sub>,I<sub>2</sub></i> is</p>",
+   "prompt": "<p>Two fully coherent fields with the same polarization have individual intensities <span class=\"fl-inline\">I_1,I_2&gt;0</span>. What fringe visibility results from sweeping their relative phase?</p>",
    "choices": [
-    "<i>(I<sub>1</sub>-I<sub>2</sub>)/(I<sub>1</sub>+I<sub>2</sub>)</i>.",
-    "<i>I<sub>1</sub>I<sub>2</sub>/(I<sub>1</sub>+I<sub>2</sub>)</i>.",
-    "<i>2√(I<sub>1</sub>I<sub>2</sub>)/(I<sub>1</sub>+I<sub>2</sub>)</i>.",
-    "<i>√(I<sub>1</sub>+I<sub>2</sub>)</i>."
-   ]
+    "<span class=\"fl-inline\">\\frac{I_1-I_2}{I_1+I_2}</span>.",
+    "<span class=\"fl-inline\">\\frac{I_1I_2}{I_1+I_2}</span>.",
+    "<span class=\"fl-inline\">\\frac{2\\sqrt{I_1 I_2}}{I_1+I_2}</span>.",
+    "<span class=\"fl-inline\">\\sqrt{I_1+I_2}</span>."
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-34",
@@ -482,7 +488,8 @@ Feynman.add('1-28', 'practice', {
     "<i>π/2</i> only.",
     "zero.",
     "independent of source phase."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-45",

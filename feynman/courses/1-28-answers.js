@@ -222,7 +222,7 @@ Feynman.add('1-28', 'answers', {
  "MCQ-23": {
   "answer": "A",
   "page": 8,
-  "why": "<p>Equal-phase fields add to <i>NE<sub>1</sub></i>, so directional intensity can be <i>N<sup>2</sup>I<sub>1</sub></i>.</p><p>The enhancement is not necessarily uniform over angle and does not bypass source-energy accounting.</p>",
+  "why": "<p>In the specified direction let each emitter supply the same complex field with the same polarization. Adding <span class=\"fl-inline\">N</span> copies gives <span class=\"fl-inline\">E_{\\rm total}=NE_1</span>, so</p><span class=\"fl-display\">I_{\\rm total}\\propto|NE_1|^2=N^2|E_1|^2.</span><p>This is a directional enhancement. Other directions have different propagation phases, and the total power still has to be supplied by the emitters.</p>",
   "other": {
    "B": "<p>This is the averaged scaling for independent random phases.</p>",
    "C": "<p>It is an rms field scaling, not intensity.</p>",
@@ -252,7 +252,7 @@ Feynman.add('1-28', 'answers', {
  "MCQ-26": {
   "answer": "B",
   "page": 8,
-  "why": "<p>Source phase difference and propagation phase <i>-kΔ r</i> combine under the stated convention.</p><p>Changing the definition of <i>Δ r</i> can reverse the sign, but maxima and minima remain unchanged when the convention is consistent.</p>",
+  "why": "<p>Write each phase at the detector as <span class=\"fl-inline\">\\phi_j=\\omega t+\\phi_{0j}-kr_j</span>. Subtract the two phases at the same observation time. The common time term cancels.</p><span class=\"fl-display\">\\delta=\\phi_2-\\phi_1=\\Delta\\phi_0-k\\Delta r.</span><p>Interchanging the labels reverses both differences. The intensity is unchanged because it depends on <span class=\"fl-inline\">\\cos\\delta</span>.</p>",
   "other": {
    "A": "<p>It subtracts unlike quantities with units of length and angle.</p>",
    "C": "<p>It has inverse-length-squared dimensions rather than radians.</p>",
@@ -272,7 +272,7 @@ Feynman.add('1-28', 'answers', {
  "MCQ-28": {
   "answer": "B",
   "page": 9,
-  "why": "<p>Far-zone geometry gives <i>Δ r≈ dsinθ</i> for angle from the perpendicular bisector.</p><p>The approximation assumes range much larger than source separation.</p>",
+  "why": "<p>At large range the paths are nearly parallel. Project the source separation onto the line of sight. Its angle with that line is <span class=\"fl-inline\">90^\\circ-\\theta</span>, so the leading path difference in magnitude is</p><span class=\"fl-display\">d\\cos(90^\\circ-\\theta)=d\\sin\\theta.</span><p>It is zero broadside and approaches <span class=\"fl-inline\">d</span> along the line of the sources.</p>",
   "other": {
    "A": "<p>Path geometry does not oscillate at the source frequency.</p>",
    "C": "<p>It has the wrong dependence and does not vanish broadside.</p>",
@@ -282,7 +282,7 @@ Feynman.add('1-28', 'answers', {
  "MCQ-29": {
   "answer": "A",
   "page": 9,
-  "why": "<p>Cable phase accumulates according to the guided wave speed or wavelength in that cable.</p><p>The cable's specified velocity factor must be measured or known at the operating frequency.</p>",
+  "why": "<p>For a single frequency the cable phase change in magnitude is <span class=\"fl-inline\">2\\pi\\Delta\\ell/\\lambda_g</span>, where <span class=\"fl-inline\">\\lambda_g=v_p/f</span>. A delay of <span class=\"fl-inline\">\\pi</span> requires an extra length <span class=\"fl-inline\">v_p/(2f)</span>. Use the cable phase speed or its measured velocity factor at the operating frequency.</p>",
   "other": {
    "B": "<p>Dielectric cables normally have propagation speed below vacuum <i>c</i>.</p>",
    "C": "<p>Signal energy and phase propagate electromagnetically much faster than electron drift.</p>",
@@ -312,7 +312,7 @@ Feynman.add('1-28', 'answers', {
  "MCQ-32": {
   "answer": "C",
   "page": 10,
-  "why": "<p><i>I<sub>min</sub>=(√(9)-√(4))<sup>2</sup>=(3-2)<sup>2</sup>=1</i>.</p><p>The residual minimum reflects unequal field amplitudes.</p>",
+  "why": "<p>Express the two field amplitudes in common units as <span class=\"fl-inline\">\\sqrt9=3</span> and <span class=\"fl-inline\">\\sqrt4=2</span>. At a relative phase of <span class=\"fl-inline\">\\pi</span> their field contributions oppose each other.</p><span class=\"fl-display\">I_{\\min}=(\\sqrt9-\\sqrt4)^2=(3-2)^2=1.</span><p>There is a residual field even with perfect coherence because the two magnitudes are unequal.</p>",
   "other": {
    "A": "<p><i>I<sub>1</sub>+I<sub>2</sub>=13</i> is the random-phase average, not a coherent minimum.</p>",
    "B": "<p>Directly subtracting intensities ignores field amplitude.</p>",
@@ -322,7 +322,7 @@ Feynman.add('1-28', 'answers', {
  "MCQ-33": {
   "answer": "C",
   "page": 10,
-  "why": "<p>Substituting coherent maximum and minimum intensities yields <i>2√(I<sub>1</sub>I<sub>2</sub>)/(I<sub>1</sub>+I<sub>2</sub>)</i>.</p><p>Visibility reaches one for equal coherent amplitudes and approaches zero when one source dominates.</p>",
+  "why": "<p>The extrema are <span class=\"fl-inline\">(\\sqrt{I_1}\\pm\\sqrt{I_2})^2</span>. Their difference is <span class=\"fl-inline\">4\\sqrt{I_1I_2}</span> and their sum is <span class=\"fl-inline\">2(I_1+I_2)</span>. Divide to form the visibility.</p><span class=\"fl-display\">\\mathcal V=\\frac{I_{\\max}-I_{\\min}}{I_{\\max}+I_{\\min}}</span><span class=\"fl-display\">=\\frac{2\\sqrt{I_1I_2}}{I_1+I_2}.</span><p>Equal coherent amplitudes give unit visibility. The ratio tends to zero as one source dominates.</p>",
   "other": {
    "A": "<p>It can be negative and ignores the field-amplitude cross-term.</p>",
    "B": "<p>It has intensity units rather than being dimensionless.</p>",
@@ -432,7 +432,7 @@ Feynman.add('1-28', 'answers', {
  "MCQ-44": {
   "answer": "C",
   "page": 13,
-  "why": "<p>A <i>π/2</i> source phase of opposite sign cancels <i>kΔ r=π/2</i>.</p><p>This is the basis of phased-array beam steering and cable-delay cancellation.</p>",
+  "why": "<p>The extra quarter wavelength contributes <span class=\"fl-inline\">-k\\Delta r=-(2\\pi/\\lambda)(\\lambda/4)=-\\pi/2</span> for the <span class=\"fl-inline\">e^{i(\\omega t-kr)}</span> convention. Advancing that source by <span class=\"fl-inline\">\\pi/2</span> cancels this lag.</p><span class=\"fl-display\">\\delta=\\frac\\pi2-\\frac\\pi2=0\\pmod{2\\pi}.</span><p>The fields arrive in phase even though the path lengths differ. This compensation is the basis of steering an array by changing the feed phases.</p>",
   "other": {
    "A": "<p>A compensating source phase can cancel rather than reinforce the quarter-wave propagation phase.</p>",
    "B": "<p>It would be the uncompensated path phase magnitude.</p>",
