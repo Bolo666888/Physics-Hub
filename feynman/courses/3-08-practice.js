@@ -681,25 +681,29 @@ Feynman.add('3-08', 'practice', {
    "id": "FRQ-12",
    "page": 17,
    "title": "Energy offset invariance",
-   "prompt": "<p>A Hamiltonian is replaced by <i>H+E<sub>c</sub>I</i>.</p><p><b>(a) (3 points)</b> Identify <i>E<sub>c</sub>I</i> as a universal identity shift and specify the unchanged preparation, duration, and final measurement.</p><p><b>(b) (3 points)</b> Factor the identity offset from the finite-time exponential.</p><p><b>(c) (3 points)</b> Show cancellation of the extra phase in a transition probability and verify that every energy gap is unchanged.</p><p><b>(d) (3 points)</b> Apply opposite offsets to the two basis states and derive the relative phase that a Ramsey measurement can detect.</p>"
+   "prompt": "<p>A Hamiltonian is replaced by <i>H+E<sub>c</sub>I</i>.</p><p><b>(a) (3 points)</b> Identify <i>E<sub>c</sub>I</i> as a universal identity shift and specify the unchanged preparation, duration, and final measurement.</p><p><b>(b) (3 points)</b> Factor the identity offset from the finite-time exponential.</p><p><b>(c) (3 points)</b> Show cancellation of the extra phase in a transition probability and verify that every energy gap is unchanged.</p><p><b>(d) (3 points)</b> Apply opposite offsets to the two basis states and derive the relative phase that a Ramsey measurement can detect.</p>",
+   "section": "5"
   },
   {
    "id": "FRQ-13",
    "page": 17,
    "title": "Diagonalization and beats",
-   "prompt": "<p>A Hermitian two-state Hamiltonian has distinct eigenvalues <i>E<sub>1</sub>,E<sub>2</sub></i>.</p><p><b>(a) (3 points)</b> Define orthonormal energy eigenstates, coefficients <i>a,b</i>, and the off-diagonal observable element needed for a beat.</p><p><b>(b) (3 points)</b> Evolve both eigencomponents and display the observable interference cross term.</p><p><b>(c) (3 points)</b> Compute the Bohr beat frequency and state precisely which observable matrix elements make the oscillation visible.</p><p><b>(d) (3 points)</b> Average over a uniform distribution of initial relative phases and identify exactly which expectation-value terms vanish.</p>"
+   "prompt": "<p>A Hermitian two-state Hamiltonian has distinct eigenvalues <i>E<sub>1</sub>,E<sub>2</sub></i>.</p><p><b>(a) (3 points)</b> Define orthonormal energy eigenstates, coefficients <i>a,b</i>, and the off-diagonal observable element needed for a beat.</p><p><b>(b) (3 points)</b> Evolve both eigencomponents and display the observable interference cross term.</p><p><b>(c) (3 points)</b> Compute the Bohr beat frequency and state precisely which observable matrix elements make the oscillation visible.</p><p><b>(d) (3 points)</b> Average over a uniform distribution of initial relative phases and identify exactly which expectation-value terms vanish.</p>",
+   "section": "5"
   },
   {
    "id": "FRQ-14",
    "page": 17,
    "title": "Ammonia matrix construction",
-   "prompt": "<p>Two localized ammonia configurations are mirror images and tunnel through the inversion barrier.</p><p><b>(a) (3 points)</b> Define the two localized inversion kets, reflection operation, frozen degrees of freedom, and phase choice <i>A&gt;0</i>.</p><p><b>(b) (3 points)</b> Use reflection and Hermiticity to determine all four localized-basis entries.</p><p><b>(c) (3 points)</b> Check Hermiticity, reflection symmetry, energy units, and the <i>A→0</i> degeneracy limit.</p><p><b>(d) (3 points)</b> Add opposite static diagonal shifts and derive how reflection breaking changes the eigenstate weights.</p>"
+   "prompt": "<p>Two localized ammonia configurations are mirror images and tunnel through the inversion barrier.</p><p><b>(a) (3 points)</b> Define the two localized inversion kets, reflection operation, frozen degrees of freedom, and phase choice <i>A&gt;0</i>.</p><p><b>(b) (3 points)</b> Use reflection and Hermiticity to determine all four localized-basis entries.</p><p><b>(c) (3 points)</b> Check Hermiticity, reflection symmetry, energy units, and the <i>A→0</i> degeneracy limit.</p><p><b>(d) (3 points)</b> Add opposite static diagonal shifts and derive how reflection breaking changes the eigenstate weights.</p>",
+   "section": "6"
   },
   {
    "id": "FRQ-15",
    "page": 18,
    "title": "Ammonia energy eigenstates",
-   "prompt": "<p>Use the ideal inversion Hamiltonian with equal diagonal entries and coupling (-A).</p><p><b>(a) (3 points)</b> Write the localized-basis matrix and the normalized symmetric and antisymmetric trial columns.</p><p><b>(b) (3 points)</b> Apply the matrix to equal and opposite normalized columns.</p><p><b>(c) (3 points)</b> Verify orthogonality, the trace/eigenvalue-sum relation, and the splitting <i>2A</i>.</p><p><b>(d) (3 points)</b> Rephase <i>|2</i>⟩<i>→-|2</i>⟩, track the coupling and eigenvector signs, and prove the spectrum is unchanged.</p>"
+   "prompt": "<p>Use the ideal inversion Hamiltonian with equal diagonal entries and coupling (-A).</p><p><b>(a) (3 points)</b> Write the localized-basis matrix and the normalized symmetric and antisymmetric trial columns.</p><p><b>(b) (3 points)</b> Apply the matrix to equal and opposite normalized columns.</p><p><b>(c) (3 points)</b> Verify orthogonality, the trace/eigenvalue-sum relation, and the splitting <i>2A</i>.</p><p><b>(d) (3 points)</b> Rephase <i>|2</i>⟩<i>→-|2</i>⟩, track the coupling and eigenvector signs, and prove the spectrum is unchanged.</p>",
+   "section": "6"
   },
   {
    "id": "FRQ-16",
