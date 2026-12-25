@@ -8,7 +8,7 @@ const catalog = vm.runInNewContext(read('catalog') + '\nFeynmanCatalog');
 const context = vm.createContext({ Feynman: { add: (key, type, data) => ({ key, type, data }) } });
 const figures = new Set();
 let sections = 0, examples = 0, checks = 0, mcq = 0, frq = 0, extensions = 0;
-let expressions = 0, solutionDisplays = 0;
+let expressions = 0, solutionDisplays = 0, tables = 0, rubrics = 0;
 
 function bundle(key, type) {
   const filename = 'courses/' + key + '-' + type;
@@ -16,6 +16,33 @@ function bundle(key, type) {
   assert.equal(result.key, key);
   assert.equal(result.type, type);
   return result.data;
+}
+
+// PDF line breaks once split individual data rows across multiple <tr>s,
+// sometimes separating a mark or an exponent from the value it qualified.
+function inspectTable(markup, where) {
+  const rows = [...markup.matchAll(/<tr>(.*?)<\/tr>/gs)].map(([, row]) =>
+    [...row.matchAll(/<t[hd]\b[^>]*>(.*?)<\/t[hd]>/gs)].map(([, cell]) =>
+      cell.replace(/<[^>]*>/g, '').trim()));
+  const [headers, ...data] = rows;
+  assert(headers?.length >= 2 && data.length, where + ' empty table');
+  for (const [i, row] of rows.entries()) {
+    const label = where + ' table row ' + (i + 1);
+    assert.equal(row.length, headers.length, label + ' split or missing cell');
+    assert(row.every(Boolean), label + ' empty cell');
+    if (i) assert.notDeepEqual(row, headers, label + ' repeated header');
+  }
+  if (headers[0] === 'Part') {
+    assert.deepEqual(data.map(row => row[0]), ['(a)', '(b)', '(c)', '(d)'], where + ' scoring order');
+    const points = headers.indexOf('Points');
+    if (points !== -1) {
+      const scores = data.map(row => Number(row[points]));
+      assert(scores.every(n => n > 0), where + ' invalid scoring cell');
+      assert.equal(scores.reduce((sum, n) => sum + n, 0), 12, where + ' scoring total');
+    }
+    rubrics++;
+  }
+  tables++;
 }
 
 function inspect(value, where) {
@@ -56,6 +83,13 @@ function inspect(value, where) {
     where + ' detached accent or untranslated symbol');
   assert.doesNotMatch(legacy, /<sub>(?:\d+[a-zA-Z]\d|[a-zA-Z]\d+[a-zA-Z]|[A-Za-z]+[=+−-])<\/sub>/,
     where + ' merged expression in a subscript');
+  for (const [table] of value.matchAll(/<table\b[^>]*>.*?<\/table>/gs)) {
+    inspectTable(table, where);
+  }
+  for (const [table] of legacy.matchAll(/<table\b[^>]*>.*?<\/table>/gs)) {
+    assert.doesNotMatch(table, /×10-?\d|\b10-\d|\bmum\b|\bm s-\d|(?:MR|ML|MeV\/c|π|ω)2\b/,
+      where + ' flattened power or unit in a table');
+  }
   const formulas = value.matchAll(/<span class="fl-(display|inline)">([^<>]+)<\/span>/g);
   let found = 0;
   for (const [, kind, text] of formulas) {
@@ -155,4 +189,5 @@ assert.equal(Object.keys(catalog).length, 115);
 assert.deepEqual([sections, mcq, frq, extensions, figures.size], [702, 5745, 2298, 1, 698]);
 console.log({ sections, examples, checks, mcq, frq, extensions, expressions, figures: figures.size });
 assert(solutionDisplays >= 2709, 'Missing worked solution equations');
-console.log({ solutionDisplays });
+assert(tables >= 201 && rubrics >= 160, 'Missing chapter data or scoring tables');
+console.log({ solutionDisplays, tables, rubrics });
