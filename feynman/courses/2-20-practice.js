@@ -625,19 +625,22 @@ Feynman.add('2-20', 'practice', {
    "id": "FRQ-04",
    "page": 17,
    "title": "An arbitrary traveling electromagnetic pulse",
-   "prompt": "<p><b>(a) (3 points)</b> Verify structurally that <i>E<sub>y</sub>(x,t)=E<sub>0</sub>h(x-ct)</i> satisfies the one-dimensional wave equation for a smooth <i>h</i>.</p><p><b>(b) (3 points)</b> Find the associated magnetic field and Poynting direction.</p><p><b>(c) (3 points)</b> Repeat for <i>E<sub>y</sub>=E<sub>0</sub>h(x+ct)</i> and compare the magnetic sign.</p><p><b>(d) (3 points)</b> Explain what initial measurements are needed to distinguish a right-moving pulse from a left-moving pulse.</p>"
+   "prompt": "<p><b>(a) (3 points)</b> Verify structurally that <i>E<sub>y</sub>(x,t)=E<sub>0</sub>h(x-ct)</i> satisfies the one-dimensional wave equation for a smooth <i>h</i>.</p><p><b>(b) (3 points)</b> Find the associated magnetic field and Poynting direction.</p><p><b>(c) (3 points)</b> Repeat for <i>E<sub>y</sub>=E<sub>0</sub>h(x+ct)</i> and compare the magnetic sign.</p><p><b>(d) (3 points)</b> Explain what initial measurements are needed to distinguish a right-moving pulse from a left-moving pulse.</p>",
+   "section": "1"
   },
   {
    "id": "FRQ-05",
    "page": 17,
    "title": "Harmonic plane-wave calculation",
-   "prompt": "<p><b>(a) (3 points)</b> A vacuum wave has <i>E<sub>0</sub>=120 V m<sup>−1</sup></i>, frequency <i>75.0 MHz</i>, electric polarization along <i>z</i>, and propagation along positive <i>y</i>. Find wavelength and wave-number magnitude.</p><p><b>(b) (3 points)</b> Write real electric and magnetic field expressions with zero initial phase.</p><p><b>(c) (3 points)</b> Find magnetic amplitude and time-averaged intensity.</p><p><b>(d) (3 points)</b> Find the phase difference between points separated by <i>0.50 m</i> along propagation and between points separated by the same distance along <i>x</i>.</p>"
+   "prompt": "<p><b>(a) (3 points)</b> A vacuum wave has <i>E<sub>0</sub>=120 V m<sup>−1</sup></i>, frequency <i>75.0 MHz</i>, electric polarization along <i>z</i>, and propagation along positive <i>y</i>. Find wavelength and wave-number magnitude.</p><p><b>(b) (3 points)</b> Write real electric and magnetic field expressions with zero initial phase.</p><p><b>(c) (3 points)</b> Find magnetic amplitude and time-averaged intensity.</p><p><b>(d) (3 points)</b> Find the phase difference between points separated by <i>0.50 m</i> along propagation and between points separated by the same distance along <i>x</i>.</p>",
+   "section": "2"
   },
   {
    "id": "FRQ-06",
    "page": 17,
    "title": "Polarization ellipse and basis change",
-   "prompt": "<p><b>(a) (3 points)</b> Let <i>E<sub>y</sub>=Acosχ</i> and <i>E<sub>z</sub>=Bcos(χ+δ)</i>. State conditions for linear, circular, and general elliptical polarization.</p><p><b>(b) (3 points)</b> For <i>A=B=E<sub>0</sub></i> and <i>δ=π/2</i>, eliminate phase to show the trajectory.</p><p><b>(c) (3 points)</b> Find the magnetic components for propagation along positive <i>x</i>.</p><p><b>(d) (3 points)</b> Explain why handedness must be tied to an explicit viewing and phase convention.</p>"
+   "prompt": "<p><b>(a) (3 points)</b> Let <i>E<sub>y</sub>=Acosχ</i> and <i>E<sub>z</sub>=Bcos(χ+δ)</i>. State conditions for linear, circular, and general elliptical polarization.</p><p><b>(b) (3 points)</b> For <i>A=B=E<sub>0</sub></i> and <i>δ=π/2</i>, eliminate phase to show the trajectory.</p><p><b>(c) (3 points)</b> Find the magnetic components for propagation along positive <i>x</i>.</p><p><b>(d) (3 points)</b> Explain why handedness must be tied to an explicit viewing and phase convention.</p>",
+   "section": "2"
   },
   {
    "id": "FRQ-07",
