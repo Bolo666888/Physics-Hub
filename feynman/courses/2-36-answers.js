@@ -62,67 +62,67 @@ Feynman.add('2-36', 'answers', {
  "MCQ-13": {
   "answer": "C",
   "page": 9,
-  "why": "<p>One factor arises in magnetomotive force and one in flux linkage.</p>"
+  "why": "<p>At fixed current the magnetizing field in a toroid is proportional to turn count <span class=\"fl-inline\">N_t</span>. In a linear core that makes the flux per turn proportional to <span class=\"fl-inline\">N_t</span>. There are also <span class=\"fl-inline\">N_t</span> turns linking that flux, so <span class=\"fl-inline\">\\lambda=N_t\\Phi</span> and <span class=\"fl-inline\">L=\\lambda/I</span> scale as <span class=\"fl-inline\">N_t^2</span>.</p>"
  },
  "MCQ-14": {
   "answer": "D",
   "page": 9,
-  "why": "<p>Small changes follow the local tangent of linkage versus current.</p>"
+  "why": "<p>A small current change probes the slope of flux linkage, <span class=\"fl-inline\">L_{\\rm inc}=d\\lambda/dI</span>. For a tightly coupled toroid, differentiating <span class=\"fl-inline\">\\lambda=N_t A B</span> and <span class=\"fl-inline\">H=N_t I/\\ell</span> gives <span class=\"fl-inline\">L_{\\rm inc}=(N_t^2A/\\ell)dB/dH</span> at the bias point.</p>"
  },
  "MCQ-15": {
   "answer": "B",
   "page": 10,
-  "why": "<p>Ampere's law, <i>B=μ H</i>, and flux linkage give the formula.</p>"
+  "why": "<p>For a toroid the mean field is <span class=\"fl-inline\">H=N_tI/\\ell</span>. The induction is <span class=\"fl-inline\">B=\\mu H</span> and the flux per turn is <span class=\"fl-inline\">BA</span>. Thus <span class=\"fl-inline\">\\lambda=N_tBA=\\mu N_t^2 AI/\\ell</span>. Dividing by <span class=\"fl-inline\">I</span> yields inductance in henries.</p>"
  },
  "MCQ-16": {
   "answer": "B",
   "page": 10,
-  "why": "<p>The incremental work density follows (H,dB); linear behavior yields <i>BH/2</i>.</p>"
+  "why": "<p>The source supplies incremental work <span class=\"fl-inline\">I\\,d\\lambda</span> to a lossless winding. In a uniform toroid use <span class=\"fl-inline\">I=H\\ell/N_t</span> and <span class=\"fl-inline\">d\\lambda=N_t A\\,dB</span>. Dividing by the core volume <span class=\"fl-inline\">A\\ell</span> gives <span class=\"fl-inline\">dw=H\\,dB</span>. The full reversible path determines the energy.</p>"
  },
  "MCQ-17": {
   "answer": "A",
   "page": 11,
-  "why": "<p>Reluctance is length divided by permeability and area.</p>"
+  "why": "<p>A section of length <span class=\"fl-inline\">\\ell</span> and area <span class=\"fl-inline\">A</span> has reluctance <span class=\"fl-inline\">\\ell/(\\mu A)</span> in the linear model. For equal areas the ratio of gap to core reluctance is <span class=\"fl-inline\">\\mu_r g/\\ell_c</span>. A sufficiently large core permeability can make this ratio large even for a short gap.</p>"
  },
  "MCQ-18": {
   "answer": "C",
   "page": 11,
-  "why": "<p>Zero divergence of <i>B</i> preserves flux across the interface.</p>"
+  "why": "<p>A thin pillbox crossing the interface encloses zero magnetic charge since <span class=\"fl-inline\">\\nabla\\cdot\\mathbf B=0</span>. Its two main faces therefore carry equal normal flux per area. With equal area and negligible fringing one can use a common <span class=\"fl-inline\">B</span> for the core and gap.</p>"
  },
  "MCQ-19": {
   "answer": "D",
   "page": 12,
-  "why": "<p>Nearly all ampere-turn drop is <i>H<sub>g</sub>g=(B/μ<sub>0</sub>)g</i>.</p>"
+  "why": "<p>The magnetic circuit obeys <span class=\"fl-inline\">N_t I=H_c\\ell_c+Bg/\\mu_0</span>. When the gap dominates, the core term is a small correction. Dividing by <span class=\"fl-inline\">g/\\mu_0</span> gives <span class=\"fl-inline\">B\\simeq\\mu_0N_t I/g</span>. This estimate fails as the gap approaches zero.</p>"
  },
  "MCQ-20": {
   "answer": "C",
   "page": 12,
-  "why": "<p>Magnetic pressure <i>B<sup>2</sup>/(2μ<sub>0</sub>)</i> times area gives force.</p>"
+  "why": "<p>A nearly uniform field normal to a pole face gives a magnetic pressure <span class=\"fl-inline\">B^2/(2\\mu_0)</span> in the air gap. Multiplying by effective area <span class=\"fl-inline\">A</span> gives the magnitude of the force tending to close the gap. The units are energy per volume times area, or force.</p>"
  },
  "MCQ-21": {
   "answer": "A",
   "page": 13,
-  "why": "<p>Intersection with the active material branch enforces both circuit and constitutive conditions.</p>"
+  "why": "<p>A fixed current and gap impose the line <span class=\"fl-inline\">H_c=(N_t I-Bg/\\mu_0)/\\ell_c</span>. The core must also obey its own measured <span class=\"fl-inline\">B</span>–<span class=\"fl-inline\">H_c</span> curve. Their intersection determines an operating point that a single constant permeability may miss.</p>"
  },
  "MCQ-22": {
   "answer": "C",
   "page": 13,
-  "why": "<p>Interactions can support ordered states without external bias.</p>"
+  "why": "<p>Exchange can favor collective order below the Curie temperature. In one ordered region the thermal average of the moment can remain nonzero even after the applied field is removed. A macroscopic sample can contain many such regions.</p>"
  },
  "MCQ-23": {
   "answer": "B",
   "page": 14,
-  "why": "<p>The unknown appears on both sides through the effective field.</p>"
+  "why": "<p>In the Weiss picture, <span class=\"fl-inline\">H_{\\rm eff}=H+\\lambda M</span>. The thermal response to this field predicts <span class=\"fl-inline\">M</span>, which also occurs inside the field used to make the prediction. A solution must satisfy both requirements at once.</p>"
  },
  "MCQ-24": {
   "answer": "D",
   "page": 14,
-  "why": "<p>Linearizing the feedback shifts Curie's denominator.</p>"
+  "why": "<p>Above <span class=\"fl-inline\">T_C</span>, linearize the independent response in the effective field. This gives <span class=\"fl-inline\">M=C(H+\\lambda M)/T</span>. Solving yields <span class=\"fl-inline\">\\chi=M/H=C/(T-C\\lambda)</span> with <span class=\"fl-inline\">T_C=C\\lambda</span>.</p>"
  },
  "MCQ-25": {
   "answer": "A",
   "page": 15,
-  "why": "<p>The observed alignment energy requires quantum exchange.</p>"
+  "why": "<p>Comparing <span class=\"fl-inline\">\\mu B_{\\rm dip}</span> with <span class=\"fl-inline\">k_BT</span> gives a thermal ordering scale far below that of ordinary iron or nickel. The classical dipole field alone is too weak to account for the observed collective ordering. Quantum exchange supplies a much larger energy scale.</p>"
  },
  "MCQ-26": {
   "answer": "A",
@@ -187,67 +187,67 @@ Feynman.add('2-36', 'answers', {
  "MCQ-38": {
   "answer": "B",
   "page": 22,
-  "why": "<p>One factor arises in magnetomotive force and one in flux linkage. In the changed situation, Inductance increases by a factor of four.</p>"
+  "why": "<p>The formula <span class=\"fl-inline\">L=\\mu N_t^2 A/\\ell</span> contains the turn count twice. Substituting <span class=\"fl-inline\">2N_t</span> multiplies <span class=\"fl-inline\">L</span> by <span class=\"fl-inline\">2^2=4</span>. A real increase in winding resistance is a separate circuit effect.</p>"
  },
  "MCQ-39": {
   "answer": "B",
   "page": 23,
-  "why": "<p>Small changes follow the local tangent of linkage versus current. In the changed situation, Incremental inductance usually decreases.</p>"
+  "why": "<p>The slope <span class=\"fl-inline\">dB/dH</span> decreases once additional field produces little extra material magnetization. Since <span class=\"fl-inline\">L_{\\rm inc}</span> is proportional to that slope, it falls toward a smaller value set mainly by the vacuum term.</p>"
  },
  "MCQ-40": {
   "answer": "D",
   "page": 24,
-  "why": "<p>Ampere's law, <i>B=μ H</i>, and flux linkage give the formula. In the changed situation, It increases <i>L</i> proportionally in the ideal model.</p>"
+  "why": "<p>The same current gives the same mean <span class=\"fl-inline\">H</span> and <span class=\"fl-inline\">B</span>. More area then links proportionally more flux through each turn. Thus a doubled area gives twice the flux linkage and twice the inductance.</p>"
  },
  "MCQ-41": {
   "answer": "C",
   "page": 24,
-  "why": "<p>The incremental work density follows (H,dB); linear behavior yields <i>BH/2</i>. In the changed situation, <i>w=BH/2</i>.</p>"
+  "why": "<p>In the integral substitute <span class=\"fl-inline\">H(B')=B'/\\mu</span>. The result is <span class=\"fl-inline\">B^2/(2\\mu)=BH/2</span>, the area of a triangle under the linear relation. A nonlinear curve generally requires the full integral.</p>"
  },
  "MCQ-42": {
   "answer": "D",
   "page": 25,
-  "why": "<p>Reluctance is length divided by permeability and area. In the changed situation, It lowers inductance while making it less sensitive to core permeability.</p>"
+  "why": "<p>The gap adds reluctance in series while <span class=\"fl-inline\">L=N_t^2/\\mathcal R_{\\rm total}</span>. The inductance falls. When much of the total reluctance comes from air, a fractional change of core permeability has less effect on the total.</p>"
  },
  "MCQ-43": {
   "answer": "B",
   "page": 25,
-  "why": "<p>Zero divergence of <i>B</i> preserves flux across the interface. In the changed situation, The materials have different magnetization and permeability.</p>"
+  "why": "<p>For a linear core <span class=\"fl-inline\">H_c=B/\\mu_c</span>, while in air <span class=\"fl-inline\">H_g\\simeq B/\\mu_0</span>. Their ratio is <span class=\"fl-inline\">\\mu_c/\\mu_0</span>. Magnetization in the core accounts for much of its <span class=\"fl-inline\">B</span>, whereas in air the whole induction is supplied by the vacuum term.</p>"
  },
  "MCQ-44": {
   "answer": "A",
   "page": 26,
-  "why": "<p>Nearly all ampere-turn drop is <i>H<sub>g</sub>g=(B/μ<sub>0</sub>)g</i>. In the changed situation, It approximately halves <i>B</i>.</p>"
+  "why": "<p>The circulation budget is almost entirely <span class=\"fl-inline\">H_g g</span>. Doubling the distance across which it is spent halves <span class=\"fl-inline\">H_g</span> and hence <span class=\"fl-inline\">B_g=\\mu_0H_g</span>. Fringing can modify this scaling for wide gaps.</p>"
  },
  "MCQ-45": {
   "answer": "B",
   "page": 27,
-  "why": "<p>Magnetic pressure <i>B<sup>2</sup>/(2μ<sub>0</sub>)</i> times area gives force. In the changed situation, No; the ideal force depends on <i>B<sup>2</sup></i>.</p>"
+  "why": "<p>Reversal flips the sign of <span class=\"fl-inline\">B</span>, but <span class=\"fl-inline\">B^2</span> and the field energy density stay fixed. The stress still pulls the pole faces together. This argument assumes the field reverses without hysteretic changes in magnitude.</p>"
  },
  "MCQ-46": {
   "answer": "D",
   "page": 27,
-  "why": "<p>Intersection with the active material branch enforces both circuit and constitutive conditions. In the changed situation, The magnetization history and active hysteresis branch.</p>"
+  "why": "<p>The core can retain different magnetization after different previous excursions. Specify its preparation and track the direction and range of the subsequent field changes. The accessible branch and stability then constrain the operating point.</p>"
  },
  "MCQ-47": {
   "answer": "B",
   "page": 28,
-  "why": "<p>Interactions can support ordered states without external bias. In the changed situation, Domains with different orientations can cancel macroscopically.</p>"
+  "why": "<p>Different domains can be magnetized along different favorable axes. Their vector moments can cancel in the volume average. Forming such a domain pattern can reduce the energy of the external stray field.</p>"
  },
  "MCQ-48": {
   "answer": "A",
   "page": 28,
-  "why": "<p>The unknown appears on both sides through the effective field. In the changed situation, The stable mean-field solution is zero magnetization.</p>"
+  "why": "<p>The slope of the response map at the origin is <span class=\"fl-inline\">T_C/T&lt;1</span>. The saturating curve rises more slowly than the line <span class=\"fl-inline\">M</span> for positive <span class=\"fl-inline\">M</span>, with the symmetric behavior on the negative side. Their only intersection is at zero.</p>"
  },
  "MCQ-49": {
   "answer": "D",
   "page": 29,
-  "why": "<p>Linearizing the feedback shifts Curie's denominator. In the changed situation, The susceptibility becomes very large.</p>"
+  "why": "<p>The positive difference <span class=\"fl-inline\">T-T_C</span> shrinks, so the response to an infinitesimal field grows as <span class=\"fl-inline\">C/(T-T_C)</span>. The divergence is a statement about the initial slope. A finite applied field cannot produce a magnetization beyond saturation.</p>"
  },
  "MCQ-50": {
   "answer": "A",
   "page": 30,
-  "why": "<p>The observed alignment energy requires quantum exchange. In the changed situation, As an effective mean-field representation of exchange, not a literal enormous classical field.</p>"
+  "why": "<p>A term proportional to <span class=\"fl-inline\">M</span> can represent the average aligning energy of exchange in a simple equation for one moment. Its coefficient parametrizes an interaction. A large fitted value does not imply an equally large ordinary magnetic induction measurable in an empty cavity.</p>"
  },
  "FRQ-01": {
   "page": 30,

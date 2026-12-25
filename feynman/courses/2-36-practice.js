@@ -147,46 +147,50 @@ Feynman.add('2-36', 'practice', {
   {
    "id": "MCQ-13",
    "page": 6,
-   "prompt": "<p>For a linear toroidal core, inductance scales with turns as</p>",
+   "prompt": "<p>In a tightly wound, linear toroidal core of fixed geometry and permeability, how does self-inductance scale with the number of turns <span class=\"fl-inline\">N_t</span>?</p>",
    "choices": [
     "<i>N<sub>t</sub></i>.",
     "<i>1/N<sub>t</sub></i>.",
     "<i>N<sub>t</sub><sup>2</sup></i>.",
     "It is independent of turns."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-14",
    "page": 6,
-   "prompt": "<p>In a nonlinear biased core, small-signal inductance depends chiefly on</p>",
+   "prompt": "<p>For a small quasistatic ripple on a smooth branch of a nonlinear, ungapped toroid, which material quantity governs incremental inductance?</p>",
    "choices": [
     "Only the origin chord <i>B/H</i>.",
     "Only remanence regardless of bias.",
     "Vacuum permeability even far from saturation.",
     "Differential permeability along the active branch."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-15",
    "page": 6,
-   "prompt": "<p>Which expression is the linear toroid inductance?</p>",
+   "prompt": "<p>Which expression gives the inductance of a linear toroidal core of permeability <span class=\"fl-inline\">\\mu</span>, area <span class=\"fl-inline\">A</span>, mean magnetic path length <span class=\"fl-inline\">\\ell</span> and <span class=\"fl-inline\">N_t</span> turns?</p>",
    "choices": [
     "<i>L=μ l/(N<sub>t</sub><sup>2</sup>A)</i>.",
     "<i>L=μ N<sub>t</sub><sup>2</sup>A/l</i>.",
     "<i>L=N<sub>t</sub>A/(μ l)</i>.",
     "<i>L=μ N<sub>t</sub>l/A</i>."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-16",
    "page": 7,
-   "prompt": "<p>For reversible nonlinear magnetization, field energy density supplied is</p>",
+   "prompt": "<p>Which expression gives the energy per volume supplied along a reversible nonlinear magnetic path, measured from a specified reference state?</p>",
    "choices": [
     "<i>w=HB</i> for every path without qualification.",
     "<i>w=∫ H dB</i>.",
     "<i>w=∫ B dB</i>.",
     "<i>w=H/B</i>."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-17",
@@ -197,95 +201,104 @@ Feynman.add('2-36', 'practice', {
     "Its length is always larger than the core.",
     "Flux cannot cross air.",
     "Its <i>B</i> must be zero."
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-18",
    "page": 7,
-   "prompt": "<p>In an ideal equal-area core and gap, which quantity is approximately continuous?</p>",
+   "prompt": "<p>In an ideal equal-area magnetic core and air gap, which field quantity is continuous across the interface by the magnetic flux law?</p>",
    "choices": [
     "The tangential <i>H</i> magnitude regardless of surface current.",
     "Magnetization <i>M</i>.",
     "The normal component of <i>B</i>.",
     "Permeability."
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-19",
    "page": 7,
-   "prompt": "<p>If the gap dominates an electromagnet, the field is approximately</p>",
+   "prompt": "<p>A coil with <span class=\"fl-inline\">N_t</span> turns and current <span class=\"fl-inline\">I</span> drives an electromagnet whose single narrow air gap of length <span class=\"fl-inline\">g</span> dominates reluctance. Neglect fringing. What is the estimated gap induction?</p>",
    "choices": [
     "<i>B≈ N<sub>t</sub>I/(μ<sub>0</sub>g)</i>.",
     "<i>B≈μ<sub>0</sub>g/(N<sub>t</sub>I)</i>.",
     "<i>B≈0</i>.",
     "<i>B≈μ<sub>0</sub>N<sub>t</sub>I/g</i>."
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-20",
    "page": 7,
-   "prompt": "<p>The small-gap attraction estimate is</p>",
+   "prompt": "<p>What is the magnitude of the attraction across one nearly uniform air gap of pole area <span class=\"fl-inline\">A</span> and normal flux density <span class=\"fl-inline\">B</span>, neglecting fringing?</p>",
    "choices": [
     "<i>F≈ BA/μ<sub>0</sub></i>.",
     "<i>F≈2μ<sub>0</sub>B/A</i>.",
     "<i>F≈ B<sup>2</sup>A/(2μ<sub>0</sub>)</i>.",
     "<i>F≈ B<sup>2</sup>/(Aμ<sub>0</sub>)</i>."
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-21",
    "page": 8,
-   "prompt": "<p>A load-line solution for an electromagnet is needed because</p>",
+   "prompt": "<p>Why can finding the field of a gapped iron-core electromagnet require intersecting a magnetic circuit load line with a material curve?</p>",
    "choices": [
     "The core <i>B</i>-<i>H</i> relation may be nonlinear and history-dependent.",
     "Ampere's law fails in iron.",
     "Flux is never conserved.",
     "The gap has infinite field."
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-22",
    "page": 8,
-   "prompt": "<p>Spontaneous magnetization means</p>",
+   "prompt": "<p>What is spontaneous magnetization in an ordered ferromagnet?</p>",
    "choices": [
     "Every specimen must show maximum external field.",
     "Magnetic moments cease to exist above zero kelvin.",
     "A stable nonzero local magnetization can exist at zero applied field below a critical temperature.",
     "Only free current creates magnetization."
-   ]
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-23",
    "page": 8,
-   "prompt": "<p>The Weiss mean-field equation is self-consistent because</p>",
+   "prompt": "<p>Why is the Weiss mean-field equation for a ferromagnet a self-consistency condition?</p>",
    "choices": [
     "Temperature is chosen by magnetization only.",
     "The magnetization helps create the effective aligning field that determines the magnetization.",
     "The applied field is always zero.",
     "It contains no interaction parameter."
-   ]
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-24",
    "page": 8,
-   "prompt": "<p>Above the Curie point, mean field predicts susceptibility proportional to</p>",
+   "prompt": "<p>Just above the Curie point at weak applied field, what temperature dependence does the Weiss model predict for the susceptibility?</p>",
    "choices": [
     "<i>1/T<sub>C</sub></i> only.",
     "<i>T-T<sub>C</sub></i>.",
     "<i>1/(T+T<sub>C</sub>)<sup>2</sup></i>.",
     "<i>1/(T-T<sub>C</sub>)</i>."
-   ]
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-25",
    "page": 8,
-   "prompt": "<p>Why does a classical cavity-field estimate fail for iron or nickel?</p>",
+   "prompt": "<p>Why does a model using only ordinary magnetic dipole fields from neighboring atoms fail to predict the Curie temperature of iron or nickel?</p>",
    "choices": [
     "Ordinary dipolar fields predict a Curie scale orders of magnitude too small.",
     "It predicts no magnetic moments at all.",
     "It exactly predicts every Curie temperature.",
     "It violates flux conservation only in vacuum."
-   ]
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-26",
@@ -434,145 +447,158 @@ Feynman.add('2-36', 'practice', {
   {
    "id": "MCQ-38",
    "page": 11,
-   "prompt": "<p>If turns double with geometry unchanged, what happens ideally to <i>L</i>?</p>",
+   "prompt": "<p>In a linear toroidal inductor, what happens to the self-inductance if the turn count doubles at fixed core geometry and permeability?</p>",
    "choices": [
-    "The altered condition has no consequence in the stated model.",
+    "It doubles because only the linked flux changes.",
     "Inductance increases by a factor of four.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
-    "The chapter's governing relation cannot address this case at all."
-   ]
+    "It halves because the magnetic path is shared among more turns.",
+    "It stays fixed because the core area stays fixed."
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-39",
    "page": 11,
-   "prompt": "<p>What happens as the core moves toward saturation?</p>",
+   "prompt": "<p>At fixed geometry, what usually happens to the incremental inductance of an ungapped ferromagnetic core as the bias moves into deep saturation?</p>",
    "choices": [
-    "The altered condition has no consequence in the stated model.",
+    "It diverges because the total flux is large.",
     "Incremental inductance usually decreases.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
-    "The chapter's governing relation cannot address this case at all."
-   ]
+    "It must remain at its initial value because the turn count is fixed.",
+    "It becomes exactly zero as soon as the material magnetization reaches a plateau."
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-40",
    "page": 11,
-   "prompt": "<p>How does increasing core area affect <i>L</i>?</p>",
+   "prompt": "<p>How does increasing a linear toroid's cross-sectional area affect inductance if turn count, mean path length and permeability stay fixed?</p>",
    "choices": [
-    "The altered condition has no consequence in the stated model.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
-    "The chapter's governing relation cannot address this case at all.",
+    "It reduces inductance in inverse proportion to area.",
+    "It raises inductance as the square of area.",
+    "It changes the stored flux but leaves the flux linkage per current unchanged.",
     "It increases <i>L</i> proportionally in the ideal model."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-41",
    "page": 12,
-   "prompt": "<p>For constant permeability, what does the integral become?</p>",
+   "prompt": "<p>For a reversible linear magnetic medium with <span class=\"fl-inline\">B=\\mu H</span> starting at zero field, what is the integral of <span class=\"fl-inline\">H\\,dB</span> per volume?</p>",
    "choices": [
-    "The altered condition has no consequence in the stated model.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
+    "<span class=\"fl-inline\">BH</span> for a ramp from zero field.",
+    "<span class=\"fl-inline\">H^2/(2\\mu)</span>.",
     "<i>w=BH/2</i>.",
-    "The chapter's governing relation cannot address this case at all."
-   ]
+    "<span class=\"fl-inline\">B^2\\mu/2</span>."
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-42",
    "page": 12,
-   "prompt": "<p>What does adding a gap usually do to total inductance?</p>",
+   "prompt": "<p>At fixed turns and cross section, what is the usual effect of introducing an air gap into a linear high-permeability core with little leakage?</p>",
    "choices": [
-    "The altered condition has no consequence in the stated model.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
-    "The chapter's governing relation cannot address this case at all.",
+    "It raises inductance because the gap concentrates the field strength.",
+    "It leaves inductance unchanged as long as the same flux crosses both regions.",
+    "It makes inductance directly proportional to gap length in the gap-dominated limit.",
     "It lowers inductance while making it less sensitive to core permeability."
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-43",
    "page": 12,
-   "prompt": "<p>Why can <i>H</i> differ greatly?</p>",
+   "prompt": "<p>If normal <span class=\"fl-inline\">B</span> is approximately the same in a high-permeability core and its air gap, why can the corresponding field strengths <span class=\"fl-inline\">H</span> be very different?</p>",
    "choices": [
-    "The altered condition has no consequence in the stated model.",
+    "The same induction requires equal <span class=\"fl-inline\">H</span> regardless of magnetization.",
     "The materials have different magnetization and permeability.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
-    "The chapter's governing relation cannot address this case at all."
-   ]
+    "The air gap creates a sheet of magnetic monopoles.",
+    "The free current changes its magnitude when crossing from core to gap."
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-44",
    "page": 12,
-   "prompt": "<p>What does doubling <i>g</i> do at fixed ampere-turns?</p>",
+   "prompt": "<p>In the gap-dominated approximation, what happens to the field magnitude when the total gap length doubles at fixed ampere-turns?</p>",
    "choices": [
     "It approximately halves <i>B</i>.",
-    "The altered condition has no consequence in the stated model.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
-    "The chapter's governing relation cannot address this case at all."
-   ]
+    "The induction doubles.",
+    "The induction falls by a factor of four.",
+    "The induction remains equal to its original value because flux is continuous."
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-45",
    "page": 12,
-   "prompt": "<p>Does reversing current reverse the attractive force?</p>",
+   "prompt": "<p>In an ideal linear electromagnet with negligible remanence, does reversing the current at fixed magnitude reverse the force across its air gap?</p>",
    "choices": [
-    "The altered condition has no consequence in the stated model.",
-    "No; the ideal force depends on <i>B<sup>2</sup></i>.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
-    "The chapter's governing relation cannot address this case at all."
-   ]
+    "Yes. Since <span class=\"fl-inline\">B</span> changes sign, attraction becomes repulsion.",
+    "No. The attraction depends on the square of the gap field.",
+    "Yes. The magnetic pressure is linear in current.",
+    "No. The force vanishes whenever the current is negative."
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-46",
    "page": 13,
-   "prompt": "<p>What extra information selects among multiple intersections?</p>",
+   "prompt": "<p>For a hysteretic core with a specified current and gap, what helps decide which candidate operating point on the major or minor loops is reached?</p>",
    "choices": [
-    "The altered condition has no consequence in the stated model.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
-    "The chapter's governing relation cannot address this case at all.",
+    "Only the total copper wire length, independently of current history.",
+    "The intersection nearest the origin on any plotted branch by definition.",
+    "Only the sign assigned to the pole-face normal.",
     "The magnetization history and active hysteresis branch."
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-47",
    "page": 13,
-   "prompt": "<p>Why can the net specimen moment be small?</p>",
+   "prompt": "<p>Why can an unmagnetized macroscopic specimen have very little net moment below its Curie temperature despite substantial local order?</p>",
    "choices": [
-    "The altered condition has no consequence in the stated model.",
+    "All individual magnetic moments must vanish below the Curie point.",
     "Domains with different orientations can cancel macroscopically.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
-    "The chapter's governing relation cannot address this case at all."
-   ]
+    "Spontaneous order exists only with a large applied field.",
+    "The total moment equals the sum of local moment magnitudes regardless of direction."
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-48",
    "page": 13,
-   "prompt": "<p>What happens above the critical point at zero applied field?</p>",
+   "prompt": "<p>Above the Curie temperature in the simple ferromagnetic mean-field model, what is the stable magnetization at exactly zero applied field?</p>",
    "choices": [
     "The stable mean-field solution is zero magnetization.",
-    "The altered condition has no consequence in the stated model.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
-    "The chapter's governing relation cannot address this case at all."
-   ]
+    "There are two stable states at full positive and negative saturation.",
+    "Every possible value of <span class=\"fl-inline\">M</span> is equally stable.",
+    "The magnetization is fixed by the previous field even in equilibrium far above the transition."
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-49",
    "page": 13,
-   "prompt": "<p>What occurs as <i>T</i> approaches <i>T<sub>C</sub></i> from above in this idealization?</p>",
+   "prompt": "<p>In the ideal zero-field mean-field limit, how does the susceptibility behave as temperature decreases toward <span class=\"fl-inline\">T_C</span> from above?</p>",
    "choices": [
-    "The altered condition has no consequence in the stated model.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
-    "The chapter's governing relation cannot address this case at all.",
+    "It falls linearly to zero.",
+    "It approaches a fixed negative constant.",
+    "It stays at its high-temperature value at every temperature.",
     "The susceptibility becomes very large."
-   ]
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-50",
    "page": 13,
-   "prompt": "<p>How should the fitted molecular field be interpreted?</p>",
+   "prompt": "<p>How should a very large molecular field fitted in a Weiss model of a ferromagnet be interpreted?</p>",
    "choices": [
-    "As an effective mean-field representation of exchange, not a literal enormous classical field.",
-    "The altered condition has no consequence in the stated model.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
-    "The chapter's governing relation cannot address this case at all."
-   ]
+    "As an effective field representing the average exchange interaction.",
+    "As a directly measurable uniform vacuum induction filling the entire sample and its surroundings.",
+    "As a literal magnetic field produced solely by classical dipole currents at neighboring sites.",
+    "As a temperature-independent external bias supplied by the measuring coil."
+   ],
+   "section": "6"
   },
   {
    "id": "FRQ-01",
