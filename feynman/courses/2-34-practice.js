@@ -258,10 +258,10 @@ Feynman.add('2-34', 'practice', {
    "page": 8,
    "prompt": "<p>In the simple weak-field Zeeman model with <b><i>μ</i></b> <i>=-gμ<sub>B</sub></i> <b><i>J</i></b> <i>/</i>ℏ, what is the energy of state <i>m<sub>j</sub></i>?</p>",
    "choices": [
-    "<i>U<sub>m</sub><sub>j</sub></i> <i>=gμ<sub>B</sub>m<sub>j</sub>B</i>.",
-    "<i>U<sub>m</sub><sub>j</sub></i> <i>=-gμ<sub>B</sub>m<sub>j</sub>B</i> under the stated electron-moment convention.",
-    "<i>U<sub>m</sub><sub>j</sub></i> <i>=gμ<sub>B</sub>B/m<sub>j</sub></i>.",
-    "<i>U<sub>m</sub><sub>j</sub></i> is independent of <i>m<sub>j</sub></i>."
+    "<span class=\"fl-inline\">U_{m_j}</span> <i>=gμ<sub>B</sub>m<sub>j</sub>B</i>.",
+    "<span class=\"fl-inline\">U_{m_j}</span> <i>=-gμ<sub>B</sub>m<sub>j</sub>B</i> under the stated electron-moment convention.",
+    "<span class=\"fl-inline\">U_{m_j}</span> <i>=gμ<sub>B</sub>B/m<sub>j</sub></i>.",
+    "<span class=\"fl-inline\">U_{m_j}</span> is independent of <i>m<sub>j</sub></i>."
    ]
   },
   {

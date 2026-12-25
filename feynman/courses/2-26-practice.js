@@ -302,10 +302,10 @@ Feynman.add('2-26', 'practice', {
    "page": 11,
    "prompt": "<p>How does a rank-two tensor transform?</p>",
    "choices": [
-    "<i>F'<sup>μν</sup>=Λ<sup>μ</sup><sub>α</sub> F<sup>αν</sup></i> only",
-    "<i>F'<sup>μν</sup>=Λ<sup>μ</sup><sub>α</sub>Λ<sup>ν</sup><sub>β</sub> F<sup>αβ</sup></i>",
-    "<i>F'=F</i> component by component",
-    "<i>F'<sup>μ</sup>=Λ<sup>μ</sup><sub>ν</sub> F<sup>ν</sup></i>"
+    "<span class=\"fl-inline\">F'^{\\mu\\nu}=\\Lambda^\\mu{}_\\alpha F^{\\alpha\\nu}</span> only",
+    "<span class=\"fl-inline\">F'^{\\mu\\nu}=\\Lambda^\\mu{}_\\alpha\\Lambda^\\nu{}_\\beta F^{\\alpha\\beta}</span>",
+    "<span class=\"fl-inline\">F'=F</span> component by component",
+    "<span class=\"fl-inline\">F'^\\mu=\\Lambda^\\mu{}_\\nu F^\\nu</span>"
    ]
   },
   {

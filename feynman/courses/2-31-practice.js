@@ -256,7 +256,7 @@ Feynman.add('2-31', 'practice', {
   {
    "id": "MCQ-24",
    "page": 8,
-   "prompt": "<p>In the declared convention, why is <i>T<sup>ij</sup>=-σ<sup>M</sup><sub>ij</sub></i>?</p>",
+   "prompt": "<p>In the declared convention, why is <i>T<sup>ij</sup>=-</i><span class=\"fl-inline\">\\sigma^M_{ij}</span>?</p>",
    "choices": [
     "Because momentum has no direction.",
     "The Maxwell-stress sign is chosen so its divergence gives force on matter, while stress-energy uses outward momentum-flux convention.",

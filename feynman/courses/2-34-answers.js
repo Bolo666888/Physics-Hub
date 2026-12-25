@@ -117,10 +117,10 @@ Feynman.add('2-34', 'answers', {
  "MCQ-24": {
   "answer": "A",
   "page": 16,
-  "why": "<p><i>=gμ<sub>B</sub>m<sub>j</sub>B</i><b>.</b></p><p><i>U<sub>m</sub><sub>j</sub></i></p><p><i>=gμ<sub>B</sub>m<sub>j</sub>B</i>. This statement applies the controlling idea directly. Using <i>U=-</i> <b><i>μ</i></b> <i>·</i> <b><i>B</i></b>, <i>μ<sub>z</sub>=-gμ<sub>B</sub>m<sub>j</sub></i>, and a field along <i>z</i> gives the positive coefficient shown. It preserves the declared system, sign convention, dimensions, and domain of validity.</p>",
+  "why": "<p><i>=gμ<sub>B</sub>m<sub>j</sub>B</i><b>.</b></p><p><span class=\"fl-inline\">U_{m_j}</span><i>=gμ<sub>B</sub>m<sub>j</sub>B</i>. This statement applies the controlling idea directly. Using <i>U=-</i> <b><i>μ</i></b> <i>·</i> <b><i>B</i></b>, <i>μ<sub>z</sub>=-gμ<sub>B</sub>m<sub>j</sub></i>, and a field along <i>z</i> gives the positive coefficient shown. It preserves the declared system, sign convention, dimensions, and domain of validity.</p>",
   "other": {
-   "B": "<p><i>U<sub>m</sub><sub>j</sub></i></p><p><i>=-gμ<sub>B</sub>m<sub>j</sub>B</i> under the stated electron-moment convention. This statement conflicts with the governing analysis. The first option loses the declared electron sign; the others invert the component or erase the splitting. The error may look plausible when one remembers a neighboring formula but omits the condition that makes it applicable.</p>",
-   "C": "<p><i>U<sub>m</sub><sub>j</sub></i></p><p><i>=gμ<sub>B</sub>B/m<sub>j</sub></i>. This statement conflicts with the governing analysis. The first option loses the declared electron sign; the others invert the component or erase the splitting. The error may look plausible when one remembers a neighboring formula but omits the condition that makes it applicable.</p>",
+   "B": "<p><span class=\"fl-inline\">U_{m_j}</span><i>=-gμ<sub>B</sub>m<sub>j</sub>B</i> under the stated electron-moment convention. This statement conflicts with the governing analysis. The first option loses the declared electron sign; the others invert the component or erase the splitting. The error may look plausible when one remembers a neighboring formula but omits the condition that makes it applicable.</p>",
+   "C": "<p><span class=\"fl-inline\">U_{m_j}</span><i>=gμ<sub>B</sub>B/m<sub>j</sub></i>. This statement conflicts with the governing analysis. The first option loses the declared electron sign; the others invert the component or erase the splitting. The error may look plausible when one remembers a neighboring formula but omits the condition that makes it applicable.</p>",
    "D": "<p>The first option loses the declared electron sign; the others invert the component or erase the splitting.</p>"
   }
  },

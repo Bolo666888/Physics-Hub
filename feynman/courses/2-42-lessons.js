@@ -312,7 +312,7 @@ Feynman.add('2-42', 'lessons', [
     "heading": "Building the model"
    },
    {
-    "body": "<p>Metric derivatives form connection coefficients <i>Γ<sup>ρ</sup><sub>μν</sub></i>, which describe how coordinate basis vectors vary and how freely falling paths appear to accelerate. By a coordinate choice the connection can vanish at one event. Commuting two covariant derivatives or transporting around a tiny loop leaves the Riemann tensor, constructed from connection derivatives and products. If that tensor is nonzero, no single coordinate transformation makes the metric Minkowskian throughout a finite neighborhood.</p>",
+    "body": "<p>Metric derivatives form connection coefficients <span class=\"fl-inline\">\\Gamma^\\rho_{\\mu\\nu}</span>, which describe how coordinate basis vectors vary and how freely falling paths appear to accelerate. By a coordinate choice the connection can vanish at one event. Commuting two covariant derivatives or transporting around a tiny loop leaves the Riemann tensor, constructed from connection derivatives and products. If that tensor is nonzero, no single coordinate transformation makes the metric Minkowskian throughout a finite neighborhood.</p>",
     "heading": "Derivation"
    },
    {
