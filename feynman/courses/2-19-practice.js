@@ -660,25 +660,29 @@ Feynman.add('2-19', 'practice', {
    "id": "FRQ-09",
    "page": 19,
    "title": "Central force and cyclic symmetry",
-   "prompt": "<p><b>(a) (3 points)</b> For <i>L=m((d(r)/dt)<sup>2</sup>+r<sup>2</sup>(d(θ)/dt)<sup>2</sup>)/2-V(r)</i>, derive both equations.</p><p><b>(b) (3 points)</b> Show that the angular equation implies equal areas in equal times.</p><p><b>(c) (3 points)</b> Construct the one-dimensional effective radial energy.</p><p><b>(d) (3 points)</b> Identify the symmetry responsible for the conservation law.</p>"
+   "prompt": "<p>A particle in a plane has <span class=\"fl-inline\">L=m(\\dot r^2+r^2\\dot\\theta^2)/2-V(r)</span> for <span class=\"fl-inline\">r&gt;0</span>.</p><p><b>(a) (3 points)</b> Derive the radial and angular equations of motion.</p><p><b>(b) (3 points)</b> Show that the angular equation implies equal areas in equal times.</p><p><b>(c) (3 points)</b> Construct the one-dimensional effective radial energy and check its force law.</p><p><b>(d) (3 points)</b> Identify the symmetry responsible for the angular conservation law.</p>",
+   "section": "1"
   },
   {
    "id": "FRQ-10",
    "page": 19,
    "title": "Two interacting particles",
-   "prompt": "<p><b>(a) (3 points)</b> Write a Lagrangian for masses <i>m<sub>1</sub>,m<sub>2</sub></i> interacting through <i>V(|</i> <b><i>r</i></b><i><sub>1</sub>-</i> <b><i>r</i></b><i><sub>2</sub>|)</i>.</p><p><b>(b) (3 points)</b> Vary each particle coordinate to obtain the force equations.</p><p><b>(c) (3 points)</b> Show that the internal forces are equal and opposite.</p><p><b>(d) (3 points)</b> Explain the configuration-space dimension and center-of-mass implication.</p>"
+   "prompt": "<p>Two point masses <span class=\"fl-inline\">m_1,m_2</span> move freely in three dimensions apart from an interaction <span class=\"fl-inline\">V(|\\mathbf r_1-\\mathbf r_2|)</span>.</p><p><b>(a) (3 points)</b> Write their joint Lagrangian.</p><p><b>(b) (3 points)</b> Vary each particle’s coordinates independently to obtain the equations of motion.</p><p><b>(c) (3 points)</b> Show that the internal forces are equal and opposite.</p><p><b>(d) (3 points)</b> Give the dimension of configuration space and determine the motion of the center of mass.</p>",
+   "section": "1"
   },
   {
    "id": "FRQ-11",
    "page": 19,
    "title": "Equivalent Lagrangians",
-   "prompt": "<p><b>(a) (3 points)</b> Let <i>L'=L+dF(q,t)/dt</i>. Integrate to relate the two actions.</p><p><b>(b) (3 points)</b> Show that fixed endpoint variations give identical bulk equations.</p><p><b>(c) (3 points)</b> Calculate how the conjugate momentum changes when <i>F</i> depends on <i>q</i>.</p><p><b>(d) (3 points)</b> Explain why this is physical equivalence rather than literal equality of all mathematical quantities.</p>"
+   "prompt": "<p>Let <span class=\"fl-inline\">L'=L+dF(q,t)/dt</span>, where <span class=\"fl-inline\">F</span> is smooth and has units of action.</p><p><b>(a) (3 points)</b> Integrate to relate the two actions.</p><p><b>(b) (3 points)</b> Show that fixed endpoint variations lead to the same interior equations.</p><p><b>(c) (3 points)</b> Calculate the change in canonical momentum.</p><p><b>(d) (3 points)</b> Give a concrete example in which the two descriptions predict the same path but have different action values and canonical momenta.</p>",
+   "section": "1"
   },
   {
    "id": "FRQ-12",
    "page": 19,
    "title": "Electromagnetic gauge equivalence",
-   "prompt": "<p><b>(a) (3 points)</b> Write the nonrelativistic charged-particle Lagrangian in potentials <i>φ,</i> <b><i>A</i></b>.</p><p><b>(b) (3 points)</b> Apply <b><i>A</i></b> <i>'=</i> <b><i>A</i></b> <i>+</i> ∇ <i>χ</i> and <i>φ'=φ-∂χ/∂ t</i> to find <i>L'-L</i>.</p><p><b>(c) (3 points)</b> Explain why the path equation is unchanged for fixed endpoints.</p><p><b>(d) (3 points)</b> State one canonical quantity that can change and two physical quantities that do not.</p>"
+   "prompt": "<p>A nonrelativistic particle of mass <span class=\"fl-inline\">m</span> and charge <span class=\"fl-inline\">q</span> moves in potentials <span class=\"fl-inline\">\\phi,\\mathbf A</span> in SI units.</p><p><b>(a) (3 points)</b> State the particle Lagrangian and identify the velocity-dependent interaction.</p><p><b>(b) (3 points)</b> Apply <span class=\"fl-inline\">\\mathbf A'=\\mathbf A+\\nabla\\chi</span> and <span class=\"fl-inline\">\\phi'=\\phi-\\partial_t\\chi</span> to obtain <span class=\"fl-inline\">L'-L</span>.</p><p><b>(c) (3 points)</b> Explain why the equation for a path between fixed spacetime endpoints is unchanged.</p><p><b>(d) (3 points)</b> Find the canonical momentum shift and verify that the kinetic momentum and both physical fields are unchanged.</p>",
+   "section": "1"
   },
   {
    "id": "FRQ-13",
