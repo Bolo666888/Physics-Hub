@@ -9,7 +9,8 @@ Feynman.add('1-07', 'practice', {
     "He produced precise, sustained positional observations from which orbital patterns could be tested.",
     "He directly measured the mass of the Sun with a torsion balance.",
     "He showed that every bound orbit must be a circle."
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-02",
@@ -20,7 +21,8 @@ Feynman.add('1-07', 'practice', {
     "A planet's distance from the Sun remains constant while its speed changes.",
     "The Sun lies at either end of the ellipse's major axis.",
     "A planet moves on an ellipse with the Sun at one focus."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-03",
@@ -31,7 +33,8 @@ Feynman.add('1-07', 'practice', {
     "<i>a=6.0 AU</i>, <i>e=0.50</i>",
     "<i>a=5.0 AU</i>, <i>e=0.30</i>",
     "<i>a=10.0 AU</i>, <i>e=0.60</i>"
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-04",
@@ -42,7 +45,8 @@ Feynman.add('1-07', 'practice', {
     "central angles.",
     "areas.",
     "average speeds."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-05",
@@ -53,7 +57,8 @@ Feynman.add('1-07', 'practice', {
     "Its torque about the center is zero, so angular momentum is conserved.",
     "It fixes the object's speed at every point.",
     "It makes the orbit circular."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-06",
@@ -64,18 +69,20 @@ Feynman.add('1-07', 'practice', {
     "<i>4</i>",
     "<i>2</i>",
     "<i>16</i>"
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-07",
    "page": 5,
-   "prompt": "<p>Which conclusion follows from Kepler's area law alone?</p>",
+   "prompt": "<p>For a particle of fixed mass in a fixed orbital plane, which conclusion follows from Kepler's area law about a fixed origin in an inertial frame?</p>",
    "choices": [
     "The orbit must be an ellipse.",
     "The force magnitude must vary exactly as <i>1/r<sup>2</sup></i>.",
     "The total mechanical energy must be negative.",
-    "The net force is directed along the radius vector, under the usual single-center interpretation."
-   ]
+    "The net force has no component perpendicular to the radius from that origin."
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-08",
@@ -86,7 +93,8 @@ Feynman.add('1-07', 'practice', {
     "Its net force is tangential and maintains its forward motion.",
     "Its velocity changes because its direction changes, so it has inward acceleration.",
     "Its inward force and outward force cancel in an inertial frame."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-09",
@@ -97,7 +105,8 @@ Feynman.add('1-07', 'practice', {
     "<i>a<sub>c</sub>∝ r<sup>2</sup></i>.",
     "<i>a<sub>c</sub>∝1/r<sup>3</sup></i>.",
     "<i>a<sub>c</sub></i> independent of <i>r</i>."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-10",
@@ -108,7 +117,8 @@ Feynman.add('1-07', 'practice', {
     "one ninth as large.",
     "one third as large.",
     "one twenty-seventh as large."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-11",

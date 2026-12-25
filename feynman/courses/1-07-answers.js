@@ -2,7 +2,7 @@ Feynman.add('1-07', 'answers', {
  "MCQ-01": {
   "answer": "B",
   "page": 3,
-  "why": "<p>Long-term, high-precision positional measurements gave Kepler data capable of discriminating between orbital models.</p>",
+  "why": "<p>A proposed orbit predicts where a planet should appear on each observing date. Accurate positions recorded over many years let Kepler check whether the same orbit fit the whole record. Systematic discrepancies could then distinguish competing models.</p>",
   "other": {
    "A": "<p>Tycho did not derive Newton's force law; his contribution in this chain was observational.</p>",
    "C": "<p>A torsion-balance laboratory measurement is associated with Cavendish, much later.</p>",
@@ -12,7 +12,7 @@ Feynman.add('1-07', 'answers', {
  "MCQ-02": {
   "answer": "D",
   "page": 3,
-  "why": "<p>This is Kepler's first law in the approximation that the Sun dominates the system mass.</p>",
+  "why": "<p>The two ends of an ellipse are different distances from a focus. For semimajor axis <span class=\"fl-inline\">a</span> and eccentricity <span class=\"fl-inline\">e</span>, the distances from the Sun are</p><span class=\"fl-display\">r_p=a(1-e),\\qquad r_a=a(1+e).</span><p>A Sun at the geometric center would give equal distances to the two ends. The focus coincides with the center only for a circle.</p>",
   "other": {
    "A": "<p>The Sun occupies a focus, not generally the ellipse's center.</p>",
    "B": "<p>Distance and speed both vary in an eccentric orbit.</p>",
@@ -22,7 +22,7 @@ Feynman.add('1-07', 'answers', {
  "MCQ-03": {
   "answer": "A",
   "page": 3,
-  "why": "<p><i>a=(r<sub>p</sub>+r<sub>a</sub>)/2=5.0 AU</i>, and <span class=\"fl-inline\">e=(r_a-r_p)/(r_a+r_p)</span> gives <span class=\"fl-inline\">6/10=0.60</span>.</p>",
+  "why": "<p>Add the perihelion and aphelion distances to get <span class=\"fl-inline\">2a</span>. Subtract them to get <span class=\"fl-inline\">2ae</span>. Taking the ratio eliminates the length scale.</p><span class=\"fl-display\">a=\\frac{2.0+8.0}{2}\\,\\mathrm{AU}=5.0\\,\\mathrm{AU}</span><span class=\"fl-display\">e=\\frac{8.0-2.0}{8.0+2.0}=0.60.</span><p>The check <span class=\"fl-inline\">a(1-e)=2.0\\,\\mathrm{AU}</span> recovers the near end.</p>",
   "other": {
    "B": "<p>The semimajor axis is half the sum, not the difference or an offset sum.</p>",
    "C": "<p>It has the right <i>a</i> but halves the correct eccentricity.</p>",
@@ -32,7 +32,7 @@ Feynman.add('1-07', 'answers', {
  "MCQ-04": {
   "answer": "C",
   "page": 4,
-  "why": "<p>Equal areas in equal times is precisely Kepler's second law.</p>",
+  "why": "<p>Kepler's second law assigns a constant area per unit time to the radius from the Sun. A narrow sector has area <span class=\"fl-inline\">dA=r^2d\\theta/2</span>. Near the Sun a larger angle must be swept in the same time to compensate for the smaller radius.</p>",
   "other": {
    "A": "<p>Near periapsis, the planet traverses a longer arc during the same time.</p>",
    "B": "<p>Equal sector angles would not generally give equal areas when radii differ.</p>",
@@ -42,7 +42,7 @@ Feynman.add('1-07', 'answers', {
  "MCQ-05": {
   "answer": "B",
   "page": 4,
-  "why": "<p>Since <b><i>τ</i></b><i>=</i><b><i>r</i></b><i>×</i><b><i>F</i></b><i>=0</i>, angular momentum <i>L</i> is conserved, and <i>dA/dt=L/(2m)</i>.</p>",
+  "why": "<p>The force has no component perpendicular to the radius, which makes its moment about the center vanish.</p><span class=\"fl-display\">\\frac{d\\mathbf L}{dt}=\\mathbf r\\times\\mathbf F=0.</span><p>The triangle swept in time <span class=\"fl-inline\">dt</span> has base <span class=\"fl-inline\">v_\\perp dt</span> perpendicular to the radius. Its area per unit time is therefore constant.</p><span class=\"fl-display\">\\frac{dA}{dt}=\\frac{rv_\\perp}{2}=\\frac{L}{2m}.</span>",
   "other": {
    "A": "<p>A central force can do work when motion has a radial component.</p>",
    "C": "<p>Speed generally varies in an eccentric central-force orbit.</p>",
@@ -52,7 +52,7 @@ Feynman.add('1-07', 'answers', {
  "MCQ-06": {
   "answer": "A",
   "page": 4,
-  "why": "<p><i>T<sub>Y</sub>/T<sub>X</sub>=(a<sub>Y</sub>/a<sub>X</sub>)<sup>3/2</sup>=4<sup>3/2</sup>=8</i>.</p>",
+  "why": "<p>For negligible planet masses, <span class=\"fl-inline\">T^2/a^3</span> has the same value for both orbits about the same star. Divide the two laws and take the positive square root.</p><span class=\"fl-display\">\\frac{T_Y}{T_X}=\\left(\\frac{a_Y}{a_X}\\right)^{3/2}</span><span class=\"fl-display\">=\\sqrt{4^3}=8.</span>",
   "other": {
    "B": "<p>This would follow from a linear period-radius relation, not Kepler's law.</p>",
    "C": "<p>This is <i>√(4)</i>, omitting the cubic dependence inside the square root.</p>",
@@ -62,7 +62,7 @@ Feynman.add('1-07', 'answers', {
  "MCQ-07": {
   "answer": "D",
   "page": 4,
-  "why": "<p>Constant areal velocity means conserved angular momentum, consistent with zero torque and a central force.</p>",
+  "why": "<p>In a fixed orbital plane, constant signed area swept per unit time gives constant angular momentum <span class=\"fl-inline\">L=2m\\,dA/dt</span>. Thus</p><span class=\"fl-display\">\\mathbf r\\times\\mathbf F=\\frac{d\\mathbf L}{dt}=0.</span><p>At nonzero radius the net force has no transverse component. Its magnitude and inward or outward sense require further information.</p>",
   "other": {
    "A": "<p>An area law holds for other central-force trajectories, not only ellipses.</p>",
    "B": "<p>The area law determines zero torque and radial direction, not the radial magnitude's functional form.</p>",
@@ -72,7 +72,7 @@ Feynman.add('1-07', 'answers', {
  "MCQ-08": {
   "answer": "C",
   "page": 4,
-  "why": "<p>Direction changes continuously, giving <i>a<sub>c</sub>=v<sup>2</sup>/r</i> toward the center.</p>",
+  "why": "<p>The velocity vector turns through the same small angle as the orbit radius. For a short interval, <span class=\"fl-inline\">|\\Delta\\mathbf v|\\simeq v\\,\\Delta\\theta</span>. Taking the limit gives</p><span class=\"fl-display\">a=v\\frac{d\\theta}{dt}=v\\frac vr=\\frac{v^2}r.</span><p>The direction of the velocity change tends toward the center even though the speed stays constant.</p>",
   "other": {
    "A": "<p>Constant speed does not imply constant velocity; direction matters.</p>",
    "B": "<p>A tangential net force would change the speed. Circular centripetal force is inward.</p>",
@@ -82,7 +82,7 @@ Feynman.add('1-07', 'answers', {
  "MCQ-09": {
   "answer": "A",
   "page": 4,
-  "why": "<p>Substitution gives <i>a<sub>c</sub>∝ r/r<sup>3</sup>=1/r<sup>2</sup></i>.</p>",
+  "why": "<p>Write the common orbital relation as <span class=\"fl-inline\">T^2=Cr^3</span> for planets orbiting the same dominant mass. The acceleration then becomes</p><span class=\"fl-display\">a_c=\\frac{4\\pi^2r}{Cr^3}=\\frac{4\\pi^2}{Cr^2}.</span><p>One power of radius cancels. Doubling the orbital radius reduces the acceleration by a factor of four.</p>",
   "other": {
    "B": "<p>This reverses the observed weakening with distance.</p>",
    "C": "<p><i>1/r<sup>3</sup></i> is the leading scaling of a tidal gradient, not the central acceleration.</p>",
@@ -92,7 +92,7 @@ Feynman.add('1-07', 'answers', {
  "MCQ-10": {
   "answer": "B",
   "page": 5,
-  "why": "<p><i>F'/F=(r/3r)<sup>2</sup>=1/9</i>.</p>",
+  "why": "<p>The masses and gravitational constant are unchanged. Divide Newton's force at the new separation by its original value to cancel these common factors.</p><span class=\"fl-display\">\\frac{F'}F=\\frac{Gm_1m_2/(3r)^2}{Gm_1m_2/r^2}</span><span class=\"fl-display\">=\\frac1{3^2}=\\frac19.</span>",
   "other": {
    "A": "<p>Gravity weakens, rather than strengthens, with increased separation.</p>",
    "C": "<p>That would be an inverse-first-power law.</p>",
