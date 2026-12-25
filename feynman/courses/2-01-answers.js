@@ -422,42 +422,82 @@ Feynman.add('2-01', 'answers', {
  "MCQ-43": {
   "answer": "D",
   "page": 32,
-  "why": "<p>Once emission ends and before absorption starts, the source has lost energy that the absorber has yet to gain. Integrating the electromagnetic energy density over the pulse accounts for it. The pulse also carries momentum, which can produce recoil on absorption.</p>"
+  "why": "<p>Once emission ends and before absorption starts, the source has lost energy that the absorber has yet to gain. Integrating the electromagnetic energy density over the pulse accounts for it. The pulse also carries momentum, which can produce recoil on absorption.</p>",
+  "other": {
+   "A": "<p>The source has already recoiled and lost energy during emission. It need not still be interacting with the outgoing pulse.</p>",
+   "B": "<p>A directed pulse in vacuum carries momentum as well as energy. Its later pressure on an absorber reveals that momentum transfer.</p>",
+   "C": "<p>The absorber cannot respond before the pulse arrives. Counting the transfer early would predict recoil before the local interaction.</p>"
+  }
  },
  "MCQ-44": {
   "answer": "C",
   "page": 33,
-  "why": "<p>A pulse of energy <span class=\"fl-inline\">U</span> in vacuum carries momentum <span class=\"fl-inline\">U/c</span> along its direction of travel. Reflection reverses this momentum. For a heavy mirror with negligible recoil energy, the impulse given to the mirror is <span class=\"fl-inline\">2U/c</span> along the incident direction. That impulse can be measured.</p>"
+  "why": "<p>A pulse of energy <span class=\"fl-inline\">U</span> in vacuum carries momentum <span class=\"fl-inline\">U/c</span> along its direction of travel. Reflection reverses this momentum. For a heavy mirror with negligible recoil energy, the impulse given to the mirror is <span class=\"fl-inline\">2U/c</span> along the incident direction. That impulse can be measured.</p>",
+  "other": {
+   "A": "<p>Reflection can preserve the energy to excellent approximation while reversing the light momentum. The mirror feels the impulse associated with that reversal.</p>",
+   "B": "<p>This would be the momentum delivered by full absorption. Reflection gives a second equal contribution because the outgoing pulse travels backward.</p>",
+   "D": "<p>This is the momentum change of the pulse. The mirror receives the opposite momentum change.</p>"
+  }
  },
  "MCQ-45": {
   "answer": "A",
   "page": 34,
-  "why": "<p>In a vacuum plane wave both fields are perpendicular to the propagation direction and to one another. Faraday's law relates their variations and gives <span class=\"fl-inline\">E=cB</span>. The direction of <span class=\"fl-inline\">\\mathbf E\\times\\mathbf B</span> fixes the direction in which the wave carries energy.</p>"
+  "why": "<p>In a vacuum plane wave both fields are perpendicular to the propagation direction and to one another. Faraday's law relates their variations and gives <span class=\"fl-inline\">E=cB</span>. The direction of <span class=\"fl-inline\">\\mathbf E\\times\\mathbf B</span> fixes the direction in which the wave carries energy.</p>",
+  "other": {
+   "B": "<p>With the field along <span class=\"fl-inline\">-y</span>, the cross product <span class=\"fl-inline\">\\mathbf E\\times\\mathbf B</span> would point along <span class=\"fl-inline\">-z</span> and reverse the propagation direction.</p>",
+   "C": "<p>A vacuum plane wave has zero longitudinal magnetic component. Here <span class=\"fl-inline\">+z</span> is the direction of travel.</p>",
+   "D": "<p>Parallel electric and magnetic fields would give zero Poynting flux and cannot describe this traveling wave.</p>"
+  }
  },
  "MCQ-46": {
   "answer": "C",
   "page": 34,
-  "why": "<p>Radio and visible light are solutions of the same vacuum equations. Each has linked electric and magnetic fields. The wavelength is <span class=\"fl-inline\">\\lambda=c/f</span>, so the lower frequency of the radio wave means a longer wavelength at the same vacuum speed.</p>"
+  "why": "<p>Radio and visible light are solutions of the same vacuum equations. Each has linked electric and magnetic fields. The wavelength is <span class=\"fl-inline\">\\lambda=c/f</span>, so the lower frequency of the radio wave means a longer wavelength at the same vacuum speed.</p>",
+  "other": {
+   "A": "<p>A changing electric field in a freely propagating radio wave is accompanied by a changing magnetic field.</p>",
+   "B": "<p>In vacuum the product of frequency and wavelength is <span class=\"fl-inline\">c</span> in both bands. Lower frequency corresponds to longer wavelength.</p>",
+   "D": "<p>A radio antenna can receive energy carried across vacuum by the wave. The energy flux is determined by its electric and magnetic fields.</p>"
+  }
  },
  "MCQ-47": {
   "answer": "D",
   "page": 35,
-  "why": "<p>Each turn links the same flux <span class=\"fl-inline\">\\Phi</span>. By Faraday's law the magnitude of the voltage on a winding is <span class=\"fl-inline\">N|d\\Phi/dt|</span>. The common derivative cancels in the voltage ratio. With ideal power transfer to a resistive load the current ratio is the reciprocal.</p>"
+  "why": "<p>Each turn links the same flux <span class=\"fl-inline\">\\Phi</span>. By Faraday's law the magnitude of the voltage on a winding is <span class=\"fl-inline\">N|d\\Phi/dt|</span>. The common derivative cancels in the voltage ratio. With ideal power transfer to a resistive load the current ratio is the reciprocal.</p>",
+  "other": {
+   "A": "<p>A voltage gain of five would need five times as many secondary turns. This winding has fewer.</p>",
+   "B": "<p>With a resistive load those ratios would give <span class=\"fl-inline\">1/25</span> of the primary power, contradicting the lossless model.</p>",
+   "C": "<p>Identical voltage requires equal numbers of turns for common flux linkage. The higher current here accompanies a lower voltage.</p>"
+  }
  },
  "MCQ-48": {
   "answer": "A",
   "page": 36,
-  "why": "<p>The induced secondary voltage is <span class=\"fl-inline\">-N_s\\,d\\Phi/dt</span> for a chosen winding sense. Switching changes the primary current and the core flux, so the secondary can see a pulse. Once the flux settles, even many turns give zero induced voltage.</p>"
+  "why": "<p>The induced secondary voltage is <span class=\"fl-inline\">-N_s\\,d\\Phi/dt</span> for a chosen winding sense. Switching changes the primary current and the core flux, so the secondary can see a pulse. Once the flux settles, even many turns give zero induced voltage.</p>",
+  "other": {
+   "B": "<p>Even a strong final flux has zero derivative once steady. The secondary responds to its rate of change.</p>",
+   "C": "<p>The turns ratio relates the two induced voltages. A static primary flux induces zero voltage in every turn of both windings.</p>",
+   "D": "<p>A single switching event creates a transient. An ongoing alternating voltage would require continued flux variation.</p>"
+  }
  },
  "MCQ-49": {
   "answer": "D",
   "page": 37,
-  "why": "<p>In a selector the beam is perpendicular to both fields and the forces oppose one another. Equate magnitudes <span class=\"fl-inline\">|q|E=|q|vB</span> and cancel <span class=\"fl-inline\">|q|</span>. Reversing the sign of the charge reverses both forces, leaving the selected speed unchanged.</p>"
+  "why": "<p>In a selector the beam is perpendicular to both fields and the forces oppose one another. Equate magnitudes <span class=\"fl-inline\">|q|E=|q|vB</span> and cancel <span class=\"fl-inline\">|q|</span>. Reversing the sign of the charge reverses both forces, leaving the selected speed unchanged.</p>",
+  "other": {
+   "A": "<p>At this speed <span class=\"fl-inline\">|q|vB=|q|E/2</span>, leaving half the electric force unbalanced.</p>",
+   "B": "<p>The magnetic force would have twice the electric magnitude if this speed were attainable. The particle would deflect toward the magnetic-force side.</p>",
+   "C": "<p>At speed <span class=\"fl-inline\">c</span>, equality would require <span class=\"fl-inline\">E=cB</span>. The stated inequality places the selected speed below <span class=\"fl-inline\">c</span>.</p>"
+  }
  },
  "MCQ-50": {
   "answer": "D",
   "page": 37,
-  "why": "<p>The full force is <span class=\"fl-inline\">q(\\mathbf E+\\mathbf v\\times\\mathbf B)</span>. At rest the cross product vanishes. Increasing the perpendicular speed increases the magnetic term while leaving the electric term fixed. With the right direction those terms can cancel at one speed.</p>"
+  "why": "<p>The full force is <span class=\"fl-inline\">q(\\mathbf E+\\mathbf v\\times\\mathbf B)</span>. At rest the cross product vanishes. Increasing the perpendicular speed increases the magnetic term while leaving the electric term fixed. With the right direction those terms can cancel at one speed.</p>",
+  "other": {
+   "A": "<p>At rest the cross product vanishes. A charge moving across a nonzero field has a nonzero magnetic force.</p>",
+   "B": "<p>The stationary charge still experiences <span class=\"fl-inline\">q\\mathbf E</span>. Only its magnetic contribution vanishes.</p>",
+   "C": "<p>The electric force persists at the selected speed. Its cancellation by the magnetic force is what allows straight motion.</p>"
+  }
  },
  "FRQ-01": {
   "page": 38,
