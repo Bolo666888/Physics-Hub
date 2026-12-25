@@ -422,7 +422,7 @@ Feynman.add('1-32', 'lessons', [
     "kind": "alert"
    },
    {
-    "body": "<p>Energy is proportional to squared amplitude. If <i>W</i> decays as <i>e<sup>−t/τ</sup><sub>W</sub></i>, amplitude decays as <i>e<sup>−t/(2τ</sup><sub>W</sub><sup>)</sup></i>. Repair the answer by naming the <i>1/e</i> quantity.</p>",
+    "body": "<p>Energy is proportional to squared amplitude. If <i>W</i> decays as <span class=\"fl-inline\">e^{-t/\\tau_W}</span>, amplitude decays as <span class=\"fl-inline\">e^{-t/(2\\tau_W)}</span>. Repair the answer by naming the <i>1/e</i> quantity.</p>",
     "heading": "Misconception 8: energy and amplitude have the same decay time",
     "kind": "alert"
    },

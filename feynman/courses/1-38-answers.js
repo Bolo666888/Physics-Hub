@@ -7,7 +7,7 @@ Feynman.add('1-38', 'answers', {
  "MCQ-02": {
   "answer": "D",
   "page": 3,
-  "why": "<p>A pure phase <i>e<sup>i</sup></i> <b><i><sup>k</sup></i></b> <i><sup>·</sup></i> <b><i><sup>r</sup></i></b> has constant magnitude while <b><i>p</i></b> <i>=</i>ℏ <b><i>k</i></b> is sharp. The decisive diagnostic is this: distinguish phase variation from magnitude variation.</p>"
+  "why": "<p>A pure phase <span class=\"fl-inline\">e^{i\\mathbf{k}\\cdot\\mathbf{r}}</span> has constant magnitude while <b><i>p</i></b> <i>=</i>ℏ <b><i>k</i></b> is sharp. The decisive diagnostic is this: distinguish phase variation from magnitude variation.</p>"
  },
  "MCQ-03": {
   "answer": "B",

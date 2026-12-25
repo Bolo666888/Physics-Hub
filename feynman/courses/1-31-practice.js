@@ -194,7 +194,7 @@ Feynman.add('1-31', 'practice', {
    "choices": [
     "<i>e<sup>−β z/2</sup></i>",
     "<i>e<sup>−2β z</sup></i>",
-    "<i>e<sup>−β</sup><sub>2</sub><sup>z</sup></i>",
+    "<span class=\"fl-inline\">e^{-\\beta^2 z}</span>",
     "<i>e<sup>−4β z</sup></i>"
    ]
   },
