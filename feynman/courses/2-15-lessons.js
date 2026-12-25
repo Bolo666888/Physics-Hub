@@ -12,7 +12,7 @@ Feynman.add('2-15', 'lessons', [
     "heading": "Magnetic moment and torque of a current loop"
    },
    {
-    "body": "<p><b>Problem.</b> A <i>40</i>-turn coil has area <i>3.0×10<sup>−4</sup> m<sup>2</sup></i>, current <i>0.80 A</i>, and its normal is at <i>30<sup>°</sup></i> to a <i>0.50 T</i> field. Find moment and torque.</p><p><b>Plan.</b> Compute turns times current times area, then use the sine of the angle.</p><p><b>Solution.</b> The moment is <i>μ=NIA=9.6×10<sup>−3</sup> A m<sup>2</sup></i>. The torque is <i>τ=μ Bsin30<sup>°</sup>=2.4×10<sup>−3</sup> N m</i>.</p><p><b>Interpretation.</b> The field rotates the coil toward parallel alignment but gives no net force if uniform.</p><p><b>Verification.</b> Reversing current reverses torque; newton metre has the required torque units.</p>",
+    "body": "<p><b>Problem.</b> A 40-turn coil of area <span class=\"fl-inline\">3.0\\times10^{-4}\\,\\mathrm{m^2}</span> carries <span class=\"fl-inline\">0.80\\,\\mathrm A</span>. Its positive normal makes <span class=\"fl-inline\">30^\\circ</span> with a uniform <span class=\"fl-inline\">0.50\\,\\mathrm T</span> field. Find the magnetic moment and torque.</p><p><b>Solution.</b> Curl the fingers of your right hand with the current. Your thumb gives the positive normal and the direction of the magnetic moment. The 40 turns add in the same direction.</p><span class=\"fl-display\">\\mu=NIA=9.6\\times10^{-3}\\,\\mathrm{A\\,m^2}.</span><p>The parallel component of the moment gives zero torque. The perpendicular component is half the total because <span class=\"fl-inline\">\\sin30^\\circ=1/2</span>.</p><span class=\"fl-display\">|\\boldsymbol\\tau|=\\mu B\\sin30^\\circ=2.4\\times10^{-3}\\,\\mathrm{N\\,m}.</span><p>The torque turns the moment toward the field. The uniform field produces zero net force. Reversing the current reverses the moment and hence the torque at that position.</p>",
     "heading": "Worked Example 1 - Moment and torque",
     "kind": "example"
    },
@@ -21,7 +21,7 @@ Feynman.add('2-15', 'lessons', [
     "heading": "Mechanical dipole energy and virtual work"
    },
    {
-    "body": "<p><b>Problem.</b> An aligned moment <i>0.020 A m<sup>2</sup></i> lies in a one-dimensional field with <i>dB/dx=3.0 T m<sup>−1</sup></i>. Find the leading force.</p><p><b>Plan.</b> Use the constrained small-dipole gradient relation.</p><p><b>Solution.</b> The force is <i>F<sub>x</sub>=μ dB/dx=0.060 N</i>, toward increasing field for the aligned moment.</p><p><b>Interpretation.</b> An antiparallel constrained moment would reverse the force.</p><p><b>Verification.</b> If the gradient is zero, translation vanishes while torque may remain.</p>",
+    "body": "<p><b>Problem.</b> A small, fixed magnetic moment <span class=\"fl-inline\">0.020\\,\\mathrm{A\\,m^2}</span> is aligned with a field whose magnitude increases at <span class=\"fl-inline\">3.0\\,\\mathrm{T/m}</span> along <span class=\"fl-inline\">x</span>. Find the leading force component.</p><p><b>Solution.</b> An aligned permanent moment has potential energy <span class=\"fl-inline\">U=-\\mu B</span>. A small positive displacement <span class=\"fl-inline\">dx</span> lowers this energy by <span class=\"fl-inline\">\\mu(dB/dx)\\,dx</span>. The corresponding mechanical work is <span class=\"fl-inline\">F_x\\,dx</span>.</p><span class=\"fl-display\">F_x=-\\frac{dU}{dx}=\\mu\\frac{dB}{dx}=+0.060\\,\\mathrm N.</span><p>The dipole moves toward stronger field if free to translate. Holding it antiparallel instead reverses the sign. A uniform field removes the translational force, though a tilted moment can still experience torque.</p>",
     "heading": "Worked Example 2 - Dipole force in a gradient",
     "kind": "example"
    },
@@ -50,7 +50,7 @@ Feynman.add('2-15', 'lessons', [
     "heading": "Zero magnetic power and apparatus energy exchange"
    },
    {
-    "body": "<p><b>Problem.</b> A segment of length <i>0.20 m</i> carries <i>3.0 A</i>, moves at <i>0.50 m s<sup>−1</sup></i>, and is perpendicular to <i>0.40 T</i>. Find ideal mechanical power magnitude.</p><p><b>Plan.</b> Find <i>F=ILB</i>, then multiply by speed.</p><p><b>Solution.</b> The force is <i>0.24 N</i> and power is <i>Fv=0.12 W</i>. An ideal fixed-current regulator exchanges equal magnitude with the opposite ledger sign.</p><p><b>Interpretation.</b> Slower motion lowers power but increases time for a fixed distance.</p><p><b>Verification.</b> The independent form <i>IBLv</i> gives the same number.</p>",
+    "body": "<p><b>Problem.</b> A straight segment of length <span class=\"fl-inline\">0.20\\,\\mathrm m</span> carries <span class=\"fl-inline\">3.0\\,\\mathrm A</span> perpendicular to a <span class=\"fl-inline\">0.40\\,\\mathrm T</span> field. It moves at <span class=\"fl-inline\">0.50\\,\\mathrm{m/s}</span> along the magnetic force. Find the ideal mechanical power and identify the energy source.</p><p><b>Solution.</b> The force is along <span class=\"fl-inline\">I\\boldsymbol\\ell\\times\\mathbf B</span> and has magnitude <span class=\"fl-inline\">I\\ell B=0.24\\,\\mathrm N</span>. The velocity is along the force, so the entire force contributes to mechanical power.</p><span class=\"fl-display\">P_{\\rm mech}=Fv=(0.24)(0.50)\\,\\mathrm W=0.12\\,\\mathrm W.</span><p>Motion also produces a back emf of magnitude <span class=\"fl-inline\">B\\ell v=0.040\\,\\mathrm V</span>. Keeping the current fixed against this emf requires the source to deliver <span class=\"fl-inline\">I B\\ell v=0.12\\,\\mathrm W</span> in addition to any resistive loss. Slower motion lowers the power but takes longer to cover a given distance.</p>",
     "heading": "Worked Example 3 - Mechanical and source power",
     "kind": "example"
    },
@@ -59,7 +59,7 @@ Feynman.add('2-15', 'lessons', [
     "heading": "Fixed-current source work and magnetic coenergy"
    },
    {
-    "body": "<p><b>Problem.</b> At fixed <i>100 V</i>, a geometry change raises capacitance by <i>2.0 pF</i>. Find the reduced mechanical-potential change.</p><p><b>Plan.</b> Use <i>Δ U<sub>mech,V</sub>=-(V<sup>2</sup>/2)Δ C</i>.</p><p><b>Solution.</b> The change is <i>-½(100)<sup>2</sup>(2.0×10<sup>−12</sup>)=-1.0×10<sup>−8</sup> J</i>.</p><p><b>Interpretation.</b> The negative change favors the geometry of larger capacitance under voltage control.</p><p><b>Verification.</b> The field-energy change alone has the opposite sign; source work completes the ledger.</p>",
+    "body": "<p><b>Problem.</b> A geometry change raises a capacitor’s capacitance by <span class=\"fl-inline\">2.0\\,\\mathrm{pF}</span> while a source holds it at <span class=\"fl-inline\">100\\,\\mathrm V</span>. Find the change in the effective mechanical potential.</p><p><b>Solution.</b> The extra charge supplied is <span class=\"fl-inline\">\\Delta Q=V\\Delta C=2.0\\times10^{-10}\\,\\mathrm C</span>. Its source delivers <span class=\"fl-inline\">V\\Delta Q=2.0\\times10^{-8}\\,\\mathrm J</span>. Only half that work increases the field energy, since <span class=\"fl-inline\">U_{\\rm field}=CV^2/2</span>.</p><span class=\"fl-display\">\\Delta U_{\\rm eff}=\\Delta U_{\\rm field}-V\\Delta Q=-\\tfrac12 V^2\\Delta C.</span><p>The effective potential falls by <span class=\"fl-inline\">1.0\\times10^{-8}\\,\\mathrm J</span>. This decrease is the mechanical work available in a reversible displacement. Looking at the field energy alone would predict the wrong direction of the force.</p>",
     "heading": "Worked Example 4 - Fixed-voltage capacitor potential",
     "kind": "example"
    },
@@ -88,7 +88,7 @@ Feynman.add('2-15', 'lessons', [
     "heading": "Mutual energy of two steady circuits"
    },
    {
-    "body": "<p><b>Problem.</b> Loop 1 carries <i>2.0 A</i> and links signed external flux <i>5.0 mWb</i>. Find the prescribed-current cross energy.</p><p><b>Plan.</b> Multiply current by linked flux using the declared orientation.</p><p><b>Solution.</b> The cross energy is <i>U<sub>12</sub>=I<sub>1</sub>Φ<sub>21</sub>=1.0×10<sup>−2</sup> J</i>.</p><p><b>Interpretation.</b> Reversing either oriented current or flux reverses this cross term.</p><p><b>Verification.</b> Ampere times weber equals joule.</p>",
+    "body": "<p><b>Problem.</b> Loop 1 carries <span class=\"fl-inline\">2.0\\,\\mathrm A</span> and the flux through it from loop 2 is <span class=\"fl-inline\">+5.0\\,\\mathrm{mWb}</span> with the current-defined normal. Find the cross term in the magnetic field energy.</p><p><b>Solution.</b> For two linear reciprocal circuits the contributions <span class=\"fl-inline\">I_1\\Phi_{21}</span> and <span class=\"fl-inline\">I_2\\Phi_{12}</span> are equal. The factor one half in the energy sum compensates for the two appearances of this pair.</p><span class=\"fl-display\">U_{12}=I_1\\Phi_{21}=(2.0)(0.0050)\\,\\mathrm J=1.0\\times10^{-2}\\,\\mathrm J.</span><p>The units work because an ampere times a weber is a joule. Reversing either physical current with the reference directions held fixed reverses this term. Reversing both leaves it unchanged.</p>",
     "heading": "Worked Example 5 - Mutual flux energy",
     "kind": "example"
    },
@@ -97,7 +97,7 @@ Feynman.add('2-15', 'lessons', [
     "heading": "Continuous-current energy and the factor one half"
    },
    {
-    "body": "<p><b>Problem.</b> A <i>6.0 mH</i> inductor carries <i>4.0 A</i>. Find its magnetostatic energy.</p><p><b>Plan.</b> Use <i>U=LI<sup>2</sup>/2</i>.</p><p><b>Solution.</b> The energy is <i>0.5(6.0×10<sup>−3</sup>)(16)=4.8×10<sup>−2</sup> J</i>.</p><p><b>Interpretation.</b> Building current quasistatically requires this ideal source work.</p><p><b>Verification.</b> Doubling current quadruples energy, consistent with field linearity.</p>",
+    "body": "<p><b>Problem.</b> A linear <span class=\"fl-inline\">6.0\\,\\mathrm{mH}</span> inductor carries <span class=\"fl-inline\">4.0\\,\\mathrm A</span>. Find its magnetic energy.</p><p><b>Solution.</b> The flux linkage increases from zero to <span class=\"fl-inline\">LI</span> as the current grows. Each increment <span class=\"fl-inline\">d\\lambda=L\\,di</span> requires source work <span class=\"fl-inline\">i\\,d\\lambda</span>. Integrate with <span class=\"fl-inline\">L=0.0060\\,\\mathrm H</span>.</p><span class=\"fl-display\">U=\\int_0^I iL\\,di=\\tfrac12 LI^2=4.8\\times10^{-2}\\,\\mathrm J.</span><p>For an ideal coil this is the work needed to build the field. Doubling the current doubles the field and quadruples the energy, in agreement with the field energy density proportional to <span class=\"fl-inline\">B^2</span>.</p>",
     "heading": "Worked Example 6 - Energy of an inductor",
     "kind": "example"
    },
