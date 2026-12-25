@@ -646,56 +646,56 @@ Feynman.add('2-38', 'practice', {
    "id": "FRQ-07",
    "page": 15,
    "title": "Circular-shaft torque",
-   "prompt": "<p>A solid shaft of radius <i>a</i> and length <i>L</i> twists through <i>φ</i>.</p><p><b>(a) (3 points)</b> Define the stress, strain, geometry, boundary conditions, sign convention, and linear-elastic assumptions.</p><p><b>(b) (3 points)</b> Derive the modulus, torsion, wave, beam, or stability relation with intermediate steps.</p><p><b>(c) (3 points)</b> Apply the result, carry units, and test equilibrium, energy, or a limiting case.</p><p><b>(d) (3 points)</b> Change one boundary or material condition, predict the effect, and state a failure mode or diagnostic.</p>",
+   "prompt": "<p>A long, uniform, solid circular shaft of radius <span class=\"fl-inline\">a</span>, length <span class=\"fl-inline\">L</span> and shear modulus <span class=\"fl-inline\">G</span> twists through a small end-to-end angle <span class=\"fl-inline\">\\phi</span> in radians.</p><p><b>(a) (3 points)</b> Find the shear strain and stress at radius <span class=\"fl-inline\">r</span> for uniform twist per length.</p><p><b>(b) (3 points)</b> Integrate the contribution of each circular ring to obtain the torque.</p><p><b>(c) (3 points)</b> Check torque units, locate the maximum shear stress and predict the effect of reversing the twist.</p><p><b>(d) (3 points)</b> How does removing a concentric core change the polar second moment, twist at fixed torque and likely location of first yielding?</p>",
    "section": "3"
   },
   {
    "id": "FRQ-08",
    "page": 15,
    "title": "Torsion energy",
-   "prompt": "<p>A linear torsion bar is slowly twisted by torque.</p><p><b>(a) (3 points)</b> Define the stress, strain, geometry, boundary conditions, sign convention, and linear-elastic assumptions.</p><p><b>(b) (3 points)</b> Derive the modulus, torsion, wave, beam, or stability relation with intermediate steps.</p><p><b>(c) (3 points)</b> Apply the result, carry units, and test equilibrium, energy, or a limiting case.</p><p><b>(d) (3 points)</b> Change one boundary or material condition, predict the effect, and state a failure mode or diagnostic.</p>",
+   "prompt": "<p>A linear circular torsion bar of length <span class=\"fl-inline\">L</span>, shear modulus <span class=\"fl-inline\">G</span> and polar second moment <span class=\"fl-inline\">J_p</span> is twisted quasistatically from zero to end angle <span class=\"fl-inline\">\\phi</span> and torque <span class=\"fl-inline\">T</span>.</p><p><b>(a) (3 points)</b> Identify the work done in a small additional angle.</p><p><b>(b) (3 points)</b> Derive the stored energy in terms of <span class=\"fl-inline\">T,\\phi</span> and again using <span class=\"fl-inline\">T,L,G,J_p</span>.</p><p><b>(c) (3 points)</b> Check the units and predict the effects of doubling or reversing the twist.</p><p><b>(d) (3 points)</b> What could you learn from loading and unloading curves if the outer fibers yield?</p>",
    "section": "3"
   },
   {
    "id": "FRQ-09",
    "page": 15,
    "title": "Torsional wave equation",
-   "prompt": "<p>Twist angle varies along a circular shaft.</p><p><b>(a) (3 points)</b> Define the stress, strain, geometry, boundary conditions, sign convention, and linear-elastic assumptions.</p><p><b>(b) (3 points)</b> Derive the modulus, torsion, wave, beam, or stability relation with intermediate steps.</p><p><b>(c) (3 points)</b> Apply the result, carry units, and test equilibrium, energy, or a limiting case.</p><p><b>(d) (3 points)</b> Change one boundary or material condition, predict the effect, and state a failure mode or diagnostic.</p>",
+   "prompt": "<p>A uniform circular shaft of density <span class=\"fl-inline\">\\rho</span>, shear modulus <span class=\"fl-inline\">G</span> and polar second moment <span class=\"fl-inline\">J_p</span> carries a twist wave described by <span class=\"fl-inline\">\\phi(z,t)</span>.</p><p><b>(a) (3 points)</b> Identify the rotational inertia and net torque of a slice of thickness <span class=\"fl-inline\">dz</span>.</p><p><b>(b) (3 points)</b> Use the local torque–twist law and angular momentum balance to derive the wave equation.</p><p><b>(c) (3 points)</b> Determine the wave speed and explain its dependence on shaft radius.</p><p><b>(d) (3 points)</b> Across a sudden change in radius with the same material, what must be matched? Can there be reflection when both wave speeds agree?</p>",
    "section": "3"
   },
   {
    "id": "FRQ-10",
    "page": 16,
    "title": "Seismic wave constants",
-   "prompt": "<p>Both shear and bulk longitudinal speeds and density are measured.</p><p><b>(a) (3 points)</b> Define the stress, strain, geometry, boundary conditions, sign convention, and linear-elastic assumptions.</p><p><b>(b) (3 points)</b> Derive the modulus, torsion, wave, beam, or stability relation with intermediate steps.</p><p><b>(c) (3 points)</b> Apply the result, carry units, and test equilibrium, energy, or a limiting case.</p><p><b>(d) (3 points)</b> Change one boundary or material condition, predict the effect, and state a failure mode or diagnostic.</p>",
+   "prompt": "<p>In a uniform isotropic elastic medium the bulk compressional and shear wave speeds are <span class=\"fl-inline\">c_p</span> and <span class=\"fl-inline\">c_s</span>, and the density is <span class=\"fl-inline\">\\rho</span>.</p><p><b>(a) (3 points)</b> Which moduli govern the two wave modes?</p><p><b>(b) (3 points)</b> Recover shear modulus <span class=\"fl-inline\">G</span> and bulk modulus <span class=\"fl-inline\">K</span> from these measurements and express <span class=\"fl-inline\">Y,\\nu</span> in terms of <span class=\"fl-inline\">G,K</span>.</p><p><b>(c) (3 points)</b> Check units and the stability condition on the speeds. For <span class=\"fl-inline\">c_p=2c_s</span>, find <span class=\"fl-inline\">K/G</span> and <span class=\"fl-inline\">\\nu</span>.</p><p><b>(d) (3 points)</b> Why could measurements through a layered or anisotropic sample give misleading constants? Suggest a comparison that could reveal this.</p>",
    "section": "3"
   },
   {
    "id": "FRQ-11",
    "page": 16,
    "title": "Moment-curvature derivation",
-   "prompt": "<p>A slender homogeneous beam bends to small curvature.</p><p><b>(a) (3 points)</b> Define the stress, strain, geometry, boundary conditions, sign convention, and linear-elastic assumptions.</p><p><b>(b) (3 points)</b> Derive the modulus, torsion, wave, beam, or stability relation with intermediate steps.</p><p><b>(c) (3 points)</b> Apply the result, carry units, and test equilibrium, energy, or a limiting case.</p><p><b>(d) (3 points)</b> Change one boundary or material condition, predict the effect, and state a failure mode or diagnostic.</p>",
+   "prompt": "<p>A homogeneous, initially straight slender beam of Young's modulus <span class=\"fl-inline\">Y</span> bends to small curvature <span class=\"fl-inline\">\\kappa=1/R</span> under a pure moment.</p><p><b>(a) (3 points)</b> State the plane-section assumption and choose the transverse coordinate and sign of curvature.</p><p><b>(b) (3 points)</b> Compare arc lengths at the neutral axis and a fiber a distance <span class=\"fl-inline\">y</span> away. Derive strain, stress and the internal moment.</p><p><b>(c) (3 points)</b> Give the magnitude and units of the balancing moment. Why is the neutral axis centroidal?</p><p><b>(d) (3 points)</b> For perfectly bonded layers of different moduli, how would you locate the neutral axis and calculate bending rigidity? What if the layers slip?</p>",
    "section": "4"
   },
   {
    "id": "FRQ-12",
    "page": 16,
    "title": "Cantilever end load",
-   "prompt": "<p>A cantilever of length <i>L</i> carries end load <i>P</i>.</p><p><b>(a) (3 points)</b> Define the stress, strain, geometry, boundary conditions, sign convention, and linear-elastic assumptions.</p><p><b>(b) (3 points)</b> Derive the modulus, torsion, wave, beam, or stability relation with intermediate steps.</p><p><b>(c) (3 points)</b> Apply the result, carry units, and test equilibrium, energy, or a limiting case.</p><p><b>(d) (3 points)</b> Change one boundary or material condition, predict the effect, and state a failure mode or diagnostic.</p>",
+   "prompt": "<p>A uniform cantilever of length <span class=\"fl-inline\">L</span> and rigidity <span class=\"fl-inline\">YI</span> carries a downward point load <span class=\"fl-inline\">P</span> at the free end. Assume small slopes and negligible transverse shear deformation.</p><p><b>(a) (3 points)</b> With <span class=\"fl-inline\">x</span> measured from the clamp, use moment balance to write the curvature equation with your chosen sign convention.</p><p><b>(b) (3 points)</b> Apply the two clamp conditions to derive slope and deflection.</p><p><b>(c) (3 points)</b> Find tip deflection, tip slope and the extreme bending moments. Which smallness condition should be checked?</p><p><b>(d) (3 points)</b> Superpose a downward uniform load <span class=\"fl-inline\">q</span> per unit length. What additional tip displacement does it cause and when might shear deformation matter?</p>",
    "section": "4"
   },
   {
    "id": "FRQ-13",
    "page": 16,
    "title": "I-beam efficiency",
-   "prompt": "<p>Two equal-area sections distribute material differently about the neutral axis.</p><p><b>(a) (3 points)</b> Define the stress, strain, geometry, boundary conditions, sign convention, and linear-elastic assumptions.</p><p><b>(b) (3 points)</b> Derive the modulus, torsion, wave, beam, or stability relation with intermediate steps.</p><p><b>(c) (3 points)</b> Apply the result, carry units, and test equilibrium, energy, or a limiting case.</p><p><b>(d) (3 points)</b> Change one boundary or material condition, predict the effect, and state a failure mode or diagnostic.</p>",
+   "prompt": "<p>Compare beams of the same material and cross-sectional area bent about a centroidal axis. Approximate most of the section area <span class=\"fl-inline\">A</span> by two equal thin flanges at <span class=\"fl-inline\">y=\\pm d</span>.</p><p><b>(a) (3 points)</b> State the section integral controlling bending rigidity.</p><p><b>(b) (3 points)</b> Estimate the flange contribution and recalculate it after moving the flanges to <span class=\"fl-inline\">\\pm2d</span>.</p><p><b>(c) (3 points)</b> At fixed applied moment, compare curvature and extreme-fiber stress. Check the dimensions of the second moment.</p><p><b>(d) (3 points)</b> Why can an excessively thin web undermine the predicted gain? Name a stability or shear check.</p>",
    "section": "4"
   },
   {
    "id": "FRQ-14",
    "page": 17,
    "title": "Beam-theory validity",
-   "prompt": "<p>A short deep beam gives larger measured deflection than Euler-Bernoulli predicts.</p><p><b>(a) (3 points)</b> Define the stress, strain, geometry, boundary conditions, sign convention, and linear-elastic assumptions.</p><p><b>(b) (3 points)</b> Derive the modulus, torsion, wave, beam, or stability relation with intermediate steps.</p><p><b>(c) (3 points)</b> Apply the result, carry units, and test equilibrium, energy, or a limiting case.</p><p><b>(d) (3 points)</b> Change one boundary or material condition, predict the effect, and state a failure mode or diagnostic.</p>",
+   "prompt": "<p>A short, deep cantilever of length <span class=\"fl-inline\">L</span>, area <span class=\"fl-inline\">A</span> and bending second moment <span class=\"fl-inline\">I</span> deflects more under a tip force <span class=\"fl-inline\">P</span> than an Euler–Bernoulli calculation predicts. Use moduli <span class=\"fl-inline\">Y,G</span> and effective shear area <span class=\"fl-inline\">\\chi A</span>.</p><p><b>(a) (3 points)</b> Identify a missing deformation mechanism.</p><p><b>(b) (3 points)</b> Estimate the additional displacement and add it to the bending result.</p><p><b>(c) (3 points)</b> Find the shear-to-bending deflection ratio. How could measurements at different lengths isolate the contributions?</p><p><b>(d) (3 points)</b> At higher vibration frequencies what additional inertia matters, and which beam theory includes it and shear?</p>",
    "section": "4"
   },
   {
