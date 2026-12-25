@@ -632,25 +632,29 @@ Feynman.add('1-48', 'practice', {
    "id": "FRQ-05",
    "page": 15,
    "title": "AM envelope reconstruction",
-   "prompt": "<p>An oscilloscope shows an AM envelope with maximum <i>12.0 V</i>, minimum <i>4.0 V</i>, carrier frequency <i>400 kHz</i>, and sinusoidal envelope frequency <i>2.00 kHz</i>.</p><p><b>(a) (3 points)</b> Find carrier amplitude and modulation index.</p><p><b>(b) (3 points)</b> Write a mathematical signal using cosine phases that vanish at <i>t=0</i>.</p><p><b>(c) (3 points)</b> Find all positive spectral frequencies and their amplitudes.</p><p><b>(d) (3 points)</b> State whether simple envelope detection is expected to distort and justify the answer.</p>"
+   "prompt": "<p>An oscilloscope shows an AM envelope with maximum <i>12.0 V</i>, minimum <i>4.0 V</i>, carrier frequency <i>400 kHz</i>, and sinusoidal envelope frequency <i>2.00 kHz</i>.</p><p><b>(a) (3 points)</b> Find carrier amplitude and modulation index.</p><p><b>(b) (3 points)</b> Write a mathematical signal using cosine phases that vanish at <i>t=0</i>.</p><p><b>(c) (3 points)</b> Find all positive spectral frequencies and their amplitudes.</p><p><b>(d) (3 points)</b> State whether simple envelope detection is expected to distort and justify the answer.</p>",
+   "section": "2"
   },
   {
    "id": "FRQ-06",
    "page": 15,
    "title": "AM sideband power ledger",
-   "prompt": "<p>A single-tone AM transmitter has unmodulated carrier power <i>P<sub>c</sub>=20.0 kW</i> and modulation index <i>m=0.60</i>.</p><p><b>(a) (3 points)</b> Derive each sideband power from its amplitude.</p><p><b>(b) (3 points)</b> Calculate each sideband power and total transmitted power.</p><p><b>(c) (3 points)</b> Find the fraction of total power in both sidebands.</p><p><b>(d) (3 points)</b> Repeat the fraction for <i>m=1</i> and explain one efficiency motivation for suppressed-carrier methods.</p>"
+   "prompt": "<p>A single-tone AM transmitter has unmodulated carrier power <i>P<sub>c</sub>=20.0 kW</i> and modulation index <i>m=0.60</i>.</p><p><b>(a) (3 points)</b> Derive each sideband power from its amplitude.</p><p><b>(b) (3 points)</b> Calculate each sideband power and total transmitted power.</p><p><b>(c) (3 points)</b> Find the fraction of total power in both sidebands.</p><p><b>(d) (3 points)</b> Repeat the fraction for <i>m=1</i> and explain one efficiency motivation for suppressed-carrier methods.</p>",
+   "section": "3"
   },
   {
    "id": "FRQ-07",
    "page": 15,
    "title": "Multitone bandwidth and channel overlap",
-   "prompt": "<p>A real message contains components from <i>0.30</i> to <i>6.0 kHz</i> and conventionally amplitude-modulates a <i>1.000 MHz</i> carrier. A second carrier is at <i>1.009 MHz</i>.</p><p><b>(a) (3 points)</b> State the first station's ideal positive-frequency occupied range.</p><p><b>(b) (3 points)</b> Estimate its total bandwidth.</p><p><b>(c) (3 points)</b> Determine whether the two stations can avoid overlap if they have identical message limits.</p><p><b>(d) (3 points)</b> Explain how single-sideband transmission changes the bandwidth conclusion and what the receiver must supply.</p>"
+   "prompt": "<p>A real message contains components from <i>0.30</i> to <i>6.0 kHz</i> and conventionally amplitude-modulates a <i>1.000 MHz</i> carrier. A second carrier is at <i>1.009 MHz</i>.</p><p><b>(a) (3 points)</b> State the first station's ideal positive-frequency occupied range.</p><p><b>(b) (3 points)</b> Estimate its total bandwidth.</p><p><b>(c) (3 points)</b> Determine whether the two stations can avoid overlap if they have identical message limits.</p><p><b>(d) (3 points)</b> Explain how single-sideband transmission changes the bandwidth conclusion and what the receiver must supply.</p>",
+   "section": "3"
   },
   {
    "id": "FRQ-08",
    "page": 16,
    "title": "Coherent demodulation",
-   "prompt": "<p>A suppressed-carrier signal is <i>s(t)=Mcosω<sub>m</sub>tcosω<sub>c</sub>t</i>. A receiver multiplies it by <i>2cosω<sub>c</sub>t</i> and low-pass filters.</p><p><b>(a) (3 points)</b> Expand the transmitted signal into sidebands.</p><p><b>(b) (3 points)</b> Expand the product formed in the receiver.</p><p><b>(c) (3 points)</b> Show what remains after an ideal low-pass filter.</p><p><b>(d) (3 points)</b> Predict qualitatively what a small local-oscillator frequency error does.</p>"
+   "prompt": "<p>A suppressed-carrier transmitter sends <span class=\"fl-inline\">s(t)=M\\cos(\\omega_mt)\\cos(\\omega_ct)</span> with <span class=\"fl-inline\">0&lt;\\omega_m\\ll\\omega_c</span>. A receiver multiplies by <span class=\"fl-inline\">2\\cos(\\omega_ct)</span> and applies a low-pass filter.</p><p><b>(a) (3 points)</b> Expand the transmitted signal into sidebands.</p><p><b>(b) (3 points)</b> Expand the product formed in the receiver.</p><p><b>(c) (3 points)</b> Show what remains after an ideal low-pass filter.</p><p><b>(d) (3 points)</b> Predict qualitatively what a small local-oscillator frequency error does.</p>",
+   "section": "3"
   },
   {
    "id": "FRQ-09",
