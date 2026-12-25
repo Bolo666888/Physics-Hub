@@ -342,7 +342,7 @@ Feynman.add('1-52', 'answers', {
  "MCQ-35": {
   "answer": "D",
   "page": 13,
-  "why": "<p>Spin is axial and remains unchanged under full inversion, while polar momentum reverses, so their projection changes sign.</p><p><b>Reasoning path:</b> Helicity divides the axial-polar projection by the positive momentum magnitude. The denominator is parity even, so it cannot cancel the sign reversal in the numerator. Thus parity interchanges positive and negative helicity states.</p><p><b>Transfer check:</b> Apply the polar and axial rules to the numerator and note that the denominator is positive.</p>",
+  "why": "<p>Under full inversion <span class=\"fl-inline\">\\mathbf S</span> is unchanged, <span class=\"fl-inline\">\\mathbf p</span> reverses and <span class=\"fl-inline\">|\\mathbf p|</span> stays positive for a moving particle. Thus</p><span class=\"fl-display\">h'=\\frac{\\mathbf S\\cdot(-\\mathbf p)}{|\\mathbf p|}=-h.</span><p>A spin parallel to the original momentum is antiparallel to the reflected one. Proper rotations would rotate both factors together and preserve the projection.</p>",
   "other": {
    "A": "<p>Helicity may be positive or negative depending on the state.</p>",
    "B": "<p>Spin is axial and does not reverse under full inversion.</p>",
@@ -352,7 +352,7 @@ Feynman.add('1-52', 'answers', {
  "MCQ-36": {
   "answer": "B",
   "page": 14,
-  "why": "<p>A sufficiently fast proper boost can reverse the observed momentum of a massive particle, whereas its spin projection need not reverse in the same way.</p><p><b>Reasoning path:</b> A massive particle travels below light speed, so a faster inertial observer can pass it. In a collinear comparison the momentum direction reverses while the spin projection need not, changing helicity. This overtaking argument is unavailable for an exactly massless particle.</p><p><b>Transfer check:</b> Imagine a boost along the particle's motion with speed greater than the particle's original speed.</p>",
+  "why": "<p>Consider a massive particle moving along <span class=\"fl-inline\">+z</span> at <span class=\"fl-inline\">v=0.60c</span> with spin pointing along <span class=\"fl-inline\">+z</span>. An observer moving along the same line at <span class=\"fl-inline\">u=0.80c</span> obtains</p><span class=\"fl-display\">v'=\\frac{v-u}{1-uv/c^2}=\\frac{-0.20c}{0.52}\\simeq-0.385c.</span><p>This collinear boost reverses momentum without rotating the spin axis. The projection onto the direction of travel changes sign. A massless particle moving at <span class=\"fl-inline\">c</span> cannot be overtaken by an inertial observer.</p>",
   "other": {
    "A": "<p>Massive particles can carry intrinsic spin.</p>",
    "C": "<p>Three-momentum is frame dependent.</p>",
@@ -362,7 +362,7 @@ Feynman.add('1-52', 'answers', {
  "MCQ-37": {
   "answer": "A",
   "page": 14,
-  "why": "<p>They coincide usefully in appropriate ultrarelativistic limits but are not interchangeable for general massive states.</p><p><b>Reasoning path:</b> Helicity is a state-dependent projection that refers explicitly to momentum. Chirality labels how a field component transforms in Lorentz theory and how weak interactions couple to it. Their useful ultrarelativistic correspondence does not erase these distinct definitions.</p><p><b>Transfer check:</b> State each definition before using the massless or ultrarelativistic approximation.</p>",
+  "why": "<p>Helicity asks whether spin points along or against momentum. Chirality separates a spinor into pieces that transform differently under Lorentz transformations. In Dirac notation the projectors are</p><span class=\"fl-display\">P_L=\\tfrac12(1-\\gamma^5),\\qquad P_R=\\tfrac12(1+\\gamma^5).</span><p>A massive particle of definite helicity generally has both chiral components. For a massless positive-energy particle spinor, the left-chiral component has negative helicity and the right-chiral one positive helicity. Replacing one definition by the other for all masses loses the distinction.</p>",
   "other": {
    "B": "<p>That fails for massive states and ignores their different definitions.</p>",
    "C": "<p>Chirality concerns Lorentz representation and weak coupling structure, not electric charge.</p>",
@@ -372,7 +372,7 @@ Feynman.add('1-52', 'answers', {
  "MCQ-38": {
   "answer": "C",
   "page": 14,
-  "why": "<p>Symmetry claims are domain specific; the weak interaction supplies parity-odd observables without erasing parity covariance from every other force.</p><p><b>Reasoning path:</b> One counterexample defeats a universal symmetry statement but does not rewrite unrelated interaction laws. The cobalt correlation and weak decays identify both the domain and a parity-odd observable. Ordinary electromagnetic mirror experiments remain parity covariant to excellent accuracy.</p><p><b>Transfer check:</b> Name the interaction and observable instead of making a universal mirror claim.</p>",
+  "why": "<p>Consider the electron momentum projected along a polarized nucleus's spin. Rotating the full experiment preserves the projection. Mirroring it reverses the projection. A preference for one sign in weak beta decay therefore violates parity while remaining compatible with rotational symmetry. Ordinary electromagnetic and strong processes obey parity to high accuracy, and energy balance is a separate test.</p>",
   "other": {
    "A": "<p>Many interactions and observables remain parity even.</p>",
    "B": "<p>A law can preserve proper rotations while violating reflection.</p>",
@@ -382,9 +382,9 @@ Feynman.add('1-52', 'answers', {
  "MCQ-39": {
   "answer": "D",
   "page": 15,
-  "why": "<p>Electric charge is only one quantum number; annihilation channels and other internal charges distinguish even neutral particles from antiparticles.</p><p><b>Reasoning path:</b> Opposite electric charge is a useful example, not the complete definition. Particle-antiparticle mapping reverses all relevant additive internal quantum numbers while preserving mass magnitude; a pair can annihilate into other allowed states while conserving the complete quantum-number ledger.</p><p><b>Transfer check:</b> Test the proposed definition on the electrically neutral neutron and antineutron.</p>",
+  "why": "<p>Compare a particle and its antiparticle at rest. Their rest energies agree, while additive internal quantum numbers such as electric charge and baryon number reverse. A neutron has zero electric charge and baryon number <span class=\"fl-inline\">+1</span>. Its antiparticle still has zero charge but has baryon number <span class=\"fl-inline\">-1</span>. Electric charge alone would miss the distinction.</p>",
   "other": {
-   "A": "<p>Antiparticles have positive inertial mass in standard physics.</p>",
+   "A": "<p>The mass is unchanged. A massive antiparticle has positive rest energy, just like its partner.</p>",
    "B": "<p>That pictorial shorthand is not the operational definition of an antiparticle.</p>",
    "C": "<p>Neutral particles can have distinct antiparticles, so charge alone is insufficient.</p>"
   }
@@ -392,17 +392,17 @@ Feynman.add('1-52', 'answers', {
  "MCQ-40": {
   "answer": "B",
   "page": 15,
-  "why": "<p>The anti relation reverses the relevant additive quantum numbers, allowing neutron-antineutron annihilation even though electric charge is zero for both.</p><p><b>Reasoning path:</b> Electrical neutrality says only that total charge is zero. Baryon number and internal quark content still distinguish neutron from antineutron. A neutron-antineutron pair can annihilate because their additive quantum numbers cancel, unlike an ordinary two-neutron pair.</p><p><b>Transfer check:</b> Check the baryon-number ledger for two neutrons versus a neutron-antineutron pair.</p>",
+  "why": "<p>Add the baryon numbers of each possible pair,</p><span class=\"fl-display\">B(nn)=1+1=2,\\qquad B(n\\bar n)=1-1=0.</span><p>A neutron and an antineutron can annihilate into mesons of total baryon number zero. A pair of neutrons cannot reach the same all-meson state through baryon-conserving strong interactions, even though both pairs are electrically neutral.</p>",
   "other": {
    "A": "<p>Their masses have the same positive value within CPT expectations.</p>",
    "C": "<p>Both exist in the same spacetime.</p>",
-   "D": "<p>Particle-antiparticle annihilation is precisely a defining physical distinction.</p>"
+   "D": "<p>Annihilation into mesons is allowed because the two baryon numbers cancel.</p>"
   }
  },
  "MCQ-41": {
   "answer": "C",
   "page": 15,
-  "why": "<p>Antiprotons and positrons have been combined into bound antiatoms, enabling direct matter-antimatter property comparisons.</p><p><b>Reasoning path:</b> The lecture correctly described antiatoms as allowed in principle but reflected the experimental status of its era. Modern antihydrogen production changes that historical status, not the symmetry reasoning: an antiproton and positron can form an electromagnetic bound state.</p><p><b>Transfer check:</b> Separate what was technologically unavailable in the 1960s from what the symmetry principle allowed.</p>",
+  "why": "<p>Replace the proton in a hydrogen atom by an antiproton and the electron by a positron. The product of their charges remains <span class=\"fl-inline\">(-e)(+e)=-e^2</span>, so the Coulomb interaction is attractive. That establishes the possibility of binding. Experiments have since produced, confined and measured antihydrogen, including its spectral lines.</p>",
   "other": {
    "A": "<p>Oppositely charged antiparticles attract and form corresponding bound states.</p>",
    "B": "<p>Neither conclusion follows from being antimatter.</p>",
@@ -412,7 +412,7 @@ Feynman.add('1-52', 'answers', {
  "MCQ-42": {
   "answer": "D",
   "page": 16,
-  "why": "<p>The two operations act on different structures and may be violated or preserved independently before their combination is considered.</p><p><b>Reasoning path:</b> Keep the operation labels separate. <i>P</i> reverses spatial orientation and polar vectors; <i>C</i> changes the particle species to its antiparticle and reverses appropriate internal charges. Neither definition can be substituted for the other.</p><p><b>Transfer check:</b> Write one example: electron to positron for <i>C</i>, and <b><i>r</i></b> to <i>-</i> <b><i>r</i></b> for <i>P</i>.</p>",
+  "why": "<p>An electron at position <span class=\"fl-inline\">\\mathbf r</span> makes the difference explicit. Charge conjugation gives a positron at the same position. Parity gives an electron at <span class=\"fl-inline\">-\\mathbf r</span>, with its polar momentum reversed. Applying both gives a positron at <span class=\"fl-inline\">-\\mathbf r</span>. These are three distinct comparisons.</p>",
   "other": {
    "A": "<p>That is the role of parity, not charge conjugation.</p>",
    "B": "<p>Charge conjugation is discrete and internal.</p>",

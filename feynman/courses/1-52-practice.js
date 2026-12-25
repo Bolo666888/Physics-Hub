@@ -411,13 +411,14 @@ Feynman.add('1-52', 'practice', {
   {
    "id": "MCQ-35",
    "page": 11,
-   "prompt": "<p>Under parity, helicity <i>h=</i> <b><i>S</i></b> <i>·</i> <b><i>p</i></b> <i>/|</i> <b><i>p</i></b> <i>|</i></p>",
+   "prompt": "<p>Under parity, what happens to helicity <span class=\"fl-inline\">h=\\mathbf S\\cdot\\mathbf p/|\\mathbf p|</span> for a particle with nonzero momentum?</p>",
    "choices": [
     "is always zero",
     "is unchanged because both factors reverse",
     "becomes a polar vector",
     "changes sign"
-   ]
+   ],
+   "section": "7"
   },
   {
    "id": "MCQ-36",
@@ -428,7 +429,8 @@ Feynman.add('1-52', 'practice', {
     "an observer can overtake the particle and reverse its momentum direction relative to spin",
     "all observers measure identical three-momentum",
     "parity is a continuous boost"
-   ]
+   ],
+   "section": "7"
   },
   {
    "id": "MCQ-37",
@@ -439,7 +441,8 @@ Feynman.add('1-52', 'practice', {
     "They are exact synonyms for every particle",
     "Chirality is ordinary electric charge",
     "Helicity is a spatial coordinate"
-   ]
+   ],
+   "section": "7"
   },
   {
    "id": "MCQ-38",
@@ -450,7 +453,8 @@ Feynman.add('1-52', 'practice', {
     "rotational invariance must also fail",
     "Parity is not an exact symmetry of weak interactions, although it remains excellent for ordinary strong and electromagnetic processes",
     "energy can never be conserved in beta decay"
-   ]
+   ],
+   "section": "7"
   },
   {
    "id": "MCQ-39",
@@ -461,7 +465,8 @@ Feynman.add('1-52', 'practice', {
     "motion backward in ordinary laboratory time",
     "opposite electric charge and nothing else",
     "the full particle-antiparticle correspondence, including equal mass and reversed additive internal quantum numbers"
-   ]
+   ],
+   "section": "8"
   },
   {
    "id": "MCQ-40",
@@ -472,7 +477,8 @@ Feynman.add('1-52', 'practice', {
     "opposite baryon number and corresponding reversed internal content",
     "different numbers of spatial dimensions",
     "no possible annihilation channel"
-   ]
+   ],
+   "section": "8"
   },
   {
    "id": "MCQ-41",
@@ -483,7 +489,8 @@ Feynman.add('1-52', 'practice', {
     "Antiatoms must have negative energy and fall upward",
     "Antihydrogen has now been produced and experimentally studied",
     "Only electrically neutral particles have antiparticles"
-   ]
+   ],
+   "section": "8"
   },
   {
    "id": "MCQ-42",
@@ -494,7 +501,8 @@ Feynman.add('1-52', 'practice', {
     "is a continuous time translation",
     "always leaves electric charge unchanged",
     "replaces particles with antiparticles rather than reversing spatial orientation"
-   ]
+   ],
+   "section": "8"
   },
   {
    "id": "MCQ-43",
