@@ -123,112 +123,122 @@ Feynman.add('2-06', 'practice', {
   {
    "id": "MCQ-11",
    "page": 6,
-   "prompt": "<p>How does the far potential of a nonzero dipole scale with radius?</p>",
+   "prompt": "<p>Far from an electric dipole, how does its potential relative to infinity scale with distance along a fixed direction having <span class=\"fl-inline\">\\mathbf p\\cdot\\hat{\\mathbf r}\\ne0</span>?</p>",
    "choices": [
-    "<i>1/r<sup>2</sup></i>",
-    "<i>1/r</i>",
-    "<i>1/r<sup>3</sup></i>",
+    "<span class=\"fl-inline\">1/r^2</span>",
+    "<span class=\"fl-inline\">1/r</span>",
+    "<span class=\"fl-inline\">1/r^3</span>",
     "It is constant."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-12",
    "page": 6,
-   "prompt": "<p>A student analyzing dipole potential scaling claims: '<i>1/r</i>' Which assessment is most precise?</p>",
+   "prompt": "<p>The potential on the positive axis of an ideal dipole is <span class=\"fl-inline\">18\\,\\mathrm V</span> at distance <span class=\"fl-inline\">r</span>, relative to infinity. What value occurs at <span class=\"fl-inline\">3r</span> on the same side?</p>",
    "choices": [
-    "The claim is fully correct; any difference is only a notation choice.",
-    "The claim fails because monopole cancellation leaves the first derivative of <i>1/r</i>, adding one inverse power",
-    "Changing the units would make the claim physically correct without changing its logic.",
-    "The claim becomes true for every static field, regardless of geometry or boundary data."
-   ]
+    "<span class=\"fl-inline\">6\\,\\mathrm V</span>",
+    "<span class=\"fl-inline\">2\\,\\mathrm V</span>",
+    "<span class=\"fl-inline\">18\\,\\mathrm V</span>",
+    "<span class=\"fl-inline\">2/3\\,\\mathrm V</span>"
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-13",
    "page": 6,
    "prompt": "<p>How does the far electric field of a dipole scale?</p>",
    "choices": [
-    "<i>1/r<sup>2</sup></i>",
-    "<i>1/r</i>",
-    "<i>r<sup>2</sup></i>",
-    "<i>1/r<sup>3</sup></i>"
-   ]
+    "<span class=\"fl-inline\">1/r^2</span>",
+    "<span class=\"fl-inline\">1/r</span>",
+    "<span class=\"fl-inline\">r^2</span>",
+    "<span class=\"fl-inline\">1/r^3</span>"
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-14",
    "page": 6,
-   "prompt": "<p>A student analyzing dipole field scaling claims: '<i>1/r<sup>2</sup></i>' Which assessment is most precise?</p>",
+   "prompt": "<p>At a fixed angle an ideal dipole gives a field magnitude of <span class=\"fl-inline\">24\\,\\mathrm{N/C}</span> at <span class=\"fl-inline\">r</span>. What is the magnitude at <span class=\"fl-inline\">2r</span>?</p>",
    "choices": [
-    "The claim is fully correct; any difference is only a notation choice.",
-    "Changing the units would make the claim physically correct without changing its logic.",
-    "The claim fails because one more spatial gradient of the dipole potential adds an inverse power",
-    "The claim becomes true for every static field, regardless of geometry or boundary data."
-   ]
+    "<span class=\"fl-inline\">12\\,\\mathrm{N/C}</span>",
+    "<span class=\"fl-inline\">6.0\\,\\mathrm{N/C}</span>",
+    "<span class=\"fl-inline\">3.0\\,\\mathrm{N/C}</span>",
+    "<span class=\"fl-inline\">1.5\\,\\mathrm{N/C}</span>"
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-15",
    "page": 6,
-   "prompt": "<p>What is the dipole field direction on its equatorial plane?</p>",
+   "prompt": "<p>What is the field direction of an ideal nonzero dipole at points in its equatorial plane away from the origin?</p>",
    "choices": [
-    "Parallel to <b><i>p</i></b>.",
-    "Opposite to <b><i>p</i></b>.",
+    "Parallel to <span class=\"fl-inline\">\\mathbf p</span>",
+    "Opposite to <span class=\"fl-inline\">\\mathbf p</span>",
     "Radially outward everywhere.",
     "Zero at every radius."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-16",
    "page": 7,
-   "prompt": "<p>A student analyzing dipole equator claims: 'Parallel to <b><i>p</i></b>.' Which assessment is most precise?</p>",
+   "prompt": "<p>A dipole has <span class=\"fl-inline\">+q</span> at <span class=\"fl-inline\">z=a</span> and <span class=\"fl-inline\">-q</span> at <span class=\"fl-inline\">z=-a</span>, with <span class=\"fl-inline\">a&gt;0</span>. Which way does its field point on the positive <span class=\"fl-inline\">x</span> axis?</p>",
    "choices": [
-    "The claim is fully correct; any difference is only a notation choice.",
-    "The claim fails because the projection term vanishes there and the remaining vector is <i>-</i> <b><i>p</i></b>",
-    "Changing the units would make the claim physically correct without changing its logic.",
-    "The claim becomes true for every static field, regardless of geometry or boundary data."
-   ]
+    "Along <span class=\"fl-inline\">+z</span>",
+    "Along <span class=\"fl-inline\">-z</span>",
+    "Along <span class=\"fl-inline\">+x</span>",
+    "Along <span class=\"fl-inline\">-x</span>"
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-17",
    "page": 7,
-   "prompt": "<p>At equal radius, how does axial dipole field magnitude compare with equatorial magnitude?</p>",
+   "prompt": "<p>At equal radius, how does an ideal dipole's axial field magnitude compare with its equatorial magnitude?</p>",
    "choices": [
     "It is half as large.",
     "They are equal.",
     "It is twice as large.",
     "The axial field is zero."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-18",
    "page": 7,
-   "prompt": "<p>A student analyzing dipole axis claims: 'It is half as large.' Which assessment is most precise?</p>",
+   "prompt": "<p>An ideal dipole's equatorial field at radius <span class=\"fl-inline\">r_e</span> has the same magnitude as its axial field at <span class=\"fl-inline\">r_a</span>. Which ratio follows?</p>",
    "choices": [
-    "The claim fails because the vector expression gives numerical coefficients two on the axis and one on the equator",
-    "The claim is fully correct; any difference is only a notation choice.",
-    "Changing the units would make the claim physically correct without changing its logic.",
-    "The claim becomes true for every static field, regardless of geometry or boundary data."
-   ]
+    "<span class=\"fl-inline\">r_a/r_e=\\sqrt[3]{2}</span>",
+    "<span class=\"fl-inline\">r_a/r_e=1/2</span>",
+    "<span class=\"fl-inline\">r_a/r_e=2</span>",
+    "<span class=\"fl-inline\">r_a/r_e=1/\\sqrt[3]{2}</span>"
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-19",
    "page": 7,
-   "prompt": "<p>What does <b><i>p</i></b> <i>·</i> <span class=\"fl-inline\">\\hat{\\mathbf{r}}</span> represent?</p>",
+   "prompt": "<p>What does <span class=\"fl-inline\">\\mathbf p\\cdot\\hat{\\mathbf r}</span> represent for an observation direction <span class=\"fl-inline\">\\hat{\\mathbf r}</span>?</p>",
    "choices": [
     "A vector perpendicular to both inputs.",
     "The cube of the radial unit vector.",
     "A derivative with respect to charge.",
-    "The scalar projection of <b><i>p</i></b> along the observation direction."
-   ]
+    "The scalar projection of <span class=\"fl-inline\">\\mathbf p</span> along the observation direction"
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-20",
    "page": 7,
-   "prompt": "<p>A student analyzing vector projection claims: 'A vector perpendicular to both inputs.' Which assessment is most precise?</p>",
+   "prompt": "<p>An observation direction makes an angle of <span class=\"fl-inline\">120^\\circ</span> with a dipole moment of magnitude <span class=\"fl-inline\">p</span>. Find the scalar <span class=\"fl-inline\">\\mathbf p\\cdot\\hat{\\mathbf r}</span>.</p>",
    "choices": [
-    "The claim is fully correct; any difference is only a notation choice.",
-    "The claim fails because a dot product is a scalar measuring directional alignment",
-    "Changing the units would make the claim physically correct without changing its logic.",
-    "The claim becomes true for every static field, regardless of geometry or boundary data."
-   ]
+    "<span class=\"fl-inline\">p/2</span>",
+    "<span class=\"fl-inline\">-p/2</span>",
+    "<span class=\"fl-inline\">\\sqrt3p/2</span>",
+    "<span class=\"fl-inline\">-p</span>"
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-21",

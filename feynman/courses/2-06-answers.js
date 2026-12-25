@@ -52,52 +52,52 @@ Feynman.add('2-06', 'answers', {
  "MCQ-11": {
   "answer": "A",
   "page": 9,
-  "why": "<p>Monopole cancellation leaves the first derivative of <i>1/r</i>, adding one inverse power.</p>"
+  "why": "<p>The opposite charges cancel the <span class=\"fl-inline\">1/r</span> term. The first surviving term is proportional to the separation times a derivative of <span class=\"fl-inline\">1/r</span>, so it scales as <span class=\"fl-inline\">1/r^2</span>. In vacuum,</p><span class=\"fl-display\">\\phi=\\frac{k\\,\\mathbf p\\cdot\\hat{\\mathbf r}}{r^2}.</span><p>On the equator the numerator vanishes. The question specifies a direction where it is nonzero.</p>"
  },
  "MCQ-12": {
   "answer": "B",
   "page": 9,
-  "why": "<p>The stated claim substitutes '<i>1/r</i>' for the valid conclusion '<i>1/r<sup>2</sup></i>.' monopole cancellation leaves the first derivative of <i>1/r</i>, adding one inverse power.</p>"
+  "why": "<p>For a fixed direction the dipole potential scales as <span class=\"fl-inline\">r^{-2}</span>. Increasing radius by a factor of three divides the potential by nine. A factor of three in the denominator alone would describe a nonzero net charge.</p>"
  },
  "MCQ-13": {
   "answer": "D",
   "page": 10,
-  "why": "<p>One more spatial gradient of the dipole potential adds an inverse power.</p>"
+  "why": "<p>Take the negative gradient of <span class=\"fl-inline\">kp\\cos\\theta/r^2</span>. The radial derivative gives one extra inverse power of <span class=\"fl-inline\">r</span>. The angular derivative also carries a factor <span class=\"fl-inline\">1/r</span> in the gradient. Both components therefore scale as <span class=\"fl-inline\">r^{-3}</span> at fixed angle.</p>"
  },
  "MCQ-14": {
   "answer": "C",
   "page": 10,
-  "why": "<p>The stated claim substitutes '<i>1/r<sup>2</sup></i>' for the valid conclusion '<i>1/r<sup>3</sup></i>.' one more spatial gradient of the dipole potential adds an inverse power.</p>"
+  "why": "<p>Doubling distance multiplies a dipole field by <span class=\"fl-inline\">2^{-3}=1/8</span>. The result is <span class=\"fl-inline\">3.0\\,\\mathrm{N/C}</span>. A prediction of <span class=\"fl-inline\">6.0\\,\\mathrm{N/C}</span> would use the inverse-square power that belongs to the dipole potential or the field of a net point charge.</p>"
  },
  "MCQ-15": {
   "answer": "B",
   "page": 11,
-  "why": "<p>The projection term vanishes there and the remaining vector is <i>-</i> <b><i>p</i></b>.</p>"
+  "why": "<p>The field of an ideal dipole at <span class=\"fl-inline\">r&gt;0</span> is</p><span class=\"fl-display\">\\mathbf E=\\frac{k}{r^3}\\left[3(\\mathbf p\\cdot\\hat{\\mathbf r})\\hat{\\mathbf r}-\\mathbf p\\right].</span><p>In the equatorial plane <span class=\"fl-inline\">\\mathbf p\\cdot\\hat{\\mathbf r}=0</span>. The remaining term <span class=\"fl-inline\">-k\\mathbf p/r^3</span> points opposite to the moment. The potential can vanish there while its normal derivative is nonzero.</p>"
  },
  "MCQ-16": {
   "answer": "B",
   "page": 11,
-  "why": "<p>The stated claim substitutes 'Parallel to <b><i>p</i></b>.' for the valid conclusion 'Opposite to <b><i>p</i></b>..' the projection term vanishes there and the remaining vector is <i>-</i> <b><i>p</i></b>.</p>"
+  "why": "<p>The moment points from the negative charge to the positive charge, along <span class=\"fl-inline\">+z</span>. At the equatorial observation point the horizontal field contributions cancel. The positive charge repels a positive probe downward, and the negative charge attracts it downward. Their <span class=\"fl-inline\">z</span> components add.</p>"
  },
  "MCQ-17": {
   "answer": "C",
   "page": 12,
-  "why": "<p>The vector expression gives numerical coefficients two on the axis and one on the equator.</p>"
+  "why": "<p>On the axis the projection term is <span class=\"fl-inline\">3\\mathbf p</span> on either side, and subtracting <span class=\"fl-inline\">\\mathbf p</span> leaves <span class=\"fl-inline\">2\\mathbf p</span>. On the equator the projection vanishes, leaving <span class=\"fl-inline\">-\\mathbf p</span>. The common factor <span class=\"fl-inline\">k/r^3</span> cancels from the ratio of magnitudes.</p>"
  },
  "MCQ-18": {
   "answer": "A",
   "page": 13,
-  "why": "<p>The stated claim substitutes 'It is half as large.' for the valid conclusion 'It is twice as large..' the vector expression gives numerical coefficients two on the axis and one on the equator.</p>"
+  "why": "<p>On the axis the magnitude is <span class=\"fl-inline\">2kp/r^3</span>. On the equator it is <span class=\"fl-inline\">kp/r^3</span>. To match the same reading on the axis, the factor of two must be compensated by a larger cube of distance. Solve <span class=\"fl-inline\">2/r_a^3=1/r_e^3</span>.</p>"
  },
  "MCQ-19": {
   "answer": "D",
   "page": 13,
-  "why": "<p>A dot product is a scalar measuring directional alignment.</p>"
+  "why": "<p>The dot product <span class=\"fl-inline\">\\mathbf p\\cdot\\hat{\\mathbf r}=p\\cos\\theta</span> is a signed scalar. It selects the part of the dipole moment along the observation direction. To obtain the vector projection, multiply this scalar by <span class=\"fl-inline\">\\hat{\\mathbf r}</span>. A cross product would give a perpendicular vector.</p>"
  },
  "MCQ-20": {
   "answer": "B",
   "page": 14,
-  "why": "<p>The stated claim substitutes 'A vector perpendicular to both inputs.' for the valid conclusion 'The scalar projection of <b><i>p</i></b> along the observation direction..' a dot product is a scalar measuring directional alignment.</p>"
+  "why": "<p>The projection is <span class=\"fl-inline\">p\\cos120^\\circ=-p/2</span>. It is negative because the angle is obtuse. This sign also makes the potential relative to infinity negative at that point. The cross product magnitude <span class=\"fl-inline\">p\\sin120^\\circ</span> answers a different question.</p>"
  },
  "MCQ-21": {
   "answer": "C",
