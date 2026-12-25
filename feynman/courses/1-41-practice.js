@@ -399,7 +399,7 @@ Feynman.add('1-41', 'practice', {
   {
    "id": "MCQ-37",
    "page": 11,
-   "prompt": "<p>The long-time one-dimensional equation <i>m(d²(x)/dt²)+ζ(d(x)/dt)=F</i> gives terminal drift speed</p>",
+   "prompt": "<p>The long-time one-dimensional equation <span class=\"fl-inline\">m\\ddot x+\\zeta\\dot x=F</span> gives terminal drift speed</p>",
    "choices": [
     "<i>F/ζ</i>.",
     "<i>ζ/F</i>.",

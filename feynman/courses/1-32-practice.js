@@ -632,7 +632,7 @@ Feynman.add('1-32', 'practice', {
    "id": "FRQ-14",
    "page": 21,
    "title": "Driven oscillator response",
-   "prompt": "<p>A bound charge obeys <i>m(d²(x)/dt²)+mγ(d(x)/dt)+mω<sub>0</sub><sup>2</sup>x=qE<sub>0</sub>cosω t</i>.</p><p><b>(a)</b> <b>[3 points]</b> Derive the complex steady displacement amplitude.</p><p><b>(b)</b> <b>[3 points]</b> Express acceleration-amplitude magnitude.</p><p><b>(c)</b> <b>[3 points]</b> Describe phase and magnitude far below, near, and far above resonance.</p><p><b>(d)</b> <b>[3 points]</b> Explain why real atomic scattering needs more than one classical undamped oscillator.</p>"
+   "prompt": "<p>A bound charge obeys <span class=\"fl-inline\">m\\ddot x+m\\gamma\\dot x+m\\omega_0^2x=qE_0\\cos\\omega t</span>.</p><p><b>(a)</b> <b>[3 points]</b> Derive the complex steady displacement amplitude.</p><p><b>(b)</b> <b>[3 points]</b> Express acceleration-amplitude magnitude.</p><p><b>(c)</b> <b>[3 points]</b> Describe phase and magnitude far below, near, and far above resonance.</p><p><b>(d)</b> <b>[3 points]</b> Explain why real atomic scattering needs more than one classical undamped oscillator.</p>"
   },
   {
    "id": "FRQ-15",

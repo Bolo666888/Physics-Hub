@@ -584,7 +584,7 @@ Feynman.add('1-28', 'practice', {
    "id": "FRQ-06",
    "page": 15,
    "title": "Derive the dipole field",
-   "prompt": "<p>A short dipole moment is</p><span class=\"fl-display\">\\mathbf p(t)=p_0\\cos(\\omega t)\\,\\hat{\\mathbf z}</span><p><b>(a) (3 points)</b> Starting from the accelerated-charge far-field rule, justify replacing coherent charge accelerations by <i>(d²(</i><b><i>p</i></b><i>)/dt²)</i>.</p><p><b>(b) (3 points)</b> Derive the peak far electric field as a function of <i>r,θ,p<sub>0</sub>,ω</i>.</p><p><b>(c) (3 points)</b> Derive the average intensity pattern and identify all distance and angular powers.</p><p><b>(d) (3 points)</b> Integrate over solid angle to obtain total radiated power, showing the angular integral.</p>"
+   "prompt": "<p>A short dipole moment is</p><span class=\"fl-display\">\\mathbf p(t)=p_0\\cos(\\omega t)\\,\\hat{\\mathbf z}</span><p><b>(a) (3 points)</b> Starting from the accelerated-charge far-field rule, justify replacing coherent charge accelerations by <span class=\"fl-inline\">\\ddot{\\mathbf p}</span>.</p><p><b>(b) (3 points)</b> Derive the peak far electric field as a function of <i>r,θ,p<sub>0</sub>,ω</i>.</p><p><b>(c) (3 points)</b> Derive the average intensity pattern and identify all distance and angular powers.</p><p><b>(d) (3 points)</b> Integrate over solid angle to obtain total radiated power, showing the angular integral.</p>"
   },
   {
    "id": "FRQ-07",

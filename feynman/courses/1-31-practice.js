@@ -80,7 +80,7 @@ Feynman.add('1-31', 'practice', {
   {
    "id": "MCQ-08",
    "page": 5,
-   "prompt": "<p>For <i>m((d²(x)/dt²)+ω<sub>0</sub><sup>2</sup>x)=q<sub>e</sub>E<sub>0</sub>e<sup>iω t</sup></i>, the steady displacement amplitude away from resonance is</p>",
+   "prompt": "<p>For <span class=\"fl-inline\">m(\\ddot x+\\omega_0^2 x)=q_e E_0 e^{i\\omega t}</span>, the steady displacement amplitude away from resonance is</p>",
    "choices": [
     "<i>q<sub>e</sub>E<sub>0</sub>/[m(ω<sub>0</sub><sup>2</sup>-ω<sup>2</sup>)]</i>",
     "<i>q<sub>e</sub>E<sub>0</sub>/[m(ω<sub>0</sub>-ω)]</i>",
@@ -567,7 +567,7 @@ Feynman.add('1-31', 'practice', {
    "id": "FRQ-03",
    "page": 15,
    "title": "Driven bound electron",
-   "prompt": "<p>An electron is modeled by <i>m((d²(x)/dt²)+ω<sub>0</sub><sup>2</sup>x)=q<sub>e</sub>E<sub>0</sub>e<sup>iω t</sup></i>.</p><p><b>(a) (3 points)</b> Derive the steady displacement amplitude <i>x<sub>0</sub></i>.</p><p><b>(b) (3 points)</b> Derive the induced dipole polarizability <i>α<sub>p</sub>=p/E</i>.</p><p><b>(c) (3 points)</b> Compare the response sign below and above resonance and interpret the phase change.</p><p><b>(d) (3 points)</b> Add damping to the equation and explain why the undamped resonance divergence is unphysical.</p>"
+   "prompt": "<p>An electron is modeled by <span class=\"fl-inline\">m(\\ddot x+\\omega_0^2 x)=q_e E_0 e^{i\\omega t}</span>.</p><p><b>(a) (3 points)</b> Derive the steady displacement amplitude <i>x<sub>0</sub></i>.</p><p><b>(b) (3 points)</b> Derive the induced dipole polarizability <i>α<sub>p</sub>=p/E</i>.</p><p><b>(c) (3 points)</b> Compare the response sign below and above resonance and interpret the phase change.</p><p><b>(d) (3 points)</b> Add damping to the equation and explain why the undamped resonance divergence is unphysical.</p>"
   },
   {
    "id": "FRQ-04",
