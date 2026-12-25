@@ -62,32 +62,62 @@ Feynman.add('3-03', 'answers', {
  "MCQ-07": {
   "answer": "D",
   "page": 7,
-  "why": "<p>Both geometric routes remain possible, but their complex contributions cancel for that complete detector event. In this item, that rule applies to The two-slit interference pattern because the complete event and the stated apparatus condition match the model rather than a different measurement arrangement.</p><p>Closing one slit removes the cross term and leaves its diffraction pattern. Equal balanced paths allow unit visibility; path imbalance or <i>|γ|&lt;1</i> reduces it. Increasing <i>L</i> or <i>λ</i> increases spacing; increasing <i>d</i> decreases spacing. Total normalized probability remains one after the full aperture propagation is normalized.</p>"
+  "why": "<p>For two amplitudes <span class=\"fl-inline\">a_1e^{i\\theta}</span> and <span class=\"fl-inline\">a_2e^{i(\\theta+\\pi)}</span> the sum is <span class=\"fl-inline\">(a_1-a_2)e^{i\\theta}</span>. The probability is therefore <span class=\"fl-inline\">(a_1-a_2)^2</span>. Nearly equal magnitudes give very few counts even where the separate path probabilities are appreciable.</p>",
+  "other": {
+   "A": "<p>Nonzero one-slit counts establish that both routes can contribute at that point.</p>",
+   "B": "<p>Each one-route probability is nonnegative. The signed contribution comes from interference.</p>",
+   "C": "<p>Orthogonal records would remove the very cross term needed for destructive cancellation.</p>"
+  }
  },
  "MCQ-08": {
   "answer": "B",
   "page": 8,
-  "why": "<p>The relation follows from the section's declared preparation and reasoning: Write <i>φ<sub>j</sub>=√(P<sub>j</sub>)</i><span class=\"fl-inline\">e^{i\\theta_j}</span> and expand the absolute square. The phase difference follows from path difference <i>r<sub>2</sub>-r<sub>1</sub>≈ dx/L</i>, so adjacent maxima occur when <i>δ</i> changes by <i>2π</i>. For equal narrow-slit contributions the interference factor is proportional to <i>cos<sup>2</sup>(π dx/(λ L))</i>. A rectangular slit of width <i>a</i> multiplies this by an envelope proportional to <i>[sinβ/β]<sup>2</sup></i>, with <i>β=π ax/(λ L)</i>. A complex coherence factor <i>γ</i> multiplies the cross term in a partially coherent source. In this item, that rule applies to The two-slit interference pattern because the complete event and the stated apparatus condition match the model rather than a different measurement arrangement.</p><p>Closing one slit removes the cross term and leaves its diffraction pattern. Equal balanced paths allow unit visibility; path imbalance or <i>|γ|&lt;1</i> reduces it. Increasing <i>L</i> or <i>λ</i> increases spacing; increasing <i>d</i> decreases spacing. Total normalized probability remains one after the full aperture propagation is normalized.</p>"
+  "why": "<p>Express each path amplitude as <span class=\"fl-inline\">\\sqrt{P_j}e^{i\\theta_j}</span>. The two mixed products in the absolute square are complex conjugates. Their sum gives</p><span class=\"fl-display\">P=P_1+P_2+2\\sqrt{P_1P_2}\\cos(\\theta_2-\\theta_1).</span><p>For <span class=\"fl-inline\">P_1=P_2</span> and opposite phases the probability vanishes, checking the sign and factor of two.</p>",
+  "other": {
+   "A": "<p>The mixed term multiplies two amplitudes, each of magnitude <span class=\"fl-inline\">\\sqrt{P_j}</span>.</p>",
+   "C": "<p>The real part of the conjugate pair selects cosine and gives maximal reinforcement at zero phase.</p>",
+   "D": "<p>The proposed term cannot become negative and would remain nonzero in some one-slit limits.</p>"
+  }
  },
  "MCQ-09": {
   "answer": "B",
   "page": 9,
-  "why": "<p>Write <i>φ<sub>j</sub>=√(P<sub>j</sub>)</i><span class=\"fl-inline\">e^{i\\theta_j}</span> and expand the absolute square. The phase difference follows from path difference <i>r<sub>2</sub>-r<sub>1</sub>≈ dx/L</i>, so adjacent maxima occur when <i>δ</i> changes by <i>2π</i>. For equal narrow-slit contributions the interference factor is proportional to <i>cos<sup>2</sup>(π dx/(λ L))</i>. A rectangular slit of width <i>a</i> multiplies this by an envelope proportional to <i>[sinβ/β]<sup>2</sup></i>, with <i>β=π ax/(λ L)</i>. A complex coherence factor <i>γ</i> multiplies the cross term in a partially coherent source. In this item, that rule applies to The two-slit interference pattern because the complete event and the stated apparatus condition match the model rather than a different measurement arrangement.</p><p>Closing one slit removes the cross term and leaves its diffraction pattern. Equal balanced paths allow unit visibility; path imbalance or <i>|γ|&lt;1</i> reduces it. Increasing <i>L</i> or <i>λ</i> increases spacing; increasing <i>d</i> decreases spacing. Total normalized probability remains one after the full aperture propagation is normalized.</p>"
+  "why": "<p>The far-field path difference is <span class=\"fl-inline\">d\\sin\\theta\\simeq dx/L</span>. Consecutive bright fringes differ by one wavelength of path difference, so</p><span class=\"fl-display\">\\frac{d\\,\\Delta x}{L}\\simeq\\lambda,\\qquad \\Delta x\\simeq\\frac{\\lambda L}{d}.</span><p>Increasing the opening separation makes the path difference vary more rapidly across the screen and brings the fringes closer.</p>",
+  "other": {
+   "A": "<p>This would make the pattern shrink when the screen is moved farther away.</p>",
+   "C": "<p>The phase difference between adjacent maxima is already <span class=\"fl-inline\">2\\pi</span>, corresponding to one wavelength.</p>",
+   "D": "<p>Longer wavelength makes the spacing larger. The proposed expression has the opposite dependence.</p>"
+  }
  },
  "MCQ-10": {
   "answer": "C",
   "page": 10,
-  "why": "<p>The checks test the result independently of its derivation: Closing one slit removes the cross term and leaves its diffraction pattern. Equal balanced paths allow unit visibility; path imbalance or <i>|γ|&lt;1</i> reduces it. Increasing <i>L</i> or <i>λ</i> increases spacing; increasing <i>d</i> decreases spacing. Total normalized probability remains one after the full aperture propagation is normalized. In this item, that rule applies to The two-slit interference pattern because the complete event and the stated apparatus condition match the model rather than a different measurement arrangement.</p><p>Closing one slit removes the cross term and leaves its diffraction pattern. Equal balanced paths allow unit visibility; path imbalance or <i>|γ|&lt;1</i> reduces it. Increasing <i>L</i> or <i>λ</i> increases spacing; increasing <i>d</i> decreases spacing. Total normalized probability remains one after the full aperture propagation is normalized.</p>"
+  "why": "<p>For identical slits with single-slit amplitude <span class=\"fl-inline\">F(\\theta)</span> and center phase difference <span class=\"fl-inline\">\\delta</span>, the intensity is</p><span class=\"fl-display\">|F(1+e^{i\\delta})|^2=4|F|^2\\cos^2(\\delta/2).</span><p>Closing one slit leaves <span class=\"fl-inline\">|F|^2</span>. A zero of the single-slit envelope suppresses even a maximum of the two-slit factor.</p>",
+  "other": {
+   "A": "<p>The remaining slit still transmits a wave through a finite aperture.</p>",
+   "B": "<p>Taking away one amplitude eliminates the cross term that generated those fine fringes.</p>",
+   "D": "<p>Different points in one finite opening can still interfere, producing angular structure.</p>"
+  }
  },
  "MCQ-11": {
   "answer": "C",
   "page": 11,
-  "why": "<p>The model was derived under stated assumptions and stops at this boundary: The stated formulas assume far-field, scalar, monochromatic, stable geometry, and detector resolution finer than the fringes. Near-field Fresnel diffraction, vector polarization, finite source extent, path records, and detector convolution require refinements. In this item, that rule applies to The two-slit interference pattern because the complete event and the stated apparatus condition match the model rather than a different measurement arrangement.</p><p>Closing one slit removes the cross term and leaves its diffraction pattern. Equal balanced paths allow unit visibility; path imbalance or <i>|γ|&lt;1</i> reduces it. Increasing <i>L</i> or <i>λ</i> increases spacing; increasing <i>d</i> decreases spacing. Total normalized probability remains one after the full aperture propagation is normalized.</p>"
+  "why": "<p>For stationary fields with mean intensities <span class=\"fl-inline\">I_j</span>, write <span class=\"fl-inline\">\\langle h_1^* h_2\\rangle=\\gamma\\sqrt{I_1I_2}</span>. A phase scan then gives</p><span class=\"fl-display\">\\mathcal V=\\frac{2|\\gamma|\\sqrt{I_1I_2}}{I_1+I_2}.</span><p>Equal intensities give <span class=\"fl-inline\">\\mathcal V=|\\gamma|</span>. A finite source can average out part of the cross term without eliminating either one-route intensity.</p>",
+  "other": {
+   "A": "<p>A common rescaling cancels out of the visibility ratio and misses the contrast loss.</p>",
+   "B": "<p>The loss of coherence comes from the distribution of phases and need not change the slit positions.</p>",
+   "D": "<p>Equal arm intensities maximize the possible contrast, but they cannot compensate for an incoherent source.</p>"
+  }
  },
  "MCQ-12": {
   "answer": "B",
   "page": 11,
-  "why": "<p>Each photon outcome defines a different complete final state; amplitudes interfere within one record channel, while mutually exclusive record-channel probabilities add. In this item, that rule applies to The two-slit interference pattern because the complete event and the stated apparatus condition match the model rather than a different measurement arrangement.</p><p>Closing one slit removes the cross term and leaves its diffraction pattern. Equal balanced paths allow unit visibility; path imbalance or <i>|γ|&lt;1</i> reduces it. Increasing <i>L</i> or <i>λ</i> increases spacing; increasing <i>d</i> decreases spacing. Total normalized probability remains one after the full aperture propagation is normalized.</p>"
+  "why": "<p>If the two photon outcomes have electron amplitudes <span class=\"fl-inline\">u_A=a\\phi_1+b\\phi_2</span> and <span class=\"fl-inline\">u_B=b\\phi_1+a\\phi_2</span>, the joint state at the screen is <span class=\"fl-inline\">u_A|A\\rangle+u_B|B\\rangle</span>. Orthogonality gives</p><span class=\"fl-display\">P(x)=|u_A|^2+|u_B|^2.</span><p>Each absolute square may still contain interference between slit contributions leading to that same photon record.</p>",
+  "other": {
+   "A": "<p>This would add an interference term between orthogonal final records.</p>",
+   "C": "<p>The photon need not produce both mutually exclusive outcomes.</p>",
+   "D": "<p>The extra term <span class=\"fl-inline\">2|u_Au_B|</span> would imply constructive interference between distinct records.</p>"
+  }
  },
  "MCQ-13": {
   "answer": "B",

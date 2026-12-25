@@ -75,68 +75,74 @@ Feynman.add('3-03', 'practice', {
   {
    "id": "MCQ-07",
    "page": 6,
-   "prompt": "<p>At a dark two-slit fringe, both slit-to-screen routes are geometrically allowed. Why is the event probability nevertheless small?</p>",
+   "prompt": "<p>At a dark two-slit fringe both single-slit amplitudes are appreciable and nearly equal in magnitude. Why is the both-open count probability small?</p>",
    "choices": [
-    "The screen point is unreachable from either slit, so both one-path amplitudes vanish there separately, for the complete recorded event in this run.",
-    "Electrons collide near that screen point and are mechanically deflected away from the dark band, under the stated preparation and detector settings.",
-    "A hidden slit label distinguishes the two routes, but ignoring that physical record restores perfect cancellation automatically.",
-    "At a dark fringe the route amplitudes differ by phase <i>π</i>, so <i>φ<sub>1</sub>+φ<sub>2</sub>≈0</i> and its absolute square is small."
-   ]
+    "The particle must be unable to reach the point from either slit.",
+    "Each slit supplies a negative probability.",
+    "The apparatus records the two paths perfectly.",
+    "The two amplitudes almost cancel because their relative phase is near <span class=\"fl-inline\">\\pi</span>."
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-08",
    "page": 6,
-   "prompt": "<p>Two slit amplitudes have one-path probabilities <i>P<sub>1</sub></i> and <i>P<sub>2</sub></i> and relative phase <i>δ</i>. Which probability contains the correct cross term?</p>",
+   "prompt": "<p>For coherent slit contributions with squared magnitudes <span class=\"fl-inline\">P_1,P_2</span> and relative phase <span class=\"fl-inline\">\\delta</span>, which term must be added to <span class=\"fl-inline\">P_1+P_2</span>?</p>",
    "choices": [
-    "For The two-slit interference pattern, square each route separately, add those probabilities, and attach an arbitrary phase only after the addition.",
-    "<i>P(x)=|φ<sub>1</sub>(x)+φ<sub>2</sub>(x)|<sup>2</sup>=P<sub>1</sub>+P<sub>2</sub>+2√(P<sub>1</sub>P<sub>2</sub>)cosδ(x), Δ x≈(λ L)/(d)</i>",
-    "Treat every relative phase in The two-slit interference pattern as one unobservable global phase and delete all cross terms from the prediction.",
-    "Replace the prepared The two-slit interference pattern state by simultaneous sharp classical values for every quantity, regardless of the apparatus, within the approximation named in the question."
-   ]
+    "<span class=\"fl-inline\">2P_1P_2\\cos\\delta</span>",
+    "<span class=\"fl-inline\">2\\sqrt{P_1P_2}\\cos\\delta</span>",
+    "<span class=\"fl-inline\">2\\sqrt{P_1P_2}\\sin\\delta</span>",
+    "<span class=\"fl-inline\">(P_1+P_2)\\cos^2\\delta</span>"
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-09",
    "page": 6,
-   "prompt": "<p>For slit separation <i>d</i> and distant screen <i>L</i>, how does the path difference lead to the adjacent-fringe spacing?</p>",
+   "prompt": "<p>Two slits are separated by <span class=\"fl-inline\">d</span> and a distant screen is <span class=\"fl-inline\">L</span> away. What is the adjacent bright-fringe spacing near the axis for wavelength <span class=\"fl-inline\">\\lambda</span>?</p>",
    "choices": [
-    "In The two-slit interference pattern, convert every branch to a probability before deciding whether the apparatus leaves the alternatives distinguishable.",
-    "Write <i>φ<sub>j</sub>=√(P<sub>j</sub>)</i><span class=\"fl-inline\">e^{i\\theta_j}</span> and expand the absolute square, under the stated preparation and detector settings.",
-    "Delete the complex conjugate in the The two-slit interference pattern absolute square so that no two phase signs can cancel.",
-    "Infer the unmeasured The two-slit interference pattern result from the outcome a different, incompatible apparatus would have recorded."
-   ]
+    "<span class=\"fl-inline\">\\lambda d/L</span>",
+    "<span class=\"fl-inline\">\\lambda L/d</span>",
+    "<span class=\"fl-inline\">2\\lambda L/d</span>",
+    "<span class=\"fl-inline\">dL/\\lambda</span>"
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-10",
    "page": 7,
-   "prompt": "<p>Finite slit width adds a broad diffraction envelope around narrow two-slit fringes. Which check distinguishes multiplication by an envelope from addition of two intensities?</p>",
+   "prompt": "<p>With two identical finite slits, what does blocking one opening reveal about the broad diffraction envelope and the fine interference fringes?</p>",
    "choices": [
-    "Accept a negative final probability in The two-slit interference pattern whenever one interference contribution is negative, within the approximation named in the question.",
-    "Require a common phase multiplying the full The two-slit interference pattern state to change the detector count, for the complete recorded event in this run.",
-    "Closing one slit removes the cross term and leaves its diffraction pattern, for this experiment's declared coherent alternatives.",
-    "Validate the The two-slit interference pattern expression by algebraic complexity alone, without using this physical check: Closing one slit removes the cross term and leaves its diffraction pattern."
-   ]
+    "Both patterns disappear at every angle.",
+    "The narrow fringes remain with half their old intensity.",
+    "The narrow two-slit fringes disappear while the single-slit diffraction pattern remains.",
+    "The remaining slit produces a spatially uniform intensity at every angle."
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-11",
    "page": 7,
-   "prompt": "<p>A source has finite spatial extent and path coherence <i>|γ|&lt;1</i>. Which element of the ideal model must be changed before predicting visibility?</p>",
+   "prompt": "<p>A source has finite spatial extent and normalized mutual coherence <span class=\"fl-inline\">|\\gamma|&lt;1</span> between the slits. What changes in the ideal two-slit calculation?</p>",
    "choices": [
-    "Treat the The two-slit interference pattern formula as exact for every energy, coupling, environment, and detector even beyond this boundary: The stated formulas assume far-field, scalar, monochromatic, stable geometry.",
-    "Attribute any failure of the The two-slit interference pattern approximation to consciousness instead of modelling the omitted physical coupling, under the stated preparation and detector settings.",
-    "The stated formulas assume far-field, scalar, monochromatic, stable geometry, and detector resolution finer than the fringes, within the approximation named in the question.",
-    "Ignore normalization and detector response once a quantum-looking symbol appears in the The two-slit interference pattern calculation, for this experiment's declared coherent alternatives."
-   ]
+    "Multiply every intensity by <span class=\"fl-inline\">|\\gamma|</span> but keep the same visibility.",
+    "Replace the slit separation by <span class=\"fl-inline\">|\\gamma|d</span>.",
+    "Include the complex coherence factor in the interference term.",
+    "Keep unit visibility whenever the separate slit intensities agree."
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-12",
    "page": 7,
-   "prompt": "<p>Photon outcomes <i>A</i> and <i>B</i> are distinct final records but their values are ignored. Should their amplitudes or their probabilities be combined in the unsorted electron histogram?</p>",
+   "prompt": "<p>Distinct orthogonal photon outcomes <span class=\"fl-inline\">A,B</span> have electron amplitudes <span class=\"fl-inline\">u_A(x),u_B(x)</span> at the same screen point. Which expression gives the unsorted electron density?</p>",
    "choices": [
-    "Add all four photon-conditioned amplitudes first and square one sum because ignoring a record makes its physical states identical, under the stated preparation and detector settings.",
-    "Add probabilities for the distinct photon records: <i>P(x)=|aφ<sub>1</sub>+bφ<sub>2</sub>|<sup>2</sup>+|bφ<sub>1</sub>+aφ<sub>2</sub>|<sup>2</sup></i>, even when the record values are ignored.",
-    "Add only the one-slit probabilities <i>|φ<sub>1</sub>|<sup>2</sup>+|φ<sub>2</sub>|<sup>2</sup></i>, discarding interference inside each photon channel regardless of <i>a</i> and <i>b</i>, for this experiment's declared coherent alternatives.",
-    "Select whichever photon outcome is more likely and discard the other channel before normalizing the electron histogram, within the approximation named in the question."
-   ]
+    "<span class=\"fl-inline\">|u_A+u_B|^2</span>",
+    "<span class=\"fl-inline\">|u_A|^2+|u_B|^2</span>",
+    "<span class=\"fl-inline\">|u_Au_B|^2</span>",
+    "<span class=\"fl-inline\">(|u_A|+|u_B|)^2</span>"
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-13",
