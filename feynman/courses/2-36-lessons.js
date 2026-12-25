@@ -345,22 +345,22 @@ Feynman.add('2-36', 'lessons', [
     "kind": "example"
    },
    {
-    "body": "<p><b>Problem.</b> A circuit has total reluctance <i>4.0×10<sup>6</sup> A/Wb</i> and <i>N<sub>t</sub>I=1200 A</i>. Find flux.</p><p><b>Plan.</b> Use the linear magnetic-circuit analogy.</p><p><b>Solution.</b> <i>Φ=N<sub>t</sub>I/R=3.0×10<sup>−4</sup> Wb</i>.</p><p><b>Interpretation.</b> Reluctance summarizes core and gap drops only within the assumed linear leakage-free model.</p><p><b>Verification.</b> Ampere-turns divided by amperes per weber gives webers.</p><p><b>Extension.</b> The gap field is <i>B=Φ/A</i> for a known effective area.</p>",
+    "body": "<p><b>Problem.</b> A magnetic circuit has total reluctance <span class=\"fl-inline\">4.0\\times10^6\\,\\mathrm{A/Wb}</span> and winding drive <span class=\"fl-inline\">N_tI=1200\\,\\mathrm A</span>. Find its flux and the field for a specified gap area.</p><p><b>Solution.</b> Assume a linear single path with negligible leakage. The sum of the core and gap drops is <span class=\"fl-inline\">\\mathcal R\\Phi</span>, so</p><span class=\"fl-display\">\\Phi=\\frac{N_tI}{\\mathcal R}=\\frac{1200}{4.0\\times10^6}\\,\\mathrm{Wb}=3.0\\times10^{-4}\\,\\mathrm{Wb}.</span><p><b>Check.</b> The mean gap field is <span class=\"fl-inline\">B=\\Phi/A</span>. For example, if the effective area is <span class=\"fl-inline\">5.0\\times10^{-4}\\,\\mathrm{m^2}</span>, the result is <span class=\"fl-inline\">0.60\\,\\mathrm T</span>.</p>",
     "heading": "Worked Example 9 - Magnetic-circuit flux",
     "kind": "example"
    },
    {
-    "body": "<p><b>Problem.</b> A uniform gap has <i>B=0.80 T</i> over <i>A=3.0×10<sup>−4</sup> m<sup>2</sup></i>. Estimate attraction.</p><p><b>Plan.</b> Multiply magnetic pressure by area.</p><p><b>Solution.</b> <i>F≈ B<sup>2</sup>A/(2μ<sub>0</sub>)≈76 N</i>.</p><p><b>Interpretation.</b> Force depends on field squared and is insensitive to current polarity.</p><p><b>Verification.</b> The magnetic pressure is about <i>2.55×10<sup>5</sup> Pa</i>.</p><p><b>Extension.</b> Fringing changes the effective area.</p>",
+    "body": "<p><b>Problem.</b> A uniform gap field <span class=\"fl-inline\">B=0.80\\,\\mathrm T</span> is normal to a pole face of area <span class=\"fl-inline\">3.0\\times10^{-4}\\,\\mathrm{m^2}</span>. Estimate the attraction.</p><p><b>Solution.</b> For this normal field the Maxwell pressure equals the gap energy density. Multiply by the face area.</p><span class=\"fl-display\">p=\\frac{B^2}{2\\mu_0}\\simeq2.55\\times10^5\\,\\mathrm{Pa},\\qquad F=pA\\simeq76\\,\\mathrm N.</span><p>The force tends to close the gap. Reversing the field leaves <span class=\"fl-inline\">B^2</span> unchanged.</p><p><b>Check.</b> Doubling the field at fixed geometry quadruples the ideal force. With significant fringing, the field varies over the face and the stress must be integrated using the local field.</p>",
     "heading": "Worked Example 10 - Gap force",
     "kind": "example"
    },
    {
-    "body": "<p><b>Problem.</b> Above <i>T<sub>C</sub>=600 K</i>, a material has <i>χ=C/(T-T<sub>C</sub>)</i>. Compare susceptibility at <i>700 K</i> and <i>800 K</i>.</p><p><b>Plan.</b> Take the ratio of temperature offsets.</p><p><b>Solution.</b> <i>χ(700)/χ(800)=(800-600)/(700-600)=2</i>.</p><p><b>Interpretation.</b> Interactions shift the divergence scale away from absolute zero.</p><p><b>Verification.</b> The closer temperature has the larger susceptibility.</p><p><b>Extension.</b> Very near the transition, mean-field critical behavior is only approximate.</p>",
+    "body": "<p><b>Problem.</b> A material above <span class=\"fl-inline\">T_C=600\\,\\mathrm K</span> obeys <span class=\"fl-inline\">\\chi=C/(T-T_C)</span>. Compare the susceptibilities at 700 and 800 kelvin.</p><p><b>Solution.</b> The two temperatures lie 100 and 200 kelvin above the transition. The same Curie constant appears in both measurements.</p><span class=\"fl-display\">\\frac{\\chi(700\\,\\mathrm K)}{\\chi(800\\,\\mathrm K)}=\\frac{800-600}{700-600}=2.</span><p><b>Check.</b> The value closer to <span class=\"fl-inline\">T_C</span> is larger. A simple <span class=\"fl-inline\">C/T</span> law would give only <span class=\"fl-inline\">8/7</span>. Very close to the transition, fluctuations can limit the accuracy of the mean-field prediction.</p>",
     "heading": "Worked Example 11 - Curie-Weiss ratio",
     "kind": "example"
    },
    {
-    "body": "<p><b>Problem.</b> At zero applied field the dimensionless equation is <i>m=tanh(am)</i>. Determine when a nonzero solution can appear.</p><p><b>Plan.</b> Compare slopes at the origin.</p><p><b>Solution.</b> The left side has slope one and the right side has slope <i>a</i>; nonzero symmetry-related stable solutions emerge when <i>a&gt;1</i>.</p><p><b>Interpretation.</b> The critical point is a loss of stability of the zero-order state.</p><p><b>Verification.</b> For <i>a&lt;1</i>, the two curves meet only at zero.</p><p><b>Extension.</b> A small applied field breaks the plus-minus symmetry.</p>",
+    "body": "<p><b>Problem.</b> At zero applied field, when can <span class=\"fl-inline\">m=\\tanh(am)</span> have nonzero solutions for positive <span class=\"fl-inline\">a</span>?</p><p><b>Solution.</b> The right side has slope <span class=\"fl-inline\">a</span> at zero. For <span class=\"fl-inline\">0&lt;a\\le1</span> and <span class=\"fl-inline\">m&gt;0</span>, <span class=\"fl-inline\">\\tanh(am)&lt;am\\le m</span>, so the only fixed point is zero. For <span class=\"fl-inline\">a&gt;1</span> the curve starts above the line and lies below it at <span class=\"fl-inline\">m=1</span>. It crosses once at positive <span class=\"fl-inline\">m</span> and, by odd symmetry, once at negative <span class=\"fl-inline\">m</span>.</p><p><b>Near onset.</b> Expand <span class=\"fl-inline\">\\tanh(am)</span> through the cubic term and divide by a nonzero <span class=\"fl-inline\">m</span>.</p><span class=\"fl-display\">1\\simeq a-\\frac{a^3m^2}{3},\\qquad m\\simeq\\pm\\sqrt{\\frac{3(a-1)}{a^3}}.</span><p>The zero solution loses stability as the two ordered solutions emerge. An applied field adds a bias inside the hyperbolic tangent and favors one sign.</p>",
     "heading": "Worked Example 12 - Mean-field stability threshold",
     "kind": "example"
    },
@@ -392,25 +392,25 @@ Feynman.add('2-36', 'lessons', [
     "body": "<p><b>Question.</b> Why can a short air gap dominate an electromagnet?</p>",
     "heading": "Concept Check 5",
     "kind": "check",
-    "answer": "<p><b>Answer.</b> Air has far lower permeability than the core, so the gap requires a large <i>H=B/μ<sub>0</sub></i> and consumes most of the available ampere-turns.</p>"
+    "answer": "<p><b>Answer.</b> At a common flux density, the gap needs <span class=\"fl-inline\">H_g=B/\\mu_0</span>, whereas a high-permeability core needs much less <span class=\"fl-inline\">H</span>. The gap dominates when <span class=\"fl-inline\">g/\\mu_0</span> exceeds <span class=\"fl-inline\">l_c/\\mu_c</span>, even if <span class=\"fl-inline\">g\\ll l_c</span>.</p>"
    },
    {
-    "body": "<p><b>Question.</b> Does saturation make <i>B</i> stop increasing?</p>",
+    "body": "<p><b>Question.</b> Does saturation make <span class=\"fl-inline\">B</span> stop increasing?</p>",
     "heading": "Concept Check 6",
     "kind": "check",
-    "answer": "<p><b>Answer.</b> No. It makes <i>M</i> change little; the vacuum contribution <i>μ<sub>0</sub>H</i> continues to increase.</p>"
+    "answer": "<p><b>Answer.</b> No. Near saturation <span class=\"fl-inline\">M</span> changes little, but <span class=\"fl-inline\">B=\\mu_0(H+M)</span> still grows. If <span class=\"fl-inline\">dM/dH</span> is negligible, the slope <span class=\"fl-inline\">dB/dH</span> approaches <span class=\"fl-inline\">\\mu_0</span>.</p>"
    },
    {
     "body": "<p><b>Question.</b> Why is the ordinary dipole field not the origin of common ferromagnetism?</p>",
     "heading": "Concept Check 7",
     "kind": "check",
-    "answer": "<p><b>Answer.</b> Its predicted interaction energy and Curie temperature are orders of magnitude too small; quantum exchange provides the effective alignment interaction.</p>"
+    "answer": "<p><b>Answer.</b> The magnetic dipole energy scale between neighboring atomic moments is generally too small to explain the ordering temperature of common ferromagnets. Quantum exchange supplies a much larger energy difference between spin arrangements.</p>"
    },
    {
     "body": "<p><b>Question.</b> Can a ferromagnet be locally ordered but have almost zero external moment?</p>",
     "heading": "Concept Check 8",
     "kind": "check",
-    "answer": "<p><b>Answer.</b> Yes. Oppositely magnetized domains can reduce the macroscopic average and stray field while each domain remains spontaneously magnetized.</p>"
+    "answer": "<p><b>Answer.</b> Yes. Equal volumes of two domains with magnetizations <span class=\"fl-inline\">+M_s</span> and <span class=\"fl-inline\">-M_s</span> have zero volume average. Each region still has spontaneous order, and changing their volume fractions can produce a net moment.</p>"
    }
   ]
  },
