@@ -52,7 +52,7 @@ Feynman.add('3-09', 'answers', {
  "MCQ-06": {
   "answer": "D",
   "page": 4,
-  "why": "<p>Mechanical force is minus the spatial gradient of energy.</p>",
+  "why": "<p>For a molecule following a local internal eigenstate, the branch energy <span class=\"fl-inline\">U_j(\\mathbf r)</span> acts as a potential. Its center-of-mass force is <span class=\"fl-inline\">\\mathbf F_j=-\\nabla U_j</span>. A uniform shift has zero slope even when it is large.</p>",
   "other": {
    "A": "<p>Uniform internal shifts produce no center-of-mass force.</p>",
    "B": "<p>Frequency alone does not specify force.</p>",
@@ -62,7 +62,7 @@ Feynman.add('3-09', 'answers', {
  "MCQ-07": {
   "answer": "B",
   "page": 5,
-  "why": "<p>Its energy decreases with increasing field magnitude, so minus the gradient points toward stronger field.</p>",
+  "why": "<p>The lower branch has weak-field shift <span class=\"fl-inline\">-\\mu^2E^2/(2A)</span>. Taking the negative spatial gradient gives</p><span class=\"fl-display\">\\mathbf F_-=\\frac{\\mu^2}{2A}\\nabla E^2.</span><p>This points toward increasing field magnitude. The upper branch has the opposite slope and force.</p>",
   "other": {
    "A": "<p>The upper level rises with field magnitude.</p>",
    "C": "<p>Their opposite energy slopes give opposite forces.</p>",
@@ -72,9 +72,9 @@ Feynman.add('3-09', 'answers', {
  "MCQ-08": {
   "answer": "D",
   "page": 5,
-  "why": "<p>The declared half-amplitude <i>E<sub>d</sub></i> gives resonant coupling ℏ<i>Ω/2</i>.</p>",
+  "why": "<p>The two rotating pieces of <span class=\"fl-inline\">2E_d\\cos\\omega t</span> each have amplitude <span class=\"fl-inline\">E_d</span>. Matching the retained coupling to the conventional Rabi Hamiltonian gives</p><span class=\"fl-display\">\\mu E_d=\\frac{\\hbar\\Omega}{2},\\quad\\Omega=\\frac{2\\mu E_d}{\\hbar}.</span>",
   "other": {
-   "A": "<p>This corresponds to naming the peak field differently.</p>",
+   "A": "<p>With this field definition <span class=\"fl-inline\">\\mu E_d/\\hbar</span> is the coefficient of a rotating amplitude equation, equal to half the Rabi angular frequency.</p>",
    "B": "<p>This is the bare molecular frequency, not the drive strength.</p>",
    "C": "<p>Rabi rate is linear in field amplitude.</p>"
   }
@@ -82,17 +82,17 @@ Feynman.add('3-09', 'answers', {
  "MCQ-09": {
   "answer": "A",
   "page": 5,
-  "why": "<p>Detuning is the signed difference between drive and transition angular frequencies.</p>",
+  "why": "<p>Multiplying the raising phase by the negative-frequency drive term gives <span class=\"fl-inline\">e^{i\\omega_0t}e^{-i\\omega t}=e^{-i\\Delta t}</span>. Thus <span class=\"fl-inline\">\\Delta=\\omega-\\omega_0</span> is positive for a drive above resonance.</p>",
   "other": {
    "B": "<p>The sum labels the rapidly rotating counter-rotating term.</p>",
-   "C": "<p>This subtracts unlike energy and coupling quantities.</p>",
+   "C": "<p>Both <span class=\"fl-inline\">A</span> and <span class=\"fl-inline\">\\mu E_d</span> have units of energy. Their difference is neither an angular frequency nor the mismatch between drive and transition.</p>",
    "D": "<p>A product has wrong units.</p>"
   }
  },
  "MCQ-10": {
   "answer": "D",
   "page": 6,
-  "why": "<p>Fast counter-rotating contributions largely average out under weak near-resonant driving.</p>",
+  "why": "<p>In the interaction picture the drive produces factors <span class=\"fl-inline\">e^{-i\\Delta t}</span> and <span class=\"fl-inline\">e^{i(\\omega+\\omega_0)t}</span>. With weak near-resonant driving the second rapidly averages over many cycles while the first builds amplitude over a longer time.</p>",
   "other": {
    "A": "<p>Slow terms accumulate coherently.</p>",
    "B": "<p>Removing all coupling removes the transition.</p>",
@@ -302,7 +302,7 @@ Feynman.add('3-09', 'answers', {
  "MCQ-31": {
   "answer": "C",
   "page": 14,
-  "why": "<p>Time dependence can affect internal amplitudes without a spatial gradient.</p>",
+  "why": "<p>A sudden change leaves the ket continuous at the switch, but can change its components in the new energy basis. The phases of those components then evolve differently. A spatially uniform internal Hamiltonian has zero spatial derivative throughout the pulse.</p>",
   "other": {
    "A": "<p>Force needs a gradient.</p>",
    "B": "<p>A switched field can change internal amplitudes.</p>",
@@ -312,17 +312,17 @@ Feynman.add('3-09', 'answers', {
  "MCQ-32": {
   "answer": "A",
   "page": 14,
-  "why": "<p>Force follows the spatial energy gradient.</p>",
+  "why": "<p>At fixed local field magnitude <span class=\"fl-inline\">F_j=-(dU_j/d|E|)\\,\\partial_x|E|</span>. Reversing the spatial slope alone reverses the force on each branch while keeping its magnitude fixed.</p>",
   "other": {
    "B": "<p>Force follows the signed spatial gradient.</p>",
    "C": "<p>Both energy gradients reverse.</p>",
-   "D": "<p>Reversal changes direction rather than magnitude to zero.</p>"
+   "D": "<p>Each branch still has a nonzero energy slope and the gradient has the same magnitude.</p>"
   }
  },
  "MCQ-33": {
   "answer": "D",
   "page": 14,
-  "why": "<p>Here <i>E<sub>peak</sub>=2E<sub>d</sub></i>.</p>",
+  "why": "<p>The physical field has peak amplitude <span class=\"fl-inline\">E_{\\rm peak}=2E_d</span>. Substitution in <span class=\"fl-inline\">\\Omega=2\\mu E_d/\\hbar</span> gives <span class=\"fl-inline\">\\Omega=\\mu E_{\\rm peak}/\\hbar</span>. Relabeling the same pulse cannot change its observed oscillation period.</p>",
   "other": {
    "A": "<p>This double-counts the peak convention.</p>",
    "B": "<p>This is too small by a factor of two.</p>",
@@ -332,17 +332,17 @@ Feynman.add('3-09', 'answers', {
  "MCQ-34": {
   "answer": "A",
   "page": 15,
-  "why": "<p>The definition gives the sign directly.</p>",
+  "why": "<p>With <span class=\"fl-inline\">\\Delta=\\omega-\\omega_0</span>, the three drive frequencies <span class=\"fl-inline\">\\omega_0-\\delta</span>, <span class=\"fl-inline\">\\omega_0</span> and <span class=\"fl-inline\">\\omega_0+\\delta</span> give detunings <span class=\"fl-inline\">-\\delta</span>, <span class=\"fl-inline\">0</span> and <span class=\"fl-inline\">+\\delta</span> for <span class=\"fl-inline\">\\delta&gt;0</span>. The sign keeps track of the side of resonance.</p>",
   "other": {
    "B": "<p>The definition changes sign at resonance.</p>",
-   "C": "<p>The stated sweep is below to above.</p>",
+   "C": "<p>That ordering would follow for the opposite convention <span class=\"fl-inline\">\\omega_0-\\omega</span>.</p>",
    "D": "<p>Only one point has zero detuning.</p>"
   }
  },
  "MCQ-35": {
   "answer": "A",
   "page": 15,
-  "why": "<p>The separation of slow and fast terms fails.</p>",
+  "why": "<p>The rotating-wave approximation needs the envelope to evolve slowly compared with the sum-frequency oscillation. If <span class=\"fl-inline\">\\Omega</span> becomes comparable to <span class=\"fl-inline\">\\omega_0</span>, the rapidly rotating component can appreciably change the dynamics and shift the apparent resonance.</p>",
   "other": {
    "B": "<p>They become more important, not zero.</p>",
    "C": "<p>The molecular gap remains.</p>",

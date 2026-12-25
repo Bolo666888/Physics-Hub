@@ -69,7 +69,8 @@ Feynman.add('3-09', 'practice', {
     "Only a nonzero transition frequency.",
     "A global shift applied equally to all states and positions.",
     "A spatial gradient of the state-dependent energy."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-07",
@@ -80,7 +81,8 @@ Feynman.add('3-09', 'practice', {
     "The lower-energy inversion state.",
     "Both states with equal force direction and magnitude.",
     "Neither state because molecules are neutral."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-08",
@@ -91,7 +93,8 @@ Feynman.add('3-09', 'practice', {
     "<i>Ω=2A/</i>ℏ for every drive",
     "<i>Ω=μE<sub>d</sub><sup>2</sup>/</i>ℏ",
     "<i>Ω=2μE<sub>d</sub>/</i>ℏ"
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-09",
@@ -102,7 +105,8 @@ Feynman.add('3-09', 'practice', {
     "<i>Δ=ω+ω<sub>0</sub></i>",
     "<i>Δ=A-μE<sub>d</sub></i>",
     "<i>Δ=ωω<sub>0</sub></i>"
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-10",
@@ -113,7 +117,8 @@ Feynman.add('3-09', 'practice', {
     "All off-diagonal dipole coupling.",
     "The unperturbed energy gap itself.",
     "Terms oscillating near <i>ω+ω<sub>0</sub></i>."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-11",
@@ -349,29 +354,32 @@ Feynman.add('3-09', 'practice', {
     "No internal effect because the field is uniform.",
     "Internal state mixing or phase evolution can occur even though there is no steady spatial force.",
     "An irreversible projection into one localized state."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-32",
    "page": 10,
-   "prompt": "<p>The field gradient is reversed. What happens to each force?</p>",
+   "prompt": "<p>At a point with nonzero field magnitude and nonzero Stark forces, reverse the gradient of the field magnitude while holding its local value fixed. What happens to each force?</p>",
    "choices": [
     "Each force reverses direction.",
     "The forces keep their laboratory directions.",
     "Only the upper-state force reverses.",
     "Both forces vanish even though the gradient magnitude is unchanged."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-33",
    "page": 10,
-   "prompt": "<p>If the same physical field is instead denoted <i>E<sub>peak</sub>cosω t</i>, what is <i>Ω</i>?</p>",
+   "prompt": "<p>A resonant field written as <span class=\"fl-inline\">2E_d\\cos\\omega t</span> is instead denoted <span class=\"fl-inline\">E_{\\rm peak}\\cos\\omega t</span>. What is the Rabi angular frequency <span class=\"fl-inline\">\\Omega</span> in the peak convention?</p>",
    "choices": [
     "<i>Ω=2μE<sub>peak</sub>/</i>ℏ.",
     "<i>Ω=μE<sub>peak</sub>/(2</i>ℏ<i>)</i>.",
     "<i>Ω=2A/</i>ℏ.",
     "<i>Ω=μE<sub>peak</sub>/</i>ℏ"
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-34",
@@ -382,18 +390,20 @@ Feynman.add('3-09', 'practice', {
     "It stays positive on both sides of resonance.",
     "It crosses from positive to negative.",
     "It remains zero throughout the sweep."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-35",
    "page": 11,
-   "prompt": "<p>The drive becomes comparable to <i>ω<sub>0</sub></i>. What concern arises?</p>",
+   "prompt": "<p>Near resonance, the Rabi angular frequency <span class=\"fl-inline\">\\Omega</span> becomes comparable to the bare transition frequency <span class=\"fl-inline\">\\omega_0</span>. What concern arises?</p>",
    "choices": [
     "Counter-rotating effects and frequency shifts can no longer be neglected.",
     "The counter-rotating terms become exactly zero.",
     "The molecular inversion gap ceases to exist.",
     "The drive can no longer transfer any amplitude."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-36",
