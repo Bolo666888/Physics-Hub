@@ -2,9 +2,9 @@ Feynman.add('1-48', 'answers', {
  "MCQ-01": {
   "answer": "C",
   "page": 3,
-  "why": "<p>Relative phase gains four complete cycles per second, so intensity maxima recur four times per second.</p><p><b>Independent check.</b> Subtract in hertz and verify that four relative-phase cycles accumulate each second.</p>",
+  "why": "<p>In one second the higher tone gains <span class=\"fl-inline\">260-256=4</span> cycles on the lower. Alignment recurs whenever the relative phase advances by <span class=\"fl-inline\">2\\pi</span>, so</p><span class=\"fl-display\">f_b=|260-256|\\,\\mathrm{Hz}=4\\,\\mathrm{Hz}.</span><p>A quarter second later, the tones have completed 65 and 64 cycles respectively, returning to their initial relative phase.</p>",
   "other": {
-   "A": "<p>This confuses the signed envelope's half-difference angular frequency with positive beat recurrence.</p>",
+   "A": "<p>The signed envelope oscillates at <span class=\"fl-inline\">2\\,\\mathrm{Hz}</span>. Its positive and negative peaks both give loudness maxima.</p>",
    "B": "<p>This is the mean tone frequency, not the beat frequency.</p>",
    "D": "<p>This adds the frequencies and has no role in the slow envelope.</p>"
   }
@@ -12,7 +12,7 @@ Feynman.add('1-48', 'answers', {
  "MCQ-02": {
   "answer": "A",
   "page": 3,
-  "why": "<p>The sum-to-product identity separates the mean-frequency carrier factor from the difference-frequency envelope factor.</p><p><b>Independent check.</b> Expand the cosine sum and label the rapid mean-frequency factor before interpreting the envelope.</p>",
+  "why": "<p>With equal amplitudes, define <span class=\"fl-inline\">\\Delta\\omega=\\omega_1-\\omega_2</span> and <span class=\"fl-inline\">\\bar\\omega=(\\omega_1+\\omega_2)/2</span>. The sum of the two cosines is</p><span class=\"fl-display\">2\\cos(\\Delta\\omega\\,t/2)\\cos(\\bar\\omega t).</span><p>The second factor oscillates rapidly when the frequencies are close. If both input frequencies coincide, this factor keeps their common rate.</p>",
   "other": {
    "B": "<p>This controls intensity recurrence, not the rapid factor.</p>",
    "C": "<p>This is the angular frequency of the signed envelope cosine.</p>",
@@ -22,7 +22,7 @@ Feynman.add('1-48', 'answers', {
  "MCQ-03": {
   "answer": "D",
   "page": 3,
-  "why": "<p>With equal frequencies the relative phase does not drift, so interference is fixed rather than beating.</p><p><b>Independent check.</b> Set the frequency difference to zero; the relative phase must then remain fixed.</p>",
+  "why": "<p>At a fixed observer, <span class=\"fl-inline\">\\Delta\\phi(t)=\\Delta\\phi_0+(\\omega_1-\\omega_2)t</span>. Equal frequencies leave only the fixed phase difference. For constant amplitudes the squared resultant amplitude is</p><span class=\"fl-display\">R^2=A_1^2+A_2^2+2A_1A_2\\cos\\Delta\\phi_0.</span><p>It can be large or small depending on the phase, but it stays constant in time.</p>",
   "other": {
    "A": "<p>Beats require a changing relative phase from unequal frequencies.</p>",
    "B": "<p>Coherent amplitudes add first and generally produce a cross term.</p>",
@@ -32,7 +32,7 @@ Feynman.add('1-48', 'answers', {
  "MCQ-04": {
   "answer": "B",
   "page": 4,
-  "why": "<p>Initial phase moves the maxima and minima in time without changing the rate at which relative phase accumulates.</p><p><b>Independent check.</b> Add an initial phase constant to the beat formula and observe that only the time origin shifts.</p>",
+  "why": "<p>With an initial phase difference of <span class=\"fl-inline\">\\pi</span>, the interference term is proportional to</p><span class=\"fl-display\">\\cos(2\\pi\\Delta f\\,t+\\pi)=-\\cos(2\\pi\\Delta f\\,t).</span><p>The first maximum now occurs half a beat period later. Successive maxima remain <span class=\"fl-inline\">1/|\\Delta f|</span> apart.</p>",
   "other": {
    "A": "<p>Beat rate depends on frequency difference, not starting phase.</p>",
    "C": "<p>The relative phase still drifts and passes repeatedly through alignment.</p>",
@@ -42,7 +42,7 @@ Feynman.add('1-48', 'answers', {
  "MCQ-05": {
   "answer": "B",
   "page": 4,
-  "why": "<p>The linear wave variable adds algebraically; an energy-like detector then responds to its square or average.</p><p><b>Independent check.</b> Name the physical field variable before applying any square-law or loudness response.</p>",
+  "why": "<p>The pressure disturbance from two small acoustic waves is <span class=\"fl-inline\">p=p_1+p_2</span>. A detector sensitive to mean square pressure then measures</p><span class=\"fl-display\">\\langle p^2\\rangle=\\langle p_1^2\\rangle+\\langle p_2^2\\rangle+2\\langle p_1p_2\\rangle.</span><p>The last term accounts for interference. Two equal and opposite pressure signals can cancel at a sensor even though each separately gives a reading.</p>",
   "other": {
    "A": "<p>Energies contain cross terms and are not the primitive linear variable.</p>",
    "C": "<p>Decibels are a logarithmic reporting scale, not a wave field.</p>",
@@ -52,7 +52,7 @@ Feynman.add('1-48', 'answers', {
  "MCQ-06": {
   "answer": "C",
   "page": 4,
-  "why": "<p>At opposition, the smaller phasor subtracts from the larger, leaving <i>|5A-2A|=3A</i>.</p><p><b>Independent check.</b> Draw opposing phasors of lengths five and two; three units necessarily remain.</p>",
+  "why": "<p>Represent the inputs by vectors of lengths <span class=\"fl-inline\">5A</span> and <span class=\"fl-inline\">2A</span>. Their sum is shortest when they point in opposite directions,</p><span class=\"fl-display\">R_{\\min}=|5A-2A|=3A.</span><p>At alignment their sum reaches <span class=\"fl-inline\">7A</span>. The unequal lengths prevent complete cancellation at any angle.</p>",
   "other": {
    "A": "<p>Complete cancellation requires equal amplitudes.</p>",
    "B": "<p>That is the aligned maximum.</p>",
@@ -62,7 +62,7 @@ Feynman.add('1-48', 'answers', {
  "MCQ-07": {
   "answer": "A",
   "page": 4,
-  "why": "<p>Alignment produces amplitude <i>A<sub>1</sub>+A<sub>2</sub></i>, and intensity is proportional to its square.</p><p><b>Independent check.</b> Align the phasors first, then square their summed length to obtain an intensity.</p>",
+  "why": "<p>At alignment the two phasors point along one line in the same direction, giving length <span class=\"fl-inline\">A_1+A_2</span>. For a common wave impedance the corresponding intensity is proportional to</p><span class=\"fl-display\">(A_1+A_2)^2=A_1^2+2A_1A_2+A_2^2.</span><p>With equal inputs the peak is four times either individual intensity.</p>",
   "other": {
    "B": "<p>This omits the constructive cross term.</p>",
    "C": "<p>This is a minimum amplitude, not maximum intensity.</p>",
@@ -72,7 +72,7 @@ Feynman.add('1-48', 'answers', {
  "MCQ-08": {
   "answer": "D",
   "page": 5,
-  "why": "<p>Only balanced phasors can reach zero at opposition and the full aligned maximum at reinforcement.</p><p><b>Independent check.</b> Insert equal amplitudes into the visibility formula and confirm that it becomes one.</p>",
+  "why": "<p>Insert the maximum and minimum intensities, proportional to <span class=\"fl-inline\">(A_1+A_2)^2</span> and <span class=\"fl-inline\">(A_1-A_2)^2</span>, into the visibility,</p><span class=\"fl-display\">V=\\frac{I_{\\max}-I_{\\min}}{I_{\\max}+I_{\\min}}=\\frac{2A_1A_2}{A_1^2+A_2^2}.</span><p>For <span class=\"fl-inline\">V=1</span> the minimum must vanish, which gives <span class=\"fl-inline\">A_1=A_2</span>. Both must be nonzero for a defined visibility.</p>",
   "other": {
    "A": "<p>With one source absent there is no modulation and visibility is zero.</p>",
    "B": "<p>Frequency difference controls rate, not ideal contrast.</p>",
@@ -82,7 +82,7 @@ Feynman.add('1-48', 'answers', {
  "MCQ-09": {
   "answer": "A",
   "page": 5,
-  "why": "<p>The cosine cross term averages to zero over complete relative-phase cycles.</p><p><b>Independent check.</b> Average the cosine cross term over a full relative-phase cycle and show that it vanishes.</p>",
+  "why": "<p>The slowly varying interference term is proportional to <span class=\"fl-inline\">\\cos(\\Delta\\omega t+\\phi_0)</span>. For two distinct frequencies, a full beat period is <span class=\"fl-inline\">T_b=2\\pi/|\\Delta\\omega|</span>, so</p><span class=\"fl-display\">\\int_0^{T_b}\\cos(\\Delta\\omega t+\\phi_0)\\,dt=0.</span><p>Averaging over complete periods leaves the two positive contributions <span class=\"fl-inline\">I_1+I_2</span>, regardless of the starting phase.</p>",
   "other": {
    "B": "<p>Positive self-intensity terms remain.</p>",
    "C": "<p>That is the instantaneous aligned maximum.</p>",
@@ -92,17 +92,17 @@ Feynman.add('1-48', 'answers', {
  "MCQ-10": {
   "answer": "C",
   "page": 5,
-  "why": "<p>The beat gives an absolute difference and cannot determine which side of the reference the unknown lies on.</p><p><b>Independent check.</b> List both signed frequency candidates before using any information about a tuning adjustment.</p>",
+  "why": "<p>The beat count measures the magnitude of the difference. Solving</p><span class=\"fl-display\">|f-440\\,\\mathrm{Hz}|=3\\,\\mathrm{Hz}</span><p>gives both <span class=\"fl-inline\">437\\,\\mathrm{Hz}</span> and <span class=\"fl-inline\">443\\,\\mathrm{Hz}</span>. A small increase of string frequency would slow the beats for the lower candidate and speed them up for the higher one.</p>",
   "other": {
-   "A": "<p>A controlled tuning change is needed to choose the upper candidate.</p>",
-   "B": "<p>A controlled tuning change is needed to choose the lower candidate.</p>",
+   "A": "<p>This candidate gives three beats per second, but so does a frequency three hertz below the reference.</p>",
+   "B": "<p>This candidate would give slower beats after a slight tightening. No such tuning observation is given.</p>",
    "D": "<p>Halving the reference is unrelated to a three-hertz difference.</p>"
   }
  },
  "MCQ-11": {
   "answer": "B",
   "page": 5,
-  "why": "<p>Their different rotation rates make the relative angle advance, alternately lengthening and shortening the vector sum.</p><p><b>Independent check.</b> View one phasor from the rotating frame of the other and track their relative angle.</p>",
+  "why": "<p>View the pair from axes rotating with the first phasor. It stays fixed while the second advances at <span class=\"fl-inline\">\\omega_2-\\omega_1</span>. The sum has maximum length at alignment and minimum length at opposition. Neither phasor needs to change length.</p>",
   "other": {
    "A": "<p>Each source continues oscillating through minima.</p>",
    "C": "<p>The individual amplitudes can remain constant.</p>",
@@ -112,7 +112,7 @@ Feynman.add('1-48', 'answers', {
  "MCQ-12": {
   "answer": "D",
   "page": 6,
-  "why": "<p>Coherence time, overlap, polarization, amplitude balance, and detector bandwidth also determine whether a cross term is observable.</p><p><b>Independent check.</b> Check coherence time and detector bandwidth before predicting an observable optical beat.</p>",
+  "why": "<p>Two frequencies determine a beat rate, but visibility depends on what reaches the detector. Orthogonal polarizations give no interference on a polarization-insensitive square-law detector. Even with matched polarizations and overlapping beams, a slow detector can average the beat away. High contrast also requires comparable amplitudes and phase stability over the observation.</p>",
   "other": {
    "A": "<p>Nearby unequal frequencies do define a difference.</p>",
    "B": "<p>Each frequency supplies a phase rate.</p>",

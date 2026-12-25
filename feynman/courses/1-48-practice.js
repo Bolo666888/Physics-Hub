@@ -9,18 +9,20 @@ Feynman.add('1-48', 'practice', {
     "<i>258 Hz</i>",
     "<i>4 Hz</i>",
     "<i>516 Hz</i>"
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-02",
    "page": 4,
-   "prompt": "<p>Equal-amplitude waves at angular frequencies <i>ω<sub>1</sub></i> and <i>ω<sub>2</sub></i> add to a rapid factor whose angular frequency is</p>",
+   "prompt": "<p>Two equal-amplitude cosine waves have nearby positive angular frequencies <span class=\"fl-inline\">\\omega_1</span> and <span class=\"fl-inline\">\\omega_2</span>. What is the angular frequency of the rapid factor in their sum?</p>",
    "choices": [
-    "<i>(ω<sub>1</sub>+ω<sub>2</sub>)/2</i>",
-    "<i>|ω<sub>1</sub>-ω<sub>2</sub>|</i>",
-    "<i>|ω<sub>1</sub>-ω<sub>2</sub>|/2</i>",
-    "<i>ω<sub>1</sub>+ω<sub>2</sub></i>"
-   ]
+    "<span class=\"fl-inline\">(\\omega_1+\\omega_2)/2</span>",
+    "<span class=\"fl-inline\">\\lvert\\omega_1-\\omega_2\\rvert</span>",
+    "<span class=\"fl-inline\">\\lvert\\omega_1-\\omega_2\\rvert/2</span>",
+    "<span class=\"fl-inline\">\\omega_1+\\omega_2</span>"
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-03",
@@ -31,18 +33,20 @@ Feynman.add('1-48', 'practice', {
     "Their intensities add with no cross term.",
     "They cancel for every relative phase.",
     "Their resultant amplitude is constant in time, although it depends on relative phase."
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-04",
    "page": 4,
-   "prompt": "<p>Two equal tones begin exactly out of phase and differ slightly in frequency. Compared with an in-phase start, the beat pattern</p>",
+   "prompt": "<p>Two tones of equal amplitude start in phase opposition and have slightly different frequencies. Compared with an in-phase start, the beat pattern</p>",
    "choices": [
     "has twice the beat frequency",
     "has the same recurrence period but a shifted time origin",
     "has no beats",
     "has half the carrier frequency"
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-05",
@@ -53,7 +57,8 @@ Feynman.add('1-48', 'practice', {
     "pressure deviations or displacements",
     "decibel readings",
     "beat periods"
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-06",
@@ -64,18 +69,20 @@ Feynman.add('1-48', 'practice', {
     "<i>7A</i>",
     "<i>3A</i>",
     "<i>21A<sup>2</sup></i>"
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-07",
    "page": 5,
-   "prompt": "<p>For amplitudes <i>A<sub>1</sub></i> and <i>A<sub>2</sub></i>, the maximum intensity is proportional to</p>",
+   "prompt": "<p>For two coherent waves in the same mode with amplitudes <span class=\"fl-inline\">A_1,A_2</span>, the maximum intensity as their relative phase varies is proportional to</p>",
    "choices": [
-    "<i>(A<sub>1</sub>+A<sub>2</sub>)<sup>2</sup></i>",
-    "<i>A<sub>1</sub><sup>2</sup>+A<sub>2</sub> <sup>2</sup></i> only",
-    "<i>|A<sub>1</sub>-A<sub>2</sub>|</i>",
-    "<i>A<sub>1</sub>+A<sub>2</sub></i>"
-   ]
+    "<span class=\"fl-inline\">(A_1+A_2)^2</span>",
+    "<span class=\"fl-inline\">A_1^2+A_2^2</span> only",
+    "<span class=\"fl-inline\">\\lvert A_1-A_2\\rvert</span>",
+    "<span class=\"fl-inline\">A_1+A_2</span>"
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-08",
@@ -86,7 +93,8 @@ Feynman.add('1-48', 'practice', {
     "frequencies to differ by a large amount",
     "random relative phase on every cycle",
     "equal nonzero amplitudes"
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-09",
@@ -97,18 +105,20 @@ Feynman.add('1-48', 'practice', {
     "zero",
     "<i>(√(I<sub>1</sub>)+√(I<sub>2</sub>))<sup>2</sup></i>",
     "<i>|I<sub>1</sub>-I<sub>2</sub>|</i>"
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-10",
    "page": 6,
-   "prompt": "<p>A string beats at <i>3 Hz</i> with a <i>440 Hz</i> reference. Beat data alone implies the string frequency is</p>",
+   "prompt": "<p>A string beats at <span class=\"fl-inline\">3\\,\\mathrm{Hz}</span> with a <span class=\"fl-inline\">440\\,\\mathrm{Hz}</span> reference. What does the beat count alone tell you about the string frequency?</p>",
    "choices": [
     "exactly <i>443 Hz</i>",
     "exactly <i>437 Hz</i>",
     "either <i>437 Hz</i> or <i>443 Hz</i>",
     "<i>220 Hz</i>"
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-11",
@@ -119,7 +129,8 @@ Feynman.add('1-48', 'practice', {
     "the angle between the phasors changes steadily",
     "the phasor lengths must change",
     "the coordinate axes rotate at the sum frequency"
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-12",
@@ -130,7 +141,8 @@ Feynman.add('1-48', 'practice', {
     "two mathematical phase rates",
     "a mean frequency",
     "a stable high-contrast detected beat"
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-13",
