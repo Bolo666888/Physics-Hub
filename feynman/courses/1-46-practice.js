@@ -353,11 +353,12 @@ Feynman.add('1-46', 'practice', {
    "page": 10,
    "prompt": "<p>One mole of ideal gas expands isothermally from <i>V</i> to <i>2V</i>. Its entropy change is</p>",
    "choices": [
-    "<i>Rln2</i>",
-    "<i>-Rln2</i>",
+    "<span class=\"fl-inline\">R\\ln2</span>",
+    "<span class=\"fl-inline\">-R\\ln2</span>",
     "zero",
-    "<i>2R</i>"
-   ]
+    "<span class=\"fl-inline\">2R</span>"
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-31",
@@ -368,18 +369,20 @@ Feynman.add('1-46', 'practice', {
     "Work is positive and temperature always doubles",
     "Entropy is zero because heat is zero",
     "For an ideal gas, <i>Q=W=Δ U=0</i> but <i>Δ S&gt;0</i>"
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-32",
    "page": 10,
-   "prompt": "<p>One mole of gas A and one mole of distinguishable gas B mix from equal separate volumes. The ideal entropy change is</p>",
+   "prompt": "<p>One mole each of two distinguishable ideal gases occupy separate equal volumes at the same temperature. After the partition is removed they mix at that temperature. What is the entropy change?</p>",
    "choices": [
-    "<i>Rln2</i>",
-    "<i>2Rln2</i>",
+    "<span class=\"fl-inline\">R\\ln2</span>",
+    "<span class=\"fl-inline\">2R\\ln2</span>",
     "zero",
-    "<i>4Rln2</i>"
-   ]
+    "<span class=\"fl-inline\">4R\\ln2</span>"
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-33",
@@ -390,18 +393,20 @@ Feynman.add('1-46', 'practice', {
     "<i>2Rln2</i>",
     "zero",
     "negative"
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-34",
    "page": 10,
    "prompt": "<p>Boltzmann entropy is written</p>",
    "choices": [
-    "<i>S=klnΩ+constant</i>",
-    "<i>S=Ω/k</i>",
-    "<i>S=k/Ω</i>",
-    "<i>S=ln k</i>"
-   ]
+    "<span class=\"fl-inline\">S=k_B\\ln\\Omega+\\text{constant}</span>",
+    "<span class=\"fl-inline\">S=\\Omega/k_B</span>",
+    "<span class=\"fl-inline\">S=k_B/\\Omega</span>",
+    "<span class=\"fl-inline\">S=\\ln k_B</span>"
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-35",
@@ -412,7 +417,8 @@ Feynman.add('1-46', 'practice', {
     "Because logarithms remove temperature",
     "Because particles are imaginary",
     "Products of independent multiplicities become sums of entropies"
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-36",
@@ -423,29 +429,32 @@ Feynman.add('1-46', 'practice', {
     "12",
     "20",
     "64"
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-37",
    "page": 11,
-   "prompt": "<p>A macrostate has entropy <i>10k</i> below equilibrium. Its probability ratio to equilibrium is approximately</p>",
+   "prompt": "<p>In a microcanonical ensemble, one macrostate has Boltzmann entropy <span class=\"fl-inline\">10k_B</span> below that of the equilibrium macrostate. What is their probability ratio <span class=\"fl-inline\">p/p_{\\rm eq}</span>?</p>",
    "choices": [
-    "<i>e<sup>10</sup></i>",
-    "<i>10</i>",
-    "<i>0.10</i>",
-    "<i>e<sup>−10</sup>=4.54×10<sup>−5</sup></i>"
-   ]
+    "<span class=\"fl-inline\">e^{10}</span>",
+    "<span class=\"fl-inline\">10</span>",
+    "<span class=\"fl-inline\">0.10</span>",
+    "<span class=\"fl-inline\">e^{-10}\\simeq4.54\\times10^{-5}</span>"
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-38",
    "page": 11,
    "prompt": "<p>Why can a time-reversed mixing movie obey mechanics yet look impossible?</p>",
    "choices": [
-    "Every molecule has specially correlated position and velocity data",
+    "The reversed motion starts with specially correlated positions and velocities",
     "Newton's laws change during playback",
     "Energy grows without bound",
     "The molecules become distinguishable"
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-39",

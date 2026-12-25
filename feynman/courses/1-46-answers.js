@@ -292,7 +292,7 @@ Feynman.add('1-46', 'answers', {
  "MCQ-30": {
   "answer": "A",
   "page": 11,
-  "why": "<p><i>Δ S=Rln(V<sub>2</sub>/V<sub>1</sub>)=Rln2</i>.</p><p><b>Diagnostic reasoning.</b> Compute the endpoint entropy through a reversible comparison even if the actual path is irreversible. For irreversible processes, compute endpoint entropy on a reversible comparison path and distinguish state change from actual heat. Double the accessible volume as a check that ideal-gas entropy grows by <i>Nkln2</i>, regardless of the actual irreversible path. The reversible comparison path calculates an endpoint entropy difference; it need not resemble the actual irreversible path.</p>",
+  "why": "<p>Choose a reversible isothermal path to calculate the state change. One mole has <span class=\"fl-inline\">P=RT/V'</span>, so the entropy change is</p><span class=\"fl-display\">\\Delta S=\\frac1T\\int_V^{2V}\\frac{RT}{V'}\\,dV'</span><span class=\"fl-display\">=R\\ln2\\simeq5.76\\,\\mathrm{J/K}.</span><p>Only the volume ratio enters. A different path between the same endpoints gives the same entropy change.</p>",
   "other": {
    "B": "<p>Expansion increases accessible positional states, so the sign is not negative.</p>",
    "C": "<p>Even an insulated free expansion has this positive state-function change.</p>",
@@ -302,17 +302,17 @@ Feynman.add('1-46', 'answers', {
  "MCQ-31": {
   "answer": "D",
   "page": 12,
-  "why": "<p>The energy ledger is zero while a reversible endpoint path gives positive expansion entropy.</p><p><b>Diagnostic reasoning.</b> State functions may change even when a particular transfer vanishes. For multiplicity, state what counts as a distinct microstate and avoid labels that cannot be measured physically. For independent subsystems, multiply multiplicities and require the corresponding entropies to add. Multiplicity depends on physical distinguishability and the chosen macroscopic constraints, not on arbitrary names assigned by an observer.</p>",
+  "why": "<p>The walls prevent heat transfer and the vacuum exerts no pressure, so <span class=\"fl-inline\">Q=W=0</span> and the first law gives <span class=\"fl-inline\">\\Delta U=0</span>. An ideal gas then has the same initial and final temperatures. A reversible comparison path yields</p><span class=\"fl-display\">\\Delta S=nR\\ln(V_f/V_i)&gt;0</span><p>because the accessible volume grows. All of this increase is generated internally.</p>",
   "other": {
    "A": "<p>The container is insulated and the entropy direction is wrong.</p>",
    "B": "<p>Vacuum exerts no boundary pressure, so work is zero.</p>",
-   "C": "<p>Entropy change is not generally the actual-path integral <i>Q/T</i> for an irreversible process.</p>"
+   "C": "<p>Zero heat transfer prevents entropy from entering with heat. It does not rule out entropy generation or set the entropy itself to zero.</p>"
   }
  },
  "MCQ-32": {
   "answer": "B",
   "page": 12,
-  "why": "<p>Each mole doubles accessible volume, giving two equal contributions.</p><p><b>Diagnostic reasoning.</b> Treat each distinguishable species as undergoing its own reversible isothermal expansion. For multiplicity, state what counts as a distinct microstate and avoid labels that cannot be measured physically. For independent subsystems, multiply multiplicities and require the corresponding entropies to add. Multiplicity depends on physical distinguishability and the chosen macroscopic constraints, not on arbitrary names assigned by an observer.</p>",
+  "why": "<p>Each distinguishable species is initially confined to half the final volume. For ideal gases its entropy increases as if it expanded independently from <span class=\"fl-inline\">V</span> to <span class=\"fl-inline\">2V</span> at fixed temperature. Add the two changes,</p><span class=\"fl-display\">\\Delta S_{\\rm mix}=R\\ln2+R\\ln2</span><span class=\"fl-display\">\\simeq11.53\\,\\mathrm{J/K}.</span>",
   "other": {
    "A": "<p>This counts expansion of only one species.</p>",
    "C": "<p>Zero applies to identical gases in identical initial states, not distinguishable species.</p>",
@@ -322,7 +322,7 @@ Feynman.add('1-46', 'answers', {
  "MCQ-33": {
   "answer": "C",
   "page": 12,
-  "why": "<p>The macrostate does not change when identical material already has the same temperature, pressure, and composition.</p><p><b>Diagnostic reasoning.</b> Microstate counting must not treat permutations of indistinguishable particles as new physical arrangements. For multiplicity, state what counts as a distinct microstate and avoid labels that cannot be measured physically. For independent subsystems, multiply multiplicities and require the corresponding entropies to add. Multiplicity depends on physical distinguishability and the chosen macroscopic constraints, not on arbitrary names assigned by an observer.</p>",
+  "why": "<p>With the same gas at equal temperature and pressure on both sides, the total volume per mole is unchanged. Entropy is extensive, so for two equal samples</p><span class=\"fl-display\">S(2U,2V,2N)=2S(U,V,N).</span><p>Removing the partition creates no new thermodynamic species. Labels recording which side a molecule came from would overcount the mixing entropy.</p>",
   "other": {
    "A": "<p>No thermodynamic singularity occurs.</p>",
    "B": "<p>This would count artificial labels as physical distinctions.</p>",
@@ -332,7 +332,7 @@ Feynman.add('1-46', 'answers', {
  "MCQ-34": {
   "answer": "A",
   "page": 13,
-  "why": "<p>Entropy is proportional to the logarithm of multiplicity, with an arbitrary reference constant.</p><p><b>Diagnostic reasoning.</b> Multiplicity must be defined for specified macroscopic constraints. For multiplicity, state what counts as a distinct microstate and avoid labels that cannot be measured physically. For independent subsystems, multiply multiplicities and require the corresponding entropies to add. Multiplicity depends on physical distinguishability and the chosen macroscopic constraints, not on arbitrary names assigned by an observer.</p>",
+  "why": "<p>For a macrostate with <span class=\"fl-inline\">\\Omega</span> accessible microstates of equal statistical weight, Boltzmann entropy is</p><span class=\"fl-display\">S=k_B\\ln\\Omega+S_0.</span><p>The reference constant drops out of differences. Multiplying the number of accessible microstates by two increases the entropy by <span class=\"fl-inline\">k_B\\ln2</span>.</p>",
   "other": {
    "B": "<p>This is not additive for independent multiplicities and has wrong dimensions.</p>",
    "C": "<p>Greater multiplicity would incorrectly lower entropy.</p>",
@@ -342,7 +342,7 @@ Feynman.add('1-46', 'answers', {
  "MCQ-35": {
   "answer": "D",
   "page": 13,
-  "why": "<p><i>ln(Ω<sub>A</sub>Ω<sub>B</sub>)=lnΩ<sub>A</sub>+lnΩ<sub>B</sub></i>, giving extensivity.</p><p><b>Diagnostic reasoning.</b> The logarithm converts multiplicative possibilities into an additive state quantity. For multiplicity, state what counts as a distinct microstate and avoid labels that cannot be measured physically. For independent subsystems, multiply multiplicities and require the corresponding entropies to add. Multiplicity depends on physical distinguishability and the chosen macroscopic constraints, not on arbitrary names assigned by an observer.</p>",
+  "why": "<p>If two systems have independently selectable microstates, each choice in A pairs with every choice in B. Hence <span class=\"fl-inline\">\\Omega_{AB}=\\Omega_A\\Omega_B</span>. The logarithm turns that product into the sum required for independent entropies,</p><span class=\"fl-display\">k_B\\ln\\Omega_{AB}=k_B\\ln\\Omega_A+k_B\\ln\\Omega_B.</span>",
   "other": {
    "A": "<p>Entropy differences need not vanish.</p>",
    "B": "<p>Temperature is not removed by the mathematical choice.</p>",
@@ -352,17 +352,17 @@ Feynman.add('1-46', 'answers', {
  "MCQ-36": {
   "answer": "C",
   "page": 13,
-  "why": "<p><i>C(6,3)=20</i>.</p><p><b>Diagnostic reasoning.</b> Use the binomial coefficient for a fixed occupancy and <i>2<sup>N</sup></i> only for all assignments. For fluctuations, keep the signed entropy difference in the exponential and separate rare possibility from typical behavior. Estimate the exponent in units of <i>k</i>; macroscopic values reveal why reverse histories disappear from observation. A negative fluctuation exponent suppresses probability without changing the mechanical possibility of the reversed history.</p>",
+  "why": "<p>Choose which three of the six labeled particles are on the left. This also fixes the right-hand set, so count the unordered choices once,</p><span class=\"fl-display\">\\binom63=\\frac{6!}{3!\\,3!}=20.</span><p>If all side assignments are equally likely, the probability of this macrostate is <span class=\"fl-inline\">20/64=5/16</span>.</p>",
   "other": {
    "A": "<p>This is the number of choices for one particle, not three.</p>",
-   "B": "<p>This undercounts the combinations.</p>",
-   "D": "<p>This is the total number of all side assignments, <i>2<sup>6</sup></i>.</p>"
+   "B": "<p>There are <span class=\"fl-inline\">6\\times5\\times4</span> ordered triples. Dividing by the six orders of each triple leaves 20 different left-hand sets.</p>",
+   "D": "<p>This counts all <span class=\"fl-inline\">2^6=64</span> assignments, including every possible left-hand occupancy from zero to six.</p>"
   }
  },
  "MCQ-37": {
   "answer": "D",
   "page": 13,
-  "why": "<p>Probability is proportional to multiplicity, giving exponential suppression.</p><p><b>Diagnostic reasoning.</b> Write <i>P<sub>low</sub>/P<sub>eq</sub>=e<sup>Δ S/k</sup></i> with the signed entropy difference. For fluctuations, keep the signed entropy difference in the exponential and separate rare possibility from typical behavior. Estimate the exponent in units of <i>k</i>; macroscopic values reveal why reverse histories disappear from observation. A negative fluctuation exponent suppresses probability without changing the mechanical possibility of the reversed history.</p>",
+  "why": "<p>For equally weighted microstates the probability ratio is the multiplicity ratio. Subtract the Boltzmann entropies and exponentiate,</p><span class=\"fl-display\">\\frac{p}{p_{\\rm eq}}=\\exp\\left(\\frac{S-S_{\\rm eq}}{k_B}\\right)</span><span class=\"fl-display\">=e^{-10}\\simeq4.54\\times10^{-5}.</span><p>This compares two macrostates. A normalized probability would require the other accessible macrostates as well.</p>",
   "other": {
    "A": "<p>A lower-entropy state is less, not more, probable.</p>",
    "B": "<p>Entropy difference enters exponentially, not linearly.</p>",
@@ -372,7 +372,7 @@ Feynman.add('1-46', 'answers', {
  "MCQ-38": {
   "answer": "A",
   "page": 14,
-  "why": "<p>The reversed endpoint is an extraordinarily atypical correlated microstate selected to unmix.</p><p><b>Diagnostic reasoning.</b> Reverse every microscopic momentum and correlation, not merely the visible bulk motion. For fluctuations, keep the signed entropy difference in the exponential and separate rare possibility from typical behavior. Estimate the exponent in units of <i>k</i>; macroscopic values reveal why reverse histories disappear from observation. A negative fluctuation exponent suppresses probability without changing the mechanical possibility of the reversed history.</p>",
+  "why": "<p>Reverse every particle's velocity in an ideal time-reversal-invariant mixing experiment. The resulting correlated state retraces the earlier path. A fresh sample prepared only at the same macroscopic density and temperature almost never has the particular correlations that would separate the gases again.</p>",
   "other": {
    "B": "<p>Playback does not alter the mathematical force law.</p>",
    "C": "<p>Elastic reverse motion conserves energy.</p>",
