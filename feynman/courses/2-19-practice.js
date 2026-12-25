@@ -632,25 +632,29 @@ Feynman.add('2-19', 'practice', {
    "id": "FRQ-05",
    "page": 18,
    "title": "Harmonic-oscillator boundary values",
-   "prompt": "<p><b>(a) (3 points)</b> Derive the oscillator equation from <i>L=m(d(x)/dt)<sup>2</sup>/2-kx<sup>2</sup>/2</i>.</p><p><b>(b) (3 points)</b> Write the general stationary path and define <i>ω</i>.</p><p><b>(c) (3 points)</b> For <i>x(0)=x<sub>0</sub></i> and <i>x(T)=x<sub>T</sub></i>, solve for the coefficients when <i>sinω T≠0</i>.</p><p><b>(d) (3 points)</b> Explain what becomes special when <i>sinω T=0</i>.</p>"
+   "prompt": "<p>Let <span class=\"fl-inline\">L=m\\dot x^2/2-kx^2/2</span> with <span class=\"fl-inline\">m,k&gt;0</span>. Impose <span class=\"fl-inline\">x(0)=x_0</span> and <span class=\"fl-inline\">x(T)=x_T</span> for <span class=\"fl-inline\">T&gt;0</span>.</p><p><b>(a) (3 points)</b> Derive the harmonic-oscillator equation.</p><p><b>(b) (3 points)</b> Write the general stationary path and define its angular frequency.</p><p><b>(c) (3 points)</b> Solve for both coefficients when <span class=\"fl-inline\">\\sin(\\omega T)\\ne0</span>.</p><p><b>(d) (3 points)</b> Determine which endpoint pairs are compatible when <span class=\"fl-inline\">\\sin(\\omega T)=0</span> and state how many stationary paths each admits.</p>",
+   "section": "1"
   },
   {
    "id": "FRQ-06",
    "page": 18,
    "title": "Second variation and oscillator classification",
-   "prompt": "<p><b>(a) (3 points)</b> Derive the quadratic action change for an oscillator variation <i>η</i>.</p><p><b>(b) (3 points)</b> Evaluate its sign for <i>η=sin(π t/T)</i>.</p><p><b>(c) (3 points)</b> Find the duration at which this test direction becomes a zero mode.</p><p><b>(d) (3 points)</b> Explain why a negative direction does not invalidate the oscillator equation of motion.</p>"
+   "prompt": "<p>Consider a stationary oscillator path <span class=\"fl-inline\">x(t)</span> on <span class=\"fl-inline\">[0,T]</span> for <span class=\"fl-inline\">L=m\\dot x^2/2-kx^2/2</span>. Use variations <span class=\"fl-inline\">x+\\epsilon\\eta</span> with <span class=\"fl-inline\">\\eta(0)=\\eta(T)=0</span>.</p><p><b>(a) (3 points)</b> Derive the exact quadratic action change and state your second-variation convention.</p><p><b>(b) (3 points)</b> Evaluate it for <span class=\"fl-inline\">\\eta=A\\sin(\\pi t/T)</span> with <span class=\"fl-inline\">A\\ne0</span>.</p><p><b>(c) (3 points)</b> Determine the duration at which this direction becomes a zero mode. Classify the stationary path using the higher sine modes as needed.</p><p><b>(d) (3 points)</b> Explain why a negative direction remains compatible with the oscillator equation of motion.</p>",
+   "section": "1"
   },
   {
    "id": "FRQ-07",
    "page": 18,
    "title": "Free endpoints and natural boundary data",
-   "prompt": "<p><b>(a) (3 points)</b> Repeat the integration-by-parts derivation without assuming the final coordinate is fixed.</p><p><b>(b) (3 points)</b> If the final time is fixed but <i>q(t<sub>2</sub>)</i> is free, state the boundary condition.</p><p><b>(c) (3 points)</b> Contrast this natural boundary condition with an imposed fixed endpoint.</p><p><b>(d) (3 points)</b> Explain how adding a total derivative can matter when an endpoint is free.</p>"
+   "prompt": "<p>The action is <span class=\"fl-inline\">S=\\int_{t_1}^{t_2}L(q,\\dot q,t)\\,dt</span> with both times fixed and the initial position specified. The final position can vary freely.</p><p><b>(a) (3 points)</b> Derive the first variation and retain the endpoint terms.</p><p><b>(b) (3 points)</b> Find the natural final boundary condition in the absence of an endpoint cost.</p><p><b>(c) (3 points)</b> Compare it with the condition when the final position is prescribed.</p><p><b>(d) (3 points)</b> Add <span class=\"fl-inline\">dF(q,t)/dt</span> to <span class=\"fl-inline\">L</span>. Determine how the free-endpoint condition changes and illustrate it for a free particle.</p>",
+   "section": "1"
   },
   {
    "id": "FRQ-08",
    "page": 18,
    "title": "Free motion in polar coordinates",
-   "prompt": "<p><b>(a) (3 points)</b> Write the planar free-particle Lagrangian in <i>r,θ</i>.</p><p><b>(b) (3 points)</b> Vary <i>r</i> to obtain the radial equation.</p><p><b>(c) (3 points)</b> Vary <i>θ</i> and identify the conserved quantity.</p><p><b>(d) (3 points)</b> Relate the two equations to straight-line inertial motion.</p>"
+   "prompt": "<p>A free particle of mass <span class=\"fl-inline\">m</span> moves in a plane. Use polar coordinates with <span class=\"fl-inline\">r&gt;0</span>.</p><p><b>(a) (3 points)</b> Derive the Lagrangian from the velocity in the rotating basis.</p><p><b>(b) (3 points)</b> Vary <span class=\"fl-inline\">r</span> to obtain the radial equation.</p><p><b>(c) (3 points)</b> Vary <span class=\"fl-inline\">\\theta</span> and identify the conserved quantity.</p><p><b>(d) (3 points)</b> Show explicitly that both equations describe straight-line inertial motion.</p>",
+   "section": "1"
   },
   {
    "id": "FRQ-09",
