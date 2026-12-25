@@ -35,6 +35,17 @@ Feynman.add('3-10', 'lessons', [
    {
     "body": "<p>The model introduces molecular orbitals, bonding-antibonding splitting, heteronuclear localization from diagonal mismatch, tight-binding methods, tunneling couplings, and the relation between electronic symmetry and chemical bonds.</p><p><b>Transfer task.</b> Starting from The hydrogen molecular ion, change one apparatus setting or one model parameter in this application: The model introduces molecular orbitals, bonding-antibonding splitting, heteronuclear localization from diagonal mismatch, tight-binding methods, tunneling couplings, and the relation between electronic symmetry and chemical bonds. Predict first which amplitude or matrix element changes, then which probability changes, and finally which recorded frequency would reveal it. This sequence turns the section into a reusable method rather than an isolated formula.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/3-10T-05-15.webp\" alt=\"H2Plus Molecular Orbitals · + + · bonding: same-sign atomic amplitudes · tunneling between two proton-centered states splits bonding and antibonding energies\"></button><figcaption>Localized one-electron orbitals combine into bonding and antibonding molecular-ion branches.</figcaption></figure>",
     "heading": "Applications"
+   },
+   {
+    "body": "<p>At a fixed proton separation, approximate the two localized electronic states of a molecular ion by orthonormal vectors <span class=\"fl-inline\">|L\\rangle,|R\\rangle</span> with coupling <span class=\"fl-inline\">-J</span> and <span class=\"fl-inline\">J&gt;0</span>. Imagine an external bias lowering the left site by <span class=\"fl-inline\">\\delta</span> and raising the right by <span class=\"fl-inline\">\\delta</span>. What fraction of the ground state is on the left when <span class=\"fl-inline\">\\delta=J</span>?</p><p>Remove the common diagonal energy. The lower eigenvalue is <span class=\"fl-inline\">-\\sqrt{J^2+\\delta^2}</span>. From the first row of the eigenvalue equation,</p><span class=\"fl-display\">\\frac{C_R}{C_L}=\\frac{\\sqrt{J^2+\\delta^2}-\\delta}{J}=\\sqrt2-1.</span><p>Normalizing gives <span class=\"fl-inline\">P_L=1/[1+(\\sqrt2-1)^2]\\simeq0.854</span>. A bias comparable to the coupling already concentrates much of the electron density on one side. The common proton repulsion at fixed separation shifts both eigenvalues equally and leaves this mixing unchanged.</p>",
+    "heading": "Worked example - Localizing the electron by making the sites unequal",
+    "kind": "example"
+   },
+   {
+    "body": "<p>If the bias is reversed, what happens to the level splitting and the probability on the left?</p>",
+    "heading": "Self-check",
+    "kind": "check",
+    "answer": "<p>The splitting <span class=\"fl-inline\">2\\sqrt{J^2+\\delta^2}</span> is even in <span class=\"fl-inline\">\\delta</span>. Reversing the bias interchanges the two sites, so <span class=\"fl-inline\">P_L</span> becomes about 0.146. Measuring the splitting alone does not identify which site is favored.</p>"
    }
   ]
  },
@@ -74,6 +85,17 @@ Feynman.add('3-10', 'lessons', [
    {
     "body": "<p>The range-mass connection informs pion physics, screened interactions, effective field theory, particle exchange, and the interpretation of short- versus long-range forces.</p><p><b>Transfer task.</b> Starting from Nuclear forces, change one apparatus setting or one model parameter in this application: The range-mass connection informs pion physics, screened interactions, effective field theory, particle exchange, and the interpretation of short- versus long-range forces. Predict first which amplitude or matrix element changes, then which probability changes, and finally which recorded frequency would reveal it. This sequence turns the section into a reusable method rather than an isolated formula.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/3-10T-07-16.webp\" alt=\"Nuclear Force Exchange · N N · exchange amplitude · state exchange creates an effective interaction whose range reflects the mediator\"></button><figcaption>A massive mediator produces a finite-range historical Yukawa tail, with modern-theory boundaries marked.</figcaption></figure>",
     "heading": "Applications"
+   },
+   {
+    "body": "<p>Suppose the magnitude of a central potential is modeled over a limited range by <span class=\"fl-inline\">|V(r)|=C e^{-r/\\lambda}/r</span>. At <span class=\"fl-inline\">r=1.0</span> fm its magnitude is 20 MeV, and at 3.0 fm it is 1.67 MeV. Estimate <span class=\"fl-inline\">\\lambda</span> without knowing <span class=\"fl-inline\">C</span>.</p><p>Multiply by <span class=\"fl-inline\">r</span> before comparing the two points. This removes the geometric factor and isolates the exponential.</p><span class=\"fl-display\">\\frac{3.0(1.67)}{1.0(20)}\\simeq0.25=e^{-2.0\\,\\mathrm{fm}/\\lambda}.</span><p>Taking a logarithm gives <span class=\"fl-inline\">\\lambda\\simeq2.0/\\ln4=1.44</span> fm. In the illustrative single-mass exchange model this corresponds to <span class=\"fl-inline\">mc^2=\\hbar c/\\lambda\\simeq137</span> MeV. Actual nuclear interactions have several contributions, so a range inferred this way describes the assumed tail.</p>",
+    "heading": "Worked example - Extracting a range from an illustrative force law",
+    "kind": "example"
+   },
+   {
+    "body": "<p>If <span class=\"fl-inline\">r|V(r)|</span> were constant instead, what would happen to the inferred range? What radial dependence would remain?</p>",
+    "heading": "Self-check",
+    "kind": "check",
+    "answer": "<p>The ratio would be one and the logarithmic slope zero. Within this model the inverse range then vanishes, leaving a <span class=\"fl-inline\">1/r</span> potential. A limited set of nearly equal data points could also indicate a range much longer than the measured interval.</p>"
    }
   ]
  },
@@ -113,6 +135,17 @@ Feynman.add('3-10', 'lessons', [
    {
     "body": "<p>Spin-spatial symmetry explains covalent bonding, exchange splitting, singlet-triplet spectroscopy, valence-bond theory, and the foundations of many-electron structure.</p><p><b>Transfer task.</b> Starting from The hydrogen molecule, change one apparatus setting or one model parameter in this application: Spin-spatial symmetry explains covalent bonding, exchange splitting, singlet-triplet spectroscopy, valence-bond theory, and the foundations of many-electron structure. Predict first which amplitude or matrix element changes, then which probability changes, and finally which recorded frequency would reveal it. This sequence turns the section into a reusable method rather than an isolated formula.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/3-10T-09-16.webp\" alt=\"Hydrogen Molecule Bond · + + · e e · spatial symmetry and antisymmetric spin allow two electrons to share a bond\"></button><figcaption>Fermion antisymmetry pairs singlet spin with symmetric bonding space and triplet spin with antisymmetric space.</figcaption></figure>",
     "heading": "Applications"
+   },
+   {
+    "body": "<p>Model two localized orthogonal orbitals <span class=\"fl-inline\">A</span> and <span class=\"fl-inline\">B</span> and the bonding orbital <span class=\"fl-inline\">g=(A+B)/\\sqrt2</span>. Put two electrons with a singlet spin state in <span class=\"fl-inline\">g</span>. What fraction of the spatial probability has both electrons at the same site?</p><p>Expand the symmetric spatial product, suppressing the spin factor.</p><span class=\"fl-display\">g(1)g(2)=\\tfrac12\\left(AA+AB+BA+BB\\right).</span><p>The four ordered product vectors are orthogonal. The probabilities for both on A and both on B are each <span class=\"fl-inline\">1/4</span>, so the total probability of double occupancy is <span class=\"fl-inline\">1/2</span>. A model charging an extra energy <span class=\"fl-inline\">U</span> for double occupancy contributes <span class=\"fl-inline\">U/2</span> to this trial state's expectation. This explains why electron repulsion can favor a more correlated state than this simple orbital product.</p>",
+    "heading": "Worked example - The cost of putting both electrons on one site",
+    "kind": "example"
+   },
+   {
+    "body": "<p>Compare with the normalized spatial state <span class=\"fl-inline\">(AB+BA)/\\sqrt2</span> for the same singlet spin. Does avoiding double occupancy prove this second trial state has lower total energy?</p>",
+    "heading": "Self-check",
+    "kind": "check",
+    "answer": "<p>Its double-occupancy probability is zero, so it saves <span class=\"fl-inline\">U/2</span> in that part of the energy. The two trial states can have different kinetic and hopping energies. The full Hamiltonian must be compared before selecting the lower state.</p>"
    }
   ]
  },
@@ -152,6 +185,17 @@ Feynman.add('3-10', 'lessons', [
    {
     "body": "<p>Benzene motivates aromaticity, delocalization, selection rules, cyclic tight-binding bands, valence-bond resonance, and the need to distinguish energy splitting from optical intensity.</p><p><b>Transfer task.</b> Starting from The benzene molecule, change one apparatus setting or one model parameter in this application: Benzene motivates aromaticity, delocalization, selection rules, cyclic tight-binding bands, valence-bond resonance, and the need to distinguish energy splitting from optical intensity. Predict first which amplitude or matrix element changes, then which probability changes, and finally which recorded frequency would reveal it. This sequence turns the section into a reusable method rather than an isolated formula.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/3-10T-11-20.webp\" alt=\"Benzene Ring States · C · C · C · C · C · C · cyclic coupling creates delocalized ring states and characteristic level degeneracies\"></button><figcaption>Kekulé configurations feed a larger delocalized six-orbital pi system rather than classically alternating.</figcaption></figure>",
     "heading": "Applications"
+   },
+   {
+    "body": "<p>In a six-site ring give each site energy <span class=\"fl-inline\">\\alpha</span> and couple nearest neighbors by <span class=\"fl-inline\">-J</span> with <span class=\"fl-inline\">J&gt;0</span>. For an amplitude changing by phase <span class=\"fl-inline\">q</span> at each step, the two neighbors contribute <span class=\"fl-inline\">-J(e^{iq}+e^{-iq})</span>. What energy do six independent pi electrons have in this model?</p><p>A circuit of the ring must restore the original amplitude, so <span class=\"fl-inline\">q=2\\pi n/6</span>. The levels are</p><span class=\"fl-display\">E_n=\\alpha-2J\\cos(2\\pi n/6).</span><p>The lowest energy is <span class=\"fl-inline\">\\alpha-2J</span>. The next two orbitals at <span class=\"fl-inline\">n=1,5</span> both have energy <span class=\"fl-inline\">\\alpha-J</span>. Each accepts two spins, filling these three orbitals. The total is <span class=\"fl-inline\">6\\alpha-8J</span>. Three disconnected identical two-site bonds would give <span class=\"fl-inline\">6\\alpha-6J</span>. Delocalization lowers the energy by <span class=\"fl-inline\">2J</span> within these simplifying assumptions.</p>",
+    "heading": "Worked example - Filling the six orbitals of a simple benzene ring",
+    "kind": "example"
+   },
+   {
+    "body": "<p>What is the gap between the highest occupied and lowest empty one-electron levels in this model? Is that enough to guarantee a strong absorption line?</p>",
+    "heading": "Self-check",
+    "kind": "check",
+    "answer": "<p>The next pair at <span class=\"fl-inline\">n=2,4</span> lies at <span class=\"fl-inline\">\\alpha+J</span>, giving a gap of <span class=\"fl-inline\">2J</span>. Optical strength also requires a nonzero transition dipole. Interactions and molecular vibrations can alter the actual observed spectrum.</p>"
    }
   ]
  },
@@ -191,6 +235,17 @@ Feynman.add('3-10', 'lessons', [
    {
     "body": "<p>Conjugation principles guide pigments, organic electronics, biological chromophores, solar cells, fluorescent probes, and tunable optical materials.</p><p><b>Transfer task.</b> Starting from Dyes, change one apparatus setting or one model parameter in this application: Conjugation principles guide pigments, organic electronics, biological chromophores, solar cells, fluorescent probes, and tunable optical materials. Predict first which amplitude or matrix element changes, then which probability changes, and finally which recorded frequency would reveal it. This sequence turns the section into a reusable method rather than an isolated formula.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/3-10T-13-16.webp\" alt=\"Dye Conjugation · longer conjugation lowers the electronic gap and shifts absorption toward red\"></button><figcaption>Conjugation changes optical gaps while symmetry and transition dipoles control absorption strength.</figcaption></figure>",
     "heading": "Applications"
+   },
+   {
+    "body": "<p>Use a one-dimensional box as a simple model for an even number <span class=\"fl-inline\">N</span> of mobile electrons in a conjugated chain of length <span class=\"fl-inline\">L</span>. Each spatial level <span class=\"fl-inline\">E_n=n^2h^2/(8mL^2)</span> holds two spins. Compare a six-electron chain with a twelve-electron chain twice as long.</p><p>The highest occupied level is <span class=\"fl-inline\">n=N/2</span>. Subtract its energy from that of the next level.</p><span class=\"fl-display\">\\Delta E=\\frac{h^2}{8mL^2}\\left[(n+1)^2-n^2\\right]=\\frac{h^2(N+1)}{8mL^2}.</span><p>Doubling both <span class=\"fl-inline\">N</span> and <span class=\"fl-inline\">L</span> changes the gap by <span class=\"fl-inline\">13/(4\\cdot7)=13/28</span>. For an allowed transition the corresponding wavelength increases by <span class=\"fl-inline\">28/13\\simeq2.15</span>. Filling the added electron states offsets part of the simple inverse-square length effect.</p>",
+    "heading": "Worked example - Why the optical gap of a longer chain can shrink",
+    "kind": "example"
+   },
+   {
+    "body": "<p>If the length alone doubled with six electrons still present, what wavelength ratio would this model give? Why is that a different prediction?</p>",
+    "heading": "Self-check",
+    "kind": "check",
+    "answer": "<p>The occupied quantum number would remain <span class=\"fl-inline\">n=3</span>. The entire energy difference would fall by a factor of four and the wavelength would quadruple. Adding electrons changes which two levels define the optical gap.</p>"
    }
   ]
  },
@@ -230,6 +285,17 @@ Feynman.add('3-10', 'lessons', [
    {
     "body": "<p>The Pauli Hamiltonian controls Stern-Gerlach splitting, magnetic resonance, spin qubits, magnetometry, and every effective two-level system written as an effective field.</p><p><b>Transfer task.</b> Starting from The Hamiltonian of a spin one-half particle in a magnetic field, change one apparatus setting or one model parameter in this application: The Pauli Hamiltonian controls Stern-Gerlach splitting, magnetic resonance, spin qubits, magnetometry, and every effective two-level system written as an effective field. Predict first which amplitude or matrix element changes, then which probability changes, and finally which recorded frequency would reveal it. This sequence turns the section into a reusable method rather than an isolated formula.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/3-10T-15-15.webp\" alt=\"Spin Magnetic Precession · magnetic field · the two-state magnetic Hamiltonian produces Larmor precession of the electron spin\"></button><figcaption>An arbitrary magnetic field sets a Pauli effective axis, energy gap, half-angle spinors, and Bloch precession.</figcaption></figure>",
     "heading": "Applications"
+   },
+   {
+    "body": "<p>For a two-state system with <span class=\"fl-inline\">H=-\\mu\\boldsymbol\\sigma\\cdot\\mathbf B</span> and <span class=\"fl-inline\">\\mu&gt;0</span>, suppose <span class=\"fl-inline\">H_{11}=-2\\mu B_0</span> and <span class=\"fl-inline\">H_{12}=-(3+4i)\\mu B_0</span>, with no common energy offset. Find the field and the energy separation.</p><p>Compare the diagonal with <span class=\"fl-inline\">-\\mu B_z</span>, then match the real and imaginary parts of <span class=\"fl-inline\">-\\mu(B_x-iB_y)</span>. The sign of the imaginary part fixes the sign of the transverse <span class=\"fl-inline\">y</span> component.</p><span class=\"fl-display\">\\mathbf B=B_0(3,-4,2),\\qquad |\\mathbf B|=\\sqrt{29}\\,B_0</span><p>for positive <span class=\"fl-inline\">B_0</span>. Hermiticity gives <span class=\"fl-inline\">H_{21}=H_{12}^*</span>. The two energies are <span class=\"fl-inline\">\\pm\\sqrt{29}\\,\\mu B_0</span>, separated by <span class=\"fl-inline\">2\\sqrt{29}\\,\\mu B_0</span>. All three field components contribute to the splitting.</p>",
+    "heading": "Worked example - Reconstructing a magnetic field from matrix entries",
+    "kind": "example"
+   },
+   {
+    "body": "<p>If only the two off-diagonal entries are complex conjugated in this fixed basis, which component changes sign? Can the measured energies distinguish the two fields?</p>",
+    "heading": "Self-check",
+    "kind": "check",
+    "answer": "<p>The real part is unchanged and the imaginary part reverses, so only <span class=\"fl-inline\">B_y</span> changes sign. Both fields have the same length, hence the same spectrum. A directional spin measurement is needed to distinguish them.</p>"
    }
   ]
  },
@@ -269,6 +335,17 @@ Feynman.add('3-10', 'lessons', [
    {
     "body": "<p>Electron spin resonance, near-resonant transverse-field control, spin masers, magnetic resonance imaging, atomic clocks, precision <i>g</i>-factor tests, and coherent qubit rotations all use this phase-precession relation.</p><p><b>Transfer task.</b> Starting from The spinning electron in a magnetic field, change one apparatus setting or one model parameter in this application: Electron spin resonance, near-resonant transverse-field control, spin masers, magnetic resonance imaging, atomic clocks, precision <i>g</i>-factor tests, and coherent qubit rotations all use this phase-precession relation. Predict first which amplitude or matrix element changes, then which probability changes, and finally which recorded frequency would reveal it. This sequence turns the section into a reusable method rather than an isolated formula.</p>",
     "heading": "Applications"
+   },
+   {
+    "body": "<p>A beam of electrons begins with mean spin along <span class=\"fl-inline\">+x</span> in a uniform field along <span class=\"fl-inline\">+z</span>. The signed gyromagnetic ratio is <span class=\"fl-inline\">\\gamma_e&lt;0</span>. Which way does the mean spin initially move, and how long does a quarter turn take if <span class=\"fl-inline\">|\\gamma_e|/(2\\pi)=28</span> GHz/T and <span class=\"fl-inline\">B=2.0</span> mT?</p><p>The cross product <span class=\"fl-inline\">\\langle\\mathbf S\\rangle\\times\\mathbf B</span> points along <span class=\"fl-inline\">-y</span>. Multiplication by the negative gyromagnetic ratio makes the derivative point along <span class=\"fl-inline\">+y</span>. The cyclic frequency is <span class=\"fl-inline\">28(0.0020)</span> GHz, or 56 MHz.</p><span class=\"fl-display\">t_{1/4}=\\frac1{4f}=\\frac1{4(56\\times10^6)}\\,\\mathrm{s}\\simeq4.46\\,\\mathrm{ns}.</span><p>After a quarter cycle a positive <span class=\"fl-inline\">y</span> analyzer transmits an ideally polarized beam. The sign would be lost if only the positive energy gap were used to describe the motion.</p>",
+    "heading": "Worked example - Determining the electron's sense of precession",
+    "kind": "example"
+   },
+   {
+    "body": "<p>At that instant which way does the electron's mean magnetic moment point? What if the original magnetic field is reversed?</p>",
+    "heading": "Self-check",
+    "kind": "check",
+    "answer": "<p>Since <span class=\"fl-inline\">\\boldsymbol\\mu_e=\\gamma_e\\mathbf S</span>, the magnetic moment points along <span class=\"fl-inline\">-y</span> when the spin points along <span class=\"fl-inline\">+y</span>. Reversing the field reverses the sense of precession while keeping its speed fixed. The quarter-turn spin then points toward <span class=\"fl-inline\">-y</span> and the moment toward <span class=\"fl-inline\">+y</span>.</p>"
    }
   ]
  },
