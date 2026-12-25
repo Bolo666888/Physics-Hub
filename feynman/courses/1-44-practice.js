@@ -604,7 +604,8 @@ Feynman.add('1-44', 'practice', {
    "id": "FRQ-01",
    "page": 14,
    "title": "First-law energy ledger",
-   "prompt": "<p>A closed gas absorbs <i>820 J</i> while doing <i>260 J</i> of expansion work.</p><p><b>(a) (3 points)</b> Define the system and state the signs of <i>Q</i> and <i>W</i>.</p><p><b>(b) (3 points)</b> Calculate <i>Δ U</i>.</p><p><b>(c) (3 points)</b> Express the same calculation using work done on the system.</p><p><b>(d) (3 points)</b> Explain why heat and work are not state functions even though their combination determines <i>Δ U</i>.</p>"
+   "prompt": "<p>A closed gas absorbs <i>820 J</i> while doing <i>260 J</i> of expansion work.</p><p><b>(a) (3 points)</b> Define the system and state the signs of <i>Q</i> and <i>W</i>.</p><p><b>(b) (3 points)</b> Calculate <i>Δ U</i>.</p><p><b>(c) (3 points)</b> Express the same calculation using work done on the system.</p><p><b>(d) (3 points)</b> Explain why heat and work are not state functions even though their combination determines <i>Δ U</i>.</p>",
+   "section": "1"
   },
   {
    "id": "FRQ-02",
@@ -617,7 +618,8 @@ Feynman.add('1-44', 'practice', {
    "id": "FRQ-03",
    "page": 14,
    "title": "Cyclic heat engine",
-   "prompt": "<p>An engine absorbs <i>2.50 kJ</i>, rejects <i>1.60 kJ</i>, and runs at <i>15.0</i> cycles per second.</p><p><b>(a) (3 points)</b> Calculate work per cycle.</p><p><b>(b) (3 points)</b> Calculate thermal efficiency.</p><p><b>(c) (3 points)</b> Calculate power output.</p><p><b>(d) (3 points)</b> Explain why the first law alone cannot determine whether this engine is physically possible.</p>"
+   "prompt": "<p>An engine absorbs <i>2.50 kJ</i>, rejects <i>1.60 kJ</i>, and runs at <i>15.0</i> cycles per second.</p><p><b>(a) (3 points)</b> Calculate work per cycle.</p><p><b>(b) (3 points)</b> Calculate thermal efficiency.</p><p><b>(c) (3 points)</b> Calculate power output.</p><p><b>(d) (3 points)</b> Explain why the first law alone cannot determine whether this engine is physically possible.</p>",
+   "section": "1"
   },
   {
    "id": "FRQ-04",
@@ -630,25 +632,29 @@ Feynman.add('1-44', 'practice', {
    "id": "FRQ-05",
    "page": 15,
    "title": "Refrigerator and heat pump",
-   "prompt": "<p>A refrigerator removes <i>1.20 kJ</i> from a cold compartment while consuming <i>0.40 kJ</i> of work per cycle.</p><p><b>(a) (3 points)</b> Find heat rejected to the room.</p><p><b>(b) (3 points)</b> Find <i>COP<sub>R</sub></i> and <i>COP<sub>HP</sub></i>.</p><p><b>(c) (3 points)</b> Explain why either COP may exceed one without violating energy conservation.</p><p><b>(d) (3 points)</b> Predict the room's net thermal effect if the refrigerator door is left open.</p>"
+   "prompt": "<p>A refrigerator removes <i>1.20 kJ</i> from a cold compartment while consuming <i>0.40 kJ</i> of work per cycle.</p><p><b>(a) (3 points)</b> Find heat rejected to the room.</p><p><b>(b) (3 points)</b> Find <i>COP<sub>R</sub></i> and <i>COP<sub>HP</sub></i>.</p><p><b>(c) (3 points)</b> Explain why either COP may exceed one without violating energy conservation.</p><p><b>(d) (3 points)</b> Predict the room's net thermal effect if the refrigerator door is left open.</p>",
+   "section": "2"
   },
   {
    "id": "FRQ-06",
    "page": 15,
    "title": "Carnot-cycle reasoning",
-   "prompt": "<p><b>(a) (3 points)</b> List the four forward Carnot-engine steps in order.</p><p><b>(b) (3 points)</b> State the heat and work signs during each step.</p><p><b>(c) (3 points)</b> Sketch the clockwise loop on a <i>pV</i> diagram and identify net work.</p><p><b>(d) (3 points)</b> Explain the mechanical and thermal conditions required for reversibility.</p>"
+   "prompt": "<p><b>(a) (3 points)</b> List the four forward Carnot-engine steps in order.</p><p><b>(b) (3 points)</b> State the heat and work signs during each step.</p><p><b>(c) (3 points)</b> Sketch the clockwise loop on a <i>pV</i> diagram and identify net work.</p><p><b>(d) (3 points)</b> Explain the mechanical and thermal conditions required for reversibility.</p>",
+   "section": "3"
   },
   {
    "id": "FRQ-07",
    "page": 15,
    "title": "Carnot efficiency and entropy transfer",
-   "prompt": "<p>A reversible engine operates between <i>T<sub>H</sub>=750 K</i> and <i>T<sub>C</sub>=300 K</i> while absorbing <i>Q<sub>H</sub>=2.00 kJ</i>.</p><p><b>(a) (3 points)</b> Calculate maximum efficiency.</p><p><b>(b) (3 points)</b> Calculate work and rejected heat.</p><p><b>(c) (3 points)</b> Calculate the entropy changes of both reservoirs.</p><p><b>(d) (3 points)</b> Explain why a real engine between these reservoirs produces no more work for the same <i>Q<sub>H</sub></i>.</p>"
+   "prompt": "<p>A reversible engine operates between <i>T<sub>H</sub>=750 K</i> and <i>T<sub>C</sub>=300 K</i> while absorbing <i>Q<sub>H</sub>=2.00 kJ</i>.</p><p><b>(a) (3 points)</b> Calculate maximum efficiency.</p><p><b>(b) (3 points)</b> Calculate work and rejected heat.</p><p><b>(c) (3 points)</b> Calculate the entropy changes of both reservoirs.</p><p><b>(d) (3 points)</b> Explain why a real engine between these reservoirs produces no more work for the same <i>Q<sub>H</sub></i>.</p>",
+   "section": "4"
   },
   {
    "id": "FRQ-08",
    "page": 15,
    "title": "Ideal-gas isothermal leg",
-   "prompt": "<p>Half a mole of ideal gas expands reversibly at <i>600 K</i> from <i>V<sub>1</sub></i> to <i>3V<sub>1</sub></i>.</p><p><b>(a) (3 points)</b> Derive the work integral.</p><p><b>(b) (3 points)</b> Calculate work numerically.</p><p><b>(c) (3 points)</b> Find <i>Δ U</i>, <i>Q</i>, and <i>Δ S</i>.</p><p><b>(d) (3 points)</b> State two assumptions and test the limit <i>V<sub>2</sub>→ V<sub>1</sub></i>.</p>"
+   "prompt": "<p>Half a mole of ideal gas expands reversibly at <i>600 K</i> from <i>V<sub>1</sub></i> to <i>3V<sub>1</sub></i>.</p><p><b>(a) (3 points)</b> Derive the work integral.</p><p><b>(b) (3 points)</b> Calculate work numerically.</p><p><b>(c) (3 points)</b> Find <i>Δ U</i>, <i>Q</i>, and <i>Δ S</i>.</p><p><b>(d) (3 points)</b> State two assumptions and test the limit <i>V<sub>2</sub>→ V<sub>1</sub></i>.</p>",
+   "section": "3"
   },
   {
    "id": "FRQ-09",
@@ -661,67 +667,78 @@ Feynman.add('1-44', 'practice', {
    "id": "FRQ-10",
    "page": 16,
    "title": "Thermodynamic temperature",
-   "prompt": "<p>A reversible engine rejects <i>480 J</i> to a <i>300 K</i> reservoir after absorbing <i>960 J</i> from an unknown-temperature reservoir.</p><p><b>(a) (3 points)</b> Use reversible heat ratios to find the unknown temperature.</p><p><b>(b) (3 points)</b> Calculate work and efficiency.</p><p><b>(c) (3 points)</b> Explain how this procedure defines temperature independently of working substance.</p><p><b>(d) (3 points)</b> Explain why using Celsius ratios would be invalid.</p>"
+   "prompt": "<p>A reversible engine rejects <i>480 J</i> to a <i>300 K</i> reservoir after absorbing <i>960 J</i> from an unknown-temperature reservoir.</p><p><b>(a) (3 points)</b> Use reversible heat ratios to find the unknown temperature.</p><p><b>(b) (3 points)</b> Calculate work and efficiency.</p><p><b>(c) (3 points)</b> Explain how this procedure defines temperature independently of working substance.</p><p><b>(d) (3 points)</b> Explain why using Celsius ratios would be invalid.</p>",
+   "section": "5"
   },
   {
    "id": "FRQ-11",
    "page": 16,
    "title": "Entropy of isothermal expansion",
-   "prompt": "<p>Two moles of ideal gas expand reversibly and isothermally from <i>10.0 L</i> to <i>15.0 L</i>.</p><p><b>(a) (3 points)</b> Derive <i>Δ S=nRln(V<sub>2</sub>/V<sub>1</sub>)</i>.</p><p><b>(b) (3 points)</b> Calculate <i>Δ S</i>.</p><p><b>(c) (3 points)</b> If the gas is at <i>400 K</i>, calculate heat absorbed.</p><p><b>(d) (3 points)</b> Find the reservoir entropy change and the total entropy change.</p>"
+   "prompt": "<p>Two moles of ideal gas expand reversibly and isothermally from <i>10.0 L</i> to <i>15.0 L</i>.</p><p><b>(a) (3 points)</b> Derive <i>Δ S=nRln(V<sub>2</sub>/V<sub>1</sub>)</i>.</p><p><b>(b) (3 points)</b> Calculate <i>Δ S</i>.</p><p><b>(c) (3 points)</b> If the gas is at <i>400 K</i>, calculate heat absorbed.</p><p><b>(d) (3 points)</b> Find the reservoir entropy change and the total entropy change.</p>",
+   "section": "6"
   },
   {
    "id": "FRQ-12",
    "page": 16,
    "title": "Free expansion",
-   "prompt": "<p>One mole of ideal gas freely expands into vacuum in an insulated container from <i>V</i> to <i>2V</i>.</p><p><b>(a) (3 points)</b> Determine <i>Q</i>, <i>W</i>, and <i>Δ U</i>.</p><p><b>(b) (3 points)</b> Determine the ideal-gas temperature change.</p><p><b>(c) (3 points)</b> Calculate <i>Δ S</i> using a reversible comparison path.</p><p><b>(d) (3 points)</b> Explain why <i>Q=0</i> does not imply <i>Δ S=0</i>.</p>"
+   "prompt": "<p>One mole of ideal gas freely expands into vacuum in an insulated container from <i>V</i> to <i>2V</i>.</p><p><b>(a) (3 points)</b> Determine <i>Q</i>, <i>W</i>, and <i>Δ U</i>.</p><p><b>(b) (3 points)</b> Determine the ideal-gas temperature change.</p><p><b>(c) (3 points)</b> Calculate <i>Δ S</i> using a reversible comparison path.</p><p><b>(d) (3 points)</b> Explain why <i>Q=0</i> does not imply <i>Δ S=0</i>.</p>",
+   "section": "6"
   },
   {
    "id": "FRQ-13",
    "page": 16,
    "title": "Spontaneous heat flow",
-   "prompt": "<p>Heat <i>Q=1.50 kJ</i> flows from a <i>450 K</i> reservoir to a <i>300 K</i> reservoir.</p><p><b>(a) (3 points)</b> Calculate each reservoir's entropy change.</p><p><b>(b) (3 points)</b> Calculate total entropy change.</p><p><b>(c) (3 points)</b> Explain the sign using the second law.</p><p><b>(d) (3 points)</b> Predict the reversible limit as the two temperatures approach one another.</p>"
+   "prompt": "<p>Heat <i>Q=1.50 kJ</i> flows from a <i>450 K</i> reservoir to a <i>300 K</i> reservoir.</p><p><b>(a) (3 points)</b> Calculate each reservoir's entropy change.</p><p><b>(b) (3 points)</b> Calculate total entropy change.</p><p><b>(c) (3 points)</b> Explain the sign using the second law.</p><p><b>(d) (3 points)</b> Predict the reversible limit as the two temperatures approach one another.</p>",
+   "section": "6"
   },
   {
    "id": "FRQ-14",
    "page": 17,
    "title": "Friction and entropy generation",
-   "prompt": "<p>A brake dissipates <i>8.00 kJ</i> of mechanical work into a large body maintained near <i>400 K</i>.</p><p><b>(a) (3 points)</b> Apply the energy ledger.</p><p><b>(b) (3 points)</b> Estimate entropy generated.</p><p><b>(c) (3 points)</b> Explain why work transfer itself is not assigned entropy in this simple balance.</p><p><b>(d) (3 points)</b> Identify two corrections needed if the brake temperature changes substantially.</p>"
+   "prompt": "<p>A brake dissipates <i>8.00 kJ</i> of mechanical work into a large body maintained near <i>400 K</i>.</p><p><b>(a) (3 points)</b> Apply the energy ledger.</p><p><b>(b) (3 points)</b> Estimate entropy generated.</p><p><b>(c) (3 points)</b> Explain why work transfer itself is not assigned entropy in this simple balance.</p><p><b>(d) (3 points)</b> Identify two corrections needed if the brake temperature changes substantially.</p>",
+   "section": "6"
   },
   {
    "id": "FRQ-15",
    "page": 17,
    "title": "Mixing finite water samples",
-   "prompt": "<p>Equal <i>0.500 kg</i> samples of water at <i>350 K</i> and <i>290 K</i> are mixed in an insulated container. Take <i>c=4180 J kg<sup>−1</sup>K<sup>−1</sup></i>.</p><p><b>(a) (3 points)</b> Find the final temperature.</p><p><b>(b) (3 points)</b> Calculate the entropy change of each sample.</p><p><b>(c) (3 points)</b> Calculate total entropy generation.</p><p><b>(d) (3 points)</b> Name two experimental corrections and explain why total entropy remains positive.</p>"
+   "prompt": "<p>Equal <i>0.500 kg</i> samples of water at <i>350 K</i> and <i>290 K</i> are mixed in an insulated container. Take <i>c=4180 J kg<sup>−1</sup>K<sup>−1</sup></i>.</p><p><b>(a) (3 points)</b> Find the final temperature.</p><p><b>(b) (3 points)</b> Calculate the entropy change of each sample.</p><p><b>(c) (3 points)</b> Calculate total entropy generation.</p><p><b>(d) (3 points)</b> Name two experimental corrections and explain why total entropy remains positive.</p>",
+   "section": "6"
   },
   {
    "id": "FRQ-16",
    "page": 17,
    "title": "General ideal-gas entropy",
-   "prompt": "<p>Two moles of a monatomic ideal gas move from <i>300 K,10.0 L</i> to <i>450 K,15.0 L</i>. Use <i>C<sub>V</sub>=3R/2</i>.</p><p><b>(a) (3 points)</b> Derive the differential entropy expression from the first law.</p><p><b>(b) (3 points)</b> Integrate to obtain the endpoint formula.</p><p><b>(c) (3 points)</b> Calculate <i>Δ S</i>.</p><p><b>(d) (3 points)</b> Give an equivalent pressure-temperature form and one unit check.</p>"
+   "prompt": "<p>Two moles of a monatomic ideal gas move from <i>300 K,10.0 L</i> to <i>450 K,15.0 L</i>. Use <i>C<sub>V</sub>=3R/2</i>.</p><p><b>(a) (3 points)</b> Derive the differential entropy expression from the first law.</p><p><b>(b) (3 points)</b> Integrate to obtain the endpoint formula.</p><p><b>(c) (3 points)</b> Calculate <i>Δ S</i>.</p><p><b>(d) (3 points)</b> Give an equivalent pressure-temperature form and one unit check.</p>",
+   "section": "6"
   },
   {
    "id": "FRQ-17",
    "page": 17,
    "title": "Complete engine audit",
-   "prompt": "<p>An engine absorbs <i>1500 J</i> from <i>600 K</i>, rejects <i>1000 J</i> to <i>300 K</i>, and returns to its initial state.</p><p><b>(a) (3 points)</b> Calculate work and actual efficiency.</p><p><b>(b) (3 points)</b> Calculate the Carnot ceiling.</p><p><b>(c) (3 points)</b> Calculate total reservoir entropy change.</p><p><b>(d) (3 points)</b> Judge feasibility and quantify the work lost relative to a reversible engine.</p>"
+   "prompt": "<p>An engine absorbs <i>1500 J</i> from <i>600 K</i>, rejects <i>1000 J</i> to <i>300 K</i>, and returns to its initial state.</p><p><b>(a) (3 points)</b> Calculate work and actual efficiency.</p><p><b>(b) (3 points)</b> Calculate the Carnot ceiling.</p><p><b>(c) (3 points)</b> Calculate total reservoir entropy change.</p><p><b>(d) (3 points)</b> Judge feasibility and quantify the work lost relative to a reversible engine.</p>",
+   "section": "6"
   },
   {
    "id": "FRQ-18",
    "page": 18,
    "title": "Third-law calorimetry",
-   "prompt": "<p>A solid is reversibly heated from a low reference temperature <i>T<sub>0</sub></i> to <i>T</i>, with measured heat capacity <i>C<sub>p</sub>(T')</i>, and undergoes one reversible phase transition of latent heat <i>L</i> at <i>T<sub>m</sub></i>.</p><p><b>(a) (3 points)</b> Write the entropy-change integral including the transition.</p><p><b>(b) (3 points)</b> Explain the third-law reference for a perfect crystal.</p><p><b>(c) (3 points)</b> Explain residual entropy and why it qualifies the shorthand statement.</p><p><b>(d) (3 points)</b> State why classical constant heat capacity cannot remain valid to absolute zero.</p>"
+   "prompt": "<p>A solid is reversibly heated from a low reference temperature <i>T<sub>0</sub></i> to <i>T</i>, with measured heat capacity <i>C<sub>p</sub>(T')</i>, and undergoes one reversible phase transition of latent heat <i>L</i> at <i>T<sub>m</sub></i>.</p><p><b>(a) (3 points)</b> Write the entropy-change integral including the transition.</p><p><b>(b) (3 points)</b> Explain the third-law reference for a perfect crystal.</p><p><b>(c) (3 points)</b> Explain residual entropy and why it qualifies the shorthand statement.</p><p><b>(d) (3 points)</b> State why classical constant heat capacity cannot remain valid to absolute zero.</p>",
+   "section": "6"
   },
   {
    "id": "FRQ-19",
    "page": 18,
    "title": "Rubber thermodynamics experiment",
-   "prompt": "<p>Design a safe experiment testing the linked observations that rapid stretching warms rubber, rapid relaxation cools it, and heating a loaded stretched band changes its length.</p><p><b>(a) (3 points)</b> Specify apparatus, system boundary, and procedure.</p><p><b>(b) (3 points)</b> Predict energy transfers for stretching and relaxation.</p><p><b>(c) (3 points)</b> Identify controls, uncertainties, and safety measures.</p><p><b>(d) (3 points)</b> Explain what the experiment demonstrates and what it cannot establish about reversible efficiency.</p>"
+   "prompt": "<p>Design a safe experiment testing the linked observations that rapid stretching warms rubber, rapid relaxation cools it, and heating a loaded stretched band changes its length.</p><p><b>(a) (3 points)</b> Specify apparatus, system boundary, and procedure.</p><p><b>(b) (3 points)</b> Predict energy transfers for stretching and relaxation.</p><p><b>(c) (3 points)</b> Identify controls, uncertainties, and safety measures.</p><p><b>(d) (3 points)</b> Explain what the experiment demonstrates and what it cannot establish about reversible efficiency.</p>",
+   "section": "1"
   },
   {
    "id": "FRQ-20",
    "page": 18,
    "title": "Integrated engine design investigation",
-   "prompt": "<p>You must assess a small heat engine supplied electrically, rejecting heat to room air, and lifting a mass.</p><p><b>(a) (3 points)</b> Specify measurements needed for input heat, useful work, and reservoir temperatures.</p><p><b>(b) (3 points)</b> Give equations for measured efficiency, Carnot ceiling, and a reservoir entropy audit.</p><p><b>(c) (3 points)</b> Design controls for heat leakage, noncyclic stored energy, and temperature gradients.</p><p><b>(d) (3 points)</b> State decision criteria for accepting the data and interpreting an apparent above-Carnot result.</p>"
+   "prompt": "<p>You must assess a small heat engine supplied electrically, rejecting heat to room air, and lifting a mass.</p><p><b>(a) (3 points)</b> Specify measurements needed for input heat, useful work, and reservoir temperatures.</p><p><b>(b) (3 points)</b> Give equations for measured efficiency, Carnot ceiling, and a reservoir entropy audit.</p><p><b>(c) (3 points)</b> Design controls for heat leakage, noncyclic stored energy, and temperature gradients.</p><p><b>(d) (3 points)</b> State decision criteria for accepting the data and interpreting an apparent above-Carnot result.</p>",
+   "section": "6"
   }
  ],
  "reference": "<p>Count heat entering the chosen system as positive <span class=\"fl-inline\">Q</span> and work done by it as positive <span class=\"fl-inline\">W</span>. Use absolute temperatures in kelvin.</p><p><span class=\"fl-inline\">R\\simeq8.314\\,\\mathrm{J/(mol\\,K)}</span></p>"
