@@ -182,7 +182,7 @@ Feynman.add('2-27', 'answers', {
  "MCQ-19": {
   "answer": "C",
   "page": 12,
-  "why": "<p>It contains both current and the electric-field time derivative.</p><p><b>Reasoning path.</b> Solve a Maxwell curl equation for current. Declare the field-only or matter-plus-field subsystem, draw the full boundary with outward normal, and assign signs to accumulation, outward flux, and material work before calculating. Then check units and compare differential and integral balances.</p><p><b>Transfer check.</b> Identify Faraday's later role. Reverse one field, current, or normal and predict which vector direction and signed term changes. If momentum is involved, include density change and tensorial stress flux rather than checking particle forces alone.</p>",
+  "why": "<p>The Ampère–Maxwell law contains the current density explicitly. Solve it for <span class=\"fl-inline\">\\mathbf J</span> before taking the dot product with <span class=\"fl-inline\">\\mathbf E</span>.</p><span class=\"fl-display\">\\mathbf J=\\frac{\\nabla\\times\\mathbf B}{\\mu_0}-\\epsilon_0\\partial_t\\mathbf E</span><p>The cross-product identity then introduces <span class=\"fl-inline\">\\nabla\\times\\mathbf E</span>, which Faraday's law converts to a magnetic time derivative.</p>",
   "other": {
    "A": "<p>It supplies the magnetic derivative later.</p>",
    "B": "<p>It contains no current.</p>",
@@ -192,7 +192,7 @@ Feynman.add('2-27', 'answers', {
  "MCQ-20": {
   "answer": "C",
   "page": 13,
-  "why": "<p>It converts curl products into an energy-flux divergence.</p><p><b>Reasoning path.</b> Track cross-product order and curl terms. Declare the field-only or matter-plus-field subsystem, draw the full boundary with outward normal, and assign signs to accumulation, outward flux, and material work before calculating. Then check units and compare differential and integral balances.</p><p><b>Transfer check.</b> Rearrange for <b><i>E</i></b> <i>·</i> ∇ <i>×</i> <b><i>B</i></b>. Reverse one field, current, or normal and predict which vector direction and signed term changes. If momentum is involved, include density change and tensorial stress flux rather than checking particle forces alone.</p>",
+  "why": "<p>Use the divergence product rule on <span class=\"fl-inline\">\\mathbf E\\times\\mathbf B</span>. For the power term after inserting the current, the useful rearrangement is</p><span class=\"fl-display\">\\begin{aligned}\\mathbf E\\cdot(\\nabla\\times\\mathbf B)={}&amp;\\mathbf B\\cdot(\\nabla\\times\\mathbf E)\\\\&amp;-\\nabla\\cdot(\\mathbf E\\times\\mathbf B).\\end{aligned}</span><p>The last term becomes the signed surface transport after integration.</p>",
   "other": {
    "A": "<p>The derivative structure is missing.</p>",
    "B": "<p>Vector types and units are wrong.</p>",
@@ -202,7 +202,7 @@ Feynman.add('2-27', 'answers', {
  "MCQ-21": {
   "answer": "D",
   "page": 13,
-  "why": "<p>It replaces ∇ <i>×</i> <b><i>E</i></b> with <i>-∂<sub>t</sub></i> <b><i>B</i></b>.</p><p><b>Reasoning path.</b> Look for curl of electric field. Declare the field-only or matter-plus-field subsystem, draw the full boundary with outward normal, and assign signs to accumulation, outward flux, and material work before calculating. Then check units and compare differential and integral balances.</p><p><b>Transfer check.</b> Recover the sign of magnetic energy derivative. Reverse one field, current, or normal and predict which vector direction and signed term changes. If momentum is involved, include density change and tensorial stress flux rather than checking particle forces alone.</p>",
+  "why": "<p>Faraday's law sets <span class=\"fl-inline\">\\nabla\\times\\mathbf E=-\\partial_t\\mathbf B</span>. Dot with <span class=\"fl-inline\">\\mathbf B</span> and use the derivative of a squared norm.</p><span class=\"fl-display\">\\mathbf B\\cdot(\\nabla\\times\\mathbf E)=-\\tfrac12\\partial_t B^2</span><p>The factor <span class=\"fl-inline\">1/\\mu_0</span> then gives the negative time derivative of magnetic energy density on the matter-power side.</p>",
   "other": {
    "A": "<p>That is a material relation.</p>",
    "B": "<p>It concerns potentials.</p>",
@@ -212,17 +212,17 @@ Feynman.add('2-27', 'answers', {
  "MCQ-22": {
   "answer": "C",
   "page": 13,
-  "why": "<p>Electric and magnetic contributions add positively.</p><p><b>Reasoning path.</b> Check units and positivity. Declare the field-only or matter-plus-field subsystem, draw the full boundary with outward normal, and assign signs to accumulation, outward flux, and material work before calculating. Then check units and compare differential and integral balances.</p><p><b>Transfer check.</b> Evaluate when only magnetic field exists. Reverse one field, current, or normal and predict which vector direction and signed term changes. If momentum is involved, include density change and tensorial stress flux rather than checking particle forces alone.</p>",
+  "why": "<p>Poynting's theorem combines the two half-square derivatives into a single positive field energy density.</p><span class=\"fl-display\">u=\\frac{\\epsilon_0 E^2}{2}+\\frac{B^2}{2\\mu_0}</span><p>For a purely magnetic field the first term vanishes. Doubling that magnetic field then quadruples the stored energy per volume.</p>",
   "other": {
    "A": "<p>That is related to flux, not density.</p>",
    "B": "<p>Fields must be squared for energy density.</p>",
-   "D": "<p>The magnetic contribution is not negative.</p>"
+   "D": "<p>A purely magnetic configuration stores positive energy. A minus sign here would assign it negative energy.</p>"
   }
  },
  "MCQ-23": {
   "answer": "D",
   "page": 14,
-  "why": "<p>The cross product gives energy-flow direction and correct magnitude.</p><p><b>Reasoning path.</b> Use right-hand rule and SI units. Declare the field-only or matter-plus-field subsystem, draw the full boundary with outward normal, and assign signs to accumulation, outward flux, and material work before calculating. Then check units and compare differential and integral balances.</p><p><b>Transfer check.</b> Rewrite with <i>ε<sub>0</sub>c<sup>2</sup></i>. Reverse one field, current, or normal and predict which vector direction and signed term changes. If momentum is involved, include density change and tensorial stress flux rather than checking particle forces alone.</p>",
+  "why": "<p>The divergence term in the energy equation identifies both the order of the fields and the SI coefficient. Using <span class=\"fl-inline\">\\mu_0\\epsilon_0 c^2=1</span> gives two equivalent forms.</p><span class=\"fl-display\">\\mathbf S=\\frac{\\mathbf E\\times\\mathbf B}{\\mu_0}=\\epsilon_0 c^2\\mathbf E\\times\\mathbf B</span><p>For fields along <span class=\"fl-inline\">+x</span> and <span class=\"fl-inline\">+y</span> respectively, the flow is toward <span class=\"fl-inline\">+z</span>.</p>",
   "other": {
    "A": "<p>A dot product is scalar.</p>",
    "B": "<p>That is scalar and dimensionally mixed.</p>",
@@ -232,7 +232,7 @@ Feynman.add('2-27', 'answers', {
  "MCQ-24": {
   "answer": "D",
   "page": 14,
-  "why": "<p>The cross product vanishes while the squared fields do not.</p><p><b>Reasoning path.</b> Separate storage from flow. Declare the field-only or matter-plus-field subsystem, draw the full boundary with outward normal, and assign signs to accumulation, outward flux, and material work before calculating. Then check units and compare differential and integral balances.</p><p><b>Transfer check.</b> Rotate one field by 90 degrees. Reverse one field, current, or normal and predict which vector direction and signed term changes. If momentum is involved, include density change and tensorial stress flux rather than checking particle forces alone.</p>",
+  "why": "<p>The energy density depends separately on <span class=\"fl-inline\">E^2</span> and <span class=\"fl-inline\">B^2</span>, while the flux magnitude is <span class=\"fl-inline\">EB|\\sin\\theta|/\\mu_0</span>. Parallel fields store positive energy with zero flux. Rotating one field by <span class=\"fl-inline\">90^\\circ</span> at fixed magnitudes maximizes the flux and leaves the energy density unchanged.</p>",
   "other": {
    "A": "<p>Parallel vectors have zero cross product.</p>",
    "B": "<p>Both contributions may be present.</p>",
@@ -242,7 +242,7 @@ Feynman.add('2-27', 'answers', {
  "MCQ-25": {
   "answer": "A",
   "page": 15,
-  "why": "<p>It is energy crossing area per time.</p><p><b>Reasoning path.</b> Read flux as power per area. Declare the field-only or matter-plus-field subsystem, draw the full boundary with outward normal, and assign signs to accumulation, outward flux, and material work before calculating. Then check units and compare differential and integral balances.</p><p><b>Transfer check.</b> Divide by <i>c<sup>2</sup></i> and identify momentum-density units. Reverse one field, current, or normal and predict which vector direction and signed term changes. If momentum is involved, include density change and tensorial stress flux rather than checking particle forces alone.</p>",
+  "why": "<p>Surface integration of the normal flux gives power, so the vector has units of watts per square meter. Dividing by <span class=\"fl-inline\">c^2</span> converts energy flux to momentum density.</p><span class=\"fl-display\">[\\mathbf S/c^2]=\\frac{\\mathrm{kg}}{\\mathrm{m^2\\,s}}</span><p>This is momentum in <span class=\"fl-inline\">\\mathrm{kg\\,m/s}</span> per cubic meter.</p>",
   "other": {
    "B": "<p>Those are energy-density units.</p>",
    "C": "<p>Those are magnetic-field-strength units.</p>",
@@ -252,11 +252,11 @@ Feynman.add('2-27', 'answers', {
  "MCQ-26": {
   "answer": "B",
   "page": 15,
-  "why": "<p>A correct solver should make the integrated mismatch converge toward zero.</p><p><b>Reasoning path.</b> Use redundant integral verification. Declare the field-only or matter-plus-field subsystem, draw the full boundary with outward normal, and assign signs to accumulation, outward flux, and material work before calculating. Then check units and compare differential and integral balances.</p><p><b>Transfer check.</b> Describe a mesh-refinement test. Reverse one field, current, or normal and predict which vector direction and signed term changes. If momentum is involved, include density change and tensorial stress flux rather than checking particle forces alone.</p>",
+  "why": "<p>At each step sum the change of field energy per time, all outward face powers and the power delivered to matter. This signed sum should approach zero for a well-resolved physical solution.</p><span class=\"fl-display\">R=\\frac{\\Delta U}{\\Delta t}+\\Phi_{\\rm out}+P_{\\rm matter}</span><p>Refine both the mesh and time step while keeping the same physical volume. Compare <span class=\"fl-inline\">|R|</span> to a common nonzero power scale.</p>",
   "other": {
    "A": "<p>Inconsistency often appears as residual.</p>",
    "C": "<p>A conservation check does not select them.</p>",
-   "D": "<p>Residuals reveal rather than eliminate error.</p>"
+   "D": "<p>A small global residual can hide errors of opposite signs in different cells. Also test smaller volumes and check convergence of the fields.</p>"
   }
  },
  "MCQ-27": {

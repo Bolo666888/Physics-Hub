@@ -219,68 +219,74 @@ Feynman.add('2-27', 'practice', {
   {
    "id": "MCQ-19",
    "page": 9,
-   "prompt": "<p>Which law begins the Poynting derivation by expressing current?</p>",
+   "prompt": "<p>In the derivation of Poynting's theorem, which Maxwell equation lets you express the current density directly in terms of the fields?</p>",
    "choices": [
     "Faraday's law alone.",
     "Gauss's magnetic law.",
-    "Ampere-Maxwell law.",
+    "The Ampère–Maxwell law.",
     "Coulomb's force law."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-20",
    "page": 10,
    "prompt": "<p>What vector identity is central to Poynting's theorem?</p>",
    "choices": [
-    "∇ <i>·(</i> <b><i>E</i></b> <i>×</i> <b><i>B</i></b> <i>)=</i> <b><i>E</i></b> <i>·</i> <b><i>B</i></b>",
-    "<b><i>E</i></b> <i>×</i> <b><i>B</i></b> <i>=</i> ∇ <i>E</i>",
-    "∇ <i>·(</i> <b><i>E</i></b> <i>×</i> <b><i>B</i></b> <i>)=</i> <b><i>B</i></b> <i>·</i> ∇ <i>×</i> <b><i>E</i></b> <i>-</i> <b><i>E</i></b> <i>·</i> ∇ <i>×</i> <b><i>B</i></b>",
-    "∇ <i>×(</i> <b><i>E</i></b> <i>×</i> <b><i>B</i></b> <i>)=0</i> always"
-   ]
+    "<span class=\"fl-inline\">\\nabla\\cdot(\\mathbf E\\times\\mathbf B)=\\mathbf E\\cdot\\mathbf B</span>",
+    "<span class=\"fl-inline\">\\mathbf E\\times\\mathbf B=\\nabla\\mathbf E</span>",
+    "<span class=\"fl-inline\">\\nabla\\cdot(\\mathbf E\\times\\mathbf B)=\\mathbf B\\cdot(\\nabla\\times\\mathbf E)-\\mathbf E\\cdot(\\nabla\\times\\mathbf B)</span>",
+    "<span class=\"fl-inline\">\\nabla\\times(\\mathbf E\\times\\mathbf B)=\\mathbf0</span> always"
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-21",
    "page": 10,
-   "prompt": "<p>Which law converts the remaining magnetic curl term into a time derivative?</p>",
+   "prompt": "<p>Which law changes the factor <span class=\"fl-inline\">\\nabla\\times\\mathbf E</span> in <span class=\"fl-inline\">\\mathbf B\\cdot(\\nabla\\times\\mathbf E)</span> into a time derivative?</p>",
    "choices": [
     "Ohm's law.",
     "The Lorenz gauge condition.",
     "Gauss's electric law.",
     "Faraday's law."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-22",
    "page": 10,
    "prompt": "<p>What is the standard vacuum field energy density?</p>",
    "choices": [
-    "<i>u=</i> <b><i>E</i></b> <i>×</i> <b><i>B</i></b>",
-    "<i>u=ε<sub>0</sub>E+B/μ<sub>0</sub></i>",
-    "<i>u=ε<sub>0</sub>E<sup>2</sup>/2+B<sup>2</sup>/(2μ<sub>0</sub>)</i>",
-    "<i>u=ε<sub>0</sub>E<sup>2</sup>/2-B<sup>2</sup>/(2μ<sub>0</sub>)</i>"
-   ]
+    "<span class=\"fl-inline\">u=\\mathbf E\\times\\mathbf B</span>",
+    "<span class=\"fl-inline\">u=\\epsilon_0 E+B/\\mu_0</span>",
+    "<span class=\"fl-inline\">u=\\epsilon_0 E^2/2+B^2/(2\\mu_0)</span>",
+    "<span class=\"fl-inline\">u=\\epsilon_0 E^2/2-B^2/(2\\mu_0)</span>"
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-23",
    "page": 10,
-   "prompt": "<p>What is Poynting vector in vacuum?</p>",
+   "prompt": "<p>Which expression gives the vacuum Poynting vector in SI?</p>",
    "choices": [
-    "<b><i>S</i></b> <i>=</i> <b><i>E</i></b> <i>·</i> <b><i>B</i></b>",
-    "<b><i>S</i></b> <i>=ε<sub>0</sub>(E<sup>2</sup>+B<sup>2</sup>)</i>",
-    "<b><i>S</i></b> <i>=</i> <b><i>B</i></b> <i>×</i> <b><i>E</i></b>",
-    "<b><i>S</i></b> <i>=</i> <b><i>E</i></b> <i>×</i> <b><i>B</i></b> <i>/μ<sub>0</sub></i>"
-   ]
+    "<span class=\"fl-inline\">\\mathbf S=\\mathbf E\\cdot\\mathbf B</span>",
+    "<span class=\"fl-inline\">\\mathbf S=\\epsilon_0(E^2+B^2)</span>",
+    "<span class=\"fl-inline\">\\mathbf S=\\mathbf B\\times\\mathbf E</span>",
+    "<span class=\"fl-inline\">\\mathbf S=\\mathbf E\\times\\mathbf B/\\mu_0</span>"
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-24",
    "page": 10,
-   "prompt": "<p>If nonzero <b><i>E</i></b> and <b><i>B</i></b> are parallel, what is true?</p>",
+   "prompt": "<p>If nonzero <span class=\"fl-inline\">\\mathbf E</span> and <span class=\"fl-inline\">\\mathbf B</span> are parallel at a point in vacuum, which statement holds there?</p>",
    "choices": [
     "Flux is maximal.",
     "Only magnetic density is allowed.",
     "Both density and flux vanish.",
     "Energy density is positive but Poynting vector is zero."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-25",
@@ -291,7 +297,8 @@ Feynman.add('2-27', 'practice', {
     "Joules per cubic metre.",
     "Amperes per metre.",
     "Newtons per coulomb."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-26",
@@ -302,7 +309,8 @@ Feynman.add('2-27', 'practice', {
     "An energy residual checking accumulation, boundary flux, and material work.",
     "It removes the need for boundary conditions.",
     "It guarantees zero discretization error."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-27",
