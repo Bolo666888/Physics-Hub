@@ -604,25 +604,29 @@ Feynman.add('1-49', 'practice', {
    "id": "FRQ-01",
    "page": 14,
    "title": "Fixed-end pulse reflection",
-   "prompt": "<p>A string occupies <i>x≥0</i> and is clamped at <i>x=0</i>. An incident pulse has shape <i>F(x+ct)</i>.</p><p><b>(a) (3 points)</b> Construct a reflected term that enforces the clamp.</p><p><b>(b) (3 points)</b> Verify the boundary condition for every time.</p><p><b>(c) (3 points)</b> State the displacement phase change and energy interpretation.</p><p><b>(d) (3 points)</b> Contrast the result with an ideal free endpoint.</p>"
+   "prompt": "<p>A string occupies <i>x≥0</i> and is clamped at <i>x=0</i>. An incident pulse has shape <i>F(x+ct)</i>.</p><p><b>(a) (3 points)</b> Construct a reflected term that enforces the clamp.</p><p><b>(b) (3 points)</b> Verify the boundary condition for every time.</p><p><b>(c) (3 points)</b> State the displacement phase change and energy interpretation.</p><p><b>(d) (3 points)</b> Contrast the result with an ideal free endpoint.</p>",
+   "section": "1"
   },
   {
    "id": "FRQ-02",
    "page": 15,
    "title": "Standing wave from reflection",
-   "prompt": "<p>An incident harmonic wave <i>Ae<sup>i(ω t-kx)</sup></i> reflects from a clamp with equal magnitude.</p><p><b>(a) (3 points)</b> Write the complex total wave.</p><p><b>(b) (3 points)</b> Reduce it to a standing-wave spatial and temporal product.</p><p><b>(c) (3 points)</b> Locate all nodes and the nearest antinode.</p><p><b>(d) (3 points)</b> Explain why every moving point has one frequency although amplitudes differ.</p>"
+   "prompt": "<p>A string lies along <span class=\"fl-inline\">x\\le0</span> and is clamped at <span class=\"fl-inline\">x=0</span>. An incident harmonic wave <span class=\"fl-inline\">Ae^{i(\\omega t-kx)}</span> with real <span class=\"fl-inline\">A&gt;0</span>, <span class=\"fl-inline\">\\omega&gt;0</span> and <span class=\"fl-inline\">k&gt;0</span> reflects without loss.</p><p><b>(a) (3 points)</b> Write the complex total wave.</p><p><b>(b) (3 points)</b> Reduce it to a standing-wave spatial and temporal product.</p><p><b>(c) (3 points)</b> Locate all nodes and the nearest antinode.</p><p><b>(d) (3 points)</b> Explain why every moving point has one frequency although amplitudes differ.</p>",
+   "section": "1"
   },
   {
    "id": "FRQ-03",
    "page": 15,
    "title": "Fixed-string natural spectrum",
-   "prompt": "<p>A uniform string of length <i>L=0.80 m</i> is fixed at both ends and has wave speed <i>c=160 m s<sup>−1</sup></i>.</p><p><b>(a) (3 points)</b> Derive the allowed wave numbers.</p><p><b>(b) (3 points)</b> Find the first four frequencies.</p><p><b>(c) (3 points)</b> Find wavelength and interior-node count for <i>n=3</i>.</p><p><b>(d) (3 points)</b> State three assumptions behind exact harmonic spacing.</p>"
+   "prompt": "<p>A uniform string of length <i>L=0.80 m</i> is fixed at both ends and has wave speed <i>c=160 m s<sup>−1</sup></i>.</p><p><b>(a) (3 points)</b> Derive the allowed wave numbers.</p><p><b>(b) (3 points)</b> Find the first four frequencies.</p><p><b>(c) (3 points)</b> Find wavelength and interior-node count for <i>n=3</i>.</p><p><b>(d) (3 points)</b> State three assumptions behind exact harmonic spacing.</p>",
+   "section": "2"
   },
   {
    "id": "FRQ-04",
    "page": 15,
    "title": "Tension and density scaling",
-   "prompt": "<p>A <i>1.20 m</i> string has <i>μ=5.00×10<sup>−3</sup> kg m<sup>−1</sup></i> and tension <i>T=45.0 N</i>.</p><p><b>(a) (3 points)</b> Calculate wave speed.</p><p><b>(b) (3 points)</b> Calculate fundamental and third-harmonic frequencies.</p><p><b>(c) (3 points)</b> Predict the frequencies if tension becomes <i>80.0 N</i>.</p><p><b>(d) (3 points)</b> Use dimensions and a physical limit to check the result.</p>"
+   "prompt": "<p>A uniform string fixed at both ends has length <span class=\"fl-inline\">1.20\\,\\mathrm m</span>, mass per length <span class=\"fl-inline\">\\mu=5.00\\times10^{-3}\\,\\mathrm{kg/m}</span> and tension <span class=\"fl-inline\">T=45.0\\,\\mathrm N</span>. Assume the length and mass per length remain fixed when the tension changes.</p><p><b>(a) (3 points)</b> Calculate wave speed.</p><p><b>(b) (3 points)</b> Calculate fundamental and third-harmonic frequencies.</p><p><b>(c) (3 points)</b> Predict the frequencies if tension becomes <i>80.0 N</i>.</p><p><b>(d) (3 points)</b> Use dimensions and a physical limit to check the result.</p>",
+   "section": "2"
   },
   {
    "id": "FRQ-05",
