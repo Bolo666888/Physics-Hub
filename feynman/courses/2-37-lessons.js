@@ -266,22 +266,22 @@ Feynman.add('2-37', 'lessons', [
   "page": 13,
   "groups": [
    {
-    "body": "<p><b>Problem.</b> Two equal classical spin vectors interact through <i>H=-J</i> <b><i>S</i></b><i><sub>1</sub>·</i> <b><i>S</i></b><i><sub>2</sub></i>. Compare parallel and antiparallel energies for <i>J&gt;0</i>.</p><p><b>Plan.</b> Evaluate the dot product for angles zero and pi.</p><p><b>Solution.</b> Parallel spins give <i>-JS<sup>2</sup></i>; antiparallel spins give <i>+JS<sup>2</sup></i>. Parallel alignment is lower by <i>2JS<sup>2</sup></i>.</p><p><b>Interpretation.</b> The sign convention must accompany every claim about positive exchange.</p><p><b>Verification.</b> Changing <i>J</i> to negative reverses the preferred order.</p><p><b>Extension.</b> A nonzero intermediate angle can be favored when several competing exchanges are present.</p>",
+    "body": "<p><b>Problem.</b> Two classical spin vectors of length <span class=\"fl-inline\">S</span> interact through <span class=\"fl-inline\">\\mathcal H=-J\\mathbf S_1\\cdot\\mathbf S_2</span>. Which alignment is favored for <span class=\"fl-inline\">J&gt;0</span>?</p><p><b>Solution.</b> If <span class=\"fl-inline\">\\theta</span> is the angle between the spins, the energy is <span class=\"fl-inline\">-JS^2\\cos\\theta</span>. Therefore</p><span class=\"fl-display\">E(0)=-JS^2,\\qquad E(\\pi)=JS^2,\\qquad E(\\pi)-E(0)=2JS^2.</span><p>Positive <span class=\"fl-inline\">J</span> in this convention favors parallel alignment. Negative <span class=\"fl-inline\">J</span> reverses the order.</p><p><b>Extension.</b> Competing couplings can favor an intermediate angle. Three equal spins with equal antiferromagnetic bonds minimize the sum of the three dot products when <span class=\"fl-inline\">|\\mathbf S_1+\\mathbf S_2+\\mathbf S_3|^2=0</span>. They can achieve this at mutual angles of <span class=\"fl-inline\">120^\\circ</span>.</p>",
     "heading": "Worked Example 1 - Exchange pair sign",
     "kind": "example"
    },
    {
-    "body": "<p><b>Problem.</b> A mean field assigns every spin an interaction with the average magnetization. Why is the total interaction energy multiplied by one-half?</p><p><b>Plan.</b> Count an interaction once from each endpoint.</p><p><b>Solution.</b> Summing the effective interaction over all sites counts pair <i>i,j</i> once from <i>i</i> and once from <i>j</i>; multiplying by one-half restores one count per physical pair.</p><p><b>Interpretation.</b> The factor is required even though the self-consistency equation uses the full local bias.</p><p><b>Verification.</b> For two spins the uncorrected sum would be twice the known pair energy.</p><p><b>Extension.</b> External-field energy is not halved because the external source is not another counted site.</p>",
+    "body": "<p><b>Problem.</b> Why does the mean-field interaction energy contain a factor of one half while the local aligning field does not?</p><p><b>Solution.</b> A sum over all neighbors of all sites includes the same pair as <span class=\"fl-inline\">(i,j)</span> and <span class=\"fl-inline\">(j,i)</span>. For symmetric couplings,</p><span class=\"fl-display\">-\\frac12\\sum_i\\sum_{j\\ne i}J_{ij}\\mathbf S_i\\cdot\\mathbf S_j=-\\sum_{i&lt;j}J_{ij}\\mathbf S_i\\cdot\\mathbf S_j.</span><p>For two spins this gives exactly one pair energy. Varying one spin differentiates two equal terms in the double sum, canceling the half.</p><p><b>Check.</b> The external interaction <span class=\"fl-inline\">-\\sum_i\\boldsymbol\\mu_i\\cdot\\mathbf B_{\\rm ext}</span> has one term per moment. The external source is outside the site sum, so no pair correction is needed.</p>",
     "heading": "Worked Example 2 - Pair-counting correction",
     "kind": "example"
    },
    {
-    "body": "<p><b>Problem.</b> At zero field a normalized magnet obeys <i>m=tanh(am)</i>. Determine the threshold for nonzero solutions.</p><p><b>Plan.</b> Compare slopes at the origin.</p><p><b>Solution.</b> The right side has slope <i>a</i>; symmetry-related nonzero solutions appear for <i>a&gt;1</i>.</p><p><b>Interpretation.</b> Cooling raises the feedback parameter through unity.</p><p><b>Verification.</b> For <i>a&lt;1</i>, only <i>m=0</i> is stable.</p><p><b>Extension.</b> A small applied field selects one sign.</p>",
+    "body": "<p><b>Problem.</b> Find the ordering threshold in <span class=\"fl-inline\">m=\\tanh(am)</span> for zero applied field and positive <span class=\"fl-inline\">a</span>. Check one temperature on each side.</p><p><b>Solution.</b> Near <span class=\"fl-inline\">m=0</span> the feedback slope is <span class=\"fl-inline\">a=T_C/T</span>. For <span class=\"fl-inline\">a&lt;1</span> a small trial moment shrinks with each iteration. For <span class=\"fl-inline\">a&gt;1</span> it grows, while the hyperbolic tangent limits the magnitude to less than one.</p><span class=\"fl-display\">\\begin{aligned}T=2T_C &amp;: \\quad m=\\tanh(m/2),\\\\T=T_C/2 &amp;: \\quad m=\\tanh(2m).\\end{aligned}</span><p>The first equation has only <span class=\"fl-inline\">m=0</span>. In the second, iteration from a positive seed gives <span class=\"fl-inline\">m\\simeq0.958</span>, and a negative seed gives the opposite value.</p><p><b>Check.</b> Substitution gives <span class=\"fl-inline\">\\tanh(1.916)\\simeq0.958</span>. A small applied field breaks the symmetry and favors the branch aligned with it.</p>",
     "heading": "Worked Example 3 - Mean-field onset",
     "kind": "example"
    },
    {
-    "body": "<p><b>Problem.</b> Suppose <i>u<sub>m</sub>=-AM<sup>2</sup>/2</i> and <i>M=M<sub>0</sub>(1-T/T<sub>C</sub>)<sup>1/2</sup></i> below <i>T<sub>C</sub></i>. Find <i>du<sub>m</sub>/dT</i>.</p><p><b>Plan.</b> Square the order parameter before differentiating.</p><p><b>Solution.</b> <i>u<sub>m</sub>=-AM<sub>0</sub><sup>2</sup>(1-T/T<sub>C</sub>)/2</i>, so <i>du<sub>m</sub>/dT=AM<sub>0</sub><sup>2</sup>/(2T<sub>C</sub>)</i> in this elementary model.</p><p><b>Interpretation.</b> Mean field predicts a finite magnetic heat-capacity contribution below the transition.</p><p><b>Verification.</b> The derivative is positive because the energy becomes less negative on heating.</p><p><b>Extension.</b> Critical fluctuations change the shape near <i>T<sub>C</sub></i>.</p>",
+    "body": "<p><b>Problem.</b> Below <span class=\"fl-inline\">T_C</span> take <span class=\"fl-inline\">u_m=-AM^2/2</span> and <span class=\"fl-inline\">M=M_0\\sqrt{1-T/T_C}</span> with <span class=\"fl-inline\">A&gt;0</span>. Find the interaction contribution to the heat capacity per volume.</p><p><b>Solution.</b> Square the order parameter first. The square root cancels and leaves an energy linear in <span class=\"fl-inline\">T</span>.</p><span class=\"fl-display\">u_m=-\\frac{AM_0^2}{2}\\left(1-\\frac{T}{T_C}\\right),\\qquad \\frac{du_m}{dT}=\\frac{AM_0^2}{2T_C}.</span><p>The derivative is positive because the interaction energy becomes less negative on warming.</p><p><b>Check.</b> Setting <span class=\"fl-inline\">M=0</span> above <span class=\"fl-inline\">T_C</span> would give zero for this term there. The simple model predicts a finite step. Fluctuations and other energy contributions change the observed shape near the transition.</p>",
     "heading": "Worked Example 4 - Interaction heat capacity",
     "kind": "example"
    },
@@ -329,19 +329,19 @@ Feynman.add('2-37', 'lessons', [
     "body": "<p><b>Question.</b> Why is the Weiss field not a literal classical magnetic field?</p>",
     "heading": "Concept Check 1",
     "kind": "check",
-    "answer": "<p><b>Answer.</b> Its required scale is far too large for dipole magnetostatics; it is an effective representation of quantum exchange feedback.</p>"
+    "answer": "<p><b>Answer.</b> The Weiss field represents the local bias of exchange interactions. A real magnetostatic field generated by neighboring atomic dipoles would generally be much too weak to explain the observed ordering scale.</p>"
    },
    {
     "body": "<p><b>Question.</b> Why is there a factor one-half in interaction energy but not in the self-consistent bias?</p>",
     "heading": "Concept Check 2",
     "kind": "check",
-    "answer": "<p><b>Answer.</b> Total energy counts each pair once, whereas the local equation uses the full influence of all neighbors on one chosen spin.</p>"
+    "answer": "<p><b>Answer.</b> Summing neighbor energies over all sites visits each pair twice. In the continuum expression <span class=\"fl-inline\">u=-\\mu_0\\lambda M^2/2</span>, differentiation gives <span class=\"fl-inline\">-du/dM=\\mu_0\\lambda M</span>. The local bias therefore has its full strength.</p>"
    },
    {
     "body": "<p><b>Question.</b> Can specific heat detect a magnetic transition?</p>",
     "heading": "Concept Check 3",
     "kind": "check",
-    "answer": "<p><b>Answer.</b> Yes. Exchange energy and correlations change with temperature, producing an anomaly near the ordering temperature.</p>"
+    "answer": "<p><b>Answer.</b> Yes. The magnetic energy changes as spins develop correlations. Its temperature derivative contributes to the heat capacity, so ordering can appear as a step or peak on top of the lattice background.</p>"
    },
    {
     "body": "<p><b>Question.</b> How can an unmagnetized sample contain spontaneous magnetization?</p>",
