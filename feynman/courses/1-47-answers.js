@@ -242,7 +242,7 @@ Feynman.add('1-47', 'answers', {
  "MCQ-25": {
   "answer": "A",
   "page": 10,
-  "why": "<p>Differentiating <i>cos(kx-ω t)</i> with respect to time gives <i>+Aωsin(kx-ω t)</i>.</p><p><b>Diagnostic reasoning and transfer.</b> Differentiate the entire phase with the chain rule and check that the result has velocity units. Traveling and standing solutions are selected by initial and boundary data rather than by the differential equation alone. Before accepting a result, check direction, dimensions, limiting behavior, and whether the continuum and small-amplitude assumptions are actually satisfied. A numerical match without that physical audit is incomplete.</p>",
+  "why": "<p>Differentiate displacement at fixed equilibrium label <span class=\"fl-inline\">x</span>. The derivative of the cosine and the time derivative of the phase each supply a minus sign,</p><span class=\"fl-display\">u=-A\\sin(kx-\\omega t)(-\\omega)</span><span class=\"fl-display\">=A\\omega\\sin(kx-\\omega t).</span><p>The velocity amplitude has units of length per time and is largest as the parcel passes through zero displacement.</p>",
   "other": {
    "B": "<p>This is the spatial derivative and has the wrong coefficient for velocity.</p>",
    "C": "<p>This has the wrong sign for the time derivative.</p>",
@@ -252,7 +252,7 @@ Feynman.add('1-47', 'answers', {
  "MCQ-26": {
   "answer": "D",
   "page": 10,
-  "why": "<p>Differentiating the same traveling displacement gives pressure and velocity proportional to the same phase function.</p><p><b>Diagnostic reasoning and transfer.</b> State propagation direction before assigning the sign of the pressure-velocity impedance relation. Pressure, particle velocity, density, and strain are linked derivatives of one traveling displacement field. Before accepting a result, check direction, dimensions, limiting behavior, and whether the continuum and small-amplitude assumptions are actually satisfied. A numerical match without that physical audit is incomplete.</p>",
+  "why": "<p>For a right-going profile <span class=\"fl-inline\">f(x-c_st)</span> the derivatives satisfy <span class=\"fl-inline\">u=\\chi_t=-c_s\\chi_x</span>. Combine the acoustic pressure law with mass conservation,</p><span class=\"fl-display\">P_e=-\\rho_0c_s^2\\chi_x=\\rho_0c_s u.</span><p>Thus excess pressure and particle velocity are in phase. For a wave traveling left the signed velocity reverses relative to the pressure.</p>",
   "other": {
    "A": "<p>That phase shift applies to some standing-wave comparisons, not a single right-going progressive wave.</p>",
    "B": "<p>Conservation and the constitutive law link the fields.</p>",
@@ -262,17 +262,17 @@ Feynman.add('1-47', 'answers', {
  "MCQ-27": {
   "answer": "B",
   "page": 11,
-  "why": "<p><i>I=P<sub>rms</sub><sup>2</sup>/(ρ<sub>0</sub>c<sub>s</sub>)=0.040/408=9.8×10<sup>−5</sup> W m<sup>−2</sup></i>.</p><p><b>Diagnostic reasoning and transfer.</b> Square root-mean-square pressure, divide by acoustic impedance, and inspect whether the scale is plausible. Pressure, particle velocity, density, and strain are linked derivatives of one traveling displacement field. Before accepting a result, check direction, dimensions, limiting behavior, and whether the continuum and small-amplitude assumptions are actually satisfied. A numerical match without that physical audit is incomplete.</p>",
+  "why": "<p>The impedance is <span class=\"fl-inline\">Z=\\rho_0c_s=408\\,\\mathrm{Pa\\,s/m}</span>. The time-averaged energy flux of the progressive wave is the average pressure–velocity product,</p><span class=\"fl-display\">I=\\frac{P_{\\rm rms}^2}{Z}=\\frac{0.040}{408}\\,\\mathrm{W/m^2}</span><span class=\"fl-display\">\\simeq9.8\\times10^{-5}\\,\\mathrm{W/m^2}.</span><p>The pressure was already specified as rms, so its square needs no additional factor of one half.</p>",
   "other": {
-   "A": "<p>This omits the impedance denominator or handles the square incorrectly.</p>",
+   "A": "<p>At the stated impedance <span class=\"fl-inline\">0.068\\,\\mathrm{W/m^2}</span> would require an rms pressure of about <span class=\"fl-inline\">5.3\\,\\mathrm{Pa}</span>. That is much larger than the given pressure.</p>",
    "C": "<p>This multiplies instead of dividing by impedance.</p>",
-   "D": "<p>This is inconsistent with the very small acoustic pressure.</p>"
+   "D": "<p>At <span class=\"fl-inline\">1700\\,\\mathrm{W/m^2}</span> the required pressure would be <span class=\"fl-inline\">\\sqrt{1700(408)}\\simeq833\\,\\mathrm{Pa}</span>.</p>"
   }
  },
  "MCQ-28": {
   "answer": "A",
   "page": 11,
-  "why": "<p>Intensity is proportional to pressure amplitude squared, so the factor is <i>2<sup>2</sup>=4</i>.</p><p><b>Diagnostic reasoning and transfer.</b> Amplitude doubling corresponds to approximately six decibels and four times the intensity. Pressure, particle velocity, density, and strain are linked derivatives of one traveling displacement field. Before accepting a result, check direction, dimensions, limiting behavior, and whether the continuum and small-amplitude assumptions are actually satisfied. A numerical match without that physical audit is incomplete.</p>",
+  "why": "<p>For two progressive waves of the same shape and impedance, doubling pressure also doubles particle velocity. The mean product changes by</p><span class=\"fl-display\">\\frac{I_2}{I_1}=\\left(\\frac{2P_{\\rm rms}}{P_{\\rm rms}}\\right)^2=4.</span><p>The level increase is <span class=\"fl-inline\">10\\log_{10}4\\simeq6.02\\,\\mathrm{dB}</span>.</p>",
   "other": {
    "B": "<p>This would apply to a quantity linear in amplitude.</p>",
    "C": "<p>Intensity increases rather than decreases.</p>",

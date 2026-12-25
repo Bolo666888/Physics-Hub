@@ -291,35 +291,38 @@ Feynman.add('1-47', 'practice', {
   {
    "id": "MCQ-25",
    "page": 9,
-   "prompt": "<p>For <i>χ=Acos(kx-ω t)</i>, particle velocity is</p>",
+   "prompt": "<p>For <span class=\"fl-inline\">\\chi(x,t)=A\\cos(kx-\\omega t)</span>, what is the local particle velocity?</p>",
    "choices": [
-    "<i>Aωsin(kx-ω t)</i>",
-    "<i>-Aksin(kx-ω t)</i>",
-    "<i>-Aωsin(kx-ω t)</i>",
-    "<i>Aωcos(kx-ω t)</i>"
-   ]
+    "<span class=\"fl-inline\">A\\omega\\sin(kx-\\omega t)</span>",
+    "<span class=\"fl-inline\">-Ak\\sin(kx-\\omega t)</span>",
+    "<span class=\"fl-inline\">-A\\omega\\sin(kx-\\omega t)</span>",
+    "<span class=\"fl-inline\">A\\omega\\cos(kx-\\omega t)</span>"
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-26",
    "page": 9,
-   "prompt": "<p>For a right-going plane sound wave, excess pressure and particle velocity are</p>",
+   "prompt": "<p>In a uniform lossless fluid, what is the relation between excess pressure <span class=\"fl-inline\">P_e</span> and signed particle velocity <span class=\"fl-inline\">u</span> in a single plane wave traveling toward positive <span class=\"fl-inline\">x</span>?</p>",
    "choices": [
     "always ninety degrees out of phase",
     "unrelated",
     "opposite in phase with negative impedance",
-    "in phase with amplitude ratio <i>P<sub>e</sub>/u=ρ<sub>0</sub>c<sub>s</sub></i>"
-   ]
+    "in phase with <span class=\"fl-inline\">P_e=\\rho_0 c_s u</span>"
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-27",
    "page": 9,
-   "prompt": "<p>A plane wave has <i>P<sub>rms</sub>=0.20 Pa</i>, <i>ρ<sub>0</sub>=1.20 kg m<sup>−3</sup></i>, and <i>c<sub>s</sub>=340 m s<sup>−1</sup></i>. Its intensity is closest to</p>",
+   "prompt": "<p>A traveling plane wave has <span class=\"fl-inline\">P_{\\rm rms}=0.20\\,\\mathrm{Pa}</span>, <span class=\"fl-inline\">\\rho_0=1.20\\,\\mathrm{kg/m^3}</span> and <span class=\"fl-inline\">c_s=340\\,\\mathrm{m/s}</span>. Which value is closest to its mean intensity?</p>",
    "choices": [
     "<i>0.068 W m<sup>−2</sup></i>",
     "<i>9.8×10<sup>−5</sup> W m<sup>−2</sup></i>",
     "<i>16 W m<sup>−2</sup></i>",
     "<i>1.7×10<sup>3</sup> W m<sup>−2</sup></i>"
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-28",
@@ -330,7 +333,8 @@ Feynman.add('1-47', 'practice', {
     "2",
     "one half",
     "8"
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-29",
