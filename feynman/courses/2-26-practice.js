@@ -207,13 +207,14 @@ Feynman.add('2-26', 'practice', {
   {
    "id": "MCQ-18",
    "page": 9,
-   "prompt": "<p>What is the magnetic field on the line of motion of the source?</p>",
+   "prompt": "<p>Away from the source itself, what magnetic field does a uniformly moving point charge produce on its line of motion?</p>",
    "choices": [
-    "Equal to <i>E/c</i> for all speeds.",
+    "Its magnitude is <span class=\"fl-inline\">E/c</span> for every speed.",
     "Undefined everywhere on the axis.",
     "Maximum and parallel to velocity.",
     "Zero."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-19",
@@ -224,7 +225,8 @@ Feynman.add('2-26', 'practice', {
     "Lorentz contraction is false.",
     "Field lines are directly measurable strings.",
     "Field lines are representations, and superposed fields need the tensor law."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-20",
@@ -235,51 +237,56 @@ Feynman.add('2-26', 'practice', {
     "Magnetic force has no direction.",
     "Charges have no inertia.",
     "Momentum is not conserved in relativity."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-21",
    "page": 10,
-   "prompt": "<p>Under a boost, which electric component remains unchanged?</p>",
+   "prompt": "<p>Which electric component is guaranteed unchanged by a pure Lorentz boost for an arbitrary initial field?</p>",
    "choices": [
     "No component under any circumstance.",
     "The component parallel to the boost.",
     "Only the field magnitude.",
     "Every transverse component."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-22",
    "page": 10,
-   "prompt": "<p>Which formula transforms transverse electric field to <i>S'</i>?</p>",
+   "prompt": "<p>Let <span class=\"fl-inline\">S'</span> move with velocity <span class=\"fl-inline\">\\mathbf v</span> relative to <span class=\"fl-inline\">S</span>. Which equation gives its transverse electric field?</p>",
    "choices": [
-    "<b><i>E</i></b> <i>'<sub>⊥</sub> =γ(</i> <b><i>E</i></b> <i>-</i> <b><i>v</i></b> <i>/c<sup>2</sup>)<sub>⊥</sub></i>",
-    "<b><i>E</i></b> <i>'<sub>⊥</sub> =γ(</i> <b><i>E</i></b> <i>+</i> <b><i>v</i></b> <i>×</i> <b><i>B</i></b> <i>)<sub>⊥</sub></i>",
-    "<b><i>E</i></b> <i>'<sub>⊥</sub> =</i> <b><i>E</i></b><i><sub>⊥</sub> /γ</i> always",
-    "<b><i>E</i></b> <i>'<sub>⊥</sub> =</i> <b><i>B</i></b><i><sub>⊥</sub></i>"
-   ]
+    "<span class=\"fl-inline\">\\mathbf E'_\\perp=\\gamma(\\mathbf E-\\mathbf v/c^2)_\\perp</span>",
+    "<span class=\"fl-inline\">\\mathbf E'_\\perp=\\gamma(\\mathbf E+\\mathbf v\\times\\mathbf B)_\\perp</span>",
+    "<span class=\"fl-inline\">\\mathbf E'_\\perp=\\mathbf E_\\perp/\\gamma</span> for all fields",
+    "<span class=\"fl-inline\">\\mathbf E'_\\perp=\\mathbf B_\\perp</span>"
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-23",
    "page": 10,
-   "prompt": "<p>Which formula transforms transverse magnetic field?</p>",
+   "prompt": "<p>Let <span class=\"fl-inline\">S'</span> move with velocity <span class=\"fl-inline\">\\mathbf v</span> relative to <span class=\"fl-inline\">S</span>. Which equation gives the transverse magnetic field in SI?</p>",
    "choices": [
-    "<b><i>B</i></b> <i>'<sub>⊥</sub> =γ(</i> <b><i>B</i></b> <i>+</i> <b><i>v</i></b> <i>×</i> <b><i>E</i></b> <i>)<sub>⊥</sub></i>",
-    "<b><i>B</i></b> <i>'<sub>⊥</sub> =</i> <b><i>E</i></b><i><sub>⊥</sub> /c</i> always",
-    "<b><i>B</i></b> <i>'<sub>⊥</sub> =γ(</i> <b><i>B</i></b> <i>-</i> <b><i>v</i></b> <i>×</i> <b><i>E</i></b> <i>/c<sup>2</sup>)<sub>⊥</sub></i>",
-    "<b><i>B</i></b> <i>'<sub>⊥</sub> =</i> <b><i>B</i></b><i><sub>⊥</sub> /γ</i> always"
-   ]
+    "<span class=\"fl-inline\">\\mathbf B'_\\perp=\\gamma(\\mathbf B+\\mathbf v\\times\\mathbf E)_\\perp</span>",
+    "<span class=\"fl-inline\">\\mathbf B'_\\perp=\\mathbf E_\\perp/c</span> for all fields",
+    "<span class=\"fl-inline\">\\mathbf B'_\\perp=\\gamma(\\mathbf B-\\mathbf v\\times\\mathbf E/c^2)_\\perp</span>",
+    "<span class=\"fl-inline\">\\mathbf B'_\\perp=\\mathbf B_\\perp/\\gamma</span> for all fields"
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-24",
    "page": 10,
-   "prompt": "<p>A pure transverse electric field in <i>S</i> is seen in <i>S'</i> as what?</p>",
+   "prompt": "<p>In <span class=\"fl-inline\">S</span> a nonzero electric field is perpendicular to the velocity of frame <span class=\"fl-inline\">S'</span>, and the magnetic field is zero. What does <span class=\"fl-inline\">S'</span> measure for a nonzero boost?</p>",
    "choices": [
     "Zero fields.",
     "An enhanced transverse electric field plus a magnetic field.",
     "A pure longitudinal magnetic field.",
     "The same electric field and no magnetic field."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-25",
@@ -290,7 +297,8 @@ Feynman.add('2-26', 'practice', {
     "A parallel magnetic field.",
     "A field whose sign is undefined.",
     "An infinite transverse magnetic field."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-26",

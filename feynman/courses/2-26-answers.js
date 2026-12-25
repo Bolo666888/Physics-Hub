@@ -172,7 +172,7 @@ Feynman.add('2-26', 'answers', {
  "MCQ-18": {
   "answer": "D",
   "page": 12,
-  "why": "<p>There <b><i>E</i></b> <i>parallel to</i> <b><i>v</i></b>, so the cross product vanishes.</p><p><b>Reasoning path.</b> Use cross-product geometry. Name the frames and observation event; resolve parallel and transverse directions; apply the complete potential, tensor, or proper-time relation; then check dimensions, the low-speed limit, and an inverse boost. A component result is not credible until its source and detector descriptions are consistent.</p><p><b>Transfer check.</b> Move slightly off axis. Predict the direction and invariant outcome before calculating. If a field is transformed, also verify <i>E<sup>2</sup>-c<sup>2</sup>B<sup>2</sup></i> and <b><i>E</i></b> <i>·</i> <b><i>B</i></b>; if a force is involved, verify the power component and distinguish source velocity from test-particle velocity.</p>",
+  "why": "<p>On the axis the electric field of a uniformly moving point charge is collinear with its velocity. Their cross product vanishes.</p><span class=\"fl-display\">B=\\frac{vE}{c^2}|\\sin\\theta|</span><p>At fixed nonzero distance, moving slightly off the axis introduces a small transverse electric component and a magnetic field circulating around the axis.</p>",
   "other": {
    "A": "<p>That relation applies to radiation, not the axis here.</p>",
    "B": "<p>It is defined away from the point charge and equals zero.</p>",
@@ -182,7 +182,7 @@ Feynman.add('2-26', 'answers', {
  "MCQ-19": {
   "answer": "D",
   "page": 12,
-  "why": "<p>The special uniform Coulomb geometry happens to make the sketch work.</p><p><b>Reasoning path.</b> Separate visual mnemonic from law. Name the frames and observation event; resolve parallel and transverse directions; apply the complete potential, tensor, or proper-time relation; then check dimensions, the low-speed limit, and an inverse boost. A component result is not credible until its source and detector descriptions are consistent.</p><p><b>Transfer check.</b> Add a background magnetic field. Predict the direction and invariant outcome before calculating. If a field is transformed, also verify <i>E<sup>2</sup>-c<sup>2</sup>B<sup>2</sup></i> and <b><i>E</i></b> <i>·</i> <b><i>B</i></b>; if a force is involved, verify the power component and distinguish source velocity from test-particle velocity.</p>",
+  "why": "<p>A compressed Coulomb pattern can depict one uniformly moving source. Superpose a magnetic background and a boost now adds a transverse electric contribution <span class=\"fl-inline\">\\gamma\\,\\mathbf v\\times\\mathbf B_{\\rm bg}</span>. Deforming the old electric lines alone would miss that contribution entirely.</p>",
   "other": {
    "A": "<p>They do transform and mix with magnetic fields.</p>",
    "B": "<p>Lorentz contraction is valid for suitable spatial measurements.</p>",
@@ -192,7 +192,7 @@ Feynman.add('2-26', 'answers', {
  "MCQ-20": {
   "answer": "A",
   "page": 13,
-  "why": "<p>Particles alone are not a closed momentum subsystem.</p><p><b>Reasoning path.</b> Include field momentum. Name the frames and observation event; resolve parallel and transverse directions; apply the complete potential, tensor, or proper-time relation; then check dimensions, the low-speed limit, and an inverse boost. A component result is not credible until its source and detector descriptions are consistent.</p><p><b>Transfer check.</b> Relate this to Chapter 27. Predict the direction and invariant outcome before calculating. If a field is transformed, also verify <i>E<sup>2</sup>-c<sup>2</sup>B<sup>2</sup></i> and <b><i>E</i></b> <i>·</i> <b><i>B</i></b>; if a force is involved, verify the power component and distinguish source velocity from test-particle velocity.</p>",
+  "why": "<p>The Lorentz forces act on particles while the fields also store and transport momentum. In Chapter 27 the vacuum field momentum density is</p><span class=\"fl-display\">\\mathbf g=\\epsilon_0\\mathbf E\\times\\mathbf B .</span><p>A complete momentum balance includes its rate of change and stresses on the surrounding surface. The two particle forces by themselves can have a nonzero sum.</p>",
   "other": {
    "B": "<p>It is a definite cross product.</p>",
    "C": "<p>Charged particles have relativistic momentum.</p>",
@@ -202,7 +202,7 @@ Feynman.add('2-26', 'answers', {
  "MCQ-21": {
   "answer": "B",
   "page": 13,
-  "why": "<p>The Lorentz transformation mixes time only with the parallel coordinate, leaving this field-tensor combination unchanged.</p><p><b>Reasoning path.</b> Resolve fields relative to the boost. Name the frames and observation event; resolve parallel and transverse directions; apply the complete potential, tensor, or proper-time relation; then check dimensions, the low-speed limit, and an inverse boost. A component result is not credible until its source and detector descriptions are consistent.</p><p><b>Transfer check.</b> Repeat for magnetic field. Predict the direction and invariant outcome before calculating. If a field is transformed, also verify <i>E<sup>2</sup>-c<sup>2</sup>B<sup>2</sup></i> and <b><i>E</i></b> <i>·</i> <b><i>B</i></b>; if a force is involved, verify the power component and distinguish source velocity from test-particle velocity.</p>",
+  "why": "<p>Choose the boost along <span class=\"fl-inline\">x</span>. The electric component <span class=\"fl-inline\">E_x</span> comes from the antisymmetric <span class=\"fl-inline\">0,x</span> pair. Its boost factor is the determinant <span class=\"fl-inline\">\\gamma^2(1-\\beta^2)=1</span>. The entry for <span class=\"fl-inline\">B_x</span> uses <span class=\"fl-inline\">y,z</span>, which are unaffected. Both parallel components stay fixed.</p>",
   "other": {
    "A": "<p>Parallel components are invariant for this boost.</p>",
    "C": "<p>Magnitude is not generally invariant.</p>",
@@ -212,7 +212,7 @@ Feynman.add('2-26', 'answers', {
  "MCQ-22": {
   "answer": "B",
   "page": 13,
-  "why": "<p>This matches the convention that <i>S'</i> moves with <b><i>v</i></b> relative to <i>S</i>.</p><p><b>Reasoning path.</b> Write the frame sentence first. Name the frames and observation event; resolve parallel and transverse directions; apply the complete potential, tensor, or proper-time relation; then check dimensions, the low-speed limit, and an inverse boost. A component result is not credible until its source and detector descriptions are consistent.</p><p><b>Transfer check.</b> Reverse the boost. Predict the direction and invariant outcome before calculating. If a field is transformed, also verify <i>E<sup>2</sup>-c<sup>2</sup>B<sup>2</sup></i> and <b><i>E</i></b> <i>·</i> <b><i>B</i></b>; if a force is involved, verify the power component and distinguish source velocity from test-particle velocity.</p>",
+  "why": "<p>For <span class=\"fl-inline\">S'</span> moving at <span class=\"fl-inline\">\\mathbf v</span> relative to <span class=\"fl-inline\">S</span>, a charge at rest in <span class=\"fl-inline\">S'</span> moves with <span class=\"fl-inline\">\\mathbf v</span> in <span class=\"fl-inline\">S</span>. Its lab magnetic force explains the positive cross product in the electric transformation.</p><span class=\"fl-display\">\\mathbf E'_\\perp=\\gamma(\\mathbf E_\\perp+\\mathbf v\\times\\mathbf B)</span><p>For the inverse, exchange primed and unprimed fields and replace <span class=\"fl-inline\">\\mathbf v</span> by <span class=\"fl-inline\">-\\mathbf v</span>.</p>",
   "other": {
    "A": "<p>A velocity alone cannot be subtracted from electric field.</p>",
    "C": "<p>It omits magnetic mixing.</p>",
@@ -222,17 +222,17 @@ Feynman.add('2-26', 'answers', {
  "MCQ-23": {
   "answer": "C",
   "page": 14,
-  "why": "<p>The <i>c<sup>−2</sup></i> factor gives magnetic units.</p><p><b>Reasoning path.</b> Use dimensions and inverse transformation. Name the frames and observation event; resolve parallel and transverse directions; apply the complete potential, tensor, or proper-time relation; then check dimensions, the low-speed limit, and an inverse boost. A component result is not credible until its source and detector descriptions are consistent.</p><p><b>Transfer check.</b> Apply to a pure electric field. Predict the direction and invariant outcome before calculating. If a field is transformed, also verify <i>E<sup>2</sup>-c<sup>2</sup>B<sup>2</sup></i> and <b><i>E</i></b> <i>·</i> <b><i>B</i></b>; if a force is involved, verify the power component and distinguish source velocity from test-particle velocity.</p>",
+  "why": "<p>The magnetic transformation contains the opposite mixing sign to the electric one. In SI, <span class=\"fl-inline\">vE/c^2</span> has the units of magnetic field. With <span class=\"fl-inline\">\\mathbf B=0</span> and a transverse electric field the equation reduces to</p><span class=\"fl-display\">\\mathbf B'=-\\frac{\\gamma}{c^2}\\mathbf v\\times\\mathbf E .</span><p>For velocity along <span class=\"fl-inline\">+x</span> and electric field along <span class=\"fl-inline\">+y</span> the induced field points toward <span class=\"fl-inline\">-z</span>.</p>",
   "other": {
    "A": "<p>The sign and SI units are wrong.</p>",
-   "B": "<p>That relation is not general.</p>",
+   "B": "<p>The magnitude relation <span class=\"fl-inline\">B=E/c</span> holds for a traveling vacuum plane wave. Even then the two fields point along different axes.</p>",
    "D": "<p>Electric mixing is omitted.</p>"
   }
  },
  "MCQ-24": {
   "answer": "B",
   "page": 14,
-  "why": "<p>The boost mixes the relevant tensor components.</p><p><b>Reasoning path.</b> Apply both transverse formulas. Name the frames and observation event; resolve parallel and transverse directions; apply the complete potential, tensor, or proper-time relation; then check dimensions, the low-speed limit, and an inverse boost. A component result is not credible until its source and detector descriptions are consistent.</p><p><b>Transfer check.</b> Check invariant <i>I<sub>1</sub></i>. Predict the direction and invariant outcome before calculating. If a field is transformed, also verify <i>E<sup>2</sup>-c<sup>2</sup>B<sup>2</sup></i> and <b><i>E</i></b> <i>·</i> <b><i>B</i></b>; if a force is involved, verify the power component and distinguish source velocity from test-particle velocity.</p>",
+  "why": "<p>For a transverse boost of a pure electric field the measured magnitudes are <span class=\"fl-inline\">E'=\\gamma E</span> and <span class=\"fl-inline\">B'=\\gamma vE/c^2</span>. Both changes are needed to keep the invariant fixed.</p><span class=\"fl-display\">E'^2-c^2B'^2=\\gamma^2(1-\\beta^2)E^2=E^2</span>",
   "other": {
    "A": "<p>A finite boost cannot remove this electric-dominated field entirely.</p>",
    "C": "<p>The generated magnetic field is perpendicular to both boost and electric field.</p>",
@@ -242,11 +242,11 @@ Feynman.add('2-26', 'answers', {
  "MCQ-25": {
   "answer": "A",
   "page": 15,
-  "why": "<p>The cross product <b><i>v</i></b> <i>×</i> <b><i>E</i></b> vanishes and the electric parallel component stays fixed.</p><p><b>Reasoning path.</b> Use parallel-versus-perpendicular structure. Name the frames and observation event; resolve parallel and transverse directions; apply the complete potential, tensor, or proper-time relation; then check dimensions, the low-speed limit, and an inverse boost. A component result is not credible until its source and detector descriptions are consistent.</p><p><b>Transfer check.</b> Tilt the boost slightly. Predict the direction and invariant outcome before calculating. If a field is transformed, also verify <i>E<sup>2</sup>-c<sup>2</sup>B<sup>2</sup></i> and <b><i>E</i></b> <i>·</i> <b><i>B</i></b>; if a force is involved, verify the power component and distinguish source velocity from test-particle velocity.</p>",
+  "why": "<p>A parallel boost has <span class=\"fl-inline\">\\mathbf v\\times\\mathbf E=\\mathbf0</span>, so a pure electric field stays purely electric. Tilt the boost by angle <span class=\"fl-inline\">\\theta</span> at fixed speed and it generates</p><span class=\"fl-display\">B'=\\frac{\\gamma vE}{c^2}|\\sin\\theta| .</span><p>Near zero angle the magnitude grows linearly with <span class=\"fl-inline\">|\\theta|</span> in radians.</p>",
   "other": {
-   "B": "<p>The transformation does not generate one.</p>",
+   "B": "<p>A boost leaves the parallel magnetic component unchanged. It starts at zero, so it stays zero.</p>",
    "C": "<p>The result is unambiguously zero.</p>",
-   "D": "<p>No cross product exists to generate it.</p>"
+   "D": "<p>The factor <span class=\"fl-inline\">\\gamma</span> is finite at every physical boost speed and it multiplies a vanishing cross product here.</p>"
   }
  },
  "MCQ-26": {
