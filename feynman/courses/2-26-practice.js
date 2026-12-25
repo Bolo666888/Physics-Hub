@@ -582,25 +582,29 @@ Feynman.add('2-26', 'practice', {
    "id": "FRQ-05",
    "page": 17,
    "title": "Magnetic field of uniform motion",
-   "prompt": "<p><b>(a) [3 points]</b> Derive <b><i>B</i></b> from the vector potential.</p><p><b>(b) [3 points]</b> Restore the SI factor.</p><p><b>(c) [3 points]</b> Find direction at a side point.</p><p><b>(d) [3 points]</b> Take the low-speed limit.</p>"
+   "prompt": "<p><b>(a) [3 points]</b> Derive <b><i>B</i></b> from the vector potential.</p><p><b>(b) [3 points]</b> Restore the SI factor.</p><p><b>(c) [3 points]</b> Find direction at a side point.</p><p><b>(d) [3 points]</b> Take the low-speed limit.</p>",
+   "section": "2"
   },
   {
    "id": "FRQ-06",
    "page": 17,
    "title": "Apparent action-reaction failure",
-   "prompt": "<p><b>(a) [3 points]</b> Describe a two-moving-charge configuration with unequal forces.</p><p><b>(b) [3 points]</b> Identify why particle momentum alone changes.</p><p><b>(c) [3 points]</b> State the missing momentum carrier.</p><p><b>(d) [3 points]</b> Propose a local balance test.</p>"
+   "prompt": "<p><b>(a) [3 points]</b> Describe a two-moving-charge configuration with unequal forces.</p><p><b>(b) [3 points]</b> Identify why particle momentum alone changes.</p><p><b>(c) [3 points]</b> State the missing momentum carrier.</p><p><b>(d) [3 points]</b> Propose a local balance test.</p>",
+   "section": "2"
   },
   {
    "id": "FRQ-07",
    "page": 17,
    "title": "Parallel and perpendicular transformations",
-   "prompt": "<p><b>(a) [3 points]</b> Define the decomposition.</p><p><b>(b) [3 points]</b> Write parallel transformations.</p><p><b>(c) [3 points]</b> Write transverse transformations.</p><p><b>(d) [3 points]</b> Give two independent checks.</p>"
+   "prompt": "<p><b>(a) [3 points]</b> Define the decomposition.</p><p><b>(b) [3 points]</b> Write parallel transformations.</p><p><b>(c) [3 points]</b> Write transverse transformations.</p><p><b>(d) [3 points]</b> Give two independent checks.</p>",
+   "section": "3"
   },
   {
    "id": "FRQ-08",
    "page": 18,
    "title": "Pure electric field boost",
-   "prompt": "<p><b>(a) [3 points]</b> Specify a transverse geometry.</p><p><b>(b) [3 points]</b> Calculate transformed fields.</p><p><b>(c) [3 points]</b> Verify both invariants.</p><p><b>(d) [3 points]</b> Interpret the generated magnetic field physically.</p>"
+   "prompt": "<p><b>(a) [3 points]</b> Specify a transverse geometry.</p><p><b>(b) [3 points]</b> Calculate transformed fields.</p><p><b>(c) [3 points]</b> Verify both invariants.</p><p><b>(d) [3 points]</b> Interpret the generated magnetic field physically.</p>",
+   "section": "3"
   },
   {
    "id": "FRQ-09",
