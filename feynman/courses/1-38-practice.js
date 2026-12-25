@@ -723,19 +723,22 @@ Feynman.add('1-38', 'practice', {
    "id": "FRQ-18",
    "page": 20,
    "title": "Diffraction evidence synthesis",
-   "prompt": "<p>A beam produces sharp crystal spots whose angles shift when particle speed is changed.</p><p><b>(a) (3 points)</b> Relate particle speed to de Broglie wavelength in the nonrelativistic regime.</p><p><b>(b) (3 points)</b> Predict the angular trend when speed increases at fixed lattice spacing and order.</p><p><b>(c) (3 points)</b> Explain why localized detector hits do not refute diffraction.</p><p><b>(d) (3 points)</b> List two alternative causes to control experimentally.</p>"
+   "prompt": "<p>A beam of nonrelativistic particles of fixed mass produces sharp peaks in an angular scan of a crystal. The peak angles shift when particle speed changes.</p><p><b>(a) (3 points)</b> Relate particle speed to de Broglie wavelength in the nonrelativistic regime.</p><p><b>(b) (3 points)</b> Predict the angular trend when speed increases at fixed lattice spacing and order.</p><p><b>(c) (3 points)</b> Explain why localized detector hits do not refute diffraction.</p><p><b>(d) (3 points)</b> List two alternative causes to control experimentally.</p>",
+   "section": "3"
   },
   {
    "id": "FRQ-19",
    "page": 20,
    "title": "Energy-level reconstruction",
-   "prompt": "<p>Observed line angular frequencies are <i>1.0</i>, <i>1.5</i>, <i>2.5</i>, and <i>4.0</i> in common angular-frequency units.</p><p><b>(a) (3 points)</b> Construct one possible set of levels consistent with three of the lines.</p><p><b>(b) (3 points)</b> Use the Ritz principle to place the fourth line if possible.</p><p><b>(c) (3 points)</b> Explain nonuniqueness of the reconstruction.</p><p><b>(d) (3 points)</b> Propose one further observation that would constrain the scheme.</p>"
+   "prompt": "<p>Observed line angular frequencies are <i>1.0</i>, <i>1.5</i>, <i>2.5</i>, and <i>4.0</i> in common angular-frequency units.</p><p><b>(a) (3 points)</b> Construct one possible set of levels consistent with three of the lines.</p><p><b>(b) (3 points)</b> Use the Ritz principle to place the fourth line if possible.</p><p><b>(c) (3 points)</b> Explain nonuniqueness of the reconstruction.</p><p><b>(d) (3 points)</b> Propose one further observation that would constrain the scheme.</p>",
+   "section": "5"
   },
   {
    "id": "FRQ-20",
    "page": 20,
    "title": "Quantum-classical boundary essay",
-   "prompt": "<p>A student says, 'An electron is really a tiny ball, but measurement prevents us from seeing its exact path.'</p><p><b>(a) (3 points)</b> Identify what is useful in the particle language.</p><p><b>(b) (3 points)</b> Identify what the claim misses about amplitudes and interference.</p><p><b>(c) (3 points)</b> Explain the role of measurement coupling without appealing to consciousness.</p><p><b>(d) (3 points)</b> Give a scale-based criterion for when a trajectory model is adequate, and contrast quantum indeterminacy with classical sensitivity to initial conditions.</p>"
+   "prompt": "<p>A student says, 'An electron is really a tiny ball, but measurement prevents us from seeing its exact path.'</p><p><b>(a) (3 points)</b> Identify what is useful in the particle language.</p><p><b>(b) (3 points)</b> Identify what the claim misses about amplitudes and interference.</p><p><b>(c) (3 points)</b> Explain the role of measurement coupling without appealing to consciousness.</p><p><b>(d) (3 points)</b> Give a scale-based criterion for when a trajectory model is adequate, and contrast quantum indeterminacy with classical sensitivity to initial conditions.</p>",
+   "section": "6"
   }
  ],
  "reference": "<p><span class=\"fl-inline\">h=6.626\\times10^{-34}\\,\\mathrm{J\\,s}</span></p><p><span class=\"fl-inline\">\\hbar=1.055\\times10^{-34}\\,\\mathrm{J\\,s}</span></p><p><span class=\"fl-inline\">m_e=9.11\\times10^{-31}\\,\\mathrm{kg}</span></p><p><span class=\"fl-inline\">1\\,\\mathrm{eV}=1.602\\times10^{-19}\\,\\mathrm J</span></p><p><span class=\"fl-inline\">c\\simeq2.998\\times10^8\\,\\mathrm{m/s}</span></p><p><span class=\"fl-inline\">m_n\\simeq1.675\\times10^{-27}\\,\\mathrm{kg}</span></p><p><span class=\"fl-inline\">e\\simeq1.602\\times10^{-19}\\,\\mathrm C</span></p><p><span class=\"fl-inline\">\\epsilon_0\\simeq8.854\\times10^{-12}\\,\\mathrm{F/m}</span></p>"
