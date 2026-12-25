@@ -604,13 +604,15 @@ Feynman.add('1-46', 'practice', {
    "id": "FRQ-01",
    "page": 14,
    "title": "One-temperature mechanism audit",
-   "prompt": "<p><b>(a) (3 points)</b> Draw and label the vanes, axle, teeth, pawl, spring, damping region, and load.</p><p><b>(b) (3 points)</b> Explain why the spring and damping are both necessary to the proposed operation.</p><p><b>(c) (3 points)</b> Use a barrier <i>ε</i> to compare forward and reverse thermal opportunities at one temperature.</p><p><b>(d) (3 points)</b> Conclude what happens to mean drift and state what microscopic motion remains.</p>"
+   "prompt": "<p>The vanes and ratchet mechanism can exchange heat with a common bath at <span class=\"fl-inline\">T&gt;0</span>. The load can be disconnected.</p><p><b>(a) (3 points)</b> Draw and label the vanes, axle, teeth, pawl, spring, damping region and load.</p><p><b>(b) (3 points)</b> Explain the distinct functions of the spring and damping.</p><p><b>(c) (3 points)</b> With the load disconnected, use a barrier <span class=\"fl-inline\">\\varepsilon</span> and common attempt time <span class=\"fl-inline\">\\tau</span> to compare forward and reverse rates.</p><p><b>(d) (3 points)</b> Find the mean drift, describe the remaining fluctuations and explain what changes if a small resisting load is connected.</p>",
+   "section": "1"
   },
   {
    "id": "FRQ-02",
    "page": 14,
    "title": "Boltzmann rates and activity",
-   "prompt": "<p><b>(a) (3 points)</b> Write the activated event rate for barrier <i>E<sub>b</sub></i>, attempt time <i>τ</i>, and temperature <i>T</i>.</p><p><b>(b) (3 points)</b> Calculate the rate for <i>E<sub>b</sub>=9kT</i> and <i>τ=10<sup>−5</sup> s</i>.</p><p><b>(c) (3 points)</b> If the same rate occurs forward and backward with step angle <i>0.010 rad</i>, find mean velocity.</p><p><b>(d) (3 points)</b> Find the total event activity and explain what an angle trace would look like.</p>"
+   "prompt": "<p>The activated-step model has barrier <span class=\"fl-inline\">E_b=9k_BT</span> and attempt time <span class=\"fl-inline\">\\tau=10^{-5}\\,\\mathrm s</span>.</p><p><b>(a) (3 points)</b> Write the activated rate for general <span class=\"fl-inline\">E_b</span>.</p><p><b>(b) (3 points)</b> Evaluate it with the supplied values.</p><p><b>(c) (3 points)</b> If this same rate applies in both directions with step angle <span class=\"fl-inline\">0.010\\,\\mathrm{rad}</span>, calculate mean angular velocity.</p><p><b>(d) (3 points)</b> Find the total event activity and describe an angle trace.</p>",
+   "section": "1"
   },
   {
    "id": "FRQ-03",
