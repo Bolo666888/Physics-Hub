@@ -52,42 +52,42 @@ Feynman.add('2-40', 'answers', {
  "MCQ-11": {
   "answer": "C",
   "page": 8,
-  "why": "<p>Steady removes local time dependence, not motion or convective change.</p>"
+  "why": "<p>A probe fixed at one location sees time-independent velocity, density and pressure. A parcel passing the probe can still encounter different conditions downstream. Steadiness sets local time derivatives to zero.</p>"
  },
  "MCQ-12": {
   "answer": "B",
   "page": 8,
-  "why": "<p>Dotting steady Euler with velocity gives a directional invariant.</p>"
+  "why": "<p>Dot the steady Euler equation with the velocity. The vorticity cross product drops out, leaving <span class=\"fl-inline\">\\mathbf v\\cdot\\nabla B=0</span> for the Bernoulli function <span class=\"fl-inline\">B</span>. Its derivative along the flow vanishes. The same argument does not constrain derivatives between streamlines.</p>"
  },
  "MCQ-13": {
   "answer": "B",
   "page": 9,
-  "why": "<p>They are pressure, kinetic, and body-potential energy per mass.</p>"
+  "why": "<p>Divide pressure by density to obtain energy per mass. Add kinetic energy per mass <span class=\"fl-inline\">v^2/2</span> and potential per mass <span class=\"fl-inline\">\\phi</span>. Each term has dimensions of speed squared. The sum is conserved along a streamline under the stated assumptions.</p>"
  },
  "MCQ-14": {
   "answer": "C",
   "page": 9,
-  "why": "<p>Bernoulli converts potential head into kinetic speed.</p>"
+  "why": "<p>The surface and jet are at the same ambient pressure. Neglecting free-surface speed, the available gravitational energy per mass <span class=\"fl-inline\">gh</span> becomes exit kinetic energy per mass <span class=\"fl-inline\">v^2/2</span>. Thus <span class=\"fl-inline\">v=\\sqrt{2gh}</span>.</p>"
  },
  "MCQ-15": {
   "answer": "B",
   "page": 10,
-  "why": "<p>Momentum and energy equations consistently link the change.</p>"
+  "why": "<p>Conservation of mass requires <span class=\"fl-inline\">A\\bar v</span> to stay fixed. In a smaller section the mean speed increases. A decrease in pressure along the converging part supplies the net forward force. Bernoulli's equation quantifies that decrease in an ideal horizontal tube.</p>"
  },
  "MCQ-16": {
   "answer": "A",
   "page": 10,
-  "why": "<p>It is an oriented closed-loop line integral of velocity.</p>"
+  "why": "<p>Split an oriented closed curve into short segments. On each segment the tangential velocity contributes its component times the segment length. Summing in the limit gives the line integral of velocity and has units <span class=\"fl-inline\">\\mathrm{m^2/s}</span>.</p>"
  },
  "MCQ-17": {
   "answer": "A",
   "page": 11,
-  "why": "<p>Stokes' theorem needs a spanning surface inside the domain.</p>"
+  "why": "<p>Stokes' theorem converts circulation to the vorticity flux through a spanning surface. For zero vorticity that flux vanishes if the whole surface lies in the region where the field is smooth. In a simply connected region, a smooth loop can be contracted without crossing a hole.</p>"
  },
  "MCQ-18": {
   "answer": "D",
   "page": 11,
-  "why": "<p>Circumference times tangential speed cancels radius.</p>"
+  "why": "<p>On the circle of radius <span class=\"fl-inline\">r</span>, the velocity is tangent and constant in magnitude along the path. In the positive angular orientation the signed integral is <span class=\"fl-inline\">2\\pi r</span> times <span class=\"fl-inline\">v_\\theta</span>, giving <span class=\"fl-inline\">\\Gamma</span> at every positive radius.</p>"
  },
  "MCQ-19": {
   "answer": "B",
@@ -177,42 +177,42 @@ Feynman.add('2-40', 'answers', {
  "MCQ-36": {
   "answer": "A",
   "page": 21,
-  "why": "<p>Steady removes local time dependence, not motion or convective change. In the changed situation, They coincide.</p>"
+  "why": "<p>A streamline is tangent everywhere to the instantaneous velocity field. A particle moving with that field has just this tangent. Since the field stays fixed, the particle follows the streamline passing through its initial position.</p>"
  },
  "MCQ-37": {
   "answer": "D",
   "page": 22,
-  "why": "<p>Dotting steady Euler with velocity gives a directional invariant. In the changed situation, Irrotationality.</p>"
+  "why": "<p>Euler's equation gives <span class=\"fl-inline\">\\nabla B=\\mathbf v\\times\\boldsymbol\\omega</span>. If <span class=\"fl-inline\">\\boldsymbol\\omega=0</span>, all components of this gradient vanish. Irrotationality is sufficient, although special vortical flows can also have uniform <span class=\"fl-inline\">B</span>.</p>"
  },
  "MCQ-38": {
   "answer": "D",
   "page": 22,
-  "why": "<p>They are pressure, kinetic, and body-potential energy per mass. In the changed situation, It falls.</p>"
+  "why": "<p>The potential term cancels in the difference. Bernoulli's equation gives <span class=\"fl-inline\">p_2-p_1=\\rho(v_1^2-v_2^2)/2</span>. The right side is negative for a speed increase, so the downstream pressure is smaller.</p>"
  },
  "MCQ-39": {
   "answer": "C",
   "page": 23,
-  "why": "<p>Bernoulli converts potential head into kinetic speed. In the changed situation, Jet contraction and viscous losses reduce effective discharge.</p>"
+  "why": "<p>The stream converges near the edge so the narrowest jet can have area below the geometric hole area. Viscous dissipation can also reduce speed. Both effects enter a discharge coefficient <span class=\"fl-inline\">C_d</span> in <span class=\"fl-inline\">Q=C_d A\\sqrt{2gh}</span>.</p>"
  },
  "MCQ-40": {
   "answer": "B",
   "page": 23,
-  "why": "<p>Momentum and energy equations consistently link the change. In the changed situation, No; dissipation leaves a lower downstream stagnation pressure.</p>"
+  "why": "<p>The kinetic and gravitational terms are equal at the two stations. A positive loss per mass <span class=\"fl-inline\">h_{\\rm loss}</span> therefore gives <span class=\"fl-inline\">p_{\\rm out}=p_{\\rm in}-\\rho h_{\\rm loss}</span>. Both static and stagnation pressures are lower downstream.</p>"
  },
  "MCQ-41": {
   "answer": "D",
   "page": 24,
-  "why": "<p>It is an oriented closed-loop line integral of velocity. In the changed situation, The circulation changes sign.</p>"
+  "why": "<p>Each oriented line element changes sign, while the velocity sampled at each point is the same. The integrand therefore changes sign with the reversed traversal, giving <span class=\"fl-inline\">-\\Gamma</span>.</p>"
  },
  "MCQ-42": {
   "answer": "B",
   "page": 25,
-  "why": "<p>Stokes' theorem needs a spanning surface inside the domain. In the changed situation, Yes.</p>"
+  "why": "<p>A spanning disk would cross the excluded core, so one cannot set the integral of vorticity over that disk to zero using exterior data. For example, speed proportional to <span class=\"fl-inline\">1/r</span> around the core gives a finite radius-independent circulation.</p>"
  },
  "MCQ-43": {
   "answer": "D",
   "page": 25,
-  "why": "<p>Circumference times tangential speed cancels radius. In the changed situation, Zero.</p>"
+  "why": "<p>The axial curl is <span class=\"fl-inline\">(1/r)\\,d(rv_\\theta)/dr</span>. Here <span class=\"fl-inline\">rv_\\theta=\\Gamma/(2\\pi)</span> is constant, so its derivative is zero. The other curl components vanish by symmetry. This calculation excludes the singular axis.</p>"
  },
  "MCQ-44": {
   "answer": "A",

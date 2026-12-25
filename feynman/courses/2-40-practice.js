@@ -129,84 +129,92 @@ Feynman.add('2-40', 'practice', {
     "Every parcel has zero acceleration.",
     "Fields at fixed positions do not change with time.",
     "All streamlines have equal pressure."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-12",
    "page": 6,
-   "prompt": "<p>Where is simple Bernoulli constant in a steady rotational flow?</p>",
+   "prompt": "<p>In smooth, steady, inviscid flow of uniform density under a conservative body force, where must the Bernoulli function be constant even when the flow has vorticity?</p>",
    "choices": [
     "Automatically everywhere.",
     "Along each streamline.",
     "Only across shocks.",
     "Nowhere even when inviscid."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-13",
    "page": 6,
-   "prompt": "<p>What terms appear in incompressible Bernoulli?</p>",
+   "prompt": "<p>What is the Bernoulli function per unit mass in steady, inviscid flow of uniform density, with body-force potential <span class=\"fl-inline\">\\phi</span> per unit mass?</p>",
    "choices": [
-    "<i>pρ+v</i>.",
-    "<i>p/ρ+v<sup>2</sup>/2+φ</i>.",
-    "∇ <i>p+ω</i>.",
-    "<i>p/v<sup>2</sup></i> only."
-   ]
+    "<span class=\"fl-inline\">p\\rho+v^2/2+\\phi</span>.",
+    "<span class=\"fl-inline\">p/\\rho+v^2/2+\\phi</span>.",
+    "<span class=\"fl-inline\">p/\\rho+v^2+\\phi</span>.",
+    "<span class=\"fl-inline\">p/\\rho-v^2/2+\\phi</span>."
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-14",
    "page": 6,
-   "prompt": "<p>What tank-efflux speed follows ideally from height <i>h</i>?</p>",
+   "prompt": "<p>A large open tank drains through a small hole a depth <span class=\"fl-inline\">h</span> below its free surface. Both surface and jet are at atmospheric pressure. What is the ideal exit speed for quasi-steady flow?</p>",
    "choices": [
-    "<i>gh</i>.",
-    "<i>ρ gh</i>.",
-    "<i>√(2gh)</i>.",
-    "<i>√(gh/2)</i>."
-   ]
+    "<span class=\"fl-inline\">gh</span>.",
+    "<span class=\"fl-inline\">\\sqrt{2gh/\\rho}</span>.",
+    "<span class=\"fl-inline\">\\sqrt{2gh}</span>.",
+    "<span class=\"fl-inline\">\\sqrt{gh/2}</span>."
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-15",
    "page": 6,
-   "prompt": "<p>Why does a Venturi constriction have lower static pressure ideally?</p>",
+   "prompt": "<p>In a horizontal Venturi tube with steady, approximately uniform flow across each section, why does ideal incompressible flow have a lower static pressure at the throat?</p>",
    "choices": [
     "The fluid loses mass.",
     "Continuity raises speed and a pressure gradient supplies acceleration.",
     "Gravity always points sideways.",
     "Pressure cannot vary in a moving fluid."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-16",
    "page": 7,
-   "prompt": "<p>What is circulation?</p>",
+   "prompt": "<p>Which expression defines the circulation of a velocity field around an oriented closed loop <span class=\"fl-inline\">C</span>?</p>",
    "choices": [
-    "<i>Γ=∮</i> <b><i>v</i></b> <i>· d</i> <b><i>ℓ</i></b>.",
-    "<i>∫ p dV</i>.",
-    "∇ <i>·</i> <b><i>v</i></b>.",
-    "<i>∂<sub>t</sub>ρ</i>."
-   ]
+    "<span class=\"fl-inline\">\\Gamma=\\oint_C\\mathbf v\\cdot d\\boldsymbol\\ell</span>.",
+    "<span class=\"fl-inline\">\\int_S \\mathbf v\\cdot\\mathbf n\\,dA</span>.",
+    "<span class=\"fl-inline\">\\oint_C|\\mathbf v|\\,d\\ell</span> with positive arc length.",
+    "<span class=\"fl-inline\">\\int_S p\\,dA</span>."
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-17",
    "page": 7,
-   "prompt": "<p>When does zero vorticity guarantee zero circulation?</p>",
+   "prompt": "<p>What geometric condition allows zero vorticity to imply zero circulation by Stokes' theorem for a particular loop?</p>",
    "choices": [
-    "For contractible loops in a simply connected curl-free region.",
+    "When a loop bounds a surface lying wholly in the smooth, curl-free fluid.",
     "For every loop around every hole.",
     "Only when speed is infinite.",
     "Never."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-18",
    "page": 7,
-   "prompt": "<p>For <i>v<sub>θ</sub>=Γ/(2π r)</i>, what is circulation on a concentric circle?</p>",
+   "prompt": "<p>A line vortex has <span class=\"fl-inline\">v_\\theta=\\Gamma/(2\\pi r)</span> for <span class=\"fl-inline\">r&gt;0</span>. What circulation is measured on a concentric circle traversed in the positive angular direction?</p>",
    "choices": [
-    "<i>Γ/r</i>.",
+    "<span class=\"fl-inline\">\\Gamma/r</span>.",
     "Zero for every radius.",
-    "<i>2πΓ r</i>.",
-    "<i>Γ</i>."
-   ]
+    "<span class=\"fl-inline\">2\\pi r\\Gamma</span>.",
+    "<span class=\"fl-inline\">\\Gamma</span>."
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-19",
@@ -408,90 +416,98 @@ Feynman.add('2-40', 'practice', {
   {
    "id": "MCQ-36",
    "page": 11,
-   "prompt": "<p>In steady flow, how do streamlines relate to pathlines?</p>",
+   "prompt": "<p>In a smooth steady flow away from stagnation points, what is the relation between particle paths and streamlines?</p>",
    "choices": [
-    "They coincide.",
-    "The altered condition has no consequence in the stated model.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
-    "The chapter's governing relation cannot address this case at all."
-   ]
+    "A particle's path lies along its streamline.",
+    "The path crosses every streamline at a right angle.",
+    "They coincide only where the speed is uniform everywhere.",
+    "Streamlines move independently of the velocity field."
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-37",
    "page": 11,
-   "prompt": "<p>What extra condition makes the constant common throughout a connected region?</p>",
+   "prompt": "<p>In steady, inviscid, constant-density flow under a conservative body force, which additional condition guarantees a common Bernoulli constant throughout a connected region?</p>",
    "choices": [
-    "The altered condition has no consequence in the stated model.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
-    "The chapter's governing relation cannot address this case at all.",
+    "A constant cross section of one stream tube.",
+    "A closed streamline somewhere in the region.",
+    "Zero vertical velocity everywhere, with arbitrary horizontal shear.",
     "Irrotationality."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-38",
    "page": 11,
-   "prompt": "<p>At equal height along a valid streamline, speed rises. What happens to pressure?</p>",
+   "prompt": "<p>Two points lie at equal height on one streamline in steady, inviscid flow of uniform density under gravity alone. The speed increases between them. What happens to static pressure?</p>",
    "choices": [
-    "The altered condition has no consequence in the stated model.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
-    "The chapter's governing relation cannot address this case at all.",
+    "It rises by the gain in kinetic energy per volume.",
+    "It stays fixed because the heights agree.",
+    "It must fall to zero at the second point.",
     "It falls."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-39",
    "page": 11,
-   "prompt": "<p>Why can actual flow rate be smaller than hole area times this speed?</p>",
+   "prompt": "<p>Why can the actual volume flow rate through a sharp-edged hole of area <span class=\"fl-inline\">A</span> be smaller than <span class=\"fl-inline\">A\\sqrt{2gh}</span> for a large tank?</p>",
    "choices": [
-    "The altered condition has no consequence in the stated model.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
+    "The free jet necessarily has a pressure of zero absolute.",
+    "The outflow density doubles upon reaching atmospheric pressure.",
     "Jet contraction and viscous losses reduce effective discharge.",
-    "The chapter's governing relation cannot address this case at all."
-   ]
+    "Mass conservation forces the jet speed and area to vanish at the edge."
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-40",
    "page": 11,
-   "prompt": "<p>The pipe returns to its original area but has viscous loss. Is full pressure recovered?</p>",
+   "prompt": "<p>A horizontal pipe recovers its original area after a constriction. The inlet and outlet have the same uniform speed, and some mechanical energy is dissipated. With no pump, does the original static pressure return?</p>",
    "choices": [
-    "The altered condition has no consequence in the stated model.",
-    "No; dissipation leaves a lower downstream stagnation pressure.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
-    "The chapter's governing relation cannot address this case at all."
-   ]
+    "Yes, equal speeds force equal pressures even with losses.",
+    "No. Dissipation leaves a pressure deficit even after the speed returns to its initial value.",
+    "Yes, whenever mass is conserved.",
+    "No. It must exceed the inlet value because the pipe widens."
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-41",
    "page": 12,
-   "prompt": "<p>Reverse loop orientation. What happens?</p>",
+   "prompt": "<p>If the orientation of a circulation loop is reversed while the flow stays fixed, what happens to the signed circulation <span class=\"fl-inline\">\\Gamma</span>?</p>",
    "choices": [
-    "The altered condition has no consequence in the stated model.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
-    "The chapter's governing relation cannot address this case at all.",
+    "Its magnitude doubles.",
+    "It always stays the same, even for nonzero circulation.",
+    "It necessarily becomes zero.",
     "The circulation changes sign."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-42",
    "page": 12,
-   "prompt": "<p>A loop encloses an excluded vortex core. Can circulation be nonzero outside zero curl?</p>",
+   "prompt": "<p>A velocity field has zero curl everywhere outside an excluded straight vortex core. Can a loop that winds once around the core have nonzero circulation?</p>",
    "choices": [
-    "The altered condition has no consequence in the stated model.",
-    "Yes.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
-    "The chapter's governing relation cannot address this case at all."
-   ]
+    "No. Zero curl on the loop alone enforces zero circulation.",
+    "Yes. Every surface spanning such a loop intersects the excluded core.",
+    "Only if the velocity has nonzero divergence on the loop.",
+    "No. The path is closed, so any vector line integral vanishes."
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-43",
    "page": 12,
-   "prompt": "<p>What is local vorticity for <i>r&gt;0</i>?</p>",
+   "prompt": "<p>For the purely azimuthal field <span class=\"fl-inline\">v_\\theta=\\Gamma/(2\\pi r)</span> about a straight axis, what is the local vorticity at <span class=\"fl-inline\">r&gt;0</span>?</p>",
    "choices": [
-    "The altered condition has no consequence in the stated model.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
-    "The chapter's governing relation cannot address this case at all.",
+    "<span class=\"fl-inline\">\\Gamma/(\\pi r^2)</span> in the axial direction.",
+    "<span class=\"fl-inline\">\\Gamma/(2\\pi r)</span> in the azimuthal direction.",
+    "<span class=\"fl-inline\">-\\Gamma/(2\\pi r^2)</span> in the axial direction.",
     "Zero."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-44",
