@@ -688,19 +688,22 @@ Feynman.add('2-17', 'practice', {
    "id": "FRQ-13",
    "page": 19,
    "title": "Mutual inductance of coaxial solenoids",
-   "prompt": "<p><b>(a) (3 points)</b> Two long coaxial solenoids overlap for length <i>ℓ</i>, share cross-sectional area <i>A</i>, and have turn densities <i>n<sub>1</sub>,n<sub>2</sub></i>. Derive flux linkage of coil 2 due to current <i>I<sub>1</sub></i>.</p><p><b>(b) (3 points)</b> Obtain mutual inductance and induced emf in coil 2.</p><p><b>(c) (3 points)</b> Repeat with source and receiver exchanged and explain reciprocity.</p><p><b>(d) (3 points)</b> Discuss how incomplete overlap, leakage field, a linear magnetic core, and a nonlinear core modify the ideal expression.</p>"
+   "prompt": "<p><b>(a) (3 points)</b> Two long coaxial solenoids overlap for length <i>ℓ</i>, share cross-sectional area <i>A</i>, and have turn densities <i>n<sub>1</sub>,n<sub>2</sub></i>. Derive flux linkage of coil 2 due to current <i>I<sub>1</sub></i>.</p><p><b>(b) (3 points)</b> Obtain mutual inductance and induced emf in coil 2.</p><p><b>(c) (3 points)</b> Repeat with source and receiver exchanged and explain reciprocity.</p><p><b>(d) (3 points)</b> Discuss how incomplete overlap, leakage field, a linear magnetic core, and a nonlinear core modify the ideal expression.</p>",
+   "section": "6"
   },
   {
    "id": "FRQ-14",
    "page": 19,
    "title": "General reciprocity and geometric coupling",
-   "prompt": "<p><b>(a) (3 points)</b> State a general current-element expression for mutual inductance of two thin closed circuits and identify its geometric character.</p><p><b>(b) (3 points)</b> Show why exchanging circuit labels leaves the expression unchanged.</p><p><b>(c) (3 points)</b> Give an independent energy-based reason the mutual coefficients must agree in a linear reciprocal system.</p><p><b>(d) (3 points)</b> List assumptions under which the simple reciprocity statement may need refinement.</p>"
+   "prompt": "<p><b>(a) (3 points)</b> State a general current-element expression for mutual inductance of two thin closed circuits and identify its geometric character.</p><p><b>(b) (3 points)</b> Show why exchanging circuit labels leaves the expression unchanged.</p><p><b>(c) (3 points)</b> Give an independent energy-based reason the mutual coefficients must agree in a linear reciprocal system.</p><p><b>(d) (3 points)</b> List assumptions under which the simple reciprocity statement may need refinement.</p>",
+   "section": "6"
   },
   {
    "id": "FRQ-15",
    "page": 20,
    "title": "Self-inductance, a current ramp, and stored energy",
-   "prompt": "<p><b>(a) (3 points)</b> Define self-inductance and derive the self-induced emf for a fixed linear circuit.</p><p><b>(b) (3 points)</b> A constant terminal voltage <i>V</i> is applied to an ideal inductor <i>L</i> from zero current for time <i>T</i>. Find current and flux linkage at <i>T</i>.</p><p><b>(c) (3 points)</b> Calculate the work delivered by the source and show that it becomes <i>½LI<sup>2</sup></i>, addressing the apparent factor-of-two issue.</p><p><b>(d) (3 points)</b> Now add series resistance <i>R</i>. State the current rise, time constant, and long-time energy-flow behavior.</p>"
+   "prompt": "<p><b>(a) (3 points)</b> Define self-inductance and derive the self-induced emf for a fixed linear circuit.</p><p><b>(b) (3 points)</b> A constant terminal voltage <i>V</i> is applied to an ideal inductor <i>L</i> from zero current for time <i>T</i>. Find current and flux linkage at <i>T</i>.</p><p><b>(c) (3 points)</b> Calculate the work delivered by the source and show that it becomes <i>½LI<sup>2</sup></i>, addressing the apparent factor-of-two issue.</p><p><b>(d) (3 points)</b> Now add series resistance <i>R</i>. State the current rise, time constant, and long-time energy-flow behavior.</p>",
+   "section": "7"
   },
   {
    "id": "FRQ-16",
