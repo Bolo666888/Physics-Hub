@@ -2,52 +2,102 @@ Feynman.add('1-38', 'answers', {
  "MCQ-01": {
   "answer": "D",
   "page": 3,
-  "why": "<p>Probability density is the absolute square of amplitude, so <i>|2ψ|<sup>2</sup>=4|ψ|<sup>2</sup></i>. The decisive diagnostic is this: square the magnitude, not the complex amplitude's phase.</p>"
+  "why": "<p>Write the original amplitude as <span class=\"fl-inline\">\\psi=Ae^{i\\phi}</span>. Its phase cancels in <span class=\"fl-inline\">\\psi^*\\psi</span>. Doubling the amplitude before any overall renormalization gives</p><span class=\"fl-display\">|2\\psi|^2=(2\\psi)^*(2\\psi)=4A^2.</span>",
+  "other": {
+   "A": "<p>Two is the multiplier for the field amplitude. The complex conjugate also acquires that factor.</p>",
+   "B": "<p>Halving the density would require a reduction of the amplitude magnitude to <span class=\"fl-inline\">A/\\sqrt2</span>.</p>",
+   "C": "<p>A factor of eight would come from cubing the multiplier. The probability density contains two factors.</p>"
+  }
  },
  "MCQ-02": {
   "answer": "D",
   "page": 3,
-  "why": "<p>A pure phase <span class=\"fl-inline\">e^{i\\mathbf{k}\\cdot\\mathbf{r}}</span> has constant magnitude while <b><i>p</i></b> <i>=</i>ℏ <b><i>k</i></b> is sharp. The decisive diagnostic is this: distinguish phase variation from magnitude variation.</p>"
+  "why": "<p>For <span class=\"fl-inline\">\\psi=Ae^{i\\mathbf k\\cdot\\mathbf r}</span> the exponent changes with position while <span class=\"fl-inline\">|\\psi|^2=|A|^2</span> everywhere. This ideal momentum eigenstate has <span class=\"fl-inline\">\\mathbf p=\\hbar\\mathbf k</span>. In unbounded space it is a limiting description of a wide packet, since a nonzero constant density cannot integrate to one.</p>",
+  "other": {
+   "A": "<p>A wavelength is the distance for the phase to repeat. The wave continues through many such intervals.</p>",
+   "B": "<p>The wave vector may be nonzero, and changing frames can also change the momentum.</p>",
+   "C": "<p>The real part of a plane wave oscillates. Its absolute square is nonnegative and constant.</p>"
+  }
  },
  "MCQ-03": {
   "answer": "B",
   "page": 4,
-  "why": "<p>Wave vector is measured in radians per length, and multiplication by reduced Planck's constant gives momentum. The decisive diagnostic is this: keep frequency--energy and wave-vector--momentum pairs separate.</p>"
+  "why": "<p>One wavelength corresponds to <span class=\"fl-inline\">2\\pi</span> radians, so <span class=\"fl-inline\">k=2\\pi/\\lambda</span>. Combining this with <span class=\"fl-inline\">p=h/\\lambda</span> fixes the constant of proportionality, and the momentum points along the wave vector.</p><span class=\"fl-display\">\\mathbf p=\\frac{h}{2\\pi}\\mathbf k=\\hbar\\mathbf k.</span>",
+  "other": {
+   "A": "<p>Multiplying by <span class=\"fl-inline\">h</span> works for spatial frequency in cycles per length. A wave number in radians per length is larger by <span class=\"fl-inline\">2\\pi</span>.</p>",
+   "C": "<p>Momentum times length has units of action. This expression would give inverse action for that product.</p>",
+   "D": "<p>The product <span class=\"fl-inline\">\\hbar\\omega</span> gives energy. Momentum is a vector and requires the spatial wave vector.</p>"
+  }
  },
  "MCQ-04": {
   "answer": "D",
   "page": 5,
-  "why": "<p>A single sinusoid extends indefinitely; destructive interference outside a finite region requires superposing neighboring <i>k</i> values. The decisive diagnostic is this: localization is a property of wave superposition.</p>"
+  "why": "<p>The phase difference of two components changes by <span class=\"fl-inline\">(k_2-k_1)x</span> over distance <span class=\"fl-inline\">x</span>. A range of wave numbers lets the terms reinforce near the packet center and cancel elsewhere. A single wave number gives no spatial change in magnitude.</p>",
+  "other": {
+   "A": "<p>The preparation sets the wave-number spread. The value of <span class=\"fl-inline\">\\hbar</span> stays fixed.</p>",
+   "B": "<p>A single wave number describes a perfectly good ideal momentum eigenstate, but its density is uniform.</p>",
+   "C": "<p>Superposition predicts a distribution of momentum outcomes without assigning simultaneous definite classical values.</p>"
+  }
  },
  "MCQ-05": {
   "answer": "C",
   "page": 5,
-  "why": "<p>The amplitudes add first to zero, and only then is the magnitude squared. The decisive diagnostic is this: probabilities cannot be added when coherent alternatives remain indistinguishable.</p>"
+  "why": "<p>The two routes end in the same complete state, so add the amplitudes and take the squared magnitude of the result.</p><span class=\"fl-display\">P=|a+(-a)|^2=0.</span><p>Each route could produce counts alone. The relative phase <span class=\"fl-inline\">\\pi</span> cancels them at this outcome when both are open.</p>",
+  "other": {
+   "A": "<p>Adding the two route probabilities would apply if distinguishable records removed the interference term.</p>",
+   "B": "<p>Four times the single-route probability requires equal amplitudes in phase.</p>",
+   "D": "<p>This is the weight for one route alone. The other amplitude is equally large here.</p>"
+  }
  },
  "MCQ-06": {
   "answer": "B",
   "page": 6,
-  "why": "<p>The characteristic angular width scales like <i>λ/B</i>. The decisive diagnostic is this: narrow position preparation broadens transverse wave number.</p>"
+  "why": "<p>For a uniformly illuminated slit of width <span class=\"fl-inline\">B</span> the first diffraction minimum satisfies <span class=\"fl-inline\">B\\sin\\theta=\\lambda</span>. In the small-angle regime the central peak has angular width about <span class=\"fl-inline\">2\\lambda/B</span>. Halving the slit width doubles this spread and increases the range of transverse momenta.</p>",
+  "other": {
+   "A": "<p>Narrowing the position interval increases the angle needed for a wavelength of path difference across it.</p>",
+   "C": "<p>The width depends on the ratio <span class=\"fl-inline\">\\lambda/B</span>. Holding the wavelength fixed leaves the aperture dependence.</p>",
+   "D": "<p>A narrower opening can reduce transmitted power, but the angular distribution of the transmitted wave still has finite width.</p>"
+  }
  },
  "MCQ-07": {
   "answer": "D",
   "page": 6,
-  "why": "<p>The product has a lower bound; equality holds only for special minimum-uncertainty states. The decisive diagnostic is this: do not turn a lower bound into universal equality.</p>"
+  "why": "<p>The commutator <span class=\"fl-inline\">[x,p_x]=i\\hbar</span> sets a lower bound on the product of the two standard deviations in a prepared state.</p><span class=\"fl-display\">\\Delta x\\,\\Delta p_x\\ge\\frac{\\hbar}{2}.</span><p>A minimum-uncertainty Gaussian attains equality. Other states can have larger products.</p>",
+  "other": {
+   "A": "<p>Both spreads cannot be finite with one exactly zero in a normalizable free-space state.</p>",
+   "B": "<p>This would make <span class=\"fl-inline\">\\hbar/2</span> an upper limit and exclude states with large spreads in both variables.</p>",
+   "C": "<p>A length and a momentum have different dimensions. Their product has units of action.</p>"
+  }
  },
  "MCQ-08": {
   "answer": "A",
   "page": 7,
-  "why": "<p>Fourier width scales inversely with spatial length. The decisive diagnostic is this: use inverse scaling between extent and spectral width.</p>"
+  "why": "<p>For a train of length <span class=\"fl-inline\">L</span>, a wave-number mismatch <span class=\"fl-inline\">\\delta k</span> produces a phase drift <span class=\"fl-inline\">\\delta k L</span>. Doubling <span class=\"fl-inline\">L</span> halves the mismatch needed for the same drift. For example, a rectangular train has its first spectral zero at <span class=\"fl-inline\">|\\delta k|=2\\pi/L</span>.</p>",
+  "other": {
+   "B": "<p>A longer observation resolves more closely spaced wave numbers, which narrows the peak.</p>",
+   "C": "<p>Squaring the amplitude to get intensity leaves the locations of spectral zeros unchanged.</p>",
+   "D": "<p>The central wave number can stay fixed while the envelope length changes the width around it.</p>"
+  }
  },
  "MCQ-09": {
   "answer": "A",
   "page": 8,
-  "why": "<p>Slit diffraction demonstrates a preparation tradeoff even before one invents an uncontrolled classical kick model. The decisive diagnostic is this: separate operational coupling from intrinsic quantum spread.</p>"
+  "why": "<p>Prepare many identical packets. Measure position on one set and momentum on another. Their standard deviations obey <span class=\"fl-inline\">\\Delta x\\,\\Delta p_x\\ge\\hbar/2</span> even though no particle undergoes both measurements. A detector can also disturb a state, which is a separate physical effect.</p>",
+  "other": {
+   "B": "<p>Removing calibration errors still leaves the spread of outcomes for a fixed quantum state.</p>",
+   "C": "<p>Perfect resolution cannot turn a finite packet into a state with sharp position and momentum together.</p>",
+   "D": "<p>Momentum transfer depends on physical interactions. A stored record has the same effect before anyone reads it.</p>"
+  }
  },
  "MCQ-10": {
   "answer": "D",
   "page": 8,
-  "why": "<p>The product bound requires greater momentum spread as position spread shrinks. The decisive diagnostic is this: apply the inequality qualitatively before calculating.</p>"
+  "why": "<p>The inequality gives a floor for momentum spread at each specified position spread.</p><span class=\"fl-display\">(\\Delta p_x)_{\\min}=\\frac{\\hbar}{2\\Delta x}.</span><p>Halving <span class=\"fl-inline\">\\Delta x</span> doubles this floor. Two arbitrary packets can both lie above their respective bounds, so their actual momentum widths need not follow the same ratio.</p>",
+  "other": {
+   "A": "<p>The product of two widths that both shrink in proportion would eventually fall below the required minimum.</p>",
+   "B": "<p>A finite position spread requires a strictly positive lower bound on momentum spread.</p>",
+   "C": "<p>Charge does not enter the position–momentum commutator. The relevant constant is <span class=\"fl-inline\">\\hbar</span>.</p>"
+  }
  },
  "MCQ-11": {
   "answer": "B",

@@ -9,7 +9,8 @@ Feynman.add('1-38', 'practice', {
     "One half",
     "Eight",
     "Four"
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-02",
@@ -20,18 +21,20 @@ Feynman.add('1-38', 'practice', {
     "Its momentum is zero in every frame.",
     "Its absolute square oscillates between positive and negative values.",
     "Its probability density is spatially uniform and its position is completely delocalized."
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-03",
    "page": 6,
    "prompt": "<p>The quantum relation between particle momentum and wave vector is</p>",
    "choices": [
-    "<b><i>p</i></b> <i>=h</i> <b><i>k</i></b>",
-    "<b><i>p</i></b> <i>=</i>ℏ <b><i>k</i></b>",
-    "<b><i>p</i></b> <i>=</i> <b><i>k</i></b> <i>/</i>ℏ",
-    "<b><i>p</i></b> <i>=</i>ℏ<i>ω</i>"
-   ]
+    "<span class=\"fl-inline\">\\mathbf p=h\\mathbf k</span>",
+    "<span class=\"fl-inline\">\\mathbf p=\\hbar\\mathbf k</span>",
+    "<span class=\"fl-inline\">\\mathbf p=\\mathbf k/\\hbar</span>",
+    "<span class=\"fl-inline\">\\mathbf p=\\hbar\\omega</span>"
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-04",
@@ -42,40 +45,44 @@ Feynman.add('1-38', 'practice', {
     "Momentum conservation forbids a single wave number.",
     "A particle carries several classical momenta simultaneously as hidden properties.",
     "Fourier synthesis requires bandwidth to confine a wave in space."
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-05",
    "page": 6,
    "prompt": "<p>Two indistinguishable alternatives have amplitudes <i>a</i> and <i>-a</i>. What is the combined detection probability?</p>",
    "choices": [
-    "<i>2|a|<sup>2</sup></i>",
-    "<i>4|a|<sup>2</sup></i>",
+    "<span class=\"fl-inline\">2|a|^2</span>",
+    "<span class=\"fl-inline\">4|a|^2</span>",
     "Zero",
-    "<i>|a|<sup>2</sup></i>"
-   ]
+    "<span class=\"fl-inline\">|a|^2</span>"
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-06",
    "page": 7,
-   "prompt": "<p>A slit is narrowed while incident wavelength remains fixed. What happens to the far diffraction spread?</p>",
+   "prompt": "<p>A slit many wavelengths wide is narrowed while remaining much wider than the wavelength. At fixed incident wavelength, what happens to its far-field diffraction spread?</p>",
    "choices": [
     "It narrows.",
     "It broadens.",
     "It is unchanged.",
     "It vanishes when the slit becomes very narrow."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-07",
    "page": 7,
    "prompt": "<p>Which is the rigorous standard-deviation uncertainty relation?</p>",
    "choices": [
-    "<i>Δ xΔ p<sub>x</sub>=0</i>",
-    "<i>Δ xΔ p<sub>x</sub>≤</i>ℏ<i>/2</i>",
-    "<i>Δ x+Δ p<sub>x</sub>=</i>ℏ",
-    "<i>Δ xΔ p<sub>x</sub>≥</i>ℏ<i>/2</i>"
-   ]
+    "<span class=\"fl-inline\">\\Delta x\\,\\Delta p_x=0</span>",
+    "<span class=\"fl-inline\">\\Delta x\\,\\Delta p_x\\le\\hbar/2</span>",
+    "<span class=\"fl-inline\">\\Delta x+\\Delta p_x=\\hbar</span>",
+    "<span class=\"fl-inline\">\\Delta x\\,\\Delta p_x\\ge\\hbar/2</span>"
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-08",
@@ -86,7 +93,8 @@ Feynman.add('1-38', 'practice', {
     "Twice as large.",
     "Four times as large.",
     "Unchanged."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-09",
@@ -97,18 +105,20 @@ Feynman.add('1-38', 'practice', {
     "Uncertainty is only poor calibration.",
     "A perfect apparatus reveals a pre-existing exact position and momentum simultaneously.",
     "The observer's consciousness creates momentum."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-10",
    "page": 7,
-   "prompt": "<p>An electron packet has a smaller <i>Δ x</i>. What minimum trend is required for <i>Δ p<sub>x</sub></i>?</p>",
+   "prompt": "<p>When the position standard deviation <span class=\"fl-inline\">\\Delta x</span> of an electron packet decreases, how does the <b>minimum possible</b> momentum standard deviation change?</p>",
    "choices": [
     "It must decrease in direct proportion.",
     "It must remain exactly zero.",
     "It is fixed only by the electron charge.",
-    "It must increase at least inversely."
-   ]
+    "It increases in inverse proportion to <span class=\"fl-inline\">\\Delta x</span>."
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-11",
