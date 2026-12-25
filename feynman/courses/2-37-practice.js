@@ -674,31 +674,36 @@ Feynman.add('2-37', 'practice', {
    "id": "FRQ-11",
    "page": 16,
    "title": "Barkhausen evidence",
-   "prompt": "<p>A pickup coil records discrete voltage spikes during slow magnetization.</p><p><b>(a) (3 points)</b> Identify the microscopic order, energy competition, material history, and assumptions.</p><p><b>(b) (3 points)</b> Develop the thermodynamic, domain, anisotropy, or sublattice argument quantitatively.</p><p><b>(c) (3 points)</b> Connect the result to a measurable curve, structure, loss, or device property and check a limit.</p><p><b>(d) (3 points)</b> Change one condition, predict the response, and state a diagnostic or historical limitation.</p>"
+   "prompt": "<p>A pickup coil of <span class=\"fl-inline\">200</span> turns records short voltage spikes as the magnetizing current changes slowly. One spike has signed area <span class=\"fl-inline\">-3.0\\times10^{-6}\\,\\mathrm{V\\,s}</span> after background subtraction. Take <span class=\"fl-inline\">v=-N\\,d\\Phi/dt</span> and linked area <span class=\"fl-inline\">2.0\\times10^{-5}\\,\\mathrm{m^2}</span>.</p><p><b>(a) (3 points)</b> Explain how pinning can produce a spike.</p><p><b>(b) (3 points)</b> Infer the flux change per turn and average induction change.</p><p><b>(c) (3 points)</b> How could a collection of such events coexist with a smooth macroscopic loop?</p><p><b>(d) (3 points)</b> Propose a test of the role of stress or heat treatment.</p>",
+   "section": "3"
   },
   {
    "id": "FRQ-12",
    "page": 16,
    "title": "Hysteresis loss comparison",
-   "prompt": "<p>Two cores have equal volume and flux swing but different loop widths.</p><p><b>(a) (3 points)</b> Identify the microscopic order, energy competition, material history, and assumptions.</p><p><b>(b) (3 points)</b> Develop the thermodynamic, domain, anisotropy, or sublattice argument quantitatively.</p><p><b>(c) (3 points)</b> Connect the result to a measurable curve, structure, loss, or device property and check a limit.</p><p><b>(d) (3 points)</b> Change one condition, predict the response, and state a diagnostic or historical limitation.</p>"
+   "prompt": "<p>Cores A and B have the same volume <span class=\"fl-inline\">20\\,\\mathrm{cm^3}</span>, the same flux-density excursion and nearly rectangular quasistatic loops between <span class=\"fl-inline\">-0.60</span> and <span class=\"fl-inline\">+0.60\\,\\mathrm T</span>. The full widths along <span class=\"fl-inline\">H</span> are <span class=\"fl-inline\">40</span> and <span class=\"fl-inline\">100\\,\\mathrm{A/m}</span>. Both run at <span class=\"fl-inline\">100\\,\\mathrm{Hz}</span>.</p><p><b>(a) (3 points)</b> State the energy density lost per cycle and estimate the two areas.</p><p><b>(b) (3 points)</b> Find each cycle energy and mean power.</p><p><b>(c) (3 points)</b> Which loses less by hysteresis and by what factor?</p><p><b>(d) (3 points)</b> Why might the high-frequency total-loss ranking reverse?</p>",
+   "section": "3"
   },
   {
    "id": "FRQ-13",
    "page": 16,
    "title": "Soft-magnet processing",
-   "prompt": "<p>A permalloy component is bent plastically and loses permeability.</p><p><b>(a) (3 points)</b> Identify the microscopic order, energy competition, material history, and assumptions.</p><p><b>(b) (3 points)</b> Develop the thermodynamic, domain, anisotropy, or sublattice argument quantitatively.</p><p><b>(c) (3 points)</b> Connect the result to a measurable curve, structure, loss, or device property and check a limit.</p><p><b>(d) (3 points)</b> Change one condition, predict the response, and state a diagnostic or historical limitation.</p>"
+   "prompt": "<p>A soft permalloy component is plastically bent and loses much of its low-field permeability.</p><p><b>(a) (3 points)</b> Identify microscopic changes produced by the forming operation.</p><p><b>(b) (3 points)</b> Relate those changes to wall motion and the initial <span class=\"fl-inline\">B</span>–<span class=\"fl-inline\">H</span> slope.</p><p><b>(c) (3 points)</b> What could a suitable anneal restore, and what measurement would test recovery?</p><p><b>(d) (3 points)</b> Why might forming an already annealed part undo the benefit?</p>",
+   "section": "4"
   },
   {
    "id": "FRQ-14",
    "page": 17,
    "title": "Hard-magnet design",
-   "prompt": "<p>A permanent magnet must resist a strong reverse field.</p><p><b>(a) (3 points)</b> Identify the microscopic order, energy competition, material history, and assumptions.</p><p><b>(b) (3 points)</b> Develop the thermodynamic, domain, anisotropy, or sublattice argument quantitatively.</p><p><b>(c) (3 points)</b> Connect the result to a measurable curve, structure, loss, or device property and check a limit.</p><p><b>(d) (3 points)</b> Change one condition, predict the response, and state a diagnostic or historical limitation.</p>"
+   "prompt": "<p>A permanent magnet will operate in a magnetic circuit that can apply a reverse field.</p><p><b>(a) (3 points)</b> Identify the useful part of its <span class=\"fl-inline\">B</span>–<span class=\"fl-inline\">H</span> curve and distinguish remanence from coercivity.</p><p><b>(b) (3 points)</b> Explain how shape and the return path set an operating point.</p><p><b>(c) (3 points)</b> Which microscopic features help retain the magnetization, and why could they be undesirable in a transformer?</p><p><b>(d) (3 points)</b> What might an increase of temperature change?</p>",
+   "section": "4"
   },
   {
    "id": "FRQ-15",
    "page": 17,
    "title": "Soft versus hard selection",
-   "prompt": "<p>Choose materials for a transformer and a holding magnet.</p><p><b>(a) (3 points)</b> Identify the microscopic order, energy competition, material history, and assumptions.</p><p><b>(b) (3 points)</b> Develop the thermodynamic, domain, anisotropy, or sublattice argument quantitatively.</p><p><b>(c) (3 points)</b> Connect the result to a measurable curve, structure, loss, or device property and check a limit.</p><p><b>(d) (3 points)</b> Change one condition, predict the response, and state a diagnostic or historical limitation.</p>"
+   "prompt": "<p>Compare two magnetic materials at a common operating temperature. A has high initial permeability and a narrow loop. B has substantial remanence and a high reverse field for irreversible switching.</p><p><b>(a) (3 points)</b> Identify the relevant magnetic cycle for a transformer and for a holding magnet.</p><p><b>(b) (3 points)</b> Assign the two materials to the roles and explain your choices.</p><p><b>(c) (3 points)</b> Why would comparing saturation induction alone miss the important tradeoff?</p><p><b>(d) (3 points)</b> At radio frequency, what might favor a ferrite even if its saturation induction is lower?</p>",
+   "section": "4"
   },
   {
    "id": "FRQ-16",
