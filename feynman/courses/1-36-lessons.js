@@ -92,7 +92,7 @@ Feynman.add('1-36', 'lessons', [
     "body": "<p>If neighboring cortical cells represent neighboring retinal regions, must cortex contain a geometrically undistorted picture?</p>",
     "heading": "Concept Check 3",
     "kind": "check",
-    "answer": "<p>No. Retinotopy preserves adjacency approximately, while scale, orientation, and local allocation can be highly distorted.</p>"
+    "answer": "<p>No. A map can keep neighbors next to one another while stretching some regions. In vision a small central region of the retina can occupy much more cortical area than an equally large peripheral region. This change of scale preserves approximate neighborhood relations.</p>"
    }
   ]
  },
@@ -112,7 +112,7 @@ Feynman.add('1-36', 'lessons', [
     "major": true
    },
    {
-    "body": "<p>For <i>λ=507 nm</i>,</p><span class=\"fl-display\">E=\\frac{(6.626\\times10^{-34})(2.998\\times10^8)}{507\\times10^{-9}}=3.92\\times10^{-19}\\ \\mathrm J</span><p>Dividing by <i>1.602×10<sup>−19</sup> J/eV</i> gives <i>2.45 eV</i>.</p>",
+    "body": "<p><b>Problem.</b> How much energy does a photon of vacuum wavelength <span class=\"fl-inline\">507\\,\\mathrm{nm}</span> deliver when absorbed by rhodopsin? Express it in joules and electron-volts.</p><p><b>Solution.</b> The frequency is <span class=\"fl-inline\">f=c/\\lambda</span>. Combining this with <span class=\"fl-inline\">E=hf</span> gives <span class=\"fl-inline\">E=hc/\\lambda</span>. Express the wavelength in meters to match the units of the speed of light.</p><span class=\"fl-display\">E=\\frac{(6.626\\times10^{-34})(2.998\\times10^8)}{507\\times10^{-9}}=3.92\\times10^{-19}\\ \\mathrm J</span><p>One electron-volt is <span class=\"fl-inline\">1.602\\times10^{-19}\\,\\mathrm J</span>. Divide the energy in joules by this conversion factor to get <span class=\"fl-inline\">2.45\\,\\mathrm{eV}</span>. Doubling the wavelength would halve the energy per photon.</p>",
     "heading": "Worked Example 6 - Energy of a rhodopsin-absorbed photon",
     "kind": "example"
    },
@@ -168,7 +168,7 @@ Feynman.add('1-36', 'lessons', [
     "body": "<p>Why not make ommatidia arbitrarily small?</p>",
     "heading": "Concept Check 5",
     "kind": "check",
-    "answer": "<p>Their axes could sample more directions geometrically, but each smaller aperture produces broader diffraction and admits fewer photons.</p>"
+    "answer": "<p>Smaller facets allow more sampling directions on a fixed surface. But halving the diameter of each facet reduces its collecting area to a quarter. It also roughly doubles the diffraction angle at fixed wavelength. Beyond a point, adjacent facets sample nearly the same blurred view with fewer photons.</p>"
    }
   ]
  },
@@ -200,7 +200,7 @@ Feynman.add('1-36', 'lessons', [
     "body": "<p>Does independent evolution of a lens prove that all internal wiring must also match?</p>",
     "heading": "Concept Check 6",
     "kind": "check",
-    "answer": "<p>No. Optics constrains image formation, but development and neural architecture can reach different implementations.</p>"
+    "answer": "<p>No. The same optical requirement of focusing rays from a point can favor a similar lens shape in different eyes. That constraint does not specify how receptors and nerve fibers must be arranged or how the resulting signals are combined.</p>"
    }
   ]
  },
@@ -253,7 +253,7 @@ Feynman.add('1-36', 'lessons', [
     "body": "<p>Why can a line drawing be recognizable even though objects have no literal black outlines?</p>",
     "heading": "Concept Check 7",
     "kind": "check",
-    "answer": "<p>Retinal and cortical contrast mechanisms make boundaries salient, and learned scene representations interpret those boundaries as shape cues.</p>"
+    "answer": "<p>At an object boundary the light reaching the eye often changes abruptly. A drawn line creates strong local contrast at the corresponding position. Its geometry preserves information such as junctions and occlusion, which can be enough to recognize the shape even when most shading is absent.</p>"
    }
   ]
  },
