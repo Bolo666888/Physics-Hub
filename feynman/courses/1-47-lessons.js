@@ -15,7 +15,7 @@ Feynman.add('1-47', 'lessons', [
     "major": true
    },
    {
-    "body": "<p><b>Problem.</b> A pulse is <i>y(x,t)=Aexp[-(x-4t)<sup>2</sup>/a<sup>2</sup>]</i>. State its direction and speed, and locate its center at <i>t=3 s</i>.</p><p><b>Solution.</b> The shape depends on <i>x-vt</i> with <i>v=4 m s<sup>−1</sup></i>, so it moves right. Its center satisfies <i>x-4t=0</i>, giving <i>x=12 m</i>.</p><p><b>Check.</b> At a later time, the same value of the argument occurs at larger <i>x</i>.</p>",
+    "body": "<p><b>Problem.</b> A pulse has the form <span class=\"fl-inline\">y(x,t)=A\\exp[-(x-vt)^2/a^2]</span> with <span class=\"fl-inline\">v=4\\,\\mathrm{m/s}</span> and <span class=\"fl-inline\">a&gt;0</span>. Find its direction, speed and center at <span class=\"fl-inline\">t=3\\,\\mathrm s</span>.</p><p><b>Solution.</b> The largest magnitude occurs where the exponent is zero. A point on either side of the center can also be tracked by keeping <span class=\"fl-inline\">x-vt</span> fixed. Over an interval <span class=\"fl-inline\">\\Delta t</span> this gives</p><span class=\"fl-display\">\\Delta x-v\\Delta t=0,\\qquad\\Delta x=v\\Delta t.</span><p>Every feature moves to the right at <span class=\"fl-inline\">4\\,\\mathrm{m/s}</span>. The center starts at zero and reaches <span class=\"fl-inline\">x_c=(4\\,\\mathrm{m/s})(3\\,\\mathrm s)=12\\,\\mathrm m</span>.</p><p><b>Check.</b> The two points where <span class=\"fl-inline\">y=A/e</span> start at <span class=\"fl-inline\">x=\\pm a</span>. They end at <span class=\"fl-inline\">12\\,\\mathrm m\\pm a</span>, still a distance <span class=\"fl-inline\">2a</span> apart.</p>",
     "heading": "Worked Example 1 - Locating a pulse",
     "kind": "example"
    },
@@ -38,7 +38,13 @@ Feynman.add('1-47', 'lessons', [
     "body": "<p>Does a right-moving sound pulse carry the same air molecules across the room?</p>",
     "heading": "Concept Check 1",
     "kind": "check",
-    "answer": "<p><b>Answer.</b> No. Each parcel undergoes a small local displacement and returns approximately toward equilibrium. Momentum and energy propagate through interactions among neighboring parcels.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/1-47T-07-12.webp\" alt=\"Counterpropagating waves form stationary nodes and antinodes · nodes remain fixed\"></button><figcaption>Equal opposite-traveling waves form fixed displacement nodes and antinodes in a bounded region.</figcaption></figure>"
+    "answer": "<p><b>Answer.</b> A parcel undergoes a small local displacement and returns toward equilibrium after a localized pulse. Neighboring parcels exchange momentum and energy through pressure forces. In the pulse above, following a marked parcel means keeping its equilibrium label <span class=\"fl-inline\">x</span> fixed as the value of <span class=\"fl-inline\">y(x,t)</span> rises and falls.</p><p>Two opposite waves make the distinction especially clear. Each traveling profile advances through the medium, yet some parcels in the combined standing wave remain at their equilibrium positions at all times.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/1-47T-07-12.webp\" alt=\"Counterpropagating waves form stationary nodes and antinodes · nodes remain fixed\"></button><figcaption>Equal opposite-traveling waves form fixed displacement nodes and antinodes in a bounded region.</figcaption></figure>"
+   },
+   {
+    "heading": "Self-check · Which feature sets the speed?",
+    "kind": "check",
+    "body": "<p>Two right-going components have <span class=\"fl-inline\">f_1=500\\,\\mathrm{Hz}</span>, <span class=\"fl-inline\">f_2=510\\,\\mathrm{Hz}</span> and wave numbers <span class=\"fl-inline\">k_j=2\\pi f_j/c_s</span> with <span class=\"fl-inline\">c_s=340\\,\\mathrm{m/s}</span>. How fast do the rapid crests and the beat maxima move? How far apart are adjacent beat maxima at one instant?</p>",
+    "answer": "<p>In the cosine sum, the rapid factor has phase <span class=\"fl-inline\">\\bar kx-\\bar\\omega t</span> and the signed envelope has phase <span class=\"fl-inline\">(\\Delta k\\,x-\\Delta\\omega\\,t)/2</span>. Holding each phase fixed gives</p><span class=\"fl-display\">v_{\\rm ph}=\\frac{\\bar\\omega}{\\bar k}=c_s,\\qquad</span><span class=\"fl-display\">v_{\\rm env}=\\frac{\\Delta\\omega}{\\Delta k}=c_s.</span><p>Both speeds are <span class=\"fl-inline\">340\\,\\mathrm{m/s}</span>. Each increase of <span class=\"fl-inline\">2\\pi</span> in the relative phase gives a new maximum of the envelope magnitude, so the spacing is <span class=\"fl-inline\">2\\pi/\\Delta k=c_s/\\Delta f=34\\,\\mathrm m</span>. A fixed receiver hears ten beats per second. In the close-frequency limit the envelope speed becomes <span class=\"fl-inline\">d\\omega/dk</span>.</p>"
    }
   ]
  },
@@ -71,6 +77,17 @@ Feynman.add('1-47', 'lessons', [
     "heading": "Concept Check 2",
     "kind": "check",
     "answer": "<p><b>Answer.</b> Collisions transfer momentum to adjacent layers. Inertia carries material past equilibrium while compressibility supplies a restoring pressure force. Diffusion and viscosity attenuate the wave, but on appropriate scales inertia and elasticity support oscillation.</p>"
+   },
+   {
+    "heading": "Worked example - Spreading without absorption",
+    "kind": "example",
+    "body": "<p><b>Problem.</b> A compact source radiates <span class=\"fl-inline\">4\\pi\\,\\mathrm{mW}</span> uniformly in still air. Find the mean intensity at <span class=\"fl-inline\">2.0\\,\\mathrm m</span> and <span class=\"fl-inline\">6.0\\,\\mathrm m</span> in the far field. How much does the rms pressure change if no power is absorbed?</p><p><b>Solution.</b> The same power <span class=\"fl-inline\">W</span> crosses every surrounding sphere. Divide by the surface area to get</p><span class=\"fl-display\">I(r)=\\frac{W}{4\\pi r^2}.</span><p>Substitution gives <span class=\"fl-inline\">0.250\\,\\mathrm{mW/m^2}</span> at the first receiver and <span class=\"fl-inline\">0.0278\\,\\mathrm{mW/m^2}</span> at the second. Multiplying each by its sphere area recovers the emitted power.</p><p>A small region of the outgoing wave is locally nearly planar. Its intensity is proportional to the square of its rms pressure at fixed impedance. The second receiver therefore measures <span class=\"fl-inline\">\\sqrt{1/9}=1/3</span> of the first pressure.</p>"
+   },
+   {
+    "heading": "Self-check · Removing the distance effect",
+    "kind": "check",
+    "body": "<p>In the same geometry the pressure amplitude falls from <span class=\"fl-inline\">90\\,\\mathrm{mPa}</span> at <span class=\"fl-inline\">2\\,\\mathrm m</span> to <span class=\"fl-inline\">24\\,\\mathrm{mPa}</span> at <span class=\"fl-inline\">6\\,\\mathrm m</span>. Does spreading alone account for the measurements? What fraction of the original power would the signals imply if the field remains spherically symmetric?</p>",
+    "answer": "<p>Spreading alone predicts <span class=\"fl-inline\">90(2/6)=30\\,\\mathrm{mPa}</span>. The observed amplitude is <span class=\"fl-inline\">24/30=0.80</span> of this prediction. The power ratio at fixed impedance is</p><span class=\"fl-display\">\\frac{W_2}{W_1}=\\left(\\frac{r_2P_2}{r_1P_1}\\right)^2=0.64.</span><p>The measured field carries <span class=\"fl-inline\">64\\%</span> of the original power. Check directional changes, reflections and receiver calibration before assigning the missing power to absorption.</p>"
    }
   ]
  },
