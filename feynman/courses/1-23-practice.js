@@ -3,24 +3,26 @@ Feynman.add('1-23', 'practice', {
   {
    "id": "MCQ-01",
    "page": 4,
-   "prompt": "<p>If <i>X=Ae<sup>−iδ</sup></i>, what real motion does it represent?</p>",
+   "prompt": "<p>With <span class=\"fl-inline\">x(t)=\\operatorname{Re}(Xe^{i\\omega t})</span>, what real motion does <span class=\"fl-inline\">X=Ae^{-i\\delta}</span> represent?</p>",
    "choices": [
     "The constant <i>A</i>",
-    "<i>Asin(ω t+δ)</i>",
-    "<i>Acos(ω t+δ)</i>",
-    "<i>Acos(ω t-δ)</i>"
-   ]
+    "<span class=\"fl-inline\">A\\sin(\\omega t+\\delta)</span>",
+    "<span class=\"fl-inline\">A\\cos(\\omega t+\\delta)</span>",
+    "<span class=\"fl-inline\">A\\cos(\\omega t-\\delta)</span>"
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-02",
    "page": 5,
-   "prompt": "<p>Under the stated convention, differentiating a harmonic phasor multiplies its complex amplitude by</p>",
+   "prompt": "<p>Using the time factor <span class=\"fl-inline\">e^{i\\omega t}</span> with <span class=\"fl-inline\">\\omega&gt;0</span>, what multiplies the complex amplitude on differentiating a harmonic motion once?</p>",
    "choices": [
-    "<i>e<sup>−ω t</sup></i>.",
-    "<i>-ω<sup>2</sup></i>.",
-    "<i>iω</i>.",
-    "<i>1/(iω)</i>."
-   ]
+    "<span class=\"fl-inline\">e^{-\\omega t}</span>.",
+    "<span class=\"fl-inline\">-\\omega^2</span>.",
+    "<span class=\"fl-inline\">i\\omega</span>.",
+    "<span class=\"fl-inline\">1/(i\\omega)</span>."
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-03",
@@ -185,29 +187,32 @@ Feynman.add('1-23', 'practice', {
     "exactly at zero frequency.",
     "exactly at <i>ω<sub>0</sub></i> for every damping value.",
     "slightly below <i>ω<sub>0</sub></i>."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-18",
    "page": 8,
-   "prompt": "<p>In the standard viscous model, which response peaks at <i>ω<sub>0</sub></i>?</p>",
+   "prompt": "<p>For a fixed-amplitude sinusoidal force and positive viscous damping, which response peaks at <span class=\"fl-inline\">\\omega_0=\\sqrt{k/m}</span>?</p>",
    "choices": [
     "Static displacement.",
     "Average absorbed power.",
     "Displacement amplitude for every <i>c</i>.",
     "Transient amplitude at <i>t=0</i>."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-19",
    "page": 8,
-   "prompt": "<p>For <i>F=F<sub>0</sub>cosω t</i> and <i>x=Acos(ω t-δ)</i>, the average input power is</p>",
+   "prompt": "<p>For <span class=\"fl-inline\">F=F_0\\cos\\omega t</span> and <span class=\"fl-inline\">x=A\\cos(\\omega t-\\delta)</span>, what is the average input power over one cycle?</p>",
    "choices": [
     "<span class=\"fl-inline\">\\tfrac12 F_0 A\\omega\\sin\\delta</span>.",
-    "<i>F<sub>0</sub>Acosδ</i>.",
+    "<span class=\"fl-inline\">F_0A\\cos\\delta</span>.",
     "<span class=\"fl-inline\">\\tfrac12 F_0 A\\omega\\cos\\delta</span>.",
-    "<i>F<sub>0</sub>A/ω</i>."
-   ]
+    "<span class=\"fl-inline\">F_0 A/\\omega</span>."
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-20",
@@ -377,13 +382,14 @@ Feynman.add('1-23', 'practice', {
   {
    "id": "MCQ-35",
    "page": 11,
-   "prompt": "<p>The exact angular-frequency bandwidth of an ideal series RLC power response is</p>",
+   "prompt": "<p>At fixed voltage amplitude, what is the exact angular-frequency bandwidth of the power response of an ideal series RLC circuit with positive <span class=\"fl-inline\">R,L,C</span>?</p>",
    "choices": [
-    "<i>L/R</i>.",
-    "<i>1/(RC)</i>.",
-    "<i>R/L</i>.",
-    "<i>ω<sub>0</sub>R/L</i>."
-   ]
+    "<span class=\"fl-inline\">L/R</span>.",
+    "<span class=\"fl-inline\">1/(RC)</span>.",
+    "<span class=\"fl-inline\">R/L</span>.",
+    "<span class=\"fl-inline\">\\omega_0R/L</span>."
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-36",

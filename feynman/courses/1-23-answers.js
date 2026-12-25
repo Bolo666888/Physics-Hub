@@ -2,7 +2,7 @@ Feynman.add('1-23', 'answers', {
  "MCQ-01": {
   "answer": "D",
   "page": 3,
-  "why": "<p>Taking the real part of <i>Ae<sup>i(ω t-δ)</sup></i> gives <i>Acos(ω t-δ)</i>.</p><p>The distinction between modulus and projection is foundational: a phasor stores amplitude and phase while the time factor produces motion.</p>",
+  "why": "<p>Multiply the amplitude by the time factor before projecting onto the real axis.</p><span class=\"fl-display\">Xe^{i\\omega t}=Ae^{i(\\omega t-\\delta)}.</span><p>The real part is <span class=\"fl-inline\">A\\cos(\\omega t-\\delta)</span>. The modulus <span class=\"fl-inline\">A</span> tells us the radius of the phasor, while the projection gives the displacement at each instant.</p>",
   "other": {
    "A": "<p>The modulus is constant, but the real projection varies sinusoidally.</p>",
    "B": "<p>It changes cosine to sine and reverses the stated lag convention.</p>",
@@ -12,7 +12,7 @@ Feynman.add('1-23', 'answers', {
  "MCQ-02": {
   "answer": "C",
   "page": 3,
-  "why": "<p>Differentiating <i>e<sup>iω t</sup></i> produces <i>iω e<sup>iω t</sup></i>.</p><p>Multiplication by <i>i</i> rotates a phasor a quarter cycle, while <i>ω</i> supplies the derivative's scale and units.</p>",
+  "why": "<p>Keep the constant amplitude outside the derivative and differentiate the exponential by the chain rule.</p><span class=\"fl-display\">\\frac d{dt}(Xe^{i\\omega t})=(i\\omega X)e^{i\\omega t}.</span><p>For positive frequency, the factor <span class=\"fl-inline\">i</span> rotates the phasor through a quarter turn and <span class=\"fl-inline\">\\omega</span> supplies the scale and inverse-time units.</p>",
   "other": {
    "A": "<p>Exponential decay describes a transient, not differentiation of a pure harmonic factor.</p>",
    "B": "<p><i>-ω<sup>2</sup></i> is the factor for two derivatives.</p>",
@@ -162,7 +162,7 @@ Feynman.add('1-23', 'answers', {
  "MCQ-17": {
   "answer": "D",
   "page": 6,
-  "why": "<p>Minimizing the exact denominator gives <i>ω<sub>peak</sub>=√(ω<sub>0</sub><sup>2</sup>-2β<sup>2</sup>)</i>.</p><p>For very weak damping the difference is small, which explains the common approximation <i>ω<sub>peak</sub>≈ω<sub>0</sub></i>.</p>",
+  "why": "<p>For a fixed drive amplitude, maximize displacement by minimizing the squared magnitude of the dynamic stiffness, <span class=\"fl-inline\">D=(k-m\\omega^2)^2+c^2\\omega^2</span>. At a positive peak, <span class=\"fl-inline\">dD/d\\omega=0</span> implies</p><span class=\"fl-display\">2m(k-m\\omega^2)=c^2.</span><p>With <span class=\"fl-inline\">\\beta=c/(2m)</span> this gives <span class=\"fl-inline\">\\omega_{\\rm peak}=\\sqrt{\\omega_0^2-2\\beta^2}</span>. For weak damping this is slightly below <span class=\"fl-inline\">\\omega_0</span>. A nonzero displacement peak requires <span class=\"fl-inline\">\\omega_0^2&gt;2\\beta^2</span>.</p>",
   "other": {
    "A": "<p>Inertia suppresses high-frequency displacement.</p>",
    "B": "<p>A resonant peak, when present, is not the static endpoint.</p>",
@@ -172,7 +172,7 @@ Feynman.add('1-23', 'answers', {
  "MCQ-18": {
   "answer": "B",
   "page": 7,
-  "why": "<p>Viscous-model absorbed power peaks at the undamped natural frequency <i>ω<sub>0</sub></i>.</p><p>Always name the response variable before quoting a resonance frequency.</p>",
+  "why": "<p>With fixed peak drive <span class=\"fl-inline\">F_0</span> and <span class=\"fl-inline\">c&gt;0</span>, the mean absorbed power equals <span class=\"fl-inline\">c\\omega^2 A^2/2</span>. Substituting the displacement amplitude and dividing numerator and denominator by <span class=\"fl-inline\">\\omega^2</span> gives</p><span class=\"fl-display\">\\langle P\\rangle=\\frac{cF_0^2/2}{(k/\\omega-m\\omega)^2+c^2}.</span><p>The square in the denominator vanishes at <span class=\"fl-inline\">\\omega=\\sqrt{k/m}</span>. The power peaks there even though the displacement peak shifts with damping.</p>",
   "other": {
    "A": "<p>Static displacement is a zero-frequency compliance, not a resonance peak.</p>",
    "C": "<p>Displacement peak shifts with damping and can disappear as a nonzero maximum.</p>",
@@ -182,7 +182,7 @@ Feynman.add('1-23', 'answers', {
  "MCQ-19": {
   "answer": "A",
   "page": 7,
-  "why": "<p>Cycle averaging force times velocity yields <span class=\"fl-inline\">\\tfrac12 F_0 A\\omega\\sin\\delta</span>.</p><p>The result is nonnegative for the passive lag range <i>0≤δ≤π</i>.</p>",
+  "why": "<p>The force must be multiplied by velocity. Differentiating the displacement and expanding the shifted sine gives</p><span class=\"fl-display\">v=A\\omega(\\sin\\delta\\cos\\omega t-\\cos\\delta\\sin\\omega t).</span><p>Over a cycle <span class=\"fl-inline\">\\cos^2\\omega t</span> averages to <span class=\"fl-inline\">1/2</span> and <span class=\"fl-inline\">\\cos\\omega t\\sin\\omega t</span> averages to zero. Therefore</p><span class=\"fl-display\">\\langle Fv\\rangle=\\tfrac12 F_0 A\\omega\\sin\\delta.</span><p>This is nonnegative over the passive lag range <span class=\"fl-inline\">0\\le\\delta\\le\\pi</span>.</p>",
   "other": {
    "B": "<p>It lacks a frequency factor and uses the displacement-phase cosine.</p>",
    "C": "<p>The velocity relation changes the relevant phase factor from cosine to sine.</p>",
@@ -342,7 +342,7 @@ Feynman.add('1-23', 'answers', {
  "MCQ-35": {
   "answer": "C",
   "page": 11,
-  "why": "<p>Solving the two half-power conditions gives separation <i>R/L</i>.</p><p>Then <i>Q=ω<sub>0</sub>L/R</i>.</p>",
+  "why": "<p>At the power maximum the impedance has magnitude <span class=\"fl-inline\">R</span>. With fixed voltage, half power requires <span class=\"fl-inline\">|Z|^2=2R^2</span>, so <span class=\"fl-inline\">\\omega L-1/(\\omega C)=\\pm R</span>. The two positive solutions are</p><span class=\"fl-display\">\\omega_\\pm=\\frac{\\sqrt{R^2+4L/C}\\pm R}{2L}.</span><p>Subtracting cancels the square root, giving <span class=\"fl-inline\">\\Delta\\omega=R/L</span> and <span class=\"fl-inline\">Q=\\omega_0L/R</span>. The result uses the full width between half-power points.</p>",
   "other": {
    "A": "<p>It is the reciprocal and has time units.</p>",
    "B": "<p>This has angular-frequency units but is not the series bandwidth.</p>",
