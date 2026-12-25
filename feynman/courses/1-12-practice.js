@@ -64,7 +64,8 @@ Feynman.add('1-12', 'practice', {
     "<i>c/W</i>",
     "<i>√(W/c)</i>",
     "<i>√(c/W)</i>"
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-07",
@@ -108,18 +109,20 @@ Feynman.add('1-12', 'practice', {
     "<i>sinθ<sub>c</sub></i>",
     "<i>cosθ<sub>c</sub></i>",
     "<i>1/tanθ<sub>c</sub></i>"
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-11",
    "page": 6,
-   "prompt": "<p>Under the same ideal incline model, extra mass is placed on the block without changing contact conditions. What happens to the critical angle?</p>",
+   "prompt": "<p>A block is about to slide down a dry incline. Extra mass is added without changing the contact conditions or the coefficient of static friction. What happens to the critical angle in the elementary friction model?</p>",
    "choices": [
     "It doubles.",
     "It halves.",
     "It becomes <i>90°</i>.",
     "It remains approximately unchanged because weight cancels."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-12",
@@ -157,13 +160,14 @@ Feynman.add('1-12', 'practice', {
   {
    "id": "MCQ-15",
    "page": 6,
-   "prompt": "<p>Which condition identifies a stable equilibrium separation <i>d</i> using potential energy?</p>",
+   "prompt": "<p>For a smooth potential <span class=\"fl-inline\">U(r)</span>, which condition is sufficient for a stable equilibrium separation <span class=\"fl-inline\">d</span> with a linear restoring force for small displacements?</p>",
    "choices": [
     "<i>U(d)=0</i> only",
     "<i>U'(d)&gt;0</i> and <i>U''(d)=0</i>",
     "<i>U'(d)=0</i> and <i>U''(d)&gt;0</i>",
     "<i>U'(d)=0</i> and <i>U''(d)&lt;0</i>"
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-16",
@@ -218,7 +222,8 @@ Feynman.add('1-12', 'practice', {
     "<i>-C<sub>6</sub>/r<sup>6</sup></i>",
     "<i>-6C<sub>6</sub>/r<sup>7</sup></i>",
     "<i>+C<sub>6</sub>/r<sup>7</sup></i>"
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-21",
@@ -245,13 +250,14 @@ Feynman.add('1-12', 'practice', {
   {
    "id": "MCQ-23",
    "page": 8,
-   "prompt": "<p>At the midpoint between equal charges <i>+q</i> and <i>-q</i>, the electric field</p>",
+   "prompt": "<p>At the midpoint between two charges <span class=\"fl-inline\">+q</span> and <span class=\"fl-inline\">-q</span> of equal magnitude, the electric field</p>",
    "choices": [
     "is zero because the charges sum to zero.",
     "points away from the negative charge.",
     "points from the positive charge toward the negative charge.",
     "is undefined."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-24",

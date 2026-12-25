@@ -52,7 +52,7 @@ Feynman.add('1-12', 'answers', {
  "MCQ-06": {
   "answer": "C",
   "page": 4,
-  "why": "<p>Terminal balance <i>W=cv<sub>t</sub><sup>2</sup></i> gives <i>v<sub>t</sub>=√(W/c)</i>.</p><p>The result assumes <i>W</i> and <i>c</i> are constant and that the quadratic regime remains valid at terminal speed.</p>",
+  "why": "<p>Take downward as positive. At terminal speed the acceleration is zero, so the effective weight balances the upward drag.</p><span class=\"fl-display\">W-cv_t^2=0,\\qquad v_t=\\sqrt{\\frac Wc}.</span><p>The positive root gives a speed. This estimate requires the same drag coefficient and quadratic law to apply at that speed.</p>",
   "other": {
    "A": "<p><i>W/c</i> has units of speed squared for quadratic drag.</p>",
    "B": "<p>It inverts the physical balance and has wrong dimensions.</p>",
@@ -92,7 +92,7 @@ Feynman.add('1-12', 'answers', {
  "MCQ-10": {
   "answer": "A",
   "page": 5,
-  "why": "<p>At impending slip, <span class=\"fl-inline\">mg\\sin\\theta_c=\\mu_s mg\\cos\\theta_c</span>, so <i>μ<sub>s</sub>=tanθ<sub>c</sub></i>.</p><p>The derivation assumes the only normal contributions are from weight and the surface and uses the elementary threshold model.</p>",
+  "why": "<p>Just before sliding downward the block needs the largest available static friction directed uphill. Resolve the weight along the surface and normal to it.</p><span class=\"fl-display\">mg\\sin\\theta_c=\\mu_s mg\\cos\\theta_c</span><span class=\"fl-display\">\\mu_s=\\tan\\theta_c.</span><p>The cosine enters because the normal force is the perpendicular component of weight in this setup.</p>",
   "other": {
    "B": "<p>It omits the normal-force cosine factor.</p>",
    "C": "<p>It omits the downslope sine factor.</p>",
@@ -102,7 +102,7 @@ Feynman.add('1-12', 'answers', {
  "MCQ-11": {
   "answer": "D",
   "page": 6,
-  "why": "<p>The factor <i>mg</i> cancels in <i>tanθ<sub>c</sub>=μ<sub>s</sub></i>, if <i>μ<sub>s</sub></i> and contact state remain unchanged.</p><p>Real added load can alter deformation, heat, or surface condition; the unchanged angle is the model prediction to test.</p>",
+  "why": "<p>With added mass, both the downslope force and the maximum static friction scale with total mass. Their ratio at a given angle is</p><span class=\"fl-display\">\\frac{mg\\sin\\theta}{\\mu_s mg\\cos\\theta}</span><span class=\"fl-display\">=\\frac{\\tan\\theta}{\\mu_s}.</span><p>Sliding begins at the same angle if the contact coefficient stays fixed. A change in deformation or surface condition could invalidate that assumption.</p>",
   "other": {
    "A": "<p>Both downslope weight and normal load scale with mass; their ratio does not double.</p>",
    "B": "<p>The same cancellation rules out halving.</p>",
@@ -142,7 +142,7 @@ Feynman.add('1-12', 'answers', {
  "MCQ-15": {
   "answer": "C",
   "page": 7,
-  "why": "<p>Zero first derivative gives equilibrium; positive second derivative gives a local minimum and restoring response.</p><p>Near the minimum, <i>U≈ U(d)+(1)/(2)U''(d)(r-d)<sup>2</sup></i>.</p>",
+  "why": "<p>At equilibrium <span class=\"fl-inline\">U'(d)=0</span>. A small displacement <span class=\"fl-inline\">\\delta</span> then changes the potential to leading quadratic order by</p><span class=\"fl-display\">U(d+\\delta)-U(d)\\simeq\\tfrac12 U''(d)\\delta^2.</span><p>Positive curvature raises the energy for either sign of <span class=\"fl-inline\">\\delta</span>, giving a restoring force. If the curvature vanishes, higher orders must be checked.</p>",
   "other": {
    "A": "<p>The zero of potential energy is arbitrary and does not determine stability.</p>",
    "B": "<p>A nonzero slope means nonzero force.</p>",
@@ -192,7 +192,7 @@ Feynman.add('1-12', 'answers', {
  "MCQ-20": {
   "answer": "C",
   "page": 8,
-  "why": "<p><i>F<sub>r</sub>=-dU/dr=-6C<sub>6</sub>/r<sup>7</sup></i>, directed attractively.</p><p>Differentiation adds one inverse power and the negative-gradient relation fixes direction.</p>",
+  "why": "<p>Differentiate the attractive tail with respect to increasing separation. The two negative signs in differentiating <span class=\"fl-inline\">-C_6 r^{-6}</span> first give a positive slope.</p><span class=\"fl-display\">\\frac{dU}{dr}\\simeq\\frac{6C_6}{r^7}</span><span class=\"fl-display\">F_r=-\\frac{dU}{dr}\\simeq-\\frac{6C_6}{r^7}.</span><p>For <span class=\"fl-inline\">C_6&gt;0</span> the force points toward smaller separation.</p>",
   "other": {
    "A": "<p>It has the wrong exponent and sign.</p>",
    "B": "<p>It repeats the energy dependence without differentiating.</p>",
@@ -222,7 +222,7 @@ Feynman.add('1-12', 'answers', {
  "MCQ-23": {
   "answer": "C",
   "page": 8,
-  "why": "<p>The positive source field points away from <i>+q</i>, while the negative source field points toward <i>-q</i>; both align from positive to negative.</p><p>Superposition requires adding vectors, not source-charge scalars alone.</p>",
+  "why": "<p>Let the midpoint be distance <span class=\"fl-inline\">a</span> from each charge. Both fields point from the positive charge toward the negative one, so their equal magnitudes add.</p><span class=\"fl-display\">E_{\\rm mid}=2\\frac{k_e q}{a^2}.</span><p>The scalar potentials cancel at the midpoint. Their spatial derivatives reinforce one another there.</p>",
   "other": {
    "A": "<p>Net source charge zero does not imply pointwise field cancellation.</p>",
    "B": "<p>Both contributions point toward the negative charge at the midpoint.</p>",
