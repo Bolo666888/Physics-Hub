@@ -368,7 +368,7 @@ Feynman.add('1-10', 'practice', {
    "page": 11,
    "prompt": "<p>According to the ideal rocket equation, doubling <i>M<sub>i</sub>/M<sub>f</sub></i> while holding exhaust speed fixed</p>",
    "choices": [
-    "adds <i>v<sub>eln</sub> 2</i> to the ideal delta-v",
+    "adds <span class=\"fl-inline\">v_e\\ln 2</span> to the ideal delta-v",
     "doubles the ideal delta-v in every case",
     "adds exactly <i>2v<sub>e</sub></i>",
     "has no effect because momentum is conserved"
@@ -476,7 +476,7 @@ Feynman.add('1-10', 'practice', {
   {
    "id": "MCQ-44",
    "page": 13,
-   "prompt": "<p>Two photons travel in the same direction. For the pair, <i>P<sub>totc</sub>=E<sub>tot</sub></i>. What is the system invariant mass?</p>",
+   "prompt": "<p>Two photons travel in the same direction. For the pair, <span class=\"fl-inline\">P_{\\rm tot}c=E_{\\rm tot}</span>. What is the system invariant mass?</p>",
    "choices": [
     "Zero",
     "<i>E<sub>tot</sub>/c<sup>2</sup></i>",
@@ -608,7 +608,7 @@ Feynman.add('1-10', 'practice', {
    "id": "FRQ-10",
    "page": 17,
    "title": "Center-of-mass energy decomposition",
-   "prompt": "<p>Two bodies of masses <i>m<sub>1</sub></i> and <i>m<sub>2</sub></i> have velocities <b><i>v</i></b><i><sub>1</sub></i> and <b><i>v</i></b><i><sub>2</sub></i>. Define <i>M=m<sub>1</sub>+m<sub>2</sub></i>, <b><i>V</i></b><i>=(m<sub>1</sub></i><b><i>v</i></b><i><sub>1</sub>+m<sub>2</sub></i><b><i>v</i></b><i><sub>2</sub>)/M</i>, and <i>μ=m<sub>1m2</sub>/M</i>.</p><p><b>(a)</b> Show that <i>m<sub>1</sub>(</i><b><i>v</i></b><i><sub>1</sub>−</i><b><i>V</i></b><i>)+m<sub>2</sub>(</i><b><i>v</i></b><i><sub>2</sub>−</i><b><i>V</i></b><i>)=0</i>. [2 points]</p><p><b>(b)</b> Expand the total kinetic energy and derive <i>K=(1)/(2)MV<sup>2</sup>+(1)/(2)μ|</i><b><i>v</i></b><i><sub>1</sub>−</i><b><i>v</i></b><i><sub>2</sub>|<sup>2</sup></i>. [3 points]</p><p><b>(c)</b> Use the decomposition to show that sticking produces the maximum translational kinetic-energy loss for a specified initial state. [3 points]</p><p><b>(d)</b> Apply the result to equal <i>2.0 kg</i> masses with velocities <i>+4.0 m/s</i> and <i>-2.0 m/s</i>: calculate both energy terms before sticking and interpret them physically. [4 points]</p>"
+   "prompt": "<p>Two bodies of masses <i>m<sub>1</sub></i> and <i>m<sub>2</sub></i> have velocities <b><i>v</i></b><i><sub>1</sub></i> and <b><i>v</i></b><i><sub>2</sub></i>. Define <i>M=m<sub>1</sub>+m<sub>2</sub></i>, <b><i>V</i></b><i>=(m<sub>1</sub></i><b><i>v</i></b><i><sub>1</sub>+m<sub>2</sub></i><b><i>v</i></b><i><sub>2</sub>)/M</i>, and <span class=\"fl-inline\">\\mu=m_1m_2/M</span>.</p><p><b>(a)</b> Show that <i>m<sub>1</sub>(</i><b><i>v</i></b><i><sub>1</sub>−</i><b><i>V</i></b><i>)+m<sub>2</sub>(</i><b><i>v</i></b><i><sub>2</sub>−</i><b><i>V</i></b><i>)=0</i>. [2 points]</p><p><b>(b)</b> Expand the total kinetic energy and derive <i>K=(1)/(2)MV<sup>2</sup>+(1)/(2)μ|</i><b><i>v</i></b><i><sub>1</sub>−</i><b><i>v</i></b><i><sub>2</sub>|<sup>2</sup></i>. [3 points]</p><p><b>(c)</b> Use the decomposition to show that sticking produces the maximum translational kinetic-energy loss for a specified initial state. [3 points]</p><p><b>(d)</b> Apply the result to equal <i>2.0 kg</i> masses with velocities <i>+4.0 m/s</i> and <i>-2.0 m/s</i>: calculate both energy terms before sticking and interpret them physically. [4 points]</p>"
   },
   {
    "id": "FRQ-11",

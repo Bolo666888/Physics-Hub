@@ -280,9 +280,9 @@ Feynman.add('1-09', 'practice', {
    "page": 9,
    "prompt": "<p>For the staggered half-step method, how is the first half-step velocity initialized from <i>v<sub>0</sub></i> and <i>a<sub>0</sub></i>?</p>",
    "choices": [
-    "<i>v<sub>1/2</sub>=v<sub>0+</sub>(1)/(2)a<sub>0</sub>Δ t</i>",
+    "<span class=\"fl-inline\">v_{1/2}=v_0+\\tfrac12 a_0\\Delta t</span>",
     "<i>v<sub>1/2</sub>=v<sub>0</sub>+a<sub>0</sub>Δ t</i>",
-    "<i>v<sub>1/2</sub>=v<sub>0-</sub>(1)/(2)a<sub>0</sub>(Δ t)<sup>2</sup></i>",
+    "<span class=\"fl-inline\">v_{1/2}=v_0-\\tfrac12 a_0(\\Delta t)^2</span>",
     "<i>v<sub>1/2</sub>=a<sub>0</sub>/v<sub>0</sub></i>"
    ]
   },
