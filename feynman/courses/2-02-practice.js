@@ -639,31 +639,36 @@ Feynman.add('2-02', 'practice', {
    "id": "FRQ-06",
    "page": 18,
    "title": "Nabla product rule",
-   "prompt": "<p>Let (f=xz) and <b><i>A</i></b> <i>=xx̂+yŷ+zẑ</i>.</p><p><b>(a) (3 points)</b> Compute ∇ <i>f</i> and ∇ <i>·</i> <b><i>A</i></b>.</p><p><b>(b) (3 points)</b> Use the product rule to find ∇ <i>·(f</i> <b><i>A</i></b> <i>)</i>.</p><p><b>(c) (3 points)</b> Verify by expanding <i>f</i> <b><i>A</i></b> first.</p><p><b>(d) (3 points)</b> State when ∇ <i>·(f</i> <b><i>A</i></b> <i>)=f</i> ∇ <i>·</i> <b><i>A</i></b> would hold.</p>"
+   "prompt": "<p>Let <span class=\"fl-inline\">f=xz</span> and <span class=\"fl-inline\">\\mathbf A=(x,y,z)</span> in Cartesian coordinates.</p><p><b>(a) (3 points)</b> Compute <span class=\"fl-inline\">\\nabla f</span> and <span class=\"fl-inline\">\\nabla\\cdot\\mathbf A</span>.</p><p><b>(b) (3 points)</b> Use the product rule to find <span class=\"fl-inline\">\\nabla\\cdot(f\\mathbf A)</span>.</p><p><b>(c) (3 points)</b> Verify by expanding <span class=\"fl-inline\">f\\mathbf A</span> first.</p><p><b>(d) (3 points)</b> When does <span class=\"fl-inline\">\\nabla\\cdot(f\\mathbf A)=f\\nabla\\cdot\\mathbf A</span> hold?</p>",
+   "section": "4"
   },
   {
    "id": "FRQ-07",
    "page": 19,
    "title": "Divergence source map",
-   "prompt": "<p>A field is <b><i>A</i></b> <i>=axx̂+byŷ+czẑ</i>.</p><p><b>(a) (3 points)</b> Find the divergence.</p><p><b>(b) (3 points)</b> Classify source-like, sink-like, or balanced behavior from (a+b+c).</p><p><b>(c) (3 points)</b> Find closed flux through a tiny box of volume (V) to first order.</p><p><b>(d) (3 points)</b> Give coefficients with nonzero field, zero divergence, and nonzero directional stretching.</p>"
+   "prompt": "<p>Consider the field <span class=\"fl-inline\">\\mathbf A=(ax,by,cz)</span> with constant coefficients.</p><p><b>(a) (3 points)</b> Find the divergence.</p><p><b>(b) (3 points)</b> Classify the local flow as source-like, sink-like or balanced according to the sign of <span class=\"fl-inline\">a+b+c</span>.</p><p><b>(c) (3 points)</b> Find the net outward flux through a tiny box of volume <span class=\"fl-inline\">V</span> to first order.</p><p><b>(d) (3 points)</b> Give coefficients for a field that is not identically zero and has zero divergence but stretches in some direction.</p>",
+   "section": "5"
   },
   {
    "id": "FRQ-08",
    "page": 19,
    "title": "Curl of a shear field",
-   "prompt": "<p>A velocity field is <b><i>v</i></b> <i>=γ yx̂</i>, where <i>γ</i> is constant.</p><p><b>(a) (3 points)</b> Compute divergence.</p><p><b>(b) (3 points)</b> Compute curl.</p><p><b>(c) (3 points)</b> Predict the rotation direction of a tiny paddle wheel in the (xy)-plane.</p><p><b>(d) (3 points)</b> Compare with rigid rotation having the same curl.</p>"
+   "prompt": "<p>A velocity field is <span class=\"fl-inline\">\\mathbf v=\\gamma y\\,\\hat{\\mathbf x}</span>, where <span class=\"fl-inline\">\\gamma</span> is constant.</p><p><b>(a) (3 points)</b> Compute its divergence.</p><p><b>(b) (3 points)</b> Compute its curl.</p><p><b>(c) (3 points)</b> Predict the rotation direction of a tiny paddle wheel in the <span class=\"fl-inline\">xy</span> plane, viewed from <span class=\"fl-inline\">+z</span>.</p><p><b>(d) (3 points)</b> Compare with rigid rotation having the same curl.</p>",
+   "section": "5"
   },
   {
    "id": "FRQ-09",
    "page": 19,
    "title": "Rigid-body rotation",
-   "prompt": "<p>A disk rotates with <b><i>Ω</i></b> <i>=5ẑ rad s<sup>−1</sup></i>, so <b><i>v</i></b> <i>=</i> <b><i>Ω</i></b> <i>×</i> <b><i>r</i></b>.</p><p><b>(a) (3 points)</b> Write Cartesian velocity components.</p><p><b>(b) (3 points)</b> Compute divergence.</p><p><b>(c) (3 points)</b> Compute curl.</p><p><b>(d) (3 points)</b> Find circulation around a circle of radius <i>0.20 m</i>.</p>"
+   "prompt": "<p>A disk rotates with <span class=\"fl-inline\">\\boldsymbol\\Omega=5\\hat{\\mathbf z}\\,\\mathrm{rad/s}</span> and <span class=\"fl-inline\">\\mathbf v=\\boldsymbol\\Omega\\times\\mathbf r</span>.</p><p><b>(a) (3 points)</b> Write the Cartesian velocity components.</p><p><b>(b) (3 points)</b> Compute the divergence.</p><p><b>(c) (3 points)</b> Compute the curl.</p><p><b>(d) (3 points)</b> Find the circulation on a circle of radius <span class=\"fl-inline\">0.20\\,\\mathrm m</span> centered on the axis, counterclockwise as seen from <span class=\"fl-inline\">+z</span>.</p>",
+   "section": "5"
   },
   {
    "id": "FRQ-10",
    "page": 19,
    "title": "Heat equation from conservation",
-   "prompt": "<p>An isotropic solid has conductivity <i>κ</i>, volumetric heat capacity (<i>c<sub>V</sub></i>), and no internal heat source.</p><p><b>(a) (3 points)</b> Write Fourier's law.</p><p><b>(b) (3 points)</b> Write local energy conservation using heat-flux divergence.</p><p><b>(c) (3 points)</b> Combine them for constant properties.</p><p><b>(d) (3 points)</b> Interpret the sign at a smooth local temperature maximum.</p>"
+   "prompt": "<p>An isotropic solid has conductivity <span class=\"fl-inline\">\\kappa&gt;0</span>, volumetric heat capacity <span class=\"fl-inline\">c_V&gt;0</span> and no internal heat source.</p><p><b>(a) (3 points)</b> Write Fourier’s law.</p><p><b>(b) (3 points)</b> Write local energy conservation using the heat-flux divergence.</p><p><b>(c) (3 points)</b> Combine the two equations for constant properties.</p><p><b>(d) (3 points)</b> Interpret the sign of the time derivative at a smooth interior temperature maximum.</p>",
+   "section": "6"
   },
   {
    "id": "FRQ-11",
