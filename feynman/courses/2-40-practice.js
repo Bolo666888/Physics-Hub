@@ -681,25 +681,29 @@ Feynman.add('2-40', 'practice', {
    "id": "FRQ-12",
    "page": 16,
    "title": "Irrotational circulation",
-   "prompt": "<p>A fluid occupies the plane outside an excluded circular core with <i>v<sub>θ</sub>=C/r</i>.</p><p><b>(a) (3 points)</b> Define the fluid system, control or material description, and the assumptions about density, viscosity, steadiness, and body force.</p><p><b>(b) (3 points)</b> Derive the pressure, continuity, Euler, Bernoulli, circulation, or vorticity relation from local conservation laws.</p><p><b>(c) (3 points)</b> Apply it to the stated flow and interpret the direction, sign, pressure, speed, or topology.</p><p><b>(d) (3 points)</b> Change one assumption, identify what no longer follows, and give an observational or dimensional check.</p>"
+   "prompt": "<p>A purely azimuthal flow outside an excluded circular core of radius <span class=\"fl-inline\">a</span> has <span class=\"fl-inline\">v_\\theta=C/r</span> for <span class=\"fl-inline\">r&gt;a</span>. Take counterclockwise as positive.</p><p><b>(a) (3 points)</b> Calculate the local vorticity in the fluid.</p><p><b>(b) (3 points)</b> Integrate the velocity around a concentric circle.</p><p><b>(c) (3 points)</b> Explain why the results are consistent with Stokes' theorem.</p><p><b>(d) (3 points)</b> Evaluate the circulation on a simple loop not enclosing the core.</p>",
+   "section": "4"
   },
   {
    "id": "FRQ-13",
    "page": 17,
    "title": "Potential flow around a cylinder",
-   "prompt": "<p>Uniform flow is modified so normal velocity vanishes on a circular cylinder.</p><p><b>(a) (3 points)</b> Define the fluid system, control or material description, and the assumptions about density, viscosity, steadiness, and body force.</p><p><b>(b) (3 points)</b> Derive the pressure, continuity, Euler, Bernoulli, circulation, or vorticity relation from local conservation laws.</p><p><b>(c) (3 points)</b> Apply it to the stated flow and interpret the direction, sign, pressure, speed, or topology.</p><p><b>(d) (3 points)</b> Change one assumption, identify what no longer follows, and give an observational or dimensional check.</p>"
+   "prompt": "<p>A circular cylinder of radius <span class=\"fl-inline\">a</span> is placed in steady, incompressible, irrotational flow approaching at speed <span class=\"fl-inline\">U</span> along <span class=\"fl-inline\">+x</span>. There is no circulation. Let <span class=\"fl-inline\">\\theta</span> be measured from <span class=\"fl-inline\">+x</span>.</p><p><b>(a) (3 points)</b> State the potential equation and the wall condition.</p><p><b>(b) (3 points)</b> Add a dipole term to the uniform-flow potential and solve for its coefficient.</p><p><b>(c) (3 points)</b> Determine the surface pressure and net drag per span.</p><p><b>(d) (3 points)</b> Explain how a real wake changes the argument.</p>",
+   "section": "4"
   },
   {
    "id": "FRQ-14",
    "page": 17,
    "title": "Cylinder circulation and lift",
-   "prompt": "<p>A circulation field is superposed on ideal cylinder flow.</p><p><b>(a) (3 points)</b> Define the fluid system, control or material description, and the assumptions about density, viscosity, steadiness, and body force.</p><p><b>(b) (3 points)</b> Derive the pressure, continuity, Euler, Bernoulli, circulation, or vorticity relation from local conservation laws.</p><p><b>(c) (3 points)</b> Apply it to the stated flow and interpret the direction, sign, pressure, speed, or topology.</p><p><b>(d) (3 points)</b> Change one assumption, identify what no longer follows, and give an observational or dimensional check.</p>"
+   "prompt": "<p>Add a counterclockwise circulation <span class=\"fl-inline\">\\Gamma</span> to ideal flow along <span class=\"fl-inline\">+x</span> past a cylinder of radius <span class=\"fl-inline\">a</span>. Take <span class=\"fl-inline\">+y</span> upward and measure <span class=\"fl-inline\">\\theta</span> counterclockwise from <span class=\"fl-inline\">+x</span>. Assume <span class=\"fl-inline\">|\\Gamma|&lt;4\\pi aU</span>.</p><p><b>(a) (3 points)</b> Write the tangential surface speed with its sign.</p><p><b>(b) (3 points)</b> Compare upper and lower surface pressures for <span class=\"fl-inline\">\\Gamma&gt;0</span>.</p><p><b>(c) (3 points)</b> Integrate to obtain signed lift per span.</p><p><b>(d) (3 points)</b> Locate the surface stagnation points and describe the effect of reversing circulation.</p>",
+   "section": "4"
   },
   {
    "id": "FRQ-15",
    "page": 17,
    "title": "Solid-body rotation",
-   "prompt": "<p>A bucket of fluid rotates with angular velocity <b><i>Ω</i></b>.</p><p><b>(a) (3 points)</b> Define the fluid system, control or material description, and the assumptions about density, viscosity, steadiness, and body force.</p><p><b>(b) (3 points)</b> Derive the pressure, continuity, Euler, Bernoulli, circulation, or vorticity relation from local conservation laws.</p><p><b>(c) (3 points)</b> Apply it to the stated flow and interpret the direction, sign, pressure, speed, or topology.</p><p><b>(d) (3 points)</b> Change one assumption, identify what no longer follows, and give an observational or dimensional check.</p>"
+   "prompt": "<p>A bucket of constant-density liquid rotates steadily as a rigid body about the upward <span class=\"fl-inline\">z</span> axis with angular velocity <span class=\"fl-inline\">\\Omega\\hat{\\mathbf z}</span>. Gravity acts downward.</p><p><b>(a) (3 points)</b> Write the velocity and radial force balance in the laboratory frame.</p><p><b>(b) (3 points)</b> Obtain the vorticity and integrate the pressure field.</p><p><b>(c) (3 points)</b> Find the free-surface shape.</p><p><b>(d) (3 points)</b> Compare circulation versus radius with that of a free vortex.</p>",
+   "section": "5"
   },
   {
    "id": "FRQ-16",
