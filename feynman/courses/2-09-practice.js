@@ -249,7 +249,8 @@ Feynman.add('2-09', 'practice', {
     "Local current density equals global current.",
     "The quantity is zero under every atmospheric condition.",
     "No measurement or boundary condition is needed."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-22",
@@ -260,7 +261,8 @@ Feynman.add('2-09', 'practice', {
     "Integrate over area rather than judging one square meter.",
     "Replace every local value by the same global average.",
     "Ignore sign, scale, and instrument disturbance."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-23",
@@ -271,7 +273,8 @@ Feynman.add('2-09', 'practice', {
     "The same power is easily collected by a one-square-meter electrode.",
     "No measurement or boundary condition is needed.",
     "Global electrical power is approximately upper-atmosphere voltage times total current."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-24",
@@ -282,7 +285,8 @@ Feynman.add('2-09', 'practice', {
     "Ignore sign, scale, and instrument disturbance.",
     "The same power is easily collected by a one-square-meter electrode.",
     "Use a whole-circuit ledger."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-25",
@@ -293,7 +297,8 @@ Feynman.add('2-09', 'practice', {
     "The quantity is zero under every atmospheric condition.",
     "Lightning only erases Earth's negative charge.",
     "No measurement or boundary condition is needed."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-26",
@@ -304,7 +309,8 @@ Feynman.add('2-09', 'practice', {
     "Ignore sign, scale, and instrument disturbance.",
     "Lightning only erases Earth's negative charge.",
     "Replace every local value by the same global average."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-27",
@@ -315,7 +321,8 @@ Feynman.add('2-09', 'practice', {
     "Synchronized universal-time variation supports a shared conductive upper node.",
     "Every location must peak at local noon.",
     "The quantity is zero under every atmospheric condition."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-28",
@@ -326,7 +333,8 @@ Feynman.add('2-09', 'practice', {
     "Contrast with a local-solar-time prediction.",
     "Ignore sign, scale, and instrument disturbance.",
     "Every location must peak at local noon."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-29",
@@ -337,7 +345,8 @@ Feynman.add('2-09', 'practice', {
     "The quantity is zero under every atmospheric condition.",
     "A lifted dry parcel that cools faster than its environment becomes negatively buoyant.",
     "No measurement or boundary condition is needed."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-30",
@@ -348,7 +357,8 @@ Feynman.add('2-09', 'practice', {
     "Ignore sign, scale, and instrument disturbance.",
     "Any warm surface makes the entire column unstable.",
     "Compare lapse rates at the same altitude."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-31",
@@ -359,7 +369,8 @@ Feynman.add('2-09', 'practice', {
     "Moist and dry parcels cool identically.",
     "Condensation reduces the cooling rate of saturated rising air.",
     "No measurement or boundary condition is needed."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-32",
@@ -370,7 +381,8 @@ Feynman.add('2-09', 'practice', {
     "Latent heat enters the parcel energy budget.",
     "Ignore sign, scale, and instrument disturbance.",
     "Moist and dry parcels cool identically."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-33",
@@ -381,7 +393,8 @@ Feynman.add('2-09', 'practice', {
     "An updraft contains only original surface air.",
     "No measurement or boundary condition is needed.",
     "Environmental mixing cools and dries an idealized updraft."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-34",
@@ -392,7 +405,8 @@ Feynman.add('2-09', 'practice', {
     "Replace every local value by the same global average.",
     "Ignore sign, scale, and instrument disturbance.",
     "An updraft contains only original surface air."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-35",
@@ -403,7 +417,8 @@ Feynman.add('2-09', 'practice', {
     "The same isolated parcel rises and falls without exchange.",
     "A mature cell can contain strong updraft and precipitation-driven downdraft simultaneously.",
     "The quantity is zero under every atmospheric condition."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-36",
@@ -414,7 +429,8 @@ Feynman.add('2-09', 'practice', {
     "Ignore sign, scale, and instrument disturbance.",
     "Track distinct mixed air masses through time.",
     "The same isolated parcel rises and falls without exchange."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-37",
@@ -425,7 +441,8 @@ Feynman.add('2-09', 'practice', {
     "The quantity is zero under every atmospheric condition.",
     "No measurement or boundary condition is needed.",
     "Common mature storms have main positive charge aloft and main negative charge lower down."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-38",
@@ -436,7 +453,8 @@ Feynman.add('2-09', 'practice', {
     "Replace every local value by the same global average.",
     "A viable model must reproduce sign and height.",
     "Ignore sign, scale, and instrument disturbance."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-39",
@@ -447,7 +465,8 @@ Feynman.add('2-09', 'practice', {
     "No measurement or boundary condition is needed.",
     "Charge rebuilt over a measured recovery time implies ampere-scale storm current.",
     "Recovery time is exactly the next-stroke interval."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-40",
@@ -458,7 +477,8 @@ Feynman.add('2-09', 'practice', {
     "Ignore sign, scale, and instrument disturbance.",
     "Estimate <i>I~Δ Q/Δ t</i>.",
     "Recovery time is exactly the next-stroke interval."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-41",
@@ -469,7 +489,8 @@ Feynman.add('2-09', 'practice', {
     "A field polarizes a hydrometeor before selective ion capture.",
     "The quantity is zero under every atmospheric condition.",
     "No measurement or boundary condition is needed."
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-42",
@@ -480,7 +501,8 @@ Feynman.add('2-09', 'practice', {
     "Induced poles plus relative airflow can bias attachment.",
     "Ignore sign, scale, and instrument disturbance.",
     "Polarization proves one complete storm theory."
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-43",
@@ -491,7 +513,8 @@ Feynman.add('2-09', 'practice', {
     "No measurement or boundary condition is needed.",
     "The quantity is zero under every atmospheric condition.",
     "Charge-separation models must match sign, rate, phase, altitude, and particle physics."
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-44",
@@ -502,7 +525,8 @@ Feynman.add('2-09', 'practice', {
     "Replace every local value by the same global average.",
     "A plausible sketch needs no current budget.",
     "Ignore sign, scale, and instrument disturbance."
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-45",
@@ -513,7 +537,8 @@ Feynman.add('2-09', 'practice', {
     "A faint stepped leader prepares an ionized path downward.",
     "The bright return stroke occurs first.",
     "No measurement or boundary condition is needed."
-   ]
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-46",
@@ -524,7 +549,8 @@ Feynman.add('2-09', 'practice', {
     "Ignore sign, scale, and instrument disturbance.",
     "Replace every local value by the same global average.",
     "Distinguish channel formation from the main current pulse."
-   ]
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-47",
@@ -535,7 +561,8 @@ Feynman.add('2-09', 'practice', {
     "Negative charge is launched upward from Earth.",
     "The quantity is zero under every atmospheric condition.",
     "After attachment the bright return-stroke front propagates upward."
-   ]
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-48",
@@ -546,7 +573,8 @@ Feynman.add('2-09', 'practice', {
     "Track channel luminosity rather than individual electron travel.",
     "Ignore sign, scale, and instrument disturbance.",
     "Replace every local value by the same global average."
-   ]
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-49",
@@ -557,7 +585,8 @@ Feynman.add('2-09', 'practice', {
     "One visible channel always means one pulse.",
     "No measurement or boundary condition is needed.",
     "Residual ionization allows dart leaders and repeated return strokes along an old path."
-   ]
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-50",
@@ -568,7 +597,8 @@ Feynman.add('2-09', 'practice', {
     "Treat a flash as several leader-return pairs.",
     "Replace every local value by the same global average.",
     "One visible channel always means one pulse."
-   ]
+   ],
+   "section": "6"
   },
   {
    "id": "FRQ-01",

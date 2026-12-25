@@ -202,301 +202,301 @@ Feynman.add('2-09', 'answers', {
  "MCQ-21": {
   "answer": "A",
   "page": 15,
-  "why": "<p>Integrate over area rather than judging one square meter. This option keeps observation, inference, sign, and scale aligned with the stated atmospheric regime.</p>",
+  "why": "<p>The total is the integral of normal current density over area. As an order-of-magnitude example, a mean <span class=\"fl-inline\">2\\times10^{-12}\\,\\mathrm{A/m^2}</span> across <span class=\"fl-inline\">5\\times10^{14}\\,\\mathrm{m^2}</span> gives <span class=\"fl-inline\">10^3</span> A. A small local density can matter on a planetary scale.</p>",
   "other": {
-   "B": "<p>This option says \"Local current density equals global current.\" It conflicts with Integrate over area rather than judging one square meter. It either reverses a direction, confuses local with global quantities, omits a transport or energy account, or treats a limited mechanism as universal.</p>",
-   "C": "<p>This option says \"The quantity is zero under every atmospheric condition.\" It conflicts with Integrate over area rather than judging one square meter. It either reverses a direction, confuses local with global quantities, omits a transport or energy account, or treats a limited mechanism as universal.</p>",
-   "D": "<p>This option says \"No measurement or boundary condition is needed.\" It conflicts with Integrate over area rather than judging one square meter. It either reverses a direction, confuses local with global quantities, omits a transport or energy account, or treats a limited mechanism as universal.</p>"
+   "B": "<p>Current density has units A/m². Current has units A and depends on the area traversed.</p>",
+   "C": "<p>The measured fair-weather current can be small without being zero.</p>",
+   "D": "<p>Converting a local reading into a total requires a representative area and an estimate of spatial variation.</p>"
   }
  },
  "MCQ-22": {
   "answer": "B",
   "page": 16,
-  "why": "<p>This option keeps observation, inference, sign, and scale aligned with the stated atmospheric regime.</p>",
+  "why": "<p>Add the current through each surface element, <span class=\"fl-inline\">I=\\int\\mathbf J\\cdot d\\mathbf A</span>. If the density varies, multiply each regional mean by its area before adding. Keep a consistent normal so generator regions and return paths have opposite signs.</p>",
   "other": {
-   "A": "<p>This option says \"Local current density equals global current.\" It conflicts with Integrate over area rather than judging one square meter. It either reverses a direction, confuses local with global quantities, omits a transport or energy account, or treats a limited mechanism as universal.</p>",
-   "C": "<p>This option says \"Replace every local value by the same global average.\" It conflicts with Integrate over area rather than judging one square meter. It either reverses a direction, confuses local with global quantities, omits a transport or energy account, or treats a limited mechanism as universal.</p>",
-   "D": "<p>This option says \"Ignore sign, scale, and instrument disturbance.\" It conflicts with Integrate over area rather than judging one square meter. It either reverses a direction, confuses local with global quantities, omits a transport or energy account, or treats a limited mechanism as universal.</p>"
+   "A": "<p>Current density has units A/m². Current has units A and depends on the area traversed.</p>",
+   "C": "<p>A global mean can be useful for an estimate only after specifying the region and weighting local values by area.</p>",
+   "D": "<p>Sign distinguishes incoming and outgoing current. Area determines whether a tiny local value becomes a large integrated value.</p>"
   }
  },
  "MCQ-23": {
   "answer": "D",
   "page": 16,
-  "why": "<p>Use a whole-circuit ledger. This option keeps observation, inference, sign, and scale aligned with the stated atmospheric regime.</p>",
+  "why": "<p>A charge <span class=\"fl-inline\">dq</span> crossing a potential drop <span class=\"fl-inline\">\\Delta V</span> releases energy <span class=\"fl-inline\">\\Delta V\\,dq</span>. Dividing by time gives power <span class=\"fl-inline\">P\\simeq I\\Delta V</span>. For example, a 250 kV drop and a 1000 A total current correspond to about 250 MW over the whole return path.</p>",
   "other": {
-   "A": "<p>This option says \"The quantity is zero under every atmospheric condition.\" It conflicts with Use a whole-circuit ledger. It either reverses a direction, confuses local with global quantities, omits a transport or energy account, or treats a limited mechanism as universal.</p>",
-   "B": "<p>This option says \"The same power is easily collected by a one-square-meter electrode.\" It conflicts with Use a whole-circuit ledger. It either reverses a direction, confuses local with global quantities, omits a transport or energy account, or treats a limited mechanism as universal.</p>",
-   "C": "<p>This option says \"No measurement or boundary condition is needed.\" It conflicts with Use a whole-circuit ledger. It either reverses a direction, confuses local with global quantities, omits a transport or energy account, or treats a limited mechanism as universal.</p>"
+   "A": "<p>Finite current through a finite potential drop transfers energy even if the dissipation per cubic meter is small.</p>",
+   "B": "<p>A one-square-meter electrode intercepts only a tiny fraction of the total current. The full atmospheric voltage is also distributed over a large height.</p>",
+   "C": "<p>A power estimate needs both a voltage difference and a rate of charge transfer.</p>"
   }
  },
  "MCQ-24": {
   "answer": "D",
   "page": 17,
-  "why": "<p>This option keeps observation, inference, sign, and scale aligned with the stated atmospheric regime.</p>",
+  "why": "<p>For a nearly common potential difference across many parallel air columns, add their powers <span class=\"fl-inline\">\\sum_i I_i\\Delta V</span>. This gives <span class=\"fl-inline\">\\Delta V</span> times their total current. In a steady model the storm generators must replace the energy dissipated by conduction.</p>",
   "other": {
-   "A": "<p>This option says \"Replace every local value by the same global average.\" It conflicts with Use a whole-circuit ledger. It either reverses a direction, confuses local with global quantities, omits a transport or energy account, or treats a limited mechanism as universal.</p>",
-   "B": "<p>This option says \"Ignore sign, scale, and instrument disturbance.\" It conflicts with Use a whole-circuit ledger. It either reverses a direction, confuses local with global quantities, omits a transport or energy account, or treats a limited mechanism as universal.</p>",
-   "C": "<p>This option says \"The same power is easily collected by a one-square-meter electrode.\" It conflicts with Use a whole-circuit ledger. It either reverses a direction, confuses local with global quantities, omits a transport or energy account, or treats a limited mechanism as universal.</p>"
+   "A": "<p>When voltage and current vary together, a product of independent averages need not equal the average of their product.</p>",
+   "B": "<p>The current direction determines whether a component supplies or absorbs power, and the scale distinguishes local from global power.</p>",
+   "C": "<p>A one-square-meter electrode intercepts only a tiny fraction of the total current. The full atmospheric voltage is also distributed over a large height.</p>"
   }
  },
  "MCQ-25": {
   "answer": "A",
   "page": 17,
-  "why": "<p>Balance storm and fair-weather currents over long time. This option keeps observation, inference, sign, and scale aligned with the stated atmospheric regime.</p>",
+  "why": "<p>The atmosphere conducts weakly, so separated charge would leak away without a source. Electrified storms transport charge and help keep the upper conducting region positive relative to Earth. The average fair-weather current forms the return path.</p>",
   "other": {
-   "B": "<p>This option says \"The quantity is zero under every atmospheric condition.\" It conflicts with Balance storm and fair-weather currents over long time. It either reverses a direction, confuses local with global quantities, omits a transport or energy account, or treats a limited mechanism as universal.</p>",
-   "C": "<p>This option says \"Lightning only erases Earth's negative charge.\" It conflicts with Balance storm and fair-weather currents over long time. It either reverses a direction, confuses local with global quantities, omits a transport or energy account, or treats a limited mechanism as universal.</p>",
-   "D": "<p>This option says \"No measurement or boundary condition is needed.\" It conflicts with Balance storm and fair-weather currents over long time. It either reverses a direction, confuses local with global quantities, omits a transport or energy account, or treats a limited mechanism as universal.</p>"
+   "B": "<p>Both storm and return currents can be nonzero while their sum leaves the average stored charge nearly steady.</p>",
+   "C": "<p>A common negative cloud-to-ground discharge transfers negative charge to Earth. The full storm system also exchanges charge through other pathways.</p>",
+   "D": "<p>A proposed generator must match the observed polarity and supply enough current to replace the leakage.</p>"
   }
  },
  "MCQ-26": {
   "answer": "A",
   "page": 18,
-  "why": "<p>This option keeps observation, inference, sign, and scale aligned with the stated atmospheric regime.</p>",
+  "why": "<p>Use charge balance for the upper region. With the generator current defined as positive into it, <span class=\"fl-inline\">dQ/dt=I_{\\rm storm}-I_{\\rm return}</span>. A sustained mean potential requires the two long-time average currents to nearly balance.</p>",
   "other": {
-   "B": "<p>This option says \"Ignore sign, scale, and instrument disturbance.\" It conflicts with Balance storm and fair-weather currents over long time. It either reverses a direction, confuses local with global quantities, omits a transport or energy account, or treats a limited mechanism as universal.</p>",
-   "C": "<p>This option says \"Lightning only erases Earth's negative charge.\" It conflicts with Balance storm and fair-weather currents over long time. It either reverses a direction, confuses local with global quantities, omits a transport or energy account, or treats a limited mechanism as universal.</p>",
-   "D": "<p>This option says \"Replace every local value by the same global average.\" It conflicts with Balance storm and fair-weather currents over long time. It either reverses a direction, confuses local with global quantities, omits a transport or energy account, or treats a limited mechanism as universal.</p>"
+   "B": "<p>A sign error would turn a proposed source into another loss. A current budget tests whether the source is large enough.</p>",
+   "C": "<p>A common negative cloud-to-ground discharge transfers negative charge to Earth. The full storm system also exchanges charge through other pathways.</p>",
+   "D": "<p>A global average over generator and return regions can hide the opposite currents that maintain the circuit.</p>"
   }
  },
  "MCQ-27": {
   "answer": "B",
   "page": 18,
-  "why": "<p>Contrast with a local-solar-time prediction. This option keeps observation, inference, sign, and scale aligned with the stated atmospheric regime.</p>",
+  "why": "<p>A conducting upper region can communicate changes in the total storm-generator activity to widely separated fair-weather columns. A shared variation with universal time is therefore consistent with a common upper potential, even where local solar times differ.</p>",
   "other": {
-   "A": "<p>This option says \"No measurement or boundary condition is needed.\" It conflicts with Contrast with a local-solar-time prediction. It either reverses a direction, confuses local with global quantities, omits a transport or energy account, or treats a limited mechanism as universal.</p>",
-   "C": "<p>This option says \"Every location must peak at local noon.\" It conflicts with Contrast with a local-solar-time prediction. It either reverses a direction, confuses local with global quantities, omits a transport or energy account, or treats a limited mechanism as universal.</p>",
-   "D": "<p>This option says \"The quantity is zero under every atmospheric condition.\" It conflicts with Contrast with a local-solar-time prediction. It either reverses a direction, confuses local with global quantities, omits a transport or energy account, or treats a limited mechanism as universal.</p>"
+   "A": "<p>This inference comes from comparing the timing of calibrated field measurements at separated sites.</p>",
+   "C": "<p>Local noon occurs at different universal times around Earth. A shared universal-time peak need not occur near noon at each station.</p>",
+   "D": "<p>A reproducible daily modulation requires a nonzero varying signal.</p>"
   }
  },
  "MCQ-28": {
   "answer": "B",
   "page": 19,
-  "why": "<p>This option keeps observation, inference, sign, and scale aligned with the stated atmospheric regime.</p>",
+  "why": "<p>Compare records from distant longitudes on both universal-time and local-time scales. Peaks aligned in universal time favor a common global driver. A response tied to local solar heating would generally shift in universal time with longitude.</p>",
   "other": {
-   "A": "<p>This option says \"Replace every local value by the same global average.\" It conflicts with Contrast with a local-solar-time prediction. It either reverses a direction, confuses local with global quantities, omits a transport or energy account, or treats a limited mechanism as universal.</p>",
-   "C": "<p>This option says \"Ignore sign, scale, and instrument disturbance.\" It conflicts with Contrast with a local-solar-time prediction. It either reverses a direction, confuses local with global quantities, omits a transport or energy account, or treats a limited mechanism as universal.</p>",
-   "D": "<p>This option says \"Every location must peak at local noon.\" It conflicts with Contrast with a local-solar-time prediction. It either reverses a direction, confuses local with global quantities, omits a transport or energy account, or treats a limited mechanism as universal.</p>"
+   "A": "<p>Averaging all stations before comparing their phases destroys much of the timing evidence.</p>",
+   "C": "<p>Local weather, terrain and instrument response may create apparent differences. Comparable conditions are essential for a timing test.</p>",
+   "D": "<p>Local noon occurs at different universal times around Earth. A shared universal-time peak need not occur near noon at each station.</p>"
   }
  },
  "MCQ-29": {
   "answer": "C",
   "page": 20,
-  "why": "<p>Compare lapse rates at the same altitude. This option keeps observation, inference, sign, and scale aligned with the stated atmospheric regime.</p>",
+  "why": "<p>A lifted unsaturated parcel expands as the surrounding pressure falls. If it cools more per meter than the surrounding temperature decreases, it arrives colder and denser than its surroundings at the same pressure. The resulting buoyancy opposes the displacement.</p>",
   "other": {
-   "A": "<p>This option says \"Any warm surface makes the entire column unstable.\" It conflicts with Compare lapse rates at the same altitude. It either reverses a direction, confuses local with global quantities, omits a transport or energy account, or treats a limited mechanism as universal.</p>",
-   "B": "<p>This option says \"The quantity is zero under every atmospheric condition.\" It conflicts with Compare lapse rates at the same altitude. It either reverses a direction, confuses local with global quantities, omits a transport or energy account, or treats a limited mechanism as universal.</p>",
-   "D": "<p>This option says \"No measurement or boundary condition is needed.\" It conflicts with Compare lapse rates at the same altitude. It either reverses a direction, confuses local with global quantities, omits a transport or energy account, or treats a limited mechanism as universal.</p>"
+   "A": "<p>A warm surface alone supplies no information about how quickly the environment cools with height.</p>",
+   "B": "<p>Neutral buoyancy occurs only when the two relevant lapse rates match for this displacement.</p>",
+   "D": "<p>Stability is a comparison between the parcel's response and a measured or modeled environmental profile.</p>"
   }
  },
  "MCQ-30": {
   "answer": "D",
   "page": 20,
-  "why": "<p>This option keeps observation, inference, sign, and scale aligned with the stated atmospheric regime.</p>",
+  "why": "<p>Compare the parcel and surroundings at their common new height. For a small rise <span class=\"fl-inline\">\\Delta z</span>, the temperature excess is approximately <span class=\"fl-inline\">(\\Gamma_{\\rm env}-\\Gamma_{\\rm dry})\\Delta z</span> for initially equal temperatures. A negative value gives restoring buoyancy in this dry model.</p>",
   "other": {
-   "A": "<p>This option says \"Replace every local value by the same global average.\" It conflicts with Compare lapse rates at the same altitude. It either reverses a direction, confuses local with global quantities, omits a transport or energy account, or treats a limited mechanism as universal.</p>",
-   "B": "<p>This option says \"Ignore sign, scale, and instrument disturbance.\" It conflicts with Compare lapse rates at the same altitude. It either reverses a direction, confuses local with global quantities, omits a transport or energy account, or treats a limited mechanism as universal.</p>",
-   "C": "<p>This option says \"Any warm surface makes the entire column unstable.\" It conflicts with Compare lapse rates at the same altitude. It either reverses a direction, confuses local with global quantities, omits a transport or energy account, or treats a limited mechanism as universal.</p>"
+   "A": "<p>A column can contain both stable and unstable layers. One worldwide average cannot classify a particular layer.</p>",
+   "B": "<p>Reversing the lapse-rate sign would predict the opposite buoyancy. Temperature gradients must be measured over comparable heights.</p>",
+   "C": "<p>A warm surface alone supplies no information about how quickly the environment cools with height.</p>"
   }
  },
  "MCQ-31": {
   "answer": "C",
   "page": 21,
-  "why": "<p>Latent heat enters the parcel energy budget. This option keeps observation, inference, sign, and scale aligned with the stated atmospheric regime.</p>",
+  "why": "<p>When saturated air rises, expansion cools it and some vapor condenses. Condensation releases latent energy into the parcel, partly compensating for expansion cooling. Under comparable conditions the saturated parcel cools more slowly with height than dry air.</p>",
   "other": {
-   "A": "<p>This option says \"The quantity is zero under every atmospheric condition.\" It conflicts with Latent heat enters the parcel energy budget. It either reverses a direction, confuses local with global quantities, omits a transport or energy account, or treats a limited mechanism as universal.</p>",
-   "B": "<p>This option says \"Moist and dry parcels cool identically.\" It conflicts with Latent heat enters the parcel energy budget. It either reverses a direction, confuses local with global quantities, omits a transport or energy account, or treats a limited mechanism as universal.</p>",
-   "D": "<p>This option says \"No measurement or boundary condition is needed.\" It conflicts with Latent heat enters the parcel energy budget. It either reverses a direction, confuses local with global quantities, omits a transport or energy account, or treats a limited mechanism as universal.</p>"
+   "A": "<p>Latent heating offsets part of the cooling. Exact cancellation is not implied.</p>",
+   "B": "<p>A dry parcel lacks the heat release associated with condensing water vapor during saturated ascent.</p>",
+   "D": "<p>The difference depends on the moisture available, the pressure and the temperature along the ascent.</p>"
   }
  },
  "MCQ-32": {
   "answer": "B",
   "page": 21,
-  "why": "<p>This option keeps observation, inference, sign, and scale aligned with the stated atmospheric regime.</p>",
+  "why": "<p>Track the change of water content along with the work of expansion. A condensed mass <span class=\"fl-inline\">\\Delta m</span> releases approximately <span class=\"fl-inline\">L_v\\Delta m</span> of energy. That contribution reduces the temperature drop compared with an otherwise similar rise without condensation.</p>",
   "other": {
-   "A": "<p>This option says \"Replace every local value by the same global average.\" It conflicts with Latent heat enters the parcel energy budget. It either reverses a direction, confuses local with global quantities, omits a transport or energy account, or treats a limited mechanism as universal.</p>",
-   "C": "<p>This option says \"Ignore sign, scale, and instrument disturbance.\" It conflicts with Latent heat enters the parcel energy budget. It either reverses a direction, confuses local with global quantities, omits a transport or energy account, or treats a limited mechanism as universal.</p>",
-   "D": "<p>This option says \"Moist and dry parcels cool identically.\" It conflicts with Latent heat enters the parcel energy budget. It either reverses a direction, confuses local with global quantities, omits a transport or energy account, or treats a limited mechanism as universal.</p>"
+   "A": "<p>The amount condensed depends strongly on the local temperature and water content of the parcel.</p>",
+   "C": "<p>The sign of the phase change matters because evaporation absorbs energy while condensation releases it.</p>",
+   "D": "<p>A dry parcel lacks the heat release associated with condensing water vapor during saturated ascent.</p>"
   }
  },
  "MCQ-33": {
   "answer": "D",
   "page": 22,
-  "why": "<p>Use a mass-weighted property budget. This option keeps observation, inference, sign, and scale aligned with the stated atmospheric regime.</p>",
+  "why": "<p>For a warm, moist updraft surrounded by cooler, drier air, entrainment mixes environmental air into the rising flow. The mixture carries less water vapor per unit mass. Evaporation of cloud droplets into it can cool it further and reduce buoyancy.</p>",
   "other": {
-   "A": "<p>This option says \"The quantity is zero under every atmospheric condition.\" It conflicts with Use a mass-weighted property budget. It either reverses a direction, confuses local with global quantities, omits a transport or energy account, or treats a limited mechanism as universal.</p>",
-   "B": "<p>This option says \"An updraft contains only original surface air.\" It conflicts with Use a mass-weighted property budget. It either reverses a direction, confuses local with global quantities, omits a transport or energy account, or treats a limited mechanism as universal.</p>",
-   "C": "<p>This option says \"No measurement or boundary condition is needed.\" It conflicts with Use a mass-weighted property budget. It either reverses a direction, confuses local with global quantities, omits a transport or energy account, or treats a limited mechanism as universal.</p>"
+   "A": "<p>Dilution changes a parcel property toward the environmental value. It need not bring the value to zero.</p>",
+   "B": "<p>An actual updraft can entrain surrounding air through its sides. Its mass and properties may change with altitude.</p>",
+   "C": "<p>The result depends on the fraction mixed in and on the difference between the two air masses.</p>"
   }
  },
  "MCQ-34": {
   "answer": "A",
   "page": 22,
-  "why": "<p>This option keeps observation, inference, sign, and scale aligned with the stated atmospheric regime.</p>",
+  "why": "<p>Let a mass fraction <span class=\"fl-inline\">f</span> of the mixture come from the environment. Before any phase change a conserved specific quantity <span class=\"fl-inline\">s</span> becomes <span class=\"fl-inline\">(1-f)s_{\\rm up}+f s_{\\rm env}</span>. Apply this to total water and account for latent energy when estimating temperature.</p>",
   "other": {
-   "B": "<p>This option says \"Replace every local value by the same global average.\" It conflicts with Use a mass-weighted property budget. It either reverses a direction, confuses local with global quantities, omits a transport or energy account, or treats a limited mechanism as universal.</p>",
-   "C": "<p>This option says \"Ignore sign, scale, and instrument disturbance.\" It conflicts with Use a mass-weighted property budget. It either reverses a direction, confuses local with global quantities, omits a transport or energy account, or treats a limited mechanism as universal.</p>",
-   "D": "<p>This option says \"An updraft contains only original surface air.\" It conflicts with Use a mass-weighted property budget. It either reverses a direction, confuses local with global quantities, omits a transport or energy account, or treats a limited mechanism as universal.</p>"
+   "B": "<p>A single mean air state erases the contrast that drives the change during mixing.</p>",
+   "C": "<p>A reliable mixing estimate needs the relative masses and the signs of the temperature and humidity differences.</p>",
+   "D": "<p>An actual updraft can entrain surrounding air through its sides. Its mass and properties may change with altitude.</p>"
   }
  },
  "MCQ-35": {
   "answer": "C",
   "page": 23,
-  "why": "<p>Track distinct mixed air masses through time. This option keeps observation, inference, sign, and scale aligned with the stated atmospheric regime.</p>",
+  "why": "<p>A mature storm can keep rising warm, buoyant air in one part of the cell while precipitation drag and evaporation promote sinking air elsewhere. A vertical velocity map can therefore contain both signs at the same time.</p>",
   "other": {
-   "A": "<p>This option says \"No measurement or boundary condition is needed.\" It conflicts with Track distinct mixed air masses through time. It either reverses a direction, confuses local with global quantities, omits a transport or energy account, or treats a limited mechanism as universal.</p>",
-   "B": "<p>This option says \"The same isolated parcel rises and falls without exchange.\" It conflicts with Track distinct mixed air masses through time. It either reverses a direction, confuses local with global quantities, omits a transport or energy account, or treats a limited mechanism as universal.</p>",
-   "D": "<p>This option says \"The quantity is zero under every atmospheric condition.\" It conflicts with Track distinct mixed air masses through time. It either reverses a direction, confuses local with global quantities, omits a transport or energy account, or treats a limited mechanism as universal.</p>"
+   "A": "<p>The position of the rain core and the local flow velocities are evidence for the separate motions.</p>",
+   "B": "<p>The cell exchanges air with its surroundings and contains many parcels. One isolated parcel cannot represent two simultaneous flow regions.</p>",
+   "D": "<p>A vanishing average vertical velocity can hide strong positive and negative velocities in different parts of the same storm.</p>"
   }
  },
  "MCQ-36": {
   "answer": "C",
   "page": 24,
-  "why": "<p>This option keeps observation, inference, sign, and scale aligned with the stated atmospheric regime.</p>",
+  "why": "<p>Compare velocity, humidity and precipitation in distinct parts of the cell over time. A rising inflow and a separate rain-cooled descending region can coexist. Following only one parcel would leave the cell-wide circulation unresolved.</p>",
   "other": {
-   "A": "<p>This option says \"Replace every local value by the same global average.\" It conflicts with Track distinct mixed air masses through time. It either reverses a direction, confuses local with global quantities, omits a transport or energy account, or treats a limited mechanism as universal.</p>",
-   "B": "<p>This option says \"Ignore sign, scale, and instrument disturbance.\" It conflicts with Track distinct mixed air masses through time. It either reverses a direction, confuses local with global quantities, omits a transport or energy account, or treats a limited mechanism as universal.</p>",
-   "D": "<p>This option says \"The same isolated parcel rises and falls without exchange.\" It conflicts with Track distinct mixed air masses through time. It either reverses a direction, confuses local with global quantities, omits a transport or energy account, or treats a limited mechanism as universal.</p>"
+   "A": "<p>Averaging over the cell can cancel opposite motions and obscure the very structure under investigation.</p>",
+   "B": "<p>The direction of vertical motion and the location of precipitation distinguish an updraft from a downdraft.</p>",
+   "D": "<p>The cell exchanges air with its surroundings and contains many parcels. One isolated parcel cannot represent two simultaneous flow regions.</p>"
   }
  },
  "MCQ-37": {
   "answer": "D",
   "page": 24,
-  "why": "<p>A viable model must reproduce sign and height. This option keeps observation, inference, sign, and scale aligned with the stated atmospheric regime.</p>",
+  "why": "<p>In a common mature storm the main negative region lies below a positive one. A smaller lower positive pocket can coexist with both. The distribution has a large dipole moment even if the total charge is small.</p>",
   "other": {
-   "A": "<p>This option says \"All storm charge occupies one thin layer.\" It conflicts with A viable model must reproduce sign and height. It either reverses a direction, confuses local with global quantities, omits a transport or energy account, or treats a limited mechanism as universal.</p>",
-   "B": "<p>This option says \"The quantity is zero under every atmospheric condition.\" It conflicts with A viable model must reproduce sign and height. It either reverses a direction, confuses local with global quantities, omits a transport or energy account, or treats a limited mechanism as universal.</p>",
-   "C": "<p>This option says \"No measurement or boundary condition is needed.\" It conflicts with A viable model must reproduce sign and height. It either reverses a direction, confuses local with global quantities, omits a transport or energy account, or treats a limited mechanism as universal.</p>"
+   "A": "<p>One thin layer cannot put the main opposite charges at different heights.</p>",
+   "B": "<p>An approximately neutral cloud can still contain large separated charges and an appreciable field.</p>",
+   "C": "<p>The signs and heights are inferred from field soundings and their variation with location.</p>"
   }
  },
  "MCQ-38": {
   "answer": "C",
   "page": 25,
-  "why": "<p>This option keeps observation, inference, sign, and scale aligned with the stated atmospheric regime.</p>",
+  "why": "<p>Make a profile of electric field versus height. Where the horizontal variation is weak, the sign of the vertical field gradient indicates the sign of the local charge density. Compare both polarities and their heights with the prediction.</p>",
   "other": {
-   "A": "<p>This option says \"All storm charge occupies one thin layer.\" It conflicts with A viable model must reproduce sign and height. It either reverses a direction, confuses local with global quantities, omits a transport or energy account, or treats a limited mechanism as universal.</p>",
-   "B": "<p>This option says \"Replace every local value by the same global average.\" It conflicts with A viable model must reproduce sign and height. It either reverses a direction, confuses local with global quantities, omits a transport or energy account, or treats a limited mechanism as universal.</p>",
-   "D": "<p>This option says \"Ignore sign, scale, and instrument disturbance.\" It conflicts with A viable model must reproduce sign and height. It either reverses a direction, confuses local with global quantities, omits a transport or energy account, or treats a limited mechanism as universal.</p>"
+   "A": "<p>One thin layer cannot put the main opposite charges at different heights.</p>",
+   "B": "<p>A global mean smooths out precisely the vertical structure the model must explain.</p>",
+   "D": "<p>Reversing a field sensor would interchange the apparent signs of the charge layers.</p>"
   }
  },
  "MCQ-39": {
   "answer": "C",
   "page": 25,
-  "why": "<p>Estimate <i>I~Δ Q/Δ t</i>. This option keeps observation, inference, sign, and scale aligned with the stated atmospheric regime.</p>",
+  "why": "<p>Suppose a stroke removes <span class=\"fl-inline\">20\\,\\mathrm C</span> and the charge is replenished in <span class=\"fl-inline\">10\\,\\mathrm s</span>. The mean replacement current is <span class=\"fl-inline\">2\\,\\mathrm A</span>. This concerns the comparatively slow storm generator, distinct from the large brief discharge current.</p>",
   "other": {
-   "A": "<p>This option says \"The quantity is zero under every atmospheric condition.\" It conflicts with Estimate <i>I~Δ Q/Δ t</i>. It either reverses a direction, confuses local with global quantities, omits a transport or energy account, or treats a limited mechanism as universal.</p>",
-   "B": "<p>This option says \"No measurement or boundary condition is needed.\" It conflicts with Estimate <i>I~Δ Q/Δ t</i>. It either reverses a direction, confuses local with global quantities, omits a transport or energy account, or treats a limited mechanism as universal.</p>",
-   "D": "<p>This option says \"Recovery time is exactly the next-stroke interval.\" It conflicts with Estimate <i>I~Δ Q/Δ t</i>. It either reverses a direction, confuses local with global quantities, omits a transport or energy account, or treats a limited mechanism as universal.</p>"
+   "A": "<p>A growing reservoir of separated charge requires a net current into it.</p>",
+   "B": "<p>Both the quantity removed and the time needed to restore it enter the estimate.</p>",
+   "D": "<p>Another stroke can draw on a different region or occur before full recovery.</p>"
   }
  },
  "MCQ-40": {
   "answer": "C",
   "page": 26,
-  "why": "<p>This option keeps observation, inference, sign, and scale aligned with the stated atmospheric regime.</p>",
+  "why": "<p>Take the difference between the charge just after the discharge and that at recovery. Divide the amount restored by the elapsed recovery time. The units are coulombs per second, or amperes. Ongoing leakage would require a larger source current.</p>",
   "other": {
-   "A": "<p>This option says \"Replace every local value by the same global average.\" It conflicts with Estimate <i>I~Δ Q/Δ t</i>. It either reverses a direction, confuses local with global quantities, omits a transport or energy account, or treats a limited mechanism as universal.</p>",
-   "B": "<p>This option says \"Ignore sign, scale, and instrument disturbance.\" It conflicts with Estimate <i>I~Δ Q/Δ t</i>. It either reverses a direction, confuses local with global quantities, omits a transport or energy account, or treats a limited mechanism as universal.</p>",
-   "D": "<p>This option says \"Recovery time is exactly the next-stroke interval.\" It conflicts with Estimate <i>I~Δ Q/Δ t</i>. It either reverses a direction, confuses local with global quantities, omits a transport or energy account, or treats a limited mechanism as universal.</p>"
+   "A": "<p>The recovery time and recovered charge must refer to the same storm region.</p>",
+   "B": "<p>A millisecond discharge time and a many-second recovery time give very different currents.</p>",
+   "D": "<p>Another stroke can draw on a different region or occur before full recovery.</p>"
   }
  },
  "MCQ-41": {
   "answer": "B",
   "page": 26,
-  "why": "<p>Induced poles plus relative airflow can bias attachment. This option keeps observation, inference, sign, and scale aligned with the stated atmospheric regime.</p>",
+  "why": "<p>The field displaces positive and negative charge slightly in opposite directions inside a droplet. It produces two poles while leaving the droplet neutral overall. Capturing an outside ion can then change its net charge.</p>",
   "other": {
-   "A": "<p>This option says \"Polarization proves one complete storm theory.\" It conflicts with Induced poles plus relative airflow can bias attachment. It either reverses a direction, confuses local with global quantities, omits a transport or energy account, or treats a limited mechanism as universal.</p>",
-   "C": "<p>This option says \"The quantity is zero under every atmospheric condition.\" It conflicts with Induced poles plus relative airflow can bias attachment. It either reverses a direction, confuses local with global quantities, omits a transport or energy account, or treats a limited mechanism as universal.</p>",
-   "D": "<p>This option says \"No measurement or boundary condition is needed.\" It conflicts with Induced poles plus relative airflow can bias attachment. It either reverses a direction, confuses local with global quantities, omits a transport or energy account, or treats a limited mechanism as universal.</p>"
+   "A": "<p>Producing poles explains one step. Net capture and transport rates still have to fit observations.</p>",
+   "C": "<p>Zero net charge does not imply zero dipole moment in an applied field.</p>",
+   "D": "<p>The ambient field and the droplet response determine the strength of polarization.</p>"
   }
  },
  "MCQ-42": {
   "answer": "B",
   "page": 27,
-  "why": "<p>This option keeps observation, inference, sign, and scale aligned with the stated atmospheric regime.</p>",
+  "why": "<p>In a proposed capture model, opposite poles attract opposite signs of ion. Relative airflow brings more ions past one face than the other. Unequal capture rates can therefore leave a net charge even though polarization alone cannot.</p>",
   "other": {
-   "A": "<p>This option says \"Replace every local value by the same global average.\" It conflicts with Induced poles plus relative airflow can bias attachment. It either reverses a direction, confuses local with global quantities, omits a transport or energy account, or treats a limited mechanism as universal.</p>",
-   "C": "<p>This option says \"Ignore sign, scale, and instrument disturbance.\" It conflicts with Induced poles plus relative airflow can bias attachment. It either reverses a direction, confuses local with global quantities, omits a transport or energy account, or treats a limited mechanism as universal.</p>",
-   "D": "<p>This option says \"Polarization proves one complete storm theory.\" It conflicts with Induced poles plus relative airflow can bias attachment. It either reverses a direction, confuses local with global quantities, omits a transport or energy account, or treats a limited mechanism as universal.</p>"
+   "A": "<p>A local flow past an individual droplet controls which ions actually reach its surface.</p>",
+   "C": "<p>The direction of flow relative to the poles determines which sign is captured preferentially.</p>",
+   "D": "<p>Producing poles explains one step. Net capture and transport rates still have to fit observations.</p>"
   }
  },
  "MCQ-43": {
   "answer": "D",
   "page": 28,
-  "why": "<p>Use multiple independent discriminants. This option keeps observation, inference, sign, and scale aligned with the stated atmospheric regime.</p>",
+  "why": "<p>A mechanism can put the correct sign at the top and still move too little charge per second. It must operate at the observed altitude with the water or ice particles actually present and replenish the charge on time.</p>",
   "other": {
-   "A": "<p>This option says \"A plausible sketch needs no current budget.\" It conflicts with Use multiple independent discriminants. It either reverses a direction, confuses local with global quantities, omits a transport or energy account, or treats a limited mechanism as universal.</p>",
-   "B": "<p>This option says \"No measurement or boundary condition is needed.\" It conflicts with Use multiple independent discriminants. It either reverses a direction, confuses local with global quantities, omits a transport or energy account, or treats a limited mechanism as universal.</p>",
-   "C": "<p>This option says \"The quantity is zero under every atmospheric condition.\" It conflicts with Use multiple independent discriminants. It either reverses a direction, confuses local with global quantities, omits a transport or energy account, or treats a limited mechanism as universal.</p>"
+   "A": "<p>A sketch of charge trajectories alone cannot tell whether enough charge moves per second.</p>",
+   "B": "<p>Testing the mechanism requires observations that constrain polarity, temperature, altitude and rate.</p>",
+   "C": "<p>Charge recovery after a discharge gives direct evidence for a nonzero separation rate.</p>"
   }
  },
  "MCQ-44": {
   "answer": "A",
   "page": 28,
-  "why": "<p>This option keeps observation, inference, sign, and scale aligned with the stated atmospheric regime.</p>",
+  "why": "<p>Test distinct predictions independently. For example, use a field profile to locate charge layers, sample particles at those heights, and compare the calculated separation current with the observed charge recovery following a discharge.</p>",
   "other": {
-   "B": "<p>This option says \"Replace every local value by the same global average.\" It conflicts with Use multiple independent discriminants. It either reverses a direction, confuses local with global quantities, omits a transport or energy account, or treats a limited mechanism as universal.</p>",
-   "C": "<p>This option says \"A plausible sketch needs no current budget.\" It conflicts with Use multiple independent discriminants. It either reverses a direction, confuses local with global quantities, omits a transport or energy account, or treats a limited mechanism as universal.</p>",
-   "D": "<p>This option says \"Ignore sign, scale, and instrument disturbance.\" It conflicts with Use multiple independent discriminants. It either reverses a direction, confuses local with global quantities, omits a transport or energy account, or treats a limited mechanism as universal.</p>"
+   "B": "<p>Two storms with the same mean current may have very different particles and vertical structure.</p>",
+   "C": "<p>A sketch of charge trajectories alone cannot tell whether enough charge moves per second.</p>",
+   "D": "<p>The wrong polarity or a current smaller by orders of magnitude can rule out a model.</p>"
   }
  },
  "MCQ-45": {
   "answer": "B",
   "page": 29,
-  "why": "<p>Distinguish channel formation from the main current pulse. This option keeps observation, inference, sign, and scale aligned with the stated atmospheric regime.</p>",
+  "why": "<p>In a typical negative cloud-to-ground flash, the intense field near the leader tip ionizes fresh air in short advances. This faint branching track brings a conducting channel close enough to the ground for attachment.</p>",
   "other": {
-   "A": "<p>This option says \"The quantity is zero under every atmospheric condition.\" It conflicts with Distinguish channel formation from the main current pulse. It either reverses a direction, confuses local with global quantities, omits a transport or energy account, or treats a limited mechanism as universal.</p>",
-   "C": "<p>This option says \"The bright return stroke occurs first.\" It conflicts with Distinguish channel formation from the main current pulse. It either reverses a direction, confuses local with global quantities, omits a transport or energy account, or treats a limited mechanism as universal.</p>",
-   "D": "<p>This option says \"No measurement or boundary condition is needed.\" It conflicts with Distinguish channel formation from the main current pulse. It either reverses a direction, confuses local with global quantities, omits a transport or energy account, or treats a limited mechanism as universal.</p>"
+   "A": "<p>Each advance extends the conducting path by a finite distance and transports charge.</p>",
+   "C": "<p>The bright return stroke requires a connected channel, which the leader helps form first.</p>",
+   "D": "<p>A time-resolved observation or equivalent timing information is needed to establish the sequence.</p>"
   }
  },
  "MCQ-46": {
   "answer": "D",
   "page": 29,
-  "why": "<p>This option keeps observation, inference, sign, and scale aligned with the stated atmospheric regime.</p>",
+  "why": "<p>Use successive images to identify a faint advancing tip and then a bright pulse along the connected path. The first process ionizes new air. The second can carry a much larger current once the path reaches ground.</p>",
   "other": {
-   "A": "<p>This option says \"The bright return stroke occurs first.\" It conflicts with Distinguish channel formation from the main current pulse. It either reverses a direction, confuses local with global quantities, omits a transport or energy account, or treats a limited mechanism as universal.</p>",
-   "B": "<p>This option says \"Ignore sign, scale, and instrument disturbance.\" It conflicts with Distinguish channel formation from the main current pulse. It either reverses a direction, confuses local with global quantities, omits a transport or energy account, or treats a limited mechanism as universal.</p>",
-   "C": "<p>This option says \"Replace every local value by the same global average.\" It conflicts with Distinguish channel formation from the main current pulse. It either reverses a direction, confuses local with global quantities, omits a transport or energy account, or treats a limited mechanism as universal.</p>"
+   "A": "<p>The bright return stroke requires a connected channel, which the leader helps form first.</p>",
+   "B": "<p>An exposure longer than the interval between stages can merge the leader and return stroke.</p>",
+   "C": "<p>Spatial averaging erases the localized moving tip that distinguishes channel growth from a current pulse.</p>"
   }
  },
  "MCQ-47": {
   "answer": "D",
   "page": 30,
-  "why": "<p>Track channel luminosity rather than individual electron travel. This option keeps observation, inference, sign, and scale aligned with the stated atmospheric regime.</p>",
+  "why": "<p>Once a descending negative leader connects with an upward streamer, the lower channel discharges first. Successive regions higher up then brighten. This upward-moving disturbance accompanies the transfer of negative charge toward the ground.</p>",
   "other": {
-   "A": "<p>This option says \"No measurement or boundary condition is needed.\" It conflicts with Track channel luminosity rather than individual electron travel. It either reverses a direction, confuses local with global quantities, omits a transport or energy account, or treats a limited mechanism as universal.</p>",
-   "B": "<p>This option says \"Negative charge is launched upward from Earth.\" It conflicts with Track channel luminosity rather than individual electron travel. It either reverses a direction, confuses local with global quantities, omits a transport or energy account, or treats a limited mechanism as universal.</p>",
-   "C": "<p>This option says \"The quantity is zero under every atmospheric condition.\" It conflicts with Track channel luminosity rather than individual electron travel. It either reverses a direction, confuses local with global quantities, omits a transport or energy account, or treats a limited mechanism as universal.</p>"
+   "A": "<p>The time ordering at different heights determines the direction of propagation.</p>",
+   "B": "<p>The direction of the propagating front does not specify the direction of electron drift.</p>",
+   "C": "<p>The return stroke carries a large current even though the whole circuit conserves charge.</p>"
   }
  },
  "MCQ-48": {
   "answer": "B",
   "page": 30,
-  "why": "<p>This option keeps observation, inference, sign, and scale aligned with the stated atmospheric regime.</p>",
+  "why": "<p>Compare the onset of light at two known heights. If the lower point brightens first, the luminous front moves up. That timing gives a propagation speed. A charge carrier need travel only a small fraction of the channel length.</p>",
   "other": {
-   "A": "<p>This option says \"Negative charge is launched upward from Earth.\" It conflicts with Track channel luminosity rather than individual electron travel. It either reverses a direction, confuses local with global quantities, omits a transport or energy account, or treats a limited mechanism as universal.</p>",
-   "C": "<p>This option says \"Ignore sign, scale, and instrument disturbance.\" It conflicts with Track channel luminosity rather than individual electron travel. It either reverses a direction, confuses local with global quantities, omits a transport or energy account, or treats a limited mechanism as universal.</p>",
-   "D": "<p>This option says \"Replace every local value by the same global average.\" It conflicts with Track channel luminosity rather than individual electron travel. It either reverses a direction, confuses local with global quantities, omits a transport or energy account, or treats a limited mechanism as universal.</p>"
+   "A": "<p>The direction of the propagating front does not specify the direction of electron drift.</p>",
+   "C": "<p>Timing errors can reverse the inferred propagation direction when the height separation is small.</p>",
+   "D": "<p>A mean brightness for the entire channel contains no information about which height lit up first.</p>"
   }
  },
  "MCQ-49": {
   "answer": "D",
   "page": 31,
-  "why": "<p>Treat a flash as several leader-return pairs. This option keeps observation, inference, sign, and scale aligned with the stated atmospheric regime.</p>",
+  "why": "<p>A channel takes time to cool and lose its conductivity. A later supply of cloud charge may follow this easier route in a dart leader. A fresh attachment can then produce another return stroke along much of the old track.</p>",
   "other": {
-   "A": "<p>This option says \"The quantity is zero under every atmospheric condition.\" It conflicts with Treat a flash as several leader-return pairs. It either reverses a direction, confuses local with global quantities, omits a transport or energy account, or treats a limited mechanism as universal.</p>",
-   "B": "<p>This option says \"One visible channel always means one pulse.\" It conflicts with Treat a flash as several leader-return pairs. It either reverses a direction, confuses local with global quantities, omits a transport or energy account, or treats a limited mechanism as universal.</p>",
-   "C": "<p>This option says \"No measurement or boundary condition is needed.\" It conflicts with Treat a flash as several leader-return pairs. It either reverses a direction, confuses local with global quantities, omits a transport or energy account, or treats a limited mechanism as universal.</p>"
+   "A": "<p>Residual conductivity can persist after the first pulse and support another discharge.</p>",
+   "B": "<p>A track records a path in space. Several pulses can travel along that path at different times.</p>",
+   "C": "<p>Distinguishing strokes requires sufficient time resolution and a way to identify the channel.</p>"
   }
  },
  "MCQ-50": {
   "answer": "B",
   "page": 32,
-  "why": "<p>This option keeps observation, inference, sign, and scale aligned with the stated atmospheric regime.</p>",
+  "why": "<p>Look for separate downward leader events followed by upward brightening in the same channel. A time-integrated image can show a single track even when the time record contains several distinct current peaks. Some flashes have just one stroke.</p>",
   "other": {
-   "A": "<p>This option says \"Ignore sign, scale, and instrument disturbance.\" It conflicts with Treat a flash as several leader-return pairs. It either reverses a direction, confuses local with global quantities, omits a transport or energy account, or treats a limited mechanism as universal.</p>",
-   "C": "<p>This option says \"Replace every local value by the same global average.\" It conflicts with Treat a flash as several leader-return pairs. It either reverses a direction, confuses local with global quantities, omits a transport or energy account, or treats a limited mechanism as universal.</p>",
-   "D": "<p>This option says \"One visible channel always means one pulse.\" It conflicts with Treat a flash as several leader-return pairs. It either reverses a direction, confuses local with global quantities, omits a transport or energy account, or treats a limited mechanism as universal.</p>"
+   "A": "<p>A slow detector may blend separate current peaks and obscure the sequence.</p>",
+   "C": "<p>A worldwide mean flash rate says nothing about successive strokes within this one flash.</p>",
+   "D": "<p>A track records a path in space. Several pulses can travel along that path at different times.</p>"
   }
  },
  "FRQ-01": {
