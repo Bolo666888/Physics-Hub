@@ -715,26 +715,30 @@ Feynman.add('1-43', 'practice', {
   {
    "id": "FRQ-17",
    "page": 18,
-   "title": "- Thermal conductivity derivation",
-   "prompt": "<p>An ideal gas has number density <i>n</i>, representative speed <i>v</i>, mean free path <i>l</i>, and mean molecular energy <i>kT/(γ-1)</i>.</p><p><b>(a) (3 points)</b> Explain the crossing-plane energy imbalance caused by a temperature gradient.</p><p><b>(b) (3 points)</b> Obtain the kinetic scaling for <i>κ</i>.</p><p><b>(c) (3 points)</b> Use the cross-section relation to eliminate density.</p><p><b>(d) (3 points)</b> Check dimensions and interpret the sign of Fourier's law.</p>"
+   "title": "Thermal conductivity derivation",
+   "prompt": "<p>A dilute ideal gas has density <span class=\"fl-inline\">n</span>, speed scale <span class=\"fl-inline\">v</span>, mean free path <span class=\"fl-inline\">\\ell</span> and mean internal energy per molecule <span class=\"fl-inline\">\\epsilon=kT/(\\gamma-1)</span> with constant <span class=\"fl-inline\">\\gamma</span>. Estimate the conductive heat flux at zero bulk velocity.</p><p><b>(a) (3 points)</b> Explain the crossing-plane energy imbalance caused by a temperature gradient.</p><p><b>(b) (3 points)</b> Obtain the kinetic scaling for <i>κ</i>.</p><p><b>(c) (3 points)</b> Use the cross-section relation to eliminate density.</p><p><b>(d) (3 points)</b> Check dimensions and interpret the sign of Fourier's law.</p>",
+   "section": "6"
   },
   {
    "id": "FRQ-18",
    "page": 18,
-   "title": "- Bulk versus rarefied heat transport",
-   "prompt": "<p>A gas at fixed temperature has <i>l=1.0 μ m</i> in a cell of size <i>L=1.0 cm</i>. Its density is then reduced by factors of <i>10<sup>2</sup></i> and <i>10<sup>5</sup></i>, with cross section unchanged.</p><p><b>(a) (3 points)</b> Calculate the initial Knudsen number.</p><p><b>(b) (3 points)</b> Calculate <i>l</i> and Knudsen number after the first reduction.</p><p><b>(c) (3 points)</b> Calculate them after the second reduction.</p><p><b>(d) (3 points)</b> Explain the expected qualitative conductivity behavior across the three cases.</p>"
+   "title": "Bulk versus rarefied heat transport",
+   "prompt": "<p>A gas has <span class=\"fl-inline\">\\ell_0=1.0\\,\\mu\\mathrm m</span> in a cell of size <span class=\"fl-inline\">L=1.0\\,\\mathrm{cm}</span>. Compare two separate runs at <span class=\"fl-inline\">n_0/10^2</span> and <span class=\"fl-inline\">n_0/10^5</span>, each measured relative to the original density <span class=\"fl-inline\">n_0</span>. Keep temperature and cross section fixed.</p><p><b>(a) (3 points)</b> Calculate the initial Knudsen number.</p><p><b>(b) (3 points)</b> Calculate <i>l</i> and Knudsen number after the first reduction.</p><p><b>(c) (3 points)</b> Calculate them after the second reduction.</p><p><b>(d) (3 points)</b> Explain the expected qualitative conductivity behavior across the three cases.</p>",
+   "section": "6"
   },
   {
    "id": "FRQ-19",
    "page": 18,
-   "title": "- Transport synthesis",
-   "prompt": "<p>A dilute gas contains a trace charged species in a weak electric field, a small concentration gradient, and a small temperature gradient.</p><p><b>(a) (3 points)</b> Write the trace-particle drift and diffusive number-flux contributions.</p><p><b>(b) (3 points)</b> Write the charge current contribution.</p><p><b>(c) (3 points)</b> Write the heat-flux law for the background gas.</p><p><b>(d) (3 points)</b> List five assumptions required to superpose these simple linear laws.</p>"
+   "title": "Transport synthesis",
+   "prompt": "<p>A dilute gas contains a trace species of signed charge <span class=\"fl-inline\">q</span>, density <span class=\"fl-inline\">n</span> and force mobility <span class=\"fl-inline\">\\mu</span>. A weak field <span class=\"fl-inline\">E</span> and small gradients of concentration and temperature act along <span class=\"fl-inline\">x</span>. Work in the rest frame of the gas and neglect cross effects.</p><p><b>(a) (3 points)</b> Write the trace-particle drift and diffusive number-flux contributions.</p><p><b>(b) (3 points)</b> Write the charge current contribution.</p><p><b>(c) (3 points)</b> Write the heat-flux law for the background gas.</p><p><b>(d) (3 points)</b> List five assumptions required to superpose these simple linear laws.</p>",
+   "section": "5"
   },
   {
    "id": "FRQ-20",
    "page": 18,
-   "title": "- Audit of a transport claim",
-   "prompt": "<p>A report states: 'Lowering gas density by any amount never changes heat conductivity, every molecule collides exactly once per mean free path, and an ion's drift speed is half <i>Fτ/m</i>.'</p><p><b>(a) (3 points)</b> Correct the claim about individual collision distances.</p><p><b>(b) (3 points)</b> Correct the drift statement.</p><p><b>(c) (3 points)</b> Correct the conductivity extrapolation.</p><p><b>(d) (3 points)</b> Design three measurements that test the corrected model.</p>"
+   "title": "Audit of a transport claim",
+   "prompt": "<p>A report claims that lowering gas density never changes heat conductivity, that every molecule collides exactly once per mean free path and that the drift speed under force <span class=\"fl-inline\">F</span> is <span class=\"fl-inline\">F\\tau/(2m)</span>.</p><p><b>(a) (3 points)</b> Correct the claim about individual collision distances.</p><p><b>(b) (3 points)</b> Correct the drift statement.</p><p><b>(c) (3 points)</b> Correct the conductivity extrapolation.</p><p><b>(d) (3 points)</b> Design three measurements that test the corrected model.</p>",
+   "section": "3"
   }
  ],
  "reference": "<p>Use SI units and absolute temperature unless otherwise stated.</p><p><span class=\"fl-inline\">e\\simeq1.60218\\times10^{-19}\\,\\mathrm C</span></p><p><span class=\"fl-inline\">k_B=1.380649\\times10^{-23}\\,\\mathrm{J/K}</span></p>"
