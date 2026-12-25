@@ -584,7 +584,7 @@ Feynman.add('1-20', 'practice', {
    "id": "FRQ-06",
    "page": 17,
    "title": "Spatial rigid-point kinematics",
-   "prompt": "<p>At one instant, <b><i>ω</i></b><i>=(0,0,4) rad s<sup>−1</sup></i>, <i>(d(</i><b><i>ω</i></b><i>)/dt)=(0,0,2) rad s<sup>−2</sup></i>, and <b><i>r</i></b><i>=(0.30,0.40,0.50) m</i>.</p><p><b>(a)</b> Find point velocity. <b>(3 points)</b></p><p><b>(b)</b> Find tangential acceleration. <b>(3 points)</b></p><p><b>(c)</b> Find inward acceleration and total acceleration. <b>(3 points)</b></p><p><b>(d)</b> Verify geometric directions and explain why <i>z</i> does not affect speed about the <i>z</i>-axis. <b>(3 points)</b></p>"
+   "prompt": "<p>At one instant, <span class=\"fl-inline\">\\boldsymbol\\omega=(0,0,4)\\ \\mathrm{rad\\,s^{-1}}</span>, <span class=\"fl-inline\">\\dot{\\boldsymbol\\omega}=(0,0,2)\\ \\mathrm{rad\\,s^{-2}}</span>, and <span class=\"fl-inline\">\\mathbf r=(0.30,0.40,0.50)\\ \\mathrm m</span>.</p><p><b>(a)</b> Find point velocity. <b>(3 points)</b></p><p><b>(b)</b> Find tangential acceleration. <b>(3 points)</b></p><p><b>(c)</b> Find inward acceleration and total acceleration. <b>(3 points)</b></p><p><b>(d)</b> Verify geometric directions and explain why <i>z</i> does not affect speed about the <i>z</i>-axis. <b>(3 points)</b></p>"
   },
   {
    "id": "FRQ-07",
@@ -645,7 +645,7 @@ Feynman.add('1-20', 'practice', {
    "id": "FRQ-16",
    "page": 19,
    "title": "Torque-free Euler equations",
-   "prompt": "<p>For <i>A=2,B=3,C=5 kg m<sup>2</sup></i>, a torque-free body has <b><i>ω</i></b><i>=(1,2,3) rad s<sup>−1</sup></i>.</p><p><b>(a)</b> Write the three torque-free Euler equations. <b>(3 points)</b></p><p><b>(b)</b> Find <i>(d(ω)/dt)<sub>1</sub>,(d(ω)/dt)<sub>2</sub>,(d(ω)/dt)<sub>3</sub></i> at this instant. <b>(3 points)</b></p><p><b>(c)</b> Verify instantaneous conservation of kinetic energy. <b>(3 points)</b></p><p><b>(d)</b> Verify instantaneous conservation of <i>L<sup>2</sup></i> and explain the frame distinction. <b>(3 points)</b></p>"
+   "prompt": "<p>For <i>A=2,B=3,C=5 kg m<sup>2</sup></i>, a torque-free body has <b><i>ω</i></b><i>=(1,2,3) rad s<sup>−1</sup></i>.</p><p><b>(a)</b> Write the three torque-free Euler equations. <b>(3 points)</b></p><p><b>(b)</b> Find <span class=\"fl-inline\">\\dot\\omega_1,\\dot\\omega_2,\\dot\\omega_3</span> at this instant. <b>(3 points)</b></p><p><b>(c)</b> Verify instantaneous conservation of kinetic energy. <b>(3 points)</b></p><p><b>(d)</b> Verify instantaneous conservation of <i>L<sup>2</sup></i> and explain the frame distinction. <b>(3 points)</b></p>"
   },
   {
    "id": "FRQ-17",

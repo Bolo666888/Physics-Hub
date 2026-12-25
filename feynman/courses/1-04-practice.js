@@ -662,7 +662,7 @@ Feynman.add('1-04', 'practice', {
    "id": "FRQ-19",
    "page": 20,
    "title": "Time translation and an externally changed spring",
-   "prompt": "<p>A particle of mass <i>m</i> moves without friction in one dimension in a potential <i>U(x,t)=½k(t)x<sup>2</sup></i>. Its equation of motion is <i>m(d²(x)/dt²)=-k(t)x</i>.</p><p><b>(a) [3 points]</b> For constant <i>k</i>, show directly that <i>E=½m(d(x)/dt)<sup>2</sup>+½kx<sup>2</sup></i> is constant.</p><p><b>(b) [3 points]</b> For varying <i>k(t)</i>, derive <i>dE/dt</i> and interpret its sign.</p><p><b>(c) [3 points]</b> Relate the contrast between constant and varying <i>k</i> to time-translation symmetry and energy conservation.</p><p><b>(d) [3 points]</b> Choose an enlarged system that restores a closed energy ledger when <i>k</i> is varied, and identify the boundary transfer in the particle-spring subsystem.</p>"
+   "prompt": "<p>A particle of mass <i>m</i> moves without friction in one dimension in a potential <span class=\"fl-inline\">U(x,t)=\\tfrac12 k(t)x^2</span>. Its equation of motion is <span class=\"fl-inline\">m\\ddot x=-k(t)x</span>.</p><p><b>(a) [3 points]</b> For constant <i>k</i>, show directly that <span class=\"fl-inline\">E=\\tfrac12m\\dot x^2+\\tfrac12kx^2</span> is constant.</p><p><b>(b) [3 points]</b> For varying <i>k(t)</i>, derive <i>dE/dt</i> and interpret its sign.</p><p><b>(c) [3 points]</b> Relate the contrast between constant and varying <i>k</i> to time-translation symmetry and energy conservation.</p><p><b>(d) [3 points]</b> Choose an enlarged system that restores a closed energy ledger when <i>k</i> is varied, and identify the boundary transfer in the particle-spring subsystem.</p>"
   },
   {
    "id": "FRQ-20",
