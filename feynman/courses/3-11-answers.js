@@ -232,7 +232,7 @@ Feynman.add('3-11', 'answers', {
  "MCQ-24": {
   "answer": "C",
   "page": 10,
-  "why": "<p>Any linear combination inside the degenerate eigenspace remains an eigenvector. Degeneracy supplies basis freedom throughout one eigenspace, so normalization alone does not choose mutually perpendicular solver outputs. Deeper check: Apply Gram-Schmidt.</p>",
+  "why": "<p>Within a degenerate eigenspace independent normalized solutions <span class=\"fl-inline\">u,v</span> may overlap. For instance, the first basis vector and <span class=\"fl-inline\">(1,1,0)^T/\\sqrt2</span> both have energy one for <span class=\"fl-inline\">\\operatorname{diag}(1,1,2)</span>. Gram-Schmidt gives</p><span class=\"fl-display\">v_\\perp=\\frac{v-u(u^\\dagger v)}{\\sqrt{1-|u^\\dagger v|^2}}.</span><p>In this example <span class=\"fl-inline\">v_\\perp=(0,1,0)^T</span>, still at energy one.</p>",
   "other": {
    "A": "<p>The Hamiltonian remains linear; degeneracy only enlarges the freedom to choose a basis in one eigenspace.</p>",
    "B": "<p>A degenerate eigenvalue has at least two independent eigenvectors by the stated premise.</p>",
@@ -242,7 +242,7 @@ Feynman.add('3-11', 'answers', {
  "MCQ-25": {
   "answer": "A",
   "page": 10,
-  "why": "<p>Dimensionality of the retained basis does not determine the particle's spin representation by itself. The same two-state algebra can represent different rotation groups and physical constraints; dimension alone does not determine spin quantum number. Deeper check: Contrast with a spinor analyzer.</p>",
+  "why": "<p>For axes separated by <span class=\"fl-inline\">\\theta</span>, linear photon polarization gives a matching-analyzer probability <span class=\"fl-inline\">\\cos^2\\theta</span>. A spin-up state tested along a tilted spin axis gives <span class=\"fl-inline\">\\cos^2(\\theta/2)</span>. At <span class=\"fl-inline\">90^\\circ</span> these are zero and one half respectively. The two-component representations have different rotation laws.</p>",
   "other": {
    "B": "<p>Sharing a two-dimensional state space does not make photons and material spinors the same particle.</p>",
    "C": "<p>There is no missing probability: fixed-momentum photons have exactly two physical transverse helicities.</p>",
@@ -252,7 +252,7 @@ Feynman.add('3-11', 'answers', {
  "MCQ-26": {
   "answer": "B",
   "page": 11,
-  "why": "<p>Use the second column of the matrix; the result is the upper basis ket multiplied by minus i. Reading the second column gives the ket directly; its unit magnitude also confirms that the Pauli action preserves norm. Deeper check: Verify the remaining five sigma actions.</p>",
+  "why": "<p>Multiplication by <span class=\"fl-inline\">|-z\\rangle=(0,1)^T</span> selects the second column of <span class=\"fl-inline\">\\sigma_y</span>.</p><span class=\"fl-display\">\\begin{pmatrix}0&amp;-i\\\\i&amp;0\\end{pmatrix}\\binom01=-i\\binom10.</span><p>The first column sends <span class=\"fl-inline\">|+z\\rangle</span> to <span class=\"fl-inline\">i|-z\\rangle</span>, so acting twice returns the input. The other four actions follow because <span class=\"fl-inline\">\\sigma_x</span> swaps the columns of the identity and <span class=\"fl-inline\">\\sigma_z</span> changes the sign of the second.</p>",
   "other": {
    "A": "<p>The upper-ket destination is right, but the phase sign is opposite to the second matrix column.</p>",
    "C": "<p>Sigma y flips the basis label, so the output cannot remain the lower ket.</p>",
@@ -262,7 +262,7 @@ Feynman.add('3-11', 'answers', {
  "MCQ-27": {
   "answer": "D",
   "page": 11,
-  "why": "<p>Subtract the reversed product; anticommutation doubles the cyclic result. Because the reversed product is minus the forward product, subtraction adds two identical cyclic terms rather than canceling them. Deeper check: Relate this to noncommuting rotations.</p>",
+  "why": "<p>In cyclic order <span class=\"fl-inline\">\\sigma_x\\sigma_y=i\\sigma_z</span>, while <span class=\"fl-inline\">\\sigma_y\\sigma_x=-i\\sigma_z</span>. Subtracting gives</p><span class=\"fl-display\">[\\sigma_x,\\sigma_y]=i\\sigma_z-(-i\\sigma_z)=2i\\sigma_z.</span><p>For a physical example, rotate a <span class=\"fl-inline\">+z</span> Bloch vector through positive right angles about <span class=\"fl-inline\">x</span> then <span class=\"fl-inline\">y</span>. It ends along <span class=\"fl-inline\">-y</span>. Reversing the sequence ends along <span class=\"fl-inline\">+x</span>.</p>",
   "other": {
    "A": "<p>This is one cyclic product, not the difference of the two oppositely signed products.</p>",
    "B": "<p>The factor two is right, but the sign corresponds to reversing the commutator order.</p>",
@@ -272,7 +272,7 @@ Feynman.add('3-11', 'answers', {
  "MCQ-28": {
   "answer": "A",
   "page": 11,
-  "why": "<p>Hermiticity equates conjugate entries and leaves four real degrees of freedom. A Hermitian matrix is a real vector-space combination of Hermitian Pauli-basis elements; complex coefficients would generally spoil Hermiticity. Deeper check: Compute the coefficients of a supplied matrix.</p>",
+  "why": "<p>For Hermitian <span class=\"fl-inline\">H</span>, each coefficient <span class=\"fl-inline\">h_j=\\operatorname{tr}(\\sigma_jH)/2</span> is real because conjugation gives <span class=\"fl-inline\">\\operatorname{tr}(H\\sigma_j)/2</span>, the same trace by cyclicity. For example,</p><span class=\"fl-display\">\\begin{pmatrix}3&amp;2+i\\\\2-i&amp;1\\end{pmatrix}=2I+2\\sigma_x-\\sigma_y+\\sigma_z.</span><p>A nonreal off-diagonal entry can therefore arise from entirely real coefficients.</p>",
   "other": {
    "B": "<p>Hermitian matrices have real coefficients in this Hermitian basis, not imaginary ones.</p>",
    "C": "<p>The three Pauli coefficients are also real; Hermiticity does not privilege only the identity term.</p>",
@@ -282,7 +282,7 @@ Feynman.add('3-11', 'answers', {
  "MCQ-29": {
   "answer": "B",
   "page": 11,
-  "why": "<p>The two state vectors differ only by a global phase. Every projection amplitude receives the same unit phase, which disappears from its modulus squared in any analyzer basis. Deeper check: Give a situation where an external reference makes an energy difference meaningful.</p>",
+  "why": "<p>For every projector <span class=\"fl-inline\">P</span> the probability under a common identity offset is</p><span class=\"fl-display\">\\langle\\psi|e^{iE_0t/\\hbar}P e^{-iE_0t/\\hbar}|\\psi\\rangle=\\langle\\psi|P|\\psi\\rangle.</span><p>Here <span class=\"fl-inline\">\\psi</span> is the unshifted evolved state. A reference arm experiencing no offset would turn the added phase into a relative one, so that larger experiment would have a different Hamiltonian change.</p>",
   "other": {
    "A": "<p>The trace is unchanged, but so are all projective probabilities; this answer is too restrictive.</p>",
    "C": "<p>Global phase cancels in every measurement basis, not only in the energy basis.</p>",
@@ -342,7 +342,7 @@ Feynman.add('3-11', 'answers', {
  "MCQ-35": {
   "answer": "C",
   "page": 13,
-  "why": "<p>Off-diagonal sigma x changes the two basis labels. Sigma x has off-diagonal entries in the chosen sigma-z basis, so it transfers amplitude between the two inversion-energy labels. Deeper check: Map the Hamiltonian vector.</p>",
+  "why": "<p>In the inversion-energy basis, <span class=\"fl-inline\">A\\sigma_z</span> gives diagonal entries <span class=\"fl-inline\">A,-A</span>. The field term <span class=\"fl-inline\">\\mu E\\sigma_x</span> gives both off-diagonal entries, so it couples the levels. In this basis the representative vector is <span class=\"fl-inline\">(\\mu E,0,A)</span>.</p>",
   "other": {
    "A": "<p>The A sigma z term is diagonal in the chosen inversion-energy basis and therefore does not mix it.</p>",
    "B": "<p>An identity shift changes only common phase and has no off-diagonal mixing matrix element.</p>",
@@ -352,7 +352,7 @@ Feynman.add('3-11', 'answers', {
  "MCQ-36": {
   "answer": "B",
   "page": 14,
-  "why": "<p>The probability is the modulus squared of the projection amplitude. Squaring the x overlap produces Malus's law and automatically gives zero and one at orthogonal and aligned axis limits. Deeper check: Evaluate at thirty degrees.</p>",
+  "why": "<p>The <span class=\"fl-inline\">x</span> projection has amplitude <span class=\"fl-inline\">\\cos\\theta</span>, so <span class=\"fl-inline\">P_x=|\\cos\\theta|^2</span>. At <span class=\"fl-inline\">30^\\circ</span> the probability is <span class=\"fl-inline\">3/4</span>. The rejected orthogonal weight is <span class=\"fl-inline\">\\sin^2\\theta=1/4</span>, giving unit total probability.</p>",
   "other": {
    "A": "<p>Cosine is the amplitude; a probability requires its absolute square.</p>",
    "C": "<p>The half-angle law belongs to spin-one-half analyzers, not linear photon polarization.</p>",

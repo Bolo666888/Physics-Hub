@@ -279,13 +279,14 @@ Feynman.add('3-11', 'practice', {
   {
    "id": "MCQ-24",
    "page": 8,
-   "prompt": "<p>What complication accompanies a degenerate eigenvalue?</p>",
+   "prompt": "<p>For a finite Hermitian Hamiltonian, what issue can arise when independently solving for eigenvectors with the same degenerate energy?</p>",
    "choices": [
     "The Hamiltonian stops being linear.",
     "No eigenvectors exist.",
     "Solver-produced eigenvectors in its eigenspace need not be orthogonal.",
     "The energy must become complex."
-   ]
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-25",
@@ -296,18 +297,20 @@ Feynman.add('3-11', 'practice', {
     "They are the same particle.",
     "A photon has a missing probability because it lacks a third state.",
     "Spin one half uses full angles while polarization uses half angles."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-26",
    "page": 9,
-   "prompt": "<p>What is <i>σ<sub>y</sub>|-</i>⟩?</p>",
+   "prompt": "<p>In the usual <span class=\"fl-inline\">z</span> basis, what is <span class=\"fl-inline\">\\sigma_y|-z\\rangle</span>?</p>",
    "choices": [
-    "<i>i|+</i>⟩",
-    "<i>-i|+</i>⟩",
-    "<i>|-</i>⟩",
-    "<i>-|-</i>⟩"
-   ]
+    "<span class=\"fl-inline\">i|+z\\rangle</span>",
+    "<span class=\"fl-inline\">-i|+z\\rangle</span>",
+    "<span class=\"fl-inline\">|-z\\rangle</span>",
+    "<span class=\"fl-inline\">-|-z\\rangle</span>"
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-27",
@@ -318,29 +321,32 @@ Feynman.add('3-11', 'practice', {
     "<i>-2iσ<sub>z</sub></i>",
     "<i>0</i>",
     "<i>2iσ<sub>z</sub></i>"
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-28",
    "page": 9,
-   "prompt": "<p>For a Hermitian matrix, what is special about its Pauli coefficients?</p>",
+   "prompt": "<p>When a Hermitian two-by-two matrix is expanded in <span class=\"fl-inline\">I,\\sigma_x,\\sigma_y,\\sigma_z</span>, what is special about its coefficients?</p>",
    "choices": [
     "They can all be chosen real.",
     "They must all be imaginary.",
     "Only the identity coefficient is real.",
     "They are undefined when off-diagonal entries are nonzero."
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-29",
    "page": 9,
    "prompt": "<p>A state evolves under <i>H</i> and under <i>H+E<sub>0</sub>I</i>. Which observable comparison is unchanged?</p>",
    "choices": [
-    "Only the trace of the state.",
+    "Only the trace of the density matrix.",
     "Every projective measurement probability at the same elapsed time.",
     "Only measurements in the energy basis.",
     "No comparison is unchanged."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-30",
@@ -411,7 +417,8 @@ Feynman.add('3-11', 'practice', {
     "A common identity shift.",
     "<i>μEσ<sub>x</sub></i>",
     "The normalization constant."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-36",
@@ -422,7 +429,8 @@ Feynman.add('3-11', 'practice', {
     "<i>cos<sup>2</sup>θ</i>",
     "<i>sin<sup>2</sup>(θ/2)</i>",
     "<i>1/2</i> for every angle"
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-37",
