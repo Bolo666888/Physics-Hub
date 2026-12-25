@@ -631,26 +631,30 @@ Feynman.add('1-41', 'practice', {
   {
    "id": "FRQ-05",
    "page": 15,
-   "title": "- Radiation balance in a cavity",
-   "prompt": "<p>A lightly damped charged oscillator of angular frequency <i>ω<sub>0</sub></i> has classical mean energy <i>kT</i> and energy damping rate <i>γ</i> in a reflecting cavity.</p><p><b>(a) (3 points)</b> Find its average emitted power.</p><p><b>(b) (3 points)</b> Explain why an equilibrium cavity field must return the same average power.</p><p><b>(c) (3 points)</b> Describe how a narrow scattering cross section probes the field spectrum.</p><p><b>(d) (3 points)</b> Explain why oscillator charge and mass must cancel from the final equilibrium spectrum.</p>"
+   "title": "Radiation balance in a cavity",
+   "prompt": "<p>A lightly damped charged oscillator of angular frequency <span class=\"fl-inline\">\\omega_0</span> has classical mean energy <span class=\"fl-inline\">kT</span> and radiative energy damping rate <span class=\"fl-inline\">\\gamma</span> in a reflecting cavity.</p><p><b>(a) (3 points)</b> Find its average emitted power.</p><p><b>(b) (3 points)</b> Explain why an equilibrium cavity field must return the same average power.</p><p><b>(c) (3 points)</b> Describe how a narrow scattering cross section probes the field spectrum.</p><p><b>(d) (3 points)</b> Explain why oscillator charge and mass must cancel from the final equilibrium spectrum.</p>",
+   "section": "2"
   },
   {
    "id": "FRQ-06",
    "page": 15,
-   "title": "- Narrow Lorentzian sampling",
-   "prompt": "<p>Consider <i>g(ω)=C/[(ω-ω<sub>0</sub>)<sup>2</sup>+(γ/2)<sup>2</sup>]</i> multiplied by a smooth spectrum <i>I(ω)</i>, with <i>ω<sub>0</sub>/γ=10<sup>5</sup></i>.</p><p><b>(a) (3 points)</b> Approximate the integral from zero to infinity.</p><p><b>(b) (3 points)</b> Evaluate the Lorentzian area used in the approximation.</p><p><b>(c) (3 points)</b> State two quantitative conditions behind extending the lower limit.</p><p><b>(d) (3 points)</b> Predict how the integral changes if <i>γ</i> doubles while <i>C</i> and <i>I(ω<sub>0</sub>)</i> stay fixed.</p>"
+   "title": "Narrow Lorentzian sampling",
+   "prompt": "<p>Consider a line <span class=\"fl-inline\">g(\\omega)=C/[(\\omega-\\omega_0)^2+(\\gamma/2)^2]</span> multiplying a smooth spectrum <span class=\"fl-inline\">I(\\omega)</span>, with <span class=\"fl-inline\">\\omega_0/\\gamma=10^5</span> and <span class=\"fl-inline\">C,\\gamma&gt;0</span>. Assume the resonance dominates the integral.</p><p><b>(a) (3 points)</b> Approximate the integral from zero to infinity.</p><p><b>(b) (3 points)</b> Evaluate the Lorentzian area used in the approximation.</p><p><b>(c) (3 points)</b> State two quantitative conditions behind extending the lower limit.</p><p><b>(d) (3 points)</b> Predict how the integral changes if <i>γ</i> doubles while <i>C</i> and <i>I(ω<sub>0</sub>)</i> stay fixed.</p>",
+   "section": "2"
   },
   {
    "id": "FRQ-07",
    "page": 15,
-   "title": "- Classical ultraviolet divergence",
-   "prompt": "<p>Use <i>I<sub>RJ</sub>(ω)=ω<sup>2</sup>kT/(π<sup>2</sup>c<sup>2</sup>)</i> up to an artificial cutoff <i>Ω</i>.</p><p><b>(a) (3 points)</b> Integrate the spectrum from zero to <i>Ω</i>.</p><p><b>(b) (3 points)</b> Determine how the result changes if the cutoff doubles.</p><p><b>(c) (3 points)</b> Explain the microscopic origin of the cubic cutoff dependence.</p><p><b>(d) (3 points)</b> State why changing the charged probe cannot remove the divergence.</p>"
+   "title": "Classical ultraviolet divergence",
+   "prompt": "<p>Use <span class=\"fl-inline\">I_{\\rm RJ}(\\omega)=\\omega^2 kT/(\\pi^2c^2)</span> up to an artificial cutoff <span class=\"fl-inline\">\\Omega</span>.</p><p><b>(a) (3 points)</b> Integrate the spectrum from zero to <i>Ω</i>.</p><p><b>(b) (3 points)</b> Determine how the result changes if the cutoff doubles.</p><p><b>(c) (3 points)</b> Explain the microscopic origin of the cubic cutoff dependence.</p><p><b>(d) (3 points)</b> State why changing the charged probe cannot remove the divergence.</p>",
+   "section": "2"
   },
   {
    "id": "FRQ-08",
    "page": 16,
-   "title": "- Quantum oscillator mean energy",
-   "prompt": "<p>An oscillator has excitation levels <i>E<sub>n</sub>=nε</i>, where <i>ε=</i>ℏ<i>ω</i>, and Boltzmann weights.</p><p><b>(a) (3 points)</b> Normalize the level probabilities using a geometric sum.</p><p><b>(b) (3 points)</b> Evaluate the weighted sum needed for the mean level number.</p><p><b>(c) (3 points)</b> Derive the mean excitation energy.</p><p><b>(d) (3 points)</b> Recover the classical limit when <i>ε/kT</i> is small.</p>"
+   "title": "Quantum oscillator mean energy",
+   "prompt": "<p>A harmonic oscillator has excitation levels <span class=\"fl-inline\">E_n=n\\epsilon</span> for <span class=\"fl-inline\">n=0,1,\\ldots</span>, where <span class=\"fl-inline\">\\epsilon=\\hbar\\omega&gt;0</span>. Assume Boltzmann weights at <span class=\"fl-inline\">T&gt;0</span>.</p><p><b>(a) (3 points)</b> Normalize the level probabilities using a geometric sum.</p><p><b>(b) (3 points)</b> Evaluate the weighted sum needed for the mean level number.</p><p><b>(c) (3 points)</b> Derive the mean excitation energy.</p><p><b>(d) (3 points)</b> Recover the classical limit when <i>ε/kT</i> is small.</p>",
+   "section": "3"
   },
   {
    "id": "FRQ-09",
