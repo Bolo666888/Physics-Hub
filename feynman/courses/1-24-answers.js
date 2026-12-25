@@ -501,7 +501,7 @@ Feynman.add('1-24', 'answers', {
  },
  "FRQ-01": {
   "page": 23,
-  "why": "<p><b>(a)</b> Multiplying <i>m(d²(x)/dt²)+kx=0</i> by <i>(d(x)/dt)</i> gives</p><span data-pending=\"1-24A-23-15\"></span><p><b>(b)</b></p><span data-pending=\"1-24A-23-16\"></span><span data-pending=\"1-24A-23-17\"></span><p><b>(c)</b></p><span data-pending=\"1-24A-23-18\"></span><p><b>(d)</b> Energy contains <i>v<sup>2</sup></i> and cannot distinguish direction. A phase value, two closely spaced position samples, or a velocity sensor selects the sign.</p>",
+  "why": "<p><b>(a)</b> Multiplying <i>m(d²(x)/dt²)+kx=0</i> by <i>(d(x)/dt)</i> gives</p><span class=\"fl-display\">\\frac d{dt}\\left(\\frac12 m\\dot x^2+\\frac12 kx^2\\right)=0</span><p><b>(b)</b></p><span data-pending=\"1-24A-23-16\"></span><span data-pending=\"1-24A-23-17\"></span><p><b>(c)</b></p><span data-pending=\"1-24A-23-18\"></span><p><b>(d)</b> Energy contains <i>v<sup>2</sup></i> and cannot distinguish direction. A phase value, two closely spaced position samples, or a velocity sensor selects the sign.</p>",
   "review": "<ul><li><b>(a), 3 points:</b> Multiply by velocity (1), total derivatives (1), constant energy (1).</li><li><b>(b), 3 points:</b> Energy (1), <i>ω<sub>0</sub></i> (1), maximum speed/units (1).</li><li><b>(c), 3 points:</b> Energy rearrangement (1), magnitude (1), both signs (1).</li><li><b>(d), 3 points:</b> Squared-speed explanation (1), valid extra information (1), direction interpretation (1).</li></ul><p><b>Acceptable alternatives:</b> Direct substitution of the sinusoidal solution can establish constancy.</p><p><b>Common errors:</b> Using <i>x/A</i> rather than its square; giving one velocity sign; confusing force with energy.</p>"
  },
  "FRQ-02": {
@@ -521,7 +521,7 @@ Feynman.add('1-24', 'answers', {
  },
  "FRQ-05": {
   "page": 28,
-  "why": "<p><b>(a)</b></p><span data-pending=\"1-24A-28-15\"></span><span data-pending=\"1-24A-28-16\"></span><p><b>(b)</b> <i>C=x(0)=0.0600 m</i>. From</p><span data-pending=\"1-24A-28-17\"></span><span data-pending=\"1-24A-28-18\"></span><p><b>(c)</b></p><span data-pending=\"1-24A-28-19\"></span><p>At zero it gives <i>0.0600 m</i>; differentiation gives <i>-0.100 m s<sup>−1</sup></i>.</p><p><b>(d)</b> Amplitude time is <i>1/β=0.500 s</i>; weak-damping energy time is <i>1/(2β)=0.250 s</i>.</p>",
+  "why": "<p><b>(a)</b></p><span data-pending=\"1-24A-28-15\"></span><span class=\"fl-display\">\\omega _d=\\sqrt{100-4}=9.798\\ \\mathrm{rad\\,s^{-1}}</span><p><b>(b)</b> <i>C=x(0)=0.0600 m</i>. From</p><span data-pending=\"1-24A-28-17\"></span><span data-pending=\"1-24A-28-18\"></span><p><b>(c)</b></p><span data-pending=\"1-24A-28-19\"></span><p>At zero it gives <i>0.0600 m</i>; differentiation gives <i>-0.100 m s<sup>−1</sup></i>.</p><p><b>(d)</b> Amplitude time is <i>1/β=0.500 s</i>; weak-damping energy time is <i>1/(2β)=0.250 s</i>.</p>",
   "review": "<ul><li><b>(a), 3 points:</b> Three frequencies/rates (1 each).</li><li><b>(b), 3 points:</b> <i>C</i> (1), velocity equation (1), <i>D</i> (1).</li><li><b>(c), 3 points:</b> Complete solution (1), displacement check (1), velocity check (1).</li><li><b>(d), 3 points:</b> Amplitude time (1), energy time (1), distinction (1).</li></ul><p><b>Acceptable alternatives:</b> Amplitude-phase form earns credit after correct conversion.</p><p><b>Common errors:</b> Setting <i>D=v<sub>0</sub>/ω<sub>d</sub></i> and ignoring envelope derivative; equating amplitude and energy time constants.</p>"
  },
  "FRQ-06": {

@@ -1,0 +1,113 @@
+// Run with node tests/feynman-content.cjs from the root of the checkout.
+const assert = require('node:assert/strict');
+const fs = require('node:fs');
+const vm = require('node:vm');
+const katex = require('../feynman/katex/katex.min.js');
+const read = file => fs.readFileSync('feynman/' + file + '.js', 'utf8');
+const catalog = vm.runInNewContext(read('catalog') + '\nFeynmanCatalog');
+const context = vm.createContext({ Feynman: { add: (key, type, data) => ({ key, type, data }) } });
+const figures = new Set();
+let sections = 0, examples = 0, checks = 0, mcq = 0, frq = 0, extensions = 0;
+let expressions = 0, pending = 0, needsExample = 0, needsCheck = 0;
+
+function bundle(key, type) {
+  const filename = 'courses/' + key + '-' + type;
+  const result = vm.runInContext(read(filename), context, { filename });
+  assert.equal(result.key, key);
+  assert.equal(result.type, type);
+  return result.data;
+}
+
+function inspect(value, where) {
+  if (value && typeof value === 'object') {
+    for (const [k, v] of Object.entries(value)) inspect(v, where + '/' + k);
+    return;
+  }
+  if (typeof value !== 'string') return;
+  assert(!value.includes('\u0000') && !value.includes('\ufffd'), where);
+  for (const [, url] of value.matchAll(/<img [^>]*src="([^"]+)"/g)) {
+    assert.match(url, /^feynman\/figures\/[\w-]+\.webp$/, where);
+    assert(fs.statSync(url).size > 0, where);
+    figures.add(url);
+  }
+  pending += (value.match(/data-pending/g) || []).length;
+  const formulas = value.matchAll(/<span class="fl-(display|inline)">([^<>]+)<\/span>/g);
+  let found = 0;
+  for (const [, kind, text] of formulas) {
+    const tex = text.replaceAll('&lt;', '<').replaceAll('&gt;', '>').replaceAll('&amp;', '&');
+    try {
+      katex.renderToString(tex, { displayMode: kind === 'display', throwOnError: true, strict: 'ignore', trust: false });
+    } catch (error) {
+      throw new Error(where + ' ' + tex + '\n' + error.message);
+    }
+    found++;
+  }
+  assert.equal(found, (value.match(/class="fl-(display|inline)"/g) || []).length, where);
+  expressions += found;
+}
+
+for (const [index, chapters] of [52, 42, 21].entries()) {
+  for (let chapter = 1; chapter <= chapters; chapter++) {
+    const key = (index + 1) + '-' + String(chapter).padStart(2,'0');
+    const entry = catalog[key];
+    assert(entry?.title, key);
+    const lessons = bundle(key, 'lessons');
+    assert.equal(lessons.length, entry.lessons.length, key);
+    const topics = new Set();
+    assert.equal(new Set(lessons.map(l => l.id)).size, lessons.length, key);
+    for (const lesson of lessons) {
+      const id = key + '/' + lesson.id;
+      assert.equal(lesson.title, entry.lessons.find(([slug]) => slug === lesson.id)?.[1], id);
+      assert(lesson.groups.length, id);
+      if (/^\d+$/.test(lesson.id)) {
+        assert.equal(lesson.id, String(topics.size + 1), id);
+        topics.add(lesson.id);
+        sections++;
+        if (!lesson.groups.some(g => g.kind === 'example' && g.body)) needsExample++;
+        if (!lesson.groups.some(g => g.kind === 'check' && g.answer)) needsCheck++;
+      }
+      for (const group of lesson.groups) {
+        if (group.kind === 'example') examples++;
+        if (group.kind === 'check') {
+          assert(group.body && group.answer && group.answer !== group.body, id);
+          checks++;
+        } else assert(!group.answer, id);
+      }
+      inspect(lesson, id);
+    }
+    const practice = bundle(key, 'practice');
+    const answers = bundle(key, 'answers');
+    const questions = practice.questions;
+    assert.equal(questions.length, entry.mcq + entry.frq + Number(!!entry.bonus), key);
+    assert.equal(Object.keys(answers).length, questions.length, key);
+    for (const [i, q] of questions.entries()) {
+      const id = key + '/' + q.id;
+      const multiple = i < entry.mcq;
+      const expected = multiple ? 'MCQ-' + String(i + 1).padStart(2,'0') :
+        i < entry.mcq + entry.frq ? 'FRQ-' + String(i + 1 - entry.mcq).padStart(2,'0') : 'Extension';
+      assert.equal(q.id, expected, id);
+      assert(q.prompt && !q.answer && !q.why && !q.review && !q.guide, id);
+      if (q.section) assert(topics.has(q.section), id);
+      const solution = answers[q.id];
+      assert(solution?.why?.trim(), id);
+      if (multiple) {
+        mcq++;
+        assert.equal(q.choices.length, 4, id);
+        assert(q.choices.every(s => s.trim()), id);
+        assert.match(solution.answer, /^[ABCD]$/, id);
+        if (solution.other) assert(!Object.hasOwn(solution.other, solution.answer), id);
+      } else {
+        assert(!q.choices && !solution.answer, id);
+        if (q.id === 'Extension') extensions++;
+        else frq++;
+      }
+      inspect(q, id);
+      inspect(solution, id);
+    }
+    inspect(practice.reference, key + '/reference');
+  }
+}
+assert.equal(Object.keys(catalog).length, 115);
+assert.deepEqual([sections, mcq, frq, extensions, figures.size], [702, 5745, 2298, 1, 698]);
+console.log({ sections, examples, checks, mcq, frq, extensions, expressions, figures: figures.size });
+console.log({ pending, needsExample, needsCheck });

@@ -2,7 +2,7 @@ Feynman.add('2-21', 'answers', {
  "MCQ-01": {
   "answer": "A",
   "page": 5,
-  "why": "<p>Let the observer be at fixed position r and let z of t describe the source trajectory. The separation vector R points from the source's retarded position to the observer, so both its magnitude and direction must be evaluated at the unknown emission time. Solving the implicit light-cone equation locates the intersection of the source world line with the observer's past light cone. Retardation is a relation between two events. Replacing the retarded distance by the present separation generally changes both direction and delay. This option answers the stated question and preserves the relevant causal direction, sign or phase convention, and domain.</p><span data-pending=\"2-21A-05-11\"></span><p>Insert the solved retarded time back into the light-cone condition and verify that the travel distance equals c times the elapsed time.</p>",
+  "why": "<p>Let the observer be at fixed position r and let z of t describe the source trajectory. The separation vector R points from the source's retarded position to the observer, so both its magnitude and direction must be evaluated at the unknown emission time. Solving the implicit light-cone equation locates the intersection of the source world line with the observer's past light cone. Retardation is a relation between two events. Replacing the retarded distance by the present separation generally changes both direction and delay. This option answers the stated question and preserves the relevant causal direction, sign or phase convention, and domain.</p><span class=\"fl-display\">\\mathbf R(t_r)=\\mathbf r-\\mathbf z(t_r),\\quad R=|\\mathbf R|,\\quad\\mathbf n=\\frac{\\mathbf R}R,\\quad t_r=t-\\frac{R(t_r)}c</span><p>Insert the solved retarded time back into the light-cone condition and verify that the travel distance equals c times the elapsed time.</p>",
   "other": {
    "B": "<p>This is the chapter's characteristic misconception. It removes a condition that the governing law or derivation requires.</p>",
    "C": "<p>The topic depends on at least one of those features, so declaring universal independence destroys the physical model.</p>",
@@ -12,7 +12,7 @@ Feynman.add('2-21', 'answers', {
  "MCQ-02": {
   "answer": "A",
   "page": 6,
-  "why": "<p>Retardation is a relation between two events. Replacing the retarded distance by the present separation generally changes both direction and delay. This option answers the stated question and preserves the relevant causal direction, sign or phase convention, and domain.</p><span data-pending=\"2-21A-06-13\"></span><p>The field at an observation event depends on the charge at the unique retarded event linked by a light-speed signal.</p>",
+  "why": "<p>Retardation is a relation between two events. Replacing the retarded distance by the present separation generally changes both direction and delay. This option answers the stated question and preserves the relevant causal direction, sign or phase convention, and domain.</p><span class=\"fl-display\">\\mathbf R(t_r)=\\mathbf r-\\mathbf z(t_r),\\quad R=|\\mathbf R|,\\quad\\mathbf n=\\frac{\\mathbf R}R,\\quad t_r=t-\\frac{R(t_r)}c</span><p>The field at an observation event depends on the charge at the unique retarded event linked by a light-speed signal.</p>",
   "other": {
    "B": "<p>Symbol recognition is not a derivation and does not test direction, scaling, or validity.</p>",
    "C": "<p>The omitted restriction is part of the model; dropping it can change both the equation and the interpretation.</p>",
@@ -22,7 +22,7 @@ Feynman.add('2-21', 'answers', {
  "MCQ-03": {
   "answer": "D",
   "page": 6,
-  "why": "<p>The derivatives in the bracket are source-time derivatives at a fixed observation point, evaluated only afterward at the retarded event. The first term is the Coulomb field aimed from the retarded source position. The first-derivative term partly compensates that retardation and, together with the Coulomb term, has overall inverse-square behavior. The second derivative contains the transverse acceleration field whose leading far part falls only as one over distance. Three algebraic contributions do not mean three distinct radial powers. The two inverse-square contributions describe the velocity or near field; only the acceleration term supplies the leading inverse-distance radiation. This option answers the stated question and preserves the relevant causal direction, sign or phase convention, and domain.</p><span data-pending=\"2-21A-07-11\"></span><p>Compare amplitudes after doubling distance: the combined inverse-square part falls to one quarter, while the inverse-distance radiation part falls to one half.</p>",
+  "why": "<p>The derivatives in the bracket are source-time derivatives at a fixed observation point, evaluated only afterward at the retarded event. The first term is the Coulomb field aimed from the retarded source position. The first-derivative term partly compensates that retardation and, together with the Coulomb term, has overall inverse-square behavior. The second derivative contains the transverse acceleration field whose leading far part falls only as one over distance. Three algebraic contributions do not mean three distinct radial powers. The two inverse-square contributions describe the velocity or near field; only the acceleration term supplies the leading inverse-distance radiation. This option answers the stated question and preserves the relevant causal direction, sign or phase convention, and domain.</p><span class=\"fl-display\">\\mathbf E=\\frac{q}{4\\pi\\epsilon_0}\\left[\\frac{\\mathbf n}{R^2}+\\frac Rc\\frac d{dt}\\left(\\frac{\\mathbf n}{R^2}\\right)+\\frac1{c^2}\\frac{d^2\\mathbf n}{dt^2}\\right]_{t_r}</span><p>Compare amplitudes after doubling distance: the combined inverse-square part falls to one quarter, while the inverse-distance radiation part falls to one half.</p>",
   "other": {
    "A": "<p>This is the chapter's characteristic misconception. It removes a condition that the governing law or derivation requires.</p>",
    "B": "<p>The topic depends on at least one of those features, so declaring universal independence destroys the physical model.</p>",
@@ -32,7 +32,7 @@ Feynman.add('2-21', 'answers', {
  "MCQ-04": {
   "answer": "A",
   "page": 7,
-  "why": "<p>Three algebraic contributions do not mean three distinct radial powers. The two inverse-square contributions describe the velocity or near field; only the acceleration term supplies the leading inverse-distance radiation. This option answers the stated question and preserves the relevant causal direction, sign or phase convention, and domain.</p><span data-pending=\"2-21A-08-11\"></span><p>The complete field has a retarded Coulomb contribution, a first-derivative correction, and a second-derivative contribution; the first two have overall inverse-square behavior, whereas the acceleration radiation has inverse-distance behavior.</p>",
+  "why": "<p>Three algebraic contributions do not mean three distinct radial powers. The two inverse-square contributions describe the velocity or near field; only the acceleration term supplies the leading inverse-distance radiation. This option answers the stated question and preserves the relevant causal direction, sign or phase convention, and domain.</p><span class=\"fl-display\">\\mathbf E=\\frac{q}{4\\pi\\epsilon_0}\\left[\\frac{\\mathbf n}{R^2}+\\frac Rc\\frac d{dt}\\left(\\frac{\\mathbf n}{R^2}\\right)+\\frac1{c^2}\\frac{d^2\\mathbf n}{dt^2}\\right]_{t_r}</span><p>The complete field has a retarded Coulomb contribution, a first-derivative correction, and a second-derivative contribution; the first two have overall inverse-square behavior, whereas the acceleration radiation has inverse-distance behavior.</p>",
   "other": {
    "B": "<p>Symbol recognition is not a derivation and does not test direction, scaling, or validity.</p>",
    "C": "<p>The omitted restriction is part of the model; dropping it can change both the equation and the interpretation.</p>",
@@ -42,7 +42,7 @@ Feynman.add('2-21', 'answers', {
  "MCQ-05": {
   "answer": "A",
   "page": 8,
-  "why": "<p>Resolve the retarded acceleration into components parallel and perpendicular to n, where n points from the retarded source position to the observer. The double cross product removes the longitudinal component; for a positive charge it is the negative of the usual transverse projection a minus n times n dot a. The magnetic radiation field is perpendicular to both line of sight and electric field. Radiation has an angular pattern: an oscillating charge is dark along its acceleration axis and strongest broadside. This option answers the stated question and preserves the relevant causal direction, sign or phase convention, and domain.</p><span data-pending=\"2-21A-09-11\"></span><p>Set the observation direction parallel to the acceleration and confirm zero leading field; set it perpendicular and recover the maximum amplitude.</p>",
+  "why": "<p>Resolve the retarded acceleration into components parallel and perpendicular to n, where n points from the retarded source position to the observer. The double cross product removes the longitudinal component; for a positive charge it is the negative of the usual transverse projection a minus n times n dot a. The magnetic radiation field is perpendicular to both line of sight and electric field. Radiation has an angular pattern: an oscillating charge is dark along its acceleration axis and strongest broadside. This option answers the stated question and preserves the relevant causal direction, sign or phase convention, and domain.</p><span class=\"fl-display\">\\mathbf E_{\\mathrm{rad}}=\\frac q{4\\pi\\epsilon_0c^2R}\\mathbf n\\times[\\mathbf n\\times\\mathbf a(t_r)],\\quad\\mathbf B_{\\mathrm{rad}}=\\frac1c\\mathbf n\\times\\mathbf E_{\\mathrm{rad}}</span><p>Set the observation direction parallel to the acceleration and confirm zero leading field; set it perpendicular and recover the maximum amplitude.</p>",
   "other": {
    "B": "<p>This is the chapter's characteristic misconception. It removes a condition that the governing law or derivation requires.</p>",
    "C": "<p>The topic depends on at least one of those features, so declaring universal independence destroys the physical model.</p>",
@@ -52,7 +52,7 @@ Feynman.add('2-21', 'answers', {
  "MCQ-06": {
   "answer": "C",
   "page": 9,
-  "why": "<p>Radiation has an angular pattern: an oscillating charge is dark along its acceleration axis and strongest broadside. This option answers the stated question and preserves the relevant causal direction, sign or phase convention, and domain.</p><span data-pending=\"2-21A-09-12\"></span><p>Only the component of acceleration perpendicular to the retarded line of sight contributes to the leading nonrelativistic radiation field.</p>",
+  "why": "<p>Radiation has an angular pattern: an oscillating charge is dark along its acceleration axis and strongest broadside. This option answers the stated question and preserves the relevant causal direction, sign or phase convention, and domain.</p><span class=\"fl-display\">\\mathbf E_{\\mathrm{rad}}=\\frac q{4\\pi\\epsilon_0c^2R}\\mathbf n\\times[\\mathbf n\\times\\mathbf a(t_r)],\\quad\\mathbf B_{\\mathrm{rad}}=\\frac1c\\mathbf n\\times\\mathbf E_{\\mathrm{rad}}</span><p>Only the component of acceleration perpendicular to the retarded line of sight contributes to the leading nonrelativistic radiation field.</p>",
   "other": {
    "A": "<p>Symbol recognition is not a derivation and does not test direction, scaling, or validity.</p>",
    "B": "<p>The omitted restriction is part of the model; dropping it can change both the equation and the interpretation.</p>",
@@ -62,7 +62,7 @@ Feynman.add('2-21', 'answers', {
  "MCQ-07": {
   "answer": "D",
   "page": 10,
-  "why": "<p>Maxwell equations can be reorganized into wave equations for potentials. A causal Green-function solution maps charge and current history into those potentials. The fields then follow through gradient, time derivative, and curl operations, closing the logical chain from sources to radiation. Light is not added to electromagnetism as a separate postulate; it is a propagating solution selected by sources and causal boundary conditions. This option answers the stated question and preserves the relevant causal direction, sign or phase convention, and domain.</p><span data-pending=\"2-21A-10-13\"></span><p>Verify that the potential definitions make magnetic divergence vanish identically and Faraday's law hold identically.</p>",
+  "why": "<p>Maxwell equations can be reorganized into wave equations for potentials. A causal Green-function solution maps charge and current history into those potentials. The fields then follow through gradient, time derivative, and curl operations, closing the logical chain from sources to radiation. Light is not added to electromagnetism as a separate postulate; it is a propagating solution selected by sources and causal boundary conditions. This option answers the stated question and preserves the relevant causal direction, sign or phase convention, and domain.</p><span class=\"fl-display\">\\mathbf E=-\\nabla \\phi -\\frac{\\partial \\mathbf A}{\\partial t},\\quad\\mathbf B=\\nabla \\times\\mathbf A</span><p>Verify that the potential definitions make magnetic divergence vanish identically and Faraday's law hold identically.</p>",
   "other": {
    "A": "<p>This is the chapter's characteristic misconception. It removes a condition that the governing law or derivation requires.</p>",
    "B": "<p>The topic depends on at least one of those features, so declaring universal independence destroys the physical model.</p>",
@@ -72,7 +72,7 @@ Feynman.add('2-21', 'answers', {
  "MCQ-08": {
   "answer": "C",
   "page": 10,
-  "why": "<p>Light is not added to electromagnetism as a separate postulate; it is a propagating solution selected by sources and causal boundary conditions. This option answers the stated question and preserves the relevant causal direction, sign or phase convention, and domain.</p><span data-pending=\"2-21A-11-12\"></span><p>Retarded potentials solve Maxwell's sourced wave equations, and differentiating those potentials yields the moving-charge fields used to describe light.</p>",
+  "why": "<p>Light is not added to electromagnetism as a separate postulate; it is a propagating solution selected by sources and causal boundary conditions. This option answers the stated question and preserves the relevant causal direction, sign or phase convention, and domain.</p><span class=\"fl-display\">\\mathbf E=-\\nabla \\phi -\\frac{\\partial \\mathbf A}{\\partial t},\\quad\\mathbf B=\\nabla \\times\\mathbf A</span><p>Retarded potentials solve Maxwell's sourced wave equations, and differentiating those potentials yields the moving-charge fields used to describe light.</p>",
   "other": {
    "A": "<p>Symbol recognition is not a derivation and does not test direction, scaling, or validity.</p>",
    "B": "<p>The omitted restriction is part of the model; dropping it can change both the equation and the interpretation.</p>",
@@ -82,7 +82,7 @@ Feynman.add('2-21', 'answers', {
  "MCQ-09": {
   "answer": "C",
   "page": 11,
-  "why": "<p>Substituting the potential definitions into Maxwell equations leaves coupled derivative terms. Choosing the Lorenz gauge cancels the mixed terms, so the scalar potential is driven by rho over epsilon naught and each vector-potential component is driven by the matching component of J over epsilon naught c squared, equivalently mu naught J. Gauge choice is a computational organization that preserves the physical fields while exposing causal propagation. This option answers the stated question and preserves the relevant causal direction, sign or phase convention, and domain.</p><span data-pending=\"2-21A-12-11\"></span><p>Combine the Lorenz condition with charge continuity and verify that the retarded scalar and vector sources are mutually consistent.</p>",
+  "why": "<p>Substituting the potential definitions into Maxwell equations leaves coupled derivative terms. Choosing the Lorenz gauge cancels the mixed terms, so the scalar potential is driven by rho over epsilon naught and each vector-potential component is driven by the matching component of J over epsilon naught c squared, equivalently mu naught J. Gauge choice is a computational organization that preserves the physical fields while exposing causal propagation. This option answers the stated question and preserves the relevant causal direction, sign or phase convention, and domain.</p><span class=\"fl-display\">\\nabla ^2\\phi -c^{-2}\\partial t^2\\phi =-\\frac{\\rho }{\\epsilon_0 },\\quad\\nabla ^2\\mathbf A-c^{-2}\\partial t^2\\mathbf A=-\\frac{\\mathbf J}{\\epsilon_0 c^2},\\quad\\nabla \\cdot \\mathbf A=-c^{-2}\\partial t\\phi</span><p>Combine the Lorenz condition with charge continuity and verify that the retarded scalar and vector sources are mutually consistent.</p>",
   "other": {
    "A": "<p>This is the chapter's characteristic misconception. It removes a condition that the governing law or derivation requires.</p>",
    "B": "<p>The topic depends on at least one of those features, so declaring universal independence destroys the physical model.</p>",
@@ -92,7 +92,7 @@ Feynman.add('2-21', 'answers', {
  "MCQ-10": {
   "answer": "A",
   "page": 12,
-  "why": "<p>Gauge choice is a computational organization that preserves the physical fields while exposing causal propagation. This option answers the stated question and preserves the relevant causal direction, sign or phase convention, and domain.</p><span data-pending=\"2-21A-12-12\"></span><p>The Lorenz condition links the divergence of vector potential to the time derivative of scalar potential and yields separate sourced wave equations.</p>",
+  "why": "<p>Gauge choice is a computational organization that preserves the physical fields while exposing causal propagation. This option answers the stated question and preserves the relevant causal direction, sign or phase convention, and domain.</p><span class=\"fl-display\">\\nabla ^2\\phi -c^{-2}\\partial t^2\\phi =-\\frac{\\rho }{\\epsilon_0 },\\quad\\nabla ^2\\mathbf A-c^{-2}\\partial t^2\\mathbf A=-\\frac{\\mathbf J}{\\epsilon_0 c^2},\\quad\\nabla \\cdot \\mathbf A=-c^{-2}\\partial t\\phi</span><p>The Lorenz condition links the divergence of vector potential to the time derivative of scalar potential and yields separate sourced wave equations.</p>",
   "other": {
    "B": "<p>Symbol recognition is not a derivation and does not test direction, scaling, or validity.</p>",
    "C": "<p>The omitted restriction is part of the model; dropping it can change both the equation and the interpretation.</p>",
@@ -102,7 +102,7 @@ Feynman.add('2-21', 'answers', {
  "MCQ-11": {
   "answer": "C",
   "page": 13,
-  "why": "<p>The symbol psi may stand for scalar potential or one Cartesian component of vector potential, while s stands for its corresponding source. Linearity permits point responses to be added and separates mathematical propagation from the later physical interpretation. One Green function solves many electromagnetic source problems because the propagation operator is the same. This option answers the stated question and preserves the relevant causal direction, sign or phase convention, and domain.</p><span data-pending=\"2-21A-13-11\"></span><p>Substitute the units appropriate to scalar and vector potentials and confirm that the source term matches the wave operator.</p>",
+  "why": "<p>The symbol psi may stand for scalar potential or one Cartesian component of vector potential, while s stands for its corresponding source. Linearity permits point responses to be added and separates mathematical propagation from the later physical interpretation. One Green function solves many electromagnetic source problems because the propagation operator is the same. This option answers the stated question and preserves the relevant causal direction, sign or phase convention, and domain.</p><span class=\"fl-display\">\\nabla ^2\\psi -\\frac1{c^2}\\frac{\\partial ^2\\psi }{\\partial t^2}=-s</span><p>Substitute the units appropriate to scalar and vector potentials and confirm that the source term matches the wave operator.</p>",
   "other": {
    "A": "<p>This is the chapter's characteristic misconception. It removes a condition that the governing law or derivation requires.</p>",
    "B": "<p>The topic depends on at least one of those features, so declaring universal independence destroys the physical model.</p>",
@@ -112,7 +112,7 @@ Feynman.add('2-21', 'answers', {
  "MCQ-12": {
   "answer": "D",
   "page": 14,
-  "why": "<p>One Green function solves many electromagnetic source problems because the propagation operator is the same. This option answers the stated question and preserves the relevant causal direction, sign or phase convention, and domain.</p><span data-pending=\"2-21A-14-13\"></span><p>Each component reduces to a linear wave equation whose solution is a superposition of delayed point-source responses.</p>",
+  "why": "<p>One Green function solves many electromagnetic source problems because the propagation operator is the same. This option answers the stated question and preserves the relevant causal direction, sign or phase convention, and domain.</p><span class=\"fl-display\">\\nabla ^2\\psi -\\frac1{c^2}\\frac{\\partial ^2\\psi }{\\partial t^2}=-s</span><p>Each component reduces to a linear wave equation whose solution is a superposition of delayed point-source responses.</p>",
   "other": {
    "A": "<p>Symbol recognition is not a derivation and does not test direction, scaling, or validity.</p>",
    "B": "<p>The omitted restriction is part of the model; dropping it can change both the equation and the interpretation.</p>",
@@ -122,7 +122,7 @@ Feynman.add('2-21', 'answers', {
  "MCQ-13": {
   "answer": "D",
   "page": 14,
-  "why": "<p>Away from the origin, multiplying a spherically symmetric field by r reduces the three-dimensional wave equation to a one-dimensional equation. At the origin, the distributional identity for the Laplacian of one over four pi r fixes both the minus sign and the four-pi normalization for a point source S of t times the three-dimensional delta function. The argument carries causal delay, while the inverse radius spreads a fixed signal over growing spherical area. This option answers the stated question and preserves the relevant causal direction, sign or phase convention, and domain.</p><span data-pending=\"2-21A-15-11\"></span><p>At fixed retarded phase, verify that doubling radius halves amplitude and that the integrated quadratic flux can remain constant.</p>",
+  "why": "<p>Away from the origin, multiplying a spherically symmetric field by r reduces the three-dimensional wave equation to a one-dimensional equation. At the origin, the distributional identity for the Laplacian of one over four pi r fixes both the minus sign and the four-pi normalization for a point source S of t times the three-dimensional delta function. The argument carries causal delay, while the inverse radius spreads a fixed signal over growing spherical area. This option answers the stated question and preserves the relevant causal direction, sign or phase convention, and domain.</p><span class=\"fl-display\">\\left(\\nabla ^2-\\frac1{c^2}\\frac{\\partial ^2}{\\partial t^2}\\right)\\psi =-S(t)\\delta ^{(3)}(\\mathbf r),\\quad\\psi (\\mathbf r,t)=\\frac{S(t-r/c)}{4\\pi r}</span><p>At fixed retarded phase, verify that doubling radius halves amplitude and that the integrated quadratic flux can remain constant.</p>",
   "other": {
    "A": "<p>This is the chapter's characteristic misconception. It removes a condition that the governing law or derivation requires.</p>",
    "B": "<p>The topic depends on at least one of those features, so declaring universal independence destroys the physical model.</p>",
@@ -132,7 +132,7 @@ Feynman.add('2-21', 'answers', {
  "MCQ-14": {
   "answer": "D",
   "page": 15,
-  "why": "<p>The argument carries causal delay, while the inverse radius spreads a fixed signal over growing spherical area. This option answers the stated question and preserves the relevant causal direction, sign or phase convention, and domain.</p><span data-pending=\"2-21A-16-11\"></span><p>A localized point source produces an outgoing spherical response proportional to its retarded total strength divided by distance.</p>",
+  "why": "<p>The argument carries causal delay, while the inverse radius spreads a fixed signal over growing spherical area. This option answers the stated question and preserves the relevant causal direction, sign or phase convention, and domain.</p><span class=\"fl-display\">\\left(\\nabla ^2-\\frac1{c^2}\\frac{\\partial ^2}{\\partial t^2}\\right)\\psi =-S(t)\\delta ^{(3)}(\\mathbf r),\\quad\\psi (\\mathbf r,t)=\\frac{S(t-r/c)}{4\\pi r}</span><p>A localized point source produces an outgoing spherical response proportional to its retarded total strength divided by distance.</p>",
   "other": {
    "A": "<p>Symbol recognition is not a derivation and does not test direction, scaling, or validity.</p>",
    "B": "<p>The omitted restriction is part of the model; dropping it can change both the equation and the interpretation.</p>",
@@ -142,7 +142,7 @@ Feynman.add('2-21', 'answers', {
  "MCQ-15": {
   "answer": "D",
   "page": 16,
-  "why": "<p>Near the origin, a smooth retarded numerator approaches the instantaneous source strength and the field resembles a Coulomb potential. The ordinary derivative calculation excludes the singular point, where the Laplacian has a distributional contribution. An exterior homogeneous solution can still encode an interior source through singular behavior and flux. This option answers the stated question and preserves the relevant causal direction, sign or phase convention, and domain.</p><span data-pending=\"2-21A-16-12\"></span><p>Integrate the corresponding flux over a small enclosing sphere and verify a finite limit rather than zero.</p>",
+  "why": "<p>Near the origin, a smooth retarded numerator approaches the instantaneous source strength and the field resembles a Coulomb potential. The ordinary derivative calculation excludes the singular point, where the Laplacian has a distributional contribution. An exterior homogeneous solution can still encode an interior source through singular behavior and flux. This option answers the stated question and preserves the relevant causal direction, sign or phase convention, and domain.</p><span class=\"fl-display\">4\\pi r\\psi (\\mathbf r,t)\\to S(t)\\quad\\text{as }r\\to0</span><p>Integrate the corresponding flux over a small enclosing sphere and verify a finite limit rather than zero.</p>",
   "other": {
    "A": "<p>This is the chapter's characteristic misconception. It removes a condition that the governing law or derivation requires.</p>",
    "B": "<p>The topic depends on at least one of those features, so declaring universal independence destroys the physical model.</p>",
@@ -152,7 +152,7 @@ Feynman.add('2-21', 'answers', {
  "MCQ-16": {
   "answer": "C",
   "page": 17,
-  "why": "<p>An exterior homogeneous solution can still encode an interior source through singular behavior and flux. This option answers the stated question and preserves the relevant causal direction, sign or phase convention, and domain.</p><span data-pending=\"2-21A-17-14\"></span><p>The outgoing spherical form solves the homogeneous equation only for positive radius; its singular origin carries the point source.</p>",
+  "why": "<p>An exterior homogeneous solution can still encode an interior source through singular behavior and flux. This option answers the stated question and preserves the relevant causal direction, sign or phase convention, and domain.</p><span class=\"fl-display\">4\\pi r\\psi (\\mathbf r,t)\\to S(t)\\quad\\text{as }r\\to0</span><p>The outgoing spherical form solves the homogeneous equation only for positive radius; its singular origin carries the point source.</p>",
   "other": {
    "A": "<p>Symbol recognition is not a derivation and does not test direction, scaling, or validity.</p>",
    "B": "<p>The omitted restriction is part of the model; dropping it can change both the equation and the interpretation.</p>",
@@ -162,7 +162,7 @@ Feynman.add('2-21', 'answers', {
  "MCQ-17": {
   "answer": "B",
   "page": 17,
-  "why": "<p>Partition the source into small volume elements. Linearity makes the field of the sum equal the sum of their fields, but each element has a different distance to the observer and therefore a different emission time. The continuum limit is the retarded source integral. The observation event receives a coherent history-weighted sum over the entire source, not a snapshot taken at one universal earlier time. This option answers the stated question and preserves the relevant causal direction, sign or phase convention, and domain.</p><span data-pending=\"2-21A-18-12\"></span><p>For a source much smaller than its distance, expand distances and delays and identify when a common far-zone delay is justified.</p>",
+  "why": "<p>Partition the source into small volume elements. Linearity makes the field of the sum equal the sum of their fields, but each element has a different distance to the observer and therefore a different emission time. The continuum limit is the retarded source integral. The observation event receives a coherent history-weighted sum over the entire source, not a snapshot taken at one universal earlier time. This option answers the stated question and preserves the relevant causal direction, sign or phase convention, and domain.</p><span class=\"fl-display\">\\psi (1,t)=\\int\\frac{s(2,t-r_{12}/c)}{4\\pi r_{12}}\\,dV_2</span><p>For a source much smaller than its distance, expand distances and delays and identify when a common far-zone delay is justified.</p>",
   "other": {
    "A": "<p>This is the chapter's characteristic misconception. It removes a condition that the governing law or derivation requires.</p>",
    "C": "<p>The topic depends on at least one of those features, so declaring universal independence destroys the physical model.</p>",
@@ -172,7 +172,7 @@ Feynman.add('2-21', 'answers', {
  "MCQ-18": {
   "answer": "A",
   "page": 18,
-  "why": "<p>The observation event receives a coherent history-weighted sum over the entire source, not a snapshot taken at one universal earlier time. This option answers the stated question and preserves the relevant causal direction, sign or phase convention, and domain.</p><span data-pending=\"2-21A-19-12\"></span><p>Integrate each source element divided by its distance and evaluated at its own retarded time.</p>",
+  "why": "<p>The observation event receives a coherent history-weighted sum over the entire source, not a snapshot taken at one universal earlier time. This option answers the stated question and preserves the relevant causal direction, sign or phase convention, and domain.</p><span class=\"fl-display\">\\psi (1,t)=\\int\\frac{s(2,t-r_{12}/c)}{4\\pi r_{12}}\\,dV_2</span><p>Integrate each source element divided by its distance and evaluated at its own retarded time.</p>",
   "other": {
    "B": "<p>Symbol recognition is not a derivation and does not test direction, scaling, or validity.</p>",
    "C": "<p>The omitted restriction is part of the model; dropping it can change both the equation and the interpretation.</p>",
@@ -182,7 +182,7 @@ Feynman.add('2-21', 'answers', {
  "MCQ-19": {
   "answer": "B",
   "page": 19,
-  "why": "<p>Apply the generic Green-function result with source density rho divided by epsilon naught. Both spatial support and time dependence matter, and differentiating the potential later requires differentiating through the retarded argument. The expression resembles Coulomb's potential but contains causal history; it is not simply the static answer with one global delay. This option answers the stated question and preserves the relevant causal direction, sign or phase convention, and domain.</p><span data-pending=\"2-21A-20-10\"></span><p>Take the static limit and confirm recovery of the ordinary Coulomb potential for a fixed charge distribution.</p>",
+  "why": "<p>Apply the generic Green-function result with source density rho divided by epsilon naught. Both spatial support and time dependence matter, and differentiating the potential later requires differentiating through the retarded argument. The expression resembles Coulomb's potential but contains causal history; it is not simply the static answer with one global delay. This option answers the stated question and preserves the relevant causal direction, sign or phase convention, and domain.</p><span class=\"fl-display\">\\phi (1,t)=\\frac1{4\\pi\\epsilon_0}\\int\\frac{\\rho (2,t-r_{12}/c)}{r_{12}}\\,dV_2</span><p>Take the static limit and confirm recovery of the ordinary Coulomb potential for a fixed charge distribution.</p>",
   "other": {
    "A": "<p>This is the chapter's characteristic misconception. It removes a condition that the governing law or derivation requires.</p>",
    "C": "<p>The topic depends on at least one of those features, so declaring universal independence destroys the physical model.</p>",
@@ -192,7 +192,7 @@ Feynman.add('2-21', 'answers', {
  "MCQ-20": {
   "answer": "D",
   "page": 20,
-  "why": "<p>The expression resembles Coulomb's potential but contains causal history; it is not simply the static answer with one global delay. This option answers the stated question and preserves the relevant causal direction, sign or phase convention, and domain.</p><span data-pending=\"2-21A-20-11\"></span><p>The scalar potential is the inverse-distance integral of charge density evaluated at the element-specific retarded time.</p>",
+  "why": "<p>The expression resembles Coulomb's potential but contains causal history; it is not simply the static answer with one global delay. This option answers the stated question and preserves the relevant causal direction, sign or phase convention, and domain.</p><span class=\"fl-display\">\\phi (1,t)=\\frac1{4\\pi\\epsilon_0}\\int\\frac{\\rho (2,t-r_{12}/c)}{r_{12}}\\,dV_2</span><p>The scalar potential is the inverse-distance integral of charge density evaluated at the element-specific retarded time.</p>",
   "other": {
    "A": "<p>Symbol recognition is not a derivation and does not test direction, scaling, or validity.</p>",
    "B": "<p>The omitted restriction is part of the model; dropping it can change both the equation and the interpretation.</p>",
@@ -202,7 +202,7 @@ Feynman.add('2-21', 'answers', {
  "MCQ-21": {
   "answer": "C",
   "page": 21,
-  "why": "<p>Each Cartesian current component drives the same wave operator. The vector direction records current orientation, and spatial or temporal derivatives of the retarded integral generate magnetic and inductive electric fields. Current density, whether steady or changing, is the direct source of vector potential; its curl and time derivative participate in the observable fields. This option answers the stated question and preserves the relevant causal direction, sign or phase convention, and domain.</p><span data-pending=\"2-21A-21-12\"></span><p>For a steady current, remove time dependence and confirm agreement with the magnetostatic vector-potential integral.</p>",
+  "why": "<p>Each Cartesian current component drives the same wave operator. The vector direction records current orientation, and spatial or temporal derivatives of the retarded integral generate magnetic and inductive electric fields. Current density, whether steady or changing, is the direct source of vector potential; its curl and time derivative participate in the observable fields. This option answers the stated question and preserves the relevant causal direction, sign or phase convention, and domain.</p><span class=\"fl-display\">\\mathbf A(1,t)=\\frac1{4\\pi\\epsilon_0c^2}\\int\\frac{\\mathbf J(2,t-r_{12}/c)}{r_{12}}\\,dV_2</span><p>For a steady current, remove time dependence and confirm agreement with the magnetostatic vector-potential integral.</p>",
   "other": {
    "A": "<p>This is the chapter's characteristic misconception. It removes a condition that the governing law or derivation requires.</p>",
    "B": "<p>The topic depends on at least one of those features, so declaring universal independence destroys the physical model.</p>",
@@ -212,7 +212,7 @@ Feynman.add('2-21', 'answers', {
  "MCQ-22": {
   "answer": "B",
   "page": 21,
-  "why": "<p>Current density, whether steady or changing, is the direct source of vector potential; its curl and time derivative participate in the observable fields. This option answers the stated question and preserves the relevant causal direction, sign or phase convention, and domain.</p><span data-pending=\"2-21A-22-12\"></span><p>The vector potential is the inverse-distance integral of retarded current density divided by epsilon naught c squared.</p>",
+  "why": "<p>Current density, whether steady or changing, is the direct source of vector potential; its curl and time derivative participate in the observable fields. This option answers the stated question and preserves the relevant causal direction, sign or phase convention, and domain.</p><span class=\"fl-display\">\\mathbf A(1,t)=\\frac1{4\\pi\\epsilon_0c^2}\\int\\frac{\\mathbf J(2,t-r_{12}/c)}{r_{12}}\\,dV_2</span><p>The vector potential is the inverse-distance integral of retarded current density divided by epsilon naught c squared.</p>",
   "other": {
    "A": "<p>Symbol recognition is not a derivation and does not test direction, scaling, or validity.</p>",
    "C": "<p>The omitted restriction is part of the model; dropping it can change both the equation and the interpretation.</p>",
@@ -222,7 +222,7 @@ Feynman.add('2-21', 'answers', {
  "MCQ-23": {
   "answer": "C",
   "page": 22,
-  "why": "<p>A potential may have an overall inverse-distance form, but its numerator oscillates in space because the source time changes with distance. Differentiating the denominator gives one-over-distance-squared terms, while differentiating the numerator through retarded time preserves one-over-distance scaling. Radiation appears through the chain rule: temporal source variation becomes spatial wave variation after propagation. This option answers the stated question and preserves the relevant causal direction, sign or phase convention, and domain.</p><span data-pending=\"2-21A-23-11\"></span><p>Differentiate a sample function f of t minus r over c divided by r and exhibit both radial powers.</p>",
+  "why": "<p>A potential may have an overall inverse-distance form, but its numerator oscillates in space because the source time changes with distance. Differentiating the denominator gives one-over-distance-squared terms, while differentiating the numerator through retarded time preserves one-over-distance scaling. Radiation appears through the chain rule: temporal source variation becomes spatial wave variation after propagation. This option answers the stated question and preserves the relevant causal direction, sign or phase convention, and domain.</p><span class=\"fl-display\">\\frac{\\partial t_r}{\\partial r}=-\\frac1c</span><p>Differentiate a sample function f of t minus r over c divided by r and exhibit both radial powers.</p>",
   "other": {
    "A": "<p>This is the chapter's characteristic misconception. It removes a condition that the governing law or derivation requires.</p>",
    "B": "<p>The topic depends on at least one of those features, so declaring universal independence destroys the physical model.</p>",
@@ -232,7 +232,7 @@ Feynman.add('2-21', 'answers', {
  "MCQ-24": {
   "answer": "B",
   "page": 23,
-  "why": "<p>Radiation appears through the chain rule: temporal source variation becomes spatial wave variation after propagation. This option answers the stated question and preserves the relevant causal direction, sign or phase convention, and domain.</p><span data-pending=\"2-21A-24-10\"></span><p>Gradients of retarded potentials act on both inverse distance and the delayed source argument, producing near and radiation contributions.</p>",
+  "why": "<p>Radiation appears through the chain rule: temporal source variation becomes spatial wave variation after propagation. This option answers the stated question and preserves the relevant causal direction, sign or phase convention, and domain.</p><span class=\"fl-display\">\\frac{\\partial t_r}{\\partial r}=-\\frac1c</span><p>Gradients of retarded potentials act on both inverse distance and the delayed source argument, producing near and radiation contributions.</p>",
   "other": {
    "A": "<p>Symbol recognition is not a derivation and does not test direction, scaling, or validity.</p>",
    "C": "<p>The omitted restriction is part of the model; dropping it can change both the equation and the interpretation.</p>",
@@ -242,7 +242,7 @@ Feynman.add('2-21', 'answers', {
  "MCQ-25": {
   "answer": "B",
   "page": 24,
-  "why": "<p>Start with dipole moment as the integral of position times charge density. Differentiate in time, use charge continuity, integrate by parts, and discard a surface term because the source is localized. The remaining volume integral is current density. The relation converts a complicated current distribution into its leading electric-dipole source strength. This option answers the stated question and preserves the relevant causal direction, sign or phase convention, and domain.</p><span data-pending=\"2-21A-25-10\"></span><p>Check units: current density times volume and dipole moment per time both have charge times velocity units.</p>",
+  "why": "<p>Start with dipole moment as the integral of position times charge density. Differentiate in time, use charge continuity, integrate by parts, and discard a surface term because the source is localized. The remaining volume integral is current density. The relation converts a complicated current distribution into its leading electric-dipole source strength. This option answers the stated question and preserves the relevant causal direction, sign or phase convention, and domain.</p><span class=\"fl-display\">\\int \\mathbf J\\,dV=\\frac{d\\mathbf p}{dt}</span><p>Check units: current density times volume and dipole moment per time both have charge times velocity units.</p>",
   "other": {
    "A": "<p>This is the chapter's characteristic misconception. It removes a condition that the governing law or derivation requires.</p>",
    "C": "<p>The topic depends on at least one of those features, so declaring universal independence destroys the physical model.</p>",
@@ -252,7 +252,7 @@ Feynman.add('2-21', 'answers', {
  "MCQ-26": {
   "answer": "A",
   "page": 25,
-  "why": "<p>The relation converts a complicated current distribution into its leading electric-dipole source strength. This option answers the stated question and preserves the relevant causal direction, sign or phase convention, and domain.</p><span data-pending=\"2-21A-25-11\"></span><p>For a localized source, the volume integral of current density equals the time derivative of electric dipole moment.</p>",
+  "why": "<p>The relation converts a complicated current distribution into its leading electric-dipole source strength. This option answers the stated question and preserves the relevant causal direction, sign or phase convention, and domain.</p><span class=\"fl-display\">\\int \\mathbf J\\,dV=\\frac{d\\mathbf p}{dt}</span><p>For a localized source, the volume integral of current density equals the time derivative of electric dipole moment.</p>",
   "other": {
    "B": "<p>Symbol recognition is not a derivation and does not test direction, scaling, or validity.</p>",
    "C": "<p>The omitted restriction is part of the model; dropping it can change both the equation and the interpretation.</p>",
@@ -262,7 +262,7 @@ Feynman.add('2-21', 'answers', {
  "MCQ-27": {
   "answer": "C",
   "page": 26,
-  "why": "<p>Across a sufficiently small source, replace the denominator and delay in the current integral by their values at the source center. The remaining current integral becomes the dipole derivative and gives A. The scalar potential cannot be found by simply pulling out the inverse distance, because the neutral source has zero total charge; retaining the next delay order, or using the Lorenz condition, gives the corrected dipole p star and phi. The vector potential retains the radial phase variation responsible for radiation. The scalar potential combines with its time derivative so that the close electric field approaches the instantaneous electrostatic dipole field even though its ingredients are retarded. This option answers the stated question and preserves the relevant causal direction, sign or phase convention, and domain.</p><span data-pending=\"2-21A-26-11\"></span><p>Take the static limit: A vanishes, p star becomes p, and phi reduces to the electrostatic dipole potential.</p>",
+  "why": "<p>Across a sufficiently small source, replace the denominator and delay in the current integral by their values at the source center. The remaining current integral becomes the dipole derivative and gives A. The scalar potential cannot be found by simply pulling out the inverse distance, because the neutral source has zero total charge; retaining the next delay order, or using the Lorenz condition, gives the corrected dipole p star and phi. The vector potential retains the radial phase variation responsible for radiation. The scalar potential combines with its time derivative so that the close electric field approaches the instantaneous electrostatic dipole field even though its ingredients are retarded. This option answers the stated question and preserves the relevant causal direction, sign or phase convention, and domain.</p><span class=\"fl-display\">\\mathbf A(\\mathbf r,t)=\\frac{\\dot{\\mathbf p}(t-r/c)}{4\\pi\\epsilon_0c^2r},\\quad\\mathbf p_*=[\\mathbf p+\\frac rc\\dot{\\mathbf p}]_{t-r/c},\\quad\\phi (\\mathbf r,t)=\\frac{\\mathbf p_*\\cdot \\mathbf r}{4\\pi\\epsilon_0r^3}</span><p>Take the static limit: A vanishes, p star becomes p, and phi reduces to the electrostatic dipole potential.</p>",
   "other": {
    "A": "<p>This is the chapter's characteristic misconception. It removes a condition that the governing law or derivation requires.</p>",
    "B": "<p>The topic depends on at least one of those features, so declaring universal independence destroys the physical model.</p>",
@@ -272,7 +272,7 @@ Feynman.add('2-21', 'answers', {
  "MCQ-28": {
   "answer": "D",
   "page": 27,
-  "why": "<p>The vector potential retains the radial phase variation responsible for radiation. The scalar potential combines with its time derivative so that the close electric field approaches the instantaneous electrostatic dipole field even though its ingredients are retarded. This option answers the stated question and preserves the relevant causal direction, sign or phase convention, and domain.</p><span data-pending=\"2-21A-27-12\"></span><p>A compact nonrelativistic dipole has vector potential proportional to its retarded dipole derivative divided by distance, while the Lorenz condition fixes a scalar potential containing the retardation-corrected dipole moment.</p>",
+  "why": "<p>The vector potential retains the radial phase variation responsible for radiation. The scalar potential combines with its time derivative so that the close electric field approaches the instantaneous electrostatic dipole field even though its ingredients are retarded. This option answers the stated question and preserves the relevant causal direction, sign or phase convention, and domain.</p><span class=\"fl-display\">\\mathbf A(\\mathbf r,t)=\\frac{\\dot{\\mathbf p}(t-r/c)}{4\\pi\\epsilon_0c^2r},\\quad\\mathbf p_*=[\\mathbf p+\\frac rc\\dot{\\mathbf p}]_{t-r/c},\\quad\\phi (\\mathbf r,t)=\\frac{\\mathbf p_*\\cdot \\mathbf r}{4\\pi\\epsilon_0r^3}</span><p>A compact nonrelativistic dipole has vector potential proportional to its retarded dipole derivative divided by distance, while the Lorenz condition fixes a scalar potential containing the retardation-corrected dipole moment.</p>",
   "other": {
    "A": "<p>Symbol recognition is not a derivation and does not test direction, scaling, or validity.</p>",
    "B": "<p>The omitted restriction is part of the model; dropping it can change both the equation and the interpretation.</p>",
@@ -282,7 +282,7 @@ Feynman.add('2-21', 'answers', {
  "MCQ-29": {
   "answer": "A",
   "page": 27,
-  "why": "<p>Spatial differentiation of the scalar and vector potentials produces the displayed hierarchy. The dipole-moment term is quasi-electrostatic and scales as inverse radius cubed, the dipole-current term is the inverse-square induction field, and the double-cross acceleration term is transverse radiation with inverse-distance amplitude. In the near zone, Taylor expansion of the first two retarded terms cancels the first-order delay and recovers the instantaneous electrostatic dipole field. A single source can look capacitor-like nearby and wave-like far away; zone language describes dominance, not separate laws. This option answers the stated question and preserves the relevant causal direction, sign or phase convention, and domain.</p><span data-pending=\"2-21A-28-12\"></span><p>Compare each term at r much smaller than, comparable with, and much larger than c over angular frequency.</p>",
+  "why": "<p>Spatial differentiation of the scalar and vector potentials produces the displayed hierarchy. The dipole-moment term is quasi-electrostatic and scales as inverse radius cubed, the dipole-current term is the inverse-square induction field, and the double-cross acceleration term is transverse radiation with inverse-distance amplitude. In the near zone, Taylor expansion of the first two retarded terms cancels the first-order delay and recovers the instantaneous electrostatic dipole field. A single source can look capacitor-like nearby and wave-like far away; zone language describes dominance, not separate laws. This option answers the stated question and preserves the relevant causal direction, sign or phase convention, and domain.</p><span class=\"fl-display\">\\mathbf E=\\frac1{4\\pi\\epsilon_0}\\Biggl[\\frac{3\\mathbf n(\\mathbf n\\cdot \\mathbf p)-\\mathbf p}{r^3}+\\frac{3\\mathbf n(\\mathbf n\\cdot \\dot{\\mathbf p})-\\dot{\\mathbf p}}{cr^2}+\\frac{\\mathbf n\\times(\\mathbf n\\times\\ddot{\\mathbf p})}{c^2r}\\Biggr]_{t-r/c}</span><p>Compare each term at r much smaller than, comparable with, and much larger than c over angular frequency.</p>",
   "other": {
    "B": "<p>This is the chapter's characteristic misconception. It removes a condition that the governing law or derivation requires.</p>",
    "C": "<p>The topic depends on at least one of those features, so declaring universal independence destroys the physical model.</p>",
@@ -292,7 +292,7 @@ Feynman.add('2-21', 'answers', {
  "MCQ-30": {
   "answer": "D",
   "page": 28,
-  "why": "<p>A single source can look capacitor-like nearby and wave-like far away; zone language describes dominance, not separate laws. This option answers the stated question and preserves the relevant causal direction, sign or phase convention, and domain.</p><span data-pending=\"2-21A-29-12\"></span><p>Dipole electric fields contain terms scaling as one over radius cubed, one over radius squared, and one over radius, associated with near, induction, and radiation behavior.</p>",
+  "why": "<p>A single source can look capacitor-like nearby and wave-like far away; zone language describes dominance, not separate laws. This option answers the stated question and preserves the relevant causal direction, sign or phase convention, and domain.</p><span class=\"fl-display\">\\mathbf E=\\frac1{4\\pi\\epsilon_0}\\Biggl[\\frac{3\\mathbf n(\\mathbf n\\cdot \\mathbf p)-\\mathbf p}{r^3}+\\frac{3\\mathbf n(\\mathbf n\\cdot \\dot{\\mathbf p})-\\dot{\\mathbf p}}{cr^2}+\\frac{\\mathbf n\\times(\\mathbf n\\times\\ddot{\\mathbf p})}{c^2r}\\Biggr]_{t-r/c}</span><p>Dipole electric fields contain terms scaling as one over radius cubed, one over radius squared, and one over radius, associated with near, induction, and radiation behavior.</p>",
   "other": {
    "A": "<p>Symbol recognition is not a derivation and does not test direction, scaling, or validity.</p>",
    "B": "<p>The omitted restriction is part of the model; dropping it can change both the equation and the interpretation.</p>",
@@ -302,7 +302,7 @@ Feynman.add('2-21', 'answers', {
  "MCQ-31": {
   "answer": "A",
   "page": 29,
-  "why": "<p>The curl differentiates both one over radius and the delayed dipole derivative. The first contribution resembles the Biot-Savart field of instantaneous current after near-zone cancellation; the second is proportional to dipole acceleration and falls as one over radius. The cross product forces magnetic field around the dipole-motion axis and perpendicular to the radial direction. This option answers the stated question and preserves the relevant causal direction, sign or phase convention, and domain.</p><span data-pending=\"2-21A-30-10\"></span><p>Expand the retarded dipole derivative for small r and show cancellation of the first-order delay by the acceleration correction.</p>",
+  "why": "<p>The curl differentiates both one over radius and the delayed dipole derivative. The first contribution resembles the Biot-Savart field of instantaneous current after near-zone cancellation; the second is proportional to dipole acceleration and falls as one over radius. The cross product forces magnetic field around the dipole-motion axis and perpendicular to the radial direction. This option answers the stated question and preserves the relevant causal direction, sign or phase convention, and domain.</p><span class=\"fl-display\">\\mathbf B=\\frac{[\\dot{\\mathbf p}+(r/c)\\ddot{\\mathbf p}]_{t-r/c}\\times\\mathbf r}{4\\pi\\epsilon_0c^2r^3}</span><p>Expand the retarded dipole derivative for small r and show cancellation of the first-order delay by the acceleration correction.</p>",
   "other": {
    "B": "<p>This is the chapter's characteristic misconception. It removes a condition that the governing law or derivation requires.</p>",
    "C": "<p>The topic depends on at least one of those features, so declaring universal independence destroys the physical model.</p>",
@@ -312,7 +312,7 @@ Feynman.add('2-21', 'answers', {
  "MCQ-32": {
   "answer": "B",
   "page": 30,
-  "why": "<p>The cross product forces magnetic field around the dipole-motion axis and perpendicular to the radial direction. This option answers the stated question and preserves the relevant causal direction, sign or phase convention, and domain.</p><span data-pending=\"2-21A-30-11\"></span><p>Curling the dipole vector potential yields an induction term from inverse-distance geometry and a radiation term from retarded-time variation.</p>",
+  "why": "<p>The cross product forces magnetic field around the dipole-motion axis and perpendicular to the radial direction. This option answers the stated question and preserves the relevant causal direction, sign or phase convention, and domain.</p><span class=\"fl-display\">\\mathbf B=\\frac{[\\dot{\\mathbf p}+(r/c)\\ddot{\\mathbf p}]_{t-r/c}\\times\\mathbf r}{4\\pi\\epsilon_0c^2r^3}</span><p>Curling the dipole vector potential yields an induction term from inverse-distance geometry and a radiation term from retarded-time variation.</p>",
   "other": {
    "A": "<p>Symbol recognition is not a derivation and does not test direction, scaling, or validity.</p>",
    "C": "<p>The omitted restriction is part of the model; dropping it can change both the equation and the interpretation.</p>",
@@ -322,7 +322,7 @@ Feynman.add('2-21', 'answers', {
  "MCQ-33": {
   "answer": "D",
   "page": 31,
-  "why": "<p>The double cross product removes the radial acceleration component. At fixed direction the numerator contains two powers of r, leaving one-over-radius amplitude. Electric, magnetic, and radial directions form a mutually perpendicular triad. Dipole radiation has sine angular amplitude and sine-squared intensity, with no leading radiation on the dipole axis. This option answers the stated question and preserves the relevant causal direction, sign or phase convention, and domain.</p><span data-pending=\"2-21A-31-10\"></span><p>Evaluate the double cross product on axis and broadside, and verify electric-to-magnetic magnitude ratio c.</p>",
+  "why": "<p>The double cross product removes the radial acceleration component. At fixed direction the numerator contains two powers of r, leaving one-over-radius amplitude. Electric, magnetic, and radial directions form a mutually perpendicular triad. Dipole radiation has sine angular amplitude and sine-squared intensity, with no leading radiation on the dipole axis. This option answers the stated question and preserves the relevant causal direction, sign or phase convention, and domain.</p><span class=\"fl-display\">\\mathbf E_{\\mathrm{rad}}=\\frac{[\\ddot{\\mathbf p}(t-r/c)\\times\\mathbf r]\\times\\mathbf r}{4\\pi\\epsilon_0c^2r^3}</span><p>Evaluate the double cross product on axis and broadside, and verify electric-to-magnetic magnitude ratio c.</p>",
   "other": {
    "A": "<p>This is the chapter's characteristic misconception. It removes a condition that the governing law or derivation requires.</p>",
    "B": "<p>The topic depends on at least one of those features, so declaring universal independence destroys the physical model.</p>",
@@ -332,7 +332,7 @@ Feynman.add('2-21', 'answers', {
  "MCQ-34": {
   "answer": "B",
   "page": 32,
-  "why": "<p>Dipole radiation has sine angular amplitude and sine-squared intensity, with no leading radiation on the dipole axis. This option answers the stated question and preserves the relevant causal direction, sign or phase convention, and domain.</p><span data-pending=\"2-21A-32-13\"></span><p>The far electric field is proportional to the double-cross component n cross n cross retarded dipole acceleration, is transverse to n, and obeys the traveling-wave relation with the magnetic field.</p>",
+  "why": "<p>Dipole radiation has sine angular amplitude and sine-squared intensity, with no leading radiation on the dipole axis. This option answers the stated question and preserves the relevant causal direction, sign or phase convention, and domain.</p><span class=\"fl-display\">\\mathbf E_{\\mathrm{rad}}=\\frac{[\\ddot{\\mathbf p}(t-r/c)\\times\\mathbf r]\\times\\mathbf r}{4\\pi\\epsilon_0c^2r^3}</span><p>The far electric field is proportional to the double-cross component n cross n cross retarded dipole acceleration, is transverse to n, and obeys the traveling-wave relation with the magnetic field.</p>",
   "other": {
    "A": "<p>Symbol recognition is not a derivation and does not test direction, scaling, or validity.</p>",
    "C": "<p>The omitted restriction is part of the model; dropping it can change both the equation and the interpretation.</p>",
@@ -342,7 +342,7 @@ Feynman.add('2-21', 'answers', {
  "MCQ-35": {
   "answer": "C",
   "page": 32,
-  "why": "<p>Each spatial element in the potential integral is evaluated at a slightly different time. Differentiating the implicit light-cone relation at a fixed observation point shows that a source-time interval maps to an observation-time interval multiplied by kappa. If the charge moves toward the observer, n dot beta is positive, kappa is smaller than one, and more retarded slices intersect the distribution than a simultaneous snapshot would suggest. The integral samples a tilted sheet through spacetime, not the charge contained on one ordinary time slice. This option answers the stated question and preserves the relevant causal direction, sign or phase convention, and domain.</p><span data-pending=\"2-21A-33-12\"></span><p>For motion directly toward the observer, derive the sampled-length ratio as one divided by one minus speed over c.</p>",
+  "why": "<p>Each spatial element in the potential integral is evaluated at a slightly different time. Differentiating the implicit light-cone relation at a fixed observation point shows that a source-time interval maps to an observation-time interval multiplied by kappa. If the charge moves toward the observer, n dot beta is positive, kappa is smaller than one, and more retarded slices intersect the distribution than a simultaneous snapshot would suggest. The integral samples a tilted sheet through spacetime, not the charge contained on one ordinary time slice. This option answers the stated question and preserves the relevant causal direction, sign or phase convention, and domain.</p><span class=\"fl-display\">t=t_r+\\frac{R(t_r)}c,\\quad\\frac{dt}{dt_r}=1-\\mathbf n\\cdot \\boldsymbol\\beta =\\kappa,\\quad\\frac{dt_r}{dt}=\\frac1\\kappa</span><p>For motion directly toward the observer, derive the sampled-length ratio as one divided by one minus speed over c.</p>",
   "other": {
    "A": "<p>This is the chapter's characteristic misconception. It removes a condition that the governing law or derivation requires.</p>",
    "B": "<p>The topic depends on at least one of those features, so declaring universal independence destroys the physical model.</p>",
@@ -352,7 +352,7 @@ Feynman.add('2-21', 'answers', {
  "MCQ-36": {
   "answer": "C",
   "page": 33,
-  "why": "<p>The integral samples a tilted sheet through spacetime, not the charge contained on one ordinary time slice. This option answers the stated question and preserves the relevant causal direction, sign or phase convention, and domain.</p><span data-pending=\"2-21A-34-11\"></span><p>A moving charge crosses successive retarded integration slices, changing the effective sampled length and producing a velocity-dependent Jacobian.</p>",
+  "why": "<p>The integral samples a tilted sheet through spacetime, not the charge contained on one ordinary time slice. This option answers the stated question and preserves the relevant causal direction, sign or phase convention, and domain.</p><span class=\"fl-display\">t=t_r+\\frac{R(t_r)}c,\\quad\\frac{dt}{dt_r}=1-\\mathbf n\\cdot \\boldsymbol\\beta =\\kappa,\\quad\\frac{dt_r}{dt}=\\frac1\\kappa</span><p>A moving charge crosses successive retarded integration slices, changing the effective sampled length and producing a velocity-dependent Jacobian.</p>",
   "other": {
    "A": "<p>Symbol recognition is not a derivation and does not test direction, scaling, or validity.</p>",
    "B": "<p>The omitted restriction is part of the model; dropping it can change both the equation and the interpretation.</p>",
@@ -362,7 +362,7 @@ Feynman.add('2-21', 'answers', {
  "MCQ-37": {
   "answer": "B",
   "page": 34,
-  "why": "<p>Define n from retarded source position to observer and beta as source velocity divided by c. Transforming the delta-like source through the implicit retardation condition supplies the factor one over kappa. Approach motion has positive n dot beta, reduces kappa, compresses arrival-time intervals, and increases the potential factor one over kappa. Recession has negative n dot beta, increases kappa, and decreases that factor. This option answers the stated question and preserves the relevant causal direction, sign or phase convention, and domain.</p><span data-pending=\"2-21A-35-10\"></span><p>For transverse motion set the dot product to zero; for direct approach verify that kappa decreases but remains positive for subluminal speed.</p>",
+  "why": "<p>Define n from retarded source position to observer and beta as source velocity divided by c. Transforming the delta-like source through the implicit retardation condition supplies the factor one over kappa. Approach motion has positive n dot beta, reduces kappa, compresses arrival-time intervals, and increases the potential factor one over kappa. Recession has negative n dot beta, increases kappa, and decreases that factor. This option answers the stated question and preserves the relevant causal direction, sign or phase convention, and domain.</p><span class=\"fl-display\">\\kappa=1-\\mathbf n\\cdot \\boldsymbol\\beta</span><p>For transverse motion set the dot product to zero; for direct approach verify that kappa decreases but remains positive for subluminal speed.</p>",
   "other": {
    "A": "<p>This is the chapter's characteristic misconception. It removes a condition that the governing law or derivation requires.</p>",
    "C": "<p>The topic depends on at least one of those features, so declaring universal independence destroys the physical model.</p>",
@@ -372,7 +372,7 @@ Feynman.add('2-21', 'answers', {
  "MCQ-38": {
   "answer": "B",
   "page": 35,
-  "why": "<p>Approach motion has positive n dot beta, reduces kappa, compresses arrival-time intervals, and increases the potential factor one over kappa. Recession has negative n dot beta, increases kappa, and decreases that factor. This option answers the stated question and preserves the relevant causal direction, sign or phase convention, and domain.</p><span data-pending=\"2-21A-35-11\"></span><p>The point-source potential is enhanced or reduced by the inverse of one minus the retarded velocity component toward the observer divided by c.</p>",
+  "why": "<p>Approach motion has positive n dot beta, reduces kappa, compresses arrival-time intervals, and increases the potential factor one over kappa. Recession has negative n dot beta, increases kappa, and decreases that factor. This option answers the stated question and preserves the relevant causal direction, sign or phase convention, and domain.</p><span class=\"fl-display\">\\kappa=1-\\mathbf n\\cdot \\boldsymbol\\beta</span><p>The point-source potential is enhanced or reduced by the inverse of one minus the retarded velocity component toward the observer divided by c.</p>",
   "other": {
    "A": "<p>Symbol recognition is not a derivation and does not test direction, scaling, or validity.</p>",
    "C": "<p>The omitted restriction is part of the model; dropping it can change both the equation and the interpretation.</p>",
@@ -382,7 +382,7 @@ Feynman.add('2-21', 'answers', {
  "MCQ-39": {
   "answer": "D",
   "page": 36,
-  "why": "<p>Insert a moving point charge into the retarded charge-density integral and perform the delta-function or slice calculation carefully. The denominator combines geometric distance with the motion-dependent kappa factor. Both where the charge was and how it was moving when its influence left determine the potential now. This option answers the stated question and preserves the relevant causal direction, sign or phase convention, and domain.</p><span data-pending=\"2-21A-36-12\"></span><p>Set velocity to zero and recover the static Coulomb potential; check that direct approach reduces the denominator.</p>",
+  "why": "<p>Insert a moving point charge into the retarded charge-density integral and perform the delta-function or slice calculation carefully. The denominator combines geometric distance with the motion-dependent kappa factor. Both where the charge was and how it was moving when its influence left determine the potential now. This option answers the stated question and preserves the relevant causal direction, sign or phase convention, and domain.</p><span class=\"fl-display\">\\phi (\\mathbf r,t)=\\frac q{4\\pi\\epsilon_0[\\kappa R]_\\mathrm{ret}}</span><p>Set velocity to zero and recover the static Coulomb potential; check that direct approach reduces the denominator.</p>",
   "other": {
    "A": "<p>This is the chapter's characteristic misconception. It removes a condition that the governing law or derivation requires.</p>",
    "B": "<p>The topic depends on at least one of those features, so declaring universal independence destroys the physical model.</p>",
@@ -392,7 +392,7 @@ Feynman.add('2-21', 'answers', {
  "MCQ-40": {
   "answer": "A",
   "page": 36,
-  "why": "<p>Both where the charge was and how it was moving when its influence left determine the potential now. This option answers the stated question and preserves the relevant causal direction, sign or phase convention, and domain.</p><span data-pending=\"2-21A-37-12\"></span><p>The scalar potential is Coulomb-like at the retarded distance multiplied by the inverse retarded-time Jacobian.</p>",
+  "why": "<p>Both where the charge was and how it was moving when its influence left determine the potential now. This option answers the stated question and preserves the relevant causal direction, sign or phase convention, and domain.</p><span class=\"fl-display\">\\phi (\\mathbf r,t)=\\frac q{4\\pi\\epsilon_0[\\kappa R]_\\mathrm{ret}}</span><p>The scalar potential is Coulomb-like at the retarded distance multiplied by the inverse retarded-time Jacobian.</p>",
   "other": {
    "B": "<p>Symbol recognition is not a derivation and does not test direction, scaling, or validity.</p>",
    "C": "<p>The omitted restriction is part of the model; dropping it can change both the equation and the interpretation.</p>",
@@ -402,7 +402,7 @@ Feynman.add('2-21', 'answers', {
  "MCQ-41": {
   "answer": "D",
   "page": 37,
-  "why": "<p>The current density of a point charge is its velocity times charge density. Both retarded integrals acquire the same Jacobian and distance denominator, leaving a simple proportionality between potentials. Scalar and vector potentials form linked components of a relativistic potential structure rather than independent source responses. This option answers the stated question and preserves the relevant causal direction, sign or phase convention, and domain.</p><span data-pending=\"2-21A-38-12\"></span><p>Check that vector potential vanishes in the rest frame and has the correct units of scalar potential divided by speed.</p>",
+  "why": "<p>The current density of a point charge is its velocity times charge density. Both retarded integrals acquire the same Jacobian and distance denominator, leaving a simple proportionality between potentials. Scalar and vector potentials form linked components of a relativistic potential structure rather than independent source responses. This option answers the stated question and preserves the relevant causal direction, sign or phase convention, and domain.</p><span class=\"fl-display\">\\mathbf A(\\mathbf r,t)=\\frac{\\mathbf v_\\mathrm{ret}}{c^2}\\phi (\\mathbf r,t)=\\frac{q\\mathbf v_\\mathrm{ret}}{4\\pi\\epsilon_0c^2[\\kappa R]_\\mathrm{ret}}</span><p>Check that vector potential vanishes in the rest frame and has the correct units of scalar potential divided by speed.</p>",
   "other": {
    "A": "<p>This is the chapter's characteristic misconception. It removes a condition that the governing law or derivation requires.</p>",
    "B": "<p>The topic depends on at least one of those features, so declaring universal independence destroys the physical model.</p>",
@@ -412,7 +412,7 @@ Feynman.add('2-21', 'answers', {
  "MCQ-42": {
   "answer": "C",
   "page": 38,
-  "why": "<p>Scalar and vector potentials form linked components of a relativistic potential structure rather than independent source responses. This option answers the stated question and preserves the relevant causal direction, sign or phase convention, and domain.</p><span data-pending=\"2-21A-39-10\"></span><p>At the retarded event, vector potential equals velocity times scalar potential divided by c squared.</p>",
+  "why": "<p>Scalar and vector potentials form linked components of a relativistic potential structure rather than independent source responses. This option answers the stated question and preserves the relevant causal direction, sign or phase convention, and domain.</p><span class=\"fl-display\">\\mathbf A(\\mathbf r,t)=\\frac{\\mathbf v_\\mathrm{ret}}{c^2}\\phi (\\mathbf r,t)=\\frac{q\\mathbf v_\\mathrm{ret}}{4\\pi\\epsilon_0c^2[\\kappa R]_\\mathrm{ret}}</span><p>At the retarded event, vector potential equals velocity times scalar potential divided by c squared.</p>",
   "other": {
    "A": "<p>Symbol recognition is not a derivation and does not test direction, scaling, or validity.</p>",
    "B": "<p>The omitted restriction is part of the model; dropping it can change both the equation and the interpretation.</p>",
@@ -422,7 +422,7 @@ Feynman.add('2-21', 'answers', {
  "MCQ-43": {
   "answer": "B",
   "page": 39,
-  "why": "<p>Place the trajectory on the x axis and square the light-cone relation. Collecting terms in retarded time yields two algebraic roots; the earlier root is selected because the source event must lie on the observer's past light cone. Uniform motion makes the implicit causal geometry exactly solvable without discarding relativistic effects. This option answers the stated question and preserves the relevant causal direction, sign or phase convention, and domain.</p><span data-pending=\"2-21A-39-11\"></span><p>Insert the chosen root and verify both that it is earlier than t and that the unsquared distance equation is satisfied.</p>",
+  "why": "<p>Place the trajectory on the x axis and square the light-cone relation. Collecting terms in retarded time yields two algebraic roots; the earlier root is selected because the source event must lie on the observer's past light cone. Uniform motion makes the implicit causal geometry exactly solvable without discarding relativistic effects. This option answers the stated question and preserves the relevant causal direction, sign or phase convention, and domain.</p><span class=\"fl-display\">c^2(t-t_r)^2=(x-vt_r)^2+y^2+z^2</span><p>Insert the chosen root and verify both that it is earlier than t and that the unsquared distance equation is satisfied.</p>",
   "other": {
    "A": "<p>This is the chapter's characteristic misconception. It removes a condition that the governing law or derivation requires.</p>",
    "C": "<p>The topic depends on at least one of those features, so declaring universal independence destroys the physical model.</p>",
@@ -432,7 +432,7 @@ Feynman.add('2-21', 'answers', {
  "MCQ-44": {
   "answer": "B",
   "page": 40,
-  "why": "<p>Uniform motion makes the implicit causal geometry exactly solvable without discarding relativistic effects. This option answers the stated question and preserves the relevant causal direction, sign or phase convention, and domain.</p><span data-pending=\"2-21A-40-13\"></span><p>For constant velocity, the past-light-cone condition becomes a quadratic equation whose causal root determines the retarded event.</p>",
+  "why": "<p>Uniform motion makes the implicit causal geometry exactly solvable without discarding relativistic effects. This option answers the stated question and preserves the relevant causal direction, sign or phase convention, and domain.</p><span class=\"fl-display\">c^2(t-t_r)^2=(x-vt_r)^2+y^2+z^2</span><p>For constant velocity, the past-light-cone condition becomes a quadratic equation whose causal root determines the retarded event.</p>",
   "other": {
    "A": "<p>Symbol recognition is not a derivation and does not test direction, scaling, or validity.</p>",
    "C": "<p>The omitted restriction is part of the model; dropping it can change both the equation and the interpretation.</p>",
@@ -442,7 +442,7 @@ Feynman.add('2-21', 'answers', {
  "MCQ-45": {
   "answer": "B",
   "page": 40,
-  "why": "<p>Substitute the causal retarded root into the Liénard-Wiechert denominator. Retarded variables disappear in favor of present coordinates relative to the uniformly moving charge, but the resulting equipotential geometry is not spherical in the lab frame. Writing X as x minus vt and rho squared as y squared plus z squared gives a denominator equal to the square root of X squared plus rho squared over gamma squared. At equal present distance from the charge, the transverse potential exceeds the axial potential by gamma; the invariant charge does not make the laboratory potential spherical. This option answers the stated question and preserves the relevant causal direction, sign or phase convention, and domain.</p><span data-pending=\"2-21A-41-11\"></span><p>Set v to zero for Coulomb form. Then compare equal present distances on the motion axis and transverse to it and verify the transverse-to-axial potential ratio gamma.</p>",
+  "why": "<p>Substitute the causal retarded root into the Liénard-Wiechert denominator. Retarded variables disappear in favor of present coordinates relative to the uniformly moving charge, but the resulting equipotential geometry is not spherical in the lab frame. Writing X as x minus vt and rho squared as y squared plus z squared gives a denominator equal to the square root of X squared plus rho squared over gamma squared. At equal present distance from the charge, the transverse potential exceeds the axial potential by gamma; the invariant charge does not make the laboratory potential spherical. This option answers the stated question and preserves the relevant causal direction, sign or phase convention, and domain.</p><span class=\"fl-display\">\\beta =\\frac vc,\\quad\\gamma =\\frac1{\\sqrt{1-\\beta ^2}},\\quad\\phi =\\frac q{4\\pi\\epsilon_0\\sqrt{(x-vt)^2+(1-\\beta ^2)(y^2+z^2)}}</span><p>Set v to zero for Coulomb form. Then compare equal present distances on the motion axis and transverse to it and verify the transverse-to-axial potential ratio gamma.</p>",
   "other": {
    "A": "<p>This is the chapter's characteristic misconception. It removes a condition that the governing law or derivation requires.</p>",
    "C": "<p>The topic depends on at least one of those features, so declaring universal independence destroys the physical model.</p>",
@@ -452,7 +452,7 @@ Feynman.add('2-21', 'answers', {
  "MCQ-46": {
   "answer": "C",
   "page": 41,
-  "why": "<p>Writing X as x minus vt and rho squared as y squared plus z squared gives a denominator equal to the square root of X squared plus rho squared over gamma squared. At equal present distance from the charge, the transverse potential exceeds the axial potential by gamma; the invariant charge does not make the laboratory potential spherical. This option answers the stated question and preserves the relevant causal direction, sign or phase convention, and domain.</p><span data-pending=\"2-21A-42-11\"></span><p>The uniform-motion potential is anisotropic in laboratory coordinates and is the Lorentz transform of the spherical Coulomb potential in the charge's rest frame.</p>",
+  "why": "<p>Writing X as x minus vt and rho squared as y squared plus z squared gives a denominator equal to the square root of X squared plus rho squared over gamma squared. At equal present distance from the charge, the transverse potential exceeds the axial potential by gamma; the invariant charge does not make the laboratory potential spherical. This option answers the stated question and preserves the relevant causal direction, sign or phase convention, and domain.</p><span class=\"fl-display\">\\beta =\\frac vc,\\quad\\gamma =\\frac1{\\sqrt{1-\\beta ^2}},\\quad\\phi =\\frac q{4\\pi\\epsilon_0\\sqrt{(x-vt)^2+(1-\\beta ^2)(y^2+z^2)}}</span><p>The uniform-motion potential is anisotropic in laboratory coordinates and is the Lorentz transform of the spherical Coulomb potential in the charge's rest frame.</p>",
   "other": {
    "A": "<p>Symbol recognition is not a derivation and does not test direction, scaling, or validity.</p>",
    "B": "<p>The omitted restriction is part of the model; dropping it can change both the equation and the interpretation.</p>",
@@ -462,7 +462,7 @@ Feynman.add('2-21', 'answers', {
  "MCQ-47": {
   "answer": "A",
   "page": 42,
-  "why": "<p>For straight constant-velocity motion, retarded factors can be rewritten in terms of the present displacement R naught from the charge. The electric field points along that present displacement but is enhanced transversely and suppressed longitudinally relative to a Coulomb field at the same distance. The nonzero vector potential produces a magnetic field circulating about the motion axis. Both fields retain inverse-square amplitude; there is no separate inverse-distance radiation term. Magnetism can arise from viewing an electrostatic field in a moving frame. A local Poynting vector associated with the carried field does not by itself imply a nonzero radiated power through a sphere at infinity; for a point charge in inertial motion through vacuum, radiation requires acceleration. This option answers the stated question and preserves the relevant causal direction, sign or phase convention, and domain.</p><span data-pending=\"2-21A-43-11\"></span><p>Take the low-speed limit and recover the Coulomb field plus the magnetic field of a slowly moving charge. Also verify that the field has no inverse-distance term whose flux could remain finite at infinity.</p>",
+  "why": "<p>For straight constant-velocity motion, retarded factors can be rewritten in terms of the present displacement R naught from the charge. The electric field points along that present displacement but is enhanced transversely and suppressed longitudinally relative to a Coulomb field at the same distance. The nonzero vector potential produces a magnetic field circulating about the motion axis. Both fields retain inverse-square amplitude; there is no separate inverse-distance radiation term. Magnetism can arise from viewing an electrostatic field in a moving frame. A local Poynting vector associated with the carried field does not by itself imply a nonzero radiated power through a sphere at infinity; for a point charge in inertial motion through vacuum, radiation requires acceleration. This option answers the stated question and preserves the relevant causal direction, sign or phase convention, and domain.</p><span class=\"fl-display\">\\mathbf R_0=\\mathbf r-\\mathbf z(t),\\quad\\mathbf E=\\frac{q(1-\\beta ^2)\\mathbf R_0}{4\\pi\\epsilon_0[R_0^2-|\\boldsymbol\\beta \\times\\mathbf R_0|^2]^{3/2}},\\quad\\mathbf A=\\frac{\\mathbf v}{c^2}\\phi ,\\quad\\mathbf B=\\frac1{c^2}\\mathbf v\\times\\mathbf E</span><p>Take the low-speed limit and recover the Coulomb field plus the magnetic field of a slowly moving charge. Also verify that the field has no inverse-distance term whose flux could remain finite at infinity.</p>",
   "other": {
    "B": "<p>This is the chapter's characteristic misconception. It removes a condition that the governing law or derivation requires.</p>",
    "C": "<p>The topic depends on at least one of those features, so declaring universal independence destroys the physical model.</p>",
@@ -472,7 +472,7 @@ Feynman.add('2-21', 'answers', {
  "MCQ-48": {
   "answer": "B",
   "page": 43,
-  "why": "<p>Magnetism can arise from viewing an electrostatic field in a moving frame. A local Poynting vector associated with the carried field does not by itself imply a nonzero radiated power through a sphere at infinity; for a point charge in inertial motion through vacuum, radiation requires acceleration. This option answers the stated question and preserves the relevant causal direction, sign or phase convention, and domain.</p><span data-pending=\"2-21A-43-12\"></span><p>Uniform motion gives an anisotropic inverse-square velocity field and a magnetic field, but no independent inverse-distance acceleration field and therefore no radiation from eternal inertial motion in vacuum.</p>",
+  "why": "<p>Magnetism can arise from viewing an electrostatic field in a moving frame. A local Poynting vector associated with the carried field does not by itself imply a nonzero radiated power through a sphere at infinity; for a point charge in inertial motion through vacuum, radiation requires acceleration. This option answers the stated question and preserves the relevant causal direction, sign or phase convention, and domain.</p><span class=\"fl-display\">\\mathbf R_0=\\mathbf r-\\mathbf z(t),\\quad\\mathbf E=\\frac{q(1-\\beta ^2)\\mathbf R_0}{4\\pi\\epsilon_0[R_0^2-|\\boldsymbol\\beta \\times\\mathbf R_0|^2]^{3/2}},\\quad\\mathbf A=\\frac{\\mathbf v}{c^2}\\phi ,\\quad\\mathbf B=\\frac1{c^2}\\mathbf v\\times\\mathbf E</span><p>Uniform motion gives an anisotropic inverse-square velocity field and a magnetic field, but no independent inverse-distance acceleration field and therefore no radiation from eternal inertial motion in vacuum.</p>",
   "other": {
    "A": "<p>Symbol recognition is not a derivation and does not test direction, scaling, or validity.</p>",
    "C": "<p>The omitted restriction is part of the model; dropping it can change both the equation and the interpretation.</p>",
@@ -482,7 +482,7 @@ Feynman.add('2-21', 'answers', {
  "MCQ-49": {
   "answer": "A",
   "page": 44,
-  "why": "<p>Compare the moving potential with the Coulomb potential phi prime expressed in the charge's rest-frame coordinates. The rest-frame longitudinal coordinate is x prime equal to gamma times x minus vt, the transverse coordinates are unchanged, and boosting the rest-frame four-potential produces both the factor phi equals gamma phi prime and the laboratory vector potential. Relativistic kinematics is woven into Maxwell equations; electric and magnetic descriptions mix under changes of inertial frame. This option answers the stated question and preserves the relevant causal direction, sign or phase convention, and domain.</p><span data-pending=\"2-21A-44-11\"></span><p>Verify the low-speed limit and confirm that the interval-defining speed remains c.</p>",
+  "why": "<p>Compare the moving potential with the Coulomb potential phi prime expressed in the charge's rest-frame coordinates. The rest-frame longitudinal coordinate is x prime equal to gamma times x minus vt, the transverse coordinates are unchanged, and boosting the rest-frame four-potential produces both the factor phi equals gamma phi prime and the laboratory vector potential. Relativistic kinematics is woven into Maxwell equations; electric and magnetic descriptions mix under changes of inertial frame. This option answers the stated question and preserves the relevant causal direction, sign or phase convention, and domain.</p><span class=\"fl-display\">A^\\mu =\\left(\\frac\\phi  c,\\mathbf A\\right),\\quad x'=\\gamma (x-vt),\\quad\\phi =\\gamma \\phi ',\\quad A_x=\\frac v{c^2}\\phi</span><p>Verify the low-speed limit and confirm that the interval-defining speed remains c.</p>",
   "other": {
    "B": "<p>This is the chapter's characteristic misconception. It removes a condition that the governing law or derivation requires.</p>",
    "C": "<p>The topic depends on at least one of those features, so declaring universal independence destroys the physical model.</p>",
@@ -492,7 +492,7 @@ Feynman.add('2-21', 'answers', {
  "MCQ-50": {
   "answer": "A",
   "page": 45,
-  "why": "<p>Relativistic kinematics is woven into Maxwell equations; electric and magnetic descriptions mix under changes of inertial frame. This option answers the stated question and preserves the relevant causal direction, sign or phase convention, and domain.</p><span data-pending=\"2-21A-45-09\"></span><p>The coordinate combination and amplitude factor in the moving potential match the Lorentz transformation and identify scalar and vector potentials as a four-vector.</p>",
+  "why": "<p>Relativistic kinematics is woven into Maxwell equations; electric and magnetic descriptions mix under changes of inertial frame. This option answers the stated question and preserves the relevant causal direction, sign or phase convention, and domain.</p><span class=\"fl-display\">A^\\mu =\\left(\\frac\\phi  c,\\mathbf A\\right),\\quad x'=\\gamma (x-vt),\\quad\\phi =\\gamma \\phi ',\\quad A_x=\\frac v{c^2}\\phi</span><p>The coordinate combination and amplitude factor in the moving potential match the Lorentz transformation and identify scalar and vector potentials as a four-vector.</p>",
   "other": {
    "B": "<p>Symbol recognition is not a derivation and does not test direction, scaling, or validity.</p>",
    "C": "<p>The omitted restriction is part of the model; dropping it can change both the equation and the interpretation.</p>",

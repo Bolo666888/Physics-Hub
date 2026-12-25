@@ -92,7 +92,7 @@ Feynman.add('1-14', 'answers', {
  "MCQ-10": {
   "answer": "A",
   "page": 6,
-  "why": "<p>Since <i>d</i><b><i>r</i></b><i>=(d</i><b><i>r</i></b><i>/dt)dt</i>, substitution into the line integral gives</p><span data-pending=\"1-14A-06-21\"></span><p>When <i>t</i> is physical time, the integrand is instantaneous power.</p>",
+  "why": "<p>Since <i>d</i><b><i>r</i></b><i>=(d</i><b><i>r</i></b><i>/dt)dt</i>, substitution into the line integral gives</p><span class=\"fl-display\">W=\\int_{t_a}^{t_b}\\mathbf F(\\mathbf r(t),t)\\cdot \\frac{d\\mathbf r}{dt}\\,dt</span><p>When <i>t</i> is physical time, the integrand is instantaneous power.</p>",
   "other": {
    "B": "<p>A cross product produces a vector and selects a perpendicular relation; work requires a scalar dot product.</p>",
    "C": "<p><i>∫</i><b><i>F</i></b> <i>dt</i> is impulse, a vector with momentum units, not work.</p>",
@@ -292,7 +292,7 @@ Feynman.add('1-14', 'answers', {
  "MCQ-30": {
   "answer": "C",
   "page": 12,
-  "why": "<p>At the threshold of escape, choose <i>U(∞)=0</i> and <i>v(∞)=0</i>:</p><span data-pending=\"1-14A-12-19\"></span><p>Mass cancels, leaving</p><span data-pending=\"1-14A-12-20\"></span><p>Atmospheric drag and planetary rotation were explicitly excluded.</p>",
+  "why": "<p>At the threshold of escape, choose <i>U(∞)=0</i> and <i>v(∞)=0</i>:</p><span class=\"fl-display\">\\frac12mv_{\\mathrm{esc}}^2-\\frac{GMm}R=0</span><p>Mass cancels, leaving</p><span class=\"fl-display\">v_{\\mathrm{esc}}=\\sqrt{\\frac{2GM}R}</span><p>Atmospheric drag and planetary rotation were explicitly excluded.</p>",
   "other": {
    "A": "<p><i>√(GM/(2R))</i> is too small by a factor of <i>2</i> compared with the required result; it misplaces the kinetic-energy factor.</p>",
    "B": "<p><i>2GM/R</i> also has speed-squared units and lacks the square root.</p>",
@@ -402,7 +402,7 @@ Feynman.add('1-14', 'answers', {
  "MCQ-41": {
   "answer": "D",
   "page": 15,
-  "why": "<p>Starting from</p><span data-pending=\"1-14A-15-19\"></span><p>move <i>-Δ U</i> to the left:</p><span data-pending=\"1-14A-15-20\"></span><p>The sign of <i>W<sub>nc</sub></i> is the signed work on the chosen mechanical subsystem.</p>",
+  "why": "<p>Starting from</p><span data-pending=\"1-14A-15-19\"></span><p>move <i>-Δ U</i> to the left:</p><span class=\"fl-display\">\\Delta(K+U)=W_{\\mathrm{nc}}</span><p>The sign of <i>W<sub>nc</sub></i> is the signed work on the chosen mechanical subsystem.</p>",
   "other": {
    "A": "<p>The minus sign is not added a second time. A negative friction work directly produces a negative change in <i>K+U</i>.</p>",
    "B": "<p>Kinetic energy can change under either conservative or nonconservative work; the statement supplies no reason for it to remain zero.</p>",
@@ -561,7 +561,7 @@ Feynman.add('1-14', 'answers', {
  },
  "FRQ-13": {
   "page": 37,
-  "why": "<p><b>(a)</b> At the escape threshold, choose <i>U(∞)=0</i> and require <i>v(∞)=0</i>. Conservation gives</p><span data-pending=\"1-14A-37-14\"></span><p>so</p><span data-pending=\"1-14A-37-15\"></span><p>The launched mass cancels.</p><p><b>(b)</b> First,</p><span data-pending=\"1-14A-37-16\"></span><p>Therefore</p><span data-pending=\"1-14A-38-14\"></span><p><b>(c)</b> Circular dynamics gives</p><span data-pending=\"1-14A-38-15\"></span><p>Thus <i>v<sub>esc</sub>=√(2) v<sub>c</sub></i>.</p><p><b>(d)</b> With zero at infinity, <i>E&lt;0</i> corresponds to a bound Newtonian orbit, <i>E=0</i> to marginal escape, and <i>E&gt;0</i> to unbound motion with residual speed at infinity. The model neglects atmosphere and planetary rotation by instruction; it also assumes spherical symmetry, fixed planet mass, Newtonian gravity, and no other bodies. Any two valid limitations earn credit.</p>",
+  "why": "<p><b>(a)</b> At the escape threshold, choose <i>U(∞)=0</i> and require <i>v(∞)=0</i>. Conservation gives</p><span class=\"fl-display\">\\frac12mv_{\\mathrm{esc}}^2-\\frac{GMm}R=0</span><p>so</p><span class=\"fl-display\">v_{\\mathrm{esc}}=\\sqrt{\\frac{2GM}R}</span><p>The launched mass cancels.</p><p><b>(b)</b> First,</p><span data-pending=\"1-14A-37-16\"></span><p>Therefore</p><span data-pending=\"1-14A-38-14\"></span><p><b>(c)</b> Circular dynamics gives</p><span data-pending=\"1-14A-38-15\"></span><p>Thus <i>v<sub>esc</sub>=√(2) v<sub>c</sub></i>.</p><p><b>(d)</b> With zero at infinity, <i>E&lt;0</i> corresponds to a bound Newtonian orbit, <i>E=0</i> to marginal escape, and <i>E&gt;0</i> to unbound motion with residual speed at infinity. The model neglects atmosphere and planetary rotation by instruction; it also assumes spherical symmetry, fixed planet mass, Newtonian gravity, and no other bodies. Any two valid limitations earn credit.</p>",
   "review": "<div class=\"fl-table\" tabindex=\"0\"><table><tr><th><b>Part</b></th><th><b>Points</b></th><th><b>Criteria</b></th></tr><tr><th>(a)</th><td>3</td><td>Threshold conditions (1); energy equation (1); derived formula/mass cancellation (1)</td></tr><tr><th>(b)</th><td>3</td><td>Substitution (1); intermediate <i>GM/R</i> (1); <i>4.22 km s-1</i> (1)</td></tr><tr><th>(c)</th><td>3</td><td>Radial dynamics (1); <i>2.98 km s-1</i> (1); <i>√(2)</i> comparison (1)</td></tr><tr><th>(d)</th><td>3</td><td>Three energy regimes (2); two limitations (1)</td></tr></table></div><p><b>Acceptable alternatives:</b> Using surface <i>g=GM/R<sup>2</sup></i> and <i>v<sub>esc</sub>=√(2gR)</i> is equivalent. <b>Common errors:</b> Using constant <i>mgh</i> to infinity; omitting the square root; interpreting negative potential as negative kinetic energy.</p>"
  },
  "FRQ-14": {

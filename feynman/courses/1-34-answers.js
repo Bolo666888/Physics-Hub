@@ -62,7 +62,7 @@ Feynman.add('1-34', 'answers', {
  "MCQ-07": {
   "answer": "D",
   "page": 7,
-  "why": "<p>The momentum vector turns at rate <i>p dθ/dt</i>. Magnetic force magnitude is <i>|q|vB</i>, and <i>v=R dθ/dt</i>. Canceling <i>v</i> gives</p><span data-pending=\"1-34A-07-21\"></span><p>It is the magnetic-rigidity relation for perpendicular motion.</p>",
+  "why": "<p>The momentum vector turns at rate <i>p dθ/dt</i>. Magnetic force magnitude is <i>|q|vB</i>, and <i>v=R dθ/dt</i>. Canceling <i>v</i> gives</p><span class=\"fl-display\">p=|q|BR</span><p>It is the magnetic-rigidity relation for perpendicular motion.</p>",
   "other": {
    "A": "<p>Dividing by radius predicts smaller momentum for a broader orbit, opposite the bending geometry.</p>",
    "B": "<p>The speed cancels when magnetic force is equated with momentum turning.</p>",
@@ -82,7 +82,7 @@ Feynman.add('1-34', 'answers', {
  "MCQ-09": {
   "answer": "A",
   "page": 8,
-  "why": "<p>From <i>p=γ mv=|q|BR</i> and <i>v=Rω<sub>orb</sub></i>,</p><span data-pending=\"1-34A-08-21\"></span><p>Relativistic inertia lowers the angular frequency at fixed <i>B</i>.</p><p>It contains the required Lorentz factor in the denominator.</p>",
+  "why": "<p>From <i>p=γ mv=|q|BR</i> and <i>v=Rω<sub>orb</sub></i>,</p><span class=\"fl-display\">\\omega _{\\mathrm{orb}}=\\frac{|q|B}{\\gamma  m}</span><p>Relativistic inertia lowers the angular frequency at fixed <i>B</i>.</p><p>It contains the required Lorentz factor in the denominator.</p>",
   "other": {
    "B": "<p>It predicts increasing orbit frequency with relativistic energy, opposite the momentum relation.</p>",
    "C": "<p>This is the nonrelativistic cyclotron result and omits <i>γ</i>.</p>",
@@ -102,7 +102,7 @@ Feynman.add('1-34', 'answers', {
  "MCQ-11": {
   "answer": "A",
   "page": 9,
-  "why": "<p>For perpendicular circular motion, the standard characteristic scale is</p><span data-pending=\"1-34A-09-22\"></span><p>Angular sweep supplies one inverse <i>γ</i>, while arrival compression supplies roughly two more.</p><p>It gives the defining <i>γ<sup>3</sup>c/R</i> dependence, apart from the numerical factor.</p>",
+  "why": "<p>For perpendicular circular motion, the standard characteristic scale is</p><span class=\"fl-display\">\\omega _c=\\frac32\\frac{c\\gamma ^3}R</span><p>Angular sweep supplies one inverse <i>γ</i>, while arrival compression supplies roughly two more.</p><p>It gives the defining <i>γ<sup>3</sup>c/R</i> dependence, apart from the numerical factor.</p>",
   "other": {
    "B": "<p>This resembles the relativistically reduced orbit frequency, not the radiation's high spectral scale.</p>",
    "C": "<p>Multiplying by <i>R</i> gives the wrong dimensions for angular frequency.</p>",
@@ -242,7 +242,7 @@ Feynman.add('1-34', 'answers', {
  "MCQ-25": {
   "answer": "C",
   "page": 14,
-  "why": "<p>Vacuum light obeys <i>k=ω/c</i>. With metric sign <i>+---</i>,</p><span data-pending=\"1-34A-14-23\"></span><p>The wave four-vector is lightlike.</p><p>It is the null invariant preserved by every Lorentz transformation.</p>",
+  "why": "<p>Vacuum light obeys <i>k=ω/c</i>. With metric sign <i>+---</i>,</p><span class=\"fl-display\">K_\\mu K^\\mu=\\left(\\frac{\\omega }c\\right)^2-k^2=0</span><p>The wave four-vector is lightlike.</p><p>It is the null invariant preserved by every Lorentz transformation.</p>",
   "other": {
    "A": "<p>A sum of two nonnegative squares can vanish only trivially and uses the wrong metric sign.</p>",
    "B": "<p><i>ω k</i> has incompatible units with speed.</p>",
@@ -312,7 +312,7 @@ Feynman.add('1-34', 'answers', {
  "MCQ-32": {
   "answer": "A",
   "page": 16,
-  "why": "<p>For a driven transverse charge, <i>B=E/c</i>, so the average longitudinal magnetic force is</p><span data-pending=\"1-34A-16-19\"></span><p>The bracketed term is absorbed power.</p><p>It is the classical energy-to-forward-momentum-rate relation.</p>",
+  "why": "<p>For a driven transverse charge, <i>B=E/c</i>, so the average longitudinal magnetic force is</p><span class=\"fl-display\">\\langle F_z\\rangle=\\frac1c\\langle qEu_x\\rangle</span><p>The bracketed term is absorbed power.</p><p>It is the classical energy-to-forward-momentum-rate relation.</p>",
   "other": {
    "B": "<p>Multiplying power by <i>c</i> gives incompatible force dimensions and the wrong scale.</p>",
    "C": "<p>Force divided by velocity is related to power ratios, not the forward magnetic force here.</p>",
@@ -511,7 +511,7 @@ Feynman.add('1-34', 'answers', {
  },
  "FRQ-03": {
   "page": 26,
-  "why": "<p><b>(a)</b> The magnetic force turns momentum:</p><span data-pending=\"1-34A-26-11\"></span><p>Circular geometry gives <i>v=R dθ/dt</i>. Canceling the turning rate yields</p><span data-pending=\"1-34A-26-12\"></span><p><b>(b)</b> The convenient conversion is</p><span data-pending=\"1-34A-26-13\"></span><p>Thus</p><span data-pending=\"1-34A-26-14\"></span><p><b>(c)</b> For an electron,</p><span data-pending=\"1-34A-26-15\"></span><span data-pending=\"1-34A-26-16\"></span><p><b>(d)</b> Since <i>q</i><b><i>v</i></b><i>×</i><b><i>B</i></b> is perpendicular to <b><i>v</i></b>, magnetic power <b><i>F</i></b><i>·</i><b><i>v</i></b> is zero. The charge nevertheless accelerates directionally and radiates. Accelerator electric fields must replace that lost energy.</p>",
+  "why": "<p><b>(a)</b> The magnetic force turns momentum:</p><span data-pending=\"1-34A-26-11\"></span><p>Circular geometry gives <i>v=R dθ/dt</i>. Canceling the turning rate yields</p><span class=\"fl-display\">p=|q|BR</span><p><b>(b)</b> The convenient conversion is</p><span data-pending=\"1-34A-26-13\"></span><p>Thus</p><span data-pending=\"1-34A-26-14\"></span><p><b>(c)</b> For an electron,</p><span data-pending=\"1-34A-26-15\"></span><span data-pending=\"1-34A-26-16\"></span><p><b>(d)</b> Since <i>q</i><b><i>v</i></b><i>×</i><b><i>B</i></b> is perpendicular to <b><i>v</i></b>, magnetic power <b><i>F</i></b><i>·</i><b><i>v</i></b> is zero. The charge nevertheless accelerates directionally and radiates. Accelerator electric fields must replace that lost energy.</p>",
   "review": "<ul><li><b>(a), 3 points:</b> one for momentum turning, one for circular geometry, one for <i>p=|q|BR</i>.</li><li><b>(b), 3 points:</b> one for conversion, one for substitution, one for <i>0.899 GeV</i>.</li><li><b>(c), 3 points:</b> one for energy relation, one for total energy, one for <i>γ</i>.</li><li><b>(d), 3 points:</b> one for perpendicular force, one for zero magnetic work, one for electric replenishment.</li></ul><p><b>Acceptable alternatives:</b> A complete SI momentum calculation earns full credit.</p><p><b>Common errors:</b> Inserting an extra <i>v</i> in <i>p=|q|BR</i>; using <i>0.511 GeV</i> as electron rest energy; saying no radiation occurs because magnetic work is zero.</p>"
  },
  "FRQ-04": {
@@ -546,7 +546,7 @@ Feynman.add('1-34', 'answers', {
  },
  "FRQ-10": {
   "page": 32,
-  "why": "<p><b>(a)</b> The same wave phase at the same event must be described identically:</p><span data-pending=\"1-34A-32-16\"></span><p>Since <i>X<sup>μ</sup></i> is a four-vector and the scalar is invariant for arbitrary events, its coefficient <i>K<sup>μ</sup>=(ω/c,</i><b><i>k</i></b><i>)</i> transforms covariantly as a four-vector.</p><p><b>(b)</b> For the declared boost,</p><span data-pending=\"1-34A-32-17\"></span><span data-pending=\"1-34A-32-18\"></span><p><b>(c)</b> Initially,</p><span data-pending=\"1-34A-32-19\"></span><p>because <i>k=ω/c</i>. Lorentz transformations preserve four-vector norms, so <i>K'<sup>2</sup>=K<sup>2</sup>=0</i>, and therefore <i>k'=ω'/c</i>.</p><p><b>(d)</b> Shifting <i>ω</i> while freezing <b><i>k</i></b> generally changes phase inconsistently and destroys the null relation. It would give <i>ω'/k'≠ c</i>, falsely making vacuum light speed frame dependent.</p>",
+  "why": "<p><b>(a)</b> The same wave phase at the same event must be described identically:</p><span data-pending=\"1-34A-32-16\"></span><p>Since <i>X<sup>μ</sup></i> is a four-vector and the scalar is invariant for arbitrary events, its coefficient <i>K<sup>μ</sup>=(ω/c,</i><b><i>k</i></b><i>)</i> transforms covariantly as a four-vector.</p><p><b>(b)</b> For the declared boost,</p><span class=\"fl-display\">\\omega '=\\gamma (\\omega -vk_x)</span><span class=\"fl-display\">k'_x=\\gamma \\left(k_x-\\frac{v\\omega }{c^2}\\right),\\quad  k'_y=k_y,\\quad  k'_z=k_z</span><p><b>(c)</b> Initially,</p><span data-pending=\"1-34A-32-19\"></span><p>because <i>k=ω/c</i>. Lorentz transformations preserve four-vector norms, so <i>K'<sup>2</sup>=K<sup>2</sup>=0</i>, and therefore <i>k'=ω'/c</i>.</p><p><b>(d)</b> Shifting <i>ω</i> while freezing <b><i>k</i></b> generally changes phase inconsistently and destroys the null relation. It would give <i>ω'/k'≠ c</i>, falsely making vacuum light speed frame dependent.</p>",
   "review": "<ul><li><b>(a), 3 points:</b> one for phase scalar, one for <i>K<sub>μ</sub> X<sup>μ</sup></i>, one for the four-vector conclusion.</li><li><b>(b), 3 points:</b> one for frequency, one for longitudinal component, one for transverse components.</li><li><b>(c), 3 points:</b> one for initial null relation, one for invariant norm, one for transformed light-speed consequence.</li><li><b>(d), 3 points:</b> one for phase failure, one for null failure, one for false speed consequence.</li></ul><p><b>Acceptable alternatives:</b> The opposite metric signature is acceptable if the zero norm and all signs are internally consistent.</p><p><b>Common errors:</b> Writing <i>(ω,</i><b><i>k</i></b><i>)</i> as equal-unit SI components; transforming only <i>k<sub>x</sub></i> without frequency; claiming a null four-vector is the zero vector.</p>"
  },
  "FRQ-11": {

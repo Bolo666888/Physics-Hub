@@ -282,7 +282,7 @@ Feynman.add('1-08', 'answers', {
  "MCQ-29": {
   "answer": "A",
   "page": 10,
-  "why": "<span data-pending=\"1-08A-10-25\"></span><p>and the initial condition makes the constant zero. Differentiation returns <i>32t</i>, checking the answer.</p>",
+  "why": "<span class=\"fl-display\">s(t)=\\int_0^t32\\tau\\,d\\tau=16t^2</span><p>and the initial condition makes the constant zero. Differentiation returns <i>32t</i>, checking the answer.</p>",
   "other": {
    "B": "<p>It omits the factor <i>1/2</i> introduced by integrating <i>t</i>.</p>",
    "C": "<p>A constant position would have zero velocity.</p>",
@@ -392,7 +392,7 @@ Feynman.add('1-08', 'answers', {
  "MCQ-40": {
   "answer": "A",
   "page": 13,
-  "why": "<p>Differentiating <i>v=√(</i><b><i>v</i></b><i>·</i><b><i>v</i></b><i>)</i> yields</p><span data-pending=\"1-08A-13-23\"></span><p>The dot product selects tangential acceleration.</p>",
+  "why": "<p>Differentiating <i>v=√(</i><b><i>v</i></b><i>·</i><b><i>v</i></b><i>)</i> yields</p><span class=\"fl-display\">\\frac{dv}{dt}=\\frac{\\mathbf v\\cdot\\mathbf a}v</span><p>The dot product selects tangential acceleration.</p>",
   "other": {
    "B": "<p>Only the acceleration component parallel to velocity changes speed; perpendicular acceleration can turn the velocity with no speed change.</p>",
    "C": "<p><i>v<sup>2</sup>/R</i> is normal acceleration for curved motion, not the general rate of change of speed.</p>",
