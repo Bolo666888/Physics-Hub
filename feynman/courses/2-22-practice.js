@@ -9,18 +9,20 @@ Feynman.add('2-22', 'practice', {
     "<i>R-iω L</i>.",
     "<i>ω/L</i>.",
     "<i>iω L</i>."
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-02",
    "page": 4,
-   "prompt": "<p>With the same convention, what is ideal capacitor impedance?</p>",
+   "prompt": "<p>With time dependence <span class=\"fl-inline\">e^{i\\omega t}</span>, what is the impedance of an ideal capacitor?</p>",
    "choices": [
     "<i>iω C</i>.",
     "<i>C/(iω)</i>.",
     "<i>iC/ω</i>.",
     "<i>1/(iω C)</i>."
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-03",
@@ -31,7 +33,8 @@ Feynman.add('2-22', 'practice', {
     "Reactance sign only.",
     "Admittance.",
     "Phase angle without amplitude."
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-04",
@@ -42,18 +45,20 @@ Feynman.add('2-22', 'practice', {
     "All instantaneous energy.",
     "Source and load voltages identically.",
     "Inductive and capacitive reactances."
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-05",
    "page": 4,
-   "prompt": "<p>Which low-frequency limits are correct?</p>",
+   "prompt": "<p>Which low-frequency limits are correct for an ideal inductor and an ideal capacitor?</p>",
    "choices": [
     "Both approach shorts.",
     "Both approach opens.",
     "An ideal inductor approaches a short and an ideal capacitor an open.",
     "The inductor opens and capacitor shorts."
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-06",
@@ -64,7 +69,8 @@ Feynman.add('2-22', 'practice', {
     "An ideal source in series with its internal impedance and the load.",
     "The load impedance alone.",
     "Only average power."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-07",
@@ -75,7 +81,8 @@ Feynman.add('2-22', 'practice', {
     "The complex conjugate of source impedance.",
     "Infinite impedance.",
     "The negative of the source resistance."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-08",
@@ -86,7 +93,8 @@ Feynman.add('2-22', 'practice', {
     "Creation of charge by reactance.",
     "Equal voltage magnitudes in every branch.",
     "Maximum power transfer."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-09",
@@ -97,7 +105,8 @@ Feynman.add('2-22', 'practice', {
     "They track two quadrature components simultaneously.",
     "They replace conservation with probability.",
     "They work only for direct current."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-10",
@@ -108,7 +117,8 @@ Feynman.add('2-22', 'practice', {
     "The short-circuit current.",
     "The voltage across a deleted source.",
     "The load's rated voltage."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-11",
@@ -119,7 +129,8 @@ Feynman.add('2-22', 'practice', {
     "It is replaced by a short circuit.",
     "It is doubled.",
     "It remains as a fixed voltage."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-12",
@@ -130,7 +141,8 @@ Feynman.add('2-22', 'practice', {
     "Equal terminal current.",
     "Equal internal currents and stored energies.",
     "Equal port impedance."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-13",
@@ -280,132 +292,144 @@ Feynman.add('2-22', 'practice', {
    "page": 9,
    "prompt": "<p>Frequency doubles at fixed inductance. What happens to reactance magnitude?</p>",
    "choices": [
-    "The altered condition has no consequence in the stated model.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
-    "The chapter's governing relation cannot address this case at all.",
+    "It is unchanged.",
+    "It falls to half its former value.",
+    "It grows by a factor of four.",
     "It doubles."
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-27",
    "page": 9,
    "prompt": "<p>Frequency doubles at fixed capacitance. What happens to impedance magnitude?</p>",
    "choices": [
-    "The altered condition has no consequence in the stated model.",
+    "It doubles.",
     "It is halved.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
-    "The chapter's governing relation cannot address this case at all."
-   ]
+    "It stays constant.",
+    "It falls to one quarter."
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-28",
    "page": 9,
-   "prompt": "<p>One parallel branch is opened. What term is removed?</p>",
+   "prompt": "<p>A parallel branch is disconnected. How does the network’s total admittance change?</p>",
    "choices": [
-    "The altered condition has no consequence in the stated model.",
+    "Its impedance is subtracted from the admittance sum.",
     "Its admittance is removed from the sum.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
-    "The chapter's governing relation cannot address this case at all."
-   ]
+    "The whole network acquires zero admittance.",
+    "Its original admittance is added a second time."
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-29",
    "page": 9,
-   "prompt": "<p>Series resistance increases. What happens to peak current?</p>",
+   "prompt": "<p>At fixed sinusoidal source voltage, what happens to the resonance peak of current as the resistance of a series RLC circuit increases?</p>",
    "choices": [
-    "The altered condition has no consequence in the stated model.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
+    "It increases.",
+    "It stays fixed because the reactances cancel.",
     "It decreases.",
-    "The chapter's governing relation cannot address this case at all."
-   ]
+    "It vanishes for every positive resistance."
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-30",
    "page": 9,
-   "prompt": "<p>At very high frequency, what ideal limits reverse?</p>",
+   "prompt": "<p>What happens to an ideal inductor and capacitor in the limit of very high frequency?</p>",
    "choices": [
-    "The altered condition has no consequence in the stated model.",
+    "Both approach open circuits.",
     "The inductor approaches an open and the capacitor a short.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
-    "The chapter's governing relation cannot address this case at all."
-   ]
+    "The inductor approaches a short and the capacitor an open.",
+    "Both approach short circuits."
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-31",
    "page": 10,
-   "prompt": "<p>Load impedance becomes very large. What does terminal voltage approach?</p>",
+   "prompt": "<p>A Thévenin source has finite internal impedance. What does its terminal voltage approach as the magnitude of the load impedance tends to infinity?</p>",
    "choices": [
     "The open-circuit source voltage.",
-    "The altered condition has no consequence in the stated model.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
-    "The chapter's governing relation cannot address this case at all."
-   ]
+    "Zero, since the current tends to zero.",
+    "Half the open-circuit voltage.",
+    "A voltage that grows without bound."
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-32",
    "page": 10,
-   "prompt": "<p>Source reactance is zero. What does the rule reduce to?</p>",
+   "prompt": "<p>A Thévenin source has positive resistance and zero reactance. Which purely resistive load draws the greatest average power?</p>",
    "choices": [
-    "The altered condition has no consequence in the stated model.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
+    "A short circuit across the source.",
+    "A load resistance twice the source resistance.",
     "Load resistance equals source resistance.",
-    "The chapter's governing relation cannot address this case at all."
-   ]
+    "A load resistance half the source resistance."
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-33",
    "page": 10,
-   "prompt": "<p>A node has appreciable distributed charge and delay. What changes?</p>",
+   "prompt": "<p>A junction is large enough for appreciable signal delay and charge storage along it. How should its circuit description change?</p>",
    "choices": [
-    "The altered condition has no consequence in the stated model.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
+    "A single ideal zero-delay node is still exact.",
+    "The same current must flow through all outgoing branches.",
     "A distributed field or transmission-line model may be required.",
-    "The chapter's governing relation cannot address this case at all."
-   ]
+    "Charge conservation must be replaced by energy conservation."
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-34",
    "page": 10,
-   "prompt": "<p>All sources share one frequency but different phases. Can phasors still be used?</p>",
+   "prompt": "<p>Several sinusoidal sources in a linear network share a frequency but have different phases. Can you use one set of phasor equations?</p>",
    "choices": [
     "Yes, because linear superposition applies at that common frequency.",
-    "The altered condition has no consequence in the stated model.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
-    "The chapter's governing relation cannot address this case at all."
-   ]
+    "Only if every phase difference is a multiple of a half cycle.",
+    "No, each phase requires a different angular frequency.",
+    "Yes, if all phase angles are dropped before adding amplitudes."
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-35",
    "page": 10,
    "prompt": "<p>What defines Norton current?</p>",
    "choices": [
-    "The altered condition has no consequence in the stated model.",
+    "The current delivered to a matched load.",
     "The short-circuit terminal current when the model and safety permit.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
-    "The chapter's governing relation cannot address this case at all."
-   ]
+    "The current drawn by an open load.",
+    "The current in an arbitrary branch inside the source."
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-36",
    "page": 11,
-   "prompt": "<p>How is an independent ideal current source deactivated?</p>",
+   "prompt": "<p>How is an independent ideal current source deactivated when calculating a Thévenin impedance?</p>",
    "choices": [
-    "The altered condition has no consequence in the stated model.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
-    "The chapter's governing relation cannot address this case at all.",
+    "It is replaced by a short circuit.",
+    "Its current is reversed.",
+    "It is left active while only voltage sources are deactivated.",
     "It is replaced by an open circuit."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-37",
    "page": 11,
-   "prompt": "<p>The port frequency changes. Is the same equivalent impedance guaranteed?</p>",
+   "prompt": "<p>The frequency at which you use a linear two-terminal network changes. Is the same numerical equivalent impedance guaranteed?</p>",
    "choices": [
-    "The altered condition has no consequence in the stated model.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
-    "The chapter's governing relation cannot address this case at all.",
+    "Yes, any linear circuit has frequency-independent impedance.",
+    "Yes, provided the source voltage is unchanged.",
+    "No, the new impedance must always be larger.",
     "No; a reactive network generally has a frequency-dependent equivalent."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-38",

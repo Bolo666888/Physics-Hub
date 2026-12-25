@@ -2,62 +2,62 @@ Feynman.add('2-22', 'answers', {
  "MCQ-01": {
   "answer": "D",
   "page": 3,
-  "why": "<p>Differentiation multiplies a phasor by the imaginary unit times angular frequency.</p>"
+  "why": "<p>The inductor law is <span class=\"fl-inline\">v=L\\,di/dt</span>. Differentiating <span class=\"fl-inline\">Ie^{i\\omega t}</span> brings down <span class=\"fl-inline\">i\\omega</span>, so the phasors satisfy <span class=\"fl-inline\">V=i\\omega LI</span>. Dividing by <span class=\"fl-inline\">I</span> gives <span class=\"fl-inline\">Z_L=i\\omega L</span>. Voltage leads current by a quarter cycle.</p>"
  },
  "MCQ-02": {
   "answer": "D",
   "page": 3,
-  "why": "<p>Current is capacitance times the derivative of voltage.</p>"
+  "why": "<p>Charge on the capacitor is <span class=\"fl-inline\">q=Cv</span>. Therefore <span class=\"fl-inline\">I=i\\omega CV</span>. Impedance is voltage divided by current, giving <span class=\"fl-inline\">Z_C=1/(i\\omega C)</span>. The negative imaginary sign means voltage lags current.</p>"
  },
  "MCQ-03": {
   "answer": "C",
   "page": 4,
-  "why": "<p>The common voltage multiplies each branch admittance, and branch currents add.</p>"
+  "why": "<p>All branches share a voltage <span class=\"fl-inline\">V</span>. Each draws current <span class=\"fl-inline\">I_j=Y_jV</span>. Summing gives <span class=\"fl-inline\">I=(\\sum_jY_j)V</span>, so the equivalent admittance is the sum of the individual complex admittances.</p>"
  },
  "MCQ-04": {
   "answer": "D",
   "page": 4,
-  "why": "<p>The imaginary part of total series impedance vanishes when the two reactance magnitudes match.</p>"
+  "why": "<p>In series, <span class=\"fl-inline\">Z=R+i(\\omega L-1/\\omega C)</span>. At resonance <span class=\"fl-inline\">\\omega L=1/(\\omega C)</span>. The two reactive voltage drops have opposite phases and equal magnitudes. Current and source voltage are then in phase.</p>"
  },
  "MCQ-05": {
   "answer": "C",
   "page": 5,
-  "why": "<p>Use the frequency dependence of their impedances.</p>"
+  "why": "<p>As <span class=\"fl-inline\">\\omega</span> approaches zero, <span class=\"fl-inline\">|Z_L|=\\omega L</span> goes to zero and <span class=\"fl-inline\">|Z_C|=1/(\\omega C)</span> grows without bound. This describes steady behavior after transients have died away.</p>"
  },
  "MCQ-06": {
   "answer": "B",
   "page": 5,
-  "why": "<p>Loop current creates a complex internal voltage drop.</p>"
+  "why": "<p>The same current flows through the source impedance <span class=\"fl-inline\">Z_s</span> and load <span class=\"fl-inline\">Z_L</span>. The source supplies <span class=\"fl-inline\">I=V_s/(Z_s+Z_L)</span>. Its terminals show <span class=\"fl-inline\">V_s-IZ_s</span>, which equals the voltage across the load. The internal drop depends on the load.</p>"
  },
  "MCQ-07": {
   "answer": "B",
   "page": 6,
-  "why": "<p>Conjugate matching cancels reactance and matches real parts.</p>"
+  "why": "<p>Write <span class=\"fl-inline\">Z_s=R_s+iX_s</span> with <span class=\"fl-inline\">R_s&gt;0</span>. The load power is greatest when <span class=\"fl-inline\">X_L=-X_s</span>, so the total reactance vanishes. The remaining factor <span class=\"fl-inline\">R_L/(R_s+R_L)^2</span> peaks at <span class=\"fl-inline\">R_L=R_s</span>. These conditions give <span class=\"fl-inline\">Z_L=Z_s^*</span>.</p>"
  },
  "MCQ-08": {
   "answer": "A",
   "page": 6,
-  "why": "<p>Negligible charge accumulation makes the complex current sum vanish.</p>"
+  "why": "<p>Charge conservation gives <span class=\"fl-inline\">\\sum I_{\\rm in}-\\sum I_{\\rm out}=dQ/dt</span>. A lumped node has negligible unmodeled charge accumulation. The incoming and outgoing currents then balance at every instant.</p>"
  },
  "MCQ-09": {
   "answer": "B",
   "page": 7,
-  "why": "<p>A complex amplitude contains magnitude and phase for a sinusoid.</p>"
+  "why": "<p>A sinusoid has two independent components, one proportional to <span class=\"fl-inline\">\\cos\\omega t</span> and one to <span class=\"fl-inline\">\\sin\\omega t</span>. A complex phasor stores both. Balancing complex currents or voltages balances each component separately.</p>"
  },
  "MCQ-10": {
   "answer": "A",
   "page": 7,
-  "why": "<p>At zero load current the affine terminal relation gives its intercept.</p>"
+  "why": "<p>Write the source’s terminal law as <span class=\"fl-inline\">V=V_{\\rm Th}-IZ_{\\rm Th}</span>, with <span class=\"fl-inline\">I</span> directed toward the load. In an open circuit <span class=\"fl-inline\">I=0</span>, so the measured port voltage is <span class=\"fl-inline\">V_{\\rm Th}</span>.</p>"
  },
  "MCQ-11": {
   "answer": "B",
   "page": 8,
-  "why": "<p>Deactivation sets its voltage to zero.</p>"
+  "why": "<p>To find a linear network’s impedance, set independent sources to zero. An ideal voltage source at zero volts constrains its terminals to equal potential while allowing current. That is the defining behavior of a short.</p>"
  },
  "MCQ-12": {
   "answer": "C",
   "page": 8,
-  "why": "<p>Equivalence is restricted to the selected port behavior.</p>"
+  "why": "<p>A port model reproduces the relation between terminal voltage and current for allowed loads. Different internal networks can have the same relation. For example, equal resistors in parallel share current differently from their single equivalent resistor.</p>"
  },
  "MCQ-13": {
   "answer": "A",
@@ -127,62 +127,62 @@ Feynman.add('2-22', 'answers', {
  "MCQ-26": {
   "answer": "D",
   "page": 16,
-  "why": "<p>Differentiation multiplies a phasor by the imaginary unit times angular frequency. In the changed situation, It doubles.</p>"
+  "why": "<p>The magnitude is <span class=\"fl-inline\">|X_L|=2\\pi f L</span>. Each cycle takes half as long at <span class=\"fl-inline\">2f</span>, so a sinusoidal current of the same amplitude changes twice as fast. The required voltage also doubles.</p>"
  },
  "MCQ-27": {
   "answer": "B",
   "page": 16,
-  "why": "<p>Current is capacitance times the derivative of voltage. In the changed situation, It is halved.</p>"
+  "why": "<p>At fixed voltage amplitude a capacitor draws twice as much current at twice the frequency. Thus <span class=\"fl-inline\">|Z_C|=1/(2\\pi f C)</span> falls to half its original value.</p>"
  },
  "MCQ-28": {
   "answer": "B",
   "page": 17,
-  "why": "<p>The common voltage multiplies each branch admittance, and branch currents add. In the changed situation, Its admittance is removed from the sum.</p>"
+  "why": "<p>A disconnected branch draws zero current at any applied voltage. Its new admittance is zero, so subtract its original complex admittance from the sum. The other branches retain their individual admittances.</p>"
  },
  "MCQ-29": {
   "answer": "C",
   "page": 17,
-  "why": "<p>The imaginary part of total series impedance vanishes when the two reactance magnitudes match. In the changed situation, It decreases.</p>"
+  "why": "<p>At resonance the total impedance is just <span class=\"fl-inline\">R</span>, so <span class=\"fl-inline\">I_{\\max}=|V|/R</span>. Increasing <span class=\"fl-inline\">R</span> lowers the peak. Doubling <span class=\"fl-inline\">R</span>, for example, halves it while leaving the ideal series resonance frequency unchanged.</p>"
  },
  "MCQ-30": {
   "answer": "B",
   "page": 18,
-  "why": "<p>Use the frequency dependence of their impedances. In the changed situation, The inductor approaches an open and the capacitor a short.</p>"
+  "why": "<p>At high frequency the inductor needs a large voltage to change its current rapidly. Meanwhile a small alternating voltage drives a large capacitor current. Thus <span class=\"fl-inline\">|Z_L|\\to\\infty</span> and <span class=\"fl-inline\">|Z_C|\\to0</span> in the ideal model.</p>"
  },
  "MCQ-31": {
   "answer": "A",
   "page": 19,
-  "why": "<p>Loop current creates a complex internal voltage drop. In the changed situation, The open-circuit source voltage.</p>"
+  "why": "<p>In the open-load limit the current tends to zero. The internal voltage drop <span class=\"fl-inline\">IZ_s</span> disappears, leaving the full open-circuit voltage across the terminals.</p>"
  },
  "MCQ-32": {
   "answer": "C",
   "page": 19,
-  "why": "<p>Conjugate matching cancels reactance and matches real parts. In the changed situation, Load resistance equals source resistance.</p>"
+  "why": "<p>With rms voltage <span class=\"fl-inline\">V_s</span>, the load receives <span class=\"fl-inline\">V_s^2R_L/(R_s+R_L)^2</span>. Both a short and an open receive zero power. The derivative has the sign of <span class=\"fl-inline\">R_s-R_L</span>, so the maximum occurs at equal resistances.</p>"
  },
  "MCQ-33": {
   "answer": "C",
   "page": 20,
-  "why": "<p>Negligible charge accumulation makes the complex current sum vanish. In the changed situation, A distributed field or transmission-line model may be required.</p>"
+  "why": "<p>A single node voltage assumes negligible delay across the junction. If different parts have different phases, charge can accumulate between them. A distributed model enforces local conservation while tracking voltage and current along the structure.</p>"
  },
  "MCQ-34": {
   "answer": "A",
   "page": 20,
-  "why": "<p>A complex amplitude contains magnitude and phase for a sinusoid. In the changed situation, Yes, because linear superposition applies at that common frequency.</p>"
+  "why": "<p>Yes. Each source can be written as a fixed complex amplitude times the same <span class=\"fl-inline\">e^{i\\omega t}</span>. Its phase is in that amplitude, so all sources can enter the same linear system.</p>"
  },
  "MCQ-35": {
   "answer": "B",
   "page": 21,
-  "why": "<p>At zero load current the affine terminal relation gives its intercept. In the changed situation, The short-circuit terminal current when the model and safety permit.</p>"
+  "why": "<p>In the Norton model the current source sits in parallel with the internal impedance. A short across the output makes the port voltage zero. For a finite nonzero shunt impedance all the source current then goes through the short.</p>"
  },
  "MCQ-36": {
   "answer": "D",
   "page": 22,
-  "why": "<p>Deactivation sets its voltage to zero. In the changed situation, It is replaced by an open circuit.</p>"
+  "why": "<p>Setting the prescribed current to zero prevents current through that branch at any voltage. An open circuit imposes exactly that constraint. Any separate parallel resistance stays in the circuit.</p>"
  },
  "MCQ-37": {
   "answer": "D",
   "page": 22,
-  "why": "<p>Equivalence is restricted to the selected port behavior. In the changed situation, No; a reactive network generally has a frequency-dependent equivalent.</p>"
+  "why": "<p>The impedance of each inductor or capacitor depends on frequency. A terminal equivalent at one frequency matches the original network there. At another frequency the same network may present a different magnitude and phase.</p>"
  },
  "MCQ-38": {
   "answer": "B",
