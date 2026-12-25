@@ -653,19 +653,22 @@ Feynman.add('2-07', 'practice', {
    "id": "FRQ-08",
    "page": 18,
    "title": "Plasma-frequency derivation and scaling",
-   "prompt": "<p><b>(a) (3 points)</b> Use Gauss's law to relate the one-dimensional disturbance field to displacement.</p><p><b>(b) (3 points)</b> Apply Newton's second law and derive the oscillator equation.</p><p><b>(c) (3 points)</b> Calculate how frequency and period change if density becomes nine times larger.</p><p><b>(d) (3 points)</b> List three physical effects absent from the elementary model.</p>"
+   "prompt": "<p><b>(a) (3 points)</b> Use Gauss's law to relate the one-dimensional disturbance field to displacement.</p><p><b>(b) (3 points)</b> Apply Newton's second law and derive the oscillator equation.</p><p><b>(c) (3 points)</b> Calculate how frequency and period change if density becomes nine times larger.</p><p><b>(d) (3 points)</b> List three physical effects absent from the elementary model.</p>",
+   "section": "3"
   },
   {
    "id": "FRQ-09",
    "page": 18,
    "title": "Plasma cutoff and radio reasoning",
-   "prompt": "<p><b>(a) (3 points)</b> Define the local electron plasma frequency and its density dependence.</p><p><b>(b) (3 points)</b> Explain qualitatively why a wave below an ideal plasma cutoff can be reflected rather than propagate deeply.</p><p><b>(c) (3 points)</b> A stratified ionosphere has increasing density with height. Describe a turning-point interpretation.</p><p><b>(d) (3 points)</b> State limitations of a single sharp cutoff prediction.</p>"
+   "prompt": "<p><b>(a) (3 points)</b> Define the local electron plasma frequency and its density dependence.</p><p><b>(b) (3 points)</b> Explain qualitatively why a wave below an ideal plasma cutoff can be reflected rather than propagate deeply.</p><p><b>(c) (3 points)</b> A stratified ionosphere has increasing density with height. Describe a turning-point interpretation.</p><p><b>(d) (3 points)</b> State limitations of a single sharp cutoff prediction.</p>",
+   "section": "3"
   },
   {
    "id": "FRQ-10",
    "page": 18,
    "title": "Collective excitation in a metal",
-   "prompt": "<p><b>(a) (3 points)</b> Explain why conduction electrons in a metal can be viewed as a dense plasma for this model.</p><p><b>(b) (3 points)</b> Relate the classical natural frequency to a quantum excitation energy.</p><p><b>(c) (3 points)</b> Predict how the loss energy changes if effective carrier density is quadrupled.</p><p><b>(d) (3 points)</b> Distinguish a plasmon energy-loss signal from a single isolated atomic transition.</p>"
+   "prompt": "<p><b>(a) (3 points)</b> Explain why conduction electrons in a metal can be viewed as a dense plasma for this model.</p><p><b>(b) (3 points)</b> Relate the classical natural frequency to a quantum excitation energy.</p><p><b>(c) (3 points)</b> Predict how the loss energy changes if effective carrier density is quadrupled.</p><p><b>(d) (3 points)</b> Distinguish a plasmon energy-loss signal from a single isolated atomic transition.</p>",
+   "section": "3"
   },
   {
    "id": "FRQ-11",
