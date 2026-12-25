@@ -576,7 +576,8 @@ Feynman.add('3-06', 'practice', {
    "id": "FRQ-03",
    "page": 14,
    "title": "Unitary composition",
-   "prompt": "<p>An ideal device implements two successive passive spin-basis rotations <i>R<sub>1</sub></i> and <i>R<sub>2</sub></i>.</p><p><b>(a) (3 points)</b> Label the physical order of the two passive rotations and the component column on which they act.</p><p><b>(b) (3 points)</b> Derive the total matrix in the correct order and prove it is unitary.</p><p><b>(c) (3 points)</b> Construct the inverse operation and connect both results to probability conservation.</p><p><b>(d) (3 points)</b> Exchange two perpendicular-axis rotations and predict a measurement that distinguishes the order.</p>"
+   "prompt": "<p>A spin analyzer can be oriented by two successive rotations of its axes. Use passive component matrices <span class=\"fl-inline\">R_1,R_2</span> for the first and second frame changes.</p><p><b>(a) (3 points)</b> Define the initial component column and label the order of the rotations.</p><p><b>(b) (3 points)</b> Derive the total component matrix and prove it is unitary.</p><p><b>(c) (3 points)</b> Construct the inverse and relate the two results to total probability.</p><p><b>(d) (3 points)</b> For a state prepared along <span class=\"fl-inline\">+x</span>, compare a quarter-turn about <span class=\"fl-inline\">z</span> followed by one about the new <span class=\"fl-inline\">y</span> with the reversed sequence. What measurement along the final analyzer axis distinguishes the two orientations? Would changing coordinates alone have this effect?</p>",
+   "section": "2"
   },
   {
    "id": "FRQ-04",
