@@ -590,19 +590,22 @@ Feynman.add('1-39', 'practice', {
    "id": "FRQ-07",
    "page": 17,
    "title": "Two-species equilibrium",
-   "prompt": "<p>Species 1 has molecular mass <i>m</i>; species 2 has mass <i>9m</i>. They equilibrate at temperature <i>T</i>.</p><p><b>(a) (3 points)</b> Compare their mean translational kinetic energies.</p><p><b>(b) (3 points)</b> Compare RMS speeds.</p><p><b>(c) (3 points)</b> Compare RMS momentum magnitudes.</p><p><b>(d) (3 points)</b> Explain physically how collisions produce these relations.</p>"
+   "prompt": "<p>Species 1 has molecular mass <i>m</i>; species 2 has mass <i>9m</i>. They equilibrate at temperature <i>T</i>.</p><p><b>(a) (3 points)</b> Compare their mean translational kinetic energies.</p><p><b>(b) (3 points)</b> Compare RMS speeds.</p><p><b>(c) (3 points)</b> Compare RMS momentum magnitudes.</p><p><b>(d) (3 points)</b> Explain physically how collisions produce these relations.</p>",
+   "section": "4"
   },
   {
    "id": "FRQ-08",
    "page": 17,
    "title": "Center-of-mass collision proof",
-   "prompt": "<p>Two species collide elastically, with <b><i>w</i></b> <i>=</i> <b><i>v</i></b><i><sub>1</sub>-</i> <b><i>v</i></b><i><sub>2</sub></i> and <b><i>V</i></b> <i>=(m<sub>1</sub></i> <b><i>v</i></b><i><sub>1</sub>+m<sub>2</sub></i> <b><i>v</i></b><i><sub>2</sub>)/(m<sub>1</sub>+m<sub>2</sub>)</i>.</p><p><b>(a) (3 points)</b> Explain why equilibrium isotropy gives <i>mean(</i><b><i>w</i></b> <i>·</i> <b><i>V</i></b><i>)=0</i>.</p><p><b>(b) (3 points)</b> Expand this dot product.</p><p><b>(c) (3 points)</b> State the additional uncorrelated-velocity condition and derive equal mean kinetic energies.</p><p><b>(d) (3 points)</b> Identify a case where directed flow would invalidate the reasoning.</p>"
+   "prompt": "<p>In a dilute classical mixture with elastic collisions define <span class=\"fl-inline\">\\mathbf w=\\mathbf v_1-\\mathbf v_2</span> and <span class=\"fl-inline\">\\mathbf V=(m_1\\mathbf v_1+m_2\\mathbf v_2)/(m_1+m_2)</span>. Sample pairs from the equilibrium gas in its rest frame.</p><p><b>(a) (3 points)</b> State the angular assumption at fixed <span class=\"fl-inline\">\\mathbf V</span> and <span class=\"fl-inline\">|\\mathbf w|</span> that implies <span class=\"fl-inline\">\\langle\\mathbf w\\cdot\\mathbf V\\rangle=0</span>. Why is overall isotropy alone insufficient?</p><p><b>(b) (3 points)</b> Expand this dot product.</p><p><b>(c) (3 points)</b> State the additional uncorrelated-velocity condition and derive equal mean translational kinetic energies.</p><p><b>(d) (3 points)</b> Identify a case where directed flow would invalidate the reasoning.</p>",
+   "section": "4"
   },
   {
    "id": "FRQ-09",
    "page": 17,
    "title": "Thermometer thought experiment",
-   "prompt": "<p>Two gases have equal mean pressure but different molecular energy distributions and are coupled by a small movable object.</p><p><b>(a) (3 points)</b> Explain why the object can have zero mean force initially.</p><p><b>(b) (3 points)</b> Explain how its fluctuations can still transfer energy.</p><p><b>(c) (3 points)</b> State the final equilibrium condition for mean translational energy.</p><p><b>(d) (3 points)</b> Propose an observable indicating that equilibration is complete.</p>"
+   "prompt": "<p>Two gases have equal mean pressure but different molecular energy distributions and are coupled by a small movable object.</p><p><b>(a) (3 points)</b> Explain why the object can have zero mean force initially.</p><p><b>(b) (3 points)</b> Explain how its fluctuations can still transfer energy.</p><p><b>(c) (3 points)</b> State the final equilibrium condition for mean translational energy.</p><p><b>(d) (3 points)</b> Propose an observable indicating that equilibration is complete.</p>",
+   "section": "4"
   },
   {
    "id": "FRQ-10",
