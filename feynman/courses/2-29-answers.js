@@ -2,62 +2,62 @@ Feynman.add('2-29', 'answers', {
  "MCQ-01": {
   "answer": "D",
   "page": 3,
-  "why": "<p>Magnetic force is perpendicular to velocity.</p>"
+  "why": "<p>Magnetic force <span class=\"fl-inline\">q\\mathbf v\\times\\mathbf B</span> is perpendicular to velocity. The instantaneous power <span class=\"fl-inline\">\\mathbf F\\cdot\\mathbf v</span> vanishes. A moving charge with a transverse velocity component therefore turns while retaining its speed, energy and momentum magnitude.</p>"
  },
  "MCQ-02": {
   "answer": "B",
   "page": 3,
-  "why": "<p>Equate <i>qvB</i> with <i>vp/R</i>. It preserves the declared system, sign convention, dimensions, and domain of validity.</p>"
+  "why": "<p>The transverse momentum turns without changing its magnitude. It rotates at angular rate <span class=\"fl-inline\">v_\\perp/R</span>, so <span class=\"fl-inline\">p_\\perp v_\\perp/R=|q|v_\\perp B</span>. The parallel component contributes no magnetic force. Canceling <span class=\"fl-inline\">v_\\perp</span> gives the stated radius.</p>"
  },
  "MCQ-03": {
   "answer": "B",
   "page": 4,
-  "why": "<p>The parallel component persists while the perpendicular component circles.</p>"
+  "why": "<p>The magnetic force has no component along the field, so <span class=\"fl-inline\">v_\\parallel</span> stays constant. In the perpendicular plane it bends the path into a circle. The combination is a helix with pitch <span class=\"fl-inline\">v_\\parallel T</span> per cyclotron period <span class=\"fl-inline\">T</span>.</p>"
  },
  "MCQ-04": {
   "answer": "D",
   "page": 4,
-  "why": "<p>The Lorentz-force direction reverses with <i>q</i>.</p>"
+  "why": "<p>At the same velocity and magnetic field, changing <span class=\"fl-inline\">q</span> to <span class=\"fl-inline\">-q</span> reverses the Lorentz force. Its magnitude is unchanged. Thus the particle bends to the other side, and for the same momentum magnitude the radius stays fixed.</p>"
  },
  "MCQ-05": {
   "answer": "C",
   "page": 5,
-  "why": "<p>The path is a semicircle whose boundary separation is its diameter.</p>"
+  "why": "<p>After a half-turn, the entrance point and exit point are opposite ends of a diameter. The displacement along that diameter is <span class=\"fl-inline\">2R</span>. The distance traveled along the arc is <span class=\"fl-inline\">\\pi R</span>, a different quantity.</p>"
  },
  "MCQ-06": {
   "answer": "A",
   "page": 5,
-  "why": "<p>Momentum is linear in detector position.</p>"
+  "why": "<p>At fixed <span class=\"fl-inline\">B</span> and <span class=\"fl-inline\">|q|</span>, momentum is proportional to the detector coordinate, <span class=\"fl-inline\">p=|q|Bx/2</span>. The same factor multiplies an uncertainty in <span class=\"fl-inline\">x</span>. Dividing <span class=\"fl-inline\">\\Delta p</span> by <span class=\"fl-inline\">p</span> leaves <span class=\"fl-inline\">\\Delta x/x</span>.</p>"
  },
  "MCQ-07": {
   "answer": "D",
   "page": 6,
-  "why": "<p>Equal-radius circle geometry reduces angular sensitivity.</p>"
+  "why": "<p>A ray entering at a small angle <span class=\"fl-inline\">\\alpha</span> relative to the nominal direction returns to the detector line at <span class=\"fl-inline\">x=2R\\cos\\alpha</span>. Since <span class=\"fl-inline\">\\cos\\alpha\\simeq1-\\alpha^2/2</span>, the spread in position starts at second order in <span class=\"fl-inline\">\\alpha</span>. This is first-order direction focusing.</p>"
  },
  "MCQ-08": {
   "answer": "D",
   "page": 6,
-  "why": "<p>Charge-free divergence links axial gradient to radial fringe field.</p>"
+  "why": "<p>In an axisymmetric charge-free region <span class=\"fl-inline\">\\nabla\\cdot\\mathbf E=0</span>. A changing axial field means a small coaxial cylinder has unequal fluxes through its ends. Flux through its curved side must compensate, producing a radial component.</p>"
  },
  "MCQ-09": {
   "answer": "B",
   "page": 7,
-  "why": "<p>Cylindrical divergence supplies the factor one-half.</p>"
+  "why": "<p>For a thin cylinder of radius <span class=\"fl-inline\">r</span> and length <span class=\"fl-inline\">dz</span>, the end flux difference is <span class=\"fl-inline\">\\pi r^2(dE_z/dz)dz</span>. The side flux is <span class=\"fl-inline\">2\\pi r E_r dz</span>. Setting their sum to zero gives <span class=\"fl-inline\">E_r\\simeq-(r/2)dE_z/dz</span>.</p>"
  },
  "MCQ-10": {
   "answer": "A",
   "page": 7,
-  "why": "<p>The axial potential changes kinetic energy between fringes.</p>"
+  "why": "<p>The transverse impulse is <span class=\"fl-inline\">\\Delta p_r=q\\int E_r\\,dz/v_z</span>. The particle’s speed changes as it passes through the axial potential, and its radius can also change. Opposing fringe fields therefore need not produce equal and opposite impulses.</p>"
  },
  "MCQ-11": {
   "answer": "A",
   "page": 8,
-  "why": "<p>The entrance fringe supplies an azimuthal Lorentz impulse.</p>"
+  "why": "<p>At entry, an axial velocity and a radial fringe field give <span class=\"fl-inline\">qv_z B_r</span> in the azimuthal direction. A purely axial magnetic field could exert no force on that initially axial motion. The fringe supplies the rotation needed for focusing.</p>"
  },
  "MCQ-12": {
   "answer": "C",
   "page": 8,
-  "why": "<p>The two-stage focusing contains two factors of field.</p>"
+  "why": "<p>At fixed charge, reversing the lens field reverses the fringe-induced angular velocity. The radial force also contains the axial field, so its two sign reversals cancel. To leading order the focusing strength depends on <span class=\"fl-inline\">B_z^2</span>.</p>"
  },
  "MCQ-13": {
   "answer": "B",
@@ -127,62 +127,62 @@ Feynman.add('2-29', 'answers', {
  "MCQ-26": {
   "answer": "C",
   "page": 15,
-  "why": "<p>Magnetic force is perpendicular to velocity. In the changed situation, The radius doubles.</p>"
+  "why": "<p>The transverse turning rate of momentum requires <span class=\"fl-inline\">pv/R=|q|vB</span>. Canceling <span class=\"fl-inline\">v</span> gives <span class=\"fl-inline\">R=p/(|q|B)</span>. A particle with twice the entry momentum follows an arc with twice the radius.</p>"
  },
  "MCQ-27": {
   "answer": "A",
   "page": 16,
-  "why": "<p>Equate <i>qvB</i> with <i>vp/R</i>. In the changed situation, The relativistic transverse momentum.</p>"
+  "why": "<p>The Lorentz force changes relativistic momentum. The transverse component is <span class=\"fl-inline\">p_\\perp=\\gamma m v_\\perp</span>, where <span class=\"fl-inline\">\\gamma</span> depends on the full speed. This is the part whose direction turns in the plane normal to the field.</p>"
  },
  "MCQ-28": {
   "answer": "B",
   "page": 16,
-  "why": "<p>The parallel component persists while the perpendicular component circles. In the changed situation, A circle.</p>"
+  "why": "<p>The distance advanced along the field per revolution becomes zero. The perpendicular speed is still nonzero, so the magnetic force keeps turning the velocity in one plane. The helix reduces to a circle.</p>"
  },
  "MCQ-29": {
   "answer": "A",
   "page": 17,
-  "why": "<p>The Lorentz-force direction reverses with <i>q</i>. In the changed situation, Their radii are equal and their curves bend oppositely.</p>"
+  "why": "<p>The absolute charge sets the size <span class=\"fl-inline\">R=p/(|q|B)</span>, so both radii agree. The signed charge sets the direction of the force. The trajectories are mirror arcs on opposite sides of the initial tangent.</p>"
  },
  "MCQ-30": {
   "answer": "C",
   "page": 17,
-  "why": "<p>The path is a semicircle whose boundary separation is its diameter. In the changed situation, <i>p=|q|Bx/2</i>.</p>"
+  "why": "<p>Magnetic bending gives <span class=\"fl-inline\">p=|q|BR</span>. The displacement is the diameter, so <span class=\"fl-inline\">R=x/2</span> and <span class=\"fl-inline\">p=|q|Bx/2</span>. The sign of the bend can identify the sign of charge separately.</p>"
  },
  "MCQ-31": {
   "answer": "D",
   "page": 18,
-  "why": "<p>Momentum is linear in detector position. In the changed situation, It is halved.</p>"
+  "why": "<p>With all other sources of blur held fixed, the detector contribution scales linearly with its width. Halving that width halves <span class=\"fl-inline\">\\Delta x/x</span>. The total resolution can improve by less if the source or field also contributes appreciably.</p>"
  },
  "MCQ-32": {
   "answer": "C",
   "page": 19,
-  "why": "<p>Equal-radius circle geometry reduces angular sensitivity. In the changed situation, No; source size remains an instrumental contribution.</p>"
+  "why": "<p>A displacement of the starting point translates the whole circular orbit along the entrance line. For a starting position <span class=\"fl-inline\">x_0</span>, the image is at <span class=\"fl-inline\">x_0+2R\\cos\\alpha</span>. The linear dependence on <span class=\"fl-inline\">x_0</span> remains even though the linear angle term vanishes.</p>"
  },
  "MCQ-33": {
   "answer": "D",
   "page": 19,
-  "why": "<p>Charge-free divergence links axial gradient to radial fringe field. In the changed situation, Zero.</p>"
+  "why": "<p>Near the axis write <span class=\"fl-inline\">E_r=A(z)r</span>. The divergence equation gives <span class=\"fl-inline\">2A=-dE_z/dz</span>. If the derivative vanishes the first-order radial field vanishes. Higher powers of <span class=\"fl-inline\">r</span> can still matter away from the axis.</p>"
  },
  "MCQ-34": {
   "answer": "A",
   "page": 20,
-  "why": "<p>Cylindrical divergence supplies the factor one-half. In the changed situation, The radial field vanishes.</p>"
+  "why": "<p>A transverse field on the axis would choose a preferred azimuth in a rotationally symmetric system. The paraxial relation confirms this directly because its radial component is proportional to <span class=\"fl-inline\">r</span>.</p>"
  },
  "MCQ-35": {
   "answer": "C",
   "page": 20,
-  "why": "<p>The axial potential changes kinetic energy between fringes. In the changed situation, It retraces consistently through the conservative field.</p>"
+  "why": "<p>For <span class=\"fl-inline\">m\\ddot{\\mathbf r}=q\\mathbf E(\\mathbf r)</span> the acceleration depends only on position. Replacing <span class=\"fl-inline\">t</span> by <span class=\"fl-inline\">-t</span> reverses velocity and leaves acceleration unchanged. The particle retraces the original trajectory in reverse order.</p>"
  },
  "MCQ-36": {
   "answer": "A",
   "page": 21,
-  "why": "<p>The entrance fringe supplies an azimuthal Lorentz impulse. In the changed situation, Azimuthal velocity crossed with the strong axial field.</p>"
+  "why": "<p>The rotating velocity has a component perpendicular to <span class=\"fl-inline\">B_z</span>. Its cross product with the axial field gives <span class=\"fl-inline\">F_r=qv_\\phi B_z</span>. The rotation produced by the entrance fringe gives the inward sign for an initially parallel paraxial ray.</p>"
  },
  "MCQ-37": {
   "answer": "C",
   "page": 22,
-  "why": "<p>The two-stage focusing contains two factors of field. In the changed situation, The image rotation sense.</p>"
+  "why": "<p>The rotation angle is proportional to the signed field integral <span class=\"fl-inline\">\\int B_z\\,dz</span>. The focal strength depends on <span class=\"fl-inline\">\\int B_z^2\\,dz</span>. Measuring the rotation distinguishes polarities even when the two images focus at the same distance.</p>"
  },
  "MCQ-38": {
   "answer": "B",

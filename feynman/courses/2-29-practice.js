@@ -3,13 +3,14 @@ Feynman.add('2-29', 'practice', {
   {
    "id": "MCQ-01",
    "page": 4,
-   "prompt": "<p>What does a uniform magnetic field change for an isolated particle?</p>",
+   "prompt": "<p>A charged particle moves obliquely to a uniform magnetic field with no other force. What does that field change?</p>",
    "choices": [
     "Kinetic energy continuously.",
     "Rest mass.",
     "Charge magnitude.",
     "The direction of momentum, not its magnitude."
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-02",
@@ -20,7 +21,8 @@ Feynman.add('2-29', 'practice', {
     "<i>R=p<sub>⊥</sub> /(|q|B)</i>.",
     "<i>R=p<sub>⊥</sub> |q|B</i>.",
     "<i>R=m/(|q|Bp<sub>⊥</sub> )</i>."
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-03",
@@ -31,7 +33,8 @@ Feynman.add('2-29', 'practice', {
     "A cylindrical helix.",
     "A straight line only.",
     "A logarithmic spiral with changing speed."
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-04",
@@ -42,18 +45,20 @@ Feynman.add('2-29', 'practice', {
     "It changes kinetic energy.",
     "It eliminates the force.",
     "It reverses the sense of curvature."
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-05",
    "page": 4,
-   "prompt": "<p>In a <i>180<sup>°</sup></i> spectrometer, what is detector displacement <i>x</i>?</p>",
+   "prompt": "<p>In an ideal <span class=\"fl-inline\">180^\\circ</span> magnetic spectrometer, what is the displacement <span class=\"fl-inline\">x</span> between the entry and exit points on the detector line?</p>",
    "choices": [
     "Half the radius.",
     "The circumference.",
     "Twice the orbit radius.",
     "Independent of radius."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-06",
@@ -64,7 +69,8 @@ Feynman.add('2-29', 'practice', {
     "<i>Δ p/p≈ x/Δ x</i>.",
     "<i>Δ p=0</i> always.",
     "<i>Δ p/p≈(Δ x/x)<sup>2</sup></i>."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-07",
@@ -75,7 +81,8 @@ Feynman.add('2-29', 'practice', {
     "Opposite charges become neutral.",
     "Magnetic work equalizes energies.",
     "Equal-momentum rays with nearby entrance angles meet near one image point."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-08",
@@ -86,7 +93,8 @@ Feynman.add('2-29', 'practice', {
     "Magnetic monopoles.",
     "Particle rest mass.",
     "Spatial variation of the axial field."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-09",
@@ -97,7 +105,8 @@ Feynman.add('2-29', 'practice', {
     "<i>E<sub>r</sub> ≈ -(r/2)dE<sub>z</sub>/dz</i>.",
     "<i>E<sub>r</sub>=r<sup>2</sup>E<sub>z</sub></i>.",
     "<i>E<sub>r</sub>=(2/r)dE<sub>z</sub>/dz</i>."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-10",
@@ -108,7 +117,8 @@ Feynman.add('2-29', 'practice', {
     "Electric force does no work.",
     "The fields are actually identical in direction.",
     "Charge changes sign in the lens."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-11",
@@ -119,7 +129,8 @@ Feynman.add('2-29', 'practice', {
     "The uniform electric field.",
     "Gravity.",
     "A change in charge magnitude."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-12",
@@ -130,7 +141,8 @@ Feynman.add('2-29', 'practice', {
     "Focusing reverses outward.",
     "Focusing remains, while rotation reverses.",
     "Particle energy doubles."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-13",
@@ -278,134 +290,146 @@ Feynman.add('2-29', 'practice', {
   {
    "id": "MCQ-26",
    "page": 9,
-   "prompt": "<p>A particle enters with twice the momentum at fixed <i>B</i>. How does radius change?</p>",
+   "prompt": "<p>A charged particle enters a uniform magnetic field perpendicularly with twice its previous momentum. With charge and field unchanged, how does the orbit radius change?</p>",
    "choices": [
-    "The altered condition has no consequence in the stated model.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
+    "The radius halves.",
+    "The radius remains fixed because the field is unchanged.",
     "The radius doubles.",
-    "The chapter's governing relation cannot address this case at all."
-   ]
+    "The radius increases fourfold."
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-27",
    "page": 9,
-   "prompt": "<p>A relativistic particle is considered. Which momentum belongs in the formula?</p>",
+   "prompt": "<p>Which momentum goes into the magnetic orbit radius formula for a relativistic charge moving obliquely to the field?</p>",
    "choices": [
     "The relativistic transverse momentum.",
-    "The altered condition has no consequence in the stated model.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
-    "The chapter's governing relation cannot address this case at all."
-   ]
+    "The total momentum magnitude for every pitch angle.",
+    "Only the momentum parallel to the field.",
+    "The Newtonian transverse momentum <span class=\"fl-inline\">mv_\\perp</span> at every speed."
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-28",
    "page": 9,
-   "prompt": "<p>If the parallel component is set to zero, what remains?</p>",
+   "prompt": "<p>A particle moving helically in a uniform magnetic field is relaunched with zero parallel velocity and the same nonzero perpendicular velocity. What is the new path?</p>",
    "choices": [
-    "The altered condition has no consequence in the stated model.",
+    "A straight line along the field.",
     "A circle.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
-    "The chapter's governing relation cannot address this case at all."
-   ]
+    "A helix of twice the original pitch.",
+    "A spiral with a steadily decreasing radius."
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-29",
    "page": 9,
-   "prompt": "<p>Two equal-magnitude opposite charges enter together. What is symmetric?</p>",
+   "prompt": "<p>Opposite charges of equal magnitude enter the same uniform magnetic field perpendicularly with equal momenta in the same direction. How do their paths compare?</p>",
    "choices": [
     "Their radii are equal and their curves bend oppositely.",
-    "The altered condition has no consequence in the stated model.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
-    "The chapter's governing relation cannot address this case at all."
-   ]
+    "They follow the same arc on the same side.",
+    "They turn in opposite directions with different radii even at equal momentum.",
+    "The negative charge travels straight while the positive charge turns."
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-30",
    "page": 9,
-   "prompt": "<p>What momentum corresponds to <i>x</i>?</p>",
+   "prompt": "<p>A particle of known charge makes a semicircle in a perpendicular field <span class=\"fl-inline\">B</span>. What momentum corresponds to entry-to-exit displacement <span class=\"fl-inline\">x</span>?</p>",
    "choices": [
-    "The altered condition has no consequence in the stated model.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
+    "<span class=\"fl-inline\">p=2|q|Bx</span>.",
+    "<span class=\"fl-inline\">p=|q|Bx</span>.",
     "<i>p=|q|Bx/2</i>.",
-    "The chapter's governing relation cannot address this case at all."
-   ]
+    "<span class=\"fl-inline\">p=|q|Bx/\\pi</span>."
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-31",
    "page": 10,
-   "prompt": "<p>Detector width is halved. What happens to its contribution to relative momentum width?</p>",
+   "prompt": "<p>In a semicircle analyzer the detector’s spatial width is halved at a fixed central displacement. What happens to its contribution to relative momentum width?</p>",
    "choices": [
-    "The altered condition has no consequence in the stated model.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
-    "The chapter's governing relation cannot address this case at all.",
+    "It falls to one quarter.",
+    "It doubles.",
+    "It remains fixed because the central radius did not change.",
     "It is halved."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-32",
    "page": 10,
-   "prompt": "<p>Does the property remove finite source-size blur?</p>",
+   "prompt": "<p>Does first-order direction focusing in an ideal <span class=\"fl-inline\">180^\\circ</span> magnetic analyzer also remove blur from a source of finite width along the detector line?</p>",
    "choices": [
-    "The altered condition has no consequence in the stated model.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
-    "No; source size remains an instrumental contribution.",
-    "The chapter's governing relation cannot address this case at all."
-   ]
+    "Yes, every equal-momentum ray reaches one exact point.",
+    "Yes, finite source width changes only arrival time.",
+    "No, a distribution of entrance positions still broadens the image.",
+    "No, it converts the source width into a change of kinetic energy."
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-33",
    "page": 10,
-   "prompt": "<p>If <i>dE<sub>z</sub>/dz=0</i>, what is leading <i>E<sub>r</sub></i>?</p>",
+   "prompt": "<p>At a point where the axial gradient <span class=\"fl-inline\">dE_z/dz</span> vanishes, what is the leading term linear in radius of the radial electric field in a charge-free axisymmetric lens?</p>",
    "choices": [
-    "The altered condition has no consequence in the stated model.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
-    "The chapter's governing relation cannot address this case at all.",
+    "It equals the axial field.",
+    "It grows as <span class=\"fl-inline\">1/r</span>.",
+    "It is proportional to the particle’s charge sign.",
     "Zero."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-34",
    "page": 10,
-   "prompt": "<p>What happens exactly on axis?</p>",
+   "prompt": "<p>In a smooth axisymmetric electrostatic lens, what happens to the radial electric field exactly on the axis?</p>",
    "choices": [
     "The radial field vanishes.",
-    "The altered condition has no consequence in the stated model.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
-    "The chapter's governing relation cannot address this case at all."
-   ]
+    "It takes the maximum value of the axial field.",
+    "It becomes infinite at the origin of cylindrical coordinates.",
+    "It remains a nonzero constant set by electrode spacing."
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-35",
    "page": 10,
-   "prompt": "<p>If the entire trajectory is time-reversed, what should happen?</p>",
+   "prompt": "<p>A particle’s entire velocity is reversed at the exit of a static electrostatic lens. With no other forces or losses, what path does it follow?</p>",
    "choices": [
-    "The altered condition has no consequence in the stated model.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
+    "It must continue moving away from the lens.",
+    "It retraces only if the electric field also reverses.",
     "It retraces consistently through the conservative field.",
-    "The chapter's governing relation cannot address this case at all."
-   ]
+    "It follows a new path because the radial force necessarily reverses with velocity."
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-36",
    "page": 11,
-   "prompt": "<p>What then produces radial focusing?</p>",
+   "prompt": "<p>After the radial fringe field has given an electron azimuthal velocity in a magnetic lens, what produces the radial focusing force in the main field?</p>",
    "choices": [
     "Azimuthal velocity crossed with the strong axial field.",
-    "The altered condition has no consequence in the stated model.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
-    "The chapter's governing relation cannot address this case at all."
-   ]
+    "The axial velocity crossed with the axial magnetic field.",
+    "The magnetic field increasing the electron’s kinetic energy.",
+    "A radially outward force independent of the acquired rotation."
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-37",
    "page": 11,
-   "prompt": "<p>Which observable is odd in field polarity?</p>",
+   "prompt": "<p>An initially parallel beam passes through an axisymmetric magnetic lens. Which observable reverses sign when the lens current reverses?</p>",
    "choices": [
-    "The altered condition has no consequence in the stated model.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
+    "The magnitude of the beam energy.",
+    "The paraxial focusing strength.",
     "The image rotation sense.",
-    "The chapter's governing relation cannot address this case at all."
-   ]
+    "The magnitude of the lens field."
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-38",
