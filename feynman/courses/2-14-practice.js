@@ -243,178 +243,194 @@ Feynman.add('2-14', 'practice', {
   {
    "id": "MCQ-21",
    "page": 10,
-   "prompt": "<p>Which statement about wire vector potential is correct?</p>",
+   "prompt": "<p>For an ideal straight wire along <span class=\"fl-inline\">z</span>, how does an axially directed vector potential vary with distance <span class=\"fl-inline\">r</span> outside the wire?</p>",
    "choices": [
     "No gauge, boundary, orientation, or steady-current assumption is ever needed.",
     "The magnetic field is logarithmically divergent at infinity.",
     "The result is zero for every current and observation point.",
-    "Outside a long wire, <i>A<sub>z</sub></i> is logarithmic in radius."
-   ]
+    "Outside a long wire an axial potential <span class=\"fl-inline\">A_z</span> is logarithmic in radius."
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-22",
    "page": 10,
-   "prompt": "<p>Which consequence or diagnostic best follows from this statement: Outside a long wire, <i>A<sub>z</sub></i> is logarithmic in radius.</p>",
+   "prompt": "<p>Outside a long wire an axial potential <span class=\"fl-inline\">A_z</span> is logarithmic in radius. Which conclusion or test follows from this statement?</p>",
    "choices": [
     "Its radial derivative produces a <i>1/r</i> magnetic field.",
     "The result must be independent of current, distance, and source geometry.",
     "The magnetic field is logarithmically divergent at infinity.",
     "The conclusion requires electric charge to be destroyed."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-23",
    "page": 10,
-   "prompt": "<p>Which statement about wire magnetic field is correct?</p>",
+   "prompt": "<p>What is the azimuthal magnetic field at radius <span class=\"fl-inline\">r</span> outside a very long wire carrying current <span class=\"fl-inline\">I</span> along <span class=\"fl-inline\">z</span>?</p>",
    "choices": [
     "No gauge, boundary, orientation, or steady-current assumption is ever needed.",
     "It falls as <i>1/r<sup>2</sup></i>.",
-    "<i>B<sub>φ</sub>=μ<sub>0</sub>I/(2π r)</i> outside a long wire.",
+    "<span class=\"fl-inline\">B_\\phi=\\mu_0 I/(2\\pi r)</span> outside a long wire.",
     "The result is zero for every current and observation point."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-24",
    "page": 11,
-   "prompt": "<p>Which consequence or diagnostic best follows from this statement: <i>B<sub>φ</sub>=μ<sub>0</sub>I/(2π r)</i> outside a long wire.</p>",
+   "prompt": "<p><span class=\"fl-inline\">B_\\phi=\\mu_0 I/(2\\pi r)</span> outside a long wire. Which conclusion or test follows from this statement?</p>",
    "choices": [
     "The conclusion requires electric charge to be destroyed.",
     "It falls as <i>1/r<sup>2</sup></i>.",
     "Reversing current reverses circulation.",
     "The result must be independent of current, distance, and source geometry."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-25",
    "page": 11,
-   "prompt": "<p>Which statement about solenoid surface current is correct?</p>",
+   "prompt": "<p>A tightly wound solenoid has <span class=\"fl-inline\">n</span> turns per unit length and current <span class=\"fl-inline\">I</span> in each turn. What equivalent surface current does the winding produce?</p>",
    "choices": [
     "The result is zero for every current and observation point.",
-    "An ideal solenoid has surface-current density <i>K<sub>s</sub>=nI</i>.",
+    "The equivalent surface current density of a tight winding is <span class=\"fl-inline\">K_s=nI</span>.",
     "No gauge, boundary, orientation, or steady-current assumption is ever needed.",
     "Its units are coulombs per meter."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-26",
    "page": 11,
-   "prompt": "<p>Which consequence or diagnostic best follows from this statement: An ideal solenoid has surface-current density <i>K<sub>s</sub>=nI</i>.</p>",
+   "prompt": "<p>The equivalent surface current density of a tight winding is <span class=\"fl-inline\">K_s=nI</span>. Which conclusion or test follows from this statement?</p>",
    "choices": [
     "The conclusion requires electric charge to be destroyed.",
     "Its units are coulombs per meter.",
     "The result must be independent of current, distance, and source geometry.",
     "Its units are amperes per meter."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-27",
    "page": 11,
-   "prompt": "<p>Which statement about solenoid exterior potential is correct?</p>",
+   "prompt": "<p>In the cylindrically symmetric gauge, what is the azimuthal vector potential outside an ideal long solenoid carrying flux <span class=\"fl-inline\">\\Phi_B</span>?</p>",
    "choices": [
-    "Outside an ideal long solenoid, <i>A<sub>φ</sub>=Φ<sub>B</sub>/(2π r)</i>.",
+    "Outside an ideal long solenoid in the symmetric gauge, <span class=\"fl-inline\">A_\\phi=\\Phi_B/(2\\pi r)</span>.",
     "The result is zero for every current and observation point.",
     "No gauge, boundary, orientation, or steady-current assumption is ever needed.",
     "Zero exterior <i>B</i> forces <i>A</i> to vanish in every gauge."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-28",
    "page": 11,
-   "prompt": "<p>Which consequence or diagnostic best follows from this statement: Outside an ideal long solenoid, <i>A<sub>φ</sub>=Φ<sub>B</sub>/(2π r)</i>.</p>",
+   "prompt": "<p>Outside an ideal long solenoid in the symmetric gauge, <span class=\"fl-inline\">A_\\phi=\\Phi_B/(2\\pi r)</span>. Which conclusion or test follows from this statement?</p>",
    "choices": [
     "The result must be independent of current, distance, and source geometry.",
     "Its curl is locally zero while its circulation is nonzero.",
     "The conclusion requires electric charge to be destroyed.",
     "Zero exterior <i>B</i> forces <i>A</i> to vanish in every gauge."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-29",
    "page": 12,
-   "prompt": "<p>Which statement about solenoid interior potential is correct?</p>",
+   "prompt": "<p>What is the regular azimuthal vector potential inside an ideal long solenoid with uniform axial magnetic field <span class=\"fl-inline\">B</span>?</p>",
    "choices": [
-    "Inside uniform axial field, <i>A<sub>φ</sub>=Br/2</i>.",
+    "In the regular symmetric gauge inside uniform axial field, <span class=\"fl-inline\">A_\\phi=Br/2</span>.",
     "The result is zero for every current and observation point.",
     "No gauge, boundary, orientation, or steady-current assumption is ever needed.",
     "Inside <i>A<sub>φ</sub></i> must fall as <i>1/r</i>."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-30",
    "page": 12,
-   "prompt": "<p>Which consequence or diagnostic best follows from this statement: Inside uniform axial field, <i>A<sub>φ</sub>=Br/2</i>.</p>",
+   "prompt": "<p>In the regular symmetric gauge inside uniform axial field, <span class=\"fl-inline\">A_\\phi=Br/2</span>. Which conclusion or test follows from this statement?</p>",
    "choices": [
     "Inside <i>A<sub>φ</sub></i> must fall as <i>1/r</i>.",
     "The result must be independent of current, distance, and source geometry.",
-    "At the surface it matches <i>Ba/2</i> to the exterior branch.",
+    "At the surface <span class=\"fl-inline\">r=a</span> it matches the exterior branch at <span class=\"fl-inline\">Ba/2</span>.",
     "The conclusion requires electric charge to be destroyed."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-31",
    "page": 12,
-   "prompt": "<p>Which statement about rotating charge is correct?</p>",
+   "prompt": "<p>A long cylindrical shell of radius <span class=\"fl-inline\">a</span> carries uniform surface charge density <span class=\"fl-inline\">\\sigma</span> and rotates about its axis at angular speed <span class=\"fl-inline\">\\omega</span>. What is the surface current?</p>",
    "choices": [
     "No gauge, boundary, orientation, or steady-current assumption is ever needed.",
-    "A rotating charged shell has <i>K<sub>s</sub>=σ aω</i>.",
+    "A uniformly charged cylindrical shell rotating about its axis has <span class=\"fl-inline\">K_s=\\sigma a\\omega</span>.",
     "The result is zero for every current and observation point.",
     "Its rotating frame is an inertial frame."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-32",
    "page": 12,
-   "prompt": "<p>Which consequence or diagnostic best follows from this statement: A rotating charged shell has <i>K<sub>s</sub>=σ aω</i>.</p>",
+   "prompt": "<p>A uniformly charged cylindrical shell rotating about its axis has <span class=\"fl-inline\">K_s=\\sigma a\\omega</span>. Which conclusion or test follows from this statement?</p>",
    "choices": [
     "The conclusion requires electric charge to be destroyed.",
     "The result must be independent of current, distance, and source geometry.",
     "It produces an ideal-solenoid-like axial field.",
     "Its rotating frame is an inertial frame."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-33",
    "page": 12,
-   "prompt": "<p>Which statement about noninertial rotation is correct?</p>",
+   "prompt": "<p>Can one inertial frame remain at rest with every part of a rotating cylinder?</p>",
    "choices": [
     "The result is zero for every current and observation point.",
     "Rotation is equivalent to one global inertial translation.",
     "A frame rigidly rotating with a cylinder is noninertial.",
     "No gauge, boundary, orientation, or steady-current assumption is ever needed."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-34",
    "page": 13,
-   "prompt": "<p>Which consequence or diagnostic best follows from this statement: A frame rigidly rotating with a cylinder is noninertial.</p>",
+   "prompt": "<p>A frame rigidly rotating with a cylinder is noninertial. Which conclusion or test follows from this statement?</p>",
    "choices": [
     "Inertial electromagnetic equations cannot be transferred by treating every point as one common boost.",
     "Rotation is equivalent to one global inertial translation.",
     "The conclusion requires electric charge to be destroyed.",
     "The result must be independent of current, distance, and source geometry."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-35",
    "page": 13,
-   "prompt": "<p>Which statement about loop monopole cancellation is correct?</p>",
+   "prompt": "<p>In the usual free-space source integral, what happens to the leading far-field term of the vector potential of a closed current loop?</p>",
    "choices": [
-    "The result is zero for every current and observation point.",
-    "The <i>1/R</i> term of a closed-loop vector potential cancels.",
+    "The entire vector potential vanishes at every point outside the loop.",
+    "The <span class=\"fl-inline\">1/R</span> term of the free-space potential integral for a closed current loop cancels.",
     "A closed loop has a magnetic monopole term.",
     "No gauge, boundary, orientation, or steady-current assumption is ever needed."
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-36",
    "page": 13,
-   "prompt": "<p>Which consequence or diagnostic best follows from this statement: The <i>1/R</i> term of a closed-loop vector potential cancels.</p>",
+   "prompt": "<p>The <span class=\"fl-inline\">1/R</span> term of the free-space potential integral for a closed current loop cancels. Which conclusion or test follows from this statement?</p>",
    "choices": [
-    "It is proportional to <i>∮ d</i> <b><i>ℓ</i></b> <i>=0</i>.",
-    "The result must be independent of current, distance, and source geometry.",
+    "Its coefficient is proportional to <span class=\"fl-inline\">\\oint d\\boldsymbol\\ell'=\\mathbf 0</span>.",
+    "The remaining potential is independent of current and loop size.",
     "A closed loop has a magnetic monopole term.",
     "The conclusion requires electric charge to be destroyed."
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-37",

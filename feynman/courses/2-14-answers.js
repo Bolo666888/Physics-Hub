@@ -202,161 +202,161 @@ Feynman.add('2-14', 'answers', {
  "MCQ-21": {
   "answer": "D",
   "page": 16,
-  "why": "<p>The absolute reference of infinite-line potential is arbitrary. This option preserves the source-observer direction, gauge-invariant relation, and distance scaling required by the stated geometry. It also survives a curl, flux, or limiting-case check.</p>",
+  "why": "<p>For an axial potential depending only on <span class=\"fl-inline\">r</span>, the curl gives <span class=\"fl-inline\">B_\\phi=-dA_z/dr</span>. The exterior field is <span class=\"fl-inline\">\\mu_0 I/(2\\pi r)</span>. Integrating from a finite reference radius <span class=\"fl-inline\">r_0</span> gives <span class=\"fl-inline\">A_z(r)-A_z(r_0)=-(\\mu_0 I/2\\pi)\\ln(r/r_0)</span>.</p>",
   "other": {
-   "A": "<p>This option says \"No gauge, boundary, orientation, or steady-current assumption is ever needed.\" That conflicts with the governing idea: The absolute reference of infinite-line potential is arbitrary. It either changes a gauge convention into a physical law, reverses a cross product, confuses current with flux, applies the wrong power of distance, or ignores circuit closure.</p>",
-   "B": "<p>This option says \"The magnetic field is logarithmically divergent at infinity.\" That conflicts with the governing idea: The absolute reference of infinite-line potential is arbitrary. It either changes a gauge convention into a physical law, reverses a cross product, confuses current with flux, applies the wrong power of distance, or ignores circuit closure.</p>",
-   "C": "<p>This option says \"The result is zero for every current and observation point.\" That conflicts with the governing idea: The absolute reference of infinite-line potential is arbitrary. It either changes a gauge convention into a physical law, reverses a cross product, confuses current with flux, applies the wrong power of distance, or ignores circuit closure.</p>"
+   "A": "<p>An infinite wire requires a reference radius and a specified form of the vector potential.</p>",
+   "B": "<p>The logarithm belongs to this potential. The observable exterior field decreases as inverse distance.</p>",
+   "C": "<p>Setting the potential to zero at one reference radius cannot remove its nonzero slope elsewhere.</p>"
   }
  },
  "MCQ-22": {
   "answer": "A",
   "page": 16,
-  "why": "<p>The absolute reference of infinite-line potential is arbitrary. This option preserves the source-observer direction, gauge-invariant relation, and distance scaling required by the stated geometry. It also survives a curl, flux, or limiting-case check.</p>",
+  "why": "<p>Differentiate the logarithm. Its derivative is <span class=\"fl-inline\">1/r</span>, and the minus sign in the curl cancels the minus sign of the coefficient for positive current. Changing the reference radius adds only a constant to the potential.</p>",
   "other": {
-   "B": "<p>This option says \"The result must be independent of current, distance, and source geometry.\" That conflicts with the governing idea: The absolute reference of infinite-line potential is arbitrary. It either changes a gauge convention into a physical law, reverses a cross product, confuses current with flux, applies the wrong power of distance, or ignores circuit closure.</p>",
-   "C": "<p>This option says \"The magnetic field is logarithmically divergent at infinity.\" That conflicts with the governing idea: The absolute reference of infinite-line potential is arbitrary. It either changes a gauge convention into a physical law, reverses a cross product, confuses current with flux, applies the wrong power of distance, or ignores circuit closure.</p>",
-   "D": "<p>This option says \"The conclusion requires electric charge to be destroyed.\" That conflicts with the governing idea: The absolute reference of infinite-line potential is arbitrary. It either changes a gauge convention into a physical law, reverses a cross product, confuses current with flux, applies the wrong power of distance, or ignores circuit closure.</p>"
+   "B": "<p>The derivative depends linearly on current and falls as the inverse distance from the axis.</p>",
+   "C": "<p>The logarithm belongs to this potential. The observable exterior field decreases as inverse distance.</p>",
+   "D": "<p>Integrating a steady wire field into a potential changes no charge along the wire.</p>"
   }
  },
  "MCQ-23": {
   "answer": "C",
   "page": 17,
-  "why": "<p>Curl the logarithmic longitudinal potential. This option preserves the source-observer direction, gauge-invariant relation, and distance scaling required by the stated geometry. It also survives a curl, flux, or limiting-case check.</p>",
+  "why": "<p>A circle centered on a very long wire has constant tangential field by symmetry. The circulation <span class=\"fl-inline\">2\\pi r B_\\phi</span> equals <span class=\"fl-inline\">\\mu_0 I</span> outside the wire, giving the stated result. The sign is measured against the chosen azimuthal direction.</p>",
   "other": {
-   "A": "<p>This option says \"No gauge, boundary, orientation, or steady-current assumption is ever needed.\" That conflicts with the governing idea: Curl the logarithmic longitudinal potential. It either changes a gauge convention into a physical law, reverses a cross product, confuses current with flux, applies the wrong power of distance, or ignores circuit closure.</p>",
-   "B": "<p>This option says \"It falls as <i>1/r<sup>2</sup></i>.\" That conflicts with the governing idea: Curl the logarithmic longitudinal potential. It either changes a gauge convention into a physical law, reverses a cross product, confuses current with flux, applies the wrong power of distance, or ignores circuit closure.</p>",
-   "D": "<p>This option says \"The result is zero for every current and observation point.\" That conflicts with the governing idea: Curl the logarithmic longitudinal potential. It either changes a gauge convention into a physical law, reverses a cross product, confuses current with flux, applies the wrong power of distance, or ignores circuit closure.</p>"
+   "A": "<p>The centered circular path is useful because a steady long wire has cylindrical symmetry.</p>",
+   "B": "<p>An inverse-square field would make the circulation fall as <span class=\"fl-inline\">1/r</span> for loops enclosing the same current.</p>",
+   "D": "<p>Any nonzero current threading the circle produces nonzero circulation.</p>"
   }
  },
  "MCQ-24": {
   "answer": "C",
   "page": 18,
-  "why": "<p>Curl the logarithmic longitudinal potential. This option preserves the source-observer direction, gauge-invariant relation, and distance scaling required by the stated geometry. It also survives a curl, flux, or limiting-case check.</p>",
+  "why": "<p>Keep the integration direction fixed. Replacing <span class=\"fl-inline\">I</span> by <span class=\"fl-inline\">-I</span> reverses the sign of every azimuthal field component and of the loop integral. The magnitude at a given radius stays the same.</p>",
   "other": {
-   "A": "<p>This option says \"The conclusion requires electric charge to be destroyed.\" That conflicts with the governing idea: Curl the logarithmic longitudinal potential. It either changes a gauge convention into a physical law, reverses a cross product, confuses current with flux, applies the wrong power of distance, or ignores circuit closure.</p>",
-   "B": "<p>This option says \"It falls as <i>1/r<sup>2</sup></i>.\" That conflicts with the governing idea: Curl the logarithmic longitudinal potential. It either changes a gauge convention into a physical law, reverses a cross product, confuses current with flux, applies the wrong power of distance, or ignores circuit closure.</p>",
-   "D": "<p>This option says \"The result must be independent of current, distance, and source geometry.\" That conflicts with the governing idea: Curl the logarithmic longitudinal potential. It either changes a gauge convention into a physical law, reverses a cross product, confuses current with flux, applies the wrong power of distance, or ignores circuit closure.</p>"
+   "A": "<p>The experiment can reverse a current in a complete circuit without losing electric charge.</p>",
+   "B": "<p>An inverse-square field would make the circulation fall as <span class=\"fl-inline\">1/r</span> for loops enclosing the same current.</p>",
+   "D": "<p>The field depends on the signed current and the distance from the wire.</p>"
   }
  },
  "MCQ-25": {
   "answer": "B",
   "page": 18,
-  "why": "<p>Turns per length times current gives sheet current. This option preserves the source-observer direction, gauge-invariant relation, and distance scaling required by the stated geometry. It also survives a curl, flux, or limiting-case check.</p>",
+  "why": "<p>Cut across the windings along an axial length <span class=\"fl-inline\">L</span>. That cut crosses <span class=\"fl-inline\">nL</span> turns, each carrying current <span class=\"fl-inline\">I</span> around the cylinder. The crossing current per unit cut length is <span class=\"fl-inline\">(nL)I/L=nI</span>, the equivalent azimuthal sheet current.</p>",
   "other": {
-   "A": "<p>This option says \"The result is zero for every current and observation point.\" That conflicts with the governing idea: Turns per length times current gives sheet current. It either changes a gauge convention into a physical law, reverses a cross product, confuses current with flux, applies the wrong power of distance, or ignores circuit closure.</p>",
-   "C": "<p>This option says \"No gauge, boundary, orientation, or steady-current assumption is ever needed.\" That conflicts with the governing idea: Turns per length times current gives sheet current. It either changes a gauge convention into a physical law, reverses a cross product, confuses current with flux, applies the wrong power of distance, or ignores circuit closure.</p>",
-   "D": "<p>This option says \"Its units are coulombs per meter.\" That conflicts with the governing idea: Turns per length times current gives sheet current. It either changes a gauge convention into a physical law, reverses a cross product, confuses current with flux, applies the wrong power of distance, or ignores circuit closure.</p>"
+   "A": "<p>The crossings of the turns add along an axial cut for a winding carrying nonzero current.</p>",
+   "C": "<p>Treating the turns as a uniform sheet requires dense winding and a specified winding direction.</p>",
+   "D": "<p>Coulombs per meter describes line charge. The sheet current counts charge crossing per time per length.</p>"
   }
  },
  "MCQ-26": {
   "answer": "D",
   "page": 19,
-  "why": "<p>Turns per length times current gives sheet current. This option preserves the source-observer direction, gauge-invariant relation, and distance scaling required by the stated geometry. It also survives a curl, flux, or limiting-case check.</p>",
+  "why": "<p>The number of turns is dimensionless, so <span class=\"fl-inline\">n</span> has units of inverse meters. Multiplying by current gives amperes per meter. Integrating this sheet density over an axial distance gives the total current crossing the cut.</p>",
   "other": {
-   "A": "<p>This option says \"The conclusion requires electric charge to be destroyed.\" That conflicts with the governing idea: Turns per length times current gives sheet current. It either changes a gauge convention into a physical law, reverses a cross product, confuses current with flux, applies the wrong power of distance, or ignores circuit closure.</p>",
-   "B": "<p>This option says \"Its units are coulombs per meter.\" That conflicts with the governing idea: Turns per length times current gives sheet current. It either changes a gauge convention into a physical law, reverses a cross product, confuses current with flux, applies the wrong power of distance, or ignores circuit closure.</p>",
-   "C": "<p>This option says \"The result must be independent of current, distance, and source geometry.\" That conflicts with the governing idea: Turns per length times current gives sheet current. It either changes a gauge convention into a physical law, reverses a cross product, confuses current with flux, applies the wrong power of distance, or ignores circuit closure.</p>"
+   "A": "<p>Each turn carries a continuous current around the cylinder, with no destruction of charge.</p>",
+   "B": "<p>Coulombs per meter describes line charge. The sheet current counts charge crossing per time per length.</p>",
+   "C": "<p>Both turn density and current per turn determine the effective surface current.</p>"
   }
  },
  "MCQ-27": {
   "answer": "A",
   "page": 19,
-  "why": "<p>The exterior region encircles excluded magnetic flux. This option preserves the source-observer direction, gauge-invariant relation, and distance scaling required by the stated geometry. It also survives a curl, flux, or limiting-case check.</p>",
+  "why": "<p>A circular loop outside the solenoid links the entire interior flux. In a symmetric gauge <span class=\"fl-inline\">\\mathbf A</span> is tangential and constant in magnitude on that loop. Stokes’s theorem gives <span class=\"fl-inline\">2\\pi r A_\\phi=\\Phi_B</span>, so the potential falls as <span class=\"fl-inline\">1/r</span>.</p>",
   "other": {
-   "B": "<p>This option says \"The result is zero for every current and observation point.\" That conflicts with the governing idea: The exterior region encircles excluded magnetic flux. It either changes a gauge convention into a physical law, reverses a cross product, confuses current with flux, applies the wrong power of distance, or ignores circuit closure.</p>",
-   "C": "<p>This option says \"No gauge, boundary, orientation, or steady-current assumption is ever needed.\" That conflicts with the governing idea: The exterior region encircles excluded magnetic flux. It either changes a gauge convention into a physical law, reverses a cross product, confuses current with flux, applies the wrong power of distance, or ignores circuit closure.</p>",
-   "D": "<p>This option says \"Zero exterior <i>B</i> forces <i>A</i> to vanish in every gauge.\" That conflicts with the governing idea: The exterior region encircles excluded magnetic flux. It either changes a gauge convention into a physical law, reverses a cross product, confuses current with flux, applies the wrong power of distance, or ignores circuit closure.</p>"
+   "B": "<p>A nonzero interior flux requires nonzero circulation even in the exterior.</p>",
+   "C": "<p>The explicit potential uses a symmetric gauge, an oriented loop and the ideal long-solenoid limit.</p>",
+   "D": "<p>A smooth single-valued gauge transformation cannot erase a nonzero closed circulation around linked flux.</p>"
   }
  },
  "MCQ-28": {
   "answer": "B",
   "page": 20,
-  "why": "<p>The exterior region encircles excluded magnetic flux. This option preserves the source-observer direction, gauge-invariant relation, and distance scaling required by the stated geometry. It also survives a curl, flux, or limiting-case check.</p>",
+  "why": "<p>Outside the winding <span class=\"fl-inline\">rA_\\phi</span> is constant, so <span class=\"fl-inline\">B_z=(1/r)d(rA_\\phi)/dr=0</span>. Yet the circulation is <span class=\"fl-inline\">\\Phi_B</span>. The disk spanning the circle passes through the interior where the magnetic field is nonzero.</p>",
   "other": {
-   "A": "<p>This option says \"The result must be independent of current, distance, and source geometry.\" That conflicts with the governing idea: The exterior region encircles excluded magnetic flux. It either changes a gauge convention into a physical law, reverses a cross product, confuses current with flux, applies the wrong power of distance, or ignores circuit closure.</p>",
-   "C": "<p>This option says \"The conclusion requires electric charge to be destroyed.\" That conflicts with the governing idea: The exterior region encircles excluded magnetic flux. It either changes a gauge convention into a physical law, reverses a cross product, confuses current with flux, applies the wrong power of distance, or ignores circuit closure.</p>",
-   "D": "<p>This option says \"Zero exterior <i>B</i> forces <i>A</i> to vanish in every gauge.\" That conflicts with the governing idea: The exterior region encircles excluded magnetic flux. It either changes a gauge convention into a physical law, reverses a cross product, confuses current with flux, applies the wrong power of distance, or ignores circuit closure.</p>"
+   "A": "<p>Increasing the linked flux increases the circulation. Changing the radius changes the local potential.</p>",
+   "C": "<p>The winding maintains its steady current while the exterior loop samples the linked flux.</p>",
+   "D": "<p>A smooth single-valued gauge transformation cannot erase a nonzero closed circulation around linked flux.</p>"
   }
  },
  "MCQ-29": {
   "answer": "A",
   "page": 21,
-  "why": "<p>Use vector-potential circulation around a radius-<i>r</i> circle. This option preserves the source-observer direction, gauge-invariant relation, and distance scaling required by the stated geometry. It also survives a curl, flux, or limiting-case check.</p>",
+  "why": "<p>Inside the winding, a circle of radius <span class=\"fl-inline\">r</span> links only the flux <span class=\"fl-inline\">B\\pi r^2</span>. Equate this to the circulation <span class=\"fl-inline\">2\\pi r A_\\phi</span> in the symmetric gauge. Dividing gives <span class=\"fl-inline\">A_\\phi=Br/2</span>, regular on the axis.</p>",
   "other": {
-   "B": "<p>This option says \"The result is zero for every current and observation point.\" That conflicts with the governing idea: Use vector-potential circulation around a radius-<i>r</i> circle. It either changes a gauge convention into a physical law, reverses a cross product, confuses current with flux, applies the wrong power of distance, or ignores circuit closure.</p>",
-   "C": "<p>This option says \"No gauge, boundary, orientation, or steady-current assumption is ever needed.\" That conflicts with the governing idea: Use vector-potential circulation around a radius-<i>r</i> circle. It either changes a gauge convention into a physical law, reverses a cross product, confuses current with flux, applies the wrong power of distance, or ignores circuit closure.</p>",
-   "D": "<p>This option says \"Inside <i>A<sub>φ</sub></i> must fall as <i>1/r</i>.\" That conflicts with the governing idea: Use vector-potential circulation around a radius-<i>r</i> circle. It either changes a gauge convention into a physical law, reverses a cross product, confuses current with flux, applies the wrong power of distance, or ignores circuit closure.</p>"
+   "B": "<p>A circle of nonzero radius inside a nonzero uniform field links nonzero flux.</p>",
+   "C": "<p>Regularity at the axis excludes an additional singular term proportional to <span class=\"fl-inline\">1/r</span>.</p>",
+   "D": "<p>The inverse-radius branch applies outside where linked flux is constant. Inside it grows with area.</p>"
   }
  },
  "MCQ-30": {
   "answer": "C",
   "page": 21,
-  "why": "<p>Use vector-potential circulation around a radius-<i>r</i> circle. This option preserves the source-observer direction, gauge-invariant relation, and distance scaling required by the stated geometry. It also survives a curl, flux, or limiting-case check.</p>",
+  "why": "<p>At the surface <span class=\"fl-inline\">r=a</span> the inside formula gives <span class=\"fl-inline\">Ba/2</span>. The exterior potential gives <span class=\"fl-inline\">B\\pi a^2/(2\\pi a)</span>, the same value. The radial derivative can still change abruptly across the ideal surface current.</p>",
   "other": {
-   "A": "<p>This option says \"Inside <i>A<sub>φ</sub></i> must fall as <i>1/r</i>.\" That conflicts with the governing idea: Use vector-potential circulation around a radius-<i>r</i> circle. It either changes a gauge convention into a physical law, reverses a cross product, confuses current with flux, applies the wrong power of distance, or ignores circuit closure.</p>",
-   "B": "<p>This option says \"The result must be independent of current, distance, and source geometry.\" That conflicts with the governing idea: Use vector-potential circulation around a radius-<i>r</i> circle. It either changes a gauge convention into a physical law, reverses a cross product, confuses current with flux, applies the wrong power of distance, or ignores circuit closure.</p>",
-   "D": "<p>This option says \"The conclusion requires electric charge to be destroyed.\" That conflicts with the governing idea: Use vector-potential circulation around a radius-<i>r</i> circle. It either changes a gauge convention into a physical law, reverses a cross product, confuses current with flux, applies the wrong power of distance, or ignores circuit closure.</p>"
+   "A": "<p>The inverse-radius branch applies outside where linked flux is constant. Inside it grows with area.</p>",
+   "B": "<p>The matching value is proportional to the interior field and to the solenoid radius.</p>",
+   "D": "<p>The two branches join without any loss of charge from the steady winding.</p>"
   }
  },
  "MCQ-31": {
   "answer": "B",
   "page": 22,
-  "why": "<p>Moving surface charge constitutes current. This option preserves the source-observer direction, gauge-invariant relation, and distance scaling required by the stated geometry. It also survives a curl, flux, or limiting-case check.</p>",
+  "why": "<p>A point on the cylinder moves at tangential speed <span class=\"fl-inline\">a\\omega</span>. Each second a strip of surface of that width crosses a unit length of an axial cut. Multiplying by the signed surface charge density gives azimuthal current per length <span class=\"fl-inline\">\\sigma a\\omega</span>.</p>",
   "other": {
-   "A": "<p>This option says \"No gauge, boundary, orientation, or steady-current assumption is ever needed.\" That conflicts with the governing idea: Moving surface charge constitutes current. It either changes a gauge convention into a physical law, reverses a cross product, confuses current with flux, applies the wrong power of distance, or ignores circuit closure.</p>",
-   "C": "<p>This option says \"The result is zero for every current and observation point.\" That conflicts with the governing idea: Moving surface charge constitutes current. It either changes a gauge convention into a physical law, reverses a cross product, confuses current with flux, applies the wrong power of distance, or ignores circuit closure.</p>",
-   "D": "<p>This option says \"Its rotating frame is an inertial frame.\" That conflicts with the governing idea: Moving surface charge constitutes current. It either changes a gauge convention into a physical law, reverses a cross product, confuses current with flux, applies the wrong power of distance, or ignores circuit closure.</p>"
+   "A": "<p>The radius, rotation axis, charge sign and orientation of angular velocity fix the current.</p>",
+   "C": "<p>For nonzero charge density and angular velocity the moving surface transports charge past any axial cut.</p>",
+   "D": "<p>A surface element changes the direction of its velocity continuously and therefore has centripetal acceleration.</p>"
   }
  },
  "MCQ-32": {
   "answer": "C",
   "page": 22,
-  "why": "<p>Moving surface charge constitutes current. This option preserves the source-observer direction, gauge-invariant relation, and distance scaling required by the stated geometry. It also survives a curl, flux, or limiting-case check.</p>",
+  "why": "<p>The rotating charge produces a circulating sheet current just like the effective winding of a long solenoid. Replacing <span class=\"fl-inline\">nI</span> by <span class=\"fl-inline\">\\sigma a\\omega</span> gives the approximate interior axial field <span class=\"fl-inline\">B_z=\\mu_0\\sigma a\\omega</span> for a signed angular velocity and negligible end effects.</p>",
   "other": {
-   "A": "<p>This option says \"The conclusion requires electric charge to be destroyed.\" That conflicts with the governing idea: Moving surface charge constitutes current. It either changes a gauge convention into a physical law, reverses a cross product, confuses current with flux, applies the wrong power of distance, or ignores circuit closure.</p>",
-   "B": "<p>This option says \"The result must be independent of current, distance, and source geometry.\" That conflicts with the governing idea: Moving surface charge constitutes current. It either changes a gauge convention into a physical law, reverses a cross product, confuses current with flux, applies the wrong power of distance, or ignores circuit closure.</p>",
-   "D": "<p>This option says \"Its rotating frame is an inertial frame.\" That conflicts with the governing idea: Moving surface charge constitutes current. It either changes a gauge convention into a physical law, reverses a cross product, confuses current with flux, applies the wrong power of distance, or ignores circuit closure.</p>"
+   "A": "<p>The same charges circulate repeatedly around the shell without any charge ending its path.</p>",
+   "B": "<p>The field depends on surface charge density, radius and angular velocity through the sheet current.</p>",
+   "D": "<p>A surface element changes the direction of its velocity continuously and therefore has centripetal acceleration.</p>"
   }
  },
  "MCQ-33": {
   "answer": "C",
   "page": 23,
-  "why": "<p>Different points have different velocity directions and centripetal acceleration. This option preserves the source-observer direction, gauge-invariant relation, and distance scaling required by the stated geometry. It also survives a curl, flux, or limiting-case check.</p>",
+  "why": "<p>Points on the cylinder have centripetal acceleration and different velocity directions at the same instant. A single inertial frame changes its origin by uniform straight-line motion. It cannot follow all the rotating points at once.</p>",
   "other": {
-   "A": "<p>This option says \"The result is zero for every current and observation point.\" That conflicts with the governing idea: Different points have different velocity directions and centripetal acceleration. It either changes a gauge convention into a physical law, reverses a cross product, confuses current with flux, applies the wrong power of distance, or ignores circuit closure.</p>",
-   "B": "<p>This option says \"Rotation is equivalent to one global inertial translation.\" That conflicts with the governing idea: Different points have different velocity directions and centripetal acceleration. It either changes a gauge convention into a physical law, reverses a cross product, confuses current with flux, applies the wrong power of distance, or ignores circuit closure.</p>",
-   "D": "<p>This option says \"No gauge, boundary, orientation, or steady-current assumption is ever needed.\" That conflicts with the governing idea: Different points have different velocity directions and centripetal acceleration. It either changes a gauge convention into a physical law, reverses a cross product, confuses current with flux, applies the wrong power of distance, or ignores circuit closure.</p>"
+   "A": "<p>Rotation at finite radius gives a nonzero acceleration <span class=\"fl-inline\">a\\omega^2</span> even for constant angular speed.</p>",
+   "B": "<p>Points on opposite sides of the cylinder move in opposite directions even when their speeds match.</p>",
+   "D": "<p>A frame change must specify both the point of interest and its instantaneous velocity.</p>"
   }
  },
  "MCQ-34": {
   "answer": "A",
   "page": 24,
-  "why": "<p>Different points have different velocity directions and centripetal acceleration. This option preserves the source-observer direction, gauge-invariant relation, and distance scaling required by the stated geometry. It also survives a curl, flux, or limiting-case check.</p>",
+  "why": "<p>A Lorentz boost can momentarily bring one small surface patch to rest. A point diametrically opposite has the opposite velocity and needs a different boost. A full rotating description must account for this position dependence and acceleration.</p>",
   "other": {
-   "B": "<p>This option says \"Rotation is equivalent to one global inertial translation.\" That conflicts with the governing idea: Different points have different velocity directions and centripetal acceleration. It either changes a gauge convention into a physical law, reverses a cross product, confuses current with flux, applies the wrong power of distance, or ignores circuit closure.</p>",
-   "C": "<p>This option says \"The conclusion requires electric charge to be destroyed.\" That conflicts with the governing idea: Different points have different velocity directions and centripetal acceleration. It either changes a gauge convention into a physical law, reverses a cross product, confuses current with flux, applies the wrong power of distance, or ignores circuit closure.</p>",
-   "D": "<p>This option says \"The result must be independent of current, distance, and source geometry.\" That conflicts with the governing idea: Different points have different velocity directions and centripetal acceleration. It either changes a gauge convention into a physical law, reverses a cross product, confuses current with flux, applies the wrong power of distance, or ignores circuit closure.</p>"
+   "B": "<p>Points on opposite sides of the cylinder move in opposite directions even when their speeds match.</p>",
+   "C": "<p>A careful treatment of rotating observers preserves the electric charge carried by each surface element.</p>",
+   "D": "<p>Local velocity depends on radius, so the required instantaneous frame varies across the cylinder.</p>"
   }
  },
  "MCQ-35": {
   "answer": "B",
   "page": 24,
-  "why": "<p>Circuit closure removes the leading directed-element sum. This option preserves the source-observer direction, gauge-invariant relation, and distance scaling required by the stated geometry. It also survives a curl, flux, or limiting-case check.</p>",
+  "why": "<p>Far from a localized loop the leading term in the inverse source distance is a common <span class=\"fl-inline\">1/R</span> for every wire element. Its coefficient is proportional to the sum of the directed length elements. That sum vanishes when the loop closes.</p>",
   "other": {
-   "A": "<p>This option says \"The result is zero for every current and observation point.\" That conflicts with the governing idea: Circuit closure removes the leading directed-element sum. It either changes a gauge convention into a physical law, reverses a cross product, confuses current with flux, applies the wrong power of distance, or ignores circuit closure.</p>",
-   "C": "<p>This option says \"A closed loop has a magnetic monopole term.\" That conflicts with the governing idea: Circuit closure removes the leading directed-element sum. It either changes a gauge convention into a physical law, reverses a cross product, confuses current with flux, applies the wrong power of distance, or ignores circuit closure.</p>",
-   "D": "<p>This option says \"No gauge, boundary, orientation, or steady-current assumption is ever needed.\" That conflicts with the governing idea: Circuit closure removes the leading directed-element sum. It either changes a gauge convention into a physical law, reverses a cross product, confuses current with flux, applies the wrong power of distance, or ignores circuit closure.</p>"
+   "A": "<p>Only the common leading term cancels. The next term can give a nonzero potential and field.</p>",
+   "C": "<p>An ordinary localized closed current produces no magnetic monopole field. Its leading dipole term comes from the next order.</p>",
+   "D": "<p>The proof uses a complete closed path and a distance large compared with the loop size.</p>"
   }
  },
  "MCQ-36": {
   "answer": "A",
   "page": 25,
-  "why": "<p>Circuit closure removes the leading directed-element sum. This option preserves the source-observer direction, gauge-invariant relation, and distance scaling required by the stated geometry. It also survives a curl, flux, or limiting-case check.</p>",
+  "why": "<p>Writing the element as <span class=\"fl-inline\">d\\boldsymbol\\ell'=d\\mathbf r'</span> makes the cancellation explicit. The integral equals the final position minus the initial one, which is zero. The first surviving term for an ordinary loop is the magnetic dipole potential.</p>",
   "other": {
-   "B": "<p>This option says \"The result must be independent of current, distance, and source geometry.\" That conflicts with the governing idea: Circuit closure removes the leading directed-element sum. It either changes a gauge convention into a physical law, reverses a cross product, confuses current with flux, applies the wrong power of distance, or ignores circuit closure.</p>",
-   "C": "<p>This option says \"A closed loop has a magnetic monopole term.\" That conflicts with the governing idea: Circuit closure removes the leading directed-element sum. It either changes a gauge convention into a physical law, reverses a cross product, confuses current with flux, applies the wrong power of distance, or ignores circuit closure.</p>",
-   "D": "<p>This option says \"The conclusion requires electric charge to be destroyed.\" That conflicts with the governing idea: Circuit closure removes the leading directed-element sum. It either changes a gauge convention into a physical law, reverses a cross product, confuses current with flux, applies the wrong power of distance, or ignores circuit closure.</p>"
+   "B": "<p>A dipole term remains for a typical loop and scales with current times loop area.</p>",
+   "C": "<p>An ordinary localized closed current produces no magnetic monopole field. Its leading dipole term comes from the next order.</p>",
+   "D": "<p>Circuit closure is consistent with conserving charge and is exactly what removes the leading term.</p>"
   }
  },
  "MCQ-37": {
