@@ -653,19 +653,22 @@ Feynman.add('2-11', 'practice', {
    "id": "FRQ-08",
    "page": 19,
    "title": "Langevin saturation and linear-response boundary",
-   "prompt": "<p>The dimensionless orienting strength <i>a=p<sub>0</sub>E/(k<sub>B</sub>T)</i> is not always small.</p><p><b>(a)</b> (3 points) State the exact classical independent-dipole polarization in terms of the Langevin function.</p><p><b>(b)</b> (3 points) Recover the weak-field limit and identify its domain of validity.</p><p><b>(c)</b> (3 points) Find the strong-field limit and explain why linear extrapolation fails.</p><p><b>(d)</b> (3 points) Discuss two real effects omitted even by the exact independent-dipole formula.</p>"
+   "prompt": "<p>The dimensionless orienting strength <i>a=p<sub>0</sub>E/(k<sub>B</sub>T)</i> is not always small.</p><p><b>(a)</b> (3 points) State the exact classical independent-dipole polarization in terms of the Langevin function.</p><p><b>(b)</b> (3 points) Recover the weak-field limit and identify its domain of validity.</p><p><b>(c)</b> (3 points) Find the strong-field limit and explain why linear extrapolation fails.</p><p><b>(d)</b> (3 points) Discuss two real effects omitted even by the exact independent-dipole formula.</p>",
+   "section": "3"
   },
   {
    "id": "FRQ-09",
    "page": 19,
    "title": "Cavity boundary conditions",
-   "prompt": "<p>A uniformly polarized dielectric contains three imagined narrow cavities: one parallel to the field, one perpendicular, and one spherical.</p><p><b>(a)</b> (3 points) Use electrostatic circulation to determine the parallel-slot field.</p><p><b>(b)</b> (3 points) Use normal displacement continuity to determine the perpendicular-slot field.</p><p><b>(c)</b> (3 points) State the spherical-cavity result and order the three fields for positive aligned <i>P</i>.</p><p><b>(d)</b> (3 points) Explain why differing answers do not violate uniqueness or Maxwell's equations.</p>"
+   "prompt": "<p>A uniformly polarized dielectric contains three imagined narrow cavities: one parallel to the field, one perpendicular, and one spherical.</p><p><b>(a)</b> (3 points) Use electrostatic circulation to determine the parallel-slot field.</p><p><b>(b)</b> (3 points) Use normal displacement continuity to determine the perpendicular-slot field.</p><p><b>(c)</b> (3 points) State the spherical-cavity result and order the three fields for positive aligned <i>P</i>.</p><p><b>(d)</b> (3 points) Explain why differing answers do not violate uniqueness or Maxwell's equations.</p>",
+   "section": "4"
   },
   {
    "id": "FRQ-10",
    "page": 19,
    "title": "Spherical Lorentz field by superposition",
-   "prompt": "<p>A spherical portion is conceptually removed from a large uniformly polarized medium.</p><p><b>(a)</b> (3 points) Describe the plug-superposition construction and identify the polarized plug's internal field.</p><p><b>(b)</b> (3 points) Derive the field remaining in the empty spherical cavity.</p><p><b>(c)</b> (3 points) Explain how this becomes a molecular local-field approximation.</p><p><b>(d)</b> (3 points) Identify three circumstances in which near-neighbour corrections cannot be ignored.</p>"
+   "prompt": "<p>A spherical portion is conceptually removed from a large uniformly polarized medium.</p><p><b>(a)</b> (3 points) Describe the plug-superposition construction and identify the polarized plug's internal field.</p><p><b>(b)</b> (3 points) Derive the field remaining in the empty spherical cavity.</p><p><b>(c)</b> (3 points) Explain how this becomes a molecular local-field approximation.</p><p><b>(d)</b> (3 points) Identify three circumstances in which near-neighbour corrections cannot be ignored.</p>",
+   "section": "4"
   },
   {
    "id": "FRQ-11",
