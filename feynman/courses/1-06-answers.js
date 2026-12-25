@@ -252,7 +252,7 @@ Feynman.add('1-06', 'answers', {
  "MCQ-26": {
   "answer": "D",
   "page": 7,
-  "why": "<p>Left and right cancel in the mean, while squared displacement accumulates to <i>Ns<sup>2</sup></i>.</p>",
+  "why": "<p>A single step takes values <span class=\"fl-inline\">\\pm s</span> with equal probability, so its mean is zero and its variance is <span class=\"fl-inline\">s^2</span>. Independent variances add. For a walk from the origin,</p><span class=\"fl-display\">E[D_N]=0,\\qquad E[D_N^2]=Ns^2.</span><p>Take the square root of the second moment to obtain <span class=\"fl-inline\">D_{\\rm rms}=s\\sqrt N</span>.</p>",
   "other": {
    "A": "<p>Symmetry makes mean displacement zero, not <i>Ns</i>.</p>",
    "B": "<p>It confuses rms displacement with total path length.</p>",
@@ -262,7 +262,7 @@ Feynman.add('1-06', 'answers', {
  "MCQ-27": {
   "answer": "D",
   "page": 7,
-  "why": "<p>Independence factorizes the expectation, and the zero step mean eliminates it.</p>",
+  "why": "<p>Squaring the sum produces the term <span class=\"fl-inline\">2D_{N-1}S_N</span>. Independence lets us average the old position and the new step separately.</p><span class=\"fl-display\">E[D_{N-1}S_N]</span><span class=\"fl-display\">=E[D_{N-1}]E[S_N]=0.</span><p>The last equality follows from equal probabilities for the two step directions. Individual paths can have a nonzero cross term.</p>",
   "other": {
    "A": "<p>Algebra gives a cross term <i>2D<sub>N-1</sub>S<sub>N</sub></i>.</p>",
    "B": "<p>Individual paths usually have nonzero intermediate displacement.</p>",
@@ -272,7 +272,7 @@ Feynman.add('1-06', 'answers', {
  "MCQ-28": {
   "answer": "B",
   "page": 8,
-  "why": "<p><i>D<sub>rms</sub>=√(10,000)=100</i>.</p>",
+  "why": "<p>Each independent unit step contributes one to the mean square displacement. Starting at the origin and averaging over walks gives</p><span class=\"fl-display\">E[D^2]=10\\,000,\\qquad D_{\\rm rms}=100.</span><p>The walker covers a total path of ten thousand steps, while forward and backward steps often cancel in the final displacement.</p>",
   "other": {
    "A": "<p>This is the total path length.</p>",
    "C": "<p>Spread does not remain at one step.</p>",
@@ -282,9 +282,9 @@ Feynman.add('1-06', 'answers', {
  "MCQ-29": {
   "answer": "A",
   "page": 8,
-  "why": "<p><span class=\"fl-inline\">D=N_H-N_T</span>. There are <span class=\"fl-inline\">N_T=N-N_H</span> tails, so <span class=\"fl-inline\">D=N_H-(N-N_H)=2N_H-N</span>.</p>",
+  "why": "<p>The position is the number of positive steps minus the number of negative steps. Eliminate the tails using <span class=\"fl-inline\">N_T=N-N_H</span>.</p><span class=\"fl-display\">D=N_H-N_T</span><span class=\"fl-display\">=N_H-(N-N_H)=2N_H-N.</span><p>As a check, changing one tail to a head raises the displacement by two steps.</p>",
   "other": {
-   "B": "<p>Substitution gives an expression inconsistent with the defined <i>±1</i> steps.</p>",
+   "B": "<p>For all heads this expression would give <span class=\"fl-inline\">-N</span>. The stipulated direction for every step in that case is positive.</p>",
    "C": "<p>This gives <span class=\"fl-inline\">-N_T</span>. It counts the negative steps but leaves out the positive contribution of the heads.</p>",
    "D": "<p>It neither subtracts tails nor has the right scale.</p>"
   }
@@ -292,7 +292,7 @@ Feynman.add('1-06', 'answers', {
  "MCQ-30": {
   "answer": "D",
   "page": 8,
-  "why": "<p><i>E[D]=N(p-q)=50(0.2)=10</i>.</p>",
+  "why": "<p>Average the signed step before multiplying by the number of trials. Positive steps contribute <span class=\"fl-inline\">+0.6</span> and negative steps contribute <span class=\"fl-inline\">-0.4</span>.</p><span class=\"fl-display\">E[S]=0.6-0.4=0.2</span><span class=\"fl-display\">E[D]=50E[S]=10.</span><p>Equivalently, the expected counts are thirty forward and twenty backward steps.</p>",
   "other": {
    "A": "<p>This is the one-step difference in percentage points expressed incorrectly as displacement.</p>",
    "B": "<p>It undercounts the linear accumulation of drift.</p>",
@@ -302,9 +302,9 @@ Feynman.add('1-06', 'answers', {
  "MCQ-31": {
   "answer": "C",
   "page": 8,
-  "why": "<p>One-step variance is <i>4pq=0.96</i>; independent variances add to <i>48</i>.</p>",
+  "why": "<p>Squaring either unit step gives one, so the single-step variance is <span class=\"fl-inline\">E[S^2]-E[S]^2=1-0.2^2</span>. Independence makes the variances additive.</p><span class=\"fl-display\">\\operatorname{Var}(D)=50(1-0.2^2)</span><span class=\"fl-display\">=4(50)(0.6)(0.4)=48.</span><p>The bias reduces the variance relative to a fair walk.</p>",
   "other": {
-   "A": "<p>It is not obtained from the variance of a <i>±1</i> step.</p>",
+   "A": "<p>This is the variance of the number of positive steps. Displacement is twice that count minus 50, so its variance is four times as large.</p>",
    "B": "<p>It resembles the mean count of negative steps.</p>",
    "D": "<p>Unit variance applies only when <i>p=q=1/2</i>.</p>"
   }
@@ -312,7 +312,7 @@ Feynman.add('1-06', 'answers', {
  "MCQ-32": {
   "answer": "C",
   "page": 8,
-  "why": "<p>Every step adds <i>s</i> to path length, while signs cancel in net displacement.</p>",
+  "why": "<p>The path length adds the absolute lengths of all steps. Net displacement adds their signed values. For independent unbiased steps,</p><span class=\"fl-display\">L=Ns,\\qquad D_{\\rm rms}=s\\sqrt N.</span><p>After four times as many steps, the path is four times as long but the rms distance from the origin only doubles.</p>",
   "other": {
    "A": "<p>Path length is deterministic at <i>Ns</i> for fixed steps.</p>",
    "B": "<p>Backward steps reduce net displacement while increasing path length.</p>",
@@ -322,7 +322,7 @@ Feynman.add('1-06', 'answers', {
  "MCQ-33": {
   "answer": "B",
   "page": 8,
-  "why": "<p>Independence gives <i>P(T|past streak)=P(T)=1/2</i>.</p>",
+  "why": "<p>Let <span class=\"fl-inline\">H^{10}</span> denote the observed string. Compute the probability that it is followed by tails, conditional on the string having occurred.</p><span class=\"fl-display\">P(T\\mid H^{10})=\\frac{2^{-11}}{2^{-10}}=\\frac12.</span><p>The small probability of the past sequence cancels. No compensating run of tails is needed.</p>",
   "other": {
    "A": "<p>This is the gambler's fallacy; past outcomes do not create a restoring obligation.</p>",
    "C": "<p>The streak is possible and does not eliminate either next outcome.</p>",
@@ -332,7 +332,7 @@ Feynman.add('1-06', 'answers', {
  "MCQ-34": {
   "answer": "D",
   "page": 9,
-  "why": "<p>A large standardized deviation challenges the stated model while leaving alternative explanations and rare chance open.</p>",
+  "why": "<p>Under the independent fair-coin model the expected count is 500 and the standard deviation is <span class=\"fl-inline\">\\sqrt{1000/4}</span>. Standardize the excess of sixty heads.</p><span class=\"fl-display\">z=\\frac{560-500}{\\sqrt{250}}\\simeq3.79.</span><p>This unusual result warrants checking the coin, the tossing method and how the sample was selected. Fair tosses can still produce this count.</p>",
   "other": {
    "A": "<p>Future independent data are not forced to compensate.</p>",
    "B": "<p>Statistical evidence does not turn a possible fair fluctuation into a logical impossibility.</p>",
@@ -342,7 +342,7 @@ Feynman.add('1-06', 'answers', {
  "MCQ-35": {
   "answer": "A",
   "page": 9,
-  "why": "<p>Divide the binomial count variance by <i>N<sup>2</sup></i> and substitute <i>p̂</i>.</p>",
+  "why": "<p>For <span class=\"fl-inline\">K</span> successes in <span class=\"fl-inline\">N</span> independent Bernoulli trials, dividing the count by <span class=\"fl-inline\">N</span> divides its variance by <span class=\"fl-inline\">N^2</span>.</p><span class=\"fl-display\">\\operatorname{Var}(K/N)=\\frac{p(1-p)}N.</span><p>Take the square root and substitute the measured proportion to estimate the standard error.</p><span class=\"fl-display\">\\widehat{\\mathrm{SE}}=\\sqrt{\\frac{\\hat p(1-\\hat p)}{N}}.</span><p>This estimate can be misleading with very few successes or failures, especially if it returns zero.</p>",
   "other": {
    "B": "<p><i>1/(2√(N))</i>, not <i>1/(2N)</i>, is the fair-coin form.</p>",
    "C": "<p>It has the wrong dependence on variability and sample size.</p>",

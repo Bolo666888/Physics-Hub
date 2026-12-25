@@ -309,7 +309,8 @@ Feynman.add('1-06', 'practice', {
     "<i>E[D<sub>N</sub>]=s√(N)</i>, <i>D<sub>rms</sub>=Ns</i>",
     "<i>E[D<sub>N</sub>]=0</i>, <i>D<sub>rms</sub>=s/N</i>",
     "<i>E[D<sub>N</sub>]=0</i>, <i>D<sub>rms</sub>=s√(N)</i>"
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-27",
@@ -320,18 +321,20 @@ Feynman.add('1-06', 'practice', {
     "Every path has <i>D<sub>N-1</sub>=0</i>.",
     "<i>S<sub>N</sub><sup>2</sup>=0</i> on average.",
     "Independence and <i>E[S<sub>N</sub>]=0</i> imply <i>E[D<sub>N-1</sub>S<sub>N</sub>]=0</i>."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-28",
    "page": 8,
-   "prompt": "<p>A walker takes <i>10,000</i> unbiased unit steps. Its rms displacement is</p>",
+   "prompt": "<p>A walker starts at the origin and takes <span class=\"fl-inline\">10\\,000</span> independent, unbiased unit steps along a line. Its rms displacement is</p>",
    "choices": [
     "<i>10,000</i> steps.",
     "<i>100</i> steps.",
     "<i>1</i> step.",
     "<i>50</i> steps."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-29",
@@ -342,7 +345,8 @@ Feynman.add('1-06', 'practice', {
     "<span class=\"fl-inline\">D=N-2N_H+N_T</span>.",
     "<span class=\"fl-inline\">D=N_H-N</span>.",
     "<i>D=N<sub>H</sub>/2</i>."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-30",
@@ -353,18 +357,20 @@ Feynman.add('1-06', 'practice', {
     "<i>5</i>",
     "<i>30</i>",
     "<i>10</i>"
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-31",
    "page": 9,
-   "prompt": "<p>For that same biased walk, what is the variance after <i>50</i> steps?</p>",
+   "prompt": "<p>A walker takes 50 independent steps, each <span class=\"fl-inline\">+1</span> with probability <span class=\"fl-inline\">0.6</span> and <span class=\"fl-inline\">-1</span> with probability <span class=\"fl-inline\">0.4</span>. What is the variance of the net displacement?</p>",
    "choices": [
     "<i>12</i>",
     "<i>20</i>",
     "<i>4(50)(0.6)(0.4)=48</i>",
     "<i>50</i>"
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-32",
@@ -375,7 +381,8 @@ Feynman.add('1-06', 'practice', {
     "Net displacement must equal path length because every step contributes.",
     "Path length grows as <i>N</i>, while typical net displacement grows as <i>√(N)</i>.",
     "Path length averages to zero by symmetry."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-33",
@@ -386,7 +393,8 @@ Feynman.add('1-06', 'practice', {
     "<i>1/2</i>, because the model makes the next toss independent of the streak.",
     "Zero, because the sequence is already too improbable.",
     "Less than <i>1/2</i>, because streaks tend to continue."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-34",
@@ -397,7 +405,8 @@ Feynman.add('1-06', 'practice', {
     "It proves with certainty that the coin is physically asymmetric.",
     "The model must be true because every finite sequence is possible.",
     "It is unusual evidence under the model and motivates checking bias or assumptions, but is not deductive proof."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-35",
@@ -408,7 +417,8 @@ Feynman.add('1-06', 'practice', {
     "<i>1/(2N)</i> for every value of <i>p̂</i>",
     "<i>p̂/N</i>",
     "<i>√(Np̂(1-p̂))</i>"
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-36",
