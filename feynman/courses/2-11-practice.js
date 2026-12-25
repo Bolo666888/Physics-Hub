@@ -702,19 +702,22 @@ Feynman.add('2-11', 'practice', {
    "id": "FRQ-15",
    "page": 20,
    "title": "Anisotropic dielectric tensor",
-   "prompt": "<p>A uniaxial crystal has principal susceptibilities <i>χ <sub>⊥</sub></i> and <i>χ <sub>∥</sub></i> .</p><p><b>(a)</b> (3 points) Write the constitutive relation in principal axes.</p><p><b>(b)</b> (3 points) For a field with parallel and perpendicular components, determine the polarization direction qualitatively.</p><p><b>(c)</b> (3 points) State when a scalar permittivity is sufficient and when it is not.</p><p><b>(d)</b> (3 points) Design measurements to determine the two principal values without confusing electrode effects.</p>"
+   "prompt": "<p>A uniaxial crystal has principal susceptibilities <i>χ <sub>⊥</sub></i> and <i>χ <sub>∥</sub></i> .</p><p><b>(a)</b> (3 points) Write the constitutive relation in principal axes.</p><p><b>(b)</b> (3 points) For a field with parallel and perpendicular components, determine the polarization direction qualitatively.</p><p><b>(c)</b> (3 points) State when a scalar permittivity is sufficient and when it is not.</p><p><b>(d)</b> (3 points) Design measurements to determine the two principal values without confusing electrode effects.</p>",
+   "section": "6"
   },
   {
    "id": "FRQ-16",
    "page": 21,
    "title": "Diagnosing multiple solid-state mechanisms",
-   "prompt": "<p>A solid shows a huge low-frequency permittivity, a smaller radio-frequency plateau, an infrared absorption band, and a modest optical permittivity.</p><p><b>(a)</b> (3 points) Assign plausible mechanisms to the observed regimes.</p><p><b>(b)</b> (3 points) Explain how complex permittivity distinguishes stored response from loss.</p><p><b>(c)</b> (3 points) Propose geometry and contact tests for an interfacial artifact.</p><p><b>(d)</b> (3 points) State what evidence would support an intrinsic soft polar mode.</p>"
+   "prompt": "<p>A solid shows a huge low-frequency permittivity, a smaller radio-frequency plateau, an infrared absorption band, and a modest optical permittivity.</p><p><b>(a)</b> (3 points) Assign plausible mechanisms to the observed regimes.</p><p><b>(b)</b> (3 points) Explain how complex permittivity distinguishes stored response from loss.</p><p><b>(c)</b> (3 points) Propose geometry and contact tests for an interfacial artifact.</p><p><b>(d)</b> (3 points) State what evidence would support an intrinsic soft polar mode.</p>",
+   "section": "6"
   },
   {
    "id": "FRQ-17",
    "page": 21,
    "title": "Landau model of a ferroelectric transition",
-   "prompt": "<p>Use <i>f(P)=a(T-T<sub>c</sub>)P<sup>2</sup>/2+bP<sup>4</sup>/4-EP</i> with <i>a&gt;0</i> and <i>b&gt;0</i>.</p><p><b>(a)</b> (3 points) Find zero-field stationary points above and below <i>T<sub>c</sub></i> and classify their stability.</p><p><b>(b)</b> (3 points) Find the spontaneous polarization magnitude below <i>T<sub>c</sub></i>.</p><p><b>(c)</b> (3 points) Derive the high-temperature weak-field susceptibility and its temperature trend.</p><p><b>(d)</b> (3 points) Explain what important physics the one-component mean-field model omits.</p>"
+   "prompt": "<p>Use <span class=\"fl-inline\">f(P)=a(T-T_c)P^2/2+bP^4/4-EP</span> with <span class=\"fl-inline\">a&gt;0</span> and <span class=\"fl-inline\">b&gt;0</span>.</p><p><b>(a)</b> (3 points) Find zero-field stationary points above and below <i>T<sub>c</sub></i> and classify their stability.</p><p><b>(b)</b> (3 points) Find the spontaneous polarization magnitude below <i>T<sub>c</sub></i>.</p><p><b>(c)</b> (3 points) Derive the high-temperature weak-field susceptibility and its temperature trend.</p><p><b>(d)</b> (3 points) Explain what important physics the one-component mean-field model omits.</p>",
+   "section": "7"
   },
   {
    "id": "FRQ-18",
