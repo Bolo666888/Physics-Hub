@@ -202,27 +202,27 @@ Feynman.add('3-12', 'answers', {
  "MCQ-21": {
   "answer": "C",
   "page": 9,
-  "why": "<p>Expanding the antisymmetric tensor leaves the alternating product ad-bc, the determinant factor of the constituent rotation. Independent check: Expand the transformed antisymmetric ket and identify ad-bc as its sole surviving coefficient.</p>",
+  "why": "<p>Suppose <span class=\"fl-inline\">U|+\\rangle=a|+\\rangle+c|-\\rangle</span> and <span class=\"fl-inline\">U|-\\rangle=b|+\\rangle+d|-\\rangle</span>. In the rotated singlet the <span class=\"fl-inline\">|++\\rangle</span> amplitude is proportional to <span class=\"fl-inline\">ab-ba=0</span>, and the <span class=\"fl-inline\">|--\\rangle</span> amplitude cancels as well. The remaining numerator is</p><span class=\"fl-display\">(ad-bc)(|+-\\rangle-|-+\\rangle).</span>",
   "other": {
-   "A": "<p><i>a+d a+d</i> is a trace-like sum, whereas antisymmetry produces the determinant.</p>",
-   "B": "<p><i>ab+cd ab+cd</i> is not the alternating product left after cross-term cancellation.</p>",
-   "D": "<p><i>a<sup>2</sup>+d<sup>2</sup> a<sup>2</sup>+d<sup>2</sup></i> does not transform the antisymmetric tensor and need not equal one.</p>"
+   "A": "<p>The trace gives two for the identity, which must leave the singlet unchanged.</p>",
+   "B": "<p>This vanishes for the identity. The coefficient of each antiparallel ket involves one factor from each row.</p>",
+   "D": "<p>Squared diagonal entries would give a factor of two even for the identity rotation.</p>"
   }
  },
  "MCQ-22": {
   "answer": "A",
   "page": 9,
-  "why": "<p>Unequal local transformations no longer preserve exchange symmetry, permitting amplitude to move between singlet and triplet sectors. Independent check: Apply a small rotation to only the electron and observe a nonzero triplet-zero component from the singlet.</p>",
+  "why": "<p>A <span class=\"fl-inline\">z</span> rotation on the electron alone multiplies the two antiparallel products by opposite phases. Recombining them gives</p><span class=\"fl-display\">|s\\rangle\\to\\cos(\\theta/2)|s\\rangle</span><span class=\"fl-display\">\\qquad-i\\sin(\\theta/2)|1,0\\rangle.</span><p>At <span class=\"fl-inline\">\\theta=\\pi</span> the triplet probability is one. A common rotation would have left the singlet intact.</p>",
   "other": {
    "B": "<p>Singlet invariance requires one common rotation; unrelated local rotations generally create triplet amplitude.</p>",
    "C": "<p>Unitary local rotations preserve the four-dimensional product space instead of collapsing it.</p>",
-   "D": "<p>Rotations on different tensor factors commute as operators, but that does not make their matrices identical.</p>"
+   "D": "<p>Rotating different tensor slots gives commuting operations. Two rotations about different axes on the same spin can still fail to commute.</p>"
   }
  },
  "MCQ-23": {
   "answer": "B",
   "page": 9,
-  "why": "<p>A gap fixes a possible resonance frequency, but line intensity additionally requires populations and a nonzero transition matrix element. Independent check: Choose two equal gaps with different drive overlaps; the one with zero overlap produces no line.</p>",
+  "why": "<p>A gap gives the resonance condition <span class=\"fl-inline\">\\hbar\\omega=E_f-E_i</span> for absorption. For a fixed weak drive, the upward rate on resonance contains the factor</p><span class=\"fl-display\">p_i|\\langle f|V|i\\rangle|^2.</span><p>With equal initial populations, doubling the transition amplitude quadruples that factor. A zero matrix element gives a dark transition even at resonance.</p>",
   "other": {
    "A": "<p>Different gaps can have forbidden or weak matrix elements, so they need not be equally bright.</p>",
    "C": "<p>Nonzero drive matrix elements allow transitions; the level diagram does not prohibit them all.</p>",
@@ -232,17 +232,17 @@ Feynman.add('3-12', 'answers', {
  "MCQ-24": {
   "answer": "C",
   "page": 9,
-  "why": "<p>Unitary basis changes preserve eigenvalues and scalar probabilities even though matrix entries and component locations move. Independent check: Compute one expectation value before and after a simultaneous state-operator permutation and compare the scalars.</p>",
+  "why": "<p>With permutation matrix <span class=\"fl-inline\">P</span>, the new Hamiltonian is <span class=\"fl-inline\">PHP^\\dagger</span>. If <span class=\"fl-inline\">Hc=Ec</span>, then <span class=\"fl-inline\">(PHP^\\dagger)Pc=E(Pc)</span>. For analyzer <span class=\"fl-inline\">a</span> the overlap also survives,</p><span class=\"fl-display\">|(Pa)^\\dagger Pc|^2=|a^\\dagger c|^2.</span>",
   "other": {
    "A": "<p>A component's row number changes under permutation and is not an invariant.</p>",
-   "B": "<p>Keeping the old printed matrix while reordering states represents a different operator.</p>",
-   "D": "<p>Electron and proton remain the same physical subsystems after a coordinate change.</p>"
+   "B": "<p>A permutation can move an entry to a different row and column. A diagonal matrix with unequal entries already illustrates this.</p>",
+   "D": "<p>Interchanging the second and third products interchanges their coefficients, which can have different magnitudes and phases.</p>"
   }
  },
  "MCQ-25": {
   "answer": "B",
   "page": 10,
-  "why": "<p>Acting separately with x and y products shows that both contribute the same flip ket and therefore reveals a missing factor immediately. Independent check: Evaluate both transverse Pauli products on one antiparallel ket and count their two equal contributions.</p>",
+  "why": "<p>The <span class=\"fl-inline\">x</span> factors flip both spins without a phase, giving <span class=\"fl-inline\">|-+\\rangle</span>. The <span class=\"fl-inline\">y</span> factors give</p><span class=\"fl-display\">(i|-\\rangle)\\otimes(-i|+\\rangle)=|-+\\rangle.</span><p>The two contributions add to <span class=\"fl-inline\">2A|-+\\rangle</span>. On parallel spins, the two <span class=\"fl-inline\">y</span> phases would instead have product <span class=\"fl-inline\">-1</span>.</p>",
   "other": {
    "A": "<p>Ignoring the transverse terms guarantees the factor of two will be missed rather than detected.</p>",
    "C": "<p>The trace stays zero even if the off-diagonal coupling is wrong, so it is an insufficient check.</p>",
@@ -452,27 +452,27 @@ Feynman.add('3-12', 'answers', {
  "MCQ-46": {
   "answer": "C",
   "page": 16,
-  "why": "<p>A proper spin rotation has unit determinant, so the common-rotation multiplier is one. Independent check: Evaluate ad-bc for the stated y rotation and obtain one at every angle.</p>",
+  "why": "<p>For a <span class=\"fl-inline\">y</span> rotation write <span class=\"fl-inline\">c=\\cos(\\theta/2)</span> and <span class=\"fl-inline\">s=\\sin(\\theta/2)</span>. Its determinant is</p><span class=\"fl-display\">\\det\\begin{pmatrix}c&amp;-s\\\\s&amp;c\\end{pmatrix}=c^2+s^2=1.</span><p>Every <span class=\"fl-inline\">SU(2)</span> rotation has determinant one. This leaves the singlet amplitude, including its phase, unchanged under a common rotation.</p>",
   "other": {
    "A": "<p>Zero would annihilate a normalized singlet and violate unitarity.</p>",
-   "B": "<p><i>-3 -3</i> is an energy coefficient in units of A, not a rotation determinant.</p>",
-   "D": "<p>A unitary rotation preserves norm, so its singlet multiplier cannot have magnitude greater than one.</p>"
+   "B": "<p>A full turn gives a sign on each individual spinor. Their two signs multiply to plus one.</p>",
+   "D": "<p>The zero-projection triplet can have this return amplitude for a <span class=\"fl-inline\">y</span> rotation. The singlet is invariant for every angle.</p>"
   }
  },
  "MCQ-47": {
   "answer": "D",
   "page": 16,
-  "why": "<p>The triplet matrix is the restriction of a common product rotation and applies only while that subspace remains invariant.</p>",
+  "why": "<p>The exchange operator <span class=\"fl-inline\">P</span> obeys <span class=\"fl-inline\">P(U\\otimes U)=(U\\otimes U)P</span>. If <span class=\"fl-inline\">P|\\psi\\rangle=|\\psi\\rangle</span>, the rotated ket is therefore symmetric too. Its three triplet coordinates determine the entire output without any singlet component.</p>",
   "other": {
    "A": "<p>Unrelated local controls can mix singlet and triplet and therefore require the full product representation.</p>",
-   "B": "<p>The reality or imaginary character of A is unrelated to whether a triplet-only rotation applies.</p>",
-   "C": "<p>Normalization is always required and cannot define the range of validity of the triplet matrix.</p>"
+   "B": "<p>The zero-projection subspace contains the singlet as well as a triplet state.</p>",
+   "C": "<p>Equal angles about different axes need not preserve exchange symmetry. For example, opposite <span class=\"fl-inline\">z</span> rotations can mix the zero-projection triplet with the singlet.</p>"
   }
  },
  "MCQ-48": {
   "answer": "C",
   "page": 17,
-  "why": "<p>The interaction operator supplies the bra-operator-ket overlaps that implement selection rules and line strengths. Independent check: Calculate a sample bra-drive-ket overlap to distinguish an allowed transition from a forbidden one.</p>",
+  "why": "<p>Compare two drives on the electron in the product basis. A transverse drive gives <span class=\"fl-inline\">\\langle-+|\\sigma_{ex}|++\\rangle=1</span>, while a longitudinal drive gives <span class=\"fl-inline\">\\langle-+|\\sigma_{ez}|++\\rangle=0</span>. The perturbation determines the overlap even when the energy diagram is unchanged.</p>",
   "other": {
    "A": "<p>Printed vertical order supplies energies but not which states the drive operator connects.</p>",
    "B": "<p>A global phase cancels from every transition probability.</p>",
@@ -482,21 +482,21 @@ Feynman.add('3-12', 'answers', {
  "MCQ-49": {
   "answer": "D",
   "page": 17,
-  "why": "<p>Every representation-dependent object must be permuted together for the new coordinates to describe the same experiment. Independent check: Write the transformed analyzer projector along with the transformed Hamiltonian and state coordinates.</p>",
+  "why": "<p>Under a reordering <span class=\"fl-inline\">P</span> the state becomes <span class=\"fl-inline\">Pc</span> and each analyzer ket becomes <span class=\"fl-inline\">Pa</span>. The Hamiltonian and the analyzer projector transform by the same rule,</p><span class=\"fl-display\">H'=PHP^\\dagger,</span><span class=\"fl-display\">\\Pi'_a=P|a\\rangle\\langle a|P^\\dagger.</span><p>This preserves the equation of motion and every measured probability.</p>",
   "other": {
-   "A": "<p>Reordering only answer choices does not implement a Hilbert-space basis transformation.</p>",
-   "B": "<p>A coordinate change cannot alter constants such as A or the magnetic moments.</p>",
-   "C": "<p>Coordinates and matrix representations must change even though measurable predictions remain fixed.</p>"
+   "A": "<p>Reordering the state alone can give the wrong expectation of a diagonal operator.</p>",
+   "B": "<p>Leaving the state coordinates fixed can attach amplitudes to the wrong product kets.</p>",
+   "C": "<p>A fixed analyzer column can then represent a different direction in the product space and yield different probabilities.</p>"
   }
  },
  "MCQ-50": {
   "answer": "B",
   "page": 17,
-  "why": "<p>If one transverse contribution is lost, diagonalization yields the wrong eigenvalue separation instead of the observed 4A. Independent check: Diagonalize a block with off-diagonal A instead of 2A and observe that the gap is no longer 4A.</p>",
+  "why": "<p>Let <span class=\"fl-inline\">b</span> be the real flip element in the zero-projection block with diagonal entries <span class=\"fl-inline\">-A</span>. The symmetric and antisymmetric energies are</p><span class=\"fl-display\">E_\\pm=-A\\pm b.</span><p>At <span class=\"fl-inline\">b=2A</span> the difference is <span class=\"fl-inline\">4A</span>. Using <span class=\"fl-inline\">b=A</span> gives only <span class=\"fl-inline\">2A</span> and also breaks the degeneracy with the parallel triplet states at <span class=\"fl-inline\">A</span>.</p>",
   "other": {
-   "A": "<p>A missing flip contribution changes relative eigenvalues, not merely one common phase.</p>",
-   "C": "<p>The basis still has four states when a coefficient is wrong.</p>",
-   "D": "<p>Direct diagonalization or spectroscopy exposes the error, so it is not undetectable.</p>"
+   "A": "<p>The symmetric and antisymmetric combinations shift in opposite directions when the flip element changes.</p>",
+   "C": "<p>The trace depends only on diagonal entries, which are unchanged in this test.</p>",
+   "D": "<p>The flip element connects only the two antiparallel products. Both parallel states remain at energy <span class=\"fl-inline\">A</span>.</p>"
   }
  },
  "FRQ-01": {

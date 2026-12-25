@@ -243,13 +243,14 @@ Feynman.add('3-12', 'practice', {
   {
    "id": "MCQ-21",
    "page": 8,
-   "prompt": "<p>What factor multiplies the singlet under a common two-by-two spin rotation?</p>",
+   "prompt": "<p>For <span class=\"fl-inline\">U=\\begin{pmatrix}a&amp;b\\\\c&amp;d\\end{pmatrix}</span>, what factor multiplies the singlet when <span class=\"fl-inline\">U</span> acts on both spins?</p>",
    "choices": [
-    "<i>a+d</i>",
-    "<i>ab+cd</i>",
-    "<i>ad-bc</i>",
-    "<i>a<sup>2</sup>+d<sup>2</sup></i>"
-   ]
+    "<span class=\"fl-inline\">a+d</span>",
+    "<span class=\"fl-inline\">ab+cd</span>",
+    "<span class=\"fl-inline\">ad-bc</span>",
+    "<span class=\"fl-inline\">a^2+d^2</span>"
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-22",
@@ -259,8 +260,9 @@ Feynman.add('3-12', 'practice', {
     "Singlet and triplet sectors can mix.",
     "The singlet must remain unchanged.",
     "The four-dimensional space collapses.",
-    "All rotations commute."
-   ]
+    "Every pair of rotations on a given spin now commutes."
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-23",
@@ -268,10 +270,11 @@ Feynman.add('3-12', 'practice', {
    "prompt": "<p>Does a level diagram alone determine spectral intensity?</p>",
    "choices": [
     "Yes, every gap gives an equally bright line.",
-    "No; transition matrix elements and populations are also needed.",
+    "No. Transition matrix elements and populations are also needed.",
     "No transition can ever occur.",
     "Intensity equals the energy label."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-24",
@@ -279,10 +282,11 @@ Feynman.add('3-12', 'practice', {
    "prompt": "<p>What is invariant under a consistent change of product-basis order?</p>",
    "choices": [
     "The literal row number of every component.",
-    "The printed matrix without permutation.",
+    "Every individual matrix entry at its original coordinates.",
     "Energies and physical probabilities.",
-    "The meaning of electron and proton labels."
-   ]
+    "The component in the second row of an arbitrary state vector."
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-25",
@@ -293,7 +297,8 @@ Feynman.add('3-12', 'practice', {
     "Applying the x and y terms explicitly to an antiparallel product state.",
     "Looking only at matrix trace.",
     "Assuming the desired gap."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-26",
@@ -538,57 +543,62 @@ Feynman.add('3-12', 'practice', {
   {
    "id": "MCQ-46",
    "page": 13,
-   "prompt": "<p>For a proper unitary spin rotation, what is the singlet multiplier <i>ad-bc</i>?</p>",
+   "prompt": "<p>For a common <span class=\"fl-inline\">SU(2)</span> spin rotation, what is the multiplier of the singlet ket?</p>",
    "choices": [
-    "<i>0</i>",
-    "<i>-3</i>",
-    "<i>1</i>",
-    "A probability larger than one."
-   ]
+    "<span class=\"fl-inline\">0</span>",
+    "<span class=\"fl-inline\">-1</span>",
+    "<span class=\"fl-inline\">1</span>",
+    "<span class=\"fl-inline\">\\cos\\theta</span>"
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-47",
    "page": 13,
-   "prompt": "<p>When is the spin-one triplet matrix alone sufficient?</p>",
+   "prompt": "<p>When does a three-dimensional spin-one rotation matrix suffice to propagate the entire two-spin state?</p>",
    "choices": [
     "For arbitrary unrelated local controls.",
-    "Only when A is imaginary.",
-    "When normalization is ignored.",
+    "Whenever the initial state has zero total <span class=\"fl-inline\">z</span> projection.",
+    "Whenever the two local rotation angles have equal magnitude.",
     "When the same spatial rotation acts on both spins and the state stays in the triplet sector."
-   ]
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-48",
    "page": 13,
-   "prompt": "<p>What additional ingredient selects driven transitions?</p>",
+   "prompt": "<p>With the energy levels and their populations known, what determines which transitions a weak drive can induce at first order?</p>",
    "choices": [
     "Only the printed order of levels.",
     "A global phase.",
     "The interaction operator and its matrix elements between states.",
     "The trace of the identity."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-49",
    "page": 13,
    "prompt": "<p>What objects must transform when the two-spin product-basis ordering is changed?</p>",
    "choices": [
-    "Only the printed option order.",
-    "Physical constants change numerical value.",
-    "Nothing transforms.",
+    "State coordinates alone.",
+    "Operators alone.",
+    "The Hamiltonian and the state, with analyzer coordinates held fixed.",
     "State coordinates, operators, and analyzer vectors."
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-50",
    "page": 14,
-   "prompt": "<p>Which spectral check reveals an omitted factor of two in the hydrogen hyperfine flip coupling?</p>",
+   "prompt": "<p>At zero field with <span class=\"fl-inline\">A&gt;0</span>, which spectral change exposes a flip element of <span class=\"fl-inline\">A</span> in place of <span class=\"fl-inline\">2A</span>?</p>",
    "choices": [
-    "Every energy would merely gain one global phase.",
-    "The derived singlet-triplet gap would fail to equal 4A.",
-    "The basis dimension would change.",
-    "No check could reveal it."
-   ]
+    "All four levels shift by the same amount.",
+    "The gap between the symmetric and antisymmetric zero-projection levels falls below <span class=\"fl-inline\">4A</span>.",
+    "The trace of the spin Hamiltonian becomes nonzero.",
+    "The two parallel product levels move apart."
+   ],
+   "section": "3"
   },
   {
    "id": "FRQ-01",
