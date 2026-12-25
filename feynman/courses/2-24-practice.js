@@ -604,31 +604,36 @@ Feynman.add('2-24', 'practice', {
    "id": "FRQ-01",
    "page": 14,
    "title": "Telegrapher equations",
-   "prompt": "<p>A differential segment of lossless two-conductor line has distributed inductance and capacitance.</p><p><b>(a) (3 points)</b> Define the guide geometry, propagation axis, field convention, boundary conditions, and frequency regime.</p><p><b>(b) (3 points)</b> Derive the governing transmission-line or waveguide relation from distributed circuit laws or Maxwell's equations.</p><p><b>(c) (3 points)</b> Apply the relation to determine impedance, cutoff, propagation constant, wavelength, speed, mode, or measured standing wave.</p><p><b>(d) (3 points)</b> Analyze the proposed change, state what survives, and give an independent limiting, energy, or measurement check.</p>"
+   "prompt": "<p>A uniform, lossless two-conductor line has inductance <span class=\"fl-inline\">L'</span> and capacitance <span class=\"fl-inline\">C'</span> per unit length.</p><p><b>(a) (3 points)</b> Choose voltage and current references and draw a short segment of length <span class=\"fl-inline\">dz</span>.</p><p><b>(b) (3 points)</b> Derive the two first-order line equations.</p><p><b>(c) (3 points)</b> Eliminate one variable at a time to find both wave equations and their common speed.</p><p><b>(d) (3 points)</b> Include series resistance <span class=\"fl-inline\">R'</span> and shunt conductance <span class=\"fl-inline\">G'</span> per unit length. What changes?</p>",
+   "section": "1"
   },
   {
    "id": "FRQ-02",
    "page": 14,
    "title": "Characteristic impedance",
-   "prompt": "<p>A forward sinusoidal wave travels on a uniform lossless line.</p><p><b>(a) (3 points)</b> Define the guide geometry, propagation axis, field convention, boundary conditions, and frequency regime.</p><p><b>(b) (3 points)</b> Derive the governing transmission-line or waveguide relation from distributed circuit laws or Maxwell's equations.</p><p><b>(c) (3 points)</b> Apply the relation to determine impedance, cutoff, propagation constant, wavelength, speed, mode, or measured standing wave.</p><p><b>(d) (3 points)</b> Analyze the proposed change, state what survives, and give an independent limiting, energy, or measurement check.</p>"
+   "prompt": "<p>A sinusoid travels in the positive <span class=\"fl-inline\">z</span> direction on a uniform lossless line with parameters <span class=\"fl-inline\">L',C'</span>.</p><p><b>(a) (3 points)</b> Choose a traveling-wave convention and a current arrow.</p><p><b>(b) (3 points)</b> Derive the voltage-to-current amplitude ratio.</p><p><b>(c) (3 points)</b> Explain how this ratio can be real in the absence of resistors.</p><p><b>(d) (3 points)</b> Reverse the propagation direction while keeping the current arrow fixed.</p>",
+   "section": "1"
   },
   {
    "id": "FRQ-03",
    "page": 14,
    "title": "Matched termination",
-   "prompt": "<p>A line is terminated in its characteristic impedance.</p><p><b>(a) (3 points)</b> Define the guide geometry, propagation axis, field convention, boundary conditions, and frequency regime.</p><p><b>(b) (3 points)</b> Derive the governing transmission-line or waveguide relation from distributed circuit laws or Maxwell's equations.</p><p><b>(c) (3 points)</b> Apply the relation to determine impedance, cutoff, propagation constant, wavelength, speed, mode, or measured standing wave.</p><p><b>(d) (3 points)</b> Analyze the proposed change, state what survives, and give an independent limiting, energy, or measurement check.</p>"
+   "prompt": "<p>A lossless line of real characteristic impedance <span class=\"fl-inline\">Z_0</span> ends in a load <span class=\"fl-inline\">Z_L</span>. Define the incident and reflected voltages at the load as <span class=\"fl-inline\">V_+</span> and <span class=\"fl-inline\">V_-</span>.</p><p><b>(a) (3 points)</b> Write the total voltage and current with current positive toward the load.</p><p><b>(b) (3 points)</b> Derive the voltage reflection coefficient.</p><p><b>(c) (3 points)</b> Set <span class=\"fl-inline\">Z_L=Z_0</span> and explain the power balance.</p><p><b>(d) (3 points)</b> Increase the resistance by <span class=\"fl-inline\">2\\%</span>. Estimate the reflected voltage and power fractions.</p>",
+   "section": "1"
   },
   {
    "id": "FRQ-04",
    "page": 15,
    "title": "Open-line pulse",
-   "prompt": "<p>A voltage pulse reaches an ideal open circuit.</p><p><b>(a) (3 points)</b> Define the guide geometry, propagation axis, field convention, boundary conditions, and frequency regime.</p><p><b>(b) (3 points)</b> Derive the governing transmission-line or waveguide relation from distributed circuit laws or Maxwell's equations.</p><p><b>(c) (3 points)</b> Apply the relation to determine impedance, cutoff, propagation constant, wavelength, speed, mode, or measured standing wave.</p><p><b>(d) (3 points)</b> Analyze the proposed change, state what survives, and give an independent limiting, energy, or measurement check.</p>"
+   "prompt": "<p>A voltage pulse of amplitude <span class=\"fl-inline\">V_0</span> reaches the open end of a lossless line of impedance <span class=\"fl-inline\">Z_0</span>.</p><p><b>(a) (3 points)</b> State the terminal condition and incident current.</p><p><b>(b) (3 points)</b> Determine the reflected voltage and current.</p><p><b>(c) (3 points)</b> Find the terminal voltage during overlap and account for energy.</p><p><b>(d) (3 points)</b> Replace the open end with an ideal short. Repeat the argument.</p>",
+   "section": "1"
   },
   {
    "id": "FRQ-05",
    "page": 15,
    "title": "TE10 cutoff",
-   "prompt": "<p>A vacuum rectangular guide has broad width <i>a</i>.</p><p><b>(a) (3 points)</b> Define the guide geometry, propagation axis, field convention, boundary conditions, and frequency regime.</p><p><b>(b) (3 points)</b> Derive the governing transmission-line or waveguide relation from distributed circuit laws or Maxwell's equations.</p><p><b>(c) (3 points)</b> Apply the relation to determine impedance, cutoff, propagation constant, wavelength, speed, mode, or measured standing wave.</p><p><b>(d) (3 points)</b> Analyze the proposed change, state what survives, and give an independent limiting, energy, or measurement check.</p>"
+   "prompt": "<p>A rectangular waveguide has perfectly conducting walls, vacuum filling and broad width <span class=\"fl-inline\">a=30\\,\\mathrm{mm}</span>.</p><p><b>(a) (3 points)</b> Give a transverse electric field pattern for <span class=\"fl-inline\">\\mathrm{TE}_{10}</span>.</p><p><b>(b) (3 points)</b> Derive its cutoff frequency.</p><p><b>(c) (3 points)</b> Evaluate the ordinary cutoff using <span class=\"fl-inline\">c=3.00\\times10^8\\,\\mathrm{m/s}</span>.</p><p><b>(d) (3 points)</b> Double <span class=\"fl-inline\">a</span> with the other dimension fixed. What changes?</p>",
+   "section": "3"
   },
   {
    "id": "FRQ-06",
