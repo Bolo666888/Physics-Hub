@@ -63,7 +63,7 @@ Feynman.add('2-02', 'practice', {
     "Use A vector field has components that transform together and whose dot product with a normal gives signed crossing density. Therefore, Only the normal projection crosses a surface; the tangent part slides along it.",
     "Accept the proposal because A vector field must describe motion of matter.",
     "Replace it with Changing axes changes the geometric vector itself.",
-    "No conclusion is possible even after using <i>(d(Q)/dt)/A=</i> <b><i>h</i></b> <i>·</i> <b><i>n</i></b> <i>̂.</i>"
+    "No conclusion is possible even after using <i>(d(Q)/dt)/A=</i> <b><i>h</i></b> <i>·</i> <span class=\"fl-inline\">\\hat{\\mathbf{n}}</span><i>.</i>"
    ]
   },
   {
@@ -129,7 +129,7 @@ Feynman.add('2-02', 'practice', {
     "Use Project the gradient onto a unit direction to obtain change per distance along that direction. Therefore, Normalizing is essential; otherwise the dot product scales with an arbitrary direction-vector length.",
     "Accept the proposal because A nonunit direction automatically gives change per metre.",
     "Replace it with Every direction has derivative equal to the gradient magnitude.",
-    "No conclusion is possible even after using <i>D<sub>ŝ</sub>T=</i> ∇ <i>T...̂.</i>"
+    "No conclusion is possible even after using <span class=\"fl-inline\">D_{\\hat{\\mathbf s}}T=\\nabla T\\cdot\\hat{\\mathbf s}.</span>"
    ]
   },
   {
@@ -151,7 +151,7 @@ Feynman.add('2-02', 'practice', {
     "Use The gradient direction maximizes the directional derivative, and its magnitude is that maximum rate. Therefore, The dot-product bound is saturated when the direction aligns with the gradient.",
     "Accept the proposal because The maximum derivative is <i>|</i> ∇ <i>T|<sup>2</sup></i>.",
     "Replace it with Contour value, rather than contour spacing, alone sets steepness.",
-    "No conclusion is possible even after using <i>max<sub>|ŝ|=1</sub></i> ∇ <i>T...̂=|</i> ∇ <i>T|.</i>"
+    "No conclusion is possible even after using <span class=\"fl-inline\">\\max_{|\\hat{\\mathbf s}|=1}\\nabla T\\cdot\\hat{\\mathbf s}=|\\nabla T|.</span>"
    ]
   },
   {
@@ -503,7 +503,7 @@ Feynman.add('2-02', 'practice', {
     "Use The geometric gradient is invariant while its components transform by projection onto the new basis. Therefore, Observers agree on directional changes when vectors and axes are transformed consistently.",
     "Accept the proposal because A scalar field becomes a vector field in rotated axes.",
     "Replace it with Partial derivatives cannot form a vector because they depend on axes.",
-    "No conclusion is possible even after using <i>∂ T/∂ x'=</i> ∇ <i>T·</i> <b><i>x</i></b> <i>̂'.</i>"
+    "No conclusion is possible even after using <i>∂ T/∂ x'=</i> ∇ <i>T·</i> <span class=\"fl-inline\">\\hat{\\mathbf{x}}</span><i>'.</i>"
    ]
   },
   {
@@ -572,7 +572,7 @@ Feynman.add('2-02', 'practice', {
    "id": "FRQ-04",
    "page": 18,
    "title": "Gradient and directional change",
-   "prompt": "<p>For <i>ψ=x<sup>2</sup>y+yz<sup>2</sup></i>, consider the point <i>(1,2,-1)</i>.</p><p><b>(a) (3 points)</b> Compute ∇ <i>ψ</i>.</p><p><b>(b) (3 points)</b> Evaluate it at the point.</p><p><b>(c) (3 points)</b> Find the directional derivative toward vector <i>2x̂-hat y+2ẑ</i>.</p><p><b>(d) (3 points)</b> Find the unit direction of steepest decrease.</p>"
+   "prompt": "<p>For <i>ψ=x<sup>2</sup>y+yz<sup>2</sup></i>, consider the point <i>(1,2,-1)</i>.</p><p><b>(a) (3 points)</b> Compute ∇ <i>ψ</i>.</p><p><b>(b) (3 points)</b> Evaluate it at the point.</p><p><b>(c) (3 points)</b> Find the directional derivative toward vector <span class=\"fl-inline\">2\\hat{\\mathbf x}-\\hat{\\mathbf y}+2\\hat{\\mathbf z}</span>.</p><p><b>(d) (3 points)</b> Find the unit direction of steepest decrease.</p>"
   },
   {
    "id": "FRQ-05",

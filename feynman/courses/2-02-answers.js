@@ -27,7 +27,7 @@ Feynman.add('2-02', 'answers', {
  "MCQ-06": {
   "answer": "A",
   "page": 7,
-  "why": "<p>The proposal is repaired by starting from <i>(d(Q)/dt)/A=</i> <b><i>h</i></b> <i>·</i> <b><i>n</i></b> <i>̂.</i> Only the normal projection crosses a surface; the tangent part slides along it.</p>"
+  "why": "<p>The proposal is repaired by starting from <i>(d(Q)/dt)/A=</i> <b><i>h</i></b> <i>·</i> <span class=\"fl-inline\">\\hat{\\mathbf{n}}</span><i>.</i> Only the normal projection crosses a surface; the tangent part slides along it.</p>"
  },
  "MCQ-07": {
   "answer": "A",
@@ -57,7 +57,7 @@ Feynman.add('2-02', 'answers', {
  "MCQ-12": {
   "answer": "A",
   "page": 11,
-  "why": "<p>The proposal is repaired by starting from <i>D<sub>ŝ</sub>T=</i> ∇ <i>T...̂.</i> Normalizing is essential; otherwise the dot product scales with an arbitrary direction-vector length.</p>"
+  "why": "<p>The proposal is repaired by starting from <span class=\"fl-inline\">D_{\\hat{\\mathbf s}}T=\\nabla T\\cdot\\hat{\\mathbf s}.</span> Normalizing is essential; otherwise the dot product scales with an arbitrary direction-vector length.</p>"
  },
  "MCQ-13": {
   "answer": "B",
@@ -67,7 +67,7 @@ Feynman.add('2-02', 'answers', {
  "MCQ-14": {
   "answer": "A",
   "page": 12,
-  "why": "<p>The proposal is repaired by starting from <i>max<sub>|ŝ|=1</sub></i> ∇ <i>T...̂=|</i> ∇ <i>T|.</i> The dot-product bound is saturated when the direction aligns with the gradient.</p>"
+  "why": "<p>The proposal is repaired by starting from <span class=\"fl-inline\">\\max_{|\\hat{\\mathbf s}|=1}\\nabla T\\cdot\\hat{\\mathbf s}=|\\nabla T|.</span> The dot-product bound is saturated when the direction aligns with the gradient.</p>"
  },
  "MCQ-15": {
   "answer": "B",
@@ -227,7 +227,7 @@ Feynman.add('2-02', 'answers', {
  "MCQ-46": {
   "answer": "A",
   "page": 33,
-  "why": "<p>The proposal is repaired by starting from <i>∂ T/∂ x'=</i> ∇ <i>T·</i> <b><i>x</i></b> <i>̂'.</i> Observers agree on directional changes when vectors and axes are transformed consistently.</p>"
+  "why": "<p>The proposal is repaired by starting from <i>∂ T/∂ x'=</i> ∇ <i>T·</i> <span class=\"fl-inline\">\\hat{\\mathbf{x}}</span><i>'.</i> Observers agree on directional changes when vectors and axes are transformed consistently.</p>"
  },
  "MCQ-47": {
   "answer": "C",

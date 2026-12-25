@@ -560,7 +560,7 @@ Feynman.add('2-01', 'practice', {
    "id": "FRQ-02",
    "page": 18,
    "title": "Lorentz-force vector audit",
-   "prompt": "<p>A particle with charge <i>+3.0 nC</i> moves with <b><i>v</i></b> <i>=2.0×10<sup>5</sup></i> <b><i>x</i></b> <i>̂ m s<sup>−1</sup></i> in <b><i>E</i></b> <i>=400</i> <b><i>y</i></b> <i>̂ N C<sup>−1</sup></i> and <b><i>B</i></b> <i>=2.0×10<sup>−3</sup></i> <b><i>z</i></b> <i>̂ T</i>.</p><p><b>(a) (3 points)</b> Find <b><i>v</i></b> <i>×</i> <b><i>B</i></b> in electric-field units.</p><p><b>(b) (3 points)</b> Find the total force vector.</p><p><b>(c) (3 points)</b> Repeat the force direction for a particle with charge <i>-3.0 nC</i> but the same velocity.</p><p><b>(d) (3 points)</b> Determine the speed at which the two field contributions would cancel if velocity were reversed.</p>"
+   "prompt": "<p>A particle with charge <i>+3.0 nC</i> moves with <b><i>v</i></b> <i>=2.0×10<sup>5</sup></i> <span class=\"fl-inline\">\\hat{\\mathbf{x}}</span><i> m s<sup>−1</sup></i> in <b><i>E</i></b> <i>=400</i> <span class=\"fl-inline\">\\hat{\\mathbf{y}}</span><i> N C<sup>−1</sup></i> and <b><i>B</i></b> <i>=2.0×10<sup>−3</sup></i> <span class=\"fl-inline\">\\hat{\\mathbf{z}}</span><i> T</i>.</p><p><b>(a) (3 points)</b> Find <b><i>v</i></b> <i>×</i> <b><i>B</i></b> in electric-field units.</p><p><b>(b) (3 points)</b> Find the total force vector.</p><p><b>(c) (3 points)</b> Repeat the force direction for a particle with charge <i>-3.0 nC</i> but the same velocity.</p><p><b>(d) (3 points)</b> Determine the speed at which the two field contributions would cancel if velocity were reversed.</p>"
   },
   {
    "id": "FRQ-03",
@@ -578,7 +578,7 @@ Feynman.add('2-01', 'practice', {
    "id": "FRQ-05",
    "page": 19,
    "title": "Flux through a box",
-   "prompt": "<p>A uniform electric field <b><i>E</i></b> <i>=E<sub>0</sub></i> <b><i>x</i></b> <i>̂</i> crosses a rectangular box with side lengths <i>L<sub>x</sub>,L<sub>y</sub>,L<sub>z</sub></i>.</p><p><b>(a) (3 points)</b> Find the flux through the face at maximum <i>x</i>.</p><p><b>(b) (3 points)</b> Find the flux through the face at minimum <i>x</i>.</p><p><b>(c) (3 points)</b> Find total closed flux and infer enclosed net charge.</p><p><b>(d) (3 points)</b> Repeat the total-flux conclusion if the box rotates rigidly in the same uniform field.</p>"
+   "prompt": "<p>A uniform electric field <b><i>E</i></b> <i>=E<sub>0</sub></i> <span class=\"fl-inline\">\\hat{\\mathbf{x}}</span> crosses a rectangular box with side lengths <i>L<sub>x</sub>,L<sub>y</sub>,L<sub>z</sub></i>.</p><p><b>(a) (3 points)</b> Find the flux through the face at maximum <i>x</i>.</p><p><b>(b) (3 points)</b> Find the flux through the face at minimum <i>x</i>.</p><p><b>(c) (3 points)</b> Find total closed flux and infer enclosed net charge.</p><p><b>(d) (3 points)</b> Repeat the total-flux conclusion if the box rotates rigidly in the same uniform field.</p>"
   },
   {
    "id": "FRQ-06",
@@ -590,7 +590,7 @@ Feynman.add('2-01', 'practice', {
    "id": "FRQ-07",
    "page": 19,
    "title": "Circulation of a swirling field",
-   "prompt": "<p>In the plane, <b><i>A</i></b> <i>=(-α y)</i> <b><i>x</i></b> <i>̂+(α x)</i> <b><i>y</i></b> <i>̂</i>. Consider a counterclockwise circle of radius <i>R</i> centered at the origin.</p><p><b>(a) (3 points)</b> Show that <b><i>A</i></b> is tangent to the circle and find its magnitude there.</p><p><b>(b) (3 points)</b> Evaluate the counterclockwise circulation.</p><p><b>(c) (3 points)</b> State the value for clockwise traversal.</p><p><b>(d) (3 points)</b> Compare with the circulation of a constant field <i>A<sub>0</sub></i> <b><i>x</i></b> <i>̂</i> around the same circle.</p>"
+   "prompt": "<p>In the plane, <b><i>A</i></b> <i>=(-α y)</i> <span class=\"fl-inline\">\\hat{\\mathbf{x}}</span><i>+(α x)</i> <span class=\"fl-inline\">\\hat{\\mathbf{y}}</span>. Consider a counterclockwise circle of radius <i>R</i> centered at the origin.</p><p><b>(a) (3 points)</b> Show that <b><i>A</i></b> is tangent to the circle and find its magnitude there.</p><p><b>(b) (3 points)</b> Evaluate the counterclockwise circulation.</p><p><b>(c) (3 points)</b> State the value for clockwise traversal.</p><p><b>(d) (3 points)</b> Compare with the circulation of a constant field <i>A<sub>0</sub></i> <span class=\"fl-inline\">\\hat{\\mathbf{x}}</span> around the same circle.</p>"
   },
   {
    "id": "FRQ-08",
