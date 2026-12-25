@@ -203,7 +203,7 @@ Feynman.add('1-51', 'practice', {
   {
    "id": "MCQ-19",
    "page": 7,
-   "prompt": "<p>As <i>h<sub>2</sub>arrow h<sub>1</sub>=h</i>, the bore-front speed approaches</p>",
+   "prompt": "<p>As <span class=\"fl-inline\">h_2\\to h_1=h</span>, the bore-front speed approaches</p>",
    "choices": [
     "<i>gh</i>",
     "<i>√(gh)</i>",

@@ -270,7 +270,7 @@ Feynman.add('2-36', 'lessons', [
     "heading": "Physical interpretation"
    },
    {
-    "body": "<p>Setting the coupling to zero returns ordinary paramagnetism and <i>T<sub>C</sub>=0</i>. Above <i>T<sub>C</sub></i>, susceptibility grows as the temperature approaches the critical point from above. At zero field below <i>T<sub>C</sub></i>, the equations are symmetric under <i>Marrow-M</i>, so nonzero solutions occur in opposite pairs.</p>",
+    "body": "<p>Setting the coupling to zero returns ordinary paramagnetism and <i>T<sub>C</sub>=0</i>. Above <i>T<sub>C</sub></i>, susceptibility grows as the temperature approaches the critical point from above. At zero field below <i>T<sub>C</sub></i>, the equations are symmetric under <span class=\"fl-inline\">M\\to -M</span>, so nonzero solutions occur in opposite pairs.</p>",
     "heading": "Independent checks"
    },
    {
