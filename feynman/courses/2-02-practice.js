@@ -3,112 +3,122 @@ Feynman.add('2-02', 'practice', {
   {
    "id": "MCQ-01",
    "page": 5,
-   "prompt": "<p>Which statement most accurately applies <b>physical understanding</b> to an exact field equation with unfamiliar boundary data?</p>",
+   "prompt": "<p>You know an exact field equation but the boundary data are unfamiliar. Which step best connects the equation to the physical field it should predict?</p>",
    "choices": [
-    "Knowing the equation's symbols guarantees every physical consequence is obvious.",
-    "A qualitative picture should override an exact conservation law.",
-    "Boundary conditions cannot change a differential-equation solution.",
-    "An equation is understood physically when its solution character, scale, symmetry, limits, and dependence on data can be anticipated and checked."
-   ]
+    "Use a constant solution because it satisfies the equation locally.",
+    "Impose every symmetry of the equation regardless of the boundary.",
+    "Pick the solution with the simplest coordinate dependence.",
+    "Use the boundary data to predict a scale, symmetry and limiting behavior."
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-02",
    "page": 5,
-   "prompt": "<p>A student analyzes a simulation whose graph looks plausible and proposes: \"Knowing the equation's symbols guarantees every physical consequence is obvious.\" Which response gives the best correction?</p>",
+   "prompt": "<p>A simulated temperature profile looks plausible. A student argues that knowing the equation's symbols is enough to trust the graph. Which test would give independent evidence?</p>",
    "choices": [
-    "Use An equation is understood physically when its solution character, scale, symmetry, limits, and dependence on data can be anticipated and checked. Therefore, Formal manipulation without boundary conditions does not specify one physical field.",
-    "Accept the proposal because A qualitative picture should override an exact conservation law.",
-    "Replace it with Boundary conditions cannot change a differential-equation solution.",
-    "No conclusion is possible even after using <i>law+data → solution family member.</i>"
-   ]
+    "Compare with a solvable limit and check the prescribed boundary values.",
+    "Replot the result with smoother interpolation on the same data.",
+    "Rename the coordinate axes to match the textbook variables.",
+    "Rescale each curve separately until the plotted shapes agree."
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-03",
    "page": 5,
-   "prompt": "<p>Which statement most accurately applies <b>scalar field</b> to temperature sampled throughout a solid?</p>",
+   "prompt": "<p>A solid has a nonuniform temperature. If you rotate the coordinate axes while leaving a thermometer at the same point, what makes the temperature a scalar field?</p>",
    "choices": [
-    "A scalar field must be spatially constant.",
-    "Every scalar has three components in three dimensions.",
-    "A scalar field assigns one invariant number to each point, although its coordinate formula changes when axes change.",
-    "A scalar's numerical value changes merely because axes rotate."
-   ]
+    "The temperature is uniform across all positions.",
+    "Its value rotates along with the thermometer axes.",
+    "Its value at that point is independent of the axes.",
+    "Its value is the length of a vector along the hottest direction."
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-04",
    "page": 5,
-   "prompt": "<p>A student analyzes electric potential mapped around electrodes and proposes: \"A scalar field must be spatially constant.\" Which response gives the best correction?</p>",
+   "prompt": "<p>A student says that electric potential must be constant because it is a scalar. What can a potential map around electrodes actually show?</p>",
    "choices": [
-    "Accept the proposal because Every scalar has three components in three dimensions.",
-    "Replace it with A scalar's numerical value changes merely because axes rotate.",
-    "Use A scalar field assigns one invariant number to each point, although its coordinate formula changes when axes change. Therefore, Position dependence does not give the scalar a spatial direction; its gradient will be a vector.",
-    "No conclusion is possible even after using <i>T=T(x,y,z,t).</i>"
-   ]
+    "A separate potential component along each axis at a point.",
+    "One common potential for every point between the electrodes.",
+    "One number at each point, with different numbers at other points.",
+    "A potential that changes when the same point is viewed from another side."
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-05",
    "page": 6,
-   "prompt": "<p>Which statement most accurately applies <b>vector field</b> to heat-flow density across differently oriented patches?</p>",
+   "prompt": "<p>A heat-flow density <span class=\"fl-inline\">\\mathbf h</span> crosses a small patch whose chosen unit normal is <span class=\"fl-inline\">\\hat{\\mathbf n}</span>. What gives the signed power per unit area crossing that patch?</p>",
    "choices": [
-    "Vector magnitude alone determines flux through every orientation.",
-    "A vector field must describe motion of matter.",
-    "Changing axes changes the geometric vector itself.",
-    "A vector field has components that transform together and whose dot product with a normal gives signed crossing density."
-   ]
+    "<span class=\"fl-inline\">|\\mathbf h|</span>",
+    "<span class=\"fl-inline\">|\\mathbf h\\times\\hat{\\mathbf n}|</span>",
+    "<span class=\"fl-inline\">|\\mathbf h\\cdot\\hat{\\mathbf n}|</span>",
+    "<span class=\"fl-inline\">\\mathbf h\\cdot\\hat{\\mathbf n}</span>"
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-06",
    "page": 6,
-   "prompt": "<p>A student analyzes fluid velocity sampled in a channel and proposes: \"Vector magnitude alone determines flux through every orientation.\" Which response gives the best correction?</p>",
+   "prompt": "<p>A student uses only fluid speed to find flux in a channel. A small flat area is turned until the velocity lies in its plane. What is the resulting volume flow through it?</p>",
    "choices": [
-    "Use A vector field has components that transform together and whose dot product with a normal gives signed crossing density. Therefore, Only the normal projection crosses a surface; the tangent part slides along it.",
-    "Accept the proposal because A vector field must describe motion of matter.",
-    "Replace it with Changing axes changes the geometric vector itself.",
-    "No conclusion is possible even after using <i>(d(Q)/dt)/A=</i> <b><i>h</i></b> <i>·</i> <span class=\"fl-inline\">\\hat{\\mathbf{n}}</span><i>.</i>"
-   ]
+    "Zero, since the flow is tangent.",
+    "<span class=\"fl-inline\">Av</span>, since the speed is unchanged.",
+    "<span class=\"fl-inline\">-Av</span>, since the area was turned.",
+    "<span class=\"fl-inline\">Av/2</span>, since both sides touch the fluid."
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-07",
    "page": 6,
-   "prompt": "<p>Which statement most accurately applies <b>level surfaces</b> to isotherms in a nonuniform solid?</p>",
+   "prompt": "<p>At a regular point of an isothermal surface with nonzero temperature gradient, which way does <span class=\"fl-inline\">\\nabla T</span> point?</p>",
    "choices": [
-    "A level surface contains constant scalar value, and the gradient is normal to it at smooth regular points.",
-    "The gradient lies tangent to every level surface.",
-    "Closely spaced levels indicate a smaller gradient.",
-    "Level surfaces can intersect while keeping a single scalar value at the crossing."
-   ]
+    "Normal to the surface, toward higher temperature.",
+    "Tangent to the surface, toward the closest contour.",
+    "Normal to the surface, toward lower temperature.",
+    "Along any direction contained in the surface."
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-08",
    "page": 6,
-   "prompt": "<p>A student analyzes equipotential surfaces around a charge and proposes: \"The gradient lies tangent to every level surface.\" Which response gives the best correction?</p>",
+   "prompt": "<p>A student draws a nonzero potential gradient tangent to a spherical equipotential around a point charge. Which observation rules this out?</p>",
    "choices": [
-    "Use A level surface contains constant scalar value, and the gradient is normal to it at smooth regular points. Therefore, Tangent displacements give no first-order change, forcing orthogonality.",
-    "Accept the proposal because Closely spaced levels indicate a smaller gradient.",
-    "Replace it with Level surfaces can intersect while keeping a single scalar value at the crossing.",
-    "No conclusion is possible even after using <i>dT=</i> ∇ <i>T· d</i> <b><i>r</i></b> <i>=0 along a level surface.</i>"
-   ]
+    "Every tangent displacement has zero directional derivative of potential.",
+    "The electric force must be parallel to the spherical surface.",
+    "The potential on any sphere must have the numerical value zero.",
+    "All directions through one point have the same potential derivative."
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-09",
    "page": 7,
-   "prompt": "<p>Which statement most accurately applies <b>gradient components</b> to a polynomial temperature field?</p>",
+   "prompt": "<p>A temperature field has numerical value <span class=\"fl-inline\">T=x^2+3xy</span> in kelvin for coordinates in meters. Which Cartesian components give its gradient in <span class=\"fl-inline\">\\mathrm{K/m}</span>?</p>",
    "choices": [
-    "Add the three partial derivatives as one scalar.",
-    "Differentiate a scalar with respect to each coordinate and assemble those partial derivatives as vector components.",
-    "Differentiate each coordinate symbol rather than the field.",
-    "Gradient units equal the scalar's units times length."
-   ]
+    "<span class=\"fl-inline\">(2x,3y,0)</span>",
+    "<span class=\"fl-inline\">(2x+3y,3x,0)</span>",
+    "<span class=\"fl-inline\">(2x+3x,3y,0)</span>",
+    "<span class=\"fl-inline\">(x^2,3xy,0)</span>"
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-10",
    "page": 7,
-   "prompt": "<p>A student analyzes a measured concentration field on a grid and proposes: \"Add the three partial derivatives as one scalar.\" Which response gives the best correction?</p>",
+   "prompt": "<p>A student adds the three concentration slopes from a Cartesian measurement grid to get one number. How should those slopes be used to preserve local directional information?</p>",
    "choices": [
-    "Accept the proposal because Differentiate each coordinate symbol rather than the field.",
-    "Replace it with Gradient units equal the scalar's units times length.",
-    "Use Differentiate a scalar with respect to each coordinate and assemble those partial derivatives as vector components. Therefore, The result has scalar-per-length units and transforms as a vector.",
-    "No conclusion is possible even after using ∇ <i>T=(∂<sub>x</sub>T,∂<sub>y</sub>T,∂<sub>z</sub>T).</i>"
-   ]
+    "Add their absolute values to remove orientation dependence.",
+    "Keep only the largest slope and its corresponding axis.",
+    "Keep each slope as a component along its own axis.",
+    "Average the three slopes to get a scalar rate in every direction."
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-11",

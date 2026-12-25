@@ -2,52 +2,52 @@ Feynman.add('2-02', 'answers', {
  "MCQ-01": {
   "answer": "D",
   "page": 4,
-  "why": "<p>Formal manipulation without boundary conditions does not specify one physical field.</p>"
+  "why": "<p>An equation such as <span class=\"fl-inline\">\\nabla^2T=0</span> admits both constant and nonconstant solutions. The shape of the body and the temperatures or fluxes specified on its surface restrict which solution applies. Predicting scale, symmetries and a simple limiting case gives a physical check on any calculation.</p>"
  },
  "MCQ-02": {
   "answer": "A",
   "page": 4,
-  "why": "<p>The proposal is repaired by starting from <i>law+data → solution family member.</i> Formal manipulation without boundary conditions does not specify one physical field.</p>"
+  "why": "<p>Knowing the symbols tells you what a program claims to solve. A smooth curve can still come from the wrong boundary condition or an inaccurate grid. Compare with a known case, check units and boundary values, then refine the grid to see whether the result settles.</p>"
  },
  "MCQ-03": {
   "answer": "C",
   "page": 5,
-  "why": "<p>Position dependence does not give the scalar a spatial direction; its gradient will be a vector.</p>"
+  "why": "<p>A thermometer at one physical point reads one temperature. Rotating the spatial axes changes the coordinates used to label that point. The formula for <span class=\"fl-inline\">T(x,y,z)</span> may change under that relabeling, while the temperature reading stays the same.</p>"
  },
  "MCQ-04": {
   "answer": "C",
   "page": 6,
-  "why": "<p>The proposal is repaired by starting from <i>T=T(x,y,z,t).</i> Position dependence does not give the scalar a spatial direction; its gradient will be a vector.</p>"
+  "why": "<p>Scalar describes how a value transforms at a fixed point. It places no requirement on values at other points. Two electrodes can maintain different values of the scalar potential <span class=\"fl-inline\">V</span>. The gradient then supplies direction through <span class=\"fl-inline\">\\mathbf E=-\\nabla V</span> in electrostatics.</p>"
  },
  "MCQ-05": {
   "answer": "D",
   "page": 6,
-  "why": "<p>Only the normal projection crosses a surface; the tangent part slides along it.</p>"
+  "why": "<p>The heat-flow vector <span class=\"fl-inline\">\\mathbf h</span> gives energy per time per area perpendicular to the flow. On a tilted patch, only the component across the patch contributes. Reversing the chosen normal reverses the sign of this contribution.</p><span class=\"fl-display\">\\frac{dP}{dA}=\\mathbf h\\cdot\\hat{\\mathbf n}</span>"
  },
  "MCQ-06": {
   "answer": "A",
   "page": 7,
-  "why": "<p>The proposal is repaired by starting from <i>(d(Q)/dt)/A=</i> <b><i>h</i></b> <i>·</i> <span class=\"fl-inline\">\\hat{\\mathbf{n}}</span><i>.</i> Only the normal projection crosses a surface; the tangent part slides along it.</p>"
+  "why": "<p>For uniform velocity <span class=\"fl-inline\">\\mathbf v</span> and flat area <span class=\"fl-inline\">A</span>, the volume crossing per time is <span class=\"fl-inline\">Av\\cos\\theta</span>, where <span class=\"fl-inline\">\\theta</span> is measured from the normal. Rotating the normal from parallel to perpendicular changes the projection from <span class=\"fl-inline\">v</span> to zero, at fixed speed.</p>"
  },
  "MCQ-07": {
   "answer": "A",
   "page": 7,
-  "why": "<p>Tangent displacements give no first-order change, forcing orthogonality.</p>"
+  "why": "<p>Move a short distance along any tangent of an isotherm. The first-order change is <span class=\"fl-inline\">dT=\\nabla T\\cdot d\\mathbf r=0</span>. A nonzero vector perpendicular to every tangent lies along the surface normal. Its sense points toward hotter material.</p>"
  },
  "MCQ-08": {
   "answer": "A",
   "page": 8,
-  "why": "<p>The proposal is repaired by starting from <i>dT=</i> ∇ <i>T· d</i> <b><i>r</i></b> <i>=0 along a level surface.</i> Tangent displacements give no first-order change, forcing orthogonality.</p>"
+  "why": "<p>A tangent displacement on an equipotential has zero first-order change in <span class=\"fl-inline\">V</span>. If a nonzero gradient lay along that tangent, the dot product with the displacement would give a nonzero change. For a point charge the equipotentials are spheres and the gradients are radial.</p>"
  },
  "MCQ-09": {
   "answer": "B",
   "page": 9,
-  "why": "<p>The result has scalar-per-length units and transforms as a vector.</p>"
+  "why": "<p>Differentiate one coordinate at a time while holding the others fixed. The term <span class=\"fl-inline\">3xy</span> contributes <span class=\"fl-inline\">3y</span> to the <span class=\"fl-inline\">x</span> derivative and <span class=\"fl-inline\">3x</span> to the <span class=\"fl-inline\">y</span> derivative. There is no <span class=\"fl-inline\">z</span> dependence. The three derivatives are components measured in kelvin per meter.</p>"
  },
  "MCQ-10": {
   "answer": "C",
   "page": 9,
-  "why": "<p>The proposal is repaired by starting from ∇ <i>T=(∂<sub>x</sub>T,∂<sub>y</sub>T,∂<sub>z</sub>T).</i> The result has scalar-per-length units and transforms as a vector.</p>"
+  "why": "<p>The three partial derivatives form a vector. Adding the numbers alone gives the derivative along the particular displacement <span class=\"fl-inline\">(1,1,1)</span> per unit of its parameter. The full gradient lets you project onto any chosen unit direction to obtain change per distance.</p>"
  },
  "MCQ-11": {
   "answer": "B",
