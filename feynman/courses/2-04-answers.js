@@ -202,52 +202,52 @@ Feynman.add('2-04', 'answers', {
  "MCQ-41": {
   "answer": "C",
   "page": 26,
-  "why": "<p>Gauss' law encloses the total charge and rotational symmetry fixes a radial inverse-square field.</p>"
+  "why": "<p>A sphere outside the entire distribution encloses all its charge <span class=\"fl-inline\">Q</span>. Rotational symmetry fixes the field to be radial and constant in magnitude over that sphere.</p><span class=\"fl-display\">4\\pi r^2 E_r=\\frac{Q}{\\epsilon_0}.</span><p>Solving gives the same exterior field as a point charge <span class=\"fl-inline\">Q</span> at the center. It depends on the sum of all shells, including their signs.</p>"
  },
  "MCQ-42": {
   "answer": "D",
   "page": 27,
-  "why": "<p>The stated claim substitutes 'A point charge equal only to the outermost shell.' for the valid conclusion 'A point charge equal to the total charge at the center..' Gauss' law encloses the total charge and rotational symmetry fixes a radial inverse-square field.</p>"
+  "why": "<p>A point outside both shells sees their combined charge <span class=\"fl-inline\">4q-q=3q</span>. Divide <span class=\"fl-inline\">k(3q)</span> by <span class=\"fl-inline\">(2R)^2</span> to obtain the outward field. Keeping only the outer shell would predict the wrong sign as well as the wrong magnitude.</p>"
  },
  "MCQ-43": {
   "answer": "A",
   "page": 28,
-  "why": "<p>A normal-field jump requires a surface charge density, which the stated model excludes.</p>"
+  "why": "<p>Shrink the height of a Gaussian pillbox straddling the boundary. The flux through the rim vanishes, and any bounded volume density contributes charge proportional to the height. With no sheet charge left, the two flat faces must have equal and opposite fluxes, so <span class=\"fl-inline\">E_{\\rm out,n}=E_{\\rm in,n}</span> using one common normal.</p>"
  },
  "MCQ-44": {
   "answer": "C",
   "page": 28,
-  "why": "<p>The stated claim substitutes 'It jumps by the total charge divided by area without <i>ε<sub>0</sub></i>.' for the valid conclusion 'It is continuous across the boundary..' a normal-field jump requires a surface charge density, which the stated model excludes.</p>"
+  "why": "<p>The normal jump obeys <span class=\"fl-inline\">E_{\\rm out,n}-E_{\\rm in,n}=\\sigma/\\epsilon_0</span> with the normal directed outward. The thin uniform shell carries <span class=\"fl-inline\">\\sigma=Q/(4\\pi R^2)</span>. The solid sphere has no sheet charge, so its jump is zero. Both still have the same field outside.</p>"
  },
  "MCQ-45": {
   "answer": "B",
   "page": 29,
-  "why": "<p>Field lines are integral curves of a single-valued vector field, not physical strands.</p>"
+  "why": "<p>At each point where the field is smooth and nonzero, its direction fixes the tangent to the field line. A crossing with two distinct tangents would assign two directions to one vector. At a field zero, the unit tangent rule itself is undefined.</p>"
  },
  "MCQ-46": {
   "answer": "A",
   "page": 29,
-  "why": "<p>The stated claim substitutes 'Lines repel one another mechanically.' for the valid conclusion 'A unique field vector cannot have two tangent directions at one point..' field lines are integral curves of a single-valued vector field, not physical strands.</p>"
+  "why": "<p>Draw the vector sum first. At the midpoint the equal and opposite contributions give <span class=\"fl-inline\">\\mathbf E=\\mathbf0</span>. The direction <span class=\"fl-inline\">\\mathbf E/|\\mathbf E|</span> is undefined there. No mechanical force between drawn curves is needed to explain the pattern.</p>"
  },
  "MCQ-47": {
   "answer": "D",
   "page": 30,
-  "why": "<p>Line count is arbitrary but spacing can consistently visualize magnitude.</p>"
+  "why": "<p>In a drawing where each line represents the same flux, compare line counts per area perpendicular to the field. More lines through a fixed normal area represent a larger field magnitude. The absolute number depends on the drawing scale and does not count physical filaments.</p>"
  },
  "MCQ-48": {
   "answer": "B",
   "page": 31,
-  "why": "<p>The stated claim substitutes 'A unique integer number of physical filaments.' for the valid conclusion 'Relative field magnitude, after a drawing scale is chosen..' line count is arbitrary but spacing can consistently visualize magnitude.</p>"
+  "why": "<p>Flux per line depends on the chosen convention. Doubling every line count and halving the represented flux per line keeps the flux through each patch fixed. The field strength inferred from the map is unchanged.</p>"
  },
  "MCQ-49": {
   "answer": "C",
   "page": 31,
-  "why": "<p>A field line gives acceleration direction for a positive charge, not necessarily its velocity path.</p>"
+  "why": "<p>The force on a positive charge points along <span class=\"fl-inline\">\\mathbf E</span> and determines its acceleration. The velocity also depends on earlier motion. Even when a particle starts from rest, it can leave a curved field line because its acquired velocity need not follow the changing field direction.</p>"
  },
  "MCQ-50": {
   "answer": "A",
   "page": 32,
-  "why": "<p>The stated claim substitutes 'Yes, for every mass and initial velocity.' for the valid conclusion 'No; inertia can make velocity differ from the instantaneous field direction..' a field line gives acceleration direction for a positive charge, not necessarily its velocity path.</p>"
+  "why": "<p>The field accelerates the particle along <span class=\"fl-inline\">y</span> while its initial horizontal speed stays constant. In the nonrelativistic limit,</p><span class=\"fl-display\">x=v_0t,\\qquad y=\\frac{qE}{2m}t^2.</span><p>Eliminating time gives <span class=\"fl-inline\">y=qEx^2/(2mv_0^2)</span>. The field lines are straight but the trajectory is a parabola.</p>"
  },
  "FRQ-01": {
   "page": 33,

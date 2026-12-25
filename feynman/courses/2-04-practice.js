@@ -483,24 +483,26 @@ Feynman.add('2-04', 'practice', {
   {
    "id": "MCQ-41",
    "page": 12,
-   "prompt": "<p>Outside a spherically symmetric charge distribution, its field equals that of what source?</p>",
+   "prompt": "<p>Outside a finite spherically symmetric charge distribution, its electric field equals that of what source?</p>",
    "choices": [
     "A point charge equal only to the outermost shell.",
     "A uniform field independent of radius.",
     "A point charge equal to the total charge at the center.",
     "No field, because spherical shells cancel everywhere."
-   ]
+   ],
+   "section": "7"
   },
   {
    "id": "MCQ-42",
    "page": 12,
-   "prompt": "<p>A student analyzing spherical exterior claims: 'A point charge equal only to the outermost shell.' Which assessment is most precise?</p>",
+   "prompt": "<p>Concentric spherical shells of radii <span class=\"fl-inline\">R/2</span> and <span class=\"fl-inline\">R</span> carry uniform charges <span class=\"fl-inline\">+4q</span> and <span class=\"fl-inline\">-q</span>, with <span class=\"fl-inline\">q&gt;0</span>. Take outward as positive. What is <span class=\"fl-inline\">E_r</span> at <span class=\"fl-inline\">2R</span>?</p>",
    "choices": [
-    "The claim is fully correct; any difference is only a notation choice.",
-    "Changing the units would make the claim physically correct without changing its logic.",
-    "The claim becomes true for every static field, regardless of geometry or boundary data.",
-    "The claim fails because Gauss' law encloses the total charge and rotational symmetry fixes a radial inverse-square field"
-   ]
+    "<span class=\"fl-inline\">-kq/(4R^2)</span>",
+    "<span class=\"fl-inline\">3kq/R^2</span>",
+    "<span class=\"fl-inline\">5kq/(4R^2)</span>",
+    "<span class=\"fl-inline\">3kq/(4R^2)</span>"
+   ],
+   "section": "7"
   },
   {
    "id": "MCQ-43",
@@ -508,43 +510,47 @@ Feynman.add('2-04', 'practice', {
    "prompt": "<p>With finite volume density and no singular surface layer, how does the normal field behave at the sphere's boundary?</p>",
    "choices": [
     "It is continuous across the boundary.",
-    "It jumps by the total charge divided by area without <i>ε<sub>0</sub></i>.",
+    "It jumps by the total charge divided by the surface area.",
     "It reverses direction automatically.",
     "It becomes zero on both sides."
-   ]
+   ],
+   "section": "7"
   },
   {
    "id": "MCQ-44",
    "page": 12,
-   "prompt": "<p>A student analyzing sphere boundary claims: 'It jumps by the total charge divided by area without <i>ε<sub>0</sub></i>.' Which assessment is most precise?</p>",
+   "prompt": "<p>Compare a solid sphere of uniform volume charge and an infinitesimally thin spherical shell of uniform surface charge. Both have radius <span class=\"fl-inline\">R</span> and total charge <span class=\"fl-inline\">Q&gt;0</span>. Which gives the outward normal field jumps, solid first and shell second?</p>",
    "choices": [
-    "The claim is fully correct; any difference is only a notation choice.",
-    "Changing the units would make the claim physically correct without changing its logic.",
-    "The claim fails because a normal-field jump requires a surface charge density, which the stated model excludes",
-    "The claim becomes true for every static field, regardless of geometry or boundary data."
-   ]
+    "<span class=\"fl-inline\">kQ/R^2,\\ kQ/R^2</span>",
+    "<span class=\"fl-inline\">0,\\ 0</span>",
+    "<span class=\"fl-inline\">0,\\ kQ/R^2</span>",
+    "<span class=\"fl-inline\">kQ/R^2,\\ 0</span>"
+   ],
+   "section": "7"
   },
   {
    "id": "MCQ-45",
    "page": 13,
-   "prompt": "<p>Why cannot two electrostatic field lines cross at a regular point?</p>",
+   "prompt": "<p>Why cannot two electrostatic field lines cross with distinct tangents where the field is smooth and nonzero?</p>",
    "choices": [
     "Lines repel one another mechanically.",
     "A unique field vector cannot have two tangent directions at one point.",
     "Gauss' law forbids all curved lines.",
     "Potential is necessarily zero at a crossing."
-   ]
+   ],
+   "section": "8"
   },
   {
    "id": "MCQ-46",
    "page": 13,
-   "prompt": "<p>A student analyzing field-line crossings claims: 'Lines repel one another mechanically.' Which assessment is most precise?</p>",
+   "prompt": "<p>Two equal positive charges create a field zero at their midpoint. A student says field lines repel one another there. What actually determines the line directions at this point?</p>",
    "choices": [
-    "The claim fails because field lines are integral curves of a single-valued vector field, not physical strands",
-    "The claim is fully correct; any difference is only a notation choice.",
-    "Changing the units would make the claim physically correct without changing its logic.",
-    "The claim becomes true for every static field, regardless of geometry or boundary data."
-   ]
+    "The net field vanishes, so no unique tangent is defined.",
+    "Each line pushes the other away by Coulomb's law.",
+    "The potential must vanish there and fix the tangent.",
+    "The field at the midpoint takes the two source directions simultaneously."
+   ],
+   "section": "8"
   },
   {
    "id": "MCQ-47",
@@ -555,18 +561,20 @@ Feynman.add('2-04', 'practice', {
     "The sign of the test charge.",
     "The local potential value rather than its gradient.",
     "Relative field magnitude, after a drawing scale is chosen."
-   ]
+   ],
+   "section": "8"
   },
   {
    "id": "MCQ-48",
    "page": 13,
-   "prompt": "<p>A student analyzing field-line density claims: 'A unique integer number of physical filaments.' Which assessment is most precise?</p>",
+   "prompt": "<p>A second drawing of the same electric field uses twice as many field lines throughout. How should the flux assigned to each line change?</p>",
    "choices": [
-    "The claim is fully correct; any difference is only a notation choice.",
-    "The claim fails because line count is arbitrary but spacing can consistently visualize magnitude",
-    "Changing the units would make the claim physically correct without changing its logic.",
-    "The claim becomes true for every static field, regardless of geometry or boundary data."
-   ]
+    "It should double.",
+    "It should halve.",
+    "It should stay fixed.",
+    "It should change sign."
+   ],
+   "section": "8"
   },
   {
    "id": "MCQ-49",
@@ -575,20 +583,22 @@ Feynman.add('2-04', 'practice', {
    "choices": [
     "Yes, for every mass and initial velocity.",
     "Yes, because potential is constant along each field line.",
-    "No; inertia can make velocity differ from the instantaneous field direction.",
+    "No. Inertia can make velocity differ from the instantaneous field direction.",
     "No, because electric fields exert no force."
-   ]
+   ],
+   "section": "8"
   },
   {
    "id": "MCQ-50",
    "page": 14,
-   "prompt": "<p>A student analyzing particle paths claims: 'Yes, for every mass and initial velocity.' Which assessment is most precise?</p>",
+   "prompt": "<p>A slow positive charge starts at the origin moving along <span class=\"fl-inline\">+x</span> in a uniform electric field directed along <span class=\"fl-inline\">+y</span>. Neglect all other forces. Which trajectory follows while the speed stays nonrelativistic?</p>",
    "choices": [
-    "The claim fails because a field line gives acceleration direction for a positive charge, not necessarily its velocity path",
-    "The claim is fully correct; any difference is only a notation choice.",
-    "Changing the units would make the claim physically correct without changing its logic.",
-    "The claim becomes true for every static field, regardless of geometry or boundary data."
-   ]
+    "A parabola bending toward <span class=\"fl-inline\">+y</span>",
+    "A straight line along <span class=\"fl-inline\">+y</span>",
+    "A straight line along <span class=\"fl-inline\">+x</span>",
+    "A circle at constant speed"
+   ],
+   "section": "8"
   },
   {
    "id": "FRQ-01",
