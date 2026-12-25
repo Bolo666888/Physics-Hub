@@ -20,7 +20,8 @@ Feynman.add('1-35', 'practice', {
     "Its image falls on the receptor-free optic disc.",
     "The lens makes a virtual image there.",
     "Rods cancel cone signals exactly."
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-03",
@@ -64,7 +65,8 @@ Feynman.add('1-35', 'practice', {
     "High-luminance foveal",
     "Saturated",
     "Scotopic"
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-07",
@@ -152,7 +154,8 @@ Feynman.add('1-35', 'practice', {
     "<span class=\"fl-inline\">(0.1,0.3,-0.4)</span>",
     "<span class=\"fl-inline\">(0.5,0.5,0.6)</span>",
     "<span class=\"fl-inline\">(0.5,0.3,0.4)</span>"
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-15",
@@ -229,7 +232,8 @@ Feynman.add('1-35', 'practice', {
     "<i>0.20</i>",
     "<i>2.00</i>",
     "<i>0.30</i>"
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-22",
@@ -240,7 +244,8 @@ Feynman.add('1-35', 'practice', {
     "<i>0.65</i>",
     "<i>0.15</i>",
     "<i>1.65</i>"
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-23",
@@ -273,7 +278,8 @@ Feynman.add('1-35', 'practice', {
     "Position depends on tristimulus weighting, not watts alone.",
     "Every mixture must be white.",
     "The line of purples forbids midpoints."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-26",
@@ -317,7 +323,8 @@ Feynman.add('1-35', 'practice', {
     "Three lights can make only gray.",
     "Chromaticity has four independent dimensions.",
     "Negative optical powers are automatically emitted."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-30",
@@ -339,7 +346,8 @@ Feynman.add('1-35', 'practice', {
     "A physical light and no light",
     "Lights with different <i>Y</i> levels",
     "Two identical spectra at identical level"
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-32",
@@ -361,7 +369,8 @@ Feynman.add('1-35', 'practice', {
     "the same wavelength peak.",
     "the same L, M, and S responses.",
     "zero rod response."
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-34",

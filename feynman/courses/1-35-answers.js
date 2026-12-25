@@ -12,7 +12,7 @@ Feynman.add('1-35', 'answers', {
  "MCQ-02": {
   "answer": "B",
   "page": 5,
-  "why": "<p>The receptor-free optic disc is the anatomical cause of the blind spot.</p>",
+  "why": "<p>The optic nerve leaves the retina at the optic disc, where there are no rods or cones to sample the image. A small spot projected entirely onto that region can disappear in one eye. Shifting fixation moves its image onto functioning receptors.</p>",
   "other": {
    "A": "<p>No phase-controlled pair of optical fields is present to cause destructive interference.</p>",
    "C": "<p>Lens image type does not selectively erase one small retinal region.</p>",
@@ -52,7 +52,7 @@ Feynman.add('1-35', 'answers', {
  "MCQ-06": {
   "answer": "D",
   "page": 6,
-  "why": "<p>Scotopic is the standard term for rod-dominated vision.</p>",
+  "why": "<p>In dim light rods can respond when cone signals are too weak to support ordinary color discrimination. This low-light regime is called scotopic vision. The intermediate regime, in which rods and cones both contribute, is mesopic.</p>",
   "other": {
    "A": "<p>Photopic explicitly names bright, cone-dominated vision.</p>",
    "B": "<p>High-luminance foveal vision relies strongly on cones.</p>",
@@ -132,10 +132,10 @@ Feynman.add('1-35', 'answers', {
  "MCQ-14": {
   "answer": "C",
   "page": 9,
-  "why": "<p>Additive mixtures add corresponding tristimulus components:</p><span class=\"fl-display\">(0.2,0.4,0.1)+(0.3,0.1,0.5)=(0.5,0.5,0.6).</span><p>Each basis-light amount sums independently.</p>",
+  "why": "<p>The two mixtures are described using the same three primaries. Adding the lights therefore adds their coefficients one primary at a time.</p><span class=\"fl-display\">(0.2,0.4,0.1)+(0.3,0.1,0.5)=(0.5,0.5,0.6).</span><p>The components sum to <span class=\"fl-inline\">1.6</span>. These are amounts of primary light, so the sum need not be one.</p>",
   "other": {
    "A": "<p>Multiplying corresponding components is not additive light mixing.</p>",
-   "B": "<p>It subtracts components without an operational reason.</p>",
+   "B": "<p>For the first component this takes an absolute difference, and for the next two it subtracts coefficients. Both lights contribute positively to each primary in this mixture.</p>",
    "D": "<p>Its second and third components are arithmetic errors.</p>"
   }
  },
@@ -202,7 +202,7 @@ Feynman.add('1-35', 'answers', {
  "MCQ-21": {
   "answer": "B",
   "page": 10,
-  "why": "<p>The component sum is <i>2+3+5=10</i>, so</p><span class=\"fl-display\">x=\\frac2{10}=0.20.</span><p>It uses the declared (X/(X+Y+Z)) definition.</p>",
+  "why": "<p>Chromaticity gives the fraction of the total tristimulus sum carried by each component. Here <span class=\"fl-inline\">X+Y+Z=2+3+5=10</span>, so</p><span class=\"fl-display\">x=\\frac2{10}=0.20.</span><p>The other two coordinates are <span class=\"fl-inline\">0.30</span> and <span class=\"fl-inline\">0.50</span>. All three add to one.</p>",
   "other": {
    "A": "<p><i>0.50</i> is the normalized <i>z</i> value.</p>",
    "C": "<p>It leaves the coordinate unnormalized.</p>",
@@ -212,9 +212,9 @@ Feynman.add('1-35', 'answers', {
  "MCQ-22": {
   "answer": "A",
   "page": 11,
-  "why": "<p>Normalized coordinates satisfy <i>x+y+z=1</i>. Therefore</p><span class=\"fl-display\">z=1-0.25-0.40=0.35.</span><p>It satisfies the normalization plane.</p>",
+  "why": "<p>Dividing each tristimulus value by the same nonzero sum gives <span class=\"fl-inline\">x+y+z=1</span>. The third coordinate must supply what the first two leave over.</p><span class=\"fl-display\">z=1-0.25-0.40=0.35.</span>",
   "other": {
-   "B": "<p>It subtracts only <i>x</i> and ignores <i>y</i>.</p>",
+   "B": "<p>This is <span class=\"fl-inline\">x+y=0.65</span>. It is the amount already accounted for, so subtract it from unity to find <span class=\"fl-inline\">z</span>.</p>",
    "C": "<p>It subtracts the coordinates from each other.</p>",
    "D": "<p>A normalized nonnegative coordinate cannot exceed one here.</p>"
   }
@@ -242,7 +242,7 @@ Feynman.add('1-35', 'answers', {
  "MCQ-25": {
   "answer": "B",
   "page": 11,
-  "why": "<p>It identifies the missing spectral weighting.</p>",
+  "why": "<p>Write <span class=\"fl-inline\">S_j=X_j+Y_j+Z_j</span> for each light. Add the tristimulus vectors before normalizing, which gives</p><span class=\"fl-display\">x_{\\rm mix}=\\frac{S_1x_1+S_2x_2}{S_1+S_2}</span><p>and the same weighting for <span class=\"fl-inline\">y</span>. Equal watts at different wavelengths can produce different values of <span class=\"fl-inline\">S_j</span>. If <span class=\"fl-inline\">S_1=2S_2</span>, the mixture lies one third of the way from the first chromaticity to the second.</p>",
   "other": {
    "A": "<p>Mixture lines are a central use of chromaticity.</p>",
    "C": "<p>Only special component ratios produce a chosen white.</p>",
@@ -282,7 +282,7 @@ Feynman.add('1-35', 'answers', {
  "MCQ-29": {
   "answer": "A",
   "page": 12,
-  "why": "<p>Convex geometry explains the unavoidable uncovered regions.</p>",
+  "why": "<p>Normalizing a nonnegative sum of three primary vectors puts every mixture inside their triangle. Each edge is a straight chord. Where the spectral locus curves outward between primary points, visible colors lie beyond the chord. Reaching such a point with those primaries would require a negative coefficient.</p>",
   "other": {
    "B": "<p>Three lights can generate a broad range of chromaticities.</p>",
    "C": "<p>Level-normalized chromaticity has two independent coordinates.</p>",
@@ -302,7 +302,7 @@ Feynman.add('1-35', 'answers', {
  "MCQ-31": {
   "answer": "C",
   "page": 13,
-  "why": "<p>The same normalized <i>x,y</i> values can accompany different <i>Y</i> magnitudes. Standard (xyY) notation keeps chromaticity and photometric level separate.</p><p>Different <i>Y</i> values restore the discarded scale information.</p>",
+  "why": "<p>Compare <span class=\"fl-inline\">(X,Y,Z)=(2,3,5)</span> with <span class=\"fl-inline\">(4,6,10)</span>. Normalizing either triple gives <span class=\"fl-inline\">(x,y)=(0.2,0.3)</span>, yet <span class=\"fl-inline\">Y</span> changes from <span class=\"fl-inline\">3</span> to <span class=\"fl-inline\">6</span>. The notation <span class=\"fl-inline\">xyY</span> retains this extra information about level.</p>",
   "other": {
    "A": "<p>Such values are not valid coordinates under the stated normalization.</p>",
    "B": "<p>No-light has undefined chromaticity because the normalizing sum is zero.</p>",
@@ -322,7 +322,7 @@ Feynman.add('1-35', 'answers', {
  "MCQ-33": {
   "answer": "C",
   "page": 13,
-  "why": "<p>L, M, and S equality is the model's metameric condition.</p>",
+  "why": "<p>For sensitivities <span class=\"fl-inline\">q_j(\\lambda)</span> the three responses are weighted integrals. If the spectra differ by <span class=\"fl-inline\">\\Delta S</span>, the match condition for each of <span class=\"fl-inline\">j=L,M,S</span> is</p><span class=\"fl-display\">\\int q_j(\\lambda)\\,\\Delta S(\\lambda)\\,d\\lambda=0.</span><p>The positive and negative differences can cancel in all three integrals even when the spectra have different shapes.</p>",
   "other": {
    "A": "<p>Equal watts can distribute very differently across cone sensitivities.</p>",
    "B": "<p>Equal peak wavelength does not guarantee equal full weighted integrals.</p>",
