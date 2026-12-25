@@ -670,5 +670,6 @@ Feynman.add('1-13', 'practice', {
    "title": "Conservation-law synthesis and model audit",
    "prompt": "<p>A student writes: \"Energy is always <i>mgh+(1)/(2)mv<sup>2</sup></i>; every force has a potential; zero field means zero potential; and every body acts like a point mass.\"</p><p><b>(a)</b> Identify two false statements or missing qualifications. [2 points]</p><p><b>(b)</b> Rewrite the student's method as a correct decision sequence involving system, stores, transfers, force conservativeness, reference, and symmetry. [3 points]</p><p><b>(c)</b> Apply the corrected reasoning qualitatively to a sliding block, a spring oscillator, an orbit, and a test mass inside a shell. [3 points]</p><p><b>(d)</b> Design one laboratory investigation of energy conservation that includes measurements, a graph, uncertainty, a model comparison, and at least two limitations. [4 points]</p>"
   }
- ]
+ ],
+ "reference": "<p>Unless otherwise stated, use <span class=\"fl-inline\">g=9.81\\,\\mathrm{m/s^2}</span> and <span class=\"fl-inline\">G=6.674\\times10^{-11}\\,\\mathrm{N\\,m^2/kg^2}</span>. Set <span class=\"fl-inline\">U(\\infty)=0</span> for point masses. Treat frictionless constraints as fixed unless the support moves.</p>"
 });

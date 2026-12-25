@@ -670,5 +670,6 @@ Feynman.add('1-12', 'practice', {
    "title": "Synthesis: classify and test force models",
    "prompt": "<p>A research team models a charged bead sliding in a channel inside an accelerating vehicle. The bead experiences contact, drag, a spring, electric and magnetic fields, and frame effects.</p><p><b>(a)</b> [3 points] Classify each contribution as empirical/effective, fundamental-field response, or pseudo force.</p><p><b>(b)</b> [3 points] Write a vector equation of motion in the accelerating vehicle frame for constant translational acceleration <b><i>A</i></b>.</p><p><b>(c)</b> [3 points] Design independent calibrations for three model parameters and a withheld prediction test.</p><p><b>(d)</b> [3 points] Give one dimensional, one limiting-case, one frame-consistency, and one residual-pattern check that would expose errors.</p>"
   }
- ]
+ ],
+ "reference": "<p>Use SI units and <span class=\"fl-inline\">g=9.81\\,\\mathrm{m/s^2}</span> unless otherwise specified. Empirical coefficients apply to the conditions given for that problem.</p>"
 });

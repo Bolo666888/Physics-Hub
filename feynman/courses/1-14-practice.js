@@ -670,5 +670,7 @@ Feynman.add('1-14', 'practice', {
    "title": "Electric potential, voltage, and magnetic work",
    "prompt": "<p>Parallel plates create a uniform field <i>E=1.50×10<sup>4</sup> V m<sup>−1</sup></i> over separation <i>d=0.0200 m</i>. A proton starts from rest at the high-potential plate and moves toward the low-potential plate. It then enters a uniform magnetic field perpendicular to its velocity. Use proton charge <i>e=1.602×10<sup>−19</sup> C</i> and mass <i>m<sub>p</sub>=1.673×10<sup>−27</sup> kg</i>.</p><p><b>(a)</b> Find the voltage change and electric potential-energy change across the plates. <b>(3 points)</b></p><p><b>(b)</b> Find the proton's speed on leaving the electric-field region. <b>(3 points)</b></p><p><b>(c)</b> For magnetic field magnitude <i>B</i>, derive the orbit radius and prove the magnetic force does no work. <b>(3 points)</b></p><p><b>(d)</b> Explain why time-varying magnetic systems can still transfer energy to charges, and propose one measurement distinguishing magnetic deflection from electric acceleration. <b>(3 points)</b></p>"
   }
- ]
+ ],
+ "mcqReference": "<p>Use <span class=\"fl-inline\">g=9.80\\,\\mathrm{m/s^2}</span> unless another value is given.</p>",
+ "frqReference": "<p>Use these values when the problem gives no others.</p><p><span class=\"fl-inline\">g=9.80\\,\\mathrm{m/s^2}</span></p><p><span class=\"fl-inline\">G=6.6743\\times10^{-11}\\,\\mathrm{N\\,m^2/kg^2}</span></p><p><span class=\"fl-inline\">k_e=8.99\\times10^9\\,\\mathrm{N\\,m^2/C^2}</span></p>"
 });
