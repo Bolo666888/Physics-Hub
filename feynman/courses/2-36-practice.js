@@ -709,31 +709,36 @@ Feynman.add('2-36', 'practice', {
    "id": "FRQ-16",
    "page": 17,
    "title": "Mean-field critical point",
-   "prompt": "<p>At zero applied field a model obeys <i>m=tanh[(T<sub>C</sub>/T)m]</i>.</p><p><b>(a) (3 points)</b> Define the magnetic system, identify free and bound sources, and state the unit convention and approximations.</p><p><b>(b) (3 points)</b> Develop the field, circuit, energy, or mean-field relation with a clear path and consistent signs.</p><p><b>(c) (3 points)</b> Apply the relation, interpret the magnetic behavior, and check dimensions, history, or a limiting case.</p><p><b>(d) (3 points)</b> Change one condition, predict the response, and identify a measurement or model limitation.</p>"
+   "prompt": "<p>At zero applied field a mean-field model has <span class=\"fl-inline\">m=\\tanh[(T_C/T)m]</span> with <span class=\"fl-inline\">m=M/M_s</span>.</p><p><b>(a) (3 points)</b> Compare the slope of the right side at zero with the unit slope of the left side.</p><p><b>(b) (3 points)</b> Classify equilibrium solutions above and below <span class=\"fl-inline\">T_C</span>.</p><p><b>(c) (3 points)</b> Estimate the positive solution at <span class=\"fl-inline\">T=0.80T_C</span> by iteration and explain the negative partner.</p><p><b>(d) (3 points)</b> What effect does a small positive applied field have?</p>",
+   "section": "6"
   },
   {
    "id": "FRQ-17",
    "page": 18,
    "title": "Curie-Weiss law",
-   "prompt": "<p>The mean-field equation is considered slightly above the critical temperature in a weak applied field.</p><p><b>(a) (3 points)</b> Define the magnetic system, identify free and bound sources, and state the unit convention and approximations.</p><p><b>(b) (3 points)</b> Develop the field, circuit, energy, or mean-field relation with a clear path and consistent signs.</p><p><b>(c) (3 points)</b> Apply the relation, interpret the magnetic behavior, and check dimensions, history, or a limiting case.</p><p><b>(d) (3 points)</b> Change one condition, predict the response, and identify a measurement or model limitation.</p>"
+   "prompt": "<p>Above the Curie temperature let <span class=\"fl-inline\">M=M_s\\tanh x</span>, where <span class=\"fl-inline\">x=\\mu_0\\mu(H+\\lambda M)/(k_BT)</span>, with <span class=\"fl-inline\">\\lambda&gt;0</span> and small applied <span class=\"fl-inline\">H</span>.</p><p><b>(a) (3 points)</b> Linearize for small <span class=\"fl-inline\">M</span> and define the Curie constant.</p><p><b>(b) (3 points)</b> Solve for <span class=\"fl-inline\">\\chi=M/H</span> and identify <span class=\"fl-inline\">T_C</span>.</p><p><b>(c) (3 points)</b> Compare predicted susceptibilities at <span class=\"fl-inline\">700\\,\\mathrm K</span> and <span class=\"fl-inline\">800\\,\\mathrm K</span> when <span class=\"fl-inline\">T_C=600\\,\\mathrm K</span>. Check the no-interaction limit.</p><p><b>(d) (3 points)</b> Why should the ideal divergence be treated carefully near the transition?</p>",
+   "section": "6"
   },
   {
    "id": "FRQ-18",
    "page": 18,
    "title": "Classical local-field failure",
-   "prompt": "<p>A spherical-cavity dipole estimate predicts a Curie temperature far below the observed value for nickel.</p><p><b>(a) (3 points)</b> Define the magnetic system, identify free and bound sources, and state the unit convention and approximations.</p><p><b>(b) (3 points)</b> Develop the field, circuit, energy, or mean-field relation with a clear path and consistent signs.</p><p><b>(c) (3 points)</b> Apply the relation, interpret the magnetic behavior, and check dimensions, history, or a limiting case.</p><p><b>(d) (3 points)</b> Change one condition, predict the response, and identify a measurement or model limitation.</p>"
+   "prompt": "<p>Test the spherical-cavity estimate in the lecture's nickel example. Use <span class=\"fl-inline\">N=9.1\\times10^{28}\\,\\mathrm{m^{-3}}</span>, <span class=\"fl-inline\">\\mu=9.28\\times10^{-24}\\,\\mathrm{J/T}</span>, <span class=\"fl-inline\">k_B=1.381\\times10^{-23}\\,\\mathrm{J/K}</span> and <span class=\"fl-inline\">\\mu_0\\simeq4\\pi\\times10^{-7}\\,\\mathrm{H/m}</span>. The observed ordering temperature is about <span class=\"fl-inline\">631\\,\\mathrm K</span>.</p><p><b>(a) (3 points)</b> Starting from <span class=\"fl-inline\">k_BT_C=\\mu_0\\mu\\lambda M_s</span>, use <span class=\"fl-inline\">M_s=N\\mu</span> and the cavity coefficient <span class=\"fl-inline\">\\lambda=1/3</span>.</p><p><b>(b) (3 points)</b> Calculate the predicted temperature and the ratio of measured to predicted values.</p><p><b>(c) (3 points)</b> Infer a fitted <span class=\"fl-inline\">\\lambda</span> and interpret what it represents.</p><p><b>(d) (3 points)</b> Identify physical ingredients of a microscopic model beyond dipolar fields.</p>",
+   "section": "6"
   },
   {
    "id": "FRQ-19",
    "page": 18,
    "title": "Domains and external field",
-   "prompt": "<p>A specimen below its Curie temperature shows nearly zero net moment before a field is applied.</p><p><b>(a) (3 points)</b> Define the magnetic system, identify free and bound sources, and state the unit convention and approximations.</p><p><b>(b) (3 points)</b> Develop the field, circuit, energy, or mean-field relation with a clear path and consistent signs.</p><p><b>(c) (3 points)</b> Apply the relation, interpret the magnetic behavior, and check dimensions, history, or a limiting case.</p><p><b>(d) (3 points)</b> Change one condition, predict the response, and identify a measurement or model limitation.</p>"
+   "prompt": "<p>Below its Curie temperature a specimen contains two types of domains magnetized along <span class=\"fl-inline\">\\pm z</span> with equal magnitude <span class=\"fl-inline\">M_s</span>. Initially the volume fractions are equal.</p><p><b>(a) (3 points)</b> Find the net magnetization and distinguish it from the local order.</p><p><b>(b) (3 points)</b> An applied field moves walls so the <span class=\"fl-inline\">+z</span> fraction becomes <span class=\"fl-inline\">0.70</span>. Find the new average and explain another possible magnetization mechanism.</p><p><b>(c) (3 points)</b> What could cause remanence after removing the field?</p><p><b>(d) (3 points)</b> How can a change of specimen shape affect the observed loop?</p>",
+   "section": "6"
   },
   {
    "id": "FRQ-20",
    "page": 18,
    "title": "Integrated magnetic-device audit",
-   "prompt": "<p>A designer is given one catalog permeability and asked to predict a pulsed electromagnet.</p><p><b>(a) (3 points)</b> Define the magnetic system, identify free and bound sources, and state the unit convention and approximations.</p><p><b>(b) (3 points)</b> Develop the field, circuit, energy, or mean-field relation with a clear path and consistent signs.</p><p><b>(c) (3 points)</b> Apply the relation, interpret the magnetic behavior, and check dimensions, history, or a limiting case.</p><p><b>(d) (3 points)</b> Change one condition, predict the response, and identify a measurement or model limitation.</p>"
+   "prompt": "<p>A pulsed electromagnet has a winding, iron return path and a small gap. Only one catalogue value of permeability is initially available.</p><p><b>(a) (3 points)</b> Identify the missing material and geometry information for a large pulse.</p><p><b>(b) (3 points)</b> Explain how to calculate the main excursion, an additional small ripple and the cyclic energy losses.</p><p><b>(c) (3 points)</b> Give measurements that would test the predicted field, flux and losses.</p><p><b>(d) (3 points)</b> Why could a faster pulse require a different material description?</p>",
+   "section": "5"
   }
  ]
 });
