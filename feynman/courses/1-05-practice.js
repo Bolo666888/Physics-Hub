@@ -498,7 +498,7 @@ Feynman.add('1-05', 'practice', {
   {
    "id": "MCQ-46",
    "page": 13,
-   "prompt": "<p>In the lecture's thin-target model, <i>A/N=5.0×10<sup>−28</sup> m<sup>2</sup></i> and <i>(n<sub>1-n2</sub>)/n<sub>1</sub>=0.020</i>. What is <i>σ</i>?</p>",
+   "prompt": "<p>In the lecture's thin-target model, <span class=\"fl-inline\">A/N=5.0\\times10^{-28}\\,\\mathrm{m^2}</span> and <span class=\"fl-inline\">(n_1-n_2)/n_1=0.020</span>. What is <span class=\"fl-inline\">\\sigma</span>?</p>",
    "choices": [
     "<i>2.5×10<sup>−26</sup> m<sup>2</sup></i>",
     "<i>5.0×10<sup>−28</sup> m<sup>2</sup></i>",

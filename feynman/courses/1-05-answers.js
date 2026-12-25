@@ -272,9 +272,9 @@ Feynman.add('1-05', 'answers', {
  "MCQ-28": {
   "answer": "C",
   "page": 7,
-  "why": "<p>Accumulated error is approximately fractional rate error times duration: </p>",
+  "why": "<p>A constant fractional frequency error changes the number of counted cycles by that same fraction of the total. Converting cycles back to seconds gives the magnitude of the clock error after elapsed time <span class=\"fl-inline\">t</span>.</p><span class=\"fl-display\">\\begin{aligned}|\\Delta t|&amp;=\\left|\\frac{\\Delta f}{f}\\right|t\\\\&amp;=(1.0\\times10^{-9})(1.0\\times10^6\\,\\mathrm s)\\\\&amp;=1.0\\times10^{-3}\\,\\mathrm s.\\end{aligned}</span><p>The error is one millisecond. A fast clock gains this much time and a slow one loses it.</p>",
   "other": {
-   "A": "<p>It multiplies rather than accounts for the negative exponent.</p>",
+   "A": "<p>Gaining <span class=\"fl-inline\">10^3</span> s over <span class=\"fl-inline\">10^6</span> s would require a fractional error of <span class=\"fl-inline\">10^{-3}</span>, a million times larger than the stated error.</p>",
    "B": "<p>That would require a fractional error of <i>10<sup>−6</sup></i>.</p>",
    "D": "<p>It multiplies the exponents incorrectly and is far too small.</p>"
   }
@@ -452,7 +452,7 @@ Feynman.add('1-05', 'answers', {
  "MCQ-46": {
   "answer": "C",
   "page": 10,
-  "why": "<p>Apply <i>σ=(A/N)f</i>: </p>",
+  "why": "<p>The lost fraction <span class=\"fl-inline\">f=(n_1-n_2)/n_1</span> measures how much of the illuminated area is effectively blocked. For a thin target with negligible overlaps, the <span class=\"fl-inline\">N</span> nuclei present total effective area <span class=\"fl-inline\">N\\sigma</span>, so <span class=\"fl-inline\">f\\simeq N\\sigma/A</span>. Solve for the area per nucleus.</p><span class=\"fl-display\">\\begin{aligned}\\sigma&amp;\\simeq\\frac{A}{N}f\\\\&amp;=(5.0\\times10^{-28}\\,\\mathrm{m^2})(0.020)\\\\&amp;=1.0\\times10^{-29}\\,\\mathrm{m^2}.\\end{aligned}</span><p>A two-percent loss gives a cross section equal to two percent of the available area per nucleus.</p>",
   "other": {
    "A": "<p>It effectively divides by the lost fraction.</p>",
    "B": "<p>It omits the lost-fraction factor.</p>",

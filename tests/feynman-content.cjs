@@ -96,6 +96,7 @@ for (const [index, chapters] of [52, 42, 21].entries()) {
       if (q.section) assert(topics.has(q.section), id);
       const solution = answers[q.id];
       assert(solution?.why?.trim(), id);
+      assert.doesNotMatch(solution.why, /[:=;]\s*<\/p>\s*$/, id + ' has an unfinished explanation');
       if (multiple) {
         mcq++;
         assert.equal(q.choices.length, 4, id);
@@ -116,5 +117,5 @@ for (const [index, chapters] of [52, 42, 21].entries()) {
 assert.equal(Object.keys(catalog).length, 115);
 assert.deepEqual([sections, mcq, frq, extensions, figures.size], [702, 5745, 2298, 1, 698]);
 console.log({ sections, examples, checks, mcq, frq, extensions, expressions, figures: figures.size });
-assert(solutionDisplays >= 2706, 'Missing worked solution equations');
+assert(solutionDisplays >= 2709, 'Missing worked solution equations');
 console.log({ solutionDisplays });
