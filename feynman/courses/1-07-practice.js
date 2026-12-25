@@ -249,7 +249,8 @@ Feynman.add('1-07', 'practice', {
     "the total mass <i>M+m=4π<sup>2</sup>a<sup>3</sup>/(GT<sup>2</sup>)</i>.",
     "each mass separately without further information.",
     "the bodies' radii."
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-22",
@@ -260,7 +261,8 @@ Feynman.add('1-07', 'practice', {
     "the failure of universal gravitation near Jupiter.",
     "changing light-travel time as the Earth-Jupiter distance changed.",
     "an annual change in <i>G</i>."
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-23",
@@ -271,7 +273,8 @@ Feynman.add('1-07', 'practice', {
     "Uranus violates Newton's laws.",
     "Planetary orbits are exact unperturbed ellipses.",
     "Quantified residuals can be used to infer an unseen gravitational source and predict where to look."
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-24",
@@ -282,7 +285,8 @@ Feynman.add('1-07', 'practice', {
     "Newtonian gravity predicts the primary must lie at the ellipse's center.",
     "A binary system has no barycenter.",
     "Light from the primary does not travel at a finite speed."
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-25",
@@ -293,7 +297,8 @@ Feynman.add('1-07', 'practice', {
     "Electromagnetic repulsion always makes matter spherical.",
     "Self-gravity drives material toward an approximately equipotential hydrostatic shape.",
     "The inverse-square law forbids rotation."
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-26",
@@ -304,7 +309,8 @@ Feynman.add('1-07', 'practice', {
     "Other bodies and additional physical effects perturb the ideal two-body motion.",
     "Gravity switches off at apoapsis.",
     "The area law fails whenever more than one star exists in the universe."
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-27",
@@ -315,7 +321,8 @@ Feynman.add('1-07', 'practice', {
     "A large vertical fall of the source masses.",
     "A measurable change in the masses' electric charge.",
     "A change in the local speed of light."
-   ]
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-28",
@@ -326,7 +333,8 @@ Feynman.add('1-07', 'practice', {
     "Leave the source masses in one position and assume the initial angle is zero.",
     "Operate in open air beside moving machinery.",
     "Move the source masses between reversed configurations and analyze the differential deflection."
-   ]
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-29",
@@ -337,7 +345,8 @@ Feynman.add('1-07', 'practice', {
     "<i>m<sup>3</sup> kg<sup>−1</sup> s<sup>−2</sup></i>",
     "<i>m<sup>2</sup> kg<sup>−2</sup> s<sup>−1</sup></i>",
     "<i>kg m<sup>3</sup> s<sup>−2</sup></i>"
-   ]
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-30",
@@ -348,7 +357,8 @@ Feynman.add('1-07', 'practice', {
     "Every high-precision experiment agrees to more than twelve significant figures.",
     "<i>G=9.81 m s<sup>−2</sup></i> near Earth.",
     "CODATA recommends <i>6.67430(15)×10<sup>−11</sup> m<sup>3</sup> kg<sup>−1</sup> s<sup>−2</sup></i>, with comparatively large relative uncertainty for a fundamental constant."
-   ]
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-31",

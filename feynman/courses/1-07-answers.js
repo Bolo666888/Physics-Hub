@@ -202,7 +202,7 @@ Feynman.add('1-07', 'answers', {
  "MCQ-21": {
   "answer": "B",
   "page": 6,
-  "why": "<p>The exact two-body period relation gives the system's total mass from <i>a</i>, <i>T</i>, and <i>G</i>.</p>",
+  "why": "<p>The two bodies accelerate toward each other, so their relative acceleration has magnitude <span class=\"fl-inline\">G(M+m)/r^2</span>. The period of their separation vector therefore obeys</p><span class=\"fl-display\">T^2=\\frac{4\\pi^2 a^3}{G(M+m)}</span><span class=\"fl-display\">M+m=\\frac{4\\pi^2 a^3}{GT^2}.</span><p>Separating the masses also requires a mass ratio, obtainable from the sizes of their individual barycentric orbits.</p>",
   "other": {
    "A": "<p>The relative orbit depends on the sum, not the difference.</p>",
    "C": "<p>A mass ratio or barycentric orbital sizes is additionally required for individual masses.</p>",
@@ -212,7 +212,7 @@ Feynman.add('1-07', 'answers', {
  "MCQ-22": {
   "answer": "C",
   "page": 7,
-  "why": "<p>Greater observer-Jupiter distance lengthens the time for eclipse information to reach Earth.</p>",
+  "why": "<p>Compare the arrival time of a flash with its emission time. At distance <span class=\"fl-inline\">D</span> the travel time is <span class=\"fl-inline\">D/c</span>, so a change in distance contributes</p><span class=\"fl-display\">\\Delta t_{\\rm travel}=\\Delta D/c.</span><p>As Earth recedes from Jupiter the eclipses reach the observer later than a fixed-distance prediction, even for a regular eclipse clock.</p>",
   "other": {
    "A": "<p>Jupiter's mass did not need to vary annually.</p>",
    "B": "<p>The apparent timing residual had a propagation explanation, not a gravity failure.</p>",
@@ -222,7 +222,7 @@ Feynman.add('1-07', 'answers', {
  "MCQ-23": {
   "answer": "D",
   "page": 7,
-  "why": "<p>The analysis turned unexplained motion into a predicted location for an unseen source.</p>",
+  "why": "<p>Subtract positions predicted using the known planets from the recorded positions of Uranus. A systematic pattern in these residuals constrained the direction and strength of an extra gravitational pull. The predicted sky position then provided an independent observational test.</p>",
   "other": {
    "A": "<p>Residuals can have many causes; a new planet must make discriminating predictions.</p>",
    "B": "<p>The successful perturbation explanation reinforced Newtonian dynamics within the Solar System.</p>",
@@ -232,7 +232,7 @@ Feynman.add('1-07', 'answers', {
  "MCQ-24": {
   "answer": "A",
   "page": 7,
-  "why": "<p>Projecting a tilted three-dimensional ellipse onto the sky yields an ellipse but does not preserve the apparent location of the physical focus.</p>",
+  "why": "<p>Consider the simple case of a circular orbit seen at inclination <span class=\"fl-inline\">i</span> from face-on. Its projection has semiaxes <span class=\"fl-inline\">a</span> and <span class=\"fl-inline\">a|\\cos i|</span>. The projected center stays at the center, while the apparent ellipse has two displaced foci for <span class=\"fl-inline\">0&lt;i&lt;90^\\circ</span>. Projection can therefore break the apparent focus relation.</p>",
   "other": {
    "B": "<p>Newtonian two-body motion places the force center at a focus of the relative orbit, not generally the center.</p>",
    "C": "<p>Every finite-mass binary has a center of mass.</p>",
@@ -242,7 +242,7 @@ Feynman.add('1-07', 'answers', {
  "MCQ-25": {
   "answer": "C",
   "page": 7,
-  "why": "<p>Self-gravity and material flow drive large bodies toward hydrostatic equipotential surfaces; slow rotation leaves them nearly spherical.</p>",
+  "why": "<p>A fluid surface in equilibrium cannot sustain a net tangential acceleration. Material flows until the free surface is approximately an equipotential. With weak rotation and little external tidal forcing, self-gravity dominates and produces a nearly spherical shape.</p>",
   "other": {
    "A": "<p>The area law constrains motion, not arbitrary material shape.</p>",
    "B": "<p>Electromagnetism supplies material forces but does not universally impose spherical astronomical shape.</p>",
@@ -252,7 +252,7 @@ Feynman.add('1-07', 'answers', {
  "MCQ-26": {
   "answer": "B",
   "page": 7,
-  "why": "<p>Additional masses, oblateness, tides, radiation, and relativity alter ideal two-body elements.</p>",
+  "why": "<p>A fixed Kepler ellipse assumes two isolated point masses with inverse-square attraction. A third body's pull changes the relative acceleration and can slowly rotate or distort the orbit. A planet's nonspherical field and relativistic corrections can also shift the periapsis.</p>",
   "other": {
    "A": "<p>Keplerian conics are planar within three-dimensional space because angular momentum fixes an orbital plane.</p>",
    "C": "<p>Gravity is weaker at apoapsis but does not switch off.</p>",
@@ -262,7 +262,7 @@ Feynman.add('1-07', 'answers', {
  "MCQ-27": {
   "answer": "A",
   "page": 8,
-  "why": "<p>Source-mass attraction produces torque, measured through the fiber's tiny angular deflection or changed oscillation.</p>",
+  "why": "<p>The attraction acts at a lever arm, producing a torque about the suspension fiber. At static equilibrium the opposing elastic torque has equal magnitude.</p><span class=\"fl-display\">\\kappa\\theta=\\tau_{\\rm grav}.</span><p>Calibrating the torsion constant <span class=\"fl-inline\">\\kappa</span> converts a small measured angular twist into a gravitational torque.</p>",
   "other": {
    "B": "<p>The balance converts an extremely small horizontal force to a measurable twist; no large fall occurs.</p>",
    "C": "<p>Charge is a contaminating systematic, not the signal.</p>",
@@ -272,7 +272,7 @@ Feynman.add('1-07', 'answers', {
  "MCQ-28": {
   "answer": "D",
   "page": 8,
-  "why": "<p>Reversal changes the sign of the gravitational torque while many fixed offsets do not change, enabling a differential measurement.</p>",
+  "why": "<p>Suppose the readout contains a fixed offset <span class=\"fl-inline\">\\theta_0</span> and the gravitational deflection is <span class=\"fl-inline\">\\pm\\theta_g</span>. Subtract the readings for the two source configurations.</p><span class=\"fl-display\">\\theta_+-\\theta_-=(\\theta_0+\\theta_g)</span><span class=\"fl-display\">{}-(\\theta_0-\\theta_g)=2\\theta_g.</span><p>Half the difference isolates the signal if the offset stays constant through the reversal.</p>",
   "other": {
    "A": "<p>Added charge increases electrostatic contamination.</p>",
    "B": "<p>A single configuration cannot reliably distinguish gravitational deflection from a fixed zero offset.</p>",
@@ -282,7 +282,7 @@ Feynman.add('1-07', 'answers', {
  "MCQ-29": {
   "answer": "B",
   "page": 8,
-  "why": "<p><i>[G]=(kg m s<sup>−2</sup>)m<sup>2</sup>/kg<sup>2</sup>=m<sup>3</sup> kg<sup>−1</sup> s<sup>−2</sup></i>.</p>",
+  "why": "<p>Solve Newton's force law for <span class=\"fl-inline\">G</span> before inserting units. The squared separation goes in the numerator and both masses enter the denominator.</p><span class=\"fl-display\">[G]=\\frac{[F][r]^2}{[m]^2}</span><span class=\"fl-display\">=\\frac{\\mathrm{kg\\,m\\,s^{-2}}\\cdot\\mathrm{m^2}}{\\mathrm{kg^2}}</span><span class=\"fl-display\">=\\mathrm{m^3\\,kg^{-1}\\,s^{-2}}.</span>",
   "other": {
    "A": "<p>One can see it is missing two powers of length by solving <span class=\"fl-inline\">G=Fr^2/(m_1m_2)</span>.</p>",
    "C": "<p>Both mass and time powers are inconsistent with the force law.</p>",
@@ -292,7 +292,7 @@ Feynman.add('1-07', 'answers', {
  "MCQ-30": {
   "answer": "D",
   "page": 8,
-  "why": "<p>This is the 2022 CODATA recommended value and uncertainty; its relative uncertainty is about <i>2.2×10<sup>−5</sup></i>.</p>",
+  "why": "<p>In the quoted 2022 CODATA value, the parentheses give a standard uncertainty of <span class=\"fl-inline\">0.00015</span> in the coefficient. The common power of ten cancels in the relative uncertainty.</p><span class=\"fl-display\">\\frac{u(G)}G=\\frac{0.00015}{6.67430}</span><span class=\"fl-display\">\\simeq2.2\\times10^{-5}.</span><p>A measured uncertainty distinguishes <span class=\"fl-inline\">G</span> from constants fixed by the definition of the SI.</p>",
   "other": {
    "A": "<p>Unlike <i>c</i>, <i>h</i>, and the elementary charge <i>e</i>, <i>G</i> is experimentally determined rather than exact in the SI.</p>",
    "B": "<p>Precision measurements of <i>G</i> show notable scatter and do not agree to twelve digits.</p>",
