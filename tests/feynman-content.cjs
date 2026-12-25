@@ -241,6 +241,10 @@ for (const [index, chapters] of [52, 42, 21].entries()) {
       inspect(q, id);
       inspect(solution, id);
     }
+    const reviewed = new Set(questions.map(q => q.section));
+    for (const section of topics) {
+      assert(reviewed.has(section), key + '/' + section + ' has no practice link');
+    }
     for (const field of ['reference', 'mcqReference', 'frqReference']) {
       if (field in practice) {
         assert(typeof practice[field] === 'string' && practice[field].trim(), key + '/' + field);

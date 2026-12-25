@@ -242,12 +242,22 @@ Feynman.add('2-06', 'answers', {
  "MCQ-49": {
   "answer": "A",
   "page": 31,
-  "why": "<p>The gap voltage is an integral of the field, so <span class=\"fl-inline\">V/d</span> gives an average along a straight gap. Near an exposed tip, equipotentials can crowd together and the local exterior field can greatly exceed this average. Whether a discharge develops depends on local carrier multiplication and gas conditions.</p>"
+  "why": "<p>The gap voltage is an integral of the field, so <span class=\"fl-inline\">V/d</span> gives an average along a straight gap. Near an exposed tip, equipotentials can crowd together and the local exterior field can greatly exceed this average. Whether a discharge develops depends on local carrier multiplication and gas conditions.</p>",
+  "other": {
+   "B": "<p>Mobile charges redistribute until the electrostatic field in the conducting bulk vanishes. The gas just outside a tip can still experience a strong field.</p>",
+   "C": "<p>Geometry can enhance the field that accelerates charge carriers. Whether collisions lead to ionization still depends on the gas and the energies involved.</p>",
+   "D": "<p>The voltage difference between the electrodes remains well defined. The average field <span class=\"fl-inline\">V/d</span> can miss a much larger peak.</p>"
+  }
  },
  "MCQ-50": {
   "answer": "C",
   "page": 31,
-  "why": "<p>In equilibrium the field in the metal is zero. Just outside, equipotential spacing sets the normal gradient. For a fixed small voltage step the magnitude is approximately <span class=\"fl-inline\">|\\Delta V|/\\Delta n</span>. Reducing that distance to one quarter multiplies the estimated exterior field by four.</p>"
+  "why": "<p>In equilibrium the field in the metal is zero. Just outside, equipotential spacing sets the normal gradient. For a fixed small voltage step the magnitude is approximately <span class=\"fl-inline\">|\\Delta V|/\\Delta n</span>. Reducing that distance to one quarter multiplies the estimated exterior field by four.</p><p>The concentrated exterior field acts on the barrier at the tip. A fourfold field ratio does not imply a fourfold emission rate or screen brightness. The tunneling probability also depends on the surface barrier, and the screen response depends on the electron trajectories. The same field concentration can favor breakdown in a gas, where the mechanism involves carrier collisions.</p>",
+  "other": {
+   "A": "<p>The potential is constant inside an equilibrium conductor. The closely spaced equipotentials in this map are outside the metal.</p>",
+   "B": "<p>For a fixed voltage drop the field magnitude scales inversely with distance. A smaller field would give a larger spacing.</p>",
+   "D": "<p>The surface potential fixes the tangential derivative. Its outward normal derivative can vary along the same surface.</p>"
+  }
  },
  "FRQ-01": {
   "page": 32,

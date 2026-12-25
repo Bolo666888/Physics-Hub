@@ -591,14 +591,14 @@ Feynman.add('2-06', 'practice', {
   {
    "id": "MCQ-50",
    "page": 13,
-   "prompt": "<p>A calculated potential map shows the same small voltage drop over one quarter the normal distance near a metal tip as near a flatter surface. What does this indicate?</p>",
+   "prompt": "<p>A potential map for a field-emission microscope shows the same small voltage drop just outside the metal over one quarter the normal distance at the tip as on a flatter part. What does the spacing indicate?</p>",
    "choices": [
     "A fourfold electric field inside the metal at the tip",
     "A smaller exterior field near the tip",
     "A roughly fourfold exterior field near the tip",
     "Identical exterior fields because the conductor is equipotential"
    ],
-   "section": "11"
+   "section": "12"
   },
   {
    "id": "FRQ-01",
