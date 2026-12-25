@@ -130,10 +130,10 @@ Feynman.add('1-15', 'practice', {
    "page": 6,
    "prompt": "<p>How can the proper time along a specified timelike path between two events be measured directly?</p>",
    "choices": [
-    "any two clocks synchronized in an arbitrary frame.",
-    "One ideal clock carried along that path from the first event to the second.",
-    "the frame with the largest coordinate separation.",
-    "a photon traveling between the events."
+    "Read two synchronized clocks in an arbitrary inertial frame.",
+    "Read one ideal clock carried along that path from the first event to the second.",
+    "Choose the frame with the largest spatial separation.",
+    "Send a photon along the path between the events."
    ],
    "section": "4"
   },
@@ -314,7 +314,8 @@ Feynman.add('1-15', 'practice', {
     "<i>1</i>",
     "<i>2</i>",
     "<i>3</i>"
-   ]
+   ],
+   "section": "8"
   },
   {
    "id": "MCQ-29",
@@ -325,7 +326,8 @@ Feynman.add('1-15', 'practice', {
     "<i>F=γ ma</i>",
     "<i>F=γ<sup>3</sup>ma</i>",
     "<i>F=mca</i>"
-   ]
+   ],
+   "section": "8"
   },
   {
    "id": "MCQ-30",
@@ -336,7 +338,8 @@ Feynman.add('1-15', 'practice', {
     "Rest energy disappears.",
     "The particle changes into a photon automatically.",
     "Required energy grows without bound as <i>v→ c</i>."
-   ]
+   ],
+   "section": "8"
   },
   {
    "id": "MCQ-31",
@@ -369,7 +372,8 @@ Feynman.add('1-15', 'practice', {
     "Energy would not be conserved.",
     "One photon cannot conserve both the initial zero momentum and positive energy.",
     "Photons must have nonzero invariant mass."
-   ]
+   ],
+   "section": "9"
   },
   {
    "id": "MCQ-34",
@@ -380,7 +384,8 @@ Feynman.add('1-15', 'practice', {
     "nonzero total momentum and zero invariant mass.",
     "zero total momentum and positive invariant mass.",
     "the invariant mass of one photon."
-   ]
+   ],
+   "section": "9"
   },
   {
    "id": "MCQ-35",
@@ -413,7 +418,8 @@ Feynman.add('1-15', 'practice', {
     "<i>1.20c</i>.",
     "<i>0.720c</i>.",
     "<i>0.600c</i>."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-38",
@@ -424,7 +430,8 @@ Feynman.add('1-15', 'practice', {
     "<i>u'=(u-v)(1-uv/c<sup>2</sup>)</i>",
     "<i>u'=u/(1+v/c)</i>",
     "<i>u'=(u-v)/(1-uv/c<sup>2</sup>)</i>"
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-39",
@@ -446,7 +453,8 @@ Feynman.add('1-15', 'practice', {
     "<i>5×10<sup>−5</sup></i>.",
     "<i>10<sup>−4</sup></i>.",
     "<i>5×10<sup>−3</sup></i>."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-41",
@@ -484,13 +492,14 @@ Feynman.add('1-15', 'practice', {
   {
    "id": "MCQ-44",
    "page": 12,
-   "prompt": "<p>Einstein synchronization sets a remote reflection time to</p>",
+   "prompt": "<p>A light pulse leaves a local clock at time <span class=\"fl-inline\">t_1</span>, reflects immediately at a stationary remote clock and returns at <span class=\"fl-inline\">t_2</span>. What time does Einstein synchronization assign to the reflection?</p>",
    "choices": [
     "<i>(t<sub>1</sub>+t<sub>2</sub>)/2</i>.",
     "<i>t<sub>2</sub>-t<sub>1</sub></i>.",
     "<i>2t<sub>1</sub>-t<sub>2</sub></i>.",
     "<i>t<sub>1</sub>t<sub>2</sub></i>."
-   ]
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-45",

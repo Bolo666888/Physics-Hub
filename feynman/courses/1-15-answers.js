@@ -272,7 +272,7 @@ Feynman.add('1-15', 'answers', {
  "MCQ-28": {
   "answer": "C",
   "page": 10,
-  "why": "<p><i>K=(γ-1)mc<sup>2</sup>=mc<sup>2</sup></i> gives <i>γ-1=1</i>, so <i>γ=2</i>.</p><p><b>Diagnostic note.</b> Expressing energy in units of <i>mc<sup>2</sup></i> often turns relativistic algebra into a one-line dimensionless calculation.</p>",
+  "why": "<p>The gained kinetic energy equals the original rest energy. Add those two contributions before extracting the Lorentz factor.</p><span class=\"fl-display\">E=mc^2+K=2mc^2</span><span class=\"fl-display\">\\gamma=\\frac{E}{mc^2}=2.</span><p>The associated speed is <span class=\"fl-inline\">\\sqrt{1-\\gamma^{-2}}\\,c=\\sqrt{3}\\,c/2</span>, still below <span class=\"fl-inline\">c</span>.</p>",
   "other": {
    "A": "<p>A Lorentz factor cannot be below one for a massive particle.</p>",
    "B": "<p><i>γ=1</i> means zero kinetic energy.</p>",
@@ -282,7 +282,7 @@ Feynman.add('1-15', 'answers', {
  "MCQ-29": {
   "answer": "C",
   "page": 10,
-  "why": "<p>For one-dimensional motion, <i>d(γ mv)/dt=γ<sup>3</sup>ma</i>.</p><p><b>Diagnostic note.</b> Force and acceleration are not connected by one velocity-dependent scalar mass in every direction, motivating invariant-mass language.</p>",
+  "why": "<p>Differentiate <span class=\"fl-inline\">p=m\\gamma v</span> with fixed invariant mass. For acceleration along the velocity, <span class=\"fl-inline\">d\\gamma/dt=\\gamma^3va/c^2</span>. The product rule gives</p><span class=\"fl-display\">F=m\\left(\\gamma a+\\gamma^3\\frac{v^2}{c^2}a\\right)</span><span class=\"fl-display\">=\\gamma^3 ma.</span><p>The simplification uses <span class=\"fl-inline\">1-\\beta^2=1/\\gamma^2</span>. A perpendicular acceleration instead leaves the speed instantaneously unchanged.</p>",
   "other": {
    "A": "<p>This would make inertia decrease with speed and does not follow from differentiating momentum.</p>",
    "B": "<p>A single factor <i>γ</i> applies to transverse acceleration, not parallel acceleration.</p>",
@@ -292,7 +292,7 @@ Feynman.add('1-15', 'answers', {
  "MCQ-30": {
   "answer": "D",
   "page": 10,
-  "why": "<p><i>γ</i>, momentum, and total energy diverge as <i>v→ c</i>, so crossing <i>c</i> would require unbounded energy.</p><p><b>Diagnostic note.</b> A constant force can continue doing work indefinitely while producing ever smaller increments of coordinate speed.</p>",
+  "why": "<p>A bounded force acting for a finite time supplies finite impulse. A particle with mass <span class=\"fl-inline\">m&gt;0</span> would need unbounded momentum to reach the speed of light.</p><span class=\"fl-display\">p=\\frac{mv}{\\sqrt{1-v^2/c^2}}</span><span class=\"fl-display\">E=\\sqrt{p^2c^2+m^2c^4}.</span><p>Both quantities grow without limit as <span class=\"fl-inline\">v</span> approaches <span class=\"fl-inline\">c</span>. Under a constant forward force, <span class=\"fl-inline\">p</span> keeps increasing but each further speed increment gets smaller.</p>",
   "other": {
    "A": "<p>Momentum grows rather than vanishes as <i>v</i> approaches <i>c</i>.</p>",
    "B": "<p>Rest energy remains a property of the particle.</p>",
@@ -322,7 +322,7 @@ Feynman.add('1-15', 'answers', {
  "MCQ-33": {
   "answer": "C",
   "page": 11,
-  "why": "<p>The initial pair at rest has zero total momentum; one positive-energy photon cannot.</p><p><b>Diagnostic note.</b> Reaction feasibility requires simultaneous conservation of energy and all momentum components, not an energy balance alone.</p>",
+  "why": "<p>In the initial rest frame the electron and positron have total energy <span class=\"fl-inline\">2m_ec^2</span> and zero total momentum. A single photon carrying all that energy would have</p><span class=\"fl-display\">p_\\gamma=\\frac{2m_ec^2}{c}=2m_ec.</span><p>This is nonzero. Two photons can share the energy equally and carry opposite momenta, satisfying both conservation laws.</p>",
   "other": {
    "A": "<p>Electron and positron charges sum to zero, and a neutral photon final state conserves charge.</p>",
    "B": "<p>A photon could carry the total energy, but then it necessarily carries nonzero momentum.</p>",
@@ -332,7 +332,7 @@ Feynman.add('1-15', 'answers', {
  "MCQ-34": {
   "answer": "C",
   "page": 11,
-  "why": "<p>With <b><i>P</i></b><i><sub>tot</sub>=0</i>, the positive total energy gives system invariant mass <i>M=E<sub>tot</sub>/c<sup>2</sup></i>.</p><p><b>Diagnostic note.</b> Composite-system mass depends on total four-momentum, not simply on adding constituent invariant masses.</p>",
+  "why": "<p>The individual photon momenta have magnitude <span class=\"fl-inline\">E_\\gamma/c</span> and opposite directions. Their vector sum vanishes while their energies add.</p><span class=\"fl-display\">M^2c^4=(2E_\\gamma)^2-0</span><span class=\"fl-display\">M=\\frac{2E_\\gamma}{c^2}.</span><p>The mass of the pair is positive even though each photon individually has zero invariant mass.</p>",
   "other": {
    "A": "<p>Each photon has positive energy, so the total energy is positive.</p>",
    "B": "<p>Opposite equal momenta cancel rather than add.</p>",
@@ -362,7 +362,7 @@ Feynman.add('1-15', 'answers', {
  "MCQ-37": {
   "answer": "A",
   "page": 12,
-  "why": "<p><i>u=(0.60c+0.60c)/(1+0.36)=0.882c</i>.</p><p><b>Diagnostic note.</b> The denominator becomes important when both speeds are substantial fractions of <i>c</i>, ensuring a subluminal result.</p>",
+  "why": "<p>Both speeds point along the boost, so use the inverse transformation from the moving frame back to the lab. Write speeds in units of <span class=\"fl-inline\">c</span>.</p><span class=\"fl-display\">\\frac uc=\\frac{0.60+0.60}{1+(0.60)^2}</span><span class=\"fl-display\">=\\frac{1.20}{1.36}\\simeq0.882.</span><p>The denominator accounts for the change of time coordinates between the frames.</p>",
   "other": {
    "B": "<p><i>1.20c</i> is the Galilean sum and violates the invariant speed limit.</p>",
    "C": "<p>Multiplying the speeds gives an unrelated <i>0.36c<sup>2</sup></i>, not a velocity.</p>",
@@ -372,7 +372,7 @@ Feynman.add('1-15', 'answers', {
  "MCQ-38": {
   "answer": "D",
   "page": 12,
-  "why": "<p><i>u'=(u-v)/(1-uv/c<sup>2</sup>)</i> gives <i>u'=c</i> when <i>u=c</i>.</p><p><b>Diagnostic note.</b> Substitution of the invariant speed is a decisive check that does not require memorizing a derivation.</p>",
+  "why": "<p>Divide the transformed displacement by the transformed time interval. For motion along the boost, the common factor <span class=\"fl-inline\">\\gamma</span> cancels.</p><span class=\"fl-display\">u'=\\frac{u-v}{1-uv/c^2}.</span><p>For <span class=\"fl-inline\">u=c</span> the numerator is <span class=\"fl-inline\">c(1-v/c)</span>. Division returns <span class=\"fl-inline\">c</span> for every allowed boost.</p>",
   "other": {
    "A": "<p>Galilean subtraction sends a light speed <i>u=c</i> to <i>c-v</i>.</p>",
    "B": "<p>Multiplying by the denominator factor is not the Lorentz group law.</p>",
@@ -392,7 +392,7 @@ Feynman.add('1-15', 'answers', {
  "MCQ-40": {
   "answer": "B",
   "page": 13,
-  "why": "<p><i>γ-1≈(1)/(2)β<sup>2</sup>=(1)/(2)(10<sup>−2</sup>)<sup>2</sup>=5×10<sup>−5</sup></i>.</p><p><b>Diagnostic note.</b> \"Nonrelativistic\" is accuracy-dependent: <i>5×10<sup>−5</sup></i> is small mechanically but readily measurable with precision clocks.</p>",
+  "why": "<p>For <span class=\"fl-inline\">|\\beta|\\ll1</span>, expand the inverse square root in powers of <span class=\"fl-inline\">\\beta^2</span>. The first correction to unity is quadratic.</p><span class=\"fl-display\">\\gamma-1\\simeq\\tfrac12\\beta^2</span><span class=\"fl-display\">=\\tfrac12(0.010)^2=5.0\\times10^{-5}.</span><p>That is fifty parts per million. Whether it matters depends on the precision of the comparison.</p>",
   "other": {
    "A": "<p><i>10<sup>−2</sup></i> is the speed ratio, much larger than the leading time-dilation correction.</p>",
    "C": "<p><i>10<sup>−4</sup></i> omits the factor one half.</p>",
@@ -432,7 +432,7 @@ Feynman.add('1-15', 'answers', {
  "MCQ-44": {
   "answer": "A",
   "page": 14,
-  "why": "<p>Einstein synchronization assigns the reflection event the midpoint time <i>(t<sub>1</sub>+t<sub>2</sub>)/2</i>.</p><p><b>Diagnostic note.</b> The procedure assumes equal outward and return one-way speeds in that frame, consistent with isotropic <i>c</i>.</p>",
+  "why": "<p>For stationary endpoints the Einstein convention assigns equal travel times on the two legs. Put the reflection event midway between the local emission and reception readings.</p><span class=\"fl-display\">t_r-t_1=t_2-t_r</span><span class=\"fl-display\">t_r=\\frac{t_1+t_2}{2}.</span><p>The difference <span class=\"fl-inline\">t_2-t_1</span> gives the whole round-trip duration.</p>",
   "other": {
    "B": "<p><i>t<sub>2</sub>-t<sub>1</sub></i> is the total round-trip duration.</p>",
    "C": "<p>This asymmetric combination has no midpoint interpretation.</p>",
