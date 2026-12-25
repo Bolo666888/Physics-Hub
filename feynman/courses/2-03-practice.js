@@ -123,112 +123,122 @@ Feynman.add('2-03', 'practice', {
   {
    "id": "MCQ-11",
    "page": 7,
-   "prompt": "<p>Which statement most accurately applies <b>surface parameterization</b> to a surface <b><i>r</i></b> <i>(u,v)</i>?</p>",
+   "prompt": "<p>A surface is parameterized by <span class=\"fl-inline\">\\mathbf r(u,v)=(3u,4v,0)</span>. Which oriented area vector multiplies <span class=\"fl-inline\">du\\,dv</span> for the ordered pair <span class=\"fl-inline\">(u,v)</span>?</p>",
    "choices": [
-    "Use the dot product of the two tangents as area.",
-    "Parameter order cannot affect orientation.",
-    "The cross product of parameter tangents supplies oriented vector area.",
-    "The cross product gives only a unit normal and never area scale."
-   ]
+    "<span class=\"fl-inline\">(0,0,1)</span>",
+    "<span class=\"fl-inline\">(0,0,-12)</span>",
+    "<span class=\"fl-inline\">(0,0,12)</span>",
+    "<span class=\"fl-inline\">(3,4,0)</span>"
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-12",
    "page": 7,
-   "prompt": "<p>A student analyzes swapping the order of two surface coordinates and proposes: \"Use the dot product of the two tangents as area.\" Which response gives the best correction?</p>",
+   "prompt": "<p>A student uses the dot product of the surface tangents to measure a patch. What happens to the correct vector area when the parameter order is reversed, with no compensating change of sign?</p>",
    "choices": [
-    "Accept the proposal because Parameter order cannot affect orientation.",
-    "Use The cross product of parameter tangents supplies oriented vector area. Therefore, Swapping parameter order reverses the cross product and flux sign.",
-    "Replace it with The cross product gives only a unit normal and never area scale.",
-    "No conclusion is possible even after using <i>d</i> <b><i>a</i></b> <i>=(∂<sub>u</sub></i> <b><i>r</i></b> <i>×∂<sub>v</sub></i> <b><i>r</i></b> <i>)du dv.</i>"
-   ]
+    "The area vector is unchanged because the dot product is symmetric.",
+    "The vector reverses and its magnitude stays the same.",
+    "Its magnitude becomes the reciprocal of the original.",
+    "It rotates into the tangent plane."
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-13",
    "page": 8,
-   "prompt": "<p>Which statement most accurately applies <b>flux projection</b> to a field crossing a tilted plane?</p>",
+   "prompt": "<p>A uniform field of magnitude <span class=\"fl-inline\">F</span> makes an angle <span class=\"fl-inline\">\\theta</span> with the chosen normal to a flat patch of area <span class=\"fl-inline\">S</span>. Which formula gives its signed flux for all angles?</p>",
    "choices": [
-    "Flux uses the signed normal component, equivalently field magnitude times projected area only in uniform simple geometry.",
-    "Use <i>Asinθ</i> when <i>θ</i> is from the normal.",
-    "Every nonzero field gives positive flux.",
-    "Curved surfaces always have flux equal to magnitude times total area."
-   ]
+    "<span class=\"fl-inline\">FS\\cos\\theta</span>",
+    "<span class=\"fl-inline\">FS\\sin\\theta</span>",
+    "<span class=\"fl-inline\">FS|\\cos\\theta|</span>",
+    "<span class=\"fl-inline\">FS</span>"
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-14",
    "page": 8,
-   "prompt": "<p>A student analyzes a vertical field through a graph surface and proposes: \"Use <i>Asinθ</i> when <i>θ</i> is from the normal.\" Which response gives the best correction?</p>",
+   "prompt": "<p>A uniform vertical field <span class=\"fl-inline\">F\\hat{\\mathbf z}</span> crosses an upward-oriented graph <span class=\"fl-inline\">z=f(x,y)</span>. A patch of actual area <span class=\"fl-inline\">dS</span> projects to <span class=\"fl-inline\">dx\\,dy</span> in the horizontal plane. Which flux contribution is correct for any slope?</p>",
    "choices": [
-    "Accept the proposal because Every nonzero field gives positive flux.",
-    "Use Flux uses the signed normal component, equivalently field magnitude times projected area only in uniform simple geometry. Therefore, Tangent components contribute zero and variable fields require integration.",
-    "Replace it with Curved surfaces always have flux equal to magnitude times total area.",
-    "No conclusion is possible even after using <i>dΦ=</i> <b><i>A</i></b> <i>·n̂ da.</i>"
-   ]
+    "<span class=\"fl-inline\">F\\,dS</span>",
+    "<span class=\"fl-inline\">F\\,dx\\,dy</span>",
+    "<span class=\"fl-inline\">F\\sqrt{f_x^2+f_y^2}\\,dx\\,dy</span>",
+    "<span class=\"fl-inline\">-F\\,dx\\,dy</span>"
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-15",
    "page": 8,
-   "prompt": "<p>Which statement most accurately applies <b>closed-surface normal</b> to a box with six differently directed faces?</p>",
+   "prompt": "<p>A constant vector field passes through a rectangular box. How should the six faces be treated when finding the net outward flux?</p>",
    "choices": [
-    "Use one fixed normal for every face.",
-    "Inner and outer shell normals both point away from the common center.",
-    "Closed flux is unsigned by convention.",
-    "Closed boundaries use normals outward from the enclosed volume; inner cavity normals point into the cavity for the material region."
-   ]
+    "Use the same normal on all six faces.",
+    "Add the magnitudes of all six fluxes.",
+    "Count only faces where the field leaves the box.",
+    "Use opposite normals on each opposing pair of faces."
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-16",
    "page": 8,
-   "prompt": "<p>A student analyzes a cavity inside a material volume and proposes: \"Use one fixed normal for every face.\" Which response gives the best correction?</p>",
+   "prompt": "<p>A hollow ball contains material only in <span class=\"fl-inline\">a&lt;r&lt;b</span>. Which outward normals belong to the material volume at <span class=\"fl-inline\">r=a</span> and <span class=\"fl-inline\">r=b</span>, respectively?</p>",
    "choices": [
-    "Accept the proposal because Inner and outer shell normals both point away from the common center.",
-    "Replace it with Closed flux is unsigned by convention.",
-    "Use Closed boundaries use normals outward from the enclosed volume; inner cavity normals point into the cavity for the material region. Therefore, Correct local outward orientation is essential for internal cancellation and theorem signs.",
-    "No conclusion is possible even after using <i>∮ <sub>∂ V</sub></i> <b><i>A</i></b> <i>· d</i> <b><i>a</i></b> <i>.</i>"
-   ]
+    "<span class=\"fl-inline\">+\\hat{\\mathbf r},+\\hat{\\mathbf r}</span>",
+    "<span class=\"fl-inline\">+\\hat{\\mathbf r},-\\hat{\\mathbf r}</span>",
+    "<span class=\"fl-inline\">-\\hat{\\mathbf r},+\\hat{\\mathbf r}</span>",
+    "<span class=\"fl-inline\">-\\hat{\\mathbf r},-\\hat{\\mathbf r}</span>"
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-17",
    "page": 9,
-   "prompt": "<p>Which statement most accurately applies <b>divergence theorem</b> to known divergence throughout a volume?</p>",
+   "prompt": "<p>The divergence of a smooth vector field is known throughout a bounded volume <span class=\"fl-inline\">V</span>. Which quantity can be found from those data alone?</p>",
    "choices": [
-    "It applies directly to any open surface.",
-    "Closed flux equals volume-integrated divergence under smoothness conditions.",
-    "It guarantees uniform field on a Gaussian surface.",
-    "Surface shape changes total flux even with fixed enclosed divergence integral."
-   ]
+    "The flux through any open portion of the boundary.",
+    "The net outward flux through the entire boundary.",
+    "The normal component at every boundary point.",
+    "The circulation along every closed curve inside <span class=\"fl-inline\">V</span>."
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-18",
    "page": 9,
-   "prompt": "<p>A student analyzes a complicated boundary whose flux is requested and proposes: \"It applies directly to any open surface.\" Which response gives the best correction?</p>",
+   "prompt": "<p>A complicated open surface <span class=\"fl-inline\">S</span> and a flat cap together enclose a volume. The volume integral of the divergence of a smooth field is <span class=\"fl-inline\">Q</span> and the cap’s outward flux is <span class=\"fl-inline\">P</span>. What is the outward flux through <span class=\"fl-inline\">S</span>?</p>",
    "choices": [
-    "Accept the proposal because It guarantees uniform field on a Gaussian surface.",
-    "Replace it with Surface shape changes total flux even with fixed enclosed divergence integral.",
-    "No conclusion is possible even after using <i>∮ <sub>∂ V</sub></i> <b><i>A</i></b> <i>· d</i> <b><i>a</i></b> <i>=∫<sub>V</sub></i> ∇ <i>·</i> <b><i>A</i></b> <i>dV.</i>",
-    "Use Closed flux equals volume-integrated divergence under smoothness conditions. Therefore, The theorem may yield total flux without determining pointwise surface field."
-   ]
+    "<span class=\"fl-inline\">Q</span>",
+    "<span class=\"fl-inline\">P-Q</span>",
+    "<span class=\"fl-inline\">Q+P</span>",
+    "<span class=\"fl-inline\">Q-P</span>"
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-19",
    "page": 9,
-   "prompt": "<p>Which statement most accurately applies <b>tiny-cube divergence</b> to opposite faces of a small rectangular cell?</p>",
+   "prompt": "<p>A small rectangular cell of volume <span class=\"fl-inline\">\\Delta V</span> is aligned with the coordinate axes. What is the leading contribution to outward flux from its two faces perpendicular to <span class=\"fl-inline\">x</span>?</p>",
    "choices": [
-    "Add field values on opposite faces with the same sign.",
-    "Divergence is flux divided by surface area.",
-    "Only cubes, not rectangular boxes, reveal divergence.",
-    "Opposite-face differences produce divergence times volume to first order."
-   ]
+    "<span class=\"fl-inline\">2A_x\\,\\Delta y\\,\\Delta z</span>",
+    "<span class=\"fl-inline\">(\\partial_y A_x)\\Delta V</span>",
+    "<span class=\"fl-inline\">(\\partial_x A_y)\\Delta V</span>",
+    "<span class=\"fl-inline\">(\\partial_x A_x)\\Delta V</span>"
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-20",
    "page": 9,
-   "prompt": "<p>A student analyzes a finite volume tiled by cells and proposes: \"Add field values on opposite faces with the same sign.\" Which response gives the best correction?</p>",
+   "prompt": "<p>Adjacent cells in a partition share a face. For a smooth field, how does that interface contribute when the cells’ net outward fluxes are added?</p>",
    "choices": [
-    "Accept the proposal because Divergence is flux divided by surface area.",
-    "Replace it with Only cubes, not rectangular boxes, reveal divergence.",
-    "Use Opposite-face differences produce divergence times volume to first order. Therefore, Matching component derivatives arise because each face normal selects the corresponding component.",
-    "No conclusion is possible even after using <i>ΔΦ≈(∂<sub>x</sub>A<sub>x</sub>+∂<sub>y</sub>A<sub>y</sub>+∂<sub>z</sub>A<sub>z</sub>)Δ V.</i>"
-   ]
+    "Both cells count the same positive flux.",
+    "Only the larger cell contributes.",
+    "The two signed contributions cancel.",
+    "Cancellation requires a uniform field throughout the two cells."
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-21",

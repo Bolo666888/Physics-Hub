@@ -62,52 +62,52 @@ Feynman.add('2-03', 'answers', {
  "MCQ-11": {
   "answer": "C",
   "page": 10,
-  "why": "<p>Swapping parameter order reverses the cross product and flux sign.</p>"
+  "why": "<p>A unit change in <span class=\"fl-inline\">u</span> moves three units along <span class=\"fl-inline\">x</span>, while a unit change in <span class=\"fl-inline\">v</span> moves four along <span class=\"fl-inline\">y</span>. The two displacements are perpendicular. Their cross product points up and has magnitude <span class=\"fl-inline\">3\\times4=12</span>. A unit normal alone would lose the area factor.</p><span class=\"fl-display\">(3,0,0)\\times(0,4,0)=(0,0,12).</span>"
  },
  "MCQ-12": {
   "answer": "B",
   "page": 11,
-  "why": "<p>The proposal is repaired by starting from <i>d</i> <b><i>a</i></b> <i>=(∂<sub>u</sub></i> <b><i>r</i></b> <i>×∂<sub>v</sub></i> <b><i>r</i></b> <i>)du dv.</i> Swapping parameter order reverses the cross product and flux sign.</p>"
+  "why": "<p>The dot product measures the cosine of the angle times the lengths. It would give zero area for a rectangle. The cross product uses the sine and encodes orientation. Interchanging the tangent vectors multiplies that product by <span class=\"fl-inline\">-1</span> without altering its magnitude.</p>"
  },
  "MCQ-13": {
   "answer": "A",
   "page": 11,
-  "why": "<p>Tangent components contribute zero and variable fields require integration.</p>"
+  "why": "<p>Resolve the field into components perpendicular and parallel to the plane. Only <span class=\"fl-inline\">F\\cos\\theta</span> crosses it, giving <span class=\"fl-inline\">\\Phi=FS\\cos\\theta</span> for the entire patch. At <span class=\"fl-inline\">90^\\circ</span> the field lies in the plane and the flux vanishes. Beyond <span class=\"fl-inline\">90^\\circ</span> it crosses against the normal.</p>"
  },
  "MCQ-14": {
   "answer": "B",
   "page": 12,
-  "why": "<p>The proposal is repaired by starting from <i>dΦ=</i> <b><i>A</i></b> <i>·n̂ da.</i> Tangent components contribute zero and variable fields require integration.</p>"
+  "why": "<p>Use <span class=\"fl-inline\">\\mathbf r=(x,y,f(x,y))</span>. The upward vector area is <span class=\"fl-inline\">(-f_x,-f_y,1)\\,dx\\,dy</span>. Its vertical component is exactly the projected area, so</p><span class=\"fl-display\">(0,0,F)\\cdot d\\mathbf a=F\\,dx\\,dy.</span><p>The increase in actual area on a steeper patch compensates for the smaller normal component of the field.</p>"
  },
  "MCQ-15": {
   "answer": "D",
   "page": 13,
-  "why": "<p>Correct local outward orientation is essential for internal cancellation and theorem signs.</p>"
+  "why": "<p>A normal points out of the box at every face. On the right face the contribution is <span class=\"fl-inline\">F_x\\,\\Delta y\\,\\Delta z</span>, while the left face contributes its negative. The other two pairs cancel in the same way. A constant field can carry flux through individual faces with zero net outflow.</p>"
  },
  "MCQ-16": {
   "answer": "C",
   "page": 13,
-  "why": "<p>The proposal is repaired by starting from <i>∮ <sub>∂ V</sub></i> <b><i>A</i></b> <i>· d</i> <b><i>a</i></b> <i>.</i> Correct local outward orientation is essential for internal cancellation and theorem signs.</p>"
+  "why": "<p>Start just inside the material and step out of it. At the outer surface this step increases <span class=\"fl-inline\">r</span>. At the inner surface it steps into the empty cavity and decreases <span class=\"fl-inline\">r</span>. For a radial field the signed flux from the material is therefore</p><span class=\"fl-display\">4\\pi b^2 F_r(b)-4\\pi a^2 F_r(a).</span>"
  },
  "MCQ-17": {
   "answer": "B",
   "page": 14,
-  "why": "<p>The theorem may yield total flux without determining pointwise surface field.</p>"
+  "why": "<p>Add the small outflows from all the cells filling <span class=\"fl-inline\">V</span>. Internal faces cancel, leaving the flux through the outer boundary. For a smooth field the divergence theorem gives</p><span class=\"fl-display\">\\oint_{\\partial V}\\mathbf A\\cdot d\\mathbf a=\\int_V\\nabla\\cdot\\mathbf A\\,dV.</span><p>This fixes a single total. Adding a uniform field changes the flux density on some faces while leaving the total unchanged.</p>"
  },
  "MCQ-18": {
   "answer": "D",
   "page": 15,
-  "why": "<p>The proposal is repaired by starting from <i>∮ <sub>∂ V</sub></i> <b><i>A</i></b> <i>· d</i> <b><i>a</i></b> <i>=∫<sub>V</sub></i> ∇ <i>·</i> <b><i>A</i></b> <i>dV.</i> The theorem may yield total flux without determining pointwise surface field.</p>"
+  "why": "<p>A volume integral gives the flux of the complete closed surface. If the cap and original surface are both oriented outward, their fluxes add. Subtract the known cap contribution, retaining its sign.</p><span class=\"fl-display\">\\Phi_S=\\int_V\\nabla\\cdot\\mathbf A\\,dV-\\Phi_{\\rm cap}.</span><p>A negative cap flux increases the inferred outward flux through <span class=\"fl-inline\">S</span>.</p>"
  },
  "MCQ-19": {
   "answer": "D",
   "page": 15,
-  "why": "<p>Matching component derivatives arise because each face normal selects the corresponding component.</p>"
+  "why": "<p>The outward normals on the two faces point in opposite directions. For small edges, the difference in <span class=\"fl-inline\">A_x</span> is approximately <span class=\"fl-inline\">(\\partial_x A_x)\\Delta x</span>. Multiplying by the face area gives</p><span class=\"fl-display\">\\Delta\\Phi_x\\simeq(\\partial_x A_x)\\Delta V.</span><p>The other two pairs supply the other terms of the divergence. The argument works for unequal edge lengths.</p>"
  },
  "MCQ-20": {
   "answer": "C",
   "page": 16,
-  "why": "<p>The proposal is repaired by starting from <i>ΔΦ≈(∂<sub>x</sub>A<sub>x</sub>+∂<sub>y</sub>A<sub>y</sub>+∂<sub>z</sub>A<sub>z</sub>)Δ V.</i> Matching component derivatives arise because each face normal selects the corresponding component.</p>"
+  "why": "<p>One cell’s outward normal on the interface is the negative of the other’s. At each point the two flux densities are <span class=\"fl-inline\">\\mathbf A\\cdot\\hat{\\mathbf n}</span> and <span class=\"fl-inline\">-\\mathbf A\\cdot\\hat{\\mathbf n}</span>. The pair cancels even if the field varies across that face. Only faces on the external boundary survive the full sum.</p>"
  },
  "MCQ-21": {
   "answer": "C",
