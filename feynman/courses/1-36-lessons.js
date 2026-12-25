@@ -10,7 +10,7 @@ Feynman.add('1-36', 'lessons', [
     "major": true
    },
    {
-    "body": "<p>Two identical gray squares emit tristimulus vector ((0.30,0.30,0.30)). Square A is surrounded by a red-biased field; Square B is surrounded by a blue-biased field. A spot colorimeter aimed only at the centers reports equality. An observer may report that A appears cooler and B warmer. The instrument and observer disagree only if one falsely assumes they measured the same function. The instrument sampled local light; the observer's nervous system encoded local-to-surround relations.</p>",
+    "body": "<p>Two identical gray squares emit tristimulus vector <span class=\"fl-inline\">(0.30,0.30,0.30)</span>. Square A is surrounded by a red-biased field; Square B is surrounded by a blue-biased field. A spot colorimeter aimed only at the centers reports equality. An observer may report that A appears cooler and B warmer. The instrument and observer disagree only if one falsely assumes they measured the same function. The instrument sampled local light; the observer's nervous system encoded local-to-surround relations.</p>",
     "heading": "Worked Example 1 - Same pixel, different percept",
     "kind": "example"
    },
@@ -31,7 +31,7 @@ Feynman.add('1-36', 'lessons', [
     "major": true
    },
    {
-    "body": "<p>Let normalized cone excitations be <i>(L,M,S)=(0.70,0.40,0.20)</i> and choose <i>k=0.50</i>. Then</p><span class=\"fl-display\">Y=1.10,\\quad  R_G=0.30,\\quad  B_Y=0.20-0.55=-0.35</span><p>After adapting primarily by subtracting a steady baseline ((0.50,0.50,0.20)), the same absolute input is encoded relative to that background. This toy calculation illustrates why the sensation is not the arithmetic sum of three cone colors.</p>",
+    "body": "<p>Let normalized cone excitations be <i>(L,M,S)=(0.70,0.40,0.20)</i> and choose <i>k=0.50</i>. Then</p><span class=\"fl-display\">Y=1.10,\\quad  R_G=0.30,\\quad  B_Y=0.20-0.55=-0.35</span><p>After adapting primarily by subtracting a steady baseline <span class=\"fl-inline\">(0.50,0.50,0.20)</span>, the same absolute input is encoded relative to that background. This toy calculation illustrates why the sensation is not the arithmetic sum of three cone colors.</p>",
     "heading": "Worked Example 2 - Transforming receptor coordinates",
     "kind": "example"
    },

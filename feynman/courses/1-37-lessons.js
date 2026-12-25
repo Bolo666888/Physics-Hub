@@ -418,7 +418,7 @@ Feynman.add('1-37', 'lessons', [
     "major": true
    },
    {
-    "body": "<p>The pairs ((1,i)) and <i>(e<sup>iπ/4</sup>,ie<sup>iπ/4</sup>)</i> have the same relative phase and therefore the same combined probability. Multiplying both paths by a common phase changes no prediction. Multiplying only the second path by <i>e<sup>−iπ/2</sup></i> aligns the arrows and changes the result.</p>",
+    "body": "<p>The pairs <span class=\"fl-inline\">(1,i)</span> and <i>(e<sup>iπ/4</sup>,ie<sup>iπ/4</sup>)</i> have the same relative phase and therefore the same combined probability. Multiplying both paths by a common phase changes no prediction. Multiplying only the second path by <i>e<sup>−iπ/2</sup></i> aligns the arrows and changes the result.</p>",
     "heading": "Worked Example 17 - Global versus relative phase",
     "kind": "example"
    },
