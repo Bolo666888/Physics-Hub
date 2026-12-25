@@ -604,39 +604,43 @@ Feynman.add('2-42', 'practice', {
    "id": "FRQ-01",
    "page": 14,
    "title": "Spherical circle test",
-   "prompt": "<p>An inhabitant measures geodesic radius <i>r</i> and circumference on a sphere of radius <i>R</i>.</p><p><b>(a) (3 points)</b> Define the intrinsic measurements, spacetime events, observers, or local frame and state the weak-field or locality assumptions.</p><p><b>(b) (3 points)</b> Develop the metric, curvature, equivalence, redshift, proper-time, geodesic, or field-equation relation with signs declared.</p><p><b>(c) (3 points)</b> Apply the result and interpret what rulers, clocks, freely falling bodies, or light signals actually measure.</p><p><b>(d) (3 points)</b> Change one condition, identify the invariant conclusion, and state one coordinate or domain limitation.</p>"
+   "prompt": "<p>An inhabitant of a sphere of radius <span class=\"fl-inline\">R</span> marks all points a geodesic distance <span class=\"fl-inline\">r</span> from a chosen center, with <span class=\"fl-inline\">0&lt;r&lt;\\pi R</span>.</p><p><b>(a) (3 points)</b> Relate <span class=\"fl-inline\">r</span> to the central angle <span class=\"fl-inline\">\\theta</span>.</p><p><b>(b) (3 points)</b> Derive the circumference of the marked circle.</p><p><b>(c) (3 points)</b> Find the leading departure from <span class=\"fl-inline\">2\\pi r</span> for <span class=\"fl-inline\">r\\ll R</span> and interpret its sign.</p><p><b>(d) (3 points)</b> Take <span class=\"fl-inline\">R\\to\\infty</span> at fixed <span class=\"fl-inline\">r</span>.</p>",
+   "section": "1"
   },
   {
    "id": "FRQ-02",
    "page": 14,
    "title": "Triangle angle excess",
-   "prompt": "<p>A geodesic triangle lies on a constant-positive-curvature surface.</p><p><b>(a) (3 points)</b> Define the intrinsic measurements, spacetime events, observers, or local frame and state the weak-field or locality assumptions.</p><p><b>(b) (3 points)</b> Develop the metric, curvature, equivalence, redshift, proper-time, geodesic, or field-equation relation with signs declared.</p><p><b>(c) (3 points)</b> Apply the result and interpret what rulers, clocks, freely falling bodies, or light signals actually measure.</p><p><b>(d) (3 points)</b> Change one condition, identify the invariant conclusion, and state one coordinate or domain limitation.</p>"
+   "prompt": "<p>A simple geodesic triangle encloses area <span class=\"fl-inline\">A</span> on a surface of constant positive Gaussian curvature <span class=\"fl-inline\">K</span>.</p><p><b>(a) (3 points)</b> Explain how its interior angles can be measured intrinsically.</p><p><b>(b) (3 points)</b> Use the geodesic triangle form of Gauss–Bonnet to relate the angle sum to area.</p><p><b>(c) (3 points)</b> Check with the three right angles of a spherical octant and discuss the small-triangle limit.</p><p><b>(d) (3 points)</b> What changes if <span class=\"fl-inline\">K</span> is negative?</p>",
+   "section": "1"
   },
   {
    "id": "FRQ-03",
    "page": 14,
    "title": "Intrinsic versus extrinsic",
-   "prompt": "<p>Compare a rolled cylinder, sphere, and wrinkled unstretched sheet.</p><p><b>(a) (3 points)</b> Define the intrinsic measurements, spacetime events, observers, or local frame and state the weak-field or locality assumptions.</p><p><b>(b) (3 points)</b> Develop the metric, curvature, equivalence, redshift, proper-time, geodesic, or field-equation relation with signs declared.</p><p><b>(c) (3 points)</b> Apply the result and interpret what rulers, clocks, freely falling bodies, or light signals actually measure.</p><p><b>(d) (3 points)</b> Change one condition, identify the invariant conclusion, and state one coordinate or domain limitation.</p>"
+   "prompt": "<p>Compare the side of a circular cylinder, a sphere and a smooth patch of an ideally bent sheet with no in-plane stretching.</p><p><b>(a) (3 points)</b> State the local test for intrinsic flatness.</p><p><b>(b) (3 points)</b> Apply it to the cylinder and unstretched sheet.</p><p><b>(c) (3 points)</b> Use an intrinsic measurement to rule out flattening a sphere without distortion.</p><p><b>(d) (3 points)</b> Why does a full cylinder still differ globally from a plane?</p>",
+   "section": "1"
   },
   {
    "id": "FRQ-04",
    "page": 14,
    "title": "Hot-plate metric",
-   "prompt": "<p>All rulers expand by a position-dependent factor on an otherwise drawn plane.</p><p><b>(a) (3 points)</b> Define the intrinsic measurements, spacetime events, observers, or local frame and state the weak-field or locality assumptions.</p><p><b>(b) (3 points)</b> Develop the metric, curvature, equivalence, redshift, proper-time, geodesic, or field-equation relation with signs declared.</p><p><b>(c) (3 points)</b> Apply the result and interpret what rulers, clocks, freely falling bodies, or light signals actually measure.</p><p><b>(d) (3 points)</b> Change one condition, identify the invariant conclusion, and state one coordinate or domain limitation.</p>"
+   "prompt": "<p>A plate is drawn in Euclidean coordinates <span class=\"fl-inline\">(x,y)</span>. All inhabitants' rulers have local physical length <span class=\"fl-inline\">s(x,y)&gt;0</span> times a fixed reference length. They count distance in units of those local rulers.</p><p><b>(a) (3 points)</b> Relate an infinitesimal ruler count to the drawn distance.</p><p><b>(b) (3 points)</b> Write the resulting metric as a conformal rescaling.</p><p><b>(c) (3 points)</b> Use <span class=\"fl-inline\">K=-\\Omega^{-2}\\nabla^2\\ln\\Omega</span> to test <span class=\"fl-inline\">\\Omega=e^{a(x^2+y^2)}</span> and <span class=\"fl-inline\">\\Omega=e^{bx}</span> for nonzero constants <span class=\"fl-inline\">a,b</span>.</p><p><b>(d) (3 points)</b> What happens for uniform ruler expansion?</p>",
+   "section": "1"
   },
   {
    "id": "FRQ-05",
    "page": 15,
    "title": "Parallel transport",
-   "prompt": "<p>A vector is carried around a small closed loop in a curved space.</p><p><b>(a) (3 points)</b> Define the intrinsic measurements, spacetime events, observers, or local frame and state the weak-field or locality assumptions.</p><p><b>(b) (3 points)</b> Develop the metric, curvature, equivalence, redshift, proper-time, geodesic, or field-equation relation with signs declared.</p><p><b>(c) (3 points)</b> Apply the result and interpret what rulers, clocks, freely falling bodies, or light signals actually measure.</p><p><b>(d) (3 points)</b> Change one condition, identify the invariant conclusion, and state one coordinate or domain limitation.</p>",
-   "section": "7"
+   "prompt": "<p>A vector is carried around a small closed parallelogram in a curved space. Let <span class=\"fl-inline\">a,b</span> be its two side vectors, taken in that order.</p><p><b>(a) (3 points)</b> Define the transport and how to compare the initial and final vectors.</p><p><b>(b) (3 points)</b> Use the commutator of covariant derivatives to write the leading change. State your curvature and loop orientation conventions.</p><p><b>(c) (3 points)</b> On a sphere of radius <span class=\"fl-inline\">R_s</span>, what rotation magnitude corresponds to a small area <span class=\"fl-inline\">S</span>?</p><p><b>(d) (3 points)</b> Reverse the traversal. What changes, and why is a large loop less useful for measuring the curvature at a single point?</p>",
+   "section": "2"
   },
   {
    "id": "FRQ-06",
    "page": 15,
    "title": "Geodesic deviation",
-   "prompt": "<p>Two nearby freely falling test bodies start with parallel velocities.</p><p><b>(a) (3 points)</b> Define the intrinsic measurements, spacetime events, observers, or local frame and state the weak-field or locality assumptions.</p><p><b>(b) (3 points)</b> Develop the metric, curvature, equivalence, redshift, proper-time, geodesic, or field-equation relation with signs declared.</p><p><b>(c) (3 points)</b> Apply the result and interpret what rulers, clocks, freely falling bodies, or light signals actually measure.</p><p><b>(d) (3 points)</b> Change one condition, identify the invariant conclusion, and state one coordinate or domain limitation.</p>",
-   "section": "7"
+   "prompt": "<p>Two nearby freely falling test bodies start with parallel velocities. Ignore their mutual attraction.</p><p><b>(a) (3 points)</b> Choose a local frame and define the separation and initial conditions.</p><p><b>(b) (3 points)</b> Commute covariant derivatives along the two-parameter geodesic family to derive the equation for the separation. State the sign convention.</p><p><b>(c) (3 points)</b> In a weak spherical field, compare radial and transverse tidal accelerations.</p><p><b>(d) (3 points)</b> Halve the separation. What changes in the acceleration and in the inferred curvature?</p>",
+   "section": "3"
   },
   {
    "id": "FRQ-07",
