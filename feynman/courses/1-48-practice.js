@@ -716,25 +716,29 @@ Feynman.add('1-48', 'practice', {
    "id": "FRQ-17",
    "page": 18,
    "title": "Coupled-pendulum normal modes",
-   "prompt": "<p>Equal small-angle pendulums obey <span class=\"fl-inline\">\\ddot x=-\\omega_0^2 x-\\kappa(x-y)</span> and <span class=\"fl-inline\">\\ddot y=-\\omega_0^2 y-\\kappa(y-x)</span>, where <i>κ&gt;0</i>.</p><p><b>(a) (3 points)</b> Test the in-phase pattern <i>x=y</i> and find its frequency.</p><p><b>(b) (3 points)</b> Test the out-of-phase pattern <i>x=-y</i> and find its frequency.</p><p><b>(c) (3 points)</b> Explain physically why the second frequency is higher.</p><p><b>(d) (3 points)</b> Write normal coordinates that decouple the equations.</p>"
+   "prompt": "<p>Equal small-angle pendulums obey <span class=\"fl-inline\">\\ddot x=-\\omega_0^2 x-\\kappa(x-y)</span> and <span class=\"fl-inline\">\\ddot y=-\\omega_0^2 y-\\kappa(y-x)</span>, where <i>κ&gt;0</i>.</p><p><b>(a) (3 points)</b> Test the in-phase pattern <i>x=y</i> and find its frequency.</p><p><b>(b) (3 points)</b> Test the out-of-phase pattern <i>x=-y</i> and find its frequency.</p><p><b>(c) (3 points)</b> Explain physically why the second frequency is higher.</p><p><b>(d) (3 points)</b> Write normal coordinates that decouple the equations.</p>",
+   "section": "7"
   },
   {
    "id": "FRQ-18",
    "page": 18,
    "title": "Energy exchange as modal beating",
-   "prompt": "<p>Two coupled oscillators have modal frequencies <i>f<sub>-</sub>=2.00 Hz</i> and <i>f<sub>+</sub>=2.08 Hz</i>. Equal modal amplitudes are chosen so only oscillator 1 is initially displaced.</p><p><b>(a) (3 points)</b> Write representative expressions for the two physical coordinates.</p><p><b>(b) (3 points)</b> Find the time of first complete transfer to oscillator 2.</p><p><b>(c) (3 points)</b> Find the full recurrence time.</p><p><b>(d) (3 points)</b> Explain why ideal amplitude loss from oscillator 1 is not damping and predict the effect of weak damping.</p>"
+   "prompt": "<p>Two identical weakly coupled oscillators have symmetric frequency <span class=\"fl-inline\">f_-=2.00\\,\\mathrm{Hz}</span> and antisymmetric frequency <span class=\"fl-inline\">f_+=2.08\\,\\mathrm{Hz}</span>. Displace only oscillator 1 by <span class=\"fl-inline\">2A</span> and release both from rest.</p><p><b>(a) (3 points)</b> Write the two physical coordinates.</p><p><b>(b) (3 points)</b> When is the initial displacement envelope first transferred completely to oscillator 2?</p><p><b>(c) (3 points)</b> Determine the full recurrence time for these frequencies.</p><p><b>(d) (3 points)</b> Explain the energy exchange in the ideal system and predict the effect of weak damping.</p>",
+   "section": "7"
   },
   {
    "id": "FRQ-19",
    "page": 18,
    "title": "Integrated laboratory design",
-   "prompt": "<p>Design a safe experiment that demonstrates acoustic beats, extracts a sideband spectrum, and tests a group-velocity prediction in a simulated dispersive medium.</p><p><b>(a) (3 points)</b> Specify apparatus, independent variables, and measured observables for the beat portion.</p><p><b>(b) (3 points)</b> Give an analysis that tests unequal-amplitude intensity extrema and frequency difference.</p><p><b>(c) (3 points)</b> Describe how to construct and verify a single-tone AM spectrum.</p><p><b>(d) (3 points)</b> Describe the packet simulation, uncertainty checks, and criteria for interpreting the measured velocity as group velocity.</p>"
+   "prompt": "<p>Design a safe experiment that demonstrates acoustic beats, extracts a sideband spectrum, and tests a group-velocity prediction in a simulated dispersive medium.</p><p><b>(a) (3 points)</b> Specify apparatus, independent variables, and measured observables for the beat portion.</p><p><b>(b) (3 points)</b> Give an analysis that tests unequal-amplitude intensity extrema and frequency difference.</p><p><b>(c) (3 points)</b> Describe how to construct and verify a single-tone AM spectrum.</p><p><b>(d) (3 points)</b> Describe the packet simulation, uncertainty checks, and criteria for interpreting the measured velocity as group velocity.</p>",
+   "section": "4"
   },
   {
    "id": "FRQ-20",
    "page": 18,
    "title": "Chapter synthesis and claim audit",
-   "prompt": "<p>A report makes four claims: (i) beat frequency is half the tone difference; (ii) an AM carrier alone contains the voice; (iii) every group velocity is a causal front speed; (iv) one displaced coupled pendulum is a normal mode.</p><p><b>(a) (3 points)</b> Correct claim (i) using signed envelope and intensity recurrence.</p><p><b>(b) (3 points)</b> Correct claim (ii) using a spectral expansion.</p><p><b>(c) (3 points)</b> Correct claim (iii) by stating the regime and the distinction among velocities.</p><p><b>(d) (3 points)</b> Correct claim (iv) using the two symmetry modes and explain the unifying chapter principle.</p>"
+   "prompt": "<p>A report claims that beat frequency is half the tone difference, an AM carrier alone contains the voice, every group velocity is a causal front speed and one displaced coupled pendulum is a normal mode. Take these as claims (i) through (iv), in order.</p><p><b>(a) (3 points)</b> Correct claim (i) using signed envelope and intensity recurrence.</p><p><b>(b) (3 points)</b> Correct claim (ii) using a spectral expansion.</p><p><b>(c) (3 points)</b> Correct claim (iii) by stating the regime and the distinction among velocities.</p><p><b>(d) (3 points)</b> Correct claim (iv) using the two symmetry modes and explain the unifying chapter principle.</p>",
+   "section": "7"
   }
  ]
 });
