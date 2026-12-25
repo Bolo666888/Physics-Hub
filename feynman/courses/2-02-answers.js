@@ -352,42 +352,82 @@ Feynman.add('2-02', 'answers', {
  "MCQ-36": {
   "answer": "B",
   "page": 26,
-  "why": "<p>For <span class=\"fl-inline\">\\psi=x</span> the gradient is <span class=\"fl-inline\">(1,0,0)</span> with squared magnitude one. Every second derivative is zero, so <span class=\"fl-inline\">\\nabla^2\\psi=0</span>. This harmonic function has a slope even though its curvature sum vanishes.</p>"
+  "why": "<p>For <span class=\"fl-inline\">\\psi=x</span> the gradient is <span class=\"fl-inline\">(1,0,0)</span> with squared magnitude one. Every second derivative is zero, so <span class=\"fl-inline\">\\nabla^2\\psi=0</span>. This harmonic function has a slope even though its curvature sum vanishes.</p>",
+  "other": {
+   "A": "<p>The squared slope is one, but a constant slope has zero derivative. The Laplacian cannot be one here.</p>",
+   "C": "<p>These are the two results in reverse order. The first derivative is nonzero and the second derivative vanishes.</p>",
+   "D": "<p>Harmonicity gives a zero Laplacian. It still allows a nonzero uniform gradient such as <span class=\"fl-inline\">\\hat{\\mathbf x}</span>.</p>"
+  }
  },
  "MCQ-37": {
   "answer": "C",
   "page": 27,
-  "why": "<p>The <span class=\"fl-inline\">z</span> component of the curl of a gradient is</p><span class=\"fl-display\">\\partial_x\\partial_y\\phi-\\partial_y\\partial_x\\phi.</span><p>The two mixed derivatives agree by smoothness. The other two components cancel by the same argument, regardless of the value of the Laplacian.</p>"
+  "why": "<p>The <span class=\"fl-inline\">z</span> component of the curl of a gradient is</p><span class=\"fl-display\">\\partial_x\\partial_y\\phi-\\partial_y\\partial_x\\phi.</span><p>The two mixed derivatives agree by smoothness. The other two components cancel by the same argument, regardless of the value of the Laplacian.</p>",
+  "other": {
+   "A": "<p>The divergence equals <span class=\"fl-inline\">\\nabla^2\\phi</span>. For <span class=\"fl-inline\">\\phi=x^2</span> it is <span class=\"fl-inline\">2</span>, even though the curl vanishes.</p>",
+   "B": "<p>For <span class=\"fl-inline\">\\phi=x^2</span> the gradient is <span class=\"fl-inline\">2x\\hat{\\mathbf x}</span>, whose magnitude varies with position.</p>",
+   "D": "<p>At any point where <span class=\"fl-inline\">\\mathbf F\\ne0</span>, its dot product with <span class=\"fl-inline\">\\nabla\\phi</span> is <span class=\"fl-inline\">|\\mathbf F|^2&gt;0</span>.</p>"
+  }
  },
  "MCQ-38": {
   "answer": "D",
   "page": 28,
-  "why": "<p>Curl tests tiny loops in the domain. A loop winding around an excluded axis may have no spanning surface entirely in that domain. Nonzero circulation around such a loop rules out a single-valued potential even though the curl is zero everywhere accessible.</p>"
+  "why": "<p>Curl tests tiny loops in the domain. A loop winding around an excluded axis may have no spanning surface entirely in that domain. Nonzero circulation around such a loop rules out a single-valued potential even though the curl is zero everywhere accessible.</p>",
+  "other": {
+   "A": "<p>Nonzero magnitude does not determine the circulation. A uniform nonzero field is a gradient even on a punctured plane.</p>",
+   "B": "<p>Matching component units is necessary for a vector field but tells us nothing about the integral around a closed path.</p>",
+   "C": "<p>Divergence measures net outflow near the point. It cannot detect a nonzero circulation around an excluded axis.</p>"
+  }
  },
  "MCQ-39": {
   "answer": "B",
   "page": 28,
-  "why": "<p>In <span class=\"fl-inline\">\\nabla\\cdot(\\nabla\\times\\mathbf A)</span> each mixed second derivative occurs twice with opposite signs. For example, <span class=\"fl-inline\">\\partial_x\\partial_y A_z</span> cancels <span class=\"fl-inline\">-\\partial_y\\partial_x A_z</span>. Smoothness allows the derivative order to be interchanged.</p>"
+  "why": "<p>In <span class=\"fl-inline\">\\nabla\\cdot(\\nabla\\times\\mathbf A)</span> each mixed second derivative occurs twice with opposite signs. For example, <span class=\"fl-inline\">\\partial_x\\partial_y A_z</span> cancels <span class=\"fl-inline\">-\\partial_y\\partial_x A_z</span>. Smoothness allows the derivative order to be interchanged.</p>",
+  "other": {
+   "A": "<p>Take <span class=\"fl-inline\">\\mathbf A=(0,x^2,0)</span>. Then <span class=\"fl-inline\">\\mathbf B=(0,0,2x)</span>, which varies with position.</p>",
+   "C": "<p>For <span class=\"fl-inline\">\\mathbf A=(0,x^2,0)</span> the curl of <span class=\"fl-inline\">\\mathbf B</span> is <span class=\"fl-inline\">(0,-2,0)</span>. The vanishing identity concerns its divergence.</p>",
+   "D": "<p>A uniform nonzero field such as <span class=\"fl-inline\">\\nabla\\times(0,x,0)=\\hat{\\mathbf z}</span> already satisfies zero divergence.</p>"
+  }
  },
  "MCQ-40": {
   "answer": "C",
   "page": 29,
-  "why": "<p>The vector potential <span class=\"fl-inline\">\\mathbf A=(0,x,0)</span> has <span class=\"fl-inline\">\\partial_x A_y=1</span>, so <span class=\"fl-inline\">\\nabla\\times\\mathbf A=(0,0,1)</span>. This field has magnitude one but zero divergence. A source-free magnetic field need not vanish.</p>"
+  "why": "<p>The vector potential <span class=\"fl-inline\">\\mathbf A=(0,x,0)</span> has <span class=\"fl-inline\">\\partial_x A_y=1</span>, so <span class=\"fl-inline\">\\nabla\\times\\mathbf A=(0,0,1)</span>. This field has magnitude one but zero divergence. A source-free magnetic field need not vanish.</p>",
+  "other": {
+   "A": "<p>The derivative <span class=\"fl-inline\">\\partial_x A_x=1</span> enters the divergence. The cross derivatives that enter the curl vanish.</p>",
+   "B": "<p>Here <span class=\"fl-inline\">A_y</span> changes only along <span class=\"fl-inline\">y</span>. The vector is the gradient of <span class=\"fl-inline\">y^2/2</span> and its curl vanishes.</p>",
+   "D": "<p>A constant vector potential has no spatial derivatives, so every component of its curl is zero.</p>"
+  }
  },
  "MCQ-41": {
   "answer": "D",
   "page": 30,
-  "why": "<p>Expand just the <span class=\"fl-inline\">x</span> component. It contains <span class=\"fl-inline\">\\partial_x\\partial_y A_y+\\partial_x\\partial_z A_z</span> and the negative <span class=\"fl-inline\">y</span> and <span class=\"fl-inline\">z</span> curvatures of <span class=\"fl-inline\">A_x</span>. Add and subtract <span class=\"fl-inline\">\\partial_x^2 A_x</span> to form <span class=\"fl-inline\">\\partial_x(\\nabla\\cdot\\mathbf A)-\\nabla^2 A_x</span>. Cycling the coordinates gives the vector identity.</p>"
+  "why": "<p>Expand just the <span class=\"fl-inline\">x</span> component. It contains <span class=\"fl-inline\">\\partial_x\\partial_y A_y+\\partial_x\\partial_z A_z</span> and the negative <span class=\"fl-inline\">y</span> and <span class=\"fl-inline\">z</span> curvatures of <span class=\"fl-inline\">A_x</span>. Add and subtract <span class=\"fl-inline\">\\partial_x^2 A_x</span> to form <span class=\"fl-inline\">\\partial_x(\\nabla\\cdot\\mathbf A)-\\nabla^2 A_x</span>. Cycling the coordinates gives the vector identity.</p>",
+  "other": {
+   "A": "<p>The order of subtraction is reversed. For <span class=\"fl-inline\">\\mathbf A=(0,x^2,0)</span> this form gives <span class=\"fl-inline\">(0,2,0)</span> instead of <span class=\"fl-inline\">(0,-2,0)</span>.</p>",
+   "B": "<p>For <span class=\"fl-inline\">\\mathbf A=(x^2,0,0)</span> the field is a gradient and has zero curl. The proposed sum would give <span class=\"fl-inline\">(4,0,0)</span>.</p>",
+   "C": "<p>This drops the componentwise Laplacian. A divergence-free field can still have nonzero second derivatives.</p>"
+  }
  },
  "MCQ-42": {
   "answer": "A",
   "page": 30,
-  "why": "<p>When <span class=\"fl-inline\">\\nabla\\cdot\\mathbf A=0</span> the curl of the curl is <span class=\"fl-inline\">-\\nabla^2\\mathbf A</span>. This field varies only along <span class=\"fl-inline\">x</span>, and <span class=\"fl-inline\">\\partial_x^2(x^2)=2</span>. Thus the result is a nonzero vector pointing along negative <span class=\"fl-inline\">y</span>.</p>"
+  "why": "<p>When <span class=\"fl-inline\">\\nabla\\cdot\\mathbf A=0</span> the curl of the curl is <span class=\"fl-inline\">-\\nabla^2\\mathbf A</span>. This field varies only along <span class=\"fl-inline\">x</span>, and <span class=\"fl-inline\">\\partial_x^2(x^2)=2</span>. Thus the result is a nonzero vector pointing along negative <span class=\"fl-inline\">y</span>.</p>",
+  "other": {
+   "B": "<p>Zero divergence removes the gradient of the divergence. The surviving Laplacian term contains <span class=\"fl-inline\">\\partial_x^2 A_y=2</span>.</p>",
+   "C": "<p>This gives the Laplacian with a positive sign. The curl of the curl contains its negative.</p>",
+   "D": "<p>This is only the first curl. Taking the curl again differentiates <span class=\"fl-inline\">2x</span> with respect to <span class=\"fl-inline\">x</span> and puts the result in the negative <span class=\"fl-inline\">y</span> direction.</p>"
+  }
  },
  "MCQ-43": {
   "answer": "B",
   "page": 31,
-  "why": "<p>Expand the divergence using the product rule. The velocity is constant, so the spreading term <span class=\"fl-inline\">\\rho\\nabla\\cdot\\mathbf v</span> is zero. The transport term <span class=\"fl-inline\">\\mathbf v\\cdot\\nabla\\rho</span> is <span class=\"fl-inline\">u a</span>. Equal volumes pass the two faces but can carry different masses.</p>"
+  "why": "<p>Expand the divergence using the product rule. The velocity is constant, so the spreading term <span class=\"fl-inline\">\\rho\\nabla\\cdot\\mathbf v</span> is zero. The transport term <span class=\"fl-inline\">\\mathbf v\\cdot\\nabla\\rho</span> is <span class=\"fl-inline\">u a</span>. Equal volumes pass the two faces but can carry different masses.</p>",
+  "other": {
+   "A": "<p>Uniform velocity gives zero velocity divergence, but the transported density varies along the direction of motion.</p>",
+   "C": "<p>This constant part of the mass flux disappears when differentiated with respect to <span class=\"fl-inline\">x</span>.</p>",
+   "D": "<p>This is the mass flux along <span class=\"fl-inline\">x</span> before taking its derivative. Its units are mass per area per time.</p>"
+  }
  },
  "MCQ-44": {
   "answer": "A",
