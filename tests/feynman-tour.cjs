@@ -142,15 +142,14 @@ async function visit({key, lessons, answers, mode}) {
     }
     if (letter) requireTrue(!root.querySelector('.fl-choices input:enabled'), 'choices not locked');
     const links = root.querySelectorAll('.fl-related a');
-    requireTrue(links.length === Number(!!section), 'wrong number of lesson links');
-    if (section) {
-      const topic = lessons.find(([id]) => id === section);
-      const path = '#feynman/' + v + '/' + n + '/lesson/' + section;
-      requireTrue(links[0].getAttribute('href') === path, 'wrong lesson destination');
-      requireTrue(topic && links[0].textContent === 'Review ' + n + '.' + section + ' · ' + topic[1],
-        'wrong lesson label');
-      count.reviews++;
-    }
+    requireTrue(links.length === 1, 'expected one lesson link');
+    const topic = lessons.find(([id]) => id === section);
+    const path = '#feynman/' + v + '/' + n + '/lesson/' + section;
+    requireTrue(/^\d+$/.test(section) && topic, 'missing or invalid numbered lesson');
+    requireTrue(links[0].getAttribute('href') === path, 'wrong lesson destination');
+    requireTrue(links[0].textContent === 'Review ' + n + '.' + section + ' · ' + topic[1],
+      'wrong lesson label');
+    count.reviews++;
     root.querySelectorAll('details').forEach(el => { el.open = true; });
     verifyMath();
     hide();
@@ -192,7 +191,7 @@ async function run(browser, width, mode, filter) {
   assert(done > 0, 'No matching chapters');
   if (!filter) {
     if (mode !== 'practice') assert.deepEqual([totals.starts, totals.lessons, totals.numbered, totals.images], [115, 914, 702, 698]);
-    if (mode !== 'lessons') assert.equal(totals.prompts, 8044);
+    if (mode !== 'lessons') assert.deepEqual([totals.prompts, totals.reviews], [8044, 8044]);
   }
   assert.deepEqual(issues.slice(0,3), []);
 }

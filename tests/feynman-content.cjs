@@ -203,7 +203,7 @@ for (const [index, chapters] of [52, 42, 21].entries()) {
         i < entry.mcq + entry.frq ? 'FRQ-' + String(i + 1 - entry.mcq).padStart(2,'0') : 'Extension';
       assert.equal(q.id, expected, id);
       assert(q.prompt && !q.answer && !q.why && !q.review && !q.guide, id);
-      if (q.section) assert(topics.has(q.section), id);
+      assert(topics.has(q.section), id + ' needs a numbered lesson in the same chapter');
       const solution = answers[q.id];
       assert(solution?.why?.trim(), id);
       // Check the complete explanation within this chapter. Individual steps
