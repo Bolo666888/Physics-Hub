@@ -4,15 +4,37 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#05080e">
-  <meta name="description" content="Explore physics with AP® course guides, interactive examples of core concepts, and links to The Feynman Lectures on Physics at Caltech.">
+  <meta name="description" content="Learn AP® Physics through four courses with step-by-step derivations, interactive diagrams and practice questions. Explore core concepts and The Feynman Lectures on Physics.">
   <title>Physics Hub</title>
   <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
   <link rel="preload" as="image" href="assets/earth.webp">
   <link rel="stylesheet" href="styles.css">
-  <script src="app.js" defer></script>
+  <link rel="stylesheet" href="ap/katex/katex.min.css">
+  <link rel="stylesheet" href="ap/study.css">
+  <script defer src="ap/katex/katex.min.js"></script>
+  <script defer src="ap/bank/index.js"></script>
+  <script defer src="ap/catalog.js"></script>
+  <script defer src="ap/courses/physics-1.js"></script>
+  <script defer src="ap/courses/physics-2.js"></script>
+  <script defer src="ap/courses/mechanics.js"></script>
+  <script defer src="ap/courses/electricity.js"></script>
+  <script defer src="ap/figures.js"></script>
+  <script defer src="ap/mechanics-models.js"></script>
+  <script defer src="ap/matter-models.js"></script>
+  <script defer src="ap/electricity-models.js"></script>
+  <script defer src="ap/solution-figures.js"></script>
+  <script defer src="ap/lab-graphs.js"></script>
+  <script defer src="ap/mechanics-sketches.js"></script>
+  <script defer src="ap/thermo-sketches.js"></script>
+  <script defer src="ap/field-sketches.js"></script>
+  <script defer src="ap/circuit-sketches.js"></script>
+  <script defer src="ap/optics-sketches.js"></script>
+  <script defer src="ap/study.js"></script>
+  <script defer src="app.js"></script>
 </head>
 <body>
   <svg xmlns="http://www.w3.org/2000/svg" width="0" height="0" class="symbols" aria-hidden="true">
+    <symbol id="zoom" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="7.5"/><path d="M16 16l5 5M7 10.5h7m-3.5-3.5v7"/></symbol>
     <symbol id="arrow" viewBox="0 0 24 24"><path d="M3 12h17m-7-7 7 7-7 7"/></symbol>
     <symbol id="external" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></symbol>
     <symbol id="search" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="7.5"/><path d="m16 16 5 5"/></symbol>
@@ -57,7 +79,7 @@
             <div class="cover"><img src="assets/cradle.webp" width="1056" height="480" alt=""></div>
             <div class="card-body">
               <h2>AP<sup>®</sup> Physics</h2>
-              <p>Compare topics and exam formats across all four AP® Physics courses.</p>
+              <p>Learn the physics behind each equation and practice with worked solutions.</p>
               <span class="cta">Browse courses <svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></span>
             </div>
           </a>
@@ -88,26 +110,12 @@
     <section id="ap-physics" class="page inner ap">
       <a class="back" href="#home"><svg class="icon" aria-hidden="true"><use href="#arrow"/></svg>Home</a>
       <h1>AP<sup>®</sup> Physics</h1>
-      <p class="lead">Choose a course to see its units and exam format on the College Board website. Physics 1 and 2 use algebra. Both Physics C courses use calculus.</p>
-      <div class="list">
-        <a href="https://apstudents.collegeboard.org/courses/ap-physics-1-algebra-based" class="resource" data-key="physics-1">
-          <strong>AP® Physics 1</strong>
-          <span>Motion, forces, energy, momentum, rotation, oscillations, and fluids.</span>
-        </a>
-        <a href="https://apstudents.collegeboard.org/courses/ap-physics-2-algebra-based" class="resource" data-key="physics-2">
-          <strong>AP® Physics 2</strong>
-          <span>Heat, electric and magnetic fields, circuits, waves, optics, and modern physics.</span>
-        </a>
-        <a href="https://apstudents.collegeboard.org/courses/ap-physics-c-mechanics" class="resource" data-key="mechanics">
-          <strong>AP® Physics C: Mechanics</strong>
-          <span>Use derivatives and integrals to study motion, work, collisions, and rotation.</span>
-        </a>
-        <a href="https://apstudents.collegeboard.org/courses/ap-physics-c-electricity-and-magnetism" class="resource" data-key="electricity">
-          <strong>AP® Physics C: Electricity and Magnetism</strong>
-          <span>Electric forces, potential, capacitance, circuits, magnetic fields, and induction.</span>
-        </a>
-      </div>
+      <p class="lead">Choose a course to explore its units, follow the derivations, and practice at your own pace.</p>
+      <div id="ap-courses" class="course-grid"></div>
+      <noscript>Enable JavaScript to open the lessons and question banks.</noscript>
     </section>
+
+    <section id="ap-study" class="page ap inner" hidden></section>
 
     <section id="fundamentals" class="page inner fundamentals">
       <a class="back" href="#home"><svg class="icon" aria-hidden="true"><use href="#arrow"/></svg>Home</a>
@@ -145,7 +153,7 @@
       <div class="empty">
         <svg class="icon" aria-hidden="true"><use href="#bookmark"/></svg>
         <h2>No bookmarks yet</h2>
-        <p>Use the bookmark icon to save a section, course, example, or volume here.</p>
+        <p>Use the bookmark icon to save courses, lessons, questions and other resources here.</p>
         <a href="#home" class="cta">Explore physics <svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></a>
       </div>
     </section>
@@ -165,13 +173,22 @@
     <div class="about-copy">
       <p>Physics Hub is an independent study site. Use it to find a course, try a physics problem, or go straight to a lecture. Bookmarks stay in your browser.</p>
       <h3>Credits &amp; copyright</h3>
-      <p>© 2026 Physics Hub for original site content. Linked materials belong to their respective rights holders.</p>
+      <p>© 2026 Physics Hub for original site content. Practice materials and linked works belong to their respective rights holders. Equations are typeset with <a href="ap/katex/LICENSE">KaTeX</a>.</p>
       <p>AP® is a trademark registered by the College Board, which is not affiliated with, and does not endorse, this site.</p>
       <p><a href="https://www.wiley.com/en-us/shop/general-physics/fundamentals-of-physics-12th-edition-p-9781119801122">Fundamentals of Physics</a> is a copyrighted textbook by David Halliday, Robert Resnick, and Jearl Walker, published by John Wiley &amp; Sons.</p>
       <p><a href="https://www.feynmanlectures.caltech.edu/">The Feynman Lectures on Physics</a> by Richard P. Feynman, Robert B. Leighton, and Matthew Sands is available through the California Institute of Technology.</p>
     </div>
   </dialog>
 
+  <dialog id="reader" aria-labelledby="reader-title">
+    <div class="dialog-head">
+      <h2 id="reader-title">Question</h2>
+      <button aria-label="Zoom out" type="button" data-zoom="-1">−</button>
+      <button aria-label="Zoom in" type="button" data-zoom="1">+</button>
+      <button aria-label="Close" type="button" data-close><svg class="icon" aria-hidden="true"><use href="#cross"/></svg></button>
+    </div>
+    <div class="reader-viewport" tabindex="0"><img alt=""></div>
+  </dialog>
   <dialog id="finder" aria-label="Search Physics Hub">
     <div class="dialog-head">
       <svg class="icon" aria-hidden="true"><use href="#search"/></svg>

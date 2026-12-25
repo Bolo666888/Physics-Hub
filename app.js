@@ -168,6 +168,7 @@ for (const link of all('.card-link, .resource')) {
     row.append(resource, bookmarkButton(item));
   }
 }
+APStudy.init();
 updateButtons();
 
 function itemLink(item, className) {
@@ -215,15 +216,21 @@ $('.skip').addEventListener('click', event => {
 });
 
 function navigate(focusPage) {
-  const [route, topic] = location.hash.slice(1).split('/');
-  const page = pages.find(section => section.id === route) || $('#home');
+  $('#reader[open]')?.close();
+  const [route, topic, ...path] = location.hash.slice(1).split('/');
+  let page = pages.find(section => section.id === route && section.id !== 'ap-study') || $('#home');
+  if (page.id === 'ap-physics' && APStudy.render(topic, ...path)) page = $('#ap-study');
+  if (page.id !== 'ap-study') $('#ap-study').replaceChildren();
   for (const section of pages) section.hidden = section !== page;
   for (const link of all('nav a')) {
     if (link.hash === '#' + page.id) link.setAttribute('aria-current', 'page');
     else link.removeAttribute('aria-current');
   }
   if (page.id === 'bookmarks') renderBookmarks();
-  document.title = page.id === 'home' ? 'Physics Hub' : page.querySelector('h1').textContent + ' · Physics Hub';
+  updateButtons();
+  if (page.id !== 'ap-study') {
+    document.title = page.id === 'home' ? 'Physics Hub' : page.querySelector('h1').textContent + ' · Physics Hub';
+  }
   $('.sky').classList.toggle('dim', page.id !== 'home');
   if (focusPage) $('#main').focus({preventScroll: true});
   window.scrollTo(0, 0);
@@ -255,7 +262,8 @@ function search() {
   const terms = normalize(query.value).split(' ');
   const matches = [...items.values()].filter(item => {
     if (!terms[0]) return item.group === 'Section';
-    const content = normalize([item.title, item.group, item.keywords].join(' '));
+    if (item.bankQuestion) return false;
+    const content = item.terms ??= normalize([item.title, item.group, item.keywords].join(' '));
     return terms.every(term => content.includes(term));
   });
   // Prefer a topic named in the query to a passing mention in a course description.

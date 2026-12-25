@@ -150,7 +150,7 @@ footer {
 footer button { transition: color .2s; }
 
 /* Study sections */
-.inner { max-width: 850px; margin-inline: auto; padding-top: clamp(36px, 4vw, 68px); }
+.page.inner { max-width: 850px; margin-inline: auto; padding-top: clamp(36px, 4vw, 68px); }
 .back { margin-bottom: 20px; }
 .back svg { transform: rotate(180deg); }
 .back:hover svg { translate: -4px 0; }
