@@ -291,68 +291,74 @@ Feynman.add('2-21', 'practice', {
   {
    "id": "MCQ-25",
    "page": 12,
-   "prompt": "<p>Which statement best captures dipole moment and integrated current?</p>",
+   "prompt": "<p>A volume encloses a localized charge and current distribution, with zero current on its boundary. What is <span class=\"fl-inline\">\\int\\mathbf J\\,dV</span> in terms of the electric dipole moment <span class=\"fl-inline\">\\mathbf p</span>?</p>",
    "choices": [
-    "The integral of current density must vanish because charge cannot leave a localized neutral system.",
-    "For a localized source, the volume integral of current density equals the time derivative of electric dipole moment.",
-    "The result is independent of frequency, geometry, boundaries, source history, and the stated domain.",
-    "The displayed relation may be used without checking units, direction, phase, conservation, or limiting behavior."
-   ]
+    "Zero for every electrically neutral source",
+    "<span class=\"fl-inline\">\\dot{\\mathbf p}</span>",
+    "<span class=\"fl-inline\">-\\dot{\\mathbf p}</span>",
+    "<span class=\"fl-inline\">\\ddot{\\mathbf p}/c</span>"
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-26",
    "page": 12,
-   "prompt": "<p>Which reasoning move gives the strongest audit of a proposed result about dipole moment and integrated current?</p>",
+   "prompt": "<p>A student identifies the volume integral of current density with the rate of change of electric dipole moment. Which units should agree, and which condition permits dropping the surface term?</p>",
    "choices": [
-    "Check units: current density times volume and dipole moment per time both have charge times velocity units.",
-    "Accept the expression as soon as it contains the expected symbols.",
-    "Ignore the restriction that surface terms need not vanish for nonlocalized sources or a control volume through which current crosses.",
-    "Choose the claim that sounds most familiar without tracing its source, boundary, or measurement conditions."
-   ]
+    "<span class=\"fl-inline\">\\mathrm{C\\,m/s}</span>, with no current crossing the boundary",
+    "<span class=\"fl-inline\">\\mathrm{C/s}</span>, with no current crossing the boundary",
+    "<span class=\"fl-inline\">\\mathrm{C\\,m}</span>, with a neutral source",
+    "<span class=\"fl-inline\">\\mathrm{C\\,m/s}</span>, with zero net charge flow sufficient for every geometry"
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-27",
    "page": 12,
-   "prompt": "<p>Which statement best captures potentials of a small oscillating dipole?</p>",
+   "prompt": "<p>For a localized electric dipole small compared with the wavelength and the observation distance, which quantities appear in its Lorenz-gauge potentials? Evaluate the moments at <span class=\"fl-inline\">t-r/c</span>.</p>",
    "choices": [
-    "Because the source is small, retardation can be removed everywhere, including its variation with observer distance.",
-    "The result is independent of frequency, geometry, boundaries, source history, and the stated domain.",
-    "A compact nonrelativistic dipole has vector potential proportional to its retarded dipole derivative divided by distance, while the Lorenz condition fixes a scalar potential containing the retardation-corrected dipole moment.",
-    "The displayed relation may be used without checking units, direction, phase, conservation, or limiting behavior."
-   ]
+    "<span class=\"fl-inline\">\\mathbf A</span> uses <span class=\"fl-inline\">\\mathbf p/r</span> and <span class=\"fl-inline\">\\phi</span> uses <span class=\"fl-inline\">\\dot{\\mathbf p}</span> alone",
+    "<span class=\"fl-inline\">\\mathbf A</span> uses <span class=\"fl-inline\">\\dot{\\mathbf p}/r</span> and <span class=\"fl-inline\">\\phi</span> uses only <span class=\"fl-inline\">\\mathbf p</span> at all radii",
+    "<span class=\"fl-inline\">\\mathbf A</span> uses <span class=\"fl-inline\">\\dot{\\mathbf p}/r</span> and <span class=\"fl-inline\">\\phi</span> uses <span class=\"fl-inline\">\\mathbf p_*=\\mathbf p+(r/c)\\dot{\\mathbf p}</span>",
+    "Both use the instantaneous dipole moment with no propagation delay"
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-28",
    "page": 12,
-   "prompt": "<p>Which reasoning move gives the strongest audit of a proposed result about potentials of a small oscillating dipole?</p>",
+   "prompt": "<p>For a stationary electric dipole with constant moment <span class=\"fl-inline\">\\mathbf p</span> and no current, what limit follows for the retarded potentials with no added free wave?</p>",
    "choices": [
-    "Accept the expression as soon as it contains the expected symbols.",
-    "Ignore the restriction that source size must be small compared with observation distance and with the scale on which phase varies; source velocities are nonrelativistic.",
-    "Choose the claim that sounds most familiar without tracing its source, boundary, or measurement conditions.",
-    "Take the static limit: A vanishes, p star becomes p, and phi reduces to the electrostatic dipole potential."
-   ]
+    "<span class=\"fl-inline\">\\phi=0</span> and <span class=\"fl-inline\">\\mathbf A=0</span>",
+    "<span class=\"fl-inline\">\\phi=\\mathbf p\\cdot\\mathbf n/(4\\pi\\epsilon_0r)</span> and <span class=\"fl-inline\">\\mathbf A=0</span>",
+    "<span class=\"fl-inline\">\\phi=0</span> and <span class=\"fl-inline\">\\mathbf A\\propto\\mathbf p/r</span>",
+    "<span class=\"fl-inline\">\\phi=\\mathbf p\\cdot\\mathbf n/(4\\pi\\epsilon_0r^2)</span> and <span class=\"fl-inline\">\\mathbf A=0</span>"
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-29",
    "page": 13,
-   "prompt": "<p>Which statement best captures near, induction, and radiation zones?</p>",
+   "prompt": "<p>In the electric dipole approximation, what are the radial dependences multiplying <span class=\"fl-inline\">\\mathbf p</span>, <span class=\"fl-inline\">\\dot{\\mathbf p}</span> and <span class=\"fl-inline\">\\ddot{\\mathbf p}</span>, respectively, at a fixed emission phase?</p>",
    "choices": [
-    "Dipole electric fields contain terms scaling as one over radius cubed, one over radius squared, and one over radius, associated with near, induction, and radiation behavior.",
-    "There is a sharp physical boundary at one wavelength where near fields abruptly become radiation.",
-    "The result is independent of frequency, geometry, boundaries, source history, and the stated domain.",
-    "The displayed relation may be used without checking units, direction, phase, conservation, or limiting behavior."
-   ]
+    "<span class=\"fl-inline\">r^{-3},r^{-2},r^{-1}</span>",
+    "<span class=\"fl-inline\">r^{-2},r^{-1},r^0</span>",
+    "<span class=\"fl-inline\">r^{-3},r^{-3},r^{-3}</span>",
+    "<span class=\"fl-inline\">r^{-1},r^{-2},r^{-3}</span>"
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-30",
    "page": 13,
-   "prompt": "<p>Which reasoning move gives the strongest audit of a proposed result about near, induction, and radiation zones?</p>",
+   "prompt": "<p>At a broadside detector with <span class=\"fl-inline\">\\omega r/c=10</span>, how do the magnitudes of the near, induction and radiation terms compare for a sinusoidal electric dipole?</p>",
    "choices": [
-    "Accept the expression as soon as it contains the expected symbols.",
-    "Ignore the restriction that angular zeros and coefficients can suppress a nominally leading term, and the source must be small enough for the dipole approximation.",
-    "Choose the claim that sounds most familiar without tracing its source, boundary, or measurement conditions.",
-    "Compare each term at r much smaller than, comparable with, and much larger than c over angular frequency."
-   ]
+    "<span class=\"fl-inline\">100:10:1</span>",
+    "<span class=\"fl-inline\">1:1:1</span>",
+    "<span class=\"fl-inline\">1:10:10</span>",
+    "<span class=\"fl-inline\">1:10:100</span>"
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-31",

@@ -242,61 +242,61 @@ Feynman.add('2-21', 'answers', {
  "MCQ-25": {
   "answer": "B",
   "page": 24,
-  "why": "<p>Start with dipole moment as the integral of position times charge density. Differentiate in time, use charge continuity, integrate by parts, and discard a surface term because the source is localized. The remaining volume integral is current density. The relation converts a complicated current distribution into its leading electric-dipole source strength. This option answers the stated question and preserves the relevant causal direction, sign or phase convention, and domain.</p><span class=\"fl-display\">\\int \\mathbf J\\,dV=\\frac{d\\mathbf p}{dt}</span><p>Check units: current density times volume and dipole moment per time both have charge times velocity units.</p>",
+  "why": "<p>For a fixed volume enclosing the source let <span class=\"fl-inline\">p_i=\\int x_i\\rho\\,dV</span>. Charge continuity gives <span class=\"fl-inline\">\\dot p_i=-\\int x_i\\nabla\\cdot\\mathbf J\\,dV</span>. Integrating by parts yields</p><span class=\"fl-display\">\\dot p_i=\\int J_i\\,dV-\\oint x_i\\mathbf J\\cdot d\\mathbf a.</span><p>Choose the surface outside the localized currents. The boundary term vanishes and the components give</p><span class=\"fl-display\">\\int \\mathbf J\\,dV=\\frac{d\\mathbf p}{dt}</span><p>Internal motion of opposite charges can change the dipole moment even if the total charge stays zero.</p>",
   "other": {
-   "A": "<p>This is the chapter's characteristic misconception. It removes a condition that the governing law or derivation requires.</p>",
-   "C": "<p>The topic depends on at least one of those features, so declaring universal independence destroys the physical model.</p>",
-   "D": "<p>A symbolically familiar expression can still have the wrong sign, dimensions, domain, or physical branch.</p>"
+   "A": "<p>A neutral pair can separate. Its net charge remains zero while its dipole moment changes.</p>",
+   "C": "<p>The minus sign in the continuity equation cancels the minus sign from integration by parts.</p>",
+   "D": "<p>A second derivative enters dipole radiation. The volume integral has units of charge times velocity.</p>"
   }
  },
  "MCQ-26": {
   "answer": "A",
   "page": 25,
-  "why": "<p>The relation converts a complicated current distribution into its leading electric-dipole source strength. This option answers the stated question and preserves the relevant causal direction, sign or phase convention, and domain.</p><span class=\"fl-display\">\\int \\mathbf J\\,dV=\\frac{d\\mathbf p}{dt}</span><p>For a localized source, the volume integral of current density equals the time derivative of electric dipole moment.</p>",
+  "why": "<p>Current density has units <span class=\"fl-inline\">\\mathrm{A/m^2}</span>. Multiplication by volume gives <span class=\"fl-inline\">\\mathrm{A\\,m}=\\mathrm{C\\,m/s}</span>. An electric dipole moment has units <span class=\"fl-inline\">\\mathrm{C\\,m}</span>, so a single time derivative has the same units.</p><span class=\"fl-display\">\\int \\mathbf J\\,dV=\\frac{d\\mathbf p}{dt}</span><p>In a finite measurement volume check that no surface contribution was dropped. Equal dimensions alone cannot validate that step.</p>",
   "other": {
-   "B": "<p>Symbol recognition is not a derivation and does not test direction, scaling, or validity.</p>",
-   "C": "<p>The omitted restriction is part of the model; dropping it can change both the equation and the interpretation.</p>",
-   "D": "<p>Familiar wording supplies no causal, dimensional, or experimental test.</p>"
+   "B": "<p>Amperes measure a current integrated through an area. The volume integral includes an additional length.</p>",
+   "C": "<p>These are dipole-moment units before time differentiation. Neutrality alone gives no condition on current crossing the surface.</p>",
+   "D": "<p>Equal inflow and outflow may occur at different positions. The position-weighted flux can remain nonzero even if the net flux vanishes.</p>"
   }
  },
  "MCQ-27": {
   "answer": "C",
   "page": 26,
-  "why": "<p>Across a sufficiently small source, replace the denominator and delay in the current integral by their values at the source center. The remaining current integral becomes the dipole derivative and gives A. The scalar potential cannot be found by simply pulling out the inverse distance, because the neutral source has zero total charge; retaining the next delay order, or using the Lorenz condition, gives the corrected dipole p star and phi. The vector potential retains the radial phase variation responsible for radiation. The scalar potential combines with its time derivative so that the close electric field approaches the instantaneous electrostatic dipole field even though its ingredients are retarded. This option answers the stated question and preserves the relevant causal direction, sign or phase convention, and domain.</p><span class=\"fl-display\">\\mathbf A(\\mathbf r,t)=\\frac{\\dot{\\mathbf p}(t-r/c)}{4\\pi\\epsilon_0c^2r},\\quad\\mathbf p_*=[\\mathbf p+\\frac rc\\dot{\\mathbf p}]_{t-r/c},\\quad\\phi (\\mathbf r,t)=\\frac{\\mathbf p_*\\cdot \\mathbf r}{4\\pi\\epsilon_0r^3}</span><p>Take the static limit: A vanishes, p star becomes p, and phi reduces to the electrostatic dipole potential.</p>",
+  "why": "<p>For a compact source the leading vector potential uses <span class=\"fl-inline\">\\int\\mathbf J\\,dV=\\dot{\\mathbf p}</span> at the common retarded time. The scalar potential also contains a delay correction from the difference between the source locations.</p><span class=\"fl-display\">\\mathbf A(\\mathbf r,t)=\\frac{\\dot{\\mathbf p}(t-r/c)}{4\\pi\\epsilon_0c^2r},\\quad\\mathbf p_*=[\\mathbf p+\\frac rc\\dot{\\mathbf p}]_{t-r/c},\\quad\\phi (\\mathbf r,t)=\\frac{\\mathbf p_*\\cdot \\mathbf r}{4\\pi\\epsilon_0r^3}</span><p>The term involving <span class=\"fl-inline\">\\dot{\\mathbf p}</span> in <span class=\"fl-inline\">\\mathbf p_*</span> is needed even though the source is small. Its relative importance grows with <span class=\"fl-inline\">\\omega r/c</span> for harmonic motion.</p>",
   "other": {
-   "A": "<p>This is the chapter's characteristic misconception. It removes a condition that the governing law or derivation requires.</p>",
-   "B": "<p>The topic depends on at least one of those features, so declaring universal independence destroys the physical model.</p>",
-   "D": "<p>A symbolically familiar expression can still have the wrong sign, dimensions, domain, or physical branch.</p>"
+   "A": "<p>A static electric dipole would then produce a nonzero vector potential from motionless charges and lose its electrostatic potential.</p>",
+   "B": "<p>Keeping only the retarded static expression omits the first-order variation in the propagation delay across the dipole.</p>",
+   "D": "<p>Small source size controls internal phase differences. It imposes no smallness condition on the travel time to a distant detector.</p>"
   }
  },
  "MCQ-28": {
   "answer": "D",
   "page": 27,
-  "why": "<p>The vector potential retains the radial phase variation responsible for radiation. The scalar potential combines with its time derivative so that the close electric field approaches the instantaneous electrostatic dipole field even though its ingredients are retarded. This option answers the stated question and preserves the relevant causal direction, sign or phase convention, and domain.</p><span class=\"fl-display\">\\mathbf A(\\mathbf r,t)=\\frac{\\dot{\\mathbf p}(t-r/c)}{4\\pi\\epsilon_0c^2r},\\quad\\mathbf p_*=[\\mathbf p+\\frac rc\\dot{\\mathbf p}]_{t-r/c},\\quad\\phi (\\mathbf r,t)=\\frac{\\mathbf p_*\\cdot \\mathbf r}{4\\pi\\epsilon_0r^3}</span><p>A compact nonrelativistic dipole has vector potential proportional to its retarded dipole derivative divided by distance, while the Lorenz condition fixes a scalar potential containing the retardation-corrected dipole moment.</p>",
+  "why": "<p>Hold the electric dipole moment fixed in time, with no other currents or applied fields. Both the derivative and its contribution to <span class=\"fl-inline\">\\mathbf p_*</span> vanish in</p><span class=\"fl-display\">\\mathbf A(\\mathbf r,t)=\\frac{\\dot{\\mathbf p}(t-r/c)}{4\\pi\\epsilon_0c^2r},\\quad\\mathbf p_*=[\\mathbf p+\\frac rc\\dot{\\mathbf p}]_{t-r/c},\\quad\\phi (\\mathbf r,t)=\\frac{\\mathbf p_*\\cdot \\mathbf r}{4\\pi\\epsilon_0r^3}</span><p>The scalar potential becomes <span class=\"fl-inline\">\\mathbf p\\cdot\\mathbf n/(4\\pi\\epsilon_0r^2)</span>, with <span class=\"fl-inline\">\\mathbf n=\\mathbf r/r</span>. It changes sign across the equatorial plane and gives an inverse-cube electric field.</p>",
   "other": {
-   "A": "<p>Symbol recognition is not a derivation and does not test direction, scaling, or validity.</p>",
-   "B": "<p>The omitted restriction is part of the model; dropping it can change both the equation and the interpretation.</p>",
-   "C": "<p>Familiar wording supplies no causal, dimensional, or experimental test.</p>"
+   "A": "<p>Removing current removes the vector potential in this construction. The separated charges still contribute a scalar potential.</p>",
+   "B": "<p>The factor <span class=\"fl-inline\">\\mathbf p\\cdot\\mathbf r/r^3</span> gives an inverse square after replacing <span class=\"fl-inline\">\\mathbf r</span> by <span class=\"fl-inline\">r\\mathbf n</span>.</p>",
+   "C": "<p>A motionless charge separation does not supply the current required for this vector potential. Its scalar potential generally survives.</p>"
   }
  },
  "MCQ-29": {
   "answer": "A",
   "page": 27,
-  "why": "<p>Spatial differentiation of the scalar and vector potentials produces the displayed hierarchy. The dipole-moment term is quasi-electrostatic and scales as inverse radius cubed, the dipole-current term is the inverse-square induction field, and the double-cross acceleration term is transverse radiation with inverse-distance amplitude. In the near zone, Taylor expansion of the first two retarded terms cancels the first-order delay and recovers the instantaneous electrostatic dipole field. A single source can look capacitor-like nearby and wave-like far away; zone language describes dominance, not separate laws. This option answers the stated question and preserves the relevant causal direction, sign or phase convention, and domain.</p><span class=\"fl-display\">\\mathbf E=\\frac1{4\\pi\\epsilon_0}\\Biggl[\\frac{3\\mathbf n(\\mathbf n\\cdot \\mathbf p)-\\mathbf p}{r^3}+\\frac{3\\mathbf n(\\mathbf n\\cdot \\dot{\\mathbf p})-\\dot{\\mathbf p}}{cr^2}+\\frac{\\mathbf n\\times(\\mathbf n\\times\\ddot{\\mathbf p})}{c^2r}\\Biggr]_{t-r/c}</span><p>Compare each term at r much smaller than, comparable with, and much larger than c over angular frequency.</p>",
+  "why": "<p>Outside a compact oscillating dipole the field combines the moment and its first two time derivatives at the retarded event.</p><span class=\"fl-display\">\\mathbf E=\\frac1{4\\pi\\epsilon_0}\\Biggl[\\frac{3\\mathbf n(\\mathbf n\\cdot \\mathbf p)-\\mathbf p}{r^3}+\\frac{3\\mathbf n(\\mathbf n\\cdot \\dot{\\mathbf p})-\\dot{\\mathbf p}}{cr^2}+\\frac{\\mathbf n\\times(\\mathbf n\\times\\ddot{\\mathbf p})}{c^2r}\\Biggr]_{t-r/c}</span><p>The moment term carries <span class=\"fl-inline\">r^{-3}</span>, the induction term carries <span class=\"fl-inline\">r^{-2}</span>, and the transverse radiation term carries <span class=\"fl-inline\">r^{-1}</span>. Their relative strengths change smoothly with distance. Angular zeros can suppress an individual contribution.</p>",
   "other": {
-   "B": "<p>This is the chapter's characteristic misconception. It removes a condition that the governing law or derivation requires.</p>",
-   "C": "<p>The topic depends on at least one of those features, so declaring universal independence destroys the physical model.</p>",
-   "D": "<p>A symbolically familiar expression can still have the wrong sign, dimensions, domain, or physical branch.</p>"
+   "B": "<p>The static field of a neutral dipole falls one power faster than a point-charge field. A distance-independent radiative field would also give growing power through successive spheres.</p>",
+   "C": "<p>Time derivatives acting through the retarded argument allow slower powers. The leading wave must carry power to large radii.</p>",
+   "D": "<p>This would let a constant dipole radiate and would suppress the acceleration term in the far field.</p>"
   }
  },
  "MCQ-30": {
   "answer": "D",
   "page": 28,
-  "why": "<p>A single source can look capacitor-like nearby and wave-like far away; zone language describes dominance, not separate laws. This option answers the stated question and preserves the relevant causal direction, sign or phase convention, and domain.</p><span class=\"fl-display\">\\mathbf E=\\frac1{4\\pi\\epsilon_0}\\Biggl[\\frac{3\\mathbf n(\\mathbf n\\cdot \\mathbf p)-\\mathbf p}{r^3}+\\frac{3\\mathbf n(\\mathbf n\\cdot \\dot{\\mathbf p})-\\dot{\\mathbf p}}{cr^2}+\\frac{\\mathbf n\\times(\\mathbf n\\times\\ddot{\\mathbf p})}{c^2r}\\Biggr]_{t-r/c}</span><p>Dipole electric fields contain terms scaling as one over radius cubed, one over radius squared, and one over radius, associated with near, induction, and radiation behavior.</p>",
+  "why": "<p>For a harmonic dipole the amplitude factors of the first and second time derivatives are <span class=\"fl-inline\">\\omega</span> and <span class=\"fl-inline\">\\omega^2</span>. Divide the three terms by the scale <span class=\"fl-inline\">p_0/(4\\pi\\epsilon_0r^3)</span> in</p><span class=\"fl-display\">\\mathbf E=\\frac1{4\\pi\\epsilon_0}\\Biggl[\\frac{3\\mathbf n(\\mathbf n\\cdot \\mathbf p)-\\mathbf p}{r^3}+\\frac{3\\mathbf n(\\mathbf n\\cdot \\dot{\\mathbf p})-\\dot{\\mathbf p}}{cr^2}+\\frac{\\mathbf n\\times(\\mathbf n\\times\\ddot{\\mathbf p})}{c^2r}\\Biggr]_{t-r/c}</span><p>Broadside their magnitude ratios are <span class=\"fl-inline\">1:kr:(kr)^2</span>, with <span class=\"fl-inline\">k=\\omega/c</span>. The comparison concerns separate terms. Their phases matter when forming the full field.</p>",
   "other": {
-   "A": "<p>Symbol recognition is not a derivation and does not test direction, scaling, or validity.</p>",
-   "B": "<p>The omitted restriction is part of the model; dropping it can change both the equation and the interpretation.</p>",
-   "C": "<p>Familiar wording supplies no causal, dimensional, or experimental test.</p>"
+   "A": "<p>This ordering would describe the near regime with <span class=\"fl-inline\">\\omega r/c=0.1</span> after rescaling.</p>",
+   "B": "<p>Comparable magnitudes occur near <span class=\"fl-inline\">\\omega r/c=1</span>. At the specified distance each successive derivative term gains a factor of ten.</p>",
+   "C": "<p>The second derivative supplies one more factor of <span class=\"fl-inline\">\\omega</span>, and the radiation term decays one power of <span class=\"fl-inline\">r</span> more slowly than induction.</p>"
   }
  },
  "MCQ-31": {
