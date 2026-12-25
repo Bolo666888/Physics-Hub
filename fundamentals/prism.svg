@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 430 202" fill="none">
+  <defs>
+    <linearGradient id="glass" x1=".06" y1=".35" x2=".75" y2=".83">
+      <stop stop-color="#eee8fc"/>
+      <stop offset=".58" stop-color="#fff" stop-opacity=".75"/>
+      <stop offset="1" stop-color="#edeffc"/>
+    </linearGradient>
+    <linearGradient id="beam">
+      <stop stop-color="#8044cb" stop-opacity="0"/>
+      <stop offset=".7" stop-color="#8044cb"/>
+    </linearGradient>
+    <linearGradient id="spread" x1="0" x2="0" y1="0" y2="1">
+      <stop stop-color="#e85447"/><stop offset=".24" stop-color="#ffb948"/>
+      <stop offset=".45" stop-color="#35b394"/><stop offset=".69" stop-color="#1c8bdd"/>
+      <stop offset="1" stop-color="#7442cf"/>
+    </linearGradient>
+    <linearGradient id="fade">
+      <stop stop-color="white"/><stop offset=".83" stop-color="white"/><stop offset="1" stop-color="white" stop-opacity="0"/>
+    </linearGradient>
+    <mask id="rays"><rect width="430" height="202" fill="url(#fade)"/></mask>
+  </defs>
+  <g mask="url(#rays)" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round">
+    <path d="m175 17 23 7 91 155-23 1Z" stroke="#a58ad7" fill="#dbdef9" stroke-width="1.3"/>
+    <path d="m175 17 91 163H84Z" fill="url(#glass)" stroke="#7543ba"/>
+    <path d="m91 176 107-152M288 178H88" stroke="#ac8bdf" stroke-width="1" stroke-dasharray="4 4" opacity=".65"/>
+    <path d="m0 146 130-48" stroke="url(#beam)" stroke-width="2.6"/>
+    <path d="m130 98 94 1 205 41v56l-199-86Z" fill="url(#spread)" opacity=".13"/>
+    <path d="m130 98 94 1 205 41" stroke="#db4c3e"/>
+    <path d="m130 98 95 3 204 48" stroke="#ed8b27"/>
+    <path d="m130 98 96 5 203 55" stroke="#e8b827"/>
+    <path d="m130 98 97 7 202 62" stroke="#279d76"/>
+    <path d="m130 98 98 9 201 69" stroke="#129dd3"/>
+    <path d="m130 98 99 11 200 76" stroke="#3362d8"/>
+    <path d="m130 98 100 13 199 85" stroke="#7242ca"/>
+  </g>
+</svg>

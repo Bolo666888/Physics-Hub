@@ -1,6 +1,6 @@
 # AP Physics in Physics Hub
 
-Open [the course directory](https://physics-hub-f2h.pages.dev/#ap-physics) in a browser. For offline study, keep `index.html`, `app.js`, `styles.css`, `assets/` and `ap/` together and open `index.html`. No build or sign-in is needed.
+Open [the course directory](https://physics-hub-f2h.pages.dev/#ap-physics) in a browser. For offline study, keep `index.html`, `app.js`, `styles.css`, `assets/`, `ap/` and `fundamentals/` together and open `index.html`. No build or sign-in is needed.
 
 | Course | Units | Lessons | Imported question entries |
 | --- | --- | ---: | ---: |

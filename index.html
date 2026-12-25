@@ -14,12 +14,13 @@
     }
     try { applyTheme(localStorage.getItem(themeKey)); } catch { /* Storage may be disabled. */ }
   </script>
-  <meta name="description" content="Learn AP® Physics through four courses with step-by-step derivations, interactive diagrams and practice questions. Explore core concepts and The Feynman Lectures on Physics.">
+  <meta name="description" content="Learn AP® Physics through four courses with step-by-step derivations, interactive diagrams and practice questions. Study both volumes of Fundamentals of Physics and explore The Feynman Lectures on Physics.">
   <title>Physics Hub</title>
   <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
   <link rel="stylesheet" href="styles.css">
   <link rel="stylesheet" href="ap/katex/katex.min.css">
   <link rel="stylesheet" href="ap/study.css">
+  <link rel="stylesheet" href="fundamentals/study.css">
   <script defer src="ap/katex/katex.min.js"></script>
   <script defer src="ap/bank/index.js"></script>
   <script defer src="ap/catalog.js"></script>
@@ -41,6 +42,14 @@
   <script defer src="ap/optics-sketches.js"></script>
   <script defer src="ap/em-sketches.js"></script>
   <script defer src="ap/study.js"></script>
+  <script defer src="fundamentals/catalog.js"></script>
+  <script defer src="fundamentals/content.js"></script>
+  <script defer src="fundamentals/search.js"></script>
+  <script defer src="fundamentals/gallery.js"></script>
+  <script defer src="fundamentals/explore.js"></script>
+  <script defer src="fundamentals/elements.js"></script>
+  <script defer src="fundamentals/reference.js"></script>
+  <script defer src="fundamentals/study.js"></script>
   <script defer src="app.js"></script>
 </head>
 <body>
@@ -53,6 +62,7 @@
     <symbol id="check" viewBox="0 0 24 24"><path d="m4 12 5 5L20 6"/></symbol>
     <symbol id="cross" viewBox="0 0 24 24"><path d="M6 6l12 12M6 18 18 6"/></symbol>
     <symbol id="menu" viewBox="0 0 24 24"><path d="M3 8h18M3 16h18"/></symbol>
+    <symbol id="fo-book" viewBox="0 0 24 24"><path d="M12 6Q8 3 2 5V20Q8 18 12 21Q16 18 22 20V5Q16 3 12 6V21"/></symbol>
     <symbol id="chevron" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
   </svg>
 
@@ -126,8 +136,8 @@
             <div class="cover"><img src="assets/prism.webp" width="1056" height="481" alt=""></div>
             <div class="card-body">
               <h2>Fundamentals of Physics</h2>
-              <p>Explore forces, waves, and light with six interactive examples.</p>
-              <span class="cta">Explore topics <svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></span>
+              <p>Study both volumes with guided derivations and step-by-step solutions.</p>
+              <span class="cta">Browse chapters <svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></span>
             </div>
           </a>
         </article>
@@ -155,11 +165,53 @@
     <section id="ap-study" class="page ap inner" hidden></section>
 
     <section id="fundamentals" class="page inner fundamentals">
-      <a class="back" href="#home"><svg class="icon" aria-hidden="true"><use href="#arrow"/></svg>Home</a>
-      <h1>Fundamentals of Physics</h1>
-      <p class="lead">Pick a question, make a prediction, then move the slider to test it.</p>
-      <div class="list" id="experiments"></div>
-      <noscript>Enable JavaScript to use the interactive examples.</noscript>
+      <div id="fo-index">
+        <a class="back" href="#home"><svg class="icon" aria-hidden="true"><use href="#arrow"/></svg>Home</a>
+        <h1>Fundamentals of Physics</h1>
+        <noscript>Enable JavaScript to open both volumes of lessons and practice problems.</noscript>
+      </div>
+      <div id="fo-reader" hidden></div>
+      <dialog id="fo-reference" aria-labelledby="fo-reference-title">
+        <div class="dialog-head">
+          <h2 id="fo-reference-title">Physics reference</h2>
+          <button type="button" data-close aria-label="Close reference" autofocus><svg class="icon" aria-hidden="true"><use href="#cross"/></svg></button>
+        </div>
+        <div class="fo-ref-tools">
+          <div class="fo-ref-groups" role="group" aria-label="Reference sections"></div>
+          <label class="fo-ref-find">
+            <svg class="icon" aria-hidden="true"><use href="#search"/></svg>
+            <input type="search" maxlength="64" autocomplete="off" aria-label="Search this reference section">
+          </label>
+          <span class="sr-only fo-ref-status" role="status"></span>
+        </div>
+        <div class="fo-ref-scroll" tabindex="0" role="region" aria-label="Reference details">
+          <p class="fo-ref-blurb"></p>
+          <div class="fo-ref-body"></div>
+          <p class="fo-ref-source"></p>
+        </div>
+      </dialog>
+      <dialog id="fo-zoom" aria-label="Enlarged physics diagram">
+        <div class="fo-zoom-bar">
+          <button type="button" data-out aria-label="Zoom out">−</button>
+          <output aria-label="Zoom level"></output>
+          <button type="button" data-in aria-label="Zoom in">+</button>
+          <button type="button" data-fit>Fit</button>
+          <button type="button" aria-label="Close diagram" data-close autofocus><svg class="icon" aria-hidden="true"><use href="#cross"/></svg></button>
+        </div>
+        <p hidden>Scroll the diagram to see more.</p>
+        <div class="fo-zoom-stage"></div>
+      </dialog>
+      <div id="fo-labs" hidden>
+        <a class="back" href="#fundamentals"><svg class="icon" aria-hidden="true"><use href="#arrow"/></svg>Fundamentals of Physics</a>
+        <h1>Interactive examples</h1>
+        <p class="lead" id="fo-lab-intro">Select a diagram to try it in its lesson.</p>
+        <div class="fo-lab-views" aria-label="Choose examples">
+          <a href="#fundamentals/lab">Lesson gallery</a>
+          <a href="#fundamentals/examples">Quick examples</a>
+        </div>
+        <div id="fo-gallery" hidden></div>
+        <div class="list" id="experiments"></div>
+      </div>
     </section>
 
     <section id="feynman" class="page inner feynman">
@@ -213,7 +265,8 @@
       <h3>Credits &amp; copyright</h3>
       <p>© 2026 Physics Hub for original site content. Practice materials and linked works belong to their respective rights holders. Equations are typeset with <a href="ap/katex/LICENSE">KaTeX</a>.</p>
       <p>AP® is a trademark registered by the College Board, which is not affiliated with, and does not endorse, this site.</p>
-      <p><a href="https://www.wiley.com/en-us/shop/general-physics/fundamentals-of-physics-12th-edition-p-9781119801122">Fundamentals of Physics</a> is a copyrighted textbook by David Halliday, Robert Resnick, and Jearl Walker, published by John Wiley &amp; Sons.</p>
+      <p><a href="https://www.wiley.com/en-us/shop/general-physics/fundamentals-of-physics-12th-edition-p-9781119801122">Fundamentals of Physics</a> is a copyrighted textbook by David Halliday, Robert Resnick, and Jearl Walker, published by John Wiley &amp; Sons. The lessons and adapted exercises follow the 12th edition. Selected problems also have worked solutions in Sen-Ben Liao’s Student Solutions Manual. Page references count from the first PDF page of each separate volume or manual.</p>
+      <p>The measurement chapter uses the <a href="https://www.bipm.org/en/measurement-units/si-base-units">SI base units</a> and <a href="https://www.bipm.org/en/measurement-units/si-prefixes">SI prefixes</a> maintained by the BIPM.</p>
       <p><a href="https://www.feynmanlectures.caltech.edu/">The Feynman Lectures on Physics</a> by Richard P. Feynman, Robert B. Leighton, and Matthew Sands is available through the California Institute of Technology.</p>
     </div>
   </dialog>
@@ -230,7 +283,7 @@
   <dialog id="finder" aria-label="Search Physics Hub">
     <div class="dialog-head">
       <svg class="icon" aria-hidden="true"><use href="#search"/></svg>
-      <input type="text" role="searchbox" inputmode="search" id="query" autofocus autocomplete="off" aria-label="Search courses, topics, and lectures" placeholder="Search courses, topics, and lectures">
+      <input type="text" role="searchbox" inputmode="search" id="query" autofocus autocomplete="off" maxlength="140" aria-label="Search courses, topics, lessons and exercises" placeholder="Search topics or try “ch 4 p12”">
       <button aria-label="Close" type="button" data-close><svg class="icon" aria-hidden="true"><use href="#cross"/></svg></button>
     </div>
     <div id="results"></div>

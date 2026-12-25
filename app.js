@@ -201,6 +201,7 @@ for (const link of all('.card-link, .resource')) {
   }
 }
 APStudy.init();
+Fundamentals.init();
 updateButtons();
 
 function itemLink(item, className) {
@@ -225,6 +226,15 @@ function renderBookmarks() {
   }
   $('#saved').replaceChildren(...rows);
   updateButtons();
+  // Exercise titles live in the local chapter files. Keep the list usable while they open.
+  Fundamentals.bookmarkTitles(saved).then(()=>{
+    for (const button of all('#saved [data-save]')) {
+      const item=items.get(button.dataset.save);
+      if(!item?.exercise)continue;
+      button.closest('.row').querySelector('strong').textContent=item.title;
+      button.setAttribute('aria-label','Bookmark '+item.title);
+    }
+  });
 }
 
 const menu = $('.menu-trigger');
@@ -266,6 +276,7 @@ function navigate(focusPage) {
   $('.sky').classList.toggle('dim', page.id !== 'home');
   if (focusPage) $('#main').focus({preventScroll: true});
   window.scrollTo(0, 0);
+  Fundamentals.navigate(page.id === 'fundamentals', topic, path[0]);
   if (page.id === 'fundamentals' && topic) {
     const summary = all('summary').find(element => element.dataset.key === topic);
     if (summary) {
@@ -277,6 +288,8 @@ function navigate(focusPage) {
 }
 window.addEventListener('hashchange', () => navigate(true));
 document.addEventListener('click', event => {
+  // A lesson outline already moved the focus and updated the hash in place.
+  if (event.defaultPrevented) return;
   const link = event.target.closest('a');
   if (link?.hash && link.hash === location.hash && !event.metaKey && !event.ctrlKey) {
     event.preventDefault();
@@ -294,7 +307,7 @@ function search() {
   const terms = normalize(query.value).split(' ');
   const matches = [...items.values()].filter(item => {
     if (!terms[0]) return item.group === 'Section';
-    if (item.bankQuestion) return false;
+    if (item.bankQuestion || item.exercise) return false;
     const content = item.terms ??= normalize([item.title, item.group, item.keywords].join(' '));
     return terms.every(term => content.includes(term));
   });
@@ -304,6 +317,19 @@ function search() {
     return terms.filter(term => title.includes(term)).length;
   }
   matches.sort((a, b) => titleMatch(b) - titleMatch(a));
+  const text=query.value.trim();
+  const reference=Fundamentals.quickLink(text);
+  if(reference && matches[0]!==reference) {
+    const old=matches.indexOf(reference);
+    if(old!==-1)matches.splice(old,1);
+    matches.unshift(reference);
+  }
+  if(text.length>=2 && !reference) {
+    const browse={title:'Search both volumes for “'+text+'”',theme:'fundamentals',
+      url:Fundamentals.resultsUrl(text),group:'Fundamentals · Lessons and exercises'};
+    const pos=location.hash.startsWith('#fundamentals')?1:4;
+    matches.splice(pos,0,browse);
+  }
   results.replaceChildren(...matches.map(item => itemLink(item, 'result')));
   $('#result-count').textContent = `${matches.length} results`;
   if (!matches.length) {
@@ -346,7 +372,11 @@ results.addEventListener('click', event => {
   finder.close();
 });
 finder.addEventListener('keydown', event => {
-  if (event.key === 'Enter' && event.target === query) results.querySelector('a')?.click();
+  if (event.key === 'Enter' && event.target === query && !event.isComposing) {
+    event.preventDefault();
+    results.querySelector('a')?.click();
+    return;
+  }
   if (!['ArrowUp', 'ArrowDown'].includes(event.key)) return;
   event.preventDefault();
   const choices = [query, ...all('#results a')];

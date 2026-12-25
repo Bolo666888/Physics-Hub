@@ -1,0 +1,90 @@
+// Cross-check the lesson outline and the two orders of practice.
+'use strict';
+const assert=require('node:assert/strict');
+const fs=require('node:fs');
+const path=require('node:path');
+const {pathToFileURL}=require('node:url');
+const {chromium}=require('playwright');
+const base=process.env.PHYSICS_URL||pathToFileURL(path.resolve('index.html')).href;
+const mac='/Applications/Google Chrome.app/Contents/MacOS/Google Chrome';
+(async()=>{
+  const browser=await chromium.launch({executablePath:process.env.CHROME_PATH||(fs.existsSync(mac)?mac:undefined)});
+  try{
+    for(const width of [320,740,941,1280]) {
+      const page=await browser.newPage({viewport:{width,height:740}});
+      page.setDefaultTimeout(5500);
+      const errors=[];
+      page.on('pageerror',e=>errors.push(e.message));
+      await page.goto(base+'#fundamentals/2/l4');
+      const exercise=async(id,focused=true)=>{
+        await page.waitForFunction(id=>document.querySelector('.fo-numbers [aria-current]')?.dataset.num===id,id);
+        assert.equal(await page.locator('#fo-reveal').getAttribute('aria-expanded'),'false');
+        assert.equal(await page.locator('#fo-solution').textContent(),'');
+        assert.equal(await page.locator('.fo-scope select').inputValue(),focused?'lesson':'chapter');
+        assert.equal(await page.locator('.fo-answer').count(),0);
+      };
+      const browse=async()=>{
+        if(width<=940 && await page.locator('.fo-open').getAttribute('aria-expanded')==='false')await page.click('.fo-open');
+      };
+      await page.waitForSelector('.fo-outline');
+      const count=await page.locator('.fo-prose > h2').count();
+      assert.equal(await page.locator('.fo-outline a').count(),count);
+      await page.click('.fo-outline summary');
+      const section=page.locator('.fo-outline a').nth(1);
+      const heading=await section.textContent();
+      await section.click();
+      assert.equal(await page.evaluate(()=>document.activeElement.textContent),heading);
+      assert(page.url().endsWith('?at=2'));
+      await page.reload();
+      await page.waitForSelector('.fo-prose h2:focus');
+      assert.equal(await page.evaluate(()=>document.activeElement.textContent),heading);
+      await page.click('[data-at="practice"]');
+      assert.equal(await page.evaluate(()=>document.activeElement.textContent),'Practice this lesson');
+      const related=await page.locator('.fo-practice-group a').count();
+      assert(related>10);
+      await page.click('.fo-next-practice');
+      await exercise('c4.1');
+      assert.equal(await page.locator('.fo-numbers a').count(),related);
+      assert.equal(await page.locator('.fo-done progress').getAttribute('max'),String(related));
+      await page.click('#fo-reveal');
+      await page.click('#fo-mark');
+      assert.equal(await page.locator('.fo-done progress').getAttribute('value'),'1');
+      await page.click('.fo-pager > a:last-child');
+      await exercise('s4.1');
+      await page.click('.fo-pager > a:last-child');
+      await exercise('q6');
+      await page.click('.fo-pager > a:last-child');
+      await exercise('q8');
+      await page.click('#fo-reveal');
+      await page.click('.fo-review');
+      await page.waitForSelector('.fo-practice');
+      assert.equal(await page.locator('.fo-next-practice').getAttribute('href'),'#fundamentals/2/s4.1?set=lesson');
+      assert.equal(await page.locator('.fo-practice-group .fo-checked').count(),1);
+      await page.click('.fo-return');
+      await exercise('q8');
+      await page.click('#fo-reveal');
+      await browse();
+      await page.selectOption('.fo-scope select','chapter');
+      assert.equal(await page.locator('.fo-answer').count(),1);
+      assert(page.url().endsWith('/q8'));
+      assert.equal(await page.locator('.fo-numbers a').count(),132);
+      await page.click('.fo-pager > a:last-child');
+      await exercise('q9',false);
+      await browse();
+      await page.selectOption('.fo-scope select','lesson');
+      assert(page.url().endsWith('q9?set=lesson'));
+      await page.goto(base+'#fundamentals');
+      await page.click('.fo-resume');
+      await exercise('q9');
+      await page.goto(base+'#fundamentals/44/p51');
+      await exercise('p51',false);
+      await page.click('#fo-reveal');
+      await page.click('.fo-collapse');
+      assert.equal(await page.evaluate(()=>document.activeElement.id),'fo-reveal');
+      await exercise('p51',false);
+      assert.deepEqual(errors,[]);
+      console.log(width,'outline, lesson practice, completion, review and collapse passed');
+      await page.close();
+    }
+  }finally{await browser.close();}
+})().catch(e=>{console.error(e);process.exitCode=1;});
