@@ -53,12 +53,12 @@ Feynman.add('1-49', 'lessons', [
     "major": true
    },
    {
-    "body": "<p><b>Problem.</b> A <i>0.750 m</i> string supports waves at <i>120 m s<sup>−1</sup></i>. Find its first four natural frequencies.</p><p><b>Solution.</b></p><span class=\"fl-display\">f_1=\\frac{120}{2(0.750)}=80.0\\ \\mathrm{Hz}</span><p>Thus <i>f<sub>2</sub>=160 Hz</i>, <i>f<sub>3</sub>=240 Hz</i>, and <i>f<sub>4</sub>=320 Hz</i>.</p><p><b>Check.</b> Doubling length at fixed speed would halve every frequency.</p>",
+    "body": "<p><b>Problem.</b> A <span class=\"fl-inline\">0.750\\,\\mathrm m</span> string fixed at both ends supports waves at <span class=\"fl-inline\">120\\,\\mathrm{m/s}</span>. Find its first four natural frequencies.</p><p><b>Solution.</b> Both endpoints are displacement nodes. For the fundamental, the distance between them is half a wavelength, giving <span class=\"fl-inline\">\\lambda_1=2L</span>. Divide wave speed by that wavelength.</p><span class=\"fl-display\">f_1=\\frac{120}{2(0.750)}=80.0\\ \\mathrm{Hz}</span><p>Mode <span class=\"fl-inline\">n</span> fits <span class=\"fl-inline\">n</span> half-wavelengths, so <span class=\"fl-inline\">f_n=n f_1</span>. The next three frequencies are <span class=\"fl-inline\">160</span>, <span class=\"fl-inline\">240</span> and <span class=\"fl-inline\">320\\,\\mathrm{Hz}</span>. Doubling the length at fixed wave speed would halve all four.</p>",
     "heading": "Worked Example 4 - String spectrum",
     "kind": "example"
    },
    {
-    "body": "<p><b>Problem.</b> A string with <i>μ=4.00×10<sup>−3</sup> kg m<sup>−1</sup></i> and <i>L=1.20 m</i> has fundamental <i>50.0 Hz</i>. Find wave speed and tension.</p><p><b>Solution.</b> From <i>f<sub>1</sub>=c/(2L)</i>,</p><span class=\"fl-display\">c=2Lf_1=120\\ \\mathrm{m\\,s^{-1}}</span><p>Then</p><span class=\"fl-display\">T=\\mu  c^2=(4.00\\times10^{-3})(120)^2=57.6\\ \\mathrm N</span><p><b>Check.</b> Tension has units <i>(kg m<sup>−1</sup>)(m<sup>2</sup> s<sup>−2</sup>)=N</i>.</p>",
+    "body": "<p><b>Problem.</b> A string with <i>μ=4.00×10<sup>−3</sup> kg m<sup>−1</sup></i> and <i>L=1.20 m</i> has fundamental <i>50.0 Hz</i>. Find wave speed and tension.</p><p><b>Solution.</b> The fundamental of the fixed string has wavelength <span class=\"fl-inline\">2L</span>. Multiplying by the measured frequency gives the speed without yet using the string’s mass per length.</p><span class=\"fl-display\">c=2Lf_1=120\\ \\mathrm{m\\,s^{-1}}</span><p>For a taut string <span class=\"fl-inline\">c=\\sqrt{T/\\mu}</span>. Square both sides and multiply by <span class=\"fl-inline\">\\mu</span> to recover the tension.</p><span class=\"fl-display\">T=\\mu  c^2=(4.00\\times10^{-3})(120)^2=57.6\\ \\mathrm N</span><p>Mass per length times squared speed has units <span class=\"fl-inline\">\\mathrm{kg\\,m/s^2}</span>, as required for a tension.</p>",
     "heading": "Worked Example 5 - Tension from a measured mode",
     "kind": "example"
    },
@@ -68,7 +68,7 @@ Feynman.add('1-49', 'lessons', [
     "major": true
    },
    {
-    "body": "<p><b>Problem.</b> A fixed string shows three interior nodes. Identify <i>n</i>, the wavelength, and the frequency in terms of <i>L</i> and <i>c</i>.</p><p><b>Solution.</b> Since interior nodes number <i>n-1</i>, <i>n=4</i>. Therefore</p><span class=\"fl-display\">\\lambda _4=\\frac{2L}4=\\frac L2,\\quad  f_4=\\frac{4c}{2L}=\\frac{2c}L</span><p>There are four loops.</p>",
+    "body": "<p><b>Problem.</b> A fixed string shows three interior nodes. Identify <i>n</i>, the wavelength, and the frequency in terms of <i>L</i> and <i>c</i>.</p><p><b>Solution.</b> Count both fixed ends as nodes. The three interior nodes bring the total to five, which creates four intervals. Each interval is a half-wavelength, so there are four loops and <span class=\"fl-inline\">n=4</span>.</p><span class=\"fl-display\">\\lambda _4=\\frac{2L}4=\\frac L2,\\quad  f_4=\\frac{4c}{2L}=\\frac{2c}L</span><p>As a check, the string contains two full wavelengths. At a fixed speed the frequency is four times the fundamental <span class=\"fl-inline\">c/(2L)</span>.</p>",
     "heading": "Worked Example 6 - Identifying a mode",
     "kind": "example"
    },
@@ -84,7 +84,7 @@ Feynman.add('1-49', 'lessons', [
     "major": true
    },
    {
-    "body": "<p><b>Problem.</b> At <i>t=0</i>, a string has <i>y(x,0)=asin(π x/L)+bsin(3π x/L)</i> and zero velocity. Write its subsequent motion.</p><p><b>Solution.</b></p><span class=\"fl-display\">y(x,t)=a\\sin \\left(\\frac{\\pi x}L\\right)\\cos (\\omega _1t)+b\\sin \\left(\\frac{3\\pi x}L\\right)\\cos (\\omega _3t)</span><p>where <i>ω<sub>3</sub>=3ω<sub>1</sub></i>. Zero initial velocity selects cosine time factors.</p><p><b>Check.</b> At <i>t=0</i>, both cosines equal one and reproduce the specified shape.</p>",
+    "body": "<p><b>Problem.</b> A string with fixed ends starts at rest with <span class=\"fl-inline\">y(x,0)=a\\sin(\\pi x/L)+b\\sin(3\\pi x/L)</span>. Find the displacement at later times.</p><p><b>Solution.</b> The initial profile is already a sum of modes 1 and 3. Each mode evolves independently. Its time factor must start at one with zero derivative to reproduce the given displacement and velocity, so use a cosine for each.</p><span class=\"fl-display\">y(x,t)=a\\sin \\left(\\frac{\\pi x}L\\right)\\cos (\\omega _1t)+b\\sin \\left(\\frac{3\\pi x}L\\right)\\cos (\\omega _3t)</span><p>Here <span class=\"fl-inline\">\\omega_1=\\pi c/L</span> and <span class=\"fl-inline\">\\omega_3=3\\omega_1</span>. Setting <span class=\"fl-inline\">t=0</span> recovers the given shape. At one quarter of the fundamental period both cosine factors vanish, so the string is momentarily straight even though it is moving.</p>",
     "heading": "Worked Example 7 - A two-mode initial shape",
     "kind": "example"
    },
@@ -438,7 +438,7 @@ Feynman.add('1-49', 'lessons', [
     "major": true
    },
    {
-    "body": "<p><b>Problem.</b> String tension is increased from <i>40 N</i> to <i>90 N</i> with length and density fixed. Predict the fundamental-frequency ratio.</p><p><b>Solution.</b></p><span class=\"fl-display\">\\frac{f'_1}{f_1}=\\sqrt{\\frac{90}{40}}=1.50</span><p>Every ideal mode frequency scales by the same factor, while normalized mode shapes remain unchanged.</p>",
+    "body": "<p><b>Problem.</b> String tension is increased from <i>40 N</i> to <i>90 N</i> with length and density fixed. Predict the fundamental-frequency ratio.</p><p><b>Solution.</b> Combine <span class=\"fl-inline\">f_1=c/(2L)</span> with <span class=\"fl-inline\">c=\\sqrt{T/\\mu}</span>. When <span class=\"fl-inline\">L</span> and <span class=\"fl-inline\">\\mu</span> stay fixed, the frequency ratio depends only on the square root of the tension ratio.</p><span class=\"fl-display\">\\frac{f'_1}{f_1}=\\sqrt{\\frac{90}{40}}=1.50</span><p>Every ideal mode frequency increases by fifty percent. The positions of the nodes for each particular mode are unchanged because both ends remain fixed at the same separation.</p>",
     "heading": "Worked Example 28 - Tension scaling test",
     "kind": "example"
    },
