@@ -300,6 +300,12 @@ Feynman.add('1-20', 'lessons', [
     "heading": "Concept check 7",
     "kind": "check",
     "answer": "<p><b>Answer:</b> No. It makes inertial <b><i>L</i></b> constant. For an asymmetric body, body-frame <b><i>ω</i></b> components can evolve while <b><i>L</i></b> stays fixed.</p>"
+   },
+   {
+    "heading": "Self-check - Constant angular momentum magnitude, changing energy",
+    "kind": "check",
+    "body": "<p>A rigid rotor about a fixed point has principal moments <span class=\"fl-inline\">(2,3,4)\\ \\mathrm{kg\\,m^2}</span>. In those axes, at one instant <span class=\"fl-inline\">\\boldsymbol\\omega=(1,1,0)\\ \\mathrm{rad/s}</span> and <span class=\"fl-inline\">\\boldsymbol\\tau=(3,-2,0)\\ \\mathrm{N\\,m}</span>. Does the torque change <span class=\"fl-inline\">|\\mathbf L|</span> at that instant? Does it change the rotational kinetic energy?</p>",
+    "answer": "<p>Apply the inertia tensor component by component to get <span class=\"fl-inline\">\\mathbf L=(2,3,0)\\ \\mathrm{kg\\,m^2/s}</span>. The two dot products answer different questions.</p><span class=\"fl-display\">\\mathbf L\\cdot\\boldsymbol\\tau=2(3)+3(-2)=0,</span><span class=\"fl-display\">\\dot K=\\boldsymbol\\omega\\cdot\\boldsymbol\\tau=(3-2)\\,\\mathrm W=1\\ \\mathrm W.</span><p>The first result makes <span class=\"fl-inline\">d|\\mathbf L|^2/dt=0</span>. The second shows that the rotor is gaining energy. Unequal principal moments have tilted <span class=\"fl-inline\">\\mathbf L</span> away from <span class=\"fl-inline\">\\boldsymbol\\omega</span>, so a torque perpendicular to one can have a component along the other.</p>"
    }
   ]
  },
