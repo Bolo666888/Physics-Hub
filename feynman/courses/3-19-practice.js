@@ -660,25 +660,29 @@ Feynman.add('3-19', 'practice', {
    "id": "FRQ-09",
    "page": 16,
    "title": "General recurrence and quantum-number restrictions",
-   "prompt": "<p>For arbitrary <i>l</i>, the reduced radial series obeys <i>a<sub>k+1</sub>=2(α k-1)a<sub>k</sub>/[k(k+1)-l(l+1)]</i>.</p><p><b>(a) (3 points)</b> Use the denominator structure and regularity to identify the first allowed nonzero coefficient.</p><p><b>(b) (3 points)</b> Use large-radius normalizability to identify the last allowed coefficient and the energy.</p><p><b>(c) (3 points)</b> Derive the permitted ranges of <i>n,l,m</i> and apply them to <i>n=3</i>.</p><p><b>(d) (3 points)</b> Explain which conclusions are special to a pure Coulomb potential and which hold for a general central potential.</p>"
+   "prompt": "<p>Write the reduced radial function as <span class=\"fl-inline\">u=e^{-\\alpha\\rho}\\sum_k a_k\\rho^k</span>. For orbital label <span class=\"fl-inline\">\\ell</span> the recursion is <span class=\"fl-inline\">[k(k+1)-\\ell(\\ell+1)]a_{k+1}=2(\\alpha k-1)a_k</span>.</p><p><b>(a) (3 points)</b> Find the first free coefficient using regularity and the vanishing factor on the left.</p><p><b>(b) (3 points)</b> Determine the last coefficient and the energy from the large-radius behavior.</p><p><b>(c) (3 points)</b> Give the allowed ranges of <span class=\"fl-inline\">n,\\ell,m</span> and apply them to <span class=\"fl-inline\">n=3</span>.</p><p><b>(d) (3 points)</b> Which results depend on the Coulomb form and which apply to other central potentials?</p>",
+   "section": "4"
   },
   {
    "id": "FRQ-10",
    "page": 16,
    "title": "Degeneracy and state counting",
-   "prompt": "<p>An ideal hydrogen atom is prepared in the <i>n=4</i> energy manifold, with external fields, spin-orbit effects, and radiative corrections ignored.</p><p><b>(a) (3 points)</b> Count the spatial states by summing magnetic multiplicities.</p><p><b>(b) (3 points)</b> Include electron spin and distinguish state count from electron capacity in a many-electron shell.</p><p><b>(c) (3 points)</b> Construct one real orbital as a coherent combination of degenerate m-states and explain why it remains stationary.</p><p><b>(d) (3 points)</b> List three perturbations that can split the degeneracy and state which labels each may distinguish.</p>"
+   "prompt": "<p>An ideal hydrogen atom is prepared in the <i>n=4</i> energy manifold, with external fields, spin-orbit effects, and radiative corrections ignored.</p><p><b>(a) (3 points)</b> Count the spatial states by summing magnetic multiplicities.</p><p><b>(b) (3 points)</b> Include electron spin and distinguish state count from electron capacity in a many-electron shell.</p><p><b>(c) (3 points)</b> Construct one real orbital as a coherent combination of degenerate m-states and explain why it remains stationary.</p><p><b>(d) (3 points)</b> List three perturbations that can split the degeneracy and state which labels each may distinguish.</p>",
+   "section": "4"
   },
   {
    "id": "FRQ-11",
    "page": 16,
    "title": "Orbital gallery and node audit",
-   "prompt": "<p>Compare the hydrogen orbitals <i>3s</i>, <i>3p</i>, <i>3d</i>, and a real <i>2p<sub>x</sub></i> using radial behavior, angular nodes, and phase.</p><p><b>(a) (3 points)</b> Give the radial-node count and leading small-radius power for each <i>n=3</i> orbital.</p><p><b>(b) (3 points)</b> Describe how angular and radial nodes appear in a signed orbital drawing and in a probability plot.</p><p><b>(c) (3 points)</b> Explain precisely why <i>2p<sub>x</sub></i> has no definite <i>L<sub>z</sub></i> even though it has definite <i>L<sup>2</sup></i>.</p><p><b>(d) (3 points)</b> Rank the three <i>n=3</i> l-families by sensitivity to a short-range central perturbation and justify the ranking.</p>"
+   "prompt": "<p>Compare the hydrogen orbitals <i>3s</i>, <i>3p</i>, <i>3d</i>, and a real <i>2p<sub>x</sub></i> using radial behavior, angular nodes, and phase.</p><p><b>(a) (3 points)</b> Give the radial-node count and leading small-radius power for each <i>n=3</i> orbital.</p><p><b>(b) (3 points)</b> Describe how angular and radial nodes appear in a signed orbital drawing and in a probability plot.</p><p><b>(c) (3 points)</b> Explain precisely why <i>2p<sub>x</sub></i> has no definite <i>L<sub>z</sub></i> even though it has definite <i>L<sup>2</sup></i>.</p><p><b>(d) (3 points)</b> Rank the three <i>n=3</i> l-families by sensitivity to a short-range central perturbation and justify the ranking.</p>",
+   "section": "5"
   },
   {
    "id": "FRQ-12",
    "page": 17,
    "title": "Helium and the failure of exact separation",
-   "prompt": "<p>Two electrons interact with a charge-<i>+2e</i> nucleus. The nucleus is fixed, but electron-electron repulsion is retained.</p><p><b>(a) (3 points)</b> Write the complete nonrelativistic spatial Hamiltonian and identify the coupling term.</p><p><b>(b) (3 points)</b> Explain why a product of two independent hydrogenic orbitals is not an exact eigenfunction.</p><p><b>(c) (3 points)</b> Show how opposite spins permit the approximate <i>1s<sup>2</sup></i> ground configuration without violating exclusion.</p><p><b>(d) (3 points)</b> Describe what the central-field approximation changes and one correlation effect it misses.</p>"
+   "prompt": "<p>Two electrons interact with a charge-<i>+2e</i> nucleus. The nucleus is fixed, but electron-electron repulsion is retained.</p><p><b>(a) (3 points)</b> Write the complete nonrelativistic spatial Hamiltonian and identify the coupling term.</p><p><b>(b) (3 points)</b> Explain why a product of two independent hydrogenic orbitals is not an exact eigenfunction.</p><p><b>(c) (3 points)</b> Show how opposite spins permit the approximate <i>1s<sup>2</sup></i> ground configuration without violating exclusion.</p><p><b>(d) (3 points)</b> Describe what the central-field approximation changes and one correlation effect it misses.</p>",
+   "section": "6"
   },
   {
    "id": "FRQ-13",
