@@ -63,24 +63,26 @@ Feynman.add('3-08', 'practice', {
   {
    "id": "MCQ-06",
    "page": 5,
-   "prompt": "<p>What property must a basis-change matrix have to preserve every inner product?</p>",
+   "prompt": "<p>Which condition on a square complex-linear change of orthonormal coordinates guarantees that it preserves every inner product?</p>",
    "choices": [
     "It must be unitary.",
     "It must have only positive entries.",
     "It must be diagonal in the old basis.",
     "Its entries must sum to one."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-07",
    "page": 5,
-   "prompt": "<p>A two-state and a three-state system are combined. What is the joint dimension?</p>",
+   "prompt": "<p>A two-state and a three-state system are combined with all joint alternatives allowed. What is the dimension of their joint space?</p>",
    "choices": [
     "Five.",
     "Six.",
     "Three.",
     "Two unless the systems interact."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-08",
@@ -91,7 +93,8 @@ Feynman.add('3-08', 'practice', {
     "No single basis; usefulness depends on the Hamiltonian and question.",
     "Only energy.",
     "Only the detector's classical pointer coordinates at all times."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-09",
@@ -101,8 +104,9 @@ Feynman.add('3-08', 'practice', {
     "Leakage into additional internal, continuum, or high-energy states.",
     "Only an irrelevant global phase.",
     "The complex conjugate of every retained state.",
-    "Unitarity within every enlarged physical situation automatically."
-   ]
+    "Probability conservation in the full closed system, even if no omitted state is populated."
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-10",
@@ -113,7 +117,8 @@ Feynman.add('3-08', 'practice', {
     "<i>U(t<sub>3</sub>,t<sub>1</sub>)=U(t<sub>3</sub>,t<sub>2</sub>)+U(t<sub>2</sub>,t<sub>1</sub>)</i>",
     "<i>U(t<sub>3</sub>,t<sub>1</sub>)=U(t<sub>3</sub>,t<sub>2</sub>)U(t<sub>2</sub>,t<sub>1</sub>)</i>",
     "<i>U(t<sub>3</sub>,t<sub>1</sub>)=|U(t<sub>3</sub>,t<sub>2</sub>)|<sup>2</sup></i>"
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-11",
@@ -352,18 +357,20 @@ Feynman.add('3-08', 'practice', {
     "<i>A'=A+S</i>.",
     "<i>A'=S</i><sup>†</sup> <i>A S</i>, for the stated coordinate convention.",
     "<i>A'=|S|<sup>2</sup>A</i>."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-32",
    "page": 10,
-   "prompt": "<p>If the joint coefficients cannot factor, what is the state called?</p>",
+   "prompt": "<p>A normalized pure state of two subsystems has joint coefficients <span class=\"fl-inline\">C_{ij}</span> that cannot be written as <span class=\"fl-inline\">a_i b_j</span> in a product basis. How is it classified?</p>",
    "choices": [
     "A classical mixture.",
     "A separable product state.",
     "Entangled.",
     "A state with zero norm."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-33",
@@ -374,7 +381,8 @@ Feynman.add('3-08', 'practice', {
     "The localized basis in every problem.",
     "The position basis even when no position degree is retained.",
     "Any randomly selected incomplete basis."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-34",
@@ -385,7 +393,8 @@ Feynman.add('3-08', 'practice', {
     "Assume the one-object model remains exact above every excitation and ionization threshold.",
     "Treat the ground-state atom as one effective object while monitoring the omitted internal gap.",
     "Delete center-of-mass motion because internal excitation is energetically inaccessible."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-35",
@@ -396,7 +405,8 @@ Feynman.add('3-08', 'practice', {
     "<i>AB</i>, with the first device written leftmost.",
     "<i>A+B</i>, because serial amplitudes add directly.",
     "<i>|B|<sup>2</sup>|A|<sup>2</sup></i>, with each device converted to probabilities first."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-36",

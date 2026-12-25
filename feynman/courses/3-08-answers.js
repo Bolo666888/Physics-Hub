@@ -52,7 +52,7 @@ Feynman.add('3-08', 'answers', {
  "MCQ-06": {
   "answer": "A",
   "page": 4,
-  "why": "<p>Unitary means <i>S</i><sup>†</sup> <i>S=I</i>, which preserves inner products.</p>",
+  "why": "<p>If <span class=\"fl-inline\">S</span> maps coordinate columns to new columns, the transformed inner product is</p><span class=\"fl-display\">(SC)^\\dagger(SD)=C^\\dagger S^\\dagger S D.</span><p>Equality to <span class=\"fl-inline\">C^\\dagger D</span> for all pairs forces <span class=\"fl-inline\">S^\\dagger S=I</span>. For a square complex-linear map this is unitarity.</p>",
   "other": {
    "B": "<p>Positive entries do not ensure orthonormal columns.</p>",
    "C": "<p>Rotations can mix basis states.</p>",
@@ -62,7 +62,7 @@ Feynman.add('3-08', 'answers', {
  "MCQ-07": {
   "answer": "B",
   "page": 5,
-  "why": "<p>Tensor-product dimensions multiply.</p>",
+  "why": "<p>Label a product ket by <span class=\"fl-inline\">(i,j)</span>. Each of the two choices of <span class=\"fl-inline\">i</span> allows three choices of <span class=\"fl-inline\">j</span>, giving <span class=\"fl-inline\">2\\times3=6</span> independent joint basis vectors.</p>",
   "other": {
    "A": "<p>Adding counts omits joint combinations.</p>",
    "C": "<p>This retains only the larger factor.</p>",
@@ -72,7 +72,7 @@ Feynman.add('3-08', 'answers', {
  "MCQ-08": {
   "answer": "B",
   "page": 5,
-  "why": "<p>The formalism permits any complete orthonormal basis.</p>",
+  "why": "<p>A complete orthonormal basis resolves the same state in different coordinates. A localized basis can simplify a preparation and an energy basis can simplify its later evolution. Consistently transforming the detector gives the same probabilities in either description.</p>",
   "other": {
    "A": "<p>Position is useful but not exclusive.</p>",
    "C": "<p>Energy simplifies stationary evolution but not every measurement.</p>",
@@ -82,21 +82,21 @@ Feynman.add('3-08', 'answers', {
  "MCQ-09": {
   "answer": "A",
   "page": 5,
-  "why": "<p>A finite model excludes degrees of freedom that may become accessible.</p>",
+  "why": "<p>Let <span class=\"fl-inline\">P</span> project onto the retained subspace. A normalized evolved state can have</p><span class=\"fl-display\">1-\\langle P\\rangle=\\|(I-P)|\\psi\\rangle\\|^2&gt;0.</span><p>A closed model restricted to <span class=\"fl-inline\">P</span> would miss that population. Couplings, available energy and observation time all matter when deciding which states to retain.</p>",
   "other": {
    "B": "<p>Omitted physics can change populations, not just phase.</p>",
    "C": "<p>Bras are duals, not missing physical states.</p>",
-   "D": "<p>A truncated unitary need not describe leakage outside its subspace.</p>"
+   "D": "<p>An exact closed evolution conserves total norm. Leakage concerns the fraction in the chosen subspace.</p>"
   }
  },
  "MCQ-10": {
   "answer": "C",
   "page": 6,
-  "why": "<p>Operator order follows chronological action on the ket.</p>",
+  "why": "<p>First evolve the initial ket to <span class=\"fl-inline\">t_2</span>, then apply the propagator to <span class=\"fl-inline\">t_3</span>. With <span class=\"fl-inline\">U_{ji}=U(t_j,t_i)</span> this gives</p><span class=\"fl-display\">|\\psi_3\\rangle=U_{32}(U_{21}|\\psi_1\\rangle).</span><p>Since it holds for any input, <span class=\"fl-inline\">U_{31}=U_{32}U_{21}</span>.</p>",
   "other": {
    "A": "<p>Matrix multiplication generally does not commute.</p>",
    "B": "<p>Successive maps compose by multiplication, not addition.</p>",
-   "D": "<p>An absolute square is a probability, not a propagator.</p>"
+   "D": "<p>Taking absolute squares loses relative phases that the second interval can convert into populations.</p>"
   }
  },
  "MCQ-11": {
@@ -302,7 +302,7 @@ Feynman.add('3-08', 'answers', {
  "MCQ-31": {
   "answer": "C",
   "page": 13,
-  "why": "<p>With <i>C'=S</i><sup>†</sup> <i>C</i>, consistency of the expectation value requires <i>A'=S</i><sup>†</sup> <i>AS</i>.</p>",
+  "why": "<p>Substituting <span class=\"fl-inline\">C=SC'</span> in the expectation value gives</p><span class=\"fl-display\">C^\\dagger A C=C'^\\dagger(S^\\dagger A S)C'.</span><p>The expression in parentheses is the matrix in the new basis. Its entries are the old operator evaluated between pairs of new basis vectors.</p>",
   "other": {
    "A": "<p>This is the opposite coordinate convention.</p>",
    "B": "<p>Operators do not transform by addition.</p>",
@@ -312,9 +312,9 @@ Feynman.add('3-08', 'answers', {
  "MCQ-32": {
   "answer": "C",
   "page": 14,
-  "why": "<p>Nonfactorability is the defining pure-state signature of entanglement.</p>",
+  "why": "<p>For a pure product, <span class=\"fl-inline\">C_{ij}=a_i b_j</span> has rank one. For example, the normalized two-qubit coefficient matrix <span class=\"fl-inline\">\\operatorname{diag}(1,1)/\\sqrt2</span> has rank two, so its state is entangled.</p>",
   "other": {
-   "A": "<p>Entanglement is coherent, not a classical mixture.</p>",
+   "A": "<p>A classical mixture needs probabilities over preparations. This question specifies a single pure state.</p>",
    "B": "<p>Nonfactorability rules out a product.</p>",
    "D": "<p>Normalized entangled states have unit norm.</p>"
   }
@@ -322,7 +322,7 @@ Feynman.add('3-08', 'answers', {
  "MCQ-33": {
   "answer": "A",
   "page": 14,
-  "why": "<p>Each energy component then receives only its own phase.</p>",
+  "why": "<p>In the energy basis <span class=\"fl-inline\">H|n\\rangle=E_n|n\\rangle</span>. With time-independent <span class=\"fl-inline\">H</span>, each coefficient evolves separately as <span class=\"fl-inline\">c_n(t)=e^{-iE_nt/\\hbar}c_n(0)</span>, with no coupled equations left to solve.</p>",
   "other": {
    "B": "<p>The energy basis diagonalizes time evolution.</p>",
    "C": "<p>Position is not universally privileged.</p>",
@@ -332,9 +332,9 @@ Feynman.add('3-08', 'answers', {
  "MCQ-34": {
   "answer": "C",
   "page": 14,
-  "why": "<p>Below the first electronic excitation scale, a ground-state-atom subspace can be accurate, but it remains an energy-limited approximation.</p>",
+  "why": "<p>If the collision energy and other couplings are too small to excite the atom appreciably, one can keep a fixed internal ground state and propagate its center-of-mass wave packet. Recheck the approximation near a resonance or when virtual excitation matters.</p>",
   "other": {
-   "A": "<p>A basis should retain the states relevant at the available energy scale rather than unreachable detail by default.</p>",
+   "A": "<p>Resolving the entire continuum can be unnecessary for a low-energy translation problem. Its small virtual effects may still enter effective parameters.</p>",
    "B": "<p>The approximation fails when internal channels become accessible.</p>",
    "D": "<p>Low internal energy does not eliminate translational degrees of freedom.</p>"
   }
@@ -342,7 +342,7 @@ Feynman.add('3-08', 'answers', {
  "MCQ-35": {
   "answer": "A",
   "page": 15,
-  "why": "<p>The rightmost operator acts first: <i>B(A|φ</i>⟩<i>)=(BA)|φ</i>⟩.</p>",
+  "why": "<p>The first device produces <span class=\"fl-inline\">A|\\phi\\rangle</span>. Feeding that output into the second gives <span class=\"fl-inline\">B(A|\\phi\\rangle)=(BA)|\\phi\\rangle</span>. For a concrete check, a phase flip before a superposition is created can have a different effect from one applied afterward.</p>",
   "other": {
    "B": "<p>This order would apply <i>B</i> before <i>A</i>.</p>",
    "C": "<p>Successive linear maps compose by multiplication.</p>",
