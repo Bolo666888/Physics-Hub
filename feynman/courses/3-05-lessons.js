@@ -521,22 +521,22 @@ Feynman.add('3-05', 'lessons', [
     "kind": "example"
    },
    {
-    "body": "<p><b>Problem.</b> Start with a beam filtered to <i>|0<sub>x</sub></i>⟩, then use a <i>z</i> analyzer.</p><p><b>Plan.</b> Use the spin-one basis relation <i>|0<sub>x</sub></i>⟩<i>=(|+<sub>z</sub></i>⟩<i>-|-<sub>z</sub></i>⟩<i>)/√(2)</i> up to phase.</p><p><b>Calculation.</b> The <i>+z</i> and <i>-z</i> outcomes each have probability one half, and <i>0<sub>z</sub></i> has probability zero.</p><p><b>Interpretation.</b> An intermediate filter creates a state with distinctive later statistics.</p><p><b>Check.</b> Probabilities normalize and outer symmetry is expected.</p><p><b>Next step.</b> Adding a relative phase between outer components changes measurements in another basis.</p>",
+    "body": "<p><b>Problem.</b> Send a beam selected in <span class=\"fl-inline\">|0x\\rangle</span> into a <span class=\"fl-inline\">z</span> analyzer. Find the three output probabilities.</p><p><b>Solution.</b> Up to a common phase write <span class=\"fl-inline\">|0x\\rangle=(|{+}z\\rangle-|{-}z\\rangle)/\\sqrt2</span>. Squaring the components in <span class=\"fl-inline\">+,0,-</span> order gives</p><span class=\"fl-display\">(P_+,P_0,P_-)=(1/2,0,1/2).</span><p><b>Extension.</b> Insert <span class=\"fl-inline\">e^{i\\delta}</span> on the negative component. The <span class=\"fl-inline\">z</span> fractions stay fixed, but projection back onto <span class=\"fl-inline\">|0x\\rangle</span> gives <span class=\"fl-inline\">|(1+e^{i\\delta})/2|^2=\\cos^2(\\delta/2)</span>. A phase of <span class=\"fl-inline\">\\pi</span> closes that return channel.</p>",
     "heading": "Worked Example 5 - Select zero along x then analyze z",
     "kind": "example"
    },
    {
-    "body": "<p><b>Problem.</b> A <i>+z</i> state is split into all three <i>x</i> components and perfectly recombined with the inverse device.</p><p><b>Plan.</b> Insert the complete <i>x</i> basis coherently.</p><p><b>Calculation.</b> <i>Σ<sub>m</sub>|m<sub>x</sub></i>⟩⟨ <i>m<sub>x</sub>|+<sub>z</sub></i>⟩<i>=|+<sub>z</sub></i>⟩, so a final <i>z</i> analyzer returns <i>+z</i> with certainty.</p><p><b>Interpretation.</b> Splitting is not automatically measurement if no record remains and coherence is restored.</p><p><b>Check.</b> The completeness relation equals identity.</p><p><b>Next step.</b> Blocking or dephasing one channel spoils restoration.</p>",
+    "body": "<p><b>Problem.</b> Split <span class=\"fl-inline\">|{+}z\\rangle</span> into the three <span class=\"fl-inline\">x</span> components and recombine with the inverse device. How often does a final <span class=\"fl-inline\">z</span> test return the input?</p><p><b>Solution.</b> With all channels coherent and correctly phased, inserting the <span class=\"fl-inline\">x</span> channels is a resolution of the identity.</p><span class=\"fl-display\">\\sum_m|mx\\rangle\\langle mx|{+}z\\rangle=|{+}z\\rangle.</span><p>The return probability is one. The three return amplitudes are the squared overlaps <span class=\"fl-inline\">1/4,1/2,1/4</span>.</p><p><b>Extension.</b> Blocking <span class=\"fl-inline\">0x</span> leaves return amplitude <span class=\"fl-inline\">1/4+1/4=1/2</span>. Thus <span class=\"fl-inline\">1/4</span> of the original beam returns. Only half the input survives the block, so the return probability among survivors is <span class=\"fl-inline\">1/2</span>.</p>",
     "heading": "Worked Example 6 - Coherent completeness restoration",
     "kind": "example"
    },
    {
-    "body": "<p><b>Problem.</b> Normalize components proportional to <i>(1,i,2)</i> in the <i>z</i> basis.</p><p><b>Plan.</b> Sum squared magnitudes.</p><p><b>Calculation.</b> The norm squared is <i>1+1+4=6</i>, so components are <i>(1,i,2)/√(6)</i> and <i>z</i>-probabilities are <i>1/6,1/6,2/3</i>.</p><p><b>Interpretation.</b> The phase of the middle component is invisible in direct <i>z</i> measurement but matters after mixing.</p><p><b>Check.</b> Probabilities sum to one.</p><p><b>Next step.</b> Multiply all components by a common phase and verify invariance.</p>",
+    "body": "<p><b>Problem.</b> Normalize the column <span class=\"fl-inline\">(1,i,2)^{\\mathsf T}</span> in the ordered <span class=\"fl-inline\">z</span> basis and find the channel probabilities.</p><p><b>Solution.</b> The inner product conjugates the first copy of the vector, so <span class=\"fl-inline\">(-i)i=1</span>. The squared norm is <span class=\"fl-inline\">1+1+4=6</span>.</p><span class=\"fl-display\">c=\\frac{1}{\\sqrt6}\\begin{pmatrix}1\\\\i\\\\2\\end{pmatrix},\\qquad (P_+,P_0,P_-)=(1/6,1/6,2/3).</span><p><b>Check.</b> The fractions add to one. Replacing <span class=\"fl-inline\">c</span> by <span class=\"fl-inline\">e^{i\\chi}c</span> preserves the probability of any projection because every amplitude acquires the same factor. A change confined to the middle component can be detected after mixing.</p>",
     "heading": "Worked Example 7 - Normalize a qutrit state",
     "kind": "example"
    },
    {
-    "body": "<p><b>Problem.</b> For the normalized state <i>(1,i,2)/√(6)</i>, find ⟨ <i>S<sub>z</sub></i>⟩.</p><p><b>Plan.</b> Weight eigenvalues <i>+</i>ℏ<i>,0,-</i>ℏ by probabilities.</p><p><b>Calculation.</b> ⟨ <i>S<sub>z</sub></i>⟩<i>=</i>ℏ<i>(1/6)-</i>ℏ<i>(4/6)=-</i>ℏ<i>/2</i>.</p><p><b>Interpretation.</b> The expectation is an ensemble average and is not one of the three possible single-shot outcomes in this case.</p><p><b>Check.</b> It lies between <i>-</i>ℏ and <i>+</i>ℏ.</p><p><b>Next step.</b> Compute variance using ⟨ <i>S<sub>z</sub><sup>2</sup></i>⟩.</p>",
+    "body": "<p><b>Problem.</b> For the state <span class=\"fl-inline\">(1,i,2)^{\\mathsf T}/\\sqrt6</span>, find the mean and variance of <span class=\"fl-inline\">S_z</span>.</p><p><b>Solution.</b> Weight the eigenvalues and their squares by the probabilities <span class=\"fl-inline\">1/6,1/6,4/6</span>.</p><span class=\"fl-display\">\\begin{aligned}\\langle S_z\\rangle&amp;=\\hbar(1/6-4/6)=-\\hbar/2,\\\\\\langle S_z^2\\rangle&amp;=\\hbar^2(1/6+4/6)=5\\hbar^2/6.\\end{aligned}</span><span class=\"fl-display\">(\\Delta S_z)^2=\\langle S_z^2\\rangle-\\langle S_z\\rangle^2=\\tfrac7{12}\\hbar^2.</span><p><b>Check.</b> The negative mean reflects the more heavily occupied <span class=\"fl-inline\">-\\hbar</span> channel. A single measurement still gives one of <span class=\"fl-inline\">+\\hbar,0,-\\hbar</span>.</p>",
     "heading": "Worked Example 8 - Expectation of the z-spin component",
     "kind": "example"
    },
@@ -601,13 +601,13 @@ Feynman.add('3-05', 'lessons', [
     "body": "<p><b>Question.</b> Why can an intermediate analyzer alter a later result?</p>",
     "heading": "Concept Check 3",
     "kind": "check",
-    "answer": "<p><b>Answer.</b> Selection or record creation changes the state; noncommuting analyzer bases do not reveal one fixed set of values.</p>"
+    "answer": "<p><b>Answer.</b> Selecting <span class=\"fl-inline\">0x</span> prepares a new state with equal probabilities for <span class=\"fl-inline\">+z</span> and <span class=\"fl-inline\">-z</span>. Recording all <span class=\"fl-inline\">x</span> channels also destroys their relative coherence in the unsorted beam. Perfect coherent recombination without a record can recover the original state.</p>"
    },
    {
     "body": "<p><b>Question.</b> What is a base state?</p>",
     "heading": "Concept Check 4",
     "kind": "check",
-    "answer": "<p><b>Answer.</b> One member of an orthonormal complete set used to express every state as complex components.</p>"
+    "answer": "<p><b>Answer.</b> A basis state is one member of a complete orthonormal set. Each overlap <span class=\"fl-inline\">c_j=\\langle j|\\psi\\rangle</span> gives the coefficient of <span class=\"fl-inline\">|j\\rangle</span> in the expansion <span class=\"fl-inline\">|\\psi\\rangle=\\sum_j c_j|j\\rangle</span>.</p>"
    },
    {
     "body": "<p><b>Question.</b> Do equal channel intensities fix the state?</p>",
