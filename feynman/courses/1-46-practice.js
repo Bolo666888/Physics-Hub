@@ -618,25 +618,29 @@ Feynman.add('1-46', 'practice', {
    "id": "FRQ-03",
    "page": 14,
    "title": "Two-temperature step ledger",
-   "prompt": "<p><b>(a) (3 points)</b> Write <i>r<sub>+</sub></i> and <i>r<sub>-</sub></i> for temperatures <i>T<sub>1</sub></i>, <i>T<sub>2</sub></i>, barrier <i>ε</i>, torque <i>L</i>, and step <i>θ</i>.</p><p><b>(b) (3 points)</b> List hot heat, cold heat, and work for one completed forward step.</p><p><b>(c) (3 points)</b> Reverse the ledger for a backward step.</p><p><b>(d) (3 points)</b> Derive the inequality for positive forward drift.</p>"
+   "prompt": "<p>An ideal ratchet has vanes at <span class=\"fl-inline\">T_1</span> and pawl at <span class=\"fl-inline\">T_2&lt;T_1</span>. Lifting the pawl costs <span class=\"fl-inline\">\\varepsilon</span> and the positive load torque is <span class=\"fl-inline\">L</span>. Each tooth spans angle <span class=\"fl-inline\">\\theta</span>, and the attempt time is <span class=\"fl-inline\">\\tau</span> in both directions.</p><p><b>(a) (3 points)</b> Write the forward and reverse activated rates.</p><p><b>(b) (3 points)</b> Track the two heat transfers and work of one completed forward event.</p><p><b>(c) (3 points)</b> Reverse those transfers for a backward event.</p><p><b>(d) (3 points)</b> Derive the condition for positive mean drift.</p>",
+   "section": "2"
   },
   {
    "id": "FRQ-04",
    "page": 15,
    "title": "Stall and Carnot limit",
-   "prompt": "<p><b>(a) (3 points)</b> Set the rates equal and derive the stall condition.</p><p><b>(b) (3 points)</b> Solve for <i>L<sub>st</sub>θ</i>.</p><p><b>(c) (3 points)</b> Derive the reversible heat ratio and efficiency.</p><p><b>(d) (3 points)</b> Explain why stall is reversible yet produces zero power.</p>"
+   "prompt": "<p>In the ideal leak-free ratchet, let the forward and backward barriers be <span class=\"fl-inline\">\\varepsilon+L\\theta</span> and <span class=\"fl-inline\">\\varepsilon</span> with a common attempt frequency. The baths have <span class=\"fl-inline\">T_1&gt;T_2&gt;0</span>.</p><p><b>(a) (3 points)</b> Derive the condition for equal rates.</p><p><b>(b) (3 points)</b> Solve for the work per forward step at stall.</p><p><b>(c) (3 points)</b> Find the reversible ratio of cold to hot heat magnitudes and the limiting efficiency.</p><p><b>(d) (3 points)</b> Explain why stall gives zero power despite the finite load.</p>",
+   "section": "2"
   },
   {
    "id": "FRQ-05",
    "page": 15,
    "title": "Numerical ratchet engine",
-   "prompt": "<p><b>(a) (3 points)</b> For <i>T<sub>1</sub>=500 K</i>, <i>T<sub>2</sub>=350 K</i>, and <i>ε=1.40×10<sup>−20</sup> J</i>, find reversible work per step.</p><p><b>(b) (3 points)</b> Find hot heat and cold heat per step.</p><p><b>(c) (3 points)</b> Find efficiency by two routes.</p><p><b>(d) (3 points)</b> Explain the exact reversible power. Then, for a substall operating point with work <i>4.00×10<sup>−21</sup> J</i> per net step and net rate <i>2.0×10<sup>4</sup> s<sup>−1</sup></i>, find the finite power.</p>"
+   "prompt": "<p>In the ideal ratchet take <span class=\"fl-inline\">T_1=500\\,\\mathrm K</span>, <span class=\"fl-inline\">T_2=350\\,\\mathrm K</span> and <span class=\"fl-inline\">\\varepsilon=1.40\\times10^{-20}\\,\\mathrm J</span>.</p><p><b>(a) (3 points)</b> Find the work per forward event at stall.</p><p><b>(b) (3 points)</b> Find the associated hot and cold heat magnitudes per forward event.</p><p><b>(c) (3 points)</b> Calculate the reversible limiting efficiency by two routes.</p><p><b>(d) (3 points)</b> Explain the exact stall power. Then calculate the power below stall for work <span class=\"fl-inline\">4.00\\times10^{-21}\\,\\mathrm J</span> per net step and a net rate of <span class=\"fl-inline\">2.0\\times10^4\\,\\mathrm{s^{-1}}</span>.</p>",
+   "section": "2"
   },
   {
    "id": "FRQ-06",
    "page": 15,
    "title": "Torque-speed response",
-   "prompt": "<p><b>(a) (3 points)</b> Derive the one-temperature expression for <i>ω(L)</i>.</p><p><b>(b) (3 points)</b> Linearize it for <i>|Lθ|&lt;&lt; kT</i>.</p><p><b>(c) (3 points)</b> Interpret the sign for a positive resisting load.</p><p><b>(d) (3 points)</b> Explain the rectifier analogy and why it does not permit equilibrium power generation.</p>"
+   "prompt": "<p>At a common bath temperature <span class=\"fl-inline\">T</span> the ratchet has attempt time <span class=\"fl-inline\">\\tau</span>, pawl barrier <span class=\"fl-inline\">\\varepsilon</span>, resisting torque <span class=\"fl-inline\">L</span> and tooth angle <span class=\"fl-inline\">\\theta</span>.</p><p><b>(a) (3 points)</b> Derive the mean angular velocity <span class=\"fl-inline\">\\omega(L)</span> from the two activated rates.</p><p><b>(b) (3 points)</b> Linearize for <span class=\"fl-inline\">|L\\theta|\\ll k_BT</span>.</p><p><b>(c) (3 points)</b> Interpret the sign for a positive resisting load.</p><p><b>(d) (3 points)</b> Explain the electrical rectifier analogy and why a passive circuit at equilibrium supplies no steady power.</p>",
+   "section": "2"
   },
   {
    "id": "FRQ-07",
