@@ -66,7 +66,7 @@ for (const [index, chapters] of [52, 42, 21].entries()) {
         sections++;
         const example = lesson.groups.some(g => g.kind === 'example' && g.body?.trim());
         const check = lesson.groups.some(g => g.kind === 'check' && g.answer?.trim());
-        if (index === 0 || (index === 1 && chapter <= 21)) {
+        if (index < 2) {
           assert(example, id + ' needs a worked example');
           assert(check, id + ' needs a self-check');
         }

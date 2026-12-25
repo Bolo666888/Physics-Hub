@@ -35,6 +35,17 @@ Feynman.add('2-42', 'lessons', [
    {
     "body": "<p>Mapmaking, geodesy, shells, lensing analogs, computer graphics, and general relativity use metrics and intrinsic tests rather than an imagined external viewpoint.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/2-42T-05-15.webp\" alt=\"Curved Surface · intrinsic measurements reveal curvature without embedding the surface in another space\"></button><figcaption>Plane, sphere, hot-plate metric, and cylinder compare intrinsic measurements with external appearance.</figcaption></figure>",
     "heading": "Applications"
+   },
+   {
+    "body": "<p>Surveyors on a sphere of radius 6000 km mark out a triangular region bounded by the shorter arcs of three great circles. Their interior angles are <span class=\"fl-inline\">75^\\circ</span>, <span class=\"fl-inline\">58^\\circ</span> and <span class=\"fl-inline\">49^\\circ</span>. Find the area using measurements available on the surface.</p><p>The sum is <span class=\"fl-inline\">182^\\circ</span>. The excess over a plane triangle is <span class=\"fl-inline\">2^\\circ</span>, or <span class=\"fl-inline\">\\pi/90</span> radians. On a surface of constant Gaussian curvature <span class=\"fl-inline\">K=1/R^2</span>, the excess in radians is <span class=\"fl-inline\">KA</span> for a triangle with geodesic sides.</p><span class=\"fl-display\">A=R^2\\frac{\\pi}{90}\\simeq1.26\\times10^6\\,\\mathrm{km^2}.</span><p>The unit of area comes entirely from <span class=\"fl-inline\">R^2</span>. The angle sum is dimensionless. Cutting the region in two by a geodesic would split the excess between the two smaller triangles because the additional straight angle cancels one extra subtraction of <span class=\"fl-inline\">\\pi</span>.</p>",
+    "heading": "Worked example - Measuring the area of a country from three angles",
+    "kind": "example"
+   },
+   {
+    "body": "<p>Would the same formula work if one edge followed a circle of latitude away from the equator? Which assumption would need checking?</p>",
+    "heading": "Self-check",
+    "kind": "check",
+    "answer": "<p>A non-equatorial parallel on a sphere curves within the surface. It fails the geodesic condition, so its turning contributes to the angle balance. One must include the integrated geodesic curvature along that edge before inferring area from the measured angles.</p>"
    }
   ]
  },
@@ -74,6 +85,17 @@ Feynman.add('2-42', 'lessons', [
    {
     "body": "<p>Geodesic surveying, numerical relativity, cosmological spatial geometry, and tidal measurements reconstruct curvature from relations among nearby paths and transported directions.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/2-42T-07-12.webp\" alt=\"Intrinsic Curvature · intrinsic measurements reveal curvature without embedding the surface in another space\"></button><figcaption>Small loops and neighboring geodesics reveal directional intrinsic curvature without an embedding.</figcaption></figure>",
     "heading": "Applications"
+   },
+   {
+    "body": "<p>Imagine a three-dimensional space made of a spherical surface and an independent straight direction <span class=\"fl-inline\">z</span>. Moving in <span class=\"fl-inline\">z</span> leaves all distances within the surface unchanged. Two nearby geodesics start on the equator and run north, separated by a small equatorial distance <span class=\"fl-inline\">d</span>. Compare that separation after distance <span class=\"fl-inline\">s</span> with the separation of two copies of a meridian displaced in <span class=\"fl-inline\">z</span>.</p><p>The radius of a latitude circle after travel <span class=\"fl-inline\">s</span> is <span class=\"fl-inline\">R\\cos(s/R)</span>, so the first pair has separation</p><span class=\"fl-display\">d_1(s)\\simeq d\\cos(s/R)\\simeq d\\left(1-\\frac{s^2}{2R^2}\\right).</span><p>The second pair keeps its original <span class=\"fl-inline\">z</span> separation, <span class=\"fl-inline\">d_2(s)=d</span>. The same direction of travel gives different relative accelerations for different directions of separation. One scalar measurement cannot describe all the curvature information in this space.</p>",
+    "heading": "Worked example - Detecting different curvatures in different planes",
+    "kind": "example"
+   },
+   {
+    "body": "<p>Starting with <span class=\"fl-inline\">d=1</span> m in each case, what approximate difference develops after <span class=\"fl-inline\">s=0.10R</span>? What curvature does the unchanged separation indicate in the mixed plane?</p>",
+    "heading": "Self-check",
+    "kind": "check",
+    "answer": "<p>The first pair closes by about <span class=\"fl-inline\">d(0.10)^2/2=0.005</span> m, or 5 mm. The second pair stays 1 m apart. Its zero relative acceleration indicates zero sectional curvature in the plane spanned by the meridian direction and the independent <span class=\"fl-inline\">z</span> direction.</p>"
    }
   ]
  },
@@ -113,6 +135,17 @@ Feynman.add('2-42', 'lessons', [
    {
     "body": "<p>Planetary tides, satellite orbits, gravitational-wave detectors, black-hole exteriors, and cosmology measure consequences of spacetime curvature even where local matter density is negligible.</p>",
     "heading": "Applications"
+   },
+   {
+    "body": "<p>Far outside a spherical mass, release a tiny freely falling sphere of test particles with no initial relative velocity. In the weak-field limit, how can it distort while the local mass density is zero?</p><p>Along a radial separation the inward acceleration <span class=\"fl-inline\">-GM/r^2</span> becomes less negative outward. Differentiating gives a stretching rate per unit separation <span class=\"fl-inline\">2GM/r^3</span>. Across a transverse separation the equal inward arrows point slightly toward each other. Their angular difference is the separation divided by <span class=\"fl-inline\">r</span>, giving <span class=\"fl-inline\">-GM/r^3</span> in each transverse direction.</p><span class=\"fl-display\">\\frac{\\ddot\\ell_i}{\\ell_i}=\\frac{GM}{r^3}\\,(2,-1,-1)_i.</span><p>The three fractional accelerations sum to zero. Initially the cloud stretches radially and narrows sideways with no second-order change of volume. This measurable distortion is compatible with the vacuum field equation.</p>",
+    "heading": "Worked example - A small cloud falling through empty space",
+    "kind": "example"
+   },
+   {
+    "body": "<p>In the same weak-field model, what would the initial trace of these three fractional accelerations be inside matter of uniform density <span class=\"fl-inline\">\\rho</span>?</p>",
+    "heading": "Self-check",
+    "kind": "check",
+    "answer": "<p>The trace is the divergence of acceleration. Since <span class=\"fl-inline\">\\mathbf g=-\\nabla\\Phi</span> and <span class=\"fl-inline\">\\nabla^2\\Phi=4\\pi G\\rho</span>, it equals <span class=\"fl-inline\">-4\\pi G\\rho</span>. The negative sign indicates initial volume focusing for a cloud released with no relative velocity.</p>"
    }
   ]
  },
@@ -152,6 +185,17 @@ Feynman.add('2-42', 'lessons', [
    {
     "body": "<p>Particle lifetimes, navigation, GPS, accelerator timing, twin comparisons, causal diagrams, and relativistic simulations all depend on invariant intervals and path-dependent proper time.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/2-42T-10-14.webp\" alt=\"Spacetime Geometry · light cones organize causal spacetime intervals and the geometry of motion\"></button><figcaption>Timelike, null, and spacelike intervals organize worldlines and proper time.</figcaption></figure>",
     "heading": "Applications"
+   },
+   {
+    "body": "<p>In an inertial laboratory two flashes occur 5.0 microseconds apart at points separated by 1200 m along <span class=\"fl-inline\">x</span>. Can one moving clock pass through both events, and what does it read between them? Use <span class=\"fl-inline\">c\\simeq300\\,\\mathrm{m/\\mu s}</span>.</p><p>Traveling between the events requires <span class=\"fl-inline\">v=1200/5=240\\,\\mathrm{m/\\mu s}</span>, or <span class=\"fl-inline\">0.80c</span>. This is possible because <span class=\"fl-inline\">c\\Delta t=1500</span> m exceeds the spatial separation. The spacetime interval determines the time measured by the inertial clock.</p><span class=\"fl-display\">\\begin{aligned}(c\\Delta\\tau)^2&amp;=(1500\\,\\mathrm m)^2-(1200\\,\\mathrm m)^2,\\\\c\\Delta\\tau&amp;=900\\,\\mathrm m.\\end{aligned}</span><p>Its reading advances by 3.0 microseconds. In its rest frame both flashes occur at its position, so this time can be read from the same clock without synchronizing two separated instruments.</p>",
+    "heading": "Worked example - Reconstructing the frame in which two events coincide in space",
+    "kind": "example"
+   },
+   {
+    "body": "<p>Keep the separation of 1200 m but reduce the time gap to 3.0 microseconds. Can an inertial frame now make the events simultaneous?</p>",
+    "heading": "Self-check",
+    "kind": "check",
+    "answer": "<p>Yes. Their separation is spacelike because <span class=\"fl-inline\">c\\Delta t=900</span> m. Setting <span class=\"fl-inline\">\\Delta t'=\\gamma(\\Delta t-v\\Delta x/c^2)</span> to zero gives <span class=\"fl-inline\">v/c=c\\Delta t/\\Delta x=0.75</span>. No physical clock can visit both events because that would require a speed above <span class=\"fl-inline\">c</span>.</p>"
    }
   ]
  },
@@ -191,6 +235,17 @@ Feynman.add('2-42', 'lessons', [
    {
     "body": "<p>Free-fall experiments, inertial navigation, orbiting laboratories, gravitational redshift arguments, and the geometric formulation of gravity all rest on local equivalence.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/2-42T-12-15.webp\" alt=\"Equivalence Elevator · a · locally, uniform acceleration and a uniform gravitational field are equivalent\"></button><figcaption>A small elevator compares supported gravity, acceleration, free fall, and tidal limitations.</figcaption></figure>",
     "heading": "Applications"
+   },
+   {
+    "body": "<p>A small cabin in empty space accelerates upward with acceleration <span class=\"fl-inline\">g</span>. At one instant a light pulse leaves one wall horizontally toward a detector a distance <span class=\"fl-inline\">L</span> across. In the inertial frame momentarily comoving with the cabin, by how much does the pulse miss a detector mounted level with the emitter?</p><p>During the short transit the light travels straight in the inertial frame, while the receiving wall moves up. For <span class=\"fl-inline\">gL/c^2\\ll1</span> the flight time is approximately <span class=\"fl-inline\">L/c</span> and the wall rises by</p><span class=\"fl-display\">\\Delta y\\simeq\\frac{g}{2}\\left(\\frac{L}{c}\\right)^2.</span><p>For <span class=\"fl-inline\">L=30</span> m and <span class=\"fl-inline\">g=9.8\\,\\mathrm{m/s^2}</span> the pulse arrives about <span class=\"fl-inline\">4.9\\times10^{-14}</span> m below the mark. Equivalence predicts the same local result in a supported laboratory in a nearly uniform gravitational field. This argument alone cannot determine the integrated bending along a path past a star.</p>",
+    "heading": "Worked example - A light beam crossing an accelerating cabin",
+    "kind": "example"
+   },
+   {
+    "body": "<p>Release the entire laboratory into free fall just before emission, with zero relative velocity between emitter and detector. Which part of the predicted displacement disappears?</p>",
+    "heading": "Self-check",
+    "kind": "check",
+    "answer": "<p>The common acceleration relative to the supported frame disappears from the local falling description. To leading order the beam strikes the level mark. Residual effects over a finite laboratory can arise from tidal variations, which a single falling frame cannot eliminate everywhere.</p>"
    }
   ]
  },
@@ -230,6 +285,17 @@ Feynman.add('2-42', 'lessons', [
    {
     "body": "<p>Optical-clock height measurements, GPS corrections, atomic interferometry, astrophysical spectral shifts, and precision tests of relativity measure gravitational time dilation.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/2-42T-13-16.webp\" alt=\"Gravitational Clock · lower clock · upper clock · gravitational potential changes proper-time rate and shifts exchanged light\"></button><figcaption>Separated clocks and exchanged light signals show weak-field redshift and blueshift.</figcaption></figure>",
     "heading": "Applications"
+   },
+   {
+    "body": "<p>Compare a clock on the surface of a nonrotating spherical planet of radius <span class=\"fl-inline\">R</span> with one in a circular orbit of radius <span class=\"fl-inline\">r</span>. Work in a weak field. At what orbital radius do they keep time at the same rate relative to a common distant time coordinate?</p><p>A slowly moving clock has rate <span class=\"fl-inline\">1+\\Phi/c^2-v^2/(2c^2)</span> to this order. The surface clock is stationary and has <span class=\"fl-inline\">\\Phi=-GM/R</span>. For the orbit, Newtonian circular balance gives <span class=\"fl-inline\">v^2=GM/r</span>. Combine the potential and speed terms before comparing.</p><span class=\"fl-display\">\\begin{aligned}\\frac{d\\tau_{\\rm orbit}}{dt}&amp;\\simeq1-\\frac{3GM}{2rc^2},\\\\ \\frac{d\\tau_{\\rm surface}}{dt}&amp;\\simeq1-\\frac{GM}{Rc^2}.\\end{aligned}</span><p>Equality requires <span class=\"fl-inline\">r=3R/2</span>, an altitude of <span class=\"fl-inline\">R/2</span>. Below this radius the speed penalty wins. Farther out the greater gravitational potential wins.</p>",
+    "heading": "Worked example - Balancing motion against gravitational clock gain",
+    "kind": "example"
+   },
+   {
+    "body": "<p>A clock hovers at that same radius using thrust. How fast does it run relative to the surface clock to first order?</p>",
+    "heading": "Self-check",
+    "kind": "check",
+    "answer": "<p>The hovering clock has no orbital speed term. Its fractional gain over the surface rate is <span class=\"fl-inline\">GM(1/R-1/r)/c^2=GM/(3Rc^2)</span>. At equal potential the orbiting clock runs more slowly than the hovering one because of its motion.</p>"
    }
   ]
  },
@@ -269,6 +335,17 @@ Feynman.add('2-42', 'lessons', [
    {
     "body": "<p>Orbit precession, light deflection, gravitational waves, black-hole geometry, and relativistic numerical evolution are calculated from metric connection and curvature.</p>",
     "heading": "Applications"
+   },
+   {
+    "body": "<p>Consider a static one-space, one-time metric <span class=\"fl-inline\">ds^2=N(x)^2c^2dt^2-dx^2</span> with <span class=\"fl-inline\">N&gt;0</span>. Neighboring stationary clocks have different rates when <span class=\"fl-inline\">N'\\ne0</span>. Does that alone prove there is spacetime curvature?</p><p>Use <span class=\"fl-inline\">x^0=ct</span>. The only nonzero connection coefficients are <span class=\"fl-inline\">\\Gamma^0{}_{01}=\\Gamma^0{}_{10}=N'/N</span> and <span class=\"fl-inline\">\\Gamma^1{}_{00}=NN'</span>. One curvature component combines a derivative and a product.</p><span class=\"fl-display\">\\begin{aligned}R^1{}_{010}&amp;=(NN')'-(NN')(N'/N)\\\\&amp;=NN''.\\end{aligned}</span><p>For <span class=\"fl-inline\">N=1+gx/c^2</span> the two contributions cancel exactly. In this two-dimensional model the independent curvature component vanishes, even though the stationary clocks run at different rates. This describes a region of flat spacetime in accelerated coordinates.</p>",
+    "heading": "Worked example - Testing a position-dependent clock rate for curvature",
+    "kind": "example"
+   },
+   {
+    "body": "<p>Add <span class=\"fl-inline\">\\alpha x^2</span> to that linear <span class=\"fl-inline\">N</span> and evaluate the same component at the origin. Could a change of coordinates remove all the curvature there?</p>",
+    "heading": "Self-check",
+    "kind": "check",
+    "answer": "<p>At <span class=\"fl-inline\">x=0</span>, <span class=\"fl-inline\">N=1</span> and <span class=\"fl-inline\">N''=2\\alpha</span>, so <span class=\"fl-inline\">R^1{}_{010}=2\\alpha</span> in the convention above. For nonzero <span class=\"fl-inline\">\\alpha</span> the curvature tensor is nonzero. Coordinates can remove the connection at one event while the tidal information survives.</p>"
    }
   ]
  },
@@ -308,6 +385,17 @@ Feynman.add('2-42', 'lessons', [
    {
     "body": "<p>Satellite trajectories, free-fall clocks, gravitational lensing, black-hole accretion, and ray tracing are geodesic initial-value problems.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/2-42T-17-14.webp\" alt=\"Geodesic Curvature · free motion follows a geodesic: locally straight, globally shaped by curvature\"></button><figcaption>Connection guides local geodesics while curvature controls relative motion and cannot be removed over a region.</figcaption></figure>",
     "heading": "Applications"
+   },
+   {
+    "body": "<p>In flat spacetime a clock stays at the origin for 10 years. Another moves away at <span class=\"fl-inline\">0.60c</span> for 5 years of the origin frame, reverses quickly and returns at the same speed. Neglect the brief turnaround. How much proper time does each accumulate?</p><p>The stationary clock follows a single inertial path and reads 10 years. On either moving leg the metric gives <span class=\"fl-inline\">d\\tau=dt\\sqrt{1-v^2/c^2}</span>. The direction change reverses the velocity but leaves its square unchanged.</p><span class=\"fl-display\">\\Delta\\tau_{\\rm trip}=2(5\\,\\mathrm{yr})\\sqrt{1-0.60^2}=8\\,\\mathrm{yr}.</span><p>The difference can be compared locally at the second meeting. In this flat example the unbroken timelike geodesic gives the greatest proper time between the events. The two moving legs cannot both belong to a single inertial frame.</p>",
+    "heading": "Worked example - Comparing two paths between the same meetings",
+    "kind": "example"
+   },
+   {
+    "body": "<p>Instead of reversing at once, let the traveler move out for 4 years, rest at the distant point for 2 years in the original frame, then return over 4 years. What is the new elapsed time?</p>",
+    "heading": "Self-check",
+    "kind": "check",
+    "answer": "<p>The moving portions contribute <span class=\"fl-inline\">8(0.80)=6.4</span> years and the two years at rest contribute two more, totaling 8.4 years. Less time at high speed brings the elapsed time closer to the 10 years of the inertial clock at the origin.</p>"
    }
   ]
  },
@@ -347,6 +435,17 @@ Feynman.add('2-42', 'lessons', [
    {
     "body": "<p>Cosmological expansion, neutron stars, black holes, gravitational waves, precision timing, lensing, and modern relativistic astrophysics are predictions of this coupled geometric theory.</p>",
     "heading": "Applications"
+   },
+   {
+    "body": "<p>Use the weak-field, slow-motion limit of the field equation for a static, nearly pressureless source of uniform density <span class=\"fl-inline\">\\rho</span>. What radial acceleration is predicted at a radius <span class=\"fl-inline\">r</span> inside a sphere? Neglect the cosmological constant.</p><p>The limit gives <span class=\"fl-inline\">\\nabla^2\\Phi=4\\pi G\\rho</span>. Integrate over a concentric ball of radius <span class=\"fl-inline\">r</span>. Spherical symmetry makes the outward derivative constant over its boundary. The divergence theorem then gives</p><span class=\"fl-display\">4\\pi r^2\\frac{d\\Phi}{dr}=4\\pi G\\rho\\frac{4\\pi r^3}{3}.</span><p>Dividing by the area and taking the negative gradient yields <span class=\"fl-inline\">g_r=-4\\pi G\\rho r/3</span>. The acceleration vanishes at the center by symmetry and grows in magnitude linearly outward. At the surface it matches <span class=\"fl-inline\">-GM/R^2</span> with <span class=\"fl-inline\">M=4\\pi\\rho R^3/3</span>.</p>",
+    "heading": "Worked example - Recovering gravity inside a uniform sphere",
+    "kind": "example"
+   },
+   {
+    "body": "<p>If gravity vanishes at the center, is a small cloud of test particles there free of tidal acceleration? Consider two particles separated by <span class=\"fl-inline\">\\Delta x</span>.</p>",
+    "heading": "Self-check",
+    "kind": "check",
+    "answer": "<p>The slope of the acceleration is finite. The particles have relative acceleration <span class=\"fl-inline\">-4\\pi G\\rho\\,\\Delta x/3</span> toward each other. The same result holds along each axis. A vanishing field at a point is compatible with nonzero matter density and curvature.</p>"
    }
   ]
  },
