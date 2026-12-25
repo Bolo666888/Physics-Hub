@@ -302,101 +302,101 @@ Feynman.add('3-21', 'answers', {
  "MCQ-31": {
   "answer": "B",
   "page": 12,
-  "why": "<p>The divergence theorem converts the volume integral of ∇ <i>·</i> <b><i>j</i></b> into <i>∮</i> <b><i>j</i></b> <i>· d</i> <b><i>S</i></b>. Deeper check: Apply the integral form to a detector absorbing all outward probability.</p>",
+  "why": "<p>With the surface normal directed outward, integrate <span class=\"fl-inline\">\\partial_t\\rho=-\\nabla\\cdot\\mathbf j</span> over a fixed region and apply the divergence theorem.</p><span class=\"fl-display\">-\\frac{dP_{\\rm in}}{dt}=\\oint\\mathbf j\\cdot d\\mathbf S.</span><p>A perfect absorber with only outward crossings receives the lost probability. A constant outward rate of <span class=\"fl-inline\">0.04\\,\\mathrm{s}^{-1}</span> for five seconds accounts for probability <span class=\"fl-inline\">0.20</span>.</p>",
   "other": {
-   "A": "<p>Subregion probability can change while global normalization remains fixed.</p>",
-   "C": "<p>Flux balances the rate of change, not the probability itself.</p>",
-   "D": "<p>Quantum amplitude flow can cross a boundary regardless of whether local B is present.</p>"
+   "A": "<p>Conservation for the whole system allows redistribution across an internal surface.</p>",
+   "C": "<p>Flux is a probability per time. It must be compared with a rate of change.</p>",
+   "D": "<p>A free packet with no applied field can still pass through the surface.</p>"
   }
  },
  "MCQ-32": {
   "answer": "C",
   "page": 12,
-  "why": "<p>Substitution cancels amplitude-gradient terms and leaves density times gauge-invariant mechanical velocity. Deeper check: Show explicitly how gauge-dependent pieces cancel.</p>",
+  "why": "<p>Each derivative of <span class=\"fl-inline\">\\sqrt\\rho e^{i\\theta}</span> supplies an amplitude term and a phase term. In the antisymmetric combination the real amplitude derivatives cancel.</p><span class=\"fl-display\">\\psi^*\\nabla\\psi-\\psi\\nabla\\psi^*=2i\\rho\\nabla\\theta.</span><p>Including the magnetic contribution gives <span class=\"fl-inline\">\\mathbf j=\\rho(\\hbar\\nabla\\theta-q\\mathbf A)/m</span>. A gauge change adds the same <span class=\"fl-inline\">q\\nabla\\chi</span> to both momenta in parentheses, leaving their difference fixed.</p>",
   "other": {
-   "A": "<p>Only phase gradient carries momentum dimensions; absolute phase cannot define velocity.</p>",
-   "B": "<p>The two proposed terms have incompatible dimensions and wrong gauge behavior.</p>",
-   "D": "<p>Both phase and A terms are required with a relative minus sign.</p>"
+   "A": "<p>A scalar phase cannot by itself specify the direction of a vector current.</p>",
+   "B": "<p>The density gradients cancel. In addition, a density gradient and a momentum cannot be added as written.</p>",
+   "D": "<p>This drops the flow even a free plane wave can carry and gives the wrong sign to the magnetic term.</p>"
   }
  },
  "MCQ-33": {
   "answer": "B",
   "page": 13,
-  "why": "<p>The plane-wave phase gradient yields <i>j=ρ<sub>0</sub></i>ℏ <i>k/m</i> while its absolute square stays constant. Deeper check: Put the plane wave on a ring and determine the allowed k values.</p>",
+  "why": "<p>For <span class=\"fl-inline\">\\psi=\\sqrt{\\rho_0}e^{i(kx-\\omega t)}</span>, the phase gradient is <span class=\"fl-inline\">k</span> and the squared magnitude is constant. At <span class=\"fl-inline\">A=0</span>,</p><span class=\"fl-display\">j=\\rho_0\\hbar k/m.</span><p>On a ring of circumference <span class=\"fl-inline\">L</span>, periodicity gives <span class=\"fl-inline\">k=2\\pi n/L</span>. Uniform density then permits steady flow for any nonzero integer winding. One-particle normalization gives <span class=\"fl-inline\">\\rho_0=1/L</span>.</p>",
   "other": {
-   "A": "<p>A constant phase produces zero velocity.</p>",
-   "C": "<p>A real standing wave combines opposite momenta and has no net current.</p>",
-   "D": "<p>The zero state is not normalized and carries no flow.</p>"
+   "A": "<p>This state has no spatial phase gradient, so it has no current in zero vector potential.</p>",
+   "C": "<p>The density varies as <span class=\"fl-inline\">\\cos^2(kx)</span> and the two traveling components produce canceling currents.</p>",
+   "D": "<p>A vanishing wavefunction has zero current and cannot represent a normalized particle.</p>"
   }
  },
  "MCQ-34": {
   "answer": "A",
   "page": 13,
-  "why": "<p>For electrons <i>q=-e</i>, so <b><i>J</i></b> <i>=q</i> <b><i>j</i></b> reverses the probability-flow direction. Deeper check: Compare electron current with positive Cooper-pair-hole conventions and state the signed charge used.</p>",
+  "why": "<p>For <span class=\"fl-inline\">j_x&gt;0</span> and electron charge <span class=\"fl-inline\">q=-e</span> with <span class=\"fl-inline\">e&gt;0</span>, the conventional current is <span class=\"fl-inline\">J_x=-e j_x&lt;0</span>. Two electrons moving together have charge <span class=\"fl-inline\">-2e</span> and give the same reversal relative to their pair flow.</p><p>With a positive hole variable, <span class=\"fl-inline\">J_x=+e j_{{\\rm hole},x}</span>. A hole moving left describes the same conventional current as a missing negative carrier moving right in the corresponding electron bookkeeping.</p>",
   "other": {
-   "B": "<p>Signed charge makes charge and probability currents opposite.</p>",
-   "C": "<p>Negative charge reverses current direction; it does not eliminate transport.</p>",
-   "D": "<p>No perpendicular direction follows unless a field and dynamics are specified.</p>"
+   "B": "<p>This is the direction for a positive carrier moving with the stated probability flow.</p>",
+   "C": "<p>A negative scalar reverses the flow direction, and multiplication by a nonzero charge preserves a nonzero magnitude.</p>",
+   "D": "<p>Conversion to charge current is scalar multiplication. Magnetic forces are a separate issue.</p>"
   }
  },
  "MCQ-35": {
   "answer": "D",
   "page": 13,
-  "why": "<p>Kinetic energy is <i>p<sub>mech</sub><sup>2</sup>/(2m)</i> and velocity is <i>p<sub>mech</sub>/m</i>. Deeper check: Explain why canonical momentum remains useful as a translation generator.</p>",
+  "why": "<p>In a fixed gauge the mechanical momentum is <span class=\"fl-inline\">\\boldsymbol\\pi=\\mathbf p_{\\rm can}-q\\mathbf A</span>. The ordered product <span class=\"fl-inline\">\\boldsymbol\\pi^2/(2m)</span> is the kinetic term and <span class=\"fl-inline\">\\boldsymbol\\pi/m</span> is the velocity operator.</p><p>Canonical momentum remains useful because <span class=\"fl-inline\">\\exp(-ia p_x/\\hbar)</span> shifts the wavefunction argument by <span class=\"fl-inline\">-a</span> in coordinate space.</p>",
   "other": {
-   "A": "<p>Canonical momentum is gauge dependent and must combine with A for velocity.</p>",
-   "B": "<p>No averaging rule produces the covariant momentum.</p>",
-   "C": "<p>Magnetic field and momentum have different units and roles.</p>"
+   "A": "<p>Canonical momentum alone can give different phase gradients for two gauge descriptions of the same flow.</p>",
+   "B": "<p>An average would retain a gauge-dependent contribution. The difference cancels the common gauge shift.</p>",
+   "C": "<p>Magnetic field has different dimensions and affects the dynamics of momentum through the force law.</p>"
   }
  },
  "MCQ-36": {
   "answer": "C",
   "page": 14,
-  "why": "<p>Electromagnetic definitions give <b><i>E</i></b> <i>=-</i> ∇ <i>φ-∂<sub>t</sub></i> <b><i>A</i></b>, so time variation matters even with zero curl. Deeper check: Integrate the electric force over the rapid change and recover the mechanical-momentum impulse.</p>",
+  "why": "<p>The fields are <span class=\"fl-inline\">\\mathbf B=\\nabla\\times\\mathbf A</span> and <span class=\"fl-inline\">\\mathbf E=-\\nabla\\varphi-\\partial_t\\mathbf A</span>. Here the curl and scalar gradient vanish, leaving a spatially uniform electric field.</p><span class=\"fl-display\">\\Delta\\mathbf p_{\\rm mech}=q\\int_{t_i}^{t_f}\\mathbf E\\,dt</span><span class=\"fl-display\">=-q[\\mathbf A(t_f)-\\mathbf A(t_i)].</span><p>This gives a finite impulse even for a rapid pulse of short duration.</p>",
   "other": {
-   "A": "<p>Magnetic field is ∇ <i>× A</i>, not its negative time derivative.</p>",
-   "B": "<p>The curl of A is B.</p>",
-   "D": "<p>Zero instantaneous B does not imply zero electric field during a changing A.</p>"
+   "A": "<p>Magnetic field comes from spatial curls and vanishes under the assumed uniformity.</p>",
+   "B": "<p>The curl in this expression is the magnetic field and has different units from the electric field.</p>",
+   "D": "<p>Zero curl does not constrain a vector potential's rate of change in time.</p>"
   }
  },
  "MCQ-37": {
   "answer": "D",
   "page": 14,
-  "why": "<p>The commutator depends on the curl of A, namely B; zero B removes the local noncommutation term. Deeper check: Connect the noncommutation to quantized cyclotron motion without deriving the full spectrum.</p>",
+  "why": "<p>On a common local test domain the components satisfy <span class=\"fl-inline\">[\\pi_x,\\pi_y]=i\\hbar qB_z</span>, with cyclic counterparts. At zero field each such curvature term vanishes. In the simply connected region a smooth curl-free potential can also be removed by a gauge choice.</p><p>In a uniform nonzero field the noncommuting transverse pair instead produces the oscillator algebra underlying Landau levels.</p>",
   "other": {
-   "A": "<p>No mass-only term arises from canonical algebra.</p>",
-   "B": "<p>Derivative-A contributions cancel when the curl is zero.</p>",
-   "C": "<p>The mechanical commutator is gauge invariant rather than arbitrary.</p>"
+   "A": "<p>The charge and magnetic field set the noncommutation term. The mass sets a scale for kinetic energy.</p>",
+   "B": "<p>The terms combine as a difference of derivatives. Vanishing curl means exact cancellation.</p>",
+   "C": "<p>A gauge gradient has zero curl, so it cannot alter this component commutator.</p>"
   }
  },
  "MCQ-38": {
   "answer": "A",
   "page": 14,
-  "why": "<p>Superposition distributes detection probabilities, not the indivisible charge recorded in a single event. Deeper check: Explain how many repetitions reconstruct the two-lobe density.</p>",
+  "why": "<p>A single position measurement gives one location. The probability for a particular lobe is the integral of <span class=\"fl-inline\">|\\psi|^2</span> over its region. For equal lobe weights, 1000 independent preparations give an expected 500 detections per lobe, with a standard deviation <span class=\"fl-inline\">\\sqrt{1000(1/2)(1/2)}\\simeq16</span> in either count.</p><p>The histogram becomes more accurate as the relative count fluctuations decrease like <span class=\"fl-inline\">1/\\sqrt N</span>.</p>",
   "other": {
-   "B": "<p>Lobe weights are probabilities rather than fractional detected charge.</p>",
-   "C": "<p>Multiple amplitude regions do not create additional particles.</p>",
-   "D": "<p>Gauge choice cannot determine whether a detector clicks.</p>"
+   "B": "<p>The weights can be fractional even though the detector records the full electron in a single event.</p>",
+   "C": "<p>Two terms in a superposition still describe a one-electron preparation.</p>",
+   "D": "<p>Local position probabilities are gauge invariant. Two separated lobes can be sampled at any relative phase.</p>"
   }
  },
  "MCQ-39": {
   "answer": "C",
   "page": 15,
-  "why": "<p>Macroscopic occupation suppresses some relative fluctuations, but ℏ still fixes current, flux, and Josephson relations. Deeper check: Distinguish global phase convention from a measurable phase difference across a junction.</p>",
+  "why": "<p>A large coherent population can admit a smooth collective field. Its flow still depends on <span class=\"fl-inline\">\\hbar\\nabla\\theta-q\\mathbf A</span> and its winding still comes in full phase turns.</p><p>Adding a common constant to both electrodes' phases changes no junction measurement. Changing their gauge-invariant difference <span class=\"fl-inline\">\\delta</span> can reverse the current through <span class=\"fl-inline\">J=J_c\\sin\\delta</span>.</p>",
   "other": {
-   "A": "<p>Flux and Josephson quanta explicitly contain h.</p>",
-   "B": "<p>Coherence is a collective amplitude, not identical named trajectories.</p>",
-   "D": "<p>Gauge-invariant phase differences and windings produce definite measurements.</p>"
+   "A": "<p>The flux period <span class=\"fl-inline\">h/(2e)</span> and phase evolution both retain Planck's constant.</p>",
+   "B": "<p>Phase coherence concerns amplitudes extended through the material. It assigns no trajectory to any individual pair.</p>",
+   "D": "<p>The endpoint and path terms transform together, so the complete phase difference remains observable.</p>"
   }
  },
  "MCQ-40": {
   "answer": "A",
   "page": 15,
-  "why": "<p>Thermal quasiparticles reduce the superfluid density while a coherent component persists below the transition. Deeper check: Explain how the superfluid-density decrease affects penetration depth.</p>",
+  "why": "<p>At nonzero temperature thermal excitations can coexist with the condensate. The superfluid response generally weakens as temperature rises, while a coherent electron pair retains its charge <span class=\"fl-inline\">-2e</span>.</p><p>At fixed effective mass the London model gives</p><span class=\"fl-display\">\\frac{\\lambda_L(T)}{\\lambda_L(0)}=\\sqrt{\\frac{\\rho_s(0)}{\\rho_s(T)}}.</span><p>For example, halving the superfluid density lengthens penetration by <span class=\"fl-inline\">\\sqrt2</span>.</p>",
   "other": {
-   "B": "<p>Finite temperature can populate excitations, so complete condensation is not required.</p>",
-   "C": "<p>Pairing reorganizes states near the Fermi surface rather than erasing fermionic structure.</p>",
-   "D": "<p>Charge is fixed; it is the superfluid density and gap that vary.</p>"
+   "B": "<p>A gap suppresses the number of thermally excited quasiparticles without making it identically zero for every positive temperature.</p>",
+   "C": "<p>Overlapping pairs need not become isolated molecules. The fermionic electronic states remain essential to the excitation picture.</p>",
+   "D": "<p>The number of carriers contributing to coherent flow changes. Each electron pair still carries two electronic charges.</p>"
   }
  },
  "MCQ-41": {

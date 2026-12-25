@@ -365,44 +365,48 @@ Feynman.add('3-21', 'practice', {
    "page": 10,
    "prompt": "<p>After integrating continuity over a fixed volume, what does the result state?</p>",
    "choices": [
-    "Total probability inside every subvolume remains constant even when current crosses its boundary.",
-    "Probability decrease equals outward surface flux.",
-    "Surface flux equals the volume integral of density rather than its time derivative.",
-    "Only the magnetic field on the boundary can change probability inside the region."
-   ]
+    "Probability in each subvolume is constant.",
+    "The rate of decrease of probability inside equals the net outward flux.",
+    "The outward flux equals the probability inside.",
+    "Only a boundary magnetic field can change the probability inside."
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-32",
    "page": 10,
    "prompt": "<p>For <i>ψ=√(ρ) e<sup>iθ</sup></i>, which compact expression represents the current?</p>",
    "choices": [
-    "<b><i>j</i></b> <i>=ρ(</i>ℏ<i>θ-q</i> ∇ <i>·</i> <b><i>A</i></b> <i>)/m</i>, using phase instead of phase gradient.",
-    "<b><i>j</i></b> <i>=(</i> ∇ <i>ρ+q</i> <b><i>A</i></b> <i>)/m</i>, adding density gradient to vector-potential momentum.",
-    "<b><i>j</i></b> <i>=ρ(</i>ℏ ∇ <i>θ-q</i> <b><i>A</i></b> <i>)/m</i>.",
-    "<b><i>j</i></b> <i>=ρ q</i> <b><i>A</i></b> <i>/m</i> with the mechanical phase-gradient contribution removed."
-   ]
+    "<span class=\"fl-inline\">\\mathbf j=\\rho(\\hbar\\theta-q\\nabla\\cdot\\mathbf A)/m</span>.",
+    "<span class=\"fl-inline\">\\mathbf j=(\\nabla\\rho+q\\mathbf A)/m</span>.",
+    "<span class=\"fl-inline\">\\mathbf j=\\rho(\\hbar\\nabla\\theta-q\\mathbf A)/m</span>.",
+    "<span class=\"fl-inline\">\\mathbf j=\\rho q\\mathbf A/m</span>."
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-33",
    "page": 10,
    "prompt": "<p>Which example has uniform density and nonzero current in zero vector potential?</p>",
    "choices": [
-    "<i>ψ=√(ρ<sub>0</sub>)</i>, a constant real amplitude with no phase gradient.",
-    "<i>ψ=√(ρ<sub>0</sub>)e<sup>ikx-iω t</sup></i> with <i>k≠0</i>.",
-    "<i>ψ=√(ρ<sub>0</sub>)cos kx</i>, whose real standing pattern has zero mean current.",
-    "<i>ψ=0</i>, which has neither density nor current anywhere."
-   ]
+    "<span class=\"fl-inline\">\\psi=\\sqrt{\\rho_0}</span>.",
+    "<span class=\"fl-inline\">\\psi=\\sqrt{\\rho_0}e^{i(kx-\\omega t)}</span> with <span class=\"fl-inline\">k\\ne0</span>.",
+    "<span class=\"fl-inline\">\\psi=\\sqrt{\\rho_0}\\cos(kx)</span> with <span class=\"fl-inline\">k\\ne0</span>.",
+    "<span class=\"fl-inline\">\\psi=0</span>."
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-34",
    "page": 10,
    "prompt": "<p>Electron probability flows toward positive x. In which direction is conventional electric current?</p>",
    "choices": [
-    "Toward negative x.",
-    "Toward positive x because probability and charge currents always share direction.",
-    "Zero because an electron's negative sign cancels its motion completely.",
-    "Perpendicular to x because negative charges experience magnetic deflection automatically."
-   ]
+    "Toward negative <span class=\"fl-inline\">x</span>.",
+    "Toward positive <span class=\"fl-inline\">x</span>.",
+    "Zero.",
+    "Perpendicular to <span class=\"fl-inline\">x</span>."
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-35",
@@ -413,18 +417,20 @@ Feynman.add('3-21', 'practice', {
     "The arithmetic average of canonical momentum and qA.",
     "Only the magnetic-field vector B, treated as a momentum eigenvalue.",
     "Mechanical momentum."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-36",
    "page": 11,
    "prompt": "<p>What electromagnetic field is associated with a spatially uniform time-changing vector potential when scalar-potential gradient is zero?</p>",
    "choices": [
-    "<b><i>B</i></b> <i>=-∂</i> <b><i>A</i></b> <i>/∂ t</i>, confusing a time derivative with curl.",
-    "<b><i>E</i></b> <i>=</i> ∇ <i>×</i> <b><i>A</i></b>, which defines magnetic rather than electric field.",
-    "<b><i>E</i></b> <i>=-∂</i> <b><i>A</i></b> <i>/∂ t</i>.",
-    "No field, because a spatially uniform A has zero curl at each instant."
-   ]
+    "<span class=\"fl-inline\">\\mathbf B=-\\partial_t\\mathbf A</span>.",
+    "<span class=\"fl-inline\">\\mathbf E=\\nabla\\times\\mathbf A</span>.",
+    "<span class=\"fl-inline\">\\mathbf E=-\\partial_t\\mathbf A</span>.",
+    "Both fields vanish identically."
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-37",
@@ -435,7 +441,8 @@ Feynman.add('3-21', 'practice', {
     "It doubles, because both vector-potential contributions survive after B disappears.",
     "It remains an arbitrary gauge-dependent observable even after the physical field vanishes.",
     "It vanishes."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-38",
@@ -446,7 +453,8 @@ Feynman.add('3-21', 'practice', {
     "Half an electron in each lobe, because normalization divides charge continuously.",
     "Two electrons, one created by each nonzero amplitude component.",
     "No outcome until the lobe phases are made equal by a gauge choice."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-39",
@@ -455,9 +463,10 @@ Feynman.add('3-21', 'practice', {
    "choices": [
     "Planck's constant disappears completely when particle number becomes macroscopic.",
     "Every Cooper pair follows the same localized classical trajectory around the circuit.",
-    "Many pairs share a coherent phase whose gradients and winding are observable.",
+    "Coherent pair flow depends on phase winding and gauge-invariant phase differences.",
     "Gauge dependence makes all phase-related predictions arbitrary and unmeasurable."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-40",
@@ -468,7 +477,8 @@ Feynman.add('3-21', 'practice', {
     "Every electron must belong to the condensate, leaving no quasiparticle excitations at any nonzero temperature.",
     "All pairs become isolated point bosons and the underlying Fermi sea disappears.",
     "The pair charge continuously decreases from <i>2e</i> to zero as temperature rises."
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-41",
