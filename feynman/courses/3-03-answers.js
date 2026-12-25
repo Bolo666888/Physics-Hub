@@ -432,37 +432,72 @@ Feynman.add('3-03', 'answers', {
  "MCQ-44": {
   "answer": "A",
   "page": 35,
-  "why": "<p>A composite behaves as one boson or fermion only in a regime that does not distinguish its internal degrees of freedom. In this item, that rule applies to Identical particles because the complete event and the stated apparatus condition match the model rather than a different measurement arrangement.</p><p>Relabelling dummy particle indices cannot change predictions. The fermionic amplitude vanishes when both final complete one-particle states are identical. If input or output internal states become orthogonal records, the probability approaches the distinguishable direct-plus-exchange probability sum without a cross term.</p>"
+  "why": "<p>Identical composite particles in three dimensions still have an exchange symmetry. The simple two-mode calculation assumes that both assignments lead to matching internal states. If the apparatus resolves an excitation or breakup, include the final internal states or constituents and apply the symmetry rules to the complete state. A distinguishing label can remove interference without changing the particle statistics.</p>",
+  "other": {
+   "B": "<p>Resolving a state does not change the species of an intact particle.</p>",
+   "C": "<p>Identical constituents still require the appropriate exchange symmetry.</p>",
+   "D": "<p>Spatial coincidence alone cannot guarantee overlap of the complete states.</p>"
+  }
  },
  "MCQ-45": {
   "answer": "C",
   "page": 36,
-  "why": "<p>The statistics sign controls the exchange cross term, and identical complete final states make the two products equal. In this item, that rule applies to Identical particles because the complete event and the stated apparatus condition match the model rather than a different measurement arrangement.</p><p>Relabelling dummy particle indices cannot change predictions. The fermionic amplitude vanishes when both final complete one-particle states are identical. If input or output internal states become orthogonal records, the probability approaches the distinguishable direct-plus-exchange probability sum without a cross term.</p>"
+  "why": "<p>For identical fermions in the same complete one-particle state, exchanging the labels leaves the state unchanged geometrically but requires a minus sign. This demands <span class=\"fl-inline\">A=-A</span>, hence <span class=\"fl-inline\">A=0</span>. Bosons can occupy that state together, with the occupation-number normalization appropriate to repeated modes.</p>",
+  "other": {
+   "A": "<p>Symmetric states permit repeated occupation of the same mode.</p>",
+   "B": "<p>The full state, including spin, has been specified to be the same. The antisymmetric combination therefore vanishes.</p>",
+   "D": "<p>Fermion antisymmetry gives precisely the prohibition on double occupation of one complete state.</p>"
+  }
  },
  "MCQ-46": {
   "answer": "C",
   "page": 36,
-  "why": "<p>The mixer turns exchange alternatives into experimentally distinguishable output statistics. In this item, that rule applies to Identical particles because the complete event and the stated apparatus condition match the model rather than a different measurement arrangement.</p><p>Relabelling dummy particle indices cannot change predictions. The fermionic amplitude vanishes when both final complete one-particle states are identical. If input or output internal states become orthogonal records, the probability approaches the distinguishable direct-plus-exchange probability sum without a cross term.</p>"
+  "why": "<p>The matrix gives <span class=\"fl-inline\">D=(1/\\sqrt2)^2=1/2</span> for direct transmission and <span class=\"fl-inline\">X=(i/\\sqrt2)^2=-1/2</span> for the exchanged assignment. With indistinguishable internal states the coincidence probabilities are</p><span class=\"fl-display\">P_{\\rm B}=|D+X|^2=0,\\qquad P_{\\rm F}=|D-X|^2=1.</span><p>Distinguishable inputs would give <span class=\"fl-inline\">|D|^2+|X|^2=1/2</span>.</p>",
+  "other": {
+   "A": "<p>These are the probabilities obtained if origin labels distinguish the assignments.</p>",
+   "B": "<p>This overlooks the minus sign from two factors of <span class=\"fl-inline\">i</span> in the exchanged route.</p>",
+   "D": "<p>Each individual product has squared magnitude <span class=\"fl-inline\">1/4</span>. Both products must contribute to the coincidence.</p>"
+  }
  },
  "MCQ-47": {
   "answer": "B",
   "page": 37,
-  "why": "<p>The statistics-signed state construction, not an interaction potential, creates the altered probability. In this item, that rule applies to Identical particles because the complete event and the stated apparatus condition match the model rather than a different measurement arrangement.</p><p>Relabelling dummy particle indices cannot change predictions. The fermionic amplitude vanishes when both final complete one-particle states are identical. If input or output internal states become orthogonal records, the probability approaches the distinguishable direct-plus-exchange probability sum without a cross term.</p>"
+  "why": "<p>Even with a Hamiltonian that contains no interparticle force, the detection amplitudes have the form <span class=\"fl-inline\">D\\pm X</span>. The coincidence rate contains <span class=\"fl-inline\">\\pm2\\operatorname{Re}(D^*X)</span>. The cross term follows from exchange symmetry and overlap of the complete final assignments. No exchange of mechanical momentum through a collision is required.</p>",
+  "other": {
+   "A": "<p>The sign and result depend on statistics and the phases of the two amplitudes. A universal repulsive interaction cannot explain both.</p>",
+   "C": "<p>The relative propagation phases and record overlaps enter the event probability directly.</p>",
+   "D": "<p>Noninteracting identical particles still obey the exchange condition.</p>"
+  }
  },
  "MCQ-48": {
   "answer": "A",
   "page": 38,
-  "why": "<p>Partial distinguishability changes coherence between assignments without deleting either allowed self term. In this item, that rule applies to Identical particles because the complete event and the stated apparatus condition match the model rather than a different measurement arrangement.</p><p>Relabelling dummy particle indices cannot change predictions. The fermionic amplitude vanishes when both final complete one-particle states are identical. If input or output internal states become orthogonal records, the probability approaches the distinguishable direct-plus-exchange probability sum without a cross term.</p>"
+  "why": "<p>Write the two final internal assignments as <span class=\"fl-inline\">|u\\rangle_c|v\\rangle_d</span> and <span class=\"fl-inline\">|v\\rangle_c|u\\rangle_d</span>. Their overlap is <span class=\"fl-inline\">\\langle u|v\\rangle\\langle v|u\\rangle=|\\langle u|v\\rangle|^2</span>. With spin-independent propagation and normalized labels,</p><span class=\"fl-display\">P=|D|^2+|X|^2\\pm2|\\langle u|v\\rangle|^2\\operatorname{Re}(D^*X).</span><p>Only the mixed contribution is weighted by the overlap. The limiting cases are full interference and an incoherent sum.</p>",
+  "other": {
+   "B": "<p>Each assignment has two output labels. Their inner products contribute conjugate factors.</p>",
+   "C": "<p>This vanishes for identical internal states, the case of maximum indistinguishability.</p>",
+   "D": "<p>The individual record vectors have unit norm even when they are mutually orthogonal.</p>"
+  }
  },
  "MCQ-49": {
   "answer": "A",
   "page": 38,
-  "why": "<p>Exchange interference depends on indistinguishable source-to-detector assignments and final mixing, not collision. In this item, that rule applies to Identical particles because the complete event and the stated apparatus condition match the model rather than a different measurement arrangement.</p><p>Relabelling dummy particle indices cannot change predictions. The fermionic amplitude vanishes when both final complete one-particle states are identical. If input or output internal states become orthogonal records, the probability approaches the distinguishable direct-plus-exchange probability sum without a cross term.</p>"
+  "why": "<p>Before the mixer, the inputs can remain spatially disjoint. After mixing, a coincidence may be reached by both <span class=\"fl-inline\">a\\to c,b\\to d</span> and <span class=\"fl-inline\">a\\to d,b\\to c</span>. If their arrival times, internal states and other records overlap, the two histories interfere with the statistics sign.</p>",
+  "other": {
+   "B": "<p>Input separation need not leave a readable output label. Both input modes can feed both detectors.</p>",
+   "C": "<p>Single-particle mixing amplitudes already supply the two products entering exchange.</p>",
+   "D": "<p>A probability sum describes distinct final records or phase averaging. It misses coherent coincidence interference.</p>"
+  }
  },
  "MCQ-50": {
   "answer": "C",
   "page": 39,
-  "why": "<p>Orthogonal labels make the direct and exchange outcomes different complete records. In this item, that rule applies to Identical particles because the complete event and the stated apparatus condition match the model rather than a different measurement arrangement.</p><p>Relabelling dummy particle indices cannot change predictions. The fermionic amplitude vanishes when both final complete one-particle states are identical. If input or output internal states become orthogonal records, the probability approaches the distinguishable direct-plus-exchange probability sum without a cross term.</p>"
+  "why": "<p>Orthogonal internal states have <span class=\"fl-inline\">\\langle u|v\\rangle=0</span>. Taking the norm of the full final state therefore gives <span class=\"fl-inline\">P=|D|^2+|X|^2</span>. The labels need not be read. For the balanced mixer with <span class=\"fl-inline\">|D|=|X|=1/2</span>, the unsorted coincidence probability is <span class=\"fl-inline\">1/2</span> for either species.</p>",
+  "other": {
+   "A": "<p>Orthogonal labels do not block either particle’s propagation to either detector.</p>",
+   "B": "<p>An orthogonal pair of nonzero vectors has a positive summed squared norm.</p>",
+   "D": "<p>The overlap multiplies the interference term by zero. It does not introduce a relative phase of <span class=\"fl-inline\">\\pi</span>.</p>"
+  }
  },
  "FRQ-01": {
   "page": 40,

@@ -519,79 +519,86 @@ Feynman.add('3-03', 'practice', {
   {
    "id": "MCQ-44",
    "page": 17,
-   "prompt": "<p>The particles are composite and the apparatus resolves their internal structure. Which limitation qualifies the simple boson-or-fermion exchange rule?</p>",
+   "prompt": "<p>A detector begins to resolve the internal structure of composite particles in an exchange experiment. What must be reconsidered?</p>",
    "choices": [
-    "The elementary plus-or-minus rule applies only while internal structure is unresolved; resolved constituents require a larger complete-state exchange model.",
-    "Composite particles lose all exchange symmetry as soon as they contain more than one constituent.",
-    "Internal resolution changes the particle from boson to fermion without changing its constituent statistics, for this experiment's declared coherent alternatives.",
-    "The simple exchange amplitude remains exact even when the detector labels different internal configurations, within the approximation named in the question."
-   ]
+    "Include the resolved internal outcomes or constituents when deciding which complete assignments interfere.",
+    "The particles automatically switch between Bose and Fermi statistics.",
+    "All exchange symmetry disappears as soon as structure is resolved.",
+    "Ignore the internal records because the center-of-mass paths have stayed the same."
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-45",
    "page": 18,
-   "prompt": "<p>Both final complete one-particle states are identical. Which endpoint check distinguishes bosonic enhancement from fermionic exclusion?</p>",
+   "prompt": "<p>Both final one-particle states, including spin and every internal label, are identical. What does the exchange test predict for ordinary bosons and fermions?</p>",
    "choices": [
-    "Both bosons and fermions give the distinguishable probability sum because the final detectors are the same.",
-    "Bosons cancel and fermions reinforce because antisymmetry applies to probabilities rather than amplitudes, within the approximation named in the question.",
-    "Equal direct and exchange products add for bosons and cancel for fermions; the fermionic identical-state amplitude is zero.",
-    "Fermions are excluded only if they collide during propagation, not when their final complete states coincide."
-   ]
+    "Neither species can share that state.",
+    "Both species are allowed because the spatial amplitudes agree.",
+    "The symmetric boson terms reinforce, while the antisymmetric fermion terms cancel.",
+    "Only the fermions can occupy that state twice."
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-46",
    "page": 18,
-   "prompt": "<p>A balanced two-mode mixer receives one particle in each input. Which exchange-interference reasoning transfers to its coincidence rate?</p>",
+   "prompt": "<p>One particle enters each port of the lossless mixer <span class=\"fl-inline\">U=\\frac1{\\sqrt2}\\begin{pmatrix}1&amp;i\\\\i&amp;1\\end{pmatrix}</span>. What are the probabilities of one particle in each output for identical bosons and for identical parallel-spin fermions, respectively?</p>",
    "choices": [
-    "Compute two independent one-particle probabilities and multiply them, omitting exchange because the particles entered separate ports.",
-    "Attribute a missing coincidence to an attractive force acting inside the beamsplitter, for the complete recorded event in this run.",
-    "Add direct and exchanged two-particle assignment amplitudes through the unitary mixer; their relative phases determine coincidence bunching or antibunching.",
-    "Drop reflection phases from the mixer because only absolute transmission probabilities affect two particles, under the stated preparation and detector settings."
-   ]
+    "<span class=\"fl-inline\">(1/2,1/2)</span>",
+    "<span class=\"fl-inline\">(1,0)</span>",
+    "<span class=\"fl-inline\">(0,1)</span>",
+    "<span class=\"fl-inline\">(1/4,1/4)</span>"
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-47",
    "page": 18,
    "prompt": "<p>A student describes exchange as a new mechanical force requiring the particles to collide. Which misconception does the amplitude derivation correct?</p>",
    "choices": [
-    "An exchange force acts only when the particle wave packets overlap at one point in space.",
-    "Exchange is interference between indistinguishable complete assignments and can occur without collision or a new force.",
-    "The direct and exchanged probabilities must always be added because forces cannot change particle labels.",
-    "Identical mass and charge alone guarantee maximal exchange even when orthogonal records identify the origins."
-   ]
+    "A new repulsive interaction must arise for all identical particles.",
+    "Indistinguishable assignments interfere even for independently propagating particles.",
+    "The exchange term depends only on the distance of closest approach.",
+    "One can remove exchange by omitting all interaction terms from the Hamiltonian."
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-48",
    "page": 19,
-   "prompt": "<p>A refined exchange calculation includes partially overlapping internal states. Which direct and exchange products must be preserved before weighting their cross term?</p>",
+   "prompt": "<p>Independent particles carry normalized internal states <span class=\"fl-inline\">|u\\rangle,|v\\rangle</span> unchanged to distinct outputs <span class=\"fl-inline\">c,d</span>. Which factor multiplies the usual exchange cross term when the labels are ignored?</p>",
    "choices": [
-    "Retain both direct and exchange products and multiply their cross term by the internal-state overlap factor, using the bosonic or fermionic sign.",
-    "Delete the direct product whenever internal states are not identical, leaving only exchange, under the stated preparation and detector settings.",
-    "Average the two assignment amplitudes with equal classical weights, independent of internal overlap, for this experiment's declared coherent alternatives.",
-    "Replace partial overlap by a probability that the particles cease to be intrinsically identical, within the approximation named in the question."
-   ]
+    "<span class=\"fl-inline\">|\\langle u|v\\rangle|^2</span>",
+    "<span class=\"fl-inline\">\\langle u|v\\rangle</span> alone",
+    "<span class=\"fl-inline\">1-|\\langle u|v\\rangle|^2</span>",
+    "The entire probability, including both diagonal terms, is multiplied by the overlap."
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-49",
    "page": 19,
    "prompt": "<p>A two-particle interferometer keeps its arms spatially disjoint until final mixing. Which exchange principle still applies without a collision?</p>",
    "choices": [
-    "The direct and exchanged products still combine with the statistics sign if no complete record identifies the origins, even though the arms never overlap locally.",
-    "Disjoint arms eliminate exchange automatically because particles must occupy the same point to be identical, for this experiment's declared coherent alternatives.",
-    "Only the direct assignment survives; the exchanged assignment requires a physical swap midway along the arms, within the approximation named in the question.",
-    "The two assignment probabilities add classically until an attractive or repulsive exchange force is switched on, for the complete recorded event in this run."
-   ]
+    "Direct and exchanged assignments can interfere if final mixing erases the origin distinction.",
+    "Disjoint incoming arms guarantee distinguishable final coincidences.",
+    "A collision in an incoming arm must create the exchange amplitude.",
+    "The assignments always add as ordinary probabilities at a mixer."
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-50",
    "page": 19,
    "prompt": "<p>The particles acquire orthogonal internal labels. How does the unsorted assignment interference change?</p>",
    "choices": [
-    "The exchange cross term remains maximal because the particles still have the same mass and charge.",
-    "The direct term disappears, leaving only the exchanged assignment with the opposite statistics sign.",
-    "The exchange cross term disappears because the complete alternatives are distinguishable by their internal states.",
-    "Both assignment probabilities vanish because orthogonal internal states violate normalization, under the stated preparation and detector settings."
-   ]
+    "Only the direct assignment survives.",
+    "Both assignments vanish.",
+    "The exchange cross term vanishes while both individual probabilities remain.",
+    "The sign of the exchange interference reverses."
+   ],
+   "section": "4"
   },
   {
    "id": "FRQ-01",
