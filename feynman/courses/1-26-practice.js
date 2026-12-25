@@ -670,5 +670,6 @@ Feynman.add('1-26', 'practice', {
    "title": "Capstone optical audit",
    "prompt": "<p>A team claims that a laser ray through a water tank violates Snell's law and Fermat's principle because its measured crossing point differs from prediction by <i>4.0 mm</i>.</p><p><b>(a)</b> <b>[3 points]</b> List the measurements needed to predict the crossing point from a stationary-time model.</p><p><b>(b)</b> <b>[3 points]</b> Give a numerical-analysis procedure for finding the stationary point and verifying it is stationary.</p><p><b>(c)</b> <b>[3 points]</b> Identify four plausible model or measurement causes of the <i>4.0 mm</i> residual.</p><p><b>(d)</b> <b>[3 points]</b> State a defensible decision rule for whether the result challenges the model, and name the next model refinement if a vertical index gradient is detected.</p>"
   }
- ]
+ ],
+ "reference": "<p>Measure angles from the normal. Unless stated otherwise, the media are stationary, transparent and isotropic.</p><p><span class=\"fl-inline\">c=3.00\\times10^8\\,\\mathrm{m/s}</span> and <span class=\"fl-inline\">n_{\\rm air}=1.00</span>.</p>"
 });

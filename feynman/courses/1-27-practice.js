@@ -670,5 +670,6 @@ Feynman.add('1-27', 'practice', {
    "title": "Integrated optical design",
    "prompt": "<p>You must image two points separated by <i>0.40 μm</i> using <i>λ<sub>0</sub>=500 nm</i>, while keeping a <i>1.0 mm</i> field reasonably flat.</p><p><b>(a)</b> Use the Abbe-scale relation to estimate the minimum numerical aperture. <b>[3 points]</b></p><p><b>(b)</b> Explain why selecting a lens with that NA is not sufficient to guarantee resolution across the field. <b>[3 points]</b></p><p><b>(c)</b> Propose a sequence of paraxial, exact-ray, and wave-optical tests for the design. <b>[3 points]</b></p><p><b>(d)</b> State a defensible performance specification including wavelength, field, focus, criterion, detector, and uncertainty or tolerance. <b>[3 points]</b></p>"
   }
- ]
+ ],
+ "reference": "<p>Light initially travels from left to right. Use the chapter’s sign convention unless the problem defines another.</p>"
 });

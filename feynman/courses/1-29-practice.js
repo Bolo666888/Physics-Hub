@@ -670,5 +670,6 @@ Feynman.add('1-29', 'practice', {
    "title": "Chapter synthesis: frequency scan of a pair",
    "prompt": "<p>Two equal in-phase antennas have fixed separation <i>d=0.750 m</i>. A detector is at <i>θ=30.0°</i> from broadside. Frequency can be swept while individual received amplitudes remain approximately equal.</p><p><b>(a)</b> <b>[3 points]</b> Derive normalized intensity as a function of frequency <i>ν</i>.</p><p><b>(b)</b> <b>[3 points]</b> Find the first positive frequency that gives a null and the first positive frequency that gives a nonzero-order maximum.</p><p><b>(c)</b> <b>[3 points]</b> Predict the effect of a <i>10%</i> fractional bandwidth centered on a very high-order maximum when the detector averages over frequency.</p><p><b>(d)</b> <b>[3 points]</b> Connect the frequency-scan result to coherence, grating lobes, and one practical array-design limitation.</p>"
   }
- ]
+ ],
+ "reference": "<p>Unless stated otherwise, use coherent monochromatic sources with matching polarizations and far-zone observation in vacuum.</p><p><span class=\"fl-inline\">c\\simeq 2.9979\\times10^8\\,\\mathrm{m/s}</span></p><p><span class=\"fl-inline\">\\epsilon_0\\simeq 8.854\\times10^{-12}\\,\\mathrm{F/m}</span></p>"
 });

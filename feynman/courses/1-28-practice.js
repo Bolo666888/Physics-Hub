@@ -670,5 +670,6 @@ Feynman.add('1-28', 'practice', {
    "title": "Integrated radiation investigation",
    "prompt": "<p>You must test the law</p><span class=\"fl-display\">\\mathbf E_\\mathrm{rad}\\propto\\frac{\\mathbf a_\\perp(t-r/c)}{r}</span><p>using a driven dipole pair and a movable vector-sensitive receiver.</p><p><b>(a) (3 points)</b> Specify measurements that separately test acceleration/frequency dependence, <i>1/r</i> scaling, transverse projection, and retardation.</p><p><b>(b) (3 points)</b> Specify how two sources test scalar phase addition and vector addition.</p><p><b>(c) (3 points)</b> Build an uncertainty and systematic-error budget with at least six entries and a control for each.</p><p><b>(d) (3 points)</b> State which observations would falsify the stated model within its regime and which would merely show that its far-zone, slow-motion, or coherence assumptions were violated.</p>"
   }
- ]
+ ],
+ "reference": "<p>Unless stated otherwise, assume vacuum, nonrelativistic sources, sinusoidal steady motion and observations in the radiation zone.</p>"
 });
