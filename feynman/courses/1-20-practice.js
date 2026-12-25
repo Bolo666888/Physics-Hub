@@ -670,5 +670,6 @@ Feynman.add('1-20', 'practice', {
    "title": "Experimental tensor and torque test",
    "prompt": "<p>Design an experiment to test <b><i>τ</i></b><i>=d</i><b><i>L</i></b><i>/dt</i> for an asymmetric rigid body.</p><p><b>(a)</b> Specify measurements and coordinate/frame calibration. <b>(3 points)</b></p><p><b>(b)</b> Describe how to determine or fit the inertia tensor. <b>(3 points)</b></p><p><b>(c)</b> Explain how to compare measured torque with inertial <i>d</i><b><i>L</i></b><i>/dt</i> despite noisy data. <b>(3 points)</b></p><p><b>(d)</b> Identify residual patterns indicating drag, nutation, sensor-axis error, or deformation. <b>(3 points)</b></p>"
   }
- ]
+ ],
+ "reference": "<p>Use a right-handed inertial frame unless the question specifies another frame. Measure torque and angular momentum about the same stated origin.</p>"
 });

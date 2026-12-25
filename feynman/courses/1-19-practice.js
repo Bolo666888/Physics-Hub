@@ -670,5 +670,6 @@ Feynman.add('1-19', 'practice', {
    "title": "Integrated measurement and model test",
    "prompt": "<p>A rotor's inertia is measured by applying several torques and fitting <i>τ<sub>app</sub>=Iα+τ<sub>f</sub></i>. A separate CAD integral predicts a value <i>6%</i> lower.</p><p><b>(a)</b> Explain how slope and intercept are obtained and interpreted. <b>(3 points)</b></p><p><b>(b)</b> Identify two experimental and two modeling causes of disagreement. <b>(3 points)</b></p><p><b>(c)</b> Propose an energy-based independent measurement. <b>(3 points)</b></p><p><b>(d)</b> Explain how uncertainty and residual patterns should be used before concluding the CAD model is wrong. <b>(3 points)</b></p>"
   }
- ]
+ ],
+ "reference": "<p>Unless specified, use rigid bodies of uniform density and fixed axes. Take rolling to mean rolling without slip on a stationary surface.</p>"
 });

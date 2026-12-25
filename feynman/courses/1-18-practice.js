@@ -670,5 +670,6 @@ Feynman.add('1-18', 'practice', {
    "title": "Integrated translation and rotation",
    "prompt": "<p>An isolated dumbbell consists of two <i>2.0 kg</i> masses joined by a light adjustable connector. Its center of mass moves at <i>3.0 m s<sup>−1</sup></i>, and the masses are initially <i>1.0 m</i> apart while rotating at <i>4.0 rad,s<sup>−1</sup></i> about the center of mass. The separation is slowly reduced to <i>0.50 m</i>.</p><p><b>(a)</b> Find initial translational momentum and translational kinetic energy. <b>(3 points)</b></p><p><b>(b)</b> Find initial moment of inertia, angular momentum, and rotational kinetic energy. <b>(3 points)</b></p><p><b>(c)</b> Find final angular speed and rotational kinetic energy. <b>(3 points)</b></p><p><b>(d)</b> Explain which quantities remain fixed, where the rotational-energy change comes from, and why the center-of-mass motion is unaffected. <b>(3 points)</b></p>"
   }
- ]
+ ],
+ "reference": "<p>Unless otherwise specified, the axis is fixed in an inertial frame, perpendicular to the plane of motion. Take counterclockwise as positive and treat bodies as rigid and nonrelativistic.</p>"
 });
