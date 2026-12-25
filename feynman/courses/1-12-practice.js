@@ -602,7 +602,7 @@ Feynman.add('1-12', 'practice', {
    "id": "FRQ-09",
    "page": 16,
    "title": "Lennard-Jones model",
-   "prompt": "<p>Use</p><span class=\"fl-display\">U(r)=4\\varepsilon\\left[\\left(\\frac{\\sigma}{r}\\right)^{12}-\\left(\\frac{\\sigma}{r}\\right)^6\\right]</span><p><b>(a)</b> [3 points] Differentiate to obtain <i>F<sub>r</sub>=-dU/dr</i>.</p><p><b>(b)</b> [3 points] Find the equilibrium separation <i>r<sub>0</sub></i> in terms of <i>σ</i> and show it is stable.</p><p><b>(c)</b> [3 points] Use <i>k<sub>eff</sub>=72ε/r<sub>0</sub><sup>2</sup></i> with <i>ε=1.50×10<sup>−21</sup> J</i> and <i>r<sub>0</sub>=0.400 nm</i>.</p><p><b>(d)</b> [3 points] Explain why the model's <i>r<sup>−6</sup></i></p><p>attraction can be physically motivated while its short-range form remains an approximation.</p>"
+   "prompt": "<p>Use</p><span class=\"fl-display\">U(r)=4\\varepsilon\\left[\\left(\\frac{\\sigma}{r}\\right)^{12}-\\left(\\frac{\\sigma}{r}\\right)^6\\right]</span><p><b>(a)</b> [3 points] Differentiate to obtain <i>F<sub>r</sub>=-dU/dr</i>.</p><p><b>(b)</b> [3 points] Find the equilibrium separation <i>r<sub>0</sub></i> in terms of <i>σ</i> and show it is stable.</p><p><b>(c)</b> [3 points] Use <i>k<sub>eff</sub>=72ε/r<sub>0</sub><sup>2</sup></i> with <i>ε=1.50×10<sup>−21</sup> J</i> and <i>r<sub>0</sub>=0.400 nm</i>.</p><p><b>(d)</b> [3 points] Explain why the model's <span class=\"fl-inline\">r^{-6}</span> attraction can be physically motivated while its short-range form remains an approximation.</p>"
   },
   {
    "id": "FRQ-10",
@@ -663,7 +663,7 @@ Feynman.add('1-12', 'practice', {
    "id": "FRQ-19",
    "page": 18,
    "title": "Updating the nuclear-force account",
-   "prompt": "<p>Prepare a modern addendum to the lecture's historical discussion.</p><p><b>(a)</b> [3 points] Distinguish QCD from the residual force between color-neutral nucleons.</p><p><b>(b)</b> [3 points] Explain roles of pion exchange, short-range contact terms, and three-nucleon forces.</p><p><b>(c)</b> [3 points] Name three nuclear observables more</p><p>directly meaningful than a classical instantaneous force trajectory.</p><p><b>(d)</b> [3 points] Design a validation strategy for an effective nuclear interaction, including uncertainty and withheld data.</p>"
+   "prompt": "<p>Prepare a modern addendum to the lecture's historical discussion.</p><p><b>(a)</b> [3 points] Distinguish QCD from the residual force between color-neutral nucleons.</p><p><b>(b)</b> [3 points] Explain roles of pion exchange, short-range contact terms, and three-nucleon forces.</p><p><b>(c)</b> [3 points] Name three nuclear observables more directly meaningful than a classical instantaneous force trajectory.</p><p><b>(d)</b> [3 points] Design a validation strategy for an effective nuclear interaction, including uncertainty and withheld data.</p>"
   },
   {
    "id": "FRQ-20",
