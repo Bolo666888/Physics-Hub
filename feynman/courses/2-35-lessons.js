@@ -208,19 +208,19 @@ Feynman.add('2-35', 'lessons', [
     "body": "<p>Why can slowly reducing a magnetic field cool an insulated paramagnetic salt, and what prevents the temperature from falling without limit?</p>"
    },
    {
-    "body": "<p>A paramagnetic spin system is first magnetized while thermally connected to a cold bath, allowing heat of magnetization to escape. It is then thermally isolated and the external field is reduced slowly enough for internal equilibrium. For ideal noninteracting moments, the spin-state probabilities and entropy depend chiefly on the ratio <i>B/T</i>, so approximately isentropic demagnetization preserves that ratio.</p><span class=\"fl-display\">S=S\\left(\\frac BT\\right),\\quad\\frac{B_i}{T_i}\\approx\\frac{B_f}{T_f},\\quad T_f\\approx T_i\\frac{B_f}{B_i}</span>",
+    "body": "<p>Magnetize a paramagnet while it is connected to a cold bath. The field favors the low-energy states and the bath removes the released heat. Next isolate the sample thermally and slowly reduce the field. Assume a common spin and lattice temperature and a reversible change, so the <b>total entropy</b> is fixed.</p><p>For independent moments with energy gaps proportional to <span class=\"fl-inline\">B</span>, the spin probabilities and spin entropy depend only on <span class=\"fl-inline\">B/T</span>. If the lattice and other heat capacities are negligible, the spins carry essentially all of the changing entropy. In this limit</p><span class=\"fl-display\">S_{\\rm spin}=S_{\\rm spin}(B/T),\\quad \\frac{B_i}{T_i}\\simeq\\frac{B_f}{T_f},\\quad T_f\\simeq T_i\\frac{B_f}{B_i} .</span>",
     "heading": "Building the model"
    },
    {
-    "body": "<p>The initial strong field biases moments toward low-energy states and lowers magnetic entropy while the bath removes released heat. After isolation, reducing the level spacing would increase spin entropy at fixed temperature. Because the total entropy cannot increase in an ideal reversible adiabatic step, energy is drawn from lattice vibrations as moments repopulate excited states, reducing the common temperature. Electron moments provide a first cooling stage; much smaller nuclear moments can serve as a second stage after the lattice is already very cold.</p>",
+    "body": "<p>For independent moments with projections <span class=\"fl-inline\">\\pm\\mu</span>, the ratio of upper to lower populations is <span class=\"fl-inline\">e^{-2\\mu B/(k_BT)}</span>. Holding <span class=\"fl-inline\">B/T</span> fixed leaves both populations unchanged. Reducing the energy gap while keeping this ratio fixed therefore reduces the spin temperature in proportion to the field.</p><p>Now allow the lattice to have appreciable heat capacity. Write <span class=\"fl-inline\">S=S_{\\rm spin}(B/T)+S_{\\rm lat}(T)</span>. Define <span class=\"fl-inline\">C_s=T(\\partial S_{\\rm spin}/\\partial T)_B</span> and <span class=\"fl-inline\">C_l=T\\,dS_{\\rm lat}/dT</span>. A fractional increase in <span class=\"fl-inline\">B</span> has the same effect on <span class=\"fl-inline\">B/T</span> as an equal fractional decrease in <span class=\"fl-inline\">T</span>. The chain rule gives</p><span class=\"fl-display\">dS_{\\rm spin}=C_s\\left(\\frac{dT}{T}-\\frac{dB}{B}\\right).</span><p>Require the entropy changes to sum to zero. Then</p><span class=\"fl-display\">\\begin{aligned}0&amp;=(C_s+C_l)\\frac{dT}{T}-C_s\\frac{dB}{B},\\\\\\frac{dT}{T}&amp;=\\frac{C_s}{C_s+C_l}\\frac{dB}{B}.\\end{aligned}</span><p>For <span class=\"fl-inline\">dB&lt;0</span> the sample cools. The lattice loses entropy and the spins gain the same amount. When the lattice heat capacity is significant the fractional cooling is smaller than the fractional field reduction. The heat capacities may vary along the path, so this is a local relation.</p>",
     "heading": "Derivation"
    },
    {
-    "body": "<p>Adiabatic here means negligible heat exchange with the environment, not constant temperature. Slow reduction is needed for the spin system to remain near equilibrium, yet environmental heat leaks must remain small. The cooling is an entropy-transfer process rather than magnetic work simply disappearing.</p>",
+    "body": "<p>The isolated sample exchanges negligible heat with the environment, yet the field source can still exchange work with it. The sweep must allow enough time for the spins and lattice to reach a common temperature. A separate electronic-moment stage can precool the lattice before the much smaller nuclear energy splittings become useful for another stage.</p>",
     "heading": "Physical interpretation"
    },
    {
-    "body": "<p>If the field is reduced by a factor of ten in the ideal regime, temperature also falls by a factor of ten. An isothermal demagnetization instead absorbs heat from a bath rather than lowering the sample temperature. Reversing the cycle produces magnetic heating or refrigeration work requirements.</p><p>Estimate an order of magnitude whenever a numerical scale is available. Agreement among these independent checks is stronger evidence than repeating the same algebra.</p>",
+    "body": "<p>If <span class=\"fl-inline\">C_l/C_s</span> tends to zero, reducing the field tenfold reduces the temperature tenfold in the ideal model. If <span class=\"fl-inline\">C_l</span> greatly exceeds <span class=\"fl-inline\">C_s</span>, the same fractional field change gives very little cooling. In an isothermal demagnetization with the bath left connected, the temperature stays fixed and the increased spin entropy requires heat absorbed from the bath. Reversing the isothermal step releases heat.</p>",
     "heading": "Independent checks"
    },
    {
@@ -228,13 +228,24 @@ Feynman.add('2-35', 'lessons', [
     "heading": "Domain of validity"
    },
    {
-    "body": "<p>Switching the field off arbitrarily fast is not the ideal procedure: a sudden isolated change can leave state populations frozen rather than establishing the lower equilibrium temperature predicted by an isentropic path.</p>",
+    "body": "<p>A sudden collinear field change can leave the two spin populations frozen. For an ideal two-level system whose gaps all scale with <span class=\"fl-inline\">B</span>, their ratio may still correspond to a lower spin temperature. That fact alone says nothing about whether the lattice has cooled. Equilibration and control of heat leaks matter for the measured sample temperature.</p>",
     "heading": "Common mistake",
     "kind": "alert"
    },
    {
     "body": "<p>Adiabatic demagnetization reaches millikelvin temperatures with electronic moments and, in staged nuclear demagnetization, much lower spin temperatures for low-temperature physics.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/2-35T-12-16.webp\" alt=\"Adiabatic Demagnetization · temperature and field control alignment, susceptibility, entropy, and hysteresis\"></button><figcaption>Isothermal magnetization followed by isolated quasi-static demagnetization transfers entropy and cools a salt.</figcaption></figure>",
     "heading": "Applications"
+   },
+   {
+    "heading": "Worked example - Sharing the cooling with the lattice",
+    "kind": "example",
+    "body": "<p>At <span class=\"fl-inline\">T=0.80\\,\\mathrm K</span> and <span class=\"fl-inline\">B=2.00\\,\\mathrm T</span>, the spin heat capacity is three times the lattice heat capacity. Reduce the field reversibly to <span class=\"fl-inline\">1.96\\,\\mathrm T</span>. Estimate the common temperature to first order.</p><p>The fractional field change is <span class=\"fl-inline\">-0.04/2.00=-0.020</span>. The spin fraction of the combined heat capacity is <span class=\"fl-inline\">3/(3+1)=3/4</span>. Apply the differential formula over this short step.</p><span class=\"fl-display\">\\Delta T\\simeq(0.80\\,\\mathrm K)\\frac34(-0.020)=-0.012\\,\\mathrm K</span><p>The sample reaches about <span class=\"fl-inline\">0.788\\,\\mathrm K</span>. With vanishing lattice heat capacity, the same spin system would reach <span class=\"fl-inline\">0.784\\,\\mathrm K</span>. The lattice load makes the final temperature slightly higher.</p>"
+   },
+   {
+    "kind": "check",
+    "heading": "Self-check",
+    "body": "<p>During a small reversible isolated reduction of field, <span class=\"fl-inline\">C_l=C_s</span>. If the field decreases by two percent, by what percentage does the common temperature fall? Which subsystem gains entropy?</p>",
+    "answer": "<p>The ratio <span class=\"fl-inline\">C_s/(C_s+C_l)</span> is <span class=\"fl-inline\">1/2</span>, so the temperature falls by about one percent. The lattice entropy change is <span class=\"fl-inline\">C_l\\Delta T/T\\simeq-0.01C_l</span>. The spin entropy increases by that amount, leaving the total fixed.</p>"
    },
    {
     "body": "<p>Model weak residual interactions in a paramagnet by an effective field <span class=\"fl-inline\">B_{\\rm eff}=\\sqrt{B^2+B_{\\rm int}^2}</span> with <span class=\"fl-inline\">B_{\\rm int}=0.030\\,\\mathrm T</span>. The salt starts at 1.20 K in 1.20 T. Estimate its final temperature after an ideal isolated, reversible sweep to zero applied field, using this model for the spin entropy.</p><p>Fixed spin entropy means fixed <span class=\"fl-inline\">B_{\\rm eff}/T</span>. The initial effective field is essentially 1.20 T and the final effective field is 0.030 T. Thus</p><span class=\"fl-display\">T_f=T_i\\frac{B_{\\rm int}}{\\sqrt{B_i^2+B_{\\rm int}^2}}\\simeq0.030\\,\\mathrm K.</span><p>Even a zero applied field leaves a scale for the energy splitting in this simplified estimate. Internal ordering, heat leaks and additional heat capacities can change the actual endpoint.</p>",
