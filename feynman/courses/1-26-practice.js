@@ -596,7 +596,7 @@ Feynman.add('1-26', 'practice', {
    "id": "FRQ-08",
    "page": 16,
    "title": "Reading a travel-time landscape",
-   "prompt": "<p>Near a candidate route, measured travel time is</p><span class=\"fl-display\">\\begin{aligned}t(q)&amp;=12.000\\,\\mathrm{ns}\\\\&amp;\\quad-(0.040\\,\\mathrm{ns\\,mm^{-2}})(q-2.00\\,\\mathrm{mm})^2\\\\&amp;\\quad+(0.002\\,\\mathrm{ns\\,mm^{-4}})(q-2.00\\,\\mathrm{mm})^4\\end{aligned}</span><p><b>(a)</b> <b>[3 points]</b> Show that <i>q=2.00 mm</i> is stationary and classify it locally.</p><p><b>(b)</b> <b>[3 points]</b> Calculate the time change for <i>q=2.50 mm</i>.</p><p><b>(c)</b> <b>[3 points]</b> Explain why this example disproves the claim that a physical ray must always be a local minimum.</p><p><b>(d)</b> <b>[3 points]</b> Sketch or describe a two-variable travel-time surface with a saddle and state the stationary condition.</p>"
+   "prompt": "<p>Near a candidate route, measured travel time is</p><span class=\"fl-display\">\\begin{aligned}x&amp;=q-2.00\\,\\mathrm{mm},\\\\t(q)&amp;=12.000\\,\\mathrm{ns}\\\\&amp;\\quad-(0.040\\,\\mathrm{ns\\,mm^{-2}})x^2\\\\&amp;\\quad+(0.002\\,\\mathrm{ns\\,mm^{-4}})x^4\\end{aligned}</span><p><b>(a)</b> <b>[3 points]</b> Show that <i>q=2.00 mm</i> is stationary and classify it locally.</p><p><b>(b)</b> <b>[3 points]</b> Calculate the time change for <i>q=2.50 mm</i>.</p><p><b>(c)</b> <b>[3 points]</b> Explain why this example disproves the claim that a physical ray must always be a local minimum.</p><p><b>(d)</b> <b>[3 points]</b> Sketch or describe a two-variable travel-time surface with a saddle and state the stationary condition.</p>"
   },
   {
    "id": "FRQ-09",

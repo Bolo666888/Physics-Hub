@@ -158,7 +158,7 @@ Feynman.add('3-18', 'lessons', [
     "body": "<p>How can a finite rotation amplitude be computed for arbitrary <i>j,m,m'</i>?</p>"
    },
    {
-    "body": "<p>Represent rotations by Wigner small-<i>d</i> coefficients in the convention <i>d<sup>j</sup><sub>m'm</sub>(θ)=</i>⟨ <i>j,m'|R<sub>y</sub>(θ)|j,m</i>⟩, with <i>R<sub>y</sub>|+</i>⟩<i>=c|+</i>⟩<i>-s|-</i>⟩, <i>R<sub>y</sub>|-</i>⟩<i>=s|+</i>⟩<i>+c|-</i>⟩, <i>c=cos(θ/2)</i>, and <i>s=sin(θ/2)</i>. The allowed total <i>j</i> stays fixed while the magnetic label mixes.</p><span class=\"fl-display\">d^j_{m',m}(\\theta )=N_m N_{m'}\\sum_t\\frac{(-1)^t c^{2j+m-m'-2t}s^{m'-m+2t}}{D_t},\\quad N_q=\\sqrt{(j+q)!(j-q)!},\\quad D_t=(j+m-t)!\\,t!\\allowbreak\\,(m'-m+t)!\\,(j-m'-t)!</span>",
+    "body": "<p>Represent rotations by Wigner small-<i>d</i> coefficients in the convention <i>d<sup>j</sup><sub>m'm</sub>(θ)=</i>⟨ <i>j,m'|R<sub>y</sub>(θ)|j,m</i>⟩, with <i>R<sub>y</sub>|+</i>⟩<i>=c|+</i>⟩<i>-s|-</i>⟩, <i>R<sub>y</sub>|-</i>⟩<i>=s|+</i>⟩<i>+c|-</i>⟩, <i>c=cos(θ/2)</i>, and <i>s=sin(θ/2)</i>. The allowed total <i>j</i> stays fixed while the magnetic label mixes.</p><span class=\"fl-display\">d^j_{m',m}(\\theta)=N_m N_{m'}\\sum_t\\frac{(-1)^t c^{2j+m-m'-2t}s^{m'-m+2t}}{D_t},</span><span class=\"fl-display\">N_q=\\sqrt{(j+q)!(j-q)!},\\quad D_t=(j+m-t)!\\,t!\\allowbreak\\,(m'-m+t)!\\,(j-m'-t)!</span>",
     "heading": "Building the model"
    },
    {
@@ -537,7 +537,7 @@ Feynman.add('3-18', 'lessons', [
     "heading": "18-3 The annihilation of positronium"
    },
    {
-    "body": "<span class=\"fl-display\">d^j_{m',m}(\\theta )=N_m N_{m'}\\sum_t\\frac{(-1)^t c^{2j+m-m'-2t}s^{m'-m+2t}}{D_t},\\quad N_q=\\sqrt{(j+q)!(j-q)!},\\quad D_t=(j+m-t)!\\,t!\\allowbreak\\,(m'-m+t)!\\,(j-m'-t)!</span>",
+    "body": "<span class=\"fl-display\">d^j_{m',m}(\\theta)=N_m N_{m'}\\sum_t\\frac{(-1)^t c^{2j+m-m'-2t}s^{m'-m+2t}}{D_t},</span><span class=\"fl-display\">N_q=\\sqrt{(j+q)!(j-q)!},\\quad D_t=(j+m-t)!\\,t!\\allowbreak\\,(m'-m+t)!\\,(j-m'-t)!</span>",
     "heading": "18-4 Rotation matrix for any spin"
    },
    {
